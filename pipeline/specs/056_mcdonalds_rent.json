@@ -58,7 +58,7 @@
  },
  "scenes": [
   {
-   "say": "McDonald's made over ten billion dollars from rent in one year. Why?",
+   "say": "McDonald's collected over ten billion dollars in rent in one year. Why?",
    "visual": {
     "type": "stat",
     "value": "$10.4B",
@@ -119,7 +119,7 @@
    }
   },
   {
-   "say": "In its core markets, it owns about half the land and most buildings.",
+   "say": "In its core markets, it owns over half the land and most buildings.",
    "visual": {
     "type": "equation",
     "title": "Owned by McDonald's*",
@@ -143,7 +143,7 @@
    }
   },
   {
-   "say": "Now the twist: rent beats the sales of every restaurant McDonald's runs itself.",
+   "say": "Now the twist: rent beats the combined sales of all restaurants McDonald's runs itself.",
    "visual": {
     "type": "compare",
     "title": "McDonald's, 2025",

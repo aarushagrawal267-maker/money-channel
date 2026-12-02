@@ -6,7 +6,7 @@
  "badge": "MONEY TRAP",
  "disclaimer": "Sources: Abito & Salant (2019), Consumer Reports, FTC · see description",
  "title": "Are Extended Warranties Worth It? Why Stores Push Them",
- "description": "Are extended warranties worth it? Usually not, and stores push them because they are so profitable. One study of a big U.S. electronics chain estimated profit margins on TV warranties as high as 62% to 73%: warranties added about 24% to the price, TVs broke only 5-8% of the time, and buyers acted as if a 5% risk were 13%, more than twice as high. Here's what to do instead.\n\nThe study used about 45,000 sales from 1998-2004, so today's margins may differ; retailers don't publish them. Consumer Reports (Nov 2026) puts the average extended warranty at $126 for large appliances and $21 for small ones. The FTC notes the manufacturer's warranty may already cover the same repairs, and some credit cards add warranty coverage; check your card's terms. Exceptions exist, such as accident cover for a laptop you travel with.\n\nSources: J.M. Abito and Y. Salant, The Effect of Product Misperception on Economic Outcomes: Evidence from the Extended Warranty Market, Review of Economic Studies 86(6), 2019 (summary: Kellogg Insight, Oct 3, 2019); Consumer Reports, 3 questions to ask before opting for an extended warranty (Nov 27, 2026); FTC consumer advice, Warranties.\n\nFor education only. Not financial advice.\n\n#extendedwarranty #moneytips #personalfinance #shopping #savemoney",
+ "description": "Are extended warranties worth it? Usually not, and stores push them because they are so profitable. One study of a big U.S. electronics chain estimated profit margins on TV warranties as high as 62% to 73%: warranties added about 24% to the price, TVs broke only 5-8% of the time, and buyers acted as if a 5% risk were 13%, more than twice as high. Here's what to do instead.\n\nThe study used about 45,000 sales from 1998-2004, so today's margins may differ; retailers don't publish them. Consumer Reports (Nov 2026) puts the average extended warranty at $126 for large appliances and $21 for small ones. The FTC notes the manufacturer's warranty may already cover the same repairs, and some credit cards add warranty coverage; check your card's terms. Exceptions exist: Consumer Reports suggests one for smartphones, which go everywhere and break easily.\n\nSources: J.M. Abito and Y. Salant, The Effect of Product Misperception on Economic Outcomes: Evidence from the Extended Warranty Market, Review of Economic Studies 86(6), 2019 (summary: Kellogg Insight, Oct 3, 2019); Consumer Reports, 3 questions to ask before opting for an extended warranty (Nov 27, 2026); FTC consumer advice, Warranties.\n\nFor education only. Not financial advice.\n\n#extendedwarranty #moneytips #personalfinance #shopping #savemoney",
  "tags": [
   "are extended warranties worth it",
   "extended warranty",
@@ -46,7 +46,7 @@
  },
  "thumbnail": {
   "big": "73%",
-  "line": "Profit on warranties",
+  "line": "Est. warranty margin",
   "color": "red",
   "photo": {
    "file": "assets/photos/tv_remote_hand.jpg",
@@ -58,7 +58,7 @@
  },
  "scenes": [
   {
-   "say": "TV warranties: up to seventy three percent profit. Guess who keeps it?",
+   "say": "TV warranties: estimated profit up to seventy three percent. Who keeps it?",
    "visual": {
     "type": "photo",
     "file": "assets/photos/tv_remote_hand.jpg",
@@ -149,7 +149,7 @@
    }
   },
   {
-   "say": "The lesson: skip it, and put that money in a repair fund.",
+   "say": "The lesson: usually skip it, and put that money in a repair fund.",
    "visual": {
     "type": "equation",
     "title": "The lesson",

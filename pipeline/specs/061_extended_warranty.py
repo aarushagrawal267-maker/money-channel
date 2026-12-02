@@ -43,8 +43,8 @@ spec = {
         "The study used about 45,000 sales from 1998-2004, so today's margins may differ; retailers don't publish "
         "them. Consumer Reports (Nov 2026) puts the average extended warranty at $126 for large appliances and $21 "
         "for small ones. The FTC notes the manufacturer's warranty may already cover the same repairs, and some "
-        "credit cards add warranty coverage; check your card's terms. Exceptions exist, such as accident cover for "
-        "a laptop you travel with.\n\n"
+        "credit cards add warranty coverage; check your card's terms. Exceptions exist: Consumer Reports suggests one for "
+        "smartphones, which go everywhere and break easily.\n\n"
         "Sources: J.M. Abito and Y. Salant, The Effect of Product Misperception on Economic Outcomes: Evidence from "
         "the Extended Warranty Market, Review of Economic Studies 86(6), 2019 (summary: Kellogg Insight, Oct 3, "
         "2019); Consumer Reports, 3 questions to ask before opting for an extended warranty (Nov 27, 2026); FTC "
@@ -69,11 +69,11 @@ spec = {
         "fr": {"title": "L'extension de garantie vaut-elle le coup ? Pourquoi on vous la vend",
                "summary": "Une étude estime des marges allant jusqu'à 73 % sur les extensions de garantie de téléviseurs. Les acheteurs voyaient un risque de panne de 13 % au lieu de 5 %. Que faire à la place."},
     },
-    "thumbnail": {"big": f"{MARGIN_HIGH}%", "line": "Profit on warranties", "color": "red",
+    "thumbnail": {"big": f"{MARGIN_HIGH}%", "line": "Est. warranty margin", "color": "red",
                   "photo": {"file": "assets/photos/tv_remote_hand.jpg", "focus": [0.5, 0.5]}},
     "scenes": [
         # hook: payoff number on frame 0 + open loop
-        {"say": "TV warranties: up to seventy three percent profit. Guess who keeps it?",
+        {"say": "TV warranties: estimated profit up to seventy three percent. Who keeps it?",
          "visual": {"type": "photo", "file": "assets/photos/tv_remote_hand.jpg", "focus": [0.5, 0.5],
                     "value": f"{MARGIN_HIGH}%", "label": "est. profit margin, TV warranties (study)", "color": "red"}},
         {"say": "One study found warranties added about a quarter to the product's price.",
@@ -95,7 +95,7 @@ spec = {
         {"say": "And the maker's own warranty may already cover the same repairs.",
          "visual": {"type": "photo", "file": "assets/photos/appliance_store_night.jpg", "focus": [0.5, 0.5],
                     "label": "FTC: check the warranty you already have"}},
-        {"say": "The lesson: skip it, and put that money in a repair fund.",
+        {"say": "The lesson: usually skip it, and put that money in a repair fund.",
          "visual": {"type": "equation", "title": "The lesson",
                     "lines": [{"text": "Skip the warranty.", "color": "text", "size": 96},
                               {"text": "Fund your", "color": "gold", "size": 110},
@@ -103,7 +103,7 @@ spec = {
         {"say": "Check your credit card too. Some issuers add warranty coverage.",
          "visual": {"type": "photo", "file": "assets/photos/credit_cards_fanned.jpg", "focus": [0.5, 0.5],
                     "label": "Some cards add warranty cover: read the terms"}},
-        # loop line: runs back into "TV warranties: up to seventy three percent profit..."
+        # loop line: runs back into "TV warranties: estimated profit up to seventy three percent..."
         {"say": "Then that profit stays in your pocket, not the store's.",
          "visual": {"type": "cta", "lines": ["Skip it.", "Self-insure."], "sub": "Follow for daily money lessons"}},
     ],

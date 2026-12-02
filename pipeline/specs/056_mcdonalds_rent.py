@@ -79,7 +79,7 @@ spec = {
                   "photo": {"file": "assets/photos/mcdonalds_restaurant_exterior.jpg", "focus": [0.45, 0.5]}},
     "scenes": [
         # hook: payoff number on frame 0 + open loop ("why?")
-        {"say": "McDonald's made over ten billion dollars from rent in one year. Why?",
+        {"say": "McDonald's collected over ten billion dollars in rent in one year. Why?",
          "visual": {"type": "stat", "value": f"${RENT / 1e9:.1f}B", "label": f"rent paid to McDonald's in {YEAR}",
                     "sub": "by its franchisees (10-K)", "color": "gold"}},
         {"say": "Roughly ninety five percent of its restaurants are franchised.",
@@ -94,13 +94,13 @@ spec = {
          "visual": {"type": "pair", "title": "Who owns what",
                     "left": {"label": "Property", "sub": "McDonald's", "color": "gold"},
                     "right": {"label": "Kitchen", "sub": "the franchisee", "color": "green"}}},
-        {"say": "In its core markets, it owns about half the land and most buildings.",
+        {"say": "In its core markets, it owns over half the land and most buildings.",
          "visual": {"type": "equation", "title": "Owned by McDonald's*",
                     "lines": [{"text": f"Land: {LAND_OWNED}%", "color": "text", "size": 110},
                               {"text": f"Buildings: {BUILDINGS_OWNED}%", "color": "gold", "size": 110},
                               {"text": "*consolidated markets, end 2025", "color": "muted", "size": 40}]}},
         # mid-video re-hook: second loop
-        {"say": "Now the twist: rent beats the sales of every restaurant McDonald's runs itself.",
+        {"say": "Now the twist: rent beats the combined sales of all restaurants McDonald's runs itself.",
          "visual": {"type": "compare", "title": f"McDonald's, {YEAR}", "format": "usd",
                     "left": {"label": "Rent collected", "value": RENT, "color": "gold"},
                     "right": {"label": "Own stores' sales", "value": COMPANY_OP_SALES, "color": "slate"}}},
@@ -111,7 +111,7 @@ spec = {
         {"say": "The lesson: judge a company by how it gets paid.",
          "visual": {"type": "photo", "file": "assets/photos/mcdonalds_counter_customers.jpg", "focus": [0.5, 0.35],
                     "label": "What it sells ≠ how it's paid"}},
-        # loop line: runs back into "McDonald's made over ten billion dollars from rent..."
+        # loop line: runs back into "McDonald's collected over ten billion dollars in rent..."
         {"say": "Burger company or landlord? The answer is in the rent.",
          "visual": {"type": "cta", "lines": ["Burgers sell.", "Rent pays."], "sub": "Follow for daily money lessons"}},
     ],

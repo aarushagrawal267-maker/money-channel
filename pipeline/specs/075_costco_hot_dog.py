@@ -39,7 +39,7 @@ spec = {
     "description": (
         "Why is the Costco hot dog and soda combo still $1.50? The price hasn't changed since 1985; adjusted for "
         "inflation it would be about $4.50 in 2025 money. The answer is Costco's membership model: membership fees "
-        "brought in $5.9 billion in fiscal 2026, about half of Costco's $11.7 billion operating profit, from 84.1 "
+        "brought in $5.9 billion in fiscal 2026, equal to about half of Costco's $11.7 billion operating profit, from 84.1 "
         "million paid members. CEO Ron Vachris said in 2026: \"The hot dog price will not change as long as I'm "
         "around.\"\n\n"
         "The Jim Sinegal quote is former CEO Craig Jelinek's recollection, from a 2018 talk reported by 425 Business "
@@ -47,7 +47,7 @@ spec = {
         "earns \"a fair return\", so this video does not claim the hot dog loses money. Inflation adjustment uses "
         "CPI-U annual averages (1985: 107.6; 2025: 321.9).\n\n"
         "Sources: Costco Form 10-K for fiscal 2026 (filed Oct 7, 2026); BLS CPI-U (Minneapolis Fed table); NPR "
-        "(June 3, 2024); The Spokesman-Review (Mar 19, 2026); Axios (May 2, 2026).\n\n"
+        "(June 3, 2024); USA Today via The Spokesman-Review (Mar 19, 2026); Axios (May 2, 2026).\n\n"
         "For education only. Not investment advice.\n\n"
         "#costco #hotdog #business #inflation #howcompaniesmakemoney"
     ),
@@ -96,7 +96,7 @@ spec = {
         {"say": "Membership fees brought in five point nine billion dollars last year.",
          "visual": {"type": "stat", "value": f"${FEES / 1e9:.1f}B", "label": "membership fees",
                     "sub": "fiscal 2026 (10-K)", "color": "green"}},
-        {"say": "That's about half of Costco's operating profit, from eighty four million paid members.",
+        {"say": "That equals about half of Costco's operating profit, from eighty four million paid members.",
          "visual": {"type": "bars", "title": "Costco, fiscal 2026", "format": "usd",
                     "items": [{"label": "Op. profit", "value": OP_INC, "color": "slate"},
                               {"label": "Fees", "value": FEES, "color": "green"}]}},

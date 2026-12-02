@@ -38,14 +38,15 @@ spec = {
     "description": (
         "Is Starbucks a bank? Not quite, but at the end of fiscal 2026 it owed customers $1.7 billion in drinks: money "
         "loaded on Starbucks gift cards and the app, plus unused Rewards Stars. Starbucks pays no interest on that "
-        "balance, while it paid $531 million in interest on its debt, and $222 million of card money that's never "
+        "balance, while interest on its own debt cost it $531 million, and $222 million of card money that's never "
         "spent (breakage) became revenue. Here's how prepaid cards work like an interest-free loan.\n\n"
         "Fiscal 2026 = 52 weeks ended Sept 27, 2026. The $1.7B is Starbucks' deferred revenue for stored value cards "
         "and the loyalty program (it fell from $1.75B partly because Starbucks sold its China retail operations). "
         "$15.1B was loaded on cards or earned as Stars during the year, and $15.0B was redeemed or recognized as "
-        "breakage. U.S. Starbucks cards don't expire.\n\n"
+        "breakage. U.S. Starbucks cards don't expire. Rewards members can earn bonus Stars when they reload a card, "
+        "a small perk in return, but no interest.\n\n"
         "Source: Starbucks Corporation Form 10-K for fiscal 2026 (filed Nov 12, 2026): Note 1 (stored value cards, "
-        "breakage), Note 11 (deferred revenue), consolidated statement of earnings.\n\n"
+        "breakage), Note 11 (deferred revenue), consolidated statement of earnings; reload bonus Stars: The Points Guy, Starbucks Rewards guide (Jul 31, 2026).\n\n"
         "For education only. Not investment advice.\n\n"
         "#starbucks #business #giftcards #howcompaniesmakemoney #money"
     ),
@@ -85,8 +86,8 @@ spec = {
          "visual": {"type": "pair", "title": "The deal",
                     "left": {"label": "You", "sub": "pay today", "color": "slate"},
                     "right": {"label": "Starbucks", "sub": "serves later", "color": "green"}}},
-        {"say": "On its debt, Starbucks paid five hundred thirty one million in interest.",
-         "visual": {"type": "stat", "value": f"${INTEREST_EXPENSE / 1e6:.0f}M", "label": "interest paid on its debt",
+        {"say": "Its debt cost Starbucks five hundred thirty one million in interest.",
+         "visual": {"type": "stat", "value": f"${INTEREST_EXPENSE / 1e6:.0f}M", "label": "interest expense on its debt",
                     "sub": "fiscal 2026", "color": "red"}},
         # mid-video re-hook
         {"say": "But here's the catch: on your card money, it pays zero.",
@@ -99,10 +100,10 @@ spec = {
         {"say": "That added two hundred twenty two million in revenue last year.",
          "visual": {"type": "stat", "value": f"${BREAKAGE / 1e6:.0f}M", "label": "breakage revenue, fiscal 2026",
                     "sub": "no drink ever made for it", "color": "gold"}},
-        {"say": "Lesson: a card balance is a free loan. Load only what you'll spend.",
+        {"say": "Lesson: a card balance is an interest-free loan. Load only what you'll spend.",
          "visual": {"type": "equation", "title": "The lesson",
                     "lines": [{"text": "Card balance", "color": "text", "size": 100},
-                              {"text": "= free loan", "color": "gold", "size": 120},
+                              {"text": "= 0% loan", "color": "gold", "size": 120},
                               {"text": "Load only what you'll spend", "color": "text", "size": 64}]}},
         # loop line: runs back into "Starbucks owes one point seven billion dollars in drinks..."
         {"say": "Otherwise your money sits there, working for Starbucks.",

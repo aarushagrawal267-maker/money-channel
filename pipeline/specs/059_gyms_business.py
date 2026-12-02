@@ -95,7 +95,7 @@ spec = {
                     "left": {"label": "Members", "sub": "thousands", "color": "slate"},
                     "right": {"label": "In the gym", "sub": "a fraction", "color": "green"}}},
         # mid-video re-hook
-        {"say": "The catch: a famous study tracked real visits at three American gyms.",
+        {"say": "The catch: a famous study tracked visits at three pricey American gyms.",
          "visual": {"type": "photo", "file": "assets/photos/gym_empty_machines.jpg", "focus": [0.5, 0.5],
                     "label": f"{STUDY_MEMBERS:,} members, 3 U.S. gyms, 1997–2001"}},
         {"say": "Monthly members paid over seventeen dollars a visit. A ten-visit pass: ten.",
