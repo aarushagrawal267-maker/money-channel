@@ -91,6 +91,11 @@ Goal: next week's 13 Shorts + 3 long videos written, checked, rendered, uploaded
 7. `tools/upload_pending.sh`. It stops at YouTube's daily upload limit (~10/day); the daily task finishes the rest.
 8. Commit and push `pipeline/posted.json`. Report to the owner: what's scheduled, what you learned from analytics.
 
+**Voice respellings (Kokoro).** Numbers as words; write "Oh-pruh" (Oprah), "Ah-mool" (Amul), "Infosis" (Infosys),
+"Mayta" (Mehta), "Uh-mellio" (Amelio), "Ee-wai" (Iwai), **"Nykee" (Nike; plain "Nike" is read as one syllable,
+"nyke")**, "I-P-O", "M-L-M", "F-T-C"; each with a spec `"caption_fix"` so captions show the real name. Check a
+new name's phonemes first: `python3 -c "from kokoro_onnx import Kokoro; k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin'); print(k.tokenizer.phonemize('Name','en-us'))"`.
+
 ## B. Daily check (every day)
 1. `tools/upload_pending.sh` (does nothing if all is uploaded; re-renders anything missing first).
 2. Check every `posted.json` entry (not `superseded`) whose publish time has passed is `public` and

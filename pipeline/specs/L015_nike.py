@@ -118,13 +118,13 @@ def scene(say, **visual):
 
 # ---------------------------------------------------------------- Hook (payoff in the first 10 s, promise, tease;
 # the tease pays off in chapter 4: profitable and still short of cash)
-scene("Last year, Nike sold about forty-six billion dollars' worth of shoes, clothes and gear. It started with one man selling Japanese running shoes out of his car.",
+scene("Last year, Nykee sold about forty-six billion dollars' worth of shoes, clothes and gear. It started with one man selling Japanese running shoes out of his car.",
       type="count", to=REV[2026] / 1e9, dp=1, prefix="$", suffix="B", label="Nike revenue, fiscal 2026",
       sub="year to May 31, 2026 · Nike 10-K", color="green")
-scene("And that famous Swoosh logo? A design student sent Nike an invoice for thirty-five dollars.",
+scene("And that famous Swoosh logo? A design student sent Nykee an invoice for thirty-five dollars.",
       type="photo", layout="full", file="assets/photos/nike_swoosh_store_sign.jpg", focus=[0.6, 0.45],
       value=f"${SWOOSH_FEE}", label="what Nike paid for the Swoosh, 1971", color="gold")
-scene("Using Nike's own filings and Phil Knight's memoir, Shoe Dog, we'll follow the whole climb: a coach with a waffle iron, a breakup with its only supplier, a bank that gave up on it, and a bet on a rookie named Michael Jordan.",
+scene("Using Nykee's own filings and Phil Knight's memoir, Shoe Dog, we'll follow the whole climb: a coach with a waffle iron, a breakup with its only supplier, a bank that gave up on it, and a bet on a rookie named Michael Jordan.",
       type="timeline", title="Phil Knight's Nike",
       events=[{"when": "1964", "text": "Blue Ribbon\nSports"}, {"when": "1971", "text": "Swoosh +\nwaffle iron"},
               {"when": "1980", "text": "Goes\npublic"}, {"when": "1984", "text": "Signs\nJordan"},
@@ -161,17 +161,17 @@ scene("Chapter two. The breakup, and a thirty-five dollar logo.", type="chapter"
 scene("In nineteen seventy-one, according to records from the later lawsuit, reported by Portland's K G W, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon. Knight read it as a sign the relationship was ending.",
       type="bullets", title="1971: the supplier problem", color="red",
       items=["Every shoe came from Onitsuka", "Onitsuka offers to buy 51%", "Knight looks for his own factories"])
-scene("So Knight lined up his own factories. Nike's archive says the first shoe with its new logo was made in Mexico. And it wasn't a running shoe. It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
+scene("So Knight lined up his own factories. Nykee's archive says the first shoe with its new logo was made in Mexico. And it wasn't a running shoe. It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
       type="stat", value=f"${FIRST_SHOE_PRICE:.2f}", label="the first Nike shoe: a soccer boot", sub="made in Mexico, 1971 · Nike archive", color="green")
-scene("The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State. She sent an invoice for thirty-five dollars. Knight's verdict, as Nike tells it: I don't love it, but it will grow on me.",
+scene("The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State. She sent an invoice for thirty-five dollars. Knight's verdict, as Nykee tells it: I don't love it, but it will grow on me.",
       type="quote", text="\"Well, I don't love it,\nbut it will grow on me.\"", first_color="text", color="gold",
       source="Phil Knight on the Swoosh, 1971 (Nike's account) · designer paid $35")
-scene("The brand was named Nike, after the Greek goddess of victory. And Davidson wasn't forgotten: in nineteen eighty-three, Nike gave her a gold Swoosh ring and company shares, according to many later reports.",
+scene("The brand was named Nykee, after the Greek goddess of victory. And Davidson wasn't forgotten: in nineteen eighty-three, Nykee gave her a gold Swoosh ring and company shares, according to many later reports.",
       type="stat_grid", title="The brand, 1971",
       items=[{"value": "Nike", "label": "Greek goddess", "sub": "of victory", "color": "green"},
              {"value": f"${SWOOSH_FEE}", "label": "the Swoosh", "sub": "Carolyn Davidson's invoice", "color": "gold"},
              {"value": "1983", "label": "a thank-you", "sub": "gold ring + shares (reported)", "color": "blue"}])
-scene("The breakup ended in court. Knight sued Onitsuka in nineteen seventy-three. After a ten-day trial in nineteen seventy-four, the judge sided with him, and K G W reports a settlement of about four hundred thousand dollars. Now Nike was free. But it needed a shoe nobody else had. That idea started in a kitchen.",
+scene("The breakup ended in court. Knight sued Onitsuka in nineteen seventy-three. After a ten-day trial in nineteen seventy-four, the judge sided with him, and K G W reports a settlement of about four hundred thousand dollars. Now Nykee was free. But it needed a shoe nobody else had. That idea started in a kitchen.",
       type="timeline", title="Breaking up with the only supplier",
       events=[{"when": "1971", "text": "Offer to buy\n51%", "color": "red"},
               {"when": "1971", "text": "First Nike\nshoe"},
@@ -183,16 +183,16 @@ scene("Chapter three. The waffle iron.", type="chapter", n=3, title="The waffle 
 scene("Bill Bowerman coached track at the University of Oregon, and he never stopped tinkering with shoes. In nineteen seventy-one, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
       type="photo", layout="side", file="assets/photos/hayward_field_eugene.jpg", focus=[0.5, 0.5],
       value="Eugene", label="where Bowerman coached and tested", sub="University of Oregon track", color="green")
-scene("The iron glued shut. Nike's own history says it ruined the couple's wedding present. But the idea worked: a sole covered in little square studs.",
+scene("The iron glued shut. Nykee's own history says it ruined the couple's wedding present. But the idea worked: a sole covered in little square studs.",
       type="equation", title="Bowerman's kitchen, 1971",
       lines=[{"text": "Waffle iron + liquid urethane", "color": "muted", "size": 80},
              {"text": "= a grippy, studded sole", "color": "green", "size": 110},
              {"text": "(and one ruined wedding present)", "color": "gold", "size": 56}])
-scene("Runners wore early versions, nicknamed the Moon Shoe, at the U S Olympic trials in nineteen seventy-two. Bowerman filed a patent that August, granted in February nineteen seventy-four. And in nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
+scene("Runners wore early versions, nicknamed the Moon Shoe, at the U S Olympic trials in nineteen seventy-two. Bowerman filed a patent that August, granted in February nineteen seventy-four. And in nineteen seventy-five came the Waffle Trainer, which Nykee calls its first blockbuster.",
       type="timeline", title="From kitchen to product",
       events=[{"when": "1971", "text": "Waffle iron\nexperiment"}, {"when": "1972", "text": "Moon Shoe at\nOlympic trials"},
               {"when": "1974", "text": "Patent\ngranted", "color": "gold"}, {"when": "1975", "text": "Waffle\nTrainer"}])
-scene("Sales took off. Nike's own products brought in about two million dollars in nineteen seventy-two. About five million in seventy-four. Fourteen million in seventy-six. And twenty-eight point seven million in seventy-seven.",
+scene("Sales took off. Nykee's own products brought in about two million dollars in nineteen seventy-two. About five million in seventy-four. Fourteen million in seventy-six. And twenty-eight point seven million in seventy-seven.",
       type="columns", title="Blue Ribbon / Nike sales", format="usd", highlight=3, color="green",
       items=[{"label": str(y), "value": v, "display": f"${v / 1e6:.1f}M" if y in (1972, 1977) else f"${v / 1e6:.0f}M"}
              for y, v in EARLY.items()],
@@ -221,7 +221,7 @@ scene("That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled eve
 scene("In his telling, the banks got nervous. In nineteen seventy-five, his bank dropped the company. Nissho Ee-wai, a Japanese trading company that had financed its shoe orders since nineteen seventy-one, paid off the bank. That's Knight's account; we only have his side of it.",
       type="bullets", title="The 1975 cash crisis (Knight's account)", color="gold",
       items=["1971: Nissho Iwai starts financing orders", "1975: the bank drops the company", "Nissho pays off the bank debt"])
-scene("Borrowing kept Nike alive. But the lasting fix for a cash-hungry company is different. You sell a piece of it.",
+scene("Borrowing kept Nykee alive. But the lasting fix for a cash-hungry company is different. You sell a piece of it.",
       type="equation",
       lines=[{"text": "Borrowed cash must be repaid", "color": "muted", "size": 80},
              {"text": "Selling shares brings cash", "color": "green", "size": 96},
@@ -229,63 +229,63 @@ scene("Borrowing kept Nike alive. But the lasting fix for a cash-hungry company 
 
 # ---------------------------------------------------------------- 5
 scene("Chapter five. Going public, and the Jordan bet.", type="chapter", n=5, title="Going public, and the Jordan bet")
-scene("On December second, nineteen eighty, Nike went public, offering two million shares. Knight kept control with two classes of stock. To this day, Class A shareholders elect three quarters of Nike's board.",
+scene("On December second, nineteen eighty, Nykee went public, offering two million shares. Knight kept control with two classes of stock. To this day, Class A shareholders elect three quarters of Nykee's board.",
       type="stat_grid", title="Nike goes public",
       items=[{"value": "Dec 2", "label": "1980 IPO", "sub": "shares sold to the public", "color": "green"},
              {"value": "2M", "label": "shares offered", "sub": "cash for growth", "color": "blue"},
              {"value": "3/4", "label": "of the board", "sub": "elected by Class A", "color": "gold"}])
-scene("The Associated Press reported in nineteen eighty-one that sales had grown from twenty-eight point seven million dollars in nineteen seventy-seven to four hundred and fifty-seven point seven million. About sixteen times in four years. Nike had just passed Adidas as America's top athletic shoe seller.",
+scene("The Associated Press reported in nineteen eighty-one that sales had grown from twenty-eight point seven million dollars in nineteen seventy-seven to four hundred and fifty-seven point seven million. About sixteen times in four years. Nykee had just passed Adidas as America's top athletic shoe seller.",
       type="table", title="Nike in four years (AP, 1981)",
       header=["", "1977", "Fiscal 1981"],
       rows=[["Sales", "$28.7M", "$457.7M"], ["Net income", "$1.5M", "$25.9M"]],
       col_colors={"1": "muted", "2": "green"})
-scene("Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent. In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
+scene("Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent. In the three months to November, Nykee lost two point two million dollars. About four hundred workers were laid off.",
       type="stat", value=f"−${Q_LOSS_84 / 1e6:.1f}M", label="Nike's loss, Sept–Nov 1984",
       sub="profit down ~30% in fiscal 1984 · ~400 layoffs", color="red")
-scene("In the middle of that slump, Nike bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
+scene("In the middle of that slump, Nykee bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
       type="photo", layout="side", file="assets/photos/air_jordan_1_sneaker.jpg", focus=[0.5, 0.5],
       value="1985", label="the first Air Jordan goes on sale", sub="Jordan signed with Nike in 1984", color="red")
-scene("You may have heard the shoe was banned by the N B A. That was Nike's famous ad. Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+scene("You may have heard the shoe was banned by the N B A. That was Nykee's famous ad. Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nykee model, the Air Ship.",
       type="versus", title="Myth check: the \"banned\" shoe",
       left={"label": "The ad said", "value": "Banned", "sub": "Air Jordan 1", "color": "red"},
       right={"label": "Historians say", "value": "Air Ship", "sub": "most likely (Complex)", "color": "green"},
       verdict="Great marketing. Shaky history.")
-scene("Either way, the bet paid off. Last year, Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue. So what does Nike look like now, and why is it reversing one of its biggest bets?",
+scene("Either way, the bet paid off. Last year, Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nykee revenue. So what does Nykee look like now, and why is it reversing one of its biggest bets?",
       type="donut", title=f"Nike revenue, fiscal 2026 (${REV[2026] / 1e9:.1f}B)",
       segments=[{"label": "Jordan Brand ($7.0B)", "value": JORDAN_26, "color": "red"},
                 {"label": "Everything else", "value": REV[2026] - JORDAN_26, "color": "slate"}],
       center=f"{jordan_share:.0%}", center_sub="Jordan Brand")
 
 # ---------------------------------------------------------------- 6
-scene("Chapter six. Nike today.", type="chapter", n=6, title="Nike today")
-scene("In the year to May twenty twenty-six, Nike's revenue was about forty-six point four billion dollars. Profit was about three point one billion. It employs about seventy-three thousand people.",
+scene("Chapter six. Nykee today.", type="chapter", n=6, title="Nike today")
+scene("In the year to May twenty twenty-six, Nykee's revenue was about forty-six point four billion dollars. Profit was about three point one billion. It employs about seventy-three thousand people.",
       type="stat_grid", title="Nike, fiscal 2026",
       items=[{"value": f"${REV[2026] / 1e9:.1f}B", "label": "revenue", "sub": "year to May 31, 2026", "color": "green"},
              {"value": f"${NET[2026] / 1e9:.1f}B", "label": "net profit", "sub": "after tax", "color": "gold"},
              {"value": f"{EMP_26 // 1000}K", "label": "employees", "sub": "approx.", "color": "blue"}])
-scene("But that profit is down about forty-five percent from two years earlier, when Nike earned five point seven billion. Sales fell too, from about fifty-one point four billion.",
+scene("But that profit is down about forty-five percent from two years earlier, when Nykee earned five point seven billion. Sales fell too, from about fifty-one point four billion.",
       type="columns", title="Nike net profit by fiscal year", highlight=2, color="blue",
       items=[{"label": f"FY{y}", "value": v, "display": f"${v / 1e9:.1f}B"} for y, v in NET.items()],
       note="Revenue: $51.4B → $46.3B → $46.4B · Source: Nike 10-K, fiscal 2026")
-scene("Part of the story is a strategy swing. In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app, and less through other retailers.",
+scene("Part of the story is a strategy swing. In twenty seventeen, Nykee announced a push to sell directly to customers, through its own stores and app, and less through other retailers.",
       type="photo", layout="full", file="assets/photos/nike_store_canada.jpg", focus=[0.5, 0.45],
       value="Direct", label="Nike's own stores and app, from 2017", color="green")
-scene("Direct sales grew from twenty-eight percent of Nike brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four. Since then, they've slipped back to thirty-nine percent.",
+scene("Direct sales grew from twenty-eight percent of Nykee brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four. Since then, they've slipped back to thirty-nine percent.",
       type="share", title="Nike Direct, share of NIKE Brand revenue (10-K)",
       rows=[{"label": "Fiscal 2017", "share": direct_share[2017], "color": "blue", "dp": 0},
             {"label": "Fiscal 2024", "share": direct_share[2024], "color": "green", "dp": 0},
             {"label": "Fiscal 2026", "share": direct_share[2026], "color": "gold", "dp": 0}])
-scene("Nike's latest annual report says it's turning its own online store back into a full-price shop, and reinvesting in wholesale, selling through partner stores again. Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
+scene("Nykee's latest annual report says it's turning its own online store back into a full-price shop, and reinvesting in wholesale, selling through partner stores again. Last year, wholesale sales rose six percent, while Nykee Direct fell six percent.",
       type="hbars", title="NIKE Brand sales by channel, fiscal 2026",
       items=[{"label": "Wholesale", "value": WHOLE_26, "display": f"${WHOLE_26 / 1e9:.1f}B · +6%", "color": "green"},
              {"label": "Nike Direct", "value": DIRECT_26, "display": f"${DIRECT_26 / 1e9:.1f}B · −6%", "color": "red"}])
-scene("Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nike's Class A shares. So, after more than sixty years of Nike, what can you actually use?",
+scene("Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nykee's Class A shares. So, after more than sixty years of Nykee, what can you actually use?",
       type="photo", layout="side", file="assets/photos/nike_campus_building.jpg", focus=[0.5, 0.5],
       value=f"{SWOOSH_LLC_A:.0%}", label="of Class A shares held by Swoosh, LLC", sub="formed by Knight · Nike 10-K, 2026", color="gold")
 
 # ---------------------------------------------------------------- 7
 scene("Chapter seven. Three lessons.", type="chapter", n=7, title="Three lessons")
-scene("Lesson one: growth eats cash. Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet. If your side business or your household is growing, plan the cash before the growth, not after.",
+scene("Lesson one: growth eats cash. Even today, Nykee has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet. If your side business or your household is growing, plan the cash before the growth, not after.",
       type="equation", title="Lesson 1: Growth eats cash",
       lines=[{"text": "$7.5B inventory + $5.9B owed by stores", "color": "muted", "size": 72},
              {"text": f"= ${tied_up / 1e9:.1f}B waiting to become cash", "color": "gold", "size": 96},
@@ -298,7 +298,7 @@ scene("Lesson two: a brand is earned, not bought. The Swoosh cost thirty-five do
 scene("Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it. If all your income comes from one employer or one client, start building a second source, even a small one.",
       type="bullets", title="Lesson 3: Don't depend on one source", color="gold",
       items=["Blue Ribbon: one supplier, nearly died", "You: one employer or one client?", "Build a second source, even a small one"])
-scene("And a fair warning about hindsight. Plenty of companies took the same risks and failed. Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers. Not one genius. A team.",
+scene("And a fair warning about hindsight. Plenty of companies took the same risks and failed. Nykee survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers. Not one genius. A team.",
       type="photo", layout="full", file="assets/photos/nike_world_campus_sign.jpg", focus=[0.5, 0.4],
       value="Not one genius. A team.", label="Knight · Bowerman · Davidson · Nissho Iwai · thousands more", color="gold")
 scene("If you learned something, subscribe. We break down how money and business really work, every week.",
@@ -320,7 +320,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 for p in photos:
     assert os.path.exists(os.path.join(ROOT, p)) and os.path.exists(os.path.join(ROOT, p[:-4] + ".json")), p
 # retention: payoff number inside the first ~10 s, and the intro (before chapter 1) under ~60 s of speech
-assert S[0]["say"].startswith("Last year, Nike sold about forty-six billion dollars")
+assert S[0]["say"].startswith("Last year, Nykee sold about forty-six billion dollars")
 intro_words = sum(len(x["say"].split()) for x in S[:next(i for i, x in enumerate(S) if x["visual"]["type"] == "chapter")])
 assert intro_words <= 150, intro_words
 LOOPS = ["That was about to become a problem.", "That idea started in a kitchen.",
@@ -366,7 +366,7 @@ DESCRIPTION = (
 spec = {
     "id": "L015_nike", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
     "badge": "FOUNDER STORY",
-    "caption_fix": {"Ee-wai": "Iwai"},
+    "caption_fix": {"Ee-wai": "Iwai", "Nykee": "Nike"},
     "disclaimer": "Figures: Nike 10-K filings & cited reports · for education, not investment advice",
     "title": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
     "intro_chapter": "From a car trunk to $46B",

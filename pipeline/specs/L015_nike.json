@@ -6,7 +6,8 @@
  "gap": 0.35,
  "badge": "FOUNDER STORY",
  "caption_fix": {
-  "Ee-wai": "Iwai"
+  "Ee-wai": "Iwai",
+  "Nykee": "Nike"
  },
  "disclaimer": "Figures: Nike 10-K filings & cited reports · for education, not investment advice",
  "title": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
@@ -67,7 +68,7 @@
  },
  "scenes": [
   {
-   "say": "Last year, Nike sold about forty-six billion dollars' worth of shoes, clothes and gear. It started with one man selling Japanese running shoes out of his car.",
+   "say": "Last year, Nykee sold about forty-six billion dollars' worth of shoes, clothes and gear. It started with one man selling Japanese running shoes out of his car.",
    "visual": {
     "type": "count",
     "to": 46.398,
@@ -80,7 +81,7 @@
    }
   },
   {
-   "say": "And that famous Swoosh logo? A design student sent Nike an invoice for thirty-five dollars.",
+   "say": "And that famous Swoosh logo? A design student sent Nykee an invoice for thirty-five dollars.",
    "visual": {
     "type": "photo",
     "layout": "full",
@@ -95,7 +96,7 @@
    }
   },
   {
-   "say": "Using Nike's own filings and Phil Knight's memoir, Shoe Dog, we'll follow the whole climb: a coach with a waffle iron, a breakup with its only supplier, a bank that gave up on it, and a bet on a rookie named Michael Jordan.",
+   "say": "Using Nykee's own filings and Phil Knight's memoir, Shoe Dog, we'll follow the whole climb: a coach with a waffle iron, a breakup with its only supplier, a bank that gave up on it, and a bet on a rookie named Michael Jordan.",
    "visual": {
     "type": "timeline",
     "title": "Phil Knight's Nike",
@@ -260,7 +261,7 @@
    }
   },
   {
-   "say": "So Knight lined up his own factories. Nike's archive says the first shoe with its new logo was made in Mexico. And it wasn't a running shoe. It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
+   "say": "So Knight lined up his own factories. Nykee's archive says the first shoe with its new logo was made in Mexico. And it wasn't a running shoe. It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
    "visual": {
     "type": "stat",
     "value": "$16.95",
@@ -270,7 +271,7 @@
    }
   },
   {
-   "say": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State. She sent an invoice for thirty-five dollars. Knight's verdict, as Nike tells it: I don't love it, but it will grow on me.",
+   "say": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State. She sent an invoice for thirty-five dollars. Knight's verdict, as Nykee tells it: I don't love it, but it will grow on me.",
    "visual": {
     "type": "quote",
     "text": "\"Well, I don't love it,\nbut it will grow on me.\"",
@@ -280,7 +281,7 @@
    }
   },
   {
-   "say": "The brand was named Nike, after the Greek goddess of victory. And Davidson wasn't forgotten: in nineteen eighty-three, Nike gave her a gold Swoosh ring and company shares, according to many later reports.",
+   "say": "The brand was named Nykee, after the Greek goddess of victory. And Davidson wasn't forgotten: in nineteen eighty-three, Nykee gave her a gold Swoosh ring and company shares, according to many later reports.",
    "visual": {
     "type": "stat_grid",
     "title": "The brand, 1971",
@@ -307,7 +308,7 @@
    }
   },
   {
-   "say": "The breakup ended in court. Knight sued Onitsuka in nineteen seventy-three. After a ten-day trial in nineteen seventy-four, the judge sided with him, and K G W reports a settlement of about four hundred thousand dollars. Now Nike was free. But it needed a shoe nobody else had. That idea started in a kitchen.",
+   "say": "The breakup ended in court. Knight sued Onitsuka in nineteen seventy-three. After a ten-day trial in nineteen seventy-four, the judge sided with him, and K G W reports a settlement of about four hundred thousand dollars. Now Nykee was free. But it needed a shoe nobody else had. That idea started in a kitchen.",
    "visual": {
     "type": "timeline",
     "title": "Breaking up with the only supplier",
@@ -358,7 +359,7 @@
    }
   },
   {
-   "say": "The iron glued shut. Nike's own history says it ruined the couple's wedding present. But the idea worked: a sole covered in little square studs.",
+   "say": "The iron glued shut. Nykee's own history says it ruined the couple's wedding present. But the idea worked: a sole covered in little square studs.",
    "visual": {
     "type": "equation",
     "title": "Bowerman's kitchen, 1971",
@@ -382,7 +383,7 @@
    }
   },
   {
-   "say": "Runners wore early versions, nicknamed the Moon Shoe, at the U S Olympic trials in nineteen seventy-two. Bowerman filed a patent that August, granted in February nineteen seventy-four. And in nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
+   "say": "Runners wore early versions, nicknamed the Moon Shoe, at the U S Olympic trials in nineteen seventy-two. Bowerman filed a patent that August, granted in February nineteen seventy-four. And in nineteen seventy-five came the Waffle Trainer, which Nykee calls its first blockbuster.",
    "visual": {
     "type": "timeline",
     "title": "From kitchen to product",
@@ -408,7 +409,7 @@
    }
   },
   {
-   "say": "Sales took off. Nike's own products brought in about two million dollars in nineteen seventy-two. About five million in seventy-four. Fourteen million in seventy-six. And twenty-eight point seven million in seventy-seven.",
+   "say": "Sales took off. Nykee's own products brought in about two million dollars in nineteen seventy-two. About five million in seventy-four. Fourteen million in seventy-six. And twenty-eight point seven million in seventy-seven.",
    "visual": {
     "type": "columns",
     "title": "Blue Ribbon / Nike sales",
@@ -549,7 +550,7 @@
    }
   },
   {
-   "say": "Borrowing kept Nike alive. But the lasting fix for a cash-hungry company is different. You sell a piece of it.",
+   "say": "Borrowing kept Nykee alive. But the lasting fix for a cash-hungry company is different. You sell a piece of it.",
    "visual": {
     "type": "equation",
     "lines": [
@@ -580,7 +581,7 @@
    }
   },
   {
-   "say": "On December second, nineteen eighty, Nike went public, offering two million shares. Knight kept control with two classes of stock. To this day, Class A shareholders elect three quarters of Nike's board.",
+   "say": "On December second, nineteen eighty, Nykee went public, offering two million shares. Knight kept control with two classes of stock. To this day, Class A shareholders elect three quarters of Nykee's board.",
    "visual": {
     "type": "stat_grid",
     "title": "Nike goes public",
@@ -607,7 +608,7 @@
    }
   },
   {
-   "say": "The Associated Press reported in nineteen eighty-one that sales had grown from twenty-eight point seven million dollars in nineteen seventy-seven to four hundred and fifty-seven point seven million. About sixteen times in four years. Nike had just passed Adidas as America's top athletic shoe seller.",
+   "say": "The Associated Press reported in nineteen eighty-one that sales had grown from twenty-eight point seven million dollars in nineteen seventy-seven to four hundred and fifty-seven point seven million. About sixteen times in four years. Nykee had just passed Adidas as America's top athletic shoe seller.",
    "visual": {
     "type": "table",
     "title": "Nike in four years (AP, 1981)",
@@ -635,7 +636,7 @@
    }
   },
   {
-   "say": "Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent. In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
+   "say": "Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent. In the three months to November, Nykee lost two point two million dollars. About four hundred workers were laid off.",
    "visual": {
     "type": "stat",
     "value": "−$2.2M",
@@ -645,7 +646,7 @@
    }
   },
   {
-   "say": "In the middle of that slump, Nike bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
+   "say": "In the middle of that slump, Nykee bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
    "visual": {
     "type": "photo",
     "layout": "side",
@@ -661,7 +662,7 @@
    }
   },
   {
-   "say": "You may have heard the shoe was banned by the N B A. That was Nike's famous ad. Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+   "say": "You may have heard the shoe was banned by the N B A. That was Nykee's famous ad. Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nykee model, the Air Ship.",
    "visual": {
     "type": "versus",
     "title": "Myth check: the \"banned\" shoe",
@@ -681,7 +682,7 @@
    }
   },
   {
-   "say": "Either way, the bet paid off. Last year, Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue. So what does Nike look like now, and why is it reversing one of its biggest bets?",
+   "say": "Either way, the bet paid off. Last year, Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nykee revenue. So what does Nykee look like now, and why is it reversing one of its biggest bets?",
    "visual": {
     "type": "donut",
     "title": "Nike revenue, fiscal 2026 ($46.4B)",
@@ -702,7 +703,7 @@
    }
   },
   {
-   "say": "Chapter six. Nike today.",
+   "say": "Chapter six. Nykee today.",
    "visual": {
     "type": "chapter",
     "n": 6,
@@ -710,7 +711,7 @@
    }
   },
   {
-   "say": "In the year to May twenty twenty-six, Nike's revenue was about forty-six point four billion dollars. Profit was about three point one billion. It employs about seventy-three thousand people.",
+   "say": "In the year to May twenty twenty-six, Nykee's revenue was about forty-six point four billion dollars. Profit was about three point one billion. It employs about seventy-three thousand people.",
    "visual": {
     "type": "stat_grid",
     "title": "Nike, fiscal 2026",
@@ -737,7 +738,7 @@
    }
   },
   {
-   "say": "But that profit is down about forty-five percent from two years earlier, when Nike earned five point seven billion. Sales fell too, from about fifty-one point four billion.",
+   "say": "But that profit is down about forty-five percent from two years earlier, when Nykee earned five point seven billion. Sales fell too, from about fifty-one point four billion.",
    "visual": {
     "type": "columns",
     "title": "Nike net profit by fiscal year",
@@ -764,7 +765,7 @@
    }
   },
   {
-   "say": "Part of the story is a strategy swing. In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app, and less through other retailers.",
+   "say": "Part of the story is a strategy swing. In twenty seventeen, Nykee announced a push to sell directly to customers, through its own stores and app, and less through other retailers.",
    "visual": {
     "type": "photo",
     "layout": "full",
@@ -779,7 +780,7 @@
    }
   },
   {
-   "say": "Direct sales grew from twenty-eight percent of Nike brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four. Since then, they've slipped back to thirty-nine percent.",
+   "say": "Direct sales grew from twenty-eight percent of Nykee brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four. Since then, they've slipped back to thirty-nine percent.",
    "visual": {
     "type": "share",
     "title": "Nike Direct, share of NIKE Brand revenue (10-K)",
@@ -806,7 +807,7 @@
    }
   },
   {
-   "say": "Nike's latest annual report says it's turning its own online store back into a full-price shop, and reinvesting in wholesale, selling through partner stores again. Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
+   "say": "Nykee's latest annual report says it's turning its own online store back into a full-price shop, and reinvesting in wholesale, selling through partner stores again. Last year, wholesale sales rose six percent, while Nykee Direct fell six percent.",
    "visual": {
     "type": "hbars",
     "title": "NIKE Brand sales by channel, fiscal 2026",
@@ -827,7 +828,7 @@
    }
   },
   {
-   "say": "Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nike's Class A shares. So, after more than sixty years of Nike, what can you actually use?",
+   "say": "Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nykee's Class A shares. So, after more than sixty years of Nykee, what can you actually use?",
    "visual": {
     "type": "photo",
     "layout": "side",
@@ -851,7 +852,7 @@
    }
   },
   {
-   "say": "Lesson one: growth eats cash. Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet. If your side business or your household is growing, plan the cash before the growth, not after.",
+   "say": "Lesson one: growth eats cash. Even today, Nykee has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet. If your side business or your household is growing, plan the cash before the growth, not after.",
    "visual": {
     "type": "equation",
     "title": "Lesson 1: Growth eats cash",
@@ -908,7 +909,7 @@
    }
   },
   {
-   "say": "And a fair warning about hindsight. Plenty of companies took the same risks and failed. Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers. Not one genius. A team.",
+   "say": "And a fair warning about hindsight. Plenty of companies took the same risks and failed. Nykee survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers. Not one genius. A team.",
    "visual": {
     "type": "photo",
     "layout": "full",
