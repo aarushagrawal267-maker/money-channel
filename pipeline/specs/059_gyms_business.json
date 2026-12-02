@@ -1,0 +1,221 @@
+{
+ "id": "059_gyms_business",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "BUSINESS BREAKDOWN",
+ "disclaimer": "Sources: Planet Fitness 2025 10-K; DellaVigna & Malmendier (2006)",
+ "title": "How Does Planet Fitness Make Money? 7,000 Members a Gym",
+ "description": "How do gyms make money? Planet Fitness ended 2025 with about 20.8 million members in 2,896 clubs, roughly 7,000 members per club, in clubs that are typically 20,000 square feet. It works because members never all show up at once. A famous study found monthly gym members paid over $17 per visit when a 10-visit pass cost $10, and 80% would have saved by paying per visit. Here's the simple math to check your own membership.\n\nMembers per club = 20.8M / 2,896 (average; real clubs vary). The study (DellaVigna & Malmendier, American Economic Review, 2006) tracked 7,752 members of three U.S. health clubs from 1997 to 2001 on plans of over $70 a month; it is not about Planet Fitness. Planet Fitness 2025 revenue: $546M from its own clubs, $468M from its franchise segment (royalties and fees) and $310M from selling equipment.\n\nSources: Planet Fitness, Inc. Form 10-K for 2025 (filed Feb 25, 2026); Stefano DellaVigna and Ulrike Malmendier, Paying Not to Go to the Gym, American Economic Review 96(3), 2006.\n\nFor education only. Not financial advice.\n\n#gym #planetfitness #business #personalfinance #money",
+ "tags": [
+  "how do gyms make money",
+  "planet fitness business model",
+  "how planet fitness makes money",
+  "gym membership",
+  "paying not to go to the gym",
+  "gym membership worth it",
+  "business breakdown",
+  "personal finance",
+  "subscriptions"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo gana dinero Planet Fitness? 7.000 socios por gimnasio",
+   "summary": "Planet Fitness tiene unos 20,8 millones de socios en 2.896 gimnasios: unos 7.000 por club. Un estudio famoso halló que los socios mensuales pagaban más de 17 dólares por visita."
+  },
+  "pt": {
+   "title": "Como a Planet Fitness ganha dinheiro? 7 mil sócios por academia",
+   "summary": "A Planet Fitness tem cerca de 20,8 milhões de membros em 2.896 academias: uns 7 mil por unidade. Um estudo famoso mostrou que mensalistas pagavam mais de US$ 17 por visita."
+  },
+  "hi": {
+   "title": "Planet Fitness पैसे कैसे कमाता है? हर जिम में 7,000 मेंबर",
+   "summary": "Planet Fitness के 2,896 जिम में करीब 2.08 करोड़ मेंबर हैं, यानी हर जिम में लगभग 7,000। एक मशहूर स्टडी में मासिक मेंबर हर विज़िट के 17 डॉलर से ज़्यादा चुका रहे थे।"
+  },
+  "id": {
+   "title": "Bagaimana Planet Fitness Cari Uang? 7.000 Anggota per Gym",
+   "summary": "Planet Fitness punya sekitar 20,8 juta anggota di 2.896 gym: sekitar 7.000 per gym. Sebuah studi terkenal menemukan anggota bulanan membayar lebih dari 17 dolar per kunjungan."
+  },
+  "de": {
+   "title": "Wie verdient Planet Fitness Geld? 7.000 Mitglieder pro Studio",
+   "summary": "Planet Fitness hat rund 20,8 Millionen Mitglieder in 2.896 Studios, etwa 7.000 pro Studio. Eine bekannte Studie zeigt: Monatsmitglieder zahlten über 17 Dollar pro Besuch."
+  },
+  "fr": {
+   "title": "Comment Planet Fitness gagne de l'argent ? 7 000 membres par salle",
+   "summary": "Planet Fitness compte environ 20,8 millions de membres dans 2 896 salles, soit 7 000 par salle. Une étude célèbre montre que les abonnés mensuels payaient plus de 17 dollars par visite."
+  }
+ },
+ "thumbnail": {
+  "big": "7,182",
+  "line": "Members per gym",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/planet_fitness_storefront.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "About seven thousand members per Planet Fitness. How do they all fit?",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/planet_fitness_storefront.jpg",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "value": "7,182",
+    "label": "members per club, end of 2025 (average)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Twenty point eight million members, nearly twenty nine hundred clubs.",
+   "visual": {
+    "type": "equation",
+    "title": "Planet Fitness, end of 2025",
+    "lines": [
+     {
+      "text": "20.8M members",
+      "color": "text",
+      "size": 100
+     },
+     {
+      "text": "÷ 2,896 clubs",
+      "color": "text",
+      "size": 100
+     },
+     {
+      "text": "≈ 7,182 each",
+      "color": "gold",
+      "size": 120
+     }
+    ]
+   }
+  },
+  {
+   "say": "Each club is typically twenty thousand square feet.",
+   "visual": {
+    "type": "stat",
+    "value": "20,000",
+    "label": "square feet: a typical club",
+    "sub": "Planet Fitness 10-K",
+    "color": "blue"
+   }
+  },
+  {
+   "say": "It works because they never all show up at once.",
+   "visual": {
+    "type": "pair",
+    "title": "The gym's math",
+    "left": {
+     "label": "Members",
+     "sub": "thousands",
+     "color": "slate"
+    },
+    "right": {
+     "label": "In the gym",
+     "sub": "a fraction",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "The catch: a famous study tracked real visits at three American gyms.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/gym_empty_machines.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "label": "7,752 members, 3 U.S. gyms, 1997–2001"
+   }
+  },
+  {
+   "say": "Monthly members paid over seventeen dollars a visit. A ten-visit pass: ten.",
+   "visual": {
+    "type": "compare",
+    "title": "Cost per visit (study)",
+    "format": "usd",
+    "left": {
+     "label": "Monthly plan",
+     "value": 17.27,
+     "color": "red"
+    },
+    "right": {
+     "label": "10-visit pass",
+     "value": 10,
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Eighty percent would've saved just paying per visit.",
+   "visual": {
+    "type": "stat",
+    "value": "80%",
+    "label": "would have saved paying per visit",
+    "sub": "DellaVigna & Malmendier, 2006",
+    "color": "red"
+   }
+  },
+  {
+   "say": "It also earns royalties and equipment sales from franchise owners.",
+   "visual": {
+    "type": "bars",
+    "title": "Planet Fitness revenue, 2025",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Own gyms",
+      "value": 546000000.0,
+      "color": "blue"
+     },
+     {
+      "label": "Franchise",
+      "value": 468000000.0,
+      "color": "green"
+     },
+     {
+      "label": "Equipment",
+      "value": 310000000.0,
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The lesson: fee divided by visits is your real price.",
+   "visual": {
+    "type": "equation",
+    "title": "The lesson",
+    "lines": [
+     {
+      "text": "Monthly fee ÷ visits",
+      "color": "text",
+      "size": 90
+     },
+     {
+      "text": "= your real price",
+      "color": "gold",
+      "size": 110
+     }
+    ]
+   }
+  },
+  {
+   "say": "Paying more than a day pass? Then you're how seven thousand fit.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Fee ÷ visits.",
+     "Check yours."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

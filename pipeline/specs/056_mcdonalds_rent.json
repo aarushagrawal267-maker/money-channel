@@ -1,0 +1,197 @@
+{
+ "id": "056_mcdonalds_rent",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "BUSINESS BREAKDOWN",
+ "disclaimer": "Source: McDonald's 2025 Form 10-K · see description",
+ "title": "Is McDonald's a Real Estate Company? $10.4B in Rent",
+ "description": "Is McDonald's really a real estate company? In 2025 its franchisees paid McDonald's $10.4 billion in rent, far more than the $6.0 billion they paid in royalties, and almost 40% of all McDonald's revenue. Rent alone was bigger than the $9.7 billion in sales from the restaurants McDonald's runs itself, and franchised restaurants produced about 91% of its restaurant margins. Here's how the landlord model works.\n\nFigures for calendar 2025. Under a conventional franchise, McDonald's generally owns or holds a long-term lease on the land and building; in its consolidated markets it owned about 56% of the land and 80% of the buildings. Restaurant margins = franchised revenues minus occupancy costs ($13.9B) vs. company-operated sales minus restaurant expenses ($1.4B), as defined by McDonald's.\n\nSources: McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026): Franchise Arrangements note, Restaurant margins, Description of the Business; McDonald's Q4 and full year 2025 results release (Feb 11, 2026).\n\nFor education only. Not investment advice.\n\n#mcdonalds #business #realestate #franchise #howcompaniesmakemoney",
+ "tags": [
+  "mcdonalds real estate",
+  "is mcdonalds a real estate company",
+  "how mcdonalds makes money",
+  "mcdonalds franchise",
+  "mcdonalds rent",
+  "franchise business model",
+  "business breakdown",
+  "real estate business",
+  "business explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿McDonald's es una inmobiliaria? $10.400M en alquiler",
+   "summary": "En 2025, los franquiciados pagaron a McDonald's 10.400 millones de dólares de alquiler, mucho más que los 6.000 millones en regalías. Así funciona su negocio de propietario."
+  },
+  "pt": {
+   "title": "McDonald's é imobiliária? US$ 10,4 bi em aluguel",
+   "summary": "Em 2025, os franqueados pagaram ao McDonald's US$ 10,4 bilhões de aluguel, bem mais que os US$ 6 bilhões em royalties. Veja como funciona o modelo de senhorio."
+  },
+  "hi": {
+   "title": "क्या McDonald's असल में रियल एस्टेट कंपनी है?",
+   "summary": "2025 में फ्रैंचाइज़ी मालिकों ने McDonald's को 10.4 अरब डॉलर किराया दिया, जो 6 अरब डॉलर की रॉयल्टी से कहीं ज़्यादा है। समझिए मकान-मालिक वाला यह बिज़नेस मॉडल।"
+  },
+  "id": {
+   "title": "Apakah McDonald's Perusahaan Properti? $10,4 M Sewa",
+   "summary": "Pada 2025, pewaralaba membayar McDonald's 10,4 miliar dolar untuk sewa, jauh di atas 6 miliar dolar royalti. Begini cara kerja model bisnis pemilik properti ini."
+  },
+  "de": {
+   "title": "Ist McDonald's ein Immobilienkonzern? 10,4 Mrd. $ Miete",
+   "summary": "2025 zahlten Franchisenehmer McDonald's 10,4 Milliarden Dollar Miete, deutlich mehr als 6 Milliarden an Lizenzgebühren. So funktioniert das Vermieter-Modell."
+  },
+  "fr": {
+   "title": "McDonald's, une société immobilière ? 10,4 Md$ de loyers",
+   "summary": "En 2025, les franchisés ont versé à McDonald's 10,4 milliards de dollars de loyers, bien plus que 6 milliards de redevances. Voici comment fonctionne ce modèle de propriétaire."
+  }
+ },
+ "thumbnail": {
+  "big": "$10.4B",
+  "line": "Paid in rent",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/mcdonalds_restaurant_exterior.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "McDonald's made over ten billion dollars from rent in one year. Why?",
+   "visual": {
+    "type": "stat",
+    "value": "$10.4B",
+    "label": "rent paid to McDonald's in 2025",
+    "sub": "by its franchisees (10-K)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Roughly ninety five percent of its restaurants are franchised.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_restaurant_exterior.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "value": "95%",
+    "label": "of 45,356 restaurants are franchised",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "They paid ten point four billion in rent, just six billion in royalties.",
+   "visual": {
+    "type": "bars",
+    "title": "Paid by franchisees, 2025",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Rent",
+      "value": 10442000000.0,
+      "color": "gold"
+     },
+     {
+      "label": "Royalties",
+      "value": 6018000000.0,
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Rent is bigger because McDonald's usually controls the property.",
+   "visual": {
+    "type": "pair",
+    "title": "Who owns what",
+    "left": {
+     "label": "Property",
+     "sub": "McDonald's",
+     "color": "gold"
+    },
+    "right": {
+     "label": "Kitchen",
+     "sub": "the franchisee",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "In its core markets, it owns about half the land and most buildings.",
+   "visual": {
+    "type": "equation",
+    "title": "Owned by McDonald's*",
+    "lines": [
+     {
+      "text": "Land: 56%",
+      "color": "text",
+      "size": 110
+     },
+     {
+      "text": "Buildings: 80%",
+      "color": "gold",
+      "size": 110
+     },
+     {
+      "text": "*consolidated markets, end 2025",
+      "color": "muted",
+      "size": 40
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the twist: rent beats the sales of every restaurant McDonald's runs itself.",
+   "visual": {
+    "type": "compare",
+    "title": "McDonald's, 2025",
+    "format": "usd",
+    "left": {
+     "label": "Rent collected",
+     "value": 10442000000.0,
+     "color": "gold"
+    },
+    "right": {
+     "label": "Own stores' sales",
+     "value": 9690000000.0,
+     "color": "slate"
+    }
+   }
+  },
+  {
+   "say": "And franchised restaurants produced about ninety one percent of its restaurant margins.",
+   "visual": {
+    "type": "stat",
+    "value": "91%",
+    "label": "of restaurant margins: franchised",
+    "sub": "$13.9B vs $1.4B, 2025",
+    "color": "green"
+   }
+  },
+  {
+   "say": "The lesson: judge a company by how it gets paid.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_counter_customers.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "label": "What it sells ≠ how it's paid"
+   }
+  },
+  {
+   "say": "Burger company or landlord? The answer is in the rent.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Burgers sell.",
+     "Rent pays."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

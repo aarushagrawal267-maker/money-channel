@@ -1,0 +1,199 @@
+{
+ "id": "061_extended_warranty",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "MONEY TRAP",
+ "disclaimer": "Sources: Abito & Salant (2019), Consumer Reports, FTC · see description",
+ "title": "Are Extended Warranties Worth It? Why Stores Push Them",
+ "description": "Are extended warranties worth it? Usually not, and stores push them because they are so profitable. One study of a big U.S. electronics chain estimated profit margins on TV warranties as high as 62% to 73%: warranties added about 24% to the price, TVs broke only 5-8% of the time, and buyers acted as if a 5% risk were 13%, more than twice as high. Here's what to do instead.\n\nThe study used about 45,000 sales from 1998-2004, so today's margins may differ; retailers don't publish them. Consumer Reports (Nov 2026) puts the average extended warranty at $126 for large appliances and $21 for small ones. The FTC notes the manufacturer's warranty may already cover the same repairs, and some credit cards add warranty coverage; check your card's terms. Exceptions exist, such as accident cover for a laptop you travel with.\n\nSources: J.M. Abito and Y. Salant, The Effect of Product Misperception on Economic Outcomes: Evidence from the Extended Warranty Market, Review of Economic Studies 86(6), 2019 (summary: Kellogg Insight, Oct 3, 2019); Consumer Reports, 3 questions to ask before opting for an extended warranty (Nov 27, 2026); FTC consumer advice, Warranties.\n\nFor education only. Not financial advice.\n\n#extendedwarranty #moneytips #personalfinance #shopping #savemoney",
+ "tags": [
+  "are extended warranties worth it",
+  "extended warranty",
+  "should i buy extended warranty",
+  "protection plan worth it",
+  "best buy protection plan",
+  "money traps",
+  "personal finance",
+  "save money",
+  "consumer tips"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Vale la pena la garantía extendida? Por qué la venden",
+   "summary": "Un estudio estimó márgenes de hasta el 73% en garantías extendidas de televisores. Los clientes creían que el riesgo de avería era de 13% cuando era de 5%. Qué hacer en su lugar."
+  },
+  "pt": {
+   "title": "Garantia estendida vale a pena? Por que as lojas empurram",
+   "summary": "Um estudo estimou margens de até 73% em garantias estendidas de TVs. Os clientes agiam como se o risco de defeito fosse 13%, quando era 5%. O que fazer em vez disso."
+  },
+  "hi": {
+   "title": "क्या एक्सटेंडेड वारंटी लेना सही है? दुकानें क्यों बेचती हैं",
+   "summary": "एक स्टडी के मुताबिक़ TV की एक्सटेंडेड वारंटी पर मुनाफ़ा 73% तक था। ख़रीदार 5% ख़राबी के जोखिम को 13% मानकर चलते थे। इसकी जगह क्या करें, जानिए।"
+  },
+  "id": {
+   "title": "Apakah Garansi Tambahan Layak? Kenapa Toko Menawarkannya",
+   "summary": "Sebuah studi memperkirakan margin garansi tambahan TV hingga 73%. Pembeli menganggap risiko rusak 13% padahal hanya 5%. Ini yang sebaiknya dilakukan."
+  },
+  "de": {
+   "title": "Lohnt sich eine Garantieverlängerung? Warum Händler drängen",
+   "summary": "Eine Studie schätzt die Gewinnmarge bei TV-Garantieverlängerungen auf bis zu 73 %. Käufer handelten, als läge das Ausfallrisiko bei 13 % statt 5 %. Was du stattdessen tun kannst."
+  },
+  "fr": {
+   "title": "L'extension de garantie vaut-elle le coup ? Pourquoi on vous la vend",
+   "summary": "Une étude estime des marges allant jusqu'à 73 % sur les extensions de garantie de téléviseurs. Les acheteurs voyaient un risque de panne de 13 % au lieu de 5 %. Que faire à la place."
+  }
+ },
+ "thumbnail": {
+  "big": "73%",
+  "line": "Profit on warranties",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/tv_remote_hand.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "TV warranties: up to seventy three percent profit. Guess who keeps it?",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/tv_remote_hand.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "73%",
+    "label": "est. profit margin, TV warranties (study)",
+    "color": "red"
+   }
+  },
+  {
+   "say": "One study found warranties added about a quarter to the product's price.",
+   "visual": {
+    "type": "stat",
+    "value": "24%",
+    "label": "warranty price vs product price",
+    "sub": "big U.S. electronics chain, 1998–2004 data",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "A TV with a five percent chance of breaking? Buyers acted like thirteen.",
+   "visual": {
+    "type": "bars",
+    "title": "Chance the TV breaks (%)",
+    "format": "num",
+    "items": [
+     {
+      "label": "Real",
+      "value": 5,
+      "color": "green"
+     },
+     {
+      "label": "Felt like",
+      "value": 13,
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the catch: you're paying for fear, not repairs.",
+   "visual": {
+    "type": "pair",
+    "title": "What you're buying",
+    "left": {
+     "label": "Fear",
+     "sub": "priced high",
+     "color": "red"
+    },
+    "right": {
+     "label": "Repairs",
+     "sub": "rarely needed",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Consumer Reports: big appliance warranties average one hundred twenty six dollars.",
+   "visual": {
+    "type": "compare",
+    "title": "Average warranty cost (CR)",
+    "format": "usd",
+    "left": {
+     "label": "Large appliance",
+     "value": 126,
+     "color": "red"
+    },
+    "right": {
+     "label": "Small appliance",
+     "value": 21,
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "say": "And the maker's own warranty may already cover the same repairs.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/appliance_store_night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "label": "FTC: check the warranty you already have"
+   }
+  },
+  {
+   "say": "The lesson: skip it, and put that money in a repair fund.",
+   "visual": {
+    "type": "equation",
+    "title": "The lesson",
+    "lines": [
+     {
+      "text": "Skip the warranty.",
+      "color": "text",
+      "size": 96
+     },
+     {
+      "text": "Fund your",
+      "color": "gold",
+      "size": 110
+     },
+     {
+      "text": "own repairs.",
+      "color": "gold",
+      "size": 110
+     }
+    ]
+   }
+  },
+  {
+   "say": "Check your credit card too. Some issuers add warranty coverage.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_fanned.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "label": "Some cards add warranty cover: read the terms"
+   }
+  },
+  {
+   "say": "Then that profit stays in your pocket, not the store's.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Skip it.",
+     "Self-insure."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

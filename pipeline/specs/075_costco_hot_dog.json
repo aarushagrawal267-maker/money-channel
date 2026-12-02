@@ -1,0 +1,233 @@
+{
+ "id": "075_costco_hot_dog",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "BUSINESS BREAKDOWN",
+ "disclaimer": "Sources: Costco FY2026 10-K, BLS CPI, news reports · see description",
+ "title": "Why Is the Costco Hot Dog Still $1.50? The Real Reason",
+ "description": "Why is the Costco hot dog and soda combo still $1.50? The price hasn't changed since 1985; adjusted for inflation it would be about $4.50 in 2025 money. The answer is Costco's membership model: membership fees brought in $5.9 billion in fiscal 2026, about half of Costco's $11.7 billion operating profit, from 84.1 million paid members. CEO Ron Vachris said in 2026: \"The hot dog price will not change as long as I'm around.\"\n\nThe Jim Sinegal quote is former CEO Craig Jelinek's recollection, from a 2018 talk reported by 425 Business and others. Costco does not report food court or hot dog profits, and Jelinek has said the price still earns \"a fair return\", so this video does not claim the hot dog loses money. Inflation adjustment uses CPI-U annual averages (1985: 107.6; 2025: 321.9).\n\nSources: Costco Form 10-K for fiscal 2026 (filed Oct 7, 2026); BLS CPI-U (Minneapolis Fed table); NPR (June 3, 2024); The Spokesman-Review (Mar 19, 2026); Axios (May 2, 2026).\n\nFor education only. Not investment advice.\n\n#costco #hotdog #business #inflation #howcompaniesmakemoney",
+ "tags": [
+  "costco hot dog",
+  "costco hot dog price",
+  "why is costco hot dog 1.50",
+  "costco 1.50 hot dog",
+  "costco business model",
+  "costco membership",
+  "loss leader",
+  "business breakdown",
+  "inflation"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Por qué el hot dog de Costco sigue a $1,50?",
+   "summary": "El combo de hot dog y refresco de Costco cuesta 1,50 dólares desde 1985. Con la inflación costaría unos 4,50. La clave: 5.900 millones en cuotas de socios."
+  },
+  "pt": {
+   "title": "Por que o cachorro-quente da Costco ainda custa US$ 1,50?",
+   "summary": "O combo de cachorro-quente e refrigerante da Costco custa US$ 1,50 desde 1985. Com a inflação, custaria cerca de US$ 4,50. O segredo: US$ 5,9 bilhões em anuidades."
+  },
+  "hi": {
+   "title": "Costco का हॉट डॉग आज भी $1.50 का क्यों है?",
+   "summary": "Costco का हॉट डॉग और सोडा कॉम्बो 1985 से 1.50 डॉलर का है। महंगाई के हिसाब से यह करीब 4.50 डॉलर होता। असली वजह: 5.9 अरब डॉलर की मेंबरशिप फ़ीस।"
+  },
+  "id": {
+   "title": "Kenapa Hot Dog Costco Masih $1,50?",
+   "summary": "Paket hot dog dan soda Costco seharga 1,50 dolar sejak 1985. Jika disesuaikan inflasi, harganya sekitar 4,50 dolar. Kuncinya: 5,9 miliar dolar dari biaya keanggotaan."
+  },
+  "de": {
+   "title": "Warum kostet der Costco-Hotdog immer noch 1,50 $?",
+   "summary": "Das Hotdog-und-Getränk-Menü bei Costco kostet seit 1985 1,50 Dollar. Inflationsbereinigt wären es etwa 4,50. Der Grund: 5,9 Milliarden Dollar Mitgliedsbeiträge."
+  },
+  "fr": {
+   "title": "Pourquoi le hot-dog Costco coûte encore 1,50 $ ?",
+   "summary": "Le menu hot-dog et soda de Costco coûte 1,50 dollar depuis 1985. Avec l'inflation, il coûterait environ 4,50. La clé : 5,9 milliards de dollars de cotisations."
+  }
+ },
+ "thumbnail": {
+  "big": "$1.50",
+  "line": "Since 1985",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/costco_food_court_hot_dog_sign.jpg",
+   "focus": [
+    0.75,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Costco's hot dog combo costs a dollar fifty. Since nineteen eighty-five. Why?",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_food_court_hot_dog_sign.jpg",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "value": "$1.50",
+    "label": "hot dog + soda, since 1985",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Adjusted for inflation, that's about four fifty in twenty twenty-five.",
+   "visual": {
+    "type": "line",
+    "title": "$1.50 hot dog vs inflation",
+    "format": "usd",
+    "x": [
+     1985,
+     1990,
+     2000,
+     2010,
+     2025
+    ],
+    "x_label": "CPI-U, BLS",
+    "series": [
+     {
+      "label": "Inflation: $4.49",
+      "values": [
+       1.5,
+       1.82,
+       2.4,
+       3.04,
+       4.49
+      ],
+      "color": "red"
+     },
+     {
+      "label": "Costco: $1.50",
+      "values": [
+       1.5,
+       1.5,
+       1.5,
+       1.5,
+       1.5
+      ],
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ex-CEO Craig Jelinek recalls asking co-founder Jim Sinegal to raise it.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_food_court_menu.jpg",
+    "focus": [
+     0.5,
+     0.25
+    ],
+    "label": "As Craig Jelinek tells it (2018)"
+   }
+  },
+  {
+   "say": "His reported answer: raise it, and I'll kill you. Figure it out.",
+   "visual": {
+    "type": "equation",
+    "title": "Jim Sinegal, as recalled by Jelinek",
+    "lines": [
+     {
+      "text": "“If you raise the",
+      "color": "text",
+      "size": 80
+     },
+     {
+      "text": "effing hot dog,",
+      "color": "text",
+      "size": 80
+     },
+     {
+      "text": "I will kill you.”",
+      "color": "gold",
+      "size": 96
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the catch: the hot dog isn't the real product.",
+   "visual": {
+    "type": "pair",
+    "title": "The catch",
+    "left": {
+     "label": "Hot dog",
+     "sub": "gets you in",
+     "color": "gold"
+    },
+    "right": {
+     "label": "Membership",
+     "sub": "pays the bills",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Membership fees brought in five point nine billion dollars last year.",
+   "visual": {
+    "type": "stat",
+    "value": "$5.9B",
+    "label": "membership fees",
+    "sub": "fiscal 2026 (10-K)",
+    "color": "green"
+   }
+  },
+  {
+   "say": "That's about half of Costco's operating profit, from eighty four million paid members.",
+   "visual": {
+    "type": "bars",
+    "title": "Costco, fiscal 2026",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Op. profit",
+      "value": 11685000000.0,
+      "color": "slate"
+     },
+     {
+      "label": "Fees",
+      "value": 5907000000.0,
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The lesson: when something's cheap on purpose, ask what it's really selling.",
+   "visual": {
+    "type": "equation",
+    "title": "The lesson",
+    "lines": [
+     {
+      "text": "Cheap on purpose?",
+      "color": "text",
+      "size": 100
+     },
+     {
+      "text": "Ask what it's",
+      "color": "gold",
+      "size": 90
+     },
+     {
+      "text": "really selling.",
+      "color": "gold",
+      "size": 90
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here, it's the membership. The hot dog just brings you in.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "$1.50 hot dog.",
+     "$5.9B in fees."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}
