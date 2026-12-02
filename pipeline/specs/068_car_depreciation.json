@@ -1,0 +1,244 @@
+{
+ "id": "068_car_depreciation",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "MONEY MATH",
+ "disclaimer": "Kelley Blue Book averages · real cars vary by model · example",
+ "title": "How Much Value Does a New Car Lose? About $14,000",
+ "description": "How much does a new car depreciate? Using Kelley Blue Book's average depreciation figures, the average new car (about $51,109, Kelley Blue Book, Oct 2026) is worth about 84% after one year and 72% after two: roughly $14,311 gone in two years. The drop is steepest at the start and slows every year, which is why buying slightly used and keeping a car longer usually costs less.\n\nExample: the October 2026 average new-car transaction price of $51,109 with Kelley Blue Book's average value left after each year (84%, 72%, 61%, 52%, 45%). These are averages: some models lose far more, some far less. Not financial advice.\n\nSources: Kelley Blue Book / Cox Automotive, October 2026 Average Transaction Price report (Nov 10, 2026); Kelley Blue Book, Car depreciation (kbb.com/car-depreciation, accessed Dec 2, 2026).\n\n#cars #personalfinance #moneytips #carbuying #depreciation",
+ "tags": [
+  "car depreciation",
+  "how much does a new car depreciate",
+  "new car vs used car",
+  "new car value",
+  "buying a car",
+  "car buying tips",
+  "kelley blue book",
+  "personal finance",
+  "money math"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cuánto valor pierde un auto nuevo? Unos $14.000",
+   "summary": "Con los promedios de Kelley Blue Book, un auto nuevo promedio de 51.109 dólares pierde unos 14.000 en dos años. La caída es más fuerte al principio, por eso comprar seminuevo y conservarlo más tiempo suele costar menos."
+  },
+  "pt": {
+   "title": "Quanto um carro novo desvaloriza? Cerca de US$ 14.000",
+   "summary": "Pelas médias da Kelley Blue Book, um carro novo médio de US$ 51.109 perde cerca de US$ 14.000 em dois anos. A queda é maior no início, por isso comprar seminovo e ficar mais tempo com o carro costuma sair mais barato."
+  },
+  "hi": {
+   "title": "नई कार कितनी वैल्यू खोती है? करीब $14,000",
+   "summary": "Kelley Blue Book के औसत आंकड़ों से, $51,109 की औसत नई कार दो साल में करीब $14,000 की वैल्यू खो देती है। सबसे बड़ी गिरावट शुरू में होती है, इसलिए थोड़ी पुरानी कार लेना और उसे लंबे समय तक रखना अक्सर सस्ता पड़ता है।"
+  },
+  "id": {
+   "title": "Berapa Nilai yang Hilang dari Mobil Baru? Sekitar $14.000",
+   "summary": "Menurut rata-rata Kelley Blue Book, mobil baru seharga 51.109 dolar kehilangan sekitar 14.000 dolar dalam dua tahun. Penurunan terbesar terjadi di awal, jadi membeli mobil bekas muda dan memakainya lebih lama biasanya lebih hemat."
+  },
+  "de": {
+   "title": "Wie viel Wert verliert ein Neuwagen? Rund 14.000 $",
+   "summary": "Nach Durchschnittswerten von Kelley Blue Book verliert ein durchschnittlicher Neuwagen für 51.109 Dollar in zwei Jahren rund 14.000 Dollar. Der Wertverlust ist am Anfang am größten, daher sind junge Gebrauchte und langes Fahren meist günstiger."
+  },
+  "fr": {
+   "title": "Combien perd une voiture neuve ? Environ 14 000 $",
+   "summary": "Selon les moyennes de Kelley Blue Book, une voiture neuve moyenne à 51 109 dollars perd environ 14 000 dollars en deux ans. La baisse est la plus forte au début : acheter un peu d'occasion et la garder longtemps coûte souvent moins cher."
+  }
+ },
+ "thumbnail": {
+  "big": "$14.3K",
+  "line": "Gone in 2 years",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/car_dealership_new_cars.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "A new car sheds fourteen thousand dollars in two years. Here's why.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/car_dealership_new_cars.jpg",
+    "focus": [
+     0.55,
+     0.6
+    ],
+    "value": "-$14.3K",
+    "label": "lost in 2 years, average new car",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The average new car now sells for about fifty-one thousand.",
+   "visual": {
+    "type": "stat",
+    "value": "$51,109",
+    "label": "average new-car price, Oct 2026",
+    "sub": "Kelley Blue Book",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Kelley Blue Book averages: after year one, it keeps about eighty-four percent.",
+   "visual": {
+    "type": "line",
+    "title": "What it's worth (KBB average)",
+    "format": "usd",
+    "x": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "x_label": "years owned",
+    "series": [
+     {
+      "label": "Car's value",
+      "values": [
+       51109,
+       42932,
+       36798,
+       31176,
+       26577,
+       22999
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That's roughly eight thousand dollars gone in twelve months.",
+   "visual": {
+    "type": "equation",
+    "title": "Year one",
+    "lines": [
+     {
+      "text": "$51,109 × 84%",
+      "color": "text",
+      "size": 96
+     },
+     {
+      "text": "= $42,932",
+      "color": "muted",
+      "size": 96
+     },
+     {
+      "text": "−$8,177",
+      "color": "red",
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "say": "After two years: about seventy-two percent. Fourteen thousand gone.",
+   "visual": {
+    "type": "compare",
+    "title": "After 2 years",
+    "format": "usd",
+    "left": {
+     "label": "You paid",
+     "value": 51109,
+     "color": "slate"
+    },
+    "right": {
+     "label": "It's worth",
+     "value": 36798,
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "But here's the catch: the biggest drop comes first.",
+   "visual": {
+    "type": "pair",
+    "title": "The catch",
+    "left": {
+     "label": "Early years",
+     "sub": "steepest drop",
+     "color": "red"
+    },
+    "right": {
+     "label": "Later years",
+     "sub": "smaller drops",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Year one costs about eight thousand. Year five, about thirty-six hundred.",
+   "visual": {
+    "type": "bars",
+    "title": "Value lost in that year",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Year 1",
+      "value": 8177,
+      "color": "red"
+     },
+     {
+      "label": "Year 3",
+      "value": 5622,
+      "color": "gold"
+     },
+     {
+      "label": "Year 5",
+      "value": 3578,
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the first owner pays for the steepest part.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/car_showroom_interior.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "-28%",
+    "label": "value lost in the first 2 years",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The lesson: buy two or three years old, then keep it longer.",
+   "visual": {
+    "type": "equation",
+    "title": "The lesson",
+    "lines": [
+     {
+      "text": "Buy 2–3 years old.",
+      "color": "text",
+      "size": 96
+     },
+     {
+      "text": "Keep it longer.",
+      "color": "gold",
+      "size": 110
+     }
+    ]
+   }
+  },
+  {
+   "say": "Let someone else pay for those first two years.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Skip the",
+     "steepest drop."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "069_payday_loans",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "MONEY TRAP",
+ "disclaimer": "Source: CFPB · fees vary by state · $400 loan is an example",
+ "title": "Payday Loan APR: Why a $15 Fee Is 391%",
+ "description": "Why is a payday loan's APR so high? A typical payday loan charges $15 for every $100 borrowed for two weeks. Over a year, that works out to an APR of about 391%, according to the Consumer Financial Protection Bureau. And the CFPB found that four out of five payday loans are rolled over or renewed within 14 days, so the fees keep stacking.\n\nExample: a $400 loan at $15 per $100 costs $60 every two weeks. After seven rounds (the first loan plus six renewals, about 14 weeks), the fees reach $420 and the $400 is still owed. Fees and rules vary by state. Safer options to ask about first: a payment plan with the company you owe, or a small-dollar loan from a credit union (federal credit union payday alternative loans can't be rolled over). Not financial advice.\n\nSources: CFPB, Payday Loans and Deposit Advance Products white paper (Apr 24, 2013); CFPB, What is an APR and why is it higher than the interest rate for my payday loan? (consumerfinance.gov); CFPB, Data Point: Payday Lending and press release (Mar 25, 2014); NCUA rule 12 CFR 701.21(c)(7).\n\n#paydayloans #debt #personalfinance #moneytips #APR",
+ "tags": [
+  "payday loans",
+  "payday loan apr",
+  "payday loan interest",
+  "how payday loans work",
+  "391% apr",
+  "payday loan rollover",
+  "cash advance",
+  "debt trap",
+  "personal finance",
+  "cfpb"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Préstamos de día de pago: por qué $15 equivalen a 391%",
+   "summary": "Un préstamo de día de pago típico cobra 15 dólares por cada 100 durante dos semanas: una TAE de unos 391%, según la CFPB. Y cuatro de cada cinco se renuevan, así que las comisiones se acumulan."
+  },
+  "pt": {
+   "title": "Empréstimo payday: por que uma taxa de $15 vira 391%",
+   "summary": "Um empréstimo payday típico cobra US$ 15 a cada US$ 100 por duas semanas: uma taxa anual de cerca de 391%, segundo a CFPB. E quatro em cada cinco são renovados, então as taxas se acumulam."
+  },
+  "hi": {
+   "title": "Payday लोन: $15 की फ़ीस 391% APR कैसे बनती है",
+   "summary": "आम payday लोन हर $100 पर दो हफ़्ते के लिए $15 लेता है: CFPB के मुताबिक़ यह सालाना करीब 391% APR है। और हर पाँच में से चार लोन रोलओवर या रिन्यू होते हैं, इसलिए फ़ीस बढ़ती जाती है।"
+  },
+  "id": {
+   "title": "Pinjaman Payday: Kenapa Biaya $15 Sama dengan 391%",
+   "summary": "Pinjaman payday biasa memungut 15 dolar per 100 dolar untuk dua minggu: APR sekitar 391%, menurut CFPB. Empat dari lima pinjaman diperpanjang, jadi biayanya terus menumpuk."
+  },
+  "de": {
+   "title": "Payday-Kredite: Warum 15 $ Gebühr 391 % Zins sind",
+   "summary": "Ein typischer Payday-Kredit kostet 15 Dollar pro 100 Dollar für zwei Wochen: laut CFPB rund 391 % effektiver Jahreszins. Vier von fünf werden verlängert, und die Gebühren stapeln sich."
+  },
+  "fr": {
+   "title": "Prêts sur salaire : pourquoi 15 $ de frais = 391 %",
+   "summary": "Un prêt sur salaire typique coûte 15 dollars pour 100 dollars sur deux semaines : un TAEG d'environ 391 %, selon la CFPB. Et quatre sur cinq sont reconduits, donc les frais s'accumulent."
+  }
+ },
+ "thumbnail": {
+  "big": "391%",
+  "line": "The $15 fee trap",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/payday_loans_storefront.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "A fifteen dollar payday fee can equal three hundred ninety-one percent. How?",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/payday_loans_storefront.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "value": "391%",
+    "label": "APR of a typical payday loan (CFPB)",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The typical fee: fifteen dollars per hundred, for two weeks.",
+   "visual": {
+    "type": "equation",
+    "title": "A typical payday loan",
+    "lines": [
+     {
+      "text": "$15 per $100",
+      "color": "text",
+      "size": 120
+     },
+     {
+      "text": "due in 14 days",
+      "color": "gold",
+      "size": 96
+     }
+    ]
+   }
+  },
+  {
+   "say": "Over a year, that works out to three hundred ninety-one percent.",
+   "visual": {
+    "type": "stat",
+    "value": "391%",
+    "label": "APR  =  15% × 365 ÷ 14 days",
+    "sub": "CFPB",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Here's the catch: four in five payday loans get rolled over or renewed.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bill_due_dates_planner.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "4 in 5",
+    "label": "rolled over or renewed within 14 days (CFPB)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Each rollover means another fee. Borrow four hundred: sixty dollars every two weeks.",
+   "visual": {
+    "type": "equation",
+    "title": "Example: a $400 loan",
+    "lines": [
+     {
+      "text": "$400 × 15%",
+      "color": "text",
+      "size": 110
+     },
+     {
+      "text": "= $60 fee",
+      "color": "red",
+      "size": 120
+     },
+     {
+      "text": "every two weeks",
+      "color": "muted",
+      "size": 72
+     }
+    ]
+   }
+  },
+  {
+   "say": "After seven rounds, fees hit four hundred twenty.",
+   "visual": {
+    "type": "line",
+    "title": "Fees paid so far (example)",
+    "format": "usd",
+    "x": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "x_label": "two-week rounds",
+    "series": [
+     {
+      "label": "Fees",
+      "values": [
+       60.0,
+       120.0,
+       180.0,
+       240.0,
+       300.0,
+       360.0,
+       420.0
+      ],
+      "color": "red"
+     }
+    ],
+    "hline": {
+     "value": 400,
+     "label": "the loan: $400",
+     "at": 1.2
+    }
+   }
+  },
+  {
+   "say": "And you still owe the original four hundred.",
+   "visual": {
+    "type": "compare",
+    "title": "After 7 rounds (~14 weeks)",
+    "format": "usd",
+    "left": {
+     "label": "Fees paid",
+     "value": 420.0,
+     "color": "red"
+    },
+    "right": {
+     "label": "Still owed",
+     "value": 400,
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "say": "Safer options: a payment plan with the biller, or a credit union.",
+   "visual": {
+    "type": "pair",
+    "title": "Ask first",
+    "left": {
+     "label": "Payment plan",
+     "sub": "ask who you owe",
+     "color": "green"
+    },
+    "right": {
+     "label": "Credit union",
+     "sub": "small-dollar loan",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "say": "Credit union payday alternative loans can't be rolled over.",
+   "visual": {
+    "type": "equation",
+    "title": "Federal credit union PALs",
+    "lines": [
+     {
+      "text": "No rollovers.",
+      "color": "green",
+      "size": 120
+     },
+     {
+      "text": "By rule.",
+      "color": "text",
+      "size": 96
+     }
+    ]
+   }
+  },
+  {
+   "say": "Because fifteen dollars is never just fifteen dollars.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "$15 is never",
+     "just $15."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

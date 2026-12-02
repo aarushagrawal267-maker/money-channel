@@ -1,0 +1,324 @@
+{
+ "id": "070_avalanche_vs_snowball",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "SMART FINANCING",
+ "disclaimer": "Example debts and rates · your numbers will differ · not financial advice",
+ "title": "Debt Snowball vs Avalanche: Which One Costs Less?",
+ "description": "Debt snowball vs debt avalanche: which payoff method saves more money? We ran the same three debts and the same $800-a-month budget through both, month by month. The avalanche (highest interest rate first) paid about $3,302 in interest; the snowball (smallest balance first) paid about $4,303, about $1,000 more. But the snowball paid off its first debt in month 7, versus month 24 for the avalanche.\n\nExample (ours): credit card $9,000 at 24% APR (minimum = interest + 1% of the balance, at least $35), car loan $7,000 at 7% ($220/month), personal loan $2,000 at 12% ($90/month); $800 a month in total, no new spending, rates fixed. Debt-free in 27 months (avalanche) vs 28 (snowball). Your numbers will differ. Not financial advice.\n\nResearch: Gal & McShane, Can Small Victories Help Win the War? Evidence from Consumer Debt Management, Journal of Marketing Research (2012): closing accounts, regardless of their size, was linked with paying off all the debt.\n\n#debtfree #debtsnowball #personalfinance #moneytips #budgeting",
+ "tags": [
+  "debt snowball vs avalanche",
+  "debt avalanche",
+  "debt snowball",
+  "how to pay off debt",
+  "pay off credit card debt",
+  "debt payoff method",
+  "debt free",
+  "personal finance",
+  "budgeting"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Bola de nieve vs avalancha: ¿qué método cuesta menos?",
+   "summary": "Mismas tres deudas, mismos 800 dólares al mes: la avalancha (tasa más alta primero) pagó unos 1.000 dólares menos de intereses. Pero la bola de nieve liquidó su primera deuda en el mes 7."
+  },
+  "pt": {
+   "title": "Bola de neve x avalanche: qual método custa menos?",
+   "summary": "Mesmas três dívidas, mesmos US$ 800 por mês: a avalanche (maior juro primeiro) pagou cerca de US$ 1.000 a menos em juros. Mas a bola de neve quitou a primeira dívida no mês 7."
+  },
+  "hi": {
+   "title": "Debt Snowball vs Avalanche: कौन सा तरीका सस्ता है?",
+   "summary": "वही तीन क़र्ज़, वही $800 महीना: avalanche (सबसे ऊँची ब्याज दर पहले) ने करीब $1,000 कम ब्याज दिया। लेकिन snowball ने पहला क़र्ज़ 7वें महीने में ही चुका दिया।"
+  },
+  "id": {
+   "title": "Debt Snowball vs Avalanche: Mana yang Lebih Murah?",
+   "summary": "Tiga utang yang sama, 800 dolar per bulan: metode avalanche (bunga tertinggi dulu) membayar sekitar 1.000 dolar lebih sedikit bunga. Tapi snowball melunasi utang pertamanya di bulan ke-7."
+  },
+  "de": {
+   "title": "Schneeball vs. Lawine: Welche Methode kostet weniger?",
+   "summary": "Gleiche drei Schulden, gleiche 800 Dollar im Monat: Die Lawine (höchster Zins zuerst) zahlte rund 1.000 Dollar weniger Zinsen. Der Schneeball tilgte seine erste Schuld aber schon in Monat 7."
+  },
+  "fr": {
+   "title": "Boule de neige ou avalanche : quelle méthode coûte moins ?",
+   "summary": "Mêmes trois dettes, mêmes 800 dollars par mois : l'avalanche (taux le plus élevé d'abord) a payé environ 1 000 dollars d'intérêts en moins. Mais la boule de neige a soldé sa première dette dès le mois 7."
+  }
+ },
+ "thumbnail": {
+  "big": "$1,000",
+  "line": "Same debts, extra cost",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/credit_cards_fanned.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Same debts, same budget: one payoff method costs a thousand more. Which?",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_fanned.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "+$1,000",
+    "label": "extra interest, same debts (our example)",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Example: a twenty-four percent card, a car loan, a personal loan.",
+   "visual": {
+    "type": "bars",
+    "title": "Our example: 3 debts",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Card 24%",
+      "value": 9000,
+      "color": "red"
+     },
+     {
+      "label": "Car 7%",
+      "value": 7000,
+      "color": "blue"
+     },
+     {
+      "label": "Loan 12%",
+      "value": 2000,
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Eight hundred a month: minimums, then extra to one debt.",
+   "visual": {
+    "type": "equation",
+    "title": "The budget",
+    "lines": [
+     {
+      "text": "$800 a month",
+      "color": "gold",
+      "size": 120
+     },
+     {
+      "text": "minimums first,",
+      "color": "text",
+      "size": 80
+     },
+     {
+      "text": "extra to one debt",
+      "color": "text",
+      "size": 80
+     }
+    ]
+   }
+  },
+  {
+   "say": "Avalanche: highest rate first. Snowball: smallest balance first.",
+   "visual": {
+    "type": "pair",
+    "title": "Two methods",
+    "left": {
+     "label": "Avalanche",
+     "sub": "highest rate first",
+     "color": "blue"
+    },
+    "right": {
+     "label": "Snowball",
+     "sub": "smallest first",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "The avalanche pays about thirty-three hundred in interest.",
+   "visual": {
+    "type": "line",
+    "title": "Interest paid so far",
+    "format": "usd",
+    "x": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "x_label": "months",
+    "series": [
+     {
+      "label": "Snowball",
+      "values": [
+       0,
+       241,
+       476,
+       705,
+       929,
+       1146,
+       1358,
+       1564,
+       1764,
+       1960,
+       2150,
+       2337,
+       2518,
+       2695,
+       2867,
+       3034,
+       3196,
+       3354,
+       3506,
+       3649,
+       3778,
+       3893,
+       3995,
+       4083,
+       4157,
+       4216,
+       4260,
+       4289,
+       4303
+      ],
+      "color": "green"
+     },
+     {
+      "label": "Avalanche",
+      "values": [
+       0,
+       241,
+       474,
+       699,
+       915,
+       1123,
+       1323,
+       1514,
+       1696,
+       1870,
+       2034,
+       2189,
+       2334,
+       2470,
+       2596,
+       2712,
+       2818,
+       2914,
+       2999,
+       3074,
+       3137,
+       3190,
+       3232,
+       3262,
+       3280,
+       3292,
+       3300,
+       3302,
+       3302
+      ],
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The snowball, about forty-three hundred. A thousand more.",
+   "visual": {
+    "type": "compare",
+    "title": "Total interest (our example)",
+    "format": "usd",
+    "left": {
+     "label": "Avalanche",
+     "value": 3302,
+     "color": "blue"
+    },
+    "right": {
+     "label": "Snowball",
+     "value": 4303,
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "But here's the catch: the snowball clears its first debt in month seven.",
+   "visual": {
+    "type": "stat",
+    "value": "7 mo",
+    "label": "until the snowball's first payoff",
+    "sub": "avalanche: 24 months",
+    "color": "green"
+   }
+  },
+  {
+   "say": "A Northwestern study linked closing accounts to clearing all debt.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/piggy_bank_coins.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "Gal & McShane (2012), Northwestern",
+    "label": "Closing accounts linked to paying off all debt"
+   }
+  },
+  {
+   "say": "Want the lowest cost? Avalanche. Need quick wins? Snowball.",
+   "visual": {
+    "type": "equation",
+    "title": "The rule",
+    "lines": [
+     {
+      "text": "Lowest cost: avalanche",
+      "color": "blue",
+      "size": 80
+     },
+     {
+      "text": "Quick wins: snowball",
+      "color": "green",
+      "size": 80
+     }
+    ]
+   }
+  },
+  {
+   "say": "The best plan is the one you finish. So, which one?",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "The best plan:",
+     "the one you finish."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

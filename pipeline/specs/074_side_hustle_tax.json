@@ -1,0 +1,224 @@
+{
+ "id": "074_side_hustle_tax",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "EARN MORE",
+ "disclaimer": "Educational, not tax advice · US federal only · example",
+ "title": "How Much Tax Do You Pay on a Side Hustle? (US)",
+ "description": "How much tax do you pay on side hustle income in the US? On top of income tax, self-employment tax is 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of your net profit, and it applies once net self-employment earnings reach $400 a year. Example: $10,000 of profit means about $1,413 of self-employment tax plus roughly $892 of federal income tax in the 12% bracket: about $2,305 in all. If you expect to owe $1,000 or more, the IRS expects quarterly estimated payments; the next one for 2026 income is due January 15, 2027.\n\nExample assumptions (ours): $10,000 net profit after business expenses, extra income taxed in the 12% federal bracket, half of the self-employment tax deducted, and the 20% qualified business income deduction applied. State and local taxes, credits and other income are not included; in the 22% bracket the same profit costs about 30%. Educational only, not tax advice: check IRS.gov or a tax professional for your situation.\n\nSources: IRS, Self-employment tax (Social Security and Medicare taxes); IRS Topic no. 554, Self-employment tax; IRS Schedule SE (2026); IRS, Estimated taxes and Form 1040-ES (2026); IRC section 199A as amended by Public Law 119-21 (2025).\n\n#sidehustle #taxes #selfemployed #personalfinance #moneytips",
+ "tags": [
+  "side hustle taxes",
+  "self employment tax",
+  "how much tax on side hustle",
+  "1099 taxes",
+  "quarterly estimated taxes",
+  "freelancer taxes",
+  "15.3% tax",
+  "side income",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cuánto impuesto pagas por un trabajo extra? (EE. UU.)",
+   "summary": "En EE. UU., el impuesto de autoempleo es 15,3% sobre el 92,35% de tu ganancia neta, además del impuesto sobre la renta. Ejemplo: 10.000 dólares de ganancia pueden costar unos 2.305 en impuestos. Solo educativo, no es asesoría fiscal."
+  },
+  "pt": {
+   "title": "Quanto imposto se paga sobre renda extra? (EUA)",
+   "summary": "Nos EUA, o imposto de autônomo é de 15,3% sobre 92,35% do lucro líquido, além do imposto de renda. Exemplo: US$ 10.000 de lucro podem custar cerca de US$ 2.305 em impostos. Apenas educativo, não é consultoria tributária."
+  },
+  "hi": {
+   "title": "साइड हसल पर कितना टैक्स लगता है? (अमेरिका)",
+   "summary": "अमेरिका में इनकम टैक्स के ऊपर 15.3% सेल्फ़-एम्प्लॉयमेंट टैक्स लगता है, नेट मुनाफ़े के 92.35% पर। उदाहरण: $10,000 के मुनाफ़े पर करीब $2,305 टैक्स। सिर्फ़ जानकारी के लिए, टैक्स सलाह नहीं।"
+  },
+  "id": {
+   "title": "Berapa Pajak Penghasilan Sampingan? (AS)",
+   "summary": "Di AS, pajak wiraswasta 15,3% atas 92,35% laba bersih, di luar pajak penghasilan. Contoh: laba 10.000 dolar bisa kena pajak sekitar 2.305 dolar. Hanya edukasi, bukan saran pajak."
+  },
+  "de": {
+   "title": "Wie viel Steuer zahlt man auf einen Nebenjob? (USA)",
+   "summary": "In den USA kommt zur Einkommensteuer die Selbstständigensteuer von 15,3 % auf 92,35 % des Nettogewinns. Beispiel: 10.000 Dollar Gewinn können rund 2.305 Dollar Steuern kosten. Nur zur Information, keine Steuerberatung."
+  },
+  "fr": {
+   "title": "Combien d'impôts sur un revenu d'appoint ? (États-Unis)",
+   "summary": "Aux États-Unis, la taxe sur le travail indépendant est de 15,3 % sur 92,35 % du bénéfice net, en plus de l'impôt sur le revenu. Exemple : 10 000 dollars de bénéfice peuvent coûter environ 2 305 dollars. À titre éducatif, pas un conseil fiscal."
+  }
+ },
+ "thumbnail": {
+  "big": "$2,305",
+  "line": "Tax on a $10K side gig",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/tax_form_1040_pencil.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Make ten thousand on the side? About twenty-three hundred could be tax.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/tax_form_1040_pencil.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "$2,305",
+    "label": "possible tax on $10K side profit (example)",
+    "color": "red"
+   }
+  },
+  {
+   "say": "First, self-employment tax: fifteen point three percent, for Social Security and Medicare.",
+   "visual": {
+    "type": "stat",
+    "value": "15.3%",
+    "label": "self-employment tax",
+    "sub": "12.4% Social Security + 2.9% Medicare (IRS)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "On ten thousand of profit, that's about fourteen hundred dollars.",
+   "visual": {
+    "type": "equation",
+    "title": "On 92.35% of profit (IRS)",
+    "lines": [
+     {
+      "text": "$10,000 × 92.35%",
+      "color": "text",
+      "size": 96
+     },
+     {
+      "text": "× 15.3%",
+      "color": "muted",
+      "size": 96
+     },
+     {
+      "text": "≈ $1,413",
+      "color": "red",
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the catch: income tax comes on top.",
+   "visual": {
+    "type": "pair",
+    "title": "The catch",
+    "left": {
+     "label": "SE tax",
+     "sub": "15.3%",
+     "color": "red"
+    },
+    "right": {
+     "label": "Income tax",
+     "sub": "your bracket",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "say": "In the twelve percent bracket, that's roughly nine hundred more.",
+   "visual": {
+    "type": "bars",
+    "title": "Example: $10K profit, 12% bracket",
+    "format": "usd",
+    "items": [
+     {
+      "label": "SE tax",
+      "value": 1413,
+      "color": "red"
+     },
+     {
+      "label": "Income",
+      "value": 892,
+      "color": "gold"
+     },
+     {
+      "label": "Total",
+      "value": 2305,
+      "color": "slate"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It applies once self-employment earnings reach four hundred dollars a year.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/food_delivery_cyclist.jpg",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "value": "$400",
+    "label": "net earnings a year: SE tax applies (IRS)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Owe a thousand or more? The I-R-S expects quarterly payments.",
+   "visual": {
+    "type": "equation",
+    "title": "Estimated tax (IRS)",
+    "lines": [
+     {
+      "text": "Owe $1,000+?",
+      "color": "text",
+      "size": 110
+     },
+     {
+      "text": "Pay 4 times",
+      "color": "gold",
+      "size": 110
+     },
+     {
+      "text": "a year",
+      "color": "gold",
+      "size": 90
+     }
+    ]
+   }
+  },
+  {
+   "say": "The next due date is January fifteenth.",
+   "visual": {
+    "type": "stat",
+    "value": "Jan 15",
+    "label": "next estimated-tax due date",
+    "sub": "for 2026 income (IRS)",
+    "color": "green"
+   }
+  },
+  {
+   "say": "Simple habit: set aside about a quarter of every side-hustle payment.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/dollar_bills_100s.jpg",
+    "focus": [
+     0.5,
+     0.05
+    ],
+    "value": "~25%",
+    "label": "of each payment, into a tax pot",
+    "color": "green"
+   }
+  },
+  {
+   "say": "So that ten thousand doesn't surprise you in April.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Set it aside",
+     "before spending."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}
