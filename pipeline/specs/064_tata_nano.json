@@ -1,0 +1,227 @@
+{
+ "id": "064_tata_nano",
+ "currency": "inr",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "INDIA STORY",
+ "caption_fix": {
+  "Naano": "Nano",
+  "Naanos": "Nanos",
+  "lahk": "lakh",
+  "Ruttun": "Ratan"
+ },
+ "disclaimer": "Sources: Tata Motors, SIAM data, PTI · see description",
+ "title": "Why Did the Tata Nano Fail? The ₹1 Lakh Car",
+ "description": "Why did the Tata Nano fail? The ₹1 lakh \"people's car\" drew over 2.03 lakh (203,000) paid bookings in 2009. But farmland protests forced Tata Motors to move the plant from Singur, West Bengal, to Sanand, Gujarat, and the car became known as the world's cheapest car, a label Ratan Tata later said came from the public and, in his words, \"I am sorry to say, by ourselves\". Sales peaked at 74,527 in 2011-12 (under 30% of the 250,000 a year the plant was built for) and fell to 1,852 in 2017-18. The last Nanos were built in December 2018. The lesson: price gets attention, positioning decides who buys.\n\nSources: The Tribune (Jan 11, 2008) for the ₹1 lakh price; Tata Motors press releases (Oct 7, 2008; May 4, 2009); Just-auto and Al Jazeera (Oct 2008) on the Singur exit; Business Standard (Mar 23, 2009); Business Today (Apr 11, 2018) for sales; PTI via Business Standard (Jan 6, 2020) for the end of production; Ratan Tata interview as reported by OneIndia and Business Standard (Nov 30, 2013) and IANS via Business Standard and Business Today (July 15, 2015). ₹1 lakh = ₹100,000, before tax and transport. Educational content, not investment advice.\n\n#tatanano #tatamotors #business #casestudy #india",
+ "tags": [
+  "tata nano",
+  "why tata nano failed",
+  "tata nano failure",
+  "ratan tata",
+  "1 lakh car",
+  "cheapest car",
+  "singur",
+  "business case study",
+  "marketing lessons"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Por qué fracasó el Tata Nano, el coche de ₹1 lakh?",
+   "summary": "El Tata Nano de ₹1 lakh tuvo más de 203.000 reservas en 2009, pero quedó marcado como el coche más barato del mundo. Las ventas cayeron de 74.527 a 1.852 al año. La lección: el precio atrae, el posicionamiento decide quién compra."
+  },
+  "pt": {
+   "title": "Por que o Tata Nano, o carro de ₹1 lakh, fracassou?",
+   "summary": "O Tata Nano de ₹1 lakh teve mais de 203 mil reservas em 2009, mas virou o carro mais barato do mundo. As vendas caíram de 74.527 para 1.852 por ano. A lição: o preço chama atenção, o posicionamento decide quem compra."
+  },
+  "hi": {
+   "title": "Tata Nano क्यों फ़ेल हुई? ₹1 लाख की कार",
+   "summary": "₹1 लाख की Tata Nano को 2009 में 2.03 लाख से ज़्यादा बुकिंग मिलीं, पर उसे दुनिया की सबसे सस्ती कार कहा जाने लगा। बिक्री 74,527 से घटकर 1,852 सालाना रह गई। सीख: कीमत ध्यान खींचती है, पोज़िशनिंग तय करती है कि कौन खरीदेगा।"
+  },
+  "id": {
+   "title": "Mengapa Tata Nano Gagal? Mobil Seharga ₹1 Lakh",
+   "summary": "Tata Nano seharga ₹1 lakh mendapat lebih dari 203.000 pemesanan pada 2009, tetapi dicap mobil termurah di dunia. Penjualan turun dari 74.527 menjadi 1.852 per tahun. Pelajarannya: harga menarik perhatian, positioning menentukan siapa yang membeli."
+  },
+  "de": {
+   "title": "Warum scheiterte der Tata Nano, das ₹1-Lakh-Auto?",
+   "summary": "Der Tata Nano für ₹1 Lakh hatte 2009 über 203.000 Buchungen, galt aber bald als billigstes Auto der Welt. Der Absatz fiel von 74.527 auf 1.852 pro Jahr. Die Lehre: Der Preis bringt Aufmerksamkeit, die Positionierung entscheidet, wer kauft."
+  },
+  "fr": {
+   "title": "Pourquoi la Tata Nano à ₹1 lakh a échoué",
+   "summary": "La Tata Nano à ₹1 lakh a reçu plus de 203 000 réservations en 2009, mais est devenue la voiture la moins chère du monde. Ses ventes sont passées de 74 527 à 1 852 par an. La leçon : le prix attire, le positionnement décide qui achète."
+  }
+ },
+ "thumbnail": {
+  "big": "₹1 lakh",
+  "line": "Why the Nano failed",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/tata_nano_showroom.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Over two hundred thousand people booked this car. Then it flopped. Why?",
+   "visual": {
+    "type": "stat",
+    "value": "203K+",
+    "label": "paid bookings for the Tata Nano, 2009",
+    "sub": "over 2.03 lakh, per Tata Motors",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "The Tata Naano, unveiled in two thousand eight at one lahk rupees.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/tata_nano_showroom.jpg",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "value": "₹1 lakh",
+    "label": "promised price, before tax and transport",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Then farmland protests forced Tata to move its factory to Gujarat.",
+   "visual": {
+    "type": "pair",
+    "title": "Factory move, 2008",
+    "left": {
+     "label": "Singur",
+     "sub": "left in 2008",
+     "color": "red"
+    },
+    "right": {
+     "label": "Sanand",
+     "sub": "opened 2010",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "But here's the bigger problem: the label. World's cheapest car.",
+   "visual": {
+    "type": "equation",
+    "title": "The bigger problem",
+    "lines": [
+     {
+      "text": "“World's",
+      "color": "text",
+      "size": 110
+     },
+     {
+      "text": "cheapest car”",
+      "color": "red",
+      "size": 110
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ruttun Tata later admitted Tata itself used the cheapest car label.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/tata_nano_street.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "Ratan Tata, interview, Nov 2013",
+    "label": "“I am sorry to say, by ourselves”"
+   }
+  },
+  {
+   "say": "He said it should have been sold as affordable.",
+   "visual": {
+    "type": "pair",
+    "title": "What he said it should have been",
+    "left": {
+     "label": "Cheap",
+     "sub": "what stuck",
+     "color": "red"
+    },
+    "right": {
+     "label": "Affordable",
+     "sub": "the better pitch",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Sales peaked near seventy-five thousand a year, then fell below two thousand.",
+   "visual": {
+    "type": "bars",
+    "title": "Nano sales per year",
+    "format": "num",
+    "items": [
+     {
+      "label": "2011-12",
+      "value": 74527,
+      "color": "gold"
+     },
+     {
+      "label": "2017-18",
+      "value": 1852,
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The last Naanos were built in December twenty eighteen.",
+   "visual": {
+    "type": "stat",
+    "value": "Dec 2018",
+    "label": "last Nanos built",
+    "sub": "82 cars; none in 2019",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The lesson: price gets attention. Positioning decides who buys.",
+   "visual": {
+    "type": "equation",
+    "title": "The lesson",
+    "lines": [
+     {
+      "text": "Price",
+      "color": "text",
+      "size": 90
+     },
+     {
+      "text": "gets attention.",
+      "color": "muted",
+      "size": 70
+     },
+     {
+      "text": "Positioning",
+      "color": "gold",
+      "size": 90
+     },
+     {
+      "text": "decides who buys.",
+      "color": "gold",
+      "size": 70
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cheap gets headlines, not loyalty. Ask the car that...",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Headlines: yes.",
+     "Loyalty: no."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

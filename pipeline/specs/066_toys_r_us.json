@@ -1,0 +1,216 @@
+{
+ "id": "066_toys_r_us",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "CASE STUDY",
+ "disclaimer": "Sources: Toys \"R\" Us SEC filings (10-K, 8-K) · see description",
+ "title": "Why Did Toys R Us Go Bankrupt? Debt From a Buyout",
+ "description": "Why did Toys \"R\" Us go bankrupt? In 2005, Bain Capital, KKR and Vornado bought it in a $6.6 billion leveraged buyout, and much of the price was borrowed and put on the company itself: its debt jumped from about $2.3 billion to nearly $6 billion, and yearly interest tripled from $130 million to $394 million. In fiscal 2016 it still owed $4.8 billion; its stores made $460 million of operating profit and interest took $457 million. It filed for Chapter 11 in September 2017 and in March 2018 moved to close all 735 U.S. stores. Reporting at the time also pointed to competition from big-box and online sellers. The lesson: check that you could still pay your debts in a bad year.\n\nSources: Toys \"R\" Us Form 10-K for fiscal 2005 (filed Apr 28, 2006) and fiscal 2016 (filed Apr 12, 2017); Form 8-K (Sept 19, 2017) and Form 8-K exhibit 99.3 (Mar 15, 2018), all on SEC EDGAR. Educational content, not investment advice.\n\n#toysrus #debt #business #casestudy #privateequity",
+ "tags": [
+  "toys r us",
+  "why did toys r us go bankrupt",
+  "leveraged buyout",
+  "toys r us bankruptcy",
+  "private equity",
+  "debt",
+  "business case study",
+  "business lessons",
+  "kkr bain"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Por qué quebró Toys R Us? La deuda de una compra",
+   "summary": "En 2005 Toys R Us fue comprada por 6.600 millones de dólares, en gran parte con deuda que pasó a la empresa. En 2016 ganó 460 millones operando y pagó 457 millones en intereses. Quebró en 2017. La lección: asegúrate de poder pagar tus deudas en un mal año."
+  },
+  "pt": {
+   "title": "Por que a Toys R Us faliu? A dívida de uma compra",
+   "summary": "Em 2005 a Toys R Us foi comprada por 6,6 bilhões de dólares, boa parte com dívida colocada na própria empresa. Em 2016 lucrou 460 milhões na operação e pagou 457 milhões em juros. Faliu em 2017. A lição: garanta que conseguiria pagar suas dívidas num ano ruim."
+  },
+  "hi": {
+   "title": "Toys R Us दिवालिया क्यों हुई? खरीद का कर्ज़",
+   "summary": "2005 में Toys R Us को 6.6 अरब डॉलर में खरीदा गया, जिसका बड़ा हिस्सा कर्ज़ था और वह कंपनी पर ही डाला गया। 2016 में कंपनी ने 46 करोड़ डॉलर का ऑपरेटिंग मुनाफ़ा कमाया और 45.7 करोड़ ब्याज में दिए। 2017 में दिवालिया। सीख: देखें कि बुरे साल में भी कर्ज़ चुका पाएँगे या नहीं।"
+  },
+  "id": {
+   "title": "Mengapa Toys R Us Bangkrut? Utang dari Akuisisi",
+   "summary": "Pada 2005 Toys R Us dibeli seharga 6,6 miliar dolar, sebagian besar dengan utang yang dibebankan ke perusahaan. Pada 2016 laba operasinya 460 juta dolar dan bunganya 457 juta. Bangkrut pada 2017. Pelajarannya: pastikan utang tetap terbayar di tahun yang buruk."
+  },
+  "de": {
+   "title": "Warum ging Toys R Us pleite? Schulden aus dem Kauf",
+   "summary": "2005 wurde Toys R Us für 6,6 Milliarden Dollar gekauft, großteils mit Schulden, die die Firma selbst trug. 2016 verdiente sie operativ 460 Millionen und zahlte 457 Millionen Zinsen. 2017 folgte die Insolvenz. Die Lehre: Schulden müssen auch im schlechten Jahr tragbar sein."
+  },
+  "fr": {
+   "title": "Pourquoi Toys R Us a fait faillite : la dette du rachat",
+   "summary": "En 2005, Toys R Us a été rachetée 6,6 milliards de dollars, surtout avec de la dette mise à sa charge. En 2016, elle a gagné 460 millions en résultat d'exploitation et payé 457 millions d'intérêts. Faillite en 2017. La leçon : pouvoir rembourser même lors d'une mauvaise année."
+  }
+ },
+ "thumbnail": {
+  "big": "$457M",
+  "line": "Interest ate the profit",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/toys_r_us_store_front.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Toys R Us made four hundred sixty million. Interest ate nearly all.",
+   "visual": {
+    "type": "compare",
+    "title": "Toys \"R\" Us, fiscal 2016",
+    "left": {
+     "label": "Op. profit",
+     "value": 460000000.0,
+     "color": "green"
+    },
+    "right": {
+     "label": "Interest",
+     "value": 457000000.0,
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "In twenty oh five, investors bought it for six point six billion.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/toys_r_us_store_front.jpg",
+    "focus": [
+     0.72,
+     0.45
+    ],
+    "value": "$6.6B",
+    "label": "buyout by Bain, KKR and Vornado, 2005",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Much of it was borrowed. The company itself owed it.",
+   "visual": {
+    "type": "equation",
+    "title": "A leveraged buyout",
+    "lines": [
+     {
+      "text": "Buy with borrowed money",
+      "color": "text",
+      "size": 70
+     },
+     {
+      "text": "↓",
+      "color": "muted",
+      "size": 80
+     },
+     {
+      "text": "The company owes it",
+      "color": "red",
+      "size": 90
+     }
+    ]
+   }
+  },
+  {
+   "say": "Debt jumped from two point three to nearly six billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Toys \"R\" Us total debt",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Jan 2005",
+      "value": 2312000000.0,
+      "color": "slate"
+     },
+     {
+      "label": "Jan 2006",
+      "value": 5947000000.0,
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Yearly interest tripled to almost four hundred million.",
+   "visual": {
+    "type": "stat",
+    "value": "$394M",
+    "label": "interest in fiscal 2005",
+    "sub": "up from $130M the year before",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Here's the catch: interest money can't fix stores.",
+   "visual": {
+    "type": "pair",
+    "title": "The catch",
+    "left": {
+     "label": "Interest",
+     "sub": "paid to lenders",
+     "color": "red"
+    },
+    "right": {
+     "label": "Stores",
+     "sub": "got what was left",
+     "color": "slate"
+    }
+   }
+  },
+  {
+   "say": "By twenty sixteen, it still owed four point eight billion.",
+   "visual": {
+    "type": "stat",
+    "value": "$4.8B",
+    "label": "debt still owed, January 2017",
+    "sub": "interest that year: $457M",
+    "color": "red"
+   }
+  },
+  {
+   "say": "In twenty seventeen it went bankrupt. Its U.S. stores later closed.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/toys_r_us_going_out_of_business.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "title": "Chapter 11, September 2017",
+    "value": "735",
+    "label": "U.S. stores to close (March 2018)",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The lesson: before you borrow, ask: could I pay in a bad year?",
+   "visual": {
+    "type": "pair",
+    "title": "The lesson",
+    "left": {
+     "label": "Good year",
+     "sub": "debt feels easy",
+     "color": "green"
+    },
+    "right": {
+     "label": "Bad year",
+     "sub": "can you still pay?",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "Debt never takes a year off. Just ask...",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Profit is yours",
+     "after interest."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}
