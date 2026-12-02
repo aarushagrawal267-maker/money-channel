@@ -1,0 +1,222 @@
+{
+ "id": "057_ipl_money",
+ "currency": "inr",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "INDIA STORY",
+ "disclaimer": "Sources: BCCI, United Spirits, ESPNcricinfo · $ at rates of each deal",
+ "title": "How Does the IPL Make Money? The $6.2 Billion Answer",
+ "description": "How does the IPL make money? Mostly by selling the right to show it. TV and streaming companies agreed to pay ₹48,390 crore (about $6.2 billion) for five IPL seasons, 2023-2027, almost three times the previous deal. Tata pays ₹2,500 crore (about $300 million) for five years as title sponsor, and in March 2026 a deal valued Royal Challengers Bengaluru at ₹16,660 crore (about $1.78 billion).\n\nHow it flows: the BCCI sells the central rights; teams get a share of that money (reported as 50% of central rights income in the 2018-22 cycle), plus their own sponsors and tickets. For comparison, a brand-new Lucknow team cost ₹7,090 crore in 2021. Dollar figures use the exchange rate at the time of each deal. The RCB sale was announced subject to approvals.\n\nSources: BCCI media advisories (June 15, 2022; Oct 25, 2021); BCCI/IPL release on Tata title sponsorship (Jan 20, 2024) and Reuters (Jan 20, 2024); ESPNcricinfo on the 2023-27 rights auction (June 2022) and franchise revenue share (2018); United Spirits filing (Mar 24, 2026) as reported by ThePrint, Outlook Business and Sportcal. 1 crore = 10 million. Not financial advice.\n\n#ipl #cricket #india #business #sportsbusiness",
+ "tags": [
+  "ipl",
+  "how ipl makes money",
+  "ipl media rights",
+  "ipl business model",
+  "bcci",
+  "ipl title sponsor",
+  "rcb sale",
+  "cricket business",
+  "india story",
+  "sports business"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo gana dinero la IPL? La respuesta de $6.200 millones",
+   "summary": "La liga india de críquet IPL vendió sus derechos de TV y streaming 2023-2027 por ₹48.390 crore (unos 6.200 millones de dólares), casi el triple que antes. Patrocinio, equipos y por qué valen tanto."
+  },
+  "pt": {
+   "title": "Como a IPL ganha dinheiro? A resposta de US$ 6,2 bilhões",
+   "summary": "A liga indiana de críquete IPL vendeu seus direitos de TV e streaming 2023-2027 por ₹48.390 crore (cerca de US$ 6,2 bilhões), quase o triplo do contrato anterior. Patrocínio, times e por que valem tanto."
+  },
+  "hi": {
+   "title": "IPL पैसे कैसे कमाता है? $6.2 अरब का जवाब",
+   "summary": "IPL के 2023-2027 के टीवी और स्ट्रीमिंग अधिकार ₹48,390 करोड़ (लगभग 6.2 अरब डॉलर) में बिके, पिछली डील से लगभग तीन गुना। टाइटल स्पॉन्सरशिप, टीमें और उनकी कीमत इतनी क्यों है।"
+  },
+  "id": {
+   "title": "Bagaimana IPL Menghasilkan Uang? Jawaban $6,2 Miliar",
+   "summary": "Liga kriket India IPL menjual hak siar TV dan streaming 2023-2027 seharga ₹48.390 crore (sekitar 6,2 miliar dolar), hampir tiga kali kontrak sebelumnya. Sponsor, tim, dan kenapa nilainya begitu besar."
+  },
+  "de": {
+   "title": "Wie verdient die IPL Geld? Die 6,2-Milliarden-Dollar-Antwort",
+   "summary": "Die indische Cricket-Liga IPL verkaufte ihre TV- und Streamingrechte 2023-2027 für ₹48.390 Crore (rund 6,2 Mrd. Dollar), fast dreimal so viel wie zuvor. Sponsoring, Teams und warum sie so viel wert sind."
+  },
+  "fr": {
+   "title": "Comment l'IPL gagne-t-elle de l'argent ? 6,2 milliards $",
+   "summary": "La ligue indienne de cricket IPL a vendu ses droits TV et streaming 2023-2027 pour ₹48 390 crore (environ 6,2 milliards de dollars), près du triple du contrat précédent. Sponsors, équipes et leur valeur."
+  }
+ },
+ "thumbnail": {
+  "big": "$6.2B",
+  "line": "Just to show cricket",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/ipl_stadium_floodlights.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Over six billion dollars, just to show five seasons of IPL cricket.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/ipl_stadium_floodlights.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "$6.2B",
+    "label": "IPL TV + streaming rights, 2023–27",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "That's forty-eight thousand crore rupees, almost three times the previous deal.",
+   "visual": {
+    "type": "bars",
+    "title": "IPL media rights, 5 seasons",
+    "format": "inr",
+    "items": [
+     {
+      "label": "2018–22",
+      "value": 163480000000.0,
+      "color": "slate"
+     },
+     {
+      "label": "2023–27",
+      "value": 483900000000.0,
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why? Huge crowds watch, and advertisers pay to reach them.",
+   "visual": {
+    "type": "pair",
+    "title": "Who really pays",
+    "left": {
+     "label": "Viewers",
+     "sub": "watch",
+     "color": "green"
+    },
+    "right": {
+     "label": "Advertisers",
+     "sub": "pay to reach them",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "say": "Then Tata pays two thousand five hundred crore for five years of naming rights.",
+   "visual": {
+    "type": "equation",
+    "title": "Title sponsor, 2024–28",
+    "lines": [
+     {
+      "text": "TATA IPL",
+      "color": "text",
+      "size": 120
+     },
+     {
+      "text": "₹2,500 Cr",
+      "color": "gold",
+      "size": 120
+     },
+     {
+      "text": "≈ $300M",
+      "color": "muted",
+      "size": 84
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist: that money goes to the cricket board first.",
+   "visual": {
+    "type": "pair",
+    "title": "The twist",
+    "left": {
+     "label": "BCCI",
+     "sub": "sells the rights",
+     "color": "blue"
+    },
+    "right": {
+     "label": "Teams",
+     "sub": "get a share",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Teams get a share, plus their own sponsors and ticket sales.",
+   "visual": {
+    "type": "equation",
+    "title": "A team's income",
+    "lines": [
+     {
+      "text": "Share of TV money",
+      "color": "gold",
+      "size": 84
+     },
+     {
+      "text": "+ own sponsors",
+      "color": "text",
+      "size": 84
+     },
+     {
+      "text": "+ tickets",
+      "color": "text",
+      "size": 84
+     }
+    ]
+   }
+  },
+  {
+   "say": "This year, a deal valued Bengaluru's team at about one point eight billion dollars.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/cricket_fans_india_flags.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "$1.78B",
+    "label": "RCB sale deal, March 2026 (₹16,660 Cr)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "The lesson: own what millions want to watch, and sell access to it.",
+   "visual": {
+    "type": "equation",
+    "title": "The lesson",
+    "lines": [
+     {
+      "text": "Own what millions watch.",
+      "color": "text",
+      "size": 76
+     },
+     {
+      "text": "Sell access to it.",
+      "color": "gold",
+      "size": 96
+     }
+    ]
+   }
+  },
+  {
+   "say": "That's how a cricket league gets paid",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Sell attention.",
+     "Not just cricket."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

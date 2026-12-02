@@ -1,0 +1,200 @@
+{
+ "id": "058_quick_commerce",
+ "currency": "inr",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "INDIA STORY",
+ "disclaimer": "Figures: Swiggy, Eternal results, Jul–Sep 2026 · per-order loss = our calc",
+ "title": "How Does 10-Minute Delivery Make Money? (India)",
+ "description": "How does 10-minute grocery delivery work in India, and does it make money? Apps like Blinkit and Swiggy Instamart run 'dark stores', small warehouses close to customers, so a rider can bring a small basket in minutes. In July-September 2026, Instamart's average order was about ₹506 and its adjusted loss was ₹895 crore, roughly ₹69 per order, while Blinkit made an adjusted profit of 0.9% of order value.\n\nFigures: Instamart 1,240 dark stores in 133 cities, 130.3 million orders, adjusted EBITDA loss ₹895 crore (-9.7% of gross order value); Blinkit 2,751 stores, net order value ₹20,940 crore, adjusted EBITDA ₹184 crore. The ~₹69 loss per order is our calculation (adjusted EBITDA loss ÷ orders), not a company figure. Adjusted EBITDA leaves out some costs such as depreciation and share-based pay.\n\nSources: Swiggy Q2 FY27 results (Oct 2026), as reported by Inc42 (Oct 22, 2026) and Kotak Neo (Oct 23, 2026); Eternal Q2 FY27 results (Oct 21, 2026), as reported by Kotak Neo and Open magazine (Oct 21, 2026). 1 crore = 10 million. Not financial advice.\n\n#quickcommerce #blinkit #swiggy #india #business",
+ "tags": [
+  "quick commerce",
+  "10 minute delivery",
+  "how blinkit makes money",
+  "swiggy instamart",
+  "dark stores",
+  "blinkit",
+  "quick commerce india",
+  "business breakdown",
+  "india story"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo gana dinero la entrega en 10 minutos? (India)",
+   "summary": "Blinkit y Swiggy Instamart usan 'dark stores', pequeños almacenes cerca de ti. En julio-septiembre de 2026, Instamart perdió unas ₹69 por pedido (cálculo propio) y Blinkit ganó el 0,9% del valor de los pedidos."
+  },
+  "pt": {
+   "title": "Como a entrega em 10 minutos ganha dinheiro? (Índia)",
+   "summary": "Blinkit e Swiggy Instamart usam 'dark stores', pequenos armazéns perto de você. Em julho-setembro de 2026, a Instamart perdeu cerca de ₹69 por pedido (cálculo nosso) e a Blinkit lucrou 0,9% do valor dos pedidos."
+  },
+  "hi": {
+   "title": "10 मिनट डिलीवरी से कमाई कैसे होती है?",
+   "summary": "Blinkit और Swiggy Instamart 'डार्क स्टोर' चलाते हैं, यानी आपके पास छोटे गोदाम। जुलाई-सितंबर 2026 में Instamart को हर ऑर्डर पर लगभग ₹69 का नुकसान हुआ (हमारी गणना), जबकि Blinkit ने ऑर्डर वैल्यू का 0.9% मुनाफ़ा कमाया।"
+  },
+  "id": {
+   "title": "Bagaimana Pengiriman 10 Menit Menghasilkan Uang? (India)",
+   "summary": "Blinkit dan Swiggy Instamart memakai 'dark store', gudang kecil dekat pelanggan. Juli-September 2026, Instamart rugi sekitar ₹69 per pesanan (hitungan kami), sementara Blinkit untung 0,9% dari nilai pesanan."
+  },
+  "de": {
+   "title": "Wie verdient 10-Minuten-Lieferung Geld? (Indien)",
+   "summary": "Blinkit und Swiggy Instamart nutzen 'Dark Stores', kleine Lager nahe der Kunden. Im Juli-September 2026 verlor Instamart rund ₹69 pro Bestellung (eigene Rechnung), Blinkit verdiente 0,9 % des Bestellwerts."
+  },
+  "fr": {
+   "title": "Comment la livraison en 10 minutes gagne-t-elle de l'argent ?",
+   "summary": "Blinkit et Swiggy Instamart utilisent des 'dark stores', de petits entrepôts proches des clients. En juillet-septembre 2026, Instamart a perdu environ ₹69 par commande (notre calcul) et Blinkit a gagné 0,9 % de la valeur des commandes."
+  }
+ },
+ "thumbnail": {
+  "big": "-₹69",
+  "line": "Lost per order",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/grocery_shelves_produce_crates.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Swiggy's ten-minute delivery lost about sixty-nine rupees per order. Why keep going?",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/grocery_shelves_produce_crates.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "-₹69",
+    "label": "Instamart, per order, Jul–Sep 2026",
+    "color": "red"
+   }
+  },
+  {
+   "say": "It runs on dark stores: small warehouses minutes from your door.",
+   "visual": {
+    "type": "pair",
+    "title": "How 10 minutes works",
+    "left": {
+     "label": "Dark store",
+     "sub": "near your home",
+     "color": "green"
+    },
+    "right": {
+     "label": "Rider",
+     "sub": "short trip",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "say": "Blinkit runs two thousand seven hundred fifty-one. Swiggy Instamart, twelve hundred forty.",
+   "visual": {
+    "type": "bars",
+    "title": "Dark stores, Sept 2026",
+    "format": "num",
+    "items": [
+     {
+      "label": "Blinkit",
+      "value": 2751,
+      "color": "gold"
+     },
+     {
+      "label": "Instamart",
+      "value": 1240,
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The average Instamart order? About five hundred rupees. Small baskets, many trips.",
+   "visual": {
+    "type": "stat",
+    "value": "₹506",
+    "label": "average Instamart order",
+    "sub": "Jul–Sep 2026 · Swiggy results",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Each order must cover rent, packing and a rider.",
+   "visual": {
+    "type": "equation",
+    "title": "Every order pays for",
+    "lines": [
+     {
+      "text": "Rent + packing",
+      "color": "text",
+      "size": 100
+     },
+     {
+      "text": "+ a rider",
+      "color": "text",
+      "size": 100
+     },
+     {
+      "text": "from ₹506",
+      "color": "gold",
+      "size": 120
+     }
+    ]
+   }
+  },
+  {
+   "say": "The catch: in three months, Instamart's adjusted loss was eight hundred ninety-five crore.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/online_shopping_phone_cart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "-₹895 Cr",
+    "label": "Instamart adjusted loss, Jul–Sep 2026",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Blinkit, with twice the stores, earns a thin profit: under a rupee per hundred.",
+   "visual": {
+    "type": "stat",
+    "value": "0.9%",
+    "label": "Blinkit's adjusted profit margin",
+    "sub": "of order value · Jul–Sep 2026 · Eternal results",
+    "color": "green"
+   }
+  },
+  {
+   "say": "So speed is expensive. The bet: more stores, more orders, costs spread thinner.",
+   "visual": {
+    "type": "equation",
+    "title": "The bet",
+    "lines": [
+     {
+      "text": "More orders per store",
+      "color": "text",
+      "size": 84
+     },
+     {
+      "text": "= cheaper each order",
+      "color": "gold",
+      "size": 84
+     }
+    ]
+   }
+  },
+  {
+   "say": "Until then, someone pays for those ten minutes.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "Fast isn't",
+     "free."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

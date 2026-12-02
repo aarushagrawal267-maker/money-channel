@@ -1,0 +1,204 @@
+{
+ "id": "072_sp500_top10",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "HOW MARKETS WORK",
+ "disclaimer": "Weights: SPDR S&P 500 ETF holdings, Nov 30, 2026 · not advice",
+ "title": "How Much of the S&P 500 Is Just 10 Stocks?",
+ "description": "How much of the S&P 500 is the top 10? About 38.5%: on Nov 30, 2026, the ten biggest companies made up 38.5% of an S&P 500 index fund, because the index is weighted by market value, not split equally across 500 companies. Apple alone was about 8%, more than the 240 smallest companies combined. Here's what that means if you own an S&P 500 index fund.\n\nWeights from the SPDR S&P 500 ETF Trust (SPY) daily holdings as of Nov 30, 2026 (a fund that tracks the index; Alphabet's two share classes combined): Apple 8.1%, Nvidia 5.8%, Microsoft 5.7%, Alphabet 4.9%, Amazon 4.0%, Broadcom 2.4%, Meta 2.2%, Tesla 1.8%, Eli Lilly 1.8%, Berkshire Hathaway 1.7%. \"Equal\" = 10 of 503 companies, about 2%. Weights change every day.\n\nSources: State Street SPDR S&P 500 ETF Trust holdings file (as of Nov 30, 2026); S&P Dow Jones Indices, S&P 500 methodology (float-adjusted market-cap weighting).\n\nFor education only. This is not a recommendation to buy or sell any stock or fund.\n\n#sp500 #indexfunds #investing #stockmarket #personalfinance",
+ "tags": [
+  "s&p 500",
+  "s&p 500 top 10",
+  "s&p 500 concentration",
+  "index funds",
+  "market cap weighted",
+  "how the s&p 500 works",
+  "spy etf",
+  "diversification",
+  "investing for beginners"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cuánto del S&P 500 son solo 10 acciones?",
+   "summary": "Al 30 de noviembre de 2026, las 10 mayores empresas eran el 38,5% del S&P 500, porque el índice pondera por valor de mercado. Apple sola pesaba más que las 240 más pequeñas juntas. Qué significa para tu fondo indexado."
+  },
+  "pt": {
+   "title": "Quanto do S&P 500 são só 10 ações?",
+   "summary": "Em 30 de novembro de 2026, as 10 maiores empresas eram 38,5% do S&P 500, porque o índice pondera pelo valor de mercado. Só a Apple pesava mais que as 240 menores juntas. O que isso significa para seu fundo de índice."
+  },
+  "hi": {
+   "title": "S&P 500 में सिर्फ़ 10 शेयरों का कितना हिस्सा है?",
+   "summary": "30 नवंबर 2026 को S&P 500 में 10 सबसे बड़ी कंपनियों का हिस्सा 38.5% था, क्योंकि इंडेक्स बाज़ार मूल्य से तौला जाता है। अकेले Apple का वज़न सबसे छोटी 240 कंपनियों से ज़्यादा था। इंडेक्स फ़ंड निवेशक के लिए इसका मतलब।"
+  },
+  "id": {
+   "title": "Berapa Bagian S&P 500 yang Cuma 10 Saham?",
+   "summary": "Per 30 November 2026, 10 perusahaan terbesar mencakup 38,5% S&P 500, karena indeks dibobot menurut nilai pasar. Apple saja lebih berat dari 240 perusahaan terkecil digabung. Artinya bagi pemilik reksa dana indeks."
+  },
+  "de": {
+   "title": "Wie viel vom S&P 500 sind nur 10 Aktien?",
+   "summary": "Am 30. November 2026 machten die 10 größten Firmen 38,5 % des S&P 500 aus, weil der Index nach Börsenwert gewichtet ist. Apple allein wog mehr als die 240 kleinsten zusammen. Was das für Indexfonds-Anleger heißt."
+  },
+  "fr": {
+   "title": "Quelle part du S&P 500 pour seulement 10 actions ?",
+   "summary": "Au 30 novembre 2026, les 10 plus grandes entreprises pesaient 38,5 % du S&P 500, car l'indice est pondéré par la valeur de marché. Apple pesait plus que les 240 plus petites réunies. Ce que cela change pour un fonds indiciel."
+  }
+ },
+ "thumbnail": {
+  "big": "38.5%",
+  "line": "Just 10 companies",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/nyse_trading_floor_gotfryd.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Ten companies are over thirty-eight percent of the S&P five hundred.",
+   "visual": {
+    "type": "stat",
+    "value": "38.5%",
+    "label": "of the S&P 500 = just 10 companies",
+    "sub": "SPDR S&P 500 ETF holdings · Nov 30, 2026",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "If all five hundred were equal, those ten would be just two percent.",
+   "visual": {
+    "type": "equation",
+    "title": "If every company were equal",
+    "lines": [
+     {
+      "text": "10 of 503 companies",
+      "color": "text",
+      "size": 84
+     },
+     {
+      "text": "≈ 2%",
+      "color": "muted",
+      "size": 120
+     },
+     {
+      "text": "Real: 38.5%",
+      "color": "gold",
+      "size": 120
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why? The index is weighted by market value: bigger company, bigger slice.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_trading_floor_gotfryd.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "Weighted by market value",
+    "label": "Bigger company = bigger slice"
+   }
+  },
+  {
+   "say": "Apple alone is about eight percent. Nvidia and Microsoft, almost six each.",
+   "visual": {
+    "type": "bars",
+    "title": "% of the S&P 500 (rounded)",
+    "format": "num",
+    "items": [
+     {
+      "label": "Apple",
+      "value": 8,
+      "color": "gold"
+     },
+     {
+      "label": "Nvidia",
+      "value": 6,
+      "color": "green"
+     },
+     {
+      "label": "Microsoft",
+      "value": 6,
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Put in a hundred dollars, and about thirty-eight fifty goes to ten companies.",
+   "visual": {
+    "type": "equation",
+    "title": "Every $100 in an S&P 500 fund",
+    "lines": [
+     {
+      "text": "≈ $38.50 → top 10",
+      "color": "gold",
+      "size": 92
+     },
+     {
+      "text": "≈ $61.50 → other 493",
+      "color": "text",
+      "size": 76
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the twist: Apple alone outweighs the two hundred forty smallest companies combined.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apple_store_fifth_avenue.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "value": "> 240",
+    "label": "Apple outweighs the 240 smallest, combined",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "So your index fund rides heavily on a few giants.",
+   "visual": {
+    "type": "pair",
+    "title": "What drives your fund",
+    "left": {
+     "label": "Top 10",
+     "sub": "big effect",
+     "color": "gold"
+    },
+    "right": {
+     "label": "Other 493",
+     "sub": "smaller effect",
+     "color": "slate"
+    }
+   }
+  },
+  {
+   "say": "Still diversified, just not equally. Check your fund's top ten holdings.",
+   "visual": {
+    "type": "stat",
+    "value": "Top 10",
+    "label": "check your fund's holdings list",
+    "sub": "you may own more of the giants than you think",
+    "color": "green"
+   }
+  },
+  {
+   "say": "Five hundred names, but ten carry the weight:",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "500 names.",
+     "10 carry it."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

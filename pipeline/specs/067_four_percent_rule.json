@@ -1,0 +1,199 @@
+{
+ "id": "067_four_percent_rule",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "MONEY MATH",
+ "disclaimer": "Education only, not advice · past results don't guarantee future returns",
+ "title": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
+ "description": "The 4% rule for retirement says you can spend 4% of your savings in year one, so $1 million gives $40,000, then raise that amount by inflation each year. It comes from financial planner William Bengen's 1994 study of US stocks and bonds, which aimed for a 30-year retirement; the Trinity study (1998) found similar results. Here's where it works, where it breaks, and how to use it to set a savings target.\n\nAssumptions: the 3% inflation rate and the year-by-year amounts are an illustration, not a forecast. Bengen's tests used 50-75% stocks; in no past case did 4% run out before 33 years. Morningstar's latest estimate (Dec 2025) for a 30-year retirement is 3.9% (90% chance of not running out, 30-50% stocks, excluding Social Security), and lower (3.5%) for 35 years. Taxes, fees, a longer retirement or a crash early in retirement can make 4% too high.\n\nSources: W. Bengen, Determining Withdrawal Rates Using Historical Data, Journal of Financial Planning (Oct 1994); Cooley, Hubbard & Walz, Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable, AAII Journal (Feb 1998); Morningstar, The State of Retirement Income (Dec 3, 2025).\n\nFor education only. Not financial advice. Past results don't guarantee future returns.\n\n#retirement #4percentrule #personalfinance #fire #investing",
+ "tags": [
+  "4% rule",
+  "4 percent rule",
+  "what is the 4% rule",
+  "safe withdrawal rate",
+  "how much to retire",
+  "retirement planning",
+  "1 million dollars retirement",
+  "william bengen",
+  "trinity study",
+  "fire movement"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Qué es la regla del 4%? ¿$1 millón = $40.000 al año?",
+   "summary": "La regla del 4% dice que con 1 millón de dólares puedes gastar 40.000 el primer año y luego subirlo con la inflación. De dónde viene (Bengen, 1994), sus límites y cómo usarla para fijar tu meta de ahorro."
+  },
+  "pt": {
+   "title": "O que é a regra dos 4%? US$ 1 milhão = US$ 40 mil por ano?",
+   "summary": "A regra dos 4% diz que com US$ 1 milhão você gasta US$ 40 mil no primeiro ano e depois corrige pela inflação. A origem (Bengen, 1994), os limites e como usá-la para definir sua meta."
+  },
+  "hi": {
+   "title": "4% नियम क्या है? $1 मिलियन से $40,000 सालाना?",
+   "summary": "4% नियम कहता है कि 10 लाख डॉलर ($1 मिलियन) से पहले साल 40,000 डॉलर ख़र्च करें, फिर हर साल महंगाई के हिसाब से बढ़ाएँ। यह कहाँ से आया (Bengen, 1994), इसकी सीमाएँ, और बचत का लक्ष्य कैसे तय करें।"
+  },
+  "id": {
+   "title": "Apa Itu Aturan 4%? $1 Juta = $40.000 per Tahun?",
+   "summary": "Aturan 4% bilang dari 1 juta dolar kamu bisa belanja 40.000 dolar di tahun pertama, lalu naikkan sesuai inflasi. Asalnya (Bengen, 1994), batasannya, dan cara memakainya untuk target tabungan."
+  },
+  "de": {
+   "title": "Was ist die 4%-Regel? 1 Mio. $ = 40.000 $ im Jahr?",
+   "summary": "Die 4%-Regel: Aus 1 Million Dollar im ersten Jahr 40.000 entnehmen, danach mit der Inflation erhöhen. Woher sie kommt (Bengen, 1994), wo sie scheitert und wie man damit ein Sparziel setzt."
+  },
+  "fr": {
+   "title": "La règle des 4 % : 1 M$ = 40 000 $ par an ?",
+   "summary": "La règle des 4 % : avec 1 million de dollars, on dépense 40 000 $ la première année, puis on suit l'inflation. Son origine (Bengen, 1994), ses limites et comment fixer son objectif d'épargne."
+  }
+ },
+ "thumbnail": {
+  "big": "$40,000",
+  "line": "a year from $1M?",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/retired_couple_hand_in_hand.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "A million dollars? The four percent rule says forty thousand a year.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/retired_couple_hand_in_hand.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "value": "$40,000",
+    "label": "a year from $1 million: the 4% rule",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Each year after, add inflation. At three percent: forty-one thousand two hundred.",
+   "visual": {
+    "type": "bars",
+    "title": "Spending, if inflation is 3% (example)",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Year 1",
+      "value": 40000.0,
+      "color": "slate"
+     },
+     {
+      "label": "Year 2",
+      "value": 41200,
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It comes from planner William Bengen's nineteen ninety-four study.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/wall_street_sign.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "value": "1994",
+    "label": "Bengen's study of US stocks + bonds",
+    "color": "blue"
+   }
+  },
+  {
+   "say": "In his tests, with fifty to seventy-five percent stocks, it always lasted thirty-three years.",
+   "visual": {
+    "type": "stat",
+    "value": "33+ yrs",
+    "label": "shortest it lasted in past US data",
+    "sub": "Bengen 1994 · 50–75% stocks · aim: 30 yrs",
+    "color": "green"
+   }
+  },
+  {
+   "say": "But here's the catch: it's a rule of thumb, not a promise.",
+   "visual": {
+    "type": "pair",
+    "title": "The catch",
+    "left": {
+     "label": "Rule of thumb",
+     "sub": "a starting point",
+     "color": "green"
+    },
+    "right": {
+     "label": "Promise",
+     "sub": "it isn't one",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "Morningstar's latest estimate for a thirty-year retirement is three point nine percent.",
+   "visual": {
+    "type": "compare",
+    "title": "Year one from $1M: rule vs Morningstar",
+    "format": "usd",
+    "left": {
+     "label": "At 4%",
+     "value": 40000.0,
+     "color": "gold"
+    },
+    "right": {
+     "label": "At 3.9%",
+     "value": 39000.0,
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "say": "A longer retirement, or a crash in the first years, can break it.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/stock_screens_tokyo_chart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "Risk",
+    "label": "early crashes + long retirements",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Best use: a savings target of twenty-five times your yearly spending.",
+   "visual": {
+    "type": "equation",
+    "title": "Savings target",
+    "lines": [
+     {
+      "text": "25 × yearly spending",
+      "color": "gold",
+      "size": 92
+     },
+     {
+      "text": "$40,000 × 25 = $1M",
+      "color": "text",
+      "size": 80
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then check it every year, and ask again:",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "A target,",
+     "not a promise."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}
