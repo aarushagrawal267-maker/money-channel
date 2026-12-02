@@ -1,0 +1,1161 @@
+{
+ "id": "L017_debt_payoff",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "gap": 0.35,
+ "badge": "SMART FINANCING",
+ "disclaimer": "Example household · illustration · education, not financial advice",
+ "caption_fix": {
+  "A-P-R": "APR",
+  "F-T-C": "FTC"
+ },
+ "title": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+ "intro_chapter": "30 months or 21 years?",
+ "thumbnail": {
+  "big": "21 YRS",
+  "line": "On minimum payments",
+  "tag": "AVALANCHE VS SNOWBALL",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/credit_cards_fanned.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "description": "How to pay off debt fast: we race the debt avalanche vs the debt snowball month by month for one example household with $25,000 of debt and a fixed $1,000 a month. The avalanche saves about $587 in interest and a month; the snowball crosses off the first debt 16 months sooner. Paying only the minimums would take more than 21 years. Plus what research says about motivation, balance transfers, consolidation loans, credit counseling and a simple 4-step plan.\n\nExample (ours, an illustration): Card A $9,000 at 24%, Card B $1,500 at 18%, personal loan $4,500 at 12% ($160/month), car loan $10,000 at 7.5% ($260/month). Card minimum = interest + 1% of the balance, at least $35 (a common formula). Rates fixed, no new spending. Balance transfer example: 0% for 15 months, 3% fee, 24% after. Consolidation example: $10,500 over 24 months at 11.9%. Your card terms and results will differ.\n\nSources:\n- New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/newsevents/news/research/2026/20261110\n- Federal Reserve, G.19 Consumer Credit (Nov 6, 2026; Terms of Credit, commercial banks): https://www.federalreserve.gov/releases/g19/current/default.htm\n- Gal & McShane, Can Small Victories Help Win the War? Evidence from Consumer Debt Management, Journal of Marketing Research (2012); Kellogg summary: https://www.kellogg.northwestern.edu/news/blog/2012/08/07/the-snowball-approach-to-debt/\n- Kettle, Trudel, Blanchard & Häubl, Repayment Concentration and Consumer Motivation to Get Out of Debt, Journal of Consumer Research 43(3) (2016); HBR summary (Dec 27, 2016): https://hbr.org/2016/12/research-the-best-strategy-for-paying-off-credit-card-debt\n- Experian, What Is a Balance Transfer Fee? (Sep 28, 2026): https://www.experian.com/blogs/ask-experian/what-is-a-balance-transfer-fee/\n- CFPB, You could still end up paying interest on a zero percent interest credit card offer: https://www.consumerfinance.gov/about-us/blog/you-could-still-end-up-paying-interest-on-a-zero-percent-interest-credit-card-offer/\n- CFPB, What is the difference between a loan interest rate and the APR?: https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/\n- Regulation Z, 12 CFR 1026.7(b)(12), minimum payment warning: https://www.consumerfinance.gov/rules-policy/regulations/1026/7/\n- FTC, How To Get Out of Debt (Dec 2025): https://consumer.ftc.gov/articles/how-get-out-debt\n- National Foundation for Credit Counseling: https://www.nfcc.org\n\nFor education only. Not financial advice. We don't recommend any lender, card or company.\n\n#debtfree #personalfinance #creditcarddebt #debtsnowball #moneytips",
+ "tags": [
+  "how to pay off debt fast",
+  "debt avalanche vs debt snowball",
+  "debt snowball",
+  "debt avalanche",
+  "pay off credit card debt",
+  "minimum payment trap",
+  "balance transfer",
+  "debt consolidation loan",
+  "credit counseling",
+  "get out of debt",
+  "personal finance",
+  "debt free"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo pagar deudas rápido: avalancha vs bola de nieve",
+   "summary": "Cómo salir de deudas rápido: comparamos mes a mes el método avalancha y el método bola de nieve para un hogar de ejemplo con 25.000 dólares de deuda y 1.000 dólares al mes. La avalancha ahorra unos 587 dólares; la bola de nieve elimina la primera deuda 16 meses antes. Pagando solo el mínimo, tardarían más de 21 años."
+  },
+  "pt": {
+   "title": "Como quitar dívidas rápido: avalanche vs bola de neve",
+   "summary": "Como sair das dívidas mais rápido: comparamos mês a mês o método avalanche e o bola de neve para uma família de exemplo com 25.000 dólares de dívida e 1.000 dólares por mês. O avalanche economiza cerca de 587 dólares; o bola de neve quita a primeira dívida 16 meses antes. Pagando só o mínimo, levariam mais de 21 anos."
+  },
+  "hi": {
+   "title": "क़र्ज़ जल्दी कैसे चुकाएँ: एवलांच बनाम स्नोबॉल, असली हिसाब",
+   "summary": "क़र्ज़ जल्दी चुकाने के दो मशहूर तरीक़े, एवलांच और स्नोबॉल, एक उदाहरण परिवार पर महीने-दर-महीने: 25,000 डॉलर का क़र्ज़ और हर महीने 1,000 डॉलर। एवलांच लगभग 587 डॉलर बचाता है; स्नोबॉल पहला क़र्ज़ 16 महीने पहले ख़त्म करता है। सिर्फ़ मिनिमम भरने पर 21 साल से ज़्यादा लगेंगे।"
+  },
+  "id": {
+   "title": "Cara Cepat Lunasi Utang: Avalanche vs Snowball",
+   "summary": "Cara cepat melunasi utang: kami bandingkan metode avalanche dan snowball bulan demi bulan untuk satu rumah tangga contoh dengan utang 25.000 dolar dan 1.000 dolar per bulan. Avalanche menghemat sekitar 587 dolar; snowball melunasi utang pertama 16 bulan lebih cepat. Jika hanya membayar minimum, butuh lebih dari 21 tahun."
+  },
+  "de": {
+   "title": "Schulden schnell abbezahlen: Lawine vs Schneeball",
+   "summary": "Schulden schneller abbezahlen: Wir vergleichen die Lawinen- und die Schneeball-Methode Monat für Monat für einen Beispielhaushalt mit 25.000 Dollar Schulden und 1.000 Dollar im Monat. Die Lawine spart rund 587 Dollar; der Schneeball tilgt die erste Schuld 16 Monate früher. Nur mit Mindestzahlungen dauert es über 21 Jahre."
+  },
+  "fr": {
+   "title": "Rembourser ses dettes vite : avalanche ou boule de neige",
+   "summary": "Rembourser ses dettes plus vite : nous comparons mois par mois la méthode avalanche et la boule de neige pour un foyer type avec 25 000 dollars de dettes et 1 000 dollars par mois. L'avalanche économise environ 587 dollars ; la boule de neige solde la première dette 16 mois plus tôt. Avec seulement le minimum, plus de 21 ans."
+  }
+ },
+ "scenes": [
+  {
+   "say": "Twenty-five thousand dollars of debt. Paid off in thirty months, or in more than twenty-one years. Same family, same debts. The only difference is the plan.",
+   "visual": {
+    "type": "versus",
+    "title": "Same $25,000 of debt",
+    "left": {
+     "label": "Minimum payments only",
+     "value": "21+ years",
+     "sub": "≈ $19,630 in interest",
+     "color": "red"
+    },
+    "right": {
+     "label": "A fixed $1,000 a month",
+     "value": "30 months",
+     "sub": "≈ $4,468 in interest",
+     "color": "green"
+    },
+    "verdict": "Example household · our simulation"
+   }
+  },
+  {
+   "say": "We'll take one household, run their debts month by month, and race the two most famous payoff methods: the avalanche and the snowball.",
+   "visual": {
+    "type": "title",
+    "title": "Avalanche vs Snowball",
+    "sub": "one household · month by month · real math"
+   }
+  },
+  {
+   "say": "One saves more money. The other gets the first debt crossed off sixteen months sooner. By the end, you'll know which one research links to people actually finishing, plus a simple four-step plan.",
+   "visual": {
+    "type": "bullets",
+    "title": "What you'll see",
+    "items": [
+     "Which method saves more",
+     "Which gets the first win sooner",
+     "What research says about sticking with it",
+     "A simple 4-step plan"
+    ]
+   }
+  },
+  {
+   "say": "Chapter one. Why debt costs so much.",
+   "visual": {
+    "type": "chapter",
+    "n": 1,
+    "title": "Why debt costs so much"
+   }
+  },
+  {
+   "say": "First, the big picture. Americans owed about nineteen point one trillion dollars at the end of September, according to the New York Fed. Credit cards alone: one point two nine trillion.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/ny_fed_cornerstone.jpg",
+    "layout": "side",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "value": "$19.1 trillion",
+    "label": "US household debt, Q3 2026",
+    "sub": "credit cards: $1.29 trillion · New York Fed",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "And it keeps growing. Household debt rose three hundred thirty-four billion dollars in just three months. Card balances rose twenty-two billion.",
+   "visual": {
+    "type": "stat_grid",
+    "title": "Q3 2026, in three months (New York Fed)",
+    "items": [
+     {
+      "value": "+$334B",
+      "label": "household debt",
+      "sub": "to $19.1 trillion",
+      "color": "gold"
+     },
+     {
+      "value": "+$22B",
+      "label": "credit card balances",
+      "sub": "to $1.29 trillion",
+      "color": "red"
+     },
+     {
+      "value": "5.0%",
+      "label": "of debt delinquent",
+      "sub": "in some stage",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Card debt is also expensive. The Federal Reserve says the average rate on card accounts that paid interest was twenty-two point three six percent in the third quarter. In twenty twenty-one, it was sixteen point four five.",
+   "visual": {
+    "type": "line",
+    "title": "Average card rate, accounts charged interest (%)",
+    "format": "num",
+    "x": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "series": [
+     {
+      "label": "22.36%",
+      "values": [
+       16.45,
+       17.91,
+       22.15,
+       22.89,
+       22.32,
+       22.36
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "At that rate, a balance grows by about one point eight six percent every month. On five thousand dollars, that's about ninety-three dollars of interest in the first month alone.",
+   "visual": {
+    "type": "equation",
+    "title": "What 22.36% a year means",
+    "lines": [
+     {
+      "text": "22.36% ÷ 12 ≈ 1.86% a month",
+      "color": "muted",
+      "size": 80
+     },
+     {
+      "text": "$5,000 → ≈ $93 interest",
+      "color": "red",
+      "size": 110
+     },
+     {
+      "text": "in the first month · Federal Reserve G.19, Q3 2026",
+      "color": "text",
+      "size": 44
+     }
+    ]
+   }
+  },
+  {
+   "say": "So most households have several debts, at very different rates. Where do you even start? With a list.",
+   "visual": {
+    "type": "quote",
+    "text": "Several debts.\nDifferent rates.\nWhere do you start?",
+    "first_color": "text",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Chapter two. List your debts.",
+   "visual": {
+    "type": "chapter",
+    "n": 2,
+    "title": "List your debts"
+   }
+  },
+  {
+   "say": "Step one is boring, and it's the one most people skip. Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bill_due_dates_planner.jpg",
+    "layout": "side",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "Step one: the list",
+    "value": "3 numbers",
+    "label": "balance · rate · minimum",
+    "sub": "for every debt, in one place",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Here's our example household. The numbers are made up, but realistic. A big card at twenty-four percent, a bit above the national average. A smaller card at eighteen. A personal loan at twelve, and a car loan at seven and a half, both close to average bank rates.",
+   "visual": {
+    "type": "table",
+    "title": "Our example household (illustration)",
+    "header": [
+     "Debt",
+     "Balance",
+     "Rate",
+     "Minimum"
+    ],
+    "rows": [
+     [
+      "Card A",
+      "$9,000",
+      "24%",
+      "$270"
+     ],
+     [
+      "Card B",
+      "$1,500",
+      "18%",
+      "$37.50"
+     ],
+     [
+      "Personal loan",
+      "$4,500",
+      "12%",
+      "$160"
+     ],
+     [
+      "Car loan",
+      "$10,000",
+      "7.5%",
+      "$260"
+     ]
+    ],
+    "col_colors": {
+     "1": "text",
+     "2": "red",
+     "3": "gold"
+    }
+   }
+  },
+  {
+   "say": "On the cards, we use a common minimum formula: the month's interest plus one percent of the balance, at least thirty-five dollars. The loans have fixed payments.",
+   "visual": {
+    "type": "equation",
+    "title": "Card minimum payment (our assumption)",
+    "lines": [
+     {
+      "text": "Interest + 1% of the balance",
+      "color": "gold",
+      "size": 96
+     },
+     {
+      "text": "at least $35",
+      "color": "text",
+      "size": 70
+     },
+     {
+      "text": "Card A, month one: $180 + $90 = $270",
+      "color": "muted",
+      "size": 56
+     }
+    ]
+   }
+  },
+  {
+   "say": "In total, they owe twenty-five thousand dollars, and the minimums add up to about seven hundred twenty-eight dollars a month.",
+   "visual": {
+    "type": "donut",
+    "title": "$25,000 of debt",
+    "segments": [
+     {
+      "label": "Card A",
+      "value": 9000,
+      "color": "red",
+      "display": "$9K"
+     },
+     {
+      "label": "Card B",
+      "value": 1500,
+      "color": "gold",
+      "display": "$1.5K"
+     },
+     {
+      "label": "Personal loan",
+      "value": 4500,
+      "color": "blue",
+      "display": "$4.5K"
+     },
+     {
+      "label": "Car loan",
+      "value": 10000,
+      "color": "slate",
+      "display": "$10K"
+     }
+    ],
+    "center": "$25,000",
+    "center_sub": "minimums ≈ $728/mo"
+   }
+  },
+  {
+   "say": "Now the key decision. They pick one fixed number, one thousand dollars a month for debt, every month, even as minimums fall. That leaves about two hundred seventy-two dollars extra in month one.",
+   "visual": {
+    "type": "waterfall",
+    "title": "Month one: where the $1,000 goes",
+    "steps": [
+     {
+      "label": "Budget",
+      "value": 1000,
+      "kind": "start",
+      "display": "$1,000"
+     },
+     {
+      "label": "Card A",
+      "value": 270.0,
+      "kind": "minus",
+      "display": "−$270",
+      "color": "red"
+     },
+     {
+      "label": "Card B",
+      "value": 37.5,
+      "kind": "minus",
+      "display": "−$38",
+      "color": "red"
+     },
+     {
+      "label": "Personal",
+      "value": 160,
+      "kind": "minus",
+      "display": "−$160",
+      "color": "red"
+     },
+     {
+      "label": "Car",
+      "value": 260,
+      "kind": "minus",
+      "display": "−$260",
+      "color": "red"
+     },
+     {
+      "label": "Extra",
+      "value": 272.5,
+      "kind": "total",
+      "display": "$272",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The real question is where that extra money goes. And that's exactly where the two methods split.",
+   "visual": {
+    "type": "stat",
+    "value": "$272",
+    "label": "extra in month one",
+    "sub": "but which debt gets it?",
+    "color": "green"
+   }
+  },
+  {
+   "say": "Chapter three. The race.",
+   "visual": {
+    "type": "chapter",
+    "n": 3,
+    "title": "The race"
+   }
+  },
+  {
+   "say": "The avalanche sends the extra to the highest interest rate first. The snowball sends it to the smallest balance first, whatever its rate.",
+   "visual": {
+    "type": "versus",
+    "title": "Two ways to aim the extra",
+    "left": {
+     "label": "Avalanche",
+     "value": "Top rate",
+     "sub": "Card A · 24%",
+     "color": "blue"
+    },
+    "right": {
+     "label": "Snowball",
+     "value": "Smallest",
+     "sub": "Card B · $1,500",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Both pay every minimum, every month. And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_fanned.jpg",
+    "layout": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "When one debt is gone",
+    "value": "Its payment rolls on",
+    "label": "into the next debt on the list",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Avalanche first. All the extra goes to Card A at twenty-four percent. It's the biggest debt, so it takes a while: gone in month twenty-one. Then Card B in month twenty-three, the personal loan in twenty-five, and the car in month thirty.",
+   "visual": {
+    "type": "timeline",
+    "title": "Avalanche: debts paid off",
+    "events": [
+     {
+      "when": "Month 21",
+      "text": "Card A",
+      "color": "blue"
+     },
+     {
+      "when": "Month 23",
+      "text": "Card B",
+      "color": "blue"
+     },
+     {
+      "when": "Month 25",
+      "text": "Personal\nloan",
+      "color": "blue"
+     },
+     {
+      "when": "Month 30",
+      "text": "Car\nloan",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Notice something. For twenty months, not a single debt gets crossed off. That's a long time to keep going on willpower.",
+   "visual": {
+    "type": "stat",
+    "value": "20 months",
+    "label": "before the first debt is gone",
+    "sub": "avalanche, in our example",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Now the snowball. Card B is gone in month five. The personal loan in month fourteen. Card A in month twenty-six, and the car in month thirty-one.",
+   "visual": {
+    "type": "timeline",
+    "title": "Snowball: debts paid off",
+    "events": [
+     {
+      "when": "Month 5",
+      "text": "Card B",
+      "color": "green"
+     },
+     {
+      "when": "Month 14",
+      "text": "Personal\nloan",
+      "color": "green"
+     },
+     {
+      "when": "Month 26",
+      "text": "Card A",
+      "color": "green"
+     },
+     {
+      "when": "Month 31",
+      "text": "Car\nloan",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the cost. This line is the extra interest the snowball pays, month by month. It keeps growing while Card A sits at twenty-four percent, then it stops.",
+   "visual": {
+    "type": "line",
+    "title": "Extra interest paid with the snowball, so far",
+    "x": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "series": [
+     {
+      "label": "+$587",
+      "values": [
+       0.0,
+       0.0,
+       1.3625000000000682,
+       4.150562500000092,
+       8.428894687500133,
+       14.263888620312628,
+       21.765732847015897,
+       32.57945798058131,
+       46.83002329579131,
+       64.64496569005905,
+       86.15318141384523,
+       111.48646381136496,
+       140.77956689181883,
+       174.17027020198748,
+       211.7994450267597,
+       250.32273530761358,
+       288.21674858740107,
+       325.4545126607263,
+       362.0083661728736,
+       397.8499432521876,
+       432.9501578179443,
+       467.27918755703286,
+       498.8216742967952,
+       526.7365896818828,
+       549.0916100795812,
+       564.6119337712735,
+       572.0320025035762,
+       575.6072025192234,
+       579.2047475349691,
+       582.8247772070627,
+       586.4674320646072,
+       586.8097016747397
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Final score. Avalanche: debt-free in thirty months, about four thousand four hundred seventy dollars of interest. Snowball: thirty-one months, about five thousand fifty-five. So the avalanche saves about five hundred eighty-seven dollars, and a month.",
+   "visual": {
+    "type": "table",
+    "title": "Final score (our example)",
+    "header": [
+     "",
+     "Debt-free",
+     "Interest",
+     "First win"
+    ],
+    "rows": [
+     [
+      "Avalanche",
+      "30 mo",
+      "$4,468",
+      "month 21"
+     ],
+     [
+      "Snowball",
+      "31 mo",
+      "$5,055",
+      "month 5"
+     ],
+     [
+      "Difference",
+      "1 mo",
+      "$587",
+      "16 mo"
+     ]
+    ],
+    "highlight_row": 2,
+    "col_colors": {
+     "1": "text",
+     "2": "red",
+     "3": "green"
+    }
+   }
+  },
+  {
+   "say": "So the math says avalanche, every time. The snowball paid about thirteen percent more interest here. But the snowball got its first win sixteen months sooner. Does that matter? Researchers have actually tested it.",
+   "visual": {
+    "type": "columns",
+    "title": "Months until the first debt is gone",
+    "format": "num",
+    "highlight": 1,
+    "items": [
+     {
+      "label": "Snowball",
+      "value": 5,
+      "display": "month 5",
+      "color": "green"
+     },
+     {
+      "label": "Avalanche",
+      "value": 21,
+      "display": "month 21",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Chapter four. What research says.",
+   "visual": {
+    "type": "chapter",
+    "n": 4,
+    "title": "What research says"
+   }
+  },
+  {
+   "say": "In twenty twelve, Kellogg researchers David Gal and Blakeley McShane studied about six thousand people in a debt settlement program.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/piggy_bank_coin_drop.jpg",
+    "layout": "side",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "Gal & McShane (2012)",
+    "value": "≈ 6,000 people",
+    "label": "in a debt settlement program",
+    "sub": "Journal of Marketing Research",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "They found that closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+   "visual": {
+    "type": "quote",
+    "text": "Closing accounts predicted\nsuccessful debt elimination",
+    "first_color": "text",
+    "color": "green",
+    "source": "regardless of the dollar size · Gal & McShane, Journal of Marketing Research, 2012"
+   }
+  },
+  {
+   "say": "A twenty sixteen study in the Journal of Consumer Research found something similar. Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt. The boost was biggest when the money went to the smallest balances.",
+   "visual": {
+    "type": "bullets",
+    "title": "Kettle, Trudel, Blanchard & Häubl (2016)",
+    "items": [
+     "Focus on one account, not all of them",
+     "Motivation goes up",
+     "Biggest boost: the smallest balances"
+    ]
+   }
+  },
+  {
+   "say": "Two honest caveats. These studies link small wins with sticking with it. They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+   "visual": {
+    "type": "stat_grid",
+    "title": "Read the research carefully",
+    "items": [
+     {
+      "value": "Linked",
+      "label": "small wins & finishing",
+      "sub": "not proof for everyone",
+      "color": "gold"
+     },
+     {
+      "value": "$587",
+      "label": "avalanche still saves",
+      "sub": "in our example",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So here's a fair rule. If you'll stick with it no matter what, use the avalanche. If you need early wins to keep going, the snowball's extra cost may be worth it. The best method is the one you finish.",
+   "visual": {
+    "type": "versus",
+    "title": "Which should you pick?",
+    "left": {
+     "label": "You stay on track",
+     "value": "Avalanche",
+     "sub": "least interest",
+     "color": "blue"
+    },
+    "right": {
+     "label": "You need early wins",
+     "value": "Snowball",
+     "sub": "faster first win",
+     "color": "green"
+    },
+    "verdict": "The best method is the one you finish"
+   }
+  },
+  {
+   "say": "But what if you could shrink the interest rate itself? That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/card_payment_terminal.jpg",
+    "layout": "full",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "title": "Can you lower the rate?",
+    "label": "balance transfers & consolidation loans: both have traps"
+   }
+  },
+  {
+   "say": "Chapter five. Balance transfers and consolidation.",
+   "visual": {
+    "type": "chapter",
+    "n": 5,
+    "title": "Transfers and consolidation"
+   }
+  },
+  {
+   "say": "A balance transfer moves card debt to a new card with a low or zero percent rate for a set time. It's rarely free. Experian says transfer fees are typically three to five percent of the amount.",
+   "visual": {
+    "type": "stat",
+    "value": "3%–5%",
+    "label": "typical balance transfer fee",
+    "sub": "of the amount you move · Experian, 2026",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Say Card A's nine thousand moves to an example offer: zero percent for fifteen months, with a three percent fee. That's two hundred seventy dollars, added to the balance.",
+   "visual": {
+    "type": "equation",
+    "title": "Example transfer (illustration)",
+    "lines": [
+     {
+      "text": "$9,000 × 3% fee",
+      "color": "muted",
+      "size": 84
+     },
+     {
+      "text": "= $270 added",
+      "color": "red",
+      "size": 120
+     },
+     {
+      "text": "then 0% for 15 months, 24% after",
+      "color": "text",
+      "size": 54
+     }
+    ]
+   }
+  },
+  {
+   "say": "Keep the same thousand-dollar avalanche plan, and the total cost falls from about four thousand four hundred seventy dollars to about two thousand five hundred seventy, fee included. Debt-free two months sooner. Even so, about eleven hundred dollars is still on that card when the promo ends.",
+   "visual": {
+    "type": "hbars",
+    "title": "Interest + fees, avalanche plan",
+    "items": [
+     {
+      "label": "No transfer",
+      "value": 4468.295705556531,
+      "display": "$4,468",
+      "color": "red"
+     },
+     {
+      "label": "With transfer",
+      "value": 2572.8141040067594,
+      "display": "$2,573",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the trap. Pay only the minimum on that card during the promo, and fifteen months later almost eight thousand dollars is still there, now back at twenty-four percent. And new purchases on that card may be charged interest right away.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_card_tap_terminal_hand.jpg",
+    "layout": "side",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "title": "The 0% trap",
+    "value": "≈ $7,973",
+    "label": "still owed after 15 months of minimums",
+    "sub": "back at 24% · new purchases may be charged right away (CFPB)",
+    "color": "red"
+   }
+  },
+  {
+   "say": "A consolidation loan rolls several debts into one fixed loan. The Fed's average rate on a two-year bank personal loan was eleven point nine percent. Card accounts paying interest averaged twenty-two point three six, almost double.",
+   "visual": {
+    "type": "versus",
+    "title": "Bank rates, Q3 2026 (Federal Reserve)",
+    "left": {
+     "label": "Credit card",
+     "value": "22.36%",
+     "sub": "accounts charged interest",
+     "color": "red"
+    },
+    "right": {
+     "label": "2-year personal loan",
+     "value": "11.9%",
+     "sub": "average at banks",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Our two cards, ten and a half thousand dollars, at that rate over two years: about four hundred ninety-four dollars a month, then done. Compare the A-P-R, which adds the loan's fees to the rate, not just the rate itself.",
+   "visual": {
+    "type": "count",
+    "to": 494,
+    "prefix": "$",
+    "label": "a month for 24 months",
+    "sub": "$10,500 at 11.9% · illustration",
+    "color": "green"
+   }
+  },
+  {
+   "say": "The catch with both: they only work if the cards stay at zero. Run them up again, and you owe the loan and the cards. The F-T-C also warns that a loan backed by your home puts the home at risk.",
+   "visual": {
+    "type": "bullets",
+    "title": "Before you transfer or consolidate",
+    "color": "red",
+    "items": [
+     "Pay it off before the promo ends",
+     "Don't run the cards up again",
+     "Compare APRs, not just rates",
+     "Home-backed loan = home at risk (FTC)"
+    ]
+   }
+  },
+  {
+   "say": "Which brings us to the most common debt plan of all, and the most expensive one.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/online_shopping_phone_cart.jpg",
+    "layout": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "The most common plan",
+    "label": "...and the most expensive one"
+   }
+  },
+  {
+   "say": "Chapter six. The minimum payment trap.",
+   "visual": {
+    "type": "chapter",
+    "n": 6,
+    "title": "The minimum payment trap"
+   }
+  },
+  {
+   "say": "Paying only the minimums. Same household, same debts. Instead of thirty months, it takes two hundred fifty-nine months. That's more than twenty-one years.",
+   "visual": {
+    "type": "line",
+    "title": "Total balance owed, by year",
+    "x": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "series": [
+     {
+      "label": "Minimums only",
+      "values": [
+       25000.0,
+       19891.60516749278,
+       14501.058274654099,
+       9215.110258974775,
+       6166.962519293209,
+       5198.910046057237,
+       4364.922332467472,
+       3869.0011217150477,
+       3429.4240629409537,
+       3039.7896080901246,
+       2694.423521810989,
+       2388.2962477293545,
+       2116.949663163697,
+       1876.4321556128564,
+       1663.2410755369217,
+       1474.2717273727912,
+       1306.7721559420477,
+       1158.3030698069015,
+       999.5852234147558,
+       798.2926170772785,
+       543.0049207836643,
+       219.23839470651282,
+       0.0
+      ],
+      "color": "red"
+     },
+     {
+      "label": "Plan",
+      "values": [
+       25000.0,
+       16030.404757159842,
+       5357.021376506506,
+       0.0
+      ],
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why? The minimum shrinks as the balance shrinks. Five years in, Card A still owes about four thousand nine hundred dollars, and its minimum is down to about one hundred forty-eight. You pay less, so you pay longer.",
+   "visual": {
+    "type": "stat_grid",
+    "title": "Card A, minimums only",
+    "items": [
+     {
+      "value": "$270",
+      "label": "minimum, month one",
+      "sub": "on $9,000",
+      "color": "gold"
+     },
+     {
+      "value": "$148",
+      "label": "minimum, year five",
+      "sub": "still owes ≈ $4.9K",
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In total, they'd pay about nineteen thousand six hundred dollars in interest, on twenty-five thousand borrowed. About forty-four thousand six hundred dollars in all.",
+   "visual": {
+    "type": "waterfall",
+    "title": "Minimums only: what they'd pay",
+    "steps": [
+     {
+      "label": "Borrowed",
+      "value": 25000,
+      "kind": "start",
+      "display": "$25,000"
+     },
+     {
+      "label": "Interest",
+      "value": 19629.557547515582,
+      "kind": "plus",
+      "display": "+$19,630",
+      "color": "red"
+     },
+     {
+      "label": "Total paid",
+      "value": 44629.55754751558,
+      "kind": "total",
+      "display": "$44,630",
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The fix doesn't even need a bigger budget. Just never let the payment shrink. Keep paying the first month's seven hundred twenty-eight dollars, and the same avalanche plan is done in forty-seven months, not two hundred fifty-nine, with less than half the interest.",
+   "visual": {
+    "type": "hbars",
+    "title": "Months to debt-free",
+    "format": "num",
+    "items": [
+     {
+      "label": "Minimums only",
+      "value": 259,
+      "display": "259 mo",
+      "color": "red"
+     },
+     {
+      "label": "Keep $728 fixed",
+      "value": 47,
+      "display": "47 mo",
+      "color": "gold"
+     },
+     {
+      "label": "$1,000 fixed",
+      "value": 30,
+      "display": "30 mo",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your card statement must show how long the minimum alone would take. Look for the minimum payment warning box. And if even the minimums don't fit your budget, there's help that doesn't cost a fortune.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/check_credit_report_tiles.jpg",
+    "layout": "side",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "Check your statement",
+    "value": "The warning box",
+    "label": "\"Minimum Payment Warning\" on US card bills",
+    "sub": "Regulation Z · Credit CARD Act",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Chapter seven. Getting help, and your plan.",
+   "visual": {
+    "type": "chapter",
+    "n": 7,
+    "title": "Getting help, and your plan"
+   }
+  },
+  {
+   "say": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor. The National Foundation for Credit Counseling is one nonprofit network. The F-T-C says a counselor reviews your finances and can set up a debt management plan, which can take forty-eight months or more.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/business_meeting_coworkers.jpg",
+    "layout": "full",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "title": "Nonprofit credit counseling",
+    "value": "48+ months",
+    "label": "a debt management plan can take this long (FTC)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Ask about fees first. Nonprofit doesn't always mean free. And be careful with debt settlement companies. By law they can't charge you before they settle a debt. You could be sued while you wait, and forgiven debt may be taxed.",
+   "visual": {
+    "type": "bullets",
+    "title": "Red flags (FTC)",
+    "color": "red",
+    "items": [
+     "Fees before any help is given",
+     "\"Nonprofit\" isn't the same as free",
+     "Settlement: you could be sued meanwhile",
+     "Forgiven debt may be taxable"
+    ]
+   }
+  },
+  {
+   "say": "Here's the whole plan in four steps. One: list every debt. Two: pick one fixed monthly number, and never let it shrink. Three: choose avalanche or snowball, and aim all the extra at one debt. Four: when a debt is gone, roll its payment into the next.",
+   "visual": {
+    "type": "flywheel",
+    "title": "Your 4-step plan",
+    "center": "Debt-free",
+    "steps": [
+     "1 · List every debt",
+     "2 · One fixed number",
+     "3 · Avalanche or snowball",
+     "4 · Roll payments on"
+    ]
+   }
+  },
+  {
+   "say": "Same twenty-five thousand dollars. Thirty months with a plan, more than twenty-one years without one. The method matters less than the plan. And the plan only works if you start.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/family_beach_sunset.jpg",
+    "layout": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "title": "30 months, or 21+ years",
+    "label": "the method matters less than the plan"
+   }
+  },
+  {
+   "say": "If this helped, subscribe. We break down how money really works, every week.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "How money",
+     "really works."
+    ],
+    "sub": "Subscribe for weekly breakdowns"
+   }
+  }
+ ]
+}
