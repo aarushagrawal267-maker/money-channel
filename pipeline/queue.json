@@ -318,7 +318,7 @@
       "currency": "usd",
       "idea": "Phil Knight sold shoes from his car. Then came Nike",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -348,7 +348,7 @@
       "currency": "inr",
       "idea": "Why the ₹1 lakh Tata Nano failed (India story)",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -388,7 +388,7 @@
       "currency": "inr",
       "idea": "How the IPL makes billions (India story)",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -448,7 +448,7 @@
       "currency": "usd",
       "idea": "How 10-minute delivery works, and what it costs",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -468,7 +468,7 @@
       "currency": "usd",
       "idea": "McDonald's is really a real-estate business",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -498,7 +498,7 @@
       "currency": "usd",
       "idea": "Ray Kroc: the milkshake-machine salesman behind McDonald's",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -518,7 +518,7 @@
       "currency": "usd",
       "idea": "Why 'make $10K a month online' ads are lies",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
     },
     {
@@ -528,6 +528,206 @@
       "currency": "usd",
       "status": "rendered",
       "week": 2
+    },
+    {
+      "slug": "gyms_business",
+      "kind": "short",
+      "pillar": "business",
+      "currency": "usd",
+      "idea": "How Does Planet Fitness Make Money? 7,000 Members a Gym",
+      "spec": "059_gyms_business",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "four_percent_rule",
+      "kind": "short",
+      "pillar": "money_math",
+      "currency": "usd",
+      "idea": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
+      "spec": "067_four_percent_rule",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "tata_nano",
+      "kind": "short",
+      "pillar": "case_study",
+      "currency": "inr",
+      "idea": "Why Did the Tata Nano Fail? The ₹1 Lakh Car",
+      "spec": "064_tata_nano",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "phil_knight",
+      "kind": "short",
+      "pillar": "founder",
+      "currency": "usd",
+      "idea": "How Did Nike Start? A $50 Loan From Phil Knight's Dad",
+      "spec": "062_phil_knight",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "stock_splits",
+      "kind": "short",
+      "pillar": "markets",
+      "currency": "usd",
+      "idea": "Does a Stock Split Make You Richer? Nvidia's 10-for-1",
+      "spec": "071_stock_splits",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "starbucks_bank",
+      "kind": "short",
+      "pillar": "business",
+      "currency": "usd",
+      "idea": "Is Starbucks a Bank? Its $1.7B Interest-Free Loan",
+      "spec": "060_starbucks_bank",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "payday_loans",
+      "kind": "short",
+      "pillar": "financing_traps",
+      "currency": "usd",
+      "idea": "Payday Loan APR: Why a $15 Fee Is 391%",
+      "spec": "069_payday_loans",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "lego_comeback",
+      "kind": "short",
+      "pillar": "case_study",
+      "currency": "usd",
+      "idea": "Why LEGO Almost Went Bankrupt (and How It Came Back)",
+      "spec": "065_lego_comeback",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "online_income_ads",
+      "kind": "short",
+      "pillar": "earn_more",
+      "currency": "usd",
+      "idea": "Make $10K a Month Online? What FTC Data Shows",
+      "spec": "073_online_income_ads",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "mcdonalds_rent",
+      "kind": "short",
+      "pillar": "business",
+      "currency": "usd",
+      "idea": "Is McDonald's a Real Estate Company? $10.4B in Rent",
+      "spec": "056_mcdonalds_rent",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "car_depreciation",
+      "kind": "short",
+      "pillar": "money_math",
+      "currency": "usd",
+      "idea": "How Much Value Does a New Car Lose? About $14,000",
+      "spec": "068_car_depreciation",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "ray_kroc",
+      "kind": "short",
+      "pillar": "founder",
+      "currency": "usd",
+      "idea": "Did Ray Kroc Found McDonald's? The $2.7M Buyout",
+      "spec": "063_ray_kroc",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "sp500_top10",
+      "kind": "short",
+      "pillar": "markets",
+      "currency": "usd",
+      "idea": "How Much of the S&P 500 Is Just 10 Stocks?",
+      "spec": "072_sp500_top10",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "ipl_money",
+      "kind": "short",
+      "pillar": "business",
+      "currency": "inr",
+      "idea": "How Does the IPL Make Money? The $6.2 Billion Answer",
+      "spec": "057_ipl_money",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "side_hustle_tax",
+      "kind": "short",
+      "pillar": "earn_more",
+      "currency": "usd",
+      "idea": "How Much Tax Do You Pay on a Side Hustle? (US)",
+      "spec": "074_side_hustle_tax",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "toys_r_us",
+      "kind": "short",
+      "pillar": "case_study",
+      "currency": "usd",
+      "idea": "Why Did Toys R Us Go Bankrupt? Debt From a Buyout",
+      "spec": "066_toys_r_us",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "quick_commerce",
+      "kind": "short",
+      "pillar": "business",
+      "currency": "inr",
+      "idea": "How Does 10-Minute Delivery Make Money? (India)",
+      "spec": "058_quick_commerce",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "avalanche_vs_snowball",
+      "kind": "short",
+      "pillar": "financing_traps",
+      "currency": "usd",
+      "idea": "Debt Snowball vs Avalanche: Which One Costs Less?",
+      "spec": "070_avalanche_vs_snowball",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "costco_hot_dog",
+      "kind": "short",
+      "pillar": "business",
+      "currency": "usd",
+      "idea": "Why Is the Costco Hot Dog Still $1.50? The Real Reason",
+      "spec": "075_costco_hot_dog",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "extended_warranty",
+      "kind": "short",
+      "pillar": "financing_traps",
+      "currency": "usd",
+      "idea": "Are Extended Warranties Worth It? Why Stores Push Them",
+      "spec": "061_extended_warranty",
+      "status": "rendered",
+      "week": 4
     }
   ],
   "long": [
@@ -678,8 +878,38 @@
       "currency": "usd",
       "idea": "Phil Knight and Nike: From a Car Trunk to a Global Brand",
       "spec": null,
-      "status": "idea",
+      "status": "done_as_week4",
       "week": null
+    },
+    {
+      "slug": "nike",
+      "kind": "long",
+      "pillar": "founder",
+      "currency": "usd",
+      "idea": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
+      "spec": "L015_nike",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "mcdonalds",
+      "kind": "long",
+      "pillar": "business",
+      "currency": "usd",
+      "idea": "How McDonald's Really Makes Money",
+      "spec": "L016_mcdonalds",
+      "status": "rendered",
+      "week": 4
+    },
+    {
+      "slug": "debt_payoff",
+      "kind": "long",
+      "pillar": "financing_traps",
+      "currency": "usd",
+      "idea": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+      "spec": "L017_debt_payoff",
+      "status": "rendered",
+      "week": 4
     }
   ]
 }
