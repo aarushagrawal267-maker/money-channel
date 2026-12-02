@@ -756,5 +756,115 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "059_gyms_business",
+    "video_id": "2OWwdsSlzZY",
+    "url": "https://youtu.be/2OWwdsSlzZY",
+    "title": "How Does Planet Fitness Make Money? 7,000 Members a Gym",
+    "uploaded_at": "2026-12-02T05:28:53Z",
+    "publish_at": "2026-12-14T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "067_four_percent_rule",
+    "video_id": "nmxfA836Rz0",
+    "url": "https://youtu.be/nmxfA836Rz0",
+    "title": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
+    "uploaded_at": "2026-12-02T05:29:29Z",
+    "publish_at": "2026-12-14T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "064_tata_nano",
+    "video_id": "J2hES_neg4c",
+    "url": "https://youtu.be/J2hES_neg4c",
+    "title": "Why Did the Tata Nano Fail? The ₹1 Lakh Car",
+    "uploaded_at": "2026-12-02T05:30:05Z",
+    "publish_at": "2026-12-14T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "L015_nike",
+    "video_id": "412hynYzcQk",
+    "url": "https://youtu.be/412hynYzcQk",
+    "title": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
+    "uploaded_at": "2026-12-02T05:30:45Z",
+    "publish_at": "2026-12-14T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "062_phil_knight",
+    "video_id": "bhLL-4h36Ag",
+    "url": "https://youtu.be/bhLL-4h36Ag",
+    "title": "How Did Nike Start? A $50 Loan From Phil Knight's Dad",
+    "uploaded_at": "2026-12-02T05:31:35Z",
+    "publish_at": "2026-12-15T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "071_stock_splits",
+    "video_id": "26rqDloiQL0",
+    "url": "https://youtu.be/26rqDloiQL0",
+    "title": "Does a Stock Split Make You Richer? Nvidia's 10-for-1",
+    "uploaded_at": "2026-12-02T05:32:12Z",
+    "publish_at": "2026-12-15T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "060_starbucks_bank",
+    "video_id": "ZmHBBwXOubI",
+    "url": "https://youtu.be/ZmHBBwXOubI",
+    "title": "Is Starbucks a Bank? Its $1.7B Interest-Free Loan",
+    "uploaded_at": "2026-12-02T05:33:03Z",
+    "publish_at": "2026-12-15T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "069_payday_loans",
+    "video_id": "NwxIOTrT37A",
+    "url": "https://youtu.be/NwxIOTrT37A",
+    "title": "Payday Loan APR: Why a $15 Fee Is 391%",
+    "uploaded_at": "2026-12-02T05:33:40Z",
+    "publish_at": "2026-12-16T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "065_lego_comeback",
+    "video_id": "6aliPc0YD4Q",
+    "url": "https://youtu.be/6aliPc0YD4Q",
+    "title": "Why LEGO Almost Went Bankrupt (and How It Came Back)",
+    "uploaded_at": "2026-12-02T05:34:31Z",
+    "publish_at": "2026-12-16T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "073_online_income_ads",
+    "video_id": "PIGYxIkAJYU",
+    "url": "https://youtu.be/PIGYxIkAJYU",
+    "title": "Make $10K a Month Online? What FTC Data Shows",
+    "uploaded_at": "2026-12-02T05:35:07Z",
+    "publish_at": "2026-12-16T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
