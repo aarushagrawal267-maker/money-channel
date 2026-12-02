@@ -105,7 +105,7 @@ spec = {
          "visual": {"type": "pair", "title": "Ask first",
                     "left": {"label": "Payment plan", "sub": "ask who you owe", "color": "green"},
                     "right": {"label": "Credit union", "sub": "small-dollar loan", "color": "blue"}}},
-        {"say": "Credit union payday alternative loans can't be rolled over.",
+        {"say": "Federal credit union payday alternative loans can't be rolled over.",
          "visual": {"type": "equation", "title": "Federal credit union PALs",
                     "lines": [{"text": "No rollovers.", "color": "green", "size": 120},
                               {"text": "By rule.", "color": "text", "size": 96}]}},

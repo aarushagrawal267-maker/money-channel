@@ -69,7 +69,7 @@ spec = {
                   "photo": {"file": "assets/photos/car_dealership_new_cars.jpg", "focus": [0.55, 0.6]}},
     "scenes": [
         # hook: the payoff number on frame 0 + open loop ("here's why")
-        {"say": "A new car sheds fourteen thousand dollars in two years. Here's why.",
+        {"say": "The average new car loses fourteen thousand in two years. Here's how.",
          "visual": {"type": "photo", "file": "assets/photos/car_dealership_new_cars.jpg", "focus": [0.55, 0.6],
                     "value": "-" + K(loss[2]), "label": "lost in 2 years, average new car", "color": "red"}},
         {"say": "The average new car now sells for about fifty-one thousand.",
@@ -106,7 +106,7 @@ spec = {
          "visual": {"type": "equation", "title": "The lesson",
                     "lines": [{"text": "Buy 2–3 years old.", "color": "text", "size": 96},
                               {"text": "Keep it longer.", "color": "gold", "size": 110}]}},
-        # loop line: runs back into "A new car sheds fourteen thousand dollars..."
+        # loop line: runs back into "The average new car loses fourteen thousand..."
         {"say": "Let someone else pay for those first two years.",
          "visual": {"type": "cta", "lines": ["Skip the", "steepest drop."], "sub": "Follow for daily money lessons"}},
     ],

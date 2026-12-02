@@ -58,7 +58,7 @@
  },
  "scenes": [
   {
-   "say": "A new car sheds fourteen thousand dollars in two years. Here's why.",
+   "say": "The average new car loses fourteen thousand in two years. Here's how.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/car_dealership_new_cars.jpg",

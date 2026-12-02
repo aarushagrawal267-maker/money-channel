@@ -58,7 +58,7 @@
  },
  "scenes": [
   {
-   "say": "Ten thousand a month online? Regulators found most made under eighty-four.",
+   "say": "Ten thousand a month? Regulators found most M-L-M participants made under eighty-four.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/supercar_orange_parked.jpg",
@@ -67,7 +67,7 @@
      0.55
     ],
     "value": "<$84",
-    "label": "a month, most MLM sellers (FTC staff)",
+    "label": "a month, most MLM participants (FTC staff)",
     "color": "red"
    }
   },

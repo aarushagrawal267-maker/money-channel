@@ -41,9 +41,9 @@ assert round(se_tax) == 1_413                        # "about fourteen hundred d
 assert se_base < SS_WAGE_BASE_2026                   # wage base not reached
 assert 880 < income_tax < 900                        # "roughly nine hundred more" (892.18)
 assert round(total) == 2_305                         # hook / bars total "about twenty-three hundred"
-assert 0.22 < share < 0.25                           # "set aside about a quarter" (23%)
+assert 0.22 < share < 0.25                           # "a quarter or more": 23% here (12% bracket, federal only)
 assert se_tax + income_tax > EST_THRESHOLD           # this example would owe $1,000+ -> estimated payments apply
-# cross-check: in the 22% bracket the same profit costs ~30%, so "about a quarter" is a floor, said for the 12% case
+# cross-check: in the 22% bracket the same profit costs ~30% (plus any state tax), hence "a quarter or more"
 assert 0.29 < (se_tax + taxable_add * 0.22) / PROFIT < 0.31
 print(f"SE ${se_tax:,.2f}, income tax ${income_tax:,.2f}, total ${total:,.2f} ({share:.1%})")
 
@@ -58,8 +58,10 @@ spec = {
         "(12.4% Social Security + 2.9% Medicare) on 92.35% of your net profit, and it applies once net self-employment "
         f"earnings reach $400 a year. Example: ${PROFIT:,} of profit means about ${se_tax:,.0f} of self-employment "
         f"tax plus roughly ${income_tax:,.0f} of federal income tax in the 12% bracket: about ${total:,.0f} in all. "
-        "If you expect to owe $1,000 or more, the IRS expects quarterly estimated payments; the next one for 2026 "
-        "income is due January 15, 2027.\n\n"
+        "If you expect to owe $1,000 or more after withholding and credits, the IRS generally expects quarterly "
+        "estimated payments (if you also have a job, raising your paycheck withholding can cover it instead); the "
+        "last one for 2026 income is due January 15, 2027. Many people set aside 25% or more of side income for "
+        "taxes; the right share depends on your bracket and state.\n\n"
         f"Example assumptions (ours): ${PROFIT:,} net profit after business expenses, extra income taxed in the 12% "
         "federal bracket, half of the self-employment tax deducted, and the 20% qualified business income deduction "
         "applied. State and local taxes, credits and other income are not included; in the 22% bracket the same "
@@ -112,7 +114,7 @@ spec = {
                     "items": [{"label": "SE tax", "value": round(se_tax), "color": "red"},
                               {"label": "Income", "value": round(income_tax), "color": "gold"},
                               {"label": "Total", "value": round(total), "color": "slate"}]}},
-        {"say": "It applies once self-employment earnings reach four hundred dollars a year.",
+        {"say": "Self-employment tax applies once net earnings reach four hundred dollars a year.",
          "visual": {"type": "photo", "file": "assets/photos/food_delivery_cyclist.jpg", "focus": [0.6, 0.4],
                     "value": f"${SE_THRESHOLD}", "label": "net earnings a year: SE tax applies (IRS)",
                     "color": "gold"}},
@@ -121,12 +123,12 @@ spec = {
                     "lines": [{"text": f"Owe ${EST_THRESHOLD:,}+?", "color": "text", "size": 110},
                               {"text": "Pay 4 times", "color": "gold", "size": 110},
                               {"text": "a year", "color": "gold", "size": 90}]}},
-        {"say": "The next due date is January fifteenth.",
-         "visual": {"type": "stat", "value": NEXT_DUE, "label": "next estimated-tax due date",
-                    "sub": "for 2026 income (IRS)", "color": "green"}},
-        {"say": "Simple habit: set aside about a quarter of every side-hustle payment.",
+        {"say": "Last payment for twenty twenty-six income: January fifteenth.",
+         "visual": {"type": "stat", "value": NEXT_DUE, "label": "last estimated payment, 2026 income",
+                    "sub": "due Jan 15, 2027 (IRS)", "color": "green"}},
+        {"say": "Simple habit: set aside a quarter or more of every payment.",
          "visual": {"type": "photo", "file": "assets/photos/dollar_bills_100s.jpg", "focus": [0.5, 0.05],
-                    "value": "~25%", "label": "of each payment, into a tax pot", "color": "green"}},
+                    "value": "25%+", "label": "of each payment, into a tax pot", "color": "green"}},
         # loop line: runs back into "Make ten thousand on the side?..."
         {"say": "So that ten thousand doesn't surprise you in April.",
          "visual": {"type": "cta", "lines": ["Set it aside", "before spending."], "sub": "Follow for daily money lessons"}},

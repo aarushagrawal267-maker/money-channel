@@ -6,7 +6,7 @@
  "badge": "EARN MORE",
  "disclaimer": "Educational, not tax advice · US federal only · example",
  "title": "How Much Tax Do You Pay on a Side Hustle? (US)",
- "description": "How much tax do you pay on side hustle income in the US? On top of income tax, self-employment tax is 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of your net profit, and it applies once net self-employment earnings reach $400 a year. Example: $10,000 of profit means about $1,413 of self-employment tax plus roughly $892 of federal income tax in the 12% bracket: about $2,305 in all. If you expect to owe $1,000 or more, the IRS expects quarterly estimated payments; the next one for 2026 income is due January 15, 2027.\n\nExample assumptions (ours): $10,000 net profit after business expenses, extra income taxed in the 12% federal bracket, half of the self-employment tax deducted, and the 20% qualified business income deduction applied. State and local taxes, credits and other income are not included; in the 22% bracket the same profit costs about 30%. Educational only, not tax advice: check IRS.gov or a tax professional for your situation.\n\nSources: IRS, Self-employment tax (Social Security and Medicare taxes); IRS Topic no. 554, Self-employment tax; IRS Schedule SE (2026); IRS, Estimated taxes and Form 1040-ES (2026); IRC section 199A as amended by Public Law 119-21 (2025).\n\n#sidehustle #taxes #selfemployed #personalfinance #moneytips",
+ "description": "How much tax do you pay on side hustle income in the US? On top of income tax, self-employment tax is 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of your net profit, and it applies once net self-employment earnings reach $400 a year. Example: $10,000 of profit means about $1,413 of self-employment tax plus roughly $892 of federal income tax in the 12% bracket: about $2,305 in all. If you expect to owe $1,000 or more after withholding and credits, the IRS generally expects quarterly estimated payments (if you also have a job, raising your paycheck withholding can cover it instead); the last one for 2026 income is due January 15, 2027. Many people set aside 25% or more of side income for taxes; the right share depends on your bracket and state.\n\nExample assumptions (ours): $10,000 net profit after business expenses, extra income taxed in the 12% federal bracket, half of the self-employment tax deducted, and the 20% qualified business income deduction applied. State and local taxes, credits and other income are not included; in the 22% bracket the same profit costs about 30%. Educational only, not tax advice: check IRS.gov or a tax professional for your situation.\n\nSources: IRS, Self-employment tax (Social Security and Medicare taxes); IRS Topic no. 554, Self-employment tax; IRS Schedule SE (2026); IRS, Estimated taxes and Form 1040-ES (2026); IRC section 199A as amended by Public Law 119-21 (2025).\n\n#sidehustle #taxes #selfemployed #personalfinance #moneytips",
  "tags": [
   "side hustle taxes",
   "self employment tax",
@@ -148,7 +148,7 @@
    }
   },
   {
-   "say": "It applies once self-employment earnings reach four hundred dollars a year.",
+   "say": "Self-employment tax applies once net earnings reach four hundred dollars a year.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/food_delivery_cyclist.jpg",
@@ -186,17 +186,17 @@
    }
   },
   {
-   "say": "The next due date is January fifteenth.",
+   "say": "Last payment for twenty twenty-six income: January fifteenth.",
    "visual": {
     "type": "stat",
     "value": "Jan 15",
-    "label": "next estimated-tax due date",
-    "sub": "for 2026 income (IRS)",
+    "label": "last estimated payment, 2026 income",
+    "sub": "due Jan 15, 2027 (IRS)",
     "color": "green"
    }
   },
   {
-   "say": "Simple habit: set aside about a quarter of every side-hustle payment.",
+   "say": "Simple habit: set aside a quarter or more of every payment.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/dollar_bills_100s.jpg",
@@ -204,7 +204,7 @@
      0.5,
      0.05
     ],
-    "value": "~25%",
+    "value": "25%+",
     "label": "of each payment, into a tax pot",
     "color": "green"
    }

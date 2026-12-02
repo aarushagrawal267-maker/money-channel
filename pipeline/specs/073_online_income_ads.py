@@ -65,9 +65,9 @@ spec = {
                   "photo": {"file": "assets/photos/supercar_orange_parked.jpg", "focus": [0.5, 0.55]}},
     "scenes": [
         # hook: the payoff contrast on frame 0 + open loop (why do the ads look so real?)
-        {"say": "Ten thousand a month online? Regulators found most made under eighty-four.",
+        {"say": "Ten thousand a month? Regulators found most M-L-M participants made under eighty-four.",
          "visual": {"type": "photo", "file": "assets/photos/supercar_orange_parked.jpg", "focus": [0.5, 0.55],
-                    "value": "<$84", "label": "a month, most MLM sellers (FTC staff)", "color": "red"}},
+                    "value": "<$84", "label": "a month, most MLM participants (FTC staff)", "color": "red"}},
         {"say": "F-T-C staff studied seventy income reports from multi-level marketing companies.",
          "visual": {"type": "stat", "value": str(STATEMENTS), "label": "MLM income disclosure statements",
                     "sub": "FTC staff report, 2024", "color": "gold"}},
@@ -99,7 +99,7 @@ spec = {
                     "lines": [{"text": "Ask for the", "color": "text", "size": 90},
                               {"text": "median income,", "color": "gold", "size": 110},
                               {"text": "after expenses.", "color": "gold", "size": 110}]}},
-        # loop line: runs back into "Ten thousand a month online?..."
+        # loop line: runs back into "Ten thousand a month?..."
         {"say": "Because the ten thousand is the exception, not the rule.",
          "visual": {"type": "cta", "lines": ["The exception,", "not the rule."], "sub": "Follow for daily money lessons"}},
     ],
