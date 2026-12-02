@@ -196,7 +196,7 @@ def scene(say, **visual):
     S.append({"say": say, "visual": visual})
 
 # ---------------------------------------------------------------- Hook
-scene("Twenty-five thousand dollars of debt. Paid off in thirty months, or in more than twenty-one years. Same family, same debts. The only difference is the plan.",
+scene("Twenty-five thousand dollars of debt. Paid off in thirty months, or in more than twenty-one years. Same family, same debts. The difference is the plan.",
       type="versus", title="Same $25,000 of debt",
       left={"label": "Minimum payments only", "value": "21+ years", "sub": f"≈ {D(MO['interest'])} in interest", "color": "red"},
       right={"label": "A fixed $1,000 a month", "value": "30 months", "sub": f"≈ {D(A['interest'])} in interest", "color": "green"},
@@ -214,24 +214,24 @@ scene("First, the big picture. Americans owed about nineteen point one trillion 
       type="photo", file="assets/photos/ny_fed_cornerstone.jpg", layout="side", focus=[0.45, 0.45],
       value="$19.1 trillion", label="US household debt, Q3 2026", sub="credit cards: $1.29 trillion · New York Fed", color="gold")
 scene("And it keeps growing. Household debt rose three hundred thirty-four billion dollars in just three months. Card balances rose twenty-two billion.",
-      type="stat_grid", title="Q3 2026, in three months (New York Fed)",
+      type="stat_grid", title="Q3 2026 (New York Fed)",
       items=[{"value": "+$334B", "label": "household debt", "sub": "to $19.1 trillion", "color": "gold"},
              {"value": "+$22B", "label": "credit card balances", "sub": "to $1.29 trillion", "color": "red"},
              {"value": "5.0%", "label": "of debt delinquent", "sub": "in some stage", "color": "blue"}])
 scene("Card debt is also expensive. The Federal Reserve says the average rate on card accounts that paid interest was twenty-two point three six percent in the third quarter. In twenty twenty-one, it was sixteen point four five.",
-      type="line", title="Average card rate, accounts charged interest (%)", format="num", x=list(APR_HIST),
+      type="line", title="Avg card rate, accounts charged interest (%) · 2026 = Q3", format="num", x=list(APR_HIST),
       series=[{"label": "22.36%", "values": list(APR_HIST.values()), "color": "red"}])
 scene("At that rate, a balance grows by about one point eight six percent every month. On five thousand dollars, that's about ninety-three dollars of interest in the first month alone.",
       type="equation", title="What 22.36% a year means",
       lines=[{"text": "22.36% ÷ 12 ≈ 1.86% a month", "color": "muted", "size": 80},
              {"text": f"$5,000 → ≈ ${round(5_000 * CARD_AVG / 12)} interest", "color": "red", "size": 110},
              {"text": "in the first month · Federal Reserve G.19, Q3 2026", "color": "text", "size": 44}])
-scene("So most households have several debts, at very different rates. Where do you even start? With a list.",
+scene("Many households juggle several debts, at very different rates. Where do you even start? With a list.",
       type="quote", text="Several debts.\nDifferent rates.\nWhere do you start?", first_color="text", color="gold")
 
 # ---------------------------------------------------------------- 2
 scene("Chapter two. List your debts.", type="chapter", n=2, title="List your debts")
-scene("Step one is boring, and it's the one most people skip. Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+scene("Step one is boring, and it's the easiest one to skip. Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
       type="photo", file="assets/photos/bill_due_dates_planner.jpg", layout="side", focus=[0.5, 0.5],
       title="Step one: the list", value="3 numbers", label="balance · rate · minimum", sub="for every debt, in one place", color="gold")
 scene("Here's our example household. The numbers are made up, but realistic. A big card at twenty-four percent, a bit above the national average. A smaller card at eighteen. A personal loan at twelve, and a car loan at seven and a half, both close to average bank rates.",
@@ -289,7 +289,7 @@ scene("Final score. Avalanche: debt-free in thirty months, about four thousand f
             ["Snowball", f"{SN['months']} mo", D(SN["interest"]), f"month {FIRST_S}"],
             ["Difference", "1 mo", D(SAVE), "16 mo"]],
       highlight_row=2, col_colors={"1": "text", "2": "red", "3": "green"})
-scene("So the math says avalanche, every time. The snowball paid about thirteen percent more interest here. But the snowball got its first win sixteen months sooner. Does that matter? Researchers have actually tested it.",
+scene("So on the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here. But the snowball got its first win sixteen months sooner. Does that matter? Researchers have actually tested it.",
       type="columns", title="Months until the first debt is gone", format="num", highlight=1,
       items=[{"label": "Snowball", "value": FIRST_S, "display": f"month {FIRST_S}", "color": "green"},
              {"label": "Avalanche", "value": FIRST_A, "display": f"month {FIRST_A}", "color": "blue"}])
@@ -340,7 +340,7 @@ scene("A consolidation loan rolls several debts into one fixed loan. The Fed's a
       type="versus", title="Bank rates, Q3 2026 (Federal Reserve)",
       left={"label": "Credit card", "value": "22.36%", "sub": "accounts charged interest", "color": "red"},
       right={"label": "2-year personal loan", "value": "11.9%", "sub": "average at banks", "color": "green"})
-scene("Our two cards, ten and a half thousand dollars, at that rate over two years: about four hundred ninety-four dollars a month, then done. Compare the A-P-R, which adds the loan's fees to the rate, not just the rate itself.",
+scene("Our two cards, ten and a half thousand dollars, at that rate over two years, if you qualify for it: about four hundred ninety-four dollars a month, then done. Compare the A-P-R, which adds the loan's fees to the rate, not just the rate itself.",
       type="count", to=round(CONS_PMT), prefix="$", label="a month for 24 months", sub="$10,500 at 11.9% · illustration", color="green")
 scene("The catch with both: they only work if the cards stay at zero. Run them up again, and you owe the loan and the cards. The F-T-C also warns that a loan backed by your home puts the home at risk.",
       type="bullets", title="Before you transfer or consolidate", color="red",
@@ -370,17 +370,17 @@ scene("The fix doesn't even need a bigger budget. Just never let the payment shr
       items=[{"label": "Minimums only", "value": MO["months"], "display": f"{MO['months']} mo", "color": "red"},
              {"label": "Keep $728 fixed", "value": FX["months"], "display": f"{FX['months']} mo", "color": "gold"},
              {"label": "$1,000 fixed", "value": A["months"], "display": f"{A['months']} mo", "color": "green"}])
-scene("Your card statement must show how long the minimum alone would take. Look for the minimum payment warning box. And if even the minimums don't fit your budget, there's help that doesn't cost a fortune.",
+scene("In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning box. And if even the minimums don't fit your budget, there's help that doesn't cost a fortune.",
       type="photo", file="assets/photos/check_credit_report_tiles.jpg", layout="side", focus=[0.5, 0.5],
       title="Check your statement", value="The warning box", label="\"Minimum Payment Warning\" on US card bills",
       sub="Regulation Z · Credit CARD Act", color="gold")
 
 # ---------------------------------------------------------------- 7
 scene("Chapter seven. Getting help, and your plan.", type="chapter", n=7, title="Getting help, and your plan")
-scene("If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor. The National Foundation for Credit Counseling is one nonprofit network. The F-T-C says a counselor reviews your finances and can set up a debt management plan, which can take forty-eight months or more.",
+scene("If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor. In the US, the National Foundation for Credit Counseling is one nonprofit network. The F-T-C says a counselor reviews your finances and can set up a debt management plan, which can take forty-eight months or more.",
       type="photo", file="assets/photos/business_meeting_coworkers.jpg", layout="full", focus=[0.5, 0.45],
       title="Nonprofit credit counseling", value="48+ months", label="a debt management plan can take this long (FTC)", color="gold")
-scene("Ask about fees first. Nonprofit doesn't always mean free. And be careful with debt settlement companies. By law they can't charge you before they settle a debt. You could be sued while you wait, and forgiven debt may be taxed.",
+scene("Ask about fees first. Nonprofit doesn't always mean free. And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt. You could be sued while you wait, and forgiven debt may be taxed.",
       type="bullets", title="Red flags (FTC)", color="red",
       items=["Fees before any help is given", "\"Nonprofit\" isn't the same as free",
              "Settlement: you could be sued meanwhile", "Forgiven debt may be taxable"])

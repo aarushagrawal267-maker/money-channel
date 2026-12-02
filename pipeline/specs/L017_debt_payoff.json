@@ -68,7 +68,7 @@
  },
  "scenes": [
   {
-   "say": "Twenty-five thousand dollars of debt. Paid off in thirty months, or in more than twenty-one years. Same family, same debts. The only difference is the plan.",
+   "say": "Twenty-five thousand dollars of debt. Paid off in thirty months, or in more than twenty-one years. Same family, same debts. The difference is the plan.",
    "visual": {
     "type": "versus",
     "title": "Same $25,000 of debt",
@@ -136,7 +136,7 @@
    "say": "And it keeps growing. Household debt rose three hundred thirty-four billion dollars in just three months. Card balances rose twenty-two billion.",
    "visual": {
     "type": "stat_grid",
-    "title": "Q3 2026, in three months (New York Fed)",
+    "title": "Q3 2026 (New York Fed)",
     "items": [
      {
       "value": "+$334B",
@@ -163,7 +163,7 @@
    "say": "Card debt is also expensive. The Federal Reserve says the average rate on card accounts that paid interest was twenty-two point three six percent in the third quarter. In twenty twenty-one, it was sixteen point four five.",
    "visual": {
     "type": "line",
-    "title": "Average card rate, accounts charged interest (%)",
+    "title": "Avg card rate, accounts charged interest (%) · 2026 = Q3",
     "format": "num",
     "x": [
      2021,
@@ -214,7 +214,7 @@
    }
   },
   {
-   "say": "So most households have several debts, at very different rates. Where do you even start? With a list.",
+   "say": "Many households juggle several debts, at very different rates. Where do you even start? With a list.",
    "visual": {
     "type": "quote",
     "text": "Several debts.\nDifferent rates.\nWhere do you start?",
@@ -231,7 +231,7 @@
    }
   },
   {
-   "say": "Step one is boring, and it's the one most people skip. Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+   "say": "Step one is boring, and it's the easiest one to skip. Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/bill_due_dates_planner.jpg",
@@ -642,7 +642,7 @@
    }
   },
   {
-   "say": "So the math says avalanche, every time. The snowball paid about thirteen percent more interest here. But the snowball got its first win sixteen months sooner. Does that matter? Researchers have actually tested it.",
+   "say": "So on the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here. But the snowball got its first win sixteen months sooner. Does that matter? Researchers have actually tested it.",
    "visual": {
     "type": "columns",
     "title": "Months until the first debt is gone",
@@ -866,7 +866,7 @@
    }
   },
   {
-   "say": "Our two cards, ten and a half thousand dollars, at that rate over two years: about four hundred ninety-four dollars a month, then done. Compare the A-P-R, which adds the loan's fees to the rate, not just the rate itself.",
+   "say": "Our two cards, ten and a half thousand dollars, at that rate over two years, if you qualify for it: about four hundred ninety-four dollars a month, then done. Compare the A-P-R, which adds the loan's fees to the rate, not just the rate itself.",
    "visual": {
     "type": "count",
     "to": 494,
@@ -1064,7 +1064,7 @@
    }
   },
   {
-   "say": "Your card statement must show how long the minimum alone would take. Look for the minimum payment warning box. And if even the minimums don't fit your budget, there's help that doesn't cost a fortune.",
+   "say": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning box. And if even the minimums don't fit your budget, there's help that doesn't cost a fortune.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/check_credit_report_tiles.jpg",
@@ -1089,7 +1089,7 @@
    }
   },
   {
-   "say": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor. The National Foundation for Credit Counseling is one nonprofit network. The F-T-C says a counselor reviews your finances and can set up a debt management plan, which can take forty-eight months or more.",
+   "say": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor. In the US, the National Foundation for Credit Counseling is one nonprofit network. The F-T-C says a counselor reviews your finances and can set up a debt management plan, which can take forty-eight months or more.",
    "visual": {
     "type": "photo",
     "file": "assets/photos/business_meeting_coworkers.jpg",
@@ -1105,7 +1105,7 @@
    }
   },
   {
-   "say": "Ask about fees first. Nonprofit doesn't always mean free. And be careful with debt settlement companies. By law they can't charge you before they settle a debt. You could be sued while you wait, and forgiven debt may be taxed.",
+   "say": "Ask about fees first. Nonprofit doesn't always mean free. And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt. You could be sued while you wait, and forgiven debt may be taxed.",
    "visual": {
     "type": "bullets",
     "title": "Red flags (FTC)",
