@@ -24,7 +24,7 @@
    ]
   }
  },
- "description": "How did Phil Knight build Nike? This founder story follows Nike from Blue Ribbon Sports, selling Onitsuka Tiger shoes out of a car, to Bill Bowerman's waffle-iron sole, the $35 Swoosh logo, the cash crunch that nearly sank a fast-growing company, the 1980 IPO, the Air Jordan bet, and Nike today ($46.4 billion in sales). Plus three business lessons you can use: growth eats cash, a brand is earned, and don't depend on one source.\n\nNike's fiscal year ends May 31; dollar figures are not adjusted for inflation. Car-trunk sales, the borrowing and the 1975 bank episode are Phil Knight's own account in Shoe Dog. The 1971 offer for 51% and the lawsuit settlement are as reported by KGW; the 1983 gift to Carolyn Davidson is widely reported. The \"banned\" Air Jordan story is Nike's ad; historians say the Air Ship was most likely the shoe the NBA objected to. The $10/$15 shoe example is illustrative.\n\nSources:\n- Nike Form 10-K, fiscal 2026: https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm\n- Nike Form 10-K, fiscal 2024: https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm\n- Nike Form 10-K, fiscal 2017: https://www.sec.gov/Archives/edgar/data/320187/000032018717000090/nke-5312017x10k.htm\n- Nike, The Handshake That Started It All: https://about.nike.com/en/magazine/the-handshake-that-started-it-all\n- Nike, The Swoosh logo story: https://about.nike.com/en/stories/nike-swoosh-logo-history\n- Nike, The true story of the Moon Shoe: https://about.nike.com/en/stories/nike-moon-shoe-waffle-iron-true-history\n- US Patent 3,793,750 (Bowerman, 1974): https://patents.google.com/patent/US3793750A/en\n- International Directory of Company Histories, NIKE, Inc.: https://www.encyclopedia.com/books/politics-and-business-magazines/nike-inc-0\n- AP, Nike's empire grows by leaps and bounds (Oregon Daily Emerald, Oct 2, 1981): https://oregonnews.uoregon.edu/lccn/2004260239/1981-10-02/ed-1/seq-7/\n- KGW, Lessons from the lawsuit that gave birth to Nike: https://www.kgw.com/article/money/business/ten-business-lessons-from-the-lawsuit-that-gave-birth-to-nike/283-143350858\n- Complex, The true story behind the banned Air Jordan: https://www.complex.com/sneakers/a/marvin-barias/the-true-story-behind-the-banned-air-jordan\n- Phil Knight, Shoe Dog (Scribner, 2016)\n\nFor education only. Not financial or investment advice.\n\n#nike #philknight #shoedog #casestudy #business",
+ "description": "How did Phil Knight build Nike? This founder story follows Nike from Blue Ribbon Sports, selling Onitsuka Tiger shoes out of a car, to Bill Bowerman's waffle-iron sole, the $35 Swoosh logo, the cash crunch that nearly sank a fast-growing company, the 1980 IPO, the Air Jordan bet, and Nike today ($46.4 billion in sales). Plus three business lessons you can use: growth eats cash, a brand is earned, and don't depend on one source.\n\nNike's fiscal year ends May 31; dollar figures are not adjusted for inflation. Car-trunk sales, the borrowing and the 1975 bank episode are Phil Knight's own account in Shoe Dog. The 1971 offer for 51% and the lawsuit settlement are as reported by KGW; the 1983 gift to Carolyn Davidson is widely reported. The \"banned\" Air Jordan story is Nike's ad; historians say the Air Ship was most likely the shoe the NBA objected to. The $10/$15 shoe example is illustrative.\n\nSources:\n- Nike Form 10-K, fiscal 2026: https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm\n- Nike Form 10-K, fiscal 2024: https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm\n- Nike Form 10-K, fiscal 2017: https://www.sec.gov/Archives/edgar/data/320187/000032018717000090/nke-5312017x10k.htm\n- Nike, The Handshake That Started It All: https://about.nike.com/en/magazine/the-handshake-that-started-it-all\n- Nike, The Swoosh logo story: https://about.nike.com/en/stories/nike-swoosh-logo-history\n- Nike, The true story of the Moon Shoe: https://about.nike.com/en/stories/nike-moon-shoe-waffle-iron-true-history\n- US Patent 3,793,750 (Bowerman, 1974): https://patents.google.com/patent/US3793750A/en\n- International Directory of Company Histories, NIKE, Inc.: https://www.encyclopedia.com/books/politics-and-business-magazines/nike-inc-0\n- AP, Nike's empire grows by leaps and bounds (Oregon Daily Emerald, Oct 2, 1981): https://oregonnews.uoregon.edu/lccn/2004260239/1981-10-02/ed-1/seq-7/\n- KGW, Lessons from the lawsuit that gave birth to Nike: https://www.kgw.com/article/money/business/ten-business-lessons-from-the-lawsuit-that-gave-birth-to-nike/283-143350858\n- Motley Fool, If you invested $10,000 in Nike's IPO (IPO date): https://www.fool.com/investing/2019/11/11/if-you-invested-10000-in-nikes-ipo-this-is-how-muc.aspx\n- CNBC, How much Nike paid for its Swoosh logo: https://www.cnbc.com/2018/09/05/heres-how-much-nikes-billionaire-founder-paid-for-its-swoosh-logo.html\n- Complex, The true story behind the banned Air Jordan: https://www.complex.com/sneakers/a/marvin-barias/the-true-story-behind-the-banned-air-jordan\n- Phil Knight, Shoe Dog (Scribner, 2016)\n\nFor education only. Not financial or investment advice.\n\n#nike #philknight #shoedog #casestudy #business",
  "tags": [
   "phil knight",
   "nike",
@@ -152,7 +152,7 @@
    }
   },
   {
-   "say": "He went to Japan and won the right to sell Onitsuka Tiger running shoes in America. His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+   "say": "He went to Japan and won the right to sell Onitsuka Tiger running shoes in the western United States. His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
    "visual": {
     "type": "photo",
     "layout": "side",
@@ -247,7 +247,7 @@
    }
   },
   {
-   "say": "By nineteen seventy-one, Onitsuka's man in America made an offer, according to court records reported by Portland's K G W: sell fifty-one percent of Blue Ribbon. Knight read it as a sign the relationship was ending.",
+   "say": "In nineteen seventy-one, according to records from the later lawsuit, reported by Portland's K G W, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon. Knight read it as a sign the relationship was ending.",
    "visual": {
     "type": "bullets",
     "title": "1971: the supplier problem",
@@ -645,7 +645,7 @@
    }
   },
   {
-   "say": "So Nike bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
+   "say": "In the middle of that slump, Nike bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
    "visual": {
     "type": "photo",
     "layout": "side",
@@ -791,7 +791,7 @@
       "dp": 0
      },
      {
-      "label": "Fiscal 2024 (peak)",
+      "label": "Fiscal 2024",
       "share": 0.4362961761485747,
       "color": "green",
       "dp": 0
@@ -827,7 +827,7 @@
    }
   },
   {
-   "say": "Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nike's Class A shares. So, after sixty years of Nike, what can you actually use?",
+   "say": "Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nike's Class A shares. So, after more than sixty years of Nike, what can you actually use?",
    "visual": {
     "type": "photo",
     "layout": "side",

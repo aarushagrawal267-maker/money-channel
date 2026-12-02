@@ -27,18 +27,23 @@ Sources (checked 2026-12-02). Nike's fiscal year ends May 31. Dollar figures in 
   [IDCH] International Directory of Company Histories, "NIKE, Inc." (Gale, via Encyclopedia.com): Knight set
         up BRS for his Japanese partner; Bowerman put in $500 to equal Knight's investment (1964); 1964: 1,300
         pairs, $8,000; 1965: $20,000; Nissho Iwai financing from 1971; first year of own products $1.96M (1972);
-        1974 ~$5M; 1976 $14M; Dec 1980 IPO, two million shares; fiscal 1984 profit down almost 30%; $2.2M loss in
+        1974 ~$5M; 1976 $14M; Dec 1980 IPO, two million shares (exact date Dec 2, 1980 per [FOOL]); fiscal 1984 profit down almost 30%; $2.2M loss in
         the quarter to Nov 1984; ~400 layoffs in 1984.
   [AP81] Associated Press, "Nike's empire grows by leaps and bounds" (Oregon Daily Emerald, Oct 2, 1981): sales
         $28.7M (1977) -> $457.7M (fiscal 1981); net income $1.5M -> $25.9M; overtook Adidas as top U.S. athletic
         shoe seller "last year" (1980).
   [KGW] KGW (Portland), "Ten business lessons from the lawsuit that gave birth to Nike": Onitsuka's rep offered to
-        buy 51% (1971); Knight sued in 1973; 10-day trial Apr 1974; judge sided with Knight; ~$400,000 settlement.
+        buy 51% (1971; Shoji Kitami, per Knight's deposition and the case file); Knight sued in 1973; 10-day trial Apr 1974; judge sided with Knight; ~$400,000 settlement.
   [SD]  Phil Knight, "Shoe Dog" (Scribner, 2016), and the publisher's description (via Stanford GSB): sold shoes
         from the trunk of his Plymouth Valiant; borrowed heavily as sales doubled; in 1975 the bank dropped the
         company and Nissho Iwai paid off the bank debt. MEMOIR-ONLY claims are labelled as Knight's account.
   [CPX] Complex, "The true story behind the 'banned' Air Jordan" (2017): the shoe the NBA objected to in 1984 was
-        most likely the Nike Air Ship; the Air Jordan 1 went on sale in 1985.
+        most likely the Nike Air Ship. Jordan signed Oct 1984 and the Air Jordan 1 went on sale Apr 1985 (sneaker
+        press, e.g. Sneaker News; IDCH says 1985 for the signing, the 1984 date is the widely documented one).
+  [FOOL] Motley Fool, "If you invested $10,000 in Nike's IPO" (2019): "Nike had its IPO on Dec. 2, 1980."
+  [CNBC] CNBC (Sep 5, 2018), what Knight paid for the Swoosh: in 1983 Nike "gifted her Nike stock and a gold
+        swoosh ring".
+  [AP81] also: the Onitsuka agreement "fell apart in 1972 and ... Blue Ribbon Sports Inc. nearly went bankrupt".
 Left out (unconfirmed or conflicting): IPO price per share, Jordan's contract value, Air Jordan first-year sales
 ($107M-$130M in different sources), the number of shares given to Davidson, the bank's name and any FBI story.
 """
@@ -132,7 +137,7 @@ scene("Chapter one. The shoe dog.", type="chapter", n=1, title="The shoe dog")
 scene("Around nineteen sixty-two, a Stanford business student named Phil Knight wrote a class paper around one question. Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?",
       type="quote", text="\"Can Japanese sports shoes do to\nGerman sports shoes what Japanese\ncameras did to German cameras?\"",
       first_color="text", color="text", source="Phil Knight's Stanford paper, c. 1962 (as quoted by Nike)")
-scene("He went to Japan and won the right to sell Onitsuka Tiger running shoes in America. His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+scene("He went to Japan and won the right to sell Onitsuka Tiger running shoes in the western United States. His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
       type="photo", layout="side", file="assets/photos/onitsuka_tiger_mexico66.jpg", focus=[0.5, 0.5],
       value="Tiger", label="the Japanese shoes Knight imported", sub="Onitsuka Tiger (a modern reissue shown)", color="gold")
 scene("His partner was his old college track coach, Bill Bowerman. On January twenty-fifth, nineteen sixty-four, they shook hands over lunch in Portland, Oregon. Each put in five hundred dollars.",
@@ -153,7 +158,7 @@ scene("The next year, sales reached twenty thousand dollars. Still a side busine
 
 # ---------------------------------------------------------------- 2
 scene("Chapter two. The breakup, and a thirty-five dollar logo.", type="chapter", n=2, title="The breakup, and a $35 logo")
-scene("By nineteen seventy-one, Onitsuka's man in America made an offer, according to court records reported by Portland's K G W: sell fifty-one percent of Blue Ribbon. Knight read it as a sign the relationship was ending.",
+scene("In nineteen seventy-one, according to records from the later lawsuit, reported by Portland's K G W, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon. Knight read it as a sign the relationship was ending.",
       type="bullets", title="1971: the supplier problem", color="red",
       items=["Every shoe came from Onitsuka", "Onitsuka offers to buy 51%", "Knight looks for his own factories"])
 scene("So Knight lined up his own factories. Nike's archive says the first shoe with its new logo was made in Mexico. And it wasn't a running shoe. It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
@@ -237,7 +242,7 @@ scene("The Associated Press reported in nineteen eighty-one that sales had grown
 scene("Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent. In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
       type="stat", value=f"−${Q_LOSS_84 / 1e6:.1f}M", label="Nike's loss, Sept–Nov 1984",
       sub="profit down ~30% in fiscal 1984 · ~400 layoffs", color="red")
-scene("So Nike bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
+scene("In the middle of that slump, Nike bet big on one player. In nineteen eighty-four it signed a rookie named Michael Jordan. In nineteen eighty-five, the Air Jordan shoe went on sale.",
       type="photo", layout="side", file="assets/photos/air_jordan_1_sneaker.jpg", focus=[0.5, 0.5],
       value="1985", label="the first Air Jordan goes on sale", sub="Jordan signed with Nike in 1984", color="red")
 scene("You may have heard the shoe was banned by the N B A. That was Nike's famous ad. Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
@@ -268,13 +273,13 @@ scene("Part of the story is a strategy swing. In twenty seventeen, Nike announce
 scene("Direct sales grew from twenty-eight percent of Nike brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four. Since then, they've slipped back to thirty-nine percent.",
       type="share", title="Nike Direct, share of NIKE Brand revenue (10-K)",
       rows=[{"label": "Fiscal 2017", "share": direct_share[2017], "color": "blue", "dp": 0},
-            {"label": "Fiscal 2024 (peak)", "share": direct_share[2024], "color": "green", "dp": 0},
+            {"label": "Fiscal 2024", "share": direct_share[2024], "color": "green", "dp": 0},
             {"label": "Fiscal 2026", "share": direct_share[2026], "color": "gold", "dp": 0}])
 scene("Nike's latest annual report says it's turning its own online store back into a full-price shop, and reinvesting in wholesale, selling through partner stores again. Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
       type="hbars", title="NIKE Brand sales by channel, fiscal 2026",
       items=[{"label": "Wholesale", "value": WHOLE_26, "display": f"${WHOLE_26 / 1e9:.1f}B · +6%", "color": "green"},
              {"label": "Nike Direct", "value": DIRECT_26, "display": f"${DIRECT_26 / 1e9:.1f}B · −6%", "color": "red"}])
-scene("Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nike's Class A shares. So, after sixty years of Nike, what can you actually use?",
+scene("Knight himself is now chairman emeritus, and a company he formed still holds about seventy-nine percent of Nike's Class A shares. So, after more than sixty years of Nike, what can you actually use?",
       type="photo", layout="side", file="assets/photos/nike_campus_building.jpg", focus=[0.5, 0.5],
       value=f"{SWOOSH_LLC_A:.0%}", label="of Class A shares held by Swoosh, LLC", sub="formed by Knight · Nike 10-K, 2026", color="gold")
 
@@ -336,6 +341,8 @@ SOURCES = [
     "International Directory of Company Histories, NIKE, Inc.: https://www.encyclopedia.com/books/politics-and-business-magazines/nike-inc-0",
     "AP, Nike's empire grows by leaps and bounds (Oregon Daily Emerald, Oct 2, 1981): https://oregonnews.uoregon.edu/lccn/2004260239/1981-10-02/ed-1/seq-7/",
     "KGW, Lessons from the lawsuit that gave birth to Nike: https://www.kgw.com/article/money/business/ten-business-lessons-from-the-lawsuit-that-gave-birth-to-nike/283-143350858",
+    "Motley Fool, If you invested $10,000 in Nike's IPO (IPO date): https://www.fool.com/investing/2019/11/11/if-you-invested-10000-in-nikes-ipo-this-is-how-muc.aspx",
+    "CNBC, How much Nike paid for its Swoosh logo: https://www.cnbc.com/2018/09/05/heres-how-much-nikes-billionaire-founder-paid-for-its-swoosh-logo.html",
     "Complex, The true story behind the banned Air Jordan: https://www.complex.com/sneakers/a/marvin-barias/the-true-story-behind-the-banned-air-jordan",
     "Phil Knight, Shoe Dog (Scribner, 2016)",
 ]
