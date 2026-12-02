@@ -24,7 +24,7 @@ Sources (checked 2026-12-02). McDonald's fiscal year = calendar year. Dollar fig
         risk factor: success "relies to a large degree on the financial success and cooperation of our
         franchisees".
   [K22] McDonald's 10-K for 2022: rents 2020/2021/2022 $6,844.7 / $8,381.1 / $9,045.7; Company-operated sales
-        2021/2022 $9,788 / $8,748.
+        2021/2022 $9,787 / $8,748.
   [K20] McDonald's 10-K for 2020: 2019 -> 2020 Company-operated sales $9,421 -> $8,139; franchised revenues
         $11,656 -> $10,726; rents $7,500.2 -> $6,844.7; franchised margins $9,455 -> $8,519; Company-operated
         margins $1,660 -> $1,158. [K25] rents 2023/2024 $9,840 / $10,017; Company-operated sales 2023/2024
@@ -34,15 +34,15 @@ Sources (checked 2026-12-02). McDonald's fiscal year = calendar year. Dollar fig
   [FDD] McDonald's Franchise Disclosure Document as summarised by Entrepreneur (data as of Jul 31, 2024) and
         Franchise Chatter (2026 FDD review): initial franchise fee $45,000; advertising "not less than 4%" of gross
         sales; 20-year term. (Secondary summaries of the FDD; McDonald's own site blocks automated fetches.)
-  [CNBC] CNBC (May 2024, syndicated by NBC stations): the National Owners Association, a franchisee group, said
+  [CNBC] CNBC (May 21, 2024, before the June 25 launch): the National Owners Association, a franchisee group, said
         the $5 meal deal could not be sustained without company investment. Fortune (Sept 2, 2025): Extra Value
         Meals from Sept 8, 2025, 15% less than buying items separately; $5 Meal Deal launched June 2024.
   [Q325] McDonald's Q3 2025 earnings call (Nov 5, 2025; transcript via The Motley Fool): CFO Ian Borden: "a
-        minimum discount level of 15%, and we're co-investing half of that reduction"; support ends after Q1
-        2026; CEO: QSR traffic from lower-income consumers "declining nearly double digits" in Q3 2025.
+        minimum discount level of 15%, and we're co-investing half of that reduction"; half covered Sept-Dec 2025 (~$75M
+        in Q4), smaller different support in Q1 2026, then ends; CFO separately said 'high single digit'; CEO: QSR traffic from lower-income consumers "declining nearly double digits" in Q3 2025.
   [HS]  Harry Sonneborn, McDonald's first president (1959-1967), proposed owning the land under restaurants and
         leasing it to franchisees (Ray Kroc, "Grinding It Out", 1977; Chicago Tribune obituary, Oct 6, 1992, via
-        Wikipedia). The line "We are not technically in the food business. We are in the real estate business" is
+        Wikipedia: appointed first president and CEO in 1959). The line "We are not technically in the food business. We are in the real estate business" is
         widely attributed to him in later retellings; we found no primary record, so the video labels it as such.
 Left out: average franchisee profit, total investment to open (secondary sources disagree), exact US rent rate
 (10-K does not split US rent from royalties; the example's 10% is derived and labelled as an estimate).
@@ -66,15 +66,16 @@ EMPLOYEES, FR_WORKERS = 150_000, 2_000_000                # "over" both
 LAND_OWNED, BLDG_OWNED = 0.56, 0.80
 PPE = dict(land=8_169, bldg_owned_land=22_202, bldg_leased_land=15_506, equipment=2_954, other=459)
 PPE_COST, PPE_NET, ASSETS = 49_290, 28_241, 59_515
-MIN_RENT_2026, MIN_RENT_TOTAL = 3_045, 31_451
+MIN_RENT_2026, MIN_RENT_2027, MIN_RENT_TOTAL = 3_045, 2_943, 31_451
 TERM_YEARS = 20
 LT_DEBT, INTEREST = 39_973, 1_582
 # ---- history [K20] [K22] [K25]
 RENTS = {2019: 7_500.2, 2020: 6_844.7, 2021: 8_381.1, 2022: 9_045.7, 2023: 9_840, 2024: 10_017, 2025: 10_442}
-CO_SALES = {2019: 9_421, 2020: 8_139, 2021: 9_788, 2022: 8_748, 2023: 9_742, 2024: 9_782, 2025: 9_690}
+CO_SALES = {2019: 9_421, 2020: 8_139, 2021: 9_787, 2022: 8_748, 2023: 9_742, 2024: 9_782, 2025: 9_690}
 FR_REV = {2019: 11_656, 2020: 10_726}
 FR_M = {2019: 9_455, 2020: 8_519}
 CO_M = {2019: 1_660, 2020: 1_158}
+CO_UNITS_2019 = 2_636                                   # [K20] Company-operated restaurants, end of 2019
 # ---- franchise terms [RD] [FDD] [Q325]
 ROYALTY_OLD, ROYALTY_NEW = 0.04, 0.05
 AD_MIN = 0.04
@@ -153,7 +154,9 @@ assert -0.10 < fr_m_2020 < -0.098               # "about ten percent"
 assert abs(fr_occ_2020 - fr_occ_2019) < 10      # franchised occupancy costs barely moved (2,201 -> 2,207)
 years = list(RENTS)
 assert all(RENTS[a] < RENTS[b] for a, b in zip(years[1:], years[2:]))   # "rose every year since"
-assert 0 < CO_SALES[2025] / CO_SALES[2019] - 1 < 0.035   # "barely above where they were in 2019" (+2.9%)
+assert 0 < CO_SALES[2025] / CO_SALES[2019] - 1 < 0.035   # "barely above twenty nineteen" (+2.9%)
+assert UNITS["company"] < CO_UNITS_2019 * 0.8      # "though it now runs fewer of them" (2,636 -> 2,039, -23%)
+assert all(2.9e3 < x < 3.1e3 for x in (MIN_RENT_2026, MIN_RENT_2027))   # "about three billion dollars of rent a year"
 assert 3.0e3 < MIN_RENT_2026 < 3.05e3 and 31.4e3 < MIN_RENT_TOTAL < 31.5e3
 assert -0.14 < us_co_m_change < -0.13           # "fell fourteen percent"
 assert 39.9e3 < LT_DEBT < 40e3 and 1.55e3 < INTEREST < 1.6e3   # "about forty billion", "one point six billion"
@@ -177,7 +180,7 @@ scene("Last year, McDonald's collected over ten billion dollars in rent. That's 
 scene("So is McDonald's really a burger company, or a landlord that happens to sell burgers? Using its latest annual report, we'll follow the money: who runs the restaurants, where every dollar of revenue comes from, and who owns the land underneath.",
       type="photo", layout="side", file=PH + "mcdonalds_arches_hill.jpg", focus=[0.5, 0.4],
       value="Burgers or rent?", label="McDonald's, by its own numbers", sub="2025 annual report (10-K)", color="gold")
-scene("And by the end, you'll see one restaurant's payments to McDonald's, worked out line by line. It comes to roughly fifteen hundred dollars, every single day.",
+scene("And by the end, you'll see an example restaurant's payments to McDonald's, worked out line by line. It comes to roughly fifteen hundred dollars, every single day.",
       type="stat", value=f"${ex_day:,.0f}", label="a day, from one example restaurant",
       sub="illustrative · worked out in chapter four", color="green")
 
@@ -242,7 +245,7 @@ scene("Now the franchise side. Sixteen and a half billion dollars in fees. The m
       left={"label": "Run by McDonald's", "value": f"{co_margin_pct:.0%}", "sub": "$1.42B on $9.69B", "color": "blue"},
       right={"label": "Franchised", "value": f"{fr_margin_pct:.0%}", "sub": "$13.93B on $16.55B", "color": "green"},
       verdict="Same arches. Very different math.")
-scene("So franchisees bring in about sixty-two percent of revenue, but about ninety percent of restaurant profit, as the annual report puts it. Which raises the real question. What exactly are they paying rent for?",
+scene("So franchisees bring in about sixty-two percent of revenue, but about ninety percent of restaurant margin, the annual report says. Which raises the real question. What exactly are they paying rent for?",
       type="stat", value="~90%", label="of McDonald's restaurant margin came from franchisees",
       sub=f"but {fr_share_rev:.0%} of revenue · McDonald's 10-K, 2025", color="green")
 
@@ -251,7 +254,7 @@ scene("Chapter three. The landlord under the arches.", type="chapter", n=3, titl
 scene("Look at a typical McDonald's. The building, the parking lot, the corner it sits on. For most conventional franchises, McDonald's owns that site, or holds a long lease on it, and rents it to the franchisee.",
       type="photo", layout="full", file=PH + "mcdonalds_restaurant_lot.jpg", focus=[0.55, 0.5],
       value="The site", label="McDonald's owns or leases it · the franchisee rents it", color="gold")
-scene("The idea goes back to the company's early years, and Harry Sonneborn, who became McDonald's first president. He's widely quoted as saying: we are not technically in the food business, we are in the real estate business. That wording comes from later retellings, so treat it as reported, not recorded.",
+scene("The idea goes back to the company's early years, and Harry Sonneborn, who became McDonald's first president. He's widely quoted as saying: we are not technically in the food business, we are in the real estate business. We couldn't find an original record of those exact words, so treat it as a reported quote.",
       type="quote", text="\"We are not technically in\nthe food business. We are in\nthe real estate business.\"",
       first_color="text", color="gold", source="Harry Sonneborn, as widely quoted · no primary record found")
 scene("The filings back up the idea, if not the quote. McDonald's owns about fifty-six percent of the land, and about eighty percent of the buildings, for restaurants in the markets it manages directly. Where it leases the land, the lease usually runs around twenty years.",
@@ -265,11 +268,11 @@ scene("On the balance sheet, that's a property empire. At original cost: eight p
              {"label": "Buildings, leased land", "value": PPE["bldg_leased_land"], "display": "$15.5B", "color": "green"},
              {"label": "Land", "value": PPE["land"], "display": "$8.2B", "color": "gold"},
              {"label": "Equipment etc.", "value": PPE["equipment"], "display": "$3.0B", "color": "slate"}])
-scene("After depreciation, property and equipment is worth twenty-eight point two billion dollars. That's nearly half of everything McDonald's owns.",
+scene("After depreciation, property and equipment is on the books at twenty-eight point two billion dollars. That's nearly half of all McDonald's assets.",
       type="equation", title="How much is property?",
       lines=[{"text": f"${PPE_NET / 1e3:.1f}B property & equipment (net)", "color": "muted", "size": 76},
              {"text": f"÷ ${ASSETS / 1e3:.1f}B total assets", "color": "text", "size": 76},
-             {"text": f"= {ppe_share_assets:.0%} of everything it owns", "color": "gold", "size": 100}])
+             {"text": f"= {ppe_share_assets:.0%} of total assets (book value)", "color": "gold", "size": 90}])
 scene("And here's the clever part. A franchise usually lasts twenty years. When it ends, McDonald's still controls the land and the building. It can sign a new deal with the same owner, pick a different one, or close the restaurant. So what does a franchisee actually pay, year after year?",
       type="timeline", title="A typical conventional franchise",
       events=[{"when": "Year 0", "text": "Initial fee,\nfranchise starts"},
@@ -289,7 +292,7 @@ scene("Typical terms, from summaries of McDonald's franchise disclosure document
       rows=[["Royalty", "4% of sales (5% if new)", "McDonald's"], ["Rent", "% of sales, varies by site", "McDonald's"],
             ["Advertising", "at least 4% of sales", "marketing"], ["Initial fee", "$45,000, once", "McDonald's"]],
       col_colors={"1": "gold", "2": "muted"})
-scene("How much rent is typical? In the US, everything franchisees paid McDonald's came to about fourteen point two percent of their sales. Take out a four percent royalty, and rent is roughly ten percent. That's our estimate, not a quoted rate.",
+scene("How much rent is typical? In the US, the rent, royalties and fees franchisees paid McDonald's came to about fourteen point two percent of their sales. Take out a four percent royalty, and rent is roughly ten percent. That's our estimate, not a quoted rate.",
       type="equation", title="Estimating rent (US, 2025)",
       lines=[{"text": "$7.37B fees ÷ $51.9B franchisee sales", "color": "muted", "size": 72},
              {"text": f"= {us_fee_rate:.1%} of sales", "color": "text", "size": 100},
@@ -317,20 +320,20 @@ scene("Twenty twenty was the test. Lockdowns shut dining rooms around the world.
       items=[{"label": "Sales, McDonald's-run", "value": -co_sales_2020, "display": f"−{-co_sales_2020:.0%}", "color": "red"},
              {"label": "Rent from franchisees", "value": -rent_2020, "display": f"−{-rent_2020:.0%}", "color": "gold"},
              {"label": "All franchise fees", "value": -fr_rev_2020, "display": f"−{-fr_rev_2020:.0%}", "color": "green"}])
-scene("Profit shows it even more. Margins at McDonald's-run restaurants fell thirty percent. Franchised margins fell about ten percent, because the landlord's own costs barely moved.",
+scene("Profit shows it even more. Margins at McDonald's-run restaurants fell thirty percent. Franchised margins fell only about ten percent: the landlord's costs are small, mostly leases and depreciation, with no food or wages to pay.",
       type="versus", title="Restaurant margins, 2020 vs 2019",
       left={"label": "Run by McDonald's", "value": f"−{-co_m_2020:.0%}", "sub": "$1.66B → $1.16B", "color": "red"},
       right={"label": "Franchised", "value": f"−{-fr_m_2020:.0%}", "sub": "$9.46B → $8.52B", "color": "green"},
-      verdict="Food and staff cost money. Property costs barely move.")
-scene("And since twenty twenty, rent has climbed every single year, to ten point four billion dollars. Sales at McDonald's own restaurants? Barely above where they were in twenty nineteen.",
+      verdict="Thin margins fall hardest.")
+scene("And since twenty twenty, rent has climbed every single year, to ten point four billion dollars. Sales at McDonald's own restaurants? Barely above twenty nineteen, though it now runs fewer of them.",
       type="columns", title="Rent McDonald's collected from franchisees", highlight=1,
       items=[{"label": str(y), "value": RENTS[y] * M, "display": f"${RENTS[y] / 1e3:.1f}B",
               "color": "red" if y == 2020 else ("gold" if y == 2025 else "green")} for y in years],
-      note=f"Own-restaurant sales: ${CO_SALES[2019] / 1e3:.1f}B (2019) → ${CO_SALES[2025] / 1e3:.1f}B (2025) · McDonald's 10-Ks")
+      note=f"Own-restaurant sales: ${CO_SALES[2019] / 1e3:.1f}B (2019, {CO_UNITS_2019:,} restaurants) → ${CO_SALES[2025] / 1e3:.1f}B (2025, {UNITS['company']:,}) · McDonald's 10-Ks")
 scene("There's also a floor. Conventional franchise deals include a minimum rent. Under existing agreements, franchisees owe McDonald's at least three billion dollars of rent in twenty twenty-six, and about thirty-one and a half billion over the life of those agreements.",
       type="stat", value=f"${MIN_RENT_TOTAL / 1e3:.1f}B", label="minimum rent owed under current franchise deals",
       sub=f"${MIN_RENT_2026 / 1e3:.1f}B of it due in 2026 · McDonald's 10-K", color="gold")
-scene("That's the machine. Franchisees invest and run the restaurants. Sales grow, so rent and royalties grow. McDonald's puts that money into new sites and remodels. And more sites mean more rent. But a landlord is only as strong as its tenants.",
+scene("That's the machine. Franchisees invest and run the restaurants. Sales grow, so rent and royalties grow. McDonald's puts part of that money into new sites and remodels. And more sites mean more rent. But a landlord is only as strong as its tenants.",
       type="flywheel", title="The McDonald's machine", center="RENT",
       steps=["Franchisees run it", "Sales grow", "Rent & royalties grow", "New sites"])
 
@@ -339,7 +342,7 @@ scene("Chapter six. The risks.", type="chapter", n=6, title="The risks")
 scene("McDonald's says so itself. Its annual report warns that its success relies to a large degree on the financial success and cooperation of its franchisees.",
       type="quote", text="\"...relies to a large degree on\nthe financial success and\ncooperation of our franchisees.\"",
       first_color="text", color="text", source="McDonald's 10-K, 2025 · risk factors")
-scene("That cooperation gets tested on price. In twenty twenty-four, McDonald's launched a five-dollar meal deal, and CNBC reported that a franchisee group warned such deals couldn't last without company money. In September twenty twenty-five, Extra Value Meals returned, at least fifteen percent off. This time, McDonald's said it would cover half of that discount, for a few months.",
+scene("That cooperation gets tested on price. In twenty twenty-four, as McDonald's prepared a five-dollar meal deal, CNBC reported that a franchisee group warned it couldn't last without company money. In September twenty twenty-five, Extra Value Meals returned, at least fifteen percent off. McDonald's said it would cover half of that discount for the rest of the year, with smaller support ending in early twenty twenty-six.",
       type="timeline", title="The value-menu fights",
       events=[{"when": "Jan 2024", "text": "New-restaurant\nroyalty 4% → 5%"},
               {"when": "Jun 2024", "text": "$5 Meal Deal"},
@@ -349,7 +352,7 @@ scene("Why the tension? McDonald's is paid on sales. Franchisees live on profit.
       type="photo", layout="side", file=PH + "mcdonalds_menu_boards.jpg", focus=[0.5, 0.5],
       value="Sales ≠ profit", label="McDonald's is paid on sales · owners live on profit",
       sub="lower-income QSR visits: down nearly double digits (Q3 2025, per McDonald's CEO)", color="red")
-scene("Other risks are in the filings too. McDonald's own US restaurants saw their margins fall fourteen percent in twenty twenty-five, as costs rose. New franchisees now pay a five percent royalty, up from four. And McDonald's carries about forty billion dollars of long-term debt, with about one point six billion of interest last year. So what can you take from all this?",
+scene("There are other pressure points too. McDonald's own US restaurants saw their margins fall fourteen percent in twenty twenty-five, as sales slipped and costs rose. New restaurants now pay a five percent royalty, up from four. And McDonald's carries about forty billion dollars of long-term debt, with about one point six billion of interest last year. So what can you take from all this?",
       type="bullets", title="Other risks in the numbers", color="red",
       items=["US company-run margins −14% (2025)", "New royalty 5%, up from 4%", "$40B long-term debt", "$1.6B interest in 2025"])
 
@@ -360,7 +363,7 @@ scene("Lesson one: judge income by what you keep, not what comes in. McDonald's 
       left={"label": "Run by McDonald's", "value": f"{1 - fr_share_margin:.0%}", "sub": f"of profit · {co_share_rev:.0%} of revenue", "color": "blue"},
       right={"label": "Franchised", "value": f"{fr_share_margin:.0%}", "sub": f"of profit · {fr_share_rev:.0%} of revenue", "color": "green"},
       verdict="Margin beats revenue")
-scene("Lesson two: build your fixed costs on your floor, not your best month. McDonald's knows about three billion dollars of next year's rent is locked in. If your income swings, find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+scene("Lesson two: build your fixed costs on your floor, not your best month. McDonald's knows about three billion dollars of rent a year is locked in. If your income swings, find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
       type="equation", title="Lesson 2: Budget on your floor",
       lines=[{"text": "Lowest month last year: $3,000", "color": "muted", "size": 80},
              {"text": "Fixed costs ≤ $3,000", "color": "gold", "size": 110},
@@ -371,7 +374,7 @@ scene("Lesson three: add up every percentage before you sign. In our example, ro
              {"label": "Rent (estimate)", "value": EX_RENT_RATE, "display": "~10%", "color": "gold"},
              {"label": "Advertising", "value": AD_MIN, "display": "4%", "color": "blue"},
              {"label": "Total, before food or staff", "value": ex_stack, "display": f"{ex_stack:.0%} of sales", "color": "red"}])
-scene("So, is McDonald's a burger company or a landlord? Honestly, both. The burgers make the sales, and the sales pay the rent. And that rent is the steadiest money under the arches.",
+scene("So, is McDonald's a burger company or a landlord? Honestly, both. The burgers make the sales, and the sales pay the rent. And the rent and royalties from franchisees are the steadiest money under the arches.",
       type="photo", layout="side", file=PH + "mcdonalds_arches_sign.jpg", focus=[0.45, 0.4],
       value="Both.", label="burgers make the sales", sub="and the sales pay the rent", color="gold")
 scene("If you learned something, subscribe. We break down how money and business really work, every week.",
@@ -406,7 +409,7 @@ SOURCES = [
     "McDonald's Form 10-K for 2020 (2019 vs 2020): https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm",
     "Restaurant Dive, McDonald's raises royalty rate on new restaurants (Sept 22, 2023): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/",
     "Entrepreneur, McDonald's franchise listing (FDD summary: $45,000 initial fee, 4%+ advertising): https://www.entrepreneur.com/franchises/mcdonalds/282570",
-    "CNBC via NBC, franchisee group on the $5 value meal (May 2024): https://www.necn.com/news/national-international/mcdonalds-franchisee-group-says-5-value-meal-cant-last-without-company-investment/3240188/",
+    "CNBC, franchisee group says $5 value meal can't last without company investment (May 21, 2024): https://www.cnbc.com/2024/05/21/mcdonalds-franchisee-group-value-meal.html",
     "Fortune, McDonald's Extra Value Meals (Sept 2, 2025): https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/",
     "McDonald's Q3 2025 earnings call transcript (Nov 5, 2025): https://www.fool.com/earnings/call-transcripts/2025/11/05/mcdonalds-mcd-q3-2025-earnings-call-transcript",
     "Ray Kroc, Grinding It Out (1977), and Harry J. Sonneborn biography: https://en.wikipedia.org/wiki/Harry_J._Sonneborn",

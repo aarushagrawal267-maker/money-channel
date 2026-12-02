@@ -21,7 +21,7 @@
    ]
   }
  },
- "description": "How does McDonald's really make money? Its 2025 annual report shows McDonald's collected over $10 billion in rent from franchisees, more than it earned in royalties. We break down the McDonald's business model: who runs the restaurants (about 95% franchised), revenue from rent vs royalties vs its own restaurants, margins of 84% vs 15%, the land and buildings it owns, one restaurant's payments worked out step by step, why rent is steadier than selling burgers, the value-menu fights with franchisees, and three money lessons.\n\nNotes: figures are from McDonald's 10-K filings unless stated. The $4 million restaurant is an illustrative example; the ~10% rent rate is our estimate (US franchise fees were 14.2% of US franchisee sales in 2025, minus a 4% royalty); real rent varies widely by site. Fee terms come from summaries of McDonald's Franchise Disclosure Document. The Sonneborn quote is widely attributed but we found no primary record of the exact wording. \"Margin\" = McDonald's restaurant margin as defined in its 10-K.\n\nSources:\n- McDonald's Form 10-K for 2025 (revenues, margins, restaurants, property, franchise terms, minimum rents, risks): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm\n- McDonald's Form 10-K for 2022 (rents and own-restaurant sales 2020-2022): https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm\n- McDonald's Form 10-K for 2020 (2019 vs 2020): https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm\n- Restaurant Dive, McDonald's raises royalty rate on new restaurants (Sept 22, 2023): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/\n- Entrepreneur, McDonald's franchise listing (FDD summary: $45,000 initial fee, 4%+ advertising): https://www.entrepreneur.com/franchises/mcdonalds/282570\n- CNBC via NBC, franchisee group on the $5 value meal (May 2024): https://www.necn.com/news/national-international/mcdonalds-franchisee-group-says-5-value-meal-cant-last-without-company-investment/3240188/\n- Fortune, McDonald's Extra Value Meals (Sept 2, 2025): https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/\n- McDonald's Q3 2025 earnings call transcript (Nov 5, 2025): https://www.fool.com/earnings/call-transcripts/2025/11/05/mcdonalds-mcd-q3-2025-earnings-call-transcript\n- Ray Kroc, Grinding It Out (1977), and Harry J. Sonneborn biography: https://en.wikipedia.org/wiki/Harry_J._Sonneborn\n\nFor education only. Not financial or investment advice. Not affiliated with McDonald's.\n\n#mcdonalds #businessmodel #franchise #realestate #business",
+ "description": "How does McDonald's really make money? Its 2025 annual report shows McDonald's collected over $10 billion in rent from franchisees, more than it earned in royalties. We break down the McDonald's business model: who runs the restaurants (about 95% franchised), revenue from rent vs royalties vs its own restaurants, margins of 84% vs 15%, the land and buildings it owns, one restaurant's payments worked out step by step, why rent is steadier than selling burgers, the value-menu fights with franchisees, and three money lessons.\n\nNotes: figures are from McDonald's 10-K filings unless stated. The $4 million restaurant is an illustrative example; the ~10% rent rate is our estimate (US franchise fees were 14.2% of US franchisee sales in 2025, minus a 4% royalty); real rent varies widely by site. Fee terms come from summaries of McDonald's Franchise Disclosure Document. The Sonneborn quote is widely attributed but we found no primary record of the exact wording. \"Margin\" = McDonald's restaurant margin as defined in its 10-K.\n\nSources:\n- McDonald's Form 10-K for 2025 (revenues, margins, restaurants, property, franchise terms, minimum rents, risks): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm\n- McDonald's Form 10-K for 2022 (rents and own-restaurant sales 2020-2022): https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm\n- McDonald's Form 10-K for 2020 (2019 vs 2020): https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm\n- Restaurant Dive, McDonald's raises royalty rate on new restaurants (Sept 22, 2023): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/\n- Entrepreneur, McDonald's franchise listing (FDD summary: $45,000 initial fee, 4%+ advertising): https://www.entrepreneur.com/franchises/mcdonalds/282570\n- CNBC, franchisee group says $5 value meal can't last without company investment (May 21, 2024): https://www.cnbc.com/2024/05/21/mcdonalds-franchisee-group-value-meal.html\n- Fortune, McDonald's Extra Value Meals (Sept 2, 2025): https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/\n- McDonald's Q3 2025 earnings call transcript (Nov 5, 2025): https://www.fool.com/earnings/call-transcripts/2025/11/05/mcdonalds-mcd-q3-2025-earnings-call-transcript\n- Ray Kroc, Grinding It Out (1977), and Harry J. Sonneborn biography: https://en.wikipedia.org/wiki/Harry_J._Sonneborn\n\nFor education only. Not financial or investment advice. Not affiliated with McDonald's.\n\n#mcdonalds #businessmodel #franchise #realestate #business",
  "tags": [
   "how mcdonalds makes money",
   "mcdonalds business model",
@@ -93,7 +93,7 @@
    }
   },
   {
-   "say": "And by the end, you'll see one restaurant's payments to McDonald's, worked out line by line. It comes to roughly fifteen hundred dollars, every single day.",
+   "say": "And by the end, you'll see an example restaurant's payments to McDonald's, worked out line by line. It comes to roughly fifteen hundred dollars, every single day.",
    "visual": {
     "type": "stat",
     "value": "$1,534",
@@ -387,7 +387,7 @@
    }
   },
   {
-   "say": "So franchisees bring in about sixty-two percent of revenue, but about ninety percent of restaurant profit, as the annual report puts it. Which raises the real question. What exactly are they paying rent for?",
+   "say": "So franchisees bring in about sixty-two percent of revenue, but about ninety percent of restaurant margin, the annual report says. Which raises the real question. What exactly are they paying rent for?",
    "visual": {
     "type": "stat",
     "value": "~90%",
@@ -420,7 +420,7 @@
    }
   },
   {
-   "say": "The idea goes back to the company's early years, and Harry Sonneborn, who became McDonald's first president. He's widely quoted as saying: we are not technically in the food business, we are in the real estate business. That wording comes from later retellings, so treat it as reported, not recorded.",
+   "say": "The idea goes back to the company's early years, and Harry Sonneborn, who became McDonald's first president. He's widely quoted as saying: we are not technically in the food business, we are in the real estate business. We couldn't find an original record of those exact words, so treat it as a reported quote.",
    "visual": {
     "type": "quote",
     "text": "\"We are not technically in\nthe food business. We are in\nthe real estate business.\"",
@@ -490,7 +490,7 @@
    }
   },
   {
-   "say": "After depreciation, property and equipment is worth twenty-eight point two billion dollars. That's nearly half of everything McDonald's owns.",
+   "say": "After depreciation, property and equipment is on the books at twenty-eight point two billion dollars. That's nearly half of all McDonald's assets.",
    "visual": {
     "type": "equation",
     "title": "How much is property?",
@@ -506,9 +506,9 @@
       "size": 76
      },
      {
-      "text": "= 47% of everything it owns",
+      "text": "= 47% of total assets (book value)",
       "color": "gold",
-      "size": 100
+      "size": 90
      }
     ]
    }
@@ -602,7 +602,7 @@
    }
   },
   {
-   "say": "How much rent is typical? In the US, everything franchisees paid McDonald's came to about fourteen point two percent of their sales. Take out a four percent royalty, and rent is roughly ten percent. That's our estimate, not a quoted rate.",
+   "say": "How much rent is typical? In the US, the rent, royalties and fees franchisees paid McDonald's came to about fourteen point two percent of their sales. Take out a four percent royalty, and rent is roughly ten percent. That's our estimate, not a quoted rate.",
    "visual": {
     "type": "equation",
     "title": "Estimating rent (US, 2025)",
@@ -741,7 +741,7 @@
    }
   },
   {
-   "say": "Profit shows it even more. Margins at McDonald's-run restaurants fell thirty percent. Franchised margins fell about ten percent, because the landlord's own costs barely moved.",
+   "say": "Profit shows it even more. Margins at McDonald's-run restaurants fell thirty percent. Franchised margins fell only about ten percent: the landlord's costs are small, mostly leases and depreciation, with no food or wages to pay.",
    "visual": {
     "type": "versus",
     "title": "Restaurant margins, 2020 vs 2019",
@@ -757,11 +757,11 @@
      "sub": "$9.46B → $8.52B",
      "color": "green"
     },
-    "verdict": "Food and staff cost money. Property costs barely move."
+    "verdict": "Thin margins fall hardest."
    }
   },
   {
-   "say": "And since twenty twenty, rent has climbed every single year, to ten point four billion dollars. Sales at McDonald's own restaurants? Barely above where they were in twenty nineteen.",
+   "say": "And since twenty twenty, rent has climbed every single year, to ten point four billion dollars. Sales at McDonald's own restaurants? Barely above twenty nineteen, though it now runs fewer of them.",
    "visual": {
     "type": "columns",
     "title": "Rent McDonald's collected from franchisees",
@@ -810,7 +810,7 @@
       "color": "gold"
      }
     ],
-    "note": "Own-restaurant sales: $9.4B (2019) → $9.7B (2025) · McDonald's 10-Ks"
+    "note": "Own-restaurant sales: $9.4B (2019, 2,636 restaurants) → $9.7B (2025, 2,039) · McDonald's 10-Ks"
    }
   },
   {
@@ -824,7 +824,7 @@
    }
   },
   {
-   "say": "That's the machine. Franchisees invest and run the restaurants. Sales grow, so rent and royalties grow. McDonald's puts that money into new sites and remodels. And more sites mean more rent. But a landlord is only as strong as its tenants.",
+   "say": "That's the machine. Franchisees invest and run the restaurants. Sales grow, so rent and royalties grow. McDonald's puts part of that money into new sites and remodels. And more sites mean more rent. But a landlord is only as strong as its tenants.",
    "visual": {
     "type": "flywheel",
     "title": "The McDonald's machine",
@@ -856,7 +856,7 @@
    }
   },
   {
-   "say": "That cooperation gets tested on price. In twenty twenty-four, McDonald's launched a five-dollar meal deal, and CNBC reported that a franchisee group warned such deals couldn't last without company money. In September twenty twenty-five, Extra Value Meals returned, at least fifteen percent off. This time, McDonald's said it would cover half of that discount, for a few months.",
+   "say": "That cooperation gets tested on price. In twenty twenty-four, as McDonald's prepared a five-dollar meal deal, CNBC reported that a franchisee group warned it couldn't last without company money. In September twenty twenty-five, Extra Value Meals returned, at least fifteen percent off. McDonald's said it would cover half of that discount for the rest of the year, with smaller support ending in early twenty twenty-six.",
    "visual": {
     "type": "timeline",
     "title": "The value-menu fights",
@@ -897,7 +897,7 @@
    }
   },
   {
-   "say": "Other risks are in the filings too. McDonald's own US restaurants saw their margins fall fourteen percent in twenty twenty-five, as costs rose. New franchisees now pay a five percent royalty, up from four. And McDonald's carries about forty billion dollars of long-term debt, with about one point six billion of interest last year. So what can you take from all this?",
+   "say": "There are other pressure points too. McDonald's own US restaurants saw their margins fall fourteen percent in twenty twenty-five, as sales slipped and costs rose. New restaurants now pay a five percent royalty, up from four. And McDonald's carries about forty billion dollars of long-term debt, with about one point six billion of interest last year. So what can you take from all this?",
    "visual": {
     "type": "bullets",
     "title": "Other risks in the numbers",
@@ -939,7 +939,7 @@
    }
   },
   {
-   "say": "Lesson two: build your fixed costs on your floor, not your best month. McDonald's knows about three billion dollars of next year's rent is locked in. If your income swings, find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+   "say": "Lesson two: build your fixed costs on your floor, not your best month. McDonald's knows about three billion dollars of rent a year is locked in. If your income swings, find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
    "visual": {
     "type": "equation",
     "title": "Lesson 2: Budget on your floor",
@@ -996,7 +996,7 @@
    }
   },
   {
-   "say": "So, is McDonald's a burger company or a landlord? Honestly, both. The burgers make the sales, and the sales pay the rent. And that rent is the steadiest money under the arches.",
+   "say": "So, is McDonald's a burger company or a landlord? Honestly, both. The burgers make the sales, and the sales pay the rent. And the rent and royalties from franchisees are the steadiest money under the arches.",
    "visual": {
     "type": "photo",
     "layout": "side",
