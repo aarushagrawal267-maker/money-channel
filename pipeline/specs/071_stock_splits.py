@@ -69,7 +69,7 @@ spec = {
         "fr": {"title": "Une division d'actions rend-elle plus riche ? Nvidia 10 pour 1",
                "summary": "En juin 2024, Nvidia a divisé chaque action en 10 : le cours est passé d'environ 1 209 $ à environ 120 $, mais la valeur totale n'a pas changé. Ce que fait vraiment une division et pourquoi les entreprises la font."},
     },
-    "thumbnail": {"big": "$1,209 → $120", "line": "Nobody lost a cent", "color": "gold",
+    "thumbnail": {"big": "$1,209 → $120", "line": "Same total value", "color": "gold",
                   "photo": {"file": "assets/photos/nasdaq_marketsite_wall.jpg", "focus": [0.5, 0.5]}},
     "scenes": [
         # hook: the surprising drop on frame 0 + open loop ("why?")

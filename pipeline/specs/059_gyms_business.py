@@ -115,7 +115,7 @@ spec = {
                     "lines": [{"text": "Monthly fee ÷ visits", "color": "text", "size": 90},
                               {"text": "= your real price", "color": "gold", "size": 110}]}},
         # loop line: runs back into "About seven thousand members per Planet Fitness. How do they all fit?"
-        {"say": "Paying more than a day pass? Then you're how seven thousand fit.",
+        {"say": "Skipping the gym? You're why seven thousand members fit.",
          "visual": {"type": "cta", "lines": ["Fee ÷ visits.", "Check yours."], "sub": "Follow for daily money lessons"}},
     ],
 }

@@ -1,5 +1,5 @@
 """Video 063 (global/US): Ray Kroc, the milkshake-mixer salesman who bought out the McDonald brothers. Pillar: Founder story.
-Fair to both sides: the brothers built the system; Kroc scaled it; the brothers sold everything, including the name."""
+Fair to both sides: the brothers built the system; Kroc scaled it; the brothers sold the company, including the name (their first restaurant stayed out of the deal)."""
 import json, os
 
 # ---------------------------------------------------------------- sourced facts
@@ -7,7 +7,7 @@ import json, os
 # Castle Multimixers from Kroc, a salesman; he visited their San Bernardino restaurant in 1954 and they hired him as
 # their franchise agent that year. Their 1948 redesign cut the menu to nine items (the "Speedee Service System").
 MIXERS, VISIT_YEAR = 8, 1954
-# Ray Kroc born Oct 5, 1902 (Wikipedia "Ray Kroc") -> 51 or 52 at the 1954 visit ("in his fifties", not spoken).
+# Ray Kroc born Oct 5, 1902 (Wikipedia "Ray Kroc") -> 51 or 52 at the 1954 visit (spoken: "in his fifties").
 KROC_BORN = 1902
 # Marketplace (David Brancaccio interviewing Lisa Napoli, author of "Ray & Joan", Feb 9, 2017): the brothers asked
 # for "$2.7 million", enough for "a million dollars" each plus $700,000 set aside for taxes; Harry Sonneborn found the
@@ -19,8 +19,12 @@ EACH_AFTER_TAX, TAX_SET_ASIDE = 1.0e6, 0.7e6
 # original restaurant was "renamed the Big M because the brothers had neglected to retain rights to the name"; after
 # Kroc opened a McDonald's nearby, "the Big M eventually closed".
 # Disputed (description only, attributed): a claim by a McDonald brothers' nephew that Kroc promised an ongoing
-# royalty on a handshake; Wikipedia, citing The New York Times (Kenneth Gilpin, 1998), says there is no evidence of
-# this beyond that claim. The NYT obituary also reports Richard McDonald reportedly said he had no regrets.
+# royalty on a handshake; Wikipedia says there is no evidence of this beyond that claim (its NYT citation, Kenneth
+# Gilpin's 1998 obituary of Richard McDonald, supports only the next sentence: he reportedly said he had no regrets).
+# Wikipedia "Richard and Maurice McDonald": the brothers said they were giving the original restaurant, "property and
+# all, to the founding employees" (so it was left out of the sale; the brothers did not keep running it).
+# Fact-check 2026-12-02: the Flickr source of kroc_multimixer_demo.jpg (taken 2022) gives no date for the scene, so
+# the on-screen title no longer says 1951.
 # McDonald's Q4 and full-year 2025 results release (Feb 11, 2026): "over 45,000 locations in over 100 countries";
 # "Approximately 95% of McDonald's restaurants worldwide are owned and operated by independent local business owners";
 # Global Systemwide sales "over $139 billion" in 2025.
@@ -30,7 +34,7 @@ LOCAL_OWNED_SHARE = 0.95
 # ---------------------------------------------------------------- checks behind spoken / shown claims
 assert MIXERS == 8                                                  # "had bought eight"
 assert VISIT_YEAR == 1954 and BUYOUT_YEAR == 1961                   # "nineteen fifty-four" / "nineteen sixty-one"
-assert 51 <= VISIT_YEAR - KROC_BORN <= 52                           # shown: "in his fifties"
+assert 51 <= VISIT_YEAR - KROC_BORN <= 52                           # "Kroc, in his fifties"
 assert round(BUYOUT / 1e6, 1) == 2.7                                # "two point seven million"
 assert abs(2 * EACH_AFTER_TAX + TAX_SET_ASIDE - BUYOUT) < 1         # "one million each, after tax"
 assert LOCATIONS >= 45_000                                          # "over forty-five thousand"
@@ -47,10 +51,12 @@ spec = {
         "Did Ray Kroc found McDonald's? No: Richard and Maurice McDonald built the restaurant and its fast, short-menu "
         "system in San Bernardino, California. Kroc sold Multimixer milkshake machines; in 1954 he visited because "
         "the brothers had bought eight, and became their franchise agent. In 1961 he bought them out for $2.7 million, "
-        "about $1 million each after tax. The brothers kept their original restaurant but not the McDonald's name; it "
-        "became The Big M and later closed after Kroc opened a McDonald's nearby. Author Lisa Napoli says the "
-        "brothers were happy with the deal; a family member later claimed Kroc also promised an ongoing royalty on a "
-        "handshake, which, per The New York Times (1998), is supported by no evidence beyond that claim. Today "
+        "about $1 million each after tax. Their original restaurant stayed out of the deal (they handed it to its "
+        "founding employees), but the McDonald's name did not: it became The Big M and later closed after Kroc "
+        "opened a McDonald's nearby. Author Lisa Napoli says the "
+        "brothers were happy with the deal; a nephew later claimed Kroc also promised an ongoing royalty on a "
+        "handshake, but there is no evidence for it beyond that claim, and Richard McDonald reportedly said he had "
+        "no regrets (The New York Times, 1998). Today "
         "McDonald's has over 45,000 locations, about 95% run by independent local owners. The lesson: when you "
         "sell, know exactly what you keep.\n\n"
         "Sources: McDonald's Q4 and full-year 2025 results release (Feb 11, 2026); Marketplace interview with Lisa "
@@ -63,17 +69,17 @@ spec = {
              "the founder", "franchise", "founder story", "business case study", "multimixer"],
     "localizations": {
         "es": {"title": "¿Ray Kroc fundó McDonald's? La compra de 2,7 M$",
-               "summary": "Los hermanos McDonald crearon el restaurante y su sistema rápido. Ray Kroc vendía batidoras; en 1961 les compró todo por 2,7 millones de dólares, incluido el nombre. La lección: al vender, sabe exactamente qué conservas."},
+               "summary": "Los hermanos McDonald crearon el restaurante y su sistema rápido. Ray Kroc vendía batidoras; en 1961 les compró la empresa por 2,7 millones de dólares, incluido el nombre. La lección: al vender, sabe exactamente qué conservas."},
         "pt": {"title": "Ray Kroc fundou o McDonald's? A compra de US$ 2,7 mi",
-               "summary": "Os irmãos McDonald criaram o restaurante e o sistema rápido. Ray Kroc vendia batedeiras; em 1961 comprou tudo por 2,7 milhões de dólares, inclusive o nome. A lição: ao vender, saiba exatamente o que você mantém."},
+               "summary": "Os irmãos McDonald criaram o restaurante e o sistema rápido. Ray Kroc vendia batedeiras; em 1961 comprou a empresa por 2,7 milhões de dólares, inclusive o nome. A lição: ao vender, saiba exatamente o que você mantém."},
         "hi": {"title": "क्या Ray Kroc ने McDonald's बनाया? 2.7 मिलियन डॉलर की डील",
-               "summary": "McDonald भाइयों ने रेस्टोरेंट और उसका तेज़ सिस्टम बनाया। Ray Kroc मिल्कशेक मशीनें बेचते थे; 1961 में उन्होंने नाम समेत सब कुछ 2.7 मिलियन डॉलर में खरीद लिया। सीख: बेचते समय जानिए कि आपके पास क्या बचेगा।"},
+               "summary": "McDonald भाइयों ने रेस्टोरेंट और उसका तेज़ सिस्टम बनाया। Ray Kroc मिल्कशेक मशीनें बेचते थे; 1961 में उन्होंने नाम समेत कंपनी 2.7 मिलियन डॉलर में खरीद ली। सीख: बेचते समय जानिए कि आपके पास क्या बचेगा।"},
         "id": {"title": "Apakah Ray Kroc Pendiri McDonald's? Akuisisi $2,7 Juta",
-               "summary": "McDonald bersaudara membangun restoran dan sistem cepatnya. Ray Kroc menjual mesin milkshake; pada 1961 ia membeli semuanya seharga 2,7 juta dolar, termasuk namanya. Pelajarannya: saat menjual, ketahui apa yang tetap jadi milik Anda."},
+               "summary": "McDonald bersaudara membangun restoran dan sistem cepatnya. Ray Kroc menjual mesin milkshake; pada 1961 ia membeli perusahaannya seharga 2,7 juta dolar, termasuk namanya. Pelajarannya: saat menjual, ketahui apa yang tetap jadi milik Anda."},
         "de": {"title": "Hat Ray Kroc McDonald's gegründet? Der 2,7-Mio-$-Deal",
-               "summary": "Die McDonald-Brüder bauten das Restaurant und sein schnelles System. Ray Kroc verkaufte Milchshake-Mixer; 1961 kaufte er ihnen alles für 2,7 Millionen Dollar ab, auch den Namen. Die Lehre: Wer verkauft, sollte genau wissen, was er behält."},
+               "summary": "Die McDonald-Brüder bauten das Restaurant und sein schnelles System. Ray Kroc verkaufte Milchshake-Mixer; 1961 kaufte er ihnen die Firma für 2,7 Millionen Dollar ab, samt Namen. Die Lehre: Wer verkauft, sollte genau wissen, was er behält."},
         "fr": {"title": "Ray Kroc a-t-il fondé McDonald's ? Le rachat à 2,7 M$",
-               "summary": "Les frères McDonald ont créé le restaurant et son système rapide. Ray Kroc vendait des mixeurs à milkshake ; en 1961, il leur a tout racheté pour 2,7 millions de dollars, nom compris. La leçon : quand vous vendez, sachez ce que vous gardez."},
+               "summary": "Les frères McDonald ont créé le restaurant et son système rapide. Ray Kroc vendait des mixeurs à milkshake ; en 1961, il leur a racheté l'entreprise pour 2,7 millions de dollars, nom compris. La leçon : quand vous vendez, sachez ce que vous gardez."},
     },
     "thumbnail": {"big": f"${BUYOUT / 1e6:.1f}M", "line": "Buying out the founders", "color": "gold",
                   "photo": {"file": "assets/photos/mcdonalds_des_plaines_museum.jpg", "focus": [0.6, 0.4]}},
@@ -84,7 +90,7 @@ spec = {
                     "sub": "paid by Ray Kroc, a mixer salesman", "color": "gold"}},
         {"say": "In nineteen fifty-four, Ray Kroc found one burger stand using eight of his mixers.",
          "visual": {"type": "photo", "file": "assets/photos/kroc_multimixer_demo.jpg", "focus": [0.45, 0.6],
-                    "title": "Kroc demos the Multimixer, 1951",
+                    "title": "Ray Kroc demos the Multimixer",
                     "label": f"One stand had bought {MIXERS} of them"}},
         {"say": "The McDonald brothers' secret: a short menu, made fast.",
          "visual": {"type": "pair", "title": "The brothers' system",
@@ -99,7 +105,7 @@ spec = {
                     "left": {"label": "Total price", "value": BUYOUT, "color": "slate"},
                     "right": {"label": "Each, after tax", "value": EACH_AFTER_TAX, "color": "gold"}}},
         # mid-video re-hook: opens a second loop (what did the brothers lose?)
-        {"say": "Now the twist: they kept their restaurant, but not the name.",
+        {"say": "Now the twist: the deal took the name, but not their first restaurant.",
          "visual": {"type": "photo", "file": "assets/photos/mcdonalds_arches_sign.jpg", "focus": [0.35, 0.45],
                     "title": "The twist", "label": "The name went with the sale"}},
         {"say": "It became The Big M, and closed after Kroc opened nearby.",

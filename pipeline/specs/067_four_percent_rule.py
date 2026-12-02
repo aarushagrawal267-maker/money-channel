@@ -7,7 +7,9 @@ import json, os
 # October 1994 (pp. 14-24). Uses historical US stock, bond and inflation data. Key findings (quoted in the paper's
 # summary): "Assuming a minimum requirement of 30 years of portfolio longevity, a first-year withdrawal of 4
 # percent, followed by inflation-adjusted withdrawals in subsequent years, should be safe"; "In no past case has
-# it caused a portfolio to be exhausted before 33 years"; stock allocation "between 50-percent and 75-percent".
+# it caused a portfolio to be exhausted before 33 years" (that test, Figure 1(B), is a 50/50 stock/bond mix; the
+# 75%-stock minimum is "a year or less" different, so the 33 years is NOT claimed for 50-75% stocks); recommended
+# starting allocation "between 50-percent and 75-percent" stocks. (Fact-checked 2026-12-02 vs JFP reprint, Mar 2004.)
 BENGEN_YEAR = 1994
 RULE = 0.04
 HORIZON_YEARS = 30
@@ -37,7 +39,7 @@ assert round(Y2) == 41_200                                   # "forty-one thousa
 assert round(MSTAR_Y1) == 39_000 and MSTAR_RATE * 1000 == 39  # "three point nine percent" -> $39,000 a year
 assert round(MULTIPLE) == 25 and abs(40_000 * MULTIPLE - NEST_EGG) < 1e-6   # "twenty-five times" / $40K x 25 = $1M
 assert BENGEN_YEAR == 1994 and SHORTEST_LASTED == 33 and HORIZON_YEARS == 30
-assert (STOCKS_MIN, STOCKS_MAX) == (50, 75)                  # "fifty to seventy-five percent stocks"
+assert (STOCKS_MIN, STOCKS_MAX) == (50, 75)                  # description: "he suggested 50-75% stocks"
 assert MSTAR_35Y < MSTAR_RATE < RULE                         # longer retirement -> lower safe rate
 print(f"Y1 ${Y1:,.0f}, Y2 ${Y2:,.0f}; Morningstar ${MSTAR_Y1:,.0f}; target {MULTIPLE:.0f}x")
 
@@ -53,7 +55,7 @@ spec = {
         "1994 study of US stocks and bonds, which aimed for a 30-year retirement; the Trinity study (1998) found "
         "similar results. Here's where it works, where it breaks, and how to use it to set a savings target.\n\n"
         "Assumptions: the 3% inflation rate and the year-by-year amounts are an illustration, not a forecast. "
-        "Bengen's tests used 50-75% stocks; in no past case did 4% run out before 33 years. Morningstar's latest "
+        "In Bengen's tests with half stocks and half bonds, 4% never ran out in under 33 years; he suggested 50-75% stocks. Morningstar's latest "
         "estimate (Dec 2025) for a 30-year retirement is 3.9% (90% chance of not running out, 30-50% stocks, "
         "excluding Social Security), and lower (3.5%) for 35 years. Taxes, fees, a longer retirement or a crash "
         "early in retirement can make 4% too high.\n\n"
@@ -93,9 +95,9 @@ spec = {
         {"say": "It comes from planner William Bengen's nineteen ninety-four study.",
          "visual": {"type": "photo", "file": "assets/photos/wall_street_sign.jpg", "focus": [0.5, 0.45],
                     "value": str(BENGEN_YEAR), "label": "Bengen's study of US stocks + bonds", "color": "blue"}},
-        {"say": "In his tests, with fifty to seventy-five percent stocks, it always lasted thirty-three years.",
+        {"say": "In his tests with half stocks, it always lasted at least thirty-three years.",
          "visual": {"type": "stat", "value": f"{SHORTEST_LASTED}+ yrs", "label": "shortest it lasted in past US data",
-                    "sub": f"Bengen 1994 · {STOCKS_MIN}–{STOCKS_MAX}% stocks · aim: {HORIZON_YEARS} yrs", "color": "green"}},
+                    "sub": f"Bengen 1994 · 50% stocks, 50% bonds · aim: {HORIZON_YEARS} yrs", "color": "green"}},
         # mid-video re-hook: opens a second loop (where it breaks)
         {"say": "But here's the catch: it's a rule of thumb, not a promise.",
          "visual": {"type": "pair", "title": "The catch",

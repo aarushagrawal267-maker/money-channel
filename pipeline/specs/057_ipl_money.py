@@ -109,7 +109,7 @@ spec = {
                     "lines": [{"text": "Share of TV money", "color": "gold", "size": 84},
                               {"text": "+ own sponsors", "color": "text", "size": 84},
                               {"text": "+ tickets", "color": "text", "size": 84}]}},
-        {"say": "This year, a deal valued Bengaluru's team at about one point eight billion dollars.",
+        {"say": "In March, a deal valued Bengaluru's team at about one point eight billion dollars.",
          "visual": {"type": "photo", "file": "assets/photos/cricket_fans_india_flags.jpg", "focus": [0.5, 0.5],
                     "value": f"${RCB_USD / 1e9:.2f}B", "label": "RCB sale deal, March 2026 (₹16,660 Cr)", "color": "gold"}},
         {"say": "The lesson: own what millions want to watch, and sell access to it.",

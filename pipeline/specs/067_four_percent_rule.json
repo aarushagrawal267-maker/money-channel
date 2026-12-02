@@ -6,7 +6,7 @@
  "badge": "MONEY MATH",
  "disclaimer": "Education only, not advice · past results don't guarantee future returns",
  "title": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
- "description": "The 4% rule for retirement says you can spend 4% of your savings in year one, so $1 million gives $40,000, then raise that amount by inflation each year. It comes from financial planner William Bengen's 1994 study of US stocks and bonds, which aimed for a 30-year retirement; the Trinity study (1998) found similar results. Here's where it works, where it breaks, and how to use it to set a savings target.\n\nAssumptions: the 3% inflation rate and the year-by-year amounts are an illustration, not a forecast. Bengen's tests used 50-75% stocks; in no past case did 4% run out before 33 years. Morningstar's latest estimate (Dec 2025) for a 30-year retirement is 3.9% (90% chance of not running out, 30-50% stocks, excluding Social Security), and lower (3.5%) for 35 years. Taxes, fees, a longer retirement or a crash early in retirement can make 4% too high.\n\nSources: W. Bengen, Determining Withdrawal Rates Using Historical Data, Journal of Financial Planning (Oct 1994); Cooley, Hubbard & Walz, Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable, AAII Journal (Feb 1998); Morningstar, The State of Retirement Income (Dec 3, 2025).\n\nFor education only. Not financial advice. Past results don't guarantee future returns.\n\n#retirement #4percentrule #personalfinance #fire #investing",
+ "description": "The 4% rule for retirement says you can spend 4% of your savings in year one, so $1 million gives $40,000, then raise that amount by inflation each year. It comes from financial planner William Bengen's 1994 study of US stocks and bonds, which aimed for a 30-year retirement; the Trinity study (1998) found similar results. Here's where it works, where it breaks, and how to use it to set a savings target.\n\nAssumptions: the 3% inflation rate and the year-by-year amounts are an illustration, not a forecast. In Bengen's tests with half stocks and half bonds, 4% never ran out in under 33 years; he suggested 50-75% stocks. Morningstar's latest estimate (Dec 2025) for a 30-year retirement is 3.9% (90% chance of not running out, 30-50% stocks, excluding Social Security), and lower (3.5%) for 35 years. Taxes, fees, a longer retirement or a crash early in retirement can make 4% too high.\n\nSources: W. Bengen, Determining Withdrawal Rates Using Historical Data, Journal of Financial Planning (Oct 1994); Cooley, Hubbard & Walz, Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable, AAII Journal (Feb 1998); Morningstar, The State of Retirement Income (Dec 3, 2025).\n\nFor education only. Not financial advice. Past results don't guarantee future returns.\n\n#retirement #4percentrule #personalfinance #fire #investing",
  "tags": [
   "4% rule",
   "4 percent rule",
@@ -107,12 +107,12 @@
    }
   },
   {
-   "say": "In his tests, with fifty to seventy-five percent stocks, it always lasted thirty-three years.",
+   "say": "In his tests with half stocks, it always lasted at least thirty-three years.",
    "visual": {
     "type": "stat",
     "value": "33+ yrs",
     "label": "shortest it lasted in past US data",
-    "sub": "Bengen 1994 · 50–75% stocks · aim: 30 yrs",
+    "sub": "Bengen 1994 · 50% stocks, 50% bonds · aim: 30 yrs",
     "color": "green"
    }
   },

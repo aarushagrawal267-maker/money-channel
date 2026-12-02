@@ -18,7 +18,8 @@ SINGUR_EXIT_YEAR, SANAND_CAPACITY = 2008, 250_000
 # units"; "Last fiscal [2017-18], only 1852 units were sold."
 PEAK_SALES_FY12, SALES_FY18 = 74_527, 1_852
 # PTI via Business Standard (Jan 6, 2020), from Tata Motors' regulatory filings: last Nano production December 2018
-# (82 units at Sanand); zero production in 2019; one unit sold in all of 2019 (February).
+# (82 units at Sanand); zero production in 2019; one unit sold in all of 2019 (February). The company said it had
+# not taken a formal decision to stop production (PTI, Jul 2019 / Jan 2020).
 LAST_BUILD = "Dec 2018"
 LAST_BUILD_UNITS = 82
 # Ratan Tata, TV interview reported by OneIndia and Business Standard (Nov 30, 2013): "It became termed as a cheapest
@@ -50,7 +51,7 @@ spec = {
         "Gujarat, and the car became known as the world's cheapest car, a label Ratan Tata later said came from "
         "the public and, in his words, \"I am sorry to say, by ourselves\". Sales peaked at 74,527 in 2011-12 "
         "(under 30% of the 250,000 a year the plant was built for) and fell to 1,852 in 2017-18. The last Nanos were "
-        "built in December 2018. The lesson: price gets attention, positioning decides who buys.\n\n"
+        "built in December 2018 (Tata Motors said at the time it had not formally ended the model). The lesson: price gets attention, positioning decides who buys.\n\n"
         "Sources: The Tribune (Jan 11, 2008) for the ₹1 lakh price; Tata Motors press releases (Oct 7, 2008; "
         "May 4, 2009); Just-auto and Al Jazeera (Oct 2008) on the Singur exit; Business Standard (Mar 23, 2009); "
         "Business Today (Apr 11, 2018) for sales; PTI via Business Standard (Jan 6, 2020) for the end of "

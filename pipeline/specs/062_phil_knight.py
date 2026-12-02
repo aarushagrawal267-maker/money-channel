@@ -77,7 +77,7 @@ spec = {
          "visual": {"type": "compare", "title": "Phil Knight → Nike",
                     "left": {"label": "Loan from Dad", "value": LOAN, "color": "slate"},
                     "right": {"label": "Nike, 2026", "value": REVENUE_FY26, "color": "green"}}},
-        {"say": "Phil Knight sold Japanese running shoes from his car at track meets.",
+        {"say": "Phil Knight's memoir says he sold Japanese running shoes from his car.",
          "visual": {"type": "photo", "file": "assets/photos/plymouth_valiant_1962.jpg", "focus": [0.5, 0.55],
                     "title": "Same model: Plymouth Valiant",
                     "label": "Shoes from the car, at track meets"}},
