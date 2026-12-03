@@ -866,5 +866,148 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L016_mcdonalds",
+    "video_id": "siZHZ7dJKkk",
+    "url": "https://youtu.be/siZHZ7dJKkk",
+    "title": "How McDonald's Really Makes Money",
+    "uploaded_at": "2026-12-03T12:19:13Z",
+    "publish_at": "2026-12-16T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "056_mcdonalds_rent",
+    "video_id": "rWhju_1pyKg",
+    "url": "https://youtu.be/rWhju_1pyKg",
+    "title": "Is McDonald's a Real Estate Company? $10.4B in Rent",
+    "uploaded_at": "2026-12-03T12:20:05Z",
+    "publish_at": "2026-12-17T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "068_car_depreciation",
+    "video_id": "zDNxuq3Muaw",
+    "url": "https://youtu.be/zDNxuq3Muaw",
+    "title": "How Much Value Does a New Car Lose? About $14,000",
+    "uploaded_at": "2026-12-03T12:20:42Z",
+    "publish_at": "2026-12-17T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "063_ray_kroc",
+    "video_id": "DMIi5mng-Ds",
+    "url": "https://youtu.be/DMIi5mng-Ds",
+    "title": "Did Ray Kroc Found McDonald's? The $2.7M Buyout",
+    "uploaded_at": "2026-12-03T12:21:03Z",
+    "publish_at": "2026-12-17T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "072_sp500_top10",
+    "video_id": "4oaMvJl-B8s",
+    "url": "https://youtu.be/4oaMvJl-B8s",
+    "title": "How Much of the S&P 500 Is Just 10 Stocks?",
+    "uploaded_at": "2026-12-03T12:21:40Z",
+    "publish_at": "2026-12-18T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "057_ipl_money",
+    "video_id": "QKjfTG76iwY",
+    "url": "https://youtu.be/QKjfTG76iwY",
+    "title": "How Does the IPL Make Money? The $6.2 Billion Answer",
+    "uploaded_at": "2026-12-03T12:22:18Z",
+    "publish_at": "2026-12-18T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "074_side_hustle_tax",
+    "video_id": "dM4lG_z30oU",
+    "url": "https://youtu.be/dM4lG_z30oU",
+    "title": "How Much Tax Do You Pay on a Side Hustle? (US)",
+    "uploaded_at": "2026-12-03T12:22:40Z",
+    "publish_at": "2026-12-18T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "L017_debt_payoff",
+    "video_id": "0BSAVFUJNfQ",
+    "url": "https://youtu.be/0BSAVFUJNfQ",
+    "title": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+    "uploaded_at": "2026-12-03T12:23:23Z",
+    "publish_at": "2026-12-18T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "066_toys_r_us",
+    "video_id": "D_kCls4oR7I",
+    "url": "https://youtu.be/D_kCls4oR7I",
+    "title": "Why Did Toys R Us Go Bankrupt? Debt From a Buyout",
+    "uploaded_at": "2026-12-03T12:24:15Z",
+    "publish_at": "2026-12-19T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "058_quick_commerce",
+    "video_id": "JEZ2WZTrXx8",
+    "url": "https://youtu.be/JEZ2WZTrXx8",
+    "title": "How Does 10-Minute Delivery Make Money? (India)",
+    "uploaded_at": "2026-12-03T12:24:52Z",
+    "publish_at": "2026-12-19T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "070_avalanche_vs_snowball",
+    "video_id": "k7HZH8XU3sU",
+    "url": "https://youtu.be/k7HZH8XU3sU",
+    "title": "Debt Snowball vs Avalanche: Which One Costs Less?",
+    "uploaded_at": "2026-12-03T12:25:29Z",
+    "publish_at": "2026-12-19T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "075_costco_hot_dog",
+    "video_id": "TfmxMLIlSf0",
+    "url": "https://youtu.be/TfmxMLIlSf0",
+    "title": "Why Is the Costco Hot Dog Still $1.50? The Real Reason",
+    "uploaded_at": "2026-12-03T12:26:06Z",
+    "publish_at": "2026-12-20T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "061_extended_warranty",
+    "video_id": "v0KOpDE6xjY",
+    "url": "https://youtu.be/v0KOpDE6xjY",
+    "title": "Are Extended Warranties Worth It? Why Stores Push Them",
+    "uploaded_at": "2026-12-03T12:26:43Z",
+    "publish_at": "2026-12-20T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
