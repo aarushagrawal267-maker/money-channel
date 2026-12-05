@@ -73,6 +73,11 @@ Goal: next week's 13 Shorts + 3 long videos written, checked, rendered, uploaded
      - **From Analytics (27 Nov):** the Short people watched to the end (Rule of 72, 99%) asked ONE clear question in
        the title and answered it with one simple rule; Shorts that opened on a scenario (inflation, minimum payment)
        lost 60%+ of viewers in the first 15 s. Title = the question people type; first line = the answer.
+   - **Hook v2 opening (5 Dec 2026, Studio: 55.7% of Shorts viewers swiped away).** Every Short spec has
+     `"hook": "<question, ≤8 words>"` (render.py then draws scene 1 full-screen: moving photo, the question in
+     huge type, the payoff number). Scene 1's visual should be a `photo` with a `value`; otherwise the thumbnail
+     photo/big/line are used, or set `hook_photo` / `hook_value` / `hook_label`. Never a number over a face.
+     Goal: "Stayed to watch" (Studio > Insights > Content > Shorts) from 44% to 60%+; check it weekly.
    - **Real photos + thumbnails (owner order, 25 Nov 2026).** Every video mixes real photos with the animated charts.
      - Find photos with `python3 tools/fetch_photo.py search "QUERY" --out <scratch dir>` (look at `sheet.jpg`),
        then `python3 tools/fetch_photo.py get <openverse_id> <name>` -> `assets/photos/<name>.jpg` + `.json` credit.
@@ -102,6 +107,9 @@ new name's phonemes first: `python3 -c "from kokoro_onnx import Kokoro; k=Kokoro
    processed; flag anything `rejected`/`failed` or a `MISSED SLOT` line.
 3. Commit and push `posted.json` if it changed. Keep the run short when there is nothing to do;
    tell the owner only about problems or newly scheduled videos.
+
+**Swap list.** `pipeline/swap.txt`: scheduled ids whose re-render should replace the uploaded copy;
+`tools/swap_upload.py` (run by `upload_pending.sh`) uploads the new copy at the same time, then deletes the old one.
 
 **Hold and replace lists.** `pipeline/hold.txt`: ids `upload_pending.sh` must skip (being re-edited).
 `pipeline/replace.txt`: already-scheduled ids that have a re-edited version; `tools/replacements.py` marks an old

@@ -11,6 +11,12 @@ cd "$(dirname "$0")/.."
 # Re-edited replacements: mark old copies the owner has deleted as superseded so their new versions upload.
 python3 tools/replacements.py </dev/null || echo "(could not check replacements)"
 
+# Re-rendered versions of scheduled videos (pipeline/swap.txt): upload new copy first, then delete the old one.
+if [ -s pipeline/swap.txt ]; then
+  swap_out=$(python3 tools/swap_upload.py $(grep -v '^#' pipeline/swap.txt) </dev/null 2>&1); echo "$swap_out" | grep -E "SWAPPED|FAILED|WARNING|STOPPED"
+  if grep -q "STOPPED: YouTube daily upload limit" <<<"$swap_out"; then echo "STOPPED: YouTube daily upload limit (during swaps); run again later."; exit 0; fi
+fi
+
 # Titles already on the channel (scheduled, public or private, except retired copies).
 ON_CHANNEL=$(python3 tools/channel_titles.py </dev/null) || { echo "Could not read the channel's videos; stopping to avoid duplicates."; exit 1; }
 failures=0
