@@ -728,6 +728,16 @@
       "spec": "061_extended_warranty",
       "status": "rendered",
       "week": 4
+    },
+    {
+      "slug": "news_cyber_monday",
+      "kind": "short",
+      "pillar": "news",
+      "currency": "usd",
+      "idea": "Cyber Monday hit a record $15.6B. Now comes the bill",
+      "spec": "076_news_cyber_monday",
+      "status": "scheduled",
+      "week": 3
     }
   ],
   "long": [

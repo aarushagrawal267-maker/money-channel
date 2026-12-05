@@ -1009,5 +1009,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "076_news_cyber_monday",
+    "video_id": "webJVuIqyOU",
+    "url": "https://youtu.be/webJVuIqyOU",
+    "title": "Cyber Monday Hit a Record $15.6B. Now Comes the Bill",
+    "uploaded_at": "2026-12-05T08:57:30Z",
+    "publish_at": "2026-12-06T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

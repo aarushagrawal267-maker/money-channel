@@ -1,0 +1,216 @@
+{
+ "id": "076_news_cyber_monday",
+ "currency": "usd",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "badge": "MONEY NEWS",
+ "disclaimer": "Sources: Adobe (Dec 1, 2026), Fed G.19 · example illustrative",
+ "title": "Cyber Monday Hit a Record $15.6B. Now Comes the Bill",
+ "description": "Americans spent a record $15.6 billion online on Cyber Monday 2026, up 9.5% from last year and above Adobe's $15.1 billion forecast, the biggest online shopping day ever. Cyber Week reached $48.6 billion, and buy now, pay later hit a record $1.1 billion on Cyber Monday. Here's what holiday spending costs if the bill isn't paid in full.\n\nThe $1,000 example assumes 12 equal monthly payments at 22.36% APR, the Federal Reserve's average rate on credit-card accounts charged interest (G.19, Q3 2026, preliminary); your card's rate may differ.\n\nSources: Adobe news release, U.S. Cyber Monday Hits Record $15.6 Billion Online (Dec 1, 2026): https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record ; also reported by CBS and ABC News (Dec 1-2, 2026); Federal Reserve G.19 Consumer Credit (Nov 6, 2026): https://www.federalreserve.gov/releases/g19/current/\n\nFor education only. Not financial advice.\n\n#cybermonday #moneynews #creditcards #personalfinance #holidayshopping",
+ "tags": [
+  "cyber monday 2026",
+  "cyber monday sales record",
+  "adobe analytics",
+  "holiday shopping 2026",
+  "buy now pay later",
+  "credit card interest",
+  "holiday debt",
+  "money news",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cyber Monday: récord de $15.600 millones. Ahora llega la cuenta",
+   "summary": "Los estadounidenses gastaron un récord de 15.600 millones de dólares online en Cyber Monday 2026 (Adobe). Cuánto cuesta lo comprado si la tarjeta no se paga completa."
+  },
+  "pt": {
+   "title": "Cyber Monday bate recorde de US$ 15,6 bi. Agora vem a conta",
+   "summary": "Os americanos gastaram um recorde de US$ 15,6 bilhões online na Cyber Monday 2026 (Adobe). Quanto custam as compras se o cartão não for pago integralmente."
+  },
+  "hi": {
+   "title": "Cyber Monday पर रिकॉर्ड $15.6 अरब ख़र्च। अब आएगा बिल",
+   "summary": "Adobe के मुताबिक़ Cyber Monday 2026 पर अमेरिकियों ने रिकॉर्ड 15.6 अरब डॉलर ऑनलाइन ख़र्च किए। कार्ड का पूरा बिल न चुकाने पर यह ख़रीदारी कितनी महंगी पड़ती है।"
+  },
+  "id": {
+   "title": "Cyber Monday Cetak Rekor $15,6 Miliar. Kini Tagihannya Datang",
+   "summary": "Warga AS belanja online rekor 15,6 miliar dolar saat Cyber Monday 2026 (Adobe). Berapa biaya belanja itu jika kartu kredit tidak dilunasi penuh."
+  },
+  "de": {
+   "title": "Cyber Monday: Rekord von 15,6 Mrd. $. Jetzt kommt die Rechnung",
+   "summary": "Amerikaner gaben am Cyber Monday 2026 online einen Rekord von 15,6 Milliarden Dollar aus (Adobe). Was die Einkäufe kosten, wenn die Kreditkarte nicht voll bezahlt wird."
+  },
+  "fr": {
+   "title": "Cyber Monday : record de 15,6 Md$. Voici la facture",
+   "summary": "Les Américains ont dépensé un record de 15,6 milliards de dollars en ligne lors du Cyber Monday 2026 (Adobe). Ce que coûtent ces achats si la carte n'est pas remboursée en entier."
+  }
+ },
+ "thumbnail": {
+  "big": "$15.6B",
+  "line": "Spent in one day",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/online_shopping_cart_phone.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Fifteen point six billion online in one day. Now comes the bill.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/online_shopping_cart_phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "$15.6B",
+    "label": "US online spend, Cyber Monday 2026 (Adobe)",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Adobe forecast fifteen point one. Shoppers beat it.",
+   "visual": {
+    "type": "bars",
+    "title": "Cyber Monday 2026, online",
+    "format": "usd",
+    "items": [
+     {
+      "label": "Forecast",
+      "value": 15100000000.0,
+      "color": "slate"
+     },
+     {
+      "label": "Actual",
+      "value": 15600000000.0,
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Across the five days from Thanksgiving: forty-eight point six billion.",
+   "visual": {
+    "type": "stat",
+    "value": "$48.6B",
+    "label": "Thanksgiving to Cyber Monday",
+    "sub": "up 9.9% · Adobe",
+    "color": "green"
+   }
+  },
+  {
+   "say": "Buy now, pay later hit a record: one point one billion.",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_fanned.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "value": "$1.1B",
+    "label": "buy now, pay later on Cyber Monday, a record",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Here's the catch: a lot of that gets paid in January.",
+   "visual": {
+    "type": "pair",
+    "title": "The catch",
+    "left": {
+     "label": "Bought",
+     "sub": "November",
+     "color": "green"
+    },
+    "right": {
+     "label": "Paid",
+     "sub": "January +",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "Put a thousand dollars on a card at twenty-two percent.",
+   "visual": {
+    "type": "equation",
+    "title": "Example",
+    "lines": [
+     {
+      "text": "$1,000 on a card",
+      "color": "text",
+      "size": 100
+     },
+     {
+      "text": "at 22.36% APR",
+      "color": "gold",
+      "size": 100
+     },
+     {
+      "text": "Fed average, Q3 2026",
+      "color": "muted",
+      "size": 48
+     }
+    ]
+   }
+  },
+  {
+   "say": "Paid off over a year, it costs about eleven twenty-five.",
+   "visual": {
+    "type": "compare",
+    "title": "Paid over 12 months",
+    "format": "usd",
+    "left": {
+     "label": "Price",
+     "value": 1000,
+     "color": "green"
+    },
+    "right": {
+     "label": "You pay",
+     "value": 1125,
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "That's a hundred twenty-five dollars, just for waiting.",
+   "visual": {
+    "type": "stat",
+    "value": "$125",
+    "label": "interest on $1,000",
+    "sub": "illustration",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The rule: pay the full balance before interest starts.",
+   "visual": {
+    "type": "pair",
+    "title": "The rule",
+    "left": {
+     "label": "Full balance",
+     "sub": "$0 interest",
+     "color": "green"
+    },
+    "right": {
+     "label": "Minimum",
+     "sub": "interest grows",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "Then fifteen point six billion is a deal, not a debt.",
+   "visual": {
+    "type": "cta",
+    "lines": [
+     "A deal,",
+     "not a debt."
+    ],
+    "sub": "Follow for daily money lessons"
+   }
+  }
+ ]
+}

@@ -33,6 +33,7 @@ L005_airlines               2026-12-04T23:30:00+05:30
 038_dhirubhai               2026-12-05T06:30:00+05:30
 040_gold_fear               2026-12-06T06:30:00+05:30
 041_save_for_million        2026-12-05T22:30:00+05:30
+076_news_cyber_monday       2026-12-06T22:30:00+05:30
 # Week 7–13 Dec (Sun 13 Dec 22:30 = news Short, made Saturday)
 042_kodak                   2026-12-07T06:30:00+05:30
 043_side_income             2026-12-07T22:30:00+05:30
