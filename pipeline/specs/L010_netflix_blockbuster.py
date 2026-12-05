@@ -357,7 +357,7 @@ DESCRIPTION = (
 )
 
 spec = {
-    "id": "L010_netflix_blockbuster", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
+    "id": "L010_netflix_blockbuster", "hook": "Why did Blockbuster really fail?", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
     "badge": "CASE STUDY",
     "disclaimer": "Figures: company filings & reports · for education, not investment advice",
     "title": "Netflix vs Blockbuster: Why Blockbuster Really Failed",

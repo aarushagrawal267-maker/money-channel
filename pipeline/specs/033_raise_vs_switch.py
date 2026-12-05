@@ -46,7 +46,7 @@ print(f"year10 stay ${S10:,.0f} move ${M10:,.0f} gap ${gap_year:,.0f} | 10y stay
       f"move ${M_tot:,.0f} gap ${gap_tot:,.0f} | real-data gap ${real_gap_tot:,.0f}")
 
 spec = {
-    "id": "033_raise_vs_switch",
+    "id": "033_raise_vs_switch", "hook": "Raise or switch jobs?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "EARN MORE",
     "disclaimer": "Example raises only · 3% a year vs 10% per switch · yours will differ",

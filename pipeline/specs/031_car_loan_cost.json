@@ -1,5 +1,6 @@
 {
  "id": "031_car_loan_cost",
+ "hook": "What does a $35,000 car really cost?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

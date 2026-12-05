@@ -1,5 +1,6 @@
 {
  "id": "037_credit_score",
+ "hook": "What moves your credit score most?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

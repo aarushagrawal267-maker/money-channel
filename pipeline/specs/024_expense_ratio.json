@@ -1,5 +1,6 @@
 {
  "id": "024_expense_ratio",
+ "hook": "How much does a 1% fee cost?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

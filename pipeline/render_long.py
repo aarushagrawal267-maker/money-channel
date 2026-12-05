@@ -684,6 +684,50 @@ def make_thumb(spec, out_dir):
     thumb_image(th).convert("RGB").save(path)
     return path
 
+
+# ---------------------------------------------------------------- hook opening (v2, 5 Dec 2026)
+_hk = {}
+def draw_hook_long(img, spec, st, dur):
+    """Full-screen first scene for long videos: moving photo, big question, payoff number (spec "hook")."""
+    path, focus = R.hook_photo(spec)
+    a = ease(st / 0.4)
+    if path:
+        z = 1.0 + 0.08 * min(1.0, max(0.0, st) / max(dur, 3.0))
+        if path not in _hk:
+            _hk[path] = R.cover(R.load_photo(path), int(W * 1.1), int(H * 1.1), focus).convert("RGBA")
+        zw, zh = int(W * z), int(H * z)
+        ph = _hk[path].resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+        img.alpha_composite(ph)
+        x = np.linspace(0, 1, W)[None, :]; y = np.linspace(0, 1, H)[:, None]
+        shade = np.clip(0.88 - x * 0.75 + np.maximum(y - 0.7, 0) * 1.5, 0.25, 0.92)
+        lay = np.zeros((H, W, 4), np.uint8); lay[..., 3] = (shade * 255).astype(np.uint8)
+        img.alpha_composite(Image.fromarray(lay, "RGBA"))
+        c = R.photo_credit(path)
+        if c:
+            ImageDraw.Draw(img).text((W - 30, H - 120), c, font=font(22, "Medium", False), fill=col("text", 0.8),
+                                     anchor="rb", stroke_width=3, stroke_fill=(0, 0, 0, 200))
+    d = ImageDraw.Draw(img)
+    q = R.hook_text(spec).upper()
+    lines, size = R.wrap_fit(q, 1100, [120, 110, 100, 92, 84], 3)
+    y0 = 230
+    for i, ln in enumerate(lines):
+        text_c(d, (110, y0 + i * size * 1.08 + int(16 * (1 - a))), ln, font(size, "Black"), col("text", a), anchor="lm",
+               stroke=8, stroke_fill=(0, 0, 0, int(220 * a)))
+    val, vc, label = R.hook_value(spec)
+    if val:
+        b = ease((st - 0.3) / 0.4)
+        vy = y0 + len(lines) * size * 1.08 + 140
+        fs = 210
+        while fs > 110 and font(fs, "Black").getlength(val) > 1100:
+            fs -= 10
+        text_c(d, (110, vy), val, font(int(fs * (0.85 + 0.15 * b)), "Black"), col(vc, b), anchor="lm",
+               stroke=12, stroke_fill=(0, 0, 0, int(230 * b)))
+        if label:
+            text_c(d, (114, vy + 125), label, font(48, "SemiBold", False), col("text", b), anchor="lm",
+                   stroke=4, stroke_fill=(0, 0, 0, int(200 * b)))
+    if spec.get("badge"):
+        text_c(d, (100, 70), spec["badge"], font(30, "Bold"), col("green"), anchor="lm")
+
 def render(spec_path, out_dir):
     spec = json.load(open(spec_path))
     spec.setdefault("tail", 16.0)   # hold the closing scene so YouTube end screens (5-20 s) have room
@@ -724,7 +768,10 @@ def render(spec_path, out_dir):
             text_c(d, (100, 70), spec["badge"], font(30, "Bold"), col("green"), anchor="lm")
         if spec.get("disclaimer"):
             text_c(d, (W - 100, 70), spec["disclaimer"], font(26, "Medium", False), col("muted"), anchor="rm")
-        VISUALS[sc["visual"]["type"]](d, sc["visual"], t - (seg["start"] - 0.25) + (0.6 if si == 0 else 0), seg["end"] - seg["start"])
+        if si == 0 and spec.get("hook"):
+            draw_hook_long(img, spec, t - (seg["start"] - 0.25) + 0.6, seg["end"] - seg["start"])
+        else:
+            VISUALS[sc["visual"]["type"]](d, sc["visual"], t - (seg["start"] - 0.25) + (0.6 if si == 0 else 0), seg["end"] - seg["start"])
         img.alpha_composite(layer)
         draw_caps(img, caps, t)
         ImageDraw.Draw(img).rectangle([0, H - 6, W * t / total, H], fill=col("green"))

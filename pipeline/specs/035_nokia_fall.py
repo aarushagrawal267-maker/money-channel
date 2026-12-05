@@ -45,7 +45,7 @@ print(f"share {NOKIA_SHARE_Q4_2007}% -> {NOKIA_SHARE_Q2_2013}%; deal ${DEAL_TOTA
       f"write-off ${WRITEOFF_USD/1e9:.1f}B")
 
 spec = {
-    "id": "035_nokia_fall",
+    "id": "035_nokia_fall", "hook": "What went wrong at Nokia?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "CASE STUDY",
     "disclaimer": "Sources: Nokia, Gartner, Microsoft · see description",

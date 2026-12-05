@@ -1,0 +1,11 @@
+# Public videos (<=8 views) re-edited with hook v2; tools/republish.py publishes the new copy, owner makes the old one private.
+035_nokia_fall
+037_credit_score
+033_raise_vs_switch
+029_netflix_blockbuster
+031_car_loan_cost
+024_expense_ratio
+L005_airlines
+L004_credit_cards_business
+L010_netflix_blockbuster
+L002_compounding

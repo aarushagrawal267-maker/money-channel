@@ -378,7 +378,7 @@ for a, b in zip(S, S[1:]):
     assert a["visual"]["type"] != b["visual"]["type"], ("same visual twice in a row", a["say"][:40])
 
 spec = {
-    "id": "L005_airlines", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
+    "id": "L005_airlines", "hook": "How do airlines actually make money?", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Figures: IATA (2026 = forecast), US BTS, airline filings · education, not investment advice",
     "title": "How Airlines Really Make Money: $4.50 a Passenger",

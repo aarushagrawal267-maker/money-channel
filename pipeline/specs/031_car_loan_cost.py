@@ -34,7 +34,7 @@ print(f"72m ${p72:,.2f}/mo total ${tot72:,.0f} int ${int72:,.0f} | 48m ${p48:,.2
       f"int ${int48:,.0f} | extra ${extra:,.0f} | rule pay ${p_rule:,.2f} income ${income_needed:,.0f}")
 
 spec = {
-    "id": "031_car_loan_cost",
+    "id": "031_car_loan_cost", "hook": "What does a $35,000 car really cost?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY MATH",
     "thumbnail": {"big": f"${tot72:,.0f}", "line": "The real price tag", "color": "red",

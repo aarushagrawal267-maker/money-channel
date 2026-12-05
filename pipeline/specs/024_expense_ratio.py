@@ -30,7 +30,7 @@ assert 3_550 < low_paid < 3_650, low_paid     # "about thirty-six hundred"
 print(f"low ${low:,.0f} (fees ${low_paid:,.0f}); high ${high:,.0f} (fees ${high_paid:,.0f}); gap ${gap:,.0f} ({gap/low:.1%})")
 
 spec = {
-    "id": "024_expense_ratio",
+    "id": "024_expense_ratio", "hook": "How much does a 1% fee cost?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HIDDEN COSTS",
     "thumbnail": {"big": f"−${gap/1e3:,.0f}K", "line": "Same plan, smaller pile", "color": "red",

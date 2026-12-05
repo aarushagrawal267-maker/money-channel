@@ -17,6 +17,12 @@ if [ -s pipeline/swap.txt ]; then
   if grep -q "STOPPED: YouTube daily upload limit" <<<"$swap_out"; then echo "STOPPED: YouTube daily upload limit (during swaps); run again later."; exit 0; fi
 fi
 
+# Re-edited copies of public videos (pipeline/republish.txt): publish the new copy; the owner makes the old one private.
+if [ -s pipeline/republish.txt ]; then
+  rep_out=$(python3 tools/republish.py $(grep -v '^#' pipeline/republish.txt) </dev/null 2>&1); echo "$rep_out" | grep -E "REPUBLISHED|FAILED|STOPPED"
+  if grep -q "STOPPED: YouTube daily upload limit" <<<"$rep_out"; then echo "STOPPED: YouTube daily upload limit (during re-publishing); run again later."; exit 0; fi
+fi
+
 # Titles already on the channel (scheduled, public or private, except retired copies).
 ON_CHANNEL=$(python3 tools/channel_titles.py </dev/null) || { echo "Could not read the channel's videos; stopping to avoid duplicates."; exit 1; }
 failures=0

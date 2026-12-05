@@ -31,7 +31,7 @@ assert abs(util - 0.30) < 1e-9                                                  
 print({k: f"{v}%" for k, v in FACTORS.items()}, f"util {util:.0%}")
 
 spec = {
-    "id": "037_credit_score",
+    "id": "037_credit_score", "hook": "What moves your credit score most?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY TRAP",
     "disclaimer": "FICO weights per myFICO · general guide · not financial advice",

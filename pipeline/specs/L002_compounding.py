@@ -367,7 +367,7 @@ for a, b in zip(types, types[1:]):
     assert a != b, (a, b)                               # no same visual twice in a row
 
 spec = {
-    "id": "L002_compounding", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
+    "id": "L002_compounding", "hook": "Same $96K invested. Why 2.4x more?", "hook_value": "2.4x", "hook_label": "same $96,000 in, very different results", "hook_photo": {"file": "assets/photos/piggy_bank_coins.jpg", "focus": [0.5, 0.5]}, "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
     "badge": "MONEY MATH",
     "disclaimer": "Illustrations · assumed returns · not investment advice",
     "intro_chapter": "Same $96,000, very different results",

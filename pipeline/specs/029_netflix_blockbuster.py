@@ -32,7 +32,7 @@ assert 880 < ratio < 920, ratio                  # "about nine hundred times tha
 print(f"Netflix 2025 revenue / asking price = {ratio:.0f}x")
 
 spec = {
-    "id": "029_netflix_blockbuster",
+    "id": "029_netflix_blockbuster", "hook": "Why didn't Blockbuster buy Netflix?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "CASE STUDY",
     "disclaimer": "Sources: Netflix filings, AP, Newsweek · see description",

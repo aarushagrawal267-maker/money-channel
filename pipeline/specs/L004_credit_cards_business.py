@@ -340,7 +340,7 @@ for a, b in zip(S, S[1:]):
     assert a["visual"]["type"] != b["visual"]["type"], ("same visual twice in a row", a["say"][:40])
 
 spec = {
-    "id": "L004_credit_cards_business", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
+    "id": "L004_credit_cards_business", "hook": "Who really profits from your credit card?", "currency": "usd", "voice": "af_heart", "speed": 1.0, "gap": 0.35,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Figures: NY Fed, Federal Reserve, CFPB, Visa & Capital One filings · education, not financial advice",
     "title": "How Credit Card Companies Really Make Money",
