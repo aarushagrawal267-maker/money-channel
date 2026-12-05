@@ -461,7 +461,10 @@
     "publish_at": "2026-12-07T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "043_side_income",
@@ -472,7 +475,10 @@
     "publish_at": "2026-12-07T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "044_apple_profit",
@@ -483,7 +489,10 @@
     "publish_at": "2026-12-08T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L014_apple_1997",
@@ -505,7 +514,10 @@
     "publish_at": "2026-12-08T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "046_bonds_friend",
@@ -516,7 +528,10 @@
     "publish_at": "2026-12-09T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "047_sara_blakely",
@@ -527,7 +542,10 @@
     "publish_at": "2026-12-09T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L006_inflation",
@@ -549,7 +567,10 @@
     "publish_at": "2026-12-10T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "049_amul",
@@ -560,7 +581,10 @@
     "publish_at": "2026-12-10T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "050_dividends_buybacks",
@@ -571,7 +595,10 @@
     "publish_at": "2026-12-11T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "051_insurance_types",
@@ -582,7 +609,10 @@
     "publish_at": "2026-12-11T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L009_rent_vs_buy",
@@ -604,7 +634,10 @@
     "publish_at": "2026-12-12T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "053_crash_and_sip",
@@ -615,7 +648,10 @@
     "publish_at": "2026-12-12T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "054_narayana_murthy",
@@ -626,7 +662,10 @@
     "publish_at": "2026-12-13T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "025_emergency_fund",
@@ -769,7 +808,10 @@
     "publish_at": "2026-12-14T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "067_four_percent_rule",
@@ -780,7 +822,10 @@
     "publish_at": "2026-12-14T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "064_tata_nano",
@@ -791,7 +836,10 @@
     "publish_at": "2026-12-14T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L015_nike",
@@ -813,7 +861,10 @@
     "publish_at": "2026-12-15T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "071_stock_splits",
@@ -824,7 +875,10 @@
     "publish_at": "2026-12-15T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "060_starbucks_bank",
@@ -835,7 +889,10 @@
     "publish_at": "2026-12-15T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "069_payday_loans",
@@ -846,7 +903,10 @@
     "publish_at": "2026-12-16T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "065_lego_comeback",
@@ -857,7 +917,10 @@
     "publish_at": "2026-12-16T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "073_online_income_ads",
@@ -868,7 +931,10 @@
     "publish_at": "2026-12-16T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L016_mcdonalds",
@@ -890,7 +956,10 @@
     "publish_at": "2026-12-17T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "068_car_depreciation",
@@ -901,7 +970,10 @@
     "publish_at": "2026-12-17T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "063_ray_kroc",
@@ -912,7 +984,10 @@
     "publish_at": "2026-12-17T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "072_sp500_top10",
@@ -923,7 +998,10 @@
     "publish_at": "2026-12-18T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "057_ipl_money",
@@ -934,7 +1012,10 @@
     "publish_at": "2026-12-18T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "074_side_hustle_tax",
@@ -945,7 +1026,10 @@
     "publish_at": "2026-12-18T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L017_debt_payoff",
@@ -967,7 +1051,10 @@
     "publish_at": "2026-12-19T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "058_quick_commerce",
@@ -978,7 +1065,10 @@
     "publish_at": "2026-12-19T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "070_avalanche_vs_snowball",
@@ -989,7 +1079,10 @@
     "publish_at": "2026-12-19T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "075_costco_hot_dog",
@@ -1000,7 +1093,10 @@
     "publish_at": "2026-12-20T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "061_extended_warranty",
@@ -1011,7 +1107,10 @@
     "publish_at": "2026-12-20T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "076_news_cyber_monday",
@@ -1050,5 +1149,424 @@
     "thumbnail": true,
     "processing": "succeeded",
     "swapped_version": "hook_v2"
+  },
+  {
+    "id": "042_kodak",
+    "video_id": "v6tt-e1x1R4",
+    "url": "https://youtu.be/v6tt-e1x1R4",
+    "title": "Kodak Invented the Digital Camera. Then It Lost to It",
+    "uploaded_at": "2026-12-05T22:30:07Z",
+    "publish_at": "2026-12-07T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "043_side_income",
+    "video_id": "HNrnB3zhUMU",
+    "url": "https://youtu.be/HNrnB3zhUMU",
+    "title": "$500/Month Side Income: What It's Worth in 10 Years",
+    "uploaded_at": "2026-12-05T22:30:45Z",
+    "publish_at": "2026-12-07T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "044_apple_profit",
+    "video_id": "I3YBkx-ZcF8",
+    "url": "https://youtu.be/I3YBkx-ZcF8",
+    "title": "How Apple Makes $4,200 Profit Every Second",
+    "uploaded_at": "2026-12-05T22:31:23Z",
+    "publish_at": "2026-12-08T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "045_no_cost_emi",
+    "video_id": "4kt-LwMmoDA",
+    "url": "https://youtu.be/4kt-LwMmoDA",
+    "title": "No-Cost EMI Explained: Who Really Pays the Interest?",
+    "uploaded_at": "2026-12-05T22:32:00Z",
+    "publish_at": "2026-12-08T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "046_bonds_friend",
+    "video_id": "_xchRqjJlqY",
+    "url": "https://youtu.be/_xchRqjJlqY",
+    "title": "Bonds Explained: Why Prices Fall When Rates Rise",
+    "uploaded_at": "2026-12-05T22:32:38Z",
+    "publish_at": "2026-12-09T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "047_sara_blakely",
+    "video_id": "1FvLbAvbyyQ",
+    "url": "https://youtu.be/1FvLbAvbyyQ",
+    "title": "Sara Blakely: $5,000 in Savings to Billion-Dollar Spanx",
+    "uploaded_at": "2026-12-05T22:33:30Z",
+    "publish_at": "2026-12-09T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "048_mortgage_prepay",
+    "video_id": "Dg-c6HAyVJM",
+    "url": "https://youtu.be/Dg-c6HAyVJM",
+    "title": "One Extra Mortgage Payment a Year: $143K Saved?",
+    "uploaded_at": "2026-12-05T22:34:07Z",
+    "publish_at": "2026-12-10T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "049_amul",
+    "video_id": "DgJB9jJOues",
+    "url": "https://youtu.be/DgJB9jJOues",
+    "title": "Amul Business Model: Do Farmers Get ₹80 of ₹100?",
+    "uploaded_at": "2026-12-05T22:34:44Z",
+    "publish_at": "2026-12-10T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "050_dividends_buybacks",
+    "video_id": "qKRiWyecyRg",
+    "url": "https://youtu.be/qKRiWyecyRg",
+    "title": "Dividends vs Buybacks: Which Pays You More?",
+    "uploaded_at": "2026-12-05T22:35:36Z",
+    "publish_at": "2026-12-11T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "051_insurance_types",
+    "video_id": "Sl-d9C7yHvU",
+    "url": "https://youtu.be/Sl-d9C7yHvU",
+    "title": "Term vs Whole Life Insurance: The $1M Question",
+    "uploaded_at": "2026-12-05T22:36:28Z",
+    "publish_at": "2026-12-11T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "052_wework",
+    "video_id": "swmmWHH6hjY",
+    "url": "https://youtu.be/swmmWHH6hjY",
+    "title": "WeWork: From a $47B Valuation to Bankruptcy",
+    "uploaded_at": "2026-12-05T22:37:20Z",
+    "publish_at": "2026-12-12T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "053_crash_and_sip",
+    "video_id": "7JnzWN21SkU",
+    "url": "https://youtu.be/7JnzWN21SkU",
+    "title": "Stock Market Crash: Why Monthly Investors Get a Sale",
+    "uploaded_at": "2026-12-05T22:37:43Z",
+    "publish_at": "2026-12-12T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "054_narayana_murthy",
+    "video_id": "AI5_5D1YVHI",
+    "url": "https://youtu.be/AI5_5D1YVHI",
+    "title": "Infosys Started With ₹10,000. Its IPO Nearly Flopped",
+    "uploaded_at": "2026-12-05T22:38:20Z",
+    "publish_at": "2026-12-13T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "059_gyms_business",
+    "video_id": "Yewmr0K1Hic",
+    "url": "https://youtu.be/Yewmr0K1Hic",
+    "title": "How Does Planet Fitness Make Money? 7,000 Members a Gym",
+    "uploaded_at": "2026-12-05T22:38:57Z",
+    "publish_at": "2026-12-14T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "067_four_percent_rule",
+    "video_id": "156f66T0dGg",
+    "url": "https://youtu.be/156f66T0dGg",
+    "title": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
+    "uploaded_at": "2026-12-05T22:39:34Z",
+    "publish_at": "2026-12-14T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "064_tata_nano",
+    "video_id": "_1JdVbqIsjk",
+    "url": "https://youtu.be/_1JdVbqIsjk",
+    "title": "Why Did the Tata Nano Fail? The ₹1 Lakh Car",
+    "uploaded_at": "2026-12-05T22:40:12Z",
+    "publish_at": "2026-12-14T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "062_phil_knight",
+    "video_id": "V-DJdJRlRl8",
+    "url": "https://youtu.be/V-DJdJRlRl8",
+    "title": "How Did Nike Start? A $50 Loan From Phil Knight's Dad",
+    "uploaded_at": "2026-12-05T22:41:06Z",
+    "publish_at": "2026-12-15T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "071_stock_splits",
+    "video_id": "-6hGO-xkaCY",
+    "url": "https://youtu.be/-6hGO-xkaCY",
+    "title": "Does a Stock Split Make You Richer? Nvidia's 10-for-1",
+    "uploaded_at": "2026-12-05T22:41:59Z",
+    "publish_at": "2026-12-15T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "060_starbucks_bank",
+    "video_id": "HrcIbrPpqU4",
+    "url": "https://youtu.be/HrcIbrPpqU4",
+    "title": "Is Starbucks a Bank? Its $1.7B Interest-Free Loan",
+    "uploaded_at": "2026-12-05T22:42:53Z",
+    "publish_at": "2026-12-15T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "069_payday_loans",
+    "video_id": "iT7cY01Xd58",
+    "url": "https://youtu.be/iT7cY01Xd58",
+    "title": "Payday Loan APR: Why a $15 Fee Is 391%",
+    "uploaded_at": "2026-12-05T22:43:45Z",
+    "publish_at": "2026-12-16T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "065_lego_comeback",
+    "video_id": "BCuRlq1Gm8g",
+    "url": "https://youtu.be/BCuRlq1Gm8g",
+    "title": "Why LEGO Almost Went Bankrupt (and How It Came Back)",
+    "uploaded_at": "2026-12-05T22:44:23Z",
+    "publish_at": "2026-12-16T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "073_online_income_ads",
+    "video_id": "ziB-IR0bulQ",
+    "url": "https://youtu.be/ziB-IR0bulQ",
+    "title": "Make $10K a Month Online? What FTC Data Shows",
+    "uploaded_at": "2026-12-05T22:45:16Z",
+    "publish_at": "2026-12-16T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "056_mcdonalds_rent",
+    "video_id": "l1hVIWizIYg",
+    "url": "https://youtu.be/l1hVIWizIYg",
+    "title": "Is McDonald's a Real Estate Company? $10.4B in Rent",
+    "uploaded_at": "2026-12-05T22:45:53Z",
+    "publish_at": "2026-12-17T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "068_car_depreciation",
+    "video_id": "COcCrhP-Q8g",
+    "url": "https://youtu.be/COcCrhP-Q8g",
+    "title": "How Much Value Does a New Car Lose? About $14,000",
+    "uploaded_at": "2026-12-05T22:46:29Z",
+    "publish_at": "2026-12-17T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "063_ray_kroc",
+    "video_id": "BPe9jiUlQQc",
+    "url": "https://youtu.be/BPe9jiUlQQc",
+    "title": "Did Ray Kroc Found McDonald's? The $2.7M Buyout",
+    "uploaded_at": "2026-12-05T22:47:07Z",
+    "publish_at": "2026-12-17T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "072_sp500_top10",
+    "video_id": "0Cy3HpDc674",
+    "url": "https://youtu.be/0Cy3HpDc674",
+    "title": "How Much of the S&P 500 Is Just 10 Stocks?",
+    "uploaded_at": "2026-12-05T22:47:45Z",
+    "publish_at": "2026-12-18T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "057_ipl_money",
+    "video_id": "C-3dmKngP6I",
+    "url": "https://youtu.be/C-3dmKngP6I",
+    "title": "How Does the IPL Make Money? The $6.2 Billion Answer",
+    "uploaded_at": "2026-12-05T22:48:07Z",
+    "publish_at": "2026-12-18T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "074_side_hustle_tax",
+    "video_id": "WwM3taXeAKU",
+    "url": "https://youtu.be/WwM3taXeAKU",
+    "title": "How Much Tax Do You Pay on a Side Hustle? (US)",
+    "uploaded_at": "2026-12-05T22:48:30Z",
+    "publish_at": "2026-12-18T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "066_toys_r_us",
+    "video_id": "0sR6cbP0Ndk",
+    "url": "https://youtu.be/0sR6cbP0Ndk",
+    "title": "Why Did Toys R Us Go Bankrupt? Debt From a Buyout",
+    "uploaded_at": "2026-12-05T22:49:07Z",
+    "publish_at": "2026-12-19T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "058_quick_commerce",
+    "video_id": "sEdiOCOKhyM",
+    "url": "https://youtu.be/sEdiOCOKhyM",
+    "title": "How Does 10-Minute Delivery Make Money? (India)",
+    "uploaded_at": "2026-12-05T22:50:00Z",
+    "publish_at": "2026-12-19T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "070_avalanche_vs_snowball",
+    "video_id": "7FpwjvnNhAk",
+    "url": "https://youtu.be/7FpwjvnNhAk",
+    "title": "Debt Snowball vs Avalanche: Which One Costs Less?",
+    "uploaded_at": "2026-12-05T22:50:37Z",
+    "publish_at": "2026-12-19T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "075_costco_hot_dog",
+    "video_id": "kOdZ2RNhcg0",
+    "url": "https://youtu.be/kOdZ2RNhcg0",
+    "title": "Why Is the Costco Hot Dog Still $1.50? The Real Reason",
+    "uploaded_at": "2026-12-05T22:51:14Z",
+    "publish_at": "2026-12-20T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "061_extended_warranty",
+    "video_id": "KOp74SjQKBE",
+    "url": "https://youtu.be/KOp74SjQKBE",
+    "title": "Are Extended Warranties Worth It? Why Stores Push Them",
+    "uploaded_at": "2026-12-05T22:51:51Z",
+    "publish_at": "2026-12-20T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "024_expense_ratio",
+    "video_id": "UwFBOCws0CA",
+    "url": "https://youtu.be/UwFBOCws0CA",
+    "title": "A 1% Investment Fee Can Cost You $120,000. Here's How",
+    "uploaded_at": "2026-12-05T22:52:30Z",
+    "publish_at": "2026-12-05T22:53:04.000Z",
+    "privacy": "public",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "uploaded from an old render without hook v2; deleted 45 min after upload"
+  },
+  {
+    "id": "035_nokia_fall",
+    "video_id": "yZ8NtAcflJw",
+    "url": "https://youtu.be/yZ8NtAcflJw",
+    "title": "Nokia: From 40% of Phones to Selling the Business",
+    "uploaded_at": "2026-12-05T23:39:40Z",
+    "publish_at": null,
+    "privacy": "public"
   }
 ]
