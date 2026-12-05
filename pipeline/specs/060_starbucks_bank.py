@@ -30,7 +30,7 @@ print(f"balance ${BAL_END/1e9:.2f}B, in ${LOADED/1e9:.1f}B out ${REDEEMED/1e9:.1
       f"interest ${INTEREST_EXPENSE/1e6:.0f}M")
 
 spec = {
-    "id": "060_starbucks_bank",
+    "id": "060_starbucks_bank", "hook": "Is Starbucks secretly a bank?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Source: Starbucks fiscal 2026 Form 10-K · see description",

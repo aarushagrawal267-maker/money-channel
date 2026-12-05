@@ -48,7 +48,7 @@ print(f"put in ${put_in:,}  worth ${fv:,.0f}  growth ${gain:,.0f}  y1 ${growth[0
       f"4%: ${fv_low:,.0f}  10%: ${fv_high:,.0f}")
 
 spec = {
-    "id": "043_side_income",
+    "id": "043_side_income", "hook": "Is $500 a month really worth it?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "EARN MORE",
     "disclaimer": "Assumed 7%/yr, not guaranteed · not financial advice",

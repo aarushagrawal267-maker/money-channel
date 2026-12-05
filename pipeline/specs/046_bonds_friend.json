@@ -1,5 +1,6 @@
 {
  "id": "046_bonds_friend",
+ "hook": "Why did this bond lose money?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

@@ -35,7 +35,7 @@ assert round(loss_per_order / IM_AOV * 100) == 14           # loss = ~14% of an 
 print(f"Instamart loss/order Rs {loss_per_order:.1f} on AOV Rs {IM_AOV}; Blinkit margin {bl_margin:.2%}")
 
 spec = {
-    "id": "058_quick_commerce",
+    "id": "058_quick_commerce", "hook": "Does 10-minute delivery make money?",
     "currency": "inr", "voice": "af_heart", "speed": 1.05,
     "badge": "INDIA STORY",
     "disclaimer": "Figures: Swiggy, Eternal results, Jul–Sep 2026 · per-order loss = our calc",

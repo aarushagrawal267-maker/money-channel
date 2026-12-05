@@ -44,7 +44,7 @@ assert MSTAR_35Y < MSTAR_RATE < RULE                         # longer retirement
 print(f"Y1 ${Y1:,.0f}, Y2 ${Y2:,.0f}; Morningstar ${MSTAR_Y1:,.0f}; target {MULTIPLE:.0f}x")
 
 spec = {
-    "id": "067_four_percent_rule",
+    "id": "067_four_percent_rule", "hook": "Is $1 million enough to retire?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY MATH",
     "disclaimer": "Education only, not advice · past results don't guarantee future returns",

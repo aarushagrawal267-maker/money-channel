@@ -1,5 +1,6 @@
 {
  "id": "043_side_income",
+ "hook": "Is $500 a month really worth it?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

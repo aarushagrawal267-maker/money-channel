@@ -43,7 +43,7 @@ print(f"2018: rev ${REV_2018/1e9:.2f}B, loss ${NET_LOSS_2018/1e9:.2f}B ({loss_pe
       f"leases ${LEASE_OBLIGATIONS/1e9:.1f}B; 2023 gap ${gap/1e9:.1f}B")
 
 spec = {
-    "id": "052_wework",
+    "id": "052_wework", "hook": "How did a $47B company go bankrupt?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "CASE STUDY",
     "disclaimer": "Sources: WeWork S-1, Reuters, AP, CNBC · see description",

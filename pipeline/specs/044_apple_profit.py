@@ -40,7 +40,7 @@ print(f"${per_sec:,.0f}/s, ${per_day/1e6:,.0f}M/day; services {svc_sales_share:.
       f"{svc_gp_share:.1%} of gross profit")
 
 spec = {
-    "id": "044_apple_profit",
+    "id": "044_apple_profit", "hook": "How does Apple make this every second?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Source: Apple fiscal 2026 Form 10-K · not investment advice",

@@ -1,5 +1,6 @@
 {
  "id": "071_stock_splits",
+ "hook": "Does a stock split make you richer?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

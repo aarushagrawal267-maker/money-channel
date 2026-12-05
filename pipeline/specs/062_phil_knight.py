@@ -33,7 +33,7 @@ assert SPLIT_YEAR == 1972                                     # "in nineteen sev
 print(f"${LOAN} loan, ${FIRST_YEAR_SALES:,} first year -> ${REVENUE_FY26/1e9:.1f}B revenue FY2026")
 
 spec = {
-    "id": "062_phil_knight",
+    "id": "062_phil_knight", "hook": "How did Nike really start?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "FOUNDER STORY",
     "caption_fix": {"Nykee": "Nike"},   # Kokoro says "Nike" as "nyke"

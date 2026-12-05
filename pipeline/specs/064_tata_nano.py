@@ -39,7 +39,7 @@ print(f"₹{PRICE_INR:,}; {BOOKINGS:,} bookings; peak {PEAK_SALES_FY12:,} (FY12)
       f"{PEAK_SALES_FY12 / SANAND_CAPACITY:.0%} of capacity; FY18 {SALES_FY18:,}; last built {LAST_BUILD}")
 
 spec = {
-    "id": "064_tata_nano",
+    "id": "064_tata_nano", "hook": "Why did the ₹1 lakh car fail?",
     "currency": "inr", "voice": "af_heart", "speed": 1.05,
     "badge": "INDIA STORY",
     "caption_fix": {"Naano": "Nano", "Naanos": "Nanos", "lahk": "lakh", "Ruttun": "Ratan"},   # Kokoro: "nan-oh", "lack", "ra-TAN"

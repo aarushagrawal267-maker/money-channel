@@ -1,5 +1,6 @@
 {
  "id": "048_mortgage_prepay",
+ "hook": "Does one extra payment save $143K?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

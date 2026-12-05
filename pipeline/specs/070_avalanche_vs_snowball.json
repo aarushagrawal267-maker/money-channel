@@ -1,5 +1,6 @@
 {
  "id": "070_avalanche_vs_snowball",
+ "hook": "Snowball or avalanche: which costs less?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

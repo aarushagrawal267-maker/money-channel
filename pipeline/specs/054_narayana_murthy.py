@@ -42,7 +42,7 @@ assert NASDAQ_YEAR == 1999                                    # "by nineteen nin
 print(f"seed ₹{SEED:,} of ₹{SHE_HAD:,} ({SEED / SHE_HAD:.1%}); FY26 ${REV_FY26_USD / 1e9:.2f}B = ₹{lakh_crore:.2f} lakh Cr")
 
 spec = {
-    "id": "054_narayana_murthy",
+    "id": "054_narayana_murthy", "hook": "How did ₹10,000 become Infosys?",
     "currency": "inr", "voice": "af_heart", "speed": 1.05,
     "badge": "FOUNDER STORY",
     "caption_fix": {'Infosis': 'Infosys'},   # Kokoro mispronounces these names

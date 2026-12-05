@@ -39,7 +39,7 @@ print(f"members/club {per_club:,.0f}; revenue mix own {REV['own_clubs']/REV_TOTA
       f"{REV['franchise']/REV_TOTAL:.0%} equipment {REV['equipment']/REV_TOTAL:.0%}")
 
 spec = {
-    "id": "059_gyms_business",
+    "id": "059_gyms_business", "hook": "How do 7,000 people share ONE gym?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Sources: Planet Fitness 2025 10-K; DellaVigna & Malmendier (2006)",

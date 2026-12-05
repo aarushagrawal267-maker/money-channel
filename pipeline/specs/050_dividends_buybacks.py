@@ -39,7 +39,7 @@ assert round(DIVIDENDS_12M / 1e9) == 665                                     # "
 print(f"dividend: ${price_after_div:.0f} + ${div_per_share:.0f}; buyback: {shares_after:.0f} shares @ ${price_after_bb:.0f}")
 
 spec = {
-    "id": "050_dividends_buybacks",
+    "id": "050_dividends_buybacks", "hook": "Why buy back $1 trillion of stock?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HOW MARKETS WORK",
     "disclaimer": "Simplified example · not investment advice",

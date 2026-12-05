@@ -799,6 +799,81 @@ def v_photo(d, v, t, dur):
     if v.get("label"):
         text_c(d, (CX, y + h + 50), v["label"], font(44, "SemiBold", False), col("text", a))
 
+
+# ---------------------------------------------------------------- hook opening (v2, 5 Dec 2026)
+# Studio data (28 days to 4 Dec): 55.7% of viewers swiped away. The first scene is now a full-screen photo that
+# moves, with the question in huge type on top and the payoff number below, so frame 0 stops the scroll.
+# Used when the spec has "hook": true or a "hook" string (the on-screen question; default: title up to "?").
+def hook_text(spec):
+    h = spec.get("hook")
+    if isinstance(h, str) and h.strip():
+        return h.strip()
+    t = spec["title"]
+    return t.split("?")[0] + "?" if "?" in t else t.split(":")[0]
+
+def hook_photo(spec):
+    hp = spec.get("hook_photo")
+    if hp:
+        return hp["file"], tuple(hp.get("focus", (0.5, 0.45)))
+    v = spec["scenes"][0]["visual"]
+    if v.get("type") == "photo" and v.get("file"):
+        return v["file"], tuple(v.get("focus", (0.5, 0.45)))
+    tp = (spec.get("thumbnail") or {}).get("photo")
+    return (tp["file"], tuple(tp.get("focus", (0.5, 0.45)))) if tp else (None, None)
+
+def hook_value(spec):
+    if spec.get("hook_value"):
+        return spec["hook_value"], spec.get("hook_color", "gold"), spec.get("hook_label", "")
+    v = spec["scenes"][0]["visual"]
+    if v.get("value"):
+        return str(v["value"]), v.get("color", "gold"), v.get("label", "")
+    th = spec.get("thumbnail") or {}
+    return str(th.get("big", "")), th.get("color", "gold"), th.get("line", "")
+
+_hook_cache = {}
+def draw_hook(img, spec, st, dur):
+    """Full-screen opening: moving photo, dark gradients, big question, payoff number."""
+    path, focus = hook_photo(spec)
+    a = ease(st / 0.35)
+    if path:
+        z = 1.0 + 0.10 * min(1.0, max(0.0, st) / max(dur, 1.0))      # visible push-in over the scene
+        key = (path, focus)
+        if key not in _hook_cache:
+            _hook_cache[key] = cover(load_photo(path), int(W * 1.12), int(H * 1.12), focus).convert("RGBA")
+        big = _hook_cache[key]
+        zw, zh = int(W * z), int(H * z)
+        ph = big.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+        img.alpha_composite(ph)
+        y = np.linspace(0, 1, H)[:, None]
+        shade = np.clip(np.maximum(0.82 - y * 1.6, 0) + np.maximum((y - 0.52) * 1.9, 0) + 0.18, 0, 0.9)
+        dark = np.zeros((H, W, 4), np.uint8)
+        dark[..., 3] = (np.repeat(shade, W, axis=1) * 255).astype(np.uint8)
+        img.alpha_composite(Image.fromarray(dark, "RGBA"))
+        c = photo_credit(path)
+        d = ImageDraw.Draw(img)
+        if c:
+            d.text((W - 24, 1235), c, font=font(22, "Medium", False), fill=col("text", 0.8), anchor="rb",
+                   stroke_width=3, stroke_fill=(0, 0, 0, 200))
+    d = ImageDraw.Draw(img)
+    q = hook_text(spec).upper()
+    lines, size = wrap_fit(q, 960, [118, 108, 98, 90, 82, 74], 3)
+    y0 = 470
+    for i, ln in enumerate(lines):
+        yy = y0 + i * size * 1.08 + int(18 * (1 - a))
+        text_c(d, (CX, yy), ln, font(size, "Black"), col("text", a), stroke=10, stroke_fill=(0, 0, 0, int(230 * a)))
+    val, vc, label = hook_value(spec)
+    if val:
+        b = ease((st - 0.25) / 0.35)
+        vy = y0 + len(lines) * size * 1.08 + 190
+        sc = 0.8 + 0.2 * b
+        fs = 230
+        while fs > 120 and font(fs, "Black").getlength(val) > 980:   # long values ("$1,209 -> $120") must fit
+            fs -= 10
+        text_c(d, (CX, vy), val, font(int(fs * sc), "Black"), col(vc, b), stroke=14, stroke_fill=(0, 0, 0, int(240 * b)))
+        if label:
+            text_c(d, (CX, vy + 150), label, font(46, "SemiBold", False), col("text", b), stroke=4,
+                   stroke_fill=(0, 0, 0, int(200 * b)))
+
 VISUALS = dict(pair=v_pair, compare=v_compare, timeline=v_timeline, stat=v_stat,
                bars=v_bars, equation=v_equation, line=v_line, cta=v_cta, photo=v_photo)
 
@@ -1246,6 +1321,11 @@ def preview_frame(spec, i, t, dur=6.0):
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw_chrome(layer, spec)
     img.alpha_composite(layer)
+    if i == 0 and spec.get("hook"):
+        img = make_background().copy()
+        draw_hook(img, spec, t, max(dur, t + 0.5))
+        img.alpha_composite(layer)
+        return img
     vis = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     VISUALS[spec["scenes"][i]["visual"]["type"]](ImageDraw.Draw(vis), spec["scenes"][i]["visual"], t, max(dur, t + 0.5))
     img.alpha_composite(vis, (0, VIS_SHIFT), (30, 0))
@@ -1286,6 +1366,16 @@ def render(spec_path, out_dir):
         vis = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         st = t - (seg["start"] - 0.25) + (0.6 if si == 0 else 0)   # first frame already shows the visual
         dur = seg["end"] - seg["start"]
+        if si == 0 and spec.get("hook"):
+            draw_hook(img, spec, st, dur)
+            layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            draw_chrome(layer, spec)
+            img.alpha_composite(layer)
+            draw_captions(img, caps, t)
+            proc.stdin.write(img.convert("RGB").tobytes())
+            if fi == int(nframes * 0.3):
+                img.convert("RGB").save(os.path.join(out_dir, spec["id"] + "_thumb_frame.png"))
+            continue
         VISUALS[sc["visual"]["type"]](ImageDraw.Draw(vis), sc["visual"], st, dur)
         # Slow push-in while a visual is held, so the picture never sits still (retention).
         z = 1 + ZOOM * min(1.0, max(0.0, st) / max(dur, 1.0))

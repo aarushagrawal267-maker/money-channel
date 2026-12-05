@@ -62,7 +62,7 @@ bal_extra_full = bal_extra + [0.0] * (len(years_axis) - len(bal_extra))
 assert len(bal_normal) == len(years_axis) == len(bal_extra_full)
 
 spec = {
-    "id": "048_mortgage_prepay",
+    "id": "048_mortgage_prepay", "hook": "Does one extra payment save $143K?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY MATH",
     "thumbnail": {"big": f"${interest_normal/1e3:,.0f}K", "line": "More than you borrowed", "color": "red",

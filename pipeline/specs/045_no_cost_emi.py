@@ -52,7 +52,7 @@ print(f"EMI ₹{emi:.0f}; interest ₹{CASHBACK}; GST ₹{gst_on_interest:.2f}; 
       f"extra cost ₹{extra_low:.0f}-₹{extra_high:.0f}")
 
 spec = {
-    "id": "045_no_cost_emi",
+    "id": "045_no_cost_emi", "hook": "Is no-cost EMI really free?",
     "currency": "inr", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY TRAP",
     "disclaimer": "Sources: SBI Card, HDFC Bank, RBI · see description",

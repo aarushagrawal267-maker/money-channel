@@ -34,7 +34,7 @@ print(f"cap ${CAP_PRE/1e12:.2f}T both ways; 1 share ${CLOSE_JUN7_PRE} -> 10 x ${
       f"shares {SHARES_PRE/1e9:.2f}B -> {SHARES_POST/1e9:.1f}B")
 
 spec = {
-    "id": "071_stock_splits",
+    "id": "071_stock_splits", "hook": "Does a stock split make you richer?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HOW MARKETS WORK",
     "disclaimer": "Sources: NVIDIA SEC filings, Yahoo Finance · not advice",

@@ -47,7 +47,7 @@ print(f"farmers get ₹{per_100[0]}-{per_100[1]} of ₹100; brand ₹{BRAND_TURN
       f"≈ ${usd_now / 1e9:.1f}B; GCMMF ₹{GCMMF_TURNOVER_FY26 / CRORE:,.0f} Cr")
 
 spec = {
-    "id": "049_amul",
+    "id": "049_amul", "hook": "Do farmers really get ₹80 of ₹100?",
     "currency": "inr", "voice": "af_heart", "speed": 1.05,
     "badge": "INDIA STORY",
     "caption_fix": {'Ah-mool': 'Amul', 'Mayta': 'Mehta'},   # Kokoro mispronounces these names

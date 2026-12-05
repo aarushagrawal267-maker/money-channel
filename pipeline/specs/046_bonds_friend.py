@@ -37,7 +37,7 @@ assert all(a > b for a, b in zip(prices_axis, prices_axis[1:]))   # "rates up, p
 print(f"price at 5%: ${p_new:,.2f} (drop ${drop:,.2f}); curve {dict(zip(rates_axis, prices_axis))}")
 
 spec = {
-    "id": "046_bonds_friend",
+    "id": "046_bonds_friend", "hook": "Why did this bond lose money?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HOW MARKETS WORK",
     "disclaimer": "Simplified example · yearly interest · not advice",

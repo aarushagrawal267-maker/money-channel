@@ -1,5 +1,6 @@
 {
  "id": "068_car_depreciation",
+ "hook": "How much does a new car lose?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

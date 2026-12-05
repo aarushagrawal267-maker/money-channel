@@ -48,7 +48,7 @@ assert 0.29 < (se_tax + taxable_add * 0.22) / PROFIT < 0.31
 print(f"SE ${se_tax:,.2f}, income tax ${income_tax:,.2f}, total ${total:,.2f} ({share:.1%})")
 
 spec = {
-    "id": "074_side_hustle_tax",
+    "id": "074_side_hustle_tax", "hook": "How much tax on a side hustle?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "EARN MORE",
     "disclaimer": "Educational, not tax advice · US federal only · example",

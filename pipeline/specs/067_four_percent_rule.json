@@ -1,5 +1,6 @@
 {
  "id": "067_four_percent_rule",
+ "hook": "Is $1 million enough to retire?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

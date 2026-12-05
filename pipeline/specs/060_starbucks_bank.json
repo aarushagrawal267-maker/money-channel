@@ -1,5 +1,6 @@
 {
  "id": "060_starbucks_bank",
+ "hook": "Is Starbucks secretly a bank?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

@@ -26,7 +26,7 @@ assert round(BIZOP_LOSSES_2024 / 1e6) == 751 and BIZOP_LOSSES_2024 > 750e6   # "
 print(f"${per_month:.2f}/month; ad = {AD_MONTH * 12 / MOST_EARN_AT_MOST_YR:.0f}x")
 
 spec = {
-    "id": "073_online_income_ads",
+    "id": "073_online_income_ads", "hook": "Can you make $10K a month online?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "EARN MORE",
     "disclaimer": "Sources: FTC staff report (2024), FTC Consumer Sentinel · see description",

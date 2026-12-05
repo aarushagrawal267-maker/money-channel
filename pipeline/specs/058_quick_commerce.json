@@ -1,5 +1,6 @@
 {
  "id": "058_quick_commerce",
+ "hook": "Does 10-minute delivery make money?",
  "currency": "inr",
  "voice": "af_heart",
  "speed": 1.05,

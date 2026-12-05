@@ -44,7 +44,7 @@ print(f"units {units:.2f}; value ${value[-1]:,.0f} on ${put_in[-1]:,} (+{end_gai
       f"avg cost ${avg_cost:.2f}; 2007-09 fall {fall_0809:.1%}, back in {recovery_years:.1f} yrs")
 
 spec = {
-    "id": "053_crash_and_sip",
+    "id": "053_crash_and_sip", "hook": "Why do crashes help monthly investors?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HOW MARKETS WORK",
     "disclaimer": "Made-up prices, not a forecast · S&P data: AP · not advice",

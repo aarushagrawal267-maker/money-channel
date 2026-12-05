@@ -40,7 +40,7 @@ assert multiple == 240_000                                    # description: val
 print(f"$5,000 -> ${DEAL_VALUATION/1e9:.1f}B valuation ({multiple:,.0f}x); founded {FOUNDED}, Forbes {FORBES_YEAR}")
 
 spec = {
-    "id": "047_sara_blakely",
+    "id": "047_sara_blakely", "hook": "How did $5,000 become Spanx?", "hook_value": "$5,000", "hook_label": "her savings when she started Spanx", "hook_photo": {"file": "assets/photos/spanx_store.jpg", "focus": [0.5, 0.5]},
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "FOUNDER STORY",
     "caption_fix": {"Oh-pruh": "Oprah"},   # Kokoro says "Oprah" as "opera"

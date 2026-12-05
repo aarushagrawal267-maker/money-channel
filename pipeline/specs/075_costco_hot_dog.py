@@ -31,7 +31,7 @@ assert round(PAID_MEMBERS / 1e6) == 84             # "eighty four million paid m
 print(f"$1.50 in 1985 = ${real[2025]:.2f} in 2025; fees/op income {FEES / OP_INC:.1%}")
 
 spec = {
-    "id": "075_costco_hot_dog",
+    "id": "075_costco_hot_dog", "hook": "Why is this hot dog still $1.50?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Sources: Costco FY2026 10-K, BLS CPI, news reports · see description",

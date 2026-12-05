@@ -78,7 +78,7 @@ cumS = [round(S["cum"][m]) for m in range(N + 1)]
 assert cumS[-1] - cumA[-1] in (1000, 1001, 1002)
 
 spec = {
-    "id": "070_avalanche_vs_snowball",
+    "id": "070_avalanche_vs_snowball", "hook": "Snowball or avalanche: which costs less?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "SMART FINANCING",
     "disclaimer": "Example debts and rates · your numbers will differ · not financial advice",

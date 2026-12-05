@@ -32,7 +32,7 @@ print({y: round(v) for y, v in value.items()}, {y: round(v) for y, v in lost_in_
 
 K = lambda v: f"${v / 1e3:.1f}K"
 spec = {
-    "id": "068_car_depreciation",
+    "id": "068_car_depreciation", "hook": "How much does a new car lose?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY MATH",
     "disclaimer": "Kelley Blue Book averages · real cars vary by model · example",

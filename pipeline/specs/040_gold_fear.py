@@ -25,7 +25,7 @@ assert round(CB_Q3_26) == 321                                   # "three hundred
 print(f"gold +{yoy:.1%} y/y, -{drop:.1%} vs Q1 2026 avg; central banks +{cb_growth:.0%}")
 
 spec = {
-    "id": "040_gold_fear",
+    "id": "040_gold_fear", "hook": "Why does gold rise when people panic?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HOW MARKETS WORK",
     "disclaimer": "Past prices don't predict future ones · not financial advice",

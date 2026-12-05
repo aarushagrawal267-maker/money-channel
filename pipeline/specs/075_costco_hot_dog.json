@@ -1,5 +1,6 @@
 {
  "id": "075_costco_hot_dog",
+ "hook": "Why is this hot dog still $1.50?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

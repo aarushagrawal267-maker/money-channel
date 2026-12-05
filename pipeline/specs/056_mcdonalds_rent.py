@@ -38,7 +38,7 @@ print(f"rent {RENT/1e9:.2f}B royalties {ROYALTIES/1e9:.2f}B; rent/total rev {ren
       f"franchised share of restaurant margins {share_margin:.1%}")
 
 spec = {
-    "id": "056_mcdonalds_rent",
+    "id": "056_mcdonalds_rent", "hook": "Is McDonald's really a landlord?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "BUSINESS BREAKDOWN",
     "disclaimer": "Source: McDonald's 2025 Form 10-K · see description",

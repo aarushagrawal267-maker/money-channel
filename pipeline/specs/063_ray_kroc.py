@@ -42,7 +42,7 @@ assert LOCAL_OWNED_SHARE >= 0.9                                     # "mostly ru
 print(f"{MIXERS} mixers ({VISIT_YEAR}) -> ${BUYOUT/1e6:.1f}M buyout ({BUYOUT_YEAR}) -> {LOCATIONS:,}+ locations")
 
 spec = {
-    "id": "063_ray_kroc",
+    "id": "063_ray_kroc", "hook": "Did Ray Kroc found McDonald's?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "FOUNDER STORY",
     "disclaimer": "Sources: McDonald's, Marketplace, Kroc memoir · see description",

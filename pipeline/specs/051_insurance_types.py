@@ -29,7 +29,7 @@ assert 20 < WHOLE_F30 / TERM_F30 < 23                   # women: ~21.7x (descrip
 print(f"ratio {ratio:.1f}x; 20 years: term ${term_20y:,.0f} vs whole ${whole_20y:,.0f}")
 
 spec = {
-    "id": "051_insurance_types",
+    "id": "051_insurance_types", "hook": "Term or whole life insurance?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "SMART FINANCING",
     "disclaimer": f"Sample rates: Policygenius, {RATE_DATE} · not advice",

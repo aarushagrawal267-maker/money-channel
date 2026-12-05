@@ -35,7 +35,7 @@ print(f"2004 loss ${loss_2004_usd/1e6:.0f}M; revenue -{drop:.1%} 2002->2004; 202
       f"(revenue ${REV_2025/DKK_PER_USD_2025/1e9:.1f}B)")
 
 spec = {
-    "id": "065_lego_comeback",
+    "id": "065_lego_comeback", "hook": "How did LEGO almost go broke?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "CASE STUDY",
     "disclaimer": "Sources: LEGO annual reports, Wharton, Fed FX · see description",

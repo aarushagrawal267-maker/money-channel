@@ -30,7 +30,7 @@ assert CR_LARGE == 126 and CR_SMALL == 21                                # "one 
 print(f"margin up to {MARGIN_HIGH}%, price share {WARRANTY_PRICE_SHARE}%, risk {REAL_RISK}% felt as {FELT_RISK}%")
 
 spec = {
-    "id": "061_extended_warranty",
+    "id": "061_extended_warranty", "hook": "Why do stores push warranties?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY TRAP",
     "disclaimer": "Sources: Abito & Salant (2019), Consumer Reports, FTC · see description",

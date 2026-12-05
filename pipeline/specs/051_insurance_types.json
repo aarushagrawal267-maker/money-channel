@@ -1,5 +1,6 @@
 {
  "id": "051_insurance_types",
+ "hook": "Term or whole life insurance?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

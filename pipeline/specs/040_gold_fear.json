@@ -1,5 +1,6 @@
 {
  "id": "040_gold_fear",
+ "hook": "Why does gold rise when people panic?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

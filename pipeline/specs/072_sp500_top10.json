@@ -1,5 +1,6 @@
 {
  "id": "072_sp500_top10",
+ "hook": "Is the S&P 500 really 500 stocks?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

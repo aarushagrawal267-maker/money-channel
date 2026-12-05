@@ -1,5 +1,6 @@
 {
  "id": "042_kodak",
+ "hook": "Kodak invented the digital camera?",
  "currency": "usd",
  "voice": "af_heart",
  "speed": 1.05,

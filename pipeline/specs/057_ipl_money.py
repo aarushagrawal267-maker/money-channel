@@ -43,7 +43,7 @@ print(f"media ₹{MEDIA_2023_27/CRORE:,.0f} Cr ≈ ${MEDIA_USD/1e9}B, {ratio:.2f
       f"title ₹{TITLE_2024_28/CRORE:,.0f} Cr ≈ ${TITLE_USD/1e6:.0f}M; RCB ₹{RCB_DEAL/CRORE:,.0f} Cr ≈ ${RCB_USD/1e9}B")
 
 spec = {
-    "id": "057_ipl_money",
+    "id": "057_ipl_money", "hook": "How does the IPL make billions?",
     "currency": "inr", "voice": "af_heart", "speed": 1.05,
     "badge": "INDIA STORY",
     "disclaimer": "Sources: BCCI, United Spirits, ESPNcricinfo · $ at rates of each deal",

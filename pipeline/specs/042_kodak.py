@@ -50,7 +50,7 @@ print(f"1996 gross margin {gm_1996:.1f}% -> 2011 {GROSS_MARGIN_2011}%; sales ${S
       f"${SALES_2011/1e9:.2f}B; phase-out {days_to_phase_out} days after Chapter 11")
 
 spec = {
-    "id": "042_kodak",
+    "id": "042_kodak", "hook": "Kodak invented the digital camera?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "CASE STUDY",
     "disclaimer": "Sources: Kodak 10-Ks, IEEE Spectrum, AP/IDC · see description",

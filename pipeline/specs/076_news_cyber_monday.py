@@ -33,7 +33,7 @@ assert 1120 < PAID < 1130 and 120 < INTEREST < 130                              
 print(f"payment ${PMT:.2f}/mo, paid ${PAID:.0f}, interest ${INTEREST:.0f}")
 
 spec = {
-    "id": "076_news_cyber_monday",
+    "id": "076_news_cyber_monday", "hook": "Who really pays for Cyber Monday?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY NEWS",
     "disclaimer": "Sources: Adobe (Dec 1, 2026), Fed G.19 · example illustrative",

@@ -1,5 +1,6 @@
 {
  "id": "045_no_cost_emi",
+ "hook": "Is no-cost EMI really free?",
  "currency": "inr",
  "voice": "af_heart",
  "speed": 1.05,

@@ -33,7 +33,7 @@ assert ROUNDS_TO_EXCEED * TERM_DAYS == 98                   # 7 two-week rounds 
 print(f"APR {apr:.2%}; fees after {ROUNDS_TO_EXCEED} rounds ${cum_fees[-1]:.0f} on a ${LOAN} loan")
 
 spec = {
-    "id": "069_payday_loans",
+    "id": "069_payday_loans", "hook": "Is a $15 fee really 391%?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "MONEY TRAP",
     "disclaimer": "Source: CFPB · fees vary by state · $400 loan is an example",

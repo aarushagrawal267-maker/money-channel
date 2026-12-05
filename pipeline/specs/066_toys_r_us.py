@@ -34,7 +34,7 @@ print(f"debt ${DEBT_BEFORE/1e9:.1f}B -> ${DEBT_AFTER/1e9:.2f}B; interest ${INTER
       f"${INTEREST_FY05/1e6:.0f}M; FY16 op ${OP_EARNINGS_FY16/1e6:.0f}M vs interest ${INTEREST_FY16/1e6:.0f}M")
 
 spec = {
-    "id": "066_toys_r_us",
+    "id": "066_toys_r_us", "hook": "What really killed Toys R Us?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "CASE STUDY",
     "disclaimer": "Sources: Toys \"R\" Us SEC filings (10-K, 8-K) · see description",

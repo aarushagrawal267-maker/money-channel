@@ -45,7 +45,7 @@ print(f"top 10 = {top10:.2f}%, equal-weight 10 = {100 * 10 / N_COMPANIES:.2f}%, 
       f"vs smallest {N_SMALLEST} {SMALLEST_SUM}%")
 
 spec = {
-    "id": "072_sp500_top10",
+    "id": "072_sp500_top10", "hook": "Is the S&P 500 really 500 stocks?",
     "currency": "usd", "voice": "af_heart", "speed": 1.05,
     "badge": "HOW MARKETS WORK",
     "disclaimer": "Weights: SPDR S&P 500 ETF holdings, Nov 30, 2026 · not advice",
