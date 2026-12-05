@@ -12,6 +12,8 @@ import datetime as dt, json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 POSTED = os.path.join(ROOT, "pipeline", "posted.json")
+# renders older than this predate the hook v2 opening (render.py commit 2026-12-05 21:32 UTC)
+HOOK_V2_SINCE = dt.datetime(2026, 12, 5, 21, 32, tzinfo=dt.timezone.utc)
 
 
 def active(posted, i):
@@ -35,8 +37,8 @@ def main(ids):
             print(f"SKIP {i}: already the new version"); continue
         video = os.path.join(ROOT, "output", i + ".mp4")
         uploaded = dt.datetime.fromisoformat(old["uploaded_at"].replace("Z", "+00:00"))
-        if not os.path.exists(video) or dt.datetime.fromtimestamp(os.path.getmtime(video), dt.timezone.utc) < uploaded:
-            print(f"SKIP {i}: no newer render in output/"); continue
+        if not os.path.exists(video) or dt.datetime.fromtimestamp(os.path.getmtime(video), dt.timezone.utc) < max(uploaded, HOOK_V2_SINCE):
+            print(f"SKIP {i}: no hook-v2 render in output/ (render it first)"); continue
         cmd = [sys.executable, os.path.join(ROOT, "pipeline", "upload.py"), os.path.join(ROOT, "pipeline", "specs", i + ".json"),
                video, "--publish-at", when.isoformat(), "--allow-repeat"]
         thumb = os.path.join(ROOT, "output", i + "_thumb.png")
