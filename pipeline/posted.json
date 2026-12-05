@@ -436,7 +436,10 @@
     "publish_at": "2026-12-06T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "041_save_for_million",
@@ -1019,6 +1022,33 @@
     "publish_at": "2026-12-06T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
+  },
+  {
+    "id": "040_gold_fear",
+    "video_id": "KbQXWvEepfE",
+    "url": "https://youtu.be/KbQXWvEepfE",
+    "title": "Why Gold Rises When the World Is Scared (It Pays $0)",
+    "uploaded_at": "2026-12-05T21:36:50Z",
+    "publish_at": "2026-12-06T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "076_news_cyber_monday",
+    "video_id": "ogRVsypLOIc",
+    "url": "https://youtu.be/ogRVsypLOIc",
+    "title": "Cyber Monday Hit a Record $15.6B. Now Comes the Bill",
+    "uploaded_at": "2026-12-05T21:37:28Z",
+    "publish_at": "2026-12-06T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
   }
 ]
