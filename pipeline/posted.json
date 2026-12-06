@@ -150,7 +150,11 @@
     "publish_at": "2026-11-25T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "needs_private": true,
+    "replaced_by": "K_fa99tw0hY",
+    "superseded_reason": "re-edited copy published; owner switches this one to private"
   },
   {
     "id": "020_index_funds_vs_managers",
@@ -740,7 +744,11 @@
     "publish_at": "2026-11-30T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "needs_private": true,
+    "replaced_by": "-hJhWJlg_sU",
+    "superseded_reason": "re-edited copy published; owner switches this one to private"
   },
   {
     "id": "030_zerodha",
@@ -1694,7 +1702,22 @@
     "url": "https://youtu.be/-hJhWJlg_sU",
     "title": "Netflix vs Blockbuster: Why Blockbuster Really Failed",
     "uploaded_at": "2026-12-06T00:09:40Z",
-    "publish_at": null,
-    "privacy": "public"
+    "publish_at": "2026-12-06T00:10:28.000Z",
+    "privacy": "public",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "L002_compounding",
+    "video_id": "K_fa99tw0hY",
+    "url": "https://youtu.be/K_fa99tw0hY",
+    "title": "Compound Interest Explained: Same $96K, 2.4x the Money",
+    "uploaded_at": "2026-12-06T00:10:33Z",
+    "publish_at": "2026-12-06T00:11:21.000Z",
+    "privacy": "public",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
   }
 ]
