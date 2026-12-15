@@ -240,7 +240,8 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "079_raise_vs_switch"
   },
   {
    "old_id": "037_credit_score",
@@ -253,7 +254,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "080_credit_score"
   },
   {
    "old_id": "021_bnpl",
