@@ -1,0 +1,699 @@
+{
+ "title": "How Airlines Really Make Money: $4.50 a Passenger",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$4.50. That is all airlines are expected to keep per passenger this year.",
+     "spoken": "Four dollars and fifty cents. That is all airlines are expected to keep per passenger this year.",
+     "hero": "FRAME 0: the cabin photo, the question in huge type and a gold $4.50 already on screen; a gold ring is drawn round the $4.50",
+     "typed": "HOW DO AIRLINES REALLY MAKE MONEY? · $4.50 · NET PROFIT PER PASSENGER · 2026 FORECAST, IATA",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "Each passenger brings in about $229. About two cents of every dollar is profit.",
+     "spoken": "Each passenger brings in about two hundred and twenty-nine dollars. About two cents of every dollar is profit.",
+     "hero": "a long revenue bar ($229) grows under the number; the hair-thin gold sliver at its end lifts out: the $4.50",
+     "typed": "$229 REVENUE PER PASSENGER · ABOUT 2¢ OF EVERY $1",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "So if flying barely pays, what does?",
+     "spoken": "So if flying barely pays, what does?",
+     "hero": "whip down: the question typed big on empty board",
+     "typed": "SO WHAT PAYS?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "The answer hides in your wallet, your suitcase, and the front of the plane.",
+     "spoken": "The answer hides in your wallet, your suitcase, and the front of the plane.",
+     "hero": "three prints drop in on their words: credit cards, the baggage hall, the premium cabin",
+     "typed": "WALLET · SUITCASE · FRONT CABIN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "And one credit card company paid an airline more than that airline's entire profit before tax.",
+     "spoken": "And one credit card company paid an airline more than that airline's entire profit before tax.",
+     "hero": "push in on the credit cards print: a gold bar outgrows a dashed 'whole profit' bar, both still question marks",
+     "typed": "ONE CARD DEAL > THE WHOLE PROFIT · $?.?B · COMING UP",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T02_brutal_math",
+   "lines": [
+    {
+     "id": 6,
+     "text": "The International Air Transport Association expects airlines to take in $1.17 trillion this year.",
+     "spoken": "The International Air Transport Association expects airlines to take in one point one seven trillion dollars this year.",
+     "hero": "a board-wide bar draws on: all the revenue of the world's airlines",
+     "typed": "GLOBAL AIRLINES, 2026 FORECAST · $1.17T REVENUE · IATA, JUNE 2026",
+     "gap_after": 0.34
+    },
+    {
+     "id": 7,
+     "text": "Net profit? Just $23 billion. A margin of two percent.",
+     "spoken": "Net profit? Just twenty-three billion dollars. A margin of two percent.",
+     "hero": "the thin gold slice at the bar's end lifts out; 2.0% lands beside it",
+     "typed": "$23B NET PROFIT · 2.0% NET MARGIN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "And that is not bad luck. The industry has never posted a net margin above five percent.",
+     "spoken": "And that is not bad luck. The industry has never posted a net margin above five percent.",
+     "hero": "a dashed 5% ceiling is ruled across the bar; the source line types on under it",
+     "typed": "5% · NEVER HIGHER · IATA, CHART OF THE WEEK, 19 JUNE 2026",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "Fuel alone is about 31% of all costs. Staff, another 24%. Together, more than half.",
+     "spoken": "Fuel alone is about thirty-one percent of all costs. Staff, another twenty-four percent. Together, more than half.",
+     "hero": "whip up: the cost ring draws, fuel then staff, then the rest in grey",
+     "typed": "WHERE THE MONEY GOES, 2026 · FUEL 31.4% · STAFF 24.2% · EVERYTHING ELSE 44.4% · $1.12T COSTS",
+     "gap_after": 0.34
+    },
+    {
+     "id": 10,
+     "text": "And planes are not flying empty. A record 84% of seats are expected to be filled this year.",
+     "spoken": "And planes are not flying empty. A record eighty-four percent of seats are expected to be filled this year.",
+     "hero": "beside the ring a seat-fill gauge runs up to 84%; RECORD is stamped on it",
+     "typed": "84% OF SEATS FILLED · RECORD · 2026 FORECAST",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "Picture one plane with 180 seats, 84% full. That is about 151 passengers.",
+     "spoken": "Picture one plane with one hundred and eighty seats, eighty-four percent full. That is about a hundred and fifty-one passengers.",
+     "hero": "whip right: a cabin seen from above, 180 seats; 151 of them light up row by row",
+     "typed": "ONE FLIGHT · ILLUSTRATION USING 2026 INDUSTRY AVERAGES · 180 SEATS · 151 PASSENGERS",
+     "gap_after": 0.34
+    },
+    {
+     "id": 12,
+     "text": "At $229 each, that flight brings in about $34,600.",
+     "spoken": "At two hundred and twenty-nine dollars each, that flight brings in about thirty-four thousand six hundred dollars.",
+     "hero": "the revenue line lands under the cabin",
+     "typed": "151 × $229 ≈ $34,600 REVENUE",
+     "gap_after": 0.34
+    },
+    {
+     "id": 13,
+     "text": "At $4.50 each, the airline keeps about $680.",
+     "spoken": "At four fifty each, the airline keeps about six hundred and eighty dollars.",
+     "hero": "the profit line lands under it, in gold",
+     "typed": "151 × $4.50 ≈ $680 PROFIT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 14,
+     "text": "Now lose just three passengers. Same crew, nearly the same fuel.",
+     "spoken": "Now lose just three passengers. Same crew, nearly the same fuel.",
+     "hero": "push in on the cabin: three seats go dark and are ringed in red",
+     "typed": "3 EMPTY SEATS",
+     "gap_after": 0.34
+    },
+    {
+     "id": 15,
+     "text": "About $690 of revenue is gone, and the profit goes with it.",
+     "spoken": "About six hundred and ninety dollars of revenue is gone, and the profit goes with it.",
+     "hero": "minus $690 lands in red; the gold $680 is struck through",
+     "typed": "−$690 REVENUE · PROFIT ≈ $0",
+     "gap_after": 0.45
+    },
+    {
+     "id": 16,
+     "text": "Airlines fly three seats away from a loss. So why can't they fix that?",
+     "spoken": "Airlines fly three seats away from a loss. So why can't they fix that?",
+     "hero": "drop down: 3 SEATS in huge type, the break-even note under it; the route line leaves to the right",
+     "typed": "3 SEATS · BETWEEN PROFIT AND LOSS · BREAK-EVEN ≈ 148 PASSENGERS, 82% FULL",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T03_why_so_hard",
+   "lines": [
+    {
+     "id": 17,
+     "text": "An empty seat cannot be saved for later. Once the door closes, it is worth nothing.",
+     "spoken": "An empty seat cannot be saved for later. Once the door closes, it is worth nothing.",
+     "hero": "the Delta jets at the gate; the first reason tag slaps on",
+     "typed": "1 · EMPTY SEATS EXPIRE",
+     "gap_after": 0.34
+    },
+    {
+     "id": 18,
+     "text": "Most costs are fixed. And rivals can add seats on your route fast.",
+     "spoken": "Most costs are fixed. And rivals can add seats on your route fast.",
+     "hero": "two more tags on the photo, on their words",
+     "typed": "2 · FIXED COSTS · 3 · RIVALS ADD SEATS",
+     "gap_after": 0.34
+    },
+    {
+     "id": 19,
+     "text": "Then come the shocks. And they hit every airline at once.",
+     "spoken": "Then come the shocks. And they hit every airline at once.",
+     "hero": "the fourth tag in red; the board shakes",
+     "typed": "4 · SHOCKS HIT EVERYONE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 20,
+     "text": "Take this year. War in the Middle East pushed the fuel bill up nearly 40%.",
+     "spoken": "Take this year. War in the Middle East pushed the fuel bill up nearly forty percent.",
+     "hero": "whip right: two fuel bars; the second shoots past the first, in red",
+     "typed": "GLOBAL AIRLINE FUEL BILL · +39%",
+     "gap_after": 0.34
+    },
+    {
+     "id": 21,
+     "text": "From $252 billion last year to $350 billion.",
+     "spoken": "From two hundred and fifty-two billion dollars last year to three hundred and fifty billion.",
+     "hero": "the values land on the bars",
+     "typed": "2025: $252B · 2026 FORECAST: $350B · IATA, JUNE 2026",
+     "gap_after": 0.45
+    },
+    {
+     "id": 22,
+     "text": "That is expected to cut the industry's profit roughly in half, from $45 billion to $23 billion.",
+     "spoken": "That is expected to cut the industry's profit roughly in half, from forty-five billion dollars to twenty-three billion.",
+     "hero": "whip right: the profit bar shrinks to half its length",
+     "typed": "GLOBAL AIRLINE NET PROFIT · 2025 ESTIMATE $45B · 2026 FORECAST $23B",
+     "gap_after": 0.55
+    },
+    {
+     "id": 23,
+     "text": "But nothing compares to 2020. The pandemic grounded the world.",
+     "spoken": "But nothing compares to twenty twenty. The pandemic grounded the world.",
+     "hero": "drop down: the year in huge type, alone",
+     "typed": "2020",
+     "gap_after": 0.34
+    },
+    {
+     "id": 24,
+     "text": "Airlines lost about $138 billion in a single year.",
+     "spoken": "Airlines lost about one hundred and thirty-eight billion dollars in a single year.",
+     "hero": "a red bar plunges below the zero line; the loss lands",
+     "typed": "−$137.7B · GLOBAL AIRLINE NET LOSS, 2020 · IATA",
+     "gap_after": 0.34
+    },
+    {
+     "id": 25,
+     "text": "That is about $77 lost on every passenger who flew.",
+     "spoken": "That is about seventy-seven dollars lost on every passenger who flew.",
+     "hero": "the per-passenger loss lands beside it, set against the $4.50",
+     "typed": "−$77 PER PASSENGER, 2020",
+     "gap_after": 0.45
+    },
+    {
+     "id": 26,
+     "text": "And the losses kept coming. $40 billion more in 2021, and $3.5 billion in 2022.",
+     "spoken": "And the losses kept coming. Forty billion dollars more in twenty twenty-one, and three and a half billion in twenty twenty-two.",
+     "hero": "two more red bars hang below the line, each on its year",
+     "typed": "2021: −$40.4B · 2022: −$3.5B",
+     "gap_after": 0.45
+    },
+    {
+     "id": 27,
+     "text": "Add it up. Three years, about $182 billion lost.",
+     "spoken": "Add it up. Three years, about a hundred and eighty-two billion dollars lost.",
+     "hero": "whip left: the red total, huge",
+     "typed": "LOST, 2020–22 · −$182B",
+     "gap_after": 0.34
+    },
+    {
+     "id": 28,
+     "text": "Every profit since then, this year's forecast included, adds up to about $146 billion.",
+     "spoken": "Every profit since then, this year's forecast included, adds up to about a hundred and forty-six billion dollars.",
+     "hero": "the green total lands next to it, visibly smaller",
+     "typed": "EARNED, 2023–26 · $146B · INCL. 2025 ESTIMATE AND 2026 FORECAST",
+     "gap_after": 0.45
+    },
+    {
+     "id": 29,
+     "text": "Still not enough to win it back. So how do airlines keep going? Follow the miles.",
+     "spoken": "Still not enough to win it back. So how do airlines keep going? Follow the miles.",
+     "hero": "NOT YET is stamped across the pair; the route line drops to the next gate",
+     "typed": "NOT YET",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T04_miles_machine",
+   "lines": [
+    {
+     "id": 30,
+     "text": "Airlines sell miles to banks. Banks hand them to you as credit card rewards.",
+     "spoken": "Airlines sell miles to banks. Banks hand them to you as credit card rewards.",
+     "hero": "a money-flow diagram draws on: cash from the bank to the airline, miles from the airline to the bank, miles on to you",
+     "typed": "AIRLINE · BANK · YOU · CASH · MILES",
+     "gap_after": 0.34
+    },
+    {
+     "id": 31,
+     "text": "And you redeem them for a seat, later.",
+     "spoken": "And you redeem them for a seat, later.",
+     "hero": "a thin dashed arrow from you back to the airline",
+     "typed": "A SEAT, LATER",
+     "gap_after": 0.45
+    },
+    {
+     "id": 32,
+     "text": "Take American Airlines. Last year, its net profit was just $111 million.",
+     "spoken": "Take American Airlines. Last year, its net profit was just one hundred and eleven million dollars.",
+     "hero": "whip right: the American 737 at the gate; a tiny bar beside it",
+     "typed": "AMERICAN AIRLINES, 2025 · NET PROFIT $111M",
+     "gap_after": 0.34
+    },
+    {
+     "id": 33,
+     "text": "Its credit card and other partners paid it $6.2 billion in cash. About 56 times more.",
+     "spoken": "Its credit card and other partners paid it six point two billion dollars in cash. About fifty-six times more.",
+     "hero": "a gold bar towers over the tiny one; the camera rides it up",
+     "typed": "CASH FROM CARD & OTHER PARTNERS $6.2B · ≈ 56× · REVENUE, NOT PROFIT · 2025 FORM 10-K",
+     "gap_after": 0.5
+    },
+    {
+     "id": 34,
+     "text": "At Delta, American Express alone paid $8.2 billion last year.",
+     "spoken": "At Delta, American Express alone paid eight point two billion dollars last year.",
+     "hero": "whip right: the Delta A350 in flight; the number lands, the film's biggest hit",
+     "typed": "DELTA, 2025 · $8.2B FROM AMERICAN EXPRESS",
+     "gap_after": 0.34
+    },
+    {
+     "id": 35,
+     "text": "That is more than Delta's entire profit before tax: $6.2 billion.",
+     "spoken": "That is more than Delta's entire profit before tax: six point two billion dollars.",
+     "hero": "the pre-tax profit lands beside it, smaller; the hook's question marks are paid off",
+     "typed": "PRE-TAX PROFIT $6.2B",
+     "gap_after": 0.45
+    },
+    {
+     "id": 36,
+     "text": "It works out to about one in every eight dollars Delta brought in.",
+     "spoken": "It works out to about one in every eight dollars Delta brought in.",
+     "hero": "a revenue bar; one eighth of it lifts out in gold",
+     "typed": "≈ 1 IN 8 DOLLARS OF DELTA'S REVENUE",
+     "gap_after": 0.5
+    },
+    {
+     "id": 37,
+     "text": "Why do airlines love this? The bank pays cash today. The seat comes later.",
+     "spoken": "Why do airlines love this? The bank pays cash today. The seat comes later.",
+     "hero": "drop down: the first of three cards",
+     "typed": "CASH TODAY, SEAT LATER",
+     "gap_after": 0.34
+    },
+    {
+     "id": 38,
+     "text": "The airline decides how many miles a seat costs. And some miles are never used at all.",
+     "spoken": "The airline decides how many miles a seat costs. And some miles are never used at all.",
+     "hero": "the second and third card, on their words",
+     "typed": "THE AIRLINE SETS THE PRICE · SOME MILES NEVER GET USED",
+     "gap_after": 0.5
+    },
+    {
+     "id": 39,
+     "text": "How valuable is this? When the pandemic grounded its planes, United needed cash.",
+     "spoken": "How valuable is this? When the pandemic grounded its planes, United needed cash.",
+     "hero": "whip left: a typeset filing page (recreation) slides onto the board",
+     "typed": "UNITED AIRLINES HOLDINGS · FORM 8-K · JUNE 15, 2020",
+     "gap_after": 0.34
+    },
+    {
+     "id": 40,
+     "text": "So it borrowed $6.8 billion, backed by its loyalty program, MileagePlus.",
+     "spoken": "So it borrowed six point eight billion dollars, backed by its loyalty program, Mileage Plus.",
+     "hero": "the loan lands beside the page, with its two parts",
+     "typed": "$6.8B BORROWED AGAINST MILEAGEPLUS, JULY 2020 · $3.8B NOTES + $3.0B LOAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 41,
+     "text": "In its filing, United valued MileagePlus at about $21.9 billion.",
+     "spoken": "In its filing, United valued Mileage Plus at about twenty-one point nine billion dollars.",
+     "hero": "push in on the page: the highlighter swipes the real sentence",
+     "typed": "$21.9B",
+     "gap_after": 0.34
+    },
+    {
+     "id": 42,
+     "text": "That is roughly twelve times what the program earned the year before: about $1.8 billion.",
+     "spoken": "That is roughly twelve times what the program earned the year before: about one point eight billion dollars.",
+     "hero": "the sum is written out beside the page",
+     "typed": "≈ $1.8B (2019 EBITDA) × 12 ≈ $21.9B",
+     "gap_after": 0.5
+    },
+    {
+     "id": 43,
+     "text": "MileagePlus kept about 34 cents of every dollar as cash earnings. The whole airline industry, about 18.",
+     "spoken": "Mileage Plus kept about thirty-four cents of every dollar as cash earnings. The whole airline industry, about eighteen.",
+     "hero": "whip left: two horizontal bars, gold over grey",
+     "typed": "CASH EARNINGS PER $1 OF REVENUE, 2019 · MILEAGEPLUS 34¢ · AIRLINE INDUSTRY 18¢ · EBITDA MARGIN VS INDUSTRY EBITDAR MARGIN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 44,
+     "text": "So a big part of an airline's value is not the planes. It is the miles.",
+     "spoken": "So a big part of an airline's value is not the planes. It is the miles.",
+     "hero": "the line of the chapter in big type",
+     "typed": "NOT JUST AN AIRLINE. A MILES BUSINESS.",
+     "gap_after": 0.4
+    },
+    {
+     "id": 45,
+     "text": "And miles are not the only hidden money maker.",
+     "spoken": "And miles are not the only hidden money maker.",
+     "hero": "the route line runs on, left, to the next gate",
+     "typed": "",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T05_bags_seats_freight",
+   "lines": [
+    {
+     "id": 46,
+     "text": "Next, fees. Last year, US airlines collected $7.4 billion in baggage fees.",
+     "spoken": "Next, fees. Last year, US airlines collected seven point four billion dollars in baggage fees.",
+     "hero": "the baggage hall photo; a gold bar grows beside it",
+     "typed": "US AIRLINES, 2025 · BAGGAGE FEES $7.4B · US BUREAU OF TRANSPORTATION STATISTICS, MAY 2026",
+     "gap_after": 0.34
+    },
+    {
+     "id": 47,
+     "text": "Those same airlines earned $6 billion in total, after tax.",
+     "spoken": "Those same airlines earned six billion dollars in total, after tax.",
+     "hero": "a shorter grey bar next to it",
+     "typed": "NET PROFIT (AFTER TAX) $6.0B",
+     "gap_after": 0.34
+    },
+    {
+     "id": 48,
+     "text": "Fees are not pure profit. But bags alone brought in more than the whole industry earned.",
+     "spoken": "Fees are not pure profit. But bags alone brought in more than the whole industry earned.",
+     "hero": "a pen bracket marks the gap between the two bars",
+     "typed": "FEES ARE REVENUE, NOT PROFIT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 49,
+     "text": "Worldwide, fees and other extras are expected to bring in $165 billion this year.",
+     "spoken": "Worldwide, fees and other extras are expected to bring in a hundred and sixty-five billion dollars this year.",
+     "hero": "whip left: one big number",
+     "typed": "GLOBAL AIRLINES, 2026 FORECAST · FEES & OTHER EXTRAS $165B",
+     "gap_after": 0.34
+    },
+    {
+     "id": 50,
+     "text": "That is more than air cargo, at $162 billion.",
+     "spoken": "That is more than air cargo, at a hundred and sixty-two billion dollars.",
+     "hero": "the cargo number lands next to it, a touch smaller",
+     "typed": "AIR CARGO $162B",
+     "gap_after": 0.5
+    },
+    {
+     "id": 51,
+     "text": "Then there is the front of the plane.",
+     "spoken": "Then there is the front of the plane.",
+     "hero": "whip left: the premium cabin photo",
+     "typed": "PREMIUM CABIN",
+     "gap_after": 0.34
+    },
+    {
+     "id": 52,
+     "text": "At Delta, premium cabin revenue grew 7% last year, to about $22.1 billion.",
+     "spoken": "At Delta, premium cabin revenue grew seven percent last year, to about twenty-two point one billion dollars.",
+     "hero": "a gold bar grows",
+     "typed": "DELTA TICKET REVENUE, 2025 · PREMIUM $22.1B · +7%",
+     "gap_after": 0.34
+    },
+    {
+     "id": 53,
+     "text": "Main cabin fell 5%, to $23.4 billion.",
+     "spoken": "Main cabin fell five percent, to twenty-three point four billion dollars.",
+     "hero": "a grey bar, shrinking a little",
+     "typed": "MAIN CABIN $23.4B · −5%",
+     "gap_after": 0.34
+    },
+    {
+     "id": 54,
+     "text": "Premium now brings in almost as much as the main cabin, from far fewer seats.",
+     "spoken": "Premium now brings in almost as much as the main cabin, from far fewer seats.",
+     "hero": "a pen line across the two bar ends: nearly level",
+     "typed": "ALMOST LEVEL",
+     "gap_after": 0.5
+    },
+    {
+     "id": 55,
+     "text": "Put it all together. Only about 72 cents of every airline dollar comes from passenger tickets.",
+     "spoken": "Put it all together. Only about seventy-two cents of every airline dollar comes from passenger tickets.",
+     "hero": "drop down: the revenue ring, tickets in grey, extras in gold, cargo in blue",
+     "typed": "WHERE AIRLINE REVENUE COMES FROM, 2026 FORECAST · TICKETS 72% · FEES & EXTRAS $165B · CARGO $162B · $1.17T",
+     "gap_after": 0.45
+    },
+    {
+     "id": 56,
+     "text": "So would you want to own an airline? Warren Buffett has an answer.",
+     "spoken": "So would you want to own an airline? Warren Buffett has an answer.",
+     "hero": "the question in big type; the route line drops to the next gate",
+     "typed": "WOULD YOU OWN ONE?",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T06_buffett",
+   "lines": [
+    {
+     "id": 57,
+     "text": "Warren Buffett put it bluntly, in a letter to his shareholders.",
+     "spoken": "Warren Buffett put it bluntly, in a letter to his shareholders.",
+     "hero": "the Buffett photo with its name bar; a typeset letter page (recreation) slides in beside it",
+     "typed": "WARREN BUFFETT · BERKSHIRE HATHAWAY INC. · 2007 SHAREHOLDER LETTER",
+     "gap_after": 0.34
+    },
+    {
+     "id": 58,
+     "text": "The worst sort of business, he wrote, is one that grows rapidly,",
+     "spoken": "The worst sort of business, he wrote, is one that grows rapidly,",
+     "hero": "push in on the page: the highlighter follows the voice through the real sentence",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 59,
+     "text": "requires significant capital to engender the growth, and then earns little or no money. Think airlines.",
+     "spoken": "requires significant capital to engender the growth, and then earns little or no money. Think airlines.",
+     "hero": "the highlighter runs on; the last two words are ringed in red",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 60,
+     "text": "Then came his most famous line, about the Wright brothers' first flight at Kitty Hawk.",
+     "spoken": "Then came his most famous line, about the Wright brothers' first flight at Kitty Hawk.",
+     "hero": "whip right: a second page of the same letter (recreation)",
+     "typed": "KITTY HAWK",
+     "gap_after": 0.34
+    },
+    {
+     "id": 61,
+     "text": "A farsighted capitalist, he wrote, would have done his successors a huge favor by shooting Orville down.",
+     "spoken": "A farsighted capitalist, he wrote, would have done his successors a huge favor by shooting Orville down.",
+     "hero": "push in: the highlighter swipes the real sentence, ending on the last three words",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 62,
+     "text": "He spoke from experience. Berkshire had bought US Air preferred stock.",
+     "spoken": "He spoke from experience. Berkshire had bought US Air preferred stock.",
+     "hero": "drop down: a timeline; the first tick lights",
+     "typed": "BUFFETT AND US AIR · 1989 · BERKSHIRE BUYS THE PREFERRED",
+     "gap_after": 0.34
+    },
+    {
+     "id": 63,
+     "text": "Soon after, the airline went into a tailspin and stopped paying the dividend.",
+     "spoken": "Soon after, the airline went into a tailspin and stopped paying the dividend.",
+     "hero": "the second tick, red",
+     "typed": "SOON AFTER · DIVIDEND STOPS",
+     "gap_after": 0.34
+    },
+    {
+     "id": 64,
+     "text": "Berkshire got lucky and sold at a hefty gain. In the decade after, the airline went bankrupt. Twice.",
+     "spoken": "Berkshire got lucky and sold at a hefty gain. In the decade after, the airline went bankrupt. Twice.",
+     "hero": "the third tick in gold, then the fourth in red; BANKRUPT stamped twice",
+     "typed": "1998 · SOLD AT A GAIN · NEXT DECADE · BANKRUPT ×2",
+     "gap_after": 0.55
+    },
+    {
+     "id": 65,
+     "text": "Airlines connect the world. But a huge, popular business can still be a poor one to own.",
+     "spoken": "Airlines connect the world. But a huge, popular business can still be a poor one to own.",
+     "hero": "whip left: the lesson in big type",
+     "typed": "HUGE & POPULAR ≠ A GOOD BUSINESS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 66,
+     "text": "And you are part of this machine too, every time you swipe.",
+     "spoken": "And you are part of this machine too, every time you swipe.",
+     "hero": "the route line runs right, to the last gate",
+     "typed": "",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T07_for_you",
+   "lines": [
+    {
+     "id": 67,
+     "text": "First, know what a mile is worth. Say a flight costs $250, or 25,000 miles.",
+     "spoken": "First, know what a mile is worth. Say a flight costs two hundred and fifty dollars, or twenty-five thousand miles.",
+     "hero": "the sum is set out in big type, marked as an example",
+     "typed": "EXAMPLE · $250 ÷ 25,000 MILES",
+     "gap_after": 0.34
+    },
+    {
+     "id": 68,
+     "text": "Then each mile is worth one cent.",
+     "spoken": "Then each mile is worth one cent.",
+     "hero": "the answer lands in gold",
+     "typed": "= 1¢ PER MILE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 69,
+     "text": "Now the airline raises that seat to 35,000 miles. Same seat.",
+     "spoken": "Now the airline raises that seat to thirty-five thousand miles. Same seat.",
+     "hero": "whip right: two bars, the value of one mile before and after",
+     "typed": "SAME $250 SEAT · 25,000 MILES · 35,000 MILES",
+     "gap_after": 0.34
+    },
+    {
+     "id": 70,
+     "text": "Your miles are now worth about seven tenths of a cent each.",
+     "spoken": "Your miles are now worth about seven tenths of a cent each.",
+     "hero": "the second bar shrinks, in red",
+     "typed": "1.0¢ · 0.71¢",
+     "gap_after": 0.34
+    },
+    {
+     "id": 71,
+     "text": "You just lost almost 30% of their value, and nobody asked you.",
+     "spoken": "You just lost almost thirty percent of their value, and nobody asked you.",
+     "hero": "the gap between the bars is bracketed in red",
+     "typed": "−29%",
+     "gap_after": 0.5
+    },
+    {
+     "id": 72,
+     "text": "Miles are a currency the airline prints, and it can change their value at any time.",
+     "spoken": "Miles are a currency the airline prints, and it can change their value at any time.",
+     "hero": "whip right: a row of mile coins",
+     "typed": "THE AIRLINE'S OWN CURRENCY",
+     "gap_after": 0.34
+    },
+    {
+     "id": 73,
+     "text": "So do not hoard them. Earn them, then spend them on something you actually want.",
+     "spoken": "So do not hoard them. Earn them, then spend them on something you actually want.",
+     "hero": "the coins flow out to a seat",
+     "typed": "EARN AND SPEND · DON'T HOARD",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "Second, card rewards are not free. Say a card costs $95 a year, earning one mile per dollar.",
+     "spoken": "Second, card rewards are not free. Say a card costs ninety-five dollars a year, earning one mile per dollar.",
+     "hero": "drop down: the fee, marked as an example",
+     "typed": "EXAMPLE · $95 ANNUAL FEE · 1 MILE PER $1",
+     "gap_after": 0.34
+    },
+    {
+     "id": 75,
+     "text": "At one cent a mile, it takes $9,500 of spending a year just to cover the fee.",
+     "spoken": "At one cent a mile, it takes nine thousand five hundred dollars of spending a year just to cover the fee.",
+     "hero": "the break-even spend lands, huge",
+     "typed": "$9,500 · YEARLY SPENDING TO BREAK EVEN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 76,
+     "text": "Carry a balance, and it gets worse. $2,000 of debt at 20% interest costs about $400 a year.",
+     "spoken": "Carry a balance, and it gets worse. Two thousand dollars of debt at twenty percent interest costs about four hundred dollars a year.",
+     "hero": "whip left: the interest in red",
+     "typed": "EXAMPLE · $2,000 AT 20% · INTEREST PAID $400",
+     "gap_after": 0.34
+    },
+    {
+     "id": 77,
+     "text": "The miles from that spending are worth about $20.",
+     "spoken": "The miles from that spending are worth about twenty dollars.",
+     "hero": "the miles in green beside it, twenty times smaller",
+     "typed": "MILES EARNED $20",
+     "gap_after": 0.5
+    },
+    {
+     "id": 78,
+     "text": "And remember who the airline's best customer really is. Every time you swipe, your bank pays the airline.",
+     "spoken": "And remember who the airline's best customer really is. Every time you swipe, your bank pays the airline.",
+     "hero": "whip left: the card-tap photo; a gold stream runs from the bank to the airline",
+     "typed": "YOU · YOUR BANK · THE AIRLINE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 79,
+     "text": "Airlines barely make money flying. They make it from miles, fees, front seats and freight.",
+     "spoken": "Airlines barely make money flying. They make it from miles, fees, front seats and freight.",
+     "hero": "the camera pulls back over the whole board; the gate signs light up one by one",
+     "typed": "MILES · FEES · FRONT SEATS · FREIGHT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 80,
+     "text": "Now you know where to look.",
+     "spoken": "Now you know where to look.",
+     "hero": "the composed final frame: six gates joined by the route line, the title over them",
+     "typed": "HOW AIRLINES REALLY MAKE MONEY",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L005_airlines (owner order 15 Dec 2026: no new research). Every number, date, quote, example and source is copied from pipeline/specs/L005_airlines.py; nothing was added. The old spec's constants and asserts are copied into films/L018_airlines/facts.py and were re-run on 2026-12-15 (all pass).",
+  "SOURCE COMMENTS OF THE OLD SPEC (verbatim): [I] IATA press release \"Middle East disruptions, high fuel prices halve airline industry profitability\" (7 June 2026) + IATA \"Industry Statistics\" fact sheet (updated 6/2026, next update 12/2026). 2025 = estimate, 2026 = forecast. Historical data subject to revision (2020 loss now $137.7B; IATA's Aug 2021 first count was $126.4B). [C] IATA Chart of the Week \"Profits and Margins to Shrink in 2026 - but Remain Positive\" (19 June 2026): \"the industry has never posted a net profit margin higher than 5%\". [B] US Bureau of Transportation Statistics release \"US Airlines gained $6.0 billion in 2025, a decrease over 2024\" (May 12, 2026): scheduled passenger airlines, systemwide. [D] Delta Air Lines December quarter and full-year 2025 results (Jan 13, 2026). [A] American Airlines Group 2025 Form 10-K (Feb 2026) + Q4/FY2025 earnings release (Jan 27, 2026). [U1] United Airlines Holdings Form 8-K (report date June 12, 2020, signed June 15, 2020): \"Multiplying MPH 2019 EBITDA by a factor of 12 equates to a MileagePlus valuation of approximately $21.9 billion.\" [U2] Exhibit 99.1 to that 8-K (MileagePlus investor presentation, June 15, 2020): \"$1.8 billion & 34% 2019 EBITDA and margin\"; \"~$5.3B cash flows from sales in 2019\"; \"Over 100 million total members\". [U3] United press release, July 2, 2020: $3.8B 6.50% MileagePlus senior secured notes + $3.0B term loan. [W] Berkshire Hathaway 2007 shareholder letter (published Feb 2008), verbatim from the PDF. Break-even load factor: IATA doesn't publish it in the public release/fact sheet, so the per-flight example is our own rough illustration from IATA's 2026 averages (said as such on screen).",
+  "CH1 [I]: 2026 forecast: revenue $1,165B ('$1.17 trillion'), expenses $1,117B, net profit $23.0B, net margin 23.0/1165 = 1.97% ('two percent'), 5,085M passengers, $4.5 net profit per passenger; revenue per passenger 1165e9/5085e6 = $229; 4.5/229 = 1.96% ('about two cents of every dollar'). Fuel 31.4% and labour 24.2% of costs (sum 55.6%, 'more than half'). Load factor 84% (record).",
+  "CH1 [C]: 'the industry has never posted a net profit margin higher than 5%' (IATA Chart of the Week, 19 June 2026).",
+  "CH1 per-flight ILLUSTRATION (ours, from IATA 2026 averages; labelled as illustration on screen): 180 seats x 84% = 151 passengers; 151 x $229.1 = $34,595 ('about $34,600'); 151 x $4.50 = $679.5 ('about $680'); 3 x $229.1 = $687 ('about $690') > $680 profit; break-even = 151 - 679.5/229.1 = 148.0 passengers = 82% of 180.",
+  "CH2 [I]: fuel bill 2025 $252B -> 2026 forecast $350B (+38.9%, 'nearly forty percent'); net profit 2025 estimate $45.0B -> 2026 forecast $23.0B (ratio 0.51, 'roughly in half'). Net result 2020 -$137.7B (-$77.4 per passenger), 2021 -$40.4B, 2022 -$3.5B: sum -$181.6B ('about $182 billion'). 2023 $40.5B + 2024 $37.7B + 2025 est. $45.0B + 2026 forecast $23.0B = $146.2B < $181.6B.",
+  "CH2 the four reasons (empty seats expire, fixed costs, rivals add seats, shocks hit everyone) are the old spec's own wording, kept as general explanation.",
+  "CH3 [A]: American Airlines 2025 net profit $111M; cash from co-branded card and other partners $6.2B (revenue, not profit); 6.2e9/111e6 = 55.9 ('about fifty-six times').",
+  "CH3 [D]: Delta 2025: American Express remuneration $8.2B; pre-tax income $6.185B ('six point two billion'); total revenue $63.364B; 8.2/63.364 = 12.9% ('about one in every eight dollars').",
+  "CH3 [U1][U2][U3]: United borrowed $3.8B notes + $3.0B term loan = $6.8B against MileagePlus (press release 2 July 2020). 8-K of June 2020: 'Multiplying MPH 2019 EBITDA by a factor of 12 equates to a MileagePlus valuation of approximately $21.9 billion.' 2019 EBITDA $1.8B, margin 34% (investor presentation, 15 June 2020). Industry EBITDAR margin 2019 18.2% [I] (a measure that flatters the airlines; noted on screen).",
+  "CH4 [B]: US scheduled passenger airlines 2025: baggage fees $7.4B, reservation change fees $1.1B, net profit after tax $6.0B (BTS, 12 May 2026). Fees are revenue, not profit (said and shown).",
+  "CH4 [I]: 2026 forecast: ancillary and other revenue $165B > cargo revenue $162B; passenger ticket revenue $839B; 839/(839+165+162) = 72.0%.",
+  "CH4 [D]: Delta ticket revenue: premium products $20.599B (2024) -> $22.097B (2025), +7.3%; main cabin $24.497B -> $23.391B, -4.5% ('fell five percent').",
+  "CH5 [W]: Berkshire Hathaway 2007 shareholder letter: 'the worst sort of business is one that grows rapidly, requires significant capital to engender the growth, and then earns little or no money. Think airlines.' and 'if a farsighted capitalist had been present at Kitty Hawk, he would have done his successors a huge favor by shooting Orville down.' US Air: preferred stock bought 1989; dividend stopped soon after; sold 1998 at a hefty gain; in the decade after the sale the airline went bankrupt twice. The two typeset pages are recreations (photos.json 'recreations') and show only these words.",
+  "CH6 EXAMPLES (hypothetical, labelled EXAMPLE on screen): $250 / 25,000 miles = 1.0 cent a mile; $250 / 35,000 = 0.71 cent ('about seven tenths of a cent'), a 28.6% loss ('almost thirty percent'); $95 fee / $0.01 = $9,500 of spending at 1 mile per $1; $2,000 x 20% = $400 interest vs 2,000 miles x 1 cent = $20.",
+  "DATE LABELS kept on screen: every IATA 2026 figure says '2026 FORECAST', 2025 industry figures '2025 ESTIMATE', airline figures '2025', BTS 'MAY 2026', United 'JUNE / JULY 2020' and '2019 EBITDA', Buffett '2007 LETTER', US Air '1989' / '1998'. Years the narrator does not say (to keep story time moving forward for the lint) are typed on screen instead.",
+  "CUT from the old spec (not used): the margin-by-year columns, the cost waterfall ($48B before interest and tax), the airline-trap flywheel, cargo history 2019-2021, 'first time since 2019', the spoken 'subscribe' line."
+ ]
+}

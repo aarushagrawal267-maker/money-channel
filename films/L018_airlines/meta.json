@@ -1,0 +1,105 @@
+{
+ "id": "L018_airlines",
+ "format": "long",
+ "speed": 1.05,
+ "lead": 0.4,
+ "tail": 4.6,
+ "remake_of": "L005_airlines",
+ "title": "How Airlines Really Make Money: $4.50 a Passenger",
+ "description": "The world's airlines are expected to earn about $4.50 of net profit per passenger in 2026, a 2% margin, and the industry has never had a net margin above 5%. So what actually pays? Credit card miles, bag fees, premium cabins and cargo. We break down the economics of flying, the 2020 losses, United's $21.9 billion loyalty program, Warren Buffett's airline warning, and what it means for your miles.\n\nThe per-flight example (180 seats, 84% full) and the miles/card examples are simple illustrations, not airline data. 2025 industry figures are IATA estimates; 2026 figures are IATA forecasts.\n\nSources:\n- IATA, industry outlook press release (7 June 2026): https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability/\n- IATA, Industry Statistics fact sheet (June 2026): https://www.iata.org/en/iata-repository/pressroom/fact-sheets/industry-statistics/\n- IATA, Chart of the Week, Profits and Margins to Shrink in 2026 (19 June 2026)\n- US Bureau of Transportation Statistics, US Airlines gained $6.0 billion in 2025 (May 12, 2026): https://www.bts.gov/newsroom\n- Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): https://ir.delta.com\n- American Airlines Group, 2025 Form 10-K and Q4 2025 earnings release (Jan 27, 2026): https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006201\n- United Airlines Holdings, Form 8-K and MileagePlus investor presentation (June 15, 2020): https://www.sec.gov/Archives/edgar/data/100517/000110465920073190/tm2022354d3_8k.htm\n- United, Completion of MileagePlus Senior Secured Notes Offering (July 2, 2020): https://united.mediaroom.com/2020-07-02-United-Announces-Completion-of-MileagePlus-Senior-Secured-Notes-Offering\n- Berkshire Hathaway 2007 shareholder letter: https://www.berkshirehathaway.com/letters/2007ltr.pdf\n\nFor education only. Not financial advice.\n\n#airlines #businessbreakdown #frequentflyer #creditcards #personalfinance",
+ "tags": [
+  "how airlines make money",
+  "airline business model",
+  "airline profits",
+  "airline miles",
+  "frequent flyer programs",
+  "credit card rewards",
+  "baggage fees",
+  "MileagePlus",
+  "Delta American Express",
+  "Warren Buffett airlines",
+  "business breakdown",
+  "economics explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo ganan dinero las aerolíneas: $4.50 por pasajero",
+   "summary": "Las aerolíneas del mundo ganarán unos 4,50 dólares por pasajero en 2026, un margen del 2 %. Entonces, ¿de dónde sale el dinero? Millas vendidas a bancos, tarifas de equipaje, cabinas premium y carga. Explicamos la economía de volar y qué significa para tus millas."
+  },
+  "pt": {
+   "title": "Como as aéreas realmente lucram: $4.50 por passageiro",
+   "summary": "As companhias aéreas do mundo devem lucrar cerca de US$ 4,50 por passageiro em 2026, uma margem de 2%. Então, de onde vem o dinheiro? Milhas vendidas a bancos, taxas de bagagem, cabines premium e carga. Explicamos a economia da aviação e o que isso significa para as suas milhas."
+  },
+  "hi": {
+   "title": "एयरलाइंस असल में पैसा कैसे कमाती हैं: $4.50 प्रति यात्री",
+   "summary": "2026 में दुनिया की एयरलाइंस को हर यात्री पर लगभग 4.50 डॉलर का ही मुनाफ़ा होने का अनुमान है, यानी सिर्फ़ 2% मार्जिन। तो पैसा कहाँ से आता है? बैंकों को बेचे गए माइल्स, बैगेज फ़ीस, प्रीमियम सीटें और कार्गो। इस वीडियो में उड़ान का अर्थशास्त्र और आपके माइल्स पर इसका असर।"
+  },
+  "id": {
+   "title": "Cara Maskapai Sebenarnya Cari Uang: $4.50 per Penumpang",
+   "summary": "Maskapai dunia diperkirakan hanya untung sekitar 4,50 dolar AS per penumpang pada 2026, margin 2%. Lalu dari mana uangnya? Mil yang dijual ke bank, biaya bagasi, kabin premium, dan kargo. Kami jelaskan ekonomi penerbangan dan artinya bagi mil Anda."
+  },
+  "de": {
+   "title": "Wie Airlines wirklich Geld verdienen: $4.50 pro Passagier",
+   "summary": "Die Airlines der Welt verdienen 2026 voraussichtlich nur rund 4,50 US-Dollar pro Passagier, eine Marge von 2 %. Woher kommt also das Geld? Meilen, die an Banken verkauft werden, Gepäckgebühren, Premium-Kabinen und Fracht. Wir erklären die Ökonomie des Fliegens und was sie für Ihre Meilen bedeutet."
+  },
+  "fr": {
+   "title": "Ce que gagnent vraiment les compagnies aériennes : $4.50 par passager",
+   "summary": "Les compagnies aériennes mondiales devraient gagner environ 4,50 dollars par passager en 2026, soit une marge de 2 %. D'où vient donc l'argent ? Des miles vendus aux banques, des frais de bagages, des cabines premium et du fret. Nous expliquons l'économie du transport aérien et ce que cela change pour vos miles."
+  }
+ },
+ "sources": [
+  "IATA, industry outlook press release (7 June 2026): https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability/",
+  "IATA, Industry Statistics fact sheet (June 2026): https://www.iata.org/en/iata-repository/pressroom/fact-sheets/industry-statistics/",
+  "IATA, Chart of the Week, Profits and Margins to Shrink in 2026 (19 June 2026)",
+  "US Bureau of Transportation Statistics, US Airlines gained $6.0 billion in 2025 (May 12, 2026): https://www.bts.gov/newsroom",
+  "Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): https://ir.delta.com",
+  "American Airlines Group, 2025 Form 10-K and Q4 2025 earnings release (Jan 27, 2026): https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006201",
+  "United Airlines Holdings, Form 8-K and MileagePlus investor presentation (June 15, 2020): https://www.sec.gov/Archives/edgar/data/100517/000110465920073190/tm2022354d3_8k.htm",
+  "United, Completion of MileagePlus Senior Secured Notes Offering (July 2, 2020): https://united.mediaroom.com/2020-07-02-United-Announces-Completion-of-MileagePlus-Senior-Secured-Notes-Offering",
+  "Berkshire Hathaway 2007 shareholder letter: https://www.berkshirehathaway.com/letters/2007ltr.pdf"
+ ],
+ "disclaimer": "Figures: IATA (2026 = forecast), US BTS, airline filings · education, not investment advice",
+ "thumbnail": {
+  "big": "3 SEATS",
+  "line": "From a loss",
+  "tag": "SO WHAT PAYS?",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/american_airlines_777_cabin.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "chapters": [
+  {
+   "title": "The $4.50 problem",
+   "line": 1
+  },
+  {
+   "title": "The brutal math",
+   "line": 6
+  },
+  {
+   "title": "Why it's so hard",
+   "line": 17
+  },
+  {
+   "title": "The miles machine",
+   "line": 30
+  },
+  {
+   "title": "Bags, seats & freight",
+   "line": 46
+  },
+  {
+   "title": "Buffett's warning",
+   "line": 57
+  },
+  {
+   "title": "What it means for you",
+   "line": 67
+  }
+ ]
+}

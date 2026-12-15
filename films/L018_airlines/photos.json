@@ -1,0 +1,118 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Economy cabin of an American Airlines 777, empty seats (the hook; the one-flight illustration)",
+   "kind": "photo",
+   "file": "P01_american_airlines_777_cabin.jpg",
+   "asset": "american_airlines_777_cabin",
+   "credit": "akasped",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/26736723@N00/11524472694",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Delta jets parked at the gate, Amsterdam Schiphol (why flying barely pays)",
+   "kind": "photo",
+   "file": "P02_delta_jets_at_gate_amsterdam.jpg",
+   "asset": "delta_jets_at_gate_amsterdam",
+   "credit": "KrzysztofTe Foto Blog",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/20849923@N00/4302796531",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "American Airlines 737 at the gate (American's 2025 figures)",
+   "kind": "photo",
+   "file": "P03_american_airlines_737_at_gate.jpg",
+   "asset": "american_airlines_737_at_gate",
+   "credit": "Grant Wickes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/52457073@N08/7417125618",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Delta Airbus A350 in flight (Delta / American Express figures)",
+   "kind": "photo",
+   "file": "P04_delta_a350_in_flight.jpg",
+   "asset": "delta_a350_in_flight",
+   "credit": "Colin Brown Photography",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/145232442@N02/44669134715",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Credit cards close up: Mastercard, Visa, American Express (the wallet; the miles machine)",
+   "kind": "photo",
+   "file": "P05_credit_cards_visa_mc_amex.jpg",
+   "asset": "credit_cards_visa_mc_amex",
+   "credit": "unknown",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6113340/photo-image-public-domain-free-finance",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Suitcases at an airport baggage claim (the suitcase; baggage fees)",
+   "kind": "photo",
+   "file": "P06_airport_baggage_claim_suitcases.jpg",
+   "asset": "airport_baggage_claim_suitcases",
+   "credit": "ToastyKen",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24226200@N00/2619866851",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "A first class cabin (British Airways), used generically for premium cabins, not as Delta's",
+   "kind": "photo",
+   "file": "P07_premium_cabin_first_class.jpg",
+   "asset": "premium_cabin_first_class",
+   "credit": "Tips For Travellers",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8327374@N02/6041663099",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "Warren Buffett, 2010 (cropped from a photo with a student visitor)",
+   "kind": "photo",
+   "file": "P08_warren_buffett_2010_cropped.jpg",
+   "asset": "warren_buffett_2010_cropped",
+   "credit": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9887729@N03/4395161160",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "A hand tapping a credit card on a payment terminal (every time you swipe)",
+   "kind": "photo",
+   "file": "P09_credit_card_tap_terminal_hand.jpg",
+   "asset": "credit_card_tap_terminal_hand",
+   "credit": "unknown",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "R1: United Airlines Holdings Form 8-K (June 15, 2020) page, typeset in code (PaperDoc). Shows only the header and this real sentence: 'Multiplying MPH 2019 EBITDA by a factor of 12 equates to a MileagePlus valuation of approximately $21.9 billion.' Body rows are grey bars. Chapter 3. Source: https://www.sec.gov/Archives/edgar/data/100517/000110465920073190/tm2022354d3_8k.htm",
+  "R2: Berkshire Hathaway 2007 shareholder letter page, typeset in code (PaperDoc). Shows only: 'the worst sort of business is one that grows rapidly, requires significant capital to engender the growth, and then earns little or no money. Think airlines.' Chapter 5. Source: https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+  "R3: Second page of the same letter, typeset in code (PaperDoc). Shows only: 'if a farsighted capitalist had been present at Kitty Hawk, he would have done his successors a huge favor by shooting Orville down.' Chapter 5. Source: https://www.berkshirehathaway.com/letters/2007ltr.pdf"
+ ]
+}
