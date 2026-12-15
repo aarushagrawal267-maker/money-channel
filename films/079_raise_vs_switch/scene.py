@@ -99,6 +99,7 @@ class GapFill(Item):
         edge = b.left() + b.width() * u
         c.save(); c.clipRect(skia.Rect.MakeLTRB(b.left() - 10, b.top() - 10, edge, b.bottom() + 10), skia.ClipOp.kIntersect, True)
         c.drawPath(self.p, paint(self.rgb, self.alpha * a))
+        c.clipPath(self.p, skia.ClipOp.kIntersect, True)
         hp = paint(self.rgb, 0.22 * a, stroke=10)                               # fine hatching: reads as an area, not a third series
         x = b.left() - b.height()
         while x < b.right():
@@ -114,12 +115,13 @@ class Ping(Item):
     """A dot that pops on a chart point with a ring that spreads out, and a small label beside it."""
     z = 60
 
-    def __init__(self, x, y, t_in, r=52, rgb=GREEN, label=None, size=170, dx=45, dy=185, t_out=None, sfx=True, gain=0.55):
+    def __init__(self, x, y, t_in, r=52, rgb=GREEN, label=None, size=170, dx=45, dy=185, align="left", t_out=None, sfx=True, gain=0.55):
         super().__init__(t_in, t_out, None, sfx)
         self.x, self.y, self.r, self.rgb, self.label, self.size, self.dx, self.dy, self.gain = x, y, r, rgb, label, size, dx, dy, gain
+        self.align = align
 
     def bounds(self, res):
-        return skia.Rect.MakeLTRB(self.x - 500, self.y - 500, self.x + 900, self.y + 500)
+        return skia.Rect.MakeLTRB(self.x - 900, self.y - 500, self.x + 900, self.y + 700)
 
     def cues(self):
         return [("pop", self.t_in, self.gain, {})]
@@ -135,7 +137,7 @@ class Ping(Item):
         c.drawCircle(self.x, self.y, self.r * k, paint(self.rgb, a))
         c.drawCircle(self.x, self.y, self.r * 0.42 * k, paint((12, 12, 12), a))
         if self.label:
-            put(c, res, self.label, self.x + self.dx, self.y + self.dy, self.size, self.rgb, a * ramp(t, self.t_in + 0.05, 0.2), "cond", 0.04, "left")
+            put(c, res, self.label, self.x + self.dx, self.y + self.dy, self.size, self.rgb, a * ramp(t, self.t_in + 0.05, 0.2), "cond", 0.04, self.align)
 
 
 class ShrinkBar(Item):
@@ -217,6 +219,7 @@ def build_film(doc):
     film = Film(doc.duration, fps=30, look=LOOK)
     S = kit.use_look(LOOK)
     film.look["grain"] = 0.02
+    film.look["vignette"] = 0.55                                                # the hook's type reaches the frame's corners
     add, cue = film.add, film.cue
     cam = Cam(film, "short")
     add(CaptionBand(film))
@@ -229,37 +232,41 @@ def build_film(doc):
               kicker="THE 10-YEAR PRICE OF STAYING: ABOUT",
               payoff=dict(value=round(GAP, -3), prefix="$"),
               source="EXAMPLE RAISES ONLY  ·  3% A YEAR VS 10% PER SWITCH", cam=cam)
+    film.focus_keys[-1] = (0.0, X1, hk.cy - 500, 5400, 0.28)                    # frame 0: the whole block lit, question included
     ny = hk.payoff_y - 430                                                      # the middle of the big number
     t62 = W(1, "sixty")
     add(PenMark("ellipse", X1, ny, 3260, 1150, t_in=t62 + 0.1, dur=0.6, width=28, seed=8, rot=-1.5, rgb=GOLD))
     cue("boom", t62 + 0.1, 0.4)
     ks = hk.kicker._size(res)                                                   # underline "10-YEAR" as the voice says "ten years"
     kw = text_width(res, hk.kicker.text, ks, "cond", 0.04)
-    k0, k1 = (text_width(res, s, ks, "cond", 0.04) for s in ("THE ", "THE 10-YEAR"))
+    k0, k1, k2, k3 = (text_width(res, s, ks, "cond", 0.04) for s in ("THE ", "THE 10-YEAR", "THE 10-YEAR ", "THE 10-YEAR PRICE OF STAYING"))
+    add(PenMark("underline", X1 - kw / 2 + (k2 + k3) / 2, hk.kicker.y + ks * 0.22, k3 - k2, 30, t_in=W(1, "staying") - 0.05, dur=0.4,
+                width=22, seed=3, rgb=GOLD))
     add(PenMark("underline", X1 - kw / 2 + (k0 + k1) / 2, hk.kicker.y + ks * 0.22, k1 - k0, 30, t_in=W(1, "ten") - 0.05, dur=0.35,
                 width=22, seed=5, rgb=GOLD))
     B0 = hk.bottom + 1200                                                       # top of the example cluster
     add(Flow([(X1, hk.bottom + 110), (X1, B0 - 70)], L(2) - 0.05, dur=0.55, **link))
 
-    cam(W(1, "staying") - 0.1, X1, hk.cy - 550, hk.zoom * 0.95, -0.3, radius=4200, strength=0.35, at=0.30)
-    cam(t62 + 0.5, X1 + 40, ny - 150, 0.97, 0.3, radius=2700)                   # push in on the number
-    cam(W(1, "ten") + 0.5, X1 + 60, ny - 100, 1.0, 0.5, radius=2600)
-    cam(L(2) + 0.1, X1 + 60, ny - 40, 1.0, 0.4, radius=2600)
+    cam(W(1, "staying") - 0.1, X1, hk.cy - 550, hk.zoom * 0.95, -0.3, radius=5000, strength=0.3, at=0.30)
+    cam(t62 + 0.5, X1 + 40, ny - 150, 0.97, 0.3, radius=2900, at=0.39)          # push in on the number
+    cam(W(1, "ten") + 0.5, X1 + 60, ny - 100, 1.0, 0.5, radius=2800, at=0.39)
+    cam(L(2) + 0.1, X1 + 60, ny - 40, 1.0, 0.4, radius=2800, at=0.39)
 
     # ============================================================ B  3-5  the example
     add(Txt("EXAMPLE: YEAR-1 SALARY", X1, B0 + 250, 240, W(2, "math") - 0.1, rgb=S.mute, track=0.08))
-    add(Num(X1, B0 + 1150, 820, START, W(3, "sixty") - 0.05, dur=0.5, prefix="$", start=START - 9000, hit=0.4))
+    add(Num(X1, B0 + 1150, 820, START, W(3, "sixty") - 0.05, dur=0.01, prefix="$", hit=0.4,
+            spin_from=L(3) - 0.4))                                             # "$??,???" until the voice says it
     cy = B0 + 2700; cw, ch = 1620, 1900
     xs, xl = X1 - 870, X1 + 870                                                 # Sara's card, Leo's card
     add(Tag("SARA", xs, cy - ch / 2 - 190, 300, W(3, "Two") - 0.05, rot=-1.0, rgb=STAYC))
     add(Tag("LEO", xl, cy - ch / 2 - 190, 300, W(3, "people") - 0.05, rot=1.0, rgb=GREEN))
     for x, t0, rgb in ((xs, L(4) - 0.1, STAYC), (xl, L(5) - 0.1, GREEN)):
-        add(Card(x, cy, cw, ch, t0, rgb=S.panel, accent=rgb, radius=44))
+        add(Card(x, cy, cw, ch, t0, rgb=(36, 36, 40), accent=rgb, radius=44))
     add(Txt("STAYS PUT", xs, cy - 400, 240, L(4) + 0.1, rgb=S.mute, track=0.07))
-    add(Num(xs + 20, cy + 350, 740, STAY_RAISE * 100, W(4, "three") - 0.05, dur=0.3, prefix="+", suffix="%", rgb=STAYC, max_w=cw * 0.8))
+    add(Num(xs + 20, cy + 350, 740, STAY_RAISE * 100, W(4, "three") - 0.05, dur=0.01, prefix="+", suffix="%", rgb=STAYC, max_w=cw * 0.8))
     add(Txt("EVERY YEAR", xs, cy + 720, 240, W(4, "year") - 0.1, track=0.06))
     add(Txt("CHANGES JOBS", xl, cy - 400, 240, L(5) + 0.1, rgb=S.mute, track=0.07))
-    add(Num(xl + 20, cy + 350, 740, SWITCH_RAISE * 100, W(5, "ten") - 0.05, dur=0.3, prefix="+", suffix="%", rgb=GREEN, max_w=cw * 0.8, hit=0.3))
+    add(Num(xl + 20, cy + 350, 740, SWITCH_RAISE * 100, W(5, "ten") - 0.05, dur=0.01, prefix="+", suffix="%", rgb=GREEN, max_w=cw * 0.8, hit=0.3))
     add(Txt("EVERY 3 YEARS", xl, cy + 720, 240, W(5, "every") - 0.05, track=0.06))
     ty = cy + ch / 2 + 640
     add(Timeline(X1, ty, 2800, [
@@ -275,14 +282,14 @@ def build_film(doc):
     cam(L(4) + 0.4, X1 - 230, cy - 250, 0.96, 0.3, radius=2500, light=(xs, cy))             # 4 Sara
     cam(E(4) + 0.1, X1 - 200, cy - 200, 0.97, 0.4, radius=2500, light=(xs, cy))
     cam(L(5) + 0.4, X1 + 230, cy - 200, 0.96, -0.2, radius=2500, light=(xl, cy))            # 5 Leo
-    cam(W(5, "every") + 0.45, X1 + 60, cy + 450, 0.9, -0.3, radius=3100, light=(X1 + 300, cy + 700))   # ... and his switches
-    cam(E(5) + 0.05, X1 + 60, cy + 500, 0.9, -0.2, radius=3100, light=(X1 + 300, cy + 700))
+    cam(W(5, "every") + 0.45, X1 + 60, cy + 340, 0.9, -0.3, radius=3100, light=(X1 + 300, cy + 700))   # ... and his switches
+    cam(E(5) + 0.05, X1 + 60, cy + 370, 0.9, -0.2, radius=3100, light=(X1 + 300, cy + 700))
 
     # ============================================================ C  6-7  the salary chart
-    CB, CH, CWD = BOT - 520, 2900, 2900                                          # plot bottom, height, width
+    CB, CH, CWD = BOT - 520, 3400, 2900                                          # plot bottom, height, width
     cx0, cyc = X2 + 250, CB - CH / 2
     sx, sv = steps(STAY); mx, mv = steps(MOVE)
-    add(Flow([(X1 + 1780, cyc), (X2 - 1830, cyc)], E(5) - 0.1, dur=0.5, **link))
+    add(Flow([(X1 + 1900, cyc), (X2 - 2050, cyc)], E(5) - 0.1, dur=0.5, **link))
     add(Txt("SALARY, YEAR 1 TO YEAR 10", X2, CB - CH - 250, 240, L(6) - 0.15, rgb=S.mute, track=0.08))
     t_sara, d_sara = L(6) + 0.15, 1.35
     t_leo, d_leo = W(6, "thousand") + 0.25, W(6, "ninety") - W(6, "thousand") - 0.3
@@ -295,76 +302,78 @@ def build_film(doc):
     leo_pts = [chart.point(1, i) for i in range(len(mv))]
     for k, yr in enumerate(SWITCH_YEARS):                                       # a ping on each riser: +10%, +10%, +10%
         i = 2 * (yr - 1)
-        px, py = leo_pts[i]
-        add(Ping(px, py, reach_time(leo_pts, i, t_leo, d_leo), label=f"+{SWITCH_RAISE:.0%}", size=165 if k == 0 else 180,
-                 dy=185 if k == 0 else 205))
+        (px, py), (_, py0) = leo_pts[i], leo_pts[i - 1]                         # the top and the foot of the riser
+        add(Ping(px, py, reach_time(leo_pts, i, t_leo, d_leo), label=f"+{SWITCH_RAISE:.0%}", size=185, dx=-70,
+                 dy=(py0 - py) / 2 + 66, align="right"))
     ys10, ym10 = chart.y_of(S10 / 1e3), chart.y_of(M10 / 1e3)
-    add(Num(RX, ys10 + 600, 330, S10 / 1e3, W(6, "seventy") - 0.05, dur=0.6, start=START / 1e3, rgb=STAYC, align="right",
+    add(Num(RX, ys10 + 800, 330, S10 / 1e3, W(6, "seventy") - 0.05, dur=0.6, start=START / 1e3, rgb=STAYC, align="right",
             fmt=lambda v: f"SARA ${v:.0f}K"))
-    add(Num(RX, ym10 - 150, 380, M10 / 1e3, W(6, "ninety") - 0.05, dur=0.7, start=START / 1e3, rgb=GREEN, align="right",
+    add(Num(RX, ym10 - 170, 350, M10 / 1e3, W(6, "ninety") - 0.05, dur=0.7, start=START / 1e3, rgb=GREEN, align="right",
             fmt=lambda v: f"LEO ${v:.0f}K", hit=0.35))
-    gx, gy = X2 - 360, CB - CH + 880                                            # the empty upper left of the plot
+    gx, gy = X2 - 420, CB - CH + 1010                                            # the empty upper left of the plot
     t_gap = W(7, "sixty") - 0.05
     add(GapFill(chart, 0, 1, L(7) + 0.1, dur=max(0.8, t_gap + 0.5 - L(7))))
-    add(Num(gx, gy, 760, GAP / 1e3, t_gap, dur=0.7, rgb=GOLD, fmt=lambda v: f"+${v:.0f}K", max_w=1450, hit=0.5))
-    add(Txt("EXTRA PAY, ALL 10 YEARS", gx, gy + 290, 200, t_gap + 0.45, track=0.06, max_w=1450))
-    add(PenMark("underline", gx, gy + 70, 1300, 34, t_in=W(7, "more") - 0.1, dur=0.35, width=24, seed=4, rgb=GOLD))
+    add(Num(gx, gy, 860, GAP / 1e3, t_gap, dur=0.7, rgb=GOLD, fmt=lambda v: f"+${v:.0f}K", max_w=1400, hit=0.5))
+    add(Txt("EXTRA PAY, ALL 10 YEARS", gx, gy + 330, 210, t_gap + 0.45, track=0.06, max_w=1400))
+    add(PenMark("underline", gx, gy + 80, 1300, 34, t_in=W(7, "more") - 0.1, dur=0.35, width=24, seed=4, rgb=GOLD))
 
-    cam(L(6) + 0.3, X2 + 60, cyc - 150, 0.9, 0.3, radius=3200, strength=0.4)                # 6 the chart draws
-    cam(W(6, "seventy") + 0.3, X2 + 180, cyc - 100, 0.94, 0.1, radius=3000, strength=0.4)
-    cam(t_leo + d_leo * 0.5, X2 + 200, cyc - 250, 0.94, -0.2, radius=3000, strength=0.4)    # Leo's stairs climb
-    cam(W(6, "ninety") + 0.45, X2 + 760, cyc - 420, 1.12, -0.4, radius=2300)                # the two ends
-    cam(E(6) + 0.1, X2 + 780, cyc - 400, 1.14, -0.3, radius=2300)
-    cam(L(7) + 0.45, X2 + 120, cyc - 250, 0.93, 0.1, radius=3000, strength=0.4)             # 7 the gap fills
-    cam(t_gap + 0.5, X2 - 60, cyc - 420, 1.0, 0.3, radius=2600, light=(gx, gy - 200))
-    cam(E(7) + 0.05, X2 - 60, cyc - 400, 1.01, 0.3, radius=2600, light=(gx, gy - 200))
+    cbx, cby, cbw, cbh = X2 - 70, (CB - CH - 500 + BOT) / 2, 3400, CH + 1020           # the whole chart as one block
+    cam.block(L(6) + 0.3, cbx, cby, cbw, cbh, 0.3, zoom=0.88)                               # 6 the chart draws
+    cam.block(W(6, "seventy") + 0.3, cbx, cby, cbw, cbh, 0.1, zoom=0.905)
+    cam.block(t_leo + d_leo * 0.55, cbx, cby, cbw, cbh, -0.2, zoom=0.92)                    # Leo's stairs climb
+    ex_, ey_ = RX - 520, CB - CH + 1300                                                     # the two line ends, close
+    cam(W(6, "ninety") + 0.5, ex_, ey_, 1.33, -0.5, radius=1900, at=0.27, ax=0.46)
+    cam(E(6) + 0.1, ex_ + 20, ey_, 1.35, -0.4, radius=1900, at=0.27, ax=0.46)
+    cam.block(L(7) + 0.5, cbx, cby, cbw, cbh, 0.1, zoom=0.9)                                # 7 the gap fills
+    cam.block(t_gap + 0.5, cbx, cby, cbw, cbh, 0.3, zoom=0.93)
+    cam.block(E(7) + 0.05, cbx, cby, cbw, cbh, 0.3, zoom=0.94)
 
     # ============================================================ D  8-10  the catch: real US pay growth
-    BASE = TOP + 3650
-    add(Flow([(X2, CB - CH - 520), (X2, BASE + 1000)], L(8) - 0.25, dur=0.55, **link))
+    BASE = TOP + 4250
+    add(Flow([(X2, CB - CH - 580), (X2, TOP + 5560)], L(8) - 0.25, dur=0.55, **link))
     cue("riser", L(8) - 1.0, 0.35, dur=1.0)
     add(Tag("THE CATCH", X2, TOP + 50, 340, L(8) + 0.2, rot=-1.2, rgb=GOLD))
-    add(Txt("REAL US PAY GROWTH, PER YEAR", X2, TOP + 870, 240, W(8, "real") + 0.15, track=0.07, max_w=3300))
+    add(Txt("REAL US PAY GROWTH, PER YEAR", X2, TOP + 880, 240, W(8, "real") + 0.15, track=0.07, max_w=3300))
+    add(Txt("ATLANTA FED WAGE GROWTH TRACKER", X2, TOP + 1190, 190, W(9, "US") - 0.05, rgb=S.mute, track=0.07))
+    add(Txt("MEDIAN  ·  3-MONTH AVERAGE  ·  DATA TO SEPT 2026", X2, TOP + 1420, 165, W(9, "US") + 0.2, rgb=S.mute, track=0.06))
     t_sw, t_st = W(9, "four") - 0.1, W(10, "three") - 0.1
     bars = add(Bars(X2, BASE, [
-        dict(label="JOB STAYERS", value=REAL_STAYER * 100, rgb=STAYC, t=t_st, dur=0.7, t_label=L(8) + 0.75),
-        dict(label="JOB SWITCHERS", value=REAL_SWITCHER * 100, rgb=GREEN, t=t_sw, dur=0.95, t_label=L(8) + 0.85),
-    ], height=1900, bar_w=860, pitch=1400, t_in=L(8) + 0.6, fmt="{:.1f}%", value_size=460, label_size=250))
-    add(Txt("ATLANTA FED WAGE GROWTH TRACKER", X2, BASE + 620, 190, W(9, "US") - 0.05, rgb=S.mute, track=0.07))
-    add(Txt("MEDIAN  ·  3-MONTH AVERAGE  ·  DATA TO SEPT 2026", X2, BASE + 850, 165, W(9, "US") + 0.2, rgb=S.mute, track=0.06))
-    add(PenMark("underline", bars.bar_x(1), BASE + 400, 1250, 30, t_in=W(9, "switchers"), dur=0.35, width=22, seed=6, rgb=GREEN))
+        dict(label="JOB STAYERS", value=REAL_STAYER * 100, rgb=STAYC, t=t_st, dur=0.7, t_label=W(9, "switchers") - 0.2),
+        dict(label="JOB SWITCHERS", value=REAL_SWITCHER * 100, rgb=GREEN, t=t_sw, dur=0.95, t_label=W(9, "switchers") - 0.1),
+    ], height=1900, bar_w=860, pitch=1400, t_in=W(9, "switchers") - 0.3, fmt="{:.1f}%", value_size=460, label_size=250))
+    add(PenMark("underline", bars.bar_x(1), BASE + 400, 1250, 30, t_in=W(9, "switchers") + 0.1, dur=0.35, width=22, seed=6, rgb=GREEN))
     add(PenMark("underline", bars.bar_x(0), BASE + 400, 1080, 30, t_in=W(10, "stayers"), dur=0.35, width=22, seed=9, rgb=STAYC))
     cue("impact", t_sw + 0.9, 0.3)
 
-    cam(L(8) + 0.6, X2, BASE - 1500, 0.88, -0.3, radius=3300, strength=0.4)                 # 8 the catch
-    cam(E(8) + 0.1, X2, BASE - 1450, 0.89, -0.2, radius=3300, strength=0.4)
-    cam(W(9, "US") + 0.5, X2 + 60, BASE - 900, 0.9, 0.1, radius=3100, strength=0.4)         # 9 the source, then the bar
-    cam(t_sw + 0.7, X2 + 420, BASE - 1450, 1.0, 0.4, radius=2500, light=(bars.bar_x(1), BASE - 1100))
-    cam(E(9) + 0.05, X2 + 420, BASE - 1420, 1.01, 0.4, radius=2500, light=(bars.bar_x(1), BASE - 1100))
-    cam(t_st + 0.55, X2 - 240, BASE - 1250, 0.98, -0.2, radius=2700, light=(bars.bar_x(0), BASE - 900))   # 10 stayers
-    cam(E(10) + 0.1, X2 - 60, BASE - 1250, 0.93, -0.3, radius=3100, strength=0.4)
+    cam(L(8) + 0.6, X2, TOP + 700, 1.06, -0.4, radius=2300)                                 # 8 the catch, close
+    cam(E(8) + 0.1, X2, TOP + 760, 1.08, -0.3, radius=2300)
+    cam(W(9, "US") + 0.45, X2, TOP + 900, 1.08, 0.1, radius=2300)                           # 9 the source
+    cam(W(9, "switchers") + 0.55, X2, TOP + 2640, 0.845, 0.2, radius=3400, strength=0.4, light=(X2, TOP + 3000))   # down to the bars
+    cam(t_sw + 0.8, X2 + 30, TOP + 2650, 0.855, 0.4, radius=3200, strength=0.45, light=(bars.bar_x(1), BASE - 1100))
+    cam(E(9) + 0.05, X2 + 30, TOP + 2660, 0.86, 0.4, radius=3200, strength=0.45, light=(bars.bar_x(1), BASE - 1100))
+    cam(t_st + 0.55, X2 - 30, TOP + 2670, 0.865, -0.2, radius=3200, strength=0.45, light=(bars.bar_x(0), BASE - 900))   # 10 stayers
+    cam(E(10) + 0.1, X2, TOP + 2680, 0.87, -0.3, radius=3400, strength=0.4, light=(X2, TOP + 3000))
 
     # ============================================================ E  11  the lead shrinks
-    EY = TOP + 1370                                                             # top of the lead bar
-    ex0 = X3 - 1650
-    add(Flow([(X2 + 1780, EY - 200), (X3 - 1790, EY - 200)], L(11) - 0.2, dur=0.5, **link))
+    EY = TOP + 1500                                                             # top of the lead bar
+    ex0, ew = X3 - 1550, 3100
+    add(Flow([(X2 + 1900, EY - 300), (X3 - 2250, EY - 300)], L(11) - 0.2, dur=0.5, **link))
     add(Txt("LEO'S 10-YEAR LEAD", ex0, TOP + 270, 250, L(11) + 0.15, rgb=S.mute, align="left", track=0.08))
     t_shr = W(11, "shrinks") - 0.05
-    sb = add(ShrinkBar(ex0, EY, 3300, 400, GAP / 1e3, REAL_GAP / 1e3, L(11) + 0.2, t_shr, dur=max(0.8, W(11, "eleven") + 0.15 - t_shr),
-                       ghost_label=f"${GAP / 1e3:.0f}K AT THE EXAMPLE RAISES"))
-    add(Txt(f"SAME EXAMPLE AT {REAL_SWITCHER:.1%} AND {REAL_STAYER:.1%}", ex0, EY + 770, 200, W(11, "eleven") + 0.3, rgb=S.mute, align="left",
-            track=0.06, max_w=3300))
-    add(PenMark("ellipse", ex0 + 760, EY - 440, 1900, 900, t_in=W(11, "eleven") + 0.35, dur=0.5, width=24, seed=12, rot=-2, rgb=GOLD))
+    add(ShrinkBar(ex0, EY, ew, 440, GAP / 1e3, REAL_GAP / 1e3, L(11) + 0.2, t_shr, dur=max(0.8, W(11, "eleven") + 0.15 - t_shr),
+                  num_size=1000, ghost_label=f"${GAP / 1e3:.0f}K AT THE EXAMPLE RAISES"))
+    add(Txt(f"SAME EXAMPLE AT {REAL_SWITCHER:.1%} AND {REAL_STAYER:.1%}", ex0, EY + 830, 200, W(11, "eleven") + 0.3, rgb=S.mute, align="left",
+            track=0.06, max_w=ew))
     cue("impact", W(11, "eleven") + 0.15, 0.4)
 
-    cam(L(11) + 0.5, X3, EY - 300, 0.9, 0.2, radius=3000, strength=0.4)                     # 11 the full bar
-    cam(t_shr + 0.1, X3 - 20, EY - 280, 0.91, 0.1, radius=3000, strength=0.4)
-    cam(W(11, "eleven") + 0.5, X3 - 420, EY - 330, 1.04, -0.3, radius=2400, light=(ex0 + 700, EY - 300))   # what is left
-    cam(E(11) + 0.1, X3 - 420, EY - 310, 1.05, -0.3, radius=2400, light=(ex0 + 700, EY - 300))
+    cam(L(11) + 0.5, X3, EY - 250, 0.9, 0.2, radius=3000, strength=0.4)                     # 11 the full bar
+    cam(t_shr + 0.1, X3, EY - 230, 0.91, 0.1, radius=3000, strength=0.4)
+    cam(W(11, "eleven") + 0.5, X3 - 60, EY - 300, 0.97, -0.3, radius=2500, light=(ex0 + 700, EY - 300))   # what is left
+    cam(E(11) + 0.1, X3 - 60, EY - 280, 0.98, -0.3, radius=2500, light=(ex0 + 700, EY - 300))
 
     # ============================================================ F  12  the other side
     FY = TOP + 4650                                                             # centre of the photo
-    add(Flow([(X3, EY + 950), (X3, FY - 1420)], L(12) - 0.2, dur=0.45, **link))
+    add(Flow([(X3, EY + 1010), (X3, FY - 1450)], L(12) - 0.2, dur=0.45, **link))
     add(Txt("THE OTHER SIDE", X3, FY - 1100, 250, L(12) + 0.05, rgb=S.mute, track=0.1))
     pr = add(Print("P02", X3, FY, 3200, rot=0.8, t_in=L(12) + 0.1, pin=False, border=0.02))
     costs = (("NEW-JOB RISK", X3 - 620, FY + 640, -2.0, W(12, "risk") - 0.05),
@@ -373,12 +382,12 @@ def build_film(doc):
     for text, x, y, rot, t0 in costs:
         add(Tag(text, x, y, 310, t0, rot=rot, rgb=RED))
         cue("impact", t0, 0.22)
-    add(Shade(X3 - 2100, TOP - 300, X3 + 2100, EY + 900, L(12) + 0.2, t_back, 0.8))          # the lead bar steps back
+    add(Shade(X3 - 2100, TOP - 300, X3 + 2100, EY + 960, L(12) + 0.2, t_back, 0.8))          # the lead bar steps back
 
-    cam(L(12) + 0.5, X3, FY - 100, 0.9, -0.2, radius=3000, strength=0.4)                    # 12 the office
-    cam(W(12, "risk") + 0.35, X3 - 60, FY + 350, 0.95, 0.2, radius=2700)
-    cam(W(12, "benefits") + 0.4, X3, FY + 620, 0.96, -0.1, radius=2700)
-    cam(E(12) + 0.1, X3, FY + 640, 0.96, -0.2, radius=2700)
+    cam(L(12) + 0.5, X3, FY + 450, 0.9, -0.2, radius=3200, strength=0.4)                    # 12 the office
+    cam(W(12, "risk") + 0.35, X3 - 40, FY + 520, 0.92, 0.2, radius=3000, strength=0.42)
+    cam(W(12, "benefits") + 0.4, X3, FY + 620, 0.94, -0.1, radius=2900, strength=0.42)
+    cam(E(12) + 0.1, X3, FY + 640, 0.94, -0.2, radius=2900, strength=0.42)
 
     # ============================================================ G  13  the lesson
     n2y = BOT - 470; n1y = n2y - 1620
@@ -390,9 +399,9 @@ def build_film(doc):
                   label_size=260, gain=0.3))
     add(Shade(X3 - 2100, FY - 1500, X3 + 2100, FY + 2000, L(13) + 0.2, t_back, 0.8))         # the costs step back
 
-    cam(L(13) + 0.5, X3, n1y - 150, 0.92, 0.2, radius=2800)                                 # 13 ask
-    cam(W(13, "move") + 0.4, X3 + 40, n1y + 600, 0.9, -0.2, radius=3000, strength=0.42)     # ... then move
-    cam(E(13) + 0.05, X3 + 40, n1y + 640, 0.9, -0.2, radius=3000, strength=0.42)
+    cam(L(13) + 0.5, X3, n1y + 420, 0.92, 0.2, radius=2900, light=(X3, n1y - 100))          # 13 ask
+    cam(W(13, "move") + 0.4, X3 + 40, n1y + 640, 0.9, -0.2, radius=3100, strength=0.42, light=(X3, n1y + 700))   # ... then move
+    cam(E(13) + 0.05, X3 + 40, n1y + 670, 0.9, -0.2, radius=3100, strength=0.42, light=(X3, n1y + 700))
 
     # ============================================================ 14  the whole board; the light back on the $62,000
     end_card(film, doc, "ASK FOR A RAISE OR SWITCH JOBS?", (X1 - 1800, TOP, X3 + 1800, BOT), t_move=E(14) + 0.2,

@@ -25,9 +25,9 @@ import skia
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "_kit"))    # films/_kit
 import kit                                                                       # noqa: E402
-from kit import GOLD, GREEN, NAVY, RED, Cam, CaptionBand, Num, Shade, SplitBar, Tag, Timing, Txt, end_card, hook  # noqa: E402
+from kit import GOLD, GREEN, NAVY, RED, Cam, CaptionBand, Num, SplitBar, Tag, Timing, Txt, end_card, hook  # noqa: E402
 from engine import (BigText, Film, Item, PenMark, Print, Stamp, clamp, draw_text, ease_in_out, ease_out_back,  # noqa: E402
-                    ease_out_cubic, paint, ramp)
+                    ease_out_cubic, paint, ramp, tile_image)
 
 # ------------------------------------------------------------------ facts: copied from pipeline/specs/037_credit_score.py
 FACTORS = {"Payment history": 35, "Amounts owed": 30, "Length of history": 15, "New credit": 10, "Credit mix": 10}
@@ -47,7 +47,7 @@ LOOK = "blueprint"
 XL, XR = -2350, 2350                              # column centres
 COLW = 3400
 TOP = -6000                                       # top of the hook and of the tower
-K = 125.0                                         # tower: world px per percentage point (100 % = 12,500 px)
+K = 130.0                                         # tower: world px per percentage point (100 % = 13,000 px)
 TW_X, TW_W = 1025, 750                            # tower centre x and width (left edge of the right column)
 CL, CR = 1640, 3900                               # the detail column beside the tower
 CX, CW = (CL + CR) / 2, CR - CL
@@ -154,12 +154,37 @@ class ScoreTower(Item):
             c.restore()
 
 
+class Veil(Item):
+    """Lets an old cluster sink back into the board: the board's own texture is drawn over a world
+    rectangle (same world-anchored tiles, so the grid carries on unbroken and no dark patch shows, which
+    a dim-coloured Shade leaves on a light or blue board). t_out lifts it for the final pull-back."""
+    z = 90
+
+    def __init__(self, film, x0, y0, x1, y1, t_in, t_out=None, strength=0.9, dur=0.5):
+        super().__init__(t_in, t_out, None, False)
+        self.board, self.strength, self.dur = film.board, strength, dur
+        self.rect = skia.Rect.MakeLTRB(min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+
+    def bounds(self, res):
+        return self.rect
+
+    def draw(self, c, res, t):
+        a = ease_in_out(ramp(t, self.t_in, self.dur)) * self.fade(t) * self.strength
+        r = skia.Rect.MakeLTRB(max(self.rect.left(), res.view.left()), max(self.rect.top(), res.view.top()),
+                               min(self.rect.right(), res.view.right()), min(self.rect.bottom(), res.view.bottom()))
+        if a <= 0 or r.width() <= 0 or r.height() <= 0:
+            return
+        c.saveLayerAlpha(r, int(255 * clamp(a)))
+        tile_image(c, res.image(self.board.texture, 1024), r, self.board.tile)
+        c.restore()
+
+
 class CardFan(Item):
     """A row of blank payment cards (drawn, generic) that fans out one by one. The first `keep` cards stay
     bright with an accent edge; the others step back at t_dim (when the pen strikes them out)."""
     z = 22
 
-    def __init__(self, x, y, times, card_w=760, pitch=640, spread=7.0, keep=1, t_dim=None, st=None, t_out=None, sfx=True):
+    def __init__(self, x, y, times, card_w=720, pitch=590, spread=7.0, keep=1, t_dim=None, st=None, t_out=None, sfx=True):
         super().__init__(min(times), t_out, None, sfx)
         self.x, self.y, self.times, self.cw, self.pitch, self.spread = x, y, list(times), card_w, pitch, spread
         self.keep, self.t_dim, self.st = keep, t_dim, st
@@ -220,41 +245,46 @@ def build_film(doc):
         left = TW_X - TW_W / 2 - 280
         return cam(t, left + cam.ax * kit.FW / zoom, y, zoom, rot, **k)
     add(CaptionBand(film))
-    t_back = E(12) + 0.1                           # every Shade lifts here, for the final pull-back
+    t_back = E(12) + 0.1                           # the veils over the hook and the two gold parts lift here (pull-back, step 1)
+    t_all = W(13, "and") - 0.3                     # ... and the rest of the board comes back here (step 2)
 
     # ============================================================ 1  HOOK (frame 0: question, photo, 35%)
     hk = hook(film, doc, "WHAT MOVES YOUR|CREDIT SCORE?", x=XL, y=TOP, w=3150, photo="P01", photo_max_h=1500,
               kicker="JUST ONE HABIT:", payoff=dict(value=PCT[0], suffix="%"),
-              source="OF A FICO SCORE  ·  " + CHECKED, cam=cam)
+              source="OF A FICO SCORE  ·  " + CHECKED)
     py = hk.payoff_y - 445                         # optical centre of the 35%
     add(PenMark("ellipse", XL + 20, py, 2050, 960, t_in=W(1, "Guess") - 0.05, dur=0.5, width=26, seed=4, rot=-2, rgb=S.ink))
     cue("impact", 0.04, 0.45)
-    cam.block(1.0, XL, hk.cy + 40, hk.w, hk.h, rot=-0.3, strength=0.35, margin=0.94)      # hold the whole hook for a second
-    cam(W(1, "thirty") + 0.55, XL, py - 250, 0.98, 0.3, radius=2500)
-    cam(W(1, "Guess") + 0.4, XL, py - 100, 1.04, -0.2, radius=2300)
-    cam(E(1) + 0.12, XL, py - 80, 1.05, -0.3, radius=2300)
-    add(Shade(XL - 1900, TOP - 150, XL + 1900, hk.bottom + 150, L(3) + 0.3, t_back, strength=0.82))
+    # the whole hook (question, photo, number) stays in the safe box for all of line 1: a slow push, a jolt on the number
+    cam.block(0.0, XL, hk.cy, hk.w, hk.h, rot=-0.5, strength=0.35, margin=0.865)
+    cam.block(1.4, XL, hk.cy + 15, hk.w, hk.h, rot=-0.4, strength=0.35, margin=0.88)
+    cam.block(W(1, "thirty") + 0.4, XL, hk.cy + 30, hk.w, hk.h, rot=-0.1, strength=0.42, margin=0.915)
+    cam.block(W(1, "Guess") + 0.45, XL, hk.cy + 40, hk.w, hk.h, rot=0.2, strength=0.45, margin=0.93)
+    cam.block(L(2) + 0.42, XL, hk.cy + 45, hk.w, hk.h, rot=0.3, strength=0.45, margin=0.935)      # hold, then whip out to the tower
+    film.shake(W(1, "thirty"), 9, 0.3)
+    cue("impact", W(1, "thirty"), 0.5)
+    add(Veil(film, XL - 1900, TOP - 150, XL + 1900, hk.bottom + 150, L(3) + 0.3, t_back, strength=0.9))
 
     # ============================================================ 2  THE TOWER: five parts, not equal
     t5 = W(2, "five") - 0.05
     tower = add(ScoreTower(TW_X, TOP, TW_W, K, [
-        dict(pct=PCT[0], rgb=GOLD, t_show=t5, t_fill=W(3, "answer") - 0.05, dur=0.7, pulses=[W(13, "time") + 0.2]),
+        dict(pct=PCT[0], rgb=GOLD, t_show=t5, t_fill=W(3, "answer") - 0.05, dur=0.7, pulses=[W(13, "time") + 0.3]),
         dict(pct=PCT[1], rgb=GOLD2, t_show=t5 + 0.11, t_fill=L(5) + 0.02, dur=0.65, pulses=[W(13, "low")]),
         dict(pct=PCT[2], rgb=BLUES[0], t_show=t5 + 0.22, t_fill=W(7, "length") - 0.05, dur=0.5),
         dict(pct=PCT[3], rgb=BLUES[1], t_show=t5 + 0.33, t_fill=W(8, "New") + 0.0, dur=0.4),
         dict(pct=PCT[4], rgb=BLUES[2], t_show=t5 + 0.44, t_fill=W(8, "credit", 1) - 0.05, dur=0.4),
-    ], t_in=t5 - 0.35, st=S))
+    ], t_in=L(2) + 0.2, st=S))
     BOT = tower.bottom
     add(Txt("5 PARTS", CL + 60, tower.seg_cy(1) + 250, 1050, t5 + 0.05, rgb=S.ink, align="left", t_out=L(3) - 0.3))
-    add(Txt("A FICO SCORE", CL + 70, tower.seg_cy(1) - 850, 470, t5 - 0.25, rgb=S.mute, align="left", track=0.08, t_out=L(3) - 0.3))
+    add(Txt("A FICO SCORE", CL + 70, tower.seg_cy(1) - 850, 470, W(2, "score") - 0.2, rgb=S.mute, align="left", track=0.08, t_out=L(3) - 0.3))
     BW, BH = CR - (XL - 1700), BOT - TOP + 300
-    z = cam.block(t5 - 0.1, (XL - 1700 + CR) / 2, (TOP + BOT) / 2 + 150, BW, BH, rot=0.2, strength=0.3)
+    z = cam.block(t5 + 0.05, (XL - 1700 + CR) / 2, (TOP + BOT) / 2 + 150, BW, BH, rot=0.2, strength=0.3)
     cam.block(W(2, "not") + 0.3, (XL - 1700 + CR) / 2 + 120, (TOP + BOT) / 2 - 200, BW, BH, rot=0.0, strength=0.3, zoom=z * 1.07)
 
     # ============================================================ 3-4  PART 1: payment history, 35%
     y0, y1 = tower.seg(0)
     add(Txt("PAYMENT HISTORY", CL, y0 + 560, 350, W(3, "payment") - 0.05, align="left", type_on=0.35, max_w=CW))
-    add(Num(CL - 20, y0 + 1730, 1200, PCT[0], W(3, "Thirty") - 0.05, dur=0.45, suffix="%", rgb=S.accent, align="left", hit=0.45))
+    add(Num(CL - 20, y0 + 1730, 1200, PCT[0], W(3, "Thirty") - 0.05, dur=0.0, suffix="%", rgb=S.accent, align="left", hit=0.45))
     ph = add(Print("P02", CX, y0 + 2830, 2200, rot=1.3, t_in=L(4) + 0.02, pin=False, border=0.02))
     add(Tag("EVERY BILL, ON TIME", CX, y0 + 3420, 250, W(4, "on") - 0.05, rot=1.3, rgb=GOLD))
     add(Txt("AUTOPAY HELPS", CX, y0 + 4150, 300, W(4, "Autopay") - 0.03, rgb=S.good, max_w=CW))
@@ -263,46 +293,48 @@ def build_film(doc):
     tcam(W(3, "Thirty") + 0.5, y0 + 1450, 0.94, -0.1)
     tcam(L(4) + 0.5, y0 + 2700, 0.92, 0.3)
     tcam(E(4) + 0.2, y0 + 2760, 0.95, 0.2)
-    add(Shade(CL - 120, y0 - 100, CR + 250, y1 + 40, L(5) + 0.1, t_back, strength=0.9))
+    add(Veil(film, CL - 120, y0 - 100, CR + 250, y1 + 40, L(5) + 0.1, t_back, strength=0.9))
 
     # ============================================================ 5-6  PART 2: amounts owed, 30%; the $300 of $1,000 example
     y0, y1 = tower.seg(1)
-    add(Num(CL - 20, y0 + 1420, 1050, PCT[1], W(5, "thirty") - 0.05, dur=0.4, suffix="%", rgb=S.accent, align="left", hit=0.4))
+    add(Num(CL - 20, y0 + 1420, 1050, PCT[1], W(5, "thirty") - 0.05, dur=0.0, suffix="%", rgb=S.accent, align="left", hit=0.4))
     add(Txt("AMOUNTS OWED", CL, y0 + 480, 350, W(5, "amounts") - 0.05, align="left", type_on=0.3, max_w=CW))
     add(Txt("HOW MUCH OF YOUR LIMITS YOU USE", CL, y0 + 1720, 200, W(5, "How") - 0.05, rgb=S.mute, align="left", track=0.05, max_w=CW))
     by = y0 + 2700                                 # centre of the limit bar
-    add(Txt("EXAMPLE", CL, y0 + 2110, 210, L(6) - 0.2, rgb=S.accent, align="left", track=0.12))
+    add(Txt("EXAMPLE", CL, y0 + 2030, 210, L(6) - 0.2, rgb=S.accent, align="left", track=0.12))
     sb = add(SplitBar(CX, by, CW, 360, UTIL, L(6) - 0.2, W(6, "Three") + 0.05, None, part_rgb=GOLD, part_dur=0.8, lift=0, outline=True))
-    add(Num(CL, by - 270, 250, USED, W(6, "Three") + 0.05, dur=0.5, prefix="$", suffix=" USED", align="left", sfx=False))
-    add(Num(CR, by - 270, 250, LIMIT, W(6, "one") - 0.05, dur=0.4, prefix="$", suffix=" LIMIT", rgb=S.mute, align="right", sfx=False))
-    add(Num(CL, by + 540, 300, UTIL * 100, W(6, "thirty") - 0.05, dur=0.3, suffix="% OF THE LIMIT USED", align="left", max_w=CW, sfx=False))
-    add(PenMark("ellipse", sb.part_x(), by, CW * UTIL + 200, 540, t_in=W(6, "thirty") + 0.2, dur=0.4, width=22, seed=9, rot=-2, rgb=S.ink))
+    add(Num(CL, by - 350, 250, USED, W(6, "Three") + 0.05, dur=0.5, prefix="$", suffix=" USED", align="left", sfx=False))
+    add(Num(CR, by - 350, 250, LIMIT, W(6, "one") - 0.05, dur=0.0, prefix="$", suffix=" LIMIT", rgb=S.mute, align="right", sfx=False))
+    add(Num(CL, by + 540, 300, UTIL * 100, W(6, "thirty") - 0.05, dur=0.0, suffix="% OF THE LIMIT USED", align="left", max_w=CW, sfx=False))
+    add(PenMark("ellipse", sb.part_x(), by, CW * UTIL + 190, 510, t_in=W(6, "thirty") + 0.2, dur=0.4, width=22, seed=9, rot=-2, rgb=S.ink))
     ly = by + 950
-    add(Txt("LOWER = BETTER", CL + 600, ly, 340, W(6, "Lower") - 0.05, rgb=S.good, align="left"))
-    add(PenMark("arrow", CL + 250, ly - 115, -430, 90, t_in=W(6, "Lower") + 0.05, dur=0.4, width=26, seed=3, rgb=S.good))
+    add(Txt("LOWER = BETTER", CL + 560, ly, 300, W(6, "Lower") - 0.05, rgb=S.good, align="left"))
+    add(PenMark("arrow", CL + 240, ly - 105, -400, 85, t_in=W(6, "Lower") + 0.05, dur=0.4, width=26, seed=3, rgb=S.good))
     tcam(L(5) + 0.45, y0 + 1150, 0.90, 0.2)
     tcam(W(5, "How") + 0.4, y0 + 1400, 0.93, 0.0)
     tcam(L(6) + 0.4, by - 350, 0.92, -0.3)
     tcam(W(6, "thirty") + 0.35, by - 150, 0.94, -0.1)
     tcam(E(6) + 0.15, by - 50, 0.95, 0.1)
-    add(Shade(CL - 120, y0 - 40, CR + 250, y1 + 40, L(7) + 0.05, t_back, strength=0.9))
+    add(Veil(film, CL - 120, y0 - 40, CR + 250, y1 + 40, L(7) + 0.05, t_back, strength=0.9))
 
     # ============================================================ 7-8  PARTS 3, 4, 5: 15%, 10%, 10%
     y0, y1 = tower.seg(2)
-    add(Txt("LENGTH OF CREDIT HISTORY", CL, y0 + 520, 350, W(7, "length") - 0.05, align="left", type_on=0.3, max_w=CW))
-    add(Num(CL - 15, y0 + 1560, 1000, PCT[2], W(7, "fifteen") - 0.05, dur=0.4, suffix="%", align="left", hit=0.35))
+    add(Txt("LENGTH OF CREDIT HISTORY", CL, y0 + 620, 350, W(7, "length") - 0.05, align="left", type_on=0.3, max_w=CW))
+    add(Num(CL - 15, y0 + 1660, 1000, PCT[2], W(7, "fifteen") - 0.05, dur=0.0, suffix="%", align="left", hit=0.35))
     y0, _ = tower.seg(3)
     add(Txt("NEW CREDIT", CL, y0 + 430, 330, W(8, "New") + 0.0, align="left", type_on=0.25))
-    add(Num(CL - 10, y0 + 1090, 640, PCT[3], W(8, "ten") - 0.05, dur=0.3, suffix="%", align="left"))
+    add(Num(CL - 10, y0 + 1090, 640, PCT[3], W(8, "ten") - 0.05, dur=0.0, suffix="%", align="left"))
     y0, _ = tower.seg(4)
     add(Txt("CREDIT MIX", CL, y0 + 430, 330, W(8, "credit", 1) - 0.05, align="left", type_on=0.25))
-    add(Num(CL - 10, y0 + 1090, 640, PCT[4], W(8, "ten") + 0.14, dur=0.3, suffix="%", align="left", hit=0.3))
-    add(Txt("GENERAL WEIGHTS  ·  CAN VARY BY PERSON", XR, BOT + 330, 190, W(8, "each") - 0.1, rgb=S.mute, track=0.06, max_w=COLW))
-    add(Txt("SOURCE: " + CHECKED, XR, BOT + 600, 170, W(8, "each") + 0.05, rgb=S.mute, track=0.06, max_w=COLW))
+    add(Num(CL - 10, y0 + 1090, 640, PCT[4], W(8, "ten") + 0.14, dur=0.0, suffix="%", align="left", hit=0.3))
+    add(Txt("GENERAL WEIGHTS  ·  CAN VARY BY PERSON", XR, BOT + 280, 190, W(8, "each") - 0.1, rgb=S.mute, track=0.06, max_w=COLW))
+    add(Txt("SOURCE: " + CHECKED, XR, BOT + 520, 170, W(8, "each") + 0.05, rgb=S.mute, track=0.06, max_w=COLW))
     tcam(L(7) + 0.45, tower.seg_cy(2) + 150, 0.92, 0.3)
-    tcam(E(7) + 0.1, tower.seg_cy(2) + 400, 0.92, 0.2)
+    tcam(E(7) + 0.1, tower.seg_cy(2) + 420, 0.92, 0.2)
     tcam(W(8, "New") + 0.5, tower.seg(3)[0] + 520, 0.92, -0.2)
-    tcam(E(8) + 0.12, tower.seg(3)[0] + 980, 0.93, -0.3)
+    tcam(E(8) + 0.12, tower.seg(3)[0] + 850, 0.93, -0.3)
+
+    add(Veil(film, CL - 120, tower.seg(2)[0] - 20, CR + 250, BOT + 700, L(9) + 0.7, t_all, strength=0.94))   # parts 3-5 wait for step 2
 
     # ============================================================ 9-11  THE TWIST (left column, bottom)
     LY = hk.bottom + 1350                          # the sum cluster (line 12) sits between the hook and the twist
@@ -317,7 +349,7 @@ def build_film(doc):
     t_cards = [L(11) + 0.1] + [W(11, "many") - 0.05 + 0.11 * i for i in range(4)]
     fan = add(CardFan(XL, fy, t_cards, t_dim=W(11, "once") - 0.02, st=S))
     add(PenMark("strike", (fan.card_x(1) + fan.card_x(4)) / 2, fy, 2700, 170, t_in=W(11, "once") - 0.05, dur=0.3, width=34, seed=12, rot=-3, rgb=RED))
-    add(Tag("APPLY ONLY AS NEEDED", XL, fy + 400, 270, E(11) - 0.15, rgb=GOLD))
+    add(Tag("APPLY ONLY AS NEEDED", XL, fy + 400, 270, W(11, "at") - 0.08, rgb=GOLD))
     TB = fy + 400 + 340                            # bottom of the twist cluster
     cam(L(9) + 0.45, XL, TY + 520, 0.90, 0.4)
     cam(W(9, "risky") + 0.35, XL, TY + 700, 0.95, 0.2)
@@ -326,25 +358,31 @@ def build_film(doc):
     cam(E(10) + 0.15, XL, TY + 2150, 0.95, -0.2)
     cam(L(11) + 0.45, XL, fy - 500, 0.93, 0.2)
     cam(E(11) + 0.25, XL, fy - 380, 0.96, 0.3)
-    add(Shade(XL - 1950, TY - 100, XL + 1950, TB + 150, L(12) + 0.05, t_back, strength=0.92))
+    add(Veil(film, XL - 1950, TY - 100, XL + 1950, TB + 150, L(12) + 0.05, t_all, strength=0.94))
 
     # ============================================================ 12  THE SUM: 35% + 30% = 65%
     add(Txt("PAYMENT HISTORY + AMOUNTS OWED", XL, LY + 250, 215, L(12) + 0.05, rgb=S.mute, track=0.06, type_on=0.4, max_w=3150))
-    add(Num(XL - 900, LY + 920, 680, PCT[0], W(12, "top") - 0.3, dur=0.2, suffix="%", rgb=GOLD, sfx=False))
+    add(Num(XL - 900, LY + 920, 680, PCT[0], W(12, "top") - 0.3, dur=0.0, suffix="%", rgb=GOLD, sfx=False))
     add(Txt("+", XL, LY + 880, 540, W(12, "top") - 0.12, rgb=S.ink))
-    add(Num(XL + 900, LY + 920, 680, PCT[1], W(12, "two") - 0.1, dur=0.2, suffix="%", rgb=GOLD2, sfx=False))
+    add(Num(XL + 900, LY + 920, 680, PCT[1], W(12, "two") - 0.1, dur=0.0, suffix="%", rgb=GOLD2, sfx=False))
     add(PenMark("underline", XL, LY + 1100, 3000, 30, t_in=W(12, "together") - 0.05, dur=0.4, width=22, seed=5, rgb=S.ink))
-    t65 = W(12, "two-thirds") - 0.2
-    add(Num(XL, LY + 2180, 1350, TOP_TWO, t65, dur=0.55, suffix="%", rgb=S.accent, start=PCT[0], hit=0.55))
+    t65 = W(12, "two-thirds") - 0.3             # the roll is over as the word is said
+    add(Num(XL, LY + 2180, 1350, TOP_TWO, t65, dur=0.32, suffix="%", rgb=S.accent, start=PCT[0], hit=0.55))
     add(Txt("OF A FICO SCORE", XL, LY + 2530, 250, W(12, "score") - 0.05, rgb=S.ink, track=0.08))
     cam(L(12) + 0.5, XL, LY + 850, 0.95, -0.3)
     cam(W(12, "together") + 0.3, XL, LY + 1150, 0.97, -0.1)
     cam(W(12, "two-thirds") + 0.35, XL, LY + 1450, 1.0, 0.2, at=0.40)
     cam(E(12) + 0.05, XL, LY + 1480, 1.01, 0.3, at=0.40)
 
-    # ============================================================ 13  the whole board; the question returns (loop)
-    bottom = max(BOT + 700, TB + 60)
-    print(f'layout: hook bottom {hk.bottom:.0f}  LY {LY:.0f}  TY {TY:.0f}  twist bottom {TB:.0f}  tower bottom {BOT:.0f}', file=sys.stderr)
-    end_card(film, doc, "WHAT MOVES YOUR CREDIT SCORE?", (XL - 1800, TOP - 50, CR + 100, bottom), t_move=L(13) + 0.6,
-             sub="ON TIME  ·  LOW BALANCES", light=(TW_X + 600, tower.seg(1)[0]))
+    # ============================================================ 13  pull back in two steps; the question returns (loop)
+    # step 1 ("Pay on time, keep balances low"): the hook, the sum and the two gold segments, which flash on their words
+    top2 = tower.seg(1)[1]
+    cam.block(W(13, "time") + 0.25, (XL - 1700 + CR) / 2, (TOP + top2) / 2 + 100, CR - XL + 1800, top2 - TOP + 500, rot=-0.2, strength=0.25)
+    film.focus(W(13, "time") + 0.25, TW_X + 400, tower.seg(0)[1], 6500, 0.25)
+    cam.block(W(13, "low") + 0.25, (XL - 1700 + CR) / 2 + 60, (TOP + top2) / 2 + 250, CR - XL + 1800, top2 - TOP + 500, rot=0.0, strength=0.25,
+              zoom=cam.fit(CR - XL + 1800, top2 - TOP + 500) * 0.97)
+    # step 2 ("and remember:"): the whole board under the question
+    bottom = max(BOT + 620, TB + 60)
+    end_card(film, doc, "WHAT MOVES YOUR CREDIT SCORE?", (XL - 1750, TOP - 50, CR + 60, bottom), t_move=W(13, "remember") + 0.5,
+             t_in=W(13, "and") + 0.1, sub="ON TIME  ·  LOW BALANCES", light=(TW_X + 300, tower.seg(1)[0]))
     return film
