@@ -10,6 +10,27 @@ Read `CLAUDE.md` and `CONTENT_PLAN.md` first. The owner is non-technical: report
 2. Check `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` exist (never print them).
 3. `./setup.sh` (installs deps + voice model; a fresh container has no `models/` or `output/`).
 
+## RESTART, 15 Dec 2026 (read this before A, B and C; it overrides them where they differ)
+The owner deleted every video and restarted the channel from zero, and ordered that all new videos are made with
+the `cinematic-film` skill "at its max extent" (outstanding quality first). What changed:
+- **Every new video is a film**: one folder `films/<id>/` (Shorts `NNN_name`, long `LNNN_name`, numbers continue
+  from 077 / L018), written by one agent per film from `docs/FILM_BRIEF.md`. The old spec renderers
+  (`pipeline/render.py`, `render_long.py`, `pipeline/specs/*.py`) are kept only as a record: do not make new
+  videos with them and never re-upload an old-style video.
+- **Topics**: first remake what was on the channel, from `pipeline/remake_queue.json` (status `todo`; long videos
+  and the best-viewed Shorts first; facts re-verified today, not copied from the old spec, though the old spec's
+  sources are a good starting point), mixed with new topics so neighbouring videos differ in pillar. Set the
+  entry's `status` (`writing` / `rendered` / `scheduled`) and `new_id` as you go. Dated news topics are not remade.
+- **Per film**: agent writes + self-reviews -> YOU look at its contact sheet and 6+ frames of the final file
+  (first frame must hook; nothing under the caption band) and at `script.json` `fact_notes` -> fix or send back ->
+  `python3 tools/film_spec.py films/<id>` -> add `<id> <time>` to `pipeline/schedule.txt` -> `tools/upload_pending.sh`
+  -> commit and push (`films/<id>/` sources, `pipeline/specs/<id>.json`, `posted.json`, `remake_queue.json`).
+  Run at most 2 film agents at once on this 4-CPU machine (renders: Short ~10 min, 9-min long ~90 min).
+- **Slots** are unchanged (Shorts 06:30 / 18:30 / 22:30 IST, long Mon/Wed/Fri 23:30 IST, Sunday 22:30 news), but
+  never fill a slot with a weaker film just to keep the count: an empty slot is better than a mediocre video.
+- **Photos**: Openverse via `tools/fetch_photo.py` + `tools/film_photo.py` (Wikimedia's API refuses this machine).
+- Record of the old channel: `docs/CHANNEL_RESET_2026-12-15.md`; old schedule and swap lists: `pipeline/archive/`.
+
 ## A. Weekly production (Wednesday)
 Goal: next week's 13 Shorts + 3 long videos written, checked, rendered, uploaded and scheduled.
 1. **Analytics review.** Use the YouTube Analytics API (`yt-analytics.readonly`, `youtubeAnalytics.reports.query`,

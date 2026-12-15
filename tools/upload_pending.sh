@@ -39,7 +39,11 @@ print(any(e["id"] == sys.argv[1] and e.get("publish_at") and not e.get("supersed
 PY
 )
   [ "$done_already" = "True" ] && continue
-  if ! (cd pipeline/specs && python3 "$id.py" >/dev/null </dev/null); then
+  if [ -d "films/$id" ]; then                      # cinematic film: the upload spec comes from films/<id>/meta.json
+    if ! python3 tools/film_spec.py "films/$id" >/dev/null </dev/null; then
+      echo "FAILED $id: film meta checks failed; not uploading it"; failures=$((failures + 1)); continue
+    fi
+  elif ! (cd pipeline/specs && python3 "$id.py" >/dev/null </dev/null); then
     echo "FAILED $id: spec checks failed; not uploading it"; failures=$((failures + 1)); continue
   fi
   title=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['title'])" "pipeline/specs/$id.json" </dev/null)
