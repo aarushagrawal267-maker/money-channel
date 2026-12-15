@@ -2,8 +2,11 @@
 
 Long cinematic film, 1920x1080, **6:52.4 (412.365 s)**, 80 lines, 7 takes. "How Airlines Really Make Money: $4.50
 a Passenger". Remake of `L005_airlines` (owner order: no new research; use only the old spec's facts).
-Built in stages by several agents. Stages 1, 2 and 3 (15 Dec 2026) are done: chapters 1-5 are built, 0:00-5:40.
-Nothing is uploaded, committed or pushed.
+Built in stages by several agents (15 Dec 2026). **STATE: FINISHED (stage 4).** All six chapters and the finale are
+built, the full film is rendered and reviewed: `out/final_captions.mp4` (1920x1080, burned captions), `out/final.mp4`
+(no captions), `out/captions.srt`, `credits.md`, `out/contact_sheet_final.jpg`; pipeline spec
+`pipeline/specs/L018_airlines.json`, `output/L018_airlines.mp4`, thumbnail and `output/L018_airlines_chapters.txt` (from
+`tools/film_spec.py`). Nothing is uploaded or scheduled; stage 4 committed and pushed nothing.
 
 ## Done (stage 1)
 
@@ -95,6 +98,45 @@ Nothing is uploaded, committed or pushed.
   ticks); ch5 D adds the route fan. Labels changed for rule 4: FEES & EXTRAS (the narrator says "fees and other
   extras"), PREFERRED STOCK and BERKSHIRE BUYS on the 1989 card, SOLD AT A GAIN, NEXT DECADE.
 
+## Done (stage 4: chapter 6, the finale, the finished film)
+
+- **Chapter 6 complete**: `chapters/ch06.py`, lines 67-78, 5:41-6:41. Stations in visiting order (in from the right):
+  A (2,0) LESSON 1: a mile coin "= ?¢" and a boarding pass (`Ticket`) priced $250 OR 25,000 MILES; `1¢` lands on the
+  word; B (2,1) the same pass repriced (25,000 struck in red pen, 35,000 MILES in red, SAME SEAT tag), the coin
+  (`PieCoin`) loses a 29 % wedge that stays as a red dashed ghost, `0.71¢`, −29%; C (1,1) an AIRLINE node prints five
+  mile coins that shrink on "change"; a hoard of coins crossed out, EARN -> SPEND -> a small pass; D (1,0) LESSON 2: a
+  drawn card (`PayCard`), ANNUAL FEE $95, $ coin -> M coin; `$9,500` and a spending bar (a dashed ghost first) whose 1 %
+  gold sliver is ringed: 9,500 MILES × 1¢ = $95: THE FEE; E (0,0) a card tagged UNPAID BALANCE, $2,000 OF DEBT × 20%
+  INTEREST, twenty red `Units` blocks = $400 over one gold block = $20 (ONE BLOCK = $20); F (0,1) P09 (YOU) -> YOUR
+  BANK ("?" until the word; ITS BEST CUSTOMER) -> THE AIRLINE with the thick gold stream. A, B, D, E carry an EXAMPLE tag.
+- **Finale complete**: `chapters/finale.py`, lines 79-80, 6:41-6:52. One zoom about a fixed screen point from station F
+  to the whole board, arriving on "They" (403.5 s), then a held, slowly drifting final frame to the end (`film.fade_out`
+  = 0.7 s, set in finale.py). The final frame: gold end label HOW AIRLINES REALLY MAKE MONEY top left; the board as a
+  "route map": a thick gold line (`Trail`) under the gate titles, out along the top row, round the right end and back
+  along the bottom row, with six numbered stops; gate 3 turns gold on "miles", gate 4 on "fees", a `Ping` ring on the
+  station each of the four words belongs to; under the board `$4.50` NET PROFIT PER PASSENGER · ALL THE WORLD'S
+  AIRLINES · IATA 2026 FORECAST (the hook's number, paid off).
+- **End-screen area**: from line 78 (6:35) to the last frame the RIGHT THIRD of the frame is empty board on purpose
+  (station F is laid out in the left two thirds of its frame; the final board fills the left 65 %). YouTube end-screen
+  cards go there. The 2 s pull-back (6:41-6:43) necessarily sweeps other stations through it.
+- New reusable items in `items.py`: `Ticket` (a boarding pass with its own timed text lines, `at(fx, fy)`), `PieCoin`
+  (a coin that loses a wedge; `wedge_xy()`), `PayCard` (a drawn payment card, no brand), `Trail` (a thick rounded line
+  through points, draws on), `Ping` (rings that open from a point; for very wide shots).
+- Departures from LAYOUT.md: chapter 6 uses the pass / coin / blocks instead of `Bars` and `Versus` (chapters 1-4 already
+  use those); the gate signs' small gold takeaway lines are NOT shown in the finale (15 px high at that zoom:
+  finale.py moves their `t_in` past the end) and the board is NOT full-frame (end-screen area, above); the round-trip
+  line is not closed (gate 6 sits under gate 1). Labels changed for rule 4: THE VALUE OF ONE MILE, REWARDS HAVE A PRICE,
+  OF YEARLY SPENDING TO BREAK EVEN, UNPAID BALANCE, ITS BEST CUSTOMER, FOLLOW THE SWIPE.
+- Sound: finale.py adds one quiet `riser` (gain 0.28, 1.3 s) into the start of chapters 2-6. 256 cues in all (boom 1,
+  impact 51, whoosh 54, pop 47, slide 27, shimmer 20, pencil 19, marker 16, ticks 8, riser 5, stamp 5, snip 3); the
+  densest 1.5 s window has 5 cues (314.7 s), so nothing was thinned.
+- Continuity pass: the 3 s around every chapter boundary and the whole pull-back were probed (`out/contact_custom.jpg`
+  is overwritten by each such probe); no item of one chapter shows in another, no label collides in the wide shot.
+  No earlier chapter file was edited. `scene.py`, `script.json`, the voice and the kit were not touched.
+- Probes: `out/contact_ch06.jpg` (a still per line + in-between moments + the finale), `out/strips_ch06.jpg` (the whip
+  in from chapter 5, the five station moves, the pull-back).
+RENDER_NOTES
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | State |
@@ -104,8 +146,8 @@ Nothing is uploaded, committed or pushed.
 | 3 The miles machine | `chapters/ch03.py` | 30-45 | 154.94 | 235.53 | 81 s | BUILT |
 | 4 Bags, seats & freight | `chapters/ch04.py` | 46-56 | 236.63 | 291.02 | 54 s | BUILT |
 | 5 Buffett's warning | `chapters/ch05.py` | 57-66 | 292.12 | 339.68 | 48 s | BUILT |
-| 6 What it means for you | `chapters/ch06.py` | 67-78 (+79-80 finale) | 340.78 | 400.54 (407.76) | 60 s + 11.8 s | to build |
-| Finale | `chapters/finale.py` | 79-80 | 401.14 | 412.37 | 11.2 s | to build |
+| 6 What it means for you | `chapters/ch06.py` | 67-78 | 340.78 | 400.54 | 60 s | BUILT |
+| Finale | `chapters/finale.py` | 79-80 | 401.14 | 412.37 | 11.2 s | BUILT |
 
 Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. The spoken text of each line: `script.json`.
 
@@ -250,12 +292,9 @@ every station-to-station move and the whip in from the chapter before.
 - [x] `chapters/ch03.py` (lines 30-45): PaperDoc R1; the film's `boom` on $8.2B (do not add a second boom)
 - [x] `chapters/ch04.py` (lines 46-56), probe + strips + contact sheet + 720p draft
 - [x] `chapters/ch05.py` (lines 57-66): PaperDocs R2, R3; US Air cards; probe + strips + contact sheet + 720p draft
-- [ ] `chapters/ch06.py` (lines 67-78): enters (2,0) from the right; every example carries an EXAMPLE tag; P09 at (0,1)
-- [ ] `chapters/finale.py` (lines 79-80): thick round-trip route, gate takeaways on their words, end label,
-      final composed frame (LAYOUT.md, last section); check the last frame and the fade
-- [ ] Sound: one `riser` into each chapter start (ends on `L(first)`), `film.cue("impact", ...)` sparingly
-- [ ] Whole-film pass: probe every line once more on one sheet per chapter; check each chapter-to-chapter whip
-- [ ] `tools/film_build.sh films/L018_airlines final` in the background (long: allow 30-40 min), then look at
-      8+ frames of `out/final_captions.mp4` incl. the first and last; captions must not cover any hero
-- [ ] Transcript check of the final mix; `credits.md`; `tools/film_spec.py` (pipeline spec + thumbnail)
-- [ ] Review against `docs/FILM_BRIEF.md` "Self-review"; report. Do not upload, commit or push.
+- [x] `chapters/ch06.py` (lines 67-78), `chapters/finale.py` (lines 79-80), probes + strips + contact sheet
+- [x] Sound: risers into chapters 2-6; cue density checked
+- [x] Continuity pass over every chapter boundary and the whole-board pull-back
+- [x] `tools/film_build.sh films/L018_airlines final`; `out/contact_sheet_final.jpg` reviewed
+- [x] Transcript check (faster-whisper `small.en`); `credits.md`; `tools/film_spec.py` (pipeline spec, thumbnail, chapters)
+- [ ] NOT done on purpose: upload, schedule, commit, push (the parent session does these)

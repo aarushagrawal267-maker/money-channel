@@ -12,6 +12,11 @@
     Slip      a paper index card (pin, paper texture, dark type) with a title and lines that appear on their cues
     Sketch    a line drawing that draws itself stroke by stroke; flyer() = an early biplane seen from the front,
               spiral() = a falling corkscrew
+    Ticket    a boarding pass (notched card with a stub and a bar code); its own text lines appear on their cues
+    PieCoin   one big coin that can lose a wedge (the cut part stays as a dashed ghost): a value that shrinks
+    PayCard   a drawn payment card (chip, number dots, contactless arcs); generic, no brand
+    Trail     a thick line through a list of points with rounded corners that draws on (closed=True: a loop)
+    Ping      a ring that opens from a point and fades (n rings): "this one", seen from far away
 
 All in world px, all with t_in / t_out and bounds(). Colours default to the current kit look (kit.use_look).
 Later stages: add new reusable items HERE (with a line in this docstring), not in a chapter module.
@@ -20,7 +25,8 @@ import math
 
 import numpy as np
 import skia
-from engine import INK, Item, clamp, draw_pin, draw_text, drop_anim, ease_in_out, ease_out_back, ease_out_cubic, paint, paper_fill, ramp, text_width
+from engine import (INK, Item, clamp, draw_pin, draw_text, drop_anim, ease_in_out, ease_out_back, ease_out_cubic, paint, paper_fill,
+                    partial_path, ramp, text_width)
 
 import kit
 
@@ -673,3 +679,269 @@ def spiral(x, y, r, turns=2.2, drop=None, n=90):
         u = i / n; th = 2 * math.pi * turns * u
         pts.append((x + math.sin(th) * r * (1 - 0.35 * u), y + drop * u - math.cos(th) * r * 0.32 * (1 - 0.35 * u) + r * 0.32))
     return [(pts, 1.0)]
+
+
+class Ticket(Item):
+    """A boarding pass on the board: a card in the look's panel colour with a coloured frame, two notches and a dashed
+    perforation before the stub, a bar code in the stub. Its text is drawn inside its rotation, each line on its cue.
+    Ticket(x, y, w, h, t_in, rot=0.0, rgb=None, title="BOARDING PASS", lines=[dict(text=, fx=, fy=, size=, t=, rgb=, align=)])
+    (x, y) = centre. fx / fy = position on the card as fractions of w / h from the centre (-0.5 .. 0.5); fy is the
+    baseline. A line with t_out fades again (a price that is replaced). at(fx, fy) -> world point (for pen marks)."""
+    z = 12
+    STUB = 0.27                                            # the stub's share of the width (right-hand end)
+
+    def __init__(self, x, y, w, h, t_in, rot=0.0, rgb=None, title="BOARDING PASS", title_size=None, lines=(), t_out=None, z=None,
+                 sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.w, self.h, self.rot, self.title = x, y, w, h, rot, title
+        self.ts = title_size or h * 0.085
+        self.lines = [dict(ln) for ln in lines]
+        self.rgb = rgb if rgb is not None else self.st.accent
+
+    def at(self, fx, fy):
+        th = math.radians(self.rot); dx, dy = fx * self.w, fy * self.h
+        return self.x + dx * math.cos(th) - dy * math.sin(th), self.y + dx * math.sin(th) + dy * math.cos(th)
+
+    def bounds(self, res):
+        r = max(self.w, self.h) * 0.75 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.5, {})]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        st, W, H = self.st, self.w, self.h
+        s = 0.93 + 0.07 * ease_out_back(ramp(t, self.t_in, 0.4), 1.2)
+        px, nr = W / 2 - W * self.STUB, H * 0.075
+        body = skia.Path(); body.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), H * 0.07, H * 0.07))
+        holes = skia.Path(); holes.addCircle(px, -H / 2, nr); holes.addCircle(px, H / 2, nr)
+        shape = skia.Op(body, holes, skia.PathOp.kDifference_PathOp)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(s, s)
+        c.save(); c.translate(10, 30); c.drawPath(shape, paint((0, 0, 0), 0.35 * a, blur=40)); c.restore()
+        c.drawPath(shape, paint(st.panel, 0.96 * a))
+        c.drawRect(skia.Rect.MakeLTRB(-W / 2 + 7, -H / 2 + 7, px - nr * 0.2, -H / 2 + H * 0.17), paint(self.rgb, 0.16 * a))    # header strip
+        c.drawPath(shape, paint(self.rgb, a, stroke=13))
+        dp = paint(st.mute, 0.8 * a, stroke=8)
+        dp.setPathEffect(skia.DashPathEffect.Make([30, 26], 0))
+        c.drawLine(px, -H / 2 + nr + 24, px, H / 2 - nr - 24, dp)
+        if self.title:
+            draw_text(c, res, self.title, -W / 2 + W * 0.045, -H / 2 + H * 0.17 - (H * 0.17 - self.ts * 0.72) / 2, self.ts, "cond", self.rgb, a, 0.1,
+                      "left")
+        rng = np.random.default_rng(11)                    # the bar code in the stub
+        bx, bx1 = px + W * 0.05, W / 2 - W * 0.05
+        while bx < bx1:
+            bw = float(rng.choice([8, 8, 14, 22])) * W / 1600
+            c.drawRect(skia.Rect.MakeLTRB(bx, -H * 0.27, min(bx + bw, bx1), H * 0.27), paint(st.ink, 0.78 * a))
+            bx += bw + float(rng.choice([10, 16, 24])) * W / 1600
+        for ln in self.lines:
+            la = a * ramp(t, ln["t"], 0.2)
+            if ln.get("t_out") is not None:
+                la *= 1 - ramp(t, ln["t_out"], 0.35)
+            if la > 0:
+                rgb = ln.get("rgb") or st.ink
+                size = ln["size"]
+                if ln.get("max_w"):
+                    size = min(size, kit.fit(res, ln["text"], ln["max_w"], "cond", ln.get("track", 0.03)))
+                draw_text(c, res, ln["text"], ln["fx"] * W, ln["fy"] * H, size, "cond", rgb, la, ln.get("track", 0.03), ln.get("align", "left"))
+        c.restore()
+
+
+class PieCoin(Item):
+    """One big coin. At t_cut a wedge (`cut` of the disc, from 12 o'clock clockwise) slides out and turns into a dashed
+    ghost in the look's red: the value that is gone.  PieCoin(x, y, r, t_in, cut=0.29, t_cut=None, label="M")
+    wedge_xy() = world point in the middle of the ghost wedge (for a label or a pen mark)."""
+    z = 16
+
+    def __init__(self, x, y, r, t_in, cut=0.0, t_cut=None, label="M", rgb=None, ink=None, ghost=None, slide=0.2, t_out=None, z=None, sfx=True,
+                 **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.cut, self.t_cut, self.label, self.slide = x, y, r, cut, t_cut, label, slide
+        self.rgb = rgb if rgb is not None else self.st.accent
+        self.ink = ink if ink is not None else kit.NAVY
+        self.ghost = ghost if ghost is not None else self.st.bad
+
+    def _dir(self):
+        th = math.radians(-90 + 360 * self.cut / 2)
+        return math.cos(th), math.sin(th)
+
+    def wedge_xy(self, k=0.62):
+        dx, dy = self._dir(); d = self.r * (k + self.slide)
+        return self.x + dx * d, self.y + dy * d
+
+    def bounds(self, res):
+        r = self.r * 1.5 + 200
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        out = [("shimmer", self.t_in, 0.4, {})] if self.sfx else []
+        if self.t_cut is not None:
+            out.append(("snip", self.t_cut, 0.7, {}))
+        return out
+
+    def _wedge(self, r):
+        p = skia.Path(); p.moveTo(0, 0)
+        p.arcTo(skia.Rect.MakeLTRB(-r, -r, r, r), -90, 360 * self.cut, False); p.close()
+        return p
+
+    def draw(self, c, res, t):
+        a = self.fade(t); u = ramp(t, self.t_in, 0.3)
+        if a <= 0 or u <= 0:
+            return
+        r = self.r * ease_out_back(u)
+        k = 0.0 if self.t_cut is None else ease_out_cubic(ramp(t, self.t_cut, 0.5))
+        c.save(); c.translate(self.x, self.y)
+        disc = skia.Path(); disc.addCircle(0, 0, r)
+        body = skia.Op(disc, self._wedge(r * 1.2), skia.PathOp.kDifference_PathOp) if k > 0 and self.cut > 0 else disc
+        c.save(); c.translate(r * 0.04, r * 0.08); c.drawPath(body, paint((0, 0, 0), 0.45 * a, blur=r * 0.08)); c.restore()
+        c.drawCircle(0, 0, r * 1.08, paint(self.rgb, 0.10 * a * self.st.glow, blur=r * 0.25))
+        c.save(); c.clipPath(body, skia.ClipOp.kIntersect, True)
+        c.drawCircle(0, 0, r, paint(self.rgb, a))
+        c.drawCircle(0, 0, r * 0.82, paint(kit.shade_of(self.rgb, 0.62), 0.55 * a, stroke=r * 0.05))
+        if self.label:
+            draw_text(c, res, self.label, 0, r * 0.4, r * 1.15, "cond", self.ink, a * u, 0.0, "center")
+        c.restore()
+        if k > 0 and self.cut > 0:                          # the wedge: slides out, gold -> a dashed red ghost
+            dx, dy = self._dir(); off = r * self.slide * k
+            w = skia.Op(disc, self._wedge(r * 1.2), skia.PathOp.kIntersect_PathOp)
+            c.save(); c.translate(dx * off, dy * off)
+            if k < 1:
+                c.drawPath(w, paint(self.rgb, a * (1 - k)))
+            gp = paint(self.ghost, a * k, stroke=max(10, r * 0.035))
+            gp.setPathEffect(skia.DashPathEffect.Make([r * 0.11, r * 0.08], 0))
+            c.drawPath(w, paint(self.ghost, 0.14 * a * k))
+            c.drawPath(w, gp)
+            c.restore()
+        c.restore()
+
+
+class PayCard(Item):
+    """A drawn payment card, no brand: rounded card in the look's panel colour, a gold chip, four groups of number
+    dots, contactless arcs and one small line of type.  PayCard(x, y, w, t_in, rot=0.0, text="REWARDS CARD")
+    (x, y) = centre; the height is w / 1.586 (.h)."""
+    z = 12
+
+    def __init__(self, x, y, w, t_in, rot=0.0, text="REWARDS CARD", rgb=None, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.w, self.h, self.rot, self.text = x, y, w, w / 1.586, rot, text
+        self.rgb = rgb if rgb is not None else self.st.accent
+
+    def bounds(self, res):
+        r = self.w * 0.75 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.5, {})]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        st, W, H = self.st, self.w, self.h
+        s = 0.92 + 0.08 * ease_out_back(ramp(t, self.t_in, 0.4), 1.3)
+        rr = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), H * 0.09, H * 0.09)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(s, s)
+        c.save(); c.translate(10, 30); c.drawRRect(rr, paint((0, 0, 0), 0.4 * a, blur=40)); c.restore()
+        c.drawRRect(rr, paint(kit.shade_of(st.mute, 0.42), a))
+        c.save(); c.clipRRect(rr, True)                     # a soft diagonal sheen
+        sh = skia.Path(); sh.moveTo(-W * 0.1, -H / 2); sh.lineTo(W * 0.5, -H / 2); sh.lineTo(W * 0.1, H / 2); sh.lineTo(-W * 0.5, H / 2); sh.close()
+        c.drawPath(sh, paint(st.ink, 0.05 * a))
+        c.restore()
+        c.drawRRect(rr, paint(self.rgb, a, stroke=12))
+        chip = skia.Rect.MakeXYWH(-W * 0.4, -H * 0.2, W * 0.16, H * 0.2)
+        c.drawRRect(skia.RRect.MakeRectXY(chip, H * 0.03, H * 0.03), paint(self.rgb, a))
+        c.drawLine(chip.left(), chip.centerY(), chip.right(), chip.centerY(), paint(kit.NAVY, 0.5 * a, stroke=5))
+        c.drawLine(chip.centerX(), chip.top(), chip.centerX(), chip.bottom(), paint(kit.NAVY, 0.5 * a, stroke=5))
+        for k in range(3):                                  # contactless arcs
+            ar = H * (0.07 + 0.055 * k)
+            c.drawArc(skia.Rect.MakeLTRB(W * 0.27 - ar, -H * 0.1 - ar, W * 0.27 + ar, -H * 0.1 + ar), -40, 80, False, paint(st.ink, 0.85 * a, stroke=9))
+        for g in range(4):                                  # number dots
+            for d in range(4):
+                c.drawCircle(-W * 0.4 + g * W * 0.21 + d * W * 0.04, H * 0.16, W * 0.012, paint(st.ink, 0.8 * a))
+        if self.text:
+            draw_text(c, res, self.text, -W * 0.4, H * 0.37, H * 0.1, "cond", st.mute, a, 0.1, "left")
+        c.restore()
+
+
+class Trail(Item):
+    """A thick line through a list of world points, corners rounded, that draws on from the first point (a route seen
+    from far away). closed=True joins the last point to the first.  Trail(pts, t_in, dur=2.0, width=110, corner=900)
+    dot=True: a round head leads the line while it draws; stops=True: a ring at every point once the line has passed."""
+    z = 28
+
+    def __init__(self, pts, t_in, dur=2.0, width=110, rgb=None, corner=900, closed=False, dot=True, alpha=1.0, t_out=None, z=None, sfx=True,
+                 **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.pts, self.dur, self.wd, self.corner, self.closed, self.dot, self.alpha = list(pts), dur, width, corner, closed, dot, alpha
+        self.rgb = rgb if rgb is not None else self.st.accent
+        raw = skia.Path(); raw.moveTo(*self.pts[0])
+        for q in self.pts[1:]:
+            raw.lineTo(*q)
+        if closed:
+            raw.close()
+        self.raw = raw
+        self.box = raw.getBounds().makeOutset(width * 4 + 300, width * 4 + 300)
+
+    def bounds(self, res):
+        return self.box
+
+    def cues(self):
+        return [("whoosh", self.t_in, 0.45, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t) * self.alpha
+        if u <= 0 or a <= 0:
+            return
+        seg = partial_path(self.raw, u) if u < 1 else self.raw
+        ce = skia.CornerPathEffect.Make(self.corner)
+        gl = paint(self.rgb, 0.16 * a * self.st.glow, stroke=self.wd * 3.2, blur=self.wd * 1.2); gl.setPathEffect(ce)
+        c.drawPath(seg, gl)
+        sh = paint((0, 0, 0), 0.4 * a, stroke=self.wd, blur=self.wd * 0.3); sh.setPathEffect(ce)
+        c.save(); c.translate(self.wd * 0.2, self.wd * 0.4); c.drawPath(seg, sh); c.restore()
+        p = paint(self.rgb, a, stroke=self.wd); p.setPathEffect(ce)
+        c.drawPath(seg, p)
+        if self.dot and u < 1:
+            pm = skia.PathMeasure(self.raw, False); pos = pm.getPosTan(pm.getLength() * u)
+            if pos:
+                c.drawCircle(pos[0].x(), pos[0].y(), self.wd * 1.5, paint(self.rgb, a))
+
+
+class Ping(Item):
+    """A ring that opens from a point and fades, n times: marks a place in a very wide shot.
+    Ping(x, y, r, t_in, n=2, dur=0.9, width=None, rgb=None, hold=True)  r = the radius it opens to.
+    hold=True leaves a thin ring at 60 % of r when the pulses are over."""
+    z = 70
+
+    def __init__(self, x, y, r, t_in, n=2, dur=0.9, width=None, rgb=None, hold=True, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.n, self.dur, self.hold = x, y, r, n, dur, hold
+        self.wd = width or r * 0.09
+        self.rgb = rgb if rgb is not None else self.st.accent
+
+    def bounds(self, res):
+        r = self.r * 1.2 + self.wd * 3
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        return [("shimmer", self.t_in, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t_in:
+            return
+        for k in range(self.n):
+            u = ramp(t, self.t_in + k * self.dur * 0.45, self.dur)
+            if 0 < u < 1:
+                e = ease_out_cubic(u)
+                c.drawCircle(self.x, self.y, self.r * (0.15 + 0.85 * e), paint(self.rgb, a * (1 - u) ** 1.5, stroke=self.wd * (1.6 - 0.9 * e)))
+        if self.hold:
+            h = ramp(t, self.t_in + 0.1, 0.4)
+            c.drawCircle(self.x, self.y, self.r * 0.6, paint(self.rgb, 0.16 * a * h * self.st.glow, stroke=self.wd * 2.4, blur=self.wd))
+            c.drawCircle(self.x, self.y, self.r * 0.6, paint(self.rgb, 0.95 * a * h, stroke=self.wd * 0.7))
