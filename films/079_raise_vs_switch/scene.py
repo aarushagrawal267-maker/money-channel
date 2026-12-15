@@ -6,7 +6,7 @@ One board, one camera, three columns:
     col 1 (down)            col 2 (up)                    col 3 (down)
     A  hook: $62,000        D  THE CATCH: 4.7% vs 3.4%    E  the lead shrinks: $62K -> $11K
     B  the example:         ^                             F  the other side: risk, bonuses, benefits
-       Sara +3%, Leo +10%   C  salary chart, the stairs,  G  the lesson: 1 ask, 2 move
+       Sara +3%, Leo +10%   C  salary chart, the stairs,  G  the lesson: 1 ask, 2 switch
                                the gold gap = +$62K
 
 The camera goes down column 1, whips right to the chart, climbs to the catch, whips right again and
@@ -393,9 +393,9 @@ def build_film(doc):
     n2y = BOT - 470; n1y = n2y - 1620
     add(Flow([(X3, FY + 2020), (X3, n1y - 1150)], L(13) - 0.2, dur=0.4, **link))
     add(Txt("KNOW YOUR MARKET VALUE", X3, n1y - 720, 330, L(13) + 0.1, rgb=GOLD, track=0.06, max_w=3300))
-    n1 = add(Node(X3, n1y, 3300, 1000, W(13, "ask") - 0.1, title="1   ASK FOR A RAISE", sub="WITH MARKET DATA", kind="tint", rgb=GOLD))
+    n1 = add(Node(X3, n1y, 3300, 1000, W(13, "ask") - 0.1, title="1   ASK", sub="WITH MARKET DATA", kind="tint", rgb=GOLD))
     n2 = add(Node(X3, n2y, 3300, 900, W(13, "move") - 0.05, title="2   SWITCH JOBS", kind="solid", rgb=GREEN))
-    add(Flow.link(n1, n2, W(13, "and") - 0.05, dur=0.45, fa=0.14, fb=0.14, width=64, rgb=GREEN, label="IF THE ANSWER IS NO",
+    add(Flow.link(n1, n2, W(13, "and") - 0.05, dur=0.45, fa=0.14, fb=0.14, width=64, rgb=GREEN, label="IF IT'S A NO",
                   label_size=260, gain=0.3))
     add(Shade(X3 - 2100, FY - 1500, X3 + 2100, FY + 2000, L(13) + 0.2, t_back, 0.8))         # the costs step back
 

@@ -123,6 +123,16 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
   must never sit behind the caption band.
 - Good reference: `films/078_how_banks_make_money/scene.py` (custom Flow / Bars / Donut items, night look).
 
+## Lessons from the first remakes (079, 080)
+- A rolling `Num` passes through other real figures on the way up (35% briefly reads 30%): for facts use
+  `dur=0.01` (or 0.0) so the number lands at once; roll only decorative counts.
+- `hook()` lights frame 0 too tightly and sets the question near the left edge: check the t=0 probe and widen the
+  focus / re-aim if needed (see how 079 and 080 did it).
+- `Shade` leaves a dark patch on light or patterned boards (blueprint, studio, paper): use 080's `Veil`, which
+  redraws the board texture. Reusable items written so far outside the kit: `ScoreTower`, `CardFan`, `Veil` (080),
+  `GapFill`, `Ping`, `ShrinkBar` (079).
+- Kokoro: "FICO" -> spoken "Fyco". Run `final` in the background (6-10 min) and wait for it.
+
 ## Report back (<= 300 words)
 Title, length, look, items used, photos (file + licence), every fact with its source, anything uncertain or left
 out, what you checked in the stills, the path of the final file, and any engine quirk the next writer should know.
