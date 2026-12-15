@@ -2,7 +2,8 @@
 
 Long cinematic film, 1920x1080, **6:52.4 (412.365 s)**, 80 lines, 7 takes. "How Airlines Really Make Money: $4.50
 a Passenger". Remake of `L005_airlines` (owner order: no new research; use only the old spec's facts).
-Built in stages by several agents. Stage 1 (15 Dec 2026) is done. Nothing is uploaded, committed or pushed.
+Built in stages by several agents. Stages 1 and 2 (15 Dec 2026) are done: chapters 1-3 are built, 0:00-3:56.
+Nothing is uploaded, committed or pushed.
 
 ## Done (stage 1)
 
@@ -26,13 +27,44 @@ Built in stages by several agents. Stage 1 (15 Dec 2026) is done. Nothing is upl
   moments), five station moves stripped, fixed over three rounds. `out/contact_ch01.jpg`, `out/strips_ch01.jpg`.
   720p draft with voice: `out/draft_ch01.mp4`.
 
+## Done (stage 2)
+
+- **Chapter 2 complete**: `chapters/ch02.py`, lines 17-29, 1:28-2:34. Stations in visiting order:
+  A (0,0) P02 + four numbered reason tags (the fourth red, shake) and a red tag UNSOLD AT DEPARTURE = $0;
+  B (0,1) fuel `Bars` $252B / $350B, red +39 %; C (1,1) profit bar cut in half (the right half fades to a dashed
+  red ghost, HALF GONE), $45B / $23B; D (1,0) 2020 ("????" until spoken), GROUNDED stamp, a red bar plunging under
+  the $0 line, −$137.7B, −$77 per passenger against "2026 FORECAST: +$4.50"; E (2,0) the three loss years hanging
+  on one scale; F (2,1) `Versus` −$182B / $146B over two `StackBar`s built year by year on one scale, the gap a
+  dashed ghost stamped NOT YET; route out from F's right edge.
+- **Chapter 3 complete**: `chapters/ch03.py`, lines 30-45, 2:35-3:56. A (0,0) `Node` / `Flow` deal (thin white
+  MILES streams, a thick gold CASH stream back, coins, P05, a dashed SEAT, LATER return); B (0,1) P03 + `Bars`:
+  $111M sliver against the $6.2B tower, the camera rides the tower up (zoom 1.3) and pulls back to "≈ 56×";
+  C (1,1) P04, `$8.2B` ("$?.?B" until the word, **the film's one `boom`**, shake), $6.2B under it with two
+  underline bars in true proportion, then a `SplitBar` 1 in 8; D (1,0) three `Panel` cards with pictograms;
+  E (2,0) `PaperDoc` R1 (push in to 1.68-1.86, three highlighter strokes + red underline on $21.9 billion), `$6.8B`
+  and the sum $1.8B × 12 ≈ $21.9B; F (2,1) two one-dollar tracks (34¢ gold, 18¢ white), the chapter line in big
+  type; route out from F's right edge, downwards (`bend=-0.1`).
+- Probed (a still per line + in-between moments), every station move and both gate-to-gate whips stripped, fixed
+  over four rounds: `out/contact_ch02.jpg`, `out/contact_ch03.jpg`, `out/strips_ch02.jpg`, `out/strips_ch03.jpg`.
+  720p draft with voice of both chapters: `out/draft_ch02_03.mp4` (88-236 s).
+- New reusable items in `items.py`: `Block` (a rectangle that grows on from one side; `dash=` makes a dashed
+  "ghost" outline), `StackBar` (one bar built from labelled segments in turn, one scale), `Panel` (a rounded
+  card in the look's panel colour; content is added on top as separate items).
+- `scene.py`, `script.json`, `ch01.py` and the kit were not touched. No ctx additions.
+- Departures from LAYOUT.md (positions and hand-offs kept): ch2 A lists the tags beside the photo (four tags
+  on the photo hid it); ch2 C / F use bars with ghosts instead of plain `HBars` / `Versus` only; EARNED is GOLD
+  (not green: LAYOUT's colour rule); ch3 C stacks the two numbers instead of a `Versus` (the $8.2B can be 600
+  tall); ch3 D uses `Panel`s, not `Card`s (engine `Card` is a light panel); ch3 F uses two `SplitBar` dollar
+  tracks, not `HBars`. Labels changed from the script's `typed` to respect rule 4: "SEAT, LATER", "AIRLINE
+  INDUSTRY" (the narrator says "a seat, later" / "the whole airline industry"). `beats.md` was not regenerated.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | State |
 |---|---|---|---|---|---|---|
 | 1 The $4.50 problem | `chapters/ch01.py` | 1-16 | 0.40 | 87.00 | 87 s | BUILT |
-| 2 Why it's so hard | `chapters/ch02.py` | 17-29 | 88.10 | 153.84 | 66 s | to build |
-| 3 The miles machine | `chapters/ch03.py` | 30-45 | 154.94 | 235.53 | 81 s | to build |
+| 2 Why it's so hard | `chapters/ch02.py` | 17-29 | 88.10 | 153.84 | 66 s | BUILT |
+| 3 The miles machine | `chapters/ch03.py` | 30-45 | 154.94 | 235.53 | 81 s | BUILT |
 | 4 Bags, seats & freight | `chapters/ch04.py` | 46-56 | 236.63 | 291.02 | 54 s | to build |
 | 5 Buffett's warning | `chapters/ch05.py` | 57-66 | 292.12 | 339.68 | 48 s | to build |
 | 6 What it means for you | `chapters/ch06.py` | 67-78 (+79-80 finale) | 340.78 | 400.54 (407.76) | 60 s + 11.8 s | to build |
@@ -93,6 +125,14 @@ baseline. Naming in a chapter: `ax, ay = ctx.st(n, 0, 0)` ... one letter per sta
 - Hits: `t = W(i, "word")`; bars and rings start 0.1-0.2 s before the word, numbers land on it, pen marks
   0.25-0.3 s after. A visible change every 6-8 s at most (new item, push-in, or the light moving to
   another part of the station with `light=`).
+- A vertical station move (2900 px) passes over empty board for about 0.3 s: give the next station something
+  that is on the board 0.6 s before its line (a header, an empty `Panel`, a `Num(spin_from=...)` showing "????").
+  Horizontal moves blur at once: leave 0.2 s (not 0.35) before the line ends if a number has just landed.
+- A fact the narrator says late in a line: put its `Num` on the board early with `spin_from=` ("$?.?B" breathing
+  in gold) so the station is never empty, and land it on the word with `dur=0.01`.
+- `Bars` / `HBars` roll their value while the bar grows: pass `fmt=lambda v: ""` (or a constant string) and
+  land a separate `Num` on the word. Negative `Bars` hang below the baseline; their labels sit far below, so pass
+  `label=""` and write the years above the line with `Txt`.
 - Push-ins (zoom 1.25-1.9): check what the tighter frame cuts; move labels so a word is either fully in or
   fully out. At zoom z the frame top is `y_hero - 0.40 * 2160 / z` and the safe bottom `top + 0.74 * 2160 / z`.
 
@@ -131,15 +171,26 @@ every station-to-station move and the whip in from the chapter before.
   grey rows for the rest; they are already listed in `photos.json` `recreations`.
 - P07 is a British Airways cabin: label it PREMIUM CABIN, never Delta. P05 shows an American Express card
   (fine beside the Delta / American Express beat; do not imply endorsement). P08 is a crop of a 2010 photo.
+- The probe tile's black label box (top-left, 190 x 24 px) hides a header that starts under it: that is the
+  label, not a cut. A real cut shows at the tile's edge.
+- `frame(...)` at zoom `Z * 1.05` and above with the centre moved 100 px sideways brings a full-width station's
+  outer edge to within 70 px of the frame edge: keep sideways drifts under 50 px for stations 3500 wide.
+- Chapter 3 B (the tower) rises to y = `by - 730`, into the gap above the station; the wide key frames a block
+  3500 x 1840 centred on `by - 120` (zoom 0.78). Nothing of station A (bottom at `ay + 700`) is in that frame.
+- `Num(x, y, size, 0, 1e9, spin_from=t, fmt=lambda v: "= ??? MILES")` is a label that breathes and never lands
+  (chapter 3 D, card 2).
+- `PaperDoc` header lines are not shrunk to the page: 54 px is the limit for 30 characters on a page 1320 wide.
+- Each `Num(hit=...)` adds an `impact` cue (21 in chapters 2-3, plus the one `boom` at 177.2 s): the sound pass
+  may want to thin them.
 - The placeholder text "CHAPTER n · LINES ... · TO BUILD" disappears when the chapter module exists.
 - Whisper heard line 27's "Add it up" as "start up"; judged a transcription slip, not re-voiced.
 - Film length is 6:52, inside the stage brief (6-7 min) but under `docs/FILM_BRIEF.md`'s 8-10 min for long films.
 
 ## Remaining checklist
 
-- [ ] `chapters/ch02.py` (lines 17-29), probe + strips + contact sheet
-- [ ] `chapters/ch03.py` (lines 30-45): PaperDoc R1; the film's `boom` on $8.2B
-- [ ] `chapters/ch04.py` (lines 46-56)
+- [x] `chapters/ch02.py` (lines 17-29), probe + strips + contact sheet
+- [x] `chapters/ch03.py` (lines 30-45): PaperDoc R1; the film's `boom` on $8.2B (do not add a second boom)
+- [ ] `chapters/ch04.py` (lines 46-56): the route from chapter 3 arrives 1050 above station (2,0), from above
 - [ ] `chapters/ch05.py` (lines 57-66): PaperDocs R2, R3; Timeline
 - [ ] `chapters/ch06.py` (lines 67-78)
 - [ ] `chapters/finale.py` (lines 79-80): thick round-trip route, gate takeaways on their words, end label,
