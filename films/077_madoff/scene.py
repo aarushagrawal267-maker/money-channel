@@ -18,7 +18,7 @@ import numpy as np
 import skia
 
 from engine import (CREAM, HILITE, INK, WHITE, BigText, Chalk, Counter, Film, Item, PaperDoc, PenMark, Print, Stamp,
-                    StringLine, SAMPLING, clamp, draw_label, draw_text, ease_in_out, ease_out_back, ease_out_cubic,
+                    StringLine, SAMPLING, draw_label, draw_text, ease_in_out, ease_out_back, ease_out_cubic,
                     paint, partial_path, ramp, text_width)
 
 GOLD = (245, 197, 66)            # brand gold: money
@@ -342,7 +342,7 @@ class SmoothChart(Item):
 
 # doc.W spreads a line's pauses evenly; these words sit next to a long pause in the Kokoro take, so the
 # estimate is 0.15-0.55 s off. Measured with ffmpeg silencedetect + faster-whisper word times (seconds to add).
-ADJ = {(2, "where"): 0.2, (4, "paid"): -0.2,
+ADJ = {(1, "sixty"): -0.6, (2, "where"): 0.2, (4, "paid"): -0.2,
        (5, "Harry"): -0.3, (5, "warned"): -0.3, (5, "three"): -0.35, (5, "times"): -0.3,
        (6, "Fund"): -0.3, (6, "Fraud"): -0.15, (7, "verified"): -0.25, (7, "trading"): -0.3,
        (8, "two thousand"): -0.15, (8, "eight"): -0.2, (8, "seven"): -0.2,
@@ -382,23 +382,25 @@ def build_film(doc):
     ax, ay = A
     add(Print("P01", ax, ay - 2380, 2000, rot=-1.2, t_in=-1.0))
     add(Tag("BERNARD L. MADOFF", ax, ay - 1090, 330, -1.0, rot=-1.2))
-    add(Money(ax, ay + 830, 1700, 64.8, -2.6, dur=3.2, prefix="$", rgb=WHITE, sfx=False))
+    add(Money(ax, ay + 830, 1700, 64.8, -3.3, dur=3.2, prefix="$", rgb=WHITE, sfx=False))
     add(BigText("BILLION", ax, ay + 1570, 760, -1.0, rgb=WHITE))
     add(BigText("WHERE DID IT GO?", ax, ay + 3560, 600, -1.0, rgb=(30, 26, 22), shadow=False, bar=HILITE, bar_h=0.92))
     cue("boom", 0.02, 0.5)
     cue("ticks", 0.05, 0.5)
     # 1 "...On paper."
     t_paper = W(1, "On paper")
-    add(Note("ON CLIENT STATEMENTS, NOV. 2008", ax, ay + 1970, 280, t_paper + 0.3, type_on=0.5))
+    add(Note("ON CLIENT STATEMENTS, NOV. 2008", ax, ay + 1970, 280, W(1, "sixty") - 0.3, type_on=0.6))   # as the number is spoken
     add(Stamp("ON PAPER", ax, ay + 2500, size=470, rot=-5, t_in=t_paper - 0.05, rgb=PEN))
     # 2 "Most of it never existed. So where was the money?"
     add(PenMark("strike", ax, ay + 360, 3700, 220, t_in=W(2, "never") - 0.05, dur=0.32, width=110, seed=4, rgb=PEN))
     add(PenMark("ellipse", ax, ay + 3320, 4450, 1150, t_in=W(2, "where") - 0.1, dur=0.6, width=44, seed=9, rot=-1.5, rgb=PEN))
 
     look(0.0, ax, ay, 0.615, -0.8, radius=3600, strength=0.4)
-    look(W(1, "sixty"), ax, ay + 250, 0.68, -0.4, radius=3300, strength=0.45)
-    look(t_paper + 0.35, ax, ay + 1300, 0.80, 0.3, radius=2600)
-    look(E_(1) + 0.2, ax, ay + 1350, 0.82, 0.5, radius=2500)
+    look(W(1, "sixty") - 0.5, ax, ay + 100, 0.64, -0.6, radius=3400, strength=0.4)
+    look(W(1, "sixty") + 0.6, ax, ay + 800, 0.81, -0.1, radius=2500)          # push in on the number as it is said
+    look(t_paper - 0.15, ax, ay + 1000, 0.82, 0.1, radius=2500)
+    look(t_paper + 0.35, ax, ay + 1450, 0.80, 0.3, radius=2600)
+    look(E_(1) + 0.2, ax, ay + 1500, 0.82, 0.5, radius=2500)
     look(W(2, "never") + 0.3, ax, ay + 1000, 0.84, -0.3, radius=2400)
     look(W(2, "where") + 0.45, ax, ay + 2300, 0.74, -0.8, radius=2700)
     look(E_(2) + 0.1, ax, ay + 2400, 0.76, -1.0, radius=2600)
@@ -436,7 +438,7 @@ def build_film(doc):
         add(BigText(yr, cx - 900 + 900 * k, cy - 2400, 380, t3[k] + 0.05, rgb=HILITE))
     # 6 "His last report: The World's Largest Hedge Fund Is a Fraud."
     spans = memo.phrase_spans(res, "The World's Largest Hedge Fund is a Fraud")
-    hl_t = [W(6, "World") - 0.2, W(6, "Largest") + 0.1, W(6, "Fund") - 0.05, W(6, "Fraud") - 0.2]
+    hl_t = [W(6, "World") - 0.2, W(6, "Largest") - 0.05, W(6, "Fund") - 0.05, W(6, "Fraud") - 0.2]
     for k, ((hx, hy), hw) in enumerate(spans):
         add(PenMark("highlight", hx, hy - 6, hw + 70, 0, t_in=hl_t[min(k, 3)], dur=0.4, width=270, rot=1.5, seed=11 + k))
     # 7 "They never verified his trading with an outside party."
@@ -475,8 +477,8 @@ def build_film(doc):
     for k in range(3):
         cue("heartbeat", W(9, "it's") - 0.3 + k * 0.85, 0.5)
 
-    look(L(8) + 0.35, dx, dy - 2200, 1.0, 0.6, radius=2200)
-    look(W(8, "eight") + 0.3, dx, dy - 2000, 0.96, 0.4, radius=2300)
+    look(L(8) + 0.35, dx, dy - 2950, 1.0, 0.6, radius=2200)
+    look(W(8, "eight") + 0.3, dx, dy - 2700, 0.96, 0.4, radius=2300)
     look(W(8, "seven") + 0.1, dx, dy - 1400, 0.88, 0.1, radius=2700)
     look(E_(8) + 0.1, dx, dy - 1350, 0.89, 0.0, radius=2700)
     look(W(9, "wasn't") + 0.35, dx, dy - 1000, 0.90, -0.3, radius=2600)

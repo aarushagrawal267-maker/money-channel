@@ -16,7 +16,8 @@ case "$STEP" in
     python3 $S/make_beats.py --project "$P" 2>&1 | q
     python3 $S/tts_say.py --project "$P" --cmd "python3 $PWD/tools/kokoro_take.py {txt} {out} af_heart $SPEED 650" 2>&1 | q
     python3 $S/split_takes.py --project "$P" 2>&1 | q | tail -4
-    if [ "$FMT" = short ]; then NARR="--lead 0.3 --tail 1.2"; else NARR=""; fi   # Shorts: start at once, loop quickly
+    # Shorts: start at once, loop quickly. meta.json may set "lead" / "tail" (seconds) for a film.
+    NARR=$(python3 -c "import json;m=json.load(open('$P/meta.json'));s=m.get('format','short')=='short';l=m.get('lead',0.3 if s else None);t=m.get('tail',1.2 if s else None);print(('--lead %s '%l if l is not None else '')+('--tail %s'%t if t is not None else ''))")
     python3 $S/build_narration.py --project "$P" $NARR 2>&1 | q | tail -2
     python3 $S/get_fonts.py --project "$P" 2>&1 | q
     [ -f "$P/map.json" ] && python3 $S/make_map.py --project "$P" 2>&1 | q

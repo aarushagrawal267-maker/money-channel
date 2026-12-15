@@ -64,5 +64,7 @@
    "cutout": true
   }
  },
- "build_notes": "After `tools/film_build.sh films/077_madoff voice`, the narration was rebuilt with `build_narration.py --project films/077_madoff --lead 0.3 --tail 1.4` (the wrapper's defaults are 0.9 s of silence before the first word and a 3 s tail, too slow for a Short's hook and loop). scene.py also caps the tail at 1.4 s, so a plain `voice` re-run still works: the film is then 0.6 s longer at the start."
+ "build_notes": "After `tools/film_build.sh films/077_madoff voice`, the narration was rebuilt with `build_narration.py --project films/077_madoff --lead 0.3 --tail 1.4` (the wrapper's defaults are 0.9 s of silence before the first word and a 3 s tail, too slow for a Short's hook and loop). scene.py also caps the tail at 1.4 s, so a plain `voice` re-run still works: the film is then 0.6 s longer at the start.",
+ "tail": 1.4,
+ "lead": 0.3
 }
