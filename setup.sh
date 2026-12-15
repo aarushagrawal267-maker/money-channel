@@ -18,4 +18,8 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
 done
 ls /usr/share/fonts/opentype/inter/InterDisplay-Black.otf >/dev/null 2>&1 || \
   { apt-get install -y -q fonts-inter >/dev/null 2>&1 || echo "WARNING: Inter fonts missing (apt install fonts-inter)"; }
+# cinematic-film skill (.claude/skills/cinematic-film): Skia film engine; skia needs libEGL
+python3 -m pip install -q skia-python || echo "WARNING: skia-python not installed (cinematic-film skill)"
+python3 -c "import skia" 2>/dev/null || { apt-get install -y -q libegl1 libgl1 >/dev/null 2>&1 || \
+  (apt-get update -q >/dev/null 2>&1 && apt-get install -y -q libegl1 libgl1 >/dev/null 2>&1) || echo "WARNING: libegl1 missing"; }
 echo "Setup complete."
