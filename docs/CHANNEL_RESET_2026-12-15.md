@@ -2,7 +2,7 @@
 
 The owner is deleting every video on the channel and restarting from zero. New videos are cinematic films
 (`cinematic-film` skill, `docs/FILM_BRIEF.md`). This is the record of what was on the channel at the reset
-(86 videos incl. duplicates and scheduled ones; 1,922 views; 8 subscribers), so each topic can be remade.
+(83 videos incl. duplicate copies and scheduled ones; 1,922 views; 8 subscribers), so each topic can be remade.
 Machine-readable list with remake status: `pipeline/remake_queue.json`.
 
 ## Long videos (10)
@@ -91,3 +91,13 @@ Machine-readable list with remake status: `pipeline/remake_queue.json`.
 
 - L016_mcdonalds: How McDonald's Really Makes Money
 - L017_debt_payoff: How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math
+
+## Planned long videos that were numbered but never written (also to be made as films)
+
+- L007_upi: How India Built a Free Payment System Used 20 Billion Times a Month
+- L008_stock_market: What Actually Happens When You Buy a Stock
+- L011_buffett: Warren Buffett: How the Fortune Was Actually Built
+- L012_nokia: The Rise and Fall of Nokia
+- L013_dhirubhai: Dhirubhai Ambani: How Reliance Was Built (India story)
+
+Long topics in total: 10 on the channel (15 copies, because 5 had an old and a re-edited copy) + 2 written, never uploaded + 5 planned = **17** (L001 to L017).
