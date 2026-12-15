@@ -18,3 +18,13 @@
   stages: stage 1 (script, voice, LAYOUT.md, scaffolding, chapter 1) is running; then one agent per 1-2 chapters
   reading `films/L018_airlines/STATE.md`, then a finishing agent (pull-back, full render, captions, review).
   The account's 5-hour usage limit stopped two agents once: run ONE film agent at a time.
+
+- 16 Dec, ~02:30 IST: `L018_airlines` (6:52, six chapters) is FINISHED and reviewed (final contact sheet clean;
+  one 0.3 s label overlap at 6:17.9 is fixed in source but not in the rendered file: it will be right after any
+  re-render). Upload spec, thumbnail and chapters file are built. Staged method that worked for a long film:
+  stage 1 (script, voice, LAYOUT.md, scaffolding, ch 1), then 2 chapters per agent reading STATE.md, then a final
+  agent (last chapter, finale, continuity pass, full render, review). About 350-400k tokens per stage, 51 min render.
+- Ready to schedule (5 films): 077_madoff, 078_how_banks_make_money, 079_raise_vs_switch, 080_credit_score,
+  L018_airlines. Owner has not named a voice yet: at the morning run, schedule them with the current voice unless
+  the owner has answered (Shorts: next free 06:30 / 18:30 / 22:30 IST slots, at least 3 h ahead; L018: Wed 16 Dec
+  23:30 IST), run tools/upload_pending.sh, then continue the queue ONE film agent at a time.

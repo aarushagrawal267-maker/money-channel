@@ -1,0 +1,606 @@
+{
+ "id": "L018_airlines",
+ "film": true,
+ "format": "long",
+ "title": "How Airlines Really Make Money: $4.50 a Passenger",
+ "description": "The world's airlines are expected to earn about $4.50 of net profit per passenger in 2026, a 2% margin, and the industry has never had a net margin above 5%. So what actually pays? Credit card miles, bag fees, premium cabins and cargo. We break down the economics of flying, the 2020 losses, United's $21.9 billion loyalty program, Warren Buffett's airline warning, and what it means for your miles.\n\nThe per-flight example (180 seats, 84% full) and the miles/card examples are simple illustrations, not airline data. 2025 industry figures are IATA estimates; 2026 figures are IATA forecasts.\n\nSources:\n- IATA, industry outlook press release (7 June 2026): https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability/\n- IATA, Industry Statistics fact sheet (June 2026): https://www.iata.org/en/iata-repository/pressroom/fact-sheets/industry-statistics/\n- IATA, Chart of the Week, Profits and Margins to Shrink in 2026 (19 June 2026)\n- US Bureau of Transportation Statistics, US Airlines gained $6.0 billion in 2025 (May 12, 2026): https://www.bts.gov/newsroom\n- Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): https://ir.delta.com\n- American Airlines Group, 2025 Form 10-K and Q4 2025 earnings release (Jan 27, 2026): https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006201\n- United Airlines Holdings, Form 8-K and MileagePlus investor presentation (June 15, 2020): https://www.sec.gov/Archives/edgar/data/100517/000110465920073190/tm2022354d3_8k.htm\n- United, Completion of MileagePlus Senior Secured Notes Offering (July 2, 2020): https://united.mediaroom.com/2020-07-02-United-Announces-Completion-of-MileagePlus-Senior-Secured-Notes-Offering\n- Berkshire Hathaway 2007 shareholder letter: https://www.berkshirehathaway.com/letters/2007ltr.pdf\n\nFor education only. Not financial advice.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#airlines #businessbreakdown #frequentflyer #creditcards #personalfinance",
+ "tags": [
+  "how airlines make money",
+  "airline business model",
+  "airline profits",
+  "airline miles",
+  "frequent flyer programs",
+  "credit card rewards",
+  "baggage fees",
+  "MileagePlus",
+  "Delta American Express",
+  "Warren Buffett airlines",
+  "business breakdown",
+  "economics explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo ganan dinero las aerolíneas: $4.50 por pasajero",
+   "summary": "Las aerolíneas del mundo ganarán unos 4,50 dólares por pasajero en 2026, un margen del 2 %. Entonces, ¿de dónde sale el dinero? Millas vendidas a bancos, tarifas de equipaje, cabinas premium y carga. Explicamos la economía de volar y qué significa para tus millas."
+  },
+  "pt": {
+   "title": "Como as aéreas realmente lucram: $4.50 por passageiro",
+   "summary": "As companhias aéreas do mundo devem lucrar cerca de US$ 4,50 por passageiro em 2026, uma margem de 2%. Então, de onde vem o dinheiro? Milhas vendidas a bancos, taxas de bagagem, cabines premium e carga. Explicamos a economia da aviação e o que isso significa para as suas milhas."
+  },
+  "hi": {
+   "title": "एयरलाइंस असल में पैसा कैसे कमाती हैं: $4.50 प्रति यात्री",
+   "summary": "2026 में दुनिया की एयरलाइंस को हर यात्री पर लगभग 4.50 डॉलर का ही मुनाफ़ा होने का अनुमान है, यानी सिर्फ़ 2% मार्जिन। तो पैसा कहाँ से आता है? बैंकों को बेचे गए माइल्स, बैगेज फ़ीस, प्रीमियम सीटें और कार्गो। इस वीडियो में उड़ान का अर्थशास्त्र और आपके माइल्स पर इसका असर।"
+  },
+  "id": {
+   "title": "Cara Maskapai Sebenarnya Cari Uang: $4.50 per Penumpang",
+   "summary": "Maskapai dunia diperkirakan hanya untung sekitar 4,50 dolar AS per penumpang pada 2026, margin 2%. Lalu dari mana uangnya? Mil yang dijual ke bank, biaya bagasi, kabin premium, dan kargo. Kami jelaskan ekonomi penerbangan dan artinya bagi mil Anda."
+  },
+  "de": {
+   "title": "Wie Airlines wirklich Geld verdienen: $4.50 pro Passagier",
+   "summary": "Die Airlines der Welt verdienen 2026 voraussichtlich nur rund 4,50 US-Dollar pro Passagier, eine Marge von 2 %. Woher kommt also das Geld? Meilen, die an Banken verkauft werden, Gepäckgebühren, Premium-Kabinen und Fracht. Wir erklären die Ökonomie des Fliegens und was sie für Ihre Meilen bedeutet."
+  },
+  "fr": {
+   "title": "Ce que gagnent vraiment les compagnies aériennes : $4.50 par passager",
+   "summary": "Les compagnies aériennes mondiales devraient gagner environ 4,50 dollars par passager en 2026, soit une marge de 2 %. D'où vient donc l'argent ? Des miles vendus aux banques, des frais de bagages, des cabines premium et du fret. Nous expliquons l'économie du transport aérien et ce que cela change pour vos miles."
+  }
+ },
+ "thumbnail": {
+  "big": "3 SEATS",
+  "line": "From a loss",
+  "tag": "SO WHAT PAYS?",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/american_airlines_777_cabin.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Four dollars and fifty cents. That is all airlines are expected to keep per passenger this year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each passenger brings in about two hundred and twenty-nine dollars. About two cents of every dollar is profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So if flying barely pays, what does?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The answer hides in your wallet, your suitcase, and the front of the plane.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And one credit card company paid an airline more than that airline's entire profit before tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The International Air Transport Association expects airlines to take in one point one seven trillion dollars this year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Net profit? Just twenty-three billion dollars. A margin of two percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And that is not bad luck. The industry has never posted a net margin above five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fuel alone is about thirty-one percent of all costs. Staff, another twenty-four percent. Together, more than half.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And planes are not flying empty. A record eighty-four percent of seats are expected to be filled this year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Picture one plane with one hundred and eighty seats, eighty-four percent full. That is about a hundred and fifty-one passengers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At two hundred and twenty-nine dollars each, that flight brings in about thirty-four thousand six hundred dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At four fifty each, the airline keeps about six hundred and eighty dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now lose just three passengers. Same crew, nearly the same fuel.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About six hundred and ninety dollars of revenue is gone, and the profit goes with it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Airlines fly three seats away from a loss. So why can't they fix that?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An empty seat cannot be saved for later. Once the door closes, it is worth nothing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most costs are fixed. And rivals can add seats on your route fast.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then come the shocks. And they hit every airline at once.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take this year. War in the Middle East pushed the fuel bill up nearly forty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From two hundred and fifty-two billion dollars last year to three hundred and fifty billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is expected to cut the industry's profit roughly in half, from forty-five billion dollars to twenty-three billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But nothing compares to twenty twenty. The pandemic grounded the world.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Airlines lost about one hundred and thirty-eight billion dollars in a single year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is about seventy-seven dollars lost on every passenger who flew.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the losses kept coming. Forty billion dollars more in twenty twenty-one, and three and a half billion in twenty twenty-two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Add it up. Three years, about a hundred and eighty-two billion dollars lost.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every profit since then, this year's forecast included, adds up to about a hundred and forty-six billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Still not enough to win it back. So how do airlines keep going? Follow the miles.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Airlines sell miles to banks. Banks hand them to you as credit card rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And you redeem them for a seat, later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take American Airlines. Last year, its net profit was just one hundred and eleven million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its credit card and other partners paid it six point two billion dollars in cash. About fifty-six times more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At Delta, American Express alone paid eight point two billion dollars last year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is more than Delta's entire profit before tax: six point two billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It works out to about one in every eight dollars Delta brought in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why do airlines love this? The bank pays cash today. The seat comes later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The airline decides how many miles a seat costs. And some miles are never used at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How valuable is this? When the pandemic grounded its planes, United needed cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So it borrowed six point eight billion dollars, backed by its loyalty program, Mileage Plus.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In its filing, United valued Mileage Plus at about twenty-one point nine billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is roughly twelve times what the program earned the year before: about one point eight billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Mileage Plus kept about thirty-four cents of every dollar as cash earnings. The whole airline industry, about eighteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So a big part of an airline's value is not the planes. It is the miles.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And miles are not the only hidden money maker.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next, fees. Last year, US airlines collected seven point four billion dollars in baggage fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Those same airlines earned six billion dollars in total, after tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fees are not pure profit. But bags alone brought in more than the whole industry earned.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Worldwide, fees and other extras are expected to bring in a hundred and sixty-five billion dollars this year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is more than air cargo, at a hundred and sixty-two billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then there is the front of the plane.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At Delta, premium cabin revenue grew seven percent last year, to about twenty-two point one billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Main cabin fell five percent, to twenty-three point four billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Premium now brings in almost as much as the main cabin, from far fewer seats.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Put it all together. Only about seventy-two cents of every airline dollar comes from passenger tickets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So would you want to own an airline? Warren Buffett has an answer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Warren Buffett put it bluntly, in a letter to his shareholders.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The worst sort of business, he wrote, is one that grows rapidly,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "requires significant capital to engender the growth, and then earns little or no money. Think airlines.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then came his most famous line, about the Wright brothers' first flight at Kitty Hawk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A farsighted capitalist, he wrote, would have done his successors a huge favor by shooting Orville down.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He spoke from experience. Berkshire had bought US Air preferred stock.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Soon after, the airline went into a tailspin and stopped paying the dividend.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Berkshire got lucky and sold at a hefty gain. In the decade after, the airline went bankrupt. Twice.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Airlines connect the world. But a huge, popular business can still be a poor one to own.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And you are part of this machine too, every time you swipe.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, know what a mile is worth. Say a flight costs two hundred and fifty dollars, or twenty-five thousand miles.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then each mile is worth one cent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the airline raises that seat to thirty-five thousand miles. Same seat.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your miles are now worth about seven tenths of a cent each.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You just lost almost thirty percent of their value, and nobody asked you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Miles are a currency the airline prints, and it can change their value at any time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So do not hoard them. Earn them, then spend them on something you actually want.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, card rewards are not free. Say a card costs ninety-five dollars a year, earning one mile per dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At one cent a mile, it takes nine thousand five hundred dollars of spending a year just to cover the fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Carry a balance, and it gets worse. Two thousand dollars of debt at twenty percent interest costs about four hundred dollars a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The miles from that spending are worth about twenty dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And remember who the airline's best customer really is. Every time you swipe, your bank pays the airline.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Airlines barely make money flying. They make it from miles, fees, front seats and freight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now you know where to look.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/american_airlines_777_cabin.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/delta_jets_at_gate_amsterdam.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/american_airlines_737_at_gate.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/delta_a350_in_flight.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_visa_mc_amex.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/airport_baggage_claim_suitcases.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/premium_cabin_first_class.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/warren_buffett_2010_cropped.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_card_tap_terminal_hand.jpg"
+   }
+  }
+ ]
+}

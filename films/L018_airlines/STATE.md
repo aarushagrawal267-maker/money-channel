@@ -135,7 +135,26 @@ built, the full film is rendered and reviewed: `out/final_captions.mp4` (1920x10
   No earlier chapter file was edited. `scene.py`, `script.json`, the voice and the kit were not touched.
 - Probes: `out/contact_ch06.jpg` (a still per line + in-between moments + the finale), `out/strips_ch06.jpg` (the whip
   in from chapter 5, the five station moves, the pull-back).
-RENDER_NOTES
+- **Final render** (20:37 UTC, 15 Dec): `tools/film_build.sh films/L018_airlines final` took 51 min on this 4-CPU
+  machine (sound + mix 1.5 min, 12,371 frames at 1080p on 3 workers 35.5 min, burned captions 14 min; not the 70-100
+  min first feared). Mix: -15.0 LUFS. `out/final_captions.mp4` is 1.06 GB (6:52.3, h264 + aac), `out/final.mp4` 1.37 GB.
+- **Review of the finished film** (`out/contact_sheet_final.jpg`: 37 frames, one every 12 s plus the first, the final
+  hold and the last): frame 0 is the hook (photo, question, $4.50); captions (highlighter style, bottom band) are
+  readable and never over a hero; no empty frame except two mid-whip frames in the pauses between lines (2:18, 3:18);
+  the final composition holds bright from 6:44 to 6:51.7, then the 0.7 s fade (the very last frame is near black).
+  One blemish, left in: at 6:17.9 the fading label A YEAR OF SPENDING ON THE CARD crosses the breathing "$?,???" for
+  about 0.3 s. **`chapters/ch06.py` was fixed for this AFTER the render** (the label's `t_out` is now `L(75) - 0.85`),
+  so the source is 0.6 s of one label fade ahead of `out/final*.mp4`; the next render picks it up. Not worth 51 min.
+- **Transcript check** (faster-whisper `small.en` on `audio/narration.m4a`, diffed against `spoken`; 85.9 % raw match,
+  every difference but these is number formatting): line 27 "Add it up" heard as "added up"; line 33 "paid it six
+  point two" heard as "paid at 6.2"; lines 53-54 "main cabin" written "Maine cabin" (a homophone); line 79 "make it
+  from miles" heard as "make it for miles". All small; nothing was re-voiced.
+- `tools/film_spec.py`: chapters file 0:00 / 0:25 / 1:28 / 2:34 / 3:56 / 4:52 / 5:40 (matches the line times); the
+  thumbnail (3 SEATS / FROM A LOSS over the cabin photo) reads well; its `tag` text (SO WHAT PAYS?) is not drawn.
+- **For a re-render**: run only `tools/film_build.sh films/L018_airlines final` (never `voice`), then
+  `python3 tools/film_spec.py films/L018_airlines`. Do not edit scene files while it runs (the workers import them).
+  If the end-screen area is not wanted, change `zf` and `c1` in finale.py (the board's share of the frame and its
+  left / top margin) and give station F back its centre (`fcx` in ch06.py).
 
 ## Chapters: lines and times
 

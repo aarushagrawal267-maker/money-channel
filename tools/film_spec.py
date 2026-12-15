@@ -29,7 +29,13 @@ json.dump(spec, open(out, "w"), ensure_ascii=False, indent=1)
 os.makedirs(os.path.join(ROOT, "output"), exist_ok=True)
 video = os.path.join(proj, "out", "final_captions.mp4")
 if os.path.exists(video):
-    shutil.copy(video, os.path.join(ROOT, "output", meta["id"] + ".mp4"))
+    dst = os.path.join(ROOT, "output", meta["id"] + ".mp4")
+    if os.path.getsize(video) > 400e6:      # film grain makes long renders ~1 GB: re-encode for a reliable upload
+        import subprocess
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", video, "-c:v", "libx264", "-crf", "21", "-preset", "medium",
+                        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", dst], check=True)
+    else:
+        shutil.copy(video, dst)
     sys.path.insert(0, os.path.join(ROOT, "pipeline"))
     if spec["thumbnail"]:
         if spec["format"] == "long":

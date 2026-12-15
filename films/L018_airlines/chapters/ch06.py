@@ -167,7 +167,7 @@ def build(film, doc, ctx):
     add(Txt("OF YEARLY SPENDING TO BREAK EVEN", x0 + hw + 90, dy + 410, 150, W(75, "spending") - 0.1, align="left", track=0.05,
             max_w=x1 - x0 - hw - 90))
     add(Block(x0, yb - 55, x1, yb + 55, t_earn + 0.3, rgb=S.mute, dash=(46, 34), width=8, alpha=0.7, t_out=W(75, "takes") + 0.9))
-    add(Txt("A YEAR OF SPENDING ON THE CARD", x0, yb - 110, 125, t_earn + 0.4, rgb=S.mute, align="left", track=0.07, t_out=L(75) - 0.2))
+    add(Txt("A YEAR OF SPENDING ON THE CARD", x0, yb - 110, 125, t_earn + 0.4, rgb=S.mute, align="left", track=0.07, t_out=L(75) - 0.85))
     add(Block(x0, yb - 55, x1, yb + 55, W(75, "takes"), dur=1.5, rgb=S.mute, glow=False))
     sl = (x1 - x0) * F.cpm / 100                                              # one cent back per dollar: 1 % of the bar
     add(Block(x0, yb - 95, x0 + sl, yb + 95, t_cov - 0.1, dur=0.3, rgb=GOLD, grow="up", radius=8))
