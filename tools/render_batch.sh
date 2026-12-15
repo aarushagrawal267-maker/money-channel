@@ -8,6 +8,16 @@ mkdir -p output
 for id in "$@"; do
   spec="pipeline/specs/$id.json"
   out="output/$id.mp4"
+  start=$(date +%s)
+  if [ -d "films/$id" ]; then                      # cinematic-film project (docs/FILM_BRIEF.md)
+    spec="films/$id/scene.py"
+    if [ -s "$out" ] && [ "$out" -nt "$spec" ]; then echo "skip $id (up to date)" | tee -a output/batch.log; continue; fi
+    { tools/film_build.sh "films/$id" voice && tools/film_build.sh "films/$id" final && python3 tools/film_spec.py "films/$id"; } >>output/batch.log 2>&1
+    status=$?
+    dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$out" 2>/dev/null)
+    echo "$(date +%H:%M) $id status=$status length=${dur:-?}s took=$(( $(date +%s) - start ))s (film)" | tee -a output/batch.log
+    continue
+  fi
   if [ -s "$out" ] && [ "$out" -nt "$spec" ]; then echo "skip $id (up to date)" | tee -a output/batch.log; continue; fi
   start=$(date +%s)
   if [[ "$id" == L* ]]; then r=pipeline/render_long.py; w="output/work_$id"; else r=pipeline/render.py; w="output/work_$id"; fi

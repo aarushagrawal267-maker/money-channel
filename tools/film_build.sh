@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# Build steps for a cinematic-film project (films/<name>), with our Kokoro voice.
+#   tools/film_build.sh films/NAME voice          beats lint -> Kokoro takes -> split -> narration/timing -> fonts, map, assets
+#   tools/film_build.sh films/NAME probe 2,5,9    stills at those seconds (1280x720, or 540x960 for vertical) -> out/probe/
+#   tools/film_build.sh films/NAME final          cues -> sfx -> mix -> full render -> captions -> out/final_captions.mp4
+# Size comes from films/NAME/meta.json "format": "short" (1080x1920) or "long" (1920x1080).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+P="$1"; STEP="$2"; S=.claude/skills/cinematic-film/scripts
+FMT=$(python3 -c "import json,sys;print(json.load(open('$P/meta.json')).get('format','short'))")
+SPEED=$(python3 -c "import json,sys;print(json.load(open('$P/meta.json')).get('speed',1.0))")
+if [ "$FMT" = short ]; then SIZE=1080x1920; DRAFT=540x960; else SIZE=1920x1080; DRAFT=1280x720; fi
+q() { grep -v "Fontconfig" || true; }
+case "$STEP" in
+  voice)
+    python3 $S/make_beats.py --project "$P" 2>&1 | q
+    python3 $S/tts_say.py --project "$P" --cmd "python3 $PWD/tools/kokoro_take.py {txt} {out} af_heart $SPEED 650" 2>&1 | q
+    python3 $S/split_takes.py --project "$P" 2>&1 | q | tail -4
+    python3 $S/build_narration.py --project "$P" 2>&1 | q | tail -2
+    python3 $S/get_fonts.py --project "$P" 2>&1 | q
+    [ -f "$P/map.json" ] && python3 $S/make_map.py --project "$P" 2>&1 | q
+    python3 $S/prep_assets.py --project "$P" 2>&1 | q
+    python3 $S/make_beats.py --project "$P" 2>&1 | q | tail -3 ;;
+  probe)
+    python3 $S/render.py --project "$P" --probe "$3" --size $DRAFT 2>&1 | q | tail -2 ;;
+  strip)
+    python3 $S/render.py --project "$P" --strip "$3" --size $DRAFT 2>&1 | q | tail -2 ;;
+  final)
+    python3 $S/render.py --project "$P" --cues 2>&1 | q | tail -1
+    python3 $S/build_sfx.py --project "$P" 2>&1 | q | tail -1
+    python3 $S/mix_soundtrack.py --project "$P" 2>&1 | q | tail -1
+    python3 $S/render.py --project "$P" --size $SIZE --out out/final.mp4 --audio audio/mix.m4a 2>&1 | q | tail -1
+    python3 $S/burn_captions.py --project "$P" --video out/final.mp4 --audio audio/mix.m4a --style highlighter --out out/final_captions.mp4 2>&1 | q | tail -1
+    python3 $S/burn_captions.py --project "$P" --srt-only --out out/captions.srt 2>&1 | q | tail -1
+    python3 $S/fetch_commons.py credits --project "$P" 2>&1 | q | tail -1 ;;
+  *) echo "unknown step $STEP"; exit 2 ;;
+esac

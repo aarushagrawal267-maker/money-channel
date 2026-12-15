@@ -1,0 +1,94 @@
+# Cinematic film brief (Penny to Billion)
+
+Owner order, 15 Dec 2026: new videos are made with the `cinematic-film` skill "at its max extent", and must be
+outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-channel`.
+
+## Read first (in this order)
+1. `.claude/skills/cinematic-film/SKILL.md`, then `references/story.md`, `references/film.md`, `references/sound.md`,
+   `references/performance.md`.
+2. `.claude/skills/cinematic-film/assets/wright-flyer/scene.py` + its `script.json` / `photos.json` (every item type),
+   and `assets/template/scene.py` (cards, arrows, counter).
+3. `.claude/skills/cinematic-film/scripts/engine.py`: read the classes you use (signatures and `draw`), and
+   `Film`, `Renderer`, `LOOKS`.
+4. Channel rules: `docs/AUTOPILOT.md` section A step 4 ("Retention rules", "From Analytics", voice respellings).
+
+## Our tools (use these, not the skill's raw commands)
+- `tools/film_build.sh films/<id> voice` : beats lint -> Kokoro voice (`af_heart`) -> split -> timing -> fonts, map, assets.
+  Fix every lint warning and every line `split_takes.py` flags.
+- `tools/film_build.sh films/<id> probe 2,5.5,9` : stills (540x960 for Shorts, 1280x720 for long) in `out/probe/`.
+  `... strip 16.8:21.7:12` : a camera move as a contact sheet.
+- `tools/film_build.sh films/<id> final` : sound effects, mix, full render, burned captions ->
+  `films/<id>/out/final_captions.mp4`, `out/captions.srt`, `credits.md`.
+- Photos: the skill's `fetch_commons.py` search does NOT work here (Wikimedia answers 429 to this machine). Use
+  `python3 tools/fetch_photo.py search "QUERY" --out <scratch dir>` (look at `sheet.jpg`), then
+  `python3 tools/fetch_photo.py get <openverse_id> <name>` (only CC BY / CC0 / PD), then
+  `python3 tools/film_photo.py films/<id> P01 <name> "what it shows" [--kind doc] [--crop l,t,r,b]`.
+  ~150 credited photos already exist in `assets/photos/` (`ls assets/photos/*.jpg`); reuse where they fit.
+  Openverse allows ~20 searches a minute. Right person, right company, nothing implying endorsement.
+- `films/<id>/meta.json` (you write it):
+  `{"id": "...", "format": "short"|"long", "speed": 1.0, "title": "...", "description": "...", "tags": [...],
+    "localizations": {"es": {"title","summary"}, "pt", "hi", "id", "de", "fr"}, "sources": ["..."],
+    "thumbnail": {"big": "...", "line": "...", "color": "gold", "photo": {"file": "assets/photos/x.jpg", "focus": [0.5,0.5]}}}`
+  Title <= 60 characters, the question people type into search first, no "#shorts". Description: 2-3 sentence
+  summary with natural search phrases, then assumptions / sources (name + date + URL) / "For education only. Not
+  financial advice.", 3-5 hashtags on the last line. Hindi in Devanagari with brand and person names in Latin script.
+
+## Format
+- **Short**: vertical 1080x1920, 35-50 s, 90-125 spoken words, 12-16 lines. The renderer scales by width
+  (world 3840 px wide at zoom 1), so a vertical frame at zoom 1 shows 3840 x 6827 world px: lay the board out
+  for a tall frame (stack things vertically, heroes about 3000 world px wide at most at zoom 1).
+  - Captions are burned into the bottom 26%, and YouTube's own buttons cover the right edge and the bottom ~18%.
+    Keep every hero, number and label inside the top 70% of the frame and away from the right 12%.
+    (Camera looks at the frame centre: aim it BELOW the hero so the hero sits in the upper half.)
+  - Frame 0 must hook: set `film.fade_in = 0.0`, and have the hook question (huge type) + the payoff number or
+    the key photo already on screen at t=0 (`t_in` negative or 0). 55.7% of our Shorts viewers swipe away in the
+    first second or two; nothing may "arrive" before there is something to look at.
+  - Pace: a new thing appears or the camera moves at least every ~2.5 s. No dead holds.
+  - Last line flows back into the first line (the Short loops). `film.fade_out = 0.25`.
+- **Long**: 1920x1080, 8-10 min, 1,300-1,600 words, built section by section (probe each before the next).
+
+## Story and facts (non-negotiable)
+- Every number, date and quote: confirmed from a primary or reputable source you actually opened today
+  (filings, court records, regulators, company releases, major outlets). Put each in `script.json` `fact_notes`
+  with source + date + URL. Computed numbers: show the arithmetic in `fact_notes` and re-check it in Python.
+  If you cannot confirm it, leave it out. Disputed anecdotes are flagged as such or dropped.
+- No stock tips, no "buy this", no get-rich-quick. Founder / company stories: no myths, no hero worship, end
+  with one usable lesson. Allegations about real people: only what a court or regulator found, named as such.
+- Skill rule 7: nothing invented that looks real. A document drawn in code (`PaperDoc`, `Ledger`) quotes only
+  words that were really written, and is listed in `photos.json` `recreations`. No AI images of real people or events.
+- The narrator never speaks as a person or expert ("I", "we"). No spoken "follow / subscribe".
+- Voice (Kokoro): numbers as words in `spoken`; no hyphenated acronyms; respell names it mangles and check with
+  `python3 -c "from kokoro_onnx import Kokoro; k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin'); print(k.tokenizer.phonemize('Name','en-us'))"`.
+  `text` keeps the real spelling (captions show `text`).
+
+## Use the engine fully (this is the point)
+- One board, one continuous camera: push-ins to land on a hero, pull-backs to show connections, whips between
+  clusters along `StringLine` / `Route`, a composed final pull-back. Every hit lands on its spoken word (`doc.W`).
+- Use the right item for each beat: `Print` (+ `label`, torn `paper=True` clippings, `FilmFrame`), `PaperDoc` with
+  highlighted phrase (`phrase_spans` + `PenMark("highlight")`), `Ledger` / `OpenLedger`, `Stamp`, `Counter`,
+  `BigText` (bars, type-on), `PenMark` (ellipse, underline, strike, arrow), `Chalk`, `DotField`, `Card`,
+  `GeoMap` + `RegionFill` + `XMarker` / `MapPin` + `Route` when the story moves between places.
+- Money needs charts: write your own `Item` subclasses in `scene.py` for bars / lines / flows that draw on in
+  time with the voice (give them `bounds()`; see "Write a new item" in `references/film.md`).
+- Pick one look per film: `wall` / `slate` (case studies, founders, scandals; photos graded `bw`), `night` or
+  `charcoal` (markets, money math; photos `natural`), `blueprint` / `studio` (how it works). One accent colour.
+  Brand colours when they fit: gold (245, 197, 66), green (46, 204, 113), navy (10, 22, 40).
+- Dark ink never on a dark board. Typed labels >= 3% of frame height (Shorts: bigger, phone-readable).
+
+## Self-review (do it, don't claim it)
+- Probe one still per line (at the moment its hit has landed) plus t=0 and the final frame; build ONE contact
+  sheet image of all of them and look at it with the Read tool. Check: hero lit and readable, nothing cut by the
+  frame edge or hidden under the caption band / YouTube buttons, no dark-on-dark, no colliding labels, spotlight
+  follows camera, no empty frame mid-move. Strip every big camera move. Fix, re-probe, repeat until clean.
+- Then `final`, and look at 6+ frames pulled from `out/final_captions.mp4` (ffmpeg) incl. the very first frame.
+- Run `python3 tools/voice_check.py` equivalent: listen is impossible, so transcribe `audio/narration.m4a` with
+  faster-whisper (see `tools/voice_check.py` for the numpy trick) and diff against the spoken text; fix real
+  mispronunciations (not number formatting) by respelling and re-running `voice`.
+
+## Do not
+- Do not upload, schedule, `git commit` or `git push`. Do not touch `pipeline/`, other films, or the skill folder.
+- Do not hammer Wikimedia (it rate-limits this machine).
+
+## Report back (<= 300 words)
+Title, length, look, items used, photos (file + licence), every fact with its source, anything uncertain or left
+out, what you checked in the stills, the path of the final file, and any engine quirk the next writer should know.
