@@ -71,10 +71,10 @@ def build(film, doc, ctx):
     note("PARTNER CASH IS REVENUE, NOT PROFIT", bx - 1060, by + 655, W(33, "cash") - 0.1, size=105, max_w=1500)
     note("AMERICAN AIRLINES 2025 FORM 10-K", bx - 1060, by + 790, W(33, "cash") + 0.1, size=105, max_w=1500)
     frame(L(32) + 0.45, bx - 100, by, SW, SH, rot=-0.3, light=(bx - 1060, by - 150), radius=2300)
-    frame(W(32, "net") + 0.5, bx + 60, by + 30, SW, SH, zoom=Z * 1.06, rot=0.1, light=(x1, base - 150), radius=1700, strength=0.5)
-    frame(E(32) - 0.1, bx + 90, by + 40, SW, SH, zoom=Z * 1.08, rot=0.2, light=(x1, base - 150), radius=1700, strength=0.5)
+    frame(W(32, "net") + 0.5, bx + 40, by + 60, SW, SH, zoom=Z * 1.05, rot=0.1, light=(x1, base - 150), radius=1700, strength=0.5)
+    frame(E(32) - 0.1, bx + 50, by + 70, SW, SH, zoom=Z * 1.07, rot=0.2, light=(x1, base - 150), radius=1700, strength=0.5)
     # line 33: the tower. The camera rides it up, then pulls back to hold both bars
-    cam(W(33, "paid") + 0.1, x2 - 150, by - 150, 1.08, 0.2, radius=1800, strength=0.45, light=(x2, by - 100))
+    frame(L(33) + 0.5, bx + 60, by + 70, SW, SH, zoom=Z * 1.08, rot=0.2, light=(x2 - 300, base - 250), radius=1900, strength=0.5)   # hold, then ride
     cam(t62 + 0.45, x2 + 60, top2 - 40, 1.3, -0.3, radius=1300, strength=0.5, light=(x2, top2 - 60), at=0.36)
     cam(W(33, "cash") + 0.2, x2 + 70, top2 - 30, 1.33, -0.2, radius=1300, strength=0.5, light=(x2, top2 - 60), at=0.36)
     zb = ctx.fit(3500, 1840)
@@ -159,7 +159,7 @@ def build(film, doc, ctx):
     head("UNITED AIRLINES  ·  2020", rx, ey - 650, L(39) + 0.15, align="left")
     note("8-K PAGE TYPESET FOR THIS FILM  ·  THE SENTENCE IS VERBATIM", rx, ey + 760, L(39) + 0.5, align="left", max_w=1850)
     t68 = W(40, "six")
-    add(Num(rx, ey - 180, 560, F.MP_NOTES + F.MP_LOAN, t68, dur=0.01, align="left", hit=0.4, spin_from=W(39, "needed"),
+    add(Num(rx, ey - 180, 560, F.MP_NOTES + F.MP_LOAN, t68, dur=0.01, align="left", hit=0.4, spin_from=L(39) + 0.6,          # "$?.?B" from "how valuable is this?"
             fmt=lambda v: bn(F.MP_NOTES + F.MP_LOAN)))
     add(Txt("BORROWED AGAINST MILEAGEPLUS, JULY 2020", rx + 10, ey - 15, 125, W(40, "backed") - 0.1, align="left", track=0.05, max_w=1850))
     add(Txt(f"{bn(F.MP_NOTES)} NOTES  +  {bn(F.MP_LOAN)} LOAN", rx + 10, ey + 140, 120, W(40, "loyalty"), rgb=S.mute, align="left", track=0.06))

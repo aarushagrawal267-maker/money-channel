@@ -45,8 +45,9 @@ Nothing is uploaded, committed or pushed.
   and the sum $1.8B × 12 ≈ $21.9B; F (2,1) two one-dollar tracks (34¢ gold, 18¢ white), the chapter line in big
   type; route out from F's right edge, downwards (`bend=-0.1`).
 - Probed (a still per line + in-between moments), every station move and both gate-to-gate whips stripped, fixed
-  over four rounds: `out/contact_ch02.jpg`, `out/contact_ch03.jpg`, `out/strips_ch02.jpg`, `out/strips_ch03.jpg`.
-  720p draft with voice of both chapters: `out/draft_ch02_03.mp4` (88-236 s).
+  over five rounds: `out/contact_ch02.jpg`, `out/contact_ch03.jpg`, `out/strips_ch02.jpg`, `out/strips_ch03.jpg`.
+  720p draft with voice of both chapters: `out/draft_ch02_03.mp4` (88-236 s, 4440 frames, about 5 min to render);
+  20 frames pulled from it and checked.
 - New reusable items in `items.py`: `Block` (a rectangle that grows on from one side; `dash=` makes a dashed
   "ghost" outline), `StackBar` (one bar built from labelled segments in turn, one scale), `Panel` (a rounded
   card in the look's panel colour; content is added on top as separate items).
@@ -180,6 +181,8 @@ every station-to-station move and the whip in from the chapter before.
 - `Num(x, y, size, 0, 1e9, spin_from=t, fmt=lambda v: "= ??? MILES")` is a label that breathes and never lands
   (chapter 3 D, card 2).
 - `PaperDoc` header lines are not shrunk to the page: 54 px is the limit for 30 characters on a page 1320 wide.
+- A WIP commit of chapters 2-3 (`1a75a7e`) was made from outside stage 2 while it was still being fixed; the
+  files on disk are newer than that commit.
 - Each `Num(hit=...)` adds an `impact` cue (21 in chapters 2-3, plus the one `boom` at 177.2 s): the sound pass
   may want to thin them.
 - The placeholder text "CHAPTER n · LINES ... · TO BUILD" disappears when the chapter module exists.
