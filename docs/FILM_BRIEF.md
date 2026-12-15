@@ -50,6 +50,13 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
 - **Long**: 1920x1080, 8-10 min, 1,300-1,600 words, built section by section (probe each before the next).
 
 ## Story and facts (non-negotiable)
+- **Remake of an old topic (you are given an old id): do NOT research again (owner order).** The old spec
+  `pipeline/specs/<old_id>.py` is the fact base: use its numbers, dates, quotes, computed examples (keep the
+  arithmetic), sources, title, description, tags, localizations and thumbnail text, and keep every figure's
+  original date ("as of ...") on screen and in the description. Copy its source comments into `fact_notes`.
+  You may cut facts and re-order or re-word the script for the film's story shape, but add no new fact or number.
+  Reuse its photos from `assets/photos/` (find more only if the board needs them). The rest of this section
+  applies in full only to topics with no old spec.
 - Every number, date and quote: confirmed from a primary or reputable source you actually opened today
   (filings, court records, regulators, company releases, major outlets). Put each in `script.json` `fact_notes`
   with source + date + URL. Computed numbers: show the arithmetic in `fact_notes` and re-check it in Python.

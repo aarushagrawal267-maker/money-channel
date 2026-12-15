@@ -18,8 +18,12 @@ the `cinematic-film` skill "at its max extent" (outstanding quality first). What
   (`pipeline/render.py`, `render_long.py`, `pipeline/specs/*.py`) are kept only as a record: do not make new
   videos with them and never re-upload an old-style video.
 - **Topics**: first remake what was on the channel, from `pipeline/remake_queue.json` (status `todo`; long videos
-  and the best-viewed Shorts first; facts re-verified today, not copied from the old spec, though the old spec's
-  sources are a good starting point), mixed with new topics so neighbouring videos differ in pillar. Set the
+  and the best-viewed Shorts first), mixed with new topics so neighbouring videos differ in pillar.
+  **Owner order (15 Dec 2026): remakes use the OLD research, no new research.** Take every number, date, quote,
+  source, title, description, tags and translations from the old spec (`pipeline/specs/<old_id>.py`, already
+  fact-checked) and keep each figure's original date label on screen and in the description. Only the picture
+  and sound are new (the skill, Fable 5.2 at high effort). Research is done only for topics that have no old
+  spec (the 5 planned long videos, weekly news). Set the
   entry's `status` (`writing` / `rendered` / `scheduled`) and `new_id` as you go. Dated news topics are not remade.
 - **Per film**: agent writes + self-reviews -> YOU look at its contact sheet and 6+ frames of the final file
   (first frame must hook; nothing under the caption band) and at `script.json` `fact_notes` -> fix or send back ->
