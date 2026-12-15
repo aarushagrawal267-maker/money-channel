@@ -12,3 +12,9 @@
   facts only from the old spec), then `film_spec.py`, schedule, upload.
 - Next in line: a long film (start with `L005_airlines` -> `L018_airlines`, target 5-7 min), then the Shorts with
   the most old views in `pipeline/remake_queue.json`.
+
+- 15 Dec, late evening IST: `079_raise_vs_switch` and `080_credit_score` are finished, reviewed, with upload specs
+  (not scheduled; same voice question as the pilots). Long film `L018_airlines` (old L005) is being built in
+  stages: stage 1 (script, voice, LAYOUT.md, scaffolding, chapter 1) is running; then one agent per 1-2 chapters
+  reading `films/L018_airlines/STATE.md`, then a finishing agent (pull-back, full render, captions, review).
+  The account's 5-hour usage limit stopped two agents once: run ONE film agent at a time.
