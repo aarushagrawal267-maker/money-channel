@@ -1,0 +1,160 @@
+{
+ "id": "078_how_banks_make_money",
+ "film": true,
+ "format": "short",
+ "title": "How Do Banks Make Money From Your Savings? $39 vs $723",
+ "description": "How do banks make money from your savings? At the average U.S. savings rate, $10,000 earns about $39 a year, while a bank can earn about $723 a year lending the same money out as a 30-year mortgage. The gap is called the spread (net interest income), and it is about 69% of U.S. bank revenue.\n\nThe math (a simple one-year example): $10,000 x 0.39% = $39. $10,000 x 7.23% = $723. $723 - $39 = $684. $39 / $723 = about 5 cents of every dollar.\n\nWhat this leaves out: a bank does not turn one deposit into one mortgage. It funds many kinds of loans from many kinds of deposits, cannot lend out every dollar (capital and liquidity rules), and the spread is not profit: it also pays for staff, branches, technology, loans that go bad and taxes. Across all FDIC-insured banks the real net interest margin was 3.39% in Q3 2026. The 0.39% is an average, so many accounts pay less and high-yield accounts pay more, and all of these rates change. Deposits are insured by the FDIC up to $250,000 per depositor, per insured bank, per ownership category.\n\nSources:\n- FDIC National Rates and Rate Caps, savings 0.39% (as of Nov 16, 2026): https://www.fdic.gov/national-rates-and-rate-caps\n- Freddie Mac Primary Mortgage Market Survey, 30-year fixed 7.23% (Dec 10, 2026): https://www.freddiemac.com/pmms\n- Federal Reserve G.19 Consumer Credit, credit card accounts assessed interest 22.36% (Q3 2026, released Dec 7, 2026): https://www.federalreserve.gov/releases/g19/current/\n- FDIC Quarterly Banking Profile, Q3 2026 (Nov 24, 2026): net interest income $202.9 billion of $295.7 billion net operating revenue: https://www.fdic.gov/quarterly-banking-profile\n- FDIC deposit insurance: https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance\n\nFor education only. Not financial advice.\n\n#banking #savings #personalfinance #interestrates #moneyexplained",
+ "tags": [
+  "how do banks make money",
+  "how banks make money from your savings",
+  "net interest margin",
+  "bank spread",
+  "savings account interest",
+  "mortgage rates",
+  "credit card interest",
+  "personal finance",
+  "money explained",
+  "banking explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo ganan dinero los bancos con tus ahorros? $39 vs $723",
+   "summary": "Con la tasa de ahorro promedio de EE. UU. (0,39 %), $10,000 te dan unos $39 al año. El banco puede ganar unos $723 prestando ese mismo dinero como hipoteca al 7,23 %. La diferencia se llama margen (spread) y es cerca del 69 % de los ingresos de los bancos de EE. UU. Solo con fines educativos; no es asesoría financiera."
+  },
+  "pt": {
+   "title": "Como os bancos ganham dinheiro com sua poupança? $39 vs $723",
+   "summary": "Na taxa média de poupança dos EUA (0,39%), $10,000 rendem cerca de $39 por ano. O banco pode ganhar cerca de $723 emprestando o mesmo dinheiro como hipoteca a 7,23%. A diferença se chama spread e é cerca de 69% da receita dos bancos dos EUA. Apenas para fins educativos; não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "बैंक आपकी बचत से पैसे कैसे कमाते हैं? $39 बनाम $723",
+   "summary": "अमेरिका की औसत बचत दर (0.39%) पर $10,000 साल में लगभग $39 कमाते हैं। बैंक वही पैसा 7.23% पर होम लोन के रूप में उधार देकर लगभग $723 कमा सकता है। इस अंतर को स्प्रेड कहते हैं, और यह अमेरिकी बैंकों की कमाई का लगभग 69% है। स्रोत: FDIC, Freddie Mac, Federal Reserve। केवल शिक्षा के लिए; यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Bagaimana Bank Untung dari Tabungan Anda? $39 vs $723",
+   "summary": "Dengan bunga tabungan rata-rata AS (0,39%), $10,000 hanya menghasilkan sekitar $39 setahun. Bank bisa memperoleh sekitar $723 dengan meminjamkan uang yang sama sebagai KPR berbunga 7,23%. Selisihnya disebut spread, sekitar 69% dari pendapatan bank AS. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Wie verdienen Banken an deinem Ersparten? $39 vs. $723",
+   "summary": "Beim durchschnittlichen US-Sparzins (0,39 %) bringen $10,000 etwa $39 im Jahr. Die Bank kann rund $723 verdienen, wenn sie dasselbe Geld als Hypothek zu 7,23 % verleiht. Die Differenz heißt Zinsspanne (Spread) und macht etwa 69 % der Erträge der US-Banken aus. Nur zur Information; keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Comment les banques gagnent-elles avec votre épargne ?",
+   "summary": "Au taux d'épargne moyen aux États-Unis (0,39 %), $10,000 rapportent environ $39 par an. La banque peut gagner environ $723 en prêtant ce même argent sous forme de prêt immobilier à 7,23 %. L'écart s'appelle le spread et représente environ 69 % des revenus des banques américaines. À but éducatif uniquement ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "$39",
+  "line": "ON YOUR $10,000",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/bank_vault_door_inside.jpg",
+   "focus": [
+    0.55,
+    0.62
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "The average savings account pays thirty-nine dollars a year on ten thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A bank can earn seven hundred twenty-three dollars lending it out. Here's how.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You deposit. The bank pays you zero point three nine percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then it lends your money out. A thirty-year mortgage averages seven point two three percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's seven hundred twenty-three dollars a year in interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The gap, six hundred eighty-four dollars, is called the spread.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On credit cards? Twenty-two point three six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The catch: you get about five cents of every dollar your money earns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And that gap is about sixty-nine percent of US bank revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is not all profit. Banks cover staff, branches and bad loans.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But savings rates are public. Compare yours.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Because right now...",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bank_vault_door_inside.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/piggy_bank_coin_drop.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/single_family_home_brick.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_card_tap_terminal_hand.jpg"
+   }
+  }
+ ]
+}
