@@ -2,7 +2,7 @@
 
 Long cinematic film, 1920x1080, **6:52.4 (412.365 s)**, 80 lines, 7 takes. "How Airlines Really Make Money: $4.50
 a Passenger". Remake of `L005_airlines` (owner order: no new research; use only the old spec's facts).
-Built in stages by several agents. Stages 1 and 2 (15 Dec 2026) are done: chapters 1-3 are built, 0:00-3:56.
+Built in stages by several agents. Stages 1, 2 and 3 (15 Dec 2026) are done: chapters 1-5 are built, 0:00-5:40.
 Nothing is uploaded, committed or pushed.
 
 ## Done (stage 1)
@@ -59,6 +59,42 @@ Nothing is uploaded, committed or pushed.
   tracks, not `HBars`. Labels changed from the script's `typed` to respect rule 4: "SEAT, LATER", "AIRLINE
   INDUSTRY" (the narrator says "a seat, later" / "the whole airline industry"). `beats.md` was not regenerated.
 
+## Done (stage 3)
+
+- **Chapter 4 complete**: `chapters/ch04.py`, lines 46-56, 3:57-4:51. Stations in visiting order (in from above,
+  then leftwards): A (2,0) P06 + `Units`: 7.4 gold suitcases (one = $1B of baggage fees) over 6 white coins (the US
+  industry's net profit after tax), a dashed line and a red ring on the suitcases that stick out; B (1,0) a
+  `Balance`: the $165B weight (FEES & EXTRAS) drops and tips it, the $162B weight (AIR CARGO) drops and it swings
+  back to almost level (final tilt 2.2 degrees, fees the lower pan); C (0,0) P07 on the RIGHT (the camera comes
+  from there), Delta's two ticket bars on one scale against their 2024 marks (a dashed tick in the gold bar, a red
+  dashed ghost after the grey bar), +7% / −5% VS 2024, push in on the bar ends (zoom 1.32-1.35): ALMOST LEVEL;
+  D (0,1) `CentGrid`: $1 as 100 coins (72 white tickets, 14 gold fees & extras, 14 blue-grey cargo), `72¢`
+  ("??¢" until the word), WOULD YOU OWN ONE?; route out from the grid's left edge, up to gate 5.
+- **Chapter 5 complete**: `chapters/ch05.py`, lines 57-66, 4:52-5:40. The documentary beat: paper on the dark board.
+  A (2,0) P08 (tag WARREN BUFFETT, note PHOTO: 2010) + `PaperDoc` R2, push in (1.66-2.05): five highlighter passes
+  follow the voice through `F.W_WORST`, "Think airlines." ringed in red pen; B (1,0) `PaperDoc` R3 beside a chalk
+  `Sketch` of an early biplane (tag KITTY HAWK); close-up at 1.25-1.28 holds page and sketch, three highlighter
+  passes, red underline on "shooting Orville down", a red stroke across the sketch on "shooting"; C (1,1) US Air on
+  four paper `Slip` cards along a red `StringLine`: 1989 / SOON AFTER (a red corkscrew on "tailspin", DIVIDEND
+  STOPS) / 1998 SOLD AT A GAIN / NEXT DECADE with two BANKRUPT stamps; the camera holds cards 1-2 (zoom 1.4), then
+  slides to cards 2-4 (1.45); D (0,1) twelve `Route` arcs between six gold dots (airlines connect the world), then
+  HUGE & POPULAR / ≠ A GOOD BUSINESS; the route out starts at the leftmost dot.
+- Probed (a still per line + in-between moments), all eight station / gate moves stripped, fixed over five rounds:
+  `out/contact_ch04.jpg`, `out/contact_ch05.jpg`, `out/strips_ch04.jpg`, `out/strips_ch05.jpg`. 720p draft with
+  voice of both chapters: `out/draft_ch04_05.mp4` (236-340.2 s); 8+ frames pulled from it and checked.
+- New reusable items in `items.py`: `Units` (a row of unit pictograms, the last cut to its fraction; glyph `bag`,
+  `coin` or `block`), `Balance` (two pans, labelled weights that drop on their cues, a damped beam; `tilts=`),
+  `CentGrid` (100 coins filled group by group; `span(i)`), `Slip` (a paper index card with pin, title and timed
+  lines), `Sketch` (a line drawing that draws itself) with the stroke makers `flyer()` and `spiral()`.
+- `scene.py`, `script.json`, chapters 1-3 and the kit were not touched. No ctx additions. `photos.json`
+  `recreations` gained one line (the biplane sketch). `beats.md` was not regenerated.
+- Departures from LAYOUT.md (positions, order and hand-offs kept): ch4 A uses unit pictograms, not `Bars`; ch4 B a
+  balance, not a `Versus`; ch4 C puts the photo right and the bars left, bars are `Block`s with 2024 marks, not
+  `HBars`; ch4 D a coin grid, not a `Donut` (chapter 1 already has a ring); tickets are white, cargo blue-grey.
+  ch5 C uses paper cards on a thread, not the kit `Timeline` (its sub-lines shrink under the 84 px floor on four
+  ticks); ch5 D adds the route fan. Labels changed for rule 4: FEES & EXTRAS (the narrator says "fees and other
+  extras"), PREFERRED STOCK and BERKSHIRE BUYS on the 1989 card, SOLD AT A GAIN, NEXT DECADE.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | State |
@@ -66,8 +102,8 @@ Nothing is uploaded, committed or pushed.
 | 1 The $4.50 problem | `chapters/ch01.py` | 1-16 | 0.40 | 87.00 | 87 s | BUILT |
 | 2 Why it's so hard | `chapters/ch02.py` | 17-29 | 88.10 | 153.84 | 66 s | BUILT |
 | 3 The miles machine | `chapters/ch03.py` | 30-45 | 154.94 | 235.53 | 81 s | BUILT |
-| 4 Bags, seats & freight | `chapters/ch04.py` | 46-56 | 236.63 | 291.02 | 54 s | to build |
-| 5 Buffett's warning | `chapters/ch05.py` | 57-66 | 292.12 | 339.68 | 48 s | to build |
+| 4 Bags, seats & freight | `chapters/ch04.py` | 46-56 | 236.63 | 291.02 | 54 s | BUILT |
+| 5 Buffett's warning | `chapters/ch05.py` | 57-66 | 292.12 | 339.68 | 48 s | BUILT |
 | 6 What it means for you | `chapters/ch06.py` | 67-78 (+79-80 finale) | 340.78 | 400.54 (407.76) | 60 s + 11.8 s | to build |
 | Finale | `chapters/finale.py` | 79-80 | 401.14 | 412.37 | 11.2 s | to build |
 
@@ -187,15 +223,34 @@ every station-to-station move and the whip in from the chapter before.
   may want to thin them.
 - The placeholder text "CHAPTER n · LINES ... · TO BUILD" disappears when the chapter module exists.
 - Whisper heard line 27's "Add it up" as "start up"; judged a transcription slip, not re-voiced.
+- Chapter 6 hand-off: chapter 5's last camera key is at E(66) + 0.3 on station (0,1) of region 5 (centre about
+  x 15840, y 11560, zoom 0.90); its route line runs from (14540, 11410) up-left to `ctx.arrive(6)` = (11250, 8700),
+  2050 right of station (2,0) of region 6. Chapter 6's first key should land at L(67) + 0.45 (a 1.9 s flight of
+  about 7000 px: mid-flight shows only the route line for 0.3 s, as at gates 4 and 5). Put station (2,0)'s first
+  item on the board 0.7 s before L(67).
+- Rule 4 against the script's `typed`: check each label of chapter 6 against the SPOKEN line before using it
+  (stage 3 had to change four).
+- A close-up must leave a neighbour's type fully out: compute the frame (`3840 / z` wide, hero 50 % across unless
+  `ax=`) and move the neighbour (photo, header) rather than accept a cut tag. A header that a later push-in would
+  cut can sit lower, beside the hero (ch5 B, C), or stay out by `at=0.36` (ch5 A).
+- The caption mask starts to fade the board at 77 % and is solid from 80 %: a note line placed between 74 % and
+  80 % of a CLOSE frame shows half. Put notes above 74 % or below 80 % of every frame that sees them (ch5 B's
+  note is on one line at `by + 750`, under the band in the close-up, readable in the wide frame).
+- `PaperDoc(rows=12, sentence_size=66)` on a page 1460 wide gives 78 px leading; the highlighter is
+  `PenMark("highlight", hx, hy - 8, hw + 30, width=70)` per `phrase_spans` span (helper `swipe()` in `ch05.py`).
+- The font has "≠" only in a fallback face (thin): it is set at 470 beside 360 type.
+- Cues in chapters 4-5 (236-340 s): 13 `marker`, 11 `impact`, 10 `whoosh`, 10 `pop`, 6 `slide`, 6 `pencil`,
+  5 `shimmer`, 2 `stamp`; no `boom`.
+- The whip into gate 4 passes the gate sign ("FREIGHT" fills the frame for 2-3 frames): intended.
 - Film length is 6:52, inside the stage brief (6-7 min) but under `docs/FILM_BRIEF.md`'s 8-10 min for long films.
 
 ## Remaining checklist
 
 - [x] `chapters/ch02.py` (lines 17-29), probe + strips + contact sheet
 - [x] `chapters/ch03.py` (lines 30-45): PaperDoc R1; the film's `boom` on $8.2B (do not add a second boom)
-- [ ] `chapters/ch04.py` (lines 46-56): the route from chapter 3 arrives 1050 above station (2,0), from above
-- [ ] `chapters/ch05.py` (lines 57-66): PaperDocs R2, R3; Timeline
-- [ ] `chapters/ch06.py` (lines 67-78)
+- [x] `chapters/ch04.py` (lines 46-56), probe + strips + contact sheet + 720p draft
+- [x] `chapters/ch05.py` (lines 57-66): PaperDocs R2, R3; US Air cards; probe + strips + contact sheet + 720p draft
+- [ ] `chapters/ch06.py` (lines 67-78): enters (2,0) from the right; every example carries an EXAMPLE tag; P09 at (0,1)
 - [ ] `chapters/finale.py` (lines 79-80): thick round-trip route, gate takeaways on their words, end label,
       final composed frame (LAYOUT.md, last section); check the last frame and the fade
 - [ ] Sound: one `riser` into each chapter start (ends on `L(first)`), `film.cue("impact", ...)` sparingly
