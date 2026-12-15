@@ -1,0 +1,181 @@
+{
+ "id": "077_madoff",
+ "film": true,
+ "format": "short",
+ "title": "How Did Bernie Madoff's Ponzi Scheme Work? $65B on Paper",
+ "description": "How did Bernie Madoff's Ponzi scheme work? His clients' statements showed about $64.8 billion in November 2008, but in court he admitted he never invested the money: it sat in a bank account, and new deposits paid out older clients. This Short shows the mechanic, the warnings that were ignored (Harry Markopolos went to the SEC in 2000, 2001 and 2005), the 2008 run of about $7 billion in withdrawal requests, the guilty plea and 150-year sentence, and what it means for an ordinary saver.\n\nThe numbers: $64.8 billion is the total balance printed on customer statements for November 2008, not money that existed. About $17.5 billion is the real principal lost by customers who filed claims (over $20 billion in total). The trustee reports about $15.5 billion recovered or agreed as of Nov 24, 2026 (15.511 / 17.5 = about 89%). The line chart near the end is an illustration, not real data. The SEC complaint pages shown are the real document; the 2005 title page is a recreation that shows only its real title.\n\nSources:\n- U.S. v. Madoff, plea hearing transcript (Mar 12, 2009): https://www.justice.gov/media/785576/dl?inline\n- U.S. Attorney SDNY, 'Bernard Madoff Sentenced to 150 Years in Prison' (Jun 29, 2009): https://www.justice.gov/archive/usao/nys/pressreleases/June09/madoffbernardsentencingpr.pdf\n- Government's Sentencing Memorandum (Jun 26, 2009), $64.8 billion on statements: https://www.justice.gov/media/785621/dl\n- SEC v. Madoff, complaint (Dec 11, 2008): https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf\n- SEC Office of Inspector General, Report OIG-509, executive summary (Aug 31, 2009): https://www.sec.gov/files/oig-509-exec-summary.pdf\n- Madoff Recovery Initiative, trustee Irving Picard (figures as of Nov 24, 2026): https://www.madofftrustee.com/\n\nFor education only. Not financial advice.\n\n#berniemadoff #ponzischeme #investing #personalfinance #moneyexplained",
+ "tags": [
+  "bernie madoff",
+  "how did bernie madoff's ponzi scheme work",
+  "ponzi scheme explained",
+  "madoff ponzi scheme",
+  "harry markopolos",
+  "biggest fraud in history",
+  "how ponzi schemes work",
+  "investing red flags",
+  "personal finance",
+  "money explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo funcionó el esquema Ponzi de Bernie Madoff?",
+   "summary": "Los estados de cuenta de sus clientes sumaban unos $64.8 mil millones en noviembre de 2008, pero Madoff admitió ante el tribunal que nunca invirtió el dinero: estaba en una cuenta bancaria y los depósitos nuevos pagaban a los clientes antiguos. Harry Markopolos avisó a la SEC en 2000, 2001 y 2005. Madoff se declaró culpable de 11 cargos y recibió 150 años. Capital real perdido: unos $17.5 mil millones. Solo con fines educativos; no es asesoría financiera."
+  },
+  "pt": {
+   "title": "Como funcionava o esquema Ponzi de Bernie Madoff?",
+   "summary": "Os extratos dos clientes somavam cerca de $64.8 bilhões em novembro de 2008, mas Madoff admitiu no tribunal que nunca investiu o dinheiro: ele ficava numa conta bancária, e os depósitos novos pagavam os clientes antigos. Harry Markopolos alertou a SEC em 2000, 2001 e 2005. Madoff se declarou culpado de 11 acusações e pegou 150 anos. Principal realmente perdido: cerca de $17.5 bilhões. Apenas para fins educativos; não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "Bernie Madoff की Ponzi स्कीम कैसे चलती थी?",
+   "summary": "नवंबर 2008 में ग्राहकों के स्टेटमेंट पर लगभग $64.8 बिलियन दिखते थे, लेकिन Madoff ने अदालत में माना कि उसने पैसा कभी निवेश ही नहीं किया: वह एक बैंक खाते में पड़ा रहता था और नए ग्राहकों के पैसे से पुराने ग्राहकों को भुगतान होता था। Harry Markopolos ने SEC को 2000, 2001 और 2005 में चेतावनी दी। Madoff ने 11 आरोपों में दोष स्वीकार किया और उसे 150 साल की सज़ा मिली। असली मूलधन का नुकसान: लगभग $17.5 बिलियन। केवल शिक्षा के लिए; यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Bagaimana Skema Ponzi Bernie Madoff Bekerja?",
+   "summary": "Laporan rekening kliennya menunjukkan sekitar $64.8 miliar pada November 2008, tetapi di pengadilan Madoff mengaku tidak pernah menginvestasikan uang itu: uangnya disimpan di satu rekening bank, dan setoran baru dipakai membayar klien lama. Harry Markopolos memperingatkan SEC pada 2000, 2001, dan 2005. Madoff mengaku bersalah atas 11 dakwaan dan dihukum 150 tahun. Pokok dana yang benar-benar hilang: sekitar $17.5 miliar. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Wie funktionierte Bernie Madoffs Ponzi-System?",
+   "summary": "Auf den Kontoauszügen seiner Kunden standen im November 2008 rund $64.8 Milliarden, doch vor Gericht gab Madoff zu, das Geld nie angelegt zu haben: Es lag auf einem Bankkonto, und neue Einzahlungen bezahlten ältere Kunden. Harry Markopolos warnte die SEC 2000, 2001 und 2005. Madoff bekannte sich in 11 Anklagepunkten schuldig und erhielt 150 Jahre Haft. Tatsächlich verlorenes Kapital: etwa $17.5 Milliarden. Nur zur Information; keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Comment marchait la pyramide de Ponzi de Bernie Madoff ?",
+   "summary": "Les relevés de ses clients affichaient environ $64.8 milliards en novembre 2008, mais Madoff a reconnu devant le tribunal qu'il n'avait jamais investi l'argent : il dormait sur un compte bancaire, et les nouveaux dépôts payaient les anciens clients. Harry Markopolos a alerté la SEC en 2000, 2001 et 2005. Madoff a plaidé coupable de 11 chefs d'accusation et a été condamné à 150 ans. Capital réellement perdu : environ $17.5 milliards. À but éducatif uniquement ; ceci n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "$64.8B",
+  "line": "Only on paper",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/bernard_madoff_doj_mugshot.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "cutout": true
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Bernie Maydoff's clients had nearly sixty-five billion dollars. On paper.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most of it never existed. So where was the money?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For years, he never invested it. It sat in a bank account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "New deposits paid older clients. That's a Ponzi scheme.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Analyst Harry Markopolos warned regulators three times.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His last report: The World's Largest Hedge Fund Is a Fraud.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They never verified his trading with an outside party.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then came two thousand eight. Clients wanted about seven billion back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It wasn't there. He told employees: it's all just one big lie.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Guilty on eleven counts. Sentence: one hundred fifty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Real cash lost: about seventeen and a half billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So distrust returns that look too smooth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And ask who really holds your money. Paper proves nothing. Just ask.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bernard_madoff_doj_mugshot.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/lipstick_building_885_third_avenue.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/sec_headquarters_washington.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/sec_complaint_madoff_2008_caption.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/sec_complaint_madoff_2008_para23.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/federal_courthouse_pearl_street_press.jpg"
+   }
+  }
+ ]
+}

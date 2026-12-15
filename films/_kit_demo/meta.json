@@ -1,0 +1,10 @@
+{
+ "id": "_kit_demo",
+ "format": "short",
+ "speed": 1.0,
+ "title": "Film kit demo (not for upload)",
+ "description": "Test film for films/_kit/kit.py: every kit item once, vertical, night look. Never upload.",
+ "tags": [],
+ "sources": [],
+ "tail": 2.2
+}
