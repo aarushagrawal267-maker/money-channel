@@ -36,4 +36,20 @@ if os.path.exists(video):
             import render_long; render_long.make_thumb(spec, os.path.join(ROOT, "output"))
         else:
             import render; render.make_short_thumb(spec, os.path.join(ROOT, "output"))
+# YouTube chapters for long films: meta.json "chapters": [{"title": ..., "line": <first line id>}] + audio/timing.json
+tj = os.path.join(proj, "audio", "timing.json")
+if meta.get("chapters") and os.path.exists(tj):
+    timing = json.load(open(tj))
+    segs = timing["segments"] if isinstance(timing, dict) else timing
+    start = {}
+    for s in segs:
+        lid = s.get("id", s.get("line"))
+        t0 = s.get("start", s.get("t0"))
+        if lid is not None and t0 is not None:
+            start[int(lid)] = float(t0)
+    rows = []
+    for i, c in enumerate(meta["chapters"]):
+        t = 0 if i == 0 else int(start[int(c["line"])])
+        rows.append(f"{t // 60}:{t % 60:02d} {c['title']}")
+    open(os.path.join(ROOT, "output", meta["id"] + "_chapters.txt"), "w").write("\n".join(rows) + "\n")
 print(out, "video" if os.path.exists(video) else "NO VIDEO YET")
