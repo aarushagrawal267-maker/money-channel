@@ -1,0 +1,158 @@
+{
+ "id": "080_credit_score",
+ "film": true,
+ "format": "short",
+ "title": "Credit Score Factors: What Actually Moves Your FICO",
+ "description": "What actually moves your credit score? FICO says a score is built from five parts: payment history 35%, amounts owed 30%, length of credit history 15%, new credit 10% and credit mix 10%. So the biggest wins are paying every bill on time and keeping balances low compared to your limits. Checking your own score does not hurt it.\n\nSources:\n- myFICO, \"What's in my FICO Scores?\" (factor weights; importance can vary by person), https://www.myfico.com/credit-education/whats-in-your-credit-score (checked 22 Nov 2026)\n- myFICO, \"Amounts owed\" (low utilization helps), https://www.myfico.com/credit-education/credit-scores/amount-of-debt (checked 22 Nov 2026)\n- myFICO, \"Credit checks and inquiries\" (checking your own report doesn't affect your score), https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries (checked 22 Nov 2026)\n\nThis covers US FICO Scores; other countries and scoring models differ. The $300-of-$1,000 figure is an example. For education only. Not financial advice.\n\n#creditscore #personalfinance #credit #moneytips #financialliteracy",
+ "tags": [
+  "credit score",
+  "FICO score",
+  "how to improve credit score",
+  "credit utilization",
+  "payment history",
+  "credit cards",
+  "personal finance",
+  "money tips",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Puntaje de crédito: qué mueve de verdad tu FICO",
+   "summary": "Según FICO, tu puntaje se forma así: historial de pagos 35%, deudas 30%, antigüedad 15%, crédito nuevo 10% y tipos de crédito 10%."
+  },
+  "pt": {
+   "title": "Score de crédito: o que realmente mexe no seu FICO",
+   "summary": "Segundo a FICO, o score é formado por: histórico de pagamentos 35%, valores devidos 30%, tempo de histórico 15%, crédito novo 10% e mix de crédito 10%."
+  },
+  "hi": {
+   "title": "क्रेडिट स्कोर: आपका FICO असल में किससे बदलता है",
+   "summary": "FICO के अनुसार स्कोर पांच हिस्सों से बनता है: समय पर भुगतान 35%, बकाया रकम 30%, क्रेडिट इतिहास 15%, नया क्रेडिट 10% और क्रेडिट मिक्स 10%।"
+  },
+  "id": {
+   "title": "Skor Kredit: Apa yang Benar-Benar Menggerakkan FICO",
+   "summary": "Menurut FICO, skor dibentuk dari: riwayat pembayaran 35%, jumlah utang 30%, lama riwayat kredit 15%, kredit baru 10%, dan jenis kredit 10%."
+  },
+  "de": {
+   "title": "Kredit-Score: Was deinen FICO-Score wirklich bewegt",
+   "summary": "Laut FICO setzt sich der Score so zusammen: Zahlungshistorie 35%, offene Schulden 30%, Dauer der Kredithistorie 15%, neue Kredite 10% und Kreditmix 10%."
+  },
+  "fr": {
+   "title": "Score de crédit : ce qui fait vraiment bouger votre FICO",
+   "summary": "Selon FICO, le score se compose ainsi : historique de paiement 35 %, montants dus 30 %, ancienneté 15 %, nouveaux crédits 10 % et diversité des crédits 10 %."
+  }
+ },
+ "thumbnail": {
+  "big": "35%",
+  "line": "One habit. Guess which",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/credit_cards_fanned.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "One habit makes up thirty-five percent of your credit score. Guess which.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fyco says your score has five parts. They are not equal.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The answer: payment history. Thirty-five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Pay every bill on time. Autopay helps.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, thirty percent: amounts owed. How much of your limits you use.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three hundred dollars on a one thousand dollar limit is thirty percent. Lower is better.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then length of history: fifteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "New credit and credit mix: ten percent each.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the twist: one thing that feels risky does not hurt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Checking your own score does not lower it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Just do not open many cards at once.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Focus on the top two: together, almost two-thirds of your score.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Pay on time, keep balances low, and remember:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_fanned.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bill_due_dates_planner.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/check_credit_report_tiles.jpg"
+   }
+  }
+ ]
+}
