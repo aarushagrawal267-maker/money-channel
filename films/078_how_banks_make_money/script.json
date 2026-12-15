@@ -1,0 +1,62 @@
+{
+ "title": "How Do Banks Make Money From Your Savings?",
+ "takes": [
+  {"take": "T01_hook", "lines": [
+   {"id": 1, "text": "The average savings account pays $39 a year on $10,000.",
+    "spoken": "The average savings account pays thirty-nine dollars a year on ten thousand.",
+    "hero": "the question in huge type + $10,000 -> $39 (already on screen at frame 0), bank photo",
+    "typed": "HOW DO BANKS MAKE MONEY? · $10,000 · $39 · 0.39% U.S. AVERAGE", "gap_after": 0.3},
+   {"id": 2, "text": "A bank can earn $723 lending it out. Here's how.",
+    "spoken": "A bank can earn seven hundred twenty-three dollars lending it out. Here's how.",
+    "hero": "green $723 counter rolls up beside the vault photo; arrow down into the diagram",
+    "typed": "$723 · THE BANK", "gap_after": 0.4}
+  ]},
+  {"take": "T02_steps", "lines": [
+   {"id": 3, "text": "You deposit. The bank pays you 0.39%.",
+    "spoken": "You deposit. The bank pays you zero point three nine percent.",
+    "hero": "money-flow diagram: YOU card, $10,000 flows down into the BANK card, rate 0.39%",
+    "typed": "1 YOU · $10,000 · 0.39% · FDIC NATIONAL RATE, NOV 16, 2026", "gap_after": 0.35},
+   {"id": 4, "text": "Then it lends your money out. A 30-year mortgage averages 7.23%.",
+    "spoken": "Then it lends your money out. A thirty-year mortgage averages seven point two three percent.",
+    "hero": "flow continues: BANK -> BORROWER card with the house photo, rate 7.23%",
+    "typed": "2 THE BANK · 3 A BORROWER · 7.23% · FREDDIE MAC, DEC 10, 2026", "gap_after": 0.35},
+   {"id": 5, "text": "That's $723 a year in interest.",
+    "spoken": "That's seven hundred twenty-three dollars a year in interest.",
+    "hero": "green interest stream flows back up from the borrower to the bank; $723 counter",
+    "typed": "+$723", "gap_after": 0.35},
+   {"id": 6, "text": "The gap, $684, is called the spread.",
+    "spoken": "The gap, six hundred eighty-four dollars, is called the spread.",
+    "hero": "pull back to the whole diagram; gold bracket between $39 out and $723 in, $684",
+    "typed": "$723 - $39 = $684 · THE SPREAD", "gap_after": 0.4},
+   {"id": 7, "text": "On credit cards? 22.36%.",
+    "spoken": "On credit cards? Twenty-two point three six percent.",
+    "hero": "bar comparison: savings sliver, mortgage bar, then the credit card bar shoots up and the camera rides it",
+    "typed": "0.39% · 7.23% · 22.36% · FED G.19, Q3 2026", "gap_after": 0.45}
+  ]},
+  {"take": "T03_surprise", "lines": [
+   {"id": 8, "text": "The catch: you get about 5 cents of every dollar your money earns.",
+    "spoken": "The catch: you get about five cents of every dollar your money earns.",
+    "hero": "a dollar bar splits: a thin 5-cent slice for the saver, the rest for the bank",
+    "typed": "5¢ YOU · 95¢ THE BANK", "gap_after": 0.35},
+   {"id": 9, "text": "And that gap is about 69% of U.S. bank revenue.",
+    "spoken": "And that gap is about sixty-nine percent of U.S. bank revenue.",
+    "hero": "donut ring draws to 69%, counter inside",
+    "typed": "69% · NET INTEREST INCOME · FDIC, Q3 2026", "gap_after": 0.4},
+   {"id": 10, "text": "It isn't all profit. Banks cover staff, branches and bad loans.",
+    "spoken": "It isn't all profit. Banks cover staff, branches and bad loans.",
+    "hero": "three cost cards pop in, one per word",
+    "typed": "STAFF · BRANCHES · BAD LOANS", "gap_after": 0.4}
+  ]},
+  {"take": "T04_close", "lines": [
+   {"id": 11, "text": "But savings rates are public. Compare yours.",
+    "spoken": "But savings rates are public. Compare yours.",
+    "hero": "lesson card: national average 0.39% vs YOUR RATE ?, gold ellipse on the question mark",
+    "typed": "YOUR RATE: ? · U.S. AVERAGE 0.39%", "gap_after": 0.35},
+   {"id": 12, "text": "Because right now...",
+    "spoken": "Because right now...",
+    "hero": "composed pull-back over the whole board, light returns to $39 (loops into line 1)",
+    "typed": ""}
+  ]}
+ ],
+ "fact_notes": ["TBD"]
+}
