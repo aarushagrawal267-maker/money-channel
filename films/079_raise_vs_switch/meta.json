@@ -1,0 +1,60 @@
+{
+ "id": "079_raise_vs_switch",
+ "format": "short",
+ "speed": 1.08,
+ "remake_of": "033_raise_vs_switch",
+ "title": "Ask for a Raise or Switch Jobs? The 10-Year Math",
+ "description": "Should you ask for a raise or switch jobs for a bigger bump? In this example, two people start on $60,000. Staying with 3% raises reaches about $78K in year ten; switching every three years for a 10% bump reaches about $95K, about $62K more earned over the decade.\n\nReal raises are often smaller. In the Atlanta Fed's Wage Growth Tracker (data to September 2026), median pay growth was 4.7% a year for job switchers vs 3.4% for people who stayed. Using those numbers in the same example, the 10-year gap shrinks to about $11K.\n\nSource: Federal Reserve Bank of Atlanta, Wage Growth Tracker (3-month moving average of median wage growth, released Oct 8, 2026): https://www.atlantafed.org/chcs/wage-growth-tracker\n\nExample assumptions (real raises vary by job, field and year): $60,000 starting salary, 3% yearly raise when staying, 10% raise at each switch in years 4, 7 and 10 and 3% in the other years, no gaps between jobs, salary only (no bonuses, benefits or retirement matching). Switching has costs too: risk, a learning curve and benefits you may lose.\n\nFor education only. Not career or financial advice.\n\n#careeradvice #salary #personalfinance #moneytips #jobsearch",
+ "tags": [
+  "ask for a raise",
+  "switch jobs",
+  "job hopping salary",
+  "salary negotiation",
+  "career advice",
+  "how to earn more",
+  "personal finance",
+  "money tips",
+  "pay raise"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Pedir aumento o cambiar de trabajo? Cálculo a 10 años",
+   "summary": "Ejemplo: dos personas empiezan con $60,000. Quedarse con aumentos del 3% vs cambiar cada tres años con un 10% más: unos $62K de diferencia en 10 años."
+  },
+  "pt": {
+   "title": "Pedir aumento ou trocar de emprego? A conta de 10 anos",
+   "summary": "Exemplo: duas pessoas começam com $60,000. Ficar com aumentos de 3% vs trocar a cada três anos com 10% a mais: cerca de $62K de diferença em 10 anos."
+  },
+  "hi": {
+   "title": "रेज़ मांगें या नौकरी बदलें? 10 साल का हिसाब",
+   "summary": "उदाहरण: दोनों की शुरुआती सैलरी $60,000। हर साल 3% बढ़ोतरी बनाम हर तीन साल में 10% बढ़त के साथ नौकरी बदलना: 10 साल में करीब $62K का फर्क।"
+  },
+  "id": {
+   "title": "Minta Naik Gaji atau Pindah Kerja? Hitungan 10 Tahun",
+   "summary": "Contoh: dua orang mulai dengan gaji $60,000. Bertahan dengan kenaikan 3% vs pindah tiap tiga tahun dengan kenaikan 10%: selisih sekitar $62K dalam 10 tahun."
+  },
+  "de": {
+   "title": "Gehaltserhöhung oder Jobwechsel? Die 10-Jahres-Rechnung",
+   "summary": "Beispiel: Zwei Personen starten mit $60,000. Bleiben mit 3% pro Jahr vs. Wechsel alle drei Jahre mit 10% mehr: rund $62K Unterschied in 10 Jahren."
+  },
+  "fr": {
+   "title": "Demander une hausse ou changer de job ? Le calcul sur 10 ans",
+   "summary": "Exemple : deux personnes débutent à $60,000. Rester avec 3 % par an ou changer tous les trois ans avec 10 % de plus : environ $62K d'écart en 10 ans."
+  }
+ },
+ "sources": [
+  "Federal Reserve Bank of Atlanta, Wage Growth Tracker (3-month moving average of median wage growth, data to September 2026, released Oct 8, 2026): https://www.atlantafed.org/chcs/wage-growth-tracker"
+ ],
+ "thumbnail": {
+  "big": "$62K?",
+  "line": "The price of staying",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/business_meeting_coworkers.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+# Ask for a Raise or Switch Jobs? The 10-Year Math: beat table
+
+14 lines, 0:46.0 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 4.8s | In this example, staying loyal costs about $62,000 over ten years. | the question in huge type, the meeting photo and the gold $62,000 (all on screen at frame 0); pen ring lands on the number | ASK FOR A RAISE OR SWITCH JOBS? · $62,000 · THE 10-YEAR PRICE OF STAYING · EXAMPLE RAISES: 3% A YEAR VS 10% PER SWITCH |
+| 2 | 0:05.4 | 1.3s | Here's the math, and the catch. | string drops from the number down to the example; camera follows it | -- |
+| 3 | 0:07.1 | 2.1s | Two people start at $60,000. | the starting salary counts up between the two names | EXAMPLE: YEAR 1 SALARY · $60,000 · SARA · LEO |
+| 4 | 0:09.5 | 2.1s | Sara stays and gets 3% a year. | Sara's card: +3% | SARA · STAYS PUT · +3% · EVERY YEAR |
+| 5 | 0:11.9 | 2.9s | Leo switches every three years for a 10% bump. | Leo's card: +10%, and a timeline lighting up year 4, year 7, year 10 | LEO · CHANGES JOBS · +10% · YEAR 4 · YEAR 7 · YEAR 10 |
+| 6 | 0:15.2 | 5.2s | By year ten, Sara earns about $78,000; Leo, about $95,000. | salary chart: Sara's line climbs gently, Leo's line jumps a step at each switch (+10% x 3); the two line ends count up from $60K to SARA $78K and LEO $95K | SALARY, YEAR 1 TO YEAR 10 · +10% · $60K · $80K · $100K · SARA $78K · LEO $95K |
+| 7 | 0:20.7 | 3.5s | Over the decade, Leo earns about $62,000 more. | the space between the two lines fills gold; +$62K rolls up inside the chart | +$62K · EXTRA PAY, ALL 10 YEARS · EXAMPLE ONLY, YOURS WILL DIFFER |
+| 8 | 0:24.6 | 1.5s | But real bumps are often smaller. | whip right to THE CATCH tag and the empty bar chart | THE CATCH · REAL US PAY GROWTH, PER YEAR |
+| 9 | 0:26.4 | 4.1s | In US data, switchers' pay recently grew 4.7% a year. | the switchers bar grows to 4.7% | JOB SWITCHERS 4.7% · ATLANTA FED WAGE GROWTH TRACKER · MEDIAN, DATA TO SEPT 2026 |
+| 10 | 0:30.7 | 1.9s | For stayers, 3.4%. | the stayers bar grows beside it to 3.4% | JOB STAYERS 3.4% |
+| 11 | 0:33.0 | 3.2s | At those rates, Leo's lead shrinks to about $11,000. | camera rises to the lead bar: the gold $62K bar shrinks to $11K, its outline stays behind | LEO'S 10-YEAR LEAD · $62K -> $11K · SAME EXAMPLE AT 4.7% AND 3.4% |
+| 12 | 0:36.6 | 3.7s | Switching has costs too: risk, and lost bonuses or benefits. | office photo; three red tags slap on, one per word | THE OTHER SIDE · NEW-JOB RISK · LOST BONUSES · BENEFITS RESET |
+| 13 | 0:40.6 | 2.9s | So ask for a raise first, and move if the answer is no. | two-step flow: 1 ASK -> (if the answer is no) -> 2 MOVE | KNOW YOUR MARKET VALUE · 1 ASK · WITH MARKET DATA · 2 MOVE |
+| 14 | 0:43.8 | 1.0s | And if you never ask? | composed pull-back over the whole board, the light returns to the gold $62,000 (loops into line 1) | ASK FOR A RAISE OR SWITCH JOBS? |

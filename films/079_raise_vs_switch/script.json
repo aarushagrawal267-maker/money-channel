@@ -1,0 +1,152 @@
+{
+ "title": "Ask for a Raise or Switch Jobs? The 10-Year Math",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In this example, staying loyal costs about $62,000 over ten years.",
+     "spoken": "In this example, staying loyal costs about sixty-two thousand dollars over ten years.",
+     "hero": "the question in huge type, the meeting photo and the gold $62,000 (all on screen at frame 0); pen ring lands on the number",
+     "typed": "ASK FOR A RAISE OR SWITCH JOBS? · $62,000 · THE 10-YEAR PRICE OF STAYING · EXAMPLE RAISES: 3% A YEAR VS 10% PER SWITCH",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Here's the math, and the catch.",
+     "spoken": "Here's the math, and the catch.",
+     "hero": "string drops from the number down to the example; camera follows it",
+     "typed": "",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_example",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Two people start at $60,000.",
+     "spoken": "Two people start at sixty thousand dollars.",
+     "hero": "the starting salary counts up between the two names",
+     "typed": "EXAMPLE: YEAR 1 SALARY · $60,000 · SARA · LEO",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Sara stays and gets 3% a year.",
+     "spoken": "Sara stays and gets three percent a year.",
+     "hero": "Sara's card: +3%",
+     "typed": "SARA · STAYS PUT · +3% · EVERY YEAR",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "Leo switches every three years for a 10% bump.",
+     "spoken": "Leo switches every three years for a ten percent bump.",
+     "hero": "Leo's card: +10%, and a timeline lighting up year 4, year 7, year 10",
+     "typed": "LEO · CHANGES JOBS · +10% · YEAR 4 · YEAR 7 · YEAR 10",
+     "gap_after": 0.35
+    },
+    {
+     "id": 6,
+     "text": "By year ten, Sara earns about $78,000; Leo, about $95,000.",
+     "spoken": "By year ten, Sara earns about seventy-eight thousand; Leo, about ninety-five thousand.",
+     "hero": "salary chart: Sara's line climbs gently, Leo's line jumps a step at each switch (+10% x 3); the two line ends count up from $60K to SARA $78K and LEO $95K",
+     "typed": "SALARY, YEAR 1 TO YEAR 10 · +10% · $60K · $80K · $100K · SARA $78K · LEO $95K",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "Over the decade, Leo earns about $62,000 more.",
+     "spoken": "Over the decade, Leo earns about sixty-two thousand dollars more.",
+     "hero": "the space between the two lines fills gold; +$62K rolls up inside the chart",
+     "typed": "+$62K · EXTRA PAY, ALL 10 YEARS · EXAMPLE ONLY, YOURS WILL DIFFER",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_catch",
+   "lines": [
+    {
+     "id": 8,
+     "text": "But real bumps are often smaller.",
+     "spoken": "But real bumps are often smaller.",
+     "hero": "whip right to THE CATCH tag and the empty bar chart",
+     "typed": "THE CATCH · REAL US PAY GROWTH, PER YEAR",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "In US data, switchers' pay recently grew 4.7% a year.",
+     "spoken": "In US data, switchers' pay recently grew four point seven percent a year.",
+     "hero": "the switchers bar grows to 4.7%",
+     "typed": "JOB SWITCHERS 4.7% · ATLANTA FED WAGE GROWTH TRACKER · MEDIAN, DATA TO SEPT 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "For stayers, 3.4%.",
+     "spoken": "For stayers, three point four percent.",
+     "hero": "the stayers bar grows beside it to 3.4%",
+     "typed": "JOB STAYERS 3.4%",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "At those rates, Leo's lead shrinks to about $11,000.",
+     "spoken": "At those rates, Leo's lead shrinks to about eleven thousand.",
+     "hero": "camera rises to the lead bar: the gold $62K bar shrinks to $11K, its outline stays behind",
+     "typed": "LEO'S 10-YEAR LEAD · $62K -> $11K · SAME EXAMPLE AT 4.7% AND 3.4%",
+     "gap_after": 0.35
+    },
+    {
+     "id": 12,
+     "text": "Switching has costs too: risk, and lost bonuses or benefits.",
+     "spoken": "Switching has costs too: risk, and lost bonuses or benefits.",
+     "hero": "office photo; three red tags slap on, one per word",
+     "typed": "THE OTHER SIDE · NEW-JOB RISK · LOST BONUSES · BENEFITS RESET",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "id": 13,
+     "text": "So ask for a raise first, and move if the answer is no.",
+     "spoken": "So ask for a raise first, and move if the answer is no.",
+     "hero": "two-step flow: 1 ASK -> (if the answer is no) -> 2 MOVE",
+     "typed": "KNOW YOUR MARKET VALUE · 1 ASK · WITH MARKET DATA · 2 MOVE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 14,
+     "text": "And if you never ask?",
+     "spoken": "And if you never ask?",
+     "hero": "composed pull-back over the whole board, the light returns to the gold $62,000 (loops into line 1)",
+     "typed": "ASK FOR A RAISE OR SWITCH JOBS?"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 033_raise_vs_switch (owner order 15 Dec 2026: no new research). Fact base = pipeline/specs/033_raise_vs_switch.py; every number below is from that spec and its arithmetic was re-run in Python on 2026-12-15 (asserts at the top of scene.py). No fact or number was added.",
+  "SPEC DOCSTRING: 'Video 033 (global/USD): staying for yearly raises vs. switching jobs every few years, over 10 years. Clearly labelled example raise sizes; one sourced real-data check (Atlanta Fed) shows the real gap is smaller. All maths computed here.'",
+  "EXAMPLE ASSUMPTIONS (spec comment: 'example assumptions (labelled as an example on screen and in the description)'): START = 60_000 (year-1 salary); STAY_RAISE = 0.03 (example yearly raise for staying); SWITCH_RAISE = 0.10 (example pay bump when switching jobs); SWITCH_EVERY = 3 (switch at the start of years 4, 7 and 10); YEARS = 10. Other years Leo also gets 3%. No gaps between jobs, salary only (no bonuses, benefits or retirement matching).",
+  "SOURCED REAL DATA (spec comment): 'Federal Reserve Bank of Atlanta, Wage Growth Tracker (3-month moving average of median year-over-year wage growth), data to September 2026, released Oct 8, 2026: job switchers 4.7%, job stayers 3.4%. https://www.atlantafed.org/chcs/wage-growth-tracker' (REAL_SWITCHER, REAL_STAYER = 0.047, 0.034).",
+  "ARITHMETIC salary paths (each year = previous x 1.03, or x 1.10 in years 4, 7, 10 for Leo): Sara $60,000, $61,800, $63,654, $65,564, $67,531, $69,556, $71,643, $73,792, $76,006, $78,286; Leo $60,000, $61,800, $63,654, $70,019, $72,120, $74,284, $81,712, $84,163, $86,688, $95,357.",
+  "ARITHMETIC line 6: year-10 salary Sara $78,286 -> 'about seventy-eight thousand'; Leo $95,357 -> 'about ninety-five thousand' (spec asserts 78,000 < S10 < 78,500 and 95,000 < M10 < 95,500). Year-10 pay gap $17,071 (shown only as the two line ends).",
+  "ARITHMETIC lines 1 and 7: 10-year totals Sara $687,833, Leo $749,797; difference $61,965 -> 'about sixty-two thousand dollars' (spec assert 61,500 < gap_tot < 62,500). Three switches in ten years (spec assert switches == 3).",
+  "ARITHMETIC line 11: the same model with the Atlanta Fed medians in place of the example raises (3.4% a year; 4.7% in years 4, 7, 10): 10-year difference $11,442 -> 'about eleven thousand' (spec asserts 10,500 < real_gap_tot < 11,500 and real_gap_tot < gap_tot / 5).",
+  "LINES 9-10: 'In US data, switchers' pay recently grew four point seven percent a year, versus three point four for stayers' (spec scene 5, split into two lines here). On screen with its original date: ATLANTA FED WAGE GROWTH TRACKER, MEDIAN, 3-MONTH AVERAGE, DATA TO SEPT 2026.",
+  "LINE 12 (spec scene 6): 'Switching has costs too: risk, and lost bonuses or benefits.' On-screen labels from the spec: 'New-job risk · lost bonuses · benefits reset'.",
+  "LINE 13 (spec scene 7): 'So know your market value: ask for a raise first, and move if the answer is no.' 'Know your market value' is shown as type instead of spoken; labels from the spec: Ask / 'with market data', Move / 'if the answer is no'.",
+  "DISCLAIMER (spec): 'Example raises only · 3% a year vs 10% per switch · yours will differ' (on screen in the hook and under the chart).",
+  "CUT from the old script: the spoken 'Follow for a new one every day' (films carry no spoken follow line); 'So know your market value' as speech (kept as type). 'Each switch resets Leo's pay higher' (the chart shows it); lines 1, 3, 4 and 9-10 re-cut into shorter lines; new loop line 14 ('And if you never ask?') adds no fact.",
+  "NOT USED: no named employer, no promise that switching pays, no forecast."
+ ]
+}

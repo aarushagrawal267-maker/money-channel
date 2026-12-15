@@ -1,0 +1,54 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A fan of credit cards, close up (stands for credit)",
+   "kind": "photo",
+   "file": "P01_credit_cards_fanned.jpg",
+   "asset": "credit_cards_fanned",
+   "credit": "frankieleon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/23307937@N04/5463888252",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.86
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A paper planner with bill due dates and pay days written in (paying bills on time)",
+   "kind": "photo",
+   "file": "P02_bill_due_dates_planner.jpg",
+   "asset": "bill_due_dates_planner",
+   "credit": "trenttsd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/84335369@N00/7048273247",
+   "license_ok": true,
+   "crop": [
+    0.2,
+    0.1,
+    0.98,
+    0.86
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Letter tiles spelling CHECK CREDIT REPORT (checking your own report)",
+   "kind": "photo",
+   "file": "P03_check_credit_report_tiles.jpg",
+   "asset": "check_credit_report_tiles",
+   "credit": "cafecredit",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/143215168@N08/27324040861",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

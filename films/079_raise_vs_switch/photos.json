@@ -1,0 +1,42 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Hands of a coworker talking in a business meeting, glasses and pen in hand (stands for the pay conversation)",
+   "kind": "photo",
+   "file": "P01_business_meeting_coworkers.jpg",
+   "asset": "business_meeting_coworkers",
+   "credit": "Rawpixel Ltd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/147875007@N03/43972155510",
+   "license_ok": true,
+   "crop": [
+    0.04,
+    0.14,
+    0.9,
+    0.8
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "People working at shared desks in an open office (a workplace; nobody shown is in the example)",
+   "kind": "photo",
+   "file": "P02_office_workers_desks.jpg",
+   "asset": "office_workers_desks",
+   "credit": "mdanys",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/91883096@N00/5870358632",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.04,
+    1.0,
+    0.86
+   ]
+  }
+ ],
+ "recreations": []
+}

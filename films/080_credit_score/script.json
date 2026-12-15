@@ -1,0 +1,144 @@
+{
+ "title": "Credit Score Factors: What Actually Moves Your FICO",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One habit makes up 35% of your credit score. Guess which.",
+     "spoken": "One habit makes up thirty-five percent of your credit score. Guess which.",
+     "hero": "the question in huge type, the fanned credit cards photo and a gold 35% (all on screen at frame 0); gold ring drawn round the 35%",
+     "typed": "WHAT MOVES YOUR CREDIT SCORE? · JUST ONE HABIT · 35% · OF A FICO SCORE · MYFICO, CHECKED NOV 22, 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "FICO says your score has five parts. They are not equal.",
+     "spoken": "Fyco says your score has five parts. They are not equal.",
+     "hero": "whip right and pull back: the empty score tower, five outlined segments of unequal height popping on one by one",
+     "typed": "1 · 2 · 3 · 4 · 5 · A FICO SCORE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_parts",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The answer: payment history. 35%.",
+     "spoken": "The answer: payment history. Thirty-five percent.",
+     "hero": "push in: the top segment of the tower fills gold; 35% lands beside it",
+     "typed": "PAYMENT HISTORY · 35%",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Pay every bill on time. Autopay helps.",
+     "spoken": "Pay every bill on time. Autopay helps.",
+     "hero": "photo of a planner with bill due dates; gold tag under it",
+     "typed": "EVERY BILL, ON TIME · AUTOPAY HELPS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "Second, 30%: amounts owed. How much of your limits you use.",
+     "spoken": "Second, thirty percent: amounts owed. How much of your limits you use.",
+     "hero": "camera glides down the tower: the second segment fills, 30% lands",
+     "typed": "AMOUNTS OWED · 30% · INCLUDES HOW MUCH OF YOUR LIMITS YOU USE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 6,
+     "text": "$300 on a $1,000 limit is 30%. Lower is better.",
+     "spoken": "Three hundred dollars on a one thousand dollar limit is thirty percent. Lower is better.",
+     "hero": "a card-limit bar: $300 of $1,000 lights up, then a green arrow pulls it lower",
+     "typed": "EXAMPLE · $300 BALANCE · $1,000 LIMIT · 30% OF THE LIMIT USED · LOWER = BETTER",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Then length of history: 15%.",
+     "spoken": "Then length of history: fifteen percent.",
+     "hero": "down the tower: the third, shorter segment fills blue",
+     "typed": "LENGTH OF CREDIT HISTORY · 15%",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "New credit and credit mix: 10% each.",
+     "spoken": "New credit and credit mix: ten percent each.",
+     "hero": "the last two small segments fill one after the other; the tower is complete",
+     "typed": "NEW CREDIT · 10% · CREDIT MIX · 10% · GENERAL WEIGHTS, CAN VARY BY PERSON",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_twist",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Now the twist: one thing that feels risky does not hurt.",
+     "spoken": "Now the twist: one thing that feels risky does not hurt.",
+     "hero": "whip left across the board to a new cluster: THE TWIST on a gold block, a red RISKY? tag",
+     "typed": "THE TWIST · RISKY?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "Checking your own score does not lower it.",
+     "spoken": "Checking your own score does not lower it.",
+     "hero": "photo of letter tiles spelling CHECK CREDIT REPORT; a green stamp slams onto it; the red tag is struck out",
+     "typed": "NO EFFECT",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "Just do not open many cards at once.",
+     "spoken": "Just do not open many cards at once.",
+     "hero": "a row of blank drawn cards fans out one by one, then a red pen strikes through the extra ones",
+     "typed": "APPLY ONLY AS NEEDED",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Focus on the top two: together, almost two-thirds of your score.",
+     "spoken": "Focus on the top two: together, almost two-thirds of your score.",
+     "hero": "the sum: 35% + 30% in gold, then 65% counts up and is underlined",
+     "typed": "35% + 30% · 65% · PAYMENT HISTORY + AMOUNTS OWED",
+     "gap_after": 0.3
+    },
+    {
+     "id": 13,
+     "text": "Pay on time, keep balances low, and remember:",
+     "spoken": "Pay on time, keep balances low, and remember:",
+     "hero": "composed pull-back over the whole board; the two gold segments pulse on their words; the question returns (loops into line 1)",
+     "typed": "WHAT MOVES YOUR CREDIT SCORE? · ON TIME · LOW BALANCES"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 037_credit_score (owner order 15 Dec 2026: no new research). Every number, date, example and source below is copied from pipeline/specs/037_credit_score.py; nothing was added. The spec's asserts were re-run on 2026-12-15 and are repeated at the top of scene.py.",
+  "FACTOR WEIGHTS (sourced constants): share of a FICO Score, general weights: Payment history 35, Amounts owed 30, Length of history 15, New credit 10, Credit mix 10. Source comment in the old spec: 'myFICO, \"What's in my FICO Scores?\" https://www.myfico.com/credit-education/whats-in-your-credit-score (checked 2026-11-22). myFICO notes the importance of each category can vary from person to person.'",
+  "QUALITATIVE (sourced, checked 2026-11-22), old spec comment: 'myFICO \"Amounts owed\": a low credit utilization ratio has a more positive impact on FICO Scores. https://www.myfico.com/credit-education/credit-scores/amount-of-debt'  -> line 6 'Lower is better', on-screen LOWER IS BETTER.",
+  "QUALITATIVE (sourced, checked 2026-11-22), old spec comment: 'myFICO \"Credit checks and inquiries\": soft inquiries, such as viewing your own credit report, will not affect your FICO Scores; only apply for and open new credit accounts as needed. https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries'  -> line 10 (stamp NO EFFECT) and line 11 (tag APPLY ONLY AS NEEDED).",
+  "EXAMPLE (computed in the old spec, line 6): using $300 of a $1,000 card limit: 300 / 1,000 = 0.30 = 30% of the limit used. It is an example, labelled EXAMPLE on screen. (That the example comes to 30%, the same figure as the 'amounts owed' weight, is a coincidence of the old spec's example; the bar is labelled 'OF THE LIMIT USED'.)",
+  "ARITHMETIC line 2: the five weights sum to 35 + 30 + 15 + 10 + 10 = 100.",
+  "ARITHMETIC line 8: New credit = Credit mix = 10 ('ten percent each').",
+  "ARITHMETIC line 12: Payment history + Amounts owed = 35 + 30 = 65%; two-thirds = 66.7%, so 65% is 'almost two-thirds' (old spec assert: abs(65 - 200/3) < 2).",
+  "LINE 1 / 3: 35 is the largest of the five weights and belongs to payment history (old spec hook: 'One habit makes up thirty-five percent of your credit score. Guess which.' / 'The answer: paying every bill on time. Autopay helps.').",
+  "ON-SCREEN DATE LABEL: 'MYFICO, CHECKED NOV 22, 2026' (the old spec's check date) in the hook and under the tower; 'GENERAL WEIGHTS, CAN VARY BY PERSON' under the tower (old disclaimer: 'FICO weights per myFICO · general guide · not financial advice').",
+  "SCOPE (description): this covers US FICO Scores; other countries and scoring models differ.",
+  "VOICE: 'FICO' is respelled 'Fyco' in `spoken` (Kokoro reads 'FICO' as 'fee-co'; 'Fyco' gives /faIkoU/). Captions show `text`.",
+  "CUT from the old script: nothing factual. Re-worded: 'like how much of your limits you use' -> 'How much of your limits you use'; 'Focus on those two' -> 'Focus on the top two'. The old on-screen 'Follow for daily money lessons' pill is not used. The 15% and 10% weights, shown but not spoken in the old video, are now spoken.",
+  "NOT USED: no score ranges, no point values, no named lender or card, no advice beyond the three myFICO points above."
+ ]
+}
