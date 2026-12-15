@@ -463,7 +463,7 @@ def build_film(doc):
     cue("riser", L(8) - 1.0, 0.45, dur=0.95)
     add(StringLine((cx + 1500, cy + 4700), (dx + 1250, dy - 3450), t_in=E_(7) + 0.05, dur=0.55, sag=0.02, width=34, persist=True))
     # 8 "Then came 2008. Clients wanted about $7 billion back."
-    add(BigText("2008", dx, dy - 2100, 1700, W(8, "two thousand") - 0.12, rgb=WHITE, hit=0.45))
+    add(BigText("2008", dx, dy - 2100, 1700, L(8) - 0.2, rgb=WHITE, hit=0.45))
     add(PenMark("underline", dx, dy - 1830, 2500, 70, t_in=W(8, "eight") + 0.05, dur=0.35, width=54, seed=14, rgb=PEN))
     add(RunBars(dx, dy - 550, 3400, t1=W(8, "seven") - 0.35, t2=W(9, "wasn't") - 0.05))
     add(Note("SOURCE: SEC COMPLAINT, DEC. 11, 2008", dx - 1700, dy + 640, 215, W(9, "wasn't") + 0.3, alpha=0.8, align="left"))
@@ -506,6 +506,8 @@ def build_film(doc):
     add(RecoveryBar(ex, ey + 3150, 3450, 15.511 / 17.5, 15.5, W(11, "seventeen") + 0.4, dur=0.6))
 
     look(L(10) + 0.1, ex, ey - 2300, 0.92, 0.8, radius=2300)
+    add(Note("MADOFF TRUSTEE, NOV. 2026", ex, ey + 4060, 200, W(11, "seventeen") + 0.9, alpha=0.75))
+
     look(W(10, "eleven") + 0.25, ex, ey - 1500, 0.86, 0.3, radius=2800, strength=0.45)
     look(W(10, "one hundred") + 0.4, ex + 50, ey - 1400, 0.87, 0.0, radius=2800, strength=0.45)
     look(E_(10) + 0.1, ex + 50, ey - 1300, 0.88, -0.2, radius=2700, strength=0.45)
@@ -532,6 +534,7 @@ def build_film(doc):
     look(W(13, "who") + 0.35, fx, fy + 900, 0.84, -0.4, radius=3000, strength=0.45)
     look(W(13, "money") + 0.3, fx, fy + 1150, 0.82, -0.5, radius=3200, strength=0.4)
     look(W(13, "Paper") + 0.5, 1900, 7600, 0.42, -0.2, radius=9000, strength=0.25)
-    look(W(13, "Just") + 0.3, 4400, 5500, 0.275, 0.0, radius=20000, strength=0.12)
+    look(W(13, "Just") + 0.25, 4600, 5200, 0.262, 0.0, radius=20000, strength=0.12)
+    look(dur - 0.6, 5050, 4800, 0.232, 0.0, radius=30000, strength=0.08)
     look(dur, 5100, 4750, 0.226, 0.0, radius=30000, strength=0.08)
     return film

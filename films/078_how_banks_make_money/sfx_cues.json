@@ -154,7 +154,7 @@
   {
    "type": "whoosh",
    "t": 27.967,
-   "gain": 0.64
+   "gain": 0.65
   },
   {
    "type": "pop",
@@ -242,7 +242,7 @@
   {
    "type": "whoosh",
    "t": 42.467,
-   "gain": 0.71
+   "gain": 0.74
   }
  ],
  "room_tone": []

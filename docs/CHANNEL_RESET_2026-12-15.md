@@ -101,3 +101,21 @@ Machine-readable list with remake status: `pipeline/remake_queue.json`.
 - L013_dhirubhai: Dhirubhai Ambani: How Reliance Was Built (India story)
 
 Long topics in total: 10 on the channel (15 copies, because 5 had an old and a re-edited copy) + 2 written, never uploaded + 5 planned = **17** (L001 to L017).
+
+## After the owner's deletion (checked 15 Dec 2026, evening)
+
+75 of the 83 videos were deleted: every long video, every scheduled video and most Shorts. The owner kept these 8
+public Shorts (the best-viewed ones). They are NOT remade unless the owner deletes them or asks:
+
+| Old id | Title | Views |
+|---|---|---|
+| 035_nokia_fall | Nokia: From 40% of Phones to Selling the Business | 349 |
+| 022_airline_loyalty | How Airlines Make Money From Credit Cards: $6.2B vs $111M | 243 |
+| 053_crash_and_sip | Stock Market Crash: Why Monthly Investors Get a Sale | 197 |
+| 029_netflix_blockbuster | Why Blockbuster Didn't Buy Netflix for $50 Million | 156 |
+| 040_gold_fear | Why Gold Rises When the World Is Scared (It Pays $0) | 59 |
+| 036_free_apps | How Free Apps Make Money: $63B in 3 Months From Ads | 56 |
+| 020_index_funds_vs_managers | Do Fund Managers Beat the S&P 500? 93% Lost Over 20 Years | 50 |
+| 044_apple_profit | How Apple Makes $4,200 Profit Every Second | 39 |
+
+Left to make as films: 68 topics (17 long + 51 Shorts). 113 dead playlist entries were removed.

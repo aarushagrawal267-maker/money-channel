@@ -57,29 +57,31 @@
   },
   {
    "id": "P04",
-   "what": "SEC complaint against Madoff, page 1 caption with the court's RECEIVED DEC 11 2008 stamp (real document, cropped)",
+   "what": "SEC complaint against Madoff, 11 Dec 2008: page 1 caption with the court's RECEIVED DEC 11 2008 stamp (real document, cropped)",
    "kind": "doc",
-   "file": "P04_sec_complaint_cover.jpg",
-   "credit": "U.S. Securities and Exchange Commission (complaint, SEC v. Bernard L. Madoff et al., 08 Civ. 10791, S.D.N.Y., filed Dec. 11, 2008)",
-   "license": "Public domain (U.S. government work / court filing)",
-   "license_url": "",
+   "file": "P04_sec_complaint_madoff_2008_caption.jpg",
+   "asset": "sec_complaint_madoff_2008_caption",
+   "credit": "U.S. Securities and Exchange Commission (court filing, 08 Civ. 10791, S.D.N.Y., Dec. 11, 2008)",
+   "license": "Public Domain",
+   "license_url": "https://www.usa.gov/government-works",
    "source": "https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf",
    "license_ok": true
   },
   {
    "id": "P05",
-   "what": "SEC complaint against Madoff, page 6, paragraph 23 (real document, cropped): 'it's all just one big lie'",
+   "what": "SEC complaint against Madoff, 11 Dec 2008: page 6, paragraph 23, 'it's all just one big lie' (real document, cropped)",
    "kind": "paper",
-   "file": "P05_sec_complaint_para23.jpg",
-   "credit": "U.S. Securities and Exchange Commission (complaint, SEC v. Bernard L. Madoff et al., 08 Civ. 10791, S.D.N.Y., filed Dec. 11, 2008)",
-   "license": "Public domain (U.S. government work / court filing)",
-   "license_url": "",
+   "file": "P05_sec_complaint_madoff_2008_para23.jpg",
+   "asset": "sec_complaint_madoff_2008_para23",
+   "credit": "U.S. Securities and Exchange Commission (court filing, 08 Civ. 10791, S.D.N.Y., Dec. 11, 2008)",
+   "license": "Public Domain",
+   "license_url": "https://www.usa.gov/government-works",
    "source": "https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf",
    "license_ok": true
   },
   {
    "id": "P06",
-   "what": "Press outside the U.S. Courthouse at 500 Pearl Street, Manhattan (photographer's Madoff court-day set, 2009)",
+   "what": "Press outside the U.S. Courthouse, 500 Pearl Street, Manhattan, on a Madoff court day in early 2009 (photographer's tags: bernard, madoff, bail)",
    "kind": "photo",
    "file": "P06_federal_courthouse_pearl_street_press.jpg",
    "asset": "federal_courthouse_pearl_street_press",
@@ -96,5 +98,8 @@
    ]
   }
  ],
- "recreations": []
+ "recreations": [
+  "Title page of Harry Markopolos's 2005 submission to the SEC (line 6): typeset in code. The only words on it are the submission's real title, 'The World's Largest Hedge Fund is a Fraud' (as given in SEC OIG report OIG-509); the grey rows stand in for text and nothing else is quoted.",
+  "Not recreations: P04 and P05 are crops of the real SEC complaint of 11 Dec 2008 (pages 1 and 6), a U.S. government court filing."
+ ]
 }

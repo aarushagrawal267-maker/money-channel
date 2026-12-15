@@ -17,7 +17,7 @@ import math
 import numpy as np
 import skia
 from engine import (BigText, Card, Counter, Film, Item, PenMark, Print, clamp, draw_text, ease_in_out, ease_out_back,
-                    ease_out_cubic, paint, ramp, text_width)
+                    ease_out_cubic, paint, ramp, text_width, tile_image)
 
 # ------------------------------------------------------------------ facts (see script.json fact_notes)
 DEPOSIT = 10_000
@@ -334,7 +334,7 @@ class Shade(Item):
     come back for the final pull-back. A soft dark sheet over one region of the board."""
     z = 90
 
-    def __init__(self, x0, y0, x1, y1, t_in, t_out, strength=0.62):
+    def __init__(self, x0, y0, x1, y1, t_in, t_out, strength=0.86):
         super().__init__(t_in, t_out, None, False)
         self.rect, self.strength = skia.Rect.MakeLTRB(x0, y0, x1, y1), strength
 
@@ -347,12 +347,41 @@ class Shade(Item):
             c.drawRect(self.rect, paint(DIM, self.strength * a, blur=110))
 
 
+class CaptionBand(Item):
+    """Keeps the caption band clean. Everything below 70% of the frame height is covered with the plain
+    board again (the same world-anchored tiles, so it is the board, not a patch), with a short soft edge
+    above it. Whatever old cluster the camera leaves below the hero can never sit behind the captions.
+    Drawn before the spotlight, so the band is lit exactly like the rest of the board."""
+    z = 95
+
+    def __init__(self, board, top=0.70, soft=0.025):
+        super().__init__(-1, None, None, False)
+        self.board, self.top, self.soft = board, top, soft
+
+    def draw(self, c, res, t):
+        size = c.getBaseLayerSize()
+        W, H = size.width(), size.height()
+        y0, y1 = H * (self.top - self.soft), H * self.top
+        m = c.getTotalMatrix()
+        c.save(); c.resetMatrix()
+        band = skia.Rect.MakeLTRB(0, y0, W, H)
+        c.saveLayer(band, None)
+        c.setMatrix(m)
+        tile_image(c, res.image(self.board.texture, 1024), res.view, self.board.tile, clip=False)
+        c.resetMatrix()
+        g = skia.GradientShader.MakeLinear([skia.Point(0, y0), skia.Point(0, y1)], [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, 255)])
+        mp = skia.Paint(); mp.setShader(g); mp.setBlendMode(skia.BlendMode.kDstIn)
+        c.drawRect(band, mp)
+        c.restore(); c.restore()
+
+
 # ------------------------------------------------------------------ the film
 def build_film(doc):
     L, E, W = doc.L, doc.E, doc.W
     film = Film(doc.duration, fps=30, look="night")
     film.look["grain"] = 0.016
     add, cue = film.add, film.cue
+    add(CaptionBand(film.board))                  # nothing from the board ever sits behind the captions
     END = film.duration
 
     def look(t, x, y, zoom, rot=0.0, radius=None, strength=0.5, light=None, at=0.38):
@@ -380,8 +409,8 @@ def build_film(doc):
     cue("boom", t723, 0.42)
     add(Flow([(XL, 2960), (XL, 3610)], W(2, "Here's") - 0.05, dur=0.5, width=54, rgb=GOLD, gain=0.3))
 
-    look(0.0, XL, 80, 0.80, -0.5, radius=4200, strength=0.35)
-    look(W(1, "pays") - 0.1, XL, 300, 0.84, -0.3, radius=4000, strength=0.4)
+    look(0.0, XL, 80, 0.78, -0.5, radius=4200, strength=0.35, at=0.355)
+    look(W(1, "pays") - 0.1, XL, 200, 0.80, -0.3, radius=4000, strength=0.4, at=0.355)
     look(W(1, "thirty") + 0.45, XL + 110, 1930, 0.9, 0.2, radius=2800)
     look(E(1) + 0.1, XL + 130, 1960, 0.92, 0.3, radius=2800)
     look(t723 + 0.3, XL + 200, 2000, 0.95, 0.5, radius=2700)
@@ -426,7 +455,7 @@ def build_film(doc):
                 bar=GOLD, bar_h=0.92))
     cue("impact", t_spread, 0.4)
     t_back = E(11) + 0.15                                                      # when the shades lift for the pull-back
-    add(Shade(XL - 2100, -3000, XL + 2100, 3050, L(3) + 0.3, t_back, 0.55))
+    add(Shade(XL - 2100, -3000, XL + 2100, 3050, L(3) + 0.3, t_back, 0.75))
 
     look(L(3) + 0.3, XL, Y1 + 200, 0.92, -0.3, radius=2500)                    # 3 YOU card
     look(W(3, "pays") + 0.3, XL, G1 + 500, 0.9, 0.0, radius=2600)
@@ -435,10 +464,10 @@ def build_film(doc):
     look(W(4, "mortgage") + 0.3, XL, G2 + 850, 0.86, -0.2, radius=2800)
     look(E(4) + 0.1, XL, G2 + 1000, 0.88, -0.4, radius=2700)                   # the borrower + 7.23%
     look(t_int + 0.5, XL + 230, G2 + 550, 0.95, -0.2, radius=2500)             # 5 interest stream climbs
-    look(E(5) + 0.1, XL + 230, G2 - 50, 0.95, 0.2, radius=2500)
+    look(E(5) + 0.1, XL + 230, G2 + 350, 0.93, 0.2, radius=2500)
     look(t_spread + 0.35, XL + 330, Y2 + 50, 1.0, 0.4, radius=2300)            # 6 what stays in the bank
-    look(W(6, "spread") + 0.55, XL, Y2, 0.64, 0.0, radius=5400, strength=0.4)  # pull back: the whole diagram
-    look(E(6) + 0.15, XL + 60, Y2 + 10, 0.63, -0.2, radius=5400, strength=0.4)
+    look(W(6, "spread") + 0.55, XL, Y2, 0.615, 0.0, radius=5400, strength=0.4, at=0.37)  # pull back: the whole diagram
+    look(E(6) + 0.15, XL + 60, Y2 + 10, 0.605, -0.2, radius=5400, strength=0.4, at=0.37)
 
     # ============================================================ 7  CHART 2: the bars
     BASE = 9950
@@ -457,7 +486,7 @@ def build_film(doc):
     look(L(7) + 0.4, XR + 80, BASE - 850, 0.88, 0.3, radius=2700)              # the sliver and the mortgage bar
     look(t_card + 0.15, XR + 100, BASE - 1050, 0.86, 0.2, radius=2900)
     look(t_card + 0.95, XR + 150, BASE - 2300, 0.82, -0.3, radius=3300)        # ride the card bar up
-    look(E(7) + 0.25, XR + 120, BASE - 1750, 0.78, 0.0, radius=3600, strength=0.42)  # all three, one scale
+    look(E(7) + 0.25, XR + 120, BASE - 1750, 0.76, 0.0, radius=3600, strength=0.42, at=0.365)  # all three, one scale
 
     # ============================================================ 8  five cents of every dollar
     SY = 4860
@@ -525,8 +554,8 @@ def build_film(doc):
     look(E(11) + 0.1, XR + 170, LY + 60, 0.93, -0.3, radius=2500, at=0.3)
 
     # ============================================================ 12  the whole board, the light back on $39
-    look(E(12) + 0.15, 0, 4020, 0.338, 0.0, radius=11000, strength=0.3, light=(XL + 300, 1600))
-    look(END, 0, 4000, 0.328, 0.0, radius=11000, strength=0.3, light=(XL, 1500))
+    look(E(12) + 0.15, 0, 4590, 0.318, 0.0, radius=11000, strength=0.3, light=(XL + 300, 1600))
+    look(END, 0, 4570, 0.31, 0.0, radius=11000, strength=0.3, light=(XL, 1500))
 
     film.fade_in, film.fade_out = 0.0, 0.25
     return film

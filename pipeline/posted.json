@@ -8,7 +8,10 @@
     "publish_at": null,
     "privacy": "public",
     "thumbnail": true,
-    "note": "owner made public manually 2026-11-22; this is the live copy"
+    "note": "owner made public manually 2026-11-22; this is the live copy",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "015_rule_of_72",
@@ -20,7 +23,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "note": "owner made public manually 2026-11-22; this is the live copy"
+    "note": "owner made public manually 2026-11-22; this is the live copy",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L001_costco",
@@ -32,7 +38,9 @@
     "privacy": "private",
     "thumbnail": true,
     "note": "old private copy, stays private forever; Costco is re-uploaded with a schedule by upload_pending.sh",
-    "superseded": true
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "015_rule_of_72",
@@ -84,7 +92,10 @@
     "uploaded_at": "2026-11-22T05:25:00Z",
     "publish_at": "2026-11-24T01:00:00.000Z",
     "privacy": "private",
-    "thumbnail": true
+    "thumbnail": true,
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "017_upi_free",
@@ -95,7 +106,10 @@
     "publish_at": "2026-11-24T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "018_start_early_us",
@@ -106,7 +120,10 @@
     "publish_at": "2026-11-25T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "019_real_hourly_wage",
@@ -117,7 +134,10 @@
     "publish_at": "2026-11-25T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "023_inflation_100",
@@ -128,7 +148,10 @@
     "publish_at": "2026-11-23T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L001_costco",
@@ -139,7 +162,10 @@
     "publish_at": "2026-11-23T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L002_compounding",
@@ -154,7 +180,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "K_fa99tw0hY",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "020_index_funds_vs_managers",
@@ -165,7 +192,8 @@
     "publish_at": "2026-11-26T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "021_bnpl",
@@ -176,7 +204,10 @@
     "publish_at": "2026-11-26T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "022_airline_loyalty",
@@ -187,7 +218,8 @@
     "publish_at": "2026-11-27T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "039_dca_vs_lump",
@@ -198,7 +230,10 @@
     "publish_at": "2026-11-27T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L003_index_funds",
@@ -209,7 +244,10 @@
     "publish_at": "2026-11-27T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "024_expense_ratio",
@@ -224,7 +262,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "QkQKXlVf1Zs",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "025_emergency_fund",
@@ -393,7 +432,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "yZ8NtAcflJw",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "036_free_apps",
@@ -404,7 +444,8 @@
     "publish_at": "2026-12-04T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "037_credit_score",
@@ -419,7 +460,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "HeZisEfRfDI",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "L005_airlines",
@@ -434,7 +476,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "hpSqNmqAeFw",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "038_dhirubhai",
@@ -445,7 +488,10 @@
     "publish_at": "2026-12-05T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "040_gold_fear",
@@ -470,7 +516,10 @@
     "publish_at": "2026-12-05T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "042_kodak",
@@ -523,7 +572,10 @@
     "publish_at": "2026-12-07T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "045_no_cost_emi",
@@ -576,7 +628,10 @@
     "publish_at": "2026-12-09T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "048_mortgage_prepay",
@@ -643,7 +698,10 @@
     "publish_at": "2026-12-11T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "052_wework",
@@ -696,7 +754,10 @@
     "publish_at": "2026-11-28T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "028_market_cap",
@@ -707,7 +768,10 @@
     "publish_at": "2026-11-29T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "027_lifestyle_inflation",
@@ -718,7 +782,10 @@
     "publish_at": "2026-11-30T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "029_netflix_blockbuster",
@@ -733,7 +800,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "EDG0yQ6_0wI",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "L010_netflix_blockbuster",
@@ -748,7 +816,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "-hJhWJlg_sU",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "030_zerodha",
@@ -759,7 +828,10 @@
     "publish_at": "2026-12-01T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "031_car_loan_cost",
@@ -774,7 +846,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "yseryXFl4Hg",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "055_news_holiday_shopping",
@@ -785,7 +858,10 @@
     "publish_at": "2026-11-29T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "032_buffett_after_50",
@@ -796,7 +872,10 @@
     "publish_at": "2026-12-02T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "033_raise_vs_switch",
@@ -811,7 +890,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "8W9pA6rNky8",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "L004_credit_cards_business",
@@ -826,7 +906,8 @@
     "superseded": true,
     "needs_private": true,
     "replaced_by": "tOGSMOiCT4U",
-    "superseded_reason": "re-edited copy published; owner switches this one to private"
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner",
+    "deleted": true
   },
   {
     "id": "034_rates_and_you",
@@ -837,7 +918,10 @@
     "publish_at": "2026-12-03T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "059_gyms_business",
@@ -890,7 +974,10 @@
     "publish_at": "2026-12-14T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "062_phil_knight",
@@ -985,7 +1072,10 @@
     "publish_at": "2026-12-16T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "056_mcdonalds_rent",
@@ -1080,7 +1170,10 @@
     "publish_at": "2026-12-18T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "066_toys_r_us",
@@ -1176,7 +1269,8 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "076_news_cyber_monday",
@@ -1188,7 +1282,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "042_kodak",
@@ -1200,7 +1297,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "043_side_income",
@@ -1212,7 +1312,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "044_apple_profit",
@@ -1224,7 +1327,8 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "045_no_cost_emi",
@@ -1236,7 +1340,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "046_bonds_friend",
@@ -1248,7 +1355,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "047_sara_blakely",
@@ -1260,7 +1370,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "048_mortgage_prepay",
@@ -1272,7 +1385,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "049_amul",
@@ -1284,7 +1400,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "050_dividends_buybacks",
@@ -1296,7 +1415,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "051_insurance_types",
@@ -1308,7 +1430,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "052_wework",
@@ -1320,7 +1445,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "053_crash_and_sip",
@@ -1332,7 +1460,8 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "054_narayana_murthy",
@@ -1344,7 +1473,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "059_gyms_business",
@@ -1356,7 +1488,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "067_four_percent_rule",
@@ -1368,7 +1503,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "064_tata_nano",
@@ -1380,7 +1518,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "062_phil_knight",
@@ -1392,7 +1533,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "071_stock_splits",
@@ -1404,7 +1548,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "060_starbucks_bank",
@@ -1416,7 +1563,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "069_payday_loans",
@@ -1428,7 +1578,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "065_lego_comeback",
@@ -1440,7 +1593,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "073_online_income_ads",
@@ -1452,7 +1608,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "056_mcdonalds_rent",
@@ -1464,7 +1623,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "068_car_depreciation",
@@ -1476,7 +1638,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "063_ray_kroc",
@@ -1488,7 +1653,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "072_sp500_top10",
@@ -1500,7 +1668,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "057_ipl_money",
@@ -1512,7 +1683,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "074_side_hustle_tax",
@@ -1524,7 +1698,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "066_toys_r_us",
@@ -1536,7 +1713,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "058_quick_commerce",
@@ -1548,7 +1728,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "070_avalanche_vs_snowball",
@@ -1560,7 +1743,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "075_costco_hot_dog",
@@ -1572,7 +1758,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "061_extended_warranty",
@@ -1584,7 +1773,10 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "024_expense_ratio",
@@ -1610,7 +1802,8 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "037_credit_score",
@@ -1622,7 +1815,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "033_raise_vs_switch",
@@ -1634,7 +1830,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "029_netflix_blockbuster",
@@ -1646,7 +1845,8 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "kept_at_reset": "2026-12-15"
   },
   {
     "id": "031_car_loan_cost",
@@ -1658,7 +1858,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "024_expense_ratio",
@@ -1670,7 +1873,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L005_airlines",
@@ -1682,7 +1888,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L004_credit_cards_business",
@@ -1694,7 +1903,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L010_netflix_blockbuster",
@@ -1706,7 +1918,10 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   },
   {
     "id": "L002_compounding",
@@ -1718,6 +1933,9 @@
     "privacy": "public",
     "thumbnail": true,
     "processing": "succeeded",
-    "swapped_version": "hook_v2"
+    "swapped_version": "hook_v2",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "channel reset 15 Dec 2026: deleted by owner"
   }
 ]
