@@ -16,7 +16,8 @@ case "$STEP" in
     python3 $S/make_beats.py --project "$P" 2>&1 | q
     python3 $S/tts_say.py --project "$P" --cmd "python3 $PWD/tools/kokoro_take.py {txt} {out} af_heart $SPEED 650" 2>&1 | q
     python3 $S/split_takes.py --project "$P" 2>&1 | q | tail -4
-    python3 $S/build_narration.py --project "$P" 2>&1 | q | tail -2
+    if [ "$FMT" = short ]; then NARR="--lead 0.3 --tail 1.2"; else NARR=""; fi   # Shorts: start at once, loop quickly
+    python3 $S/build_narration.py --project "$P" $NARR 2>&1 | q | tail -2
     python3 $S/get_fonts.py --project "$P" 2>&1 | q
     [ -f "$P/map.json" ] && python3 $S/make_map.py --project "$P" 2>&1 | q
     python3 $S/prep_assets.py --project "$P" 2>&1 | q
@@ -30,7 +31,8 @@ case "$STEP" in
     python3 $S/build_sfx.py --project "$P" 2>&1 | q | tail -1
     python3 $S/mix_soundtrack.py --project "$P" 2>&1 | q | tail -1
     python3 $S/render.py --project "$P" --size $SIZE --out out/final.mp4 --audio audio/mix.m4a 2>&1 | q | tail -1
-    python3 $S/burn_captions.py --project "$P" --video out/final.mp4 --audio audio/mix.m4a --style highlighter --out out/final_captions.mp4 2>&1 | q | tail -1
+    if [ "$FMT" = short ]; then python3 tools/film_captions_short.py "$P" 2>&1 | q | tail -1   # phone-sized, at 79% height
+    else python3 $S/burn_captions.py --project "$P" --video out/final.mp4 --audio audio/mix.m4a --style highlighter --out out/final_captions.mp4 2>&1 | q | tail -1; fi
     python3 $S/burn_captions.py --project "$P" --srt-only --out out/captions.srt 2>&1 | q | tail -1
     python3 $S/fetch_commons.py credits --project "$P" 2>&1 | q | tail -1 ;;
   *) echo "unknown step $STEP"; exit 2 ;;

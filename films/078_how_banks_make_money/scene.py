@@ -225,8 +225,8 @@ class Bars(Item):
         return skia.Rect.MakeLTRB(self.x - half, self.top - 900, self.x + half, self.base + 900)
 
     def cues(self):
-        return [("whoosh", b["t"], 0.3 + 0.012 * b["value"], {}) for b in self.bars] + \
-               [("ticks", b["t"], 0.5, {}) for b in self.bars if b.get("dur", 0.6) >= 0.6]
+        return [("whoosh" if b.get("dur", 0.6) >= 0.9 else "pop", b["t"], 0.5, {}) for b in self.bars] + \
+               [("ticks", b["t"], 0.5, {}) for b in self.bars if b.get("dur", 0.6) >= 0.9]
 
     def draw(self, c, res, t):
         a = ramp(t, self.t_in, 0.3) * self.fade(t)
@@ -364,7 +364,7 @@ def build_film(doc):
     # ============================================================ 1-2  HOOK (frame 0: question, photo, $39 vs ?)
     add(BigText("HOW DO BANKS", XL, -2080, 690, -2.0, rgb=INK, grunge=False, sfx=False))
     add(BigText("MAKE MONEY?", XL, -1390, 690, -2.0, rgb=GOLD, grunge=False, sfx=False))
-    add(Print("P01", XL, -210, 3300, rot=-0.8, t_in=-1.0, pin=False, border=0.02, sfx=False))
+    add(Print("P01", XL, -165, 3300, rot=-0.8, t_in=-1.0, pin=False, border=0.02, sfx=False))
     add(Txt("ON $10,000 IN SAVINGS, IN ONE YEAR", XL, 1230, 240, -1.0))
     xa, xb = XL - 960, XL + 770
     add(Txt("YOU GET", xa, 1610, 215, -1.0, rgb=MUTE, track=0.07))
@@ -373,7 +373,7 @@ def build_film(doc):
     t723 = W(2, "seven") - 0.05
     add(Num(xb, 2460, 900, round(EARNED), t723, dur=0.5, prefix="$", rgb=GREEN, spin_from=-1.0, spin_rgb=(126, 150, 140), hit=0.5, start=round(EARNED) - 60))
     add(Txt("AVERAGE U.S. SAVINGS RATE 0.39%  ·  FDIC, NOV 16, 2026", XL, 2760, 150, -1.0, rgb=MUTE, track=0.06))
-    add(PenMark("underline", XL, -1265, 3250, 40, t_in=0.08, dur=0.55, width=26, seed=2, rgb=GOLD))
+    add(PenMark("underline", XL, -1290, 3250, 36, t_in=0.08, dur=0.55, width=26, seed=2, rgb=GOLD))
     add(PenMark("underline", xa, 2560, 1150, 50, t_in=W(1, "thirty") - 0.1, dur=0.4, width=30, seed=3, rgb=RED))
     add(PenMark("underline", XL - 905, 1290, 640, 30, t_in=W(1, "ten") - 0.1, dur=0.35, width=20, seed=5, rgb=GOLD))
     add(PenMark("ellipse", xb, 2190, 1900, 820, t_in=t723 + 0.45, dur=0.55, width=24, seed=8, rot=-2, rgb=GOLD))
@@ -388,8 +388,8 @@ def build_film(doc):
     look(W(2, "lending") + 0.5, XL + 210, 2050, 0.97, 0.3, radius=2700)
 
     # ============================================================ 3-6  CHART 1: the money-flow diagram
-    Y1, Y2, Y3 = 4250, 6950, 9650                 # the three steps: you, the bank, a borrower
-    G1, G2 = Y1 + 550, Y2 + 650                   # tops of the two gaps between the cards (each 1500 tall)
+    Y1, Y2, Y3 = 4250, 7050, 9850                 # the three steps: you, the bank, a borrower
+    G1, G2 = Y1 + 550, Y2 + 750                   # tops of the two gaps between the cards (each 1500 tall)
     XD, XU = XL - 1350, XL + 1350                 # money goes down the left side, interest comes back up the right
     card = dict(rgb=PANEL, text_rgb=INK, accent=GOLD, title_size=240, body_size=200)
     t_you = W(2, "Here's") + 0.3
@@ -397,14 +397,14 @@ def build_film(doc):
     add(Print("P02", XL + 1130, Y1, 800, rot=3.0, t_in=W(3, "deposit") - 0.1, pin=False, border=0.03, z=14))
     add(Flow([(XD, G1), (XD, G1 + 1500)], W(3, "deposit") + 0.25, dur=0.6, width=120, rgb=INK, coin_rgb=GOLD))
     add(Txt("$10,000", XD + 170, G1 + 470, 330, W(3, "deposit") + 0.45, align="left"))
-    add(Card(XL, Y2, COLW, 1300, W(3, "bank") - 0.15, title="2  THE BANK", lines=[], **card))
+    add(Card(XL, Y2, COLW, 1500, W(3, "bank") - 0.15, title="2  THE BANK", lines=[], **card))
     add(Flow([(XU, G1 + 1500), (XU, G1)], W(3, "pays") - 0.05, dur=0.6, width=16, rgb=INK, gain=0.2, sound="slide"))
     add(Num(XL, G1 + 1160, 600, SAVE, W(3, "zero") - 0.05, dur=0.7, decimals=2, suffix="%"))
     add(Cash(XU - 480, G1 + 470, 330, round(PAID), W(3, "zero") + 0.7, dur=0.5, prefix="$", sfx=False))
     add(Txt("A YEAR", XU - 130, G1 + 660, 170, W(3, "zero") + 0.9, align="right", track=0.08))
     add(Txt("FDIC  ·  NOV 16, 2026", XL, G1 + 1400, 185, W(3, "zero") + 0.3, rgb=MUTE, track=0.06))
 
-    add(Txt("lends it out", XL - 1428, Y2 + 330, 210, W(4, "lends") - 0.05, font="labelm", align="left", track=0.0, rgb=MUTE))
+    add(Txt("lends it out", XL - 1428, Y2 + 70, 210, W(4, "lends") - 0.05, font="labelm", align="left", track=0.0, rgb=MUTE))
     add(Flow([(XD, G2), (XD, G2 + 1500)], W(4, "lends") + 0.1, dur=0.7, width=120, rgb=INK, coin_rgb=GOLD))
     add(Txt("$10,000", XD + 170, G2 + 470, 330, W(4, "money") + 0.2, align="left"))
     add(Card(XL, Y3, COLW, 1100, W(4, "out") + 0.1, title="3  A BORROWER", lines=["30-year mortgage"], **card))
@@ -419,32 +419,31 @@ def build_film(doc):
 
     t_spread = W(6, "six") - 0.05
     XS = XL + 760
-    add(Cash(XS, Y2 + 240, 600, round(SPREAD), t_spread, dur=0.9, prefix="$", rgb=GOLD))
-    add(Txt("$723  −  $39", XS, Y2 + 500, 200, L(6) + 0.1, rgb=MUTE, track=0.05))
-    add(PenMark("ellipse", XS, Y2 + 30, 1650, 640, t_in=W(6, "spread") - 0.15, dur=0.5, width=22, seed=11, rot=-2, rgb=GOLD))
-    add(BigText("THE SPREAD", XS, Y2 - 345, 215, W(6, "spread") - 0.1, rgb=NAVY, track=0.1, type_on=0.3, grunge=False, shadow=False,
+    add(Cash(XS, Y2 + 190, 600, round(SPREAD), t_spread, dur=0.9, prefix="$", rgb=GOLD))
+    add(Txt("$723  −  $39", XS, Y2 + 545, 200, L(6) + 0.1, rgb=MUTE, track=0.05))
+    add(PenMark("ellipse", XS, Y2 - 10, 1650, 600, t_in=W(6, "spread") - 0.15, dur=0.5, width=22, seed=11, rot=-2, rgb=GOLD))
+    add(BigText("THE SPREAD", XS, Y2 - 435, 200, W(6, "spread") - 0.1, rgb=NAVY, track=0.1, type_on=0.3, grunge=False, shadow=False,
                 bar=GOLD, bar_h=0.92))
     cue("impact", t_spread, 0.4)
-
     t_back = E(11) + 0.15                                                      # when the shades lift for the pull-back
     add(Shade(XL - 2100, -3000, XL + 2100, 3050, L(3) + 0.3, t_back, 0.55))
 
-    look(L(3) + 0.3, XL, 4450, 0.92, -0.3, radius=2500)                        # 3 YOU card
-    look(W(3, "pays") + 0.3, XL, 5300, 0.9, 0.0, radius=2600)
-    look(E(3) + 0.1, XL, 5600, 0.88, 0.3, radius=2700)                         # the rate between you and the bank
-    look(W(4, "lends") + 0.5, XL, 7250, 0.86, 0.2, radius=2700)                # 4 the bank, money heading down
-    look(W(4, "mortgage") + 0.3, XL, 8650, 0.86, -0.2, radius=2800)
-    look(E(4) + 0.1, XL, 8800, 0.88, -0.4, radius=2700)                        # the borrower + 7.23%
-    look(t_int + 0.5, XL + 230, 8350, 0.95, -0.2, radius=2500)                 # 5 interest stream climbs
-    look(E(5) + 0.1, XL + 230, 7750, 0.95, 0.2, radius=2500)
-    look(t_spread + 0.35, XL + 330, 7000, 1.0, 0.4, radius=2300)               # 6 what stays in the bank
-    look(W(6, "spread") + 0.55, XL, 6950, 0.66, 0.0, radius=5400, strength=0.4)  # pull back: the whole diagram
-    look(E(6) + 0.15, XL + 60, 6960, 0.64, -0.2, radius=5400, strength=0.4)
+    look(L(3) + 0.3, XL, Y1 + 200, 0.92, -0.3, radius=2500)                    # 3 YOU card
+    look(W(3, "pays") + 0.3, XL, G1 + 500, 0.9, 0.0, radius=2600)
+    look(E(3) + 0.1, XL, G1 + 800, 0.88, 0.3, radius=2700)                     # the rate between you and the bank
+    look(W(4, "lends") + 0.5, XL, Y2 + 300, 0.86, 0.2, radius=2700)            # 4 the bank, money heading down
+    look(W(4, "mortgage") + 0.3, XL, G2 + 850, 0.86, -0.2, radius=2800)
+    look(E(4) + 0.1, XL, G2 + 1000, 0.88, -0.4, radius=2700)                   # the borrower + 7.23%
+    look(t_int + 0.5, XL + 230, G2 + 550, 0.95, -0.2, radius=2500)             # 5 interest stream climbs
+    look(E(5) + 0.1, XL + 230, G2 - 50, 0.95, 0.2, radius=2500)
+    look(t_spread + 0.35, XL + 330, Y2 + 50, 1.0, 0.4, radius=2300)            # 6 what stays in the bank
+    look(W(6, "spread") + 0.55, XL, Y2, 0.64, 0.0, radius=5400, strength=0.4)  # pull back: the whole diagram
+    look(E(6) + 0.15, XL + 60, Y2 + 10, 0.63, -0.2, radius=5400, strength=0.4)
 
     # ============================================================ 7  CHART 2: the bars
-    BASE = 9800
+    BASE = 9950
     t_card = W(7, "Twenty") - 0.15
-    add(Flow([(XL + 1700, Y2 + 300), (XR - 1730, BASE - 560)], L(7) - 0.25, dur=0.55, width=26, rgb=GOLD, bend=-0.22, gain=0.3))
+    add(Flow([(XL + 1700, Y2 + 350), (XR - 1730, BASE - 560)], L(7) - 0.25, dur=0.55, width=26, rgb=GOLD, bend=-0.22, gain=0.3))
     bars = add(Bars(XR, BASE, [
         dict(label="SAVINGS", sub="PAYS YOU", value=SAVE, rgb=INK, t=L(7) - 0.05, dur=0.4, vsize=330),
         dict(label="MORTGAGE", sub="CHARGES", value=MORT, rgb=GREEN, t=L(7) + 0.2, dur=0.5, vsize=330),
@@ -455,10 +454,10 @@ def build_film(doc):
     film.shake(t_card + 1.0, 9, 0.3)
     cue("impact", t_card + 1.0, 0.35)
 
-    look(L(7) + 0.4, XR - 330, 8950, 0.95, 0.3, radius=2500)                   # the sliver and the mortgage bar
-    look(t_card + 0.15, XR - 100, 8700, 0.9, 0.2, radius=2700)
-    look(t_card + 0.95, XR + 250, 7500, 0.84, -0.3, radius=3200)               # ride the card bar up
-    look(E(7) + 0.25, XR, 8000, 0.78, 0.0, radius=3600, strength=0.42)         # all three, one scale
+    look(L(7) + 0.4, XR + 80, BASE - 850, 0.88, 0.3, radius=2700)              # the sliver and the mortgage bar
+    look(t_card + 0.15, XR + 100, BASE - 1050, 0.86, 0.2, radius=2900)
+    look(t_card + 0.95, XR + 150, BASE - 2300, 0.82, -0.3, radius=3300)        # ride the card bar up
+    look(E(7) + 0.25, XR + 120, BASE - 1750, 0.78, 0.0, radius=3600, strength=0.42)  # all three, one scale
 
     # ============================================================ 8  five cents of every dollar
     SY = 4860
@@ -474,7 +473,7 @@ def build_film(doc):
     add(Shade(XR - 2000, SY + 1050, XR + 2100, BASE + 1100, L(8) + 0.25, t_back))                # the bars step back
 
     look(L(8) + 0.55, XR + 170, SY + 150, 0.9, 0.2, radius=2500)
-    look(W(8, "five") + 0.35, XR + 60, SY + 200, 0.94, 0.4, radius=2300, light=(XR - 900, SY + 200))   # the thin slice
+    look(W(8, "five") + 0.35, XR + 120, SY + 200, 0.92, 0.4, radius=2300, light=(XR - 900, SY + 200))   # the thin slice
     look(W(8, "every") + 0.6, XR + 180, SY + 170, 0.92, 0.0, radius=2500)
     look(E(8) + 0.1, XR + 170, SY + 150, 0.9, -0.2, radius=2500)
 
@@ -526,8 +525,8 @@ def build_film(doc):
     look(E(11) + 0.1, XR + 170, LY + 60, 0.93, -0.3, radius=2500, at=0.3)
 
     # ============================================================ 12  the whole board, the light back on $39
-    look(E(12) + 0.15, 0, 3950, 0.345, 0.0, radius=11000, strength=0.3, light=(XL + 300, 1600))
-    look(END, 0, 3930, 0.335, 0.0, radius=11000, strength=0.3, light=(XL, 1500))
+    look(E(12) + 0.15, 0, 4020, 0.338, 0.0, radius=11000, strength=0.3, light=(XL + 300, 1600))
+    look(END, 0, 4000, 0.328, 0.0, radius=11000, strength=0.3, light=(XL, 1500))
 
     film.fade_in, film.fade_out = 0.0, 0.25
     return film

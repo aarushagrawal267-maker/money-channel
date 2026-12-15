@@ -37,7 +37,9 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
 - **Short**: vertical 1080x1920, 35-50 s, 90-125 spoken words, 12-16 lines. The renderer scales by width
   (world 3840 px wide at zoom 1), so a vertical frame at zoom 1 shows 3840 x 6827 world px: lay the board out
   for a tall frame (stack things vertically, heroes about 3000 world px wide at most at zoom 1).
-  - Captions are burned into the bottom 26%, and YouTube's own buttons cover the right edge and the bottom ~18%.
+  - Captions are burned by `tools/film_captions_short.py` (automatic in `final`): big, centred at 79% of the
+    height, so the band from about 72% to 86% of the height must stay EMPTY or very dark at every moment (no dimmed
+    old cluster showing through behind the caption). YouTube's own buttons cover the right edge and the bottom ~18%.
     Keep every hero, number and label inside the top 70% of the frame and away from the right 12%.
     (Camera looks at the frame centre: aim it BELOW the hero so the hero sits in the upper half.)
   - Frame 0 must hook: set `film.fade_in = 0.0`, and have the hook question (huge type) + the payoff number or
@@ -88,6 +90,15 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
 ## Do not
 - Do not upload, schedule, `git commit` or `git push`. Do not touch `pipeline/`, other films, or the skill folder.
 - Do not hammer Wikimedia (it rate-limits this machine).
+
+## Lessons from the pilots (15 Dec 2026)
+- `voice` builds Shorts with 0.3 s lead and 1.2 s tail, so the hook is spoken at once and the loop is tight.
+- `Counter` cannot show decimals (subclass it, or use `BigText`). `film.fade_out` dims the last frames: keep it
+  at 0.25 for Shorts so the final pull-back stays readable.
+- Kokoro: write "is not" for "isn't", "US" for "U.S.". Openverse sometimes answers 429: wait a minute, don't loop.
+- Old clusters that stay on the board must be dimmed hard (or leave the frame) before the camera moves on, and
+  must never sit behind the caption band.
+- Good reference: `films/078_how_banks_make_money/scene.py` (custom Flow / Bars / Donut items, night look).
 
 ## Report back (<= 300 words)
 Title, length, look, items used, photos (file + licence), every fact with its source, anything uncertain or left
