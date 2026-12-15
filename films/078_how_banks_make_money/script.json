@@ -39,7 +39,7 @@
     "hero": "a dollar bar splits: a thin 5-cent slice for the saver, the rest for the bank",
     "typed": "5¢ YOU · 95¢ THE BANK", "gap_after": 0.35},
    {"id": 9, "text": "And that gap is about 69% of U.S. bank revenue.",
-    "spoken": "And that gap is about sixty-nine percent of U.S. bank revenue.",
+    "spoken": "And that gap is about sixty-nine percent of US bank revenue.",
     "hero": "donut ring draws to 69%, counter inside",
     "typed": "69% · NET INTEREST INCOME · FDIC, Q3 2026", "gap_after": 0.4},
    {"id": 10, "text": "It isn't all profit. Banks cover staff, branches and bad loans.",

@@ -1,5 +1,78 @@
 {
  "grade": "natural",
- "photos": [],
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Inside of a steel bank vault door with its time lock (stands for the bank)",
+   "kind": "photo",
+   "file": "P01_bank_vault_door_inside.jpg",
+   "asset": "bank_vault_door_inside",
+   "credit": "Topher",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://wordpress.org/photos/photo/76567f7bf4/",
+   "license_ok": true,
+   "crop": [
+    0.06,
+    0.45,
+    1.0,
+    0.77
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A coin dropping into a piggy bank (the saver's deposit)",
+   "kind": "photo",
+   "file": "P02_piggy_bank_coin_drop.jpg",
+   "asset": "piggy_bank_coin_drop",
+   "credit": "Alan Cleaver",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11121568@N06/2638883650",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.3,
+    1.0,
+    0.97
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "A brick single-family home (the mortgage borrower)",
+   "kind": "photo",
+   "file": "P03_single_family_home_brick.jpg",
+   "asset": "single_family_home_brick",
+   "credit": "LincolnSquareInsider",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/19810784@N05/10580435183",
+   "license_ok": true,
+   "crop": [
+    0.04,
+    0.08,
+    0.96,
+    0.92
+   ]
+  },
+  {
+   "id": "P04",
+   "what": "A hand tapping a credit card on a payment terminal",
+   "kind": "photo",
+   "file": "P04_credit_card_tap_terminal_hand.jpg",
+   "asset": "credit_card_tap_terminal_hand",
+   "credit": "unknown",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+   "license_ok": true,
+   "crop": [
+    0.05,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
  "recreations": []
 }

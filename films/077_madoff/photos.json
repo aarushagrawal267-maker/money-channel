@@ -1,0 +1,100 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Bernard L. Madoff, U.S. Department of Justice booking photo, March 2009",
+   "kind": "photo",
+   "file": "P01_bernard_madoff_doj_mugshot.jpg",
+   "asset": "bernard_madoff_doj_mugshot",
+   "credit": "U.S. Department of Justice",
+   "license": "Public Domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-DOJ",
+   "source": "https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg",
+   "license_ok": true,
+   "crop": [
+    0.04,
+    0.02,
+    0.96,
+    0.9
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "The Lipstick Building, 885 Third Avenue, Manhattan: the address of Bernard L. Madoff Investment Securities",
+   "kind": "photo",
+   "file": "P02_lipstick_building_885_third_avenue.jpg",
+   "asset": "lipstick_building_885_third_avenue",
+   "credit": "dislokated",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/58016255@N08/5348750943",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    0.56,
+    1.0
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "U.S. Securities and Exchange Commission headquarters, Washington, D.C.",
+   "kind": "photo",
+   "file": "P03_sec_headquarters_washington.jpg",
+   "asset": "sec_headquarters_washington",
+   "credit": "bettrichard873",
+   "license": "Public Domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://www.flickr.com/photos/196068675@N06/52212022456",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    0.92,
+    1.0
+   ]
+  },
+  {
+   "id": "P04",
+   "what": "SEC complaint against Madoff, page 1 caption with the court's RECEIVED DEC 11 2008 stamp (real document, cropped)",
+   "kind": "doc",
+   "file": "P04_sec_complaint_cover.jpg",
+   "credit": "U.S. Securities and Exchange Commission (complaint, SEC v. Bernard L. Madoff et al., 08 Civ. 10791, S.D.N.Y., filed Dec. 11, 2008)",
+   "license": "Public domain (U.S. government work / court filing)",
+   "license_url": "",
+   "source": "https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "SEC complaint against Madoff, page 6, paragraph 23 (real document, cropped): 'it's all just one big lie'",
+   "kind": "paper",
+   "file": "P05_sec_complaint_para23.jpg",
+   "credit": "U.S. Securities and Exchange Commission (complaint, SEC v. Bernard L. Madoff et al., 08 Civ. 10791, S.D.N.Y., filed Dec. 11, 2008)",
+   "license": "Public domain (U.S. government work / court filing)",
+   "license_url": "",
+   "source": "https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Press outside the U.S. Courthouse at 500 Pearl Street, Manhattan (photographer's Madoff court-day set, 2009)",
+   "kind": "photo",
+   "file": "P06_federal_courthouse_pearl_street_press.jpg",
+   "asset": "federal_courthouse_pearl_street_press",
+   "credit": "Red Carlisle",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9670183@N04/3197256625",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.74
+   ]
+  }
+ ],
+ "recreations": []
+}
