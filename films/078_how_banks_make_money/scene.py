@@ -16,7 +16,7 @@ import math
 
 import numpy as np
 import skia
-from engine import (Card, Counter, Film, Item, PenMark, Print, clamp, draw_text, ease_in_out, ease_out_back,
+from engine import (BigText, Card, Counter, Film, Item, PenMark, Print, clamp, draw_text, ease_in_out, ease_out_back,
                     ease_out_cubic, paint, ramp, text_width)
 
 # ------------------------------------------------------------------ facts (see script.json fact_notes)
@@ -40,6 +40,8 @@ INK = (244, 246, 250)
 MUTE = (158, 176, 204)
 PANEL = (17, 33, 60)
 PANEL2 = (30, 52, 90)
+NAVY = (10, 22, 40)
+DIM = (2, 3, 8)
 
 FH = 6827.0                                      # world px a vertical frame shows top to bottom at zoom 1
 XL, XR = -2300, 2300                             # the two columns
@@ -327,6 +329,24 @@ class Donut(Item):
             c.drawArc(oval, -90, sweep, False, ap)
 
 
+class Shade(Item):
+    """Old clusters dim while the camera is elsewhere (so nothing bright sits under the captions), then
+    come back for the final pull-back. A soft dark sheet over one region of the board."""
+    z = 90
+
+    def __init__(self, x0, y0, x1, y1, t_in, t_out, strength=0.62):
+        super().__init__(t_in, t_out, None, False)
+        self.rect, self.strength = skia.Rect.MakeLTRB(x0, y0, x1, y1), strength
+
+    def bounds(self, res):
+        return self.rect.makeOutset(400, 400)
+
+    def draw(self, c, res, t):
+        a = ease_in_out(ramp(t, self.t_in, 0.6)) * self.fade(t)
+        if a > 0:
+            c.drawRect(self.rect, paint(DIM, self.strength * a, blur=110))
+
+
 # ------------------------------------------------------------------ the film
 def build_film(doc):
     L, E, W = doc.L, doc.E, doc.W
@@ -335,15 +355,15 @@ def build_film(doc):
     add, cue = film.add, film.cue
     END = film.duration
 
-    def look(t, x, y, zoom, rot=0.0, radius=None, strength=0.5, light=None):
+    def look(t, x, y, zoom, rot=0.0, radius=None, strength=0.5, light=None, at=0.38):
         """Camera + spotlight for a vertical Short: the hero centre (x, y) sits 38% down the frame."""
-        film.cam(t, x, y + 0.12 * FH / zoom, zoom, rot)
+        film.cam(t, x, y + (0.5 - at) * FH / zoom, zoom, rot)
         lx, ly = light or (x, y)
         film.focus(t, lx, ly, radius or 2300 / zoom, strength)
 
     # ============================================================ 1-2  HOOK (frame 0: question, photo, $39 vs ?)
-    add(Txt("HOW DO BANKS", XL, -2080, 680, -1.0))
-    add(Txt("MAKE MONEY?", XL, -1400, 680, -1.0, rgb=GOLD))
+    add(BigText("HOW DO BANKS", XL, -2080, 690, -2.0, rgb=INK, grunge=False, sfx=False))
+    add(BigText("MAKE MONEY?", XL, -1390, 690, -2.0, rgb=GOLD, grunge=False, sfx=False))
     add(Print("P01", XL, -210, 3300, rot=-0.8, t_in=-1.0, pin=False, border=0.02, sfx=False))
     add(Txt("ON $10,000 IN SAVINGS, IN ONE YEAR", XL, 1230, 240, -1.0))
     xa, xb = XL - 960, XL + 770
@@ -353,6 +373,7 @@ def build_film(doc):
     t723 = W(2, "seven") - 0.05
     add(Num(xb, 2460, 900, round(EARNED), t723, dur=0.5, prefix="$", rgb=GREEN, spin_from=-1.0, spin_rgb=(126, 150, 140), hit=0.5, start=round(EARNED) - 60))
     add(Txt("AVERAGE U.S. SAVINGS RATE 0.39%  ·  FDIC, NOV 16, 2026", XL, 2760, 150, -1.0, rgb=MUTE, track=0.06))
+    add(PenMark("underline", XL, -1265, 3250, 40, t_in=0.08, dur=0.55, width=26, seed=2, rgb=GOLD))
     add(PenMark("underline", xa, 2560, 1150, 50, t_in=W(1, "thirty") - 0.1, dur=0.4, width=30, seed=3, rgb=RED))
     add(PenMark("underline", XL - 905, 1290, 640, 30, t_in=W(1, "ten") - 0.1, dur=0.35, width=20, seed=5, rgb=GOLD))
     add(PenMark("ellipse", xb, 2190, 1900, 820, t_in=t723 + 0.45, dur=0.55, width=24, seed=8, rot=-2, rgb=GOLD))
@@ -401,8 +422,12 @@ def build_film(doc):
     add(Cash(XS, Y2 + 240, 600, round(SPREAD), t_spread, dur=0.9, prefix="$", rgb=GOLD))
     add(Txt("$723  −  $39", XS, Y2 + 500, 200, L(6) + 0.1, rgb=MUTE, track=0.05))
     add(PenMark("ellipse", XS, Y2 + 30, 1650, 640, t_in=W(6, "spread") - 0.15, dur=0.5, width=22, seed=11, rot=-2, rgb=GOLD))
-    add(Txt("THE SPREAD", XS, Y2 - 350, 210, W(6, "spread") - 0.1, rgb=GOLD, track=0.1, type_on=0.3))
+    add(BigText("THE SPREAD", XS, Y2 - 345, 215, W(6, "spread") - 0.1, rgb=NAVY, track=0.1, type_on=0.3, grunge=False, shadow=False,
+                bar=GOLD, bar_h=0.92))
     cue("impact", t_spread, 0.4)
+
+    t_back = E(11) + 0.15                                                      # when the shades lift for the pull-back
+    add(Shade(XL - 2100, -3000, XL + 2100, 3050, L(3) + 0.3, t_back, 0.55))
 
     look(L(3) + 0.3, XL, 4450, 0.92, -0.3, radius=2500)                        # 3 YOU card
     look(W(3, "pays") + 0.3, XL, 5300, 0.9, 0.0, radius=2600)
@@ -426,7 +451,7 @@ def build_film(doc):
         dict(label="CREDIT CARD", sub="CHARGES", value=CARDR, rgb=GREEN, t=t_card, dur=1.1, vsize=420, t_label=W(7, "credit") - 0.1),
     ], t_in=L(7) - 0.2))
     add(Print("P04", XR - 560, 7230, 1750, rot=-3.0, t_in=W(7, "credit") + 0.05, pin=False, border=0.025))
-    add(Txt("FDIC NOV 16  ·  FREDDIE MAC DEC 10  ·  FED G.19, Q3 2026", XR, BASE + 760, 130, L(7) + 0.4, rgb=MUTE, track=0.06))
+    add(Txt("FDIC NOV 16  ·  FREDDIE MAC DEC 10  ·  FED G.19, Q3 2026", XR, BASE + 770, 150, L(7) + 0.4, rgb=MUTE, track=0.04))
     film.shake(t_card + 1.0, 9, 0.3)
     cue("impact", t_card + 1.0, 0.35)
 
@@ -446,10 +471,12 @@ def build_film(doc):
     add(Txt("THE BANK", XR + COLW / 2, SY + 800, 250, W(8, "every") + 0.35, align="right", rgb=GREEN))
     add(PenMark("ellipse", x5 + 95, SY - 30, 560, 780, t_in=W(8, "five") + 0.25, dur=0.45, width=20, seed=14, rot=4, rgb=RED))
 
-    look(L(8) + 0.55, XR, SY + 150, 0.9, 0.2, radius=2700)
-    look(W(8, "five") + 0.35, XR - 560, SY + 200, 1.04, 0.4, radius=2300)      # the thin slice
-    look(W(8, "every") + 0.6, XR + 60, SY + 170, 0.92, 0.0, radius=2700)
-    look(E(8) + 0.1, XR + 40, SY + 150, 0.9, -0.2, radius=2700)
+    add(Shade(XR - 2000, SY + 1050, XR + 2100, BASE + 1100, L(8) + 0.25, t_back))                # the bars step back
+
+    look(L(8) + 0.55, XR + 170, SY + 150, 0.9, 0.2, radius=2500)
+    look(W(8, "five") + 0.35, XR + 60, SY + 200, 0.94, 0.4, radius=2300, light=(XR - 900, SY + 200))   # the thin slice
+    look(W(8, "every") + 0.6, XR + 180, SY + 170, 0.92, 0.0, radius=2500)
+    look(E(8) + 0.1, XR + 170, SY + 150, 0.9, -0.2, radius=2500)
 
     # ============================================================ 9  69% of revenue
     DY = 2700
@@ -460,22 +487,27 @@ def build_film(doc):
     add(Txt("NET INTEREST INCOME  ·  FDIC, Q3 2026", XR, DY + 1330, 170, W(9, "sixty") + 0.3, rgb=MUTE, track=0.06))
     cue("impact", W(9, "sixty") + 0.85, 0.3)
 
-    look(L(9) + 0.6, XR, DY + 50, 0.88, -0.2, radius=2700)
-    look(W(9, "sixty") + 0.6, XR, DY + 60, 0.97, 0.2, radius=2500)
-    look(E(9) + 0.1, XR, DY + 60, 1.0, 0.3, radius=2500)
+    add(Shade(XR - 2000, SY - 700, XR + 2100, SY + 1050, L(9) + 0.25, t_back))
+
+    look(L(9) + 0.6, XR, DY + 50, 0.88, -0.2, radius=2600)
+    look(W(9, "sixty") + 0.6, XR, DY + 60, 0.97, 0.2, radius=2400)
+    look(E(9) + 0.1, XR, DY + 60, 1.0, 0.3, radius=2400)
 
     # ============================================================ 10  not all profit
-    CY = 520
-    add(Txt("THE SPREAD ALSO PAYS FOR", XR, CY - 560, 230, L(10) + 0.1, rgb=MUTE, track=0.06))
+    CY = 560
+    add(Txt("THE $684 SPREAD", XR, CY - 830, 420, L(10) + 0.05, rgb=GOLD, track=0.06))
+    add(PenMark("underline", XR, CY - 740, 2300, 40, t_in=W(10, "profit") - 0.1, dur=0.4, width=22, seed=19, rgb=GOLD))
+    add(Txt("ALSO PAYS FOR", XR, CY - 500, 240, W(10, "Banks") - 0.05, rgb=INK, track=0.08))
     for k, (label, word) in enumerate((("STAFF", "staff"), ("BRANCHES", "branches"), ("BAD LOANS", "bad"))):
         x = XR + (k - 1) * 1150
         tk = W(10, word) - 0.1
         add(Card(x, CY, 1080, 600, tk, rgb=PANEL, accent=GOLD, radius=30))
         add(Txt(label, x + 20, CY + 85, 250, tk + 0.08, rgb=INK))
+    add(Shade(XR - 2000, DY - 1550, XR + 2100, SY - 700, L(10) + 0.25, t_back))
 
-    look(L(10) + 0.6, XR, CY - 60, 0.9, 0.2, radius=2700)
-    look(W(10, "bad") + 0.4, XR + 80, CY - 40, 0.95, -0.2, radius=2600)
-    look(E(10) + 0.1, XR + 60, CY - 40, 0.96, -0.3, radius=2600)
+    look(L(10) + 0.6, XR + 150, CY - 250, 0.86, 0.2, radius=2600, at=0.33)
+    look(W(10, "bad") + 0.4, XR + 160, CY - 230, 0.88, -0.2, radius=2600, at=0.33)
+    look(E(10) + 0.1, XR + 150, CY - 230, 0.89, -0.3, radius=2600, at=0.33)
 
     # ============================================================ 11  the lesson
     LY = -1650
@@ -487,12 +519,14 @@ def build_film(doc):
     add(Txt("?.??%", XR + 1500, LY + 610, 560, W(11, "Compare") - 0.1, rgb=GOLD, align="right"))
     add(PenMark("ellipse", XR + 890, LY + 420, 1500, 780, t_in=W(11, "yours") - 0.15, dur=0.45, width=22, seed=17, rot=-3, rgb=GOLD))
 
-    look(L(11) + 0.5, XR, LY - 20, 0.92, 0.2, radius=2700)
-    look(W(11, "Compare") + 0.35, XR + 40, LY + 60, 1.0, -0.2, radius=2500)
-    look(E(11) + 0.1, XR + 40, LY + 60, 1.0, -0.3, radius=2500)
+    add(Shade(XR - 2000, CY - 1150, XR + 2100, DY - 1550, L(11) + 0.25, t_back))
+
+    look(L(11) + 0.5, XR + 170, LY - 20, 0.88, 0.2, radius=2600, at=0.3)
+    look(W(11, "Compare") + 0.35, XR + 170, LY + 60, 0.92, -0.2, radius=2500, at=0.3)
+    look(E(11) + 0.1, XR + 170, LY + 60, 0.93, -0.3, radius=2500, at=0.3)
 
     # ============================================================ 12  the whole board, the light back on $39
-    look(END - 0.75, 0, 3950, 0.345, 0.0, radius=11000, strength=0.3, light=(XL + 300, 1600))
+    look(E(12) + 0.15, 0, 3950, 0.345, 0.0, radius=11000, strength=0.3, light=(XL + 300, 1600))
     look(END, 0, 3930, 0.335, 0.0, radius=11000, strength=0.3, light=(XL, 1500))
 
     film.fade_in, film.fade_out = 0.0, 0.25
