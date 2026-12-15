@@ -1,0 +1,102 @@
+{
+ "title": "Film kit demo (not for upload)",
+ "takes": [
+  {
+   "take": "T01_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "What is in the film kit?",
+     "spoken": "What is in the film kit?",
+     "hero": "hook(): the question in huge type, a photo and the payoff number, all on screen at frame 0",
+     "typed": "PIECES",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_items",
+   "lines": [
+    {
+     "id": 2,
+     "text": "A counter, a tag, and a sharp print.",
+     "spoken": "A counter, a tag, and a sharp print.",
+     "hero": "Num with decimals, Tag, HiPrint",
+     "typed": "12.5% · LABEL TAG",
+     "gap_after": 0.6
+    },
+    {
+     "id": 3,
+     "text": "Two numbers, side by side.",
+     "spoken": "Two numbers, side by side.",
+     "hero": "Versus",
+     "typed": "LEFT 12 · RIGHT 34.5",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "Bars that grow.",
+     "spoken": "Bars that grow.",
+     "hero": "Bars (vertical), one highlighted",
+     "typed": "ONE · TWO · THREE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 5,
+     "text": "Bars that run sideways.",
+     "spoken": "Bars that run sideways.",
+     "hero": "HBars under the columns",
+     "typed": "LONG ROW · SHORT ROW",
+     "gap_after": 0.6
+    },
+    {
+     "id": 6,
+     "text": "A line that draws on.",
+     "spoken": "A line that draws on.",
+     "hero": "LineChart, two made-up series with the illustration note",
+     "typed": "JAGGED · STEADY · ILLUSTRATION, NOT REAL DATA",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T03_more",
+   "lines": [
+    {
+     "id": 7,
+     "text": "A ring, and a split bar.",
+     "spoken": "A ring, and a split bar.",
+     "hero": "Donut with a Num in the middle, SplitBar under it",
+     "typed": "75% · 1 PART IN 5",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "Money flowing between boxes.",
+     "spoken": "Money flowing between boxes.",
+     "hero": "Coins, three Nodes and Flows with moving tokens, one dashed Node crossed out",
+     "typed": "IN · BOX · OUT · NOT USED",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "A timeline that lights up.",
+     "spoken": "A timeline that lights up.",
+     "hero": "Timeline (vertical), four ticks lighting in order",
+     "typed": "STEP 1 · STEP 2 · STEP 3 · STEP 4",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "And the whole board to finish.",
+     "spoken": "And the whole board to finish.",
+     "hero": "end_card(): pull back over everything, the label on top",
+     "typed": "THE FILM KIT"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Demo of films/_kit/kit.py. Every number on screen is a placeholder (12.5, 12, 34.5, 1-2-3, 75%, 1 in 5) and both chart lines are made up and labelled as an illustration. No finance facts. Never upload."
+ ]
+}

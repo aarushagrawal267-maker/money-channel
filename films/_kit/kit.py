@@ -581,7 +581,8 @@ class LineChart(Item):
         label_pos  "above" | "below" the line's end (default: chosen so the labels do not collide)
         xs       its own x positions, 0..1 (default: evenly spaced)
     All series share one y scale: y_min / y_max (default: the data's range).
-    x_labels = [(0.0, "2000"), (1.0, "2024")]  along the bottom;  y_labels = [(value, "0%"), ...] with grid lines.
+    x_labels = [(0.0, "2000"), (1.0, "2024")]  along the bottom;  y_labels = [(value, "0%"), ...] with grid lines,
+    written LEFT of the axis (leave about 3 x tick_size of room there, or make the plot narrower).
     point(si, i) = world point of value i of series si (pen marks, camera)."""
     z = 14
 
@@ -626,7 +627,7 @@ class LineChart(Item):
         return s["rgb"] if "rgb" in s else (self.st.ink if i == 0 and len(self.series) > 1 else self.st.accent)
 
     def bounds(self, res):
-        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 300, self.y - self.h / 2 - self.ls * 1.6 - 200, self.x + self.w / 2 + 300,
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 300 - self.ts * 6, self.y - self.h / 2 - self.ls * 1.6 - 200, self.x + self.w / 2 + 300,
                                   self.y + self.h / 2 + self.ts * 3.2 + 300)
 
     def cues(self):
@@ -642,7 +643,7 @@ class LineChart(Item):
         for v, txt in self.y_labels:
             gy = self.y_of(v)
             c.drawLine(L, gy, L + w * ua, gy, paint(st.rail, 0.7 * a, stroke=8))
-            put(c, res, txt, L + 40, gy - self.ts * 0.28, self.ts, st.mute, a * ua, "cond", 0.05, "left", None, st.shadow)
+            put(c, res, txt, L - self.ts * 0.4, gy + self.ts * 0.35, self.ts, st.mute, a * ua, "cond", 0.05, "right", None, st.shadow)
         if self.axes:
             ax = skia.Path(); ax.moveTo(L, T); ax.lineTo(L, B); ax.lineTo(R, B)
             c.drawPath(partial_path(ax, ua), paint(st.mute, 0.85 * a, stroke=16))
@@ -881,7 +882,8 @@ class Flow(Item):
     elbow path with rounded corners. Flow.link(node_a, node_b, t_in, ...) picks the facing sides of two
     Nodes (or Cards / Prints: anything with x, y and a size).
     width = stream thickness (16 = a thin arrow, 120 = a pipe, 300 = a river); tokens=False for a plain
-    arrow; dash=(70, 50) for a dashed one; label= a short text beside the middle of the path."""
+    arrow; dash=(70, 50) for a dashed one; label= a short text at the middle of the path: beside a vertical
+    run (label_side=-1: on its left), above a horizontal one (shrunk to the path's length, so keep it short)."""
     z = 30
 
     def __init__(self, pts, t_in=0.0, dur=0.7, width=60, rgb=None, coin_rgb=None, t_out=None, bend=0.0, speed=1100,
@@ -983,7 +985,7 @@ class Flow(Item):
                         "left" if self.lside > 0 else "right", None, st.shadow)
                 else:                                                             # horizontal run: text above (or below)
                     put(c, res, self.label, mx, my - off if self.lside > 0 else my + off + self.ls * 0.7, self.ls, self.lrgb, la,
-                        "cond", 0.04, "center", None, st.shadow)
+                        "cond", 0.04, "center", None, st.shadow, max_w=max(self.len - self.head * 0.5, self.ls * 2))
 
 
 class Coins(Item):
@@ -1098,8 +1100,7 @@ class Timeline(Item):
             lrgb = st.ink if u > 0 else st.mute
             if self.vertical:
                 al = "left" if self.side > 0 else "right"; lx = px + self.side * s * 0.55
-                mw = None
-                put(c, res, e.get("label", ""), lx, py + s * 0.34, s, rgb if u > 0 else lrgb, la, "cond", 0.04, al, None, st.shadow, max_w=mw)
+                put(c, res, e.get("label", ""), lx, py + s * 0.34, s, rgb if u > 0 else lrgb, la, "cond", 0.04, al, None, st.shadow)
                 if e.get("sub"):
                     put(c, res, e["sub"], lx, py + s * 0.34 + self.ss * 1.25, self.ss, lrgb, la, "cond", 0.05, al, None, st.shadow)
             else:
@@ -1162,16 +1163,18 @@ class Versus(Group):
         ss = sub_size or size * 0.17
         kids = []
         self.nums = []
+        g = size * (0.5 if vs else 0.16)                        # the gutter between the two halves
+        hw = (w - g) / 2
         for sgn, d in ((-1, left), (1, right)):
-            d = dict(d); cx = x + sgn * w / 4
+            d = dict(d); cx = x + sgn * (g + hw) / 2
             t = d.pop("t", t_in); label = d.pop("label", None); sub = d.pop("sub", None)
             lt = d.pop("t_label", min(t_in, t) if d.get("spin_from") is None else d["spin_from"])
-            num = Num(cx, y, size, d.pop("value"), t, max_w=w / 2 * 0.86, t_out=t_out, sfx=sfx, **{"dur": 0.6, **d}, **style)
+            num = Num(cx, y, size, d.pop("value"), t, max_w=hw * 0.96, t_out=t_out, sfx=sfx, **{"dur": 0.6, **d}, **style)
             self.nums.append(num); kids.append(num)
             if label:
-                kids.append(Txt(label, cx, y - size * 0.95, ls, lt, rgb=st.mute, track=0.07, max_w=w / 2 * 0.9, t_out=t_out, **style))
+                kids.append(Txt(label, cx, y - size * 0.95, ls, lt, rgb=st.mute, track=0.07, max_w=hw, t_out=t_out, **style))
             if sub:
-                kids.append(Txt(sub, cx, y + size * 0.20 + ss, ss, t + 0.2 if t > 0 else lt, rgb=st.mute, track=0.06, max_w=w / 2 * 0.9, t_out=t_out, **style))
+                kids.append(Txt(sub, cx, y + size * 0.20 + ss, ss, t + 0.2 if t > 0 else lt, rgb=st.mute, track=0.06, max_w=hw, t_out=t_out, **style))
         self.left, self.right = self.nums
         if vs:
             kids.append(Txt(vs, x, y - size * 0.27, size * 0.2, t_in, rgb=st.mute, track=0.08, t_out=t_out, **style))
@@ -1271,7 +1274,7 @@ class Cam:
 
 # ------------------------------------------------------------------ the standard opening and ending
 def hook(film, doc, question, x=0.0, y=0.0, w=3200, payoff=None, photo=None, kicker=None, source=None, accent=None,
-         fmt="short", cam=None, underline=True, photo_w=None, photo_max_h=None, rot=-0.8, grunge=False, **style):
+         fmt="short", cam=None, underline=True, photo_w=None, photo_max_h=None, rot=-0.8, grunge=False, layout=None, **style):
     """The standard frame-0 opening of a Short: the question in huge type, the key photo, the payoff number,
     all ALREADY on screen at t = 0 (55.7 % of our Shorts viewers leave in the first second or two; nothing
     may 'arrive' before there is something to look at). Also sets film.fade_in = 0 (and fade_out 0.25).
@@ -1287,6 +1290,8 @@ def hook(film, doc, question, x=0.0, y=0.0, w=3200, payoff=None, photo=None, kic
     source    the small source line under the payoff.
     (x, y) = centre and TOP of the block, w = its width (3000-3300 fills a vertical frame at zoom 0.8).
     cam       a Cam: adds the t = 0 key that frames the whole block in the safe box.
+    layout    "stack" (default for a Short: question, photo, kicker, payoff, source top to bottom) or
+              "side" (default for fmt="long": the photo on the left, the type stacked on the right).
 
     Returns a namespace: items, x, top, bottom, cy, h, zoom (the zoom that frames the block), question
     (Txt items), photo, payoff (the Num / Versus / Txt), payoff_y, and y positions of each part."""
@@ -1294,8 +1299,12 @@ def hook(film, doc, question, x=0.0, y=0.0, w=3200, payoff=None, photo=None, kic
     res = doc.res()
     acc = accent if accent is not None else st.accent
     lines = [s.strip() for s in question.split("|")] if isinstance(question, str) else list(question)
-    out = types.SimpleNamespace(items=[], x=x, top=y, question=[], photo=None, payoff=None, kicker=None, source=None)
+    out = types.SimpleNamespace(items=[], x=x, top=y, question=[], photo=None, payoff=None, kicker=None, source=None, payoff_y=None)
     add = lambda it: (out.items.append(film.add(it)), it)[1]   # noqa: E731
+    side = (layout or ("stack" if fmt == "short" else "side")) == "side" and photo is not None
+    full_w, full_x = w, x
+    if side:                                                    # the type column is the right 54 % of the block
+        w = full_w * 0.54; x = full_x + full_w / 2 - w / 2
     qs = min(fit(res, ln, w, "cond", 0.04, cap=w * 0.23) for ln in lines)
     cur = y
     for i, ln in enumerate(lines):
@@ -1306,7 +1315,7 @@ def hook(film, doc, question, x=0.0, y=0.0, w=3200, payoff=None, photo=None, kic
         add(PenMark("underline", x, cur + qs * 0.15, text_width(res, lines[-1], qs, "cond", 0.04) * 1.02, qs * 0.05, t_in=0.08, dur=0.55,
                     width=max(20, qs * 0.038), seed=2, rgb=acc))
     cur += qs * 0.32
-    if photo:
+    if photo and not side:
         pw = photo_w or w
         m = doc.meta.get(photo)
         if m is None:
@@ -1330,7 +1339,7 @@ def hook(film, doc, question, x=0.0, y=0.0, w=3200, payoff=None, photo=None, kic
         elif "left" in payoff:
             ps = payoff.get("size", w * 0.27)
             lab = any(payoff[k].get("label") for k in ("left", "right"))
-            cur += ps * (0.95 + (0.34 if lab else 0.0))
+            cur += ps * (0.95 + (0.42 if lab else 0.0))
             fix = lambda d: {"t": -1.0, "dur": 0.5, **d}        # noqa: E731
             out.payoff = add(Versus(x, cur, w, fix(payoff["left"]), fix(payoff["right"]), t_in=-1.0, size=ps,
                                     vs=payoff.get("vs"), divider=payoff.get("divider", False), **style))
@@ -1351,13 +1360,24 @@ def hook(film, doc, question, x=0.0, y=0.0, w=3200, payoff=None, photo=None, kic
         cur += ss * 1.9
         out.source = add(Txt(source, x, cur, ss, -1.0, rgb=st.mute, track=0.06, max_w=w, **style))
         cur += ss * 0.4
-    out.bottom, out.h, out.cy = cur, cur - y, (y + cur) / 2
+    if side:
+        pw = photo_w or full_w * 0.42
+        m = doc.meta.get(photo)
+        if m is None:
+            raise SystemExit(f"hook(): photo {photo!r} is not in assets/prep/photos/meta.json (photos.json + prep_assets.py)")
+        ph = pw * m["h"] / m["w"]
+        cap = photo_max_h or (cur - y)
+        if ph > cap:
+            pw, ph = pw * cap / ph, cap
+        out.photo = add(Print(photo, full_x - full_w / 2 + full_w * 0.21, (y + cur) / 2, pw, rot=rot, t_in=-1.0, pin=False, border=0.02, sfx=False))
+        w, x = full_w, full_x
+    out.bottom, out.h, out.cy, out.w = cur, cur - y, (y + cur) / 2, w
     out.zoom = fit_zoom(w, out.h, fmt)
     film.fade_in = 0.0
     if fmt == "short":
         film.fade_out = 0.25
     if cam is not None:
-        cam.block(0.0, x, out.cy, w, out.h, rot=-0.5, strength=0.35)
+        cam.block(0.0, x, out.cy, w, out.h, rot=-0.5, strength=0.35, margin=0.92)
     return out
 
 
@@ -1394,14 +1414,15 @@ def end_card(film, doc, text, board, t_move, t_in=None, sub=None, fmt="short", r
     rgb = rgb if rgb is not None else st.accent
     t_in = t_move - 0.25 if t_in is None else t_in
     res = doc.res()
-    size_fit = fit(res, text, bw * 0.98 - size * 0.9, "cond", 0.06, cap=size)
+    room = F["safe_w"] * FW / zoom * 0.92                                       # the label may be wider than the board, not than the safe box
+    size_fit = fit(res, text, room - size * 0.9, "cond", 0.06, cap=size)
     tag = film.add(Tag(text, cx, top, size_fit, t_in, rgb=rgb, text_rgb=text_rgb if text_rgb is not None else
                        (st.on_accent if rgb == st.accent else None), sfx=True))
     tag.z = 96                                                                  # above the caption band
     sub_item = None
     if sub:
-        sub_item = film.add(Txt(sub, cx, top + size_fit * 1.25 + size * 0.78, size * 0.62, t_in + 0.2, rgb=st.ink, track=0.06,
-                                max_w=bw, z=96, **style))
+        sub_item = film.add(Txt(sub, cx, top + size_fit * 1.25 + size_fit * 0.78, size_fit * 0.62, t_in + 0.2, rgb=st.ink, track=0.06,
+                                max_w=room, z=96, **style))
     rcx, rcy = cx, (rect[1] + rect[3]) / 2
     cam_xy = aim(rcx, rcy, zoom, fmt, at=F["safe_h"] / 2, ax=F["safe_w"] / 2)
     if keys:
@@ -1434,7 +1455,7 @@ class Timing:
         self.doc, self.adj, self.log = doc, dict(adj or {}), []
         self.L, self.E = doc.L, doc.E
         self.words = None
-        wp = doc.dir / "audio" / "words.json"
+        wp = pathlib.Path(measured) if isinstance(measured, (str, pathlib.Path)) else doc.dir / "audio" / "words.json"
         if measured and wp.exists():
             data = json.loads(wp.read_text())
             now = [[s["id"], round(s["start"], 2), round(s["end"], 2)] for s in doc.timing["segments"]]

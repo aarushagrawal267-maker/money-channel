@@ -1,0 +1,11 @@
+{
+ "id": "_kit_demo_long",
+ "format": "long",
+ "speed": 1.0,
+ "title": "Film kit demo, 16:9 (not for upload)",
+ "description": "Test film for films/_kit/kit.py: every kit item once, 16:9, studio (light) look. Same script and photos as films/_kit_demo. Never upload.",
+ "tags": [],
+ "sources": [],
+ "lead": 0.3,
+ "tail": 2.2
+}

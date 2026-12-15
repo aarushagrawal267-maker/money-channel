@@ -33,6 +33,22 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
   summary with natural search phrases, then assumptions / sources (name + date + URL) / "For education only. Not
   financial advice.", 3-5 hashtags on the last line. Hindi in Devanagari with brand and person names in Latin script.
 
+## Use the kit (read `films/_kit/README.md` before writing a scene)
+- `films/_kit/kit.py` is the shared library made from the two pilots: `Num` (counter with decimals), `Txt`, `Tag`,
+  `HiPrint`, `CaptionBand`, `Shade`, `Bars`, `HBars`, `LineChart`, `Donut`, `SplitBar`, `Node` / `Flow` / `Coins`
+  (money-flow diagrams), `Timeline`, `Versus`, the helpers `hook()` (frame-0 opening), `end_card()` (final
+  pull-back with its label), `Cam` / `safe()` (keeps heroes in the top 70 %, left 88 %), `Timing` (word times
+  corrected from the take) and the brand colours. The README has a signature, an example and phone-readable
+  sizes for each, and the layout recipes for a vertical Short and a 16:9 film.
+- **Import from the kit first.** Write a new item in your `scene.py` only when the kit has nothing suitable; if
+  it is reusable, add it to `kit.py` (README, "Adding to the kit") instead of leaving it in one film.
+- Top of every `scene.py`:
+  `sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "_kit")); import kit`, then
+  `kit.use_look(<the film's look>)` right after `Film(...)`.
+- After every `voice` build run `python3 films/_kit/word_times.py films/<id>` and take `L, E, W` from
+  `kit.Timing(doc)`: hits then land on the heard word, not on the letter-count estimate.
+- Worked examples (never upload): `films/_kit_demo/` (Short, night) and `films/_kit_demo_long/` (16:9, studio).
+
 ## Format
 - **Short**: vertical 1080x1920, 35-50 s, 90-125 spoken words, 12-16 lines. The renderer scales by width
   (world 3840 px wide at zoom 1), so a vertical frame at zoom 1 shows 3840 x 6827 world px: lay the board out
