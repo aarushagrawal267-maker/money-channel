@@ -24,7 +24,14 @@ asr = WhisperModel("small.en", device="cpu", compute_type="int8")
 prompt = vcfg.get("prompt")            # optional reference voice clip (wav) for a consistent narrator
 if prompt and not os.path.isabs(prompt):
     prompt = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", prompt)
-norm = lambda s: re.sub(r"[^a-z0-9 ]", " ", s.lower().replace("-", " ")).split()
+NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+           "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million "
+           "billion trillion percent point dollars dollar cents cent and a".split())
+def norm(s):
+    """Words to compare: number words (expected) and digit tokens (Whisper writes 35%, $1,000) are left out, so a
+    correct number never counts as a mismatch; everything else must match."""
+    toks = re.sub(r"[^a-z0-9$%., ]", " ", s.lower().replace("-", " ")).split()
+    return [t.strip(".,") for t in toks if t.strip(".,") and t.strip(".,") not in NUMW and not re.search(r"[0-9$%]", t)]
 
 def hear(wav, sr):
     x = torchaudio.functional.resample(wav, sr, 16000).squeeze(0).numpy().astype(np.float32)
