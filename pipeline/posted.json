@@ -1994,7 +1994,10 @@
     "publish_at": "2026-12-17T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "081_bnpl",
@@ -2091,6 +2094,18 @@
     "title": "Credit Score Factors: What Actually Moves Your FICO",
     "uploaded_at": "2026-12-16T18:45:42Z",
     "publish_at": "2026-12-17T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "079_raise_vs_switch",
+    "video_id": "AJL5eXmIhUA",
+    "url": "https://youtu.be/AJL5eXmIhUA",
+    "title": "Ask for a Raise or Switch Jobs? The 10-Year Math",
+    "uploaded_at": "2026-12-16T19:00:24Z",
+    "publish_at": "2026-12-17T13:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
