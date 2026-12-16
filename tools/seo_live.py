@@ -8,7 +8,7 @@ Safe to run repeatedly: playlists are found by title (or pipeline/playlists.json
 in a playlist are skipped. Only the snippet/localizations parts are updated, never status, so a
 scheduled video keeps its publish time.
 """
-import json, os, sys, time, urllib.request
+import glob, json, os, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
@@ -77,6 +77,10 @@ def cmd_titles(yt, ids):
 def cmd_playlists(yt):
     q = json.load(open(QUEUE))
     pillar = {it["spec"]: it["pillar"] for it in q["shorts"] + q["long"] if it.get("spec")}
+    for mp in glob.glob(os.path.join(ROOT, "films", "*", "meta.json")):      # cinematic films carry their pillar in meta.json
+        m = json.load(open(mp))
+        if m.get("pillar"):
+            pillar[m["id"]] = m["pillar"]
     saved = json.load(open(PL_FILE)) if os.path.exists(PL_FILE) else {}
     existing = {}
     req = yt.playlists().list(part="snippet", mine=True, maxResults=50)

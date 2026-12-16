@@ -26,7 +26,7 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
   ~150 credited photos already exist in `assets/photos/` (`ls assets/photos/*.jpg`); reuse where they fit.
   Openverse allows ~20 searches a minute. Right person, right company, nothing implying endorsement.
 - `films/<id>/meta.json` (you write it):
-  `{"id": "...", "format": "short"|"long", "speed": 1.0, "title": "...", "description": "...", "tags": [...],
+  `{"id": "...", "format": "short"|"long", "pillar": "<the old spec's pillar from pipeline/remake_queue.json: financing_traps | money_math | markets | business | earn_more | case_study | founder | news>", "speed": 1.0, "title": "...", "description": "...", "tags": [...],
     "localizations": {"es": {"title","summary"}, "pt", "hi", "id", "de", "fr"}, "sources": ["..."],
     "thumbnail": {"big": "...", "line": "...", "color": "gold", "photo": {"file": "assets/photos/x.jpg", "focus": [0.5,0.5]}}}`
   Title <= 60 characters, the question people type into search first, no "#shorts". Description: 2-3 sentence

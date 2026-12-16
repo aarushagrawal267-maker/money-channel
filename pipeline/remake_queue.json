@@ -12,7 +12,7 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "rendered",
+   "status": "scheduled",
    "new_id": "L018_airlines"
   },
   {
@@ -241,7 +241,7 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "rendered",
+   "status": "scheduled",
    "new_id": "079_raise_vs_switch"
   },
   {
@@ -255,7 +255,7 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "rendered",
+   "status": "scheduled",
    "new_id": "080_credit_score"
   },
   {
@@ -269,7 +269,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "081_bnpl"
   },
   {
    "old_id": "039_dca_vs_lump",
