@@ -2022,7 +2022,10 @@
     "publish_at": "2026-12-18T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "L019_costco",
@@ -2121,6 +2124,18 @@
     "title": "How Buy Now, Pay Later Makes Money (It's Not Interest)",
     "uploaded_at": "2026-12-16T19:13:34Z",
     "publish_at": "2026-12-17T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "082_buffett_after_50",
+    "video_id": "7wqB-lQrYkw",
+    "url": "https://youtu.be/7wqB-lQrYkw",
+    "title": "Warren Buffett: 99% of His Fortune Came After 52",
+    "uploaded_at": "2026-12-16T19:25:24Z",
+    "publish_at": "2026-12-18T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
