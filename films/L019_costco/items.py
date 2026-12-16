@@ -11,6 +11,14 @@ Written for this film (warehouse pictograms, white paper on a charcoal floor, on
                 whole stack away and leaves dashed ghosts (a thought experiment: "take this away")
     Cart        a shopping cart in white line (side view) that draws itself
     PriceTag    a white warehouse price sign: a coloured band on top, one huge dark price, one small line under it
+    Cartons     (stage 2) a shelf of n small cartons in a grid; `steps` repaint ranges of them on cue (100 cents of a
+                dollar: 89 grey, 11 white; then nine of the eleven go dark).  xy(k), span(a, b)
+    Loop        (stage 2) a SMALL ring of labelled stops: arcs with arrowheads draw from stop to stop, then a dot keeps
+                circling (chapter 5 owns the big flywheel; this is the seed of it)
+    QuoteSlip   (stage 2) white paper with ONE quoted phrase set large in serif and a source line; spans(res) gives
+                each line's centre and width for PenMark("highlight"). A typeset quote, not a facsimile of a page
+    Sketch      (copied from L018) a line drawing that draws itself; stroke lists: warehouse(x, base, w) (a plain
+                shed with a roller door and an entrance; .door = the entrance), door(x, y, w, h)
 
 Copied unchanged from films/L018_airlines/items.py (reusable, look-aware):
     Rule        a straight (optionally dashed) line that draws on: ceilings, brackets, axes, lens guides
@@ -700,4 +708,284 @@ class PriceTag(Item):
         if self.small and sa > 0:
             ss = min(H * 0.15, kit.fit(res, self.small, W * 0.86, "cond", 0.06))
             draw_text(c, res, self.small, 0, H / 2 - H * 0.07, ss, "cond", PAPER_MUTE, sa, 0.06, "center")
+        c.restore()
+
+
+# ====================================================================== added by stage 2 (chapters 2-3)
+
+class Sketch(Item):
+    """A line drawing that draws itself, stroke after stroke (copied from films/L018_airlines/items.py).
+    Sketch(strokes, t_in, dur=1.4, width=10, rgb=None)
+    strokes = [(points, width_factor), ...] in world px, each `points` a polyline [(x, y), ...]; they are drawn in
+    order and share `dur` by length. warehouse(...) and door(...) below make stroke lists."""
+    z = 30
+
+    def __init__(self, strokes, t_in, dur=1.4, width=10, rgb=None, alpha=1.0, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.strokes, self.dur, self.wd, self.alpha = [(list(p), k) for p, k in strokes], dur, width, alpha
+        self.rgb = rgb if rgb is not None else self.st.ink
+        self.lens = [sum(math.dist(p[j], p[j + 1]) for j in range(len(p) - 1)) for p, _ in self.strokes]
+        self.total = max(1.0, sum(self.lens))
+        xs = [q[0] for p, _ in self.strokes for q in p]; ys = [q[1] for p, _ in self.strokes for q in p]
+        self.box = skia.Rect.MakeLTRB(min(xs) - 250, min(ys) - 250, max(xs) + 250, max(ys) + 250)
+
+    def bounds(self, res):
+        return self.box
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.5, {"dur": round(max(0.3, self.dur), 2)})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * self.alpha
+        done = ease_in_out(ramp(t, self.t_in, self.dur)) * self.total
+        if a <= 0 or done <= 0:
+            return
+        acc = 0.0
+        for (pts, k), ln in zip(self.strokes, self.lens):
+            left = done - acc
+            acc += ln
+            if left <= 0:
+                break
+            path = skia.Path(); path.moveTo(*pts[0])
+            for j in range(len(pts) - 1):
+                d = math.dist(pts[j], pts[j + 1])
+                if left >= d:
+                    path.lineTo(*pts[j + 1]); left -= d
+                else:
+                    f = left / max(d, 1e-6)
+                    path.lineTo(pts[j][0] + (pts[j + 1][0] - pts[j][0]) * f, pts[j][1] + (pts[j + 1][1] - pts[j][1]) * f); left = 0
+                    break
+            pp = paint(self.rgb, a, stroke=self.wd * k)
+            pp.setStrokeCap(skia.Paint.kRound_Cap); pp.setStrokeJoin(skia.Paint.kRound_Join)
+            c.drawPath(path, pp)
+
+
+def warehouse(x, base, w):
+    """Strokes for Sketch: a plain warehouse seen from the front (a long low shed, ribbed walls, a roller door on the
+    left, an entrance with a canopy on the right), w wide, standing on y = base, centred on x. A pictogram, not a
+    drawing of any real building. Returns (strokes, door) with door = (cx, top, w, h) of the entrance."""
+    h = 0.40 * w
+    l, r, top = x - w / 2, x + w / 2, base - h
+    out = [([(l - 0.06 * w, base), (r + 0.06 * w, base)], 1.0),                                   # the ground
+           ([(l, base), (l, top + 0.05 * w), (x, top), (r, top + 0.05 * w), (r, base)], 1.5)]      # walls and a shallow roof
+    out.append(([(l, top + 0.115 * w), (r, top + 0.115 * w)], 0.7))                               # the eaves band
+    for k in range(1, 24):                                                                        # ribbed cladding
+        xx = l + w * k / 24
+        out.append(([(xx, top + 0.125 * w), (xx, top + 0.165 * w)], 0.4))
+    dl, dr, dt = l + 0.10 * w, l + 0.36 * w, base - 0.21 * w                                       # roller door
+    out.append(([(dl, base), (dl, dt), (dr, dt), (dr, base)], 1.2))
+    for k in range(1, 6):
+        yy = dt + (base - dt) * k / 6
+        out.append(([(dl, yy), (dr, yy)], 0.4))
+    ex, ew, eh = x + 0.25 * w, 0.13 * w, 0.17 * w                                                  # the entrance
+    out.append(([(ex - ew / 2, base), (ex - ew / 2, base - eh), (ex + ew / 2, base - eh), (ex + ew / 2, base)], 1.3))
+    out.append(([(ex, base), (ex, base - eh)], 0.6))
+    out.append(([(ex - ew * 0.8, base - eh - 0.025 * w), (ex + ew * 0.8, base - eh - 0.025 * w)], 1.6))     # canopy
+    return out, (ex, base - eh, ew, eh)
+
+
+def door(x, y, w, h):
+    """Strokes for Sketch: a door in its frame, standing a little open, centred on (x, y): frame, leaf, handle, floor."""
+    l, r, t, b = x - w / 2, x + w / 2, y - h / 2, y + h / 2
+    out = [([(l - 0.25 * w, b), (r + 0.25 * w, b)], 1.0),
+           ([(l, b), (l, t), (r, t), (r, b)], 1.6),
+           ([(l + 0.09 * w, b), (l + 0.09 * w, t + 0.05 * h), (r - 0.09 * w, t + 0.09 * h), (r - 0.09 * w, b - 0.04 * h), (l + 0.09 * w, b)], 1.0)]
+    hx, hy = r - 0.22 * w, y + 0.06 * h
+    out.append(([(hx - 0.07 * w, hy), (hx + 0.03 * w, hy)], 2.2))
+    return out
+
+
+class Cartons(Item):
+    """A shelf of n small cartons in a grid, filled column by column from the top left: a whole that can be counted
+    (one dollar as 100 cartons). They are dashed outlines from t_in; `steps` repaint ranges of them on cue:
+        steps=[dict(a=0, b=100, rgb=(196, 194, 190), t=.., dur=0.8), dict(a=0, b=89, rgb=GREY, t=.., dur=0.9),
+               dict(a=89, b=100, rgb=WHITE, t=.., glow=True), dict(a=0, b=9, dark=True, t=.., dur=1.5)]
+    A step sweeps its range [a, b) over `dur`; a later step overrides an earlier one; dark=True = the carton goes out
+    (a dim box with a dashed edge).  Cartons(x, y, n, cols, t_in, steps, box_w=150, box_h=105, gap=18)
+    (x, y) = centre of the grid.  xy(k) = centre of carton k;  span(a, b) = (l, t, r, b) around cartons a..b-1; .w, .h."""
+    z = 18
+
+    def __init__(self, x, y, n, cols, t_in, steps=(), box_w=150, box_h=105, gap=18, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.n, self.cols, self.bw, self.bh, self.gap = x, y, n, cols, box_w, box_h, gap
+        self.rows = (n + cols - 1) // cols
+        self.steps = [dict(s) for s in steps]
+        self.w, self.h = cols * (box_w + gap) - gap, self.rows * (box_h + gap) - gap
+
+    def xy(self, k):
+        col, row = divmod(k, self.rows)
+        return (self.x - self.w / 2 + col * (self.bw + self.gap) + self.bw / 2, self.y - self.h / 2 + row * (self.bh + self.gap) + self.bh / 2)
+
+    def span(self, a, b):
+        pts = [self.xy(k) for k in range(a, b)]
+        return (min(p[0] for p in pts) - self.bw / 2, min(p[1] for p in pts) - self.bh / 2,
+                max(p[0] for p in pts) + self.bw / 2, max(p[1] for p in pts) + self.bh / 2)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 250, self.y - self.h / 2 - 250, self.x + self.w / 2 + 250, self.y + self.h / 2 + 250)
+
+    def cues(self):
+        return [("shimmer", s["t"], 0.35, {}) for s in self.steps if s.get("sfx", True)] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t_in:
+            return
+        st = self.st
+        dp = paint(st.mute, 0.6 * a, stroke=7); dp.setPathEffect(skia.DashPathEffect.Make([22, 16], 0))
+        for k in range(self.n):
+            x, y = self.xy(k)
+            rect = skia.Rect.MakeXYWH(x - self.bw / 2, y - self.bh / 2, self.bw, self.bh)
+            rr = skia.RRect.MakeRectXY(rect, 10, 10)
+            rgb, lit, dark, glow = None, 0.0, 0.0, 0.0
+            for s in self.steps:
+                if not s["a"] <= k < s["b"]:
+                    continue
+                u = ramp(t, s["t"] + s.get("dur", 0.5) * (k - s["a"]) / max(1, s["b"] - s["a"]), 0.22)
+                if u <= 0:
+                    continue
+                if s.get("dark"):
+                    dark = u
+                else:
+                    new = s["rgb"]
+                    rgb = new if rgb is None else tuple(o + (v - o) * u for o, v in zip(rgb, new))
+                    lit = max(lit, u); dark = 0.0
+                    glow = u if s.get("glow") else glow * (1 - u)
+            oa = a * ramp(t, self.t_in + 0.003 * k, 0.25)
+            if rgb is None or lit < 1 or dark > 0:
+                c.drawRRect(rr, dp if oa >= 1 else paint(st.mute, 0.6 * oa, stroke=7))
+            if rgb is None:
+                continue
+            fa = a * lit * (1 - 0.88 * dark)
+            if glow > 0 and dark <= 0:
+                kit._glow_rect(c, rect, rgb, 0.7 * fa * glow, st, 18, 36)
+            c.drawRRect(rr, paint(rgb, fa))
+            c.drawRect(skia.Rect.MakeXYWH(x - self.bw * 0.07, rect.top(), self.bw * 0.14, self.bh), paint(kit.shade_of(rgb, 0.72), 0.8 * fa))
+            c.drawRect(skia.Rect.MakeXYWH(rect.left(), rect.bottom() - self.bh * 0.1, self.bw, self.bh * 0.1), paint((0, 0, 0), 0.12 * fa))
+
+
+class Loop(Item):
+    """A small ring of labelled stops that turns: a faint ring from t_in, each stop (a dot and its label) on its cue,
+    an arc with an arrowhead from the stop before it, and from t_turn a bright dot that keeps circling.
+    Loop(x, y, r, stops=[dict(label="PAY TO JOIN", t=..), ...], t_in=.., t_turn=.., size=105, width=16, period=2.6)
+    Stops are spread evenly, clockwise from 12 o'clock; the first label sits above the ring, the others below their dots."""
+    z = 30
+
+    def __init__(self, x, y, r, stops, t_in, t_turn=None, size=105, width=16, period=2.6, rgb=None, ink=None, t_out=None, z=None, sfx=True,
+                 **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.stops, self.t_turn, self.size, self.wd, self.period = x, y, r, [dict(s) for s in stops], t_turn, size, width, period
+        self.rgb = rgb if rgb is not None else self.st.accent
+        self.ink = ink if ink is not None else self.st.ink
+
+    def bounds(self, res):
+        r = self.r + self.size * 6 + 200
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        out = [("pop", s["t"], 0.4, {}) for s in self.stops]
+        if self.t_turn is not None:
+            out.append(("whoosh", self.t_turn, 0.3, {}))
+        return out if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        n, r = len(self.stops), self.r
+        c.drawCircle(self.x, self.y, r, paint(self.st.mute, 0.35 * a, stroke=self.wd * 0.6))
+        oval = skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+        step = 360.0 / n
+        gap = math.degrees(math.asin(min(0.9, (self.wd * 3.4) / r)))             # keep the arcs off the dots
+        for k, s in enumerate(self.stops):
+            ang = -90 + k * step
+            nxt = self.stops[(k + 1) % n]
+            t_arc = nxt["t"] - 0.3 if k < n - 1 else (self.t_turn if self.t_turn is not None else nxt["t"]) - 0.3
+            u = ease_out_cubic(ramp(t, t_arc, 0.4))
+            if u > 0:
+                sweep = (step - 2 * gap) * u
+                ap = paint(self.rgb, a, stroke=self.wd); ap.setStrokeCap(skia.Paint.kRound_Cap)
+                c.drawArc(oval, ang + gap, sweep, False, ap)
+                th = math.radians(ang + gap + sweep)
+                hx, hy = self.x + math.cos(th) * r, self.y + math.sin(th) * r
+                hd = self.wd * 3.0 * clamp(u * 3)
+                p = skia.Path()
+                for da in (0.0, 2.45, -2.45):
+                    q = (hx + math.cos(th + math.pi / 2 + da) * hd, hy + math.sin(th + math.pi / 2 + da) * hd)
+                    (p.moveTo if da == 0.0 else p.lineTo)(*q)
+                p.close(); c.drawPath(p, paint(self.rgb, a))
+            su = ramp(t, s["t"], 0.25)
+            if su > 0:
+                th = math.radians(ang)
+                dx, dy = self.x + math.cos(th) * r, self.y + math.sin(th) * r
+                c.drawCircle(dx, dy, self.wd * 2.2 * ease_out_back(su), paint(self.ink, a))
+                ly = dy - self.wd * 3.6 if math.sin(th) < -0.5 else dy + self.wd * 3.2 + self.size * 0.8
+                kit.put(c, res, s["label"], dx, ly, self.size, self.ink, a * su, "cond", 0.05, "center", None, self.st.shadow)
+        if self.t_turn is not None and t >= self.t_turn:
+            th = math.radians(-90 + 360 * ((t - self.t_turn) / self.period % 1.0))
+            da = a * ramp(t, self.t_turn, 0.3)
+            c.drawCircle(self.x + math.cos(th) * r, self.y + math.sin(th) * r, self.wd * 2.6, paint(self.rgb, 0.3 * da, blur=self.wd * 1.5))
+            c.drawCircle(self.x + math.cos(th) * r, self.y + math.sin(th) * r, self.wd * 1.5, paint((255, 255, 255), da))
+
+
+class QuoteSlip(Item):
+    """White paper carrying ONE quoted phrase in large serif type (the lines you give it), a red opening quote mark
+    and a small source line under a rule. A typeset quote for this film, NOT a facsimile of a page: set only words
+    that were really written, and list it in photos.json `recreations`.
+    QuoteSlip(x, y, w, h, t_in, lines=["significantly lower", "gross margins than", "most other retailers"],
+              source="COSTCO FY2026 ANNUAL REPORT (FORM 10-K)", size=230, rot=0.0)
+    (x, y) = centre.  spans(res) -> [((cx, cy), width), ...]: the middle of each line of type in world px (rotation
+    applied), for PenMark("highlight", cx, cy, width, 0, width=size * 0.9, rot=rot)."""
+    z = 12
+
+    def __init__(self, x, y, w, h, t_in, lines=(), source="", size=230, rot=0.0, mark=None, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.w, self.h, self.lines, self.source, self.size, self.rot = x, y, w, h, list(lines), source, size, rot
+        self.mark = mark if mark is not None else self.st.accent
+        self.pad = w * 0.085
+        self.lead = size * 1.24
+        self.y0 = -h / 2 + h * 0.2 + size * 0.75                                # baseline of the first line, from the centre
+
+    def _size(self, res):
+        return min([self.size] + [kit.fit(res, ln, self.w - 2 * self.pad, "serif", 0.0) for ln in self.lines])
+
+    def spans(self, res):
+        sz = self._size(res); th = math.radians(self.rot); out = []
+        for k, ln in enumerate(self.lines):
+            wd = text_width(res, ln, sz, "serif", 0.0)
+            dx, dy = -self.w / 2 + self.pad + wd / 2, self.y0 + k * self.lead - sz * 0.3
+            out.append(((self.x + dx * math.cos(th) - dy * math.sin(th), self.y + dx * math.sin(th) + dy * math.cos(th)), wd))
+        return out
+
+    def bounds(self, res):
+        r = max(self.w, self.h) * 0.7 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.7, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H, sz = self.w, self.h, self._size(res)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        off = 18 + 60 * lift
+        c.drawRect(skia.Rect.MakeXYWH(-W / 2 + off * 0.4, -H / 2 + off, W, H), paint((0, 0, 0), 0.55 * a, blur=24 + 46 * lift))
+        c.drawRect(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), paint(PAPER, a))
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.35 * a, 1.0)
+        lx = -W / 2 + self.pad
+        draw_text(c, res, "“", lx - sz * 0.08, -H / 2 + H * 0.2 + sz * 0.38, sz * 1.9, "serif", self.mark, a, 0.0, "left")
+        for k, ln in enumerate(self.lines):
+            draw_text(c, res, ln, lx, self.y0 + k * self.lead, sz, "serif", PAPER_INK, a, 0.0, "left")
+        if self.source:
+            yb = H / 2 - H * 0.085
+            c.drawLine(lx, yb - sz * 0.55, W / 2 - self.pad, yb - sz * 0.55, paint(PAPER_MUTE, 0.6 * a, stroke=6))
+            ss = min(sz * 0.36, kit.fit(res, self.source, W - 2 * self.pad, "cond", 0.07))
+            draw_text(c, res, self.source, lx, yb, ss, "cond", PAPER_MUTE, a, 0.07, "left")
         c.restore()

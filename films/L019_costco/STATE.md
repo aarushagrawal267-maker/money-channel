@@ -2,8 +2,9 @@
 
 Long cinematic film, 1920x1080, **6:27.9 (387.85 s)**, 85 lines, 9 takes. "How Costco Makes Money (It's Not the
 Groceries)". Remake of `L001_costco` (owner order: no new research; use only the old spec's facts).
-Built in stages by several agents. **STATE: stage 1 done (16 Dec 2026): script, voice, board plan, scaffold and
-chapter 1.** Chapters 2-6, the finale, sound, the final render and the pipeline spec remain (checklist at the end).
+Built in stages by several agents. **STATE: stages 1-2 done (16 Dec 2026): script, voice, board plan, scaffold and
+chapters 1-3 (0:00-2:48).** Chapters 4-6, the finale, sound, the final render and the pipeline spec remain (checklist
+at the end; "Stage 2" below says what chapters 2-3 put on the board and what the next writer can reuse).
 Nothing is uploaded, scheduled, committed or pushed by the stages; the parent session does that.
 
 Model for structure and quality: `films/L018_airlines/` (finished; read its `STATE.md` for more tricks). This film
@@ -32,19 +33,19 @@ on a black concrete floor with ONE red accent, a warehouse floor plan of six ais
   business; 8 YouTube chapters as `{"title", "line"}` (hook + maths are two YouTube chapters inside build chapter
   1; flywheel + risks are two inside build chapter 5).
 - `photos.json` + `assets/`: 9 credited photos, all CC BY 2.0, graded `natural`; recreations C1-C3 (card, receipt,
-  pictograms) and R1 (the 10-K phrase, still to draw in chapter 3).
+  pictograms), R1 (the 10-K phrase, drawn in chapter 3 D) and C4 (the pictograms and price signs of chapters 2-3).
 
   | id | shows | used so far |
   |---|---|---|
   | P01 | Costco Wholesale sign on a warehouse wall | ch1 hook; thumbnail |
   | P02 | an aisle inside a Costco warehouse (racking, pallets) | ch1 "coming up"; free for ch5 |
-  | P03 | food court: the menu board that reads "hot dog or Polish sausage and 20 oz. soda 1.50" (undated; has people in it) | free (ch2 / ch3) |
-  | P04 | a Costco hot dog and a soda cup | ch1 "coming up"; free for ch2 |
-  | P05 | Kirkland Signature water bottles | free (ch3 / ch5) |
-  | P06 | archive photo (undated, B&W) of a Costco warehouse from outside. NOT the first one: tag it ARCHIVE PHOTO | free (ch2) |
+  | P03 | food court: the menu board that reads "hot dog or Polish sausage and 20 oz. soda 1.50" (undated; has people in it) | ch3 A (line 28) |
+  | P04 | a Costco hot dog and a soda cup | ch1 "coming up"; ch2 D (1985) |
+  | P05 | Kirkland Signature water bottles | ch3 B (small, beside the 15 % bar); free for ch5 (line 63), larger |
+  | P06 | archive photo (undated, B&W) of a Costco warehouse from outside. NOT the first one: tag it ARCHIVE PHOTO | ch2 C (1983), tagged ARCHIVE PHOTO + UNDATED · NOT THE FIRST WAREHOUSE |
   | P07 | cases on pallets under racking inside a Costco | free (ch5) |
   | P08 | rows of Costco shopping carts | free (ch4 / ch6) |
-  | P09 | crop of P03: just the menu board with the 1.50 | free (ch2 / ch3; `HiPrint` for a push-in) |
+  | P09 | crop of P03: just the menu board with the 1.50 | ch3 A (the enlarged detail beside P03; only 491 px wide, so it is shown 1320 world px wide, no closer) |
 
   New photos only if a chapter truly needs one (`tools/fetch_photo.py`, then `tools/film_photo.py`, then
   `python3 .claude/skills/cinematic-film/scripts/prep_assets.py --project films/L019_costco`; never `voice`).
@@ -57,13 +58,75 @@ on a black concrete floor with ONE red accent, a warehouse floor plan of six ais
   `out/strips_ch01.jpg`. 720p draft with voice: `out/draft_ch01.mp4` (0-74.2 s, 2 min to render); 12 frames pulled
   from it and checked (`out/draft_ch01_frames.jpg`).
 
+## Done (stage 2): chapters 2 and 3
+
+Probed (a still per line + in-between moments), every station move and both U-turns stripped, fixed over four
+rounds each: `out/contact_ch02.jpg`, `out/contact_ch03.jpg`, `out/strips_ch02.jpg`, `out/strips_ch03.jpg`. 720p draft
+with voice of both chapters: `out/draft_ch02_03.mp4` (72-169 s); frames pulled from it: `out/draft_ch02_03_frames.jpg`.
+
+**Chapter 2 A FEE TO GET IN** (aisle 2, up). The aisle is a timeline: a red line painted up the floor at
+`x = ax(2) - 1850` (one `Rule` per leg, drawn as the cart leaves a station), a red dot and a year in type of 600 at
+each dated station (`year()` / `leg()` helpers at the top of `ch02.py`).
+- A k0, 18-19: `1976`; `Slip` PRICE CLUB / FOUNDER: SOL PRICE / SAN DIEGO; a warehouse in white line (`Sketch` +
+  `warehouse()`), red tag MEMBERS ONLY, a red gate bar and a small `MemberCard` at its entrance.
+- B k1, 20-21: SOL PRICE'S IDEA · 1976: sign 1 `A FEE` (AT THE DOOR) + sign 2 (ON THE SHELF) whose price is one bar,
+  nearly all COST and `+ A LITTLE` (ILLUSTRATION, NOT TO SCALE); then a small `Loop`: PAY TO JOIN, SHOP OFTEN, RENEW.
+- C k2, 22: `1983`, SEATTLE, COSTCO'S FIRST WAREHOUSE as labels of the YEAR; two red bullets (A FEE AT THE DOOR, PRICES
+  NEAR COST = "copying the model"); `Print` P06 tagged ARCHIVE PHOTO with the note UNDATED · NOT THE FIRST WAREHOUSE.
+- D k3, 23: `1985`; `Print` P04 and a `PriceTag` $1.50 HOT DOG + SODA (PRICE SIGN: ILLUSTRATION).
+- E k4, 24-25: `1993`; two paper name cards and a red `Stamp` MERGED; then `939` WAREHOUSES and 939 dots
+  (`engine.DotField`, 18 rows) in three blocks with their counts (647 / 115 / 177), END OF FISCAL 2026 · FORM 10-K.
+- F k5, 26-27: the 1985 sign and the TODAY sign joined by a flat white arrow, SAME PRICE; a dashed rising price with
+  "?" is struck in red pen, the price ringed. The timeline ends in an arrowhead here.
+
+**Chapter 3 PRICES ON PURPOSE** (aisle 3, down).
+- A k0, 28-30: `Print` P03 with its menu board enlarged beside it (P09, a dashed lens), red pen ring on the 1.50 and
+  white `Ping` rings: FREE ADVERTISING. Line 28 is framed closer (zoom x 1.2-1.27); the pull-back for line 29 brings
+  in a door in white line (`door()`) carrying a $1.50 sign: FAIR PRICES. Line 30: tag A MISTAKE? struck, THE MARKETING.
+- B k1, 31-32: two bars on one scale, COST (grey) + the markup (white) up to a dashed red cap line: `14%` MOST BRANDS
+  (a pallet of cartons), `15%` KIRKLAND SIGNATURE · COSTCO'S OWN BRAND (P05). A REPORTED tag and `F.REPORTED` are on
+  screen from the first "reportedly"; the numbers are "??%" until spoken.
+- C k2, 33-34: $1 of sales as a shelf of 100 cartons (`Cartons`, 20 x 5): 89 turn grey (`89¢` PAID FOR THE PRODUCTS),
+  the last 11 light up white (`11¢` GROSS MARGIN), ringed in red pen.
+- D k3, 35-36: recreation R1: `QuoteSlip` with only `F.Q_MARGINS` in serif on three lines, highlighted line by line
+  with the voice (push-in to zoom x 1.16), source line, VERBATIM WORDS · TYPESET FOR THIS FILM; red `Stamp` ON PURPOSE.
+- E k4, 37: the 11 cartons large in a row: nine go dark in ONE sweep over "staff, buildings and shipping" under one
+  bracket RUNNING COSTS (the split between the three is not a fact: never label them 3 + 3 + 3); two stay: `≈ 2¢`.
+- F k5, 38: `2¢` at size 950, white, white pen ring (the hook's number); a red arrow to a door tagged THE DOOR with a
+  small `MemberCard` on it. Chapter 4 opens on the card.
+
+Changed from LAYOUT.md, and why: ch2 k5 has no 1985-to-today chart axis (two signs and one flat arrow read faster in
+6 s) and the hero is the struck-out rising price; ch2 k1's loop has three stops; ch3 k1 uses bars to scale instead of
+`PriceTag`s (the 14 / 15 difference is then visible); ch3 k3's stamp sits at the slip's lower right, off the quoted
+words. `FREE ADVERTISING · $0` of the script's `typed` became FREE ADVERTISING only ("$0" could read as Costco's
+advertising budget, which is not in the old spec). No fact was added.
+
+For the next writer:
+- New in `items.py` (docstring updated): `Cartons` (a counted shelf whose ranges are repainted on cue; chapter 4's
+  100-card renewal grid can copy its `steps` logic), `Loop` (small; chapter 5 needs its own big wheel), `QuoteSlip`,
+  `Sketch` + `warehouse()` / `door()` (chapter 4's "pay at the door" and the finale's entrance can reuse `door()`).
+- A `PenMark` over a `Tag` needs `z=80` (tags are z 72, pen marks z 50). A `MemberCard` or `PriceTag` laid over a
+  `Sketch` needs `z=40` (sketch lines are z 30).
+- `engine.DotField` dots glow: at pitch 36 and r 10 a block reads as dots; closer than that it turns into a grey slab.
+- `engine.Stamp` is about `0.56 * size` wide per letter + `0.84 * size`; keep it off quoted words.
+- In an UP aisle (2, 4, 6) the station just left lies under the caption band, so nothing needs a `t_out` when the cart
+  moves on; in a DOWN aisle (3, 5) the old station is above the frame top and is not seen either, as long as nothing
+  hangs more than 900 px below a station's centre.
+- The probe tile's label box hides the top 24 px of a tile: a header at `y - 690` or a photo edge at `y - 650` in a
+  pushed-in frame looks cut there but is not (measure it: frame top = `y_key - 0.39 * 2160 / zoom`).
+- Every drawn price sign, door, card and pictogram of chapters 2-3 carries a small ILLUSTRATION / PICTOGRAM note and is
+  in `photos.json` recreation C4. Keep doing that (chapter 1's `PriceTag`s do not carry one: a point for the review).
+- Sound cues so far: chapter 1 52, chapter 2 31, chapter 3 40 (about 0.7 per second each; `render.py --cues`). No
+  `boom` and no `riser` is placed; chapter 3 F's `2¢` lands with `hit=0.4` at L(38) - 0.15 and is the natural place
+  for the film's one boom.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | State |
 |---|---|---|---|---|---|---|
 | 1 The two-cent store | `chapters/ch01.py` | 1-17 | 0.40 | 71.65 | 71 s | BUILT |
-| 2 A fee to get in | `chapters/ch02.py` | 18-27 | 72.95 | 114.91 | 42 s | to build |
-| 3 Prices on purpose | `chapters/ch03.py` | 28-38 | 116.21 | 167.90 | 52 s | to build |
+| 2 A fee to get in | `chapters/ch02.py` | 18-27 | 72.95 | 114.91 | 42 s | BUILT |
+| 3 Prices on purpose | `chapters/ch03.py` | 28-38 | 116.21 | 167.90 | 52 s | BUILT |
 | 4 The membership machine | `chapters/ch04.py` | 39-53 | 169.20 | 238.07 | 69 s | to build |
 | 5 The flywheel (64-69: the risks) | `chapters/ch05.py` | 54-69 | 239.37 | 306.81 | 67 s | to build |
 | 6 Is the card worth it? | `chapters/ch06.py` | 70-83 | 308.11 | 374.85 | 67 s | to build |
@@ -122,7 +185,8 @@ Rules:
 `MemberCard` (the recurring card; `dark=True` for Executive; `.h`, `.at(fx, fy)`), `Receipt` (prints row by row;
 `row_y(i)`, `value_x`), `Boxes` (cartons on a pallet, the last cut to its fraction; `t_lift=` takes the stack away
 and leaves ghosts; `top_y`, `box_xy(i)`), `PriceTag` (white sign: band, huge price, small line), `Cart`, `FloorPlan`
-(the board itself), and, copied from L018: `Rule`, `Arrow`, `Block`, `Panel`, `Slip`, `Trail`, `Ping`.
+(the board itself), stage 2's `Cartons`, `Loop`, `QuoteSlip`, `Sketch` (+ `warehouse()`, `door()`), and, copied from
+L018: `Rule`, `Arrow`, `Block`, `Panel`, `Slip`, `Trail`, `Ping`.
 `PAPER`, `PAPER_INK`, `PAPER_MUTE` = colours for anything drawn on white paper.
 More in `films/L018_airlines/items.py` to copy when needed (`StackBar`, `Units`, `CentGrid`, `Balance`, `Sketch`).
 
@@ -207,8 +271,9 @@ the chapter before. Do not edit scene files while a render runs (the workers imp
 
 ## Remaining checklist
 
-- [ ] `chapters/ch02.py` (lines 18-27): the aisle as a timeline; P06 tagged ARCHIVE PHOTO; 939 dots; probe + strips + sheet
-- [ ] `chapters/ch03.py` (lines 28-38): markup tags with REPORTED; the 10-K phrase on a `Slip` (R1); `2¢` paid off
+- [x] `chapters/ch02.py` (lines 18-27): the aisle as a timeline; P06 tagged ARCHIVE PHOTO; 939 dots; probe + strips + sheet
+- [x] `chapters/ch03.py` (lines 28-38): markup bars with REPORTED; the 10-K phrase on a `QuoteSlip` (R1); `2¢` paid off;
+      720p draft of chapters 2-3
 - [ ] `chapters/ch04.py` (lines 39-53): cards, renewals grid, re-priced tags; probe + strips + sheet + 720p draft
 - [ ] `chapters/ch05.py` (lines 54-69): the flywheel item, shelves (no supermarket number), risks
 - [ ] `chapters/ch06.py` (lines 70-83): EXAMPLE on every sum; right third calm from line 82 (end screen)
