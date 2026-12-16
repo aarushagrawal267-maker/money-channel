@@ -1992,5 +1992,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "081_bnpl",
+    "video_id": "s9hE3ZYfBLs",
+    "url": "https://youtu.be/s9hE3ZYfBLs",
+    "title": "How Buy Now, Pay Later Makes Money (It's Not Interest)",
+    "uploaded_at": "2026-12-16T04:28:36Z",
+    "publish_at": "2026-12-17T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

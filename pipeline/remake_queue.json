@@ -269,7 +269,7 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "writing",
+   "status": "scheduled",
    "new_id": "081_bnpl"
   },
   {
@@ -309,7 +309,8 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "082_buffett_after_50"
   },
   {
    "old_id": "038_dhirubhai",
