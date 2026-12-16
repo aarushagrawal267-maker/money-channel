@@ -298,7 +298,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "085_emergency_fund"
   },
   {
    "old_id": "032_buffett_after_50",
@@ -325,7 +326,7 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "writing",
+   "status": "scheduled",
    "new_id": "084_dhirubhai"
   },
   {

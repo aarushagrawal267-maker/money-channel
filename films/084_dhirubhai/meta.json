@@ -1,0 +1,67 @@
+{
+ "id": "084_dhirubhai",
+ "format": "short",
+ "pillar": "founder",
+ "speed": 1.08,
+ "currency": "inr",
+ "remake_of": "038_dhirubhai",
+ "title": "Dhirubhai Ambani: From a Job in Yemen to Reliance",
+ "description": "Reliance Industries brought in ₹11.76 lakh crore (about $124 billion) in FY2025-26. Its founder, Dhirubhai Ambani, left India at 17 for Aden, in today's Yemen, where obituaries say he worked at a petrol station and then as a clerk (accounts of these early details vary). Back in Mumbai he traded yarn and spices, and in November 1977, at 44, took Reliance public: 2.8 million shares at ₹10 each, a ₹2.8 crore (₹28 million) issue oversubscribed seven times. His methods also drew criticism: Reuters, at his death in 2002, reported accusations that his success owed as much to manipulating government policy as to shrewd business decisions; his own line was \"Controversy is the price to be paid for success.\" (1 crore = 10 million; 1 lakh crore = 1 trillion.)\n\nSources:\n- Reliance Industries Q4 FY2025-26 media release (24 Apr 2026)\n- RIL 'Our history' (ril.com)\n- Business Standard (7 Jun 2012) on the 1977 issue\n- Reuters obituary via Dawn (8 Jul 2002)\n- Voice of America (7 Jul 2002)\n- Encyclopaedia Britannica\n\nThe map routes are schematic. For education only. Not financial advice.\n\n#reliance #india #business #entrepreneurship #founderstory",
+ "tags": [
+  "dhirubhai ambani",
+  "reliance industries",
+  "reliance ipo 1977",
+  "ambani story",
+  "indian business history",
+  "founder story",
+  "business case study",
+  "india"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Dhirubhai Ambani: de un empleo en Yemen a Reliance",
+   "summary": "Dejó la India a los 17 para trabajar en Adén (Yemen) y fundó Reliance, que hoy ingresa unos 124.000 millones de dólares al año. Su historia, con sus luces y sus críticas."
+  },
+  "pt": {
+   "title": "Dhirubhai Ambani: de um emprego no Iêmen à Reliance",
+   "summary": "Ele deixou a Índia aos 17 para trabalhar em Áden (Iêmen) e fundou a Reliance, que hoje fatura cerca de 124 bilhões de dólares por ano. A história, com méritos e críticas."
+  },
+  "hi": {
+   "title": "धीरूभाई अंबानी: यमन की नौकरी से रिलायंस तक",
+   "summary": "17 साल की उम्र में वे अदन (यमन) गए और फिर रिलायंस बनाई, जिसकी सालाना आय अब 11 लाख करोड़ रुपये से ज़्यादा है। उनकी कहानी, तारीफ़ और आलोचना दोनों के साथ।"
+  },
+  "id": {
+   "title": "Dhirubhai Ambani: Dari Kerja di Yaman ke Reliance",
+   "summary": "Ia meninggalkan India pada usia 17 untuk bekerja di Aden (Yaman), lalu mendirikan Reliance yang kini berpendapatan sekitar 124 miliar dolar per tahun. Kisahnya, termasuk kritiknya."
+  },
+  "de": {
+   "title": "Dhirubhai Ambani: Vom Job im Jemen zu Reliance",
+   "summary": "Mit 17 ging er nach Aden im heutigen Jemen und gründete später Reliance, heute rund 124 Milliarden Dollar Umsatz im Jahr. Seine Geschichte, mit Lob und Kritik."
+  },
+  "fr": {
+   "title": "Dhirubhai Ambani : d'un job au Yémen à Reliance",
+   "summary": "À 17 ans, il part travailler à Aden, au Yémen, puis fonde Reliance, qui réalise aujourd'hui environ 124 milliards de dollars de revenus par an. Son histoire, éloges et critiques compris."
+  }
+ },
+ "sources": [
+  "Reliance Industries Q4 / FY2025-26 media release (24 Apr 2026): gross revenue ₹1,175,919 crore ($124.0 billion)",
+  "RIL 'Our history' (ril.com, accessed Nov 2026): the 1977 issue 'is oversubscribed seven times'",
+  "Business Standard (7 June 2012): 2.8 million equity shares of Rs 10 each, November 1977",
+  "Reuters obituary via Dawn (8 July 2002): Aden at 17, petrol station attendant, later clerk; the accusations; Ambani's quote",
+  "Voice of America (7 July 2002): left India at 17 for Yemen; similar criticism",
+  "Encyclopaedia Britannica: born 28 Dec 1932; Aden at 17"
+ ],
+ "thumbnail": {
+  "big": "$124B",
+  "line": "In sales, every year",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/dhirubhai_ambani_nail_art.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "cutout": true
+  }
+ }
+}

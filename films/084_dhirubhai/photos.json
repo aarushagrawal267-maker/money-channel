@@ -1,0 +1,66 @@
+{
+ "grade": "sepia",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Dhirubhai Ambani: portrait made of iron nails by the artist Wajid Khan (an artwork, not a photograph)",
+   "kind": "photo",
+   "file": "P01_dhirubhai_ambani_nail_art.jpg",
+   "asset": "dhirubhai_ambani_nail_art",
+   "credit": "Wajid Khan Artist",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/137030147@N03/23781704982",
+   "license_ok": true,
+   "crop": [
+    0.03,
+    0.03,
+    0.97,
+    0.93
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Bombay Stock Exchange building, Mumbai (modern photo; cropped to the tower and the BSE sign)",
+   "kind": "photo",
+   "file": "P02_bse_building_mumbai.jpg",
+   "asset": "bse_building_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134853158",
+   "license_ok": true,
+   "crop": [
+    0.27,
+    0.0,
+    0.82,
+    0.86
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Aden harbour, a Kodachrome slide from the 1950s (found slide; Flickr tags: aden, yemen, 1950s)",
+   "kind": "photo",
+   "file": "P03_aden_harbour_1950s_slide.jpg",
+   "asset": "aden_harbour_1950s_slide",
+   "credit": "foundin_a_attic",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/146272131@N07/24716494477",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.86
+   ]
+  }
+ ],
+ "recreations": [
+  "Business Standard, 7 June 2012, on Reliance's 1977 issue: the words shown ('issued 2.8 million equity shares of Rs 10 each in its first equity sale to the public investors in November 1977') are as quoted in pipeline/specs/038_dhirubhai.py; the page is typeset in code and labelled PAGE TYPESET FOR THIS FILM · WORDS AS PUBLISHED.",
+  "Reuters obituary (via Dawn, 8 July 2002): the words shown ('prompted accusations that his success owed as much to manipulating government policy as to shrewd business decisions') are as quoted in the old spec; the page is typeset in code.",
+  "Dhirubhai Ambani as quoted in the same Reuters obituary ('Controversy is the price to be paid for success.'): a typeset slip, drawn in code.",
+  "The map is drawn in code from Natural Earth public-domain boundaries (world-atlas 50m, ISC licence), clipped at 28.5 degrees north; the two routes are schematic arcs, not actual sea lanes.",
+  "The paper cards (FIRST JOBS: PETROL STATION, THEN: CLERK, HE TRADED: YARN, AND: SPICES) are labels drawn in code, not documents."
+ ]
+}

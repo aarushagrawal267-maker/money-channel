@@ -1,0 +1,159 @@
+{
+ "title": "Dhirubhai Ambani: From a Job in Yemen to Reliance",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Over ₹11 lakh crore a year: Reliance's revenue.",
+     "spoken": "Over eleven lahk crore rupees a year: Reliance's revenue.",
+     "hero": "frame 0: the question in huge type, the nail-art portrait with its name tag and, beside it (never over the face), the gold ₹11.76 LAKH CRORE A YEAR; a gold pen ring lands on the number, then the dollar figure and an underline",
+     "typed": "WHERE DID RELIANCE'S FOUNDER START? · DHIRUBHAI AMBANI · 1932–2002 · NAIL ART: WAJID KHAN · ₹11.76 · LAKH CRORE · A YEAR · ≈ $124 BILLION · RELIANCE REVENUE, FY2025-26 · RIL RESULTS, 24 APR 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Its founder started with a job in Yemen.",
+     "spoken": "Its founder started with a job in Yemen.",
+     "hero": "a red string runs from his name tag down onto the map; the camera follows it and Yemen fills rust red on the word",
+     "typed": "YEMEN (map lettering) · ARABIAN SEA (map lettering)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_aden",
+   "lines": [
+    {
+     "id": 3,
+     "text": "At seventeen, Dhirubhai Ambani left India for Aden, in today's Yemen.",
+     "spoken": "At seventeen, Dheeroo-bhai Ambani left India for Aden, in today's Yemen.",
+     "hero": "wide over the Arabian Sea: AGE 17 lands by the Indian coast, India fills mustard, a red route runs across the sea and lands on Aden on the word; under the map strip his name and the crossing in huge type; then the push in on Aden and a pen ring on YEMEN",
+     "typed": "AGE 17 · INDIA (map lettering) · ADEN · DHIRUBHAI AMBANI · LEAVES INDIA FOR ADEN · OBITUARIES: REUTERS, VOA (JULY 2002)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Obituaries say he worked at a petrol station, then as a clerk.",
+     "spoken": "Obituaries say he worked at a petrol station, then as a clerk.",
+     "hero": "down a string from the Aden pin to a sepia 1950s slide of Aden harbour; two paper cards land on their words, PETROL STATION, then CLERK, joined by a pen arrow",
+     "typed": "ADEN HARBOUR, THE 1950s · FIRST JOBS: PETROL STATION · THEN: CLERK · OBITUARIES: REUTERS AND VOA, JULY 2002 · ACCOUNTS OF THESE EARLY DETAILS VARY",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_mumbai",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Back in Mumbai, he traded yarn and spices.",
+     "spoken": "Back in Mumbai, he traded yarn and spices.",
+     "hero": "the camera rises over the sea as a second route runs back from Aden and lands on Mumbai on the word; two cards drop into the sea beside it, YARN and SPICES",
+     "typed": "MUMBAI · HE TRADED: YARN · AND: SPICES",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "At forty-four, he took Reliance public.",
+     "spoken": "At forty-four, he took Reliance public.",
+     "hero": "down a string from the Mumbai pin: AGE 44 lands on the word, the gold NOV 1977 tag, the sepia print of the stock exchange",
+     "typed": "AGE 44 · NOV 1977 · TAKES RELIANCE · PUBLIC · BOMBAY STOCK EXCHANGE · MODERN PHOTO",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "That 1977 IPO raised ₹2.8 crore.",
+     "spoken": "That nineteen seventy-seven I-P-O raised two point eight crore rupees.",
+     "hero": "a typeset page (recreation) with Business Standard's sentence: the highlighter runs through 'in November 1977', 'first equity sale to the public', '2.8 million equity shares of Rs 10 each'; the camera drops to the sum and the gold ₹2.8 CRORE lands on the words",
+     "typed": "PAGE TYPESET FOR THIS FILM · WORDS AS PUBLISHED · 2.8 MILLION SHARES × ₹10 EACH · ₹2.8 CRORE · = ₹28 MILLION, RAISED IN NOV 1977",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "And it was oversubscribed seven times.",
+     "spoken": "And it was oversubscribed seven times.",
+     "hero": "a row of seven blocks pops under the number: one gold (on offer), six green, the last landing on 'seven'",
+     "typed": "ON OFFER · DEMAND: 7× THE OFFER · ≈ ₹19.6 CRORE OF BIDS · RIL, “OUR HISTORY”: OVERSUBSCRIBED SEVEN TIMES",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_other_side",
+   "lines": [
+    {
+     "id": 9,
+     "text": "But there is another side.",
+     "spoken": "But there is another side.",
+     "hero": "a whip left across the board to a red tag",
+     "typed": "THE OTHER SIDE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "Reuters reported accusations that his success owed as much to manipulating government policy as to shrewd business decisions.",
+     "spoken": "Reuters reported accusations that his success owed as much to manipulating government policy as to shrewd business decisions.",
+     "hero": "a typeset page (recreation) with the Reuters obituary's sentence; the highlighter follows the voice through it, phrase by phrase, as the camera pushes in",
+     "typed": "(document) REUTERS OBITUARY · VIA DAWN, 8 JULY 2002",
+     "gap_after": 0.3
+    },
+    {
+     "id": 11,
+     "text": "Ambani's own line: controversy is the price to be paid for success.",
+     "spoken": "Ambani's own line: controversy is the price to be paid for success.",
+     "hero": "a second typeset slip under it: his own sentence, highlighted as it is spoken",
+     "typed": "(document) DHIRUBHAI AMBANI, AS QUOTED BY REUTERS · PAGES TYPESET FOR THIS FILM · WORDS AS PUBLISHED",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: think big, and bring investors along.",
+     "spoken": "The lesson: think big, and bring investors along.",
+     "hero": "a long rise over the whole map (both routes) to the top right of the board, beside the hook: THINK BIG. lands in gold, then the second line",
+     "typed": "THE LESSON · THINK BIG. · BRING PEOPLE / WITH YOU.",
+     "gap_after": 0.25
+    },
+    {
+     "id": 13,
+     "text": "But how you win matters.",
+     "spoken": "But how you win matters.",
+     "hero": "the last lesson line lands under it with a red pen underline",
+     "typed": "HOW YOU WIN / MATTERS TOO.",
+     "gap_after": 0.35
+    },
+    {
+     "id": 14,
+     "text": "From a teenager's job abroad, to...",
+     "spoken": "From a teenager's job abroad, to...",
+     "hero": "the pull-back: hook, lesson and the map with both routes in one frame under a gold title; a ring pings Aden, a gold pen ring returns to the ₹11.76 (loops into line 1)",
+     "typed": "FROM A JOB IN YEMEN TO RELIANCE · SOURCES: RIL · REUTERS · VOA · BUSINESS STANDARD (SEE DESCRIPTION)",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 038_dhirubhai (owner order 15 Dec 2026: no new research). Every fact, number, date, quote and source below is copied from pipeline/specs/038_dhirubhai.py; the arithmetic was re-run in Python on 16 Dec 2026 and is asserted again at the top of scene.py. Nothing was added.",
+  "Born 28 Dec 1932 (Britannica); died 6 July 2002, aged 69 (Reuters obituary via Dawn, 8 July 2002; VOA, 7 July 2002). On screen: 1932–2002 under his name tag. Check: 2002 - 1932 - 1 = 69 (6 July is before his 28 Dec birthday).",
+  "Early career. Reuters (via Dawn, 8 July 2002): 'At 17 he went to Yemen to join his eldest brother, working as a petrol station attendant and later as a clerk for a local Burmah Shell affiliate'. VOA (7 July 2002): left India at 17 to work as a gas pump attendant in Yemen. Britannica: went to Aden at 17, clerk at A. Besse & Co. DETAILS VARY between accounts (petrol pump vs clerk, exact years), so the script attributes them ('Obituaries say') and the screen says OBITUARIES: REUTERS AND VOA, JULY 2002 · ACCOUNTS OF THESE EARLY DETAILS VARY. No year is given for his departure (the spec has none). On screen: AGE 17 · ADEN · YEMEN · FIRST JOBS: PETROL STATION · THEN: CLERK.",
+  "Return to India and trading business: RIL 'Our history' says 1957 (yarn trading in Mumbai); VOA and Business Today (19 June 2026) say 1958. Conflicting, so no year is spoken or shown ('Back in Mumbai'). On screen: MUMBAI · HE TRADED: YARN · AND: SPICES.",
+  "1977 IPO. RIL 'Our history' (ril.com, accessed Nov 2026): 'The issue is oversubscribed seven times'. Business Standard (7 June 2012): Reliance 'issued 2.8 million equity shares of Rs 10 each in its first equity sale to the public investors in November 1977'. The Business Standard words are shown on a typeset page (recreation), highlighted.",
+  "Computed, line 7: 2.8 million shares x Rs 10 = Rs 28,000,000 = Rs 2.8 crore = Rs 28 million (1 crore = 10 million). On screen: 2.8 MILLION SHARES × ₹10 EACH · ₹2.8 CRORE · = ₹28 MILLION, RAISED IN NOV 1977.",
+  "Computed, line 8: demand about 7 x the offer = 7 x Rs 2.8 crore = Rs 19.6 crore of bids (the old spec's 'compare' visual: on offer vs demand). On screen: seven blocks (one gold = the offer), DEMAND: 7× THE OFFER · ≈ ₹19.6 CRORE OF BIDS.",
+  "Computed, line 6: age at the IPO = 1977 - 1932 - 1 = 44 (November 1977 is before his 28 Dec birthday). On screen: AGE 44 · NOV 1977 · TAKES RELIANCE PUBLIC.",
+  "RIL Q4 / FY2025-26 media release (24 Apr 2026): 'Gross Revenue increased by 9.8% Y-o-Y to ₹ 1,175,919 crore ($ 124.0 billion)'. Computed: 1,175,919 crore / 100,000 = 11.76 lakh crore ('over eleven lakh crore rupees'); $124.0 billion shown as ≈ $124 BILLION. On screen: ₹11.76 LAKH CRORE A YEAR · ≈ $124 BILLION · RELIANCE REVENUE, FY2025-26 · RIL RESULTS, 24 APR 2026.",
+  "Criticism. Reuters (via Dawn, 8 July 2002): Reliance's growth 'prompted accusations that his success owed as much to manipulating government policy as to shrewd business decisions'; Ambani: 'Controversy is the price to be paid for success.' VOA (7 July 2002) reports similar criticism. Line 10 speaks the Reuters wording as accusations reported by Reuters (not as a finding); both sentences are shown on typeset pages (recreations) and highlighted as they are spoken. Never in the title or thumbnail.",
+  "Lesson (lines 12-13), from the old script: 'The lesson: think big and bring investors along. But how you win matters.' On screen the old spec's own lesson card: THINK BIG. · BRING PEOPLE WITH YOU. · HOW YOU WIN MATTERS TOO. Loop line 14 is the old spec's. The end label FROM A JOB IN YEMEN TO RELIANCE is the title's phrase; SOURCES: RIL · REUTERS · VOA · BUSINESS STANDARD is the old spec's disclaimer line.",
+  "The map: the old spec only says he 'left India' for Aden and was later 'back in Mumbai'. The outbound route starts at an UNLABELLED point on India's west coast (the label is INDIA); both routes are schematic arcs between the places, not actual sea lanes or a claim about how he travelled. Map lettering (YEMEN, INDIA, ARABIAN SEA) is geography, not a story fact. The sheet is clipped at 28.5 degrees north.",
+  "Photos: the nail-art portrait and the Bombay Stock Exchange building are reused from the old spec (the old spec labelled the exchange 'BSE today'; here BOMBAY STOCK EXCHANGE · MODERN PHOTO). One photo was added for the Aden cluster: a found Kodachrome slide of Aden harbour, Flickr title '...slides 1950s', tags 'aden, yemen, 1950s' (CC BY 2.0). Its caption ADEN HARBOUR, THE 1950s describes the photo only; the film gives no year for his time there.",
+  "Cut from the old script: the spoken 'But here's the catch' (now 'But there is another side'), the two-sided card 'Praised for thinking big / Criticised over policy influence' (replaced by the Reuters sentence itself), and the on-screen follow line (never used in films). Added from the old spec's own source comments (not new research): the share count and price of the 1977 issue on screen, the Reuters sentence verbatim, and Ambani's quoted reply.",
+  "Voice: 'lakh' is written 'lahk' and 'Dhirubhai' 'Dheeroo-bhai' in the spoken text (Kokoro says 'lack' and 'DUR-uh-bhai' otherwise); captions show the real spelling. 'IPO' is spoken 'I-P-O' (CLAUDE.md). The old spec had no caption_fix entries. Whisper transcript of the take, 16 Dec 2026: every word heard as written."
+ ]
+}

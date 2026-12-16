@@ -1,0 +1,62 @@
+{
+ "maps": [
+  {
+   "name": "sea",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+   "object": "countries",
+   "projection": {
+    "type": "equirect",
+    "lon0": 59,
+    "lat0": 17
+   },
+   "keep": [
+    "India",
+    "Yemen",
+    "Oman",
+    "Saudi Arabia",
+    "Pakistan",
+    "Iran",
+    "Somalia",
+    "Somaliland",
+    "Ethiopia",
+    "Djibouti",
+    "Eritrea",
+    "United Arab Emirates",
+    "Afghanistan",
+    "Qatar",
+    "Sudan",
+    "Bahrain",
+    "Kuwait",
+    "Iraq",
+    "Nepal",
+    "Egypt"
+   ],
+   "clip": [
+    38.5,
+    6,
+    79.5,
+    28.5
+   ],
+   "frame": [
+    38.5,
+    6,
+    79.5,
+    28.5
+   ],
+   "places": {
+    "Aden": [
+     12.79,
+     45.03
+    ],
+    "Mumbai": [
+     18.96,
+     72.82
+    ],
+    "IndiaCoast": [
+     21.0,
+     70.3
+    ]
+   }
+  }
+ ]
+}
