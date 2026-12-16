@@ -8,7 +8,7 @@
      "id": 1,
      "text": "Zero interest. So how does buy now, pay later make money?",
      "spoken": "Zero interest. So how does buy now, pay later make money?",
-     "hero": "frame 0: the question in huge type, the phone-and-cart photo, and two numbers side by side: 0% (interest you pay) and 3% (who pays this?)",
+     "hero": "frame 0: a BUY NOW, PAY LATER tag, the question in huge type, the phone-and-cart photo, and two numbers side by side: 0% (interest you pay) and 3% (who pays this?); slow push",
      "typed": "BUY NOW, PAY LATER · HOW DOES IT MAKE MONEY? · 0% · INTEREST YOU PAY · 3% · WHO PAYS THIS? · ABOUT, PER SALE · CFPB STUDY, SEPT 2022 · 2021 DATA",
      "gap_after": 0.3
     },
@@ -16,8 +16,8 @@
      "id": 2,
      "text": "Mostly from the store.",
      "spoken": "Mostly from the store.",
-     "hero": "push in on the 3%: the WHO PAYS THIS? label is swapped for a green THE STORE tag and ringed",
-     "typed": "THE STORE",
+     "hero": "the red WHO PAYS THIS? label is swapped for a green THE STORE PAYS tag and the 3% is ringed; the camera jolts",
+     "typed": "THE STORE PAYS",
      "gap_after": 0.4
     }
    ]
@@ -29,8 +29,8 @@
      "id": 3,
      "text": "Split $200 into four payments of $50.",
      "spoken": "Split two hundred dollars into four payments of fifty.",
-     "hero": "camera glides down to the money-flow diagram: the YOU box, four $50 notes popping out one by one, a stream running down to the lender box",
-     "typed": "YOU · A $200 PURCHASE · $50 · $50 · $50 · $50 · 0% INTEREST · THE LENDER · PAY-LATER COMPANY",
+     "hero": "camera glides down to the money-flow diagram: the YOU box with $200, four $50 notes popping out one by one, a stream running down into the lender box",
+     "typed": "YOU · THE SHOPPER · $200 · $50 · $50 · $50 · $50 · 0% INTEREST · THE LENDER · PAY-LATER COMPANY",
      "gap_after": 0.35
     },
     {
@@ -38,14 +38,14 @@
      "text": "A CFPB study found lenders charged partner stores about 3% per sale.",
      "spoken": "A CFPB study found lenders charged partner stores about three percent per sale.",
      "hero": "the store box; a green stream climbs from the store up into the lender; 3% lands beside it",
-     "typed": "THE STORE · 3% · ABOUT · OF EVERY SALE · 3.08% IN 2021 · CFPB, SEPT 2022",
+     "typed": "THE STORE · PARTNER MERCHANT · CFPB STUDY, SEPT 2022 · ABOUT · 3% · OF EVERY SALE · THE STORE PAYS IT · EXACTLY 3.08% IN 2021 · 5 LENDERS SURVEYED",
      "gap_after": 0.3
     },
     {
      "id": 5,
      "text": "About $6 on $200.",
      "spoken": "About six dollars on two hundred.",
-     "hero": "one $200 sale as a bar: a thin green slice lifts out for the lender, the rest fills for the store; then pull back over the whole diagram",
+     "hero": "one $200 sale as a bar: a thin green slice lifts out for the lender, the rest fills for the store",
      "typed": "ONE $200 SALE · $6.16 · THE LENDER'S FEE · $193.84 · THE STORE KEEPS",
      "gap_after": 0.45
     }
@@ -58,7 +58,7 @@
      "id": 6,
      "text": "Why would a store pay? It helps them sell.",
      "spoken": "Why would a store pay? It helps them sell.",
-     "hero": "whip right to a new cluster: WHY? on a block, then a photo of a shopper at a store counter with a tag",
+     "hero": "pull back over the whole diagram as a red WHY? stamp lands on the store; then whip right along a green line to a photo of a shopper at a store counter with a tag",
      "typed": "WHY? · MORE SALES",
      "gap_after": 0.3
     },
@@ -66,8 +66,8 @@
      "id": 7,
      "text": "In a LendingTree survey, 68% of users said it makes them overspend.",
      "spoken": "In a LendingTree survey, sixty-eight percent of users said it makes them overspend.",
-     "hero": "a ring sweeps to 68% with the number inside it",
-     "typed": "68% · OF USERS: I SPEND MORE WITH IT · LENDINGTREE SURVEY, MARCH 2026 · SELF-REPORTED",
+     "hero": "a red ring sweeps to 68% with the number inside it",
+     "typed": "68% · OF USERS SAY · THEY OVERSPEND · LENDINGTREE SURVEY, MARCH 2026 · SELF-REPORTED",
      "gap_after": 0.45
     }
    ]
@@ -79,32 +79,32 @@
      "id": 8,
      "text": "Now the catch: some lenders also charge late fees.",
      "spoken": "Now the catch: some lenders also charge late fees.",
-     "hero": "whip back up to the diagram: a red dashed stream loops out of the YOU box and into the lender, a red LATE FEES tag slaps onto it",
-     "typed": "THE CATCH · LATE FEES · SOME LENDERS",
+     "hero": "whip back up to the diagram: a red dashed stream loops out of the YOU box and into the lender; three tags stack on it, the last a red LATE FEES",
+     "typed": "THE CATCH · SOME LENDERS · LATE FEES",
      "gap_after": 0.3
     },
     {
      "id": 9,
      "text": "47% of users said they paid late in the past year.",
      "spoken": "Forty-seven percent of users said they paid late in the past year.",
-     "hero": "pan right into the bar chart: the 2026 bar grows to 47%",
-     "typed": "% OF USERS WHO PAID LATE · 2026 · 47%",
+     "hero": "pan right into the bar chart, the red loop still in frame: the 2026 bar grows to 47%",
+     "typed": "% OF USERS WHO PAID LATE · 2024 · 2025 · 2026 · 47% · LENDINGTREE SURVEYS, MARCH 2026 · SELF-REPORTED",
      "gap_after": 0.25
     },
     {
      "id": 10,
      "text": "Up from 34% in 2024.",
      "spoken": "Up from thirty-four percent in twenty twenty-four.",
-     "hero": "the 2024 and 2025 bars appear beside it; a red arrow climbs across the three",
-     "typed": "2024 · 34% · 2025 · 41% · +13 POINTS IN 2 YEARS · LENDINGTREE SURVEYS · SELF-REPORTED",
+     "hero": "the 2024 and 2025 bars step up beside it; 2024 is underlined on its word; a red tag gives the rise",
+     "typed": "34% · 41% · +13 POINTS IN 2 YEARS",
      "gap_after": 0.4
     },
     {
      "id": 11,
      "text": "And the CFPB found about 6 in 10 borrowers had several loans at once.",
      "spoken": "And the CFPB found about six in ten borrowers had several loans at once.",
-     "hero": "up to the next cluster: ten figures in a row, six turn red; plan cards pile up on each other",
-     "typed": "6 IN 10 · STACKING · MORE THAN ONE LOAN AT A TIME · PLAN 1 · PLAN 2 · PLAN 3 · CFPB, JAN 2025 · 2022 DATA",
+     "hero": "up to the next cluster: ten figures, six turn red; plan cards pile up on each other",
+     "typed": "STACKING · CFPB, JAN 2025 · 2022 DATA · 6 OUT OF 10 · HAD MORE THAN ONE LOAN OPEN · PLAN 1 · PLAN 2 · PLAN 3",
      "gap_after": 0.45
     }
    ]
@@ -116,8 +116,8 @@
      "id": 12,
      "text": "The rule: only split what you could pay for today.",
      "spoken": "The rule: only split what you could pay for today.",
-     "hero": "the rule card at the top of the board: a question typed big, the answer under it",
-     "typed": "THE RULE · COULD YOU PAY TODAY? · NO? DON'T SPLIT IT.",
+     "hero": "the rule at the top of the board: a question typed big, the answer underlined in red under it",
+     "typed": "THE RULE · COULD YOU PAY FOR IT TODAY? · NO? DON'T SPLIT IT.",
      "gap_after": 0.3
     },
     {
@@ -125,7 +125,7 @@
      "text": "And track every plan, the next time checkout says:",
      "spoken": "And track every plan, the next time checkout says:",
      "hero": "the planner photo with due dates drops in; then the composed pull-back over the whole board and the question returns (loops into line 1)",
-     "typed": "ONE LIST, EVERY DUE DATE · HOW DOES BUY NOW, PAY LATER MAKE MONEY? · THE STORE PAYS ABOUT 3%"
+     "typed": "EVERY PLAN, ON ONE LIST · HOW DOES PAY LATER MAKE MONEY? · THE STORE PAYS · ABOUT 3%"
     }
    ]
   }
