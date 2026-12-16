@@ -1,0 +1,149 @@
+{
+ "title": "How Buy Now, Pay Later Makes Money (It's Not Interest)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Zero interest. So how does buy now, pay later make money?",
+     "spoken": "Zero interest. So how does buy now, pay later make money?",
+     "hero": "frame 0: the question in huge type, the phone-and-cart photo, and two numbers side by side: 0% (interest you pay) and 3% (who pays this?)",
+     "typed": "BUY NOW, PAY LATER · HOW DOES IT MAKE MONEY? · 0% · INTEREST YOU PAY · 3% · WHO PAYS THIS? · ABOUT, PER SALE · CFPB STUDY, SEPT 2022 · 2021 DATA",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Mostly from the store.",
+     "spoken": "Mostly from the store.",
+     "hero": "push in on the 3%: the WHO PAYS THIS? label is swapped for a green THE STORE tag and ringed",
+     "typed": "THE STORE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_flow",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Split $200 into four payments of $50.",
+     "spoken": "Split two hundred dollars into four payments of fifty.",
+     "hero": "camera glides down to the money-flow diagram: the YOU box, four $50 notes popping out one by one, a stream running down to the lender box",
+     "typed": "YOU · A $200 PURCHASE · $50 · $50 · $50 · $50 · 0% INTEREST · THE LENDER · PAY-LATER COMPANY",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "A CFPB study found lenders charged partner stores about 3% per sale.",
+     "spoken": "A CFPB study found lenders charged partner stores about three percent per sale.",
+     "hero": "the store box; a green stream climbs from the store up into the lender; 3% lands beside it",
+     "typed": "THE STORE · 3% · ABOUT · OF EVERY SALE · 3.08% IN 2021 · CFPB, SEPT 2022",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "About $6 on $200.",
+     "spoken": "About six dollars on two hundred.",
+     "hero": "one $200 sale as a bar: a thin green slice lifts out for the lender, the rest fills for the store; then pull back over the whole diagram",
+     "typed": "ONE $200 SALE · $6.16 · THE LENDER'S FEE · $193.84 · THE STORE KEEPS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_why",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Why would a store pay? It helps them sell.",
+     "spoken": "Why would a store pay? It helps them sell.",
+     "hero": "whip right to a new cluster: WHY? on a block, then a photo of a shopper at a store counter with a tag",
+     "typed": "WHY? · MORE SALES",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "In a LendingTree survey, 68% of users said it makes them overspend.",
+     "spoken": "In a LendingTree survey, sixty-eight percent of users said it makes them overspend.",
+     "hero": "a ring sweeps to 68% with the number inside it",
+     "typed": "68% · OF USERS: I SPEND MORE WITH IT · LENDINGTREE SURVEY, MARCH 2026 · SELF-REPORTED",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_catch",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Now the catch: some lenders also charge late fees.",
+     "spoken": "Now the catch: some lenders also charge late fees.",
+     "hero": "whip back up to the diagram: a red dashed stream loops out of the YOU box and into the lender, a red LATE FEES tag slaps onto it",
+     "typed": "THE CATCH · LATE FEES · SOME LENDERS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "47% of users said they paid late in the past year.",
+     "spoken": "Forty-seven percent of users said they paid late in the past year.",
+     "hero": "pan right into the bar chart: the 2026 bar grows to 47%",
+     "typed": "% OF USERS WHO PAID LATE · 2026 · 47%",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Up from 34% in 2024.",
+     "spoken": "Up from thirty-four percent in twenty twenty-four.",
+     "hero": "the 2024 and 2025 bars appear beside it; a red arrow climbs across the three",
+     "typed": "2024 · 34% · 2025 · 41% · +13 POINTS IN 2 YEARS · LENDINGTREE SURVEYS · SELF-REPORTED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "And the CFPB found about 6 in 10 borrowers had several loans at once.",
+     "spoken": "And the CFPB found about six in ten borrowers had several loans at once.",
+     "hero": "up to the next cluster: ten figures in a row, six turn red; plan cards pile up on each other",
+     "typed": "6 IN 10 · STACKING · MORE THAN ONE LOAN AT A TIME · PLAN 1 · PLAN 2 · PLAN 3 · CFPB, JAN 2025 · 2022 DATA",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_rule",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The rule: only split what you could pay for today.",
+     "spoken": "The rule: only split what you could pay for today.",
+     "hero": "the rule card at the top of the board: a question typed big, the answer under it",
+     "typed": "THE RULE · COULD YOU PAY TODAY? · NO? DON'T SPLIT IT.",
+     "gap_after": 0.3
+    },
+    {
+     "id": 13,
+     "text": "And track every plan, the next time checkout says:",
+     "spoken": "And track every plan, the next time checkout says:",
+     "hero": "the planner photo with due dates drops in; then the composed pull-back over the whole board and the question returns (loops into line 1)",
+     "typed": "ONE LIST, EVERY DUE DATE · HOW DOES BUY NOW, PAY LATER MAKE MONEY? · THE STORE PAYS ABOUT 3%"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 021_bnpl (owner order 15 Dec 2026: no new research). Every number, date, example and source below is copied from pipeline/specs/021_bnpl.py; nothing was added. The spec's arithmetic was re-run in Python on 2026-12-16 and is repeated as asserts at the top of scene.py.",
+  "MERCHANT FEE (sourced constant MERCHANT_FEE_2021 = 0.0308). Old spec comment: 'CFPB, \"Buy Now, Pay Later: Market Trends and Consumer Impacts\" (Sept 2022), sec. 4.2.1: effective discount rate charged to partnered merchants by the five lenders surveyed: 3.84% (2019), 3.46% (2020), 3.08% (2021).' -> lines 1, 2, 4 ('about three percent per sale'; old assert 2.5 < 3.08 < 3.5); on screen '3%' with 'ABOUT', and '3.08% IN 2021 · CFPB, SEPT 2022'. Line 2 'Mostly from the store' is the old script's own wording ('Mostly from the store.').",
+  "EXAMPLE (computed in the old spec): PRICE = $200, N = 4 payments: 200 / 4 = $50 each ('four payments of fifty'), with no interest (old script: 'Split two hundred dollars into four payments of fifty, with no interest.'). -> lines 1 and 3; on screen four $50 notes and '0% INTEREST'.",
+  "ARITHMETIC line 5: fee = 200 x 0.0308 = $6.16 ('about six dollars on two hundred'; old assert 5.5 < fee < 6.5); the store keeps 200 - 6.16 = $193.84 (old visual 'Store keeps $193.84'). On screen: $6.16 and $193.84 (they add up to $200).",
+  "OVERSPENDING (sourced constant OVERSPEND_2026 = 68). Old spec comment: 'LendingTree BNPL statistics page (updated Nov 17, 2026). Surveys are self-reported, nonprobability samples. \"68% of BNPL users agree that the loans cause them to overspend\" (BNPL survey, March 2026, 2,049 US adults).' -> line 7; on screen '68%' and 'LENDINGTREE SURVEY, MARCH 2026 · SELF-REPORTED'. Line 6 ('Stores pay because it helps them sell') is the old script's wording, turned into a question and answer.",
+  "LATE PAYMENTS (sourced constants LATE = {2024: 34, 2025: 41, 2026: 47}). Old spec comment: '\"47% of users say they've paid late in the past year, up from 41% in 2025 and 34% in 2024\" (late-payment survey, March 17-23, 2026, 2,060 US adults).' -> lines 9 and 10; bars 34% / 41% / 47% labelled 2024 / 2025 / 2026. ARITHMETIC: 47 - 34 = 13 points in two years (old assert) -> the '+13 POINTS IN 2 YEARS' tag.",
+  "LATE FEES line 8 ('some lenders also charge late fees' is the old script's sentence). Old spec comment: 'CFPB data spotlight \"BNPL market report\" (Dec 2025): 4 of 6 large lenders charged late fees in 2019-2023.' On screen only 'LATE FEES · SOME LENDERS' (the 4-of-6 count is not shown or spoken, as in the old video).",
+  "STACKING (sourced constant STACKED_2022 = 0.628). Old spec comment: 'CFPB, \"Consumer Use of Buy Now, Pay Later and Other Unsecured Debt\" (Jan 13, 2025), Table 4 / summary: about 63% of BNPL borrowers (62.8%) originated multiple simultaneous loans at some point in 2022; about one in three (32.6%) did so across multiple firms.' -> line 11 'about six in ten' (old assert 0.6 <= 0.628 < 0.65); on screen '6 IN 10' and 'CFPB, JAN 2025 · 2022 DATA'. The one-in-three figure is not used.",
+  "RULE lines 12-13: the old script's lesson ('The rule: only use it for things you could pay for today, and track every plan you have.') and its on-screen lines ('Could you pay today?' / 'No? Don't split it.' / 'Track every plan').",
+  "THE DIAGRAM shows only what the old spec states: the shopper pays $200 in four payments of $50 at 0% interest; the lender charges the store about 3% of the sale; some lenders also charge late fees. It makes no claim about when the store is paid. The plan cards (PLAN 1, 2, 3), the $50 notes and the row of ten figures are drawn illustrations, not documents.",
+  "ON-SCREEN DATE LABELS kept from the old spec: CFPB study Sept 2022 (2021 data); LendingTree surveys March 2026 (self-reported); CFPB Jan 2025 (2022 data). Old disclaimer: 'Survey figures are self-reported · not financial advice'.",
+  "CUT from the old script: 'Small payments add up fast.' and the spoken 'Save this for later, and follow for more.' (no spoken follow line in films). The spoken year 'in twenty twenty-one' moved to the on-screen label. Re-ordered: the answer ('Mostly from the store') now comes before the $200 example. New closing words 'the next time checkout says:' carry no fact; they loop into line 1.",
+  "NOT USED: no lender or store is named; no interest-bearing pay-later products, no late-fee amounts, no credit-score claims.",
+  "VOICE: Kokoro reads 'CFPB' letter by letter and 'LendingTree' correctly (phonemes checked 2026-12-16); no respelling needed."
+ ]
+}

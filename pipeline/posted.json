@@ -1948,5 +1948,49 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "078_how_banks_make_money",
+    "video_id": "5MrSr8F0GyM",
+    "url": "https://youtu.be/5MrSr8F0GyM",
+    "title": "How Do Banks Make Money From Your Savings? $39 vs $723",
+    "uploaded_at": "2026-12-16T03:46:52Z",
+    "publish_at": "2026-12-16T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "L018_airlines",
+    "video_id": "WrIupkWWhd4",
+    "url": "https://youtu.be/WrIupkWWhd4",
+    "title": "How Airlines Really Make Money: $4.50 a Passenger",
+    "uploaded_at": "2026-12-16T03:56:34Z",
+    "publish_at": "2026-12-16T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "080_credit_score",
+    "video_id": "br7Skse0Ddg",
+    "url": "https://youtu.be/br7Skse0Ddg",
+    "title": "Credit Score Factors: What Actually Moves Your FICO",
+    "uploaded_at": "2026-12-16T03:57:34Z",
+    "publish_at": "2026-12-17T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
+  },
+  {
+    "id": "079_raise_vs_switch",
+    "video_id": "SGRjbeisRX4",
+    "url": "https://youtu.be/SGRjbeisRX4",
+    "title": "Ask for a Raise or Switch Jobs? The 10-Year Math",
+    "uploaded_at": "2026-12-16T03:58:21Z",
+    "publish_at": "2026-12-17T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
