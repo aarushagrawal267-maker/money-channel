@@ -2,9 +2,9 @@
 
 Long cinematic film, 1920x1080, **6:27.9 (387.85 s)**, 85 lines, 9 takes. "How Costco Makes Money (It's Not the
 Groceries)". Remake of `L001_costco` (owner order: no new research; use only the old spec's facts).
-Built in stages by several agents. **STATE: stages 1-2 done (16 Dec 2026): script, voice, board plan, scaffold and
-chapters 1-3 (0:00-2:48).** Chapters 4-6, the finale, sound, the final render and the pipeline spec remain (checklist
-at the end; "Stage 2" below says what chapters 2-3 put on the board and what the next writer can reuse).
+Built in stages by several agents. **STATE: stages 1-3 done (16 Dec 2026): script, voice, board plan, scaffold and
+chapters 1-5 (0:00-5:07).** Chapter 6, the finale, sound, the final render and the pipeline spec remain (checklist
+at the end; "Stage 2" and "Stage 3" below say what chapters 2-5 put on the board and what the next writer can reuse).
 Nothing is uploaded, scheduled, committed or pushed by the stages; the parent session does that.
 
 Model for structure and quality: `films/L018_airlines/` (finished; read its `STATE.md` for more tricks). This film
@@ -33,18 +33,19 @@ on a black concrete floor with ONE red accent, a warehouse floor plan of six ais
   business; 8 YouTube chapters as `{"title", "line"}` (hook + maths are two YouTube chapters inside build chapter
   1; flywheel + risks are two inside build chapter 5).
 - `photos.json` + `assets/`: 9 credited photos, all CC BY 2.0, graded `natural`; recreations C1-C3 (card, receipt,
-  pictograms), R1 (the 10-K phrase, drawn in chapter 3 D) and C4 (the pictograms and price signs of chapters 2-3).
+  pictograms), R1 (the 10-K phrase, drawn in chapter 3 D), C4 (the pictograms and price signs of chapters 2-3) and C5
+  (everything drawn in chapters 4-5: mini cards, fee signs, racks, the wheel, the rival cards, the hypothetical `$??` sign).
 
   | id | shows | used so far |
   |---|---|---|
   | P01 | Costco Wholesale sign on a warehouse wall | ch1 hook; thumbnail |
-  | P02 | an aisle inside a Costco warehouse (racking, pallets) | ch1 "coming up"; free for ch5 |
+  | P02 | an aisle inside a Costco warehouse (racking, pallets) | ch1 "coming up" (not used again) |
   | P03 | food court: the menu board that reads "hot dog or Polish sausage and 20 oz. soda 1.50" (undated; has people in it) | ch3 A (line 28) |
   | P04 | a Costco hot dog and a soda cup | ch1 "coming up"; ch2 D (1985) |
-  | P05 | Kirkland Signature water bottles | ch3 B (small, beside the 15 % bar); free for ch5 (line 63), larger |
+  | P05 | Kirkland Signature water bottles | ch3 B (small, beside the 15 % bar); ch5 D (line 63), 1400 wide |
   | P06 | archive photo (undated, B&W) of a Costco warehouse from outside. NOT the first one: tag it ARCHIVE PHOTO | ch2 C (1983), tagged ARCHIVE PHOTO + UNDATED · NOT THE FIRST WAREHOUSE |
-  | P07 | cases on pallets under racking inside a Costco | free (ch5) |
-  | P08 | rows of Costco shopping carts | free (ch4 / ch6) |
+  | P07 | cases on pallets under racking inside a Costco | ch5 C (lines 61-62), tagged INSIDE A COSTCO WAREHOUSE · UNDATED PHOTO |
+  | P08 | rows of Costco shopping carts | free (ch6) |
   | P09 | crop of P03: just the menu board with the 1.50 | ch3 A (the enlarged detail beside P03; only 491 px wide, so it is shown 1320 world px wide, no closer) |
 
   New photos only if a chapter truly needs one (`tools/fetch_photo.py`, then `tools/film_photo.py`, then
@@ -120,6 +121,93 @@ For the next writer:
   `boom` and no `riser` is placed; chapter 3 F's `2¢` lands with `hit=0.4` at L(38) - 0.15 and is the natural place
   for the film's one boom.
 
+## Done (stage 3): chapters 4 and 5
+
+Probed (a still per line + in-between moments), every station move, both re-dressed stations and the U-turns in and
+out stripped, fixed over three rounds each: `out/contact_ch04.jpg`, `out/contact_ch05.jpg`, `out/strips_ch04.jpg`,
+`out/strips_ch05.jpg`. 720p draft with voice of both chapters: `out/draft_ch04_05.mp4` (168-308.4 s; 3.6 min to render);
+16 frames pulled from it: `out/draft_ch04_05_frames.jpg`. After the draft only two labels were nudged (ch4 B's header
+50 px lower, ch5 E's ILLUSTRATION note 80 px left); the contact sheets are from the final code. Cues: chapter 4 52, chapter 5 45 (0.75 / 0.67 per second).
+
+**Chapter 4 THE MEMBERSHIP MACHINE** (aisle 4, up). People are counted in MINI CARDS (`items.Cards`); red = the fee.
+- A k0, 39-40: `84.1M` PAID MEMBERS · END OF FISCAL 2026; three rows of mini cards on one scale (one card = 4 million):
+  2026 on top (it fills as the number lands), then 2025 and 2024 under it; a dashed line at 2024's end, the cards past it
+  red, ringed: `+7.9M` SINCE THE END OF FISCAL 2024.
+- B k1, 41-43: two big `MemberCard`s GOLD STAR (white) and EXECUTIVE (`dark=True`) with `PriceTag`s `$65` / `$130`
+  (PER YEAR · US; head: US MEMBERSHIP FEES · SINCE SEPT 1, 2024). Line 41 is framed closer (zoom x 1.08-1.12, left);
+  the pull-back brings in WHAT A FEE HAS TO PAY FOR: an empty pallet (dashed cartons) NO PRODUCT, an empty shelf NO
+  SHELF. Line 43 re-dresses that column: red tag PAID FIRST, an arrow, a `Cart`: THE CART: STILL EMPTY.
+- C k2, 44-45: 100 cards (10 x 10): 92.3 sweep red, the other 7.7 go back to dashed outlines; `92.3%` US & CANADA,
+  RENEWAL RATE (red pen underline); a small 10 x 10 grid: WORLDWIDE `89.8%`.
+- D k3, 46-47: the member row of A again (21.03 cards): 10.6 go dark (`exec` state), bracket, `42.3M` + red tag
+  EXECUTIVE + MEMBERS, an Executive card; then a funnel (`items.Quad`) from that half down to a sales bar:
+  SALES TO EXECUTIVE MEMBERS | THE REST, `75.2%` OF COSTCO'S SALES · FISCAL 2026 · FORM 10-K.
+- E k4, 48-50: top left the renewal recalled as ten cards (RENEWAL RATE 92.3% · US & CANADA); a big red arrow up, THE
+  FEE; two grey old signs `$60` / `$120` struck in red pen, the new signs `$65` / `$130` dropped over them (pen arrows),
+  white tag FEE INCREASE · SEPT 1, 2024; red `Stamp`s PAID on "paid it".
+- F k5, 51-53: fee income as `Boxes` (one box = $1 billion, as in chapter 1 F): FISCAL 2025 `$5.3B` grey, FISCAL 2026
+  `$5.9B` red, `+11%` IN ONE YEAR; a red arrow to the half ring `≈ 51%` OF OPERATING PROFIT · FISCAL 2026 over a
+  12-month rail (DAY 1: FEE PAID ... 12 MONTHS). Line 53 re-dresses the whole station (`t_sw = E(52)`): the card
+  -- NEEDS --> a LOW PRICES sign -- NEEDS --> a small unlit `Wheel` that starts to turn on "flywheel".
+
+**Chapter 5 THE FLYWHEEL** (aisle 5, down).
+- A k0, 54-57: the flywheel (`items.Wheel`, r 480): the rim, six spokes and a white mark really turn (5 -> 24 -> 48 -> 80
+  -> 115 deg/s as the stages light, 400 deg/s on "the loop starts again"); LOW PRICES (top), MORE MEMBERS (right), HUGE
+  VOLUME (bottom), LOWER COSTS (left) light on their words, red rim segments with arrowheads join them; line 57: the
+  last segment closes, white tag EVEN LOWER, red underline, a slight pull-back while it spins.
+- B k1, 58-60: `Shelf` Costco (9 big cartons) with `< 4,000` ITEMS IN ONE WAREHOUSE (ACTIVE ITEMS (SKUs) · FORM 10-K);
+  `Shelf` TYPICAL SUPERMARKET (144 tiny cartons, PICTOGRAM · NOT A COUNT, no number). Line 60: the supermarket rack
+  leaves; one Costco carton is ringed, an arrow, a pallet of 20 (`Boxes`): BIGGER ORDERS, white tag BARGAINING POWER.
+- C k2, 61-62: `Print` P07 (framed closer, zoom x 1.07-1.12) with three white tags CONCRETE FLOORS / ON PALLETS / NO
+  DISPLAYS; pull-back: CHEAPER TO RUN, an arrow to a SHELF PRICE sign whose red line steps down (no number;
+  ILLUSTRATION), an arrow down to a small lit wheel that takes a push on "flywheel".
+- D k3, 63: `Print` P05, tag KIRKLAND SIGNATURE, COSTCO'S OWN BRAND (red underline on "controls"); the small wheel
+  with one more red turn drawn round it (`items.Arc` + arrowhead): ONE MORE TURN; QUALITY (white arrow up), PRICE (red
+  arrow down).
+- E k4, 64-65 (the risks: white line, grey, darker light, a dashed cordon on the floor, white tag WHAT COULD GO WRONG):
+  100 cards drop out one by one in random order (IF RENEWALS STOP); the half ring `≈ 51%` turns from solid red to a
+  breathing dashed red, white tag AT STAKE. Re-dressed for line 65 (`t_sw = E(64) - 0.05`): a `Cart`, two grey-banded
+  cards RIVAL CLUB and ONLINE · BULK DELIVERY slide in from the sides (`items.Shift`), two arrows, SAME SHOPPERS.
+- F k5, 66-69: a gauge (grey rail with ticks), the `$65` sign (GOLD STAR · US, SINCE SEPT 1, 2024) at its level, a
+  white arrow pushing up to a dashed line THE LIMIT?; line 67: a grey sign `$??` (A BIGGER RISE) rises past the line,
+  red tag TOO FAR?. Line 68, right half: a rail of years 2017-2025 with two dots JUNE 2017 and SEPT 2024, `+$5` GOLD
+  STAR, a bracket NO INCREASE IN BETWEEN. Line 69 re-dresses the station (`t_end = L(69) - 0.25`): the card alone
+  (w 1480) and a huge `?` ringed in red pen. Chapter 6 opens on the card.
+
+Changed from LAYOUT.md, and why: ch4 A puts the newest year on top (the row under the number fills first; with 2026 at
+the bottom line 39 left the middle of the frame empty); ch4 B shows PAID FIRST as a tag + arrow + cart instead of a
+flow (the cards stay where they are); ch4 C's second measure is a small grid, not a bar; ch4 D uses the member row of A
+and a funnel instead of "half the cards of a grid"; ch4 F's ring sits on a 12-month rail, and line 53 got its own
+re-dressed set (card, LOW PRICES, wheel) as the hand-off; ch5 B drops the supermarket rack when the pallet grows (room);
+ch5 C uses one photo (P07; P02 was the chapter 1 teaser) and a falling line instead of a price that drops (no price
+is in the old spec); ch5 E re-dresses in place instead of fitting both risks side by side (bigger objects); ch5 F's
+ruler is a vertical gauge and the two increases are a horizontal rail in the right half. The script's `typed`
+"KNOWN A YEAR AHEAD" became DAY 1: FEE PAID / 12 MONTHS (the narrator says "a year in advance"); "ITEMS PER
+WAREHOUSE" became ITEMS IN ONE WAREHOUSE (rule 4). No fact was added: every figure is from `facts.py`; the only
+derived label is NO INCREASE IN BETWEEN (the old spec: "Previous increase: June 2017").
+
+For the next writer (chapter 6, finale, review):
+- New in `items.py` (docstring updated): `Cards` (mini cards; float ranges, states member / paid / exec / plain / out,
+  `order=` for a shuffled sweep, `edge_x(v)`), `Quad`, `Wheel` (`spin=[(t, deg_per_s), ...]`, `labels=False` = the
+  small wheel mark; a stage with `t` in the far future stays unlit), `Shelf` (`box(level, i)`), `Arc` (dashed /
+  breathing ring segment), `Shift` (slides any item: `add(Shift(item, a=(dx, dy), b=(0, 0), t0=.., dur=..))`; give the
+  child its `t_out` BEFORE wrapping it). Chapter 6 can reuse `Cards(6 x 6)` for the 36 rolls (state "plain") and the
+  gauge / rail idiom of ch5 F for the spending ruler; the finale can put a small `Wheel` or a `Cards` row nowhere: at
+  zoom 0.062 only type of 1100+ px reads.
+- The mini wheels of ch4 F, ch5 C and ch5 D keep turning for ever (cheap); they are specks in the final pull-back.
+- `kit.Donut` cannot change style mid-way: for the ring that goes dashed use three `Arc`s (ch5 E).
+- A dark (Executive) card reads on the black floor because of its red band and pale edge; do not use it smaller than
+  about 600 wide without them. `Cards` state "exec" has a pale edge for the same reason.
+- `PriceTag(band=G3, big_rgb=(96, 92, 88))` = an old / hypothetical sign (grey band, grey price).
+- A station that pushes in left or right of the aisle centre: keep the frame's edge inside x = aisle +/- 2450 (racks).
+  ch5 F's gauge frame (centre X - 560, zoom x 1.12) is at that limit.
+- Re-dressing in place in a DOWN or UP aisle works as in chapter 1 F: old set `t_out = t_sw`, new set from
+  `t_sw + 0.3`; when the next line's first word is its first hit (ch5 E "Rival"), let the old set go 0.4 s before the
+  line ends and slide the new item in from outside the frame.
+- Review points left open: the head tag WHAT COULD GO WRONG sits 80-150 px under the frame top in pushed-in frames
+  (fine at 1080p, hidden by the probe tile's label); ch4 B line 41 leaves the right third of the frame empty for 7 s
+  (the cards and signs fill the left two thirds; the pull-back for line 42 fills it).
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | State |
@@ -127,8 +215,8 @@ For the next writer:
 | 1 The two-cent store | `chapters/ch01.py` | 1-17 | 0.40 | 71.65 | 71 s | BUILT |
 | 2 A fee to get in | `chapters/ch02.py` | 18-27 | 72.95 | 114.91 | 42 s | BUILT |
 | 3 Prices on purpose | `chapters/ch03.py` | 28-38 | 116.21 | 167.90 | 52 s | BUILT |
-| 4 The membership machine | `chapters/ch04.py` | 39-53 | 169.20 | 238.07 | 69 s | to build |
-| 5 The flywheel (64-69: the risks) | `chapters/ch05.py` | 54-69 | 239.37 | 306.81 | 67 s | to build |
+| 4 The membership machine | `chapters/ch04.py` | 39-53 | 169.20 | 238.07 | 69 s | BUILT |
+| 5 The flywheel (64-69: the risks) | `chapters/ch05.py` | 54-69 | 239.37 | 306.81 | 67 s | BUILT |
 | 6 Is the card worth it? | `chapters/ch06.py` | 70-83 | 308.11 | 374.85 | 67 s | to build |
 | Finale | `chapters/finale.py` | 84-85 | 375.55 | 387.85 | 12.3 s | to build (a plain pull-back stands in) |
 
@@ -185,8 +273,8 @@ Rules:
 `MemberCard` (the recurring card; `dark=True` for Executive; `.h`, `.at(fx, fy)`), `Receipt` (prints row by row;
 `row_y(i)`, `value_x`), `Boxes` (cartons on a pallet, the last cut to its fraction; `t_lift=` takes the stack away
 and leaves ghosts; `top_y`, `box_xy(i)`), `PriceTag` (white sign: band, huge price, small line), `Cart`, `FloorPlan`
-(the board itself), stage 2's `Cartons`, `Loop`, `QuoteSlip`, `Sketch` (+ `warehouse()`, `door()`), and, copied from
-L018: `Rule`, `Arrow`, `Block`, `Panel`, `Slip`, `Trail`, `Ping`.
+(the board itself), stage 2's `Cartons`, `Loop`, `QuoteSlip`, `Sketch` (+ `warehouse()`, `door()`), stage 3's `Cards`,
+`Quad`, `Wheel`, `Shelf`, `Arc`, `Shift`, and, copied from L018: `Rule`, `Arrow`, `Block`, `Panel`, `Slip`, `Trail`, `Ping`.
 `PAPER`, `PAPER_INK`, `PAPER_MUTE` = colours for anything drawn on white paper.
 More in `films/L018_airlines/items.py` to copy when needed (`StackBar`, `Units`, `CentGrid`, `Balance`, `Sketch`).
 
@@ -274,12 +362,14 @@ the chapter before. Do not edit scene files while a render runs (the workers imp
 - [x] `chapters/ch02.py` (lines 18-27): the aisle as a timeline; P06 tagged ARCHIVE PHOTO; 939 dots; probe + strips + sheet
 - [x] `chapters/ch03.py` (lines 28-38): markup bars with REPORTED; the 10-K phrase on a `QuoteSlip` (R1); `2¢` paid off;
       720p draft of chapters 2-3
-- [ ] `chapters/ch04.py` (lines 39-53): cards, renewals grid, re-priced tags; probe + strips + sheet + 720p draft
-- [ ] `chapters/ch05.py` (lines 54-69): the flywheel item, shelves (no supermarket number), risks
-- [ ] `chapters/ch06.py` (lines 70-83): EXAMPLE on every sum; right third calm from line 82 (end screen)
+- [x] `chapters/ch04.py` (lines 39-53): mini cards, renewals grid, funnel, re-priced signs; probe + strips + sheet + 720p draft
+- [x] `chapters/ch05.py` (lines 54-69): the turning `Wheel`, racks (no supermarket number), the risks (cooler); 720p draft of chapters 4-5
+- [ ] `chapters/ch06.py` (lines 70-83): EXAMPLE on every sum; right third calm from line 82 (end screen); it opens on the card
+      (ch5 F ends on the card and a `?`); P08 (carts) is still unused
 - [ ] `chapters/finale.py` (lines 84-85): the floor plan, the red cart path, the end label; `film.fade_out = 0.7`
 - [ ] Sound: decide the film's ONE `boom` (suggested: the `2¢` of line 38 or the 51 % of line 14; none placed yet);
-      a quiet `riser` into chapters 2-6; check cue density (`render.py --cues`)
+      a quiet `riser` into chapters 2-6 (and under the wheel's spin-up, 251.5 s); check cue density (`render.py --cues`:
+      225 cues with chapters 1-5 built)
 - [ ] Continuity pass over every chapter boundary (U-turns) and the whole-board pull-back
 - [ ] `tools/film_build.sh films/L019_costco final` (about 50 min on this 4-CPU machine; background), then look at
       30+ frames (`out/contact_sheet_final.jpg`)

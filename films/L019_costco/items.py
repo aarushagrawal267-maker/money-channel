@@ -19,6 +19,18 @@ Written for this film (warehouse pictograms, white paper on a charcoal floor, on
                 each line's centre and width for PenMark("highlight"). A typeset quote, not a facsimile of a page
     Sketch      (copied from L018) a line drawing that draws itself; stroke lists: warehouse(x, base, w) (a plain
                 shed with a roller door and an entrance; .door = the entrance), door(x, y, w, h)
+    Cards       (stage 3) a row or grid of MINI membership cards, counted (n may be fractional: 21.03 cards); `steps`
+                repaint ranges on cue with a state: member (white, red band), paid (red), exec (dark), plain, out
+                (back to a dashed outline). Members per year, 92 of 100 renewing, half going Executive, renewals lost
+    Quad        (stage 3) a flat translucent four-cornered area that wipes on: the funnel from part of one bar to
+                part of another (half the members -> three quarters of the sales)
+    Wheel       (stage 3) the FLYWHEEL: a heavy rim, spokes and hub that really turn (speed keys), and fixed stages
+                round it that light on their cues, each joined to the next by an arc with an arrowhead on the rim.
+                Small and unlabelled (labels=False) it is the recurring wheel mark of chapters 4-5
+    Shelf       (stage 3) a steel rack from the front in line: uprights, shelves, cartons popping on (a few big ones,
+                or crowded with tiny ones).  box(level, i)
+    Arc         (stage 3) an arc of a ring that draws on, solid or dashed (a share ring 'at stake')
+    Shift       (stage 3) slides any other item from one offset to another (a card closing in, a price sign pushed up)
 
 Copied unchanged from films/L018_airlines/items.py (reusable, look-aware):
     Rule        a straight (optionally dashed) line that draws on: ceilings, brackets, axes, lens guides
@@ -989,3 +1001,423 @@ class QuoteSlip(Item):
             ss = min(sz * 0.36, kit.fit(res, self.source, W - 2 * self.pad, "cond", 0.07))
             draw_text(c, res, self.source, lx, yb, ss, "cond", PAPER_MUTE, a, 0.07, "left")
         c.restore()
+
+
+# ====================================================================== added by stage 3 (chapters 4-5)
+
+class Cards(Item):
+    """Mini membership cards in a grid, filled row by row from the top left: people you can count. n may be
+    fractional (21.03 = 21 cards and 3 % of another: the last card is cut to its fraction). Dashed outlines from
+    t_in; `steps` repaint ranges on cue, in order (a later step lies over an earlier one):
+        steps=[dict(a=0, b=100, state="member", t=.., dur=0.6), dict(a=0, b=92.3, state="paid", t=.., dur=1.2),
+               dict(a=92.3, b=100, state="out", t=..)]
+    a, b = card units (floats: half a card can change). A step sweeps its range over `dur`.  States: "member" (white
+    card, accent band), "paid" (accent card), "exec" (dark card, accent band, pale edge), "plain" (white, grey band),
+    "out" (whatever was there fades back to the dashed outline).
+    Cards(x, y, n, cols, t_in, steps=(), w=150, gap=20, order=None)     (x, y) = centre of the grid; card height w / 1.586.
+    order = a list of card indices: the sequence in which sweeps visit the cards (e.g. a shuffled one: they drop out
+    at random).  xy(k), span(a, b) = (l, t, r, b) round cards a..b-1, edge_x(v) = x at v cards along a single row; .w, .h"""
+    z = 18
+
+    def __init__(self, x, y, n, cols, t_in, steps=(), w=150, gap=20, order=None, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.n, self.cols, self.cw, self.ch, self.gap = x, y, n, cols, w, w / 1.586, gap
+        self.count = int(math.ceil(n - 1e-9))
+        self.rows = (self.count + cols - 1) // cols
+        self.steps = [dict(s) for s in steps]
+        self.w, self.h = cols * (w + gap) - gap, self.rows * (self.ch + gap) - gap
+        order = list(order) if order is not None else list(range(self.count))
+        self.rank = {k: i for i, k in enumerate(order)}
+
+    def xy(self, k):
+        row, col = divmod(k, self.cols)
+        return (self.x - self.w / 2 + col * (self.cw + self.gap) + self.cw / 2, self.y - self.h / 2 + row * (self.ch + self.gap) + self.ch / 2)
+
+    def span(self, a, b):
+        pts = [self.xy(k) for k in range(a, b)]
+        return (min(p[0] for p in pts) - self.cw / 2, min(p[1] for p in pts) - self.ch / 2,
+                max(p[0] for p in pts) + self.cw / 2, max(p[1] for p in pts) + self.ch / 2)
+
+    def edge_x(self, v):
+        k = int(v)
+        return self.x - self.w / 2 + k * (self.cw + self.gap) + (v - k) * self.cw
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 250, self.y - self.h / 2 - 250, self.x + self.w / 2 + 250, self.y + self.h / 2 + 250)
+
+    def cues(self):
+        return [("shimmer", s["t"], 0.35, {}) for s in self.steps if s.get("sfx", True)] if self.sfx else []
+
+    def _card(self, c, rect, state, a):
+        W, H = rect.width(), rect.height()
+        rr = skia.RRect.MakeRectXY(rect, H * 0.11, H * 0.11)
+        acc = self.st.accent
+        body, band, row, edge = {"member": (PAPER, acc, (176, 172, 164), None),
+                                 "paid": (acc, kit.shade_of(acc, 0.62), (255, 255, 255), None),
+                                 "exec": ((46, 46, 52), acc, (120, 120, 128), (176, 176, 184)),
+                                 "plain": (PAPER, (150, 150, 156), (176, 172, 164), None)}[state]
+        c.drawRRect(rr, paint(body, a))
+        c.save(); c.clipRRect(rr, True)
+        c.drawRect(skia.Rect.MakeXYWH(rect.left(), rect.top(), W, H * 0.3), paint(band, a))
+        c.drawRect(skia.Rect.MakeXYWH(rect.left() + W * 0.12, rect.top() + H * 0.46, W * 0.2, H * 0.36), paint(row, 0.55 * a))
+        for j, fr in enumerate((0.46, 0.34)):
+            c.drawRect(skia.Rect.MakeXYWH(rect.left() + W * 0.4, rect.top() + H * (0.5 + 0.2 * j), W * fr, H * 0.1), paint(row, 0.6 * a))
+        c.restore()
+        if edge is not None:
+            c.drawRRect(rr, paint(edge, 0.9 * a, stroke=max(4.0, H * 0.05)))
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t_in:
+            return
+        st = self.st
+        for k in range(self.count):
+            x, y = self.xy(k)
+            rect = skia.Rect.MakeXYWH(x - self.cw / 2, y - self.ch / 2, self.cw, self.ch)
+            end = min(1.0, self.n - k)                                          # the last card may be cut
+            layers = []
+            for s in self.steps:
+                lo, hi = max(s["a"], k), min(s["b"], k + 1)
+                if hi - lo <= 1e-6:
+                    continue
+                pos = clamp((self.rank.get(k, k) - s["a"]) / max(1e-6, s["b"] - s["a"]))
+                u = ramp(t, s["t"] + s.get("dur", 0.5) * pos, s.get("fade", 0.22))
+                if u > 0:
+                    layers.append((lo - k, hi - k, s["state"], u))
+            cuts = sorted({0.0, end} | {v for l in layers for v in l[:2] if v < end})
+            oa = a * ramp(t, self.t_in + 0.004 * k, 0.25)
+            c.save(); c.clipRect(skia.Rect.MakeXYWH(rect.left() - 8, rect.top() - 8, self.cw * end + (16 if end >= 1 else 8), self.ch + 16))
+            solid = 0.0
+            for f0, f1 in zip(cuts, cuts[1:]):
+                stack = []                                                      # [state, alpha] bottom to top for this slice
+                for lo, hi, state, u in layers:
+                    if lo <= f0 + 1e-9 and hi >= f1 - 1e-9:
+                        if state == "out":
+                            stack = [[s_, a_ * (1 - u)] for s_, a_ in stack]
+                        else:
+                            stack.append([state, u])
+                if not stack:
+                    continue
+                c.save(); c.clipRect(skia.Rect.MakeLTRB(rect.left() + self.cw * f0, rect.top() - 8, rect.left() + self.cw * f1, rect.bottom() + 8))
+                cover = 0.0
+                for state, al in stack:
+                    if al > 0.01:
+                        self._card(c, rect, state, a * al)
+                        cover = max(cover, al)
+                c.restore()
+                solid += cover * (f1 - f0) / max(end, 1e-6)
+            if solid < 0.98 and oa > 0:                                         # the dashed outline shows wherever no card is
+                dp = paint(st.mute, 0.6 * oa * (1 - solid), stroke=6)
+                dp.setPathEffect(skia.DashPathEffect.Make([20, 15], 0))
+                c.drawRRect(skia.RRect.MakeRectXY(rect, self.ch * 0.11, self.ch * 0.11), dp)
+            c.restore()
+
+
+class Quad(Item):
+    """A flat translucent area with four corners that wipes on from its first edge to its last: the funnel between a
+    part of one bar and a part of another.  Quad([(x, y) top left, top right, bottom right, bottom left], t_in, dur=0.7,
+    rgb=None, alpha=0.2, edge=10)   edge = width of the two side lines (0 = none)."""
+    z = 16
+
+    def __init__(self, pts, t_in, dur=0.7, rgb=None, alpha=0.2, edge=10, t_out=None, z=None, sfx=False, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.pts, self.dur, self.alpha, self.edge = [tuple(p) for p in pts], dur, alpha, edge
+        self.rgb = rgb if rgb is not None else self.st.ink
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def cues(self):
+        return [("whoosh", self.t_in, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        (ax, ay), (bx, by), (cx, cy), (dx, dy) = self.pts
+        ex, ey = ax + (dx - ax) * u, ay + (dy - ay) * u                         # the left edge, as far as it has come
+        fx, fy = bx + (cx - bx) * u, by + (cy - by) * u
+        p = skia.Path(); p.moveTo(ax, ay); p.lineTo(bx, by); p.lineTo(fx, fy); p.lineTo(ex, ey); p.close()
+        c.drawPath(p, paint(self.rgb, self.alpha * a))
+        if self.edge:
+            lp = paint(self.rgb, 0.75 * a, stroke=self.edge)
+            c.drawLine(ax, ay, ex, ey, lp); c.drawLine(bx, by, fx, fy, lp)
+
+
+class Wheel(Item):
+    """The flywheel. A heavy rim with bolts, spokes and a hub that REALLY turn (the turning is the point), and around
+    it fixed STAGES, clockwise from 12 o'clock: each stage lights on its cue (a disc on the rim and its label outside
+    the rim), and the piece of rim to the next stage turns to the accent colour with an arrowhead (`t_arc`, default:
+    0.35 s before the next stage lights; the last stage's arc leads back to the first).
+        Wheel(x, y, r, stages=[dict(label="LOW PRICES", t=.., t_arc=..), ...], t_in=.., spin=[(t, deg_per_s), ...],
+              size=160, width=None, labels=True)
+    spin = speed keys (degrees per second, clockwise): linear between keys, the first held before, the last after.
+    width = rim thickness (default 0.17 r).  labels=False: no type (a small wheel mark).  stop_xy(k) = a stage's
+    place on the rim;  label_y(k) = its label's baseline."""
+    z = 22
+
+    def __init__(self, x, y, r, stages=(), t_in=0.0, spin=((0.0, 20.0),), size=160, width=None, labels=True, spokes=6, rgb=None, ink=None,
+                 t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.size, self.labels, self.nsp = x, y, r, size, labels, spokes
+        self.wd = width or r * 0.17
+        self.stages = [dict(s) for s in stages]
+        self.rgb = rgb if rgb is not None else self.st.accent
+        self.ink = ink if ink is not None else self.st.ink
+        n = len(self.stages)
+        for k, s in enumerate(self.stages):
+            if "t_arc" not in s and n > 1:
+                s["t_arc"] = self.stages[(k + 1) % n]["t"] - 0.35
+        self.spin = sorted((float(a), float(b)) for a, b in spin)
+        self.cum = [0.0]
+        for (t0, w0), (t1, w1) in zip(self.spin, self.spin[1:]):
+            self.cum.append(self.cum[-1] + (w0 + w1) / 2 * (t1 - t0))
+
+    def angle(self, t):
+        """(degrees turned, speed) at time t."""
+        sp = self.spin
+        if t <= sp[0][0]:
+            return sp[0][1] * (t - sp[0][0]), sp[0][1]
+        for i, ((t0, w0), (t1, w1)) in enumerate(zip(sp, sp[1:])):
+            if t <= t1:
+                d = t - t0; k = (w1 - w0) / max(1e-6, t1 - t0)
+                return self.cum[i] + w0 * d + 0.5 * k * d * d, w0 + k * d
+        return self.cum[-1] + sp[-1][1] * (t - sp[-1][0]), sp[-1][1]
+
+    def stop_xy(self, k):
+        th = math.radians(-90 + k * 360.0 / max(1, len(self.stages)))
+        return self.x + math.cos(th) * self.r, self.y + math.sin(th) * self.r
+
+    def label_y(self, k):
+        th = math.radians(-90 + k * 360.0 / max(1, len(self.stages)))
+        s = math.sin(th)
+        if s < -0.5:
+            return self.y - self.r - self.wd * 0.5 - self.size * 0.5
+        if s > 0.5:
+            return self.y + self.r + self.wd * 0.5 + self.size * 1.08
+        return self.y + math.sin(th) * self.r + self.size * 0.36
+
+    def bounds(self, res):
+        R = self.r + self.wd + (self.size * 7 if self.labels else 0) + 250
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        out = [("pop", s["t"], 0.5, {}) for s in self.stages if self.labels]
+        for (t0, w0), (t1, w1) in zip(self.spin, self.spin[1:]):
+            if w1 - w0 >= 150:
+                out.append(("whoosh", t0, 0.4, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        x, y, r, wd, n = self.x, self.y, self.r, self.wd, len(self.stages)
+        ang, speed = self.angle(t)
+        grow = 0.9 + 0.1 * ease_out_back(ramp(t, self.t_in, 0.5), 1.2)
+        c.save(); c.translate(x, y); c.scale(grow, grow)
+        c.drawCircle(wd * 0.12, wd * 0.3, r, paint((0, 0, 0), 0.5 * a, stroke=wd * 1.1, blur=wd * 0.5))             # shadow on the floor
+        steel, pale = (88, 88, 96), (176, 176, 184)
+        # ---- the part that turns: spokes, hub, the bolts on the rim
+        c.save(); c.rotate(ang)
+        blur = clamp((abs(speed) - 110) / 260)                                  # fast: the spokes smear
+        for j in range(self.nsp):
+            c.save(); c.rotate(j * 360.0 / self.nsp)
+            if blur > 0:
+                for q in range(1, 5):
+                    c.save(); c.rotate(-q * speed * 0.011)
+                    c.drawLine(r * 0.2, 0, r - wd * 0.55, 0, paint(pale, 0.16 * a * blur * (1 - q / 5), stroke=wd * 0.3))
+                    c.restore()
+            sp = paint(pale, a * (1 - 0.35 * blur), stroke=wd * 0.3); sp.setStrokeCap(skia.Paint.kButt_Cap)
+            c.drawLine(r * 0.14, 0, r - wd * 0.5, 0, sp)
+            c.restore()
+        c.restore()
+        c.drawCircle(0, 0, r, paint(steel, a, stroke=wd))                        # the rim
+        c.drawCircle(0, 0, r + wd / 2, paint(pale, 0.8 * a, stroke=max(5.0, wd * 0.07)))
+        c.drawCircle(0, 0, r - wd / 2, paint(pale, 0.55 * a, stroke=max(4.0, wd * 0.05)))
+        c.save(); c.rotate(ang)
+        nb = self.nsp * 2
+        for j in range(nb):
+            th = math.radians(j * 360.0 / nb + 15)
+            c.drawCircle(math.cos(th) * r, math.sin(th) * r, wd * 0.11, paint((30, 30, 34), 0.9 * a))
+        wp = paint(self.ink, 0.95 * a, stroke=wd * 0.5); wp.setStrokeCap(skia.Paint.kButt_Cap)           # one white mark: the turning reads
+        oval_in = skia.Rect.MakeLTRB(-r + wd * 0.02, -r + wd * 0.02, r - wd * 0.02, r - wd * 0.02)
+        c.drawArc(oval_in, -4 - 22 * blur, 8 + 22 * blur, False, wp)
+        c.drawCircle(0, 0, r * 0.17, paint(pale, a)); c.drawCircle(0, 0, r * 0.17, paint((30, 30, 34), 0.5 * a, stroke=max(4.0, wd * 0.06)))
+        c.drawCircle(0, 0, r * 0.06, paint((30, 30, 34), a))
+        c.restore()
+        # ---- the fixed stages: arcs on the rim, discs, labels
+        oval = skia.Rect.MakeLTRB(-r, -r, r, r)
+        step = 360.0 / max(1, n)
+        gap = math.degrees(math.asin(min(0.9, wd * 0.95 / r)))
+        for k, s in enumerate(self.stages):
+            a0 = -90 + k * step
+            if n > 1:
+                u = ease_in_out(ramp(t, s["t_arc"], 0.5))
+                if u > 0:
+                    sweep = (step - 2 * gap) * u
+                    c.drawArc(oval, a0 + gap, sweep, False, paint(self.rgb, 0.22 * a * self.st.glow, stroke=wd * 1.3, blur=wd * 0.5))
+                    ap = paint(self.rgb, a, stroke=wd * 0.56); ap.setStrokeCap(skia.Paint.kButt_Cap)
+                    c.drawArc(oval, a0 + gap, sweep, False, ap)
+                    th = math.radians(a0 + gap + sweep)
+                    hx, hy = math.cos(th) * r, math.sin(th) * r
+                    hd = wd * 0.8 * clamp(u * 3)
+                    p = skia.Path()
+                    for da in (0.0, 2.35, -2.35):
+                        q = (hx + math.cos(th + math.pi / 2 + da) * hd, hy + math.sin(th + math.pi / 2 + da) * hd)
+                        (p.moveTo if da == 0.0 else p.lineTo)(*q)
+                    p.close(); c.drawPath(p, paint(self.rgb, a))
+            th = math.radians(a0)
+            dx, dy = math.cos(th) * r, math.sin(th) * r
+            su = ramp(t, s["t"], 0.28)
+            c.drawCircle(dx, dy, wd * 0.62, paint((30, 30, 34), a)); c.drawCircle(dx, dy, wd * 0.62, paint(pale, 0.7 * a, stroke=max(5.0, wd * 0.08)))
+            if su > 0:
+                pulse = 1 - ease_out_cubic(ramp(t, s["t"], 0.7))
+                c.drawCircle(dx, dy, wd * (0.62 + 1.4 * (1 - pulse)), paint(self.ink, 0.5 * a * pulse, stroke=wd * 0.12))
+                c.drawCircle(dx, dy, wd * 0.62 * ease_out_back(su), paint(self.ink, a))
+            if self.labels and s.get("label") and su > 0:
+                cs, sn = math.cos(th), math.sin(th)
+                if abs(sn) > 0.5:
+                    lx, al = dx, "center"
+                else:
+                    lx, al = dx + (wd * 0.5 + self.size * 0.55) * (1 if cs > 0 else -1), ("left" if cs > 0 else "right")
+                kit.put(c, res, s["label"], lx, self.label_y(k) - y, self.size, self.ink, a * su, "cond", 0.05, al, None, self.st.shadow)
+        c.restore()
+
+
+class Shelf(Item):
+    """A steel rack seen from the front, in line: two uprights, `levels` shelves and cartons standing on each, popping
+    on from the left. A few big cartons (per=3) or crowded with tiny ones (per=14, rows=3): range, not a count.
+    Shelf(x, y, w, h, t_in, levels=3, per=3, rows=1, dur=0.8, rgb=None, mix=None, seed=4)
+    (x, y) = centre. mix = colours to pick the cartons from at random (default: all rgb).  box(level, i, row=0) =
+    (l, t, r, b) of a carton (level 0 = the top shelf, row 0 = standing on the shelf)."""
+    z = 18
+
+    def __init__(self, x, y, w, h, t_in, levels=3, per=3, rows=1, dur=0.8, rgb=None, mix=None, seed=4, line=12, t_out=None, z=None, sfx=True,
+                 **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.w, self.h, self.levels, self.per, self.rows, self.dur, self.line = x, y, w, h, levels, per, rows, dur, line
+        self.rgb = rgb if rgb is not None else self.st.ink
+        rng = np.random.default_rng(seed)
+        mix = list(mix) if mix else [self.rgb]
+        self.cols = [[[mix[int(rng.integers(len(mix)))] for _ in range(per)] for _ in range(rows)] for _ in range(levels)]
+        self.lh = h / levels
+        pad = w * 0.045
+        self.gap = max(8.0, (w - 2 * pad) / per * 0.09)
+        self.bw = (w - 2 * pad - (per - 1) * self.gap) / per
+        self.bh = (self.lh * 0.8 - (rows - 1) * self.gap * 0.5) / rows
+        self.pad = pad
+
+    def box(self, level, i, row=0):
+        l = self.x - self.w / 2 + self.pad + i * (self.bw + self.gap)
+        b = self.y - self.h / 2 + (level + 1) * self.lh - self.line - row * (self.bh + self.gap * 0.5)
+        return l, b - self.bh, l + self.bw, b
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 250, self.y - self.h / 2 - 250, self.x + self.w / 2 + 250, self.y + self.h / 2 + 300)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.4, {}), ("pop", self.t_in + 0.25, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ease_out_cubic(ramp(t, self.t_in, 0.5))
+        if a <= 0 or u <= 0:
+            return
+        l, r, top, bot = self.x - self.w / 2, self.x + self.w / 2, self.y - self.h / 2, self.y + self.h / 2
+        lp = paint(self.st.mute, a, stroke=self.line); lp.setStrokeCap(skia.Paint.kSquare_Cap)
+        for xx in (l, r):
+            c.drawLine(xx, bot + 40, xx, bot + 40 - (bot + 40 - top) * u, lp)
+        for k in range(self.levels):
+            yy = top + (k + 1) * self.lh
+            c.drawLine(l, yy, l + (r - l) * u, yy, lp)
+        total = self.levels * self.rows * self.per
+        idx = 0
+        for k in range(self.levels):
+            for row in range(self.rows):
+                for i in range(self.per):
+                    bu = ramp(t, self.t_in + 0.2 + self.dur * idx / total, 0.22)
+                    idx += 1
+                    if bu <= 0:
+                        continue
+                    bl, bt, br, bb = self.box(k, i, row)
+                    rgb = self.cols[k][row][i]
+                    drop = (1 - ease_out_back(bu, 1.2)) * self.bh * 0.35
+                    rect = skia.Rect.MakeLTRB(bl, bt - drop, br, bb - drop)
+                    rad = min(12.0, self.bw * 0.08)
+                    c.drawRRect(skia.RRect.MakeRectXY(rect, rad, rad), paint(rgb, a * clamp(bu * 2)))
+                    c.drawRect(skia.Rect.MakeXYWH((bl + br) / 2 - self.bw * 0.07, rect.top(), self.bw * 0.14, self.bh), paint(kit.shade_of(rgb, 0.72), 0.8 * a * clamp(bu * 2)))
+                    c.drawRect(skia.Rect.MakeXYWH(bl, rect.bottom() - self.bh * 0.1, self.bw, self.bh * 0.1), paint((0, 0, 0), 0.14 * a * clamp(bu * 2)))
+
+
+class Arc(Item):
+    """An arc of a ring that draws on clockwise: Arc(x, y, r, a0, sweep, t_in, dur=0.6, width=60, rgb=None, dash=None)
+    a0 in degrees (-90 = 12 o'clock), sweep in degrees. dash=(on, off) = a dashed arc (a share that is not safe).
+    pulse=True lets a dashed arc breathe."""
+    z = 21
+
+    def __init__(self, x, y, r, a0, sweep, t_in, dur=0.6, width=60, rgb=None, dash=None, pulse=False, alpha=1.0, t_out=None, z=None, sfx=False,
+                 **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.a0, self.sweep, self.dur, self.wd, self.dash, self.pulse, self.alpha = x, y, r, a0, sweep, dur, width, dash, pulse, alpha
+        self.rgb = rgb if rgb is not None else self.st.accent
+
+    def bounds(self, res):
+        R = self.r + self.wd + 200
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        return [("whoosh", self.t_in, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t) * self.alpha
+        if u <= 0 or a <= 0:
+            return
+        if self.pulse:
+            a *= 0.72 + 0.28 * math.sin((t - self.t_in) * 5.0)
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kButt_Cap)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawArc(skia.Rect.MakeLTRB(self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r), self.a0, self.sweep * u, False, p)
+
+
+class Shift(Item):
+    """Slides another item: it is drawn moved by `a` = (dx, dy) until t0, then travels to `b` over `dur` and stays
+    there.  add(Shift(MemberCard(...), a=(-1400, 0), b=(0, 0), t0=.., dur=0.8))   (add the Shift, not the child).
+    The child keeps its own t_in / t_out, z and sounds."""
+
+    def __init__(self, child, a=(0, 0), b=(0, 0), t0=0.0, dur=0.8, ease=ease_out_cubic):
+        super().__init__(child.t_in, child.t_out, child.z, child.sfx)
+        self.child, self.a, self.b, self.t0, self.dur, self.ease = child, a, b, t0, dur, ease
+
+    def offset(self, t):
+        u = self.ease(ramp(t, self.t0, self.dur))
+        return self.a[0] + (self.b[0] - self.a[0]) * u, self.a[1] + (self.b[1] - self.a[1]) * u
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def bounds(self, res):
+        bb = self.child.bounds(res)
+        if bb is None:
+            return None
+        xs = (self.a[0], self.b[0]); ys = (self.a[1], self.b[1])
+        return skia.Rect.MakeLTRB(bb.left() + min(xs), bb.top() + min(ys), bb.right() + max(xs), bb.bottom() + max(ys))
+
+    def cues(self):
+        return self.child.cues() if self.sfx else []
+
+    def shakes(self):
+        return self.child.shakes()
+
+    def draw(self, c, res, t):
+        dx, dy = self.offset(t)
+        c.save(); c.translate(dx, dy); self.child.draw(c, res, t); c.restore()
