@@ -45,3 +45,12 @@
   The 5-hour usage limit stops agents about once per window (a long film ~1.5M tokens, a Short ~0.4M): when an
   agent fails with a rate-limit error its files are intact; check `out/` before resuming (L019's final render had
   finished and only the review was missing).
+- 16 Dec, ~22:20 UTC (owner orders): (1) "stop making videos, just upload what is made; after the stock is over,
+  make new videos" -> no new films until the scheduled stock is nearly used up (last slot Sat 19 Dec 22:30 IST).
+  `films/088_tata_nano` is paused (script + Kokoro voice, no scene): rebuild its voice with the natural narrator
+  before building it. (2) Thumbnails changed: every film's thumbnail is now its own hook frame
+  (`tools/film_thumb.py`, called by `tools/film_spec.py`); all 13 uploaded films got new thumbnails. (3) "Use a
+  human voice": the narrator is now Chatterbox (`films/_kit/voice.json`, venv /home/user/tts-venv, setup.sh
+  installs it; `tools/chatterbox_film.py` checks every line with Whisper). The 10 films not yet public were
+  re-voiced, re-rendered and swapped into their slots (old copies deleted). 077, 078, L018 (already public) keep
+  the old Kokoro voice. Short re-voice + render takes ~12-14 min, a 6-min long film ~95 min.
