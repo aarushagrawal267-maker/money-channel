@@ -2036,7 +2036,10 @@
     "publish_at": "2026-12-18T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "083_dca_vs_lump",
@@ -2166,6 +2169,18 @@
     "title": "Dhirubhai Ambani: From a Job in Yemen to Reliance",
     "uploaded_at": "2026-12-16T19:59:25Z",
     "publish_at": "2026-12-18T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "L019_costco",
+    "video_id": "UWrQyuOwnYs",
+    "url": "https://youtu.be/UWrQyuOwnYs",
+    "title": "How Costco Makes Money (It's Not the Groceries)",
+    "uploaded_at": "2026-12-16T21:38:05Z",
+    "publish_at": "2026-12-18T18:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
