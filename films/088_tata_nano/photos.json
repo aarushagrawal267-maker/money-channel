@@ -1,0 +1,42 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Tata Nano in a showroom (cropped to the car's front: windscreen, headlamps, the 'nano' plate)",
+   "kind": "photo",
+   "file": "P01_tata_nano_showroom.jpg",
+   "asset": "tata_nano_showroom",
+   "credit": "Easa Shamih (iZZo) | P.h.o.t.o.g.r.a.p.h.y",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/29695407@N00/3532025750",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.17,
+    0.84,
+    0.78
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Tata Nano parked on a street in India (cropped to the car)",
+   "kind": "photo",
+   "file": "P02_tata_nano_street.jpg",
+   "asset": "tata_nano_street",
+   "credit": "MikeSense80",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/46705492@N03/4290414489",
+   "license_ok": true,
+   "crop": [
+    0.19,
+    0.2,
+    0.89,
+    0.97
+   ]
+  }
+ ],
+ "recreations": []
+}

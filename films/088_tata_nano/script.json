@@ -1,0 +1,132 @@
+{
+ "title": "Why Did the Tata Nano Fail? The ₹1 Lakh Car",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Over 200,000 people booked this car. Then it flopped. Why?",
+     "spoken": "Over two hundred thousand people booked this car. Then it flopped. Why?",
+     "hero": "frame 0: the question in huge type, the gold 203,000+ PAID BOOKINGS, the showroom photo of the car and, under it, the first stretch of road with the little car at the start line; a pen ring lands on the number, a red FLOPPED stamp slams onto the photo, a pen underline answers 'Why?'",
+     "typed": "WHY DID THE ₹1 LAKH CAR FAIL? · 203,000+ · PAID BOOKINGS, 2009 · OVER 2.03 LAKH · TATA MOTORS, MAY 4, 2009 · FLOPPED (stamp)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_launch",
+   "lines": [
+    {
+     "id": 2,
+     "text": "The Tata Nano: unveiled in 2008 at ₹1 lakh.",
+     "spoken": "The Tata Naano: unveiled in two thousand eight at one lahk rupees.",
+     "hero": "the car drives right along the road and the camera follows: a paper price tag swings down on its string and lands on the words, ₹1 LAKH",
+     "typed": "TATA NANO · UNVEILED AT AUTO EXPO, JAN 10, 2008 · (price tag) ₹1 LAKH · = ₹100,000 · BEFORE TAX AND TRANSPORT · “A PROMISE IS A PROMISE” · RATAN TATA, AT THE UNVEILING · THE TRIBUNE, JAN 11, 2008 · JAN 2008 (road sign)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "That same year, farmland protests forced Tata to move its factory to Gujarat.",
+     "spoken": "That same year, farmland protests forced Tata to move its factory to Gujaraht.",
+     "hero": "on along the road to a dark map of India: Singur is marked and struck out in red, a yellow route runs west across the country and lands on Sanand on the word",
+     "typed": "THE FACTORY MOVES · SINGUR · LEFT, OCT 2008 · SANAND · NEW PLANT · WEST BENGAL / GUJARAT / INDIA (map lettering) · TATA MOTORS BLAMED THE LAND AGITATION · TATA MOTORS, OCT 3 AND OCT 7, 2008 · OCT 2008 (road sign)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_plant",
+   "lines": [
+    {
+     "id": 4,
+     "text": "The new plant was built for 250,000 cars a year.",
+     "spoken": "The new plant was built for two hundred fifty thousand cars a year.",
+     "hero": "round the bend and down to the next row: an empty outlined column, the plant's capacity, with 250,000 landing beside its top",
+     "typed": "THE SANAND PLANT · BUILT FOR · 250,000 · CARS PER YEAR · TATA MOTORS, OCT 7, 2008",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "Sales peaked near 75,000 a year.",
+     "spoken": "Sales peaked near seventy-five thousand a year.",
+     "hero": "a yellow fill rises inside the column and stalls low down; 74,527 lands at its level, then UNDER 30% OF CAPACITY",
+     "typed": "74,527 · PEAK SALES, 2011-12 · UNDER 30% OF CAPACITY · BUSINESS TODAY, APR 11, 2018 · 2011-12 (road sign)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_label",
+   "lines": [
+    {
+     "id": 6,
+     "text": "But the bigger problem was a label: world's cheapest car.",
+     "spoken": "But the bigger problem was a label: world's cheapest car.",
+     "hero": "a whip left along the road to a black-and-white print of the car; a red stamp slams onto it on the word",
+     "typed": "THE LABEL · WORLD'S CHEAPEST (stamp) · IT STUCK",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "Ratan Tata later said it came from the public and, in his words, by ourselves.",
+     "spoken": "Ruttun Tata later said it came from the public and, in his words, by ourselves.",
+     "hero": "a typeset page (recreation) with his sentence as reported; the highlighter runs through 'by the public', then 'I am sorry to say, by ourselves' as the camera pushes in",
+     "typed": "(document) RATAN TATA, TV INTERVIEW · AS REPORTED NOV 30, 2013 · PAGE TYPESET FOR THIS FILM · WORDS AS REPORTED BY ONEINDIA AND BUSINESS STANDARD · NOV 2013 (road sign)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "He said it should have been sold as affordable, not cheap.",
+     "spoken": "He said it should have been sold as affordable, not cheap.",
+     "hero": "round the second bend to two words: AFFORDABLE lands in yellow, then a red pen strikes out CHEAP",
+     "typed": "RATAN TATA, JULY 2015 · MARKET IT AS · “AFFORDABLE” · NOT · “CHEAP” · IANS VIA BUSINESS STANDARD, BUSINESS TODAY · JULY 2015 (road sign)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_end",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Sales fell below 2,000 a year.",
+     "spoken": "Sales fell below two thousand a year.",
+     "hero": "the sales bar at its peak length shrinks to a sliver; the number runs down and 1,852 lands",
+     "typed": "NANO SALES A YEAR · 1,852 · IN 2017-18 · 74,527 AT THE PEAK, 2011-12 · BUSINESS TODAY, APR 11, 2018",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "The last Nanos were built in December 2018.",
+     "spoken": "The last Naanos were built in December twenty eighteen.",
+     "hero": "the road ends at a striped barrier and the little car stops; a red stamp, LAST BUILT, with the date in yellow",
+     "typed": "LAST BUILT (stamp) · DEC 2018 · 82 CARS THAT MONTH · NONE BUILT IN 2019 · PTI VIA BUSINESS STANDARD, JAN 6, 2020 · DEC 2018 (road sign)",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: price gets attention. Positioning decides who buys.",
+     "spoken": "The lesson: price gets attention. Positioning decides who buys.",
+     "hero": "past the barrier: two rows drawn as arrows, PRICE to ATTENTION, then POSITIONING to BUYERS in yellow",
+     "typed": "THE LESSON · PRICE → ATTENTION · POSITIONING → BUYERS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "Cheap gets headlines, not loyalty. Ask the car that...",
+     "spoken": "Cheap gets headlines, not loyalty. Ask the car that...",
+     "hero": "two last lines land, then the pull-back: the whole board, the road from the start line to the barrier, under the question; a pen ring returns to the 203,000+ (loops into line 1)",
+     "typed": "HEADLINES: YES. · LOYALTY: NO. · WHY DID THE ₹1 LAKH CAR FAIL? · SOURCES: TATA MOTORS · SIAM DATA · PTI (SEE DESCRIPTION)",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": []
+}

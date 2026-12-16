@@ -1,0 +1,56 @@
+{
+ "maps": [
+  {
+   "name": "india",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+   "object": "countries",
+   "projection": {
+    "type": "equirect",
+    "lon0": 80,
+    "lat0": 21
+   },
+   "keep": [
+    "India"
+   ],
+   "clip": [
+    67.8,
+    12.4,
+    90.6,
+    26.6
+   ],
+   "neighbors": {
+    "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+    "object": "countries",
+    "keep": [
+     "Bangladesh",
+     "Nepal",
+     "Bhutan",
+     "Pakistan"
+    ],
+    "dark": [],
+    "clip": [
+     67.8,
+     12.4,
+     90.6,
+     26.6
+    ]
+   },
+   "frame": [
+    67.8,
+    12.4,
+    90.6,
+    26.6
+   ],
+   "places": {
+    "Singur": [
+     22.81,
+     88.23
+    ],
+    "Sanand": [
+     22.99,
+     72.38
+    ]
+   }
+  }
+ ]
+}
