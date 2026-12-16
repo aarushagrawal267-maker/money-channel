@@ -1,2 +1,8 @@
 # Channel restarted from zero on 15 Dec 2026 (owner). Old schedule: pipeline/archive/schedule_until_2026-12-15.txt
 # New videos are cinematic films (films/<id>/, docs/FILM_BRIEF.md). One line per video: <id> <publish time, ISO with +05:30>
+# First films after the restart (voice: af_heart; owner had not chosen a new voice by the morning of 16 Dec)
+077_madoff                  2026-12-16T18:30:00+05:30
+078_how_banks_make_money    2026-12-16T22:30:00+05:30
+L018_airlines               2026-12-16T23:30:00+05:30
+080_credit_score            2026-12-17T06:30:00+05:30
+079_raise_vs_switch         2026-12-17T18:30:00+05:30
