@@ -283,7 +283,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "083_dca_vs_lump"
   },
   {
    "old_id": "025_emergency_fund",
@@ -309,7 +310,7 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "writing",
+   "status": "scheduled",
    "new_id": "082_buffett_after_50"
   },
   {

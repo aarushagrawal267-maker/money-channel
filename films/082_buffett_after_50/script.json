@@ -1,0 +1,144 @@
+{
+ "title": "Warren Buffett: 99% of His Fortune Came After 52",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "More than 99% of Warren Buffett's fortune came after he turned 52.",
+     "spoken": "More than ninety-nine percent of Warren Buffett's fortune came after he turned fifty-two.",
+     "hero": "frame 0: the question in huge type, the print of Buffett with his name tag and the gold 99%+ beside it (never over his face); a gold pen ring lands on the number, an underline on AFTER 52",
+     "typed": "WHEN DID BUFFETT MAKE HIS FORTUNE? · WARREN BUFFETT · 99%+ · OF HIS FORTUNE · CAME AFTER 52 · FORBES ESTIMATES: 1982 AND NOV 1, 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "He was no late starter.",
+     "spoken": "He was no late starter.",
+     "hero": "red string drops from the name tag to the first pin on his age line; the camera follows it down past a typed question",
+     "typed": "SO WHEN DID HE START?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_age_line",
+   "lines": [
+    {
+     "id": 3,
+     "text": "He bought his first stock at eleven.",
+     "spoken": "He bought his first stock at eleven.",
+     "hero": "the start of the age line: the pin, MARCH 1942, and AGE 11 landing on the word",
+     "typed": "MARCH 1942 · AGE 11 · FIRST STOCK PURCHASE · BERKSHIRE HATHAWAY 2018 LETTER · AGE 20 · 1950 · AGE 30 · 1960",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Four decades later, Forbes put his net worth at $250 million.",
+     "spoken": "Four decades later, Forbes put his net worth at two hundred and fifty million dollars.",
+     "hero": "the camera travels right along the age line (ages 20, 30, 40, 50 tick past, a green INVESTING bar grows under the line) and lands on the second pin: AGE 52, then $250 MILLION on the words",
+     "typed": "AGE 40 · 1970 · AGE 50 · 1980 · INVESTING SINCE AGE 11 · AGE 52 · 1982 · $250 MILLION · THE FIRST FORBES 400 LIST · CHAIRMAN OF · BERKSHIRE HATHAWAY",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_curve",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Smoothed out, the curve looks flat for decades, then shoots up.",
+     "spoken": "Smoothed out, the curve looks flat for decades, then shoots up.",
+     "hero": "the gold net-worth curve draws out of the age-52 pin and hugs the floor past 60 and 70 while the camera glides with it; on 'shoots' it turns vertical and the camera rides it up",
+     "typed": "SMOOTHED ILLUSTRATION · NOT HIS ACTUAL YEARLY VALUES · AGE 60 · 1990 ... AGE 90 · 2020",
+     "gap_after": 0.2
+    },
+    {
+     "id": 6,
+     "text": "November 2026, age 96: about $154 billion.",
+     "spoken": "November twenty twenty-six, age ninety-six: about one hundred and fifty-four billion.",
+     "hero": "the top of the curve: the tag, then the gold $154 BILLION landing on the words",
+     "typed": "NOV 2026 · AGE 96 · $154 · BILLION · FORBES REAL-TIME ESTIMATE, NOV 1, 2026 · NET WORTH ESTIMATES MOVE DAILY",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_math",
+   "lines": [
+    {
+     "id": 7,
+     "text": "That is like growing about 16% a year, for 44 years.",
+     "spoken": "That is like growing about sixteen percent a year, for forty-four years.",
+     "hero": "the camera drops down the curve to the pace: 16% lands on the word, then × 44 YEARS, underlined",
+     "typed": "≈16% · A YEAR · × 44 YEARS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "At that pace, money doubles roughly every five years.",
+     "spoken": "At that pace, money doubles roughly every five years.",
+     "hero": "pull back to the whole curve: nine ×2 dots pop up it one after another, crowded on the floor at first, far apart at the top",
+     "typed": "×2 (nine dots on the curve) · ×2 EVERY ~5 YEARS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "After nine doublings, the last one alone added about $77 billion.",
+     "spoken": "After nine doublings, the last one alone added about seventy-seven billion dollars.",
+     "hero": "a dashed half-way line, a gold bracket and a gold wash take the whole top half of the chart; +$77 BILLION lands on the words",
+     "typed": "9+ DOUBLINGS SINCE 1982 · HALF WAY UP: $77 BILLION · +$77 BILLION · THE FINAL DOUBLING",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "His returns were exceptional; nobody can count on them.",
+     "spoken": "His returns were exceptional; nobody can count on them.",
+     "hero": "back on the 16%: a gold pen ring on 'exceptional', a paper strip, then the red stamp on 'count'",
+     "typed": "stamp NOT A FORECAST (on a paper strip)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 11,
+     "text": "The real lesson is time: start early, and give compounding decades to work.",
+     "spoken": "The real lesson is time: start early, and give compounding decades to work.",
+     "hero": "the camera pulls back over the whole board: the green bar under the age line runs on from 52 to 96, a green ring lands on AGE 11, then the big line under the bar",
+     "typed": "FROM AGE 11 TO AGE 96",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "That is why...",
+     "spoken": "That is why...",
+     "hero": "the composed final board with the lesson label; the light returns to the 99%+ (loops into line 1)",
+     "typed": "NOT HIS RETURNS. HIS TIME. · PAST RETURNS DON'T PREDICT FUTURE RETURNS · NOT INVESTMENT ADVICE",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 032_buffett_after_50 (owner order 15 Dec 2026: no new research). Every fact, number, date and source below is copied from pipeline/specs/032_buffett_after_50.py; the arithmetic was re-run in Python on 16 Dec 2026 (and is asserted again at the top of scene.py). Nothing was added.",
+  "Born Aug 30, 1930 (Berkshire Hathaway / Forbes profile).",
+  "Forbes 400, first list, 1982: Buffett 'with a net worth of $250 million', the '52-year-old chairman' of Berkshire Hathaway (Forbes, Kate Vinton, Dec 9, 2016; Forbes 'Billionaire Streakers', Sept 28, 2022 and Oct 5, 2024; the 2022 piece puts it at '$770 million today' after inflation). Check: 1982 - 1930 = 52. On screen: AGE 52 · 1982 · $250 MILLION · THE FIRST FORBES 400 LIST · CHAIRMAN OF BERKSHIRE HATHAWAY.",
+  "Forbes real-time ranking, top 10 richest people, figures as of midnight ET Nov 1, 2026 (Forbes Argentina, Nov 2, 2026): Warren Buffett, net worth US$154 billion (No. 10). Moves daily with Berkshire's share price. Age then: 2026 - 1930 = 96 (birthday Aug 30 has passed by Nov). On screen: NOV 2026 · AGE 96 · $154 BILLION · FORBES REAL-TIME ESTIMATE, NOV 1, 2026 · NET WORTH ESTIMATES MOVE DAILY.",
+  "Berkshire Hathaway 2018 shareholder letter (Feb 23, 2019): first stock purchase on March 11, 1942, aged 11 ('$114.75 I had begun accumulating at age six'). Check: March 1942 is before his Aug birthday, 1942 - 1930 - 1 = 11. On screen: MARCH 1942 · AGE 11 · FIRST STOCK PURCHASE · BERKSHIRE HATHAWAY 2018 LETTER.",
+  "'Four decades later' (line 4): 1982 - 1942 = 40 years; the old spec asserts 'investing for over forty years' by 52 (52 - 11 = 41 > 40).",
+  "'More than 99%' (line 1, on screen 99%+): (154e9 - 250e6) / 154e9 = 99.8377% of the Nov 1, 2026 estimate came after the 1982 figure.",
+  "'About 16% a year for 44 years' (line 7): 2026 - 1982 = 44 years; 154e9 / 250e6 = 616 times; 616 ** (1/44) - 1 = 15.72% a year (on screen ≈16% · A YEAR · × 44 YEARS).",
+  "'Doubles roughly every five years' (line 8): ln 2 / ln(1 + 0.1572) = 4.75 years. The nine ×2 dots sit on the smoothed curve every 4.75 years after 1982, at $0.5B, $1B, $2B ... $128B.",
+  "'After nine doublings' (line 9, on screen 9+ DOUBLINGS SINCE 1982): log2(616) = 9.27. 'The last one alone added about $77 billion': the final doubling is from 154 / 2 = 77 to 154, a gain of $77 billion, more than all the growth before it (77 - 0.25 = 76.75). The bracket covers exactly the top half of the chart.",
+  "The curve (lines 5 to 9) is the old spec's SMOOTHED illustration, not his actual year-by-year path: a constant-growth curve between the two Forbes points, 250e6 * (1 + cagr) ** (year - 1982), which ends at $154 billion. It is labelled on screen SMOOTHED ILLUSTRATION · NOT HIS ACTUAL YEARLY VALUES. No net-worth value is drawn before 1982 (the spec has none); the green bar under the age line is years of investing, not money.",
+  "Description only (not spoken, not on screen): AP (June 30, 2025): gifts since 2006 total 'roughly $60 billion' at value when received.",
+  "Lesson (lines 10 to 12), from the old script: 'His returns were exceptional, and nobody can count on them. The real lesson is time: start early, and give compounding decades to work.' On-screen label NOT HIS RETURNS. HIS TIME. is the old spec's label; PAST RETURNS DON'T PREDICT FUTURE RETURNS · NOT INVESTMENT ADVICE is its disclaimer. No stock tip, no forecast.",
+  "Cut from the old script: the spoken 'In nineteen eighty-two, at fifty-two' (the year and age are on screen instead), 'and that late boom came from an early start' (shown by the board's order), and the spoken follow line (never spoken in films).",
+  "Photos: both reused from the old spec (assets/photos/warren_buffett_student_visit.jpg, cropped to Buffett alone; berkshire_shareholders_sign.jpg, cropped to the letter board), CC BY 2.0, credits in photos.json / credits.md.",
+  "On-screen derived labels, all from the spec's own numbers: age ticks AGE 20 · 1950 ... AGE 90 · 2020 (1930 + age); INVESTING SINCE AGE 11 and FROM AGE 11 TO AGE 96 (first stock at 11; 96 on Nov 1, 2026); HALF WAY UP: $77 BILLION (154 / 2). The typed question SO WHEN DID HE START? and the stamp NOT A FORECAST state no fact."
+ ]
+}

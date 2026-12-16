@@ -2003,5 +2003,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "082_buffett_after_50",
+    "video_id": "vfk_Vp2hrDE",
+    "url": "https://youtu.be/vfk_Vp2hrDE",
+    "title": "Warren Buffett: 99% of His Fortune Came After 52",
+    "uploaded_at": "2026-12-16T04:56:05Z",
+    "publish_at": "2026-12-18T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

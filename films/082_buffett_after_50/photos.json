@@ -1,0 +1,42 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Warren Buffett with a Fisher College of Business student (cropped to Buffett alone)",
+   "kind": "photo",
+   "file": "P01_warren_buffett_student_visit.jpg",
+   "asset": "warren_buffett_student_visit",
+   "credit": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9887729@N03/4395161160",
+   "license_ok": true,
+   "crop": [
+    0.515,
+    0.1,
+    0.885,
+    0.8
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Illuminated roadside letter board: WELCOME BERKSHIRE HATHAWAY SHAREHOLDERS (cropped to the board)",
+   "kind": "photo",
+   "file": "P02_berkshire_shareholders_sign.jpg",
+   "asset": "berkshire_shareholders_sign",
+   "credit": "Neubie",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/45942104@N00/484589362",
+   "license_ok": true,
+   "crop": [
+    0.25,
+    0.625,
+    0.715,
+    0.925
+   ]
+  }
+ ],
+ "recreations": []
+}

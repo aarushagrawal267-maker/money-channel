@@ -1,0 +1,64 @@
+{
+ "id": "082_buffett_after_50",
+ "format": "short",
+ "pillar": "founder",
+ "speed": 1.08,
+ "remake_of": "032_buffett_after_50",
+ "title": "Warren Buffett: 99% of His Fortune Came After 52",
+ "description": "Forbes put Warren Buffett's net worth at $250 million in 1982, when he was 52. On Nov 1, 2026, at 96, Forbes estimated about $154 billion: 616 times more, so over 99% of today's fortune came after 52 (and that is after giving away roughly $60 billion since 2006). That is like growing about 15.7% a year for 44 years, doubling roughly every 4.7 years, and the last doubling alone added about $77 billion. He bought his first stock at 11. His returns were exceptional; the lesson is time in compounding, not copying him.\n\nThe growth curve shown is a smoothed illustration between the two Forbes figures, not his actual yearly path. Net worth estimates move daily.\n\nSources:\n- Forbes 400 (1982), as reported by Forbes (Dec 9, 2016; Sept 28, 2022; Oct 5, 2024)\n- Forbes real-time ranking as of Nov 1, 2026 (reported by Forbes Argentina, Nov 2, 2026)\n- Berkshire Hathaway 2018 shareholder letter (Feb 2019)\n- Associated Press (June 30, 2025) on gifts since 2006\n\nFor education only. Not financial advice. Past returns don't predict future returns.\n\n#warrenbuffett #compounding #investing #personalfinance #money",
+ "tags": [
+  "warren buffett",
+  "buffett net worth",
+  "compound interest",
+  "compounding",
+  "buffett age 50",
+  "berkshire hathaway",
+  "long term investing",
+  "founder story",
+  "money lessons"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Warren Buffett: el 99% de su fortuna llegó tras los 52",
+   "summary": "Forbes calculó su patrimonio en 250 millones de dólares en 1982, a los 52 años; en noviembre de 2026 eran unos 154.000 millones. Así funciona el interés compuesto con el tiempo."
+  },
+  "pt": {
+   "title": "Warren Buffett: 99% da fortuna veio depois dos 52",
+   "summary": "A Forbes estimou sua fortuna em 250 milhões de dólares em 1982, aos 52 anos; em novembro de 2026, cerca de 154 bilhões. É a matemática dos juros compostos ao longo do tempo."
+  },
+  "hi": {
+   "title": "वॉरेन बफे: 99% दौलत 52 की उम्र के बाद आई",
+   "summary": "1982 में, 52 की उम्र में, फोर्ब्स ने उनकी संपत्ति 25 करोड़ डॉलर आंकी; नवंबर 2026 में करीब 154 अरब डॉलर। समय के साथ चक्रवृद्धि का गणित ऐसे काम करता है।"
+  },
+  "id": {
+   "title": "Warren Buffett: 99% Kekayaannya Datang Setelah Usia 52",
+   "summary": "Forbes menaksir kekayaannya 250 juta dolar pada 1982, saat ia berusia 52; pada November 2026 sekitar 154 miliar dolar. Inilah matematika bunga majemuk seiring waktu."
+  },
+  "de": {
+   "title": "Warren Buffett: 99 % seines Vermögens kamen nach 52",
+   "summary": "Forbes schätzte sein Vermögen 1982, mit 52, auf 250 Millionen Dollar; im November 2026 auf rund 154 Milliarden. So wirkt der Zinseszins über lange Zeit."
+  },
+  "fr": {
+   "title": "Warren Buffett : 99 % de sa fortune après 52 ans",
+   "summary": "Forbes estimait sa fortune à 250 millions de dollars en 1982, à 52 ans ; environ 154 milliards en novembre 2026. Voici les maths des intérêts composés dans la durée."
+  }
+ },
+ "sources": [
+  "Forbes 400 (1982): net worth $250 million at 52, as reported by Forbes (Kate Vinton, Dec 9, 2016; 'Billionaire Streakers', Sept 28, 2022 and Oct 5, 2024)",
+  "Forbes real-time ranking, figures as of Nov 1, 2026 (reported by Forbes Argentina, Nov 2, 2026): about $154 billion",
+  "Berkshire Hathaway 2018 shareholder letter (Feb 23, 2019): first stock bought March 11, 1942, aged 11",
+  "Associated Press (June 30, 2025): gifts since 2006 total roughly $60 billion (description only)"
+ ],
+ "thumbnail": {
+  "big": "+$77B",
+  "line": "The last doubling",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/warren_buffett_2010_cropped.jpg",
+   "focus": [
+    0.12,
+    0.35
+   ]
+  }
+ }
+}
