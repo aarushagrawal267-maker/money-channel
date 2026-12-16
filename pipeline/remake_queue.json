@@ -340,7 +340,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "087_inflation_100"
   },
   {
    "old_id": "024_expense_ratio",

@@ -1,0 +1,39 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Supermarket aisle with big price signs (prices: the thing that rises)",
+   "kind": "photo",
+   "file": "P01_grocery_aisle_prices.jpg",
+   "asset": "grocery_aisle_prices",
+   "credit": "rutlo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/26809429@N02/3978605823",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.04,
+    0.86,
+    0.62
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A shopping basket of groceries in a supermarket aisle (today's basket of goods)",
+   "kind": "photo",
+   "file": "P02_grocery_basket_in_aisle.jpg",
+   "asset": "grocery_basket_in_aisle",
+   "credit": "qmnonic",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/58575431@N00/218410335",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "$100 NOTE: a plain stylised banknote drawn in code (scene.py Note), labelled ILLUSTRATION on its face. It is not a reproduction of real currency: no portrait, seal, serial number or legal text; its only marks are '100', '$' and 'ILLUSTRATION'.",
+  "TILL RECEIPT: an illustrative receipt drawn in code (scene.py Receipt), labelled ILLUSTRATION. It is not a copy of any real receipt; its only words are THE SAME BASKET, ILLUSTRATION and TOTAL, with the computed total ($100, $134, $181, $243) beside it; its rows are grey bars; its length is drawn to scale with the computed price."
+ ]
+}

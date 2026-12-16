@@ -1,0 +1,145 @@
+{
+ "title": "What Will $100 Be Worth in 30 Years? (3% Inflation)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 30 years, $100 buys what $41 buys today.",
+     "spoken": "In thirty years, a hundred dollars buys what forty-one dollars buys today.",
+     "hero": "frame 0: the question in huge type, a stylised $100 note and a red $41 already on screen; on the spoken number the right 59% of the note crumbles away and the $41 is circled",
+     "typed": "WHAT WILL $100 BUY IN 30 YEARS? · 100 · ILLUSTRATION · OF TODAY'S GOODS: ABOUT · $41 · ILLUSTRATION · ASSUMES 3% INFLATION A YEAR",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "That assumes prices rise 3% a year.",
+     "spoken": "That assumes prices rise three percent a year.",
+     "hero": "whip right to the assumption: the supermarket price signs and a big 3% landing on its word",
+     "typed": "THE ASSUMPTION · 3% · PRICES RISE EACH YEAR",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "A round number. Real inflation changes every year.",
+     "spoken": "A round number. Real inflation changes every year.",
+     "hero": "an ASSUMED tag lands on the 3%; the caveat types on under it",
+     "typed": "ASSUMED · REAL INFLATION VARIES",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_strip",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Leave a $100 bill in a drawer.",
+     "spoken": "Leave a hundred dollar bill in a drawer.",
+     "hero": "the camera drops to the top of the 30-year strip: a whole $100 note lands beside the year rail, $100 TODAY",
+     "typed": "WHAT $100 CASH CAN BUY · TODAY · $100 · ASSUMES 3% INFLATION A YEAR",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "After 10 years, it buys about $74 of today's stuff.",
+     "spoken": "After ten years, it buys about seventy-four dollars of today's stuff.",
+     "hero": "a copy of the note slides down the rail ten years, shedding one thin slice per year; $74 lands on the spoken number",
+     "typed": "YEAR 10 · $74 · OF TODAY'S GOODS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "After 20, $55.",
+     "spoken": "After twenty, fifty-five.",
+     "hero": "ten more years down the rail, ten more slices gone: $55",
+     "typed": "YEAR 20 · $55",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "After 30, $41.",
+     "spoken": "After thirty, forty-one.",
+     "hero": "the last ten years: the note is cut to 41% of its length; a red $41 lands and the camera pulls back over the whole staircase of notes",
+     "typed": "YEAR 30 · $41",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "Even at the Federal Reserve's 2% goal, 30 years cuts it to about $55.",
+     "spoken": "Even at the Federal Reserve's two percent goal, thirty years cuts it to about fifty-five.",
+     "hero": "under the staircase: one more note, cut once for 30 years at 2% a year; $55 lands on the spoken number",
+     "typed": "AT THE FED'S 2% GOAL · YEAR 30 · $55 · LONGER-RUN GOAL, PCE PRICE INDEX · FEDERALRESERVE.GOV",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_prices",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The bill never changed. Prices did.",
+     "spoken": "The bill never changed. Prices did.",
+     "hero": "the dashed outline of the whole note redraws around the 30-year note (STILL A $100 BILL); then a whip left to the basket",
+     "typed": "STILL A $100 BILL · THE SAME BASKET",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "Today's $100 basket costs $134 in 10 years, $181 in 20,",
+     "spoken": "Today's hundred dollar basket costs one thirty-four in ten years, one eighty-one in twenty,",
+     "hero": "the basket photo and an illustrative till receipt that prints longer and longer: its length is the price; $134 and $181 land at their levels",
+     "typed": "THE SAME BASKET · ILLUSTRATION · TODAY $100 · IN 10 YEARS $134 · IN 20 YEARS $181 · TOTAL",
+     "gap_after": 0.15
+    },
+    {
+     "id": 11,
+     "text": "and $243 in 30.",
+     "spoken": "and two forty-three in thirty.",
+     "hero": "the receipt runs down to its full length; a red $243 lands at the bottom",
+     "typed": "IN 30 YEARS $243 · ASSUMES 3% INFLATION A YEAR",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_rule",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So money you won't need for years has to grow at least as fast as prices,",
+     "spoken": "So money you will not need for years has to grow at least as fast as prices,",
+     "hero": "the camera climbs to the hurdle chart: a flat line (cash in a drawer, $100) and the price line climbing away from it to $243; the gap between them fills",
+     "typed": "THE HURDLE · CASH IN A DRAWER · $100 · PRICES · $243 · TODAY · 10 · 20 · 30 YEARS · ILLUSTRATION · ASSUMES 3% A YEAR",
+     "gap_after": 0.1
+    },
+    {
+     "id": 13,
+     "text": "just to stand still, because...",
+     "spoken": "just to stand still, because",
+     "hero": "the rule lands under the chart (your growth, minus inflation, is real growth); then the camera pulls back over the whole board and the question returns (loops into line 1)",
+     "typed": "YOUR GROWTH − INFLATION = REAL GROWTH · WHAT WILL $100 BUY IN 30 YEARS? · ABOUT $41 OF TODAY'S GOODS, AT 3% A YEAR"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 023_inflation_100 (owner order 15 Dec 2026: no new research). Every number, example and assumption below is copied from pipeline/specs/023_inflation_100.py; nothing was added. The old spec's docstring: 'Video 023 (global/USD): what $100 buys after 10/20/30 years of inflation. All numbers computed here.' Its arithmetic and asserts were re-run in Python on 2026-12-16 and are repeated at the top of scene.py.",
+  "OLD SPEC SOURCE COMMENTS (copied verbatim): 'P, INF, FED = 100, 0.03, 0.02' / 'buys = {n: P / (1 + INF) ** n for n in (10, 20, 30)}      # today's-dollar buying power of $100 cash' / 'need = {n: P * (1 + INF) ** n for n in (10, 20, 30)}      # what $100 must grow to, just to keep up' / 'fed30 = P / (1 + FED) ** 30' / 'assert round(buys[10]) == 74 and round(buys[20]) == 55 and round(buys[30]) == 41   # \"74 / 55 / 41\"' / 'assert round(need[10]) == 134 and round(need[20]) == 181 and round(need[30]) == 243  # \"134 / 181 / 243\"' / 'assert round(fed30) == 55                                 # \"about fifty-five dollars\" at the 2% target' / disclaimer: 'Illustration · assumes 3% inflation a year · real inflation varies' / description: 'Assumptions: a steady 3% inflation rate every year (a round number; actual inflation changes year to year). The US Federal Reserve's longer-run goal is 2% inflation, measured by the PCE price index (source: federalreserve.gov); at 2%, $100 buys about $55 of today's goods after 30 years.'",
+  "ARITHMETIC re-run 2026-12-16: buying power of $100 cash at 3% a year = 100 / 1.03^n: 10 years $74.41, 20 years $55.37, 30 years $41.20. What $100 of today's goods costs (= what $100 must grow to, just to keep up) = 100 x 1.03^n: 10 years $134.39, 20 years $180.61, 30 years $242.73. At 2% a year: 100 / 1.02^30 = $55.21. The two sets are reciprocals: 100 / 242.73 = 41.2%.",
+  "LINE 1 and the hook (old line 1: 'Put a hundred dollar bill in a drawer. In thirty years, it'll only buy what forty-one dollars buys today.'): $41.20 -> spoken 'forty-one dollars', on screen '$41' with the kicker 'OF TODAY'S GOODS: ABOUT' and the source line 'ILLUSTRATION · ASSUMES 3% INFLATION A YEAR' (the old spec's disclaimer). The title question is the live title set in pipeline/seo_overrides.json.",
+  "LINES 2-3 (old line 2: 'That's with prices rising three percent a year. A simple round number. Real inflation changes every year.'): 3% a year is an ASSUMPTION, not a forecast or a measured rate. On screen: THE ASSUMPTION, 3%, PRICES RISE EACH YEAR (the old stat card's label), ASSUMED, REAL INFLATION VARIES (the old stat card's sub-line: 'assumed · real inflation varies'). No measured inflation figure is shown or spoken (the old spec has none).",
+  "LINES 4-7 (old line 3: 'After ten years, your hundred buys about seventy-four dollars of today's stuff. After twenty, fifty-five. After thirty, forty-one.'; 'Leave a hundred dollar bill in a drawer' is the old opening 'Put a hundred dollar bill in a drawer'): $74.41 -> '$74', $55.37 -> '$55', $41.20 -> '$41'. THE STRIP: each note is cut to exactly its buying power (solid length = 100 / 1.03^n of the whole note; the dashed outline is the whole $100 note); one slice falls per year, each 3% of what was left. The cluster title 'WHAT $100 CASH CAN BUY' is the old bar chart's title.",
+  "LINE 8 (old line 5: 'Even at the Federal Reserve's two percent target, thirty years cuts a hundred dollars down to about fifty-five.'): the US Federal Reserve's longer-run goal is 2% inflation, measured by the PCE price index (source: federalreserve.gov; the old spec gives no date for it and none is added). 100 / 1.02^30 = $55.21 -> spoken 'about fifty-five', on screen '$55'. 'goal' is the old description's word ('longer-run goal'); the old script said 'target'.",
+  "LINE 9 ('The bill never changed. Prices did.') adds no number: it restates the old chart's flat line 'Cash in a drawer' (cash_path = $100 in every year) against rising prices. On screen: STILL A $100 BILL.",
+  "LINES 10-11 (old line 4: 'Flip it around. Just to keep up, that hundred has to grow to one thirty-four in ten years, one eighty-one in twenty, and two forty-three in thirty.'): $134.39 -> '$134', $180.61 -> '$181', $242.73 -> '$243'. The film words the same three figures as what today's $100 of goods costs later, which is the same computation (100 x 1.03^n: prices 3% higher each year) and what 'keeping up' means. THE RECEIPT is drawn to scale: its printed length is 15 world px per dollar, so the $243 receipt is 2.43 times as long as the $100 one.",
+  "LINES 12-13 (old line 6: 'So money you won't need for years has to grow at least as fast as prices, just to stand still.', the wording fixed in docs/reviews/fact_check.md): unchanged. THE HURDLE chart is the old spec's line chart 'Just to keep up': series 'Needed' = need_path (100 x 1.03^n for n = 0..30, ends at $243) and 'Cash in a drawer' = $100 in every year. The line under it is the old equation card: 'your growth - inflation = real growth'. No product, account or investment is named or recommended.",
+  "RECREATIONS (listed in photos.json): the $100 note is a plain stylised note drawn in code, labelled ILLUSTRATION on its face; it is not a reproduction of real currency (no portrait, seal, serial number or legal text; its only marks are '100', '$' and 'ILLUSTRATION'). The till receipt is an illustration drawn in code, labelled ILLUSTRATION; its only words are THE SAME BASKET, ILLUSTRATION and TOTAL, with the computed total ($100, $134, $181, $243) beside it; its rows are grey bars.",
+  "DISCLAIMERS on screen whenever the projection is shown (old spec: 'Illustration · assumes 3% inflation a year · real inflation varies'): hook 'ILLUSTRATION · ASSUMES 3% INFLATION A YEAR'; assumption cluster 'ASSUMED' + 'REAL INFLATION VARIES'; strip 'ASSUMES 3% INFLATION A YEAR' (top) and 'OF TODAY'S GOODS'; receipt 'ILLUSTRATION' + 'ASSUMES 3% INFLATION A YEAR'; hurdle chart 'ILLUSTRATION · ASSUMES 3% A YEAR'; end label 'ABOUT $41 OF TODAY'S GOODS, AT 3% A YEAR'. The figures are computed, so they carry no 'as of' date (the old spec has none).",
+  "CUT from the old script: 'Flip it around' (re-worded as the basket's price), the spoken 'Follow for tomorrow's money lesson' and its CTA card ('Prices never stand still.'). RE-ORDERED: the Fed line now follows the 30-year figure (same strip), before the prices. RE-WORDED for the loop: '...just to stand still, because...' flows into line 1.",
+  "NOT ADDED: no measured inflation rate, CPI or PCE reading, no date, no product, savings rate, investment return or stock tip.",
+  "VOICE: Kokoro af_heart at speed 1.05 (the old spec's speed). Numbers are written as words in `spoken`; captions show `text`."
+ ]
+}
