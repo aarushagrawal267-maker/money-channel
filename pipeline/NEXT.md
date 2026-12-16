@@ -28,3 +28,10 @@
   L018_airlines. Owner has not named a voice yet: at the morning run, schedule them with the current voice unless
   the owner has answered (Shorts: next free 06:30 / 18:30 / 22:30 IST slots, at least 3 h ahead; L018: Wed 16 Dec
   23:30 IST), run tools/upload_pending.sh, then continue the queue ONE film agent at a time.
+
+- 16 Dec, ~10:30 IST: uploaded and scheduled (voice af_heart): 077 Wed 18:30, 078 Wed 22:30, L018 Wed 23:30,
+  080 Thu 06:30, 079 Thu 18:30, 081 Thu 22:30, 082 Fri 06:30 (all IST). Next free Short slot: Fri 18 Dec 18:30.
+  Next long slot: Fri 18 Dec 23:30 -> `L019_costco` (old L001), stage 1 running; then 2 chapters per agent,
+  then the final stage (as for L018). After L019: Shorts 083 (old 039 DCA vs lump sum), then by old views.
+  Thumbnails: check every `output/<id>_thumb.png` by eye (cut-outs of low-res photos look rough; a photo with a
+  second person must be swapped for one showing only the subject).

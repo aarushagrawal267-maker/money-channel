@@ -39,7 +39,8 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "L019_costco"
   },
   {
    "old_id": "L002_compounding",
@@ -283,8 +284,7 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "writing",
-   "new_id": "083_dca_vs_lump"
+   "status": "todo"
   },
   {
    "old_id": "025_emergency_fund",
