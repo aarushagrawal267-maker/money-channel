@@ -15,7 +15,12 @@ q() { grep -v "Fontconfig" || true; }
 case "$STEP" in
   voice)
     python3 $S/make_beats.py --project "$P" 2>&1 | q
-    python3 $S/tts_say.py --project "$P" --cmd "python3 $PWD/tools/kokoro_take.py {txt} {out} $VOICE $SPEED 650" 2>&1 | q
+    ENGINE=$(python3 -c "import json;print(json.load(open('$P/meta.json')).get('engine') or json.load(open('films/_kit/voice.json')).get('engine','kokoro'))")
+    if [ "$ENGINE" = chatterbox ] && [ "${KEEP_TAKES:-0}" != 1 ]; then
+      /home/user/tts-venv/bin/python tools/chatterbox_film.py "$P" 2>&1 | grep -v -i "warn\|deprecat\|Sampling" | tail -20
+    elif [ "$ENGINE" != chatterbox ]; then
+      python3 $S/tts_say.py --project "$P" --cmd "python3 $PWD/tools/kokoro_take.py {txt} {out} $VOICE $SPEED 650" 2>&1 | q
+    fi
     python3 $S/split_takes.py --project "$P" 2>&1 | q | tail -4
     # Shorts: start at once, loop quickly. meta.json may set "lead" / "tail" (seconds) for a film.
     NARR=$(python3 -c "import json;m=json.load(open('$P/meta.json'));s=m.get('format','short')=='short';l=m.get('lead',0.3 if s else None);t=m.get('tail',1.2 if s else None);print(('--lead %s '%l if l is not None else '')+('--tail %s'%t if t is not None else ''))")

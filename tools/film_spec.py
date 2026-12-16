@@ -37,11 +37,9 @@ if os.path.exists(video):
     else:
         shutil.copy(video, dst)
     sys.path.insert(0, os.path.join(ROOT, "pipeline"))
-    if spec["thumbnail"]:
-        if spec["format"] == "long":
-            import render_long; render_long.make_thumb(spec, os.path.join(ROOT, "output"))
-        else:
-            import render; render.make_short_thumb(spec, os.path.join(ROOT, "output"))
+    # thumbnail = the film's own hook frame (owner, 16 Dec 2026), see tools/film_thumb.py
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "film_thumb.py"), proj], check=True, stdout=subprocess.DEVNULL)
 # YouTube chapters for long films: meta.json "chapters": [{"title": ..., "line": <first line id>}] + audio/timing.json
 tj = os.path.join(proj, "audio", "timing.json")
 if meta.get("chapters") and os.path.exists(tj):

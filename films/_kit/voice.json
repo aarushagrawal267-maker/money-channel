@@ -1,1 +1,8 @@
-{"engine": "kokoro", "voice": "af_heart", "note": "Channel default narrator. Owner is choosing a new voice (samples sent 15 Dec 2026); change it here and re-run voice + final for films not yet published."}
+{
+ "engine": "chatterbox",
+ "voice": "chatterbox-default",
+ "note": "Owner asked for a human-sounding narrator (16 Dec 2026): Chatterbox (natural open voice model, /home/user/tts-venv). Kokoro af_heart was the voice before. To go back: engine kokoro, voice af_heart.",
+ "exaggeration": 0.5,
+ "cfg_weight": 0.5,
+ "temperature": 0.7
+}
