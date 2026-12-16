@@ -2078,7 +2078,10 @@
     "publish_at": "2026-12-19T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "086_expense_ratio",
@@ -2181,6 +2184,18 @@
     "title": "How Costco Makes Money (It's Not the Groceries)",
     "uploaded_at": "2026-12-16T21:38:05Z",
     "publish_at": "2026-12-18T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "085_emergency_fund",
+    "video_id": "80_l0Engzug",
+    "url": "https://youtu.be/80_l0Engzug",
+    "title": "Emergency Fund: How Much You Need and Where to Keep It",
+    "uploaded_at": "2026-12-16T21:50:09Z",
+    "publish_at": "2026-12-19T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
