@@ -1,0 +1,125 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Costco Wholesale sign on a warehouse wall (the hook; the thumbnail)",
+   "kind": "photo",
+   "file": "P01_costco_storefront_sign.jpg",
+   "asset": "costco_storefront_sign",
+   "credit": "ccPixs.com",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/86530412@N02/8408775087",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "An aisle inside a Costco warehouse: steel racking, goods on pallets (how it works; bare warehouses)",
+   "kind": "photo",
+   "file": "P02_costco_warehouse_aisle.jpg",
+   "asset": "costco_warehouse_aisle",
+   "credit": "basykes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11399912@N00/1003730141",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Costco food court: the menu board showing 'hot dog or Polish sausage and 20 oz. soda 1.50', with an inset photo of the hot dog (undated photo; do not put a year on it)",
+   "kind": "photo",
+   "file": "P03_costco_food_court_hot_dog_sign.jpg",
+   "asset": "costco_food_court_hot_dog_sign",
+   "credit": "basykes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11399912@N00/1001240989",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "A Costco food-court hot dog and a soda cup (the 1.50 combo)",
+   "kind": "photo",
+   "file": "P04_costco_hot_dog_soda.jpg",
+   "asset": "costco_hot_dog_soda",
+   "credit": "GoToVan",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/47022937@N03/30503545445",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Kirkland Signature water bottles (Costco's own brand)",
+   "kind": "photo",
+   "file": "P05_kirkland_signature_water.jpg",
+   "asset": "kirkland_signature_water",
+   "credit": "m01229",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39908901@N06/11093157244",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Archive photo (undated, black and white) of a Costco Wholesale warehouse from outside; NOT the first Seattle warehouse: label it ARCHIVE PHOTO",
+   "kind": "photo",
+   "file": "P06_costco_warehouse_archive_bw.jpg",
+   "asset": "costco_warehouse_archive_bw",
+   "credit": "Salem State Archives and Special Collections",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/68317878@N04/53184965419",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Inside a Costco warehouse: cases stacked on pallets under steel racking (bare warehouses)",
+   "kind": "photo",
+   "file": "P07_costco_pallets_interior.jpg",
+   "asset": "costco_pallets_interior",
+   "credit": "Portal Abras",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/50924847@N07/5450690249",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "Rows of Costco shopping carts in a cart bay (members; the bulk trap; the checkout)",
+   "kind": "photo",
+   "file": "P08_costco_carts_bay.jpg",
+   "asset": "costco_carts_bay",
+   "credit": "Simon_sees",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39551170@N02/9334870192",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "Crop of P03: the food-court menu board with the 1.50 price",
+   "kind": "photo",
+   "file": "P09_costco_food_court_hot_dog_sign.jpg",
+   "asset": "costco_food_court_hot_dog_sign",
+   "credit": "basykes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11399912@N00/1001240989",
+   "license_ok": true,
+   "crop": [
+    0.5,
+    0.2,
+    0.98,
+    0.5
+   ]
+  }
+ ],
+ "recreations": [
+  "C1: the membership card, drawn in code (items.py MemberCard): a plain white card with a red band, a grey portrait box, bar-code lines and the words MEMBERSHIP CARD (or GOLD STAR / EXECUTIVE as tier names). It is a generic drawing, not a copy of Costco's card and it carries no Costco logo. Chapters 1, 4, 5, 6 and the finale.",
+  "C2: the till receipt, drawn in code (items.py Receipt): Costco's fiscal 2026 income statement lines (revenue, product costs, running costs, operating profit; figures from the FY2026 results release) set out like a shop receipt. It is an illustration, labelled ILLUSTRATION on the paper; no real receipt looks like this. Chapter 1 (and the example sums of chapter 6, labelled EXAMPLE).",
+  "C3: price tags, pallets, boxes, shelves, the cart and the floor plan are pictograms drawn in code (items.py PalletStack, FloorPlan, Cart ...). The floor plan is a schematic board for this film, not the plan of any real warehouse.",
+  "R1 (chapter 3, still to draw): a paper slip with the one quoted phrase from Costco's FY2026 annual report (Form 10-K): 'significantly lower gross margins than most other retailers'. Typeset in code; show only these words and the source line. Source: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832"
+ ]
+}

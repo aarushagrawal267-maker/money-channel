@@ -1,0 +1,744 @@
+{
+ "title": "How Costco Makes Money (It's Not the Groceries)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Two cents. That is about what Costco earns on every dollar of products it sells.",
+     "spoken": "Two cents. That is about what Costco earns on every dollar of products it sells.",
+     "hero": "FRAME 0: the storefront photo, the question in huge type and a red 2¢ already on screen; a pen ring is drawn round the 2¢",
+     "typed": "HOW DOES COSTCO REALLY MAKE MONEY? · ABOUT 2¢ · OPERATING PROFIT PER $1 OF PRODUCTS · FISCAL 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "Last year, it sold almost $300 billion worth of them.",
+     "spoken": "Last year, it sold almost three hundred billion dollars worth of them.",
+     "hero": "under the hook a long white bar grows: everything Costco sold; its hair-thin end lifts out: the two cents",
+     "typed": "$297B OF PRODUCTS SOLD · FISCAL 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "Yet the company still made over $9 billion in profit.",
+     "spoken": "Yet the company still made over nine billion dollars in profit.",
+     "hero": "the profit number lands beside the bar",
+     "typed": "$9.2B NET PROFIT · FISCAL 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "So where does the money really come from?",
+     "spoken": "So where does the money really come from?",
+     "hero": "move down the aisle: the question typed big on bare floor; an empty card outline waits under it",
+     "typed": "SO WHERE FROM?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "About half of its operating profit comes from a membership card.",
+     "spoken": "About half of its operating profit comes from a membership card.",
+     "hero": "the membership card (drawn, generic) drops into the outline; a red half-ring closes beside it",
+     "typed": "MEMBERSHIP CARD · ABOUT HALF OF OPERATING PROFIT · ILLUSTRATION OF A CARD",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "Here is how that works, and why the hot dog still costs a dollar fifty.",
+     "spoken": "Here is how that works, and why the hot dog still costs a dollar fifty.",
+     "hero": "two prints drop beside the card: the warehouse aisle, the food-court sign with its price",
+     "typed": "HOW IT WORKS · WHY STILL $1.50?",
+     "gap_after": 0.35
+    },
+    {
+     "id": 7,
+     "text": "And by the end, whether the card is worth it for you.",
+     "spoken": "And by the end, whether the card is worth it for you.",
+     "hero": "the third tile: the card again with a question mark and its yearly price",
+     "typed": "$65 A YEAR · WORTH IT? · COMING UP",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T02_strange_math",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Follow the money. Last year Costco took in just over $303 billion.",
+     "spoken": "Follow the money. Last year Costco took in just over three hundred and three billion dollars.",
+     "hero": "a till receipt (an illustration) starts to print: the first line is all the revenue",
+     "typed": "COSTCO · FISCAL 2026 · ILLUSTRATION OF A RECEIPT · REVENUE $303.2B",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "Take away what it paid for the products themselves.",
+     "spoken": "Take away what it paid for the products themselves.",
+     "hero": "second receipt line prints, the biggest: the cost of the goods",
+     "typed": "PRODUCTS −$264.3B",
+     "gap_after": 0.35
+    },
+    {
+     "id": 10,
+     "text": "Then take away the cost of running the business: staff, warehouses, trucks.",
+     "spoken": "Then take away the cost of running the business: staff, warehouses, trucks.",
+     "hero": "third receipt line prints",
+     "typed": "RUNNING COSTS −$27.2B",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "What is left is operating profit: about $11.7 billion.",
+     "spoken": "What is left is operating profit: about eleven point seven billion dollars.",
+     "hero": "a rule under the sums, then the total line prints and is ringed",
+     "typed": "OPERATING PROFIT $11.7B",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "That is less than four cents on every dollar that comes in.",
+     "spoken": "That is less than four cents on every dollar that comes in.",
+     "hero": "push in beside the receipt: one dollar as a strip, a 3.9-cent sliver lifts out of it",
+     "typed": "$1 IN · 3.9¢ KEPT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 13,
+     "text": "And the membership fees? Only $5.9 billion. Less than two percent of revenue.",
+     "spoken": "And the membership fees? Only five point nine billion dollars. Less than two percent of revenue.",
+     "hero": "move down: a board-wide revenue bar; the fees are a thin red sliver at its end",
+     "typed": "MEMBERSHIP FEES $5.9B · 1.9% OF REVENUE · REVENUE $303.2B",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "But here is the twist. Those same fees made up about half of Costco's operating profit.",
+     "spoken": "But here is the twist. Those same fees made up about half of Costco's operating profit.",
+     "hero": "the end of the bar opens like a lens into a big block, the operating profit, on a new scale: half of it is red",
+     "typed": "OPERATING PROFIT $11.7B · FEES ≈ 51% OF IT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 15,
+     "text": "If Costco stopped charging fees and changed nothing else, that profit would fall to under $6 billion.",
+     "spoken": "If Costco stopped charging fees and changed nothing else, that profit would fall to under six billion dollars.",
+     "hero": "move down: the profit as boxes on a pallet (one box = $1 billion); the red boxes are lifted away and leave dashed ghosts",
+     "typed": "ONE BOX = $1B · WITH FEES $11.7B · WITHOUT FEES $5.8B · A THOUGHT EXPERIMENT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 16,
+     "text": "So Costco is not really in the grocery business. It is in the membership business.",
+     "spoken": "So Costco is not really in the grocery business. It is in the membership business.",
+     "hero": "move down: a shopping cart is struck through in red pen; the membership card takes its place",
+     "typed": "WHAT COSTCO REALLY SELLS · $65 A YEAR",
+     "gap_after": 0.45
+    },
+    {
+     "id": 17,
+     "text": "And that idea is older than Costco itself.",
+     "spoken": "And that idea is older than Costco itself.",
+     "hero": "a red arrow painted on the floor runs to the end of the aisle; the camera follows it round the rack",
+     "typed": "",
+     "gap_after": 1.3
+    }
+   ]
+  },
+  {
+   "take": "T03_the_idea",
+   "lines": [
+    {
+     "id": 18,
+     "text": "In 1976, Sol Price opened Price Club in San Diego.",
+     "spoken": "In nineteen seventy-six, Sol Price opened Price Club in San Diego.",
+     "hero": "a red timeline runs up the aisle; the first year in huge type, a paper card with the name and the city",
+     "typed": "1976 · PRICE CLUB · SAN DIEGO",
+     "gap_after": 0.35
+    },
+    {
+     "id": 19,
+     "text": "It was one of the first membership warehouses.",
+     "spoken": "It was one of the first membership warehouses.",
+     "hero": "a small warehouse drawn in white line; a card-check gate at its door",
+     "typed": "MEMBERS ONLY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 20,
+     "text": "His insight was simple. Charge a small fee to join, and keep prices barely above cost.",
+     "spoken": "His insight was simple. Charge a small fee to join, and keep prices barely above cost.",
+     "hero": "two price tags on paper: a small one for the door, a big one where cost fills almost all of the price",
+     "typed": "SOL PRICE'S IDEA · A FEE AT THE DOOR · COST + A LITTLE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 21,
+     "text": "The people who pay to get in come back again and again, to get their money's worth.",
+     "spoken": "The people who pay to get in come back again and again, to get their money's worth.",
+     "hero": "a small loop draws round the tags and turns: pay, shop, come back, renew",
+     "typed": "PAY TO JOIN · SHOP OFTEN · RENEW",
+     "gap_after": 0.5
+    },
+    {
+     "id": 22,
+     "text": "In 1983, Costco opened its first warehouse in Seattle, copying the model and pushing it further.",
+     "spoken": "In nineteen eighty-three, Costco opened its first warehouse in Seattle, copying the model and pushing it further.",
+     "hero": "up the timeline: the year, the archive photo of a Costco warehouse",
+     "typed": "1983 · SEATTLE · ARCHIVE PHOTO OF A COSTCO WAREHOUSE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 23,
+     "text": "From 1985, its hot dog and soda combo cost a dollar fifty.",
+     "spoken": "From nineteen eighty-five, its hot dog and soda combo cost a dollar fifty.",
+     "hero": "up the timeline: the hot dog photo and a white price tag",
+     "typed": "1985 · $1.50 · HOT DOG + SODA",
+     "gap_after": 0.4
+    },
+    {
+     "id": 24,
+     "text": "In 1993, Costco and Price Club merged.",
+     "spoken": "In nineteen ninety-three, Costco and Price Club merged.",
+     "hero": "up the timeline: two name cards slide together into one",
+     "typed": "1993 · MERGED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 25,
+     "text": "Today, Costco runs 939 warehouses.",
+     "spoken": "Today, Costco runs nine hundred and thirty-nine warehouses.",
+     "hero": "a field of 939 dots fills in three groups",
+     "typed": "939 WAREHOUSES · END OF FISCAL 2026 · US & PUERTO RICO 647 · CANADA 115 · OTHER COUNTRIES 177",
+     "gap_after": 0.4
+    },
+    {
+     "id": 26,
+     "text": "And the hot dog combo? Still a dollar fifty.",
+     "spoken": "And the hot dog combo? Still a dollar fifty.",
+     "hero": "a price line runs from 1985 to today and never moves; the same tag at both ends",
+     "typed": "$1.50 · 1985 · TODAY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 27,
+     "text": "Why would a company never raise that price? Because the price is the point.",
+     "spoken": "Why would a company never raise that price? Because the price is the point.",
+     "hero": "the flat line is underlined in red pen; the floor arrow leads round the rack",
+     "typed": "",
+     "gap_after": 1.3
+    }
+   ]
+  },
+  {
+   "take": "T04_prices_on_purpose",
+   "lines": [
+    {
+     "id": 28,
+     "text": "Every time a news story says the hot dog is still a dollar fifty, Costco gets free advertising.",
+     "spoken": "Every time a news story says the hot dog is still a dollar fifty, Costco gets free advertising.",
+     "hero": "the food-court sign photo; rings spread out from its price like a broadcast",
+     "typed": "FREE ADVERTISING · $0",
+     "gap_after": 0.4
+    },
+    {
+     "id": 29,
+     "text": "It tells you, before you walk in, that prices here are fair.",
+     "spoken": "It tells you, before you walk in, that prices here are fair.",
+     "hero": "a door drawn in white line with the price tag hanging on it",
+     "typed": "THE PRICE ON THE DOOR",
+     "gap_after": 0.45
+    },
+    {
+     "id": 30,
+     "text": "Cheap prices are not a mistake. They are the marketing.",
+     "spoken": "Cheap prices are not a mistake. They are the marketing.",
+     "hero": "the word MISTAKE on a tag is struck through; a red tag lands over it",
+     "typed": "MISTAKE? · MARKETING",
+     "gap_after": 0.5
+    },
+    {
+     "id": 31,
+     "text": "And the whole store follows the rule. Costco reportedly caps its markup at 14% on most brands.",
+     "spoken": "And the whole store follows the rule. Costco reportedly caps its markup at fourteen percent on most brands.",
+     "hero": "move down: a price tag split in two, a long cost part and a short capped markup",
+     "typed": "MOST BRANDS · MARKUP CAP 14% · REPORTED, NOT IN COMPANY FILINGS",
+     "gap_after": 0.35
+    },
+    {
+     "id": 32,
+     "text": "On its own brand, Kirkland Signature, the cap is reportedly 15%.",
+     "spoken": "On its own brand, Kirkland Signature, the cap is reportedly fifteen percent.",
+     "hero": "a second tag beside the Kirkland bottles photo",
+     "typed": "KIRKLAND SIGNATURE · MARKUP CAP 15%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "The accounts agree. Of every dollar of products sold, about 89 cents went to buy them.",
+     "spoken": "The accounts agree. Of every dollar of products sold, about eighty-nine cents went to buy them.",
+     "hero": "move down: one dollar as a shelf of a hundred boxes; eighty-nine turn grey",
+     "typed": "EVERY $1 OF SALES · 89¢ TO SUPPLIERS · FISCAL 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 34,
+     "text": "Costco kept about eleven cents to run the entire company.",
+     "spoken": "Costco kept about eleven cents to run the entire company.",
+     "hero": "the last eleven boxes light up white",
+     "typed": "11¢ KEPT",
+     "gap_after": 0.45
+    },
+    {
+     "id": 35,
+     "text": "Its own annual report says it runs on significantly lower gross margins than most other retailers.",
+     "spoken": "Its own annual report says it runs on significantly lower gross margins than most other retailers.",
+     "hero": "move down: a paper slip with the phrase set in serif; a highlighter follows the voice",
+     "typed": "COSTCO FY2026 ANNUAL REPORT (FORM 10-K)",
+     "gap_after": 0.4
+    },
+    {
+     "id": 36,
+     "text": "That is not an accident. It is the strategy.",
+     "spoken": "That is not an accident. It is the strategy.",
+     "hero": "a red stamp on the slip",
+     "typed": "ON PURPOSE",
+     "gap_after": 0.5
+    },
+    {
+     "id": 37,
+     "text": "After staff, buildings and shipping, the products leave about two cents of operating profit per dollar.",
+     "spoken": "After staff, buildings and shipping, the products leave about two cents of operating profit per dollar.",
+     "hero": "back on the shelf of boxes: nine of the eleven go dark one by one; two are left",
+     "typed": "STAFF · BUILDINGS · SHIPPING · ≈ 2¢ LEFT",
+     "gap_after": 0.4
+    },
+    {
+     "id": 38,
+     "text": "Two cents. So the real money has to come from the door.",
+     "spoken": "Two cents. So the real money has to come from the door.",
+     "hero": "the 2¢ of frame 0 again, huge; a red arrow leaves it for the door of the next aisle",
+     "typed": "2¢",
+     "gap_after": 1.3
+    }
+   ]
+  },
+  {
+   "take": "T05_membership_machine",
+   "lines": [
+    {
+     "id": 39,
+     "text": "Costco now has about 84 million paid members.",
+     "spoken": "Costco now has about eighty-four million paid members.",
+     "hero": "rows of small membership cards fill the station; the number lands",
+     "typed": "84.1M PAID MEMBERS · END OF FISCAL 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 40,
+     "text": "In just two years, it added almost eight million.",
+     "spoken": "In just two years, it added almost eight million.",
+     "hero": "three rows on one scale, one per year; the newest cards are red",
+     "typed": "2024 76.2M · 2025 81.0M · 2026 84.1M · +7.9M",
+     "gap_after": 0.45
+    },
+    {
+     "id": 41,
+     "text": "In the US, a basic Gold Star membership costs $65 a year. Executive costs $130.",
+     "spoken": "In the US, a basic Gold Star membership costs sixty-five dollars a year. Executive costs one hundred and thirty.",
+     "hero": "two big drawn cards side by side with their price tags",
+     "typed": "GOLD STAR $65 · EXECUTIVE $130 · PER YEAR, US",
+     "gap_after": 0.4
+    },
+    {
+     "id": 42,
+     "text": "Those fees are almost pure profit. No product to buy, no shelf to stock.",
+     "spoken": "Those fees are almost pure profit. No product to buy, no shelf to stock.",
+     "hero": "under the cards an empty pallet and an empty shelf, drawn dashed",
+     "typed": "NO PRODUCT · NO SHELF",
+     "gap_after": 0.4
+    },
+    {
+     "id": 43,
+     "text": "And members pay up front, before they have bought a single thing.",
+     "spoken": "And members pay up front, before they have bought a single thing.",
+     "hero": "a flow: the card pays at the door, the cart is still empty",
+     "typed": "PAID FIRST · CART: EMPTY",
+     "gap_after": 0.5
+    },
+    {
+     "id": 44,
+     "text": "Then they renew. In the US and Canada, about 92 of every hundred members pay again.",
+     "spoken": "Then they renew. In the US and Canada, about ninety-two of every hundred members pay again.",
+     "hero": "a hundred cards in a grid; ninety-two flip to red",
+     "typed": "US & CANADA · RENEWAL RATE 92.3% · FY2026 FORM 10-K",
+     "gap_after": 0.35
+    },
+    {
+     "id": 45,
+     "text": "Worldwide, it is about 90%.",
+     "spoken": "Worldwide, it is about ninety percent.",
+     "hero": "a second, smaller grid",
+     "typed": "WORLDWIDE 89.8%",
+     "gap_after": 0.5
+    },
+    {
+     "id": 46,
+     "text": "Then there is the upgrade. About half of paid members now pay for Executive.",
+     "spoken": "Then there is the upgrade. About half of paid members now pay for Executive.",
+     "hero": "the member cards split in two halves; one half turns dark, the Executive card",
+     "typed": "EXECUTIVE · 42.3M OF 84.1M PAID MEMBERS",
+     "gap_after": 0.35
+    },
+    {
+     "id": 47,
+     "text": "And those members account for about three quarters of all Costco sales.",
+     "spoken": "And those members account for about three quarters of all Costco sales.",
+     "hero": "a sales bar under them: three quarters of it fills from the Executive half",
+     "typed": "75.2% OF SALES · FISCAL 2026",
+     "gap_after": 0.5
+    },
+    {
+     "id": 48,
+     "text": "Because people renew so reliably, Costco can even raise the fee.",
+     "spoken": "Because people renew so reliably, Costco can even raise the fee.",
+     "hero": "the Gold Star price tag alone, a hand-drawn arrow up",
+     "typed": "THE FEE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 49,
+     "text": "In September 2024, Gold Star went from $60 to $65.",
+     "spoken": "In September twenty twenty-four, Gold Star went from sixty dollars to sixty-five.",
+     "hero": "the old price is struck in red pen and the new one stamped over it",
+     "typed": "SEPT 1, 2024 · $60 · $65",
+     "gap_after": 0.35
+    },
+    {
+     "id": 50,
+     "text": "Executive went from $120 to $130. Most members simply paid it.",
+     "spoken": "Executive went from one twenty to one thirty. Most members simply paid it.",
+     "hero": "the second tag is re-priced the same way",
+     "typed": "$120 · $130",
+     "gap_after": 0.5
+    },
+    {
+     "id": 51,
+     "text": "Partly as a result, fee income grew about 11% last year, to $5.9 billion.",
+     "spoken": "Partly as a result, fee income grew about eleven percent last year, to five point nine billion dollars.",
+     "hero": "two stacks of fee income on one scale, last year and this year",
+     "typed": "MEMBERSHIP FEES · FISCAL 2025 $5.3B · FISCAL 2026 $5.9B · +11%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 52,
+     "text": "So Costco knows, a year in advance, where about half of its operating profit will come from.",
+     "spoken": "So Costco knows, a year in advance, where about half of its operating profit will come from.",
+     "hero": "the half-ring of chapter 1 again, now drawn before the year has started",
+     "typed": "KNOWN A YEAR AHEAD",
+     "gap_after": 0.5
+    },
+    {
+     "id": 53,
+     "text": "But the card only sells while prices stay low. And that takes a flywheel.",
+     "spoken": "But the card only sells while prices stay low. And that takes a flywheel.",
+     "hero": "the floor arrow leads round the rack to a big wheel",
+     "typed": "",
+     "gap_after": 1.3
+    }
+   ]
+  },
+  {
+   "take": "T06_flywheel",
+   "lines": [
+    {
+     "id": 54,
+     "text": "Low prices attract more members.",
+     "spoken": "Low prices attract more members.",
+     "hero": "a big wheel with four stops; the first two light up and an arc joins them",
+     "typed": "THE COSTCO FLYWHEEL · LOW PRICES · MORE MEMBERS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 55,
+     "text": "More members means Costco buys in enormous volume.",
+     "spoken": "More members means Costco buys in enormous volume.",
+     "hero": "the third stop lights; the wheel turns a quarter",
+     "typed": "HUGE VOLUME",
+     "gap_after": 0.3
+    },
+    {
+     "id": 56,
+     "text": "Huge volume lets it negotiate lower costs from suppliers.",
+     "spoken": "Huge volume lets it negotiate lower costs from suppliers.",
+     "hero": "the fourth stop lights",
+     "typed": "LOWER COSTS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 57,
+     "text": "And lower costs mean even lower prices. Then the loop starts again.",
+     "spoken": "And lower costs mean even lower prices. Then the loop starts again.",
+     "hero": "the last arc closes the ring and the whole wheel spins",
+     "typed": "REPEAT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 58,
+     "text": "Costco also keeps its range tiny: fewer than 4,000 items per warehouse.",
+     "spoken": "Costco also keeps its range tiny: fewer than four thousand items per warehouse.",
+     "hero": "move down: a short shelf of a few big boxes",
+     "typed": "COSTCO · <4,000 ITEMS · PER WAREHOUSE · FY2026 FORM 10-K",
+     "gap_after": 0.35
+    },
+    {
+     "id": 59,
+     "text": "A typical supermarket carries tens of thousands.",
+     "spoken": "A typical supermarket carries tens of thousands.",
+     "hero": "a second shelf beside it crowded with tiny boxes, no number on it",
+     "typed": "TYPICAL SUPERMARKET",
+     "gap_after": 0.45
+    },
+    {
+     "id": 60,
+     "text": "Fewer items means much bigger orders of each one. That is bargaining power.",
+     "spoken": "Fewer items means much bigger orders of each one. That is bargaining power.",
+     "hero": "one of the big boxes grows into a full pallet stack",
+     "typed": "BIGGER ORDERS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 61,
+     "text": "The stores themselves are bare warehouses. Concrete floors, products on pallets, no fancy displays.",
+     "spoken": "The stores themselves are bare warehouses. Concrete floors, products on pallets, no fancy displays.",
+     "hero": "move down: the real photo of the warehouse floor with goods on pallets; three tags land on it",
+     "typed": "CONCRETE FLOORS · PALLETS · NO DISPLAYS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "Every saving goes back into lower prices, which feeds the flywheel again.",
+     "spoken": "Every saving goes back into lower prices, which feeds the flywheel again.",
+     "hero": "an arrow from the photo to a price tag whose price drops",
+     "typed": "CHEAPER TO RUN · LOWER PRICES",
+     "gap_after": 0.45
+    },
+    {
+     "id": 63,
+     "text": "Kirkland Signature adds another turn. Costco controls the product, so it can sell high quality for less.",
+     "spoken": "Kirkland Signature adds another turn. Costco controls the product, so it can sell high quality for less.",
+     "hero": "the Kirkland bottles photo with a tag",
+     "typed": "KIRKLAND SIGNATURE · COSTCO'S OWN BRAND",
+     "gap_after": 0.9
+    }
+   ]
+  },
+  {
+   "take": "T07_risks",
+   "lines": [
+    {
+     "id": 64,
+     "text": "But no model is bulletproof. If members stop renewing, half the profit is at stake.",
+     "spoken": "But no model is bulletproof. If members stop renewing, half the profit is at stake.",
+     "hero": "move down: the renewal grid again; the red cards flicker to dashed outlines; the half-ring cracks",
+     "typed": "IF RENEWALS STOP · ≈ HALF OF OPERATING PROFIT AT STAKE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "Rival warehouse clubs, and online stores that deliver in bulk, fight for the same shoppers.",
+     "spoken": "Rival warehouse clubs, and online stores that deliver in bulk, fight for the same shoppers.",
+     "hero": "two plain cards slide in from the sides towards one cart",
+     "typed": "RIVAL CLUBS · ONLINE BULK DELIVERY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 66,
+     "text": "And Costco can only push the fee so far.",
+     "spoken": "And Costco can only push the fee so far.",
+     "hero": "move down: the fee price tag on a short ruler, an arrow pushing it up",
+     "typed": "THE FEE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 67,
+     "text": "Raise it too much, and the deal stops feeling like a deal.",
+     "spoken": "Raise it too much, and the deal stops feeling like a deal.",
+     "hero": "the arrow passes a dashed line and turns red",
+     "typed": "TOO FAR?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 68,
+     "text": "That is why increases have been small, and years apart.",
+     "spoken": "That is why increases have been small, and years apart.",
+     "hero": "two ticks on a rail: the last two increases",
+     "typed": "JUNE 2017 · SEPT 2024 · +$5 GOLD STAR",
+     "gap_after": 0.5
+    },
+    {
+     "id": 69,
+     "text": "Which leaves one question. Is the card a good deal for you?",
+     "spoken": "Which leaves one question. Is the card a good deal for you?",
+     "hero": "the card alone with a question mark; the floor arrow leads to the last aisle and the checkout",
+     "typed": "",
+     "gap_after": 1.3
+    }
+   ]
+  },
+  {
+   "take": "T08_for_you",
+   "lines": [
+    {
+     "id": 70,
+     "text": "Start with the basic card. It depends on how much you save.",
+     "spoken": "Start with the basic card. It depends on how much you save.",
+     "hero": "the Gold Star card and its $65 tag; an empty receipt beside it",
+     "typed": "CHECKOUT · GOLD STAR $65 A YEAR",
+     "gap_after": 0.35
+    },
+    {
+     "id": 71,
+     "text": "Say Costco saves you 5% compared with your usual store. That is only an example.",
+     "spoken": "Say Costco saves you five percent compared with your usual store. That is only an example.",
+     "hero": "the receipt prints its first line; an EXAMPLE tag is slapped on",
+     "typed": "EXAMPLE · YOU SAVE 5% · AN ASSUMPTION, NOT A COSTCO FIGURE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 72,
+     "text": "Then you need to spend about $1,300 a year just to win back the $65 fee.",
+     "spoken": "Then you need to spend about thirteen hundred dollars a year just to win back the sixty-five dollar fee.",
+     "hero": "the sum prints on the receipt and the answer lands big",
+     "typed": "$65 ÷ 5% = $1,300 PER YEAR",
+     "gap_after": 0.35
+    },
+    {
+     "id": 73,
+     "text": "That is roughly $110 a month.",
+     "spoken": "That is roughly a hundred and ten dollars a month.",
+     "hero": "twelve small carts in a row, one per month",
+     "typed": "≈ $108 A MONTH",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "And watch out for the bulk trap.",
+     "spoken": "And watch out for the bulk trap.",
+     "hero": "move up: a tall pallet stack of one product",
+     "typed": "BULK TRAP",
+     "gap_after": 0.3
+    },
+    {
+     "id": 75,
+     "text": "A cheaper price per unit only saves you money if you use it all.",
+     "spoken": "A cheaper price per unit only saves you money if you use it all.",
+     "hero": "two price tags: per pack and per unit",
+     "typed": "PRICE PER UNIT USED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 76,
+     "text": "Thirty-six rolls you need is a deal. A giant tub of food you throw away is not.",
+     "spoken": "Thirty-six rolls you need is a deal. A giant tub of food you throw away is not.",
+     "hero": "left: thirty-six rolls, all ticked off; right: a big tub, half of it greyed out and struck",
+     "typed": "36 ROLLS, ALL USED · HALF WASTED",
+     "gap_after": 0.5
+    },
+    {
+     "id": 77,
+     "text": "Now the upgrade. Executive gives 2% back on most purchases, and costs $65 more.",
+     "spoken": "Now the upgrade. Executive gives two percent back on most purchases, and costs sixty-five dollars more.",
+     "hero": "move up: the Executive card; two tags on it",
+     "typed": "EXECUTIVE · 2% BACK · +$65 A YEAR",
+     "gap_after": 0.35
+    },
+    {
+     "id": 78,
+     "text": "So it only pays off if you spend over $3,250 a year at Costco.",
+     "spoken": "So it only pays off if you spend over three thousand two hundred and fifty dollars a year at Costco.",
+     "hero": "a spending ruler draws on; the break-even tick lands",
+     "typed": "$65 ÷ 2% = $3,250 PER YEAR · BREAK-EVEN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "Spend $2,000 a year, and you get $40 back. Not worth it.",
+     "spoken": "Spend two thousand dollars a year, and you get forty dollars back. Not worth it.",
+     "hero": "a marker left of the tick, in grey",
+     "typed": "EXAMPLE · $2,000 · $40 BACK · −$25",
+     "gap_after": 0.4
+    },
+    {
+     "id": 80,
+     "text": "Spend $6,000, and you get $120. That is $55 ahead.",
+     "spoken": "Spend six thousand, and you get one hundred and twenty. That is fifty-five dollars ahead.",
+     "hero": "a marker right of the tick, in red",
+     "typed": "$6,000 · $120 BACK · +$55",
+     "gap_after": 0.6
+    },
+    {
+     "id": 81,
+     "text": "Now the bigger lesson. The best businesses often do not profit from what they sell.",
+     "spoken": "Now the bigger lesson. The best businesses often do not profit from what they sell.",
+     "hero": "move up to the checkout, laid out in the LEFT two thirds of the frame: a product box with a tiny profit sliver",
+     "typed": "LESSON",
+     "gap_after": 0.35
+    },
+    {
+     "id": 82,
+     "text": "They profit from the relationship. Think of Amazon Prime, gyms, or software subscriptions.",
+     "spoken": "They profit from the relationship. Think of Amazon Prime, gyms, or software subscriptions.",
+     "hero": "three more plain cards fan out beside the Costco card, one per word",
+     "typed": "DELIVERY CLUB · GYM · SOFTWARE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 83,
+     "text": "So when a business has surprisingly low prices, ask what it is really selling. Often, it is access.",
+     "spoken": "So when a business has surprisingly low prices, ask what it is really selling. Often, it is access.",
+     "hero": "a low price tag with a question mark; the cards slide over it",
+     "typed": "LOW PRICE? · ACCESS",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T09_close",
+   "lines": [
+    {
+     "id": 84,
+     "text": "Costco sells products at almost no profit, and charges you for the right to shop.",
+     "spoken": "Costco sells products at almost no profit, and charges you for the right to shop.",
+     "hero": "FINAL PULL-BACK: the whole warehouse floor plan, six aisles; a thick red cart path runs from the entrance through every aisle to the exit",
+     "typed": "HOW COSTCO MAKES MONEY · ≈ 2¢ PER $1 OF PRODUCTS · FEES ≈ HALF OF OPERATING PROFIT · FISCAL 2026",
+     "gap_after": 0.5
+    },
+    {
+     "id": 85,
+     "text": "That is the whole secret.",
+     "spoken": "That is the whole secret.",
+     "hero": "the membership card pings at the entrance; the end label wipes in; the right third of the frame stays empty floor (end screen)",
+     "typed": "",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L001_costco (owner order 15 Dec 2026: no new research). Every number, date, quote, example and source is copied from pipeline/specs/L001_costco.py; nothing was added. The old spec's constants and asserts are copied into films/L019_costco/facts.py and were re-run on 2026-12-16 (all pass).",
+  "SOURCE COMMENTS OF THE OLD SPEC (verbatim; sources checked 2026-11-21): [R] Costco FY2026 Q4/full-year release (52 weeks ended Aug 30, 2026), dollars in millions. [K] Costco FY2026 Form 10-K (filed Oct 2026): members, Executive share of sales, SKUs, warehouses. [F] Fee increase effective Sept 1, 2024 (Costco announcement, widely reported): Gold Star $60->$65, Executive $120->$130, Executive 2% reward cap $1,000->$1,250. Previous increase: June 2017. [H] Company history: Price Club (Sol Price) opened 1976 in San Diego; first Costco opened 1983 in Seattle; $1.50 hot dog + soda since 1985; Costco and Price Club merged in 1993. Markup caps (14% / 15% Kirkland) are reported by press and analysts, not in filings, so said as \"reportedly\".",
+  "SOURCE URLS (old spec description): Costco FY2026 Q4 and full-year results: https://investor.costco.com ; Costco FY2026 Form 10-K: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832 ; membership fee increase effective Sept 1, 2024 (Costco announcement).",
+  "CH1 [R], FISCAL 2026: net sales $297,247M ('almost $300 billion', on screen $297B); membership fees $5,907M ('$5.9 billion'); total revenue 297,247 + 5,907 = $303,154M ('just over $303 billion', $303.2B); merchandise costs $264,279M ($264.3B); SG&A $27,190M ($27.2B, 'the cost of running the business'); operating income $11,685M ('about $11.7 billion'); 303,154 - 264,279 - 27,190 = 11,685 (ties out); net income $9,226M ('over $9 billion', $9.2B). Operating margin 11,685 / 303,154 = 3.85% ('less than four cents on every dollar', on screen 3.9¢ as in the old spec). Fees / revenue = 5,907 / 303,154 = 1.95% ('less than two percent', on screen 1.9%). Fees / operating income = 5,907 / 11,685 = 50.6% ('about half', on screen 51% as in the old spec). Operating income without fees = 11,685 - 5,907 = $5,778M ('under $6 billion', on screen $5.8B): a thought experiment that changes nothing else, said as such.",
+  "HOOK: 'two cents ... on every dollar of products' = operating profit from products per sales dollar = (11,685 - 5,907) / 297,247 = 1.94% (the old spec's merch_margin, 'about two cents of operating profit per dollar sold'); on screen it is labelled OPERATING PROFIT PER $1 OF PRODUCTS and FISCAL 2026. 'About half of its operating profit comes from a membership card' = 50.6% (above).",
+  "CH2 [H]: Price Club opened by Sol Price in 1976 in San Diego, 'one of the first membership warehouses' (old spec wording); first Costco warehouse 1983, Seattle; hot dog + soda combo $1.50 since 1985 (old spec: 'hasn't changed price since nineteen eighty-five'); Costco and Price Club merged in 1993. [K] 939 warehouses at the end of fiscal 2026: US & Puerto Rico 647, Canada 115, other countries 177 (647 + 115 + 177 = 939). The photo on the 1983 beat is an undated archive photo of a Costco warehouse (Salem State Archives), NOT the first Seattle warehouse: label it ARCHIVE PHOTO, never 'the first Costco'.",
+  "CH3: markup caps 14% (most brands) and 15% (Kirkland Signature) are REPORTED by press and analysts, not in company filings: always spoken with 'reportedly' and labelled so on screen. [R] gross margin (297,247 - 264,279) / 297,247 = 11.09% ('about eleven cents kept', so 'about 89 cents went to buy them'). Quote (old spec, quote scene, source 'Costco FY2026 annual report (10-K)'): \"Significantly lower gross margins than most other retailers\": show only these words, as a typeset quote (a recreation, listed in photos.json). Products leave about 2 cents of operating profit per sales dollar: 1.94% (above). 'Cheap prices are not a mistake. They are the marketing' and the free-advertising point are the old spec's own commentary.",
+  "CH4 [K]: paid members at fiscal year end: 2024 76.2M, 2025 81.0M, 2026 84.1M ('about 84 million'); 84.1 - 76.2 = 7.9M ('almost eight million in two years'). Executive members 42.3M = 50.3% of paid members ('about half'); they account for 75.2% of sales ('about three quarters'). Renewal rates: US & Canada 92.3% ('about 92 of every hundred'), worldwide 89.8% ('about 90%'). [F] US fees: Gold Star $65 a year, Executive $130; increase effective Sept 1, 2024: Gold Star $60 -> $65, Executive $120 -> $130; the increase before that was June 2017. [R] fee income FY2025 $5,323M -> FY2026 $5,907M: +11.0% ('about 11%'). 'Almost pure profit', 'paid up front' and 'most members simply paid it' are the old spec's wording.",
+  "CH5 [K]: fewer than 4,000 active SKUs per warehouse ('less than 4,000 active SKUs per warehouse'); 'a typical supermarket carries tens of thousands' is the old spec's wording and has NO figure: never draw a number for it. The flywheel (low prices -> more members -> huge volume -> lower costs -> lower prices), the bare-warehouse and Kirkland points and the risks (members stop renewing, rival warehouse clubs, online bulk delivery, fee hikes that go too far; 'increases have been small and years apart': June 2017, then Sept 2024, +$5 on Gold Star) are the old spec's.",
+  "CH6 EXAMPLES (assumptions, not Costco figures; each carries EXAMPLE on screen): a 5% saving against the usual store is an assumption; $65 / 5% = $1,300 a year, $1,300 / 12 = $108 a month ('roughly $110 a month'). Executive: 2% reward on most purchases, upgrade costs $130 - $65 = $65 more; break-even $65 / 2% = $3,250 a year; $2,000 x 2% = $40 back, $40 - $65 = -$25; $6,000 x 2% = $120 back, $120 - $65 = +$55. The 2% reward is capped at $1,250 a year ($62,500 of spending): cut from the script, may appear as a small note. 'Thirty-six rolls' is the old spec's example. Lesson (Amazon Prime, gyms, software subscriptions; 'often, it is access') is the old spec's.",
+  "CUT from the old script for length: the $62,500 reward-cap line, the warehouse split by country as speech (kept on screen only), the 'investors pay for predictability' line, the growth-by-new-warehouses risk, the spoken subscribe line (the narrator never says follow / subscribe).",
+  "NOT IN THE OLD SPEC, SO NOT IN THE FILM: any figure for supermarket item counts, Kirkland's share of sales, competitors' names, stock price or valuation, hot dog sales volume, any quote from a founder."
+ ]
+}
