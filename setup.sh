@@ -22,4 +22,11 @@ ls /usr/share/fonts/opentype/inter/InterDisplay-Black.otf >/dev/null 2>&1 || \
 python3 -m pip install -q skia-python || echo "WARNING: skia-python not installed (cinematic-film skill)"
 python3 -c "import skia" 2>/dev/null || { apt-get install -y -q libegl1 libgl1 >/dev/null 2>&1 || \
   (apt-get update -q >/dev/null 2>&1 && apt-get install -y -q libegl1 libgl1 >/dev/null 2>&1) || echo "WARNING: libegl1 missing"; }
+# natural narrator for films (Chatterbox, owner asked for a human-sounding voice, 16 Dec 2026): own venv, CPU torch
+if [ ! -x /home/user/tts-venv/bin/python ] || ! /home/user/tts-venv/bin/python -c "import chatterbox, faster_whisper" 2>/dev/null; then
+  python3 -m venv /home/user/tts-venv
+  /home/user/tts-venv/bin/pip install -q --upgrade pip
+  /home/user/tts-venv/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+  /home/user/tts-venv/bin/pip install -q chatterbox-tts faster-whisper soundfile || echo "WARNING: chatterbox voice not installed"
+fi
 echo "Setup complete."

@@ -17,7 +17,8 @@ case "$STEP" in
     python3 $S/make_beats.py --project "$P" 2>&1 | q
     ENGINE=$(python3 -c "import json;print(json.load(open('$P/meta.json')).get('engine') or json.load(open('films/_kit/voice.json')).get('engine','kokoro'))")
     if [ "$ENGINE" = chatterbox ] && [ "${KEEP_TAKES:-0}" != 1 ]; then
-      /home/user/tts-venv/bin/python tools/chatterbox_film.py "$P" 2>&1 | grep -v -i "warn\|deprecat\|Sampling" | tail -20
+      /home/user/tts-venv/bin/python tools/chatterbox_film.py "$P" > "$P/audio/chatterbox.log" 2>&1 || { tail -20 "$P/audio/chatterbox.log"; echo "chatterbox voice FAILED"; exit 1; }
+      grep -v -i "warn\|deprecat\|Sampling" "$P/audio/chatterbox.log" | tail -20
     elif [ "$ENGINE" != chatterbox ]; then
       python3 $S/tts_say.py --project "$P" --cmd "python3 $PWD/tools/kokoro_take.py {txt} {out} $VOICE $SPEED 650" 2>&1 | q
     fi
