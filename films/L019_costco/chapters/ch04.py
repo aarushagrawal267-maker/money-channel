@@ -239,7 +239,9 @@ def build(film, doc, ctx):
     base = fy + 470
     xa, xb = X - 1390, X - 520
     pa = add(Boxes(xa, base, F.FEES_25 / 1e9, cols=2, box_w=300, box_h=215, gap=22, t_in=L(51) - 0.5, dur=0.5, rgb=G1, t_out=t_sw, sfx=False))
-    pb = add(Boxes(xb, base, F.FEES / 1e9, cols=2, box_w=300, box_h=215, gap=22, t_in=t_fee - 0.2, dur=0.9, rgb=RED, t_out=t_sw))
+    pb = add(Boxes(xb, base, F.FEES / 1e9, cols=2, box_w=300, box_h=215, gap=22, t_in=t_fee - 0.2, dur=0.9, rgb=RED, t_out=t_sw, sfx=False))
+    for dt in (-0.2, 0.25, 0.7):                                                # final stage: three pops instead of six in one second
+        film.cue("pop", t_fee + dt, 0.4)
     add(Txt("FISCAL 2025", xa, pa.top_y - 300, 118, L(51) - 0.3, rgb=GREY, track=0.06, t_out=t_sw))
     add(Num(xa, pa.top_y - 60, 230, F.FEES_25 / 1e9, L(51) - 0.2, dur=0.01, decimals=1, prefix="$", suffix="B", rgb=G1, t_out=t_sw, sfx=False))
     add(Txt(F.FY, xb, pa.top_y - 300, 118, t_fee - 0.1, rgb=GREY, track=0.06, t_out=t_sw))

@@ -190,7 +190,9 @@ def build(film, doc, ctx):
     fx, fy = ctx.st(3, 5)
     t_two, t_real, t_door = W(38, "Two"), W(38, "real"), W(38, "door")
     nxc = X - 880
-    n2 = add(Num(nxc, fy + 330, 950, left_c, L(38) - 0.15, dur=0.01, suffix="¢", hit=0.4))
+    n2 = add(Num(nxc, fy + 330, 950, left_c, L(38) - 0.15, dur=0.01, suffix="¢", sfx=False))
+    film.cue("boom", L(38) - 0.15, 0.5)                                         # the film's ONE boom: the hook's number, explained (final stage)
+    film.shake(L(38) - 0.12, 10, 0.35)
     add(PenMark("ellipse", nxc, fy, n2.width(res) + 330, 900, t_in=t_two + 0.45, dur=0.5, width=17, seed=7, rot=-2, rgb=WHITE))
     add(Txt("PER $1 OF PRODUCTS SOLD", nxc, fy + 620, 135, L(38) + 0.1, rgb=GREY, track=0.06))
     note(f"OPERATING PROFIT, FEES EXCLUDED  ·  {F.FY}", nxc, fy + 745, L(38) + 0.3)

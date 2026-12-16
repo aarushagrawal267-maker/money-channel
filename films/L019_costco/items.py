@@ -31,6 +31,10 @@ Written for this film (warehouse pictograms, white paper on a charcoal floor, on
                 or crowded with tiny ones).  box(level, i)
     Arc         (stage 3) an arc of a ring that draws on, solid or dashed (a share ring 'at stake')
     Shift       (stage 3) slides any other item from one offset to another (a card closing in, a price sign pushed up)
+    Rolls       (stage 4) n paper rolls seen from above in a grid (a ring with a dark core); they pop on grey and a
+                sweep turns them white on cue ("all of them used")
+    Tub         (stage 4) a big tub from the side in white line, filled; on cue the lower part of the filling goes
+                dark and hatched (the part that is thrown away). A pictogram: no brand, no quantity
 
 Copied unchanged from films/L018_airlines/items.py (reusable, look-aware):
     Rule        a straight (optionally dashed) line that draws on: ceilings, brackets, axes, lens guides
@@ -1421,3 +1425,119 @@ class Shift(Item):
     def draw(self, c, res, t):
         dx, dy = self.offset(t)
         c.save(); c.translate(dx, dy); self.child.draw(c, res, t); c.restore()
+
+
+# ====================================================================== added by stage 4 (chapter 6)
+
+class Rolls(Item):
+    """n paper rolls seen from above, in a grid: each a disc with a dark core. They pop on in grey (row by row) and a
+    sweep turns them white from t_use ("every one of them gets used").
+    Rolls(x, y, n, cols, t_in, r=70, gap=22, dur=0.5, t_use=None, use_dur=0.7, rgb=None, dim=(128, 126, 124))
+    (x, y) = centre of the grid;  .w, .h = its size."""
+    z = 18
+
+    def __init__(self, x, y, n, cols, t_in, r=70, gap=22, dur=0.5, t_use=None, use_dur=0.7, rgb=None, dim=(128, 126, 124), t_out=None, z=None,
+                 sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.n, self.cols, self.r, self.gap, self.dur = x, y, n, cols, r, gap, dur
+        self.t_use, self.use_dur, self.dim = t_use, use_dur, dim
+        self.rgb = rgb if rgb is not None else self.st.ink
+        self.rows = (n + cols - 1) // cols
+        self.w, self.h = cols * 2 * r + (cols - 1) * gap, self.rows * 2 * r + (self.rows - 1) * gap
+
+    def xy(self, k):
+        p = 2 * self.r + self.gap
+        return self.x - self.w / 2 + self.r + (k % self.cols) * p, self.y - self.h / 2 + self.r + (k // self.cols) * p
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 200, self.y - self.h / 2 - 200, self.x + self.w / 2 + 200, self.y + self.h / 2 + 200)
+
+    def cues(self):
+        out = [("pop", self.t_in, 0.4, {})]
+        if self.t_use is not None:
+            out.append(("ticks", self.t_use, 0.35, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t_in:
+            return
+        for k in range(self.n):
+            u = ramp(t, self.t_in + self.dur * k / self.n, 0.22)
+            if u <= 0:
+                continue
+            x, y = self.xy(k)
+            s = ease_out_back(u, 1.4)
+            v = ramp(t, self.t_use + self.use_dur * k / self.n, 0.18) if self.t_use is not None else 0.0
+            col = tuple(self.dim[i] + (self.rgb[i] - self.dim[i]) * v for i in range(3))
+            if v > 0:
+                c.drawCircle(x, y, self.r * 1.25, paint(self.rgb, 0.10 * a * v * self.st.glow, blur=self.r * 0.5))
+            c.drawCircle(x, y, self.r * s, paint(col, a * clamp(u * 2)))
+            c.drawCircle(x, y, self.r * 0.70 * s, paint((0, 0, 0), 0.10 * a, stroke=self.r * 0.07))       # the wound paper
+            c.drawCircle(x, y, self.r * 0.36 * s, paint((24, 24, 26), a * clamp(u * 2)))                 # the core
+            c.drawCircle(x, y, self.r * 0.36 * s, paint((120, 104, 84), 0.9 * a * clamp(u * 2), stroke=self.r * 0.09))
+
+
+class Tub(Item):
+    """A big tub seen from the side, in white line: tapered body, a rim, a handle. It is filled (pale) up to `level`;
+    from t_waste the lower `waste` share of the filling goes dark and hatched: the part that is thrown away.
+    Tub(x, y, w, h, t_in, level=0.86, waste=0.6, t_waste=None, dur=0.6, width=16)   (x, y) = centre.
+    A pictogram (rule 7: say ILLUSTRATION next to it); no brand and no quantity is drawn."""
+    z = 18
+
+    def __init__(self, x, y, w, h, t_in, level=0.86, waste=0.6, t_waste=None, dur=0.6, width=16, rgb=None, fill=(196, 194, 190), t_out=None,
+                 z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.w, self.h, self.level, self.waste, self.t_waste, self.dur, self.wd = x, y, w, h, level, waste, t_waste, dur, width
+        self.rgb = rgb if rgb is not None else self.st.ink
+        self.fill = fill
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 300, self.y - self.h / 2 - 400, self.x + self.w / 2 + 300, self.y + self.h / 2 + 300)
+
+    def cues(self):
+        out = [("pop", self.t_in, 0.5, {})] if self.sfx else []
+        if self.sfx and self.t_waste is not None:
+            out.append(("slide", self.t_waste, 0.4, {}))
+        return out
+
+    def _body(self):
+        W, H = self.w, self.h
+        tw, bw = W * 0.5, W * 0.39                              # half widths at the top and at the bottom
+        p = skia.Path()
+        p.moveTo(-tw, -H / 2); p.lineTo(tw, -H / 2); p.lineTo(bw, H / 2 - 40); p.quadTo(bw, H / 2, bw - 40, H / 2)
+        p.lineTo(-bw + 40, H / 2); p.quadTo(-bw, H / 2, -bw, H / 2 - 40); p.close()
+        return p
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.35); a = self.fade(t) * clamp(u * 2)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        s = ease_out_back(u, 1.2)
+        body = self._body()
+        c.save(); c.translate(self.x, self.y); c.scale(s, s)
+        c.save(); c.clipPath(body, skia.ClipOp.kIntersect, True)
+        top = -H / 2 + H * (1 - self.level)
+        c.drawRect(skia.Rect.MakeLTRB(-W / 2, top, W / 2, H / 2), paint(self.fill, a))
+        if self.t_waste is not None:
+            v = ease_out_cubic(ramp(t, self.t_waste, self.dur))
+            if v > 0:
+                wt = H / 2 - (H / 2 - top) * self.waste * v
+                c.drawRect(skia.Rect.MakeLTRB(-W / 2, wt, W / 2, H / 2), paint((58, 58, 62), a))
+                c.save(); c.clipRect(skia.Rect.MakeLTRB(-W / 2, wt, W / 2, H / 2))
+                hp = paint((120, 120, 126), 0.8 * a, stroke=9)
+                for k in range(-10, 30):
+                    c.drawLine(-W / 2 + k * 70, H / 2, -W / 2 + k * 70 + H, -H / 2, hp)
+                c.restore()
+                c.drawLine(-W / 2, wt, W / 2, wt, paint(self.rgb, a, stroke=8))
+        c.restore()
+        lp = paint(self.rgb, a, stroke=self.wd); lp.setStrokeJoin(skia.Paint.kRound_Join); lp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawPath(body, lp)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-W * 0.54, -H / 2 - 62, W * 0.54, -H / 2 + 8), 24, 24), paint((34, 34, 38), a))      # the rim
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-W * 0.54, -H / 2 - 62, W * 0.54, -H / 2 + 8), 24, 24), lp)
+        hd = skia.Path(); hd.moveTo(-W * 0.5, -H / 2 + 60); hd.cubicTo(-W * 0.36, H * 0.18, W * 0.36, H * 0.18, W * 0.5, -H / 2 + 60)       # the handle, hanging
+        c.drawPath(hd, paint(self.rgb, 0.55 * a, stroke=self.wd * 0.6))
+        c.restore()

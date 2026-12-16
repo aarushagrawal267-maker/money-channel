@@ -2,10 +2,12 @@
 
 Long cinematic film, 1920x1080, **6:27.9 (387.85 s)**, 85 lines, 9 takes. "How Costco Makes Money (It's Not the
 Groceries)". Remake of `L001_costco` (owner order: no new research; use only the old spec's facts).
-Built in stages by several agents. **STATE: stages 1-3 done (16 Dec 2026): script, voice, board plan, scaffold and
-chapters 1-5 (0:00-5:07).** Chapter 6, the finale, sound, the final render and the pipeline spec remain (checklist
-at the end; "Stage 2" and "Stage 3" below say what chapters 2-5 put on the board and what the next writer can reuse).
-Nothing is uploaded, scheduled, committed or pushed by the stages; the parent session does that.
+Built in stages by several agents (16 Dec 2026). **STATE: FINISHED (stage 4).** All six chapters and the finale are
+built, the full film is rendered and reviewed: `out/final_captions.mp4` (1920x1080, burned captions), `out/final.mp4`
+(no captions), `out/captions.srt`, `credits.md`, `out/contact_sheet_final.jpg`; pipeline spec
+`pipeline/specs/L019_costco.json`, `output/L019_costco.mp4`, thumbnail and `output/L019_costco_chapters.txt` (from
+`tools/film_spec.py`). Nothing is uploaded or scheduled; stage 4 committed and pushed nothing.
+("Stage 2", "Stage 3" and "Stage 4" below say what each chapter put on the board.)
 
 Model for structure and quality: `films/L018_airlines/` (finished; read its `STATE.md` for more tricks). This film
 must NOT look like it: L018 is `night`, navy + gold, a route map of six gates; this one is `charcoal`, white paper
@@ -208,6 +210,69 @@ For the next writer (chapter 6, finale, review):
   (fine at 1080p, hidden by the probe tile's label); ch4 B line 41 leaves the right third of the frame empty for 7 s
   (the cards and signs fill the left two thirds; the pull-back for line 42 fills it).
 
+## Done (stage 4): chapter 6, the finale, the finished film
+
+**Chapter 6 IS THE CARD WORTH IT?** (aisle 6, up; `chapters/ch06.py`, lines 70-83). Every sum is a worked EXAMPLE.
+- A k0, 70-73: a GOLD STAR `MemberCard` with a `$65` A YEAR sign; a `Receipt` GOLD STAR · BREAK-EVEN prints with the
+  voice: SAVING VS USUAL STORE 5 % (AN ASSUMPTION, NOT A COSTCO FIGURE; red EXAMPLE tag slapped on "example"), THE FEE
+  $65, SPEND PER YEAR `$1,300` (ringed), `$65 ÷ 5% = $1,300`. Lines 70-72 are framed closer (zoom x 1.10-1.125); the
+  pull-back for line 73 brings in `≈ $108` A MONTH and twelve small `Cart`s (one per month; `$1,300 ÷ 12 · EXAMPLE`).
+- B k1, 74-76: red tag BULK TRAP; a pallet of 20 cartons (ONE PRODUCT, BY THE PALLET), an arrow, a sign PER UNIT: LOWER
+  (no price: none is in the old spec) that gets a red USED tag on "use it all". Re-dressed for line 76 (`t_sw` =
+  E(75) - 0.15): `Rolls` 6 x 6, `36` ROLLS, ALL USED, ringed in red on "deal"; a `Tub` (ONE HUGE TUB) whose filling goes
+  dark and hatched on "throw away", struck in red pen: THROWN AWAY. No quantity or share is stated for the tub.
+- C k2, 77-78: red tag THE UPGRADE; a dark EXECUTIVE card; `2%` REWARD (MOST PURCHASES · CAPPED AT $1,250 A YEAR);
+  red `+$65` EXTRA FEE, PER YEAR ($130 − $65 · US FEES SINCE SEPT 1, 2024). Line 78: `$3,250` A YEAR TO BREAK EVEN
+  ($65 ÷ 2%) over one bar SPENT AT COSTCO whose last 2 % is a white sliver ringed in red: 2% BACK = $65; EXAMPLE tag.
+- D k3, 79-80: a spending ruler $0-$7,000 with a dashed line BREAK-EVEN $3,250 (EXAMPLE tag). `$2,000`: a white bar
+  $40 BACK beside a taller red bar $65 EXTRA FEE, grey `−$25` BEHIND. `$6,000`: $120 BACK against the same red bar,
+  white `+$55` AHEAD ringed in red (bars to one scale: 2.7 px per dollar).
+- E k4, 81: red tag THE LESSON; one grey carton THE PRODUCT whose right edge is a white sliver ringed in red: PROFIT,
+  A SLIVER (ILLUSTRATION · NOT TO SCALE); an arrow to a dashed card with "?".
+- F k5 (the checkout), 82-83: the membership card (WAREHOUSE CLUB) and three plain grey cards on their words: DELIVERY
+  CLUB (the narrator says Amazon Prime; no logo), GYM, SOFTWARE (ILLUSTRATION · NO REAL CARDS OR COMPANIES). Line 82 is
+  framed closer on the cards (zoom x 1.2). Line 83: a LOW PRICE sign with "?", an arrow, a dashed box with "?", then
+  `ACCESS` (size 450, red pen underline). From L(83) + 0.65 (6:09.6) the block sits in the LEFT two thirds of the frame.
+
+**Finale** (`chapters/finale.py`, lines 84-85, 6:15.6-6:27.9). One zoom about a fixed screen point from the checkout to
+the whole floor plan, arriving on "charges" (about 378.6 s), then a held, slowly drifting frame (`film.fade_out` = 0.7).
+The final frame: the wall fills 4 %-65 % of the width and 13 %-73 % of the height; the racks brighten
+(`ctx.plan.lift_t`); the cart's path is one red `Trail` (width 290) that leaves from under a big membership card lying
+across the ENTRANCE, runs down each aisle in the lane between its stations and the rack (x = aisle + 2175), rounds every
+rack end between the rack and the next aisle's sign (y = -1090 / 14560) and leaves at the EXIT. Hits: the card drops on
+"charges", white `Ping` rings on "right (to shop)"; the red end label HOW COSTCO MAKES MONEY on "That is the whole
+secret"; then, AFTER the last caption has gone (E(85) + 0.45 and + 1.25), the hook paid off under the board: `≈ 2¢`
+OPERATING PROFIT PER $1 OF PRODUCTS and red `≈ 51%` OF OPERATING PROFIT: MEMBERSHIP FEES · FISCAL 2026. These two sit at
+82-87 % of the frame height, inside the caption band, on purpose: they are drawn above the caption mask (z 96) and
+appear only when no caption is left (the board needs the height above; if captions ever run later, move them).
+- **End-screen area**: from 6:09.6 to the last frame the RIGHT THIRD of the frame is empty floor on purpose (YouTube
+  end-screen cards, last 16 s = from 6:11.9). The 3 s pull-back (6:15.6-6:18.6) necessarily sweeps other aisles through it.
+- New reusable items in `items.py`: `Rolls` (paper rolls from above; a sweep turns them white), `Tub` (a tub in line whose
+  filling goes dark and hatched on cue).
+- Changed from LAYOUT.md, and why: A has no "$65 ÷ 5%" line as a hero (it is the receipt's last small row) and the month
+  is a grid of twelve carts; B re-dresses in place (the pallet and sign, then rolls and tub) and has no "HALF WASTED"
+  (no share is a fact); C shows the break-even as a bar with its 2 % sliver, D owns the ruler; E and F are two stations
+  (the lesson; the cards + ACCESS); the finale's payoff uses `≈ 51%` (the film's on-screen figure) instead of "≈ HALF",
+  and the card at the entrance replaces the small ENTRANCE word. P08 (carts) stayed unused. Labels changed for rule 4:
+  PER UNIT: LOWER + USED (not "PRICE PER UNIT USED"), ONE HUGE TUB, REWARD, EXTRA FEE, A YEAR TO BREAK EVEN.
+- **Handed-over fixes** (earlier chapter files edited by stage 4):
+  - `ch02.py` line 22: the photo note is now NOT THE 1983 BUILDING (right-aligned under the photo); with the white tag
+    it reads ARCHIVE PHOTO · NOT THE 1983 BUILDING (the tag's words are not repeated in the note: side by side
+    "ARCHIVE PHOTO | ARCHIVE PHOTO · ..." read as a stutter). No more "undated / not the first warehouse" beside "1983".
+  - `ch01.py`: station C got the note PRICE SIGN AND CARD: ILLUSTRATIONS (bottom right), station F the note ILLUSTRATIONS
+    beside the A MEMBERSHIP tag (it stays inside the pushed-in frame of line 17). `photos.json` `recreations`: C3 now
+    names chapter 1's signs and cards; C6 lists everything drawn in chapter 6 and the finale.
+  - `ch03.py` line 38: the `2¢` has `sfx=False` and carries the film's ONE `boom` (gain 0.5) and a small shake.
+  - `ch04.py` F: the red fee `Boxes` has `sfx=False` and three hand-placed pops (it made six pops in 0.9 s).
+- **Continuity pass**: the 3 s around every chapter boundary (`out/contact_boundaries.jpg`), every station move of
+  chapter 6 and the whole pull-back (`out/probe/strip_375.40_379.00.jpg`) were probed: no item of one chapter shows in
+  another, every title card reads, nothing collides in the wide shot.
+- **Sound**: 280 cues (boom 1, impact 32, marker 3, pencil 52, pop 79, riser 5, shimmer 16, slide 34, snip 1, stamp 4,
+  ticks 1, whoosh 52). One boom (164.8 s, the 2¢ of line 38); a quiet `riser` (gain 0.28, 1.3 s) into chapters 2-6
+  (finale.py). Bursts thinned: ch4 F (6 pops -> 3), ch6 B's pallet (4 pops -> 1), chapter 6's twelve carts (one pencil
+  cue). Densest second now: 5 cues (57.0 s). Mix: -15.0 LUFS.
+RENDER_PLACEHOLDER
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | State |
@@ -217,8 +282,8 @@ For the next writer (chapter 6, finale, review):
 | 3 Prices on purpose | `chapters/ch03.py` | 28-38 | 116.21 | 167.90 | 52 s | BUILT |
 | 4 The membership machine | `chapters/ch04.py` | 39-53 | 169.20 | 238.07 | 69 s | BUILT |
 | 5 The flywheel (64-69: the risks) | `chapters/ch05.py` | 54-69 | 239.37 | 306.81 | 67 s | BUILT |
-| 6 Is the card worth it? | `chapters/ch06.py` | 70-83 | 308.11 | 374.85 | 67 s | to build |
-| Finale | `chapters/finale.py` | 84-85 | 375.55 | 387.85 | 12.3 s | to build (a plain pull-back stands in) |
+| 6 Is the card worth it? | `chapters/ch06.py` | 70-83 | 308.11 | 374.85 | 67 s | BUILT |
+| Finale | `chapters/finale.py` | 84-85 | 375.55 | 387.85 | 12.3 s | BUILT |
 
 Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. The spoken text of each line: `script.json` (its `hero` and
 `typed` fields are the plan for each line; LAYOUT.md groups them into stations).
@@ -364,15 +429,10 @@ the chapter before. Do not edit scene files while a render runs (the workers imp
       720p draft of chapters 2-3
 - [x] `chapters/ch04.py` (lines 39-53): mini cards, renewals grid, funnel, re-priced signs; probe + strips + sheet + 720p draft
 - [x] `chapters/ch05.py` (lines 54-69): the turning `Wheel`, racks (no supermarket number), the risks (cooler); 720p draft of chapters 4-5
-- [ ] `chapters/ch06.py` (lines 70-83): EXAMPLE on every sum; right third calm from line 82 (end screen); it opens on the card
-      (ch5 F ends on the card and a `?`); P08 (carts) is still unused
-- [ ] `chapters/finale.py` (lines 84-85): the floor plan, the red cart path, the end label; `film.fade_out = 0.7`
-- [ ] Sound: decide the film's ONE `boom` (suggested: the `2¢` of line 38 or the 51 % of line 14; none placed yet);
-      a quiet `riser` into chapters 2-6 (and under the wheel's spin-up, 251.5 s); check cue density (`render.py --cues`:
-      225 cues with chapters 1-5 built)
-- [ ] Continuity pass over every chapter boundary (U-turns) and the whole-board pull-back
-- [ ] `tools/film_build.sh films/L019_costco final` (about 50 min on this 4-CPU machine; background), then look at
-      30+ frames (`out/contact_sheet_final.jpg`)
-- [ ] `credits.md` (written by `final`), `python3 tools/film_spec.py films/L019_costco` (pipeline spec, thumbnail,
-      chapters file); set `pipeline/remake_queue.json` status (parent session)
+- [x] `chapters/ch06.py` (lines 70-83), `chapters/finale.py` (lines 84-85), probes + strips + contact sheet
+- [x] Sound: one boom (line 38), risers into chapters 2-6, cue bursts thinned
+- [x] Continuity pass over every chapter boundary and the whole-board pull-back
+- [x] `tools/film_build.sh films/L019_costco final`; `out/contact_sheet_final.jpg` reviewed
+- [x] `credits.md`; `tools/film_spec.py` (pipeline spec, thumbnail, chapters file)
+- [ ] Parent session: set `pipeline/remake_queue.json` status, commit, schedule the upload
 - [ ] NOT for the stages: upload, schedule, commit, push

@@ -5,7 +5,7 @@ Stations (ctx.st(2, k), k in visiting order, bottom to top):
     A k=0  lines 18-19  1976: a paper card PRICE CLUB / SAN DIEGO / SOL PRICE; a warehouse in white line, MEMBERS ONLY
                         over its entrance, a membership card at the door
     B k=1  lines 20-21  SOL PRICE'S IDEA: a fee tag for the door + a price that is almost all cost; a small loop that turns
-    C k=2  line 22      1983, SEATTLE; the undated archive photo (tagged ARCHIVE PHOTO, NOT the first warehouse)
+    C k=2  line 22      1983, SEATTLE; the undated archive photo (tagged ARCHIVE PHOTO, noted NOT THE 1983 BUILDING)
     D k=3  line 23      1985: the hot dog photo and the $1.50 sign
     E k=4  lines 24-25  1993: two name cards, MERGED; then 939 warehouses as dots in three groups (end of fiscal 2026)
     F k=5  lines 26-27  the price sign of 1985 and the same sign today, a flat line between them; a rising price is
@@ -110,7 +110,7 @@ def build(film, doc, ctx):
     p6 = add(Print("P06", pcx, pcy, pw6, rot=0.7, t_in=L(22) - 0.45, pin=False, border=0.02))
     ph6 = p6.size_from(doc.meta)[1]
     add(Tag("ARCHIVE PHOTO", pcx - pw6 / 2 + 20, pcy + ph6 / 2 + 45, 108, L(22) + 0.2, rot=0.7, rgb=WHITE, align="left"))
-    note("UNDATED  ·  NOT THE FIRST WAREHOUSE", pcx + pw6 / 2, pcy + ph6 / 2 + 150, L(22) + 0.5, align="right")
+    note("NOT THE 1983 BUILDING", pcx + pw6 / 2, pcy + ph6 / 2 + 150, L(22) + 0.5, align="right")       # read with the tag: ARCHIVE PHOTO · NOT THE 1983 BUILDING
     frame(L(22) + 0.5, X - 40, cy, SW, SH, rot=-0.2, light=(X - 900, cy - 200), radius=2600)
     frame(W(22, "Seattle") + 0.4, X + 50, cy, SW, SH, zoom=Z * 1.03, rot=0.1, light=(pcx - 200, pcy), radius=2400)
     frame(t_copy + 0.45, X - 30, cy + 10, SW, SH, zoom=Z * 1.05, rot=-0.1, light=(X - 1150, cy + 400), radius=2000, strength=0.45)

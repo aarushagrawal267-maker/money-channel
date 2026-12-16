@@ -1,0 +1,633 @@
+{
+ "id": "L019_costco",
+ "film": true,
+ "format": "long",
+ "title": "How Costco Makes Money (It's Not the Groceries)",
+ "description": "Costco sold about $297 billion of products in fiscal 2026, yet the products themselves earned it only about 2 cents of operating profit per dollar. The real engine is membership: $5.9 billion in fees, less than 2% of revenue but about half of operating profit. Here's how the model works, how it started, what could break it, and what it means for you as a shopper.\n\nSources:\n- Costco FY2026 Q4 and full-year results (52 weeks ended Aug 30, 2026): https://investor.costco.com\n- Costco FY2026 Form 10-K (members, renewal rates, Executive share of sales, SKUs, warehouses): https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832\n- Membership fee increase effective Sept 1, 2024 (Costco announcement)\nMarkup caps are as reported by press and analysts, not company filings. The 5% saving and the spending examples are illustrations, not Costco figures. All company figures are for fiscal 2026 unless a date is shown.\n\nFor education only. Not financial or investment advice.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#costco #businessmodel #businessbreakdown #howcompaniesmakemoney #personalfinance",
+ "tags": [
+  "costco",
+  "business model",
+  "how costco makes money",
+  "membership business",
+  "business breakdown",
+  "costco executive membership",
+  "kirkland signature",
+  "economics explained",
+  "retail business"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo gana dinero Costco (no es vendiendo comida)",
+   "summary": "Costco vendió unos $297 mil millones en productos en el año fiscal 2026, pero esos productos le dejaron solo unos 2 centavos de beneficio operativo por dólar. El verdadero motor son las membresías: $5.9 mil millones en cuotas, menos del 2% de los ingresos pero cerca de la mitad del beneficio operativo."
+  },
+  "pt": {
+   "title": "Como a Costco ganha dinheiro (não é vendendo comida)",
+   "summary": "A Costco vendeu cerca de $297 bilhões em produtos no ano fiscal de 2026, mas esses produtos renderam só uns 2 centavos de lucro operacional por dólar. O verdadeiro motor é a assinatura: $5.9 bilhões em taxas, menos de 2% da receita, mas cerca de metade do lucro operacional."
+  },
+  "hi": {
+   "title": "Costco पैसा कैसे कमाती है (किराने से नहीं)",
+   "summary": "वित्त वर्ष 2026 में Costco ने करीब $297 अरब का सामान बेचा, पर इन प्रोडक्ट्स से हर डॉलर पर सिर्फ़ करीब 2 सेंट का ऑपरेटिंग मुनाफ़ा हुआ। असली इंजन है मेंबरशिप: $5.9 अरब की फीस, जो कमाई का 2% से भी कम है पर ऑपरेटिंग मुनाफ़े का करीब आधा।"
+  },
+  "id": {
+   "title": "Cara Costco Cari Untung (Bukan dari Jualan Makanan)",
+   "summary": "Costco menjual produk senilai sekitar $297 miliar pada tahun fiskal 2026, tapi produk itu hanya menghasilkan sekitar 2 sen laba operasi per dolar. Mesin sebenarnya adalah keanggotaan: $5.9 miliar dari iuran, kurang dari 2% pendapatan tapi sekitar separuh laba operasi."
+  },
+  "de": {
+   "title": "Wie Costco Geld verdient (nicht mit Lebensmitteln)",
+   "summary": "Costco verkaufte im Geschäftsjahr 2026 Waren für rund $297 Milliarden, verdiente daran aber nur etwa 2 Cent operativen Gewinn pro Dollar. Der eigentliche Motor sind die Mitgliedschaften: $5.9 Milliarden an Gebühren, weniger als 2% des Umsatzes, aber etwa die Hälfte des operativen Gewinns."
+  },
+  "fr": {
+   "title": "Comment Costco gagne de l'argent (pas avec les courses)",
+   "summary": "Costco a vendu environ $297 milliards de produits sur l'exercice 2026, mais ces produits ne lui ont rapporté qu'environ 2 cents de bénéfice d'exploitation par dollar. Le vrai moteur, ce sont les abonnements : $5.9 milliards de cotisations, moins de 2 % du chiffre d'affaires mais environ la moitié du bénéfice d'exploitation."
+  }
+ },
+ "thumbnail": {
+  "big": "$5.9B",
+  "line": "COSTCO'S REAL BUSINESS",
+  "tag": "IT'S NOT GROCERIES",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/costco_storefront_sign.jpg",
+   "focus": [
+    0.4,
+    0.4
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Two cents. That is about what Costco earns on every dollar of products it sells.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Last year, it sold almost three hundred billion dollars worth of them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet the company still made over nine billion dollars in profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where does the money really come from?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About half of its operating profit comes from a membership card.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here is how that works, and why the hot dog still costs a dollar fifty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And by the end, whether the card is worth it for you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Follow the money. Last year Costco took in just over three hundred and three billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take away what it paid for the products themselves.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then take away the cost of running the business: staff, warehouses, trucks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What is left is operating profit: about eleven point seven billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is less than four cents on every dollar that comes in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the membership fees? Only five point nine billion dollars. Less than two percent of revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But here is the twist. Those same fees made up about half of Costco's operating profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If Costco stopped charging fees and changed nothing else, that profit would fall to under six billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So Costco is not really in the grocery business. It is in the membership business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And that idea is older than Costco itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-six, Sol Price opened Price Club in San Diego.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was one of the first membership warehouses.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His insight was simple. Charge a small fee to join, and keep prices barely above cost.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The people who pay to get in come back again and again, to get their money's worth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen eighty-three, Costco opened its first warehouse in Seattle, copying the model and pushing it further.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From nineteen eighty-five, its hot dog and soda combo cost a dollar fifty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-three, Costco and Price Club merged.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today, Costco runs nine hundred and thirty-nine warehouses.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the hot dog combo? Still a dollar fifty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why would a company never raise that price? Because the price is the point.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every time a news story says the hot dog is still a dollar fifty, Costco gets free advertising.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It tells you, before you walk in, that prices here are fair.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cheap prices are not a mistake. They are the marketing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the whole store follows the rule. Costco reportedly caps its markup at fourteen percent on most brands.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On its own brand, Kirkland Signature, the cap is reportedly fifteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The accounts agree. Of every dollar of products sold, about eighty-nine cents went to buy them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costco kept about eleven cents to run the entire company.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its own annual report says it runs on significantly lower gross margins than most other retailers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is not an accident. It is the strategy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After staff, buildings and shipping, the products leave about two cents of operating profit per dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two cents. So the real money has to come from the door.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costco now has about eighty-four million paid members.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In just two years, it added almost eight million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the US, a basic Gold Star membership costs sixty-five dollars a year. Executive costs one hundred and thirty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Those fees are almost pure profit. No product to buy, no shelf to stock.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And members pay up front, before they have bought a single thing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then they renew. In the US and Canada, about ninety-two of every hundred members pay again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Worldwide, it is about ninety percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then there is the upgrade. About half of paid members now pay for Executive.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And those members account for about three quarters of all Costco sales.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Because people renew so reliably, Costco can even raise the fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In September twenty twenty-four, Gold Star went from sixty dollars to sixty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Executive went from one twenty to one thirty. Most members simply paid it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Partly as a result, fee income grew about eleven percent last year, to five point nine billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So Costco knows, a year in advance, where about half of its operating profit will come from.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the card only sells while prices stay low. And that takes a flywheel.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Low prices attract more members.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More members means Costco buys in enormous volume.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Huge volume lets it negotiate lower costs from suppliers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And lower costs mean even lower prices. Then the loop starts again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costco also keeps its range tiny: fewer than four thousand items per warehouse.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A typical supermarket carries tens of thousands.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fewer items means much bigger orders of each one. That is bargaining power.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The stores themselves are bare warehouses. Concrete floors, products on pallets, no fancy displays.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every saving goes back into lower prices, which feeds the flywheel again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Kirkland Signature adds another turn. Costco controls the product, so it can sell high quality for less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But no model is bulletproof. If members stop renewing, half the profit is at stake.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rival warehouse clubs, and online stores that deliver in bulk, fight for the same shoppers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Costco can only push the fee so far.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Raise it too much, and the deal stops feeling like a deal.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is why increases have been small, and years apart.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Which leaves one question. Is the card a good deal for you?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start with the basic card. It depends on how much you save.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say Costco saves you five percent compared with your usual store. That is only an example.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then you need to spend about thirteen hundred dollars a year just to win back the sixty-five dollar fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is roughly a hundred and ten dollars a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And watch out for the bulk trap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A cheaper price per unit only saves you money if you use it all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty-six rolls you need is a deal. A giant tub of food you throw away is not.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the upgrade. Executive gives two percent back on most purchases, and costs sixty-five dollars more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So it only pays off if you spend over three thousand two hundred and fifty dollars a year at Costco.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Spend two thousand dollars a year, and you get forty dollars back. Not worth it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Spend six thousand, and you get one hundred and twenty. That is fifty-five dollars ahead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the bigger lesson. The best businesses often do not profit from what they sell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They profit from the relationship. Think of Amazon Prime, gyms, or software subscriptions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So when a business has surprisingly low prices, ask what it is really selling. Often, it is access.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costco sells products at almost no profit, and charges you for the right to shop.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is the whole secret.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_storefront_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_warehouse_aisle.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_food_court_hot_dog_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_hot_dog_soda.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/kirkland_signature_water.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_warehouse_archive_bw.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_pallets_interior.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_carts_bay.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_food_court_hot_dog_sign.jpg"
+   }
+  }
+ ]
+}
