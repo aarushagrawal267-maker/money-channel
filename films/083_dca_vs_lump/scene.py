@@ -1,7 +1,8 @@
 """083 LUMP SUM VS DOLLAR-COST AVERAGING: WHICH WINS MORE?  Vertical Short (1080x1920), paper look, blue-ink accent.
 Remake of 039_dca_vs_lump: every number comes from pipeline/specs/039_dca_vs_lump.py (re-checked below).
 
-One light desk, one camera, six clusters in two rows; the camera snakes through them and pulls back.
+One light desk, one camera, six clusters in two rows; the camera snakes through them (down, right, up, right,
+down, along thin dashed arrows) and pulls back over the whole desk.
 
     HOOK  question, floor photo,        STUDY  Vanguard, 1976-2022,           THE CATCH  a fall right after:
           68%: which side won?    ^            100 dots: 68 blue        ->               one buy at the top,
@@ -26,7 +27,9 @@ the voice (kit.Timing: heard word times), so a new take re-times the film.
 Items written here (not in the kit; all reusable): MoneyGrid (a grid of unit blocks filled column by column:
 a full block, a staircase, a hatched "missing" area), Pile (a stack of slabs that later flies into place),
 CalStrip (tear-off calendar pages), DotGrid (a 100-dot share field), DropChart (a schematic price line with
-buy points), Rung + Chev (a ranking ladder), Dash (a dashed guide line). Veil is copied from 080.
+buy points), Rung + Chev (a ranking ladder), Dash (a dashed guide line). Veil is copied from 080, Slip from 082.
+In build_film: view() (a camera key by the frame's TOP edge, for shots cut cleanly between two rows of a cluster)
+and zfit() (the zoom at which a height fills the top 70 % of the frame).
 """
 import math
 import pathlib
@@ -37,8 +40,8 @@ import skia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "_kit"))    # films/_kit
 import kit                                                                       # noqa: E402
 from kit import Cam, CaptionBand, HBars, Num, Tag, Timing, Txt, end_card, fit, put  # noqa: E402
-from engine import (Film, Item, PenMark, Print, Stamp, clamp, draw_text, ease_in_out, ease_out_back,  # noqa: E402
-                    ease_out_cubic, paint, partial_path, ramp, text_width, tile_image)
+from engine import (Film, Item, PenMark, Print, Stamp, clamp, draw_text, drop_anim, ease_in_out, ease_out_back,  # noqa: E402
+                    ease_out_cubic, paint, paper_fill, ramp, text_width, tile_image)
 
 # ------------------------------------------------------------------ facts: copied from pipeline/specs/039_dca_vs_lump.py
 # Vanguard research, Finlay & Zorn, "Cost averaging: Invest now or temporarily hold your cash?", February 2023.
@@ -75,7 +78,7 @@ GREY = (150, 144, 134)                             # cash
 GREYT = (92, 86, 78)
 RED = (196, 40, 32)                                # the pen: catches and crossings-out
 WHITE = (255, 253, 248)
-NOTE = (250, 247, 238)                             # a slab before it is invested
+CASHF = (172, 166, 154)                            # a slab of cash before it is invested
 
 # ------------------------------------------------------------------ the board: 3 columns x 2 rows
 X1, X2, X3 = -4500, 0, 4500
@@ -83,6 +86,7 @@ COLW = 3400
 ROW1, ROW2 = -3000, 3600
 CW, RH = 270, 92                                   # one block of the chart: $1,000 for one month
 GW, GH = CW * MONTHS, RH * 12
+FH = kit.FORMATS["short"]["fh"]                    # world px a vertical frame shows top to bottom at zoom 1
 
 
 def lerp(a, b, u):
@@ -127,6 +131,34 @@ class Veil(Item):
         c.restore()
 
 
+class Slip(Item):
+    """A strip of paper that drops onto the board: something light for a Stamp to land on when what is
+    under it is dark (a photo). (x, y) = centre. From 082."""
+    z = 55
+
+    def __init__(self, x, y, w, h, t_in, rot=0.0, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.w, self.h, self.rot = x, y, w, h, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.y - self.w, self.x + self.w, self.y + self.w)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.5, {})]
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in, 0.3)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        r = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        c.drawRect(r.makeOffset(10, 22 + 50 * lift), paint((0, 0, 0), 0.45 * a, blur=20 + 40 * lift))
+        c.drawRect(r, paint(WHITE, a))
+        paper_fill(c, res, r, 0.5 * a, 1.0)
+        c.restore()
+
+
 class MoneyGrid(Item):
     """A grid of unit blocks (cols x rows; here one block = $1,000 invested for one month). Column k holds
     filled(k) blocks, counted from the bottom, which pop in at t_cols[k] (a short stagger up the column).
@@ -136,8 +168,9 @@ class MoneyGrid(Item):
     z = 20
 
     def __init__(self, x0, y0, cols, rows, cw, rh, filled, t_cols, t_in, rgb, slot_rgb=GREY, skip=(), row_stagger=0.012,
-                 hatch_t=None, hatch_rgb=GREY, hatch_dur=0.7, sound="tick", t_out=None, sfx=True):
+                 hatch_t=None, hatch_rgb=GREY, hatch_dur=0.7, sound="tick", slots=True, t_out=None, sfx=True):
         super().__init__(t_in, t_out, None, sfx)
+        self.slots = slots
         self.x0, self.y0, self.cols, self.rows, self.cw, self.rh = x0, y0, cols, rows, cw, rh
         self.n = [filled(k) for k in range(cols)]
         self.t_cols, self.rgb, self.slot_rgb, self.skip, self.row_stagger = list(t_cols), rgb, slot_rgb, set(skip), row_stagger
@@ -172,8 +205,8 @@ class MoneyGrid(Item):
             return
         sa = a * ramp(t, self.t_in, 0.3)
         cw, rh = self.cw, self.rh
-        if sa > 0:                                                   # the empty slots
-            sp = paint(self.slot_rgb, 0.3 * sa, stroke=4)
+        if sa > 0 and self.slots:                                    # the empty slots
+            sp = paint(self.slot_rgb, 0.55 * sa, stroke=6)
             for k in range(self.cols):
                 x = self.x0 + k * cw
                 for j in range(self.rows):
@@ -210,7 +243,7 @@ class Pile(Item):
     (x, y) = centre of the bottom slab."""
     z = 26
 
-    def __init__(self, x, y, n, w, h, pitch, t_in, t_fly, dst, rgb0=NOTE, rgb1=BLUE, fly_dur=0.42, stagger=0.018,
+    def __init__(self, x, y, n, w, h, pitch, t_in, t_fly, dst, rgb0=CASHF, rgb1=BLUE, fly_dur=0.42, stagger=0.018,
                  t_out=None, sfx=True):
         super().__init__(t_in, t_out, None, sfx)
         self.x, self.y, self.n, self.w, self.h, self.pitch = x, y, n, w, h, pitch
@@ -548,6 +581,16 @@ def build_film(doc):
     add(CaptionBand(film))
     res = doc.res()
     tw = lambda s, size, track=0.04: text_width(res, s, size, "cond", track)     # noqa: E731
+    ZW = 0.88 * kit.FW / COLW                                                    # zoom at which a column is as wide as the safe box
+
+    def view(t, x, y_top, zoom, rot=0.0, light=None, radius=None, strength=0.24):
+        """Camera key by the frame's TOP edge (world y_top), column centre x at 44 % across: for shots cut
+        cleanly between two rows of a cluster. The light defaults to 35 % down the frame."""
+        return cam(t, x, y_top + 0.35 * FH / zoom, zoom, rot, radius=radius, strength=strength, light=light, at=0.35)
+
+    def zfit(h, m=0.93, wm=0.95):
+        """Zoom at which h world px fill the top 70 % of the frame (times m), never wider than the safe box."""
+        return min(m * 0.70 * FH / h, wm * ZW)
 
     # ============================================================ A  1-2  HOOK (frame 0: question, photo, 68%: which side?)
     QW = 3300
@@ -573,6 +616,8 @@ def build_film(doc):
     add(Txt("ONE SIDE WON", rx, ny - 500, s_a, -1.0, align="left"))
     t_ans = W(1, "All at once", 1) - 0.05
     add(Txt("WHICH ONE?", rx, ny - 500 + s_a * 1.12, s_a, -1.0, rgb=RED, align="left", t_out=t_ans - 0.5))
+    add(PenMark("underline", rx + tw("WHICH ONE?", s_a) / 2, ny - 500 + s_a * 1.27, tw("WHICH ONE?", s_a), 30, t_in=W(1, "monthly") - 0.1,
+                dur=0.35, width=24, seed=5, rgb=RED, t_out=t_ans - 0.5))
     add(Tag("LUMP SUM WON", rx, ny - 500 + s_a * 0.3, fit(res, "LUMP SUM WON", rw - 150, "cond", 0.06, cap=380), t_ans, rgb=BLUE,
             text_rgb=WHITE, align="left"))
     add(Txt(f"VANGUARD STUDY, FEB 2023  ·  GLOBAL STOCKS {STUDY_FROM}–{STUDY_TO}", X1, ny + 330, 185, -1.0, rgb=S.mute, track=0.06, max_w=QW))
@@ -585,12 +630,13 @@ def build_film(doc):
     film.shake(t_ans, 8, 0.3)
     # 2  why: stocks > cash
     t_why = W(2, "Why")
-    add(Stamp("WHY?", X1 + 1130, pbot - 120, size=420, rot=-7, t_in=t_why + 0.02, rgb=RED))
-    cy2 = hook_bot + 210                                                         # top of the chips
+    add(Slip(X1 + 1090, pbot - 150, 1330, 620, t_why - 0.12, rot=-6))
+    add(Stamp("WHY?", X1 + 1090, pbot - 150, size=400, rot=-6, t_in=t_why + 0.03, rgb=RED))
+    cy2 = hook_bot + 400                                                         # top of the chips
     t_st, t_ca = W(2, "Stocks") - 0.05, W(2, "cash") - 0.05
     add(Tag("STOCKS", X1 - 850, cy2, 400, t_st, rgb=BLUE, text_rgb=WHITE))
     add(Txt(">", X1 + 40, cy2 + 420, 560, W(2, "beat") - 0.08, rgb=INK))
-    add(Txt("USUALLY", X1 + 40, cy2 - 60, 200, W(2, "usually") - 0.05, rgb=S.mute, track=0.1))
+    add(Txt("USUALLY", X1 + 40, cy2 - 50, 200, W(2, "usually") - 0.05, rgb=S.mute, track=0.1))
     add(Tag("CASH", X1 + 870, cy2, 400, t_ca, rgb=GREY, text_rgb=INK))
     chips_bot = cy2 + 500
 
@@ -598,52 +644,60 @@ def build_film(doc):
     z0 = cam.block(0.0, X1, hcy, QW, hh, rot=-0.5, strength=0.2, margin=0.9)
     cam.block(1.5, X1, hcy + 5, QW, hh, rot=-0.35, strength=0.2, zoom=z0 * 1.012)
     cam.block(t_ans + 0.3, X1, hcy + 10, QW, hh, rot=0.1, strength=0.24, zoom=z0 * 1.03)
-    cam.block(E(1) + 0.1, X1, hcy + 15, QW, hh, rot=0.3, strength=0.24, zoom=z0 * 1.04)
-    h2, h2cy = chips_bot - ptop, (ptop + chips_bot) / 2                           # photo, number, chips
-    cam.block(t_st + 0.3, X1, h2cy, QW, h2, rot=0.0, strength=0.26, margin=0.93)
-    cam.block(E(2) + 0.15, X1, h2cy + 20, QW, h2, rot=-0.2, strength=0.26, margin=0.945)
+    cam.block(E(1) + 0.08, X1, hcy + 15, QW, hh, rot=0.3, strength=0.24, zoom=z0 * 1.04)
+    v2 = ptop + 200                                                              # frame top: cuts into the photo (the camera sinks)
+    z2 = zfit(chips_bot - v2, 0.95, 0.89)
+    view(t_st + 0.25, X1, v2, z2, 0.0, light=(X1, hook_bot - 300), radius=3000)
+    view(E(2) + 0.15, X1, v2 + 20, z2 * 1.012, -0.2, light=(X1, hook_bot - 100), radius=3000)
 
     # ============================================================ B  3-5  THE CHART: one $12,000, two ways, one calendar
     C0 = ROW2
     GX0 = X1 - GW / 2
-    GA, ST, GB = C0 + 1690, C0 + 2864, C0 + 3234                                 # tops: lump-sum grid, calendar strip, monthly grid
+    GA = C0 + 2040                                                               # top of the lump-sum grid
+    ST = GA + GH + 70                                                            # top of the calendar strip
+    GB = ST + 350 + 56                                                           # top of the monthly grid
     t_back = L(13) + 0.05                                                        # every veil lifts here, for the final pull-back
     t12 = W(3, "twelve") - 0.05
-    add(Num(GX0, C0 + 640, 720, TOTAL, t12, dur=0.01, prefix="$", align="left", hit=0.4))
-    add(Txt("TO INVEST", GX0 + 10, C0 + 930, 240, t12 + 0.25, rgb=S.mute, align="left", track=0.08))
+    add(Num(GX0, C0 + 760, 820, TOTAL, t12, dur=0.01, prefix="$", align="left", hit=0.4))
+    add(Txt("TO INVEST", GX0 + 10, C0 + 1050, 240, t12 + 0.25, rgb=S.mute, align="left", track=0.08))
     t_all = W(4, "All") - 0.05
     t_today = W(4, "today")
-    gridA = add(MoneyGrid(GX0, GA, MONTHS, 12, CW, RH, lambda k: 12, [t_today + 0.05 + 0.045 * k for k in range(MONTHS)], L(4) - 0.25, BLUE,
+    gridA = add(MoneyGrid(GX0, GA, MONTHS, 12, CW, RH, lambda k: 12, [t_today + 0.05 + 0.045 * k for k in range(MONTHS)], L(3) + 0.25, BLUE,
                           skip={0}, row_stagger=0.006, sound="whoosh"))
-    PX = X1 + 1060
-    add(Pile(PX, C0 + 790, 12, 640, 56, 68, L(3) - 0.05, t_all, [(*gridA.cell(0, j), CW - 16, RH - 14) for j in range(12)]))
-    add(Txt("12 × $1,000", PX, C0 + 1060, 210, W(3, "thousand") + 0.05, rgb=S.mute, track=0.06, t_out=t_all - 0.2))
-    add(Tag("LUMP SUM", GX0, C0 + 1250, 270, t_all, rgb=BLUE, text_rgb=WHITE, align="left"))
-    add(Txt(f"ALL ${TOTAL:,} ON DAY 1", GX0 + GW, C0 + 1250 + 262, 210, t_today + 0.1, rgb=S.mute, align="right", track=0.06))
-    add(Txt("INVESTED ALL 12 MONTHS", X1 + CW / 2, GA + GH / 2 + 95, 270, t_today + 0.6, rgb=WHITE, track=0.07, max_w=GW - CW - 300))
-    add(CalStrip(GX0, ST, [str(i + 1) for i in range(MONTHS)], CW, CW - 26, 300, L(4) - 0.2, stagger=0.035))
+    PX = X1 + 1210
+    add(Pile(PX, C0 + 950, 12, 800, 70, 84, L(3) - 0.05, t_all, [(*gridA.cell(0, j), CW - 16, RH - 14) for j in range(12)]))
+    add(Txt("12 × $1,000", PX, C0 + 1215, 210, W(3, "thousand") + 0.05, rgb=S.mute, track=0.06, t_out=t_all - 0.25))
+    add(Tag("LUMP SUM", GX0, GA - 640, 270, t_all, rgb=BLUE, text_rgb=WHITE, align="left"))
+    add(Txt(f"ALL ${TOTAL:,} ON DAY 1", GX0 + GW, GA - 640 + 262, 210, t_today + 0.1, rgb=S.mute, align="right", track=0.06))
+    add(Tag("INVESTED ALL 12 MONTHS", X1 + CW / 2, GA + GH / 2 - 160, 250, t_today + 0.6, rgb=BLUE_D, text_rgb=WHITE, sfx=False))
+    add(CalStrip(GX0, ST, [str(i + 1) for i in range(MONTHS)], CW, CW - 26, 350, L(3) + 0.35, stagger=0.035))
     t_th = W(4, "thousand") - 0.08
-    gridB = add(MoneyGrid(GX0, GB, MONTHS, 12, CW, RH, lambda k: k + 1, [t_th + 0.075 * k for k in range(MONTHS)], L(4) - 0.25, GOLDF,
-                          row_stagger=0.0, hatch_t=W(5, "waiting") - 0.1, hatch_dur=0.8))
-    add(Tag("MONTHLY", GX0, GB + GH + 90, 270, W(4, "or") + 0.05, rgb=GOLDF, text_rgb=INK, align="left"))
-    add(Txt(f"${STEP:,.0f} × {MONTHS}", GX0 + GW, GB + GH + 90 + 262, 210, W(4, "month") - 0.05, rgb=S.mute, align="right", track=0.06))
-    add(Txt(f"ONE BLOCK = ${STEP:,.0f} INVESTED FOR ONE MONTH", X1, GB + GH + 700, 170, t_th + 0.6, rgb=S.mute, track=0.06, max_w=GW))
-    CB = GB + GH + 780                                                           # bottom of the chart cluster
+    add(MoneyGrid(GX0, GB, MONTHS, 12, CW, RH, lambda k: k + 1, [t_th + 0.075 * k for k in range(MONTHS)], L(4) + 0.2, GOLDF,
+                  row_stagger=0.0, hatch_t=W(5, "waiting") - 0.1, hatch_dur=0.8))
+    add(Tag("MONTHLY", GX0, GB + GH + 80, 270, W(4, "or") + 0.05, rgb=GOLDF, text_rgb=INK, align="left"))
+    add(Txt(f"${STEP:,.0f} × {MONTHS}", GX0 + GW, GB + GH + 80 + 262, 210, W(4, "month") - 0.05, rgb=S.mute, align="right", track=0.06))
+    add(Txt(f"ONE BLOCK = ${STEP:,.0f} INVESTED FOR ONE MONTH", X1, GB + GH + 640, 170, t_th + 0.6, rgb=S.mute, track=0.06, max_w=GW))
+    CB = GB + GH + 720                                                           # bottom of the chart cluster
     # 5  the triangle: money still waiting in cash
     add(Txt("CASH WAITING", GX0 + 90, GB + 330, 290, W(5, "sidelines") - 0.1, rgb=INK, align="left", track=0.06))
     t_miss = W(5, "missed") - 0.03
+    add(Slip(GX0 + 800, GB + 640, 1560, 370, t_miss - 0.14, rot=-6))
     add(Stamp("MISSED GROWTH", GX0 + 800, GB + 640, size=215, rot=-6, t_in=t_miss, rgb=RED))
 
     add(Veil(film, X1 - 1900, ROW1 - 300, X1 + 1900, chips_bot + 160, L(3) + 0.15, t_back, strength=0.97))
-    cam(L(3) + 0.4, X1, C0 + 560, 0.97, 0.3, light=(X1, C0 + 500))
-    cam(E(3) + 0.05, X1, C0 + 600, 0.975, 0.2, light=(X1, C0 + 500))
-    zc = cam.fit(COLW, CB - C0, 0.955)
-    cam.block(L(4) + 0.45, X1, (C0 + CB) / 2, COLW, CB - C0, rot=-0.2, strength=0.2, zoom=zc)
-    cam.block(t_th + 0.6, X1, (C0 + CB) / 2 + 10, COLW, CB - C0, rot=0.0, strength=0.22, zoom=zc * 1.012)
-    cam.block(E(4) + 0.1, X1, (C0 + CB) / 2 + 15, COLW, CB - C0, rot=0.1, strength=0.22, zoom=zc * 1.018)
-    cam(W(5, "waiting") + 0.45, X1 - 120, GB + 330, 1.0, -0.3, light=(GX0 + 900, GB + 420), radius=2300, strength=0.34, at=0.44)
-    cam(t_miss + 0.4, X1 - 130, GB + 350, 1.03, -0.5, light=(GX0 + 900, GB + 480), radius=2200, strength=0.36, at=0.44)
-    cam(E(5) + 0.1, X1 - 130, GB + 355, 1.035, -0.5, light=(GX0 + 900, GB + 480), radius=2200, strength=0.36, at=0.44)
+    v3 = C0 - 650                                                                # the header, the empty grid and the months
+    z3 = zfit(ST + 350 + 90 - v3, 0.95, 0.95)
+    view(L(3) + 0.4, X1, v3, z3, 0.3, light=(X1, C0 + 600), radius=3000)
+    view(E(3) + 0.05, X1, v3 + 30, z3 * 1.006, 0.2, light=(X1, C0 + 700), radius=3000)
+    v4 = GA - 880                                                                # frame top: above the LUMP SUM tag, under TO INVEST
+    zc = zfit(CB - v4, 0.93, 0.95)
+    view(L(4) + 0.45, X1, v4, zc, -0.2, light=(X1, GA + 500), radius=3200)
+    view(t_th + 0.6, X1, v4 + 10, zc * 1.008, 0.0, light=(X1, GB + 500), radius=3200)
+    view(E(4) + 0.1, X1, v4 + 15, zc * 1.012, 0.1, light=(X1, GB + 500), radius=3200)
+    v5 = GA - 250                                                                # frame top: just above the blue block
+    view(W(5, "waiting") + 0.45, X1, v5, 0.985, -0.3, light=(GX0 + 900, GB + 420), radius=2400, strength=0.32)
+    view(t_miss + 0.4, X1, v5 + 25, 0.995, -0.5, light=(GX0 + 900, GB + 480), radius=2300, strength=0.34)
+    view(E(5) + 0.1, X1, v5 + 30, 0.998, -0.5, light=(GX0 + 900, GB + 480), radius=2300, strength=0.34)
 
     # ============================================================ C  6  OUR EXAMPLE: a steady +7% year
     R0 = ROW2 + 600
@@ -651,11 +705,13 @@ def build_film(doc):
     ex = add(Tag("OUR EXAMPLE", HX0, R0, 270, L(6) - 0.1, rgb=INK, text_rgb=WHITE, align="left"))
     t7 = W(6, "seven") - 0.05
     exw = ex.width(res)
-    add(Txt("+7% IN 12 MONTHS", HX0 + exw + 130, R0 + 262, 270, t7, rgb=BLUE, align="left", track=0.05, max_w=GW - exw - 130))
+    add(Txt("+7% IN 12 MONTHS", HX0 + exw + 130, R0 + 262, 290, t7, rgb=BLUE, align="left", track=0.05, max_w=GW - exw - 130))
     t_l, t_m = W(6, "all") - 0.05, W(6, "ends") - 0.02
+    t_go = t7 + 0.15                                                             # both bars set off together: the year runs
+    land = lambda final: (lambda v: f"${final:,.0f}" if v >= final * 0.9995 else "")   # noqa: E731  the value shows when the bar arrives
     hb = add(HBars(X2, R0 + 560, GW, [
-        dict(label="LUMP SUM", value=LUMP, t=t_l, dur=0.5, rgb=BLUE),
-        dict(label="MONTHLY", value=MONTHLY, t=t_m, dur=0.5, rgb=GOLDF),
+        dict(label="LUMP SUM", value=LUMP, t=t_go, dur=t_l - t_go, rgb=BLUE, fmt=land(LUMP), t_label=L(6) + 0.35),
+        dict(label="MONTHLY", value=MONTHLY, t=t_go, dur=t_m - t_go, rgb=GOLDF, fmt=land(MONTHLY), t_label=L(6) + 0.45),
     ], bar_h=420, gap=190, label_size=250, fmt="${:,.0f}", vmax=LUMP))
     xm = HX0 + GW * MONTHLY / LUMP                                               # where the shorter bar ends
     t390 = W(6, "three") - 0.05
@@ -672,13 +728,12 @@ def build_film(doc):
     add(Txt("REAL RETURNS VARY AND CAN BE NEGATIVE", X2, NY + 850, 190, t_l + 0.2, rgb=INK, track=0.06, max_w=GW))
     RB = NY + 930
     film.shake(t390, 8, 0.3)
-    zr = cam.fit(COLW, RB - R0, 0.94)
-    cam.block(L(6) + 0.5, X2, (R0 + RB) / 2, COLW, RB - R0, rot=0.2, strength=0.2, zoom=zr * 0.985)
-    cam.block(t_l + 0.4, X2, (R0 + RB) / 2 + 5, COLW, RB - R0, rot=0.1, strength=0.22, zoom=zr * 0.995)
-    cam.block(t390 + 0.4, X2, (R0 + RB) / 2 + 10, COLW, RB - R0, rot=-0.1, strength=0.24, zoom=zr)
-    film.focus_keys[-1] = (t390 + 0.4, HX0 + 1300, NY - 500, 4200, 0.3)
-    cam.block(E(6) + 0.15, X2, (R0 + RB) / 2 + 15, COLW, RB - R0, rot=-0.2, strength=0.24, zoom=zr * 1.006)
-    film.focus_keys[-1] = (E(6) + 0.15, HX0 + 1300, NY - 500, 4200, 0.3)
+    v6 = R0 - 330
+    zr = zfit(RB - v6, 0.93, 0.955)
+    view(L(6) + 0.5, X2, v6, zr * 0.985, 0.2, light=(X2, R0 + 900), radius=3400)
+    view(t_l + 0.4, X2, v6 + 5, zr * 0.992, 0.1, light=(X2, hb.row_y(0) + 300), radius=3200)
+    view(t390 + 0.4, X2, v6 + 10, zr, -0.1, light=(HX0 + 1300, NY - 500), radius=3000, strength=0.3)
+    view(E(6) + 0.15, X2, v6 + 15, zr * 1.005, -0.2, light=(HX0 + 1300, NY - 500), radius=3000, strength=0.3)
 
     # ============================================================ D  7-8  THE STUDY: 100 dots
     S0 = ROW1 + 100
@@ -686,19 +741,21 @@ def build_film(doc):
     add(Tag("VANGUARD STUDY", SX0, S0, 300, L(7) + 0.05, rgb=INK, text_rgb=WHITE, align="left"))
     add(Txt("FEB 2023", X2 + 1700, S0 + 290, 290, W(7, "studied") - 0.05, rgb=S.mute, align="right", track=0.06))
     m2 = doc.meta["P02"]; P2W = 1500; P2H = P2W * m2["h"] / m2["w"]
-    add(Print("P02", SX0 + 40 + P2W / 2, S0 + 560 + P2H / 2, P2W, rot=-1.4, t_in=L(7) + 0.15, pin=False, border=0.025))
+    add(Print("P02", SX0 + 40 + P2W / 2, S0 + 510 + P2H / 2, P2W, rot=-1.4, t_in=L(7) + 0.15, pin=False, border=0.025))
     TXL = SX0 + P2W + 240                                                         # the type right of the print
     TRW = X2 + 1700 - TXL
-    add(Txt("GLOBAL STOCKS", TXL, S0 + 900, 330, W(7, "global") - 0.05, align="left", max_w=TRW))
+    t_gl = W(7, "global") - 0.05
+    add(Txt("GLOBAL STOCKS", TXL, S0 + 900, 330, t_gl, align="left", max_w=TRW))
+    add(Txt("MSCI WORLD INDEX", TXL, S0 + 1190, 205, t_gl + 0.35, rgb=S.mute, align="left", track=0.06, max_w=TRW))
+    add(Txt("ROLLING 1-YEAR PERIODS", TXL, S0 + 1440, 205, t_gl + 0.55, rgb=S.mute, align="left", track=0.06, max_w=TRW))
     t76, t22 = W(7, "nineteen") - 0.05, W(7, "twenty") - 0.05
-    y_yr = S0 + 1440
-    n76 = add(Num(TXL, y_yr, 430, STUDY_FROM, t76, dur=0.01, align="left", rgb=BLUE, fmt=lambda v: f"{v:.0f}", hit=0.3))
-    n22 = add(Num(X2 + 1700, y_yr, 430, STUDY_TO, t22, dur=0.01, align="right", rgb=BLUE, fmt=lambda v: f"{v:.0f}", hit=0.3))
-    rail0, rail1 = TXL + n76.width(res) + 90, X2 + 1700 - n22.width(res) - 90
-    add(kit.Flow([(rail0, y_yr - 150), (rail1, y_yr - 150)], t76 + 0.3, dur=max(0.4, t22 - t76 - 0.4), width=18, rgb=BLUE, tokens=False,
-                 head=110, gain=0.2, sound="slide"))
-    add(Txt("MSCI WORLD INDEX  ·  ROLLING 1-YEAR PERIODS", X2, S0 + 1960, 180, t22 + 0.3, rgb=S.mute, track=0.06, max_w=COLW - 100))
-    DY = S0 + 2160                                                               # top of the dot field
+    YR = S0 + 2260                                                               # baseline of the two years
+    n76 = add(Num(SX0 + 10, YR, 470, STUDY_FROM, t76, dur=0.01, align="left", rgb=BLUE, fmt=lambda v: f"{v:.0f}", hit=0.3))
+    n22 = add(Num(X2 + 1700, YR, 470, STUDY_TO, t22, dur=0.01, align="right", rgb=BLUE, fmt=lambda v: f"{v:.0f}", hit=0.3))
+    rail0, rail1 = SX0 + 10 + n76.width(res) + 130, X2 + 1700 - n22.width(res) - 130
+    add(kit.Flow([(rail0, YR - 165), (rail1, YR - 165)], t76 + 0.3, dur=max(0.4, t22 - t76 - 0.35), width=22, rgb=BLUE, tokens=False,
+                 head=150, gain=0.2, sound="slide"))
+    DY = YR + 210                                                                # top of the dot field
     DP = 214
     t_f0, t_f1 = L(8) + 0.1, W(8, "sixty") + 0.12
     fill = [t_f0 + (t_f1 - t_f0) * (i / (LS_BEATS_CA - 1)) ** 0.9 for i in range(LS_BEATS_CA)]
@@ -706,7 +763,7 @@ def build_film(doc):
     dots = add(DotGrid(SX0, DY, 10, 10, DP, 80, L(7) + 0.5, LS_BEATS_CA, fill, t_rest))
     RX = SX0 + dots.width() + 150                                                # the column right of the dots
     RW = X2 + 1700 - RX
-    add(Tag("LUMP SUM", RX, DY + 30, fit(res, "LUMP SUM", RW - 130, "cond", 0.06, cap=280), L(8) + 0.05, rgb=BLUE, text_rgb=WHITE, align="left"))
+    add(Tag("LUMP SUM", RX, DY + 30, fit(res, "LUMP SUM", RW - 250, "cond", 0.06, cap=280), L(8) + 0.05, rgb=BLUE, text_rgb=WHITE, align="left"))
     add(Txt("VS 3 EQUAL", RX, DY + 620, 215, W(8, "three") - 0.05, align="left", max_w=RW))
     add(Txt("MONTHLY PARTS", RX, DY + 870, 215, W(8, "monthly") - 0.05, align="left", max_w=RW))
     t68 = W(8, "sixty") - 0.03
@@ -714,29 +771,26 @@ def build_film(doc):
     add(Txt("LUMP SUM AHEAD", RX, DY + 1890, 215, t68 + 0.25, rgb=BLUE, align="left", max_w=RW))
     add(DotGrid(RX, DY + 1990, 1, 1, 150, 56, t_rest, 0, [], t_rest, sfx=False))
     add(Txt("THE REST", RX + 190, DY + 2122, 215, t_rest + 0.1, rgb=GOLDT, align="left"))
-    add(Txt(f"ONE DOT = 1% OF THE 1-YEAR PERIODS, {STUDY_FROM}–{STUDY_TO}", X2, DY + dots.height() + 230, 170, L(8) + 0.4, rgb=S.mute,
-            track=0.06, max_w=COLW - 100))
+    add(Txt("ONE DOT = 1% OF THE 1-YEAR PERIODS", X2, DY + dots.height() + 230, 175, L(8) + 0.4, rgb=S.mute, track=0.06, max_w=COLW - 100))
     add(Txt("PAST RESULTS DON'T GUARANTEE FUTURE RETURNS", X2, DY + dots.height() + 500, 195, t68 + 0.5, rgb=INK, track=0.06,
             max_w=COLW - 60))
     SB = DY + dots.height() + 580
     film.shake(t68, 8, 0.3)
     cam(L(7) + 0.5, X2, S0 + 1050, 0.96, -0.3, light=(X2 - 300, S0 + 1000))
-    cam(t76 + 0.4, X2, S0 + 1150, 0.97, -0.1, light=(X2 + 500, S0 + 1200))
-    cam(t22 + 0.3, X2, S0 + 1250, 0.965, 0.0, light=(X2 + 500, S0 + 1200))
-    zs = cam.fit(COLW, SB - S0, 0.955)
-    cam.block(L(8) + 0.45, X2, (S0 + SB) / 2, COLW, SB - S0, rot=0.2, strength=0.2, zoom=zs)
-    film.focus_keys[-1] = (L(8) + 0.45, X2 - 500, DY + 900, 3600, 0.28)
-    cam.block(t68 + 0.4, X2, (S0 + SB) / 2 + 10, COLW, SB - S0, rot=0.3, strength=0.2, zoom=zs * 1.015)
-    film.focus_keys[-1] = (t68 + 0.4, X2 + 300, DY + 1100, 3600, 0.3)
-    cam.block(E(8) + 0.15, X2, (S0 + SB) / 2 + 15, COLW, SB - S0, rot=0.3, strength=0.2, zoom=zs * 1.02)
-    film.focus_keys[-1] = (E(8) + 0.15, X2 + 300, DY + 1100, 3600, 0.3)
+    cam(t76 + 0.4, X2, S0 + 1380, 0.965, -0.1, light=(X2 - 600, YR - 200), radius=2600)
+    cam(t22 + 0.3, X2, S0 + 1450, 0.96, 0.0, light=(X2 + 700, YR - 200), radius=2600)
+    v8 = S0 + 1700                                                               # frame top: between the print and the years
+    zs = zfit(SB - v8, 0.93, 0.95)
+    view(L(8) + 0.45, X2, v8, zs, 0.2, light=(X2 - 500, DY + 900), radius=3200)
+    view(t68 + 0.4, X2, v8 + 10, zs * 1.008, 0.3, light=(X2 + 300, DY + 1100), radius=3200, strength=0.28)
+    view(E(8) + 0.15, X2, v8 + 15, zs * 1.012, 0.3, light=(X2 + 300, DY + 1100), radius=3200, strength=0.28)
 
     # ============================================================ E  9  THE CATCH: a fall right after
     K0 = ROW1 + 600
     KX0 = X3 - GW / 2
     cue("riser", L(9) - 0.8, 0.35, dur=0.8)
     add(Tag("THE CATCH", X3 - 1700, K0 + 60, 360, W(9, "catch") - 0.1, rot=-2, rgb=RED, text_rgb=WHITE, align="left"))
-    m3 = doc.meta["P03"]; P3W = 1500
+    P3W = 1500
     add(Print("P03", X3 + 900, K0 + 500, P3W, rot=2.0, t_in=L(9) + 0.2, pin=False, border=0.025))
     t_dr = W(9, "drops") - 0.05
     add(Txt("PRICES FALL", X3 - 1690, K0 + 880, 300, t_dr - 0.2, align="left", max_w=1560))
@@ -754,27 +808,27 @@ def build_film(doc):
     add(Tag("THIS TIME, MONTHLY WINS", X3, KY + KH + 420, 280, t_win, rgb=GOLDF, text_rgb=INK))
     KB = KY + KH + 420 + 360
     cue("impact", t_win, 0.4)
-    zk = cam.fit(COLW, KB - K0 + 100, 0.95)
-    cam.block(L(9) + 0.55, X3, (K0 + KB) / 2 - 30, COLW, KB - K0 + 100, rot=-0.3, strength=0.2, zoom=zk * 0.985)
-    cam.block(t_dr + 0.6, X3, (K0 + KB) / 2 - 20, COLW, KB - K0 + 100, rot=-0.1, strength=0.22, zoom=zk)
-    film.focus_keys[-1] = (t_dr + 0.6, X3 - 300, KY + 800, 3800, 0.28)
-    cam.block(E(9) + 0.12, X3, (K0 + KB) / 2 - 10, COLW, KB - K0 + 100, rot=0.1, strength=0.22, zoom=zk * 1.02)
-    film.focus_keys[-1] = (E(9) + 0.12, X3 + 300, KY + 900, 3800, 0.28)
+    v9 = K0 - 420
+    zk = zfit(KB - v9, 0.93, 0.95)
+    view(L(9) + 0.55, X3, v9, zk * 0.985, -0.3, light=(X3, K0 + 700), radius=3400)
+    view(t_dr + 0.6, X3, v9 + 10, zk, -0.1, light=(X3 - 300, KY + 800), radius=3200, strength=0.28)
+    view(E(9) + 0.12, X3, v9 + 20, zk * 1.012, 0.1, light=(X3 + 300, KY + 900), radius=3200, strength=0.28)
 
     # ============================================================ F  10-12  HISTORY'S RANKING: three rungs
     U0 = ROW2
     RWD, RHT = COLW, 640
-    Y1r, Y2r, Y3r = U0 + 880, U0 + 2080, U0 + 3640
+    Y1r, Y2r, Y3r = U0 + 880, U0 + 2180, U0 + 3740
     t_r3 = W(10, "cash") - 0.08
     t_x = W(11, "cash") - 0.05
-    add(Tag("HISTORY'S RANKING", X3 - 1700, U0, 290, L(10) + 0.35, rgb=INK, text_rgb=WHITE, align="left"))
-    add(Txt("VANGUARD, FEB 2023", X3 + 1700, U0 + 285, 185, L(10) + 0.5, rgb=S.mute, align="right", track=0.06))
+    rk = add(Tag("HISTORY'S RANKING", X3 - 1700, U0, 270, L(10) + 0.35, rgb=INK, text_rgb=WHITE, align="left"))
+    add(Txt("VANGUARD, FEB 2023", X3 + 1700, U0 + 262, 185, L(10) + 0.5, rgb=S.mute, align="right", track=0.06,
+            max_w=COLW - rk.width(res) - 120))
     add(Rung(X3, Y1r, RWD, RHT, "1", "LUMP SUM", L(10) + 0.25, sub="HIGHER EXPECTED RETURN", rgb=BLUE))
     add(Rung(X3, Y2r, RWD, RHT, "2", "MONTHLY PARTS", L(10) + 0.4, sub="CAN LIMIT THE DROP AND THE REGRET", rgb=GOLDF, rank_rgb=INK))
     add(Rung(X3, Y3r, RWD, RHT, "3", "WAITING IN CASH", t_r3, rgb=GREY, rank_rgb=WHITE, dim_t=t_x))
     ly1 = (Y1r + Y2r) / 2
     add(Chev(X3 - 1420, ly1, 230, L(10) + 0.55, rgb=BLUE))
-    add(Txt(f"AHEAD IN {LS_BEATS_CA}% OF PERIODS", X3 - 1180, ly1 + 95, 270, L(10) + 0.6, rgb=BLUE, align="left", track=0.05))
+    add(Txt(f"AHEAD IN {LS_BEATS_CA}% OF PERIODS", X3 - 1180, ly1 + 85, 270, L(10) + 0.6, rgb=BLUE, align="left", track=0.05))
     ly2 = (Y2r + Y3r) / 2
     t69 = W(10, "sixty") - 0.03
     add(Chev(X3 - 1420, ly2, 300, t_r3 + 0.15, n=3, rgb=GOLDT))
@@ -783,7 +837,9 @@ def build_film(doc):
     add(Txt("OF PERIODS:", cx69, ly2 - 70, 250, t69 + 0.2, align="left", max_w=X3 + 1700 - cx69))
     add(Txt("AHEAD OF CASH", cx69, ly2 + 235, 250, t69 + 0.4, rgb=GOLDT, align="left", max_w=X3 + 1700 - cx69))
     film.shake(t69, 8, 0.3)
+    add(Txt("PAST RESULTS DON'T GUARANTEE FUTURE RETURNS", X3, Y3r + RHT / 2 + 215, 170, t69 + 0.7, rgb=S.mute, track=0.06, max_w=COLW - 100))
     # 11  fear: cash is struck out, the middle rung is ringed
+    add(Tag("FEAR OF A CRASH?", X3 + 1700, Y3r - RHT / 2 - 150, 215, W(11, "fear") - 0.08, rot=-3, rgb=RED, text_rgb=WHITE, align="right"))
     add(PenMark("strike", X3 + 250, Y3r + 10, 2500, 120, t_in=t_x, dur=0.35, width=46, seed=4, rgb=RED))
     cue("snip", t_x, 0.6)
     t_steps = W(11, "steps") - 0.08
@@ -792,34 +848,37 @@ def build_film(doc):
     # 12  every payday
     PY0 = Y3r + RHT / 2 + 330                                                    # top of the payday row
     t_pay = W(12, "each") - 0.1
-    add(Txt("EVERY PAYDAY", X3 - 1700, PY0 + 250, 300, t_pay, align="left", track=0.05))
     t_slab = W(12, "paycheck") - 0.05
     NP, PP = 5, 370
     px0 = X3 + 1700 - NP * PP
-    add(CalStrip(px0, PY0 + 110, [""] * NP, PP, PP - 60, 330, t_pay + 0.05, stagger=0.05, sfx=False))
-    add(MoneyGrid(px0, PY0 + 215, NP, 1, PP, 150, lambda k: 1, [t_slab + 0.13 * k for k in range(NP)], t_pay + 0.3, GOLDF, slot_rgb=WHITE))
+    add(Txt("EVERY PAYDAY", X3 - 1700, PY0 + 330, 320, t_pay, align="left", track=0.05, max_w=px0 - 110 - (X3 - 1700)))
+    add(CalStrip(px0, PY0, [""] * NP, PP, PP - 60, 440, t_pay + 0.05, stagger=0.05, sfx=False))
+    add(MoneyGrid(px0, PY0 + 175, NP, 1, PP, 200, lambda k: 1, [t_slab + 0.13 * k for k in range(NP)], t_pay, GOLDF, row_stagger=0.0,
+                  slots=False)).z = 24                                           # on top of the pages
     t_keep = W(12, "Keep") - 0.05
-    add(Txt("INVESTED AS SOON AS YOU HAVE IT", X3, PY0 + 820, 250, t_keep, rgb=BLUE, track=0.05, max_w=COLW))
-    add(PenMark("underline", X3, PY0 + 900, 3000, 30, t_in=t_keep + 0.25, dur=0.4, width=22, seed=6, rgb=BLUE))
-    UB = PY0 + 960
-    ranks_h = Y3r + RHT / 2 + 120 - U0
-    zu = cam.fit(COLW, ranks_h, 0.93)
-    cam.block(L(10) + 0.7, X3, U0 + ranks_h / 2, COLW, ranks_h, rot=0.2, strength=0.2, zoom=zu * 0.99)
-    film.focus_keys[-1] = (L(10) + 0.7, X3, Y2r - 300, 3800, 0.26)
-    cam.block(t69 + 0.4, X3, U0 + ranks_h / 2 + 10, COLW, ranks_h, rot=0.0, strength=0.2, zoom=zu * 1.01)
-    film.focus_keys[-1] = (t69 + 0.4, X3 - 300, ly2, 3400, 0.3)
-    cam.block(E(10) + 0.15, X3, U0 + ranks_h / 2 + 15, COLW, ranks_h, rot=-0.1, strength=0.2, zoom=zu * 1.015)
-    film.focus_keys[-1] = (E(10) + 0.15, X3 - 300, ly2, 3400, 0.3)
-    cam.block(t_x + 0.35, X3, U0 + ranks_h / 2 + 30, COLW, ranks_h, rot=-0.3, strength=0.2, zoom=zu * 1.03)
-    film.focus_keys[-1] = (t_x + 0.35, X3, Y3r, 3000, 0.32)
-    cam.block(t_steps + 0.5, X3, U0 + ranks_h / 2 + 20, COLW, ranks_h, rot=-0.1, strength=0.2, zoom=zu * 1.04)
-    film.focus_keys[-1] = (t_steps + 0.5, X3, Y2r, 3000, 0.34)
-    low_t, low_h = Y2r - RHT / 2 - 190, UB - (Y2r - RHT / 2 - 190)                 # rung 2 down to the payday row
-    zl = cam.fit(COLW, low_h, 0.95)
-    cam.block(t_pay + 0.45, X3, low_t + low_h / 2, COLW, low_h, rot=0.2, strength=0.2, zoom=zl)
-    film.focus_keys[-1] = (t_pay + 0.45, X3, PY0 + 400, 3300, 0.3)
-    cam.block(E(12) + 0.1, X3, low_t + low_h / 2 + 15, COLW, low_h, rot=0.3, strength=0.2, zoom=zl * 1.015)
-    film.focus_keys[-1] = (E(12) + 0.1, X3, PY0 + 400, 3300, 0.3)
+    add(Txt("INVESTED AS SOON AS YOU HAVE IT", X3, PY0 + 850, 250, t_keep, rgb=BLUE, track=0.05, max_w=COLW))
+    add(PenMark("underline", X3, PY0 + 930, 3000, 30, t_in=t_keep + 0.25, dur=0.4, width=22, seed=6, rgb=BLUE))
+    UB = PY0 + 990
+    v10 = U0 - 380
+    zu = zfit(Y3r + RHT / 2 + 300 - v10, 0.93, 0.945)
+    view(L(10) + 0.7, X3, v10, zu * 0.99, 0.2, light=(X3, Y2r - 300), radius=3400)
+    view(t69 + 0.4, X3, v10 + 10, zu, 0.0, light=(X3 - 300, ly2), radius=3000, strength=0.3)
+    view(E(10) + 0.15, X3, v10 + 15, zu * 1.005, -0.1, light=(X3 - 300, ly2), radius=3000, strength=0.3)
+    view(t_x + 0.35, X3, v10 + 60, zu * 1.012, -0.3, light=(X3, Y3r), radius=2700, strength=0.32)
+    view(t_steps + 0.5, X3, v10 + 40, zu * 1.012, -0.1, light=(X3, Y2r), radius=2700, strength=0.34)
+    v12 = Y1r + RHT / 2 + 70                                                     # frame top: just under the first rung
+    zl = zfit(UB - v12, 0.93, 0.95)
+    view(t_pay + 0.45, X3, v12, zl, 0.2, light=(X3, PY0 + 400), radius=3000, strength=0.3)
+    view(E(12) + 0.1, X3, v12 + 15, zl * 1.008, 0.3, light=(X3, PY0 + 400), radius=3000, strength=0.3)
+
+    # ---- the path: thin dashed arrows from cluster to cluster (they draw on as the camera leaves; the pull-back shows the route)
+    def path(pts, t):
+        add(kit.Flow(pts, t, dur=0.5, width=16, rgb=GREYT, tokens=False, dash=(60, 44), head=120, gain=0.15, sound="slide"))
+    path([(X1 - 1500, chips_bot + 120), (X1 - 1500, C0 + 60)], L(3) - 0.15)
+    path([(X1 + 1780, hb.row_y(0)), (X2 - 1780, hb.row_y(0))], L(6) - 0.1)
+    path([(X2, R0 - 170), (X2, SB + 300)], L(7) - 0.1)
+    path([(X2 + 1780, KY + 500), (X3 - 1780, KY + 500)], L(9) - 0.1)
+    path([(X3, KB + 170), (X3, U0 - 170)], L(10) - 0.1)
 
     # ============================================================ 13  the whole desk; the question returns (loop)
     end_card(film, doc, "LUMP SUM OR MONTHLY?", (X1 - 1750, ROW1 - 60, X3 + 1750, max(CB, RB, UB) + 60), t_move=L(13) + 0.62,

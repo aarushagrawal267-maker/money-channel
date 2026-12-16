@@ -6,18 +6,18 @@
    "lines": [
     {
      "id": 1,
-     "text": "Invest all at once, or monthly? All at once won two-thirds of the time.",
-     "spoken": "Invest all at once, or monthly? All at once won two-thirds of the time.",
-     "hero": "frame 0: the question in huge type, the trading-floor photo, a blue 68% with WHICH SIDE WON?; on the second 'all at once' the red question is swapped for a blue LUMP SUM WON tag and the 68% is ringed",
-     "typed": "LUMP SUM OR MONTHLY? · 68% · OF 1-YEAR PERIODS · WHICH SIDE WON? · LUMP SUM WON · VANGUARD STUDY, FEB 2023 · GLOBAL STOCKS 1976-2022",
+     "text": "Invest all at once, or monthly? History says all at once, two-thirds of the time.",
+     "spoken": "Invest all at once, or monthly? History says all at once, two-thirds of the time.",
+     "hero": "frame 0: the question in huge type, the stock-exchange floor photo, a blue 68% with ONE SIDE WON and a red WHICH ONE?; on the second 'all at once' the red question is swapped for a blue LUMP SUM WON tag, then the 68% is ringed",
+     "typed": "LUMP SUM OR MONTHLY? · ALL IN TODAY, OR A LITTLE EVERY MONTH · 68% · ONE SIDE WON · WHICH ONE? · LUMP SUM WON · VANGUARD STUDY, FEB 2023 · GLOBAL STOCKS 1976–2022 · LUMP SUM VS 3 MONTHLY PARTS · SHARE OF 1-YEAR PERIODS",
      "gap_after": 0.3
     },
     {
      "id": 2,
      "text": "Why? Stocks usually beat cash.",
      "spoken": "Why? Stocks usually beat cash.",
-     "hero": "a red WHY? stamp lands on the photo; under the number two chips appear, STOCKS above CASH, with an arrow between them",
-     "typed": "WHY? · STOCKS · CASH · USUALLY AHEAD",
+     "hero": "a red WHY? stamp lands on a paper slip over the photo; the camera sinks to two chips, STOCKS > CASH",
+     "typed": "WHY? · STOCKS > CASH · USUALLY",
      "gap_after": 0.4
     }
    ]
@@ -29,23 +29,23 @@
      "id": 3,
      "text": "Take $12,000.",
      "spoken": "Take twelve thousand dollars.",
-     "hero": "camera glides down to the top of the chart: $12,000 lands and a pile of twelve slabs drops beside it",
-     "typed": "$12,000 · TO INVEST · 12 × $1,000",
+     "hero": "camera drops down a dashed arrow to the chart: $12,000 lands, a pile of twelve grey slabs drops beside it; an empty grid and twelve calendar pages wait below",
+     "typed": "$12,000 · TO INVEST · 12 × $1,000 · 1 2 3 ... 12 (calendar pages)",
      "gap_after": 0.25
     },
     {
      "id": 4,
      "text": "All in today, or $1,000 a month.",
      "spoken": "All in today, or a thousand a month.",
-     "hero": "the chart builds on a 12-month calendar strip: the whole pile flies into month 1 and a blue block fills all twelve months; below, gold slabs step up one month at a time into a staircase",
-     "typed": "LUMP SUM · ALL OF IT INVESTED, ALL YEAR · MONTH 1 ... 12 · MONTHLY · $1,000 × 12",
+     "hero": "the pile flies into month 1 and a blue block fills the whole grid (all in on day 1); under the calendar strip gold slabs step up one month at a time into a staircase",
+     "typed": "LUMP SUM · ALL $12,000 ON DAY 1 · INVESTED ALL 12 MONTHS · MONTHLY · $1,000 × 12 · ONE BLOCK = $1,000 INVESTED FOR ONE MONTH",
      "gap_after": 0.35
     },
     {
      "id": 5,
      "text": "Money waiting on the sidelines usually missed growth.",
      "spoken": "Money waiting on the sidelines usually missed growth.",
-     "hero": "the empty triangle above the staircase is hatched grey (the money still in cash); a red MISSED GROWTH stamp lands on it",
+     "hero": "the empty triangle above the staircase is hatched grey (money still in cash); a red MISSED GROWTH stamp lands on it",
      "typed": "CASH WAITING · MISSED GROWTH",
      "gap_after": 0.35
     },
@@ -53,8 +53,8 @@
      "id": 6,
      "text": "In a steady 7% year, all at once ends about $390 ahead.",
      "spoken": "In a steady seven percent year, all at once ends about three hundred ninety dollars ahead.",
-     "hero": "camera drops to the result: two bars from zero, almost the same length, $12,840 and $12,450; the sliver between them is ringed and +$390 lands",
-     "typed": "OUR EXAMPLE · +7% IN 12 MONTHS · LUMP SUM $12,840 · MONTHLY $12,450 · ABOUT +$390 · NOT FROM THE VANGUARD STUDY · CASH WAITING EARNS 0% · NO FEES OR TAXES · REAL RETURNS VARY AND CAN BE NEGATIVE",
+     "hero": "whip right to the example: two bars race from zero and end almost level, $12,840 and $12,450; the sliver between them is ringed and +$390 lands",
+     "typed": "OUR EXAMPLE · +7% IN 12 MONTHS · LUMP SUM $12,840 · MONTHLY $12,450 · ABOUT +$390 · AHEAD AFTER 12 MONTHS · OUR OWN EXAMPLE, NOT FROM THE VANGUARD STUDY · CASH WAITING EARNS 0% · NO FEES OR TAXES · REAL RETURNS VARY AND CAN BE NEGATIVE",
      "gap_after": 0.45
     }
    ]
@@ -66,16 +66,16 @@
      "id": 7,
      "text": "Vanguard studied global stocks from 1976 to 2022.",
      "spoken": "Vanguard studied global stocks from nineteen seventy-six to twenty twenty-two.",
-     "hero": "whip right to the study: the stock-exchange print, a tag with the study's date, and the two years landing at the ends of a rail",
-     "typed": "VANGUARD STUDY · FEB 2023 · 1976 · 2022 · MSCI WORLD INDEX · ROLLING 1-YEAR PERIODS",
+     "hero": "up to the study: the trading-floor print, the study's date, and the two years landing at the ends of an arrow",
+     "typed": "VANGUARD STUDY · FEB 2023 · GLOBAL STOCKS · MSCI WORLD INDEX · ROLLING 1-YEAR PERIODS · 1976 · 2022",
      "gap_after": 0.3
     },
     {
      "id": 8,
      "text": "All at once beat three monthly parts 68% of the time.",
      "spoken": "All at once beat three monthly parts sixty-eight percent of the time.",
-     "hero": "a field of one hundred dots fills blue up to sixty-eight; the number lands beside it; the remaining dots turn gold",
-     "typed": "68% · LUMP SUM AHEAD · VS 3 EQUAL MONTHLY PARTS · THE REST · EACH DOT = 1% OF PERIODS · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS",
+     "hero": "a field of one hundred dots fills blue up to sixty-eight as the line is spoken; the number lands beside it; the other dots turn gold",
+     "typed": "LUMP SUM · VS 3 EQUAL MONTHLY PARTS · 68% · LUMP SUM AHEAD · THE REST · ONE DOT = 1% OF THE 1-YEAR PERIODS · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS",
      "gap_after": 0.45
     }
    ]
@@ -87,16 +87,16 @@
      "id": 9,
      "text": "The catch: if the market drops right after, spreading it out wins.",
      "spoken": "The catch: if the market drops right after, spreading it out wins.",
-     "hero": "up to the catch: the Tokyo board print and a schematic price line that falls right after month 1; one blue dot buys at the top, gold dots buy on the way down",
-     "typed": "THE CATCH · LUMP SUM BUYS HERE · MONTHLY BUYS LOWER · ILLUSTRATION, NOT REAL DATA · LESS DRAWDOWN, LESS REGRET · BUT LOWER EXPECTED RETURN",
+     "hero": "whip right to the catch: the Tokyo price board print and a schematic price line that falls right after month 1; one blue dot buys at the top, gold dots buy on the way down",
+     "typed": "THE CATCH · PRICES FALL · RIGHT AFTER YOU BUY · LUMP SUM BUYS HERE · MONTHLY BUYS LOWER · MONTH 1 · ILLUSTRATION, NOT REAL DATA · THIS TIME, MONTHLY WINS",
      "gap_after": 0.3
     },
     {
      "id": 10,
      "text": "And three monthly parts still beat cash 69% of the time.",
      "spoken": "And three monthly parts still beat cash sixty-nine percent of the time.",
-     "hero": "up to the ranking: three rungs, LUMP SUM over MONTHLY over CASH; 69% lands on the link between the lower two",
-     "typed": "HISTORY'S RANKING · 1 LUMP SUM · 68% · 2 MONTHLY PARTS · 69% · 3 WAITING IN CASH · VANGUARD, FEB 2023",
+     "hero": "down to the ranking: three rungs, LUMP SUM over MONTHLY PARTS over WAITING IN CASH; 69% lands on the link between the lower two",
+     "typed": "HISTORY'S RANKING · VANGUARD, FEB 2023 · 1 LUMP SUM · HIGHER EXPECTED RETURN · AHEAD IN 68% OF PERIODS · 2 MONTHLY PARTS · CAN LIMIT THE DROP AND THE REGRET · 69% · OF PERIODS: AHEAD OF CASH · 3 WAITING IN CASH · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS",
      "gap_after": 0.45
     }
    ]
@@ -108,15 +108,15 @@
      "id": 11,
      "text": "So if fear would keep you in cash, investing in steps beats waiting.",
      "spoken": "So if fear would keep you in cash, investing in steps beats waiting.",
-     "hero": "a red pen strikes out the CASH rung; a ring is drawn around the MONTHLY rung",
-     "typed": "STEPS > WAITING",
+     "hero": "a red FEAR OF A CRASH? tag lands on the cash rung; a red pen strikes the rung out, then rings the middle rung",
+     "typed": "FEAR OF A CRASH? (a red tag on the cash rung; then a red pen strikes out WAITING IN CASH and rings MONTHLY PARTS)",
      "gap_after": 0.3
     },
     {
      "id": 12,
      "text": "Investing from each paycheck? Keep going.",
      "spoken": "Investing from each paycheck? Keep going.",
-     "hero": "under the ranking, a row of calendar pages, a slab landing on each payday",
+     "hero": "the camera sinks: a row of calendar pages, a gold slab landing on each payday",
      "typed": "EVERY PAYDAY · INVESTED AS SOON AS YOU HAVE IT",
      "gap_after": 0.3
     },
@@ -124,11 +124,28 @@
      "id": 13,
      "text": "You never had to choose:",
      "spoken": "You never had to choose:",
-     "hero": "the composed pull-back over the whole board; the question returns (loops into line 1)",
-     "typed": "LUMP SUM OR MONTHLY? · LUMP SUM WON 68% · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS"
+     "hero": "the composed pull-back over the whole desk; the question returns (loops into line 1)",
+     "typed": "LUMP SUM OR MONTHLY? · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS · NOT FINANCIAL ADVICE"
     }
    ]
   }
  ],
- "fact_notes": []
+ "fact_notes": [
+  "REMAKE of 039_dca_vs_lump (owner order 15 Dec 2026: no new research). Every number, date, example and source below is copied from pipeline/specs/039_dca_vs_lump.py; nothing was added. The spec's arithmetic was re-run in Python on 2026-12-16 and is repeated as asserts at the top of scene.py.",
+  "SOURCE (old spec comment, verbatim): 'sourced: Vanguard research, Finlay & Zorn, \"Cost averaging: Invest now or temporarily hold your cash?\", February 2023. https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf (read 2026-11-22). Figure 2: lump sum beat cost averaging 68% of the time; cost averaging beat staying in cash 69% of the time. Basis: MSCI World Index returns 1976-2022, 100% equity, a lump sum vs. splitting it into three equal monthly parts, wealth compared after one year on a rolling basis. The paper's summary: lump sum beat cost averaging \"two-thirds of the time\"; cost averaging can limit drawdown and investor regret in a severe downturn, but with lower expected returns.'",
+  "68% (LS_BEATS_CA = 68) -> line 1 ('History says all at once, two-thirds of the time': the old script's 'History has a favorite' plus the paper's 'two-thirds of the time'; old assert abs(0.68 - 2/3) < 0.02), line 8 ('sixty-eight percent of the time'), on screen 68% with 'LUMP SUM VS 3 MONTHLY PARTS · SHARE OF 1-YEAR PERIODS', the 100-dot field (68 blue) and 'AHEAD IN 68% OF PERIODS'. The 32 other dots are labelled only 'THE REST' (no claim about them beyond the 68%).",
+  "69% (CA_BEATS_CASH = 69) -> line 10 ('three monthly parts still beat cash sixty-nine percent of the time'), on screen '69% OF PERIODS: AHEAD OF CASH' between the MONTHLY PARTS and WAITING IN CASH rungs.",
+  "STUDY DATES kept as in the old spec: 'Vanguard · global stocks · 1976–2022' (STUDY_FROM, STUDY_TO = 1976, 2022), study dated February 2023, MSCI World Index, compared after one year on a rolling basis -> line 7 and the on-screen labels 'VANGUARD STUDY · FEB 2023', 'GLOBAL STOCKS', 'MSCI WORLD INDEX', 'ROLLING 1-YEAR PERIODS', '1976', '2022'.",
+  "WHY (old script: 'Why? Stocks usually beat cash. So money waiting on the sidelines usually missed growth.'; old visual 'Cash waiting = missed growth') -> lines 2 and 5.",
+  "EXAMPLE (old spec comment: 'illustration (computed): $12,000 now vs. $1,000 at the start of each month, steady 7% a year, uninvested cash earns nothing (same simplification as the Vanguard paper), value after 12 months.'). ARITHMETIC re-run: g = 1.07 ** (1/12); lump = 12,000 x 1.07 = $12,840.00; monthly = sum of 1,000 x g ** (12 - k) for k = 0..11 = $12,450.30; ahead = $389.70 ('about three hundred ninety dollars ahead'; old assert 385 < ahead < 395); 12,000 / 12 = $1,000 a month. -> lines 3, 4, 6. On screen: $12,000, 12 × $1,000, $12,840, $12,450, 'ABOUT +$390' (12,840 - 12,450 = 390), '+7% IN 12 MONTHS', 'OUR OWN EXAMPLE, NOT FROM THE VANGUARD STUDY', 'CASH WAITING EARNS 0% · NO FEES OR TAXES', 'REAL RETURNS VARY AND CAN BE NEGATIVE'.",
+  "THE CHART (lines 3-5) draws exactly that example and nothing else: one block = $1,000 invested for one month; the lump sum has all 12 blocks invested in each of the 12 months; the monthly plan has k blocks invested in month k ($1,000 added at the start of each month); the hatched triangle is the money not yet invested. No count of blocks is spoken or written.",
+  "THE CATCH (old script: 'But if the market drops right after you invest, spreading it out wins.'; old visual title 'If the market drops right after') -> line 9. The price line is a drawn schematic, labelled 'ILLUSTRATION, NOT REAL DATA'; it has no scale and no numbers; in it every monthly purchase is at or below the lump sum's price (asserted in scene.py), which is all it shows.",
+  "TRADE-OFF on the ranking rungs: 'HIGHER EXPECTED RETURN' (lump sum) and 'CAN LIMIT THE DROP AND THE REGRET' (monthly parts) restate the paper's summary in the old spec comment ('cost averaging can limit drawdown and investor regret in a severe downturn, but with lower expected returns'). The ranking LUMP SUM > MONTHLY PARTS > WAITING IN CASH is the two sourced comparisons (68% and 69%) side by side; it is labelled 'VANGUARD, FEB 2023' and is about how often each came out ahead in that study, not a promise.",
+  "LESSON (old script: 'So if fear of a crash would keep you in cash, investing in steps beats waiting. And if you invest from each paycheck, keep going. That's investing as soon as you can.'; old visual 'Investing in steps beats waiting in cash') -> lines 11-12; on screen 'EVERY PAYDAY · INVESTED AS SOON AS YOU HAVE IT'.",
+  "DISCLAIMER (old spec: 'Past results don't guarantee future returns · not financial advice') is on screen with the 68% dot field (line 8) and on the final card (line 13); 'REAL RETURNS VARY AND CAN BE NEGATIVE' is on screen with the 7% example (line 6).",
+  "ON-SCREEN NAMES: the voice says 'all at once' and 'monthly' / 'three monthly parts'; the screen names the two options LUMP SUM and MONTHLY (the title's search words; the old spec's 'one lump sum' / 'Monthly'), so a phrase is never both typed and spoken. The kicker 'ALL IN TODAY, OR A LITTLE EVERY MONTH' ties the two together at frame 0.",
+  "CUT from the old script: 'In our own example' as spoken words (it is on screen as OUR EXAMPLE / OUR OWN EXAMPLE, NOT FROM THE VANGUARD STUDY), 'of a crash' after 'fear' as spoken words (it is on screen as the tag FEAR OF A CRASH?), 'That's investing as soon as you can.' (on screen instead), and the spoken 'Follow if this changed how you think about money.' (no spoken follow line in films). RE-ORDERED: the answer and the why come first, then the $12,000 example, then the study's exact figure, the catch, the ranking and the lesson. New closing words 'You never had to choose:' carry no fact; they loop into line 1.",
+  "NOT USED / NOT CLAIMED: no fund, broker or product is named; no claim about the future; the 12-month example is never attributed to Vanguard (the study compared a lump sum with three equal monthly parts, and every 68% / 69% label says so).",
+  "VOICE: Kokoro phonemes checked 2026-12-16 for 'Vanguard', 'paycheck', 'sidelines', 'two-thirds', 'sixty-nine percent': no respelling needed. Numbers are written as words in `spoken`."
+ ]
 }

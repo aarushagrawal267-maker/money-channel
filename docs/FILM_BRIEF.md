@@ -133,6 +133,16 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
   `GapFill`, `Ping`, `ShrinkBar` (079).
 - Kokoro: "FICO" -> spoken "Fyco". Run `final` in the background (6-10 min) and wait for it.
 
+## More lessons (films 081-083, L018, L019)
+- `HBars` / `Bars` roll their value labels through wrong figures: pass a `fmt` that returns "" until the bar lands.
+- Light looks (studio, paper): `film.fade_out = 0` (a fade to black flashes on every loop), dark ink, `Veil` not `Shade`.
+- Thumbnails: the photo must show only the subject (no second person) and no rough cut-out; LOOK at
+  `output/<id>_thumb.png` after `tools/film_spec.py`.
+- An item whose `t_in` is past the film's end never shows. `cam.block` margins above 0.93 clip top tags.
+- Vary the look from the previous films (see `pipeline/NEXT.md` / recent `films/*/scene.py`): night, charcoal,
+  blueprint, studio, slate, paper and wall have all been used once; pick by topic, not by habit.
+- Long films: build in stages (see `films/L018_airlines/STATE.md`); freeze the voice after stage 1.
+
 ## Report back (<= 300 words)
 Title, length, look, items used, photos (file + licence), every fact with its source, anything uncertain or left
 out, what you checked in the stills, the path of the final file, and any engine quirk the next writer should know.

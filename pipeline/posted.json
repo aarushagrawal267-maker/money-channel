@@ -2025,5 +2025,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "083_dca_vs_lump",
+    "video_id": "7tbfTDfEQM0",
+    "url": "https://youtu.be/7tbfTDfEQM0",
+    "title": "Lump Sum vs Dollar-Cost Averaging: Which Wins More?",
+    "uploaded_at": "2026-12-16T13:15:50Z",
+    "publish_at": "2026-12-18T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

@@ -284,7 +284,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "083_dca_vs_lump"
   },
   {
    "old_id": "025_emergency_fund",
@@ -324,7 +325,8 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "084_dhirubhai"
   },
   {
    "old_id": "023_inflation_100",

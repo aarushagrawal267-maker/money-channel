@@ -1,0 +1,158 @@
+{
+ "id": "083_dca_vs_lump",
+ "film": true,
+ "format": "short",
+ "title": "Lump Sum vs Dollar-Cost Averaging: Which Wins More?",
+ "description": "Lump sum vs dollar-cost averaging: if you already have the cash, investing it all at once has beaten splitting it into three monthly parts about two-thirds of the time (68% in Vanguard's study of global stocks, 1976–2022), because stocks usually beat cash. Splitting it over three months still beat sitting in cash 69% of the time, and it can make a drop easier to live with.\n\nSources:\n- Vanguard, Finlay & Zorn, \"Cost averaging: Invest now or temporarily hold your cash?\", February 2023 (MSCI World Index returns 1976–2022, 100% stocks, lump sum vs. three equal monthly parts, compared after one year): https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf\n\nOur own example (not from the Vanguard study): $12,000 invested at once vs. $1,000 at the start of each month for 12 months, a steady 7% yearly return, uninvested cash earns nothing, no fees or taxes: $12,840 vs. about $12,450, about $390 apart. Real markets don't move steadily; returns vary, can be negative, and past results don't guarantee future returns. For education only. Not financial advice.\n\n#investing #dollarcostaveraging #personalfinance #stockmarket #moneytips",
+ "tags": [
+  "lump sum vs dollar cost averaging",
+  "dollar cost averaging",
+  "lump sum investing",
+  "investing basics",
+  "Vanguard research",
+  "stock market",
+  "personal finance",
+  "money tips",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Todo de una vez o cada mes: ¿qué gana más al invertir?",
+   "summary": "Según Vanguard (acciones globales, 1976–2022), invertir todo de una vez ganó a repartirlo el 68% de las veces. Pero repartirlo superó al efectivo el 69%."
+  },
+  "pt": {
+   "title": "Tudo de uma vez ou todo mês: o que rende mais?",
+   "summary": "Segundo a Vanguard (ações globais, 1976–2022), investir tudo de uma vez venceu o aporte parcelado em 68% das vezes. Mas parcelar venceu o dinheiro parado em 69%."
+  },
+  "hi": {
+   "title": "एकमुश्त निवेश या हर महीने: कौन ज़्यादा जीतता है?",
+   "summary": "Vanguard के अध्ययन (1976–2022, ग्लोबल शेयर) में एकमुश्त निवेश 68% बार किस्तों से आगे रहा। फिर भी किस्तों में निवेश 69% बार नकद रखने से बेहतर रहा।"
+  },
+  "id": {
+   "title": "Sekaligus atau Bertahap: Mana yang Lebih Sering Menang?",
+   "summary": "Menurut riset Vanguard (saham global, 1976–2022), investasi sekaligus menang 68% dari waktu. Tapi investasi bertahap tetap mengalahkan uang tunai 69% dari waktu."
+  },
+  "de": {
+   "title": "Einmalanlage oder Sparplan: Was gewinnt öfter?",
+   "summary": "Laut Vanguard (globale Aktien, 1976–2022) schlug die Einmalanlage das gestaffelte Investieren in 68% der Fälle. Gestaffelt schlug aber Bargeld in 69% der Fälle."
+  },
+  "fr": {
+   "title": "Tout investir d'un coup ou chaque mois : qui gagne ?",
+   "summary": "Selon Vanguard (actions mondiales, 1976–2022), investir d'un coup a battu l'investissement étalé 68 % du temps. Mais étaler a battu le cash 69 % du temps."
+  }
+ },
+ "thumbnail": {
+  "big": "68%",
+  "line": "History picks a side",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/stock_screens_tokyo_board.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Invest all at once, or monthly? History says all at once, two-thirds of the time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why? Stocks usually beat cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take twelve thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "All in today, or a thousand a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Money waiting on the sidelines usually missed growth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In a steady seven percent year, all at once ends about three hundred ninety dollars ahead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Vanguard studied global stocks from nineteen seventy-six to twenty twenty-two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "All at once beat three monthly parts sixty-eight percent of the time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The catch: if the market drops right after, spreading it out wins.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And three monthly parts still beat cash sixty-nine percent of the time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So if fear would keep you in cash, investing in steps beats waiting.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Investing from each paycheck? Keep going.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You never had to choose:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_traders_gotfryd.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_trading_floor_gotfryd.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/stock_screens_tokyo_board.jpg"
+   }
+  }
+ ]
+}
