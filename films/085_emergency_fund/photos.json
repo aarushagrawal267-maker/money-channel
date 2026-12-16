@@ -1,0 +1,48 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A supermarket aisle with price signs (essential spending: food and bills)",
+   "kind": "photo",
+   "file": "P01_grocery_aisle_prices.jpg",
+   "asset": "grocery_aisle_prices",
+   "credit": "rutlo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/26809429@N02/3978605823",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A coin dropping into a piggy bank (savings kept safe)",
+   "kind": "photo",
+   "file": "P02_piggy_bank_coin_drop.jpg",
+   "asset": "piggy_bank_coin_drop",
+   "credit": "Alan Cleaver",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11121568@N06/2638883650",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.03,
+    1.0,
+    0.8
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "The New York Stock Exchange building with a US flag (the US stock market)",
+   "kind": "photo",
+   "file": "P03_nyse_facade_flag.jpg",
+   "asset": "nyse_facade_flag",
+   "credit": "goetzihh",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/23780205@N06/2889345376",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

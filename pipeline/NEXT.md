@@ -35,3 +35,13 @@
   then the final stage (as for L018). After L019: Shorts 083 (old 039 DCA vs lump sum), then by old views.
   Thumbnails: check every `output/<id>_thumb.png` by eye (cut-outs of low-res photos look rough; a photo with a
   second person must be swapped for one showing only the subject).
+
+- 16 Dec, ~21:00 IST: scheduled so far (all uploaded): 077 Wed 18:30 (public), 078 Wed 22:30, L018 Wed 23:30,
+  080 Thu 06:30, 079 Thu 18:30, 081 Thu 22:30, 082 Fri 06:30, 083 Fri 18:30, 084 Fri 22:30, L019 Fri 23:30,
+  085 Sat 06:30. Next free slots: Sat 19 Dec 18:30 and 22:30 (Shorts), Sun 20 Dec 06:30 / 18:30, Sun 22:30 = news
+  Short (made Saturday), Mon 21 Dec 23:30 (long -> next long: L003 index funds as `L020_index_funds`).
+  Next Shorts by old views: 023 inflation $100, 024 expense ratio, 030 Zerodha, 049 Amul, 064 Tata Nano,
+  027 lifestyle inflation, 019 real hourly wage, 017 UPI, 050 dividends vs buybacks.
+  The 5-hour usage limit stops agents about once per window (a long film ~1.5M tokens, a Short ~0.4M): when an
+  agent fails with a rate-limit error its files are intact; check `out/` before resuming (L019's final render had
+  finished and only the review was missing).
