@@ -353,7 +353,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "086_expense_ratio"
   },
   {
    "old_id": "030_zerodha",
