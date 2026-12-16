@@ -2008,7 +2008,10 @@
     "publish_at": "2026-12-17T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "082_buffett_after_50",
@@ -2106,6 +2109,18 @@
     "title": "Ask for a Raise or Switch Jobs? The 10-Year Math",
     "uploaded_at": "2026-12-16T19:00:24Z",
     "publish_at": "2026-12-17T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "081_bnpl",
+    "video_id": "lDqajQtlymw",
+    "url": "https://youtu.be/lDqajQtlymw",
+    "title": "How Buy Now, Pay Later Makes Money (It's Not Interest)",
+    "uploaded_at": "2026-12-16T19:13:34Z",
+    "publish_at": "2026-12-17T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
