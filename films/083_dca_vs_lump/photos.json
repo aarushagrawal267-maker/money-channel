@@ -1,0 +1,60 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The floor of the New York Stock Exchange seen from above (investing in stocks)",
+   "kind": "photo",
+   "file": "P01_nyse_traders_gotfryd.jpg",
+   "asset": "nyse_traders_gotfryd",
+   "credit": "libraryofcongress",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6309041/stock-exchange-bernard-gotfryd-1924-2016",
+   "license_ok": true,
+   "crop": [
+    0.012,
+    0.2,
+    0.988,
+    0.74
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Traders at the posts on the New York Stock Exchange floor (stocks, the study's subject)",
+   "kind": "photo",
+   "file": "P02_nyse_trading_floor_gotfryd.jpg",
+   "asset": "nyse_trading_floor_gotfryd",
+   "credit": "libraryofcongress",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6307824/ny-stock-exchange-bernard-gotfryd-1924-2016",
+   "license_ok": true,
+   "crop": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "The price board of the Tokyo Stock Exchange (a market that can drop)",
+   "kind": "photo",
+   "file": "P03_stock_screens_tokyo_board.jpg",
+   "asset": "stock_screens_tokyo_board",
+   "credit": "Dick Thomas Johnson",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/31029865@N06/6646813851",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.86
+   ]
+  }
+ ],
+ "recreations": []
+}
