@@ -2061,7 +2061,10 @@
     "publish_at": "2026-12-18T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced by hook v2 re-render"
   },
   {
     "id": "085_emergency_fund",
@@ -2151,6 +2154,18 @@
     "title": "Lump Sum vs Dollar-Cost Averaging: Which Wins More?",
     "uploaded_at": "2026-12-16T19:38:42Z",
     "publish_at": "2026-12-18T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "hook_v2"
+  },
+  {
+    "id": "084_dhirubhai",
+    "video_id": "g4dR8LGh8jo",
+    "url": "https://youtu.be/g4dR8LGh8jo",
+    "title": "Dhirubhai Ambani: From a Job in Yemen to Reliance",
+    "uploaded_at": "2026-12-16T19:59:25Z",
+    "publish_at": "2026-12-18T17:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded",
