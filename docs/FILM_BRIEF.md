@@ -143,6 +143,18 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
   blueprint, studio, slate, paper and wall have all been used once; pick by topic, not by habit.
 - Long films: build in stages (see `films/L018_airlines/STATE.md`); freeze the voice after stage 1.
 
+## Voice and thumbnails since 16 Dec (films 080 onward, owner order: a natural human-sounding voice)
+- The voice is **Chatterbox** (`films/_kit/voice.json` engine `chatterbox`), not Kokoro: `tools/film_build.sh ... voice`
+  runs `tools/chatterbox_film.py`, which voices line by line and checks every line with Whisper (retries up to 4x).
+  Read `audio/voice_check.json`; lines under 0.9 need a listen-by-transcript (beam 5) and, if really wrong, a re-word
+  and `--only <TAKE>` re-voice. A Short's voice takes ~10-20 min on 4 CPUs. Chatterbox reads plain words well;
+  still write numbers as words in `spoken`. Kokoro respellings (above) are not needed unless a name is misheard.
+- Numbers that are facts: use a helper that never rolls (L020 `Land`), because even `Num(dur=0.01)` can show one
+  wrong in-between frame.
+- Thumbnail = the film's own hook frame (`tools/film_thumb.py`, called by `film_spec.py`): `meta.json` `thumb_t`
+  (default 1.6 s) picks the frame; Shorts also `thumb_cut` (default 0.67, share of the height kept). Choose a moment
+  where the hook question and the payoff number are both sharp (no motion blur), then LOOK at the png.
+
 ## Report back (<= 300 words)
 Title, length, look, items used, photos (file + licence), every fact with its source, anything uncertain or left
 out, what you checked in the stills, the path of the final file, and any engine quirk the next writer should know.

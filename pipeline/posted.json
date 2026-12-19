@@ -2263,5 +2263,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L020_index_funds",
+    "video_id": "5ON0lTH_5E8",
+    "url": "https://youtu.be/5ON0lTH_5E8",
+    "title": "Why 93% of Fund Managers Lose to a Simple Index Fund",
+    "uploaded_at": "2026-12-19T10:16:56Z",
+    "publish_at": "2026-12-21T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
