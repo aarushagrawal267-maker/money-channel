@@ -1,0 +1,42 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Walmart store front with its sign (the company; no person)",
+   "kind": "photo",
+   "file": "P01_walmart_store_front.jpg",
+   "asset": "walmart_store_front",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/14846776262",
+   "license_ok": true,
+   "crop": [
+    0.14,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "The Microsoft sign on its campus (the company; no person)",
+   "kind": "photo",
+   "file": "P02_microsoft_sign_campus.jpg",
+   "asset": "microsoft_sign_campus",
+   "credit": "Marcin Wichary",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8399025@N07/6095282709",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.03,
+    1.0,
+    0.97
+   ]
+  }
+ ],
+ "recreations": []
+}

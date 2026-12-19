@@ -480,7 +480,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "097_market_cap"
   },
   {
    "old_id": "067_four_percent_rule",

@@ -1,0 +1,68 @@
+{
+ "id": "097_market_cap",
+ "format": "short",
+ "pillar": "markets",
+ "speed": 1.0,
+ "remake_of": "028_market_cap",
+ "currency": "usd",
+ "title": "Market Cap vs Revenue: Walmart Sells More, Worth Less",
+ "description": "Market cap vs revenue: why is Walmart worth less than Microsoft when it sells more? Market cap is a company's share price times its number of shares, and it is not the same as revenue. Walmart's yearly sales ($713 billion) are more than double Microsoft's ($332 billion), yet on Nov 18, 2026 Microsoft was worth about $3.8 trillion and Walmart about $1.0 trillion. The difference is profit: Microsoft kept about 40% of its revenue as net income, Walmart about 3%. So investors paid about $11 for each $1 of Microsoft's yearly sales, and about $1.40 for Walmart's.\n\nMarket cap = closing share price on Nov 18, 2026 x shares outstanding (Microsoft $508.29 x 7.43 billion; Walmart $127.36 x 7.93 billion). Market caps change every trading day.\n\nSources: Walmart Form 10-K for fiscal 2026 (year to Jan 31, 2026, filed Mar 13, 2026) and Form 10-Q (filed Aug 28, 2026, shares outstanding as of Aug 26, 2026); Microsoft Form 10-K for fiscal 2026 (year to Jun 30, 2026, filed Jul 29, 2026) and Form 10-Q (filed Oct 28, 2026, shares outstanding as of Oct 22, 2026), all via SEC EDGAR (https://www.sec.gov/edgar); closing prices on Nov 18, 2026 (stockanalysis.com price history, checked Nov 22, 2026).\n\nFor education only. Not financial advice and not a recommendation to buy or sell any stock.\n\n#stockmarket #investing #marketcap #business #personalfinance",
+ "tags": [
+  "market cap",
+  "market capitalization explained",
+  "market cap vs revenue",
+  "price to sales",
+  "walmart",
+  "microsoft",
+  "how the stock market works",
+  "investing basics"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Capitalización vs ingresos: Walmart vende más y vale menos",
+   "summary": "La capitalización bursátil es el precio de la acción por el número de acciones, no las ventas. Walmart vende más del doble que Microsoft, pero Microsoft vale casi cuatro veces más."
+  },
+  "pt": {
+   "title": "Valor de mercado x receita: Walmart vende mais e vale menos",
+   "summary": "Valor de mercado é o preço da ação vezes o número de ações, não as vendas. O Walmart vende mais que o dobro da Microsoft, mas a Microsoft vale quase quatro vezes mais."
+  },
+  "hi": {
+   "title": "मार्केट कैप बनाम बिक्री: Walmart ज़्यादा बेचकर भी कम कीमती",
+   "summary": "मार्केट कैप = शेयर का दाम × शेयरों की संख्या, यह बिक्री नहीं है। Walmart की बिक्री Microsoft से दोगुनी से ज़्यादा है, फिर भी Microsoft लगभग चार गुना ज़्यादा मूल्यवान है।"
+  },
+  "id": {
+   "title": "Kapitalisasi Pasar vs Pendapatan: Walmart Jual Lebih Banyak",
+   "summary": "Kapitalisasi pasar adalah harga saham dikali jumlah saham, bukan penjualan. Penjualan Walmart lebih dari dua kali Microsoft, tetapi Microsoft bernilai hampir empat kali lipat."
+  },
+  "de": {
+   "title": "Börsenwert vs. Umsatz: Warum Walmart weniger wert ist",
+   "summary": "Der Börsenwert ist Aktienkurs mal Anzahl der Aktien, nicht der Umsatz. Walmart setzt mehr als doppelt so viel um wie Microsoft, doch Microsoft ist fast viermal so viel wert."
+  },
+  "fr": {
+   "title": "Capitalisation vs chiffre d'affaires : Walmart vend plus",
+   "summary": "La capitalisation boursière, c'est le cours de l'action multiplié par le nombre d'actions, pas les ventes. Walmart vend plus du double de Microsoft, mais Microsoft vaut presque quatre fois plus."
+  }
+ },
+ "sources": [
+  "Walmart Form 10-K, fiscal 2026 (Feb 1, 2025 - Jan 31, 2026), filed Mar 13, 2026: total revenues $713,163M, net income attributable to Walmart $21,893M (SEC XBRL company facts)",
+  "Microsoft Form 10-K, fiscal 2026 (Jul 1, 2025 - Jun 30, 2026), filed Jul 29, 2026: revenue $331,839M, net income $133,749M (SEC XBRL company facts)",
+  "Microsoft Form 10-Q filed Oct 28, 2026: 7,426,194,552 shares outstanding as of Oct 22, 2026 (SEC EDGAR)",
+  "Walmart Form 10-Q filed Aug 28, 2026: 7,933,746,241 shares outstanding as of Aug 26, 2026 (SEC EDGAR)",
+  "Closing prices Nov 18, 2026: MSFT $508.29, WMT $127.36 (stockanalysis.com price history, checked 2026-11-22; MSFT close also reported by Gotrade news, Nov 19, 2026)",
+  "All figures carried over from the old spec pipeline/specs/028_market_cap.py (owner order: remakes use the old research)"
+ ],
+ "thumbnail": {
+  "big": "3¢",
+  "line": "Profit per $1 sold",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/walmart_store_front.jpg",
+   "focus": [
+    0.82,
+    0.3
+   ]
+  }
+ },
+ "thumb_t": 5.3,
+ "thumb_cut": 0.67
+}

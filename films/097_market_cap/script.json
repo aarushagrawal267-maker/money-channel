@@ -1,0 +1,214 @@
+{
+ "title": "Market Cap vs Revenue: Walmart Sells More, Worth Less",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Walmart sells more than twice as much as Microsoft.",
+     "spoken": "Walmart sells more than twice as much as Microsoft.",
+     "hero": "frame 0: a dark LED market wall, a ticker crawling across the top with the Nov 18 closes; the question SELLS MORE, WORTH LESS? in huge type; under it a scoreboard: Walmart store photo | Microsoft campus sign photo, SALES · FISCAL 2026 $713B | $332B, WORTH · NOV 18, 2026 $1.0T | $3.8T; on 'twice' an amber MORE THAN 2x tag lands on the sales row and a ring circles $713B",
+     "typed": "MSFT 508.29 · WMT 127.36 · CLOSING PRICES, NOV 18, 2026 · SELLS MORE, · WORTH LESS? · WALMART · MICROSOFT · SALES · FISCAL 2026 · $713B · $332B · WORTH · NOV 18, 2026 · $1.0T · $3.8T · MORE THAN 2×",
+     "gap_after": 0.25
+    },
+    {
+     "id": 2,
+     "text": "Yet Microsoft is worth almost four times as much. How?",
+     "spoken": "Yet Microsoft is worth almost four times as much. How?",
+     "hero": "the camera slides down to the worth row: on 'four' a cyan ALMOST 4x tag lands and a ring circles $3.8T; on 'How' the question line pulses",
+     "typed": "ALMOST 4×",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_cap",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Because a company's value is not its sales.",
+     "spoken": "Because a company's value is not its sales.",
+     "hero": "whip right along the ticker to the next panel: VALUE and SALES in big type, a red not-equal sign slams between them on 'not'",
+     "typed": "VALUE ≠ SALES",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "Its value, called market cap, is the share price times the number of shares.",
+     "spoken": "Its value, called market cap, is the share price times the number of shares.",
+     "hero": "the formula MARKET CAP = PRICE × SHARES types on under it; the chart's axes draw on: PRICE up on 'price', SHARES across on 'shares'",
+     "typed": "MARKET CAP = PRICE × SHARES · (axes) PRICE ↑ · SHARES →",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "Microsoft: about $508 a share, times 7.4 billion shares.",
+     "spoken": "Microsoft: about five hundred and eight dollars a share, times seven point four billion shares.",
+     "hero": "down to the chart: Microsoft's block of LED cells rises to $508 on 'five hundred' and sweeps across to 7.4B shares on 'seven' (to scale: width = shares, height = price, area = market cap)",
+     "typed": "MICROSOFT · $508 · 7.4B SHARES",
+     "gap_after": 0.2
+    },
+    {
+     "id": 6,
+     "text": "That's about $3.8 trillion.",
+     "spoken": "That's about three point eight trillion dollars.",
+     "hero": "the block's whole area lights and $3.8T lands inside it on 'three'",
+     "typed": "$3.8T · MARKET CAP",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "Walmart? About $1 trillion.",
+     "spoken": "Walmart? About one trillion.",
+     "hero": "Walmart's block grows beside it from the same baseline: wider (7.9B shares) but only $127 tall, a low amber slab; $1.0T lands on 'one'",
+     "typed": "WALMART · $127 · 7.9B SHARES · $1.0T · SAME SCALE · CLOSING PRICES, NOV 18, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_profit",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Investors aren't buying sales. They're buying future profits.",
+     "spoken": "Investors aren't buying sales. They're buying future profits.",
+     "hero": "down to the next panel: a terminal line INVESTORS BUY: SALES, struck through on 'aren't'; FUTURE PROFITS lights up on 'profits'",
+     "typed": "INVESTORS BUY · SALES · FUTURE PROFITS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "Microsoft kept about 40 cents of every dollar it sold, as profit.",
+     "spoken": "Microsoft kept about forty cents of every dollar it sold, as profit.",
+     "hero": "two 10 x 10 LED grids, each one dollar of sales (100 cents); Microsoft's 40 cents light cyan on 'forty'; 40¢ lands",
+     "typed": "EACH $1 OF SALES = 100 LEDS, 1¢ EACH · MICROSOFT · 40¢ · KEPT AS PROFIT",
+     "gap_after": 0.2
+    },
+    {
+     "id": 10,
+     "text": "Walmart kept about 3 cents.",
+     "spoken": "Walmart kept about three cents.",
+     "hero": "Walmart's grid: 3 cents light amber on 'three'; 3¢ lands; small print: NET INCOME ÷ SALES, LAST FISCAL YEAR",
+     "typed": "WALMART · 3¢ · NET INCOME ÷ SALES, LAST FISCAL YEAR",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_price",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So investors pay about $11 for each $1 of Microsoft's yearly sales.",
+     "spoken": "So investors pay about eleven dollars for each dollar of Microsoft's yearly sales.",
+     "hero": "whip left: PRICE PAID PER $1 OF SALES; Microsoft's stack of one-dollar bricks climbs to 11.4 on 'eleven'; ≈ $11 lands",
+     "typed": "PRICE PAID PER $1 OF SALES · MICROSOFT · ≈ $11",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "For Walmart's, about $1.40.",
+     "spoken": "For Walmart's, about one dollar forty.",
+     "hero": "Walmart's stack: one brick and a bit (1.4) on 'one'; ≈ $1.40 lands; small print: MARKET CAP ÷ YEARLY SALES · CLOSING PRICES, NOV 18, 2026 · CHANGES WITH THE SHARE PRICE",
+     "typed": "WALMART · ≈ $1.40 · MARKET CAP ÷ YEARLY SALES · CLOSING PRICES, NOV 18, 2026 · CHANGES WITH THE SHARE PRICE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_close",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Look past sales: the bigger seller isn't always worth more.",
+     "spoken": "Look past sales: the bigger seller isn't always worth more.",
+     "hero": "the camera cranes up and back over the wall, then settles on the opening scoreboard exactly as at frame 0 (the Short loops into line 1)",
+     "typed": "(the opening frame again)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    13
+   ],
+   "fact": "Sales, last full fiscal year: Walmart $713,163M (FY2026, Feb 1, 2025 - Jan 31, 2026) vs Microsoft $331,839M (FY2026, Jul 1, 2025 - Jun 30, 2026); ratio 2.149 -> 'more than twice'; shown $713B and $332B",
+   "source": "Old spec pipeline/specs/028_market_cap.py (Nov 2026; not researched again): 'Revenue and net income, last full fiscal year (SEC XBRL company facts from each Form 10-K): Walmart FY2026 (Feb 1, 2025 - Jan 31, 2026), Form 10-K filed Mar 13, 2026: total revenues $713,163M ... Microsoft FY2026 (Jul 1, 2025 - Jun 30, 2026), Form 10-K filed Jul 29, 2026: revenue $331,839M'",
+   "check": "facts.py: assert 2.0 < sales_ratio < 2.3  # \"more than twice as much\" (old assert); SALES_WMT_TXT == '$713B', SALES_MSFT_TXT == '$332B'"
+  },
+  {
+   "lines": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "fact": "Market cap at the Nov 18, 2026 close: Microsoft $508.29 x 7,426,194,552 shares = $3.775T ('about three point eight trillion', shown $3.8T); Walmart $127.36 x 7,933,746,241 shares = $1.010T ('about one trillion', shown $1.0T); ratio 3.736 -> 'almost four times'",
+   "source": "Old spec: 'Shares outstanding, cover page of the latest filing (SEC EDGAR): Microsoft Form 10-Q filed Oct 28, 2026: 7,426,194,552 shares as of Oct 22, 2026. Walmart Form 10-Q filed Aug 28, 2026: 7,933,746,241 shares as of Aug 26, 2026.' and 'Closing share prices on Nov 18, 2026 (stockanalysis.com price history, checked 2026-11-22; MSFT close also reported by Gotrade news, Nov 19, 2026).' Old description: 'on Nov 18, 2026 Microsoft was worth about $3.8 trillion and Walmart about $1.0 trillion'",
+   "check": "facts.py: old asserts 3.75e12 < msft_cap < 3.85e12, 0.95e12 < wmt_cap < 1.05e12, 3.5 < value_ratio < 4.0; CAP_MSFT_TXT == '$3.8T', CAP_WMT_TXT == '$1.0T'. The date is on screen (ticker, scoreboard, chart, stacks) and in the description"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "fact": "A company's value (market cap) is not its sales: it is the share price times the number of shares",
+   "source": "Old spec scene 2: 'Because a company's value isn't its sales. Its value, called market cap, is the share price times the number of shares.'",
+   "check": "definition; the chart draws each block as width = shares, height = price (facts.BLOCKS), so area = market cap, to one scale"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "Microsoft: about $508 a share (close $508.29, Nov 18, 2026) times 7.4 billion shares (7,426,194,552)",
+   "source": "Old spec: MSFT_PRICE = 508.29, MSFT_SHARES = 7_426_194_552; scene 3 'Microsoft: about five hundred and eight dollars a share, times seven point four billion shares.'",
+   "check": "facts.py: assert round(MSFT_PRICE) == 508 and round(MSFT_SHARES / 1e9, 1) == 7.4 (old assert)"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "Walmart, shown (not spoken): $127 a share (close $127.36, Nov 18, 2026) times 7.9 billion shares (7,933,746,241)",
+   "source": "Old spec: WMT_PRICE = 127.36, WMT_SHARES = 7_933_746_241 (same sources as above)",
+   "check": "facts.py: assert round(WMT_PRICE) == 127 and round(WMT_SHARES / 1e9, 1) == 7.9"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "Investors are buying future profits, not sales (the old film's explanation)",
+   "source": "Old spec scene 4: 'Investors aren't buying sales. They're buying future profits.'",
+   "check": "wording only"
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "fact": "Net income / revenue, last fiscal year: Microsoft $133,749M / $331,839M = 40.3% -> 'about forty cents of every dollar'; Walmart $21,893M / $713,163M = 3.07% -> 'about three cents'. The LED grids light 40 and 3 of 100 cents",
+   "source": "Old spec: 'Microsoft FY2026 ... net income $133,749M'; 'Walmart FY2026 ... consolidated net income attributable to Walmart $21,893M'; scene 4 'Microsoft kept about forty cents of every dollar it sold as profit. Walmart kept about three cents.'",
+   "check": "facts.py: assert round(msft_margin * 100) == 40 and round(wmt_margin * 100) == 3 (old asserts); CENTS_MSFT, CENTS_WMT = 40, 3"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "Market cap / last fiscal year's sales: Microsoft $3.775T / $331.8B = 11.37 -> 'about eleven dollars for each dollar of sales'; Walmart $1.010T / $713.2B = 1.417 -> 'about one dollar forty'. The brick stacks are drawn to these exact values",
+   "source": "Old spec scene 5: 'So investors pay about eleven dollars for each dollar of Microsoft's yearly sales, and about one dollar forty for Walmart's. And that value moves every time the share price does.' (prices as of Nov 18, 2026)",
+   "check": "facts.py: assert round(msft_ps) == 11 and round(wmt_ps, 1) == 1.4 (old asserts); PS_MSFT_TXT == '$11', PS_WMT_TXT == '$1.40'"
+  },
+  {
+   "lines": [
+    13
+   ],
+   "fact": "The bigger seller (Walmart) is not the bigger company by market cap (Microsoft): the lesson of the example",
+   "source": "Old spec closing card: 'Sales aren't value.'",
+   "check": "facts.py: assert WMT_REVENUE > MSFT_REVENUE and msft_cap > wmt_cap"
+  }
+ ]
+}
