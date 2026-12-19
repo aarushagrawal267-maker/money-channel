@@ -2296,5 +2296,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "093_rule_of_72",
+    "video_id": "K5fB4EvpOuY",
+    "url": "https://youtu.be/K5fB4EvpOuY",
+    "title": "Rule of 72: How Fast Does Your Money Double?",
+    "uploaded_at": "2026-12-19T12:03:59Z",
+    "publish_at": "2026-12-21T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
