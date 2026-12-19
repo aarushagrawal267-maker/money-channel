@@ -2,10 +2,10 @@
 
 Long cinematic film, 1920x1080, **6:35.6 (395.58 s)**, 74 lines, 1,176 spoken words, 6 takes. "Apple in 1997: How a $1
 Billion Loss Became a Comeback". Airs Wednesday 23 Dec 2026, 23:30 IST. Remake of `L014_apple_1997` (owner order: no new
-research; only the old spec's facts). Built in stages by several agents (stages 1-2: 19 Dec 2026). **STATE: STAGE 2
-DONE.** Chapters 1-3 are built; chapters 4-6 and the finale are placeholders (the film builds and probes end to end).
-Nothing is uploaded, scheduled, committed or pushed. Next: stage 3 = chapters 4 and 5 (the checklist at the end, LAYOUT.md,
-and "Open issues and ideas" under "Done (stage 2)").
+research; only the old spec's facts). Built in stages by several agents (stages 1-3: 19 Dec 2026). **STATE: STAGE 3
+DONE.** Chapters 1-5 are built; chapter 6 and the finale are placeholders (the film builds and probes end to end).
+Nothing is uploaded, scheduled, committed or pushed. Next: stage 4 = chapter 6, the finale, the continuity and sound passes
+and the final render (the checklist at the end, LAYOUT.md, and "What stage 4 must know" under "Done (stage 3)").
 
 Models for structure and quality: `films/L020_index_funds/` (finished; its STATE.md has many tricks), `films/L019_costco/`,
 `films/L018_airlines/`. This film must NOT look like them (night / charcoal / blueprint): it is **`paper`: ONE
@@ -248,10 +248,146 @@ next entry's margin label. Second motif: DAYS (`DayCells`, one square = one day)
   `spoken`) would change only the burned captions, not the voice or any timing; it was left alone because the text is frozen
   ("do not edit text"). Decide in stage 4.
 - `beats.md` line 16 still plans "AN AGEING OPERATING SYSTEM" (plan text only; not regenerated).
-- Ideas for chapter 4: ch3 F's red cut line and scissors can lead straight into ch4 A (the 10-K's ~15 products -> 3
+- (Stage 3 used most of these; see "Done (stage 3)".) Ideas for chapter 4: ch3 F's red cut line and scissors can lead straight into ch4 A (the 10-K's ~15 products -> 3
   families, ringed in red); ch2 D's account tabs and index cards are a style to reuse for ch4 C-D's grid (CONSUMER / PRO x
   DESKTOP / PORTABLE). Chapter 5 E opens ch1 C's red "?" box (2× MICROSOFT'S $150M): the $150M block of ch3 (C, F) is the
   natural unit to set beside the freed $359M on one scale (2.4 ×). `Balance` and `PriceTag` can return ($1,299 iMac tag).
+
+## Done (stage 3): chapters 4 and 5
+
+### What chapter 4 contains (`chapters/ch04.py`, entry 4, y = 9000; read its docstring)
+
+- A k0, lines 37-38, 2:59.9-3:07.9: line 37 is a CLOSE-UP (zoom 1.08-1.10) on a typeset excerpt of the fiscal 1998 10-K405,
+  "… simplified its product line, moving from approximately 15 separate individual products to three main product families …"
+  (`F.Q_PRODUCTS`; it lands at `L(37) + 0.15` as the camera leaves the margin label; its dashed slot appears only after the
+  label's hold), red pencil underline on "simplified", a ring round "three" on "three"; line 38 pulls back: a ring round "15"
+  and 15 plain cartons (`Cartons`, `F.PRODUCTS_BEFORE`) crowd onto the right half on "fifteen": ≈ 15 PRODUCTS, BEFORE THE
+  CUTS · THE BOXES: AN ILLUSTRATION.
+- B k1, line 39, 3:08.3-3:12.3: P04 (NEWTON MESSAGEPADS AND AN EMATE) with a red stamp DISCONTINUED on "Newton"; cartons
+  PRINTERS and MONITORS struck through in red pencil on their words; a typeset excerpt of the same 10-K405 "… significantly
+  reduced …" (`F.Q_REDUCED`, lands on "Many", underlined on "went too").
+- C k2, line 40, 3:12.7-3:18.9: MAC CLONES: three MAC CLONE cartons struck through on "clone", ENDED (red tag) on "business";
+  a Power Computing index card (A MAC CLONE MAKER; APPLE BOUGHT: ITS MAC OS LICENSE / ITS CUSTOMER DATABASE on their words)
+  and a price tag ≈ $110M ("?" until "one hundred"), $100M OF IT IN STOCK (`F.PCC_PRICE`, `F.PCC_STOCK`; US spelling LICENSE
+  as ch3's CROSS-LICENSE).
+- D k3, lines 41-42, 3:19.3-3:31.3, **THE CHAPTER'S MEMORABLE IMAGE**: the same heap of 15 cartons (same layout, smaller) waits on
+  the left (≈ 15 PRODUCTS · BEFORE THE CUTS · AN ILLUSTRATION); THE GRID · AS TOLD BY WALTER ISAACSON, STEVE JOBS (2011): a
+  dashed pencil skeleton from `L(41) - 0.4`, inked on "drawing" (`Grid2x2`: box, then cross), CONSUMER / PRO / DESKTOP /
+  PORTABLE on their words; on "filling those boxes" the heap COLLAPSES into the grid (the cartons fly in, shrinking to a small
+  pile in each box, 4 / 4 / 4 / 3) and each pile becomes a white card on its word: iMac, iBook, Power Mac, PowerBook
+  (`F.LINES_1999_NAMES`, `F.GRID_1999`; THE FOUR LINES: APPLE 10-K, FISCAL 1999); the camera holds, then pushes in on the
+  grid (zoom 1.0-1.02) as the heap's labels fade.
+- E k4, lines 43-44, 3:31.8-3:40.1: REGULAR EMPLOYEES · ONE MARK = 100: 109 head-and-shoulder marks (`Heads`, 5 rows, filled
+  column by column; `F.EMP_MARKS` = 109 / 84 / 67) wait dashed, ink on "people"; a ledger table (`Entries`) writes SEPT 1996
+  10,896 on "ten", SEPT 1997 8,437 on "became" (the last 25 marks turn red), SEPT 1998 6,658 on "six" (17 more red); line 44:
+  total 1996–1998 −39% (red, double rule) on "four"; on "gone" the 42 red marks fall away, leaving dashed ghosts (they are
+  still falling as the camera whips on).
+- F k5, line 45, 3:40.5-3:45.7: the grid again, smaller, with its four cards; EVERY BET COUNTS on "every"; on "first" the iMac
+  card lifts out of its box (a `Shift`, z 92 so it rides above the `Veil` that sinks the other three), a dashed outline stays
+  in the box: THE FIRST BET (black tag), ALL-IN-ONE on its word; a red pencil arrow runs from the card out to the money column
+  on "computer". All text left of fx + 950.
+- Then the turn: 47 OCT–DEC 1997 NET PROFIT (black; readable about 226.2-226.5 s), margin label 5 held 227.1-227.6 s (the
+  covered photo of ch5 A shows whole at its right edge: a preview).
+
+### What chapter 5 contains (`chapters/ch05.py`, entry 5, y = 12000; read its docstring)
+
+- A k0, lines 46-47, 3:47.7-3:56.8: a plain paper sheet (`Cover`) lies over P06 (it shows whole in the margin label's hold);
+  MAY 6, 1998 on "May"; on "unveiled" the sheet slides away and the iMac is there (P06, THE IMAC, 1998 MODEL · A MUSEUM PHOTO),
+  ALL-IN-ONE (black tag on the photo) on its word; a price tag on a string from the iMac, $1,299 ("?" until "twelve"; sub
+  APPLE PRESS RELEASE · MAY 6, 1998); an AUGUST 1998 calendar page (`CalendarPage`, first day Saturday from
+  `F.AUG_1998_FIRST`) drops at `E(46) - 0.3`; ON SALE: SAT, AUG 15 on "sale", the 15th ringed red on "fifteenth".
+- B k1, lines 48-49, 3:57.3-4:09.4: line 48 a closer shot of the top half (zoom 0.97-1.0): P05 (THE IMAC, 1998 MODEL, ON
+  DISPLAY) and THE TEAM: index cards Jony Ive (HEAD OF INDUSTRIAL DESIGN, AT APPLE SINCE 1992, THE IMAC'S LOOK on "look") and
+  Jon Rubinstein (APPLE'S HARDWARE CHIEF, ex-NeXT, THE IMAC'S HARDWARE on "hardware"); line 49 pulls back to the whole station:
+  ALL MACS SHIPPED · JUL–SEPT 1998 as one dashed bar, its first 33 % inks black and 278,000 IMACS lands on "two hundred", 33%
+  (white, inside) on "third", the rest fills pale grey on "all the Macs".
+- C k2, lines 50-51, 4:09.8-4:21.3: NET INCOME BY QUARTER, $ MILLIONS: eight ledger cells (`F.FQ` labels, FISCAL 1997 /
+  FISCAL 1998 brackets); fiscal 1997's quarters write on in red ink (120) (708) (56) (161) from "four", fiscal 1998's in black
+  47 55 101 106 from "every" (`InkFig`, no roll); line 51: a red pencil ring round the first three black cells on "before":
+  $203M WITHOUT THE IMAC; COST CUTS on "Cost", POWER MACS on "Power"; IMAC ON SALE (arrow up to the JUL–SEPT 1998 cell) on
+  "shipped". (No "POWER MAC G3 · LATE 1997": it is not in facts.py.)
+- D k3, lines 52-53, 4:21.7-4:33.2, **THE TWIST**: line 52 is a CLOSE-UP (zoom 1.25-1.28) on chapter 1's red "?" box, bigger
+  (THE BORING FIX · 2× MICROSOFT'S $150M as in ch1 C); on "inventory" the "?" lifts and the box becomes a shelf: INVENTORY
+  (black tag), the shelf inks on, computers (cartons with a screen) on "computers", parts on "parts"; line 53 pulls back:
+  INVENTORY · ONE SCALE (4.4 px per $1M, the scale of entry 2's NeXT bar): SEPT 1997 $437M on "four hundred" ("$???M" from the
+  line start); on "seventy-eight" it shrinks to $78M (SEPT 1998) and the gone part is a dashed ghost; the DAYS motif: 31 day
+  squares as a month (7 a row, waiting dashed) ink on "thirty-one" (SEPT 1997 31 DAYS) and shrink to 6 on "six" (SEPT 1998
+  6 DAYS); then at `E(53) - 0.5` the ghost fills black and the $359M **rides with the camera** into E (a `Shift` of 2887 px
+  while the camera moves 4600: it drifts left on screen and lands on E's left side on "released").
+- E k4, lines 54-55, 4:33.6-4:45.5: line 54 at zoom 1.06-1.08 on the left half: THE BORING FIX · CASH FREED IN FISCAL 1998;
+  the block lands, CASH FREED, $359M on "three hundred" (`F.INV_CASH_1998`); MICROSOFT'S $150M · AUG 1997 waits dashed under
+  it on the same scale and inks on "More"; on "twice" the $359M bar is ruled at every $150M (white dashes) and two more dashed
+  $150M outlines line up beside Microsoft's; **chapter 1's red "?" box** waits below from the line start and on "twice" its "?"
+  gives way to 2.4× ($359M ÷ $150M): the payoff of the hook's tease. Line 55 pulls back to the whole station: BEHIND THE FIX:
+  a small grid (FEWER PRODUCTS) + Tim Cook (P09 cropped in code with `CropPrint`, A LATER PHOTO; a card WORLDWIDE OPERATIONS,
+  FROM COMPAQ on "Compaq", JOINED MARCH 1998 on "March", his name on "Tim").
+- F k5, lines 56-58, 4:46.0-5:00.8: line 56 at zoom 1.06-1.08 on the left: FISCAL 1998, +$309M NET PROFIT on "three hundred"
+  ("+$???M" from the line start), APPLE'S CASH (two dashed bars wait) SEPT 1997 $1.46B on "cash", SEPT 1998 $2.30B on "two"
+  (one scale); a black stamp ALIVE on "alive"; line 57 pulls back: net sales 1997 $7.08B / 1998 $5.94B (the lost part hatched
+  red), STILL SHRINKING (red tag) on "shrinking"; line 58: the NeXT card again (BOUGHT FEB 1997, NeXT on "Next", ITS SOFTWARE:
+  NEXTSTEP) and a red pencil arrow from it out to the money column on "bought". All text left of fx + 950.
+- Then the turn: 309 FISCAL 1998 NET PROFIT (readable about 301.3-301.6 s), margin label 6 at 302.2-302.7 s.
+
+### Checked (stage 3)
+
+- `out/contact_ch04.jpg` (33 stills: a still per line + the hits + the turn out), `out/contact_ch05.jpg` (51 stills), final
+  code; `out/strips_ch04.jpg` (the turn in from ch3, A->B, B->C, C->D, the collapse, D->E, E->F, the turn out) and
+  `out/strips_ch05.jpg` (the turn in, A->B, B's tilt to the bar, B->C, C->D (the whip into the close-up), D's pull-back, the
+  block riding D->E, E's pull-back, E->F, F's pull-back, the turn out); 720p drafts with voice `out/draft_ch04.mp4`
+  (178.6-227.9 s) and `out/draft_ch05.mp4` (225.5-303.3 s), and 28 + 32 frames pulled from them at the hit words
+  (`scratchpad/L021s3/draft04_frames.jpg`, `draft05_frames.jpg`): every hit lands on its word, no rolling fact (all figures are
+  `Land`, `InkFig` / `Entries` wipes, or a `PriceTag` with "?" until its word). 1080p stills looked at for A's calendar, D, E.
+- `scratchpad/L021s3/margin3.py` (margin.py + LabelCard, CalendarPage, Cartons, Heads, Grid2x2) over 178.5-303.0 s finds
+  nothing in a hold except chapter 6's placeholder text. `rule4.py` finds only ALL-IN-ONE (one spoken compound word) and the
+  typeset 10-K excerpt (a document; allowed). `python3 facts.py` passes. The full film builds and probes end to end (frame 0,
+  every margin label, the ch6 placeholder, the end screen at 381.5 / 394.5 s: entries 1-5 filled, the right 40 % calm).
+- After the drafts, four small edits (not in the drafts, in the contact sheets): ch4 A's dashed slot now appears after the
+  margin-label hold (it sat cut at the hold's right edge), the crowd's count comes from `F.PRODUCTS_BEFORE` (still 15), ch5 E's
+  source note says SAME SCALE AS THE INVENTORY BARS and is narrower.
+
+### New in stage 3 (for the next agents)
+
+- `items.py`: `Cartons` (plain product boxes; pop, fly + shrink, gone, fall; glyph "screen" / "part"), `LabelCard` (one centred
+  serif name), `Grid2x2`, `Heads` (unit chart of people), `CalendarPage`, `Cover`, `CropPrint` (a Print showing a crop of its
+  photo; P09 uses crop (0.13, 0.45, 0.375, 0.98)); `NameCard.spare(res)` = card left under the last line (assert >= 0.06: the
+  first drafts of ch4 C's and ch5's cards ran their last line off the card; ch2's Jon Rubinstein card is 0.029, untouched).
+- `facts.py` (stage-3 block, all named from the source comments already in the file, no new research): `LINES_1999_NAMES`,
+  `GRID_1999` ([K99] lines + [ISA] axes), `IMAC_UNVEILED` (May 6, 1998), `IMAC_ON_SALE` (Aug 15, 1998, asserted a Saturday
+  as the release says), `AUG_1998_FIRST` (6 = Saturday, from datetime), `IVE_JOINED` (1992, [IVE]), `RUBINSTEIN_JOINED`,
+  `COOK_JOINED`, `COOK_FROM` ([K98] officers), `FQ` (fiscal quarter labels, asserted against `BOTTOM_LINE`'s periods),
+  `EMP_MARKS` (109 / 84 / 67, asserted to give the same −39 %), and asserts for $78M + $359M = $437M, 2 x $150M < $359M <
+  3 x $150M, 278,000 / 33 %, $2.30B / 309 / $5.94B. All asserts pass.
+- `photos.json` recreations R11-R17 (the two 10-K405 excerpts, the cartons, the Power Computing tag and card, the grid, the
+  people chart, the cover / price tag / calendar, the ch5 charts and cards). Photos used: P04 (ch4 B), P06 (ch5 A), P05 (ch5 B),
+  P09 (ch5 E, cropped). No photo fetched.
+
+### Stage 3 lessons and tricks
+
+- **A close-up's neighbours appear after it** (ch4 A: the crowd pops in on "fifteen" after the pull-back starts; ch5 D: the bars
+  and days appear at `L(53) - 0.35`, during the pull-back) and **a station shot that only covers half the station** (ch5 E line
+  54, ch5 F line 56, ch5 B line 48) keeps the other half EMPTY until the camera widens.
+- With the camera key at zoom >= 1.06 on a station, keep the key's y at `y - 60` or lower, or the header at `y - 650` sits
+  inside the top 5 % (`margin3.py` flagged ch5 E and F).
+- `W()` substring traps met: W(53, "thirty") is "thirty-SEVEN" (use "thirty-one"); W(56, "nine") is "NINEteen" (use
+  "nine m"); W(48, "Jon ") with the space (not "Jony"); W(42, "Power Mac") vs "PowerBook".
+- A `Shift` riding a whip need not match the camera's 4600 px: ch5's $359M moves 2887 px and lands on E's left half; it reads
+  as "released" (it slides out of the bar as the camera follows).
+- A device seen in the hook can return as the payoff box (ch1 C's red dashed "?" box -> ch5 D's shelf, ch5 E's 2.4×).
+
+### What stage 4 must know (open issues and ideas)
+
+- **Sound**: the new items cue their own sounds (Cartons pop / ticks / whoosh, Heads ticks / pencil / whoosh, Cover slide,
+  CalendarPage pop + pencil, Grid2x2 pencil + pops, LabelCard pop). The one boom of the film fits ch5 E's 2.4×, which lands at
+  `W(54, "twice") + 0.1` (277.23 s) with `hit=0.5` already: add the boom there and drop the hit, or keep the hit alone.
+- **Chapter 6 continuity**: line 69's inventory (−82 %) should reuse ch5 D's look: the bar at 4.4 px per $1M (`F.INV`) and the
+  7-a-row day squares (cell 104, gap 16, `F.INV_DAYS`); lesson 1's "~15 -> 4" can reuse ch4's `_crowd` heap + `Grid2x2` +
+  `LabelCard`s; line 71-72's names row: the cards' kickers used so far are in ch2 (Amelio, Anderson, Tevanian, Rubinstein),
+  ch5 B (Ive, Rubinstein) and ch5 E (Cook). `F.FQ`, `EMP_MARKS` and `GRID_1999` are there for any recap.
+- ch5 A's calendar day numbers are small at 1080p (about 20 px); the red ring and ON SALE: SAT, AUG 15 carry the beat.
+- ch5 C (the quarterly ledger row) is the plainest station of the two chapters; it reads, and it is the ledger world itself.
+- The turn's money-column hold: ch4 F and ch5 F keep their text left of fx + 950 (only the red arrows reach in), as stage 2.
+- Ch4 E's falling marks are still falling during the whip to F (by design, motion blur).
+- The 47 of ch4's bottom line is also ch5 C's first black cell (asserted): a continuity the finale can point at.
 
 ## Chapters: lines and times
 
@@ -260,8 +396,8 @@ next entry's margin label. Second motif: DAYS (`DayCells`, one square = one day)
 | 1 The hole | `chapters/ch01.py` | 1-16 | 0.40 | 78.97 | 78.6 s | A 1, B 2-3, C 4-6, D 7-10, E 11-13, F 14-16 | (1,045) FISCAL 1997 | BUILT (stage 1) |
 | 2 The $427M bet | `chapters/ch02.py` | 17-27 | 80.97 | 136.90 | 55.9 s | A 17-18, B 19-21, C 22, D 23-24, E 25, F 26-27 | (708) JAN–MAR 1997 | BUILT (stage 2) |
 | 3 The rival's lifeline | `chapters/ch03.py` | 28-36 | 138.90 | 177.93 | 39.0 s | A 28, B 29-30, C 31-32, D 33-34, E 35, F 36 | (161) JUL–SEPT 1997 | BUILT (stage 2) |
-| 4 Four boxes | `chapters/ch04.py` | 37-45 | 179.93 | 225.67 | 45.7 s | (A 37-38, B 39-40, C 41, D 42, E 43-44, F 45) | 47 OCT–DEC 1997 | placeholder |
-| 5 The iMac + the boring fix | `chapters/ch05.py` | 46-58 | 227.67 | 300.75 | 73.1 s | (A 46-47, B 48, C 49, D 50-51, E 52-54, F 55-58) | 309 FISCAL 1998 | placeholder |
+| 4 Four boxes | `chapters/ch04.py` | 37-45 | 179.93 | 225.67 | 45.7 s | A 37-38, B 39, C 40, D 41-42, E 43-44, F 45 | 47 OCT–DEC 1997 | BUILT (stage 3) |
+| 5 The iMac + the boring fix | `chapters/ch05.py` | 46-58 | 227.67 | 300.75 | 73.1 s | A 46-47, B 48-49, C 50-51, D 52-53, E 54-55, F 56-58 | 309 FISCAL 1998 | BUILT (stage 3) |
 | 6 What it bought | `chapters/ch06.py` | 59-72 | 302.75 | 379.36 | 76.6 s | (A 59-60, B 61-62, C 63, D 64-65, E 66-68, F 69-72) | 132,175 FISCAL 2026 (double rule) | placeholder |
 | Finale | `chapters/finale.py` | 73-74 | 379.86 | 386.28 | 6.4 s + 9.3 s tail (end 395.58) | the whole sheet | | placeholder (`_placeholder_finale`) |
 
@@ -339,7 +475,8 @@ double-ruled total), `Excerpt` (a typeset page with ONE real passage in serif; `
 underline), `NameCard` (a person or company; the name in serif keeps lowercase: NeXT, iMac), `InkFig` (a ledger figure
 that writes on, optional double rule). Copied from L020 and recoloured: `Rule`, `Arrow`, `Block` (`dash=` ghost),
 `Hatch` (red by default), `QuoteSlip` (red quote mark), `Shift`, `Arc`. Stage 2 added `Bracket`, `PriceTag`, `Certificate`,
-`Balance`, `Scissors`, `Hourglass` (see "New in stage 2"). Colours: `INK`, `MUTE`, `RED`, `PAPER` (white
+`Balance`, `Scissors`, `Hourglass` (see "New in stage 2"); stage 3 added `Cartons`, `LabelCard`, `Grid2x2`, `Heads`,
+`CalendarPage`, `Cover`, `CropPrint`, `NameCard.spare` (see "New in stage 3"). Colours: `INK`, `MUTE`, `RED`, `PAPER` (white
 slips), `PAPER_MUTE`, `PENCIL` (grey dashed skeletons), `SHEET`, `RULE`, `RULE_RED`. Worth copying when needed: L020
 `Ticket`, `PieCut`, `PlanCard`, `Balance`; L019 `Cards`, `Loop`, `Wheel`; L018 `StackBar`, `Units`.
 
@@ -387,7 +524,8 @@ python3 .claude/skills/cinematic-film/scripts/render.py --project films/L021_app
 ```
 LOOK at the sheet with the Read tool, fix, repeat. Then strip every station-to-station move and the turn in from
 the chapter before. Do not edit scene files while a render runs (the workers import them).
-Stage-1 scratch tools (may be gone; copies of L020's): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-58d88a110d6f/scratchpad/L021t/`
+Stage-3 margin checker (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-58d88a110d6f/scratchpad/L021s3/margin3.py T0 T1 [step]` (knows
+the stage-3 items). Stage-1 scratch tools (may be gone; copies of L020's): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-58d88a110d6f/scratchpad/L021t/`
 `strips.py OUT t0:t1 ...` (8-frame strips stacked), `edgecheck.py T0 T1` (type cut by the frame edge or sitting low),
 `rule4.py T0 T1 first last` (typed text repeating 3+ spoken words), `frames.py MP4 T0 OUT t,t,...` (frames from a
 draft), `beam5.py 9,14` (re-hear lines with Whisper beam 5).
@@ -414,7 +552,8 @@ draft), `beam5.py 9,14` (re-hear lines with Whisper beam 5).
 
 - [x] Stage 2: chapter-1 fixes; chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns
       in and out), 720p drafts; STATE.md updated (see "Done (stage 2)").
-- [ ] Stage 3: chapters 4 and 5.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns in and out), 720p
+      drafts; STATE.md updated (see "Done (stage 3)").
 - [ ] Stage 4: chapter 6, `chapters/finale.py` (the composed pull-back; the money column re-set bigger if it does not
       read; end-screen check: nothing new in the right 40 % for the last 16 s), continuity pass over every turn,
       sound pass (one boom at most: e.g. ch5 E's "more than twice"), `tools/film_build.sh films/L021_apple_1997 final`,

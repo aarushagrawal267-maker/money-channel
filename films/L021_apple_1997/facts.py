@@ -198,6 +198,33 @@ Q_RESTRUCT = "began in 1996"                                                 # [
 Q_BOOS = "initially drew boos and jeers"                                     # [MAC]
 assert str(D8_DAYS) in Q_D8 and str(PRODUCTS_BEFORE) in Q_PRODUCTS
 
+# ---------------------------------------------------------------- stage 3 (chapters 4-5): named from the source comments above
+# (no new research: every value below is already written in the [K97] [K98] [K99] [IMAC] [IVE] [ISA] comments)
+import datetime as _dt                                              # noqa: E402
+LINES_1999_NAMES = ("iMac", "iBook", "Power Mac", "PowerBook")     # [K99] the four lines (Power Macintosh = "Power Mac")
+GRID_1999 = {"iMac": ("CONSUMER", "DESKTOP"), "iBook": ("CONSUMER", "PORTABLE"),     # [ISA] the grid's axes; [K99]: iMac
+             "Power Mac": ("PRO", "DESKTOP"), "PowerBook": ("PRO", "PORTABLE")}      # consumer, iBook "iMac to Go",
+assert len(LINES_1999_NAMES) == LINES_1999 == len(GRID_1999)                          # Power Macintosh pro, PowerBook
+assert len(set(GRID_1999.values())) == 4                                              # pro portable: one line per box
+IMAC_UNVEILED = _dt.date(1998, 5, 6)           # [IMAC] Apple press release May 6, 1998: iMac $1,299
+IMAC_ON_SALE = _dt.date(1998, 8, 15)           # [IMAC] release Aug 19, 1998: on shelves Saturday, Aug 15, 1998
+assert IMAC_ON_SALE.weekday() == 5             # "Saturday", as the release says
+AUG_1998_FIRST = (_dt.date(1998, 8, 1).weekday() + 1) % 7     # weekday of Aug 1, 1998 for a Sunday-first calendar (6 = Sat)
+assert AUG_1998_FIRST == 6
+IVE_JOINED = 1992                              # [IVE] Jony Ive joined Apple in 1992, led industrial design
+RUBINSTEIN_JOINED = "FEB 1997"                 # [K98] officers: Jon Rubinstein (hardware, joined Feb 1997, ex-NeXT)
+COOK_JOINED, COOK_FROM = "MARCH 1998", "COMPAQ"   # [K98] officers: Tim Cook (worldwide operations, joined Mar 1998 from Compaq)
+FQ = ("OCT–DEC", "JAN–MAR", "APR–JUN", "JUL–SEPT")   # Apple's fiscal quarters Q1..Q4 (FY_NOTE: the year ends in late Sept)
+assert BOTTOM_LINE[2][1] == f"{FQ[1]} 1997" and BOTTOM_LINE[3][1] == f"{FQ[3]} 1997" and BOTTOM_LINE[4][1] == f"{FQ[0]} 1997"
+assert 7 <= IMAC_ON_SALE.month <= 9            # the iMac's first quarter on sale = Q4 of fiscal 1998 (JUL–SEPT 1998), [K98]
+EMP_MARKS = {y: round(EMPLOYEES[y] / 100) for y in EMPLOYEES}       # ch4 E: one mark = 100 regular employees (rounded)
+assert EMP_MARKS == {1996: 109, 1997: 84, 1998: 67}
+assert round((1 - EMP_MARKS[1998] / EMP_MARKS[1996]) * 100) == round(emp_cut * 100) == 39   # the marks tell the same −39%
+assert INV[1998] + INV_CASH_1998 == INV[1997]  # ch5 D -> E: the freed $359M is the part of the $437M bar that is gone
+assert 2 * MSFT < INV_CASH_1998 < 3 * MSFT     # two whole $150M blocks fit under the $359M, and a part of a third (2.4x)
+assert IMAC_Q4_98 == 278_000 and f"{IMAC_SHARE_Q4_98:.0%}" == "33%"
+assert f"{CASH[1998] / 1e9:.2f}" == "2.30" and round(NET[1998] / 1e6) == 309 and f"{SALES[1998] / 1e9:.2f}" == "5.94"
+
 if __name__ == "__main__":
     print(f"sales -{sales_drop_95_97:.1%} · 2y loss ${loss_2y/1e9:.2f}B · cash -{cash_drop_97/1e6:.0f}M · "
           f"FY26 ${profit_per_day_26/1e6:.0f}M/day -> 1997 loss in {days_to_earn_97_loss:.2f} days · MSFT "

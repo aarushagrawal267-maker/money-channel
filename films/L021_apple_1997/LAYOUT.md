@@ -125,7 +125,7 @@ are credited by role, as the old spec names them; nothing heroic, say what was h
   `F.Q_MACWORLD`, the last clause underlined in red. E k4 35: NEW BOARD · ALL BUT 2 DIRECTORS REPLACED (no seat count
   exists in the facts: do not draw a number of seats); the four new names from the source comment (Campbell, Ellison,
   Jobs, York) as small cards. F k5 36: TIME (an hourglass of squares) and red scissors: CUT; a red arrow out.
-- **Ch 4 FOUR BOXES** (entry 4). A k0 37-38: `Excerpt` of the fiscal 1998 10-K with `F.Q_PRODUCTS`; red pencil rings
+- **Ch 4 FOUR BOXES** (entry 4; BUILT in stage 3 with B 39, C 40, D 41-42: see `chapters/ch04.py` and STATE.md "Done (stage 3)"; the plan as first written:). A k0 37-38: `Excerpt` of the fiscal 1998 10-K with `F.Q_PRODUCTS`; red pencil rings
   on "15" and "three"; line 38: ~15 plain product boxes (unnamed: the filing names none) that collapse into 3 families.
   B k1 39-40: P04 (Newton MessagePads + eMate) with a red stamp DISCONTINUED; printer / monitor boxes struck, the
   10-K's "significantly reduced" (`F.Q_REDUCED`); MAC CLONES struck; POWER COMPUTING ~$110M · $100M IN STOCK
@@ -134,7 +134,7 @@ are credited by role, as the old spec names them; nothing heroic, say what was h
   POWER MAC, POWERBOOK (`F.SRC_K99`); P06 (the museum iMac) can sit in its box. E k4 43-44: headcount on one scale
   (marks of 100 regular employees, SEPT 1996 / 1997 / 1998: 10,896 / 8,437 / 6,658), the lost marks turn red: `−39%`.
   F k5 45: the grid again, CONSUMER x DESKTOP lit (the first bet); a red arrow out.
-- **Ch 5 THE IMAC + THE BORING FIX** (entry 5). A k0 46-47: P05 or P06 (the iMac, Bondi blue), a price tag `$1,299`
+- **Ch 5 THE IMAC + THE BORING FIX** (entry 5; BUILT in stage 3 with B 48-49, C 50-51, D 52-53, E 54-55, F 56-58: see `chapters/ch05.py` and STATE.md; the plan as first written:). A k0 46-47: P05 or P06 (the iMac, Bondi blue), a price tag `$1,299`
   · MAY 6, 1998; an AUGUST 1998 calendar page (Aug 1, 1998 was a Saturday; Aug 15 a Saturday, as the release says)
   with the 15th ringed in red: ON SALE. B k1 48: NameCards Jony Ive (INDUSTRIAL DESIGN · AT APPLE SINCE 1992) and Jon
   Rubinstein (HARDWARE). C k2 49: one bar = all Macs shipped JUL–SEPT 1998, its first third in black: 278,000 IMACS ·
@@ -181,12 +181,12 @@ about `E(72) + 1.6`; from then to the end nothing new may appear in the right 40
 | P01 | apple_infinite_loop_sign | Apple Campus, One Infinite Loop sign (CC BY 2.0, nan palmero); a later photo | ch1 A (used), the hook |
 | P02 | apple_infinite_loop_hq | Apple's Infinite Loop buildings (CC BY 2.0, chatani); a later photo | ch2 A (used) |
 | P03 | microsoft_campus_sign | Microsoft sign on its campus (CC BY 2.0, Marcin Wichary) | ch1 C (used), ch3 A (used) |
-| P04 | apple_newton_emate | Newton MessagePads and an eMate (CC0, stiefkind) | ch1 C (used), ch4 B |
-| P05 | imac_g3_bondi_blue | an iMac G3, Bondi blue, on a display stand (CC BY 2.0, Marcin Wichary) | ch1 C (used), ch5 A |
-| P06 | imac_g3_museum | iMac G3 1998, museum object on white (CC BY 4.0, Benjamin Healley / Museums Victoria); 2878 px tall: sharp up close | ch4 D or ch5 A |
+| P04 | apple_newton_emate | Newton MessagePads and an eMate (CC0, stiefkind) | ch1 C (used), ch4 B (used) |
+| P05 | imac_g3_bondi_blue | an iMac G3, Bondi blue, on a display stand (CC BY 2.0, Marcin Wichary) | ch1 C (used), ch5 B (used) |
+| P06 | imac_g3_museum | iMac G3 1998, museum object on white (CC BY 4.0, Benjamin Healley / Museums Victoria); 2878 px tall: sharp up close | ch5 A (used: the reveal) |
 | P07 | steve_jobs_stage | Steve Jobs on stage (CC BY 2.0, jdlasica); a LATER photo: tag it so | ch2 A (used) |
 | P08 | steve_jobs_iphone_keynote | Steve Jobs presenting the iPhone (CC BY 2.0, Tom Coates); a LATER photo; also the thumbnail photo | ch6 A |
-| P09 | tim_cook_stage | Tim Cook on stage years later, as CEO (CC BY 2.0, deerkoski) | ch5 F (tag LATER PHOTO) |
+| P09 | tim_cook_stage | Tim Cook on stage years later, as CEO (CC BY 2.0, deerkoski) | ch5 E (used, cropped in code with `CropPrint`, A LATER PHOTO) |
 | P10 | iphone_5_back | the back of an iPhone 5 (CC BY 2.0, Sean MacEntee); a later model | ch6 A or C |
 
 No photo of Gil Amelio, Avie Tevanian, Jon Rubinstein, Fred Anderson or Jony Ive exists in `assets/photos/` and none
