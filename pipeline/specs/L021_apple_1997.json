@@ -1,0 +1,578 @@
+{
+ "id": "L021_apple_1997",
+ "film": true,
+ "format": "long",
+ "title": "Apple in 1997: How a $1 Billion Loss Became a Comeback",
+ "description": "Apple in 1997 lost over $1 billion, its sales had fallen by more than a third in two years, and its debt was rated junk. This case study uses Apple's own 10-K filings to show how the company turned around: the NeXT acquisition and Steve Jobs' return, the $150 million Microsoft deal, cutting the product line, the iMac, a huge inventory cut, and how it set up the iPod and iPhone era. Plus three business lessons you can use: focus, cash runway and cutting complexity.\n\nYears are Apple's fiscal years (ending late September); dollars are not adjusted for inflation. \"Under three days\" = the fiscal 1997 loss ($1.045B) / fiscal 2026 net income per day ($132.2B / 365). The \"90 days\" line is Jobs' own 2010 recollection, not from the filings. The two-by-two grid is as told by Walter Isaacson; the four product lines are from the 1999 10-K. The $9,000 runway example is illustrative. The ledger and documents are recreations for this video; quoted words are from the originals. Photos of Steve Jobs and Tim Cook are from later years.\n\nSources:\n- Apple 10-K for fiscal 1996: https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000023.txt\n- Apple 10-K for fiscal 1997: https://www.sec.gov/Archives/edgar/data/320193/0001047469-97-006960.txt\n- Apple 10-K405 for fiscal 1998: https://www.sec.gov/Archives/edgar/data/320193/0001047469-98-044981.txt\n- Apple 10-K for fiscal 1999: https://www.sec.gov/Archives/edgar/data/320193/0000912057-99-010244.txt\n- Apple 10-K405 for fiscal 2001: https://www.sec.gov/Archives/edgar/data/320193/000091205701544436/a2066171z10-k405.htm\n- Apple 10-K for fiscal 2026: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm\n- Apple press release, Apple to acquire NeXT (Dec 20, 1996; 8-K exhibit): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000027.txt\n- Apple 8-K press releases: Amelio resigns (Jul 9, 1997), Jobs interim CEO (Sept 16, 1997): https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000012.txt and https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000018.txt\n- Microsoft press release (Aug 6, 1997): https://news.microsoft.com/1997/08/06/microsoft-and-apple-affirm-commitment-to-build-next-generation-software-for-macintosh/\n- Maclean's, Microsoft rescues Apple (Aug 18, 1997): https://thecanadianencyclopedia.ca/en/article/microsoft-rescues-apple\n- Stratechery, Steve Jobs at Macworld Boston in 1997 (transcript): https://stratechery.com/2013/steve-jobs-at-macworld-boston-in-1997/\n- Apple press release, Apple unveils iMac (May 6, 1998), via MacTech: https://www.mactech.com/1998/05/06/md1-apples-imac/\n- Apple press release, record iMac demand (Aug 19, 1998), via MacTech: https://www.mactech.com/1998/08/20/md1-apple-pr-retailers-experience-record-consumer-demand-for-imac/\n- Macworld, Apple design guru Jony Ive to leave Apple (Jun 27, 2019): https://www.macworld.com/article/232955/apple-design-guru-jony-ive-to-leave-apple.html\n- Computer History Museum, Steve Jobs and NeXTSTEP: https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/\n- Apple press releases: iPod (Oct 23, 2001) https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/ and iPhone (Jan 9, 2007) https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/\n- The Next Web, Steve Jobs: We were 90 days from going bankrupt (Jun 2, 2010): https://thenextweb.com/news/steve-jobs-90-days\n- Walter Isaacson, Steve Jobs (Simon & Schuster, 2011): the two-by-two product grid\n\nFor education only. Not financial or investment advice.\n\n#apple #stevejobs #casestudy #business #businessstrategy",
+ "tags": [
+  "apple 1997",
+  "apple turnaround",
+  "how apple was saved",
+  "steve jobs return to apple",
+  "microsoft apple 150 million",
+  "apple next acquisition",
+  "imac 1998",
+  "business case study",
+  "apple history",
+  "tim cook inventory",
+  "business strategy",
+  "corporate turnaround"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Apple en 1997: de perder $1.000 M a la gran remontada",
+   "summary": "En 1997 Apple perdió más de 1.000 millones de dólares, sus ventas habían caído más de un tercio en dos años y su deuda era calificada como basura. Con los informes 10-K de Apple vemos cómo se recuperó: la compra de NeXT y el regreso de Steve Jobs, el acuerdo de 150 millones con Microsoft, el recorte de productos, el iMac y un enorme recorte de inventario. Y tres lecciones de negocio: enfoque, margen de caja y menos complejidad."
+  },
+  "pt": {
+   "title": "Apple em 1997: do prejuízo de US$ 1 bi à grande virada",
+   "summary": "Em 1997 a Apple perdeu mais de US$ 1 bilhão, suas vendas tinham caído mais de um terço em dois anos e sua dívida era considerada lixo. Com os relatórios 10-K da Apple, mostramos a virada: a compra da NeXT e a volta de Steve Jobs, o acordo de US$ 150 milhões com a Microsoft, o corte de produtos, o iMac e um enorme corte de estoque. E três lições de negócios: foco, fôlego de caixa e menos complexidade."
+  },
+  "hi": {
+   "title": "Apple 1997: $1 अरब के घाटे से वापसी तक",
+   "summary": "1997 में Apple को 1 अरब डॉलर से ज़्यादा का घाटा हुआ, दो साल में बिक्री एक-तिहाई से ज़्यादा गिर गई और उसके कर्ज़ को जंक रेटिंग मिली। Apple की अपनी 10-K फ़ाइलिंग से देखिए कंपनी कैसे संभली: NeXT की ख़रीद और Steve Jobs की वापसी, Microsoft का 15 करोड़ डॉलर ($150M) का सौदा, प्रोडक्ट्स में कटौती, iMac और इन्वेंटरी में भारी कमी। साथ में बिज़नेस के तीन सबक: फ़ोकस, कैश रनवे और कम जटिलता।"
+  },
+  "id": {
+   "title": "Apple 1997: Dari Rugi $1 Miliar Menjadi Kebangkitan",
+   "summary": "Pada 1997 Apple rugi lebih dari 1 miliar dolar AS, penjualannya turun lebih dari sepertiga dalam dua tahun, dan utangnya berperingkat sampah. Dengan laporan 10-K Apple sendiri, kita lihat cara Apple bangkit: akuisisi NeXT dan kembalinya Steve Jobs, kesepakatan 150 juta dolar dengan Microsoft, pemangkasan produk, iMac, dan pemangkasan persediaan besar-besaran. Plus tiga pelajaran bisnis: fokus, runway kas, dan mengurangi kerumitan."
+  },
+  "de": {
+   "title": "Apple 1997: Wie aus 1 Mrd. $ Verlust ein Comeback wurde",
+   "summary": "1997 verlor Apple über 1 Milliarde Dollar, der Umsatz war in zwei Jahren um mehr als ein Drittel gefallen und die Schulden galten als Ramsch. Anhand von Apples eigenen 10-K-Berichten zeigen wir die Wende: die Übernahme von NeXT und Steve Jobs' Rückkehr, der 150-Millionen-Deal mit Microsoft, weniger Produkte, der iMac und ein riesiger Lagerabbau. Dazu drei Business-Lektionen: Fokus, finanzieller Spielraum und weniger Komplexität."
+  },
+  "fr": {
+   "title": "Apple en 1997 : d'une perte de 1 Md$ au grand retour",
+   "summary": "En 1997, Apple a perdu plus d'un milliard de dollars, ses ventes avaient chuté de plus d'un tiers en deux ans et sa dette était classée « pourrie ». À partir des rapports 10-K d'Apple, on suit le redressement : le rachat de NeXT et le retour de Steve Jobs, l'accord de 150 millions avec Microsoft, la gamme réduite, l'iMac et une énorme baisse des stocks. Et trois leçons de business : se concentrer, connaître sa trésorerie, simplifier."
+  }
+ },
+ "thumbnail": {
+  "big": "$150M",
+  "line": "Not what saved Apple",
+  "tag": "APPLE IN 1997",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/steve_jobs_iphone_keynote.jpg",
+   "focus": [
+    0.52,
+    0.4
+   ],
+   "cutout": true
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "In nineteen ninety-seven, Apple lost over a billion dollars in a single year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In its latest fiscal year, Apple's profit was about one hundred and thirty-two billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At that pace, it earns back the whole nineteen ninety-seven loss in under three days.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So how did a company with shrinking sales and junk-rated debt turn around?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Apple's own filings show the deal with its biggest rival, the products it killed, and a strange new computer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the least glamorous fix in those filings freed more than twice as much cash as Microsoft's famous investment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start with sales. In fiscal nineteen ninety-five, Apple sold about eleven billion dollars of products.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two years later, about seven billion. And in nineteen ninety-eight, under six billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The losses were huge: eight hundred and sixteen million dollars in fiscal ninety-six, then one point oh four billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nearly one point nine billion dollars, gone in two years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Steve Jobs later said Apple had been ninety days from going bankrupt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is his memory, thirteen years on. The filings are more precise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cash and short-term investments fell from one point seven five billion to one point four six billion in a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In October nineteen ninety-seven, Standard and Poor's cut Apple's debt to B minus and triple C, deep into junk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its own filing warned of significant voluntary employee turnover.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And its operating system was ageing. In late nineteen ninety-six, Apple had already gone shopping for a new one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On December twentieth, nineteen ninety-six, Apple, then run by chief executive Gil Ah-mellio, agreed to buy Next.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next was the company Steve Jobs started after he left Apple. The deal closed in February nineteen ninety-seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The headline price was four hundred million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The annual report puts the full cost at four hundred and twenty-seven million dollars, mostly cash to Next's owners.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And three hundred and seventy-five million of it was written off at once, as research still in progress.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Add a restructuring charge, and Apple lost seven hundred and eight million dollars in just three months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what did Apple really buy? Software, and people.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Avie Tevanian came from Next to run software. Jon Rubinstein, a former Next hardware chief, took over hardware.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To be fair, Ah-mellio's team had already hired finance chief Fred Anderson and begun cutting costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In July nineteen ninety-seven, Ah-mellio resigned. In September, the board named Jobs interim chief executive.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But new software takes years. Apple needed help sooner, and it came from its fiercest rival.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "August sixth, nineteen ninety-seven. At Macworld in Boston, Jobs announced that Microsoft would invest one hundred and fifty million dollars in Apple.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Microsoft bought non-voting stock, so it had no say in running Apple.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It promised to keep making Office for the Mac for five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here is the surprise: the cash was small. About a tenth of Apple's cash pile.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The five-year promise on Office mattered more than the money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not everyone liked it. Maclean's reported that the announcement drew boos and jeers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Jobs told the crowd: We have to let go of the notion that for Apple to win, Microsoft has to lose.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same day, Apple announced a new board. All but two directors were replaced.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The money and the promise bought time. What Apple did with that time was cut, hard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Apple's nineteen ninety-eight annual report says it simplified its product line to three main product families.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before, there were about fifteen separate products.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Out went the Newton handheld and the e Mate. Many printers and monitors went too.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Apple ended the Mac clone business, buying Power Computing's Mac licence and customers for about one hundred and ten million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Jobs' biographer, Walter Isaacson, describes him drawing a simple grid: consumer and pro, desktop and portable.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Later filings list four computer lines filling those boxes: iMac, iBook, Power Mac, and PowerBook.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The cuts hit people too. About ten thousand nine hundred regular employees became about six thousand seven hundred in two years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nearly four in ten jobs, gone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fewer products meant every bet had to count. The first big one was a strange-looking, all-in-one computer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May nineteen ninety-eight, Apple unveiled the iMac: an all-in-one computer, built for getting online, for twelve hundred and ninety-nine dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It went on sale on August fifteenth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It came from a team. Jony Ive led the design group that shaped its look. Jon Rubinstein's engineers built the hardware.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In its first quarter on sale, Apple shipped two hundred and seventy-eight thousand iMacs: a third of all the Macs it shipped.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Apple was profitable again: after four losing quarters in a row, it made money in every quarter of fiscal ninety-eight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Notice the profits started before the iMac shipped. Cost cuts came first, helped by faster Power Macs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the least glamorous fix: inventory. Unsold computers and parts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In one year, Apple cut it from four hundred and thirty-seven million dollars to just seventy-eight million. From thirty-one days of supply, to six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That released about three hundred and fifty-nine million dollars in cash. More than twice what Microsoft invested.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fewer products made it possible, and so did a new operations chief, hired from Compaq in March nineteen ninety-eight: Tim Cook.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By September nineteen ninety-eight, Apple had made three hundred and nine million dollars for the year, and its cash had grown to two point three billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Apple was alive. But it was still a shrinking computer company.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Real growth would come later, built on the software it had bought from Next.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next's software became the base of Mac O S Ten, released in two thousand one. That same year, Apple introduced the iPod.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In January two thousand seven came the iPhone. Its software was built on Mac O S Ten.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Notice the loop. Focus made better products. Better products brought back profit and cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And that cash paid for bigger, riskier bets, like a music player, and later a phone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today, the iPhone alone brings in about two hundred and fifty-four billion dollars a year. That is over half of Apple's revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A fair warning about hindsight: none of this was guaranteed. Sales were still shrinking, and the iPhone was nearly a decade away.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The turnaround bought a chance, not a result. So what can you use?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lesson one: focus. List everything that costs you money or time each month, and cut what does not earn its place.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lesson two: know your runway. That is your cash, divided by what you burn each month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With nine thousand dollars saved and three thousand dollars of essential costs a month, your runway is three months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lesson three: complexity costs cash. With fewer products, Apple's inventory fell by more than eighty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For you, fewer cards, accounts and subscriptions mean fewer fees and fewer surprises.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And remember who did it. Ah-mellio's team started the cuts and bought Next. Jobs set the focus.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ive, Rubinstein, Tevanian, Anderson and Cook did much of the work.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A turnaround is a team effort.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And this one was built on boring work: fewer products, and less cash sitting on the shelves.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apple_infinite_loop_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apple_infinite_loop_hq.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/microsoft_campus_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apple_newton_emate.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/imac_g3_bondi_blue.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/imac_g3_museum.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/steve_jobs_stage.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/steve_jobs_iphone_keynote.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/tim_cook_stage.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/iphone_5_back.jpg"
+   }
+  }
+ ]
+}

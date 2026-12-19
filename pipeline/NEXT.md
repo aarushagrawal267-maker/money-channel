@@ -63,3 +63,10 @@
   22:30; then Wed 23 Dec 23:30 long `L021_apple_1997` (old L014, case study; staged like L020), then Wed/Thu Shorts
   (049 Amul for an India slot; keep India stories ~1 in 5), Fri long L002 compounding.
   Lessons: a Short agent takes ~35 min; a long film ~5 h over 4 stages; one heavy agent at a time.
+- 19 Dec, ~20:45 UTC: Tuesday done: 094 dividends vs buybacks 06:30, 095 Kodak 18:30, 096 minimum payment trap
+  22:30. L021 Apple 1997 (old L014; paper ledger look, money column of net income, 6:36, 4 stages) uploaded for
+  Wed 23 Dec 23:30 IST (https://youtu.be/aD1pQwG8UQY). Its description was over YouTube's 5,000 bytes with the
+  photo credits: keep long-film descriptions under ~3,900 bytes before credits (film_spec re-adds the
+  "recreations" line unless the description already says "recreat"). Next: Wed Shorts 097 market cap (old 028)
+  06:30, 098 Amul (old 049, India story) 18:30, 099 4% rule (old 067) 22:30; Fri 25 Dec 23:30 long
+  `L022_compounding` (old L002).

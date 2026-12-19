@@ -2340,5 +2340,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L021_apple_1997",
+    "video_id": "aD1pQwG8UQY",
+    "url": "https://youtu.be/aD1pQwG8UQY",
+    "title": "Apple in 1997: How a $1 Billion Loss Became a Comeback",
+    "uploaded_at": "2026-12-19T20:39:19Z",
+    "publish_at": "2026-12-23T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
