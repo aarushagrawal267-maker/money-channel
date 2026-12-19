@@ -111,6 +111,18 @@ assert round(LC_SURVIVE_20Y * 100, 1) == 36.5          # 36.5% still alive (100-
 assert 2025 - 2010 == 15                               # "up from nineteen percent fifteen years earlier"
 assert round(FIRST_INDEX_RAISED / FIRST_INDEX_TARGET * 100, 1) == 7.5   # "under a tenth of the goal"
 assert round(PER_10K_ACTIVE / PER_10K_INDEX) == 13     # (not spoken) the active fee is about 13 x the index fee
+# stage 2 (chapters 2 and 3): on-screen forms of figures above (arithmetic only)
+assert f"{END_INDEX:,.0f}" == "750,626" and f"{END_ACTIVE:,.0f}" == "635,843" and f"{FEE_GAP:,.0f}" == "114,783"   # ch3 E, F labels
+FEE_DIFF_PTS = round((FEE_ACTIVE - FEE_INDEX) * 100, 2)
+assert FEE_DIFF_PTS == 0.59                            # ch3 F: 0.64% - 0.05% = 0.59 points a year ("less than one percent")
+assert round(100 * FEE_ACTIVE, 2) == 0.64 and round(100 * FEE_INDEX, 2) == 0.05   # ch2 E, ch3 D labels
+assert round(MKT - FEE_ACTIVE * 100, 2) == AVG_ACTIVE_NET    # ch3 D waterfall: 8% - 0.64% = 7.36%
+# typeset cards (ch2 A, ch3 A): the words in the source comments above, nothing more
+FIRST_INDEX_NAME, FIRST_INDEX_LAUNCHED, FIRST_INDEX_YEAR = "FIRST INDEX INVESTMENT TRUST", "AUG 31, 1976", 1976
+assert FIRST_INDEX_YEAR - VANGUARD_FOUNDED == 1 and FIRST_INDEX_LAUNCHED.endswith(str(FIRST_INDEX_YEAR))
+SHARPE_TITLE = ("The Arithmetic", "of Active", "Management")      # "The Arithmetic of Active Management"
+SHARPE_AUTHOR, SHARPE_JOURNAL = "WILLIAM F. SHARPE", "FINANCIAL ANALYSTS JOURNAL  ·  JAN/FEB 1991"
+assert SHARPE_JOURNAL.endswith(str(SHARPE_YEAR))
 SRC_SPIVA = "S&P DJI SPIVA U.S. SCORECARD, MID-YEAR 2026"
 SRC_SPIVA25 = "S&P DJI SPIVA U.S. SCORECARD, YEAR-END 2025"
 SRC_PERSIST = "S&P DJI U.S. PERSISTENCE SCORECARD, YEAR-END 2025"

@@ -2,8 +2,8 @@
 
 Long cinematic film, 1920x1080, **6:46.4 (406.37 s)**, 91 lines, 6 takes. "Why 93% of Fund Managers Lose to a Simple Index Fund".
 Airs Monday 21 Dec 2026, 23:30 IST. Remake of `L003_index_funds` (owner order: no new research; only the old spec's
-facts). Built in stages by several agents (stage 1: 19 Dec 2026). **STATE: STAGE 1 DONE** (script, voice, board plan,
-scaffolding, chapter 1). Chapters 2-6 and the finale are placeholders. Nothing is uploaded, committed or pushed.
+facts). Built in stages by several agents (stages 1 and 2: 19 Dec 2026). **STATE: STAGE 2 DONE** (script, voice, board
+plan, scaffolding, chapters 1-3). Chapters 4-6 and the finale are placeholders. Nothing is uploaded, committed or pushed.
 
 Models for structure and quality: `films/L019_costco/` and `films/L018_airlines/` (both finished; their STATE.md files
 hold more tricks). This film must NOT look like them: L018 is `night` (navy + gold, a route map of gates), L019 is
@@ -39,13 +39,72 @@ ONE green accent, a six-lane running track seen from above**; the index fund is 
 - `scene.py` (scaffold), `items.py`, `probe_ch.py` (contact sheet per chapter).
 - **Chapter 1 complete**: `chapters/ch01.py`, lines 1-15, 0:00.4-1:02.9 (62.5 s). Probed (a still per line + in-between moments) over three rounds: `out/contact_ch01.jpg`; every station move and the turn into lane 2 stripped: `out/strips_ch01.jpg`. 720p draft with voice: `out/draft_ch01.mp4` (0-64.4 s); frames pulled from it: `out/draft_ch01_frames.jpg` (12 frames, checked). After the draft one hit moved: the hatched bill of station F now drops on "theirs" (61.6 s) instead of on the last word "bill" (it was on screen for under a second before the turn); `out/contact_ch01.jpg` is from the final code. What is on lane 1: see the docstring of `chapters/ch01.py`. The placeholder finale already shows the whole track (a stadium plan) on the left of the frame (`out/contact_custom.jpg`, 392 s and 404 s).
 
+## Done (stage 2): chapters 2 and 3
+
+- **Chapter 2 TWO WAYS TO RUN** (`chapters/ch02.py`, lane 2, right -> left; the camera also drifts left inside each
+  station): A 16-17 `1975` (lands on "seventy-five") + white name card JOHN BOGLE / FOUNDER OF VANGUARD, an arrow,
+  `1976` (its `????` already breathes from "founded") + the typeset card FIRST INDEX INVESTMENT TRUST (kicker VANGUARD,
+  LAUNCHED AUG 31, 1976, TRACKS THE S&P 500) and a navy stamp FLOP on "flopped"; B 18 a tall dashed gauge (THE GOAL
+  $150M on "fifty") and the green fill at its foot on one scale (RAISED $11.3M on "eleven" = 7.5 % of the height), a
+  dashed tick A TENTH, UNDER A TENTH / 7.5% OF THE GOAL; C 19-21 ACTIVE MANAGEMENT: a two-lane track where the white
+  runner (`PathRunner`) leaves its lane ahead of the green pacer on "beat" (AHEAD OF THE PACER?), the list again
+  (`PickSheet`): a magnifier sweeps it on "researches", four navy rings on "buys", the rest fade on "skips", rings
+  dropped / drawn on "trading", "views", "change"; tags RESEARCH / PICK / SKIP / TRADE on their words and a curved
+  arrow back: AGAIN; D 22-23 photo P02 (tag A STOCK EXCHANGE) with tags RESEARCH and TRADING, a hatched bill drops on
+  "costs" (COSTS), HIGHER FEES on "charge"; a fund fact sheet (`FactSheet`, ILLUSTRATION) with its EXPENSE RATIO row
+  ringed in navy on "expense" and % OF YOUR MONEY, EVERY YEAR; E 24-26 header `F.FEE_LABEL`, one $10,000 bar per fund
+  type (both on the board before the line, numbers `?.??%`), true-scale slivers (0.64 % = 15 px white, 0.05 % drawn
+  as a 5 px green hair-line), 0.64% / 0.05% land on "zero", white pen rings; on "ten thousand" a dashed lens box at
+  the bars' ends opens into THE LAST $100 OF EACH, ENLARGED: 64 % hatched -> $64 on "sixty-four", 5 % green -> $5 on
+  "five", A YEAR, source `F.SRC_ICI_FEES`; F 27-29 side view: THE FEES 0.64% / 0.05% on the left (line 27), INDEX and
+  ACTIVE ground lines, six `Hurdle`s pop up at YEAR 1 ... YEAR 6 between "every" and "lose" (YEAR AFTER YEAR), the
+  pacer runs free while the white runner jumps every hurdle and only draws level on "tie" (dashed line, `=`), THE
+  HURDLE: 0.64% A YEAR on "fee"; a white card slides in over the fee numbers on "paper" (A PAPER / 1991 on
+  "ninety-one" / ON AVERAGE?) and a navy stamp NO on "cannot". Chapter 3 opens on Sharpe's page.
+- **Chapter 3 THE ARITHMETIC** (`chapters/ch03.py`, lane 3, left -> right): A 30-31 `TitlePage` (typeset recreation:
+  FINANCIAL ANALYSTS JOURNAL · JAN/FEB 1991, "The Arithmetic of Active Management", WILLIAM F. SHARPE, grey rows), 1991,
+  tag NOBEL LAUREATE on "Nobel" with an arrow to the author, a blue `Marker` on the name on "William"; the camera pushes
+  in (zoom 1.22-1.25) while the title is highlighted line by line on "Arithmetic" / "Active" / "Management", then pulls
+  back for a white stamp SIMPLE on "simple"; B 32-33 THE WHOLE MARKET (dashed outline on the board, the bar fills on
+  "every", 100% on "market"); its left 40 % turns green on "index" (INDEX), the rest white on "rest" (ACTIVE), brackets,
+  one long bracket on "Together": INDEX + ACTIVE = THE MARKET (the 40 % split is labelled an illustration); C 34-36 a
+  tight frame on three dashed slots that fill on each "eight": MARKET 8% = INDEX 8% (green) = AVG ACTIVE $ 8% BEFORE
+  COSTS (kit `Bars`, value only once landed), then a pull-out to a `Balance` (ZERO-SUM, BEFORE COSTS · ILLUSTRATION):
+  +1 POINT (ABOVE THE MARKET) tips it on "beats", -1 POINT (BELOW THE MARKET) levels it on "another", AVERAGE = THE
+  MARKET, `F.DISCLAIMER`; D 37-39 a waterfall on one scale (90 px per point): 8% bar, the hatched fee drop (-0.64% on
+  "fee"), 7.36% lands on "less"; line 38 on the right: FOOLISHNESS? struck, the 7.36% ringed and ARITHMETIC (callback
+  to ch1 B), all fading as line 39 starts; then the hatched fee flies over and becomes the first layer of THE HURDLE
+  (to scale), dashed hatched layers with "?" for TRADING COSTS and TAXES SOONER (TAXABLE ACCOUNTS) (no figure: DASHED:
+  NO FIGURE), posts growing with each layer; E 40-43 kit `LineChart` (axes on the board before the line): $100,000 on
+  "one hundred", 30 YEARS on "thirty", 7% / ASSUMED, BEFORE FEES / tag ILLUSTRATION on line 41, the green line (index
+  fee) draws to $750,626 on "seven", the white one to $635,843 on "six", notes HYPOTHETICAL · FEES: `F.FEE_LABEL` · ICI
+  and `F.DISCLAIMER`; F 44-45 the two end values as bars on one scale, the gap hatched, THE GAP $114,783 on "one
+  hundred", 0.64% − 0.05% FEES = 0.59 POINTS A YEAR on "less" (underlined); a small `Race` (ONE DOT = ONE FUND ·
+  ILLUSTRATION, 25 dots) ends with the field behind the pacer on "lose" and ONE dot far ahead (forced: `race.f`,
+  `race.lane`) ringed on "winners" with a ?, WHICH ONE, BEFOREHAND? on "advance".
+- New items in `items.py` (stage-2 block at the end, listed in its docstring): `PathRunner` (a dot through waypoints,
+  trail spaced by distance), `PickSheet` (ListSheet + magnifier, navy pick rings, skip fade), `NoteCard` (white card,
+  navy type, no pin), `FactSheet` (fund fact sheet, rows = grey bars or a real label), `TitlePage` (journal title page,
+  `spans()`), `Marker` (blue highlighter, multiply; `BLUE_MARK`), `Hurdle` (side view, hatched bar), `Balance` (copied
+  from L018 with `_spring`).
+- `facts.py`: new asserts (750,626 / 635,843 / 114,783 strings, `FEE_DIFF_PTS` = 0.59, 0.64 / 0.05, 7.36) and the card
+  words as constants (`FIRST_INDEX_NAME`, `FIRST_INDEX_LAUNCHED`, `FIRST_INDEX_YEAR`, `SHARPE_TITLE`, `SHARPE_AUTHOR`,
+  `SHARPE_JOURNAL`), all from the source comments already there. `photos.json` recreations: C1 extended, C4-C6 added.
+- Checked: `out/contact_ch02.jpg`, `out/contact_ch03.jpg` (a still per line + in-between moments, final code);
+  `out/strips_ch02.jpg` (turn in from ch1, A->B ... E->F, turn into ch3), `out/strips_ch03.jpg` (turn in, the title
+  push-in, every move, the C pull-out, the turn out to ch4); 720p drafts with voice `out/draft_ch02.mp4` (62.9-122.1 s)
+  and `out/draft_ch03.mp4` (120.9-194.7 s); frames pulled from them: `out/draft_ch02_frames.jpg`,
+  `out/draft_ch03_frames.jpg` (12 each, checked). `out/contact_custom.jpg` is again the finale check (392 s, 404 s).
+  The single strip files in `out/probe/` (stage 1's too) were deleted after being stacked into the `strips_ch0N.jpg`
+  sheets; render chunk files were removed. Chapter 1's code is unchanged (its contact sheet was re-made from it).
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Stations | State |
 |---|---|---|---|---|---|---|---|
 | 1 The race | `chapters/ch01.py` | 1-15 | 0.40 | 62.93 | 62.5 s | A 1-3, B 4-6, C 7-8, D 9-11, E 12-13, F 14-15 | BUILT |
-| 2 Two ways to run | `chapters/ch02.py` | 16-29 | 64.33 | 120.87 | 56.5 s | (LAYOUT.md) | TO BUILD |
-| 3 The arithmetic | `chapters/ch03.py` | 30-45 | 122.27 | 193.22 | 71.0 s | (LAYOUT.md) | TO BUILD |
+| 2 Two ways to run | `chapters/ch02.py` | 16-29 | 64.33 | 120.87 | 56.5 s | A 16-17, B 18, C 19-21, D 22-23, E 24-26, F 27-29 | BUILT (stage 2) |
+| 3 The arithmetic | `chapters/ch03.py` | 30-45 | 122.27 | 193.22 | 71.0 s | A 30-31, B 32-33, C 34-36, D 37-39, E 40-43, F 44-45 | BUILT (stage 2) |
 | 4 The bet | `chapters/ch04.py` | 46-59 | 194.62 | 256.85 | 62.2 s | (LAYOUT.md) | TO BUILD |
 | 5 Picking winners | `chapters/ch05.py` | 60-74 | 258.25 | 319.58 | 61.3 s | (LAYOUT.md) | TO BUILD |
 | 6 The honest catch | `chapters/ch06.py` | 75-89 | 320.98 | 390.07 | 69.1 s | (LAYOUT.md) | TO BUILD |
@@ -115,7 +174,8 @@ sweeps; fractional bounds split a dot), `ListSheet` (a list on paper; rows print
 `weave=` and a hatched `weight=`), `Hatch` (hatched rectangle: money lost). Copied from L019: `Rule`, `Arrow`, `Block`
 (`dash=` ghost), `Panel`, `Slip`, `Trail`, `Ping`, `QuoteSlip` (`spans(res)` for highlights), `Arc`, `Shift`.
 Colours: `GREEN`, `WHITE`, `PAPER`, `PAPER_INK`, `PAPER_MUTE`, `GREEN_INK` (green type on paper).
-Worth copying when needed: L018 `Balance` (zero-sum beam), `StackBar`, `Units`; L019 `Cards`, `Loop`, `Wheel`.
+Stage 2 added `PathRunner`, `PickSheet`, `NoteCard`, `FactSheet`, `TitlePage`, `Marker` (`BLUE_MARK`), `Hurdle` and
+`Balance` (from L018). Worth copying when needed: L018 `StackBar`, `Units`; L019 `Cards`, `Loop`, `Wheel`.
 
 ### Coordinates and the safe box
 
@@ -188,12 +248,26 @@ the chapter before. Do not edit scene files while a render runs (the workers imp
 - The film's frames are clean of red / gold on purpose; the thumbnail (built by `tools/film_spec.py` from
   `meta.json`) keeps the old spec's gold "92.6%": that is the channel's thumbnail style, not the film's palette.
 - P05 (Buffett) is only 494 px wide: at most about 1300 world px wide at station zoom, or it goes soft.
+- **A `Num(dur=0.01)` can show a PASSING figure for one frame** (30 fps): if a frame time falls inside the 10 ms roll,
+  it draws e.g. 1975 x 0.9 = "1778". Found 5 times in ch2 / ch3 (1975, 1976, $11.3M, $64, $114,783). Chapters 2 and 3
+  use a `Land(x, y, size, value, t, **k)` helper = `Num(..., dur=0.01, start=value)` (no roll at all). Chapter 1 was
+  checked frame by frame: none of its instant Nums hits a frame, so it was left alone. Use `Land` in chapters 4-6.
+- **White on white paper is invisible**: an arrow, ring or pen mark that runs onto a `ListSheet` / card / page must be
+  `PAPER_INK` (navy) or stop at the paper's edge (ch3 A's arrow stops at the page). Stamps ON paper are navy (FLOP, NO).
+- **Put each station's skeleton on the board ~0.5 s before its line** (dashed slots, chart axes, bars with `?.??%`):
+  the strips showed near-empty frames on arrival at ch2 E, ch3 B, C, E until this was done.
+- Type whose cap top is above about `y - 750` sits in the top 6 % of the frame and looks cut in a probe tile (the
+  vignette darkens the top edge); keep heroes' cap tops at `y - 750` or lower.
+- Rule 4 trap: `F.ILLUS` ("ILLUSTRATION, NOT A PREDICTION") is spoken word for word on line 41, so ch3 uses a tag
+  ILLUSTRATION / note HYPOTHETICAL instead. Check `F.*` label strings against the SPOKEN line too.
+- `Race`: to force "one fund far ahead", set `race.f[i]`, `race.lane[i]`, `race.jy[i]` after construction (ch3 F);
+  `i = np.where(~race.isb)[0][0]` is a dot that ends ahead.
 - `script.json` / voice: Chatterbox reads plain words; numbers are words in `spoken`; "S and P five hundred",
   "Protege Partners", "Girls Incorporated of Omaha" (text: Girls Inc. of Omaha), "ETFs" read fine.
 
 ## Remaining checklist
 
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped, 720p draft; STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped, 720p draft; STATE.md updated.
 - [ ] Stage 3: chapters 4 and 5.
 - [ ] Stage 4: chapter 6, `chapters/finale.py` (the composed pull-back: board on the left 60 %, right third calm for
       the last 16 s, `film.fade_out = 0.7`), continuity pass over all chapters (contact sheet of the whole film), sound
