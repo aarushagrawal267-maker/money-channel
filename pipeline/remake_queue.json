@@ -464,7 +464,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "093_rule_of_72"
   },
   {
    "old_id": "028_market_cap",

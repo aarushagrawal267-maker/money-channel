@@ -1,0 +1,56 @@
+{
+ "id": "093_rule_of_72",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "remake_of": "015_rule_of_72",
+ "currency": "usd",
+ "title": "Rule of 72: How Fast Does Your Money Double?",
+ "description": "How fast does your money double? Divide 72 by your yearly return and you get roughly how many years it takes: at 4% that's 18 years, at 7% about 10, at 10% about 7.2. The exact answers (17.7, 10.2 and 7.3 years) are very close, and the Rule of 72 works on prices too: at 3% inflation, prices double in about 24 years.\n\nAssumptions: returns compounded once a year; $1,000 example left untouched for 30 years (at 10% a year it doubles about four times, to $17,449). Rates are examples only: real returns vary and are not guaranteed. Exact doubling time = ln 2 ÷ ln(1 + rate); every figure is computed from these assumptions.\n\nFor education only. Not financial advice.\n\n#ruleof72 #compoundinterest #personalfinance #investing #moneytips",
+ "tags": [
+  "rule of 72",
+  "compound interest",
+  "doubling time",
+  "money math",
+  "personal finance",
+  "investing basics",
+  "inflation",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Regla del 72: ¿en cuánto tiempo se duplica tu dinero?",
+   "summary": "Divide 72 entre tu rentabilidad anual y obtendrás, más o menos, los años que tarda tu dinero en duplicarse: al 4% son 18 años, al 7% unos 10 y al 10% unos 7,2. Las cifras exactas (17,7, 10,2 y 7,3 años) son muy parecidas. También sirve para los precios: con un 3% de inflación se duplican en unos 24 años."
+  },
+  "pt": {
+   "title": "Regra do 72: em quanto tempo seu dinheiro dobra?",
+   "summary": "Divida 72 pelo seu retorno anual e você terá, mais ou menos, quantos anos o dinheiro leva para dobrar: a 4% são 18 anos, a 7% cerca de 10 e a 10% cerca de 7,2. Os valores exatos (17,7, 10,2 e 7,3 anos) são bem próximos. Vale também para os preços: com 3% de inflação, eles dobram em cerca de 24 anos."
+  },
+  "hi": {
+   "title": "Rule of 72: आपका पैसा कितनी जल्दी दोगुना होता है?",
+   "summary": "72 को अपने सालाना रिटर्न से भाग दीजिए, तो मोटे तौर पर पता चलता है कि पैसा कितने साल में दोगुना होगा: 4% पर 18 साल, 7% पर लगभग 10 और 10% पर लगभग 7.2। सटीक जवाब (17.7, 10.2 और 7.3 साल) बहुत करीब हैं। यह कीमतों पर भी लागू होता है: 3% महंगाई पर कीमतें लगभग 24 साल में दोगुनी हो जाती हैं।"
+  },
+  "id": {
+   "title": "Aturan 72: Berapa Lama Uangmu Jadi Dua Kali Lipat?",
+   "summary": "Bagi 72 dengan imbal hasil tahunanmu, dan kamu mendapat perkiraan berapa tahun uangmu menjadi dua kali lipat: pada 4% sekitar 18 tahun, pada 7% sekitar 10, pada 10% sekitar 7,2. Jawaban persisnya (17,7, 10,2, dan 7,3 tahun) sangat dekat. Aturan ini juga berlaku untuk harga: dengan inflasi 3%, harga berlipat dua dalam sekitar 24 tahun."
+  },
+  "de": {
+   "title": "72er-Regel: Wie schnell verdoppelt sich dein Geld?",
+   "summary": "Teile 72 durch deine jährliche Rendite, und du erhältst ungefähr die Jahre, bis sich dein Geld verdoppelt: bei 4% sind es 18 Jahre, bei 7% etwa 10, bei 10% etwa 7,2. Die exakten Werte (17,7, 10,2 und 7,3 Jahre) liegen sehr nah dran. Die Regel gilt auch für Preise: Bei 3% Inflation verdoppeln sie sich in etwa 24 Jahren."
+  },
+  "fr": {
+   "title": "Règle de 72 : en combien de temps votre argent double ?",
+   "summary": "Divisez 72 par votre rendement annuel et vous obtenez à peu près le nombre d'années pour doubler votre argent : à 4 %, 18 ans, à 7 % environ 10, à 10 % environ 7,2. Les valeurs exactes (17,7, 10,2 et 7,3 ans) sont très proches. La règle marche aussi pour les prix : avec 3 % d'inflation, ils doublent en environ 24 ans."
+  }
+ },
+ "sources": [
+  "Computed from the stated assumptions (pipeline/specs/015_rule_of_72.py, re-checked in films/093_rule_of_72/facts.py): Rule of 72 = 72 ÷ yearly return %; exact doubling time with yearly compounding = ln 2 ÷ ln(1 + r); $1,000 × 1.10^30 = $17,449; 72 ÷ 3 = 24 (3% inflation)"
+ ],
+ "thumbnail": {
+  "big": "72 ÷ 7 ≈ 10",
+  "line": "Years to double",
+  "color": "gold"
+ },
+ "thumb_t": 1.6,
+ "thumb_cut": 1.0
+}

@@ -1,0 +1,169 @@
+{
+ "title": "Rule of 72: How Fast Does Your Money Double?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Divide 72 by your yearly return.",
+     "spoken": "Divide seventy-two by your yearly return.",
+     "hero": "frame 0: the question in huge type and the payoff equation 72 ÷ 7 ≈ 10 already on screen, with drafting leader notes under the 7 and the 10; the ÷, the 72 and the 7 flash on their words",
+     "typed": "HOW FAST DOES YOUR MONEY DOUBLE? · 72 ÷ 7 ≈ 10 · 7% A YEAR · YEARS TO DOUBLE · EXAMPLE RATE · RETURNS NOT GUARANTEED · NOT FINANCIAL ADVICE",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "The answer is roughly how many years your money takes to double.",
+     "spoken": "The answer is roughly how many years your money takes to double.",
+     "hero": "the 10 is ringed on 'years'; under the equation one money block ($1,000) becomes two ($2,000) on 'double'",
+     "typed": "$1,000 · ×2 · $2,000",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "This trick has a name.",
+     "spoken": "This trick has a name.",
+     "hero": "the name is shown, not said: a stamp RULE OF 72 slams down beside the blocks on 'name'",
+     "typed": "RULE OF 72",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_rates",
+   "lines": [
+    {
+     "id": 4,
+     "text": "At 4%, 72 divided by 4 is 18 years.",
+     "spoken": "At four percent, seventy-two divided by four is eighteen years.",
+     "hero": "whip right to the drafting sheet: a dimension line 72 long; the first bar is chopped into eighteen blocks of 4 that tick in while it is said; 18 lands on 'eighteen'",
+     "typed": "EXAMPLE RATES · 72 · AT 4% A YEAR · 72 ÷ 4 · 4 (in each block) · 18 · YEARS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "At 7%, about 10 years.",
+     "spoken": "At seven percent, about ten years.",
+     "hero": "the next bar: ten blocks of 7 and a sliver; 10.3 lands on 'ten'",
+     "typed": "AT 7% A YEAR · 72 ÷ 7 · 7 (in each block) · 10.3 · YEARS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 6,
+     "text": "At 10%, just over 7.",
+     "spoken": "At ten percent, just over seven.",
+     "hero": "the third bar: seven blocks of 10 and a sliver; 7.2 lands on 'seven'",
+     "typed": "AT 10% A YEAR · 72 ÷ 10 · 10 (in each block) · 7.2 · YEARS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_exact",
+   "lines": [
+    {
+     "id": 7,
+     "text": "But is it accurate?",
+     "spoken": "But is it accurate?",
+     "hero": "pull back over all three bars: a column header RULE · EXACT and a question mark beside each rule answer",
+     "typed": "RULE · EXACT · ?",
+     "gap_after": 0.2
+    },
+    {
+     "id": 8,
+     "text": "The exact answers are 17.7, 10.2 and 7.3 years.",
+     "spoken": "The exact answers are seventeen point seven, ten point two, and seven point three years.",
+     "hero": "the exact answers land in white beside the orange rule answers, each on its number word",
+     "typed": "17.7 · 10.2 · 7.3 · EXACT = YEARLY COMPOUNDING",
+     "gap_after": 0.15
+    },
+    {
+     "id": 9,
+     "text": "Very close.",
+     "spoken": "Very close.",
+     "hero": "the question marks turn into ≈ signs and a stamp VERY CLOSE slams under the bars, with UNDER 4 MONTHS APART",
+     "typed": "≈ · VERY CLOSE · UNDER 4 MONTHS APART",
+     "gap_after": 0.55
+    }
+   ]
+  },
+  {
+   "take": "T04_stacks",
+   "lines": [
+    {
+     "id": 10,
+     "text": "And doubling stacks.",
+     "spoken": "And doubling stacks.",
+     "hero": "whip down-left to the money-stack chart: $1,000 AT 10% A YEAR, one block = $1,000, the first block at START",
+     "typed": "$1,000 AT 10% A YEAR · 1 BLOCK = $1,000 · $1,000 · START · ILLUSTRATION · COMPOUNDED YEARLY · RETURNS NOT GUARANTEED · NOT FINANCIAL ADVICE",
+     "gap_after": 0.1
+    },
+    {
+     "id": 11,
+     "text": "At 10%, money doubles about four times in 30 years.",
+     "spoken": "At ten percent, money doubles about four times in thirty years.",
+     "hero": "the growth curve draws on; the pile doubles on 'doubles', 'about', 'four', 'times' (1, 2, 4, 8, 16 blocks), a ×2 arc each time; YEAR 30 on 'thirty'",
+     "typed": "×2 (four times) · YEAR 30 · DOUBLES ABOUT EVERY 7.2 YEARS (72 ÷ 10)",
+     "gap_after": 0.15
+    },
+    {
+     "id": 12,
+     "text": "$1,000 becomes over $17,000.",
+     "spoken": "One thousand dollars becomes over seventeen thousand.",
+     "hero": "the camera rides up the last stack; it tops out at 17.45 blocks and $17,449 lands on 'seventeen'",
+     "typed": "$17,449",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T05_prices",
+   "lines": [
+    {
+     "id": 13,
+     "text": "It works on prices too.",
+     "spoken": "It works on prices too.",
+     "hero": "whip right to a fourth bar on the drafting sheet, drawn in red: the inflation row",
+     "typed": "AT 3% INFLATION · 72 ÷ 3",
+     "gap_after": 0.1
+    },
+    {
+     "id": 14,
+     "text": "At 3% inflation, prices double in about 24 years.",
+     "spoken": "At three percent inflation, prices double in about twenty-four years.",
+     "hero": "the red bar is chopped into twenty-four blocks of 3; a price tag doubles (×2) on 'double'; 24 lands on 'twenty-four'",
+     "typed": "3 (in each block) · PRICE · ×2 · 24 · YEARS · EXAMPLE: 3% EVERY YEAR",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_loop",
+   "lines": [
+    {
+     "id": 15,
+     "text": "So next time you wonder how fast your money doubles...",
+     "spoken": "So next time you wonder how fast your money doubles,",
+     "hero": "pull back over the whole board; the question returns over it (loops into line 1: 'Divide seventy-two by your yearly return.')",
+     "typed": "HOW FAST DOES YOUR MONEY DOUBLE? · 72 ÷ RATE ≈ YEARS TO DOUBLE"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 015_rule_of_72 (owner order 15 Dec 2026: no new research). Every number, example and assumption below is copied from pipeline/specs/015_rule_of_72.py; nothing was added. The old spec's docstring: 'Video 015 (global/USD): the Rule of 72. Every number computed and checked here.' Its constants, comments and asserts are repeated verbatim in films/093_rule_of_72/facts.py (re-run 2026-12-19: all pass), followed by asserts for every string the film puts on screen.",
+  "OLD SPEC SOURCE COMMENTS (copied verbatim): 'RATES = [4, 7, 10]                      # % per year, compounded yearly' / 'rule = {r: 72 / r for r in RATES}       # Rule of 72 estimate (years to double)' / 'exact = {r: math.log(2) / math.log(1 + r / 100) for r in RATES}' / 'assert rule[4] == 18  # \"eighteen years\"' / 'assert 10 < rule[7] < 10.5  # \"about ten years\" (10.3)' / 'assert rule[10] == 7.2  # \"just over seven\"' / 'assert round(exact[4], 1) == 17.7  # \"seventeen point seven\"' / 'assert round(exact[7], 1) == 10.2  # \"ten point two\"' / 'assert round(exact[10], 1) == 7.3  # \"seven point three\"' / 'assert all(abs(rule[r] - exact[r]) < 0.35 for r in RATES)  # \"very close\" (under 4 months off)' / '# $1,000 left to compound for 30 years at each rate' / 'P, YEARS = 1000, 30' / 'assert 3200 < end[4] < 3300  # \"about three thousand two hundred\"' / 'assert 7500 < end[7] < 7700  # \"about seven and a half thousand\"' / 'assert 17000 < end[10] < 18000  # \"over seventeen thousand\"' / 'assert 4 < YEARS / exact[10] < 4.2  # \"doubles four times\" at 10%' / '# Works for prices too: 3% inflation' / 'assert 72 / INF == 24  # \"about twenty-four years\"' / 'assert 23 < math.log(2) / math.log(1 + INF / 100) < 24' / disclaimer: 'Illustration · yearly compounding · returns not guaranteed · not financial advice' / description: 'Assumptions: returns compounded once a year; $1,000 example left untouched for 30 years. Rates are examples only: real returns vary and are not guaranteed. Not financial advice.'",
+  "ARITHMETIC re-run 2026-12-19 (facts.py): rule 72/4 = 18.000, 72/7 = 10.286, 72/10 = 7.200; exact doubling time with yearly compounding ln 2 / ln(1 + r): 4% 17.673, 7% 10.245, 10% 7.273 years. Gaps: 4% 0.327 years = 3.92 months, 7% 0.49 months, 10% 0.87 months, so 'under 4 months apart' holds at all three rates. $1,000 x 1.04^30 = $3,243.40, x 1.07^30 = $7,612.26, x 1.10^30 = $17,449.40. At 10% the money doubles at 7.27, 14.55, 21.82 and 29.09 years: four doublings in 30 years (30 / 7.273 = 4.125). 3% inflation: 72 / 3 = 24; exact 23.45 years.",
+  "LINES 1-3 (old lines 1-2: 'How long does it take for your money to double? There's a trick that answers it in about one second.' / 'It's called the Rule of seventy-two. Divide seventy-two by your yearly return. The answer is roughly how many years it takes.'): re-ordered so the rule is the first thing said; line 2 keeps the old words 'The answer is roughly how many years' (+ 'your money takes to double'); the old 'trick' and 'It's called the Rule of seventy-two' become 'This trick has a name.' with the name RULE OF 72 stamped on screen (shown one way, not typed and spoken) (analytics note: title = the question, first line = the answer). The hook payoff '72 ÷ 7 ≈ 10' is the old 7% example (72 / 7 = 10.3, exact 10.2: 'about ten years'); its notes '7% A YEAR' and 'YEARS TO DOUBLE' are the old cards' words ('at 7%', '≈ years to double'). '$1,000 → $2,000' is the old first card ('$1,000 → $2,000 / how many years?'). The question 'HOW FAST DOES YOUR MONEY DOUBLE?' is the old title.",
+  "LINES 4-6 (old lines 3-4: 'At four percent, seventy-two divided by four is eighteen years.' / 'At seven percent, about ten years. At ten percent, just over seven.'): unchanged words. THE RULERS: each bar is 72 units long and cut into blocks one rate wide, so the number of blocks is 72 / rate: 18 blocks of 4; 10 blocks of 7 and a 0.29 sliver (10.3); 7 blocks of 10 and a 0.2 sliver (7.2). On screen: 18, 10.3, 7.2 (the old bars chart's values, rule[r] to one decimal).",
+  "LINES 7-9 (old line 5: 'Is it accurate? The exact answers are seventeen point seven, ten point two, and seven point three years. Very close.'): 'But' added. Rule vs exact side by side: 18 ≈ 17.7, 10.3 ≈ 10.2, 7.2 ≈ 7.3 (the old 'Rule vs exact' card: 'rule · exact'). 'EXACT = YEARLY COMPOUNDING' restates the old spec's formula and its 'compounded yearly' comment. 'UNDER 4 MONTHS APART' is the old spec's own comment on its 'very close' assert ('under 4 months off'); the biggest gap is 3.92 months (4%).",
+  "LINES 10-12 (old line 6: 'And doubling stacks. At ten percent, money doubles about four times in thirty years. One thousand dollars becomes over seventeen thousand.'): unchanged words. THE STACKS are the old line chart '$1,000 over 30 years' (10% series) drawn as money: one block = $1,000; the pile doubles 1 -> 2 -> 4 -> 8 -> 16 blocks at the exact doubling times (7.27, 14.55, 21.82, 29.09 years; the curve 1,000 x 1.1^t passes through each pile's top) and stands at 17.45 blocks = $17,449 at year 30. Only the doubling marks '×2' are labelled, no in-between dollar amounts. 'DOUBLES ABOUT EVERY 7.2 YEARS (72 ÷ 10)' is the rule's own answer at 10% (line 6). The 4% and 7% series ($3,243 and $7,612) are cut.",
+  "LINES 13-14 (old line 7: 'It works on prices too. At three percent inflation, prices double in about twenty-four years.'): unchanged words. The red fourth bar is 72 cut into 24 blocks of 3. 'EXAMPLE: 3% EVERY YEAR' marks the rate as an example, as the old stat card did ('for prices to double at 3% inflation', '72 ÷ 3 = 24'). The price tags carry no price: only 'PRICE' and '×2'.",
+  "LINE 15 (loop): replaces the old closing line 'Seventy-two, divided by the rate. Follow for one money lesson every day.' (no spoken follow line). 'So next time you wonder how fast your money doubles,' flows into line 1. The end card repeats the question and the old CTA card's '72 ÷ rate = years to 2×' as '72 ÷ RATE ≈ YEARS TO DOUBLE'.",
+  "DISCLAIMERS on screen wherever growth is shown (old spec: 'Illustration · yearly compounding · returns not guaranteed · not financial advice'): hook 'EXAMPLE RATE · RETURNS NOT GUARANTEED · NOT FINANCIAL ADVICE'; rulers 'EXAMPLE RATES · YEARLY COMPOUNDING · RETURNS NOT GUARANTEED'; stacks 'ILLUSTRATION · COMPOUNDED YEARLY · RETURNS NOT GUARANTEED · NOT FINANCIAL ADVICE'; inflation row 'EXAMPLE: 3% EVERY YEAR'. The figures are computed from example rates, so they carry no 'as of' date (the old spec has none).",
+  "ILLUSTRATIONS (listed in photos.json): the money blocks are plain green blocks drawn in code (a band and a $ sign), not pictures of real currency; the price tags are plain drawn tags. No photo is used; no person, brand, product, account or investment is shown, named or recommended.",
+  "NOT ADDED: no real market return, index, product or date; no new example amount. CUT from the old script: the claim that the trick 'answers it in about one second' (the word 'trick' is kept), the spoken 'Follow for one money lesson every day', the 4% and 7% end amounts of the $1,000 example.",
+  "VOICE: Chatterbox (films/_kit/voice.json), numbers written as words in `spoken`; captions show `text`."
+ ]
+}
