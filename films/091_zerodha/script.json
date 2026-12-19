@@ -1,0 +1,186 @@
+{
+ "title": "How Zerodha Makes Money With ₹0 Brokerage",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Zerodha charges ₹0 brokerage when you buy shares to keep.",
+     "spoken": "Zerodha charges zero brokerage when you buy shares to keep.",
+     "hero": "frame 0: the question in huge type over the BSE building photo, ₹0 BROKERAGE and ₹4,283 CR PROFIT already on screen; a gold ring lands on ₹0 on 'zero'",
+     "typed": "HOW DOES ZERODHA MAKE MONEY? · ₹0 · BROKERAGE · TO BUY & HOLD SHARES · ₹4,283 CR · PROFIT · YEAR TO MARCH 2026 · ZERODHA, AUG 26, 2026 · AS REPORTED BY INC42",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Yet last financial year, it made about ₹43 billion in profit.",
+     "spoken": "Yet last financial year, it made about forty-three billion rupees in profit.",
+     "hero": "push in on the profit: a gold ring and the tag = ₹43 BILLION slap under ₹4,283 CR on 'forty-three'",
+     "typed": "= ₹43 BILLION (tag) · 1 CRORE = 10 MILLION",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "So who pays?",
+     "spoken": "So who pays?",
+     "hero": "whip down the board to the money-flow diagram: its title WHERE THE MONEY COMES FROM and a dashed gold box with a big ? land on 'who'",
+     "typed": "WHERE THE MONEY COMES FROM · ? (dashed box)",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T02_traders",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Traders: up to ₹20 on every intraday, futures or options order.",
+     "spoken": "Traders: up to twenty rupees on every intraday, futures or options order.",
+     "hero": "the TRADERS box replaces the ? on 'Traders'; MAX ₹20 PER ORDER on 'twenty'; three gold order chips drop into the river lane on 'intraday', 'futures', 'options'",
+     "typed": "TRADERS · INTRADAY · FUTURES · OPTIONS · MAX ₹20 · PER ORDER · INTRADAY ≤ ₹20 · FUTURES ≤ ₹20 · OPTIONS ₹20 FLAT (chips) · ZERODHA CHARGES PAGE · CHECKED NOV 22, 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "That brokerage brought in about ₹27 billion.",
+     "spoken": "That brokerage brought in about twenty-seven billion rupees.",
+     "hero": "a gold river pours down from TRADERS (sweeping the chips along) into the ZERODHA box; ₹?,??? CR resolves to ₹2,738 CR on 'twenty-seven'",
+     "typed": "BROKERAGE INCOME · ₹2,738 CR · ≈ ₹27 BILLION · ZERODHA · YEAR TO MARCH 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "Almost as big: interest income, about ₹23 billion.",
+     "spoken": "Almost as big: interest income, about twenty-three billion.",
+     "hero": "pull back: a green river (same scale) pours in beside it from a ₹ coin; ₹2,269 CR lands on 'twenty-three'",
+     "typed": "INTEREST INCOME · ₹2,269 CR · ≈ ₹23 BILLION · RIVER WIDTHS TO SCALE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_loans",
+   "lines": [
+    {
+     "id": 7,
+     "text": "It also lends traders money to buy shares.",
+     "spoken": "It also lends traders money to buy shares.",
+     "hero": "down past the ZERODHA box: a LENDS pipe runs down to a MARGIN LOANS box on 'lends'",
+     "typed": "MARGIN LOANS · LENT TO TRADERS TO BUY SHARES · LENDS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "Those margin loans bring in about a tenth of its revenue.",
+     "spoken": "Those margin loans bring in about a tenth of its revenue.",
+     "hero": "money flows back up into ZERODHA on 'bring'; ≈10% lands on 'tenth' and a tenth of an ALL REVENUE bar lifts out in gold",
+     "typed": "≈10% · OF REVENUE · ALL REVENUE · ZERODHA, AUG 26, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_catch",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The catch? India's market regulator, SEBI, looked at that same year.",
+     "spoken": "The catch? India's market regulator, Sebi, looked at that same year.",
+     "hero": "whip right (a red string runs from TRADERS): THE CATCH tag on 'catch' over a field of 1,000 grey dots; SEBI STUDY on 'Sebi'",
+     "typed": "THE CATCH (tag) · SEBI STUDY · INDIVIDUAL F&O TRADERS · FY2025-26 · EACH DOT = 0.1% OF TRADERS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "Nearly nine in ten individual futures and options traders lost money.",
+     "spoken": "Nearly nine in ten individual futures and options traders lost money.",
+     "hero": "the dots turn red, 877 of 1,000; 87.7% lands on 'nine'; LOST MONEY on 'lost'",
+     "typed": "87.7% · LOST MONEY · SEBI STUDY, AUG 2026 · FY2025-26",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_cost",
+   "lines": [
+    {
+     "id": 11,
+     "text": "And ₹0 brokerage is not ₹0 cost: small charges and taxes still apply.",
+     "spoken": "And zero brokerage is not zero cost: small charges and taxes still apply.",
+     "hero": "up the right column to an investor's charges card (typeset summary): BROKERAGE ₹0 on 'zero'; a red NOT FREE stamp on 'not'; the DP charge, account fee and taxes rows write on",
+     "typed": "WHAT AN INVESTOR STILL PAYS · ZERODHA CHARGES · BUY & HOLD · SUMMARY TYPESET FOR THIS FILM · BROKERAGE ₹0 · DP CHARGE, PER STOCK SOLD ₹15.34 · ACCOUNT FEE, A YEAR* ₹300 + GST · TAXES: STT, STAMP DUTY APPLY · NOT FREE (stamp) · *MOST DEMAT ACCOUNTS · ZERODHA CHARGES PAGE, CHECKED NOV 22, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So investing can cost very little.",
+     "spoken": "So investing can cost very little.",
+     "hero": "up to the Dalal Street photo: an INVESTING tag, then CHEAP lands on 'little'",
+     "typed": "DALAL STREET, MUMBAI · INVESTING (tag) · CHEAP",
+     "gap_after": 0.3
+    },
+    {
+     "id": 13,
+     "text": "Most of the bill is paid by people who trade a lot, while…",
+     "spoken": "Most of the bill is paid by people who trade a lot, while",
+     "hero": "a TRADING tag, PAYS MOST lands on 'bill', a gold underline on 'trade'; then the pull-back to the whole board under the question again (loops into line 1)",
+     "typed": "TRADING (tag) · PAYS MOST · HOW DOES ZERODHA MAKE MONEY? · TRADERS' ORDERS · INTEREST · MARGIN LOANS",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 030_zerodha (owner order 15 Dec 2026: no new research). Every number, date and source is copied from pipeline/specs/030_zerodha.py; nothing was added. The arithmetic is re-checked with asserts in films/091_zerodha/facts.py (run 2026-12-19).",
+  "OLD SPEC SOURCE COMMENTS (copied verbatim): # Zerodha FY2025-26 (year to Mar 31, 2026), from Zerodha's blog post \"16 years of Zerodha: Fresh enthusiasm\" / # (Nithin Kamath, zerodha.com/z-connect, Aug 26, 2026; figures are in charts there), as reported by Inc42 / # (Aug 26, 2026, net profit corrected Aug 28, 2026) and Lapaas Voice (Aug 26, 2026): / # net profit ₹4,283 crore (FY25 ₹4,231 crore); brokerage income ₹2,738 crore; interest income ₹2,269 crore. / # IANS (Aug 27, 2026) quoting the same post: profit \"approximately Rs 4,300 crore\". / # Same Zerodha blog post (text): \"MTF [margin trading facility] currently makes up ~10% of our revenue.\" / # Zerodha charges page (zerodha.com/charges, checked 2026-11-22): equity delivery ₹0 brokerage; equity intraday / # and futures \"0.03% or Rs. 20/executed order whichever is lower\"; options \"Flat Rs. 20 per executed order\". / # Same charges page: delivery investors still pay a DP charge of \"Rs. 15.34 per scrip ... irrespective of quantity\" / # on every sell, and an account maintenance charge (AMC) of Rs. 300 + GST a year on non-BSDA demat accounts. / # STT (0.1% each side on delivery) and stamp duty also apply. So brokerage is zero, but investing isn't free. / # SEBI, \"Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26)\", Aug 2026: / # \"The share of loss-making individuals declined 3.2 percentage points, to 87.7% in FY26\".",
+  "OLD SPEC ASSERTS (copied verbatim): assert round(bn(PROFIT_FY26)) == 43                          # \"about forty-three billion rupees\" / assert round(bn(BROKERAGE_FY26)) == 27                       # \"about twenty-seven billion\" / assert round(bn(INTEREST_FY26)) == 23                        # \"about twenty-three billion\" / assert INTEREST_FY26 / BROKERAGE_FY26 > 0.8                  # \"almost as big\" / assert abs(MTF_SHARE - 1 / 10) < 1e-9                        # \"about a tenth of its revenue\" / assert 0.85 < FO_LOSERS_FY26 < 0.9                           # \"nearly nine in ten\" / assert DELIVERY_FEE == 0 and MAX_ORDER_FEE == 20             # \"zero brokerage\" / \"up to twenty rupees an order\" / assert DP_CHARGE_PER_SELL > 0 and AMC_PER_YEAR > 0           # \"just small fixed charges\" (description gives the amounts)",
+  {
+   "fact": "Zerodha charges ₹0 brokerage on equity delivery (buying shares to hold)",
+   "source": "Zerodha charges page (zerodha.com/charges), checked 2026-11-22 (old spec)",
+   "check": "DELIVERY_FEE == 0"
+  },
+  {
+   "fact": "Net profit ₹4,283 crore in FY2025-26 (year to March 31, 2026) = about ₹43 billion",
+   "source": "Zerodha blog '16 years of Zerodha: Fresh enthusiasm' (Nithin Kamath, Aug 26, 2026) as reported by Inc42 (Aug 26, 2026; net profit corrected Aug 28, 2026) and Lapaas Voice (Aug 26, 2026); IANS (Aug 27, 2026): 'approximately Rs 4,300 crore' (old spec)",
+   "check": "round(4283e7 / 1e9) == 43"
+  },
+  {
+   "fact": "Traders pay up to ₹20 an order: intraday and futures '0.03% or Rs. 20/executed order whichever is lower'; options 'Flat Rs. 20 per executed order'",
+   "source": "Zerodha charges page, checked 2026-11-22 (old spec)",
+   "check": "MAX_ORDER_FEE == 20"
+  },
+  {
+   "fact": "Brokerage income ₹2,738 crore in FY2025-26 = about ₹27 billion",
+   "source": "same Zerodha post as reported by Inc42 / Lapaas Voice, Aug 26, 2026 (old spec)",
+   "check": "round(2738e7 / 1e9) == 27"
+  },
+  {
+   "fact": "Interest income ₹2,269 crore in FY2025-26 = about ₹23 billion, 'almost as big' as brokerage",
+   "source": "same (old spec)",
+   "check": "round(2269e7 / 1e9) == 23; 2269 / 2738 = 0.83 > 0.8; the two rivers are drawn to one scale (0.83 : 1)"
+  },
+  {
+   "fact": "Margin trading facility (margin loans to traders) is about 10% of revenue",
+   "source": "same Zerodha post (text): 'MTF [margin trading facility] currently makes up ~10% of our revenue.' (old spec)",
+   "check": "MTF_SHARE == 0.10; no rupee amount is shown for it (the old spec has none)"
+  },
+  {
+   "fact": "87.7% of individual F&O traders lost money in FY2025-26 ('nearly nine in ten')",
+   "source": "SEBI, 'Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26)', Aug 2026: 'The share of loss-making individuals declined 3.2 percentage points, to 87.7% in FY26' (old spec)",
+   "check": "0.85 < 0.877 < 0.9; dot field 877 red of 1,000"
+  },
+  {
+   "fact": "Zero brokerage is not zero cost: DP charge ₹15.34 per scrip on every sell; AMC ₹300 + GST a year on non-BSDA demat accounts; STT (0.1% each side on delivery) and stamp duty",
+   "source": "Zerodha charges page, checked 2026-11-22 (old spec)",
+   "check": "DP_CHARGE_PER_SELL == 15.34, AMC_PER_YEAR == 300"
+  },
+  "Loop line: line 13 ends on 'while' so the Short flows back into line 1 ('...people who trade a lot, while Zerodha charges zero brokerage when you buy shares to keep'); no claim is added.",
+  "Spoken 'Sebi' = SEBI (Securities and Exchange Board of India), said as a word the way it is said in India; captions and screen keep 'SEBI'."
+ ]
+}

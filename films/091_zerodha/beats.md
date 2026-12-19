@@ -1,0 +1,21 @@
+# How Zerodha Makes Money With ₹0 Brokerage: beat table
+
+13 lines, 0:42.5 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 2.6s | Zerodha charges ₹0 brokerage when you buy shares to keep. | frame 0: the question in huge type over the BSE building photo, ₹0 BROKERAGE and ₹4,283 CR PROFIT already on screen; a gold ring lands on ₹0 on 'zero' | HOW DOES ZERODHA MAKE MONEY? · ₹0 · BROKERAGE · TO BUY & HOLD SHARES · ₹4,283 CR · PROFIT · YEAR TO MARCH 2026 · ZERODHA, AUG 26, 2026 · AS REPORTED BY INC42 |
+| 2 | 0:03.2 | 3.3s | Yet last financial year, it made about ₹43 billion in profit. | push in on the profit: a gold ring and the tag = ₹43 BILLION slap under ₹4,283 CR on 'forty-three' | = ₹43 BILLION (tag) · 1 CRORE = 10 MILLION |
+| 3 | 0:06.8 | 0.8s | So who pays? | whip down the board to the money-flow diagram: its title WHERE THE MONEY COMES FROM and a dashed gold box with a big ? land on 'who' | WHERE THE MONEY COMES FROM · ? (dashed box) |
+| 4 | 0:07.9 | 4.2s | Traders: up to ₹20 on every intraday, futures or options order. | the TRADERS box replaces the ? on 'Traders'; MAX ₹20 PER ORDER on 'twenty'; three gold order chips drop into the river lane on 'intraday', 'futures', 'options' | TRADERS · INTRADAY · FUTURES · OPTIONS · MAX ₹20 · PER ORDER · INTRADAY ≤ ₹20 · FUTURES ≤ ₹20 · OPTIONS ₹20 FLAT (chips) · ZERODHA CHARGES PAGE · CHECKED NOV 22, 2026 |
+| 5 | 0:12.4 | 2.8s | That brokerage brought in about ₹27 billion. | a gold river pours down from TRADERS (sweeping the chips along) into the ZERODHA box; ₹?,??? CR resolves to ₹2,738 CR on 'twenty-seven' | BROKERAGE INCOME · ₹2,738 CR · ≈ ₹27 BILLION · ZERODHA · YEAR TO MARCH 2026 |
+| 6 | 0:15.5 | 2.9s | Almost as big: interest income, about ₹23 billion. | pull back: a green river (same scale) pours in beside it from a ₹ coin; ₹2,269 CR lands on 'twenty-three' | INTEREST INCOME · ₹2,269 CR · ≈ ₹23 BILLION · RIVER WIDTHS TO SCALE |
+| 7 | 0:18.8 | 2.0s | It also lends traders money to buy shares. | down past the ZERODHA box: a LENDS pipe runs down to a MARGIN LOANS box on 'lends' | MARGIN LOANS · LENT TO TRADERS TO BUY SHARES · LENDS |
+| 8 | 0:21.2 | 2.5s | Those margin loans bring in about a tenth of its revenue. | money flows back up into ZERODHA on 'bring'; ≈10% lands on 'tenth' and a tenth of an ALL REVENUE bar lifts out in gold | ≈10% · OF REVENUE · ALL REVENUE · ZERODHA, AUG 26, 2026 |
+| 9 | 0:24.0 | 3.5s | The catch? India's market regulator, SEBI, looked at that same year. | whip right (a red string runs from TRADERS): THE CATCH tag on 'catch' over a field of 1,000 grey dots; SEBI STUDY on 'Sebi' | THE CATCH (tag) · SEBI STUDY · INDIVIDUAL F&O TRADERS · FY2025-26 · EACH DOT = 0.1% OF TRADERS |
+| 10 | 0:27.9 | 3.6s | Nearly nine in ten individual futures and options traders lost money. | the dots turn red, 877 of 1,000; 87.7% lands on 'nine'; LOST MONEY on 'lost' | 87.7% · LOST MONEY · SEBI STUDY, AUG 2026 · FY2025-26 |
+| 11 | 0:31.8 | 4.1s | And ₹0 brokerage is not ₹0 cost: small charges and taxes still apply. | up the right column to an investor's charges card (typeset summary): BROKERAGE ₹0 on 'zero'; a red NOT FREE stamp on 'not'; the DP charge, account fee and taxes rows write on | WHAT AN INVESTOR STILL PAYS · ZERODHA CHARGES · BUY & HOLD · SUMMARY TYPESET FOR THIS FILM · BROKERAGE ₹0 · DP CHARGE, PER STOCK SOLD ₹15.34 · ACCOUNT FEE, A YEAR* ₹300 + GST · TAXES: STT, STAMP DUTY APPLY · NOT FREE (stamp) · *MOST DEMAT ACCOUNTS · ZERODHA CHARGES PAGE, CHECKED NOV 22, 2026 |
+| 12 | 0:36.3 | 2.2s | So investing can cost very little. | up to the Dalal Street photo: an INVESTING tag, then CHEAP lands on 'little' | DALAL STREET, MUMBAI · INVESTING (tag) · CHEAP |
+| 13 | 0:38.8 | 2.5s | Most of the bill is paid by people who trade a lot, while… | a TRADING tag, PAYS MOST lands on 'bill', a gold underline on 'trade'; then the pull-back to the whole board under the question again (loops into line 1) | TRADING (tag) · PAYS MOST · HOW DOES ZERODHA MAKE MONEY? · TRADERS' ORDERS · INTEREST · MARGIN LOANS |

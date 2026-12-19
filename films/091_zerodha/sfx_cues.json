@@ -1,0 +1,247 @@
+{
+ "duration": 42.524,
+ "cues": [
+  {
+   "type": "impact",
+   "t": 0.04,
+   "gain": 0.4
+  },
+  {
+   "type": "pencil",
+   "t": 0.06,
+   "gain": 0.6,
+   "dur": 0.5
+  },
+  {
+   "type": "pencil",
+   "t": 0.24,
+   "gain": 0.6,
+   "dur": 0.42
+  },
+  {
+   "type": "slide",
+   "t": 4.76,
+   "gain": 0.3
+  },
+  {
+   "type": "boom",
+   "t": 4.82,
+   "gain": 0.45
+  },
+  {
+   "type": "pencil",
+   "t": 4.85,
+   "gain": 0.6,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 6.367,
+   "gain": 0.65
+  },
+  {
+   "type": "pencil",
+   "t": 6.92,
+   "gain": 0.4,
+   "dur": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 7.839,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "t": 9.78,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "t": 10.659,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "t": 11.22,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "t": 12.332,
+   "gain": 0.4
+  },
+  {
+   "type": "impact",
+   "t": 13.595,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 13.646,
+   "gain": 0.7
+  },
+  {
+   "type": "shimmer",
+   "t": 15.91,
+   "gain": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 16.01,
+   "gain": 0.4
+  },
+  {
+   "type": "impact",
+   "t": 17.36,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "t": 18.433,
+   "gain": 0.55
+  },
+  {
+   "type": "pop",
+   "t": 18.817,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "t": 18.917,
+   "gain": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 21.76,
+   "gain": 0.35
+  },
+  {
+   "type": "impact",
+   "t": 22.54,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 22.56,
+   "gain": 0.7
+  },
+  {
+   "type": "riser",
+   "t": 23.118,
+   "gain": 0.28,
+   "dur": 0.85
+  },
+  {
+   "type": "whoosh",
+   "t": 23.533,
+   "gain": 0.65
+  },
+  {
+   "type": "slide",
+   "t": 23.768,
+   "gain": 0.5
+  },
+  {
+   "type": "slide",
+   "t": 24.073,
+   "gain": 0.3
+  },
+  {
+   "type": "shimmer",
+   "t": 24.323,
+   "gain": 0.4
+  },
+  {
+   "type": "ticks",
+   "t": 27.97,
+   "gain": 0.5
+  },
+  {
+   "type": "impact",
+   "t": 27.99,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 31.367,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 31.74,
+   "gain": 0.7
+  },
+  {
+   "type": "tick",
+   "t": 31.895,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 32.91,
+   "gain": 1.0
+  },
+  {
+   "type": "tick",
+   "t": 34.145,
+   "gain": 0.5
+  },
+  {
+   "type": "tick",
+   "t": 34.395,
+   "gain": 0.5
+  },
+  {
+   "type": "tick",
+   "t": 34.69,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 35.767,
+   "gain": 0.74
+  },
+  {
+   "type": "pop",
+   "t": 35.856,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 36.206,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 36.43,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 38.73,
+   "gain": 0.3
+  },
+  {
+   "type": "pencil",
+   "t": 40.06,
+   "gain": 0.6,
+   "dur": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 40.1,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 40.5,
+   "gain": 0.3
+  }
+ ],
+ "room_tone": [
+  [
+   0,
+   42.524
+  ]
+ ]
+}

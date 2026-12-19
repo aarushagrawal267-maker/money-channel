@@ -1,0 +1,45 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Bombay Stock Exchange tower on Dalal Street, Mumbai, with its red BSE ticker sign (India's stock market; not Zerodha)",
+   "kind": "photo",
+   "file": "P01_bse_building_mumbai.jpg",
+   "asset": "bse_building_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134853158",
+   "license_ok": true,
+   "crop": [
+    0.06,
+    0.03,
+    0.94,
+    0.84
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Dalal Street, Mumbai: the street of India's stock exchange (distant passers-by, no one identifiable)",
+   "kind": "photo",
+   "file": "P02_dalal_street_mumbai.jpg",
+   "asset": "dalal_street_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.92
+   ]
+  }
+ ],
+ "recreations": [
+  "Charges card (D): a summary card drawn in code, labelled on screen 'SUMMARY TYPESET FOR THIS FILM'. It is not a copy of any Zerodha page or document; its rows are the old spec's figures from the Zerodha charges page (checked Nov 22, 2026): BROKERAGE ₹0, DP CHARGE PER STOCK SOLD ₹15.34, ACCOUNT FEE A YEAR ₹300 + GST (most demat accounts), TAXES: STT, STAMP DUTY.",
+  "Order chips (INTRADAY ≤ ₹20, FUTURES ≤ ₹20, OPTIONS ₹20 FLAT), the TRADERS / ZERODHA / MARGIN LOANS boxes, the gold and green rivers (widths to scale: ₹2,738 cr and ₹2,269 cr) and the 1,000-dot field (877 red = 87.7%) are diagrams drawn in code, not records. No Zerodha logo or branding is used; the name is set in type."
+ ]
+}
