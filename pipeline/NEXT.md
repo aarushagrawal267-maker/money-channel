@@ -54,3 +54,12 @@
   installs it; `tools/chatterbox_film.py` checks every line with Whisper). The 10 films not yet public were
   re-voiced, re-rendered and swapped into their slots (old copies deleted). 077, 078, L018 (already public) keep
   the old Kokoro voice. Short re-voice + render takes ~12-14 min, a 6-min long film ~95 min.
+
+- 19 Dec, ~17:40 IST: stock ran out on the 19th, production resumed (owner order: "after the stock gets over, make
+  new videos"). Made, reviewed, uploaded and scheduled (natural Chatterbox voice): 088 Tata Nano Sun 06:30, 090 real
+  hourly wage Sun 18:30, 089 news BoJ Sun 22:30, 091 Zerodha Mon 06:30, 092 lifestyle inflation Mon 18:30, 093 Rule of
+  72 Mon 22:30, L020 index funds Mon 23:30 (6:47, blueprint running track, 4 stages). Next: Tuesday Shorts 094
+  dividends vs buybacks (old 050, running) 06:30, 095 Kodak (old 042) 18:30, 096 minimum payment trap US (old 014)
+  22:30; then Wed 23 Dec 23:30 long `L021_apple_1997` (old L014, case study; staged like L020), then Wed/Thu Shorts
+  (049 Amul for an India slot; keep India stories ~1 in 5), Fri long L002 compounding.
+  Lessons: a Short agent takes ~35 min; a long film ~5 h over 4 stages; one heavy agent at a time.
