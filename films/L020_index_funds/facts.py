@@ -154,6 +154,18 @@ assert round(INDEX_SHARE_2025 * 100) == 52 and round(INDEX_SHARE_2010 * 100) == 
 SCORECARD_TITLE = ("S&P DOW JONES INDICES", "U.S. PERSISTENCE SCORECARD", "YEAR-END 2025")   # ch5 A cover (title only)
 assert SRC_PERSIST.endswith("YEAR-END 2025")
 
+# stage 4 (chapter 6 and the finale): on-screen forms of figures above (arithmetic only; no new data)
+TOP10_YEARS = (1990, 2015)                             # RBC: "between 1990 and 2015" (spoken "from the early 1990s to the mid-2010s")
+assert f"{TOP10_2025 * 100:.1f}" == "40.7" and round(TOP10_2025 * 100) == 41      # "about forty-one percent"
+TOP10_RANGE_LABEL = f"{TOP10_RANGE[0] * 100:.0f}–{TOP10_RANGE[1] * 100:.0f}%"
+assert TOP10_RANGE_LABEL == "18–23%" and TOP10_2025 > TOP10_RANGE[1]               # a record, above the old range
+TOP10_LABEL = "YEAR-END 2025"
+assert BET_INDEX_2008 == -37.0 and BET_START == 2008   # ch6 C: "the bet's first year" = 2008, the S&P index fund
+assert round(100 * FEE_INDEX, 2) == 0.05               # ch6 D, E: "minus a small fee" (the 2025 average index fee)
+assert round(LC_UNDER_2025 * 100) == 79 and round(LC_UNDER["20 yrs"], 1) == 92.6     # ch6 F, the finale
+assert round(under20 * 100) == 93 and 100 - round(under20 * 100) == 7                 # finale: 93 behind the pacer, 7 ahead
+assert f"{P0:,.0f}" == "100,000" and f"{END_INDEX:,.0f}" == "750,626"                # ch6 F: low costs + time (ch3's illustration)
+
 if __name__ == "__main__":
     print(f"20y under {under20:.2%} | fee gap ${FEE_GAP:,.0f} (index ${END_INDEX:,.0f}, active ${END_ACTIVE:,.0f}) "
           f"| bet avg final {avg_final:.1f}% avg annual {avg_annual:.2f}% | raised {FIRST_INDEX_RAISED / FIRST_INDEX_TARGET:.1%} of goal")

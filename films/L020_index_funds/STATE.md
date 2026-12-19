@@ -2,8 +2,11 @@
 
 Long cinematic film, 1920x1080, **6:46.4 (406.37 s)**, 91 lines, 6 takes. "Why 93% of Fund Managers Lose to a Simple Index Fund".
 Airs Monday 21 Dec 2026, 23:30 IST. Remake of `L003_index_funds` (owner order: no new research; only the old spec's
-facts). Built in stages by several agents (stages 1, 2 and 3: 19 Dec 2026). **STATE: STAGE 3 DONE** (script, voice, board
-plan, scaffolding, chapters 1-5; the ch3 push-in fix). Chapter 6 and the finale are placeholders. Nothing is uploaded, committed or pushed.
+facts). Built in stages by several agents (stages 1-4: 19 Dec 2026). **STATE: FINISHED (stage 4).** All six chapters and the
+finale are built; the full film is rendered and reviewed: `out/final_captions.mp4` (1920x1080, burned captions), `out/final.mp4`
+(no captions), `out/captions.srt`, `credits.md`, `out/contact_sheet_final.jpg`; pipeline spec `pipeline/specs/L020_index_funds.json`,
+`output/L020_index_funds.mp4`, thumbnail `output/L020_index_funds_thumb.png` and `output/L020_index_funds_chapters.txt` (from
+`tools/film_spec.py`). Nothing is uploaded, scheduled, committed or pushed (the owner's pipeline / the parent session does that).
 
 Models for structure and quality: `films/L019_costco/` and `films/L018_airlines/` (both finished; their STATE.md files
 hold more tricks). This film must NOT look like them: L018 is `night` (navy + gold, a route map of gates), L019 is
@@ -184,6 +187,118 @@ ONE green accent, a six-lane running track seen from above**; the index fund is 
 - `PieCut` draws a full circle once swept (no seam at 12 o'clock); the wedge angles are degrees from 3 o'clock, clockwise.
 - `LuckRace` dice alternate above / below the dot so neighbours' dice do not stack.
 
+## Done (final stage, stage 4): chapter 6, the finale, the continuity and sound passes, the render
+
+**Chapter 6 THE HONEST CATCH** (`chapters/ch06.py`, lane 6, right -> left, lines 75-89, 5:21.0-6:30.1). Stations A-D are the
+four catches, each under a white warning sign (`Caution`, a triangle numbered 1-4, lands during the move in) with its title on
+the narrator's word; E-F are the four principles on one white card.
+- A k0, 75-76, CATCH 1 BUYS EVERYTHING (on "buys"): the list again (`ListSheet` THE S&P 500, 36 grey rows) ticked green row by
+  row on "everything"; three paper price tags `$$$` (`PriceTag`) drop on strings from rows on "including", the middle one swells
+  1.6 x on "overpriced"; BARGAIN? on "asks", struck in white pen on "bargain", NOT ASKED; on "buys" a green-ink tick lands on
+  the swollen tag and BOUGHT ANYWAY (green). P06 (the NYSE facade, NYSE, NEW YORK (PHOTO)) top right. Note: THE LIST AND ITS
+  PRICE TAGS: ILLUSTRATION.
+- B k1, 77-79, CATCH 2 TOP-HEAVY: one bar = the whole S&P 500 (dashed outline first, ONE BAR = THE WHOLE S&P 500), 60 slices
+  (`SliceBar(slots=True)`: the first ten are EXACTLY 40.7 % of the bar; other sizes made up) pop in on "slices" (BIGGER
+  COMPANY, BIGGER SLICE); the ten lift white on "top-heavy"; a white bracket over them on "ten", TOP 10 COMPANIES,
+  YEAR-END 2025, `40.7%` lands on "forty-one", tag A RECORD; line 79: a ruler 0-50-100 % on the same scale, a dashed white
+  guide from the top-10 edge (2025) and a dashed band at 18-23 % (1990-2015 on "tens"), `18–23%` lands on "twenty-three".
+  Note: RBC WEALTH MANAGEMENT, JAN 22, 2026 · TOP-10 SHARE TO SCALE, SLICE SIZES ILLUSTRATIVE.
+- C k2, 80-81, CATCH 3 THE FULL CRASH (on "crashes"): a green bar AN S&P 500 INDEX FUND with the green pacer on top
+  (`DropBar`); 2008 and tag YEAR 1 OF THE BET on "bet's first"; on "minus" its top 37 % (to scale) breaks into a dashed
+  outline and the fill and the pacer fall (a `drop` cue and a small shake), `−37%` lands on "thirty-seven", THE WHOLE DROP;
+  line 81: an empty dashed ring with a grey "?" on "manager", NO ONE STEPS IN, THE FUND HOLDS ITS LIST, UP OR DOWN. Notes:
+  S&P 500 INDEX FUND, 2008 · BERKSHIRE HATHAWAY 2017 SHAREHOLDER LETTER · DROP TO SCALE; `F.DISCLAIMER`.
+- D k3, 82-84, CATCH 4 NEVER AHEAD (on "never"): a photo-finish strip (`PhotoFinish`, dark frame, time marks): THE INDEX FUND
+  (the green dot) runs in on "index fund" and stops a hair short of the white line (tag THE MARKET) on "market"; MARKET RETURN
+  on "return", `− 0.05% FEE` (green) on "minus", the gap hatched on "fee" (0.05%: ICI, 2025 AVERAGE · GAP NOT TO SCALE).
+  Lines 83-84: a grid of 6 funds x 5 years (`YearGrid`, ONE ROW = ONE FUND · ILLUSTRATION, WHITE = AHEAD OF THE INDEX THAT
+  YEAR): eight scattered cells light on "beat", two whole rows on "few", ringed on "years" + WINNERS EXIST; a curtain with a
+  "?" per row slides over it on "spotting", tag IN ADVANCE? on "before", EASY IN / HINDSIGHT on "after".
+- E k4, 85-87: the PRINCIPLES card (`PlanCard`: four numbered rings with dashed empty rows) lies on the board before the
+  line; WHICH FUND? in a dashed box, struck on "Not", NO TIPS · NO FUND NAMES; the card's title lands on "Principles". Row 1
+  COSTS on "costs" (ring fills green, green tick): FEES A YEAR / `F.FEE_LABEL`, ACTIVE FUNDS hatched bar and INDEX FUNDS green
+  bar on one scale, `0.64%` / `0.05%`; a white $ coin on "dollar" ($1 IN FEES) with a dashed green arrow COMPOUNDING, struck
+  on "stops" (note `F.SRC_ICI_FEES`). Row 2 DIVERSIFY on "diversify": THE S&P 500 / ~500 COMPANIES · WEIGHTED BY SIZE, the
+  slice bar again (top ten lift white on "top-heavy"), TOP 10: 40.7% / YEAR-END 2025, a white pen ring round the ten on
+  "less" and 10 OF ~500 COMPANIES.
+- F k5, 88-89: the card SLIDES with the camera from E to F (`Shift`, ease in-out, from E's last key E(87) - 0.2 to F's first
+  key L(88) + 0.45), so it stays in frame through the move. Row 3 LONG TERM on "long": TRAILED THE S&P 500 / LARGE-CAP US STOCK
+  FUNDS, two white bars on one 0-100 % scale (dashed ghosts to 100 %): IN 2025 ALONE `79%` on "four", OVER 20 YEARS `92.6%` on
+  "nine" (note: S&P DJI SPIVA U.S. SCORECARDS: YEAR-END 2025 (2025) AND MID-YEAR 2026 (`F.L20Y`)). Row 4 BORING IS SMART on
+  "boring": the green pacer runs a dashed line at AN EVEN PACE (callback to ch1 F); then LOW COSTS (green) on "Low", + TIME on
+  "time", and chapter 3's green line ($100,000 at a 0.05 % fee, 7 % a year assumed, 30 years: `F.grow`) draws on "do the heavy
+  lifting" to `$750,626` (ILLUSTRATION, `F.DISCLAIMER`).
+- Keys: first `L(75) + 0.5` on A, last `E(89) + 0.1` on F (zoom 1.05 x). Checked: `out/contact_ch06.jpg` (a still per line + 16
+  in-between moments, final code), `out/strips_ch06.jpg` (the turn in from ch5, A->B ... E->F with the card sliding, the
+  pull-back), a 720p draft with voice of 318.8-406.4 s and 28 frames pulled from it at the hit words (`out/draft_ch06_frames.jpg`:
+  every hit lands on its word). After the draft one change: line 89's first 2.5 s had a bare right half, so the even-pace pacer
+  was added. Scratch checks (stage-3 tools, copied to `scratchpad/L020s4/`): no type cut by the frame edge or sitting low
+  (`edgecheck.py`), no note shrunk under 84 (`small.py`), rule 4 clean (only the name "S&P 500" matches the spoken text).
+
+**Finale** (`chapters/finale.py`, lines 90-91, 6:30.5-6:36.9, then the 9.5 s hold to 6:46.4). One zoom about a fixed screen
+point from F (the card) to the whole stadium plan, 390.17 -> 391.62 s (7 keys, smoothstep in log zoom; the roll eases to 0),
+then a held frame drifting 0.3 % with a 1.2 % push (`film.fade_out` = 0.7). The track brightens (`ctx.track.lift_t`, lift
+2.1); a `Shade` (strength 0.5) over each lane's station row steps the chapters back so the race reads. The payoff is the
+hook's race at stadium scale (`FinalField`): 100 runner dots wait in short queues behind START in the free strips of all six
+lanes (between the stations and the lane lines), start on "professionals" (390.77) and finish on "jobs" (393.0): the green pacer (a line
+across every lane, a dot in front of the stand) stands ON the FINISH line, 93 dots behind it (they turn grey), 7 just past it.
+The labels are sized as a share of the final frame: WHY THE PROS LOSE: above the board on "lose", `92.6%` OF LARGE-CAP US FUNDS
+TRAILED THE S&P 500 in the stand as the field finishes (impact 0.45), a white tag COSTS, EVERY YEAR on "costs"; under the
+board the key ONE DOT = ONE FUND IN 100 · ILLUSTRATION · S&P DJI SPIVA, 20 YEARS TO JUNE 30, 2026 (all z 96, above the
+shades and the caption mask). Rule 4: "WHY THE PROS LOSE" and "COSTS, EVERY YEAR" repeat no 3 spoken words.
+- **End-screen area**: the final frame puts the board at 3.5 %-55.5 % across and 14 %-69 % down; from 391.62 s to the last frame
+  the RIGHT 40 % is blank blueprint (checked on the final render, see below). The pull-back (390.2-391.6) sweeps the board
+  through it, as planned.
+- Checked: `out/contact_ch07.jpg` (the pull-back and the hold, final code), the draft frames, the final render (in the last
+  0.4 s of the zoom the key under the board fades in riding the zoom just above the captions; it settles by 391.5 s: fine).
+  `out/contact_custom.jpg` now holds line 89's even-pace pacer (385.6-388.4 s).
+
+**Continuity pass**: `out/contact_boundaries.jpg` = 8 frames over the 3 s around every chapter boundary (62.1-65.1,
+120.1-123.1, 192.4-195.4, 256.1-259.1, 318.8-321.8, 389.6-392.6): every lane sign (2 TWO WAYS TO RUN ... 6 THE HONEST CATCH)
+reads during its turn, nothing of one chapter shows in another (only the arriving chapter's own first photo peeks in beside
+its sign, on its own lane), the pull-back's wide shot has nothing colliding. No bug was found in chapters 1-5; their code is
+unchanged. (`items.PickSheet.cues` was changed for the sound pass only, see below.)
+
+**Sound pass**: 262 cues (boom 1, drop 1, impact 45, marker 7, pencil 35, pop 42, riser 6, shimmer 4, slide 37, snip 2,
+stamp 7, tick 2, ticks 8, whoosh 65); per chapter 0.48-0.77 cues/s, the finale 0.31/s. The film's ONE boom (gain 0.5) is on
+chapter 5's "Zero." (274.73 s, 0 of 164), under its own impact; quiet `riser`s (gain 0.25, 1.3 s) lead into lanes 2-6 and a
+soft one under ch6 F's green line (all in `finale.py` / `ch06.py`). Bursts thinned: ch2 C's four pen rings made four pencil
+cues in 0.8 s (the film's densest second, 5 cues) -> `PickSheet` now makes one pencil per cluster of rings; ch6's warning
+signs are silent (they land with the move's whoosh); the DropBar has only its `drop`; of the three price tags only the
+swelling one sounds (its drop and its swell). Densest second now: 4 cues (76.7 s).
+
+**Render** (`tools/film_build.sh films/L020_index_funds final`, detached, log `out/final_build.log`): 262 cues -> `audio/sfx.wav`;
+mix -16.40 LUFS -> -15.0 (`audio/mix.m4a`); `out/final.mp4` 12191 frames, 1920x1080, in 1876 s (31 min on 3 workers);
+`out/final_captions.mp4` (highlighter captions) in 775 s; `out/captions.srt` 195 cues; `credits.md` 7 images, all free.
+Final length **406.33 s (6:46.3)**. Checked: `out/contact_sheet_final.jpg` (24 frames spread over the whole captioned film,
+frame 0 included), `out/final_turns_end.jpg` (each chapter turn and arrival, and 10 frames of the last 16 s), two full-size
+frames (ch6 B, the end screen) and the burned captions around lines 77-78 and 84-86: captions stay in their band, one line,
+grouped sensibly ("MADE THE S&P 500 TOP-HEAVY."), and never sit on a figure; nothing to fix after the render. (The separate
+`captions.srt` wraps "S&P / 500" across two cues in line 77: the shared caption tool's wrapping, harmless.) **End screen:**
+the right 40 % of `out/final.mp4` above the caption band was compared once a second from 391.6 s to the end: mean
+luminance constant at 43.8, differences only film grain (max 42/255), so no object enters it.
+**Thumbnail**: `meta.json` `thumb_t` = 4.6 (the hook at the moment the field has stopped: the bright dots bunched behind the
+green pacer line, a few ahead, 92.6% beside them, the question above; at the default 1.6 s the dots are a mid-run blur).
+**Pipeline**: `python3 tools/film_spec.py films/L020_index_funds` -> `pipeline/specs/L020_index_funds.json`,
+`output/L020_index_funds.mp4` (589 MB, re-encoded crf 21: the captioned master is 994 MB), `output/L020_index_funds_thumb.png`
+(1440x810: `film_thumb.py` scales it to stay under 2 MB),
+`output/L020_index_funds_chapters.txt` (first chapter 0:00, the shortest 13 s; title 52 characters).
+Disk: render chunks (`out/chunks`, `out/burn`), probe stills and the 720p drafts (`out/draft_*.mp4`) were deleted.
+
+### Stage 4 lessons and traps
+
+- `engine.draw_text(..., reveal=n)` takes a CHARACTER COUNT, not a fraction (`PlanCard` types on with `ceil(len * u)`).
+- A label that is a range ("18–23%") lands like a number: `Land(x, y, size, 0, t, fmt=lambda v: F.TOP10_RANGE_LABEL)`; the
+  breathing question marks then read "??–??%".
+- `SliceBar(slots=True)` when a share must be to scale (the default packs the gaps and shifts the share by a few points).
+- A card can travel with the camera through a station move: `Shift(card, a=(dx, 0), b=(0, 0), t0=last key of E, dur=up to the
+  first key of F, ease=ease_in_out)`; define the card at its FINAL place.
+- Finale type is sized as a share of the final frame height (`fh = 2160 / zf`): 5.1 % label, 3.6 % stand line, 3.0 % key;
+  give it `z = 96` (above the shades at 90 and the caption mask at 95). Runner dots at stadium scale need r >= 230 and a dim
+  alpha of about 0.55, or the 93 behind vanish.
+- The film_build "final" step pipes the renderer through `tail -1`: its log shows nothing until the end; watch
+  `out/chunks/c00N.mp4` grow (about 13 MB a minute each at 1080p; each chunk ends near 440 MB) and then `out/burn/`.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Stations | State |
@@ -193,8 +308,8 @@ ONE green accent, a six-lane running track seen from above**; the index fund is 
 | 3 The arithmetic | `chapters/ch03.py` | 30-45 | 122.27 | 193.22 | 71.0 s | A 30-31, B 32-33, C 34-36, D 37-39, E 40-43, F 44-45 | BUILT (stage 2) |
 | 4 The bet | `chapters/ch04.py` | 46-59 | 194.62 | 256.85 | 62.2 s | A 46-47, B 48-50, C 51, D 52-54, E 55-56, F 57-59 | BUILT (stage 3) |
 | 5 Picking winners | `chapters/ch05.py` | 60-74 | 258.25 | 319.58 | 61.3 s | A 60-61, B 62-64, C 65-67, D 68-69, E 70-71, F 72-74 | BUILT (stage 3) |
-| 6 The honest catch | `chapters/ch06.py` | 75-89 | 320.98 | 390.07 | 69.1 s | (LAYOUT.md) | TO BUILD |
-| Finale | `chapters/finale.py` | 90-91 | 390.52 | 396.87 | 6.3 s + 9.5 s tail (end 406.37) | the whole track | TO BUILD (placeholder pull-back) |
+| 6 The honest catch | `chapters/ch06.py` | 75-89 | 320.98 | 390.07 | 69.1 s | A 75-76, B 77-79, C 80-81, D 82-84, E 85-87, F 88-89 | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 90-91 | 390.52 | 396.87 | 6.3 s + 9.5 s tail (end 406.37) | the whole track | BUILT (stage 4) |
 
 Pauses between chapters: 1.40 s (the turn). YouTube chapters (`meta.json`): lines 1, 9, 16, 19, 30, 40, 46, 60, 75, 85.
 **End screen**: the last 16 s are 390.37-406.37. The finale's pull-back starts at `E(89) + 0.1` (390.2) and should
@@ -355,11 +470,8 @@ the chapter before. Do not edit scene files while a render runs (the workers imp
 
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped, 720p draft; STATE.md updated.
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, 720p drafts; ch3 push-in fix; STATE.md updated.
-- [ ] Stage 4: chapter 6, `chapters/finale.py` (the composed pull-back: board on the left 60 %, right third calm for
-      the last 16 s, `film.fade_out = 0.7`), continuity pass over all chapters (contact sheet of the whole film), sound
-      (`film.cue("boom", ...)` once at most: the natural place is the hook's 92.6 % or ch5's `0`), `tools/film_build.sh
-      films/L020_index_funds final` (background, about 50 min), look at 8+ frames of `out/final_captions.mp4` incl.
-      frame 0, `python3 tools/film_spec.py` for the upload spec / thumbnail (LOOK at `output/L020_index_funds_thumb.png`),
-      `credits.md`.
+- [x] Stage 4: chapter 6, `chapters/finale.py`, continuity pass (`out/contact_boundaries.jpg`), sound pass (one boom, on
+      ch5's "Zero."), `tools/film_build.sh films/L020_index_funds final`, `out/contact_sheet_final.jpg`, `credits.md`,
+      `tools/film_spec.py` (spec, upload copy, thumbnail at 4.6 s, chapters file). See "Done (final stage)".
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job
       (airs Mon 21 Dec 2026, 23:30 IST).

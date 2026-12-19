@@ -1,0 +1,658 @@
+{
+ "id": "L020_index_funds",
+ "film": true,
+ "format": "long",
+ "title": "Why 93% of Fund Managers Lose to a Simple Index Fund",
+ "description": "Over the 20 years to June 2026, more than 9 in 10 actively managed large-cap US stock funds trailed the S&P 500. Why do full-time professionals keep losing to a fund that does no research at all? We explain what an index fund is, William Sharpe's \"arithmetic of active management\", how a fee gap of less than 1% a year compounds over 30 years, why past winners rarely stay winners, the story of the first index fund (1976) and Warren Buffett's 10-year bet against hedge funds, and the honest weaknesses of index funds: they buy overpriced stocks too, the S&P 500 is top-heavy, and you take the full market crash.\n\nThe race of 100 runners is an illustration of the SPIVA figure (one dot = one fund in 100). The 30-year fee example is a hypothetical illustration ($100,000, 7% a year before fees, 2025 average asset-weighted expense ratios from ICI), not a prediction. This video explains how markets work; it does not recommend any fund or security.\n\nSources:\n- S&P Dow Jones Indices, SPIVA U.S. Mid-Year 2026 Scorecard (data to June 30, 2026): https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-mid-year-2026.pdf\n- S&P Dow Jones Indices, SPIVA U.S. Year-End 2025 Scorecard: https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/\n- S&P Dow Jones Indices, U.S. Persistence Scorecard Year-End 2025: https://www.spglobal.com/spdji/en/documents/spiva/persistence-scorecard-year-end-2025.pdf\n- Investment Company Institute, Trends in the Expenses and Fees of Funds, 2025 (March 2026): https://www.ici.org/system/files/2026-03/per32-01.pdf\n- Investment Company Institute, 2026 Investment Company Fact Book, ch. 2: https://icifactbook.org/pdf/2026-factbook-ch2.pdf\n- William F. Sharpe, The Arithmetic of Active Management (Financial Analysts Journal, 1991): https://web.stanford.edu/~wfsharpe/art/active/active.htm\n- Vanguard, 50th anniversary of the Vanguard 500 Index Fund (Aug 31, 2026): https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-50th-anniversary-vanguard-500-index-fund-083126.html\n- Berkshire Hathaway 2017 shareholder letter (the bet): https://www.berkshirehathaway.com/letters/2017ltr.pdf\n- RBC Wealth Management, The Great Narrowing: S&P 500 concentration (Jan 22, 2026): https://www.rbcwealthmanagement.com/en-us/insights/the-great-narrowing-sp-500-concentration\n\nNot financial advice. Past performance doesn't guarantee future results.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#indexfunds #investing #stockmarket #personalfinance #warrenbuffett",
+ "tags": [
+  "index funds",
+  "index fund vs active fund",
+  "S&P 500",
+  "SPIVA",
+  "active vs passive investing",
+  "expense ratio",
+  "John Bogle",
+  "Warren Buffett bet",
+  "how the stock market works",
+  "investing for beginners",
+  "personal finance",
+  "fund fees"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Por qué el 93% de los gestores pierde ante un fondo indexado",
+   "summary": "En los 20 años hasta junio de 2026, más de 9 de cada 10 fondos activos de grandes empresas de EE. UU. quedaron por detrás del S&P 500. Explicamos por qué: la aritmética de William Sharpe, cómo se acumulan las comisiones en 30 años, la apuesta de Warren Buffett y las debilidades reales de los fondos indexados."
+  },
+  "pt": {
+   "title": "Por que 93% dos gestores perdem para um fundo de índice",
+   "summary": "Nos 20 anos até junho de 2026, mais de 9 em cada 10 fundos ativos de grandes empresas dos EUA ficaram atrás do S&P 500. Explicamos por quê: a aritmética de William Sharpe, o peso das taxas em 30 anos, a aposta de Warren Buffett e as fraquezas reais dos fundos de índice."
+  },
+  "hi": {
+   "title": "93% फंड मैनेजर एक सादे इंडेक्स फंड से क्यों हार जाते हैं",
+   "summary": "जून 2026 तक के 20 सालों में अमेरिका के 10 में से 9 से ज़्यादा लार्ज-कैप एक्टिव फंड S&P 500 से पीछे रहे। हम समझाते हैं क्यों: William Sharpe का गणित, 30 साल में फीस का असर, Warren Buffett की शर्त, और इंडेक्स फंड की असली कमज़ोरियाँ।"
+  },
+  "id": {
+   "title": "Kenapa 93% Manajer Investasi Kalah dari Reksa Dana Indeks",
+   "summary": "Dalam 20 tahun hingga Juni 2026, lebih dari 9 dari 10 reksa dana aktif saham besar AS tertinggal dari S&P 500. Kami jelaskan sebabnya: aritmetika William Sharpe, dampak biaya selama 30 tahun, taruhan Warren Buffett, dan kelemahan nyata reksa dana indeks."
+  },
+  "de": {
+   "title": "Warum 93% der Fondsmanager gegen einen Indexfonds verlieren",
+   "summary": "In den 20 Jahren bis Juni 2026 lagen mehr als 9 von 10 aktiv gemanagten US-Large-Cap-Aktienfonds hinter dem S&P 500. Wir erklären, warum: die Arithmetik von William Sharpe, die Wirkung von Gebühren über 30 Jahre, die Wette von Warren Buffett und die echten Schwächen von Indexfonds."
+  },
+  "fr": {
+   "title": "Pourquoi 93 % des gérants perdent face à un fonds indiciel",
+   "summary": "Sur les 20 ans jusqu'à juin 2026, plus de 9 fonds actifs américains de grandes capitalisations sur 10 ont fait moins bien que le S&P 500. Nous expliquons pourquoi : l'arithmétique de William Sharpe, l'effet des frais sur 30 ans, le pari de Warren Buffett et les vraies faiblesses des fonds indiciels."
+  }
+ },
+ "thumbnail": {
+  "big": "92.6%",
+  "line": "It's not their skill",
+  "tag": "PRO FUNDS · 20 YEARS",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/nyse_facade_low_angle.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Over twenty years, more than nine in ten actively managed large US stock funds fell behind.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Behind one plain list of companies: the S and P five hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it is not ancient history. In twenty twenty-five alone, seventy-nine percent trailed it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "These are full-time professionals, with research teams and huge budgets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They lost to a fund that does no research at all: an index fund.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why do the experts keep losing? It is not just bad luck. It is arithmetic.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Coming up: a one million dollar bet, and a test of past winners that ended at zero.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the honest part: where index funds are weak too.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, what is an index? Just a list.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The S and P five hundred lists about five hundred of the largest companies in the United States.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A committee at S and P Dow Jones Indices keeps it, by published rules on size, profits and trading.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An index fund buys every company on that list, and simply holds them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bigger companies get a bigger slice. That is called market cap weighting.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nobody inside tries to guess the winners. It just keeps the market's pace.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The professionals run a different race. And theirs comes with a bill.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-five, John Bogle founded Vanguard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-six, it launched the first index fund for everyday investors. It flopped.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It aimed to raise one hundred and fifty million dollars. It raised eleven point three million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The other way to run a fund is to try to beat the index.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An active manager researches companies, buys the ones they like, and skips the rest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And they keep trading as their views change.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "All that research and trading costs money, so active funds charge more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The yearly fee is called the expense ratio.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the latest figures, the average actively managed stock mutual fund charged zero point six four percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The average index stock mutual fund charged just zero point zero five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On ten thousand dollars, that is sixty-four dollars a year, against five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Small numbers. But they come out every single year, win or lose.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So a manager has to beat the market by more than the fee, just to tie.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, can they? A short paper from nineteen ninety-one says that, on average, they cannot.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its author was the Nobel prize-winning economist William Sharpe.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its title: The Arithmetic of Active Management. The logic is so simple, it is almost annoying.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Picture every dollar invested in the stock market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Some of it sits in index funds. The rest is managed actively. Together, they are the market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say the market returns eight percent in a year. Index investors get eight percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the average active dollar must also earn eight percent, before costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before costs, it is a zero-sum game: for every dollar that beats the market, another trails it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the costs come out. Take away the average fee, and the average active dollar earns less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not because managers are foolish. It is just arithmetic.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And fees are not the only cost. Active funds trade more, and taxes on gains can come sooner.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now watch a small fee over a long time: one hundred thousand dollars, for thirty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Assume seven percent a year before fees. An illustration, not a prediction.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With the average index fee, it grows to about seven hundred and fifty thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With the average active fee, about six hundred and thirty-six thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A gap of almost one hundred and fifteen thousand dollars, from less than one percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the average must lose. But can you simply pick the winners in advance?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Warren Buffett thought you could not. In two thousand seven, he made a one million dollar bet, for charity.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That a plain S and P five hundred index fund would beat hedge fund experts over ten years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His opponent, Protege Partners, picked five funds of funds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Together they owned stakes in more than two hundred hedge funds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They could switch managers whenever they liked. And their fees were steep.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Buffett estimated about two and a half percent of assets a year, before any share of profits.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the race began. In two thousand eight, the first year, the index fund lost thirty-seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet the index fund still won.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After ten years, the index fund was up one hundred and twenty-five point eight percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The five funds of funds gained between two point eight and eighty-seven point seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Per year, the index made eight point five percent. The best of the five, six point five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The prize grew to over two point two million dollars, and went to Girls Incorporated of Omaha.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Buffett summed it up in his letter: performance comes, performance goes. Fees never falter.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But one bet is just one race. What happens when someone tests every fund?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start with the obvious plan: find a fund that has been winning, and invest with it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "S and P actually tests this, in a report called the Persistence Scorecard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It took the top quarter of large US stock funds in twenty twenty-one: one hundred and sixty-four of them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How many stayed in the top quarter every year through twenty twenty-five?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Zero. Not a single one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even staying in the top half every year was too much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Only about four and a half percent of funds managed it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Pure coin flips would give you six point two five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A big reason is luck. In any one year, plenty of managers beat the market partly by chance.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And chance does not repeat on command.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Funds also vanish. Of the large US stock funds alive twenty years ago, just over a third remain.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rest were closed or merged away. So past winners rarely stay winners.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No wonder the money moved. By the end of twenty twenty-five, US index funds and ETFs held nineteen point one trillion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That was fifty-two percent of the money in long-term US funds, up from nineteen percent fifteen years earlier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But index funds are not perfect. Here is the honest catch.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, an index fund buys everything on the list, including companies that may be overpriced.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It never asks whether a stock is a bargain. It just buys it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, bigger slices for bigger companies made the S and P five hundred top-heavy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the end of twenty twenty-five, its ten largest companies were about forty-one percent of the index.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From the early nineteen nineties to the mid twenty tens, that figure mostly sat around eighteen to twenty-three percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third, you take the crashes too. Remember the bet's first year: minus thirty-seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No manager steps in to protect you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And fourth, an index fund never beats the market. You get its return, minus a small fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Some active managers do beat the index, and a few do it for years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The hard part is spotting them before the results are in, not after.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what does the evidence point to? Not a fund to buy. Principles.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One: costs matter. Every dollar paid in fees stops compounding for you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: diversify. But a top-heavy index is less spread out than it looks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: think long term. In twenty twenty-five, four in five funds trailed. Over twenty years, over nine in ten.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And four: boring is often smart. Low costs, and time, do the heavy lifting.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most professionals do not lose because they are bad at their jobs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They lose because the math of costs is working against them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_facade_flag.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/stock_ticker_exchange_hall.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/wall_street_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/chicago_stock_exchange_board.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/warren_buffett_2010_cropped.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_facade_low_angle.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_trading_floor_gotfryd.jpg"
+   }
+  }
+ ]
+}

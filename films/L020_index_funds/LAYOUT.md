@@ -135,7 +135,8 @@ Every figure from `ctx.F` with its date label; every return shown carries `F.DIS
   ALIVE IN MID-2006), 63.5 go to "out" (dashed rings) -> `36.5%` STILL HERE · MID-2006 -> MID-2026 (`F.LC_SURVIVE_20Y`);
   CLOSED · MERGED. F k5 72-74: `$19.1T` green, huge; two bars 2010 19% (white) / 2025 52% (green), SHARE OF LONG-TERM
   FUND ASSETS · `F.SRC_ICI_BOOK`; line 74: a crack runs across the green pacer: THE CATCH.
-- **Ch 6 THE HONEST CATCH** (lane 6, right -> left). A k0 75-76: P06 (the NYSE facade), the list again (`ListSheet`
+- **Ch 6 THE HONEST CATCH** (lane 6, right -> left; BUILT in stage 4, see `chapters/ch06.py` and STATE.md "Done (final
+  stage)": four numbered warning signs for the catches A-D, the principles on one card that slides from E to F). A k0 75-76: P06 (the NYSE facade), the list again (`ListSheet`
   with every row ticked), a few rows get a white "?" price tag: BARGAIN? NOT ASKED. B k1 77-79: the `SliceBar` of ch1
   with its first ten slices lifting; a `Donut` 40.7% (green) TOP 10 · YEAR-END 2025 · A RECORD; a band 18–23% under it,
   1990–2015; source `F.SRC_RBC`. C k2 80-82: the −37% drop of ch4 again (3 · THE FULL CRASH), an empty dashed box
@@ -144,7 +145,8 @@ Every figure from `ctx.F` with its date label; every return shown carries `F.DIS
   E k4 85-87: a clean card of four numbered principles; 1 COSTS lights with the two fee slivers (0.64% vs 0.05%);
   2 DIVERSIFY with ~500 and 40.7%. F k5 88-89: 3 LONG TERM: 79% (2025) and 92.6% (20 years) side by side; 4 BORING IS
   SMART: LOW COSTS + TIME. `F.DISCLAIMER` in E or F.
-- **Finale (lines 90-91, `chapters/finale.py`)**: see below.
+- **Finale (lines 90-91, `chapters/finale.py`)**: see below (BUILT in stage 4: the race of 100 runs the whole straight in the
+  lanes' free strips; the end label is above the board, 92.6% in the stand, the key under the board; board at 3.5-55.5 % across).
 
 ## The composed final pull-back (the end screen needs the right third calm for the last 16 s)
 
