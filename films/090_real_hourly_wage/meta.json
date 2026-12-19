@@ -1,0 +1,62 @@
+{
+ "id": "090_real_hourly_wage",
+ "format": "short",
+ "pillar": "earn_more",
+ "speed": 1.0,
+ "remake_of": "019_real_hourly_wage",
+ "title": "Real Hourly Wage: How a $60K Salary Becomes $18/Hour",
+ "description": "How to calculate your real hourly wage: a $60,000 salary is $28.85 an hour on paper, but after taxes, commuting, unpaid extra time and work costs it's about $18.15 an hour in this example, over a third less. So a $300 gadget costs over 16 hours of your life, not 10. Work out your own number before comparing jobs or big purchases: money kept divided by the hours the job really takes.\n\nExample assumptions (yours will differ): 20% combined income and payroll tax, 4 hours a week commuting, 3 hours a week of unpaid extra work, $70 a week in work costs ($30 gas or transit, $30 lunches out, $10 clothes and other). Weeks averaged over the year: $60,000 ÷ (40 hours × 52 weeks) = $28.85 an hour on paper; ($48,000 kept ÷ 52 weeks − $70) ÷ 47 hours = $18.15 a real hour.\n\nSources: every figure is computed from the example above (no outside data). The work-costs note and the $300 sticker are illustrations drawn for this video, not recreations of any real document.\n\nFor education only. Not financial advice.\n\n#personalfinance #salary #careeradvice #moneytips #financialliteracy",
+ "tags": [
+  "real hourly wage",
+  "hourly rate",
+  "salary",
+  "commute cost",
+  "personal finance",
+  "career advice",
+  "money tips",
+  "financial literacy",
+  "earn more"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Salario real por hora: cómo $60K al año se vuelven $18/hora",
+   "summary": "Un salario de $60,000 por 40 horas a la semana son $28.85 la hora sobre el papel. Con impuestos, el trayecto al trabajo, horas extra sin pagar y los gastos de ir a trabajar, en este ejemplo el salario real es de unos $18.15 la hora: más de un tercio menos. Calcula tu propio número antes de comparar empleos o compras grandes."
+  },
+  "pt": {
+   "title": "Salário real por hora: como $60K por ano viram $18/hora",
+   "summary": "Um salário de $60,000 por 40 horas semanais dá $28.85 por hora no papel. Somando impostos, deslocamento, horas extras não pagas e os custos de ir trabalhar, neste exemplo o valor real é de cerca de $18.15 por hora: mais de um terço a menos. Calcule o seu número antes de comparar empregos ou compras grandes."
+  },
+  "hi": {
+   "title": "असली प्रति घंटा कमाई: $60K सैलरी कैसे $18/घंटा बनती है",
+   "summary": "हफ्ते में 40 घंटे के लिए $60,000 की सैलरी कागज़ पर $28.85 प्रति घंटा है। टैक्स, आने-जाने का समय, बिना वेतन का अतिरिक्त काम और काम पर जाने के खर्च जोड़ें, तो इस उदाहरण में असली कमाई करीब $18.15 प्रति घंटा है, यानी एक-तिहाई से भी ज़्यादा कम। नौकरी या बड़ी खरीद की तुलना से पहले अपना नंबर निकालें।"
+  },
+  "id": {
+   "title": "Upah Riil per Jam: Gaji $60K Jadi $18/Jam, Ini Hitungannya",
+   "summary": "Gaji $60,000 untuk 40 jam seminggu berarti $28.85 per jam di atas kertas. Setelah pajak, waktu perjalanan, kerja ekstra tanpa bayaran, dan biaya berangkat kerja, dalam contoh ini upah riilnya sekitar $18.15 per jam, lebih dari sepertiga lebih rendah. Hitung angka Anda sendiri sebelum membandingkan pekerjaan atau pembelian besar."
+  },
+  "de": {
+   "title": "Echter Stundenlohn: Wie $60K Gehalt zu $18 pro Stunde werden",
+   "summary": "Ein Gehalt von $60,000 für 40 Stunden pro Woche sind auf dem Papier $28.85 pro Stunde. Rechnet man Steuern, Pendelzeit, unbezahlte Extrastunden und die Kosten fürs Arbeiten ein, bleiben in diesem Beispiel etwa $18.15 pro Stunde, über ein Drittel weniger. Rechnen Sie Ihre eigene Zahl aus, bevor Sie Jobs oder große Käufe vergleichen."
+  },
+  "fr": {
+   "title": "Salaire horaire réel : comment $60K par an deviennent $18/h",
+   "summary": "Un salaire de $60,000 pour 40 heures par semaine fait $28.85 de l'heure sur le papier. Avec les impôts, les trajets, les heures en plus non payées et les frais pour aller travailler, le salaire réel de cet exemple tombe à environ $18.15 de l'heure, plus d'un tiers de moins. Calculez votre propre chiffre avant de comparer des emplois ou de gros achats."
+  }
+ },
+ "sources": [
+  "No outside data: every figure is computed from the stated example (pipeline/specs/019_real_hourly_wage.py): $60,000 a year for 40 paid hours a week, 20% combined income and payroll tax, 4 hours a week commuting, 3 hours a week of unpaid extras, $70 a week of work costs ($30 gas or transit, $30 lunches out, $10 clothes and other), weeks averaged over the year"
+ ],
+ "thumbnail": {
+  "big": "$18/HR",
+  "line": "Not $28.85",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/office_workers_desks.jpg",
+   "focus": [
+    0.65,
+    0.45
+   ]
+  }
+ },
+ "thumb_cut": 0.7
+}

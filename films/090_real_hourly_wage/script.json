@@ -1,0 +1,177 @@
+{
+ "title": "Real Hourly Wage: How a $60K Salary Becomes $18/Hour",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$60,000 a year sounds like almost $29 an hour.",
+     "spoken": "Sixty thousand a year sounds like almost twenty-nine dollars an hour.",
+     "hero": "frame 0: the question in huge type, the office photo, ON A $60,000 SALARY, and the two hourly wages side by side ($28.85 on paper, $18.15 real); $60,000 underlined on 'Sixty', $28.85 circled on 'twenty-nine'",
+     "typed": "WHAT'S YOUR REAL HOURLY WAGE? · ON A $60,000 SALARY · ON PAPER · $28.85 · REAL · $18.15 · $60,000 ÷ (40 HRS × 52 WEEKS) · AFTER TAX, TIME AND COSTS · EXAMPLE · 20% TAX, 7 EXTRA HRS AND $70 COSTS A WEEK",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "Or is it?",
+     "spoken": "Or is it?",
+     "hero": "the $28.85 is struck through in berry and the $18.15 is circled",
+     "typed": "",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_taxes",
+   "lines": [
+    {
+     "id": 3,
+     "text": "First, taxes: about 20%, in this example.",
+     "spoken": "First, taxes: about twenty percent, in this example.",
+     "hero": "whip down to the wage equation (MONEY YOU KEEP ÷ HOURS IT TAKES = YOUR WAGE PER HOUR); push in on the money column as its top fifth turns berry: 20% TAX",
+     "typed": "MONEY · YOU KEEP · HOURS · IT TAKES · YOUR WAGE · PER HOUR · A YEAR · $60,000 · A WEEK · 40 HRS · ON PAPER · $28.85 · ÷ · = · 20% · TAX · EXAMPLE ONLY · YOURS WILL DIFFER",
+     "gap_after": 0.2
+    },
+    {
+     "id": 4,
+     "text": "You keep $48,000.",
+     "spoken": "You keep forty-eight thousand.",
+     "hero": "the tax slice breaks off and falls away; the $60,000 is struck and $48,000 lands over the shorter column; the wage column sinks a step (off screen)",
+     "typed": "$48,000 (the $60,000 struck)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_time",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Next, time: four hours a week of commuting,",
+     "spoken": "Next, time: four hours a week of commuting,",
+     "hero": "the hours and wage columns: four berry hour blocks drop onto the hours column, COMMUTE +4 HRS; the wage column sinks again",
+     "typed": "COMMUTE · +4 HRS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 6,
+     "text": "plus three hours of unpaid extras, like early emails.",
+     "spoken": "plus three hours of unpaid extras, like early emails.",
+     "hero": "three more blocks drop: +3 HRS UNPAID EXTRAS; 40 HRS gives way to 47 HRS",
+     "typed": "UNPAID EXTRAS · +3 HRS · A WEEK · 47 HRS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_costs",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Then the cost of going to work: gas, lunches, work clothes.",
+     "spoken": "Then the cost of going to work: gas, lunches, work clothes.",
+     "hero": "up to the money column and a WORK COSTS sticky note (illustration): one row writes on per cost, on its word, and a thin slice flies off the column into it",
+     "typed": "WORK COSTS · EXAMPLE · GAS / TRANSIT $30 · LUNCHES OUT $30 · CLOTHES & OTHER $10",
+     "gap_after": 0.15
+    },
+    {
+     "id": 8,
+     "text": "Say $70 a week.",
+     "spoken": "Say seventy dollars a week.",
+     "hero": "the note's total lands: $70 A WEEK; −$70/WK under the $48,000",
+     "typed": "= $70 A WEEK · −$70/WK",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_real",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Put it together: your real hourly wage is about $18.",
+     "spoken": "Put it together: your real hourly wage is about eighteen dollars.",
+     "hero": "pull back to the whole equation: the wage column sinks its last step and turns berry; $18.15 REAL lands under the $28.85 ON PAPER outline",
+     "typed": "$18.15 · REAL · $28.85 · ON PAPER",
+     "gap_after": 0.2
+    },
+    {
+     "id": 10,
+     "text": "Over a third less than it looked.",
+     "spoken": "Over a third less than it looked.",
+     "hero": "push in on the wage column: a bracket spans the empty part of the outline: OVER ⅓ LESS",
+     "typed": "OVER ⅓ LESS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_gadget",
+   "lines": [
+    {
+     "id": 11,
+     "text": "A $300 gadget doesn't cost ten hours of your life.",
+     "spoken": "A three hundred dollar gadget doesn't cost ten hours of your life.",
+     "hero": "whip right: a gold $300 sticker slaps on; a row of grey hour blocks fills to 10.4 HRS at the paper wage, then 10.4 HRS is struck",
+     "typed": "$300 · WHAT IT COSTS · IN HOURS OF WORK · AT $28.85 AN HOUR · 10.4 HRS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 12,
+     "text": "It costs over sixteen.",
+     "spoken": "It costs over sixteen.",
+     "hero": "a second row of berry hour blocks runs on to 16.5 HRS",
+     "typed": "AT $18.15 A REAL HOUR · 16.5 HRS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T07_rule",
+   "lines": [
+    {
+     "id": 13,
+     "text": "A job paying a little less, with no commute, might pay more per hour.",
+     "spoken": "A job paying a little less, with no commute, might pay more per hour.",
+     "hero": "up to the laptop photo: tags land on 'less', 'commute' and 'more'",
+     "typed": "PAYS A LITTLE LESS · NO COMMUTE · MORE PER HOUR?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 14,
+     "text": "Compare jobs by what you keep, divided by the hours they really take.",
+     "spoken": "Compare jobs by what you keep, divided by the hours they really take.",
+     "hero": "pull back over the job cluster to the rule under the photo: MONEY KEPT over a rule line over HOURS IT REALLY TAKES",
+     "typed": "THE RULE · MONEY KEPT · HOURS IT REALLY TAKES",
+     "gap_after": 0.2
+    },
+    {
+     "id": 15,
+     "text": "Work out your real number, because...",
+     "spoken": "Work out your real number, because",
+     "hero": "the camera pulls back over the whole board and the question returns (loops into line 1)",
+     "typed": "WHAT'S YOUR REAL HOURLY WAGE? · MONEY KEPT ÷ HOURS IT REALLY TAKES"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 019_real_hourly_wage (owner order 15 Dec 2026: no new research). Every number, example and assumption is copied from pipeline/specs/019_real_hourly_wage.py; nothing was added. The old spec has no outside source: its docstring reads 'Video 019 (global/USD): your real hourly wage. Example assumptions, all maths computed here.' The arithmetic and its asserts were re-run in Python on 2026-12-19 and are repeated at the top of scene.py.",
+  "OLD SPEC SOURCE COMMENTS (copied verbatim): '# --- example assumptions (clearly labelled as an example on screen and in the description)' / 'SALARY, PAID_H = 60_000, 40  # salary per year, paid hours per week' / 'TAX = 0.20  # example all-in tax rate (income + payroll); varies by person and state' / 'COMMUTE_H, EXTRA_H = 4, 3  # hours/week: commute (~48 min/day) + unpaid extras (early emails, staying late)' / 'COSTS = {\"Gas / transit\": 30, \"Lunches out\": 30, \"Clothes & other\": 10}  # $ per week' / 'assert round(headline, 2) == 28.85  # \"almost twenty-nine dollars an hour\"' / 'assert take_home_y == 48_000  # \"forty-eight thousand\"' / 'assert real_h == 47  # \"forty-seven hours\"' / 'assert cost_w == 70  # \"seventy dollars a week\"' / 'assert 18 < real < 18.5, real  # \"about eighteen dollars\"' / 'assert 1 - real / headline > 1 / 3  # \"over a third less\"' / 'assert 16 < gadget_h < 17, gadget_h  # \"over sixteen hours\"' / 'assert 10 < 300 / headline < 11  # \"doesn't cost ten hours\" (10.4 at the paper rate)'. Old on-screen disclaimer: 'Example only · 20% tax, 7 extra hrs and $70 costs a week · yours will differ'.",
+  "ARITHMETIC re-run 2026-12-19: weekly pay on paper = 60,000 / 52 = $1,153.85; headline = 1,153.85 / 40 = $28.846 -> $28.85 an hour ('almost twenty-nine dollars'); kept after 20% tax = 60,000 x 0.8 = $48,000 a year; weekly kept = 1,153.85 x 0.8 = $923.08; work costs = 30 + 30 + 10 = $70 a week; real hours = 40 + 4 + 3 = 47 a week; real wage = (923.08 - 70) / 47 = $18.151 -> $18.15 ('about eighteen dollars'); 1 - 18.15 / 28.85 = 37.1% ('over a third less'; the percentage itself is not shown); $300 / $28.85 = 10.4 hours ('doesn't cost ten hours'); $300 / $18.15 = 16.53 hours -> 16.5 ('over sixteen'). Weekly figures ($1,153.85, $923.08) are not shown or spoken.",
+  "LINE 1-2 (old line 1: 'You earn sixty thousand dollars a year. That's almost twenty-nine dollars an hour. Or is it?'): re-worded to 'Sixty thousand a year sounds like almost twenty-nine dollars an hour. Or is it?' so the last line can loop into it. Hook frame: $28.85 ON PAPER (old stat card '$28.85 per hour, on paper', sub '$60,000 ÷ (40 hours × 52 weeks)') next to $18.15 REAL (the old description's 'about $18.15 an hour') and the old disclaimer.",
+  "LINES 3-4 (old: 'First, taxes. In this example, about twenty percent goes to income and payroll tax. You keep forty-eight thousand.'): re-worded to 'First, taxes: about twenty percent, in this example. You keep forty-eight thousand.' On screen: 20% TAX on the slice, $60,000 struck, $48,000. The money column is drawn to scale ($60,000 full height; the tax slice is 20% of it). 'Income + payroll' is kept in the description ('20% combined income and payroll tax'), not on screen.",
+  "LINES 5-6 (old: 'Next, time. Add four hours a week of commuting, and three hours of unpaid extras, like early emails.'): COMMUTE +4 HRS, UNPAID EXTRAS +3 HRS, 47 HRS A WEEK (old bars card: Paid 40 / Real 47). The hours column is to scale, one block per hour. The old spec's note '~48 min/day' (4 h / 5 days) is checked in scene.py but not shown.",
+  "LINES 7-8 (old: 'Then the cost of going to work. Gas, lunches out, work clothes. Say seventy dollars a week.'): the receipt lists the old equation card's three rows (Gas / transit $30, Lunches out $30, Clothes & other $10) and '= $70 a week'. The three slices that leave the money column are to scale for a year of each cost (52 weeks); no yearly cost figure is typed.",
+  "THE WAGE COLUMN (lines 3-10) is to scale ($28.85 = full outline). It sinks one step at each change, to the value the old spec's own formula gives at that point (after tax $23.08, +4 h $20.98, +3 h $19.64, after costs $18.15); only $28.85 and $18.15 are typed, the in-between values are never shown.",
+  "LINES 9-10 (old: 'Put it together, and your real hourly wage is about eighteen dollars. Over a third less than it looked.'): $18.15 REAL under $28.85 ON PAPER (old compare card 'On paper' vs 'Real'), OVER ⅓ LESS (37.1%; the percentage itself is not shown).",
+  "LINES 11-12 (old: 'Why it matters: a three hundred dollar gadget doesn't cost ten hours of your life. It costs over sixteen.'): 10.4 HRS at $28.85 an hour (old assert comment '10.4 at the paper rate'), 16.5 HRS at $18.15 a real hour (old stat card '16.5 h of your life for a $300 gadget, at $18.15 per real hour'). The hour rows are to scale (one block per hour, the last block partly filled). The $300 sticker is a generic drawing, no product or shop; 'WHAT IT COSTS / IN HOURS OF WORK' is a heading with no figure.",
+  "LINE 13 (old: 'And a job that pays a little less, but with no commute, might actually pay you more per hour.'): no numbers; the tags say PAYS A LITTLE LESS / NO COMMUTE / MORE PER HOUR? (a question, as the old line says 'might'). The photo (a man working on a laptop on a rooftop ledge at dusk; Flickr, homethods, CC BY 2.0) only illustrates work without a commute.",
+  "LINE 14 (old CTA card 'Compare jobs by: money kept ÷ hours it really takes'): on screen COMPARE JOBS BY / MONEY KEPT ÷ HOURS IT REALLY TAKES; spoken 'Compare jobs by what you keep, divided by the hours they really take.'",
+  "CUT from the old script: 'Why it matters:', the old CTA 'Work out your real number. Follow for one money lesson every day.' (no spoken follow / subscribe; 'Work out your real number, because...' now loops into line 1). Nothing added.",
+  "RECREATION / ILLUSTRATION: the WORK COSTS sticky note (lines 7-8) is drawn in code and labelled EXAMPLE on the note; its only words are the old spec's own cost rows and '$70 A WEEK'. It is not a copy of any real receipt or document. The $300 sticker is a plain drawing.",
+  "DISCLAIMERS on screen (old spec 'Example only · 20% tax, 7 extra hrs and $70 costs a week · yours will differ'): hook 'EXAMPLE · 20% TAX, 7 EXTRA HRS AND $70 COSTS A WEEK'; the equation 'EXAMPLE ONLY · YOURS WILL DIFFER'; receipt 'EXAMPLE'. No returns are shown, so no investment disclaimer is needed; the description ends 'For education only. Not financial advice.'",
+  "VOICE: Chatterbox (films/_kit/voice.json). Numbers are written as words in `spoken`; captions show `text`."
+ ]
+}

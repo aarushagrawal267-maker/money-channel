@@ -26,7 +26,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "L020_index_funds"
   },
   {
    "old_id": "L001_costco",
@@ -421,7 +422,8 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "090_real_hourly_wage"
   },
   {
    "old_id": "017_upi_free",

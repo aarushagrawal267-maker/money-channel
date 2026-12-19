@@ -1,0 +1,39 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "People working at their desks in a shared office (the job behind the salary)",
+   "kind": "photo",
+   "file": "P01_office_workers_desks.jpg",
+   "asset": "office_workers_desks",
+   "credit": "mdanys",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/91883096@N00/5870358632",
+   "license_ok": true,
+   "crop": [
+    0.25,
+    0.04,
+    1.0,
+    0.62
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A man working on a laptop on a rooftop ledge at dusk (work done with no commute)",
+   "kind": "photo",
+   "file": "P02_freelancer_laptop_sunset.jpg",
+   "asset": "freelancer_laptop_sunset",
+   "credit": "homethods",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/146625745@N08/33161286816",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "WORK COSTS note: an illustrative sticky note drawn in code (scene.py Sticky), labelled EXAMPLE on the note. It is not a copy of any real receipt or document; its only words are WORK COSTS, EXAMPLE and the old spec's own example rows (GAS / TRANSIT $30, LUNCHES OUT $30, CLOTHES & OTHER $10, $70 A WEEK).",
+  "$300 price sticker: a plain starburst drawn in code with $300 on it (the old spec's example gadget price); no product, brand or shop."
+ ]
+}

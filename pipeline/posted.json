@@ -2252,5 +2252,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "090_real_hourly_wage",
+    "video_id": "LOG1CjW6pDc",
+    "url": "https://youtu.be/LOG1CjW6pDc",
+    "title": "Real Hourly Wage: How a $60K Salary Becomes $18/Hour",
+    "uploaded_at": "2026-12-19T06:01:19Z",
+    "publish_at": "2026-12-20T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

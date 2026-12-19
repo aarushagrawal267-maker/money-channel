@@ -20,10 +20,14 @@ W, H = im.size
 if H > W:                                   # vertical Short: re-centre the hook
     cut = int(H * float(meta.get("thumb_cut", 0.67)))
     content = im.crop((0, 0, W, cut))
-    strip = im.crop((0, int(H * 0.78), W, int(H * 0.86)))     # empty board (no captions in the clean render)
-    board = Image.new("RGB", (W, H))
-    for y in range(0, H, strip.height):
-        board.paste(strip, (0, y))
+    import numpy as np
+    strip = np.asarray(im.crop((0, int(H * 0.78), W, int(H * 0.86))), np.float32)   # empty board, no captions
+    row = strip.mean(axis=0)                                   # one smooth row: keeps the sideways vignette, no bands
+    rng = np.random.default_rng(7)
+    grain = rng.normal(0, strip.std(axis=0).mean() * 0.6, (H, W, 1)).astype(np.float32)
+    y = np.linspace(-1, 1, H)[:, None, None]
+    shade = 1 - 0.10 * y ** 2                                  # gentle top/bottom falloff like the film's vignette
+    board = Image.fromarray(np.clip(row[None, :, :] * shade + grain, 0, 255).astype(np.uint8))
     out = board.copy()
     out.paste(content, (0, (H - cut) // 2))
     # soften the seams between the pasted hook and the board
