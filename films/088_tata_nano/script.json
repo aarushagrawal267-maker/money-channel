@@ -8,8 +8,8 @@
      "id": 1,
      "text": "Over 200,000 people booked this car. Then it flopped. Why?",
      "spoken": "Over two hundred thousand people booked this car. Then it flopped. Why?",
-     "hero": "frame 0: the question in huge type, the gold 203,000+ PAID BOOKINGS, the showroom photo of the car and, under it, the first stretch of road with the little car at the start line; a pen ring lands on the number, a red FLOPPED stamp slams onto the photo, a pen underline answers 'Why?'",
-     "typed": "WHY DID THE ₹1 LAKH CAR FAIL? · 203,000+ · PAID BOOKINGS, 2009 · OVER 2.03 LAKH · TATA MOTORS, MAY 4, 2009 · FLOPPED (stamp)",
+     "hero": "frame 0: the road strip with the little yellow Nano at the chequered start line; the question in huge type, the showroom photo, 203,000+ in yellow; a yellow pen ring lands on the number, a red FLOPPED stamp on the photo, a red ring round FAIL? on 'Why'",
+     "typed": "WHY DID THE ₹1 LAKH CAR FAIL? · FULLY PAID BOOKINGS, 2009 · 203,000+ · OVER 2.03 LAKH · TATA MOTORS, MAY 4, 2009 · FLOPPED (stamp)",
      "gap_after": 0.3
     }
    ]
@@ -20,17 +20,17 @@
     {
      "id": 2,
      "text": "The Tata Nano: unveiled in 2008 at ₹1 lakh.",
-     "spoken": "The Tata Naano: unveiled in two thousand eight at one lahk rupees.",
-     "hero": "the car drives right along the road and the camera follows: a paper price tag swings down on its string and lands on the words, ₹1 LAKH",
-     "typed": "TATA NANO · UNVEILED AT AUTO EXPO, JAN 10, 2008 · (price tag) ₹1 LAKH · = ₹100,000 · BEFORE TAX AND TRANSPORT · “A PROMISE IS A PROMISE” · RATAN TATA, AT THE UNVEILING · THE TRIBUNE, JAN 11, 2008 · JAN 2008 (road sign)",
+     "spoken": "The Tata Nano: unveiled in two thousand eight at one lakh rupees.",
+     "hero": "the car drives right along the road and the camera follows; a yellow shipping tag drops on its string with a question mark, and ₹1 LAKH lands on it on 'lakh'",
+     "typed": "TATA NANO · UNVEILED AT THE AUTO EXPO · JAN 10, 2008 · ₹? → ₹1 LAKH (tag) · = ₹100,000 · BEFORE TAX AND TRANSPORT · THE TRIBUNE, JAN 11, 2008 · JAN 2008 (painted on the road)",
      "gap_after": 0.3
     },
     {
      "id": 3,
      "text": "That same year, farmland protests forced Tata to move its factory to Gujarat.",
-     "spoken": "That same year, farmland protests forced Tata to move its factory to Gujaraht.",
-     "hero": "on along the road to a dark map of India: Singur is marked and struck out in red, a yellow route runs west across the country and lands on Sanand on the word",
-     "typed": "THE FACTORY MOVES · SINGUR · LEFT, OCT 2008 · SANAND · NEW PLANT · WEST BENGAL / GUJARAT / INDIA (map lettering) · TATA MOTORS BLAMED THE LAND AGITATION · TATA MOTORS, OCT 3 AND OCT 7, 2008 · OCT 2008 (road sign)",
+     "spoken": "That same year, farmland protests forced Tata to move its factory to Gujarat.",
+     "hero": "round the bend to a dark map of India: Singur marked, then crossed out in red; a yellow route runs west to Sanand on 'Gujarat'",
+     "typed": "THE FACTORY MOVES · FARMLAND PROTESTS · SINGUR · WEST BENGAL · LEFT, OCT 2008 · SANAND · GUJARAT · NEW PLANT · INDIA · TATA MOTORS BLAMED THE LAND AGITATION · JUST-AUTO, AL JAZEERA (OCT 2008) · TATA MOTORS, OCT 7, 2008 · OCT 2008 (road)",
      "gap_after": 0.35
     }
    ]
@@ -42,7 +42,7 @@
      "id": 4,
      "text": "The new plant was built for 250,000 cars a year.",
      "spoken": "The new plant was built for two hundred fifty thousand cars a year.",
-     "hero": "round the bend and down to the next row: an empty outlined column, the plant's capacity, with 250,000 landing beside its top",
+     "hero": "left along the road to an empty dashed column, the plant's capacity; 250,000 lands beside its top",
      "typed": "THE SANAND PLANT · BUILT FOR · 250,000 · CARS PER YEAR · TATA MOTORS, OCT 7, 2008",
      "gap_after": 0.25
     },
@@ -50,8 +50,8 @@
      "id": 5,
      "text": "Sales peaked near 75,000 a year.",
      "spoken": "Sales peaked near seventy-five thousand a year.",
-     "hero": "a yellow fill rises inside the column and stalls low down; 74,527 lands at its level, then UNDER 30% OF CAPACITY",
-     "typed": "74,527 · PEAK SALES, 2011-12 · UNDER 30% OF CAPACITY · BUSINESS TODAY, APR 11, 2018 · 2011-12 (road sign)",
+     "hero": "a yellow fill rises inside the column and stalls at 29.8 %; 74,527 lands at its level, then UNDER 30% OF CAPACITY",
+     "typed": "74,527 · PEAK SALES, 2011-12 · UNDER 30% OF CAPACITY · BUSINESS TODAY, APR 11, 2018 · 2011-12 (road)",
      "gap_after": 0.35
     }
    ]
@@ -63,24 +63,24 @@
      "id": 6,
      "text": "But the bigger problem was a label: world's cheapest car.",
      "spoken": "But the bigger problem was a label: world's cheapest car.",
-     "hero": "a whip left along the road to a black-and-white print of the car; a red stamp slams onto it on the word",
-     "typed": "THE LABEL · WORLD'S CHEAPEST (stamp) · IT STUCK",
+     "hero": "round the left bend to the street photo of the car; a red WORLD'S CHEAPEST CAR stamp slams onto it",
+     "typed": "THE LABEL · WORLD'S CHEAPEST CAR (stamp)",
      "gap_after": 0.3
     },
     {
      "id": 7,
      "text": "Ratan Tata later said it came from the public and, in his words, by ourselves.",
-     "spoken": "Ruttun Tata later said it came from the public and, in his words, by ourselves.",
-     "hero": "a typeset page (recreation) with his sentence as reported; the highlighter runs through 'by the public', then 'I am sorry to say, by ourselves' as the camera pushes in",
-     "typed": "(document) RATAN TATA, TV INTERVIEW · AS REPORTED NOV 30, 2013 · PAGE TYPESET FOR THIS FILM · WORDS AS REPORTED BY ONEINDIA AND BUSINESS STANDARD · NOV 2013 (road sign)",
+     "spoken": "Ratan Tata later said it came from the public and, in his words, by ourselves.",
+     "hero": "down to a typeset page (recreation) with his sentence as reported; the highlighter follows the voice through it",
+     "typed": "(document) RATAN TATA, TV INTERVIEW · AS REPORTED, NOV 30, 2013 · PAGE TYPESET FOR THIS FILM · WORDS AS REPORTED BY ONEINDIA AND BUSINESS STANDARD · NOV 2013 (road)",
      "gap_after": 0.3
     },
     {
      "id": 8,
      "text": "He said it should have been sold as affordable, not cheap.",
      "spoken": "He said it should have been sold as affordable, not cheap.",
-     "hero": "round the second bend to two words: AFFORDABLE lands in yellow, then a red pen strikes out CHEAP",
-     "typed": "RATAN TATA, JULY 2015 · MARKET IT AS · “AFFORDABLE” · NOT · “CHEAP” · IANS VIA BUSINESS STANDARD, BUSINESS TODAY · JULY 2015 (road sign)",
+     "hero": "right along the road: “AFFORDABLE” lands in yellow, then a red pen strikes out “CHEAP”",
+     "typed": "RATAN TATA, JULY 2015 · MARKET IT AS · “AFFORDABLE” · NOT · “CHEAP” · IANS VIA BUSINESS STANDARD AND BUSINESS TODAY, JULY 15, 2015 · JULY 2015 (road)",
      "gap_after": 0.35
     }
    ]
@@ -92,16 +92,16 @@
      "id": 9,
      "text": "Sales fell below 2,000 a year.",
      "spoken": "Sales fell below two thousand a year.",
-     "hero": "the sales bar at its peak length shrinks to a sliver; the number runs down and 1,852 lands",
-     "typed": "NANO SALES A YEAR · 1,852 · IN 2017-18 · 74,527 AT THE PEAK, 2011-12 · BUSINESS TODAY, APR 11, 2018",
+     "hero": "round the last bend: the sales bar at the 2011-12 length shrinks to a red sliver and 1,852 lands",
+     "typed": "NANO SALES A YEAR · 74,527 IN 2011-12 · 1,852 · IN 2017-18 · BUSINESS TODAY, APR 11, 2018 · 2017-18 (road)",
      "gap_after": 0.3
     },
     {
      "id": 10,
      "text": "The last Nanos were built in December 2018.",
-     "spoken": "The last Naanos were built in December twenty eighteen.",
-     "hero": "the road ends at a striped barrier and the little car stops; a red stamp, LAST BUILT, with the date in yellow",
-     "typed": "LAST BUILT (stamp) · DEC 2018 · 82 CARS THAT MONTH · NONE BUILT IN 2019 · PTI VIA BUSINESS STANDARD, JAN 6, 2020 · DEC 2018 (road sign)",
+     "spoken": "The last Nanos were built in December twenty eighteen.",
+     "hero": "a striped barrier slams across the road's end and the car stops at it; LAST BUILT stamp, DEC 2018",
+     "typed": "LAST BUILT (stamp) · DEC 2018 · 82 CARS THAT MONTH · NONE IN 2019 · PTI VIA BUSINESS STANDARD, JAN 6, 2020 · TATA MOTORS SAID IT HAD NOT FORMALLY ENDED THE MODEL",
      "gap_after": 0.4
     }
    ]
@@ -113,20 +113,66 @@
      "id": 11,
      "text": "The lesson: price gets attention. Positioning decides who buys.",
      "spoken": "The lesson: price gets attention. Positioning decides who buys.",
-     "hero": "past the barrier: two rows drawn as arrows, PRICE to ATTENTION, then POSITIONING to BUYERS in yellow",
-     "typed": "THE LESSON · PRICE → ATTENTION · POSITIONING → BUYERS",
+     "hero": "past the barrier: two columns with arrows, PRICE to ATTENTION, then POSITIONING to BUYERS in yellow",
+     "typed": "THE LESSON · PRICE ↓ ATTENTION · POSITIONING ↓ BUYERS",
      "gap_after": 0.3
     },
     {
      "id": 12,
      "text": "Cheap gets headlines, not loyalty. Ask the car that...",
-     "spoken": "Cheap gets headlines, not loyalty. Ask the car that...",
-     "hero": "two last lines land, then the pull-back: the whole board, the road from the start line to the barrier, under the question; a pen ring returns to the 203,000+ (loops into line 1)",
-     "typed": "HEADLINES: YES. · LOYALTY: NO. · WHY DID THE ₹1 LAKH CAR FAIL? · SOURCES: TATA MOTORS · SIAM DATA · PTI (SEE DESCRIPTION)",
+     "spoken": "Cheap gets headlines, not loyalty. Ask the car that",
+     "hero": "two last lines land, then the pull-back to the end of the road (the car at the barrier, the lesson, the last numbers) under the question (loops into line 1)",
+     "typed": "CHEAP GETS · HEADLINES: YES. · LOYALTY: NO. · WHY DID THE ₹1 LAKH CAR FAIL? · SOURCES: TATA MOTORS · SIAM DATA · PTI (SEE DESCRIPTION)",
      "gap_after": 0.2
     }
    ]
   }
  ],
- "fact_notes": []
+ "fact_notes": [
+  {
+   "fact": "₹1 lakh price, unveiled 2008 (Auto Expo, Jan 10, 2008); 'a promise is a promise'",
+   "source": "The Tribune, Jan 11, 2008: 'The standard version will cost Rs 1 lakh, excluding VAT and transportation'; Ratan Tata: 'a promise is a promise' despite rising input costs (old spec 064_tata_nano)",
+   "check": "PRICE_INR == 1 * 100_000 (1 lakh = 100,000)"
+  },
+  {
+   "fact": "Over 200,000 (2.03 lakh) paid bookings, 2009",
+   "source": "Tata Motors press release, May 4, 2009: 'over 2.03 lakh fully paid bookings amounting to nearly Rs.2,500 crores' (old spec)",
+   "check": "BOOKINGS = 203_000 > 200_000"
+  },
+  {
+   "fact": "Same year (Oct 2008) Tata Motors moved the Nano plant from Singur, West Bengal, to Sanand, Gujarat, blaming the land agitation",
+   "source": "Just-auto / Al Jazeera, Oct 2008 (announcement Oct 3, 2008); Tata Motors press release, Oct 7, 2008: 'the mother plant for the Nano will be relocated to Sanand in Gujarat' (old spec)",
+   "check": "SINGUR_EXIT_YEAR == UNVEIL_YEAR == 2008"
+  },
+  {
+   "fact": "Sanand plant built for 250,000 cars a year (initial capacity)",
+   "source": "Tata Motors press release, Oct 7, 2008: initial capacity '250,000 cars per annum' (old spec)",
+   "check": "SANAND_CAPACITY = 250_000"
+  },
+  {
+   "fact": "Peak sales 74,527 in 2011-12 ('near seventy-five thousand'); under 30% of capacity",
+   "source": "Business Today, Apr 11, 2018, citing company / SIAM data: 'At its peak in 2011-12, its sales touched 74,527 units' (old spec)",
+   "check": "74,000 < 74,527 < 75,000; 74,527 / 250,000 = 29.8% < 30%"
+  },
+  {
+   "fact": "1,852 sold in 2017-18 ('below two thousand')",
+   "source": "Business Today, Apr 11, 2018: 'Last fiscal [2017-18], only 1852 units were sold.' (old spec)",
+   "check": "1,852 < 2,000"
+  },
+  {
+   "fact": "Last Nanos built December 2018 (82 units at Sanand); none built in 2019; Tata Motors said it had not formally decided to stop production",
+   "source": "PTI via Business Standard, Jan 6, 2020, from Tata Motors' regulatory filings (old spec)",
+   "check": "LAST_BUILD = 'Dec 2018'"
+  },
+  {
+   "fact": "'It became termed as a cheapest car by the public and, I am sorry to say, by ourselves'",
+   "source": "Ratan Tata TV interview as reported by OneIndia and Business Standard, Nov 30, 2013 (old spec)",
+   "check": "quote typeset for the film as a recreation (photos.json recreations)"
+  },
+  {
+   "fact": "Should have been marketed as 'affordable', not 'cheap'",
+   "source": "IANS via Business Standard and Business Today, July 15, 2015 (Great Lakes Institute convocation, Chennai, per CarWale) (old spec)",
+   "check": "-"
+  }
+ ]
 }
