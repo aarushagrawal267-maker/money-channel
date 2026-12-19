@@ -1,0 +1,204 @@
+{
+ "title": "Amul Business Model: Do Farmers Get ₹80 of ₹100?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Amul says of every ₹100 you spend, about ₹80 reach farmers.",
+     "spoken": "Uh-mool says of every hundred rupees you spend, about eighty reach farmers.",
+     "hero": "frame 0: a kraft dispatch carton; the question DO FARMERS REALLY GET ₹80 OF ₹100? printed big; the Amul butter photo taped on as a label; beside it a glass measuring jug graduated ₹0-₹100; on 'eighty' milk pours in to the ₹80 line, a green tag ₹80 TO FARMERS lands and a red stamp AMUL'S OWN ESTIMATE",
+     "typed": "DO FARMERS REALLY GET · ₹80 OF ₹100? · ₹0-₹100 (jug scale) · ₹80 · TO FARMERS · AMUL'S OWN ESTIMATE · AMUL SAYS ₹80–85 OF ₹100",
+     "gap_after": 0.25
+    },
+    {
+     "id": 2,
+     "text": "Elsewhere, it says, farmers get only about a third.",
+     "spoken": "Elsewhere, it says, farmers get only about a third.",
+     "hero": "whip right to a second jug, ELSEWHERE: milk fills only to the ₹33 line on 'third' (a dashed line marks Amul's ₹80); the two thirds above fill in grey: PROCESSOR, SHOP",
+     "typed": "ELSEWHERE · ≈ ₹33 · FARMER · PROCESSOR · SHOP · JAYEN MEHTA, GCMMF · RURAL VOICE, JUN 25, 2022",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "So how does Amul pay farmers so much?",
+     "spoken": "So how does Uh-mool pay farmers so much?",
+     "hero": "the camera pulls back until both jugs stand side by side, AMUL 80 against ELSEWHERE 33; a big printed HOW? lands between them",
+     "typed": "HOW?",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_model",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Because the farmers own it. 3.6 million of them.",
+     "spoken": "Because the farmers own it. Three point six million of them.",
+     "hero": "down the right column: a red stamp FARMER-OWNED on 'own'; then 36 aluminium milk cans pop in a 6 x 6 block on 'three' (1 can = 100,000 farmers): 3.6 MILLION OWNERS",
+     "typed": "FARMER-OWNED · 3.6 MILLION OWNERS · 1 CAN = 100,000 FARMERS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "Village co-operatives collect the milk.",
+     "spoken": "Village cooperatives collect the milk.",
+     "hero": "milk streams pour down from the cans and merge into a shipping label: VILLAGE CO-OPERATIVES · COLLECT; the camera rides down with the milk",
+     "typed": "VILLAGE CO-OPERATIVES · COLLECT",
+     "gap_after": 0.15
+    },
+    {
+     "id": 6,
+     "text": "18 district unions process it.",
+     "spoken": "Eighteen district unions process it.",
+     "hero": "the stream runs on into 18 small steel vats that pop in on 'Eighteen': 18 MILK UNIONS · ONE PER DISTRICT · PROCESS",
+     "typed": "18 MILK UNIONS · ONE PER DISTRICT · PROCESS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 7,
+     "text": "One federation sells it, under the Amul brand.",
+     "spoken": "One federation sells it, under the Uh-mool brand.",
+     "hero": "on into one label: 1 FEDERATION (GCMMF) · SELLS; a butter-yellow sticker BRAND: AMUL lands on 'Amul'; the milk runs on into SHOPS",
+     "typed": "1 FEDERATION · GCMMF · SELLS · BRAND: AMUL · SHOPS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_twist",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Now the twist: that leaves at most ₹20 for everything else.",
+     "spoken": "Now the twist: that leaves at most twenty rupees for everything else.",
+     "hero": "at the shop a shopper's ₹100 coin drops; ₹80 flows back UP the left side in a green river to the cans; on 'twenty' a red bracket spans the whole chain on the right: ≤ ₹20 · EVERYTHING ELSE, SHOPS INCLUDED; the camera pulls back to see milk down, money up",
+     "typed": "A SHOPPER PAYS ₹100 · ₹80 BACK TO FARMERS · ≤ ₹20 · EVERYTHING ELSE · SHOPS INCLUDED · AMUL'S OWN ESTIMATE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "Yet Amul brand sales topped ₹1 trillion in a year.",
+     "spoken": "Yet Uh-mool brand sales topped one trillion rupees in a year.",
+     "hero": "whip left: the Amul billboard photo taped up; ₹1 LAKH CRORE+ lands big on 'trillion', with = ₹1 TRILLION under it; small print: AMUL BRAND SALES · FY2025-26 · GCMMF RESULTS, APR 5, 2026",
+     "typed": "AMUL BRAND TURNOVER · FY2025-26 · APR 2025 – MAR 2026 · ₹1 LAKH CRORE+ · = ₹1 TRILLION · GCMMF RESULTS, APR 5, 2026",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "That's over $10 billion.",
+     "spoken": "That's over ten billion dollars.",
+     "hero": "a green price tag slaps on under it: $10B+, small print ≈ $10.7B AT ₹93.44 PER $ · NOV 18, 2026",
+     "typed": "$10B+ · ≈ $10.7B AT ₹93.44 PER $ · NOV 18, 2026",
+     "gap_after": 0.2
+    },
+    {
+     "id": 11,
+     "text": "From 31 million litres of milk, every single day.",
+     "spoken": "From thirty-one million litres of milk, every single day.",
+     "hero": "up the left column: milk pours into a big can beside 31 MILLION LITRES, landing on 'thirty'; EVERY DAY stamped on 'day'",
+     "typed": "31 MILLION · LITRES · EVERY DAY · GCMMF, FY2025-26",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: a thin margin on huge volume can build a giant.",
+     "spoken": "The lesson: a thin margin on huge volume can build a giant.",
+     "hero": "up again: THE LESSON label; THIN MARGIN (a thin red sliver) × HUGE VOLUME (a tall white milk block) = A GIANT stamped on 'giant'",
+     "typed": "THE LESSON · THIN MARGIN · × · HUGE VOLUME · = A GIANT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 13,
+     "text": "So next time you buy Amul butter, remember...",
+     "spoken": "So next time you buy Uh-mool butter, remember...",
+     "hero": "the camera cranes up the carton and settles on the opening frame exactly as at frame 0 (the Short loops into line 1)",
+     "typed": "(the opening frame again)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    3,
+    8,
+    13
+   ],
+   "fact": "Amul's own estimate: farmers get about ₹80-85 of every ₹100 a shopper spends (spoken 'about eighty'; the jug fills to 80; small print ₹80–85)",
+   "source": "Old spec pipeline/specs/049_amul.py (Nov 2026; not researched again): 'Jayen Mehta (then COO, now managing director of GCMMF, the federation that markets Amul), Rural Voice dialogue \"Sahakar se Samriddhi\", reported by Rural Voice (eng.ruralvoice.in, 25 Jun 2022): \"In India, farmers get about 80-85 per cent of the rupee spent by the consumer. ...\" This is AMUL'S OWN figure (not an independent audit), so the video attributes it (\"Amul says\" / on-screen \"Amul's own estimate\").' Old description also cites the GCMMF chairman's address, 50th Annual General Body Meeting (amul.com).",
+   "check": "facts.py: assert per_100[0] == 80 (old assert); SHARE_TXT == '₹80', SHARE_RANGE_TXT == '₹80–85'. Attributed in speech ('Amul says', 'it says') and on screen (AMUL'S OWN ESTIMATE)"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "Elsewhere, about one third goes to the farmer; the rest is shared equally between the retailer and the processor (the jug: ≈ ₹33 farmer, then processor and shop thirds)",
+   "source": "Old spec, same Rural Voice quote of Jayen Mehta (25 Jun 2022): 'In other parts of the world, only one-third goes to the farmer; the rest is shared equally between the retailer and the processor.'",
+   "check": "facts.py: assert round(FARMER_SHARE_ELSEWHERE * 100) == 33 (old assert); ELSEWHERE_EACH == FARMER_SHARE_ELSEWHERE (the equal split, from the quote)"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "Amul is owned by about 3.6 million dairy farmers (drawn as 36 cans of 100,000)",
+   "source": "Old spec: GCMMF FY2025-26 results (5 Apr 2026, as published by DeshGujarat and Dairy Industries International, 7 Apr 2026): '3.6 million farmers'. Old description: 'Amul is a cooperative owned by about 3.6 million dairy farmers in Gujarat, India.'",
+   "check": "facts.py: assert FARMERS == 3_600_000 (old assert); CANS == 36"
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7
+   ],
+   "fact": "Three tiers: village dairy co-operative societies collect the milk, 18 district unions process it, one state federation (GCMMF) markets it under the Amul brand",
+   "source": "Old spec: Amul, 'The Amul Model' / 'A note on the achievements of the dairy cooperatives' (amul.com): 'dairy cooperative societies at the village level federated under a milk union at the district level and a federation of member unions at the state level'; GCMMF FY2025-26 results: 'its 18 member district cooperatives'. Old description: 'village dairy cooperatives collect the milk, 18 district unions process it, and the Gujarat Cooperative Milk Marketing Federation (GCMMF) sells it under the Amul brand.'",
+   "check": "facts.py: assert DISTRICT_UNIONS == 18 (old assert)"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "With ₹80-85 to farmers, at most ₹20 of every ₹100 is left for everything else, shops included",
+   "source": "Old spec scene 5: 'Now the twist: that leaves at most twenty rupees for everything else, shops included.'",
+   "check": "facts.py: assert left_over == 20 (old assert); 100 - 85 = 15, so 15 to 20"
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "fact": "Amul brand sales crossed ₹1 lakh crore (₹1 trillion) in FY2025-26, up 11% from ₹90,000 crore; at ₹93.44 per $ that is about $10.7 billion (over $10 billion also at ₹85 per $)",
+   "source": "Old spec: GCMMF FY2025-26 results (5 Apr 2026, via DeshGujarat and Dairy Industries International, 7 Apr 2026): Amul brand turnover 'crossed the ₹1 Lakh Crore mark for the financial year 2025-26'; FX: 'rupee closed at 93.44 per US dollar on 18 Nov 2026 (PTI, via Telangana Today)'.",
+   "check": "facts.py: old asserts usd_now > 10e9 and usd_fy > 10e9, round(usd_now / 1e9, 1) == 10.7; BRAND_TXT == '₹1 LAKH CRORE', USD_TXT == '$10.7B'"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "fact": "31 million litres of milk every day",
+   "source": "Old spec: GCMMF FY2025-26 results: '31 million Liters of milk every day'",
+   "check": "facts.py: assert MILK_LITRES_PER_DAY == 31_000_000 (old assert); LITRES_TXT == '31 MILLION'"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "fact": "The lesson: a thin margin on huge volume can build a giant",
+   "source": "Old spec scene 8: 'The lesson: thin margins on huge volume can build a giant.'",
+   "check": "wording; the thin red sliver is the ₹20 left (facts.left_over)"
+  }
+ ],
+ "voice_notes": [
+  "'Amul' is voiced from the spelling 'Uh-mool' (said uh-MOOL); captions show 'Amul'. Plain 'Amul' was heard as 'omelet' and 'a mole' in tests (19 Dec 2026).",
+  "'one lakh crore rupees' was heard as 'lakh core' in every spelling tried (lahk, laakh/krore), so the voice says 'one trillion rupees' (the same figure: 1 lakh crore = 1 trillion); the screen shows ₹1 LAKH CRORE+ = ₹1 TRILLION."
+ ]
+}

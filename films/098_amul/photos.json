@@ -1,0 +1,42 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A pack of Amul butter (the brand's product; no person)",
+   "kind": "photo",
+   "file": "P01_amul_butter_pack.jpg",
+   "asset": "amul_butter_pack",
+   "credit": "u07ch",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/76705972@N00/5873160444",
+   "license_ok": true,
+   "crop": [
+    0.03,
+    0.05,
+    0.92,
+    0.95
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "An Amul billboard ad (the brand's advertising)",
+   "kind": "photo",
+   "file": "P02_amul_billboard.jpg",
+   "asset": "amul_billboard",
+   "credit": "Swami Stream",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/21063397@N00/485291182",
+   "license_ok": true,
+   "crop": [
+    0.355,
+    0.05,
+    1.0,
+    0.92
+   ]
+  }
+ ],
+ "recreations": []
+}

@@ -2362,5 +2362,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "098_amul",
+    "video_id": "ijgS3xzL_VU",
+    "url": "https://youtu.be/ijgS3xzL_VU",
+    "title": "Amul Business Model: Do Farmers Get ₹80 of ₹100?",
+    "uploaded_at": "2026-12-19T22:15:26Z",
+    "publish_at": "2026-12-23T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
