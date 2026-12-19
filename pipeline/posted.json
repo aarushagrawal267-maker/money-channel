@@ -2329,5 +2329,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "096_minimum_payment_trap",
+    "video_id": "GG_S3115zGo",
+    "url": "https://youtu.be/GG_S3115zGo",
+    "title": "Credit Card Minimum Payment Trap: $5,000 Takes 16 Years",
+    "uploaded_at": "2026-12-19T14:21:12Z",
+    "publish_at": "2026-12-22T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
