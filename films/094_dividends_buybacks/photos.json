@@ -1,0 +1,18 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The New York Stock Exchange building on Wall Street, a flag on its facade (a stock exchange; no company logo, no person)",
+   "kind": "photo",
+   "file": "P01_nyse_facade_wall_street.jpg",
+   "asset": "nyse_facade_wall_street",
+   "credit": "wwward0",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/15802578@N00/50341589118",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

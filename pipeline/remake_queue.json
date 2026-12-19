@@ -451,7 +451,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "094_dividends_buybacks"
   },
   {
    "old_id": "015_rule_of_72",

@@ -1,0 +1,184 @@
+{
+ "title": "Dividends vs Buybacks: Which Pays You More?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Dividend or buyback: which one pays you more?",
+     "spoken": "Dividend or buyback: which one pays you more?",
+     "hero": "frame 0: the question in huge type and, under it, the two paths already on screen: A DIVIDEND ($99 share + $1 cash) and B BUYBACK ($100 share), each ending at a gold $100; EXAMPLE note under them",
+     "typed": "DIVIDEND OR BUYBACK: WHICH PAYS YOU MORE? · A DIVIDEND · $99 SHARE + $1 CASH · B BUYBACK · $100 SHARE · $100 · SIMPLIFIED EXAMPLE: NO TAXES, NO FEES, NO PRICE NOISE",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "On day one, a tie: $100.",
+     "spoken": "On day one, a tie: one hundred dollars.",
+     "hero": "both $100s pulse on 'day one'; a gold SAME stamp slams between them on 'tie'",
+     "typed": "SAME · DAY ONE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_company",
+   "lines": [
+    {
+     "id": 3,
+     "text": "A $10,000 company, 100 shares.",
+     "spoken": "A ten thousand dollar company, one hundred shares.",
+     "hero": "tilt down to the company: $10,000 lands on 'ten thousand'; a ring of 100 slices sweeps round on 'hundred shares'",
+     "typed": "EXAMPLE COMPANY · $10,000 · 100 SHARES × $100",
+     "gap_after": 0.15
+    },
+    {
+     "id": 4,
+     "text": "One is yours: $100.",
+     "spoken": "One is yours: one hundred dollars.",
+     "hero": "push in: one slice turns gold and slides out of the ring; YOU · 1 SHARE · $100",
+     "typed": "YOU · 1 SHARE · $100",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "Spare cash to give back: $100.",
+     "spoken": "Spare cash to give back: one hundred dollars.",
+     "hero": "a bundle of cash appears in the middle of the ring: $100 SPARE CASH (part of the $10,000)",
+     "typed": "$100 · SPARE CASH · PART OF THE $10,000",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_dividend",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Dividend: every share gets $1.",
+     "spoken": "Dividend: every share gets one dollar.",
+     "hero": "a mint path draws down-left to ring A; its cash bursts into 100 coins, one to each slice; yours flies out to YOU +$1",
+     "typed": "A · DIVIDEND · $1 PER SHARE · +$1",
+     "gap_after": 0.15
+    },
+    {
+     "id": 7,
+     "text": "In theory, your share drops to $99.",
+     "spoken": "In theory, your share drops to ninety-nine.",
+     "hero": "the price line: $9,900 ÷ 100 = $99; a $100 tag is struck and $99 lands on 'ninety-nine', IN THEORY",
+     "typed": "$9,900 ÷ 100 SHARES · $99 · IN THEORY",
+     "gap_after": 0.15
+    },
+    {
+     "id": 8,
+     "text": "$99 plus your dollar: $100.",
+     "spoken": "Ninety-nine plus your dollar: one hundred.",
+     "hero": "the sum lands word by word: $99 + $1 = $100 (gold)",
+     "typed": "$99 + $1 = $100",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_buyback",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Buyback: it buys back one share.",
+     "spoken": "Buyback: it buys back one share.",
+     "hero": "whip right to ring B: the cash flies to one slice, which lifts out of the ring and leaves, stamped BOUGHT BACK",
+     "typed": "B · BUYBACK · BOUGHT BACK",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "99 shares left, still $100 each.",
+     "spoken": "Ninety-nine shares left, still one hundred each.",
+     "hero": "the ring closes the gap; $9,900 ÷ 99 = $100 lands on 'hundred'",
+     "typed": "$9,900 ÷ 99 SHARES · $100 EACH",
+     "gap_after": 0.15
+    },
+    {
+     "id": 11,
+     "text": "Your slice just got bigger.",
+     "spoken": "Your slice just got bigger.",
+     "hero": "your gold slice glows; YOUR SLICE: 1 OF 100 -> 1 OF 99",
+     "typed": "YOUR SLICE · 1 OF 100 · 1 OF 99",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_scale",
+   "lines": [
+    {
+     "id": 12,
+     "text": "S&P 500 companies spent over $1 trillion on buybacks,",
+     "spoken": "S and P five hundred companies spent over a trillion on buybacks,",
+     "hero": "whip down-left to the real world: the stock exchange photo, then the gold BUYBACKS bar shoots out and $1.020T lands on 'trillion'",
+     "typed": "REAL WORLD · S&P 500 · 12 MONTHS TO SEPT 2025 · BUYBACKS · $1.020T",
+     "gap_after": 0.1
+    },
+    {
+     "id": 13,
+     "text": "and $665 billion on dividends, in 12 months.",
+     "spoken": "and six hundred sixty-five billion on dividends, in twelve months.",
+     "hero": "the mint DIVIDENDS bar grows under it, $664.9B lands on 'sixty-five'; source line S&P DOW JONES INDICES, DEC 18, 2025",
+     "typed": "DIVIDENDS · $664.9B · BOTH RECORDS · SOURCE: S&P DOW JONES INDICES, DEC 18, 2025",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_catch",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Dividends are usually taxed when paid. Buyback gains, only when you sell.",
+     "spoken": "Dividends are usually taxed when paid. Buyback gains, only when you sell.",
+     "hero": "whip right to THE DIFFERENCES: a mint card TAXED WHEN PAID lands on 'paid', a gold card TAXED WHEN YOU SELL on 'sell'",
+     "typed": "THE DIFFERENCES · TAXES · DIVIDEND: TAXED WHEN PAID · BUYBACK GAIN: TAXED WHEN YOU SELL · TAXABLE ACCOUNTS · RULES VARY",
+     "gap_after": 0.2
+    },
+    {
+     "id": 15,
+     "text": "A buyback only helps if the company doesn't overpay.",
+     "spoken": "A buyback only helps if the company doesn't overpay.",
+     "hero": "the price: two tags under the cards, FAIR PRICE (tick) and OVERPAY (cross, OWNERS LEFT LOSE) on 'overpay'",
+     "typed": "PRICE · FAIR PRICE · OVERPAY · REMAINING OWNERS LOSE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_loop",
+   "lines": [
+    {
+     "id": 16,
+     "text": "When a company hands back cash, ask...",
+     "spoken": "When a company hands back cash, ask:",
+     "hero": "the camera pulls back over the whole board and the question returns on top (loops into line 1)",
+     "typed": "DIVIDEND OR BUYBACK? · SAME $100 ON DAY ONE · TAXES AND PRICE DIFFER"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 050_dividends_buybacks (owner order 15 Dec 2026: no new research). Every number, date, source and the example come from pipeline/specs/050_dividends_buybacks.py; nothing was added. facts.py repeats the old spec's constants, source comments and asserts verbatim and re-checks every string the film shows (run 2026-12-19: all asserts pass).",
+  "OLD SPEC SOURCE COMMENTS (copied verbatim): '# S&P Dow Jones Indices press release, \"S&P 500 Q3 2025 Buybacks Post Modest 6.2% Gain to $249.0 Billion ...\" (Dec 18, 2025; via PR Newswire, read 2026-11-25): \"The 12-month September 2025 expenditure was a record $1.020 trillion\"; \"For the 12-month September 2025 period, dividends set a record $664.9 billion payment\"; \"Total shareholder returns for the 12-month September 2025 period increased 9.8% to a record $1.685 trillion\". (This is the latest S&P DJI buyback release we could confirm; the Q4 2025 / later releases did not surface.)' / '# Same release: buybacks are subject to a 1% US excise tax on net buybacks (in force since 2023).' / '# A company worth $10,000 (including $100 of spare cash) with 100 shares. You own 1 share. It returns the $100.' / '# Assumes the market values the company at exactly its worth (no price noise), no taxes, no fees.' / '# Dividend: $1 per share paid out; company now worth $9,900 over 100 shares.' / '# Buyback: company buys shares at $100 each with the $100; company worth $9,900 over 99 shares.'",
+  "OLD SPEC ASSERTS (copied verbatim, re-run in facts.py): price0 == 100 and div_per_share == 1 and price_after_div == 99 ('one dollar', 'drops to ninety-nine'); you_div == 100 ($99 share + $1 cash); bought == 1 and shares_after == 99 ('buys one share', 'ninety-nine shares'); COMPANY_VALUE - CASH_OUT == 9_900 and price_after_bb == 100 ('still one hundred each'); you_div == you_bb ('same value either way' (day one)); abs(BUYBACKS_12M + DIVIDENDS_12M - TOTAL_RETURN_12M) < 1e9 (release totals add up); BUYBACKS_12M > 1e12 ('over a trillion dollars'); round(DIVIDENDS_12M / 1e9) == 665 ('six hundred sixty-five billion').",
+  "ARITHMETIC (re-checked 2026-12-19): price0 = 10,000 / 100 = $100; dividend = 100 / 100 = $1 a share; share after the dividend = (10,000 - 100) / 100 = $99; you = 99 + 1 = $100. Buyback: 100 / 100 = 1 share bought; 100 - 1 = 99 shares; (10,000 - 100) / 99 = $100 a share; you = $100. Real world: 1,020 + 664.9 = 1,684.9 billion, the release's $1.685 trillion (rounded); dividend bar = 664.9 / 1,020 = 0.652 of the buyback bar.",
+  "LINES 1-2 (hook; old title 'Dividends vs Buybacks: Which Pays You More?', old line 'Same value either way'): frame 0 shows the question and both paths of the example already worked out: A DIVIDEND, $99 SHARE + $1 CASH -> $100; B BUYBACK, $100 SHARE -> $100; and SIMPLIFIED EXAMPLE · NO TAXES, NO FEES, NO PRICE NOISE (the old spec's assumptions). Spoken 'On day one, a tie: one hundred dollars' = assert you_div == you_bb ('day one' is the old spec's wording); stamp SAME $100.",
+  "LINES 3-5 (old: 'Ten thousand dollar company, one hundred shares, a hundred dollars to give back.'): $10,000 company, 100 shares x $100 each, you own 1 share ($100), $100 of spare cash to give back, PART OF THE $10,000 (old comment 'worth $10,000 (including $100 of spare cash)'). On screen tagged EXAMPLE COMPANY. The ring has exactly 100 slices of 3.6 degrees.",
+  "LINES 6-8 (old: 'Dividend: you get one dollar, and in theory your share drops to ninety-nine.'): every share gets $1 (100 coins, one per slice = the $100); the company is then worth $9,900 (old comment 'company now worth $9,900 over 100 shares'): $9,900 ÷ 100 = $99 PER SHARE, IN THEORY; $99 + $1 = $100.",
+  "LINES 9-11 (old: 'Buyback: it buys one share back. Ninety-nine shares, still one hundred each.' and visual 'you own a bigger slice'): the $100 buys 1 share at a fair $100; 99 shares left; $9,900 ÷ 99 = $100 per share, STILL $100; YOUR SLICE 1 OF 100 -> 1 OF 99 (you still hold 1 share of 99 instead of 1 of 100; no percentage is shown). The ring closes the gap: each of the 99 slices becomes 1/99 of the circle.",
+  "LINES 12-13 (old hook 'Over a trillion dollars, spent by companies on their own shares' and 'They paid six hundred sixty-five billion in dividends too.'): S&P 500, 12 MONTHS TO SEPT 2025 (date label on screen with both figures); BUYBACKS $1.020T (release: 'a record $1.020 trillion'; spoken 'over a trillion'); DIVIDENDS $664.9B (release: 'a record $664.9 billion'; spoken 'six hundred sixty-five billion' = round(664.9)); BOTH RECORDS (the release calls both records); SOURCE: S&P DOW JONES INDICES · RELEASE OF DEC 18, 2025. Bars drawn to one scale. The figures cover the 12 months to Sept 2025 (release of Dec 18, 2025); they were not updated, by owner order.",
+  "LINE 14 (old line word for word: 'Dividends are usually taxed when paid. Buyback gains, only when you sell.'; old visual title 'Taxes (taxable accounts)'; old description: 'rules vary by country and account type'): cards DIVIDENDS TAXED WHEN PAID / BUYBACK GAINS TAXED WHEN YOU SELL, note USUALLY, IN TAXABLE ACCOUNTS · RULES VARY BY COUNTRY, and US COMPANIES ALSO PAY A 1% TAX ON NET BUYBACKS (old spec comment and description: '1% US excise tax on net buybacks').",
+  "LINE 15 (old: 'And a buyback only helps if the company pays a fair price.' / description 'A buyback only helps remaining owners if the company doesn't overpay.' / old label 'overpay: they lose'): FAIR PRICE (tick) - YOUR SLICE KEEPS ITS VALUE (the example: $100 for a $100 share leaves $100 a share); OVERPAY (cross) - REMAINING OWNERS LOSE. No overpay amount is shown (the old spec has none).",
+  "LINE 16 (loop; old: 'Remember that the next time you hear...'): 'When a company hands back cash, ask...' flows into line 1; the end card repeats the question with SAME $100 ON DAY ONE · TAXES AND PRICE DIFFER (old description: 'the differences are taxes, timing and the price the company pays').",
+  "CUT from the old script: the spoken 'Why?' open loop, the old CTA card ('Same value. Different taxes.' / 'Follow for daily money lessons'). NOT ADDED: no company is named, no stock tip, no yield or tax rate, no newer buyback data.",
+  "PHOTO: P01 New York Stock Exchange building (wwward0, CC BY 2.0; the old spec's own hook and thumbnail photo); no person, no company logo.",
+  "VOICE: Chatterbox (films/_kit/voice.json). Numbers are words in `spoken`; captions show `text`. 'S&P 500' is spoken 'S and P five hundred'."
+ ]
+}
