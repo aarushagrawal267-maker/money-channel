@@ -1,0 +1,239 @@
+{
+ "title": "Credit Card Minimum Payment Trap: $5,000 Takes 16 Years",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$5,000 on a credit card, minimum payments only? 16 years.",
+     "spoken": "Five thousand dollars on a credit card, minimum payments only? Sixteen years.",
+     "hero": "frame 0: a plum, brushed-metal board; the question PAY ONLY THE MINIMUM? in huge type, a plain example card (drawn, no brand) reading BALANCE $5,000, a down arrow, and the payoff 16 YEARS already on screen; a pink pen ring lands round 16 YEARS on 'sixteen'",
+     "typed": "EXAMPLE CARD · 22% APR · NO NEW PURCHASES · PAY ONLY THE · MINIMUM? · (card) EXAMPLE CARD · BALANCE · $5,000 · 16 YEARS · TO PAY IT OFF, AT THE MINIMUM",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_bait",
+   "lines": [
+    {
+     "id": 2,
+     "text": "The statement looks harmless: minimum due, about $140.",
+     "spoken": "The statement looks harmless: minimum due, about a hundred and forty dollars.",
+     "hero": "whip right: the card-terminal photo and an example statement drop onto the board; NEW BALANCE $5,000.00 is big, the minimum due sits in a small box; the camera pushes in to it, a pink highlighter on 'minimum due' and a ring round $141.67 on 'hundred'",
+     "typed": "(statement, drawn for the film) CREDIT CARD STATEMENT · EXAMPLE ACCOUNT · NOT A REAL BANK · New balance $5,000.00 · Interest rate (APR) 22.00% · Minimum payment due $141.67 · EXAMPLE STATEMENT, DRAWN FOR THIS FILM · PHOTO: PAYING BY CARD",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "But that's just 1% of the balance, plus interest.",
+     "spoken": "But that's just one percent of the balance, plus interest.",
+     "hero": "down to the formula: MINIMUM DUE =, then 1% OF WHAT YOU OWE lands on 'one percent' and + THE MONTH'S INTEREST on 'interest'; the BALANCE and MINIMUM DUE bars arrive under it; small print: NEVER BELOW $35 · EXAMPLE TERMS: CARDS VARY",
+     "typed": "HOW THIS CARD SETS THE MINIMUM · MINIMUM DUE = · 1% OF WHAT YOU OWE · + THE MONTH'S INTEREST · NEVER BELOW $35 · EXAMPLE TERMS · CARDS VARY",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "So as the balance falls, the minimum falls too.",
+     "spoken": "So as the balance falls, the minimum falls too.",
+     "hero": "two bars under the formula, BALANCE (white) and MINIMUM DUE (pink), shrink together month by month (drawn to scale from the simulation), a down arrow landing on each 'falls'",
+     "typed": "BALANCE · MINIMUM DUE · FIRST 5 YEARS, TO SCALE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_road",
+   "lines": [
+    {
+     "id": 5,
+     "text": "You'd still owe more than half after five years.",
+     "spoken": "You'd still owe more than half after five years.",
+     "hero": "carriage return down-left to the start of the long chart: the balance line (white) starts at $5,000 and draws to the right, the interest paid (pink) piles up under its own line as it goes; at year 5 a marker lands: $2,736 STILL OWED",
+     "typed": "BALANCE STILL OWED · INTEREST PAID SO FAR · SPENT ON THE CARD: $5,000 · HALF · YEAR 5 · $2,736 STILL OWED · STILL OVER HALF · 0 · 5 · 10 · 15 YEARS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "Clearing it takes 16 years.",
+     "spoken": "Clearing it takes sixteen years.",
+     "hero": "the camera rides right along the line as it crawls to zero; 16 YEARS lands where it hits zero, with 197 MONTHLY PAYMENTS",
+     "typed": "16 YEARS · 197 MONTHLY PAYMENTS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "And you'd pay over $7,500 in interest.",
+     "spoken": "And you'd pay over seven and a half thousand dollars in interest.",
+     "hero": "the pink pile of interest has climbed past the $5,000 line: $7,673 IN INTEREST lands at its top on 'seven'",
+     "typed": "$7,673 · IN INTEREST",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "One and a half times what you spent.",
+     "spoken": "One and a half times what you spent.",
+     "hero": "a white bar of the $5,000 spent rises beside the end of the pink pile and the dashed spending line brightens: 1.5× lands on 'one and a half'",
+     "typed": "1.5× · $5,000 SPENT",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_fixed",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Now pay a fixed $300 a month instead.",
+     "spoken": "Now pay a fixed three hundred a month instead.",
+     "hero": "whip back to the chart's left end: a mint $300 EVERY MONTH tag lands on 'three hundred' and a mint balance line starts to dive",
+     "typed": "$300 EVERY MONTH",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "The debt is gone in under two years.",
+     "spoken": "The debt is gone in under two years.",
+     "hero": "the mint line hits zero at 21 months; 21 MONTHS lands on 'two years' with a mint check",
+     "typed": "21 MONTHS · DEBT GONE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 11,
+     "text": "Total interest: about $1,000.",
+     "spoken": "Total interest: about one thousand dollars.",
+     "hero": "pull back over the whole chart: the small mint pile of interest ($1,022 lands on 'thousand') against the pink mountain ($7,673)",
+     "typed": "$1,022 · INTEREST · EXAMPLE: $5,000 · 22% APR · MINIMUM = 1% OF BALANCE + INTEREST, $35 FLOOR · NO NEW PURCHASES · CARD TERMS VARY · NOT FINANCIAL ADVICE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_rule",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The rule: pay the full balance every month.",
+     "spoken": "The rule: pay the full balance every month.",
+     "hero": "up to the rule card under the hook: THE RULE, then 1 PAY IT IN FULL · EACH MONTH with a mint check",
+     "typed": "THE RULE · 1 · PAY IT IN FULL · EACH MONTH",
+     "gap_after": 0.3
+    },
+    {
+     "id": 13,
+     "text": "Can't? Pay the most you can, and stop using the card.",
+     "spoken": "Can't? Pay the most you can, and stop using the card.",
+     "hero": "2 CAN'T? PAY ALL YOU CAN lands; 3 + PAUSE THE CARD: the example card slides in and a PAUSED stamp slams on it on 'stop'",
+     "typed": "2 · CAN'T? PAY ALL YOU CAN · 3 · + PAUSE THE CARD · (card) EXAMPLE CARD · PAUSED (stamp)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 14,
+     "text": "Never pay just the minimum.",
+     "spoken": "Never pay just the minimum.",
+     "hero": "MINIMUM ONLY in pink, struck through by a pen on 'never'; the camera rises back to the opening frame (the Short loops into line 1)",
+     "typed": "MINIMUM ONLY (a pink pen strikes it through)",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fact": "The example: a $5,000 credit card balance, 22% APR, minimum payment = 1% of balance + interest with a $35 floor, no new purchases; simulated month by month (interest accrues, then the payment)",
+   "source": "Old spec pipeline/specs/014_minimum_payment_trap_us.py (Nov 2026; not researched again): 'Video 014 (global/US): the credit card minimum-payment trap. All numbers simulated here.' and simulate(): 'Monthly: interest accrues, then pay (minimum or fixed). Minimum = 1% of balance + interest, $35 floor.' Description: 'Assumptions: 22% APR (close to the 2026 US average for cards charging interest), minimum payment = 1% of balance + interest with a $35 floor, no new purchases. Minimum-payment formulas vary by card issuer; check your statement. Not financial advice.' On screen: 'EXAMPLE', 'CARD TERMS VARY', 'NOT FINANCIAL ADVICE'.",
+   "check": "facts.py repeats the old simulate() unchanged (it also records each month's balance, interest so far and minimum due for drawing)"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "First minimum due: $141.67 (1% of $5,000 + one month's interest at 22%/12) -> spoken 'about a hundred and forty dollars'; shown $141.67 on the example statement",
+   "source": "old spec: assert 140 <= first_min <= 143  # \"about a hundred and forty\"",
+   "check": "facts.py: same assert; MIN_TXT == '$141.67'"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "fact": "The minimum is 1% of the balance plus interest (never below $35), so it shrinks as the balance shrinks (bars drawn to scale for months 0-60 of the simulation; no figures shown)",
+   "source": "old spec: minimum = 1% of balance + interest with a $35 floor (example terms; formulas vary by issuer)",
+   "check": "facts.py: the month-by-month minimum never rises, the balance never rises, the minimum ends at the $35 floor"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "Balance still owed after 5 years of minimum payments: $2,736 (more than half of $5,000)",
+   "source": "old spec simulation: yearly balances bal_min (year 5 = $2,735.78)",
+   "check": "facts.py: assert bal_min[5] > BAL0 / 2; Y5_TXT == '$2,736'"
+  },
+  {
+   "lines": [
+    1,
+    6
+   ],
+   "fact": "Paying only the minimum, the $5,000 takes 197 months (16 years 5 months) to clear -> 'sixteen years'",
+   "source": "old spec: assert 16 <= m_min / 12 < 16.5, m_min  # \"sixteen years\"",
+   "check": "facts.py: same assert; m_min == 197; '16 YEARS', '197 MONTHLY PAYMENTS'"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "Total interest paying only the minimum: $7,673 -> 'over seven and a half thousand dollars'",
+   "source": "old spec: assert 7500 < int_min < 8000, int_min  # \"over seven and a half thousand\" (old visual showed f'Interest: ${int_min:,.0f}')",
+   "check": "facts.py: same assert; INT_MIN_TXT == '$7,673'"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "That interest is about 1.5x the $5,000 spent (7,673 / 5,000 = 1.53)",
+   "source": "old spec: assert 1.45 < int_min / BAL0 < 1.55  # \"one and a half times what you spent\"",
+   "check": "facts.py: same assert; RATIO_TXT == '1.5×'"
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "fact": "A fixed $300 a month clears the same $5,000 in 21 months -> 'under two years'",
+   "source": "old spec: m_fix, int_fix = simulate(fixed=300); assert m_fix < 24, m_fix  # \"under two years\"; description: 'Pay $300 a month and it's gone in 21 months for about $1,000.'",
+   "check": "facts.py: same assert; m_fix == 21; '21 MONTHS'"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "fact": "Total interest at $300 a month: $1,022 -> 'about one thousand dollars'",
+   "source": "old spec: assert 950 < int_fix < 1100, int_fix  # \"about one thousand dollars\"",
+   "check": "facts.py: same assert; INT_FIX_TXT == '$1,022'"
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "fact": "The rule: pay the full balance every month; if you can't, pay as much as you can and stop using the card until it's clear; never pay just the minimum (no figures)",
+   "source": "old spec scenes 7-8: 'The rule is simple. Pay the full balance every month. If you can't, pay as much as you can, and stop using the card until it's clear.' and the closing card 'Never pay just the minimum.'",
+   "check": "wording only"
+  }
+ ]
+}

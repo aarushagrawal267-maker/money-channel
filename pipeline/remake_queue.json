@@ -67,7 +67,8 @@
    "pillar": "case_study",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "L021_apple_1997"
   },
   {
    "old_id": "L010_netflix_blockbuster",
@@ -531,7 +532,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "096_minimum_payment_trap"
   },
   {
    "old_id": "042_kodak",

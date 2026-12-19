@@ -1,0 +1,149 @@
+{
+ "id": "096_minimum_payment_trap",
+ "film": true,
+ "format": "short",
+ "title": "Credit Card Minimum Payment Trap: $5,000 Takes 16 Years",
+ "description": "A $5,000 credit card balance at 22% APR. Pay only the minimum and it takes about 16 years and over $7,500 in interest to clear, about one and a half times what you spent. Pay a fixed $300 a month instead and it's gone in 21 months for about $1,000 in interest.\n\nThis is an example, simulated month by month. Assumptions: 22% APR (close to the 2026 US average for cards charging interest), minimum payment = 1% of balance + interest with a $35 floor, no new purchases. Minimum-payment formulas vary by card issuer; check your statement.\n\nFor education only. Not financial advice.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#creditcard #personalfinance #debt #moneytips #financialliteracy",
+ "tags": [
+  "credit card",
+  "minimum payment",
+  "credit card debt",
+  "APR",
+  "personal finance",
+  "debt payoff",
+  "money tips",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Trampa del pago mínimo: $5,000 tardan 16 años",
+   "summary": "Un saldo de $5,000 en la tarjeta de crédito al 22% anual. Si pagas solo el mínimo, tardas unos 16 años y pagas más de $7,500 en intereses. Con $300 fijos al mes, la deuda desaparece en 21 meses, con unos $1,000 de intereses."
+  },
+  "pt": {
+   "title": "Pagamento mínimo do cartão: US$ 5.000 levam 16 anos",
+   "summary": "Uma dívida de US$ 5.000 no cartão de crédito a 22% ao ano. Pagando só o mínimo, leva cerca de 16 anos e mais de US$ 7.500 em juros. Com US$ 300 fixos por mês, a dívida acaba em 21 meses, com cerca de US$ 1.000 de juros."
+  },
+  "hi": {
+   "title": "क्रेडिट कार्ड मिनिमम पेमेंट का जाल: $5,000 में 16 साल",
+   "summary": "22% सालाना ब्याज (APR) पर $5,000 का क्रेडिट कार्ड बकाया। सिर्फ़ मिनिमम पेमेंट करें तो चुकाने में करीब 16 साल और $7,500 से ज़्यादा ब्याज लगता है। हर महीने तय $300 दें तो कर्ज़ 21 महीनों में ख़त्म, करीब $1,000 ब्याज।"
+  },
+  "id": {
+   "title": "Jebakan Bayar Minimum Kartu Kredit: $5.000 Lunas 16 Tahun",
+   "summary": "Tagihan kartu kredit $5.000 dengan bunga 22% per tahun. Jika hanya membayar minimum, butuh sekitar 16 tahun dan lebih dari $7.500 bunga untuk melunasinya. Dengan cicilan tetap $300 per bulan, lunas dalam 21 bulan dengan bunga sekitar $1.000."
+  },
+  "de": {
+   "title": "Kreditkarte nur Mindestbetrag: 5.000 $ dauern 16 Jahre",
+   "summary": "5.000 $ Kreditkartenschulden zu 22 % Jahreszins. Wer nur den Mindestbetrag zahlt, braucht etwa 16 Jahre und zahlt über 7.500 $ Zinsen. Mit festen 300 $ im Monat ist die Schuld nach 21 Monaten weg, für rund 1.000 $ Zinsen."
+  },
+  "fr": {
+   "title": "Carte de crédit, paiement minimum : 5 000 $ en 16 ans",
+   "summary": "Un solde de 5 000 $ sur une carte de crédit à 22 % par an. En ne payant que le minimum, il faut environ 16 ans et plus de 7 500 $ d'intérêts pour le rembourser. Avec 300 $ fixes par mois, c'est réglé en 21 mois, pour environ 1 000 $ d'intérêts."
+  }
+ },
+ "thumbnail": {
+  "big": "16 YRS",
+  "line": "Paying only the minimum",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/credit_card_tap_terminal_hand.jpg",
+   "focus": [
+    0.75,
+    0.45
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Five thousand dollars on a credit card, minimum payments only? Sixteen years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The statement looks harmless: minimum due, about a hundred and forty dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But that's just one percent of the balance, plus interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So as the balance falls, the minimum falls too.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You'd still owe more than half after five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Clearing it takes sixteen years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And you'd pay over seven and a half thousand dollars in interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One and a half times what you spent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now pay a fixed three hundred a month instead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The debt is gone in under two years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Total interest: about one thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rule: pay the full balance every month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Can't? Pay the most you can, and stop using the card.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Never pay just the minimum.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_card_tap_terminal_hand.jpg"
+   }
+  }
+ ]
+}

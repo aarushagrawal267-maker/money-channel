@@ -1,0 +1,185 @@
+{
+ "duration": 39.812,
+ "cues": [
+  {
+   "type": "pencil",
+   "t": 3.33,
+   "gain": 0.6,
+   "dur": 0.45
+  },
+  {
+   "type": "impact",
+   "t": 3.38,
+   "gain": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 4.267,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 4.296,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 5.667,
+   "gain": 0.64
+  },
+  {
+   "type": "marker",
+   "t": 5.796,
+   "gain": 0.8
+  },
+  {
+   "type": "pencil",
+   "t": 6.816,
+   "gain": 0.6,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 7.967,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 8.202,
+   "gain": 0.3
+  },
+  {
+   "type": "tick",
+   "t": 12.0,
+   "gain": 0.5
+  },
+  {
+   "type": "tick",
+   "t": 13.194,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 14.1,
+   "gain": 0.8
+  },
+  {
+   "type": "clock",
+   "t": 14.53,
+   "gain": 0.25,
+   "dur": 3.17
+  },
+  {
+   "type": "impact",
+   "t": 16.16,
+   "gain": 0.25
+  },
+  {
+   "type": "impact",
+   "t": 17.7,
+   "gain": 0.4
+  },
+  {
+   "type": "impact",
+   "t": 19.83,
+   "gain": 0.45
+  },
+  {
+   "type": "pencil",
+   "t": 21.94,
+   "gain": 0.5,
+   "dur": 0.4
+  },
+  {
+   "type": "impact",
+   "t": 22.21,
+   "gain": 0.4
+  },
+  {
+   "type": "riser",
+   "t": 23.147,
+   "gain": 0.3,
+   "dur": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 23.767,
+   "gain": 0.55
+  },
+  {
+   "type": "slide",
+   "t": 24.77,
+   "gain": 0.3
+  },
+  {
+   "type": "impact",
+   "t": 27.91,
+   "gain": 0.35
+  },
+  {
+   "type": "pencil",
+   "t": 27.99,
+   "gain": 0.5,
+   "dur": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 28.7,
+   "gain": 0.65
+  },
+  {
+   "type": "impact",
+   "t": 30.011,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "t": 31.4,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 31.671,
+   "gain": 0.3
+  },
+  {
+   "type": "pencil",
+   "t": 32.94,
+   "gain": 0.5,
+   "dur": 0.35
+  },
+  {
+   "type": "slide",
+   "t": 35.3,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 36.09,
+   "gain": 1.0
+  },
+  {
+   "type": "pencil",
+   "t": 36.908,
+   "gain": 0.6,
+   "dur": 0.3
+  },
+  {
+   "type": "riser",
+   "t": 38.412,
+   "gain": 0.22,
+   "dur": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 38.6,
+   "gain": 0.8
+  }
+ ],
+ "room_tone": [
+  [
+   0,
+   39.812
+  ]
+ ]
+}
