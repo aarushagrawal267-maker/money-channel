@@ -181,17 +181,19 @@ def build(film, doc, ctx):
     add(Tag("PEOPLE", (px_ + jx_) / 2, dy - 530, 120, t_pp - 0.05, rgb=INK))
     add(Rule((px_ - 430, dy - 330), (jx_ + 430, dy - 330), t_pp + 0.05, dur=0.4, width=8, rgb=INK))
     slot(sx_, cyy, 1200, 800, L(23) - 0.4, t_out=t_sw)
-    slot(px_, cyy, 860, 640, L(23) - 0.35, t_out=t_av - 0.1)
-    slot(jx_, cyy, 860, 640, L(23) - 0.3, t_out=t_jon - 0.1)
+    slot(px_, cyy, 860, 700, L(23) - 0.35, t_out=t_av - 0.1)
+    slot(jx_, cyy, 860, 700, L(23) - 0.3, t_out=t_jon - 0.1)
     add(NameCard(sx_, cyy, 1200, 800, t_sw + 0.15, kicker="ITS OPERATING SYSTEM", name="NEXTSTEP", name_size=190,
                  lines=[("THE PLAN, DEC 1996:", t_sw + 0.45, MUTE), ("PARTS OF IT GO INTO MAC OS", t_sw + 0.45)],
                  line_size=95, rot=-0.8, bar=INK))
-    add(NameCard(px_, cyy, 860, 640, t_av - 0.1, kicker="APPLE'S SOFTWARE CHIEF", name="Avie Tevanian", t_name=t_av,
+    avie = add(NameCard(px_, cyy, 860, 700, t_av - 0.1, kicker="APPLE'S SOFTWARE CHIEF", name="Avie Tevanian", t_name=t_av,
                  name_size=150, lines=[("from NeXT", W(24, "Next") - 0.05, INK, "serif")], line_size=100, rot=0.8))
     add(Arrow((px_ - 450, cyy), (sx_ + 620, cyy), t_run - 0.05, dur=0.4, width=14, head=60, rgb=INK))
-    add(NameCard(jx_, cyy, 860, 640, t_jon - 0.1, kicker="APPLE'S HARDWARE CHIEF", name="Jon Rubinstein", t_name=t_jon,
+    jon = add(NameCard(jx_, cyy, 860, 700, t_jon - 0.1, kicker="APPLE'S HARDWARE CHIEF", name="Jon Rubinstein", t_name=t_jon,
                  name_size=150, lines=[("ex-NeXT", W(24, "former"), INK, "serif"), ("JOINED FEB 1997", W(24, "took") - 0.1)],
                  line_size=100, rot=-0.6))
+    # stage 4: both people cards 700 tall (were 640: Rubinstein's last line sat 0.029 of the card from its bottom edge)
+    assert min(avie.spare(doc.res()), jon.spare(doc.res())) >= 0.06, (avie.spare(doc.res()), jon.spare(doc.res()))
     note("APPLE PRESS RELEASE, DEC 20, 1996  ·  " + F.SRC_K98 + " (OFFICERS)", dx - 25, dy + 690, t_av + 0.3, max_w=3400)
     frame(L(23) + 0.45, dx - 40, dy, SW, SH, rot=0.2, strength=0.2, light=(sx_, dy - 250), radius=2500)
     frame(t_pp + 0.3, dx - 30, dy, SW, SH, zoom=Z * 1.02, rot=0.1, strength=0.2, light=(dx + 735, dy - 200), radius=2600)

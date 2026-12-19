@@ -225,6 +225,24 @@ assert 2 * MSFT < INV_CASH_1998 < 3 * MSFT     # two whole $150M blocks fit unde
 assert IMAC_Q4_98 == 278_000 and f"{IMAC_SHARE_Q4_98:.0%}" == "33%"
 assert f"{CASH[1998] / 1e9:.2f}" == "2.30" and round(NET[1998] / 1e6) == 309 and f"{SALES[1998] / 1e9:.2f}" == "5.94"
 
+# ---------------------------------------------------------------- stage 4 (chapter 6 and the finale): named from the source comments above
+# (no new research: every value below is already written in the [K01] [POD] [K97] [K98] [K99] [K26] comments)
+OSX_YEAR = 2001                                # [K01] Mac OS X released during 2001
+IPOD_DATE = _dt.date(2001, 10, 23)             # [POD] Apple press release Oct 23, 2001 (iPod)
+IPHONE_DATE = _dt.date(2007, 1, 9)             # [POD] Apple press release Jan 9, 2007 (iPhone)
+NEXT_CLOSED = _dt.date(1997, 2, 4)             # [K97] NeXT acquired Feb 4, 1997
+assert IPOD_DATE.year == OSX_YEAR              # "That same year, Apple introduced the iPod"
+assert IPHONE_DATE.year - 1998 == 9            # "the iPhone was nearly a decade away" (counted from fiscal 1998)
+assert f"{FY26['iphone'] / 1e9:.1f}" == "254.1" and round(FY26["iphone"] / 1e9) == 254   # "$254.1B" ("two hundred and fifty-four")
+assert round(iphone_share * 100) == 53 and iphone_share > 0.5                           # "over half" (53%)
+assert f"{SALES[1998] / 1e9:.2f}" == "5.94" and SALES[1998] < SALES[1997]                # 1998 sales on the 2026 scale
+assert round((1 - inv_left) * 100) == 82       # lesson three: "more than eighty percent" (−82%)
+assert RUNWAY_CASH == RUNWAY_MONTHS * RUNWAY_BURN   # the $9,000 bar ruled at every $3,000 gives exactly 3 months
+TEAM = (("Gil Amelio", "[K97] [PR97]"), ("Steve Jobs", "[PR97]"), ("Jony Ive", "[IVE]"), ("Jon Rubinstein", "[K98]"),
+        ("Avie Tevanian", "[K98]"), ("Fred Anderson", "[K98]"), ("Tim Cook", "[K98]"))   # lines 71-72, in the order spoken
+assert NEXT_CLOSED < IMAC_UNVEILED < IPOD_DATE < IPHONE_DATE
+
+
 if __name__ == "__main__":
     print(f"sales -{sales_drop_95_97:.1%} · 2y loss ${loss_2y/1e9:.2f}B · cash -{cash_drop_97/1e6:.0f}M · "
           f"FY26 ${profit_per_day_26/1e6:.0f}M/day -> 1997 loss in {days_to_earn_97_loss:.2f} days · MSFT "

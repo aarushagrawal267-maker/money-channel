@@ -2,10 +2,11 @@
 
 Long cinematic film, 1920x1080, **6:35.6 (395.58 s)**, 74 lines, 1,176 spoken words, 6 takes. "Apple in 1997: How a $1
 Billion Loss Became a Comeback". Airs Wednesday 23 Dec 2026, 23:30 IST. Remake of `L014_apple_1997` (owner order: no new
-research; only the old spec's facts). Built in stages by several agents (stages 1-3: 19 Dec 2026). **STATE: STAGE 3
-DONE.** Chapters 1-5 are built; chapter 6 and the finale are placeholders (the film builds and probes end to end).
-Nothing is uploaded, scheduled, committed or pushed. Next: stage 4 = chapter 6, the finale, the continuity and sound passes
-and the final render (the checklist at the end, LAYOUT.md, and "What stage 4 must know" under "Done (stage 3)").
+research; only the old spec's facts). Built in stages by several agents (stages 1-4: 19 Dec 2026). **STATE: FINISHED.**
+All six chapters and the finale are built, rendered (`out/final_captions.mp4`, 6:35.6) and reviewed; the pipeline files are
+written (`pipeline/specs/L021_apple_1997.json`, `output/L021_apple_1997.mp4`, `_thumb.png`, `_chapters.txt`). Nothing is
+uploaded, scheduled, committed or pushed (upload is the owner's pipeline's job; airs Wed 23 Dec 2026, 23:30 IST). See
+"Done (final stage, stage 4)".
 
 Models for structure and quality: `films/L020_index_funds/` (finished; its STATE.md has many tricks), `films/L019_costco/`,
 `films/L018_airlines/`. This film must NOT look like them (night / charcoal / blueprint): it is **`paper`: ONE
@@ -389,6 +390,155 @@ next entry's margin label. Second motif: DAYS (`DayCells`, one square = one day)
 - Ch4 E's falling marks are still falling during the whip to F (by design, motion blur).
 - The 47 of ch4's bottom line is also ch5 C's first black cell (asserted): a continuity the finale can point at.
 
+## Done (final stage, stage 4): chapter 6, the finale, the fixes, the continuity and sound passes, the render
+
+### What chapter 6 contains (`chapters/ch06.py`, entry 6, y = 15000; read its docstring)
+
+Stations were re-grouped from LAYOUT.md's first plan so the team gets its own station next to the money column:
+A 59-60, B 61-62, C 63-65, D 66-68, E 69-70, F 71-72.
+- A k0, 59-60, 5:02.8-5:14.2: eleven year squares 1997 -> 2007 (ONE SQUARE = ONE YEAR, dashed until they ink); the NeXT card of
+  ch5 F again over 1997 (BOUGHT FEB 1997, ITS SOFTWARE: NEXTSTEP; it shows whole at the right of margin label 6's hold); a black
+  arrow on "became" to Mac OS X (RELEASED 2001, ITS BASE: NEXTSTEP) on "Mac"; 1997-2001 ink on "two thousand one"; the iPod label
+  card (OCT 23, 2001) under 2001 on "iPod"; line 60: 2002-2007 ink on "seven", the iPhone card (INTRODUCED JAN 9, 2007) and P08
+  (STEVE JOBS PRESENTING THE IPHONE · A LATER PHOTO) on "iPhone", arrow Mac OS X -> iPhone and ITS SOFTWARE: FROM MAC OS X on
+  "built". Notes: MAC OS X: APPLE 10-K405, FISCAL 2001 · IPOD, IPHONE: APPLE PRESS RELEASES · THE SOFTWARE LINE: COMPUTER HISTORY
+  MUSEUM. Dates from facts.py (`OSX_YEAR`, `IPOD_DATE`, `IPHONE_DATE`, `NEXT_CLOSED`: stage-4 constants named from [K01] [POD] [K97]).
+- B k1, 61-62, 5:14.7-5:24.1: THE LOOP: a dashed pencil circle from "Notice", then four inked legs (counter-clockwise, `LoopArrow`)
+  and nodes (`Dot`): FOCUS (top) on "Focus", BETTER / PRODUCTS (left), PROFIT + CASH (bottom) on "profit", BIGGER / BETS (right) on
+  "bigger", the loop closes on "bets"; arrows from BIGGER BETS to the iPod card (OCT 2001) on "music" and P10 (AN IPHONE 5 · A LATER
+  MODEL) on "phone".
+- C k2, 63-65, 5:24.5-5:41.3: line 63 a closer shot of the left half (zoom 1.06-1.08, the right half bare): APPLE TODAY · FISCAL 2026,
+  one bar = all net sales ($478.8B), its iPhone part inks black on "iPhone", $254.1B ("$???.?B" until "two hundred"), 53% on "half",
+  the rest pale on "revenue", ALL OF APPLE · FY26_LABEL; line 64 pulls back: a red dashed box round it + HINDSIGHT tag on
+  "hindsight", NOT GUARANTEED (red) on "guaranteed", fiscal 1998's net sales on the SAME scale = a sliver ($5.94B) on "Sales",
+  STILL SHRINKING on "shrinking" (note: ONE SCALE: THE SLIVER IS ALL OF APPLE'S FISCAL 1998 SALES · sources · NOT ADJUSTED FOR
+  INFLATION), nine year squares 1998 -> 2006 ink on "nearly", the 2007 place red-dashed: 2007: IPHONE, 9 YEARS; line 65: A CHANCE
+  (black, double-ruled like a ledger total) on "chance", A RESULT struck in red on "result".
+- D k3, 66-68, 5:41.7-5:58.3: line 66 a closer shot of the left half: LESSON 1 (red tag) FOCUS; APPLE, 1997-1999: ≈ 15 PRODUCTS ->
+  4 LINES (small grid; 10-K405 FY98 / 10-K FY99); a hand list EACH MONTH (`ListSlip`, A LIST: AN ILLUSTRATION) writes on from
+  "List", STREAMING SERVICE 2 / GYM, NEVER USED / FREE TRIAL, FORGOTTEN struck in red on "cut"; line 67 pulls back: LESSON 2
+  RUNWAY, = CASH ÷ MONTHLY COSTS types on from "cash", the dashed bar waits from "divided"; line 68: $9,000 SAVED bar on "nine",
+  a red bracket $3,000 A MONTH on "three", then (on "runway ... three months") the bar ruled white at every $3,000 (the ch5 E idiom),
+  three month squares ink, = 3 MONTHS (ONE SQUARE = ONE MONTH · AN EXAMPLE: ILLUSTRATION). Same device as ch1 B's three DAY blocks.
+- E k4, 69-70, 5:58.7-6:09.8: line 69 a closer shot of the left two thirds: LESSON 3 COMPLEXITY / TIES UP CASH, FEWER PRODUCTS (small
+  grid) on "fewer"; APPLE'S INVENTORY · SEPT 1997 $437M on ch5 D's scale (4.4 px per $1M) on "inventory", shrinks to $78M (SEPT
+  1998) on "fell", the dashed ghost labelled −82% (red) on "eighty"; line 70 pulls back: FOR YOU, rows CARDS / ACCOUNTS /
+  SUBSCRIPTIONS of plain cards (`PlainCards`, THE CARDS: AN ILLUSTRATION) on their words, five struck in red on the second "fewer";
+  FEWER FEES, FEWER SURPRISES on their words.
+- F k5, 71-72, 6:10.3-6:19.4: THE TEAM (+ sources: APPLE 10-K FILINGS, FISCAL 1997–1998 · IVE: CNN, JUN 27, 2019); seven dashed slots
+  from line 71; row 1 on line 71: Gil Amelio (APPLE'S CEO UNTIL JULY 1997; "began the cuts · bought NeXT" on "cuts"), Steve Jobs
+  (INTERIM CEO FROM SEPT 1997; THE FOUR BOXES on "focus"); row 2 on line 72, each on its name: Jony Ive (INDUSTRIAL DESIGN, THE
+  IMAC'S LOOK), Jon Rubinstein (HARDWARE, ex-NeXT), Avie Tevanian (SOFTWARE, from NeXT), Fred Anderson (CFO, JOINED APRIL 1996),
+  Tim Cook (OPERATIONS, THE BORING FIX). On "much" a black double rule under the team (a ledger total); on "work" a red pencil arrow
+  out, and **the camera follows it into the money column** (whip 378.6 -> 379.2): 132,175 FISCAL 2026 is written as it lands
+  (scene.py now inks entry 6 at `W(72, "work") + 0.1` = 379.06, its NET PROFIT sits at yb + 930, under the double rule). The
+  chapter's last key, E(72) + 0.1, frames the money column at zoom 0.45 with the sheet's right edge at 53 % of the frame
+  (`ctx.mc_frame`), so the right 40 % is plain desk from then on.
+
+### The finale (`chapters/finale.py`, lines 73-74, then the hold to 395.58)
+
+- Hold on 132,175 to 379.91 (its double rule is drawn at 379.76), then ONE zoom about a fixed world point that lies on the
+  sheet's right edge (12 keys, smoothstep in log zoom, 379.91 -> 381.46): the column reveals itself upward, 309, 47, (161), (708),
+  (1,045), then the whole sheet. Because the fixed point sits at 55 % of the frame on the sheet's edge, no part of the sheet ever
+  enters the right 40 %. Then a 1.0 % push about the same point to the last frame; `film.fade_out` = 0.6 (scene.py).
+- Final composition: the whole ledger sheet at 5.5 %-55 % across, 13 %-63 % down; the six bottom lines re-set 1.2 x (`Grow`
+  wrapping each entry's period, figure and kind, about the column's right edge, during the pull-back) so they read at 1080p
+  (3.3 % of the frame height); on "And this one" each figure swells in turn, top to bottom, red to black; THE BOTTOM LINE (4.6 % of
+  the final frame height) above the money column; key under the sheet (2.9 %): NET INCOME, $ MILLIONS · ( ) IN RED = A LOSS ·
+  APPLE 10-K FILINGS; three red pencil rings sized for the final frame: the team row on "team", the grid of four lines (entry 4 D)
+  on "fewer products", the inventory shelf (entry 5 D) on "shelves". All finale items z 96. Typed text checked against rule 4.
+- **End screen, checked on the final render** (`out/final.mp4`, the right 40 % above the 74 % line, every 0.5 s from 379.0 s):
+  no red and no ink pixels from 379.58 s to the end; 379.58-380.0 s only the vignette at the top-right corner is darker (the hold on
+  132,175, plain desk); from 380.4 s the area differs from the 390 s frame only by grain (p99 15/255, max 33). The sheet's right edge
+  stays at <= 55.2 % of the frame for every frame of the last 16 s (computed from the camera). The burned captions of lines 73-74
+  run to 386.5 s in their centred band at 84-92 % of the height: end-screen elements should sit above that band.
+
+### Fixes (a)-(d) from the reviews of chapters 1-5
+
+- (a) Chapter 1's turn hold (79.5-79.8 s): scene.py aims chapter 1's hold further left and a little closer (keys at XMC - 726 / zoom
+  0.60 and XMC - 817 / 0.62; the other turns unchanged): MAC OS / AGING / LATE 1996: / A NEW OS? now sit >= 6 % inside the frame
+  and (1,045) keeps >= 6 % on the right. Aiming left brought the 10-K excerpt in cut at the left edge, so ch01.py now sinks that
+  excerpt back into the sheet (a `Veil`, 0.9) from "late" on line 16 (it has done its job on line 15; the OS labels are the hero).
+- (b) Chapter 5 station F, line 58: as the NeXT card lands the cash block (APPLE'S CASH, both bars, its note) sinks into the sheet
+  (`Veil` 0.88), so the last hold reads as three things: +$309M / ALIVE, sales STILL SHRINKING, the NeXT card and its arrow. Line
+  58's keys no longer push past Z * 1.02 and sit higher: FISCAL 1998 >= 8 % from the top, +$309M >= 8 % from the left (it was 5.3-7 %
+  by the margin tool; the reviewer saw 1-4 %). Line 56-57 keys raised 8-10 px for the same reason.
+- (c) Chapter 2 D: Avie Tevanian's and Jon Rubinstein's cards (and their slots) are 860 x 700 (were 640); `spare()` is asserted >= 0.06
+  for both (Rubinstein's was 0.029).
+- (d) Captions: `script.json` line 16 `text` "ageing" -> "aging" (18 words before and after; `spoken` untouched) AND the same word in
+  `audio/timing.json` segment 16 `caption` (the burned captions and the SRT are built from timing.json's `caption`, not from
+  script.json, so script.json alone would not have changed them). No voice step was run; nothing in the voice, the word times
+  (`audio/words.json`) or any scene time moved. (Caption word highlights are spread by letter share, so the later words of line 16
+  highlight about 0.06 s earlier.) Line 16's `hero` / `typed` now say AGING too; `beats.md` re-made with `make_beats.py` (0 warnings).
+
+### Continuity pass
+
+`out/contact_boundaries.jpg` (8 frames over 3 s around each of the five turns): every bottom line ((1,045) (708) (161) 47 309)
+reads in its hold, every margin label (2 ... 6) reads in its hold, the next entry's first item previews whole at the label's right
+(P02, P03, the ch4 excerpt arrives after, the ch5 cover, the NeXT card), nothing of one chapter shows in another. Repeats checked:
+ch1 C's red "?" box -> ch5 D's shelf and ch5 E's 2.4× (unchanged); Microsoft's $150M block ch3 C/F -> ch5 E (unchanged); the NeXT card
+ch5 F -> ch6 A (same kicker and line); ch4's grid -> ch5 E / ch6 D / ch6 E (small grids) / the finale's ring; ch5 D's inventory
+bar (same 4.4 px per $1M scale) -> ch6 E; the 47 of entry 4 = ch5 C's first black cell; the people cards of ch2 D/E, ch5 B/E ->
+ch6 F (same names, roles from the same sources). Spelling: AGING, LICENSE (US), NeXT only in serif; IPHONE / IMAC in cond as
+before. `margin.py` (stage-3 tool + stage-4 copy `scratchpad/L021s4/margin4.py`) over 0-396 s finds only false positives (a
+Grid2x2 without row headings; the veiled ch1 excerpt; $1.75B at 4.9 % for one 0.1 s sample in ch1 E, unchanged since stage 1).
+
+### Sound pass
+
+275 cues (boom 1, impact 15, pencil 71, pop 92, riser 6, slide 24, snip 5, stamp 5, ticks 10, whoosh 46). Per chapter 0.44 (ch1),
+0.76, 0.88, 1.01 (ch4: the cartons), 0.68, 0.70 (ch6) cues/s, the finale 0.62/s; densest 1-s window 4 cues (none louder than a
+pencil + whoosh). **The film's ONE boom** (gain 0.5) is chapter 5 E's 2.4× on "twice" (277.23 s), under its own impact (0.5): it is
+the payoff of the hook's red "?" box ("freed more than twice as much cash as Microsoft's famous investment"), the biggest reveal;
+the 132,175 at the end is a resolution and gets only its pencil + the riser. Quiet risers (gain 0.22, 1.1 s) peak during each
+margin label's hold (entries 2-6), and one (0.2, 1.5 s) under the last pull-back (all in `finale.py`, as L020). Mix: -16.45 ->
+**-15.0 LUFS integrated, true peak -1.5 dBFS, LRA 2.4** (measured again on the upload copy).
+
+### Render and review
+
+`tools/film_build.sh films/L021_apple_1997 final` (detached with `nohup setsid`, log `out/final_build.log`): `audio/sfx.wav`,
+`audio/mix.m4a`; `out/final.mp4` 11,867 frames 1920x1080 in 2,347 s (39 min, 3 workers; 1.29 GB); `out/final_captions.mp4`
+(highlighter) in 752 s (990 MB); `out/captions.srt` 177 cues; `credits.md` 10 images, all free, + recreations R0-R20. Length
+**395.57 s (6:35.6)**. Reviewed on the FINAL file: `out/contact_sheet_final.jpg` (29 frames over the captioned film, frame 0
+included), `out/final_turns_end.jpg` (each turn's hold, label and arrival, then 12 frames of the last 16 s), full-size frames
+(frame 0, 74.3 s AGING caption, 327.4 s, 376.6 s, 390 s, the fixed moments 76.8 / 119.2 / 299.8 / 300.6 s), the end-screen
+measurement above. Captions stay in their band and never sit on a figure. Before the render: a 720p draft of 300.3-395.6 s and 48
+frames pulled at the hit words (`out/draft_ch06_frames.jpg`: every hit lands on its word); after it two small timing edits only
+(= 3 MONTHS lands on "three months", D's last key at E(68) + 0.15; the finale's re-set 1.25 x -> 1.2 x so 132,175 clears the
+column rule), both in the final render. Nothing had to be re-rendered.
+Known, not fixed (shared tool): the highlighter captions are cut every 6 words, so 32 of 243 chunks end on a small word ("AND THE
+IPHONE WAS NEARLY A / DECADE AWAY.", "APPLE HAD ALREADY GONE SHOPPING FOR / A NEW ONE."). Changing that means changing the
+skill's `captions.py` (all films) or the caption text; neither is in this film's remit.
+
+### Thumbnail and pipeline
+
+- `meta.json` `thumb_t` = **2.6** (frame 0's composition, camera nearly still: the hook question, −$1.045B with its red double rule
+  just drawn on "lost", P01 and its credit line; NET LOSS · ONE FISCAL YEAR arrives later, at 3.3 s). `output/L021_apple_1997_thumb.png`
+  1440 x 810, 1.6 MB; looked at full size and at 320 x 180: the question and −$1.045B read.
+- `python3 tools/film_spec.py films/L021_apple_1997` -> `pipeline/specs/L021_apple_1997.json` (title 54 characters, 84 scenes = 74
+  lines + 10 photos), `output/L021_apple_1997.mp4` (618 MB, re-encoded crf 21 from the 990 MB captioned master; 395.57 s,
+  1920x1080, 12.5 Mb/s), `output/L021_apple_1997_chapters.txt` (9 chapters, first 0:00, the shortest 34 s).
+- Disk: `out/chunks`, `out/burn` and the six 720p drafts (`out/draft_ch0*.mp4` + logs) deleted; kept `out/final.mp4` (clean master,
+  the thumbnail's source), `out/final_captions.mp4`, `out/captions.srt` and the contact / strip sheets.
+
+### New in stage 4 (for anyone who reuses this film's code)
+
+- `items.py`: `LoopArrow`, `ListSlip` (`bottom()`), `PlainCards`, `Grow` (scale an item about an anchor, with pulses), `Dot`.
+- `facts.py` stage-4 block: `OSX_YEAR`, `IPOD_DATE`, `IPHONE_DATE`, `NEXT_CLOSED`, `TEAM` and asserts ($254.1B, 53 %, $5.94B, −82 %,
+  9 years, 3 months). `python3 facts.py` passes. `photos.json` recreations R18-R20.
+- `scene.py`: per-chapter hold aim for the turns (`hold`), entry 6 inked on "work", entry 6's NET PROFIT under its double rule.
+- Scratch tools (may be gone): `scratchpad/L021s4/` `margin4.py`, `still.py` (full-size stills with 5 % / 60 % / 74 % guides),
+  `endcheck.py` (the sheet edge's screen position for every frame of the last 16 s), `endscreen.py` (the right 40 % of an mp4),
+  `frames_small.py` (frames from an mp4 into a sheet).
+
+### Stage 4 lessons
+
+- An end screen that must be clean from the FIRST frame of the last 16 s cannot follow a pull-back that sweeps the board through the
+  right 40 %: end the last chapter ON the board's right edge (here the money column, the sheet's edge at 53 %), then zoom about a
+  fixed point that lies on that edge. Everything left of the point stays left of it at every zoom.
+- The burned captions come from `audio/timing.json` `caption`, not from `script.json` `text`: a caption-only fix must edit both.
+- A half-station shot (one line on half a station at zoom 1.04-1.08) works when the other half is EMPTY until the pull-back; ch6
+  uses it in C, D and E.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Stations | Bottom line inked after it | State |
@@ -398,14 +548,14 @@ next entry's margin label. Second motif: DAYS (`DayCells`, one square = one day)
 | 3 The rival's lifeline | `chapters/ch03.py` | 28-36 | 138.90 | 177.93 | 39.0 s | A 28, B 29-30, C 31-32, D 33-34, E 35, F 36 | (161) JUL–SEPT 1997 | BUILT (stage 2) |
 | 4 Four boxes | `chapters/ch04.py` | 37-45 | 179.93 | 225.67 | 45.7 s | A 37-38, B 39, C 40, D 41-42, E 43-44, F 45 | 47 OCT–DEC 1997 | BUILT (stage 3) |
 | 5 The iMac + the boring fix | `chapters/ch05.py` | 46-58 | 227.67 | 300.75 | 73.1 s | A 46-47, B 48-49, C 50-51, D 52-53, E 54-55, F 56-58 | 309 FISCAL 1998 | BUILT (stage 3) |
-| 6 What it bought | `chapters/ch06.py` | 59-72 | 302.75 | 379.36 | 76.6 s | (A 59-60, B 61-62, C 63, D 64-65, E 66-68, F 69-72) | 132,175 FISCAL 2026 (double rule) | placeholder |
-| Finale | `chapters/finale.py` | 73-74 | 379.86 | 386.28 | 6.4 s + 9.3 s tail (end 395.58) | the whole sheet | | placeholder (`_placeholder_finale`) |
+| 6 What it bought | `chapters/ch06.py` | 59-72 | 302.75 | 379.36 | 76.6 s | A 59-60, B 61-62, C 63-65, D 66-68, E 69-70, F 71-72 (+ the money column) | 132,175 FISCAL 2026 (double rule, inked on "work") | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 73-74 | 379.86 | 386.28 | 6.4 s + 9.3 s tail (end 395.58) | the whole sheet | | BUILT (stage 4) |
 
 Pauses between chapters: 2.00 s (the turn: money column + carriage return + margin label). YouTube chapters (`meta.json`):
-lines 1, 7, 17, 28, 37, 46, 52, 59, 66. **End screen**: the last 16 s are 379.58-395.58. The finale's pull-back starts at
-`E(72) + 0.1` (379.46, `ctx.t_final`) and should arrive by about 381; from then to the end nothing new may appear in the
-right 40 % of the frame. The placeholder already does this (`out/contact_custom.jpg`: the turn after ch1 at 79.65 /
-80.65 s, the end screen at 381.2 / 394.5 s: the sheet on the left 60 %, desk on the right).
+lines 1, 7, 17, 28, 37, 46, 52, 59, 66. **End screen**: the last 16 s are 379.58-395.58. Chapter 6's last key (E(72) + 0.1 =
+379.46) is already ON the money column with the sheet's edge at 53 % of the frame; the finale holds on 132,175 to 379.91, pulls
+back about a fixed point on the sheet's edge to 381.46 and holds: the right 40 % is plain desk for every frame of the last 16 s
+(measured on the final render, see "Done (final stage)").
 
 Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. The spoken text of each line: `script.json` (its `hero` and `typed`
 fields are the plan for each line; LAYOUT.md groups them into stations). Mind the SPOKEN respellings when calling `W()`:
@@ -554,10 +704,7 @@ draft), `beam5.py 9,14` (re-hear lines with Whisper beam 5).
       in and out), 720p drafts; STATE.md updated (see "Done (stage 2)").
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns in and out), 720p
       drafts; STATE.md updated (see "Done (stage 3)").
-- [ ] Stage 4: chapter 6, `chapters/finale.py` (the composed pull-back; the money column re-set bigger if it does not
-      read; end-screen check: nothing new in the right 40 % for the last 16 s), continuity pass over every turn,
-      sound pass (one boom at most: e.g. ch5 E's "more than twice"), `tools/film_build.sh films/L021_apple_1997 final`,
-      `out/contact_sheet_final.jpg`, `credits.md`, `tools/film_spec.py` (spec, upload copy, thumbnail: pick `thumb_t`
-      in the hook, frame 0 holds still for about 1.5 s; LOOK at the png).
+- [x] Stage 4: chapter 6, `chapters/finale.py`, fixes (a)-(d), continuity and sound passes, the final render and its review,
+      `credits.md`, `tools/film_spec.py` (spec, upload copy, thumbnail at 2.6 s, chapters file). See "Done (final stage)".
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job
       (airs Wed 23 Dec 2026, 23:30 IST).

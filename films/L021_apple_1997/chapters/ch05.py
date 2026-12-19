@@ -38,7 +38,7 @@ from kit import Tag, Txt
 from engine import PenMark, Print, Stamp, ease_in_out
 
 from items import (INK, MUTE, PAPER, PENCIL, RED, Arrow, Block, Bracket, CalendarPage, Cartons, Cover, CropPrint, DayCells,
-                   Grid2x2, Hatch, InkFig, NameCard, PriceTag, Rule, Shift)
+                   Grid2x2, Hatch, InkFig, NameCard, PriceTag, Rule, Shift, Veil)
 
 
 def build(film, doc, ctx):
@@ -309,12 +309,17 @@ def build(film, doc, ctx):
                        lines=[("ITS SOFTWARE: NEXTSTEP", t_sw + 0.1)], line_size=100, rot=-0.8, bar=INK))
     assert nxt.spare(res) >= 0.06, nxt.spare(res)
     add(Arrow((nx_ + 460, ny_), (fx + 2050, ny_), t_bgt - 0.1, dur=0.65, width=16, head=80, rgb=RED, sfx=True))
-    frame(L(56) + 0.45, fx - 850, fy - 62, 2000, 1400, zoom=1.06, rot=0.2, strength=0.2, light=(fx - 1200, fy - 350), radius=2200)
-    frame(t_309 + 0.4, fx - 845, fy - 62, 2000, 1400, zoom=1.07, rot=0.1, strength=0.2, light=(fx - 1200, fy - 300), radius=2200)
-    frame(t_23 + 0.3, fx - 840, fy - 60, 2000, 1400, zoom=1.075, rot=0.0, strength=0.2, light=(fx - 1000, fy + 250), radius=2300)
-    frame(t_alv + 0.25, fx - 835, fy - 60, 2000, 1400, zoom=1.08, rot=-0.1, strength=0.2, light=(fx - 700, fy - 400), radius=2300)
-    frame(t_but + 0.3, fx - 60, fy, SW, SH, zoom=Z, rot=-0.15, strength=0.2, light=(fx + 475, fy - 250), radius=2500)
-    frame(E(57) - 0.1, fx - 50, fy + 10, SW, SH, zoom=Z * 1.015, rot=-0.05, strength=0.2, light=(fx + 475, fy - 250), radius=2500)
-    frame(L(58) + 0.4, fx - 30, fy + 20, SW, SH, zoom=Z * 1.025, rot=0.05, strength=0.2, light=(fx + 470, fy + 450), radius=2400)
-    frame(t_nxt + 0.2, fx - 10, fy + 25, SW, SH, zoom=Z * 1.035, rot=0.15, strength=0.2, light=(fx + 600, fy + 500), radius=2400)
-    frame(E(58) + 0.1, fx + 10, fy + 30, SW, SH, zoom=Z * 1.045, rot=0.25, strength=0.2, light=(fx + 900, fy + 500), radius=2500)
+    # stage 4: as the NeXT card lands, the cash block (line 56's beat) sinks back into the sheet, so the last hold reads as
+    # three things: the year's profit (+$309M, ALIVE), sales still shrinking, and the NeXT card with its arrow out
+    add(Veil(film, ctx.ledger, fx - 1800, fy + 20, fx - 30, fy + 600, t_sw - 0.35, strength=0.88, dur=0.6))
+    frame(L(56) + 0.45, fx - 850, fy - 70, 2000, 1400, zoom=1.06, rot=0.2, strength=0.2, light=(fx - 1200, fy - 350), radius=2200)
+    frame(t_309 + 0.4, fx - 845, fy - 70, 2000, 1400, zoom=1.07, rot=0.1, strength=0.2, light=(fx - 1200, fy - 300), radius=2200)
+    frame(t_23 + 0.3, fx - 840, fy - 68, 2000, 1400, zoom=1.075, rot=0.0, strength=0.2, light=(fx - 1000, fy + 250), radius=2300)
+    frame(t_alv + 0.25, fx - 835, fy - 68, 2000, 1400, zoom=1.08, rot=-0.1, strength=0.2, light=(fx - 700, fy - 400), radius=2300)
+    frame(t_but + 0.3, fx - 60, fy - 10, SW, SH, zoom=Z, rot=-0.15, strength=0.2, light=(fx + 475, fy - 250), radius=2500)
+    frame(E(57) - 0.1, fx - 50, fy - 10, SW, SH, zoom=Z * 1.01, rot=-0.05, strength=0.2, light=(fx + 475, fy - 250), radius=2500)
+    # line 58 (stage 4 re-frame): no push past Z * 1.02, the keys a little higher, so FISCAL 1998 keeps >= 8 % from the top
+    # and +$309M >= 8 % from the left while the light moves to the NeXT card and its arrow
+    frame(L(58) + 0.4, fx - 40, fy - 20, SW, SH, zoom=Z * 1.012, rot=0.05, strength=0.2, light=(fx + 470, fy + 300), radius=2500)
+    frame(t_nxt + 0.2, fx - 30, fy - 18, SW, SH, zoom=Z * 1.016, rot=0.12, strength=0.2, light=(fx + 550, fy + 400), radius=2400)
+    frame(E(58) + 0.1, fx - 20, fy - 15, SW, SH, zoom=Z * 1.02, rot=0.2, strength=0.2, light=(fx + 800, fy + 450), radius=2500)

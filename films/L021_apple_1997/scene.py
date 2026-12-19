@@ -161,12 +161,14 @@ def build_film(doc):
         v, period = F.BOTTOM_LINE[ch]
         yb = band_y(ch)
         tin = t1(ch) + 0.1                                 # written while the camera swings in from the last station
+        if ch == 6:                                        # stage 4: the last one is written as chapter 6's camera lands on it
+            tin = W(LINES[6][1], "work") + 0.1             # (ch06.py follows the team's arrow into the column on "work")
         red = v < 0
         lab = film.add(Txt(period, XM1 - 400, yb - 620, 300, tin - 0.15, rgb=MUTE, align="right", track=0.08))
         fig = film.add(InkFig(F.ledger(v), XM1 - 400, yb + 420, 1150, tin, rgb=RED if red else INK, align="right", dur=0.5,
                               total=(ch == 6), t_total=tin + 0.7))
-        kind = film.add(Txt("NET LOSS" if red else "NET PROFIT", XM1 - 400, yb + 760, 200, tin + 0.3, rgb=RED if red else MUTE,
-                            align="right", track=0.12))
+        kind = film.add(Txt("NET LOSS" if red else "NET PROFIT", XM1 - 400, yb + (930 if ch == 6 else 760), 200, tin + 0.3,
+                            rgb=RED if red else MUTE, align="right", track=0.12))   # (ch 6: under its double rule)
         ctx.entries[ch] = types.SimpleNamespace(period=lab, fig=fig, kind=kind, t=tin, x=XM1 - 400, y=yb + 420)
 
     # ---------------------------------------------------------------- chapters
@@ -185,13 +187,19 @@ def build_film(doc):
     # In the 2.0 s pause after chapter ch: right into the money column (its bottom line is inked at E(last) + 0.1 and
     # stands complete from about E + 0.6), then the carriage return (E + 0.85 .. L(next) - 0.55): a fast pull-back
     # across the sheet and down into the next entry's margin label, held from L(next) - 0.55 to L(next) - 0.05.
+    # Stage 4: chapter 1's station F keeps its right column (MAC OS, AGING, LATE 1996:, A NEW OS? from x = fx + 1058) in
+    # the hold, so its hold is aimed further LEFT and a little closer: those labels sit >= 6 % inside the frame instead of
+    # 1-3 % from its edge, and (1,045) keeps >= 6 % on the right (ch01.py sinks the 10-K excerpt beside them on line 16).
+    # Chapters 2-5 keep F's text left of fx + 950, which the standard aim leaves fully out of frame.
+    hold = {1: ((XMC - 726, 0.60), (XMC - 817, 0.62))}
     for ch in range(1, 6):
         e = ctx.entries[ch]
         a_, b_ = t1(ch), t0(ch + 1)
         yb, yn = band_y(ch), band_y(ch + 1)
-        film.cam(a_ + 0.50, XMC - 200, yb + 140, 0.56, 0.4)              # the money column: the bottom line is inked
+        (h1x, h1z), (h2x, h2z) = hold.get(ch, ((XMC - 200, 0.56), (XMC - 340, 0.58)))
+        film.cam(a_ + 0.50, h1x, yb + 140, h1z, 0.4)                      # the money column: the bottom line is inked
         film.focus(a_ + 0.50, XMC, yb, 3600, 0.15)
-        film.cam(a_ + 0.85, XMC - 340, yb + 160, 0.58, 0.3)
+        film.cam(a_ + 0.85, h2x, yb + 160, h2z, 0.3)
         film.focus(a_ + 0.85, XMC, yb, 3600, 0.15)
         tm = a_ + 0.85 + 0.5 * (b_ - 0.55 - a_ - 0.85)                  # the carriage return: a fast pull-back across the sheet
         film.cam(tm, (XL + XR) / 2, (yb + yn) / 2 + 300, 0.19, 0.0)

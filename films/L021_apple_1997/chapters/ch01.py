@@ -30,7 +30,7 @@ import kit
 from kit import Tag, Txt
 from engine import PenMark, Print, Stamp
 
-from items import (INK, MUTE, PENCIL, RED, Arrow, Block, DayCells, Entries, Excerpt, Hatch, QuoteSlip, Rule)
+from items import (INK, MUTE, PENCIL, RED, Arrow, Block, DayCells, Entries, Excerpt, Hatch, QuoteSlip, Rule, Veil)
 
 
 def build(film, doc, ctx):
@@ -237,6 +237,10 @@ def build(film, doc, ctx):
     assert exc.margin(res) >= 0.07, exc.margin(res)                # every row sits on the paper (stage-2 fix)
     for (px, py), wd in exc.spans(res, F.Q_TURNOVER):
         add(PenMark("underline", px, py + 70, wd + 30, 14, t_in=W(15, "significant") + 0.1, dur=0.9, width=14, seed=5, rot=0.8, rgb=ctx.RED))
+    # stage 4: once line 16 moves on to the OS, the excerpt (line 15's beat) sinks back into the sheet, so the turn's hold
+    # (scene.py aims it to keep MAC OS / AGING / LATE 1996: >= 6 % inside the frame) shows no slip cut at its left edge
+    add(Veil(film, ctx.ledger, xx - exw / 2 - 90, exy - exh / 2 - 90, xx + exw / 2 + 90, exy + exh / 2 + 90, W(16, "late") - 0.1,
+             strength=0.9, dur=0.9))
     rx2 = fx + 1360
     add(Tag("MAC OS", rx2, fy - 620, 120, L(16) - 0.05, rgb=INK))
     add(Txt("AGING", rx2, fy - 300, 190, W(16, "ageing") - 0.05, rgb=ctx.RED, track=0.06))      # US spelling (voice: "ageing")

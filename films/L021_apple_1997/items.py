@@ -47,6 +47,12 @@ Written for L021 stage 3 (chapters 4-5):
     CalendarPage a month page of day squares with numbers (first weekday, a red pencil ring round one day)
     Cover       a plain sheet lying over a photo that slides away on cue (the reveal)
     CropPrint   a Print that shows only a crop (l, t, r, b fractions) of its photo
+Written for L021 stage 4 (chapter 6 and the finale):
+    LoopArrow   one leg of a loop diagram: an arc with an arrowhead that draws on (negative sweep = counter-clockwise)
+    ListSlip    a white slip with a hand list (ILLUSTRATION: generic rows); rows write on, struck in red pencil on cue
+    PlainCards  plain plastic cards (ILLUSTRATION: no brand) with a kind label; pop in, struck out in red on cue
+    Grow        scales another item about an anchor (the money column re-set bigger in the finale; pulses read it in turn)
+    Dot         a small ink dot that pops in (a node of a loop diagram)
 
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module. Worth copying when a chapter needs them: L020 `Ticket`, `PieCut`, `Balance`,
@@ -1606,3 +1612,241 @@ class CropPrint(Print):
         ip = skia.Paint(AntiAlias=True); ip.setAlphaf(a)
         c.drawImageRect(img, src, skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h), SAMPLING, ip)
         c.restore()
+
+
+# ====================================================================== written for L021 stage 4 (chapter 6 and the finale)
+
+class LoopArrow(Item):
+    """An arc of a ring with an arrowhead at its end, drawn on (pen): one leg of a loop diagram.
+    LoopArrow(x, y, r, a0, sweep, t_in, dur=0.5, width=16, head=70, rgb=INK)   a0 in degrees (0 = 3 o'clock, -90 = 12
+    o'clock); a NEGATIVE sweep runs counter-clockwise on screen."""
+    z = 24
+
+    def __init__(self, x, y, r, a0, sweep, t_in, dur=0.5, width=16, head=70, rgb=INK, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.a0, self.sweep, self.dur, self.wd, self.head, self.rgb = x, y, r, a0, sweep, dur, width, head, rgb
+
+    def bounds(self, res):
+        R = self.r + self.head + 300
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.4, {"dur": round(max(0.3, self.dur), 2)})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd)
+        R = skia.Rect.MakeLTRB(self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r)
+        c.drawArc(R, self.a0, self.sweep * u, False, p)
+        if u < 0.12:
+            return
+        th = math.radians(self.a0 + self.sweep * u)
+        ex, ey = self.x + self.r * math.cos(th), self.y + self.r * math.sin(th)
+        d = -1.0 if self.sweep < 0 else 1.0                  # tangent direction of travel
+        tx, ty = -math.sin(th) * d, math.cos(th) * d
+        ang = math.atan2(ty, tx); h = self.head * clamp((u - 0.12) * 4)
+        hp = skia.Path()
+        hp.moveTo(ex + math.cos(ang) * h * 0.55, ey + math.sin(ang) * h * 0.55)
+        hp.lineTo(ex + math.cos(ang + 2.5) * h, ey + math.sin(ang + 2.5) * h)
+        hp.lineTo(ex + math.cos(ang - 2.5) * h, ey + math.sin(ang - 2.5) * h)
+        hp.close()
+        c.drawPath(hp, paint(self.rgb, a))
+
+
+class ListSlip(Item):
+    """A white slip with a hand list on it (an ILLUSTRATION: generic rows, no amounts, no brands): a title, then rows
+    that write on one by one; a row can be struck through in red pencil on cue (it greys out).
+    ListSlip(x, y, w, h, t_in, title="EACH MONTH", rows=[("RENT", t), ("GYM, NEVER USED", t, t_strike)], size=95, rot=0)
+    (x, y) = centre. row_y(i) = baseline of row i in slip coordinates."""
+    z = 14
+
+    def __init__(self, x, y, w, h, t_in, title="", rows=(), size=95, rot=0.0, note="", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.title, self.rows, self.size, self.rot, self.note = x, y, w, h, title, list(rows), size, rot, note
+        self.pad = w * 0.1
+        self.lead = size * 1.55
+
+    def row_y(self, i):
+        return -self.h / 2 + self.h * 0.1 + self.size * 2.45 + i * self.lead
+
+    def bottom(self):
+        """Paper left under the last row's baseline, as a share of the slip height (keep >= 0.06)."""
+        return (self.h / 2 - self.row_y(len(self.rows) - 1)) / self.h
+
+    def bounds(self, res):
+        r = max(self.w, self.h) * 0.75 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        out = [("pop", self.t_in, 0.5, {})]
+        ts = [r[1] for r in self.rows]
+        if len(ts) > 1:
+            out.append(("pencil", ts[0], 0.35, {"dur": round(max(0.3, ts[-1] - ts[0] + 0.3), 2)}))
+        st = sorted(r[2] for r in self.rows if len(r) > 2 and r[2] is not None)
+        if st:
+            out.append(("pencil", st[0], 0.5, {"dur": round(max(0.3, st[-1] - st[0] + 0.3), 2)}))
+        return out
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        off = 16 + 60 * lift
+        c.drawRect(skia.Rect.MakeXYWH(-W / 2 + off * 0.4, -H / 2 + off, W, H), paint((60, 50, 40), 0.33 * a, blur=24 + 46 * lift))
+        c.drawRect(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), paint(PAPER, a))
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.16 * a, 1.0)
+        lx, wd = -W / 2 + self.pad, W - 2 * self.pad
+        y0 = -H / 2 + H * 0.1 + self.size * 0.9
+        if self.title:
+            ts = min(self.size * 0.95, kit.fit(res, self.title, wd, "cond", 0.08))
+            draw_text(c, res, self.title, lx, y0, ts, "cond", PAPER_MUTE, a, 0.08, "left")
+            c.drawLine(lx, y0 + self.size * 0.35, W / 2 - self.pad, y0 + self.size * 0.35, paint(PAPER_MUTE, 0.6 * a, stroke=6))
+        for i, r in enumerate(self.rows):
+            txt, ti = r[0], r[1]
+            tst = r[2] if len(r) > 2 else None
+            u = ramp(t, ti, 0.3)
+            if u <= 0:
+                continue
+            y = self.row_y(i)
+            size = min(self.size, kit.fit(res, txt, wd, "cond", 0.04))
+            grey = ramp(t, tst, 0.35) if tst is not None else 0.0
+            rgb = tuple(int(INK[k] + (PAPER_MUTE[k] - INK[k]) * grey) for k in range(3))
+            tw_ = text_width(res, txt, size, "cond", 0.04)
+            c.save(); c.clipRect(skia.Rect.MakeLTRB(lx - 20, y - size * 1.3, lx + tw_ * ease_out_cubic(u) + 4, y + size * 0.5))
+            draw_text(c, res, txt, lx, y, size, "cond", rgb, a, 0.04, "left")
+            c.restore()
+            if tst is not None:
+                v = ease_out_cubic(ramp(t, tst, 0.3))
+                if v > 0:
+                    sp = paint(RED, 0.92 * a, stroke=max(10, size * 0.13))
+                    ym = y - size * 0.33
+                    c.drawLine(lx - 14, ym + 6, lx - 14 + (tw_ + 28) * v, ym - 6 * v, sp)
+        if self.note:
+            ns = min(self.size * 0.62, kit.fit(res, self.note, wd, "cond", 0.08))
+            draw_text(c, res, self.note, lx, H / 2 - H * 0.05, ns, "cond", PAPER_MUTE, a, 0.08, "left")
+        c.restore()
+
+
+class PlainCards(Item):
+    """Plain plastic cards drawn in ink (an ILLUSTRATION: no brand, no number), each with a small kind label (CARD,
+    ACCOUNT, SUBSCRIPTION): they pop in on cue and can be struck out in red pencil on cue (the card greys out).
+    PlainCards([dict(x, y, w=460, h=290, rot=0, t=..., label="CARD", strike=None)])"""
+    z = 18
+
+    def __init__(self, cards, t_out=None, z=None, sfx=True):
+        cards = [dict(c_) for c_ in cards]
+        super().__init__(min(c_["t"] for c_ in cards) - 0.05, t_out, z, sfx)
+        self.cards = cards
+
+    def bounds(self, res):
+        xs = [c_["x"] for c_ in self.cards]; ys = [c_["y"] for c_ in self.cards]
+        m = max(max(c_.get("w", 460), c_.get("h", 290)) for c_ in self.cards)
+        return skia.Rect.MakeLTRB(min(xs) - m, min(ys) - m, max(xs) + m, max(ys) + m)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        ts = sorted(c_["t"] for c_ in self.cards)
+        out = [("pop", ts[0], 0.45, {})]
+        if len(ts) > 3:
+            out.append(("ticks", ts[2], 0.3, {}))
+        st = sorted(c_["strike"] for c_ in self.cards if c_.get("strike") is not None)
+        if st:
+            out.append(("snip", st[0], 0.55, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t)
+        if a0 <= 0:
+            return
+        for cd in self.cards:
+            s, a, lift = drop_anim(t, cd["t"], 0.35)
+            a *= a0
+            if a <= 0:
+                continue
+            w, h = cd.get("w", 460), cd.get("h", 290)
+            grey = ramp(t, cd["strike"] + 0.1, 0.35) if cd.get("strike") is not None else 0.0
+            c.save(); c.translate(cd["x"], cd["y"]); c.rotate(cd.get("rot", 0.0) + 2.0 * lift); c.scale(s, s)
+            r = skia.Rect.MakeLTRB(-w / 2, -h / 2, w / 2, h / 2)
+            rr = skia.RRect.MakeRectXY(r, h * 0.09, h * 0.09)
+            c.drawRRect(skia.RRect.MakeRectXY(r.makeOffset(8, 12), h * 0.09, h * 0.09), paint((60, 50, 40), 0.25 * a, blur=14))
+            ca = a * (1 - 0.55 * grey)
+            c.drawRRect(rr, paint(PAPER, ca))
+            sw = max(6.0, h * 0.03)
+            c.drawRRect(rr, paint(INK, 0.85 * ca, stroke=sw))
+            c.drawRect(skia.Rect.MakeLTRB(-w / 2, -h * 0.30, w / 2, -h * 0.14), paint(INK, 0.7 * ca))      # a plain stripe
+            c.drawRoundRect(skia.Rect.MakeLTRB(-w * 0.38, -h * 0.04, -w * 0.20, h * 0.14), 10, 10, paint(INK, 0.55 * ca, stroke=sw * 0.8))
+            lab = cd.get("label", "")
+            if lab:
+                size = min(h * 0.2, kit.fit(res, lab, w * 0.84, "cond", 0.06))
+                draw_text(c, res, lab, w * 0.42, h * 0.38, size, "cond", INK, ca, 0.06, "right")
+            if cd.get("strike") is not None:
+                v = ease_out_cubic(ramp(t, cd["strike"], 0.22))
+                if v > 0:
+                    sp = paint(RED, 0.95 * a, stroke=max(14, h * 0.07))
+                    c.drawLine(-w * 0.55, h * 0.42, -w * 0.55 + w * 1.1 * v, h * 0.42 - h * 0.84 * v, sp)
+            c.restore()
+
+
+class Grow(Item):
+    """Scales another item about an anchor (ax, ay): drawn at s0 until t0, grows to s1 over dur, then stays; optional
+    pulses (t, amp, dur) add a brief swell (a figure 'read' in turn). Replace the child in film.items with the Grow.
+    Grow(child, ax, ay, s0=1.0, s1=1.25, t0=.., dur=0.8, pulses=())"""
+
+    def __init__(self, child, ax, ay, s0=1.0, s1=1.25, t0=0.0, dur=0.8, pulses=()):
+        super().__init__(child.t_in, child.t_out, child.z, child.sfx)
+        self.child, self.ax, self.ay, self.s0, self.s1, self.t0, self.dur, self.pulses = child, ax, ay, s0, s1, t0, dur, list(pulses)
+
+    def scale(self, t):
+        s = self.s0 + (self.s1 - self.s0) * ease_in_out(ramp(t, self.t0, self.dur))
+        for tp, amp, d in self.pulses:
+            if tp <= t < tp + d:
+                s *= 1 + amp * math.sin(math.pi * (t - tp) / d)
+        return s
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def bounds(self, res):
+        bb = self.child.bounds(res)
+        if bb is None:
+            return None
+        k = max(self.s0, self.s1) * 1.15
+        return skia.Rect.MakeLTRB(self.ax + (bb.left() - self.ax) * k, self.ay + (bb.top() - self.ay) * k,
+                                  self.ax + (bb.right() - self.ax) * k, self.ay + (bb.bottom() - self.ay) * k)
+
+    def cues(self):
+        return self.child.cues() if self.sfx else []
+
+    def shakes(self):
+        return self.child.shakes()
+
+    def draw(self, c, res, t):
+        s = self.scale(t)
+        c.save(); c.translate(self.ax, self.ay); c.scale(s, s); c.translate(-self.ax, -self.ay)
+        self.child.draw(c, res, t); c.restore()
+
+
+class Dot(Item):
+    """A small filled ink dot that pops in (a node of a loop diagram). Dot(x, y, r, t_in, rgb=INK)"""
+    z = 25
+
+    def __init__(self, x, y, r, t_in, rgb=INK, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.r, self.rgb = x, y, r, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.r - 60, self.y - self.r - 60, self.x + self.r + 60, self.y + self.r + 60)
+
+    def draw(self, c, res, t):
+        u = ease_out_back(ramp(t, self.t_in, 0.25), 1.6)
+        a = self.fade(t) * ramp(t, self.t_in, 0.1)
+        if u > 0 and a > 0:
+            c.drawCircle(self.x, self.y, self.r * u, paint(self.rgb, a))

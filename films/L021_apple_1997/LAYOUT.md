@@ -145,7 +145,8 @@ are credited by role, as the old spec names them; nothing heroic, say what was h
   Microsoft's $150M on one scale: `2.4×`; ch1 C's red "?" box opens. F k5 55-58: NameCard Tim Cook (OPERATIONS · JOINED
   MARCH 1998 · FROM COMPAQ) + P09 (LATER PHOTO); fiscal 1998: `+$309M`, cash `$2.3B` next to $1.46B; line 57: ch1 D's
   sales bars again, 1998 the shortest: STILL SHRINKING; line 58: the NeXT card again, a red arrow out.
-- **Ch 6 WHAT IT BOUGHT** (entry 6). A k0 59-60: a timeline in ink: NeXT -> MAC OS X (2001, NeXT ROOTS) -> IPOD (2001)
+- **Ch 6 WHAT IT BOUGHT** (entry 6; BUILT in stage 4 with A 59-60, B 61-62, C 63-65, D 66-68, E 69-70, F 71-72 and the camera
+  ending ON the money column: see `chapters/ch06.py` and STATE.md "Done (final stage)"; the plan as first written:). A k0 59-60: a timeline in ink: NeXT -> MAC OS X (2001, NeXT ROOTS) -> IPOD (2001)
   -> IPHONE (JAN 2007), note COMPUTER HISTORY MUSEUM · APPLE PRESS RELEASES; P08 (Jobs presenting the iPhone, LATER
   PHOTO) or P10 (an iPhone, a later model). B k1 61-62: the loop drawn in ink with `Arrow`s: FOCUS, BETTER PRODUCTS,
   PROFIT + CASH, BIGGER BETS (with the iPod and iPhone on it). C k2 63: one bar = revenue, FISCAL 2026, $478.8B; the
@@ -155,7 +156,9 @@ are credited by role, as the old spec names them; nothing heroic, say what was h
   MONTHS as three month squares (`F.RUNWAY_*`, ILLUSTRATION). F k5 69-72: LESSON 3: the inventory blocks again, −82%;
   a fan of cards / subscriptions mostly struck (drawn generic, no brands); the film's NameCards gathered in one row:
   Amelio · Jobs · Ive · Rubinstein · Tevanian · Anderson · Cook (on their names). Chapter 6 stops at `E(72) + 0.1`.
-- **Finale (lines 73-74, `chapters/finale.py`)**: see below.
+- **Finale (lines 73-74, `chapters/finale.py`)**: BUILT in stage 4 (a hold on 132,175, then one zoom about a fixed point ON
+  the sheet's right edge, so nothing ever enters the right 40 %; the money column re-set 1.2 x and read top to bottom;
+  three red pencil rings; THE BOTTOM LINE). See STATE.md "Done (final stage)" and the plan below.
 
 ## The composed final pull-back (the end screen needs the right 40 % calm for the last 16 s)
 
