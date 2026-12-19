@@ -1,0 +1,208 @@
+{
+ "title": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Retire on a million? The 4% rule says $40,000 a year.",
+     "spoken": "Retire on a million? The four percent rule says forty thousand a year.",
+     "hero": "frame 0: a dark walnut desk under a warm lamp; RETIRE ON $1 MILLION? in huge cream type; under it a walnut counting tray of 100 brass coins (1 COIN = $10,000, the tray = $1,000,000); four coins already glow; on 'four percent' a brass tag 4% RULE; on 'forty thousand' the four coins lift out of the tray and slide into a stack beside $40,000 A YEAR",
+     "typed": "RETIRE ON $1 MILLION? · 1 COIN = $10,000 · $1,000,000 · 4% RULE · $40,000 · A YEAR",
+     "gap_after": 0.25
+    },
+    {
+     "id": 2,
+     "text": "That's year one. Then raise it with inflation.",
+     "spoken": "That's year one. Then raise it with inflation.",
+     "hero": "whip right: the four coins stand as a tall stack on the desk, YEAR 1 · $40,000; on 'inflation' an arrow + INFLATION draws towards an empty second stack",
+     "typed": "YEAR 1 · $40,000 · + INFLATION",
+     "gap_after": 0.15
+    },
+    {
+     "id": 3,
+     "text": "At 3%, year two is $41,200.",
+     "spoken": "At three percent, year two is forty-one thousand two hundred.",
+     "hero": "the second stack fills: four coins and a thin extra sliver (+$1,200); $41,200 lands on 'forty-one'; small print 3% INFLATION · AN EXAMPLE, NOT A FORECAST",
+     "typed": "YEAR 2 · $41,200 · +$1,200 · AT 3% INFLATION (EXAMPLE)",
+     "gap_after": 0.2
+    },
+    {
+     "id": 4,
+     "text": "The goal: money that lasts 30 years.",
+     "spoken": "The goal: money that lasts thirty years.",
+     "hero": "tilt down: a long brass ruler engraved in years 0-35; thirty small coin stacks pop up along it, one per year, each a little taller (the yearly withdrawal raised for inflation); a brass flag lands at year 30: GOAL 30 YEARS",
+     "typed": "YEARS · 0 5 10 ... 35 · GOAL · 30 YEARS · ONE WITHDRAWAL A YEAR, RAISED FOR INFLATION",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_origin",
+   "lines": [
+    {
+     "id": 5,
+     "text": "It comes from planner William Bengen's 1994 study of US market history.",
+     "spoken": "It comes from planner William Bengen's nineteen ninety-four study of US market history.",
+     "hero": "whip left: the Wall Street sign photo laid on the desk; 1994 lands big on 'ninety-four'; WILLIAM BENGEN, FINANCIAL PLANNER; small print: TESTED ON US STOCKS, BONDS AND INFLATION, JOURNAL OF FINANCIAL PLANNING, OCT 1994",
+     "typed": "1994 · WILLIAM BENGEN · FINANCIAL PLANNER · US STOCKS · BONDS · INFLATION · JOURNAL OF FINANCIAL PLANNING, OCT 1994",
+     "gap_after": 0.2
+    },
+    {
+     "id": 6,
+     "text": "In his tests, with half in stocks, it never ran out before 33 years.",
+     "spoken": "In his tests, with half in stocks, it never ran out before thirty-three years.",
+     "hero": "down to a second brass ruler: a green bar runs from year 0 past the GOAL 30 flag and lands at 33 on 'thirty-three': 33+ YEARS, SHORTEST IT LASTED; a cream index card with Bengen's own words, '33 years' highlighted; 50% STOCKS · 50% BONDS",
+     "typed": "33+ · SHORTEST IT LASTED · 50% STOCKS / 50% BONDS · GOAL 30 · the quote card (Bengen's words)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_catch",
+   "lines": [
+    {
+     "id": 7,
+     "text": "But here's the catch: it's a rule of thumb, not a promise.",
+     "spoken": "But here's the catch: it's a rule of thumb, not a promise.",
+     "hero": "the camera pulls back over the whole Bengen cluster; a red rubber stamp NO GUARANTEE slams across the 33+ bar on 'promise'; PAST US DATA · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS",
+     "typed": "NO GUARANTEE · PAST US DATA · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "Morningstar's newer estimate, for 30 years, is 3.9%.",
+     "spoken": "Morningstar's newer estimate, for thirty years, is three point nine percent.",
+     "hero": "tilt down: rows of coins on the desk. Row 1 (the rule): 4 coins = $40,000. Row 2 lands on 'three point nine': 3.9% and four coins with a tenth cut out of the last = $39,000 A YEAR; small print MORNINGSTAR, DEC 3, 2025 · 30 YEARS · 90% CHANCE OF NOT RUNNING OUT",
+     "typed": "THE 4% RULE · $40,000 · MORNINGSTAR · 30 YEARS · 3.9% · $39,000 · MORNINGSTAR, DEC 3, 2025 · 90% CHANCE OF NOT RUNNING OUT · 30–50% STOCKS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 9,
+     "text": "For 35 years, it drops to 3.5%.",
+     "spoken": "For thirty-five years, it drops to three point five.",
+     "hero": "row 3 lands: 35 YEARS · 3.5% · three and a half coins = $35,000",
+     "typed": "35 YEARS · 3.5% · $35,000",
+     "gap_after": 0.2
+    },
+    {
+     "id": 10,
+     "text": "And a crash in the first few years can break it.",
+     "spoken": "And a crash in the first few years can break it.",
+     "hero": "whip right: a third brass ruler; a bar starts out from year 0, a red crack (CRASH) splits it in the first years, and the bar breaks off well before the GOAL 30 flag, ending in a red question mark; ILLUSTRATION",
+     "typed": "CRASH · EARLY YEARS · CAN RUN OUT SOONER · ILLUSTRATION, NOT REAL DATA",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_target",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Its best use? A target: 25 times your yearly spending.",
+     "spoken": "Its best use? A target: twenty-five times your yearly spending.",
+     "hero": "the camera cranes up over the whole desk and back to the coin tray; on 'twenty-five' the 100 coins part into 25 groups of four (each group one year's spending)",
+     "typed": "× 25 · YEARLY SPENDING · SAVINGS TARGET",
+     "gap_after": 0.15
+    },
+    {
+     "id": 12,
+     "text": "$40,000, times 25, is $1 million.",
+     "spoken": "Forty thousand, times twenty-five, is one million.",
+     "hero": "$40,000 × 25 = $1,000,000 lights up line by line on the tray; the groups close up again and the opening frame returns exactly (the Short loops into line 1)",
+     "typed": "$40,000 × 25 = $1,000,000"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    12
+   ],
+   "fact": "The 4% rule: spend 4% of savings in year one; on $1,000,000 that is $40,000 (drawn as 4 of 100 coins of $10,000)",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): RULE = 0.04, NEST_EGG = 1,000,000; W. Bengen, 'Determining Withdrawal Rates Using Historical Data', Journal of Financial Planning, Oct 1994: 'a first-year withdrawal of 4 percent, followed by inflation-adjusted withdrawals in subsequent years, should be safe'",
+   "check": "facts.py: assert Y1 == 40_000 (old assert); COINS == 100, COINS_Y1 == 4; Y1_TXT == '$40,000'"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "fact": "After year one the amount is raised by inflation; at an example 3% inflation, year two is $41,200 (+$1,200)",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): 'followed by inflation-adjusted withdrawals' (Bengen 1994); INFLATION_EXAMPLE = 0.03 is the old spec's labelled example ('an illustration, not a forecast')",
+   "check": "facts.py: assert round(Y2) == 41_200 (old assert); INFL_ADD == 1,200; on screen 'AT 3% INFLATION · AN EXAMPLE, NOT A FORECAST'"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "Bengen's goal: a portfolio that lasts at least 30 years (30 small stacks along the ruler, each 3% taller, are the same example inflation; only years 1 and 2 carry figures)",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): 'Assuming a minimum requirement of 30 years of portfolio longevity' (Bengen 1994); HORIZON_YEARS = 30",
+   "check": "facts.py: HORIZON_YEARS == 30 (old assert); YEARLY[n] = 40,000 x 1.03^(n-1), YEARLY[1] rounds to 41,200"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "The rule comes from financial planner William Bengen's 1994 study of historical US stock, bond and inflation data",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): W. P. Bengen, 'Determining Withdrawal Rates Using Historical Data', Journal of Financial Planning, October 1994 (pp. 14-24); 'Uses historical US stock, bond and inflation data'",
+   "check": "facts.py: BENGEN_YEAR == 1994 (old assert); YEAR_TXT == '1994'"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "fact": "In Bengen's tests with half stocks, half bonds, 4% never exhausted a portfolio before 33 years (the quote card shows his words)",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): 'In no past case has it caused a portfolio to be exhausted before 33 years' (that test, Figure 1(B), is a 50/50 stock/bond mix; NOT claimed for 50-75% stocks); he recommended 50-75% stocks",
+   "check": "facts.py: SHORTEST_LASTED == 33 (old assert), HALF_STOCKS == 50; on screen '50% STOCKS · 50% BONDS'"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "It is a rule of thumb from past US data, not a guarantee",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): scene 5 'But here's the catch: it's a rule of thumb, not a promise.'; disclaimer 'past results don't guarantee future returns'",
+   "check": "wording; stamp NO GUARANTEE and the disclaimer line on screen"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "Morningstar's estimate (The State of Retirement Income, published Dec 3, 2025, for 2026): 3.9% safe starting withdrawal for a 30-year retirement (90% chance of not running out, 30-50% stocks, excluding Social Security); on $1M = $39,000",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): MSTAR_RATE = 0.039; 'Morningstar, \"The State of Retirement Income\" (published Dec 3, 2025, for 2026)'. Spoken 'newer' (than 1994), not 'latest', because the film airs a year later; the date is on screen",
+   "check": "facts.py: assert round(MSTAR_Y1) == 39_000 (old assert); COINS_MSTAR == 3.9; MSTAR_TXT == '3.9%'"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "For a 35-year horizon Morningstar's rate drops to 3.5%; on $1M = $35,000",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): MSTAR_35Y = 0.035, 'Down to 3.5% for a 35-year horizon (same research)'",
+   "check": "facts.py: assert MSTAR_35Y < MSTAR_RATE < RULE (old assert); MSTAR_35Y_Y1 == 35,000 (= 1,000,000 x 0.035)"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "A crash in the first years of retirement can make 4% too high (the money can run out sooner)",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): scene 7 'A longer retirement, or a crash in the first years, can break it.'; description 'a crash early in retirement can make 4% too high'",
+   "check": "drawn as a labelled ILLUSTRATION (no figures): a bar cracked in the first years that ends before the 30-year flag"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "Best use: a savings target of 25 times yearly spending; $40,000 x 25 = $1,000,000",
+   "source": "Old spec pipeline/specs/067_four_percent_rule.py (fact-checked 2026-12-02; not researched again): MULTIPLE = 1 / RULE; scene 8 'Best use: a savings target of twenty-five times your yearly spending.'",
+   "check": "facts.py: assert round(MULTIPLE) == 25 and 40,000 x 25 == 1,000,000 (old assert); GROUPS x COINS_Y1 == COINS (25 groups of 4 coins = 100)"
+  }
+ ],
+ "voice_notes": [
+  "'US' is read as U.S. by Chatterbox (checked in earlier films). Numbers are words in 'spoken'."
+ ]
+}

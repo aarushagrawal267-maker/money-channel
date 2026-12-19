@@ -2373,5 +2373,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "099_four_percent_rule",
+    "video_id": "NMF9kphM8h4",
+    "url": "https://youtu.be/NMF9kphM8h4",
+    "title": "What Is the 4% Rule? $1 Million = $40,000 a Year?",
+    "uploaded_at": "2026-12-19T22:54:25Z",
+    "publish_at": "2026-12-23T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

@@ -70,3 +70,8 @@
   "recreations" line unless the description already says "recreat"). Next: Wed Shorts 097 market cap (old 028)
   06:30, 098 Amul (old 049, India story) 18:30, 099 4% rule (old 067) 22:30; Fri 25 Dec 23:30 long
   `L022_compounding` (old L002).
+- 19 Dec, ~23:00 UTC: Wednesday 23 Dec done: 097 market cap 06:30 (black LED market wall), 098 Amul 18:30 (kraft
+  dispatch carton; Chatterbox says "Uh-mool", captions "Amul"), 099 4% rule 22:30 (walnut desk, brass coins), L021
+  23:30. Next: Thu 24 Dec Shorts 100 buying a share (old 016, markets) 06:30, 101 gyms (old 059, business) 18:30,
+  102 car loan (old 031, money_math) 22:30; Fri 25 Dec 23:30 long `L022_compounding` (old L002); Sat 26 Dec makes
+  the Sun 27 Dec 22:30 news Short.

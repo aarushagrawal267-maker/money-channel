@@ -1,0 +1,38 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A retired couple walking hand in hand, seen from behind (no faces; illustrates retirement)",
+   "kind": "photo",
+   "file": "P01_retired_couple_hand_in_hand.jpg",
+   "asset": "retired_couple_hand_in_hand",
+   "credit": "garryknight",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8176740@N05/5836253352",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A Wall Street street sign (US markets; illustrates the US stock market data)",
+   "kind": "photo",
+   "file": "P02_wall_street_sign.jpg",
+   "asset": "wall_street_sign",
+   "credit": "southbendvoice",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/126015850@N02/15667498393",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "Index card (drawn in code) quoting William P. Bengen's own words from 'Determining Withdrawal Rates Using Historical Data', Journal of Financial Planning, Oct 1994: \"In no past case has it caused a portfolio to be exhausted before 33 years.\" (the 50/50 stock/bond test). It is a quote card, not an image of the journal page."
+ ],
+ "illustrations": [
+  "Brass coins: plain drawn coins with a $ sign (1 coin = $10,000 of the $1,000,000 example); not real currency.",
+  "The 30 yearly stacks on the ruler: the year-one $40,000 raised by the example 3% inflation each year (heights only; only years 1 and 2 carry figures).",
+  "The crash bar and the small falling line in 'THE RISK': an illustration with no data (labelled ILLUSTRATION, NOT REAL DATA on screen).",
+  "Rubber stamp NO GUARANTEE, brass flags, rulers and the tray: drawn props."
+ ]
+}

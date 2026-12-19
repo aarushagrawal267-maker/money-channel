@@ -495,7 +495,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "099_four_percent_rule"
   },
   {
    "old_id": "031_car_loan_cost",
