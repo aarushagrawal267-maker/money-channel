@@ -14,16 +14,27 @@ Written for L021 (stage 1):
                 CaptionBand redraws only the desk texture, which would show as a patch on the sheet)
     Veil        lets an old cluster sink back into the sheet (the plain sheet drawn over a world rect, alpha strength)
     DayCells    a block of calendar day squares (one square = one day): pop in, then ranges change state on cue
-                (ink / red / grey / dash / gone); numbers=True writes the day number in each square. cell_xy(i)
+                (ink / red / grey / dash / gone); numbers=True writes the day number in each square. cell_xy(i);
+                taper=0.7 fades the later squares (a row that runs off into time: "years", no count)
     Entries     a small ledger table written in ink: rows (label, figure) that write on at their own times, red
                 for a loss; a rule and a total with a double underline. row_y(i), fig_x
     Excerpt     a typeset page of a filing / release / article (white paper, kicker, grey rows, ONE real sentence in
-                serif). A RECREATION: only words really written; list it in photos.json recreations. spans(res, phrase)
+                serif). A RECREATION: only words really written; list it in photos.json recreations. spans(res, phrase);
+                margin(res) = paper left under the last row (assert >= 0.07: rows must not run off the slip);
+                a kicker with "\n" is set on two lines (so it stays readable: "APPLE PRESS RELEASE\nSEPT 16, 1997 · ...")
     NameCard    a white index card: a kicker, a name in serif (keeps lowercase: NeXT, iMac), lines on their own cues
+                (a line ("from NeXT", t, INK, "serif") is set in serif)
     InkFig      a ledger figure written in ink: "(1,045)" red or "309" black, wipes on left -> right, optional
                 double underline (a total); for the money column and the stations
 Copied from films/L020_index_funds/items.py (recoloured for the paper look): Rule, Arrow, Block, Hatch (red
 hatching = money lost), QuoteSlip (red quote mark), Shift, Arc.
+Written for L021 stage 2 (chapters 2-3):
+    Bracket     an accountant's bracket (a line with end ticks) drawn on left -> right: a part of a bar, red by default
+    PriceTag    a paper price tag with a string to a world point; its price shows "?" until t_num, then lands at once
+    Certificate a share certificate DRAWN FOR THIS FILM (ILLUSTRATION on it): double ink border, centred rows of type
+    Balance     a two-pan balance in ink: a block ("$150M") or a row of squares on each pan, tilts (damped) on cue
+    Scissors    red scissors that snip along a line (the cuts)
+    Hourglass   an hourglass in ink whose sand runs between t0 and t1 (time bought)
 
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module. Worth copying when a chapter needs them: L020 `Ticket`, `PieCut`, `Balance`,
@@ -297,9 +308,10 @@ class DayCells(Item):
     z = 30
 
     def __init__(self, x, y, n, cols, cell, t_in, gap=None, appear=0.6, steps=(), numbers=False, state="on", seed=4,
-                 t_out=None, z=None, sfx=True):
+                 t_out=None, z=None, sfx=True, taper=0.0):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.n, self.cols, self.cell = x, y, n, cols, cell
+        self.taper = taper                                   # 0..1: later squares fade (a row that runs off into time)
         self.gap = cell * 0.22 if gap is None else gap
         self.appear, self.steps, self.numbers, self.state0 = appear, list(steps), numbers, state
         rng = np.random.default_rng(seed)
@@ -357,7 +369,7 @@ class DayCells(Item):
             cx, cy = self.cell_xy(i)
             h = cs / 2 * min(1.0, ua)
             rect = skia.Rect.MakeLTRB(cx - h, cy - h, cx + h, cy + h)
-            a = a0 * clamp(ua)
+            a = a0 * clamp(ua) * (1 - self.taper * i / max(1, self.n - 1))
             if st == "gone":
                 a *= 1 - u
                 st = "on"
@@ -413,10 +425,18 @@ class Excerpt(Item):
         return self._lines
 
     def _y0(self):
-        return -self.h / 2 + self.h * 0.13 + self.size * 1.6          # first grey row
+        nk = len(self.kicker.split("\n")) if self.kicker else 1       # a kicker with "\n" takes two lines
+        return -self.h / 2 + self.h * 0.13 + self.size * 1.6 + (nk - 1) * self.size * 0.62 * 1.2   # first grey row
 
     def _ty(self, k):
         return self._y0() + (self.rb + k) * self.lead                    # baseline of text line k (local)
+
+    def margin(self, res):
+        """Paper left below the lowest row (or line of type), as a share of the page height. Keep it >= 0.07: the
+        rows and the passage must sit ON the paper (ch1 F's first excerpt ran its last rows off the slip)."""
+        n = len(self.lines(res))
+        last = self._ty(n + self.ra - 1) - self.size * 0.3 + self.size * 0.15 if self.ra else self._ty(n - 1) + self.size * 0.3
+        return (self.h / 2 - last) / self.h
 
     def spans(self, res, phrase):
         lines = self.lines(res)
@@ -455,9 +475,13 @@ class Excerpt(Item):
         paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.18 * a, 1.0)
         lx = -W / 2 + self.pad
         if self.kicker:
-            ks = min(self.size * 0.62, kit.fit(res, self.kicker, W - 2 * self.pad, "cond", 0.08))
-            draw_text(c, res, self.kicker, lx, -H / 2 + H * 0.13, ks, "cond", PAPER_MUTE, a, 0.08, "left")
-            c.drawLine(lx, -H / 2 + H * 0.13 + ks * 0.45, W / 2 - self.pad, -H / 2 + H * 0.13 + ks * 0.45, paint(PAPER_MUTE, 0.5 * a, stroke=5))
+            kl = self.kicker.split("\n")
+            ks = min([self.size * 0.62] + [kit.fit(res, k_, W - 2 * self.pad, "cond", 0.08) for k_ in kl])
+            yk = -H / 2 + H * 0.13
+            for j, k_ in enumerate(kl):
+                draw_text(c, res, k_, lx, yk + j * self.size * 0.62 * 1.2, ks, "cond", PAPER_MUTE, a, 0.08, "left")
+            yr = yk + (len(kl) - 1) * self.size * 0.62 * 1.2 + ks * 0.45
+            c.drawLine(lx, yr, W / 2 - self.pad, yr, paint(PAPER_MUTE, 0.5 * a, stroke=5))
         rp = paint((196, 190, 182), 0.9 * a, stroke=self.size * 0.3); rp.setStrokeCap(skia.Paint.kRound_Cap)
         lines = self.lines(res)
         for k in range(self.rb):
@@ -522,11 +546,13 @@ class NameCard(Item):
         for ln in self.lines:
             txt, lt = ln[0], ln[1]
             rgb = ln[2] if len(ln) > 2 else INK
+            fnt = ln[3] if len(ln) > 3 else "cond"            # "serif" for a line that must keep lowercase (from NeXT)
             y += self.ls * 1.36
             la = a * ramp(t, lt, 0.22)
             if la > 0:
-                size = min(self.ls, kit.fit(res, txt, wd, "cond", 0.04))
-                draw_text(c, res, txt, lx, y, size, "cond", rgb, la, 0.04, "left")
+                tr = 0.04 if fnt == "cond" else 0.0
+                size = min(self.ls * (1.12 if fnt != "cond" else 1.0), kit.fit(res, txt, wd, fnt, tr))
+                draw_text(c, res, txt, lx, y, size, fnt, rgb, la, tr, "left")
         c.restore()
 
 
@@ -790,3 +816,343 @@ class Arc(Item):
         if self.dash:
             p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
         c.drawArc(skia.Rect.MakeLTRB(self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r), self.a0, self.sweep * u, False, p)
+
+
+# ====================================================================== written for L021 stage 2 (chapters 2 and 3)
+
+def _spring(t, k=4.2, w=9.0):
+    """0 -> 1 with a damped swing (a balance beam settling); 0 before t = 0."""
+    if t <= 0:
+        return 0.0
+    return 1 - math.exp(-k * t) * math.cos(w * t)
+
+
+class Bracket(Item):
+    """An accountant's bracket drawn on left -> right: a line from x0 to x1 at y with end ticks `tick` long (positive =
+    ticks point down, negative = up). Bracket(x0, x1, y, t_in, tick=60, dur=0.45, width=12, rgb=RED)"""
+    z = 55
+
+    def __init__(self, x0, x1, y, t_in, tick=60, dur=0.45, width=12, rgb=RED, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.tick, self.dur, self.wd, self.rgb = x0, x1, y, tick, dur, width, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - abs(self.tick) - 200, self.x1 + 200, self.y + abs(self.tick) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.45, {"dur": round(max(0.3, self.dur), 2)})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, 0.92 * a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        xe = self.x0 + (self.x1 - self.x0) * u
+        c.drawLine(self.x0, self.y + self.tick, self.x0, self.y, p)
+        c.drawLine(self.x0, self.y, xe, self.y, p)
+        if u > 0.97:
+            c.drawLine(self.x1, self.y, self.x1, self.y + self.tick, p)
+
+
+class PriceTag(Item):
+    """A paper price tag lying on the sheet (a drawn device, not a document): a white tag with a pointed left end, a hole
+    and a string that runs to `string_to` (a world point). The price `text` shows "?" for every digit until t_num, then
+    lands at once (no roll: no passing figure). sub = a small grey line under it.
+    PriceTag(x, y, w, h, t_in, text="$400M", t_num=..., sub="HEADLINE · DEC 1996", rot=-4, string_to=(x, y))"""
+    z = 16
+
+    def __init__(self, x, y, w, h, t_in, text, t_num=None, sub="", rot=-4.0, string_to=None, size=None, rgb=INK,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.text, self.sub, self.rot = x, y, w, h, text, sub, rot
+        self.t_num = t_in if t_num is None else t_num
+        self.string_to, self.size, self.rgb = string_to, size, rgb
+
+    def hole(self):
+        """World point of the tag's hole (rotation applied)."""
+        hx, th = -self.w / 2 + self.h * 0.27, math.radians(self.rot)
+        return self.x + hx * math.cos(th), self.y + hx * math.sin(th)
+
+    def bounds(self, res):
+        r = max(self.w, self.h) * 0.75 + 300
+        bb = skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+        if self.string_to:
+            sx, sy = self.string_to
+            bb = skia.Rect.MakeLTRB(min(bb.left(), sx - 100), min(bb.top(), sy - 100), max(bb.right(), sx + 100), max(bb.bottom(), sy + 300))
+        return bb
+
+    def cues(self):
+        return [("pop", self.t_in, 0.55, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        if self.string_to:                                   # the string, under the tag
+            hx, hy = self.hole(); sx, sy = self.string_to
+            u = ease_out_cubic(ramp(t, self.t_in + 0.15, 0.45))
+            if u > 0:
+                ex, ey = hx + (sx - hx) * u, hy + (sy - hy) * u
+                p = skia.Path(); p.moveTo(hx, hy)
+                p.quadTo((hx + ex) / 2, max(hy, ey) + 0.12 * abs(ex - hx), ex, ey)
+                c.drawPath(p, paint(PENCIL, 0.95 * a, stroke=9))
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        k = H * 0.42
+        path = skia.Path()
+        path.moveTo(-W / 2 + k, -H / 2); path.lineTo(W / 2, -H / 2); path.lineTo(W / 2, H / 2); path.lineTo(-W / 2 + k, H / 2)
+        path.lineTo(-W / 2, 0); path.close()
+        off = 16 + 60 * lift
+        c.save(); c.translate(off * 0.4, off); c.drawPath(path, paint((60, 50, 40), 0.33 * a, blur=24 + 46 * lift)); c.restore()
+        c.drawPath(path, paint(PAPER, a))
+        c.save(); c.clipPath(path, skia.ClipOp.kIntersect, True)
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.18 * a, 1.0)
+        c.restore()
+        c.drawPath(path, paint(PAPER_MUTE, 0.55 * a, stroke=5))
+        hx = -W / 2 + H * 0.27
+        c.drawCircle(hx, 0, H * 0.075, paint(SHEET, a)); c.drawCircle(hx, 0, H * 0.075, paint(PAPER_MUTE, 0.8 * a, stroke=6))
+        tx0, tw = -W / 2 + H * 0.5, W - H * 0.5 - W * 0.06
+        txt = self.text if t >= self.t_num else "".join("?" if ch.isdigit() else ch for ch in self.text)
+        size = min(self.size or H * 0.5, kit.fit(res, self.text, tw, "cond", 0.03))
+        pop = 1 + 0.12 * (1 - ease_out_cubic(ramp(t, self.t_num, 0.4))) if t >= self.t_num else 1.0
+        cx, cy = tx0 + tw / 2, -H * 0.02 + (0 if self.sub else size * 0.36)
+        c.save(); c.translate(cx, cy - size * 0.35); c.scale(pop, pop)
+        draw_text(c, res, txt, 0, size * 0.35, size, "cond", self.rgb if t >= self.t_num else RED, a, 0.03, "center")
+        c.restore()
+        if self.sub:
+            ss = min(H * 0.15, kit.fit(res, self.sub, tw, "cond", 0.08))
+            draw_text(c, res, self.sub, cx, H / 2 - H * 0.16, ss, "cond", PAPER_MUTE, a, 0.08, "center")
+        c.restore()
+
+
+class Certificate(Item):
+    """A share certificate DRAWN FOR THIS FILM (an ILLUSTRATION, not a facsimile: plain type, no logo, no seal): white
+    paper, a double ink border with corner squares, centred rows of type. rows = [dict(text, y, size, font="cond",
+    rgb=INK, track=0.06, t=None)] (y = local baseline from the centre; t = its own cue, default t_in). note (bottom
+    edge, grey) = "ILLUSTRATION". row_xy(i) = world point of row i's centre (rotation applied); row_w(res, i)."""
+    z = 12
+
+    def __init__(self, x, y, w, h, t_in, rows=(), note="ILLUSTRATION", rot=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.rows, self.note, self.rot = x, y, w, h, [dict(r) for r in rows], note, rot
+
+    def row_xy(self, i):
+        r = self.rows[i]; th = math.radians(self.rot); dy = r["y"] - r["size"] * 0.35
+        return self.x - dy * math.sin(th), self.y + dy * math.cos(th)
+
+    def row_w(self, res, i):
+        r = self.rows[i]
+        return text_width(res, r["text"], r["size"], r.get("font", "cond"), r.get("track", 0.06 if r.get("font", "cond") == "cond" else 0.0))
+
+    def bounds(self, res):
+        r = max(self.w, self.h) * 0.75 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.6, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        off = 16 + 60 * lift
+        c.drawRect(skia.Rect.MakeXYWH(-W / 2 + off * 0.4, -H / 2 + off, W, H), paint((60, 50, 40), 0.35 * a, blur=26 + 46 * lift))
+        c.drawRect(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), paint(PAPER, a))
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.18 * a, 1.0)
+        m1, m2 = W * 0.03, W * 0.045
+        c.drawRect(skia.Rect.MakeLTRB(-W / 2 + m1, -H / 2 + m1, W / 2 - m1, H / 2 - m1), paint(INK, 0.85 * a, stroke=14))
+        c.drawRect(skia.Rect.MakeLTRB(-W / 2 + m2, -H / 2 + m2, W / 2 - m2, H / 2 - m2), paint(INK, 0.6 * a, stroke=5))
+        q = W * 0.035
+        for sx in (-1, 1):
+            for sy in (-1, 1):
+                cx, cy = sx * (W / 2 - m1), sy * (H / 2 - m1)
+                c.drawRect(skia.Rect.MakeLTRB(cx - q / 2, cy - q / 2, cx + q / 2, cy + q / 2), paint(PAPER, a))
+                c.drawRect(skia.Rect.MakeLTRB(cx - q / 2, cy - q / 2, cx + q / 2, cy + q / 2), paint(INK, 0.85 * a, stroke=8))
+        for r in self.rows:
+            ra = a * ramp(t, r.get("t", self.t_in) or self.t_in, 0.25)
+            if ra <= 0:
+                continue
+            f = r.get("font", "cond"); tr = r.get("track", 0.06 if f == "cond" else 0.0)
+            size = min(r["size"], kit.fit(res, r["text"], W - 2 * m2 - W * 0.08, f, tr))
+            draw_text(c, res, r["text"], 0, r["y"], size, f, r.get("rgb", INK), ra, tr, "center")
+        if self.note:
+            ns = min(H * 0.045, 80)
+            draw_text(c, res, self.note, 0, H / 2 - m2 - ns * 0.6, ns, "cond", PAPER_MUTE, a, 0.12, "center")
+        c.restore()
+
+
+class Balance(Item):
+    """A two-pan balance drawn in ink: an ILLUSTRATION of a comparison (the tilt is a picture of the narration's point,
+    not a measure). (x, y) = the pivot; beam half-length `half`; the pans hang `drop` below the beam's ends.
+    Each side: dict(t=when its load drops in, kind="block", text="$150M", w=420, h=200, rgb=INK) or
+    dict(t, kind="cells", n=5, cell=110, gap=22, label="OFFICE · 5 YEARS", rgb=INK) (a label sits above the beam's
+    end, clear of the strings). tilt = degrees at t_tilt
+    (positive = the RIGHT pan goes down), a damped swing. pan_xy(i, t)."""
+    z = 22
+
+    def __init__(self, x, y, t_in, left, right, tilt=9.0, t_tilt=None, half=950, drop=380, pan_w=720, foot=None,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.half, self.drop, self.pan_w = x, y, half, drop, pan_w
+        self.sides = (dict(left), dict(right))
+        self.tilt_deg, self.t_tilt = tilt, t_tilt
+        self.foot = y + drop + 200 if foot is None else foot
+
+    def tilt(self, t):
+        return 0.0 if self.t_tilt is None else self.tilt_deg * _spring(t - self.t_tilt)
+
+    def pan_xy(self, i, t):
+        th = math.radians(self.tilt(t)); sgn = -1 if i == 0 else 1
+        return self.x + sgn * self.half * math.cos(th), self.y + sgn * self.half * math.sin(th) + self.drop
+
+    def bounds(self, res):
+        r = self.half + self.pan_w / 2 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - 900, self.x + r, self.foot + 300)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        out = [("pop", s["t"] + 0.2, 0.45, {}) for s in self.sides]
+        if self.t_tilt is not None:
+            out.append(("whoosh", self.t_tilt, 0.3, {}))
+        return out
+
+    def _load(self, c, res, s, px, py, a):
+        if s.get("kind", "block") == "block":
+            w, h = s.get("w", 420), s.get("h", 200)
+            r = skia.Rect.MakeLTRB(px - w / 2, py - h, px + w / 2, py)
+            c.drawRRect(skia.RRect.MakeRectXY(r, 8, 8), paint(s.get("rgb", INK), a))
+            if s.get("text"):
+                size = min(h * 0.62, kit.fit(res, s["text"], w - 60, "cond", 0.03))
+                draw_text(c, res, s["text"], px, py - h / 2 + size * 0.36, size, "cond", PAPER, a, 0.03, "center")
+            return py - h
+        n, cs, g = s.get("n", 5), s.get("cell", 110), s.get("gap", 22)
+        tw = n * cs + (n - 1) * g
+        for k in range(n):
+            x0 = px - tw / 2 + k * (cs + g)
+            c.drawRect(skia.Rect.MakeLTRB(x0, py - cs, x0 + cs, py), paint(s.get("rgb", INK), a))
+        return py - cs
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        th = math.radians(self.tilt(t))
+        post = paint(INK, a, stroke=26); post.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(self.x, self.y, self.x, self.foot, post)
+        c.drawLine(self.x - 330, self.foot, self.x + 330, self.foot, post)
+        ends = [(self.x - self.half * math.cos(th), self.y - self.half * math.sin(th)),
+                (self.x + self.half * math.cos(th), self.y + self.half * math.sin(th))]
+        beam = paint(INK, a, stroke=30); beam.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(*ends[0], *ends[1], beam)
+        c.drawCircle(self.x, self.y, 46, paint(INK, a)); c.drawCircle(self.x, self.y, 18, paint(PAPER, a))
+        thin = paint(INK, 0.85 * a, stroke=8)
+        for i, (ex, ey) in enumerate(ends):
+            py = ey + self.drop
+            c.drawLine(ex, ey, ex - self.pan_w / 2, py, thin); c.drawLine(ex, ey, ex + self.pan_w / 2, py, thin)
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(ex - self.pan_w / 2 - 30, py, ex + self.pan_w / 2 + 30, py + 30), 14, 14),
+                        paint(INK, a))
+            c.drawCircle(ex, ey, 22, paint(INK, a))
+            s = self.sides[i]
+            u = ramp(t, s["t"], 0.26)
+            if u > 0:
+                fall = (1 - u * u) * 360
+                self._load(c, res, s, ex, py - fall, a * min(1.0, u * 2.5))
+                if s.get("label"):                           # above the beam's end: clear of the pan's strings
+                    size = s.get("label_size", 92)
+                    draw_text(c, res, s["label"], ex, ey - 75, size, "cond", INK, a * min(1.0, u * 2.5), 0.06, "center")
+
+
+class Scissors(Item):
+    """Red scissors that snip along a line from (x0, y) to (x1, y) between t_in and t_in + dur, the blades opening and
+    closing `snips` times; they stay at x1 afterwards. size = the blade length. t_show = when they appear (waiting at
+    x0; default just before t_in). Scissors(x0, x1, y, t_in, dur=0.8, t_show=None)"""
+    z = 62
+
+    def __init__(self, x0, x1, y, t_in, dur=0.8, size=260, snips=3, rgb=RED, t_show=None, t_out=None, z=None, sfx=True):
+        self.t_go = t_in
+        super().__init__(t_in - 0.1 if t_show is None else min(t_show, t_in), t_out, z, sfx)
+        self.x0, self.x1, self.y, self.dur, self.size, self.snips, self.rgb = x0, x1, y, dur, size, snips, rgb
+
+    def bounds(self, res):
+        r = self.size * 1.6
+        return skia.Rect.MakeLTRB(min(self.x0, self.x1) - r, self.y - r, max(self.x0, self.x1) + r, self.y + r)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        return [("snip", self.t_go + self.dur * (k + 0.5) / self.snips, 0.6, {}) for k in range(self.snips)]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.15)
+        if a <= 0:
+            return
+        u = ramp(t, self.t_go, self.dur)
+        x = self.x0 + (self.x1 - self.x0) * ease_in_out(u)
+        op = math.radians(4 + 18 * abs(math.sin(u * math.pi * self.snips))) if 0 < u < 1 else math.radians(6)
+        L = self.size
+        c.save(); c.translate(x, self.y)
+        ink = paint(self.rgb, a)
+        for sgn in (-1, 1):
+            c.save(); c.rotate(math.degrees(sgn * op))
+            blade = skia.Path(); blade.moveTo(-L * 0.06, -L * 0.05); blade.lineTo(L, 0); blade.lineTo(-L * 0.06, L * 0.05)
+            blade.close()
+            c.drawPath(blade, ink)
+            hx, hy = -L * 0.45, -sgn * L * 0.17                # the handle is on the other side of the pivot (they cross)
+            c.drawLine(-L * 0.04, 0, hx + L * 0.13, hy * 0.75, paint(self.rgb, a, stroke=L * 0.07))
+            c.drawOval(skia.Rect.MakeLTRB(hx - L * 0.16, hy - L * 0.11, hx + L * 0.16, hy + L * 0.11), paint(self.rgb, a, stroke=L * 0.055))
+            c.restore()
+        c.drawCircle(0, 0, L * 0.035, paint(PAPER, a))
+        c.restore()
+
+
+class Hourglass(Item):
+    """An hourglass drawn in ink: two plates, a glass outline, sand that runs from the top bulb to the bottom between
+    t0 and t1 (a thin stream while it runs). (x, y) = centre, h = height. Hourglass(x, y, h, t_in, t0, t1)"""
+    z = 24
+
+    def __init__(self, x, y, h, t_in, t0, t1, rgb=INK, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.h, self.t0, self.t1, self.rgb = x, y, h, t0, t1, rgb
+
+    def bounds(self, res):
+        r = self.h * 0.7 + 200
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        h = self.h; w = h * 0.56; g = h * 0.05                # bulb half-width, neck half-width
+        c.save(); c.translate(self.x, self.y); c.scale(s, s)
+        top, bot = -h / 2 + h * 0.06, h / 2 - h * 0.06
+        u = ramp(t, self.t0, self.t1 - self.t0)
+        sand = paint(self.rgb, 0.9 * a)
+        ht = (bot - top) / 2 - g                              # height of one bulb's triangle
+        lv = 0.85 * (1 - u)                                   # top sand: a triangle shrinking towards the neck
+        if lv > 0.01:
+            y0 = -g - ht * lv; hw = (w - g) * lv + g
+            p = skia.Path(); p.moveTo(-hw, y0); p.lineTo(hw, y0); p.lineTo(g * 0.6, -g * 0.2); p.lineTo(-g * 0.6, -g * 0.2); p.close()
+            c.drawPath(p, sand)
+        lb = 0.85 * u                                         # bottom sand: a heap growing from the floor
+        if lb > 0.01:
+            y1 = bot - ht * lb * 0.8
+            p = skia.Path(); p.moveTo(-(w - g) * 0.98, bot); p.lineTo((w - g) * 0.98, bot); p.lineTo(0, y1); p.close()
+            c.drawPath(p, sand)
+        if 0 < u < 1:
+            c.drawLine(0, -g, 0, bot - ht * lb * 0.8, paint(self.rgb, 0.9 * a, stroke=max(6, g * 0.35)))
+        glass = skia.Path()
+        glass.moveTo(-w, top); glass.lineTo(w, top); glass.lineTo(g, 0); glass.lineTo(w, bot); glass.lineTo(-w, bot); glass.lineTo(-g, 0); glass.close()
+        c.drawPath(glass, paint(self.rgb, a, stroke=max(10, h * 0.018)))
+        pl = paint(self.rgb, a)
+        for yy in (-h / 2, h / 2 - h * 0.06):
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-w * 1.18, yy, w * 1.18, yy + h * 0.06), 10, 10), pl)
+        c.restore()

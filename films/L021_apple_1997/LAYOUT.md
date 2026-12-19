@@ -30,7 +30,7 @@ Line times: `beats.md` / `ctx.L(i)`; the chapter table with times is in `STATE.m
 - **Type**: `cond` (Bebas Neue, CAPS ONLY: "iMac" renders IMAC, "NeXT" renders NEXT, which reads as the word
   "next": write NeXT only in `serif` (NameCard name, Excerpt, `Txt(font="serif")`); in cond write e.g. "THE $427M
   BET"), `serif` = Liberation Serif (`fonts/serif.ttf`, OFL: the excerpts and quotes), `hand` (Homemade Apple: a few
-  red pencil words, e.g. AGEING). Bebas has NO "→" and NO "✓" (boxes): use `Arrow` items and drawn ticks.
+  red pencil words; ch1 tried it for AGING and dropped it). Bebas has NO "→" and NO "✓" (boxes): use `Arrow` items and drawn ticks.
   "÷ ≈ − × · – … ’" are there.
 - **No map.** Nothing travels.
 
@@ -100,8 +100,9 @@ are credited by role, as the old spec names them; nothing heroic, say what was h
 - **Ch 1 THE HOLE (built, see `chapters/ch01.py`)**: A 1 the hook; B 2-3 today + the three days; C 4-6 the question and
   COMING UP tiles (the red "?" box = the boring fix, opened again in ch5 E); D 7-10 sales bars and red loss entries;
   E 11-13 his 90-day memory vs the filings' cash; F 14-16 junk rating, the 10-K's "significant voluntary employee
-  turnover", MAC OS AGEING, LATE 1996, a red arrow out.
-- **Ch 2 THE $427M BET** (entry 2). A k0 17-18: `DEC 20, 1996` big (black); `NameCard` "Gil Amelio" (APPLE'S CEO) and
+  turnover", MAC OS AGING, LATE 1996, a red arrow out.
+- **Ch 2 THE $427M BET** (entry 2; BUILT in stage 2 with B 19-21 and C 22: see `chapters/ch02.py` and STATE.md; the plan
+  as first written:). A k0 17-18: `DEC 20, 1996` big (black); `NameCard` "Gil Amelio" (APPLE'S CEO) and
   a `NameCard` "NeXT" (serif) FOUNDER: STEVE JOBS; P07 (Steve Jobs, tag LATER PHOTO) small; FEB 4, 1997 · DEAL CLOSES
   on "closed". B k1 19-20: `$400M` as a dashed price tag THE HEADLINE (on "four hundred"); one stacked bar on one scale:
   CASH $319M, STOCK $25M, OPTIONS $16M, DEBT PAID $56M, COSTS & OTHER $11M (`F.NEXT_PARTS`) = `$427M` (on "twenty-seven"),
@@ -113,7 +114,8 @@ are credited by role, as the old spec names them; nothing heroic, say what was h
   F k5 26-27: a dated strip JUL 9, 1997 AMELIO RESIGNS · SEPT 16, 1997 INTERIM CEO; `Excerpt` of the Sept 16, 1997 press
   release: "until a new CEO is named" (`F.Q_INTERIM`); line 27: NEW SOFTWARE = YEARS (a row of year squares, no number),
   a red pencil arrow out.
-- **Ch 3 THE RIVAL'S LIFELINE** (entry 3). A k0 28: AUG 6, 1997 · MACWORLD BOSTON; P03 (Microsoft's campus sign);
+- **Ch 3 THE RIVAL'S LIFELINE** (entry 3; BUILT in stage 2: see `chapters/ch03.py` and STATE.md; the plan as first
+  written:). A k0 28: AUG 6, 1997 · MACWORLD BOSTON; P03 (Microsoft's campus sign);
   `$150M` (on "hundred"). B k1 29-30: a share certificate drawn plain (ILLUSTRATION) stamped NON-VOTING; NO SAY IN
   RUNNING APPLE; five year squares (`DayCells`, n=5) fill on "five": OFFICE FOR MAC · 5 YEARS; small notes INTERNET
   EXPLORER AS DEFAULT · PATENT CROSS-LICENCE (the deal's other terms; not spoken any more) · MICROSOFT PRESS RELEASE,
@@ -177,12 +179,12 @@ about `E(72) + 1.6`; from then to the end nothing new may appear in the right 40
 | id | file | shows | planned use |
 |---|---|---|---|
 | P01 | apple_infinite_loop_sign | Apple Campus, One Infinite Loop sign (CC BY 2.0, nan palmero); a later photo | ch1 A (used), the hook |
-| P02 | apple_infinite_loop_hq | Apple's Infinite Loop buildings (CC BY 2.0, chatani); a later photo | free (ch2 or ch6) |
-| P03 | microsoft_campus_sign | Microsoft sign on its campus (CC BY 2.0, Marcin Wichary) | ch1 C (used), ch3 A |
+| P02 | apple_infinite_loop_hq | Apple's Infinite Loop buildings (CC BY 2.0, chatani); a later photo | ch2 A (used) |
+| P03 | microsoft_campus_sign | Microsoft sign on its campus (CC BY 2.0, Marcin Wichary) | ch1 C (used), ch3 A (used) |
 | P04 | apple_newton_emate | Newton MessagePads and an eMate (CC0, stiefkind) | ch1 C (used), ch4 B |
 | P05 | imac_g3_bondi_blue | an iMac G3, Bondi blue, on a display stand (CC BY 2.0, Marcin Wichary) | ch1 C (used), ch5 A |
 | P06 | imac_g3_museum | iMac G3 1998, museum object on white (CC BY 4.0, Benjamin Healley / Museums Victoria); 2878 px tall: sharp up close | ch4 D or ch5 A |
-| P07 | steve_jobs_stage | Steve Jobs on stage (CC BY 2.0, jdlasica); a LATER photo: tag it so | ch2 A |
+| P07 | steve_jobs_stage | Steve Jobs on stage (CC BY 2.0, jdlasica); a LATER photo: tag it so | ch2 A (used) |
 | P08 | steve_jobs_iphone_keynote | Steve Jobs presenting the iPhone (CC BY 2.0, Tom Coates); a LATER photo; also the thumbnail photo | ch6 A |
 | P09 | tim_cook_stage | Tim Cook on stage years later, as CEO (CC BY 2.0, deerkoski) | ch5 F (tag LATER PHOTO) |
 | P10 | iphone_5_back | the back of an iPhone 5 (CC BY 2.0, Sean MacEntee); a later model | ch6 A or C |

@@ -21,7 +21,7 @@ Stations (ctx.st(1, k), k = 0..5, left to right):
                         the drop hatched red: DOWN $286M; NOT BROKE. BUT BLEEDING.
     F k=5  lines 14-16  S&P, OCT 1997: B− and CCC in red (dashed slots first), a JUNK stamp; a typeset excerpt of the
                         fiscal 1997 10-K (dashed slot first) with "significant voluntary employee turnover" underlined in
-                        red; MAC OS · AGEING (red, underlined), LATE 1996: A NEW OS? and a red pencil arrow out to the
+                        red; MAC OS · AGING (red, underlined), LATE 1996: A NEW OS? and a red pencil arrow out to the
                         right (the turn: the money column inks (1,045), then the carriage return to entry 2)
 Every number comes from ctx.F (facts.py). Facts land with ctx.Land (no roll). Nothing here may be added after
 E(16) + 0.4; scene.py adds the turn.
@@ -95,9 +95,9 @@ def build(film, doc, ctx):
     note("FISCAL 2026 NET PROFIT ÷ 365, NEXT TO THE 1997 LOSS  ·  ONE SCALE  ·  " + F.NOT_INFLATION, bx, by + 765, t_days + 0.2, max_w=3500)
     frame(L(2) + 0.5, bx - 120, by, SW, SH, rot=0.2, strength=0.22, light=(lx, by - 250), radius=2600)
     frame(t_132 + 0.5, bx - 60, by, SW, SH, zoom=Z * 1.02, rot=0.1, strength=0.22, light=(lx + 300, by - 250), radius=2800)
-    frame(t_pace + 0.3, bx + 40, by + 20, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.22, light=(bx + 300, by + 100), radius=2800)
-    frame(t_three + 0.2, bx + 80, by + 30, SW, SH, zoom=Z * 1.04, rot=-0.2, strength=0.22, light=(bx, by + 400), radius=2600)
-    frame(E(3) - 0.2, bx + 100, by + 40, SW, SH, zoom=Z * 1.05, rot=-0.25, strength=0.22, light=(bx, by + 400), radius=2600)
+    frame(t_pace + 0.3, bx + 0, by + 20, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.22, light=(bx + 300, by + 100), radius=2800)
+    frame(t_three + 0.2, bx + 15, by + 30, SW, SH, zoom=Z * 1.04, rot=-0.2, strength=0.22, light=(bx, by + 400), radius=2600)
+    frame(E(3) - 0.2, bx + 25, by + 40, SW, SH, zoom=Z * 1.05, rot=-0.25, strength=0.22, light=(bx, by + 400), radius=2600)
 
     # ================================================================ C  the question; coming up: lines 4-6
     cx, cy = ctx.st(1, 2)
@@ -127,8 +127,8 @@ def build(film, doc, ctx):
     frame(W(4, "junk") + 0.3, cx + 20, cy - 40, SW, SH, zoom=Z * 1.02, rot=-0.1, strength=0.2, light=(cx, cy - 300), radius=2800)
     frame(L(5) + 0.4, cx - 60, cy, SW, SH, zoom=Z * 1.02, rot=0.0, strength=0.22, light=(xs[0], cy + 150), radius=2600)
     frame(W(5, "computer") + 0.3, cx + 20, cy + 10, SW, SH, zoom=Z * 1.03, rot=0.1, strength=0.22, light=(xs[2], cy + 150), radius=2600)
-    frame(t_twice + 0.2, cx + 100, cy + 20, SW, SH, zoom=Z * 1.05, rot=0.2, strength=0.22, light=(xs[3], cy + 250), radius=2400)
-    frame(E(6) - 0.2, cx + 130, cy + 30, SW, SH, zoom=Z * 1.06, rot=0.25, strength=0.22, light=(xs[3], cy + 250), radius=2400)
+    frame(t_twice + 0.2, cx + 15, cy + 20, SW, SH, zoom=Z * 1.05, rot=0.2, strength=0.22, light=(xs[3], cy + 250), radius=2400)
+    frame(E(6) - 0.2, cx + 20, cy + 30, SW, SH, zoom=Z * 1.06, rot=0.25, strength=0.22, light=(xs[3], cy + 250), radius=2400)
 
     # ================================================================ D  sales and the losses: lines 7-10
     dx, dy = ctx.st(1, 3)
@@ -166,11 +166,13 @@ def build(film, doc, ctx):
                                    dict(label="FISCAL 1997", fig=F.ledger(F.NET[1997]), t=t_1045, red=True)],
                 total=dict(label="TWO YEARS", fig=F.ledger(-F.loss_2y), t=t_186, red=True), size=170, label_size=95))
     add(Txt(f"= −${F.loss_2y / 1e9:.2f}B", ex0 + ew, dy + 560, 150, t_186 + 0.6, rgb=ctx.RED, align="right"))
-    frame(L(7) + 0.45, dx - 300, dy, SW, SH, rot=0.2, strength=0.22, light=(dx - 700, dy), radius=2400)
-    frame(W(8, "seven") + 0.3, dx - 220, dy, SW, SH, zoom=Z * 1.02, rot=0.1, strength=0.22, light=(dx - 500, dy), radius=2600)
-    frame(L(9) + 0.4, dx + 120, dy - 10, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.22, light=(ex0 + 500, dy), radius=2400)
-    frame(t_186 + 0.3, dx + 180, dy - 10, SW, SH, zoom=Z * 1.05, rot=-0.2, strength=0.22, light=(ex0 + 500, dy + 200), radius=2300)
-    frame(E(10) - 0.2, dx + 200, dy, SW, SH, zoom=Z * 1.06, rot=-0.25, strength=0.22, light=(ex0 + 500, dy + 200), radius=2300)
+    # (stage 2: re-framed; the keys used to drift to dx + 200, which left the header and the source line 30 px from the
+    # frame's left edge. Content spans dx - 1750 .. dx + 1800: every key keeps it >= 5 % inside the frame.)
+    frame(L(7) + 0.45, dx - 100, dy, SW, SH, rot=0.2, strength=0.22, light=(dx - 700, dy), radius=2400)
+    frame(W(8, "seven") + 0.3, dx - 60, dy, SW, SH, zoom=Z * 1.02, rot=0.1, strength=0.22, light=(dx - 500, dy), radius=2600)
+    frame(L(9) + 0.4, dx + 30, dy - 10, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.22, light=(ex0 + 500, dy), radius=2400)
+    frame(t_186 + 0.3, dx + 35, dy - 10, SW, SH, zoom=Z * 1.045, rot=-0.2, strength=0.22, light=(ex0 + 500, dy + 200), radius=2300)
+    frame(E(10) - 0.2, dx + 30, dy, SW, SH, zoom=Z * 1.055, rot=-0.25, strength=0.22, light=(ex0 + 500, dy + 200), radius=2300)
 
     # ================================================================ E  his memory vs the filings: lines 11-13
     exx, eyy = ctx.st(1, 4)
@@ -205,14 +207,14 @@ def build(film, doc, ctx):
     add(Txt(f"DOWN ${F.cash_drop_97 / 1e6:.0f}M", cx0 + w96, eyy + 440, 140, t_drop + 0.2, rgb=ctx.RED, align="right"))
     add(Txt("NOT BROKE. BUT BLEEDING.", cx0 + 750, eyy + 640, 130, W(13, "six") + 0.45, track=0.05))
     note("INCL. CASH EQUIVALENTS  ·  " + F.SRC_K97, cx0 + 750, eyy + 760, t_fil + 0.2, max_w=1750)
-    frame(L(11) + 0.45, exx - 330, eyy, SW, SH, rot=-0.2, strength=0.22, light=(qx, eyy - 200), radius=2300)
-    frame(t90 + 0.6, exx - 300, eyy + 20, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.22, light=(qx, eyy + 150), radius=2300)
-    frame(W(12, "memory") + 0.4, exx - 200, eyy + 20, SW, SH, zoom=Z * 1.04, rot=0.0, strength=0.22, light=(qx, eyy + 250), radius=2400)
-    frame(t_fil + 0.3, exx + 100, eyy, SW, SH, zoom=Z * 1.03, rot=0.1, strength=0.22, light=(cx0 + 750, eyy - 100), radius=2400)
-    frame(t_146 + 0.4, exx + 160, eyy + 20, SW, SH, zoom=Z * 1.05, rot=0.2, strength=0.22, light=(cx0 + 750, eyy + 100), radius=2300)
-    frame(E(13) - 0.05, exx + 190, eyy + 40, SW, SH, zoom=Z * 1.06, rot=0.25, strength=0.22, light=(cx0 + 750, eyy + 300), radius=2300)
+    frame(L(11) + 0.45, exx - 240, eyy, SW, SH, rot=-0.2, strength=0.22, light=(qx, eyy - 200), radius=2300)
+    frame(t90 + 0.6, exx - 190, eyy + 20, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.22, light=(qx, eyy + 150), radius=2300)
+    frame(W(12, "memory") + 0.4, exx - 150, eyy + 20, SW, SH, zoom=Z * 1.04, rot=0.0, strength=0.22, light=(qx, eyy + 250), radius=2400)
+    frame(t_fil + 0.3, exx + 40, eyy, SW, SH, zoom=Z * 1.03, rot=0.1, strength=0.22, light=(cx0 + 750, eyy - 100), radius=2400)
+    frame(t_146 + 0.4, exx + 50, eyy + 10, SW, SH, zoom=Z * 1.05, rot=0.2, strength=0.22, light=(cx0 + 750, eyy + 100), radius=2300)
+    frame(E(13) - 0.05, exx + 45, eyy + 15, SW, SH, zoom=Z * 1.06, rot=0.25, strength=0.22, light=(cx0 + 750, eyy + 300), radius=2300)
 
-    # ================================================================ F  junk, turnover, the ageing OS: lines 14-16
+    # ================================================================ F  junk, turnover, the aging OS: lines 14-16
     fx, fy = ctx.st(1, 5)
     sx = fx - 1260
     head("S&P  ·  OCTOBER 1997", sx, fy - 650, L(14) - 0.3, size=110)
@@ -220,8 +222,9 @@ def build(film, doc, ctx):
     for k in (-1, 1):                                               # two empty rating slots wait from the line start
         add(Block(sx + 330 * k - 300, fy - 560, sx + 330 * k + 300, fy - 150, L(14) - 0.3, rgb=PENCIL, dash=(30, 24), width=7,
                   radius=8, z=5, t_out=t_b - 0.1))
-    add(Block(fx + 230 - 625, fy - 610, fx + 230 + 625, fy + 370, L(14) - 0.2, rgb=PENCIL, dash=(30, 24), width=7, radius=6, z=5,
-              t_out=L(15) - 0.3))
+    exw, exh, exy = 1300, 1180, fy - 120                          # the excerpt page (its dashed slot waits from line 14)
+    add(Block(fx + 230 - exw / 2, exy - exh / 2, fx + 230 + exw / 2, exy + exh / 2, L(14) - 0.2, rgb=PENCIL, dash=(30, 24), width=7,
+              radius=6, z=5, t_out=L(15) - 0.3))
     add(Txt("B−", sx - 330, fy - 230, 400, t_b, rgb=ctx.RED))
     add(Txt("CCC", sx + 330, fy - 230, 400, t_c, rgb=ctx.RED))
     add(Txt("APPLE'S DEBT RATINGS", sx, fy - 70, 100, L(14) - 0.2, rgb=MUTE, track=0.08))
@@ -229,19 +232,20 @@ def build(film, doc, ctx):
     note("SENIOR / SUBORDINATED DEBT  ·  " + F.SRC_K97, sx, fy + 420, t_b + 0.4, max_w=1150)
     t15 = L(15) - 0.25
     xx = fx + 230
-    exc = add(Excerpt(xx, fy - 120, 1250, 980, t15, kicker=F.SRC_K97 + "  ·  TYPESET EXCERPT",
-                      text=f"… {F.Q_TURNOVER} …", size=108, rows_before=3, rows_after=3, rot=0.8))
+    exc = add(Excerpt(xx, exy, exw, exh, t15, kicker=F.SRC_K97 + "  ·  TYPESET EXCERPT",
+                      text=f"… {F.Q_TURNOVER} …", size=104, rows_before=2, rows_after=2, rot=0.8))
+    assert exc.margin(res) >= 0.07, exc.margin(res)                # every row sits on the paper (stage-2 fix)
     for (px, py), wd in exc.spans(res, F.Q_TURNOVER):
         add(PenMark("underline", px, py + 70, wd + 30, 14, t_in=W(15, "significant") + 0.1, dur=0.9, width=14, seed=5, rot=0.8, rgb=ctx.RED))
     rx2 = fx + 1360
     add(Tag("MAC OS", rx2, fy - 620, 120, L(16) - 0.05, rgb=INK))
-    add(Txt("AGEING", rx2, fy - 300, 190, W(16, "ageing") - 0.05, rgb=ctx.RED, track=0.06))
-    add(PenMark("underline", rx2, fy - 255, 560, 16, t_in=W(16, "ageing") + 0.2, dur=0.4, width=14, seed=9, rgb=ctx.RED))
+    add(Txt("AGING", rx2, fy - 300, 190, W(16, "ageing") - 0.05, rgb=ctx.RED, track=0.06))      # US spelling (voice: "ageing")
+    add(PenMark("underline", rx2, fy - 255, 470, 16, t_in=W(16, "ageing") + 0.2, dur=0.4, width=14, seed=9, rgb=ctx.RED))
     add(Txt("LATE 1996:", rx2, fy - 20, 160, W(16, "late") - 0.05, rgb=ctx.RED))
     add(Txt("A NEW OS?", rx2, fy + 170, 150, W(16, "shopping")))
     add(Arrow((rx2 - 330, fy + 360), (fx + 2050, fy + 360), W(16, "new") - 0.1, dur=0.5, width=16, head=80, rgb=ctx.RED, sfx=True))
-    frame(L(14) + 0.45, fx - 380, fy, SW, SH, rot=-0.2, strength=0.22, light=(sx, fy - 100), radius=2300)
-    frame(t_junk + 0.3, fx - 330, fy + 10, SW, SH, zoom=Z * 1.02, rot=-0.1, strength=0.22, light=(sx, fy + 100), radius=2400)
-    frame(L(15) + 0.4, fx + 80, fy, SW, SH, zoom=Z * 1.03, rot=0.1, strength=0.22, light=(xx, fy - 100), radius=2400)
-    frame(L(16) + 0.4, fx + 130, fy, SW, SH, zoom=Z * 1.03, rot=0.2, strength=0.22, light=(rx2 - 200, fy - 100), radius=2400)
-    frame(E(16) + 0.1, fx + 150, fy + 20, SW, SH, zoom=Z * 1.045, rot=0.3, strength=0.22, light=(rx2, fy + 100), radius=2400)
+    frame(L(14) + 0.45, fx - 290, fy, SW, SH, rot=-0.2, strength=0.22, light=(sx, fy - 100), radius=2300)
+    frame(t_junk + 0.3, fx - 250, fy + 10, SW, SH, zoom=Z * 1.02, rot=-0.1, strength=0.22, light=(sx, fy + 100), radius=2400)
+    frame(L(15) + 0.4, fx - 80, fy, SW, SH, zoom=Z * 1.03, rot=0.1, strength=0.22, light=(xx, fy - 100), radius=2400)
+    frame(L(16) + 0.4, fx - 40, fy, SW, SH, zoom=Z * 1.03, rot=0.2, strength=0.22, light=(rx2 - 200, fy - 100), radius=2400)
+    frame(E(16) + 0.1, fx - 20, fy + 20, SW, SH, zoom=Z * 1.045, rot=0.3, strength=0.22, light=(rx2, fy + 100), radius=2400)
