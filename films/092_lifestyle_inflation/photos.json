@@ -1,0 +1,45 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A new-car showroom with shiny cars (the upgrade a raise buys)",
+   "kind": "photo",
+   "file": "P01_car_showroom_interior.jpg",
+   "asset": "car_showroom_interior",
+   "credit": "mercedes818",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/60008550@N08/8345921563",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.4,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A coin dropping into a piggy bank (the half that is saved)",
+   "kind": "photo",
+   "file": "P02_piggy_bank_coin_drop.jpg",
+   "asset": "piggy_bank_coin_drop",
+   "credit": "Alan Cleaver",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11121568@N06/2638883650",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.94
+   ]
+  }
+ ],
+ "recreations": [
+  "Alex's receipt: an illustration drawn in code (scene.py Receipt), labelled ILLUSTRATION on it. It copies no real receipt; its only words are ALEX'S NEW MONTH, ILLUSTRATION, the old script's three upgrades (CAR, TAKEOUT, PHONE PLAN, with up-arrows), SPENT $292 and SAVED $0.",
+  "The raise bar, the month slabs, the chart and the NEXT RAISE bar are diagrams drawn to scale from facts.py (the old spec's example), not documents."
+ ]
+}

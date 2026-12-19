@@ -410,7 +410,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "092_lifestyle_inflation"
   },
   {
    "old_id": "019_real_hourly_wage",
