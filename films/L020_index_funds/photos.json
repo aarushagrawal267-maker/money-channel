@@ -1,0 +1,94 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The New York Stock Exchange facade with a US flag (an index is a list of US companies; ch1)",
+   "kind": "photo",
+   "file": "P01_nyse_facade_flag.jpg",
+   "asset": "nyse_facade_flag",
+   "credit": "goetzihh",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/23780205@N06/2889345376",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A stock exchange hall ringed by ticker boards (Japanese tickers; the photographer does not name the exchange: tag it only A STOCK EXCHANGE; ch2 active managers)",
+   "kind": "photo",
+   "file": "P02_stock_ticker_exchange_hall.jpg",
+   "asset": "stock_ticker_exchange_hall",
+   "credit": "ehnmark",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/48600108001@N01/3970640849",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Wall St street sign (costs; ch3)",
+   "kind": "photo",
+   "file": "P03_wall_street_sign.jpg",
+   "asset": "wall_street_sign",
+   "credit": "southbendvoice",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/126015850@N02/15667498393",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Chicago Stock Exchange quotations board, an old trading floor (the obvious plan: chase recent winners; ch5)",
+   "kind": "photo",
+   "file": "P04_chicago_stock_exchange_board.jpg",
+   "asset": "chicago_stock_exchange_board",
+   "credit": "tziralis",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10113114@N00/2664857467",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Warren Buffett, portrait (2010 photo; the bet, ch4; the tease, ch1)",
+   "kind": "photo",
+   "file": "P05_warren_buffett_2010_cropped.jpg",
+   "asset": "warren_buffett_2010_cropped",
+   "credit": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9887729@N03/4395161160",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "The New York Stock Exchange facade from below (the catch, ch6; the thumbnail)",
+   "kind": "photo",
+   "file": "P06_nyse_facade_low_angle.jpg",
+   "asset": "nyse_facade_low_angle",
+   "credit": "David Blaikie",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/12568962@N00/3448030730",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "The New York Stock Exchange trading floor, crowded with traders (undated photo by Bernard Gotfryd, Library of Congress; the professionals, ch1)",
+   "kind": "photo",
+   "file": "P07_nyse_trading_floor_gotfryd.jpg",
+   "asset": "nyse_trading_floor_gotfryd",
+   "credit": "libraryofcongress",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6307824/ny-stock-exchange-bernard-gotfryd-1924-2016",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "C1: the list (items.py ListSheet), drawn in code: a white sheet headed THE S&P 500 / THE LIST whose rows are grey bars with no company names, and a green tick per row. An illustration of 'an index is a list', not a copy of any real index document. Chapter 1 D, E (and later chapters if reused).",
+  "C2: the races (items.py Race, Runner, Dots): runner dots and a green pacer on a drawn track. An illustration of the SPIVA figures, labelled ONE DOT = ONE FUND IN 100 (ILLUSTRATION); the dots' paths are made up, only the end counts (93 of 100 behind, from 92.61%) are facts. Chapter 1 A, C, F.",
+  "C3: the slice bar (items.py SliceBar): one bar cut into slices of made-up widths to show cap weighting; labelled ILLUSTRATION, NOT REAL WEIGHTS. Chapter 1 E."
+ ]
+}

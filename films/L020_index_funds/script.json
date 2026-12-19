@@ -1,0 +1,698 @@
+{
+ "title": "Why 93% of Fund Managers Lose to a Simple Index Fund",
+ "takes": [
+  {
+   "take": "T01_the_race",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Over twenty years, more than nine in ten actively managed large US stock funds fell behind.",
+     "spoken": "Over twenty years, more than nine in ten actively managed large US stock funds fell behind.",
+     "hero": "FRAME 0: the question and 92.6% already on screen; beside them 100 white runner dots leave the start line, a green pacer runs at an even pace, and by 'fell behind' 93 dots are behind its line, 7 ahead",
+     "typed": "WHY DO THE PROS LOSE TO A SIMPLE INDEX FUND? · 92.6% · LARGE-CAP US FUNDS THAT TRAILED THE S&P 500 · 20 YEARS TO JUNE 30, 2026 · S&P DJI SPIVA · ONE DOT = ONE FUND IN 100",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "Behind one plain list of companies: the S&P 500.",
+     "spoken": "Behind one plain list of companies: the S and P five hundred.",
+     "hero": "the green pacer's line gets its name tag; the 93 dots behind it dim",
+     "typed": "S&P 500 · THE PACER",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "And it is not ancient history. In 2025 alone, 79% trailed it.",
+     "spoken": "And it is not ancient history. In twenty twenty-five alone, seventy-nine percent trailed it.",
+     "hero": "a second, one-year race under the first: 79 of 100 dots end behind the pacer",
+     "typed": "2025 ALONE · 79% · S&P DJI SPIVA, YEAR-END 2025"
+    },
+    {
+     "id": 4,
+     "text": "These are full-time professionals, with research teams and huge budgets.",
+     "spoken": "These are full-time professionals, with research teams and huge budgets.",
+     "hero": "the active side: a photo of a trading floor, the word EXPERTS",
+     "typed": "ACTIVE FUNDS · EXPERTS · ANALYSTS, RESEARCH, TRADING"
+    },
+    {
+     "id": 5,
+     "text": "They lost to a fund that does no research at all: an index fund.",
+     "spoken": "They lost to a fund that does no research at all: an index fund.",
+     "hero": "the other side lights up green: AUTOPILOT; a pen ring round it",
+     "typed": "INDEX FUND · AUTOPILOT · NO STOCK PICKING"
+    },
+    {
+     "id": 6,
+     "text": "Why do the experts keep losing? It is not just bad luck. It is arithmetic.",
+     "spoken": "Why do the experts keep losing? It is not just bad luck. It is arithmetic.",
+     "hero": "a big question mark; LUCK? is struck out, a plain sum takes its place",
+     "typed": "LUCK? · ARITHMETIC"
+    },
+    {
+     "id": 7,
+     "text": "Coming up: a one million dollar bet, and a test of past winners that ended at zero.",
+     "spoken": "Coming up: a one million dollar bet, and a test of past winners that ended at zero.",
+     "hero": "COMING UP: two tiles: Buffett's photo with $1,000,000; a field of 164 dots with 0",
+     "typed": "COMING UP · $1,000,000 · THE BET · 164 → 0"
+    },
+    {
+     "id": 8,
+     "text": "And the honest part: where index funds are weak too.",
+     "spoken": "And the honest part: where index funds are weak too.",
+     "hero": "a third tile: the pacer with a crack in it",
+     "typed": "THE CATCH"
+    },
+    {
+     "id": 9,
+     "text": "So, what is an index? Just a list.",
+     "spoken": "So, what is an index? Just a list.",
+     "hero": "a clipboard sheet of grey rows (a list) drops onto the track",
+     "typed": "AN INDEX = A LIST",
+     "gap_after": 0.35
+    },
+    {
+     "id": 10,
+     "text": "The S&P 500 lists about 500 of the largest companies in the United States.",
+     "spoken": "The S and P five hundred lists about five hundred of the largest companies in the United States.",
+     "hero": "the sheet fills to about 500 rows; the stock-exchange photo beside it",
+     "typed": "S&P 500 · ~500 LARGE US COMPANIES"
+    },
+    {
+     "id": 11,
+     "text": "A committee at S&P Dow Jones Indices keeps it, by published rules on size, profits and trading.",
+     "spoken": "A committee at S and P Dow Jones Indices keeps it, by published rules on size, profits and trading.",
+     "hero": "three rule cards stamp onto the sheet",
+     "typed": "THE COMMITTEE · S&P DJI · SIZE · PROFITS · EASY TO TRADE"
+    },
+    {
+     "id": 12,
+     "text": "An index fund buys every company on that list, and simply holds them.",
+     "spoken": "An index fund buys every company on that list, and simply holds them.",
+     "hero": "every row of the sheet ticks green, one sweep; a green lock: HOLD",
+     "typed": "BUY ALL · HOLD"
+    },
+    {
+     "id": 13,
+     "text": "Bigger companies get a bigger slice. That is called market cap weighting.",
+     "spoken": "Bigger companies get a bigger slice. That is called market cap weighting.",
+     "hero": "one bar cut into slices by company size: a giant slice, mid slices, many slivers",
+     "typed": "WEIGHTED BY SIZE · ILLUSTRATION"
+    },
+    {
+     "id": 14,
+     "text": "Nobody inside tries to guess the winners. It just keeps the market's pace.",
+     "spoken": "Nobody inside tries to guess the winners. It just keeps the market's pace.",
+     "hero": "the green pacer runs one lane on its own, steady, a dotted pace line behind it",
+     "typed": "NO GUESSING · THE PACER"
+    },
+    {
+     "id": 15,
+     "text": "The professionals run a different race. And theirs comes with a bill.",
+     "spoken": "The professionals run a different race. And theirs comes with a bill.",
+     "hero": "a white runner dot with a hatched weight hanging from it: a bill",
+     "typed": "ACTIVE · + A BILL",
+     "gap_after": 1.4
+    }
+   ]
+  },
+  {
+   "take": "T02_two_ways",
+   "lines": [
+    {
+     "id": 16,
+     "text": "In 1975, John Bogle founded Vanguard.",
+     "spoken": "In nineteen seventy-five, John Bogle founded Vanguard.",
+     "hero": "1975 in huge type on the lane; a name card JOHN BOGLE · VANGUARD",
+     "typed": "1975 · JOHN BOGLE · VANGUARD"
+    },
+    {
+     "id": 17,
+     "text": "In 1976, it launched the first index fund for everyday investors. It flopped.",
+     "spoken": "In nineteen seventy-six, it launched the first index fund for everyday investors. It flopped.",
+     "hero": "1976; a typeset card FIRST INDEX INVESTMENT TRUST · AUG 31, 1976 · TRACKS THE S&P 500; on 'flopped' a white stamp",
+     "typed": "1976 · FIRST INDEX INVESTMENT TRUST · AUG 31, 1976 · TRACKS THE S&P 500 · FLOP"
+    },
+    {
+     "id": 18,
+     "text": "It aimed to raise $150 million. It raised $11.3 million.",
+     "spoken": "It aimed to raise one hundred and fifty million dollars. It raised eleven point three million.",
+     "hero": "a tall dashed outline (the goal, $150M) and a green sliver at its foot ($11.3M), on one scale",
+     "typed": "GOAL $150M · RAISED $11.3M · UNDER A TENTH"
+    },
+    {
+     "id": 19,
+     "text": "The other way to run a fund is to try to beat the index.",
+     "spoken": "The other way to run a fund is to try to beat the index.",
+     "hero": "a white runner breaks out of its lane, ahead of the green pacer",
+     "typed": "ACTIVE MANAGEMENT · AHEAD OF THE PACER?"
+    },
+    {
+     "id": 20,
+     "text": "An active manager researches companies, buys the ones they like, and skips the rest.",
+     "spoken": "An active manager researches companies, buys the ones they like, and skips the rest.",
+     "hero": "the stock-exchange photo; a loop of stops lights up in order",
+     "typed": "RESEARCH · PICK · SKIP"
+    },
+    {
+     "id": 21,
+     "text": "And they keep trading as their views change.",
+     "spoken": "And they keep trading as their views change.",
+     "hero": "the loop keeps turning: TRADE, again and again",
+     "typed": "TRADE · AGAIN"
+    },
+    {
+     "id": 22,
+     "text": "All that research and trading costs money, so active funds charge more.",
+     "spoken": "All that research and trading costs money, so active funds charge more.",
+     "hero": "a price sign drops on the active runner",
+     "typed": "COSTS MONEY"
+    },
+    {
+     "id": 23,
+     "text": "The yearly fee is called the expense ratio.",
+     "spoken": "The yearly fee is called the expense ratio.",
+     "hero": "a fund fact sheet (illustration) with one row highlighted: EXPENSE RATIO",
+     "typed": "EXPENSE RATIO · % OF YOUR MONEY, EVERY YEAR · ILLUSTRATION"
+    },
+    {
+     "id": 24,
+     "text": "On the latest figures, the average actively managed stock mutual fund charged 0.64% a year.",
+     "spoken": "On the latest figures, the average actively managed stock mutual fund charged zero point six four percent a year.",
+     "hero": "two fee slivers on one $10,000 bar: the active one (0.64%) cut out and hatched",
+     "typed": "ACTIVE 0.64% · 2025 · ASSET-WEIGHTED AVERAGE · ICI"
+    },
+    {
+     "id": 25,
+     "text": "The average index stock mutual fund charged just 0.05%.",
+     "spoken": "The average index stock mutual fund charged just zero point zero five percent.",
+     "hero": "the index sliver, a hair-thin green line beside it",
+     "typed": "INDEX 0.05%"
+    },
+    {
+     "id": 26,
+     "text": "On $10,000, that is $64 a year, against $5.",
+     "spoken": "On ten thousand dollars, that is sixty-four dollars a year, against five.",
+     "hero": "the two slivers enlarged under a lens: $64 against $5",
+     "typed": "$64 · $5 · PER YEAR ON $10,000"
+    },
+    {
+     "id": 27,
+     "text": "Small numbers. But they come out every single year, win or lose.",
+     "spoken": "Small numbers. But they come out every single year, win or lose.",
+     "hero": "a row of yearly ticks along the lane: the hatched sliver repeats at each one",
+     "typed": "YEAR 1 · YEAR 2 · YEAR 3 ..."
+    },
+    {
+     "id": 28,
+     "text": "So a manager has to beat the market by more than the fee, just to tie.",
+     "spoken": "So a manager has to beat the market by more than the fee, just to tie.",
+     "hero": "a hurdle drawn across the lane, as high as the fee: the active runner must clear it to draw level with the pacer",
+     "typed": "THE HURDLE · 0.64% A YEAR"
+    },
+    {
+     "id": 29,
+     "text": "So, can they? A short paper from 1991 says that, on average, they cannot.",
+     "spoken": "So, can they? A short paper from nineteen ninety-one says that, on average, they cannot.",
+     "hero": "the hurdle; a paper slides in at the lane's end, its year 1991",
+     "typed": "1991 · ON AVERAGE?",
+     "gap_after": 1.4
+    }
+   ]
+  },
+  {
+   "take": "T03_arithmetic",
+   "lines": [
+    {
+     "id": 30,
+     "text": "Its author was the Nobel prize-winning economist William Sharpe.",
+     "spoken": "Its author was the Nobel prize-winning economist William Sharpe.",
+     "hero": "a typeset title page (a recreation): the paper's title, William F. Sharpe, Financial Analysts Journal, 1991",
+     "typed": ""
+    },
+    {
+     "id": 31,
+     "text": "Its title: The Arithmetic of Active Management. The logic is so simple, it is almost annoying.",
+     "spoken": "Its title: The Arithmetic of Active Management. The logic is so simple, it is almost annoying.",
+     "hero": "push in on the title, highlighted word by word",
+     "typed": ""
+    },
+    {
+     "id": 32,
+     "text": "Picture every dollar invested in the stock market.",
+     "spoken": "Picture every dollar invested in the stock market.",
+     "hero": "one long bar across the lane: all the money in the market",
+     "typed": "THE WHOLE MARKET · 100%"
+    },
+    {
+     "id": 33,
+     "text": "Some of it sits in index funds. The rest is managed actively. Together, they are the market.",
+     "spoken": "Some of it sits in index funds. The rest is managed actively. Together, they are the market.",
+     "hero": "the bar splits: a green part (index) and a white part (active); brackets join them again",
+     "typed": "INDEX + ACTIVE = THE MARKET · SPLIT: ILLUSTRATION"
+    },
+    {
+     "id": 34,
+     "text": "Say the market returns 8% in a year. Index investors get 8%.",
+     "spoken": "Say the market returns eight percent in a year. Index investors get eight percent.",
+     "hero": "8% lands on the whole bar, then on the green part",
+     "typed": "SAY THE MARKET: 8% · INDEX: 8% · ILLUSTRATION"
+    },
+    {
+     "id": 35,
+     "text": "So the average active dollar must also earn 8%, before costs.",
+     "spoken": "So the average active dollar must also earn eight percent, before costs.",
+     "hero": "8% lands on the white part too: three equal eights",
+     "typed": "AVERAGE ACTIVE $: 8% · BEFORE COSTS"
+    },
+    {
+     "id": 36,
+     "text": "Before costs, it is a zero-sum game: for every dollar that beats the market, another trails it.",
+     "spoken": "Before costs, it is a zero-sum game: for every dollar that beats the market, another trails it.",
+     "hero": "a balance: +1 point on one side, -1 point on the other; the beam stays level",
+     "typed": "+1 POINT · −1 POINT · AVERAGE = THE MARKET"
+    },
+    {
+     "id": 37,
+     "text": "Then the costs come out. Take away the average fee, and the average active dollar earns less.",
+     "spoken": "Then the costs come out. Take away the average fee, and the average active dollar earns less.",
+     "hero": "a waterfall: 8% minus the 0.64% fee drops to 7.36%",
+     "typed": "8% − 0.64% = 7.36% · ILLUSTRATION"
+    },
+    {
+     "id": 38,
+     "text": "Not because managers are foolish. It is just arithmetic.",
+     "spoken": "Not because managers are foolish. It is just arithmetic.",
+     "hero": "the sum, ringed in pen",
+     "typed": "NOT FOOLISHNESS · ARITHMETIC"
+    },
+    {
+     "id": 39,
+     "text": "And fees are not the only cost. Active funds trade more, and taxes on gains can come sooner.",
+     "spoken": "And fees are not the only cost. Active funds trade more, and taxes on gains can come sooner.",
+     "hero": "the hurdle again, taller: three hatched layers FEES, TRADING COSTS, TAXES",
+     "typed": "FEES · TRADING COSTS · TAXES SOONER (TAXABLE ACCOUNTS)"
+    },
+    {
+     "id": 40,
+     "text": "Now watch a small fee over a long time: $100,000, for 30 years.",
+     "spoken": "Now watch a small fee over a long time: one hundred thousand dollars, for thirty years.",
+     "hero": "an empty chart: $100,000 at year 0, an axis to year 30",
+     "typed": "$100,000 · 30 YEARS · ILLUSTRATION, NOT A PREDICTION"
+    },
+    {
+     "id": 41,
+     "text": "Assume 7% a year before fees. An illustration, not a prediction.",
+     "spoken": "Assume seven percent a year before fees. An illustration, not a prediction.",
+     "hero": "the 7% assumption sits on the chart; the two lines start together",
+     "typed": "7% · ASSUMED, BEFORE FEES"
+    },
+    {
+     "id": 42,
+     "text": "With the average index fee, it grows to about $750,000.",
+     "spoken": "With the average index fee, it grows to about seven hundred and fifty thousand dollars.",
+     "hero": "the green line draws on to $750,626",
+     "typed": "INDEX FEE 0.05% · $750,626"
+    },
+    {
+     "id": 43,
+     "text": "With the average active fee, about $636,000.",
+     "spoken": "With the average active fee, about six hundred and thirty-six thousand.",
+     "hero": "the white line draws on to $635,843, below the green",
+     "typed": "ACTIVE FEE 0.64% · $635,843"
+    },
+    {
+     "id": 44,
+     "text": "A gap of almost $115,000, from less than 1% a year.",
+     "spoken": "A gap of almost one hundred and fifteen thousand dollars, from less than one percent a year.",
+     "hero": "the gap between the lines fills hatched: $114,783",
+     "typed": "THE GAP · $114,783 · FEE DIFFERENCE 0.59 POINTS"
+    },
+    {
+     "id": 45,
+     "text": "So the average must lose. But can you simply pick the winners in advance?",
+     "spoken": "So the average must lose. But can you simply pick the winners in advance?",
+     "hero": "the gap; at the lane's end a single bright dot ahead of the pacer, with a question mark",
+     "typed": "PICK THE WINNERS?",
+     "gap_after": 1.4
+    }
+   ]
+  },
+  {
+   "take": "T04_the_bet",
+   "lines": [
+    {
+     "id": 46,
+     "text": "Warren Buffett thought you could not. In 2007, he made a $1 million bet, for charity.",
+     "spoken": "Warren Buffett thought you could not. In two thousand seven, he made a one million dollar bet, for charity.",
+     "hero": "Buffett's photo; $1,000,000 lands beside it",
+     "typed": "WARREN BUFFETT · 2007 · $1,000,000 · FOR CHARITY"
+    },
+    {
+     "id": 47,
+     "text": "That a plain S&P 500 index fund would beat hedge fund experts over ten years.",
+     "spoken": "That a plain S and P five hundred index fund would beat hedge fund experts over ten years.",
+     "hero": "two lanes drawn: the green pacer (S&P 500 INDEX FUND) and the opponent; a 10-year rail 2008 ... 2017",
+     "typed": "INDEX FUND (S&P 500) · VS · HEDGE FUNDS · 2008–2017"
+    },
+    {
+     "id": 48,
+     "text": "His opponent, Protégé Partners, picked five funds of funds.",
+     "spoken": "His opponent, Protege Partners, picked five funds of funds.",
+     "hero": "five white cards A to E",
+     "typed": "PROTÉGÉ PARTNERS · 5 FUNDS OF FUNDS · A B C D E"
+    },
+    {
+     "id": 49,
+     "text": "Together they owned stakes in more than 200 hedge funds.",
+     "spoken": "Together they owned stakes in more than two hundred hedge funds.",
+     "hero": "the five cards fan out into 200 small dots",
+     "typed": "200+ HEDGE FUNDS"
+    },
+    {
+     "id": 50,
+     "text": "They could switch managers whenever they liked. And their fees were steep.",
+     "spoken": "They could switch managers whenever they liked. And their fees were steep.",
+     "hero": "dots swap places; a hatched fee bar grows under the opponent",
+     "typed": "FREE TO SWITCH"
+    },
+    {
+     "id": 51,
+     "text": "Buffett estimated about 2.5% of assets a year, before any share of profits.",
+     "spoken": "Buffett estimated about two and a half percent of assets a year, before any share of profits.",
+     "hero": "the fee sliver ~2.5% beside the index fund's hair-line; a slip: BUFFETT'S ESTIMATE",
+     "typed": "~2.5% A YEAR · FIXED FEES · BUFFETT'S ESTIMATE · + A SHARE OF GAINS"
+    },
+    {
+     "id": 52,
+     "text": "Then the race began. In 2008, the first year, the index fund lost 37%.",
+     "spoken": "Then the race began. In two thousand eight, the first year, the index fund lost thirty-seven percent.",
+     "hero": "the green line drops hard at year one: −37%",
+     "typed": "2008 · INDEX FUND −37%"
+    },
+    {
+     "id": 53,
+     "text": "Yet the index fund still won.",
+     "spoken": "Yet the index fund still won.",
+     "hero": "the line climbs back up the ten-year rail",
+     "typed": ""
+    },
+    {
+     "id": 54,
+     "text": "After ten years, the index fund was up 125.8%.",
+     "spoken": "After ten years, the index fund was up one hundred and twenty-five point eight percent.",
+     "hero": "six bars on one scale: the green index bar rises to +125.8%",
+     "typed": "2008–2017 TOTAL GAIN · INDEX FUND +125.8%"
+    },
+    {
+     "id": 55,
+     "text": "The five funds of funds gained between 2.8% and 87.7%.",
+     "spoken": "The five funds of funds gained between two point eight and eighty-seven point seven percent.",
+     "hero": "the five white bars rise: 21.7, 42.3, 87.7, 2.8, 27.0; brackets on the lowest and highest",
+     "typed": "FUNDS OF FUNDS A–E · 21.7% · 42.3% · 87.7% · 2.8% · 27.0%"
+    },
+    {
+     "id": 56,
+     "text": "Per year, the index made 8.5%. The best of the five, 6.5%.",
+     "spoken": "Per year, the index made eight point five percent. The best of the five, six point five.",
+     "hero": "per-year figures under the bars: 8.5% green, 6.5% white",
+     "typed": "PER YEAR · 8.5% · BEST OF FIVE 6.5%"
+    },
+    {
+     "id": 57,
+     "text": "The prize grew to over $2.2 million, and went to Girls Inc. of Omaha.",
+     "spoken": "The prize grew to over two point two million dollars, and went to Girls Incorporated of Omaha.",
+     "hero": "$2,222,279 counts in once; a tag GIRLS INC. OF OMAHA",
+     "typed": "$2,222,279 · GIRLS INC. · OMAHA · EARLY 2018"
+    },
+    {
+     "id": 58,
+     "text": "Buffett summed it up in his letter: performance comes, performance goes. Fees never falter.",
+     "spoken": "Buffett summed it up in his letter: performance comes, performance goes. Fees never falter.",
+     "hero": "a typeset slip with the three lines of the quote (recreation, the letter's words), highlighted line by line with the voice",
+     "typed": ""
+    },
+    {
+     "id": 59,
+     "text": "But one bet is just one race. What happens when someone tests every fund?",
+     "spoken": "But one bet is just one race. What happens when someone tests every fund?",
+     "hero": "the slip; FEES NEVER FALTER stays lit; then the whole field of white dots at the lane's end",
+     "typed": "EVERY FUND?",
+     "gap_after": 1.4
+    }
+   ]
+  },
+  {
+   "take": "T05_picking_winners",
+   "lines": [
+    {
+     "id": 60,
+     "text": "Start with the obvious plan: find a fund that has been winning, and invest with it.",
+     "spoken": "Start with the obvious plan: find a fund that has been winning, and invest with it.",
+     "hero": "the old quotation-board photo; a white dot far ahead of the field, ringed",
+     "typed": "FIND A WINNER?"
+    },
+    {
+     "id": 61,
+     "text": "S&P actually tests this, in a report called the Persistence Scorecard.",
+     "spoken": "S and P actually tests this, in a report called the Persistence Scorecard.",
+     "hero": "a report card (typeset title only)",
+     "typed": "S&P DJI · U.S. PERSISTENCE SCORECARD · YEAR-END 2025"
+    },
+    {
+     "id": 62,
+     "text": "It took the top quarter of large US stock funds in 2021: 164 of them.",
+     "spoken": "It took the top quarter of large US stock funds in twenty twenty-one: one hundred and sixty-four of them.",
+     "hero": "a field of 164 white dots, the top quarter of 2021; 164 lands",
+     "typed": "TOP QUARTER · 2021 · LARGE-CAP US FUNDS · 164"
+    },
+    {
+     "id": 63,
+     "text": "How many stayed in the top quarter every year through 2025?",
+     "spoken": "How many stayed in the top quarter every year through twenty twenty-five?",
+     "hero": "a rail 2021 to 2025; the dots start to drop out of the field, no count shown",
+     "typed": "2021 → 2025 · EVERY YEAR?"
+    },
+    {
+     "id": 64,
+     "text": "Zero. Not a single one.",
+     "spoken": "Zero. Not a single one.",
+     "hero": "the field is empty: 0, huge",
+     "typed": "0"
+    },
+    {
+     "id": 65,
+     "text": "Even staying in the top half every year was too much.",
+     "spoken": "Even staying in the top half every year was too much.",
+     "hero": "a new field: the top half of 2021",
+     "typed": "TOP HALF · 2021 → 2025"
+    },
+    {
+     "id": 66,
+     "text": "Only about 4.5% of funds managed it.",
+     "spoken": "Only about four and a half percent of funds managed it.",
+     "hero": "4.5% lands",
+     "typed": "4.5% · S&P PERSISTENCE SCORECARD"
+    },
+    {
+     "id": 67,
+     "text": "Pure coin flips would give you 6.25%.",
+     "spoken": "Pure coin flips would give you six point two five percent.",
+     "hero": "four coins flip: ½ × ½ × ½ × ½ = 6.25%; 4.5% is below it",
+     "typed": "½ × ½ × ½ × ½ = 6.25% · COIN FLIPS"
+    },
+    {
+     "id": 68,
+     "text": "A big reason is luck. In any one year, plenty of managers beat the market partly by chance.",
+     "spoken": "A big reason is luck. In any one year, plenty of managers beat the market partly by chance.",
+     "hero": "a one-year race: many dots ahead of the pacer, each with a small die",
+     "typed": "ONE YEAR · PARTLY CHANCE"
+    },
+    {
+     "id": 69,
+     "text": "And chance does not repeat on command.",
+     "spoken": "And chance does not repeat on command.",
+     "hero": "the next year: the dots ahead are different ones",
+     "typed": "NEXT YEAR?"
+    },
+    {
+     "id": 70,
+     "text": "Funds also vanish. Of the large US stock funds alive twenty years ago, just over a third remain.",
+     "spoken": "Funds also vanish. Of the large US stock funds alive twenty years ago, just over a third remain.",
+     "hero": "a field of 100 dots (the funds of mid-2006): 63.5 fade to dashed rings, 36.5 stay: 36.5%",
+     "typed": "ONE DOT = 1% OF FUNDS · 36.5% STILL HERE · MID-2006 → MID-2026 · S&P DJI SPIVA"
+    },
+    {
+     "id": 71,
+     "text": "The rest were closed or merged away. So past winners rarely stay winners.",
+     "spoken": "The rest were closed or merged away. So past winners rarely stay winners.",
+     "hero": "the dashed rings: CLOSED OR MERGED; then the lone leader of A dims",
+     "typed": "CLOSED · MERGED"
+    },
+    {
+     "id": 72,
+     "text": "No wonder the money moved. By the end of 2025, US index funds and ETFs held $19.1 trillion.",
+     "spoken": "No wonder the money moved. By the end of twenty twenty-five, US index funds and ETFs held nineteen point one trillion dollars.",
+     "hero": "$19.1T in green, huge",
+     "typed": "$19.1T · INDEX MUTUAL FUNDS + INDEX ETFS · YEAR-END 2025 · ICI"
+    },
+    {
+     "id": 73,
+     "text": "That was 52% of the money in long-term US funds, up from 19% fifteen years earlier.",
+     "spoken": "That was fifty-two percent of the money in long-term US funds, up from nineteen percent fifteen years earlier.",
+     "hero": "two bars: 2010 19% (white), 2025 52% (green)",
+     "typed": "2010 19% · 2025 52% · SHARE OF LONG-TERM FUND ASSETS · ICI 2026 FACT BOOK"
+    },
+    {
+     "id": 74,
+     "text": "But index funds are not perfect. Here is the honest catch.",
+     "spoken": "But index funds are not perfect. Here is the honest catch.",
+     "hero": "the green 52% bar; a crack line runs across the pacer",
+     "typed": "THE CATCH",
+     "gap_after": 1.4
+    }
+   ]
+  },
+  {
+   "take": "T06_the_catch",
+   "lines": [
+    {
+     "id": 75,
+     "text": "First, an index fund buys everything on the list, including companies that may be overpriced.",
+     "spoken": "First, an index fund buys everything on the list, including companies that may be overpriced.",
+     "hero": "the facade photo; the list again, every row bought, some rows marked with a white ?",
+     "typed": "1 · BUYS EVERYTHING"
+    },
+    {
+     "id": 76,
+     "text": "It never asks whether a stock is a bargain. It just buys it.",
+     "spoken": "It never asks whether a stock is a bargain. It just buys it.",
+     "hero": "a price tag on one row: no question asked, ticked anyway",
+     "typed": "BARGAIN? · NOT ASKED"
+    },
+    {
+     "id": 77,
+     "text": "Second, bigger slices for bigger companies made the S&P 500 top-heavy.",
+     "spoken": "Second, bigger slices for bigger companies made the S and P five hundred top-heavy.",
+     "hero": "the slice bar of chapter 1 again, the first ten slices grow",
+     "typed": "2 · TOP-HEAVY"
+    },
+    {
+     "id": 78,
+     "text": "At the end of 2025, its ten largest companies were about 41% of the index.",
+     "spoken": "At the end of twenty twenty-five, its ten largest companies were about forty-one percent of the index.",
+     "hero": "a ring: 40.7% in green for the 10 largest",
+     "typed": "10 LARGEST · 40.7% · YEAR-END 2025 · A RECORD · RBC WEALTH MANAGEMENT"
+    },
+    {
+     "id": 79,
+     "text": "From the early 1990s to the mid-2010s, that figure mostly sat around 18 to 23%.",
+     "spoken": "From the early nineteen nineties to the mid twenty tens, that figure mostly sat around eighteen to twenty-three percent.",
+     "hero": "a band 18-23% under the ring, labelled 1990-2015",
+     "typed": "1990–2015 · 18–23%"
+    },
+    {
+     "id": 80,
+     "text": "Third, you take the crashes too. Remember the bet's first year: minus 37%.",
+     "spoken": "Third, you take the crashes too. Remember the bet's first year: minus thirty-seven percent.",
+     "hero": "the -37% drop from chapter 4 again",
+     "typed": "3 · THE FULL CRASH · −37%"
+    },
+    {
+     "id": 81,
+     "text": "No manager steps in to protect you.",
+     "spoken": "No manager steps in to protect you.",
+     "hero": "the drop; an empty dashed box where a manager would be",
+     "typed": "NO ONE STEPS IN"
+    },
+    {
+     "id": 82,
+     "text": "And fourth, an index fund never beats the market. You get its return, minus a small fee.",
+     "spoken": "And fourth, an index fund never beats the market. You get its return, minus a small fee.",
+     "hero": "the pacer exactly on the line: MARKET − A SMALL FEE",
+     "typed": "4 · NEVER AHEAD · MARKET − FEE"
+    },
+    {
+     "id": 83,
+     "text": "Some active managers do beat the index, and a few do it for years.",
+     "spoken": "Some active managers do beat the index, and a few do it for years.",
+     "hero": "a few white dots ahead of the pacer, for several years",
+     "typed": "WINNERS EXIST"
+    },
+    {
+     "id": 84,
+     "text": "The hard part is spotting them before the results are in, not after.",
+     "spoken": "The hard part is spotting them before the results are in, not after.",
+     "hero": "the same dots hidden behind a curtain marked IN ADVANCE?",
+     "typed": "IN ADVANCE?"
+    },
+    {
+     "id": 85,
+     "text": "So what does the evidence point to? Not a fund to buy. Principles.",
+     "spoken": "So what does the evidence point to? Not a fund to buy. Principles.",
+     "hero": "a clean card: four numbered principles, empty",
+     "typed": "NOT A FUND PICK · PRINCIPLES"
+    },
+    {
+     "id": 86,
+     "text": "One: costs matter. Every dollar paid in fees stops compounding for you.",
+     "spoken": "One: costs matter. Every dollar paid in fees stops compounding for you.",
+     "hero": "1 lights: the fee slivers, 0.64% vs 0.05%",
+     "typed": "1 · COSTS · 0.64% VS 0.05%"
+    },
+    {
+     "id": 87,
+     "text": "Two: diversify. But a top-heavy index is less spread out than it looks.",
+     "spoken": "Two: diversify. But a top-heavy index is less spread out than it looks.",
+     "hero": "2 lights: one dot vs the whole field; the 40.7% ring",
+     "typed": "2 · DIVERSIFY · ~500 · 40.7%"
+    },
+    {
+     "id": 88,
+     "text": "Three: think long term. In 2025, four in five funds trailed. Over twenty years, over nine in ten.",
+     "spoken": "Three: think long term. In twenty twenty-five, four in five funds trailed. Over twenty years, over nine in ten.",
+     "hero": "3 lights: 79% one year, 92.6% twenty years",
+     "typed": "3 · LONG TERM · 79% · 92.6%"
+    },
+    {
+     "id": 89,
+     "text": "And four: boring is often smart. Low costs, and time, do the heavy lifting.",
+     "spoken": "And four: boring is often smart. Low costs, and time, do the heavy lifting.",
+     "hero": "4 lights: LOW COSTS + TIME",
+     "typed": "4 · BORING IS SMART · LOW COSTS + TIME"
+    },
+    {
+     "id": 90,
+     "text": "Most professionals do not lose because they are bad at their jobs.",
+     "spoken": "Most professionals do not lose because they are bad at their jobs.",
+     "hero": "the camera pulls back over the whole track; the 100 dots cross the finish line, the green pacer ahead of 93",
+     "typed": ""
+    },
+    {
+     "id": 91,
+     "text": "They lose because the math of costs is working against them.",
+     "spoken": "They lose because the math of costs is working against them.",
+     "hero": "the whole track, still; end label top left",
+     "typed": "WHY THE PROS LOSE · COSTS, EVERY YEAR"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L003_index_funds (owner order 15 Dec 2026: no new research). Every number, date, quote, example and source is copied from pipeline/specs/L003_index_funds.py; nothing was added. Its constants and asserts are copied into films/L020_index_funds/facts.py and were re-run on 2026-12-19 (all pass).",
+  "SOURCE COMMENTS OF THE OLD SPEC (verbatim): S&P Dow Jones Indices, SPIVA U.S. Scorecard Mid-Year 2026 (data to June 30, 2026), Report 1a, 'All Large-Cap Funds vs S&P 500', % of funds underperforming: 5 yrs 89.32, 10 yrs 83.33, 15 yrs 90.49, 20 yrs 92.61. Primary PDF blocks automated fetches; figures as reproduced identically by two independent summaries of the report (retirementliteracyfoundation.org, assetwhisper.com), checked 2026-11-21.",
+  "Same report, Report 2 (survivorship): share of large-cap funds alive in mid-2006 still alive in mid-2026: 36.52%.",
+  "SPIVA U.S. Year-End 2025 (S&P DJI, March 2026): 79% of large-cap funds trailed the S&P 500 in 2025.",
+  "S&P DJI, U.S. Persistence Scorecard Year-End 2025 (published May 2026): 164 large-cap funds in the top quartile at end-2021; 0.00% still top quartile at end-2023, -2024, -2025. Same report: large-cap funds above median in 2021 that stayed above median through 2025: 4.5%.",
+  "ICI Research Perspective 'Trends in the Expenses and Fees of Funds, 2025' (Vol. 32 No. 1, March 2026), Figure 6: asset-weighted average expense ratios, 2025: actively managed equity mutual funds 0.64%, index equity mutual funds 0.05%.",
+  "ICI 2026 Investment Company Fact Book (April 2026), ch. 2: index mutual funds + index ETFs: 52% of long-term fund assets at year-end 2025 (19% at year-end 2010); total net assets $19.1 trillion at year-end 2025.",
+  "William F. Sharpe, 'The Arithmetic of Active Management', Financial Analysts Journal 47(1), Jan/Feb 1991.",
+  "Vanguard press release, Aug 31, 2026 (50th anniversary of the Vanguard 500 Index Fund): First Index Investment Trust launched Aug 31, 1976; raised $11.3M vs a $150M target. (Old spec script: 'In 1975, John Bogle founded Vanguard.')",
+  "Berkshire Hathaway 2017 shareholder letter (Feb 24, 2018), 'The Bet is Over' section: cumulative gain 2008-2017, funds of funds A 21.7%, B 42.3%, C 87.7%, D 2.8%, E 27.0%; average annual gain A 2.0%, B 3.6%, C 6.5%, D 0.3%, E 2.4%; S&P index fund +125.8% (8.5% a year); S&P index fund 2008: -37.0%; 'more than 200 hedge funds'; 'fixed fees averaging a staggering 2 1/2% of assets or so'; prize $1M; $2,222,279 received by Girls Inc. of Omaha. Quote (old spec, same letter): 'Performance comes, performance goes. Fees never falter.'",
+  "RBC Wealth Management, 'The Great Narrowing: S&P 500 concentration' (Jan 22, 2026): weight of the 10 largest S&P 500 companies 40.7% at year-end 2025 (a record); 'hovered stably around 18%-23% between 1990 and 2015'.",
+  "SOURCE URLS (old spec): https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-mid-year-2026.pdf ; https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/ ; https://www.spglobal.com/spdji/en/documents/spiva/persistence-scorecard-year-end-2025.pdf ; https://www.ici.org/system/files/2026-03/per32-01.pdf ; https://icifactbook.org/pdf/2026-factbook-ch2.pdf ; https://web.stanford.edu/~wfsharpe/art/active/active.htm ; https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-50th-anniversary-vanguard-500-index-fund-083126.html ; https://www.berkshirehathaway.com/letters/2017ltr.pdf ; https://www.rbcwealthmanagement.com/en-us/insights/the-great-narrowing-sp-500-concentration",
+  "ARITHMETIC (facts.py re-checks every one): 92.61% -> 'more than nine in ten', shown 92.6%; 93 of 100 dots behind the pacer (one dot = one fund in 100, rounded). 79% -> 'four in five'. $10,000 x 0.64% = $64, x 0.05% = $5. Fee gap: $100,000 x (1.07 - fee)^30: index fee $750,626 ('about seven hundred and fifty thousand'), active fee $635,843 ('about six hundred and thirty-six thousand'), gap $114,783 ('almost one hundred and fifteen thousand'); fee difference 0.59 points ('less than one percent'). Sharpe illustration: 8% - 0.64% = 7.36%. Coin flips: 0.5^4 = 6.25% > 4.5%. Bet: 1.085^10 = 2.26 (~ +125.8%). 36.52% -> 'just over a third' (36.5 of 100 dots). $11.3M / $150M = 7.5% ('under a tenth'). 2025 - 2010 = 15 ('fifteen years earlier'). 40.7% -> 'about forty-one percent'.",
+  "STORY ORDER vs the old video (story time moves forward after the cold open): hook + what an index is; 1975-76 Bogle and the flop + active funds and fees (the fee figures are 2025 data, spoken 'on the latest figures', labelled 2025 on screen); 1991 Sharpe and the 30-year fee illustration; 2007-2017 Buffett's bet (the 2008 -37% told inside the bet); 2021-2025 persistence, survivorship and the money moving to index funds (2010 -> 2025 said as 'fifteen years earlier'); the catch (the 1990-2015 range said as 'from the early 1990s to the mid-2010s', 1990-2015 on screen) and the principles.",
+  "CUT from the old video: 'index funds for almost everything (US, world, bonds)'; 'their average was about three percent a year' (bet); the 5/10/15-year SPIVA figures (kept only in facts.py); the subscribe line (rule: no spoken subscribe).",
+  "Every return shown carries the on-screen disclaimer 'Past performance doesn't guarantee future results · not investment advice'; the 30-year example and the Sharpe sums are labelled ILLUSTRATION. No fund names, no tickers, no recommendations."
+ ]
+}
