@@ -28,6 +28,19 @@ Written for L020 (stage 2: chapters 2 and 3):
     Hurdle      a hurdle seen from the side: two posts and a hatched bar (the fee) that springs up
     Balance     (copied from films/L018_airlines/items.py, with _spring) a two-pan balance: weights drop, the beam tips / levels
 
+Written for L020 (stage 3: chapters 4 and 5):
+    Ticket      typeset paper with texts placed by fractions (pop=True for a figure): a wager ticket with a perforated stub,
+                or stub=0 a plain sheet (a report cover; bar= a top strip). at(fx, fy)
+    Swarm       dots that fly from a few source points into a grid; switches=[...] replace some (shrink away, a new one flies in)
+    PieCut      a pie (a whole) with wedges cut out and pulled away: "hatch" (money lost) or "dash" (no figure). tip(i, f)
+    LaneBar     a result as a bar along a lane with a runner dot at its head; the value shows only once landed. head_x()
+    Chequer     a finish line from above (a strip of squares)
+    FlipCoin    a coin that hops, spins and lands showing a face ("½")
+    LuckRace    a Race whose leaders get a die (t_dice) and whose `marks` get a ring; retarget(ahead) sets who ends ahead
+    Register    a ListSheet whose rows are struck out in random order up to a fraction (fractional last row)
+    DotsAt      Dots at given points (any shape: a funnel)
+    BAR_BLUE    the plain bar colour (46, 78, 130)
+
 Copied unchanged from films/L019_costco/items.py (reusable, look-aware):
     Rule, Arrow, Block, Panel, Slip, Trail, Ping, QuoteSlip (a typeset quote: only words really written; list it
     in photos.json recreations), Arc, Shift.
@@ -1492,3 +1505,500 @@ class Balance(Item):
             if s.get("label") and la > 0:
                 kit.put(c, res, s["label"], ex, py + 34 + self.ls * 1.25, self.ls, s.get("label_rgb", st.ink), la, "cond", 0.05, "center",
                         None, st.shadow, max_w=self.half * 1.25)
+
+
+# ====================================================================== written for L020 (stage 3: chapters 4 and 5)
+
+BAR_BLUE = (46, 78, 130)           # a plain bar / area on the blueprint (money, not yet split): no accent
+
+
+def _pop(t, t0, k=0.14):
+    """A landing pop: 1 + k at t0, easing back to 1 over 0.45 s."""
+    return 1 + k * (1 - ease_out_cubic(ramp(t, t0, 0.45))) if t >= t0 else 1.0
+
+
+def _hatch_path(c, path, rgb, a, spacing=34, width=7, frame=True):
+    """Diagonal white hatching inside any path (and its outline): money lost."""
+    if a <= 0:
+        return
+    b = path.getBounds()
+    c.save(); c.clipPath(path, skia.ClipOp.kIntersect, True)
+    p = paint(rgb, 0.75 * a, stroke=width)
+    h = b.height(); x = b.left() - h
+    while x < b.right():
+        c.drawLine(x, b.bottom(), x + h, b.top(), p)
+        x += spacing
+    c.restore()
+    if frame:
+        c.drawPath(path, paint(rgb, 0.9 * a, stroke=width * 1.2))
+
+
+class Ticket(Item):
+    """A wager ticket TYPESET FOR THIS FILM (not a facsimile: real words only; list it in photos.json recreations):
+    white paper, a stub on the left behind a perforation (a dashed line and two punched notches), navy type placed
+    by fractions of the ticket.
+    Ticket(x, y, w, h, t_in, stub=0.22, texts=[dict(text=, t=, fx=, fy=, size=, rgb=PAPER_INK, align="left",
+           pop=False, max_w=None, track=0.04, font="cond")], rules=[dict(fy=, t=, fx0=, fx1=)], rot=0.0)
+    fx 0..1 across the whole ticket, fy 0..1 down (fy = the baseline; max_w a fraction of the width).
+    pop=True: the text lands with a pop and an impact (a figure). at(fx, fy) -> world point (rotation applied).
+    stub=0: a plain typeset sheet (no perforation), e.g. a report cover; bar=rgb: a strip along its top edge."""
+    z = 12
+
+    def __init__(self, x, y, w, h, t_in, stub=0.22, texts=(), rules=(), rot=0.0, bar=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.stub, self.rot, self.bar = x, y, w, h, stub, rot, bar
+        self.texts, self.rules = [dict(d) for d in texts], [dict(d) for d in rules]
+
+    def at(self, fx, fy):
+        dx, dy = (fx - 0.5) * self.w, (fy - 0.5) * self.h
+        th = math.radians(self.rot)
+        return self.x + dx * math.cos(th) - dy * math.sin(th), self.y + dx * math.sin(th) + dy * math.cos(th)
+
+    def bounds(self, res):
+        r = max(self.w, self.h) * 0.75 + 300
+        return skia.Rect.MakeLTRB(self.x - r, self.y - r, self.x + r, self.y + r)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        return [("pop", self.t_in, 0.6, {})] + [("impact", d["t"], 0.25, {}) for d in self.texts if d.get("pop")]
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        sx, nr = -W / 2 + W * self.stub, H * 0.055
+        body = skia.Path(); body.addRect(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H))
+        for sy in ((-H / 2, H / 2) if self.stub > 0 else ()):          # stub=0: a plain sheet (a report cover)
+            notch = skia.Path(); notch.addCircle(sx, sy, nr)
+            body = skia.Op(body, notch, skia.PathOp.kDifference_PathOp)
+        off = 18 + 60 * lift
+        c.save(); c.translate(off * 0.4, off); c.drawPath(body, paint((0, 0, 0), 0.5 * a, blur=24 + 46 * lift)); c.restore()
+        c.drawPath(body, paint(PAPER, a))
+        c.save(); c.clipPath(body, skia.ClipOp.kIntersect, True)
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.25 * a, 1.0)
+        c.restore()
+        if self.stub > 0:
+            pp = paint(PAPER_MUTE, 0.85 * a, stroke=max(5, W * 0.004))
+            pp.setPathEffect(skia.DashPathEffect.Make([H * 0.028, H * 0.022], 0))
+            c.drawLine(sx, -H / 2 + nr * 1.4, sx, H / 2 - nr * 1.4, pp)
+        if self.bar is not None:
+            c.drawRect(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H * 0.035), paint(self.bar, a))
+        for d in self.rules:
+            t0 = d.get("t", self.t_in)
+            ra = a * ramp(t, t0, 0.3)
+            if ra > 0:
+                y = (d["fy"] - 0.5) * H
+                x0, x1 = (d.get("fx0", self.stub + 0.05) - 0.5) * W, (d.get("fx1", 0.95) - 0.5) * W
+                c.drawLine(x0, y, x0 + (x1 - x0) * ease_out_cubic(ramp(t, t0, 0.4)), y, paint(PAPER_MUTE, 0.7 * ra, stroke=6))
+        for d in self.texts:
+            ta = a * ramp(t, d["t"], 0.2)
+            if ta <= 0:
+                continue
+            x, y = (d["fx"] - 0.5) * W, (d["fy"] - 0.5) * H
+            font, track = d.get("font", "cond"), d.get("track", 0.04)
+            size = d["size"]
+            if d.get("max_w"):
+                size = min(size, kit.fit(res, d["text"], d["max_w"] * W, font, track))
+            k = _pop(t, d["t"]) if d.get("pop") else 1.0
+            c.save(); c.translate(x, y - size * 0.35); c.scale(k, k); c.translate(-x, -(y - size * 0.35))
+            draw_text(c, res, d["text"], x, y, size, font, d.get("rgb", PAPER_INK), ta, track, d.get("align", "left"))
+            c.restore()
+        c.restore()
+
+
+class Swarm(Item):
+    """Dots that fly out of a few source points into a grid (one holder's money spread over many funds); on cue some
+    are SWITCHED: the old dot shrinks away and a new one flies in from a source to the same place (a ring flashes).
+    Swarm(x, y, n, cols, pitch, sources=[(x, y), ...], t_fly, spread=1.0, fly=0.55, r=None, seed=3, rgb=None,
+          switches=[dict(t=.., k=14, dur=1.0)])
+    (x, y) = centre of the grid; dot i leaves a random source at t_fly + spread * (its random rank) / n and lands
+    `fly` seconds later. xy(i) = its slot; rect = (l, t, r, b)."""
+    z = 30
+
+    def __init__(self, x, y, n, cols, pitch, sources, t_fly, spread=1.0, fly=0.55, r=None, seed=3, rgb=None, switches=(),
+                 t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_fly - 0.05, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.n, self.cols, self.pitch, self.src, self.fly = x, y, n, cols, pitch, list(sources), fly
+        self.t_fly, self.switches = t_fly, [dict(s) for s in switches]
+        self.rows = math.ceil(n / cols)
+        self.r = r or pitch * 0.32
+        self.rgb = rgb if rgb is not None else self.st.ink
+        w, h = (cols - 1) * pitch, (self.rows - 1) * pitch
+        self.rect = (x - w / 2 - self.r, y - h / 2 - self.r, x + w / 2 + self.r, y + h / 2 + self.r)
+        rng = np.random.default_rng(seed)
+        self.lives = [[] for _ in range(n)]                             # per dot: [(t_start, source index), ...]
+        for rank, i in enumerate(rng.permutation(n)):
+            self.lives[i].append((t_fly + spread * rank / max(1, n - 1), int(rng.integers(len(self.src)))))
+        for s in self.switches:
+            idx = rng.choice(n, s.get("k", 12), replace=False)
+            for j, i in enumerate(idx):
+                ts = s["t"] + s.get("dur", 1.0) * j / max(1, len(idx) - 1)
+                self.lives[i].append((ts, int(rng.integers(len(self.src)))))
+        for lv in self.lives:
+            lv.sort()
+
+    def xy(self, i):
+        w, h = (self.cols - 1) * self.pitch, (self.rows - 1) * self.pitch
+        return self.x - w / 2 + (i % self.cols) * self.pitch, self.y - h / 2 + (i // self.cols) * self.pitch
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.src] + [self.rect[0], self.rect[2]]
+        ys = [p[1] for p in self.src] + [self.rect[1], self.rect[3]]
+        return skia.Rect.MakeLTRB(min(xs) - 400, min(ys) - 900, max(xs) + 400, max(ys) + 400)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        return [("whoosh", self.t_fly, 0.35, {}), ("ticks", self.t_fly + 0.2, 0.3, {})] + [("ticks", s["t"], 0.3, {}) for s in self.switches]
+
+    def _pos(self, i, ts, si, t):
+        u = ease_in_out(ramp(t, ts, self.fly))
+        (x0, y0), (x1, y1) = self.src[si], self.xy(i)
+        cx, cy = (x0 + x1) / 2, min(y0, y1) - 0.22 * math.hypot(x1 - x0, y1 - y0)
+        x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * cx + u * u * x1
+        y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * cy + u * u * y1
+        return x, y, u
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        r, rgb = self.r, self.rgb
+        for i, lv in enumerate(self.lives):
+            k = max((j for j, (ts, _) in enumerate(lv) if ts <= t), default=-1)
+            if k < 0:
+                continue
+            ts, si = lv[k]
+            if k > 0:                                               # the switched-out dot shrinks away at its slot
+                v = ramp(t, ts, 0.28)
+                if v < 1:
+                    ox, oy = self.xy(i)
+                    c.drawCircle(ox, oy, r * (1 - v), paint(rgb, a * (1 - v)))
+            x, y, u = self._pos(i, ts, si, t)
+            if u < 1:
+                x2, y2, _ = self._pos(i, ts, si, t - 0.06)
+                sp = paint(rgb, 0.3 * a, stroke=r * 0.9); sp.setStrokeCap(skia.Paint.kRound_Cap)
+                c.drawLine(x2, y2, x, y, sp)
+            c.drawCircle(x, y, r * (0.55 + 0.45 * u), paint(rgb, a))
+            if k > 0 and u >= 1:                                    # a new manager: a ring flashes
+                v = ramp(t, ts + self.fly, 0.45)
+                if v < 1:
+                    c.drawCircle(x, y, r * (1.1 + 1.3 * v), paint(rgb, a * (1 - v), stroke=max(4, r * 0.18)))
+
+
+class PieCut(Item):
+    """A pie = a whole (a fund's assets) that sweeps on at t_in; on cue a wedge is cut out of it and pulled away from
+    the centre: kind "hatch" (white hatching: money lost to fees) or "dash" (a dashed outline: a cost with no figure).
+    PieCut(x, y, r, t_in, cuts=[dict(a0=-4.5, sweep=9.0, t=.., kind="hatch", pull=170)], rgb=BAR_BLUE)
+    Angles in degrees, 0 = 3 o'clock, clockwise. tip(i, f=1.0) = world point on cut i's bisector, f * r from its
+    pulled apex (once landed)."""
+    z = 20
+
+    def __init__(self, x, y, r, t_in, cuts=(), rgb=BAR_BLUE, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.cuts, self.rgb = x, y, r, [dict(cu) for cu in cuts], rgb
+
+    def _pull(self, cu, t):
+        return cu.get("pull", 150) * ease_out_back(ramp(t, cu["t"], 0.5), 1.3)
+
+    def tip(self, i, f=1.0, t=1e9):
+        cu = self.cuts[i]; mid = math.radians(cu["a0"] + cu["sweep"] / 2)
+        d = self._pull(cu, t) + f * self.r
+        return self.x + math.cos(mid) * d, self.y + math.sin(mid) * d
+
+    def _wedge(self, cu, dx=0.0, dy=0.0):
+        o = skia.Rect.MakeLTRB(self.x - self.r + dx, self.y - self.r + dy, self.x + self.r + dx, self.y + self.r + dy)
+        p = skia.Path(); p.moveTo(self.x + dx, self.y + dy); p.arcTo(o, cu["a0"], cu["sweep"], False); p.close()
+        return p
+
+    def bounds(self, res):
+        R = self.r + max([cu.get("pull", 150) for cu in self.cuts] + [0]) * 1.4 + 300
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        return [("whoosh", self.t_in, 0.3, {})] + [("snip" if cu.get("kind") == "hatch" else "pencil", cu["t"], 0.5, {}) for cu in self.cuts]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        ink = self.st.ink
+        u = ease_out_cubic(ramp(t, self.t_in, 0.7))
+        o = skia.Rect.MakeLTRB(self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r)
+        body = skia.Path()
+        if u < 0.999:
+            body.moveTo(self.x, self.y); body.arcTo(o, -90, max(0.5, 360.0 * u), False); body.close()
+        else:
+            body.addCircle(self.x, self.y, self.r)                     # whole: no seam at 12 o'clock
+        for cu in self.cuts:
+            if t >= cu["t"]:
+                body = skia.Op(body, self._wedge(cu), skia.PathOp.kDifference_PathOp)
+        c.drawPath(body, paint(self.rgb, a))
+        c.drawPath(body, paint(ink, 0.85 * a, stroke=10))
+        for cu in self.cuts:
+            if t < cu["t"]:
+                continue
+            mid = math.radians(cu["a0"] + cu["sweep"] / 2)
+            p = self._pull(cu, t)
+            w = self._wedge(cu, math.cos(mid) * p, math.sin(mid) * p)
+            h = ramp(t, cu["t"] + 0.1, 0.35)
+            if cu.get("kind", "hatch") == "hatch":
+                c.drawPath(w, paint(self.rgb, a * (1 - h)))
+                c.drawPath(w, paint((0, 0, 0), 0.25 * a * h, blur=30))
+                _hatch_path(c, w, ink, a * max(h, 0.15), spacing=cu.get("spacing", 30), width=cu.get("width", 7))
+            else:
+                dp = paint(ink, 0.9 * a * max(h, 0.2), stroke=9)
+                dp.setPathEffect(skia.DashPathEffect.Make([26, 18], 0))
+                c.drawPath(w, dp)
+
+
+class LaneBar(Item):
+    """One runner's result as a bar along its lane: the runner dot waits at x0 from t_in, then the bar grows `length`
+    on cue (t, dur) with the dot riding its head; `text` appears beside the dot, with a pop, only once the bar has
+    landed (no passing figures). LaneBar(x0, y, length, t, dur=0.6, h=64, r=None, rgb=None, text="", text_size=120,
+    text_rgb=None, t_in=None). head_x() = x of the dot once landed."""
+    z = 30
+
+    def __init__(self, x0, y, length, t, dur=0.6, h=64, r=None, rgb=None, text="", text_size=120, text_rgb=None, t_in=None,
+                 t_out=None, z=None, sfx=True, **style):
+        super().__init__(t - 0.3 if t_in is None else t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x0, self.y, self.len, self.t, self.dur, self.h = x0, y, length, t, dur, h
+        self.r = r or h * 0.85
+        self.rgb = rgb if rgb is not None else self.st.ink
+        self.text, self.ts = text, text_size
+        self.trgb = text_rgb if text_rgb is not None else self.rgb
+
+    def head_x(self):
+        return self.x0 + self.len
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.r - 200, self.y - self.ts - 200, self.x0 + self.len + self.r + self.ts * 6, self.y + self.ts + 200)
+
+    def cues(self):
+        return [("whoosh" if self.dur >= 0.5 else "pop", self.t, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        u = ease_out_cubic(ramp(t, self.t, self.dur))
+        xe = self.x0 + self.len * u
+        green = self.rgb == self.st.accent
+        if u > 0:
+            rect = skia.Rect.MakeLTRB(self.x0, self.y - self.h / 2, max(self.x0 + 2, xe), self.y + self.h / 2)
+            if green:
+                kit._glow_rect(c, rect, self.rgb, a, self.st)
+            c.drawRRect(skia.RRect.MakeRectXY(rect, self.h / 2, self.h / 2), paint(self.rgb, 0.9 * a))
+        if green:
+            c.drawCircle(xe, self.y, self.r * 1.6, paint(self.rgb, 0.28 * a * self.st.glow, blur=self.r * 0.9))
+        c.drawCircle(xe, self.y, self.r, paint(self.rgb, a))
+        if self.text and u >= 0.999:
+            ta = a * ramp(t, self.t + self.dur, 0.15)
+            k = _pop(t, self.t + self.dur)
+            tx = xe + self.r + 40
+            c.save(); c.translate(tx, self.y); c.scale(k, k); c.translate(-tx, -self.y)
+            kit.put(c, res, self.text, tx, self.y + self.ts * 0.36, self.ts, self.trgb, ta, "cond", 0.03, "left", None, self.st.shadow)
+            c.restore()
+
+
+class Chequer(Item):
+    """A finish line seen from above: a vertical strip of alternating white squares, two squares wide, that draws down
+    from the top on cue.  Chequer(x, y0, y1, t_in, w=70, dur=0.5, rgb=None)"""
+    z = 18
+
+    def __init__(self, x, y0, y1, t_in, w=70, dur=0.5, rgb=None, alpha=0.9, t_out=None, z=None, sfx=False, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y0, self.y1, self.w, self.dur, self.alpha = x, y0, y1, w, dur, alpha
+        self.rgb = rgb if rgb is not None else self.st.ink
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w * 2 - 200, self.y0 - 200, self.x + self.w * 2 + 200, self.y1 + 200)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t) * self.alpha
+        if u <= 0 or a <= 0:
+            return
+        s = self.w / 2
+        n = int((self.y1 - self.y0) / s)
+        p = paint(self.rgb, a)
+        for k in range(int(n * u)):
+            for col in range(2):
+                if (k + col) % 2 == 0:
+                    c.drawRect(skia.Rect.MakeXYWH(self.x - s + col * s, self.y0 + k * s, s, s), p)
+        c.drawRect(skia.Rect.MakeLTRB(self.x - s, self.y0, self.x + s, self.y0 + (self.y1 - self.y0) * u), paint(self.rgb, 0.8 * a, stroke=4))
+
+
+class FlipCoin(Item):
+    """A coin flip: a white coin pops in at t_in, hops and spins (its width swings, face and back alternate) until
+    t_land, then rests showing `face` (e.g. "½").  FlipCoin(x, y, r, t_in, t_land, face="½", spins=3, rgb=None)"""
+    z = 40
+
+    def __init__(self, x, y, r, t_in, t_land, face="½", spins=3, rgb=None, ink=PAPER_INK, t_out=None, z=None, sfx=True, **style):
+        super().__init__(t_in, t_out, z, sfx)
+        self.st = kit._style(style)
+        self.x, self.y, self.r, self.t_land, self.face, self.spins, self.ink = x, y, r, t_land, face, spins, ink
+        self.rgb = rgb if rgb is not None else self.st.ink
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.r - 300, self.y - self.r * 3 - 300, self.x + self.r + 300, self.y + self.r + 300)
+
+    def cues(self):
+        return [("shimmer", self.t_in, 0.3, {}), ("tick", self.t_land, 0.5, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.15)
+        if a <= 0:
+            return
+        dur = max(0.05, self.t_land - self.t_in)
+        u = ramp(t, self.t_in, dur)
+        ph = math.pi * self.spins * 2 * ease_out_cubic(u)
+        sx = math.cos(ph) if u < 1 else 1.0
+        hop = self.r * 1.6 * math.sin(math.pi * u) if u < 1 else 0.0
+        land = ramp(t, self.t_land, 0.3)
+        sq = 1 - 0.08 * math.sin(math.pi * land) if t >= self.t_land else 1.0
+        y = self.y - hop
+        c.drawOval(skia.Rect.MakeLTRB(self.x - self.r * (1 - 0.3 * hop / (self.r * 1.6 + 1e-6)), self.y + self.r * 0.85,
+                                      self.x + self.r * (1 - 0.3 * hop / (self.r * 1.6 + 1e-6)), self.y + self.r * 1.05),
+                   paint((0, 0, 0), 0.35 * a, blur=18))
+        c.save(); c.translate(self.x, y); c.scale(max(0.06, abs(sx)), sq)
+        c.drawCircle(0, 0, self.r, paint(self.rgb if sx >= 0 else (200, 210, 226), a))
+        c.drawCircle(0, 0, self.r * 0.82, paint(PAPER_MUTE, 0.6 * a, stroke=max(4, self.r * 0.06)))
+        if sx >= 0:
+            draw_text(c, res, self.face, 0, self.r * 0.36, self.r * 1.0, "cond", self.ink, a, 0.0, "center")
+        c.restore()
+
+
+class LuckRace(Race):
+    """A Race (one dot = one fund) whose dots AHEAD of the pacer at the end each get a small white die from t_dice
+    (ahead partly by chance), and whose dots in `marks` get a white ring from t_mark (e.g. last year's leaders, seen
+    again in next year's race). Same arguments as Race, plus t_dice=None, marks=(), t_mark=None.
+    ahead() -> indices of the dots that end ahead. retarget(ahead_idx): make exactly these dots end ahead (keeps lanes)."""
+
+    def __init__(self, *a, t_dice=None, marks=(), t_mark=None, **k):
+        super().__init__(*a, **k)
+        self.t_dice, self.marks, self.t_mark = t_dice, list(marks), t_mark
+
+    def ahead(self):
+        return [int(i) for i in np.where(~self.isb)[0]]
+
+    def retarget(self, ahead_idx, seed=5):
+        rng = np.random.default_rng(seed)
+        ahead_idx = set(int(i) for i in ahead_idx)
+        for i in range(self.n):
+            if i in ahead_idx:
+                self.f[i] = rng.uniform(self.pace + 0.05, min(0.97, self.pace + 0.24)); self.isb[i] = False
+            else:
+                self.f[i] = rng.uniform(0.16, self.pace - 0.05); self.isb[i] = True
+        self.behind = int(self.isb.sum())
+
+    def _die(self, c, x, y, s, pips, a):
+        rr = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x - s / 2, y - s / 2, s, s), s * 0.2, s * 0.2)
+        c.drawRRect(rr, paint((0, 0, 0), 0.3 * a, blur=s * 0.2))
+        c.drawRRect(rr, paint(PAPER, a))
+        d, pr = s * 0.27, s * 0.1
+        spots = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+                 5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)], 6: [(-1, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (1, 1)]}[pips]
+        for px, py in spots:
+            c.drawCircle(x + px * d, y + py * d, pr, paint(PAPER_INK, a))
+
+    def draw(self, c, res, t):
+        super().draw(c, res, t)
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        xs = self._xs(t)
+        if self.t_mark is not None:
+            ma = a * ramp(t, self.t_mark, 0.3)
+            if ma > 0:
+                for i in self.marks:
+                    x, y = xs[i], self.lane_y(self.lane[i]) + self.jy[i]
+                    c.drawCircle(x, y, self.r * 1.75, paint(self.st.ink, ma, stroke=max(5, self.r * 0.2)))
+        if self.t_dice is not None:
+            for j, i in enumerate(self.ahead()):
+                u = ramp(t, self.t_dice + 0.08 * j, 0.25)
+                if u <= 0:
+                    continue
+                x, y = xs[i], self.lane_y(self.lane[i]) + self.jy[i]
+                s = self.r * 2.1 * ease_out_back(u, 1.8)
+                sy = -1.45 if j % 2 == 0 else 1.45                       # alternate above / below: neighbours' dice do not stack
+                self._die(c, x + self.r * 1.55, y + sy * self.r, s, 1 + (i * 7 + j) % 6, a * min(1.0, u * 2))
+
+
+class Register(ListSheet):
+    """The list as a register of funds (ListSheet rows) whose rows are struck through one by one, in random order, from
+    t0 over `dur`, until a fraction `frac` of the rows is struck (a fractional last row is struck part of its width):
+    funds that closed or merged away. Struck rows fade. Same arguments as ListSheet, plus strike=(t0, dur, frac, seed).
+    row_xy(i) -> world centre of row i (rotation applied)."""
+
+    def __init__(self, x, y, w, h, t_in, strike=None, **k):
+        super().__init__(x, y, w, h, t_in, **k)
+        self.strike = strike
+        if strike is not None:
+            t0, dur, frac, seed = strike
+            order = np.random.default_rng(seed).permutation(self.nrows)
+            m = frac * self.nrows
+            self.struck = []                                             # (row, t, part of the width)
+            for j in range(math.ceil(m)):
+                self.struck.append((int(order[j]), t0 + dur * j / max(1.0, m - 1), min(1.0, m - j)))
+
+    def _local(self, i):
+        lx = -self.w / 2 + self.pad
+        cw = (self.w - 2 * self.pad) / self.cols
+        col, k = i // self.per, i % self.per
+        return lx + col * cw, self.top_rows + (k + 0.5) * self.lead, cw
+
+    def row_xy(self, i):
+        x0, y, cw = self._local(i)
+        th = math.radians(self.rot)
+        dx, dy = x0 + cw * 0.45, y
+        return self.x + dx * math.cos(th) - dy * math.sin(th), self.y + dx * math.sin(th) + dy * math.cos(th)
+
+    def cues(self):
+        out = super().cues()
+        if self.sfx and self.strike is not None:
+            out.append(("pencil", self.strike[0], 0.4, {"dur": round(max(0.3, self.strike[1]), 2)}))
+        return out
+
+    def draw(self, c, res, t):
+        super().draw(c, res, t)
+        if self.strike is None:
+            return
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.5 * lift); c.scale(s, s)
+        for row, ts, part in self.struck:
+            u = ease_out_cubic(ramp(t, ts, 0.18))
+            if u <= 0:
+                continue
+            x0, y, cw = self._local(row)
+            wd = cw * 0.86 * part
+            c.drawRect(skia.Rect.MakeXYWH(x0 - 6, y - self.lead * 0.42, wd + 12, self.lead * 0.84), paint(PAPER, 0.55 * a * u))
+            p = paint(PAPER_INK, 0.9 * a, stroke=max(4, self.lead * 0.12)); p.setStrokeCap(skia.Paint.kRound_Cap)
+            c.drawLine(x0 - 4, y, x0 - 4 + (wd + 8) * u, y, p)
+        c.restore()
+
+
+class DotsAt(Dots):
+    """Dots (same states and steps) at the given points instead of a grid: a field of any shape (e.g. a funnel).
+    DotsAt(pts=[(x, y), ...], t_in, r=20, appear=0.6, state="on", steps=[...])   they appear in the order given."""
+
+    def __init__(self, pts, t_in, r=20, **k):
+        super().__init__(0.0, 0.0, len(pts), 1, 1.0, t_in, r=r, **k)
+        self.pts = [tuple(p) for p in pts]
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        self.rect = (min(xs) - r, min(ys) - r, max(xs) + r, max(ys) + r)
+
+    def xy(self, i):
+        return self.pts[i]

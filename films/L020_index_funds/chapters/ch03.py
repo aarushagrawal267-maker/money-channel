@@ -49,13 +49,18 @@ def build(film, doc, ctx):
     page = add(TitlePage(px, ay, 1480, 1560, L(30) - 0.75, kicker=F.SHARPE_JOURNAL,
                          title=list(F.SHARPE_TITLE), author=F.SHARPE_AUTHOR, size=170, rot=-0.6))
     assert F.SHARPE_YEAR == 1991
-    add(Txt(str(F.SHARPE_YEAR), rcx, ay - 380, 400, L(30) - 0.7))
     t_nob, t_wil = W(30, "Nobel"), W(30, "William")
-    add(Tag("NOBEL LAUREATE", rcx, ay - 200, 115, t_nob - 0.05, rgb=WHITE))
+    # the push-in on the title (line 31) would cut 1991 / NOBEL LAUREATE / the arrow at the frame's right edge: they fade out
+    # while still fully in frame (t_clr) and come back as the camera pulls out again (t_back), before SIMPLE lands
+    t_clr, t_back = W(31, "Its") - 0.71, W(31, "Management") + 1.2         # 125.30 s (after "Sharpe"), 128.85 s
     ya = ay + page.author_y() - 30
     lxp = px - 1480 / 2 + 148
     aw = kit.text_width(res, F.SHARPE_AUTHOR, 75, "cond", 0.06)
-    add(Arrow((rcx - 420, ay - 60), (px + 740 + 50, ya), t_nob + 0.35, dur=0.5, width=12, head=60, rgb=WHITE))
+    for t_a, t_b, first in ((L(30) - 0.7, t_clr, True), (t_back, None, False)):
+        add(Txt(str(F.SHARPE_YEAR), rcx, ay - 380, 400, t_a if first else t_back, t_out=t_b))
+        add(Tag("NOBEL LAUREATE", rcx, ay - 200, 115, t_nob - 0.05 if first else t_back + 0.05, rgb=WHITE, t_out=t_b, sfx=first))
+        add(Arrow((rcx - 420, ay - 60), (px + 740 + 50, ya), t_nob + 0.35 if first else t_back + 0.15, dur=0.5 if first else 0.35,
+                  width=12, head=60, rgb=WHITE, t_out=t_b))
     add(Marker(lxp + aw / 2, ya, aw + 40, 95, t_wil - 0.1, dur=0.4))
     spans = page.spans(res)
     for (cxy, wd), t in zip(spans, (W(31, "Arithmetic") - 0.15, W(31, "Active") - 0.2, W(31, "Management") - 0.05)):

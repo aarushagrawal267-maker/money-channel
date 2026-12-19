@@ -112,7 +112,7 @@ Every figure from `ctx.F` with its date label; every return shown carries `F.DIS
   $100,000 at year 0, `7% A YEAR, ASSUMED`, labels `$750,626` and `$635,843` on their words; note `F.ILLUS` +
   `F.DISCLAIMER`. F k5 44-45: the gap as a hatched block `$114,783` (`F.FEE_GAP`), FEE DIFFERENCE 0.59 POINTS A YEAR;
   line 45: a single white dot far ahead of a green pacer, with a question mark: PICK THE WINNERS?
-- **Ch 4 THE BET** (lane 4, right -> left). A k0 46: P05 (Buffett, 2010 photo) + `$1,000,000` · FOR CHARITY · 2007.
+- **Ch 4 THE BET** (lane 4, right -> left; BUILT in stage 3 with a different split, see `chapters/ch04.py` and STATE.md). A k0 46: P05 (Buffett, 2010 photo) + `$1,000,000` · FOR CHARITY · 2007.
   B k1 47-48: two lanes: the green pacer INDEX FUND (S&P 500) and a white runner HEDGE FUNDS; a rail 2008 ... 2017;
   five white cards A-E: PROTÉGÉ PARTNERS · 5 FUNDS OF FUNDS. C k2 49-51: the five cards fan out into 200 small dots
   (`Dots`, 200+); FREE TO SWITCH (dots swap); a fat hatched fee block `~2.5%` A YEAR · FIXED FEES · BUFFETT'S ESTIMATE ·
@@ -125,7 +125,7 @@ Every figure from `ctx.F` with its date label; every return shown carries `F.DIS
   EARLY 2018; the `QuoteSlip` with `F.QUOTE` (three lines, highlighted line by line on "performance comes",
   "performance goes", "Fees never falter"), source `F.QUOTE_SRC`; it is a recreation (listed in photos.json). Line 59:
   FEES NEVER FALTER stays lit; a whole field of white dots appears at the lane end: EVERY FUND?
-- **Ch 5 PICKING WINNERS** (lane 5, left -> right). A k0 60-61: P04 (an old quotation board) with a lone dot far ahead
+- **Ch 5 PICKING WINNERS** (lane 5, left -> right; BUILT in stage 3, see `chapters/ch05.py` and STATE.md). A k0 60-61: P04 (an old quotation board) with a lone dot far ahead
   ringed: FIND A WINNER?; a typeset report card S&P DJI · U.S. PERSISTENCE SCORECARD · YEAR-END 2025 (title only).
   B k1 62-64: `Dots` 164 (TOP QUARTER · 2021); a rail 2021 -> 2025; on "every year" they drop out in RANDOM order
   (`order="random"`, no counts on the way: the old spec gives none), `0` huge on "Zero" (line 64). C k2 65-67: TOP HALF

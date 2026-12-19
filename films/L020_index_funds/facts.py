@@ -136,6 +136,24 @@ FEE_LABEL = "2025 · ASSET-WEIGHTED AVERAGE · US STOCK MUTUAL FUNDS"
 ILLUS = "ILLUSTRATION, NOT A PREDICTION"
 DISCLAIMER = "PAST PERFORMANCE DOESN'T GUARANTEE FUTURE RESULTS · NOT INVESTMENT ADVICE"
 
+# stage 3 (chapters 4 and 5): on-screen forms of figures above (arithmetic only; no new data)
+BET_START, BET_END = 2008, 2017                        # "cumulative gain 2008-2017"; the bet ran ten years
+assert BET_END - BET_START + 1 == 10 and BET_START == BET_YEAR + 1    # "made in 2007", "over ten years"
+assert BET_INDEX_2008 == -37.0 and f"{BET_INDEX_FINAL:.1f}" == "125.8" and f"{BET_INDEX_ANNUAL:.1f}" == "8.5"
+assert sorted(BET_FINAL) == list("ABCDE") and BET_FINAL["C"] == 87.7 and BET_FINAL["D"] == 2.8   # ch4 E lanes
+assert max(BET_ANNUAL, key=BET_ANNUAL.get) == max(BET_FINAL, key=BET_FINAL.get) == "C"           # best of five = C
+assert BET_INDEX_FINAL > max(BET_FINAL.values()) and BET_INDEX_ANNUAL > max(BET_ANNUAL.values())  # "the index fund still won"
+assert f"{BET_DONATED:,.0f}" == "2,222,279" and 2.2 < BET_DONATED / BET_PRIZE < 2.3   # ch4 F: one scale, $1M -> $2.22M
+assert round(BET_FIXED_FEE * 100, 1) == 2.5            # ch4 C: "~2.5%" (Buffett: "2 1/2% of assets or so")
+PERSIST_YEARS = (2021, 2025)                           # top quarter / top half at end-2021, checked through 2025
+assert PERSIST_YEARS[1] - PERSIST_YEARS[0] == 4        # four more years: coin flips 1/2 x 1/2 x 1/2 x 1/2
+assert round(PERSIST_TOPHALF * 100, 1) == 4.5 and round(COIN4 * 100, 2) == 6.25
+assert round(100 - LC_SURVIVE_20Y * 100, 1) == 63.5    # ch5 E: 63.5 rows of 100 struck (closed or merged)
+assert f"${INDEX_TNA_2025 / 1e12:.1f}T" == "$19.1T"
+assert round(INDEX_SHARE_2025 * 100) == 52 and round(INDEX_SHARE_2010 * 100) == 19
+SCORECARD_TITLE = ("S&P DOW JONES INDICES", "U.S. PERSISTENCE SCORECARD", "YEAR-END 2025")   # ch5 A cover (title only)
+assert SRC_PERSIST.endswith("YEAR-END 2025")
+
 if __name__ == "__main__":
     print(f"20y under {under20:.2%} | fee gap ${FEE_GAP:,.0f} (index ${END_INDEX:,.0f}, active ${END_ACTIVE:,.0f}) "
           f"| bet avg final {avg_final:.1f}% avg annual {avg_annual:.2f}% | raised {FIRST_INDEX_RAISED / FIRST_INDEX_TARGET:.1%} of goal")

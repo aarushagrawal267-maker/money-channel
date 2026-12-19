@@ -2,8 +2,8 @@
 
 Long cinematic film, 1920x1080, **6:46.4 (406.37 s)**, 91 lines, 6 takes. "Why 93% of Fund Managers Lose to a Simple Index Fund".
 Airs Monday 21 Dec 2026, 23:30 IST. Remake of `L003_index_funds` (owner order: no new research; only the old spec's
-facts). Built in stages by several agents (stages 1 and 2: 19 Dec 2026). **STATE: STAGE 2 DONE** (script, voice, board
-plan, scaffolding, chapters 1-3). Chapters 4-6 and the finale are placeholders. Nothing is uploaded, committed or pushed.
+facts). Built in stages by several agents (stages 1, 2 and 3: 19 Dec 2026). **STATE: STAGE 3 DONE** (script, voice, board
+plan, scaffolding, chapters 1-5; the ch3 push-in fix). Chapter 6 and the finale are placeholders. Nothing is uploaded, committed or pushed.
 
 Models for structure and quality: `films/L019_costco/` and `films/L018_airlines/` (both finished; their STATE.md files
 hold more tricks). This film must NOT look like them: L018 is `night` (navy + gold, a route map of gates), L019 is
@@ -98,6 +98,92 @@ ONE green accent, a six-lane running track seen from above**; the index fund is 
   The single strip files in `out/probe/` (stage 1's too) were deleted after being stacked into the `strips_ch0N.jpg`
   sheets; render chunk files were removed. Chapter 1's code is unchanged (its contact sheet was re-made from it).
 
+## Done (stage 3): chapters 4 and 5, the ch3 push-in fix
+
+- **ch3 fix** (station A, about 125-129.5 s): the push-in on Sharpe's title page left `1991`, the NOBEL LAUREATE tag and its
+  arrow half cut by the frame's right edge. They now fade out from `W(31, "Its") - 0.71` (125.30 s, after "Sharpe"; the fade
+  ends at 125.9 s while the frame's right edge is still past them) and come back as copies at `W(31, "Management") + 1.2`
+  (128.85 s, the pull-back has cleared their right edge; the copy of the tag has `sfx=False`), before SIMPLE lands. Nothing
+  else in ch3 changed. Checked: `out/strips_ch03_pushfix.jpg` (124.8-130.2 s) and the edge check below (no type cut during
+  the push; the recreation note crosses the frame edge only under the caption mask). `out/contact_ch03.jpg` was re-made
+  from the current code; **`out/draft_ch03.mp4` (stage 2) still shows the old push-in** (not re-rendered).
+- **Chapter 4 THE BET** (`chapters/ch04.py`, lane 4, right -> left): A 46-47 photo P05 (WARREN BUFFETT, PHOTO FROM 2010) and a
+  wager ticket typeset for this film (`Ticket`): the stub's YEAR `2007` pops on "seven", `$1,000,000` on "million", FOR
+  CHARITY on "charity"; line 47 prints the terms (INDEX FUND (S&P 500) in green ink, underlined on "beat", VS HEDGE FUNDS,
+  TERM 10 YEARS 2008-2017 on "ten"); B 48-50 THE OPPONENT / PROTÉGÉ PARTNERS and five white cards A-E land on five dashed
+  slots in the middle of the station (camera pushed in, zoom 1.2), slide right at `L(49) - 0.1`, and 200 dots fly out of
+  them into a field (`Swarm`) on "owned stakes": `200+` on "two", ONE DOT = ONE HEDGE FUND · ILLUSTRATION; line 50: 16
+  dots are switched (FREE TO SWITCH), a hatched bill grows under the cards on "fees": STEEP FEES; C 51 a pie THE ASSETS
+  (`PieCut`): a 9-degree wedge (2.5 %, to scale) is cut out, hatched and pulled away on "two" (`~2.5%`, FIXED FEES, OF
+  ASSETS EVERY YEAR, BUFFETT'S ESTIMATE), a dashed wedge on "share": + A CUT OF ANY GAINS / DASHED: NO FIGURE; D 52-54 the
+  index fund's ten-year course (rail 2008 ... 2017, FINISH chequer `Chequer` on the board from the start, faint +100 % line):
+  the first year lights on "eight" (YEAR 1), the green runner drops to `−37%` between "lost" and "thirty-seven", a dashed
+  climb (DASHED: YEARS BETWEEN NOT SHOWN) to the finish on "won" + white stamp WON, the rail turns white on "ten" (10
+  YEARS), `+125.8%` (TOTAL GAIN, 2008-2017) on "one hundred", ringed; E 55-56 six lanes on one scale (`LaneBar`): INDEX FUND
+  +125.8 % (landed before the camera arrives), PICK A/B/E rise on "gained", D (+2.8 %) on "two", C (+87.7 %) on
+  "eighty-seven", rings LOWEST / HIGHEST; AVERAGE PER YEAR `8.5%` (green) on "eight" and `6.5%` BEST PICK: C on "six",
+  each with a bar on one scale; F 57-59 the ticket again (left) and the prize on one scale (right): the $1,000,000 part
+  (blue) and the white growth to `$2,222,279` (lands on "two"), PAID OUT, GIRLS INC. OF OMAHA on "Girls"; the prize clears
+  at `E(57) - 0.15`, the quote slip (`QuoteSlip`, F.QUOTE, typeset) drops over the ticket at `L(58)` and the camera pushes
+  in (kept right of the START line at x = -2400); blue `Marker`s on "performance" / "performance" / "Fees"; on line 59 the
+  first two fade, FEES NEVER FALTER stays lit; 1 RACE (a green and a white runner), then 240 dots: EVERY FUND?
+- **Chapter 5 PICKING WINNERS** (`chapters/ch05.py`, lane 5, left -> right): A 60-61 photo P04 (AN OLD QUOTATION BOARD), a
+  podium 2-1-3 (RANKED BY RECENT RETURNS · ILLUSTRATION) whose #1 is ringed on "winning" (FIND A WINNER?), a white $ coin
+  and an arrow on "invest" (INVEST?); a dashed slot on the right gets the report cover (plain `Ticket`, stub=0, navy top
+  bar): S&P DOW JONES INDICES / U.S. / PERSISTENCE / SCORECARD (on their words) / YEAR-END 2025, COVER TYPESET FOR THIS FILM;
+  B 62-64 a funnel of 164 dots (`DotsAt`, columns 16 ... 5 high) leading through a pipe to a dashed box STILL TOP QUARTER
+  IN 2025?; `164` on "one hundred" (TOP QUARTER · 2021, LARGE-CAP US FUNDS · ONE DOT EACH); EVERY YEAR? and a dashed arrow
+  on "through"; the dots drop out in random order from "every" to just before "Zero" (no counts on the way); `0` lands in
+  the box on "Zero", OF 164 on "single"; C 65-67 TOP HALF, YEAR AFTER YEAR · 2021-2025: two dashed slots and four dashed
+  coin rings (2022 ... 2025) wait; the funds' bar rises to `4.5%` on "four"; four coins (`FlipCoin`) flip to ½ on "coin
+  flips", `= 6.25%` on "six" (PURE CHANCE), the coin bar (grey) rises to 6.25 % on the same scale and `<` on "percent";
+  D 68-69 two 25-dot races (`LuckRace`, one dot = one fund, 5 of 25 ahead = about 1 in 5, as in 2025; WHO LEADS IS AN
+  ILLUSTRATION): LUCK on "luck" (clears before the leaders arrive); ONE YEAR runs on "one year", leaders get dice on
+  "chance" (PARTLY CHANCE), THE MARKET under the pacer line; NEXT YEAR? (waiting from the start): last year's 5 leaders
+  ringed (RINGED: LAST YEAR'S LEADERS), the same 25 run on "chance", 4 of the 5 end behind, new leaders get dice on
+  "command"; E 70-71 a register (`Register`: FUNDS ALIVE IN MID-2006, 100 rows, LARGE-CAP US · ONE ROW = 1% OF THEM):
+  63.5 rows are struck out one by one from "vanish" to "third"; `36.5%` on "third", STILL OPEN, MID-2006 TO MID-2026; navy
+  stamps CLOSED / MERGED on their words; `63.5%` GONE on "rest"; WINNERS RARELY LAST on "rarely"; F 72-74 a green `Flow`
+  (INTO INDEX FUNDS) on "money moved", `$19.1T` (green, `$??.?T` waits from the start) on "nineteen", INDEX MUTUAL FUNDS +
+  INDEX ETFS, TOTAL ASSETS · US · YEAR-END 2025; two kit `SplitBar`s (100 % each, one scale): 2025 `52%` on "fifty-two",
+  2010 `19%` on "nineteen", a dashed arrow 15 YEARS on "fifteen"; line 74: the green pacer runs in and cracks on "perfect"
+  (navy crack, as in ch1 C), THE CATCH on "catch".
+- **What is on each lane**: lane 4 (y = 9000) stations at x = 23000 (A) ... 0 (F); lane 5 (y = 12000) at x = 0 (A) ... 23000
+  (F). Nothing of chapters 4-5 lies outside its lane rect; chapter 5 F ends at x = 23000 next to the FINISH-side end zone
+  where the turn into lane 6 starts. Keys: ch4 first key `L(46) + 0.5`, last `E(59) + 0.1`; ch5 first `L(60) + 0.5`, last
+  `E(74) + 0.1`.
+- New items in `items.py` (stage-3 block, listed in its docstring): `Ticket`, `Swarm`, `PieCut`, `LaneBar`, `Chequer`,
+  `FlipCoin`, `LuckRace`, `Register`, `DotsAt`, `BAR_BLUE`. `facts.py`: stage-3 asserts (BET_START / BET_END, the bet's
+  figures and labels, best pick = C, $2,222,279 = 2.22 x $1M, ~2.5 %, PERSIST_YEARS 2021 / 2025 and 4 coin years, 4.5 % and
+  6.25 %, 63.5 struck, $19.1T, 52 % / 19 %, `SCORECARD_TITLE`). `photos.json` recreations C7-C11 added.
+- Checked: `out/contact_ch04.jpg`, `out/contact_ch05.jpg` (a still per line + in-between moments, final code),
+  `out/strips_ch04.jpg` (turn in from ch3 at 192.9-195.4, A->B ... E->F, the prize -> quote push, turn out to ch5) and
+  `out/strips_ch05.jpg` (turn in, A->B ... E->F, the crack, turn out to the ch6 placeholder at 319.4-321.6); 720p drafts
+  with voice `out/draft_ch04.mp4` (192.9-258.8 s) and `out/draft_ch05.mp4` (256.5-321.6 s) with frames pulled from them
+  (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`). After the ch5 draft one label changed: in ch5 A the podium's
+  RANKED BY RECENT RETURNS / ILLUSTRATION is now two lines (it touched the photo's note); the contact sheet has it.
+  `out/contact_custom.jpg` is again the finale check (392 s, 404 s). Render chunks and probe stills were deleted.
+- Scratch tools (stage 3, `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-58d88a110d6f/scratchpad/L020s3/`; scratch, may
+  be gone): `edgecheck.py T0 T1 [step] [maxspeed]` lists type (Txt / Num / Tag) partly cut by the frame edge or sitting
+  between the 74 % line and the caption mask during holds (camera speed <= maxspeed); `rule4.py T0 T1 first last` lists
+  typed text repeating 3+ spoken words (only numbers, names and the quote on its slip match in ch4-5); `strips.py OUT
+  t0:t1 ...` stacks 8-frame strips; `campath.py T0 T1 step` prints the frame edges; `words.py a b` the heard word times.
+
+### Stage 3 lessons and traps (for the final stage)
+
+- `W()` substring traps met here: `W(55, "seven")` is "eighty-SEVEN" (use `nth=1` for "point seven"); `W(62, "one")` is
+  "twenty-ONE" (use `nth=1` for "one hundred"); `W(48, "funds", nth=1)` is "of funds".
+- A push-in on one item must not leave its neighbours half cut at the frame edge: fade them out while still fully in
+  frame and bring them back (copies) after the pull-back, or keep them fully out (ch3 A, ch4 F prize -> quote).
+- The track's START line (x = -2400) shows as a bright vertical bar at the frame edge if a push near station x = 0 reaches
+  it; ch4 F's quote push is aimed so the frame stops at about x = -2280.
+- A note at y + 745 sits on the caption line during a push-in at zoom >= 1.2: show it after the push (ch4 B).
+- A station whose line starts with an empty half (the hero arrives later) needs a skeleton (dashed slots, dashed coin
+  rings, a dashed report slot, `$??.?T`, the waiting race blocks) or a push-in that frames only the filled part (ch4 B).
+- kit `Coins` default to GOLD: pass `rgb=WHITE, ink=PAPER_INK`. kit `Flow` defaults to the accent (green), fine here.
+- `PieCut` draws a full circle once swept (no seam at 12 o'clock); the wedge angles are degrees from 3 o'clock, clockwise.
+- `LuckRace` dice alternate above / below the dot so neighbours' dice do not stack.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Stations | State |
@@ -105,8 +191,8 @@ ONE green accent, a six-lane running track seen from above**; the index fund is 
 | 1 The race | `chapters/ch01.py` | 1-15 | 0.40 | 62.93 | 62.5 s | A 1-3, B 4-6, C 7-8, D 9-11, E 12-13, F 14-15 | BUILT |
 | 2 Two ways to run | `chapters/ch02.py` | 16-29 | 64.33 | 120.87 | 56.5 s | A 16-17, B 18, C 19-21, D 22-23, E 24-26, F 27-29 | BUILT (stage 2) |
 | 3 The arithmetic | `chapters/ch03.py` | 30-45 | 122.27 | 193.22 | 71.0 s | A 30-31, B 32-33, C 34-36, D 37-39, E 40-43, F 44-45 | BUILT (stage 2) |
-| 4 The bet | `chapters/ch04.py` | 46-59 | 194.62 | 256.85 | 62.2 s | (LAYOUT.md) | TO BUILD |
-| 5 Picking winners | `chapters/ch05.py` | 60-74 | 258.25 | 319.58 | 61.3 s | (LAYOUT.md) | TO BUILD |
+| 4 The bet | `chapters/ch04.py` | 46-59 | 194.62 | 256.85 | 62.2 s | A 46-47, B 48-50, C 51, D 52-54, E 55-56, F 57-59 | BUILT (stage 3) |
+| 5 Picking winners | `chapters/ch05.py` | 60-74 | 258.25 | 319.58 | 61.3 s | A 60-61, B 62-64, C 65-67, D 68-69, E 70-71, F 72-74 | BUILT (stage 3) |
 | 6 The honest catch | `chapters/ch06.py` | 75-89 | 320.98 | 390.07 | 69.1 s | (LAYOUT.md) | TO BUILD |
 | Finale | `chapters/finale.py` | 90-91 | 390.52 | 396.87 | 6.3 s + 9.5 s tail (end 406.37) | the whole track | TO BUILD (placeholder pull-back) |
 
@@ -268,7 +354,7 @@ the chapter before. Do not edit scene files while a render runs (the workers imp
 ## Remaining checklist
 
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped, 720p draft; STATE.md updated.
-- [ ] Stage 3: chapters 4 and 5.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, 720p drafts; ch3 push-in fix; STATE.md updated.
 - [ ] Stage 4: chapter 6, `chapters/finale.py` (the composed pull-back: board on the left 60 %, right third calm for
       the last 16 s, `film.fade_out = 0.7`), continuity pass over all chapters (contact sheet of the whole film), sound
       (`film.cue("boom", ...)` once at most: the natural place is the hook's 92.6 % or ch5's `0`), `tools/film_build.sh
