@@ -1,0 +1,149 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Apple Campus, One Infinite Loop sign (a later photo; the hook, ch1 A)",
+   "kind": "photo",
+   "file": "P01_apple_infinite_loop_sign.jpg",
+   "asset": "apple_infinite_loop_sign",
+   "credit": "nan palmero",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/97402086@N00/4348894698",
+   "license_ok": true,
+   "crop": [
+    0.06,
+    0.08,
+    0.98,
+    0.92
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Apple's Infinite Loop campus buildings (a later photo)",
+   "kind": "photo",
+   "file": "P02_apple_infinite_loop_hq.jpg",
+   "asset": "apple_infinite_loop_hq",
+   "credit": "chatani",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/95773614@N00/6525265121",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Microsoft sign on its campus (the deal: ch1 C tile, ch3)",
+   "kind": "photo",
+   "file": "P03_microsoft_campus_sign.jpg",
+   "asset": "microsoft_campus_sign",
+   "credit": "Marcin Wichary",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8399025@N07/6095282709",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Newton MessagePads and an eMate laid out (the products Apple cut: ch1 C tile, ch4)",
+   "kind": "photo",
+   "file": "P04_apple_newton_emate.jpg",
+   "asset": "apple_newton_emate",
+   "credit": "stiefkind",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/52924836@N00/6981096718",
+   "license_ok": true,
+   "crop": [
+    0.04,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P05",
+   "what": "An iMac G3 in Bondi blue on a display stand (ch1 C tile, ch5)",
+   "kind": "photo",
+   "file": "P05_imac_g3_bondi_blue.jpg",
+   "asset": "imac_g3_bondi_blue",
+   "credit": "Marcin Wichary",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8399025@N07/2180218502",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "iMac G3, Bondi blue, 1998: museum object photo, white background (Museums Victoria)",
+   "kind": "photo",
+   "file": "P06_imac_g3_museum.jpg",
+   "asset": "imac_g3_museum",
+   "credit": "Benjamin Healley (photographer) / Museums Victoria",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://collections.museumsvictoria.com.au/items/1223878",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Steve Jobs on stage (a later photo, not 1997: tag LATER PHOTO)",
+   "kind": "photo",
+   "file": "P07_steve_jobs_stage.jpg",
+   "asset": "steve_jobs_stage",
+   "credit": "jdlasica",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/36521958135@N01/352108930",
+   "license_ok": true,
+   "crop": [
+    0.22,
+    0.0,
+    0.82,
+    1.0
+   ]
+  },
+  {
+   "id": "P08",
+   "what": "Steve Jobs presenting the iPhone (a later keynote photo; ch6; thumbnail)",
+   "kind": "photo",
+   "file": "P08_steve_jobs_iphone_keynote.jpg",
+   "asset": "steve_jobs_iphone_keynote",
+   "credit": "Tom Coates",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/12037949715@N01/2197013436",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "Tim Cook on stage, years later, as Apple's CEO (a later photo; ch5 name card)",
+   "kind": "photo",
+   "file": "P09_tim_cook_stage.jpg",
+   "asset": "tim_cook_stage",
+   "credit": "deerkoski",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/87677022@N00/7178643521",
+   "license_ok": true
+  },
+  {
+   "id": "P10",
+   "what": "The back of an iPhone 5 (a later model; ch6)",
+   "kind": "photo",
+   "file": "P10_iphone_5_back.jpg",
+   "asset": "iphone_5_back",
+   "credit": "Sean MacEntee",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/18090920@N07/8039873931",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "R0 THE LEDGER: the board itself, an accountant's ledger sheet drawn in code for this film (not an Apple document). Its headings are the film's own words (APPLE'S BOOKS, ENTRY, WHAT HAPPENED, BOTTOM LINE); its bottom-line figures are Apple's net income or loss from the 10-K filings ([K97] [K98] [K26], facts.BOTTOM_LINE). On screen: A LEDGER DRAWN FOR THIS FILM · FIGURES FROM APPLE'S 10-K FILINGS.",
+  "R1 (ch1 E) a typeset quote slip: 'We were 90 days from going bankrupt.' (Steve Jobs at the D8 conference, 2010, as reported by The Next Web, Jun 2, 2010; labelled HIS MEMORY · NOT IN ANY FILING).",
+  "R2 (ch1 F) a typeset excerpt (TYPESET EXCERPT on screen) of Apple's Form 10-K for fiscal 1997: '… significant voluntary employee turnover …' (the real phrase only; grey bars stand for the rest of the page).",
+  "R3 (ch1 D) the small ledger of losses written in ink: FISCAL 1996 (816), FISCAL 1997 (1,045), TWO YEARS (1,861), $ millions, from the fiscal 1997 10-K (a drawing, not a page of a filing)."
+ ]
+}

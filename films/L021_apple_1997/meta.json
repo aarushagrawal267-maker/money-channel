@@ -1,0 +1,124 @@
+{
+ "id": "L021_apple_1997",
+ "format": "long",
+ "pillar": "case_study",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 9.3,
+ "remake_of": "L014_apple_1997",
+ "title": "Apple in 1997: How a $1 Billion Loss Became a Comeback",
+ "description": "Apple in 1997 lost over $1 billion, its sales had fallen by more than a third in two years, and its debt was rated junk. This case study uses Apple's own 10-K filings to show how the company turned around: the NeXT acquisition and Steve Jobs' return, the $150 million Microsoft deal, cutting the product line, the iMac, a huge inventory cut, and how it set up the iPod and iPhone era. Plus three business lessons you can use: focus, cash runway and cutting complexity.\n\nApple's fiscal year ends in late September; years in the video are fiscal years. Dollar figures are not adjusted for inflation; US prices roughly doubled between 1997 and 2026. \"Under three days\" = Apple's fiscal 1997 net loss ($1.045B) / its fiscal 2026 net income per day ($132.2B / 365). The \"90 days\" line is Steve Jobs' own later recollection (2010), not a figure from Apple's filings. The two-by-two product grid is as described by biographer Walter Isaacson; the four product lines are from Apple's 1999 10-K. The $9,000 runway example is illustrative. The ledger in the video is drawn for this film (not an Apple document); its bottom-line figures are Apple's net income or loss from its 10-K filings, and the quoted lines are typeset from the sources below. Photos of Steve Jobs and Tim Cook are from later years.\n\nSources:\n- Apple Form 10-K for fiscal 1996 (employees): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000023.txt\n- Apple Form 10-K for fiscal 1997 (1997 results, NeXT, Microsoft deal, debt ratings): https://www.sec.gov/Archives/edgar/data/320193/0001047469-97-006960.txt\n- Apple Form 10-K405 for fiscal 1998 (return to profit, product line, inventory, iMac): https://www.sec.gov/Archives/edgar/data/320193/0001047469-98-044981.txt\n- Apple Form 10-K for fiscal 1999 (iMac sales, four product lines): https://www.sec.gov/Archives/edgar/data/320193/0000912057-99-010244.txt\n- Apple Form 10-K405 for fiscal 2001 (Mac OS X released): https://www.sec.gov/Archives/edgar/data/320193/000091205701544436/a2066171z10-k405.htm\n- Apple Form 10-K for fiscal 2026: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm\n- Apple press release, Apple to acquire NeXT (Dec 20, 1996; 8-K exhibit): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000027.txt\n- Apple 8-K press releases: Amelio resigns (Jul 9, 1997), Jobs interim CEO (Sept 16, 1997): https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000012.txt and https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000018.txt\n- Microsoft press release (Aug 6, 1997): https://news.microsoft.com/1997/08/06/microsoft-and-apple-affirm-commitment-to-build-next-generation-software-for-macintosh/\n- Maclean's, Microsoft rescues Apple (Aug 18, 1997): https://thecanadianencyclopedia.ca/en/article/microsoft-rescues-apple\n- Stratechery, Steve Jobs at Macworld Boston in 1997 (transcript): https://stratechery.com/2013/steve-jobs-at-macworld-boston-in-1997/\n- Apple press release, Apple unveils iMac (May 6, 1998), via MacTech: https://www.mactech.com/1998/05/06/md1-apples-imac/\n- Apple press release, record iMac demand (Aug 19, 1998), via MacTech: https://www.mactech.com/1998/08/20/md1-apple-pr-retailers-experience-record-consumer-demand-for-imac/\n- Macworld, Apple design guru Jony Ive to leave Apple (Jun 27, 2019): https://www.macworld.com/article/232955/apple-design-guru-jony-ive-to-leave-apple.html\n- Computer History Museum, Steve Jobs and NeXTSTEP: https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/\n- Apple press releases: iPod (Oct 23, 2001) https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/ and iPhone (Jan 9, 2007) https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/\n- The Next Web, Steve Jobs: We were 90 days from going bankrupt (Jun 2, 2010): https://thenextweb.com/news/steve-jobs-90-days\n- Walter Isaacson, Steve Jobs (Simon & Schuster, 2011): the two-by-two product grid\n\nFor education only. Not financial or investment advice.\n\n#apple #stevejobs #casestudy #business #businessstrategy",
+ "tags": [
+  "apple 1997",
+  "apple turnaround",
+  "how apple was saved",
+  "steve jobs return to apple",
+  "microsoft apple 150 million",
+  "apple next acquisition",
+  "imac 1998",
+  "business case study",
+  "apple history",
+  "tim cook inventory",
+  "business strategy",
+  "corporate turnaround"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Apple en 1997: de perder $1.000 M a la gran remontada",
+   "summary": "En 1997 Apple perdió más de 1.000 millones de dólares, sus ventas habían caído más de un tercio en dos años y su deuda era calificada como basura. Con los informes 10-K de Apple vemos cómo se recuperó: la compra de NeXT y el regreso de Steve Jobs, el acuerdo de 150 millones con Microsoft, el recorte de productos, el iMac y un enorme recorte de inventario. Y tres lecciones de negocio: enfoque, margen de caja y menos complejidad."
+  },
+  "pt": {
+   "title": "Apple em 1997: do prejuízo de US$ 1 bi à grande virada",
+   "summary": "Em 1997 a Apple perdeu mais de US$ 1 bilhão, suas vendas tinham caído mais de um terço em dois anos e sua dívida era considerada lixo. Com os relatórios 10-K da Apple, mostramos a virada: a compra da NeXT e a volta de Steve Jobs, o acordo de US$ 150 milhões com a Microsoft, o corte de produtos, o iMac e um enorme corte de estoque. E três lições de negócios: foco, fôlego de caixa e menos complexidade."
+  },
+  "hi": {
+   "title": "Apple 1997: $1 अरब के घाटे से वापसी तक",
+   "summary": "1997 में Apple को 1 अरब डॉलर से ज़्यादा का घाटा हुआ, दो साल में बिक्री एक-तिहाई से ज़्यादा गिर गई और उसके कर्ज़ को जंक रेटिंग मिली। Apple की अपनी 10-K फ़ाइलिंग से देखिए कंपनी कैसे संभली: NeXT की ख़रीद और Steve Jobs की वापसी, Microsoft का 15 करोड़ डॉलर ($150M) का सौदा, प्रोडक्ट्स में कटौती, iMac और इन्वेंटरी में भारी कमी। साथ में बिज़नेस के तीन सबक: फ़ोकस, कैश रनवे और कम जटिलता।"
+  },
+  "id": {
+   "title": "Apple 1997: Dari Rugi $1 Miliar Menjadi Kebangkitan",
+   "summary": "Pada 1997 Apple rugi lebih dari 1 miliar dolar AS, penjualannya turun lebih dari sepertiga dalam dua tahun, dan utangnya berperingkat sampah. Dengan laporan 10-K Apple sendiri, kita lihat cara Apple bangkit: akuisisi NeXT dan kembalinya Steve Jobs, kesepakatan 150 juta dolar dengan Microsoft, pemangkasan produk, iMac, dan pemangkasan persediaan besar-besaran. Plus tiga pelajaran bisnis: fokus, runway kas, dan mengurangi kerumitan."
+  },
+  "de": {
+   "title": "Apple 1997: Wie aus 1 Mrd. $ Verlust ein Comeback wurde",
+   "summary": "1997 verlor Apple über 1 Milliarde Dollar, der Umsatz war in zwei Jahren um mehr als ein Drittel gefallen und die Schulden galten als Ramsch. Anhand von Apples eigenen 10-K-Berichten zeigen wir die Wende: die Übernahme von NeXT und Steve Jobs' Rückkehr, der 150-Millionen-Deal mit Microsoft, weniger Produkte, der iMac und ein riesiger Lagerabbau. Dazu drei Business-Lektionen: Fokus, finanzieller Spielraum und weniger Komplexität."
+  },
+  "fr": {
+   "title": "Apple en 1997 : d'une perte de 1 Md$ au grand retour",
+   "summary": "En 1997, Apple a perdu plus d'un milliard de dollars, ses ventes avaient chuté de plus d'un tiers en deux ans et sa dette était classée « pourrie ». À partir des rapports 10-K d'Apple, on suit le redressement : le rachat de NeXT et le retour de Steve Jobs, l'accord de 150 millions avec Microsoft, la gamme réduite, l'iMac et une énorme baisse des stocks. Et trois leçons de business : se concentrer, connaître sa trésorerie, simplifier."
+  }
+ },
+ "sources": [
+  "Apple Form 10-K for fiscal 1996 (employees): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000023.txt",
+  "Apple Form 10-K for fiscal 1997 (1997 results, NeXT, Microsoft deal, debt ratings): https://www.sec.gov/Archives/edgar/data/320193/0001047469-97-006960.txt",
+  "Apple Form 10-K405 for fiscal 1998 (return to profit, product line, inventory, iMac): https://www.sec.gov/Archives/edgar/data/320193/0001047469-98-044981.txt",
+  "Apple Form 10-K for fiscal 1999 (iMac sales, four product lines): https://www.sec.gov/Archives/edgar/data/320193/0000912057-99-010244.txt",
+  "Apple Form 10-K405 for fiscal 2001 (Mac OS X released): https://www.sec.gov/Archives/edgar/data/320193/000091205701544436/a2066171z10-k405.htm",
+  "Apple Form 10-K for fiscal 2026: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+  "Apple press release, Apple to acquire NeXT (Dec 20, 1996; 8-K exhibit): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000027.txt",
+  "Apple 8-K press releases: Amelio resigns (Jul 9, 1997), Jobs interim CEO (Sept 16, 1997): https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000012.txt and https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000018.txt",
+  "Microsoft press release (Aug 6, 1997): https://news.microsoft.com/1997/08/06/microsoft-and-apple-affirm-commitment-to-build-next-generation-software-for-macintosh/",
+  "Maclean's, Microsoft rescues Apple (Aug 18, 1997): https://thecanadianencyclopedia.ca/en/article/microsoft-rescues-apple",
+  "Stratechery, Steve Jobs at Macworld Boston in 1997 (transcript): https://stratechery.com/2013/steve-jobs-at-macworld-boston-in-1997/",
+  "Apple press release, Apple unveils iMac (May 6, 1998), via MacTech: https://www.mactech.com/1998/05/06/md1-apples-imac/",
+  "Apple press release, record iMac demand (Aug 19, 1998), via MacTech: https://www.mactech.com/1998/08/20/md1-apple-pr-retailers-experience-record-consumer-demand-for-imac/",
+  "Macworld, Apple design guru Jony Ive to leave Apple (Jun 27, 2019): https://www.macworld.com/article/232955/apple-design-guru-jony-ive-to-leave-apple.html",
+  "Computer History Museum, Steve Jobs and NeXTSTEP: https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/",
+  "Apple press releases: iPod (Oct 23, 2001) https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/ and iPhone (Jan 9, 2007) https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+  "The Next Web, Steve Jobs: We were 90 days from going bankrupt (Jun 2, 2010): https://thenextweb.com/news/steve-jobs-90-days",
+  "Walter Isaacson, Steve Jobs (Simon & Schuster, 2011): the two-by-two product grid"
+ ],
+ "disclaimer": "Figures: Apple 10-K filings & press releases · for education, not investment advice",
+ "thumbnail": {
+  "big": "$150M",
+  "line": "Not what saved Apple",
+  "tag": "APPLE IN 1997",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/steve_jobs_iphone_keynote.jpg",
+   "focus": [
+    0.52,
+    0.4
+   ],
+   "cutout": true
+  }
+ },
+ "chapters": [
+  {
+   "title": "The $1 billion loss",
+   "line": 1
+  },
+  {
+   "title": "The hole in the books",
+   "line": 7
+  },
+  {
+   "title": "The NeXT bet",
+   "line": 17
+  },
+  {
+   "title": "Microsoft's $150M lifeline",
+   "line": 28
+  },
+  {
+   "title": "Cutting to four boxes",
+   "line": 37
+  },
+  {
+   "title": "The iMac",
+   "line": 46
+  },
+  {
+   "title": "The boring fix: inventory",
+   "line": 52
+  },
+  {
+   "title": "From iMac to iPhone",
+   "line": 59
+  },
+  {
+   "title": "Three lessons",
+   "line": 66
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "title": "Apple in 1997: How a $1 Billion Loss Became a Comeback",
+ "takes": [
+  {
+   "take": "T01_the_hole",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1997, Apple lost over a billion dollars in a single year.",
+     "spoken": "In nineteen ninety-seven, Apple lost over a billion dollars in a single year.",
+     "hero": "FRAME 0: the ledger's first entry: the question in big black ink, the Apple campus sign photo, and the loss already written in red ink: $1.045 BILLION, NET LOSS, FISCAL 1997",
+     "typed": "HOW DID A $1 BILLION LOSS BECOME A COMEBACK? · $1.045B · NET LOSS · FISCAL 1997 (YEAR TO SEPT 26, 1997) · APPLE 10-K",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "In its latest fiscal year, Apple's profit was about $132 billion.",
+     "spoken": "In its latest fiscal year, Apple's profit was about one hundred and thirty-two billion dollars.",
+     "hero": "the same ledger, black ink: $132.2B NET PROFIT, FISCAL 2026",
+     "typed": "$132.2B · NET PROFIT · FISCAL 2026 (YEAR TO SEPT 26, 2026) · ÷ 365 = $362M A DAY"
+    },
+    {
+     "id": 3,
+     "text": "At that pace, it earns back the whole 1997 loss in under three days.",
+     "spoken": "At that pace, it earns back the whole nineteen ninety-seven loss in under three days.",
+     "hero": "three tear-off day sheets DAY 1 · DAY 2 · DAY 3 fill a red outline of the 1997 loss; it is covered during day three",
+     "typed": "DAY 1 · DAY 2 · DAY 3 · 2.9 DAYS"
+    },
+    {
+     "id": 4,
+     "text": "So how did a company with shrinking sales and junk-rated debt turn around?",
+     "spoken": "So how did a company with shrinking sales and junk-rated debt turn around?",
+     "hero": "the question again, set over a big red ledger line; SHRINKING SALES and JUNK-RATED DEBT as two red-ink notes",
+     "typed": "SHRINKING SALES · JUNK-RATED DEBT"
+    },
+    {
+     "id": 5,
+     "text": "Apple's own filings show the deal with its biggest rival, the products it killed, and a strange new computer.",
+     "spoken": "Apple's own filings show the deal with its biggest rival, the products it killed, and a strange new computer.",
+     "hero": "COMING UP: three photo tiles land on their words: the Microsoft sign, the Newton and eMate, the iMac",
+     "typed": "COMING UP · THE DEAL · THE CUTS · THE iMAC"
+    },
+    {
+     "id": 6,
+     "text": "And the least glamorous fix in those filings freed more than twice as much cash as Microsoft's famous investment.",
+     "spoken": "And the least glamorous fix in those filings freed more than twice as much cash as Microsoft's famous investment.",
+     "hero": "a fourth tile, a closed box with a question mark: 2× MICROSOFT'S $150M · CHAPTER 5",
+     "typed": "THE BORING FIX · 2× · MICROSOFT'S $150M",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Start with sales. In fiscal 1995, Apple sold about $11 billion of products.",
+     "spoken": "Start with sales. In fiscal nineteen ninety-five, Apple sold about eleven billion dollars of products.",
+     "hero": "a bar chart of net sales by fiscal year drawn in ink on the ledger: the 1995 bar lands on 'eleven'",
+     "typed": "NET SALES · FISCAL YEARS · $11.06B · APPLE 10-K"
+    },
+    {
+     "id": 8,
+     "text": "Two years later, about $7 billion. And in 1998, under $6 billion.",
+     "spoken": "Two years later, about seven billion. And in nineteen ninety-eight, under six billion.",
+     "hero": "the 1996, 1997 and 1998 bars land one by one, each shorter",
+     "typed": "$9.83B · $7.08B · $5.94B"
+    },
+    {
+     "id": 9,
+     "text": "The losses were huge: $816 million in fiscal '96, then $1.04 billion.",
+     "spoken": "The losses were huge: eight hundred and sixteen million dollars in fiscal ninety-six, then one point oh four billion.",
+     "hero": "under the zero line the bottom line in red ink: −$816M (1996) and −$1.045B (1997) hang below it",
+     "typed": "NET LOSS · −$816M · −$1.045B"
+    },
+    {
+     "id": 10,
+     "text": "Nearly $1.9 billion, gone in two years.",
+     "spoken": "Nearly one point nine billion dollars, gone in two years.",
+     "hero": "a red bracket spans both losses: −$1.86B",
+     "typed": "TWO YEARS · −$1.86B"
+    },
+    {
+     "id": 11,
+     "text": "Steve Jobs later said Apple had been 90 days from going bankrupt.",
+     "spoken": "Steve Jobs later said Apple had been ninety days from going bankrupt.",
+     "hero": "a typeset quote slip (his words, 2010) and a calendar block of 90 day cells",
+     "typed": "90 DAYS · STEVE JOBS, D8 CONFERENCE, 2010 (HIS MEMORY)"
+    },
+    {
+     "id": 12,
+     "text": "That is his memory, 13 years on. The filings are more precise.",
+     "spoken": "That is his memory, thirteen years on. The filings are more precise.",
+     "hero": "the 90 cells go grey with a red pencil question mark: HIS MEMORY, NOT IN ANY FILING; a 10-K sheet slides in",
+     "typed": "HIS MEMORY · NOT IN ANY FILING"
+    },
+    {
+     "id": 13,
+     "text": "Cash and short-term investments fell from $1.75 billion to $1.46 billion in a year.",
+     "spoken": "Cash and short-term investments fell from one point seven five billion to one point four six billion in a year.",
+     "hero": "two cash blocks on one scale, SEPT 1996 and SEPT 1997; the lost slice hatched in red: DOWN $286M",
+     "typed": "$1.75B · $1.46B · SEPT 1996 · SEPT 1997 · DOWN $286M · NOT BROKE. BUT BLEEDING."
+    },
+    {
+     "id": 14,
+     "text": "In October 1997, Standard & Poor's cut Apple's debt to B-minus and triple-C, deep into junk.",
+     "spoken": "In October nineteen ninety-seven, Standard and Poor's cut Apple's debt to B minus and triple C, deep into junk.",
+     "hero": "a rating ladder; Apple's debt slides down it and a red stamp JUNK lands",
+     "typed": "S&P · OCT 1997 · B− · CCC · JUNK"
+    },
+    {
+     "id": 15,
+     "text": "Its own filing warned of significant voluntary employee turnover.",
+     "spoken": "Its own filing warned of significant voluntary employee turnover.",
+     "hero": "a typeset excerpt of the fiscal 1997 10-K: the real phrase underlined in red pencil",
+     "typed": "APPLE 10-K, FISCAL 1997"
+    },
+    {
+     "id": 16,
+     "text": "And its operating system was ageing. In late 1996, Apple had already gone shopping for a new one.",
+     "spoken": "And its operating system was ageing. In late nineteen ninety-six, Apple had already gone shopping for a new one.",
+     "hero": "a tag MAC OS · AGEING; a red pencil arrow runs off to the next entry of the ledger: LATE 1996",
+     "typed": "AN AGEING OPERATING SYSTEM · LATE 1996",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T02_the_next_bet",
+   "lines": [
+    {
+     "id": 17,
+     "text": "On December 20, 1996, Apple, then run by chief executive Gil Amelio, agreed to buy NeXT.",
+     "spoken": "On December twentieth, nineteen ninety-six, Apple, then run by chief executive Gil Ah-mellio, agreed to buy Next.",
+     "hero": "DEC 20, 1996 big; a name card GIL AMELIO · APPLE CEO; the NeXT card",
+     "typed": "DEC 20, 1996 · GIL AMELIO · CEO · NeXT"
+    },
+    {
+     "id": 18,
+     "text": "NeXT was the company Steve Jobs started after he left Apple. The deal closed in February 1997.",
+     "spoken": "Next was the company Steve Jobs started after he left Apple. The deal closed in February nineteen ninety-seven.",
+     "hero": "a line from Steve Jobs's card to NeXT; FEB 4, 1997 · CLOSED",
+     "typed": "STEVE JOBS · FOUNDER OF NeXT · FEB 4, 1997"
+    },
+    {
+     "id": 19,
+     "text": "The headline price was $400 million.",
+     "spoken": "The headline price was four hundred million dollars.",
+     "hero": "a price tag: $400M · THE HEADLINE (DEC 1996)",
+     "typed": "$400M · HEADLINE PRICE"
+    },
+    {
+     "id": 20,
+     "text": "The annual report puts the full cost at $427 million, mostly cash to NeXT's owners.",
+     "spoken": "The annual report puts the full cost at four hundred and twenty-seven million dollars, mostly cash to Next's owners.",
+     "hero": "a stacked bar builds: cash $319M, stock $25M, options $16M, debt $56M, costs $11M = $427M",
+     "typed": "$319M · $25M · $16M · $56M · $11M · $427M"
+    },
+    {
+     "id": 21,
+     "text": "And $375 million of it was written off at once, as research still in progress.",
+     "spoken": "And three hundred and seventy-five million of it was written off at once, as research still in progress.",
+     "hero": "$375M of the bar is struck out in red: WRITTEN OFF",
+     "typed": "$375M · WRITTEN OFF · IN-PROCESS R&D"
+    },
+    {
+     "id": 22,
+     "text": "Add a restructuring charge, and Apple lost $708 million in just three months.",
+     "spoken": "Add a restructuring charge, and Apple lost seven hundred and eight million dollars in just three months.",
+     "hero": "the quarter's bottom line in red: −$708M · JAN–MAR 1997, with the $375M and $155M inside it",
+     "typed": "−$708M · JAN–MAR 1997 · $155M RESTRUCTURING"
+    },
+    {
+     "id": 23,
+     "text": "So what did Apple really buy? Software, and people.",
+     "spoken": "So what did Apple really buy? Software, and people.",
+     "hero": "two drawers: SOFTWARE · PEOPLE",
+     "typed": "SOFTWARE · PEOPLE"
+    },
+    {
+     "id": 24,
+     "text": "Avie Tevanian came from NeXT to run software. Jon Rubinstein, a former NeXT hardware chief, took over hardware.",
+     "spoken": "Avie Tevanian came from Next to run software. Jon Rubinstein, a former Next hardware chief, took over hardware.",
+     "hero": "two name cards land on their names: AVIE TEVANIAN · SOFTWARE; JON RUBINSTEIN · HARDWARE",
+     "typed": "AVIE TEVANIAN · SOFTWARE · JON RUBINSTEIN · HARDWARE"
+    },
+    {
+     "id": 25,
+     "text": "To be fair, Amelio's team had already hired finance chief Fred Anderson and begun cutting costs.",
+     "spoken": "To be fair, Ah-mellio's team had already hired finance chief Fred Anderson and begun cutting costs.",
+     "hero": "FRED ANDERSON · CFO · JOINED APRIL 1996; a 10-K phrase: the restructuring 'began in 1996'",
+     "typed": "FRED ANDERSON · CFO · APRIL 1996"
+    },
+    {
+     "id": 26,
+     "text": "In July 1997, Amelio resigned. In September, the board named Jobs interim chief executive.",
+     "spoken": "In July nineteen ninety-seven, Ah-mellio resigned. In September, the board named Jobs interim chief executive.",
+     "hero": "a dated strip JUL 9 · SEPT 16, 1997; a typeset line of the press release: 'until a new CEO is named'",
+     "typed": "JUL 9, 1997 · SEPT 16, 1997 · INTERIM CEO"
+    },
+    {
+     "id": 27,
+     "text": "But new software takes years. Apple needed help sooner, and it came from its fiercest rival.",
+     "spoken": "But new software takes years. Apple needed help sooner, and it came from its fiercest rival.",
+     "hero": "an hourglass of years beside the software card; a red pencil arrow to the next entry",
+     "typed": "YEARS",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T03_the_lifeline",
+   "lines": [
+    {
+     "id": 28,
+     "text": "August 6, 1997. At Macworld in Boston, Jobs announced that Microsoft would invest $150 million in Apple.",
+     "spoken": "August sixth, nineteen ninety-seven. At Macworld in Boston, Jobs announced that Microsoft would invest one hundred and fifty million dollars in Apple.",
+     "hero": "AUG 6, 1997; the Microsoft sign photo; $150M lands on 'hundred'",
+     "typed": "AUG 6, 1997 · MACWORLD BOSTON · $150M"
+    },
+    {
+     "id": 29,
+     "text": "Microsoft bought non-voting stock, so it had no say in running Apple.",
+     "spoken": "Microsoft bought non-voting stock, so it had no say in running Apple.",
+     "hero": "a share certificate stamped NON-VOTING",
+     "typed": "NON-VOTING STOCK"
+    },
+    {
+     "id": 30,
+     "text": "It promised to keep making Office for the Mac for five years.",
+     "spoken": "It promised to keep making Office for the Mac for five years.",
+     "hero": "five year cells fill one by one: OFFICE FOR MAC · 5 YEARS; the other terms as small notes: IE THE DEFAULT BROWSER · PATENTS CROSS-LICENSED",
+     "typed": "OFFICE FOR MAC · 5 YEARS · INTERNET EXPLORER AS DEFAULT · PATENT CROSS-LICENCE"
+    },
+    {
+     "id": 31,
+     "text": "Here is the surprise: the cash was small. About a tenth of Apple's cash pile.",
+     "spoken": "Here is the surprise: the cash was small. About a tenth of Apple's cash pile.",
+     "hero": "Apple's cash pile ($1.46B, Sept 1997) as a block; Microsoft's $150M is a thin slice of it: ~10%",
+     "typed": "$1.46B · SEPT 1997 · $150M · ~10%"
+    },
+    {
+     "id": 32,
+     "text": "The five-year promise on Office mattered more than the money.",
+     "spoken": "The five-year promise on Office mattered more than the money.",
+     "hero": "the 5 YEARS cells light again, bigger than the slice",
+     "typed": "THE PROMISE > THE MONEY"
+    },
+    {
+     "id": 33,
+     "text": "Not everyone liked it. Maclean's reported that the announcement drew boos and jeers.",
+     "spoken": "Not everyone liked it. Maclean's reported that the announcement drew boos and jeers.",
+     "hero": "a clipping slip: MACLEAN'S, AUG 18, 1997: 'initially drew boos and jeers'",
+     "typed": "MACLEAN'S · AUG 18, 1997"
+    },
+    {
+     "id": 34,
+     "text": "Jobs told the crowd: We have to let go of the notion that for Apple to win, Microsoft has to lose.",
+     "spoken": "Jobs told the crowd: We have to let go of the notion that for Apple to win, Microsoft has to lose.",
+     "hero": "the quote typeset on a slip; 'for Apple to win, Microsoft has to lose' underlined in red",
+     "typed": "STEVE JOBS · MACWORLD BOSTON · AUG 6, 1997"
+    },
+    {
+     "id": 35,
+     "text": "The same day, Apple announced a new board. All but two directors were replaced.",
+     "spoken": "The same day, Apple announced a new board. All but two directors were replaced.",
+     "hero": "a row of board seats: all but two flip to NEW",
+     "typed": "NEW BOARD · ALL BUT 2 REPLACED"
+    },
+    {
+     "id": 36,
+     "text": "The money and the promise bought time. What Apple did with that time was cut, hard.",
+     "spoken": "The money and the promise bought time. What Apple did with that time was cut, hard.",
+     "hero": "a pair of red scissors cuts across the entry; a red pencil arrow to the next entry",
+     "typed": "TIME · CUT",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T04_four_boxes",
+   "lines": [
+    {
+     "id": 37,
+     "text": "Apple's 1998 annual report says it simplified its product line to three main product families.",
+     "spoken": "Apple's nineteen ninety-eight annual report says it simplified its product line to three main product families.",
+     "hero": "a typeset excerpt of the fiscal 1998 10-K with the real sentence; '15' and 'three' ringed in red",
+     "typed": "APPLE 10-K405, FISCAL 1998"
+    },
+    {
+     "id": 38,
+     "text": "Before, there were about fifteen separate products.",
+     "spoken": "Before, there were about fifteen separate products.",
+     "hero": "fifteen product boxes on a shelf; most are struck out, three families remain: ~15 TO 3",
+     "typed": "~15 · 3"
+    },
+    {
+     "id": 39,
+     "text": "Out went the Newton handheld and the eMate. Many printers and monitors went too.",
+     "spoken": "Out went the Newton handheld and the e Mate. Many printers and monitors went too.",
+     "hero": "the Newton and eMate photo with a red CUT stamp; printer and monitor boxes struck",
+     "typed": "NEWTON · eMATE · DISCONTINUED · PRINTERS · MONITORS"
+    },
+    {
+     "id": 40,
+     "text": "And Apple ended the Mac clone business, buying Power Computing's Mac licence and customers for about $110 million.",
+     "spoken": "And Apple ended the Mac clone business, buying Power Computing's Mac licence and customers for about one hundred and ten million dollars.",
+     "hero": "a clone box struck; a price tag ~$110M · MOSTLY STOCK ($100M)",
+     "typed": "MAC CLONES · POWER COMPUTING · ~$110M · $100M IN STOCK"
+    },
+    {
+     "id": 41,
+     "text": "Jobs' biographer, Walter Isaacson, describes him drawing a simple grid: consumer and pro, desktop and portable.",
+     "spoken": "Jobs' biographer, Walter Isaacson, describes him drawing a simple grid: consumer and pro, desktop and portable.",
+     "hero": "a two-by-two grid drawn in ink on the ledger, the four headings land on their words",
+     "typed": "CONSUMER · PRO · DESKTOP · PORTABLE · WALTER ISAACSON, STEVE JOBS (2011)"
+    },
+    {
+     "id": 42,
+     "text": "Later filings list four computer lines filling those boxes: iMac, iBook, Power Mac and PowerBook.",
+     "spoken": "Later filings list four computer lines filling those boxes: iMac, iBook, Power Mac, and PowerBook.",
+     "hero": "the four boxes fill: iMAC · iBOOK · POWER MAC · POWERBOOK",
+     "typed": "iMAC · iBOOK · POWER MAC · POWERBOOK · APPLE 10-K, FISCAL 1999"
+    },
+    {
+     "id": 43,
+     "text": "The cuts hit people too. About 10,900 regular employees became about 6,700 in two years.",
+     "spoken": "The cuts hit people too. About ten thousand nine hundred regular employees became about six thousand seven hundred in two years.",
+     "hero": "a headcount strip of person marks, Sept 1996 to Sept 1998: 10,896 · 8,437 · 6,658",
+     "typed": "REGULAR EMPLOYEES · SEPT 1996 · 1997 · 1998 · 10,896 · 8,437 · 6,658"
+    },
+    {
+     "id": 44,
+     "text": "Nearly four in ten jobs, gone.",
+     "spoken": "Nearly four in ten jobs, gone.",
+     "hero": "the lost marks turn red and fall away: −39%",
+     "typed": "−39%"
+    },
+    {
+     "id": 45,
+     "text": "Fewer products meant every bet had to count. The first big one was a strange-looking, all-in-one computer.",
+     "spoken": "Fewer products meant every bet had to count. The first big one was a strange-looking, all-in-one computer.",
+     "hero": "one box of the grid (CONSUMER · DESKTOP) lights; a red pencil arrow to the next entry",
+     "typed": "EVERY BET COUNTS",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T05_imac",
+   "lines": [
+    {
+     "id": 46,
+     "text": "In May 1998, Apple unveiled the iMac: an all-in-one computer, built for getting online, for $1,299.",
+     "spoken": "In May nineteen ninety-eight, Apple unveiled the iMac: an all-in-one computer, built for getting online, for twelve hundred and ninety-nine dollars.",
+     "hero": "the iMac photo (Bondi blue) lands; a price tag $1,299 · MAY 6, 1998",
+     "typed": "MAY 6, 1998 · $1,299"
+    },
+    {
+     "id": 47,
+     "text": "It went on sale on August 15.",
+     "spoken": "It went on sale on August fifteenth.",
+     "hero": "AUG 15, 1998 · ON SALE",
+     "typed": "AUG 15, 1998"
+    },
+    {
+     "id": 48,
+     "text": "It came from a team. Jony Ive led the design group that shaped its look. Jon Rubinstein's engineers built the hardware.",
+     "spoken": "It came from a team. Jony Ive led the design group that shaped its look. Jon Rubinstein's engineers built the hardware.",
+     "hero": "name cards: JONY IVE · INDUSTRIAL DESIGN; JON RUBINSTEIN · HARDWARE",
+     "typed": "JONY IVE · DESIGN · JON RUBINSTEIN · HARDWARE"
+    },
+    {
+     "id": 49,
+     "text": "In its first quarter on sale, Apple shipped 278,000 iMacs: a third of all the Macs it shipped.",
+     "spoken": "In its first quarter on sale, Apple shipped two hundred and seventy-eight thousand iMacs: a third of all the Macs it shipped.",
+     "hero": "one bar = all the Macs Apple shipped, Jul–Sept 1998; its first third fills in black ink: 278,000 iMACS · 33%",
+     "typed": "278,000 · 33% · JUL–SEPT 1998"
+    },
+    {
+     "id": 50,
+     "text": "Apple was profitable again: after four losing quarters in a row, it made money in every quarter of fiscal '98.",
+     "spoken": "Apple was profitable again: after four losing quarters in a row, it made money in every quarter of fiscal ninety-eight.",
+     "hero": "the quarterly bottom line in the ledger: four red quarters of fiscal 1997, then four black ones: $47M · $55M · $101M · $106M",
+     "typed": "FISCAL 1997 · FISCAL 1998 · $47M · $55M · $101M · $106M"
+    },
+    {
+     "id": 51,
+     "text": "Notice the profits started before the iMac shipped. Cost cuts came first, helped by faster Power Macs.",
+     "spoken": "Notice the profits started before the iMac shipped. Cost cuts came first, helped by faster Power Macs.",
+     "hero": "a marker IMAC SHIPS on the last quarter; the first three black quarters ringed: BEFORE THE iMAC",
+     "typed": "iMAC SHIPS · POWER MAC G3 · LATE 1997"
+    },
+    {
+     "id": 52,
+     "text": "Now the least glamorous fix: inventory. Unsold computers and parts.",
+     "spoken": "Now the least glamorous fix: inventory. Unsold computers and parts.",
+     "hero": "a warehouse shelf of boxes drawn in ink: INVENTORY",
+     "typed": "INVENTORY"
+    },
+    {
+     "id": 53,
+     "text": "In one year, Apple cut it from $437 million to just $78 million. From 31 days of supply, to six.",
+     "spoken": "In one year, Apple cut it from four hundred and thirty-seven million dollars to just seventy-eight million. From thirty-one days of supply, to six.",
+     "hero": "two inventory blocks on one scale, SEPT 1997 and SEPT 1998; then 31 day cells shrink to 6",
+     "typed": "$437M · $78M · SEPT 1997 · SEPT 1998 · 31 DAYS · 6 DAYS"
+    },
+    {
+     "id": 54,
+     "text": "That released about $359 million in cash. More than twice what Microsoft invested.",
+     "spoken": "That released about three hundred and fifty-nine million dollars in cash. More than twice what Microsoft invested.",
+     "hero": "the freed $359M slides out beside Microsoft's $150M on the same scale: 2.4×; the hook's closed box opens",
+     "typed": "$359M · $150M · 2.4×"
+    },
+    {
+     "id": 55,
+     "text": "Fewer products made it possible, and so did a new operations chief, hired from Compaq in March 1998: Tim Cook.",
+     "spoken": "Fewer products made it possible, and so did a new operations chief, hired from Compaq in March nineteen ninety-eight: Tim Cook.",
+     "hero": "a name card TIM COOK · OPERATIONS · JOINED MARCH 1998, FROM COMPAQ (a later photo of him)",
+     "typed": "TIM COOK · OPERATIONS · MARCH 1998 · FROM COMPAQ"
+    },
+    {
+     "id": 56,
+     "text": "By September 1998, Apple had made $309 million for the year, and its cash had grown to $2.3 billion.",
+     "spoken": "By September nineteen ninety-eight, Apple had made three hundred and nine million dollars for the year, and its cash had grown to two point three billion.",
+     "hero": "the year's bottom line in black ink: +$309M; cash $2.3B beside $1.46B",
+     "typed": "+$309M · FISCAL 1998 · $2.3B · CASH"
+    },
+    {
+     "id": 57,
+     "text": "Apple was alive. But it was still a shrinking computer company.",
+     "spoken": "Apple was alive. But it was still a shrinking computer company.",
+     "hero": "the sales bars of chapter 1 again, 1998 the shortest: SALES STILL SHRINKING",
+     "typed": "SALES · FISCAL 1998 · $5.94B"
+    },
+    {
+     "id": 58,
+     "text": "Real growth would come later, built on the software it had bought from NeXT.",
+     "spoken": "Real growth would come later, built on the software it had bought from Next.",
+     "hero": "the NeXT card again; a red pencil arrow to the last entry",
+     "typed": "NeXT",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T06_what_it_bought",
+   "lines": [
+    {
+     "id": 59,
+     "text": "NeXT's software became the base of Mac OS X, released in 2001. That same year, Apple introduced the iPod.",
+     "spoken": "Next's software became the base of Mac O S Ten, released in two thousand one. That same year, Apple introduced the iPod.",
+     "hero": "a timeline drawn in ink: 2001 MAC OS X (NeXT ROOTS) · 2001 iPOD",
+     "typed": "2001 · OS X · NeXT ROOTS · iPOD"
+    },
+    {
+     "id": 60,
+     "text": "In January 2007 came the iPhone. Its software was built on Mac OS X.",
+     "spoken": "In January two thousand seven came the iPhone. Its software was built on Mac O S Ten.",
+     "hero": "2007 iPHONE on the timeline; a line from NeXT to Mac OS X to iPhone",
+     "typed": "JAN 2007 · iPHONE · COMPUTER HISTORY MUSEUM"
+    },
+    {
+     "id": 61,
+     "text": "Notice the loop. Focus made better products. Better products brought back profit and cash.",
+     "spoken": "Notice the loop. Focus made better products. Better products brought back profit and cash.",
+     "hero": "a loop drawn in ink: FOCUS → BETTER PRODUCTS → PROFIT AND CASH",
+     "typed": "FOCUS · BETTER PRODUCTS · PROFIT + CASH"
+    },
+    {
+     "id": 62,
+     "text": "And that cash paid for bigger, riskier bets, like a music player, and later a phone.",
+     "spoken": "And that cash paid for bigger, riskier bets, like a music player, and later a phone.",
+     "hero": "the loop's last arc: BIGGER BETS, with the iPod and the iPhone on it",
+     "typed": "BIGGER BETS"
+    },
+    {
+     "id": 63,
+     "text": "Today, the iPhone alone brings in about $254 billion a year. That is over half of Apple's revenue.",
+     "spoken": "Today, the iPhone alone brings in about two hundred and fifty-four billion dollars a year. That is over half of Apple's revenue.",
+     "hero": "Apple's fiscal 2026 revenue as one long bar ($478.8B): the iPhone slice, 53%",
+     "typed": "$254.1B · iPHONE · 53% · $478.8B · FISCAL 2026"
+    },
+    {
+     "id": 64,
+     "text": "A fair warning about hindsight: none of this was guaranteed. Sales were still shrinking, and the iPhone was nearly a decade away.",
+     "spoken": "A fair warning about hindsight: none of this was guaranteed. Sales were still shrinking, and the iPhone was nearly a decade away.",
+     "hero": "a red pencil 'HINDSIGHT' box around the timeline; NOT GUARANTEED",
+     "typed": "HINDSIGHT · NOT GUARANTEED"
+    },
+    {
+     "id": 65,
+     "text": "The turnaround bought a chance, not a result. So what can you use?",
+     "spoken": "The turnaround bought a chance, not a result. So what can you use?",
+     "hero": "A CHANCE written in black ink, A RESULT struck out in red; a clean page for three lessons",
+     "typed": "A CHANCE · RESULT (STRUCK OUT)"
+    },
+    {
+     "id": 66,
+     "text": "Lesson one: focus. List everything that costs you money or time each month, and cut what does not earn its place.",
+     "spoken": "Lesson one: focus. List everything that costs you money or time each month, and cut what does not earn its place.",
+     "hero": "LESSON 1 · FOCUS: a short list of monthly costs, three struck out in red",
+     "typed": "LESSON 1 · FOCUS · ~15 → 4"
+    },
+    {
+     "id": 67,
+     "text": "Lesson two: know your runway. That is your cash, divided by what you burn each month.",
+     "spoken": "Lesson two: know your runway. That is your cash, divided by what you burn each month.",
+     "hero": "LESSON 2 · RUNWAY: CASH ÷ MONTHLY COSTS",
+     "typed": "LESSON 2 · RUNWAY · CASH ÷ MONTHLY COSTS"
+    },
+    {
+     "id": 68,
+     "text": "With $9,000 saved and $3,000 of essential costs a month, your runway is three months.",
+     "spoken": "With nine thousand dollars saved and three thousand dollars of essential costs a month, your runway is three months.",
+     "hero": "$9,000 ÷ $3,000 = 3 MONTHS: three month blocks drawn in ink (ILLUSTRATION)",
+     "typed": "$9,000 · $3,000 · 3 MONTHS · ILLUSTRATION"
+    },
+    {
+     "id": 69,
+     "text": "Lesson three: complexity costs cash. With fewer products, Apple's inventory fell by more than eighty percent.",
+     "spoken": "Lesson three: complexity costs cash. With fewer products, Apple's inventory fell by more than eighty percent.",
+     "hero": "LESSON 3 · COMPLEXITY COSTS CASH: the inventory block shrinks from $437M to $78M (−82%)",
+     "typed": "LESSON 3 · SIMPLER = LESS CASH STUCK · −82%"
+    },
+    {
+     "id": 70,
+     "text": "For you, fewer cards, accounts and subscriptions mean fewer fees and fewer surprises.",
+     "spoken": "For you, fewer cards, accounts and subscriptions mean fewer fees and fewer surprises.",
+     "hero": "a fan of cards and subscriptions, most struck out",
+     "typed": "FEWER FEES"
+    },
+    {
+     "id": 71,
+     "text": "And remember who did it. Amelio's team started the cuts and bought NeXT. Jobs set the focus.",
+     "spoken": "And remember who did it. Ah-mellio's team started the cuts and bought Next. Jobs set the focus.",
+     "hero": "the name cards of the film gathered on one ledger row: AMELIO · JOBS",
+     "typed": "AMELIO · JOBS"
+    },
+    {
+     "id": 72,
+     "text": "Ive, Rubinstein, Tevanian, Anderson and Cook did much of the work.",
+     "spoken": "Ive, Rubinstein, Tevanian, Anderson and Cook did much of the work.",
+     "hero": "the rest of the row: IVE · RUBINSTEIN · TEVANIAN · ANDERSON · COOK",
+     "typed": "IVE · RUBINSTEIN · TEVANIAN · ANDERSON · COOK",
+     "gap_after": 0.5
+    },
+    {
+     "id": 73,
+     "text": "A turnaround is a team effort.",
+     "spoken": "A turnaround is a team effort.",
+     "hero": "the camera pulls back from the names to the whole ledger: six entries, the money column on the right",
+     "typed": "A TEAM",
+     "gap_after": 0.45
+    },
+    {
+     "id": 74,
+     "text": "And this one was built on boring work: fewer products, and less cash sitting on the shelves.",
+     "spoken": "And this one was built on boring work: fewer products, and less cash sitting on the shelves.",
+     "hero": "the whole ledger, the money column read top to bottom: red ink, then black: (1,045) ... 132,175",
+     "typed": "THE BOTTOM LINE"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L014_apple_1997 (owner order 15 Dec 2026: no new research). Every number, date, quote, example and source is copied from pipeline/specs/L014_apple_1997.py; nothing was added. Its constants and asserts are copied into films/L021_apple_1997/facts.py and were re-run on 2026-12-19 (all pass). Sources checked by the old spec on 2026-11-25.",
+  "Apple's fiscal year ends in late September; years in the film are fiscal years unless a month is given. Dollar figures are not adjusted for inflation.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [K96] Apple Form 10-K for fiscal 1996 (filed Dec 19, 1996): 10,896 regular employees at Sept 27, 1996.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [K97] Apple Form 10-K for fiscal 1997 (filed Dec 5, 1997): net sales 1995/1996/1997 $11,062M / $9,833M / $7,081M; net loss 1996 $816M, 1997 $1,045M; cash, cash equivalents and short-term investments $1,745M (Sept 27, 1996) -> $1,459M (Sept 26, 1997); NeXT acquired Feb 4, 1997, total price $427M (cash to shareholders $319M, 1.5M shares ~$25M, options ~$16M, cash to NeXT debtholders $56M, closing costs $9M, net liabilities $2M), $375M charged at once as in-process R&D; Q2 1997 net loss $708M (incl. the $375M write-off and a $155M restructuring charge); quarterly results 1996-97; S&P cut senior/subordinated debt to B-/CCC (Oct 1997); \"significant voluntary employee turnover\"; Microsoft agreements Aug 1997 (patent cross-licences; for five years Microsoft makes Office and Internet Explorer for the Mac OS; Internet Explorer the default browser; Microsoft bought $150M of non-voting convertible preferred stock); Aug 6, 1997 new board, all but two directors replaced (new: Campbell, Ellison, Jobs, York); Amelio resigned Jul 9, 1997; agreement to buy Power Computing's Mac OS licence + customer database, ~$110M total ($100M in stock); 8,437 regular employees.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [K98] Apple Form 10-K405 for fiscal 1998 (filed Dec 23, 1998): net sales $5,941M, net income $309M; profit in all four quarters ($47M, $55M, $101M, $106M); \"simplified its product line, moving from approximately 15 separate individual products to three main product families\"; MessagePad (Newton) and eMate discontinued, imaging and display products \"significantly reduced\"; inventory $437M -> $78M, days of supply 31 -> 6; cash flow from lower inventories $359M; cash etc. $2,300M; gross margin 19% -> 25%; iMac introduced Aug 1998, 278,000 iMacs = 33% of Macs shipped in Q4 1998; 6,658 regular employees; restructuring \"began in 1996\"; officers: Fred Anderson (CFO, joined Apr 1996), Tim Cook (worldwide operations, joined Mar 1998 from Compaq), Jon Rubinstein (hardware, joined Feb 1997, ex-NeXT), Avie Tevanian (software, from NeXT).",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [K99] Apple Form 10-K for fiscal 1999 (filed Dec 22, 1999): ~1.8M iMacs sold in fiscal 1999; product lines Power Macintosh (pro), PowerBook (pro portable), iMac (consumer), iBook (\"iMac to Go\", Jul 1999).",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [K01] Apple Form 10-K405 for fiscal 2001: Mac OS X released during 2001.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [K26] Apple Form 10-K for fiscal 2026 (filed Nov 3, 2026; year ended Sept 26, 2026): net sales $478,834M (iPhone $254,098M, Services $123,301M, Mac $37,929M, iPad $27,929M, Wearables/Home/Accessories $35,577M); net income $132,175M; ~167,000 full-time equivalent employees.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [PR96] Apple press release, Dec 20, 1996 (exhibit to 8-K filed Dec 24, 1996): agreement to buy NeXT; Jobs to return; NEXTSTEP elements to become part of Mac OS.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [PR97] Apple press releases Jul 9, 1997 (Amelio resigns) and Sept 16, 1997 (Jobs named interim CEO \"until a new CEO is named\"), exhibits to 8-Ks.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [MS] Microsoft press release, Aug 6, 1997 (non-voting stock, Office for Mac, IE default browser, cross-licence).",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [MAC] Maclean's, Aug 18, 1997 (Canadian Encyclopedia archive): announcement at Macworld Boston \"initially drew boos and jeers\"; Jobs: \"We have to let go of the notion that for Apple to win, Microsoft has to lose.\" (Stratechery's 2013 transcript of the keynote video has \"this notion\"; same meaning.)",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [IMAC] Apple press release May 6, 1998 (via MacTech) and CNN (May 6, 1998): iMac $1,299; Apple press release Aug 19, 1998 (via MacTech): on shelves Saturday, Aug 15, 1998.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [IVE] CNN / Macworld (Jun 27, 2019): Jony Ive joined Apple in 1992, led industrial design; the iMac was his team's first big project.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [CHM] Computer History Museum, \"The Deep History of Your Apps\" (2016): Apple bought NeXT to make NeXTSTEP the basis of Mac OS X; OS X in turn became the basis of the iPhone's operating system.",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [POD] Apple press releases Oct 23, 2001 (iPod) and Jan 9, 2007 (iPhone).",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [D8] The Next Web (Jun 2, 2010): Jobs at the D8 conference: \"We were 90 days from going bankrupt.\" (His recollection 13 years later; not in any filing, so we label it as his memory.)",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): [ISA] Walter Isaacson, \"Steve Jobs\" (2011): Jobs drew a two-by-two grid (consumer/pro x desktop/portable). We present this as the biographer's account; the four product lines themselves are from [K99].",
+  "SOURCE COMMENT OF THE OLD SPEC (verbatim): Left out(not confirmed from a primary or reputable source): Apple's exact share-price moves, the \"fifteen to four\" wording (the filing says ~15 products to three families), how many iMacs went to first-time buyers.",
+  "URL: Apple Form 10-K for fiscal 1996 (employees): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000023.txt",
+  "URL: Apple Form 10-K for fiscal 1997 (1997 results, NeXT, Microsoft deal, debt ratings): https://www.sec.gov/Archives/edgar/data/320193/0001047469-97-006960.txt",
+  "URL: Apple Form 10-K405 for fiscal 1998 (return to profit, product line, inventory, iMac): https://www.sec.gov/Archives/edgar/data/320193/0001047469-98-044981.txt",
+  "URL: Apple Form 10-K for fiscal 1999 (iMac sales, four product lines): https://www.sec.gov/Archives/edgar/data/320193/0000912057-99-010244.txt",
+  "URL: Apple Form 10-K405 for fiscal 2001 (Mac OS X released): https://www.sec.gov/Archives/edgar/data/320193/000091205701544436/a2066171z10-k405.htm",
+  "URL: Apple Form 10-K for fiscal 2026: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+  "URL: Apple press release, Apple to acquire NeXT (Dec 20, 1996; 8-K exhibit): https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000027.txt",
+  "URL: Apple 8-K press releases: Amelio resigns (Jul 9, 1997), Jobs interim CEO (Sept 16, 1997): https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000012.txt and https://www.sec.gov/Archives/edgar/data/320193/0000320193-97-000018.txt",
+  "URL: Microsoft press release (Aug 6, 1997): https://news.microsoft.com/1997/08/06/microsoft-and-apple-affirm-commitment-to-build-next-generation-software-for-macintosh/",
+  "URL: Maclean's, Microsoft rescues Apple (Aug 18, 1997): https://thecanadianencyclopedia.ca/en/article/microsoft-rescues-apple",
+  "URL: Stratechery, Steve Jobs at Macworld Boston in 1997 (transcript): https://stratechery.com/2013/steve-jobs-at-macworld-boston-in-1997/",
+  "URL: Apple press release, Apple unveils iMac (May 6, 1998), via MacTech: https://www.mactech.com/1998/05/06/md1-apples-imac/",
+  "URL: Apple press release, record iMac demand (Aug 19, 1998), via MacTech: https://www.mactech.com/1998/08/20/md1-apple-pr-retailers-experience-record-consumer-demand-for-imac/",
+  "URL: Macworld, Apple design guru Jony Ive to leave Apple (Jun 27, 2019): https://www.macworld.com/article/232955/apple-design-guru-jony-ive-to-leave-apple.html",
+  "URL: Computer History Museum, Steve Jobs and NeXTSTEP: https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/",
+  "URL: Apple press releases: iPod (Oct 23, 2001) https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/ and iPhone (Jan 9, 2007) https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+  "URL: The Next Web, Steve Jobs: We were 90 days from going bankrupt (Jun 2, 2010): https://thenextweb.com/news/steve-jobs-90-days",
+  "URL: Walter Isaacson, Steve Jobs (Simon & Schuster, 2011): the two-by-two product grid",
+  "ARITHMETIC (asserted in facts.py): sales 1995 -> 1997: 1 - 7,081 / 11,062 = 36.0% ('more than a third'). Losses 1996 + 1997: 816 + 1,045 = $1,861M = $1.86B ('nearly one point nine billion'). Cash Sept 1996 -> Sept 1997: 1,745 - 1,459 = $286M. Fiscal 2026 net income $132,175M / 365 = $362M a day; 1,045 / 362.1 = 2.89 days ('under three days'; on screen 2.9). Microsoft $150M / Apple cash $1,459M = 10.3% ('about a tenth'). Staff 1 - 6,658 / 10,896 = 38.9% ('nearly four in ten', on screen -39%); 10,896 ~ 10,900 and 6,658 ~ 6,700. Inventory 437 - 78 = $359M = the cash-flow line 'decrease in inventories' ($359M); 359 / 150 = 2.4x ('more than twice'); 78 / 437 = 17.8% left, a fall of 82% ('more than eighty percent'). iPhone $254,098M / $478,834M = 53.1% ('over half'). Revenue 478,834 / 7,081 = 67.6x ('nearly sixty-eight times', not inflation-adjusted). Runway example (illustrative, old spec): $9,000 / $3,000 a month = 3 months. Jobs's D8 remark (2010) - 1997 = 13 years. iPhone (2007) - fiscal 1998 = 9 years ('nearly a decade away'). NeXT: 319 + 25 + 16 + 56 + 9 + 2 = $427M (headline $400M). Quarters: fiscal 1997 -120 -708 -56 -161 = -1,045; fiscal 1998 47 + 55 + 101 + 106 = 309.",
+  "THE LEDGER (film device, drawn in code, not an Apple document): the right-hand money column holds one bottom line per chapter, net income in $ millions, losses in red ink and parentheses: ch1 FISCAL 1997 (1,045); ch2 JAN-MAR 1997 (708) [Q2 fiscal 1997]; ch3 JUL-SEPT 1997 (161) [Q4 fiscal 1997]; ch4 OCT-DEC 1997 47 [Q1 fiscal 1998]; ch5 FISCAL 1998 309; ch6 FISCAL 2026 132,175. All from [K97] [K98] [K26] (facts.BOTTOM_LINE). The quarter months are approximate calendar months of Apple's fiscal quarters (the old spec labels Q2 1997 'Jan-Mar 1997').",
+  "STORY ORDER (differs from the old video): hook (1997 loss vs 2026 profit, the promise, the tease of the inventory fix) and the hole (sales, losses, Jobs's 90-day memory vs the filings' cash, the junk rating, staff turnover, the ageing OS) in chapter 1; then story time only moves forward: Dec 1996 NeXT -> Feb 1997 -> Jul/Sept 1997 (ch2); Aug 6, 1997 Microsoft (ch3); the cuts 1997-99 (ch4: the fiscal 1998 report, the grid as Isaacson tells it, the 1999 lines, staff 1996-98 told without years in the speech); 1998 the iMac and the inventory fix (ch5); 2001-2026 and the lessons (ch6). Ive's 1992 start and the Power Mac G3's 'late 1997' launch are kept off the spoken text (on screen only) so that story time does not step back.",
+  "QUOTES (only words really written / said, typeset in the film and listed in photos.json recreations): Jobs at D8 (2010, his recollection): 'We were 90 days from going bankrupt.' Apple 10-K fiscal 1997: 'significant voluntary employee turnover'. Apple press release Sept 16, 1997: interim CEO 'until a new CEO is named'. Maclean's Aug 18, 1997: 'initially drew boos and jeers'. Jobs at Macworld Boston, Aug 6, 1997 (via Maclean's): 'We have to let go of the notion that for Apple to win, Microsoft has to lose.' Apple 10-K405 fiscal 1998: 'simplified its product line, moving from approximately 15 separate individual products to three main product families'; imaging and display products 'significantly reduced'; restructuring 'began in 1996'.",
+  "CUT from the old video (kept true, just not used): the NeXT 'drawers' detail of 1.5M shares; gross margin 19% -> 25% (in facts.py; a later stage may show it); Q4 1996's last profit ($25M); the new directors' names (Campbell, Ellison, York); Services $123.3B and the other fiscal 2026 segments (in facts.py); ~167,000 FTE employees vs 8,437; iMac sales of ~1.8M in fiscal 1999; 'standard parts, fewer warehouses' (old script wording; no figure); 'Apple's own filing calls Microsoft an important developer of Mac software'; the closing 'subscribe' line (channel rule: no spoken follow / subscribe).",
+  "PEOPLE: credited by role as the old spec names them (no hero worship): Gil Amelio (CEO; his team bought NeXT, hired Fred Anderson, began the cuts in 1996), Steve Jobs (NeXT founder; adviser, interim CEO from Sept 16, 1997; set the focus), Avie Tevanian (software, from NeXT), Jon Rubinstein (hardware, joined Feb 1997, ex-NeXT), Fred Anderson (CFO, joined Apr 1996), Jony Ive (industrial design, at Apple since 1992), Tim Cook (worldwide operations, joined Mar 1998 from Compaq). What was hard / failed: four losing quarters, a $708M quarter, junk debt, staff leaving, nearly four in ten jobs cut, products killed, sales still shrinking in 1998, the comeback not guaranteed.",
+  "PHOTOS: the Steve Jobs and Tim Cook photos are from later years (2000s-2012 keynotes): every use is tagged LATER PHOTO; the Apple campus photos are later photos of One Infinite Loop. Nothing implies endorsement."
+ ]
+}
