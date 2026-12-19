@@ -2384,5 +2384,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "100_buying_a_share",
+    "video_id": "OPBHfqPjKVU",
+    "url": "https://youtu.be/OPBHfqPjKVU",
+    "title": "What Happens When You Buy a Stock? (Not What You Think)",
+    "uploaded_at": "2026-12-19T23:38:18Z",
+    "publish_at": "2026-12-24T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

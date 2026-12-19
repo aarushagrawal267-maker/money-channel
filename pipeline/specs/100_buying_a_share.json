@@ -1,0 +1,165 @@
+{
+ "id": "100_buying_a_share",
+ "film": true,
+ "format": "short",
+ "title": "What Happens When You Buy a Stock? (Not What You Think)",
+ "description": "What happens when you buy a stock? Your money almost never goes to the company. Your broker app sends the order to an exchange or a market maker, a seller is matched almost instantly, and one business day later (T+1, the US rule since May 28, 2024; it used to be T+2) a clearinghouse swaps the cash and the shares. The company only got money when it first sold those shares.\n\nWhat you own is a tiny slice of a real business: one Apple share is about 1 in 14.5 billion (14,532,182,000 shares outstanding as of Oct 23, 2026), about 0.0000000069% of the company. Apple is used only as a size example, not a recommendation.\n\nSources: SEC press release 2024-62 on the T+1 settlement cycle (compliance date May 28, 2024), https://www.sec.gov/newsroom/press-releases/2024-62; Apple Inc. Form 10-K for fiscal 2026 (year ended Sept 26, 2026; shares outstanding as of Oct 23, 2026), via SEC EDGAR, https://www.sec.gov/edgar. The pipes, capsules and the rack of lights are drawings of the process, not real equipment.\n\nFor education only. Not financial advice and not a recommendation to buy or sell any stock.\n\n#stockmarket #investing #howstockswork #financialliteracy #personalfinance",
+ "tags": [
+  "how the stock market works",
+  "what happens when you buy a stock",
+  "buying a share",
+  "stock settlement",
+  "T+1",
+  "market maker",
+  "stock exchange",
+  "clearinghouse",
+  "broker",
+  "investing basics",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Qué pasa cuando compras una acción? (No es lo que crees)",
+   "summary": "Cuando compras una acción, tu dinero casi nunca va a la empresa: va a otro inversor que vende. Tu bróker envía la orden a una bolsa o a un creador de mercado, y en EE. UU. la operación se liquida un día hábil después (T+1, desde el 28 de mayo de 2024)."
+  },
+  "pt": {
+   "title": "O que acontece quando você compra uma ação?",
+   "summary": "Quando você compra uma ação, seu dinheiro quase nunca vai para a empresa: vai para outro investidor que está vendendo. A corretora envia a ordem a uma bolsa ou a um formador de mercado, e nos EUA a liquidação ocorre um dia útil depois (T+1, desde 28 de maio de 2024)."
+  },
+  "hi": {
+   "title": "शेयर खरीदने पर असल में क्या होता है?",
+   "summary": "जब आप शेयर खरीदते हैं, तो आपका पैसा लगभग कभी कंपनी को नहीं जाता, बल्कि बेचने वाले दूसरे निवेशक को जाता है। आपका ब्रोकर ऑर्डर एक्सचेंज या मार्केट मेकर को भेजता है, और अमेरिका में सेटलमेंट एक कारोबारी दिन बाद होता है (T+1, 28 मई 2024 से)।"
+  },
+  "id": {
+   "title": "Apa yang Terjadi Saat Kamu Membeli Saham?",
+   "summary": "Saat kamu membeli saham, uangmu hampir tidak pernah masuk ke perusahaan, melainkan ke investor lain yang menjual. Broker mengirim order ke bursa atau market maker, dan di AS penyelesaiannya satu hari kerja kemudian (T+1, sejak 28 Mei 2024)."
+  },
+  "de": {
+   "title": "Was passiert, wenn du eine Aktie kaufst?",
+   "summary": "Wenn du eine Aktie kaufst, geht dein Geld fast nie an das Unternehmen, sondern an einen anderen Anleger, der verkauft. Dein Broker leitet die Order an eine Börse oder einen Market Maker, und in den USA wird ein Geschäftstag später abgewickelt (T+1, seit 28. Mai 2024)."
+  },
+  "fr": {
+   "title": "Que se passe-t-il quand on achète une action ?",
+   "summary": "Quand vous achetez une action, votre argent ne va presque jamais à l'entreprise, mais à un autre investisseur qui vend. Votre courtier envoie l'ordre à une bourse ou à un teneur de marché, et aux États-Unis le règlement a lieu un jour ouvré plus tard (T+1, depuis le 28 mai 2024)."
+  }
+ },
+ "thumbnail": {
+  "big": "WHO GETS YOUR MONEY?",
+  "line": "Not the company",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/nyse_traders_gotfryd.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "When you buy a share, your money almost never goes to the company.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It goes to another investor, who's selling.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The company only got money when it first sold those shares.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your app is a broker.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It sends your order to an exchange,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "or to a market maker, a firm that trades all day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A seller is matched almost instantly.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it isn't final yet.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "US trades settle one business day later. That's T plus one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rule since May twenty twenty-four. It used to be two days.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On settlement day, a clearinghouse swaps the cash and the shares.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The seller gets your money. You get the share.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what do you own? A tiny slice of a real business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One Apple share is about one in fourteen and a half billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every buy has a seller.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_traders_gotfryd.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apple_store_fifth_avenue.jpg"
+   }
+  }
+ ]
+}

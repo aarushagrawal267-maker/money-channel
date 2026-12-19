@@ -522,7 +522,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "100_buying_a_share"
   },
   {
    "old_id": "014_minimum_payment_trap_us",

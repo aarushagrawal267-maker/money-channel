@@ -1,0 +1,43 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Trading floor of the New York Stock Exchange (Bernard Gotfryd, Library of Congress; illustrates 'an exchange')",
+   "kind": "photo",
+   "file": "P01_nyse_traders_gotfryd.jpg",
+   "asset": "nyse_traders_gotfryd",
+   "credit": "libraryofcongress",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6309041/stock-exchange-bernard-gotfryd-1924-2016",
+   "license_ok": true,
+   "crop": [
+    0.03,
+    0.045,
+    0.97,
+    0.955
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Apple store on Fifth Avenue, New York (illustrates Apple, the business; a size example only)",
+   "kind": "photo",
+   "file": "P02_apple_store_fifth_avenue.jpg",
+   "asset": "apple_store_fifth_avenue",
+   "credit": "jardenberg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/50899567@N00/308520693",
+   "license_ok": true
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "Pipes, glass tubes, capsules (cash $, BUY order, SELL order, SHARE), valves, the lockout tag, the gauge, the match chamber and holding tank, the clearinghouse valve and the enamel plates: drawn props showing the process, not real equipment.",
+  "The phone: a generic order screen drawn in code (no app or brand).",
+  "The rack of blinking lights labelled MARKET MAKER: a drawn stand-in for a trading firm, not a real firm's equipment.",
+  "The gauge's one full sweep stands for 'one business day'; it carries no time scale or figures.",
+  "The gold hairline on the Apple store photo marks one share's slice and is labelled NOT TO SCALE (the true slice, 1/14,532,182,000 of the width, would be invisible)."
+ ]
+}

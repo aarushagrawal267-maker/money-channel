@@ -1,0 +1,206 @@
+{
+ "title": "What Happens When You Buy a Stock? (Not What You Think)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "When you buy a share, your money almost never goes to the company.",
+     "spoken": "When you buy a share, your money almost never goes to the company.",
+     "hero": "frame 0: a dark board-formed concrete wall in a utility basement; YOU TAP BUY, then WHO GETS YOUR MONEY? sprayed huge in stencil; below it a pneumatic glass tube runs from a phone (BUY) to a junction: the branch up to THE COMPANY has a red handwheel shut and a red tag ALMOST NEVER; a green cash capsule waits at the junction; the main line runs on to a '?' outlet",
+     "typed": "YOU TAP BUY · WHO GETS YOUR MONEY? · BUY · THE COMPANY · ALMOST NEVER · ?",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "It goes to another investor, who's selling.",
+     "spoken": "It goes to another investor, who's selling.",
+     "hero": "the cash capsule shoots along the tube past the shut branch into the outlet on the right; the '?' becomes an enamel plate ANOTHER INVESTOR with a tag WHO'S SELLING",
+     "typed": "ANOTHER INVESTOR · SELLING",
+     "gap_after": 0.2
+    },
+    {
+     "id": 3,
+     "text": "The company only got money when it first sold those shares.",
+     "spoken": "The company only got money when it first sold those shares.",
+     "hero": "push in on THE COMPANY branch: a faint green trace climbs into the company and a stencil note appears: PAID WHEN IT FIRST SOLD THE SHARES; the red wheel stays shut",
+     "typed": "PAID WHEN IT FIRST SOLD THE SHARES",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_route",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Your app is a broker.",
+     "spoken": "Your app is a broker.",
+     "hero": "whip right along the main pipe to a big phone bolted to the wall: an orange BUY button, an orange pipe marker band YOUR APP = A BROKER",
+     "typed": "BUY · YOUR APP = A BROKER",
+     "gap_after": 0.15
+    },
+    {
+     "id": 5,
+     "text": "It sends your order to an exchange,",
+     "spoken": "It sends your order to an exchange,",
+     "hero": "an orange BUY ORDER capsule drops out of the phone into a glass tube, down to a diverter valve, and left to a steel-framed photo of an exchange floor with the plate AN EXCHANGE",
+     "typed": "BUY ORDER · AN EXCHANGE",
+     "gap_after": 0.1
+    },
+    {
+     "id": 6,
+     "text": "or to a market maker, a firm that trades all day.",
+     "spoken": "or to a market maker, a firm that trades all day.",
+     "hero": "the diverter flips right (OR): a second branch lights up to a rack of blinking lights with the plate MARKET MAKER and the line A FIRM TRADING ALL DAY",
+     "typed": "OR · MARKET MAKER · A FIRM TRADING ALL DAY",
+     "gap_after": 0.15
+    },
+    {
+     "id": 7,
+     "text": "A seller is matched almost instantly.",
+     "spoken": "A seller is matched almost instantly.",
+     "hero": "the merged line drops the orange BUY capsule into a glass match chamber; a blue SELL capsule slides in from A SELLER on the right and locks onto it; MATCHED sprays on in green under the chamber, ALMOST INSTANTLY",
+     "typed": "BUY · SELL · A SELLER · MATCHED · ALMOST INSTANTLY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_settle",
+   "lines": [
+    {
+     "id": 8,
+     "text": "But it isn't final yet.",
+     "spoken": "But it isn't final yet.",
+     "hero": "tilt down the tube: the locked pair drops into a glass holding tank; hazard tape and a red stencil NOT FINAL YET",
+     "typed": "NOT FINAL YET",
+     "gap_after": 0.15
+    },
+    {
+     "id": 9,
+     "text": "US trades settle one business day later. That's T+1.",
+     "spoken": "US trades settle one business day later. That's T plus one.",
+     "hero": "a big round gauge above the tank, its needle sweeping once round the dial (one day); US SETTLEMENT; T+1 sprayed huge in gold on 'T plus one'; 1 BUSINESS DAY AFTER THE TRADE",
+     "typed": "US SETTLEMENT · T+1 · 1 BUSINESS DAY AFTER THE TRADE",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "The rule since May 2024. It used to be two days.",
+     "spoken": "The rule since May twenty twenty-four. It used to be two days.",
+     "hero": "an inspection plate riveted under the gauge: US RULE SINCE MAY 28, 2024 · SEC PRESS RELEASE 2024-62; beside it an old faded stencil T+2, struck through in red on 'two days': BEFORE: TWO DAYS",
+     "typed": "SINCE MAY 28, 2024 · SEC PRESS RELEASE 2024-62 · T+2 · BEFORE: TWO DAYS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "On settlement day, a clearinghouse swaps the cash and the shares.",
+     "spoken": "On settlement day, a clearinghouse swaps the cash and the shares.",
+     "hero": "whip left along the outlet pipe to a big valve body stencilled CLEARINGHOUSE between two lines: a green cash capsule waits on YOUR side, a gold share capsule on the SELLER's side; on 'swaps' the handwheel spins and both capsules enter the valve",
+     "typed": "SETTLEMENT DAY · CLEARINGHOUSE · YOU · SELLER · $ · 1 SHARE",
+     "gap_after": 0.15
+    },
+    {
+     "id": 12,
+     "text": "The seller gets your money. You get the share.",
+     "spoken": "The seller gets your money. You get the share.",
+     "hero": "the green $ capsule comes out on the SELLER side on 'seller gets' (CASH TO SELLER); the gold SHARE capsule comes out on YOUR side on 'You get' (SHARE TO YOU)",
+     "typed": "CASH TO SELLER · SHARE TO YOU",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_slice",
+   "lines": [
+    {
+     "id": 13,
+     "text": "So what do you own? A tiny slice of a real business.",
+     "spoken": "So what do you own? A tiny slice of a real business.",
+     "hero": "tilt down with the share capsule: it drops into a steel frame holding a photo of an Apple store; YOU OWN A SLICE · OF A REAL COMPANY; one hairline sliver of the photo lights up in gold",
+     "typed": "YOU OWN A SLICE · OF A REAL COMPANY",
+     "gap_after": 0.15
+    },
+    {
+     "id": 14,
+     "text": "One Apple share is about one in 14.5 billion.",
+     "spoken": "One Apple share is about one in fourteen and a half billion.",
+     "hero": "1 APPLE SHARE lands whole on 'Apple', OF 14,532,182,000 lands whole on 'fourteen'; small print: APPLE SHARES OUTSTANDING, OCT 23, 2026 · SOURCE: APPLE FORM 10-K, FISCAL 2026; 1 SHARE = 0.0000000069% OF APPLE on 'billion'; A SIZE EXAMPLE, NOT A RECOMMENDATION",
+     "typed": "1 APPLE SHARE · OF 14,532,182,000 · APPLE SHARES OUTSTANDING, OCT 23, 2026 · SOURCE: APPLE FORM 10-K, FISCAL 2026 · 1 SHARE = 0.0000000069% OF APPLE · A SIZE EXAMPLE, NOT A RECOMMENDATION",
+     "gap_after": 0.2
+    },
+    {
+     "id": 15,
+     "text": "Every buy has a seller.",
+     "spoken": "Every buy has a seller.",
+     "hero": "the camera cranes up the whole wall of plumbing, every line flowing, and lands back on the opening frame (the Short loops into line 1)",
+     "typed": "(the opening frame again)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    2,
+    15
+   ],
+   "fact": "When you buy a share, your money almost never goes to the company: it goes to another investor who is selling (every buy has a seller)",
+   "source": "Old spec pipeline/specs/016_buying_a_share.py (fact-checked Nov 2026; not researched again): scenes 1-2 'When you buy a share, your money almost never goes to the company.' / 'It goes to another investor who's selling.'; cta 'Every buy has a seller.'",
+   "check": "wording only (no figure); the shut COMPANY branch carries the old spec's own hedge ALMOST NEVER"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "The company only got money when it first sold those shares",
+   "source": "Old spec pipeline/specs/016_buying_a_share.py (not researched again): scene 2 'The company only got money when it first sold those shares.'",
+   "check": "wording only; on screen 'PAID WHEN IT FIRST SOLD THE SHARES'"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fact": "Your app is a broker; it sends the order to an exchange or to a market maker (a firm that trades all day); a seller is matched almost instantly",
+   "source": "Old spec pipeline/specs/016_buying_a_share.py (not researched again): scene 3 'Your app is a broker. It sends the order to an exchange, or to a market maker, a firm that trades all day. A seller is matched almost instantly.'",
+   "check": "wording only; the exchange photo (NYSE floor, Bernard Gotfryd, CC0) and the drawn rack of lights are illustrations, labelled AN EXCHANGE / A MARKET MAKER"
+  },
+  {
+   "lines": [
+    8,
+    9,
+    10
+   ],
+   "fact": "US trades settle one business day later (T+1), the rule since May 28, 2024; it used to be two days (T+2)",
+   "source": "Old spec pipeline/specs/016_buying_a_share.py (not researched again): 'SEC press release 2024-62 (May 2024): US standard settlement cycle shortened from T+2 to T+1, compliance date May 28, 2024. https://www.sec.gov/newsroom/press-releases/2024-62'",
+   "check": "facts.py: assert SETTLE_DAYS_NOW == 1 and SETTLE_DAYS_BEFORE == 2 (old assert); T1_TXT == 'T+1', T2_TXT == 'T+2', T1_START_TXT == 'MAY 28, 2024', SEC_TXT == 'SEC PRESS RELEASE 2024-62'. The gauge needle's one sweep is a drawing of 'one day', not a time scale"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "On settlement day a clearinghouse swaps the cash and the shares: the seller gets your money, you get the share",
+   "source": "Old spec pipeline/specs/016_buying_a_share.py (not researched again): scene 5 'On settlement day, a clearinghouse swaps the cash and shares. The seller gets your money. You get the share.'",
+   "check": "wording only; capsules and valve are drawn props"
+  },
+  {
+   "lines": [
+    13,
+    14
+   ],
+   "fact": "You own a tiny slice of a real business: one Apple share is about one in fourteen and a half billion (14,532,182,000 shares outstanding as of Oct 23, 2026); one share = 0.0000000069% of Apple",
+   "source": "Old spec pipeline/specs/016_buying_a_share.py (not researched again): 'Apple Inc. Form 10-K for fiscal year ended Sept 26, 2026, cover page: \"14,532,182,000 shares of common stock were issued and outstanding as of October 23, 2026.\"'; slice_pct = 100 / AAPL_SHARES (old spec). Apple is used only as a size example, not a recommendation (old spec description)",
+   "check": "facts.py: assert 14.25e9 <= AAPL_SHARES < 14.75e9 and slice_pct < 1e-8 (old asserts); round to nearest half billion == 14.5; AAPL_TXT == '14,532,182,000'; SLICE_TXT == '0.0000000069%' (100 / 14,532,182,000 = 6.88e-9 %)"
+  }
+ ],
+ "voice_notes": [
+  "'US' is read as U.S. by Chatterbox (checked in earlier films). Numbers are words in 'spoken'. 'T plus one' is spoken; the screen shows T+1. No other acronym is spoken (SEC appears only on screen)."
+ ]
+}
