@@ -544,7 +544,8 @@
    "pillar": "case_study",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "095_kodak"
   },
   {
    "old_id": "059_gyms_business",

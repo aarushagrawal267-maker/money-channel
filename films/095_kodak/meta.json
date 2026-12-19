@@ -1,0 +1,68 @@
+{
+ "id": "095_kodak",
+ "format": "short",
+ "pillar": "case_study",
+ "speed": 1.0,
+ "remake_of": "042_kodak",
+ "currency": "usd",
+ "title": "Kodak Invented the Digital Camera. Then It Lost to It",
+ "description": "Kodak built a digital camera in 1975, when engineer Steven Sasson made a prototype that took 23 seconds to save one black-and-white photo. It never went into production, and film kept paying the bills: Kodak's sales were almost $16 billion in 1996. Kodak did go digital and was America's No. 1 digital camera seller in 2005, but its gross margin fell from about 48% (1996) to 15% (2011). Kodak filed for Chapter 11 on January 19, 2012, and three weeks later (February 9, 2012) said it would stop making digital cameras. It emerged from bankruptcy in September 2013 as a smaller company focused on printing and imaging for business. The lesson: don't let today's profits decide whether you build tomorrow's business.\n\nCompany-wide figures; 1996 includes businesses Kodak later sold (e.g. the Health Group, 2007).\n\nSources: IEEE Spectrum, 'The First Digital Camera' (Apr 6, 2022); Eastman Kodak Form 10-K for 1996 (sales $15,968M, cost of goods sold $8,326M; gross margin computed); Associated Press via NBC News (Feb 9, 2006), citing IDC (24.9% US share in 2005); Eastman Kodak Form 10-K for 2011 (sales $6,022M, gross profit margin 15%, Chapter 11 filing and Feb 9, 2012 phase-out of digital cameras); Kodak 8-K (Sept 3, 2013) on emerging from Chapter 11.\n\nFor education only. Not financial advice.\n\n#kodak #business #casestudy #innovation #photography",
+ "tags": [
+  "kodak",
+  "kodak digital camera",
+  "why kodak failed",
+  "kodak bankruptcy",
+  "steve sasson",
+  "business case study",
+  "business lessons",
+  "disruption",
+  "innovator's dilemma"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Kodak inventó la cámara digital. Y luego perdió",
+   "summary": "Kodak construyó una cámara digital en 1975, pero la película fotográfica seguía pagando las cuentas. En 2012 se declaró en quiebra (Capítulo 11). Por qué los beneficios de hoy pueden frenar el futuro."
+  },
+  "pt": {
+   "title": "A Kodak inventou a câmera digital. E depois perdeu",
+   "summary": "A Kodak construiu uma câmera digital em 1975, mas o filme ainda pagava as contas. Em 2012 entrou com pedido de recuperação judicial (Chapter 11). Por que o lucro de hoje pode travar o futuro."
+  },
+  "hi": {
+   "title": "Kodak ने डिजिटल कैमरा बनाया, फिर उसी से हार गया",
+   "summary": "Kodak ने 1975 में डिजिटल कैमरा बना लिया था, पर कमाई फ़िल्म से हो रही थी। 2012 में कंपनी ने दिवालियापन (Chapter 11) के लिए आवेदन किया। आज का मुनाफ़ा कल के बिज़नेस को कैसे रोक सकता है।"
+  },
+  "id": {
+   "title": "Kodak Menemukan Kamera Digital, Lalu Kalah Olehnya",
+   "summary": "Kodak membuat kamera digital pada 1975, tetapi film masih menjadi sumber uang. Pada 2012 Kodak mengajukan kebangkrutan (Chapter 11). Mengapa laba hari ini bisa menghambat masa depan."
+  },
+  "de": {
+   "title": "Kodak erfand die Digitalkamera – und verlor gegen sie",
+   "summary": "Kodak baute 1975 eine Digitalkamera, doch das Geld kam vom Film. 2012 meldete Kodak Insolvenz nach Chapter 11 an. Warum die Gewinne von heute das Geschäft von morgen bremsen können."
+  },
+  "fr": {
+   "title": "Kodak a inventé l'appareil numérique, puis a perdu",
+   "summary": "Kodak a construit un appareil photo numérique en 1975, mais la pellicule payait les factures. En 2012, Kodak s'est placé sous la protection du Chapter 11. Pourquoi les profits d'aujourd'hui peuvent freiner l'avenir."
+  }
+ },
+ "sources": [
+  "IEEE Spectrum, 'The First Digital Camera' (Joanna Goodrich, The Institute, Apr 6, 2022): Steven Sasson's 1975 prototype in Rochester; 100 x 100 pixels, black and white; 3.6 kg, about the size of a toaster; 23 seconds to record an image to tape; never went into production",
+  "Eastman Kodak Form 10-K for 1996 (SEC EDGAR, filed Mar 14, 1997): sales $15,968M, cost of goods sold $8,326M (gross margin computed: 47.9%), net earnings $1,288M",
+  "Associated Press via NBC News (Feb 9, 2006), citing IDC: Kodak No. 1 in US digital cameras in 2005 with a 24.9% share",
+  "Eastman Kodak Form 10-K for 2011 (SEC EDGAR, filed Feb 29, 2012): net sales $6,022M; gross profit margin 15%; Chapter 11 petitions filed Jan 19, 2012; Feb 9, 2012 plan to phase out dedicated capture devices including digital cameras",
+  "Kodak 8-K, Ex. 99.1 (Sept 3, 2013): emerged from Chapter 11"
+ ],
+ "thumbnail": {
+  "big": "No. 1",
+  "line": "Then bankrupt anyway",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/kodak_tower_rochester_tall.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  }
+ },
+ "thumb_t": 4.3,
+ "thumb_cut": 0.68
+}

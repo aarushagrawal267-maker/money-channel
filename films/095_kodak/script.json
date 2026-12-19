@@ -1,0 +1,216 @@
+{
+ "title": "Kodak Invented the Digital Camera. Then It Lost to It",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1975, Kodak built a digital camera. Why did Kodak lose?",
+     "spoken": "In nineteen seventy-five, Kodak built a digital camera. Why did Kodak lose?",
+     "hero": "frame 0: a darkroom wall under a red safelight; the Kodak Tower print hangs on a peg, the question in huge type, and the payoff already on screen: 1975 INVENTED IT -> 2012 CHAPTER 11; a red grease-pencil ring lands round 2012 on 'lose'",
+     "typed": "HOW DID KODAK · LOSE TO ITS OWN · INVENTION? · 1975 · INVENTED IT · 2012 · CHAPTER 11 · PHOTO: KODAK TOWER, ROCHESTER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_prototype",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Engineer Steve Sasson's prototype was the size of a toaster.",
+     "spoken": "Engineer Steve Sasson's prototype was the size of a toaster.",
+     "hero": "whip down-right past the hanging film strip (its 1975 frame lights up) to the 1975 cluster: the name, then a toaster drawn in line art as a size comparison; 3.6 KG lands on 'toaster'",
+     "typed": "1975 · KODAK · ROCHESTER · STEVEN SASSON · KODAK ENGINEER · 3.6 KG · ≈ 8 LB · THE PROTOTYPE'S SIZE · ILLUSTRATION",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "It took 23 seconds to save one black-and-white photo.",
+     "spoken": "It took twenty-three seconds to save one black-and-white photo.",
+     "hero": "down to a 100 x 100 pixel picture that writes on row by row while SAVING TO TAPE fills (a clock ticks); 23 SECONDS lands on 'twenty-three'; the camera pushes into the picture so its pixels show",
+     "typed": "100 × 100 · PIXELS · BLACK AND WHITE · ILLUSTRATION · SAVING TO TAPE · 23 SECONDS · IEEE SPECTRUM, APR 6, 2022",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "It never went into production.",
+     "spoken": "It never went into production.",
+     "hero": "back out: a red PROTOTYPE ONLY stamp slams onto the toaster",
+     "typed": "PROTOTYPE ONLY (stamp)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_film",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Film still paid the bills.",
+     "spoken": "Film still paid the bills.",
+     "hero": "across the strip, down-left: FILM: THE CASH MACHINE, and the 'Kodak film sold here' shop print drops onto its drying line",
+     "typed": "FILM: THE CASH MACHINE · PHOTO: A SHOP SIGN, 'KODAK FILM SOLD HERE'",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "By 1996, Kodak's sales hit almost $16 billion.",
+     "spoken": "By nineteen ninety-six, Kodak's sales hit almost sixteen billion dollars.",
+     "hero": "down to the 1996 statement (typeset recreation); the highlighter marks the Sales row on 'sales'; $15.97B lands on 'sixteen'",
+     "typed": "1996 · (page) EASTMAN KODAK COMPANY · Consolidated Statement of Earnings, 1996 · ($ millions) · Sales 15,968 · Cost of goods sold 8,326 · Net earnings 1,288 · PAGE TYPESET FOR THIS FILM · FIGURES FROM KODAK'S 1996 FORM 10-K · $15.97B · SALES IN 1996 · ALL OF KODAK",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_digital",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Now the twist: Kodak did go digital.",
+     "spoken": "Now the twist: Kodak did go digital.",
+     "hero": "back to the spine: the film strip ends and turns into a column of pixels that loads downward (yellow leading edge)",
+     "typed": "THE TWIST · FILM · DIGITAL",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "By 2005, it was America's number one digital camera seller.",
+     "spoken": "By two thousand five, it was America's number one digital camera seller.",
+     "hero": "down-right to 2005: the EasyShare print on its line; NO. 1 lands on 'one' and a yellow grease-pencil ring goes round it; a share bar fills to 24.9%",
+     "typed": "2005 · PHOTO: A KODAK EASYSHARE DIGITAL CAMERA · NO. 1 · US DIGITAL CAMERAS · 2005 · 24.9% OF THE US MARKET · IDC VIA AP, FEB 9, 2006",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "The catch: Kodak's gross margin fell from 48% to 15%.",
+     "spoken": "The catch: Kodak's gross margin fell from forty-eight percent to fifteen.",
+     "hero": "down-left: two bars to scale, 1996 at 48% (yellow) and 2011 at 15% (red), each figure landing on its word",
+     "typed": "THE CATCH · GROSS MARGIN · ALL OF KODAK · 1996 · 2011 · 48% · 15% · KODAK 10-Ks · 1996 (COMPUTED) AND 2011 · ALL OF KODAK",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_end",
+   "lines": [
+    {
+     "id": 10,
+     "text": "In January 2012, Kodak filed for bankruptcy.",
+     "spoken": "In January twenty twelve, Kodak filed for bankruptcy.",
+     "hero": "down-right to 2012: the Kodak Tower at dusk; a red CHAPTER 11 stamp slams on 'bankruptcy' and the print dims; sales 1996 vs 2011 as bars to scale; a red slash cuts the pixel spine at 2012",
+     "typed": "2012 · JAN 19, 2012 · CHAPTER 11 (stamp) · PHOTO: KODAK TOWER, ROCHESTER · SALES · 1996 $15.97B · 2011 $6.02B",
+     "gap_after": 0.3
+    },
+    {
+     "id": 11,
+     "text": "Three weeks later, it said it would stop making digital cameras.",
+     "spoken": "Three weeks later, it said it would stop making digital cameras.",
+     "hero": "a typeset page of the 2011 10-K sentence (recreation); the highlighter swipes 'including digital cameras'",
+     "typed": "FEB 9, 2012 · 21 DAYS AFTER THE FILING · (document) EASTMAN KODAK COMPANY · FORM 10-K FOR 2011 · PAGE TYPESET FOR THIS FILM · KODAK'S WORDS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: don't let today's profits decide tomorrow's business.",
+     "spoken": "The lesson: don't let today's profits decide tomorrow's business.",
+     "hero": "down-left to the lesson, three lines landing on the voice",
+     "typed": "THE LESSON · BUILD THE NEW · WHILE THE OLD · STILL PAYS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 13,
+     "text": "Inventing the future is not enough. Ask Kodak.",
+     "spoken": "Inventing the future is not enough. Ask Kodak.",
+     "hero": "pull back over the digital years (2005 to the lesson) while the pixels below the 2012 cut fall away; on 'Ask Kodak' the film rewinds: the camera whips back up the whole strip to the opening frame, which holds (the Short loops into line 1)",
+     "typed": "(the opening frame again)",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fact": "1975: Kodak engineer Steven Sasson built a digital camera prototype in Rochester; first photo December 1975; 100 x 100 pixels, black and white; 3.6 kg (about 8 lb), about the size of a toaster; 23 seconds to record one image to the tape; it never went into production; US patent 1978 (patent not used in the film)",
+   "source": "IEEE Spectrum, 'The First Digital Camera' history piece (Joanna Goodrich, The Institute, Apr 6, 2022): \"It only took 50 milliseconds to capture the image, but it took 23 seconds to record it to the tape\"; executives saw no market, so it never went into production (old spec pipeline/specs/042_kodak.py; not researched again)",
+   "check": "facts.py: PROTO_PIXELS == 10_000 ('100 × 100 PIXELS'); round(3.6 * 2.20462) == 8 ('≈ 8 LB'); SAVE_SECONDS == 23"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "fact": "Kodak sales 1996: $15,968 million ('almost sixteen billion dollars', shown $15.97B); company-wide, including businesses later sold (e.g. the Health Group, 2007)",
+   "source": "Eastman Kodak Form 10-K for 1996 (SEC EDGAR, filed Mar 14, 1997), consolidated statement of earnings ($ millions): Sales 15,968; Cost of goods sold 8,326; net earnings 1,288 (old spec)",
+   "check": "15.9e9 < 15_968e6 < 16e9; f'${15_968e6/1e9:.2f}B' == '$15.97B'; the recreated statement shows only these three rows"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "Gross margin 1996: about 48% (computed); 2011: 15% (as reported); company-wide",
+   "source": "1996: computed from the 1996 Form 10-K, (15,968 - 8,326) / 15,968 = 47.86% -> 48%. 2011: Eastman Kodak Form 10-K for 2011 (SEC EDGAR, filed Feb 29, 2012): 'Gross profit margin 15%' (old spec)",
+   "check": "round((15_968 - 8_326) / 15_968 * 100) == 48; GROSS_MARGIN_2011 == 15"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "2005: Kodak was No. 1 in the US digital-camera market (second straight year), 24.9% share (up from 21% in 2004)",
+   "source": "Associated Press via NBC News (Feb 9, 2006), citing IDC; Kodak's 10-K for 2005: 'digital revenues ... exceeded traditional revenues' in 2005 (old spec; the digital-vs-film revenue fact is not used in the film)",
+   "check": "TOP_SELLER_YEAR == 2005 and US_SHARE_2005 == 24.9 ('24.9%')"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "Kodak filed Chapter 11 petitions on January 19, 2012; 2011 net sales $6,022 million (shown $6.02B next to 1996's $15.97B)",
+   "source": "Eastman Kodak Form 10-K for 2011 (SEC EDGAR, filed Feb 29, 2012): total net sales 2011 $6,022 million; Chapter 11 petitions filed 'On January 19, 2012' (old spec)",
+   "check": "(CH11_YEAR, CH11_MONTH) == (2012, 1); round(6_022e6 / 1e9) == 6; f'${6_022e6/1e9:.2f}B' == '$6.02B'; bars drawn to scale (6,022 / 15,968 = 37.7%)"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "fact": "February 9, 2012 (21 days after the Chapter 11 filing, 'three weeks later'): Kodak announced it would phase out its dedicated capture devices business, including digital cameras, in the first half of 2012",
+   "source": "Eastman Kodak Form 10-K for 2011: \"As announced on February 9, 2012, the Company plans to phase out its dedicated capture devices business, including digital cameras, pocket video cameras, and digital picture frames in the first half of 2012.\" (old spec). The film shows this sentence on a page typeset for the film (photos.json recreations).",
+   "check": "(31 - 19) + 9 == 21 days == three weeks"
+  },
+  {
+   "lines": [],
+   "fact": "Kodak emerged from Chapter 11 on Sept 3, 2013 (description only, not in the film)",
+   "source": "Kodak 8-K, Ex. 99.1 (Sept 3, 2013) / 10-Q (old spec)",
+   "check": "EMERGED_YEAR == 2013"
+  },
+  {
+   "lines": [
+    1,
+    13
+   ],
+   "fact": "1975 -> 2012: 37 years from the prototype to Chapter 11 (the hook shows 1975 and 2012)",
+   "source": "computed from the two dated facts above",
+   "check": "CH11_YEAR - PROTO_YEAR == 37"
+  },
+  {
+   "lines": [
+    5,
+    12
+   ],
+   "fact": "'Film still paid the bills' and the lesson ('don't let today's profits decide tomorrow's business') are the old spec's own framing and lesson, not new facts; no claim about executives' motives beyond 'it never went into production'",
+   "source": "old spec 042_kodak scenes 3 and 10 and its description",
+   "check": "no number"
+  }
+ ]
+}
