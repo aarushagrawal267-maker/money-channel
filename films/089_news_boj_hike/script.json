@@ -1,0 +1,191 @@
+{
+ "title": "Japan Raises Rates to a 31-Year High: Why It Matters",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Japan just raised interest rates to a 31-year high.",
+     "spoken": "Japan just raised interest rates to a thirty-one-year high.",
+     "hero": "frame 0: the question in huge type, the Bank of Japan at night, 1.5% in crimson already landed; a crimson ring lands on HIGHEST SINCE 1995 on 'high'",
+     "typed": "WHY IS JAPAN RAISING RATES? · JAPAN'S POLICY RATE · 1.5% · HIGHEST SINCE 1995 · BANK OF JAPAN, DEC 18, 2026 · MONEY NEWS (tag)",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T02_decision",
+   "lines": [
+    {
+     "id": 2,
+     "text": "On December 18, the Bank of Japan added a quarter point.",
+     "spoken": "On December eighteenth, the Bank of Japan added a quarter point.",
+     "hero": "push into the photo: a HEAD OFFICE · TOKYO name bar, a DEC 18 tag on 'December', +0.25 POINT slams beside the number on 'quarter'",
+     "typed": "HEAD OFFICE · TOKYO · DEC 18 · +0.25 POINT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Its rate is now 1.5%.",
+     "spoken": "Its rate is now one and a half percent.",
+     "hero": "whip down to the top of the staircase of rates: the last step rises from 1.25 to 1.5 and 1.5% lands on 'half'",
+     "typed": "1.5% · DEC 2026 · EFFECTIVE DEC 21 · UNCOLLATERALIZED OVERNIGHT CALL RATE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "Seven voted yes. Two wanted to wait.",
+     "spoken": "Seven voted yes. Two wanted to wait.",
+     "hero": "up to the board table: nine seats, seven light crimson on 'Seven', two stay hollow on 'wait' (ASADA, SATO); 7-2 lands",
+     "typed": "THE VOTE · 7-2 · YES · WAIT · ASADA · SATO · NINE BOARD MEMBERS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_steps",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Until March 2024, Japan's rate was below zero.",
+     "spoken": "Until March twenty twenty-four, Japan's rate was below zero.",
+     "hero": "down and left to the foot of the staircase: the long column that hangs below the zero line lights up; -0.1% and BELOW ZERO land on 'zero'",
+     "typed": "BELOW ZERO · -0.1% · 2016 - MAR 2024 · 0% (axis) · MAR 2024 · JUL 2024 · JAN 2025 · DEC 2025 (step dates)",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Its third hike this year: June, September, December.",
+     "spoken": "Its third hike this year: June, September, December.",
+     "hero": "the camera climbs the stairs; the three 2026 steps flash crimson on 'June', 'September', 'December'; a bracket 3 HIKES IN 2026",
+     "typed": "JUN 2026 · SEP 2026 · DEC 2026 · 1% · 1.25% · 1.5% · 3 HIKES IN 2026",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_why",
+   "lines": [
+    {
+     "id": 7,
+     "text": "So why raise now? To keep prices in check.",
+     "spoken": "So why raise now? To keep prices in check.",
+     "hero": "down to a new cluster: the question WHY NOW? types on; the price gauge appears under it",
+     "typed": "WHY NOW?",
+     "gap_after": 0.2
+    },
+    {
+     "id": 8,
+     "text": "Core inflation hit 2.6% in November, above the 2% target.",
+     "spoken": "Core inflation hit two point six percent in November, above the two percent target.",
+     "hero": "two bars: the November bar rises past a dashed 2% TARGET line; 2.6% lands on 'six'",
+     "typed": "PRICES, EXCL. FRESH FOOD · TARGET · 2% · NOV 2026 · 2.6% · STATISTICS BUREAU OF JAPAN, DEC 18, 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "And a weak yen, around ¥161 per dollar, raises import costs.",
+     "spoken": "And a weak yen, around one hundred sixty-one per dollar, raises import costs.",
+     "hero": "left to the yen notes photo: $1 = ¥161 lands on 'sixty-one'; a crimson IMPORT COSTS UP tag slams on 'import'",
+     "typed": "$1 = ¥161 · DEC 18, 2026 · REUTERS · IMPORT COSTS UP",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_fed",
+   "lines": [
+    {
+     "id": 10,
+     "text": "America's Fed is far higher: 4% to 4.25%.",
+     "spoken": "America's Fed is far higher: four to four and a quarter percent.",
+     "hero": "down to two bars on one scale: JAPAN 1.5% (crimson) and US FED 4.00-4.25% (white) rising beside the Fed photo",
+     "typed": "SAME SCALE · JAPAN · 1.5% · US FED · 4.00-4.25% · FED, DEC 9, 2026",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_you",
+   "lines": [
+    {
+     "id": 11,
+     "text": "In Japan, savers earn a bit more, and many borrowers pay more.",
+     "spoken": "In Japan, savers earn a bit more, and many borrowers pay more.",
+     "hero": "right to two cards: SAVERS (MORE INTEREST) on 'savers', BORROWERS (HIGHER COSTS) on 'borrowers'; a note on June's bank moves",
+     "typed": "WHAT IT MEANS IN JAPAN · SAVERS · MORE INTEREST · BORROWERS · HIGHER COSTS · AFTER JUNE'S HIKE, JAPAN'S 3 MEGABANKS RAISED SAVINGS RATES 0.3% TO 0.4%; 2 RAISED PRIME RATES · JIJI PRESS, JUN 17, 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "Rates rising where you live? Check your savings and loan rates.",
+     "spoken": "Rates rising where you live? Check your savings and loan rates.",
+     "hero": "a checklist under the cards: two ticks land on 'savings' and 'loan'",
+     "typed": "YOUR MOVE · CHECK · WHAT YOUR SAVINGS PAY · WHAT YOUR LOANS COST",
+     "gap_after": 0.25
+    },
+    {
+     "id": 13,
+     "text": "Prices up, yen down, and so...",
+     "spoken": "Prices up, yen down, and so",
+     "hero": "PRICES UP and YEN DOWN tags pop, then the pull-back over the whole board under the question (loops into line 1)",
+     "typed": "PRICES UP · YEN DOWN · WHY IS JAPAN RAISING RATES? · SOURCES: BANK OF JAPAN · STATISTICS BUREAU · FED · REUTERS (SEE DESCRIPTION)",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "fact": "Bank of Japan raised its policy rate (uncollateralized overnight call rate) to around 1.5% from around 1.25% on Dec 18, 2026, by a 7-2 vote; effective Dec 21, 2026. Dissenters: Asada Toichiro and Sato Ayano (both preferred to keep the rate unchanged and examine the effects of past hikes). Nine Policy Board members.",
+   "source": "Bank of Japan, 'Change in the Guideline for Money Market Operations', Dec 18, 2026, https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf and its reference sheet https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf ('raised to around 1.5% (previously around 1.25%)'); opened Dec 19, 2026",
+   "check": "1.5 - 1.25 == 0.25 ('a quarter point'); 7 + 2 == 9 board members listed"
+  },
+  {
+   "fact": "Highest since 1995 / a 31-year high",
+   "source": "Reuters (Leika Kihara, Makiko Yamazaki), Dec 18, 2026, via NewsBreak: 'taking rates to levels unseen since 1995', https://www.newsbreak.com/reuters-555486/5076653353482-bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes ; UPI (Asia Today), Dec 18, 2026: 'its highest level since 1995', 'highest level in 31 years', https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/ ; both opened Dec 19, 2026",
+   "check": "2026 - 1995 == 31"
+  },
+  {
+   "fact": "Third hike of 2026: June (to 1.0%), September (to 1.25%), December (to 1.5%); January and March 2026 held at 0.75%",
+   "source": "Bank of Japan statements: Jun 16, 2026 (k260616a.pdf, around 1.0%, 7-1), Sep 18, 2026 (k260918a.pdf, around 1.25%, 7-2), Dec 18, 2026 (k261218a.pdf); Jan 23 and Mar 19, 2026 statements (around 0.75%), https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm ; Reuters Dec 18, 2026: 'followed hikes in June and September'; UPI Dec 18, 2026",
+   "check": "three 0.25-point steps in 2026: 0.75 -> 1.0 -> 1.25 -> 1.5"
+  },
+  {
+   "fact": "Below zero until March 2024: a negative rate of minus 0.1% from 2016; on Mar 19, 2024 the BoJ ended the negative interest rate policy and set the call rate at around 0 to 0.1%",
+   "source": "Bank of Japan, Jan 29, 2016, https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2016/k160129a.pdf ('a negative interest rate of minus 0.1 percent'); Bank of Japan, 'Changes in the Monetary Policy Framework', Mar 19, 2024, https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/k240319a.pdf ; opened Dec 19, 2026",
+   "check": "-"
+  },
+  {
+   "fact": "The steps in between: around 0.25% (Jul 31, 2024), around 0.5% (Jan 24, 2025), around 0.75% (Dec 19, 2025)",
+   "source": "Bank of Japan statements k240731a.pdf, k250124a.pdf, k251219a.pdf on https://www.boj.or.jp/en/mopo/mpmdeci/ ; opened Dec 19, 2026",
+   "check": "staircase: -0.1, 0.1 (top of 0-0.1), 0.25, 0.5, 0.75, 1.0, 1.25, 1.5"
+  },
+  {
+   "fact": "Japan's core inflation (CPI, all items less fresh food) was 2.6% year on year in November 2026; headline 2.5%; the BoJ's price stability target is 2%",
+   "source": "Statistics Bureau of Japan, national CPI for November 2026, published Dec 18, 2026, https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html ('生鮮食品を除く総合指数 ... 前年同月比は2.6%の上昇'); BoJ Dec 18, 2026 statement ('price stability target of 2 percent'); Reuters Dec 18, 2026 ('core consumer inflation hit 2.6% in November'); opened Dec 19, 2026",
+   "check": "2.6 > 2.0"
+  },
+  {
+   "fact": "Yen about 161 per dollar (161.30 in the Asian afternoon, Dec 18, 2026); it briefly fell to 162 in mid-December; a weak yen pushes up import costs",
+   "source": "Reuters, Dec 18, 2026 ('The yen fetched 161.30 per dollar in the Asian afternoon'; a weak yen 'pushes up import costs'); UPI, Dec 18, 2026 ('briefly fell to 162 yen against the U.S. dollar in mid-December'); BoJ Dec 18, 2026 statement (the depreciation of the yen likely to lead to an increase in prices); opened Dec 19, 2026",
+   "check": "round(161.30) == 161"
+  },
+  {
+   "fact": "The US Fed raised the federal funds target range by a quarter point to 4 to 4-1/4 percent on Dec 9, 2026 (12-0 vote)",
+   "source": "Federal Reserve, FOMC statement, Dec 9, 2026, https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm ; Reuters Dec 18, 2026 ('the BOJ's policy rate remains well below the Federal Reserve's 4.00% to 4.25%'); opened Dec 19, 2026",
+   "check": "4.00 > 1.5 ('far higher')"
+  },
+  {
+   "fact": "What a hike means in Japan: after the June 2026 hike, the three megabanks raised ordinary deposit rates to 0.4% from 0.3% (effective Aug 3), and two of them (MUFG Bank, Mizuho Bank) raised the short-term prime lending rates that influence floating housing-loan rates by 0.25 point to 2.375%; 'rising mortgage rates could increase repayment burdens for households with loans'",
+   "source": "Jiji Press via Adnkronos English, Jun 17, 2026, https://english.adnkronos.com/2026/06/17/japans-3-megabanks-to-hike-ordinary-deposit-rates/ ; opened Dec 19, 2026. (No bank had announced moves after the December hike when checked.)",
+   "check": "spoken line is general ('savers earn a bit more, and many borrowers pay more'); the June moves are shown as the example"
+  },
+  {
+   "fact": "Why the BoJ hiked (its own words): underlying CPI inflation is around the 2% target and there is 'a risk that ... underlying CPI inflation will deviate upward to a level above the price stability target of 2 percent'; the yen's depreciation pushes up prices",
+   "source": "Bank of Japan statement, Dec 18, 2026 (k261218a.pdf), opened Dec 19, 2026",
+   "check": "spoken as 'To keep prices in check'"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Bank of Japan head office, Nihonbashi, Tokyo, at night",
+   "kind": "photo",
+   "file": "P01_bank_of_japan_head_office_night.jpg",
+   "asset": "bank_of_japan_head_office_night",
+   "credit": "Guwashi999",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/16877319@N07/5926165603",
+   "license_ok": true,
+   "crop": [
+    0.01,
+    0.175,
+    0.99,
+    0.83
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Japanese yen banknotes (10,000, 5,000 and 1,000 yen) on blue cloth",
+   "kind": "photo",
+   "file": "P02_yen_banknotes_on_blue.jpg",
+   "asset": "yen_banknotes_on_blue",
+   "credit": "cogdogblog",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/37996646802@N01/2895521318",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "The US Federal Reserve's Eccles Building, Washington",
+   "kind": "photo",
+   "file": "P03_federal_reserve_eccles_building.jpg",
+   "asset": "federal_reserve_eccles_building",
+   "credit": "pedrik",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24388834@N04/27212720518",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

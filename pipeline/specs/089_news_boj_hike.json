@@ -1,0 +1,160 @@
+{
+ "id": "089_news_boj_hike",
+ "film": true,
+ "format": "short",
+ "title": "Japan Raises Rates to a 31-Year High: Why It Matters",
+ "description": "Why did Japan raise interest rates? On December 18, 2026 the Bank of Japan lifted its policy rate by a quarter point to 1.5%, the highest since 1995, in a 7-2 vote (effective December 21). It is the third Bank of Japan rate hike of 2026, after June and September, and Japan's rate was below zero until March 2024. The reasons: core inflation of 2.6% in November, above the 2% target, and a weak yen (about ¥161 per dollar) that raises import costs. The US Federal Reserve is still far higher at 4.00-4.25%. For people in Japan, savers earn a bit more and many borrowers pay more.\n\nSources: Bank of Japan, Change in the Guideline for Money Market Operations (Dec 18, 2026): https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf ; earlier Bank of Japan decisions (Jan 29, 2016; Mar 19 and Jul 31, 2024; Jan 24 and Dec 19, 2025; Jun 16 and Sep 18, 2026): https://www.boj.or.jp/en/mopo/mpmdeci/ ; Statistics Bureau of Japan, national CPI for November 2026 (Dec 18, 2026): https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html ; Federal Reserve FOMC statement (Dec 9, 2026): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm ; Reuters (Dec 18, 2026), \"Bank of Japan raises rates to 31-year high, signals more hikes\"; UPI (Dec 18, 2026): https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/ ; Jiji Press (Jun 17, 2026) on bank deposit and prime rates after the June hike: https://english.adnkronos.com/2026/06/17/japans-3-megabanks-to-hike-ordinary-deposit-rates/\n\nRates as announced on the dates shown. For education only. Not financial advice.\n\n#bankofjapan #interestrates #japan #yen #moneynews",
+ "tags": [
+  "bank of japan",
+  "japan interest rates",
+  "boj rate hike",
+  "japan raises rates",
+  "japan interest rate 1.5%",
+  "yen",
+  "weak yen",
+  "japan inflation",
+  "federal reserve",
+  "money news",
+  "interest rates explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Japón sube los tipos al máximo en 31 años: por qué importa",
+   "summary": "El 18 de diciembre de 2026 el Banco de Japón subió su tipo de interés un cuarto de punto, al 1,5 %, el nivel más alto desde 1995 (votación 7-2). Es la tercera subida de 2026. Motivos: inflación subyacente del 2,6 % en noviembre, por encima del objetivo del 2 %, y un yen débil (unos ¥161 por dólar). La Fed de EE. UU. sigue en 4,00-4,25 %."
+  },
+  "pt": {
+   "title": "Japão eleva juros ao maior nível em 31 anos: por quê",
+   "summary": "Em 18 de dezembro de 2026 o Banco do Japão subiu sua taxa de juros em um quarto de ponto, para 1,5%, o maior nível desde 1995 (votação de 7 a 2). É a terceira alta de 2026. Motivos: inflação subjacente de 2,6% em novembro, acima da meta de 2%, e um iene fraco (cerca de ¥161 por dólar). O Fed dos EUA continua em 4,00-4,25%."
+  },
+  "hi": {
+   "title": "जापान ने ब्याज दर 31 साल के शिखर पर पहुँचाई: क्यों?",
+   "summary": "18 दिसंबर 2026 को Bank of Japan ने ब्याज दर चौथाई अंक बढ़ाकर 1.5% की, जो 1995 के बाद सबसे ऊँची है (वोट 7-2)। यह 2026 की तीसरी बढ़ोतरी है। वजह: नवंबर में कोर महँगाई 2.6%, 2% लक्ष्य से ऊपर, और कमज़ोर येन (लगभग ¥161 प्रति डॉलर)। अमेरिकी Fed अब भी 4.00-4.25% पर है।"
+  },
+  "id": {
+   "title": "Jepang Naikkan Suku Bunga ke Level Tertinggi 31 Tahun",
+   "summary": "Pada 18 Desember 2026 Bank of Japan menaikkan suku bunganya seperempat poin menjadi 1,5%, tertinggi sejak 1995 (voting 7-2). Ini kenaikan ketiga pada 2026. Alasannya: inflasi inti 2,6% pada November, di atas target 2%, dan yen yang lemah (sekitar ¥161 per dolar). The Fed AS masih di 4,00-4,25%."
+  },
+  "de": {
+   "title": "Japan hebt Zinsen auf 31-Jahres-Hoch: Warum das zählt",
+   "summary": "Am 18. Dezember 2026 hob die Bank of Japan ihren Leitzins um einen Viertelpunkt auf 1,5 % an, den höchsten Stand seit 1995 (Abstimmung 7:2). Es ist die dritte Erhöhung 2026. Gründe: Kerninflation von 2,6 % im November, über dem Ziel von 2 %, und ein schwacher Yen (rund ¥161 je Dollar). Die US-Fed liegt weiter bei 4,00-4,25 %."
+  },
+  "fr": {
+   "title": "Le Japon relève ses taux au plus haut depuis 31 ans",
+   "summary": "Le 18 décembre 2026, la Banque du Japon a relevé son taux d'un quart de point, à 1,5 %, du jamais vu depuis 1995 (vote à 7 contre 2). C'est la troisième hausse de 2026. Raisons : une inflation sous-jacente de 2,6 % en novembre, au-dessus de l'objectif de 2 %, et un yen faible (environ ¥161 pour un dollar). La Fed américaine reste à 4,00-4,25 %."
+  }
+ },
+ "thumbnail": {
+  "big": "1.5%",
+  "line": "Japan's 31-year high",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/bank_of_japan_head_office_night.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Japan just raised interest rates to a thirty-one-year high.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On December eighteenth, the Bank of Japan added a quarter point.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its rate is now one and a half percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Seven voted yes. Two wanted to wait.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Until March twenty twenty-four, Japan's rate was below zero.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its third hike this year: June, September, December.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why raise now? To keep prices in check.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Core inflation hit two point six percent in November, above the two percent target.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a weak yen, around one hundred sixty-one per dollar, raises import costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "America's Fed is far higher: four to four and a quarter percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In Japan, savers earn a bit more, and many borrowers pay more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rates rising where you live? Check your savings and loan rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Prices up, yen down, and so",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bank_of_japan_head_office_night.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/yen_banknotes_on_blue.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/federal_reserve_eccles_building.jpg"
+   }
+  }
+ ]
+}

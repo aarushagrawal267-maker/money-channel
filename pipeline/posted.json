@@ -2241,5 +2241,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "089_news_boj_hike",
+    "video_id": "hIWqeHdRYqU",
+    "url": "https://youtu.be/hIWqeHdRYqU",
+    "title": "Japan Raises Rates to a 31-Year High: Why It Matters",
+    "uploaded_at": "2026-12-19T05:14:16Z",
+    "publish_at": "2026-12-20T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
