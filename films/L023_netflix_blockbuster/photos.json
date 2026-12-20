@@ -1,0 +1,128 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The last Blockbuster store, Bend, Oregon (photo 2021)",
+   "kind": "photo",
+   "file": "P01_blockbuster_last_store_bend.jpg",
+   "asset": "blockbuster_last_store_bend",
+   "credit": "davidwilson1949",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/32693718@N07/51616096579",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A Blockbuster Video Express store, Shirley, UK",
+   "kind": "photo",
+   "file": "P02_blockbuster_store_uk.jpg",
+   "asset": "blockbuster_store_uk",
+   "credit": "ell brown",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39415781@N06/8410358301",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A Blockbuster store with a STORE CLOSING banner",
+   "kind": "photo",
+   "file": "P03_blockbuster_store_closing.jpg",
+   "asset": "blockbuster_store_closing",
+   "credit": "yapsnaps",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/19003301@N00/5207565912",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Reed Hastings, Netflix co-founder (a later photo)",
+   "kind": "photo",
+   "file": "P04_reed_hastings_2010.jpg",
+   "asset": "reed_hastings_2010",
+   "credit": "jdlasica",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/36521958135@N01/5186327943",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "A Netflix DVD on its mailer sleeve",
+   "kind": "photo",
+   "file": "P05_netflix_dvd_mailer.jpg",
+   "asset": "netflix_dvd_mailer",
+   "credit": "JoePhoto",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/18474854@N00/5044329667",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Netflix DVD envelope art marking 1998-2023 (the last DVDs)",
+   "kind": "photo",
+   "file": "P06_netflix_last_dvd_envelope.jpg",
+   "asset": "netflix_last_dvd_envelope",
+   "credit": "Ron Cogswell",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/22711505@N05/52856273027",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "A TV showing Netflix, a hand with a remote",
+   "kind": "photo",
+   "file": "P07_netflix_tv_streaming.jpg",
+   "asset": "netflix_tv_streaming",
+   "credit": "freestocks.org",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/135396164@N05/42921011804",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "One of the few remaining Blockbuster stores, Fairbanks, Alaska, Feb 2018",
+   "kind": "photo",
+   "file": "P08_blockbuster_store_night.jpg",
+   "asset": "blockbuster_store_night",
+   "credit": "willbuckner",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/160344139@N02/31530943078",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "Marc Randolph, Netflix co-founder, speaking at Campus Party Mexico (a later photo)",
+   "kind": "photo",
+   "file": "P09_marc_randolph_stage.jpg",
+   "asset": "marc_randolph_stage",
+   "credit": "campuspartymexico",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/42560333@N07/14342480277",
+   "license_ok": true,
+   "crop": [
+    0.18,
+    0.1,
+    0.68,
+    0.52
+   ]
+  }
+ ],
+ "recreations": [
+  "R0 THE CUTTING ROOM: the light table, the 35mm film strip of six reels, the clapper slates, the editor's notes, the cases and discs (ONE TOKEN = $100M) and the rental-case / disc / envelope drawings are an illustration drawn in code for this video; no real logos are drawn",
+  "R1 ch1 E: a typeset quote slip with Marc Randolph's words \"a convenient fiction\" (as reported by CNBC, May 23, 2017); typeset, not a facsimile; only the real words",
+  "R2 ch2 C: a typeset excerpt of Blockbuster's 10-K for 2006 (filed Mar 1, 2007) with only its words \"our most prevalent customer complaint\"; typeset, not a facsimile; labelled TYPESET EXCERPT · A RECREATION",
+  "R3 ch2 E: a typeset excerpt of Netflix's Form S-1 (Mar 2002) with only its words \"no due dates, late fees or shipping charges\"; typeset, not a facsimile; labelled TYPESET EXCERPT · A RECREATION",
+  "R4 ch3 C: a white card AS HE TELLS IT · NO RULES RULES (2020) / Reed Hastings / BLOCKBUSTER: 1,000× OUR SIZE: his claim as reported speech, no quote marks (his exact wording is not in the sources), drawn in code",
+  "R5 ch3 E: a typeset quote slip with John Antioco's words \"off-the-cuff offer\" (his LinkedIn post, as reported by Next TV, Jun 3, 2022); typeset, not a facsimile; only the real words",
+  "R6 ch2 A / D: the strip of days (RENT, NIGHT 1-3, LATE: an example) and the DVD mailers are illustrations drawn in code; ch3 D-F: the TAKE 1 / TAKE 2 diagrams and the name card John Antioco (no photo of him is used) are drawn in code"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "L023_netflix_blockbuster",
+ "format": "long",
+ "pillar": "case_study",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 5.33,
+ "remake_of": "L010_netflix_blockbuster",
+ "title": "Netflix vs Blockbuster: Why Blockbuster Really Failed",
+ "description": "In 2000, Netflix's founders say they offered to sell the company to Blockbuster for $50 million. Blockbuster said no; ten years later it was bankrupt, and Netflix now brings in over $45 billion a year. A business case study of late fees, the no-late-fee subscription, the disputed meeting, Total Access, the fall, and three lessons you can use.\n\nAccounts of the 2000 meeting differ: Netflix's co-founders describe a $50M offer that was turned down; Blockbuster's former CEO John Antioco says no serious talks took place. The film shows both. Late fees in 2000 are an estimate (16% x $4.96B revenue). One token = $100M. The film strip, slates, cases and discs are illustrations (no real logos); documents are typeset recreations quoting only their real words; the Reed Hastings photo is a later one.\n\nSources:\n- Blockbuster 10-Q, Q1 2000: https://www.sec.gov/Archives/edgar/data/1085734/000093066100001267/0000930661-00-001267.txt\n- UPI citing the Washington Post (Aug 30, 2003): https://www.upi.com/Business_News/2003/08/30/Late-fees-key-to-movie-rental-business/16201062257151/\n- Blockbuster 10-K405 for 2000: https://www.sec.gov/Archives/edgar/data/1085734/000093066101000794/0000930661-01-000794-0001.txt\n- Blockbuster 10-K for 2004: https://www.sec.gov/Archives/edgar/data/1085734/000119312505063510/d10k.htm\n- Blockbuster 10-K for 2006: https://www.sec.gov/Archives/edgar/data/1085734/000119312507044360/d10k.htm\n- Blockbuster 10-K for 2007: https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm\n- Blockbuster 10-K for 2009: https://www.sec.gov/Archives/edgar/data/1085734/000119312510058339/d10k.htm\n- Blockbuster press release, new CEO (Jul 2, 2007); John Antioco, Harvard Business Review (Apr 2011)\n- Netflix S-1 (Mar 2002): https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt\n- Netflix, Watch Now launch (Jan 16, 2007): https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their\n- Netflix 10-K for 2009: https://www.sec.gov/Archives/edgar/data/1065280/000119312510036181/d10k.htm\n- Netflix Q4 2025 letter (Jan 20, 2026): https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf\n- Netflix Q3 2026 letter (Oct 20, 2026): https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf\n- Marc Randolph, That Will Never Work (2019); Reed Hastings & Erin Meyer, No Rules Rules (2020)\n- John Antioco's account, Next TV (Jun 3, 2022): https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo\n- CNBC (May 23, 2017): https://www.cnbc.com/2017/05/23/netflix-ceo-reed-hastings-on-how-the-company-was-born.html\n- AFP, bankruptcy (Sep 23, 2010): https://phys.org/news/2010-09-blockbuster-bankruptcy.html\n- AFP, Dish buys Blockbuster (Apr 6, 2011): https://phys.org/news/2011-04-dish-network-blockbuster-320mn.html\n- NPR, DVD-by-mail ends (Apr 18, 2023): https://www.npr.org/2023/04/18/1170740799/netflix-ends-dvd-by-mail-service\n- Fortune, the last Blockbuster (Mar 7, 2019): https://fortune.com/2019/03/07/last-blockbuster-on-earth/\n\nFor education only. Not financial advice.\n\n#netflix #blockbuster #casestudy #business #businessstrategy",
+ "tags": [
+  "netflix vs blockbuster",
+  "netflix",
+  "blockbuster",
+  "blockbuster netflix 50 million",
+  "why blockbuster failed",
+  "business case study",
+  "disruptive innovation",
+  "late fees",
+  "netflix history",
+  "reed hastings",
+  "business strategy",
+  "subscription business"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Netflix vs Blockbuster: por qué cayó realmente Blockbuster",
+   "summary": "En el año 2000, los fundadores de Netflix dicen que ofrecieron vender la empresa a Blockbuster por 50 millones de dólares, y Blockbuster dijo que no. Diez años después, Blockbuster estaba en quiebra y hoy Netflix ingresa más de 45.000 millones de dólares al año. Te contamos la historia, las versiones que no coinciden y tres lecciones de negocio."
+  },
+  "pt": {
+   "title": "Netflix vs Blockbuster: o verdadeiro motivo da queda",
+   "summary": "Em 2000, os fundadores da Netflix dizem que ofereceram vender a empresa à Blockbuster por US$ 50 milhões, e a Blockbuster recusou. Dez anos depois, a Blockbuster faliu, e hoje a Netflix fatura mais de US$ 45 bilhões por ano. Contamos a história, as versões que não batem e três lições de negócios."
+  },
+  "hi": {
+   "title": "Netflix बनाम Blockbuster: Blockbuster असल में क्यों डूबी",
+   "summary": "साल 2000 में Netflix के संस्थापकों के मुताबिक़ उन्होंने अपनी कंपनी Blockbuster को 5 करोड़ डॉलर ($50M) में बेचने की पेशकश की, और Blockbuster ने मना कर दिया। दस साल बाद Blockbuster दिवालिया हो गई, और आज Netflix की सालाना कमाई 45 अरब डॉलर से ज़्यादा है। पूरी कहानी, दोनों पक्षों का दावा, और बिज़नेस के तीन सबक।"
+  },
+  "id": {
+   "title": "Netflix vs Blockbuster: Alasan Sebenarnya Blockbuster Jatuh",
+   "summary": "Pada tahun 2000, para pendiri Netflix mengatakan mereka menawarkan perusahaannya kepada Blockbuster seharga 50 juta dolar AS, dan Blockbuster menolak. Sepuluh tahun kemudian Blockbuster bangkrut, sementara Netflix kini meraup lebih dari 45 miliar dolar AS per tahun. Inilah kisahnya, versi yang saling berbeda, dan tiga pelajaran bisnis."
+  },
+  "de": {
+   "title": "Netflix vs. Blockbuster: Der wahre Grund fürs Scheitern",
+   "summary": "Im Jahr 2000 boten die Netflix-Gründer ihre Firma nach eigener Aussage Blockbuster für 50 Millionen Dollar an, und Blockbuster lehnte ab. Zehn Jahre später war Blockbuster pleite, und Netflix setzt heute über 45 Milliarden Dollar im Jahr um. Die Geschichte, die widersprüchlichen Versionen und drei Lehren fürs Business."
+  },
+  "fr": {
+   "title": "Netflix vs Blockbuster : la vraie raison de la chute",
+   "summary": "En 2000, les fondateurs de Netflix disent avoir proposé de vendre leur entreprise à Blockbuster pour 50 millions de dollars, et Blockbuster a refusé. Dix ans plus tard, Blockbuster faisait faillite, et Netflix réalise aujourd'hui plus de 45 milliards de dollars de chiffre d'affaires par an. L'histoire, les versions qui divergent et trois leçons de business."
+  }
+ },
+ "sources": [
+  "Blockbuster 10-Q, Q1 2000: https://www.sec.gov/Archives/edgar/data/1085734/000093066100001267/0000930661-00-001267.txt",
+  "UPI citing the Washington Post (Aug 30, 2003): https://www.upi.com/Business_News/2003/08/30/Late-fees-key-to-movie-rental-business/16201062257151/",
+  "Blockbuster 10-K405 for 2000: https://www.sec.gov/Archives/edgar/data/1085734/000093066101000794/0000930661-01-000794-0001.txt",
+  "Blockbuster 10-K for 2004: https://www.sec.gov/Archives/edgar/data/1085734/000119312505063510/d10k.htm",
+  "Blockbuster 10-K for 2006: https://www.sec.gov/Archives/edgar/data/1085734/000119312507044360/d10k.htm",
+  "Blockbuster 10-K for 2007: https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm",
+  "Blockbuster 10-K for 2009: https://www.sec.gov/Archives/edgar/data/1085734/000119312510058339/d10k.htm",
+  "Blockbuster press release, new CEO (Jul 2, 2007); John Antioco, Harvard Business Review (Apr 2011)",
+  "Netflix S-1 (Mar 2002): https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt",
+  "Netflix, Watch Now launch (Jan 16, 2007): https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their",
+  "Netflix 10-K for 2009: https://www.sec.gov/Archives/edgar/data/1065280/000119312510036181/d10k.htm",
+  "Netflix Q4 2025 letter (Jan 20, 2026): https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+  "Netflix Q3 2026 letter (Oct 20, 2026): https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
+  "Marc Randolph, That Will Never Work (2019); Reed Hastings & Erin Meyer, No Rules Rules (2020)",
+  "John Antioco's account, Next TV (Jun 3, 2022): https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo",
+  "CNBC (May 23, 2017): https://www.cnbc.com/2017/05/23/netflix-ceo-reed-hastings-on-how-the-company-was-born.html",
+  "AFP, bankruptcy (Sep 23, 2010): https://phys.org/news/2010-09-blockbuster-bankruptcy.html",
+  "AFP, Dish buys Blockbuster (Apr 6, 2011): https://phys.org/news/2011-04-dish-network-blockbuster-320mn.html",
+  "NPR, DVD-by-mail ends (Apr 18, 2023): https://www.npr.org/2023/04/18/1170740799/netflix-ends-dvd-by-mail-service",
+  "Fortune, the last Blockbuster (Mar 7, 2019): https://fortune.com/2019/03/07/last-blockbuster-on-earth/"
+ ],
+ "disclaimer": "Figures: company filings & reports · for education, not investment advice",
+ "thumbnail": {
+  "big": "$50M",
+  "line": "Not the real mistake",
+  "tag": "NETFLIX VS BLOCKBUSTER",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/blockbuster_store_closing.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  }
+ },
+ "chapters": [
+  {
+   "title": "The $50M no",
+   "line": 1
+  },
+  {
+   "title": "How Netflix started",
+   "line": 12
+  },
+  {
+   "title": "Late fees: 16% of revenue",
+   "line": 17
+  },
+  {
+   "title": "The subscription",
+   "line": 25
+  },
+  {
+   "title": "The 2000 meeting, two versions",
+   "line": 30
+  },
+  {
+   "title": "The fight back: Total Access",
+   "line": 48
+  },
+  {
+   "title": "Streaming starts small",
+   "line": 62
+  },
+  {
+   "title": "The blink and the fall",
+   "line": 66
+  },
+  {
+   "title": "Netflix today",
+   "line": 87
+  },
+  {
+   "title": "Three lessons",
+   "line": 95
+  }
+ ],
+ "end_screen": {
+  "start": 445.955,
+  "end": 461.951,
+  "after_line": 108,
+  "note": "the last 16 s start 0.33 s after line 108 ends (E(108) = 445.625); from then on the right 40 % of the frame stays plain light table (scene.P_END fixed point, see LAYOUT.md); lines 109-110 (the finale) are spoken under it"
+ }
+}
