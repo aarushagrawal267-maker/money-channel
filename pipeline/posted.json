@@ -2483,5 +2483,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "108_side_income",
+    "video_id": "yCGDcMDj8Rs",
+    "url": "https://youtu.be/yCGDcMDj8Rs",
+    "title": "$500/Month Side Income: Spent vs Invested for 10 Years",
+    "uploaded_at": "2026-12-20T12:02:45Z",
+    "publish_at": "2026-12-26T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

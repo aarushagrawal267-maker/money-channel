@@ -1,0 +1,235 @@
+{
+ "title": "$500 a Month From a Side Gig: Spent vs Invested for 10 Years",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$500 a month on the side: spent, or about $85,500?",
+     "spoken": "Five hundred a month on the side: spent, or about eighty-five thousand five hundred?",
+     "hero": "frame 0: the charred-cedar wall of a honey house under a warm lamp. Stencilled in cream: $500/MONTH / SIDE GIG · 10 YEARS; below, two identical pine hive frames hung on brass hooks, both full of dark empty comb: the left one stays empty (top bar SPENT in red grease pencil, $60,000 stencilled under it), the right one is lit: 120 ivory-capped cells and a rising staircase of glowing amber cells ($85,500 in amber under it, top bar INVESTED); a kraft tag 1 CELL = $500 hangs between them. On 'spent' the empty frame dims; on 'eighty' the amber cells glint and the $85,500 swells",
+     "typed": "$500/MONTH · SIDE GIG · 10 YEARS · SPENT · INVESTED · $60,000 · ≈ $85,500 · 1 CELL = $500",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_gig",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Say a side gig nets $500 a month, after you set tax aside.",
+     "spoken": "Say a side gig nets five hundred a month, after you set tax aside.",
+     "hero": "down the wall: a photo print of a freelancer working on a laptop at dusk, pinned with a brass tack; beside it $500 stencilled on 'five', A MONTH in crayon; one big hex cell fills with ivory wax and caps on 'five' (the tag 1 CELL = $500 / ONE MONTH swings in); on 'tax' a red kraft tag AFTER TAX swings in, with the small crayon note on US self-employment tax (IRS Topic 554)",
+     "typed": "$500 · A MONTH · 1 CELL = $500 · ONE MONTH · AFTER TAX · US: SELF-EMPLOYMENT TAX 15.3% ON $400+ OF NET EARNINGS · IRS TOPIC 554",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_spend",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Spend it all: $60,000 over 10 years, and it's gone.",
+     "spoken": "Spend it all: sixty thousand dollars over ten years, and it's gone.",
+     "hero": "down again to a wide pine frame of dark comb, ten columns marked 1 to 10 on its bottom bar (one column a year): on 'Spend' the cells fill with ivory one month at a time, column by column, and each drains again a moment later; 12 x 10 = 120 CELLS in crayon; $60,000 lands whole on 'sixty' with SPENT; on 'gone' the last cell drains and $0 LEFT is scrawled in red crayon",
+     "typed": "1 ... 10 · YEAR · 12 × 10 = 120 CELLS · $60,000 · SPENT · $0 LEFT",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_invest",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Invest it instead, at an assumed 7% a year.",
+     "spoken": "Invest it instead, at an assumed seven percent a year.",
+     "hero": "a whip right to the big frame (INVESTED on its top bar): the same dark comb; on 'Invest' the years run 1 to 10 (a crayon YEAR count) and each column fills its 12 ivory cells; 7% lands whole on 'seven' with the tag ASSUMED, NOT GUARANTEED; above each year's ivory, amber growth cells start to appear",
+     "typed": "INVESTED · YEAR 1-10 · 7% · A YEAR · ASSUMED, NOT GUARANTEED",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T05_total",
+   "lines": [
+    {
+     "id": 5,
+     "text": "After 10 years, it could be about $85,500.",
+     "spoken": "After ten years, it could be about eighty-five thousand five hundred.",
+     "hero": "the last columns climb: year 10's amber reaches near the top bar; ≈ $85,500 lands whole in amber on 'eighty'; small crayon notes AT 4%: ≈ $73,300 / AT 10%: ≈ $99,900",
+     "typed": "≈ $85,500 · AT 4%: ≈ $73,300 · AT 10%: ≈ $99,900",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T06_catch",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Here's the catch: the early years feel like nothing.",
+     "spoken": "Here's the catch: the early years feel like nothing.",
+     "hero": "push in low on the comb's left: the first three columns, whose amber tops are a sliver, one cell and two cells; THE CATCH in red crayon on 'catch'",
+     "typed": "THE CATCH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_year1",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Year one, growth adds under $200.",
+     "spoken": "Year one, growth adds under two hundred dollars.",
+     "hero": "closer on year 1's column: a single cell only 38% full of amber on top of the 12 ivory cells; YEAR 1 and +$190 land whole on 'two', with a crayon arrow to the sliver",
+     "typed": "YEAR 1 · +$190",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_year10",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Year ten? Over $5,000.",
+     "spoken": "Year ten? Over five thousand.",
+     "hero": "a whip up and right along the staircase to year 10's column: nearly eleven amber cells glowing; YEAR 10 and +$5,380 land whole on 'five'",
+     "typed": "YEAR 10 · +$5,380",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T09_yours",
+   "lines": [
+    {
+     "id": 9,
+     "text": "$60,000 is your own money.",
+     "spoken": "Sixty thousand is your own money.",
+     "hero": "pull back over the whole frame: the 120 ivory cells pulse on 'Sixty'; YOURS / $60,000 lands beside the ivory block",
+     "typed": "YOURS · $60,000",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T10_growth",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Time adds about $25,500 more.",
+     "spoken": "Time adds about twenty-five thousand five hundred more.",
+     "hero": "the 51 amber cells pulse on 'Time'; GROWTH / +$25,500 lands beside the amber staircase on 'twenty'; = ≈ $85,500 above the frame glints",
+     "typed": "GROWTH · +$25,500",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "No shortcut. Just a steady habit, and patience.",
+     "spoken": "No shortcut. Just a steady habit, and patience.",
+     "hero": "up the wall to the top of the right column: NO SHORTCUT stencilled on 'shortcut'; a grease-pencil tally of 120 strokes (ten rows of twelve, one row a year) draws itself on 'steady habit'; a long crayon arrow 10 YEARS on 'patience'",
+     "typed": "NO SHORTCUT · 120 MONTHS · 10 YEARS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So what will your $500 become?",
+     "spoken": "So, what will your five hundred become?",
+     "hero": "a level whip left onto the frame-0 key: the two frames, $60,000 and $85,500; the $500 swells on 'five', so the Short loops into line 1",
+     "typed": "(the hook)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    5
+   ],
+   "fact": "$500 a month invested at the end of every month for 10 years at an assumed 7% a year (monthly rate (1.07)^(1/12) - 1) grows to $85,525.87, about $85,500",
+   "source": "Old spec pipeline/specs/043_side_income.py (not researched again, owner order): an illustration, every number computed. grow(annual) deposits at each month-end with monthly compounding equivalent to 7% a year; asserts loop == annuity formula and 85_000 < fv < 86_000 ('about eighty-five thousand dollars')",
+   "check": "facts.py: round(fv, -2) == 85_500; FV_TXT '$85,500' (shown with ≈)"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "The $500 is what the side gig nets after tax: set tax money aside before investing. In the US, self-employment tax is 15.3% (12.4% Social Security + 2.9% Medicare) when net earnings from self-employment are $400 or more",
+   "source": "IRS Tax Topic No. 554, Self-employment tax (page last reviewed 09-Nov-2026, read 2026-11-25 for the old spec): 'This rate consists of 12.4% for Social Security and 2.9% for Medicare taxes'; 'You usually must pay self-employment tax if you had net earnings from self-employment of $400 or more.' https://www.irs.gov/taxtopics/tc554",
+   "check": "facts.py SE_SOCIAL_SECURITY + SE_MEDICARE == 15.3; SE_THRESHOLD 400; SE_TXT (small note on screen and in the description)"
+  },
+  {
+   "lines": [
+    3,
+    9
+   ],
+   "fact": "Spending all of it: $500 x 120 months = $60,000 over 10 years, nothing left; invested, that same $60,000 is your own money inside the $85,500",
+   "source": "Old spec: put_in = MONTHLY * months; assert put_in == 60_000 ('sixty thousand dollars over ten years')",
+   "check": "facts.py PUT_IN_TXT '$60,000', CELLS_MATH_TXT '12 × 10 = 120 CELLS', LEFT_TXT '$0 LEFT'"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "The return is an assumption: 7% a year, not guaranteed; no fees, no tax on the growth, no inflation adjustment",
+   "source": "Old spec: ANNUAL = 0.07 ('ASSUMED average return per year (not guaranteed); no fees, no tax on growth'); description 'Assumptions (our own math)'",
+   "check": "facts.py RATE_TXT '7%'; DISCLAIMER_TXT on screen the whole film"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "Sensitivity: at 4% a year the same deposits reach about $73,348 (≈ $73,300); at 10%, about $99,932 (≈ $99,900)",
+   "source": "Old spec: fv_low, fv_high = grow(0.04)[0][-1], grow(0.10)[0][-1] (description: sensitivity)",
+   "check": "facts.py LOW_TXT 'AT 4%: ≈ $73,300', HIGH_TXT 'AT 10%: ≈ $99,900'"
+  },
+  {
+   "lines": [
+    6,
+    7,
+    8
+   ],
+   "fact": "Growth arrives late: growth earned in year 1 is $190.15 (under $200); in year 10, $5,380.34 (over $5,000)",
+   "source": "Old spec: growth[y] = interest earned in year y; asserts growth[0] < 200 ('year one, under two hundred dollars'), growth[-1] > 5_000 ('year ten, over five thousand')",
+   "check": "facts.py Y1_TXT '+$190', Y10_TXT '+$5,380'; the comb's amber per column = growth[y] / 500 cells (0.38 ... 10.76)"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "Growth over the 10 years: $85,525.87 - $60,000 = $25,525.87, about $25,500",
+   "source": "Old spec: gain = fv - put_in; assert 25_000 < gain < 26_000 ('about twenty-five thousand more')",
+   "check": "facts.py GAIN_TXT '+$25,500'; 60,000 + 25,500 == 85,500; 51.05 amber cells"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "The lesson: no shortcut, a steady habit (120 monthly deposits) and patience (10 years)",
+   "source": "Old spec scenes 9-10: 'No shortcut. Just a steady habit and patience.' / 'So what will your five hundred become?'",
+   "check": "wording; 120 = 12 x 10 (facts.months)"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'; 'text' keeps the figures for the captions. Chatterbox (films/_kit/voice.json) voices each line; one line per take so any line can be re-voiced alone with --only.",
+  "Line 12 runs into line 1 when the Short loops: '... what will your five hundred become? Five hundred a month on the side ...'"
+ ]
+}

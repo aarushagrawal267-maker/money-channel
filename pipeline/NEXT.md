@@ -99,3 +99,7 @@
 - 107 Narayana Murthy (old 054; look "1980s office desk under glass", oxblood felt, gold leaf) uploaded
   https://youtu.be/joEM23Q3gos, airs Sat 26 Dec 18:30 IST. Note: its two Eczar weights in `fonts/` are custom
   builds (not in git); rebuild steps at the top of its scene.py. Next: 108 side income (Sat 22:30).
+- 108 side income (old 043; look "the honey house wall", charred cedar, beehive frames, 1 cell = $500) uploaded
+  https://youtu.be/yCGDcMDj8Rs, airs Sat 26 Dec 22:30 IST. **Saturday 26 Dec complete.** Next: Sun 27 Dec 06:30
+  `109` Sara Blakely (old 047, founder), 18:30 `110` no-cost EMI (old 045, financing_traps, ₹), 22:30 news Short
+  (made Sat 26 Dec); Mon 28 Dec 23:30 long L010 Netflix vs Blockbuster.

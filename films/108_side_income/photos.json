@@ -1,0 +1,23 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A freelancer working on a laptop on a wall above a city at dusk (illustrates a side gig)",
+   "kind": "photo",
+   "file": "P01_freelancer_laptop_sunset.jpg",
+   "asset": "freelancer_laptop_sunset",
+   "credit": "homethods",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/146625745@N08/33161286816",
+   "license_ok": true
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The charred cedar wall, the pine hive frames and their honeycomb, the brass hooks and tack, the kraft tags, the stencilled lettering and the crayon notes are drawings made for this film. None is a real product, account or document.",
+  "Every comb is drawn to scale from facts.py: ONE CELL = $500 (one month of the side gig), one column = one year; 12 ivory cells per year are the deposits, facts.GROW_CELLS[y] amber cells (growth[y] / 500, the last one partly filled) are the growth earned that year. The hook's INVESTED frame is the final state of the same build.",
+  "The tally in the last cluster has 120 strokes (10 rows of 12): one per monthly deposit."
+ ]
+}

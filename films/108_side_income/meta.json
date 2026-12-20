@@ -1,0 +1,59 @@
+{
+ "id": "108_side_income",
+ "format": "short",
+ "pillar": "earn_more",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "043_side_income",
+ "title": "$500/Month Side Income: Spent vs Invested for 10 Years",
+ "description": "What is $500 a month of side income worth after 10 years? Spend it and that's $60,000 of extras, and nothing left. Invest it at an assumed 7% a year and it could grow to about $85,500: your own $60,000 plus about $25,500 of growth. Most of that growth comes late: about $190 in year one versus about $5,380 in year ten.\n\nIn the video every honeycomb cell is $500, one month of the side gig, and each column of the frame is one year: ivory cells are your own deposits, amber cells are growth, drawn to scale from the numbers. The frames, tags and lettering are drawings made for this video.\n\nAssumptions (our own math, not a forecast): $500 left after tax, invested at the end of every month for 10 years; a steady 7% yearly return (at 4% it would be about $73,348, at 10% about $99,932); no fees, no tax on the growth, no inflation adjustment. Real returns vary, can be negative and are not guaranteed.\n\nTaxes: in the US, side income is usually subject to income tax, and if you're self-employed with net earnings of $400 or more, self-employment tax of 15.3% (12.4% Social Security + 2.9% Medicare; IRS Tax Topic 554, https://www.irs.gov/taxtopics/tc554, read 25 Nov 2026). Set tax money aside before you invest; rules differ in other countries.\n\nPhoto: freelancer working on a laptop at dusk, by homethods, CC BY 2.0 (full credit below).\n\nFor education only. Not financial advice.\n\n#sideincome #sidehustle #investing #personalfinance",
+ "tags": [
+  "side income",
+  "side hustle",
+  "500 a month invested",
+  "invest 500 a month",
+  "invest 500 a month for 10 years",
+  "compound interest",
+  "spend or invest",
+  "earn more money",
+  "personal finance",
+  "self employment tax"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Ingreso extra de $500 al mes: gastarlo o invertirlo 10 años",
+   "summary": "Gastarlo: $60.000 en 10 años. Invertirlo a un 7% anual supuesto: unos $85.500, de los que unos $25.500 son crecimiento. El crecimiento llega tarde (unos $190 el año 1, $5.380 el año 10) y los impuestos van primero. Ejemplo, no una promesa."
+  },
+  "pt": {
+   "title": "Renda extra de US$500/mês: gastar ou investir por 10 anos",
+   "summary": "Gastar: US$60.000 em 10 anos. Investir a 7% ao ano (suposição): cerca de US$85.500, dos quais uns US$25.500 são crescimento. O crescimento vem no fim (US$190 no ano 1, US$5.380 no ano 10) e os impostos vêm antes. Exemplo, não promessa."
+  },
+  "hi": {
+   "title": "$500 महीने की साइड इनकम: 10 साल खर्च करें या निवेश?",
+   "summary": "खर्च करें तो 10 साल में $60,000। 7% सालाना (अनुमान) पर निवेश करें तो लगभग $85,500, जिसमें करीब $25,500 बढ़त है। बढ़त बाद के सालों में आती है: पहले साल लगभग $190, दसवें साल $5,380। टैक्स पहले अलग रखें। यह उदाहरण है, वादा नहीं।"
+  },
+  "id": {
+   "title": "Sampingan $500/Bulan: Habiskan atau Investasikan 10 Tahun?",
+   "summary": "Dihabiskan: $60.000 dalam 10 tahun. Diinvestasikan dengan asumsi 7% per tahun: sekitar $85.500, sekitar $25.500 di antaranya pertumbuhan. Pertumbuhan datang belakangan ($190 di tahun 1, $5.380 di tahun 10), pajak disisihkan dulu. Contoh, bukan janji."
+  },
+  "de": {
+   "title": "500 $ Nebeneinkommen im Monat: ausgeben oder anlegen?",
+   "summary": "Ausgegeben: 60.000 Dollar in 10 Jahren. Angelegt bei angenommenen 7 % pro Jahr: rund 85.500 Dollar, davon etwa 25.500 Dollar Wachstum. Das Wachstum kommt spät (190 Dollar im 1. Jahr, 5.380 im 10.), die Steuer zuerst. Ein Beispiel, kein Versprechen."
+  },
+  "fr": {
+   "title": "500 $/mois en plus : dépenser ou investir pendant 10 ans ?",
+   "summary": "Dépensés : 60 000 $ en 10 ans. Investis à 7 % par an (hypothèse) : environ 85 500 $, dont environ 25 500 $ de croissance. La croissance arrive tard (190 $ la 1re année, 5 380 $ la 10e) et l'impôt passe d'abord. Un exemple, pas une promesse."
+  }
+ },
+ "sources": [
+  "Own illustration, no market data: every figure is computed in films/108_side_income/facts.py (future value of $500 deposited at each month-end for 10 years at a monthly rate equivalent to 7% a year; growth per year; 4% and 10% sensitivities), copied from the old spec pipeline/specs/043_side_income.py (owner order: remakes use the old research)",
+  "IRS Tax Topic No. 554, Self-employment tax (page last reviewed 09-Nov-2026, read 2026-11-25): 12.4% Social Security + 2.9% Medicare; net earnings of $400 or more. https://www.irs.gov/taxtopics/tc554"
+ ],
+ "thumbnail": {
+  "big": "$85,500",
+  "line": "If invested at 7%",
+  "color": "gold"
+ },
+ "thumb_t": 1.0,
+ "thumb_cut": 1.0
+}

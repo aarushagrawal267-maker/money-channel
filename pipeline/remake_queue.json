@@ -650,7 +650,8 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "108_side_income"
   },
   {
    "old_id": "047_sara_blakely",
