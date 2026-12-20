@@ -1,0 +1,68 @@
+{
+ "id": "113_stock_splits",
+ "format": "short",
+ "pillar": "markets",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "071_stock_splits",
+ "title": "Does a Stock Split Make You Richer? Nvidia's 10-for-1",
+ "description": "Does a stock split make you richer? No. In June 2024 Nvidia did a 10-for-1 stock split: every share became ten shares, each worth a tenth of the price. One share closed at $1,208.88 on Friday, June 7, 2024; split ten ways that is about $120.89 a share, and on Monday, June 10 the stock opened at $120.37. Same company, same value, just more, smaller pieces. Here's what a stock split really does, and why companies do it.\n\nHow it works: holders of record at the close on June 6, 2024 got nine additional shares for each share they owned (distributed after the close on June 7), and the stock traded on a split-adjusted basis from the open on Monday, June 10, 2024. You end up with ten times the shares at a tenth of the price, so you own the same share of the same company.\n\nThe figures: about 2.46 billion shares outstanding before the split (as of May 24, 2024), so about 24.6 billion after. Total value: 2.46 billion x $1,208.88 = about $3 trillion before, and 24.6 billion x $120.888 = the same about $3 trillion after (our calculation, at the June 7, 2024 close). Even the dividend was split: $0.10 a share became $0.01 a share, so ten new shares still pay $0.10. Nvidia said the split was \"to make stock ownership more accessible to employees and investors.\" Prices are past prices shown as examples, not a forecast.\n\nThe lesson: judge a stock by the value of the business, not by its price per share.\n\nSources: NVIDIA Form 8-K and Q1 fiscal 2025 press release (May 22, 2024), and NVIDIA Form 10-Q for the quarter ended April 28, 2024 (cover page, shares outstanding as of May 24, 2024), SEC EDGAR, https://www.sec.gov/edgar; Yahoo Finance NVDA price history (close June 7, 2024 and open June 10, 2024), https://finance.yahoo.com/quote/NVDA/history.\n\nIn the video, the leaded window, the lit glass panes, the roundel, the table and the gold lettering are drawings made for this video, not real documents; the panes are illustrations, not to scale. Photo: the NVIDIA sign in Santa Clara, California, by willbuckner, CC BY 2.0 (full credits below).\n\nNot a stock tip and not a recommendation to buy or sell any stock. Not affiliated with or endorsed by NVIDIA. For education only. Not financial advice.\n\n#stocksplit #nvidia #stockmarket #investing #personalfinance",
+ "tags": [
+  "stock split",
+  "what is a stock split",
+  "does a stock split make you richer",
+  "nvidia stock split",
+  "10 for 1 stock split",
+  "stock split explained",
+  "how stock splits work",
+  "market cap",
+  "share price",
+  "investing basics"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Un split de acciones te hace más rico? Nvidia 10 por 1",
+   "summary": "En junio de 2024, Nvidia dividió cada acción en 10: una acción cerró a 1.208,88 dólares y cada acción nueva valía una décima parte, unos 120,89. Mismas empresa y valor total (unos 3 billones de dólares), solo más trozos. Qué hace de verdad un split y por qué lo hacen las empresas. Fuentes: documentos de NVIDIA ante la SEC, Yahoo Finance. No es una recomendación de inversión ni asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Desdobrar ações deixa você mais rico? O 10 por 1 da Nvidia",
+   "summary": "Em junho de 2024, a Nvidia dividiu cada ação em 10: uma ação fechou a US$ 1.208,88 e cada nova ação valia um décimo, cerca de US$ 120,89. Mesma empresa e mesmo valor total (cerca de US$ 3 trilhões), só mais pedaços. O que um desdobramento faz de verdade e por que as empresas o fazem. Fontes: documentos da NVIDIA na SEC, Yahoo Finance. Não é recomendação de compra nem aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "क्या स्टॉक स्प्लिट से आप अमीर होते हैं? Nvidia का 10-फ़ॉर-1",
+   "summary": "जून 2024 में Nvidia ने हर शेयर को 10 में बाँटा: एक शेयर 1,208.88 डॉलर पर बंद हुआ और हर नया शेयर उसका दसवाँ हिस्सा, लगभग 120.89 डॉलर का था। कंपनी और कुल मूल्य (लगभग 3 ट्रिलियन डॉलर) वही रहे, बस टुकड़े ज़्यादा हुए। स्टॉक स्प्लिट असल में क्या करता है और कंपनियाँ ऐसा क्यों करती हैं। स्रोत: NVIDIA की SEC फाइलिंग, Yahoo Finance। यह स्टॉक टिप या वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Apakah Stock Split Bikin Kaya? Split 10-banding-1 Nvidia",
+   "summary": "Juni 2024, Nvidia memecah tiap saham jadi 10: satu saham ditutup di 1.208,88 dolar dan tiap saham baru bernilai sepersepuluhnya, sekitar 120,89 dolar. Perusahaan dan nilai totalnya sama (sekitar 3 triliun dolar), hanya potongannya lebih banyak. Apa yang sebenarnya dilakukan stock split dan kenapa perusahaan melakukannya. Sumber: dokumen NVIDIA di SEC, Yahoo Finance. Bukan rekomendasi saham dan bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Macht ein Aktiensplit reicher? Nvidias 10-zu-1-Split",
+   "summary": "Im Juni 2024 teilte Nvidia jede Aktie in 10: Eine Aktie schloss bei 1.208,88 Dollar, jede neue Aktie war ein Zehntel wert, rund 120,89 Dollar. Gleiche Firma, gleicher Gesamtwert (rund 3 Billionen Dollar), nur mehr Stücke. Was ein Aktiensplit wirklich bewirkt und warum Firmen ihn machen. Quellen: NVIDIA-Unterlagen bei der SEC, Yahoo Finance. Keine Kaufempfehlung und keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Une division d'actions enrichit-elle ? Nvidia 10 pour 1",
+   "summary": "En juin 2024, Nvidia a divisé chaque action en 10 : une action a clôturé à 1 208,88 $ et chaque nouvelle action valait un dixième, environ 120,89 $. Même entreprise, même valeur totale (environ 3 000 milliards de dollars), juste plus de morceaux. Ce que fait vraiment une division d'actions et pourquoi les entreprises la font. Sources : documents de NVIDIA auprès de la SEC, Yahoo Finance. Ni conseil d'achat ni conseil financier."
+  }
+ },
+ "sources": [
+  "NVIDIA Form 8-K and Q1 FY2025 press release (SEC EDGAR, May 22, 2024): ten-for-one forward stock split; holders of record at the close on June 6, 2024 receive nine additional shares per share, distributed after the close on June 7, 2024; split-adjusted trading from the open on Monday, June 10, 2024; reason 'to make stock ownership more accessible to employees and investors'; dividend $0.10 per share, equivalent to $0.01 post-split",
+  "NVIDIA Form 10-Q for the quarter ended April 28, 2024 (cover page): 2.46 billion shares outstanding as of May 24, 2024",
+  "Yahoo Finance NVDA daily history (split-adjusted), fetched 2026-12-02 for the old spec: close Fri June 7, 2024 = 120.888 (= $1,208.88 pre-split); open Mon June 10, 2024 = 120.37",
+  "All figures carried over from the old spec pipeline/specs/071_stock_splits.py (owner order: remakes use the old research); own arithmetic in films/113_stock_splits/facts.py"
+ ],
+ "thumbnail": {
+  "big": "$1,209 → $120",
+  "line": "Same total value",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/nvidia_hq.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "thumb_t": 0.5,
+ "thumb_cut": 1.0
+}

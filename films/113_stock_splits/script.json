@@ -1,0 +1,187 @@
+{
+ "title": "Does a Stock Split Make You Richer? Nvidia's 10-for-1",
+ "takes": [
+  {
+   "take": "T01_richer",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Does a stock split make you richer?",
+     "spoken": "Does a stock split make you richer?",
+     "hero": "frame 0: a dark leaded window at night. Gold-leaf lettering STOCK SPLIT / RICHER? over two lit amber panes of the same size: 1 SHARE painted $1,208.88; the other cut by the leading into ten pieces, 10 SHARES, $120.89 on each. RICHER? glints on 'richer'",
+     "typed": "STOCK SPLIT · RICHER? · 1 SHARE · $1,208.88 · 10 SHARES · $120.89 · NVIDIA, JUNE 2024",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_june",
+   "lines": [
+    {
+     "id": 2,
+     "text": "In June 2024, Nvidia split its stock 10-for-1.",
+     "spoken": "In June twenty twenty-four, Nvidia split its stock ten-for-one.",
+     "hero": "across to the company window: the NVIDIA sign photo seen through clear leaded glass (six panes); gold leaf NVIDIA over it; JUNE 2024 on 'June', 10-FOR-1 STOCK SPLIT lands on 'ten'",
+     "typed": "NVIDIA · JUNE 2024 · 10-FOR-1 · STOCK SPLIT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_ten",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Every share you held became ten.",
+     "spoken": "Every share you held became ten.",
+     "hero": "down-left to one big amber pane, ONE SHARE painted on it; on 'ten' the leading draws across it (2 x 5) and the pieces are numbered 1 to 10; +9 NEW FOR EACH ONE; HOLDERS OF RECORD AT THE CLOSE, JUNE 6, 2024",
+     "typed": "ONE SHARE · 1-10 · +9 NEW FOR EACH ONE · HOLDERS OF RECORD AT THE CLOSE, JUNE 6, 2024",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_friday",
+   "lines": [
+    {
+     "id": 4,
+     "text": "One share closed Friday at $1,208.88.",
+     "spoken": "One share closed Friday at twelve hundred and eight dollars, eighty-eight cents.",
+     "hero": "the banner above the pane: FRI JUNE 7, 2024 · CLOSE, then $1,208.88 lands on 'twelve' for the whole pane (1 OLD SHARE)",
+     "typed": "FRI JUNE 7, 2024 · CLOSE · 1 OLD SHARE · $1,208.88",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_tenth",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Split ten ways, that's $120.89 each.",
+     "spoken": "Split ten ways, that's one hundred twenty dollars, eighty-nine cents each.",
+     "hero": "÷ 10 on 'ten'; the piece numbers are swapped for $120.89, painted on all ten pieces on 'hundred'",
+     "typed": "÷ 10 · $120.89 · EACH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_monday",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Monday, it opened near $120.",
+     "spoken": "Monday, it opened near one twenty.",
+     "hero": "under the pane a lit ticker strip: MON JUNE 10, 2024 · OPEN, $120.37 lands on 'twenty'",
+     "typed": "MON JUNE 10, 2024 · OPEN · $120.37",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_window",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Same window, just more panes.",
+     "spoken": "Same window, just more panes.",
+     "hero": "up-right back to the company window: every one of its six panes is cut into ten (60), the photo behind does not change; SAME WINDOW lands on 'same', MORE PANES on 'panes'",
+     "typed": "SAME WINDOW · MORE PANES · 6 PANES → 60",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_same",
+   "lines": [
+    {
+     "id": 8,
+     "text": "You own the same share of the same company.",
+     "spoken": "You own the same share of the same company.",
+     "hero": "a gold frame draws round one old pane (now ten pieces): YOUR SLICE, SAME SIZE on 'share'; SAME COMPANY on 'company'",
+     "typed": "YOUR SLICE · SAME SIZE · SAME COMPANY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_count",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Share count: about 2.5 billion became 25 billion.",
+     "spoken": "Share count: about two and a half billion became twenty-five billion.",
+     "hero": "down to the leaded table under the window, BEFORE | AFTER: SHARES 2.46 BILLION lands on 'two', 24.6 BILLION on 'twenty'; ×10",
+     "typed": "BEFORE · AFTER · SHARES · 2.46 BILLION · 24.6 BILLION · ×10 · MAY 24, 2024 · 10-Q",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_value",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Total value? About $3 trillion, before and after.",
+     "spoken": "Total value? About three trillion dollars, before and after.",
+     "hero": "the PRICE row ($1,208.88 | $120.89) and the VALUE row: ≈ $3 TRILLION lands in BEFORE on 'three', the same ≈ $3 TRILLION in AFTER on 'after', a green = between them",
+     "typed": "PRICE · $1,208.88 · $120.89 · VALUE · ≈ $3 TRILLION · AT THE JUNE 7, 2024 CLOSE · OUR CALCULATION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_dividend",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Even the dividend split: 10 cents became 1 cent.",
+     "spoken": "Even the dividend split: ten cents became one cent.",
+     "hero": "down to a green glass roundel: DIVIDEND PER SHARE, $0.10 painted in the middle on 'dividend'; on 'split' the leading cuts it into ten wedges; on 'one' $0.01 A SHARE is swapped in and every wedge reads 1¢; 10 × $0.01 = $0.10",
+     "typed": "DIVIDEND · PER SHARE · $0.10 · $0.01 · 1¢ · 10 × $0.01 = $0.10",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_why",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Why split? Nvidia said: to make stock ownership more accessible to employees and investors.",
+     "spoken": "Why split? Nvidia said: to make stock ownership more accessible to employees and investors.",
+     "hero": "down to WHY SPLIT? in gold leaf; MORE ACCESSIBLE; two lit panes EMPLOYEES (on 'employees') and INVESTORS (on 'investors'); NVIDIA PRESS RELEASE · MAY 22, 2024",
+     "typed": "WHY SPLIT? · MORE ACCESSIBLE · EMPLOYEES · INVESTORS · NVIDIA PRESS RELEASE · MAY 22, 2024",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_judge",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Judge a stock by the value of the business, not its price per share.",
+     "spoken": "Judge a stock by the value of the business, not its price per share.",
+     "hero": "left to the transom: THE LESSON; JUDGE THE BUSINESS lit green on 'business'; NOT THE PRICE PER SHARE on 'price'; the camera whips up the left side onto the frame-0 shot (the Short loops into line 1)",
+     "typed": "THE LESSON · JUDGE THE BUSINESS · NOT THE PRICE PER SHARE",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 071_stock_splits (owner order: no new research). Every fact, source and check below is copied from pipeline/specs/071_stock_splits.py; facts.py re-runs the old asserts and pins every on-screen string.",
+  "NVIDIA Form 8-K and Q1 FY2025 press release (SEC EDGAR, May 22, 2024): 'ten-for-one forward stock split'; each holder of record at the close on June 6, 2024 receives 'nine additional shares' for each share, distributed after the close on June 7, 2024; trading 'on a split-adjusted basis at market open on Monday, June 10, 2024'. -> lines 2, 3 (10-FOR-1, +9 NEW FOR EACH ONE, HOLDERS OF RECORD AT THE CLOSE, JUNE 6, 2024), line 6 (MON JUNE 10).",
+  "Reason given (same press release): 'to make stock ownership more accessible to employees and investors.' -> line 12, quoted word for word (spoken), MORE ACCESSIBLE / EMPLOYEES / INVESTORS on screen, source NVIDIA PRESS RELEASE · MAY 22, 2024.",
+  "Dividend: raised from $0.04 to $0.10 per share, 'equivalent to $0.01 per share on a post-split basis'. Check: 0.10 / 10 = 0.01. -> line 11 ($0.10 -> $0.01 per share, 10 × $0.01 = $0.10).",
+  "NVIDIA Form 10-Q for the quarter ended Apr 28, 2024 (cover page): shares outstanding 'as of May 24, 2024, was 2.46 billion'. After the split: 2.46 billion × 10 = 24.6 billion. Spoken (old spec's assert): 'about two and a half billion became twenty-five billion' (round(24.6) = 25). -> line 9.",
+  "Yahoo Finance NVDA daily history (split-adjusted), fetched 2026-12-02 (old spec): close Fri June 7, 2024 = 120.888 (= $1,208.88 before adjusting for the split); open Mon June 10, 2024 = 120.37. -> line 4 ($1,208.88), line 6 ($120.37, spoken 'near one twenty': old assert 115 < 120.37 < 125).",
+  "Computed: one share after = 1,208.88 / 10 = 120.888, shown and spoken to the cent as $120.89 (line 5). The film never writes 10 × $120.89 = $1,208.88 (that product is $1,208.90); the ten pieces are 'the same $1,208.88' because each is exactly a tenth.",
+  "Computed (old spec, 'our calculation'): value before = 2.46 billion × $1,208.88 = $2.974 trillion; after = 24.6 billion × $120.888 = the same; both 'about three trillion dollars' (old assert round(cap / 1e12) == 3). -> line 10, AT THE JUNE 7, 2024 CLOSE · OUR CALCULATION.",
+  "Calendar check (facts.py): June 6, 2024 was a Thursday, June 7 a Friday, June 10 a Monday.",
+  "The pane, the window's panes and the roundel are cut into SPLIT = 10 pieces each (2 x 5, 6 x 10 = 60, 10 wedges); the window and its panes are an illustration, not to scale (a share is not a sixth of the company).",
+  "No stock tip and no forecast: the film never says to buy or sell Nvidia and makes no price prediction; the prices are past closes and opens."
+ ]
+}

@@ -2549,5 +2549,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "113_stock_splits",
+    "video_id": "Hk-XkZEUing",
+    "url": "https://youtu.be/Hk-XkZEUing",
+    "title": "Does a Stock Split Make You Richer? Nvidia's 10-for-1",
+    "uploaded_at": "2026-12-20T22:54:32Z",
+    "publish_at": "2026-12-28T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

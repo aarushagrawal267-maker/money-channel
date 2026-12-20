@@ -96,7 +96,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "L024_inflation"
   },
   {
    "old_id": "L004_credit_cards_business",
@@ -706,7 +707,7 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "113_stock_splits"
   },
   {

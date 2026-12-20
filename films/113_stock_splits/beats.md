@@ -1,0 +1,21 @@
+# Does a Stock Split Make You Richer? Nvidia's 10-for-1: beat table
+
+13 lines, 0:41.5 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 1.9s | Does a stock split make you richer? | frame 0: a dark leaded window at night. Gold-leaf lettering STOCK SPLIT / RICHER? over two lit amber panes of the same size: 1 SHARE painted $1,208.88; the other cut by the leading into ten pieces, 10 SHARES, $120.89 on each. RICHER? glints on 'richer' | STOCK SPLIT · RICHER? · 1 SHARE · $1,208.88 · 10 SHARES · $120.89 · NVIDIA, JUNE 2024 |
+| 2 | 0:02.5 | 3.2s | In June 2024, Nvidia split its stock 10-for-1. | across to the company window: the NVIDIA sign photo seen through clear leaded glass (six panes); gold leaf NVIDIA over it; JUNE 2024 on 'June', 10-FOR-1 STOCK SPLIT lands on 'ten' | NVIDIA · JUNE 2024 · 10-FOR-1 · STOCK SPLIT |
+| 3 | 0:06.0 | 1.7s | Every share you held became ten. | down-left to one big amber pane, ONE SHARE painted on it; on 'ten' the leading draws across it (2 x 5) and the pieces are numbered 1 to 10; +9 NEW FOR EACH ONE; HOLDERS OF RECORD AT THE CLOSE, JUNE 6, 2024 | ONE SHARE · 1-10 · +9 NEW FOR EACH ONE · HOLDERS OF RECORD AT THE CLOSE, JUNE 6, 2024 |
+| 4 | 0:08.0 | 3.4s | One share closed Friday at $1,208.88. | the banner above the pane: FRI JUNE 7, 2024 · CLOSE, then $1,208.88 lands on 'twelve' for the whole pane (1 OLD SHARE) | FRI JUNE 7, 2024 · CLOSE · 1 OLD SHARE · $1,208.88 |
+| 5 | 0:11.6 | 3.1s | Split ten ways, that's $120.89 each. | ÷ 10 on 'ten'; the piece numbers are swapped for $120.89, painted on all ten pieces on 'hundred' | ÷ 10 · $120.89 · EACH |
+| 6 | 0:15.0 | 1.9s | Monday, it opened near $120. | under the pane a lit ticker strip: MON JUNE 10, 2024 · OPEN, $120.37 lands on 'twenty' | MON JUNE 10, 2024 · OPEN · $120.37 |
+| 7 | 0:17.2 | 1.8s | Same window, just more panes. | up-right back to the company window: every one of its six panes is cut into ten (60), the photo behind does not change; SAME WINDOW lands on 'same', MORE PANES on 'panes' | SAME WINDOW · MORE PANES · 6 PANES → 60 |
+| 8 | 0:19.3 | 2.0s | You own the same share of the same company. | a gold frame draws round one old pane (now ten pieces): YOUR SLICE, SAME SIZE on 'share'; SAME COMPANY on 'company' | YOUR SLICE · SAME SIZE · SAME COMPANY |
+| 9 | 0:21.6 | 3.1s | Share count: about 2.5 billion became 25 billion. | down to the leaded table under the window, BEFORE | AFTER: SHARES 2.46 BILLION lands on 'two', 24.6 BILLION on 'twenty'; ×10 | BEFORE · AFTER · SHARES · 2.46 BILLION · 24.6 BILLION · ×10 · MAY 24, 2024 · 10-Q |
+| 10 | 0:25.0 | 3.4s | Total value? About $3 trillion, before and after. | the PRICE row ($1,208.88 | $120.89) and the VALUE row: ≈ $3 TRILLION lands in BEFORE on 'three', the same ≈ $3 TRILLION in AFTER on 'after', a green = between them | PRICE · $1,208.88 · $120.89 · VALUE · ≈ $3 TRILLION · AT THE JUNE 7, 2024 CLOSE · OUR CALCULATION |
+| 11 | 0:28.8 | 2.8s | Even the dividend split: 10 cents became 1 cent. | down to a green glass roundel: DIVIDEND PER SHARE, $0.10 painted in the middle on 'dividend'; on 'split' the leading cuts it into ten wedges; on 'one' $0.01 A SHARE is swapped in and every wedge reads 1¢; 10 × $0.01 = $0.10 | DIVIDEND · PER SHARE · $0.10 · $0.01 · 1¢ · 10 × $0.01 = $0.10 |
+| 12 | 0:31.8 | 4.9s | Why split? Nvidia said: to make stock ownership more accessible to employees and investors. | down to WHY SPLIT? in gold leaf; MORE ACCESSIBLE; two lit panes EMPLOYEES (on 'employees') and INVESTORS (on 'investors'); NVIDIA PRESS RELEASE · MAY 22, 2024 | WHY SPLIT? · MORE ACCESSIBLE · EMPLOYEES · INVESTORS · NVIDIA PRESS RELEASE · MAY 22, 2024 |
+| 13 | 0:37.0 | 3.2s | Judge a stock by the value of the business, not its price per share. | left to the transom: THE LESSON; JUDGE THE BUSINESS lit green on 'business'; NOT THE PRICE PER SHARE on 'price'; the camera whips up the left side onto the frame-0 shot (the Short loops into line 1) | THE LESSON · JUDGE THE BUSINESS · NOT THE PRICE PER SHARE |

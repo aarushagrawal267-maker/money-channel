@@ -1,0 +1,29 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The NVIDIA sign at 2800 & 2806 Scott Blvd., Santa Clara, California (a photo of the sign; no artwork drawn)",
+   "kind": "photo",
+   "file": "P01_nvidia_hq.jpg",
+   "asset": "nvidia_hq",
+   "credit": "willbuckner",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/160344139@N02/50591924966",
+   "license_ok": true,
+   "crop": [
+    0.049,
+    0.12,
+    0.84,
+    0.93
+   ]
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The leaded window (dark quarries and lead cames), the lit glass panes, the clear-glass window frame over the photo, the dividend roundel, the leaded table, the nameplates, the gold frame and the gold-leaf lettering are drawings made for this film (make_board.py, scene.py). None is a real document, ticker or certificate; no logo is drawn (the NVIDIA logo appears only on the real sign in the photo).",
+  "The panes are illustrations, not to scale: one amber pane = one share, cut by the leading into SPLIT = 10 pieces (2 x 5); the company window's six panes are each cut into ten (60); the roundel is cut into ten wedges of 1 cent. A share is not a sixth of the company.",
+  "Every figure painted on the glass comes from facts.py (the old spec 071's sourced numbers and asserts): $1,208.88 (close Fri June 7, 2024), $1,208.88 ÷ 10 = $120.888 shown as $120.89, $120.37 (open Mon June 10, 2024), 2.46 -> 24.6 billion shares, about $3 trillion both ways (our calculation), $0.10 -> $0.01 dividend per share."
+ ]
+}

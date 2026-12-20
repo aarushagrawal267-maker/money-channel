@@ -120,3 +120,9 @@
   under 1.9 MB. Next: 112 McDonald's rent (old 056, Mon 18:30), then stock splits (old 071, Mon 22:30).
 - 112 McDonald's rent (old 056; look "the surveyor's plat", ivory drafting linen, red property lines, engineer's
   scale) uploaded https://youtu.be/nt_qXyhl40w, airs Mon 28 Dec 18:30 IST. Next: 113 stock splits (old 071, Mon 22:30).
+- 113 stock splits (old 071; look "the broker's window at night", leaded glass, gold leaf, lit panes) uploaded
+  https://youtu.be/Hk-XkZEUing, airs Mon 28 Dec 22:30 IST. **Monday 28 Dec complete** (111, 112, 113 + long L023).
+  Plan: Wed 30 Dec 23:30 long `L024_inflation` (old L006, 4 stages, started 21 Dec). Tue 29 Dec Shorts: 06:30 payday
+  loans (old 069, financing_traps), 18:30 LEGO (old 065, case_study), 22:30 side hustle tax (old 074, earn_more).
+  Wed 30 Dec: 06:30 mortgage prepay (old 048, money_math), 18:30 Starbucks (old 060, business), 22:30 S&P top 10
+  (old 072, markets).
