@@ -3,10 +3,11 @@
 Long cinematic film, 1920x1080, **7:42.0 (461.95 s)**, 110 lines, 1,383 spoken words, 6 takes. "Netflix vs Blockbuster: Why
 Blockbuster Really Failed". Airs Monday 28 Dec 2026, 23:30 IST. Remake of `L010_netflix_blockbuster` (owner order: no
 new research; only the old spec's facts). Built in stages by several agents (stage 1: 20 Dec 2026).
-**STATE: STAGE 2 DONE (20 Dec 2026).** Stage 1: facts, script, voice (FROZEN), metadata, photos, layout, scaffolding and
-chapter 1. Stage 2: the four chapter-1 fixes from the review, **chapters 2 and 3 built and reviewed** (contact sheets,
-strips, 720p drafts with voice). Chapters 4-6 and the finale are still placeholders (the film builds and probes end to
-end). Nothing is uploaded, scheduled, committed or pushed. Read "Done (stage 2)" below before building chapter 4.
+**STATE: STAGE 3 DONE (20 Dec 2026).** Stage 1: facts, script, voice (FROZEN), metadata, photos, layout, scaffolding and
+chapter 1. Stage 2: the four chapter-1 fixes, chapters 2 and 3. Stage 3: **chapters 4 and 5 built and reviewed** (contact
+sheets, strips incl. the turns 3->4, 4->5, 5->6, 720p drafts with voice, frames pulled at every hit word). Chapter 6 and
+the finale are still placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
+pushed. Read "Done (stage 3)" below before building chapter 6.
 
 Models for structure and quality: `films/L022_compounding/` (finished, the newest; same stage plan, same `ctx` pattern,
 same turn and end-screen method) and `films/L021_apple_1997/` (a business story). This film must NOT look like them: it
@@ -282,6 +283,127 @@ motif: **ONE TOKEN = $100M** (Blockbuster = rental CASES, Netflix = DISCS). The 
 - The turn: only the moves into and out of it were eased (chapter keys + the slate hold); the 0.75 s swoop round the loop
   is unchanged (peak ≈300, like the internal whips). Judge it again in the full 1080p render (stage 4).
 
+## Done (stage 3, 20 Dec 2026)
+
+### What chapter 4 contains (`chapters/ch04.py`, reel 4, y = 9000, visited LEFT -> RIGHT; read its docstring)
+- A k0 (x = 0), lines 48-50: BLOCKBUSTER · ONE CASE = $100M; right: TWO COLUMNS of cases (6 a row, cell 86), both standing
+  at 2000's 49.6 from the arrival ($4.96B over the left one, 2000 under it); on "grew" the right column grows to 60.5;
+  2004 (300, left) and 2004 under the column on "two thousand four"; a cerise THE PEAK stamp on "peak"; 9,094 STORES on
+  "nine", US, ITS TERRITORIES + 24 MORE COUNTRIES on "twenty-four" (`F.COUNTRIES_S`; rule 5: not "24 other countries"),
+  84,300 EMPLOYEES on "eighty-four", $6.05B (cerise) over the grown column on "six".
+- B k1 (4600), lines 51-55: **the timeline that runs along this reel** (`items.DateRail`, `F.RAIL_SPAN` MAY 2004 .. JUN
+  2007, the years printed in a black band like a film's edge code) wipes on at "fight back", THE FIGHT BACK · 2004–2007
+  (right); AUG 2004 · BLOCKBUSTER ONLINE (above the band) on "August"; JAN 1, 2005 (below) on "January"; ch2's LATE FEE
+  sticker (on the frame from the arrival) FLIPS to ZERO LATE FEES on "dropped" (ch2 F's flip: Blockbuster copies Netflix's
+  selling point); 4,500+ COMPANY-OPERATED US STORES on "company" (rule 5: "US company stores" is in the caption text);
+  right: LATE FEES, 2005 · ITS OWN ESTIMATE over 4.5 dashed cases (cell 250) and $???M–$???M; $400M–$450M (cerise) and
+  four cerise cases on "four hundred", the half case on "fifty" (`F.FEES05_TOK`); on "gave" the cases fade to hatched
+  losses (`Tokens` paint "loss") and a cerise GIVEN UP stamp slams.
+- C k2 (9200), lines 56-57: the timeline again as the frame's HEADER (y - 680, h 110; earlier events lit, the cerise line
+  runs on to NOV 1, 2006 on "six"); TOTAL ACCESS (260) on "Total", BLOCKBUSTER'S NEW PLAN; three drawn icons from the
+  arrival (`items.Icon`: a computer, a home, a store); RENT ONLINE (curved arrow computer -> home) on "Rent", RETURN TO A
+  STORE (home -> store) on "return", FREE RENTAL IN STORE (cerise, store -> home, below) on "free". Rule 5: "free in-store
+  rental" is spoken, so FREE RENTAL IN STORE.
+- D k3 (13800), lines 58-61: header runs on to YEAR-END 2006 on "end"; ONLINE SUBSCRIBERS, a RACE on one scale (7M = 2000
+  px, dark lanes): Blockbuster's bar grows linearly from "working" and 2.2M lands on "two point two"; Netflix's bar shoots
+  past on "Netflix", 6.3M (cerise) on "six"; right, from the arrival: a TAKE 2 slate (HIS ACCOUNT · 2007 / TAKE 2 / PER
+  JOHN ANTIOCO) that claps on "says", a case + a disc, MERGER TALKS on "merger"; notes: SUBSCRIBERS: BLOCKBUSTER 10-K FOR
+  2006 · NETFLIX 10-K FOR 2009 and TAKE 2: (his LinkedIn post, Next TV). The merger talks are NOT on the timeline (it
+  carries only the filings' dates).
+- E k4 (18400), lines 62-63: header runs on to JAN 16, 2007 on "seven"; a drawn computer screen (NETFLIX under it): WATCH
+  NOW on "Watch", a cerise play button on "streaming", a cerise +$0 EXTRA sticker on its corner on "no extra" (`F.FREE_EXTRA`;
+  rule 5: "no extra cost" is spoken); right: titles as FILM FRAMES (`draw_token` kind "frame", ONE FRAME = 1,000 TITLES):
+  STREAMING ~1,000 (cerise, one frame) on "thousand", DVD LIBRARY 70,000+ (70 frames, 14 a row) on "seventy"; dashed
+  frames and ? figures wait from the arrival.
+- F k5 (23000), lines 64-65: line 64 CLOSE (zoom 1.2) on the left half: the small screen, ~1,000 TITLES ringed on "titles",
+  the screen turns cerise on "computer", the half sinks back (`Veil` 0.55) on "dismiss"; line 65 pulls back: HOW DISRUPTION
+  STARTS, three cerise tags SMALL / WORSE / CHEAP on their words (~1,000 VS 70,000+ · ON A PC SCREEN · +$0 EXTRA); a cerise
+  arrow out RIGHT on "try". Last key `E(65) - 0.15`.
+
+### What chapter 5 contains (`chapters/ch05.py`, reel 5, y = 12000, visited RIGHT -> LEFT; read its docstring)
+- A k0 (x = 23000), lines 66-69: lines 66-67 CLOSE (zoom 1.17) on the left column: John Antioco's card (BLOCKBUSTER'S CEO)
+  from the arrival; **the whole frame BLINKS** (`items.Shutter`: two black lids, curved like eyelids, close and open over
+  the window) on "blinked"; Carl Icahn's card (BOARD MEMBER · ACTIVIST INVESTOR) drops in; a cerise zigzag (the clash)
+  between them on "clashed", a grey HIS ACCOUNT tag, JOHN ANTIOCO, HARVARD BUSINESS REVIEW, APRIL 2011 (`F.SRC_HBR`).
+  Line 68 pulls back: Jim Keyes' card (NEW CHAIRMAN AND CEO / Jim Keyes / JUL 2, 2007 · PRESS RELEASE) on "July"; on
+  "replaced" Antioco's name is struck in cerise and a cerise arrow points to Keyes. Line 69: TOTAL ACCESS · 10-K FOR 2007:
+  FREE SWAPS (a store icon) and a cerise LIMITED stamp on "limited"; PRICES (a screen icon) with a cerise arrow up on
+  "raised", FROM DEC 27, 2007 (`F.PRICE_UP_DATE`).
+- B k1 (18400), lines 70-71: REVENUE, 2005–2009 · ONE SCALE ($6B = 1100 px, a baseline and years); both lines wait as dashed
+  ghosts (`Series(dash=)`); Blockbuster's line (case markers) draws on "revenue had slid", $4.06B (cerise) on "four", $5.55B
+  on "five"; Netflix's line (disc markers) on "grew", $682M on "seven", $1.67B (cerise) on "one point seven".
+- C k2 (13800), lines 72-74: 2009 · ONE TOKEN = $100M; BLOCKBUSTER · NET LOSS: 5.6 hatched cerise cases on "lost"
+  (`F.LOSS09_TOK`), −$558.2M on "five"; NETFLIX · NET INCOME: 1.2 discs on "profit" (`F.PROFIT09_TOK`), +$115.9M on
+  "hundred"; right, from the arrival: a typeset excerpt of the 2009 10-K (R8) "substantial doubt about our ability to
+  continue as a going concern", ringed on "substantial", underlined on "keep going".
+- D k3 (9200), lines 75-76: BLOCKBUSTER STORES · ONE LIGHT = 100 STORES: 91 lit shop windows (13 x 7, `draw_token` kind
+  "light"; `F.LIGHTS`), 2004 · THE PEAK 9,094 from the arrival (spoken in ch4); from "went" 26 windows go dark one by one in
+  a seeded random order (all out 0.25 s before the figure); YEAR-END 2009 6,520 (cerise) on "six"; 9,094 ringed on "nine".
+- E k4 (4600), lines 77-79: three blocks, figures "?" from the arrival: P03 (a store closing) + a cerise CHAPTER 11 stamp
+  on "bankruptcy", SEPT 23, 2010 on "twenty-third", ~$1B OF DEBT (cerise) on "billion"; ~3,000 US STORES LEFT on "three",
+  NETFLIX 15M+ on "fifteen", MEMBERS, BY ITS OWN COUNT (`F.NFMEM10_NOTE`: AFP says "claims"); APRIL 2011 on "April", DISH on
+  "Dish", $320M (cerise) + 3.2 cases on "three", THE WINNING BID and a cerise SOLD stamp on "bid".
+- F k5 (0), lines 80-86: lines 80-82 THE LAST STORES in three columns (all three pictures from the arrival): a store icon
+  crossed out in cerise on "closed", 2014 on "fourteen", COMPANY STORES: ALL SHUT -> a store stamped CLOSED on "closed", MARCH
+  2019, PERTH, AUSTRALIA -> P01 (Bend, ch1 B's photo) ringed and 1 LEFT on "one", BEND, OREGON; note FORTUNE, MAR 7, 2019 ·
+  BEND PHOTO, 2021. They fade at `L(83) - 0.45`; a strip of film lies there (`DayStrip(full=True)`: unexposed black frames)
+  and exposes frame by frame: IGNORE IT (a shut eye) on "Notice", struck in cerise on "ignore" -> SAW IT (an eye) on "saw" ->
+  BUILT IT (a loop) on "built" -> PULLED BACK (cerise frame, a U-turn) on "pulled", with ONLINE · 2004 / TOTAL ACCESS · 2006
+  / PRICES UP · 2007 under them; a cerise ring round PULLED BACK on "real"; a cerise arrow out LEFT on "mistake". Last key
+  `E(86) - 0.15`. Rule 5: "the real mistake" is not typed in the chapter (the tape note has it: see Unsure).
+
+### Added in stage 3
+- `items.py` (docstring updated): `DateRail`, `Icon` / `draw_icon` (screen, home, store, eye, eye_closed, loop, uturn),
+  `CurveArrow`, `Series` (+ `dash=`), `Shutter`, `Zigzag`; `draw_token` kinds "frame" and "light"; `Tokens`: a second paint
+  fades from the first paint's style (accent -> loss), not from ink (ch1-3 unchanged: they never stack paints); `Block(ease=)`;
+  `DayStrip`: any `draw_icon` icon, `full=True`. New text items carry `texts_for_check` (textsize.py), `check_rect` (margin.py
+  now uses it) and `texts` (rule4.py).
+- `facts.py` (stage-3 block below the stage-2 one, all asserted; `python3 facts.py` passes): `COUNTRIES_S`, `COL_ROW`,
+  `RAIL_SPAN`, `RAIL_AT` (timeline positions; dates = `DATES_04`), `YEAREND06`, `FEES05_NOTE`, `SUBS_SCALE`, `TITLE_UNIT`,
+  `STREAM_FRAMES` 1 / `DVD_FRAMES` 70, `TITLE_UNIT_S`, `FREE_EXTRA` +$0 EXTRA, `REV_SCALE`, `LOSS09_TOK` 5.6, `PROFIT09_TOK`
+  1.2, `LIGHT`, `LIGHTS` (91 84 78 74 65), `LIGHT_UNIT`, `YEAREND09`, `NFMEM10_NOTE`, `SRC_B06`, `SRC_N09`, `SRC_N07`,
+  `SRC_HBR`, `SRC_KEY`, `SRC_B07`, `SRC_B09`, `SRC_CH`, `SRC_D`.
+- `script.json`: `hero` / `typed` of lines 48-86 rewritten to what is built (text / spoken / gap_after diffed: unchanged);
+  `make_beats.py` re-run: 0 warnings (it caught "US COMPANY STORES": fixed). `photos.json`: recreations R7 (the ch4-5
+  drawings) and R8 (the 2009 10-K excerpt). Photos used in ch4-5: P03 (ch5 E), P01 (ch5 F). **P08 is not used** (its
+  caption would have needed a fact the sources do not have): it drops out of the credits.
+- Scratch tool `margin.py` reads `check_rect` and Sticker boxes.
+
+### Checks (stage 3)
+- `out/contact_ch04.jpg` (a still per line + 10 extras), `out/contact_ch05.jpg` (a still per line + 20 extras),
+  `out/strips_ch04.jpg` (the turn 3->4, every move, the pull-back in F, the turn 4->5) and `out/strips_ch05.jpg` (the turn in
+  and the blink, A's pan, every move, F's swap from the last stores to the strip, the turn 5->6), 720p drafts with voice
+  `out/draft_ch04.mp4` (185.8-262.4 s) and `out/draft_ch05.mp4` (259.9-350.2 s), frames pulled at every hit word
+  (`scratchpad/L023/draft4_frames.jpg`, `draft5_frames.jpg`): every hit lands on its word.
+- `margin.py 186 350` (5 %) finds nothing; at 7 % only the timeline band of the C-E headers (5.5-6.8 %, a band, its year type
+  inside it is lower). `textsize.py 186 350 0.1 21` finds one: ch4 A's note at 16.7 px at 187.8 s, while the turn holds REEL 4's
+  slate at zoom 0.575 (the note is just outside the frame's right edge then: the tool tests its anchor): nothing to fix. `rule4.py 186 262 48 65` / `260 350 66 86`:
+  only dates (the tool reads 2007 as three words), the excerpt's own words, and the reel-5 tape note (see Unsure).
+- The ch3 -> ch4 turn re-probed (strip row 1 of `strips_ch04.jpg`): clean (tape note, loop, REEL 4 slate, arrival on A).
+
+### What stage 4 must know
+- **Sound**: the new items cue their own sounds (`DateRail` slide + a tick per event, `Icon` pop, `CurveArrow` / `Series` /
+  `Zigzag` pencil, `Shutter` whoosh + click at the blink, 262.66 / 262.81 s). Silent on purpose, worth a cue: ch4 B's
+  sticker flip (`sfx=False`; the flip at `W(53, "dropped") - 0.08` ≈ 209.04 s), ch5 D's lights going dark (≈ 299.77-302.03 s:
+  soft clicks), ch4 D's bars (Block: no sound; the 2.2M / 6.3M Lands tick). **The film's one boom**: ch5 F's ring on "real"
+  (`W(86, "real")` = 346.82 s) is the natural place ("That was the real mistake").
+- Chapter 6 can call back: the timeline band (`DateRail`, a header at y - 680), the film-frame unit (titles), the light unit
+  (stores), the strip (`DayStrip(full=True)`) and the `Icon`s (screen, store, loop). ch6 A starts at x = 0 after the 5->6
+  turn (left zone).
+- `ctx.W` traps met here: W(59, "two", nth=1) is "two point two"; W(71, "one") is "one point seven"; W(78, "three") /
+  W(79, "three") are the first three of each line; "no" in line 62 would match "Now" (W(62, "no extra") used); W(67, "Eye")
+  for Icahn's spoken "Eye-kahn".
+
+### Unsure (stage 3)
+- **The reel-5 tape note** (`F.PAYOFF[5]` = THE REAL MISTAKE · IT PULLED BACK, stage 1) repeats lines 85-86 word for word
+  ("pulled back", "the real mistake") right after they are spoken; LAYOUT said rule 3 forbids typing "the real mistake".
+  Left as stage 1 set it (the six tape notes are re-set in the finale); stage 4 may reword it (e.g. THE MISTAKE · IT BLINKED).
+- ch5 B's dashed ghost lines show the two trends before the voice gives the figures (no number shows early).
+- ch5 E's CHAPTER 11 stamp sits on P03 again (as in ch1 B): a deliberate callback to the hook.
+- ch4 D's and ch5 A's TAKE / HIS ACCOUNT framing: the merger talks are his LinkedIn account, the clash with the board is
+  his HBR piece; both are labelled HIS ACCOUNT with the source on screen.
+- ch5 F col 1 says COMPANY STORES: ALL SHUT for 2014 (the voice: "company-owned stores were all closed by 2014").
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Visited | Tape note planted after it | State |
@@ -289,8 +411,8 @@ motif: **ONE TOKEN = $100M** (Blockbuster = rental CASES, Netflix = DISCS). The 
 | 1 The $50M no | `chapters/ch01.py` | 1-16 | 0.40 | 59.32 | 58.9 s | 178 | R -> L | THE $50M NO · THE MISTAKE CAME LATER (left) | BUILT (stage 1, fixed in stage 2) |
 | 2 The late fee | `chapters/ch02.py` | 17-29 | 61.32 | 106.77 | 45.4 s | 148 | L -> R | LATE FEES · 16.1% OF REVENUE (right) | BUILT (stage 2) |
 | 3 The meeting | `chapters/ch03.py` | 30-47 | 108.77 | 186.06 | 77.3 s | 232 | R -> L | TWO VERSIONS · ONE ANSWER: NO (left) | BUILT (stage 2) |
-| 4 The fight back | `chapters/ch04.py` | 48-65 | 188.06 | 260.16 | 72.1 s | 217 | L -> R | THE FIGHT BACK · $400M–$450M GIVEN UP (right) | placeholder |
-| 5 The blink | `chapters/ch05.py` | 66-86 | 262.16 | 347.54 | 85.4 s | 269 | R -> L | THE REAL MISTAKE · IT PULLED BACK (left) | placeholder |
+| 4 The fight back | `chapters/ch04.py` | 48-65 | 188.06 | 260.16 | 72.1 s | 217 | L -> R | THE FIGHT BACK · $400M–$450M GIVEN UP (right) | BUILT (stage 3) |
+| 5 The blink | `chapters/ch05.py` | 66-86 | 262.16 | 347.54 | 85.4 s | 269 | R -> L | THE REAL MISTAKE · IT PULLED BACK (left) | BUILT (stage 3) |
 | 6 The lessons | `chapters/ch06.py` | 87-108 | 349.54 | 445.63 | 96.1 s | 306 | L -> R | $50M TODAY · ≈ EVERY 9.7 HOURS (right) | placeholder |
 | Finale | `chapters/finale.py` | 109-110 | 446.23 | 456.62 | 10.4 s + 5.33 s tail (end 461.95) | 33 | the whole film | (re-set the six tape notes big) | placeholder |
 
@@ -355,7 +477,9 @@ Written for L023: `CuttingRoom` (the board; `base()` redraws the plain board), `
 `Arrow`, `Block`, `Hatch`, `Shift`, `Bracket`, `Words`, `Grow` (L022) and `Excerpt`, `NameCard`, `QuoteSlip` (L021;
 white paper, dark ink, cerise quote mark). ch01.py has a tiny `HalfDisc` (one big still token). Worth copying when
 needed: L021 `LoopArrow` (subscription / Total Access loops), `Entries`, `ListSlip`, `PlainCards`, `Heads`; L022
-`ReSign` (the finale's re-set signs), `LitWords`, `Panel`.
+`ReSign` (the finale's re-set signs), `LitWords`, `Panel`. Stage 2 added `BigToken`, `Sticker`, `DayStrip`, `Mailer`,
+`Marker`, `LoopArrow`; stage 3 added `DateRail`, `Icon` / `draw_icon`, `CurveArrow`, `Series`, `Shutter`, `Zigzag` and the
+token kinds "frame" / "light" (see "Added in stage 3").
 
 ### Coordinates and the safe box
 
@@ -413,7 +537,8 @@ Scratch tools (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-5
 
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p
       drafts; the four chapter-1 fixes; STATE.md updated.
-- [ ] Stage 3: chapters 4 and 5, the same.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts, frames at every hit word; STATE.md updated.
 - [ ] Stage 4: chapter 6 (ends ON its tape note, P_END at about 60 %), `chapters/finale.py` (one zoom about P_END, the six
       tape notes re-set big), continuity and sound passes (the slates' clicks are cued already; one boom: ch5's "That
       was the real mistake" or ch3's PASSED), full 1080p render and review, `credits.md`, `thumb_t` (frame 0 holds still

@@ -333,3 +333,59 @@ SRC_TAKE2 = ("JOHN ANTIOCO, LINKEDIN POST", "AS REPORTED BY NEXT TV, JUN 3, 2022
 assert " · ".join(SRC_TAKE1) == SRC_BOOKS and ", ".join(SRC_TAKE2) == SRC_ANTIOCO
 TALKS_LATER = "EARLY 2007"                                             # [M] Antioco: serious merger talks only in early 2007
 DOTCOM = "2000 · DOT-COM BUST"                                         # the old spec's line ("as the dot-com bubble burst")
+
+# ==================================================================== film-only checks (stage 3, 20 Dec 2026: chapters 4-5)
+# Arithmetic and on-screen forms of the figures above; no new data.
+# ---- ch4 A: 2000 -> 2004, two columns of cases (BB00_TOK 49.6 -> BB04_TOK 60.5): "Blockbuster still grew"
+assert BB04_TOK > BB00_TOK and BB_STORES[2004] > BB_STORES[2000]
+COUNTRIES_S = f"US, ITS TERRITORIES + {COUNTRIES} MORE COUNTRIES"               # [B04] (rule 5: not "24 other countries", spoken)
+assert round(BB_EMPLOYEES_2004, -3) == 84_000                          # "around eighty-four thousand" (on screen 84,300)
+COL_ROW = 6                                                            # cases a row in the two columns
+assert -(-BB04_TOK // COL_ROW) == 11 and -(-BB00_TOK // COL_ROW) == 9      # rows (ceil)
+# ---- ch4 B-E: the timeline that runs along reel 4 (positions in years on one ruler; the dates are DATES_04)
+RAIL_SPAN = (2004 + 4 / 12, 2007 + 5 / 12)                             # MAY 2004 .. JUN 2007 (the ruler's ends)
+RAIL_AT = dict(online=2004 + 7.5 / 12, nofee=2005.0, total=2006 + 10 / 12, yearend06=2007.0, watch=2007 + 15 / 365)
+assert DATES_04["online"] == "AUG 2004" and DATES_04["nofee"] == "JAN 1, 2005" and DATES_04["total"] == "NOV 1, 2006"
+assert DATES_04["watch"] == "JAN 16, 2007" and all(RAIL_SPAN[0] < v < RAIL_SPAN[1] for v in RAIL_AT.values())
+YEAREND06 = "YEAR-END 2006"                                            # [B06] "at end of 2006" (rule 5: not "end of 2006")
+# ---- ch4 B: the late fees given up (FEES05_TOK = 4 .. 4.5 cases), its own estimate
+FEES05_NOTE = "LATE FEES, 2005  ·  ITS OWN ESTIMATE"
+assert FEES05_TOK[1] - FEES05_TOK[0] == 0.5                            # the range: half a case
+# ---- ch4 D: the subscriber race at year-end 2006 (bars on one scale)
+SUBS_SCALE = 7e6                                                       # the race track's length
+assert BB_ONLINE_SUBS_2006 < NF_SUBS[2006] < SUBS_SCALE
+# ---- ch4 E: titles as film frames, ONE FRAME = 1,000 TITLES
+TITLE_UNIT = 1_000
+STREAM_FRAMES, DVD_FRAMES = STREAM_TITLES // TITLE_UNIT, DVD_TITLES // TITLE_UNIT     # 1 vs 70
+assert (STREAM_FRAMES, DVD_FRAMES) == (1, 70) and (STREAM_S, DVD_S) == ("~1,000", "70,000+")
+TITLE_UNIT_S = f"ONE FRAME = {TITLE_UNIT:,} TITLES"
+FREE_EXTRA = "+$0 EXTRA"                                               # [N07] "at no additional cost" (rule 5: not "no extra cost")
+# ---- ch5 B: revenue 2005-2009, one scale ($6B)
+REV_SCALE = 6e9
+assert max(BB_REV_0509.values()) < REV_SCALE and sorted(BB_REV_0509) == sorted(NF_REV_0509) == list(range(2005, 2010))
+assert all(NF_REV_0509[y] < NF_REV_0509[y + 1] for y in range(2005, 2009))          # Netflix grew every year
+assert BB_REV_0509[2009] < BB_REV_0509[2005]                                         # Blockbuster slid
+# ---- ch5 C: 2009 in tokens (a loss is cerise and hatched)
+LOSS09_TOK = round(tokens(BB_NET_LOSS_2009), 1)                        # 5.6 cases lost
+PROFIT09_TOK = round(tokens(NF_NET_INC_2009), 1)                       # 1.2 discs of profit
+assert (LOSS09_TOK, PROFIT09_TOK) == (5.6, 1.2)
+# ---- ch5 D: the stores as lights, ONE LIGHT = 100 STORES (year-end counts, [B04] [B06] [B09])
+LIGHT = 100
+LIGHTS = {y: round(BB_STORES[y] / LIGHT) for y in (2004, 2006, 2007, 2008, 2009)}    # 91 84 78 74 65
+assert LIGHTS[2004] == 91 and LIGHTS[2009] == 65 and LIGHTS[2004] == 13 * 7
+assert all(LIGHTS[a] > LIGHTS[b] for a, b in ((2004, 2006), (2006, 2007), (2007, 2008), (2008, 2009)))
+LIGHT_UNIT = f"ONE LIGHT = {LIGHT} STORES"
+YEAREND09 = "YEAR-END 2009"                                            # [B09] stores at end of 2009 ("by the start of 2010")
+# ---- ch5 E / F: the fall
+assert DISH_S == "$320M" and abs(DISH_TOK - 3.2) < 1e-9 and (CLOSED_ALL, LAST_STORE) == (2014, 2019)
+NFMEM10_NOTE = "MEMBERS, BY ITS OWN COUNT"                             # [CH] "Netflix, which claims more than 15 million members"
+# ---- sources on screen (chapters 4-5)
+SRC_B06 = "BLOCKBUSTER 10-K FOR 2006"
+SRC_N09 = "NETFLIX 10-K FOR 2009"
+SRC_N07 = "NETFLIX PRESS RELEASE, JAN 16, 2007"
+SRC_HBR = "JOHN ANTIOCO, HARVARD BUSINESS REVIEW, APRIL 2011"
+SRC_KEY = "BLOCKBUSTER PRESS RELEASE, JUL 2, 2007"
+SRC_B07 = "BLOCKBUSTER 10-K FOR 2007"
+SRC_B09 = "BLOCKBUSTER 10-K FOR 2009 (FILED MAR 16, 2010)"
+SRC_CH = "AFP, SEPT 23, 2010"
+SRC_D = "AFP, APR 6, 2011"

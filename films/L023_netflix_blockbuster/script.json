@@ -369,21 +369,21 @@
      "id": 48,
      "text": "Blockbuster still grew. In 2004, it hit its peak.",
      "spoken": "Blockbuster still grew. In two thousand four, it hit its peak.",
-     "hero": "ch4 A: 2004 · THE PEAK",
-     "typed": "2004"
+     "hero": "ch4 A: BLOCKBUSTER · ONE CASE = $100M; two columns of cases, both at 2000's 49.6 ($4.96B); the right one grows to 60.5 on 'grew'; 2004 (big) and 2004 under the column on 'two thousand four'; a cerise THE PEAK stamp on 'peak'",
+     "typed": "BLOCKBUSTER · ONE CASE = $100M · $4.96B · 2000 · 2004 · THE PEAK"
     },
     {
      "id": 49,
      "text": "About 9,100 stores, in the US and 24 other countries, and around 84,000 employees.",
      "spoken": "About nine thousand one hundred stores, in the United States and twenty-four other countries, and around eighty-four thousand employees.",
-     "hero": "ch4 A: 9,094 STORES · US + 24 OTHER COUNTRIES · 84,300 EMPLOYEES (2004 10-K)",
-     "typed": "9,094 · 84,300"
+     "hero": "ch4 A: 9,094 STORES on 'nine'; US, ITS TERRITORIES + 24 MORE COUNTRIES on 'twenty-four'; 84,300 EMPLOYEES on 'eighty-four' (10-K for 2004)",
+     "typed": "9,094 STORES · US, ITS TERRITORIES + 24 MORE COUNTRIES · 84,300 EMPLOYEES"
     },
     {
      "id": 50,
      "text": "And just over $6 billion in revenue.",
      "spoken": "And just over six billion dollars in revenue.",
-     "hero": "ch4 A: $6.05B = 60.5 cases, ITS BEST YEAR",
+     "hero": "ch4 A: $6.05B (cerise) over the grown 2004 column on 'six'",
      "typed": "$6.05B",
      "gap_after": 0.5
     },
@@ -391,35 +391,35 @@
      "id": 51,
      "text": "And it did fight back, hard.",
      "spoken": "And it did fight back. Hard.",
-     "hero": "ch4 B: a timeline rail 2004 ... 2007 waits (THE FIGHT BACK)",
-     "typed": ""
+     "hero": "ch4 B: the timeline that runs along reel 4 (MAY 2004 .. JUN 2007, years in a black band) wipes on at 'fight back'; THE FIGHT BACK · 2004–2007; ch2's LATE FEE sticker and 4.5 dashed cases ($???M–$???M, LATE FEES, 2005 · ITS OWN ESTIMATE) wait",
+     "typed": "THE FIGHT BACK · 2004–2007 · LATE FEE · LATE FEES, 2005 · ITS OWN ESTIMATE"
     },
     {
      "id": 52,
      "text": "In August 2004, it launched Blockbuster Online.",
      "spoken": "In August two thousand four, it launched Blockbuster Online.",
-     "hero": "ch4 B: AUG 2004 · ONLINE on 'August'",
-     "typed": "AUG 2004"
+     "hero": "ch4 B: AUG 2004 · BLOCKBUSTER ONLINE lights on the timeline on 'August'",
+     "typed": "AUG 2004 · BLOCKBUSTER ONLINE"
     },
     {
      "id": 53,
      "text": "On January 1st, 2005, it dropped late fees at its US company stores.",
      "spoken": "On January first, two thousand five, it dropped late fees at its company stores in the United States.",
-     "hero": "ch4 B: JAN 1, 2005 · LATE FEES DROPPED · 4,500+ US COMPANY STORES",
-     "typed": "JAN 1, 2005 · 4,500+"
+     "hero": "ch4 B: JAN 1, 2005 on 'January'; the LATE FEE sticker flips to ZERO LATE FEES on 'dropped' (ch2 F's flip: Blockbuster copies Netflix's selling point); 4,500+ COMPANY-OPERATED US STORES on 'company'",
+     "typed": "JAN 1, 2005 · ZERO LATE FEES · 4,500+ · COMPANY-OPERATED US STORES"
     },
     {
      "id": 54,
      "text": "Blockbuster estimated those fees would have brought in $400 to $450 million in 2005.",
      "spoken": "Blockbuster estimated those fees would have brought in four hundred to four hundred and fifty million dollars in two thousand five.",
-     "hero": "ch4 B: $400M–$450M = 4 to 4.5 cerise cases (ITS OWN ESTIMATE, 2004 10-K)",
+     "hero": "ch4 B: $400M–$450M (cerise) and four cerise cases on 'four hundred', the half case on 'fifty' (10-K for 2004)",
      "typed": "$400M–$450M"
     },
     {
      "id": 55,
      "text": "It gave that up on purpose.",
      "spoken": "It gave that up on purpose.",
-     "hero": "ch4 B: the cases slide off the pile: GIVEN UP",
+     "hero": "ch4 B: the cases turn to hatched losses and a cerise GIVEN UP stamp slams on 'gave'",
      "typed": "GIVEN UP",
      "gap_after": 0.5
     },
@@ -427,35 +427,35 @@
      "id": 56,
      "text": "In November 2006 came Total Access.",
      "spoken": "In November two thousand six came Total Access.",
-     "hero": "ch4 C: NOV 1, 2006 · TOTAL ACCESS",
-     "typed": "NOV 2006"
+     "hero": "ch4 C: the timeline header runs on to NOV 1, 2006 on 'six'; TOTAL ACCESS · BLOCKBUSTER'S NEW PLAN on 'Total'; three drawn icons wait (a computer, a home, a store)",
+     "typed": "NOV 1, 2006 · TOTAL ACCESS · BLOCKBUSTER'S NEW PLAN"
     },
     {
      "id": 57,
      "text": "Rent online, then return the disc to any store for a free in-store rental.",
      "spoken": "Rent online, then return the disc to any store, for a free in-store rental.",
-     "hero": "ch4 C: the loop: RENT ONLINE -> RETURN TO A STORE -> FREE RENTAL IN STORE",
-     "typed": ""
+     "hero": "ch4 C: RENT ONLINE (computer -> home) on 'Rent', RETURN TO A STORE (home -> store) on 'return', FREE RENTAL IN STORE (cerise, store -> home) on 'free'",
+     "typed": "RENT ONLINE · RETURN TO A STORE · FREE RENTAL IN STORE"
     },
     {
      "id": 58,
      "text": "And it was working.",
      "spoken": "And it was working.",
-     "hero": "ch4 D: ONLINE SUBSCRIBERS · END OF 2006",
-     "typed": ""
+     "hero": "ch4 D: ONLINE SUBSCRIBERS, a race on one scale (7M); Blockbuster's lane grows from 'working'; TAKE 2 slate and a case + a disc wait on the right",
+     "typed": "ONLINE SUBSCRIBERS · BLOCKBUSTER ONLINE · NETFLIX"
     },
     {
      "id": 59,
      "text": "By the end of 2006, Blockbuster had about 2.2 million online subscribers.",
      "spoken": "By the end of two thousand six, Blockbuster had about two point two million online subscribers.",
-     "hero": "ch4 D: BLOCKBUSTER 2.2M (2006 10-K)",
-     "typed": "2.2M"
+     "hero": "ch4 D: the timeline header runs on to YEAR-END 2006 on 'end'; 2.2M on 'two point two' (10-K for 2006)",
+     "typed": "YEAR-END 2006 · 2.2M"
     },
     {
      "id": 60,
      "text": "Netflix had 6.3 million.",
      "spoken": "Netflix had six point three million.",
-     "hero": "ch4 D: NETFLIX 6.3M",
+     "hero": "ch4 D: Netflix's lane shoots past on 'Netflix', 6.3M (cerise) on 'six' (Netflix 10-K for 2009)",
      "typed": "6.3M",
      "gap_after": 0.45
     },
@@ -463,36 +463,36 @@
      "id": 61,
      "text": "Antioco says that by early 2007, the two companies were in serious merger talks.",
      "spoken": "Antioco says that by early two thousand seven, the two companies were in serious merger talks.",
-     "hero": "ch4 D: the TAKE 2 slate again: HIS ACCOUNT · MERGER TALKS · EARLY 2007",
-     "typed": "EARLY 2007"
+     "hero": "ch4 D: TAKE 2 (HIS ACCOUNT · 2007, PER JOHN ANTIOCO) claps on 'says'; MERGER TALKS on 'merger'; his source on the note line",
+     "typed": "TAKE 2 · HIS ACCOUNT · 2007 · PER JOHN ANTIOCO · MERGER TALKS"
     },
     {
      "id": 62,
      "text": "Meanwhile, in January 2007, Netflix quietly launched Watch Now: streaming on computers, at no extra cost.",
      "spoken": "Meanwhile, in January two thousand seven, Netflix quietly launched Watch Now: streaming on computers, at no extra cost.",
-     "hero": "ch4 E: JAN 16, 2007 · WATCH NOW: a drawn computer screen with a play triangle; NO EXTRA COST",
-     "typed": "JAN 2007"
+     "hero": "ch4 E: the timeline header runs on to JAN 16, 2007 on 'seven'; a drawn computer screen (NETFLIX): WATCH NOW on 'Watch', a play button on 'streaming', a cerise +$0 EXTRA sticker on 'no extra'; STREAMING / DVD LIBRARY wait as dashed frames",
+     "typed": "JAN 16, 2007 · NETFLIX · WATCH NOW · +$0 EXTRA · STREAMING · DVD LIBRARY"
     },
     {
      "id": 63,
      "text": "It had about a thousand titles. Its DVD library had more than seventy thousand.",
      "spoken": "It had about a thousand titles. Its DVD library had more than seventy thousand.",
-     "hero": "ch4 E: two bars on one scale: STREAMING ~1,000 vs DVD 70,000+",
+     "hero": "ch4 E: titles as film frames (ONE FRAME = 1,000 TITLES): ~1,000 (cerise, one frame) on 'thousand', 70,000+ (70 frames) on 'seventy'",
      "typed": "~1,000 · 70,000+"
     },
     {
      "id": 64,
      "text": "A thousand titles, on a computer screen. Easy to dismiss.",
      "spoken": "A thousand titles, on a computer screen. Easy to dismiss.",
-     "hero": "ch4 F: the ~1,000 bar, tiny, ringed",
-     "typed": ""
+     "hero": "ch4 F: close on the small screen: ~1,000 TITLES ringed on 'titles', the screen turns cerise on 'computer', the half sinks back on 'dismiss'",
+     "typed": "~1,000 TITLES"
     },
     {
      "id": 65,
      "text": "That's how disruption usually starts: small, a bit worse, and cheap to try.",
      "spoken": "That's how disruption usually starts: small, a bit worse, and cheap to try.",
-     "hero": "ch4 F: three tags SMALL · WORSE · CHEAP; a cerise arrow out RIGHT",
-     "typed": "SMALL · WORSE · CHEAP",
+     "hero": "ch4 F: pull back: HOW DISRUPTION STARTS, three cerise tags SMALL / WORSE / CHEAP on their words (~1,000 VS 70,000+ · ON A PC SCREEN · +$0 EXTRA); a cerise arrow out RIGHT on 'try'; then the turn: tape note THE FIGHT BACK · $400M–$450M GIVEN UP, the loop, REEL 5's slate claps",
+     "typed": "HOW DISRUPTION STARTS · SMALL · WORSE · CHEAP · ~1,000 VS 70,000+ · ON A PC SCREEN · +$0 EXTRA",
      "gap_after": 2.0
     }
    ]
@@ -504,66 +504,66 @@
      "id": 66,
      "text": "Then the giant blinked.",
      "spoken": "Then the giant blinked.",
-     "hero": "ch5 A: THE GIANT BLINKS (a slate)",
-     "typed": "",
+     "hero": "ch5 A (close on the left column): John Antioco's card (BLOCKBUSTER'S CEO); the whole frame BLINKS (two black lids close and open) on 'blinked'",
+     "typed": "BLOCKBUSTER'S CEO · JOHN ANTIOCO",
      "gap_after": 0.5
     },
     {
      "id": 67,
      "text": "Antioco had clashed with his board, including the activist investor Carl Icahn.",
      "spoken": "Antioco had clashed with his board, including the activist investor Carl Eye-kahn.",
-     "hero": "ch5 A: name cards JOHN ANTIOCO vs CARL ICAHN · ACTIVIST INVESTOR, BOARD MEMBER (HARVARD BUSINESS REVIEW, 2011: HIS ACCOUNT)",
-     "typed": "CARL ICAHN"
+     "hero": "ch5 A: Carl Icahn's card (BOARD MEMBER · ACTIVIST INVESTOR) drops in; a cerise zigzag (the clash) on 'clashed', HIS ACCOUNT; source JOHN ANTIOCO, HARVARD BUSINESS REVIEW, APRIL 2011",
+     "typed": "BOARD MEMBER · ACTIVIST INVESTOR · CARL ICAHN · HIS ACCOUNT · JOHN ANTIOCO, HARVARD BUSINESS REVIEW, APRIL 2011"
     },
     {
      "id": 68,
      "text": "In July 2007, Jim Keyes replaced him as chief executive.",
      "spoken": "In July two thousand seven, Jim Keyes replaced him as chief executive.",
-     "hero": "ch5 A: JUL 2, 2007 · NEW CEO: JIM KEYES",
-     "typed": "JIM KEYES · JUL 2007"
+     "hero": "ch5 A (pull back): Jim Keyes' card (NEW CHAIRMAN AND CEO · JUL 2, 2007 · PRESS RELEASE) on 'July'; Antioco's name struck in cerise and a cerise arrow to Keyes on 'replaced'",
+     "typed": "NEW CHAIRMAN AND CEO · JIM KEYES · JUL 2, 2007 · PRESS RELEASE"
     },
     {
      "id": 69,
      "text": "That year, Blockbuster limited the free in-store swaps, and then raised Total Access prices.",
      "spoken": "That year, Blockbuster limited the free in-store swaps, and then raised Total Access prices.",
-     "hero": "ch5 A: ch4's Total Access loop: SWAPS LIMITED, PRICES UP (DEC 27, 2007) in cerise",
-     "typed": "SWAPS LIMITED · PRICES UP",
+     "hero": "ch5 A: TOTAL ACCESS · 10-K FOR 2007: FREE SWAPS (a store), a cerise LIMITED stamp on 'limited'; PRICES (a screen) with a cerise arrow up on 'raised', FROM DEC 27, 2007",
+     "typed": "TOTAL ACCESS · 10-K FOR 2007 · FREE SWAPS · LIMITED · PRICES · FROM DEC 27, 2007",
      "gap_after": 0.5
     },
     {
      "id": 70,
      "text": "By 2009, Blockbuster's revenue had slid to about $4 billion, from $5.5 billion four years earlier.",
      "spoken": "By two thousand nine, Blockbuster's revenue had slid to about four billion, from five and a half billion four years earlier.",
-     "hero": "ch5 B: REVENUE 2005-2009, two lines: BLOCKBUSTER $5.55B -> $4.06B",
-     "typed": "$5.55B · $4.06B"
+     "hero": "ch5 B: REVENUE, 2005–2009 · ONE SCALE, both lines waiting as dashed ghosts; Blockbuster's line (case markers) draws on 'revenue had slid', $4.06B (cerise) on 'four', $5.55B on 'five'",
+     "typed": "REVENUE, 2005–2009 · ONE SCALE · BLOCKBUSTER · $4.06B · $5.55B"
     },
     {
      "id": 71,
      "text": "Netflix grew from under $700 million to almost $1.7 billion.",
      "spoken": "Netflix grew from under seven hundred million, to almost one point seven billion.",
-     "hero": "ch5 B: NETFLIX $682M -> $1.67B",
-     "typed": "$682M · $1.67B",
+     "hero": "ch5 B: Netflix's line (disc markers) on 'grew', $682M on 'seven', $1.67B (cerise) on 'one point seven'",
+     "typed": "NETFLIX · $682M · $1.67B",
      "gap_after": 0.5
     },
     {
      "id": 72,
      "text": "In 2009, Blockbuster lost $558 million.",
      "spoken": "In two thousand nine, Blockbuster lost five hundred and fifty-eight million dollars.",
-     "hero": "ch5 C: 2009: −$558.2M (5.6 dashed cerise cases)",
-     "typed": "−$558.2M"
+     "hero": "ch5 C: 2009 · ONE TOKEN = $100M; BLOCKBUSTER · NET LOSS: 5.6 hatched cerise cases on 'lost', −$558.2M on 'five'; the 10-K excerpt waits on the right",
+     "typed": "2009 · ONE TOKEN = $100M · BLOCKBUSTER · NET LOSS · −$558.2M"
     },
     {
      "id": 73,
      "text": "Netflix made a profit of $116 million.",
      "spoken": "Netflix made a profit of a hundred and sixteen million.",
-     "hero": "ch5 C: +$115.9M (1.2 discs)",
-     "typed": "+$115.9M"
+     "hero": "ch5 C: NETFLIX · NET INCOME: 1.2 discs on 'profit', +$115.9M on 'hundred'",
+     "typed": "NETFLIX · NET INCOME · +$115.9M"
     },
     {
      "id": 74,
      "text": "Blockbuster's own filing warned of substantial doubt about its ability to keep going.",
      "spoken": "Blockbuster's own filing warned of substantial doubt about its ability to keep going.",
-     "hero": "ch5 C: 10-K excerpt 'substantial doubt about our ability to continue as a going concern' (recreation)",
+     "hero": "ch5 C: typeset excerpt of the 2009 10-K (a recreation): 'substantial doubt about our ability to continue as a going concern', ringed on 'substantial', underlined on 'keep going'",
      "typed": "",
      "gap_after": 0.5
     },
@@ -571,86 +571,86 @@
      "id": 75,
      "text": "The stores went too.",
      "spoken": "The stores went too.",
-     "hero": "ch5 D: STORES, YEAR END: columns 2004 ... 2009",
-     "typed": ""
+     "hero": "ch5 D: BLOCKBUSTER STORES · ONE LIGHT = 100 STORES: 91 lit windows (2004 · THE PEAK 9,094); on 'went' 26 go dark, one by one",
+     "typed": "BLOCKBUSTER STORES · ONE LIGHT = 100 STORES · 2004 · THE PEAK · 9,094"
     },
     {
      "id": 76,
      "text": "By the start of 2010, about 6,500 were left, down from over 9,000 at the peak.",
      "spoken": "By the start of two thousand ten, about six thousand five hundred were left, down from over nine thousand at the peak.",
-     "hero": "ch5 D: 9,094 -> 6,520",
-     "typed": "9,094 · 6,520",
+     "hero": "ch5 D: YEAR-END 2009 6,520 (cerise) on 'six'; 9,094 ringed on 'nine'",
+     "typed": "YEAR-END 2009 · 6,520",
      "gap_after": 0.5
     },
     {
      "id": 77,
      "text": "On September 23rd, 2010, Blockbuster filed for bankruptcy, with nearly a billion dollars of debt.",
      "spoken": "On September twenty-third, two thousand ten, Blockbuster filed for bankruptcy, with nearly a billion dollars of debt.",
-     "hero": "ch5 E: P03 store closing; SEPT 23, 2010 · CHAPTER 11 · ~$1B DEBT",
-     "typed": "SEPT 23, 2010 · ~$1B"
+     "hero": "ch5 E: P03 (a store closing) + a cerise CHAPTER 11 stamp on 'bankruptcy'; SEPT 23, 2010 on 'twenty-third'; ~$1B OF DEBT (cerise) on 'billion'; the other figures wait as '?'",
+     "typed": "CHAPTER 11 · SEPT 23, 2010 · ~$1B OF DEBT"
     },
     {
      "id": 78,
      "text": "Some 3,000 US stores were left. Netflix, by then, said it had more than 15 million members.",
      "spoken": "Some three thousand stores were left in the United States. Netflix, by then, said it had more than fifteen million members.",
-     "hero": "ch5 E: ~3,000 US STORES · NETFLIX 15M+ MEMBERS",
-     "typed": "~3,000 · 15M+"
+     "hero": "ch5 E: ~3,000 on 'three', US STORES LEFT; NETFLIX 15M+ on 'fifteen', MEMBERS, BY ITS OWN COUNT",
+     "typed": "~3,000 · US STORES LEFT · NETFLIX · 15M+ · MEMBERS, BY ITS OWN COUNT"
     },
     {
      "id": 79,
      "text": "In April 2011, Dish won Blockbuster's assets at auction, with a $320 million bid.",
      "spoken": "In April two thousand eleven, Dish won Blockbuster's assets at auction, with a three hundred and twenty million dollar bid.",
-     "hero": "ch5 E: APRIL 2011 · DISH · $320M (3.2 cases)",
-     "typed": "APRIL 2011 · $320M"
+     "hero": "ch5 E: APRIL 2011 on 'April', DISH on 'Dish'; $320M (cerise) + 3.2 cases on 'three'; THE WINNING BID and a cerise SOLD stamp on 'bid'",
+     "typed": "APRIL 2011 · DISH · $320M · THE WINNING BID · SOLD"
     },
     {
      "id": 80,
      "text": "The company-owned stores were all closed by 2014.",
      "spoken": "The company-owned stores were all closed by two thousand fourteen.",
-     "hero": "ch5 F: 2014: COMPANY STORES CLOSED (P08 one of the last, 2018)",
-     "typed": "2014"
+     "hero": "ch5 F: THE LAST STORES: a store icon crossed out in cerise on 'closed', 2014 on 'fourteen', COMPANY STORES: ALL SHUT",
+     "typed": "THE LAST STORES · 2014 · COMPANY STORES: ALL SHUT"
     },
     {
      "id": 81,
      "text": "In March 2019, a store in Perth, Australia closed.",
      "spoken": "In March two thousand nineteen, a store in Perth, Australia closed.",
-     "hero": "ch5 F: MARCH 2019 · PERTH",
-     "typed": "PERTH · 2019"
+     "hero": "ch5 F: a store stamped CLOSED on 'closed', MARCH 2019 on 'March', PERTH, AUSTRALIA on 'Perth'",
+     "typed": "MARCH 2019 · PERTH, AUSTRALIA · CLOSED"
     },
     {
      "id": 82,
      "text": "That left one, independently owned, in Bend, Oregon: the last Blockbuster on Earth.",
      "spoken": "That left one, independently owned, in Bend, Oregon: the last Blockbuster on Earth.",
-     "hero": "ch5 F: P01 Bend again (ch1 B's photo): THE LAST ONE",
-     "typed": "",
+     "hero": "ch5 F: P01 (Bend, ch1 B's photo), its sign ringed and 1 LEFT on 'one', BEND, OREGON on 'Bend'",
+     "typed": "1 LEFT · BEND, OREGON",
      "gap_after": 0.6
     },
     {
      "id": 83,
      "text": "Notice what didn't happen. Blockbuster didn't ignore the internet.",
      "spoken": "Notice what did not happen. Blockbuster did not ignore the internet.",
-     "hero": "ch5 F: three steps on a strip: SAW IT",
-     "typed": ""
+     "hero": "ch5 F: the last stores fade; a strip of film lies there (unexposed black frames): IGNORE IT (a shut eye) on 'Notice', struck in cerise on 'ignore'",
+     "typed": "IGNORE IT"
     },
     {
      "id": 84,
      "text": "It saw the threat, and built a real answer.",
      "spoken": "It saw the threat, and built a real answer.",
-     "hero": "ch5 F: BUILT IT (the Total Access loop)",
-     "typed": ""
+     "hero": "ch5 F: SAW IT (an eye) on 'saw', BUILT IT (a loop) on 'built'; ONLINE · 2004, TOTAL ACCESS · 2006",
+     "typed": "SAW IT · BUILT IT · ONLINE · 2004 · TOTAL ACCESS · 2006"
     },
     {
      "id": 85,
      "text": "Then it pulled back, when that answer got expensive while the stores still made money.",
      "spoken": "Then it pulled back, when that answer got expensive, while the stores still made money.",
-     "hero": "ch5 F: PULLED BACK (a cerise arrow turning back)",
-     "typed": ""
+     "hero": "ch5 F: PULLED BACK (cerise frame, a U-turn arrow) on 'pulled'; PRICES UP · 2007",
+     "typed": "PULLED BACK · PRICES UP · 2007"
     },
     {
      "id": 86,
      "text": "That was the real mistake.",
      "spoken": "That was the real mistake.",
-     "hero": "ch5 F: a cerise ring round PULLED BACK; arrow out LEFT",
+     "hero": "ch5 F: a cerise ring round PULLED BACK on 'real'; a cerise arrow out LEFT on 'mistake'; then the turn: tape note THE REAL MISTAKE · IT PULLED BACK, the loop, REEL 6's slate claps",
      "typed": "",
      "gap_after": 2.0
     }

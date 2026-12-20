@@ -40,6 +40,24 @@ Added in stage 2 (chapters 2-3):
     draw_token  takes style 'loss' and outline=False; Tokens.paint ranges may END on a fraction (1.8 cases)
     QuoteSlip   takes src_size= and a two-line source ("\n"); spare(res)
     CuttingRoom edge_print = False (the REEL n · FRAME nX edge print sat in the caption band, unreadable)
+
+Added in stage 3 (chapters 4-5):
+    DateRail    a timeline that runs along the strip: a black band with the year names in it (a film's edge code), dated
+                cerise pins with labels on leaders, a cerise line along the band's foot to the newest lit event; events
+                with t <= t_in are lit from the start (ch4 B big; ch4 C-E as each frame's header, running on)
+    Icon        generic line icons (draw_icon: 'screen' (+ play button, + on-screen text), 'home', 'store', 'eye',
+                'eye_closed', 'loop', 'uturn'), cross_t = a cerise X, t_hi = turns cerise
+    CurveArrow  a curved pen arrow (quadratic bend), mid() for its label
+    Series      one line of a chart drawn on through its points, a token marker (case / disc) at each point; dash=
+                draws it as a dashed ghost (the line to come)
+    Shutter     a blink: two black lids close over a frame window and open (ch5 A: the giant blinks)
+    Zigzag      a grease-pencil zigzag (a clash)
+    draw_token  kinds 'frame' (a film frame: ONE FRAME = 1,000 TITLES) and 'light' (a lit shop window: ONE LIGHT = 100
+                STORES; 'ghost' = gone dark); Tokens works with both
+    Tokens      a second paint fades from the first paint's style (accent -> loss), not from ink
+    Block       ease= (e.g. a linear growth over several seconds: ch4 D's race)
+    DayStrip    icons may be any draw_icon kind (icon_w=); full=True lays the whole strip down at t_in with black
+                (unexposed) frames that expose on their cues
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -487,6 +505,26 @@ def draw_token(c, kind, x, y, cell, style, a, frac=1.0, s=1.0, outline=True):
     if style == "dim":
         a *= 0.28
     c.save(); c.translate(x, y); c.scale(s, s)
+    if kind in ("frame", "light"):          # stage 3: a film frame (= 1,000 titles) / a lit shop window (= 100 stores)
+        w, h = cell, cell * (0.78 if kind == "frame" else 0.66)
+        rect = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+        if style == "ghost":
+            p = paint(GHOST, a, stroke=max(3, cell * 0.05)); p.setPathEffect(skia.DashPathEffect.Make([cell * 0.14, cell * 0.1], 0))
+            c.drawRRect(skia.RRect.MakeRectXY(rect, cell * 0.06, cell * 0.06), p)
+        elif kind == "frame":
+            c.drawRRect(skia.RRect.MakeRectXY(rect, cell * 0.06, cell * 0.06), paint(fill, a))
+            c.drawRect(skia.Rect.MakeLTRB(-w * 0.4, -h * 0.26, w * 0.4, h * 0.26), paint(WINDOW, a))
+            for k in range(4):                                       # perforations
+                px_ = -w * 0.36 + k * w * 0.24
+                for e in (-1, 1):
+                    c.drawRect(skia.Rect.MakeXYWH(px_ - w * 0.045, e * h * 0.38 - h * 0.05, w * 0.09, h * 0.1), paint(WINDOW, a))
+        else:
+            c.drawRect(rect.makeOutset(cell * 0.06, cell * 0.06), paint(fill, 0.22 * a, blur=cell * 0.2))
+            c.drawRect(rect, paint(fill, a))
+            c.drawLine(0, -h / 2, 0, h / 2, paint(WINDOW, 0.55 * a, stroke=max(2, cell * 0.05)))
+            c.drawLine(-w / 2, -h * 0.12, w / 2, -h * 0.12, paint(WINDOW, 0.35 * a, stroke=max(2, cell * 0.035)))
+        c.restore()
+        return
     if style == "loss":
         if kind == "disc":
             r = cell * 0.5
@@ -612,9 +650,10 @@ class Tokens(Item):
     def style(self, i, t):
         """(style, fade-in alpha, coverage): a range may end on a fraction (paint (0, 1.8, ...)): token 1 is then
         covered 0.8 (a case from the bottom up, a disc as a sector), the rest of it stays ink."""
-        st, a, cov = "ink", 1.0, 1.0
+        st, a, cov, self._prev = "ink", 1.0, 1.0, "ink"
         for (lo, hi, tp, sty) in self.paints:
             if lo <= i < hi and t >= tp:
+                self._prev = st                        # stage 3: a second paint fades from the first, not from ink
                 st = sty
                 a = ramp(t, tp, 0.25)
                 cov = min(1.0, hi - i)
@@ -646,7 +685,7 @@ class Tokens(Item):
                 draw_token(c, self.kind, x, y, self.cell, "ink", a, f, s)
                 draw_token(c, self.kind, x, y, self.cell, st, a * sa, min(f, cov), s, outline=False)
             elif st != "ink" and sa < 1:
-                draw_token(c, self.kind, x, y, self.cell, "ink", a * (1 - sa), f, s)
+                draw_token(c, self.kind, x, y, self.cell, self._prev, a * (1 - sa), f, s)
                 draw_token(c, self.kind, x, y, self.cell, st, a * sa, f, s)
             else:
                 draw_token(c, self.kind, x, y, self.cell, st, a, f, s)
@@ -842,8 +881,9 @@ class Block(Item):
     z = 20
 
     def __init__(self, x0, y0, x1, y1, t_in, dur=0.6, rgb=None, grow="right", radius=10, dash=None, width=12,
-                 alpha=1.0, t_out=None, z=None, sfx=False, **style):
+                 alpha=1.0, t_out=None, z=None, sfx=False, ease=ease_out_cubic, **style):
         super().__init__(t_in, t_out, z, sfx)
+        self.ease = ease                                   # stage 3: e.g. a gentle linear growth over several seconds
         self.st = kit._style(style)
         self.r = (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
         self.dur, self.grow, self.radius, self.dash, self.wd, self.alpha = dur, grow, radius, dash, width, alpha
@@ -857,7 +897,7 @@ class Block(Item):
         return [("pop", self.t_in, 0.5, {})] if self.sfx else []
 
     def draw(self, c, res, t):
-        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t) * self.alpha
+        u = self.ease(ramp(t, self.t_in, self.dur)); a = self.fade(t) * self.alpha
         if u <= 0 or a <= 0:
             return
         l, tp, r, b = self.r
@@ -1473,10 +1513,11 @@ class DayStrip(Item):
     (x, y) = the strip's LEFT end, its centre line. DayStrip(x, y, cells, t_in, cw=300, ch=380, gap=40, due=None)"""
     z = 22
 
-    def __init__(self, x, y, cells, t_in, cw=300, ch=380, gap=40, due=None, t_out=None, z=None, sfx=True):
+    def __init__(self, x, y, cells, t_in, cw=300, ch=380, gap=40, due=None, t_out=None, z=None, sfx=True, full=False):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.cells, self.cw, self.ch, self.gap, self.due = x, y, list(cells), cw, ch, gap, due
         self.edge = ch * 0.3
+        self.full = full            # stage 3: the whole strip lies there from t_in, frames not yet exposed are black
 
     def cell_x(self, i):
         """centre x of cell i"""
@@ -1506,9 +1547,11 @@ class DayStrip(Item):
         for i, d in enumerate(self.cells):
             if t >= d["t"]:
                 shown = i + ease_out_cubic(ramp(t, d["t"], 0.3))
+        if self.full:
+            shown = float(len(self.cells)) if t >= self.t_in else 0.0
         if shown <= 0:
             return
-        ba = a * ramp(t, self.cells[0]["t"], 0.2)
+        ba = a * ramp(t, self.t_in if self.full else self.cells[0]["t"], 0.2)
         cw, ch, gap, edge = self.cw, self.ch, self.gap, self.edge
         x1 = self.x + gap + shown * (cw + gap)
         band = skia.Rect.MakeLTRB(self.x, self.y - ch / 2 - edge, x1, self.y + ch / 2 + edge)
@@ -1526,6 +1569,11 @@ class DayStrip(Item):
             k += 1
         for i, d in enumerate(self.cells):
             ca = a * ramp(t, d["t"], 0.25)
+            if self.full and ca < 1:                                # an unexposed (black) frame waits
+                ua = ba * (1 - ca / max(a, 1e-6))
+                ux = self.cell_x(i)
+                c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(ux - self.cw / 2, self.y - self.ch / 2, self.cw, self.ch), 22, 22),
+                            paint((12, 11, 11), ua))
             if ca <= 0:
                 continue
             cx = self.cell_x(i)
@@ -1544,6 +1592,8 @@ class DayStrip(Item):
                 c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(cx - w / 2, iy - h / 2, w, h), w * 0.06, w * 0.06), paint((86, 82, 82), ca))
                 c.drawRect(skia.Rect.MakeXYWH(cx - w / 2 + w * 0.1, iy - h / 2 + w * 0.1, w * 0.8, h - w * 0.2), paint((214, 210, 202), ca))
                 c.drawRect(skia.Rect.MakeXYWH(cx - w / 2 + w * 0.1, iy + h * 0.12, w * 0.8, h * 0.3), paint((96, 92, 90), 0.6 * ca))
+            elif d.get("icon"):                                      # stage 3: any draw_icon kind ('eye', 'loop', 'uturn' ...)
+                draw_icon(c, res, d["icon"], cx, iy, cw * d.get("icon_w", 0.56), ink, ca, bg=WINDOW_HI if not acc else (58, 36, 44))
             c.restore()
             if d.get("text"):
                 ts = min(ch * 0.2, kit.fit(res, d["text"], cw * 0.9, "cond", 0.04))
@@ -1636,3 +1686,432 @@ class Marker(Item):
         p = paint(self.rgb, self.alpha * a); p.setBlendMode(skia.BlendMode.kMultiply)
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-self.w / 2 - 12, -self.h / 2, (self.w + 24) * u, self.h), 10, 10), p)
         c.restore()
+
+
+# ====================================================================== stage 3 (chapters 4-5)
+
+def _arrowhead(c, x, y, ang, h, rgb, a):
+    hp = skia.Path()
+    hp.moveTo(x + math.cos(ang) * h * 0.55, y + math.sin(ang) * h * 0.55)
+    hp.lineTo(x + math.cos(ang + 2.5) * h, y + math.sin(ang + 2.5) * h)
+    hp.lineTo(x + math.cos(ang - 2.5) * h, y + math.sin(ang - 2.5) * h)
+    hp.close()
+    c.drawPath(hp, paint(rgb, a))
+
+
+def draw_icon(c, res, kind, x, y, w, rgb, a, lw=None, bg=WINDOW):
+    """A line icon centred at (x, y), width w, drawn in `rgb` (generic drawings, no brand):
+    'screen' a computer monitor on a stand; 'home' a house; 'store' a shop front with a striped awning;
+    'eye' an eye; 'loop' three arrows round a ring; 'uturn' an arrow that turns back (left)."""
+    if a <= 0:
+        return
+    lw = lw or max(4, w * 0.035)
+    p = paint(rgb, a, stroke=lw); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+    if kind == "screen":
+        W, H = w, w * 0.62
+        body = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x - W / 2, y - H / 2 - w * 0.06, W, H), w * 0.03, w * 0.03)
+        c.drawRRect(body, paint((14, 13, 13), a))
+        c.drawRRect(body, p)
+        g = skia.Rect.MakeXYWH(x - W / 2 + w * 0.05, y - H / 2 - w * 0.01, W - w * 0.1, H - w * 0.1)
+        c.drawRect(g, paint(rgb, 0.18 * a, stroke=max(3, lw * 0.4)))
+        yb = y + H / 2 - w * 0.06
+        c.drawLine(x, yb, x, yb + w * 0.09, p)
+        c.drawLine(x - w * 0.16, yb + w * 0.1, x + w * 0.16, yb + w * 0.1, p)
+    elif kind == "home":
+        s = w
+        path = skia.Path()
+        path.moveTo(x - s * 0.36, y - s * 0.02); path.lineTo(x - s * 0.36, y + s * 0.38); path.lineTo(x + s * 0.36, y + s * 0.38)
+        path.lineTo(x + s * 0.36, y - s * 0.02)
+        c.drawPath(path, p)
+        roof = skia.Path(); roof.moveTo(x - s * 0.5, y + s * 0.06); roof.lineTo(x, y - s * 0.38); roof.lineTo(x + s * 0.5, y + s * 0.06)
+        c.drawPath(roof, p)
+        c.drawRect(skia.Rect.MakeLTRB(x - s * 0.09, y + s * 0.12, x + s * 0.09, y + s * 0.38), p)
+    elif kind == "store":
+        s = w
+        top, aw = y - s * 0.34, s * 0.16
+        n = 6
+        for k in range(n):
+            r = skia.Rect.MakeXYWH(x - s * 0.5 + k * s / n, top, s / n, aw)
+            c.drawRect(r, paint(rgb if k % 2 == 0 else bg, a))
+        c.drawRect(skia.Rect.MakeXYWH(x - s * 0.5, top, s, aw), p)
+        c.drawRect(skia.Rect.MakeLTRB(x - s * 0.44, top + aw, x + s * 0.44, y + s * 0.36), p)
+        c.drawRect(skia.Rect.MakeLTRB(x + s * 0.08, y - s * 0.04, x + s * 0.3, y + s * 0.36), p)       # the door
+        c.drawRect(skia.Rect.MakeLTRB(x - s * 0.34, y - s * 0.06, x - s * 0.04, y + s * 0.16), p)     # the window
+    elif kind == "eye":
+        s = w
+        path = skia.Path()
+        path.moveTo(x - s * 0.5, y); path.quadTo(x, y - s * 0.48, x + s * 0.5, y); path.quadTo(x, y + s * 0.48, x - s * 0.5, y)
+        c.drawPath(path, p)
+        c.drawCircle(x, y, s * 0.16, p)
+        c.drawCircle(x, y, s * 0.07, paint(rgb, a))
+    elif kind == "eye_closed":                                       # an eye shut tight: an arc with lashes
+        s = w
+        path = skia.Path(); path.moveTo(x - s * 0.5, y - s * 0.05); path.quadTo(x, y + s * 0.4, x + s * 0.5, y - s * 0.05)
+        c.drawPath(path, p)
+        for k in range(5):
+            f = (k + 1) / 6
+            px_ = x - s * 0.5 + s * f
+            py_ = y - s * 0.05 + 2 * f * (1 - f) * s * 0.45 * 2 * 0.5
+            dx_ = (f - 0.5) * s * 0.16
+            c.drawLine(px_, py_, px_ + dx_, py_ + s * 0.14, p)
+    elif kind == "loop":
+        r = w * 0.36
+        R = skia.Rect.MakeLTRB(x - r, y - r, x + r, y + r)
+        for k in range(3):
+            a0 = -80 + k * 120
+            c.drawArc(R, a0, 88, False, p)
+            th = math.radians(a0 + 88)
+            ex, ey = x + r * math.cos(th), y + r * math.sin(th)
+            _arrowhead(c, ex, ey, th + math.pi / 2, lw * 3.2, rgb, a)
+    elif kind == "uturn":
+        s = w
+        path = skia.Path()
+        path.moveTo(x - s * 0.42, y + s * 0.2); path.lineTo(x + s * 0.12, y + s * 0.2)
+        path.arcTo(skia.Rect.MakeLTRB(x - s * 0.08, y - s * 0.3, x + s * 0.42, y + s * 0.2), 90, -180, False)
+        path.lineTo(x - s * 0.22, y - s * 0.3)
+        c.drawPath(path, p)
+        _arrowhead(c, x - s * 0.3, y - s * 0.3, math.pi, lw * 3.4, rgb, a)
+
+
+class Icon(Item):
+    """A line icon (draw_icon: 'screen', 'home', 'store', 'eye', 'loop', 'uturn'), a generic drawing, popped in at
+    t_in. (x, y) = centre, w = width. t_hi: turns cerise. play_t: a play triangle pops on the screen ('screen' only);
+    text / text_t: type on the screen's lower part (a drawn UI, an illustration); cross_t: a cerise X over it.
+    Icon("screen", x, y, 1300, t_in, play_t=.., text="WATCH NOW", text_t=..)"""
+    z = 20
+
+    def __init__(self, kind, x, y, w, t_in, rgb=INK, t_hi=None, play_t=None, text=None, text_t=None, text_size=None,
+                 cross_t=None, t_out=None, z=None, sfx=True, lw=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.kind, self.x, self.y, self.w, self.rgb, self.t_hi, self.play_t = kind, x, y, w, rgb, t_hi, play_t
+        self.text, self.text_t, self.ts, self.cross_t, self.lw = text, text_t, text_size or w * 0.075, cross_t, lw
+        self.texts = [{"text": text}] if text else []
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.y - self.w, self.x + self.w, self.y + self.w)
+
+    def check_rect(self, res):
+        w = self.w
+        top, bot = {"screen": (-w * 0.37, w * 0.41), "home": (-w * 0.38, w * 0.38), "store": (-w * 0.34, w * 0.36),
+                    "eye": (-w * 0.24, w * 0.24)}.get(self.kind, (-w * 0.4, w * 0.4))
+        return (self.x - w / 2, self.y + top, self.x + w / 2, self.y + bot), "Icon " + self.kind
+
+    def texts_for_check(self, res):
+        return [("ICON " + self.text, self.ts, "cond", (self.x, self.y))] if self.text else []
+
+    def cues(self):
+        out = [("pop", self.t_in, 0.4, {})] if (self.sfx and self.t_in > 0) else []
+        if self.sfx and self.play_t:
+            out.append(("pop", self.play_t, 0.5, {}))
+        if self.sfx and self.cross_t:
+            out.append(("pencil", self.cross_t, 0.45, {}))
+        return out
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.3)
+        a = self.fade(t) * clamp(u * 2.5)
+        if a <= 0:
+            return
+        s = 0.8 + 0.2 * ease_out_back(u, 1.6)
+        hi = ramp(t, self.t_hi, 0.25) if self.t_hi is not None else 0.0
+        rgb = tuple(int(i + (k - i) * hi) for i, k in zip(self.rgb, ACCENT))
+        c.save(); c.translate(self.x, self.y); c.scale(s, s); c.translate(-self.x, -self.y)
+        draw_icon(c, res, self.kind, self.x, self.y, self.w, rgb, a, self.lw)
+        if self.kind == "screen":
+            gy = self.y - self.w * 0.06 - self.w * 0.05             # the screen's middle, a bit high
+            if self.play_t is not None:
+                pu = ramp(t, self.play_t, 0.3)
+                if pu > 0:
+                    ps = self.w * 0.11 * (0.6 + 0.4 * ease_out_back(pu, 2.0))
+                    tri = skia.Path()
+                    tri.moveTo(self.x - ps * 0.45, gy - ps * 0.6); tri.lineTo(self.x + ps * 0.6, gy); tri.lineTo(self.x - ps * 0.45, gy + ps * 0.6)
+                    tri.close()
+                    c.drawCircle(self.x + ps * 0.05, gy, ps * 1.05, paint(ACCENT_FILL, a * clamp(pu * 3)))
+                    c.drawPath(tri, paint((255, 255, 255), a * clamp(pu * 3)))
+            if self.text and self.text_t is not None:
+                ta = a * ramp(t, self.text_t, 0.25)
+                if ta > 0:
+                    draw_text(c, res, self.text, self.x, self.y + self.w * 0.17, self.ts, "cond", INK, ta, 0.08, "center")
+        c.restore()
+        if self.cross_t is not None:
+            k = ease_out_cubic(ramp(t, self.cross_t, 0.3))
+            if k > 0:
+                pp = paint(ACCENT, a, stroke=self.w * 0.05); pp.setStrokeCap(skia.Paint.kRound_Cap)
+                r = self.w * 0.42
+                c.drawLine(self.x - r, self.y - r * 0.8, self.x - r + 2 * r * k, self.y - r * 0.8 + 1.6 * r * k, pp)
+                k2 = ease_out_cubic(ramp(t, self.cross_t + 0.15, 0.3))
+                if k2 > 0:
+                    c.drawLine(self.x + r, self.y - r * 0.8, self.x + r - 2 * r * k2, self.y - r * 0.8 + 1.6 * r * k2, pp)
+
+
+class CurveArrow(Item):
+    """A curved pen arrow drawn on from a to b (a quadratic bend: bend = the sideways bow as a share of the length,
+    + bows to the left of the direction of travel). dash=(on, off). CurveArrow((x0, y0), (x1, y1), t_in, bend=0.25)"""
+    z = 58
+
+    def __init__(self, a, b, t_in, bend=0.25, dur=0.5, width=16, head=64, rgb=INK, dash=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.dur, self.wd, self.head, self.rgb, self.dash = a, b, dur, width, head, rgb, dash
+        (x0, y0), (x1, y1) = a, b
+        dx, dy = x1 - x0, y1 - y0
+        L = math.hypot(dx, dy) or 1.0
+        self.ctrl = ((x0 + x1) / 2 + dy / L * bend * L, (y0 + y1) / 2 - dx / L * bend * L)
+        self.path = skia.Path(); self.path.moveTo(x0, y0); self.path.quadTo(*self.ctrl, x1, y1)
+
+    def bounds(self, res):
+        r = self.path.getBounds()
+        return skia.Rect.MakeLTRB(r.left() - 200, r.top() - 200, r.right() + 200, r.bottom() + 200)
+
+    def mid(self):
+        """the curve's middle point (for a label)"""
+        (x0, y0), (x1, y1), (cx, cy) = self.a, self.b, self.ctrl
+        return 0.25 * x0 + 0.5 * cx + 0.25 * x1, 0.25 * y0 + 0.5 * cy + 0.25 * y1
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        pm = skia.PathMeasure(self.path, False)
+        L = pm.getLength()
+        c.drawPath(partial_path(self.path, max(0.0, u - self.head * 0.4 / max(L, 1))), p)
+        if u > 0.1:
+            pos, tan = pm.getPosTan(L * u)
+            _arrowhead(c, pos.x(), pos.y(), math.atan2(tan.y(), tan.x()), self.head * clamp((u - 0.1) * 4), self.rgb, a)
+
+
+class DateRail(Item):
+    """A timeline that runs along the strip: a black band with the year names in it (like a film's edge code), dates
+    mapped linearly from span=(d0, d1) (decimal years) onto x0..x1, centred on y, h tall. events = [dict(d=, t=,
+    label="", sub="", size=110, rgb=INK, side=1 (below) | -1 (above), align="center" | "left" | "right", lead=)]:
+    a cerise pin pops on the band's edge at t, a cerise line runs along the band's foot to the newest lit event, the
+    label hangs from the pin on a short cerise leader. An event with t <= t_in is lit from the start. xd(d) -> x.
+    DateRail(x0, x1, y, t_in, span=(2004.33, 2007.42), events=[...], h=120, year_size=92, wipe=0.6)"""
+    z = 22
+
+    def __init__(self, x0, x1, y, t_in, span, events=(), h=120, year_size=92, wipe=0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.span, self.h, self.ys, self.wipe = x0, x1, y, span, h, year_size, wipe
+        self.events = [dict(e) for e in events]
+        for e in self.events:
+            e.setdefault("size", 110); e.setdefault("side", 1); e.setdefault("align", "center"); e.setdefault("rgb", INK)
+            e.setdefault("label", ""); e.setdefault("sub", ""); e.setdefault("lead", h * 0.55)
+        self.texts = [{"text": e[k]} for e in self.events for k in ("label", "sub") if e[k]]
+
+    def xd(self, d):
+        d0, d1 = self.span
+        return self.x0 + (self.x1 - self.x0) * (d - d0) / (d1 - d0)
+
+    def bounds(self, res):
+        m = max([e["size"] * 3.0 + e["lead"] for e in self.events] + [200])
+        return skia.Rect.MakeLTRB(self.x0 - 300, self.y - self.h / 2 - m, self.x1 + 300, self.y + self.h / 2 + m)
+
+    def check_rect(self, res):
+        return (self.x0, self.y - self.h / 2, self.x1, self.y + self.h / 2), "Rail"
+
+    def texts_for_check(self, res):
+        out = [("RAIL-YEARS", self.ys, "cond", ((self.x0 + self.x1) / 2, self.y))]
+        for e in self.events:
+            for k, sz in (("label", e["size"]), ("sub", e["size"] * 0.72)):
+                if e[k]:
+                    out.append((f"RAIL {e[k]}", sz, "cond", (self.xd(e["d"]), self.y)))
+        return out
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        out = [("slide", self.t_in, 0.35, {})] if (self.t_in > 0 and self.wipe > 0) else []
+        return out + [("tick", e["t"], 0.7, {}) for e in self.events if e["t"] > self.t_in + 0.05]
+
+    def _label_y(self, e):
+        """baseline of an event's label"""
+        py = self.y + e["side"] * self.h / 2
+        ly1 = py + e["side"] * e["lead"]
+        return ly1 + e["size"] * 0.9 if e["side"] > 0 else ly1 - e["size"] * 0.22 - (e["size"] * 0.9 if e["sub"] else 0)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        h, y = self.h, self.y
+        u = ease_out_cubic(ramp(t, self.t_in, self.wipe)) if self.wipe > 0 else 1.0
+        xe = self.x0 + (self.x1 - self.x0) * u
+        band = skia.Rect.MakeLTRB(self.x0, y - h / 2, xe, y + h / 2)
+        c.drawRect(band.makeOffset(10, 16), paint((0, 0, 0), 0.35 * a, blur=20))
+        c.drawRect(band, paint(FILM, a))
+        c.save(); c.clipRect(band)
+        d0, d1 = self.span
+        yr = math.floor(d0)
+        while yr <= d1:
+            xa, xb = self.xd(max(yr, d0)), self.xd(min(yr + 1, d1))
+            if yr > d0:
+                c.drawLine(self.xd(yr), y - h / 2, self.xd(yr), y + h / 2, paint(GHOST, a, stroke=6))
+            lab = str(yr)
+            if xb - xa > text_width(res, lab, self.ys, "cond", 0.08) + 60:
+                draw_text(c, res, lab, (xa + xb) / 2, y + self.ys * 0.36, self.ys, "cond", MUTE, a, 0.08, "center")
+            yr += 1
+        c.restore()
+        c.drawRect(band, paint(FILM_EDGE, a, stroke=6))
+        # progress: a cerise line along the band's foot to the newest lit event
+        prog = None
+        for e in sorted(self.events, key=lambda e: e["t"]):
+            xp = self.xd(e["d"])
+            if e["t"] <= self.t_in + 0.01:
+                prog = xp if prog is None else max(prog, xp)
+                continue
+            k = ease_in_out(ramp(t, e["t"] - 0.3, 0.45))
+            if k > 0:
+                p0 = self.x0 if prog is None else prog
+                prog = p0 + (xp - p0) * k
+        if prog is not None:
+            pe = min(prog, xe)
+            if pe > self.x0:
+                c.drawRect(skia.Rect.MakeLTRB(self.x0, y + h / 2 - h * 0.16, pe, y + h / 2), paint(ACCENT_FILL, a))
+        for e in self.events:
+            xp = self.xd(e["d"])
+            if xp > xe + 1:
+                continue
+            pre = e["t"] <= self.t_in + 0.01
+            k = 1.0 if pre else ramp(t, e["t"], 0.3)
+            if k <= 0:
+                continue
+            side = e["side"]
+            py = y + side * h / 2
+            if e["label"]:
+                la = a * (1.0 if pre else ramp(t, e["t"] + 0.04, 0.25))
+                ly0, ly1 = py, py + side * e["lead"]
+                lp = paint(ACCENT, la, stroke=8); lp.setStrokeCap(skia.Paint.kRound_Cap)
+                c.drawLine(xp, ly0, xp, ly0 + (ly1 - ly0) * min(1.0, k * 1.6), lp)
+                sz, al = e["size"], e["align"]
+                by = self._label_y(e) + (0 if pre else (1 - ease_out_cubic(ramp(t, e["t"], 0.35))) * sz * 0.2)
+                lx = xp - sz * 0.12 if al == "left" else xp + sz * 0.12 if al == "right" else xp
+                draw_text(c, res, e["label"], lx, by, sz, "cond", e["rgb"], la, 0.05, al)
+                if e["sub"]:
+                    draw_text(c, res, e["sub"], lx, by + sz * 0.9, sz * 0.72, "cond", MUTE, la, 0.07, al)
+            s = 1.0 if pre else ease_out_back(k, 2.2)
+            r = h * 0.2
+            c.drawCircle(xp, py, r * s, paint(ACCENT, a))
+            c.drawCircle(xp, py, r * 0.4 * s, paint(FILM, a))
+
+
+class Series(Item):
+    """One line of a chart drawn on through its points (world px) from t_in over dur; a token marker (marker =
+    'case' | 'disc', cell) pops at each point as the line reaches it. Series(pts, t_in, dur=1.0, width=14, rgb=INK,
+    marker='case', cell=110)"""
+    z = 26
+
+    def __init__(self, pts, t_in, dur=1.0, width=14, rgb=INK, marker=None, cell=110, style="ink", t_out=None, z=None, sfx=True,
+                 dash=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.dur, self.wd, self.rgb, self.marker, self.cell, self.style = list(pts), dur, width, rgb, marker, cell, style
+        self.dash = dash                                   # (on, off): a dashed GHOST line = the line that will be drawn
+        self.path = skia.Path(); self.path.moveTo(*self.pts[0])
+        for p_ in self.pts[1:]:
+            self.path.lineTo(*p_)
+        seg = [math.hypot(b[0] - a_[0], b[1] - a_[1]) for a_, b in zip(self.pts, self.pts[1:])]
+        tot = sum(seg) or 1.0
+        acc, self.at = 0.0, [0.0]
+        for s_ in seg:
+            acc += s_; self.at.append(acc / tot)
+
+    def bounds(self, res):
+        r = self.path.getBounds()
+        return skia.Rect.MakeLTRB(r.left() - 300, r.top() - 300, r.right() + 300, r.bottom() + 300)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.4, {"dur": round(max(0.3, self.dur), 2)})] if (self.sfx and not self.dash) else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawPath(partial_path(self.path, u), p)
+        if self.marker:
+            for (x, y), f in zip(self.pts, self.at):
+                if u + 1e-6 >= f:
+                    k = clamp((u - f) * 8 + 0.35)
+                    c.drawCircle(x, y, self.cell * 0.62, paint(WINDOW, a))
+                    draw_token(c, self.marker, x, y, self.cell, self.style, a, 1.0, 0.6 + 0.4 * ease_out_back(k, 1.8))
+
+
+class Shutter(Item):
+    """A blink: two black lids close over a frame window (x0, y0, x1, y1) from the top and the bottom (curved like
+    eyelids) and open again: the giant blinks. Shutter(x0, y0, x1, y1, t, close=0.13, hold=0.07, open_=0.26)"""
+    z = 93
+
+    def __init__(self, x0, y0, x1, y1, t, close=0.13, hold=0.07, open_=0.26, sfx=True):
+        super().__init__(t, None, None, sfx)
+        self.r, self.t0, self.cl, self.hd, self.op = (x0, y0, x1, y1), t, close, hold, open_
+
+    def visible(self, t):
+        return self.t0 - 0.01 <= t <= self.t0 + self.cl + self.hd + self.op + 0.02
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(*self.r)
+
+    def cues(self):
+        return [("whoosh", self.t0, 0.35, {}), ("click", self.t0 + self.cl, 0.6, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        if t < self.t0:
+            return
+        if t < self.t0 + self.cl:
+            k = ease_in_out((t - self.t0) / self.cl)
+        elif t < self.t0 + self.cl + self.hd:
+            k = 1.0
+        else:
+            k = 1 - ease_in_out(ramp(t, self.t0 + self.cl + self.hd, self.op))
+        if k <= 0:
+            return
+        x0, y0, x1, y1 = self.r
+        H = y1 - y0
+        cy = (y0 + y1) / 2
+        lid = H * 0.5 * k * 1.06
+        bow = H * 0.12 * (1 - k)
+        top = skia.Path(); top.moveTo(x0, y0); top.lineTo(x1, y0); top.lineTo(x1, y0 + lid)
+        top.quadTo((x0 + x1) / 2, y0 + lid + bow, x0, y0 + lid); top.close()
+        bot = skia.Path(); bot.moveTo(x0, y1); bot.lineTo(x1, y1); bot.lineTo(x1, y1 - lid)
+        bot.quadTo((x0 + x1) / 2, y1 - lid - bow, x0, y1 - lid); bot.close()
+        for pth in (top, bot):
+            c.drawPath(pth, paint(FILM, 1.0))
+        del cy
+
+
+class Zigzag(Item):
+    """A grease-pencil zigzag (a clash, a spark) drawn on from a to b: n teeth of amplitude amp. Zigzag(a, b, t_in)"""
+    z = 64
+
+    def __init__(self, a, b, t_in, n=5, amp=90, dur=0.35, width=18, rgb=ACCENT, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        (x0, y0), (x1, y1) = a, b
+        L = math.hypot(x1 - x0, y1 - y0) or 1.0
+        nx, ny = -(y1 - y0) / L, (x1 - x0) / L
+        self.path = skia.Path(); self.path.moveTo(x0, y0)
+        for k in range(1, 2 * n):
+            f = k / (2 * n)
+            s = amp if k % 2 else -amp
+            self.path.lineTo(x0 + (x1 - x0) * f + nx * s, y0 + (y1 - y0) * f + ny * s)
+        self.path.lineTo(x1, y1)
+        self.dur, self.wd, self.rgb = dur, width, rgb
+
+    def bounds(self, res):
+        r = self.path.getBounds()
+        return skia.Rect.MakeLTRB(r.left() - 200, r.top() - 200, r.right() + 200, r.bottom() + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.5, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(partial_path(self.path, u), p)
