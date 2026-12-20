@@ -2494,5 +2494,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "109_sara_blakely",
+    "video_id": "qa2z9oLiVwg",
+    "url": "https://youtu.be/qa2z9oLiVwg",
+    "title": "How Did Sara Blakely Start Spanx? With $5,000 in Savings",
+    "uploaded_at": "2026-12-20T13:06:23Z",
+    "publish_at": "2026-12-27T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

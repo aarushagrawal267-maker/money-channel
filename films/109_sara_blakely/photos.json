@@ -1,0 +1,60 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Sara Blakely in 2012 (photo by David Shankbone), cropped to her head and shoulders",
+   "kind": "photo",
+   "file": "P01_sara_blakely_2012.jpg",
+   "asset": "sara_blakely_2012",
+   "credit": "david_shankbone",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/27865228@N06/6974300250",
+   "license_ok": true,
+   "crop": [
+    0.15,
+    0.03,
+    0.81,
+    0.84
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A fax machine (a generic office fax, not one she sold): illustrates her seven years selling fax machines",
+   "kind": "photo",
+   "file": "P02_fax_machine_generic.jpg",
+   "asset": "fax_machine_generic",
+   "credit": "Yortw",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/52293377@N03/5511259393",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A Spanx store (cropped below its sign): illustrates the company in the 2021 Blackstone deal",
+   "kind": "photo",
+   "file": "P03_spanx_store.jpg",
+   "asset": "spanx_store",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/16156843520",
+   "license_ok": true,
+   "crop": [
+    0.08,
+    0.27,
+    0.97,
+    0.96
+   ]
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The cutting mat, the tissue sewing pattern of a pair of pantyhose, the dressmaker's shears, the pins, the tape measure, the elastic strips, the mill sample cards and their rubber stamps, the satin care label, the portable television, the tomato pincushion, the spool of thread and the chalk lettering are drawings made for this film carrying its own words and the sourced figures; none is a real document, product or object from the story.",
+  "Two things are drawn to scale from facts.py: the elastic strips (one grid square of the mat = $1 million of reported sales: 4 and 10 squares) and the tape measure (one inch = one year: 2000 at 0, 2012 at 12).",
+  "The mill cards show a pile of rejections ('after multiple rejections', Fortune) and one YES; they do not show how many mills said no. The television shows only a glowing star: no picture of anyone and no programme logo.",
+  "No Spanx logo is shown as artwork; the store photo is cropped below its sign. The fax machine is a generic photo, captioned as an illustration."
+ ]
+}

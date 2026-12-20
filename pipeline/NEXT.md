@@ -103,3 +103,5 @@
   https://youtu.be/yCGDcMDj8Rs, airs Sat 26 Dec 22:30 IST. **Saturday 26 Dec complete.** Next: Sun 27 Dec 06:30
   `109` Sara Blakely (old 047, founder), 18:30 `110` no-cost EMI (old 045, financing_traps, ₹), 22:30 news Short
   (made Sat 26 Dec); Mon 28 Dec 23:30 long L010 Netflix vs Blockbuster.
+- 109 Sara Blakely (old 047; look "the cutting table", green cutting mat, sewing pattern, chalk) uploaded
+  https://youtu.be/qa2z9oLiVwg, airs Sun 27 Dec 06:30 IST. Next: 110 no-cost EMI (Sun 18:30).

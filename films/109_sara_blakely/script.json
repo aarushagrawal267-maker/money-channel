@@ -1,0 +1,270 @@
+{
+ "title": "Sara Blakely: How $5,000 in Savings Became Spanx",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$5,000 in savings. $1.2 billion. How?",
+     "spoken": "Five thousand dollars in savings. One point two billion. How?",
+     "hero": "frame 0: a deep-green self-healing cutting mat under a warm lamp; a photo print of Sara Blakely (2012) pinned to it with dressmaker's pins, her name and the credit on a tissue strip; chalked beside it: $5,000 / HER SAVINGS, 2000, a chalk arrow down, then $1.2 (gold) / BILLION / SPANX VALUATION, 2021; HOW? in pink chalk. $5,000 swells on 'Five', $1.2 BILLION on 'One', HOW? on 'How'",
+     "typed": "SARA BLAKELY · PHOTO: DAVID SHANKBONE, 2012, CC BY 2.0 · $5,000 · HER SAVINGS, 2000 · $1.2 · BILLION · SPANX VALUATION, 2021 · HOW?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_fax",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Sara Blakely saved it selling fax machines for 7 years.",
+     "spoken": "Sara Blakely saved it selling fax machines for seven years.",
+     "hero": "down the mat: a photo print of a fax machine pinned at the corners, its tissue caption strip; 7 YEARS lands in chalk on 'seven' (question marks before), DOOR TO DOOR chalked under it; the source strip",
+     "typed": "A FAX MACHINE (ILLUSTRATION) · PHOTO: YORTW, CC BY 2.0 · 7 YEARS · DOOR TO DOOR · CNBC, APR 2019 · FORTUNE, SEPT 2025",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_fix",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Her problem: fitted white pants. Her fix: cut the feet off pantyhose.",
+     "spoken": "Her problem: fitted white pants. Her fix: cut the feet off pantyhose.",
+     "hero": "down: a tissue sewing pattern of a pair of pantyhose (printed outline, grainline arrows, notches) with a dashed CUT HERE line across both ankles; THE PROBLEM chalked in pink on 'problem' with WHITE PANTS; on 'fix' THE FIX is chalked and a pair of dressmaker's shears runs along the dashed line; on 'feet' the two feet pieces come free and slide away",
+     "typed": "THE PROBLEM · WHITE PANTS · CNBC, APR 2019 · PANTYHOSE · CUT 1 · CUT HERE · THE FIX",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_bet",
+   "lines": [
+    {
+     "id": 4,
+     "text": "In 2000, she bet her savings on it.",
+     "spoken": "In two thousand, she bet her savings on it.",
+     "hero": "the cut pattern holds; 2000 lands in gold chalk on 'two thousand' with AGE 29 under it; on 'savings' a tissue slip $5,000 / HER SAVINGS is pinned onto the cut pattern with a red-headed pin",
+     "typed": "2000 · AGE 29 · CNN, OCT 2021 · FORTUNE, SEPT 2025 · $5,000 · HER SAVINGS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_mills",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Mills said no, until one made a prototype.",
+     "spoken": "Mills said no, until one made a prototype.",
+     "hero": "down the mat: AFTER MULTIPLE REJECTIONS chalked over a pile of white mill swatch cards (a knit swatch under a printed HOSIERY MILL header; the stack's edges, not a count); a red rubber stamp NO slams on 'no'; on 'one' a card slides out from under the pile, a green stamp YES lands on 'made' and PROTOTYPE is chalked in gold on 'prototype'",
+     "typed": "AFTER MULTIPLE REJECTIONS · FORTUNE, SEPT 2025 · HOSIERY MILL · NO · YES · PROTOTYPE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_oprah",
+   "lines": [
+    {
+     "id": 6,
+     "text": "That November, Spanx made Oprah's Favorite Things.",
+     "spoken": "That November, Spanx made Oprah's Favorite Things.",
+     "hero": "down the mat: a small portable television lands; on 'November' it switches on (a glowing star on the screen, no picture of anyone, no logo) and its blue glow washes the mat; NOV 2000 lands in gold chalk; ON OPRAH chalked on 'Oprah'; FORTUNE slip",
+     "typed": "NOV 2000 · ON OPRAH · FORTUNE, SEPT 2025",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_sales",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Reported sales: $4 million in year one, then $10 million.",
+     "spoken": "Reported sales: four million in year one, then ten million.",
+     "hero": "a flat whip right across the mat (over a tomato pincushion) to two strips of cream waistband elastic unrolling along the grid, to scale (1 SQUARE = $1M, a chalk box round one square): YEAR 1 is 4 squares, $4M lands on 'four' (question marks before); YEAR 2 runs out to 10 squares, $10M lands on 'ten'; slip REPORTED · SPANX IS PRIVATE, NOT AUDITED · FORTUNE",
+     "typed": "1 SQUARE = $1M · YEAR 1 · $4M · YEAR 2 · $10M · REPORTED · SPANX IS PRIVATE, NOT AUDITED · FORTUNE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T08_forbes",
+   "lines": [
+    {
+     "id": 8,
+     "text": "In 2012, Forbes named her the youngest self-made woman billionaire.",
+     "spoken": "In twenty twelve, Forbes named her the youngest self-made woman billionaire.",
+     "hero": "up the right column: a yellow tape measure unrolls along the grid, one inch a year: 2000 / AGE 29 at 0, 2012 lands in gold at 12 on 'twelve', a chalk bracket 12 YEARS over it; FORBES, 2012 on 'Forbes'; AGE 41 on 'youngest'; BILLIONAIRE* in gold chalk on 'billionaire'",
+     "typed": "2000 · AGE 29 · 2012 · AGE 41 · 12 YEARS · FORBES, 2012 · BILLIONAIRE*",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T09_owned",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Still all hers: no debt, no outside investors.",
+     "spoken": "Still all hers: no debt, no outside investors.",
+     "hero": "the camera lifts a little: a white satin garment care label slides in above the tape (100% OWNED / NO DEBT / NO OUTSIDE INVESTMENT, care symbols); gold chalk ticks land beside NO DEBT on 'debt' and NO OUTSIDE INVESTMENT on 'investors'; slip THE WEEK, 2012, CITING FORBES",
+     "typed": "100% · OWNED · NO DEBT · NO OUTSIDE INVESTMENT · THE WEEK, 2012, CITING FORBES",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T10_estimate",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Estimates move: Fortune says she fell below a billion in 2020.",
+     "spoken": "Estimates move: Fortune says she fell below a billion in twenty twenty.",
+     "hero": "up: *AN ESTIMATE in pink chalk on 'Estimates' (answering BILLIONAIRE*); a dashed tailor's hem line chalked across the mat, $1 BILLION on it; HER NET WORTH, PER FORTUNE on 'Fortune'; on 'below' a pink chalk arrow crosses down through the line; 2020 lands in gold under it on 'twenty twenty' (no curve, no chart)",
+     "typed": "*AN ESTIMATE · $1 BILLION · 2020 · HER NET WORTH, PER FORTUNE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_blackstone",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Then Blackstone bought control, valuing Spanx at $1.2 billion.",
+     "spoken": "Then Blackstone bought control, valuing Spanx at one point two billion.",
+     "hero": "up: a photo print of a Spanx store (cropped below its sign) pinned; 2021 · BLACKSTONE chalked on 'Blackstone', MAJORITY STAKE on 'control'; VALUATION on 'valuing'; $1.2 BILLION lands in gold on 'one point' (question marks before); slip PRICE NOT DISCLOSED / SHE KEPT A SIGNIFICANT STAKE / REUTERS VIA CNBC · CNN BUSINESS, OCT 2021",
+     "typed": "A SPANX STORE · PHOTO: JEEPERSMEDIA, CC BY 2.0 · 2021 · BLACKSTONE · MAJORITY STAKE · $1.2 BILLION · VALUATION · PRICE NOT DISCLOSED · SHE KEPT A SIGNIFICANT STAKE · REUTERS VIA CNBC · CNN BUSINESS, OCT 2021",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T12_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: test a cheap fix for a problem you actually have.",
+     "spoken": "The lesson: test a cheap fix for a problem you actually have.",
+     "hero": "up to the top of the right column: THE LESSON chalked; a pair of dressmaker's shears lies open and snips once on 'cheap'; TEST IT CHEAP. in white on 'test'; ON A PROBLEM YOU HAVE in pink on 'problem'; THEN SPEND BIG. in gold on 'actually'",
+     "typed": "THE LESSON · TEST IT CHEAP. · ON A PROBLEM YOU HAVE · THEN SPEND BIG.",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "It all started with...",
+     "spoken": "It all started with...",
+     "hero": "a whip left across the mat (over a spool of thread) onto the frame-0 key: the photo, $5,000, $1.2 BILLION, HOW?; $5,000 swells as the camera lands, so the Short loops into line 1",
+     "typed": "(back to the hook)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    4,
+    13
+   ],
+   "fact": "She started Spanx in 2000 with $5,000 in savings, aged 29",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): CNN Business (Rob McLean, Jill Disis, 21 Oct 2021, 'Spanx is now worth $1.2 billion'): Blakely 'started the company in 2000 with $5,000 in savings'; Fortune (20 Sept 2025): founded 2000, aged 29. Old asserts SAVINGS == 5000, FORBES_AGE - (FORBES_YEAR - FOUNDED) == FOUNDED_AGE",
+   "check": "facts.py SAVINGS_TXT '$5,000', FOUNDED_TXT '2000', AGE0_TXT 'AGE 29'"
+  },
+  {
+   "lines": [
+    1,
+    11
+   ],
+   "fact": "2021: Blackstone bought a majority stake valuing Spanx at $1.2 billion; price paid not disclosed; Blakely kept a significant stake",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): Reuters via CNBC (20 Oct 2021): Blackstone to buy a majority stake in Spanx, 'valuing the shapewear maker at $1.2 billion'; CNN Business (21 Oct 2021): price not disclosed, Blakely keeps a 'significant' equity stake. Old assert round(DEAL_VALUATION / 1e9, 1) == 1.2",
+   "check": "facts.py VAL_TXT '$1.2 BILLION', VAL_NUM_TXT '$1.2', DEAL_TXT '2021'; the hook labels it SPANX VALUATION, 2021 (a valuation of the company, not money paid to her)"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "Seven years selling fax machines door to door; the $5,000 came from selling fax machines",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): CNBC (3 Apr 2019) and Fortune (20 Sept 2025): seven years selling fax machines door to door; Fortune: she started Spanx with 'five grand from selling fax machines'. Old assert FAX_YEARS == 7",
+   "check": "facts.py FAX_TXT '7 YEARS'; the fax machine photo (Yortw, CC BY 2.0) is a generic fax machine, captioned as an illustration"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "She cut the feet out of pantyhose to look better in fitted white pants",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): CNBC (3 Apr 2019): she cut the feet out of pantyhose to look better in 'fitted white pants'. Old script: 'Her idea: pantyhose with the feet cut off.'",
+   "check": "wording only (no figure); the pattern piece is a drawing"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "Hosiery mills turned her down before one made the prototype",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): Fortune (20 Sept 2025): found a hosiery mill to make the prototype 'after multiple rejections'. Old script: 'Mills said no. Then one agreed.'",
+   "check": "no count of mills is shown (a pile of cards, not a number); AFTER MULTIPLE REJECTIONS · FORTUNE"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "fact": "Spanx was on Oprah's Favorite Things in November 2000",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): Fortune (20 Sept 2025): Spanx on Oprah's Favorite Things in November 2000",
+   "check": "facts.py OPRAH_TXT 'NOV 2000'; the television is a drawn prop with no picture of anyone and no logo"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "Reported sales: $4 million in the first year, $10 million in the second (company / founder figures; Spanx is private, not audited)",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): Fortune (20 Sept 2025): sales of $4 million in the first year and $10 million in the second (as reported by Fortune; Spanx is private, so these are not audited figures). Old assert (SALES_Y1, SALES_Y2) == (4e6, 10e6)",
+   "check": "facts.py Y1_TXT '$4M', Y2_TXT '$10M'; the elastic strips are 4 and 10 grid squares long (Y1_SQ, Y2_SQ; one square = $1M)"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "Forbes 2012: youngest self-made woman billionaire, aged 41; twelve years after founding (2000 -> 2012)",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): Forbes billionaires list, March 2012 (reported by CNN Business 2021, The Week 2012, Marketplace 14 Mar 2012): youngest self-made woman billionaire, aged 41; Spanx 'estimated to be worth $1 billion'. Old asserts FORBES_YEAR - FOUNDED == 12 ('twelve years later'), FORBES_AGE - 12 == FOUNDED_AGE",
+   "check": "facts.py FORBES_TXT '2012', AGE1_TXT 'AGE 41', SPAN_TXT '12 YEARS', TAPE_INCHES 12 (one inch a year on the tape)"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "In 2012 she was still the sole owner (100%), with no debt and no outside investment",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): The Week (2012, citing Forbes): Blakely 'is the sole owner of the company, which has no debt and has never received outside investment'. Old script: 'she'd never taken a single outside investor'; old visual '100% owned / $0 debt / 0 outside investors'",
+   "check": "facts.py OWNED_TXT '100%'"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "Billionaire status is an estimate: Fortune says her net worth fell below $1 billion in 2020",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): Fortune (20 Sept 2025): her net worth fell below $1 billion in 2020 (old spec: description only, attributed; the film shows it attributed to Fortune)",
+   "check": "facts.py DIP_TXT '2020', BELOW_TXT 'BELOW $1 BILLION', LINE_TXT '$1 BILLION'; the chalk dip is a schematic, not a chart of her net worth"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "fact": "The lesson: test a cheap fix for a problem you actually have before you spend big",
+   "source": "Old spec pipeline/specs/047_sara_blakely.py (not researched again, owner order): old script 'The lesson: test a cheap fix for a problem you actually have.'; old description '... before you spend big.'",
+   "check": "wording only (no figure): TEST IT CHEAP. / SPEND BIG LATER."
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. Names: Chatterbox reads 'Sara Blakely', 'Spanx', 'Blackstone' and 'Oprah's' as written (checked with Whisper small.en in the build and medium.en beam 5 after it; see audio/voice_check_medium.json).",
+  "Line 13 runs into line 1 when the Short loops: '... It all started with... Five thousand dollars in savings.'"
+ ]
+}
