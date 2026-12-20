@@ -1,0 +1,235 @@
+{
+ "title": "Is McDonald's a Real Estate Company? $10.4B in Rent",
+ "takes": [
+  {
+   "take": "T01_rent",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2025, McDonald's collected $10.4 billion in rent.",
+     "spoken": "In twenty twenty-five, McDonald's collected ten point four billion dollars in rent.",
+     "hero": "frame 0: a surveyor's plat on drafting linen. Block A: BURGER COMPANY? lettered big in black ink over a photo print of a McDonald's restaurant held by drafting dots, its lot traced in a red dash-dot property line; under it $10.4B IN RENT in red ink, 2025, PAID BY FRANCHISEES. The red figure is underlined in red pen on 'ten', the property line glints on 'rent'",
+     "typed": "BURGER COMPANY? · $10.4B · IN RENT · 2025 · PAID BY FRANCHISEES · McDONALD'S 2025 FORM 10-K",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_burger",
+   "lines": [
+    {
+     "id": 2,
+     "text": "So is it really a burger company?",
+     "spoken": "So is it really a burger company?",
+     "hero": "push up to the question: a red pen ellipse rings BURGER on 'burger'",
+     "typed": "",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_franchised",
+   "lines": [
+    {
+     "id": 3,
+     "text": "About 95% of its 45,000 restaurants are franchised.",
+     "spoken": "About ninety-five percent of its forty-five thousand restaurants are franchised.",
+     "hero": "down Main Street to block B: a plat block of 20 lots (one lot = 5%) with a tiny footprint on each; 95% lands in blue on 'ninety' and 19 lots wash blue in a cascade, one stays black (COMPANY-RUN); OF 45,356 RESTAURANTS lands on 'forty'; FRANCHISED on 'franchised'",
+     "typed": "95% · FRANCHISED · OF 45,356 RESTAURANTS · END OF 2025 · 1 LOT = 5% · RUN BY FRANCHISEES · RUN BY McDONALD'S",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_owns",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Franchisees run them. McDonald's usually owns or leases the land and building.",
+     "spoken": "Franchisees run them. McDonald's usually owns or leases the land and building.",
+     "hero": "down to block C: one lot drawn as a site plan (building, kitchen, drive-thru lane, parking); the kitchen washes blue on 'run' (KITCHEN: FRANCHISEE) beside a photo of a counter; on 'land' a heavy red dash-dot property line draws round the lot (LAND), on 'building' the building is hatched red (BUILDING); McDONALD'S: OWNS OR LEASES lands",
+     "typed": "WHO HOLDS WHAT · KITCHEN · FRANCHISEE · LAND · BUILDING · McDONALD'S OWNS OR LEASES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_core",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In its core markets, it owns over half the land and most buildings.",
+     "spoken": "In its core markets, it owns over half the land and most buildings.",
+     "hero": "across Main Street to block D: two 5 x 5 grids (one square = 4%): 14 lots of LAND hatch red and 56% lands on 'half'; 20 BUILDINGS fill red and 80% lands on 'buildings'; *CONSOLIDATED MARKETS, DEC 31, 2025",
+     "typed": "OWNED BY McDONALD'S · 56% · LAND · 80% · BUILDINGS · CONSOLIDATED MARKETS · 1 SQUARE = 4%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_two",
+   "lines": [
+    {
+     "id": 6,
+     "text": "So franchisees pay McDonald's royalties, and rent.",
+     "spoken": "So franchisees pay McDonald's royalties, and rent.",
+     "hero": "up to block E: two empty parcels ruled along an engineer's scale ($0 to $11 billion), ROYALTIES (blue) on 'royalties', RENT (red) on 'rent', amounts still $?.?B",
+     "typed": "PAID TO McDONALD'S, 2025 · ROYALTIES · RENT · $ BILLIONS",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T07_amounts",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Royalties: $6 billion. Rent: $10.4 billion.",
+     "spoken": "Royalties: six billion dollars. Rent: ten point four billion.",
+     "hero": "the royalties parcel fills blue to 6.0 on the scale and $6.0B lands on 'six'; the rent parcel fills red to 10.4 and $10.4B lands on 'ten'; THE BIGGER CHECK in red pen",
+     "typed": "$6.0B · $10.4B · THE BIGGER CHECK",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T08_twist",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Now the twist: rent beats the sales of every restaurant McDonald's runs itself.",
+     "spoken": "Now the twist: rent beats the sales of every restaurant McDonald's runs itself.",
+     "hero": "a third parcel is ruled under rent on 'sales': SALES OF THE RESTAURANTS IT RUNS ITSELF, $?.?B",
+     "typed": "TWIST · SALES AT ITS OWN RESTAURANTS",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T09_sales",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Together, those sold $9.7 billion.",
+     "spoken": "Together, those sold nine point seven billion.",
+     "hero": "the sales parcel fills grey to 9.7 and stops short of rent's end; $9.7B lands on 'nine'; a red dashed line drops from rent's end: RENT > SALES",
+     "typed": "$9.7B · RENT > SALES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_margins",
+   "lines": [
+    {
+     "id": 10,
+     "text": "And franchised restaurants made about 91% of its restaurant margins.",
+     "spoken": "And franchised restaurants made about ninety-one percent of its restaurant margins.",
+     "hero": "up to block F: one long parcel, RESTAURANT MARGINS 2025, cut where 91% ends: FRANCHISED $13.9B (red hatch) and COMPANY-RUN $1.4B (grey); 91% lands on 'ninety'",
+     "typed": "RESTAURANT MARGINS, 2025 · 91% · FRANCHISED $13.9B · COMPANY-RUN $1.4B",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: judge a company by how it gets paid,",
+     "spoken": "The lesson: judge a company by how it gets paid,",
+     "hero": "up to the plat's title block G: THE LESSON; HOW DOES IT GET PAID? is lettered on 'paid'",
+     "typed": "THE LESSON · HOW DOES IT GET PAID?",
+     "gap_after": 0.15
+    }
+   ]
+  },
+  {
+   "take": "T12_owns",
+   "lines": [
+    {
+     "id": 12,
+     "text": "and ask who owns the asset everyone else needs.",
+     "spoken": "and ask who owns the asset everyone else needs.",
+     "hero": "WHO OWNS WHAT EVERYONE ELSE NEEDS? lands on 'owns'; the camera whips left across Main Street onto the frame-0 shot of block A (the Short loops into line 1)",
+     "typed": "WHO OWNS WHAT EVERYONE ELSE NEEDS?",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    7
+   ],
+   "fact": "Franchisees paid McDonald's $10,442M in rent in 2025 ($10.4 billion)",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), Franchise Arrangements note, 'Revenues from franchised restaurants consisted of': Rents 10,442; Royalties 6,018; Initial fees 88; total 16,548 ($ millions)",
+   "check": "facts.py RENT_TXT '$10.4B'; old asserts RENT > 10e9, round(RENT / 1e9, 1) == 10.4, the note ties out (10,442 + 6,018 + 88 = 16,548)"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "45,356 McDonald's restaurants at year-end 2025, approximately 95% franchised",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), Description of the Business: 'Of the 45,356 McDonald's restaurants at year-end 2025, approximately 95% were franchised.'",
+   "check": "facts.py REST_TXT '45,356', FR_TXT '95%'; spoken 'forty-five thousand' = round(45,356, -3); the block of 20 lots shows 19 franchised (19 / 20 = 95%)"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "Under a conventional franchise, McDonald's generally owns or secures a long-term lease on the land and building; the franchisee runs the restaurant (the kitchen)",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), Franchise Arrangements: 'the Company generally owns or secures a long-term lease on the land and building for the restaurant location'. The old spec's 'Who owns what' visual: Property = McDonald's, Kitchen = the franchisee",
+   "check": "no number; the site plan is a generic drawing, not a real restaurant's plan"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "In its consolidated markets McDonald's owned about 56% of the land and about 80% of the buildings for its restaurants (Dec 31, 2025)",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), MD&A: 'As of December 31, 2025 and 2024, the Company owned approximately 56% of the land and approximately 80% of the buildings for restaurants in its consolidated markets.'",
+   "check": "facts.py LAND_TXT '56%', BLD_TXT '80%'; grids of 25 squares (one = 4%): 14 land, 20 buildings; spoken 'over half the land and most buildings' (old spec's wording)"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "fact": "Royalties from franchisees: $6,018M in 2025 ($6.0 billion), less than the $10,442M in rent: rent is the bigger check",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), Franchise Arrangements note (as above)",
+   "check": "facts.py ROY_TXT '$6.0B'; old asserts round(ROYALTIES / 1e9) == 6 and RENT > ROYALTIES; parcels drawn to one scale"
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "fact": "Rent ($10.4B) was bigger than the $9,690M ($9.7 billion) of sales at all the restaurants McDonald's owns and operates itself, combined",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), Consolidated statement of income: sales by Company-owned and operated restaurants 9,690 ($ millions)",
+   "check": "facts.py SALES_TXT '$9.7B'; old asserts RENT > COMPANY_OP_SALES and round(COMPANY_OP_SALES / 1e9, 1) == 9.7"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "Restaurant margins 2025: franchised $13,930M vs company-owned and operated $1,422M, so franchised restaurants made about 91%",
+   "source": "Old spec pipeline/specs/056_mcdonalds_rent.py (not researched again, owner order): McDonald's Corporation Form 10-K for 2025 (filed Feb 24, 2026, SEC EDGAR accession 0000063908-26-000035), MD&A 'Restaurant margins' (franchised = franchised revenues minus occupancy costs; company-operated = sales minus restaurant expenses, 9,690 - 8,268 = 1,422; also in the Q4 / full-year 2025 results release, Feb 11, 2026)",
+   "check": "facts.py: 13,930 / (13,930 + 1,422) = 0.9074 -> MSHARE_TXT '91%' (old assert round(share_margin * 100) == 91), MFR_TXT '$13.9B', MCO_TXT '$1.4B'; the margins parcel is cut at 0.9074"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "Lesson: judge a company by how it gets paid; ask who owns the asset everyone else needs",
+   "source": "Old spec lesson ('The lesson: judge a company by how it gets paid.') and closing ('Burger company or landlord? The answer is in the rent.')",
+   "check": "no number"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'; captions show 'text'. The 10-K is named on screen (source lines, the fixed line under the picture), not spoken.",
+  "Line 12 runs into line 1 when the Short loops: '... ask who owns the asset everyone else needs. In twenty twenty-five, McDonald's collected ten point four billion dollars in rent.'"
+ ]
+}

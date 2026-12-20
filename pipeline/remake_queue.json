@@ -706,7 +706,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "113_stock_splits"
   },
   {
    "old_id": "051_insurance_types",
@@ -797,7 +798,7 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "112_mcdonalds_rent"
   },
   {

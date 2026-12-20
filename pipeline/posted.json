@@ -2538,5 +2538,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "112_mcdonalds_rent",
+    "video_id": "nt_qXyhl40w",
+    "url": "https://youtu.be/nt_qXyhl40w",
+    "title": "Is McDonald's a Real Estate Company? $10.4B in Rent",
+    "uploaded_at": "2026-12-20T22:13:24Z",
+    "publish_at": "2026-12-28T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

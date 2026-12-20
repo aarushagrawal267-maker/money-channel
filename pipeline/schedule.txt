@@ -42,3 +42,4 @@ L022_compounding            2026-12-25T23:30:00+05:30
 110_no_cost_emi             2026-12-27T18:30:00+05:30
 L023_netflix_blockbuster    2026-12-28T23:30:00+05:30
 111_car_depreciation        2026-12-28T06:30:00+05:30
+112_mcdonalds_rent          2026-12-28T18:30:00+05:30

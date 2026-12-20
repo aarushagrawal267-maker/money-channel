@@ -118,3 +118,5 @@
   value lost) uploaded https://youtu.be/XBbUFxerhTs, airs Mon 28 Dec 06:30 IST. Note: says $14,311 (51,109 x 0.28 =
   14,310.52; the old spec truncated to 14,310). `tools/film_thumb.py` now shrinks very grainy thumbs further until
   under 1.9 MB. Next: 112 McDonald's rent (old 056, Mon 18:30), then stock splits (old 071, Mon 22:30).
+- 112 McDonald's rent (old 056; look "the surveyor's plat", ivory drafting linen, red property lines, engineer's
+  scale) uploaded https://youtu.be/nt_qXyhl40w, airs Mon 28 Dec 18:30 IST. Next: 113 stock splits (old 071, Mon 22:30).

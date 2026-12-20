@@ -1,0 +1,48 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A McDonald's restaurant and its lot in Miles City, Montana (illustrates a McDonald's restaurant; no claim about who owns this one)",
+   "kind": "photo",
+   "file": "P01_mcdonalds_restaurant_exterior.jpg",
+   "asset": "mcdonalds_restaurant_exterior",
+   "credit": "dave_mcmt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30512529@N00/6029896519",
+   "license_ok": true,
+   "crop": [
+    0.02,
+    0.12,
+    1.0,
+    0.86
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "The counter of a McDonald's restaurant in Miles City, Montana, with crew and customers (illustrates a restaurant being run; no claim about who runs this one)",
+   "kind": "photo",
+   "file": "P02_mcdonalds_counter_customers.jpg",
+   "asset": "mcdonalds_counter_customers",
+   "credit": "dave_mcmt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30512529@N00/6030451200",
+   "license_ok": true,
+   "crop": [
+    0.42,
+    0.27,
+    1.0,
+    0.8
+   ]
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The drafting linen, the town plat (blocks, streets, monuments, north arrow, title block), the lettering, the 20-lot block, the site plan of one lot, the two 5 x 5 grids, the parcels, the engineer's scale, the drafting dots and the rubber stamp are drawings made for this film (make_board.py, scene.py). None is a real map, survey, plan or document; no logo is drawn.",
+  "The unit charts are drawn to scale from facts.py: 19 of 20 lots franchised (one lot = 5%, the 10-K's approximately 95%); 14 of 25 land squares and 20 of 25 building squares (one square = 4%, the 10-K's approximately 56% and 80% in consolidated markets).",
+  "The parcels in the 'paid by franchisees' block are drawn on one scale ($ billions on the boxwood scale): royalties 6.018, rent 10.442, and, ruled off below as a comparison, sales at company-operated restaurants 9.690. The margins parcel is cut at 13,930 / (13,930 + 1,422) = 0.907.",
+  "The site plan is a generic drawing of a conventional franchise (building, drive-thru lane, parking), not a real McDonald's plan; the photo inside it shows a real restaurant's counter (Miles City, Montana), with no claim about who owns or runs that restaurant."
+ ]
+}
