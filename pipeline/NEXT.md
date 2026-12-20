@@ -105,3 +105,7 @@
   (made Sat 26 Dec); Mon 28 Dec 23:30 long L010 Netflix vs Blockbuster.
 - 109 Sara Blakely (old 047; look "the cutting table", green cutting mat, sewing pattern, chalk) uploaded
   https://youtu.be/qa2z9oLiVwg, airs Sun 27 Dec 06:30 IST. Next: 110 no-cost EMI (Sun 18:30).
+- 110 no-cost EMI (old 045; look "the weigh-house wall", indigo tiles, brass merchant's balance, weights) uploaded
+  https://youtu.be/XIre3ZVrVCY, airs Sun 27 Dec 18:30 IST. Shared credit file for the rawpixel card photo now names
+  "rawpixel.com (photographer not named)" instead of "unknown". Next: long L010 Netflix vs Blockbuster (Mon 28 Dec
+  23:30), then Mon 28 Dec Shorts; news Short for Sun 27 Dec 22:30 is made Sat 26 Dec.

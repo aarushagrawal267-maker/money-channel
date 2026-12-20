@@ -2505,5 +2505,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "110_no_cost_emi",
+    "video_id": "XIre3ZVrVCY",
+    "url": "https://youtu.be/XIre3ZVrVCY",
+    "title": "No-Cost EMI Explained: Who Really Pays the Interest?",
+    "uploaded_at": "2026-12-20T14:08:42Z",
+    "publish_at": "2026-12-27T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

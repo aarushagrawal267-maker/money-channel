@@ -1,0 +1,262 @@
+{
+ "title": "No-Cost EMI: Who Really Pays the Interest?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "No-cost EMI still charges interest. So who pays it?",
+     "spoken": "No-cost EMI still charges interest. So who pays it?",
+     "hero": "frame 0: a wall of indigo glazed tiles; a cream enamel sign NO-COST EMI / 0% INTEREST hangs from one hook on a V of chain, dragged askew by a brass weight hooked to its corner (₹1,386 / INTEREST engraved); left of the weight a red enamel sign WHO / PAYS?. The weight swells on 'interest', WHO PAYS? on 'who'",
+     "typed": "NO-COST EMI · 0% INTEREST · ₹1,386 · INTEREST · WHO PAYS?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_example",
+   "lines": [
+    {
+     "id": 2,
+     "text": "SBI Card's example: ₹35,000, about $375,",
+     "spoken": "S-B-I Card's example: thirty-five thousand rupees, about three hundred seventy-five dollars,",
+     "hero": "down the wall: a photo print of a card payment in a bulldog clip (caption A CARD PAYMENT (ILLUSTRATION) · PHOTO: RAWPIXEL · CC0); a big manila price tag on a hook: SBI CARD'S WORKED EXAMPLE / PRICE; ₹35,000 lands on 'thirty-five' (₹??,??? before), ≈ $375 on 'three' (≈ $??? before) with AT ₹93.44 PER $, 18 NOV 2026; the camera pushes in on the tag",
+     "typed": "A CARD PAYMENT (ILLUSTRATION) · PHOTO: RAWPIXEL · CC0 · SBI CARD'S WORKED EXAMPLE · PRICE · ₹35,000 · ≈ $375 · AT ₹93.44 PER $, 18 NOV 2026 · SBI CARD NO COST EMI TERMS · CHECKED 25 NOV 2026",
+     "gap_after": 0.15
+    }
+   ]
+  },
+  {
+   "take": "T03_terms",
+   "lines": [
+    {
+     "id": 3,
+     "text": "paid over 6 months at 14% a year.",
+     "spoken": "paid over six months at fourteen percent a year.",
+     "hero": "rubber stamps slam onto the price tag: 6 MONTHLY EMIs (red) on 'six', 14% PER YEAR (blue) on 'fourteen', ON A REDUCING BALANCE",
+     "typed": "6 MONTHLY EMIs · 14% PER YEAR · ON A REDUCING BALANCE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_interest",
+   "lines": [
+    {
+     "id": 4,
+     "text": "That's ₹1,386 of interest.",
+     "spoken": "That's thirteen hundred eighty-six rupees of interest.",
+     "hero": "down to a big brass merchant's balance on a cast-iron bracket (fork, pointer over a brass index plate, beam, two pans on chains); close on the left pan: the brass weight ₹1,386 / INTEREST drops in on 'eighty-six' and the beam tips hard left; out to the whole balance on 'interest'",
+     "typed": "₹1,386 · INTEREST",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_brand",
+   "lines": [
+    {
+     "id": 5,
+     "text": "The brand pays it, as a discount up front.",
+     "spoken": "The brand pays it, as a discount up front.",
+     "hero": "whole balance: a second brass weight ₹1,386 / DISCOUNT drops into the right pan on 'brand', the beam swings back and settles level on 'discount' (pointer at 0); a manila tag hangs under the right pan: THE BRAND'S DISCOUNT / 3.96% OFF, UP FRONT / SBI CARD: 'INTEREST SUBVENTION'",
+     "typed": "₹1,386 · DISCOUNT · THE BRAND'S DISCOUNT · 3.96% OFF, UP FRONT · SBI CARD: 'INTEREST SUBVENTION'",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_total",
+   "lines": [
+    {
+     "id": 6,
+     "text": "So your six payments still add up to ₹35,000.",
+     "spoken": "So your six payments still add up to thirty-five thousand.",
+     "hero": "down below the balance (which sinks back into the wall): an engraved brass plate LOAN ₹33,614 = ₹35,000 − ₹1,386; six small manila tags ₹5,833 / MONTH 1..6 pop onto a string on 'six payments'; 6 × ₹5,833 ≈ ₹35,000 / = THE PRICE engraved on 'thirty-five'",
+     "typed": "LOAN ₹33,614 = ₹35,000 − ₹1,386 · ₹5,833 · MONTH 1-6 · 6 × ₹5,833 ≈ ₹35,000 · = THE PRICE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T07_catch",
+   "lines": [
+    {
+     "id": 7,
+     "text": "But the discount doesn't cover the tax.",
+     "spoken": "But the discount doesn't cover the tax.",
+     "hero": "back up to the whole, level balance: a red enamel sign THE CATCH is hung over the left pan on 'But' and swings",
+     "typed": "THE CATCH",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T08_gst",
+   "lines": [
+    {
+     "id": 8,
+     "text": "You pay 18% GST on that interest: about ₹250.",
+     "spoken": "You pay eighteen percent G-S-T on that interest: about two hundred fifty rupees.",
+     "hero": "on 'You' the left side of the index plate turns red and a manila tag is hung under the left pan, stamped YOU PAY; close on the left pan: 18% GST ON THE INTEREST on 'eighteen'; a red cast-iron weight GST / 18% drops in on 'G-S-T' and the beam tips a little left; ≈ ₹250 lands on the tag on 'two' (≈ ₹??? before)",
+     "typed": "YOU PAY · 18% GST ON THE INTEREST · GST · 18% · ≈ ₹250",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_fee",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Often a processing fee too: HDFC lists ₹99 to ₹699.",
+     "spoken": "Often a processing fee too: H-D-F-C lists ninety-nine to six hundred ninety-nine rupees.",
+     "hero": "a second red iron weight FEE / + GST drops into the left pan on 'processing' and the beam tips further; on the tag + PROCESSING FEE, then ₹99–₹699 + GST on 'ninety-nine' (₹??–₹??? before), HDFC BANK · CHECKED 25 NOV 2026; out to the whole balance, tipped toward YOU PAY",
+     "typed": "FEE · + GST · + PROCESSING FEE · ₹99–₹699 + GST · HDFC BANK · CHECKED 25 NOV 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T10_rbi",
+   "lines": [
+    {
+     "id": 10,
+     "text": "In 2013, India's central bank called zero percent interest non-existent.",
+     "spoken": "In twenty thirteen, India's central bank called zero percent interest non-existent.",
+     "hero": "a whip up-right to a hardboard clipboard on a nail: a typed page (a recreation, stamped RECREATION): RESERVE BANK OF INDIA, RBI/2013-14/292, September 17, 2013 (ringed in red pencil on 'twenty thirteen'), its title, grey rows and one quoted sentence; push in as the highlighter sweeps 'The very concept of zero percent interest is non-existent.' from 'zero' to 'non-existent'",
+     "typed": "RESERVE BANK OF INDIA · RBI/2013-14/292 · September 17, 2013 · Pernicious practices of select banks deterring customer protection and accounting integrity · RECREATION",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T11_add",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So add up every payment, fee and tax,",
+     "spoken": "So add up every payment, fee and tax,",
+     "hero": "up the right column: a cream enamel sign THE CHECK is hung; under it a printed weigh ticket: BEFORE YOU PICK EMI, ADD UP:, then ALL YOUR EMIs ₹____ on 'payment', + PROCESSING FEE ₹____ on 'fee', + GST ₹____ on 'tax'",
+     "typed": "THE CHECK · BEFORE YOU PICK EMI, ADD UP: · ALL YOUR EMIs · + PROCESSING FEE · + GST · ₹____",
+     "gap_after": 0.15
+    }
+   ]
+  },
+  {
+   "take": "T12_compare",
+   "lines": [
+    {
+     "id": 12,
+     "text": "then compare with the price for paying upfront.",
+     "spoken": "then compare with the price for paying upfront.",
+     "hero": "on 'compare' a rule and VS THE PRICE FOR PAYING UPFRONT / (OR WITH ITS DISCOUNT) ₹____ print on, then FEES VARY BY BANK, CARD AND OFFER: READ THE TERMS",
+     "typed": "VS THE PRICE FOR PAYING UPFRONT · (OR WITH ITS DISCOUNT) · ₹____ · FEES VARY BY BANK, CARD AND OFFER: READ THE TERMS",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Remember: even a...",
+     "spoken": "Remember: even a...",
+     "hero": "a level whip left across the tiles onto the frame-0 key: the 0% INTEREST sign dragged askew by the ₹1,386 weight, WHO PAYS?; the last frame is the first, so the Short loops into line 1",
+     "typed": "(back to the hook)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    13
+   ],
+   "fact": "No-cost EMI still charges interest; in SBI Card's example the interest is ₹1,386 (shown on frame 0 as the weight dragging the 0% INTEREST sign)",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): SBI Card, No Cost EMI terms/calculator page (sbicard.com/.../offers/calculator/cal-tc.html, checked 25 Nov 2026): 14% a year on a reducing balance; manufacturer cashback 3.96% = Rs 1,386 'equivalent to interest levied amount'. Old hook: 'No-cost E-M-I still charges interest. Who actually pays it?'",
+   "check": "facts.py INTEREST_TXT '₹1,386', ZERO_TXT '0%' (the claim being weighed, not a fact shown as true)"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "SBI Card's worked example: a ₹35,000 purchase, about $375",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): SBI Card worked example (checked 25 Nov 2026): transaction Rs 35,000. FX: rupee closed at 93.44 per US dollar on 18 Nov 2026 (PTI, via Telangana Today). Old asserts 370 < usd < 380 and round(usd / 5) * 5 == 375",
+   "check": "facts.py PRICE_TXT '₹35,000', USD_TXT '≈ $375' (35,000 / 93.44 = 374.57), FX_TXT 'AT ₹93.44 PER $ · 18 NOV 2026'"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "6 monthly EMIs at 14% a year on a reducing balance",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): SBI Card worked example: 6-month EMI, '14% rate of interest on monthly reducing balance'. Old asserts MONTHS == 6 (implicit), round(RATE * 100) == 14",
+   "check": "facts.py MONTHS_TXT '6 MONTHLY EMIs', RATE_NUM_TXT '14%'"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "That is ₹1,386 of interest",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): SBI Card: cashback 'equivalent to interest levied amount' = Rs 1,386; loan booked on Rs 33,614; EMI Rs 5,833. Old asserts: EMI formula on ₹33,614 at 14%/12 over 6 months reproduces ₹5,833 (|emi - 5833| < 2); interest at 14% ≈ the discount (|emi*6 - 33,614 - 1,386| < 15)",
+   "check": "facts.py re-runs the EMI formula (₹5,833.31) and INTEREST_TXT '₹1,386'"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "The brand pays it, as a discount up front (SBI Card calls it 'Interest Subvention'; 3.96% off)",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): SBI Card: 'The Brands or Manufacturer/OEMs ... bear the interest cost for EMI on specific tenures' (called 'Interest Subvention'); 'Manufacturer cashback equivalent to interest levied amount is credited / adjusted upfront'; 3.96%. Kotak Mahindra Bank, 'How to avail Amazon No Cost EMI on credit cards' (10 Dec 2025): 'Participating sellers and brands fund No Cost EMI'. Old assert round(CASHBACK / PRICE * 100, 2) == 3.96",
+   "check": "facts.py CASHBACK_PCT_TXT '3.96%'; the right pan's weight ₹1,386 DISCOUNT balances the left pan's ₹1,386 INTEREST"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "fact": "Your six payments still add up to ₹35,000 (loan ₹33,614 = ₹35,000 − ₹1,386; 6 × ₹5,833 ≈ ₹35,000)",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): SBI Card worked example: loan booked on Rs 33,614, EMI Rs 5,833, total paid Rs 35,000. Old asserts BOOKED + CASHBACK == PRICE, |EMI_SBI * 6 - PRICE| < 5",
+   "check": "facts.py LOAN_TXT '₹33,614', EMI_TXT '₹5,833', TOTAL_TXT '₹35,000'; 6 × 5,833 = 34,998, so the plate says ≈, never ="
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "fact": "The discount does not cover the tax: you pay 18% GST on the interest, about ₹250 (₹249.48)",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): HDFC Bank, 'EasyEMI on Credit Card' (hdfc.bank.in/easyemi/credit-card, checked 25 Nov 2026): 'GST of 18% is applicable. GST will be applicable on the Interest Component of EMI.' Kotak (10 Dec 2025): 'Bank will continue to charge interest + GST'. Old asserts |1,386 * 0.18 - 249.48| < 0.01, round(gst, -1) == 250",
+   "check": "facts.py GST_RATE_TXT '18%', GST_TXT '₹250' shown as '≈ ₹250'; HDFC Bank's GST rule applied to SBI Card's example, as in the old spec"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "Often a processing fee too: HDFC Bank lists ₹99 to ₹699 + GST",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): HDFC Bank EasyEMI page (checked 25 Nov 2026): 'Processing Fee - ₹99 to ₹699 + GST (*varies by product and merchant) applicable on EMI transactions'. Kotak: 'GST & processing fees may be applicable'. Old assert (FEE_MIN, FEE_MAX) == (99, 699)",
+   "check": "facts.py FEE_TXT '₹99–₹699'; the description adds the old spec's total for this example: roughly ₹366 to ₹1,074 extra (EXTRA_TXT)"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "In 2013 the RBI wrote that 'the very concept of zero percent interest is non-existent'",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): RBI circular RBI/2013-14/292, 'Pernicious practices of select banks deterring customer protection and accounting integrity' (17 Sept 2013), para 3: in credit card zero percent EMI schemes 'the interest element is often camouflaged and passed on to customer in the form of processing fee'; 'the very concept of zero percent interest is non-existent'. Old assert RBI_YEAR == 2013",
+   "check": "facts.py RBI_QUOTE, RBI_TITLE; the clipboard page is a recreation (photos.json recreations), stamped RECREATION on screen"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "The check: add up every payment, fee and tax, then compare with the price (or discount) for paying upfront",
+   "source": "Old spec pipeline/specs/045_no_cost_emi.py (not researched again, owner order): old script 'Compare the full-payment price, and add every fee.'; old description 'Compare with the price for paying in full before you choose EMI.' and 'Fees and rates vary by bank, card and offer; check your offer's terms.'",
+   "check": "wording only: the weigh ticket has blank ₹____ fields, no figures"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. Acronyms tested with Chatterbox + Whisper medium.en before the build (scratchpad vtest): plain 'EMI' is heard as EMI, 'E-M-I' was heard as 'EM, I'; 'G-S-T', 'S-B-I', 'H-D-F-C' are heard as GST, SBI, HDFC. Line 10 says 'India's central bank' instead of R-B-I.",
+  "Line 13 runs into line 1 when the Short loops: '... Remember: even a... No-cost EMI still charges interest.'"
+ ]
+}

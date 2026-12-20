@@ -1,0 +1,70 @@
+{
+ "id": "110_no_cost_emi",
+ "format": "short",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "currency": "inr",
+ "remake_of": "045_no_cost_emi",
+ "title": "No-Cost EMI Explained: Who Really Pays the Interest?",
+ "description": "Is no-cost EMI really free? The bank still charges interest; the brand or seller usually pays it for you as an upfront discount (SBI Card calls this interest subvention). In SBI Card's own worked example, a ₹35,000 purchase (about $375) paid in 6 monthly EMIs at 14% a year carries ₹1,386 of interest. The brand gives ₹1,386 (3.96%) off up front, so the loan is ₹33,614 and the six EMIs of ₹5,833 add up to about ₹35,000, the price.\n\nThe catch: the discount doesn't cover the tax. HDFC Bank charges 18% GST on the interest part of an EMI, about ₹250 here (₹249.48), and lists a processing fee of ₹99 to ₹699 + GST on EMI transactions. In this example that is roughly ₹366 to ₹1,074 extra. Kotak Mahindra Bank says sellers and brands fund No Cost EMI while the bank still charges interest + GST. SBI Card says it doesn't use the \"No Cost\" label in its promotions because of RBI guidelines. In 2013 the Reserve Bank of India told banks that in zero percent EMI schemes \"the interest element is often camouflaged and passed on to customer in the form of processing fee\" and that \"the very concept of zero percent interest is non-existent\".\n\nThe check before you pick EMI: add up every EMI, the processing fee and the GST, and compare that with the price (or the discount) for paying upfront.\n\nNotes: the GST and the fee are HDFC Bank's terms applied to SBI Card's example; fees and rates vary by bank, card and offer, so read your offer's terms. 6 x ₹5,833 = ₹34,998 (SBI Card's example gives the total paid as ₹35,000). Dollar figure at ₹93.44 per $ (PTI, 18 Nov 2026).\n\nIn the video: the balance, the weights, the enamel signs, the tags, the brass plate and the weigh ticket are drawings made for this video; the balance is a picture of the sums, not a chart. The typed RBI circular on the clipboard is a recreation (its reference, date and title, and one sentence quoted word for word), not the document itself. No bank or brand logo is shown, and this video is not affiliated with or endorsed by SBI Card, HDFC Bank, Kotak Mahindra Bank or the RBI.\n\nSources: SBI Card, No Cost EMI terms and worked example (sbicard.com, checked 25 Nov 2026); HDFC Bank, EasyEMI on Credit Card (hdfc.bank.in/easyemi/credit-card, checked 25 Nov 2026); Kotak Mahindra Bank, \"How to avail Amazon No Cost EMI on credit cards\" (10 Dec 2025); RBI circular RBI/2013-14/292, \"Pernicious practices of select banks deterring customer protection and accounting integrity\" (17 Sept 2013); rupee at 93.44 per US dollar (PTI, via Telangana Today, 18 Nov 2026).\n\nPhoto: a card payment at a terminal (a generic stock photo from rawpixel, CC0, not SBI Card's example; full credits below).\n\nFor education only. Not financial advice.\n\n#emi #creditcard #personalfinance #india #moneytips",
+ "tags": [
+  "no cost emi",
+  "no cost emi explained",
+  "is no cost emi really free",
+  "who pays no cost emi interest",
+  "zero interest emi",
+  "credit card emi",
+  "gst on emi interest",
+  "emi processing fee",
+  "interest subvention",
+  "personal finance india"
+ ],
+ "localizations": {
+  "es": {
+   "title": "EMI sin costo: ¿quién paga realmente los intereses?",
+   "summary": "En la India, las cuotas \"sin costo\" (no-cost EMI) sí cobran intereses: en el ejemplo de SBI Card, ₹1,386 sobre una compra de ₹35,000 (unos 375 dólares), y la marca los paga con un descuento por adelantado. Pero el descuento no cubre el 18% de GST sobre esos intereses (unos ₹250) y a veces hay una comisión de ₹99 a ₹699 + GST. Antes de elegir EMI, suma todas las cuotas, comisiones e impuestos y compáralo con el precio al contado."
+  },
+  "pt": {
+   "title": "EMI sem custo: quem realmente paga os juros?",
+   "summary": "Na Índia, a parcela \"sem custo\" (no-cost EMI) tem juros: no exemplo do SBI Card, ₹1,386 numa compra de ₹35,000 (cerca de 375 dólares), pagos pela marca com um desconto antecipado. Mas o desconto não cobre os 18% de GST sobre os juros (cerca de ₹250) e às vezes há uma taxa de ₹99 a ₹699 + GST. Antes de escolher EMI, some parcelas, taxas e impostos e compare com o preço à vista."
+  },
+  "hi": {
+   "title": "No-Cost EMI: असल में ब्याज कौन चुकाता है?",
+   "summary": "No-cost EMI में भी ब्याज लगता है: SBI Card के उदाहरण में ₹35,000 की ख़रीद पर ₹1,386, जिसे ब्रांड पहले से छूट देकर चुकाता है। लेकिन उस ब्याज पर 18% GST (लगभग ₹250) छूट में शामिल नहीं होता, और कई बार ₹99 से ₹699 + GST की प्रोसेसिंग फ़ीस भी लगती है। EMI चुनने से पहले सारी किस्तें, फ़ीस और टैक्स जोड़ें और एक साथ भुगतान की क़ीमत से तुलना करें।"
+  },
+  "id": {
+   "title": "EMI Tanpa Biaya: Siapa yang Bayar Bunganya?",
+   "summary": "Di India, cicilan \"tanpa biaya\" (no-cost EMI) tetap berbunga: dalam contoh SBI Card, ₹1,386 untuk pembelian ₹35,000 (sekitar 375 dolar), dibayar merek lewat diskon di muka. Tapi diskon itu tidak menutup GST 18% atas bunga (sekitar ₹250), dan kadang ada biaya proses ₹99 sampai ₹699 + GST. Sebelum memilih EMI, jumlahkan semua cicilan, biaya, dan pajak, lalu bandingkan dengan harga bayar tunai."
+  },
+  "de": {
+   "title": "No-Cost-EMI: Wer zahlt wirklich die Zinsen?",
+   "summary": "In Indien kosten \"kostenlose\" Raten (No-Cost-EMI) trotzdem Zinsen: im Beispiel von SBI Card ₹1,386 bei einem Kauf über ₹35,000 (rund 375 Dollar), die die Marke per Sofortrabatt zahlt. Die 18 % GST auf die Zinsen (rund ₹250) deckt der Rabatt aber nicht, und oft kommt eine Gebühr von ₹99 bis ₹699 + GST dazu. Vor der Ratenzahlung: alle Raten, Gebühren und Steuern addieren und mit dem Preis bei Sofortzahlung vergleichen."
+  },
+  "fr": {
+   "title": "EMI sans frais : qui paie vraiment les intérêts ?",
+   "summary": "En Inde, les mensualités \"sans frais\" (no-cost EMI) portent des intérêts : dans l'exemple de SBI Card, ₹1,386 sur un achat de ₹35,000 (environ 375 dollars), payés par la marque via une remise immédiate. Mais la remise ne couvre pas la GST de 18 % sur ces intérêts (environ ₹250), et il y a souvent des frais de ₹99 à ₹699 + GST. Avant de choisir l'EMI, additionnez mensualités, frais et taxes, et comparez avec le prix payé comptant."
+  }
+ },
+ "sources": [
+  "SBI Card, No Cost EMI terms/calculator page (sbicard.com/.../offers/calculator/cal-tc.html, checked 25 Nov 2026): brands/OEMs bear the interest cost ('Interest Subvention'); worked example Rs 35,000, 6 months, 14% on a monthly reducing balance, cashback 3.96% = Rs 1,386, loan booked Rs 33,614, EMI Rs 5,833, total Rs 35,000; SBI Card does not use the 'No Cost' label because of RBI guidelines",
+  "HDFC Bank, EasyEMI on Credit Card (hdfc.bank.in/easyemi/credit-card, checked 25 Nov 2026): processing fee ₹99 to ₹699 + GST; 18% GST on the interest component of EMI",
+  "Kotak Mahindra Bank, 'How to avail Amazon No Cost EMI on credit cards' (10 Dec 2025): 'Participating sellers and brands fund No Cost EMI'; 'Bank will continue to charge interest + GST'",
+  "RBI circular RBI/2013-14/292, 'Pernicious practices of select banks deterring customer protection and accounting integrity' (17 Sept 2013), para 3",
+  "Rupee at 93.44 per US dollar (PTI, via Telangana Today, 18 Nov 2026)",
+  "All facts carried over from the old spec pipeline/specs/045_no_cost_emi.py (owner order: remakes use the old research)"
+ ],
+ "thumbnail": {
+  "big": "₹1,386",
+  "line": "Who pays the interest?",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/credit_card_tap_terminal_hand.jpg",
+   "focus": [
+    0.75,
+    0.5
+   ]
+  }
+ },
+ "thumb_t": 1.0,
+ "thumb_cut": 1.0
+}

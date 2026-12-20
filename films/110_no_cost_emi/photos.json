@@ -1,0 +1,31 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A card payment at a terminal (a generic CC0 stock photo from rawpixel, not SBI Card's example), cropped to the terminal and the hand so no card-network logo shows: illustrates paying for a purchase by credit card",
+   "kind": "photo",
+   "file": "P01_credit_card_tap_terminal_hand.jpg",
+   "asset": "credit_card_tap_terminal_hand",
+   "credit": "rawpixel.com (photographer not named)",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+   "license_ok": true,
+   "crop": [
+    0.535,
+    0.0,
+    1.0,
+    0.98
+   ]
+  }
+ ],
+ "recreations": [
+  "The typed page on the clipboard is a RECREATION of RBI circular RBI/2013-14/292 (17 September 2013), not the document itself: it shows the circular's reference, date and title ('Pernicious practices of select banks deterring customer protection and accounting integrity') and quotes one sentence word for word from its paragraph 3 ('the very concept of zero percent interest is non-existent'); every other line is a grey bar. It carries a red RECREATION stamp on screen."
+ ],
+ "illustrations": [
+  "The tiled wall, the brass balance and its bracket, the brass and cast-iron weights, the enamel signs, the manila tags and their rubber stamps, the six payment tags, the engraved brass plate, the clipboard, the weigh ticket, the wall lamp and the iron pipe are drawings made for this film carrying its own words and the old spec's sourced figures; none is a real document, product or object from SBI Card, HDFC Bank, Kotak or the RBI.",
+  "The price tag carries SBI Card's worked example (its No Cost EMI terms page, checked 25 Nov 2026); it is a drawing of the numbers, not SBI Card's page. No bank or brand logo is drawn anywhere.",
+  "The balance is a picture of the sums, not a chart: it tips with the square root of the rupees out of balance (facts.tilt_for), and with the fee it settles between the ₹99 and ₹699 ends. No figure is read off it."
+ ]
+}
