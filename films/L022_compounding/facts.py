@@ -260,6 +260,57 @@ UNIT = "ONE BLOCK = $1,000"
 RATES_NOTE = "ASSUMED RATES · EXAMPLES, NOT PROMISES"                                 # ch3 B (several assumed rates)
 ILLUSTRATION = "ILLUSTRATION, NOT REAL DATA"                                          # ch3 C (made-up lines)
 
+# ---------------------------------------------------------------- stage 3 (chapters 4-5): arithmetic on the figures above
+# ch4 B: the Rule of 72 over the 40 years from 25 to 65: a doubling mark every 72 / rate years
+HORIZON = 65 - 25
+DOUBLE_MARKS = {r: [k * d for k in range(1, 10) if k * d <= HORIZON + 1e-9] for r, d in DOUBLE_72.items()}
+assert {r: len(v) for r, v in DOUBLE_MARKS.items()} == {3: 1, 7: 3, 9: 5}       # 24 | ~10, ~21, ~31 | 8, 16, 24, 32, 40
+assert [f"{d:.0f}" for d in (DOUBLE_72[3], DOUBLE_72[7], DOUBLE_72[9])] == ["24", "10", "8"]
+# ch4 C: $10,000 once at 25 as blocks: 10 white + each decade's growth (10, 19, 37, 74 blocks)
+DECADE_AGES = [25, 35, 45, 55, 65]
+DECADE_BLOCKS = [round(g / BLOCK) for g in gains]
+assert DECADE_BLOCKS == [10, 19, 37, 74] and L0 // BLOCK == 10
+assert [L0 // BLOCK + sum(DECADE_BLOCKS[:k]) for k in range(1, 5)] == [round(v / BLOCK) for v in (d35, d45, d55, d65)] == [20, 39, 76, 150]
+assert sum(DECADE_BLOCKS[:3]) == 66 < DECADE_BLOCKS[3]                               # the last decade > the first three
+GAIN_LABELS = [f"+${g / 1e3:.1f}K" for g in gains]                                     # +$9.7K +$19.0K +$37.4K +$73.6K
+assert GAIN_LABELS[3] == "+$73.6K" and K(sum(gains[:3])) == "$66K"
+# ch4 D: $300 a month until 65, from 25 / 35 / 45: the balance at every age (the ball's AREA = the balance)
+START_PATHS = {a: path(P, R, a) for a in (25, 35, 45)}
+START_END = {25: s25, 35: s35, 45: s45}
+assert all(abs(START_PATHS[a][-1] - START_END[a]) < 1 for a in START_PATHS)
+assert [K(START_END[a]) for a in (25, 35, 45)] == ["$741K", "$351K", "$152K"] and [K(START_IN[a]) for a in (25, 35, 45)] == ["$144K", "$108K", "$72K"]
+# ch4 E: waiting ten years: 36 white blocks saved vs 390 blocks of the result lost (741 -> 351)
+S25_BLOCKS, S35_BLOCKS = round(s25 / BLOCK), round(s35 / BLOCK)
+WAIT_SAVED_BLOCKS = (START_IN[25] - START_IN[35]) // BLOCK
+assert (S25_BLOCKS, S35_BLOCKS, WAIT_SAVED_BLOCKS) == (741, 351, 36) and START_IN[25] // BLOCK == 144
+assert S25_BLOCKS - S35_BLOCKS == 390 and K(s25 - s35) == "$391K"                    # (390.6K: the blocks round down)
+# ch4 F: Maya's $494K by WHEN it went in: her deposits at 25-35 ($24,000) -> $260K; at 35-65 ($72,000) -> $234K
+maya_rest = maya - maya_first10
+assert abs(maya_rest - fv(200, R, 30)) < 1e-6                                         # the later deposits: 30 years of $200
+MAYA_SPLIT = dict(early_in=200 * 12 * 10, early=round(maya_first10 / BLOCK), late_in=200 * 12 * 30,
+                  late=MAYA_BLOCKS - round(maya_first10 / BLOCK))
+assert MAYA_SPLIT == dict(early_in=24_000, early=260, late_in=72_000, late=234) and K(maya_rest) == "$234K"
+assert MAYA_SPLIT["early_in"] + MAYA_SPLIT["late_in"] == maya_in
+assert MAYA_SPLIT["early"] - 24 == 236 > MAYA_SPLIT["late"] - 72 == 162                # 24 early blocks grew more than 72 later
+assert round(maya_first10 / maya * 100) == 53
+# ch5 B: the fee bars (fees modelled as a lower yearly return)
+FEES = [(0.0, base), (0.1, fee01), (1.0, fee1), (2.0, fee2)]
+assert [K(v) for _, v in FEES] == ["$351K", "$344K", "$292K", "$245K"] and K(fee2) == K(f5)   # a 2% fee on 7% = the 5% result
+# ch5 C: the 1% fee's share of the balance: 17%, about one sixth
+assert abs(fee_share - 1 / 6) < 0.005 and round(fee_share * 100) == 17
+# ch5 D: what $100 buys at 3% inflation (years 0, 5, ... 30); $351K -> $145K in today's dollars (blocks: 145 of 351)
+assert [f"{b:.0f}" for b in (buys[0], buys[-1])] == ["100", "41"] and 72 / (INFL * 100) == 24
+REAL_BLOCKS = round(base_real / BLOCK)
+assert REAL_BLOCKS == 145 and BASE_BLOCKS - REAL_BLOCKS == 206
+# ch5 E: tax-advantaged accounts: the old spec's examples, verbatim in caps ("US: 401(k) and IRA accounts", "UK: ISAs and
+# pensions", "Canada: TFSA and RRSP", "Rules and limits vary by country"); no figures
+TAX_EXAMPLES = [("US", "401(K) AND IRA"), ("UK", "ISAS AND PENSIONS"), ("CANADA", "TFSA AND RRSP")]
+TAX_HEAD = "TAX-ADVANTAGED ACCOUNTS (EXAMPLES)"
+# ch5 F: the leaks together: 7% - 1% fee = 6%, then 3% inflation: 1.06 / 1.03 - 1 = 2.9% real
+NET_FEE = R - 0.01
+assert abs(NET_FEE - 0.06) < 1e-12 and abs((1 + NET_FEE) / (1 + INFL) - 1 - real_net) < 1e-12
+FEE_NOTE = "FEES MODELLED AS A LOWER YEARLY RETURN"                                   # the old spec's assumption
+
 
 if __name__ == "__main__":
     print(f"Maya {maya:,.0f} Sam {sam:,.0f} ratio {maya / sam:.2f} first10 {maya_first10 / maya:.0%}")

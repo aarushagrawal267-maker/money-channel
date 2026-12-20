@@ -39,6 +39,14 @@ Written for L022 (stage 2, chapters 2-3):
     Slider      the rate control: a rolled groove with ticks + labels and a snowball knob that rolls along it (keys)
     Warn        an orange warning triangle with a white "!" (thin ice), drops in
     (Blocks also takes the kind "hot": deeper orange, growth singled out.)
+Written for L022 (stage 3, chapters 4-5):
+    Groove      a short straight rolled groove (rolls out from the left; dash= an empty dashed lane waiting)
+    Lane        a Run whose ball size follows a table r_tab = [(s, r)] (ball AREA = the balance); the groove widens with it
+    MeltBall    a snowball seen from above that loses a wedge (frac of its area) to the melt: ICE hatching, dashed rim
+    Fort        a packed-snow wall that builds round a pile (a tax shelter), lit from the top left
+    Puddle      a melt spot (translucent ICE ellipse, dashed rim) that spreads in
+    (Blocks steps also take order="rev": the top block first, a pile melting down; Blocks(waves=[(a, b, t0, dur)]) pops
+    ranges of blocks at their own times.)
 
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
@@ -450,7 +458,7 @@ def _block(c, x, y, cs, kind, a, k):
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x + d * 0.6, y + d, cs, cs), r, r), paint(side, a))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, cs, cs), r, r), paint(face, a))
     if kind in ("white", "dim"):
-        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, cs, cs), r, r), paint(INK, 0.45 * a, stroke=max(cs * 0.045, 0.9 / k)))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, cs, cs), r, r), paint(INK, 0.62 * a, stroke=max(cs * 0.055, 1.2 / k)))   # stage 3: crisper (white piles read as blocks)
 
 
 class Blocks(Item):
@@ -458,14 +466,16 @@ class Blocks(Item):
     blocks per row, rows stack upward; block i sits at row i // cols, column i % cols. kinds = [(count, kind), ...]
     from the first block (bottom-left) on: kind "white" (deposits) / "orange" (growth) / "melt" (a dashed outline: gone
     to fees or inflation). appear = seconds over which the blocks pop in, in order (0 = all at once);
-    steps = [dict(t=, a=, b=, state=, dur=0.5, order="seq" | "random")]: blocks a..b-1 change to state ("white",
+    steps = [dict(t=, a=, b=, state=, dur=0.5, order="seq" | "rev" | "random")]: blocks a..b-1 change to state ("white",
     "orange", "hot" (deeper orange: growth singled out), "melt", "dim", "gone") over dur. ghost=True: dashed outlines of all blocks wait from t_in - 0.3 (a
-    skeleton; ghost_from=t: from t instead). top_y() = the pile's top; size() = (w, h); cell_xy(i) = the centre of block i."""
+    skeleton; ghost_from=t: from t instead). waves=[(a, b, t0, dur)]: blocks a..b-1 pop in from t0 over dur instead of
+    the even `appear` (stage 3). top_y() = the pile's top; size() = (w, h); cell_xy(i) = the centre of block i."""
     z = 25
 
     def __init__(self, x, y, kinds, cols, cell, t_in, gap=None, appear=0.8, steps=(), ghost=False, seed=5, t_out=None,
-                 z=None, sfx=True, ghost_from=None):
+                 z=None, sfx=True, ghost_from=None, waves=()):
         super().__init__((ghost_from if ghost_from is not None else t_in - 0.3) if ghost else t_in, t_out, z, sfx)
+        self.waves = [(int(a_), int(b_), float(t_), float(d_)) for a_, b_, t_, d_ in waves]   # (a, b, t0, dur): blocks a..b-1 pop then
         self.x, self.y, self.cols, self.cell = x, y, cols, cell
         self.gap = cell * 0.16 if gap is None else gap
         self.kind = [k for n, k in kinds for _ in range(int(n))]
@@ -476,7 +486,8 @@ class Blocks(Item):
         for st in steps:
             a_, b_ = int(st["a"]), int(st["b"])
             m = b_ - a_
-            order = rng.permutation(m) if st.get("order") == "random" else np.arange(m)
+            order = (rng.permutation(m) if st.get("order") == "random" else np.arange(m)[::-1] if st.get("order") == "rev"
+                     else np.arange(m))                                # "rev": the top block first (a pile melting down)
             self.steps.append((st["t"], a_, b_, st["state"], st.get("dur", 0.5), order))
 
     def pitch(self):
@@ -501,6 +512,7 @@ class Blocks(Item):
 
     def cues(self):
         out = [("ticks", self.t0, 0.45, {})] if (self.sfx and self.appear >= 0.3) else ([("pop", self.t0, 0.5, {})] if self.sfx else [])
+        out += [("ticks", t_, 0.4, {}) for _, _, t_, _ in self.waves if self.sfx]
         for t, a_, b_, state, dur, _ in self.steps:
             if self.sfx:
                 out.append(("pencil" if state == "melt" else "pop", t, 0.4, {}))
@@ -525,6 +537,9 @@ class Blocks(Item):
         cs = self.cell
         for i in range(self.n):
             ti = self.t0 + self.appear * i / max(1, self.n)
+            for a_, b_, t_, d_ in self.waves:
+                if a_ <= i < b_:
+                    ti = t_ + d_ * (i - a_) / max(1, b_ - a_)
             x0 = self.x + (i % self.cols) * p
             y0 = self.y - (i // self.cols + 1) * p + self.gap
             if t < ti:
@@ -1213,3 +1228,158 @@ class Warn(Item):
         c.drawPath(p, fp)
         draw_text(c, res, "!", 0, h * 0.30, s * 0.55, "cond", (255, 255, 255), a, 0.0, "center")
         c.restore()
+
+
+# ====================================================================== stage 3 (chapters 4-5)
+
+class Groove(Item):
+    """A short rolled groove in the snow (the hill's track, small and straight): x0..x1 at y, `w` wide, rolls out from
+    the left over dur (dash=(on, off): only a dashed ICE outline: an empty lane waiting). Groove(x0, x1, y, t_in, w=60)"""
+    z = 18
+
+    def __init__(self, x0, x1, y, t_in, w=60.0, dur=0.6, dash=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.w, self.dur, self.dash = x0, x1, y, w, dur, dash
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.w - 100, self.y - self.w - 100, self.x1 + self.w + 100, self.y + self.w + 100)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = ramp(t, self.t_in, 0.2) * self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        g = self.w
+        xe = self.x0 + (self.x1 - self.x0) * u
+        rr = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(self.x0 - g / 2, self.y - g / 2, xe + g / 2, self.y + g / 2), g / 2, g / 2)
+        k = max(res.screen_scale, 1e-4)
+        if self.dash:
+            p = paint(ICE, 0.8 * a, stroke=max(5.0, 1.2 / k)); p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+            c.drawRRect(rr, p)
+            return
+        c.drawRRect(rr, paint(TRACK, 0.95 * a))
+        c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True)
+        c.drawLine(self.x0 - g, self.y - g / 2, xe + g, self.y - g / 2, paint(SNOW_SH, 0.55 * a, stroke=g * 0.35, blur=g * 0.12))
+        c.restore()
+        c.drawRRect(rr, paint(TRACK_LIP, 0.9 * a, stroke=max(5.0, 1.4 / k)))
+
+
+class Lane(Run):
+    """A short run whose ball's size follows a TABLE (not Run's steady growth): r_tab = [(s, r), ...] (e.g. r = k *
+    sqrt(the balance at that point): the ball's AREA is the balance); the groove it lays behind it widens with it.
+    keys = [(t, s), ...] as in Run (the ball waits at the first key's s before it). Lane(pts, keys, r_tab, t_in, z=30)"""
+
+    def __init__(self, pts, keys, r_tab, t_in=-5.0, step=20.0, z=30):
+        self._rt = np.asarray(r_tab, np.float64)
+        super().__init__(pts, keys, r0=1.0, r1=1.0, step=step, t_in=t_in)
+        self.z = z
+
+    def r_at(self, s):
+        return np.interp(s, self._rt[:, 0], self._rt[:, 1])
+
+    def bounds(self, res):
+        R = float(self._rt[:, 1].max()) * 1.6 + 200
+        return skia.Rect.MakeLTRB(self.x.min() - R, self.y.min() - R, self.x.max() + R, self.y.max() + R)
+
+
+class MeltBall(Item):
+    """A snowball seen from above that loses a wedge to the melt: the ball (x, y, r) from t_in; from t_cut a wedge of
+    `frac` of its area (starting at 12 o'clock + a0 degrees, clockwise) opens over dur and shows what melted: faint ICE
+    hatching inside a dashed ICE outline. wedge_xy(f) = a point inside the wedge at f x r from the centre.
+    MeltBall(x, y, r, frac, t_in, t_cut, dur=0.9, a0=0)"""
+    z = 30
+
+    def __init__(self, x, y, r, frac, t_in, t_cut, dur=0.9, a0=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.frac, self.t_cut, self.dur, self.a0 = x, y, r, frac, t_cut, dur, a0
+
+    def bounds(self, res):
+        R = self.r * 1.6 + 200
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        return [("pencil", self.t_cut, 0.4, {"dur": round(self.dur, 2)})] if self.sfx else []
+
+    def wedge_xy(self, f=0.62):
+        th = math.radians(-90 + self.a0 + 180 * self.frac)
+        return self.x + f * self.r * math.cos(th), self.y + f * self.r * math.sin(th)
+
+    def draw(self, c, res, t):
+        a = ramp(t, self.t_in, 0.3) * self.fade(t)
+        if a <= 0:
+            return
+        sweep = 360.0 * self.frac * ease_in_out(ramp(t, self.t_cut, self.dur))
+        k = max(res.screen_scale, 1e-4)
+        if sweep <= 0.01:
+            draw_ball(c, self.x, self.y, self.r, 0.6, a)
+            return
+        oval = skia.Rect.MakeLTRB(self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r)
+        wedge = skia.Path(); wedge.moveTo(self.x, self.y); wedge.arcTo(oval, -90 + self.a0, sweep, False); wedge.close()
+        big = skia.Rect.MakeLTRB(self.x - self.r * 1.4, self.y - self.r * 1.4, self.x + self.r * 1.6, self.y + self.r * 1.6)
+        cut = skia.Path(); cut.moveTo(self.x, self.y); cut.arcTo(big, -90 + self.a0, sweep, False); cut.close()
+        c.save(); c.clipPath(cut, skia.ClipOp.kDifference, True)
+        draw_ball(c, self.x, self.y, self.r, 0.6, a)
+        c.restore()
+        c.save(); c.clipPath(wedge, skia.ClipOp.kIntersect, True)
+        c.drawPath(wedge, paint(ICE, 0.10 * a))
+        _hatch(c, oval, ICE, 0.55 * a, spacing=max(40.0, self.r * 0.09), width=max(5.0, self.r * 0.012), frame=False)
+        c.restore()
+        p = paint(ICE, 0.95 * a, stroke=max(8.0, self.r * 0.018, 1.4 / k))
+        p.setPathEffect(skia.DashPathEffect.Make([self.r * 0.07, self.r * 0.045], 0))
+        c.drawPath(wedge, p)
+
+
+class Fort(Item):
+    """A packed-snow wall seen from above (a shelter round a pile): a rounded rectangle wall `thick` wide that builds
+    round its perimeter from t_in over dur (from the top left, clockwise), lit from the top left (bright crown, blue
+    side, a soft shadow outside). Fort(x, y, w, h, t_in, dur=0.8, thick=70)  (x, y) = centre"""
+    z = 35
+
+    def __init__(self, x, y, w, h, t_in, dur=0.8, thick=70.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.dur, self.th = x, y, w, h, dur, thick
+        r = min(w, h) * 0.16
+        self.path = skia.Path()
+        self.path.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h), r, r))
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 300, self.y - self.h / 2 - 300, self.x + self.w / 2 + 300, self.y + self.h / 2 + 300)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = ramp(t, self.t_in, 0.15) * self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        seg = partial_path(self.path, u)
+        th = self.th
+        sh = skia.Path(seg); sh.offset(th * 0.28, th * 0.4)
+        c.drawPath(sh, paint(SNOW_DEEP, 0.45 * a, stroke=th, blur=th * 0.35))
+        c.drawPath(seg, paint(SNOW_SH, a, stroke=th))
+        top = skia.Path(seg); top.offset(-th * 0.1, -th * 0.14)
+        c.drawPath(top, paint(WHITE, a, stroke=th * 0.72))
+        c.drawPath(seg, paint((140, 162, 192), 0.35 * a, stroke=max(3.0, th * 0.04)))
+
+
+class Puddle(Item):
+    """A melt spot on the snow: a translucent ICE ellipse with a dashed ICE rim that spreads in over dur.
+    Puddle(x, y, rx, ry, t_in, dur=0.4)"""
+    z = 28
+
+    def __init__(self, x, y, rx, ry, t_in, dur=0.4, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.rx, self.ry, self.dur = x, y, rx, ry, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.rx - 100, self.y - self.ry - 100, self.x + self.rx + 100, self.y + self.ry + 100)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = ramp(t, self.t_in, 0.15) * self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        k = max(res.screen_scale, 1e-4)
+        rect = skia.Rect.MakeLTRB(self.x - self.rx * u, self.y - self.ry * u, self.x + self.rx * u, self.y + self.ry * u)
+        c.drawOval(rect, paint(ICE, 0.28 * a))
+        p = paint(ICE, 0.95 * a, stroke=max(5.0, self.rx * 0.05, 1.2 / k))
+        p.setPathEffect(skia.DashPathEffect.Make([max(14.0, self.rx * 0.16), max(10.0, self.rx * 0.11)], 0))
+        c.drawOval(rect, p)

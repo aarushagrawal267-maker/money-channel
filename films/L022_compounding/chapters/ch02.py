@@ -245,10 +245,10 @@ def build(film, doc, ctx):
             else:
                 hi = mid
         return hi
-    bc, bg = 72, 4                                                 # little brick piles of deposit blocks ahead of the ball (3 x 2)
-    for k, x in enumerate((fx - 950, fx - 350, fx + 250, fx + 850)):
+    bc, bg = 92, 5                                                 # little brick piles of deposit blocks ahead of the ball (3 x 3;
+    for k, x in enumerate((fx - 950, fx - 350, fx + 250, fx + 850)):   # stage 3: were 3 x 2 of 72, too small next to the ball)
         tr = t_reach(x - 1.5 * bc)
-        add(Blocks(x - 1.5 * bc - bg, gy + bc + bg / 2, [(6, "white")], 3, bc, L(28) - 0.35 + 0.06 * k, gap=bg, appear=0.2,
+        add(Blocks(x - 1.5 * bc - bg, gy + 1.5 * bc + bg, [(9, "white")], 3, bc, L(28) - 0.35 + 0.06 * k, gap=bg, appear=0.2,
                    t_out=tr - 0.1, sfx=False))
     add(Txt("YOUR DEPOSITS  ·  " + F.UNIT, fx - 550, gy + 290, 90, L(28) - 0.2, rgb=MUTE, track=0.08))
     add(Arrow((fx + 150, fy + 710), (fx + 1740, fy + 710), t_mach - 0.25, dur=0.5, width=16, head=80, rgb=ORANGE, sfx=True))

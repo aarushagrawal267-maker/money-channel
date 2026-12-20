@@ -45,33 +45,33 @@ Hero = the one thing the camera is on (everything else dims). Typed = text drawn
 | 37 | 2:41.5 | 3.4s | Be careful with anyone promising high returns with little or no risk. | a warning sign on the snow (orange) | WARNING |
 | 38 | 2:45.4 | 6.2s | Guaranteed big returns, pressure to act fast, profits that never dip: classic warning signs of a scam. | three red-flag cards land one by one | GUARANTEED · ACT NOW · NEVER DOWN |
 | 39 | 2:52.0 | 3.7s | A slightly better rate is powerful. A too-good-to-be-true rate is a trap. | two signs: BETTER RATE: POWERFUL / TOO GOOD TO BE TRUE: A TRAP; orange arrow out | POWERFUL · A TRAP |
-| 40 | 2:57.8 | 3.4s | Lever three: time. This is the one people underestimate the most. | LEVER 3 sign; the orange '?' of chapter 1 lands on TIME | LEVER 3 · TIME |
-| 41 | 3:01.6 | 2.2s | A handy shortcut is the Rule of 72. | the shortcut card: 72 over a fraction bar | THE SHORTCUT · 72 |
-| 42 | 3:04.3 | 4.0s | Divide 72 by your yearly return, and you get roughly how many years your money takes to double. | 72 ÷ RATE = YEARS TO DOUBLE | 72 ÷ RATE = YEARS TO DOUBLE |
-| 43 | 3:08.7 | 6.8s | At 3%, money doubles about every 24 years. At 7%, about every 10. At 9%, about every 8. | three rows of doubling marks: 24 / ~10 / 8 years | 3% · 24 YEARS · 7% · ~10 · 9% · 8 |
-| 44 | 3:15.9 | 4.4s | So $10,000 invested once at 25, at 7%, roughly doubles every decade. | an age ruler 25 35 45 55 65; one $10,000 snowball at 25 | $10,000 · AGE 25 |
-| 45 | 3:20.7 | 8.9s | About $20,000 by 35, $39,000 by 45, $76,000 by 55, and almost $150,000 by 65. | the balance doubles at each decade: $20K, $39K, $76K, $150K | $20K · $39K · $76K · $150K |
-| 46 | 3:30.1 | 2.8s | The last decade adds more than the first three decades combined. | growth per decade: +$9.7K +$19.0K +$37.4K | +$73.6K vs $66K combined | +$73.6K · $66K |
-| 47 | 3:33.4 | 5.3s | Back to $300 a month until 65. Start at 25, and you end with about $740,000. | three start lines on the age ruler; START AT 25 -> $741K | FROM 25 · $741K |
-| 48 | 3:39.1 | 5.3s | Start at 35, about $350,000. Start at 45, about $150,000. | START AT 35 -> $351K, START AT 45 -> $152K | 35 · $351K · 45 · $152K |
-| 49 | 3:44.9 | 4.0s | Waiting ten years saves you only $36,000 in contributions. | 36 white blocks: what waiting saves | SAVES $36,000 |
-| 50 | 3:49.3 | 4.2s | But it cuts your ending balance by more than half. That's nearly $400,000. | $741K vs $351K, the lost part melted (dashed): −$391K | −$391K |
-| 51 | 3:54.0 | 6.1s | Remember Maya? Her first ten years of deposits, just $24,000, end up as more than half of her final balance. | Maya's pile from the hook again: the part grown from her first ten years lit: $260K of $494K (53%) | $24,000 · $260K · 53% |
-| 52 | 4:00.6 | 4.1s | Your earliest dollars are the most valuable you'll ever invest, because they get the most doublings. | a row of snowballs doubling; orange arrow out to the bend | -- |
-| 53 | 4:06.7 | 3.6s | Lever four: the leaks. Fees, inflation and taxes. | LEVER 4 sign; three melt marks: FEES · INFLATION · TAXES | LEVER 4 · THE LEAKS |
-| 54 | 4:10.8 | 5.2s | A fund fee of 1% a year sounds tiny. But it's charged on your whole balance, every year. | 1% / YEAR tag; the whole pile ringed | 1% / YEAR |
-| 55 | 4:16.4 | 1.9s | So it compounds against you. | the snowball melting a little each lap | -- |
-| 56 | 4:18.7 | 4.7s | Same $300 a month for 30 years. With no fee, about $351,000. | four bars wait; NO FEE $351K | NO FEE · $351K |
-| 57 | 4:23.9 | 5.6s | A 0.1% fee: about $344,000. A 1% fee: about $292,000. | 0.1% $344K, 1% $292K (the melted part dashed) | 0.1% · $344K · 1% · $292K |
-| 58 | 4:29.9 | 2.8s | And a 2% fee: just $245,000. | 2% $245K | 2% · $245K |
-| 59 | 4:33.2 | 5.2s | So a 1% fee quietly takes about one sixth of your final balance. That's almost $60,000. | 351 blocks; 58 of them melt (dashed): −$58K, 17% | −$58K · 17% |
-| 60 | 4:38.8 | 6.4s | Next, inflation. At 3% a year, prices roughly double every 24 years. The Rule of 72 again. | what $100 buys, falling over 30 years: $41 | $100 · $41 · 72 ÷ 3 = 24 |
-| 61 | 4:45.7 | 4.4s | So that $351,000 would only buy what about $145,000 buys today. | the 351-block pile shrinks to 145 solid blocks; the rest dashed | $351K · $145K IN TODAY'S DOLLARS |
-| 62 | 4:50.5 | 4.6s | That's nominal versus real: the number on your statement, versus what the money can actually buy. | two tags: NOMINAL / REAL | NOMINAL · REAL |
-| 63 | 4:55.6 | 4.7s | Taxes are the third leak. Many countries have accounts where investments grow without yearly tax. | a sheltered pile (a snow wall around it) | TAXES |
-| 64 | 5:00.7 | 7.4s | Retirement accounts in the US, ISAs in the UK, tax-free savings accounts in Canada. The rules vary by country, so check yours. | three labelled shelters: US 401(K), IRA · UK ISA · CANADA TFSA, RRSP | US · UK · CANADA · RULES VARY |
-| 65 | 5:08.6 | 5.0s | Put the leaks together. Start with 7%, then take off a 1% fee and 3% inflation. | a waterfall: 7% -> −1% -> −3% | 7% · −1% FEE · −3% INFLATION |
-| 66 | 5:14.1 | 2.7s | What's left is a real return of roughly 3% a year. | ≈ 2.9% REAL; orange arrow out to the bend | ≈ 2.9% REAL |
+| 40 | 2:57.8 | 3.4s | Lever three: time. This is the one people underestimate the most. | ch1 D's four signs again; the sign 3 · TIME plants on 'time', the other three sink back; ch1's orange tag slides under TIME on 'underestimate', ringed | THE FOUR NUMBERS · 1 AMOUNT · 2 RATE · 3 TIME · 4 LEAKS · ? ONE OF THESE IS THE MOST UNDERESTIMATED |
+| 41 | 3:01.6 | 2.2s | A handy shortcut is the Rule of 72. | 72 ÷ RATE ≈ YEARS TO DOUBLE waits in ice; 72 lights on 'seventy-two'; three grooves 3% 7% 9% on a 40-year ruler | THE DOUBLING SHORTCUT · 72 · EACH BALL: TWICE THE ONE BEFORE |
+| 42 | 3:04.3 | 4.0s | Divide 72 by your yearly return, and you get roughly how many years your money takes to double. | RATE lights on 'return', YEARS TO DOUBLE on 'double' | 72 ÷ RATE ≈ YEARS TO DOUBLE |
+| 43 | 3:08.7 | 6.8s | At 3%, money doubles about every 24 years. At 7%, about every 10. At 9%, about every 8. | each row: 72 ÷ r = lands; a snowball of twice the area pops at every doubling mark (1, 3, 5 in 40 years) | 3% 72 ÷ 3 = 24 · 7% 72 ÷ 7 ≈ 10 · 9% 72 ÷ 9 = 8 |
+| 44 | 3:15.9 | 4.4s | So $10,000 invested once at 25, at 7%, roughly doubles every decade. | five piles of blocks (10 a row: one row = the $10,000) on ages 25-65, dashed until their word; $10,000 lands; ≈ ×2 between the ages | ONE DEPOSIT OF $10,000 AT AGE 25 · NOTHING ADDED · ASSUMED 7% A YEAR · ≈ ×2 |
+| 45 | 3:20.7 | 8.9s | About $20,000 by 35, $39,000 by 45, $76,000 by 55, and almost $150,000 by 65. | the piles fill on their words | $20K · $39K · $76K · $150K |
+| 46 | 3:30.1 | 2.8s | The last decade adds more than the first three decades combined. | the top 74 blocks of the 65 pile turn deep orange; brackets: last 10 years vs first 30 | +$73.6K LAST 10 YEARS · +$66K FIRST 30 YEARS |
+| 47 | 3:33.4 | 5.3s | Back to $300 a month until 65. Start at 25, and you end with about $740,000. | three lanes FROM 25 / 35 / 45; the first snowball rolls to 65, its area = the balance, its groove widening | $300 EVERY MONTH TO AGE 65 · FROM 25 · $741K · $144K IN |
+| 48 | 3:39.1 | 5.3s | Start at 35, about $350,000. Start at 45, about $150,000. | the balls from 35 and 45 roll: visibly smaller at 65 | FROM 35 · $351K · $108K IN · FROM 45 · $152K · $72K IN |
+| 49 | 3:44.9 | 4.0s | Waiting ten years saves you only $36,000 in contributions. | WHAT IT SAVES: 36 white blocks | IF YOU WAIT FROM 25 TO 35 · WHAT IT SAVES · $36,000 · LESS PUT IN |
+| 50 | 3:49.3 | 4.2s | But it cuts your ending balance by more than half. That's nearly $400,000. | WHAT IT COSTS: the 741-block pile's top ten rows melt to dashed ice | FROM 25 $741K · −$391K · FROM 35 $351K |
+| 51 | 3:54.0 | 6.1s | Remember Maya? Her first ten years of deposits, just $24,000, end up as more than half of her final balance. | Maya's $494K split by when it went in: 24 white -> $260K; 72 white -> $234K; 53% | DEPOSITED AT 25-35 · $24,000 IN · $260K · 53% OF HER $494K · DEPOSITED AT 35-65 · $72,000 IN · $234K |
+| 52 | 4:00.6 | 4.1s | Your earliest dollars are the most valuable you'll ever invest, because they get the most doublings. | a ring round the 24 early blocks; a row of snowballs doubling; orange arrow out to the bend | ×2 ×2 ×2 |
+| 53 | 4:06.7 | 3.6s | Lever four: the leaks. Fees, inflation and taxes. | sign 4 · THE LEAKS; three white blocks melt on their words | THE LEAKS · FEES · INFLATION · TAXES |
+| 54 | 4:10.8 | 5.2s | A fund fee of 1% a year sounds tiny. But it's charged on your whole balance, every year. | FUND FEE 1% A YEAR; the snowball ringed on 'whole balance' | FUND FEE · 1% / YEAR · TAKEN FROM ALL OF IT |
+| 55 | 4:16.4 | 1.9s | So it compounds against you. | the ball rolls on, still growing, leaving melt puddles that grow with it (illustration) | THE BIGGER THE BALL, THE BIGGER THE MELT |
+| 56 | 4:18.7 | 4.7s | Same $300 a month for 30 years. With no fee, about $351,000. | four bars on one scale (dashed outline = $351K); NO FEE fills | $300 EVERY MONTH · 30 YEARS · NO FEE · $351K |
+| 57 | 4:23.9 | 5.6s | A 0.1% fee: about $344,000. A 1% fee: about $292,000. | 0.1% and 1% bars fill; the part left dashed is ice-hatched | 0.1% FEE · $344K · 1% FEE · $292K |
+| 58 | 4:29.9 | 2.8s | And a 2% fee: just $245,000. | 2% bar | 2% FEE · $245K · 7% − 2% FEE = THE 5% RESULT OF LEVER 2 |
+| 59 | 4:33.2 | 5.2s | So a 1% fee quietly takes about one sixth of your final balance. That's almost $60,000. | the base case as one snowball; a 17% wedge melts out of it | THE 1% FEE · THE FEE TAKES · −$58K · 17% ≈ 1/6 · LEFT: $292K |
+| 60 | 4:38.8 | 6.4s | Next, inflation. At 3% a year, prices roughly double every 24 years. The Rule of 72 again. | what $100 buys over 30 years (lost part hatched); year 24 marked | WHAT $100 BUYS · $100 · $41 · PRICES ×2 · 72 ÷ 3 = 24 YEARS |
+| 61 | 4:45.7 | 4.4s | So that $351,000 would only buy what about $145,000 buys today. | the 351-block pile: its top 206 blocks melt top-down | $351K · $145K |
+| 62 | 4:50.5 | 4.6s | That's nominal versus real: the number on your statement, versus what the money can actually buy. | tags on the two figures | NOMINAL · ON PAPER · REAL · WHAT IT BUYS |
+| 63 | 4:55.6 | 4.7s | Taxes are the third leak. Many countries have accounts where investments grow without yearly tax. | TAXES block melts; three piles; snow walls build round them; the piles grow a row | TAX-ADVANTAGED ACCOUNTS (EXAMPLES) · TAXES · LEAK 3 OF 3 |
+| 64 | 5:00.7 | 7.4s | Retirement accounts in the US, ISAs in the UK, tax-free savings accounts in Canada. The rules vary by country, so check yours. | each shelter's country lands on its word; stamp | US 401(K) AND IRA · UK ISAS AND PENSIONS · CANADA TFSA AND RRSP · RULES AND LIMITS VARY |
+| 65 | 5:08.6 | 5.0s | Put the leaks together. Start with 7%, then take off a 1% fee and 3% inflation. | a waterfall: 7%, then the fee and inflation melt off | LEVER 4 IN SHORT · 7% · −1% · −3% · FEE · INFLATION |
+| 66 | 5:14.1 | 2.7s | What's left is a real return of roughly 3% a year. | what is left: the real return; orange arrow out to the bend | ≈ 2.9% · REAL, A YEAR · EXACTLY: 1.06 ÷ 1.03 − 1 = 2.9% |
 | 67 | 5:18.8 | 4.6s | So which lever matters most? Start from the base case: about $351,000. | the base case bar $351K | BASE CASE · $351K |
 | 68 | 5:23.8 | 4.9s | Now change one thing at a time. Two extra points of return: about $510,000. | +2 POINTS $511K | +2 POINTS · $511K |
 | 69 | 5:29.2 | 2.5s | Double the monthly amount: about $700,000. | DOUBLE THE AMOUNT $702K | DOUBLE THE AMOUNT · $702K |

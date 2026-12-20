@@ -3,10 +3,10 @@
 Long cinematic film, 1920x1080, **6:31.1 (391.08 s)**, 80 lines, 1,232 spoken words, 6 takes. "Compound Interest
 Explained: Same $96K, 2.4x the Money". Airs Friday 25 Dec 2026, 23:30 IST. Remake of `L002_compounding` (owner order:
 no new research; only the old spec's facts). Built in stages by several agents (stages 1-2: 20 Dec 2026).
-**STATE: STAGE 2 DONE.** Facts, script, voice (FINAL, frozen), metadata, photos, layout, scaffolding and chapters 1-3
-are built and reviewed (chapter 1 with the stage-2 fixes); chapters 4-6 and the finale are placeholders (the film builds
-and probes end to end). Nothing is uploaded, scheduled, committed or pushed. Stage 3 = chapters 4 and 5: read "Done
-(stage 2)" and "What stage 3 must know" first.
+**STATE: STAGE 3 DONE.** Facts, script, voice (FINAL, frozen), metadata, photos, layout, scaffolding and chapters 1-5
+are built and reviewed; chapter 6 and the finale are placeholders (the film builds and probes end to end). Nothing is
+uploaded, scheduled, committed or pushed. Stage 4 = chapter 6, the finale, sound, the full render and the thumbnail:
+read "Done (stage 3)" and "What stage 4 must know" first.
 
 Models for structure and quality: `films/L021_apple_1997/` (finished; the closest model: same stage plan, same ctx
 pattern) and `films/L020_index_funds/`. This film must NOT look like them (night / charcoal / blueprint / paper): it
@@ -229,13 +229,148 @@ Re-probed: `out/contact_ch01.jpg` (frame 0, a still per line, 19 extras incl. th
   hundred a" / "five hundred and" tell line 26's two apart, "your" in line 24 = "Your own money".
 - Scratch tools updated: `rule4.py` handles `LitWords` runs, `margin.py` knows the new items.
 
-### Unsure / left for later
-- Ch2 F's deposit piles are small (3 x 2 blocks, cell 72) next to the big ball; they read as blocks at 1080p but are
-  the least striking picture of the chapter.
-- Ch3 B's white feet (cell 24) read as a pale grid more than as blocks; the dashed SAME $108K IN line carries the point.
+### Unsure / left for later (stage 2; see stage 3 below for what changed)
+- Ch2 F's deposit piles were small (3 x 2 blocks, cell 72) next to the big ball: **stage 3 made them 3 x 3 of cell 92**.
+- Ch3 B's white feet (cell 24) read as a pale grid more than as blocks: **stage 3 made every white block's navy outline
+  crisper** (`items._block`: INK 0.62, stroke max(cell x 0.055, 1.2 screen px); was 0.45 / 0.045 / 0.9): the feet now read
+  as blocks at 720p; the dashed SAME $108K IN line still carries the point.
 - `script.json` `hero` / `typed` of lines 19-39 still describe stage 1's plan (e.g. "twelve month blocks", "a scale");
-  they are not used by the build (beats.md unchanged). Update them with `make_beats.py` if a later stage wants the table
-  exact.
+  they are not used by the build. (Stage 3 updated lines 40-66 and re-ran `make_beats.py`: 0 warnings.)
+
+## Done (stage 3, 20 Dec 2026): chapters 4 and 5
+
+### What chapter 4 contains (`chapters/ch04.py`, band 4, y = 9000, read LEFT -> RIGHT; read its docstring)
+- A k0 (x = 0), line 40, 2:57.8: THE FOUR NUMBERS: ch1 D's four signs again (820 x 430 in a row: 1 AMOUNT, 2 RATE, 4
+  LEAKS on the board, TIME's slot dashed with an ice "3"); the sign 3 · TIME plants on "time" (the spoken word's hit after
+  the chapter sign held in the turn); the other three sink back (`Veil` 0.6) on "This"; ch1 D's orange tag ?  ONE OF
+  THESE IS THE MOST UNDERESTIMATED waits under the row's middle and slides (`Shift`) under TIME on "underestimate", an
+  orange ring round TIME: the tease of line 9 answered. Note YOUR MONEY IS THE SNOWBALL · THE HILL IS TIME. Framed as a
+  1180-tall block centred at y - 95 (no lower half here).
+- B k1 (4600), lines 41-43: THE DOUBLING SHORTCUT (+ EACH BALL: TWICE THE ONE BEFORE, right); 72 ÷ RATE ≈ YEARS TO
+  DOUBLE (`LitWords`, waits in ice): 72 (orange) on "seventy-two", RATE on "return", YEARS TO DOUBLE on "double"; three
+  rolled grooves (`Groove`) 3% 7% 9% on one 40-year ruler (the 40 years from 25 to 65), a small snowball at year 0 on
+  each; on each rate's word 72 ÷ r = (or ≈) appears and its value lands on the number word (24 / 10 / 8, orange); a
+  snowball of TWICE THE AREA pops at every doubling mark (`F.DOUBLE_MARKS`: 3% one at 24; 7% three at ~10, ~21, ~31; 9%
+  five at 8 ... 40). Note ASSUMED RATES / EXAMPLES, NOT PROMISES (bottom left, two lines).
+- C k2 (9200), lines 44-46: ONE DEPOSIT OF $10,000 AT AGE 25 · NOTHING ADDED; ASSUMED 7% A YEAR (orange, right) on
+  "seven"; five piles of blocks on an age ruler 25 35 45 55 65, 10 a row (one row = the $10,000: cell 40, gap 6), dashed
+  ghost blocks + $???K from the line start: $10,000 on "ten thousand", ≈ ×2 between the ages (orange, on the ruler's
+  label line) on "doubles", $20K / $39K / $76K / $150K (orange) as each pile fills on its word; line 46: the top 74 blocks
+  of the 65 pile turn deep orange ("hot") with an orange bracket: +$73.6K · LAST 10 YEARS on "last"; a navy bracket
+  FIRST 30 YEARS on "first", +$66K on "combined" (`F.DECADE_BLOCKS` = 10 19 37 74, `F.GAIN_LABELS`).
+- D k3 (13800), lines 47-48: $300 EVERY MONTH TO AGE 65 · ASSUMED 7% A YEAR; three lanes on one age ruler: FROM 25 /
+  FROM 35 / FROM 45 (dashed lane skeletons, $???K at the ends); a snowball rolls down each lane on its "Start" (`Lane`:
+  the ball's AREA = the balance at that age from `F.START_PATHS`, r = 150 x sqrt(balance / $741K), min 22; the groove it
+  lays widens with it) and its figure lands as it arrives at 65: $741K (orange) on "seven hundred", $351K on "three
+  hundred", $152K on "one hundred"; $144K / $108K / $72K IN under each. The ball that starts ten years later is visibly
+  smaller. Note THE BALL'S AREA = THE BALANCE · AN EXAMPLE · NO FEES, NO TAXES.
+- E k4 (18400), lines 49-50: IF YOU WAIT FROM 25 TO 35; WHAT IT SAVES: 36 white blocks (6 x 6, cell 30) on
+  "thirty-six", $36,000, LESS PUT IN; WHAT IT COSTS: the start-at-25 pile (741 blocks, 39 a row = 19 rows: 144 white + 597
+  orange, same cell) FROM 25 $741K; on "cuts" its top ten rows (390 blocks) melt to dashed ice, top down (`Blocks` steps
+  order "rev", 1.4 s), an ICE dashed bracket; FROM 35 $351K + a navy bracket on "half" (9 rows left); −$391K (orange,
+  240) on "four hundred".
+- F k5 (23000), lines 51-52: MAYA'S $494K AT 65, BY WHEN IT WENT IN; her blocks at the hook's scale (20 a row, cell 36,
+  gap 6) split by WHEN they went in (`F.MAYA_SPLIT`): DEPOSITED AT 25-35: 24 white blocks pop on "first ten years",
+  $24,000 IN on "twenty-four", the 236 orange on "end up as", $260K (orange); 53% OF HER $494K on "half"; DEPOSITED AT
+  35-65: 72 white + 162 orange on "final balance", $234K, $72,000 IN (24 early blocks grew more than the 72 later ones);
+  the piles wait as dashed slots (not ghost blocks: the early white blocks must stand out); line 52: an orange ring round
+  the 24 early blocks on "earliest", a row of four snowballs (area x 2 each) with ×2 between them on "most doublings", an
+  orange arrow out RIGHT. Last key `E(52) + 0.1`. Then the turn: TIME · 10 YEARS LATE = −$391K (right zone), the bend,
+  disc 4 · LEVER 4 OF 4 · THE LEAKS.
+
+### What chapter 5 contains (`chapters/ch05.py`, band 5, y = 12000, read RIGHT -> LEFT; read its docstring)
+- A k0 (x = 23000), lines 53-55: small sign 4 · THE LEAKS plants on "leaks"; three white blocks melt to dashed ice, one
+  on each word, beside FEES / INFLATION / TAXES (the words wait in ice); FUND FEE: 1% / YEAR (orange, "?" before) on "one
+  percent"; a snowball (r 200: the balance) at the right end of a dashed lane, ringed in orange on "whole balance": TAKEN
+  FROM ALL OF IT; line 55: the ball rolls LEFT (`Run`, r 200 -> 300: still growing) and leaves melt puddles (`Puddle`)
+  behind it, each bigger than the last: THE BIGGER THE BALL, / THE BIGGER THE MELT (two lines, right) on "compounds".
+  Note ILLUSTRATION · FEES MODELLED AS A LOWER YEARLY RETURN.
+- B k1 (18400), lines 56-58: $300 EVERY MONTH · 30 YEARS · ASSUMED 7% A YEAR BEFORE FEES; four horizontal bars on one scale
+  (the full dashed outline of every bar = $351K = 2300 px): white = the same $108K in, orange = growth, the part left
+  dashed is lost to the fee (ICE hatching on the value's word): NO FEE $351K, 0.1% FEE $344K, 1% FEE $292K, 2% FEE $245K,
+  each bar on its fee word, its value on the value word; 7% − 2% FEE = THE 5% RESULT OF LEVER 2 ($245K) under the 2% bar.
+- C k2 (13800), line 59: THE 1% FEE · $300 EVERY MONTH, 30 YEARS; the base case as ONE snowball (`MeltBall`, r 570:
+  its AREA = $351K, no fee); a 17% wedge (`F.fee_share`) melts out of it on "quietly takes" (ICE hatching, dashed rim):
+  THE FEE TAKES −$58K (orange, 300, on "sixty", with a dashed orange leader from the wedge); 17% ≈ 1/6 on "sixth", OF THE
+  BALL; LEFT: $292K on "final balance".
+- D k3 (9200), lines 60-62: WHAT $100 BUYS · ASSUMED 3% INFLATION A YEAR; (left) seven columns, years 0 ... 30 (`F.buys`),
+  the lost part of each ICE-hatched in its dashed $100 outline, cascading from "three percent": $100 -> $41 (orange);
+  a dashed orange marker at year 24: PRICES ×2 on "twenty-four", 72 ÷ 3 = 24 YEARS on "seventy-two" (ch4 B's shortcut
+  again); (right) the 351-block pile of ch2 C (27 a row, cell 34): $351K on "three hundred and fifty-one", its top 206
+  blocks melt top down on "only buy" (`F.REAL_BLOCKS` 145 stay), $145K (orange) on "one hundred and forty-five"; line 62:
+  tags NOMINAL (navy) on "nominal" and REAL (orange) on "real", ON PAPER on "statement", WHAT IT BUYS on "actually".
+- E k4 (4600), lines 63-64: TAX-ADVANTAGED ACCOUNTS (EXAMPLES) (the old spec's slide title); a white block melts beside
+  TAXES · LEAK 3 OF 3 on "Taxes"; three piles of blocks (generic: no figures) with packed-snow walls (`Fort`) building
+  round them on "accounts where"; each pile grows a row on "grow" (`Blocks(waves=)`); US / 401(K) AND IRA on "the US",
+  UK / ISAS AND PENSIONS on "ISAs", CANADA / TFSA AND RRSP on "tax-free" (`F.TAX_EXAMPLES`: the old spec's examples
+  verbatim); an orange stamp RULES AND LIMITS VARY on "vary".
+- F k5 (0), lines 65-66: LEVER 4 IN SHORT; a waterfall on one scale (7% = 760 px), dashed skeletons from the line start:
+  7% (orange) on "seven"; the −1% FEE chunk (ICE hatched, 7 -> 6) on "one percent"; −3% INFLATION (6 -> 2.91: the
+  division 1.06 / 1.03) on "three percent"; the REAL RETURN column grows on "left", ≈ 2.9% (orange, 260) on "roughly",
+  REAL, A YEAR; note EXACTLY: 1.06 ÷ 1.03 − 1 = 2.9% A YEAR · ASSUMED RATES; an orange arrow out LEFT. Last key
+  `E(66) + 0.1`. Then the turn: THE LEAKS · 1% FEE = −$58K (left zone), the bend, THE TEST · WHICH LEVER WINS?.
+
+### Added in stage 3
+- `items.py` (docstring updated): `Groove` (a short straight rolled groove; `dash=` an empty lane), `Lane` (a `Run` whose
+  ball size follows a table: AREA = the balance; its groove widens with it), `MeltBall` (a snowball losing a wedge of
+  `frac` of its area to the melt; `wedge_xy(f)`), `Fort` (a packed-snow wall that builds round a pile), `Puddle` (a melt
+  spot that spreads in); `Blocks(waves=[(a, b, t0, dur)])` pops ranges of blocks at their own times, `Blocks` steps take
+  `order="rev"` (top block first: a pile melting down); white blocks' navy outline crisper (see above).
+- `facts.py` (stage-3 block, all asserted, arithmetic on the old spec's figures only): `HORIZON` 40, `DOUBLE_MARKS`,
+  `DECADE_AGES`, `DECADE_BLOCKS` (10 19 37 74; piles 10 20 39 76 150), `GAIN_LABELS`, `START_PATHS`, `START_END`,
+  `S25_BLOCKS` 741 / `S35_BLOCKS` 351 / `WAIT_SAVED_BLOCKS` 36, `maya_rest` ($234K = 30 years of $200 from 35, asserted
+  equal to `fv(200, R, 30)`), `MAYA_SPLIT` (24 -> 260 vs 72 -> 234 blocks), `FEES`, `REAL_BLOCKS` 145, `TAX_EXAMPLES` /
+  `TAX_HEAD` (the old spec's tax slide verbatim in caps), `NET_FEE` 6 %, `FEE_NOTE` (the old spec's assumption). `python3
+  facts.py` passes.
+- `chapters/ch02.py` F: the deposit piles 3 x 3 of cell 92 (were 3 x 2 of 72). Nothing else in chapters 1-3 changed.
+- `script.json`: `hero` / `typed` of lines 40-66 rewritten to what chapters 4-5 show (text / spoken / gap_after
+  untouched: diffed); `make_beats.py` re-run: 0 warnings, only rows 40-66 changed, times unchanged.
+- Checks: `out/contact_ch04.jpg` (a still per line + 19 extras incl. the turn out), `out/contact_ch05.jpg` (a still per
+  line + 31 extras incl. the turn into ch6), `contact_ch02.jpg` / `contact_ch03.jpg` regenerated (ch2 F, crisper outlines); strips of
+  every move in both chapters incl. the turns 3->4, 4->5, 5->6 (scratch `strips_ch04.jpg`, `strips_ch05.jpg`); 720p drafts
+  with voice `out/draft_ch04.mp4` (175.5-247.6 s) and `out/draft_ch05.mp4` (244.5-319.6 s), final code, and frames pulled
+  at the hit words of the first drafts (scratch `draft04_frames.jpg`, `draft05_frames.jpg`): every hit lands on its word.
+  `margin3.py 177.8 316.9` (margin.py + Ball, Fort, MeltBall, Groove, Lane, Hatch) finds nothing under 5 % in a hold (the
+  closest: ch4 A's AMOUNT sign 5.5 % at the arrival, ch4 C's piles 5.6 %) and nothing readable under the 74 % line;
+  `rule4.py` finds nothing in 40-52 or 53-66 (A FUND FEE -> FUND FEE; and by hand, digits the tool cannot map: $300 A MONTH
+  -> $300 EVERY MONTH where the line says it, 1% A YEAR -> 1% / YEAR, A 1% FEE -> THE 1% FEE, A 2% FEE ON 7% -> 7% − 2% FEE).
+
+### What stage 4 must know (chapter 6, the finale, the end screen, sound, render, thumbnail)
+- **Chapter 6** (lines 67-78, band 6, y = 15000, L -> R, stations x = 0 ... 23000; LAYOUT.md's plan). Devices already on
+  the hill that ch6 can call back (same scale, same look): ch4 D's `Lane` balls (ball AREA = balance; r = 150 x
+  sqrt(v / $741K)) for the lever test ($351K base, +2 POINTS $511K (spoken "about five hundred and ten"), DOUBLE THE AMOUNT
+  $702K, 10 YEARS EARLIER $741K, A 1% FEE $292K: five balls on one scale would make "time wins" a picture); ch5 B's
+  horizontal bars ($351K = 2300 px: $741K would need 4856 px, so pick a new scale); ch4 E's 6 x 6 pile of 36 white blocks
+  (cell 30) for +$36,000 IN vs a 108-block pile (`F.EXTRA_IN`); ch4 A's row of four signs (820 x 430, pitch 900) for line
+  74's verbs; ch1 A / ch4 F's Maya and Sam blocks (20 a row, cell 36, gap 6) for line 76. Lever numbers on discs: AMOUNT 1,
+  RATE 2, TIME 3, LEAKS 4 (`ctx.LEVER`); chapter 6's own sign carries the stripe.
+- **Ch6 ends ON its payoff sign**, camera at the right zone, zoom about 0.38, `ctx.P_END` at 60 % across, at `E(78) +
+  0.1` (`ctx.t_final`); the last 16 s (375.08-391.08, `meta.json` end_screen) keep the right 40 % of the frame calm:
+  `scene._placeholder_finale` shows the zoom about P_END. Finale: re-set the six payoff signs bigger (LAYOUT.md) so the
+  zig-zag reads from the end-screen distance; rule 4: do not type "time is the one you can never get back".
+- **Sound** (no sound pass yet; the new items' own cues): `Lane` and `Run` make no sound: add a soft rolling-snow
+  whoosh / slide for ch4 D's three rolls (≈ 215.55-217.13, 219.03-220.35, 221.92-223.23 s) and ch5 A's roll (≈
+  256.33-258.71 s); `MeltBall` cues "pencil" at its cut (274.45 s); `Fort` "slide" (the first wall, 297.74 s);
+  `Blocks` "melt" steps cue "pencil" (ch4 E 229.45 s, ch5 D 287.34 s); `Ball` "pop" only for the first of each row (ch4
+  B) and the first doubling ball (ch4 F). The film's one boom: ch4 E's −$391K lands at `W(50, "four hundred")` = 232.13 s
+  (no `hit=` on it yet), or ch6's "Time wins". The 4->5 and 5->6 turns already have the sign thumps.
+- **W() traps met in stage 3**: W(57, "one percent") is the "zero point ONE PERCENT" (use nth=1 for the 1% fee);
+  W(56, "no fee") (a longer piece, to be safe), W(56, "three hundred", nth=1) is the $351K; W(48, "start", nth=1) is "Start at
+  forty-five"; W(64, "the US"); W(51, "end") is "end up"; W(40, "This").
+- **Full render / thumbnail**: unchanged from stage 2's checklist (`thumb_t` about 1.6 s on frame 0's hook).
+
+### Unsure (stage 3)
+- Ch4 E: the 741-block pile melts from the top, so the 351 blocks left keep all 144 white (deposits from 25) instead of
+  the start-at-35 split (108 white + 243 orange); the labels carry the figures ($351K). Also 741 − 351 = 390 blocks melt
+  while the label says −$391K (390.6K rounded); asserted in facts.py and noted there.
+- Ch5 D: likewise the 145 blocks left after the inflation melt are 108 white + 37 orange (melted from the top); it shows
+  an amount, not a split.
+- Ch4 B: the 3% row is sparse (two small balls) by design (one doubling in 40 years); balls start at r 28 (small at 720p).
+- Ch5 A lines 53-54: the lower left of the station is plain snow (a dashed lane) until the ball rolls on line 55.
+- The crisper white-block outline is global: chapters 1-3 piles changed slightly (`out/contact_ch02.jpg` and
+  `contact_ch03.jpg` regenerated with it; `contact_ch01.jpg` and `draft_ch01-03.mp4` are stage 2's, before it and before
+  ch2 F's bigger piles; frame 0 probed at 0.5 s looked right). `out/contact_custom.jpg` = the end-screen times again
+  (0, 375.1, 376.2, 377.5, 383, 390.5 s; ch6 and the finale still placeholders).
 
 ## Chapters: lines and times
 
@@ -244,8 +379,8 @@ Re-probed: `out/contact_ch01.jpg` (frame 0, a still per line, 19 extras incl. th
 | 1 The snowball | `chapters/ch01.py` | 1-18 | 0.40 | 71.77 | 71.4 s | R -> L | INTEREST ON INTEREST · $76K VS $31K (left) | BUILT (stage 1) |
 | 2 Lever 1: the amount | `chapters/ch02.py` | 19-28 | 73.77 | 116.68 | 42.9 s | L -> R | THE AMOUNT · 2× IN = 2× OUT (right) | BUILT (stage 2) |
 | 3 Lever 2: the rate | `chapters/ch03.py` | 29-39 | 118.68 | 175.78 | 57.1 s | R -> L | THE RATE · +2 POINTS = +$160K (left) | BUILT (stage 2) |
-| 4 Lever 3: time | `chapters/ch04.py` | 40-52 | 177.78 | 244.70 | 66.9 s | L -> R | TIME · 10 YEARS LATE = −$391K (right) | placeholder |
-| 5 Lever 4: the leaks | `chapters/ch05.py` | 53-66 | 246.70 | 316.81 | 70.1 s | R -> L | THE LEAKS · 1% FEE = −$58K (left) | placeholder |
+| 4 Lever 3: time | `chapters/ch04.py` | 40-52 | 177.78 | 244.70 | 66.9 s | L -> R | TIME · 10 YEARS LATE = −$391K (right) | BUILT (stage 3) |
+| 5 Lever 4: the leaks | `chapters/ch05.py` | 53-66 | 246.70 | 316.81 | 70.1 s | R -> L | THE LEAKS · 1% FEE = −$58K (left) | BUILT (stage 3) |
 | 6 Which lever wins | `chapters/ch06.py` | 67-78 | 318.81 | 374.75 | 55.9 s | L -> R | WHICH LEVER WINS · TIME (right) | placeholder |
 | Finale | `chapters/finale.py` | 79-80 | 375.25 | 383.48 | 8.2 s + 7.6 s tail (end 391.08) | | | placeholder |
 
@@ -374,7 +509,8 @@ T0 T1 first last`, `strips.py OUT t0:t1 ...`, `frames.py MP4 T0 OUT t,t,...`, `b
 
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p
       drafts; chapter-1 fixes (lever discs, B and E framing, slower bends); STATE.md updated.
-- [ ] Stage 3: chapters 4 and 5, the same.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6),
+      720p drafts; ch2 F's deposit piles, crisper white-block outlines; hero / typed of lines 40-66; STATE.md updated.
 - [ ] Stage 4: chapter 6 (ending ON its payoff sign, P_END at 60 %), `chapters/finale.py` (zoom about P_END; re-set the
       signs bigger; the right 40 % calm for the last 16 s), continuity and sound passes (sound idea: the film's one
       boom for ch4's −$391K or ch6's "Time wins"; a soft rolling-snow whoosh in each turn), the full render and its
