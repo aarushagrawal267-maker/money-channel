@@ -1,0 +1,31 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A 1962 Plymouth Valiant Signet: the same model as Phil Knight's car, not his own car (illustrates selling shoes from the trunk of his car)",
+   "kind": "photo",
+   "file": "P01_plymouth_valiant_1962.jpg",
+   "asset": "plymouth_valiant_1962",
+   "credit": "Hugo-90",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/32109282@N00/4103100295",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.15,
+    0.985,
+    0.86
+   ]
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The cinder track (lanes, kerb, start and finish lines, infield grass) is a drawn setting for the story, not a real stadium.",
+  "The race bibs, shoe boxes and their typed labels, the pair of plain running shoes, the clipboard card, the stopwatch, the prize ribbon and the finish tape are drawn props carrying the film's own words and the sourced figures; none is a real object, document or product, and none copies Nike's or Onitsuka's packaging or artwork.",
+  "No Nike logo, Swoosh or other trademarked artwork is shown; brand names (Nike, Tiger, Onitsuka, Blue Ribbon Sports) are set in plain type.",
+  "The prize ribbon carries the name of Knight's company, Blue Ribbon Sports, as a play on the name; it is not the company's logo.",
+  "The stopwatch has no figures on it: its hand going round stands for the years he kept his day job (to 1969)."
+ ]
+}

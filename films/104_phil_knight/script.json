@@ -1,0 +1,238 @@
+{
+ "title": "How Did Nike Start? A $50 Loan and Someone Else's Brand",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A $50 loan from his dad.",
+     "spoken": "A fifty dollar loan from his dad.",
+     "hero": "frame 0: the camera hangs over a cinder running track at dusk (brick-red cinder, lime lane lines, the top bend curving away, infield grass). Painted in worn lime paint across the lanes: HOW DID / NIKE START?; under the start line two paper race bibs held by safety pins: FROM HIS FATHER / $50 / LOAN / SHOE DOG (2016) and NIKE REVENUE, A YEAR / $46.4 / BILLION / YEAR TO MAY 31, 2026; the $50 bib lifts and glints on 'fifty'",
+     "typed": "HOW DID NIKE START? · FROM HIS FATHER · $50 · LOAN · SHOE DOG (2016) · NIKE REVENUE, A YEAR · $46.4 · BILLION · YEAR TO MAY 31, 2026 · SOURCES: SHOE DOG, PHIL KNIGHT (2016) · NIKE FORM 8-K, 30 JUN 2026",
+     "gap_after": 0.1
+    },
+    {
+     "id": 2,
+     "text": "Now: over $46 billion a year. How?",
+     "spoken": "Now: over forty-six billion a year. How?",
+     "hero": "the $46.4 BILLION bib glints on 'forty-six'; on 'How?' a push onto the painted question",
+     "typed": "(the bibs, the question)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_car",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Phil Knight's memoir says he sold Japanese running shoes",
+     "spoken": "Phil Knight's memoir says he sold Japanese running shoes",
+     "hero": "tilt down the back straight: HIS MEMOIR: SHOE DOG (2016); two closed shoe boxes drop, then an open box with a pair of plain running shoes in tissue (no marks, no stripes); a typed label MADE IN JAPAN slaps on at 'Japanese', a glint on 'shoes'",
+     "typed": "HIS MEMOIR: SHOE DOG (2016) · MADE IN JAPAN",
+     "gap_after": 0.05
+    },
+    {
+     "id": 4,
+     "text": "from the trunk of his car, at track meets.",
+     "spoken": "from the trunk of his car, at track meets.",
+     "hero": "a photo print of a 1962 Plymouth Valiant drops on 'car' with a typed caption strip; SOLD OUT OF THE TRUNK painted in gold on 'track meets'",
+     "typed": "PLYMOUTH VALIANT: SAME MODEL · NOT HIS OWN CAR · PHOTO: HUGO-90, CC BY 2.0 · SOLD OUT OF THE TRUNK",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "First-year sales: about $8,000.",
+     "spoken": "First-year sales: about eight thousand dollars.",
+     "hero": "down the lane to an official's clipboard dropped on the cinder: the typed card SALES, YEAR ONE / ABOUT, then $8,000 lands whole on 'eight thousand' and the camera pushes in; PER SHOE DOG · NO YEAR GIVEN: SOURCES DIFFER",
+     "typed": "SALES, YEAR ONE · ABOUT · $8,000 · PER SHOE DOG · NO YEAR GIVEN: SOURCES DIFFER",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T03_dayjob",
+   "lines": [
+    {
+     "id": 6,
+     "text": "So he kept his day job as an accountant.",
+     "spoken": "So he kept his day job as an accountant.",
+     "hero": "down the lane: BY DAY: CPA (ACCOUNTANT) / COOPERS & LYBRAND, THEN PRICE WATERHOUSE painted; a chrome stopwatch (no figures on its dial) starts running; SHOES / ON THE SIDE",
+     "typed": "BY DAY: CPA (ACCOUNTANT) · COOPERS & LYBRAND, THEN PRICE WATERHOUSE · SHOES · ON THE SIDE",
+     "gap_after": 0.15
+    },
+    {
+     "id": 7,
+     "text": "By 1969, he could work for his company full-time.",
+     "spoken": "By nineteen sixty-nine, he could work for his company full-time.",
+     "hero": "the stopwatch hand comes round and stops on 'nineteen': FULL-TIME / BY 1969 lands in gold; a blue satin prize ribbon BLUE RIBBON SPORTS drops on 'company'; HIS COMPANY",
+     "typed": "FULL-TIME · BY 1969 · BLUE RIBBON SPORTS · HIS COMPANY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_catch",
+   "lines": [
+    {
+     "id": 8,
+     "text": "But here's the catch: the brand wasn't his.",
+     "spoken": "But here's the catch: the brand wasn't his.",
+     "hero": "whip round the bottom bend: THE CATCH painted in red; a shoe box lid with its typed label BRAND / TIGER / RUNNING SHOES; a low boom; a red rubber stamp NOT HIS slams on 'wasn't his'",
+     "typed": "THE CATCH · BRAND · TIGER · RUNNING SHOES · NOT HIS",
+     "gap_after": 0.1
+    },
+    {
+     "id": 9,
+     "text": "It belonged to his supplier, Onitsuka.",
+     "spoken": "It belonged to his supplier, Onitsuka.",
+     "hero": "OWNED BY ONITSUKA CO., KOBE, JAPAN lands on 'Onitsuka'; HIS DEAL, SINCE NOV 1962: SELL THEM IN THE WESTERN US",
+     "typed": "OWNED BY ONITSUKA CO. · KOBE · JAPAN · HIS DEAL · SINCE NOV 1962: SELL THEM IN THE WESTERN US",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_split",
+   "lines": [
+    {
+     "id": 10,
+     "text": "In 1972, that deal ended.",
+     "spoken": "In nineteen seventy-two, that deal ended.",
+     "hero": "whip up the home straight: 1972 lands on 'nineteen'; THE TIGER DEAL is struck through in red and ENDED lands on 'ended'",
+     "typed": "1972 · THE TIGER DEAL · ENDED",
+     "gap_after": 0.15
+    },
+    {
+     "id": 11,
+     "text": "His own brand took over: Nike.",
+     "spoken": "His own brand took over: Nike.",
+     "hero": "tilt up: NIKE lands in gold on 'Nike' (plain type, no logo); HIS COMPANY'S OWN BRAND",
+     "typed": "NIKE · HIS COMPANY'S OWN BRAND",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "Last fiscal year, Nike brought in $46.4 billion.",
+     "spoken": "Last fiscal year, Nike brought in forty-six point four billion dollars.",
+     "hero": "up to the finish line: $??.? BILLION breathes until 'forty-six', then $46.4 lands whole as the finish tape snaps; NIKE REVENUE, 12 MONTHS TO MAY 31, 2026 / NIKE FORM 8-K, 30 JUN 2026 · $46,398 MILLION",
+     "typed": "$46.4 · BILLION · NIKE REVENUE · 12 MONTHS TO MAY 31 · 2026 · NIKE FORM 8-K · 30 JUN 2026 · $46,398 MILLION",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 13,
+     "text": "The lesson: keep your paycheck while you prove the idea.",
+     "spoken": "The lesson: keep your paycheck while you prove the idea.",
+     "hero": "on up the straight: THE LESSON; painted lane number 1, KEEP THE PAYCHECK / TILL THE IDEA WORKS",
+     "typed": "THE LESSON · 1 · KEEP THE PAYCHECK · TILL THE IDEA WORKS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 14,
+     "text": "And own your brand, so no supplier can take it away.",
+     "spoken": "And own your brand, so no supplier can take it away.",
+     "hero": "lane number 2: OWN THE BRAND / A SUPPLIER CAN WALK AWAY",
+     "typed": "2 · OWN THE BRAND · A SUPPLIER CAN WALK AWAY",
+     "gap_after": 0.3
+    },
+    {
+     "id": 15,
+     "text": "Every giant starts small. This one started with...",
+     "spoken": "Every giant starts small. This one started with...",
+     "hero": "the camera rises over the whole track: one lap, the story down the back straight, round the bottom bend and up the home straight; then it follows the top bend back to the start line and lands on the frame-0 key, so the Short loops into line 1",
+     "typed": "(the whole track)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    15
+   ],
+   "fact": "Phil Knight borrowed $50 from his father to start the company",
+   "source": "Old spec pipeline/specs/062_phil_knight.py (not researched again, owner order): 'Shoe Dog (Phil Knight, 2016), publisher's description as carried by Stanford GSB alumni books page (\"Shoe Dog: A Memoir by the Creator of Nike\", checked 2026-12-02): \"Phil Knight borrowed fifty dollars from his father and launched a company\"'. LOAN = 50; assert LOAN == 50 ('a fifty dollar loan from Dad')",
+   "check": "facts.py LOAN_TXT '$50'"
+  },
+  {
+   "lines": [
+    2,
+    12
+   ],
+   "fact": "Nike's revenue for the twelve months ended May 31, 2026 (fiscal 2026) was $46.4 billion ($46,398 million): 'over forty-six billion dollars a year' (line 2), 'forty-six point four billion dollars' (line 12)",
+   "source": "Old spec: 'NIKE, Inc. Q4 FY2026 results, Form 8-K exhibit 99.1 (SEC EDGAR, June 30, 2026): \"Full year revenues were $46.4 billion\" (income statement: $46,398 million for the twelve months ended May 31, 2026).' REVENUE_FY26 = 46_398e6; assert round(REVENUE_FY26 / 1e9, 1) == 46.4; assert int(REVENUE_FY26 / 1e9) == 46 (hook)",
+   "check": "facts.py REV_TXT '$46.4' (+ BILLION), REV_M_TXT '$46,398 MILLION', FY_TXT '12 MONTHS TO MAY 31, 2026'; 46.398 > 46 ('over forty-six billion'). Not inflation-adjusted (description)"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "fact": "According to his memoir, Knight sold Japanese running shoes from the trunk of his Plymouth Valiant, at track meets",
+   "source": "Old spec: Shoe Dog publisher's description via Stanford GSB: 'Selling the shoes from the trunk of his Plymouth Valiant ...'; Wikipedia 'Phil Knight' (citing University of Virginia 'Nike History and Timeline' and KGW): 'First sales at track meets from his Plymouth Valiant.' Old scene 2: 'Phil Knight's memoir says he sold Japanese running shoes from his car.' Old description: 'imported Japanese running shoes (Onitsuka's Tiger brand) and sold them from his Plymouth Valiant at track meets'",
+   "check": "wording only. The car photo is a 1962 Plymouth Valiant Signet (Hugo-90, CC BY 2.0): the same model, not Knight's own car (labelled on screen and in the description, as in the old spec)"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "First-year sales were about $8,000 (no year given)",
+   "source": "Old spec: Shoe Dog publisher's description: 'Knight grossed $8,000 that first year, 1963.' 'Other sources date the partnership with Bill Bowerman to Jan 25, 1964, so the Short says \"that first year\" and gives no year for the $8,000.' FIRST_YEAR_SALES = 8_000; assert FIRST_YEAR_SALES == 8000 ('about eight thousand dollars')",
+   "check": "facts.py SALES_TXT '$8,000' (asserted to carry no year); on screen SALES, YEAR ONE / ABOUT $8,000 / PER SHOE DOG. Not inflation-adjusted"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "fact": "He kept working as an accountant (a Certified Public Accountant, at Coopers & Lybrand, then Price Waterhouse) while the business grew",
+   "source": "Old spec: Wikipedia 'Phil Knight' citing University of Virginia and KGW: 'he worked as a Certified Public Accountant (Coopers & Lybrand, then Price Waterhouse) while the business grew'. Old scene 4: 'So he kept a day job as an accountant for years.' assert FULL_TIME_YEAR - TIGER_YEAR >= 5 ('kept a day job for years')",
+   "check": "wording only; typed BY DAY: CPA (ACCOUNTANT) · COOPERS & LYBRAND, THEN PRICE WATERHOUSE"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "By 1969 he could work full-time for his company, Blue Ribbon Sports",
+   "source": "Old spec: Wikipedia 'Phil Knight' citing University of Virginia and KGW: '\"By 1969\" he could work full-time for Blue Ribbon Sports.' FULL_TIME_YEAR = 1969",
+   "check": "facts.py FULL_TIME_TXT 'BY 1969' (the source's own words; no exact date claimed); the prize ribbon is a drawn prop carrying the company's name, not its logo or a real object"
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "fact": "The shoes were Tiger shoes, a brand made by Onitsuka Co. of Kobe, Japan; in Nov 1962 Knight got the rights to distribute them in the western US. The brand was Onitsuka's, not his",
+   "source": "Old spec: Wikipedia 'Phil Knight' citing University of Virginia and KGW: 'Tiger shoes made by Onitsuka Co. (Kobe, Japan) for which Knight got western US distribution rights (Nov 1962)'. TIGER_YEAR = 1962. Old scene 5: 'But here's the catch: he didn't own the brand. Onitsuka did.' Old description: 'The catch: he sold someone else's brand.'",
+   "check": "facts.py TIGER_TXT 'NOV 1962'. 'Supplier' as in the old spec's lesson line ('so no supplier can take it away'). The shoe-box label is a drawn prop in the film's own type, no Onitsuka or Tiger artwork"
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "fact": "The relationship with Onitsuka ended in 1972; his company's own brand, Nike, took over (the first Nike-branded shoes were ordered in 1971)",
+   "source": "Old spec: Wikipedia 'Nike, Inc.' (history section): 'tensions with Onitsuka grew in 1971 and the relationship ended in 1972; the Swoosh was first used in 1971 and the first Nike-branded shoes were ordered in 1971.' SPLIT_YEAR = 1972; assert SPLIT_YEAR == 1972 ('in nineteen seventy-two, that deal ended'). Old scene 6: 'In nineteen seventy-two, that deal ended. His own brand took over: Nike.'",
+   "check": "facts.py SPLIT_TXT '1972'. No Nike logo or Swoosh is shown anywhere; the name is set in the film's own type"
+  },
+  {
+   "lines": [
+    13,
+    14
+   ],
+   "fact": "The lessons: keep your paycheck while you prove the idea; own your brand, so no supplier can take it away",
+   "source": "Old spec scenes 8-9 and description: 'The lesson: keep your paycheck while you prove an idea, and own the brand you build.' Visuals 'Keep the paycheck / while you / prove the idea' and 'Supplier: can walk away / Your brand: stays yours'",
+   "check": "wording only (an opinion offered as a lesson, not a fact)"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. Chatterbox (films/_kit/voice.json) reads 'Nike' and 'Onitsuka' as written; check audio/voice_check.json and respell in 'spoken' only if Whisper hears them wrong ('text' keeps the real spelling for the captions).",
+  "Line 15 runs into line 1 when the Short loops: '... This one started with ... a fifty dollar loan from his dad.'"
+ ]
+}

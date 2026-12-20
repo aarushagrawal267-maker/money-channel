@@ -1,0 +1,150 @@
+{
+ "id": "104_phil_knight",
+ "film": true,
+ "format": "short",
+ "title": "How Did Nike Start? A $50 Loan and Someone Else's Brand",
+ "description": "How did Nike start? According to Phil Knight's memoir Shoe Dog, he borrowed $50 from his father, imported Japanese running shoes and sold them from the trunk of his Plymouth Valiant at track meets, grossing about $8,000 in the first year. He kept his day job as an accountant (a CPA) for years; by 1969 he could work full-time for his company, Blue Ribbon Sports. The catch: the brand on the shoes, Tiger, belonged to his supplier, Onitsuka Co. of Kobe, Japan. When that deal ended in 1972, his company's own brand, Nike, took over. In the 12 months to May 31, 2026, Nike's revenue was $46.4 billion. The lesson: keep your paycheck while you prove an idea, and own the brand you build.\n\nNotes: the $8,000 is the memoir's figure for \"that first year\"; sources differ on the exact year, so none is given. The $8,000 and the $46.4 billion are not adjusted for inflation. The car photo shows a 1962 Plymouth Valiant, the same model, not Knight's own car. The track, race bibs, shoe boxes, clipboard, stopwatch and prize ribbon are drawn props; no Nike logo or other trademarked artwork is shown, and this video is not affiliated with or endorsed by Nike, Inc. or Onitsuka.\n\nSources: Phil Knight, Shoe Dog (2016), publisher's description as carried by the Stanford GSB alumni books page (checked 2 Dec 2026): $50 loan, Plymouth Valiant, $8,000 first-year sales; University of Virginia, \"Nike History and Timeline\", KGW, and Wikipedia, \"Phil Knight\" and \"Nike, Inc.\": Tiger distribution rights from Onitsuka (Nov 1962), accounting job, full-time by 1969, the Onitsuka relationship ended in 1972; NIKE, Inc. Form 8-K, fourth-quarter and full-year fiscal 2026 results (SEC EDGAR, 30 June 2026): revenue $46.4 billion ($46,398 million) for the twelve months ended May 31, 2026.\n\nFor education only. Not financial advice.\n\n#nike #philknight #founderstory #business #entrepreneur",
+ "tags": [
+  "how did nike start",
+  "phil knight",
+  "nike story",
+  "shoe dog",
+  "blue ribbon sports",
+  "onitsuka tiger",
+  "founder story",
+  "business case study",
+  "nike history",
+  "own your brand"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo empezó Nike? 50 $ prestados y una marca ajena",
+   "summary": "Según sus memorias, Phil Knight pidió 50 dólares a su padre y vendía zapatillas japonesas desde el maletero de su coche. Pero la marca, Tiger, era de su proveedor, Onitsuka. Cuando el trato terminó en 1972, su empresa pasó a su propia marca: Nike, que facturó 46.400 millones de dólares en el año a mayo de 2026."
+  },
+  "pt": {
+   "title": "Como a Nike começou? 50 dólares e a marca de outro",
+   "summary": "Segundo suas memórias, Phil Knight pegou 50 dólares emprestados do pai e vendia tênis japoneses no porta-malas do carro. Mas a marca, Tiger, era do fornecedor, a Onitsuka. Quando o acordo acabou em 1972, a empresa dele passou à marca própria: Nike, com receita de 46,4 bilhões de dólares no ano até maio de 2026."
+  },
+  "hi": {
+   "title": "Nike कैसे शुरू हुई? 50 डॉलर का कर्ज़ और पराया ब्रांड",
+   "summary": "अपनी किताब Shoe Dog के अनुसार Phil Knight ने पिता से 50 डॉलर उधार लिए और कार की डिक्की से जापानी रनिंग शूज़ बेचे। लेकिन ब्रांड Tiger उनके सप्लायर Onitsuka का था। 1972 में सौदा टूटा तो उनकी कंपनी का अपना ब्रांड आया: Nike, जिसकी मई 2026 तक के साल की कमाई 46.4 अरब डॉलर रही।"
+  },
+  "id": {
+   "title": "Bagaimana Nike Dimulai? Pinjaman $50 dan Merek Orang Lain",
+   "summary": "Menurut memoarnya, Phil Knight meminjam 50 dolar dari ayahnya dan menjual sepatu lari Jepang dari bagasi mobilnya. Tapi mereknya, Tiger, milik pemasoknya, Onitsuka. Saat kerja sama itu berakhir pada 1972, perusahaannya beralih ke merek sendiri: Nike, dengan pendapatan 46,4 miliar dolar pada tahun hingga Mei 2026."
+  },
+  "de": {
+   "title": "Wie begann Nike? 50 $ Kredit und eine fremde Marke",
+   "summary": "Laut seinen Memoiren lieh sich Phil Knight 50 Dollar von seinem Vater und verkaufte japanische Laufschuhe aus dem Kofferraum. Doch die Marke Tiger gehörte seinem Lieferanten Onitsuka. Als der Deal 1972 endete, setzte seine Firma auf die eigene Marke: Nike, mit 46,4 Milliarden Dollar Umsatz im Jahr bis Mai 2026."
+  },
+  "fr": {
+   "title": "Comment Nike a commencé : 50 $ et la marque d'un autre",
+   "summary": "Selon ses mémoires, Phil Knight a emprunté 50 dollars à son père et vendait des chaussures de course japonaises depuis le coffre de sa voiture. Mais la marque, Tiger, appartenait à son fournisseur, Onitsuka. Quand l'accord a pris fin en 1972, son entreprise est passée à sa propre marque : Nike, 46,4 milliards de dollars de chiffre d'affaires sur l'année à mai 2026."
+  }
+ },
+ "thumbnail": {
+  "big": "$50",
+  "line": "Dad's loan to Nike",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "A fifty dollar loan from his dad.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now: over forty-six billion a year. How?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Phil Knight's memoir says he sold Japanese running shoes",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "from the trunk of his car, at track meets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First-year sales: about eight thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So he kept his day job as an accountant.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen sixty-nine, he could work for his company full-time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But here's the catch: the brand wasn't his.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It belonged to his supplier, Onitsuka.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-two, that deal ended.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His own brand took over: Nike.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Last fiscal year, Nike brought in forty-six point four billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The lesson: keep your paycheck while you prove the idea.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And own your brand, so no supplier can take it away.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every giant starts small. This one started with...",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/plymouth_valiant_1962.jpg"
+   }
+  }
+ ]
+}

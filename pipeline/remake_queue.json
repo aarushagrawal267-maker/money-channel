@@ -633,7 +633,8 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "104_phil_knight"
   },
   {
    "old_id": "043_side_income",

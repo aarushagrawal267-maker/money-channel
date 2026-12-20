@@ -86,3 +86,5 @@
   next long for Mon 28 Dec 23:30: L010 Netflix vs Blockbuster or L006 inflation.
 - 103 UPI free (old 017; look "the shop counter", teal wood, marigold sign) uploaded https://youtu.be/QHv4IsL1Jpw,
   airs Fri 25 Dec 06:30 IST. Next: 104 Phil Knight (Fri 18:30), 105 bonds (Fri 22:30).
+- 104 Phil Knight (old 062; look "the cinder track", 1960s track at dusk) uploaded https://youtu.be/pxSxEd45vQA,
+  airs Fri 25 Dec 18:30 IST. Next: 105 bonds (Fri 22:30).
