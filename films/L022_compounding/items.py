@@ -29,6 +29,16 @@ Written for L022 (stage 1):
     Words       one line of type in several colours (runs of (text, rgb)), e.g. "WHY 2.4× THE MONEY?" with 2.4× orange
 Copied from films/L021_apple_1997/items.py (recoloured): Rule, Arrow, Block, Hatch (orange hatching = growth; ICE
 = melted), Shift, Bracket.
+Written for L022 (stage 2, chapters 2-3):
+    LitWords    one line of type whose parts light up on their words (ICE while waiting, then their colour with a pop);
+                superscripts (scale / rise); run_x(res, i) for discs under a part (ch2 A's one-line formula)
+    Disc        an orange number disc that pops in (the levers' numbers 1-4, as on the signs)
+    Panel       a white card lying on the snow (navy outline, soft shadow, optional orange edge stripe), drops in
+    StepStrip   a deposit strip that steps up once a period (a raise every year), grows left -> right
+    Lock        a small padlock (a setting kept fixed)
+    Slider      the rate control: a rolled groove with ticks + labels and a snowball knob that rolls along it (keys)
+    Warn        an orange warning triangle with a white "!" (thin ice), drops in
+    (Blocks also takes the kind "hot": deeper orange, growth singled out.)
 
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
@@ -433,7 +443,8 @@ def _block(c, x, y, cs, kind, a, k):
         p.setPathEffect(skia.DashPathEffect.Make([cs * 0.22, cs * 0.14], 0))
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, cs, cs), r, r), p)
         return
-    face, side = (WHITE, SNOW_SH) if kind in ("white", "dim") else (ORANGE_FILL, ORANGE_SIDE)
+    face, side = ((WHITE, SNOW_SH) if kind in ("white", "dim") else (ORANGE, (168, 62, 12)) if kind == "hot"
+                  else (ORANGE_FILL, ORANGE_SIDE))                     # "hot" = growth singled out (deeper orange)
     if kind == "dim":
         a *= 0.35
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x + d * 0.6, y + d, cs, cs), r, r), paint(side, a))
@@ -448,13 +459,13 @@ class Blocks(Item):
     from the first block (bottom-left) on: kind "white" (deposits) / "orange" (growth) / "melt" (a dashed outline: gone
     to fees or inflation). appear = seconds over which the blocks pop in, in order (0 = all at once);
     steps = [dict(t=, a=, b=, state=, dur=0.5, order="seq" | "random")]: blocks a..b-1 change to state ("white",
-    "orange", "melt", "dim", "gone") over dur. ghost=True: dashed outlines of all blocks wait from t_in - 0.3 (a
-    skeleton). top_y() = the pile's top; size() = (w, h); cell_xy(i) = the centre of block i."""
+    "orange", "hot" (deeper orange: growth singled out), "melt", "dim", "gone") over dur. ghost=True: dashed outlines of all blocks wait from t_in - 0.3 (a
+    skeleton; ghost_from=t: from t instead). top_y() = the pile's top; size() = (w, h); cell_xy(i) = the centre of block i."""
     z = 25
 
     def __init__(self, x, y, kinds, cols, cell, t_in, gap=None, appear=0.8, steps=(), ghost=False, seed=5, t_out=None,
-                 z=None, sfx=True):
-        super().__init__(t_in - (0.3 if ghost else 0.0), t_out, z, sfx)
+                 z=None, sfx=True, ghost_from=None):
+        super().__init__((ghost_from if ghost_from is not None else t_in - 0.3) if ghost else t_in, t_out, z, sfx)
         self.x, self.y, self.cols, self.cell = x, y, cols, cell
         self.gap = cell * 0.16 if gap is None else gap
         self.kind = [k for n, k in kinds for _ in range(int(n))]
@@ -925,3 +936,280 @@ class Words(Item):
         for txt, rgb in self.runs:
             draw_text(c, res, txt, x, y, sz, self.font, rgb, a, self.track, "left")
             x += text_width(res, txt, sz, self.font, self.track)
+
+
+# ====================================================================== stage 2 (chapters 2-3)
+
+class LitWords(Item):
+    """One line of type whose parts light up on their words. runs = [dict(text=, rgb=INK, t=None, scale=1.0,
+    rise=0.0)]: before t a run waits in ICE; at t it takes rgb with a small pop (t=None: lit from t_in). scale /
+    rise make a superscript (scale 0.55, rise 0.62 = share of the line size). (x, y) = baseline anchor of the whole
+    line (align left / center / right); max_w shrinks it. run_x(res, i) = centre x of run i (marks under a part)."""
+    z = 70
+
+    def __init__(self, runs, x, y, size, t_in=0.0, align="center", track=0.04, max_w=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.runs = [dict(dict(rgb=INK, t=None, scale=1.0, rise=0.0), **r) for r in runs]
+        self.x, self.y, self.size, self.align, self.track, self.max_w = x, y, size, align, track, max_w
+
+    def _sz(self, res):
+        if not self.max_w:
+            return self.size
+        w = sum(text_width(res, r["text"], self.size * r["scale"], "cond", self.track) for r in self.runs)
+        return self.size * min(1.0, self.max_w / max(w, 1.0))
+
+    def _layout(self, res):
+        S = self._sz(res)
+        ws = [text_width(res, r["text"], S * r["scale"], "cond", self.track) for r in self.runs]
+        tot = sum(ws)
+        x = self.x - tot / 2 if self.align == "center" else self.x - tot if self.align == "right" else self.x
+        out = []
+        for r, w in zip(self.runs, ws):
+            out.append((x, w, S * r["scale"], self.y - r["rise"] * S))
+            x += w
+        return out
+
+    def run_x(self, res, i):
+        x0, w, _, _ = self._layout(res)[i]
+        return x0 + w / 2
+
+    def width(self, res):
+        return sum(w for _, w, _, _ in self._layout(res))
+
+    def bounds(self, res):
+        lay = self._layout(res)
+        return skia.Rect.MakeLTRB(lay[0][0] - 200, self.y - self.size * 1.6, lay[-1][0] + lay[-1][1] + 200, self.y + self.size * 0.6)
+
+    def cues(self):
+        return [("pop", r["t"], 0.3, {}) for r in self.runs if self.sfx and r["t"] is not None and r["t"] > 0]
+
+    def draw(self, c, res, t):
+        a = ramp(t, self.t_in, 0.25) * self.fade(t)
+        if a <= 0:
+            return
+        for r, (x0, w, sz, y) in zip(self.runs, self._layout(res)):
+            tl = r["t"] if r["t"] is not None else self.t_in
+            if t < tl:
+                draw_text(c, res, r["text"], x0, y, sz, "cond", ICE, 0.85 * a, self.track, "left")
+                continue
+            s = 1 + 0.16 * (1 - ease_out_cubic(ramp(t, tl, 0.4))) if tl > self.t_in + 0.05 else 1.0
+            cx, cy = x0 + w / 2, y - sz * 0.35
+            c.save(); c.translate(cx, cy); c.scale(s, s); c.translate(-cx, -cy)
+            draw_text(c, res, r["text"], x0, y, sz, "cond", r["rgb"], a, self.track, "left")
+            c.restore()
+
+
+class Disc(Item):
+    """An orange disc with a number (the levers' numbers, as on the signs) that pops in. Disc(x, y, r, text, t_in)."""
+    z = 72
+
+    def __init__(self, x, y, r, text, t_in, rgb=ORANGE, text_rgb=(255, 255, 255), t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.text, self.rgb, self.trgb = x, y, r, str(text), rgb, text_rgb
+
+    def bounds(self, res):
+        R = self.r * 1.5 + 100
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_back(ramp(t, self.t_in, 0.35), 1.6); a = ramp(t, self.t_in, 0.1) * self.fade(t)
+        if a <= 0:
+            return
+        r = self.r * max(u, 0.01)
+        c.drawCircle(self.x, self.y, r, paint(self.rgb, a))
+        c.save(); c.translate(self.x, self.y); c.scale(max(u, 0.01), max(u, 0.01))
+        draw_text(c, res, self.text, 0, self.r * 0.52, self.r * 1.45, "cond", self.trgb, a, 0.0, "center")
+        c.restore()
+
+
+class Panel(Item):
+    """A white card lying on the snow: rounded, navy outline, a soft blue shadow; drops in like a sign.
+    Panel(x, y, w, h, t_in, edge=None (an orange stripe on the left: rgb), outline=INK, fill=WHITE) (x, y) = centre."""
+    z = 15
+
+    def __init__(self, x, y, w, h, t_in, edge=None, outline=INK, fill=WHITE, width=8, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.edge, self.outline, self.fill, self.wd = x, y, w, h, edge, outline, fill, width
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2 - 300, self.y - self.h / 2 - 300, self.x + self.w / 2 + 300, self.y + self.h / 2 + 300)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.4, {})] if (self.sfx and self.t_in > 0) else []
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in, 0.4)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.scale(s, s)
+        rad = min(W, H) * 0.06
+        off = 18 + 60 * lift
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-W / 2 + off * 0.6, -H / 2 + off, W, H), rad, rad),
+                    paint(SNOW_DEEP, 0.4 * a, blur=26 + 50 * lift))
+        rr = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), rad, rad)
+        c.drawRRect(rr, paint(self.fill, a))
+        if self.edge:
+            c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True)
+            c.drawRect(skia.Rect.MakeLTRB(-W / 2, -H / 2, -W / 2 + max(24, W * 0.018), H / 2), paint(self.edge, a))
+            c.restore()
+        c.drawRRect(rr, paint(self.outline, a, stroke=self.wd))
+        c.restore()
+
+
+class StepStrip(Item):
+    """A deposit strip that steps up once a period (a raise every year): x0..x1 split into len(heights) equal steps,
+    bottom at `base`, step i is heights[i] tall; white with a navy outline and thin dividers; grows left -> right.
+    StepStrip(x0, x1, base, heights, t_in, dur=1.2)"""
+    z = 22
+
+    def __init__(self, x0, x1, base, heights, t_in, dur=1.2, width=8, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.base, self.hs, self.dur, self.wd = x0, x1, base, list(heights), dur, width
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 250, self.base - max(self.hs) - 250, self.x1 + 250, self.base + 250)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.35, {})] if self.sfx else []
+
+    def _path(self):
+        n = len(self.hs); w = (self.x1 - self.x0) / n
+        p = skia.Path(); p.moveTo(self.x0, self.base)
+        for i, h in enumerate(self.hs):
+            p.lineTo(self.x0 + i * w, self.base - h); p.lineTo(self.x0 + (i + 1) * w, self.base - h)
+        p.lineTo(self.x1, self.base); p.close()
+        return p
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        xe = self.x0 + (self.x1 - self.x0) * u
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(self.x0 - 40, self.base - max(self.hs) - 40, xe, self.base + 60))
+        path = self._path()
+        sh = skia.Path(path); sh.offset(10, 16)
+        c.drawPath(sh, paint(SNOW_DEEP, 0.35 * a, blur=14))
+        c.drawPath(path, paint(WHITE, a))
+        n = len(self.hs); w = (self.x1 - self.x0) / n
+        for i in range(1, n):
+            x = self.x0 + i * w
+            c.drawLine(x, self.base, x, self.base - min(self.hs[i - 1], self.hs[i]), paint(INK, 0.22 * a, stroke=max(3.0, self.wd * 0.4)))
+        c.drawPath(path, paint(INK, a, stroke=self.wd))
+        c.restore()
+
+
+class Lock(Item):
+    """A small padlock (a setting kept fixed). Lock(x, y, s, t_in, rgb=INK): (x, y) = centre of its body, s = body width."""
+    z = 72
+
+    def __init__(self, x, y, s, t_in, rgb=INK, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.rgb = x, y, s, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.s - 100, self.y - self.s * 1.6, self.x + self.s + 100, self.y + self.s + 100)
+
+    def draw(self, c, res, t):
+        u = ease_out_back(ramp(t, self.t_in, 0.35), 1.6); a = ramp(t, self.t_in, 0.1) * self.fade(t)
+        if a <= 0:
+            return
+        s = self.s
+        c.save(); c.translate(self.x, self.y); c.scale(max(u, 0.01), max(u, 0.01))
+        bw, bh = s, s * 0.78
+        sk = skia.Path(); sk.addArc(skia.Rect.MakeLTRB(-s * 0.3, -bh / 2 - s * 0.52, s * 0.3, -bh / 2 + s * 0.08), 180, 180)
+        sk.moveTo(-s * 0.3, -bh / 2 - s * 0.22); sk.lineTo(-s * 0.3, -bh / 2 + 4)
+        sk.moveTo(s * 0.3, -bh / 2 - s * 0.22); sk.lineTo(s * 0.3, -bh / 2 + 4)
+        c.drawPath(sk, paint(self.rgb, a, stroke=s * 0.13))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-bw / 2, -bh / 2, bw, bh), s * 0.1, s * 0.1), paint(self.rgb, a))
+        c.drawCircle(0, -bh * 0.08, s * 0.1, paint(WHITE, a))
+        c.drawRect(skia.Rect.MakeLTRB(-s * 0.04, -bh * 0.08, s * 0.04, bh * 0.22), paint(WHITE, a))
+        c.restore()
+
+
+class Slider(Item):
+    """The rate control: a rolled groove from x0 to x1 at y (as the hill's track, small), ticks [(x, label)] under it
+    and a snowball knob that rolls along it: keys = [(t, x)] (eased between keys); the knob grows from r0 at x0 to r1
+    at x1 (a better rate gathers more). The tick label under the knob turns orange.
+    Slider(x0, x1, y, ticks, keys, t_in, r0=60, r1=110, size=120)"""
+    z = 40
+
+    def __init__(self, x0, x1, y, ticks, keys, t_in, r0=60.0, r1=110.0, size=120, groove=150, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.ticks, self.keys = x0, x1, y, list(ticks), sorted(keys)
+        self.r0, self.r1, self.size, self.gw = r0, r1, size, groove
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 400, self.y - self.r1 * 2 - 200, self.x1 + 400, self.y + self.size * 2 + 200)
+
+    def cues(self):
+        return [("slide", t0, 0.3, {}) for (t0, a_), (t1, b_) in zip(self.keys, self.keys[1:]) if abs(b_ - a_) > 1] if self.sfx else []
+
+    def knob_x(self, t):
+        k = self.keys
+        if t <= k[0][0]:
+            return k[0][1]
+        for (t0, a_), (t1, b_) in zip(k, k[1:]):
+            if t <= t1:
+                return a_ + (b_ - a_) * ease_in_out((t - t0) / max(1e-6, t1 - t0))
+        return k[-1][1]
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, 0.5)); a = ramp(t, self.t_in, 0.2) * self.fade(t)
+        if a <= 0:
+            return
+        k = max(res.screen_scale, 1e-4)
+        xe = self.x0 + (self.x1 - self.x0) * u
+        g = self.gw
+        rect = skia.Rect.MakeLTRB(self.x0 - g / 2, self.y - g / 2, xe + g / 2, self.y + g / 2)
+        rr = skia.RRect.MakeRectXY(rect, g / 2, g / 2)
+        c.drawRRect(rr, paint(TRACK, 0.95 * a))
+        c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True)
+        c.drawLine(self.x0 - g, self.y - g / 2, xe + g, self.y - g / 2, paint(SNOW_SH, 0.55 * a, stroke=g * 0.35, blur=g * 0.12))
+        c.restore()
+        c.drawRRect(rr, paint(TRACK_LIP, 0.9 * a, stroke=max(6.0, 1.6 / k)))
+        kx = self.knob_x(t)
+        for x, lab in self.ticks:
+            if x > xe + 1:
+                continue
+            c.drawLine(x, self.y + g / 2 + 20, x, self.y + g / 2 + 20 + self.size * 0.35, paint(INK, a, stroke=10))
+            on = abs(kx - x) < 40 and t >= self.keys[0][0]
+            draw_text(c, res, lab, x, self.y + g / 2 + 20 + self.size * 1.35, self.size, "cond", ORANGE if on else INK, a, 0.04, "center")
+        f = clamp((kx - self.x0) / max(1.0, self.x1 - self.x0))
+        r = self.r0 + (self.r1 - self.r0) * f
+        draw_ball(c, kx, self.y - r * 0.15, r, kx / max(r, 1.0), a, 1.0, 0.0)
+
+
+class Warn(Item):
+    """A warning triangle: orange, rounded corners, a white "!"; drops in. Warn(x, y, s, t_in): (x, y) = centre, s = side."""
+    z = 60
+
+    def __init__(self, x, y, s, t_in, rgb=ORANGE, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.rgb = x, y, s, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.s, self.y - self.s, self.x + self.s, self.y + self.s)
+
+    def cues(self):
+        return [("impact", self.t_in + 0.05, 0.3, {})] if (self.sfx and self.t_in > 0) else []
+
+    def draw(self, c, res, t):
+        sc, a, lift = drop_anim(t, self.t_in, 0.45)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        s = self.s; h = s * math.sqrt(3) / 2
+        c.save(); c.translate(self.x, self.y); c.scale(sc, sc)
+        p = skia.Path(); p.moveTo(0, -h * 0.62); p.lineTo(s / 2, h * 0.38); p.lineTo(-s / 2, h * 0.38); p.close()
+        sh = skia.Path(p); sh.offset(20 + 50 * lift, 28 + 70 * lift)
+        rp = paint(SNOW_DEEP, 0.45 * a, blur=30 + 60 * lift); rp.setPathEffect(skia.CornerPathEffect.Make(s * 0.08))
+        c.drawPath(sh, rp)
+        fp = paint(self.rgb, a); fp.setPathEffect(skia.CornerPathEffect.Make(s * 0.08))
+        c.drawPath(p, fp)
+        draw_text(c, res, "!", 0, h * 0.30, s * 0.55, "cond", (255, 255, 255), a, 0.0, "center")
+        c.restore()

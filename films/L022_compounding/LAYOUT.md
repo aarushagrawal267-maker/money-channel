@@ -34,7 +34,9 @@ re-derive them. Line times: `beats.md` / `ctx.L(i)`; the chapter table with time
   MELT (dashed ice outline / ice hatching), which keeps the one accent.
 - **Trail signs** (`items.Sign`): navy panels lying on the snow with white type and an orange number disc (or an
   orange edge stripe). They mark the zones at the ends of every band (see below) and can be used small inside
-  stations (ch1 D's four levers).
+  stations (ch1 D's four levers). **The disc is the LEVER number** (ch1 D: 1 AMOUNT, 2 RATE, 3 TIME, 4 LEAKS), never
+  the chapter number: chapter 2's sign carries 1, chapter 3's 2, chapter 4's 3, chapter 5's 4; chapters 1 and 6 are not
+  a lever and carry the orange edge stripe instead (`scene.LEVER`, `ctx.LEVER`; stage 2 fix).
 - **Type**: `cond` = Bebas Neue (CAPS ONLY; no "→", no "✓": use `Arrow` items; "÷ × ≈ − – · …" are there),
   `serif` = Liberation Serif (`fonts/serif.ttf`, OFL) if a document slip is ever needed. `items.Words` sets one line
   in several colours ("WHY 2.4× THE MONEY?" with 2.4× orange).
@@ -66,12 +68,12 @@ re-derive them. Line times: `beats.md` / `ctx.L(i)`; the chapter table with time
 
 | Ch | Read | Sign where it starts (number, kicker, title) | Lines | Band y | Payoff sign where it ends (facts.PAYOFF) |
 |---|---|---|---|---|---|
-| 1 | R -> L | 1 · WHAT COMPOUNDING IS · THE SNOWBALL (right) | 1-18 | 0 | INTEREST ON INTEREST · $76K VS $31K (left) |
-| 2 | L -> R | 2 · LEVER 1 · THE AMOUNT (left) | 19-28 | 3000 | THE AMOUNT · 2× IN = 2× OUT (right) |
-| 3 | R -> L | 3 · LEVER 2 · THE RATE (right) | 29-39 | 6000 | THE RATE · +2 POINTS = +$160K (left) |
-| 4 | L -> R | 4 · LEVER 3 · TIME (left) | 40-52 | 9000 | TIME · 10 YEARS LATE = −$391K (right) |
-| 5 | R -> L | 5 · LEVER 4 · THE LEAKS (right) | 53-66 | 12000 | THE LEAKS · 1% FEE = −$58K (left) |
-| 6 | L -> R | 6 · THE TEST · WHICH LEVER WINS? (left) | 67-78 | 15000 | WHICH LEVER WINS · TIME (right) |
+| 1 | R -> L | (stripe) · WHAT COMPOUNDING IS · THE SNOWBALL (right) | 1-18 | 0 | INTEREST ON INTEREST · $76K VS $31K (left) |
+| 2 | L -> R | disc 1 · LEVER 1 OF 4 · THE AMOUNT (left) | 19-28 | 3000 | THE AMOUNT · 2× IN = 2× OUT (right) |
+| 3 | R -> L | disc 2 · LEVER 2 OF 4 · THE RATE (right) | 29-39 | 6000 | THE RATE · +2 POINTS = +$160K (left) |
+| 4 | L -> R | disc 3 · LEVER 3 OF 4 · TIME (left) | 40-52 | 9000 | TIME · 10 YEARS LATE = −$391K (right) |
+| 5 | R -> L | disc 4 · LEVER 4 OF 4 · THE LEAKS (right) | 53-66 | 12000 | THE LEAKS · 1% FEE = −$58K (left) |
+| 6 | L -> R | (stripe) · THE TEST · WHICH LEVER WINS? (left) | 67-78 | 15000 | WHICH LEVER WINS · TIME (right) |
 | Finale | | the whole hill | 79-80 | | |
 
 ```
@@ -91,11 +93,11 @@ re-derive them. Line times: `beats.md` / `ctx.L(i)`; the chapter table with time
 
 Inside a band the camera tracks sideways from station to station (pitch 4600, a short whip of about 0.9 s). Between
 chapters `scene.py` owns the camera (the TURN, in the 2.0 s pause after every chapter's last line):
-`E(last) + 0.1` the payoff sign plants (drop + thump); `E + 0.5 .. E + 0.85` the camera holds it at zoom 0.62-0.635
+`E(last) + 0.1` the payoff sign plants (drop + thump); `E + 0.5 .. E + 0.80` the camera holds it at zoom 0.62-0.635
 (the sign at 45 % of the height, the track and the rolling ball at the top of the frame, the aim leaning 330-360 px
-toward the bend so the last station stays out of frame); then the camera whips round the bend with the ball (a key at
-the bend's outer side, zoom 0.40); `L(next) - 0.55 .. L(next) - 0.05` it holds the next chapter's number + title
-sign (zoom 0.56-0.575). The chapter's first key then lands on its station A at `L(first) + 0.45 .. 0.55`. Chapter
+toward the bend so the last station stays out of frame); then the camera swoops round the bend with the ball (a key at
+the bend's outer side, zoom 0.40; 0.75 s since stage 2, was 0.6 s and read as a jolt); `L(next) - 0.45 .. L(next) -
+0.02` it holds the next chapter's lever disc + title sign (zoom 0.56-0.575). The chapter's first key then lands on its station A at `L(first) + 0.45 .. 0.55`. Chapter
 keys stay inside `[L(first) - 0.3, E(last) + 0.4]`; the last key at `E(last) + 0.1`. Every chapter should END with
 something pointing toward its finish zone (an orange `Arrow` out of station F, as ch1 F does: LEFT for 1, 3, 5, RIGHT
 for 2, 4): the turn picks it up.
@@ -112,21 +114,25 @@ facts land with `ctx.Land` (never a rolling number). Bars on ONE scale within a 
   RATE / TIME / LEAKS + the orange "?" tag (which one is the most underestimated: answered in ch4 A); E 10-14 $10,000
   at 7 %, year 1 $700, year 2 $749 = $700 + the $49 sliver (ringed), arrow "interest on interest"; F 15-18 thirty
   columns, +$4,980 in year 30, SIMPLE $31,000 (dashed line), COMPOUND $76,123, an orange arrow out LEFT.
-- **Ch 2 LEVER 1: THE AMOUNT** (band 2, L -> R). A k0 19: the four levers as the one-line idea AMOUNT × (1 + RATE) ^
-  TIME, RATE = WHAT IS LEFT AFTER FEES, TAXES AND INFLATION (old spec's formula), each part lit on its word (the four
-  small signs of ch1 D can return). B k1 20-21: LEVER 1; P01 (a coin into an orange piggy bank: a little every month)
-  and twelve month blocks; the base-case card $300 / MONTH · 30 YEARS · 7% (ASSUMED). C k2 22-24: the pile: 108 white
-  blocks (YOU PUT IN $108,000) on "one hundred and eight", 243 orange on top on "three hundred and fifty": $351K;
-  69% GROWTH / 31% YOURS bracketed (`F.growth_share`; spoken "about seventy percent"). D k3 25-26: a straight ruled
-  line through three columns on one scale: $100 -> $117K, $300 -> $351K, $500 -> $585K; 2× IN = 2× OUT. E k4 27: two
-  bars SAME $300: $351K vs RAISED 3% A YEAR: $481K (deposits then $171K, `F.stepup_in`). F k5 28: a small snowball with
-  blocks rolling into it: START WITH WHAT YOU CAN; an orange arrow out RIGHT.
-- **Ch 3 LEVER 2: THE RATE** (band 3, R -> L). A 29: LEVER 2; four dashed columns wait (3% 5% 7% 9%). B 30-32: the
-  columns land $174K, $245K, $351K, $511K on their words; the 7 -> 9 gap hatched orange: +$160K, +46%. C 33-34: a calm
-  line vs a jagged line (ILLUSTRATION); P03 (the NYSE facade) + 2008: S&P 500 −36.55% (TOTAL RETURN, DIVIDENDS
-  INCLUDED · `F.SRC_SP`) as a bar dropping. D 35-36: $10,000 -> +50% -> $15,000 -> −50% -> $7,500 (steps; the lost
-  $2,500 melts to a dashed outline), AVERAGE: 0%. E 37-38: three warning cards land (GUARANTEED · ACT NOW · NEVER
-  DOWN), orange. F 39: two signs POWERFUL / A TRAP; an orange arrow out LEFT.
+- **Ch 2 LEVER 1: THE AMOUNT (built in stage 2, see `chapters/ch02.py`)**: A 19 THE WHOLE IDEA IN ONE LINE: FINAL
+  BALANCE ≈ AMOUNT × (1 + RATE − LEAKS)^TIME waits in ice, each lever lights on its word with its number disc 1-4 under
+  it, LEAKS = FEES, TAXES AND INFLATION; B 20-21 small sign 1 · THE AMOUNT, P01 + tag EVERY MONTH, THE BASE CASE card
+  $300 A MONTH / 30 YEARS / 7% A YEAR ASSUMED; C 22-24 the pile 27 x 13 blocks (skeleton waits): 108 white ($108,000
+  YOUR MONEY IN), 243 orange ($351K AFTER 30 YEARS), 69% GROWTH, · 31%; D 25-26 monthly amount vs value after 30 years:
+  an orange straight line from zero through the column tops, $300 $351K, 2× IN / 2× OUT with the $600 column ($702K),
+  $100 $117K, $500 $585K; E 27 two deposit strips over 30 years: SAME $300 (flat, -> $351K from $108K in) vs RAISED 3%
+  A YEAR (steps up yearly, -> $481K from $171K in); F 28 LEVER 1 IN SHORT: START WITH WHAT YOU CAN, a snowball rolls
+  along a groove gathering little piles of white blocks (grows as it goes), orange arrow out RIGHT.
+- **Ch 3 LEVER 2: THE RATE (built in stage 2, see `chapters/ch03.py`)**: A 29 small sign 2 · THE RATE; FIXED: padlocks
+  + $300 A MONTH, 30 YEARS; THE RATE as a groove with ticks 3% 5% 7% 9% and a snowball knob that rolls 3% -> 9% on
+  "change only the rate"; B 30-32 four columns of blocks (18 a row), the same 108 white at each foot (SAME $108K IN),
+  growth pops per word: $174K $245K $351K $511K; +2 POINTS, the 160 blocks above the 7% line turn deep orange: +$160K,
+  +46% VS 7%; C 33-34 (right half first, close-up) STEADIER vs BUMPIER made-up paths (ILLUSTRATION, NOT REAL DATA), A BIG
+  DROP ringed on "swings"; pull back: P03 NYSE, 2008, S&P 500, a bar whose right 36.55% melts: −36.55% (source lines);
+  D 35-36 +50%, THEN −50%: $10,000 -> $15,000 -> $7,500 (the lost part a dashed ice outline), AVERAGE RETURN (+50% −
+  50%) ÷ 2 = 0%, a dashed line at $10,000; E 37-38 THIN ICE: an orange warning triangle, HIGH RETURNS, NO RISK?, three
+  warning cards GUARANTEED / ACT NOW / NEVER DOWN, stamp SCAM SIGNS; F 39 LEVER 2 IN SHORT: two signs A BETTER RATE · +2
+  POINTS (stamp POWERFUL) and AN UNREAL RATE · HIGH RETURNS, NO RISK (stamp A TRAP), orange arrow out LEFT.
 - **Ch 4 LEVER 3: TIME** (band 4, L -> R). A 40: LEVER 3; the orange "?" tag of ch1 D lands on TIME (the payoff of the
   tease). B 41-43: 72 ÷ RATE = YEARS TO DOUBLE; three rows of doubling marks on one 40-year ruler: 3%: 24 YEARS, 7%:
   ~10, 9%: 8 (`F.DOUBLE_72`). C 44-46: $10,000 once at 25 -> $20K / $39K / $76K / $150K at 35 / 45 / 55 / 65 (snowballs

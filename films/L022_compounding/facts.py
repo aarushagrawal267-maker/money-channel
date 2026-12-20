@@ -212,6 +212,31 @@ assert [v for _, v in LEVER_TEST] == sorted(v for _, v in LEVER_TEST)           
 EXTRA_IN = {"time": P * 12 * 40 - base_in, "amount": 2 * P * 12 * YEARS - base_in}  # $36,000 vs $108,000 more put in
 assert EXTRA_IN == {"time": 36_000, "amount": 108_000}
 
+# ---------------------------------------------------------------- stage 2 (chapters 2-3): rounded and block forms of the figures above
+BASE_GROWTH_BLOCKS = BASE_BLOCKS - BASE_IN_BLOCKS                                     # ch2 C: the orange part of the 351 pile
+assert BASE_GROWTH_BLOCKS == 243 and K(base - base_in) == "$243K"
+assert round((1 - growth_share) * 100) == 31                                          # your own money: 31% ("the smaller slice")
+assert K(base_in) == "$108K" and K(stepup_in) == "$171K"                              # ch2 E: put in, flat vs raised 3% a year
+AMOUNTS = {100: f100, 300: base, 500: f500, 600: dbl_amt}                             # ch2 D: monthly amount -> value after 30 years
+assert all(abs(v / m - base / P) < 1e-6 for m, v in AMOUNTS.items())                 # one straight line through zero
+assert abs(dbl_amt - 2 * base) < 1e-6 and K(2 * base) == "$702K"                     # 2x in = 2x out
+RAISE_STEPS = [1.03 ** y for y in range(YEARS)]                                       # ch2 E: the monthly amount by year (x $300)
+assert abs(sum(P * 12 * k for k in RAISE_STEPS) - stepup_in) < 1e-6
+RATES = [(3, f3), (5, f5), (7, f7), (9, f9)]                                          # ch3 B: $300 a month for 30 years
+RATE_BLOCKS = [round(v / BLOCK) for _, v in RATES]
+assert RATE_BLOCKS == [174, 245, 351, 511] and RATE_BLOCKS[3] - RATE_BLOCKS[2] == 160 == round((f9 - f7) / BLOCK)
+assert all(v > base_in for _, v in RATES)                                             # every column holds the same 108 white blocks
+SP_2008 = f"−{abs(SP500_2008) * 100:.2f}%"                                            # ch3 C (sourced: SRC_SP)
+assert SP_2008 == "−36.55%" and abs(SP500_2008) > 1 / 3                              # "over a third"
+SWING = 50                                                                            # ch3 D: rise 50%, then fall 50%
+assert up == L0 * (1 + SWING / 100) and down == up * (1 - SWING / 100) and (SWING - SWING) / 2 == 0   # average 0%
+UPDOWN = [(L0, "START"), (up, f"+{SWING}%"), (down, f"THEN −{SWING}%")]               # $10,000 -> $15,000 -> $7,500
+assert (up - L0, up - down) == (5_000, 7_500) and down < L0
+RAISE = 0.03                                                                          # ch2 E: the amount raised 3% a year
+assert abs(fv(P, R, YEARS, step=RAISE) - stepup) < 1e-6 and all(abs(k - (1 + RAISE) ** y) < 1e-12 for y, k in enumerate(RAISE_STEPS))
+POINTS = RATES[3][0] - RATES[2][0]                                                    # ch3: 7% -> 9% = 2 points
+assert POINTS == 2 and RATES[2][1] == f7 and RATES[3][1] == f9
+
 # The payoff of each chapter, written on the trail sign at the bend where the chapter ends (scene.py; the finale reads
 # them top to bottom). Strings only from the figures above.
 PAYOFF = {
@@ -232,6 +257,8 @@ SRC_SP = "DAMODARAN, NYU STERN · S&P 500 TOTAL RETURN, 2008, DIVIDENDS INCLUDED
 EXAMPLE = "AN EXAMPLE"
 INFL_NOTE = "ASSUMED 3% INFLATION A YEAR"
 UNIT = "ONE BLOCK = $1,000"
+RATES_NOTE = "ASSUMED RATES · EXAMPLES, NOT PROMISES"                                 # ch3 B (several assumed rates)
+ILLUSTRATION = "ILLUSTRATION, NOT REAL DATA"                                          # ch3 C (made-up lines)
 
 
 if __name__ == "__main__":

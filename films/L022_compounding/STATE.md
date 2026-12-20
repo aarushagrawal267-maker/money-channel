@@ -2,10 +2,11 @@
 
 Long cinematic film, 1920x1080, **6:31.1 (391.08 s)**, 80 lines, 1,232 spoken words, 6 takes. "Compound Interest
 Explained: Same $96K, 2.4x the Money". Airs Friday 25 Dec 2026, 23:30 IST. Remake of `L002_compounding` (owner order:
-no new research; only the old spec's facts). Built in stages by several agents (stage 1: 20 Dec 2026).
-**STATE: STAGE 1 DONE.** Facts, script, voice (FINAL, frozen), metadata, photos, layout, scaffolding and chapter 1 are
-built and reviewed; chapters 2-6 and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed.
+no new research; only the old spec's facts). Built in stages by several agents (stages 1-2: 20 Dec 2026).
+**STATE: STAGE 2 DONE.** Facts, script, voice (FINAL, frozen), metadata, photos, layout, scaffolding and chapters 1-3
+are built and reviewed (chapter 1 with the stage-2 fixes); chapters 4-6 and the finale are placeholders (the film builds
+and probes end to end). Nothing is uploaded, scheduled, committed or pushed. Stage 3 = chapters 4 and 5: read "Done
+(stage 2)" and "What stage 3 must know" first.
 
 Models for structure and quality: `films/L021_apple_1997/` (finished; the closest model: same stage plan, same ctx
 pattern) and `films/L020_index_funds/`. This film must NOT look like them (night / charcoal / blueprint / paper): it
@@ -74,7 +75,7 @@ it, navy ink, ONE orange accent (orange = growth: money made by money)**. Second
   65; two piles of blocks (20 a row, cell 36): SAM 203 blocks ($203K), MAYA 494 ($494K, orange), the same 96 white
   at the foot of each, all on screen at t = 0 (`appear=0`, `t_in -1`). "same": orange rules up the side of both white
   bases with 96; "two hundred": $203K underlined; "half": $494K underlined in orange. The camera is nearly still.
-- B k1 (18400), lines 4-5: TWO PLANS · DEPOSITS AT EACH MONTH-END; an age ruler 25 ... 65; dashed skeletons of both
+- B k1 (18400), lines 4-5: TWO PLANS · AN EXAMPLE (stage 2); an age ruler 25 ... 65; dashed skeletons of both
   strips wait from line 4; MAYA $200 / MONTH · 40 YEARS: a white strip with year dividers grows on "two hundred" (1.4
   s); SAM: WAITS 20 YEARS (dashed) on "waits", a strip twice as tall from 45 on "four hundred"; = $96,000 in both on
   "catch" (the same area, asserted).
@@ -100,7 +101,7 @@ it, navy ink, ONE orange accent (orange = growth: money made by money)**. Second
   (orange) + a ring on the column top on "seventy"; an orange arrow out LEFT on "to grow". Last key `E(18) + 0.1`.
 - Then scene.py's turn (71.87-73.72 s): the payoff sign INTEREST ON INTEREST · $76K VS $31K plants at the left zone
   (72.3 s readable), the ball rolls in along the top of the frame, the camera follows it round the left bend, the sign
-  2 · LEVER 1 · THE AMOUNT holds 73.2-73.7 s.
+  (disc 1) LEVER 1 OF 4 · THE AMOUNT holds 73.3-73.75 s (stage 2 timing).
 - Checked: `out/contact_ch01.jpg` (frame 0, a still per line, 19 in-between moments and the turn; final code),
   `out/strips_ch01.jpg` (A->B, B->C, C->D, D->E into the close-up, E's pull-back, E->F, the turn into chapter 2; 8
   frames each; made before the last fix in C, Maya's line now completes and $494K lands just before 2.4×), the 720p
@@ -114,13 +115,135 @@ it, navy ink, ONE orange accent (orange = growth: money made by money)**. Second
   ORIGINAL $10,000 ONLY replaced PAID ON THE FIRST $10,000 ONLY). Facts land with `Land` (no roll) or as `?`
   skeletons until their word.
 
+## Done (stage 2, 20 Dec 2026)
+
+### Chapter-1 fixes (from the review of stage 1)
+1. **Lever number on the chapter signs.** The chapter-2 sign showed a big "2" next to LEVER 1 · THE AMOUNT, while ch1 D's
+   four-numbers panel numbers the levers 1 AMOUNT, 2 RATE, 3 TIME, 4 LEAKS. `scene.py` now has `LEVER = {2: 1, 3: 2, 4:
+   3, 5: 4}` (`ctx.LEVER`): the disc on a chapter's sign is its LEVER number; chapters 1 and 6 (not a lever) carry the
+   orange edge stripe instead of a disc. Kickers are now LEVER 1 OF 4 ... LEVER 4 OF 4 (`TITLES`).
+2. **B (~15.7 s)**: the header is now TWO PLANS · AN EXAMPLE (it repeated the note) and sits 134 px clear of the MAYA
+   row (strips moved down: Maya by - 350 .. - 190, Sam by + 30 .. + 350, the ruler at by + 470); the note
+   DEPOSITS AT EACH MONTH-END · NO FEES, NO TAXES is on from line 4, so the group spans 8 %-70 % of the frame from the
+   first frame of B (it used to arrive half empty).
+3. **E (~43-51 s)**: the pulled-back keys now aim at ey - 60 .. ey - 40 (were ey .. ey + 25): YOU INVEST ONCE sits at
+   about 11 % from the top (was 6-7 %) and the group is centred in the safe box. (The "cut" heading in the stage-1 sheet
+   was the probe tile's black label box.)
+4. **The bends**: the turn's bend now takes 0.75 s (was 0.6 s, a jolt): payoff hold `E + 0.50 .. E + 0.80`, the next
+   sign's hold `L(next) - 0.45 .. L(next) - 0.02`; the ball's timetable in scene.py moved with it (`t1 + 0.80`,
+   `t0 - 0.45`). The assert in the turn loop was updated. Strips of all three turns built so far look like a swoop,
+   with both signs in one frame mid-bend.
+5. **$511K / 69 % vs the voice**: kept. The voice says "about seventy percent" (line 24) and "about five hundred and
+   ten thousand" (line 68: chapter 6); chapter 3's line 31 says "over half a million" ($511K is over). Chapter 2 shows
+   69 % (+ 31 %) on "seventy"; stage 4 may show $511K or `F.K(F.f9)` in ch6 the same way.
+Re-probed: `out/contact_ch01.jpg` (frame 0, a still per line, 19 extras incl. the turn into ch2, final code),
+`margin.py 0 75.5` and `rule4.py 0 75 1 18` find nothing; `out/draft_ch01.mp4` re-rendered (720p, 0-75.2 s).
+
+### What chapter 2 contains (`chapters/ch02.py`, band 2, y = 3000, read LEFT -> RIGHT; read its docstring)
+- A k0 (x = 0), line 19: THE WHOLE IDEA IN ONE LINE (the old video's equation, `items.LitWords`): FINAL BALANCE ≈
+  AMOUNT × (1 + RATE − LEAKS)^TIME waits in ICE from L - 0.6; each lever lights (ink, pop) on its word with its orange
+  disc under it (`items.Disc`): 1 AMOUNT on "how", 2 RATE on "rate", 3 TIME on "how long", 4 LEAKS on "leaks"; LEAKS =
+  FEES, TAXES AND INFLATION. (The old formula "Amount × (1 + Rate) ^ Time, where Rate is what's left after fees, taxes
+  and inflation", written with the leaks in the bracket so all four numbers light in one line.)
+- B k1 (4600), lines 20-21: small sign 1 · THE AMOUNT plants on "amount"; P01 (piggy bank) + a navy tag EVERY MONTH on
+  "every"; line 21: THE BASE CASE card (`items.Panel`): $300 / A MONTH, 30 / YEARS, 7% / A YEAR / ASSUMED (orange), each
+  "?" until its word; note DEPOSITS AT EACH MONTH-END · NO FEES, NO TAXES.
+- C k2 (9200), lines 22-24: the pile, 27 blocks a row (cell 54): 351 dashed skeleton blocks from L(22) - 0.4
+  (`Blocks(ghost_from=)`), 108 white (4 rows) on "one hundred and eight" + a navy bracket + $108,000 · YOUR MONEY IN;
+  243 orange (9 rows) on "three hundred and fifty": $351K · AFTER 30 YEARS; line 24: orange bracket + 69% GROWTH on
+  "seventy", "· 31%" after $108,000 on "Your own money". Note ONE BLOCK = $1,000 · WHITE: YOUR MONEY · ORANGE: GROWTH.
+- D k3 (13800), lines 25-26: MONTHLY AMOUNT · VALUE AFTER 30 YEARS; a $ ruler ($100 $300 $500 $600 A MONTH, 4 px per
+  $), columns on one scale ($702K = 850 px; white part = what goes in, 31 %, orange = growth): $300 ($351K) present,
+  dashed slots + $???K for $100 / $500 / $600; an orange straight line from zero through the tops on "straight"; 2× IN
+  ($600 = 2 × $300) on "double", the $600 column fills on the second "double": $702K, 2× OUT ($702K = 2 × $351K); line
+  26: $100 grows on "one hundred", $117K on "one hundred and"; $500 on "five hundred a", $585K on "five hundred and".
+  Value labels sit above-LEFT of each top (right-aligned at x + 30) so the rising line never crosses them.
+- E k4 (18400), line 27: WHAT GOES IN EACH MONTH, OVER 30 YEARS: SAME $300 A MONTH (a flat strip, 30 dividers) ->
+  $351K / FROM $108K IN; RAISED 3% A YEAR (`items.StepStrip`, one step a year, `F.RAISE_STEPS`; its dashed skeleton
+  waits) grows on "raise" -> $481K (orange, "?" until "four hundred") / FROM $171K IN; a YEAR 1 ... 30 ruler; note
+  `F.ASSUMED`.
+- F k5 (23000), line 28: LEVER 1 IN SHORT: START WITH WHAT YOU CAN on "start", RAISE IT WHEN YOUR INCOME RISES; a
+  snowball (`items.Run`, its own groove, r 130 -> 300) rolls right from "whatever" to "machine" and gathers four little
+  piles of white blocks (3 x 2) lying ahead of it (each vanishes as the ball reaches it); YOUR DEPOSITS · ONE BLOCK =
+  $1,000; an orange arrow out RIGHT on "machine". Last key `E(28) + 0.1`.
+- Then the turn: THE AMOUNT · 2× IN = 2× OUT (right zone), the bend, the sign disc 2 · LEVER 2 OF 4 · THE RATE.
+
+### What chapter 3 contains (`chapters/ch03.py`, band 3, y = 6000, read RIGHT -> LEFT; read its docstring)
+- A k0 (x = 23000), line 29: small sign 2 · THE RATE on "rate"; FIXED: a padlock (`items.Lock`) + $300 A MONTH on
+  "three hundred", a padlock + 30 YEARS on "thirty" ("?" before); THE RATE: a rolled groove (`items.Slider`) with ticks
+  3% 5% 7% 9% and a snowball knob that rolls 3% -> 9% and grows on "change only the rate" (the tick under it turns
+  orange); note ASSUMED RATES · EXAMPLES, NOT PROMISES (`F.RATES_NOTE`).
+- B k1 (18400), lines 30-32: $300 A MONTH · 30 YEARS · FOUR RATES; four columns of blocks, 18 a row (cell 24), the same
+  108 white at each foot from the start (dashed line across: SAME $108K IN), dashed slots + $???K; orange growth pops on
+  each figure's word: $174K ("one hundred"), $245K ("two hundred"), $351K ("three hundred"), $511K ("over", orange);
+  line 32: +2 POINTS and a dashed line at the 7% height on "seven"; the 160 blocks above it turn "hot" (deeper orange,
+  new `Blocks` kind) with an orange bracket: +$160K on "one hundred"; +46% VS 7% on "almost".
+- C k2 (13800), lines 33-34: line 33 is a CLOSE-UP on the right half (zoom 1.32-1.37, the left half empty): two
+  made-up paths (ILLUSTRATION, NOT REAL DATA), STEADIER · LOWER RETURN (navy, on arrival) and BUMPIER · HIGHER RETURN,
+  ON AVERAGE (orange, on "chase"), A BIG DROP ringed on "swings"; line 34 pulls back to the whole station, a `Veil`
+  sinks the right half (lifted at E(34) + 0.3): P03 (NYSE), 2008 on "two thousand", S&P 500 + TOTAL RETURN, DIVIDENDS
+  INCLUDED on "S and P"; a bar ITS VALUE THROUGH 2008 whose right 36.55 % melts (fades, dashed ice outline) on "lost":
+  −36.55% (`F.SP_2008`); SOURCE: DAMODARAN, NYU STERN / S&P 500 TOTAL RETURN, 2008, DIVIDENDS INCLUDED.
+- D k3 (9200), lines 35-36: +50%, THEN −50% · AN EXAMPLE; one scale ($15,000 = 840 px): START $10,000 (white); +50%:
+  white on "rise", the orange $5,000 on "fifty", $15,000; THEN −50%: the $15,000 column appears on "then" and melts to
+  $7,500 on "fall" (a dashed ice outline of the lost $7,500); AVERAGE RETURN (+50% − 50%) ÷ 2 = 0% on "zero"; a dashed
+  line at $10,000 on "ten thousand"; $7,500 (orange, inside its white part) on "seven thousand". Figures from `F.SWING`,
+  `F.UPDOWN`, `F.L0`, `F.up`, `F.down`.
+- E k4 (4600), lines 37-38: THIN ICE: an orange warning triangle (`items.Warn`) on "careful" (during the whip in),
+  THIN ICE on "promising", HIGH RETURNS, NO RISK? on "little"; three dashed card slots wait, then three warning cards
+  (`Panel` with an orange edge + a small triangle) on their words: GUARANTEED / BIG RETURNS, PROMISED; ACT NOW /
+  PRESSURE TO DECIDE TODAY; NEVER DOWN / RETURNS THAT NEVER GO DOWN; an orange stamp SCAM SIGNS on "classic".
+- F k5 (0), line 39: LEVER 2 IN SHORT; two dashed sign slots wait; A BETTER RATE · +2 POINTS on "better" + stamp
+  POWERFUL on "powerful"; AN UNREAL RATE · HIGH RETURNS, NO RISK on "too-good" + stamp A TRAP on "trap"; an orange
+  arrow out LEFT. Last key `E(39) + 0.1`. Then the turn: THE RATE · +2 POINTS = +$160K (left zone), the bend, the sign
+  disc 3 · LEVER 3 OF 4 · TIME.
+
+### Added in stage 2
+- `items.py` (docstring updated): `LitWords`, `Disc`, `Panel`, `StepStrip`, `Lock`, `Slider`, `Warn`; `Blocks` takes
+  `ghost_from=` (skeletons from any time) and the kind `"hot"`.
+- `facts.py` (below the verbatim block, all asserted): `BASE_GROWTH_BLOCKS` 243 / $243K, 31 %, $108K / $171K,
+  `AMOUNTS` {100, 300, 500, 600} (one straight line, $702K = 2 × $351K), `RAISE` / `RAISE_STEPS`, `RATES`,
+  `RATE_BLOCKS` [174, 245, 351, 511] (160 more at 9 %), `POINTS` 2, `SP_2008` "−36.55%", `SWING` 50 / `UPDOWN`; labels
+  `RATES_NOTE`, `ILLUSTRATION`. `python3 facts.py` passes.
+- `scene.py`: `LEVER` / `ctx.LEVER`, TITLES kickers LEVER n OF 4, the turn's timing (above). No geometry changed.
+- Checks: `out/contact_ch02.jpg` (a still per line + 13 extras), `out/contact_ch03.jpg` (a still per line + 19 extras),
+  strips of every move in both chapters incl. the turns in and out (scratch), 720p drafts `out/draft_ch02.mp4`
+  (71.6-119.0 s) and `out/draft_ch03.mp4` (116.6-178.3 s) with voice, frames pulled from them at the hit words.
+  `margin.py 73.8 176` finds nothing under 5 % (extended in scratch to LitWords / Panel / Warn / Slider / Stamp; the
+  closest are headers at 6-7 % and BUMPIER... at 5.3 % from the right in C's pulled-back, veiled view); `rule4.py`
+  finds only "S&P 500" (the index's name, spoken as "S and P five hundred": kept). Nothing readable under the 74 % line.
+
+### What stage 3 must know (chapters 4 and 5)
+- Copy the shape of ch02 / ch03 (one block per station, its keys at the end). First key `L(first) + 0.45 .. 0.5`, last
+  `E(last) + 0.1`; the turn now holds the previous payoff to `E + 0.80` and the next sign from `L - 0.45` to `L - 0.02`.
+- Each station's skeleton waits from its first line (dashed slots, `?` figures via `spin_from=`, `Blocks(ghost=True,
+  ghost_from=...)`): ch3 E arrived EMPTY in the first strips (fixed with dashed card slots + the triangle during the whip).
+- Ch 2 B and ch 3 A plant a small station sign (`Sign(..., num=lever, title=...)`, 1500-1600 x 420) on "Lever n: the ..."
+  so the spoken word gets its hit after the chapter sign was held in the pause. Do the same in ch4 A (disc 3, TIME: the
+  orange "?" tag of ch1 D should land on it: "the one people underestimate the most") and ch5 A (disc 4, THE LEAKS).
+- Label positions next to a rising line: above-left (ch2 D). A figure inside a white part reads well (ch3 D $7,500).
+- Close-ups (zoom 1.3+) work when the other half of the station is empty until the pull-back (ch3 C).
+- Old clusters stay bright; use `Veil(ctx.snow, ...)` with a `t_out` when an earlier half of a station competes (ch3 C).
+- `ctx.W` substring traps met here: "rate" in line 29 first matches "rate." (use nth=1 for the second), "how" in line 19
+  = "How much" (W(19, "how long") for the second), "one hundred and" in line 26 = the second "one hundred", "five
+  hundred a" / "five hundred and" tell line 26's two apart, "your" in line 24 = "Your own money".
+- Scratch tools updated: `rule4.py` handles `LitWords` runs, `margin.py` knows the new items.
+
+### Unsure / left for later
+- Ch2 F's deposit piles are small (3 x 2 blocks, cell 72) next to the big ball; they read as blocks at 1080p but are
+  the least striking picture of the chapter.
+- Ch3 B's white feet (cell 24) read as a pale grid more than as blocks; the dashed SAME $108K IN line carries the point.
+- `script.json` `hero` / `typed` of lines 19-39 still describe stage 1's plan (e.g. "twelve month blocks", "a scale");
+  they are not used by the build (beats.md unchanged). Update them with `make_beats.py` if a later stage wants the table
+  exact.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Read | Payoff sign planted after it | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 The snowball | `chapters/ch01.py` | 1-18 | 0.40 | 71.77 | 71.4 s | R -> L | INTEREST ON INTEREST · $76K VS $31K (left) | BUILT (stage 1) |
-| 2 Lever 1: the amount | `chapters/ch02.py` | 19-28 | 73.77 | 116.68 | 42.9 s | L -> R | THE AMOUNT · 2× IN = 2× OUT (right) | placeholder |
-| 3 Lever 2: the rate | `chapters/ch03.py` | 29-39 | 118.68 | 175.78 | 57.1 s | R -> L | THE RATE · +2 POINTS = +$160K (left) | placeholder |
+| 2 Lever 1: the amount | `chapters/ch02.py` | 19-28 | 73.77 | 116.68 | 42.9 s | L -> R | THE AMOUNT · 2× IN = 2× OUT (right) | BUILT (stage 2) |
+| 3 Lever 2: the rate | `chapters/ch03.py` | 29-39 | 118.68 | 175.78 | 57.1 s | R -> L | THE RATE · +2 POINTS = +$160K (left) | BUILT (stage 2) |
 | 4 Lever 3: time | `chapters/ch04.py` | 40-52 | 177.78 | 244.70 | 66.9 s | L -> R | TIME · 10 YEARS LATE = −$391K (right) | placeholder |
 | 5 Lever 4: the leaks | `chapters/ch05.py` | 53-66 | 246.70 | 316.81 | 70.1 s | R -> L | THE LEAKS · 1% FEE = −$58K (left) | placeholder |
 | 6 Which lever wins | `chapters/ch06.py` | 67-78 | 318.81 | 374.75 | 55.9 s | L -> R | WHICH LEVER WINS · TIME (right) | placeholder |
@@ -143,7 +266,8 @@ Copy the shape of `chapters/ch01.py` (one block per station, A ... F, each endin
 Rules:
 1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) - 0.3, E(last) + 0.4]`. Items may appear up
    to 0.8 s before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there.** Put a
-   chapter's LAST key at `E(last) + 0.1` and its FIRST key at `L(first) + 0.45 .. 0.55`. Chapter 6 ends ON its payoff
+   chapter's LAST key at `E(last) + 0.1` and its FIRST key at `L(first) + 0.45 .. 0.55` (the turn's last key is at
+   `L(first) - 0.02` since stage 2). Chapter 6 ends ON its payoff
    sign for the end screen (LAYOUT.md, "The composed final pull-back"); lines 79-80 belong to `finale.py`.
 2. **Own band only, first key on station k = 0, last key on station k = 5** (`ctx.st(n, 0)` ... `ctx.st(n, 5)` are in
    VISITING order: chapters 3 and 5 run RIGHT -> LEFT like chapter 1, 2 / 4 / 6 LEFT -> RIGHT). Stay inside
@@ -170,6 +294,7 @@ Rules:
 
 | Field | What |
 |---|---|
+| `ctx.LEVER` | chapter -> lever number (2: 1 ... 5: 4); the disc on its signs |
 | `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the spoken text: "seven" also matches "seventy"; use `nth` or a longer piece, e.g. `W(13, "ten thousand seven")`) |
 | `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once |
 | `ctx.st(ch, k)` | centre of station k (0..5) in VISITING order; `ctx.band_y(ch)`, `ctx.col_x(c)`, `ctx.rect(ch)`, `ctx.zone_x(ch, "start"/"finish")`, `ctx.DIR[ch]` (-1 = right -> left) |
@@ -186,7 +311,9 @@ Written for L022: `Snow` (the board; `base()` redraws plain snow), `SnowBand` (t
 cluster back into the snow: use it, not kit `Shade`), `Run` (track + ball), `Ball` / `draw_ball`, `Sign`, `Blocks`
 (the unit chart: kinds white / orange / melt, steps, ghost skeletons), `Columns`, `Curve`, `Ruler`, `Strip`, `Words`.
 Copied from L021 and recoloured: `Rule`, `Arrow`, `Block` (`dash=` slot), `Hatch` (orange; `rgb=ICE` for melt),
-`Shift`, `Bracket` (orange). Worth copying when needed: L021 `Grow` (the finale's re-set of the signs), `PriceTag`,
+`Shift`, `Bracket` (orange). Stage 2: `LitWords` (a line whose parts light on their words; superscripts; `run_x`),
+`Disc`, `Panel` (white card, optional orange edge), `StepStrip`, `Lock`, `Slider` (groove + snowball knob), `Warn`;
+`Blocks(ghost_from=, kind "hot")`. Worth copying when needed: L021 `Grow` (the finale's re-set of the signs), `PriceTag`,
 `Balance`, `Hourglass`, `CalendarPage`, `ListSlip`, `PlainCards`, `Heads`; L020 `PieCut`, `SliceBar`; L019 `Loop`.
 
 ### Coordinates and the safe box
@@ -245,8 +372,8 @@ T0 T1 first last`, `strips.py OUT t0:t1 ...`, `frames.py MP4 T0 OUT t,t,...`, `b
 
 ## Remaining checklist
 
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p
-      drafts; STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p
+      drafts; chapter-1 fixes (lever discs, B and E framing, slower bends); STATE.md updated.
 - [ ] Stage 3: chapters 4 and 5, the same.
 - [ ] Stage 4: chapter 6 (ending ON its payoff sign, P_END at 60 %), `chapters/finale.py` (zoom about P_END; re-set the
       signs bigger; the right 40 % calm for the last 16 s), continuity and sound passes (sound idea: the film's one

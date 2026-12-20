@@ -16,7 +16,7 @@ The board (world px; 4K px at zoom 1, a 16:9 frame at zoom z shows 3840/z x 2160
     [2:  ] (  <-  F  <-  E  <-  D  <-  C  <-  B  <-  A    ch 1, read RIGHT -> LEFT  )  [1 THE SNOWBALL ]
      \__________________________________________________________________________________________________
           (  A  ->  B  ->  C  ->  D  ->  E  ->  F    ch 2, read LEFT -> RIGHT  )                   [payoff 2]
-     [2 LEVER 1 ]                                                                                       |
+     [1 LEVER 1 ]                                                                                       |
      ___________________________________________________________________________________________________/
     ... six stretches; the track (a rolled groove) sits 1400 above each band's centre line and turns in a hairpin
     (radius 1500) at the end where the chapter finishes; the ball (and the track) grow all the way down.
@@ -56,8 +56,10 @@ SIGN_W, SIGN_H = 3400, 1300
 DIR = {1: -1, 2: 1, 3: -1, 4: 1, 5: -1, 6: 1}             # -1 = the chapter is read (and the ball rolls) right -> left
 LINES = {1: (1, 18), 2: (19, 28), 3: (29, 39), 4: (40, 52), 5: (53, 66), 6: (67, 78)}          # first, last line id
 FINALE = (79, 80)
-TITLES = {1: ("WHAT COMPOUNDING IS", "THE SNOWBALL"), 2: ("LEVER 1", "THE AMOUNT"), 3: ("LEVER 2", "THE RATE"),
-          4: ("LEVER 3", "TIME"), 5: ("LEVER 4", "THE LEAKS"), 6: ("THE TEST", "WHICH LEVER WINS?")}
+TITLES = {1: ("WHAT COMPOUNDING IS", "THE SNOWBALL"), 2: ("LEVER 1 OF 4", "THE AMOUNT"), 3: ("LEVER 2 OF 4", "THE RATE"),
+          4: ("LEVER 3 OF 4", "TIME"), 5: ("LEVER 4 OF 4", "THE LEAKS"), 6: ("THE TEST", "WHICH LEVER WINS?")}
+LEVER = {2: 1, 3: 2, 4: 3, 5: 4}  # the orange disc on a chapter's sign = its LEVER number (ch1 D: 1 AMOUNT, 2 RATE, 3 TIME,
+                                  # 4 LEAKS), not the chapter number; chapters 1 and 6 are not a lever: no disc
 X_START = XHR + 1100              # where the ball starts (top right)
 X_FINISH = XZR + 900              # where the ball stops (above chapter 6's payoff sign)
 Y_TITLE = TRACK_DY - 1900         # the hill's title (baseline)
@@ -130,7 +132,7 @@ def build_film(doc):
         film=film, doc=doc, T=T, L=L, E=E, W=W, S=S, F=F, cam=cam, frame=frame, fit=fit, st=st, band_y=band_y,
         col_x=col_x, zone_x=zone_x, rect=rect, head=head, note=note, Land=Land, t0=t0, t1=t1, add=film.add,
         INK=INK, MUTE=MUTE, ORANGE=ORANGE, ICE=ICE, SW=SW, SH=SH, PX=PX, BP=BP, NST=NST, SAFE=SAFE, XL=XL, XR=XR,
-        XZL=XZL, XZR=XZR, XHL=XHL, XHR=XHR, TRACK_DY=TRACK_DY, BEND_R=BEND_R, DIR=DIR, LINES=LINES, TITLES=TITLES,
+        XZL=XZL, XZR=XZR, XHL=XHL, XHR=XHR, TRACK_DY=TRACK_DY, BEND_R=BEND_R, DIR=DIR, LINES=LINES, TITLES=TITLES, LEVER=LEVER,
         FINALE=FINALE, BOARD=BOARD, P_END=P_END, snow=snow, t_final=E(LINES[6][1]) + 0.1,
         signs={}, payoffs={}, built=[], missing=[])
 
@@ -182,7 +184,7 @@ def build_film(doc):
             xh = XHR if DIR[ch] > 0 else XHL
             s_b0 = run.s_of_point(xh, yt)
             s_b1 = run.s_of_point(xh, yt + 2 * BEND_R)
-            keys += [(t1(ch) + 0.85, s_b0 - 150), (t0(ch + 1) - 0.55, s_b1 + 250)]
+            keys += [(t1(ch) + 0.80, s_b0 - 150), (t0(ch + 1) - 0.45, s_b1 + 250)]   # with the camera round the bend
             marks[ch] = dict(s_in=s_in, s_sign=s_sign, s_b0=s_b0, s_b1=s_b1)
         else:
             keys.append((t1(ch) + 1.2, run.s_of_point(X_FINISH, yt)))
@@ -195,7 +197,7 @@ def build_film(doc):
     for ch in range(1, 7):
         xz, yb = zone_x(ch, "start"), band_y(ch)
         kick, title = TITLES[ch]
-        ctx.signs[ch] = film.add(Sign(xz, yb, SIGN_W, SIGN_H, -5.0, num=ch, kicker=kick, title=title, sfx=False))
+        ctx.signs[ch] = film.add(Sign(xz, yb, SIGN_W, SIGN_H, -5.0, num=LEVER.get(ch), kicker=kick, title=title, sfx=False))
     # ... and the chapter's payoff where it ends (planted as the chapter's last line ends; facts.PAYOFF)
     for ch in range(1, 7):
         xz, yb = zone_x(ch, "finish"), band_y(ch)
@@ -228,16 +230,18 @@ def build_film(doc):
         xh = XHL if out < 0 else XHR
         film.cam(a_ + 0.50, xz + out * 330, yb + 80, 0.62, 0.3 * out)      # the payoff sign at 45 % of the height
         film.focus(a_ + 0.50, xz, yb, 3600, 0.12)
-        film.cam(a_ + 0.85, xz + out * 360, yb + 90, 0.635, 0.2 * out)
-        film.focus(a_ + 0.85, xz, yb, 3600, 0.12)
-        tm = 0.5 * (a_ + 0.85 + b_ - 0.55)                      # round the bend with the ball
+        # (stage 2: the bend takes 0.75 s instead of 0.6, so it reads as a swoop, not a jolt: the payoff hold ends at
+        # a + 0.80 and the next sign's hold starts at b - 0.45 and runs to b - 0.02)
+        film.cam(a_ + 0.80, xz + out * 360, yb + 90, 0.635, 0.2 * out)
+        film.focus(a_ + 0.80, xz, yb, 3600, 0.12)
+        tm = 0.5 * (a_ + 0.80 + b_ - 0.45)                      # round the bend with the ball
         film.cam(tm, xh + out * 500, (yb + yn) / 2 + 300, 0.40, 0.0)
         film.focus(tm, xh, (yb + yn) / 2, 6000, 0.06)
-        film.cam(b_ - 0.55, xz + out * 650, yn + 100, 0.56, -0.2 * out)    # the next chapter's sign, held half a second
-        film.focus(b_ - 0.55, xz, yn, 3600, 0.12)
-        film.cam(b_ - 0.05, xz + out * 680, yn + 110, 0.575, -0.3 * out)
-        film.focus(b_ - 0.05, xz, yn, 3600, 0.12)
-        assert ctx.payoffs[ch].t_in + 0.4 < a_ + 0.85 and b_ - 0.55 > tm + 0.12, (ch, a_, b_)
+        film.cam(b_ - 0.45, xz + out * 650, yn + 100, 0.56, -0.2 * out)    # the next chapter's sign, held about half a second
+        film.focus(b_ - 0.45, xz, yn, 3600, 0.12)
+        film.cam(b_ - 0.02, xz + out * 680, yn + 110, 0.575, -0.3 * out)
+        film.focus(b_ - 0.02, xz, yn, 3600, 0.12)
+        assert ctx.payoffs[ch].t_in + 0.4 < a_ + 0.80 and b_ - 0.45 > tm + 0.12, (ch, a_, b_)
 
     path = HERE / "chapters" / "finale.py"
     if path.exists():

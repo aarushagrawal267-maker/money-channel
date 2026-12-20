@@ -88,16 +88,16 @@ def build(film, doc, ctx):
 
     # ================================================================ B  the two plans: lines 4-5
     bx, by = ctx.st(1, 1)
-    head("TWO PLANS  ·  " + F.MONTHLY_NOTE.split(" · ")[0], bx - 1750, by - 620, L(4) - 0.4, align="left")
+    head("TWO PLANS  ·  " + F.EXAMPLE, bx - 1750, by - 620, L(4) - 0.4, align="left")
     a0, a1 = bx - 1600, bx + 1600                                   # age 25 .. 65 on one ruler
     px_y = (a1 - a0) / 40.0
     ax_ = lambda age: a0 + (age - 25) * px_y                        # noqa: E731
-    ry = by + 420
+    ry = by + 470
     add(Ruler(a0, a1, ry, L(4) - 0.4, ticks=[(ax_(a), f"AGE {a}" if a == 25 else str(a)) for a in (25, 35, 45, 55, 65)],
               minor=[ax_(a) for a in range(25, 66, 5)], size=100, dur=0.6))
-    hm = 170                                                        # Maya: $200 a month -> 170 tall; Sam twice as tall
-    m0, m1 = by - 470, by - 470 + hm
-    s1 = by + 300
+    hm = 160                                                        # Maya: $200 a month -> 160 tall; Sam twice as tall
+    m0, m1 = by - 350, by - 350 + hm                                # (clear of the header: MAYA's label 134 px under it)
+    s1 = by + 350
     s0 = s1 - 2 * hm
     assert abs((a1 - a0) * hm - (a1 - ax_(45)) * 2 * hm) < 1e-6     # the same area = the same $96,000
     t_maya, t_m200 = W(4, "Maya"), W(4, "two hundred")
@@ -117,7 +117,7 @@ def build(film, doc, ctx):
     t_eq = W(5, "catch") - 0.1
     add(Land((a0 + a1) / 2, m1 - 40, 120, F.maya_in, t_eq, fmt=lambda v: f"= ${v:,.0f}", z=72))
     add(Land((ax_(45) + a1) / 2, (s0 + s1) / 2 + 45, 120, F.sam_in, t_eq + 0.15, fmt=lambda v: f"= ${v:,.0f}", z=72))
-    note(f"{F.EXAMPLE}  ·  DEPOSITS AT EACH MONTH-END", bx, by + 760, t_eq + 0.3, max_w=3000)
+    note(F.MONTHLY_NOTE, bx, by + 760, L(4) - 0.2, max_w=3000)                   # from the start: the frame is never half empty
     frame(L(4) + 0.45, bx + 20, by, SW, SH, rot=0.2, strength=0.2, light=(bx, m0), radius=2600)
     frame(t_m200 + 0.5, bx + 0, by, SW, SH, zoom=Z * 1.02, rot=0.1, strength=0.2, light=(bx, m0 + 100), radius=2700)
     frame(L(5) + 0.4, bx - 20, by + 10, SW, SH, zoom=Z * 1.03, rot=-0.05, strength=0.2, light=(bx, s0 + 100), radius=2700)
@@ -230,11 +230,12 @@ def build(film, doc, ctx):
     cam(L(10) + 0.45, lx + 230, ey - 210, 1.22, 0.2, radius=1500, strength=0.18, light=(lx, ey - 250))   # close: the left half
     cam(t_7 + 0.4, lx + 250, ey - 190, 1.25, 0.1, radius=1500, strength=0.18, light=(lx, ey - 100))
     cam(E(11) - 0.1, lx + 260, ey - 180, 1.27, 0.0, radius=1500, strength=0.18, light=(lx, ey))
-    frame(L(12) + 0.4, ex - 20, ey, SW, SH, zoom=Z * 1.02, rot=0.0, strength=0.2, light=(x0 + 700, y1a), radius=2600)
-    frame(L(13) + 0.4, ex - 10, ey + 10, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.2, light=(x0 + 500, ey + 100), radius=2700)
-    frame(t_749 + 0.4, ex + 0, ey + 15, SW, SH, zoom=Z * 1.045, rot=-0.15, strength=0.2, light=(x0 + 900, y2a + 100), radius=2500)
-    frame(t_ioi + 0.4, ex + 5, ey + 20, SW, SH, zoom=Z * 1.06, rot=-0.25, strength=0.2, light=(x0 + w700, ey + 150), radius=2400)
-    frame(E(14) - 0.1, ex + 5, ey + 25, SW, SH, zoom=Z * 1.065, rot=-0.3, strength=0.2, light=(x0 + w700, ey + 200), radius=2400)
+    # the pulled-back group spans ey - 724 (YOU INVEST ONCE) .. ey + 610: keys at ey - 60 .. ey - 40 centre it in the safe box
+    frame(L(12) + 0.4, ex - 20, ey - 60, SW, SH, zoom=Z * 1.02, rot=0.0, strength=0.2, light=(x0 + 700, y1a), radius=2600)
+    frame(L(13) + 0.4, ex - 10, ey - 55, SW, SH, zoom=Z * 1.03, rot=-0.1, strength=0.2, light=(x0 + 500, ey + 100), radius=2700)
+    frame(t_749 + 0.4, ex + 0, ey - 50, SW, SH, zoom=Z * 1.045, rot=-0.15, strength=0.2, light=(x0 + 900, y2a + 100), radius=2500)
+    frame(t_ioi + 0.4, ex + 5, ey - 45, SW, SH, zoom=Z * 1.06, rot=-0.25, strength=0.2, light=(x0 + w700, ey + 150), radius=2400)
+    frame(E(14) - 0.1, ex + 5, ey - 40, SW, SH, zoom=Z * 1.065, rot=-0.3, strength=0.2, light=(x0 + w700, ey + 200), radius=2400)
 
     # ================================================================ F  thirty years: lines 15-18
     fx, fy = ctx.st(1, 5)
