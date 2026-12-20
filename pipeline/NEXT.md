@@ -109,3 +109,8 @@
   https://youtu.be/XIre3ZVrVCY, airs Sun 27 Dec 18:30 IST. Shared credit file for the rawpixel card photo now names
   "rawpixel.com (photographer not named)" instead of "unknown". Next: long L010 Netflix vs Blockbuster (Mon 28 Dec
   23:30), then Mon 28 Dec Shorts; news Short for Sun 27 Dec 22:30 is made Sat 26 Dec.
+- L023 Netflix vs Blockbuster (old L010; look "the cutting room", one 35mm strip of six reels on a light table,
+  cerise grease pencil, one token = $100M; disputed 2000 meeting shown as TAKE 1 / TAKE 2) uploaded
+  https://youtu.be/MtKO61mwFes, 7:42, airs Mon 28 Dec 23:30 IST. Built in 4 stages (20 Dec).
+  Next Shorts for Mon 28 Dec: 06:30 `111` car depreciation (old 068, money_math; agent started 20 Dec), 18:30
+  McDonald's rent (old 056, business), 22:30 stock splits (old 071, markets).

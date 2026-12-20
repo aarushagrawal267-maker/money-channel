@@ -663,57 +663,57 @@
      "id": 87,
      "text": "Netflix, meanwhile, even shut down the business that beat Blockbuster.",
      "spoken": "Netflix, meanwhile, even shut down the business that beat Blockbuster.",
-     "hero": "ch6 A: P06 the 1998-2023 DVD envelope",
+     "hero": "ch6 A: close on P06 (envelope art marking 1998-2023, NETFLIX'S DISC-BY-MAIL ENVELOPE ART · PHOTO); a cerise THE END stamp on 'shut'",
      "typed": ""
     },
     {
      "id": 88,
      "text": "It mailed its last DVDs in September 2023, after 25 years.",
      "spoken": "It mailed its last DVDs in September twenty twenty-three, after twenty-five years.",
-     "hero": "ch6 A: SEPT 29, 2023 · 25 YEARS OF DISCS BY MAIL",
-     "typed": "SEPT 29, 2023"
+     "hero": "ch6 A: SEPT 29, 2023 (cerise) on 'September', 25 YEARS on 'twenty-five'; DISCS BY MAIL, 1998–2023 · NPR, APR 18, 2023 · CBS NEWS",
+     "typed": "SEPT 29, 2023 · 25 YEARS"
     },
     {
      "id": 89,
      "text": "It replaced its own winner before someone else could.",
      "spoken": "It replaced its own winner before someone else could.",
-     "hero": "ch6 A: a cerise ring: REPLACED BY STREAMING",
-     "typed": "",
+     "hero": "ch6 A pull-back: a disc (DISCS BY MAIL) struck on 'replaced', a cerise arrow to a screen (STREAMING, FROM JAN 16, 2007), its play button on 'winner'; BEFORE A RIVAL DID on 'someone'",
+     "typed": "BEFORE A RIVAL DID",
      "gap_after": 0.5
     },
     {
      "id": 90,
      "text": "At the end of 2025, Netflix said it had crossed 325 million paid memberships.",
      "spoken": "At the end of twenty twenty-five, Netflix said it had crossed three hundred and twenty-five million paid memberships.",
-     "hero": "ch6 B: 325M+ PAID MEMBERSHIPS (Q4 2025 LETTER)",
-     "typed": "325M+"
+     "hero": "ch6 A: YEAR-END 2025 on 'end', 325M+ (cerise) on 'three', PAID MEMBERSHIPS on 'paid'; NETFLIX Q4 2025 SHAREHOLDER LETTER",
+     "typed": "325M+ · PAID MEMBERSHIPS"
     },
     {
      "id": 91,
      "text": "Take one recent quarter: July to September 2026. Netflix brought in about $12.9 billion.",
      "spoken": "Take one recent quarter: July to September twenty twenty-six. Netflix brought in about twelve point nine billion dollars.",
-     "hero": "ch6 C: JUL–SEPT 2026: $12.9B (129 discs)",
+     "hero": "ch6 B: NETFLIX · JUL–SEPT 2026; 128.7 discs (ONE DISC = $100M) pour in from 'Netflix', $12.9B REVENUE on 'twelve'",
      "typed": "$12.9B"
     },
     {
      "id": 92,
      "text": "After shows and delivery, marketing, technology and admin, about $4.5 billion was left as operating profit.",
      "spoken": "After shows and delivery, marketing, technology and admin, about four and a half billion was left as operating profit.",
-     "hero": "ch6 C: a waterfall: −$6.1B SHOWS + DELIVERY, −$0.8B, −$1.0B, −$0.5B -> $4.5B OPERATING PROFIT",
-     "typed": "$4.5B"
+     "hero": "ch6 B: the costs use the pile up, each row on its word: −$6.1B SHOWS + DELIVERY, −$0.8B MARKETING, −$1.0B TECHNOLOGY, −$0.5B ADMIN (the discs go dim); the 44.5 left turn cerise: $4.5B OPERATING PROFIT on 'four'",
+     "typed": "−$6.1B · −$0.8B · −$1.0B · −$0.5B · $4.5B"
     },
     {
      "id": 93,
      "text": "That's about 35 cents of operating profit on every dollar of revenue.",
      "spoken": "That's about thirty-five cents of operating profit on every dollar of revenue.",
-     "hero": "ch6 C: 34.6%: 35¢ of every $1 (a dollar bar)",
-     "typed": "34.6%"
+     "hero": "ch6 B: 34.6% · ≈ 35¢ OF EACH $1 (cerise) on 'thirty-five'",
+     "typed": "34.6% · ≈ 35¢ OF EACH $1"
     },
     {
      "id": 94,
      "text": "In that one quarter, Netflix brought in more than twice what Blockbuster made in its best full year.",
      "spoken": "In that one quarter, Netflix brought in more than twice what Blockbuster made in its best full year.",
-     "hero": "ch6 C: 129 discs vs 60.5 cases: 2.1×",
+     "hero": "ch6 B: the rows fade, the whole pile is revenue again; BLOCKBUSTER · 2004 · ITS BEST YEAR $6.05B as 60.5 cases at the same scale; 2.1× (cerise) on 'twice'",
      "typed": "2.1×",
      "gap_after": 0.6
     },
@@ -721,117 +721,117 @@
      "id": 95,
      "text": "So what can you take from this? Three things.",
      "spoken": "So what can you take from this? Three things.",
-     "hero": "ch6 D: THREE LESSONS: three slates",
-     "typed": ""
+     "hero": "ch6 C: three small slates LESSON 1 / 2 / 3 drop in on 'Three things'; the rental case with a LATE FEE sticker waits",
+     "typed": "LESSON 1 · LESSON 2 · LESSON 3"
     },
     {
      "id": 96,
      "text": "One: a customer's pain is an opportunity. Netflix built a business around removing it.",
      "spoken": "One: a customer's pain is an opportunity. Netflix built a business around removing it.",
-     "hero": "ch6 D: LESSON 1 · PAIN = OPPORTUNITY",
-     "typed": "LESSON 1"
+     "hero": "ch6 C: LESSON 1 claps on 'One' (2 and 3 sink back); PAIN (cerise) = OPPORTUNITY on their words; THE PAIN; the sticker flips to ZERO LATE FEES on 'removing': THE PRODUCT",
+     "typed": "PAIN = OPPORTUNITY"
     },
     {
      "id": 97,
      "text": "Any fee people resent, or any wait they hate, is an opening for someone.",
      "spoken": "Any fee people resent, or any wait they hate, is an opening for someone.",
-     "hero": "ch6 D: FEES · WAITS",
-     "typed": "",
+     "hero": "ch6 C: tags FEES on 'fee', WAITS on 'wait'; = A RIVAL'S OPENING (cerise) on 'opening'",
+     "typed": "FEES · WAITS · = A RIVAL'S OPENING",
      "gap_after": 0.5
     },
     {
      "id": 98,
      "text": "Two: don't protect a profit stream your customers hate.",
      "spoken": "Two: do not protect a profit stream your customers hate.",
-     "hero": "ch6 D: LESSON 2",
-     "typed": "LESSON 2"
+     "hero": "ch6 D: LESSON 2 claps on 'Two'; DON'T DEFEND A HATED FEE on 'protect'; ch2 B's quarter (11.1 cases) waits",
+     "typed": "DON'T DEFEND A HATED FEE"
     },
     {
      "id": 99,
      "text": "Sixteen percent of Blockbuster's revenue came from the thing customers liked least.",
      "spoken": "Sixteen percent of Blockbuster's revenue came from the thing customers liked least.",
-     "hero": "ch6 D: the 16% slice again (cerise)",
-     "typed": "16%"
+     "hero": "ch6 D: 16.1% (cerise) OF ITS REVENUE: LATE FEES · JAN–MAR 1999 · FORM 10-Q on 'Sixteen', the 1.8 cerise cases ringed on 'liked'",
+     "typed": "16.1%"
     },
     {
      "id": 100,
      "text": "Giving it up hurt, so the company waited, and a rival without that baggage promised what Blockbuster couldn't.",
      "spoken": "Giving it up hurt, so the company waited, and a rival without that baggage promised what Blockbuster could not.",
-     "hero": "ch6 D: the slice held, then gone to a rival",
-     "typed": "",
+     "hero": "ch6 D: the 1.8 cases turn to hatched losses on 'hurt'; a rail SEPT 1999 ... JAN 1, 2005: a cerise line runs between them on 'waited' (BLOCKBUSTER KEPT ITS LATE FEES, THEN DROPPED THEM); NETFLIX: ZERO LATE FEES (cerise) on 'rival', ringed on 'promised'",
+     "typed": "BLOCKBUSTER KEPT ITS LATE FEES · NETFLIX: ZERO LATE FEES",
      "gap_after": 0.5
     },
     {
      "id": 101,
      "text": "Three: disruption starts small.",
      "spoken": "Three: disruption starts small.",
-     "hero": "ch6 E: LESSON 3",
-     "typed": "LESSON 3"
+     "hero": "ch6 E: LESSON 3 claps on 'Three'; SMALL FIRST, BIG LATER on 'small'",
+     "typed": "SMALL FIRST, BIG LATER"
     },
     {
      "id": 102,
      "text": "Netflix began with a few hundred thousand subscribers. Nine years later, it had about forty times as many.",
      "spoken": "Netflix began with a few hundred thousand subscribers. Nine years later, it had about forty times as many.",
-     "hero": "ch6 E: 292K (2000) -> 12.3M (2009): 42×",
+     "hero": "ch6 E: NETFLIX SUBSCRIBERS · ONE SCALE: 2000 a sliver, 292K on 'few'; 2009 the bar runs out from 'Nine', 12.3M; 42× (cerise) on 'forty'",
      "typed": "292K · 12.3M · 42×"
     },
     {
      "id": 103,
      "text": "Streaming began with a thousand titles. Both were easy to dismiss, until they weren't.",
      "spoken": "Streaming began with a thousand titles. Both were easy to dismiss, until they were not.",
-     "hero": "ch6 E: ~1,000 titles (ch4 E's bar)",
-     "typed": "",
+     "hero": "ch6 E: STREAMING · JAN 16, 2007: one cerise frame, ~1,000 on 'thousand', the DVD library's 70 frames dim behind it; cerise rings round the two small things on 'Both', round 42× on 'not'",
+     "typed": "~1,000",
      "gap_after": 0.5
     },
     {
      "id": 104,
      "text": "For your own money: notice the fees you pay only because leaving is a hassle.",
      "spoken": "For your own money: notice the fees you pay only because leaving is a hassle.",
-     "hero": "ch6 F: YOUR MONEY: a generic bill with fee lines, the hassle ones ringed (ILLUSTRATION)",
-     "typed": "YOUR MONEY"
+     "hero": "ch6 F: close on the left: YOUR MONEY on 'money'; AN EXAMPLE BILL (illustration, no company, no figures): ACCOUNT FEE ringed on 'fees', PAPER BILL FEE on 'pay', EXIT FEE underlined on 'leaving', THE HASSLE on 'hassle'",
+     "typed": "YOUR MONEY · THE HASSLE"
     },
     {
      "id": 105,
      "text": "Those are exactly the fees a rival will try to remove.",
      "spoken": "Those are exactly the fees a rival will try to remove.",
-     "hero": "ch6 F: a rival's card strikes them",
-     "typed": ""
+     "hero": "ch6 F: a cerise sticker A RIVAL: ZERO FEES on 'rival'; the ringed fees struck on 'remove'",
+     "typed": "A RIVAL: ZERO FEES"
     },
     {
      "id": 106,
      "text": "And when you look at any business, ask which of its profits depend on customers having no better option.",
      "spoken": "And when you look at any business, ask which of its profits depend on customers having no better option.",
-     "hero": "ch6 F: ASK: WHICH PROFITS NEED NO RIVAL?",
-     "typed": "",
+     "hero": "ch6 F pull-back: an editor's tape note ASK, OF ANY BUSINESS / WHICH PROFITS / NEED NO RIVAL? on 'ask'",
+     "typed": "ASK, OF ANY BUSINESS · WHICH PROFITS NEED NO RIVAL?",
      "gap_after": 0.5
     },
     {
      "id": 107,
      "text": "Netflix isn't guaranteed to win forever, either. It now competes with many other streaming services.",
      "spoken": "Netflix is not guaranteed to win forever, either. It now competes with many other streaming services.",
-     "hero": "ch6 F: P07 a TV with a streaming app (competition)",
-     "typed": ""
+     "hero": "ch6 F: P07 (a TV showing Netflix), a cerise NO GUARANTEE stamp on 'guaranteed'; four generic screens (OTHER SERVICES · DRAWN) on 'many'",
+     "typed": "NO GUARANTEE"
     },
     {
      "id": 108,
      "text": "The same rules apply to it. Customers stay only while the deal feels fair.",
      "spoken": "The same rules apply to it. Customers stay only while the deal feels fair.",
-     "hero": "ch6 F: THE SAME RULES; arrow out RIGHT",
-     "typed": "",
+     "hero": "ch6 F: LESSONS 1–3: NETFLIX TOO on 'same'; A FAIR DEAL, OR THEY GO (cerise) on 'Customers'; a cerise arrow out RIGHT on 'stay'; the camera lands on reel 6's tape note THE $50M ASKING PRICE (P_END at 60 %)",
+     "typed": "LESSONS 1–3: NETFLIX TOO · A FAIR DEAL, OR THEY GO",
      "gap_after": 0.6
     },
     {
      "id": 109,
      "text": "And that $50 million price? At last year's revenue, Netflix takes in $50 million in less than ten hours.",
      "spoken": "And that fifty million dollar price? At last year's revenue, Netflix takes in fifty million dollars in less than ten hours.",
-     "hero": "FINALE: $45.2B ÷ 8,760 HOURS ≈ $5.2M AN HOUR · $50M ≈ EVERY 9.7 HOURS (half a disc) over the whole reel",
-     "typed": "9.7 HOURS"
+     "hero": "FINALE: half a disc ($50M) on the leader on 'fifty'; a tape on the table AT 2025 REVENUE / $45.2B ÷ 8,760 HOURS / ≈ $5.2M AN HOUR on 'revenue'; the note's accent ≈ EVERY 9.7 HOURS pencils on on 'ten'",
+     "typed": "≈ EVERY 9.7 HOURS"
     },
     {
      "id": 110,
      "text": "The no is the famous part. Pulling back was the costly one.",
      "spoken": "The no is the famous part. Pulling back was the costly one.",
-     "hero": "FINALE: the whole reel from above; the six editor's notes read top to bottom",
+     "hero": "FINALE: one zoom about P_END to the whole film; the six editor's notes re-set big (zig-zag, top to bottom); reel 1's note swells on 'famous'; a cerise ring round reel 5's THE MISTAKE / IT BLINKED on 'costly'",
      "typed": ""
     }
    ]

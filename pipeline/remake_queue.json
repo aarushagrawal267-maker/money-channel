@@ -82,7 +82,8 @@
    "pillar": "case_study",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "L023_netflix_blockbuster"
   },
   {
    "old_id": "L006_inflation",
@@ -809,7 +810,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "111_car_depreciation"
   },
   {
    "old_id": "063_ray_kroc",

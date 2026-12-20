@@ -286,8 +286,8 @@ PAYOFF = {1: ("THE $50M NO", "THE MISTAKE CAME LATER"),
           2: ("LATE FEES", f"{LATE99_PCT} OF REVENUE"),
           3: ("TWO VERSIONS", "ONE ANSWER: NO"),
           4: ("THE FIGHT BACK", f"{FEES05_S} GIVEN UP"),
-          5: ("THE REAL MISTAKE", "IT PULLED BACK"),
-          6: ("$50M TODAY", f"≈ EVERY {HOURS_S}")}
+          5: ("THE MISTAKE", "IT BLINKED"),                  # stage 4: was THE REAL MISTAKE · IT PULLED BACK (= lines 85-86)
+          6: ("THE $50M ASKING PRICE", f"≈ EVERY {HOURS_S}")}   # stage 4: the accent lands on "ten hours" (finale)
 
 # ---- labels that go on screen next to their figures
 BY_THEIR_ACCOUNT = "BY THEIR ACCOUNT · ACCOUNTS DIFFER"
@@ -389,3 +389,42 @@ SRC_B07 = "BLOCKBUSTER 10-K FOR 2007"
 SRC_B09 = "BLOCKBUSTER 10-K FOR 2009 (FILED MAR 16, 2010)"
 SRC_CH = "AFP, SEPT 23, 2010"
 SRC_D = "AFP, APR 6, 2011"
+
+# ==================================================================== film-only checks (stage 4, 20 Dec 2026: chapter 6, finale)
+# Arithmetic and on-screen forms of the figures above; no new data.
+# ---- ch6 A: the last DVDs (Sept 29, 2023), 25 years after the 1998 website
+DVD_SPAN = f"{SITE_LAUNCH[-4:]}–{DVD_LAST[-4:]}"                      # "1998–2023"
+DVD_YEARS = int(DVD_LAST[-4:]) - int(SITE_LAUNCH[-4:])                 # 25 ("after twenty-five years")
+assert DVD_SPAN == "1998–2023" and DVD_YEARS == 25
+SRC_DVD = "NPR, APR 18, 2023  ·  CBS NEWS"                             # [DVD]
+STREAM_FROM = DATES_04["watch"]                                        # "JAN 16, 2007" (Watch Now, [N07])
+MEMBERS_NOTE = "PAID MEMBERSHIPS  ·  YEAR-END 2025"                    # [N25] "crossed 325M" (rule 5: not "end of 2025")
+# ---- ch6 B: one quarter (Jul-Sep 2026) as discs: the revenue pile, used up line by line, the operating profit left
+Q3_PERIOD = "JUL–SEPT 2026"
+SRC_N26 = "NETFLIX Q3 2026 SHAREHOLDER LETTER (OCT 20, 2026)"
+Q3_PILE = round(tokens(Q3["rev"]), 1)                                  # 128.7 discs = $12.87B
+_cum, Q3_CUTS = 0.0, []                                                # the pile used up in the letter's order (cumulative)
+for _k in ("cor", "sm", "td", "ga"):
+    _cum += Q3[_k]
+    Q3_CUTS.append(round(tokens(_cum), 1))                             # 60.8, 69.2, 79.5, 84.2
+Q3_OP_TOK = round(Q3_PILE - Q3_CUTS[-1], 1)                            # 44.5 discs left = operating profit
+assert Q3_PILE == 128.7 and Q3_CUTS == [60.8, 69.2, 79.5, 84.2] and Q3_OP_TOK == 44.5
+assert abs(Q3_OP_TOK - tokens(Q3["op"])) < 0.15                       # 44.5 vs 44.59 (cumulative rounding)
+assert all(abs((b - a) - tokens(Q3[k])) < 0.1 for a, b, k in zip([0.0] + Q3_CUTS[:-1], Q3_CUTS, ("cor", "sm", "td", "ga")))
+Q3_ROWS = [("−" + B(Q3[k], 1), lab) for k, lab in (("cor", "SHOWS + DELIVERY"), ("sm", "MARKETING"), ("td", "TECHNOLOGY"),
+                                                     ("ga", "ADMIN"))]   # the old spec's waterfall labels (Q3_PARTS)
+assert [r[0] for r in Q3_ROWS] == ["−$6.1B", "−$0.8B", "−$1.0B", "−$0.5B"] and [r[1] for r in Q3_ROWS] == [p[0] for p in Q3_PARTS[1:5]]
+CENTS_S = f"≈ {round(q3_margin * 100)}¢ OF EACH $1"                    # "≈ 35¢ OF EACH $1" (rule 5: not "every dollar")
+assert CENTS_S == "≈ 35¢ OF EACH $1" and abs(Q3_OP_TOK / Q3_PILE - NF_MARGIN_Q3_26) < 0.002   # the cerise part is 34.6% of the pile
+assert Q3_PILE / BB04_TOK > 2 and X_Q3 == "2.1×"                       # 128.7 discs vs 60.5 cases: "more than twice"
+# ---- ch6 D: lesson 2, the 16.1% (ch2 B's quarter) and how long Blockbuster kept its late fees
+assert SUB_LAUNCH == "SEPT 1999" and DATES_04["nofee"] == "JAN 1, 2005"     # Netflix: no late fees [S1]; Blockbuster drops them [B04]
+# ---- ch6 E: lesson 3, subscribers 2000 -> 2009 on one scale; streaming's first titles (ch4 E's frames)
+assert 2009 - 2000 == 9 and (SUBS00, SUBS09, X_SUBS) == ("292K", "12.3M", "42×")   # "nine years later", "about forty times"
+# ---- the finale: $50M against 2025 revenue per hour
+HOURS_YEAR = 365 * 24
+FINALE_MATH = f"{NF25_S} ÷ {HOURS_YEAR:,} HOURS"                       # "$45.2B ÷ 8,760 HOURS"
+assert FINALE_MATH == "$45.2B ÷ 8,760 HOURS" and PER_HOUR_S == "≈ $5.2M AN HOUR" and HOURS_S == "9.7 HOURS"
+assert abs(OFFER / (NF_REV_2025 / HOURS_YEAR) - 9.7) < 0.05 and hours_for_offer < 10    # "less than ten hours"
+# the six editor's notes re-set big in the finale (two rows each; the accent row in cerise)
+PAYOFF_BIG = {k: v for k, v in PAYOFF.items()}

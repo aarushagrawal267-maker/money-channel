@@ -160,7 +160,10 @@ def build_film(doc):
     for ch in range(1, 7):
         xz, yb = zone_x(ch, "finish"), band_y(ch)
         line, acc = F.PAYOFF[ch]
-        ctx.notes[ch] = film.add(TapeNote(xz, yb, SIGN_W, SIGN_H, t1(ch) + 0.1, kicker=f"END OF REEL {ch}  ·  EDITOR'S NOTE",
+        # (stage 4: reels 1-5 stick their note on at E(last) - 0.25, off-screen while the camera leaves station F, so it is
+        # complete when the camera arrives at E + 0.5: legible for the whole hold instead of ~0.3 s. Reel 6: at t_final.)
+        t_note = t1(ch) + 0.1 if ch == 6 else t1(ch) - 0.25
+        ctx.notes[ch] = film.add(TapeNote(xz, yb, SIGN_W, SIGN_H, t_note, kicker=f"END OF REEL {ch}  ·  EDITOR'S NOTE",
                                           line=line, accent=acc, rot=1.6 * DIR[ch]))
 
     # ---------------------------------------------------------------- chapters

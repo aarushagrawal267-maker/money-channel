@@ -86,18 +86,6 @@
    "license_ok": true
   },
   {
-   "id": "P08",
-   "what": "One of the few remaining Blockbuster stores, Fairbanks, Alaska, Feb 2018",
-   "kind": "photo",
-   "file": "P08_blockbuster_store_night.jpg",
-   "asset": "blockbuster_store_night",
-   "credit": "willbuckner",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/160344139@N02/31530943078",
-   "license_ok": true
-  },
-  {
    "id": "P09",
    "what": "Marc Randolph, Netflix co-founder, speaking at Campus Party Mexico (a later photo)",
    "kind": "photo",
@@ -125,6 +113,7 @@
   "R5 ch3 E: a typeset quote slip with John Antioco's words \"off-the-cuff offer\" (his LinkedIn post, as reported by Next TV, Jun 3, 2022); typeset, not a facsimile; only the real words",
   "R6 ch2 A / D: the strip of days (RENT, NIGHT 1-3, LATE: an example) and the DVD mailers are illustrations drawn in code; ch3 D-F: the TAKE 1 / TAKE 2 diagrams and the name card John Antioco (no photo of him is used) are drawn in code",
   "R7 ch4-5: the timeline along reel 4, the Total Access diagram (a computer, a home, a store: generic icons), the subscriber race, the computer screen with WATCH NOW and a play button (a generic UI drawn for this video), the titles drawn as film frames, the name cards John Antioco / Carl Icahn / Jim Keyes (no photos of them are used), the revenue lines, the store lights (ONE LIGHT = 100 STORES) and the strip IGNORE IT / SAW IT / BUILT IT / PULLED BACK are illustrations drawn in code",
-  "R8 ch5 C: a typeset excerpt of Blockbuster's 10-K for 2009 (filed Mar 16, 2010) with only its words \"substantial doubt about our ability to continue as a going concern\"; typeset, not a facsimile; labelled TYPESET EXCERPT · A RECREATION"
+  "R8 ch5 C: a typeset excerpt of Blockbuster's 10-K for 2009 (filed Mar 16, 2010) with only its words \"substantial doubt about our ability to continue as a going concern\"; typeset, not a facsimile; labelled TYPESET EXCERPT · A RECREATION",
+  "R9 ch6 and the finale: the lesson slates, the rental case and its LATE FEE / ZERO LATE FEES sticker, the token piles (one quarter as discs, ONE DISC = $100M), the subscriber bars, the film frames (ONE FRAME = 1,000 TITLES), AN EXAMPLE BILL (an illustration: generic fee rows with grey bars, no company and no figures), the generic screens (other streaming services, unbranded), the editor's tape notes (the question, the reel notes re-set big) and the $45.2B ÷ 8,760 HOURS tape are drawn in code"
  ]
 }

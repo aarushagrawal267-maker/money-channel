@@ -72,8 +72,8 @@ times is in `STATE.md`.
 | 2 | L -> R | REEL 2 · THE LATE FEE · 1998–1999 (left) | 17-29 | 3000 | LATE FEES · 16.1% OF REVENUE (right) |
 | 3 | R -> L | REEL 3 · THE MEETING · DALLAS · 2000 (right) | 30-47 | 6000 | TWO VERSIONS · ONE ANSWER: NO (left) |
 | 4 | L -> R | REEL 4 · THE FIGHT BACK · 2004–2007 (left) | 48-65 | 9000 | THE FIGHT BACK · $400M–$450M GIVEN UP (right) |
-| 5 | R -> L | REEL 5 · THE BLINK · 2007–2019 (right) | 66-86 | 12000 | THE REAL MISTAKE · IT PULLED BACK (left) |
-| 6 | L -> R | REEL 6 · THE LESSONS · TODAY (left) | 87-108 | 15000 | $50M TODAY · ≈ EVERY 9.7 HOURS (right) |
+| 5 | R -> L | REEL 5 · THE BLINK · 2007–2019 (right) | 66-86 | 12000 | THE MISTAKE · IT BLINKED (left; stage 4: was THE REAL MISTAKE · IT PULLED BACK = lines 85-86 word for word) |
+| 6 | L -> R | REEL 6 · THE LESSONS · TODAY (left) | 87-108 | 15000 | THE $50M ASKING PRICE · ≈ EVERY 9.7 HOURS (right; the accent row pencils on on line 109's "ten hours") |
 | Finale | | the whole film on the table | 109-110 | | |
 
 ```
@@ -146,14 +146,16 @@ one chart: tokens (cases vs discs) or INK vs MUTE with labels, the hero figure i
   (3.2 cases). F 80-86: 2014 company stores closed, MARCH 2019 PERTH, P01 Bend again (ch1 B's photo: THE LAST ONE);
   then three steps on one strip: SAW IT -> BUILT IT (the Total Access loop) -> PULLED BACK (a cerise arrow turning
   back); ring PULLED BACK on "real mistake"; arrow out LEFT. Rule 3: do not type "the real mistake" (spoken).
-- **Ch 6 THE LESSONS** (reel 6, L -> R, 87-108). A 87-89: P06 (the 1998-2023 envelope) · SEPT 29, 2023 · 25 YEARS OF
+- **Ch 6 THE LESSONS (built in stage 4: see STATE.md "What chapter 6 contains"; the stations were re-balanced: A 87-90, B 91-94, C 95-97
+  lesson 1, D 98-100 lesson 2, E 101-103 lesson 3, F 104-108; the plan below was the starting point)** (reel 6, L -> R, 87-108). A 87-89: P06 (the 1998-2023 envelope) · SEPT 29, 2023 · 25 YEARS OF
   DISCS BY MAIL. B 90: 325M+ (Q4 2025 letter). C 91-94: JUL–SEPT 2026 waterfall (`F.Q3_PARTS`: $12.9B -> $4.5B), 34.6%,
   then 129 discs vs 60.5 cases: 2.1×. D 95-100: three small slates LESSON 1 / 2 / 3; LESSON 1 PAIN = OPPORTUNITY (ch1
   D's LATE case); LESSON 2: the 16% slice again. E 101-103: LESSON 3: 292K -> 12.3M (42×), ~1,000 titles. F 104-108: a
   generic bill (ILLUSTRATION) whose hassle fees get ringed; ASK: WHICH PROFITS NEED NO RIVAL?; P07 (a TV with a streaming
   app): THE SAME RULES. **Chapter 6 ends at `E(108) + 0.1` with the camera ON its tape note at the right zone, zoom about
   0.38, `ctx.P_END` at about 60 % across** (the last 16 s start near here: see below).
-- **Finale (lines 109-110, `chapters/finale.py`)**: $45.2B ÷ 8,760 HOURS ≈ $5.2M AN HOUR · $50M ≈ EVERY 9.7 HOURS (`F.
+- **Finale (lines 109-110, `chapters/finale.py`; built in stage 4: the end-hold is at zoom 0.30 (at 0.38 the note was cut by the frame's
+  left edge); half a disc on the leader, the math on a second tape on the table, the six notes re-set as `ReTape`s)**: $45.2B ÷ 8,760 HOURS ≈ $5.2M AN HOUR · $50M ≈ EVERY 9.7 HOURS (`F.
   PER_HOUR_S`, `F.HOURS_S`; half a disc again), then one zoom about P_END to the whole film on the table (left 3-60 %);
   re-set the six tape notes bigger (L022's `ReSign` / `Grow` idea) so the reel-by-reel story reads top to bottom: THE
   MISTAKE CAME LATER · 16.1% OF REVENUE · ONE ANSWER: NO · $400M–$450M GIVEN UP · IT PULLED BACK · ≈ EVERY 9.7 HOURS.

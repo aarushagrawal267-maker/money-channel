@@ -2516,5 +2516,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L023_netflix_blockbuster",
+    "video_id": "MtKO61mwFes",
+    "url": "https://youtu.be/MtKO61mwFes",
+    "title": "Netflix vs Blockbuster: Why Blockbuster Really Failed",
+    "uploaded_at": "2026-12-20T20:32:06Z",
+    "publish_at": "2026-12-28T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

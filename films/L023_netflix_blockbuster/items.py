@@ -58,6 +58,12 @@ Added in stage 3 (chapters 4-5):
     Block       ease= (e.g. a linear growth over several seconds: ch4 D's race)
     DayStrip    icons may be any draw_icon kind (icon_w=); full=True lays the whole strip down at t_in with black
                 (unexposed) frames that expose on their cues
+Added in stage 4 (chapter 6, finale):
+    TapeNote    accent_t= (the accent row pencils on later, wiped left -> right: the finale's figure on its word),
+                accent_rgb=; drawn in parts (paper, rows) so ReTape can reuse them
+    ReTape      the finale: an editor's note re-set bigger (anchored at one end), its rows cross-fading to two big rows
+    Bill        a generic bill (ILLUSTRATION): white paper, label rows with grey bars for amounts (no made-up figures)
+    Tokens      a paint back to 'ink' fades from the previous style too (ch6 B: the spent discs come back as revenue)
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -432,10 +438,11 @@ class TapeNote(Item):
     z = 30
 
     def __init__(self, x, y, w, h, t_in, kicker="", line="", accent="", rot=-2.0, t_out=None, z=None, sfx=True,
-                 sizes=(0.14, 0.27, 0.27)):
+                 sizes=(0.14, 0.27, 0.27), accent_t=None, accent_rgb=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.w, self.h, self.rot = x, y, w, h, rot
         self.kicker, self.line, self.accent, self.sizes = kicker, line, accent, sizes
+        self.accent_t, self.accent_rgb = accent_t, accent_rgb or ACCENT_DEEP     # stage 4: the accent row may come later
         rng = np.random.default_rng(int(abs(x) + abs(y)) % 9973)
         self.jag = [rng.uniform(-1, 1) for _ in range(24)]
 
@@ -444,10 +451,13 @@ class TapeNote(Item):
         return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
 
     def cues(self):
-        return [("slide", self.t_in, 0.5, {}), ("pencil", self.t_in + 0.25, 0.3, {})] if (self.sfx and self.t_in > 0) else []
+        out = [("slide", self.t_in, 0.5, {}), ("pencil", self.t_in + 0.25, 0.3, {})] if (self.sfx and self.t_in > 0) else []
+        if self.sfx and self.accent_t is not None:
+            out.append(("pencil", self.accent_t, 0.45, {}))
+        return out
 
-    def _shape(self):
-        W, H = self.w, self.h
+    def _shape(self, W=None, H=None):
+        W, H = W or self.w, H or self.h
         p = skia.Path()
         n = 12
         p.moveTo(-W / 2, -H / 2)
@@ -461,6 +471,50 @@ class TapeNote(Item):
         p.close()
         return p
 
+    def paper(self, c, res, W, H, a, sx=1.0):
+        """the tape itself, W x H centred on the origin (already translated and rotated); sx < 1: still unrolling"""
+        c.save(); c.translate(-W / 2, 0); c.scale(sx, 1.0); c.translate(W / 2, 0)
+        shp = self._shape(W, H)
+        k = H / self.h
+        c.drawPath(shp.makeOffset(18 * k, 30 * k) if hasattr(shp, "makeOffset") else shp, paint((0, 0, 0), 0.4 * a, blur=30 * k))
+        c.drawPath(shp, paint(PAPER, 0.97 * a))
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.12 * a, 1.0)
+        c.restore()
+
+    def rows(self, c, res, W, H, rows, alphas):
+        """grease-pencil rows [(text, size share of H, rgb, track)] laid out on a W x H tape; alphas per row (a row
+        with alpha (a, wipe) wipes on left -> right)"""
+        pad = W * 0.06
+        x0, avail = -W / 2 + pad, W - 2 * pad
+        sizes = [min(H * k_, kit.fit(res, txt, avail, "cond", tr)) for txt, k_, _, tr in rows]
+        lead = [sz * 1.18 for sz in sizes]
+        tot = sum(lead) - lead[-1] * 0.18 if rows else 0
+        y = -tot / 2
+        for (txt, _, rgb, tr), sz, ld, al in zip(rows, sizes, lead, alphas):
+            y += ld
+            a_, wipe = al if isinstance(al, tuple) else (al, 1.0)
+            if a_ <= 0 or wipe <= 0:
+                continue
+            if wipe < 1:
+                c.save(); c.clipRect(skia.Rect.MakeLTRB(x0 - 50, y - ld * 1.3, x0 + (avail + 100) * wipe, y + ld * 0.5))
+            draw_text(c, res, txt, x0, y - ld * 0.18, sz, "cond", rgb, a_, tr, "left")
+            if wipe < 1:
+                c.restore()
+
+    def row_list(self):
+        kk, kl, ka = self.sizes
+        return [r_ for r_ in ((self.kicker, kk, PAPER_MUTE, 0.12), (self.line, kl, PAPER_INK, 0.04),
+                              (self.accent, ka, self.accent_rgb, 0.04)) if r_[0]]
+
+    def row_alphas(self, t, ta):
+        out = []
+        for r_ in self.row_list():
+            if r_[0] == self.accent and self.accent_t is not None:
+                out.append((ta * ramp(t, self.accent_t, 0.12), ease_out_cubic(ramp(t, self.accent_t, 0.45))))
+            else:
+                out.append(ta)
+        return out
+
     def draw(self, c, res, t):
         u = ease_out_back(ramp(t, self.t_in, 0.35), 1.2)
         a = ramp(t, self.t_in, 0.1) * self.fade(t)
@@ -469,26 +523,136 @@ class TapeNote(Item):
         W, H = self.w, self.h
         c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
         sx = 0.55 + 0.45 * clamp(u, 0, 1.2)                     # pressed on from the left: it unrolls
-        c.save(); c.translate(-W / 2, 0); c.scale(sx, 1.0); c.translate(W / 2, 0)
-        shp = self._shape()
-        c.drawPath(shp.makeOffset(18, 30) if hasattr(shp, "makeOffset") else shp, paint((0, 0, 0), 0.4 * a, blur=30))
-        c.drawPath(shp, paint(PAPER, 0.97 * a))
-        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.12 * a, 1.0)
-        c.restore()
+        self.paper(c, res, W, H, a, sx)
         ta = a * ramp(t, self.t_in + 0.2, 0.3)
         if ta > 0:
-            pad = W * 0.06
-            x0, avail = -W / 2 + pad, W - 2 * pad
-            kk, kl, ka = self.sizes
-            rows = [r_ for r_ in ((self.kicker, kk, PAPER_MUTE, 0.12), (self.line, kl, PAPER_INK, 0.04),
-                                  (self.accent, ka, ACCENT_DEEP, 0.04)) if r_[0]]
-            sizes = [min(H * k_, kit.fit(res, txt, avail, "cond", tr)) for txt, k_, _, tr in rows]
-            lead = [sz * 1.18 for sz in sizes]
-            tot = sum(lead) - lead[-1] * 0.18 if rows else 0
-            y = -tot / 2
-            for (txt, _, rgb, tr), sz, ld in zip(rows, sizes, lead):
-                y += ld
-                draw_text(c, res, txt, x0, y - ld * 0.18, sz, "cond", rgb, ta, tr, "left")
+            self.rows(c, res, W, H, self.row_list(), self.row_alphas(t, ta))
+        c.restore()
+
+
+class ReTape(Item):
+    """The finale: re-sets an editor's TapeNote bigger so it reads from far away. Until t0 it draws `src` as it is; from
+    t0 over dur the tape grows to w x h, anchored at `anchor` ("left": its left end stays put, "right": its right end),
+    and over the second half its rows cross-fade to two big rows (line: ink, accent: cerise). pulses = [(t, amp, dur)]
+    swell it about its centre. Replace src in film.items with the ReTape.
+    ReTape(src, w, h, t0, line=, accent=, anchor="left", dur=1.3, ks=(0.30, 0.40), pulses=())"""
+
+    def __init__(self, src, w, h, t0, line="", accent="", anchor="left", dur=1.3, ks=(0.30, 0.40), pulses=(), z=None,
+                 dy=0.0):
+        super().__init__(src.t_in, src.t_out, z if z is not None else src.z, src.sfx)
+        self.src, self.w, self.h, self.t0, self.dur, self.anchor, self.dy = src, w, h, t0, dur, anchor, dy
+        self.big = [(line, ks[0], PAPER_INK, 0.04), (accent, ks[1], ACCENT_DEEP, 0.04)]
+        self.pulses = list(pulses)
+
+    def visible(self, t):
+        return self.src.visible(t)
+
+    def target(self):
+        """centre of the re-set tape (its anchored end stays where the small one's was)"""
+        s = self.src
+        if self.anchor == "left":
+            x = s.x - s.w / 2 + self.w / 2
+        else:
+            x = s.x + s.w / 2 - self.w / 2
+        return x, s.y + self.dy
+
+    def bounds(self, res):
+        x, y = self.target()
+        R = max(self.w, self.h) * 0.75 + 600
+        return skia.Rect.MakeLTRB(min(x, self.src.x) - R, min(y, self.src.y) - R, max(x, self.src.x) + R, max(y, self.src.y) + R)
+
+    def cues(self):
+        return self.src.cues() if self.sfx else []
+
+    def draw(self, c, res, t):
+        if t < self.t0:
+            self.src.draw(c, res, t)
+            return
+        s = self.src
+        a = s.fade(t)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.t0, self.dur))
+        x1, y1 = self.target()
+        x, y = s.x + (x1 - s.x) * u, s.y + (y1 - s.y) * u
+        W, H = s.w + (self.w - s.w) * u, s.h + (self.h - s.h) * u
+        k = 1.0
+        for tp, amp, d in self.pulses:
+            if tp <= t < tp + d:
+                k *= 1 + amp * math.sin(math.pi * (t - tp) / d)
+        m = ease_in_out(ramp(t, self.t0 + self.dur * 0.45, self.dur * 0.55))
+        c.save(); c.translate(x, y); c.rotate(s.rot); c.scale(k, k)
+        s.paper(c, res, W, H, a)
+        if m < 1:
+            s.rows(c, res, W, H, s.row_list(), [al * (1 - m) if not isinstance(al, tuple) else (al[0] * (1 - m), al[1])
+                                                for al in s.row_alphas(t, a)])
+        if m > 0:
+            s.rows(c, res, W, H, self.big, [a * m, a * m])
+        c.restore()
+
+
+class Bill(Item):
+    """A generic bill (an ILLUSTRATION, no brand): white paper w x h centred at (x, y), a title row and line items
+    [(label, bar share 0..1)]: the label in dark caps and the amount as a grey bar (never a made-up figure). Rises in at
+    t_in. row_y(i), label_span(i) -> (x0, x1) for rings and strikes.  Bill(x, y, w, h, t_in, title=, rows=[...])"""
+    z = 18
+
+    def __init__(self, x, y, w, h, t_in, title="", sub="", rows=(), size=120, rot=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.title, self.sub, self.rows_, self.size, self.rot = x, y, w, h, title, sub, list(rows), size, rot
+        self.texts = [{"text": title}, {"text": sub}] + [{"text": r[0]} for r in self.rows_]
+
+    def bounds(self, res):
+        R = max(self.w, self.h) * 0.75 + 200
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def check_rect(self, res):
+        return (self.x - self.w / 2, self.y - self.h / 2, self.x + self.w / 2, self.y + self.h / 2), "Bill"
+
+    def texts_for_check(self, res):
+        return [("BILL " + self.title, self.size * 0.8, "cond", (self.x, self.y))] + \
+               [("BILL " + r[0], self.size, "cond", (self.x, self.y)) for r in self.rows_]
+
+    def cues(self):
+        return [("pop", self.t_in, 0.4, {})] if (self.sfx and self.t_in > 0) else []
+
+    def pad(self):
+        return self.w * 0.07
+
+    def row_y(self, i):
+        """baseline of row i (world)"""
+        top = self.y - self.h / 2
+        return top + self.h * 0.36 + i * self.size * 1.75
+
+    def label_span(self, res, i):
+        x0 = self.x - self.w / 2 + self.pad()
+        return x0, x0 + text_width(res, self.rows_[i][0], self.size, "cond", 0.05)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, 0.4))
+        a = self.fade(t) * clamp(u * 2)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        c.save(); c.translate(self.x, self.y + (1 - u) * 80); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        r = skia.Rect.MakeXYWH(self.x - W / 2, self.y - H / 2, W, H)
+        c.drawRect(r.makeOffset(20, 34), paint((0, 0, 0), 0.4 * a, blur=40))
+        c.drawRect(r, paint(PAPER, a))
+        paper_fill(c, res, r, 0.12 * a, 1.0)
+        pad = self.pad()
+        x0, x1 = self.x - W / 2 + pad, self.x + W / 2 - pad
+        top = self.y - H / 2
+        draw_text(c, res, self.title, x0, top + H * 0.11, self.size * 0.82, "cond", PAPER_INK, a, 0.1, "left")
+        if self.sub:
+            draw_text(c, res, self.sub, x0, top + H * 0.11 + self.size * 0.8, self.size * 0.6, "cond", PAPER_MUTE, a, 0.1, "left")
+        c.drawLine(x0, top + H * 0.21, x1, top + H * 0.21, paint(PAPER_MUTE, 0.6 * a, stroke=6))
+        for i, (lab, share) in enumerate(self.rows_):
+            y = self.row_y(i)
+            draw_text(c, res, lab, x0, y, self.size, "cond", PAPER_INK, a, 0.05, "left")
+            bw = (x1 - x0) * 0.26 * share
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x1 - bw, y - self.size * 0.62, x1, y - self.size * 0.1), 14, 14),
+                        paint(PAPER_MUTE, 0.55 * a))
+            c.drawLine(x0, y + self.size * 0.42, x1, y + self.size * 0.42, paint(PAPER_MUTE, 0.25 * a, stroke=4))
         c.restore()
 
 
@@ -684,7 +848,7 @@ class Tokens(Item):
             if st != "ink" and cov < 0.999:
                 draw_token(c, self.kind, x, y, self.cell, "ink", a, f, s)
                 draw_token(c, self.kind, x, y, self.cell, st, a * sa, min(f, cov), s, outline=False)
-            elif st != "ink" and sa < 1:
+            elif sa < 1 and (st != "ink" or self._prev != "ink"):          # (stage 4: a paint back to ink fades too)
                 draw_token(c, self.kind, x, y, self.cell, self._prev, a * (1 - sa), f, s)
                 draw_token(c, self.kind, x, y, self.cell, st, a * sa, f, s)
             else:

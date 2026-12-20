@@ -1,0 +1,779 @@
+{
+ "id": "L023_netflix_blockbuster",
+ "film": true,
+ "format": "long",
+ "title": "Netflix vs Blockbuster: Why Blockbuster Really Failed",
+ "description": "In 2000, Netflix's founders say they offered to sell the company to Blockbuster for $50 million. Blockbuster said no; ten years later it was bankrupt, and Netflix now brings in over $45 billion a year. A case study of late fees, the disputed meeting, Total Access and three lessons you can use.\n\nAccounts of the 2000 meeting differ: Netflix's co-founders describe a $50M offer that was turned down; Blockbuster's former CEO John Antioco says no serious talks took place. The film shows both. 2000 late fees are an estimate (16% x $4.96B). Drawings are illustrations (no real logos); documents are typeset recreations quoting only their real words; the founders' photos are later ones. Not affiliated with Netflix, Blockbuster or Dish.\n\nSources:\n- Blockbuster 10-Q, Q1 2000: https://www.sec.gov/Archives/edgar/data/1085734/000093066100001267/0000930661-00-001267.txt\n- UPI/Washington Post (Aug 30, 2003): https://www.upi.com/Business_News/2003/08/30/Late-fees-key-to-movie-rental-business/16201062257151/\n- Blockbuster 10-K405, 2000: https://www.sec.gov/Archives/edgar/data/1085734/000093066101000794/0000930661-01-000794-0001.txt\n- Blockbuster 10-K, 2004: https://www.sec.gov/Archives/edgar/data/1085734/000119312505063510/d10k.htm\n- Blockbuster 10-K, 2006: https://www.sec.gov/Archives/edgar/data/1085734/000119312507044360/d10k.htm\n- Blockbuster 10-K, 2007: https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm\n- Blockbuster 10-K, 2009: https://www.sec.gov/Archives/edgar/data/1085734/000119312510058339/d10k.htm\n- Blockbuster release (Jul 2, 2007); John Antioco, Harvard Business Review (Apr 2011)\n- Netflix S-1 (Mar 2002): https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt\n- Netflix Watch Now (Jan 16, 2007): https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their\n- Netflix 10-K, 2009: https://www.sec.gov/Archives/edgar/data/1065280/000119312510036181/d10k.htm\n- Netflix Q4 2025 letter (Jan 20, 2026): https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf\n- Netflix Q3 2026 letter (Oct 20, 2026): https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf\n- Marc Randolph, That Will Never Work (2019); Reed Hastings & Erin Meyer, No Rules Rules (2020)\n- John Antioco via Next TV (Jun 3, 2022): https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo\n- CNBC (May 23, 2017): https://www.cnbc.com/2017/05/23/netflix-ceo-reed-hastings-on-how-the-company-was-born.html\n- AFP (Sep 23, 2010): https://phys.org/news/2010-09-blockbuster-bankruptcy.html\n- AFP (Apr 6, 2011): https://phys.org/news/2011-04-dish-network-blockbuster-320mn.html\n- NPR (Apr 18, 2023): https://www.npr.org/2023/04/18/1170740799/netflix-ends-dvd-by-mail-service\n- Fortune (Mar 7, 2019): https://fortune.com/2019/03/07/last-blockbuster-on-earth/\n\nFor education only. Not financial advice.\n\n#netflix #blockbuster #casestudy #business #businessstrategy",
+ "tags": [
+  "netflix vs blockbuster",
+  "netflix",
+  "blockbuster",
+  "blockbuster netflix 50 million",
+  "why blockbuster failed",
+  "business case study",
+  "disruptive innovation",
+  "late fees",
+  "netflix history",
+  "reed hastings",
+  "business strategy",
+  "subscription business"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Netflix vs Blockbuster: por qué cayó realmente Blockbuster",
+   "summary": "En el año 2000, los fundadores de Netflix dicen que ofrecieron vender la empresa a Blockbuster por 50 millones de dólares, y Blockbuster dijo que no. Diez años después, Blockbuster estaba en quiebra y hoy Netflix ingresa más de 45.000 millones de dólares al año. Te contamos la historia, las versiones que no coinciden y tres lecciones de negocio."
+  },
+  "pt": {
+   "title": "Netflix vs Blockbuster: o verdadeiro motivo da queda",
+   "summary": "Em 2000, os fundadores da Netflix dizem que ofereceram vender a empresa à Blockbuster por US$ 50 milhões, e a Blockbuster recusou. Dez anos depois, a Blockbuster faliu, e hoje a Netflix fatura mais de US$ 45 bilhões por ano. Contamos a história, as versões que não batem e três lições de negócios."
+  },
+  "hi": {
+   "title": "Netflix बनाम Blockbuster: Blockbuster असल में क्यों डूबी",
+   "summary": "साल 2000 में Netflix के संस्थापकों के मुताबिक़ उन्होंने अपनी कंपनी Blockbuster को 5 करोड़ डॉलर ($50M) में बेचने की पेशकश की, और Blockbuster ने मना कर दिया। दस साल बाद Blockbuster दिवालिया हो गई, और आज Netflix की सालाना कमाई 45 अरब डॉलर से ज़्यादा है। पूरी कहानी, दोनों पक्षों का दावा, और बिज़नेस के तीन सबक।"
+  },
+  "id": {
+   "title": "Netflix vs Blockbuster: Alasan Sebenarnya Blockbuster Jatuh",
+   "summary": "Pada tahun 2000, para pendiri Netflix mengatakan mereka menawarkan perusahaannya kepada Blockbuster seharga 50 juta dolar AS, dan Blockbuster menolak. Sepuluh tahun kemudian Blockbuster bangkrut, sementara Netflix kini meraup lebih dari 45 miliar dolar AS per tahun. Inilah kisahnya, versi yang saling berbeda, dan tiga pelajaran bisnis."
+  },
+  "de": {
+   "title": "Netflix vs. Blockbuster: Der wahre Grund fürs Scheitern",
+   "summary": "Im Jahr 2000 boten die Netflix-Gründer ihre Firma nach eigener Aussage Blockbuster für 50 Millionen Dollar an, und Blockbuster lehnte ab. Zehn Jahre später war Blockbuster pleite, und Netflix setzt heute über 45 Milliarden Dollar im Jahr um. Die Geschichte, die widersprüchlichen Versionen und drei Lehren fürs Business."
+  },
+  "fr": {
+   "title": "Netflix vs Blockbuster : la vraie raison de la chute",
+   "summary": "En 2000, les fondateurs de Netflix disent avoir proposé de vendre leur entreprise à Blockbuster pour 50 millions de dollars, et Blockbuster a refusé. Dix ans plus tard, Blockbuster faisait faillite, et Netflix réalise aujourd'hui plus de 45 milliards de dollars de chiffre d'affaires par an. L'histoire, les versions qui divergent et trois leçons de business."
+  }
+ },
+ "thumbnail": {
+  "big": "$50M",
+  "line": "Not the real mistake",
+  "tag": "NETFLIX VS BLOCKBUSTER",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/blockbuster_store_closing.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "In the year two thousand, Netflix's founders say they offered to sell their company to Blockbuster for fifty million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster said no.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ten years later, Blockbuster was bankrupt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today, there is one Blockbuster store left on Earth, in Bend, Oregon.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Netflix? Last year, it brought in over forty-five billion dollars in revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's more than seven times Blockbuster's best year ever.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So how did a small, money-losing startup beat a giant?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It's tempting to blame that one no.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But Blockbuster's boss at the time tells it differently.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And saying no to one deal was not the real mistake.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That came later. And the story behind it starts with a fee customers hated.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rewind to nineteen ninety-seven. Reed Hastings and Marc Randolph start Netflix.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You may have heard the legend: Hastings started it after a forty dollar late fee for Apollo Thirteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He has told that story. But Randolph calls it a convenient fiction.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The real start was two entrepreneurs looking for something to sell online.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In April nineteen ninety-eight, its website launched, renting DVDs by mail.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster rented movies the old way.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You drove to the store, picked a movie off the wall, and rented it for a few nights.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then you drove back to return it. And if you were late, you paid extra.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Those late fees were big money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In early nineteen ninety-nine, Blockbuster's own filing shows late fees were sixteen percent of its revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's nearly a hundred and eighty million dollars, in just three months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And customers hated them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its annual report later called late fees its most prevalent customer complaint.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then, in September nineteen ninety-nine, Netflix launched a monthly subscription.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For nineteen dollars and ninety-five cents a month, you could keep three DVDs at a time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No due dates. No late fees. No shipping charges.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep a movie as long as you like. Send it back, and the next one arrives.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The customer's biggest annoyance became the selling point.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year two thousand, Blockbuster had nearly five billion dollars in revenue, and over seven thousand six hundred stores.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Washington Post reported that about sixteen percent of it still came from late fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's nearly eight hundred million dollars in one year, from people who brought a movie back late.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix had about thirty-six million dollars in revenue, and no stores at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it lost fifty-seven million dollars that year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, Hastings and Randolph flew to Blockbuster's headquarters in Dallas.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Hastings later wrote that, walking in, he whispered: Blockbuster is a thousand times our size.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By revenue, it was more like a hundred and forty times.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In both founders' books, the pitch went like this.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster buys Netflix. Netflix runs the online side under Blockbuster's name.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster focuses on its stores. The price: fifty million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Randolph wrote that Blockbuster's chief executive, John Antioco, was struggling not to laugh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The answer was no.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But accounts differ. Antioco has said he was not at any meeting where a sale came up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In his version, Netflix came to pitch a partnership, and made an off-the-cuff offer to sell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Serious talks, he says, came only years later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To be fair to Blockbuster, paying fifty million dollars for a money-losing website, as the dot-com bubble burst, looked risky.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Both versions agree on one thing: Blockbuster passed. What it did next mattered more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster still grew. In two thousand four, it hit its peak.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About nine thousand one hundred stores, in the United States and twenty-four other countries, and around eighty-four thousand employees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And just over six billion dollars in revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it did fight back. Hard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In August two thousand four, it launched Blockbuster Online.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On January first, two thousand five, it dropped late fees at its company stores in the United States.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster estimated those fees would have brought in four hundred to four hundred and fifty million dollars in two thousand five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It gave that up on purpose.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In November two thousand six came Total Access.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent online, then return the disc to any store, for a free in-store rental.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it was working.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the end of two thousand six, Blockbuster had about two point two million online subscribers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix had six point three million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Antioco says that by early two thousand seven, the two companies were in serious merger talks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Meanwhile, in January two thousand seven, Netflix quietly launched Watch Now: streaming on computers, at no extra cost.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It had about a thousand titles. Its DVD library had more than seventy thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A thousand titles, on a computer screen. Easy to dismiss.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's how disruption usually starts: small, a bit worse, and cheap to try.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the giant blinked.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Antioco had clashed with his board, including the activist investor Carl Eye-kahn.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In July two thousand seven, Jim Keyes replaced him as chief executive.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, Blockbuster limited the free in-store swaps, and then raised Total Access prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By two thousand nine, Blockbuster's revenue had slid to about four billion, from five and a half billion four years earlier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix grew from under seven hundred million, to almost one point seven billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand nine, Blockbuster lost five hundred and fifty-eight million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix made a profit of a hundred and sixteen million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blockbuster's own filing warned of substantial doubt about its ability to keep going.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The stores went too.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the start of two thousand ten, about six thousand five hundred were left, down from over nine thousand at the peak.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On September twenty-third, two thousand ten, Blockbuster filed for bankruptcy, with nearly a billion dollars of debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Some three thousand stores were left in the United States. Netflix, by then, said it had more than fifteen million members.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In April two thousand eleven, Dish won Blockbuster's assets at auction, with a three hundred and twenty million dollar bid.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The company-owned stores were all closed by two thousand fourteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In March two thousand nineteen, a store in Perth, Australia closed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That left one, independently owned, in Bend, Oregon: the last Blockbuster on Earth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Notice what did not happen. Blockbuster did not ignore the internet.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It saw the threat, and built a real answer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then it pulled back, when that answer got expensive, while the stores still made money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That was the real mistake.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix, meanwhile, even shut down the business that beat Blockbuster.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It mailed its last DVDs in September twenty twenty-three, after twenty-five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It replaced its own winner before someone else could.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the end of twenty twenty-five, Netflix said it had crossed three hundred and twenty-five million paid memberships.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take one recent quarter: July to September twenty twenty-six. Netflix brought in about twelve point nine billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After shows and delivery, marketing, technology and admin, about four and a half billion was left as operating profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's about thirty-five cents of operating profit on every dollar of revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In that one quarter, Netflix brought in more than twice what Blockbuster made in its best full year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can you take from this? Three things.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One: a customer's pain is an opportunity. Netflix built a business around removing it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Any fee people resent, or any wait they hate, is an opening for someone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: do not protect a profit stream your customers hate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sixteen percent of Blockbuster's revenue came from the thing customers liked least.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Giving it up hurt, so the company waited, and a rival without that baggage promised what Blockbuster could not.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: disruption starts small.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix began with a few hundred thousand subscribers. Nine years later, it had about forty times as many.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Streaming began with a thousand titles. Both were easy to dismiss, until they were not.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For your own money: notice the fees you pay only because leaving is a hassle.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Those are exactly the fees a rival will try to remove.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And when you look at any business, ask which of its profits depend on customers having no better option.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Netflix is not guaranteed to win forever, either. It now competes with many other streaming services.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same rules apply to it. Customers stay only while the deal feels fair.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And that fifty million dollar price? At last year's revenue, Netflix takes in fifty million dollars in less than ten hours.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The no is the famous part. Pulling back was the costly one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/blockbuster_last_store_bend.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/blockbuster_store_uk.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/blockbuster_store_closing.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/reed_hastings_2010.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/netflix_dvd_mailer.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/netflix_last_dvd_envelope.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/netflix_tv_streaming.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/marc_randolph_stage.jpg"
+   }
+  }
+ ]
+}

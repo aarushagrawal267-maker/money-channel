@@ -3,11 +3,11 @@
 Long cinematic film, 1920x1080, **7:42.0 (461.95 s)**, 110 lines, 1,383 spoken words, 6 takes. "Netflix vs Blockbuster: Why
 Blockbuster Really Failed". Airs Monday 28 Dec 2026, 23:30 IST. Remake of `L010_netflix_blockbuster` (owner order: no
 new research; only the old spec's facts). Built in stages by several agents (stage 1: 20 Dec 2026).
-**STATE: STAGE 3 DONE (20 Dec 2026).** Stage 1: facts, script, voice (FROZEN), metadata, photos, layout, scaffolding and
-chapter 1. Stage 2: the four chapter-1 fixes, chapters 2 and 3. Stage 3: **chapters 4 and 5 built and reviewed** (contact
-sheets, strips incl. the turns 3->4, 4->5, 5->6, 720p drafts with voice, frames pulled at every hit word). Chapter 6 and
-the finale are still placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
-pushed. Read "Done (stage 3)" below before building chapter 6.
+**STATE: FINISHED (stage 4, 20 Dec 2026).** All six chapters and the finale are built, the sound is mixed (effects + a quiet
+synthesised score), the film is rendered at 1080p (`out/final.mp4`, `out/final_captions.mp4`, 7:42.0), reviewed, and the
+pipeline files are written (`pipeline/specs/L023_netflix_blockbuster.json`, `output/L023_netflix_blockbuster.mp4`, `_thumb.png`,
+`_chapters.txt`). Nothing is uploaded, scheduled, committed or pushed: the upload is the owner's pipeline's job (Mon 28 Dec
+2026, 23:30 IST). Read "Done (stage 4)" below for what chapter 6, the finale and the sound are, and how to re-render.
 
 Models for structure and quality: `films/L022_compounding/` (finished, the newest; same stage plan, same `ctx` pattern,
 same turn and end-screen method) and `films/L021_apple_1997/` (a business story). This film must NOT look like them: it
@@ -404,6 +404,164 @@ motif: **ONE TOKEN = $100M** (Blockbuster = rental CASES, Netflix = DISCS). The 
   his HBR piece; both are labelled HIS ACCOUNT with the source on screen.
 - ch5 F col 1 says COMPANY STORES: ALL SHUT for 2014 (the voice: "company-owned stores were all closed by 2014").
 
+## Done (stage 4, 20 Dec 2026): chapter 6, the finale, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, reel 6, y = 15000, visited LEFT -> RIGHT; read its docstring)
+Stations re-balanced against LAYOUT's plan (A 87-90, B 91-94, C 95-97, D 98-100, E 101-103, F 104-108: 15, 21, 11, 13, 11, 22 s).
+- A k0 (x = 0), lines 87-90: close on the left half: P06 (the 1998 | 2023 envelope art, NETFLIX'S DISC-BY-MAIL ENVELOPE ART ·
+  PHOTO), a cerise THE END stamp on "shut"; SEPT 29, 2023 (cerise) on "September", 25 YEARS on "twenty-five" (`F.DVD_YEARS`),
+  DISCS BY MAIL, 1998–2023 · NPR, APR 18, 2023 · CBS NEWS. Line 89 pulls back: a disc (DISCS BY MAIL) struck on "replaced", a
+  cerise arrow to a screen (STREAMING, FROM JAN 16, 2007) whose play button pops on "winner", BEFORE A RIVAL DID on "someone".
+  Line 90: YEAR-END 2025 on "end", 325M+ (cerise) on "three", PAID MEMBERSHIPS on "paid" + the Q4 2025 letter.
+- B k1 (4600), lines 91-94: NETFLIX · JUL–SEPT 2026: 128.7 discs (15 a row, cell 96; `F.Q3_PILE`) pour in, $12.9B REVENUE on
+  "twelve"; the costs use the pile up in the letter's order, each row on its word (−$6.1B SHOWS + DELIVERY, −$0.8B MARKETING,
+  −$1.0B TECHNOLOGY, −$0.5B ADMIN: `F.Q3_ROWS`; the discs go dim, cut at `F.Q3_CUTS` rounded to whole discs: a picture), the
+  44.5 left turn cerise and $4.5B OPERATING PROFIT lands on "four"; 34.6% · ≈ 35¢ OF EACH $1 on "thirty-five". Line 94: the
+  rows fade, the whole pile is revenue again (a paint back to ink, new in `Tokens`); ch1 C's BLOCKBUSTER · 2004 · ITS BEST YEAR
+  $6.05B as 60.5 cases at the SAME scale beside it, filling on "brought"; 2.1× (cerise) on "twice".
+- C k2 (9200), lines 95-97: three small slates LESSON 1 / 2 / 3 drop in on "Three things"; LESSON 1 claps on "One" (2 and 3 sink
+  back, `Veil`); PAIN (cerise) = OPPORTUNITY on their words; ch1 D's rental case with ch2's LATE FEE sticker (THE PAIN) flips to
+  ZERO LATE FEES on "removing" (THE PRODUCT, cerise); tags FEES / WAITS on their words, = A RIVAL'S OPENING (cerise) on
+  "opening".
+- D k3 (13800), lines 98-100: LESSON 2 claps on "Two" (the camera lands on it: the C -> D whip ends at L(98) + 0.08); DON'T
+  DEFEND A HATED FEE on "protect"; ch2 B's quarter at its own scale (11.1 cases, cell 220): 16.1% (cerise) OF ITS REVENUE: LATE
+  FEES · JAN–MAR 1999 · FORM 10-Q on "Sixteen", the 1.8 cerise cases ringed on "liked", turned to hatched losses on "hurt"; a
+  rail SEPT 1999 ... JAN 1, 2005: a cerise line runs between them on "waited" (BLOCKBUSTER KEPT ITS LATE FEES / THEN DROPPED
+  THEM), NETFLIX: ZERO LATE FEES (cerise) on "rival", ringed on "promised".
+- E k4 (18400), lines 101-103: LESSON 3 claps on "Three" (whip ends at L(101) + 0.08); SMALL FIRST, BIG LATER on "small";
+  NETFLIX SUBSCRIBERS · ONE SCALE (12.3M = 1150 px): 2000 a sliver, 292K on "few"; 2009 the bar runs out from "Nine", 12.3M;
+  42× (cerise) on "forty" (IN 9 YEARS · NETFLIX S-1 (2002), 10-K FOR 2009); right: ch4 E's frames at their scale (ONE FRAME =
+  1,000 TITLES): STREAMING · JAN 16, 2007, one cerise frame, ~1,000 on "thousand", the DVD library's 70 frames dim behind it;
+  cerise rings round the two small things on "Both", round 42× on "not".
+- F k5 (23000), lines 104-108: close on the left half: YOUR MONEY on "money"; AN EXAMPLE BILL (`items.Bill`: ILLUSTRATION · NO
+  REAL COMPANY, label rows with grey bars, no figures): ACCOUNT FEE ringed on "fees", PAPER BILL FEE on "pay", EXIT FEE
+  underlined on "leaving", THE HASSLE (cerise tag) on "hassle"; a cerise sticker A RIVAL: ZERO FEES on "rival", the two ringed
+  fees struck on "remove". Line 106 pulls back: an editor's tape note ASK, OF ANY BUSINESS / WHICH PROFITS / NEED NO RIVAL? on
+  "ask"; line 107: P07 (a TV showing Netflix) with a cerise NO GUARANTEE stamp on "guaranteed", four generic screens (OTHER
+  SERVICES · DRAWN) on "many"; line 108: LESSONS 1–3: NETFLIX TOO on "same", A FAIR DEAL, OR THEY GO (cerise) on "Customers", a
+  cerise arrow out RIGHT on "stay". The camera leaves at E(108) − 1.05 and lands at E(108) − 0.02 on reel 6's tape note, the
+  chapter's last key at `ctx.t_final` (zoom 0.30 · 1.008, `ctx.P_END` at 60 % across, the frame's top at y = 13400: the note
+  at 7-33 % across). `ctx.end_at` / `ctx.end_px` / `ctx.end_cam` hand the fixed point to finale.py.
+
+### The finale (`chapters/finale.py`, lines 109-110, then the hold to 461.95)
+- Reel 6's note (planted at `ctx.t_final` = 445.72 by scene.py) reads END OF REEL 6 · EDITOR'S NOTE / THE $50M ASKING PRICE; its
+  accent row ≈ EVERY 9.7 HOURS pencils on on "ten hours" (`TapeNote(accent_t=)`, new); half a disc (ch1 A's unit) on the
+  leader beside it on "fifty" + $50M; a second tape on the table below on "revenue": AT 2025 REVENUE / $45.2B ÷ 8,760 HOURS /
+  ≈ $5.2M AN HOUR (`F.FINALE_MATH`, `F.PER_HOUR_S`). The camera holds with a 2 % push about P_END.
+- From E(109) + 0.08 = 452.81: ONE zoom about P_END (14 keys, smoothstep in log zoom, 1.75 s) to zoom 0.0495: the whole film
+  from 5.6 % (the table's title) to 60 % across, 17-66 % down; then a 1.2 % push to the last frame; `film.fade_out` 0.6.
+- The six editor's notes are re-set big during the pull-back (`items.ReTape`, new: anchored at their outer end, the
+  two rows `F.PAYOFF_BIG` cross-fading in, z 96), zig-zag top to bottom: THE $50M NO / THE MISTAKE CAME LATER · LATE FEES /
+  16.1% OF REVENUE · TWO VERSIONS / ONE ANSWER: NO · THE FIGHT BACK / $400M–$450M GIVEN UP · THE MISTAKE / IT BLINKED · THE $50M
+  ASKING PRICE / ≈ EVERY 9.7 HOURS (3400 tall; rows about 21 px (ink) and 24 px (cerise) cap height at 1080p). Line 110: reel 1's note swells on "famous"; a
+  cerise ring round reel 5's note on "costly" (+ an impact). Rule 5: nothing typed repeats lines 109-110.
+- Reel 5's tape note reworded (`F.PAYOFF[5]`): THE MISTAKE / IT BLINKED (was THE REAL MISTAKE / IT PULLED BACK = lines 85-86).
+
+### Sound pass
+- 312 cues (`sfx_cues.json`; boom 1, click 16, impact 23, marker 1, pencil 60, pop 62, riser 1, slide 24, snip 1, stamp 36, tick 18,
+  ticks 20, whoosh 49): 0.6-0.9 cues/s per chapter, the finale 0.56/s. Hand cues at the end of `finale.py` (`_sound`): **the ONE
+  boom** (0.5) + an impact on ch5 F's ring on "real" (346.82 s, "That was the real mistake"); soft reel ticks (`ticks` 0.16) under
+  each turn's swoop round the loop (the projector running); the cues stage 3 left silent on purpose: ch4 B's sticker flip
+  (whoosh 0.22), ch5 D's shop windows going dark (a soft tick on every third, 0.16); ch6 B: a tick on each cost row's word; ch6 C's
+  sticker flip (whoosh); the finale: an impact on "ten hours" (the 9.7 HOURS row), an impact with the ring on "costly", a riser
+  (0.2) under the last pull-back. Restrained: the rubber stamps (also those inside a `Shift`) at 0.6 instead of 1.0; the camera's
+  whooshes at <= 0.36 on the narrator's words and <= 0.55 in the pauses; **the texture sounds (pencil, slide, reel ticks, whoosh,
+  marker) at half gain while the narrator speaks** (stamps, slate claps, pops and impacts keep theirs: they are the hits). The
+  slates' clicks + thuds are their own cues; ch6's LESSON 2 / 3 slates fade in (no drop pop: they appear off-screen).
+- **Score** (`make_score.py`, synthesised like L022's: pure sine voices with soft partials, just intonation in A minor, nothing to
+  license, deterministic): one held chord per reel (Am, F, Dm, C, E (the blink: the dominant), F) with a few slow held notes on
+  top, swelling in after each reel's first line and dying away inside the turn (the turns' tape, loop and clapper are heard
+  alone); the finale settles on A minor and holds through the end screen, 5 dB lower once the voice has ended. `audio/score.wav`
+  (re-run the script to rebuild it).
+- Mix: `mix_soundtrack.py --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level
+  0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -1.5 dBTP, LRA 2.2**, no clipping (sample peak 0.84); the ducked
+  score stem -33.5 LUFS (felt, not followed). Voice band check (`scratchpad/L023/s4/audio_check.py`: 100 ms windows where the
+  voice is above -34 dBFS, voice vs effects + score in 1-4 kHz): 272 of 3,740 voiced windows have effects + score within 6 dB of
+  the voice (396 before the texture sounds were halved under speech; the same measure gives 376 on L022's accepted mix): short
+  overlaps, mostly a stamp, clap or tick landing on its word or the quiet tail of a word. The ending is clean: the voice ends at
+  456.6 s, the score holds the end screen at about -27 dBFS and fades to silence with the picture's 0.6 s fade (-127 dBFS in the
+  last 50 ms).
+- **A plain `tools/film_build.sh ... final` would drop the score** (its mix has no `--music`): re-run the mix command above, and
+  render with the mix muxed in (as here).
+
+### Render and review
+- Render (`scratchpad/L023/s4/render_full.sh`): `render.py --size 1920x1080` in two sequential halves (0-231 s, 231-461.95 s; video
+  only, 3 workers each, 2,029 s + 1,828 s), joined losslessly. The tape-note timing change (scene.py, above) came after half A had
+  started: the three half-A turns were re-rendered as 31-frame segments (`segments.py`: frames 1770-1800, 3193-3223, 5572-5602;
+  seams 40.6-41.8 dB PSNR against the full render) and spliced in frame-exactly (`splice2.py`: streamed, yuv420p, re-encoded
+  crf 16; 93 frames replaced). Then `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 13,859 frames, 461.97 s
+  (7:42.0), 1920x1080, 30 fps, -15.0 LUFS, LRA 2.2, true peak -1.5 dBFS**; `burn_captions.py --style highlighter` (929 s) ->
+  `out/final_captions.mp4`; `--srt-only` -> `out/captions.srt` (216 cues).
+- Reviewed on the render (sheets kept in `out/review_*.jpg`): 24 evenly spaced frames (`review_sheet24.jpg`), every turn at 8
+  moments (`review_turns.jpg`: the note is complete when the camera arrives and stays sharp about 0.5 s, the swoop, the slate,
+  the arrival), chapter 6 at its hits (`review_ch06_render.jpg`), the finale (`review_finale_render.jpg`), the captioned film
+  (`review_captions.jpg`: captions in their band over the perforations, never on a figure), the join at 231.0 s (seamless).
+  `out/contact_ch06.jpg` / `contact_ch07.jpg` re-probed with the final code.
+- **End screen, measured** (`scratchpad/L023/s4/endcheck.py` on the render, the right 40 % above the 74 % line, every 0.5 s from
+  445.955 s to the end): no colour at all (max channel spread 13: no cerise, no ink) and no drawn thing; the only pixels under
+  luminance 110 are the vignette's smooth darkening in the top-right corner (y < 140 px) during the hold. The burned captions of
+  lines 109-110 run in their band at the bottom (to 456.6 s), as in L022.
+- Found and fixed during the review: ch6 B's pile (16 a row, cell 84) left an empty middle: now 15 a row, cell 96; B's
+  waterfall rows showed `?` placeholders before their words (removed); C's rental case was hidden by its sticker (case bigger,
+  sticker on its corner); F's A RIVAL text ran into the question tape (now on the sticker: A RIVAL: ZERO FEES), THE HASSLE tag
+  overlapped the TV photo (fades before it drops in), F's bottom lines sat on the 74 % line (raised); D's left pin label touched
+  the frame's edge (moved in); the move out of F onto the tape note eased (peak screen speed 402, the turns 356-379); the
+  end-hold zoom 0.38 of LAYOUT cut the note at the frame's left edge (0.30); the six re-set notes' small rows measured 18 px
+  (now about 21 px); the LESSON 2 / 3 slates' drop pop landed on the previous line's last word (they fade in, silent); the
+  reel turns' tape notes were legible only about 0.3 s (stuck on earlier, see scene.py). Sound: the CHAPTER 11 stamp inside a
+  `Shift` still cued at full gain and two hand whooshes were doubled (fixed in `_sound`).
+- Judged at full speed by timing (no playback here): the turns are fast by nature (the 2.0 s pause is set by the frozen voice;
+  the swoop round the loop peaks about 360 screen px/frame at 4K, like the inner whips), but each tape note now reads for about
+  half a second and every slate title for about 0.6 s, and the finale re-sets all six notes for six seconds.
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **7.3** (frame 0's composition after the NO stamp has landed and its shake ended, the camera not yet
+  moving: the question, $50M, half a disc, the tag, the sources and the NO stamp; 7.15 still has the shake, 7.45 the start of the
+  whip). Long films use no `thumb_cut`. Looked at full size: `output/L023_netflix_blockbuster_thumb.png`, 1440 x 810, 1.51 MB.
+  At phone size $50M reads big; the question (about 4 % of the thumbnail's height per line) is mid-size and the NO stamp small.
+- `meta.json` description shortened from 3,259 to 3,061 bytes (the summary's list of topics, a few source labels, the token-unit
+  sentence) and corrected/extended: "the founders' photos are later ones" (P09 Randolph is a later photo too) and "Not
+  affiliated with Netflix, Blockbuster or Dish."; every source and URL kept, the accounts-differ note and the drawings /
+  recreations line kept. **As `pipeline/upload.py` `build_body` builds it (chapters + 8 photo credits at the fullest level, with
+  the license links, AI line, subscribe line, 4 hashtags): 4,891 bytes** (limit 5,000; it was 5,089, which would have dropped
+  the license links). The localized descriptions fall back to summary + subscribe line (summary + the English text is over
+  5,000: the uploader's rule, as before).
+- `python3 tools/film_spec.py films/L023_netflix_blockbuster` -> `pipeline/specs/L023_netflix_blockbuster.json` (title 53
+  characters, 118 scenes = 110 lines + 8 photos), `output/L023_netflix_blockbuster.mp4` (re-encoded crf 21 from the captioned
+  master: 811 MB, 461.97 s, 1920x1080, 14 Mb/s), `output/L023_netflix_blockbuster_thumb.png`, `output/..._chapters.txt`: 10
+  chapters, first at 0:00, the shortest 21 s: 0:00 The $50M no · 0:38 How Netflix started · 1:01 Late fees: 16% of revenue ·
+  1:27 The subscription · 1:48 The 2000 meeting, two versions · 3:08 The fight back: Total Access · 4:01 Streaming starts small ·
+  4:22 The blink and the fall · 5:49 Netflix today · 6:26 Three lessons.
+- Disk: the render halves, chunks, caption chunks, the 720p drafts (`out/draft_ch0*.mp4`), the probe stills and the score stem
+  (`audio/mix_music.wav`) deleted; kept `out/final.mp4` (clean master, the thumbnail's source), `out/final_captions.mp4`,
+  `out/captions.srt`, the contact sheets, strips and `out/review_*.jpg`.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the score and the effects by measurement only (levels, the voice band); the
+  turns' speed by timing and frames.
+- The end-hold (446-453 s): reel 6's tail, the note and the half disc sit in the top-left, the math tape below; the rest of the
+  left 60 % is plain table (the right 40 % must be). Calm, but sparse.
+- ch6 F's bill is an illustration (ACCOUNT FEE, PAPER BILL FEE, EXIT FEE: generic examples of fees people keep paying, labelled
+  ILLUSTRATION · NO REAL COMPANY, grey bars, no figures).
+- ch6 D's rail reads BLOCKBUSTER KEPT ITS LATE FEES from SEPT 1999 (Netflix's no-late-fee subscription, S-1) to JAN 1, 2005
+  (dropped at its company stores, 10-K for 2004): both dates are the old spec's; the wording is the film's.
+- 325M+ PAID MEMBERSHIPS (figure + its unit) echoes the spoken "three hundred and twenty-five million paid memberships", as
+  earlier chapters' figure labels do (~3,000 US STORES LEFT, 84,300 EMPLOYEES).
+- ch3 D (stage 2) builds its pitch diagram one element per word: from about 145 to 148 s the lower part of that frame is still
+  empty. Left as built.
+
+### Added in stage 4
+- `items.py`: `TapeNote` (`accent_t=`, `accent_rgb=`, drawn in parts: `paper` / `rows`), `ReTape`, `Bill`; `Tokens`: a paint back
+  to 'ink' fades from the previous style. `facts.py` stage-4 block (all asserted; `python3 facts.py` passes): `DVD_SPAN`,
+  `DVD_YEARS`, `SRC_DVD`, `STREAM_FROM`, `MEMBERS_NOTE`, `Q3_PERIOD`, `SRC_N26`, `Q3_PILE` 128.7, `Q3_CUTS`, `Q3_OP_TOK` 44.5,
+  `Q3_ROWS`, `CENTS_S`, `HOURS_YEAR`, `FINALE_MATH`, `PAYOFF_BIG`; `PAYOFF[5]` and `PAYOFF[6]` reworded. `make_score.py`.
+- `scene.py`: reels 1-5 stick their tape note on at E(last) − 0.25 (off-screen, while the camera leaves station F) instead of
+  E + 0.1, so it is complete when the camera arrives (legible about 0.55 s in the turn instead of about 0.3 s); reel 6 at
+  `ctx.t_final`.
+- `script.json`: `hero` / `typed` of lines 87-110 rewritten to what is built (text / spoken / gap_after diffed: unchanged);
+  `make_beats.py` re-run: 0 warnings. `photos.json`: P08 removed (unused), recreation R9 added. `credits.md` written (8 photos,
+  all free, R0-R9). `meta.json`: `thumb_t` 7.3; description shortened (see "Thumbnail and pipeline").
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Visited | Tape note planted after it | State |
@@ -412,9 +570,9 @@ motif: **ONE TOKEN = $100M** (Blockbuster = rental CASES, Netflix = DISCS). The 
 | 2 The late fee | `chapters/ch02.py` | 17-29 | 61.32 | 106.77 | 45.4 s | 148 | L -> R | LATE FEES · 16.1% OF REVENUE (right) | BUILT (stage 2) |
 | 3 The meeting | `chapters/ch03.py` | 30-47 | 108.77 | 186.06 | 77.3 s | 232 | R -> L | TWO VERSIONS · ONE ANSWER: NO (left) | BUILT (stage 2) |
 | 4 The fight back | `chapters/ch04.py` | 48-65 | 188.06 | 260.16 | 72.1 s | 217 | L -> R | THE FIGHT BACK · $400M–$450M GIVEN UP (right) | BUILT (stage 3) |
-| 5 The blink | `chapters/ch05.py` | 66-86 | 262.16 | 347.54 | 85.4 s | 269 | R -> L | THE REAL MISTAKE · IT PULLED BACK (left) | BUILT (stage 3) |
-| 6 The lessons | `chapters/ch06.py` | 87-108 | 349.54 | 445.63 | 96.1 s | 306 | L -> R | $50M TODAY · ≈ EVERY 9.7 HOURS (right) | placeholder |
-| Finale | `chapters/finale.py` | 109-110 | 446.23 | 456.62 | 10.4 s + 5.33 s tail (end 461.95) | 33 | the whole film | (re-set the six tape notes big) | placeholder |
+| 5 The blink | `chapters/ch05.py` | 66-86 | 262.16 | 347.54 | 85.4 s | 269 | R -> L | THE MISTAKE · IT BLINKED (left; stage 4) | BUILT (stage 3) |
+| 6 The lessons | `chapters/ch06.py` | 87-108 | 349.54 | 445.63 | 96.1 s | 306 | L -> R | THE $50M ASKING PRICE · ≈ EVERY 9.7 HOURS (right) | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 109-110 | 446.23 | 456.62 | 10.4 s + 5.33 s tail (end 461.95) | 33 | the whole film | (the six tape notes re-set big) | BUILT (stage 4) |
 
 Words: 1,383 spoken. Pauses between chapters: 2.00 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 The spoken text of each line: `script.json` (its `hero` / `typed` fields are the plan for each line; LAYOUT.md groups
@@ -539,8 +697,6 @@ Scratch tools (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-5
       drafts; the four chapter-1 fixes; STATE.md updated.
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts, frames at every hit word; STATE.md updated.
-- [ ] Stage 4: chapter 6 (ends ON its tape note, P_END at about 60 %), `chapters/finale.py` (one zoom about P_END, the six
-      tape notes re-set big), continuity and sound passes (the slates' clicks are cued already; one boom: ch5's "That
-      was the real mistake" or ch3's PASSED), full 1080p render and review, `credits.md`, `thumb_t` (frame 0 holds still
-      about 2 s: the question, $50M and the tag), `tools/film_spec.py`.
+- [x] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes, score, full 1080p render and review,
+      `credits.md`, `thumb_t` 7.3, `tools/film_spec.py` (see "Done (stage 4)").
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job.
