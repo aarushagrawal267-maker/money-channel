@@ -1,0 +1,115 @@
+{
+ "id": "L022_compounding",
+ "format": "long",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 7.6,
+ "remake_of": "L002_compounding",
+ "title": "Compound Interest Explained: Same $96K, 2.4x the Money",
+ "description": "Two people each invest $96,000. One ends up with about $494,000, the other about $203,000. The difference is compound interest, and it comes down to four numbers: how much you put in, the rate, time, and the leaks (fees, inflation and taxes). We work through each one with simple examples, the Rule of 72, the real cost of a 1% fee, and nominal vs real returns.\n\nAssumptions: all returns are illustrations, not forecasts. 7% a year before fees unless stated (other rates shown for comparison), monthly contributions at the end of each month, 3% yearly inflation, fees modelled as a reduction in the yearly return, no taxes in the examples. Real investments go up and down and can lose money. Tax-advantaged account rules vary by country. Maya and Sam are an example. The snowy hill, the snowball and the snow blocks (one block = $1,000) are illustrations drawn for this video.\n\nSource: S&P 500 total return in 2008 (-36.55%, dividends included): Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\n\nFor education only. Not financial advice.\n\n#compoundinterest #personalfinance #investing #ruleof72 #moneymath",
+ "tags": [
+  "compound interest",
+  "compound interest explained",
+  "rule of 72",
+  "investing for beginners",
+  "personal finance",
+  "start investing early",
+  "investment fees",
+  "inflation",
+  "real return",
+  "money math",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Interés compuesto: los mismos $96K, 2.4x más dinero",
+   "summary": "Dos personas invierten $96,000 cada una. Una termina con unos $494,000 y la otra con unos $203,000. La diferencia es el interés compuesto, y depende de cuatro números: cuánto aportas, la tasa, el tiempo y las fugas (comisiones, inflación e impuestos)."
+  },
+  "pt": {
+   "title": "Juros compostos: os mesmos $96K, 2.4x mais dinheiro",
+   "summary": "Duas pessoas investem $96,000 cada uma. Uma termina com cerca de $494,000, a outra com cerca de $203,000. A diferença são os juros compostos, que dependem de quatro números: quanto você aplica, a taxa, o tempo e os vazamentos (taxas, inflação e impostos)."
+  },
+  "hi": {
+   "title": "कंपाउंड इंटरेस्ट समझिए: वही $96K, पर 2.4x पैसा",
+   "summary": "दो लोग, दोनों $96,000 निवेश करते हैं। एक के पास आख़िर में करीब $494,000 होते हैं, दूसरे के पास करीब $203,000। फ़र्क है कंपाउंड इंटरेस्ट का, जो चार चीज़ों पर टिका है: आप कितना लगाते हैं, रिटर्न की दर, समय, और रिसाव (फीस, महंगाई और टैक्स)।"
+  },
+  "id": {
+   "title": "Bunga Majemuk: Sama-sama $96K, Hasilnya 2.4x Lipat",
+   "summary": "Dua orang masing-masing berinvestasi $96,000. Satu berakhir dengan sekitar $494,000, yang lain sekitar $203,000. Bedanya adalah bunga majemuk, yang ditentukan empat angka: berapa yang Anda setor, tingkat imbal hasil, waktu, dan kebocoran (biaya, inflasi, dan pajak)."
+  },
+  "de": {
+   "title": "Zinseszins erklärt: gleiche $96K, 2.4x so viel Geld",
+   "summary": "Zwei Menschen investieren je $96,000. Einer hat am Ende rund $494,000, der andere rund $203,000. Der Unterschied ist der Zinseszins, und er hängt an vier Zahlen: wie viel Sie einzahlen, die Rendite, die Zeit und die Lecks (Gebühren, Inflation und Steuern)."
+  },
+  "fr": {
+   "title": "Les intérêts composés : mêmes $96K, 2.4x plus d'argent",
+   "summary": "Deux personnes investissent chacune $96,000. L'une finit avec environ $494,000, l'autre avec environ $203,000. La différence, ce sont les intérêts composés, qui reposent sur quatre chiffres : combien vous investissez, le taux, le temps et les fuites (frais, inflation et impôts)."
+  }
+ },
+ "sources": [
+  "Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills (S&P 500 total return in 2008, -36.55%, dividends included): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+ ],
+ "disclaimer": "Illustrations · assumed returns · not investment advice",
+ "thumbnail": {
+  "big": "2.4X",
+  "line": "SAME $96K INVESTED",
+  "tag": "THE 4 NUMBERS",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/piggy_bank_coins.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "chapters": [
+  {
+   "title": "Same $96K, 2.4x the money",
+   "line": 1
+  },
+  {
+   "title": "What compound interest is",
+   "line": 10
+  },
+  {
+   "title": "Lever 1: the amount",
+   "line": 19
+  },
+  {
+   "title": "Lever 2: the rate",
+   "line": 29
+  },
+  {
+   "title": "Bigger swings, and 2008",
+   "line": 33
+  },
+  {
+   "title": "Lever 3: time and the Rule of 72",
+   "line": 40
+  },
+  {
+   "title": "The cost of waiting 10 years",
+   "line": 47
+  },
+  {
+   "title": "Lever 4: fees, inflation, taxes",
+   "line": 53
+  },
+  {
+   "title": "Which lever wins?",
+   "line": 67
+  },
+  {
+   "title": "What to do with this",
+   "line": 76
+  }
+ ],
+ "end_screen": {
+  "start": 375.08,
+  "end": 391.082,
+  "after_line": 78,
+  "note": "the last 16 s start 0.33 s after line 78 ends (E(78) = 374.75); from then on the right 40 % of the frame stays plain snow (scene.P_END fixed point, see LAYOUT.md)"
+ }
+}

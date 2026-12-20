@@ -1,0 +1,621 @@
+{
+ "title": "Compound Interest Explained: Same $96K, 2.4x the Money",
+ "takes": [
+  {
+   "take": "T01_the_snowball",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Two friends each invest the same $96,000.",
+     "spoken": "Two friends each invest the same ninety-six thousand dollars.",
+     "hero": "FRAME 0: the question in big type and two piles of snow blocks already built on the snow (ONE BLOCK = $1,000): the same 96 white blocks at the foot of each, orange growth on top; SAM $203K, MAYA $494K; an orange ring of the two white bases on 'same'",
+     "typed": "SAME $96,000 IN. · WHY 2.4× THE MONEY? · MAYA $494K · SAM $203K · ONE BLOCK = $1,000 · AT 65",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "At 65, one has about $200,000.",
+     "spoken": "At sixty-five, one has about two hundred thousand dollars.",
+     "hero": "Sam's pile lit: $203K underlined",
+     "typed": "SAM · AT 65 · $203K"
+    },
+    {
+     "id": 3,
+     "text": "The other has almost half a million.",
+     "spoken": "The other has almost half a million.",
+     "hero": "Maya's pile lit: $494K underlined in orange",
+     "typed": "MAYA · AT 65 · $494K",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "Maya puts in $200 a month, starting at 25.",
+     "spoken": "Maya puts in two hundred dollars a month, starting at twenty-five.",
+     "hero": "an age ruler 25 -> 65 in the snow; Maya's deposits as a long thin strip from 25 to 65 ($200 a month, 40 years)",
+     "typed": "AGE 25 ... 65 · MAYA · $200 / MONTH · 40 YEARS"
+    },
+    {
+     "id": 5,
+     "text": "Sam waits until 45, then puts in $400 a month to catch up.",
+     "spoken": "Sam waits until forty-five, then puts in four hundred a month to catch up.",
+     "hero": "Sam's strip: empty dashed from 25 to 45, then twice as tall from 45 to 65; both strips = $96,000 (same area)",
+     "typed": "SAM · $400 / MONTH · 20 YEARS · = $96,000 · = $96,000"
+    },
+    {
+     "id": 6,
+     "text": "Sam saved twice as hard. Yet Maya ends up with almost two and a half times as much.",
+     "spoken": "Sam saved twice as hard. Yet Maya ends up with almost two and a half times as much.",
+     "hero": "balance by age, two curves drawing on (assumed 7%): Maya's from 25, Sam's from 45; they end at $494K and $203K; 2.4×",
+     "typed": "BALANCE BY AGE · ASSUMED 7% A YEAR · $494K · $203K · 2.4×"
+    },
+    {
+     "id": 7,
+     "text": "Same dollars in. The only difference was when they went in.",
+     "spoken": "Same dollars in. The only difference was when they went in.",
+     "hero": "the two deposit strips under the curves, equal; Maya's head start (25 to 45) ringed in orange",
+     "typed": "20 YEARS EARLIER"
+    },
+    {
+     "id": 8,
+     "text": "That gap is compound interest, and it comes down to just four numbers.",
+     "spoken": "That gap is compound interest, and it comes down to just four numbers.",
+     "hero": "the snowball reveal: a small snowball on the snow and its track; four trail signs wait face down (dashed)",
+     "typed": "COMPOUND INTEREST · 1 · 2 · 3 · 4"
+    },
+    {
+     "id": 9,
+     "text": "You'll see how each one works, and which one people underestimate the most.",
+     "spoken": "You'll see how each one works, and which one people underestimate the most.",
+     "hero": "the four signs flip up: AMOUNT, RATE, TIME, LEAKS; an orange '?' marks the one most underestimated (not named)",
+     "typed": "AMOUNT · RATE · TIME · LEAKS · ?",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "Say you invest $10,000, and it earns 7% a year.",
+     "spoken": "Say you invest ten thousand dollars, and it earns seven percent a year.",
+     "hero": "$10,000 as one bar of ten white blocks; 7% A YEAR",
+     "typed": "$10,000 · 7% / YEAR"
+    },
+    {
+     "id": 11,
+     "text": "That rate is just an example for this video, not a promise.",
+     "spoken": "That rate is just an example for this video, not a promise.",
+     "hero": "a stamp on the 7%: ASSUMED",
+     "typed": "ASSUMED · AN EXAMPLE"
+    },
+    {
+     "id": 12,
+     "text": "After one year, you've earned $700.",
+     "spoken": "After one year, you've earned seven hundred dollars.",
+     "hero": "YEAR 1: 7% × $10,000 = $700; an orange block of $700 on top of the bar",
+     "typed": "YEAR 1 · 7% × $10,000 = $700"
+    },
+    {
+     "id": 13,
+     "text": "In year two, you earn 7% on $10,700, not just on $10,000.",
+     "spoken": "In year two, you earn seven percent on ten thousand seven hundred, not just on ten thousand.",
+     "hero": "YEAR 2: 7% × $10,700: the $700 is now part of the base",
+     "typed": "YEAR 2 · 7% × $10,700"
+    },
+    {
+     "id": 14,
+     "text": "So you make $749. That extra $49 is interest on your interest.",
+     "spoken": "So you make seven hundred and forty-nine dollars. That extra forty-nine is interest on your interest.",
+     "hero": "= $749; the $49 sliver pulled out and ringed in orange",
+     "typed": "= $749 · +$49"
+    },
+    {
+     "id": 15,
+     "text": "It looks tiny. But each year's growth joins the pile, and a bigger pile earns more.",
+     "spoken": "It looks tiny. But each year's growth joins the pile, and a bigger pile earns more.",
+     "hero": "the loop: a small snowball rolls a lap; each lap adds a layer (the compounding loop drawn as a track)",
+     "typed": "THE LOOP · EARNS · ADDED · BIGGER"
+    },
+    {
+     "id": 16,
+     "text": "By year 30, you earn almost $5,000 in a single year, without adding a cent.",
+     "spoken": "By year thirty, you earn almost five thousand dollars in a single year, without adding a cent.",
+     "hero": "thirty columns, one per year ($10,000 at 7%, nothing added); each year's growth in orange; year 30's growth $4,980",
+     "typed": "$10,000 AT 7%, NOTHING ADDED · YEAR 30 · +$4,980 IN ONE YEAR"
+    },
+    {
+     "id": 17,
+     "text": "Simple interest, paid only on the first $10,000, ends at $31,000.",
+     "spoken": "Simple interest, paid only on the first ten thousand, ends at thirty-one thousand dollars.",
+     "hero": "a dashed straight line over the columns: SIMPLE $31,000",
+     "typed": "SIMPLE · $31,000"
+    },
+    {
+     "id": 18,
+     "text": "Compounding ends at about $76,000: more than double, because the growth was allowed to grow.",
+     "spoken": "Compounding ends at about seventy-six thousand. More than double, because the growth was allowed to grow.",
+     "hero": "COMPOUND $76,123 at the top of the curve; 2.5× next to $31,000; an orange arrow runs out to the bend",
+     "typed": "COMPOUND · $76,123 · 2.5×",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T02_the_amount",
+   "lines": [
+    {
+     "id": 19,
+     "text": "The four levers: how much you put in, the rate it grows at, how long it grows, and what leaks out.",
+     "spoken": "The four levers. How much you put in, the rate it grows at, how long it grows, and what leaks out.",
+     "hero": "the one-line idea: AMOUNT × (1 + RATE) ^ TIME, where the rate is what is left after the leaks; each part lights on its word",
+     "typed": "AMOUNT × (1 + RATE) ^ TIME · RATE = AFTER FEES, TAXES, INFLATION"
+    },
+    {
+     "id": 20,
+     "text": "Lever one: the amount. Most people invest a little every month.",
+     "spoken": "Lever one: the amount. Most people invest a little every month.",
+     "hero": "LEVER 1 sign; twelve little month blocks drop onto a pile",
+     "typed": "LEVER 1 · THE AMOUNT"
+    },
+    {
+     "id": 21,
+     "text": "So take $300 a month for 30 years, at the same assumed 7%.",
+     "spoken": "So take three hundred dollars a month, for thirty years, at the same assumed seven percent.",
+     "hero": "the base case card: $300 / MONTH · 30 YEARS · 7% A YEAR (ASSUMED)",
+     "typed": "OUR BASE CASE · $300 / MONTH · 30 YEARS · 7%"
+    },
+    {
+     "id": 22,
+     "text": "You'd put in $108,000 of your own money.",
+     "spoken": "You'd put in one hundred and eight thousand dollars of your own money.",
+     "hero": "108 white blocks stack up (ONE BLOCK = $1,000): YOU PUT IN $108,000",
+     "typed": "YOU PUT IN · $108,000"
+    },
+    {
+     "id": 23,
+     "text": "At the end, you'd have about $350,000.",
+     "spoken": "At the end, you'd have about three hundred and fifty thousand.",
+     "hero": "orange growth blocks pile on top: 351 blocks: $351K AFTER 30 YEARS",
+     "typed": "$351K · AFTER 30 YEARS"
+    },
+    {
+     "id": 24,
+     "text": "About 70% of that pile is growth. Your own money is the smaller slice.",
+     "spoken": "About seventy percent of that pile is growth. Your own money is the smaller slice.",
+     "hero": "the pile split: 243 orange = 69% GROWTH, 108 white = 31% YOURS",
+     "typed": "69% GROWTH · 31%"
+    },
+    {
+     "id": 25,
+     "text": "This lever is a straight line: double what you put in, and you double what you end up with.",
+     "spoken": "This lever is a straight line. Double what you put in, and you double what you end up with.",
+     "hero": "monthly amount -> value after 30 years on a straight ruled line",
+     "typed": "STRAIGHT LINE · 2× IN = 2× OUT"
+    },
+    {
+     "id": 26,
+     "text": "$100 a month becomes about $117,000. $500 a month, about $585,000.",
+     "spoken": "One hundred a month becomes about one hundred and seventeen thousand. Five hundred a month, about five hundred and eighty-five thousand.",
+     "hero": "three columns on the line: $100 -> $117K, $300 -> $351K, $500 -> $585K",
+     "typed": "$100 · $117K · $300 · $351K · $500 · $585K"
+    },
+    {
+     "id": 27,
+     "text": "Raise it by 3% every year as your income grows, and you'd end with about $480,000.",
+     "spoken": "Raise it by three percent every year as your income grows, and you'd end with about four hundred and eighty thousand.",
+     "hero": "two bars: SAME $300 $351K vs RAISED 3% A YEAR $481K (you put in $171K)",
+     "typed": "SAME $300 · $351K · RAISED 3% A YEAR · $481K"
+    },
+    {
+     "id": 28,
+     "text": "You don't need a big amount to start. Whatever you add goes straight into the machine.",
+     "spoken": "You don't need a big amount to start. Whatever you add goes straight into the machine.",
+     "hero": "a small snowball, blocks rolling into it; an orange arrow out to the bend",
+     "typed": "START WITH WHAT YOU CAN",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T03_the_rate",
+   "lines": [
+    {
+     "id": 29,
+     "text": "Lever two: the rate. Keep $300 a month for 30 years, and change only the rate.",
+     "spoken": "Lever two: the rate. Keep three hundred a month for thirty years, and change only the rate.",
+     "hero": "LEVER 2 sign; four dashed columns wait: 3% 5% 7% 9%",
+     "typed": "LEVER 2 · THE RATE · $300 / MONTH · 30 YEARS"
+    },
+    {
+     "id": 30,
+     "text": "At 3%, about $174,000. At 5%, about $245,000.",
+     "spoken": "At three percent, about one hundred and seventy-four thousand. At five, about two hundred and forty-five thousand.",
+     "hero": "columns 3% $174K and 5% $245K",
+     "typed": "3% · $174K · 5% · $245K"
+    },
+    {
+     "id": 31,
+     "text": "At 7%, $351,000. And at 9%, over half a million.",
+     "spoken": "At seven, three hundred and fifty-one thousand. And at nine, over half a million.",
+     "hero": "columns 7% $351K and 9% $511K",
+     "typed": "7% · $351K · 9% · $511K"
+    },
+    {
+     "id": 32,
+     "text": "Going from 7% to 9% adds about $160,000. Two points, and the result grows by almost half.",
+     "spoken": "Going from seven to nine percent adds about one hundred and sixty thousand dollars. Two points, and the result grows by almost half.",
+     "hero": "the gap between the 7% and 9% columns hatched orange: +$160K, +46%",
+     "typed": "+$160K · +46%"
+    },
+    {
+     "id": 33,
+     "text": "So people chase higher rates. But higher expected returns almost always come with bigger swings.",
+     "spoken": "So people chase higher rates. But higher expected returns almost always come with bigger swings.",
+     "hero": "a calm line and a jagged line (ILLUSTRATION)",
+     "typed": "ILLUSTRATION"
+    },
+    {
+     "id": 34,
+     "text": "In 2008, the S&P 500, a basket of 500 large US companies, lost over a third of its value.",
+     "spoken": "In two thousand and eight, the S and P five hundred, a basket of five hundred large US companies, lost over a third of its value.",
+     "hero": "a photo of the New York Stock Exchange; 2008: S&P 500 −36.55% (total return, dividends included) as a bar falling; source Damodaran, NYU Stern",
+     "typed": "S&P 500 · 2008 · −36.55% · TOTAL RETURN, DIVIDENDS INCLUDED"
+    },
+    {
+     "id": 35,
+     "text": "And losses hurt more than gains help.",
+     "spoken": "And losses hurt more than gains help.",
+     "hero": "a scale: gain and loss weights",
+     "typed": ""
+    },
+    {
+     "id": 36,
+     "text": "Rise 50%, then fall 50%, and the average return is zero. But $10,000 has become $7,500.",
+     "spoken": "Rise fifty percent, then fall fifty percent, and the average return is zero. But ten thousand dollars has become seven thousand five hundred.",
+     "hero": "steps: $10,000 -> +50% $15,000 -> −50% $7,500; AVERAGE: 0%",
+     "typed": "$10,000 · +50% · $15,000 · −50% · $7,500 · AVERAGE 0%"
+    },
+    {
+     "id": 37,
+     "text": "Be careful with anyone promising high returns with little or no risk.",
+     "spoken": "Be careful with anyone promising high returns with little or no risk.",
+     "hero": "a warning sign on the snow (orange)",
+     "typed": "WARNING"
+    },
+    {
+     "id": 38,
+     "text": "Guaranteed big returns, pressure to act fast, profits that never dip: classic warning signs of a scam.",
+     "spoken": "Guaranteed big returns, pressure to act fast, profits that never dip. Those are classic warning signs of a scam.",
+     "hero": "three red-flag cards land one by one",
+     "typed": "GUARANTEED · ACT NOW · NEVER DOWN"
+    },
+    {
+     "id": 39,
+     "text": "A slightly better rate is powerful. A too-good-to-be-true rate is a trap.",
+     "spoken": "A slightly better rate is powerful. A too-good-to-be-true rate is a trap.",
+     "hero": "two signs: BETTER RATE: POWERFUL / TOO GOOD TO BE TRUE: A TRAP; orange arrow out",
+     "typed": "POWERFUL · A TRAP",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T04_time",
+   "lines": [
+    {
+     "id": 40,
+     "text": "Lever three: time. This is the one people underestimate the most.",
+     "spoken": "Lever three: time. This is the one people underestimate the most.",
+     "hero": "LEVER 3 sign; the orange '?' of chapter 1 lands on TIME",
+     "typed": "LEVER 3 · TIME"
+    },
+    {
+     "id": 41,
+     "text": "A handy shortcut is the Rule of 72.",
+     "spoken": "A handy shortcut is the Rule of seventy-two.",
+     "hero": "the shortcut card: 72 over a fraction bar",
+     "typed": "THE SHORTCUT · 72"
+    },
+    {
+     "id": 42,
+     "text": "Divide 72 by your yearly return, and you get roughly how many years your money takes to double.",
+     "spoken": "Divide seventy-two by your yearly return, and you get roughly how many years your money takes to double.",
+     "hero": "72 ÷ RATE = YEARS TO DOUBLE",
+     "typed": "72 ÷ RATE = YEARS TO DOUBLE"
+    },
+    {
+     "id": 43,
+     "text": "At 3%, money doubles about every 24 years. At 7%, about every 10. At 9%, about every 8.",
+     "spoken": "At three percent, money doubles about every twenty-four years. At seven, about every ten. At nine, about every eight.",
+     "hero": "three rows of doubling marks: 24 / ~10 / 8 years",
+     "typed": "3% · 24 YEARS · 7% · ~10 · 9% · 8"
+    },
+    {
+     "id": 44,
+     "text": "So $10,000 invested once at 25, at 7%, roughly doubles every decade.",
+     "spoken": "So ten thousand dollars invested once at twenty-five, at seven percent, roughly doubles every decade.",
+     "hero": "an age ruler 25 35 45 55 65; one $10,000 snowball at 25",
+     "typed": "$10,000 · AGE 25"
+    },
+    {
+     "id": 45,
+     "text": "About $20,000 by 35, $39,000 by 45, $76,000 by 55, and almost $150,000 by 65.",
+     "spoken": "About twenty thousand by thirty-five, thirty-nine thousand by forty-five, seventy-six thousand by fifty-five, and almost one hundred and fifty thousand by sixty-five.",
+     "hero": "the balance doubles at each decade: $20K, $39K, $76K, $150K",
+     "typed": "$20K · $39K · $76K · $150K"
+    },
+    {
+     "id": 46,
+     "text": "The last decade adds more than the first three decades combined.",
+     "spoken": "The last decade adds more than the first three decades combined.",
+     "hero": "growth per decade: +$9.7K +$19.0K +$37.4K | +$73.6K vs $66K combined",
+     "typed": "+$73.6K · $66K"
+    },
+    {
+     "id": 47,
+     "text": "Back to $300 a month until 65. Start at 25, and you end with about $740,000.",
+     "spoken": "Back to three hundred a month until sixty-five. Start at twenty-five, and you end with about seven hundred and forty thousand.",
+     "hero": "three start lines on the age ruler; START AT 25 -> $741K",
+     "typed": "FROM 25 · $741K"
+    },
+    {
+     "id": 48,
+     "text": "Start at 35, about $350,000. Start at 45, about $150,000.",
+     "spoken": "Start at thirty-five, about three hundred and fifty thousand. Start at forty-five, about one hundred and fifty thousand.",
+     "hero": "START AT 35 -> $351K, START AT 45 -> $152K",
+     "typed": "35 · $351K · 45 · $152K"
+    },
+    {
+     "id": 49,
+     "text": "Waiting ten years saves you only $36,000 in contributions.",
+     "spoken": "Waiting ten years saves you only thirty-six thousand dollars in contributions.",
+     "hero": "36 white blocks: what waiting saves",
+     "typed": "SAVES $36,000"
+    },
+    {
+     "id": 50,
+     "text": "But it cuts your ending balance by more than half. That's nearly $400,000.",
+     "spoken": "But it cuts your ending balance by more than half. That's nearly four hundred thousand dollars.",
+     "hero": "$741K vs $351K, the lost part melted (dashed): −$391K",
+     "typed": "−$391K"
+    },
+    {
+     "id": 51,
+     "text": "Remember Maya? Her first ten years of deposits, just $24,000, end up as more than half of her final balance.",
+     "spoken": "Remember Maya? Her first ten years of deposits, just twenty-four thousand dollars, end up as more than half of her final balance.",
+     "hero": "Maya's pile from the hook again: the part grown from her first ten years lit: $260K of $494K (53%)",
+     "typed": "$24,000 · $260K · 53%"
+    },
+    {
+     "id": 52,
+     "text": "Your earliest dollars are the most valuable you'll ever invest, because they get the most doublings.",
+     "spoken": "Your earliest dollars are the most valuable you'll ever invest, because they get the most doublings.",
+     "hero": "a row of snowballs doubling; orange arrow out to the bend",
+     "typed": "",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T05_the_leaks",
+   "lines": [
+    {
+     "id": 53,
+     "text": "Lever four: the leaks. Fees, inflation and taxes.",
+     "spoken": "Lever four: the leaks. Fees, inflation and taxes.",
+     "hero": "LEVER 4 sign; three melt marks: FEES · INFLATION · TAXES",
+     "typed": "LEVER 4 · THE LEAKS"
+    },
+    {
+     "id": 54,
+     "text": "A fund fee of 1% a year sounds tiny. But it's charged on your whole balance, every year.",
+     "spoken": "A fund fee of one percent a year sounds tiny. But it's charged on your whole balance, every year.",
+     "hero": "1% / YEAR tag; the whole pile ringed",
+     "typed": "1% / YEAR"
+    },
+    {
+     "id": 55,
+     "text": "So it compounds against you.",
+     "spoken": "So it compounds against you.",
+     "hero": "the snowball melting a little each lap",
+     "typed": ""
+    },
+    {
+     "id": 56,
+     "text": "Same $300 a month for 30 years. With no fee, about $351,000.",
+     "spoken": "Same three hundred a month for thirty years. With no fee, about three hundred and fifty-one thousand.",
+     "hero": "four bars wait; NO FEE $351K",
+     "typed": "NO FEE · $351K"
+    },
+    {
+     "id": 57,
+     "text": "A 0.1% fee: about $344,000. A 1% fee: about $292,000.",
+     "spoken": "A zero point one percent fee, about three hundred and forty-four thousand. A one percent fee, about two hundred and ninety-two thousand.",
+     "hero": "0.1% $344K, 1% $292K (the melted part dashed)",
+     "typed": "0.1% · $344K · 1% · $292K"
+    },
+    {
+     "id": 58,
+     "text": "And a 2% fee: just $245,000.",
+     "spoken": "And a two percent fee, just two hundred and forty-five thousand.",
+     "hero": "2% $245K",
+     "typed": "2% · $245K"
+    },
+    {
+     "id": 59,
+     "text": "So a 1% fee quietly takes about one sixth of your final balance. That's almost $60,000.",
+     "spoken": "So a one percent fee quietly takes about one sixth of your final balance. That's almost sixty thousand dollars.",
+     "hero": "351 blocks; 58 of them melt (dashed): −$58K, 17%",
+     "typed": "−$58K · 17%"
+    },
+    {
+     "id": 60,
+     "text": "Next, inflation. At 3% a year, prices roughly double every 24 years. The Rule of 72 again.",
+     "spoken": "Next, inflation. At three percent a year, prices roughly double every twenty-four years. The Rule of seventy-two again.",
+     "hero": "what $100 buys, falling over 30 years: $41",
+     "typed": "$100 · $41 · 72 ÷ 3 = 24"
+    },
+    {
+     "id": 61,
+     "text": "So that $351,000 would only buy what about $145,000 buys today.",
+     "spoken": "So that three hundred and fifty-one thousand would only buy what about one hundred and forty-five thousand buys today.",
+     "hero": "the 351-block pile shrinks to 145 solid blocks; the rest dashed",
+     "typed": "$351K · $145K IN TODAY'S DOLLARS"
+    },
+    {
+     "id": 62,
+     "text": "That's nominal versus real: the number on your statement, versus what the money can actually buy.",
+     "spoken": "That's nominal versus real. The number on your statement, versus what the money can actually buy.",
+     "hero": "two tags: NOMINAL / REAL",
+     "typed": "NOMINAL · REAL"
+    },
+    {
+     "id": 63,
+     "text": "Taxes are the third leak. Many countries have accounts where investments grow without yearly tax.",
+     "spoken": "Taxes are the third leak. Many countries have accounts where investments grow without yearly tax.",
+     "hero": "a sheltered pile (a snow wall around it)",
+     "typed": "TAXES"
+    },
+    {
+     "id": 64,
+     "text": "Retirement accounts in the US, ISAs in the UK, tax-free savings accounts in Canada. The rules vary by country, so check yours.",
+     "spoken": "Retirement accounts in the US, ISAs in the UK, tax-free savings accounts in Canada. The rules vary by country, so check yours.",
+     "hero": "three labelled shelters: US 401(K), IRA · UK ISA · CANADA TFSA, RRSP",
+     "typed": "US · UK · CANADA · RULES VARY"
+    },
+    {
+     "id": 65,
+     "text": "Put the leaks together. Start with 7%, then take off a 1% fee and 3% inflation.",
+     "spoken": "Put the leaks together. Start with seven percent, then take off a one percent fee and three percent inflation.",
+     "hero": "a waterfall: 7% -> −1% -> −3%",
+     "typed": "7% · −1% FEE · −3% INFLATION"
+    },
+    {
+     "id": 66,
+     "text": "What's left is a real return of roughly 3% a year.",
+     "spoken": "What's left is a real return of roughly three percent a year.",
+     "hero": "≈ 2.9% REAL; orange arrow out to the bend",
+     "typed": "≈ 2.9% REAL",
+     "gap_after": 2.0
+    }
+   ]
+  },
+  {
+   "take": "T06_which_lever_wins",
+   "lines": [
+    {
+     "id": 67,
+     "text": "So which lever matters most? Start from the base case: about $351,000.",
+     "spoken": "So which lever matters most? Start from the base case: about three hundred and fifty-one thousand.",
+     "hero": "the base case bar $351K",
+     "typed": "BASE CASE · $351K"
+    },
+    {
+     "id": 68,
+     "text": "Now change one thing at a time. Two extra points of return: about $510,000.",
+     "spoken": "Now change one thing at a time. Two extra points of return, about five hundred and ten thousand.",
+     "hero": "+2 POINTS $511K",
+     "typed": "+2 POINTS · $511K"
+    },
+    {
+     "id": 69,
+     "text": "Double the monthly amount: about $700,000.",
+     "spoken": "Double the monthly amount, about seven hundred thousand.",
+     "hero": "DOUBLE THE AMOUNT $702K",
+     "typed": "DOUBLE THE AMOUNT · $702K"
+    },
+    {
+     "id": 70,
+     "text": "Start ten years earlier: about $740,000.",
+     "spoken": "Start ten years earlier, about seven hundred and forty thousand.",
+     "hero": "START 10 YEARS EARLIER $741K (the tallest)",
+     "typed": "10 YEARS EARLIER · $741K"
+    },
+    {
+     "id": 71,
+     "text": "And a 1% fee pulls it down to $292,000.",
+     "spoken": "And a one percent fee pulls it down to two hundred and ninety-two thousand.",
+     "hero": "A 1% FEE $292K below the base",
+     "typed": "1% FEE · $292K"
+    },
+    {
+     "id": 72,
+     "text": "Time wins, and look at the cost. The ten extra years add just $36,000 of contributions.",
+     "spoken": "Time wins, and look at the cost. The ten extra years add just thirty-six thousand dollars of contributions.",
+     "hero": "36 white blocks under START 10 YEARS EARLIER",
+     "typed": "+$36,000 IN"
+    },
+    {
+     "id": 73,
+     "text": "Doubling the amount adds $108,000. Yet the extra years still produce the bigger result.",
+     "spoken": "Doubling the amount adds one hundred and eight thousand. Yet the extra years still produce the bigger result.",
+     "hero": "108 white blocks under DOUBLE THE AMOUNT; $741K > $702K",
+     "typed": "+$108,000 IN"
+    },
+    {
+     "id": 74,
+     "text": "You can raise the amount slowly. You can shrink the leaks. The rate is partly risk, partly luck.",
+     "spoken": "You can raise the amount slowly. You can shrink the leaks. The rate is partly risk, partly luck.",
+     "hero": "the four signs: AMOUNT (raise), LEAKS (shrink), RATE (risk + luck)",
+     "typed": "RAISE IT · SHRINK THEM · RISK + LUCK"
+    },
+    {
+     "id": 75,
+     "text": "But time is the only lever that disappears if you don't use it.",
+     "spoken": "But time is the only lever that disappears if you don't use it.",
+     "hero": "the TIME sign: its track fades behind it",
+     "typed": ""
+    },
+    {
+     "id": 76,
+     "text": "So start as early as you can, even if the amount feels too small. Small and early beat big and late.",
+     "spoken": "So start as early as you can, even if the amount feels too small. Small and early beat big and late.",
+     "hero": "Maya and Sam's piles again",
+     "typed": "MAYA · SAM"
+    },
+    {
+     "id": 77,
+     "text": "Automate it: a monthly transfer on payday, raised whenever your income goes up.",
+     "spoken": "Automate it. A monthly transfer on payday, raised whenever your income goes up.",
+     "hero": "PAYDAY -> AUTO-TRANSFER -> SPEND THE REST",
+     "typed": "PAYDAY · AUTO-TRANSFER"
+    },
+    {
+     "id": 78,
+     "text": "Watch the costs, and think in real terms: ask what the money will buy, not how big the number looks.",
+     "spoken": "Watch the costs, and think in real terms. Ask what the money will buy, not how big the number looks.",
+     "hero": "fees and real-value tags; the snowball rolls to the last bend",
+     "typed": "COSTS · REAL TERMS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 79,
+     "text": "How much you put in, the rate, the time, and the leaks: four numbers decide what your money becomes.",
+     "spoken": "How much you put in, the rate, the time, and the leaks. Four numbers decide what your money becomes.",
+     "hero": "the final pull-back: the whole hill, the track widening down six stretches, the six bend signs",
+     "typed": "THE LONG HILL"
+    },
+    {
+     "id": 80,
+     "text": "Of the four, time is the only one you can never get back.",
+     "spoken": "Of the four, time is the only one you can never get back.",
+     "hero": "the TIME sign lit; the end screen (right 40 % plain snow)",
+     "typed": "TIME"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L002_compounding (owner order 15 Dec 2026: no new research). Every number, example and source is copied from pipeline/specs/L002_compounding.py; nothing was added. Its constants, fv()/path() and asserts are copied into films/L022_compounding/facts.py and were re-run on 2026-12-20 (all pass).",
+  "OLD SPEC HEADER (verbatim): Every number below is computed here. Returns are ASSUMPTIONS for illustration (7% a year nominal), not forecasts. Monthly contributions are made at the end of each month and grow at the monthly rate equivalent to the stated yearly rate, so \"7% a year\" means exactly 7% per year. Only one sourced figure: S&P 500 total return in 2008 (Damodaran, NYU Stern; -36.55%).",
+  "SOURCE (verbatim from the old spec's description): S&P 500 total return in 2008 (-36.55%, dividends included): Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+  "ASSUMPTIONS (verbatim from the old spec's description): all returns are illustrations, not forecasts. 7% a year before fees unless stated (other rates shown for comparison), monthly contributions at the end of each month, 3% yearly inflation, fees modelled as a reduction in the yearly return, no taxes in the examples. Real investments go up and down and can lose money. Tax-advantaged account rules vary by country.",
+  "HOOK (asserted): Maya $200/month from 25 for 40 years = $96,000 -> 494,308 ('almost half a million', shown $494K); Sam $400/month from 45 for 20 years = $96,000 -> 203,015 ('about two hundred thousand', shown $203K); ratio 2.435 ('almost two and a half times', shown 2.4×). Maya and Sam are an example (fictional names from the old spec).",
+  "CH1 (asserted): $10,000 at 7%: year 1 +$700 (balance $10,700), year 2 +$749 (7% x $10,700), the extra $49 = 7% of $700; year 30's growth 4,980 ('almost five thousand', shown $4,980); simple interest 10,000 + 30 x 700 = $31,000; compound 76,123 (shown $76,123 / $76K), 2.46x ('more than double').",
+  "CH2 (asserted): $300/month x 30 years at 7%: put in $108,000, end 350,836 ('about three hundred and fifty thousand', shown $351K); growth share 69.2% ('about seventy percent', shown 69%); $100/month -> 116,945 ($117K), $500/month -> 584,726 ($585K), $600 = exactly 2x $300; raised 3% a year -> 481,438 ('about four hundred and eighty thousand', shown $481K; deposits then 171,271).",
+  "CH3 (asserted): $300/month x 30 years at 3/5/7/9%: 173,614 / 244,613 / 350,836 / 510,634 ($174K / $245K / $351K / $511K); 7% -> 9% adds 159,798 ($160K, +45.5%, 'almost half'); S&P 500 2008 total return -36.55% (Damodaran; 'over a third'); +50% then -50%: $10,000 -> $15,000 -> $7,500, average 0%; +40% then -20%: average 10%, compound 5.83% ('about five point eight percent').",
+  "CH4 (asserted): Rule of 72: 72/3 = 24, 72/7 = 10.3 (~10), 72/9 = 8 (exact doubling times 23.4 / 10.2 / 8.0 years); $10,000 once at 25 at 7%: 19,672 / 38,697 / 76,123 / 149,745 at 35/45/55/65; growth per decade +$9.7K +$19.0K +$37.4K +$73.6K (first three combined $66.1K); $300/month until 65 from 25/35/45: 741,463 / 350,836 / 152,261 ($741K / $351K / $152K); waiting 25 -> 35 saves $36,000 of deposits, costs 390,627 ('nearly four hundred thousand', $391K), 47.3% left ('more than half' cut); Maya's first 10 years ($24,000) grow to 260,418 = 52.7% of her $494K.",
+  "CH5 (asserted): fees as a lower yearly return: no fee 350,836, 0.1% 344,437, 1% 292,354, 2% 244,613 ($351K / $344K / $292K / $245K); a 1% fee costs 58,482 (16.7%: 'about one sixth', 'almost sixty thousand'); 3% inflation: prices double in 23.4 years (72/3 = 24), $100 buys $41.20 after 30 years; $351K buys what 144,540 buys today ($145K); real net return (1.06 / 1.03 - 1) = 2.91% ('roughly three percent').",
+  "CH6 (asserted): one change at a time from the base $351K: +2 points 510,634 ($511K, spoken 'about five hundred and ten thousand' as the old video), double the amount 701,672 ($702K, 'about seven hundred thousand'), start 10 years earlier 741,463 ($741K), a 1% fee 292,354 ($292K); extra deposits: 10 more years $36,000, double the amount $108,000.",
+  "TAXES: no figures; the old spec names examples only (US 401(k) and IRA accounts, UK ISAs and pensions, Canada TFSA and RRSP) and says rules and limits vary by country.",
+  "STORY ORDER (differs from the old video): hook (Maya and Sam) + what compounding is in chapter 1; the four levers in the old order (amount, rate, time, leaks: chapters 2-5); which lever wins + what to do (chapter 6, the old chapters 6 and 7 merged); finale: the four numbers, time can't be bought back. Cut for length: the +40%/-20% example (5.8% a year; still asserted in facts.py).",
+  "CUT from the old video (kept true, just not used): the quote cards ('Your money earns money...'), the line 'We're not here to tell you what to invest in' (the narrator never says we), the closing 'subscribe' line and the comment question; the year-by-year table rows of years 3/10/20; the payday timeline's 'spend what's left' step is on screen only.",
+  "WORLD (film device, an illustration, drawn in code): THE LONG HILL, a snowfield seen from above; one snowball rolls down a switchback track, one stretch per chapter, growing at every bend (decorative, no figures); ONE BLOCK = $1,000 (white = your deposits, orange = growth, dashed = melted by fees or inflation). Trail signs at the bends carry facts.PAYOFF (strings computed from the figures above)."
+ ]
+}

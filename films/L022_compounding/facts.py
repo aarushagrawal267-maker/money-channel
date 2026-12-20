@@ -1,0 +1,242 @@
+"""L022_compounding: every figure the film may show or say.
+
+REMAKE of L002_compounding (owner order, 15 Dec 2026: no new research). The constants, the two helpers fv() / path(),
+every assert and every source comment below are copied from pipeline/specs/L002_compounding.py; nothing is added.
+Importing this module re-runs the asserts. The *_LABEL / SRC_* strings go on screen next to their figure.
+
+Old spec header (verbatim):
+    Long-form L002: compound interest and the 4 levers (amount, rate, time, leaks).
+    Every number below is computed here. Returns are ASSUMPTIONS for illustration (7% a year nominal),
+    not forecasts. Monthly contributions are made at the end of each month and grow at the monthly
+    rate equivalent to the stated yearly rate, so "7% a year" means exactly 7% per year.
+    Only one sourced figure: S&P 500 total return in 2008 (Damodaran, NYU Stern; -36.55%).
+
+Old spec description (verbatim, the assumptions and the source):
+    Assumptions: all returns are illustrations, not forecasts. 7% a year before fees unless stated (other rates shown
+    for comparison), monthly contributions at the end of each month, 3% yearly inflation, fees modelled as a reduction
+    in the yearly return, no taxes in the examples. Real investments go up and down and can lose money.
+    Tax-advantaged account rules vary by country.
+    Source: S&P 500 total return in 2008 (-36.55%, dividends included): Damodaran, NYU Stern, Historical Returns on
+    Stocks, Bonds and Bills: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html
+"""
+import math
+
+# ================================================================ verbatim from pipeline/specs/L002_compounding.py
+R = 0.07            # assumed yearly return
+INFL = 0.03         # assumed yearly inflation
+P, YEARS = 300, 30  # monthly base case
+
+
+def fv(monthly, rate, years, step=0.0):
+    """Value of `monthly` invested at each month-end for `years`; `step` raises it yearly."""
+    i = (1 + rate) ** (1 / 12) - 1
+    b = 0.0
+    for y in range(years):
+        for _ in range(12):
+            b = b * (1 + i) + monthly * (1 + step) ** y
+    return b
+
+
+def path(monthly, rate, start_age, first_age=25, last_age=65):
+    """Balance at each age from first_age..last_age, investing from start_age."""
+    return [fv(monthly, rate, age - start_age) if age > start_age else 0.0
+            for age in range(first_age, last_age + 1)]
+
+
+def K(v):
+    return f"${v / 1e3:.0f}K"
+
+
+# ---------------------------------------------------------------- hook: Maya vs Sam
+maya_in, sam_in = 200 * 12 * 40, 400 * 12 * 20
+maya, sam = fv(200, R, 40), fv(400, R, 20)
+assert maya_in == sam_in == 96_000                     # "ninety-six thousand dollars" each
+assert 490e3 < maya < 500e3                             # "almost half a million"
+assert 200e3 < sam < 205e3                              # "about two hundred thousand"
+assert 2.4 < maya / sam < 2.5                           # "almost two and a half times as much"
+ages = list(range(25, 66))
+maya_path, sam_path = path(200, R, 25), path(400, R, 45)
+assert abs(maya_path[-1] - maya) < 1 and abs(sam_path[-1] - sam) < 1
+maya_first10 = fv(200, R, 10) * (1 + R) ** 30          # Maya's first 10 years of deposits, at 65
+assert 200 * 12 * 10 == 24_000                          # "just twenty-four thousand dollars"
+assert 0.5 < maya_first10 / maya < 0.55                 # "more than half of her final balance"
+
+# ---------------------------------------------------------------- ch1: $10,000 year by year
+L0 = 10_000
+
+
+def bal(y):
+    return L0 * (1 + R) ** y
+
+
+assert round(bal(1) - L0) == 700                        # "seven hundred dollars"
+assert round(bal(2) - bal(1)) == 749                    # "seven hundred and forty-nine"
+assert round(bal(2) - bal(1) - 700) == 49               # "that extra forty-nine"
+int30 = bal(30) - bal(29)
+assert 4950 < int30 < 5000                              # "almost five thousand dollars in a single year"
+simple30 = L0 + 30 * L0 * R
+assert round(simple30) == 31_000                              # "thirty-one thousand dollars"
+assert 76e3 < bal(30) < 76.5e3                          # "about seventy-six thousand"
+assert bal(30) / simple30 > 2                           # "more than double"
+yb_rows = [[str(y), f"${bal(y - 1):,.0f}", f"${bal(y) - bal(y - 1):,.0f}", f"${bal(y):,.0f}"]
+           for y in (1, 2, 3, 10, 20, 30)]
+
+# ---------------------------------------------------------------- ch2: amount
+base = fv(P, R, YEARS)
+base_in = P * 12 * YEARS
+growth_share = (base - base_in) / base
+assert base_in == 108_000                               # "one hundred and eight thousand dollars"
+assert 350e3 < base < 352e3                             # "about three hundred and fifty thousand"
+assert 0.68 < growth_share < 0.71                       # "about seventy percent ... is growth"
+f100, f500 = fv(100, R, YEARS), fv(500, R, YEARS)
+assert 116e3 < f100 < 118e3                             # "about one hundred and seventeen thousand"
+assert 584e3 < f500 < 586e3                             # "about five hundred and eighty-five thousand"
+assert abs(fv(600, R, YEARS) / base - 2) < 1e-9         # "double what you put in, double the result"
+stepup = fv(P, R, YEARS, step=0.03)
+stepup_in = sum(P * 12 * 1.03 ** y for y in range(YEARS))
+assert 475e3 < stepup < 485e3                           # "about four hundred and eighty thousand"
+
+# ---------------------------------------------------------------- ch3: rate
+f3, f5, f7, f9 = (fv(P, r, YEARS) for r in (0.03, 0.05, 0.07, 0.09))
+assert 173e3 < f3 < 175e3                               # "about one hundred and seventy-four thousand"
+assert 244e3 < f5 < 246e3                               # "about two hundred and forty-five thousand"
+assert 350e3 < f7 < 352e3                               # "three hundred and fifty-one thousand"
+assert f9 > 500e3                                       # "over half a million"
+assert 155e3 < f9 - f7 < 165e3                          # "about one hundred and sixty thousand dollars"
+assert 0.43 < (f9 - f7) / f7 < 0.5                      # "grows by almost half"
+SP500_2008 = -0.3655                                    # Damodaran, S&P 500 incl. dividends, 2008
+assert -0.38 < SP500_2008 < -1 / 3                      # "lost over a third ... about thirty-seven percent"
+up, down = L0 * 1.5, L0 * 1.5 * 0.5
+assert (0.5 + -0.5) / 2 == 0 and down == 7_500          # "average is zero ... seven thousand five hundred"
+wild_avg = (0.40 + -0.20) / 2
+wild_geo = math.sqrt(1.40 * 0.80) - 1
+assert abs(wild_avg - 0.10) < 1e-12                     # "averages ten percent a year"
+assert 0.0575 < wild_geo < 0.0585 and wild_geo < R      # "about five point eight percent, less than seven"
+
+
+# ---------------------------------------------------------------- ch4: time
+def dbl(r):
+    return math.log(2) / math.log(1 + r)
+
+
+assert abs(dbl(0.03) - 72 / 3) < 0.6                    # "about every twenty-four years"
+assert abs(dbl(0.07) - 10) < 0.3 and 10 < 72 / 7 < 10.5 # "about every ten"
+assert abs(dbl(0.09) - 72 / 9) < 0.1                    # "about every eight"
+d35, d45, d55, d65 = (bal(a - 25) for a in (35, 45, 55, 65))
+assert 19.5e3 < d35 < 20e3                              # "about twenty thousand"
+assert 38.5e3 < d45 < 39e3                              # "about thirty-nine thousand"
+assert 76e3 < d55 < 76.5e3                              # "seventy-six thousand"
+assert 149e3 < d65 < 150e3                              # "almost one hundred and fifty thousand"
+gains = [d35 - L0, d45 - d35, d55 - d45, d65 - d55]
+assert gains[3] > gains[0] + gains[1] + gains[2]        # "last decade adds more than the first three combined"
+s25, s35, s45 = fv(P, R, 40), fv(P, R, 30), fv(P, R, 20)
+assert 740e3 < s25 < 745e3                              # "about seven hundred and forty thousand"
+assert 350e3 < s35 < 352e3                              # "about three hundred and fifty thousand"
+assert 150e3 < s45 < 155e3                              # "about one hundred and fifty thousand"
+assert P * 12 * 10 == 36_000                            # "only thirty-six thousand dollars in contributions"
+assert s35 / s25 < 0.5                                  # "cuts your ending balance by more than half"
+assert 385e3 < s25 - s35 < 395e3                        # "nearly four hundred thousand dollars"
+
+# ---------------------------------------------------------------- ch5: leaks
+fee01, fee1, fee2 = fv(P, R - 0.001, YEARS), fv(P, R - 0.01, YEARS), fv(P, R - 0.02, YEARS)
+assert 343e3 < fee01 < 345e3                            # "about three hundred and forty-four thousand"
+assert 291e3 < fee1 < 293e3                             # "about two hundred and ninety-two thousand"
+assert 244e3 < fee2 < 246e3                             # "just two hundred and forty-five thousand"
+fee_lost = base - fee1
+fee_share = fee_lost / base
+assert 0.16 < fee_share < 0.175                         # "about one sixth of your final balance"
+assert 57e3 < fee_lost < 60e3                           # "almost sixty thousand dollars"
+assert abs(dbl(INFL) - 24) < 0.6                        # "prices roughly double every twenty-four years"
+infl_years = list(range(0, 31, 5))
+buys = [100 / (1 + INFL) ** y for y in infl_years]
+assert 41 < buys[-1] < 42                               # "$100 buys about $41 of today's stuff"
+base_real = base / (1 + INFL) ** YEARS
+assert 144e3 < base_real < 146e3                        # "about one hundred and forty-five thousand"
+real_net = (1 + R - 0.01) / (1 + INFL) - 1
+assert 0.028 < real_net < 0.031                         # "roughly three percent a year"
+
+# ---------------------------------------------------------------- ch6: which lever wins
+dbl_amt = fv(2 * P, R, YEARS)
+assert 700e3 < dbl_amt < 705e3                          # "about seven hundred thousand"
+assert s25 > dbl_amt                                    # "ten extra years beats doubling the amount"
+assert P * 12 * 40 - base_in == 36_000                  # "thirty-six thousand dollars more"
+assert 2 * P * 12 * YEARS - base_in == 108_000          # "one hundred and eight thousand more"
+assert 505e3 < f9 < 515e3                               # "about five hundred and ten thousand"
+# ================================================================ end of the verbatim block
+
+# ---------------------------------------------------------------- film-only checks (arithmetic on the figures above; no new data)
+BLOCK = 1_000                                   # the film's unit: ONE SNOW BLOCK = $1,000 (white = deposits, orange = growth)
+MAYA_BLOCKS, SAM_BLOCKS, IN_BLOCKS = round(maya / BLOCK), round(sam / BLOCK), maya_in // BLOCK
+assert (MAYA_BLOCKS, SAM_BLOCKS, IN_BLOCKS) == (494, 203, 96)
+assert K(maya) == "$494K" and K(sam) == "$203K" and f"{maya / sam:.1f}" == "2.4"      # shown $494K / $203K / 2.4x
+MAYA_PLAN = dict(monthly=200, start=25, years=40)                                     # "two hundred a month, from 25"
+SAM_PLAN = dict(monthly=400, start=45, years=20)                                      # "four hundred a month, from 45"
+assert MAYA_PLAN["start"] + MAYA_PLAN["years"] == SAM_PLAN["start"] + SAM_PLAN["years"] == 65
+assert MAYA_PLAN["monthly"] * 12 * MAYA_PLAN["years"] == SAM_PLAN["monthly"] * 12 * SAM_PLAN["years"] == maya_in
+assert SAM_PLAN["monthly"] == 2 * MAYA_PLAN["monthly"]                                # "Sam saved twice as hard"
+assert round(maya_first10 / maya * 100) == 53 and K(maya_first10) == "$260K"          # "more than half" (53%)
+YEAR1, YEAR2 = round(bal(1) - L0), round(bal(2) - bal(1))                             # $700, $749
+EXTRA49 = YEAR2 - YEAR1
+assert (YEAR1, YEAR2, EXTRA49) == (700, 749, 49) and round(bal(1)) == 10_700
+assert round(R * 700) == 49                                                           # the $49 is 7% of the first $700
+assert round(int30) == 4_980                                                          # shown $4,980 ("almost five thousand")
+assert round(bal(30)) == 76_123 and K(bal(30)) == "$76K" and f"{bal(30) / simple30:.1f}" == "2.5"   # $76,123 vs $31,000
+growth_per_year = [bal(y) - bal(y - 1) for y in range(1, 31)]                         # ch1 F: each year's growth
+assert all(b > a for a, b in zip(growth_per_year, growth_per_year[1:]))              # it grows every single year
+BASE_BLOCKS, BASE_IN_BLOCKS = round(base / BLOCK), base_in // BLOCK
+assert (BASE_BLOCKS, BASE_IN_BLOCKS) == (351, 108) and round(growth_share * 100) == 69   # 351 blocks, 108 white (69%: "about 70")
+assert K(base) == "$351K" and K(f100) == "$117K" and K(f500) == "$585K" and K(stepup) == "$481K"
+assert round(stepup_in) == 171_271                                                    # (raised 3% a year: you put in $171,271)
+assert [K(v) for v in (f3, f5, f7, f9)] == ["$174K", "$245K", "$351K", "$511K"]
+assert K(f9 - f7) == "$160K" and round((f9 - f7) / f7 * 100) == 46                    # "+$160K", "+46%" ("almost half")
+assert f"{abs(SP500_2008) * 100:.2f}" == "36.55"                                      # shown −36.55% (sourced)
+assert up == 15_000 and down == 7_500                                                 # $10,000 -> $15,000 -> $7,500
+assert f"{wild_geo * 100:.1f}" == "5.8"                                               # "about 5.8%"
+DOUBLE_72 = {3: 72 / 3, 7: 72 / 7, 9: 72 / 9}                                         # Rule of 72: 24, ~10, 8 years
+assert DOUBLE_72[3] == 24 and round(DOUBLE_72[7]) == 10 and DOUBLE_72[9] == 8
+assert [K(v) for v in (d35, d45, d55, d65)] == ["$20K", "$39K", "$76K", "$150K"]
+assert [f"+${g / 1e3:.1f}K" for g in gains] == ["+$9.7K", "+$19.0K", "+$37.4K", "+$73.6K"]
+assert K(sum(gains[:3])) == "$66K"                                                    # the first three decades combined
+assert [K(v) for v in (s25, s35, s45)] == ["$741K", "$351K", "$152K"]
+START_IN = {25: P * 12 * 40, 35: P * 12 * 30, 45: P * 12 * 20}                        # deposits until 65
+assert START_IN == {25: 144_000, 35: 108_000, 45: 72_000}
+assert K(s25 - s35) == "$391K" and round(s35 / s25 * 100) == 47                       # "nearly $400K", "more than half"
+assert [K(v) for v in (fee01, fee1, fee2)] == ["$344K", "$292K", "$245K"]
+assert K(fee_lost) == "$58K" and round(fee_share * 100) == 17                         # "almost $60K", "about one sixth"
+assert round(fee2) == round(f5)                                                       # a 2% fee on 7% = the 5% result
+assert f"{buys[-1]:.0f}" == "41" and K(base_real) == "$145K" and f"{real_net * 100:.1f}" == "2.9"
+assert K(dbl_amt) == "$702K"                                                          # "about seven hundred thousand"
+LEVER_TEST = [("A 1% FEE", fee1), ("+2 POINTS OF RETURN", f9), ("DOUBLE THE AMOUNT", dbl_amt),
+              ("START 10 YEARS EARLIER", s25)]                                        # ch6, in the order spoken
+assert [v for _, v in LEVER_TEST] == sorted(v for _, v in LEVER_TEST)                # lowest -> highest, time last
+EXTRA_IN = {"time": P * 12 * 40 - base_in, "amount": 2 * P * 12 * YEARS - base_in}  # $36,000 vs $108,000 more put in
+assert EXTRA_IN == {"time": 36_000, "amount": 108_000}
+
+# The payoff of each chapter, written on the trail sign at the bend where the chapter ends (scene.py; the finale reads
+# them top to bottom). Strings only from the figures above.
+PAYOFF = {
+    1: ("INTEREST ON INTEREST", f"{K(bal(30))} VS {K(simple30)}"),          # compound vs simple, $10,000 for 30 years
+    2: ("THE AMOUNT", "2× IN = 2× OUT"),                                     # a straight line
+    3: ("THE RATE", f"+2 POINTS = +{K(f9 - f7)}"),                           # 7% -> 9%
+    4: ("TIME", f"10 YEARS LATE = −{K(s25 - s35)}"),                        # start at 35 instead of 25
+    5: ("THE LEAKS", f"1% FEE = −{K(fee_lost)}"),                           # $300 a month, 30 years
+    6: ("WHICH LEVER WINS", "TIME"),
+}
+assert PAYOFF[1][1] == "$76K VS $31K" and PAYOFF[3][1] == "+2 POINTS = +$160K"
+
+# ---------------------------------------------------------------- on-screen labels (date / source / assumption of each figure)
+ASSUMED = "ASSUMED 7% A YEAR · AN EXAMPLE, NOT A PROMISE"
+DISCLAIMER = "ILLUSTRATIONS · ASSUMED RETURNS · NOT INVESTMENT ADVICE"                # the old spec's on-screen disclaimer
+MONTHLY_NOTE = "DEPOSITS AT EACH MONTH-END · NO FEES, NO TAXES"
+SRC_SP = "DAMODARAN, NYU STERN · S&P 500 TOTAL RETURN, 2008, DIVIDENDS INCLUDED"
+EXAMPLE = "AN EXAMPLE"
+INFL_NOTE = "ASSUMED 3% INFLATION A YEAR"
+UNIT = "ONE BLOCK = $1,000"
+
+
+if __name__ == "__main__":
+    print(f"Maya {maya:,.0f} Sam {sam:,.0f} ratio {maya / sam:.2f} first10 {maya_first10 / maya:.0%}")
+    print(f"base {base:,.0f} growth {growth_share:.1%} stepup {stepup:,.0f} rates {f3:,.0f} {f5:,.0f} {f9:,.0f}")
+    print(f"start25 {s25:,.0f} start45 {s45:,.0f} fees {fee01:,.0f} {fee1:,.0f} {fee2:,.0f} "
+          f"lost {fee_lost:,.0f} ({fee_share:.1%}) real {base_real:,.0f} realnet {real_net:.2%}")
+    print("payoff:", PAYOFF)
