@@ -1,0 +1,65 @@
+{
+ "id": "103_upi_free",
+ "format": "short",
+ "pillar": "business",
+ "speed": 1.0,
+ "currency": "inr",
+ "remake_of": "017_upi_free",
+ "title": "India's UPI Is Free. So Who Pays for It?",
+ "description": "UPI is free to use: in October 2026 Indians made 25.47 billion UPI payments worth ₹31.53 lakh crore (₹31.53 trillion), about ₹1,240 per payment on average, and paid nothing to send them. So who pays for UPI? Since January 2020 the shop's fee (the merchant discount rate, MDR) on UPI has been zero by law, while running UPI costs an estimated ₹20,000 crore (₹200 billion) a year. The government's incentive to banks for FY 2024-25 was ₹1,500 crore (₹15 billion), and payment apps earn from loans, insurance and payment speakers rented to shops.\n\nFree may not last: on 15 September 2026 NPCI announced a 0.4% fee on shop payments above ₹2,000, capped at ₹300 and paid by the shop, not the customer (payments up to ₹2,000, more than 95% of shop payments, stay free). As of 20 November 2026 its 15 October start had been deferred until after Diwali, with no new date announced.\n\nNotes: 1 crore = 10 million; 1 lakh crore = 1 trillion. The ₹20,000 crore cost is an industry estimate cited by NPCI. The ₹9 example is the 0.9% debit-card fee cap on a ₹1,000 sale. The yearly cost estimate (2026) and the incentive (one year, FY 2024-25) are from different years, as dated on screen. The shop counter, sign, card machine, phone screens, till-paper strips (drawn to scale), payment speaker and notice are drawings of these figures, not real documents or products; no app or bank is shown or endorsing anything.\n\nSources: NPCI monthly UPI statistics, October 2026 (released 1 Nov 2026; as reported by Free Press Journal, 2 Nov 2026, freepressjournal.in, and Entrepreneur India, entrepreneur.com; npci.org.in); PIB / Ministry of Finance, '₹1,500 Cr Incentive Scheme for Low-Value BHIM-UPI Transactions' (24 Mar 2025, pib.gov.in); NPCI, 'FAQs: Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions' (15 Sep 2026, npci.org.in); Business Today on the deferral (20 Nov 2026, businesstoday.in); PhonePe updated DRHP (as reported by DT Next, 6 Mar 2026, dtnext.in); Paytm Q2 FY27 results (27 Oct 2026, paytm.com).\n\nFor education only. Not financial advice.\n\n#upi #india #fintech #digitalpayments #business",
+ "tags": [
+  "upi",
+  "who pays for upi",
+  "is upi free",
+  "how upi makes money",
+  "upi mdr",
+  "npci",
+  "phonepe",
+  "paytm",
+  "google pay",
+  "digital payments india",
+  "fintech",
+  "business breakdown"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La UPI de India es gratis. ¿Quién la paga?",
+   "summary": "En octubre de 2026 hubo 25,47 mil millones de pagos UPI, gratis para el usuario. Operarla cuesta unos ₹200 mil millones al año (estimación); el incentivo del Gobierno a los bancos para 2024-25 fue de ₹15 mil millones."
+  },
+  "pt": {
+   "title": "O UPI da Índia é grátis. Então quem paga?",
+   "summary": "Em outubro de 2026 foram 25,47 bilhões de pagamentos UPI, grátis para quem usa. Operar o sistema custa cerca de ₹200 bilhões por ano (estimativa); o incentivo do governo aos bancos em 2024-25 foi de ₹15 bilhões."
+  },
+  "hi": {
+   "title": "भारत का UPI मुफ़्त है। तो इसका खर्च कौन उठाता है?",
+   "summary": "अक्टूबर 2026 में 25.47 अरब UPI पेमेंट हुए, और भेजने वालों से कोई फ़ीस नहीं ली गई। UPI चलाने का अनुमानित खर्च ₹20,000 करोड़ सालाना है; 2024-25 के लिए बैंकों को सरकार का इंसेंटिव ₹1,500 करोड़ था।"
+  },
+  "id": {
+   "title": "UPI India Gratis. Lalu Siapa yang Membayarnya?",
+   "summary": "Pada Oktober 2026 ada 25,47 miliar pembayaran UPI, gratis bagi pengguna. Biaya menjalankannya diperkirakan ₹200 miliar per tahun; insentif pemerintah untuk bank pada 2024-25 sebesar ₹15 miliar."
+  },
+  "de": {
+   "title": "Indiens UPI ist kostenlos. Wer bezahlt dafür?",
+   "summary": "Im Oktober 2026 gab es 25,47 Milliarden UPI-Zahlungen, für Nutzer kostenlos. Der Betrieb kostet geschätzt ₹200 Milliarden im Jahr; der staatliche Anreiz für Banken betrug 2024-25 ₹15 Milliarden."
+  },
+  "fr": {
+   "title": "L'UPI indien est gratuit. Alors qui le paie ?",
+   "summary": "En octobre 2026, 25,47 milliards de paiements UPI, gratuits pour l'utilisateur. Le faire fonctionner coûte environ ₹200 milliards par an (estimation) ; l'incitation de l'État aux banques pour 2024-25 : ₹15 milliards."
+  }
+ },
+ "sources": [
+  "NPCI monthly UPI statistics, October 2026 (released 1 Nov 2026; as reported citing NPCI by Free Press Journal, updated 2 Nov 2026, and Entrepreneur India): 25.47 billion transactions worth ₹31.53 lakh crore",
+  "PIB / Ministry of Finance backgrounder, '₹1,500 Cr Incentive Scheme for Low-Value BHIM-UPI Transactions' (24 Mar 2025; Cabinet approval 19 Mar 2025): MDR zero for RuPay debit and BHIM-UPI since January 2020; RBI debit-card MDR up to 0.90%; ₹1,500 crore outlay for FY 2024-25, paid by the Government to the acquiring bank and shared with issuer bank, PSP bank and app providers",
+  "NPCI, 'FAQs: Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions' (15 Sep 2026): Q10 industry estimates of ~₹20,000 crore a year to maintain UPI; Q3 0.4% MDR on P2M above ₹2,000, capped at ₹300 (from ₹75,000); Q2 transactions up to ₹2,000 are more than 95% of P2M volume; Q15/Q16 consumers and person-to-person transfers not charged",
+  "Business Today (20 Nov 2026): the 15 Oct start was deferred until after Diwali; no new date announced",
+  "PhonePe updated DRHP (as reported by DT Next, 6 Mar 2026): merchant lending, Smart Speaker device subscriptions; Paytm Q2 FY27 results (27 Oct 2026): financial services distribution revenue",
+  "All figures carried over from the old spec pipeline/specs/017_upi_free.py (owner order: remakes use the old research)"
+ ],
+ "thumbnail": {
+  "big": "25.47B",
+  "line": "UPI is free. Who pays?",
+  "color": "gold"
+ },
+ "thumb_t": 1.6,
+ "thumb_cut": 0.8
+}

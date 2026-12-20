@@ -84,3 +84,5 @@
 - Next: Fri 25 Dec Shorts 06:30 `103` UPI free (old 017, business, ₹), 18:30 `104` Phil Knight (old 062, founder),
   22:30 `105` bonds (old 046, markets); then Sat 26 Dec Shorts + the Sun 27 Dec 22:30 news Short (made Sat 26 Dec);
   next long for Mon 28 Dec 23:30: L010 Netflix vs Blockbuster or L006 inflation.
+- 103 UPI free (old 017; look "the shop counter", teal wood, marigold sign) uploaded https://youtu.be/QHv4IsL1Jpw,
+  airs Fri 25 Dec 06:30 IST. Next: 104 Phil Knight (Fri 18:30), 105 bonds (Fri 22:30).
