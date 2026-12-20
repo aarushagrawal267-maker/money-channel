@@ -607,7 +607,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "105_bonds"
   },
   {
    "old_id": "054_narayana_murthy",

@@ -2450,5 +2450,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "105_bonds",
+    "video_id": "6UuVXIuCH54",
+    "url": "https://youtu.be/6UuVXIuCH54",
+    "title": "Why Do Bond Prices Fall When Interest Rates Rise?",
+    "uploaded_at": "2026-12-20T08:33:05Z",
+    "publish_at": "2026-12-25T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

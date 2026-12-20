@@ -1,0 +1,233 @@
+{
+ "title": "Why Do Bond Prices Fall When Interest Rates Rise?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Your bond lost $77.",
+     "spoken": "Your bond lost seventy-seven dollars.",
+     "hero": "frame 0: the camera hangs over a black Portoro marble bank counter at night (near-black stone with gold veins, a warm pool of lamp light). Gilt serif lettering on the stone: WHY DID / THIS BOND / LOSE $77? (the last line in gold leaf); under it an engraved bond certificate (cream paper, navy guilloche border, corner rosettes: BOND / $1,000 / ILLUSTRATION) with a manila price tag tied to it by twine: PRICE TODAY / $1,000 struck through in red / ABOUT / $923; -$77 in red gilt on the stone; the note EXAMPLE · ONCE-A-YEAR COUPONS · NO FEES OR TAXES. On 'seventy-seven' the question, the tag and the -$77 swell once",
+     "typed": "WHY DID THIS BOND LOSE $77? · BOND · $1,000 · ILLUSTRATION · PRICE TODAY · $1,000 · ABOUT · $923 · −$77 · EXAMPLE · ONCE-A-YEAR COUPONS · NO FEES OR TAXES",
+     "gap_after": 0.1
+    },
+    {
+     "id": 2,
+     "text": "And nobody missed a payment. Why?",
+     "spoken": "And nobody missed a payment. Why?",
+     "hero": "a green rubber stamp NO PAYMENT MISSED slams onto the certificate on 'missed'; on 'Why?' the camera leans in on the gilt question",
+     "typed": "NO PAYMENT MISSED",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_loan",
+   "lines": [
+    {
+     "id": 3,
+     "text": "A bond is a loan: lend a friend $1,000 for 10 years.",
+     "spoken": "A bond is a loan: lend a friend a thousand dollars for ten years.",
+     "hero": "whip down the counter: A BOND = A LOAN laid in gold leaf; a ruled index card drops and an IOU is written on it in blue ballpoint: I.O.U. / $1,000 (whole, on 'thousand') / back in / 10 years (whole, on 'ten') / – your friend; YOU LEND -> YOUR FRIEND BORROWS on the stone",
+     "typed": "A BOND = A LOAN · I.O.U. · $1,000 · BACK IN · 10 YEARS · YOUR FRIEND · YOU LEND · YOUR FRIEND BORROWS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "He pays you $40 a year. That's the coupon: 4%.",
+     "spoken": "He pays you forty dollars a year. That's the coupon: four percent.",
+     "hero": "down the counter: the same loan as an engraved certificate (BOND · $1,000 · 4% A YEAR · 10 YEARS · BORROWER: YOUR FRIEND · LENDER: YOU · ILLUSTRATION · NOT A REAL BOND) with a perforated sheet of ten coupons ($40, YEAR 1 to YEAR 10) under it; on 'forty' the YEAR 1 coupon tears off along its perforation and flies down beside the sheet, lit gold; THE COUPON lands in gold leaf on 'coupon', $1,000 × 4% / = $40 A YEAR on 'four'",
+     "typed": "BOND · $1,000 · 4% A YEAR · 10 YEARS · BORROWER: YOUR FRIEND · LENDER: YOU · ILLUSTRATION · NOT A REAL BOND · $40 · YEAR 1 … YEAR 10 · THE COUPON · $1,000 × 4% · = $40 A YEAR",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "In year 10, he pays back the $1,000. That's maturity.",
+     "spoken": "In year ten, he pays back the thousand. That's maturity.",
+     "hero": "tilt down: the coupons YEAR 2 to YEAR 10 light up gold one after another up to 'ten'; YEAR 10:, then $1,000 BACK lands on 'thousand'; MATURITY in gold leaf on 'maturity'; 10 × $40 = $400 OF COUPONS, PLUS YOUR $1,000 BACK",
+     "typed": "YEAR 10: · $1,000 BACK · MATURITY · 10 × $40 = $400 OF COUPONS, PLUS YOUR $1,000 BACK",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_twist",
+   "lines": [
+    {
+     "id": 6,
+     "text": "The twist: rates rise. New bonds pay 5%.",
+     "spoken": "The twist: rates rise. New bonds pay five percent.",
+     "hero": "down to a brass-framed rate board: THE TWIST in red gilt (a low boom); RATES RISE with a green arrow drawn up on 'rise'; the board reads NEW 10-YEAR BONDS PAY and its split-flap figure flips from 4% to 5% (green) on 'five'",
+     "typed": "THE TWIST · RATES RISE · NEW 10-YEAR BONDS PAY · 4% · 5%",
+     "gap_after": 0.2
+    },
+    {
+     "id": 7,
+     "text": "Who pays $1,000 for your $40, when new bonds pay $50?",
+     "spoken": "Who pays a thousand for your forty, when new bonds pay fifty?",
+     "hero": "whip across the counter: YOUR BOND (gold) and A NEW BOND (green): two small engraved certificates, BOND 4% A YEAR (navy) and BOND 5% A YEAR (green), each with a manila tag: PAYS A YEAR $40 (lands on 'forty') / $50 (on 'fifty'), PRICE $1,000; both tags swell on 'thousand'",
+     "typed": "YOUR BOND · A NEW BOND · BOND · 4% A YEAR · 5% A YEAR · ILLUSTRATION · PAYS A YEAR · $40 · $50 · PRICE · $1,000",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "Nobody. So your bond's price drops, to about $923.",
+     "spoken": "Nobody. So your bond's price drops, to about nine hundred twenty-three dollars.",
+     "hero": "on 'Nobody' the new bond fades from the counter; the camera leans onto your tag: $1,000 struck through in red on 'drops', ≈ $923 lands whole on 'nine'; -$77 in red gilt under the tag",
+     "typed": "$1,000 · ≈ $923 · −$77",
+     "gap_after": 0.2
+    },
+    {
+     "id": 9,
+     "text": "At that price, a buyer earns 5%, like a new bond.",
+     "spoken": "At that price, a buyer earns five percent, like a new bond.",
+     "hero": "up the counter: WHAT A BUYER EARNS; YOUR BOND AT ABOUT $923 / $40 A YEAR + $1,000 IN YEAR 10 (A $77 GAIN) / 5% A YEAR in gold leaf on 'five'; THE SAME AS; A NEW BOND AT $1,000 / $50 A YEAR + $1,000 IN YEAR 10 / 5% A YEAR in green on 'new bond'",
+     "typed": "WHAT A BUYER EARNS · YOUR BOND AT ABOUT $923 · $40 A YEAR + $1,000 IN YEAR 10 (A $77 GAIN) · 5% A YEAR · THE SAME AS · A NEW BOND AT $1,000 · $50 A YEAR + $1,000 IN YEAR 10",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_seesaw",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Rates up, prices down.",
+     "spoken": "Rates up, prices down.",
+     "hero": "up the counter (a riser): a brass seesaw on a pale marble pivot, RATES on the green block, PRICES on the gold one; under it the price curve in gold leaf (YOUR 4% BOND'S PRICE, BY THE RATE NEW BONDS PAY: 2% $1,180, 3% $1,085, 4% $1,000, 5% $923, 6% $853, 7% $789), drawn on as the line starts; on 'up' the seesaw springs over (RATES up, PRICES down, chevrons beside the blocks) and a gold bead runs down the curve from 4% to 7%",
+     "typed": "RATES · PRICES · YOUR 4% BOND'S PRICE, BY THE RATE NEW BONDS PAY · 2% · 3% · 4% · 5% · 6% · 7% · $1,180 · $1,085 · $1,000 · $923 · $853 · $789",
+     "gap_after": 0.15
+    },
+    {
+     "id": 11,
+     "text": "Rates down, prices up.",
+     "spoken": "Rates down, prices up.",
+     "hero": "the seesaw springs the other way on 'down' (PRICES up); the bead runs back up the curve to 2%",
+     "typed": "(the seesaw, the curve)",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_choice",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Hold to maturity, and if he pays, your $1,000 comes back.",
+     "spoken": "Hold to maturity, and if he pays, your thousand comes back.",
+     "hero": "up to the top of the counter: YOUR CHOICE; your certificate (YOUR BOND · $1,000 · 4% · 10 YEARS · ILLUSTRATION); a gold line draws on to HOLD; YEAR 10: / $1,000 BACK (lands on 'thousand') / IF REPAID",
+     "typed": "YOUR CHOICE · YOUR BOND · $1,000 · 4% · 10 YEARS · ILLUSTRATION · HOLD · YEAR 10: · $1,000 BACK · IF REPAID",
+     "gap_after": 0.15
+    },
+    {
+     "id": 13,
+     "text": "Still just 4%.",
+     "spoken": "Still just four percent.",
+     "hero": "STILL JUST / 4% A YEAR lands on 'four' under HOLD; NEW BONDS: 5% in green under it",
+     "typed": "STILL JUST · 4% A YEAR · NEW BONDS: 5%",
+     "gap_after": 0.25
+    },
+    {
+     "id": 14,
+     "text": "Sell early, and that drop is real.",
+     "spoken": "Sell early, and that drop is real.",
+     "hero": "a red line draws on to SELL NOW; a manila tag drops: SOLD FOR ABOUT / $923 / -$77, and a red stamp REAL slams onto it on 'real'; then the camera whips back across the counter to the frame-0 key, so the Short loops into line 1",
+     "typed": "SELL NOW · SOLD FOR ABOUT · $923 · −$77 · REAL"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    8,
+    14
+   ],
+   "fact": "With new bonds paying 5%, the example bond's price is $922.78, about $923: $77.22 (about $77) less than the $1,000 paid",
+   "source": "Old spec pipeline/specs/046_bonds_friend.py (not researched again, owner order): an illustration, every number computed. p_new = price(NEW_RATE) = present value of ten $40 coupons and the $1,000 repayment discounted at 5% a year; drop = FACE - p_new. Old asserts: 922 < p_new < 923.5 ('about nine hundred twenty-three'); 77 < drop < 78 ('lost seventy-seven dollars')",
+   "check": "facts.py: round(p_new) == 923, round(drop) == 77; PRICE_TXT '$923', DROP_TXT '−$77', DROP_Q_TXT '$77'; int(PRICE_TXT) + int(DROP_Q_TXT) == 1000"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "No payment was missed: the loss comes from the rise in rates, not from a default",
+   "source": "Old spec hook: 'Your bond lost seventy-seven dollars, and nobody missed a payment. Why?' and its thumbnail line 'Nobody missed a payment'",
+   "check": "wording only (the example assumes every coupon is paid)"
+  },
+  {
+   "lines": [
+    3,
+    12
+   ],
+   "fact": "A bond is a loan; the example lends $1,000 for 10 years",
+   "source": "Old spec: FACE = 1_000 ('amount lent, repaid at maturity'), YEARS = 10; scene 2 'A bond is a loan: lend a friend a thousand for ten years.'",
+   "check": "facts.py FACE_TXT '$1,000', YEARS_TXT '10 YEARS'"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "The coupon: $1,000 x 4% = $40 a year, paid once a year (simplified; many government bonds pay twice a year)",
+   "source": "Old spec: COUPON_RATE = 0.04 ('4% a year -> $40, paid once a year (simplified; many government bonds pay twice a year)'); assert coupon == 40 ('forty dollars a year')",
+   "check": "facts.py COUPON_TXT '$40', RATE_TXT '4%', COUPON_MATH_TXT '$1,000 × 4% = $40 A YEAR'"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "In year 10 the $1,000 is repaid (maturity); ten coupons of $40 = $400 of interest over ten years",
+   "source": "Old spec: scene 4 'In year ten, he repays the thousand. That's maturity.'; assert coupon * YEARS == 400 ('(shown) $400 of interest over ten years')",
+   "check": "facts.py TOTAL_COUPONS_TXT '$400', YEAR_END_TXT 'YEAR 10'"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "fact": "Rates rise: new 10-year bonds now pay 5%, i.e. $50 a year on the same $1,000",
+   "source": "Old spec: NEW_RATE = 0.05 ('rates rise: new 10-year bonds now pay 5%'); assert new_coupon == 50 ('new bonds pay fifty'); scene 6 'Who pays a thousand for your forty, when new bonds pay fifty?'",
+   "check": "facts.py NEW_RATE_TXT '5%', NEW_COUPON_TXT '$50'. Illustration: no real date or real rate is claimed"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "At about $923, a buyer who holds to maturity earns 5% a year (the $40 coupons plus the $77 gain at maturity), the same as a new bond bought at $1,000 paying $50",
+   "source": "Old spec: irr(p) = 'yearly return a buyer earns paying p and holding to maturity (bisection)'; assert abs(irr(p_new) - NEW_RATE) < 1e-6 ('where buyers earn five percent'); scene 7 sub 'buyer earns 5%/yr incl. $77 gain at maturity'",
+   "check": "facts.py: irr(p_new) == 5.0000%; a new bond at $1,000 paying $50 a year earns 5% by definition (price(0.05) of a 5% coupon = $1,000)"
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "fact": "Rates up, prices down; rates down, prices up. The example bond's price at each rate new bonds pay: 2% $1,180, 3% $1,085, 4% $1,000, 5% $923, 6% $853, 7% $789",
+   "source": "Old spec: rates_axis = [2, 3, 4, 5, 6, 7]; prices_axis = [round(price(x / 100)) ...]; assert all(a > b ...) ('rates up, prices down; rates down, prices up'); its line chart 'Your 4% bond's price' over 'rate new bonds pay, %'",
+   "check": "facts.py CURVE == {2: 1180, 3: 1085, 4: 1000, 5: 923, 6: 853, 7: 789}, each label within $0.50 of price(r)"
+  },
+  {
+   "lines": [
+    12,
+    13
+   ],
+   "fact": "Held to maturity, the $1,000 comes back if the borrower pays (no default); the holder still earns just 4% a year while new bonds pay 5%",
+   "source": "Old spec: scene 9 'Hold, and if he pays, your thousand returns. Still just four percent.'; description 'Holding to maturity gets you the $1,000 back only if the borrower doesn't default; selling early locks in today's price.'",
+   "check": "facts.py: abs(irr(FACE) - COUPON_RATE) < 1e-6 (bought at $1,000 and held: 4%)"
+  },
+  {
+   "lines": [
+    14
+   ],
+   "fact": "Selling early locks in today's price: about $923, a $77 loss",
+   "source": "Old spec: scene 10 'Sell early, and that drop is real.'; description 'selling early locks in today's price'",
+   "check": "facts.py PRICE_TXT, DROP_TXT"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. Chatterbox (films/_kit/voice.json) voices each line; check audio/voice_check.json and respell in 'spoken' only if Whisper hears a word wrong ('text' keeps the real spelling for the captions).",
+  "Line 14 runs into line 1 when the Short loops: '... and that drop is real. Your bond lost seventy-seven dollars.'"
+ ]
+}

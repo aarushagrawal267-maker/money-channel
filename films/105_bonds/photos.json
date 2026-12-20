@@ -1,0 +1,11 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [],
+ "illustrations": [
+  "The black marble counter, the gilt lettering, the IOU index card and its handwriting, the engraved bond certificates and their coupon sheets, the manila price tags, the brass rate board, the rubber stamps, the brass seesaw and the gilded price curve are drawings made for this film. None is a real bond, document, bank or product.",
+  "Every certificate is printed ILLUSTRATION (the large ones also NOT A REAL BOND): it shows the film's own example (a $1,000 loan to a friend at 4% a year for 10 years), not a security that exists. Borrower and lender are 'your friend' and 'you', as in the old spec's analogy.",
+  "The price curve is drawn to scale from facts.price() (the example bond's price at each rate new bonds pay); the labelled points are facts.CURVE (2% $1,180 ... 7% $789).",
+  "The seesaw is a picture of the relationship (rates up, prices down), not a measurement; its tilt has no scale."
+ ]
+}
