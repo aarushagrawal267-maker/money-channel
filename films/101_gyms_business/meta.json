@@ -1,0 +1,40 @@
+{
+ "id": "101_gyms_business",
+ "format": "short",
+ "pillar": "business",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "059_gyms_business",
+ "title": "How Does Planet Fitness Make Money? 7,000 Members a Gym",
+ "description": "How do gyms make money? Planet Fitness ended 2025 with about 20.8 million members in 2,896 clubs, roughly 7,000 members per club, in clubs that are typically 20,000 square feet. It works because members never all show up at once. Planet Fitness itself earns from three places: its own clubs ($546M in 2025), its franchise segment of royalties and fees ($468M) and equipment that franchise owners must buy and replace about every 5 to 9 years ($310M). A famous study found monthly gym members paid over $17 per visit when a 10-visit pass cost $10, and 80% would have saved by paying per visit. Here's the simple math to check your own membership: monthly fee divided by visits.\n\nMembers per club = 20.8M / 2,896 = 7,182 (an average; real clubs vary). Of the 2,896 clubs, 2,604 are franchisee-owned and 292 corporate-owned (end of 2025). The study (DellaVigna & Malmendier, American Economic Review, 2006) tracked 7,752 members of three U.S. health clubs from 1997 to 2001 on plans of over $70 a month; it is not about Planet Fitness. $17.27 is the study's price per average visit in a member's first six months. The floor plan, the dots and the weight plates are drawings (each plate's area is drawn to its revenue); the study page is a typeset recreation quoting one sentence of the paper.\n\nSources: Planet Fitness, Inc. Form 10-K for 2025 (filed Feb 25, 2026), SEC EDGAR, https://www.sec.gov/edgar; Stefano DellaVigna and Ulrike Malmendier, Paying Not to Go to the Gym, American Economic Review 96(3): 694-719, 2006.\n\nFor education only. Not financial advice.\n\n#gym #planetfitness #business #personalfinance #money",
+ "tags": ["how do gyms make money", "planet fitness business model", "how planet fitness makes money",
+          "gym membership", "paying not to go to the gym", "gym membership worth it", "business breakdown",
+          "personal finance", "subscriptions", "franchise business model"],
+ "localizations": {
+  "es": {"title": "¿Cómo gana dinero Planet Fitness? 7.000 socios por gimnasio",
+         "summary": "Planet Fitness tiene unos 20,8 millones de socios en 2.896 gimnasios: unos 7.000 por club. Un estudio famoso halló que los socios mensuales pagaban más de 17 dólares por visita."},
+  "pt": {"title": "Como a Planet Fitness ganha dinheiro? 7 mil sócios por academia",
+         "summary": "A Planet Fitness tem cerca de 20,8 milhões de membros em 2.896 academias: uns 7 mil por unidade. Um estudo famoso mostrou que mensalistas pagavam mais de US$ 17 por visita."},
+  "hi": {"title": "Planet Fitness पैसे कैसे कमाता है? हर जिम में 7,000 मेंबर",
+         "summary": "Planet Fitness के 2,896 जिम में करीब 2.08 करोड़ मेंबर हैं, यानी हर जिम में लगभग 7,000। एक मशहूर स्टडी में मासिक मेंबर हर विज़िट के 17 डॉलर से ज़्यादा चुका रहे थे।"},
+  "id": {"title": "Bagaimana Planet Fitness Cari Uang? 7.000 Anggota per Gym",
+         "summary": "Planet Fitness punya sekitar 20,8 juta anggota di 2.896 gym: sekitar 7.000 per gym. Sebuah studi terkenal menemukan anggota bulanan membayar lebih dari 17 dolar per kunjungan."},
+  "de": {"title": "Wie verdient Planet Fitness Geld? 7.000 Mitglieder pro Studio",
+         "summary": "Planet Fitness hat rund 20,8 Millionen Mitglieder in 2.896 Studios, etwa 7.000 pro Studio. Eine bekannte Studie zeigt: Monatsmitglieder zahlten über 17 Dollar pro Besuch."},
+  "fr": {"title": "Comment Planet Fitness gagne de l'argent ? 7 000 membres par salle",
+         "summary": "Planet Fitness compte environ 20,8 millions de membres dans 2 896 salles, soit 7 000 par salle. Une étude célèbre montre que les abonnés mensuels payaient plus de 17 dollars par visite."}
+ },
+ "sources": [
+  "Planet Fitness, Inc. Form 10-K for 2025 (filed Feb 25, 2026, SEC EDGAR accession 0001637207-26-000011): about 20.8 million members and 2,896 clubs (2,604 franchisee-owned, 292 corporate-owned) at the end of 2025; clubs typically 20,000 square feet; franchisees must buy equipment from Planet Fitness or its required vendors and replace it about every five to nine years; 2025 segment revenue: corporate-owned clubs $546,097K, franchise $467,958K, equipment $310,089K, total $1,324,144K.",
+  "Stefano DellaVigna and Ulrike Malmendier, 'Paying Not to Go to the Gym', American Economic Review 96(3): 694-719 (2006): 7,752 members of three U.S. health clubs, 1997-2001; members on contracts of over $70 a month attended 4.3 times a month on average, paying more than $17 per visit ($17.27 per average visit in the first six months) when a 10-visit pass cost $10 per visit; 80% would have saved paying per visit.",
+  "All figures carried over from the old spec pipeline/specs/059_gyms_business.py (owner order: remakes use the old research)"
+ ],
+ "thumbnail": {
+  "big": "7,182",
+  "line": "Members per gym",
+  "color": "gold",
+  "photo": {"file": "assets/photos/planet_fitness_storefront.jpg", "focus": [0.45, 0.45]}
+ },
+ "thumb_t": 1.6,
+ "thumb_cut": 0.705
+}

@@ -2395,5 +2395,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "101_gyms_business",
+    "video_id": "SK1OHCt1vDQ",
+    "url": "https://youtu.be/SK1OHCt1vDQ",
+    "title": "How Does Planet Fitness Make Money? 7,000 Members a Gym",
+    "uploaded_at": "2026-12-20T00:23:50Z",
+    "publish_at": "2026-12-24T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

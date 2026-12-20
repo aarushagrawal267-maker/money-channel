@@ -1,0 +1,217 @@
+{
+ "title": "How Does Planet Fitness Make Money?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "About 7,000 members per Planet Fitness. How do they all fit?",
+     "spoken": "About seven thousand members per Planet Fitness. How do they all fit?",
+     "hero": "frame 0: top-down over a black rubber gym floor after hours; PLANET FITNESS, END OF 2025 in small paint, 7,182 painted huge in safety yellow, MEMBERS IN ONE GYM? in white floor paint, and a print of a Planet Fitness storefront taped to the floor with white athletic tape",
+     "typed": "PLANET FITNESS · AVERAGE PER CLUB, END OF 2025 · 7,182 · MEMBERS IN ONE GYM?",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "20.8 million members, nearly 2,900 clubs.",
+     "spoken": "Twenty point eight million members, nearly twenty-nine hundred clubs.",
+     "hero": "tilt down the floor to a long division painted like floor markings: 20.8M MEMBERS lands on 'twenty point eight', ÷ 2,896 CLUBS on 'twenty-nine hundred', a chalk rule, then = 7,182 EACH in yellow",
+     "typed": "20.8M MEMBERS · ÷ 2,896 CLUBS · = 7,182 EACH · PLANET FITNESS FORM 10-K FOR 2025",
+     "gap_after": 0.15
+    },
+    {
+     "id": 3,
+     "text": "Each club is typically 20,000 square feet.",
+     "spoken": "Each club is typically twenty thousand square feet.",
+     "hero": "down to a club floor plan painted on the rubber: the outline draws on, rows of treadmills, benches and racks seen from above; 20,000 SQ FT lands in yellow on 'twenty thousand'; A TYPICAL CLUB",
+     "typed": "20,000 SQ FT · A TYPICAL CLUB",
+     "gap_after": 0.1
+    },
+    {
+     "id": 4,
+     "text": "It works because they never all show up at once.",
+     "spoken": "It works because they never all show up at once.",
+     "hero": "7,182 red dots, one per member, flood the plan through its door (ALL 7,182 AT ONCE?); on 'never' a chalk stroke and the crowd drains away, leaving a few yellow members at machines who come and go",
+     "typed": "ALL 7,182 AT ONCE? · 1 DOT = 1 MEMBER · NEVER · ILLUSTRATION",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T02_money",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Planet Fitness itself earns from dues at its own clubs,",
+     "spoken": "Planet Fitness itself earns from dues at its own clubs,",
+     "hero": "whip right across a strip of green sled turf to three weight plates; 2025 REVENUE; the biggest plate (gold rim) drops with a thud, embossed $546M OWN CLUBS, 292 CLUBS; plate area = revenue",
+     "typed": "2025 REVENUE · PLATE AREA = REVENUE · $546M · OWN CLUBS · 292 CLUBS",
+     "gap_after": 0.05
+    },
+    {
+     "id": 6,
+     "text": "royalties and fees from franchise owners,",
+     "spoken": "royalties and fees from franchise owners,",
+     "hero": "the second plate (green rim) drops on 'royalties': $468M FRANCHISE, 2,604 FRANCHISEE-OWNED CLUBS",
+     "typed": "$468M · FRANCHISE · 2,604 CLUBS",
+     "gap_after": 0.05
+    },
+    {
+     "id": 7,
+     "text": "and equipment those owners must buy and replace.",
+     "spoken": "and equipment those owners must buy and replace.",
+     "hero": "the third plate (blue rim) drops on 'equipment': $310M EQUIPMENT; a chalk loop arrow round it, REPLACED ABOUT EVERY 5-9 YEARS; the camera pulls back over all three plates, TOTAL $1.32 BILLION",
+     "typed": "$310M · EQUIPMENT · REPLACED ABOUT EVERY 5-9 YEARS · TOTAL $1.32 BILLION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_study",
+   "lines": [
+    {
+     "id": 8,
+     "text": "How often do members go? A famous study tracked three pricey gyms.",
+     "spoken": "How often do members go? A famous study tracked three pricey gyms.",
+     "hero": "crane up to a clipboard on the floor holding the study (a typeset recreation): PAYING NOT TO GO TO THE GYM, DellaVigna and Malmendier, American Economic Review 2006; chalk 7,752 MEMBERS · 3 U.S. HEALTH CLUBS · 1997-2001 and a red tape strip NOT PLANET FITNESS",
+     "typed": "7,752 MEMBERS · 3 U.S. HEALTH CLUBS · 1997-2001 · NOT PLANET FITNESS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 9,
+     "text": "Members paying over $70 a month averaged 4.3 visits a month.",
+     "spoken": "Members paying over seventy dollars a month averaged four point three visits a month.",
+     "hero": "down to chalk on the rubber: $70+ A MONTH lands on 'seventy'; then four chalk tally strokes and a short fifth (0.3), 4.3 VISITS lands on 'four point three'",
+     "typed": "$70+ A MONTH · 4.3 · VISITS PER MONTH, ON AVERAGE",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "That's over $17 a visit, versus $10 on a 10-visit pass.",
+     "spoken": "That's over seventeen dollars a visit, versus ten on a ten-visit pass.",
+     "hero": "two painted prices side by side: $17.27 PER VISIT ON THE PLAN (red) on 'seventeen', $10 PER VISIT WITH A 10-VISIT PASS (green) on 'ten'",
+     "typed": "$17.27 · PER VISIT, ON THE PLAN · $10 · WITH A 10-VISIT PASS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 11,
+     "text": "80% would have saved by paying per visit.",
+     "spoken": "Eighty percent would have saved by paying per visit.",
+     "hero": "back up to the clipboard and push in: the paper's own sentence, The remaining 80 percent would have saved money choosing the pay-per-visit contract, highlighted on 'eighty percent', a chalk ring round it",
+     "typed": "(the paper's own sentence, highlighted)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: monthly fee divided by visits is your real price.",
+     "spoken": "The lesson: monthly fee divided by visits is your real price.",
+     "hero": "up to a chalk formula on the floor: MONTHLY FEE ÷ VISITS = PRICE PER VISIT, then a fill-in line for the viewer: YOURS: $___ ÷ ___ = $___",
+     "typed": "MONTHLY FEE · ÷ VISITS · = PRICE PER VISIT · YOURS: $___ ÷ ___ = $___",
+     "gap_after": 0.15
+    },
+    {
+     "id": 13,
+     "text": "The fewer the visits, the more members fit.",
+     "spoken": "The fewer the visits, the more members fit.",
+     "hero": "the camera cranes back across the turf over the whole floor (the plan's few members still coming and going) and lands on the opening frame (the Short loops into line 1)",
+     "typed": "(the opening frame again)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    2,
+    13
+   ],
+   "fact": "About 7,000 members per Planet Fitness club: 20.8 million members / 2,896 clubs = 7,182 (an average, end of 2025); nearly 2,900 clubs",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): Planet Fitness, Inc. Form 10-K for 2025 (filed Feb 25, 2026, SEC EDGAR accession 0001637207-26-000011), https://www.sec.gov/edgar: 'We ended the year with approximately 20.8 million members and 2,896 clubs (2,604 franchisee-owned and 292 corporate-owned)'",
+   "check": "facts.py: old asserts 7,100 < per_club < 7,250, round(MEMBERS/1e6,1) == 20.8, 2,850 < CLUBS < 2,900; new: round(per_club) == 7,182, round(per_club,-3) == 7,000 (spoken 'about seven thousand'), round(CLUBS,-2) == 2,900 and CLUBS < 2,900 (spoken 'nearly twenty-nine hundred'); on screen PER_CLUB_TXT '7,182', MEMBERS_TXT '20.8M', CLUBS_TXT '2,896', dated END OF 2025"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "Planet Fitness clubs are typically 20,000 square feet",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): Planet Fitness, Inc. Form 10-K for 2025 (filed Feb 25, 2026, SEC EDGAR accession 0001637207-26-000011), https://www.sec.gov/edgar: clubs 'are typically 20,000 square feet'",
+   "check": "facts.py SQFT_TXT == '20,000'; the floor plan is a generic drawing, labelled as a typical club per the 10-K"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "It works because members never all show up at once",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): scene 4 'It works because they never all show up at once.' (old visual: 'Members: thousands / In the gym: a fraction')",
+   "check": "wording only; the 7,182 dots (assert cols*rows == round(per_club): 114 x 63 = 7,182) flood and drain as an illustration, labelled '1 DOT = 1 MEMBER OF AN AVERAGE CLUB · ILLUSTRATION'; the number of yellow dots left is illustrative, not data"
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7
+   ],
+   "fact": "Planet Fitness 2025 revenue: corporate-owned clubs $546M (dues and fees), franchise segment $468M (royalties and fees), equipment $310M; total $1.32 billion; 292 corporate-owned and 2,604 franchisee-owned clubs; franchisees must buy equipment from Planet Fitness or its required vendors and replace it about every five to nine years",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): Planet Fitness, Inc. Form 10-K for 2025 (filed Feb 25, 2026, SEC EDGAR accession 0001637207-26-000011), https://www.sec.gov/edgar: segment revenue 2025 ($ thousands) Franchise 467,958; Corporate-owned clubs 546,097; Equipment 310,089; total 1,324,144; franchisees 'are obligated to purchase fitness equipment from us or our required vendors for their new clubs and to replace this equipment approximately every five to nine years'; 'over 90% of both our corporate-owned club and franchise revenues consisted of recurring revenue streams, which include royalties, monthly dues and annual fees'",
+   "check": "facts.py: old assert sum(REV) ties to REV_TOTAL; REV_TXT == $546M / $468M / $310M, REV_TOTAL_TXT == '$1.32 BILLION', FRAN_TXT '2,604' + CORP_TXT '292' == 2,896, REPLACE_TXT 'EVERY 5-9 YEARS'. Plate radii = sqrt(revenue / own-clubs revenue) x 1080 world px, so each plate's AREA is its revenue (on screen: EACH PLATE'S AREA IS ITS REVENUE)"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "A famous study tracked 7,752 members of three U.S. health clubs, 1997-2001; it is not about Planet Fitness",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): DellaVigna, S. & Malmendier, U. (2006), 'Paying Not to Go to the Gym', American Economic Review 96(3): 694-719. Data: 7,752 members of three U.S. (New England) health clubs, April 1997 - 2001. Old spec description: 'it is not about Planet Fitness'",
+   "check": "facts.py old assert 7,700 < STUDY_MEMBERS < 8,000 and STUDY_CLUBS == 3; STUDY_TXT '7,752 MEMBERS'; red tape NOT PLANET FITNESS. The page on the clipboard is a typeset recreation (photos.json recreations): real title, authors, journal, volume and year; body is grey rows"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "Members on contracts of over $70 a month attended 4.3 times a month on average",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): DellaVigna, S. & Malmendier, U. (2006), 'Paying Not to Go to the Gym', American Economic Review 96(3): 694-719: 'Members who choose a contract with a flat monthly fee of over $70 attend on average 4.3 times per month.'",
+   "check": "facts.py FEE_TXT '$70+', VISITS_TXT '4.3', assert STUDY_VISITS == 4.3; four chalk strokes + a 0.3-length stub"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "They paid over $17 a visit ($17.27 per average visit in the first six months) when a 10-visit pass cost $10 a visit",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): DellaVigna, S. & Malmendier, U. (2006), 'Paying Not to Go to the Gym', American Economic Review 96(3): 694-719: 'They pay a price per expected visit of more than $17, even though they could pay $10 per visit using a 10-visit pass.' Price per average attendance in the first six months: $17.27",
+   "check": "facts.py old asserts PRICE_PER_VISIT > 17 and PASS_PER_VISIT == 10, STUDY_FEE_MIN / STUDY_VISITS > 16 ($70/4.3 = $16.28); PPV_TXT '$17.27' labelled THE STUDY'S AVERAGE, FIRST 6 MONTHS OF MEMBERSHIP; PASS_TXT '$10'"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "fact": "80% would have saved money by paying per visit",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): DellaVigna, S. & Malmendier, U. (2006), 'Paying Not to Go to the Gym', American Economic Review 96(3): 694-719: 'Only 20 percent ... pays less than $10 per visit. The remaining 80 percent would have saved money choosing the pay-per-visit contract, holding constant the number of visits.'",
+   "check": "facts.py old assert SHARE_WOULD_SAVE == 80; the paper's own sentence (PAPER_SENTENCE, quoted verbatim from the old spec's source comment) is highlighted on the recreated page; '80 percent' circled"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "fact": "The lesson: monthly fee divided by visits is your real price per visit",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): scene 9 'The lesson: fee divided by visits is your real price.'",
+   "check": "a formula, no figure; the fill-in line YOURS: $___ ÷ ___ = $___ carries no number"
+  },
+  {
+   "lines": [
+    13
+   ],
+   "fact": "The fewer the visits, the more members fit",
+   "source": "Old spec pipeline/specs/059_gyms_business.py (fact-checked Nov 2026; not researched again): loop line 'Skipping the gym? You're why seven thousand members fit.' (re-worded neutrally: no mockery of members)",
+   "check": "wording only; the same idea as line 4"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. 'twenty-nine hundred' is the old spec's 'nearly twenty nine hundred clubs' (2,896). No acronym is spoken."
+ ]
+}

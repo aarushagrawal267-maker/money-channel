@@ -564,7 +564,8 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "101_gyms_business"
   },
   {
    "old_id": "018_start_early_us",
