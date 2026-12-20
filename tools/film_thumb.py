@@ -47,4 +47,8 @@ if os.path.getsize(dst) > 1_900_000:        # YouTube thumbnail limit is 2 MB
     out.convert("RGB").save(dst, "PNG", optimize=True, compress_level=9)
     if os.path.getsize(dst) > 1_900_000:
         out.resize((W * 3 // 4, H * 3 // 4), Image.LANCZOS).save(dst, optimize=True)
+    k = 0.75
+    while os.path.getsize(dst) > 1_900_000 and k > 0.5:   # very grainy boards (111's asphalt): shrink a little more
+        k *= 0.92
+        out.resize((int(W * k), int(H * k)), Image.LANCZOS).save(dst, optimize=True)
 print(dst, os.path.getsize(dst))

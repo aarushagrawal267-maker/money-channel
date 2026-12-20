@@ -797,7 +797,8 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "112_mcdonalds_rent"
   },
   {
    "old_id": "068_car_depreciation",
@@ -810,7 +811,7 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "111_car_depreciation"
   },
   {

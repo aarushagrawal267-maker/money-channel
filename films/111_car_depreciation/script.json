@@ -1,0 +1,237 @@
+{
+ "title": "How Much Value Does a New Car Lose? About $14,000",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The average new car loses about $14,000 in two years.",
+     "spoken": "The average new car loses about fourteen thousand dollars in two years.",
+     "hero": "frame 0: a used-car lot at night seen from straight above, wet-dark asphalt under a sodium lamp, pennant flags strung across. In a painted bay, a glossy pearl-white new car (drawn, no brand); its rear 28% is only a dashed white outline over yellow hatch: GONE. Road paint: HOW MUCH DOES A / NEW CAR LOSE?; under the car $51,109 PAID NEW (white) and −$14,311 IN 2 YEARS (red). The red figure swells on 'fourteen', the hatch glints on 'two years'",
+     "typed": "HOW MUCH DOES A NEW CAR LOSE? · $51,109 · PAID NEW · −$14,311 · IN 2 YEARS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_price",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Its price in October: a record $51,109.",
+     "spoken": "Its price in October: a record fifty-one thousand, one hundred nine dollars.",
+     "hero": "down the lot: a photo print of a new-car showroom at night lies on the asphalt; beside it a drawn window sticker AVERAGE PRICE PAID, NEW VEHICLE, US / OCTOBER 2026, its price box empty ($??,???) until $51,109 lands whole on 'fifty-one'; a red RECORD stamp slams on 'record'",
+     "typed": "AVERAGE PRICE PAID · NEW VEHICLE · OCT 2026 · $51,109 · RECORD · KBB / COX AUTOMOTIVE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_year1",
+   "lines": [
+    {
+     "id": 3,
+     "text": "After one year, it keeps 84%: Kelley Blue Book's average.",
+     "spoken": "After one year, it keeps eighty-four percent: Kelley Blue Book's average.",
+     "hero": "a whip right to the top of a row of numbered bays (VALUE LEFT painted over it): bay NEW holds the full car, bay 1 YR the same car; on 'eighty' its rear 16% turns to a dashed outline over bright yellow hatch and 84% lands whole in the aisle; a KBB AVERAGE tag on 'Kelley'",
+     "typed": "VALUE LEFT · NEW · 1 YR · 84% · KBB AVERAGE",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T04_gone1",
+   "lines": [
+    {
+     "id": 4,
+     "text": "That's about $8,200 gone.",
+     "spoken": "That's about eight thousand two hundred gone.",
+     "hero": "push in on bay 1 YR: WORTH $42,932 lands under 84% on 'That's', −$8,177 in red on 'eight', the hatched slice glints",
+     "typed": "$42,932 · −$8,177",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_year2",
+   "lines": [
+    {
+     "id": 5,
+     "text": "After two years, 72%: $14,311 gone.",
+     "spoken": "After two years, seventy-two percent: fourteen thousand, three hundred eleven dollars gone.",
+     "hero": "down to bay 2 YRS: the car is cut to 72% on 'seventy', 72% and $36,798 land; a red painted bracket from bay NEW to bay 2 YRS with −$14,311 / −28% lands on 'fourteen'; a small note KBB: 'ABOUT 30% OVER THE FIRST 2 YEARS'",
+     "typed": "2 YRS · 72% · $36,798 · −$14,311 · −28% · KBB: ABOUT 30% OVER THE FIRST 2 YEARS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_slows",
+   "lines": [
+    {
+     "id": 6,
+     "text": "But the drop slows every year.",
+     "spoken": "But the drop slows every year.",
+     "hero": "pull back over the whole row: bays 3, 4 and 5 YRS cut in turn (61%, 52%, 45%), each new hatched slice thinner; a double yellow line draws down through the cut points: steep at the top, flattening below",
+     "typed": "3 YRS · 4 YRS · 5 YRS · 61% · 52% · 45%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_years",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Year one: about $8,200. Year three: about $5,600. Year five: about $3,600.",
+     "spoken": "Year one: about eight thousand two hundred. Year three: about fifty-six hundred. Year five: about thirty-six hundred.",
+     "hero": "the camera rides down the aisle: year 1's slice and −$8,177 pulse on 'one'; −$5,622 lands on 'fifty-six' by bay 3 YRS, −$3,578 on 'thirty-six' by bay 5 YRS, each slice brighter as it is named",
+     "typed": "−$8,177 · −$5,622 · −$3,578",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T08_steepest",
+   "lines": [
+    {
+     "id": 8,
+     "text": "The first owner pays the steepest part.",
+     "spoken": "The first owner pays the steepest part.",
+     "hero": "back up to the top of the row: the steep top of the double yellow line glows; a painted bracket FIRST OWNER over bays NEW to 2 YRS lands on 'first'",
+     "typed": "FIRST OWNER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_used",
+   "lines": [
+    {
+     "id": 9,
+     "text": "A car that's two or three years old skips that part.",
+     "spoken": "A car that's two or three years old skips that part.",
+     "hero": "down to bays 2 and 3 YRS: a photo print of a used-car lot (prices written on the windshields, pennants) lands beside them; a white bracket 2-3 YEARS OLD on 'two'; the top of the line dims",
+     "typed": "2-3 YEARS OLD",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_keep",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Keep a car longer, and each year loses less.",
+     "spoken": "Keep a car longer, and each year loses less.",
+     "hero": "down to bays 4 and 5 YRS: a long painted lane arrow runs down the gap beside them on 'Keep' (KEEP IT LONGER), the thin year-5 slice and −$3,578 glint on 'less'",
+     "typed": "KEEP IT LONGER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_vary",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Real cars vary: some lose far more, some far less.",
+     "spoken": "Real cars vary: some lose far more, some far less.",
+     "hero": "a whip to the far end of the lot: four different cars parked side by side (a pickup, an SUV, a hatchback, the sedan), each with a question mark in yellow grease marker on its glass; 'more' and 'less' arrows painted beside them",
+     "typed": "? · ? · ? · MORE · LESS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_check",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So before you buy, check your model's resale value, because",
+     "spoken": "So before you buy, check your model's resale value, because",
+     "hero": "a manila key tag on a car key lands on 'check': YOUR MODEL / RESALE VALUE? / 1 · 2 · 3 · 5 YEARS; on 'because' the camera whips back up to the frame-0 shot of the hook (the Short loops into line 1)",
+     "typed": "YOUR MODEL · RESALE VALUE?",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    5
+   ],
+   "fact": "The average new car loses $14,311 in its first two years (about $14,000; 28%)",
+   "source": "Old spec pipeline/specs/068_car_depreciation.py (not researched again, owner order): Kelley Blue Book / Cox Automotive, October 2026 Average Transaction Price report (released Nov 10, 2026): 'The average price paid for a new vehicle in the U.S. reached a record $51,109 in October'; Kelley Blue Book, Car depreciation (kbb.com/car-depreciation, read 2026-12-02): average value left after year 2 = 72%; same page: 'On average, new cars depreciate about 30% over the first 2 years'. Old hook: 'The average new car loses fourteen thousand in two years.'",
+   "check": "facts.py: loss[2] = 51,109 x (1 - 0.72) = 14,310.52 -> LOSS2_TXT '−$14,311' (= $51,109 - $36,798 as shown; the old spec's comment '14,310' truncated it), LOSS2_PCT_TXT '−28%', old asserts 14,250 < loss[2] < 14,350 and loss[2] / ATP == 0.28"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "fact": "Average price paid for a new vehicle in the US, October 2026: a record $51,109",
+   "source": "Old spec: Kelley Blue Book / Cox Automotive, October 2026 Average Transaction Price report (Nov 10, 2026)",
+   "check": "facts.py ATP_TXT '$51,109', DATE_TXT 'OCT 2026'"
+  },
+  {
+   "lines": [
+    3,
+    6
+   ],
+   "fact": "Value left (KBB average depreciation table): 84% after year 1, 72% after 2, 61% after 3, 52% after 4, 45% after 5",
+   "source": "Old spec: Kelley Blue Book, Car depreciation page (kbb.com/car-depreciation, read 2026-12-02), average depreciation table. The page's FAQ also says 'about 20% or more' in year one and 'about 60%' in five years; the old spec used the table (the more conservative figures) and says real cars vary.",
+   "check": "facts.py RESIDUAL, PCT_TXT; the cars are drawn to scale (solid for RESIDUAL[y] of their length)"
+  },
+  {
+   "lines": [
+    4,
+    7
+   ],
+   "fact": "Worth $42,932 after one year: $8,177 gone in year one (about $8,200)",
+   "source": "Old spec worked example: 51,109 x 0.84 = 42,931.56; 51,109 - 42,931.56 = 8,177.44",
+   "check": "facts.py old asserts round(value[1]) == 42,932 and 8,100 < lost_in_year[1] < 8,200; round(lost_in_year[1], -2) == 8,200"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "Worth $36,798 after two years",
+   "source": "Old spec worked example: 51,109 x 0.72 = 36,798.48",
+   "check": "facts.py old assert round(value[2]) == 36,798"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "Value lost in year 3: $5,622 (about $5,600); in year 5: $3,578 (about $3,600); every year loses less than the one before",
+   "source": "Old spec worked example: year 3 = 51,109 x (0.72 - 0.61) = 5,621.99; year 5 = 51,109 x (0.52 - 0.45) = 3,577.63",
+   "check": "facts.py old asserts 5,600 < lost_in_year[3] < 5,650, 3,550 < lost_in_year[5] < 3,600, every year less than the one before, year 1 more than double year 5"
+  },
+  {
+   "lines": [
+    8,
+    9,
+    10
+   ],
+   "fact": "The biggest drop comes first; a car 2-3 years old has already lost 28-39% of the new price; each later year loses less",
+   "source": "Old spec script ('the biggest drop comes first', 'the first owner pays for the steepest part', 'buy two or three years old, then keep it longer') and description ('why buying slightly used and keeping a car longer usually costs less')",
+   "check": "facts.py lost_in_year[1] is the largest; loss[2] / ATP = 0.28, loss[3] / ATP = 0.39; lost_in_year decreasing"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "These are averages: some models lose far more, some far less",
+   "source": "Old spec description: 'These are averages: some models lose far more, some far less.'",
+   "check": "on screen only as question marks and MORE / LESS arrows; no figure"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. 'Kelley Blue Book' is said once (line 3); the source and date are on screen.",
+  "Line 12 runs into line 1 when the Short loops: '... check your model's resale value, because the average new car loses about fourteen thousand dollars in two years.'"
+ ]
+}

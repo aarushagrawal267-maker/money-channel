@@ -114,3 +114,7 @@
   https://youtu.be/MtKO61mwFes, 7:42, airs Mon 28 Dec 23:30 IST. Built in 4 stages (20 Dec).
   Next Shorts for Mon 28 Dec: 06:30 `111` car depreciation (old 068, money_math; agent started 20 Dec), 18:30
   McDonald's rent (old 056, business), 22:30 stock splits (old 071, markets).
+- 111 car depreciation (old 068; look "used-car lot at night from above", asphalt, stall lines, pennants, hatched
+  value lost) uploaded https://youtu.be/XBbUFxerhTs, airs Mon 28 Dec 06:30 IST. Note: says $14,311 (51,109 x 0.28 =
+  14,310.52; the old spec truncated to 14,310). `tools/film_thumb.py` now shrinks very grainy thumbs further until
+  under 1.9 MB. Next: 112 McDonald's rent (old 056, Mon 18:30), then stock splits (old 071, Mon 22:30).

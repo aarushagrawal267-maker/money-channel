@@ -2527,5 +2527,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "111_car_depreciation",
+    "video_id": "XBbUFxerhTs",
+    "url": "https://youtu.be/XBbUFxerhTs",
+    "title": "How Much Value Does a New Car Lose? About $14,000",
+    "uploaded_at": "2026-12-20T21:26:48Z",
+    "publish_at": "2026-12-28T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

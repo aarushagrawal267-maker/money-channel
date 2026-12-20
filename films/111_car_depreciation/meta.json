@@ -1,0 +1,60 @@
+{
+ "id": "111_car_depreciation",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "068_car_depreciation",
+ "title": "How Much Value Does a New Car Lose? About $14,000",
+ "description": "How much does a new car depreciate? Using Kelley Blue Book's average depreciation figures, the average new car (a record $51,109 paid in October 2026, per Kelley Blue Book / Cox Automotive) is worth about 84% of that after one year and 72% after two: about $14,311 gone in two years (28%). The drop is steepest at the start and gets smaller every year, so when you buy and how long you keep a car matter.\n\nThe worked example (our own math on KBB's averages): value left after each year 84%, 72%, 61%, 52%, 45%. After year 1 the car is worth $42,932 ($8,177 lost in the first year, about $8,200); after year 2, $36,798. Value lost in year 3: $5,622 (about $5,600); in year 5: $3,578 (about $3,600). A car two or three years old has already taken the steepest part, and each extra year you keep a car loses less. Kelley Blue Book itself says new cars lose \"about 30% over the first 2 years\" on average.\n\nThese are averages: real cars vary, and some models lose far more, some far less. Before you buy, look up your own model's resale value. In the video, each car is drawn to scale (solid for the share of value left, a dashed outline for what is gone); the cars, the window sticker, the key tag and the lot are drawings made for this video, not real products or documents.\n\nSources: Kelley Blue Book / Cox Automotive, October 2026 Average Transaction Price report (released Nov 10, 2026); Kelley Blue Book, Car depreciation (kbb.com/car-depreciation, accessed Dec 2, 2026).\n\nPhotos: new-car showroom by mercedes818, CC BY 2.0; used-car lot by David Hilowitz, CC BY 2.0 (full credits below).\n\nFor education only. Not financial advice.\n\n#cars #personalfinance #carbuying #depreciation #moneytips",
+ "tags": [
+  "car depreciation",
+  "how much does a new car depreciate",
+  "new car vs used car",
+  "new car value",
+  "buying a car",
+  "car buying tips",
+  "kelley blue book",
+  "resale value",
+  "personal finance",
+  "money math"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cuánto valor pierde un auto nuevo? Unos $14.000",
+   "summary": "Con los promedios de Kelley Blue Book, un auto nuevo promedio de 51.109 dólares pierde unos 14.311 en dos años (28%). La caída es más fuerte al principio y se hace menor cada año: comprar seminuevo y conservarlo más tiempo suele costar menos. Cada modelo es distinto."
+  },
+  "pt": {
+   "title": "Quanto um carro novo desvaloriza? Cerca de US$ 14.000",
+   "summary": "Pelas médias da Kelley Blue Book, um carro novo médio de US$ 51.109 perde cerca de US$ 14.311 em dois anos (28%). A queda é maior no início e menor a cada ano: comprar seminovo e ficar mais tempo com o carro costuma sair mais barato. Cada modelo é diferente."
+  },
+  "hi": {
+   "title": "नई कार कितनी वैल्यू खोती है? करीब $14,000",
+   "summary": "Kelley Blue Book के औसत आंकड़ों से, $51,109 की औसत नई कार दो साल में करीब $14,311 (28%) की वैल्यू खो देती है। सबसे बड़ी गिरावट शुरू में होती है और हर साल कम होती जाती है, इसलिए थोड़ी पुरानी कार लेना और उसे लंबे समय तक रखना अक्सर सस्ता पड़ता है। हर मॉडल अलग होता है।"
+  },
+  "id": {
+   "title": "Berapa Nilai yang Hilang dari Mobil Baru? Sekitar $14.000",
+   "summary": "Menurut rata-rata Kelley Blue Book, mobil baru seharga 51.109 dolar kehilangan sekitar 14.311 dolar dalam dua tahun (28%). Penurunan terbesar terjadi di awal dan makin kecil tiap tahun, jadi membeli mobil bekas muda dan memakainya lebih lama biasanya lebih hemat. Tiap model berbeda."
+  },
+  "de": {
+   "title": "Wie viel Wert verliert ein Neuwagen? Rund 14.000 $",
+   "summary": "Nach Durchschnittswerten von Kelley Blue Book verliert ein durchschnittlicher Neuwagen für 51.109 Dollar in zwei Jahren rund 14.311 Dollar (28 %). Der Wertverlust ist am Anfang am größten und wird jedes Jahr kleiner: junge Gebrauchte und langes Fahren sind meist günstiger. Jedes Modell ist anders."
+  },
+  "fr": {
+   "title": "Combien perd une voiture neuve ? Environ 14 000 $",
+   "summary": "Selon les moyennes de Kelley Blue Book, une voiture neuve moyenne à 51 109 dollars perd environ 14 311 dollars en deux ans (28 %). La baisse est la plus forte au début et diminue chaque année : acheter un peu d'occasion et la garder longtemps coûte souvent moins cher. Chaque modèle est différent."
+  }
+ },
+ "sources": [
+  "Kelley Blue Book / Cox Automotive, October 2026 Average Transaction Price report (released Nov 10, 2026): average price paid for a new vehicle in the US, a record $51,109 in October 2026 (from the old spec pipeline/specs/068_car_depreciation.py; not researched again, owner order)",
+  "Kelley Blue Book, Car depreciation (kbb.com/car-depreciation, read 2026-12-02): average value left after years 1-5: 84%, 72%, 61%, 52%, 45%; 'On average, new cars depreciate about 30% over the first 2 years'",
+  "Own math in films/111_car_depreciation/facts.py (the old spec's worked example and asserts)"
+ ],
+ "thumbnail": {
+  "big": "−$14,311",
+  "line": "Gone in 2 years",
+  "color": "red"
+ },
+ "thumb_t": 1.0,
+ "thumb_cut": 1.0
+}

@@ -1,0 +1,48 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A new-car showroom at night (illustrates buying a new car; cropped so no brand badge or sign reads)",
+   "kind": "photo",
+   "file": "P01_car_showroom_interior.jpg",
+   "asset": "car_showroom_interior",
+   "credit": "mercedes818",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/60008550@N08/8345921563",
+   "license_ok": true,
+   "crop": [
+    0.22,
+    0.04,
+    0.8,
+    0.74
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A used-car lot with pennant flags and a price written on a windshield (illustrates buying a car a few years old; cropped to the left third, no sign or brand)",
+   "kind": "photo",
+   "file": "P02_car_lot_buy_here_pay_here.jpg",
+   "asset": "car_lot_buy_here_pay_here",
+   "credit": "David Hilowitz",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/12176869@N00/4116113589",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.22,
+    0.335,
+    0.93
+   ]
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The asphalt lot, the road paint (stall lines, lettering, hatch, the double yellow line, the lane arrow), the concrete wheel stops, the pennants, the oil stains, the cars, the window sticker, the tape and the key tag are drawings made for this film. None is a real product, brand, document or vehicle; no logo is drawn.",
+  "The window sticker is a drawing of Kelley Blue Book / Cox Automotive's October 2026 figure (average price paid for a new vehicle in the US, $51,109), not a real Monroney label; it says so in its own small print.",
+  "The cars in the row of bays are drawn to scale from facts.py: in the bay of year y the car is solid for RESIDUAL[y] of its length (KBB's average value left: 100%, 84%, 72%, 61%, 52%, 45%); the slice lost in that year is hatched bright, earlier years faint. The double yellow line joins the cut points. The hook car is the two-year state (72%).",
+  "The four cars under 'Real cars vary' (pickup, SUV, sedan, hatchback) carry no figures, only question marks: they stand for 'your model', not for real data."
+ ]
+}
