@@ -96,3 +96,6 @@
 - 106 save for a million (old 041; look "pantry wall at dusk", jars and gold taps) uploaded https://youtu.be/C-NtsgNR8DQ,
   airs Sat 26 Dec 06:30 IST. Lesson from its review: keep a Short's top line of text >= 7% below the top edge (YouTube
   icons); agents now told so. Next: 107 Narayana Murthy (Sat 18:30), 108 side income (Sat 22:30).
+- 107 Narayana Murthy (old 054; look "1980s office desk under glass", oxblood felt, gold leaf) uploaded
+  https://youtu.be/joEM23Q3gos, airs Sat 26 Dec 18:30 IST. Note: its two Eczar weights in `fonts/` are custom
+  builds (not in git); rebuild steps at the top of its scene.py. Next: 108 side income (Sat 22:30).

@@ -1,0 +1,222 @@
+{
+ "title": "How Did Infosys Start? With ₹10,000. Its IPO Nearly Flopped",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹10,000, in 1981.",
+     "spoken": "Ten thousand rupees, in nineteen eighty-one.",
+     "hero": "frame 0: the camera hangs over a 1980s office desk: a thick sheet of glass over oxblood felt, under a warm desk lamp. Etched (frosted) into the glass between two etched rules: 1981; then HOW DID / ₹10,000 (gilded in gold leaf) / BECOME / INFOSYS?; under an etched rule, gilded $20.2 and etched BILLION, EVERY YEAR / INFOSYS REVENUE, FY2025-26 · ₹1.79 LAKH CRORE / INFOSYS RESULTS, 23 APR 2026. The ₹10,000 gilding catches the lamp on 'Ten'; 1981 swells on 'nineteen'",
+     "typed": "1981 · HOW DID ₹10,000 BECOME INFOSYS? · $20.2 · BILLION, EVERY YEAR · INFOSYS REVENUE, FY2025-26 · ₹1.79 LAKH CRORE · INFOSYS RESULTS, 23 APR 2026",
+     "gap_after": 0.1
+    },
+    {
+     "id": 2,
+     "text": "Now, Infosys brings in over $20 billion a year. How?",
+     "spoken": "Now, Infosys brings in over twenty billion dollars a year. How?",
+     "hero": "the $20.2 gilding catches the lamp on 'twenty'; on 'How?' the camera eases in on the question",
+     "typed": "(the hook)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_start",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Narayana Murthy and six other engineers founded it, in Pune.",
+     "spoken": "Narayana Moorthy and six other engineers founded it, in Poonay.",
+     "hero": "tilt down the glass past a fountain pen: PUNE, 2 JULY 1981 etched, INFOSYS CONSULTANTS PRIVATE LIMITED under it; a typed paper slip N. R. NARAYANA MURTHY is laid on the glass on 'Narayana', then six more slips land one after another on 'six other engineers'",
+     "typed": "PUNE, 2 JULY 1981 · INFOSYS CONSULTANTS PRIVATE LIMITED · N. R. NARAYANA MURTHY · NANDAN NILEKANI · KRIS GOPALAKRISHNAN · S. D. SHIBULAL · K. DINESH · N. S. RAGHAVAN · ASHOK ARORA",
+     "gap_after": 0.2
+    },
+    {
+     "id": 4,
+     "text": "The money came from his wife, Sudha Murty: almost everything she had.",
+     "spoken": "The money came from his wife, Soodah Moortee: almost everything she had.",
+     "hero": "down the glass: SUDHA MURTY'S MONEY etched; SHE HAD ₹10,250 (gilded) over a strip of gold card cut to scale; on 'money' the strip is snipped and its ₹10,000 piece (97.6% of it) slides down: SHE GAVE ₹10,000 lands in gold; on 'almost everything' the sliver left behind is ringed in red pencil and ₹250 LEFT lands",
+     "typed": "SUDHA MURTY'S MONEY · SHE HAD · ₹10,250 · SHE GAVE · ₹10,000 · ₹250 LEFT",
+     "gap_after": 0.15
+    },
+    {
+     "id": 5,
+     "text": "She called it a little bit of risk.",
+     "spoken": "She called it a little bit of risk.",
+     "hero": "a ruled index card is laid on the glass: SUDHA MURTY, MARCH 2024 / “I TOOK A LITTLE BIT OF RISK.” / VIA BUSINESS TODAY, 15 MAR 2024; a red pencil underline on RISK on 'risk'",
+     "typed": "SUDHA MURTY, MARCH 2024 · “I TOOK A LITTLE BIT OF RISK.” · VIA BUSINESS TODAY, 15 MAR 2024",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_catch",
+   "lines": [
+    {
+     "id": 6,
+     "text": "But here's the catch: going public nearly flopped.",
+     "spoken": "But here's the catch: going public nearly flopped.",
+     "hero": "down the glass: THE CATCH etched; an index card INFOSYS / PUBLIC SHARE SALE / FEBRUARY 1993; on 'flopped' a red rubber stamp UNDERSUBSCRIBED slams into the space at the foot of the card (low boom); AT FIRST · IN.COM, VIA WIKIPEDIA",
+     "typed": "THE CATCH · INFOSYS · PUBLIC SHARE SALE · FEBRUARY 1993 · UNDERSUBSCRIBED · AT FIRST · IN.COM, VIA WIKIPEDIA",
+     "gap_after": 0.55
+    },
+    {
+     "id": 7,
+     "text": "In 1993, it scraped through after Morgan Stanley bought 13%.",
+     "spoken": "In nineteen ninety-three, it scraped through after Morgan Stanley bought thirteen percent.",
+     "hero": "whip right across the desk: 1993 lands in gold on 'nineteen'; SCRAPED THROUGH etched on 'scraped'; a round paper disc ALL OF INFOSYS; on 'Morgan' two red pencil radii mark a wedge (13% of the circle, 46.8 degrees) and MORGAN STANLEY is etched below; the wedge is cut free, slides out and turns gold, and 13% lands whole on 'thirteen'; OF THE COMPANY · BUSINESS TODAY, 9 JAN 2011",
+     "typed": "1993 · SCRAPED THROUGH · ALL OF INFOSYS · 13% · MORGAN STANLEY · OF THE COMPANY · BUSINESS TODAY, 9 JAN 2011",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "By 1999, it was the first India-registered company on Nasdaq.",
+     "spoken": "By nineteen ninety-nine, it was the first India registered company on Nasdaq.",
+     "hero": "up the glass: 1999 lands in gold on 'nineteen' over a photo print of the NASDAQ sign (a later photo) with its typed caption strip; A FIRST FOR AN / INDIA-REGISTERED COMPANY etched on 'first'; LISTED 11 MARCH 1999 · INDIA TODAY, 29 MAR 1999",
+     "typed": "1999 · NASDAQ, NEW YORK (A LATER PHOTO) · PHOTO: BFISHADOW, CC BY 2.0 · A FIRST FOR AN · INDIA-REGISTERED COMPANY · LISTED 11 MARCH 1999 · INDIA TODAY, 29 MAR 1999",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_other_side",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The other side: his call for 70-hour work weeks was criticised.",
+     "spoken": "The other side: his call for seventy-hour work weeks was criticised.",
+     "hero": "up the glass: 2023 etched; an index card N. R. NARAYANA MURTHY · CNBC, 6 NOV 2023 / HE SAID YOUNG PEOPLE SHOULD BE WORKING 70 HOURS A WEEK.; on 'seventy' a red pencil ring round 70 HOURS A WEEK; on 'criticised' a red paper slip CRITICISED is laid across the card's corner and the camera holds on it",
+     "typed": "2023 · N. R. NARAYANA MURTHY · CNBC, 6 NOV 2023 · HE SAID YOUNG PEOPLE SHOULD BE WORKING 70 HOURS A WEEK · CRITICISED",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "And he later called keeping his wife out of Infosys “wrongly idealistic.”",
+     "spoken": "And he later called keeping his wife out of Infosys wrongly idealistic.",
+     "hero": "up: 2024 etched; an index card N. R. NARAYANA MURTHY · CNBC-TV18, JAN 2024 / “I WAS WRONGLY IDEALISTIC.” / ON KEEPING HIS WIFE OUT OF INFOSYS; a yellow highlighter swipes WRONGLY IDEALISTIC on 'wrongly'",
+     "typed": "2024 · N. R. NARAYANA MURTHY · CNBC-TV18, JAN 2024 · “I WAS WRONGLY IDEALISTIC.” · ON KEEPING HIS WIFE OUT OF INFOSYS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: start small, but expect years of work and near-misses.",
+     "spoken": "The lesson: start small, but expect years of work and near-misses.",
+     "hero": "up to the top of the right column: THE LESSON etched; START / SMALL. gilded, landing on 'start'; PLAN FOR YEARS etched on 'years', AND NEAR-MISSES on 'near'",
+     "typed": "THE LESSON · START SMALL · PLAN FOR YEARS · AND NEAR-MISSES",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "Infosys took 12 years just to go public. It all began with...",
+     "spoken": "Infosys took twelve years just to go public. It all began with...",
+     "hero": "up: a twelve-inch steel rule laid on the glass, one inch a year; 12 YEARS lands in gold on 'twelve' as a red pencil line runs along the rule from 0 to 12; FROM ₹10,000 TO THE IPO; 1981 under the 0, 1993 lands under the 12 on 'public'; on 'It all began with...' a level whip left across the desk onto the frame-0 key, so the Short loops into line 1",
+     "typed": "12 YEARS · FROM ₹10,000 TO THE IPO · 0-12 (THE RULE) · 1981 · 1993"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    12
+   ],
+   "fact": "Infosys started with ₹10,000 in 1981",
+   "source": "Old spec pipeline/specs/054_narayana_murthy.py (not researched again, owner order): Business Today (15 Mar 2024, Sudha Murty at the India Today Conclave): 'Infosys started with a loan of Rs 10,000 that Sudha Murty gave her husband Narayana Murthy in 1981' (the script says 'the money came from', not 'loan', as the old spec did). SEED = 10_000, FOUNDED_YEAR = 1981",
+   "check": "facts.py: assert SEED == 10_000; SEED_TXT '₹10,000', YEAR_TXT '1981'"
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "fact": "FY2025-26 (year to March 2026) revenue $20,158 million = $20.2 billion, over $20 billion; ₹178,650 crore = ₹1.79 lakh crore",
+   "source": "Old spec: Infosys press release, 23 Apr 2026 (Q4 and FY2025-26 results): FY26 revenue $20,158 million; PTI via ThePrint (23 Apr 2026): FY26 revenue 'rose 9.6 per cent to Rs 178,650 crore'. Old asserts: REV_FY26_USD > 20e9 and round(REV_FY26_USD / 1e9, 1) == 20.2 ('twenty billion dollars a year' / '$20.2B'); round(lakh_crore, 2) == 1.79",
+   "check": "facts.py REV_TXT '$20.2' (+ BILLION, EVERY YEAR), REV_INR_TXT '₹1.79 LAKH CRORE', FY_TXT 'FY2025-26', SRC_REV_TXT 'INFOSYS RESULTS, 23 APR 2026'; REV_BN > 20 ('over twenty billion')"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "Incorporated as Infosys Consultants Private Limited in Pune on 2 July 1981 by seven engineers: N. R. Narayana Murthy, Nandan Nilekani, Kris Gopalakrishnan, S. D. Shibulal, K. Dinesh, N. S. Raghavan and Ashok Arora (Murthy and six others)",
+   "source": "Old spec: Wikipedia 'Infosys', citing Moneycontrol company history and Rediff 'Major events in the history of Infosys' (7 Oct 2017). Old assert FOUNDERS - 1 == 6 ('Narayana Murthy and six other engineers')",
+   "check": "facts.py FOUNDER_NAMES (7, Murthy first), FOUNDED_DATE_TXT '2 JULY 1981', CITY_TXT 'PUNE', FIRST_NAME_TXT 'INFOSYS CONSULTANTS PRIVATE LIMITED'"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "fact": "The money came from his wife, Sudha Murty: she gave ₹10,000 of the ₹10,250 she had (97.6%, 'almost everything she had'); ₹250 left",
+   "source": "Old spec: Business Today (15 Mar 2024): she 'gave Rs 10,000 to her husband from the Rs 10,250 she had'. Old assert SEED / SHE_HAD > 0.97 ('almost everything she had' (97.6%))",
+   "check": "facts.py SHE_HAD_TXT '₹10,250', SEED_TXT '₹10,000', LEFT_TXT '₹250' (10,250 - 10,000); the gold strip is cut at SHARE_GIVEN = 0.9756 of its length (to scale)"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "Her words: 'I took a little bit of risk.' (shown on the card; the voice says 'She called it a little bit of risk')",
+   "source": "Old spec: Business Today (15 Mar 2024, India Today Conclave): her words 'I took a little bit of risk. I assumed I will write off whether he succeeds or not'",
+   "check": "facts.py SUDHA_QUOTE; card: 'SUDHA MURTY, MARCH 2024' / '“I TOOK A LITTLE BIT OF RISK.”' / 'VIA BUSINESS TODAY, 15 MAR 2024'"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "fact": "The IPO, launched February 1993, was initially undersubscribed and 'scraped through after investment banker Morgan Stanley picked up 13 per cent of the company's equity'",
+   "source": "Old spec: Business Today, 'Year 1993 round-up' (print edition, 9 Jan 2011); Wikipedia (citing in.com): launched February 1993, 'initially undersubscribed'. Old asserts MS_STAKE == 13 ('thirteen percent'), IPO_YEAR == 1993",
+   "check": "facts.py IPO_MONTH_TXT 'FEBRUARY 1993', IPO_TXT '1993', MS_TXT '13%'; the stamp UNDERSUBSCRIBED with 'AT FIRST · IN.COM, VIA WIKIPEDIA'; the disc's wedge is 13% of the circle, MS_ANGLE = 46.8 degrees (to scale)"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "fact": "On 11 March 1999 Infosys listed its ADRs on Nasdaq, 'the first Indian company to be listed on Nasdaq' (said as 'the first India-registered company on Nasdaq', the old script's wording)",
+   "source": "Old spec: Wikipedia, citing Jairam Ramesh, India Today, 29 Mar 1999. Old assert NASDAQ_YEAR == 1999 ('by nineteen ninety-nine')",
+   "check": "facts.py NASDAQ_TXT '1999', NASDAQ_DATE_TXT '11 MARCH 1999'; the photo (bfishadow, CC BY 2.0) is captioned A LATER PHOTO (its screens show companies listed after 1999)"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "In 2023 Murthy said young people should be working 70 hours a week; the remark was criticised (an IT employees' union called a 70-hour week 'illegal': description only, as in the old spec)",
+   "source": "Old spec: CNBC (6 Nov 2023): Murthy said 'young people should be working 70 hours a week'; the All India IT and ITeS Employees' Union called a 70-hour week 'illegal' (description only). Old description: 'his 2023 call for young people to work 70 hours a week was criticised'",
+   "check": "facts.py HOURS_TXT '70 HOURS A WEEK'; card: 'N. R. NARAYANA MURTHY · CNBC, 6 NOV 2023' / 'HE SAID YOUNG PEOPLE SHOULD BE WORKING 70 HOURS A WEEK.' (reported speech, no quote marks) + red slip CRITICISED"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "fact": "Murthy on keeping his wife out of Infosys: 'I was wrongly idealistic.'",
+   "source": "Old spec: Business Today (4 Jan 2024), Murthy to CNBC-TV18: 'I think what I was doing those days was wrong. I was wrongly idealistic.'",
+   "check": "facts.py MURTHY_QUOTE; card: 'N. R. NARAYANA MURTHY · CNBC-TV18, JAN 2024' / '“I WAS WRONGLY IDEALISTIC.”' / 'ON KEEPING HIS WIFE OUT OF INFOSYS'"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "fact": "The lesson: you can start small, but expect years of work and near-misses",
+   "source": "Old spec description: 'The lesson: you can start small, but expect years of work and near-misses.'; old script: 'The lesson: you can start small.'",
+   "check": "wording only (no figure): START SMALL. / PLAN FOR YEARS / AND NEAR-MISSES"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "fact": "Infosys took 12 years to go public: 1981 to the 1993 IPO",
+   "source": "Old spec: assert IPO_YEAR - FOUNDED_YEAR == 12 ('twelve years to go public'); old scene 'from ₹10,000 to the IPO'",
+   "check": "facts.py YEARS_TXT '12 YEARS', RULER_YEARS 1981..1993 (one inch a year on a 12-inch rule); 'FROM ₹10,000 TO THE IPO'"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. Indian names are respelled in 'spoken' only (captions show 'text'): Moorthy (Murthy), Poonay (Pune), Soodah Moortee (Sudha Murty). Chosen by voicing candidate spellings with the build's own seeds and transcribing each with Whisper small.en and medium.en: 'Poo-nay' was heard as 'POO' (the -nay dropped), 'Poonay' as 'Punai'/'Punei'; 'Soodha Moorty' as 'Suthamworti', 'Soodah Moortee' as 'Sudha Morti'/'Sudha Moorthy'. Line 8: 'India-registered' was heard as 'India Register' (small.en and medium.en); without the hyphen, 'India registered', both heard 'India-registered'.",
+  "Line 12 runs into line 1 when the Short loops: '... It all began with... Ten thousand rupees, in nineteen eighty-one.'"
+ ]
+}

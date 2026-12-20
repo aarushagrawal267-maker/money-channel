@@ -622,7 +622,8 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "107_narayana_murthy"
   },
   {
    "old_id": "062_phil_knight",
