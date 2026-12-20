@@ -1,0 +1,22 @@
+# Car Loan Math: 72 vs 48 Months on a $35,000 Car: beat table
+
+14 lines, 0:41.3 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 2.9s | A $35,000 car can cost almost $43,000. | frame 0: the camera hangs over a car's dashboard at night (black soft-touch vinyl, orange contrast stitching). In a chrome-ringed instrument pod: WHAT DOES A $35,000 CAR REALLY COST? in white instrument type, under it a mechanical odometer whose drums read $42,963, TOTAL YOU PAY, 72-MONTH LOAN; below, the showroom photo on the car's own screen | AN EXAMPLE · $35,000 BORROWED · 7% APR · WHAT DOES A $35,000 CAR REALLY COST? · $42,963 · TOTAL YOU PAY |
+| 2 | 0:03.4 | 1.2s | And the monthly payment hides it. | tilt down the dash to a big gauge, MONTHLY PAYMENT, $0 to $1,000 a month: it powers up like an ignition self-test (backlight on, needle sweeps the scale and back), the trip display under it reads $??? | MONTHLY PAYMENT · $ PER MONTH · $??? |
+| 3 | 0:04.8 | 3.1s | Take a 72-month loan at an example 7% rate. | the term selector inside the gauge lights 72 in orange on 'seventy-two' (48 stays dark), 7% APR · EXAMPLE RATE on 'seven percent' | 48 · 72 · MONTHS · 7% APR · EXAMPLE RATE |
+| 4 | 0:07.9 | 2.9s | The payment looks friendly: about $597 a month. | the orange needle swings up and settles low on the dial; on 'five hundred' the trip display's first row lands: 72 MONTHS $597 /MO | 72 MONTHS · $597 · /MO |
+| 5 | 0:10.9 | 2.4s | Over 48 months, it's about $838. | the selector flips to 48 (ice blue); a blue needle swings higher; on 'eight hundred' the second row lands: 48 MONTHS $838 /MO | 48 MONTHS · $838 · /MO |
+| 6 | 0:13.5 | 2.1s | Longer looks cheaper. But check the interest. | the camera pulls back over both needles (72 lower = LOOKS CHEAPER); on 'check' an amber warning lamp lights in the gauge: CHECK INTEREST; the camera whips right across the stitched seam | LOOKS CHEAPER · CHECK INTEREST |
+| 7 | 0:15.8 | 2.6s | 72 months: almost $8,000 in interest. | a trip-computer display, TOTAL INTEREST: one column per monthly payment, the red top of each column is that month's interest; 72 columns run on left to right, $7,963 lands in red on 'eight thousand' | TOTAL INTEREST · EACH COLUMN = 1 PAYMENT · RED = INTEREST · 72 MONTHS · $7,963 |
+| 8 | 0:18.5 | 2.3s | 48 months: about $5,200. | tilt down: the 48 taller columns run on (same scale), $5,230 lands on 'fifty-two' | 48 MONTHS · $5,230 |
+| 9 | 0:20.9 | 4.6s | Same car, same rate: two extra years cost over $2,700 more. | pull back over both strips: a bracket marks the 24 extra columns of the 72-month loan (+24 PAYMENTS) on 'two extra years'; OVER $2,700 MORE IN INTEREST lands in red on 'twenty-seven' | +24 PAYMENTS · OVER $2,700 · MORE IN INTEREST · 7% ON BOTH |
+| 10 | 0:25.8 | 3.1s | A common guideline: 20% down, four years at most, | down the dash to the centre console: THE 20/4/10 GUIDELINE and three backlit buttons; 20% DOWN clicks on (green lamp) on 'twenty', 4 YEARS MAX on 'four' | THE 20/4/10 GUIDELINE · 20% DOWN · 4 YEARS MAX |
+| 11 | 0:28.9 | 2.2s | and car costs under 10% of gross income. | the third button clicks on on 'ten': CAR COSTS UNDER 10% OF PRE-TAX INCOME; A RULE OF THUMB, NOT A LAW | CAR COSTS · UNDER 10% · OF PRE-TAX INCOME · A RULE OF THUMB, NOT A LAW |
+| 12 | 0:31.3 | 2.4s | For this car, that's about $670 a month. | whip back to the payment gauge: the orange and blue needles dim; the trip display's third row types $35,000 - $7,000 DOWN = $28,000 OVER 48 MONTHS; a green needle swings between them and $670 /MO lands on 'six hundred' | 20/4/10 · $7,000 DOWN · $28,000 LOAN · 48 MONTHS · $670 · /MO |
+| 13 | 0:33.8 | 4.1s | By that guide, you'd want to earn over $80,000 a year, before insurance. | whip up-right to a second screen in the dash: OVER $80,000 lands big in green on 'eighty', A YEAR, GROSS · SO $670 A MONTH STAYS UNDER 10%; an amber lamp: LOAN PAYMENT ONLY · INSURANCE NOT COUNTED | INCOME NEEDED · OVER $80,000 · A YEAR, GROSS · SO $670 A MONTH IS UNDER 10% · LOAN PAYMENT ONLY · INSURANCE NOT COUNTED |
+| 14 | 0:38.0 | 2.1s | Look past the payment. Check the total. | level whip left back to the opening pod; on 'total' the odometer's $42,963 glows: the opening frame again (the Short loops into line 1) | (the opening frame again) |

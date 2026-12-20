@@ -1,0 +1,24 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A new-car showroom at night (mercedes818, CC BY 2.0; illustrates buying a new car; no particular dealer or brand is meant)",
+   "kind": "photo",
+   "file": "P01_car_showroom_interior.jpg",
+   "asset": "car_showroom_interior",
+   "credit": "mercedes818",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/60008550@N08/8345921563",
+   "license_ok": true
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "The dashboard (vinyl, stitched seams, ambient light), the instrument pods, the odometer, the payment gauge and its needles, the trip-computer and centre screens, the console buttons, the warning lamps and the key fob with its price tag are drawn props, not a real car.",
+  "The odometer shows the 72-month loan's total ($42,963); the gauge needles point at the computed monthly payments ($596.72, $838.12, $670.49) on a $0-$1,000 scale.",
+  "The interest display is a chart: one column per monthly payment, its red top that month's interest (balance x 7%/12) from the standard amortization formula; both loans on one scale.",
+  "The showroom photo (P01) illustrates buying a new car; no particular dealer or brand is meant."
+ ]
+}

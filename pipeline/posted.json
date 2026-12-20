@@ -2406,5 +2406,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "102_car_loan_cost",
+    "video_id": "bv49zUxpvDs",
+    "url": "https://youtu.be/bv49zUxpvDs",
+    "title": "Car Loan Math: 72 vs 48 Months on a $35,000 Car",
+    "uploaded_at": "2026-12-20T00:58:51Z",
+    "publish_at": "2026-12-24T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

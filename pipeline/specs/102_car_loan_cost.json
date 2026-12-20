@@ -1,0 +1,150 @@
+{
+ "id": "102_car_loan_cost",
+ "film": true,
+ "format": "short",
+ "title": "Car Loan Math: 72 vs 48 Months on a $35,000 Car",
+ "description": "A 72-month car loan makes the monthly payment look smaller, but you pay more in total. On a $35,000 car at an example 7% APR, 72 months costs about $597 a month and about $7,963 in interest ($42,963 in total), versus about $838 a month and about $5,230 in interest over 48 months: roughly $2,734 more for the same car. We also run the 20/4/10 rule of thumb to see how much car you can afford.\n\nAssumptions: $35,000 borrowed in full, 7% APR on both terms (an example; real rates depend on your credit and the lender, and longer loans can carry different rates), fixed monthly payments, no fees, taxes or add-ons. Payments use the standard amortizing-loan formula; the interest display shows each month's interest (the balance times 7%/12). The 20/4/10 rule is a common guideline, not a law: put 20% down, borrow for 4 years or less, and keep car costs under 10% of gross income. For this car that is $7,000 down and $28,000 over 48 months, about $670 a month, which stays under 10% of gross income only from about $80,459 a year. The income figure uses the loan payment alone; insurance and other car costs would push it higher. The odometer, gauges and screens are drawings of these figures; the showroom photo illustrates buying a new car, not any particular dealer or brand.\n\nFor education only. Not financial advice.\n\n#carloan #personalfinance #debt #moneytips #financialliteracy",
+ "tags": [
+  "car loan",
+  "auto loan",
+  "72 month car loan",
+  "car payment",
+  "20/4/10 rule",
+  "how much car can I afford",
+  "car loan interest",
+  "personal finance",
+  "money tips"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Préstamo de auto: 72 vs 48 meses por un auto de $35,000",
+   "summary": "Con una tasa de ejemplo del 7%, el préstamo a 72 meses cuesta unos $7,963 en intereses, frente a $5,230 a 48 meses. Además, la regla 20/4/10."
+  },
+  "pt": {
+   "title": "Financiamento de carro: 72 x 48 meses em um carro de $35,000",
+   "summary": "Com juros de exemplo de 7% ao ano, 72 meses custam cerca de $7,963 em juros, contra $5,230 em 48 meses. E a regra 20/4/10."
+  },
+  "hi": {
+   "title": "कार लोन का गणित: $35,000 की कार, 72 बनाम 48 महीने",
+   "summary": "7% के उदाहरण APR पर 72 महीने के लोन में करीब $7,963 ब्याज लगता है, जबकि 48 महीने में $5,230। साथ में 20/4/10 नियम।"
+  },
+  "id": {
+   "title": "Hitung Kredit Mobil: 72 vs 48 Bulan untuk Mobil $35,000",
+   "summary": "Dengan contoh bunga 7% per tahun, tenor 72 bulan memakan bunga sekitar $7,963, dibanding $5,230 untuk 48 bulan. Plus aturan 20/4/10."
+  },
+  "de": {
+   "title": "Autokredit: 72 vs. 48 Monate bei einem $35,000-Auto",
+   "summary": "Bei einem Beispielzins von 7% kosten 72 Monate rund $7,963 Zinsen, 48 Monate nur $5,230. Dazu die 20/4/10-Faustregel."
+  },
+  "fr": {
+   "title": "Crédit auto : 72 ou 48 mois pour une voiture à $35,000",
+   "summary": "Avec un taux d'exemple de 7 %, 72 mois coûtent environ $7,963 d'intérêts, contre $5,230 sur 48 mois. Plus la règle 20/4/10."
+  }
+ },
+ "thumbnail": {
+  "big": "$42,963",
+  "line": "The real price tag",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/car_showroom_interior.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "A thirty-five thousand dollar car can cost almost forty-three thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the monthly payment hides it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take a seventy-two month loan at an example seven percent rate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The payment looks friendly: about five hundred ninety-seven a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over forty-eight months, it's about eight hundred thirty-eight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Longer looks cheaper. But check the interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Seventy-two months: almost eight thousand in interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Forty-eight months: about fifty-two hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same car, same rate: two extra years cost over twenty-seven hundred dollars more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A common guideline: twenty percent down, four years at most,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "and car costs under ten percent of gross income.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For this car, that's about six hundred seventy a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By that guide, you'd want to earn over eighty thousand a year, before insurance.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Look past the payment. Check the total.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/car_showroom_interior.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "title": "Car Loan Math: 72 vs 48 Months on a $35,000 Car",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A $35,000 car can cost almost $43,000.",
+     "spoken": "A thirty-five thousand dollar car can cost almost forty-three thousand.",
+     "hero": "frame 0: the camera hangs over a car's dashboard at night (black soft-touch vinyl, orange contrast stitching). In a chrome-ringed instrument pod: WHAT DOES A $35,000 CAR REALLY COST? in white instrument type, under it a mechanical odometer whose drums read $42,963, TOTAL YOU PAY, 72-MONTH LOAN; below, the showroom photo on the car's own screen",
+     "typed": "AN EXAMPLE · $35,000 BORROWED · 7% APR · WHAT DOES A $35,000 CAR REALLY COST? · $42,963 · TOTAL YOU PAY",
+     "gap_after": 0.15
+    },
+    {
+     "id": 2,
+     "text": "And the monthly payment hides it.",
+     "spoken": "And the monthly payment hides it.",
+     "hero": "tilt down the dash to a big gauge, MONTHLY PAYMENT, $0 to $1,000 a month: it powers up like an ignition self-test (backlight on, needle sweeps the scale and back), the trip display under it reads $???",
+     "typed": "MONTHLY PAYMENT · $ PER MONTH · $???",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T02_payment",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Take a 72-month loan at an example 7% rate.",
+     "spoken": "Take a seventy-two month loan at an example seven percent rate.",
+     "hero": "the term selector inside the gauge lights 72 in orange on 'seventy-two' (48 stays dark), 7% APR · EXAMPLE RATE on 'seven percent'",
+     "typed": "48 · 72 · MONTHS · 7% APR · EXAMPLE RATE",
+     "gap_after": 0.1
+    },
+    {
+     "id": 4,
+     "text": "The payment looks friendly: about $597 a month.",
+     "spoken": "The payment looks friendly: about five hundred ninety-seven a month.",
+     "hero": "the orange needle swings up and settles low on the dial; on 'five hundred' the trip display's first row lands: 72 MONTHS $597 /MO",
+     "typed": "72 MONTHS · $597 · /MO",
+     "gap_after": 0.1
+    },
+    {
+     "id": 5,
+     "text": "Over 48 months, it's about $838.",
+     "spoken": "Over forty-eight months, it's about eight hundred thirty-eight.",
+     "hero": "the selector flips to 48 (ice blue); a blue needle swings higher; on 'eight hundred' the second row lands: 48 MONTHS $838 /MO",
+     "typed": "48 MONTHS · $838 · /MO",
+     "gap_after": 0.1
+    },
+    {
+     "id": 6,
+     "text": "Longer looks cheaper. But check the interest.",
+     "spoken": "Longer looks cheaper. But check the interest.",
+     "hero": "the camera pulls back over both needles (72 lower = LOOKS CHEAPER); on 'check' an amber warning lamp lights in the gauge: CHECK INTEREST; the camera whips right across the stitched seam",
+     "typed": "LOOKS CHEAPER · CHECK INTEREST",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T03_interest",
+   "lines": [
+    {
+     "id": 7,
+     "text": "72 months: almost $8,000 in interest.",
+     "spoken": "Seventy-two months: almost eight thousand in interest.",
+     "hero": "a trip-computer display, TOTAL INTEREST: one column per monthly payment, the red top of each column is that month's interest; 72 columns run on left to right, $7,963 lands in red on 'eight thousand'",
+     "typed": "TOTAL INTEREST · EACH COLUMN = 1 PAYMENT · RED = INTEREST · 72 MONTHS · $7,963",
+     "gap_after": 0.1
+    },
+    {
+     "id": 8,
+     "text": "48 months: about $5,200.",
+     "spoken": "Forty-eight months: about fifty-two hundred.",
+     "hero": "tilt down: the 48 taller columns run on (same scale), $5,230 lands on 'fifty-two'",
+     "typed": "48 MONTHS · $5,230",
+     "gap_after": 0.1
+    },
+    {
+     "id": 9,
+     "text": "Same car, same rate: two extra years cost over $2,700 more.",
+     "spoken": "Same car, same rate: two extra years cost over twenty-seven hundred dollars more.",
+     "hero": "pull back over both strips: a bracket marks the 24 extra columns of the 72-month loan (+24 PAYMENTS) on 'two extra years'; OVER $2,700 MORE IN INTEREST lands in red on 'twenty-seven'",
+     "typed": "+24 PAYMENTS · OVER $2,700 · MORE IN INTEREST · 7% ON BOTH",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T04_rule",
+   "lines": [
+    {
+     "id": 10,
+     "text": "A common guideline: 20% down, four years at most,",
+     "spoken": "A common guideline: twenty percent down, four years at most,",
+     "hero": "down the dash to the centre console: THE 20/4/10 GUIDELINE and three backlit buttons; 20% DOWN clicks on (green lamp) on 'twenty', 4 YEARS MAX on 'four'",
+     "typed": "THE 20/4/10 GUIDELINE · 20% DOWN · 4 YEARS MAX",
+     "gap_after": 0.05
+    },
+    {
+     "id": 11,
+     "text": "and car costs under 10% of gross income.",
+     "spoken": "and car costs under ten percent of gross income.",
+     "hero": "the third button clicks on on 'ten': CAR COSTS UNDER 10% OF PRE-TAX INCOME; A RULE OF THUMB, NOT A LAW",
+     "typed": "CAR COSTS · UNDER 10% · OF PRE-TAX INCOME · A RULE OF THUMB, NOT A LAW",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T05_this_car",
+   "lines": [
+    {
+     "id": 12,
+     "text": "For this car, that's about $670 a month.",
+     "spoken": "For this car, that's about six hundred seventy a month.",
+     "hero": "whip back to the payment gauge: the orange and blue needles dim; the trip display's third row types $35,000 - $7,000 DOWN = $28,000 OVER 48 MONTHS; a green needle swings between them and $670 /MO lands on 'six hundred'",
+     "typed": "20/4/10 · $7,000 DOWN · $28,000 LOAN · 48 MONTHS · $670 · /MO",
+     "gap_after": 0.1
+    },
+    {
+     "id": 13,
+     "text": "By that guide, you'd want to earn over $80,000 a year, before insurance.",
+     "spoken": "By that guide, you'd want to earn over eighty thousand a year, before insurance.",
+     "hero": "whip up-right to a second screen in the dash: OVER $80,000 lands big in green on 'eighty', A YEAR, GROSS · SO $670 A MONTH STAYS UNDER 10%; an amber lamp: LOAN PAYMENT ONLY · INSURANCE NOT COUNTED",
+     "typed": "INCOME NEEDED · OVER $80,000 · A YEAR, GROSS · SO $670 A MONTH IS UNDER 10% · LOAN PAYMENT ONLY · INSURANCE NOT COUNTED",
+     "gap_after": 0.15
+    },
+    {
+     "id": 14,
+     "text": "Look past the payment. Check the total.",
+     "spoken": "Look past the payment. Check the total.",
+     "hero": "level whip left back to the opening pod; on 'total' the odometer's $42,963 glows: the opening frame again (the Short loops into line 1)",
+     "typed": "(the opening frame again)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    14
+   ],
+   "fact": "A $35,000 car on a 72-month loan at an example 7% APR costs about $42,963 in total ('almost forty-three thousand')",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py (not researched again, owner order): PRICE = 35_000; APR = 0.07 'example APR, same for both terms so only the length changes'; payment = principal * r / (1 - (1 + r) ** -months), r = APR / 12; tot72 = p72 * 72; assert 42_900 < tot72 < 43_000 ('almost forty-three thousand'). Old description: '$35,000 borrowed in full, 7% APR on both terms (an example; real rates depend on your credit and the lender, and longer loans can carry different rates), fixed monthly payments, no fees, taxes or add-ons.'",
+   "check": "facts.py: tot72 = $42,963.50 (42,963.496) -> TOT72_TXT '$42,963'; round(tot72, -3) == 43,000 and tot72 < 43,000 ('almost forty-three thousand'); the odometer shows the figure whole (drums blurred until they lock, never a passing number)"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "fact": "72 months at an example 7% APR: about $597 a month ($596.72)",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: p72 = payment(PRICE, 72); assert 596 < p72 < 597 ('about five hundred ninety-seven a month'); scene 2 'Take a seventy-two month loan at an example seven percent A-P-R. The payment looks friendly: about five hundred ninety-seven a month.'",
+   "check": "facts.py: p72 = 596.72 -> P72_TXT '$597'; the dial needle points at 596.72 on a $0-$1,000 scale"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "fact": "48 months at the same example rate: about $838 a month ($838.12)",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: p48 = payment(PRICE, 48); assert 838 < p48 < 839 ('about eight hundred thirty-eight')",
+   "check": "facts.py: p48 = 838.12 -> P48_TXT '$838'"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "fact": "The longer loan looks cheaper per month but costs more in interest",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py, description: 'A 72-month car loan makes the monthly payment look smaller, but you pay more in total.' Scene 4: 'But look at the interest.'",
+   "check": "wording only (p72 < p48 and int72 > int48 in facts.py)"
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "fact": "Interest: 72 months about $7,963 ('almost eight thousand'); 48 months about $5,230 ('about fifty-two hundred')",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: int72 = tot72 - PRICE, int48 = tot48 - PRICE; assert 7_900 < int72 < 8_000 ('almost eight thousand in interest'); assert 5_200 < int48 < 5_250 ('about fifty-two hundred')",
+   "check": "facts.py: INT72_TXT '$7,963' (+ $35,000 = $42,963 on screen), INT48_TXT '$5,230'; the columns are facts.schedule(): each month's interest = balance x 7%/12 (first month $204.17 on both loans), and the red parts add up to int72 / int48 exactly (asserted). Both strips share one scale"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "fact": "Same car, same rate: two extra years of payments cost over $2,700 more in interest ($2,733.81)",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: extra = int72 - int48; assert 2_700 < extra < 2_750 ('over twenty-seven hundred dollars more'); scene 5 'Same car, same rate. Two extra years of payments cost you over twenty-seven hundred dollars more.'",
+   "check": "facts.py: EXTRA_MONTHS = 72 - 48 = 24 = 2 years; on screen OVER $2,700 (as spoken), because $7,963 - $5,230 of the rounded figures is $2,733 while the exact difference rounds to $2,734"
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "fact": "The 20/4/10 guideline: 20% down, a loan of 4 years at most, car costs under 10% of gross income; a common guideline, not a law",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: 'DOWN, RULE_MONTHS, RULE_SHARE = 0.20, 48, 0.10' ('20/4/10 rule of thumb: 20% down, loan of 4 years or less, car costs under 10% of gross income'); description: 'The 20/4/10 rule is a common guideline, not a law'",
+   "check": "facts.py RULE_TXT '20/4/10'; RULE_MONTHS / 12 == 4"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "fact": "For this car under 20/4/10: $7,000 down, $28,000 borrowed over 48 months at the example 7%: about $670 a month ($670.49)",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: loan_rule = PRICE * (1 - DOWN); assert loan_rule == 28_000; p_rule = payment(loan_rule, RULE_MONTHS); assert 670 < p_rule < 671 ('about six hundred seventy a month')",
+   "check": "facts.py: DOWN_AMT == 7,000, PRICE - DOWN_AMT == 28,000, PRULE_TXT '$670'; the green needle lands between the two others (p72 < p_rule < p48, asserted)"
+  },
+  {
+   "lines": [
+    13
+   ],
+   "fact": "By the guideline you would want to earn over $80,000 a year ($80,459) so the $670 payment stays under 10% of gross income; the payment alone, before insurance",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: income_needed = p_rule * 12 / RULE_SHARE ('payment alone; insurance etc. would push this higher'); assert 80_000 < income_needed < 81_000 ('over eighty thousand dollars a year'); scene 7 '...you'd want to earn over eighty thousand dollars a year, before even counting insurance.' Description: 'The income figure uses the loan payment alone.'",
+   "check": "facts.py: income_needed = 80,459.38 -> INCOME_TXT '$80,000' shown as OVER $80,000 (as spoken)"
+  },
+  {
+   "lines": [
+    14
+   ],
+   "fact": "Look past the monthly payment; check the total",
+   "source": "Old spec pipeline/specs/031_car_loan_cost.py: closing scene 'Look past the monthly payment.' with the on-screen 'Check the total cost.'",
+   "check": "wording only; the camera lands on the opening odometer ($42,963) so the Short loops"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken'. 'APR' is not spoken (the old spec's 'A-P-R' is replaced by 'an example seven percent rate'; APR is typed on screen). 'twenty-seven hundred' and 'fifty-two hundred' as in the old spec."
+ ]
+}

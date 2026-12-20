@@ -54,7 +54,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "writing",
+   "new_id": "L022_compounding"
   },
   {
    "old_id": "L014_apple_1997",
@@ -509,7 +510,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "102_car_loan_cost"
   },
   {
    "old_id": "016_buying_a_share",
