@@ -148,7 +148,10 @@ facts land with `ctx.Land` (never a rolling number). Bars on ONE scale within a 
   keeps 145 solid blocks IN TODAY'S DOLLARS; NOMINAL / REAL. E 63-64: taxes: three sheltered piles (a snow wall round
   each): US: 401(K), IRA · UK: ISA, PENSION · CANADA: TFSA, RRSP · RULES VARY BY COUNTRY (no figures). F 65-66: 7% −1%
   FEE −3% INFLATION ≈ 2.9% REAL (a waterfall); an orange arrow out LEFT.
-- **Ch 6 WHICH LEVER WINS** (band 6, L -> R). A 67: BASE CASE $351K. B 68-71: beside it, on one scale, in the order
+- **Ch 6 WHICH LEVER WINS (built in stage 4, see `chapters/ch06.py` and STATE.md "Done (stage 4)"; the plan below was
+  followed with these changes: B's rows are bars on one scale with the values in a column, C shows EXTRA PUT IN 36 vs 108
+  blocks, E is line 76 only (the hook's piles), F is three cards for lines 77-78; the end frame is at zoom 0.35 with P_END at
+  59 % across)** (band 6, L -> R). A 67: BASE CASE $351K. B 68-71: beside it, on one scale, in the order
   spoken: +2 POINTS $511K, DOUBLE THE AMOUNT $702K, 10 YEARS EARLIER $741K (tallest), A 1% FEE $292K (`F.LEVER_TEST`
   is in ascending order: re-order to the spoken order). C 72-73: time vs effort: +36 white blocks vs +108 white
   blocks (`F.EXTRA_IN`), $741K > $702K. D 74-75: the four small signs again with their verbs: AMOUNT: RAISE IT ·
@@ -156,7 +159,9 @@ facts land with `ctx.Land` (never a rolling number). Bars on ONE scale within a 
   piles (callback); P02 (a coin dropping into a piggy bank): PAYDAY -> AUTO-TRANSFER, RAISE IT WITH EACH RAISE. F 78:
   COSTS · REAL TERMS; the ball arrives at the bottom right. **Chapter 6 ends at `E(78) + 0.1` with the camera ON its
   payoff sign at the right zone, zoom about 0.38, `ctx.P_END` at 60 % across** (the last 16 s start here: see below).
-- **Finale (lines 79-80, `chapters/finale.py`)**: to build in stage 4; until then `scene._placeholder_finale`.
+- **Finale (lines 79-80, `chapters/finale.py`, built in stage 4)**: one zoom about P_END (at 59 % across) to the whole hill
+  (3 %-59 % across, 19 %-70 % down); the six payoff signs re-set big (`ReSign`) so the zig-zag reads; the four numbers drop
+  in above the hill on "Four numbers"; TIME ringed on line 80. See STATE.md "Done (stage 4)".
 
 ## The composed final pull-back (the end screen needs the right 40 % calm for the last 16 s)
 

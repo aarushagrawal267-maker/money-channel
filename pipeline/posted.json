@@ -2417,5 +2417,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L022_compounding",
+    "video_id": "3hx-0vTNeXQ",
+    "url": "https://youtu.be/3hx-0vTNeXQ",
+    "title": "Compound Interest Explained: Same $96K, 2.4x the Money",
+    "uploaded_at": "2026-12-20T05:58:08Z",
+    "publish_at": "2026-12-25T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

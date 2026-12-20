@@ -1,0 +1,563 @@
+{
+ "id": "L022_compounding",
+ "film": true,
+ "format": "long",
+ "title": "Compound Interest Explained: Same $96K, 2.4x the Money",
+ "description": "Two people each invest $96,000. One ends up with about $494,000, the other about $203,000. The difference is compound interest, and it comes down to four numbers: how much you put in, the rate, time, and the leaks (fees, inflation and taxes). We work through each one with simple examples, the Rule of 72, the real cost of a 1% fee, and nominal vs real returns.\n\nAssumptions: all returns are illustrations, not forecasts. 7% a year before fees unless stated (other rates shown for comparison), monthly contributions at the end of each month, 3% yearly inflation, fees modelled as a reduction in the yearly return, no taxes in the examples. Real investments go up and down and can lose money. Tax-advantaged account rules vary by country. Maya and Sam are an example. The snowy hill, the snowball and the snow blocks (one block = $1,000) are illustrations drawn for this video; no documents are recreated.\n\nSource: S&P 500 total return in 2008 (-36.55%, dividends included): Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\n\nFor education only. Not financial advice.\n\n#compoundinterest #personalfinance #investing #ruleof72 #moneymath",
+ "tags": [
+  "compound interest",
+  "compound interest explained",
+  "rule of 72",
+  "investing for beginners",
+  "personal finance",
+  "start investing early",
+  "investment fees",
+  "inflation",
+  "real return",
+  "money math",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Interés compuesto: los mismos $96K, 2.4x más dinero",
+   "summary": "Dos personas invierten $96,000 cada una. Una termina con unos $494,000 y la otra con unos $203,000. La diferencia es el interés compuesto, y depende de cuatro números: cuánto aportas, la tasa, el tiempo y las fugas (comisiones, inflación e impuestos)."
+  },
+  "pt": {
+   "title": "Juros compostos: os mesmos $96K, 2.4x mais dinheiro",
+   "summary": "Duas pessoas investem $96,000 cada uma. Uma termina com cerca de $494,000, a outra com cerca de $203,000. A diferença são os juros compostos, que dependem de quatro números: quanto você aplica, a taxa, o tempo e os vazamentos (taxas, inflação e impostos)."
+  },
+  "hi": {
+   "title": "कंपाउंड इंटरेस्ट समझिए: वही $96K, पर 2.4x पैसा",
+   "summary": "दो लोग, दोनों $96,000 निवेश करते हैं। एक के पास आख़िर में करीब $494,000 होते हैं, दूसरे के पास करीब $203,000। फ़र्क है कंपाउंड इंटरेस्ट का, जो चार चीज़ों पर टिका है: आप कितना लगाते हैं, रिटर्न की दर, समय, और रिसाव (फीस, महंगाई और टैक्स)।"
+  },
+  "id": {
+   "title": "Bunga Majemuk: Sama-sama $96K, Hasilnya 2.4x Lipat",
+   "summary": "Dua orang masing-masing berinvestasi $96,000. Satu berakhir dengan sekitar $494,000, yang lain sekitar $203,000. Bedanya adalah bunga majemuk, yang ditentukan empat angka: berapa yang Anda setor, tingkat imbal hasil, waktu, dan kebocoran (biaya, inflasi, dan pajak)."
+  },
+  "de": {
+   "title": "Zinseszins erklärt: gleiche $96K, 2.4x so viel Geld",
+   "summary": "Zwei Menschen investieren je $96,000. Einer hat am Ende rund $494,000, der andere rund $203,000. Der Unterschied ist der Zinseszins, und er hängt an vier Zahlen: wie viel Sie einzahlen, die Rendite, die Zeit und die Lecks (Gebühren, Inflation und Steuern)."
+  },
+  "fr": {
+   "title": "Les intérêts composés : mêmes $96K, 2.4x plus d'argent",
+   "summary": "Deux personnes investissent chacune $96,000. L'une finit avec environ $494,000, l'autre avec environ $203,000. La différence, ce sont les intérêts composés, qui reposent sur quatre chiffres : combien vous investissez, le taux, le temps et les fuites (frais, inflation et impôts)."
+  }
+ },
+ "thumbnail": {
+  "big": "2.4X",
+  "line": "SAME $96K INVESTED",
+  "tag": "THE 4 NUMBERS",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/piggy_bank_coins.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Two friends each invest the same ninety-six thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At sixty-five, one has about two hundred thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The other has almost half a million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Maya puts in two hundred dollars a month, starting at twenty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sam waits until forty-five, then puts in four hundred a month to catch up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sam saved twice as hard. Yet Maya ends up with almost two and a half times as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same dollars in. The only difference was when they went in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That gap is compound interest, and it comes down to just four numbers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You'll see how each one works, and which one people underestimate the most.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say you invest ten thousand dollars, and it earns seven percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That rate is just an example for this video, not a promise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After one year, you've earned seven hundred dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In year two, you earn seven percent on ten thousand seven hundred, not just on ten thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So you make seven hundred and forty-nine dollars. That extra forty-nine is interest on your interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It looks tiny. But each year's growth joins the pile, and a bigger pile earns more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By year thirty, you earn almost five thousand dollars in a single year, without adding a cent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Simple interest, paid only on the first ten thousand, ends at thirty-one thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Compounding ends at about seventy-six thousand. More than double, because the growth was allowed to grow.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The four levers. How much you put in, the rate it grows at, how long it grows, and what leaks out.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lever one: the amount. Most people invest a little every month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So take three hundred dollars a month, for thirty years, at the same assumed seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You'd put in one hundred and eight thousand dollars of your own money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the end, you'd have about three hundred and fifty thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About seventy percent of that pile is growth. Your own money is the smaller slice.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This lever is a straight line. Double what you put in, and you double what you end up with.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One hundred a month becomes about one hundred and seventeen thousand. Five hundred a month, about five hundred and eighty-five thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Raise it by three percent every year as your income grows, and you'd end with about four hundred and eighty thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You don't need a big amount to start. Whatever you add goes straight into the machine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lever two: the rate. Keep three hundred a month for thirty years, and change only the rate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At three percent, about one hundred and seventy-four thousand. At five, about two hundred and forty-five thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At seven, three hundred and fifty-one thousand. And at nine, over half a million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Going from seven to nine percent adds about one hundred and sixty thousand dollars. Two points, and the result grows by almost half.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So people chase higher rates. But higher expected returns almost always come with bigger swings.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand and eight, the S and P five hundred, a basket of five hundred large US companies, lost over a third of its value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And losses hurt more than gains help.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rise fifty percent, then fall fifty percent, and the average return is zero. But ten thousand dollars has become seven thousand five hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Be careful with anyone promising high returns with little or no risk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Guaranteed big returns, pressure to act fast, profits that never dip. Those are classic warning signs of a scam.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A slightly better rate is powerful. A too-good-to-be-true rate is a trap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lever three: time. This is the one people underestimate the most.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A handy shortcut is the Rule of seventy-two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Divide seventy-two by your yearly return, and you get roughly how many years your money takes to double.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At three percent, money doubles about every twenty-four years. At seven, about every ten. At nine, about every eight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So ten thousand dollars invested once at twenty-five, at seven percent, roughly doubles every decade.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About twenty thousand by thirty-five, thirty-nine thousand by forty-five, seventy-six thousand by fifty-five, and almost one hundred and fifty thousand by sixty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The last decade adds more than the first three decades combined.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Back to three hundred a month until sixty-five. Start at twenty-five, and you end with about seven hundred and forty thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start at thirty-five, about three hundred and fifty thousand. Start at forty-five, about one hundred and fifty thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Waiting ten years saves you only thirty-six thousand dollars in contributions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it cuts your ending balance by more than half. That's nearly four hundred thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Remember Maya? Her first ten years of deposits, just twenty-four thousand dollars, end up as more than half of her final balance.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your earliest dollars are the most valuable you'll ever invest, because they get the most doublings.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lever four: the leaks. Fees, inflation and taxes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A fund fee of one percent a year sounds tiny. But it's charged on your whole balance, every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So it compounds against you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same three hundred a month for thirty years. With no fee, about three hundred and fifty-one thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A zero point one percent fee, about three hundred and forty-four thousand. A one percent fee, about two hundred and ninety-two thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a two percent fee, just two hundred and forty-five thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So a one percent fee quietly takes about one sixth of your final balance. That's almost sixty thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next, inflation. At three percent a year, prices roughly double every twenty-four years. The Rule of seventy-two again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So that three hundred and fifty-one thousand would only buy what about one hundred and forty-five thousand buys today.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's nominal versus real. The number on your statement, versus what the money can actually buy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Taxes are the third leak. Many countries have accounts where investments grow without yearly tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Retirement accounts in the US, ISAs in the UK, tax-free savings accounts in Canada. The rules vary by country, so check yours.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Put the leaks together. Start with seven percent, then take off a one percent fee and three percent inflation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What's left is a real return of roughly three percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So which lever matters most? Start from the base case: about three hundred and fifty-one thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now change one thing at a time. Two extra points of return, about five hundred and ten thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Double the monthly amount, about seven hundred thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start ten years earlier, about seven hundred and forty thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a one percent fee pulls it down to two hundred and ninety-two thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Time wins, and look at the cost. The ten extra years add just thirty-six thousand dollars of contributions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Doubling the amount adds one hundred and eight thousand. Yet the extra years still produce the bigger result.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You can raise the amount slowly. You can shrink the leaks. The rate is partly risk, partly luck.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But time is the only lever that disappears if you don't use it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So start as early as you can, even if the amount feels too small. Small and early beat big and late.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Automate it. A monthly transfer on payday, raised whenever your income goes up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Watch the costs, and think in real terms. Ask what the money will buy, not how big the number looks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How much you put in, the rate, the time, and the leaks. Four numbers decide what your money becomes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Of the four, time is the only one you can never get back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/piggy_bank_coins.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/piggy_bank_coin_drop.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_facade_flag.jpg"
+   }
+  }
+ ]
+}

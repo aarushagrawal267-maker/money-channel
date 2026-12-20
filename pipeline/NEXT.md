@@ -75,3 +75,12 @@
   23:30. Next: Thu 24 Dec Shorts 100 buying a share (old 016, markets) 06:30, 101 gyms (old 059, business) 18:30,
   102 car loan (old 031, money_math) 22:30; Fri 25 Dec 23:30 long `L022_compounding` (old L002); Sat 26 Dec makes
   the Sun 27 Dec 22:30 news Short.
+
+## 20 Dec 2026 ~05:00 UTC: L022 compounding uploaded
+- `L022_compounding` (remake of L002; look "SNOW: THE LONG HILL", natural voice, 6:31, 10 chapters, thumb_t 2.6) uploaded as
+  https://youtu.be/3hx-0vTNeXQ, airs **Fri 25 Dec 23:30 IST**. Description 2,283 bytes. Built in 4 stages (STATE.md FINISHED).
+  Note: its score is mixed outside `tools/film_build.sh final` (mix command in its STATE.md).
+- Scheduled through Fri 25 Dec 23:30 IST, except Fri's three Shorts.
+- Next: Fri 25 Dec Shorts 06:30 `103` UPI free (old 017, business, ₹), 18:30 `104` Phil Knight (old 062, founder),
+  22:30 `105` bonds (old 046, markets); then Sat 26 Dec Shorts + the Sun 27 Dec 22:30 news Short (made Sat 26 Dec);
+  next long for Mon 28 Dec 23:30: L010 Netflix vs Blockbuster or L006 inflation.

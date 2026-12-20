@@ -503,99 +503,99 @@
      "id": 67,
      "text": "So which lever matters most? Start from the base case: about $351,000.",
      "spoken": "So which lever matters most? Start from the base case: about three hundred and fifty-one thousand.",
-     "hero": "the base case bar $351K",
-     "typed": "BASE CASE · $351K"
+     "hero": "THE TEST: the base case card of ch2 B again ($300 a month, 30 years, age 35 to 65, 7% assumed) and ch2 C's 351-block pile; $351K lands on 'three hundred'",
+     "typed": "THE TEST · THE STARTING POINT · BASE CASE · $300 · 30 · 7% · AGE 35 TO 65 · $351K"
     },
     {
      "id": 68,
      "text": "Now change one thing at a time. Two extra points of return: about $510,000.",
      "spoken": "Now change one thing at a time. Two extra points of return, about five hundred and ten thousand.",
-     "hero": "+2 POINTS $511K",
-     "typed": "+2 POINTS · $511K"
+     "hero": "five bars on one scale (white = put in, orange = growth), the base case as reference with a dashed line; 2 RATE 9% A YEAR grows, $511K on 'five'",
+     "typed": "CHANGE ONE LEVER, KEEP THE REST · VALUE AT 65 · RATE 9% A YEAR · $511K"
     },
     {
      "id": 69,
      "text": "Double the monthly amount: about $700,000.",
      "spoken": "Double the monthly amount, about seven hundred thousand.",
-     "hero": "DOUBLE THE AMOUNT $702K",
-     "typed": "DOUBLE THE AMOUNT · $702K"
+     "hero": "1 AMOUNT $600 A MONTH: its bar (twice the white) grows, $702K on 'seven'",
+     "typed": "AMOUNT $600 A MONTH · $702K"
     },
     {
      "id": 70,
      "text": "Start ten years earlier: about $740,000.",
      "spoken": "Start ten years earlier, about seven hundred and forty thousand.",
-     "hero": "START 10 YEARS EARLIER $741K (the tallest)",
-     "typed": "10 YEARS EARLIER · $741K"
+     "hero": "3 TIME FROM AGE 25: the longest bar, $741K (orange) on 'seven'",
+     "typed": "TIME FROM AGE 25 · $741K"
     },
     {
      "id": 71,
      "text": "And a 1% fee pulls it down to $292,000.",
      "spoken": "And a one percent fee pulls it down to two hundred and ninety-two thousand.",
-     "hero": "A 1% FEE $292K below the base",
-     "typed": "1% FEE · $292K"
+     "hero": "4 LEAKS 1% A YEAR IN FEES: the bar stops short of the base line, the part the fee takes ice-hatched; $292K",
+     "typed": "LEAKS 1% A YEAR IN FEES · $292K"
     },
     {
      "id": 72,
      "text": "Time wins, and look at the cost. The ten extra years add just $36,000 of contributions.",
      "spoken": "Time wins, and look at the cost. The ten extra years add just thirty-six thousand dollars of contributions.",
-     "hero": "36 white blocks under START 10 YEARS EARLIER",
-     "typed": "+$36,000 IN"
+     "hero": "'Time wins': an orange ring round the TIME bar's $741K; then TIME VS AMOUNT: 36 white blocks of extra deposits, +$36,000 IN on 'thirty-six'",
+     "typed": "TIME VS AMOUNT · WHAT EACH WIN COSTS · EXTRA PUT IN · +$36,000 IN · VALUE AT 65 · $741K"
     },
     {
      "id": 73,
      "text": "Doubling the amount adds $108,000. Yet the extra years still produce the bigger result.",
      "spoken": "Doubling the amount adds one hundred and eight thousand. Yet the extra years still produce the bigger result.",
-     "hero": "108 white blocks under DOUBLE THE AMOUNT; $741K > $702K",
-     "typed": "+$108,000 IN"
+     "hero": "108 white blocks, +$108,000 IN on 'one hundred and eight'; rings: the 36 blocks on 'extra years', $741K on 'bigger'",
+     "typed": "+$108,000 IN · $702K"
     },
     {
      "id": 74,
      "text": "You can raise the amount slowly. You can shrink the leaks. The rate is partly risk, partly luck.",
      "spoken": "You can raise the amount slowly. You can shrink the leaks. The rate is partly risk, partly luck.",
-     "hero": "the four signs: AMOUNT (raise), LEAKS (shrink), RATE (risk + luck)",
-     "typed": "RAISE IT · SHRINK THEM · RISK + LUCK"
+     "hero": "the four signs again (ch4 A's row): RAISE IT, SHRINK THEM, RISK + LUCK land on their words",
+     "typed": "THE FOUR NUMBERS · WHAT YOU CAN DO · RAISE IT · SHRINK THEM · RISK + LUCK"
     },
     {
      "id": 75,
      "text": "But time is the only lever that disappears if you don't use it.",
      "spoken": "But time is the only lever that disappears if you don't use it.",
-     "hero": "the TIME sign: its track fades behind it",
-     "typed": ""
+     "hero": "the other three sink back, an orange ring round TIME; a ball rolls along an age lane 25-65 and the groove behind it melts to dashed ice",
+     "typed": "GONE IF UNUSED · AGE 25 ... 65"
     },
     {
      "id": 76,
      "text": "So start as early as you can, even if the amount feels too small. Small and early beat big and late.",
      "spoken": "So start as early as you can, even if the amount feels too small. Small and early beat big and late.",
-     "hero": "Maya and Sam's piles again",
-     "typed": "MAYA · SAM"
+     "hero": "the hook again: Sam's and Maya's piles at the hook's scale; MAYA $200 A MONTH · FROM AGE 25 underlined; SMALL · EARLY and BIG · LATE tags; $494K ringed on 'beat'",
+     "typed": "SAME $96,000 IN · MAYA · SAM · $494K · $203K · SMALL · EARLY · BIG · LATE"
     },
     {
      "id": 77,
      "text": "Automate it: a monthly transfer on payday, raised whenever your income goes up.",
      "spoken": "Automate it. A monthly transfer on payday, raised whenever your income goes up.",
-     "hero": "PAYDAY -> AUTO-TRANSFER -> SPEND THE REST",
-     "typed": "PAYDAY · AUTO-TRANSFER"
+     "hero": "card 1 AUTOMATE: P02, AUTO-TRANSFER, ON PAYDAY, a step strip UP WITH YOUR PAY",
+     "typed": "AUTOMATE · ON PAYDAY · AUTO-TRANSFER · UP WITH YOUR PAY"
     },
     {
      "id": 78,
      "text": "Watch the costs, and think in real terms: ask what the money will buy, not how big the number looks.",
      "spoken": "Watch the costs, and think in real terms. Ask what the money will buy, not how big the number looks.",
-     "hero": "fees and real-value tags; the snowball rolls to the last bend",
-     "typed": "COSTS · REAL TERMS",
+     "hero": "card 4 COSTS (a snowball loses its 17% wedge: −$58K); card 4 REAL TERMS ($351K on paper, the pile melts to $145K: what it buys); then the payoff sign WHICH LEVER WINS · TIME",
+     "typed": "COSTS · THE 1% FEE, 30 YEARS · −$58K · REAL TERMS · $351K ON PAPER · $145K · WHAT IT BUYS TODAY",
      "gap_after": 0.5
     },
     {
      "id": 79,
      "text": "How much you put in, the rate, the time, and the leaks: four numbers decide what your money becomes.",
      "spoken": "How much you put in, the rate, the time, and the leaks. Four numbers decide what your money becomes.",
-     "hero": "the final pull-back: the whole hill, the track widening down six stretches, the six bend signs",
-     "typed": "THE LONG HILL"
+     "hero": "the final pull-back over the whole hill; the six payoff signs re-set big (zig-zag: $76K VS $31K · 2× IN = 2× OUT · +$160K · −$391K · −$58K · TIME); on 'Four numbers' the four signs drop in above the hill",
+     "typed": "1 AMOUNT · 2 RATE · 3 TIME · 4 LEAKS · THE LONG HILL"
     },
     {
      "id": 80,
      "text": "Of the four, time is the only one you can never get back.",
      "spoken": "Of the four, time is the only one you can never get back.",
-     "hero": "the TIME sign lit; the end screen (right 40 % plain snow)",
+     "hero": "an orange ring round TIME, the other three sink back; the hill's TIME signs swell; the end screen (right 40 % plain snow)",
      "typed": "TIME"
     }
    ]

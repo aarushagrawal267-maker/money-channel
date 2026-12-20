@@ -51,9 +51,7 @@
   }
  ],
  "recreations": [
-  {
-   "id": "R0",
-   "what": "THE LONG HILL: the snowfield, the switchback track, the snowball and the trail signs are an illustration drawn in code (no real place). ONE SNOW BLOCK = $1,000 is the film's unit (an illustration of figures computed in facts.py)."
-  }
+  "R0 THE LONG HILL: the snowfield, the switchback track, the snowball and the trail signs are an illustration drawn in code (no real place). ONE SNOW BLOCK = $1,000 is the film's unit (an illustration of figures computed in facts.py).",
+  "R1 (ch6 and the finale) drawn for this film: the bars, block piles and cards of the lever test ($300 a month base case, +2 points, double the amount, ten years earlier, a 1% fee: figures computed in facts.py from the old spec's fv()), a step strip pictogram (UP WITH YOUR PAY: no figures), the hook's two piles again, and in the finale the trail signs re-set bigger with their own payoff figures and a row of the four levers (AMOUNT, RATE, TIME, LEAKS)."
  ]
 }

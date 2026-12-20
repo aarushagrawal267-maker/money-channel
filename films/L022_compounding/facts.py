@@ -311,6 +311,31 @@ NET_FEE = R - 0.01
 assert abs(NET_FEE - 0.06) < 1e-12 and abs((1 + NET_FEE) / (1 + INFL) - 1 - real_net) < 1e-12
 FEE_NOTE = "FEES MODELLED AS A LOWER YEARLY RETURN"                                   # the old spec's assumption
 
+# ---------------------------------------------------------------- stage 4 (chapter 6 + finale): arithmetic on the figures above
+# ch6 A: the base case = $300 a month for 30 years at 7 %, i.e. from age 35 to 65 (ch4 D's FROM 35 lane)
+assert abs(base - START_END[35]) < 1e-6 and 35 + YEARS == 65 and K(base) == "$351K"
+# ch6 B: change ONE lever of the base case, in the order spoken (lines 68-71): (lever no., label, value at 65, put in)
+LEVER_ROWS = [(2, "9% A YEAR", f9, P * 12 * YEARS),                 # +2 points of return
+              (1, f"${2 * P} A MONTH", dbl_amt, 2 * P * 12 * YEARS),  # double the monthly amount
+              (3, "FROM AGE 25", s25, START_IN[25]),                   # start ten years earlier (40 years)
+              (4, "1% A YEAR IN FEES", fee1, P * 12 * YEARS)]        # a 1% fee
+assert [v for _, _, v, _ in LEVER_ROWS] == [f9, dbl_amt, s25, fee1] and sorted(v for _, v in LEVER_TEST) == sorted(
+    v for _, _, v, _ in LEVER_ROWS)
+assert [K(v) for _, _, v, _ in LEVER_ROWS] == ["$511K", "$702K", "$741K", "$292K"]
+assert [i for _, _, _, i in LEVER_ROWS] == [108_000, 216_000, 144_000, 108_000] and RATES[3][0] == 9 and FEES[2][0] == 1.0
+assert max(v for _, _, v, _ in LEVER_ROWS) == s25                                    # "time wins": the longest bar
+assert K(base - fee1) == "$58K" and fee1 < base                                       # the fee bar ends short of the base
+# ch6 C: what each win costs in extra deposits (blocks of $1,000): 36 vs 108; the bigger result anyway
+EXTRA_BLOCKS = {k: v // BLOCK for k, v in EXTRA_IN.items()}
+assert EXTRA_BLOCKS == {"time": 36, "amount": 108} and s25 > dbl_amt
+assert START_IN[25] - base_in == EXTRA_IN["time"] and 2 * P * 12 * YEARS - base_in == EXTRA_IN["amount"]
+# ch6 E: the hook's plans again (Maya $200 a month from 25, Sam $400 a month from 45): MAYA_PLAN / SAM_PLAN above
+# finale: the payoff signs re-set big, short forms of facts.PAYOFF (the figure each sign ends on)
+PAYOFF_BIG = {1: ("INTEREST ON INTEREST", PAYOFF[1][1]), 2: ("THE AMOUNT", PAYOFF[2][1]),
+              3: ("THE RATE, +2 POINTS", f"+{K(f9 - f7)}"), 4: ("TIME, 10 YEARS LATE", f"−{K(s25 - s35)}"),
+              5: ("THE LEAKS, A 1% FEE", f"−{K(fee_lost)}"), 6: ("WHICH LEVER WINS", PAYOFF[6][1])}
+assert all(PAYOFF[c][1].endswith(PAYOFF_BIG[c][1]) for c in PAYOFF)                    # the same figures, shortened
+
 
 if __name__ == "__main__":
     print(f"Maya {maya:,.0f} Sam {sam:,.0f} ratio {maya / sam:.2f} first10 {maya_first10 / maya:.0%}")

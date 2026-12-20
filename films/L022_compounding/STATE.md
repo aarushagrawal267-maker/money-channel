@@ -3,10 +3,11 @@
 Long cinematic film, 1920x1080, **6:31.1 (391.08 s)**, 80 lines, 1,232 spoken words, 6 takes. "Compound Interest
 Explained: Same $96K, 2.4x the Money". Airs Friday 25 Dec 2026, 23:30 IST. Remake of `L002_compounding` (owner order:
 no new research; only the old spec's facts). Built in stages by several agents (stages 1-2: 20 Dec 2026).
-**STATE: STAGE 3 DONE.** Facts, script, voice (FINAL, frozen), metadata, photos, layout, scaffolding and chapters 1-5
-are built and reviewed; chapter 6 and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed. Stage 4 = chapter 6, the finale, sound, the full render and the thumbnail:
-read "Done (stage 3)" and "What stage 4 must know" first.
+**STATE: FINISHED (stage 4, 20 Dec 2026).** All six chapters and the finale are built, the sound is mixed (effects + a quiet
+synthesised score), the film is rendered at 1080p (`out/final.mp4`, `out/final_captions.mp4`, 6:31.1), reviewed, and the
+pipeline files are written (`pipeline/specs/L022_compounding.json`, `output/L022_compounding.mp4`, `_thumb.png`,
+`_chapters.txt`). Nothing is uploaded, scheduled, committed or pushed (upload is the owner's pipeline's job; airs Fri 25 Dec
+2026, 23:30 IST). Read "Done (stage 4)" below for what chapter 6, the finale and the sound are, and how to re-render.
 
 Models for structure and quality: `films/L021_apple_1997/` (finished; the closest model: same stage plan, same ctx
 pattern) and `films/L020_index_funds/`. This film must NOT look like them (night / charcoal / blueprint / paper): it
@@ -372,6 +373,134 @@ Re-probed: `out/contact_ch01.jpg` (frame 0, a still per line, 19 extras incl. th
   ch2 F's bigger piles; frame 0 probed at 0.5 s looked right). `out/contact_custom.jpg` = the end-screen times again
   (0, 375.1, 376.2, 377.5, 383, 390.5 s; ch6 and the finale still placeholders).
 
+## Done (stage 4, 20 Dec 2026): chapter 6, the finale, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, band 6, y = 15000, read LEFT -> RIGHT; read its docstring)
+- A k0 (x = 0), line 67, 5:18.8: THE TEST · THE STARTING POINT; ch2 B's BASE CASE card at its size ($300 A MONTH, 30 YEARS ·
+  AGE 35 TO 65, 7% A YEAR ASSUMED; the base case = ch4 D's FROM 35 lane, asserted), BASE CASE underlined on "base"; ch2 C's pile
+  at its scale (27 a row, cell 54, ghost blocks waiting): 108 white on "base case", 243 orange from "about", $351K (orange) on
+  "three hundred".
+- B k1, lines 68-71 + "Time wins" (to 339.45): CHANGE ONE LEVER, KEEP THE REST · VALUE AT 65; five bars on ONE scale ($741K =
+  2010 px; white = put in, orange = growth), each in a dashed slot of the same length, the values in one column right of the
+  slots (`$???K` until their word): BASE CASE $351K (the reference, a dashed ICE line at its end down all rows); disc 2 RATE
+  9% A YEAR $511K on "five", disc 1 AMOUNT $600 A MONTH $702K on "seven" (twice the white), disc 3 TIME FROM AGE 25 $741K
+  (orange, the longest) on "seven", disc 4 LEAKS 1% A YEAR IN FEES $292K on "two hundred" (ICE hatching from its end to the
+  base line on "down"). `F.LEVER_ROWS` (spoken order). "Time wins": an orange ring round $741K + an impact. Rule 4: the labels
+  never repeat the spoken "ten years earlier" / "a one percent fee" / "the base case".
+- C k2, lines 72 ("look at the cost") - 73: TIME VS AMOUNT · WHAT EACH WIN COSTS; EXTRA PUT IN in ch4 E's blocks (cell 30):
+  disc 3 TIME FROM AGE 25 ($300 A MONTH · 40 YEARS) 36 white (6 x 6), +$36,000 IN on "thirty-six"; disc 1 AMOUNT $600 A MONTH
+  (FROM AGE 35 · 30 YEARS) 108 white (18 x 6), +$108,000 IN on "one hundred and eight"; VALUE AT 65 $741K (orange) / $702K;
+  rings: the 36 blocks on "extra years", $741K on "bigger". `F.EXTRA_BLOCKS`.
+- D k3, 74-75: THE FOUR NUMBERS · WHAT YOU CAN DO; ch4 A's row of signs (820 x 430, pitch 900): tags RAISE IT on "raise",
+  SHRINK THEM on "shrink", RISK + LUCK on "risk"; line 75: the other three sink back (Veil 0.6) on "time", an orange ring round
+  TIME, GONE IF UNUSED (orange) on "disappears"; under the row a lane on an age ruler 25 ... 65 (`FadeTrack`, new): a ball
+  rolls 25 -> 65 from "time" to "use" and the groove more than 300 px behind it melts to ice-hatched dashed ice.
+- E k4, 76: the hook again (SAME $96,000 IN · AN EXAMPLE · ASSUMED 7% A YEAR): Sam's and Maya's piles at the hook's scale and
+  place (20 a row, cell 36) with $203K / $494K; left: MAYA $200 A MONTH · FROM AGE 25 (FROM AGE 25 underlined in orange on
+  "early", $200 A MONTH on "small"), SAM $400 A MONTH · FROM AGE 45; tags SMALL · EARLY (orange) on "Small", BIG · LATE (navy)
+  on "big"; $494K ringed on "beat".
+- F k5, 77-78: three white cards, each with its lever's disc (dashed slots wait): 1 AUTOMATE (P02 coin into a piggy bank,
+  AUTO-TRANSFER on "transfer", ON PAYDAY on "payday", a step-strip pictogram UP WITH YOUR PAY on "raised" / "income"); 4 COSTS
+  drops on "Watch" (ch5 C's melting ball, r 300: its 17% wedge melts on "costs": THE 1% FEE, 30 YEARS −$58K); 4 REAL TERMS
+  drops on "think" ($351K ON PAPER; ch5 D's 351 pile at cell 22, its top 206 melt on "buy": $145K WHAT IT BUYS TODAY, ringed;
+  the paper figure sinks back under a white wash on "not"). The camera leaves at E(78) − 0.95 and lands at E(78) − 0.02 on
+  the payoff sign's spot (zoom 0.353); the sign drops at E(78) + 0.1 = `ctx.t_final` (scene.py), the chapter's last key (zoom
+  0.350, `ctx.P_END` at 59 % across, 36 % down): the sign at 8-39 % across, 25-46 % down, the snowball rolling in above it.
+  `ctx.end_at(z, fy)` / `ctx.end_px` / `ctx.end_cam` hand the fixed point to finale.py.
+
+### The finale (`chapters/finale.py`, lines 79-80, then the hold to 391.08)
+- Hold on the payoff sign to L(79) + 0.05 = 375.30, then ONE zoom about P_END (14 keys, smoothstep in log zoom, 375.30 ->
+  377.10): P_END stays at 59 % across in every key, so the board never enters the right 40 %; final zoom 0.0534: the whole
+  hill (`ctx.BOARD`) from 3 % to 59 % across, its top at 19 % down, its bottom (band 6's notes) at about 70 %; then a 1.2 %
+  push about P_END to the last frame; `film.fade_out` 0.6 (scene.py).
+- The six PAYOFF signs are re-set big during the pull-back (`ReSign`, new: the panel grows to 6000 x 2600 anchored at its
+  outer edge, between the tracks (ch6's 250 px lower, under the resting ball), z 96 above the stations it covers, its text
+  cross-fading to `F.PAYOFF_BIG`): the zig-zag reads top to bottom at 1080p: INTEREST ON INTEREST $76K VS $31K · THE AMOUNT
+  2× IN = 2× OUT · THE RATE, +2 POINTS +$160K · TIME, 10 YEARS LATE −$391K · THE LEAKS, A 1% FEE −$58K · WHICH LEVER WINS
+  TIME (figures 25-30 px tall; the kickers about 15 px). The start (lever) signs keep their size.
+- On "Four numbers" (378.67) the four numbers drop in above the hill, sized for the final frame (8.5 % of its height, z 96;
+  `Sign(ks=...)`): 1 AMOUNT · 2 RATE · 3 TIME · 4 LEAKS, 3 % to 57.5 % across, 7.75-16.25 % down (titles about 38 px). Line 80:
+  an orange ring round TIME on "time" (381.22), the other three sink to 32 % on "only"; the hill's TIME signs swell (ch4's lever
+  sign, the −$391K and TIME payoffs: `Grow` / `ReSign` pulses). Rule 4 checked: nothing typed repeats lines 79-80.
+- **End screen, measured**: `scratchpad/L022/s4/endcheck.py` (camera maths, every frame from 375.08 incl. roll and handheld
+  wobble): the right-most drawn thing (the right bends' lip, x 31450) stays at <= 59.1 % of the width; `endshot.py` on the
+  render (right 40 % above the 74 % line, every 0.25 s from 374.6 to 390.6): 0 orange and 0 ink pixels, min luminance >= 134
+  (snow + vignette) until the 0.6 s fade to black. The burned captions of lines 79-80 run to 383.5 s in their band at the bottom.
+
+### Continuity pass
+`scratchpad/L022/s4/turns.jpg` (each turn's payoff hold, bend, next sign, arrival) and the 24-frame sheet over the render:
+every payoff and lever sign reads in its hold; nothing of one chapter shows in another. Call-backs at the earlier scales:
+ch2 B's card and ch2 C's pile (A), ch5 B's bar look (B), ch4 E's cell-30 blocks (C), ch4 A's row of signs + ring (D), ch1 A's
+piles and place (E), ch5 C's melt ball and ch5 D's pile (F), ch1 D's four signs (the finale row). Lever discs 1 AMOUNT, 2 RATE,
+3 TIME, 4 LEAKS as everywhere. `margin3.py 318.9 374.7` finds nothing under 5 % or under the 74 % line; `rule4.py` finds
+nothing in 67-80 (the notes' "THE BASE CASE" -> "BASE CASE").
+
+### Sound pass
+- 199 cues (boom 1, impact 18, pencil 43, pop 43, riser 1, slide 23, stamp 5, ticks 22, whoosh 43): 0.42 (ch1), 0.62, 0.58,
+  0.49, 0.40, 0.64 (ch6) cues/s, the finale 0.41/s; the densest second has 4 (the row of four, impact + pops). Hand cues (end
+  of `finale.py`, `_sound`): **the ONE boom** (0.5) + an impact on ch4 E's −$391K (W(50, "four hundred") = 232.15 s); a low
+  impact on ch6's "Time wins"; a soft slide (0.22) under every snowball roll (ch1 D, ch2 F, ch4 D's three lanes, ch5 A, ch6 D:
+  `Run` / `Lane` / `FadeTrack` make no sound); a riser (0.2) under the last pull-back; the camera's whooshes that land on the
+  narrator's words re-placed at the same time at <= 0.38 (8 of them: each chapter's arrival at its station A, ch6 B -> C, the
+  exit to the sign, the pull-back); the five rubber stamps at 0.6 (they cue themselves at 1.0). Muted: two of D's three tags,
+  BIG · LATE, the step strip (one slide per row). No hand whoosh in the turns (the camera's own two per turn).
+- **Score** (`make_score.py`, synthesised: pure sine voices with soft partials, just intonation in D, nothing to license;
+  deterministic): one held chord per chapter (D, G, Em, Bm, G, A) with a few slow held notes on top, swelling in after each
+  chapter's first line and dying away inside the turn (the section changes fall in silence); the finale resolves on D under
+  the pull-back and holds through the end screen, 5 dB lower once the voice has ended. `audio/score.wav` (gitignored: re-run
+  the script).
+- Mix: `mix_soundtrack.py --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level
+  0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -1.5 dBFS, LRA 2.2**, no clipping (stereo sample peak 0.84);
+  the ducked score stem -33.6 LUFS (about -32 in the mix: felt, not followed); in the voice band (1-4 kHz) 27 of the film's
+  3,119 voiced 100 ms windows have effects + score less than 6 dB under the voice, the worst still 3.3 dB under it (a whoosh
+  or a sign's thump on a chapter's first word).
+  The film ends cleanly: the voice ends 383.5, the score holds the end screen 7 dB under the narration's level, fades over the
+  last 3.5 s (-61 dBFS at 390.5-391.0) with the picture's 0.6 s fade.
+
+### Render and review
+- Steps run (as `tools/film_build.sh ... final`, but with the score): `render.py --cues`, `build_sfx.py`, `mix_soundtrack.py`
+  (above), `render.py --size 1920x1080 --out out/final.mp4 --audio audio/mix.m4a` (detached; 11,732 frames in 2,538 s on 3
+  workers, 1.6 fps each), `burn_captions.py --style highlighter` (631 s) -> `out/final_captions.mp4`, `--srt-only` ->
+  `out/captions.srt` (180 cues), `fetch_commons.py credits` -> `credits.md` (3 images, all free, + R0-R1; photos.json
+  recreations are now strings, as L021's). Length **391.07 s (6:31.1)**.
+- Reviewed on the render: 24 evenly spaced frames (`scratchpad/L022/s4/sheet24.jpg`), each turn (`turns.jpg`), chapter 6 and
+  the finale at the hits (`ch6final.jpg`), the captioned film (`capsheet.jpg`: captions in their band, never on a figure),
+  the end screen (above), the audio (above). Two overlaps found and fixed: ch6 D's ring round TIME cut through the GONE IF
+  UNUSED tag (ring raised and flattened) and ch6 C's ring round the 36 blocks touched +$36,000 IN (ring 30 px flatter). The
+  fix was rendered as a 1080p segment (347.5-359.2 s, 351 frames) and spliced into `out/final.mp4` frame-exactly (ffmpeg
+  trim/concat, re-encoded crf 16; the seams match the full render at 45 dB PSNR), then the new mix muxed in and the captions
+  burned on the patched master. **A plain `film_build.sh ... final` would drop the score** (it calls mix_soundtrack without
+  `--music`): re-run the mix command above after it, or render with `--audio audio/mix.m4a` as here.
+- Unsure / left: the snow drifts read as soft grey clouds at the final zoom (the look's drift map, unchanged since stage 1);
+  the start (lever) signs stay small in the final frame (the readable levers are the big row above the hill); the score was
+  judged by measurements only (levels, spectrum band, no listening possible here).
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **2.6** (frame 0's composition, camera still: the question, the legend, both piles with $203K /
+  $494K, the orange "96" rules on both white bases drawn on "same"). Looked at full size.
+- `meta.json` description: one clause added so `film_spec.py` does not append its "Documents shown are recreations ...
+  quoted words" sentence (no documents or quotes here): "...illustrations drawn for this video; no documents are recreated."
+- `python3 tools/film_spec.py films/L022_compounding` -> `pipeline/specs/L022_compounding.json`, `output/L022_compounding.mp4`
+  (re-encoded crf 21 from the captioned master), `output/L022_compounding_thumb.png`, `output/L022_compounding_chapters.txt`.
+  Spec: title 54 characters, 83 scenes (80 lines + 3 photos). Video 346 MB, 391.07 s, 1920x1080, 7.1 Mb/s. Thumbnail
+  1440 x 810, 1.3 MB. Chapters (10, first at 0:00, the shortest 21 s): 0:00 Same $96K, 2.4x the money · 0:32 What compound
+  interest is · 1:13 Lever 1: the amount · 1:58 Lever 2: the rate · 2:19 Bigger swings, and 2008 · 2:57 Lever 3: time and the
+  Rule of 72 · 3:33 The cost of waiting 10 years · 4:06 Lever 4: fees, inflation, taxes · 5:18 Which lever wins? · 5:58 What
+  to do with this. **Description as `pipeline/upload.py` `build_body` builds it (chapters, photo credits, AI line, subscribe
+  line, hashtags): 2,283 bytes** (limit 5,000; the longest localized one 2,839).
+- Disk: `out/chunks`, `out/burn`, the five 720p drafts (`out/draft_ch0*.mp4` + logs) and the score stem `audio/mix_music.wav`
+  deleted; kept `out/final.mp4` (clean master, the thumbnail's source), `out/final_captions.mp4`, `out/captions.srt` and the
+  contact sheets.
+
+### New in stage 4 (for anyone who reuses this film's code)
+- `items.py`: `Grow` (from L021), `ReSign`, `FadeTrack`; `Sign` takes `ks=`, `drop=False`, `dim=` and draws in three parts
+  (`panel`, `mark`, `rows`). `facts.py` stage-4 block: `LEVER_ROWS`, `EXTRA_BLOCKS`, `PAYOFF_BIG` + asserts (the base case =
+  START_END[35], the four values and put-in amounts, $58K, 36 / 108). `python3 facts.py` passes. `make_score.py`.
+- `script.json` `hero` / `typed` of lines 67-80 rewritten to what is on screen (text / spoken / gap_after untouched: diffed);
+  `make_beats.py` re-run: 0 warnings, times unchanged.
+- Scratch tools (may be gone): `scratchpad/L022/s4/` `still.py` (full-size stills with 5 % / 60 % / 74 % guides),
+  `endcheck.py`, `endshot.py`, `fsheet.py` (frames from an mp4 into a sheet).
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Read | Payoff sign planted after it | State |
@@ -381,8 +510,8 @@ Re-probed: `out/contact_ch01.jpg` (frame 0, a still per line, 19 extras incl. th
 | 3 Lever 2: the rate | `chapters/ch03.py` | 29-39 | 118.68 | 175.78 | 57.1 s | R -> L | THE RATE · +2 POINTS = +$160K (left) | BUILT (stage 2) |
 | 4 Lever 3: time | `chapters/ch04.py` | 40-52 | 177.78 | 244.70 | 66.9 s | L -> R | TIME · 10 YEARS LATE = −$391K (right) | BUILT (stage 3) |
 | 5 Lever 4: the leaks | `chapters/ch05.py` | 53-66 | 246.70 | 316.81 | 70.1 s | R -> L | THE LEAKS · 1% FEE = −$58K (left) | BUILT (stage 3) |
-| 6 Which lever wins | `chapters/ch06.py` | 67-78 | 318.81 | 374.75 | 55.9 s | L -> R | WHICH LEVER WINS · TIME (right) | placeholder |
-| Finale | `chapters/finale.py` | 79-80 | 375.25 | 383.48 | 8.2 s + 7.6 s tail (end 391.08) | | | placeholder |
+| 6 Which lever wins | `chapters/ch06.py` | 67-78 | 318.81 | 374.75 | 55.9 s | L -> R | WHICH LEVER WINS · TIME (right) | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 79-80 | 375.25 | 383.48 | 8.2 s + 7.6 s tail (end 391.08) | the whole hill | (the six payoff signs re-set big) | BUILT (stage 4) |
 
 Words per chapter: 234, 164, 185, 208, 222, 187, finale 32 (1,232). Pauses between chapters: 2.00 s (the turn).
 YouTube chapters (`meta.json`): lines 1, 10, 19, 29, 33, 40, 47, 53, 67, 76. **End screen**: the last 16 s are
@@ -511,8 +640,8 @@ T0 T1 first last`, `strips.py OUT t0:t1 ...`, `frames.py MP4 T0 OUT t,t,...`, `b
       drafts; chapter-1 fixes (lever discs, B and E framing, slower bends); STATE.md updated.
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6),
       720p drafts; ch2 F's deposit piles, crisper white-block outlines; hero / typed of lines 40-66; STATE.md updated.
-- [ ] Stage 4: chapter 6 (ending ON its payoff sign, P_END at 60 %), `chapters/finale.py` (zoom about P_END; re-set the
-      signs bigger; the right 40 % calm for the last 16 s), continuity and sound passes (sound idea: the film's one
-      boom for ch4's −$391K or ch6's "Time wins"; a soft rolling-snow whoosh in each turn), the full render and its
-      review, `credits.md`, `tools/film_spec.py` (`thumb_t`: frame 0 holds the question + both piles still, about 1.6 s).
+- [x] Stage 4: chapter 6 (ends ON its payoff sign, P_END at 59 %), `chapters/finale.py` (one zoom about P_END, the six
+      payoff signs re-set big, the four numbers above the hill; the right 40 % plain snow for the last 16 s, measured on the
+      render), continuity and sound passes (the one boom on ch4's −$391K, rolls, a quiet score), the full 1080p render and its
+      review (two ring overlaps fixed by a re-rendered segment), `credits.md`, `thumb_t` 2.6, `tools/film_spec.py`.
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job.

@@ -48,6 +48,12 @@ Written for L022 (stage 3, chapters 4-5):
     (Blocks steps also take order="rev": the top block first, a pile melting down; Blocks(waves=[(a, b, t0, dur)]) pops
     ranges of blocks at their own times.)
 
+Written for L022 (stage 4, chapter 6 + the finale):
+    Grow        scales another item about an anchor, with pulses (copied from L021)
+    ReSign      re-sets a trail sign bigger (grows its panel to a new rect, cross-fades its text to a short form): the finale
+    FadeTrack   a short lane where a ball rolls and the groove behind it melts to dashed ice (time used is gone)
+    (Sign also takes ks=(kicker, title, figure) size shares, drop=False (fades in: a re-set copy) and dim=(t, level, dur).)
+
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -394,30 +400,46 @@ class Sign(Item):
     and a thump at t_in. Sign(x, y, w, h, t_in, num=None, kicker="", title="", figure=None, rot=0.0)"""
     z = 30
 
-    def __init__(self, x, y, w, h, t_in, num=None, kicker="", title="", figure=None, rot=0.0, t_out=None, z=None, sfx=True):
+    def __init__(self, x, y, w, h, t_in, num=None, kicker="", title="", figure=None, rot=0.0, t_out=None, z=None, sfx=True,
+                 ks=None, drop=True, dim=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.w, self.h, self.num, self.kicker, self.title, self.figure, self.rot = x, y, w, h, num, kicker, title, figure, rot
+        self.ks = ks                    # stage 4: (kicker, title, figure) sizes as shares of h (default 0.15, 0.30, 0.27)
+        self.drop = drop                # stage 4: False = fades in (no drop, no thump): a re-set copy over an old sign
+        self.dim = dim                  # stage 4: (t, level, dur): sink to `level` opacity from t
 
     def bounds(self, res):
         R = max(self.w, self.h) * 0.6 + 300
         return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
 
     def cues(self):
-        return [("impact", self.t_in + 0.05, 0.35, {})] if (self.sfx and self.t_in > 0) else []
+        return [("impact", self.t_in + 0.05, 0.35, {})] if (self.sfx and self.t_in > 0 and self.drop) else []
 
     def draw(self, c, res, t):
-        s, a, lift = drop_anim(t, self.t_in, 0.45)
+        s, a, lift = drop_anim(t, self.t_in, 0.45) if self.drop else (1.0, ease_in_out(ramp(t, self.t_in, 0.45)), 0.0)
         a *= self.fade(t)
+        if self.dim:
+            a *= 1 - (1 - self.dim[1]) * ease_in_out(ramp(t, self.dim[0], self.dim[2]))
         if a <= 0:
             return
         W, H = self.w, self.h
         c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(s, s)
+        self.panel(c, W, H, a, lift)
+        x0 = self.mark(c, res, W, H, a)
+        self.rows(c, res, W, H, x0, a)
+        c.restore()
+
+    # (stage 4: the drawing split in three so ReSign can re-set a sign bigger and cross-fade its text)
+    def panel(self, c, W, H, a, lift=0.0):
         off = 30 + 90 * lift
         rr = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), H * 0.08, H * 0.08)
         sh = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-W / 2 + off * 0.6, -H / 2 + off, W, H), H * 0.08, H * 0.08)
         c.drawRRect(sh, paint(SNOW_DEEP, 0.55 * a, blur=40 + 80 * lift))
         c.drawRRect(rr, paint(SIGN, a))
         c.drawRRect(rr, paint((60, 84, 120), 0.8 * a, stroke=H * 0.018))
+
+    def mark(self, c, res, W, H, a):
+        """the orange disc with the lever number (or the orange edge stripe); returns where the text starts"""
         pad = H * 0.14
         x0 = -W / 2 + pad
         if self.num is not None:
@@ -427,9 +449,16 @@ class Sign(Item):
             x0 += 2 * dr + pad
         else:
             c.drawRect(skia.Rect.MakeLTRB(-W / 2, -H / 2 + H * 0.12, -W / 2 + H * 0.06, H / 2 - H * 0.12), paint(ORANGE, a))
+        return x0
+
+    def rows(self, c, res, W, H, x0, a):
+        if a <= 0:
+            return
+        pad = H * 0.14
         avail = W / 2 - pad - x0
-        rows = [r for r in ((self.kicker, 0.15, SIGN_KICK, 0.12), (self.title, 0.30, (255, 255, 255), 0.05),
-                            (self.figure, 0.27 if self.title else 0.36, ORANGE_FILL, 0.04)) if r[0]]
+        kk, kt, kf = self.ks or (0.15, 0.30, 0.27 if self.title else 0.36)
+        rows = [r for r in ((self.kicker, kk, SIGN_KICK, 0.12), (self.title, kt, (255, 255, 255), 0.05),
+                            (self.figure, kf, ORANGE_FILL, 0.04)) if r[0]]
         sizes = [min(H * k, kit.fit(res, txt, avail, "cond", tr)) for txt, k, _, tr in rows]
         lead = [sz * 1.18 for sz in sizes]
         tot = sum(lead) - lead[-1] * 0.18 if rows else 0
@@ -437,6 +466,54 @@ class Sign(Item):
         for (txt, _, rgb, tr), sz, ld in zip(rows, sizes, lead):
             y += ld
             draw_text(c, res, txt, x0, y - ld * 0.18, sz, "cond", rgb, a, tr, "left")
+
+
+class ReSign(Item):
+    """Re-sets a trail sign bigger (the finale): until t0 it draws `src` (a Sign) as it is; from t0 over dur the panel
+    moves and grows to the rect centred (x, y), w x h, the text growing with it, and over the second half its rows
+    cross-fade to this item's (kicker, title, figure, ks): a short form that reads from far away. pulses = [(t, amp,
+    dur)] swell it about its centre. Replace src in film.items with the ReSign.
+    ReSign(src, x, y, w, h, t0, dur=1.3, kicker=, title=, figure=, ks=, pulses=())"""
+
+    def __init__(self, src, x, y, w, h, t0, dur=1.3, kicker="", title="", figure=None, ks=None, pulses=(), z=None):
+        super().__init__(src.t_in, src.t_out, z if z is not None else src.z, src.sfx)
+        self.src, self.x, self.y, self.w, self.h, self.t0, self.dur = src, x, y, w, h, t0, dur
+        self.big = Sign(x, y, w, h, t0, num=src.num, kicker=kicker, title=title, figure=figure, ks=ks, drop=False, sfx=False)
+        self.pulses = list(pulses)
+
+    def visible(self, t):
+        return self.src.visible(t)
+
+    def bounds(self, res):
+        R = max(self.w, self.h, self.src.w) * 0.6 + 600
+        cx, cy = (self.x + self.src.x) / 2, (self.y + self.src.y) / 2
+        R += max(abs(self.x - self.src.x), abs(self.y - self.src.y))
+        return skia.Rect.MakeLTRB(cx - R, cy - R, cx + R, cy + R)
+
+    def cues(self):
+        return self.src.cues() if self.sfx else []
+
+    def draw(self, c, res, t):
+        if t < self.t0:
+            self.src.draw(c, res, t)
+            return
+        a = self.src.fade(t)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.t0, self.dur))
+        sx, sy, sw, sh_ = self.src.x, self.src.y, self.src.w, self.src.h
+        x, y = sx + (self.x - sx) * u, sy + (self.y - sy) * u
+        W, H = sw + (self.w - sw) * u, sh_ + (self.h - sh_) * u
+        k = 1.0
+        for tp, amp, d in self.pulses:
+            if tp <= t < tp + d:
+                k *= 1 + amp * math.sin(math.pi * (t - tp) / d)
+        m = ease_in_out(ramp(t, self.t0 + self.dur * 0.45, self.dur * 0.55))
+        c.save(); c.translate(x, y); c.scale(k, k)
+        self.src.panel(c, W, H, a)
+        x0 = self.src.mark(c, res, W, H, a)
+        self.src.rows(c, res, W, H, x0, a * (1 - m))
+        self.big.rows(c, res, W, H, x0, a * m)
         c.restore()
 
 
@@ -1383,3 +1460,90 @@ class Puddle(Item):
         p = paint(ICE, 0.95 * a, stroke=max(5.0, self.rx * 0.05, 1.2 / k))
         p.setPathEffect(skia.DashPathEffect.Make([max(14.0, self.rx * 0.16), max(10.0, self.rx * 0.11)], 0))
         c.drawOval(rect, p)
+
+
+# ====================================================================== stage 4 (chapter 6 + the finale)
+
+class Grow(Item):
+    """Scales another item about an anchor (ax, ay): drawn at s0 until t0, grows to s1 over dur, then stays; optional
+    pulses (t, amp, dur) add a brief swell. Replace the child in film.items with the Grow (copied from L021).
+    Grow(child, ax, ay, s0=1.0, s1=1.25, t0=.., dur=0.8, pulses=())"""
+
+    def __init__(self, child, ax, ay, s0=1.0, s1=1.25, t0=0.0, dur=0.8, pulses=()):
+        super().__init__(child.t_in, child.t_out, child.z, child.sfx)
+        self.child, self.ax, self.ay, self.s0, self.s1, self.t0, self.dur, self.pulses = child, ax, ay, s0, s1, t0, dur, list(pulses)
+
+    def scale(self, t):
+        s = self.s0 + (self.s1 - self.s0) * ease_in_out(ramp(t, self.t0, self.dur))
+        for tp, amp, d in self.pulses:
+            if tp <= t < tp + d:
+                s *= 1 + amp * math.sin(math.pi * (t - tp) / d)
+        return s
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def bounds(self, res):
+        bb = self.child.bounds(res)
+        if bb is None:
+            return None
+        k = max(self.s0, self.s1) * 1.15
+        return skia.Rect.MakeLTRB(self.ax + (bb.left() - self.ax) * k, self.ay + (bb.top() - self.ay) * k,
+                                  self.ax + (bb.right() - self.ax) * k, self.ay + (bb.bottom() - self.ay) * k)
+
+    def cues(self):
+        return self.child.cues() if self.sfx else []
+
+    def shakes(self):
+        return self.child.shakes()
+
+    def draw(self, c, res, t):
+        s = self.scale(t)
+        c.save(); c.translate(self.ax, self.ay); c.scale(s, s); c.translate(-self.ax, -self.ay)
+        self.child.draw(c, res, t); c.restore()
+
+
+class FadeTrack(Item):
+    """Time used is gone: a short straight lane x0..x1 at y; a snowball rolls x0 -> x1 from t0 to t1 (growing r0 -> r1)
+    laying a rolled groove behind it, and the groove more than `lag` px behind the ball melts into a dashed ICE outline
+    (faint ice fill). Before t0 a dashed lane waits with the ball at x0. FadeTrack(x0, x1, y, t_in, t0, t1, r0, r1, lag)"""
+    z = 30
+
+    def __init__(self, x0, x1, y, t_in, t0, t1, r0=60.0, r1=95.0, lag=260.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.t0, self.t1, self.r0, self.r1, self.lag = x0, x1, y, t0, t1, r0, r1, lag
+        self.g = 2 * r1 * 0.85
+
+    def bounds(self, res):
+        m = self.r1 * 1.8 + 200
+        return skia.Rect.MakeLTRB(self.x0 - m, self.y - m, self.x1 + m, self.y + m)
+
+    def _lane(self, xa, xb):
+        g = self.g
+        return skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(xa - g / 2, self.y - g / 2, xb + g / 2, self.y + g / 2), g / 2, g / 2)
+
+    def draw(self, c, res, t):
+        a = ramp(t, self.t_in, 0.3) * self.fade(t)
+        if a <= 0:
+            return
+        k = max(res.screen_scale, 1e-4)
+        u = ease_in_out(ramp(t, self.t0, self.t1 - self.t0))
+        xb = self.x0 + (self.x1 - self.x0) * u
+        r = self.r0 + (self.r1 - self.r0) * u
+        dash = lambda al: (lambda p_: (p_.setPathEffect(skia.DashPathEffect.Make([34.0, 22.0], 0)), p_)[1])(   # noqa: E731
+            paint(ICE, al * a, stroke=max(6.0, 1.3 / k)))
+        if xb < self.x1 - 1:                                           # the lane ahead, waiting
+            c.drawRRect(self._lane(xb, self.x1), dash(0.75))
+        xm = max(self.x0, xb - self.lag)
+        if xm > self.x0 + 1:                                           # the years behind: melted
+            rr = self._lane(self.x0, xm)
+            c.drawRRect(rr, paint(ICE, 0.16 * a))
+            c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True)
+            _hatch(c, rr.rect(), ICE, 0.6 * a, spacing=max(28.0, self.g * 0.22), width=max(5.0, self.g * 0.04), frame=False)
+            c.restore()
+            c.drawRRect(rr, dash(0.95))
+        if xb > self.x0 + 1:                                           # the fresh groove right behind the ball
+            rr = self._lane(xm, xb)
+            c.drawRRect(rr, paint(TRACK, 0.95 * a))
+            c.drawRRect(rr, paint(TRACK_LIP, 0.9 * a, stroke=max(5.0, 1.4 / k)))
+        draw_ball(c, xb, self.y - r * 0.12, r, (xb - self.x0) / max(r, 1.0), a)

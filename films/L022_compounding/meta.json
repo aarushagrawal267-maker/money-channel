@@ -7,7 +7,7 @@
  "tail": 7.6,
  "remake_of": "L002_compounding",
  "title": "Compound Interest Explained: Same $96K, 2.4x the Money",
- "description": "Two people each invest $96,000. One ends up with about $494,000, the other about $203,000. The difference is compound interest, and it comes down to four numbers: how much you put in, the rate, time, and the leaks (fees, inflation and taxes). We work through each one with simple examples, the Rule of 72, the real cost of a 1% fee, and nominal vs real returns.\n\nAssumptions: all returns are illustrations, not forecasts. 7% a year before fees unless stated (other rates shown for comparison), monthly contributions at the end of each month, 3% yearly inflation, fees modelled as a reduction in the yearly return, no taxes in the examples. Real investments go up and down and can lose money. Tax-advantaged account rules vary by country. Maya and Sam are an example. The snowy hill, the snowball and the snow blocks (one block = $1,000) are illustrations drawn for this video.\n\nSource: S&P 500 total return in 2008 (-36.55%, dividends included): Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\n\nFor education only. Not financial advice.\n\n#compoundinterest #personalfinance #investing #ruleof72 #moneymath",
+ "description": "Two people each invest $96,000. One ends up with about $494,000, the other about $203,000. The difference is compound interest, and it comes down to four numbers: how much you put in, the rate, time, and the leaks (fees, inflation and taxes). We work through each one with simple examples, the Rule of 72, the real cost of a 1% fee, and nominal vs real returns.\n\nAssumptions: all returns are illustrations, not forecasts. 7% a year before fees unless stated (other rates shown for comparison), monthly contributions at the end of each month, 3% yearly inflation, fees modelled as a reduction in the yearly return, no taxes in the examples. Real investments go up and down and can lose money. Tax-advantaged account rules vary by country. Maya and Sam are an example. The snowy hill, the snowball and the snow blocks (one block = $1,000) are illustrations drawn for this video; no documents are recreated.\n\nSource: S&P 500 total return in 2008 (-36.55%, dividends included): Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\n\nFor education only. Not financial advice.\n\n#compoundinterest #personalfinance #investing #ruleof72 #moneymath",
  "tags": [
   "compound interest",
   "compound interest explained",
@@ -64,6 +64,7 @@
    ]
   }
  },
+ "thumb_t": 2.6,
  "chapters": [
   {
    "title": "Same $96K, 2.4x the money",
