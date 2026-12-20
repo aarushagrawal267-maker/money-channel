@@ -1,0 +1,58 @@
+{
+ "id": "106_save_for_million",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "041_save_for_million",
+ "title": "How Much to Save a Month for $1 Million by 50, 60, 65",
+ "description": "How much do you need to save each month to become a millionaire? Starting at 25 with an assumed 7% yearly return, reaching $1 million by 65 takes about $381 a month, by 60 about $555, and by 50 about $1,234: more than triple, to get there 15 years sooner. In the age-65 plan you put in about $183K and growth adds the other $817K.\n\nAssumptions (our own example, not a forecast or a promise): deposits at the end of each month from age 25, a steady 7% yearly return compounded monthly, no fees or taxes; every number is computed from these. With an assumed 3% yearly inflation, $1 million in 40 years buys about what $307K buys today. Real returns vary year to year, can be negative, and past results don't guarantee future returns. The jars, taps and labels are drawings for this video.\n\nFor education only. Not financial advice.\n\n#millionaire #investing #personalfinance #compoundinterest #retirement",
+ "tags": [
+  "how much to save to become a millionaire",
+  "save 1 million dollars",
+  "how to become a millionaire",
+  "how much to save a month",
+  "compound interest",
+  "retirement savings",
+  "investing for beginners",
+  "personal finance",
+  "money math",
+  "financial independence"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cuánto ahorrar al mes para $1 millón a los 50, 60 o 65",
+   "summary": "Empezando a los 25 con un 7% anual supuesto: unos $381 al mes para llegar a $1 millón a los 65, $555 a los 60 y $1.234 a los 50. A los 65 aportas unos $183.000; el crecimiento pone el resto. Ejemplo, no una promesa."
+  },
+  "pt": {
+   "title": "Quanto poupar por mês para US$1 milhão aos 50, 60 ou 65",
+   "summary": "Começando aos 25 com 7% ao ano (suposição): cerca de US$381 por mês para US$1 milhão aos 65, US$555 aos 60 e US$1.234 aos 50. Aos 65 você aporta uns US$183 mil; o crescimento faz o resto. Exemplo, não uma promessa."
+  },
+  "hi": {
+   "title": "50, 60 या 65 तक $1 मिलियन के लिए हर महीने कितना बचाएँ?",
+   "summary": "25 की उम्र से, 7% सालाना रिटर्न मानकर: 65 तक $1 मिलियन के लिए हर महीने लगभग $381, 60 तक $555 और 50 तक $1,234। 65 वाले प्लान में आप लगभग $183K जमा करते हैं, बाकी बढ़त से आता है। यह एक उदाहरण है, वादा नहीं।"
+  },
+  "id": {
+   "title": "Berapa Menabung per Bulan untuk $1 Juta di Usia 50, 60, 65",
+   "summary": "Mulai usia 25 dengan asumsi imbal hasil 7% per tahun: sekitar $381 per bulan untuk $1 juta di usia 65, $555 di usia 60, dan $1.234 di usia 50. Di rencana usia 65 Anda menyetor sekitar $183 ribu; sisanya dari pertumbuhan. Contoh, bukan janji."
+  },
+  "de": {
+   "title": "Wie viel sparen für 1 Million $ mit 50, 60 oder 65?",
+   "summary": "Ab 25, bei angenommenen 7 % pro Jahr: rund 381 $ im Monat für 1 Million $ mit 65, 555 $ mit 60 und 1.234 $ mit 50. Im 65er-Plan zahlst du rund 183.000 $ ein, der Rest ist Wachstum. Ein Beispiel, kein Versprechen."
+  },
+  "fr": {
+   "title": "Combien épargner par mois pour 1 M$ à 50, 60 ou 65 ans",
+   "summary": "Dès 25 ans, avec 7 % par an supposés : environ 381 $ par mois pour 1 million $ à 65 ans, 555 $ à 60 ans et 1 234 $ à 50 ans. Dans le plan à 65 ans, vous versez environ 183 000 $ ; la croissance fait le reste. Un exemple, pas une promesse."
+  }
+ },
+ "sources": [
+  "Own illustration, no market data: every figure is computed in films/106_save_for_million/facts.py (monthly deposit for $1,000,000 = future value of a monthly annuity at 7%/12 a month; deposits put in; growth; a million in 40 years deflated at 3% a year), copied from the old spec pipeline/specs/041_save_for_million.py (owner order: remakes use the old research)"
+ ],
+ "thumbnail": {
+  "big": "$381/MO",
+  "line": "From age 25, 7%/yr",
+  "color": "gold"
+ },
+ "thumb_t": 2.0,
+ "thumb_cut": 0.68
+}

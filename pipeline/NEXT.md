@@ -93,3 +93,6 @@
 - Next: Sat 26 Dec 06:30 `106` save for a million (old 041, money_math), 18:30 `107` Narayana Murthy (old 054,
   founder, ₹), 22:30 `108` side income (old 043, earn_more); Sun 27 Dec 06:30 Sara Blakely (old 047), 18:30 no-cost
   EMI (old 045), 22:30 news Short (made Sat 26 Dec); Mon 28 Dec 23:30 long L010 Netflix vs Blockbuster.
+- 106 save for a million (old 041; look "pantry wall at dusk", jars and gold taps) uploaded https://youtu.be/C-NtsgNR8DQ,
+  airs Sat 26 Dec 06:30 IST. Lesson from its review: keep a Short's top line of text >= 7% below the top edge (YouTube
+  icons); agents now told so. Next: 107 Narayana Murthy (Sat 18:30), 108 side income (Sat 22:30).

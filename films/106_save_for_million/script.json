@@ -1,0 +1,200 @@
+{
+ "title": "How Much to Save a Month for $1 Million by 50, 60, 65",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$1 million by 65?",
+     "spoken": "A million dollars by sixty-five?",
+     "hero": "frame 0: the camera faces a deep navy limewashed pantry wall under a warm lamp. Painted on the plaster in a cream Didone: $1,000,000 / BY 65? (the second line in gold); under it a tall glass jar on an oak shelf, filled with liquid gold up to its enamelled $1,000,000 line, a thin gold stream running into it from a chrome wall tap; the embossed label tape BY 65 on the glass; beside the jar $381 (gold) / A MONTH / the tape FROM AGE 25; under the shelf the tape EXAMPLE · 7% A YEAR ASSUMED · NOT A PROMISE. On 'million' the $1,000,000 and the jar's goal line glint; on 'sixty-five' BY 65? swells",
+     "typed": "$1,000,000 · BY 65? · $1,000,000 (jar line) · BY 65 · $381 · A MONTH · FROM AGE 25 · EXAMPLE · 7% A YEAR ASSUMED · NOT A PROMISE",
+     "gap_after": 0.15
+    },
+    {
+     "id": 2,
+     "text": "That's about $381 a month.",
+     "spoken": "That's about three hundred and eighty-one dollars, a month.",
+     "hero": "the $381 swells and glints on 'three'; the camera leans in a little on the payoff",
+     "typed": "(the hook)",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_example",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Starting at 25, with an assumed 7% a year.",
+     "spoken": "Starting at twenty-five, with an assumed seven percent a year.",
+     "hero": "tilt down the wall: an empty jar under a closed tap; on 'Starting' the tap opens and the thin stream begins; the tape AGE 25 presses onto the glass on 'twenty'; a red tape ASSUMED, NOT A PROMISE on 'assumed'; 7% lands whole in gold on 'seven' with the tape YEARLY RETURN; small tapes COMPOUNDED MONTHLY · NO FEES OR TAXES · SAVED AT EACH MONTH-END",
+     "typed": "AGE 25 · 7% · YEARLY RETURN · ASSUMED, NOT A PROMISE · COMPOUNDED MONTHLY · NO FEES OR TAXES · SAVED AT EACH MONTH-END",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_sooner",
+   "lines": [
+    {
+     "id": 4,
+     "text": "By 60? About $555 a month.",
+     "spoken": "By sixty? About five hundred and fifty-five a month.",
+     "hero": "down to a long shelf with three jars, each under its own chrome tap (the lever stands higher the more it pours): BY 65 (full, the thin $381 stream), BY 60 and BY 50 still empty, their amounts shown as $??? ; the tap over BY 60 opens on 'sixty' and its jar fills to the $1,000,000 line; $555 lands whole on 'five'; 35 YEARS under the shelf",
+     "typed": "BY 65 · BY 60 · BY 50 · $1,000,000 · $381 · $555 · A MONTH · 40 YEARS · 35 YEARS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "By 50? About $1,234 a month.",
+     "spoken": "By fifty? About twelve hundred and thirty-four a month.",
+     "hero": "the tap over BY 50 opens wide on 'fifty': a thick gold stream fills its jar fast; $1,234 A MONTH lands whole on 'twelve'; 25 YEARS",
+     "typed": "$1,234 · A MONTH · 25 YEARS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "15 years sooner costs more than triple, every month.",
+     "spoken": "Fifteen years sooner costs more than triple, every month.",
+     "hero": "pull back over the shelf: a painted bracket from BY 65 to BY 50 marked −15 YEARS on 'Fifteen'; the thin and the thick stream both glint and OVER 3× lands in gold between $381 and $1,234 on 'triple'",
+     "typed": "−15 YEARS · OVER 3× · A MONTH",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T04_twist",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The twist: by 65, you put in just $183,000.",
+     "spoken": "The twist: by sixty-five, you put in just one hundred and eighty-three thousand.",
+     "hero": "whip across the wall to one tall jar, empty, its tap dripping $381 A MONTH and an age dial at AGE 25; on 'twist' the jar fills over its forty years to scale (the dial runs 25 to 65): your deposits rise as a straight gold layer, the balance curves up above it in green; YOUR DEPOSITS / $183K lands beside the gold layer on 'hundred', with $381 × 12 × 40 YEARS",
+     "typed": "BY 65 · $381 A MONTH · AGE 25 ... 65 · $1,000,000 · YOUR DEPOSITS · $183K · $381 × 12 × 40 YEARS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 8,
+     "text": "Growth adds the other $817,000.",
+     "spoken": "Growth adds the other eight hundred and seventeen thousand.",
+     "hero": "GROWTH (green tape) and $817K land beside the green layer on 'eight'; = $1,000,000 at the goal line",
+     "typed": "GROWTH · $817K · = $1,000,000",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_catch",
+   "lines": [
+    {
+     "id": 9,
+     "text": "One catch: prices rise too. Say 3% a year.",
+     "spoken": "One catch: prices rise too, say three percent a year.",
+     "hero": "up the wall to the next shelf: THE CATCH painted in red on 'catch'; PRICES with a red arrow up on 'rise'; a round red price sticker +3% / A YEAR slaps on, whole, on 'three'; the tape INFLATION, ASSUMED; below, two full jars",
+     "typed": "THE CATCH · PRICES · +3% · A YEAR · INFLATION, ASSUMED",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "So in 40 years, that million buys what $307,000 buys today.",
+     "spoken": "So in forty years, that million buys what three hundred and seven thousand buys today.",
+     "hero": "down the wall: two jars side by side: AT 65, full to $1,000,000; IN TODAY'S MONEY, the same jar, whose gold sinks on 'buys' to about 31% of the goal; under the shelf $1,000,000 and ≈ $307K, which lands whole on 'three'",
+     "typed": "AT 65 · $1,000,000 · IN TODAY'S MONEY · ≈ $307K",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Start early, and raise it with every pay rise.",
+     "spoken": "Start early, and raise it with every pay rise.",
+     "hero": "up to the top of the wall: START EARLY painted in gold on 'Start'; a chrome tap pouring into a jar: its lever rises on 'raise' and again on 'pay rise', the stream thickening each time, and an amber tape PAY RISE presses on beside the stream each time",
+     "typed": "START EARLY · PAY RISE · PAY RISE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "Early starters get the small magic number.",
+     "spoken": "Early starters get the small magic number.",
+     "hero": "a level whip back across the wall to the hook: the $381 glows on 'small', and the camera settles on the frame-0 key, so the Short loops into line 1",
+     "typed": "(the hook)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  {
+   "lines": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "fact": "Starting at 25 with an assumed 7% yearly return (compounded monthly, deposits at the end of each month, no fees or taxes), reaching $1,000,000 takes $380.98 a month by 65 (about $381), $555.23 by 60 (about $555) and $1,234.46 by 50 (about $1,234)",
+   "source": "Old spec pipeline/specs/041_save_for_million.py (not researched again, owner order): an illustration, every number computed. monthly_needed(years) = GOAL * r / ((1 + r) ** (years * 12) - 1), r = 0.07 / 12. Old asserts: 380 < need[65] < 382 ('about three hundred eighty dollars a month'), 555 < need[60] < 556 ('about five hundred fifty-five a month'), 1234 < need[50] < 1235 ('over twelve hundred thirty a month')",
+   "check": "facts.py: round(need[65]) == 381, round(need[60]) == 555, round(need[50]) == 1234; M65_TXT '$381', M60_TXT '$555', M50_TXT '$1,234'"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "fact": "The example's assumptions: start at age 25, an assumed 7% a year, compounded monthly, deposits at each month-end, no fees or taxes",
+   "source": "Old spec: START_AGE = 25; ANNUAL = 0.07 ('assumed average yearly return, compounded monthly'); monthly_needed docstring 'Deposit at the end of each month'; description 'Assumptions (our own illustration, not a forecast): deposits at the end of each month from age 25, a steady 7% yearly return compounded monthly, no fees or taxes'",
+   "check": "facts.py START_TXT '25', RATE_TXT '7%'"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "fact": "Years of saving: 25 to 65 = 40 years, 25 to 60 = 35 years, 25 to 50 = 25 years; by 50 is 15 years sooner than by 65 and costs more than triple a month ($1,234.46 / $380.98 = 3.24)",
+   "source": "Old spec: TARGET_AGES = (50, 60, 65); ratio_50_65 = need[50] / need[65]; asserts 3 < ratio_50_65 < 3.3 ('more than triple'), 65 - 50 == 15 ('fifteen years earlier')",
+   "check": "facts.py YEARS_TXT {50: '25 YEARS', 60: '35 YEARS', 65: '40 YEARS'}, SOONER_TXT '−15 YEARS', ratio_50_65 > 3 ('OVER 3×')"
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "fact": "In the age-65 plan you put in $380.98 x 12 x 40 = $182,870 (about $183K); growth adds the other $817,130 (about $817K); together $1,000,000",
+   "source": "Old spec: put_in = need[a] * (a - START_AGE) * 12; growth65 = GOAL - put_in[65]; asserts 182_500 < put_in[65] < 183_500 ('just one hundred eighty-three thousand'), 816_500 < growth65 < 817_500 ('the other eight hundred seventeen thousand')",
+   "check": "facts.py PUT_IN_TXT '$183K', GROWTH_TXT '$817K', 183 + 817 == 1000; DEPOSITS_MATH_TXT '$381 × 12 × 40 YEARS'"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "fact": "The jar's fill replays the age-65 plan to scale: the balance at each age (bal65) and the deposits so far (dep65), the old spec's line chart 'The age-65 plan' (Account vs You put in)",
+   "source": "Old spec: ages = range(25, 66); bal65 = [balance((a - 25) * 12, need[65])]; dep65 = [need[65] * (a - 25) * 12]",
+   "check": "facts.py: bal65[-1] == GOAL, dep65[-1] == put_in[65], bal65 >= dep65 at every age"
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "fact": "With an assumed 3% yearly inflation, $1,000,000 in 40 years buys about what $306,557 (about $307K) buys today",
+   "source": "Old spec: INFL = 0.03 ('assumed yearly inflation, for the what will a million buy caveat'); real_value_65 = GOAL / (1 + INFL) ** (65 - START_AGE); asserts 306_000 < real_value_65 < 307_000 ('about three hundred seven thousand today'), 65 - START_AGE == 40 ('in forty years')",
+   "check": "facts.py INFL_TXT '3%' (sticker '+3%/YR'), REAL_TXT '$307K' (shown with ≈), REAL_FRAC 0.3066 (the jar level, to scale); 'AT 65' = 25 + 40 years"
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "fact": "The lesson: start early, and raise the monthly amount with every pay rise; early starters need the small monthly number",
+   "source": "Old spec scenes 10-11: 'Start early, and raise it with every pay rise.' / 'Early starters get the small magic number.'",
+   "check": "wording only (no figure)"
+  }
+ ],
+ "voice_notes": [
+  "Numbers are words in 'spoken', with 'and' so each is unambiguous ('three hundred and eighty-one'). Chatterbox (films/_kit/voice.json) voices each line; check audio/voice_check.json and respell in 'spoken' only if Whisper hears a word wrong ('text' keeps the real spelling for the captions).",
+  "Line 12 runs into line 1 when the Short loops: '... get the small magic number. A million dollars by sixty-five?'"
+ ]
+}

@@ -594,7 +594,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "106_save_for_million"
   },
   {
    "old_id": "046_bonds_friend",
