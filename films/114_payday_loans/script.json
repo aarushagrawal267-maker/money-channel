@@ -1,0 +1,172 @@
+{
+ "title": "Payday Loan APR: Why a $15 Fee Is 391%",
+ "takes": [
+  {
+   "take": "T01_fee",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A $15 payday fee can be a 391% APR.",
+     "spoken": "A fifteen dollar payday fee can be a three hundred ninety-one percent APR.",
+     "hero": "frame 0: the time-clock wall. A manila time card printed PAYDAY LOAN with the clock's red imprint FEE $15; under it the stencilled wall paint 391% (red) APR (cream), the CFPB quote line. $15 swells on 'fifteen', 391% on 'three', APR on 'APR'",
+     "typed": "PAYDAY LOAN · BORROWED · FEE $15 · DUE IN · 391% · APR · “AN ANNUAL PERCENTAGE RATE OF 391 PERCENT” · CFPB",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_typical",
+   "lines": [
+    {
+     "id": 2,
+     "text": "The CFPB says the typical fee is $15 per $100, for two weeks.",
+     "spoken": "The CFPB says the typical fee is fifteen dollars per hundred, for two weeks.",
+     "hero": "the same card (the whole of A stays in frame, the light on the card): Dymo CFPB MEDIAN LOAN on 'CFPB', $100 punched on 'hundred', 14 DAYS on 'two weeks', a clock ticking under it",
+     "typed": "CFPB MEDIAN LOAN · $100 · 14 DAYS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_year",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Over a year, that's 391%.",
+     "spoken": "Over a year, that's three hundred ninety-one percent.",
+     "hero": "down to ONE YEAR: 26 small cards of 15% punched in a fast run and a sliver (365 / 14 = 26.07), three empty dashed slots; 15% × 365 ÷ 14 = then ???% until 391% lands on 'three'",
+     "typed": "ONE YEAR · 365 DAYS · 15% EVERY 14 DAYS · 15% × 365 ÷ 14 = · 391% · 365 ÷ 14 = 26.07 TERMS × 15% = 391.07% · OUR MATH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_rolled",
+   "lines": [
+    {
+     "id": 4,
+     "text": "But four out of five get rolled over or renewed.",
+     "spoken": "But four out of five get rolled over or renewed.",
+     "hero": "? OUT OF ?: 4 lands on 'four', 5 on 'five'; five LOAN cards drop into steel pockets; a red Dymo ROLLED OVER across four of them on 'rolled'; the four flash red on 'renewed'; WITHIN 14 DAYS; the study line",
+     "typed": "4 OUT OF 5 · LOAN · ROLLED OVER · WITHIN 14 DAYS · CFPB DATA POINT · MAR 2014 · 12 MILLION LOANS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_new",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Each rollover means a new fee.",
+     "spoken": "Each rollover means a new fee.",
+     "hero": "across to the cream time clock: a card ROUND 2 drops into its throat; on 'new' the clock punches (jolt, flash) and + FEE is imprinted in red",
+     "typed": "ROUND 2 · + FEE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_example",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Say you borrow $400: that's $60 every two weeks.",
+     "spoken": "Say you borrow four hundred: that's sixty dollars every two weeks.",
+     "hero": "the example beside the clock: Dymo EXAMPLE, BORROW $400 on 'four', × 15%, = $60 on 'sixty', EVERY 2 WEEKS; then down to the rack: the LOAN card $400 (6.67 pockets tall, a red dashed line at its top) and the first $60 card dropping into the bottom pocket; the counter above the rack shows $60",
+     "typed": "EXAMPLE · BORROW · $400 · × 15% · = $60 · EVERY 2 WEEKS · THE LOAN · FEES PAID",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_seven",
+   "lines": [
+    {
+     "id": 7,
+     "text": "After seven rounds, $420 in fees.",
+     "spoken": "After seven rounds, four hundred twenty dollars in fees.",
+     "hero": "the rack fills one $60 card per beat (ROUND 2 ... ROUND 7), the counter swapping $120, $180 ... $360 in place; the 7th card rises past the loan's dashed line and $420 lands red on 'four hundred twenty'; 7 ROUNDS = 14 WEEKS",
+     "typed": "ROUND 1-7 · $60 · $120 … $420 · 7 ROUNDS = 14 WEEKS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_owe",
+   "lines": [
+    {
+     "id": 8,
+     "text": "And you still owe the $400.",
+     "spoken": "And you still owe the four hundred.",
+     "hero": "the LOAN card is stamped STILL OWED on 'owe'; its $400 swells on 'four hundred', the dashed line flashes",
+     "typed": "STILL OWED · $400",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_cfpb",
+   "lines": [
+    {
+     "id": 9,
+     "text": "CFPB data: one loan plus six renewals costs more in fees than the loan.",
+     "spoken": "CFPB data: one loan plus six renewals costs more in fees than the loan.",
+     "hero": "up to PER $100 BORROWED: a card 1 LOAN + 6 RENEWALS; LOAN $15 punched on 'one', RENEWAL 1-6 $15 on 'six renewals', 7 FEES $??? until $105 lands on 'more' and is ringed in red; BORROWED $100 swells on 'loan'",
+     "typed": "PER $100 BORROWED · 1 LOAN + 6 RENEWALS · RENEWAL 1-6 · $15 · 7 FEES $105 · BORROWED $100 · 7 × $15 = $105 > $100 · CFPB DATA POINT · MAR 2014",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_safer",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Instead, ask a credit union about a payday alternative loan.",
+     "spoken": "Instead, ask a credit union about a payday alternative loan.",
+     "hero": "up to the green Dymo CREDIT UNION (on 'credit') and the mint PALs card: PALs I UP TO $1,000 on 'alternative', PALs II UP TO $2,000 on 'loan'",
+     "typed": "CREDIT UNION · PALs · PALs I · UP TO $1,000 · PALs II · UP TO $2,000",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_norollover",
+   "lines": [
+    {
+     "id": 11,
+     "text": "A federal credit union can't roll one over.",
+     "spoken": "A federal credit union can't roll one over.",
+     "hero": "below the card: Dymo ROLLOVER over an empty steel pocket; FEDERAL CREDIT UNIONS · NCUA RULE 12 CFR 701.21(c)(7) on 'federal'; a green rubber stamp NO ROLLOVERS slams across the pocket on 'roll'",
+     "typed": "ROLLOVER · NO ROLLOVERS · FEDERAL CREDIT UNIONS · NCUA RULE 12 CFR 701.21(c)(7)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_sign",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Fees vary by state. Before you sign, turn the fee into an APR, because",
+     "spoken": "Fees vary by state. Before you sign, turn the fee into an APR, because",
+     "hero": "up to THE CHECK: a card printed APR = FEE PER $100 × 365 ÷ DAYS; red Dymo FEES DIFFER BY STATE on 'state'; 15% × 365 ÷ 14 punched on 'fee', = 391% on 'APR'; then a whip left onto the frame-0 key of A (the loop)",
+     "typed": "THE CHECK · APR = FEE PER $100 × 365 ÷ DAYS · FEES DIFFER BY STATE · 15% × 365 ÷ 14 · = 391%",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 069_payday_loans (owner order: no new research). Every fact, source and check below is copied from pipeline/specs/069_payday_loans.py; facts.py re-runs the old asserts and pins every on-screen string.",
+  "CFPB, 'Payday Loans and Deposit Advance Products' white paper (Apr 24, 2013) / 'Payday Loans: Highlights from CFPB Research': median storefront fee $15 per $100 borrowed, median term 14 days -> 'an annual percentage rate of 391 percent'. CFPB Ask CFPB 'What is an APR and why is it higher than the interest rate for my payday loan?' uses the same example ($15 per $100 for two weeks, '391 percent'). -> lines 1, 2, 3 ('typical' = the CFPB's median storefront loan).",
+  "Computed (old spec): APR = 15/100 x 365 / 14 = 3.9107 = 391.07%, round = 391 (old assert). On screen: 15% × 365 ÷ 14 = 391%. The year strip is 365 / 14 = 26.07 fourteen-day terms (26 whole terms and a sliver), each 15%: 15% x 26.07 = 391.07% (facts.py). -> line 3.",
+  "CFPB press release + Data Point 'Payday Lending' (Mar 25, 2014), 12 million loans in 30 states: 'Four out of five payday loans are rolled over or renewed within 14 days'. -> line 4 (4 IN 5, WITHIN 14 DAYS).",
+  "Same CFPB Data Point: 'consumers who take out an initial loan and six renewals will have paid more in fees than the original loan amount.' Check (old assert): 7 x $15 = $105 > $100. -> line 9.",
+  "Our example (old spec, labelled EXAMPLE on screen): borrow $400 at $15 per $100: $400 x 15% = $60 every two weeks; after 7 rounds (the first loan + 6 renewals = 14 weeks) the fees are 7 x $60 = $420 (old asserts fee == 60, cum_fees[-1] == 420, the 7th fee passes $400, 7 x 14 = 98 days), and the $400 is still owed. The running total on screen steps $60, $120, ... $420, one card at a time. -> lines 5-8.",
+  "NCUA rule 12 CFR 701.21(c)(7)(iii)-(iv): federal credit union 'payday alternative loans' (PALs I up to $1,000, PALs II up to $2,000); 'The federal credit union does not rollover any payday alternative loan.' -> lines 10-11.",
+  "Fees and rules vary by state (old spec description). The check in line 12 is the old spec's own APR formula (fee per $100 x 365 / days) applied to the CFPB's typical loan; no state figures are shown.",
+  "No shaming of borrowers and no lender or product endorsement: no lender is named or shown (the storefront photo is cropped to the generic PAYDAY LOANS window lettering), and credit unions are named as a kind of lender to ask, not a product to buy."
+ ]
+}

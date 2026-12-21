@@ -137,3 +137,5 @@
   included). Note: `tools/film_build.sh final` would drop its coin cues and score; rebuild steps are in its STATE.md.
   Next: 114 payday loans (old 069, Tue 29 Dec 06:30; agent started 21 Dec), then LEGO (Tue 18:30), side hustle tax
   (Tue 22:30), mortgage prepay / Starbucks / S&P top 10 (Wed 30 Dec), next long for Fri 1 Jan 23:30.
+- 114 payday loans (old 069; look "the time-clock wall", hammered steel, manila time cards, dot-matrix imprints)
+  uploaded https://youtu.be/GnvDsGCZKlQ, airs Tue 29 Dec 06:30 IST. Next: 115 LEGO (old 065, Tue 18:30).

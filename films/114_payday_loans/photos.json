@@ -1,0 +1,10 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [],
+ "illustrations": [
+  "Everything on screen is drawn in code for this film (make_board.py, scene.py): the hammertone steel wall, the manila and mint time cards with their printed labels and dot-matrix imprints, the steel card pockets, the time clock, the Dymo tape labels, the stencilled paint, the rubber stamps and the dashed line. None is a real document, loan agreement, receipt or a lender's card; no lender, logo or brand is shown.",
+  "The cards are illustrations, to scale only where stated: one card = one two-week round; in the example rack one pocket = one $60 fee and the $400 loan card is 400 / 60 = 6.67 pockets tall; the year is 365 / 14 = 26.07 cards of 15% (26 and a sliver).",
+  "Every figure on screen comes from facts.py (the old spec 069's sourced numbers and asserts): $15 per $100 for 14 days and 391% APR (CFPB), 15% x 365 / 14 = 391.07%, 4 out of 5 rolled over or renewed within 14 days and 1 loan + 6 renewals = 7 x $15 = $105 > $100 (CFPB Data Point, Mar 2014, 12 million loans), the $400 example ($60 a round, $420 after 7 rounds = 14 weeks), PALs I up to $1,000 and PALs II up to $2,000 with no rollovers (NCUA rule 12 CFR 701.21(c)(7))."
+ ]
+}
