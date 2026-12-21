@@ -1,0 +1,49 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Starbucks Card (an old design printed with a coffee menu), cropped to the card",
+   "kind": "photo",
+   "file": "P01_starbucks_card_coffee.jpg",
+   "asset": "starbucks_card_coffee",
+   "credit": "FaceMePLS",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/38891071@N00/6685690413",
+   "license_ok": true,
+   "crop": [
+    0.15,
+    0.33,
+    0.81,
+    0.96
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "A Starbucks Coffee store on a city street in Canada (Flickr: 'Starbucks Store Canada'), cropped to the storefront",
+   "kind": "photo",
+   "file": "P02_starbucks_store_street.jpg",
+   "asset": "starbucks_store_street",
+   "credit": "bargainmoose",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/31954284@N07/16709850328",
+   "license_ok": true,
+   "crop": [
+    0.3,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "recreations": [
+  "The 10-K page on the clip hanger (line 5) is a recreation drawn in code, not an image of the filing: a header STARBUCKS CORPORATION / FORM 10-K, grey rows standing for the rest of the note, and one sentence quoted word for word from Note 1 of Starbucks' fiscal 2026 Form 10-K: 'Amounts loaded onto stored value cards are initially recorded as deferred revenue and recognized as revenue upon redemption.' Labelled on screen: RECREATION · 10-K NOTE 1, FISCAL 2026."
+ ],
+ "illustrations": [
+  "Everything on screen except photos P01 and P02 is drawn in code for this film (make_board.py, scene.py): the oxblood beadboard cloakroom wall, the brass coat hooks, the printed claim tickets on twine, the two ticket rolls on brass brackets, the wooden clip hangers, the signwriter's lettering, the rubber stamp. No Starbucks logo, siren, green branding or cup is drawn; the two credited photos show a Starbucks Card and a Starbucks store.",
+  "To scale: the two strips of tickets at lines 3-4 are one length per dollar: out ($14,995.1M) = 0.991 of in ($15,130.7M). The grid of 20 hooks at line 9 is an illustration of tickets being claimed and a few left unclaimed (how many stay is not to scale) and is labelled ILLUSTRATION on screen.",
+  "Every figure on screen comes from facts.py (the old spec 060's 10-K constants and asserts): $1.7B held on Sept 27, 2026; 0% interest paid on it; $15.1B in and $15.0B out in fiscal 2026; $531M interest expense; $0 interest on card money; $222M breakage revenue = $198.2M company-operated + $24.0M licensed."
+ ]
+}

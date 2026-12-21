@@ -2615,5 +2615,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "118_starbucks_bank",
+    "video_id": "bptwGylj_NY",
+    "url": "https://youtu.be/bptwGylj_NY",
+    "title": "Is Starbucks a Bank? Its $1.7B Interest-Free Loan",
+    "uploaded_at": "2026-12-21T09:39:14Z",
+    "publish_at": "2026-12-30T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

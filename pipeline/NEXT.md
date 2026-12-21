@@ -151,3 +151,6 @@
   stencilled numbers) uploaded https://youtu.be/fBO4aAp6Pf4, airs Wed 30 Dec 06:30 IST. Rate kept at the old 7.28%
   (Freddie Mac, Nov 19, 2026), dated on screen ("late November" in the voice) per the owner's old-research-only
   order. Next: 118 Starbucks (old 060, Wed 18:30), then S&P top 10 (old 072, Wed 22:30).
+- 118 Starbucks bank (old 060; look "the theatre cloakroom", oxblood beadboard, brass hooks, claim tickets, Art-Deco
+  signwriting; no logo drawn) uploaded https://youtu.be/bptwGylj_NY, airs Wed 30 Dec 18:30 IST. Next: 119 S&P top 10
+  (old 072, Wed 22:30), then the long for Fri 1 Jan 23:30.

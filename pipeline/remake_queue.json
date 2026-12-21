@@ -748,7 +748,7 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "118_starbucks_bank"
   },
   {
@@ -844,7 +844,8 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "119_sp500_top10"
   },
   {
    "old_id": "057_ipl_money",

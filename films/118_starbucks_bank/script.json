@@ -1,0 +1,185 @@
+{
+ "title": "Is Starbucks a Bank? Its $1.7B Interest-Free Loan",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Is Starbucks a bank? It owes customers $1.7 billion in drinks.",
+     "spoken": "Is Starbucks a bank? It owes customers one point seven billion dollars in drinks.",
+     "hero": "frame 0: the oxblood back wall of a theatre cloakroom under one warm lamp. Painted STARBUCKS / A BANK?; a big buff claim ticket on a brass coat hook printed $1.7B, HELD FOR CUSTOMERS; a small salmon ticket INTEREST PAID ON IT: 0%; the $1.7B ticket swings on 'one point seven', OWED IN DRINKS · SEPT 27, 2026 on its stub",
+     "typed": "STARBUCKS · A BANK? · $1.7B · HELD FOR CUSTOMERS · OWED IN DRINKS · SEPT 27, 2026 · INTEREST PAID ON IT: 0%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_what",
+   "lines": [
+    {
+     "id": 2,
+     "text": "That's gift card and app balances, plus unused loyalty Stars.",
+     "spoken": "That's gift card and app balances, plus unused loyalty Stars.",
+     "hero": "down to B: a photo of a Starbucks card hangs from a wooden clip hanger on a hook; three claim tags swing onto hooks beside it on their words: GIFT CARDS, THE APP, UNUSED STARS; painted WHAT'S ON THE HOOKS",
+     "typed": "WHAT'S ON THE HOOKS · GIFT CARDS · THE APP · UNUSED STARS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_in",
+   "lines": [
+    {
+     "id": 3,
+     "text": "About $15 billion went in last year.",
+     "spoken": "About fifteen billion went in last year.",
+     "hero": "down to C: a roll of claim tickets on a brass bracket; on 'fifteen' a long strip unrolls down the wall: IN, $15.1B, LOADED OR EARNED AS STARS · FISCAL 2026",
+     "typed": "IN · $15.1B · LOADED OR EARNED AS STARS · FISCAL 2026",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T04_out",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Nearly all came back out.",
+     "spoken": "Nearly all came back out.",
+     "hero": "C: a second strip of torn claim stubs unrolls beside the first, to scale, almost as long: OUT, $15.0B, REDEEMED OR BREAKAGE",
+     "typed": "OUT · $15.0B · REDEEMED OR BREAKAGE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_deferred",
+   "lines": [
+    {
+     "id": 5,
+     "text": "It's deferred revenue: it becomes revenue when you spend it.",
+     "spoken": "It's deferred revenue: it becomes revenue when you spend it.",
+     "hero": "down to D: a page of the 10-K (recreation) on a clip hanger; its real sentence, highlighted on the words: recorded as deferred revenue / recognized as revenue upon redemption; tag RECREATION · 10-K NOTE 1",
+     "typed": "STARBUCKS 10-K, FISCAL 2026 · RECREATION",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_deal",
+   "lines": [
+    {
+     "id": 6,
+     "text": "You pay today. You get the latte later.",
+     "spoken": "You pay today. You get the latte later.",
+     "hero": "right to E: a big double claim ticket on a hook: top half YOUR MONEY · PAID TODAY, bottom half YOUR STUB · A LATTE, LATER; the stub tears off at the perforation on 'latte' and drops away, the top half stays on the hook",
+     "typed": "YOUR MONEY · PAID TODAY · YOUR STUB · A LATTE, LATER",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T07_debt",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Its debt cost Starbucks $531 million in interest.",
+     "spoken": "Its debt cost Starbucks five hundred thirty-one million in interest.",
+     "hero": "up to F: a red-inked ticket swings onto a hook: INTEREST ON ITS DEBT, $531M (??? until 'five hundred'), FISCAL 2026",
+     "typed": "INTEREST ON ITS DEBT · $531M · FISCAL 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_zero",
+   "lines": [
+    {
+     "id": 8,
+     "text": "But on your card money, it pays zero.",
+     "spoken": "But on your card money, it pays zero.",
+     "hero": "F: under it a second ticket: INTEREST ON YOUR CARD MONEY, $0 lands on 'zero' (brass)",
+     "typed": "INTEREST ON YOUR CARD MONEY · $0",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T09_breakage",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Some balances are never spent. That's called breakage.",
+     "spoken": "Some balances are never spent. That's called breakage.",
+     "hero": "up to G: a grid of numbered brass hooks, a claim ticket on each; the tickets are claimed one by one and leave until a few hang alone; BREAKAGE painted on 'breakage', an UNCLAIMED stamp on a ticket; note US CARDS: NO EXPIRATION DATE",
+     "typed": "NEVER CLAIMED · BREAKAGE · UNCLAIMED · US CARDS: NO EXPIRATION DATE · ILLUSTRATION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_222",
+   "lines": [
+    {
+     "id": 10,
+     "text": "That added $222 million in revenue last year.",
+     "spoken": "That added two hundred twenty-two million in revenue last year.",
+     "hero": "G: $222M lands on 'two hundred' on a big ticket; BREAKAGE REVENUE · FISCAL 2026; $198.2M COMPANY-OPERATED + $24.0M LICENSED",
+     "typed": "$222M · BREAKAGE REVENUE · FISCAL 2026 · $198.2M COMPANY-OPERATED + $24.0M LICENSED",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T11_verdict",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So, a bank? Not quite. It's prepaid money, held interest-free.",
+     "spoken": "So, a bank? Not quite. It's prepaid money, held interest-free.",
+     "hero": "pull back over the whole cloakroom wall, then up to H: a photo of a Starbucks store on a clip hanger; painted A BANK?; NOT QUITE stamped on a ticket on 'Not quite'; PREPAID · HELD AT 0% INTEREST",
+     "typed": "A BANK? · NOT QUITE · PREPAID · HELD AT 0% INTEREST",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T12_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: preloaded money earns no interest. Load only what you'll spend.",
+     "spoken": "The lesson: preloaded money earns no interest. Load only what you'll spend.",
+     "hero": "up to I: painted THE LESSON; a ticket YOUR BALANCE EARNS 0% / LOAD WHAT YOU'LL SPEND",
+     "typed": "THE LESSON · YOUR BALANCE EARNS 0% · LOAD WHAT YOU'LL SPEND",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_paid_first",
+   "lines": [
+    {
+     "id": 13,
+     "text": "And look for businesses that get paid before they deliver.",
+     "spoken": "And look for businesses that get paid before they deliver.",
+     "hero": "I: a second ticket PAID NOW, DELIVERS LATER = A BUSINESS TO STUDY; then a whip left onto the frame-0 key of the hook (the Short loops)",
+     "typed": "PAID NOW · DELIVERS LATER",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 060_starbucks_bank (owner order: no new research). The constants, their source comments and every assert are copied from pipeline/specs/060_starbucks_bank.py; facts.py re-runs them and pins every on-screen string.",
+  "Starbucks Corp. Form 10-K for fiscal 2026 (52 weeks ended Sept 27, 2026; filed Nov 12, 2026, SEC EDGAR accession 0000829224-26-000162), Note 11 Deferred Revenue, 'Changes in our deferred revenue balance related to our stored value cards and loyalty program' ($ millions): balance Sept 28, 2025 1,751.7; revenue deferred (card activations, card reloads and Stars earned) 15,130.7; revenue recognized (card and Stars redemptions and breakage) (14,995.1); other (8.9); divestiture of China retail (199.7); balance Sept 27, 2026 1,678.7. Roll-forward ties out (facts.py). -> line 1 '$1.7 billion' (1,678.7 rounds to 1.7), lines 3-4 '$15.1B in', '$15.0B out'.",
+  "10-K Note 1 (stored value cards): 'Amounts loaded onto stored value cards are initially recorded as deferred revenue and recognized as revenue upon redemption' -> line 5 (the page is a recreation quoting only these words); in the U.S. cards 'do not have an expiration date' -> on screen at line 9.",
+  "10-K Note 1: breakage revenue fiscal 2026 $198.2M (company-operated coffeehouse revenues) + $24.0M (licensed coffeehouse revenues) = $222.2M -> line 10 '$222 million'.",
+  "Consolidated statement of earnings / MD&A: interest expense fiscal 2026 $531.3M -> line 7 '$531 million'. Card and app balances earn the customer no interest (old spec: no interest is paid on them) -> line 8 'it pays zero', line 11 'held interest-free', line 12 'earns no interest'. The old description: Rewards members can earn bonus Stars when they reload a card, a small perk in return, but no interest (The Points Guy, Starbucks Rewards guide, Jul 31, 2026).",
+  "Fair framing (old spec + brief): Starbucks is not literally a bank; the balance is prepaid money it holds without paying interest, plus breakage. Line 1 asks the question; line 11 answers 'Not quite'.",
+  "The two ticket strips at lines 3-4 are to scale: out = 14,995.1 / 15,130.7 = 0.991 of in. The grid of cloakroom hooks at line 9 is an illustration (how many tickets stay unclaimed is not to scale) and says so on screen.",
+  "Voice: Chatterbox reads plain words; numbers are words in 'spoken'; captions show 'text'.",
+  "Line 2 was first voiced '... plus unused Rewards Stars.'; small.en and medium.en (beam 5) both heard 'reward stars' (the two s sounds merge), so it was reworded 'unused loyalty Stars' (the 10-K's 'stored value cards and loyalty program') and re-voiced alone (21 Dec)."
+ ]
+}

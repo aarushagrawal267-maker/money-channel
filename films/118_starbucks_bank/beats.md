@@ -1,0 +1,21 @@
+# Is Starbucks a Bank? Its $1.7B Interest-Free Loan: beat table
+
+13 lines, 0:42.5 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 4.0s | Is Starbucks a bank? It owes customers $1.7 billion in drinks. | frame 0: the oxblood back wall of a theatre cloakroom under one warm lamp. Painted STARBUCKS / A BANK?; a big buff claim ticket on a brass coat hook printed $1.7B, HELD FOR CUSTOMERS; a small salmon ticket INTEREST PAID ON IT: 0%; the $1.7B ticket swings on 'one point seven', OWED IN DRINKS · SEPT 27, 2026 on its stub | STARBUCKS · A BANK? · $1.7B · HELD FOR CUSTOMERS · OWED IN DRINKS · SEPT 27, 2026 · INTEREST PAID ON IT: 0% |
+| 2 | 0:04.6 | 3.8s | That's gift card and app balances, plus unused loyalty Stars. | down to B: a photo of a Starbucks card hangs from a wooden clip hanger on a hook; three claim tags swing onto hooks beside it on their words: GIFT CARDS, THE APP, UNUSED STARS; painted WHAT'S ON THE HOOKS | WHAT'S ON THE HOOKS · GIFT CARDS · THE APP · UNUSED STARS |
+| 3 | 0:08.7 | 2.2s | About $15 billion went in last year. | down to C: a roll of claim tickets on a brass bracket; on 'fifteen' a long strip unrolls down the wall: IN, $15.1B, LOADED OR EARNED AS STARS · FISCAL 2026 | IN · $15.1B · LOADED OR EARNED AS STARS · FISCAL 2026 |
+| 4 | 0:11.2 | 1.5s | Nearly all came back out. | C: a second strip of torn claim stubs unrolls beside the first, to scale, almost as long: OUT, $15.0B, REDEEMED OR BREAKAGE | OUT · $15.0B · REDEEMED OR BREAKAGE |
+| 5 | 0:13.1 | 2.8s | It's deferred revenue: it becomes revenue when you spend it. | down to D: a page of the 10-K (recreation) on a clip hanger; its real sentence, highlighted on the words: recorded as deferred revenue / recognized as revenue upon redemption; tag RECREATION · 10-K NOTE 1 | STARBUCKS 10-K, FISCAL 2026 · RECREATION |
+| 6 | 0:16.2 | 2.0s | You pay today. You get the latte later. | right to E: a big double claim ticket on a hook: top half YOUR MONEY · PAID TODAY, bottom half YOUR STUB · A LATTE, LATER; the stub tears off at the perforation on 'latte' and drops away, the top half stays on the hook | YOUR MONEY · PAID TODAY · YOUR STUB · A LATTE, LATER |
+| 7 | 0:18.7 | 2.8s | Its debt cost Starbucks $531 million in interest. | up to F: a red-inked ticket swings onto a hook: INTEREST ON ITS DEBT, $531M (??? until 'five hundred'), FISCAL 2026 | INTEREST ON ITS DEBT · $531M · FISCAL 2026 |
+| 8 | 0:21.8 | 2.1s | But on your card money, it pays zero. | F: under it a second ticket: INTEREST ON YOUR CARD MONEY, $0 lands on 'zero' (brass) | INTEREST ON YOUR CARD MONEY · $0 |
+| 9 | 0:24.3 | 2.4s | Some balances are never spent. That's called breakage. | up to G: a grid of numbered brass hooks, a claim ticket on each; the tickets are claimed one by one and leave until a few hang alone; BREAKAGE painted on 'breakage', an UNCLAIMED stamp on a ticket; note US CARDS: NO EXPIRATION DATE | NEVER CLAIMED · BREAKAGE · UNCLAIMED · US CARDS: NO EXPIRATION DATE · ILLUSTRATION |
+| 10 | 0:27.0 | 2.9s | That added $222 million in revenue last year. | G: $222M lands on 'two hundred' on a big ticket; BREAKAGE REVENUE · FISCAL 2026; $198.2M COMPANY-OPERATED + $24.0M LICENSED | $222M · BREAKAGE REVENUE · FISCAL 2026 · $198.2M COMPANY-OPERATED + $24.0M LICENSED |
+| 11 | 0:30.5 | 3.9s | So, a bank? Not quite. It's prepaid money, held interest-free. | pull back over the whole cloakroom wall, then up to H: a photo of a Starbucks store on a clip hanger; painted A BANK?; NOT QUITE stamped on a ticket on 'Not quite'; PREPAID · HELD AT 0% INTEREST | A BANK? · NOT QUITE · PREPAID · HELD AT 0% INTEREST |
+| 12 | 0:34.8 | 3.9s | The lesson: preloaded money earns no interest. Load only what you'll spend. | up to I: painted THE LESSON; a ticket YOUR BALANCE EARNS 0% / LOAD WHAT YOU'LL SPEND | THE LESSON · YOUR BALANCE EARNS 0% · LOAD WHAT YOU'LL SPEND |
+| 13 | 0:39.0 | 2.4s | And look for businesses that get paid before they deliver. | I: a second ticket PAID NOW, DELIVERS LATER = A BUSINESS TO STUDY; then a whip left onto the frame-0 key of the hook (the Short loops) | PAID NOW · DELIVERS LATER |
