@@ -139,3 +139,6 @@
   (Tue 22:30), mortgage prepay / Starbucks / S&P top 10 (Wed 30 Dec), next long for Fri 1 Jan 23:30.
 - 114 payday loans (old 069; look "the time-clock wall", hammered steel, manila time cards, dot-matrix imprints)
   uploaded https://youtu.be/GnvDsGCZKlQ, airs Tue 29 Dec 06:30 IST. Next: 115 LEGO (old 065, Tue 18:30).
+- 115 LEGO comeback (old 065; look "the workshop shadow board", brown pegboard with painted outlines, pine boards,
+  cash cabinet; no drawn bricks/studs/logo) uploaded https://youtu.be/bVs2bJwBkTc, airs Tue 29 Dec 18:30 IST. Note:
+  re-running `film_build.sh final` overwrites its hand-written credits.md. Next: 116 side hustle tax (old 074, Tue 22:30).

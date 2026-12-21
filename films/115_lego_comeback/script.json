@@ -1,0 +1,176 @@
+{
+ "title": "Why LEGO Almost Went Bankrupt (and How It Came Back)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2004, LEGO lost over $320 million.",
+     "spoken": "In two thousand four, LEGO lost over three hundred twenty million dollars.",
+     "hero": "frame 0: the workshop pegboard. Painted HOW DID LEGO COME BACK?; a red engraved plate 2004 · NET LOSS over the painted −$322M (red) and a green plate 2025 · NET PROFIT over +$2.5B (green); black plate DKK 1,931M ÷ 5.9891 = $322M · FED G.5A AVERAGE RATE. The 2004 plate swells on 'four', −$322M on 'three'",
+     "typed": "HOW DID LEGO COME BACK? · 2004 · NET LOSS · −$322M · 2025 · NET PROFIT · +$2.5B · DKK 1,931M ÷ 5.9891 = $322M · FED G.5A AVERAGE RATE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_sales",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Sales had fallen by a third in two years.",
+     "spoken": "Sales had fallen by a third in two years.",
+     "hero": "down to SALES (brushed on) and a plate LEGO GROUP REVENUE: three pine boards drop onto chrome brackets, cut to scale (2002 full, 2003 0.711, 2004 0.663), ink-stamped 2002 DKK 10.1B / 2003 DKK 7.2B / 2004 DKK 6.7B on 'Sales', 'fallen', 'third'; a cream dashed outline marks the missing third and −34% lands on 'third'; 2002 → 2004",
+     "typed": "SALES · LEGO GROUP REVENUE · 2002 DKK 10.1B · 2003 DKK 7.2B · 2004 DKK 6.7B · −34% · 2002 → 2004",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_cash",
+   "lines": [
+    {
+     "id": 3,
+     "text": "By 2003, it was virtually out of cash.",
+     "spoken": "By two thousand three, it was virtually out of cash.",
+     "hero": "down to BY 2003 (brushed on 'By') and a steel wall cabinet with an engraved plate CASH: the door swings open on 'virtually' onto a coin tray with two coins in it; red plate 2003 NET LOSS · DKK 935M; source plate KNOWLEDGE@WHARTON · JUL 2012",
+     "typed": "BY 2003 · CASH · 2003 NET LOSS · DKK 935M · KNOWLEDGE@WHARTON · JUL 2012",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_report",
+   "lines": [
+    {
+     "id": 4,
+     "text": "The company's own report: its most serious financial crisis to date.",
+     "spoken": "The company's own report: its most serious financial crisis to date.",
+     "hero": "down to a page of the 2004 annual report (recreation) on a bulldog clip: the one real sentence set in full, grey rows for the rest; the camera pushes in and the highlighter swipes 'its most serious financial crisis to date' on 'serious'; plate RECREATION · LEGO GROUP ANNUAL REPORT 2004",
+     "typed": "RECREATION · LEGO GROUP ANNUAL REPORT 2004",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_spread",
+   "lines": [
+    {
+     "id": 5,
+     "text": "It had spread into theme parks, video games and films.",
+     "spoken": "It had spread into theme parks, video games and films.",
+     "hero": "across to the SHADOW BOARD: three painted outlines on the pegboard; a LEGOLAND print drops onto its hook on 'theme', a generic game controller on 'video', a film reel on 'films'; a bungee cord shoots up to each from the brick print below; plates PARKS / GAMES / FILMS",
+     "typed": "PARKS · GAMES · FILMS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_less",
+   "lines": [
+    {
+     "id": 6,
+     "text": "The fix was doing less.",
+     "spoken": "The fix was doing less.",
+     "hero": "up a little: DO LESS is brushed on above the three on 'less'",
+     "typed": "DO LESS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_parks",
+   "lines": [
+    {
+     "id": 7,
+     "text": "It sold 70% of the LEGOLAND parks to Blackstone.",
+     "spoken": "It sold seventy percent of the LEGOLAND parks to Blackstone.",
+     "hero": "the LEGOLAND print lifts off its hook on 'percent' and leaves, its cord snaps back, the empty outline flashes; a red plate 70% SOLD is screwed over the outline; TO BLACKSTONE · FOR $460M lands under the row before 'Blackstone' and swells on it",
+     "typed": "70% · SOLD · TO BLACKSTONE · FOR $460M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_out",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Games and films were contracted out; about 1,000 jobs went.",
+     "spoken": "Games and films were contracted out; about a thousand jobs went.",
+     "hero": "the controller comes off on 'Games', the reel on 'films' (cords snap back, outlines flash); red plates OUT over both outlines on 'contracted'; GAMES + FILMS: CONTRACTED OUT; ≈1,000 JOBS CUT on 'thousand'",
+     "typed": "OUT · GAMES + FILMS: CONTRACTED OUT · ≈1,000 JOBS CUT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_core",
+   "lines": [
+    {
+     "id": 9,
+     "text": "And it went back to the classic brick.",
+     "spoken": "And it went back to the classic brick.",
+     "hero": "down to the brick print, alone and lit on the cleared board; green plate THE CORE on 'classic'; black plate ANNUAL REPORT 2004: “CLASSIC, CORE PRODUCTS”",
+     "typed": "THE CORE · ANNUAL REPORT 2004: “CLASSIC, CORE PRODUCTS”",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_profit",
+   "lines": [
+    {
+     "id": 10,
+     "text": "By 2005, under CEO Jørgen Vig Knudstorp, it was back in profit.",
+     "spoken": "By two thousand five, under CEO Yorgen Vig Knudstorp, it was back in profit.",
+     "hero": "up to 2005 (painted green on 'five'); plate CEO: JØRGEN VIG KNUDSTORP on 'CEO'; a painted chart to scale: the 2004 loss (red bar down, −DKK 1,931M) and the 2005 profit (green bar up on 'back', +DKK 505M on 'profit'); plates 2004 NET LOSS / 2005 NET PROFIT; source plate",
+     "typed": "2005 · CEO: JØRGEN VIG KNUDSTORP · 2004 NET LOSS · −DKK 1,931M · 2005 NET PROFIT · +DKK 505M · NBC NEWS / AP · FEB 15, 2006 · LEGO ANNUAL REPORT 2004",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_record",
+   "lines": [
+    {
+     "id": 11,
+     "text": "2025: a record profit, about $2.5 billion.",
+     "spoken": "Twenty twenty-five: a record profit, about two and a half billion dollars.",
+     "hero": "up to 2025: a print of a LEGO store on a clip; green plate RECORD on 'record'; +$?.?B until +$2.5B lands on 'two'; plates NET PROFIT DKK 16.7B · REVENUE DKK 83.5B and DKK 16,710M ÷ 6.6137 = $2.53B · LEGO GROUP, MAR 10, 2026",
+     "typed": "2025 · RECORD · +$2.5B · NET PROFIT DKK 16.7B · REVENUE DKK 83.5B · DKK 16,710M ÷ 6.6137 = $2.53B · LEGO GROUP, MAR 10, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: spread too thin? Go back to what customers pay for.",
+     "spoken": "The lesson: spread too thin? Go back to what customers pay for.",
+     "hero": "up to THE LESSON: TOO THIN? brushed on 'thin'; a print of a bin of LEGO bricks (what customers pay for); BACK TO THE CORE brushed on in green on 'customers'; then a whip left onto the frame-0 key of the hook (the Short loops)",
+     "typed": "THE LESSON · TOO THIN? · BACK TO THE CORE",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 065_lego_comeback (owner order: no new research). Every fact, source and check below is copied from pipeline/specs/065_lego_comeback.py; facts.py re-runs the old asserts and pins every on-screen string.",
+  "LEGO Group Annual Report 2004 (published 2005; copy filed with the UN Global Compact), financial highlights (mDKK): revenue 2002 10,116 -> 2003 7,196 -> 2004 6,704; net loss 2003 (935), 2004 (1,931). -> lines 1, 2, 3.",
+  "Computed (old spec): 1 - 6,704 / 10,116 = 33.7% -> 'by a third in two years' (old assert 0.32 < drop < 0.35); on screen −34% and boards to scale 1.000 / 0.711 / 0.663. -> line 2.",
+  "Federal Reserve G.5A annual average DKK per USD: 2004 = 5.9891 (release Jan 3, 2005); 2025 = 6.6137 (release Jan 5, 2026). 2004 loss DKK 1,931M / 5.9891 = $322.4M -> 'over three hundred twenty million dollars' (old assert 320-325M); on screen −$322M. -> line 1.",
+  "Knowledge@Wharton (July 18, 2012, 'Innovation Almost Bankrupted LEGO'): by 2003 LEGO was 'virtually out of cash'; it sold a 70% stake in the LEGOLAND parks to Blackstone for $460 million. -> lines 3, 7.",
+  "LEGO Group Annual Report 2004 text: 'In 2004 the LEGO Group had to take radical new steps to tackle its most serious financial crisis to date' (line 4: 'The company's own report: its most serious financial crisis to date.', recreation); 'decided to sell off the LEGOLAND Parks' (line 7); 'computer games and film production have been contracted out', electronic games 'transferred to licensed partners', workforce reduced by approximately 1,000 (line 8); 'efforts are again being concentrated on the Group's classic, core products - LEGO bricks' (line 9, recreation). The old spec's script said 'It had spread into theme parks, games and films' (line 5).",
+  "NBC News/AP (Feb 15, 2006): LEGO returned to profit in 2005 (net profit DKK 505 million) under CEO Jørgen Vig Knudstorp; parks sold to Blackstone. -> line 10. No claim that one person fixed it: the film gives the turnaround to the decisions the report names (sell the parks, contract out games and films, cut costs, back to the brick).",
+  "LEGO Group 2025 annual results (Mar 10, 2026): revenue DKK 83.5 billion (83,530 m), net profit DKK 16.7 billion (16,710 m), 'record results'. 16,710 / 6.6137 = $2.527B -> 'about two and a half billion dollars' (old assert 2.5-2.55B); on screen +$2.5B and the line DKK 16,710M ÷ 6.6137 = $2.53B. -> lines 1 (frame 0), 11.",
+  "Voice: Chatterbox reads plain words; numbers are words in 'spoken'. 'Jørgen Vig Knudstorp' is spoken 'Yorgen Vig Knudstorp'; captions show 'text' (the real spelling).",
+  "Lesson (old spec: 'in trouble, cut back to what customers love most'): spread too thin? go back to what customers pay for.",
+  "Line 4 was first voiced 'LEGO's own report: ...'; both small.en and medium.en heard an extra 'a' before 'LEGO's', so the line was reworded to 'The company's own report: ...' and re-voiced (21 Dec).",
+  "Line 10 chart: bars to scale, one scale for both: 2004 net loss DKK 1,931M (annual report 2004) down, 2005 net profit DKK 505M (AP, Feb 15, 2006) up; 1,100 world px = DKK 1,931M.",
+  "Line 10 name test (21 Dec): three spellings voiced with the same seed (Knoods-torp, Knoodstorp, Knudstorp); 'Yorgen Vig Knudstorp' was heard closest (small.en: 'Jorgen Vig Knudstorp'; medium.en: 'Jorgen Vig Nudestorp'), the first take's 'Knood-storp' was heard 'Vicnud Storp' / 'Nuge Dorp'. The Knudstorp take (same script, same seed as tools/chatterbox_film.py would make) replaced T10."
+ ]
+}

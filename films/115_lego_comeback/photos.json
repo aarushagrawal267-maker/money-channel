@@ -1,0 +1,92 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A bin of LEGO bricks at a yard sale (cropped to a band of bricks)",
+   "kind": "photo",
+   "file": "P01_lego_bricks_bin.jpg",
+   "asset": "lego_bricks_bin",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/12722868335",
+   "license_ok": true,
+   "crop": [
+    0.02,
+    0.3,
+    0.95,
+    0.7
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "LEGOLAND Billund: the Nyhavn model in Miniland (cropped)",
+   "kind": "photo",
+   "file": "P02_legoland_billund_miniland.jpg",
+   "asset": "legoland_billund_miniland",
+   "credit": "fdecomite",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/21649179@N00/2707167529",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    0.86,
+    0.8
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Classic LEGO bricks (cropped to the bricks)",
+   "kind": "photo",
+   "file": "P03_lego_classic_bricks.jpg",
+   "asset": "lego_classic_bricks",
+   "credit": "oskay",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/17425845@N00/265899811",
+   "license_ok": true,
+   "crop": [
+    0.12,
+    0.05,
+    0.92,
+    0.9
+   ]
+  },
+  {
+   "id": "P04",
+   "what": "A LEGO Store in a shopping mall (cropped to the shopfront)",
+   "kind": "photo",
+   "file": "P04_lego_store_mall.jpg",
+   "asset": "lego_store_mall",
+   "credit": "Random Retail",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/67408512@N03/10986214826",
+   "license_ok": true,
+   "crop": [
+    0.1,
+    0.0,
+    0.9,
+    0.92
+   ]
+  }
+ ],
+ "recreations": [
+  {
+   "what": "a page of the LEGO Group Annual Report 2004 typeset for this film (labelled on screen RECREATION · LEGO GROUP ANNUAL REPORT 2004): header 'THE LEGO GROUP · Annual Report 2004', grey bars for the text around one real sentence, which is set in full; the highlighter marks 'its most serious financial crisis to date'",
+   "quote": "In 2004 the LEGO Group had to take radical new steps to tackle its most serious financial crisis to date"
+  },
+  {
+   "what": "an engraved plate quoting three words of the same report (ANNUAL REPORT 2004: “CLASSIC, CORE PRODUCTS”), from its sentence 'efforts are again being concentrated on the Group's classic, core products - LEGO bricks'",
+   "quote": "classic, core products"
+  }
+ ],
+ "illustrations": [
+  "Everything else on screen is drawn in code for this film (make_board.py, scene.py): the pegboard and its painted shadow-board outlines, the signwriter's paint, the engraved plates, the chrome hooks, bulldog clips and shelf brackets, the pine boards and their ink stamps, the steel cash cabinet and its two coins, a generic game controller and a film reel (no maker's design), the bungee cords and the painted bar chart. None is a real LEGO document, product, logo or artwork; no LEGO brick, stud or minifigure is drawn.",
+  "Drawn to scale where stated: the three pine boards are LEGO Group revenue 2002 / 2003 / 2004 (DKK 10,116M / 7,196M / 6,704M = 1.000 / 0.711 / 0.663 of the longest); the line-10 bars are the 2004 net loss (DKK 1,931M) and the 2005 net profit (DKK 505M) on one scale. The cash cabinet is an illustration of 'virtually out of cash' (Knowledge@Wharton), not a record of LEGO's cash.",
+  "Every figure on screen comes from facts.py (the old spec 065's sourced numbers and asserts): LEGO Group Annual Report 2004, Federal Reserve G.5A average rates (5.9891 DKK/$ for 2004, 6.6137 for 2025), Knowledge@Wharton (Jul 18, 2012), NBC News/AP (Feb 15, 2006), LEGO Group 2025 annual results (Mar 10, 2026)."
+ ]
+}

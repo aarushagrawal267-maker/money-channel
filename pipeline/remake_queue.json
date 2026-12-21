@@ -774,7 +774,7 @@
    "pillar": "case_study",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "115_lego_comeback"
   },
   {
@@ -868,7 +868,8 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "116_side_hustle_tax"
   },
   {
    "old_id": "066_toys_r_us",
