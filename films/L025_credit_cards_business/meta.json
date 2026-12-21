@@ -1,0 +1,120 @@
+{
+ "id": "L025_credit_cards_business",
+ "format": "long",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 9.857,
+ "remake_of": "L004_credit_cards_business",
+ "title": "How Credit Card Companies Really Make Money",
+ "description": "How do credit card companies really make money? US cardholders were charged $160 billion in interest in 2024, plus $31.3 billion in fees. Follow one $100 tap through the five parties on every card payment: the swipe (interchange) fee a store pays, what the Visa network keeps, the interest engine, late fees, who really pays for credit card rewards, and why a big card bank keeps about 12 cents of each revenue dollar while Visa keeps about 51.\n\nDates: CFPB figures are 2024 data (report of Dec 30, 2025). Card balances ($1.29 trillion) are for Q3 2026 (New York Fed, Nov 10, 2026). The 22.36% card rate is the Federal Reserve's preliminary Q3 2026 average for accounts charged interest (G.19, Nov 6, 2026). Swipe fees are Visa's published US rates effective Oct 24, 2026. Visa figures are for fiscal 2026 (year to Sept 30, 2026); Capital One figures are for its card business in 2024.\n\nAssumptions: the $100 purchase, the $5,000 balance kept for a year at 22.36% (no compounding) and the 2% cash-back card ($1,000 a month, paid in full) are examples, not specific products. Swipe fees are Visa's published default rates for card-present retail purchases; large merchants can negotiate lower, and stores also pay network and processor fees not shown. The circuit board, cards, chips and statements are drawings made for this video (no real logos or card designs); the Visa 10-K excerpt is a typeset recreation quoting only its real words. Not affiliated with Visa, Mastercard, Capital One, Costco or any bank; nothing here recommends a card or a bank.\n\nSources:\n- New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/microeconomics/hhdc\n- Federal Reserve G.19 Consumer Credit (Nov 6, 2026): https://www.federalreserve.gov/releases/g19/current/\n- CFPB, The Consumer Credit Card Market (Dec 30, 2025; 2024 data): https://www.consumerfinance.gov/data-research/research-reports/the-consumer-credit-card-market-2025/\n- Visa USA Interchange Reimbursement Fees (effective Oct 24, 2026): https://usa.visa.com/support/small-business/regulations-fees.html\n- Visa fiscal 2026 Form 10-K (Nov 5, 2026) and Q4 FY2026 results (Oct 27, 2026): https://investor.visa.com\n- Capital One 2025 Form 10-K (Feb 19, 2026; 2024 figures): https://investor.capitalone.com\n- Agarwal, Presbitero, Silva & Wix, \"Who Pays For Your Rewards?\", Federal Reserve FEDS 2023-007: https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm\n- Schuh, Shy & Stavins, \"Who Gains and Who Loses from Credit Card Payments?\", Boston Fed (2010)\n- Credit CARD Act of 2009 / Regulation Z, 12 CFR 1026.5(b)(2)(ii) (the 21-day rule)\n- Costco FY2026 results (net income $9.2B on $303.2B revenue)\n\nFor education only. Not financial advice.\n\n#creditcards #personalfinance #businessbreakdown #creditcarddebt #moneytips",
+ "tags": [
+  "how credit card companies make money",
+  "credit card business model",
+  "interchange fees",
+  "swipe fees",
+  "credit card interest",
+  "credit card rewards",
+  "who pays for credit card rewards",
+  "visa business model",
+  "credit card late fees",
+  "credit card debt",
+  "business breakdown",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo ganan dinero realmente las tarjetas de crédito",
+   "summary": "Los estadounidenses deben 1,29 billones de dólares en tarjetas de crédito, y en 2024 los bancos cobraron 160.000 millones en intereses y 31.300 millones en comisiones. Seguimos el dinero: comisiones por pago, intereses, cargos y quién paga de verdad las recompensas."
+  },
+  "pt": {
+   "title": "Como as empresas de cartão de crédito realmente lucram",
+   "summary": "Os americanos devem US$ 1,29 trilhão no cartão de crédito, e em 2024 os bancos cobraram US$ 160 bilhões em juros e US$ 31,3 bilhões em tarifas. Seguimos o dinheiro: taxas de transação, juros, tarifas e quem realmente paga pelas recompensas."
+  },
+  "hi": {
+   "title": "क्रेडिट कार्ड कंपनियाँ असल में पैसे कैसे कमाती हैं",
+   "summary": "अमेरिकियों पर क्रेडिट कार्ड का 1.29 ट्रिलियन डॉलर बकाया है, और 2024 में बैंकों ने 160 अरब डॉलर ब्याज और 31.3 अरब डॉलर फ़ीस वसूली। स्वाइप फ़ीस, ब्याज, लेट फ़ीस और रिवॉर्ड्स का असली खर्च कौन उठाता है, यह आसान भाषा में समझिए।"
+  },
+  "id": {
+   "title": "Cara Perusahaan Kartu Kredit Benar-benar Untung",
+   "summary": "Warga AS berutang US$1,29 triliun di kartu kredit, dan pada 2024 bank menagih US$160 miliar bunga plus US$31,3 miliar biaya. Kita telusuri uangnya: biaya gesek, bunga, denda, dan siapa yang sebenarnya membayar hadiah kartu."
+  },
+  "de": {
+   "title": "Wie Kreditkartenfirmen wirklich Geld verdienen",
+   "summary": "Amerikaner schulden 1,29 Billionen Dollar auf Kreditkarten, und 2024 berechneten Banken 160 Milliarden Dollar Zinsen plus 31,3 Milliarden Gebühren. Wir folgen dem Geld: Händlergebühren, Zinsen, Gebühren und wer Prämien wirklich bezahlt."
+  },
+  "fr": {
+   "title": "Comment les cartes de crédit gagnent vraiment de l'argent",
+   "summary": "Les Américains doivent 1 290 milliards de dollars sur leurs cartes de crédit, et en 2024 les banques ont facturé 160 milliards d'intérêts et 31,3 milliards de frais. Suivons l'argent : commissions, intérêts, frais et qui paie vraiment les récompenses."
+  }
+ },
+ "sources": [
+  "New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/microeconomics/hhdc",
+  "Federal Reserve G.19 Consumer Credit (Nov 6, 2026): https://www.federalreserve.gov/releases/g19/current/",
+  "CFPB, The Consumer Credit Card Market (Dec 30, 2025; 2024 data): https://www.consumerfinance.gov/data-research/research-reports/the-consumer-credit-card-market-2025/",
+  "Visa USA Interchange Reimbursement Fees (effective Oct 24, 2026): https://usa.visa.com/support/small-business/regulations-fees.html",
+  "Visa fiscal 2026 Form 10-K (Nov 5, 2026) and Q4 FY2026 results (Oct 27, 2026): https://investor.visa.com",
+  "Capital One 2025 Form 10-K (Feb 19, 2026; 2024 figures): https://investor.capitalone.com",
+  "Agarwal, Presbitero, Silva & Wix, \"Who Pays For Your Rewards?\", Federal Reserve FEDS 2023-007: https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm",
+  "Schuh, Shy & Stavins, \"Who Gains and Who Loses from Credit Card Payments?\", Boston Fed (2010)",
+  "Credit CARD Act of 2009 / Regulation Z, 12 CFR 1026.5(b)(2)(ii) (the 21-day rule)",
+  "Costco FY2026 results (net income $9.2B on $303.2B revenue)"
+ ],
+ "disclaimer": "Figures: NY Fed, Federal Reserve, CFPB, Visa & Capital One filings · education, not financial advice",
+ "thumbnail": {
+  "big": "$160B",
+  "line": "Interest in one year",
+  "tag": "WHO REALLY PAYS?",
+  "color": "gold",
+  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py); this block is the old spec's text (its photo, real card logos, is dropped)"
+ },
+ "chapters": [
+  {
+   "title": "Who really pays?",
+   "line": 1
+  },
+  {
+   "title": "Five parties on every tap",
+   "line": 6
+  },
+  {
+   "title": "Network vs your bank",
+   "line": 11
+  },
+  {
+   "title": "The swipe fee (interchange)",
+   "line": 21
+  },
+  {
+   "title": "How Visa makes money",
+   "line": 38
+  },
+  {
+   "title": "The interest engine",
+   "line": 51
+  },
+  {
+   "title": "Late fees: who pays them",
+   "line": 65
+  },
+  {
+   "title": "Who pays for your rewards",
+   "line": 73
+  },
+  {
+   "title": "What a card bank keeps",
+   "line": 91
+  },
+  {
+   "title": "How to come out ahead",
+   "line": 99
+  }
+ ],
+ "end_screen": {
+  "start": 405.678,
+  "end": 421.678,
+  "after_line": 107,
+  "note": "the last 16.0 s: line 107 ends at 402.878; its 3.2 s gap_after is the finale's turn onto U6 and the lift-off to the whole board (placeholder in scene.py; stage 4 writes chapters/finale.py); from the end screen's start the board sits about 6-55 % across and nothing enters the right 40 % (plain bench mat); lines 108-109 are spoken over it"
+ },
+ "thumb_t": 0.25
+}

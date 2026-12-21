@@ -1,0 +1,123 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A hand taps a credit card on a handheld payment terminal (an illustrative photo; the card shows no brand)",
+   "kind": "photo",
+   "file": "P01_credit_card_tap_terminal_hand.jpg",
+   "asset": "credit_card_tap_terminal_hand",
+   "credit": "rawpixel.com (photographer not named)",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A card payment terminal on a store counter (the merchant's side of a payment)",
+   "kind": "photo",
+   "file": "P02_card_payment_terminal.jpg",
+   "asset": "card_payment_terminal",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/26777683142",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Visa's headquarters building, San Francisco (a photo; Visa is named only as the source of its own 10-K)",
+   "kind": "photo",
+   "file": "P03_visa_hq_san_francisco.jpg",
+   "asset": "visa_hq_san_francisco",
+   "credit": "sarahstierch",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/7633518@N08/54770264291",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "The Federal Reserve Board's Eccles Building, Washington DC (G.19 consumer credit)",
+   "kind": "photo",
+   "file": "P04_federal_reserve_building.jpg",
+   "asset": "federal_reserve_building",
+   "credit": "Ken_Mayer",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/14529688@N08/3637802339",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "The cornerstone of the Federal Reserve Bank of New York (Household Debt and Credit Report)",
+   "kind": "photo",
+   "file": "P05_ny_fed_cornerstone.jpg",
+   "asset": "ny_fed_cornerstone",
+   "credit": "epicharmus",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8256808@N02/2397332061",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "A Costco warehouse sign (Costco's FY2026 margin, for comparison)",
+   "kind": "photo",
+   "file": "P06_costco_storefront_sign.jpg",
+   "asset": "costco_storefront_sign",
+   "credit": "ccPixs.com",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/86530412@N02/8408775087",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "A supermarket aisle with price signs (a grocery run)",
+   "kind": "photo",
+   "file": "P07_grocery_aisle_prices.jpg",
+   "asset": "grocery_aisle_prices",
+   "credit": "rutlo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/26809429@N02/3978605823",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "A planner page with bill due dates (the statement and its due date)",
+   "kind": "photo",
+   "file": "P08_bill_due_dates_planner.jpg",
+   "asset": "bill_due_dates_planner",
+   "credit": "trenttsd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/84335369@N00/7048273247",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE PAYMENT CIRCUIT: the whole board (solder mask, traces, vias, small parts, silkscreen, the bus, the zones, the U chips and J section headers) is drawn in code for this video; it is not a real circuit board",
+   "where": "every frame"
+  },
+  {
+   "id": "R0b",
+   "what": "The unit: ONE GOLD PAD = $1 BILLION (drawn pads; hollow pads = money that went elsewhere)",
+   "where": "ch1 A and later chapters"
+  },
+  {
+   "id": "R0c",
+   "what": "Generic payment cards (no brand, no number, no real card design), party chips (YOU, YOUR BANK, NETWORK, STORE, STORE'S BANK), statement slips (illustrations, not real statements), LEDs, tick marks",
+   "where": "ch1 B-F and later chapters"
+  },
+  {
+   "id": "R1",
+   "what": "Typeset excerpt of Visa's fiscal 2026 Form 10-K (filed Nov 5, 2026), quoting only its real words as the old spec records them: 'Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders...'; labelled TYPESET EXCERPT OF ITS OWN WORDS on screen",
+   "where": "ch1 E"
+  }
+ ]
+}

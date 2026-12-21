@@ -1,0 +1,860 @@
+{
+ "title": "How Credit Card Companies Really Make Money",
+ "takes": [
+  {
+   "take": "T01_one_tap",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2024, US cardholders were charged $160 billion in interest.",
+     "spoken": "In twenty twenty-four, US cardholders were charged one hundred and sixty billion dollars in interest.",
+     "hero": "FRAME 0 (ch1 A): WHO REALLY / PAYS? (PAYS? signal blue), a pad + ONE PAD = $1 BILLION, the CFPB source (left); $160B (blue) INTEREST / CHARGED · 2024 over 160 gold pads (20 x 8); 31.3 dashed pad slots and +$??.?B FEES · 2024 under them; all on screen at t = 0",
+     "typed": "WHO REALLY PAYS? · ONE PAD = $1 BILLION · $160B · INTEREST · CHARGED · 2024 · CFPB, THE CONSUMER CREDIT CARD MARKET · DEC 30, 2025 · 2024 DATA",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "Plus $31 billion in fees.",
+     "spoken": "Plus thirty-one billion dollars in fees.",
+     "hero": "ch1 A: on 'thirty-one' the 31.3 slots fill gold (a sweep) and +$31.3B lands",
+     "typed": "+$31.3B · FEES · 2024",
+     "gap_after": 0.7
+    },
+    {
+     "id": 3,
+     "text": "Yet on most cards, pay the full balance on time, and you pay no interest on purchases.",
+     "spoken": "Yet on most cards, pay the full balance on time, and you pay no interest on purchases.",
+     "hero": "ch1 B: a generic card and its statement slip (an illustration, laid out on arrival): PAID IN FULL stamped on 'full', DUE DATE · PAID ON TIME on 'on time', PURCHASE INTEREST $0.00 (blue) on 'no interest'",
+     "typed": "STATEMENT · DUE DATE · PAID ON TIME · PURCHASE INTEREST · $0.00 · PAID IN FULL · A GENERIC CARD AND STATEMENT · AN ILLUSTRATION · MOST CARDS · PURCHASES ONLY · BY THE DUE DATE"
+    },
+    {
+     "id": 4,
+     "text": "Many even pay you back in rewards.",
+     "spoken": "Many even pay you back in rewards.",
+     "hero": "ch1 B: on 'back' gold pads run from the slip into the card; + REWARDS (blue) on 'rewards'",
+     "typed": "+ REWARDS"
+    },
+    {
+     "id": 5,
+     "text": "So who really pays for all of it? Follow a single tap.",
+     "spoken": "So who really pays for all of it? Follow a single tap.",
+     "hero": "ch1 B: a blue ? on 'who'; on 'tap' the card's chip pings (the signal leaves; the bus carries it down to C)",
+     "typed": "?",
+     "gap_after": 0.9
+    },
+    {
+     "id": 6,
+     "text": "You buy something for $100, and tap your card.",
+     "spoken": "You buy something for a hundred dollars, and tap your card.",
+     "hero": "ch1 C: P01 (a card tap at a terminal), $100 lands on 'hundred'; the five party chips already laid out dark",
+     "typed": "$100 · AN EXAMPLE PURCHASE · PHOTO: A CARD TAP AT A TERMINAL · WHO TOUCHES IT"
+    },
+    {
+     "id": 7,
+     "text": "Every card payment involves five parties.",
+     "spoken": "Every card payment involves five parties.",
+     "hero": "ch1 C: 5 (blue) on 'five' over the four-party loop of dark chips",
+     "typed": "5"
+    },
+    {
+     "id": 8,
+     "text": "You. Your bank, which gave you the card.",
+     "spoken": "You. Your bank, which gave you the card.",
+     "hero": "ch1 C: YOU (CARDHOLDER) lights on 'You', YOUR BANK (THE ISSUER) on 'Your bank'; their trace draws on 'gave'",
+     "typed": "YOU · CARDHOLDER · YOUR BANK · THE ISSUER"
+    },
+    {
+     "id": 9,
+     "text": "The network, like Visa or Mastercard.",
+     "spoken": "The network, like Visa or Mastercard.",
+     "hero": "ch1 C: NETWORK (E.G. VISA, MASTERCARD) lights; its trace to YOUR BANK draws",
+     "typed": "NETWORK · E.G. VISA, MASTERCARD"
+    },
+    {
+     "id": 10,
+     "text": "The store. And the store's bank, which handles its card payments.",
+     "spoken": "The store. And the store's bank, which handles its card payments.",
+     "hero": "ch1 C: STORE (THE MERCHANT) and STORE'S BANK (THE ACQUIRER) light; the purchase trace YOU-STORE and the rest of the loop draw on",
+     "typed": "STORE · THE MERCHANT · STORE'S BANK · THE ACQUIRER",
+     "gap_after": 0.55
+    },
+    {
+     "id": 11,
+     "text": "The two that people mix up are the network and your bank.",
+     "spoken": "The two that people mix up are the network and your bank.",
+     "hero": "ch1 D: two big chips NETWORK and YOUR BANK light on their words, ≠ (blue) on 'mix'; the lower half laid out dark",
+     "typed": "NETWORK · YOUR BANK · ≠"
+    },
+    {
+     "id": 12,
+     "text": "The network runs the rails that move the payment.",
+     "spoken": "The network runs the rails that move the payment.",
+     "hero": "ch1 D: THE RAILS: five traces under the network chip light blue on 'rails', pulses run on 'move'",
+     "typed": "THE RAILS · BETWEEN THE BANKS"
+    },
+    {
+     "id": 13,
+     "text": "Your bank lends you the money, and sends you the bill.",
+     "spoken": "Your bank lends you the money, and sends you the bill.",
+     "hero": "ch1 D: THE LOAN: gold pads run from the bank to a card on 'lends'; THE BILL: the statement slip pings on 'bill'",
+     "typed": "THE LOAN · THE BILL",
+     "gap_after": 0.55
+    },
+    {
+     "id": 14,
+     "text": "Visa says it plainly in its annual report.",
+     "spoken": "Visa says it plainly in its annual report.",
+     "hero": "ch1 E: P03 (Visa headquarters, a photo) and the typeset excerpt of Visa's FY2026 10-K (a recreation quoting its real words); the bank row laid out dark",
+     "typed": "PHOTO: VISA HEADQUARTERS, SAN FRANCISCO · VISA FORM 10-K · FISCAL 2026 · FILED NOV 5, 2026 · TYPESET EXCERPT OF ITS OWN WORDS"
+    },
+    {
+     "id": 15,
+     "text": "It does not issue cards, extend credit, or set the rates and fees you pay.",
+     "spoken": "It does not issue cards, extend credit, or set the rates and fees you pay.",
+     "hero": "ch1 E: 'We do not issue cards, extend credit or set rates and fees' marked blue from 'issue'",
+     "typed": "(the 10-K's own words)"
+    },
+    {
+     "id": 16,
+     "text": "That's your bank's job.",
+     "spoken": "That's your bank's job.",
+     "hero": "ch1 E: the YOUR BANK chip lights on 'bank's'; CARDS, CREDIT, RATES, FEES ticked one by one",
+     "typed": "YOUR BANK · CARDS · CREDIT · RATES · FEES",
+     "gap_after": 0.75
+    },
+    {
+     "id": 17,
+     "text": "When you tap, the store's bank sends the request through the network to your bank.",
+     "spoken": "When you tap, the store's bank sends the request through the network to your bank.",
+     "hero": "ch1 F: the loop fills the zone (all lit); a blue bead runs YOU -> STORE (on 'tap') -> STORE'S BANK -> NETWORK -> YOUR BANK, each trace turning blue; 1 · REQUEST on 'request'",
+     "typed": "1 · REQUEST"
+    },
+    {
+     "id": 18,
+     "text": "Your bank approves it, in moments.",
+     "spoken": "Your bank approves it, in moments.",
+     "hero": "ch1 F: an LED and 2 · APPROVED (blue) on 'approves'; the bank pings",
+     "typed": "2 · APPROVED"
+    },
+    {
+     "id": 19,
+     "text": "Then the money flows back the other way, minus a few small cuts.",
+     "spoken": "Then the money flows back the other way, minus a few small cuts.",
+     "hero": "ch1 F: 3 · THE $100 COMES BACK on 'money' while gold pads run back YOUR BANK -> NETWORK -> STORE'S BANK -> STORE; three − ? cuts pop under the bottom chips on 'cuts' (no sizes)",
+     "typed": "3 · THE $100 COMES BACK · − ?"
+    },
+    {
+     "id": 20,
+     "text": "The biggest cut is one you never see.",
+     "spoken": "The biggest cut is one you never see.",
+     "hero": "ch1 F: on 'biggest' the cut your bank keeps is ringed blue, the other two sink; the arrow out down the bus on 'never'",
+     "typed": "?",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T02_the_swipe_fee",
+   "lines": [
+    {
+     "id": 21,
+     "text": "That's the interchange fee, also called the swipe fee.",
+     "spoken": "That's the interchange fee, also called the swipe fee.",
+     "hero": "ch2 A (plan): INTERCHANGE · THE SWIPE FEE",
+     "typed": "INTERCHANGE"
+    },
+    {
+     "id": 22,
+     "text": "The store pays it, and it goes to the bank that issued your card.",
+     "spoken": "The store pays it, and it goes to the bank that issued your card.",
+     "hero": "ch2 A: chips STORE -> STORE'S BANK -> NETWORK -> YOUR BANK, the fee's path lit; the 10-K's 'Generally, IRFs are paid by acquirers to issuers.' as a typeset excerpt",
+     "typed": "(the 10-K's own words)"
+    },
+    {
+     "id": 23,
+     "text": "On a $100 purchase with a premium rewards card, Visa's published rate works out to $2.20.",
+     "spoken": "On a one hundred dollar purchase with a premium rewards card, Visa's published rate works out to two dollars and twenty cents.",
+     "hero": "ch2 B: P02 (a terminal); the $100 as a gold bar, $2.20 cut off in blue on 'two dollars'; PREMIUM REWARDS · VISA · RATES EFFECTIVE OCT 24, 2026",
+     "typed": "$100 · $2.20 · RATES EFFECTIVE OCT 24, 2026"
+    },
+    {
+     "id": 24,
+     "text": "That's 2.1% of the sale, plus 10 cents.",
+     "spoken": "That's two point one percent of the sale, plus ten cents.",
+     "hero": "ch2 B: 2.10% + 10¢",
+     "typed": "2.10% + 10¢",
+     "gap_after": 0.55
+    },
+    {
+     "id": 25,
+     "text": "And the fancier the card, the bigger the fee.",
+     "spoken": "And the fancier the card, the bigger the fee.",
+     "hero": "ch2 C: four generic cards, plain -> top tier",
+     "typed": "BASIC · REWARDS · PREMIUM · TOP TIER"
+    },
+    {
+     "id": 26,
+     "text": "A basic card costs the store $1.61. A top-tier card, $2.40.",
+     "spoken": "A basic card costs the store a dollar sixty-one. A top-tier card, two dollars forty.",
+     "hero": "ch2 C: their fees on one scale: $1.61 / $1.75 / $2.20 / $2.40 (each on its word)",
+     "typed": "$1.61 · $1.75 · $2.20 · $2.40"
+    },
+    {
+     "id": 27,
+     "text": "Where you shop matters too.",
+     "spoken": "Where you shop matters too.",
+     "hero": "ch2 D: four kinds of store (P07 the grocery aisle)",
+     "typed": "SUPERMARKET · RETAIL · TRAVEL · RESTAURANT"
+    },
+    {
+     "id": 28,
+     "text": "On that premium card, a $100 grocery run can cost the store $1.70. A restaurant meal, $2.60.",
+     "spoken": "On that premium card, a hundred dollar grocery run can cost the store a dollar seventy. A restaurant meal, two sixty.",
+     "hero": "ch2 D: premium card by store: $1.70 / $2.20 / $2.50 / $2.60",
+     "typed": "$1.70 · $2.20 · $2.50 · $2.60",
+     "gap_after": 0.55
+    },
+    {
+     "id": 29,
+     "text": "So follow the hundred dollars.",
+     "spoken": "So follow the hundred dollars.",
+     "hero": "ch2 E: the $100 bar again",
+     "typed": "$100"
+    },
+    {
+     "id": 30,
+     "text": "The swipe fee goes to your bank.",
+     "spoken": "The swipe fee goes to your bank.",
+     "hero": "ch2 E: −$2.20 runs to YOUR BANK as gold beads",
+     "typed": "−$2.20"
+    },
+    {
+     "id": 31,
+     "text": "Before its own processing charges, the store ends up with about $97.80.",
+     "spoken": "Before its own processing charges, the store ends up with about ninety-seven dollars and eighty cents.",
+     "hero": "ch2 E: $97.80 to the store",
+     "typed": "$97.80 · BEFORE ITS OWN PROCESSING FEES",
+     "gap_after": 0.55
+    },
+    {
+     "id": 32,
+     "text": "Now multiply that by every swipe in America.",
+     "spoken": "Now multiply that by every swipe in America.",
+     "hero": "ch2 F: many taps (pulses on many traces)",
+     "typed": ""
+    },
+    {
+     "id": 33,
+     "text": "In 2024, people bought $3.6 trillion of stuff on credit cards.",
+     "spoken": "In twenty twenty-four, people bought three point six trillion dollars of stuff on credit cards.",
+     "hero": "ch2 F: $3.6T · 2024 · CFPB",
+     "typed": "$3.6T · 2024"
+    },
+    {
+     "id": 34,
+     "text": "A cut of around 2% of that is tens of billions of dollars a year.",
+     "spoken": "A cut of around two percent of that is tens of billions of dollars a year.",
+     "hero": "ch2 F: ≈ 2% × $3.6T = TENS OF BILLIONS (no $72B figure on screen)",
+     "typed": "≈ 2% × $3.6T",
+     "gap_after": 0.55
+    },
+    {
+     "id": 35,
+     "text": "And notice who never sees the fee: you.",
+     "spoken": "And notice who never sees the fee: you.",
+     "hero": "ch2 F: YOU (a chip that never sees the fee)",
+     "typed": ""
+    },
+    {
+     "id": 36,
+     "text": "It's built into the store's prices.",
+     "spoken": "It's built into the store's prices.",
+     "hero": "ch2 F: a price tag with the fee inside it",
+     "typed": ""
+    },
+    {
+     "id": 37,
+     "text": "So everyone pays it. Even people paying with cash.",
+     "spoken": "So everyone pays it. Even people paying with cash.",
+     "hero": "ch2 F: cash payers too; the arrow out up",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T03_the_networks_slice",
+   "lines": [
+    {
+     "id": 38,
+     "text": "Now, the network in the middle of every tap. Take Visa.",
+     "spoken": "Now, the network in the middle of every tap. Take Visa.",
+     "hero": "ch3 A: the NETWORK chip",
+     "typed": "VISA"
+    },
+    {
+     "id": 39,
+     "text": "In its latest fiscal year, over $15 trillion was paid on Visa cards.",
+     "spoken": "In its latest fiscal year, over fifteen trillion dollars was paid on Visa cards.",
+     "hero": "ch3 A: $15.3T PAID ON VISA CARDS · FISCAL 2026 (YEAR TO SEPT 30, 2026)",
+     "typed": "$15.3T · FISCAL 2026"
+    },
+    {
+     "id": 40,
+     "text": "Visa's revenue was $45.9 billion.",
+     "spoken": "Visa's revenue was forty-five point nine billion dollars.",
+     "hero": "ch3 B: 45.9 pads",
+     "typed": "$45.9B"
+    },
+    {
+     "id": 41,
+     "text": "That's about 30 cents for every $100 paid.",
+     "spoken": "That's about thirty cents for every hundred dollars paid.",
+     "hero": "ch3 B: ≈ 30¢ per $100 as a sliver of a $100 bar",
+     "typed": "≈ 30¢ · PER $100"
+    },
+    {
+     "id": 42,
+     "text": "A tiny slice of a giant flow.",
+     "spoken": "A tiny slice of a giant flow.",
+     "hero": "ch3 B: the sliver vs the flow",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 43,
+     "text": "Its net profit was $23.5 billion.",
+     "spoken": "Its net profit was twenty-three point five billion dollars.",
+     "hero": "ch3 C: 23.5 of the 45.9 pads lit blue",
+     "typed": "$23.5B · NET INCOME"
+    },
+    {
+     "id": 44,
+     "text": "That's about 51 cents in profit on every dollar of revenue.",
+     "spoken": "That's about fifty-one cents in profit on every dollar of revenue.",
+     "hero": "ch3 C: 51¢ of each $1",
+     "typed": "51¢"
+    },
+    {
+     "id": 45,
+     "text": "Costco, for comparison, keeps about 3 cents.",
+     "spoken": "Costco, for comparison, keeps about three cents.",
+     "hero": "ch3 C: P06 Costco 3¢ (FY2026)",
+     "typed": "3¢",
+     "gap_after": 0.55
+    },
+    {
+     "id": 46,
+     "text": "Why so much? Visa doesn't lend.",
+     "spoken": "Why so much? Visa doesn't lend.",
+     "hero": "ch3 D: NO LOANS",
+     "typed": ""
+    },
+    {
+     "id": 47,
+     "text": "So it never loses money when someone can't pay.",
+     "spoken": "So it never loses money when someone can't pay.",
+     "hero": "ch3 D: NO CREDIT LOSSES",
+     "typed": ""
+    },
+    {
+     "id": 48,
+     "text": "Your bank takes that risk, and funds your rewards.",
+     "spoken": "Your bank takes that risk, and funds your rewards.",
+     "hero": "ch3 D: the risk and the rewards sit with YOUR BANK",
+     "typed": ""
+    },
+    {
+     "id": 49,
+     "text": "Visa even paid $18.3 billion in incentives to banks and partners, to win their business.",
+     "spoken": "Visa even paid eighteen point three billion dollars in incentives to banks and partners, to win their business.",
+     "hero": "ch3 E: $18.3B CLIENT INCENTIVES · FISCAL 2026",
+     "typed": "$18.3B",
+     "gap_after": 0.55
+    },
+    {
+     "id": 50,
+     "text": "So if the network takes only cents, where does your bank make its real money?",
+     "spoken": "So if the network takes only cents, where does your bank make its real money?",
+     "hero": "ch3 F: the signal heads for YOUR BANK; ?; the arrow out down",
+     "typed": "?",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T04_the_interest_engine",
+   "lines": [
+    {
+     "id": 51,
+     "text": "By law, your bill must reach you at least 21 days before it's due.",
+     "spoken": "By law, your bill must reach you at least twenty-one days before it's due.",
+     "hero": "ch4 A: P08 (a planner with due dates); 21+ DAYS · CARD ACT / REG Z",
+     "typed": "21+ DAYS"
+    },
+    {
+     "id": 52,
+     "text": "Pay it all by then, and on most cards you owe no interest on those purchases.",
+     "spoken": "Pay it all by then, and on most cards you owe no interest on those purchases.",
+     "hero": "ch4 A: $0 INTEREST (paid in full)",
+     "typed": "$0"
+    },
+    {
+     "id": 53,
+     "text": "But about half of all card accounts carry a balance from month to month.",
+     "spoken": "But about half of all card accounts carry a balance from month to month.",
+     "hero": "ch4 B: ≈ 50% OF ACCOUNTS CARRY A BALANCE · 2024 DATA",
+     "typed": "≈ 50%"
+    },
+    {
+     "id": 54,
+     "text": "And about 15% of cardholders pay only the minimum.",
+     "spoken": "And about fifteen percent of cardholders pay only the minimum.",
+     "hero": "ch4 B: ≈ 15% PAY ONLY THE MINIMUM",
+     "typed": "≈ 15%"
+    },
+    {
+     "id": 55,
+     "text": "The highest share in at least nine years.",
+     "spoken": "The highest share in at least nine years.",
+     "hero": "ch4 B: HIGHEST SINCE AT LEAST 2015 (on screen; the voice says 'nine years')",
+     "typed": "SINCE AT LEAST 2015",
+     "gap_after": 0.55
+    },
+    {
+     "id": 56,
+     "text": "By the third quarter of 2026, Americans owed about $1.29 trillion on their cards.",
+     "spoken": "By the third quarter of twenty twenty-six, Americans owed about one point two nine trillion dollars on their cards.",
+     "hero": "ch4 C: P05 (NY Fed); $1.29T · Q3 2026 (+$22B FROM Q2)",
+     "typed": "$1.29T · Q3 2026"
+    },
+    {
+     "id": 57,
+     "text": "And the price of carrying it is steep.",
+     "spoken": "And the price of carrying it is steep.",
+     "hero": "ch4 C: the price of carrying it",
+     "typed": ""
+    },
+    {
+     "id": 58,
+     "text": "The Federal Reserve says cards charging interest averaged an APR of 22.36% that quarter.",
+     "spoken": "The Federal Reserve says cards charging interest averaged an APR of twenty-two point three six percent that quarter.",
+     "hero": "ch4 C: P04 (the Fed); 22.36% · Q3 2026 PRELIMINARY · G.19",
+     "typed": "22.36%"
+    },
+    {
+     "id": 59,
+     "text": "Five years earlier, it was about 16 and a half percent.",
+     "spoken": "Five years earlier, it was about sixteen and a half percent.",
+     "hero": "ch4 C: the rate line from 2021 (16.45%), every year on screen",
+     "typed": "16.45% · 2021"
+    },
+    {
+     "id": 60,
+     "text": "Within two years it passed 22, and it has stayed there.",
+     "spoken": "Within two years it passed twenty-two, and it has stayed there.",
+     "hero": "ch4 C: 2023-2026 above 22%",
+     "typed": "2023 · 22.15%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 61,
+     "text": "Carry a $5,000 balance for a year at that rate, and you'd pay about $1,100 in interest.",
+     "spoken": "Carry a five thousand dollar balance for a year at that rate, and you'd pay about eleven hundred dollars in interest.",
+     "hero": "ch4 D: AN EXAMPLE: $5,000 × 22.36% = $1,118 A YEAR",
+     "typed": "$5,000 × 22.36% = $1,118"
+    },
+    {
+     "id": 62,
+     "text": "That's roughly three dollars, every single day.",
+     "spoken": "That's roughly three dollars, every single day.",
+     "hero": "ch4 D: ≈ $3 A DAY",
+     "typed": "≈ $3",
+     "gap_after": 0.55
+    },
+    {
+     "id": 63,
+     "text": "Across the country, that's how interest reached the $160 billion from the start.",
+     "spoken": "Across the country, that's how interest reached the hundred and sixty billion from the start.",
+     "hero": "ch4 D: the 160 pads of 1A again (2024)",
+     "typed": "$160B · 2024"
+    },
+    {
+     "id": 64,
+     "text": "That's up 52% in just two years, while the number of cardholders grew less than 10%.",
+     "spoken": "That's up fifty-two percent in just two years, while the number of cardholders grew less than ten percent.",
+     "hero": "ch4 D: $105B (2022) -> $160B (2024): +52% vs CARDHOLDERS +9.5%",
+     "typed": "+52% · +9.5%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 65,
+     "text": "Interest isn't the only charge.",
+     "spoken": "Interest isn't the only charge.",
+     "hero": "ch4 E: the fee pads",
+     "typed": ""
+    },
+    {
+     "id": 66,
+     "text": "The CFPB also counted $31.3 billion in card fees.",
+     "spoken": "The CFPB also counted thirty-one point three billion dollars in card fees.",
+     "hero": "ch4 E: the 31.3 fee pads of 1A (2024)",
+     "typed": "$31.3B"
+    },
+    {
+     "id": 67,
+     "text": "Late fees were the biggest piece, at $17 billion. Annual fees came next, at $8.7 billion.",
+     "spoken": "Late fees were the biggest piece, at seventeen billion dollars. Annual fees came next, at eight point seven billion.",
+     "hero": "ch4 E: 17.0 LATE / 8.7 ANNUAL / 5.6 OTHER",
+     "typed": "$17.0B · $8.7B · $5.6B",
+     "gap_after": 0.55
+    },
+    {
+     "id": 68,
+     "text": "And late fees don't land evenly.",
+     "spoken": "And late fees don't land evenly.",
+     "hero": "ch4 F: late fees by credit score",
+     "typed": ""
+    },
+    {
+     "id": 69,
+     "text": "People with the lowest credit scores hold about 14% of card accounts.",
+     "spoken": "People with the lowest credit scores hold about fourteen percent of card accounts.",
+     "hero": "ch4 F: LOWEST SCORES 14% of accounts",
+     "typed": "14%"
+    },
+    {
+     "id": 70,
+     "text": "But they pay 40% of all late fees.",
+     "spoken": "But they pay forty percent of all late fees.",
+     "hero": "ch4 F: 40% of late fees",
+     "typed": "40%"
+    },
+    {
+     "id": 71,
+     "text": "People with the best scores hold 59% of accounts, and pay under 8%.",
+     "spoken": "People with the best scores hold fifty-nine percent of accounts, and pay under eight percent.",
+     "hero": "ch4 F: BEST SCORES 59% -> 7.8%",
+     "typed": "59% · 7.8%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 72,
+     "text": "Keep that in mind, because the next part is about who benefits.",
+     "spoken": "Keep that in mind, because the next part is about who benefits.",
+     "hero": "ch4 F: the arrow out up ('who benefits')",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T05_who_pays_for_rewards",
+   "lines": [
+    {
+     "id": 73,
+     "text": "Now, the part everyone loves.",
+     "spoken": "Now, the part everyone loves.",
+     "hero": "ch5 A: rewards",
+     "typed": ""
+    },
+    {
+     "id": 74,
+     "text": "The same report counts $47.5 billion in rewards earned. Cash back, points and miles.",
+     "spoken": "The same report counts forty-seven and a half billion dollars in rewards earned. Cash back, points and miles.",
+     "hero": "ch5 A: 47.5 pads · CASH BACK · POINTS · MILES",
+     "typed": "$47.5B"
+    },
+    {
+     "id": 75,
+     "text": "Next to the interest and fees they paid, that's only about a quarter.",
+     "spoken": "Next to the interest and fees they paid, that's only about a quarter.",
+     "hero": "ch5 A: 47.5 next to the 191.3 pads of interest + fees: ≈ 25%",
+     "typed": "≈ 25%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 76,
+     "text": "So where does the reward money come from? Largely, from swipe fees.",
+     "spoken": "So where does the reward money come from? Largely, from swipe fees.",
+     "hero": "ch5 B: where the reward money comes from",
+     "typed": ""
+    },
+    {
+     "id": 77,
+     "text": "At Capital One, rewards cost $9 billion in a year, taken straight out of its swipe fee income.",
+     "spoken": "At Capital One, rewards cost nine billion dollars in a year, taken straight out of its swipe fee income.",
+     "hero": "ch5 B: Capital One 2024 (consolidated): $13.9B swipe fees, 9.0 pads go hollow and leave as REWARDS, $4.9B kept",
+     "typed": "$13.9B · −$9.0B · $4.9B"
+    },
+    {
+     "id": 78,
+     "text": "About two of every three dollars of swipe fees went back out as rewards.",
+     "spoken": "About two of every three dollars of swipe fees went back out as rewards.",
+     "hero": "ch5 B: 65%",
+     "typed": "65%"
+    },
+    {
+     "id": 79,
+     "text": "And it becomes a loop.",
+     "spoken": "And it becomes a loop.",
+     "hero": "ch5 C: the loop",
+     "typed": ""
+    },
+    {
+     "id": 80,
+     "text": "Rewards make people use their cards more. More spending means more swipe fees, and for some, bigger balances.",
+     "spoken": "Rewards make people use their cards more. More spending means more swipe fees, and for some, bigger balances.",
+     "hero": "ch5 C: the loop's steps as chips on a ring",
+     "typed": ""
+    },
+    {
+     "id": 81,
+     "text": "The interest and fees on those balances help fund even richer rewards.",
+     "spoken": "The interest and fees on those balances help fund even richer rewards.",
+     "hero": "ch5 C: the loop closes; a bead keeps turning",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 82,
+     "text": "So who collects the rewards? Mostly people with the best credit.",
+     "spoken": "So who collects the rewards? Mostly people with the best credit.",
+     "hero": "ch5 D: rewards by credit score",
+     "typed": ""
+    },
+    {
+     "id": 83,
+     "text": "Superprime cardholders redeemed $18.5 billion. Below-prime cardholders, under $3 billion.",
+     "spoken": "Superprime cardholders redeemed eighteen and a half billion dollars. Below-prime cardholders, under three billion.",
+     "hero": "ch5 D: redeemed: SUPERPRIME $18.5B · PRIME PLUS $16.6B · PRIME $5.0B · BELOW PRIME $2.9B",
+     "typed": "$18.5B · $16.6B · $5.0B · $2.9B"
+    },
+    {
+     "id": 84,
+     "text": "The two best credit groups took about four of every five reward dollars.",
+     "spoken": "The two best credit groups took about four of every five reward dollars.",
+     "hero": "ch5 D: TOP TWO 82%",
+     "typed": "82%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 85,
+     "text": "Cash users chip in too, because most stores charge one price however you pay.",
+     "spoken": "Cash users chip in too, because most stores charge one price however you pay.",
+     "hero": "ch5 E: one price at the checkout",
+     "typed": ""
+    },
+    {
+     "id": 86,
+     "text": "An older Boston Fed study estimated each household paying cash hands about $149 a year to card users.",
+     "spoken": "An older Boston Fed study estimated each household paying cash hands about one hundred and forty-nine dollars a year to card users.",
+     "hero": "ch5 E: CASH HOUSEHOLD −$149 A YEAR (BOSTON FED, 2010 STUDY)",
+     "typed": "−$149"
+    },
+    {
+     "id": 87,
+     "text": "Each card-using household gained about $1,133.",
+     "spoken": "Each card-using household gained about eleven hundred and thirty-three dollars.",
+     "hero": "ch5 E: CARD HOUSEHOLD +$1,133",
+     "typed": "+$1,133"
+    },
+    {
+     "id": 88,
+     "text": "A study published by the Federal Reserve estimates rewards cards move about $15 billion a year.",
+     "spoken": "A study published by the Federal Reserve estimates rewards cards move about fifteen billion dollars a year.",
+     "hero": "ch5 F: $15B A YEAR (FEDS 2023-007 · THE AUTHORS' VIEWS)",
+     "typed": "$15B A YEAR"
+    },
+    {
+     "id": 89,
+     "text": "From poorer, less educated areas, to richer, more educated ones.",
+     "spoken": "From poorer, less educated areas, to richer, more educated ones.",
+     "hero": "ch5 F: from poorer to richer areas",
+     "typed": ""
+    },
+    {
+     "id": 90,
+     "text": "That's why critics call rewards a reverse Robin Hood.",
+     "spoken": "That's why critics call rewards a reverse Robin Hood.",
+     "hero": "ch5 F: reverse Robin Hood; the arrow out down",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T06_the_bottom_line",
+   "lines": [
+    {
+     "id": 91,
+     "text": "Now, what does a card bank keep? Look inside one year of Capital One's card business.",
+     "spoken": "Now, what does a card bank keep? Look inside one year of Capital One's card business.",
+     "hero": "ch6 A: CAPITAL ONE · CARD BUSINESS · 2024 (its 10-K)",
+     "typed": ""
+    },
+    {
+     "id": 92,
+     "text": "It brought in $28.2 billion.",
+     "spoken": "It brought in twenty-eight point two billion dollars.",
+     "hero": "ch6 A: 28.2 pads",
+     "typed": "$28.2B"
+    },
+    {
+     "id": 93,
+     "text": "Almost four of every five of those dollars came from interest, after its own borrowing costs.",
+     "spoken": "Almost four of every five of those dollars came from interest, after its own borrowing costs.",
+     "hero": "ch6 A: $22.1B of $28.2B from interest (78%)",
+     "typed": "$22.1B",
+     "gap_after": 0.55
+    },
+    {
+     "id": 94,
+     "text": "Minus $10.3 billion set aside for loans that won't be repaid.",
+     "spoken": "Minus ten point three billion set aside for loans that won't be repaid.",
+     "hero": "ch6 B: −$10.3B CREDIT LOSSES (pads go hollow)",
+     "typed": "−$10.3B"
+    },
+    {
+     "id": 95,
+     "text": "Minus $13.6 billion in running costs and marketing.",
+     "spoken": "Minus thirteen point six billion in running costs and marketing.",
+     "hero": "ch6 B: −$13.6B COSTS",
+     "typed": "−$13.6B"
+    },
+    {
+     "id": 96,
+     "text": "Minus taxes. Left over: $3.3 billion.",
+     "spoken": "Minus taxes. Left over: three point three billion.",
+     "hero": "ch6 B: −$1.0B TAX, $3.3B LEFT",
+     "typed": "$3.3B"
+    },
+    {
+     "id": 97,
+     "text": "About 12 cents of each revenue dollar. Visa kept 51.",
+     "spoken": "About twelve cents of each revenue dollar. Visa kept fifty-one.",
+     "hero": "ch6 C: 12¢ vs VISA 51¢",
+     "typed": "12¢ · 51¢"
+    },
+    {
+     "id": 98,
+     "text": "The difference is risk. That year, Capital One wrote off nearly 6% of its card loans.",
+     "spoken": "The difference is risk. That year, Capital One wrote off nearly six percent of its card loans.",
+     "hero": "ch6 C: RISK: 5.88% OF CARD LOANS WRITTEN OFF · 2024",
+     "typed": "5.88%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 99,
+     "text": "So what does all this mean for you?",
+     "spoken": "So what does all this mean for you?",
+     "hero": "ch6 D: you",
+     "typed": ""
+    },
+    {
+     "id": 100,
+     "text": "Say you put $1,000 a month on a card with 2% cash back, and pay in full.",
+     "spoken": "Say you put a thousand dollars a month on a card with two percent cash back, and pay in full.",
+     "hero": "ch6 D: AN EXAMPLE CARD, NOT A PRODUCT: $1,000 A MONTH · 2% BACK",
+     "typed": "$1,000 · 2%"
+    },
+    {
+     "id": 101,
+     "text": "That's $240 a year back, and zero interest.",
+     "spoken": "That's two hundred and forty dollars a year back, and zero interest.",
+     "hero": "ch6 D: +$240 · $0 INTEREST",
+     "typed": "+$240 · $0"
+    },
+    {
+     "id": 102,
+     "text": "But carry a $5,000 balance at that average rate, and the interest is more than four times the rewards.",
+     "spoken": "But carry a five thousand dollar balance at that average rate, and the interest is more than four times the rewards.",
+     "hero": "ch6 E: carrying $5,000 at 22.36%: $1,118 vs $240",
+     "typed": "$1,118 · $240"
+    },
+    {
+     "id": 103,
+     "text": "You'd be about $878 a year behind.",
+     "spoken": "You'd be about eight hundred and seventy-eight dollars a year behind.",
+     "hero": "ch6 E: −$878 A YEAR",
+     "typed": "−$878",
+     "gap_after": 0.55
+    },
+    {
+     "id": 104,
+     "text": "So, pay the full statement balance every month.",
+     "spoken": "So, pay the full statement balance every month.",
+     "hero": "ch6 F: habit 1 (an LED lights)",
+     "typed": "1"
+    },
+    {
+     "id": 105,
+     "text": "Set up autopay, so you're never late.",
+     "spoken": "Set up autopay, so you're never late.",
+     "hero": "ch6 F: habit 2",
+     "typed": "2"
+    },
+    {
+     "id": 106,
+     "text": "Pay an annual fee only if the perks you actually use are worth more.",
+     "spoken": "Pay an annual fee only if the perks you actually use are worth more.",
+     "hero": "ch6 F: habit 3",
+     "typed": "3"
+    },
+    {
+     "id": 107,
+     "text": "And if you already carry a balance, pay it down before chasing rewards.",
+     "spoken": "And if you already carry a balance, pay it down before chasing rewards.",
+     "hero": "ch6 F: habit 4; the arrow out up to U6",
+     "typed": "4",
+     "gap_after": 3.2
+    },
+    {
+     "id": 108,
+     "text": "This business makes the most from people who pay late and carry balances.",
+     "spoken": "This business makes the most from people who pay late and carry balances.",
+     "hero": "FINALE: the lift-off to the whole board, the bus lit end to end",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 109,
+     "text": "Be the customer it makes the least from.",
+     "spoken": "Be the customer it makes the least from.",
+     "hero": "FINALE: the whole board (the end screen: right 40 % empty)",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L004_credit_cards_business (owner order 15 Dec 2026: no new research; owner order for this film 21 Dec 2026: OLD RESEARCH ONLY). Every number, date, quote and source is copied from pipeline/specs/L004_credit_cards_business.py (sources checked there on 2026-11-22); nothing was added. Its constants, derived numbers and asserts are copied verbatim into films/L025_credit_cards_business/facts.py and re-run on 2026-12-21 (all pass); film-only arithmetic on the same figures is asserted below them.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [NYF] New York Fed, Household Debt and Credit Report, Q3 2026 (press release Nov 10, 2026): credit card balances $1.285T (\"$1.29 trillion\"), up $22B from Q2 2026.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [G19] Federal Reserve G.19 Consumer Credit release, Nov 6, 2026, Terms of Credit table, commercial bank credit card plans, accounts assessed interest (%): 2021 16.45, 2022 17.91, 2023 22.15, 2024 22.89, 2025 22.32, Q3 2026 (preliminary) 22.36. All accounts Q3 2026: 21.19.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [CFPB] CFPB, The Consumer Credit Card Market (report to Congress, Dec 30, 2025; data for 2024): interest assessed $160B in 2024 vs $105B in 2022 (+52%); cardholders +9.5%; fees $31.3B (late $17.0B, annual $8.7B, other $5.6B); fees = 16% of the cost of cards; ~50% of accounts revolve; ~15% of general purpose cardholders pay only the minimum (highest since at least 2015); purchase volume $3.6T; rewards earned $47.5B; rewards redeemed by tier (Figure 103, 2024): superprime $18.5B, prime plus $16.6B, prime $5.0B, below-prime $2.9B; deep subprime hold ~14% of accounts but generate 40% of late fees, superprime + prime plus hold 59% of accounts and pay 7.8%.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [VIRF] Visa USA Interchange Reimbursement Fees, rates effective Oct 24, 2026 (Visa's published default rates; large merchants can negotiate lower). Consumer credit, card present: Retail Credit-Performance Threshold III: All Other Products 1.51% + $0.10, Traditional Rewards 1.65% + $0.10, Signature Preferred 2.10% + $0.10, Infinite (spend qualified) 2.30% + $0.10. Signature Preferred: Supermarket Tier I 1.65% + $0.05, Travel 2.40% + $0.10, Restaurant 2.60%.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [V10K] Visa FY2026 Form 10-K (fiscal year ended Sep 30, 2026; filed Nov 5, 2026) and Q4 FY2026 earnings release (8-K, Oct 27, 2026), $ millions: net revenue 45,903; net income 23,504; service 19,918; data processing 23,374; international 15,251; other 5,677; client incentives (18,317); nominal payments volume FY2026 $15,338B. \"Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders...\" \"Generally, IRFs are paid by acquirers to issuers.\"",
+  "OLD SPEC SOURCE COMMENT (verbatim): [COF] Capital One 2025 Form 10-K (filed Feb 19, 2026), Table 8 Credit Card Business Results, 2024 column ($ millions): net interest income 22,088; non-interest income 6,076; total net revenue 28,164; provision for credit losses 10,272; non-interest expense 13,576; pre-tax 4,316; tax 1,024; net income 3,292; net charge-off rate 5.88%. Note 18: interchange fees, net (consolidated, 2024) 4,882, \"presented net of customer reward expenses of ... $9.0 billion\" (2024). 2024 is used because 2025 is distorted by the Discover acquisition (May 2025).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [FRB] Agarwal, Presbitero, Silva & Wix, \"Who Pays For Your Rewards? Redistribution in the Credit Card Market\", Federal Reserve FEDS 2023-007 (Jan 2023): ~$15B a year redistributed from poorer/less educated to richer/more educated areas. (Authors' views, not the Fed's.)",
+  "OLD SPEC SOURCE COMMENT (verbatim): [BOS] Schuh, Shy & Stavins, \"Who Gains and Who Loses from Credit Card Payments?\", Boston Fed Public Policy Discussion Paper 10-3 (2010): each cash-using household pays $149 a year to card-using households; each card-using household receives $1,133.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [CARD] Credit CARD Act of 2009 / Regulation Z 12 CFR 1026.5(b)(2)(ii): statements must be mailed or delivered at least 21 days before the payment due date.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [L001] Costco FY2026 net income $9,226M on revenue $303,154M (see L001_costco.py).",
+  "OLD SPEC description (verbatim, assumptions): the $5,000 example keeps the balance at $5,000 for a year at the Fed's Q3 2026 average rate on accounts assessed interest (22.36%), with interest paid monthly (no compounding). The 2% cash back card is an example, not a specific product. Swipe fees are Visa's published US default rates (card present, retail); large merchants can negotiate lower, and stores also pay network and processor fees not shown.",
+  "OLD SPEC source URLs (verbatim): New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/microeconomics/hhdc | Federal Reserve G.19 Consumer Credit, Nov 6, 2026 release (credit card plans, accounts assessed interest): https://www.federalreserve.gov/releases/g19/current/ | CFPB, The Consumer Credit Card Market report (Dec 30, 2025; 2024 data): https://www.consumerfinance.gov/data-research/research-reports/the-consumer-credit-card-market-2025/ | Visa USA Interchange Reimbursement Fees, effective Oct 24, 2026: https://usa.visa.com/support/small-business/regulations-fees.html | Visa fiscal 2026 Form 10-K (filed Nov 5, 2026) and Q4 FY2026 results (Oct 27, 2026): https://investor.visa.com | Capital One 2025 Form 10-K (filed Feb 19, 2026), Credit Card business results and rewards note (2024 figures): https://investor.capitalone.com | Agarwal, Presbitero, Silva & Wix, \"Who Pays For Your Rewards?\", Federal Reserve FEDS 2023-007: https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm | Schuh, Shy & Stavins, \"Who Gains and Who Loses from Credit Card Payments?\", Boston Fed (2010) | Credit CARD Act of 2009 / Regulation Z 12 CFR 1026.5(b)(2)(ii) (21-day rule) | Costco FY2026 results (net income $9.2B on $303.2B revenue)",
+  "DATING (honest, as the old spec; the film airs Fri 1 Jan 2027): the voice dates every figure ('In twenty twenty-four', 'By the third quarter of twenty twenty-six', 'that quarter', 'In its fiscal year to September twenty twenty-six', 'A twenty ten Boston Fed study') and the screen carries the date and source of each: balances Q3 2026 (NY Fed, Nov 10, 2026); the card rate Q3 2026 PRELIMINARY (Fed G.19, Nov 6, 2026); CFPB figures are 2024 DATA (report Dec 30, 2025); swipe fees are Visa's published US default rates EFFECTIVE OCT 24, 2026 (card present; large merchants can negotiate lower; stores also pay network and processor fees not shown); Visa FISCAL 2026 (year to Sept 30, 2026); Capital One 2024 (2025 10-K; 2025 is distorted by the Discover acquisition). 'A record' (the old video's hook) is NOT said: no source comment states it.",
+  "HOOK (lines 1-5): $160B interest + $31.3B fees (CFPB, 2024). The voice rounds the fees to 'thirty-one billion' (the old video's own rounding); the screen shows $31.3B. Line 3 is the old spec's own sentence ('On most cards, if you pay the full statement balance by the due date, you pay no interest on purchases'), shortened. Line 4 'Many even pay you back in rewards': rewards earned $47.5B (CFPB 2024).",
+  "THE FIVE PARTIES (lines 7-10) and network vs bank (11-16): the old spec's scenes, nearly verbatim. Line 15 paraphrases the V10K quote; the screen shows the 10-K's real words as a typeset excerpt (a recreation, listed in photos.json): 'Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders...'. The screen labels the parties with the trade terms (ISSUER, ACQUIRER, MERCHANT), as the old video's bullets did.",
+  "THE TAP IN ORDER (17-20): the old spec's 'When you tap your card, the store's bank sends the request through the network to your bank, which approves it in moments. Then the money flows back the other way, minus a few small cuts.' No processing times are given (none are in the old research: 'in moments' only).",
+  "SWIPE FEES (21-37): Visa's published rates (VIRF) on a $100 card-present sale: basic (All Other Products) 1.51% + $0.10 = $1.61; Traditional Rewards 1.65% + $0.10 = $1.75; premium (Signature Preferred) 2.10% + $0.10 = $2.20; top tier (Infinite, spend qualified) 2.30% + $0.10 = $2.40 (all asserted). By store on Signature Preferred: Supermarket Tier I 1.65% + $0.05 = $1.70; retail $2.20; travel 2.40% + $0.10 = $2.50; restaurant 2.60% = $2.60. Store keeps $100 - $2.20 = $97.80 before its own processing charges. 2% x $3.6T = $72B, said as 'tens of billions' (asserted 50-100B). The V10K: 'Generally, IRFs are paid by acquirers to issuers' (the store's bank pays it and charges the store).",
+  "VISA (38-50): FY2026 net revenue $45,903M, net income $23,504M: 51.2% -> 'about fifty-one cents'; payments volume $15,338B -> 'over fifteen trillion'; revenue per $100 paid = 45,903 / 15,338,000 x 100 = 0.299 -> 'about thirty cents'; Costco FY2026 9,226 / 303,154 = 3.0% -> 'about three cents'; client incentives $18,317M -> 'eighteen point three billion'. Revenue ties out: service + data + international + other - incentives = net revenue (asserted).",
+  "INTEREST (51-67): Reg Z 21-day rule; ~50% of accounts revolve; ~15% of general purpose cardholders pay only the minimum, the highest since at least 2015 (CFPB, 2024 data); balances $1.285T ('one point two nine trillion', the NY Fed's rounding), Q3 2026; G.19 accounts assessed interest: 2021 16.45% ('about sixteen and a half'), 2023 22.15% (passed 22 within two years), 2024 22.89, 2025 22.32, Q3 2026 22.36 (preliminary); $5,000 x 22.36% = $1,118 a year ('about eleven hundred'), $3.06 a day ('roughly three'), simple interest, balance kept at $5,000, interest paid monthly (the old spec's assumption); interest $160B (2024) vs $105B (2022): +52.4%; cardholders +9.5% ('less than ten percent'); Capital One card business 2024: net interest income $22,088M of total net revenue $28,164M = 78.4% ('almost four of every five', 'after its own borrowing costs' = NET interest income).",
+  "FEES AND REWARDS (68-92): fees $31.3B = late $17.0B + annual $8.7B + other $5.6B (asserted); deep subprime ~14% of accounts, 40% of late fees; superprime + prime plus 59% of accounts, 7.8% of late fees ('under eight percent'); rewards earned $47.5B; 47.5 / (160 + 31.3) = 24.8% ('about a quarter'); Capital One: interchange fees net $4,882M after $9.0B of rewards (consolidated, 2024) -> gross $13.9B, rewards 64.8% of it ('about two of every three'); redeemed by tier 2024: superprime $18.5B, prime plus $16.6B, prime $5.0B, below prime $2.9B ('under three billion'); top two = 35.1 / 43.0 = 81.6% ('about four of every five'); Boston Fed (2010): $149 a year per cash-using household to card users, +$1,133 per card-using household; FEDS 2023-007 (the authors' views, not the Fed's): ~$15B a year from poorer, less educated to richer, more educated areas. 'Reverse Robin Hood' and the rewards loop are the old spec's own lines.",
+  "THE BOTTOM LINE (89-103): Capital One card business 2024: revenue $28,164M - provision for credit losses $10,272M ('set aside for loans that won't be repaid') - non-interest expense $13,576M ('running costs and marketing') = pre-tax $4,316M; - tax $1,024M = net income $3,292M (asserted); 3,292 / 28,164 = 11.7% ('about twelve cents'); Visa 51.2% ('fifty-one'); net charge-off rate 5.88% ('nearly six percent'). EXAMPLE (labelled; not a product): $1,000 a month x 12 x 2% = $240; carrying $5,000 at 22.36% = $1,118 (4.66x the rewards: 'more than four times'); 240 - 1,118 = -$878. The four rules are the old spec's. No card or bank is recommended; Visa and Capital One are named only as the sources of their own filed figures.",
+  "FINALE (104-105): the old spec's closing line, without 'we' ('Remember who this business makes the most money from: people who pay late and carry balances. Your goal is to be the customer they make the least money from.').",
+  "CUT from the old video: the 'Chapter n.' lines, 'A record' (no source comment says it), the up-$22B-in-three-months clause (on screen only), 'People with excellent credit are the most likely to pay [annual fees]' (no source comment), the fees-as-16%-of-cost figure (kept in facts.py), the subscribe line (no 'we', no spoken subscribe).",
+  "STORY ORDER (time only moves forward after the hook): the hook (2024 totals) -> ONE TAP: the five parties and the path of a $100 tap -> II the swipe fee the store pays -> III the network's slice (Visa) -> IV the bill arrives: interest -> V fees and who pays for rewards -> VI what the bank keeps, then what it means for you -> the finale.",
+  "PRONUNCIATION (Chatterbox + Whisper small.en and medium.en, scratchpad/L025/tools/name_test.py, 21 Dec 2026): 'CFPB' and 'C-F-P-B', 'APR' and 'A-P-R' are all heard as CFPB / APR (plain spellings used); 'Fed', 'Boston Fed', 'Federal Reserve', 'Capital One', 'interchange', 'Costco', 'Mastercard' read right; 'Superprime' is heard 'Super Prime' (the same sound).",
+  "THE WORLD (LAYOUT.md): THE PAYMENT CIRCUIT: one giant printed circuit board (green solder mask, copper traces under it, gold pads, white silkscreen); the money's path is a meander BUS that runs down and up six columns (one per chapter); one accent, SIGNAL BLUE (a lit status LED: the money's path, the key figure of a line); the unit ONE GOLD PAD = $1 BILLION (a hollow pad = money that went elsewhere). Generic drawn cards, chips and terminals only: no network, bank or card logos or real card designs are drawn."
+ ]
+}
