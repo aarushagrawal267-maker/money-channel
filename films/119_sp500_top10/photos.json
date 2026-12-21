@@ -1,0 +1,10 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [],
+ "illustrations": [
+  "Everything on screen is drawn in code for this film (make_board.py, stack.py, scene.py): the timber wall, the yellow steel rack, the 500 log ends, the marker writing, the sprayed lettering, the $100 log on its brackets, the crane scales and their chains, the bundle of 237 logs, the clipboard tally sheet and the lumber crayon. No photos, no company logos: company names are plain lettering.",
+  "To scale: each of the ten biggest logs' end area is its SPY weight on Nov 30, 2026; the other 490 logs' total area is their total weight, and the 237 smallest logs' total is 8.10%; each small log's own size is illustrative (on screen: TOP 10 TO SCALE · THE OTHER 490 ILLUSTRATIVE). The equal cord has the same total area. The $100 log is cut at 38.5% of its length. The crane dials carry no numbers (full scale 10%, honest needles).",
+  "Every figure on screen comes from facts.py (the old spec 072's SPY constants and asserts)."
+ ]
+}

@@ -110,7 +110,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "L025_credit_cards_business"
   },
   {
    "old_id": "L017_debt_payoff",
@@ -844,7 +845,7 @@
    "pillar": "markets",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "119_sp500_top10"
   },
   {

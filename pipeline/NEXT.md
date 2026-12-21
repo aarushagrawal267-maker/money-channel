@@ -154,3 +154,7 @@
 - 118 Starbucks bank (old 060; look "the theatre cloakroom", oxblood beadboard, brass hooks, claim tickets, Art-Deco
   signwriting; no logo drawn) uploaded https://youtu.be/bptwGylj_NY, airs Wed 30 Dec 18:30 IST. Next: 119 S&P top 10
   (old 072, Wed 22:30), then the long for Fri 1 Jan 23:30.
+- 119 S&P top 10 (old 072; look "the timber yard", 500 log ends in a yellow steel rack, log-end area = weight, top
+  10 ringed in marking paint) uploaded https://youtu.be/098Xk0zzoxc, airs Wed 30 Dec 22:30 IST. **Wednesday 30 Dec
+  complete** (117, 118, 119 + long L024). Next: long `L025_credit_cards_business` (old L004) for Fri 1 Jan 23:30
+  (4 stages, started 21 Dec); then Thu 31 Dec Shorts (06:30 / 18:30 / 22:30) and Fri 1 Jan Shorts.

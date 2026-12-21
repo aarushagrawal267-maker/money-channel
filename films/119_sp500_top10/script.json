@@ -1,0 +1,199 @@
+{
+ "title": "How Much of the S&P 500 Is Just 10 Stocks?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Ten companies are over 38% of the S&P 500.",
+     "spoken": "Ten companies are over thirty-eight percent of the S and P five hundred.",
+     "hero": "frame 0: the log yard at dusk, a wall of creosoted timbers. A yellow steel rack holds 500 log ends, one per company, end area = index weight; ten big fresh-cut ends ringed in fluorescent-orange paint among hundreds of small grey ones. Sprayed above: S&P 500 · NOV 30, 2026 / 38.5% (orange) / = 10 OF ITS 500 COMPANIES. The ten swell on 'Ten', the figure on 'thirty'.",
+     "typed": "S&P 500 · NOV 30, 2026 · 38.5% · = 10 OF ITS 500 COMPANIES · SPY HOLDINGS, NOV 30, 2026 · NOT A STOCK TIP · NOT FINANCIAL ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_equal",
+   "lines": [
+    {
+     "id": 2,
+     "text": "If all 500 were equal, those ten would be just 2%.",
+     "spoken": "If all five hundred were equal, those ten would be just two percent.",
+     "hero": "on 'all' the pile re-sorts into a neat cord of 500 equal ends (same total area); the ten are sprayed solid orange so they can be counted; the figure becomes ?% then 2% on 'two'; under it IF ALL 500 WEIGHED THE SAME",
+     "typed": "IF ALL 500 WEIGHED THE SAME · 2%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_why",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Why? It's weighted by market value.",
+     "spoken": "Why? It's weighted by market value.",
+     "hero": "on 'weighted' the cord sorts back, every log growing or shrinking to its market value, the ten last; 38.5% re-sprayed on 'value'; the key note sprayed under the rack: LOG END AREA = WEIGHT IN THE INDEX / TOP 10 TO SCALE · THE OTHER 490 ILLUSTRATIVE",
+     "typed": "38.5% · LOG END AREA = WEIGHT IN THE INDEX · TOP 10 TO SCALE · THE OTHER 490 ILLUSTRATIVE",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T04_slice",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Bigger company, bigger slice.",
+     "spoken": "Bigger company, bigger slice.",
+     "hero": "the camera drops onto the whole pile and its key note; the ten swell again on 'Bigger'",
+     "typed": "--",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_apple",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Apple alone is about 8%.",
+     "spoken": "Apple alone is about eight percent.",
+     "hero": "push in on the biggest end (bottom left): APPLE written in black marker on 'Apple', ?.??% until 'eight', then 8.14%",
+     "typed": "APPLE · 8.14%",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T06_two",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Nvidia and Microsoft: almost 6% each.",
+     "spoken": "En-vidia and Microsoft, almost six each.",
+     "hero": "slide right to the next two on the floor of the rack: NVIDIA and MICROSOFT written as spoken, 5.82% and 5.70% land on 'six'",
+     "typed": "NVIDIA · 5.82% · MICROSOFT · 5.70%",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T07_seven",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Then Alphabet, Amazon, Broadcom, Meta, Tesla, Eli Lilly and Berkshire Hathaway.",
+     "spoken": "Then Alphabet, Amazon, Broadcom, Meta, Tesla, Eli Lilly and Berkshire Hathaway.",
+     "hero": "up the staircase of the ten: ALPHABET 4.92%, AMAZON 4.00%, BROADCOM 2.43% written as each is spoken, then up to META 2.20%, TESLA 1.84%, ELI LILLY 1.76%, BERKSHIRE 1.69% (zoom 1.6)",
+     "typed": "ALPHABET 4.92% · AMAZON 4.00% · BROADCOM 2.43% · META 2.20% · TESLA 1.84% · ELI LILLY 1.76% · BERKSHIRE 1.69%",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T08_hundred",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Put in $100: about $38.50 goes to those ten.",
+     "spoken": "Put in a hundred dollars: about thirty-eight fifty goes to those ten.",
+     "hero": "down to B: sprayed EVERY $100 IN AN / S&P 500 FUND; a log on two wall brackets, $100 sprayed on it on 'hundred'; an orange crayon line at 38.5% of its length on 'thirty-eight'; bucked there on 'fifty' (sawdust): $38.50 (orange) under the short piece, TOP 10 on 'ten'",
+     "typed": "EVERY $100 IN AN S&P 500 FUND · $100 · $38.50 · TOP 10",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T09_rest",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The other 490 share the rest.",
+     "spoken": "The other four hundred ninety share the rest.",
+     "hero": "the long piece: OTHER 490 on 'four', $??.?? until 'rest', then $61.50",
+     "typed": "$61.50 · OTHER 490",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T10_twist",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The twist: Apple alone outweighs the 237 smallest companies combined.",
+     "spoken": "The twist: Apple alone outweighs the two hundred thirty-seven smallest companies combined.",
+     "hero": "right to C: two dial crane scales on a yellow beam. On 'Apple' Apple's log (its end, written APPLE 8.14%, orange ring) drops onto the left hook in a choker chain, the needle swings; APPLE / ALONE / 8.14%. On 'two hundred' the 237 smallest logs, strapped in one bundle, drop onto the right hook: 237 SMALLEST / COMBINED / 8.10% (?.??% until 'combined'); an orange > between the figures. Dials have no numbers; both needles land almost together",
+     "typed": "APPLE · ALONE · 8.14% · 237 SMALLEST · COMBINED · 8.10% · >",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T11_giants",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So your fund rides heavily on a few giants.",
+     "spoken": "So your fund rides heavily on a few giants.",
+     "hero": "up-left to A, wide: the 490 others dim, the ten stay lit (all ten labelled again); under the figure: = 10 GIANTS IN YOUR FUND; the ten swell on 'giants'",
+     "typed": "= 10 GIANTS IN YOUR FUND",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T12_still",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Still diversified, just not equally.",
+     "spoken": "Still diversified, just not equally.",
+     "hero": "all 500 lit again, a band of light runs across them; under the figure: STILL 500 COMPANIES · NOT EQUAL WEIGHTS",
+     "typed": "STILL 500 COMPANIES · NOT EQUAL WEIGHTS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_check",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Check your fund's top 10 holdings before assuming it's evenly spread.",
+     "spoken": "Check your fund's top ten holdings before assuming it's evenly spread.",
+     "hero": "right to D: sprayed THE CHECK; a clipboard tally sheet on a spike: TALLY SHEET / YOUR FUND / TOP 10 HOLDINGS, ten blank rows, TOP 10 TOGETHER = ___ % OF THE FUND; red lumber crayon: a tick on 'Check', a ? in the blank on 'top', an underline on 'evenly'",
+     "typed": "THE CHECK · TALLY SHEET · YOUR FUND · TOP 10 HOLDINGS (printed form) · TOP 10 TOGETHER = ? % OF THE FUND",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T14_loop",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Five hundred names, but ten carry the weight.",
+     "spoken": "Five hundred names, but ten carry the weight.",
+     "hero": "whip left onto the frame-0 key of A (labels gone, slot back to = 10 OF ITS 500 COMPANIES); the ten swell on 'ten'; the last 0.6 s hold the frame-0 key frame by frame (the Short loops into line 1)",
+     "typed": "--",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 072_sp500_top10 (owner order: no new research). The constants, their source comments and every assert are copied from pipeline/specs/072_sp500_top10.py; facts.py re-runs them and pins every on-screen string.",
+  "State Street SPDR S&P 500 ETF Trust (SPY), daily holdings file 'holdings-daily-us-en-spy.xlsx', holdings 'As of 30-Nov-2026' (downloaded from ssga.com 2026-12-02). SPY tracks the S&P 500 (float-adjusted market-cap weighted), so its weights are a close proxy for index weights (not identical: SPY's weights are % of fund assets, incl. ~0.13% cash). Alphabet's two share classes (GOOGL 2.730730 + GOOG 2.186582) combined. 503 share lines = 500 companies (Alphabet, Fox and News Corp each have two classes) + a cash line + a Hologic CVR line.",
+  "Top 10 (%): Apple 8.144785, Nvidia 5.819995, Microsoft 5.703342, Alphabet 4.917312, Amazon 4.003725, Broadcom 2.432557, Meta 2.202336, Tesla 1.838284, Eli Lilly 1.758929, Berkshire Hathaway 1.685735; no. 11 (JPMorgan Chase) 1.350707 < Berkshire, so these are the ten biggest. Sum 38.507 -> line 1 'over thirty-eight percent', on screen 38.5%; lines 5-7 show each weight to two decimals (8.14%, 5.82%, 5.70%, 4.92%, 4.00%, 2.43%, 2.20%, 1.84%, 1.76%, 1.69%).",
+  "Line 2: equal weights: 10 / 500 = 2% -> 'just two percent'. Line 5: round(8.1448) = 8 -> 'about eight percent'. Line 6: 5.5 < 5.82, 5.70 < 6 -> 'almost six each'.",
+  "Line 8-9: $100 x 38.5% = $38.50 to the top 10; 100 - 38.5 = $61.50 to everything else (the other 500 - 10 = 490 companies and ~0.13% cash: the description says so). The $100 log is bucked at 38.5% of its length.",
+  "Line 10: same file, our calculation (share classes combined): the 237 smallest companies add up to 8.0975% (238 smallest: 8.1593%), less than Apple's 8.1448% -> 'Apple alone outweighs the two hundred thirty-seven smallest companies combined'; on screen 8.14% > 8.10%.",
+  "Method (lines 3-4): S&P Dow Jones Indices, S&P 500 methodology: constituents are weighted by float-adjusted market capitalization -> 'weighted by market value: bigger company, bigger slice'.",
+  "Fair framing (lines 11-13, old spec): an index fund still holds all 500 companies, diversified but not equally; the usable check: look at your fund's top 10 holdings before assuming it's evenly spread. No stock tips, no predictions.",
+  "The picture (stack.py): log END AREA = weight. The ten biggest logs to scale; the other 490 share the remaining area (100 - 38.507 - 0.13 = 61.363%), the 237 smallest total 8.0975% and no. 263 = 8.1593 - 8.0975 = 0.0618% to scale; each small log's own size between those anchors is illustrative (the old research kept only the totals). Said on screen (lines 3-4) and in the description.",
+  "Voice: Chatterbox; numbers are words in 'spoken'; captions show 'text'. 'S&P 500' is spoken 'S and P five hundred'. Line 6 was first voiced 'Nvidia and Microsoft, almost six each.'; medium.en (beam 5) did not hear 'Nvidia' (p 0.21 in the mix, 'and video' on the line alone), so it was respelled 'En-vidia' and re-voiced alone (21 Dec): both small.en and medium.en now hear 'NVIDIA'."
+ ]
+}
