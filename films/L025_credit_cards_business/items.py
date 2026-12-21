@@ -35,6 +35,14 @@ Written for L025 (stage 1):
     MoneyBar    a gold bar for an amount that can lose nicks (cuts=[(t, frac)]) and carry a label
     Check       a drawn tick mark (Bebas Neue has no check glyph)
     Ping        a signal sent from a point (a tap): a blue glow and two expanding rings
+Written for L025 (stage 2):
+    FeeMeter    ch2 C: an upright LED bar-graph part; a gold column rises to value / vmax (one scale), top_y()
+    Footprint   ch3 D: an IC footprint with no part fitted (bare pads, dashed courtyard, silkscreen frame); a PartChip of
+                the same x, y, w, h drops onto it
+    Loupe       ch3 B: a magnifier on a bar's end: small ring, leader lines, a lens with the end magnified, the last frac lit
+    PriceTag    ch2 F: a paper price tag on a string; its price bar's last frac (the swipe fee) lights blue at fee_t
+    ShareBar    ch3 C: a gold bar whose share frac (from the left) lights blue (profit per $1 of revenue), part_x()
+    Shine       ch3 B: a band of light that sweeps once across a rect (money flowing through a bar)
 Copied from films/L024_inflation/items.py (recoloured through the constants below): Strike, Rule, Arrow, Block,
 Hatch, Shift, Bracket, Excerpt (typeset document excerpt on paper: a RECREATION), Marker, LitTxt, Ring.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -1836,3 +1844,331 @@ class Ring(Item):
             c.drawArc(R, -90, 360 * u, False, p)
 
 
+
+
+# ====================================================================== stage 2 (chapters II and III)
+
+class FeeMeter(Item):
+    """ch2 C: a fee meter, an LED bar-graph part standing upright: a dark housing with silkscreen ticks; a gold column
+    (money) rises in it from t_fill to value / vmax of its height, segmented every `seg` (a bar-graph LED). One scale for
+    every meter (same h, vmax). top_y() = the column's top at its value (the figure rides on it).
+    FeeMeter(x, yb, w, h, t_in, value, vmax, t_fill, dur=0.5, seg=0.10, ticks=(...), lit_t=None)   (yb = bottom)"""
+    z = 34
+
+    def __init__(self, x, yb, w, h, t_in, value, vmax, t_fill, dur=0.5, seg=0.10, ticks=(0.5, 1.0, 1.5, 2.0, 2.5), lit_t=None,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.w, self.h, self.value, self.vmax = x, yb, w, h, value, vmax
+        self.t_fill, self.dur, self.seg, self.ticks, self.lit_t = t_fill, dur, seg, ticks, lit_t
+        self.pad = 26.0
+
+    def _y(self, v):
+        return self.yb - self.pad - (self.h - 2 * self.pad) * v / self.vmax
+
+    def top_y(self):
+        return self._y(self.value)
+
+    def check_rect(self, res):
+        return (self.x - self.w / 2 - 40, self.yb - self.h - 40, self.x + self.w / 2 + 90, self.yb + 40), "Sign Meter"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w - 200, self.yb - self.h - 300, self.w * 2 + 400, self.h + 600)
+
+    def cues(self):
+        return [("ticks", self.t_fill, 0.45, {})] if (self.sfx and self.t_fill > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        x0, x1, y0, y1 = self.x - self.w / 2, self.x + self.w / 2, self.yb - self.h, self.yb
+        R = skia.Rect.MakeLTRB(x0, y0, x1, y1)
+        c.drawRoundRect(R.makeOffset(12, 20), 18, 18, paint((0, 0, 0), 0.45 * a, blur=26))
+        c.drawRoundRect(R, 18, 18, paint(CHIP, a))
+        c.drawRoundRect(R.makeInset(10, 10), 12, 12, paint(CHIP_HI, 0.45 * a, stroke=5))
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        c.drawRoundRect(R.makeOutset(34, 34), 26, 26, paint(SILK, 0.5 * a, stroke=8))
+        if lit > 0:
+            c.drawRoundRect(R.makeOutset(34, 34), 26, 26, paint(ACCENT, 0.9 * a * lit, stroke=10))
+        for v in self.ticks:                                    # silkscreen ticks on the right (one scale)
+            yy = self._y(v)
+            c.drawLine(x1 + 34, yy, x1 + 84, yy, paint(SILK, 0.6 * a, stroke=7))
+        u = ease_out_cubic(ramp(t, self.t_fill, self.dur))
+        level = self.value * u
+        n = int(math.ceil(self.vmax / self.seg - 1e-9))
+        ix0, ix1 = x0 + self.pad, x1 - self.pad
+        for k in range(n):
+            lo, hi = k * self.seg, min(self.vmax, (k + 1) * self.seg)
+            ya, yb_ = self._y(hi) + 3, self._y(lo) - 3
+            c.drawRect(skia.Rect.MakeLTRB(ix0, ya, ix1, yb_), paint((40, 46, 50), a))
+            if level > lo:
+                f = min(1.0, (level - lo) / (hi - lo))
+                yt = yb_ - (yb_ - ya) * f
+                c.drawRect(skia.Rect.MakeLTRB(ix0, yt, ix1, yb_), paint(GOLD, a))
+                c.drawRect(skia.Rect.MakeLTRB(ix0, yt, ix0 + (ix1 - ix0) * 0.22, yb_), paint(GOLD_HI, 0.45 * a))
+        if u > 0 and level > 0:                                  # the column's glow while it rises
+            g = 1 - ramp(t, self.t_fill + self.dur, 0.5)
+            if g > 0:
+                c.drawRect(skia.Rect.MakeLTRB(ix0 - 10, self._y(level) - 10, ix1 + 10, self.yb - self.pad + 10),
+                           paint(GOLD_HI, 0.25 * a * g, blur=30))
+
+
+class Footprint(Item):
+    """An IC footprint with no part fitted: bare gold pads where a PartChip's pins would sit (pins 'lr'), the body's
+    courtyard as a dashed outline, a silkscreen frame with a pin-1 dot. ch3 D: what the network does NOT have (loans,
+    credit losses) and what your bank does (a PartChip of the same x, y, w, h drops onto it on its word).
+    Footprint(x, y, w, h, t_in, lit_t=None)  lit_t: the frame turns signal blue (a mark on its word)."""
+    z = 30
+
+    def __init__(self, x, y, w, h, t_in, lit_t=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t = x, y, w, h, lit_t
+
+    def check_rect(self, res):
+        return (self.x - self.w / 2 - 140, self.y - self.h / 2 - 60, self.x + self.w / 2 + 140, self.y + self.h / 2 + 60), \
+            "Sign Footprint"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        x, y, w, h = self.x, self.y, self.w, self.h
+        n = max(2, int(h / 70))
+        for i in range(n):
+            py = y - h / 2 + (i + 0.5) * h / n
+            for (px0, px1) in ((x - w / 2 - 88, x - w / 2 + 20), (x + w / 2 - 20, x + w / 2 + 88)):
+                r_ = skia.Rect.MakeLTRB(px0, py - 22, px1, py + 22)
+                c.drawRoundRect(r_, 8, 8, paint(GOLD, 0.9 * a))
+                c.drawRoundRect(skia.Rect.MakeLTRB(px0, py - 22, px1, py - 10), 6, 6, paint(GOLD_HI, 0.4 * a))
+        dp = paint(GHOST, 0.9 * a, stroke=8); dp.setPathEffect(skia.DashPathEffect.Make([30, 22], 0))
+        c.drawRoundRect(skia.Rect.MakeXYWH(x - w / 2 + 40, y - h / 2 + 10, w - 80, h - 20), 16, 16, dp)
+        fr = skia.Rect.MakeLTRB(x - w / 2 - 130, y - h / 2 - 50, x + w / 2 + 130, y + h / 2 + 50)
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        rgb = tuple(int(SILK[i] + (ACCENT[i] - SILK[i]) * lit) for i in range(3))
+        c.drawRect(fr, paint(rgb, (0.55 + 0.4 * lit) * a, stroke=8 + 4 * lit))
+        c.drawCircle(fr.left() - 40, fr.top() + 10, 16, paint(rgb, (0.7 + 0.3 * lit) * a))
+
+
+class Loupe(Item):
+    """ch3 B: a magnifier over the right end of a bar: a small ring at the bar's end (sx, sy, r0), two leader lines and a
+    big lens (x, y, R) that shows the bar's end magnified (its last `span` of the bar's length across 1.5 R): gold body,
+    the last `frac` of the bar lit SIGNAL BLUE from t_lit, then bare board. A tiny share made visible (30¢ of $100).
+    Loupe(sx, sy, r0, x, y, R, t_in, frac, t_lit, span=0.01, bar_h=0.62)"""
+    z = 52
+
+    def __init__(self, sx, sy, r0, x, y, R, t_in, frac, t_lit, span=0.01, bar_h=0.62, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.sx, self.sy, self.r0, self.x, self.y, self.R = sx, sy, r0, x, y, R
+        self.frac, self.t_lit, self.span, self.bar_h = frac, t_lit, span, bar_h
+
+    def sliver_x(self):
+        """centre x of the lit share inside the lens"""
+        xe = self.x + self.R * 0.42
+        return xe - self.frac * (1.5 * self.R / self.span) / 2
+
+    def check_rect(self, res):
+        return (self.x - self.R - 20, self.y - self.R - 20, self.x + self.R + 20, self.y + self.R + 20), "Sign Loupe"
+
+    def bounds(self, res):
+        l = min(self.sx - self.r0, self.x - self.R) - 200; r = max(self.sx + self.r0, self.x + self.R) + 200
+        tp = min(self.sy - self.r0, self.y - self.R) - 200; b = max(self.sy + self.r0, self.y + self.R) + 200
+        return skia.Rect.MakeLTRB(l, tp, r, b)
+
+    def cues(self):
+        out = [("pop", self.t_in, 0.5, {})] if self.t_in > 0.05 else []
+        out += [("pop", self.t_lit, 0.4, {})] if self.t_lit > 0.05 else []
+        return out if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        g = ease_out_back(ramp(t, self.t_in, 0.45), 1.2)
+        R = self.R * max(0.02, g)
+        # the small ring on the bar, the leader lines (outer tangents)
+        rp = paint(SILK, 0.85 * a, stroke=10)
+        c.drawCircle(self.sx, self.sy, self.r0, rp)
+        dx, dy = self.x - self.sx, self.y - self.sy
+        d = math.hypot(dx, dy) or 1.0
+        ux, uy = dx / d, dy / d
+        nx, ny = -uy, ux
+        lp = paint(SILK, 0.55 * a, stroke=7)
+        for s in (-1, 1):
+            c.drawLine(self.sx + s * nx * self.r0, self.sy + s * ny * self.r0, self.x + s * nx * R, self.y + s * ny * R, lp)
+        # the lens
+        c.drawCircle(self.x + 20, self.y + 30, R, paint((0, 0, 0), 0.5 * a, blur=40))
+        c.save()
+        clip = skia.Path(); clip.addCircle(self.x, self.y, R)
+        c.clipPath(clip, skia.ClipOp.kIntersect, True)
+        c.drawCircle(self.x, self.y, R, paint(MASK_DK, a))
+        k = 1.5 * R / self.span                                  # lens px per unit of the bar's length
+        xe = self.x + R * 0.42
+        bh = self.bar_h * R
+        body = skia.Rect.MakeLTRB(self.x - R * 1.2, self.y - bh / 2, xe, self.y + bh / 2)
+        rr = bh * 0.14
+        c.drawRoundRect(body.makeOffset(10, 16), rr, rr, paint((0, 0, 0), 0.4 * a, blur=20))
+        c.drawRoundRect(body, rr, rr, paint(GOLD_DK, a))
+        c.drawRoundRect(skia.Rect.MakeLTRB(body.left(), body.top(), xe - bh * 0.04, body.bottom() - bh * 0.05), rr, rr, paint(GOLD, a))
+        c.drawRoundRect(skia.Rect.MakeLTRB(body.left(), body.top() + bh * 0.1, xe - bh * 0.3, body.top() + bh * 0.22), rr * 0.5,
+                        rr * 0.5, paint(GOLD_HI, 0.5 * a))
+        v = ramp(t, self.t_lit, 0.3)
+        if v > 0:
+            xs = xe - self.frac * k
+            sl = skia.Rect.MakeLTRB(xs, body.top(), xe, body.bottom())
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(body, rr, rr), skia.ClipOp.kIntersect, True)
+            c.drawRect(sl, paint(ACCENT_FILL, a * v))
+            c.drawRect(skia.Rect.MakeLTRB(xs, body.top() + bh * 0.1, xs + (xe - xs) * 0.5, body.top() + bh * 0.22),
+                       paint(ACCENT_GLOW, 0.5 * a * v))
+            c.restore()
+            c.drawRect(sl.makeOutset(10, 10), paint(ACCENT, 0.35 * a * v, stroke=8, blur=6))
+        # glass: a soft highlight arc
+        hp = paint((255, 255, 255), 0.10 * a, stroke=R * 0.10); hp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawArc(skia.Rect.MakeXYWH(self.x - R * 0.82, self.y - R * 0.82, R * 1.64, R * 1.64), 200, 70, False, hp)
+        c.restore()
+        c.drawCircle(self.x, self.y, R, paint(SILK, 0.92 * a, stroke=16))
+        c.drawCircle(self.x, self.y, R + 22, paint(CHIP_HI, 0.6 * a, stroke=10))
+
+
+class PriceTag(Item):
+    """ch2 F: a paper price tag on a string (an illustration): a small 'PRICE' and the price in dark ink; under them a
+    thin bar of what the price pays for, whose right-hand `frac` (the swipe fee) lights blue at fee_t with a ring and a
+    small line of type under it (`fee_label`). PriceTag(x, y, w, h, t_in, price="$100", frac=0.022, fee_t=None, rot=-3)"""
+    z = 40
+
+    def __init__(self, x, y, w, h, t_in, price="$100", frac=0.022, fee_t=None, fee_label="", rot=-3.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.price, self.frac, self.fee_t, self.rot = x, y, w, h, price, frac, fee_t, rot
+        self.fee_label = fee_label
+
+    def check_rect(self, res):
+        th = math.radians(self.rot); c_, s_ = abs(math.cos(th)), abs(math.sin(th))
+        W_, H_ = self.w * c_ + self.h * s_, self.w * s_ + self.h * c_
+        return (self.x - W_ / 2, self.y - H_ / 2, self.x + W_ / 2, self.y + H_ / 2), "Print Tag"
+
+    def bounds(self, res):
+        R = max(self.w, self.h) * 0.9 + 400
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        out = [("slide", self.t_in, 0.4, {})] if self.t_in > 0.05 else []
+        if self.fee_t is not None and self.fee_t > 0.05:
+            out.append(("pop", self.fee_t, 0.45, {}))
+        return out if self.sfx else []
+
+    def draw(self, c, res, t):
+        s, a, lift = drop_anim(t, self.t_in, 0.45)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        W, H = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 2.0 * lift); c.scale(s, s)
+        nose = H * 0.42
+        p = skia.Path()
+        p.moveTo(-W / 2 + nose, -H / 2); p.lineTo(W / 2, -H / 2); p.lineTo(W / 2, H / 2); p.lineTo(-W / 2 + nose, H / 2)
+        p.lineTo(-W / 2, 0); p.close()
+        c.save(); c.translate(14, 24 + 50 * lift); c.drawPath(p, paint((0, 0, 0), 0.45 * a, blur=30 + 40 * lift)); c.restore()
+        c.drawPath(p, paint(PAPER, a))
+        c.save(); c.clipPath(p, skia.ClipOp.kIntersect, True)
+        paper_fill(c, res, skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H), 0.15 * a, 1.0)
+        c.restore()
+        hx = -W / 2 + nose * 0.62
+        c.drawCircle(hx, 0, H * 0.07, paint((60, 64, 60), 0.85 * a))
+        c.drawCircle(hx, 0, H * 0.07, paint(PAPER_MUTE, a, stroke=6))
+        sp = paint((214, 208, 190), 0.9 * a, stroke=10)               # the string
+        st = skia.Path(); st.moveTo(hx, 0); st.cubicTo(hx - W * 0.2, -H * 0.2, hx - W * 0.25, -H * 0.55, hx - W * 0.12, -H * 0.85)
+        c.drawPath(st, sp)
+        lx = -W / 2 + nose + W * 0.06
+        rx = W / 2 - W * 0.07
+        draw_text(c, res, "PRICE", lx, -H / 2 + H * 0.24, H * 0.13, "cond", PAPER_MUTE, a, 0.12, "left")
+        draw_text(c, res, self.price, lx, H * 0.16, H * 0.42, "cond", PAPER_INK, a, 0.02, "left")
+        # what the price pays for: one thin bar; its last `frac` is the swipe fee
+        by, bh = H * 0.27, H * 0.075
+        bar = skia.Rect.MakeLTRB(lx, by, rx, by + bh)
+        c.drawRoundRect(bar, bh * 0.3, bh * 0.3, paint((196, 186, 160), a))
+        v = ramp(t, self.fee_t, 0.3) if self.fee_t is not None else 0.0
+        if v > 0:
+            xs = rx - (rx - lx) * self.frac
+            c.drawRect(skia.Rect.MakeLTRB(xs, by, rx, by + bh), paint(ACCENT_DEEP, a * v))
+            rr_ = max(bh * 0.9, 34)
+            c.drawCircle((xs + rx) / 2, by + bh / 2, rr_ * (1.6 - 0.6 * ease_out_cubic(v)), paint(ACCENT_DEEP, 0.9 * a * v, stroke=7))
+            if self.fee_label:
+                draw_text(c, res, self.fee_label, rx, by + bh + H * 0.17, H * 0.145, "cond", ACCENT_DEEP, a * v, 0.05, "right")
+        c.restore()
+
+
+class ShareBar(Item):
+    """An amount as a gold bar whose share `frac` (from the left) lights SIGNAL BLUE at t_part, growing over dur (profit
+    per $1 of revenue). ShareBar(x0, y, w, h, t_in, frac, t_part, dur=0.6)  (x0 = left end, y = centre line)
+    part_x() = the right end of the blue share."""
+    z = 36
+
+    def __init__(self, x0, y, w, h, t_in, frac, t_part, dur=0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.w, self.h, self.frac, self.t_part, self.dur = x0, y, w, h, frac, t_part, dur
+
+    def part_x(self):
+        return self.x0 + self.w * self.frac
+
+    def check_rect(self, res):
+        return (self.x0, self.y - self.h / 2, self.x0 + self.w, self.y + self.h / 2), "Sign Bar"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 300, self.y - self.h - 300, self.w + 600, self.h * 2 + 600)
+
+    def cues(self):
+        return [("pop", self.t_part, 0.45, {})] if (self.sfx and self.t_part > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        h, r = self.h, self.h * 0.16
+        body = skia.Rect.MakeXYWH(self.x0, self.y - h / 2, self.w, h)
+        c.drawRoundRect(body.makeOffset(10, 16), r, r, paint((0, 0, 0), 0.4 * a, blur=24))
+        c.drawRoundRect(body, r, r, paint(GOLD_DK, a))
+        c.drawRoundRect(skia.Rect.MakeLTRB(body.left(), body.top(), body.right() - h * 0.05, body.bottom() - h * 0.06), r, r, paint(GOLD, a))
+        c.drawRoundRect(skia.Rect.MakeLTRB(body.left() + h * 0.12, body.top() + h * 0.1, body.left() + self.w * 0.75,
+                                           body.top() + h * 0.22), r * 0.5, r * 0.5, paint(GOLD_HI, 0.5 * a))
+        u = ease_out_cubic(ramp(t, self.t_part, self.dur))
+        if u > 0:
+            xr = self.x0 + max(h * 0.12, self.w * self.frac * u)
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(body, r, r), skia.ClipOp.kIntersect, True)
+            c.drawRect(skia.Rect.MakeLTRB(self.x0, body.top(), xr, body.bottom()), paint(ACCENT_FILL, a))
+            c.drawRect(skia.Rect.MakeLTRB(self.x0, body.top() + h * 0.1, xr, body.top() + h * 0.22), paint(ACCENT_GLOW, 0.45 * a))
+            c.restore()
+            c.drawLine(xr, body.top() - 16, xr, body.bottom() + 16, paint(ACCENT, a, stroke=8))
+
+
+class Shine(Item):
+    """A bright band of light that sweeps once across a rect (left -> right) over dur, clipped to it (screen blend):
+    money flowing through a bar. Shine(x0, y0, x1, y1, t_in, dur=0.8, radius=30, passes=1)"""
+    z = 37
+
+    def __init__(self, x0, y0, x1, y1, t_in, dur=0.8, radius=30, passes=1, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.r, self.dur, self.radius, self.passes = (x0, y0, x1, y1), dur, radius, passes
+
+    def bounds(self, res):
+        x0, y0, x1, y1 = self.r
+        return skia.Rect.MakeLTRB(x0 - 200, y0 - 200, x1 + 200, y1 + 200)
+
+    def draw(self, c, res, t):
+        x0, y0, x1, y1 = self.r
+        a = self.fade(t)
+        for k in range(self.passes):
+            u = ramp(t, self.t_in + k * self.dur * 0.6, self.dur)
+            if not 0 < u < 1 or a <= 0:
+                continue
+            bw = (x1 - x0) * 0.22
+            cx = x0 - bw + (x1 - x0 + 2 * bw) * ease_in_out(u)
+            g = skia.GradientShader.MakeLinear([skia.Point(cx - bw, y0), skia.Point(cx + bw, y0)],
+                                               [color(GOLD_HI, 0.0), color((255, 250, 225), 0.75 * a), color(GOLD_HI, 0.0)],
+                                               [0.0, 0.5, 1.0])
+            p = skia.Paint(); p.setShader(g); p.setBlendMode(skia.BlendMode.kScreen)
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x0, y0, x1, y1), self.radius, self.radius),
+                                  skia.ClipOp.kIntersect, True)
+            c.drawRect(skia.Rect.MakeLTRB(x0, y0, x1, y1), p)
+            c.restore()

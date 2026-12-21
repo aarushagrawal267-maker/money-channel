@@ -336,3 +336,51 @@ assert 2024 - 2015 == 9                             # line 55: "the highest shar
 assert 2026 - 2021 == 5                             # line 59: "Five years earlier" (Q3 2026 vs 2021)
 assert 2024 - 2022 == 2                             # line 64: "up fifty-two percent in just two years" (2022 -> 2024)
 assert 2023 - 2021 == 2                             # line 60: "Within two years it passed twenty-two" (2021 16.45 -> 2023 22.15)
+
+# ==================================================================== film-only checks (stage 2, 21 Dec 2026): chapters II and III
+# Arithmetic on the verbatim figures above, rounded for the screen; every rounding asserted. Nothing new is sourced here.
+# ---- chapter 2 (II · THE SWIPE FEE)
+TIERS = [("Basic", "BASIC", "plain"), ("Rewards", "REWARDS", "rewards"), ("Premium", "PREMIUM", "premium"),
+         ("Top tier", "TOP TIER", "top")]                       # (IRF key, the old video's label, the PayCard drawing)
+assert [k for k, _, _ in TIERS] == list(IRF) == list(TIER_NAMES)
+FEE_MAX = 2.50                                       # ch2 C's fee meters' full scale ($): every card tier's fee fits
+assert max(fee.values()) < FEE_MAX
+assert sorted(fee.values()) == [fee[k] for k, _, _ in TIERS]      # "the fancier the card, the bigger the fee"
+PREM_FEE = fee["Premium"]                            # $2.20 on the $100 example (premium rewards card, retail)
+PREM_FRAC = PREM_FEE / SALE                          # 2.2 % of the $100 bar
+assert abs(PREM_FRAC - 0.022) < 1e-12
+FORMULA_S = ("2.10%", "× $100", "+ 10¢", "= " + FEE_S["Premium"])   # 2.10% x $100 + 10¢ = $2.20
+assert FORMULA_S[0] == f"{IRF['Premium'][0] * 100:.2f}%" and abs(SALE * IRF["Premium"][0] + IRF["Premium"][1] - PREM_FEE) < 1e-9
+assert FORMULA_S[3] == "= $2.20" and int(round(IRF["Premium"][1] * 100)) == 10
+STORES = [("Supermarket", "SUPERMARKET"), ("Retail store", "RETAIL STORE"), ("Travel", "TRAVEL"), ("Restaurant", "RESTAURANT")]
+assert [k for k, _ in STORES] == list(IRF_PREMIUM_BY_STORE)
+RATE_STORE_S = {k: f"{r * 100:.2f}%" + (f" + {int(round(f_ * 100))}¢" if f_ else "") for k, (r, f_) in IRF_PREMIUM_BY_STORE.items()}
+assert RATE_STORE_S == {"Supermarket": "1.65% + 5¢", "Retail store": "2.10% + 10¢", "Travel": "2.40% + 10¢", "Restaurant": "2.60%"}
+assert fee_store["Retail store"] == fee["Premium"]  # the same premium card at a plain retail store: B's $2.20
+KEEPS_FRAC = store_keeps / SALE                      # 97.8 % of the bar goes on to the store
+assert abs(KEEPS_FRAC + PREM_FRAC - 1) < 1e-12
+CUT2_PADS = pads(CUT2_V)                             # ≈ 2% x $3.6T drawn as pads (no "$72B" typed: the voice says
+assert CUT2_PADS == 72 and 10 <= CUT2_PADS < 100     # "tens of billions"; 72 pads ARE tens of billions)
+IRF_NOTE = "IRF = INTERCHANGE REIMBURSEMENT FEE"
+SRC_VIRF_2 = "VISA USA DEFAULT RATES · CONSUMER CREDIT · RETAIL · CARD PRESENT"
+NEGOTIATE = "LARGE STORES CAN NEGOTIATE LOWER RATES"   # [VIRF] "large merchants can negotiate lower"
+NOT_SHOWN = "STORES ALSO PAY NETWORK AND PROCESSOR FEES (NOT SHOWN)"   # the DATING header: "stores also pay ... not shown"
+# ---- chapter 3 (III · THE NETWORK'S SLICE)
+V_GROSS_TOT = sum(V_GROSS.values())                  # revenue before client incentives
+V_GROSS_S = B(V_GROSS_TOT)
+V_LINES_S = [("SERVICE", B(V_GROSS["service"])), ("DATA PROCESSING", B(V_GROSS["data"])),
+             ("INTERNATIONAL", B(V_GROSS["intl"])), ("OTHER", B(V_GROSS["other"]))]
+assert V_GROSS_S == "$64.2B"
+assert V_LINES_S == [("SERVICE", "$19.9B"), ("DATA PROCESSING", "$23.4B"), ("INTERNATIONAL", "$15.3B"), ("OTHER", "$5.7B")]
+V_REV_PADS, V_NI_PADS, V_INC_PADS, V_GROSS_PADS = pads(V_REV), pads(V_NI), pads(V_INCENTIVES), pads(V_GROSS_TOT)
+assert abs(V_REV_PADS + V_INC_PADS - V_GROSS_PADS) < 0.01 and V_NI_PADS < V_REV_PADS
+assert (round(V_REV_PADS, 1), round(V_NI_PADS, 1), round(V_INC_PADS, 1), round(V_GROSS_PADS, 1)) == (45.9, 23.5, 18.3, 64.2)
+V_SLICE_FRAC = v_per_100 / 100                       # 30¢ of a $100 bar: 0.3 %
+assert 0.0029 < V_SLICE_FRAC < 0.0031
+V_MARGIN_FRAC, COSTCO_FRAC = v_margin, COSTCO_MARGIN   # 51¢ and 3¢ of a $1 bar
+assert 0.51 < V_MARGIN_FRAC < 0.52 and 0.029 < COSTCO_FRAC < 0.031
+V_PER100_LBL = "≈ " + V_PER100_S                     # "≈ 30¢"
+SRC_COSTCO_2 = "COSTCO FY2026 · NET INCOME $9.2B ON $303.2B REVENUE"
+assert SRC_COSTCO_2.split(" · ")[1] == SRC_COSTCO.split(": ")[1]
+V_KEEP_S = f"{V_NI_S} ON {V_REV_S} REVENUE"          # "$23.5B ON $45.9B REVENUE"
+assert V_KEEP_S == "$23.5B ON $45.9B REVENUE"

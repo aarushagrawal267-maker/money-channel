@@ -107,17 +107,27 @@
   {
    "id": "R0b",
    "what": "The unit: ONE GOLD PAD = $1 BILLION (drawn pads; hollow pads = money that went elsewhere)",
-   "where": "ch1 A and later chapters"
+   "where": "ch1 A, ch2 F (72 pads: about 2% of $3.6T), ch3 B, C, E and later chapters"
   },
   {
    "id": "R0c",
    "what": "Generic payment cards (no brand, no number, no real card design), party chips (YOU, YOUR BANK, NETWORK, STORE, STORE'S BANK), statement slips (illustrations, not real statements), LEDs, tick marks",
-   "where": "ch1 B-F and later chapters"
+   "where": "ch1 B-F, ch2 A-F, ch3 A, D, F and later chapters"
   },
   {
    "id": "R1",
    "what": "Typeset excerpt of Visa's fiscal 2026 Form 10-K (filed Nov 5, 2026), quoting only its real words as the old spec records them: 'Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders...'; labelled TYPESET EXCERPT OF ITS OWN WORDS on screen",
    "where": "ch1 E"
+  },
+  {
+   "id": "R2",
+   "what": "Typeset excerpt of Visa's fiscal 2026 Form 10-K (filed Nov 5, 2026), quoting only its real words as the old spec records them: 'Generally, IRFs are paid by acquirers to issuers.'; labelled TYPESET EXCERPT OF ITS OWN WORDS on screen, with IRF = INTERCHANGE REIMBURSEMENT FEE under it",
+   "where": "ch2 A"
+  },
+  {
+   "id": "R3",
+   "what": "Drawn explainers of the old spec's figures (illustrations, not documents): fee meters (LED bar-graph parts), a rate table etched in silkscreen (Visa's published default rates, Oct 24, 2026), a paper price tag, a magnifier on a $100 bar, $1 share bars, IC footprints with no part fitted",
+   "where": "ch2 B-F, ch3 B-F"
   }
  ]
 }

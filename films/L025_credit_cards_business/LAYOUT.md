@@ -109,7 +109,8 @@ static text. Do not type what the voice says word for word (3+ words; years too)
   FEES ticked; F 17-20 the loop: 1 · REQUEST (a blue signal YOU -> STORE -> STORE'S BANK -> NETWORK -> YOUR BANK),
   2 · APPROVED (LED), 3 · THE $100 COMES BACK (gold pads the other way), three − ? cuts, the one your bank keeps ringed,
   the arrow out down the bus.
-- **Ch 2 II · THE SWIPE FEE (stage 2)**: A 21-22 INTERCHANGE · SWIPE FEE; the flow STORE -> STORE'S BANK -> (network) ->
+- **Ch 2 II · THE SWIPE FEE (BUILT in stage 2: what it shows is in `chapters/ch02.py`'s docstring and STATE.md; the plan
+  as written)**: A 21-22 INTERCHANGE · SWIPE FEE; the flow STORE -> STORE'S BANK -> (network) ->
   YOUR BANK as chips (callback of 1F) with the 10-K's own words "Generally, IRFs are paid by acquirers to issuers."
   (`F.Q_IRF`, a typeset excerpt: add recreation R2); B 23-24 the $100 as a `MoneyBar`, $2.20 cut off in blue on "two
   dollars", 2.10% + 10¢, PREMIUM REWARDS · VISA · `F.D_VIRF` (P02, the terminal, as the store's side); C 25-26 four generic
@@ -119,7 +120,8 @@ static text. Do not type what the voice says word for word (3+ words; years too)
   to YOUR BANK (gold beads), $97.80 to the store, BEFORE ITS OWN PROCESSING FEES; F 32-37 $3.6T bought on cards (2024,
   CFPB), ≈ 2% × $3.6T = TENS OF BILLIONS (`F.CUT2_S`; do not show $72B as a reported figure), a price tag with the fee
   inside it, YOU never see it, cash payers too (a cash icon), arrow out UP.
-- **Ch 3 III · THE NETWORK'S SLICE (stage 2)**: A 38-39 the NETWORK chip, $15.3T PAID ON VISA CARDS · `F.D_VISA` (P03
+- **Ch 3 III · THE NETWORK'S SLICE (BUILT in stage 2: see `chapters/ch03.py`'s docstring and STATE.md; the plan as
+  written)**: A 38-39 the NETWORK chip, $15.3T PAID ON VISA CARDS · `F.D_VISA` (P03
   again or not); B 40-42 $45.9B as 45.9 pads, ≈ 30¢ PER $100 (`F.V_PER100_S`) as a sliver of a $100 bar; C 43-45 23.5 of
   the 45.9 pads lit blue: $23.5B NET INCOME, 51¢ per $1 vs COSTCO 3¢ (P06; `F.SRC_COSTCO`); D 46-48 NO LOANS -> NO CREDIT
   LOSSES (an empty vault slot), the risk and the rewards sit with YOUR BANK; E 49 $18.3B CLIENT INCENTIVES (to banks and
@@ -162,13 +164,14 @@ of 57 %), `film.fade_out` 0.6. The placeholder in `scene.py` does the lift-off a
 | Id | What | Creator · licence | Planned use |
 |---|---|---|---|
 | P01 | A hand taps a card on a handheld terminal (no brand legible) | rawpixel.com (photographer not named) · CC0 | ch1 C (used) |
-| P02 | A card terminal on a store counter | JeepersMedia · CC BY 2.0 | ch2 (the store's side) |
-| P03 | Visa's headquarters, San Francisco | sarahstierch · CC0 | ch1 E (used); ch3 may reuse |
+| P02 | A card terminal on a store counter | JeepersMedia · CC BY 2.0 | ch2 B (used) |
+| P03 | Visa's headquarters, San Francisco | sarahstierch · CC0 | ch1 E (used; not reused in ch3) |
 | P04 | The Federal Reserve's Eccles Building | Ken_Mayer · CC BY 2.0 | ch4 D (G.19) |
 | P05 | The cornerstone of the Federal Reserve Bank of New York | epicharmus · CC BY 2.0 | ch4 C ($1.29T) |
-| P06 | A Costco warehouse sign | ccPixs.com · CC BY 2.0 | ch3 C (3¢) |
-| P07 | A supermarket aisle with price signs | rutlo · CC BY 2.0 | ch2 D (the grocery run) |
+| P06 | A Costco warehouse sign | ccPixs.com · CC BY 2.0 | ch3 C (used: 3¢) |
+| P07 | A supermarket aisle with price signs | rutlo · CC BY 2.0 | ch2 D (used: the rate table) |
 | P08 | A planner page with bills' due dates | trenttsd · CC BY 2.0 | ch4 A (the due date) |
 
 Recreations (`photos.json` `recreations`): R0 (the board), R0b (the pads), R0c (generic cards, party chips, statement
-slips: illustrations), R1 (the Visa 10-K excerpt, ch1 E). Add R2 for ch2's IRF excerpt if it is typeset.
+slips: illustrations), R1 (the Visa 10-K excerpt, ch1 E), R2 (the IRF excerpt, ch2 A), R3 (stage 2's drawn explainers:
+fee meters, the silkscreen rate table, the price tag, the loupe, $1 share bars, empty footprints).

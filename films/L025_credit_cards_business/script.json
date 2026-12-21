@@ -160,124 +160,124 @@
      "id": 21,
      "text": "That's the interchange fee, also called the swipe fee.",
      "spoken": "That's the interchange fee, also called the swipe fee.",
-     "hero": "ch2 A (plan): INTERCHANGE · THE SWIPE FEE",
-     "typed": "INTERCHANGE"
+     "hero": "ch2 A: INTERCHANGE FEE lights blue on 'interchange', A.K.A. SWIPE FEE on 'swipe'; a typeset excerpt of Visa's FY2026 10-K (R2); the fee's path as a chain of dark chips YOUR BANK · NETWORK · STORE'S BANK · STORE",
+     "typed": "INTERCHANGE FEE · A.K.A. SWIPE FEE · VISA FORM 10-K · FISCAL 2026 · FILED NOV 5, 2026 · TYPESET EXCERPT OF ITS OWN WORDS · IRF = INTERCHANGE REIMBURSEMENT FEE · YOUR BANK · NETWORK · STORE'S BANK · STORE"
     },
     {
      "id": 22,
      "text": "The store pays it, and it goes to the bank that issued your card.",
      "spoken": "The store pays it, and it goes to the bank that issued your card.",
-     "hero": "ch2 A: chips STORE -> STORE'S BANK -> NETWORK -> YOUR BANK, the fee's path lit; the 10-K's 'Generally, IRFs are paid by acquirers to issuers.' as a typeset excerpt",
-     "typed": "(the 10-K's own words)"
+     "hero": "ch2 A: STORE lights on 'store'; gold fee beads run STORE -> STORE'S BANK -> NETWORK -> YOUR BANK (lit, ping on 'bank'); 'acquirers' marked and THE ACQUIRER lit on 'pays', 'issuers' and THE ISSUER on 'issued'",
+     "typed": "THE ISSUER · E.G. VISA, MASTERCARD · THE ACQUIRER · THE MERCHANT (the excerpt: Visa's own words)"
     },
     {
      "id": 23,
      "text": "On a $100 purchase with a premium rewards card, Visa's published rate works out to $2.20.",
      "spoken": "On a one hundred dollar purchase with a premium rewards card, Visa's published rate works out to two dollars and twenty cents.",
-     "hero": "ch2 B: P02 (a terminal); the $100 as a gold bar, $2.20 cut off in blue on 'two dollars'; PREMIUM REWARDS · VISA · RATES EFFECTIVE OCT 24, 2026",
-     "typed": "$100 · $2.20 · RATES EFFECTIVE OCT 24, 2026"
+     "hero": "ch2 B: P02 (a card terminal on a store counter); the $100 gold bar pings on 'hundred'; PREMIUM CARD on 'premium'; VISA'S DEFAULT RATE on 'published'; on 'two dollars' a 2.2 % nick drops off the bar and $2.20 lands (SWIPE FEE, PAID BY THE STORE)",
+     "typed": "THE STORE'S SIDE OF ONE $100 TAP · $100 · PREMIUM CARD · SWIPE FEE · PAID BY THE STORE · $2.20 · VISA'S DEFAULT RATE · PREMIUM CARD, RETAIL · PHOTO: A CARD TERMINAL ON A STORE COUNTER · VISA USA DEFAULT RATES · CONSUMER CREDIT · RETAIL · CARD PRESENT · PREMIUM CARD = SIGNATURE PREFERRED · RATES EFFECTIVE OCT 24, 2026 · LARGE STORES CAN NEGOTIATE LOWER RATES"
     },
     {
      "id": 24,
      "text": "That's 2.1% of the sale, plus 10 cents.",
      "spoken": "That's two point one percent of the sale, plus ten cents.",
-     "hero": "ch2 B: 2.10% + 10¢",
-     "typed": "2.10% + 10¢",
+     "hero": "ch2 B: the formula etched in silkscreen lights piece by piece: 2.10% on 'two point one', × $100 on 'sale', + 10¢ on 'ten', = $2.20 on 'cents'",
+     "typed": "2.10% × $100 + 10¢ = $2.20",
      "gap_after": 0.55
     },
     {
      "id": 25,
      "text": "And the fancier the card, the bigger the fee.",
      "spoken": "And the fancier the card, the bigger the fee.",
-     "hero": "ch2 C: four generic cards, plain -> top tier",
-     "typed": "BASIC · REWARDS · PREMIUM · TOP TIER"
+     "hero": "ch2 C: four fee meters (upright LED bar-graph parts, one scale) over four generic cards plain -> top tier, laid out with ? fees; the cards' chips ping in turn on 'fancier', the meters' frames light blue on 'bigger'",
+     "typed": "BASIC · REWARDS · PREMIUM · TOP TIER · 1.51% + 10¢ · 1.65% + 10¢ · 2.10% + 10¢ · 2.30% + 10¢ · TRADITIONAL (ALL OTHER) · TRADITIONAL REWARDS · SIGNATURE PREFERRED · INFINITE (SPEND QUALIFIED) · VISA USA DEFAULT RATES · RATES EFFECTIVE OCT 24, 2026"
     },
     {
      "id": 26,
      "text": "A basic card costs the store $1.61. A top-tier card, $2.40.",
      "spoken": "A basic card costs the store a dollar sixty-one. A top-tier card, two dollars forty.",
-     "hero": "ch2 C: their fees on one scale: $1.61 / $1.75 / $2.20 / $2.40 (each on its word)",
+     "hero": "ch2 C: the gold columns rise and the fees land: $1.61 (blue) on 'sixty-one', $1.75, $2.20, then $2.40 (blue) on 'two'",
      "typed": "$1.61 · $1.75 · $2.20 · $2.40"
     },
     {
      "id": 27,
      "text": "Where you shop matters too.",
      "spoken": "Where you shop matters too.",
-     "hero": "ch2 D: four kinds of store (P07 the grocery aisle)",
-     "typed": "SUPERMARKET · RETAIL · TRAVEL · RESTAURANT"
+     "hero": "ch2 D: a rate table etched in silkscreen beside P07 (a supermarket aisle): the four store types light on 'shop'",
+     "typed": "ONE PREMIUM CARD · FOUR KINDS OF STORE · TYPE OF STORE · VISA RATE · ON $100 · SUPERMARKET · RETAIL STORE · TRAVEL · RESTAURANT · PHOTO: A SUPERMARKET AISLE"
     },
     {
      "id": 28,
      "text": "On that premium card, a $100 grocery run can cost the store $1.70. A restaurant meal, $2.60.",
      "spoken": "On that premium card, a hundred dollar grocery run can cost the store a dollar seventy. A restaurant meal, two sixty.",
-     "hero": "ch2 D: premium card by store: $1.70 / $2.20 / $2.50 / $2.60",
-     "typed": "$1.70 · $2.20 · $2.50 · $2.60",
+     "hero": "ch2 D: the rates light on 'premium'; SUPERMARKET banded blue on 'grocery', $1.70 on 'dollar seventy'; $2.20, $2.50 follow; RESTAURANT banded on 'restaurant', $2.60 on 'two sixty'",
+     "typed": "1.65% + 5¢ · 2.10% + 10¢ · 2.40% + 10¢ · 2.60% · $1.70 · $2.20 · $2.50 · $2.60 · SUPERMARKET = TIER I",
      "gap_after": 0.55
     },
     {
      "id": 29,
      "text": "So follow the hundred dollars.",
      "spoken": "So follow the hundred dollars.",
-     "hero": "ch2 E: the $100 bar again",
-     "typed": "$100"
+     "hero": "ch2 E: the $100 bar (AN EXAMPLE PURCHASE) pings on 'follow'; its end splits into a thin trace to YOUR BANK and a thick one to the STORE (laid out dark)",
+     "typed": "WHERE THE $100 ENDS UP · $100 · AN EXAMPLE PURCHASE · STORE · THE MERCHANT · YOUR BANK · THE ISSUER"
     },
     {
      "id": 30,
      "text": "The swipe fee goes to your bank.",
      "spoken": "The swipe fee goes to your bank.",
-     "hero": "ch2 E: −$2.20 runs to YOUR BANK as gold beads",
+     "hero": "ch2 E: on 'swipe' the 2.2 % nick drops and −$2.20 lands; gold beads run the thin trace to YOUR BANK (lit on 'bank')",
      "typed": "−$2.20"
     },
     {
      "id": 31,
      "text": "Before its own processing charges, the store ends up with about $97.80.",
      "spoken": "Before its own processing charges, the store ends up with about ninety-seven dollars and eighty cents.",
-     "hero": "ch2 E: $97.80 to the store",
-     "typed": "$97.80 · BEFORE ITS OWN PROCESSING FEES",
+     "hero": "ch2 E: the note on the stores' other fees lights on 'Before'; STORE lights; big gold beads run the thick trace; $97.80 lands on 'ninety-seven'",
+     "typed": "$97.80 · STORES ALSO PAY NETWORK AND PROCESSOR FEES (NOT SHOWN)",
      "gap_after": 0.55
     },
     {
      "id": 32,
      "text": "Now multiply that by every swipe in America.",
      "spoken": "Now multiply that by every swipe in America.",
-     "hero": "ch2 F: many taps (pulses on many traces)",
-     "typed": ""
+     "hero": "ch2 F: seven taps merge into one bus, beads on 'multiply'",
+     "typed": "EVERY SWIPE, ADDED UP · WHO PAYS IT?"
     },
     {
      "id": 33,
      "text": "In 2024, people bought $3.6 trillion of stuff on credit cards.",
      "spoken": "In twenty twenty-four, people bought three point six trillion dollars of stuff on credit cards.",
-     "hero": "ch2 F: $3.6T · 2024 · CFPB",
-     "typed": "$3.6T · 2024"
+     "hero": "ch2 F: $3.6T lands on 'three' (CREDIT CARD PURCHASES · 2024 DATA)",
+     "typed": "$3.6T · CREDIT CARD PURCHASES · 2024 DATA · CFPB, THE CONSUMER CREDIT CARD MARKET · DEC 30, 2025 · 2024 DATA"
     },
     {
      "id": 34,
      "text": "A cut of around 2% of that is tens of billions of dollars a year.",
      "spoken": "A cut of around two percent of that is tens of billions of dollars a year.",
-     "hero": "ch2 F: ≈ 2% × $3.6T = TENS OF BILLIONS (no $72B figure on screen)",
-     "typed": "≈ 2% × $3.6T",
+     "hero": "ch2 F: ≈ 2% on 'two', × $3.6T = on 'that'; 72 pads fill gold on 'tens' (≈ 2% of $3.6T as the unit; no $72B typed)",
+     "typed": "≈ 2% × $3.6T = · ONE PAD = $1 BILLION · PADS: A YEAR'S CUT AT ≈ 2%",
      "gap_after": 0.55
     },
     {
      "id": 35,
      "text": "And notice who never sees the fee: you.",
      "spoken": "And notice who never sees the fee: you.",
-     "hero": "ch2 F: YOU (a chip that never sees the fee)",
-     "typed": ""
+     "hero": "ch2 F: a paper price tag, $100; YOU lights on 'you' (SEES ONLY THE PRICE)",
+     "typed": "PRICE · $100 · YOU · SEES ONLY THE PRICE"
     },
     {
      "id": 36,
      "text": "It's built into the store's prices.",
      "spoken": "It's built into the store's prices.",
-     "hero": "ch2 F: a price tag with the fee inside it",
-     "typed": ""
+     "hero": "ch2 F: the tag's fee slice lights blue and is ringed on 'built' (SWIPE FEE INSIDE)",
+     "typed": "SWIPE FEE INSIDE"
     },
     {
      "id": 37,
      "text": "So everyone pays it. Even people paying with cash.",
      "spoken": "So everyone pays it. Even people paying with cash.",
-     "hero": "ch2 F: cash payers too; the arrow out up",
-     "typed": "",
+     "hero": "ch2 F: on 'everyone' both payers' traces light and gold runs up into the price; CASH lights, SAME PRICE on 'cash'; the arrow out UP",
+     "typed": "CASH · SAME PRICE",
      "gap_after": 2.4
     }
    ]
@@ -289,35 +289,35 @@
      "id": 38,
      "text": "Now, the network in the middle of every tap. Take Visa.",
      "spoken": "Now, the network in the middle of every tap. Take Visa.",
-     "hero": "ch3 A: the NETWORK chip",
-     "typed": "VISA"
+     "hero": "ch3 A: the NETWORK hub chip, traces fanning out on four sides, lights on 'network'; beads stream from 'every tap' (gold to the right); VISA lights on the chip on 'Visa'",
+     "typed": "NETWORK · VISA · FISCAL 2026 · YEAR TO SEPT 30, 2026"
     },
     {
      "id": 39,
      "text": "In its latest fiscal year, over $15 trillion was paid on Visa cards.",
      "spoken": "In its latest fiscal year, over fifteen trillion dollars was paid on Visa cards.",
-     "hero": "ch3 A: $15.3T PAID ON VISA CARDS · FISCAL 2026 (YEAR TO SEPT 30, 2026)",
-     "typed": "$15.3T · FISCAL 2026"
+     "hero": "ch3 A: $15.3T lands on 'fifteen'; NOMINAL PAYMENTS VOLUME lights on 'paid'",
+     "typed": "$15.3T · NOMINAL PAYMENTS VOLUME · ALL PAYMENTS MADE WITH VISA CARDS · VISA FORM 10-K · FISCAL YEAR TO SEPT 30, 2026 · FILED NOV 5, 2026"
     },
     {
      "id": 40,
      "text": "Visa's revenue was $45.9 billion.",
      "spoken": "Visa's revenue was forty-five point nine billion dollars.",
-     "hero": "ch3 B: 45.9 pads",
-     "typed": "$45.9B"
+     "hero": "ch3 B: $45.9B lands on 'forty-five' and 45.9 pads fill gold (20 a row); right: a $100 bar with a loupe on its end, laid out",
+     "typed": "VISA · NET REVENUE · FISCAL 2026 · $45.9B · ONE PAD = $1 BILLION · ITS SLICE OF EACH $100 PAID · $100"
     },
     {
      "id": 41,
      "text": "That's about 30 cents for every $100 paid.",
      "spoken": "That's about thirty cents for every hundred dollars paid.",
-     "hero": "ch3 B: ≈ 30¢ per $100 as a sliver of a $100 bar",
-     "typed": "≈ 30¢ · PER $100"
+     "hero": "ch3 B: in the loupe the bar's last 0.3 % lights blue and ≈ 30¢ lands on 'thirty'; PER $100 PAID on 'hundred'",
+     "typed": "≈ 30¢ · PER $100 PAID · = $45.9B ÷ $15.3T"
     },
     {
      "id": 42,
      "text": "A tiny slice of a giant flow.",
      "spoken": "A tiny slice of a giant flow.",
-     "hero": "ch3 B: the sliver vs the flow",
+     "hero": "ch3 B: the slice pings on 'slice'; a light sweeps the whole $100 bar on 'giant flow'",
      "typed": "",
      "gap_after": 0.8
     },
@@ -325,59 +325,59 @@
      "id": 43,
      "text": "Its net profit was $23.5 billion.",
      "spoken": "Its net profit was twenty-three point five billion dollars.",
-     "hero": "ch3 C: 23.5 of the 45.9 pads lit blue",
-     "typed": "$23.5B · NET INCOME"
+     "hero": "ch3 C: the same 45.9 pads; 23.5 light blue and $23.5B lands on 'twenty-three'",
+     "typed": "VISA · NET INCOME · FISCAL 2026 · $23.5B · OF $45.9B REVENUE · BLUE = PROFIT"
     },
     {
      "id": 44,
      "text": "That's about 51 cents in profit on every dollar of revenue.",
      "spoken": "That's about fifty-one cents in profit on every dollar of revenue.",
-     "hero": "ch3 C: 51¢ of each $1",
-     "typed": "51¢"
+     "hero": "ch3 C: PROFIT PER $1 OF REVENUE: Visa's $1 bar lights 51 % blue, 51¢ on 'fifty-one'",
+     "typed": "PROFIT PER $1 OF REVENUE · VISA · $1 · 51¢ · FISCAL 2026 · $23.5B ÷ $45.9B"
     },
     {
      "id": 45,
      "text": "Costco, for comparison, keeps about 3 cents.",
      "spoken": "Costco, for comparison, keeps about three cents.",
-     "hero": "ch3 C: P06 Costco 3¢ (FY2026)",
-     "typed": "3¢",
+     "hero": "ch3 C: P06 (a Costco sign) pings on 'Costco'; its $1 bar lights 3 %, 3¢ on 'three'",
+     "typed": "3¢ · FY2026 · $9.2B ÷ $303.2B · PHOTO: A COSTCO SIGN · COSTCO FY2026 · NET INCOME $9.2B ON $303.2B REVENUE",
      "gap_after": 0.55
     },
     {
      "id": 46,
      "text": "Why so much? Visa doesn't lend.",
      "spoken": "Why so much? Visa doesn't lend.",
-     "hero": "ch3 D: NO LOANS",
-     "typed": ""
+     "hero": "ch3 D: NETWORK | YOUR BANK, each over two IC footprints; NETWORK lights on 'Visa'; its first footprint has no part fitted: NO LOANS on 'lend'",
+     "typed": "NETWORK · YOUR BANK · NO LOANS · VISA FORM 10-K, FISCAL 2026: \"VISA IS NOT A FINANCIAL INSTITUTION\""
     },
     {
      "id": 47,
      "text": "So it never loses money when someone can't pay.",
      "spoken": "So it never loses money when someone can't pay.",
-     "hero": "ch3 D: NO CREDIT LOSSES",
-     "typed": ""
+     "hero": "ch3 D: NO CREDIT LOSSES on 'loses' (the second empty footprint, a ping on 'can't')",
+     "typed": "NO CREDIT LOSSES"
     },
     {
      "id": 48,
      "text": "Your bank takes that risk, and funds your rewards.",
      "spoken": "Your bank takes that risk, and funds your rewards.",
-     "hero": "ch3 D: the risk and the rewards sit with YOUR BANK",
-     "typed": ""
+     "hero": "ch3 D: YOUR BANK lights; parts drop into its footprints: LOANS on 'risk' (TAKES THE RISK), REWARDS on 'funds' with gold beads (FUNDS THE REWARDS on 'rewards')",
+     "typed": "LOANS · TAKES THE RISK · REWARDS · FUNDS THE REWARDS · YOUR BANK: THE ISSUER, WHICH LENDS"
     },
     {
      "id": 49,
      "text": "Visa even paid $18.3 billion in incentives to banks and partners, to win their business.",
      "spoken": "Visa even paid eighteen point three billion dollars in incentives to banks and partners, to win their business.",
-     "hero": "ch3 E: $18.3B CLIENT INCENTIVES · FISCAL 2026",
-     "typed": "$18.3B",
+     "hero": "ch3 E: $64.2B as 64.2 gold pads; on 'eighteen' the last 18.3 go hollow and $18.3B lands; CLIENT INCENTIVES on 'incentives'; gold beads run to CLIENTS (BANKS, PARTNERS), lit on 'banks'; $45.9B KEPT · NET REVENUE on 'win'",
+     "typed": "VISA · REVENUE BEFORE INCENTIVES · FISCAL 2026 · $64.2B · $18.3B · CLIENT INCENTIVES · CLIENTS · BANKS, PARTNERS · $45.9B KEPT · NET REVENUE · BEFORE INCENTIVES: SERVICE $19.9B · DATA PROCESSING $23.4B · INTERNATIONAL $15.3B · OTHER $5.7B · HOLLOW PADS = MONEY PAID OUT",
      "gap_after": 0.55
     },
     {
      "id": 50,
      "text": "So if the network takes only cents, where does your bank make its real money?",
      "spoken": "So if the network takes only cents, where does your bank make its real money?",
-     "hero": "ch3 F: the signal heads for YOUR BANK; ?; the arrow out down",
-     "typed": "?",
+     "hero": "ch3 F: NETWORK with ≈ 30¢ PER $100 (lit on 'cents', the $100 bar's end ringed); a blue signal runs to YOUR BANK (lit on 'bank'); a big ? on 'real'; the arrow out DOWN on 'money'",
+     "typed": "NETWORK · ≈ 30¢ PER $100 · $100 · YOUR BANK · THE ISSUER · ?",
      "gap_after": 2.4
     }
    ]

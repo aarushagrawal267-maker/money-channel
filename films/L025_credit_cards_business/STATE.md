@@ -3,9 +3,9 @@
 Long cinematic film, 1920x1080, **7:01.7 (421.68 s)**, 109 lines, 1279 spoken words, 6 takes. "How Credit Card Companies
 Really Make Money". Airs Friday 1 Jan 2027, 23:30 IST. Remake of `L004_credit_cards_business` (owner order: OLD RESEARCH
 ONLY; no new research). Built in 4 stages by separate agents (stage 1: 21 Dec 2026).
-**STATE: STAGE 1 DONE (21 Dec 2026).** Facts, script, the voice (FINAL, frozen), metadata, photos, layout, the scaffold and
-chapter 1 are done; chapters 2-6 and the finale are placeholders (the film builds and probes end to end). Next: stage 2
-(chapters 2 and 3). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (21 Dec 2026).** Facts, script, the voice (FINAL, frozen), metadata, photos, layout, the scaffold and
+chapters 1-3 are done; chapters 4-6 and the finale are placeholders (the film builds and probes end to end). Next: stage 3
+(chapters 4 and 5). Nothing is uploaded, scheduled, committed or pushed.
 
 Models for structure and quality: `films/L024_inflation/` and `films/L023_netflix_blockbuster/` (finished; the same 4-stage
 plan, the same `ctx` pattern, turns and end-screen method). This film must NOT look like them: it is **THE PAYMENT CIRCUIT:
@@ -206,13 +206,157 @@ LAYOUT.md.
   business breakdown (its badge). The upload pipeline reads `pillar` only for variety; change it if the owner prefers.
 - The film is 7:01.7: inside 7-9 minutes, at the short end (1,279 spoken words, quick lines).
 
+## Done (stage 2, 21 Dec 2026)
+
+- `facts.py`: a stage-2 block BELOW stage 1's (all asserted, arithmetic on the verbatim figures only): `TIERS` (IRF key, the
+  old labels BASIC / REWARDS / PREMIUM / TOP TIER, the `PayCard` tier), `FEE_MAX` 2.50 (2C's meter scale), `PREM_FEE` /
+  `PREM_FRAC` ($2.20 = 2.2 % of the $100 bar), `FORMULA_S` (2.10% · × $100 · + 10¢ · = $2.20), `STORES`, `RATE_STORE_S`
+  (1.65% + 5¢ / 2.10% + 10¢ / 2.40% + 10¢ / 2.60%), `KEEPS_FRAC`, `CUT2_PADS` (72: ≈ 2% × $3.6T as pads), `IRF_NOTE`,
+  `SRC_VIRF_2`, `NEGOTIATE`, `NOT_SHOWN` (the DATING header's "stores also pay network and processor fees"); `V_GROSS_TOT` /
+  `V_GROSS_S` $64.2B, `V_LINES_S` (SERVICE $19.9B, DATA PROCESSING $23.4B, INTERNATIONAL $15.3B, OTHER $5.7B), `V_REV_PADS`
+  45.9, `V_NI_PADS` 23.5, `V_INC_PADS` 18.3, `V_GROSS_PADS` 64.2 (tie out), `V_SLICE_FRAC` (0.3 %), `V_MARGIN_FRAC`,
+  `COSTCO_FRAC`, `V_PER100_LBL` "≈ 30¢", `SRC_COSTCO_2`, `V_KEEP_S`.
+- `items.py` (docstring updated): `FeeMeter` (an upright LED bar-graph part, gold column to value / vmax, one scale),
+  `Footprint` (an IC footprint with no part fitted; a `PartChip` of the same x, y, w, h drops onto it), `Loupe` (a magnifier
+  on a bar's end: the lens shows the last cents, the share lit blue; `sliver_x()`), `PriceTag` (paper tag on a string, its
+  price bar's last frac = the swipe fee lights blue + ring + a label), `ShareBar` ($1 bar, blue share from the left),
+  `Shine` (a light band sweeping a bar once).
+- `chapters/ch02.py`, `chapters/ch03.py` (each docstring lists its stations and hits).
+- `script.json` `hero` / `typed` of lines 21-50 rewritten to what is built (scratch `scratchpad/L025/heroes_s2.py`; text,
+  spoken and gap_after asserted unchanged); `beats.md` re-made (`make_beats.py`, 0 warnings, 7:01.7).
+- `photos.json`: R2 (the IRF excerpt, ch2 A) and R3 (drawn explainers: fee meters, the silkscreen rate table, the price
+  tag, the loupe, $1 share bars, empty footprints); R0b / R0c "where" updated. Photos now used: P01, P02 (2B), P03, P06
+  (3C), P07 (2D); P04, P05, P08 are for chapter 4.
+- `meta.json`: "the Visa 10-K excerpts are typeset recreations" (two excerpts now; +2 bytes, still far under 5,000).
+
+### What chapter 2 contains (`chapters/ch02.py`, column 2, travelled UP: 2A at y = 13,500 ... 2F at y = 0)
+- A (21-22): INTERCHANGE FEE (250, blue, lit on "interchange"), A.K.A. SWIPE FEE (on "swipe"); a typeset excerpt of Visa's
+  FY2026 10-K (R2, kicker VISA FORM 10-K · FISCAL 2026 · FILED NOV 5, 2026 / TYPESET EXCERPT OF ITS OWN WORDS): "Generally,
+  IRFs are paid by acquirers to issuers." + IRF = INTERCHANGE REIMBURSEMENT FEE; the fee's path as a chain of four chips
+  (1F's bottom row + the store): YOUR BANK · NETWORK · STORE'S BANK · STORE, laid out dark; STORE lights on "store", gold
+  fee beads run right -> left (each trace lit as they pass, arrowheads), YOUR BANK lit + ping on "bank"; "acquirers"
+  marked + THE ACQUIRER lit blue on "pays", "issuers" + THE ISSUER on "issued".
+- B (23-24): THE STORE'S SIDE OF ONE $100 TAP: P02 (PHOTO: A CARD TERMINAL / ON A STORE COUNTER); the $100 `MoneyBar`
+  (pings on "hundred"), a premium `PayCard` (PREMIUM CARD on "premium"); on "two dollars" the bar's 2.2 % nick drops off in
+  blue and $2.20 (300, blue) lands under it with SWIPE FEE / PAID BY THE STORE; VISA'S DEFAULT RATE · PREMIUM CARD, RETAIL on
+  "published"; the formula etched in silkscreen lights piece by piece: 2.10% ("two point one"), × $100 ("sale"), + 10¢
+  ("ten"), = $2.20 ("cents"). Notes: Visa USA default rates · consumer credit · retail · card present · premium card =
+  Signature Preferred; rates effective Oct 24, 2026 · large stores can negotiate lower rates.
+- C (25-26): FEE METERS: four `FeeMeter`s (one scale to $2.50) over four generic cards (plain, rewards, premium, top), the
+  fees as ? figures and each rate (1.51% + 10¢ ...) laid out; the cards' chips ping in turn on "fancier", the meters'
+  frames light blue on "bigger"; the gold columns rise and the fees land: $1.61 (blue) on "sixty-one", $1.75 and $2.20 in
+  the pause, $2.40 (blue) on "two"; labels BASIC / REWARDS / PREMIUM / TOP TIER light with their meters; Visa's product
+  names under them.
+- D (27-28): A RATE TABLE ETCHED IN SILKSCREEN beside P07 (PHOTO: A SUPERMARKET AISLE): ONE PREMIUM CARD · FOUR KINDS OF
+  STORE; columns TYPE OF STORE / VISA RATE / ON $100; the store types light on "shop" (line 27 is 1.1 s), the rates on
+  "premium"; SUPERMARKET banded blue on "grocery", $1.70 on "dollar seventy"; $2.20, $2.50 follow; RESTAURANT banded on
+  "restaurant", $2.60 on "two sixty".
+- E (29-31): WHERE THE $100 ENDS UP: the $100 bar (AN EXAMPLE PURCHASE, pings on "follow" / "hundred") splits at its end
+  into a thin trace (the fee) to YOUR BANK and a thick one (the rest) to the STORE; on "swipe" the nick drops and −$2.20
+  lands; gold beads run to YOUR BANK (lit on "bank"); STORES ALSO PAY NETWORK AND PROCESSOR FEES (NOT SHOWN) lights on
+  "Before"; STORE lights, big beads run the thick trace on "ends up", $97.80 lands on "ninety-seven".
+- F (32-37): left, EVERY SWIPE, ADDED UP: seven taps (pings) merge into one bus with beads from "multiply"; $3.6T lands on
+  "three" (CREDIT CARD PURCHASES · 2024 DATA); ≈ 2% lights on "two", × $3.6T = on "that", 72 pads fill gold on "tens" (ONE
+  PAD = $1 BILLION · PADS: A YEAR'S CUT AT ≈ 2%; CFPB source). Right, WHO PAYS IT?: a paper `PriceTag` $100; YOU lights on
+  "you" (SEES ONLY THE PRICE); the tag's fee slice lights and is ringed on "built" (SWIPE FEE INSIDE); on "everyone" both
+  payers' traces light and gold runs up into the price, CASH lights; SAME PRICE + ping on "cash"; the arrow out UP on
+  "cash". Last key `E(37) − 0.15`. Then scene.py's turn: U2 ($2.20 OF EVERY $100 / PAID BY THE STORE, IN YOUR PRICES), J3.
+
+### What chapter 3 contains (`chapters/ch03.py`, column 3, travelled DOWN: 3A at y = 0 ... 3F at y = 13,500)
+- A (38-39): a NETWORK hub chip (pins on four sides) with traces fanning out to the zone's edges, laid out in copper; it
+  lights on "network" and every trace turns blue; beads stream in and out from "every tap" (gold beads out to the right);
+  VISA lights on the chip on "Visa" (+ ping); right: FISCAL 2026 · YEAR TO SEPT 30, 2026 (lit on "fiscal"), $15.3T (400,
+  blue) on "fifteen", NOMINAL PAYMENTS VOLUME / ALL PAYMENTS MADE WITH VISA CARDS on "paid"; the 10-K source. 3A is laid
+  out at `L(38) − 0.1` because the J3 hold sees the zone's top 340 px.
+- B (40-42): VISA · NET REVENUE · FISCAL 2026: $45.9B on "forty-five" and 45.9 pads fill gold (the unit's grid: pad 66, gap
+  18, 20 a row); right, ITS SLICE OF EACH $100 PAID: one $100 bar with a `Loupe` on its end (the lens shows the bar's last
+  cents); on "thirty" the 0.3 % share lights blue in the lens and ≈ 30¢ lands (PER $100 PAID on "hundred", = $45.9B ÷
+  $15.3T); the slice pings on "slice"; a light sweeps the whole bar twice on "giant flow".
+- C (43-45): VISA · NET INCOME · FISCAL 2026: the same 45.9 pads (callback, gold from the arrival), 23.5 light blue and
+  $23.5B lands on "twenty-three" (OF $45.9B REVENUE; BLUE = PROFIT); right, PROFIT PER $1 OF REVENUE: two $1 `ShareBar`s on
+  one scale: VISA 51¢ (51 % blue) on "fifty-one" (FISCAL 2026 · $23.5B ÷ $45.9B), COSTCO 3¢ on "three" with P06 (PHOTO: A
+  COSTCO SIGN, pings on "Costco"; FY2026 · $9.2B ÷ $303.2B).
+- D (46-48): POPULATED VS EMPTY: NETWORK | YOUR BANK split by a silkscreen dashed divider; under each chip two
+  `Footprint`s; NETWORK lights on "Visa"; its footprints stay empty: NO LOANS (blue, the frame lit) on "lend", NO CREDIT
+  LOSSES on "loses" (ping on "can't"); YOUR BANK lights on "Your bank"; parts drop into its footprints: LOANS on "risk"
+  (TAKES THE RISK), REWARDS on "funds" with gold beads down its trace (FUNDS THE REWARDS on "rewards"). Notes: VISA FORM
+  10-K, FISCAL 2026: "VISA IS NOT A FINANCIAL INSTITUTION" · YOUR BANK: THE ISSUER, WHICH LENDS.
+- E (49, one 5.5 s line): VISA · REVENUE BEFORE INCENTIVES · FISCAL 2026: $64.2B as 64.2 gold pads (20 a row); on "eighteen"
+  the last 18.3 go HOLLOW and $18.3B lands; CLIENT INCENTIVES on "incentives"; gold beads run from the hollow pads to a
+  CLIENTS chip (BANKS, PARTNERS) lit on "banks"; $45.9B KEPT · NET REVENUE on "win" (callback). Notes: the four revenue
+  lines, the 10-K, HOLLOW PADS = MONEY PAID OUT.
+- F (50, 3.5 s): NETWORK with ≈ 30¢ PER $100 (lit on "cents"; the small $100 bar's end ringed); a blue signal runs to a big
+  YOUR BANK chip (THE ISSUER; lit + ping on "bank"); a big blue ? on "real"; the arrow out DOWN on "money". Last key
+  `E(50) − 0.15`. Then U3 (≈ 30¢ PER $100 / 51¢ PROFIT PER $1), J4.
+
+### Checked (stage 2, final code)
+- `out/contact_ch02.jpg` (34 stills: a still per line + the turn U1 -> J2 -> 2A, every glide, the hits, U2 -> J3) and
+  `out/contact_ch03.jpg` (30 stills: likewise, to U3 -> J4); `out/strips_ch02.jpg` (the turn 1->2, A->B ... E->F, the turn
+  2->3) and `out/strips_ch03.jpg` (A->B ... E->F, the turn 3->4): every glide shows the bus and its pulse between two
+  zones, no empty frame; the joins at J2 -> 2A, J3 -> 3A and U3 -> J4 are clean.
+- `scratchpad/L025/tools/margin.py films/L025_credit_cards_business 63.6 169.5` finds nothing closer than 5 % to an edge in
+  a hold and nothing readable under the 74 % line (sanity run at 10 %: it flags items); `textsize.py ... 63.6 169.5 0.1 20`:
+  141 texts, none under 20 px caps at 1080p; `rule4.py` finds only the scene-owned title 'II · THE SWIPE FEE' (J2 / U2).
+- 720p drafts with voice: `out/draft_ch02.mp4` (61.2-124.8 s: from the U1 etch through the J3 hold) and `out/draft_ch03.mp4`
+  (122.3-172.4 s: from the U2 etch through the J4 hold), and frames pulled at the hit words (+0.15 s):
+  `out/draft_ch02_frames.jpg` (36 hits), `out/draft_ch03_frames.jpg` (33 hits): every hit lands on its word.
+- Fixed after the passes: 2A's excerpt ran off its paper (rows resized, margin asserted ≥ 7 %); 2B's rate label ran past
+  the right 5 % margin (right-aligned with the formula); 2F's tag string ran into its head (head moved right) and the unit
+  note ran into SEES ONLY THE PRICE (moved left); the tag's SWIPE FEE INSIDE was 18 px caps (now 25 px); 2A's chip row and
+  3A / 3B / 3C's lower halves were re-spaced so no quarter of a zone sits empty in a hold; typed phrases that repeated 3+
+  spoken words were re-worded (LAYOUT had "BEFORE ITS OWN PROCESSING FEES", "TENS OF BILLIONS", "PAID ON VISA CARDS").
+
+### What stage 3 must know (from stage 2)
+- Same key pattern: first key `L(first) + 0.45`, last `E(last) − 0.15`, glides of 1.0 s between zones (leave a zone at
+  `E(i) − 0.1`, arrive at `L(i+1) + 0.45`), holds drift zoom ×1.0 -> 1.04 and 5-35 px.
+- J holds and station A: J4 sits at y = 16,200 (bottom of col 4); its hold does NOT see 4A (frame top 14,598, zone bottom
+  14,380): 4A may be laid out at `L(51) − 0.6` (as 2A). J5 sits at y = −2,700 (top of col 5); its hold sees 5A's top
+  340 px (as 3A): lay 5A out at `L(73) − 0.1`.
+- Ch3 F ends on "where does your bank make its real money?" with a big ? under YOUR BANK and U3's payoff: ch4 A answers
+  (the 21-day rule, then interest). Ch2's $2.20 / $97.80 and the U2 payoff "PAID BY THE STORE, IN YOUR PRICES" are the
+  setup for ch5 (who pays for rewards; ch5 E's cash payers: 2F already shows CASH · SAME PRICE, so ch5 E should add the
+  Boston Fed figures rather than repeat the tag).
+- The unit's grid look (pad 66, gap 18, 20 a row) is used in 1A, 3B, 3C, 3E; 2F used small pads (44, 12 a row) for the 72.
+  'hollow' = money paid out (3E's client incentives): ch5 B's 9.0 hollow rewards pads of 13.9 match it.
+- Station types used so far (vary them in ch4-5): chip loops / chains (1C, 1F, 2A, 2E, 3F), typeset 10-K excerpts (1E,
+  2A), photo + bar (1C, 2B), fee meters (2C), a silkscreen table (2D), pad grids (1A, 2F, 3B, 3C, 3E), a loupe (3B), $1
+  share bars (3C), footprints (3D), a price tag (2F), a hub fan-out (3A).
+- Rule 4 traps in LAYOUT's ch4-5 plan (run `rule4.py` per chapter): "≈ 15% PAY ONLY THE MINIMUM" repeats line 54 ("pay only
+  the minimum"); "ONE PRICE however you pay" repeats line 85; check every planned label against lines 51-90.
+- `ctx.W` substrings met in chapters 2-3: W(22, "bank") = "the bank that issued", W(23, "two") = "two dollars and twenty",
+  W(24, "two") = "two point one", W(26, "two") = "two dollars forty", W(28, "dollar", nth=1) = "a dollar seventy" (nth 0 is
+  "hundred dollar"), W(28, "two") = "two sixty", W(31, "store") = "the store ends", W(34, "two") = "two percent",
+  W(35, "you.") (the last word), W(38, "Visa") = "Take Visa", W(46, "Visa") = "Visa doesn't".
+- Sound (stage 4): the new items cue their own sounds: `FeeMeter` ticks as a column rises, `Loupe` pops (appears, lights),
+  `PriceTag` slide + pop on the fee, `ShareBar` pop, `Footprint` and `Shine` silent; the parts dropped in 3D are
+  `PartChip`s (pop when lit); fan / bus beads are `Wire`s (silent unless `sfx=True`).
+- Render speed (720p drafts, 3 workers): ch2's 63.6 s (1,908 frames) in 187 s, about 3.4-4.3 frames/s a worker.
+
+### Unsure (stage 2)
+- 2F answers "a cut of around 2% ... is tens of billions" with 72 pads (≈ 2% × $3.6T; one pad = $1 billion; the note says
+  PADS: A YEAR'S CUT AT ≈ 2%), not the typed words (rule 5) and not "$72B" (stage 1: not a reported figure). A viewer who
+  counts gets $72B: it is the voice's own arithmetic (asserted in facts.py), not a sourced total.
+- 2B / 2C call the $2.20 rate "RETAIL" (Visa's retail CPS rate, as [VIRF] lists it); 2D's SUPERMARKET row is Visa's
+  "Supermarket Tier I" (said in a note). The old spec's labels BASIC / REWARDS / PREMIUM / TOP TIER sit over Visa's own
+  product names.
+- 3A glosses NOMINAL PAYMENTS VOLUME (the 10-K's term) as ALL PAYMENTS MADE WITH VISA CARDS (the voice's "paid on Visa
+  cards"). 3E names Visa's four gross revenue lines from the old spec's keys (service, data processing, international,
+  other) and their sum $64.2B (derived, asserted); the voice says only the $18.3B.
+- 3D's labels restate the voice (NO LOANS, NO CREDIT LOSSES, TAKES THE RISK, FUNDS THE REWARDS); NO CREDIT LOSSES follows
+  the old script ("it never loses money when someone can't pay"), and the note quotes the 10-K's "Visa is not a financial
+  institution".
+- P07 (the supermarket aisle) shows its own price signs (".99¢", "$2.19") next to 2D's table (the $2.20 row); they are small
+  at the station zoom. P02's terminal shows its maker's small wordmark (a photo; stage 1 chose it).
+- J2 / U2 (scene.py, stage 1) carry "THE SWIPE FEE", which the voice says in lines 21 and 30 (rule4 flags it): a chapter
+  title, left as it is.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Column, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I One tap | `chapters/ch01.py` | 1-20 | 0.40 | 61.25 | 60.8 s | 200 | col 1 (x 0), down | BUILT (stage 1) |
-| 2 II The swipe fee | `chapters/ch02.py` | 21-37 | 63.65 | 122.32 | 58.7 s | 196 | col 2 (x 5,200), up | placeholder (stage 2) |
-| 3 III The network's slice | `chapters/ch03.py` | 38-50 | 124.72 | 169.47 | 44.7 s | 133 | col 3 (x 10,400), down | placeholder (stage 2) |
+| 2 II The swipe fee | `chapters/ch02.py` | 21-37 | 63.65 | 122.32 | 58.7 s | 196 | col 2 (x 5,200), up | BUILT (stage 2) |
+| 3 III The network's slice | `chapters/ch03.py` | 38-50 | 124.72 | 169.47 | 44.7 s | 133 | col 3 (x 10,400), down | BUILT (stage 2) |
 | 4 IV Interest and fees | `chapters/ch04.py` | 51-72 | 171.87 | 256.71 | 84.8 s | 281 | col 4 (x 15,600), up | placeholder (stage 3) |
 | 5 V Who pays for rewards | `chapters/ch05.py` | 73-90 | 259.11 | 337.60 | 78.5 s | 236 | col 5 (x 20,800), down | placeholder (stage 3) |
 | 6 VI The bottom line | `chapters/ch06.py` | 91-107 | 340.00 | 402.88 | 62.9 s | 212 | col 6 (x 26,000), up | placeholder (stage 4) |
@@ -282,7 +426,8 @@ Rules:
 Written for L025: `pcb_tex`, `Circuit` (the board: mat, PCB texture, edge, holes, fingers, legend, the bus and its lit
 part, zones, U chips, J headers; `base()` redraws the plain board), `BoardBand` (caption mask), `Veil`, `Etch`, `ChipMark`,
 `SectionLit`, `draw_pad` + `PadGrid` (the unit), `PartChip`, `Wire` (traces with blue message beads or gold money pads),
-`LED`, `PayCard`, `Slip`, `MoneyBar`, `Check`, `Ping`. Copied from L024 (via L023): `Strike`, `Rule`, `Arrow`, `Block`,
+`LED`, `PayCard`, `Slip`, `MoneyBar`, `Check`, `Ping`; stage 2: `FeeMeter`, `Footprint`, `Loupe`, `PriceTag`, `ShareBar`,
+`Shine`. Copied from L024 (via L023): `Strike`, `Rule`, `Arrow`, `Block`,
 `Hatch`, `Shift`, `Bracket`, `Excerpt`, `Marker`, `LitTxt`, `Ring`. Worth copying when needed: L024 `Units`/`Seal`/`Gauge`/
 `Rail`/`Orbit` (ch5 C's loop bead), L023 `DateRail`, `Series` (ch4 C's rate line), L022 `Columns`.
 
@@ -331,8 +476,8 @@ frozen); `heroes.py` rewrote hero/typed of lines 21-109 to LAYOUT's plan.
 - [x] Stage 1: facts, script (lint clean), the voice (built, checked, re-voiced where misheard, FROZEN), meta.json,
       photos.json + assets, LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py), chapter 1 built, probed, stripped,
       720p draft with its frames (21 Dec 2026).
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
-      drafts; STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts with frames at the hit words; hero/typed of lines 21-50; R2 + R3; STATE.md updated (21 Dec 2026).
 - [ ] Stage 3: chapters 4 and 5, probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p drafts; STATE.md updated.
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes, full 1080p render and review, `credits.md`,
       `meta.json` `thumb_t`, `tools/film_spec.py`.
