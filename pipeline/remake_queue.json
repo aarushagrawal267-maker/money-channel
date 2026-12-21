@@ -680,7 +680,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "117_mortgage_prepay"
   },
   {
    "old_id": "045_no_cost_emi",
@@ -868,7 +869,7 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "116_side_hustle_tax"
   },
   {

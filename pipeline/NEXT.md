@@ -142,3 +142,8 @@
 - 115 LEGO comeback (old 065; look "the workshop shadow board", brown pegboard with painted outlines, pine boards,
   cash cabinet; no drawn bricks/studs/logo) uploaded https://youtu.be/bVs2bJwBkTc, airs Tue 29 Dec 18:30 IST. Note:
   re-running `film_build.sh final` overwrites its hand-written credits.md. Next: 116 side hustle tax (old 074, Tue 22:30).
+- 116 side hustle tax (old 074; look "the baker's bench", maple bench at night, a lattice pie cut to scale, powder
+  lettering, bakery boxes) uploaded https://youtu.be/SIR4-8YsUwk, airs Tue 29 Dec 22:30 IST. **Tuesday 29 Dec
+  complete.** Kit tip from its agent: tile textures with drawImageRect, not skia image shaders (2-3 s/frame -> 0.25 s).
+  Next: 117 mortgage prepay (old 048, Wed 30 Dec 06:30), then Starbucks (old 060, Wed 18:30), S&P top 10 (old 072,
+  Wed 22:30); long for Fri 1 Jan 23:30 (next long topic: L004 credit cards business).

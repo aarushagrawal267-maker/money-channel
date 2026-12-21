@@ -1,0 +1,173 @@
+{
+ "title": "How Much Tax Do You Pay on a Side Hustle? (US)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$10,000 of side profit can mean about $2,300 in tax.",
+     "spoken": "Ten thousand dollars of side profit can mean about twenty-three hundred in tax.",
+     "hero": "frame 0: the baker's bench under the lamp. Cocoa-dusted HOW MUCH TAX ON / A SIDE HUSTLE?; a whole cherry lattice pie in its tin with a raspberry-glazed wedge piped in icing (23.05%, to scale) and a pick flag TAX?; dusted labels SIDE PROFIT / FEDERAL TAX 12% BRACKET beside $10,000 (cocoa) and ≈$2,305 (raspberry), all on screen at t=0; $10,000 swells on 'Ten', ≈$2,305 and the flag on 'twenty-three'",
+     "typed": "HOW MUCH TAX ON A SIDE HUSTLE? · TAX? · SIDE PROFIT · $10,000 · FEDERAL TAX · 12% BRACKET · ≈$2,305",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_se",
+   "lines": [
+    {
+     "id": 2,
+     "text": "First: self-employment tax, 15.3%.",
+     "spoken": "First: self-employment tax, fifteen point three percent.",
+     "hero": "down to B: SELF-EMPLOYMENT TAX sifts on in cocoa on 'self'; 15.3% (cocoa) on 'fifteen' with a kraft tag IRS; a strip of pastry, to scale (15.3 units), lies under it",
+     "typed": "SELF-EMPLOYMENT TAX · 15.3% · IRS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_split",
+   "lines": [
+    {
+     "id": 3,
+     "text": "12.4% Social Security, 2.9% Medicare.",
+     "spoken": "Twelve point four Social Security, two point nine Medicare.",
+     "hero": "a fluted pastry wheel rolls down the strip and cuts it at 12.4 of 15.3 on 'Twelve'; the short piece slides off; kraft tags 12.4% SOCIAL SECURITY and 2.9% MEDICARE tied by twine to the two pieces",
+     "typed": "12.4% · SOCIAL SECURITY · 2.9% · MEDICARE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_base",
+   "lines": [
+    {
+     "id": 4,
+     "text": "It's charged on 92.35% of profit.",
+     "spoken": "It's charged on ninety-two point three five percent of profit.",
+     "hero": "down to C: a ruled recipe card SE TAX: THE METHOD; typed on 'charged': NET PROFIT $10,000; on 'ninety': × 92.35%; on 'profit': = $9,235; foot IRS SCHEDULE SE, LINE 4a",
+     "typed": "SE TAX: THE METHOD · NET PROFIT $10,000 · × 92.35% · = $9,235 · IRS SCHEDULE SE, LINE 4a",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_se_slice",
+   "lines": [
+    {
+     "id": 5,
+     "text": "On $10,000, about $1,400.",
+     "spoken": "On ten thousand, about fourteen hundred dollars.",
+     "hero": "down to D, the working pie (tag $10,000 = THE PIE, swells on 'ten'): the knife scores the self-employment slice (50.9°, scored 12.4 : 2.9) and it slides out on 'fourteen'; tag SE TAX ≈$?,??? until ≈$1,413 lands, $9,235 × 15.3%, twine to the slice",
+     "typed": "$10,000 = THE PIE · SE TAX · ≈$1,413 · $9,235 × 15.3%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_income",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Then income tax: in the 12% bracket, roughly $900 more.",
+     "spoken": "Then income tax: in the twelve percent bracket, roughly nine hundred more.",
+     "hero": "the knife scores the income-tax slice on 'income' (32.1°); tag INCOME TAX ≈$??? until ≈$892 lands on 'nine' as the slice slides out; 12% BRACKET · AFTER ½ SE TAX AND 20% QBI DEDUCTIONS",
+     "typed": "INCOME TAX · ≈$892 · 12% BRACKET · AFTER ½ SE TAX AND 20% QBI DEDUCTIONS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_total",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Together: about 23% of your profit.",
+     "spoken": "Together: about twenty-three percent of your profit.",
+     "hero": "pull back on the whole of D: raspberry outlines round both slices on 'Together'; ≈$2,305 (tag TOGETHER) and ≈23% on 'twenty-three' (tag OF THE PROFIT)",
+     "typed": "≈$2,305 · TOGETHER · ≈23% · OF THE PROFIT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_22",
+   "lines": [
+    {
+     "id": 8,
+     "text": "22% bracket? About 30%. Plus any state tax.",
+     "spoken": "Twenty-two percent bracket? About thirty. Plus any state tax.",
+     "hero": "the tags leave and the camera comes down on the pie and totals: a cocoa dashed radius marks a quarter (90°, tag ¼); tag 22% BRACKET: ≈??% until ≈30% on 'thirty', when a raspberry glaze is piped round past the quarter to 30.49% (109.8°); + STATE TAX sifts on 'state'",
+     "typed": "¼ · 22% BRACKET: ≈30% · + STATE TAX",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_400",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Net earnings of $400 or more? You file Schedule SE.",
+     "spoken": "Net earnings of four hundred or more? You file Schedule SE.",
+     "hero": "up-right to E: $???+ until $400+ lands on 'four' (cocoa); tag NET EARNINGS FROM SELF-EMPLOYMENT IN A YEAR; a drawing of the top of Schedule SE slides onto the bench on 'Schedule', a red pencil ring round SCHEDULE SE; tag DRAWING, NOT THE REAL FORM",
+     "typed": "$400+ · NET EARNINGS FROM SELF-EMPLOYMENT · IN A YEAR · SCHEDULE SE · (Form 1040) · Self-Employment Tax · 2026 · DRAWING, NOT THE REAL FORM",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_est",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Expect to owe $1,000 or more? Pay estimated tax, four times a year.",
+     "spoken": "Expect to owe a thousand or more? Pay estimated tax, four times a year.",
+     "hero": "up to F, framed on the top: tag IF YOU EXPECT TO OWE; $?,???+ until $1,000+ on 'thousand'; ESTIMATED TAX sifts on 'estimated'; pull back as four white bakery boxes tied with twine land on 'four times a year', kraft labels APR 15 2026 / JUN 15 2026 / SEP 15 2026 / JAN 15 2027; tag 4 PAYMENTS · FORM 1040-ES",
+     "typed": "IF YOU EXPECT TO OWE · $1,000+ · ESTIMATED TAX · APR 15 · JUN 15 · SEP 15 · 2026 · JAN 15 · 2027 · 4 PAYMENTS · FORM 1040-ES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_jan",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The last one for 2026: January 15, 2027.",
+     "spoken": "The last one for twenty twenty-six: January fifteenth, twenty twenty-seven.",
+     "hero": "the title items leave, the first three boxes are veiled and the camera pushes in on the fourth: a raspberry seal LAST FOR 2026 slaps on on 'last'; the JAN 15 2027 label swells on 'January' and 'twenty-seven'",
+     "typed": "LAST · FOR 2026 · JAN 15 · 2027",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Not tax advice. Set aside a quarter or more of each payment, because…",
+     "spoken": "Not tax advice. Set aside a quarter or more of each payment, because",
+     "hero": "up to G: an open bakery box, the lid labelled TAX; tag NOT TAX ADVICE: CHECK IRS.GOV OR A TAX PRO on 'advice'; SET ASIDE on 'Set'; a quarter of a pie (90°) drops into the box and 25%+ lands on 'quarter'; OF EVERY PAYMENT on 'payment'; then a whip left onto the frame-0 key of the hook (the Short loops)",
+     "typed": "TAX · NOT TAX ADVICE: CHECK IRS.GOV OR A TAX PRO · SET ASIDE · 25%+ · OF EVERY PAYMENT",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 074_side_hustle_tax (owner order: no new research). Every rule, source and check below is copied from pipeline/specs/074_side_hustle_tax.py; facts.py re-runs the old asserts and pins every on-screen string.",
+  "IRS, 'Self-employment tax (Social Security and Medicare taxes)': rate 15.3% = 12.4% Social Security + 2.9% Medicare; you must pay it and file Schedule SE if net earnings from self-employment were $400 or more; the 'employer-equivalent portion' (half) of SE tax is deductible in figuring AGI; 2026 Social Security wage base $184,500 (not reached in the example). -> lines 2, 3, 6, 9.",
+  "IRS Topic no. 554 / Schedule SE line 4a: SE tax applies to 92.35% of net earnings from self-employment. -> line 4.",
+  "IRS, 'Estimated taxes': individuals 'generally have to make estimated tax payments if they expect to owe tax of $1,000 or more when their return is filed'; four payment periods. 2026 tax year: Apr 15, Jun 15, Sep 15 2026 and Jan 15 2027 (Form 1040-ES 2026). -> lines 10, 11. The film airs Dec 29, 2026: the date is said plainly as a date.",
+  "Qualified business income deduction (IRC 199A): 20% of QBI, made permanent by Public Law 119-21 (July 4, 2025); QBI is reduced by the deductible half of SE tax. -> line 6 (on screen, in the income-tax basis).",
+  "Worked example (ours, old spec, labelled EXAMPLE on screen): $10,000 net side profit after business expenses, extra income taxed in the 12% federal bracket. SE tax = $10,000 × 92.35% = $9,235 × 15.3% = $1,412.96 ≈ $1,413 ('about fourteen hundred dollars'). Income tax = ($10,000 − $706.48 half SE − 20% × $9,293.52 QBI = $7,434.82) × 12% = $892.18 ('roughly nine hundred more'). Total $2,305.13 = 23.05% ('about twenty-three hundred', 'about twenty-three percent'). Same profit in the 22% bracket: ($1,412.96 + $7,434.82 × 22%) / $10,000 = 30.49% ('about thirty'), plus any state tax: hence 'a quarter or more'. Federal only; state and local taxes, credits and other income not included.",
+  "Pie slices to scale (facts.py FR_*): SE tax 14.13% of the profit = 50.9° (Social Security 41.2° + Medicare 9.6°, i.e. 12.4 : 2.9), income tax 8.92% = 32.1°, together 23.05% = 83.0°, a quarter = 90°, 22% bracket 30.49% = 109.8°. The pastry strip in line 3 is 15.3 units long, cut at 12.4.",
+  "Habit (old spec): 'set aside a quarter or more of every payment'; description: 'Many people set aside 25% or more of side income for taxes; the right share depends on your bracket and state'; if you also have a job, raising paycheck withholding can cover it instead; check IRS.gov or a tax professional. -> line 12.",
+  "Voice: Chatterbox reads plain words; numbers are words in 'spoken'; captions show 'text'.",
+  "Line 8 was first voiced 'In the twenty-two percent bracket, about thirty...'; small.en AND medium.en heard 'and the 22% bracket', so it was reworded to 'Twenty-two percent bracket? About thirty. Plus any state tax.' and re-voiced (21 Dec)."
+ ]
+}

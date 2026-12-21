@@ -1,0 +1,15 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [
+  {
+   "what": "a DRAWING of the top of IRS Schedule SE (Form 1040) for 2026, labelled on screen 'DRAWING, NOT THE REAL FORM': the header words SCHEDULE SE, (Form 1040), Self-Employment Tax and the year 2026, then grey bars and boxes for the body (no form text quoted); a red pencil ring round SCHEDULE SE",
+   "quote": "SCHEDULE SE (Form 1040) · Self-Employment Tax · 2026"
+  }
+ ],
+ "illustrations": [
+  "Everything on screen is drawn in code for this film (make_board.py, scene.py): the maple bench and its flour, the cherry lattice pies and their tins, the cocoa and raspberry lettering, the kraft tags and baker's twine, the recipe card, the pastry strip and the pastry wheel, the white bakery boxes and their date labels, the raspberry seal, the open box and the drawing of Schedule SE. None is a photo or a real document; no brand or logo is shown.",
+  "To scale: the whole pie is the $10,000 example profit; the self-employment-tax slice is 14.13% of it (50.9 degrees, scored 12.4 : 2.9 into Social Security and Medicare), the income-tax slice 8.92% (32.1 degrees), together 23.05% (83.0 degrees); the dashed radius marks a quarter (90 degrees) and the raspberry glaze the 22% bracket's 30.49% (109.8 degrees). The pastry strip is 15.3 units long, cut at 12.4. The hook pie's glazed wedge is the same 23.05%.",
+  "Every figure on screen comes from facts.py (the old spec 074's IRS rules, worked example and asserts): 15.3% = 12.4% + 2.9%, 92.35%, $10,000 x 92.35% = $9,235, x 15.3% = $1,413, income tax $892 (12% bracket after half the SE tax and the 20% QBI deduction), total $2,305 = 23%, 22% bracket about 30%, $400 (Schedule SE), $1,000 (estimated tax), the four 2026 due dates (Apr 15, Jun 15, Sep 15 2026, Jan 15 2027)."
+ ]
+}

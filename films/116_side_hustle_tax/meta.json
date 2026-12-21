@@ -1,0 +1,63 @@
+{
+ "id": "116_side_hustle_tax",
+ "format": "short",
+ "pillar": "earn_more",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "074_side_hustle_tax",
+ "title": "How Much Tax Do You Pay on a Side Hustle? (US)",
+ "description": "How much tax do you pay on a side hustle in the US? On top of income tax, self-employment tax is 15.3% (12.4% Social Security + 2.9% Medicare), charged on 92.35% of your net profit, and it applies once your net earnings from self-employment reach $400 a year: then you file Schedule SE. Example: $10,000 of side profit can mean about $2,305 in federal tax, roughly 23%.\n\nThe math (our example, federal only): $10,000 net profit × 92.35% = $9,235, × 15.3% = $1,413 of self-employment tax. Income tax in the 12% bracket: $10,000 − half the SE tax ($706) − the 20% qualified business income (QBI) deduction ($1,859) = $7,435 × 12% = $892. Together about $2,305, or 23% of the profit. The same profit in the 22% bracket costs about 30%, and state tax may add more. That is why many people set aside a quarter or more of every side payment; the right share depends on your bracket and state.\n\nEstimated tax: if you expect to owe $1,000 or more when you file, the IRS generally expects estimated tax payments, four a year. For 2026 the due dates are Apr 15, Jun 15 and Sep 15, 2026, and the last one is due January 15, 2027. If you also have a job, raising your paycheck withholding can cover it instead.\n\nAssumptions (ours): $10,000 net profit after business expenses, the extra income taxed in the 12% federal bracket, half of the SE tax deducted, the 20% QBI deduction applied (made permanent by Public Law 119-21 in 2025). Federal only: state and local taxes, credits and other income are not included. The 2026 Social Security wage base ($184,500) is not reached.\n\nSources (rules as checked Dec 2, 2026): IRS, \"Self-employment tax (Social Security and Medicare taxes)\"; IRS Topic no. 554, Self-employment tax; IRS Schedule SE (2026), line 4a; IRS, \"Estimated taxes\" and Form 1040-ES (2026); Internal Revenue Code section 199A as amended by Public Law 119-21 (July 4, 2025).\n\nIn the video, the Schedule SE shown is a drawing (a recreation of the top of the form, not the real form). The pies, kraft tags, recipe card, pastry strip and bakery boxes are illustrations drawn for this video; the pie slices are to scale.\n\nFor education only. Not tax advice: check IRS.gov or a tax professional for your situation.\n\n#sidehustle #taxes #selfemployed #personalfinance",
+ "tags": [
+  "side hustle taxes",
+  "self employment tax",
+  "how much tax on side hustle",
+  "1099 taxes",
+  "quarterly estimated taxes",
+  "freelancer taxes",
+  "15.3% tax",
+  "side income",
+  "schedule se",
+  "estimated tax deadline",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cuánto impuesto pagas por un trabajo extra? (EE. UU.)",
+   "summary": "En EE. UU., además del impuesto sobre la renta, el impuesto de autoempleo es del 15,3% (12,4% Seguro Social + 2,9% Medicare) sobre el 92,35% de tu ganancia neta, desde 400 dólares al año (Schedule SE). Ejemplo: 10.000 dólares de ganancia pueden costar unos 2.305 en impuestos federales, cerca del 23%; en el tramo del 22%, alrededor del 30%, más el impuesto estatal. Si esperas deber 1.000 dólares o más, pagas impuesto estimado cuatro veces al año; el último pago de 2026 vence el 15 de enero de 2027. Solo educativo, no es asesoría fiscal."
+  },
+  "pt": {
+   "title": "Quanto imposto se paga sobre renda extra? (EUA)",
+   "summary": "Nos EUA, além do imposto de renda, o imposto de autônomo é de 15,3% (12,4% Previdência Social + 2,9% Medicare) sobre 92,35% do lucro líquido, a partir de 400 dólares por ano (Schedule SE). Exemplo: US$ 10.000 de lucro podem custar cerca de US$ 2.305 em impostos federais, uns 23%; na faixa de 22%, cerca de 30%, mais o imposto estadual. Se você espera dever US$ 1.000 ou mais, paga imposto estimado quatro vezes por ano; o último pagamento de 2026 vence em 15 de janeiro de 2027. Apenas educativo, não é consultoria tributária."
+  },
+  "hi": {
+   "title": "साइड हसल पर कितना टैक्स लगता है? (अमेरिका)",
+   "summary": "अमेरिका में इनकम टैक्स के ऊपर 15.3% सेल्फ़-एम्प्लॉयमेंट टैक्स (12.4% Social Security + 2.9% Medicare) लगता है, नेट मुनाफ़े के 92.35% पर, जब सालाना नेट कमाई $400 या ज़्यादा हो (Schedule SE)। उदाहरण: $10,000 के मुनाफ़े पर करीब $2,305 फ़ेडरल टैक्स, यानी लगभग 23%; 22% ब्रैकेट में करीब 30%, ऊपर से स्टेट टैक्स। अगर $1,000 या ज़्यादा टैक्स बनने की उम्मीद है, तो साल में चार बार एस्टिमेटेड टैक्स भरना होता है; 2026 की आख़िरी किस्त 15 जनवरी 2027 को है। सिर्फ़ जानकारी के लिए, टैक्स सलाह नहीं।"
+  },
+  "id": {
+   "title": "Berapa Pajak Penghasilan Sampingan? (AS)",
+   "summary": "Di AS, selain pajak penghasilan, ada pajak wiraswasta 15,3% (12,4% Social Security + 2,9% Medicare) atas 92,35% laba bersih, mulai dari penghasilan bersih 400 dolar setahun (Schedule SE). Contoh: laba 10.000 dolar bisa kena pajak federal sekitar 2.305 dolar, kira-kira 23%; di braket 22%, sekitar 30%, ditambah pajak negara bagian. Jika diperkirakan terutang 1.000 dolar atau lebih, bayar pajak estimasi empat kali setahun; cicilan terakhir untuk 2026 jatuh tempo 15 Januari 2027. Hanya edukasi, bukan saran pajak."
+  },
+  "de": {
+   "title": "Wie viel Steuer zahlt man auf einen Nebenjob? (USA)",
+   "summary": "In den USA kommt zur Einkommensteuer die Selbstständigensteuer von 15,3 % (12,4 % Social Security + 2,9 % Medicare) auf 92,35 % des Nettogewinns, ab 400 Dollar Nettoeinkommen im Jahr (Schedule SE). Beispiel: 10.000 Dollar Gewinn können rund 2.305 Dollar Bundessteuer kosten, etwa 23 %; in der 22-%-Stufe rund 30 %, plus Steuer des Bundesstaats. Wer 1.000 Dollar oder mehr Steuern erwartet, zahlt viermal im Jahr Vorauszahlungen; die letzte für 2026 ist am 15. Januar 2027 fällig. Nur zur Information, keine Steuerberatung."
+  },
+  "fr": {
+   "title": "Combien d'impôts sur un revenu d'appoint ? (États-Unis)",
+   "summary": "Aux États-Unis, en plus de l'impôt sur le revenu, la taxe sur le travail indépendant est de 15,3 % (12,4 % Social Security + 2,9 % Medicare) sur 92,35 % du bénéfice net, dès 400 dollars de revenu net par an (Schedule SE). Exemple : 10 000 dollars de bénéfice peuvent coûter environ 2 305 dollars d'impôt fédéral, soit près de 23 % ; dans la tranche à 22 %, environ 30 %, plus l'impôt de l'État. Si vous prévoyez de devoir 1 000 dollars ou plus, vous payez un impôt estimé quatre fois par an ; le dernier versement pour 2026 est dû le 15 janvier 2027. À titre éducatif, pas un conseil fiscal."
+  }
+ },
+ "sources": [
+  "IRS, 'Self-employment tax (Social Security and Medicare taxes)': 15.3% = 12.4% Social Security + 2.9% Medicare; file Schedule SE if net earnings from self-employment are $400 or more; half of SE tax deductible in figuring AGI; 2026 Social Security wage base $184,500 (checked Dec 2, 2026)",
+  "IRS Topic no. 554, Self-employment tax / Schedule SE (2026) line 4a: SE tax applies to 92.35% of net earnings from self-employment",
+  "IRS, 'Estimated taxes' and Form 1040-ES (2026): generally pay estimated tax if you expect to owe $1,000 or more; four periods; 2026 due dates Apr 15, Jun 15, Sep 15 2026 and Jan 15, 2027",
+  "IRC section 199A (qualified business income deduction, 20%) as amended by Public Law 119-21 (July 4, 2025)",
+  "All rules and the worked example carried over from the old spec pipeline/specs/074_side_hustle_tax.py (owner order: remakes use the old research); arithmetic re-checked in films/116_side_hustle_tax/facts.py"
+ ],
+ "thumbnail": {
+  "big": "≈$2,305",
+  "line": "Tax on a $10K side gig",
+  "color": "red"
+ },
+ "thumb_t": 1.0,
+ "thumb_cut": 1.0
+}
