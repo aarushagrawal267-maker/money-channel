@@ -1,0 +1,137 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A supermarket aisle with its price signs (the basket of goods)",
+   "kind": "photo",
+   "file": "P01_grocery_aisle_prices.jpg",
+   "asset": "grocery_aisle_prices",
+   "credit": "rutlo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/26809429@N02/3978605823",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A gas station price sign (photo taken May 5, 2011; an illustration of fuel prices, not a 2022 or 2026 price)",
+   "kind": "photo",
+   "file": "P02_gas_station_price_sign.jpg",
+   "asset": "gas_station_price_sign",
+   "credit": "Tate Nations",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/96247146@N00/5690658234",
+   "license_ok": true,
+   "crop": [
+    0.3,
+    0.04,
+    0.8,
+    0.6
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "The Federal Reserve's Eccles Building, Washington DC",
+   "kind": "photo",
+   "file": "P03_federal_reserve_eccles_building.jpg",
+   "asset": "federal_reserve_eccles_building",
+   "credit": "pedrik",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24388834@N04/27212720518",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "House keys lying on dollar bills (fixed-rate borrowers)",
+   "kind": "photo",
+   "file": "P04_house_keys_on_money.jpg",
+   "asset": "house_keys_on_money",
+   "credit": "Images_of_Money",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/59937401@N07/5856943775",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "A construction worker at work (an unnamed worker; illustrates workers' pay)",
+   "kind": "photo",
+   "file": "P05_construction_worker_welding.jpg",
+   "asset": "construction_worker_welding",
+   "credit": "runneralan2004",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/90029322@N00/10092757714",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "A piggy bank and coins (an emergency fund)",
+   "kind": "photo",
+   "file": "P06_piggy_bank_coins.jpg",
+   "asset": "piggy_bank_coins",
+   "credit": "Images_of_Money",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/59937401@N07/5929478505",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "The US Treasury Building, Washington DC",
+   "kind": "photo",
+   "file": "P07_us_treasury_building.jpg",
+   "asset": "us_treasury_building",
+   "credit": "Supermac1961",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/72752141@N00/6785076032",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "US $100 bills (cash)",
+   "kind": "photo",
+   "file": "P08_dollar_bills_100s.jpg",
+   "asset": "dollar_bills_100s",
+   "credit": "Ervins Strauhmanis",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/76523360@N03/9544834557",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "A shopping basket of groceries in a supermarket aisle",
+   "kind": "photo",
+   "file": "P09_grocery_basket_in_aisle.jpg",
+   "asset": "grocery_basket_in_aisle",
+   "credit": "qmnonic",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/58575431@N00/218410335",
+   "license_ok": true
+  },
+  {
+   "id": "P10",
+   "what": "An apartment building (shelter: rent)",
+   "kind": "photo",
+   "file": "P10_apartment_building_brick.jpg",
+   "asset": "apartment_building_brick",
+   "credit": "Jason Pratt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/84108876@N00/721626479",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "R0 THE PENNY (the whole board): a giant copper coin, its spiral groove, the stations' mirror fields, the hallmark plates, the medallions and the centre boss are drawn in code (items.Coin). It is not a real coin: no country, portrait, date or design; its only marks are the film's own words round the rim (INFLATION EXPLAINED · WHY YOUR MONEY QUIETLY SHRINKS · ONE BILL = $100 · DRAWN FOR THIS VIDEO, NOT A REAL COIN) and the chapter titles.",
+  "R0b BILLS: the unit bills (ONE BILL = $100, items.Units) and the big $1 bill (items.BigBill) are plain generic drawings: a border, an oval and '$1'; no portrait, seal, serial number or legal text. They are not reproductions of real currency.",
+  "R0c DRAWINGS: the envelope, the paper price tags (grey rows, no prices: labelled AN ILLUSTRATION · NO REAL PRICES) and the line icons (home, basket, fuel pump, car, medical cross, phone) are generic drawings, no brand.",
+  "R1 BLS NOTICE (ch1 F): a typeset excerpt (items.Excerpt, labelled TYPESET EXCERPT) of the BLS notice '12-month changes for October 2026' (Nov 10, 2026); it sets only the notice's real words as quoted by the old spec: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations.' Grey rows stand for the rest of the page."
+ ]
+}

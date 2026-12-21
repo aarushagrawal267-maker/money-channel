@@ -1,0 +1,135 @@
+{
+ "id": "L024_inflation",
+ "format": "long",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 12.444,
+ "remake_of": "L006_inflation",
+ "title": "Inflation Explained: Why Your Money Quietly Shrinks",
+ "description": "Inflation explained simply: what the Consumer Price Index (CPI) measures, why US prices rose 3.7% in the year to September 2026, and why $10,000 in cash lost about $360 of buying power. Plus the 9.1% peak of 2022, what causes inflation, the Fed's 2% goal, who wins and who loses, and four things you can do.\n\nFigures as checked on 25 Nov 2026 (CPI to Sept 2026; FDIC rate of Nov 16, 2026; Fed range 3.75%-4%, held Oct 28, 2026). There is no 12-month CPI figure for October 2026: October 2025 prices were not collected during the 2025 shutdown.\n\nAssumptions: the $10,000 drawer is an example on the CPI-U index (Sept 2025 324.800, Sept 2026 336.940). The 3.5% rate, the $2,000 mortgage payment and 3% inflation are illustrations, not quotes or forecasts; before tax. The I bond rate of 5.51% covers the first six months (1.40% fixed for life). The coin, bills, tags and icons are drawings made for this video, not real currency or prices; the BLS notice and Fed statement are typeset recreations quoting only their real words.\n\nSources:\n- BLS, Consumer Price Index, Sept 2026 (Oct 14, 2026) and Oct 2026 (Nov 10, 2026): https://www.bls.gov/cpi/\n- BLS, CPI-U series CUUR0000SA0: https://data.bls.gov/timeseries/CUUR0000SA0\n- BLS, CPI, June 2022 (Jul 13, 2022): https://www.bls.gov/news.release/archives/cpi_07132022.htm\n- BLS, CPI Questions and Answers: https://www.bls.gov/cpi/questions-and-answers.htm\n- BLS, Relative importance of CPI components, Dec 2025: https://www.bls.gov/cpi/tables/relative-importance/2025.htm\n- BLS, Real Earnings (June 2022, Sept 2026): https://www.bls.gov/news.release/realer.htm\n- Minneapolis Fed, CPI 1913-: https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-\n- Federal Reserve, Statement on Longer-Run Goals (reaffirmed Jan 2026): https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals.pdf\n- FOMC statements (Mar 16, 2022 - Oct 28, 2026): https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n- St. Louis Fed, Why 2 Percent? (Jan 16, 2019): https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent\n- FDIC, National Rates (Nov 16, 2026): https://www.fdic.gov/national-rates-and-rate-caps\n- TreasuryDirect, I bonds: https://www.treasurydirect.gov/savings-bonds/i-bonds/\n- TreasuryDirect, TIPS: https://www.treasurydirect.gov/marketable-securities/tips/\n\nFor education only. Not financial advice. Investments can lose value; past results don't guarantee future ones.\n\n#inflation #personalfinance #economics #savings #moneymath",
+ "tags": [
+  "inflation explained",
+  "what is inflation",
+  "consumer price index",
+  "CPI",
+  "inflation 2026",
+  "purchasing power",
+  "why prices rise",
+  "federal reserve 2 percent",
+  "real return",
+  "I bonds",
+  "TIPS",
+  "savings and inflation",
+  "money math",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La inflación explicada: por qué tu dinero se encoge",
+   "summary": "Qué mide el IPC, por qué los precios en EE. UU. subieron un 3,7% en el año hasta septiembre de 2026 y por qué $10,000 en efectivo perdieron unos $360 de poder de compra. Causas, el objetivo del 2% de la Fed, quién gana y quién pierde, y qué puedes hacer."
+  },
+  "pt": {
+   "title": "Inflação explicada: por que seu dinheiro encolhe",
+   "summary": "O que o CPI mede, por que os preços nos EUA subiram 3,7% no ano até setembro de 2026 e por que $10,000 em dinheiro perderam cerca de $360 de poder de compra. Causas, a meta de 2% do Fed, quem ganha e quem perde, e o que você pode fazer."
+  },
+  "hi": {
+   "title": "महंगाई समझिए: आपका पैसा चुपचाप कैसे घटता है",
+   "summary": "CPI क्या मापता है, सितंबर 2026 तक के साल में अमेरिका में कीमतें 3.7% क्यों बढ़ीं, और नकद $10,000 की ख़रीदने की ताक़त लगभग $360 क्यों घट गई। महंगाई के कारण, Fed का 2% लक्ष्य, किसे फ़ायदा और किसे नुकसान, और आप क्या कर सकते हैं।"
+  },
+  "id": {
+   "title": "Inflasi Dijelaskan: Kenapa Uangmu Diam-diam Menyusut",
+   "summary": "Apa yang diukur CPI, kenapa harga di AS naik 3,7% dalam setahun hingga September 2026, dan kenapa uang tunai $10,000 kehilangan sekitar $360 daya beli. Penyebab, target 2% The Fed, siapa untung dan rugi, dan apa yang bisa kamu lakukan."
+  },
+  "de": {
+   "title": "Inflation erklärt: Warum dein Geld still schrumpft",
+   "summary": "Was der Verbraucherpreisindex misst, warum die US-Preise im Jahr bis September 2026 um 3,7 % stiegen und warum $10,000 in bar rund $360 Kaufkraft verloren. Ursachen, das 2-%-Ziel der Fed, Gewinner und Verlierer und was du tun kannst."
+  },
+  "fr": {
+   "title": "L'inflation expliquée : pourquoi votre argent fond",
+   "summary": "Ce que mesure l'indice des prix, pourquoi les prix américains ont augmenté de 3,7 % sur l'année jusqu'à septembre 2026 et pourquoi $10,000 en espèces ont perdu environ $360 de pouvoir d'achat. Causes, la cible de 2 % de la Fed, gagnants et perdants, et ce que vous pouvez faire."
+  }
+ },
+ "sources": [
+  "BLS, Consumer Price Index, Sept 2026 (Oct 14, 2026) and Oct 2026 (Nov 10, 2026): https://www.bls.gov/cpi/",
+  "BLS, CPI-U series CUUR0000SA0: https://data.bls.gov/timeseries/CUUR0000SA0",
+  "BLS, CPI, June 2022 (Jul 13, 2022): https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+  "BLS, CPI Questions and Answers: https://www.bls.gov/cpi/questions-and-answers.htm",
+  "BLS, Relative importance of CPI components, Dec 2025: https://www.bls.gov/cpi/tables/relative-importance/2025.htm",
+  "BLS, Real Earnings (June 2022, Sept 2026): https://www.bls.gov/news.release/realer.htm",
+  "Minneapolis Fed, CPI 1913-: https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+  "Federal Reserve, Statement on Longer-Run Goals (reaffirmed Jan 2026): https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals.pdf",
+  "FOMC statements (Mar 16, 2022 - Oct 28, 2026): https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "St. Louis Fed, Why 2 Percent? (Jan 16, 2019): https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent",
+  "FDIC, National Rates (Nov 16, 2026): https://www.fdic.gov/national-rates-and-rate-caps",
+  "TreasuryDirect, I bonds: https://www.treasurydirect.gov/savings-bonds/i-bonds/",
+  "TreasuryDirect, TIPS: https://www.treasurydirect.gov/marketable-securities/tips/"
+ ],
+ "disclaimer": "Data: BLS, Federal Reserve, FDIC, TreasuryDirect · examples labelled · education, not advice",
+ "thumbnail": {
+  "big": "−$360",
+  "line": "$10K in a drawer",
+  "tag": "NOBODY TOOK IT",
+  "color": "green",
+  "photo": {
+   "file": "assets/photos/dollar_bills_100s.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ]
+  }
+ },
+ "chapters": [
+  {
+   "title": "The $360 drawer",
+   "line": 1
+  },
+  {
+   "title": "How the CPI is measured",
+   "line": 11
+  },
+  {
+   "title": "A century of prices",
+   "line": 23
+  },
+  {
+   "title": "The 2021-2022 surge",
+   "line": 30
+  },
+  {
+   "title": "What causes inflation",
+   "line": 38
+  },
+  {
+   "title": "Why the Fed aims for 2%",
+   "line": 56
+  },
+  {
+   "title": "Interest rates, 2022-2026",
+   "line": 64
+  },
+  {
+   "title": "Who wins, who loses",
+   "line": 75
+  },
+  {
+   "title": "The real-return formula",
+   "line": 90
+  },
+  {
+   "title": "$10,000 in three places",
+   "line": 95
+  },
+  {
+   "title": "Four moves you can make",
+   "line": 101
+  }
+ ],
+ "end_screen": {
+  "start": 477.085,
+  "end": 493.085,
+  "after_line": 117,
+  "note": "the last 16.0 s: line 117 ends at 474.285; its 3.2 s gap_after is the finale's pull-back to the whole coin (scene._placeholder_finale / chapters/finale.py); from the end screen's start the coin sits 9-51 % across and nothing enters the right 40 % (plain navy velvet); lines 118-119 are spoken over it"
+ },
+ "thumb_t": 1.6
+}
