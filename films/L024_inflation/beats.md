@@ -28,39 +28,39 @@ Hero = the one thing the camera is on (everything else dims). Typed = text drawn
 | 20 | 1:16.4 | 3.3s | For October 2026, there is no yearly figure at all. | ch1 F: the OCT 2026 slot gets a verdigris dash on 'no yearly' | — · NO 12-MONTH FIGURE |
 | 21 | 1:20.1 | 4.5s | The 2025 government shutdown meant October 2025 prices were never collected. | ch1 F: the BLS notice as a typeset excerpt of its real words (recreation R1), 'did not collect survey data for October 2025' marked on 'collected' | BLS NOTICE · NOV 10, 2026 · TYPESET EXCERPT |
 | 22 | 1:25.1 | 2.6s | 3.7% sounds small. So is it? | ch1 F: a verdigris ? beside +3.7% on 'is it'; a verdigris arrow out along the groove into the turn (hallmark I, medallion II) | ? |
-| 23 | 1:29.7 | 2.3s | To find out, go back to 1913. | ch2 A: 1913 (the one bridge back in time) | 1913 |
-| 24 | 1:32.5 | 5.1s | Something that cost $1 then cost about $32.50 a hundred and twelve years later. | ch2 A: $1 (1913) -> $32.50 (2025), annual averages | $1 · $32.50 · 1913 · 2025 · ANNUAL AVERAGES |
-| 25 | 1:38.0 | 3.2s | That's a little over 3% a year, on average, for more than a century. | ch2 B: the line 1913-2025 and its average | ≈ 3.2% A YEAR · 1913–2025 |
-| 26 | 1:41.6 | 3.6s | Put the other way, a 1913 dollar now buys about 3 cents' worth. | ch2 B: 100 cents -> 3 cents | 3¢ |
-| 27 | 1:45.7 | 2.4s | 97% of its buying power, gone. | ch2 B: −97% | −97% |
-| 28 | 1:48.6 | 3.9s | In 2012, the Federal Reserve made 2% a year its official goal. | ch2 C: THE GOAL: 2% (adopted Jan 2012) | 2% · JAN 2012 |
-| 29 | 1:53.0 | 4.9s | From 2015 to 2020, yearly inflation mostly stayed around 2% or less. | ch2 C: annual bars 2015-2020 | 2015 · 2020 |
-| 30 | 1:58.4 | 3.2s | Then it jumped. 4.7% in 2021. | ch2 D: the 2021 bar | 4.7% |
-| 31 | 2:02.0 | 2.3s | And 8% for 2022 as a whole. | ch2 D: the 2022 bar | 8.0% |
-| 32 | 2:04.9 | 5.3s | The worst moment came in June 2022: prices up 9.1% from a year before. | ch2 E: 9.1% · 12 MONTHS TO JUNE 2022 | 9.1% |
-| 33 | 2:10.6 | 2.2s | The biggest yearly jump in more than forty years. | ch2 E: LARGEST SINCE NOV 1981 · BLS | LARGEST SINCE NOV 1981 |
-| 34 | 2:13.4 | 1.3s | And pay didn't keep up. | ch2 F: pay vs prices | PAY |
-| 35 | 2:15.2 | 5.7s | In the year to June 2022, average hourly pay rose about 5%. Prices, about 9%. | ch2 F: PAY +5.1% · PRICES +9.0% (seasonally adjusted) | +5.1% · +9.0% |
-| 36 | 2:21.4 | 4.5s | So real pay, meaning pay after inflation, fell 3.6%. | ch2 F: REAL PAY −3.6% | −3.6% |
-| 37 | 2:26.4 | 2.0s | So what pushed prices up so fast? | ch2 F: question; arrow on | ? |
-| 38 | 2:30.3 | 2.1s | Economists usually point to three engines. | ch3 A: three engines | 3 |
-| 39 | 2:32.9 | 2.6s | Demand. Supply shocks. And money and credit. | ch3 A: 1 DEMAND · 2 SUPPLY SHOCKS · 3 MONEY & CREDIT | 1 · 2 · 3 |
-| 40 | 2:36.1 | 1.1s | First, demand. | ch3 B: 1 | 1 |
-| 41 | 2:37.7 | 5.4s | When people, businesses and governments try to buy more than the economy can make, sellers raise prices. | ch3 B: buyers vs goods | BUYERS · GOODS |
-| 42 | 2:43.5 | 1.8s | Too much money chasing too few goods. | ch3 B: many bills, few goods | -- |
-| 43 | 2:45.9 | 1.5s | Second, supply shocks. | ch3 C: 2 | 2 |
-| 44 | 2:47.8 | 5.3s | When something essential, like oil, suddenly gets scarce or expensive, the cost ripples through everything. | ch3 C: P02 a gas price sign (photo, 2011) | -- |
-| 45 | 2:53.6 | 6.6s | In June 2022, energy prices were up 42% from a year before. Gasoline, 60%. | ch3 C: ENERGY +42% · GASOLINE +60% (12 months to June 2022) | +42% · +60% · JUNE 2022 |
-| 46 | 3:00.6 | 0.9s | And it's happening again. | ch3 D: the same bars, now | -- |
-| 47 | 3:02.0 | 4.9s | In the year to September 2026, energy rose about 20%, and gasoline 34%. | ch3 D: ENERGY +20.4% · GASOLINE +34.2% | +20.4% · +34.2% |
-| 48 | 3:07.4 | 3.4s | But prices without food and energy rose just 2.6%. | ch3 D: CORE +2.6% vs ALL ITEMS +3.7% | +2.6% · +3.7% |
-| 49 | 3:11.3 | 1.4s | Third, money and credit. | ch3 E: 3 | 3 |
-| 50 | 3:13.2 | 4.4s | When borrowing is cheap and money flows freely, spending can outrun what the economy produces. | ch3 E: cheap credit | -- |
-| 51 | 3:18.0 | 4.5s | The Fed itself says that over the longer run, inflation is primarily determined by monetary policy. | ch3 E: the FOMC statement (a recreation quoting its real words) | FOMC STATEMENT · REAFFIRMED JAN 2026 |
-| 52 | 3:23.0 | 1.4s | And inflation can feed itself. | ch3 F: the loop | -- |
-| 53 | 3:24.8 | 3.0s | If people expect higher prices, workers push for bigger raises. | ch3 F: loop steps 1-2 | -- |
-| 54 | 3:28.3 | 3.1s | Businesses raise prices to cover them, and the cycle keeps turning. | ch3 F: loop steps 3-4 | -- |
-| 55 | 3:31.8 | 1.4s | So who's supposed to stop it? | ch3 F: question; arrow on | ? |
+| 23 | 1:29.7 | 2.3s | To find out, go back to 1913. | ch2 A, CLOSE on the 1913 end of a century timeline (axis 1913 / 2025, ??? YEARS waiting): 1913 lands big on 'go back'; a $1 bill drops in beside it on 'nineteen' | 1913 · $1 · 1913 · 2025 · ??? YEARS |
+| 24 | 1:32.5 | 5.1s | Something that cost $1 then cost about $32.50 a hundred and twelve years later. | ch2 A: the $1 price point on 'one dollar'; on 'then' the camera pulls back as the line of $1-of-1913-goods prices (CPI-U annual averages ÷ 9.9) draws on to 2025; ≈ $32.50 (verdigris) on 'thirty-two'; 112 YEARS on 'hundred' | $1 OF 1913 GOODS · ITS PRICE IN LATER YEARS · $1 · ≈ $32.50 · THE SAME GOODS · 112 YEARS · CPI-U ANNUAL AVERAGES · 1913: 9.9 · 2025: 321.9 · 321.9 ÷ 9.9 ≈ 32.5 · SELECTED YEARS · MINNEAPOLIS FED SOURCE |
+| 25 | 1:38.0 | 3.2s | That's a little over 3% a year, on average, for more than a century. | ch2 B: the 1913 dollar as 100 dim copper cents (10 x 10); ≈ 3.2% lands on 'three' | THE 1913 DOLLAR, MEASURED IN 2025 · ≈ 3.2% · PER YEAR · 1913–2025 AVERAGE · $1 OF 1913 = 100 CENTS · CPI-U ANNUAL AVERAGES: 9.9 IN 1913, 321.9 IN 2025 |
+| 26 | 1:41.6 | 3.6s | Put the other way, a 1913 dollar now buys about 3 cents' worth. | ch2 B: the cents light up row by row on 'nineteen thirteen dollar'; on 'three cents' all but 3.1 go hollow (verdigris, a sweep from the last row), ≈ 3¢ lands and the kept cents are ringed | ≈ 3¢ · $1 OF 1913 AT 2025 PRICES |
+| 27 | 1:45.7 | 2.4s | 97% of its buying power, gone. | ch2 B: −97% (verdigris) on 'Ninety-seven' | −97% · SINCE 1913 |
+| 28 | 1:48.6 | 3.9s | In 2012, the Federal Reserve made 2% a year its official goal. | ch2 C: a blank copper medallion struck THE GOAL 2% PER YEAR on 'two'; FEDERAL RESERVE · ADOPTED JAN 24, 2012; the goal's dashed verdigris line draws out across the chart on 'goal' | THE GOAL, AND YEARLY INFLATION BEFORE 2021 · THE GOAL · 2% · PER YEAR · FEDERAL RESERVE · ADOPTED JAN 24, 2012 · 2015 ... 2020 |
+| 29 | 1:53.0 | 4.9s | From 2015 to 2020, yearly inflation mostly stayed around 2% or less. | ch2 C: the bars 2015-2020 rise in turn on 'twenty fifteen to twenty twenty' (one scale), each with its figure; 5 OF 6 YEARS: 2.1% OR LESS on 'less' | 0.1% · 1.3% · 2.1% · 2.4% · 1.8% · 1.2% · 5 OF 6 YEARS: 2.1% OR LESS · ANNUAL AVERAGE CPI-U, % CHANGE · MINNEAPOLIS FED (BLS DATA) |
+| 30 | 1:58.4 | 3.2s | Then it jumped. 4.7% in 2021. | ch2 D (a new scale; the goal line and 2015-2020 small): 2021's bar jumps through the goal line on 'jumped' (overshoot, burst, shake), 4.7% on 'Four' | YEARLY INFLATION, 2015–2022 · 2015–2020 · GOAL 2% · 4.7% · 2021 · 2022 |
+| 31 | 2:02.0 | 2.3s | And 8% for 2022 as a whole. | ch2 D: 2022's bar (verdigris) jumps on 'eight', 8.0% | 8.0% · THE YEAR'S AVERAGE |
+| 32 | 2:04.9 | 5.3s | The worst moment came in June 2022: prices up 9.1% from a year before. | ch2 E: index plates JUNE 2021 271.7 -> JUNE 2022 296.3 (lit on 'June'); +9.1% struck into a plate on 'nine' (verdigris, a die strike) | THE PEAK · CPI-U, ALL ITEMS · JUNE 2021 · 271.7 · JUNE 2022 · 296.3 · 12 MONTHS TO JUNE 2022 · +9.1% · BLS CPI, JUNE 2022 (RELEASED JULY 13, 2022) · SERIES CUUR0000SA0 · INDEX 1982–84 = 100 |
+| 33 | 2:10.6 | 2.2s | The biggest yearly jump in more than forty years. | ch2 E: LARGEST 12-MONTH RISE SINCE NOV 1981 on 'biggest'; a ruler NOV 1981 ... JUNE 2022, 40+ YEARS on 'forty' | LARGEST 12-MONTH RISE SINCE NOV 1981 · NOV 1981 · JUNE 2022 · 40+ YEARS |
+| 34 | 2:13.4 | 1.3s | And pay didn't keep up. | ch2 F: PAY and PRICES as two paper price tags at the June 2021 level (+?.?% waiting), the legend | PAY VS PRICES · 12 MONTHS TO JUNE 2022 · JUNE 2021 · PAY · PRICES · AVERAGE HOURLY EARNINGS · CPI-U, SEASONALLY ADJUSTED |
+| 35 | 2:15.2 | 5.7s | In the year to June 2022, average hourly pay rose about 5%. Prices, about 9%. | ch2 F: the PAY tag rises 5.1 on 'rose' (+5.1% on 'five'); the PRICES tag rises 9.0 on 'Prices' (+9.0% on 'nine') | +5.1% · +9.0% · BLS REAL EARNINGS, JUNE 2022 (RELEASED JULY 13, 2022) |
+| 36 | 2:21.4 | 4.5s | So real pay, meaning pay after inflation, fell 3.6%. | ch2 F: a hollow REAL PAY tag appears on 'real' and sinks 3.6 below the level on 'fell'; −3.6% (verdigris) on 'three' | REAL PAY · PAY ADJUSTED FOR PRICES · −3.6% |
+| 37 | 2:26.4 | 2.0s | So what pushed prices up so fast? | ch2 F: a verdigris ? beside the PRICES tag; the arrow out along the groove on 'fast' (hallmark II, medallion III) | ? |
+| 38 | 2:30.3 | 2.1s | Economists usually point to three engines. | ch3 A: three blank copper medallions, struck 1 · 2 · 3 with their icons (basket, oil drop, bank) in a triple stamp on 'three engines' | WHAT CAUSES INFLATION · 1 · 2 · 3 |
+| 39 | 2:32.9 | 2.6s | Demand. Supply shocks. And money and credit. | ch3 A: DEMAND, SUPPLY SHOCKS, MONEY & CREDIT land under the medallions on their words (verdigris underlines) | DEMAND · SUPPLY SHOCKS · MONEY & CREDIT |
+| 40 | 2:36.1 | 1.1s | First, demand. | ch3 B (an illustration): engine medallion 1 struck on 'demand'; dim buyers, one dim row of bills, five dim crates and price tags laid out | 1 · DEMAND · AN ILLUSTRATION · NO REAL AMOUNTS |
+| 41 | 2:37.7 | 5.4s | When people, businesses and governments try to buy more than the economy can make, sellers raise prices. | ch3 B: the buyers light on 'people', 'businesses', 'governments' (icons only); the money piles up on 'buy'; the crates light on 'economy'; the tags lift on 'raise prices' | MONEY TO SPEND · WHAT GETS MADE |
+| 42 | 2:43.5 | 1.8s | Too much money chasing too few goods. | ch3 B: the pile grows again on 'money'; a verdigris arrow and a stream of bills run toward the crates on 'chasing' | (no new words) |
+| 43 | 2:45.9 | 1.5s | Second, supply shocks. | ch3 C: engine medallion 2 struck on 'supply'; P02 a gas price sign (PHOTO, MAY 2011, not a 2022 figure); ENERGY / GASOLINE +??% waiting | 2 · SUPPLY SHOCKS · PHOTO: A GAS STATION SIGN, MAY 2011 · ITS PRICE IS NOT A 2022 FIGURE · ENERGY · GASOLINE |
+| 44 | 2:47.8 | 5.3s | When something essential, like oil, suddenly gets scarce or expensive, the cost ripples through everything. | ch3 C: an oil drop lights verdigris on 'oil'; arrows ripple from it through a truck, a crate and a basket on 'ripples through everything' | (icons only) |
+| 45 | 2:53.6 | 6.6s | In June 2022, energy prices were up 42% from a year before. Gasoline, 60%. | ch3 C: 12 MONTHS TO JUNE 2022 on 'June'; ENERGY +42% on 'forty-two'; GASOLINE +60% (verdigris) on 'sixty' | 12 MONTHS TO JUNE 2022 · +42% · +60% · BLS CPI, JUNE 2022 (RELEASED JULY 13, 2022) |
+| 46 | 3:00.6 | 0.9s | And it's happening again. | ch3 D: the dashed June 2022 bars (ENERGY +42%, GASOLINE +60%) wait on one scale with the Sept 2026 rows (+??.?%) | AGAIN · 12 MONTHS TO SEPT 2026 · DASHED: 12 MONTHS TO JUNE 2022 · ENERGY · GASOLINE · ALL ITEMS · CORE (EX. FOOD, ENERGY) · +42% · +60% |
+| 47 | 3:02.0 | 4.9s | In the year to September 2026, energy rose about 20%, and gasoline 34%. | ch3 D: ENERGY's bar grows on 'rose', +20.4% on 'twenty'; GASOLINE's bar on 'gasoline', +34.2% on 'thirty-four' | +20.4% · +34.2% · BLS CPI, SEPT 2026 (RELEASED OCT 14, 2026) |
+| 48 | 3:07.4 | 3.4s | But prices without food and energy rose just 2.6%. | ch3 D: ALL ITEMS +3.7% on 'But'; CORE's bar (verdigris) on 'without', +2.6% on 'two point six' | +3.7% · +2.6% |
+| 49 | 3:11.3 | 1.4s | Third, money and credit. | ch3 E, CLOSE on the left half (an illustration): engine medallion 3 struck on 'money'; a bank, a basket, SPENDING and OUTPUT bars laid out | 3 · MONEY & CREDIT · SPENDING · OUTPUT |
+| 50 | 3:13.2 | 4.4s | When borrowing is cheap and money flows freely, spending can outrun what the economy produces. | ch3 E close-up: CHEAP LOANS on 'cheap'; bills stream from the bank on 'flows'; SPENDING outruns OUTPUT on 'outrun' (the overshoot hatched verdigris), a dashed mark at OUTPUT's end on 'produces' | CHEAP LOANS |
+| 51 | 3:18.0 | 4.5s | The Fed itself says that over the longer run, inflation is primarily determined by monetary policy. | ch3 E pulls back: the FOMC statement drops in (a typeset excerpt of its real words, R2); 'primarily determined by monetary policy' marked from 'primarily' | FOMC · LONGER-RUN GOALS · REAFFIRMED JAN 27, 2026 · TYPESET EXCERPT · AN ILLUSTRATION · NO REAL AMOUNTS · FOMC, STATEMENT ON LONGER-RUN GOALS AND MONETARY POLICY STRATEGY, REAFFIRMED JAN 27, 2026 |
+| 52 | 3:23.0 | 1.4s | And inflation can feed itself. | ch3 F (an illustration): three blank medallions on a ring round INFLATION | THE LOOP · AN ILLUSTRATION · INFLATION |
+| 53 | 3:24.8 | 3.0s | If people expect higher prices, workers push for bigger raises. | ch3 F: the top medallion struck (a rising chart) on 'expect', EXPECTATIONS; the ring's arrow draws on 'workers'; the right one struck (a worker) on 'raises', WAGES UP | EXPECTATIONS · WAGES UP |
+| 54 | 3:28.3 | 3.1s | Businesses raise prices to cover them, and the cycle keeps turning. | ch3 F: the arrow on 'Businesses'; the left one struck (a shop) on 'raise prices', PRICES UP; the last arrow on 'cycle'; a verdigris bead starts running round on 'turning' | PRICES UP |
+| 55 | 3:31.8 | 1.4s | So who's supposed to stop it? | ch3 F: a verdigris ? on 'who's'; the arrow out along the groove on 'stop' (hallmark III, medallion IV) | ? |
 | 56 | 3:35.3 | 4.2s | That job falls to the Federal Reserve. Its goal: inflation of 2% a year. | ch4 A: P03 the Fed's Eccles Building; 2% | 2% |
 | 57 | 3:39.9 | 3.4s | Measured by a cousin of the CPI, the PCE price index. | ch4 A: PCE | PCE |
 | 58 | 3:43.7 | 2.5s | It reaffirmed that goal in January 2026. | ch4 A: REAFFIRMED JAN 27, 2026 | JAN 2026 |

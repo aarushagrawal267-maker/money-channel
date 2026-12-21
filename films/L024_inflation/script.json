@@ -173,108 +173,108 @@
      "id": 23,
      "text": "To find out, go back to 1913.",
      "spoken": "To find out, go back to nineteen thirteen.",
-     "hero": "ch2 A: 1913 (the one bridge back in time)",
-     "typed": "1913"
+     "hero": "ch2 A, CLOSE on the 1913 end of a century timeline (axis 1913 / 2025, ??? YEARS waiting): 1913 lands big on 'go back'; a $1 bill drops in beside it on 'nineteen'",
+     "typed": "1913 · $1 · 1913 · 2025 · ??? YEARS"
     },
     {
      "id": 24,
      "text": "Something that cost $1 then cost about $32.50 a hundred and twelve years later.",
      "spoken": "Something that cost one dollar then cost about thirty-two dollars and fifty cents a hundred and twelve years later.",
-     "hero": "ch2 A: $1 (1913) -> $32.50 (2025), annual averages",
-     "typed": "$1 · $32.50 · 1913 · 2025 · ANNUAL AVERAGES"
+     "hero": "ch2 A: the $1 price point on 'one dollar'; on 'then' the camera pulls back as the line of $1-of-1913-goods prices (CPI-U annual averages ÷ 9.9) draws on to 2025; ≈ $32.50 (verdigris) on 'thirty-two'; 112 YEARS on 'hundred'",
+     "typed": "$1 OF 1913 GOODS · ITS PRICE IN LATER YEARS · $1 · ≈ $32.50 · THE SAME GOODS · 112 YEARS · CPI-U ANNUAL AVERAGES · 1913: 9.9 · 2025: 321.9 · 321.9 ÷ 9.9 ≈ 32.5 · SELECTED YEARS · MINNEAPOLIS FED SOURCE"
     },
     {
      "id": 25,
      "text": "That's a little over 3% a year, on average, for more than a century.",
      "spoken": "That's a little over three percent a year, on average, for more than a century.",
-     "hero": "ch2 B: the line 1913-2025 and its average",
-     "typed": "≈ 3.2% A YEAR · 1913–2025"
+     "hero": "ch2 B: the 1913 dollar as 100 dim copper cents (10 x 10); ≈ 3.2% lands on 'three'",
+     "typed": "THE 1913 DOLLAR, MEASURED IN 2025 · ≈ 3.2% · PER YEAR · 1913–2025 AVERAGE · $1 OF 1913 = 100 CENTS · CPI-U ANNUAL AVERAGES: 9.9 IN 1913, 321.9 IN 2025"
     },
     {
      "id": 26,
      "text": "Put the other way, a 1913 dollar now buys about 3 cents' worth.",
      "spoken": "Put the other way, a nineteen thirteen dollar now buys about three cents' worth.",
-     "hero": "ch2 B: 100 cents -> 3 cents",
-     "typed": "3¢"
+     "hero": "ch2 B: the cents light up row by row on 'nineteen thirteen dollar'; on 'three cents' all but 3.1 go hollow (verdigris, a sweep from the last row), ≈ 3¢ lands and the kept cents are ringed",
+     "typed": "≈ 3¢ · $1 OF 1913 AT 2025 PRICES"
     },
     {
      "id": 27,
      "text": "97% of its buying power, gone.",
      "spoken": "Ninety-seven percent of its buying power, gone.",
-     "hero": "ch2 B: −97%",
-     "typed": "−97%",
+     "hero": "ch2 B: −97% (verdigris) on 'Ninety-seven'",
+     "typed": "−97% · SINCE 1913",
      "gap_after": 0.6
     },
     {
      "id": 28,
      "text": "In 2012, the Federal Reserve made 2% a year its official goal.",
      "spoken": "In twenty twelve, the Federal Reserve made two percent a year its official goal.",
-     "hero": "ch2 C: THE GOAL: 2% (adopted Jan 2012)",
-     "typed": "2% · JAN 2012"
+     "hero": "ch2 C: a blank copper medallion struck THE GOAL 2% PER YEAR on 'two'; FEDERAL RESERVE · ADOPTED JAN 24, 2012; the goal's dashed verdigris line draws out across the chart on 'goal'",
+     "typed": "THE GOAL, AND YEARLY INFLATION BEFORE 2021 · THE GOAL · 2% · PER YEAR · FEDERAL RESERVE · ADOPTED JAN 24, 2012 · 2015 ... 2020"
     },
     {
      "id": 29,
      "text": "From 2015 to 2020, yearly inflation mostly stayed around 2% or less.",
      "spoken": "From twenty fifteen to twenty twenty, yearly inflation mostly stayed around two percent or less.",
-     "hero": "ch2 C: annual bars 2015-2020",
-     "typed": "2015 · 2020"
+     "hero": "ch2 C: the bars 2015-2020 rise in turn on 'twenty fifteen to twenty twenty' (one scale), each with its figure; 5 OF 6 YEARS: 2.1% OR LESS on 'less'",
+     "typed": "0.1% · 1.3% · 2.1% · 2.4% · 1.8% · 1.2% · 5 OF 6 YEARS: 2.1% OR LESS · ANNUAL AVERAGE CPI-U, % CHANGE · MINNEAPOLIS FED (BLS DATA)"
     },
     {
      "id": 30,
      "text": "Then it jumped. 4.7% in 2021.",
      "spoken": "Then it jumped. Four point seven percent in twenty twenty-one.",
-     "hero": "ch2 D: the 2021 bar",
-     "typed": "4.7%"
+     "hero": "ch2 D (a new scale; the goal line and 2015-2020 small): 2021's bar jumps through the goal line on 'jumped' (overshoot, burst, shake), 4.7% on 'Four'",
+     "typed": "YEARLY INFLATION, 2015–2022 · 2015–2020 · GOAL 2% · 4.7% · 2021 · 2022"
     },
     {
      "id": 31,
      "text": "And 8% for 2022 as a whole.",
      "spoken": "And eight percent for twenty twenty-two as a whole.",
-     "hero": "ch2 D: the 2022 bar",
-     "typed": "8.0%",
+     "hero": "ch2 D: 2022's bar (verdigris) jumps on 'eight', 8.0%",
+     "typed": "8.0% · THE YEAR'S AVERAGE",
      "gap_after": 0.6
     },
     {
      "id": 32,
      "text": "The worst moment came in June 2022: prices up 9.1% from a year before.",
      "spoken": "The worst moment came in June twenty twenty-two: prices up nine point one percent from a year before.",
-     "hero": "ch2 E: 9.1% · 12 MONTHS TO JUNE 2022",
-     "typed": "9.1%"
+     "hero": "ch2 E: index plates JUNE 2021 271.7 -> JUNE 2022 296.3 (lit on 'June'); +9.1% struck into a plate on 'nine' (verdigris, a die strike)",
+     "typed": "THE PEAK · CPI-U, ALL ITEMS · JUNE 2021 · 271.7 · JUNE 2022 · 296.3 · 12 MONTHS TO JUNE 2022 · +9.1% · BLS CPI, JUNE 2022 (RELEASED JULY 13, 2022) · SERIES CUUR0000SA0 · INDEX 1982–84 = 100"
     },
     {
      "id": 33,
      "text": "The biggest yearly jump in more than forty years.",
      "spoken": "The biggest yearly jump in more than forty years.",
-     "hero": "ch2 E: LARGEST SINCE NOV 1981 · BLS",
-     "typed": "LARGEST SINCE NOV 1981",
+     "hero": "ch2 E: LARGEST 12-MONTH RISE SINCE NOV 1981 on 'biggest'; a ruler NOV 1981 ... JUNE 2022, 40+ YEARS on 'forty'",
+     "typed": "LARGEST 12-MONTH RISE SINCE NOV 1981 · NOV 1981 · JUNE 2022 · 40+ YEARS",
      "gap_after": 0.6
     },
     {
      "id": 34,
      "text": "And pay didn't keep up.",
      "spoken": "And pay didn't keep up.",
-     "hero": "ch2 F: pay vs prices",
-     "typed": "PAY"
+     "hero": "ch2 F: PAY and PRICES as two paper price tags at the June 2021 level (+?.?% waiting), the legend",
+     "typed": "PAY VS PRICES · 12 MONTHS TO JUNE 2022 · JUNE 2021 · PAY · PRICES · AVERAGE HOURLY EARNINGS · CPI-U, SEASONALLY ADJUSTED"
     },
     {
      "id": 35,
      "text": "In the year to June 2022, average hourly pay rose about 5%. Prices, about 9%.",
      "spoken": "In the year to June twenty twenty-two, average hourly pay rose about five percent. Prices, about nine.",
-     "hero": "ch2 F: PAY +5.1% · PRICES +9.0% (seasonally adjusted)",
-     "typed": "+5.1% · +9.0%"
+     "hero": "ch2 F: the PAY tag rises 5.1 on 'rose' (+5.1% on 'five'); the PRICES tag rises 9.0 on 'Prices' (+9.0% on 'nine')",
+     "typed": "+5.1% · +9.0% · BLS REAL EARNINGS, JUNE 2022 (RELEASED JULY 13, 2022)"
     },
     {
      "id": 36,
      "text": "So real pay, meaning pay after inflation, fell 3.6%.",
      "spoken": "So real pay, meaning pay after inflation, fell three point six percent.",
-     "hero": "ch2 F: REAL PAY −3.6%",
-     "typed": "−3.6%"
+     "hero": "ch2 F: a hollow REAL PAY tag appears on 'real' and sinks 3.6 below the level on 'fell'; −3.6% (verdigris) on 'three'",
+     "typed": "REAL PAY · PAY ADJUSTED FOR PRICES · −3.6%"
     },
     {
      "id": 37,
      "text": "So what pushed prices up so fast?",
      "spoken": "So what pushed prices up so fast?",
-     "hero": "ch2 F: question; arrow on",
+     "hero": "ch2 F: a verdigris ? beside the PRICES tag; the arrow out along the groove on 'fast' (hallmark II, medallion III)",
      "typed": "?",
      "gap_after": 2.0
     }
@@ -287,129 +287,129 @@
      "id": 38,
      "text": "Economists usually point to three engines.",
      "spoken": "Economists usually point to three engines.",
-     "hero": "ch3 A: three engines",
-     "typed": "3"
+     "hero": "ch3 A: three blank copper medallions, struck 1 · 2 · 3 with their icons (basket, oil drop, bank) in a triple stamp on 'three engines'",
+     "typed": "WHAT CAUSES INFLATION · 1 · 2 · 3"
     },
     {
      "id": 39,
      "text": "Demand. Supply shocks. And money and credit.",
      "spoken": "Demand. Supply shocks. And money and credit.",
-     "hero": "ch3 A: 1 DEMAND · 2 SUPPLY SHOCKS · 3 MONEY & CREDIT",
-     "typed": "1 · 2 · 3",
+     "hero": "ch3 A: DEMAND, SUPPLY SHOCKS, MONEY & CREDIT land under the medallions on their words (verdigris underlines)",
+     "typed": "DEMAND · SUPPLY SHOCKS · MONEY & CREDIT",
      "gap_after": 0.6
     },
     {
      "id": 40,
      "text": "First, demand.",
      "spoken": "First, demand.",
-     "hero": "ch3 B: 1",
-     "typed": "1"
+     "hero": "ch3 B (an illustration): engine medallion 1 struck on 'demand'; dim buyers, one dim row of bills, five dim crates and price tags laid out",
+     "typed": "1 · DEMAND · AN ILLUSTRATION · NO REAL AMOUNTS"
     },
     {
      "id": 41,
      "text": "When people, businesses and governments try to buy more than the economy can make, sellers raise prices.",
      "spoken": "When people, businesses and governments try to buy more than the economy can make, sellers raise prices.",
-     "hero": "ch3 B: buyers vs goods",
-     "typed": "BUYERS · GOODS"
+     "hero": "ch3 B: the buyers light on 'people', 'businesses', 'governments' (icons only); the money piles up on 'buy'; the crates light on 'economy'; the tags lift on 'raise prices'",
+     "typed": "MONEY TO SPEND · WHAT GETS MADE"
     },
     {
      "id": 42,
      "text": "Too much money chasing too few goods.",
      "spoken": "Too much money chasing too few goods.",
-     "hero": "ch3 B: many bills, few goods",
-     "typed": "",
+     "hero": "ch3 B: the pile grows again on 'money'; a verdigris arrow and a stream of bills run toward the crates on 'chasing'",
+     "typed": "(no new words)",
      "gap_after": 0.6
     },
     {
      "id": 43,
      "text": "Second, supply shocks.",
      "spoken": "Second, supply shocks.",
-     "hero": "ch3 C: 2",
-     "typed": "2"
+     "hero": "ch3 C: engine medallion 2 struck on 'supply'; P02 a gas price sign (PHOTO, MAY 2011, not a 2022 figure); ENERGY / GASOLINE +??% waiting",
+     "typed": "2 · SUPPLY SHOCKS · PHOTO: A GAS STATION SIGN, MAY 2011 · ITS PRICE IS NOT A 2022 FIGURE · ENERGY · GASOLINE"
     },
     {
      "id": 44,
      "text": "When something essential, like oil, suddenly gets scarce or expensive, the cost ripples through everything.",
      "spoken": "When something essential, like oil, suddenly gets scarce or expensive, the cost ripples through everything.",
-     "hero": "ch3 C: P02 a gas price sign (photo, 2011)",
-     "typed": ""
+     "hero": "ch3 C: an oil drop lights verdigris on 'oil'; arrows ripple from it through a truck, a crate and a basket on 'ripples through everything'",
+     "typed": "(icons only)"
     },
     {
      "id": 45,
      "text": "In June 2022, energy prices were up 42% from a year before. Gasoline, 60%.",
      "spoken": "In June twenty twenty-two, energy prices were up forty-two percent from a year before. Gasoline, sixty.",
-     "hero": "ch3 C: ENERGY +42% · GASOLINE +60% (12 months to June 2022)",
-     "typed": "+42% · +60% · JUNE 2022"
+     "hero": "ch3 C: 12 MONTHS TO JUNE 2022 on 'June'; ENERGY +42% on 'forty-two'; GASOLINE +60% (verdigris) on 'sixty'",
+     "typed": "12 MONTHS TO JUNE 2022 · +42% · +60% · BLS CPI, JUNE 2022 (RELEASED JULY 13, 2022)"
     },
     {
      "id": 46,
      "text": "And it's happening again.",
      "spoken": "And it's happening again.",
-     "hero": "ch3 D: the same bars, now",
-     "typed": ""
+     "hero": "ch3 D: the dashed June 2022 bars (ENERGY +42%, GASOLINE +60%) wait on one scale with the Sept 2026 rows (+??.?%)",
+     "typed": "AGAIN · 12 MONTHS TO SEPT 2026 · DASHED: 12 MONTHS TO JUNE 2022 · ENERGY · GASOLINE · ALL ITEMS · CORE (EX. FOOD, ENERGY) · +42% · +60%"
     },
     {
      "id": 47,
      "text": "In the year to September 2026, energy rose about 20%, and gasoline 34%.",
      "spoken": "In the year to September twenty twenty-six, energy rose about twenty percent, and gasoline thirty-four.",
-     "hero": "ch3 D: ENERGY +20.4% · GASOLINE +34.2%",
-     "typed": "+20.4% · +34.2%"
+     "hero": "ch3 D: ENERGY's bar grows on 'rose', +20.4% on 'twenty'; GASOLINE's bar on 'gasoline', +34.2% on 'thirty-four'",
+     "typed": "+20.4% · +34.2% · BLS CPI, SEPT 2026 (RELEASED OCT 14, 2026)"
     },
     {
      "id": 48,
      "text": "But prices without food and energy rose just 2.6%.",
      "spoken": "But prices without food and energy rose just two point six percent.",
-     "hero": "ch3 D: CORE +2.6% vs ALL ITEMS +3.7%",
-     "typed": "+2.6% · +3.7%",
+     "hero": "ch3 D: ALL ITEMS +3.7% on 'But'; CORE's bar (verdigris) on 'without', +2.6% on 'two point six'",
+     "typed": "+3.7% · +2.6%",
      "gap_after": 0.6
     },
     {
      "id": 49,
      "text": "Third, money and credit.",
      "spoken": "Third, money and credit.",
-     "hero": "ch3 E: 3",
-     "typed": "3"
+     "hero": "ch3 E, CLOSE on the left half (an illustration): engine medallion 3 struck on 'money'; a bank, a basket, SPENDING and OUTPUT bars laid out",
+     "typed": "3 · MONEY & CREDIT · SPENDING · OUTPUT"
     },
     {
      "id": 50,
      "text": "When borrowing is cheap and money flows freely, spending can outrun what the economy produces.",
      "spoken": "When borrowing is cheap and money flows freely, spending can outrun what the economy produces.",
-     "hero": "ch3 E: cheap credit",
-     "typed": ""
+     "hero": "ch3 E close-up: CHEAP LOANS on 'cheap'; bills stream from the bank on 'flows'; SPENDING outruns OUTPUT on 'outrun' (the overshoot hatched verdigris), a dashed mark at OUTPUT's end on 'produces'",
+     "typed": "CHEAP LOANS"
     },
     {
      "id": 51,
      "text": "The Fed itself says that over the longer run, inflation is primarily determined by monetary policy.",
      "spoken": "The Fed itself says that over the longer run, inflation is primarily determined by monetary policy.",
-     "hero": "ch3 E: the FOMC statement (a recreation quoting its real words)",
-     "typed": "FOMC STATEMENT · REAFFIRMED JAN 2026"
+     "hero": "ch3 E pulls back: the FOMC statement drops in (a typeset excerpt of its real words, R2); 'primarily determined by monetary policy' marked from 'primarily'",
+     "typed": "FOMC · LONGER-RUN GOALS · REAFFIRMED JAN 27, 2026 · TYPESET EXCERPT · AN ILLUSTRATION · NO REAL AMOUNTS · FOMC, STATEMENT ON LONGER-RUN GOALS AND MONETARY POLICY STRATEGY, REAFFIRMED JAN 27, 2026"
     },
     {
      "id": 52,
      "text": "And inflation can feed itself.",
      "spoken": "And inflation can feed itself.",
-     "hero": "ch3 F: the loop",
-     "typed": ""
+     "hero": "ch3 F (an illustration): three blank medallions on a ring round INFLATION",
+     "typed": "THE LOOP · AN ILLUSTRATION · INFLATION"
     },
     {
      "id": 53,
      "text": "If people expect higher prices, workers push for bigger raises.",
      "spoken": "If people expect higher prices, workers push for bigger raises.",
-     "hero": "ch3 F: loop steps 1-2",
-     "typed": ""
+     "hero": "ch3 F: the top medallion struck (a rising chart) on 'expect', EXPECTATIONS; the ring's arrow draws on 'workers'; the right one struck (a worker) on 'raises', WAGES UP",
+     "typed": "EXPECTATIONS · WAGES UP"
     },
     {
      "id": 54,
      "text": "Businesses raise prices to cover them, and the cycle keeps turning.",
      "spoken": "Businesses raise prices to cover them, and the cycle keeps turning.",
-     "hero": "ch3 F: loop steps 3-4",
-     "typed": ""
+     "hero": "ch3 F: the arrow on 'Businesses'; the left one struck (a shop) on 'raise prices', PRICES UP; the last arrow on 'cycle'; a verdigris bead starts running round on 'turning'",
+     "typed": "PRICES UP"
     },
     {
      "id": 55,
      "text": "So who's supposed to stop it?",
      "spoken": "So who's supposed to stop it?",
-     "hero": "ch3 F: question; arrow on",
+     "hero": "ch3 F: a verdigris ? on 'who's'; the arrow out along the groove on 'stop' (hallmark III, medallion IV)",
      "typed": "?",
      "gap_after": 2.0
     }

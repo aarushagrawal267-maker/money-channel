@@ -3,9 +3,10 @@
 Long cinematic film, 1920x1080, **8:13.1 (493.09 s)**, 119 lines, 1,430 spoken words, 6 takes. "Inflation Explained: Why Your Money
 Quietly Shrinks". Airs Wednesday 30 Dec 2026, 23:30 IST. Remake of `L006_inflation` (owner order: OLD RESEARCH ONLY; no new
 research, no newer CPI release). Built in 4 stages by separate agents (stage 1: 20 Dec 2026).
-**STATE: STAGE 1 DONE (20 Dec 2026).** Facts, script, voice (FINAL, frozen), metadata, photos, layout, the scaffold and
-chapter 1 are built and reviewed. Chapters 2-6 and the finale are placeholders (the film builds and probes end to end).
-Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (21 Dec 2026).** Stage 1: facts, script, voice (FINAL, frozen), metadata, photos, layout, the scaffold
+and chapter 1. Stage 2: the copper board made to read as polished metal (all chapters), two chapter-1 fixes, and
+**chapters 2 and 3 built and reviewed** (see "Done (stage 2)"). Chapters 4-6 and the finale are placeholders (the film builds
+and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
 
 Models for structure and quality: `films/L023_netflix_blockbuster/` (finished 20 Dec; the same 4-stage plan, the same `ctx`
 pattern, turns and end-screen method) and `films/L022_compounding/` (a money-math film). This film must NOT look like them:
@@ -13,6 +14,127 @@ it is **THE PENNY: one giant copper coin on navy velvet, a spiral groove cut int
 film travels the groove INWARD (every turn smaller than the last: money that quietly shrinks); stations are dark
 mirror-polished fields sunk into the copper; ONE accent, VERDIGRIS (the green time leaves on copper)**. Second motif: **ONE
 BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill that is still there). See LAYOUT.md.
+
+## Done (stage 2, 21 Dec 2026)
+
+- **The copper reads as metal now** (review: at 720p it looked like brown wood or leather). All in the shared board
+  (`items.Coin`), so every chapter and the turns get it; `scene.py` only adds `board.film = film`:
+  - the key light's REFLECTION (`Coin._light`, `_spec`, `_glint`): a bright radial band across the lathe lines (pale core,
+    warm edges, the copper darkening away from it), placed a little behind the view's centre in a hold and lagging the
+    camera in a glide (a weighted average of the camera's angle over the last 1.6 s), so it slides across the frame on every
+    move and settles on arrival; it fades out in the far pull-back (the two world-scale lobes take over there);
+  - crisp regular lathe lines (`_rings`): two repeating radial gradients, one cut line + one lit line about every 4 screen
+    px, spacing quantised to powers of two in world px (a slow zoom drift does not make them crawl); the lit lines flare
+    only inside the reflection band;
+  - the groove: a copper floor, the outer wall a bright bevel that flares in the band, the inner wall in shadow, fine
+    reeding; the fields' and plates' lips: a bevel (bright top-left, dark bottom-right) plus the band's glint;
+  - the copper base and the two lobes in one sweep pass; the velvet and the coin's shadow are skipped when the coin fills
+    the view. Render cost: board 0.579 s a frame at 1080p (stage 1: 0.586).
+- **Ch1 fixes**: E (lines 15-17) arrives as a dashed bar holding station D's six icons (100% OF WHAT GOES IN THE BASKET);
+  on "weighted" the bar fills and the icons slide to their shares (`Shift`), dashed borders and ??% skeletons appear, each
+  icon turns dark ink when its segment fills (`Icon(recolor=...)`); RENT + OWNERS' EQUIVALENT RENT now on "rent". C:
+  `BigBill` arrives whole (fully opaque from its first frame, dropping in from above; no grey fade) and the light reaches
+  it as it lands. `out/contact_ch01.jpg` regenerated (44 stills).
+- **Chapter 2 built** (`chapters/ch02.py`, lines 23-37, 89.7-148.3 s): see "What chapter 2 contains".
+- **Chapter 3 built** (`chapters/ch03.py`, lines 38-55, 150.3-213.3 s): see "What chapter 3 contains".
+- `items.py` (docstring updated): `Disc` (a struck copper medallion), `Series`, `JumpBar`, `PaperTag`, `MiniPlate`, `Burst`,
+  `Orbit`, `BillFlow`; icons person, shop, box, truck, drop; `Icon(recolor=)`; `BigBill` drops in whole.
+- `facts.py`: a stage-2 block below stage 1's (all asserted): `PATH_1913`, `IDX1913_S`/`IDX2025_S`, `YEARS_S`, `SRC_MPLS`,
+  `CAGR_SAY`, `CENTS_SAY`, `LOW_N`/`LOW_S` (5 OF 6 YEARS: 2.1% OR LESS), `IDX_JUN21_S`/`IDX_JUN22_S` (271.7 / 296.3),
+  `PEAK_PLUS`, `PEAK_GAP`/`PEAK_GAP_S` (40+ YEARS), `SRC_CPI22`, `WAGE22_V`, `SRC_RE22`, `SHOCK22_V`, `SHOCK26_V`,
+  `SRC_SHOCK22`, `SRC_FED`, `Q_FED_KICKER`, `Q_FED_MARK`. `python3 facts.py` passes.
+- `photos.json`: P02's crop tightened to the regular-gasoline price panel ([0.33, 0.04, 0.8, 0.35]; the old crop showed a
+  fuel-additive brand panel) and only P02 re-graded (`assets/prep/photos/P02.jpg`, meta.json); recreation R2 (the FOMC
+  statement excerpt) added; R0c extended (medallions, cents, the new icons, the labelled tags).
+- `script.json`: `hero` / `typed` of lines 23-55 rewritten to what chapters 2-3 show (diffed: text, spoken, gap_after,
+  takes and fact_notes unchanged); `beats.md` rebuilt with `make_beats.py` (0 warnings).
+- Checks (final code): `out/contact_ch02.jpg` (29 stills), `out/contact_ch03.jpg` (38 stills), `out/strips_ch02_03.jpg` (every
+  move of both chapters and the turns 1->2, 2->3, 3->4; 8 frames each), 720p drafts with voice `out/draft_ch02.mp4`
+  (87.4-151.0 s) and `out/draft_ch03.mp4` (147.9-216.0 s), frames pulled at the hit words (`out/draft_ch02_frames.jpg`,
+  `out/draft_ch03_frames.jpg`): every hit lands on its word. `margin.py ... 89.6 213.4`: nothing flagged;
+  `textsize.py ... 89.6 213.4 0.1 20`: 0 texts under 20 px (116); `rule4.py`: only the FOMC excerpt's own words (a
+  document: allowed). Fixed after the passes: P02's brand panel; ch2 A's empty close-up (1913 now lands on "go back", a
+  $1 bill drops in on "nineteen"); ch2 B's ring touching its label; ch2 E's empty second plate on arrival and its crowded
+  INDEX row (moved into the source line); ch2 F's small tags, thin arrival (legend now on arrival), the hole cutting the
+  tags' type, and the arrow out crossing the source line (it now leaves on the left; ? sits beside PRICES); ch3 D's thin
+  bars (one bigger scale, 140-px bars); ch3 F's empty quarters (a larger ring, off centre); ch3 E's two texts under 20 px
+  and its close-up note under the caption line (it appears on the pull-back).
+
+### What chapter 2 contains (`chapters/ch02.py`, right side down and along the bottom, slots 8-13; read its docstring)
+
+- A (lines 23-24) a century timeline, x = years 1913 -> 2025, y = the price of $1 of 1913 goods (CPI-U annual averages ÷ 9.9,
+  the old spec's selected years). Line 23 a CLOSE-UP (zoom 1.32-1.35) on the 1913 end: 1913 on "go back", a $1 bill on
+  "nineteen"; the $1 price point on "one dollar"; on "then" the camera pulls back as the line draws on to ≈ $32.50
+  (verdigris) on "thirty-two"; 112 YEARS on "hundred"; CPI-U ANNUAL AVERAGES 1913: 9.9 · 2025: 321.9 · 321.9 ÷ 9.9 ≈ 32.5.
+- B (25-27) the 1913 dollar as 100 copper cents (dim on arrival): ≈ 3.2% PER YEAR on "three"; the cents light row by row on
+  "nineteen thirteen dollar"; on "three cents" all but 3.1 go hollow (a sweep from the last row), ≈ 3¢ lands and the kept
+  cents are ringed; −97% (verdigris) on "Ninety-seven", SINCE 1913 on "gone".
+- C (28-29) THE GOAL: a blank copper medallion struck 2% PER YEAR on "two" (`Disc`: flash, stamp, shake); FEDERAL RESERVE ·
+  ADOPTED JAN 24, 2012; the goal's dashed verdigris line draws out on "goal"; the bars 2015-2020 rise in turn on "twenty
+  fifteen to twenty twenty" (360 px a point), each with its figure; 5 OF 6 YEARS: 2.1% OR LESS on "less".
+- D (30-31) a new scale (125 px a point): the goal line and the 2015-2020 bars small; 2021's bar jumps through the line on
+  "jumped" (overshoot, a burst, a camera shake), 4.7% on "Four"; 2022's bar (verdigris) on "eight", 8.0%, THE YEAR'S AVERAGE.
+- E (32-33) THE PEAK: index plates JUNE 2021 271.7 -> JUNE 2022 296.3 (a verdigris bracket under the second on "June"); +9.1%
+  struck into a plate on "nine" (`Strike_`); LARGEST 12-MONTH RISE SINCE NOV 1981 on "biggest"; a ruler NOV 1981 ... JUNE 2022,
+  40+ YEARS on "forty".
+- F (34-37) PAY VS PRICES · 12 MONTHS TO JUNE 2022 as paper price tags on one scale from the June 2021 level (62 px a point):
+  PAY rises 5.1 on "rose" (+5.1% on "five"), PRICES 9.0 on "Prices" (+9.0% on "nine"); a hollow REAL PAY tag appears on
+  "real" and sinks 3.6 on "fell" (−3.6% on "three"); a legend (AVERAGE HOURLY EARNINGS · CPI-U, SEASONALLY ADJUSTED · PAY
+  ADJUSTED FOR PRICES); a verdigris ? beside PRICES on "what"; the arrow out on the left on "fast". Last key `E(37) − 0.15`.
+- Then scene.py's turn: hallmark II (A 1913 DOLLAR / ≈ 3¢ OF BUYING POWER) and medallion III.
+
+### What chapter 3 contains (`chapters/ch03.py`, up the left side, slots 16-21; read its docstring)
+
+- A (38-39) three blank copper medallions struck 1 · 2 · 3 with their icons (basket, oil drop, bank) in a triple stamp on
+  "three engines"; DEMAND, SUPPLY SHOCKS, MONEY & CREDIT (verdigris underlines) on their words.
+- B (40-42) 1 · DEMAND (an illustration, no amounts): each engine station's header is its own small struck medallion; dim
+  buyers (person, shop, a columned building) light on "people", "businesses", "governments" (icons only: the voice names
+  them); a pile of bills grows on "buy" (MONEY TO SPEND); five crates light on "economy" (WHAT GETS MADE); the price tags over
+  them lift on "raise prices"; the pile grows again on "money", a verdigris arrow and a stream of bills on "chasing".
+- C (43-45) 2 · SUPPLY SHOCKS: P02 (PHOTO: A GAS STATION SIGN, MAY 2011 · ITS PRICE IS NOT A 2022 FIGURE); an oil drop
+  lights on "oil" and ripples through a truck, a crate and a basket on "ripples through everything"; 12 MONTHS TO JUNE 2022;
+  ENERGY +42% on "forty-two", GASOLINE +60% (verdigris) on "sixty".
+- D (46-48) AGAIN · 12 MONTHS TO SEPT 2026: four bars on one scale (52 px a point) over the dashed June 2022 bars (+42%,
+  +60%): ENERGY +20.4% on "twenty" (the 3rd "twenty"), GASOLINE +34.2% on "thirty-four", ALL ITEMS +3.7% on "But", CORE
+  (EX. FOOD, ENERGY) +2.6% (verdigris) on "two point six".
+- E (49-51) 3 · MONEY & CREDIT: lines 49-50 a CLOSE-UP (zoom 1.12-1.145) on the left half (an illustration): a bank, CHEAP
+  LOANS on "cheap", bills flowing to a basket on "flows", SPENDING outruns OUTPUT on "outrun" (the overshoot hatched
+  verdigris); line 51 pulls back as the FOMC statement drops in (R2, a typeset excerpt of its real words, size 106) and
+  "primarily determined by monetary policy" is marked from "primarily".
+- F (52-55) THE LOOP · AN ILLUSTRATION: three blank medallions on a ring round INFLATION; struck in turn: EXPECTATIONS (a
+  rising chart) on "expect", WAGES UP (a worker) on "raises", PRICES UP (a shop) on "raise prices"; the ring's arrows draw
+  on "workers", "Businesses", "cycle"; a verdigris bead runs round from "turning" (`Orbit`); ? on "who's"; the arrow out on
+  "stop". Last key `E(55) − 0.15`. Then hallmark III (DEMAND · SUPPLY · CREDIT / + EXPECTATIONS) and medallion IV.
+
+### What stages 3-4 must know (stage 2)
+- The look is in the board: do not paint copper anywhere else. The reflection band lags the camera by itself (it reads
+  `film.camera` at earlier times); a long hold keeps it about 16 % of the frame width behind the view's centre, on the side
+  the camera came from. It is brightest under the fields' bottom lip, i.e. under the burned captions: fine.
+- New items worth reusing: `Disc` (ch4's 2% or the three WHY NOT 0% reasons, ch6's four moves), `PaperTag` + `Shift` (ch5 D's
+  PAY +3.0% vs PRICES +3.7% -> REAL PAY −0.7%: the same picture as ch2 F; reuse it as a callback), `JumpBar` (ch4 F's doubling
+  bars), `MiniPlate` (dated readings: ch4 D's rate as of NOV 25, 2026), `Series` (ch4 C's rate path, ch6 B's 20 years),
+  `BillFlow` (ch5 C's value moving from lender to borrower), `Orbit`.
+- Each engine station in ch3 opens with a small struck medallion + name (a header); ch4-6 may echo it for the four moves.
+- `ctx.W` traps met in stage 2: W(23, "go"); W(24, "one") (not "Something"); W(29, "twenty", nth=2) = the last "twenty";
+  W(47, "twenty", nth=2) = "about twenty" (the first two are the year); W(48, "But").
+- `margin.py ... 0 216` flags only scene.py's turn 3->4: during medallion IV's hold (214.8-215.1 s) a text-free sliver of
+  hallmark III's plate shows at the left edge (the turn's own framing on the left side of the coin; not chapter code).
+- Rule 5 and dates: dated labels on figures (12 MONTHS TO JUNE 2022, JUNE 2021 / JUNE 2022 plates, ADOPTED JAN 24, 2012) and
+  axis years repeat what the voice dates; that is deliberate (every figure carries its date), as in ch1. Category labels
+  (DEMAND, SUPPLY SHOCKS, MONEY & CREDIT) name the engines the voice lists (LAYOUT's own plan).
+- Renders: the 720p drafts ran at 1.5-1.9 fps a worker on 3 workers (64 s of film in about 7 min); a 64-s 720p draft is
+  about 100-150 MB.
+
+### Unsure (stage 2)
+- The reflection band is a strong light under each field at the bottom of the frame (under the captions' box) and
+  brightest in the turns: worth a look in the full render; `_spec`'s core alpha (215) and the dark falloff (150) are the
+  knobs.
+- Ch2 A's line uses the old spec's selected years only (1913, 1930, ... 2010, 2025), joined straight (SELECTED YEARS on
+  screen); 2010 -> 2025 is one straight segment.
+- Ch2 F's tags rise by percentage points from the June 2021 level; REAL PAY is shown as its own −3.6% (not as the 3.9-point
+  gap between the tags, which would contradict ch5's $360-not-$370 point).
+- Ch3 D labels core inflation CORE (EX. FOOD, ENERGY) to avoid typing the voice's "food and energy".
+- Ch3 B/E/F are illustrations (labelled); B's buyers are icons only.
 
 ## Done (stage 1)
 
@@ -180,8 +302,8 @@ BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Stations (slots) | Hallmark struck after it | State |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 I The quiet loss | `chapters/ch01.py` | 1-22 | 0.40 | 87.69 | 87.3 s | 264 | 0-5 (top, 12 -> 3 o'clock) | THE DRAWER, ONE YEAR / −$360 · NO BILL TAKEN | BUILT (stage 1) |
-| 2 II A century of prices | `chapters/ch02.py` | 23-37 | 89.69 | 148.33 | 58.6 s | 179 | 8-13 | A 1913 DOLLAR / ≈ 3¢ OF BUYING POWER | placeholder |
-| 3 III What causes it | `chapters/ch03.py` | 38-55 | 150.33 | 213.27 | 62.9 s | 171 | 16-21 | DEMAND · SUPPLY · CREDIT / + EXPECTATIONS | placeholder |
+| 2 II A century of prices | `chapters/ch02.py` | 23-37 | 89.69 | 148.33 | 58.6 s | 179 | 8-13 | A 1913 DOLLAR / ≈ 3¢ OF BUYING POWER | BUILT (stage 2) |
+| 3 III What causes it | `chapters/ch03.py` | 38-55 | 150.33 | 213.27 | 62.9 s | 171 | 16-21 | DEMAND · SUPPLY · CREDIT / + EXPECTATIONS | BUILT (stage 2) |
 | 4 IV The Fed's brake | `chapters/ch04.py` | 56-74 | 215.27 | 287.60 | 72.3 s | 225 | 24-29 | GOAL 2% / RATES 3¾–4% · NOV 25, 2026 | placeholder |
 | 5 V Who wins, who loses | `chapters/ch05.py` | 75-94 | 289.60 | 374.57 | 85.0 s | 263 | 32-37 | REAL RETURN / ≈ RATE − INFLATION | placeholder |
 | 6 VI What you can do | `chapters/ch06.py` | 95-117 | 376.57 | 474.29 | 97.7 s | 316 | 40-45 | KEEP PACE / MEASURE IT (struck at t_final) | placeholder |
@@ -295,8 +417,8 @@ Scratch tools (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-5
 
 ## Remaining checklist
 
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p drafts;
-      fixes to chapter 1 if the review asks; STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p drafts;
+      fixes to chapter 1 (the copper, E's empty bar, C's grey bill); STATE.md updated (21 Dec 2026).
 - [ ] Stage 3: chapters 4 and 5, probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p drafts; STATE.md updated.
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (score: `make_score.py` as in L023), full 1080p
       render and review, `credits.md`, `meta.json` `thumb_t`, `tools/film_spec.py`.

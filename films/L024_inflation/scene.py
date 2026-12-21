@@ -127,6 +127,7 @@ def build_film(doc):
     plates = [plate(ch) for ch in range(1, 7)]
     medals = [(*medal(ch), *F.CHAPTERS[ch]) for ch in range(2, 7)]
     board = film.add(Coin(SPIRAL, fields, plates, medals, S_END))
+    board.film = film                                      # the key light's reflection lags the camera (items.Coin._light)
     ctx = types.SimpleNamespace(
         film=film, doc=doc, T=T, L=L, E=E, W=W, S=S, F=F, cam=cam, frame=frame, fit=fit, st=st, plate=plate, medal=medal,
         along=along, slot_of=slot_of, spiral=SPIRAL, head=head, note=note, Land=Land, t0=t0, t1=t1, add=film.add,

@@ -25,6 +25,11 @@ constants and asserts, copied verbatim, plus film-only checks). Coordinates belo
   FOR THIS VIDEO, NOT A REAL COIN); the centre is a raised boss (the finale). The copper is turned (fine concentric lathe
   lines, broad bands) and lit by one key light (two bright and two dark lobes round the centre). Verdigris patina crusts
   the copper, denser toward the centre: the inner turns (the later chapters) are older, so the coin ages as the film goes.
+  Stage 2 (21 Dec): the key light's REFLECTION is a bright radial band across the lathe lines (the turned-metal "bowtie")
+  that sits a little behind the view's centre in a hold and lags the camera in a glide, so it slides across the frame on
+  every move (`Coin._light`, `_spec`); the lathe lines are crisp and regular (one cut + one lit line about every 4 screen
+  px; the lit ones flare only inside the band); the groove's outer wall is a bright bevel that flares in the band; the
+  fields' lips are bevelled (bright top-left, dark bottom-right) with the same glint. Same render cost as stage 1.
 - **The metaphor**: the penny is the smallest money there is (and the channel's name); the spiral is time; inflation is the
   patina: nobody takes the coin, time just eats what it can do.
 - **Accent: VERDIGRIS** `ACCENT = (96, 212, 178)` (fills `ACCENT_FILL`, type on cream paper `ACCENT_DEEP`) = the green that
@@ -104,20 +109,21 @@ or as static text. Do not type what the voice says word for word (3+ words; year
   tags (MOST GO UP, an illustration); D 11-14 P01, BLS, ≈ 80,000 PRICES EVERY MONTH, 200+ CATEGORIES, six icons -> = CPI;
   E 15-17 the basket bar: SHELTER 36% · FOOD 14% · ENERGY 6% · EVERYTHING ELSE 44%; F 18-22 THE INDEX 324.8 -> 336.9 = +3.7%
   (AS CHECKED NOV 25, 2026), OCT 2026: NO 12-MONTH FIGURE + the BLS notice excerpt, ?, arrow out.
-- **Ch 2 II · A CENTURY OF PRICES** (lines 23-37). A 23-24: 1913 (the one bridge back); $1 OF 1913 GOODS -> ≈ $32.50 IN 2025
-  (`F.X1913_SAY`; annual averages, Minneapolis Fed): a line chart of `F.ANNUAL_CPI` ÷ 9.9 (1913 = $1) drawing on, or one
-  bill becoming a stack of 32½ (say ONE BILL = $1 HERE if the unit changes). B 25-27: ≈ 3.2% A YEAR (`F.CAGR_S`), 100
-  cents (`Units(kind="cent")`) of which all but `F.CENTS_KEPT` 3.1 go hollow on "three cents", −97% (`F.GONE_S`). C 28-29:
-  THE GOAL 2% (`F.GOAL_SINCE` JAN 24, 2012) as a line across bars of `F.ANNUAL_INF` 2015-2020 (`F.ANNUAL_S`). D 30-31: the
-  2021 4.7% and 2022 8.0% bars jump over the line. E 32-33: 9.1% (`F.PEAK_S`) · 12 MONTHS TO JUNE 2022 · LARGEST SINCE NOV
-  1981 · BLS. F 34-37: PAY +5.1% vs PRICES +9.0% (seasonally adjusted) -> REAL PAY −3.6% (`F.WAGE22`), ?, arrow out.
-- **Ch 3 III · WHAT CAUSES IT** (38-55). A 38-39: three engines 1 DEMAND · 2 SUPPLY SHOCKS · 3 MONEY & CREDIT (three
-  medallion-like discs). B 40-42: demand: many bills vs few goods (Units of bills vs a few drawn boxes). C 43-45: P02 (a gas
-  price sign, PHOTO MAY 2011, cropped to the price panel: label it as a 2011 photo), ENERGY +42% · GASOLINE +60% · 12 MONTHS
-  TO JUNE 2022 (`F.SHOCK22`). D 46-48: Sept 2026 bars: GASOLINE +34.2%, ENERGY +20.4%, ALL ITEMS +3.7%, EXCL. FOOD & ENERGY
-  +2.6% (`F.SHOCK26`). E 49-51: money and credit; the Fed's Statement on Longer-Run Goals as a typeset excerpt of its real
-  words (`F.Q_FED`, add recreation R2) with "primarily determined by monetary policy" marked. F 52-55: the loop (4
-  `LoopArrow`s: EXPECT HIGHER PRICES -> PUSH FOR RAISES -> COSTS GO UP -> PRICES RISE), ?, arrow out.
+- **Ch 2 II · A CENTURY OF PRICES (built in stage 2, see `chapters/ch02.py`)**: A 23-24 a century timeline (close on the 1913
+  end: 1913 on "go back", a $1 bill; the price line of $1 of 1913 goods draws on as the camera pulls back, ≈ $32.50, 112
+  YEARS); B 25-27 the 1913 dollar as 100 copper cents (≈ 3.2% PER YEAR; all but 3.1 go hollow on "three cents": ≈ 3¢;
+  −97%); C 28-29 THE GOAL 2% struck into a copper medallion, its dashed line across the 2015-2020 bars, 5 OF 6 YEARS: 2.1% OR
+  LESS; D 30-31 the 2021 / 2022 bars jump through the goal line (4.7%, 8.0%); E 32-33 index plates 271.7 -> 296.3 and +9.1%
+  struck into a plate, LARGEST 12-MONTH RISE SINCE NOV 1981, 40+ YEARS; F 34-37 PAY / PRICES / REAL PAY as paper price tags
+  that rise 5.1 / 9.0 and sink 3.6 from the June 2021 level, ? beside PRICES, arrow out.
+- **Ch 3 III · WHAT CAUSES IT (built in stage 2, see `chapters/ch03.py`)**: A 38-39 three copper medallions struck 1 · 2 · 3
+  (basket, oil drop, bank) on "three engines", DEMAND / SUPPLY SHOCKS / MONEY & CREDIT on their words; B 40-42 demand (an
+  illustration: buyers, a pile of bills, five crates, tags lift, bills stream toward the goods); C 43-45 P02 (PHOTO, MAY
+  2011; ITS PRICE IS NOT A 2022 FIGURE), an oil drop rippling through truck / crate / basket, ENERGY +42% · GASOLINE +60%;
+  D 46-48 Sept 2026 bars over the dashed June 2022 bars (ENERGY +20.4%, GASOLINE +34.2%, ALL ITEMS +3.7%, CORE (EX. FOOD,
+  ENERGY) +2.6%); E 49-51 close on an illustration (CHEAP LOANS, bills flowing, SPENDING outruns OUTPUT), then the FOMC
+  excerpt (R2) marked from "primarily"; F 52-55 the loop (three medallions: EXPECTATIONS, WAGES UP, PRICES UP; a bead keeps
+  turning), ?, arrow out.
 - **Ch 4 IV · THE FED'S BRAKE** (56-74). A 56-58: P03 the Eccles Building, 2% · PCE PRICE INDEX · ADOPTED JAN 24, 2012 ·
   REAFFIRMED JAN 27, 2026. B 59-63: WHY NOT 0%? three reasons (three cards), ST. LOUIS FED, OPEN VAULT, JAN 16, 2019; a tag
   NOT ALL ECONOMISTS AGREE (reword: the voice says "Not every economist agrees"). C 64-66: the key rate as a step line
@@ -158,7 +164,7 @@ centre boss (e.g. "$1 · 1913 -> ≈ 3¢ · 2025" or "−$360") but must keep th
 | Id | What | Creator | Planned use |
 |---|---|---|---|
 | P01 | A supermarket aisle with price signs (the basket) | rutlo | ch1 D (used) |
-| P02 | A gas station price sign, photo of May 5, 2011 (cropped to the price panel; label it as a 2011 photo) | Tate Nations | ch3 C |
+| P02 | A gas station price sign, photo of May 5, 2011 (stage 2 cropped it to the regular-gasoline price panel: no brand panel; labelled PHOTO, MAY 2011) | Tate Nations | ch3 C (used) |
 | P03 | The Federal Reserve's Eccles Building | pedrik | ch4 A |
 | P04 | House keys on dollar bills | Images_of_Money | ch5 B |
 | P05 | A construction worker (unnamed; label as an illustrative photo) | runneralan2004 | ch5 D |
@@ -169,4 +175,4 @@ centre boss (e.g. "$1 · 1913 -> ≈ 3¢ · 2025" or "−$360") but must keep th
 | P10 | An apartment building (shelter) | Jason Pratt | optional (ch1 E / ch5 B) |
 
 Photos a chapter does not use drop out of the credits. Recreations: R0 (the coin and the world), R0b (bills), R0c
-(envelope, price tags, icons), R1 (the BLS notice excerpt); add R2 for ch3's Fed statement excerpt.
+(envelope, price tags, icons, medallions, cents), R1 (the BLS notice excerpt), R2 (ch3 E's FOMC statement excerpt).

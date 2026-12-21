@@ -13,8 +13,10 @@ Stations (ctx.st(1, k), k = 0..5 in visiting order):
     D k=3  lines 11-14  P01 a supermarket aisle; BUREAU OF LABOR STATISTICS, ≈ 80,000 PRICES EVERY MONTH, 200+ CATEGORIES;
                         six icons on their words (rent, groceries, gas, car insurance, doctor, phone) gather in a basket:
                         = CPI (verdigris), CPI-U COVERS 90%+ OF THE US POPULATION
-    E k=4  lines 15-17  the basket as ONE bar (100 %) that splits on cue: SHELTER 36% (verdigris), FOOD 14%, ENERGY 6%,
-                        EVERYTHING ELSE 44% (BLS relative importance, Dec 2025)
+    E k=4  lines 15-17  the basket as ONE bar (100 %) that splits on cue: it arrives as a dashed bar holding station D's
+                        six icons (100% OF WHAT GOES IN THE BASKET); on "weighted" it fills grey and the icons slide to
+                        their shares (dashed borders, ??% skeletons); SHELTER 36% (verdigris), FOOD 14%, ENERGY 6%,
+                        EVERYTHING ELSE 44% (BLS relative importance, Dec 2025); stage 2 filled the 5 s that were empty
     F k=5  lines 18-22  THE INDEX: SEPT 2025 324.8 -> SEPT 2026 336.9 = +3.7% (AS CHECKED NOV 25, 2026); OCT 2026: no
                         12-month figure (a labelled dash) + the BLS notice (a typeset excerpt quoting its real words) with
                         "did not collect" marked; "So is it?": a verdigris ? and an arrow on along the groove
@@ -28,7 +30,7 @@ from kit import Tag, Txt
 from engine import PenMark, Print
 
 from items import (ACCENT, ACCENT_FILL, GHOST, INK, MUTE, PAPER, Arrow, BigBill, Block, Bracket, Envelope, Excerpt, Hatch,
-                   Icon, Marker, PriceTags, Units)
+                   Icon, Marker, PriceTags, Rule, Shift, Units)
 
 
 def build(film, doc, ctx):
@@ -128,7 +130,7 @@ def build(film, doc, ctx):
     add(Txt("AN ILLUSTRATION  ·  NO REAL PRICES", cx + 992, cy + 530, 84, L(9), rgb=MUTE, track=0.07, max_w=1300))
     # lines 6-7: CLOSE on the left half (the right half fills on the pull-back)
     cam(L(6) + 0.45, cx - 560, cy - 170, 1.18, 0.15, radius=1700, strength=0.18, light=(cx - 1100, cy - 150))
-    cam(t_never + 0.3, cx - 550, cy - 165, 1.195, 0.05, radius=1700, strength=0.18, light=(cx - 900, cy + 100))
+    cam(t_never + 0.3, cx - 550, cy - 165, 1.195, 0.05, radius=1700, strength=0.18, light=(cx - 650, cy + 60))
     cam(t_shr + 0.3, cx - 530, cy - 160, 1.21, -0.05, radius=1700, strength=0.18, light=(cx - 200, cy + 150))
     frame(L(8) + 0.35, cx + 0, cy - 10, SW, SH, zoom=Z * 1.02, rot=-0.1, strength=0.2, light=(cx + 900, cy - 400), radius=2600)
     frame(L(9) + 0.3, cx + 10, cy - 5, SW, SH, zoom=Z * 1.03, rot=-0.15, strength=0.2, light=(cx + 1100, cy - 150), radius=2500)
@@ -175,28 +177,44 @@ def build(film, doc, ctx):
     yb0, yb1 = ey - 140, ey + 160
     add(Block(x0e, yb0, x1e, yb1, L(15) - 0.3, dur=0.01, rgb=GHOST, dash=(44, 28), width=10, radius=16))
     add(Block(x0e, yb0, x1e, yb1, t_wt - 0.05, dur=0.6, rgb=(98, 84, 78), radius=16))
-    add(Txt("100% OF WHAT GOES IN THE BASKET", ex, ey + 60, 100, t_wt + 0.2, rgb=INK, track=0.08, t_out=W(16, "Shelter") - 0.1))
+    t_sh, t_36 = W(16, "Shelter"), W(16, "thirty")
+    add(Txt("100% OF WHAT GOES IN THE BASKET", ex, yb0 - 70, 110, L(15) - 0.3, rgb=INK, track=0.08, t_out=t_sh - 0.1))
     segs, xcur = [], x0e
     for name, wv in F.WEIGHTS:
         segs.append((name, wv, xcur, xcur + fw * wv / 100))
         xcur += fw * wv / 100
     (_, w_sh, s0, s1), (_, w_fd, f0, f1), (_, w_en, e0, e1), (_, w_ot, o0, o1) = segs
-    t_sh, t_36 = W(16, "Shelter"), W(16, "thirty")
     t_fd, t_14, t_en, t_6 = W(17, "Food"), W(17, "fourteen"), W(17, "Energy"), W(17, "six")
+    # the basket from station D arrives with the bar: its six icons in a row; on "weighted" they slide to the share of
+    # spending they belong to (home -> shelter, basket -> food, pump -> energy, the rest -> everything else)
+    iy_e = (yb0 + yb1) / 2 + 10
+    ink_on = {"sh": (10, 44, 36), "fd": (44, 30, 26), "en": (44, 30, 26)}
+    dest = [("home", (s0 + s1) / 2, [(t_sh, ink_on["sh"])]), ("basket", (f0 + f1) / 2, [(t_fd, ink_on["fd"])]),
+            ("pump", (e0 + e1) / 2 - 4, [(t_en, ink_on["en"])]), ("car", o0 + (o1 - o0) * 0.25, []),
+            ("cross", o0 + (o1 - o0) * 0.5, []), ("phone", o0 + (o1 - o0) * 0.75, [])]
+    t_mv = t_wt + 0.15
+    for j, (kind, xd, rec) in enumerate(dest):
+        x_start = x0e + fw * (j + 0.5) / 6
+        add(Shift(Icon(kind, xd, iy_e, 190, L(15) - 0.3, rgb=INK, recolor=rec, sfx=False), a=(x_start - xd, 0), b=(0, 0),
+                  t0=t_mv + 0.04 * j, dur=0.75))
+    t_div = t_mv + 0.6                                      # the weights' borders show before the voice names them
+    for xb, t_o in ((s1, t_fd + 0.3), (f1, t_en + 0.3), (e1, t_6 + 0.4)):
+        add(Rule((xb - 4, yb0 - 40), (xb - 4, yb1 + 40), t_div, dur=0.3, width=8, rgb=INK, dash=(26, 18), t_out=t_o))
     add(Block(s0, yb0, s1 - 8, yb1, t_sh - 0.05, dur=0.5, rgb=ACCENT_FILL, radius=16))
     add(Txt("SHELTER", s0, yb0 - 70, 150, t_sh, align="left", track=0.05))
     add(Land(s0, yb1 + 330, 300, w_sh, t_36 - 0.02, fmt=lambda v: F.WEIGHTS_S["SHELTER"], rgb=ACCENT, align="left",
-             spin_from=t_sh))
-    note("RENT + OWNERS' EQUIVALENT RENT", s0, yb1 + 450, t_36 + 0.3, align="left", max_w=1250)
+             spin_from=t_div))
+    note("RENT + OWNERS' EQUIVALENT RENT", s0, yb1 + 450, W(16, "rent") + 0.1, align="left", max_w=1250)
     add(Block(f0, yb0, f1 - 8, yb1, t_fd - 0.05, dur=0.4, rgb=PAPER, radius=16))
     add(Txt("FOOD", f0, yb0 - 70, 150, t_fd, align="left", track=0.05))
-    add(Land(f0, yb1 + 330, 300, w_fd, t_14 - 0.02, fmt=lambda v: F.WEIGHTS_S["FOOD"], align="left", spin_from=t_fd))
+    add(Land(f0, yb1 + 330, 300, w_fd, t_14 - 0.02, fmt=lambda v: F.WEIGHTS_S["FOOD"], align="left", spin_from=t_div))
     add(Block(e0, yb0, e1 - 8, yb1, t_en - 0.05, dur=0.35, rgb=(226, 196, 160), radius=16))
     add(Txt("ENERGY", e0, yb0 - 260, 150, t_en, align="left", track=0.05))
     add(Block(e0 + 20, yb0 - 230, e0 + 30, yb0 - 10, t_en, dur=0.3, rgb=MUTE, grow="down", radius=4))
-    add(Land(e0 + 60, yb1 + 330, 300, w_en, t_6 - 0.02, fmt=lambda v: F.WEIGHTS_S["ENERGY"], align="left", spin_from=t_en))
+    add(Land(e0 + 60, yb1 + 330, 300, w_en, t_6 - 0.02, fmt=lambda v: F.WEIGHTS_S["ENERGY"], align="left", spin_from=t_div))
     add(Txt("EVERYTHING ELSE", x1e, yb0 - 70, 120, t_6 + 0.35, rgb=MUTE, align="right", track=0.06))
-    add(Txt(F.WEIGHTS_S["EVERYTHING ELSE"], x1e, yb1 + 330, 300, t_6 + 0.35, rgb=MUTE, align="right"))
+    add(Land(x1e, yb1 + 330, 300, F.W_OTHER, t_6 + 0.35, fmt=lambda v: F.WEIGHTS_S["EVERYTHING ELSE"], rgb=MUTE, align="right",
+             spin_from=t_div))
     note(F.SRC_RI, x0e, ey + 750, t_6 + 0.4, align="left", max_w=3400)
     frame(L(15) + 0.45, ex + 10, ey, SW, SH, rot=0.1, strength=0.2, light=(ex, ey), radius=2800)
     frame(t_sh + 0.3, ex + 15, ey + 5, SW, SH, zoom=Z * 1.02, rot=0.05, strength=0.2, light=(s0 + 600, ey + 150), radius=2300)

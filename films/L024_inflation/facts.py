@@ -286,3 +286,46 @@ DOLLAR_NOW_S = f"≈ {100 / r:.0f}¢"                          # what $1 buys af
 assert DOLLAR_NOW_S == "≈ 96¢" and abs(100 / r * 100 - cash_real) < 1e-6
 LOST_PCT_S = f"{lost / P * 100:.1f}%"                       # "3.6%": the buying power lost (not 3.7%: see ch5's drawer math)
 assert LOST_PCT_S == "3.6%"
+
+# ==================================================================== film-only checks (stage 2, 21 Dec 2026)
+# Arithmetic on the verbatim figures above only (on-screen forms for chapters 2 and 3). Every one asserted.
+
+# ---- ch2 A: the price of $1 of 1913 goods in each listed year (CPI-U annual averages ÷ the 1913 average)
+PATH_1913 = [(y, ANNUAL_CPI[y] / ANNUAL_CPI[1913]) for y in sorted(ANNUAL_CPI)]
+assert PATH_1913[0] == (1913, 1.0) and PATH_1913[-1][0] == 2025 and abs(PATH_1913[-1][1] - dollar_1913) < 1e-12
+IDX1913_S, IDX2025_S = f"{ANNUAL_CPI[1913]:.1f}", f"{ANNUAL_CPI[2025]:.1f}"
+assert (IDX1913_S, IDX2025_S) == ("9.9", "321.9")
+YEARS_S = f"{YEARS_1913} YEARS"                                       # "112 YEARS"
+assert YEARS_S == "112 YEARS"
+SRC_MPLS = "FEDERAL RESERVE BANK OF MINNEAPOLIS, CONSUMER PRICE INDEX, 1913– (BLS ANNUAL AVERAGES)"
+# ---- ch2 B: the 1913 dollar as 100 cents
+CAGR_SAY = "≈ " + CAGR_S                                              # "≈ 3.2%" ("a little over three percent")
+assert CAGR_SAY == "≈ 3.2%" and 3.0 < cagr * 100 < 3.3
+CENTS_SAY = "≈ " + CENTS_S                                            # "≈ 3¢"
+# ---- ch2 C / D: the annual figures and the goal
+LOW_N = sum(ANNUAL_INF[y] <= 2.1 for y in range(2015, 2021))
+LOW_S = f"{LOW_N} OF 6 YEARS: 2.1% OR LESS"
+assert LOW_N == 5 and LOW_S == "5 OF 6 YEARS: 2.1% OR LESS"
+assert ANNUAL_S[2021] == "4.7%" and ANNUAL_S[2022] == "8.0%"
+# ---- ch2 E: the peak, from the index levels
+IDX_JUN21_S, IDX_JUN22_S = f"{CPI['2021-06']:.1f}", f"{CPI['2022-06']:.1f}"
+assert (IDX_JUN21_S, IDX_JUN22_S) == ("271.7", "296.3")
+PEAK_PLUS = "+" + PEAK_S                                              # "+9.1%"
+PEAK_GAP = (2022 + 5 / 12) - (1981 + 10 / 12)                         # Nov 1981 to June 2022, in years
+PEAK_GAP_S = f"{int(PEAK_GAP)}+ YEARS"                                # "40+ YEARS" ("more than forty years")
+assert 40 < PEAK_GAP < 41 and PEAK_GAP_S == "40+ YEARS"
+SRC_CPI22 = "BLS CPI, JUNE 2022 (RELEASED JULY 13, 2022) · SERIES CUUR0000SA0"
+# ---- ch2 F: pay vs prices, 12 months to June 2022 (the rises / fall the tags show, in % points)
+WAGE22_V = (AHE_JUN22 * 100, CPI_SA_JUN22 * 100, REAL_AHE_JUN22 * 100)   # 5.1, 9.0, -3.6
+assert [round(v, 1) for v in WAGE22_V] == [5.1, 9.0, -3.6]
+SRC_RE22 = "BLS REAL EARNINGS, JUNE 2022 (RELEASED JULY 13, 2022)"
+
+# ---- ch3: the engines' figures
+SHOCK22_V = (ENERGY_JUN22 * 100, GAS_JUN22 * 100)                     # 41.6, 59.9 (shown rounded: +42%, +60%)
+SHOCK26_V = (ENERGY_SEP26 * 100, GAS_SEP26 * 100, YOY_SEP26 * 100, CORE_SEP26 * 100)   # 20.4 34.2 3.7 2.6
+assert [round(v) for v in SHOCK22_V] == [42, 60] and [round(v, 1) for v in SHOCK26_V] == [20.4, 34.2, 3.7, 2.6]
+SRC_SHOCK22 = "BLS CPI, JUNE 2022 (RELEASED JULY 13, 2022)"
+SRC_FED = "FOMC, STATEMENT ON LONGER-RUN GOALS AND MONETARY POLICY STRATEGY"
+Q_FED_KICKER = f"FOMC · LONGER-RUN GOALS · REAFFIRMED {GOAL_REAFFIRMED} · TYPESET EXCERPT"
+Q_FED_MARK = "primarily determined by monetary policy"
+assert Q_FED_MARK in Q_FED

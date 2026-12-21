@@ -15,7 +15,7 @@
   },
   {
    "id": "P02",
-   "what": "A gas station price sign (photo taken May 5, 2011; an illustration of fuel prices, not a 2022 or 2026 price)",
+   "what": "A gas station price sign (photo taken May 5, 2011; cropped to the regular-gasoline price panel; an illustration of fuel prices, not a 2022 or 2026 price)",
    "kind": "photo",
    "file": "P02_gas_station_price_sign.jpg",
    "asset": "gas_station_price_sign",
@@ -25,10 +25,10 @@
    "source": "https://www.flickr.com/photos/96247146@N00/5690658234",
    "license_ok": true,
    "crop": [
-    0.3,
+    0.33,
     0.04,
     0.8,
-    0.6
+    0.35
    ]
   },
   {
@@ -131,7 +131,8 @@
  "recreations": [
   "R0 THE PENNY (the whole board): a giant copper coin, its spiral groove, the stations' mirror fields, the hallmark plates, the medallions and the centre boss are drawn in code (items.Coin). It is not a real coin: no country, portrait, date or design; its only marks are the film's own words round the rim (INFLATION EXPLAINED · WHY YOUR MONEY QUIETLY SHRINKS · ONE BILL = $100 · DRAWN FOR THIS VIDEO, NOT A REAL COIN) and the chapter titles.",
   "R0b BILLS: the unit bills (ONE BILL = $100, items.Units) and the big $1 bill (items.BigBill) are plain generic drawings: a border, an oval and '$1'; no portrait, seal, serial number or legal text. They are not reproductions of real currency.",
-  "R0c DRAWINGS: the envelope, the paper price tags (grey rows, no prices: labelled AN ILLUSTRATION · NO REAL PRICES) and the line icons (home, basket, fuel pump, car, medical cross, phone) are generic drawings, no brand.",
-  "R1 BLS NOTICE (ch1 F): a typeset excerpt (items.Excerpt, labelled TYPESET EXCERPT) of the BLS notice '12-month changes for October 2026' (Nov 10, 2026); it sets only the notice's real words as quoted by the old spec: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations.' Grey rows stand for the rest of the page."
+  "R0c DRAWINGS: the envelope, the paper price tags (grey rows, no prices: labelled AN ILLUSTRATION · NO REAL PRICES; ch2's PAY / PRICES / REAL PAY tags carry only BLS's published changes), the line icons (home, basket, fuel pump, car, medical cross, phone, person, shop, columned building, crate, truck, oil drop, chart), the copper medallions of ch2-3 (THE GOAL 2%, the three engines, the loop) and the copper cents of ch2 B are generic drawings, no brand, no real coin design. Ch3 B, E and F are labelled AN ILLUSTRATION.",
+  "R1 BLS NOTICE (ch1 F): a typeset excerpt (items.Excerpt, labelled TYPESET EXCERPT) of the BLS notice '12-month changes for October 2026' (Nov 10, 2026); it sets only the notice's real words as quoted by the old spec: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations.' Grey rows stand for the rest of the page.",
+  "R2 FOMC STATEMENT (ch3 E): a typeset excerpt (items.Excerpt, labelled TYPESET EXCERPT) of the FOMC's Statement on Longer-Run Goals and Monetary Policy Strategy (adopted effective Jan 24, 2012; reaffirmed effective Jan 27, 2026); it sets only the statement's real words as quoted by the old spec: 'The inflation rate over the longer run is primarily determined by monetary policy.' No grey rows are needed; nothing else of the page is shown."
  ]
 }

@@ -27,10 +27,22 @@ Written for L024 (stage 1):
                 ghost=(n, t0, t1) dashed slots; origin 'top' (rows fill downward) or 'bottom' (a pile). cell_xy(i),
                 width(), height()
     BigBill     ONE generic bill drawn big ($ + an oval, no real design); cut=(t, frac): from t the part right of
-                frac turns hollow verdigris (what one dollar no longer buys)
+                frac turns hollow verdigris (what one dollar no longer buys); it drops in whole (stage 2: no grey fade)
     Envelope    a generic envelope (a bill in the mail); dashed=True = one that never comes
     PriceTags   a row of paper price tags on strings (no prices on them); each lifts (up) or sinks (down) on its cue
-    Icon        generic line icons: home, basket, pump, car, cross, phone, bank, chart (draw_icon)
+    Icon        generic line icons: home, basket, pump, car, cross, phone, bank, chart, person, shop, box, truck, drop
+                (draw_icon); recolor=[(t, rgb)]
+Written for L024 (stage 2):
+    Disc        a raised copper medallion on a field: a blank until strike_t, then its face is struck (numeral / big
+                figure, icon, kicker, sub; MEDAL_INK) with a flash and a stamp: the three engines, the Fed's goal
+    Series      a line through points that draws on (a dot pops at each point; the last dot may be verdigris)
+    JumpBar     a vertical bar on one honest scale that jumps up from its base with an overshoot
+    PaperTag    a paper price tag (cream, a punched hole and a string loop) whose top is its level; hollow=True: a
+                dashed verdigris tag (buying power gone). Put its type in a kit.Group and move both with Shift
+    MiniPlate   a small sunk plate (copper lip, dark polished face): an index reading, a dated figure
+    Burst       short rays that flash out from a point (a bar breaking through a line)
+    Orbit       a bead that runs round a circle (the loop keeps turning)
+    BillFlow    bills sliding along a line from a to b, one after another (money flowing)
 Copied from films/L023_netflix_blockbuster/items.py (recoloured through the constants below): Strike, Rule, Arrow,
 Block, Hatch, Shift, Bracket, Words, Grow, Excerpt, NameCard, QuoteSlip, LoopArrow, Sticker, Marker, CurveArrow,
 Zigzag (paper slips: dark ink on cream paper, verdigris marks).
@@ -211,6 +223,70 @@ class Coin(Item):
                 continue
             pts.append((x, y, 40 + 150 * rng.random() ** 2.0, (0.25 + 0.5 * rng.random()) * (0.25 + 0.75 * w)))
         self.patina = np.array(pts)
+        self.film = None              # scene.py sets it: the key light's reflection lags the camera (see _light)
+        self._t = None                # the frame's time (draw() sets it; CoinBand / Veil redraw the same frame)
+
+    # ---------------------------------------------------------------- the key light's reflection (stage 2)
+    def _light(self, res):
+        """Where the key light's reflection crosses the view. On turned (lathe) metal it is a bright band running
+        RADIALLY, across the lathe lines (a line through the coin's centre: the classic 'bowtie' of turned metal).
+        It sits a little behind the view's centre in a hold and lags the camera in a glide (a softly sprung light),
+        so it slides back across the frame as the camera moves on and settles again on arrival.
+        Returns (phi of the band's axis, clockwise from 12 o'clock; half-width in world px; strength 0..1)."""
+        v = res.view
+        key = (self._t, v.left(), v.top(), v.right(), v.bottom())
+        if getattr(self, "_lc", (None,))[0] == key:              # once per frame (CoinBand / Veil redraw the same frame)
+            return self._lc[1]
+        cx, cy = v.centerX(), v.centerY()
+        vw = v.width() / 1.25                                    # the frame's width in world px
+        rc = max(math.hypot(cx, cy), 1.0)
+        phc = math.atan2(cx, -cy)
+        lag = 0.0
+        if self.film is not None and self._t is not None:
+            num = den = 0.0
+            for j in range(1, 9):
+                d = j * 0.2
+                x_, y_ = self.film.camera(self._t - d)[:2]
+                dp = (math.atan2(x_, -y_) - phc + math.pi) % (2 * math.pi) - math.pi
+                wgt = math.exp(-d / 0.55)
+                num += wgt * dp; den += wgt
+            lag = 0.55 * num / den
+        phh = phc + lag - 0.16 * vw / rc
+        half = min(0.30 * vw, 9000.0)
+        s = clamp((res.screen_scale - 0.03) / 0.07)              # fades out in the far pull-back (the lobes take over)
+        self._lc = (key, (phh, half, s))
+        return phh, half, s
+
+    @staticmethod
+    def _band(phh, half, cols, pos):
+        """a linear gradient ACROSS the radial band at angle phh (the band's axis runs through the coin's centre)"""
+        nx, ny = math.cos(phh), math.sin(phh)                    # tangential unit vector (clockwise) at phh
+        return skia.GradientShader.MakeLinear([skia.Point(-nx * half, -ny * half), skia.Point(nx * half, ny * half)], cols, pos)
+
+    def _spec(self, c, res, rect, a):
+        """the polished look: the copper away from the reflection darkens a little; the band itself glows (screen
+        blend, a pale core: the light's own colour against the warm copper)"""
+        phh, half, s = self._light(res)
+        if s <= 0:
+            return
+        k_ = a * s
+        dk = self._band(phh, half * 2.6, [skia.Color(26, 8, 2, int(150 * k_)), skia.Color(26, 8, 2, 0), skia.Color(26, 8, 2, 0),
+                                          skia.Color(26, 8, 2, int(150 * k_))], [0.0, 0.36, 0.64, 1.0])
+        p = skia.Paint(AntiAlias=True); p.setShader(dk)
+        c.drawRect(rect, p)
+        warm, core, hot = (255, 176, 128), (255, 232, 214), (255, 244, 236)
+        g = self._band(phh, half, [skia.Color(*warm, 0), skia.Color(*warm, int(70 * k_)), skia.Color(*core, int(120 * k_)),
+                                   skia.Color(*hot, int(215 * k_)), skia.Color(*core, int(120 * k_)), skia.Color(*warm, int(70 * k_)),
+                                   skia.Color(*warm, 0)], [0.0, 0.26, 0.39, 0.5, 0.61, 0.74, 1.0])
+        p = skia.Paint(AntiAlias=True); p.setShader(g); p.setBlendMode(skia.BlendMode.kScreen)
+        c.drawRect(rect, p)
+
+    def _glint(self, res, a, alpha=200):
+        """a paint shader that is bright only inside the reflection band (for bevels, lips and lathe lines)"""
+        phh, half, s = self._light(res)
+        col = (255, 236, 214)
+        return self._band(phh, half * 0.8, [skia.Color(*col, 0), skia.Color(*col, int(alpha * a * s)), skia.Color(*col, 0)],
+                          [0.0, 0.5, 1.0])
 
     # ---------------------------------------------------------------- drawing helpers
     def _velvet(self, c, res, rect, a):
@@ -233,40 +309,56 @@ class Coin(Item):
         rmin = 0.0 if inside else math.hypot(cx_, cy_)
         if rmin >= rmax:
             return
-        # broad bands (world scale, the same at every zoom): a few hundred px wide, brighter and darker
+        # broad bands (world scale, the same at every zoom): a few hundred px wide, brighter and darker (soft)
         sp_b = 140.0
         for i in range(max(1, int(rmin / sp_b)), int(rmax / sp_b) + 1):
             rr = i * sp_b
             v = 0.55 * math.sin(rr / 410.0 + 1.3) + 0.35 * math.sin(rr / 1270.0 + 0.4) + 0.25 * math.sin(rr / 173.0)
             rgb = COPPER_HI if v > 0 else (40, 18, 10)
-            c.drawCircle(0, 0, rr, paint(rgb, a * min(0.16, abs(v) * 0.13), stroke=sp_b))
+            c.drawCircle(0, 0, rr, paint(rgb, a * min(0.09, abs(v) * 0.08), stroke=sp_b))
+        # the fine lines: two repeating radial gradients (one pass each): cut lines (dark, everywhere) and lit lines
+        # (bright only where the light's band crosses them). Spacing quantised to a power of two in world px (3-6
+        # screen px), so a slow zoom drift does not make the lines crawl.
+        sp = 2.0 ** round(math.log2(4.0 / k))                  # one cut + one lit line, about 4 screen px
         if sp > 300:
             return
-        i0, i1 = int(rmin / sp), int(rmax / sp) + 1
-        if i1 - i0 > 400:
-            sp *= (i1 - i0) / 400.0
-            i0, i1 = int(rmin / sp), int(rmax / sp) + 1
-        lw = max(1.0 / k, sp * 0.3)
-        for i in range(max(i0, 1), i1):
-            h = _hash(i)
-            rgb = (255, 196, 150) if h > 0.55 else (30, 14, 8)
-            c.drawCircle(0, 0, i * sp, paint(rgb, a * (0.03 + 0.08 * abs(h - 0.55)), stroke=lw))
+        n = 48
+        per = n * sp
+        dark, lit, pos = [], [], []
+        for i in range(n):
+            h1, h2 = _hash(i + 17), _hash(i * 3 + 101)
+            da = int(255 * a * (0.10 + 0.10 * h1))
+            la = int(255 * (0.55 + 0.45 * h2))
+            for f_, dv, lv in ((0.0, 0, 0), (0.25, da, 0), (0.5, 0, 0), (0.75, 0, la)):
+                dark.append(skia.Color(34, 14, 6, dv)); lit.append(skia.Color(255, 236, 214, lv)); pos.append((i + f_) / n)
+        dark.append(skia.Color(34, 14, 6, 0)); lit.append(skia.Color(255, 236, 214, 0)); pos.append(1.0)
+        o = skia.Point(0, 0)
+        pd = skia.Paint(AntiAlias=False)
+        pd.setShader(skia.GradientShader.MakeRadial(o, per, dark, pos, skia.TileMode.kRepeat))
+        c.drawRect(rect, pd)
+        phh, half, s_ = self._light(res)
+        if s_ > 0:
+            band = self._band(phh, half * 0.8, [skia.Color(255, 255, 255, 0), skia.Color(255, 255, 255, int(120 * a * s_)),
+                                                 skia.Color(255, 255, 255, 0)], [0.0, 0.5, 1.0])
+            pl = skia.Paint(AntiAlias=False)
+            pl.setShader(skia.Shaders.Blend(skia.BlendMode.kDstIn, skia.GradientShader.MakeRadial(o, per, lit, pos, skia.TileMode.kRepeat),
+                                            band))
+            c.drawRect(rect, pl)
 
     def _sheen(self, c, rect, a):
         """turned metal under one key light: two bright lobes (and two dark ones) round the centre"""
-        hi, lo = [], []
-        pos = []
-        for j in range(49):
+        cols, pos = [], []
+        for j in range(49):                                  # the copper itself, already mixed with the lobes (one pass)
             u = j / 48.0
             th = u * 2 * math.pi                             # skia sweep: 0 = 3 o'clock, clockwise
             v = math.cos(2 * (th - math.radians(-55)))
-            hi.append(skia.Color(*SHEEN, int(255 * a * 0.62 * max(0.0, v) ** 2)))
-            lo.append(skia.Color(0, 0, 0, int(255 * a * 0.42 * max(0.0, -v) ** 1.5)))
+            tgt, al = (SHEEN, 0.62 * v ** 2) if v >= 0 else ((0, 0, 0), 0.42 * (-v) ** 1.5)
+            rgb = [int(COPPER[i] * (1 - al) + tgt[i] * al) for i in range(3)]
+            cols.append(skia.Color(*rgb, int(255 * clamp(a))))
             pos.append(u)
-        for cols in (lo, hi):
-            g = skia.GradientShader.MakeSweep(0, 0, cols, pos)
-            p = skia.Paint(AntiAlias=True); p.setShader(g)
-            c.drawCircle(0, 0, R_COIN, p)
+        g = skia.GradientShader.MakeSweep(0, 0, cols, pos)
+        p = skia.Paint(AntiAlias=True); p.setShader(g)
+        c.drawCircle(0, 0, R_COIN, p)
         # the face is very slightly domed: a soft darkening toward the rim
         rg = skia.GradientShader.MakeRadial(skia.Point(0, 0), R_RIM0, [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, int(70 * a))],
                                             [0.55, 1.0])
@@ -302,20 +394,31 @@ class Coin(Item):
         if m.any():
             idx = np.nonzero(m)[0]
             lo, hi = max(0, idx[0] - 1), min(len(xs) - 1, idx[-1] + 1)
-            for off, rgb, wd, al in ((0, GROOVE, GROOVE_W, 0.95), (GROOVE_W * 0.42, COPPER_HI, 14, 0.55), (-GROOVE_W * 0.42, (20, 10, 8), 12, 0.5)):
+            glint = self._glint(res, a, 255)
+
+            def strip(off):
                 rr = r[lo:hi + 1] + off
                 path = skia.Path()
                 path.moveTo(float(rr[0] * math.sin(ph[lo])), float(-rr[0] * math.cos(ph[lo])))
                 for j in range(1, len(rr)):
                     p_ = ph[lo + j]
                     path.lineTo(float(rr[j] * math.sin(p_)), float(-rr[j] * math.cos(p_)))
+                return path
+            # a machined channel: a dark copper floor, the outer wall a bright bevel (it faces the light) that flares
+            # where the light's band crosses it, the inner wall in shadow
+            for off, rgb, wd, al in ((0, GROOVE, GROOVE_W, 0.95), (0, (92, 46, 28), GROOVE_W * 0.38, 0.85),
+                                     (GROOVE_W * 0.44, COPPER_HI, 22, 0.80), (GROOVE_W * 0.56, (255, 214, 176), 8, 0.55),
+                                     (-GROOVE_W * 0.42, (16, 6, 4), 20, 0.75), (-GROOVE_W * 0.58, (236, 150, 104), 7, 0.35)):
                 pp = paint(rgb, a * al, stroke=max(wd, 1.0 / k)); pp.setStrokeJoin(skia.Paint.kRound_Join)
-                c.drawPath(path, pp)
-            if k * 64 > 3.0:                                     # reeding across the channel
+                c.drawPath(strip(off), pp)
+            gp_ = skia.Paint(AntiAlias=True); gp_.setStyle(skia.Paint.kStroke_Style); gp_.setStrokeWidth(max(18, 1.0 / k))
+            gp_.setShader(glint)
+            c.drawPath(strip(GROOVE_W * 0.46), gp_)
+            if k * 64 > 3.0:                                     # fine reeding on the channel's floor
                 T = self.tick
                 mt = (T[:, 0] > vis.left()) & (T[:, 0] < vis.right()) & (T[:, 1] > vis.top()) & (T[:, 1] < vis.bottom())
-                tp = paint((16, 8, 6), 0.55 * a, stroke=max(10, 1.0 / k))
-                h = GROOVE_W * 0.36
+                tp = paint((20, 8, 4), 0.32 * a, stroke=max(8, 1.0 / k))
+                h = GROOVE_W * 0.26
                 for x, y, p_ in T[mt]:
                     ux, uy = math.sin(p_), -math.cos(p_)
                     c.drawLine(x - ux * h, y - uy * h, x + ux * h, y + uy * h, tp)
@@ -325,10 +428,19 @@ class Coin(Item):
             c.drawLine(x0, y0, 0, -self.sp.R0, paint(GROOVE, 0.95 * a, stroke=GROOVE_W))
             c.drawLine(GROOVE_W * 0.42, y0, GROOVE_W * 0.42, -self.sp.R0, paint(COPPER_HI, 0.55 * a, stroke=14))
 
-    def _sunk(self, c, rect_, rad, a, fill=FIELD, hi=FIELD_HI):
-        """a dark mirror field sunk into the copper: a bright lip, a shadowed top edge, a lit centre"""
+    def _sunk(self, c, rect_, rad, a, fill=FIELD, hi=FIELD_HI, res=None):
+        """a dark mirror field sunk into the copper: a bevelled lip (bright where it faces the light, darker on the far
+        side, flaring where the light's band crosses it), a shadowed top edge, a lit centre"""
         rr = skia.RRect.MakeRectXY(rect_, rad, rad)
-        c.drawRRect(rr.makeOffset(0, 0), paint(COPPER_HI, 0.55 * a, stroke=34))           # the lip (catches the light)
+        bev = skia.GradientShader.MakeLinear([skia.Point(rect_.left(), rect_.top()), skia.Point(rect_.right(), rect_.bottom())],
+                                             [skia.Color(255, 206, 166, int(235 * a)), skia.Color(*COPPER_HI, int(190 * a)),
+                                              skia.Color(120, 60, 36, int(220 * a))], [0.0, 0.45, 1.0])
+        lp = skia.Paint(AntiAlias=True); lp.setStyle(skia.Paint.kStroke_Style); lp.setStrokeWidth(40); lp.setShader(bev)
+        c.drawRRect(skia.RRect.MakeRectXY(rect_.makeOutset(6, 6), rad + 6, rad + 6), lp)                                                 # the lip (a bevel)
+        if res is not None:
+            gp_ = skia.Paint(AntiAlias=True); gp_.setStyle(skia.Paint.kStroke_Style); gp_.setStrokeWidth(16)
+            gp_.setShader(self._glint(res, a, 255))
+            c.drawRRect(skia.RRect.MakeRectXY(rect_.makeOutset(14, 14), rad + 14, rad + 14), gp_)
         c.drawRRect(rr, paint(fill, a))
         g = skia.GradientShader.MakeRadial(skia.Point(rect_.centerX(), rect_.centerY() - rect_.height() * 0.08), rect_.width() * 0.62,
                                            [skia.Color(*hi, int(255 * a)), skia.Color(*fill, 0)])
@@ -418,24 +530,27 @@ class Coin(Item):
         if a <= 0 or rect.width() <= 0 or rect.height() <= 0:
             return
         c.save(); c.clipRect(rect, skia.ClipOp.kIntersect, True)
-        self._velvet(c, res, rect, a)
+        corners = ((rect.left(), rect.top()), (rect.right(), rect.top()), (rect.left(), rect.bottom()), (rect.right(), rect.bottom()))
+        covered = max(math.hypot(x_, y_) for x_, y_ in corners) < R_COIN - 60      # the coin fills the whole rect
+        if not covered:
+            self._velvet(c, res, rect, a)
         far = max(abs(rect.left()), abs(rect.right())) > 0 and min(
             math.hypot(min(max(0.0, rect.left()), rect.right()), min(max(0.0, rect.top()), rect.bottom())), 1e9) > R_COIN + 200
         if not far:
-            if shadow:
+            if shadow and not covered:
                 c.drawCircle(160, 260, R_COIN, paint((0, 0, 0), 0.55 * a, blur=420))
             c.save()
             clip = skia.Path(); clip.addCircle(0, 0, R_COIN)
             c.clipPath(clip, skia.ClipOp.kIntersect, True)
-            c.drawCircle(0, 0, R_COIN, paint(COPPER, a))
+            self._sheen(c, rect, a)                              # the copper and the key light's two lobes
             k = max(res.screen_scale, 1e-4)
             tile = 700.0
             while tile * k < 140:
                 tile *= 2
-            gp = skia.Paint(AntiAlias=False); gp.setAlphaf(clamp(a) * 0.07); gp.setBlendMode(skia.BlendMode.kOverlay)
+            gp = skia.Paint(AntiAlias=False); gp.setAlphaf(clamp(a) * 0.035); gp.setBlendMode(skia.BlendMode.kOverlay)
             _tile(c, grain_tex(), rect, tile, gp)
+            self._spec(c, res, rect, a)
             self._rings(c, res, rect, a)
-            self._sheen(c, rect, a)
             self._patina(c, res, rect, a)
             self._groove(c, res, rect, a)
             # the centre boss (raised)
@@ -450,11 +565,11 @@ class Coin(Item):
             for x, y in self.plates:
                 r_ = skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2, PLATE_W, PLATE_H)
                 if skia.Rect.Intersects(r_, vis):
-                    self._sunk(c, r_, 60, a)
+                    self._sunk(c, r_, 60, a, res=res)
             for x, y in self.fields:
                 r_ = skia.Rect.MakeXYWH(x - WIN_W / 2, y - WIN_H / 2, WIN_W, WIN_H)
                 if skia.Rect.Intersects(r_, vis):
-                    self._sunk(c, r_, 150, a)
+                    self._sunk(c, r_, 150, a, res=res)
             for x, y, num, title, years in self.medals:
                 r_ = skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2, PLATE_W, PLATE_H)
                 if skia.Rect.Intersects(r_, vis):
@@ -467,6 +582,7 @@ class Coin(Item):
         return skia.Rect.MakeLTRB(x - WIN_W / 2, y - WIN_H / 2, x + WIN_W / 2, y + WIN_H / 2)
 
     def draw(self, c, res, t):
+        self._t = t
         self.base(c, res, res.view)
 
 
@@ -840,12 +956,14 @@ class BigBill(Item):
         return out
 
     def draw(self, c, res, t):
-        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        a = self.fade(t) * (1.0 if t >= self.t_in else 0.0)             # arrives whole: no half-transparent grey phase
         if a <= 0:
             return
         w = self.w; h = w * 0.46
-        lift = (1 - ease_out_cubic(ramp(t, self.t_in, 0.4))) * 120
-        c.save(); c.translate(self.x, self.y + lift); c.rotate(self.rot)
+        u = ramp(t, self.t_in, 0.32)
+        lift = (1 - ease_out_cubic(u)) * -w * 0.22                       # drops in from above, lands on the field
+        sc = 1.0 + 0.06 * (1 - ease_out_cubic(u))
+        c.save(); c.translate(self.x, self.y + lift); c.rotate(self.rot + 3.0 * (1 - ease_out_cubic(u))); c.scale(sc, sc)
         rect = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
         c.drawRect(rect.makeOffset(30, 50), paint((0, 0, 0), 0.4 * a, blur=40))
         keep = 1.0
@@ -967,7 +1085,8 @@ class PriceTags(Item):
 
 def draw_icon(c, res, kind, x, y, w, rgb, a, lw=None, bg=FIELD):
     """A line icon centred at (x, y), width w, in `rgb` (generic drawings, no brand): 'home', 'basket', 'pump' (a fuel
-    pump), 'car', 'cross' (a medical cross), 'phone', 'bank' (columns), 'chart' (a rising line)."""
+    pump), 'car', 'cross' (a medical cross), 'phone', 'bank' (columns), 'chart' (a rising line); stage 2: 'person',
+    'shop' (a storefront), 'box' (a crate of goods), 'truck', 'drop' (an oil drop)."""
     if a <= 0:
         return
     lw = lw or max(8.0, w * 0.06)
@@ -1010,6 +1129,31 @@ def draw_icon(c, res, kind, x, y, w, rgb, a, lw=None, bg=FIELD):
             xx = -w * 0.30 + k * w * 0.20
             c.drawLine(xx, -h * 0.08, xx, h * 0.26, p)
         c.drawLine(-w * 0.44, h * 0.36, w * 0.44, h * 0.36, p)
+    elif kind == "person":
+        c.drawCircle(0, -h * 0.24, w * 0.14, p)
+        path = skia.Path(); path.moveTo(-w * 0.30, h * 0.38); path.cubicTo(-w * 0.30, h * 0.02, w * 0.30, h * 0.02, w * 0.30, h * 0.38)
+        path.close(); c.drawPath(path, p)
+    elif kind == "shop":
+        c.drawRect(skia.Rect.MakeLTRB(-w * 0.36, -h * 0.10, w * 0.36, h * 0.36), p)
+        path = skia.Path(); path.moveTo(-w * 0.42, -h * 0.10); path.lineTo(-w * 0.36, -h * 0.34); path.lineTo(w * 0.36, -h * 0.34)
+        path.lineTo(w * 0.42, -h * 0.10); path.close(); c.drawPath(path, p)
+        for k in (-1, 0, 1):
+            c.drawLine(k * w * 0.14, -h * 0.34, k * w * 0.17, -h * 0.10, p)
+        c.drawRect(skia.Rect.MakeLTRB(-w * 0.10, h * 0.08, w * 0.10, h * 0.36), p)
+    elif kind == "box":
+        c.drawRect(skia.Rect.MakeLTRB(-w * 0.38, -h * 0.28, w * 0.38, h * 0.34), p)
+        c.drawLine(-w * 0.38, -h * 0.08, w * 0.38, -h * 0.08, p)
+        c.drawRect(skia.Rect.MakeLTRB(-w * 0.10, -h * 0.28, w * 0.10, -h * 0.08), f)
+    elif kind == "truck":
+        c.drawRect(skia.Rect.MakeLTRB(-w * 0.44, -h * 0.24, w * 0.12, h * 0.16), p)
+        path = skia.Path(); path.moveTo(w * 0.12, -h * 0.10); path.lineTo(w * 0.32, -h * 0.10); path.lineTo(w * 0.44, h * 0.04)
+        path.lineTo(w * 0.44, h * 0.16); path.lineTo(w * 0.12, h * 0.16); c.drawPath(path, p)
+        for xx in (-w * 0.28, w * 0.28):
+            c.drawCircle(xx, h * 0.22, w * 0.08, paint(bg, a)); c.drawCircle(xx, h * 0.22, w * 0.08, p)
+    elif kind == "drop":
+        path = skia.Path(); path.moveTo(0, -h * 0.40); path.cubicTo(w * 0.10, -h * 0.20, w * 0.30, h * 0.02, w * 0.28, h * 0.14)
+        path.cubicTo(w * 0.26, h * 0.34, -w * 0.26, h * 0.34, -w * 0.28, h * 0.14)
+        path.cubicTo(-w * 0.30, h * 0.02, -w * 0.10, -h * 0.20, 0, -h * 0.40); path.close(); c.drawPath(path, p)
     elif kind == "chart":
         c.drawLine(-w * 0.40, -h * 0.38, -w * 0.40, h * 0.34, p); c.drawLine(-w * 0.40, h * 0.34, w * 0.42, h * 0.34, p)
         path = skia.Path(); path.moveTo(-w * 0.30, h * 0.20); path.lineTo(-w * 0.06, h * 0.02); path.lineTo(w * 0.10, h * 0.10); path.lineTo(w * 0.36, -h * 0.26)
@@ -1018,12 +1162,14 @@ def draw_icon(c, res, kind, x, y, w, rgb, a, lw=None, bg=FIELD):
 
 
 class Icon(Item):
-    """A generic line icon (draw_icon) that pops in; t_hi: turns verdigris. Icon(kind, x, y, w, t_in, rgb=INK)"""
+    """A generic line icon (draw_icon) that pops in; t_hi: turns verdigris; recolor=[(t, rgb), ...]: turns to rgb at t
+    (0.3 s; e.g. dark ink when the bar under it fills). Icon(kind, x, y, w, t_in, rgb=INK)"""
     z = 30
 
-    def __init__(self, kind, x, y, w, t_in, rgb=INK, t_hi=None, t_out=None, z=None, sfx=True):
+    def __init__(self, kind, x, y, w, t_in, rgb=INK, t_hi=None, t_out=None, z=None, sfx=True, recolor=()):
         super().__init__(t_in, t_out, z, sfx)
         self.kind, self.x, self.y, self.w, self.rgb, self.t_hi = kind, x, y, w, rgb, t_hi
+        self.recolor = sorted(recolor)
 
     def bounds(self, res):
         return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.w, self.w * 2, self.w * 2)
@@ -1040,6 +1186,10 @@ class Icon(Item):
         if self.t_hi is not None and t >= self.t_hi:
             v = ramp(t, self.t_hi, 0.3)
             rgb = tuple(int(self.rgb[i] + (ACCENT[i] - self.rgb[i]) * v) for i in range(3))
+        for tc, to in self.recolor:
+            if t >= tc:
+                v = ramp(t, tc, 0.3)
+                rgb = tuple(int(rgb[i] + (to[i] - rgb[i]) * v) for i in range(3))
         c.save(); c.translate(self.x, self.y); c.scale(s, s)
         draw_icon(c, res, self.kind, 0, 0, self.w, rgb, a)
         c.restore()
@@ -1821,3 +1971,319 @@ class Zigzag(Item):
             return
         p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
         c.drawPath(partial_path(self.path, u), p)
+
+
+# ====================================================================== stage 2 (chapters 2-3)
+
+class Disc(Item):
+    """A raised copper medallion lying on a field (bright copper, a bevel, two struck rings): a blank until strike_t,
+    then its face is struck (a white flash, scale 1.06 -> 1, a stamp sound and a small shake): `big` (cond, a numeral
+    or a figure), an `icon` (draw_icon kind), a small `kicker` above and a `sub` below, all in MEDAL_INK.
+    Disc(x, y, r, t_in, strike_t=None, big="", icon=None, kicker="", sub="", big_size=None, layout="stack")
+    layout 'stack': kicker / big / sub;  'icon': big (numeral) above an icon."""
+    z = 28
+
+    def __init__(self, x, y, r, t_in, strike_t=None, big="", icon=None, kicker="", sub="", big_size=None, layout="stack",
+                 t_out=None, z=None, sfx=True, shake=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.strike_t = x, y, r, t_in if strike_t is None else strike_t
+        self.big, self.icon, self.kicker, self.sub, self.layout = big, icon, kicker, sub, layout
+        self.big_size = big_size or r * (0.62 if layout == "icon" else 0.78)
+        self.shake = shake
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.4, self.y - self.r * 1.4, self.r * 2.8, self.r * 2.8)
+
+    def check_rect(self, res):
+        return (self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r), "Disc " + str(self.big)
+
+    def cues(self):
+        return [("stamp", self.strike_t, 0.55, {})] if self.sfx and self.strike_t > 0 else []
+
+    def shakes(self):
+        return [(self.strike_t + 0.03, 4, 0.2)] if (self.shake and self.strike_t > 0) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.05, y + r * 0.09, r, paint((0, 0, 0), 0.5 * a, blur=r * 0.10))
+        c.drawCircle(x, y, r, paint(MEDAL, a))
+        g = skia.GradientShader.MakeLinear([skia.Point(x - r, y - r), skia.Point(x + r, y + r)],
+                                           [skia.Color(255, 226, 190, int(130 * a)), skia.Color(255, 226, 190, 0), skia.Color(0, 0, 0, int(80 * a))],
+                                           [0.0, 0.5, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawCircle(x, y, r, gp)
+        c.drawCircle(x, y, r - r * 0.02, paint((255, 222, 186), 0.45 * a, stroke=r * 0.025))          # the lit bevel
+        c.drawCircle(x, y, r * 0.88, paint(MEDAL_INK, 0.50 * a, stroke=max(6, r * 0.018)))
+        c.drawCircle(x, y, r * 0.84, paint(MEDAL_INK, 0.25 * a, stroke=max(3, r * 0.008)))
+        if t < self.strike_t:
+            return
+        u = ramp(t, self.strike_t, 0.22)
+        s = 1.06 - 0.06 * ease_out_cubic(u)
+        ca = a * min(1.0, u * 3)
+        c.save(); c.translate(x, y); c.scale(s, s)
+        if self.layout == "icon":
+            draw_text(c, res, self.big, 0, -r * 0.08, self.big_size, "cond", MEDAL_INK, ca, 0.02, "center")
+            if self.icon:
+                draw_icon(c, res, self.icon, 0, r * 0.36, r * 0.62, MEDAL_INK, ca, lw=max(8, r * 0.05), bg=MEDAL)
+        else:
+            if self.kicker:
+                draw_text(c, res, self.kicker, 0, -r * 0.40, r * 0.20, "cond", MEDAL_INK, 0.85 * ca, 0.12, "center")
+            if self.big:
+                draw_text(c, res, self.big, 0, self.big_size * 0.36, self.big_size, "cond", MEDAL_INK, ca, 0.02, "center")
+            if self.icon:
+                draw_icon(c, res, self.icon, 0, 0, r * 0.7, MEDAL_INK, ca, lw=max(8, r * 0.05), bg=MEDAL)
+            if self.sub:
+                draw_text(c, res, self.sub, 0, r * 0.62, r * 0.20, "cond", MEDAL_INK, 0.85 * ca, 0.12, "center")
+        c.restore()
+        fl = (1 - ramp(t, self.strike_t, 0.45)) ** 2
+        if fl > 0:
+            p = paint((255, 246, 226), 0.6 * fl); p.setBlendMode(skia.BlendMode.kScreen)
+            c.drawCircle(x, y, r, p)
+            c.drawCircle(x, y, r * (1 + 0.22 * ease_out_cubic(ramp(t, self.strike_t, 0.45))), paint((220, 255, 240), 0.5 * fl, stroke=r * 0.03))
+
+
+class Series(Item):
+    """One line through points (world px) drawn on from t_in over dur; a dot pops at each point as the line reaches it
+    (dot = its radius, 0 = none); last_rgb colours the final dot (the key figure). dash=(on, off): a dashed line.
+    Series(pts, t_in, dur=1.0, width=14, rgb=INK, dot=20, last_rgb=None)"""
+    z = 26
+
+    def __init__(self, pts, t_in, dur=1.0, width=14, rgb=INK, dot=20, last_rgb=None, dash=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.dur, self.wd, self.rgb, self.dot, self.last_rgb, self.dash = list(pts), dur, width, rgb, dot, last_rgb, dash
+        self.path = skia.Path(); self.path.moveTo(*self.pts[0])
+        for p_ in self.pts[1:]:
+            self.path.lineTo(*p_)
+        seg = [math.hypot(b[0] - a_[0], b[1] - a_[1]) for a_, b in zip(self.pts, self.pts[1:])]
+        tot = sum(seg) or 1.0
+        acc, self.at = 0.0, [0.0]
+        for s_ in seg:
+            acc += s_; self.at.append(acc / tot)
+
+    def bounds(self, res):
+        r = self.path.getBounds()
+        return skia.Rect.MakeLTRB(r.left() - 300, r.top() - 300, r.right() + 300, r.bottom() + 300)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.4, {"dur": round(max(0.3, self.dur), 2)})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawPath(partial_path(self.path, u), p)
+        if self.dot:
+            n = len(self.pts)
+            for j, ((x, y), f) in enumerate(zip(self.pts, self.at)):
+                if u + 1e-6 >= f:
+                    k = ease_out_back(clamp((u - f) * 10 + 0.3), 1.8)
+                    rgb = self.last_rgb if (j == n - 1 and self.last_rgb) else self.rgb
+                    rr = self.dot * (1.5 if (j == n - 1 and self.last_rgb) else 1.0) * (0.5 + 0.5 * k)
+                    c.drawCircle(x, y, rr + self.wd * 0.6, paint(FIELD, a))
+                    c.drawCircle(x, y, rr, paint(rgb, a))
+
+
+class JumpBar(Item):
+    """A vertical bar on one honest scale (x0..x1, from the base line up to `top`) that JUMPS up at t_in with an
+    overshoot (ease_out_back). ghost=t: a dashed GHOST outline of the full bar from t (a skeleton that waits).
+    JumpBar(x0, x1, base, top, t_in, dur=0.5, rgb=INK, back=1.6, ghost=None)"""
+    z = 20
+
+    def __init__(self, x0, x1, base, top, t_in, dur=0.5, rgb=INK, back=1.6, ghost=None, radius=10, t_out=None, z=None, sfx=True):
+        super().__init__(t_in if ghost is None else min(t_in, ghost), t_out, z, sfx)
+        self.x0, self.x1, self.base, self.top, self.t_up, self.dur, self.rgb = x0, x1, base, top, t_in, dur, rgb
+        self.back, self.ghost, self.radius = back, ghost, radius
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 100, min(self.top, self.base) - 400, self.x1 + 100, max(self.top, self.base) + 100)
+
+    def check_rect(self, res):
+        return (self.x0, min(self.top, self.base), self.x1, max(self.top, self.base)), "JumpBar"
+
+    def cues(self):
+        return [("whoosh", self.t_up, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        r_ = skia.Rect.MakeLTRB(self.x0, min(self.top, self.base), self.x1, max(self.top, self.base))
+        if self.ghost is not None and t >= self.ghost:
+            ga = a * ramp(t, self.ghost, 0.3) * (1 - ramp(t, self.t_up, 0.3))
+            if ga > 0:
+                p = paint(GHOST, ga, stroke=8); p.setPathEffect(skia.DashPathEffect.Make([36, 24], 0))
+                c.drawRRect(skia.RRect.MakeRectXY(r_, self.radius, self.radius), p)
+        if t < self.t_up:
+            return
+        u = ease_out_back(ramp(t, self.t_up, self.dur), self.back)
+        h = (self.base - self.top) * u
+        rr = skia.Rect.MakeLTRB(self.x0, self.base - h, self.x1, self.base) if h >= 0 else skia.Rect.MakeLTRB(self.x0, self.base, self.x1, self.base - h)
+        c.drawRRect(skia.RRect.MakeRectXY(rr, self.radius, self.radius), paint(self.rgb, a))
+
+
+class PaperTag(Item):
+    """A paper price tag: cream, its top corners clipped, a punched hole and a short string loop; (x, y) = the middle of
+    its TOP edge (the tag's level), w wide, h tall. lines = [(text, size, dy)] in dark ink, centred, dy = baseline below
+    the top. hollow=True: buying power that is gone (a faint verdigris fill, a dashed verdigris edge, verdigris type).
+    Move it with Shift (a Group with its Num). PaperTag(x, y, w, h, t_in, lines=(), hollow=False, rot=0)"""
+    z = 30
+
+    def __init__(self, x, y, w, h, t_in, lines=(), hollow=False, rot=0.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lines, self.hollow, self.rot = x, y, w, h, list(lines), hollow, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.y - self.w * 0.6, self.x + self.w, self.y + self.h + 200)
+
+    def check_rect(self, res):
+        return (self.x - self.w / 2, self.y, self.x + self.w / 2, self.y + self.h), "PaperTag"
+
+    def shape(self):
+        w, h = self.w, self.h
+        k = min(w, h) * 0.22
+        path = skia.Path()
+        path.moveTo(-w / 2, k); path.lineTo(-w / 2 + k, 0); path.lineTo(w / 2 - k, 0); path.lineTo(w / 2, k)
+        path.lineTo(w / 2, h); path.lineTo(-w / 2, h); path.close()
+        return path
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        w, h = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        path = self.shape()
+        hole = min(w, h) * 0.06
+        sp = paint(MUTE, 0.75 * a, stroke=6)
+        loop = skia.Path(); loop.moveTo(-hole * 0.6, hole * 2.2); loop.cubicTo(-w * 0.10, -h * 0.30, w * 0.10, -h * 0.30, hole * 0.6, hole * 2.2)
+        if self.hollow:
+            c.drawPath(path, paint(ACCENT_FILL, 0.14 * a))
+            p = paint(ACCENT, a, stroke=max(6, w * 0.014)); p.setPathEffect(skia.DashPathEffect.Make([w * 0.05, w * 0.032], 0))
+            c.drawPath(path, p)
+            c.drawCircle(0, hole * 2.2, hole, paint(ACCENT, a, stroke=5))
+            ink = ACCENT
+        else:
+            c.save(); c.translate(w * 0.03, h * 0.06); c.drawPath(path, paint((0, 0, 0), 0.4 * a, blur=w * 0.04)); c.restore()
+            c.drawPath(path, paint(PAPER, a))
+            c.drawCircle(0, hole * 2.2, hole, paint(FIELD, a))
+            ink = PAPER_INK
+        c.drawPath(loop, sp)
+        for text, size, dy in self.lines:
+            draw_text(c, res, text, 0, dy, size, "cond", ink, a, 0.06, "center")
+        c.restore()
+
+
+class MiniPlate(Item):
+    """A small sunk plate on a field (a copper lip, a dark polished face lit from above): holds an index reading or a
+    dated figure (put the type on it with Txt / Land). dim=(t0, t1): drawn dim until t1 (lights up on its word).
+    MiniPlate(x, y, w, h, t_in)   (x, y) = centre"""
+    z = 12
+
+    def __init__(self, x, y, w, h, t_in, t_out=None, z=None, radius=60):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.w, self.h, self.radius = x, y, w, h, radius
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 80, self.y - self.h / 2 - 80, self.w + 160, self.h + 160)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        r_ = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        rr = skia.RRect.MakeRectXY(r_, self.radius, self.radius)
+        bev = skia.GradientShader.MakeLinear([skia.Point(r_.left(), r_.top()), skia.Point(r_.right(), r_.bottom())],
+                                             [skia.Color(255, 206, 166, int(220 * a)), skia.Color(*COPPER_HI, int(170 * a)),
+                                              skia.Color(110, 56, 34, int(200 * a))], [0.0, 0.45, 1.0])
+        lp = skia.Paint(AntiAlias=True); lp.setStyle(skia.Paint.kStroke_Style); lp.setStrokeWidth(18); lp.setShader(bev)
+        c.drawRRect(skia.RRect.MakeRectXY(r_.makeOutset(6, 6), self.radius + 6, self.radius + 6), lp)
+        c.drawRRect(rr, paint((14, 15, 20), a))
+        g = skia.GradientShader.MakeLinear([skia.Point(0, r_.top()), skia.Point(0, r_.bottom())],
+                                           [skia.Color(60, 60, 70, int(150 * a)), skia.Color(14, 15, 20, 0)])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRRect(rr, gp)
+
+
+class Burst(Item):
+    """Short rays that flash out from a point and fade (a bar breaking through a line). Burst(x, y, t_in, r=220, n=8)"""
+    z = 64
+
+    def __init__(self, x, y, t_in, r=220, n=8, width=12, rgb=ACCENT, dur=0.5, ang0=0.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.n, self.wd, self.rgb, self.dur, self.ang0 = x, y, r, n, width, rgb, dur, ang0
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t <= self.t_in + self.dur + 0.05
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.2, self.r * 3.2)
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0 or u >= 1:
+            return
+        e = ease_out_cubic(u)
+        a = (1 - u) ** 1.2
+        for k in range(self.n):
+            th = self.ang0 + 2 * math.pi * k / self.n
+            r0, r1 = self.r * (0.35 + 0.6 * e), self.r * (0.6 + 0.9 * e)
+            c.drawLine(self.x + math.cos(th) * r0, self.y + math.sin(th) * r0, self.x + math.cos(th) * r1, self.y + math.sin(th) * r1,
+                       paint(self.rgb, a, stroke=self.wd))
+
+
+class Orbit(Item):
+    """A bead that runs round a circle (centre x, y, radius r) clockwise, one turn every `period` s, from t_in; a short
+    fading tail behind it. Orbit(x, y, r, t_in, period=2.4, size=36, rgb=ACCENT, a0=-90)"""
+    z = 26
+
+    def __init__(self, x, y, r, t_in, period=2.4, size=36, rgb=ACCENT, a0=-90.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.period, self.size, self.rgb, self.a0 = x, y, r, period, size, rgb, a0
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r - 200, self.y - self.r - 200, self.r * 2 + 400, self.r * 2 + 400)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        ang = math.radians(self.a0) + 2 * math.pi * (t - self.t_in) / self.period
+        for k in range(8):
+            th = ang - k * 0.05
+            c.drawCircle(self.x + math.cos(th) * self.r, self.y + math.sin(th) * self.r, self.size * (1 - k * 0.09),
+                         paint(self.rgb, a * (1.0 if k == 0 else 0.35 * (1 - k / 8))))
+
+
+class BillFlow(Item):
+    """Bills (ONE BILL = $100 units) sliding along a straight line from a to b, one after another, from t_in (a stream
+    of money). n bills on the line at once, each takes `trip` s; w = a bill's width.
+    BillFlow(a, b, t_in, n=5, trip=1.2, w=150, t_out=None)"""
+    z = 25
+
+    def __init__(self, a, b, t_in, n=5, trip=1.2, w=150, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.n, self.trip, self.w = a, b, n, trip, w
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 300, min(y0, y1) - 300, max(x0, x1) + 300, max(y0, y1) + 300)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        el = t - self.t_in
+        for k in range(self.n):
+            e_k = el - k * self.trip / self.n                                 # bill k leaves a k/n of a trip later
+            if e_k < 0:
+                continue
+            u = (e_k / self.trip) % 1.0
+            fa = min(1.0, u / 0.12, (1 - u) / 0.12)
+            draw_unit(c, "bill", x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, self.w, "ink", a * fa)
