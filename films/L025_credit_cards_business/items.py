@@ -43,6 +43,14 @@ Written for L025 (stage 2):
     PriceTag    ch2 F: a paper price tag on a string; its price bar's last frac (the swipe fee) lights blue at fee_t
     ShareBar    ch3 C: a gold bar whose share frac (from the left) lights blue (profit per $1 of revenue), part_x()
     Shine       ch3 B: a band of light that sweeps once across a rect (money flowing through a bar)
+Written for L025 (stage 3):
+    DelayLine   ch4 A: a serpentine delay line of day pads (one pad = one day); a blue bead runs it, pads light as it passes
+    LedMatrix   ch4 B: a dot-matrix display part (rows x cols LEDs, one = one in 100); fills light the first n blue
+    RateTrace   ch4 C: a rate history etched like a scope trace: year ticks, a dashed guide level, vias per year, the trace
+                runs point to point in blue, each value appears at once on its point's time
+    StackBar    ch4 F: a 100 % bar outline whose segments fill on their words ('lit', 'gold', 'dim'), seg_x(k)
+    Ribbon      ch4 F: a copper pour (Sankey band) joining a segment of one bar to one of another, lit blue at lit_t
+    LoopBus     ch5 C: a closed elliptical loop of three traces; arcs light in order with chevrons; gold beads run round
 Copied from films/L024_inflation/items.py (recoloured through the constants below): Strike, Rule, Arrow, Block,
 Hatch, Shift, Bracket, Excerpt (typeset document excerpt on paper: a RECREATION), Marker, LitTxt, Ring.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -2172,3 +2180,448 @@ class Shine(Item):
                                   skia.ClipOp.kIntersect, True)
             c.drawRect(skia.Rect.MakeLTRB(x0, y0, x1, y1), p)
             c.restore()
+
+
+# ====================================================================== stage 3 (chapters IV and V)
+
+def _lit_trace(c, path, wd, a, v):
+    """a copper trace's blue glow (v = how lit, 0..1)"""
+    if v <= 0:
+        return
+    g = paint(ACCENT, 0.3 * a * v, stroke=wd * 5, blur=wd * 1.6); g.setStrokeJoin(skia.Paint.kRound_Join)
+    c.drawPath(path, g)
+    q = paint(ACCENT, a * v, stroke=wd); q.setStrokeJoin(skia.Paint.kRound_Join); q.setStrokeCap(skia.Paint.kRound_Cap)
+    c.drawPath(path, q)
+
+
+class DelayLine(Item):
+    """ch4 A: a serpentine delay line (a PCB length-matching meander): `rows` runs of `per_row` square test pads (one pad =
+    one day) joined end to end (left -> right, then right -> left, ...). From t_run0 to t_run1 a blue signal bead runs
+    the line and every pad it passes lights SIGNAL BLUE (a day gone by). Laid out dark (copper trace, tin pads) from t_in.
+    DelayLine(x0, y0, per_row, rows, pitch, row_gap, t_in, t_run0, t_run1, pad=80, lead=180, width=20)
+    (x0, y0) = centre of the first pad; start() / end() = the two ends of the line (for Wire to the chips)."""
+    z = 34
+
+    def __init__(self, x0, y0, per_row, rows, pitch, row_gap, t_in, t_run0, t_run1, pad=80, lead=180, width=20, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.n, self.rows, self.pitch, self.rg = x0, y0, per_row, rows, pitch, row_gap
+        self.t0, self.t1, self.pad, self.lead, self.wd = t_run0, t_run1, pad, lead, width
+        b = min(row_gap / 2, pitch * 0.7)
+        pts, self.pad_pts = [], []
+        xl, xr = x0, x0 + (per_row - 1) * pitch
+        for r in range(rows):
+            y = y0 + r * row_gap
+            ltr = r % 2 == 0
+            xs = [x0 + k * pitch for k in range(per_row)]
+            if not ltr:
+                xs = xs[::-1]
+            if r == 0:
+                pts.append((xl - lead, y))
+            for x in xs:
+                pts.append((x, y)); self.pad_pts.append((x, y))
+            if r < rows - 1:
+                xe = xr if ltr else xl
+                s_ = 1 if ltr else -1
+                ny = y + row_gap
+                pts += [(xe + s_ * pitch * 0.5, y), (xe + s_ * (pitch * 0.5 + b), y + b), (xe + s_ * (pitch * 0.5 + b), ny - b),
+                        (xe + s_ * pitch * 0.5, ny)]
+            else:
+                pts.append(((xr + lead) if ltr else (xl - lead), y))
+        self.pts = pts
+        self.cum = _poly_len(pts)
+        self.pad_s = []                                         # arc length of each pad along the line
+        j = 0
+        for (px, py) in self.pad_pts:
+            while not (abs(pts[j][0] - px) < 1e-6 and abs(pts[j][1] - py) < 1e-6):
+                j += 1
+            self.pad_s.append(self.cum[j])
+
+    def start(self):
+        return self.pts[0]
+
+    def end(self):
+        return self.pts[-1]
+
+    def pad_xy(self, i):
+        return self.pad_pts[i]
+
+    def s_at(self, t):
+        return self.cum[-1] * clamp((t - self.t0) / max(1e-6, self.t1 - self.t0))
+
+    def check_rect(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return (min(xs), min(ys) - self.pad / 2, max(xs), max(ys) + self.pad / 2), "Sign DelayLine"
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 400, min(ys) - 400, max(xs) + 400, max(ys) + 400)
+
+    def cues(self):
+        return [("ticks", self.t0, 0.45, {})] if (self.sfx and self.t0 > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        L_ = self.cum[-1]
+        path = _poly_path(self.pts, 0, L_, self.cum)
+        p = paint(BUS, a, stroke=self.wd); p.setStrokeJoin(skia.Paint.kRound_Join); p.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawPath(path, p)
+        s = self.s_at(t) if t >= self.t0 else 0.0
+        if s > 0:
+            _lit_trace(c, _poly_path(self.pts, 0, s, self.cum), self.wd, a, 1.0)
+        w = self.pad
+        for i, (px, py) in enumerate(self.pad_pts):
+            R = skia.Rect.MakeXYWH(px - w / 2, py - w / 2, w, w)
+            c.drawRoundRect(R.makeOffset(6, 10), 10, 10, paint((0, 0, 0), 0.4 * a, blur=10))
+            c.drawRoundRect(R, 10, 10, paint(TIN, 0.9 * a))
+            c.drawRoundRect(R.makeInset(w * 0.2, w * 0.2), 6, 6, paint((52, 62, 66), a))
+            if t >= self.t0 and s >= self.pad_s[i] - 1:
+                ts_ = self.t0 + (self.t1 - self.t0) * self.pad_s[i] / L_
+                v = ramp(t, ts_, 0.15)
+                pop = 1.0 + 0.25 * (1 - ease_out_cubic(ramp(t, ts_, 0.25)))
+                c.save(); c.translate(px, py); c.scale(pop, pop)
+                c.drawRoundRect(skia.Rect.MakeXYWH(-w / 2, -w / 2, w, w), 10, 10, paint(ACCENT_FILL, a * v))
+                c.drawRoundRect(skia.Rect.MakeXYWH(-w * 0.36, -w * 0.4, w * 0.5, w * 0.16), 4, 4, paint(ACCENT_GLOW, 0.6 * a * v))
+                c.drawRoundRect(skia.Rect.MakeXYWH(-w / 2, -w / 2, w, w).makeOutset(8, 8), 14, 14,
+                                paint(ACCENT, 0.4 * a * v, stroke=6))
+                c.restore()
+        if self.t0 <= t <= self.t1 + 0.25:
+            bx, by = _poly_point(self.pts, self.cum, s)
+            _glow(c, bx, by, self.wd * 1.3, a * (1 - ramp(t, self.t1, 0.25)))
+
+
+class LedMatrix(Item):
+    """ch4 B: a dot-matrix display part: rows x cols SMD LEDs on a dark package (one LED = one in 100). fills=[(t, n, dur)]
+    lights the first n LEDs (reading order) SIGNAL BLUE, sweeping over dur; lit_t lights the package's silkscreen frame.
+    LedMatrix(x, y, cols, rows, pitch, t_in, fills=(), lit_t=None, r=None, order="cols")  (x, y = top-left of the
+    package; order "cols" fills column by column, so 50 of 100 = the left half, "rows" in reading order)
+    width(), height() = the package's size; led_xy(i) = centre of LED i (in fill order)."""
+    z = 34
+
+    def __init__(self, x, y, cols, rows, pitch, t_in, fills=(), lit_t=None, r=None, order="cols", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cols, self.rows, self.pitch, self.fills, self.lit_t = x, y, cols, rows, pitch, list(fills), lit_t
+        self.order = order
+        self.r = r or pitch * 0.3
+        self.m = pitch * 0.55                                    # the package's margin around the LEDs
+
+    def width(self):
+        return self.cols * self.pitch + 2 * self.m - self.pitch * 0.0
+
+    def height(self):
+        return self.rows * self.pitch + 2 * self.m
+
+    def led_xy(self, i):
+        col, row = (i // self.rows, i % self.rows) if self.order == "cols" else (i % self.cols, i // self.cols)
+        return (self.x + self.m + (col + 0.5) * self.pitch, self.y + self.m + (row + 0.5) * self.pitch)
+
+    def check_rect(self, res):
+        return (self.x - 40, self.y - 40, self.x + self.width() + 40, self.y + self.height() + 40), "Sign LedMatrix"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.width() + 600, self.height() + 600)
+
+    def cues(self):
+        return [("ticks", tf, 0.45, {}) for (tf, n, d) in self.fills if tf > 0.05] if self.sfx else []
+
+    def _lit_at(self, i, t):
+        """when LED i lights (None = never by t)"""
+        ts_ = None
+        for (tf, n, d) in self.fills:
+            if i < n:
+                tt = tf + d * i / max(1, n)
+                if ts_ is None or tt < ts_:
+                    ts_ = tt
+        return ts_
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        W, H = self.width(), self.height()
+        R = skia.Rect.MakeXYWH(self.x, self.y, W, H)
+        c.drawRoundRect(R.makeOffset(14, 22), 22, 22, paint((0, 0, 0), 0.45 * a, blur=28))
+        c.drawRoundRect(R, 22, 22, paint(CHIP, a))
+        c.drawRoundRect(R.makeInset(12, 12), 14, 14, paint(CHIP_HI, 0.4 * a, stroke=5))
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        c.drawRoundRect(R.makeOutset(30, 30), 26, 26, paint(SILK, 0.45 * a, stroke=7))
+        if lit > 0:
+            c.drawRoundRect(R.makeOutset(30, 30), 26, 26, paint(ACCENT, 0.9 * a * lit, stroke=10))
+        rr = self.r
+        for i in range(self.cols * self.rows):
+            x, y = self.led_xy(i)
+            c.drawCircle(x, y, rr * 1.18, paint((14, 16, 18), a))
+            c.drawCircle(x, y, rr, paint((44, 56, 64), a))
+            ts_ = self._lit_at(i, t)
+            if ts_ is not None and t >= ts_:
+                v = ramp(t, ts_, 0.12)
+                c.drawCircle(x, y, rr * 2.1, paint(ACCENT, 0.22 * a * v, blur=rr * 0.9))
+                c.drawCircle(x, y, rr, paint(ACCENT_FILL, a * v))
+                c.drawCircle(x, y, rr * 0.62, paint(ACCENT, a * v))
+                c.drawCircle(x - rr * 0.28, y - rr * 0.3, rr * 0.3, paint((235, 250, 255), 0.85 * a * v))
+
+
+class RateTrace(Item):
+    """ch4 C: a rate history etched on the board like a scope trace: a silkscreen baseline with the year under each
+    point, an optional dashed guide level, one via (test point) per year at its value; the trace runs to each point in
+    SIGNAL BLUE as that point's time comes, the via lights and its label (the value, from facts) appears at once.
+    RateTrace(x0, y0, w, h, points=[(xlabel, value, t, label, style[, t_seg])], vmin, vmax, t_in, guide=(value, label, t),
+              label_size=96, year_size=90, seg_dur=0.45)   (x0, y0) = top-left of the plot; style 'key' = big blue label,
+    'ink' = white, 'mute', 'blue' (label size, blue), 'none' (no label: the via lights only); t_seg = when the trace INTO
+    the point arrives (default t). pt_xy(i) = a point's position."""
+    z = 33
+
+    def __init__(self, x0, y0, w, h, points, vmin, vmax, t_in, guide=None, label_size=96, year_size=90, seg_dur=0.45,
+                 key_size=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.w, self.h, self.points, self.vmin, self.vmax = x0, y0, w, h, list(points), vmin, vmax
+        self.guide, self.ls, self.ys, self.seg_dur = guide, label_size, year_size, seg_dur
+        self.ks = key_size or label_size * 1.5
+        n = len(self.points)
+        self.xs = [x0 + w * (i + 0.5) / n for i in range(n)]
+
+    def vy(self, v):
+        return self.y0 + self.h - (v - self.vmin) / (self.vmax - self.vmin) * self.h
+
+    def pt_xy(self, i):
+        return self.xs[i], self.vy(self.points[i][1])
+
+    def texts_for_check(self, res):
+        out = [("RATE-YEAR " + p[0], self.ys, "cond", (self.xs[i], self.y0 + self.h)) for i, p in enumerate(self.points)]
+        out += [("RATE " + p[3], self.ks if p[4] == "key" else self.ls, "cond", self.pt_xy(i)) for i, p in enumerate(self.points)]
+        return out
+
+    def check_rect(self, res):
+        return (self.x0, self.y0 - self.ks, self.x0 + self.w, self.y0 + self.h + self.ys * 1.6), "Sign RateTrace"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 400, self.y0 - 500, self.w + 800, self.h + 900)
+
+    def cues(self):
+        return [("pop", p[2], 0.4, {}) for p in self.points if p[2] > 0.05] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        yb = self.y0 + self.h
+        # the silkscreen frame: baseline, a left rail with small ticks every 1 %, year ticks
+        sp = paint(SILK, 0.7 * a, stroke=8)
+        c.drawLine(self.x0, yb + 40, self.x0 + self.w, yb + 40, sp)
+        for i, p in enumerate(self.points):
+            x = self.xs[i]
+            c.drawLine(x, yb + 40, x, yb + 70, sp)
+            v = ramp(t, p[2], 0.3)
+            rgb = tuple(int(GHOST[k] + (INK[k] - GHOST[k]) * v) for k in range(3))
+            draw_text(c, res, p[0], x, yb + 70 + self.ys * 0.95, self.ys, "cond", rgb, a, 0.06, "center")
+            dp = paint(GHOST, 0.55 * a, stroke=5); dp.setPathEffect(skia.DashPathEffect.Make([18, 16], 0))
+            c.drawLine(x, yb + 30, x, self.vy(p[1]) + 40, dp)
+        if self.guide:
+            gv, glab, gt = self.guide
+            u = ease_out_cubic(ramp(t, gt, 0.5))
+            gy = self.vy(gv)
+            gp = paint(GHOST, 0.9 * a, stroke=7); gp.setPathEffect(skia.DashPathEffect.Make([34, 22], 0))
+            c.drawLine(self.x0, gy, self.x0 + self.w, gy, gp)
+            if u > 0:
+                lp = paint(ACCENT, 0.9 * a * u, stroke=8); lp.setPathEffect(skia.DashPathEffect.Make([34, 22], 0))
+                c.drawLine(self.x0, gy, self.x0 + self.w * u, gy, lp)
+            gv_ = ramp(t, gt, 0.3)
+            grgb = tuple(int(GHOST[k] + (ACCENT[k] - GHOST[k]) * gv_) for k in range(3))
+            draw_text(c, res, glab, self.x0, gy - 26, self.ls, "cond", grgb, a, 0.04, "left")     # on the level, at its start
+        # the trace, point to point
+        for i in range(1, len(self.points)):
+            ti = self.points[i][5] if len(self.points[i]) > 5 else self.points[i][2]
+            u = ease_in_out(ramp(t, ti - self.seg_dur, self.seg_dur))
+            if u <= 0:
+                continue
+            (xa, ya), (xb, yb_) = self.pt_xy(i - 1), self.pt_xy(i)
+            pth = skia.Path(); pth.moveTo(xa, ya); pth.lineTo(xa + (xb - xa) * u, ya + (yb_ - ya) * u)
+            _lit_trace(c, pth, 20, a, 1.0)
+        for i, p in enumerate(self.points):
+            x, y = self.pt_xy(i)
+            lit = ramp(t, p[2], 0.2)
+            c.drawCircle(x, y, 34, paint(TIN, a))
+            c.drawCircle(x, y, 18, paint((40, 52, 58), a))
+            if lit > 0:
+                _glow(c, x, y, 20, a * lit)
+                pop = 1.0 + 0.3 * (1 - ease_out_cubic(ramp(t, p[2], 0.3)))
+                st = p[4]
+                if st != "none":
+                    sz = (self.ks if st == "key" else self.ls) * pop
+                    rgb = ACCENT if st in ("key", "blue") else (INK if st == "ink" else MUTE)
+                    draw_text(c, res, p[3], x, y - 70, sz, "cond", rgb, a * lit, 0.03, "center")
+
+
+class StackBar(Item):
+    """ch4 F: a 100 % bar etched as a silkscreen outline on the board, split into segments that fill on their words:
+    segs=[(frac, style, t)] left to right; style 'lit' (signal blue), 'gold', 'silk' (pale), 'dim' (a dull copper pour), None (stays
+    empty). seg_x(k) = (x0, x1) of segment k. StackBar(x0, y, w, h, t_in, segs, dur=0.4)  (y = the bar's centre line)"""
+    z = 33
+
+    def __init__(self, x0, y, w, h, t_in, segs, dur=0.4, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.w, self.h, self.segs, self.dur = x0, y, w, h, list(segs), dur
+
+    def seg_x(self, k):
+        a = self.x0 + self.w * sum(f for f, _, _ in self.segs[:k])
+        return a, a + self.w * self.segs[k][0]
+
+    def check_rect(self, res):
+        return (self.x0 - 30, self.y - self.h / 2 - 30, self.x0 + self.w + 30, self.y + self.h / 2 + 30), "Sign StackBar"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 300, self.y - self.h - 300, self.w + 600, self.h * 2 + 600)
+
+    def cues(self):
+        return [("pop", t_, 0.4, {}) for (_, st, t_) in self.segs if st and t_ is not None and t_ > 0.05] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        h = self.h
+        top = self.y - h / 2
+        R = skia.Rect.MakeXYWH(self.x0, top, self.w, h)
+        c.drawRoundRect(R, 16, 16, paint(MASK_DK, 0.9 * a))
+        for k, (f, st, t_) in enumerate(self.segs):
+            if not st or t_ is None:
+                continue
+            u = ease_out_cubic(ramp(t, t_, self.dur))
+            if u <= 0:
+                continue
+            x0, x1 = self.seg_x(k)
+            r_ = skia.Rect.MakeLTRB(x0 + 6, top + 6, x0 + 6 + (x1 - x0 - 12) * u, top + h - 6)
+            if st == "lit":
+                c.drawRoundRect(r_.makeOutset(10, 10), 14, 14, paint(ACCENT, 0.3 * a, blur=16))
+                c.drawRoundRect(r_, 10, 10, paint(ACCENT_FILL, a))
+                c.drawRoundRect(skia.Rect.MakeLTRB(r_.left() + 10, top + h * 0.12, r_.right() - 10, top + h * 0.24), 6, 6,
+                                paint(ACCENT_GLOW, 0.5 * a))
+            elif st == "gold":
+                c.drawRoundRect(r_, 10, 10, paint(GOLD, a))
+                c.drawRoundRect(skia.Rect.MakeLTRB(r_.left() + 10, top + h * 0.12, r_.right() - 10, top + h * 0.24), 6, 6,
+                                paint(GOLD_HI, 0.5 * a))
+            elif st == "silk":
+                c.drawRoundRect(r_, 10, 10, paint((196, 206, 196), 0.92 * a))
+            else:
+                c.drawRoundRect(r_, 10, 10, paint(TRACE_HI, 0.85 * a))
+        for k in range(1, len(self.segs)):                       # silkscreen dividers between segments
+            x, _ = self.seg_x(k)
+            c.drawLine(x, top - 18, x, top + h + 18, paint(SILK, 0.6 * a, stroke=6))
+        c.drawRoundRect(R, 16, 16, paint(SILK, 0.75 * a, stroke=8))
+
+
+class Ribbon(Item):
+    """ch4 F: a copper pour joining a segment of one bar to a segment of another (a Sankey band on the board): from
+    [a0, a1] at ya down to [b0, b1] at yb, with S-curved edges; it pours down over dur from t_in (dull copper) and turns
+    SIGNAL BLUE at lit_t (translucent, lit edges). Ribbon(a0, a1, ya, b0, b1, yb, t_in, lit_t=None, dur=0.5)"""
+    z = 31
+
+    def __init__(self, a0, a1, ya, b0, b1, yb, t_in, lit_t=None, dur=0.5, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a0, self.a1, self.ya, self.b0, self.b1, self.yb, self.lit_t, self.dur = a0, a1, ya, b0, b1, yb, lit_t, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.a0, self.b0) - 200, self.ya - 200, max(self.a1, self.b1) + 200, self.yb + 200)
+
+    def _edge(self, xa, xb):
+        p = skia.Path(); m = (self.ya + self.yb) / 2
+        p.moveTo(xa, self.ya); p.cubicTo(xa, m, xb, m, xb, self.yb)
+        return p
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        m = (self.ya + self.yb) / 2
+        p = skia.Path()
+        p.moveTo(self.a0, self.ya); p.lineTo(self.a1, self.ya)
+        p.cubicTo(self.a1, m, self.b1, m, self.b1, self.yb); p.lineTo(self.b0, self.yb)
+        p.cubicTo(self.b0, m, self.a0, m, self.a0, self.ya); p.close()
+        c.save()
+        c.clipRect(skia.Rect.MakeLTRB(min(self.a0, self.b0) - 50, self.ya - 5, max(self.a1, self.b1) + 50,
+                                      self.ya + (self.yb - self.ya) * u + 5))
+        v = ramp(t, self.lit_t, 0.35) if self.lit_t is not None else 0.0
+        c.drawPath(p, paint(TRACE_HI, 0.55 * a * (1 - v)))
+        if v > 0:
+            c.drawPath(p, paint(ACCENT_FILL, 0.42 * a * v))
+        for xa, xb in ((self.a0, self.b0), (self.a1, self.b1)):
+            e = self._edge(xa, xb)
+            c.drawPath(e, paint(BUS_HI, 0.7 * a * (1 - v), stroke=8))
+            if v > 0:
+                c.drawPath(e, paint(ACCENT, 0.95 * a * v, stroke=9))
+        c.restore()
+
+
+class LoopBus(Item):
+    """ch5 C: a closed loop of three parallel traces (an ellipse): copper from t_in; arcs light SIGNAL BLUE in order
+    (lit=[(a0, a1, t)] in turns of the loop: 0 = top, 0.25 = right, clockwise), each arc drawing on over 0.45 s with a
+    chevron at its end; from beads_t gold pads (money) run round and round (one lap = period s).
+    LoopBus(cx, cy, rx, ry, t_in, lit=(), beads_t=None, period=3.0, n_beads=4, width=18, gap=44, head_gap=0.06,
+            laps=[(t, dur)])  head_gap: the chevron stops this far (turns) short of the arc's end (the next chip sits
+    there); laps: one blue bead runs a whole lap from t over dur (the loop closing).
+    point(a) = the loop's centre line at turn fraction a (place the chips there)."""
+    z = 32
+
+    def __init__(self, cx, cy, rx, ry, t_in, lit=(), beads_t=None, period=3.0, n_beads=4, width=18, gap=44, head_gap=0.06,
+                 laps=(), t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.head_gap, self.laps = head_gap, list(laps)
+        self.cx, self.cy, self.rx, self.ry, self.lit, self.beads_t = cx, cy, rx, ry, list(lit), beads_t
+        self.period, self.nb, self.wd, self.gap = period, n_beads, width, gap
+
+    def point(self, a, off=0.0):
+        th = a * 2 * math.pi
+        return self.cx + (self.rx + off) * math.sin(th), self.cy - (self.ry + off) * math.cos(th)
+
+    def _path(self, a0, a1, off=0.0, n=None):
+        n = n or max(8, int(abs(a1 - a0) * 360))
+        p = skia.Path()
+        for k in range(n + 1):
+            x, y = self.point(a0 + (a1 - a0) * k / n, off)
+            (p.moveTo if k == 0 else p.lineTo)(x, y)
+        return p
+
+    def check_rect(self, res):
+        return (self.cx - self.rx - 80, self.cy - self.ry - 80, self.cx + self.rx + 80, self.cy + self.ry + 80), "Sign Loop"
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.cx - self.rx - 400, self.cy - self.ry - 400, 2 * self.rx + 800, 2 * self.ry + 800)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        offs = (-self.gap, 0.0, self.gap)
+        for o in offs:
+            p = paint(BUS, a, stroke=self.wd); p.setStrokeJoin(skia.Paint.kRound_Join)
+            c.drawPath(self._path(0, 1, o, 720), p)
+        for (a0, a1, tl) in self.lit:
+            u = ease_in_out(ramp(t, tl, 0.45))
+            if u <= 0:
+                continue
+            ae = a0 + (a1 - a0) * u
+            for o in offs:
+                _lit_trace(c, self._path(a0, ae, o), self.wd, a, 1.0)
+            # a chevron at the arc's head (the direction of travel), short of the next chip
+            ah = min(ae, a1 - self.head_gap)
+            x, y = self.point(ah)
+            x2, y2 = self.point(ah + 0.004)
+            ang = math.atan2(y2 - y, x2 - x)
+            _arrowhead(c, x, y, ang, 120, ACCENT, a * min(1.0, u * 3))
+        for (tl, dl) in self.laps:
+            u = ramp(t, tl, dl)
+            if 0 < u < 1:
+                bx, by = self.point(ease_in_out(u))
+                _glow(c, bx, by, self.wd * 1.6, a * min(1.0, u * 8, (1 - u) * 8))
+        if self.beads_t is not None and t >= self.beads_t:
+            ph = (t - self.beads_t) / self.period
+            fade_ = min(1.0, (t - self.beads_t) * 4)
+            for k in range(self.nb):
+                ab = (ph + k / self.nb) % 1.0
+                bx, by = self.point(ab)
+                bw = 64
+                for j in range(3):
+                    bx_, by_ = self.point((ab - j * 0.012) % 1.0)
+                    draw_pad(c, bx_ - bw / 2, by_ - bw / 2, bw, "gold", a * fade_)

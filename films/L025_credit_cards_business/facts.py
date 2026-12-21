@@ -384,3 +384,66 @@ SRC_COSTCO_2 = "COSTCO FY2026 · NET INCOME $9.2B ON $303.2B REVENUE"
 assert SRC_COSTCO_2.split(" · ")[1] == SRC_COSTCO.split(": ")[1]
 V_KEEP_S = f"{V_NI_S} ON {V_REV_S} REVENUE"          # "$23.5B ON $45.9B REVENUE"
 assert V_KEEP_S == "$23.5B ON $45.9B REVENUE"
+
+# ==================================================================== film-only checks (stage 3, 21 Dec 2026): chapters IV and V
+# Arithmetic on the verbatim figures above, rounded for the screen; every rounding asserted. Nothing new is sourced here.
+# ---- chapter 4 (IV · INTEREST AND FEES)
+GRACE_PADS = GRACE_MIN_DAYS                          # 4A: the delay line, one test pad = one day (21 pads)
+assert GRACE_PADS == 21 and GRACE_S == "21+ DAYS"
+ZERO_S = "$0"                                        # 4A: interest on purchases when the full balance is paid by the due
+                                                     # date (most cards; the old spec's script: "you pay no interest")
+REVOLVE_LEDS = round(REVOLVE_SHARE * 100)            # 4B: 50 of 100 LEDs (accounts that revolve)
+MIN_ONLY_LEDS = round(MIN_ONLY_SHARE * 100)          # 4B: 15 of 100 LEDs (general purpose cardholders paying the minimum)
+assert (REVOLVE_LEDS, MIN_ONLY_LEDS) == (50, 15) and (REVOLVE_S, MIN_ONLY_S) == ("≈ 50%", "≈ 15%")
+MIN_SINCE = 2024 - 9                                 # 4B: "highest since at least 2015" (2024 data; the voice: nine years)
+assert MIN_SINCE == 2015
+SINCE_S = f"HIGHEST SINCE AT LEAST {MIN_SINCE}"
+APR_YEARS = [2021, 2022, 2023, 2024, 2025, 2026]     # 4C: the G.19 rate line (2026 = Q3, preliminary)
+assert list(APR_HIST) == APR_YEARS
+APR_XLAB = {y: (str(y) if y < 2026 else "Q3 2026") for y in APR_YEARS}
+APR_VMIN, APR_VMAX = 15.0, 24.0                      # 4C: the chart's scale (every value inside it)
+assert all(APR_VMIN < v < APR_VMAX for v in APR_HIST.values())
+APR_GUIDE = 22.0                                     # 4C: "within two years it passed twenty-two": the 22% guide
+assert APR_HIST[2021] < APR_HIST[2022] < APR_GUIDE < APR_HIST[2023] and min(APR_HIST[y] for y in (2023, 2024, 2025, 2026)) > APR_GUIDE
+APR_GUIDE_S = f"{APR_GUIDE:.0f}%"
+APR_ABOUT_S = "≈ 16.5%"                              # the voice: "about sixteen and a half percent" (2021: 16.45%)
+assert abs(APR_HIST[2021] - 16.5) < 0.06
+EX_BAL = 5000                                        # 4D: the example balance, kept a year at the Q3 2026 rate
+EX_BAL_S = USD(EX_BAL, 0)
+assert EX_BAL_S == "$5,000" and abs(EX_BAL * APR - interest_5k) < 1e-9
+EX_INT_FRAC = APR                                    # 4D: the year's interest as a share of the balance bar (22.36 %)
+EX_FORMULA_S = (EX_BAL_S, "× " + APR_S, "= " + INT5K_S)
+assert EX_FORMULA_S == ("$5,000", "× 22.36%", "= $1,118")
+DAYS_YEAR = 365
+INT22_PADS = pads(INTEREST_22)                       # 4D: 2022's $105B as pads, the 55 more of 2024 lit
+GROWTH_PADS = INT24_PADS - INT22_PADS
+assert (INT22_PADS, GROWTH_PADS) == (105, 55) and abs(GROWTH_PADS / INT22_PADS - interest_growth) < 1e-12
+HOLDERS_GROWTH = 0.095                               # CFPB: cardholders +9.5% (2022 -> 2024): the string above as a number
+assert HOLDERS_S == f"+{HOLDERS_GROWTH * 100:.1f}%" and HOLDERS_GROWTH < 0.10      # "less than ten percent"
+LATE_PADS, ANNUAL_PADS, OTHER_PADS = pads(LATE_24), pads(ANNUAL_24), pads(OTHER_FEES_24)   # 4E: 17.0 / 8.7 / 5.6
+assert abs(LATE_PADS + ANNUAL_PADS + OTHER_PADS - FEES24_PADS) < 1e-6
+FEE_KINDS = [("LATE", LATE_PADS, LATE_S), ("ANNUAL", ANNUAL_PADS, ANNUAL_S), ("OTHER", OTHER_PADS, OTHER_S)]
+assert LATE_24 > ANNUAL_24 > OTHER_FEES_24          # "late fees were the biggest piece ... annual fees came next"
+# 4F: late fees by credit score, as the CFPB gives them (deep subprime ~14% of accounts, 40% of late fees; superprime +
+# prime plus 59% of accounts, 7.8% of late fees). The middle of each bar (all other scores) is drawn without a figure.
+LOW_TIER, TOP_TIER = "DEEP SUBPRIME", "SUPERPRIME + PRIME PLUS"
+LOW_ACCTS_LBL = "≈ " + LOW_ACCTS_S                   # the report's "~14%" (the voice: "about fourteen percent")
+MID_ACCTS, MID_LATE = 1 - DEEP_SUB_ACCTS - TOP_ACCTS, 1 - DEEP_SUB_LATE - TOP_LATE
+assert MID_ACCTS > 0 and MID_LATE > 0
+# ---- chapter 5 (V · WHO PAYS FOR REWARDS)
+REWARDS_PADS, PAID24_PADS = pads(REWARDS_24), pads(PAID24)     # 5A: 47.5 pads next to 191.3 (= 160 + 31.3)
+assert (REWARDS_PADS, round(PAID24_PADS, 1)) == (47.5, 191.3) and abs(PAID24_PADS - INT24_PADS - FEES24_PADS) < 1e-9
+C_IX_GROSS_PADS, C_REWARDS_PADS, C_IX_NET_PADS = pads(c_ix_gross), pads(C_REWARDS), pads(C_IX_NET)   # 5B: 13.9 / 9.0 / 4.9
+assert abs(C_IX_GROSS_PADS - C_REWARDS_PADS - C_IX_NET_PADS) < 1e-9 and round(C_IX_GROSS_PADS, 1) == 13.9
+COF_NOTE = 'NOTE 18: INTERCHANGE FEES, "PRESENTED NET OF CUSTOMER REWARD EXPENSES"  ·  CONSOLIDATED'
+TIER_ROWS = [("Superprime", "SUPERPRIME"), ("Prime plus", "PRIME PLUS"), ("Prime", "PRIME"), ("Below prime", "BELOW PRIME")]
+assert [k for k, _ in TIER_ROWS] == list(REDEEMED)
+REDEEMED_PADS = {k: pads(v) for k, v in REDEEMED.items()}
+REDEEMED_TOT = sum(REDEEMED.values())
+assert REDEEMED_PADS["Superprime"] == 18.5 and REDEEMED_TOT < REWARDS_24      # redeemed (43.0) < earned (47.5)
+REDISTRIB_PADS = pads(REDISTRIB)                     # 5F: 15 pads a year
+assert REDISTRIB_PADS == 15
+CASH_PAYS_LBL, CARD_GETS_LBL = CASH_PAYS_S + " A YEAR", CARD_GETS_S + " A YEAR"
+assert CARD_GETS / CASH_PAYS > 7                     # 5E's two bars on one scale (the card bar is 7.6 x the cash bar)
+SRC_BOS_S = "BOSTON FED PUBLIC POLICY DISCUSSION PAPER 10-3 · 2010"
+SRC_FRB_S = "FEDERAL RESERVE FEDS 2023-007 · JAN 2023 · THE AUTHORS' VIEWS, NOT THE FED'S"

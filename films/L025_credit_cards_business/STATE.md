@@ -3,9 +3,10 @@
 Long cinematic film, 1920x1080, **7:01.7 (421.68 s)**, 109 lines, 1279 spoken words, 6 takes. "How Credit Card Companies
 Really Make Money". Airs Friday 1 Jan 2027, 23:30 IST. Remake of `L004_credit_cards_business` (owner order: OLD RESEARCH
 ONLY; no new research). Built in 4 stages by separate agents (stage 1: 21 Dec 2026).
-**STATE: STAGE 2 DONE (21 Dec 2026).** Facts, script, the voice (FINAL, frozen), metadata, photos, layout, the scaffold and
-chapters 1-3 are done; chapters 4-6 and the finale are placeholders (the film builds and probes end to end). Next: stage 3
-(chapters 4 and 5). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 3 DONE (21 Dec 2026).** Facts, script, the voice (FINAL, frozen), metadata, photos, layout, the scaffold and
+chapters 1-5 are done; chapter 6 and the finale are placeholders (the film builds and probes end to end). Next: stage 4
+(chapter 6, the finale, sound, the 1080p render, credits, thumbnail, pipeline files). Nothing is uploaded, scheduled,
+committed or pushed.
 
 Models for structure and quality: `films/L024_inflation/` and `films/L023_netflix_blockbuster/` (finished; the same 4-stage
 plan, the same `ctx` pattern, turns and end-screen method). This film must NOT look like them: it is **THE PAYMENT CIRCUIT:
@@ -350,6 +351,168 @@ LAYOUT.md.
 - J2 / U2 (scene.py, stage 1) carry "THE SWIPE FEE", which the voice says in lines 21 and 30 (rule4 flags it): a chapter
   title, left as it is.
 
+## Done (stage 3, 21 Dec 2026)
+
+- `facts.py`: a stage-3 block BELOW stage 2's (all asserted, arithmetic on the verbatim figures only): `GRACE_PADS` 21,
+  `ZERO_S` $0, `REVOLVE_LEDS` 50 / `MIN_ONLY_LEDS` 15, `MIN_SINCE` 2015 + `SINCE_S`, `APR_YEARS` / `APR_XLAB` (2026 = Q3 2026) /
+  `APR_VMIN` 15 / `APR_VMAX` 24 / `APR_GUIDE` 22 (2021 < 2022 < 22 < 2023..2026 asserted) / `APR_GUIDE_S`, `APR_ABOUT_S`, `EX_BAL` /
+  `EX_BAL_S` $5,000, `EX_INT_FRAC` (22.36 % of the bar), `EX_FORMULA_S` ($5,000 · × 22.36% · = $1,118), `DAYS_YEAR`, `INT22_PADS`
+  105 / `GROWTH_PADS` 55, `HOLDERS_GROWTH` 0.095 (= `HOLDERS_S`), `LATE_PADS` / `ANNUAL_PADS` / `OTHER_PADS` and `FEE_KINDS`,
+  `LOW_TIER` DEEP SUBPRIME / `TOP_TIER` SUPERPRIME + PRIME PLUS, `LOW_ACCTS_LBL` ≈ 14% (the report's "~14%"), `MID_ACCTS` /
+  `MID_LATE` (drawn, never labelled with a figure); ch5: `REWARDS_PADS` 47.5 / `PAID24_PADS` 191.3, `C_IX_GROSS_PADS` 13.88 /
+  `C_REWARDS_PADS` 9.0 / `C_IX_NET_PADS` 4.88, `COF_NOTE` (Note 18's own words), `TIER_ROWS`, `REDEEMED_PADS`, `REDEEMED_TOT`
+  (43.0 < 47.5 asserted; not shown), `REDISTRIB_PADS` 15, `CASH_PAYS_LBL` / `CARD_GETS_LBL`, `SRC_BOS_S`, `SRC_FRB_S`.
+- `items.py` (docstring updated, a stage-3 block at the end): `DelayLine` (a serpentine of day pads; a blue bead runs it and
+  pads light as it passes), `LedMatrix` (100-LED dot-matrix part, fills column by column by default), `RateTrace` (a rate
+  history etched like a scope trace: year ticks, a dashed guide level with its label at its start, vias, the trace point to
+  point, labels appear at once; optional 6th element = when the trace INTO a point arrives), `StackBar` (a 100 % bar whose
+  segments fill on cue: 'lit', 'gold', 'silk', 'dim'), `Ribbon` (a copper pour / Sankey band between two bar segments, lit
+  blue on cue), `LoopBus` (a closed elliptical loop of three traces: arcs light in order with chevrons short of the next
+  chip, one-lap pulses, gold beads circulating). No kit or scene.py change.
+- `chapters/ch04.py`, `chapters/ch05.py` (each docstring lists its stations and hits).
+- `script.json` `hero` / `typed` of lines 51-90 rewritten to what is built (scratch `scratchpad/L025/heroes_s3.py`; text,
+  spoken, gap_after, fact_notes asserted unchanged; written back with the file's own indent=1); `beats.md` re-made
+  (`make_beats.py`, 0 warnings, 7:01.7).
+- `photos.json`: R4 (stage 3's drawn explainers) added; R0b / R0c "where" and P04 / P05 "what" updated. **All 8 photos are now
+  used**: P04 (ch5 F), P05 (ch4 C), P08 (ch4 A). `LAYOUT.md`: ch4 / ch5 marked built, the photo table, R4.
+- `meta.json` not touched (its credits come from `assets/photos/*.json`, not from photos.json's "what").
+
+### What chapter 4 contains (`chapters/ch04.py`, column 4, travelled UP: 4A at y = 13,500 ... 4F at y = 0)
+- A (51-52): left, P08 (PHOTO: A PLANNER'S DUE DATES; a blue ring on its handwritten "Cable due" on "due"), BY LAW (on "law"),
+  CREDIT CARD ACT OF 2009, REGULATION Z, 12 CFR 1026.5(B)(2)(II). Right, FROM STATEMENT TO DUE DATE: a serpentine DELAY LINE of
+  21 day pads (3 rows of 7) from a STATEMENT test point (lit on "reach") to a DUE DATE LED; a blue bead runs it from "reach"
+  and every pad lights as it passes; a bracket and 21+ DAYS on "twenty-one"; the DUE DATE LED on "due". Line 52: PAID IN FULL
+  (an LED) on "all", $0 on "no interest", INTEREST ON PURCHASES / MOST CARDS · BY THE DUE DATE. 4A is laid out at L(51) − 0.6.
+- B (53-55): two 100-LED dot-matrix parts (20 x 5, column by column): OF EVERY 100 CARD ACCOUNTS: 50 light on "half", ≈ 50%,
+  REVOLVE / THE BALANCE ROLLS OVER on "carry"; OF EVERY 100 CARDHOLDERS (frame lit on "cardholders"): 15 light on "fifteen",
+  ≈ 15%, MINIMUM PAYMENT ONLY / GENERAL PURPOSE CARDS on "minimum"; an LED + HIGHEST SINCE AT LEAST 2015 on "highest" (the voice:
+  "nine years"); BLUE = A BALANCE CARRIED INTO THE NEXT MONTH; the CFPB source. Different bases (accounts vs general purpose
+  cardholders), so two separate matrices.
+- C (56-60, 20 s on one station): left (a dashed divider), P05 (PHOTO: THE NEW YORK FED), $1.29T on "one point two nine",
+  +$22B FROM Q2, CARD BALANCES · Q3 2026 on "third". Right, CARD RATE (APR) · ACCOUNTS ASSESSED INTEREST: 22.36% on
+  "twenty-two" (Q3 2026 · PRELIMINARY; FEDERAL RESERVE G.19 lit on "Federal"); a `RateTrace` 2021 ... Q3 2026 on one scale
+  (15-24 %): the Q3 2026 via lights and is ringed with the hero; 2021 16.45% (blue) on "sixteen"; the trace runs to 2022
+  (17.91%) on "Within", 2023 (22.15%) on "passed", the dashed 22% guide lights on "twenty-two", 2024 (22.89%), 2025 (22.32%)
+  and into Q3 2026 on "stayed"; every year under the axis. Both sources (NY Fed, G.19) as notes. The camera pushes ×1.0 ->
+  1.042 over the 20 s.
+- D (61-64): left, AN EXAMPLE · A BALANCE KEPT 12 MONTHS: a $5,000 gold bar slides into its dashed slot on "five"; a blue piece
+  of 22.36 % of its length grows on its end on "rate" (+ 22.36%); the formula $5,000 × 22.36% lights, = $1,118 on "eleven", A
+  YEAR IN INTEREST; gold runs from the piece to YOUR BANK on "pay" and drips every 0.28 s from "every" to the line's end; ≈ $3
+  on "three", A DAY on "day"; note AN EXAMPLE · $5,000 × THE Q3 2026 RATE · SIMPLE ARITHMETIC. Right, INTEREST CHARGED · 2024
+  DATA: the hook's grid (20 x 8, pad 60): ghost, gold on "reached", $160B on "hundred"; on "fifty-two" the first 105 dim
+  (2022: $105B lit) and the 55 more light blue, +52% INTEREST; +9.5% CARDHOLDERS on "ten"; note ... BOTH CHANGES 2022 TO 2024.
+- E (65-67): WHAT CARDHOLDERS PAID · 2024 DATA: left, the 160 interest pads (pad 58) gold, dimmed on "only" ($160B INTEREST),
+  a blue "+"; right, $31.3B CARD FEES on "thirty-one" and three STACKS of pads (5 a row, piled up, pad 84) fill gold: LATE
+  (17.0, lit blue on "Late", $17.0B on "seventeen"), ANNUAL ($8.7B on "eight"), OTHER ($5.6B 0.2 s after "eight point seven
+  billion": not spoken).
+- F (68-72): LATE FEES BY CREDIT SCORE · 2024 DATA: two 100 % bars (`StackBar`) SHARE OF ACCOUNTS over SHARE OF LATE FEES (LATE
+  FEES lit on "late", a light runs the fee bar on "evenly"); LOWEST SCORES · DEEP SUBPRIME on "lowest", their segment fills
+  blue on "hold", ≈ 14% on "fourteen"; a blue copper pour (`Ribbon`) widens down to 40 % of the late-fee bar, 40% on "forty";
+  BEST SCORES · SUPERPRIME + PRIME PLUS on "best", 59% (pale segment) on "fifty-nine", a pour narrows to 7.8 % (7.8% on
+  "eight"); the middle (ALL OTHER SCORES, no figure) fills on "Keep"; the arrow out UP on "who (benefits)". Last key
+  `E(72) − 0.15`. Then U4 (22.36% · Q3 2026 / $160B + $31.3B IN 2024), J5.
+
+### What chapter 5 contains (`chapters/ch05.py`, column 5, travelled DOWN: 5A at y = 0 ... 5F at y = 13,500)
+- A (73-75), laid out at `L(73) − 0.1` (the J5 hold sees the zone's top): left, REWARDS EARNED · 2024 DATA: $47.5B on
+  "forty-seven", 47.5 pads (the unit's grid, pad 62, 20 a row) fill gold (a ping on "loves"); LEDs CASH BACK / POINTS / MILES
+  on their words; ≈ 25% on "quarter" (OF INTEREST + FEES / WHAT CARDHOLDERS PAID). Right, INTEREST + FEES PAID · 2024 DATA:
+  191.3 pad slots (= 1A's 160 + 31.3) fill gold on "interest", $191.3B ($160B INTEREST + $31.3B FEES); on "quarter" the first
+  47.5 light blue (BLUE = REWARDS). CFPB source.
+- B (76-78): CAPITAL ONE · INTERCHANGE (SWIPE) FEES · 2024 (lit on "Capital"): STORES (ON EVERY CARD SALE) -> 13.9 big pads (7 a
+  row, pad 150) -> REWARDS (TO CARDHOLDERS), chips and traces. REWARDS pings on "where"; STORES lights on "swipe", gold runs in,
+  the pads fill, $13.9B (INTERCHANGE, BEFORE REWARDS); on "nine" the last 9.0 go HOLLOW and −$9.0B lands over REWARDS; gold runs
+  out on "nine", "taken" and "back out"; $4.9B KEPT · NET OF REWARDS on "income"; 65% OF ITS INTERCHANGE on "two". Notes: Note
+  18's own words ("presented net of customer reward expenses", consolidated) and the 10-K source + HOLLOW PADS = MONEY PAID OUT.
+- C (79-81): THE REWARDS LOOP (`LoopBus`, an ILLUSTRATION): five chips on a closed loop of three traces; a blue lap on "loop";
+  REWARDS on "Rewards"; arcs light with chevrons to MORE SPENDING ("more"), SWIPE FEES ("swipe"), BIGGER BALANCES · FOR SOME
+  ("bigger"), INTEREST + FEES ("interest") and back to REWARDS ("help"; a double ping on "richer"); gold money beads keep
+  running round from "fund"; EACH TURN FEEDS THE NEXT in the middle.
+- D (82-84): REWARDS REDEEMED BY CREDIT SCORE · 2024 DATA: four rows of pads (pad 66): SUPERPRIME 18.5 fills on "Superprime"
+  ($18.5B on "eighteen"), PRIME PLUS 16.6 and PRIME 5.0 in the pause after "dollars" ($16.6B, $5.0B: not spoken), BELOW PRIME
+  2.9 on "Below" ($2.9B on "three": the voice says "under three billion"); a ping at SUPERPRIME on "best"; on "two best" the top
+  two rows light blue and a bracket draws; 82% on "four" (TOP TWO GROUPS). Notes: CFPB FIGURE 103, the source.
+- E (85-87): left, AT THE CHECKOUT: PAYS CASH lights on "Cash", STORE on "stores", ONE PRICE (blue) on "one price", both
+  households wired up to the store (lit on "however", gold up on "pay"); gold runs from PAYS CASH to PAYS BY CARD under them from
+  "hands" to the end of line 87. Right, BOSTON FED · 2010 STUDY (on "Boston") / PER HOUSEHOLD, PER YEAR: two gold bars on one
+  zero line (dashed outlines from the arrival): PAYS CASH −$149 (down, on "forty-nine"), PAYS BY CARD +$1,133 (up, on "eleven";
+  560 px vs 74 px: one scale). The Boston Fed paper as the note.
+- F (88-90): P04 (PHOTO: THE FED'S ECCLES BUILDING; ping on "Federal"), FEDS WORKING PAPER 2023-007 / THE AUTHORS' VIEWS, NOT THE
+  FED'S (lit on "Federal"); $15B on "fifteen", A YEAR, MOVED BY REWARDS CARDS; 15 pads fill above the flow; POORER AREAS · LESS
+  EDUCATED (on "poorer") -> a thick trace with gold running from "move" (arrowhead) -> RICHER AREAS · MORE EDUCATED (on
+  "richer"); under it a dashed ghost arrow pointing the other way, ROBIN HOOD (lit on "critics"), struck in blue on "reverse";
+  the arrow out DOWN the bus on "Hood". Notes: the authors, FEDS 2023-007 · JAN 2023 (left), ONE PAD = $1 BILLION (right). Last
+  key `E(90) − 0.15`. Then U5 (PAID BY MANY / COLLECTED BY THE FEW), J6.
+
+### Checked (stage 3, final code)
+- `out/contact_ch04.jpg` (49 stills: a still per line + the turn U3 -> J4 -> 4A, the hits, the pushes, U4 -> J5) and
+  `out/contact_ch05.jpg` (48 stills: likewise to U5 -> J6); `out/strips_ch04.jpg` (the turn 3->4, A->B ... E->F, the turn
+  4->5) and `out/strips_ch05.jpg` (the turn 4->5, A->B ... E->F, the turn 5->6): every glide shows the bus and its pulse
+  between two zones, no empty frame; 4A is not in the J4 hold; the joins at J4 -> 4A, U4 -> J5 -> 5A and U5 -> J6 are clean.
+- `scratchpad/L025/tools/margin.py films/L025_credit_cards_business 171 257.2` and `... 258.5 338.1` find nothing closer than 5 %
+  to an edge in a hold and nothing readable under the 74 % line; `textsize.py ... 0.1 20`: ch4 93 texts, ch5 75 texts, none
+  under 20 px caps at 1080p; `rule4.py ... 51 72` finds nothing; `... 73 90` finds only U4's scene-owned title 'IV · INTEREST
+  AND FEES' ("interest and fees", line 75), a chapter title, left as it is.
+- 720p drafts with voice: `out/draft_ch04.mp4` (169.4-259.6 s: from the U3 etch through the J5 hold) and `out/draft_ch05.mp4`
+  (256.4-340.6 s: from the U4 etch through the J6 hold), and frames pulled at the hit words (+0.15 s):
+  `out/draft_ch04_frames.jpg` (39 hits), `out/draft_ch05_frames.jpg` (42 hits): every hit lands on its word.
+- Fixed after the passes: 4A's 21+ DAYS crowded the line-52 row (re-spaced) and its delay line ran past the right margin
+  (pitch 160); 4B's left LED part was 4.9 % from the edge (moved in); 4D's "2022: $105B" collided with the head (moved to the
+  $160B row, the unit line dropped there) and its notes sat on the labels (moved to the bottom line); 4D's example note was
+  19.7 px caps (shortened); 4E sat high with small stacks and OTHER landed as the camera left (bigger grid and stacks, OTHER
+  after "billion"); 5A's LED labels ran into each other (spaced by width); 5B left its lower band empty and 65% touched the
+  chip's sub (bigger pads, re-spaced); 5C's FOR SOME crowded the note (loop raised); 5E's right half was bare before the bars
+  grew (dashed outlines from the arrival; the card bar shortened under the sub-head); 5F's unit label crowded ROBIN HOOD (moved
+  to the bottom right); 5D's pad rows were declared 40 columns wide (the margin check saw them past the edge: now ceil(n)).
+
+### What stage 4 must know (from stage 3)
+- Same key pattern as chapters 1-5 (first key `L(first) + 0.45`, last `E(last) − 0.15`, glides of about 1.0 s, holds drift
+  zoom ×1.0 -> 1.035-1.042 and 5-35 px). J6 sits at y = 16,200 (bottom of col 6, like J4 / J2): its hold does not see 6A, so
+  6A may be laid out at `L(91) − 0.6` (check the turn's frames: `probe_ch.py 0 --times 339.2,339.7,340.1`).
+- Ch5 F ends on "That's why critics call rewards a reverse Robin Hood." with the arrow out DOWN and U5's PAID BY MANY /
+  COLLECTED BY THE FEW; ch6 A opens "Now, what does a card bank keep?" on Capital One's card business (2024, from its 2025
+  10-K): ch5 B already named Capital One (CAPITAL ONE · INTERCHANGE (SWIPE) FEES · 2024, consolidated, 13.9 / 9.0 hollow / 4.9):
+  ch6's figures are the CARD BUSINESS column (Table 8), not the consolidated Note 18: say so on screen (e.g. CARD BUSINESS ·
+  TABLE 8) so the two don't read as one account.
+- Ch6's $1,118 / −$878 example (lines 102-103) calls back 4D: 4D's $5,000 bar + 22.36 % blue piece + = $1,118 (the same
+  `F.EX_*` / `F.INT5K_S`); ch6 D-E can reuse that look (MoneyBar + a Block of `F.EX_INT_FRAC`) next to +$240.
+- Station types used so far (vary ch6): chip loops / chains (1C, 1F, 2A, 2E, 3F, 5B, 5E, 5F), typeset 10-K excerpts (1E, 2A),
+  photo + bar (1C, 2B), fee meters (2C), a silkscreen table (2D), pad grids (1A, 2F, 3B, 3C, 3E, 4D, 4E, 5A), a loupe (3B), $1
+  share bars (3C), footprints (3D), a price tag (2F), a hub fan-out (3A), a delay line (4A), LED matrices (4B), an etched rate
+  trace (4C), an example bar (4D), pad stacks (4E), 100 % bars + copper pours (4F), big pads with hollow (5B), a loop (5C), pad
+  rows by tier (5D), zero-line bars (5E), an area-to-area flow (5F). LAYOUT's ch6 plan (a pad waterfall, 12¢ vs 51¢, the four
+  habits as LEDs) is still unused territory: the waterfall in pads and the LED checklist are new.
+- `ctx.W` substrings met in stage 3: W(52, "no interest") (the plain "no" also hits it, but the longer piece is safer);
+  W(56, "one point"); W(64, "two") = "fifty-two" (use "just two"); W(67, "billion", nth=1) = "eight point seven billion";
+  W(80, "more") = "cards more." (nth 0; "More spending" is W(80, "More spending")); W(83, "Below") = "Below-prime"; W(84, "two
+  best"); W(85, "pay") = the last word "pay."; W(87, "card-using"); W(90, "Hood").
+- Sound (stage 4): the new items cue their own sounds: `DelayLine` ticks when the bead starts, `LedMatrix` ticks per fill,
+  `RateTrace` a pop per point, `StackBar` a pop per segment; `Ribbon` and `LoopBus` are silent (a soft whoosh on 4F's pours and a
+  hum on 5C's lap may suit); `Strike` (5F) a pencil; `LED`, `PartChip`, `Ping`, `PadGrid` as before. 4D's drip Wire is silent
+  (gold beads every 0.28 s: a soft tick per bead would be too busy; one cue on "every" is enough if wanted).
+- Render speed (720p drafts, 3 workers): ch4's 90.2 s (2,706 frames) in 228 s (4.0 frames/s a worker); ch5's 84.2 s (2,526
+  frames) in 208 s. Draft files: 135 MB (ch4), 128 MB (ch5); free disk after stage 3: about 8.5 GB.
+
+### Unsure (stage 3)
+- 4B shows the two CFPB shares on two separate 100-LED parts (accounts vs general purpose cardholders: different bases), as
+  the report gives them (≈ 50%, ≈ 15%); "REVOLVE" is the CFPB's word for carrying a balance.
+- 4C's chart shows every G.19 year 2021-2025 and Q3 2026 (preliminary) as given in the old spec; the voice says "about sixteen
+  and a half percent" over 16.45%. The scale starts at 15 % (stated by the axis only through the values; no y-axis labels
+  except the 22% guide): the rise 2021 -> 2023 is drawn on a truncated scale. Worth a look; a 0-25 % scale would flatten the
+  2023-2026 plateau into one line.
+- 4D's $5,000 × 22.36% = $1,118 is the old spec's simple arithmetic (no compounding), labelled SIMPLE ARITHMETIC; the drip is a
+  picture of "about three dollars a day", not a daily-interest calculation.
+- 4F shows the CFPB tiers exactly as the report gives them (deep subprime ≈ 14% / 40%; superprime + prime plus 59% / 7.8%) and
+  draws the remaining middle (all other scores: 27 % of accounts, 52.2 % of late fees) as unlabelled segments: their sizes are
+  arithmetic, not report figures, so no number is printed on them.
+- 5B shows Capital One's consolidated interchange (Note 18) before rewards ($13.9B = $4.9B net + $9.0B rewards, as the old spec
+  derives it); ch6 uses the card-business column. See stage 4 notes above.
+- 5C's loop is an illustration of the voice's argument (labelled AN ILLUSTRATION), not data.
+- 5E draws the Boston Fed's per-household figures on one scale (−$149 vs +$1,133) as the old spec gives them; the screen
+  does not claim the two balance or explain why they differ.
+- 5F names the paper "FEDS WORKING PAPER 2023-007" (the old spec: "Federal Reserve FEDS 2023-007"; FEDS = the Fed's Finance and
+  Economics Discussion Series) and "THE AUTHORS' VIEWS, NOT THE FED'S". The ROBIN HOOD ghost arrow (rich -> poor) struck in
+  blue is the picture of the voice's "reverse Robin Hood"; the words "reverse Robin Hood" are not typed (rule 5).
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Column, direction | State |
@@ -357,8 +520,8 @@ LAYOUT.md.
 | 1 I One tap | `chapters/ch01.py` | 1-20 | 0.40 | 61.25 | 60.8 s | 200 | col 1 (x 0), down | BUILT (stage 1) |
 | 2 II The swipe fee | `chapters/ch02.py` | 21-37 | 63.65 | 122.32 | 58.7 s | 196 | col 2 (x 5,200), up | BUILT (stage 2) |
 | 3 III The network's slice | `chapters/ch03.py` | 38-50 | 124.72 | 169.47 | 44.7 s | 133 | col 3 (x 10,400), down | BUILT (stage 2) |
-| 4 IV Interest and fees | `chapters/ch04.py` | 51-72 | 171.87 | 256.71 | 84.8 s | 281 | col 4 (x 15,600), up | placeholder (stage 3) |
-| 5 V Who pays for rewards | `chapters/ch05.py` | 73-90 | 259.11 | 337.60 | 78.5 s | 236 | col 5 (x 20,800), down | placeholder (stage 3) |
+| 4 IV Interest and fees | `chapters/ch04.py` | 51-72 | 171.87 | 256.71 | 84.8 s | 281 | col 4 (x 15,600), up | BUILT (stage 3) |
+| 5 V Who pays for rewards | `chapters/ch05.py` | 73-90 | 259.11 | 337.60 | 78.5 s | 236 | col 5 (x 20,800), down | BUILT (stage 3) |
 | 6 VI The bottom line | `chapters/ch06.py` | 91-107 | 340.00 | 402.88 | 62.9 s | 212 | col 6 (x 26,000), up | placeholder (stage 4) |
 | Finale | `chapters/finale.py` (placeholder in scene.py) | 108-109 | 406.08 | 411.82 | 5.7 s + 9.86 s tail (end 421.68) | 21 | U6, then the lift-off to the whole board | placeholder (stage 4) |
 
@@ -427,7 +590,8 @@ Written for L025: `pcb_tex`, `Circuit` (the board: mat, PCB texture, edge, holes
 part, zones, U chips, J headers; `base()` redraws the plain board), `BoardBand` (caption mask), `Veil`, `Etch`, `ChipMark`,
 `SectionLit`, `draw_pad` + `PadGrid` (the unit), `PartChip`, `Wire` (traces with blue message beads or gold money pads),
 `LED`, `PayCard`, `Slip`, `MoneyBar`, `Check`, `Ping`; stage 2: `FeeMeter`, `Footprint`, `Loupe`, `PriceTag`, `ShareBar`,
-`Shine`. Copied from L024 (via L023): `Strike`, `Rule`, `Arrow`, `Block`,
+`Shine`; stage 3: `DelayLine`, `LedMatrix`, `RateTrace`, `StackBar`, `Ribbon`, `LoopBus`. Copied from L024 (via L023): `Strike`,
+`Rule`, `Arrow`, `Block`,
 `Hatch`, `Shift`, `Bracket`, `Excerpt`, `Marker`, `LitTxt`, `Ring`. Worth copying when needed: L024 `Units`/`Seal`/`Gauge`/
 `Rail`/`Orbit` (ch5 C's loop bead), L023 `DateRail`, `Series` (ch4 C's rate line), L022 `Columns`.
 
@@ -478,7 +642,8 @@ frozen); `heroes.py` rewrote hero/typed of lines 21-109 to LAYOUT's plan.
       720p draft with its frames (21 Dec 2026).
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
       drafts with frames at the hit words; hero/typed of lines 21-50; R2 + R3; STATE.md updated (21 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5, probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p drafts; STATE.md updated.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts with frames at the hit words; hero/typed of lines 51-90; R4; STATE.md updated (21 Dec 2026).
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes, full 1080p render and review, `credits.md`,
       `meta.json` `thumb_t`, `tools/film_spec.py`.
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job.

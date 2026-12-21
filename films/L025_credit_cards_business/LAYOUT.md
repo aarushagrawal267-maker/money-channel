@@ -126,7 +126,9 @@ static text. Do not type what the voice says word for word (3+ words; years too)
   the 45.9 pads lit blue: $23.5B NET INCOME, 51¢ per $1 vs COSTCO 3¢ (P06; `F.SRC_COSTCO`); D 46-48 NO LOANS -> NO CREDIT
   LOSSES (an empty vault slot), the risk and the rewards sit with YOUR BANK; E 49 $18.3B CLIENT INCENTIVES (to banks and
   partners); F 50 the signal heads for YOUR BANK, ?, arrow out down.
-- **Ch 4 IV · INTEREST AND FEES (stage 3)** (22 lines on six stations): A 51-52 P08 (a planner with due dates), 21+ DAYS
+- **Ch 4 IV · INTEREST AND FEES (BUILT in stage 3: what it shows is in `chapters/ch04.py`'s docstring and STATE.md; the plan
+  as written; built: P05 in C, the rate as an etched trace, 4D's right half the hook's 160 grid, 4E's fees as three stacks,
+  4F two 100 % bars joined by copper pours)** (22 lines on six stations): A 51-52 P08 (a planner with due dates), 21+ DAYS
   (`F.SRC_CARD`), pay it all: $0 interest; B 53-55 ≈ 50% OF ACCOUNTS CARRY A BALANCE, ≈ 15% PAY ONLY THE MINIMUM, HIGHEST
   SINCE AT LEAST 2015 (2024 data, general purpose cards); C 56-60 P05 (NY Fed) $1.29T · Q3 2026 (+$22B from Q2:
   `F.QOQ_S`, on screen only), then P04 (the Fed) 22.36% · Q3 2026 PRELIMINARY · G.19 and the rate line 2021-2026 from
@@ -135,7 +137,9 @@ static text. Do not type what the voice says word for word (3+ words; years too)
   (callback): $105B (2022) -> $160B (2024) +52% vs CARDHOLDERS +9.5%; E 65-67 the 31.3 fee pads split 17.0 LATE / 8.7
   ANNUAL / 5.6 OTHER; F 68-72 late fees by credit score: LOWEST SCORES 14% of accounts -> 40% of late fees; BEST SCORES
   59% -> 7.8%; "who benefits": the arrow out up.
-- **Ch 5 V · WHO PAYS FOR REWARDS (stage 3)**: A 73-75 $47.5B REWARDS (47.5 pads) next to the 191.3 pads of interest +
+- **Ch 5 V · WHO PAYS FOR REWARDS (BUILT in stage 3: see `chapters/ch05.py`'s docstring and STATE.md; the plan as written;
+  built: B as STORES -> 13.9 pads -> REWARDS chips, E as a checkout diagram + zero-line bars, F with P04 and a struck ROBIN
+  HOOD ghost arrow)**: A 73-75 $47.5B REWARDS (47.5 pads) next to the 191.3 pads of interest +
   fees: ≈ 25%; B 76-78 Capital One (2024, consolidated): $13.9B of swipe fees, 9.0 pads go hollow and leave as REWARDS
   (65%), $4.9B kept; C 79-81 the loop (rewards -> more spending -> swipe fees -> bigger balances -> interest + fees ->
   richer rewards) as five chips on a ring with a bead that keeps turning; D 82-84 rewards redeemed by tier (pads):
@@ -166,12 +170,14 @@ of 57 %), `film.fade_out` 0.6. The placeholder in `scene.py` does the lift-off a
 | P01 | A hand taps a card on a handheld terminal (no brand legible) | rawpixel.com (photographer not named) · CC0 | ch1 C (used) |
 | P02 | A card terminal on a store counter | JeepersMedia · CC BY 2.0 | ch2 B (used) |
 | P03 | Visa's headquarters, San Francisco | sarahstierch · CC0 | ch1 E (used; not reused in ch3) |
-| P04 | The Federal Reserve's Eccles Building | Ken_Mayer · CC BY 2.0 | ch4 D (G.19) |
-| P05 | The cornerstone of the Federal Reserve Bank of New York | epicharmus · CC BY 2.0 | ch4 C ($1.29T) |
+| P04 | The Federal Reserve's Eccles Building | Ken_Mayer · CC BY 2.0 | ch5 F (used: the FEDS paper's $15B) |
+| P05 | The cornerstone of the Federal Reserve Bank of New York | epicharmus · CC BY 2.0 | ch4 C (used: $1.29T) |
 | P06 | A Costco warehouse sign | ccPixs.com · CC BY 2.0 | ch3 C (used: 3¢) |
 | P07 | A supermarket aisle with price signs | rutlo · CC BY 2.0 | ch2 D (used: the rate table) |
-| P08 | A planner page with bills' due dates | trenttsd · CC BY 2.0 | ch4 A (the due date) |
+| P08 | A planner page with bills' due dates | trenttsd · CC BY 2.0 | ch4 A (used: the due date) |
 
 Recreations (`photos.json` `recreations`): R0 (the board), R0b (the pads), R0c (generic cards, party chips, statement
 slips: illustrations), R1 (the Visa 10-K excerpt, ch1 E), R2 (the IRF excerpt, ch2 A), R3 (stage 2's drawn explainers:
-fee meters, the silkscreen rate table, the price tag, the loupe, $1 share bars, empty footprints).
+fee meters, the silkscreen rate table, the price tag, the loupe, $1 share bars, empty footprints), R4 (stage 3's: the delay
+line, LED matrices, the etched rate trace, the $5,000 bar, pad stacks, 100 % bars with copper pours, the rewards loop,
+zero-line bars, the poorer -> richer flow).

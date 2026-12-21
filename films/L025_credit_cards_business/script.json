@@ -389,161 +389,161 @@
      "id": 51,
      "text": "By law, your bill must reach you at least 21 days before it's due.",
      "spoken": "By law, your bill must reach you at least twenty-one days before it's due.",
-     "hero": "ch4 A: P08 (a planner with due dates); 21+ DAYS · CARD ACT / REG Z",
-     "typed": "21+ DAYS"
+     "hero": "ch4 A: P08 (a planner's due dates; ring on 'Cable due' on 'due'), BY LAW (CARD Act, Reg Z); a delay line of 21 day pads from STATEMENT lights from 'reach', 21+ DAYS lands on 'twenty-one', the DUE DATE LED on 'due'",
+     "typed": "PHOTO: A PLANNER'S DUE DATES · BY LAW · CREDIT CARD ACT OF 2009 · REGULATION Z, 12 CFR 1026.5(B)(2)(II) · FROM STATEMENT TO DUE DATE · STATEMENT · DUE DATE · 21+ DAYS"
     },
     {
      "id": 52,
      "text": "Pay it all by then, and on most cards you owe no interest on those purchases.",
      "spoken": "Pay it all by then, and on most cards you owe no interest on those purchases.",
-     "hero": "ch4 A: $0 INTEREST (paid in full)",
-     "typed": "$0"
+     "hero": "ch4 A: PAID IN FULL (an LED) on 'all'; $0 lands on 'no interest' (INTEREST ON PURCHASES · MOST CARDS · BY THE DUE DATE)",
+     "typed": "PAID IN FULL · $0 · INTEREST ON PURCHASES · MOST CARDS · BY THE DUE DATE"
     },
     {
      "id": 53,
      "text": "But about half of all card accounts carry a balance from month to month.",
      "spoken": "But about half of all card accounts carry a balance from month to month.",
-     "hero": "ch4 B: ≈ 50% OF ACCOUNTS CARRY A BALANCE · 2024 DATA",
-     "typed": "≈ 50%"
+     "hero": "ch4 B: OF EVERY 100 CARD ACCOUNTS: a 100-LED display, 50 light on 'half', ≈ 50% lands, REVOLVE on 'carry'",
+     "typed": "OF EVERY 100 CARD ACCOUNTS · ≈ 50% · REVOLVE · THE BALANCE ROLLS OVER · BLUE = A BALANCE CARRIED INTO THE NEXT MONTH · CFPB SOURCE (2024 DATA)"
     },
     {
      "id": 54,
      "text": "And about 15% of cardholders pay only the minimum.",
      "spoken": "And about fifteen percent of cardholders pay only the minimum.",
-     "hero": "ch4 B: ≈ 15% PAY ONLY THE MINIMUM",
-     "typed": "≈ 15%"
+     "hero": "ch4 B: OF EVERY 100 CARDHOLDERS: 15 LEDs light on 'fifteen', ≈ 15% lands, MINIMUM PAYMENT ONLY on 'minimum'",
+     "typed": "OF EVERY 100 CARDHOLDERS · ≈ 15% · MINIMUM PAYMENT ONLY · GENERAL PURPOSE CARDS"
     },
     {
      "id": 55,
      "text": "The highest share in at least nine years.",
      "spoken": "The highest share in at least nine years.",
-     "hero": "ch4 B: HIGHEST SINCE AT LEAST 2015 (on screen; the voice says 'nine years')",
-     "typed": "SINCE AT LEAST 2015",
+     "hero": "ch4 B: an LED and HIGHEST SINCE AT LEAST 2015 on 'highest' (the voice says 'nine years')",
+     "typed": "HIGHEST SINCE AT LEAST 2015",
      "gap_after": 0.55
     },
     {
      "id": 56,
      "text": "By the third quarter of 2026, Americans owed about $1.29 trillion on their cards.",
      "spoken": "By the third quarter of twenty twenty-six, Americans owed about one point two nine trillion dollars on their cards.",
-     "hero": "ch4 C: P05 (NY Fed); $1.29T · Q3 2026 (+$22B FROM Q2)",
-     "typed": "$1.29T · Q3 2026"
+     "hero": "ch4 C: P05 (the New York Fed's cornerstone); $1.29T on 'one point two nine', CARD BALANCES · Q3 2026 on 'third', +$22B FROM Q2",
+     "typed": "PHOTO: THE NEW YORK FED · $1.29T · +$22B · FROM Q2 · CARD BALANCES · Q3 2026 · NY FED SOURCE"
     },
     {
      "id": 57,
      "text": "And the price of carrying it is steep.",
      "spoken": "And the price of carrying it is steep.",
-     "hero": "ch4 C: the price of carrying it",
-     "typed": ""
+     "hero": "ch4 C: the light moves to the card rate etched as a trace (years 2021 ... Q3 2026 laid out dark)",
+     "typed": "CARD RATE (APR) · ACCOUNTS ASSESSED INTEREST"
     },
     {
      "id": 58,
      "text": "The Federal Reserve says cards charging interest averaged an APR of 22.36% that quarter.",
      "spoken": "The Federal Reserve says cards charging interest averaged an APR of twenty-two point three six percent that quarter.",
-     "hero": "ch4 C: P04 (the Fed); 22.36% · Q3 2026 PRELIMINARY · G.19",
-     "typed": "22.36%"
+     "hero": "ch4 C: 22.36% lands on 'twenty-two' (Q3 2026 · PRELIMINARY; FEDERAL RESERVE G.19 lit on 'Federal'); the Q3 2026 point lights and is ringed",
+     "typed": "22.36% · Q3 2026 · PRELIMINARY · FEDERAL RESERVE G.19 · G.19 SOURCE"
     },
     {
      "id": 59,
      "text": "Five years earlier, it was about 16 and a half percent.",
      "spoken": "Five years earlier, it was about sixteen and a half percent.",
-     "hero": "ch4 C: the rate line from 2021 (16.45%), every year on screen",
+     "hero": "ch4 C: the 2021 point lights, 16.45% on 'sixteen' (the voice: 'five years earlier')",
      "typed": "16.45% · 2021"
     },
     {
      "id": 60,
      "text": "Within two years it passed 22, and it has stayed there.",
      "spoken": "Within two years it passed twenty-two, and it has stayed there.",
-     "hero": "ch4 C: 2023-2026 above 22%",
-     "typed": "2023 · 22.15%",
+     "hero": "ch4 C: the trace runs to 2022 (17.91%) and 2023 (22.15%) on 'passed', the 22% guide lights on 'twenty-two', then 2024 (22.89%), 2025 (22.32%) and on to Q3 2026 on 'stayed'",
+     "typed": "17.91% · 22.15% · 22% · 22.89% · 22.32% · 2022 · 2023 · 2024 · 2025 · Q3 2026",
      "gap_after": 0.55
     },
     {
      "id": 61,
      "text": "Carry a $5,000 balance for a year at that rate, and you'd pay about $1,100 in interest.",
      "spoken": "Carry a five thousand dollar balance for a year at that rate, and you'd pay about eleven hundred dollars in interest.",
-     "hero": "ch4 D: AN EXAMPLE: $5,000 × 22.36% = $1,118 A YEAR",
-     "typed": "$5,000 × 22.36% = $1,118"
+     "hero": "ch4 D: AN EXAMPLE: a $5,000 gold bar on 'five', a 22.36 % piece grows on its end on 'rate', = $1,118 lands on 'eleven' (A YEAR IN INTEREST); gold runs to YOUR BANK on 'pay'",
+     "typed": "AN EXAMPLE · A BALANCE KEPT 12 MONTHS · $5,000 · + 22.36% · $5,000 × 22.36% = $1,118 · A YEAR IN INTEREST · YOUR BANK"
     },
     {
      "id": 62,
      "text": "That's roughly three dollars, every single day.",
      "spoken": "That's roughly three dollars, every single day.",
-     "hero": "ch4 D: ≈ $3 A DAY",
-     "typed": "≈ $3",
+     "hero": "ch4 D: gold beads drip to YOUR BANK all through the line, ≈ $3 lands on 'three', A DAY on 'day'",
+     "typed": "≈ $3 · A DAY · AN EXAMPLE · $5,000 × THE Q3 2026 RATE · SIMPLE ARITHMETIC",
      "gap_after": 0.55
     },
     {
      "id": 63,
      "text": "Across the country, that's how interest reached the $160 billion from the start.",
      "spoken": "Across the country, that's how interest reached the hundred and sixty billion from the start.",
-     "hero": "ch4 D: the 160 pads of 1A again (2024)",
-     "typed": "$160B · 2024"
+     "hero": "ch4 D: the hook's grid (20 x 8): the 160 pads fill gold on 'reached', $160B lands on 'hundred'",
+     "typed": "INTEREST CHARGED · 2024 DATA · $160B"
     },
     {
      "id": 64,
      "text": "That's up 52% in just two years, while the number of cardholders grew less than 10%.",
      "spoken": "That's up fifty-two percent in just two years, while the number of cardholders grew less than ten percent.",
-     "hero": "ch4 D: $105B (2022) -> $160B (2024): +52% vs CARDHOLDERS +9.5%",
-     "typed": "+52% · +9.5%",
+     "hero": "ch4 D: the first 105 pads dim (2022: $105B) and the 55 more light blue on 'fifty-two', +52% INTEREST lands; +9.5% CARDHOLDERS on 'ten'",
+     "typed": "2022: $105B · +52% · INTEREST · +9.5% · CARDHOLDERS · BOTH CHANGES 2022 TO 2024",
      "gap_after": 0.55
     },
     {
      "id": 65,
      "text": "Interest isn't the only charge.",
      "spoken": "Interest isn't the only charge.",
-     "hero": "ch4 E: the fee pads",
-     "typed": ""
+     "hero": "ch4 E: WHAT CARDHOLDERS PAID: the 160 interest pads (smaller) dim on 'only', a blue +",
+     "typed": "WHAT CARDHOLDERS PAID · 2024 DATA · $160B INTEREST · +"
     },
     {
      "id": 66,
      "text": "The CFPB also counted $31.3 billion in card fees.",
      "spoken": "The CFPB also counted thirty-one point three billion dollars in card fees.",
-     "hero": "ch4 E: the 31.3 fee pads of 1A (2024)",
-     "typed": "$31.3B"
+     "hero": "ch4 E: $31.3B lands on 'thirty-one', three stacks of pads fill gold; CARD FEES on 'fees'",
+     "typed": "$31.3B · CARD FEES · ONE PAD = $1 BILLION"
     },
     {
      "id": 67,
      "text": "Late fees were the biggest piece, at $17 billion. Annual fees came next, at $8.7 billion.",
      "spoken": "Late fees were the biggest piece, at seventeen billion dollars. Annual fees came next, at eight point seven billion.",
-     "hero": "ch4 E: 17.0 LATE / 8.7 ANNUAL / 5.6 OTHER",
-     "typed": "$17.0B · $8.7B · $5.6B",
+     "hero": "ch4 E: LATE stack lights blue on 'Late', $17.0B on 'seventeen'; ANNUAL $8.7B on 'eight'; OTHER $5.6B after 'billion'",
+     "typed": "LATE · $17.0B · ANNUAL · $8.7B · OTHER · $5.6B",
      "gap_after": 0.55
     },
     {
      "id": 68,
      "text": "And late fees don't land evenly.",
      "spoken": "And late fees don't land evenly.",
-     "hero": "ch4 F: late fees by credit score",
-     "typed": ""
+     "hero": "ch4 F: two 100 % bars laid out (SHARE OF ACCOUNTS over SHARE OF LATE FEES); LATE FEES lights, a light runs the fee bar on 'evenly'",
+     "typed": "LATE FEES BY CREDIT SCORE · 2024 DATA · SHARE OF · ACCOUNTS · LATE FEES"
     },
     {
      "id": 69,
      "text": "People with the lowest credit scores hold about 14% of card accounts.",
      "spoken": "People with the lowest credit scores hold about fourteen percent of card accounts.",
-     "hero": "ch4 F: LOWEST SCORES 14% of accounts",
-     "typed": "14%"
+     "hero": "ch4 F: LOWEST SCORES · DEEP SUBPRIME on 'lowest'; their 14 % of the accounts bar fills blue, ≈ 14% on 'fourteen'",
+     "typed": "≈ 14% · LOWEST SCORES · DEEP SUBPRIME"
     },
     {
      "id": 70,
      "text": "But they pay 40% of all late fees.",
      "spoken": "But they pay forty percent of all late fees.",
-     "hero": "ch4 F: 40% of late fees",
+     "hero": "ch4 F: a blue pour widens down from that segment to 40 % of the late-fee bar, 40% on 'forty'",
      "typed": "40%"
     },
     {
      "id": 71,
      "text": "People with the best scores hold 59% of accounts, and pay under 8%.",
      "spoken": "People with the best scores hold fifty-nine percent of accounts, and pay under eight percent.",
-     "hero": "ch4 F: BEST SCORES 59% -> 7.8%",
-     "typed": "59% · 7.8%",
+     "hero": "ch4 F: BEST SCORES · SUPERPRIME + PRIME PLUS on 'best', 59 % of accounts (59% on 'fifty-nine') narrows to 7.8 % of late fees (7.8% on 'eight')",
+     "typed": "59% · BEST SCORES · SUPERPRIME + PRIME PLUS · 7.8%",
      "gap_after": 0.55
     },
     {
      "id": 72,
      "text": "Keep that in mind, because the next part is about who benefits.",
      "spoken": "Keep that in mind, because the next part is about who benefits.",
-     "hero": "ch4 F: the arrow out up ('who benefits')",
-     "typed": "",
+     "hero": "ch4 F: the middle (ALL OTHER SCORES, no figure) fills on 'Keep'; the arrow out UP on 'benefits'",
+     "typed": "ALL OTHER SCORES",
      "gap_after": 2.4
     }
    ]
@@ -555,130 +555,130 @@
      "id": 73,
      "text": "Now, the part everyone loves.",
      "spoken": "Now, the part everyone loves.",
-     "hero": "ch5 A: rewards",
-     "typed": ""
+     "hero": "ch5 A: REWARDS EARNED and INTEREST + FEES PAID laid out as pad slots; a ping on 'loves'",
+     "typed": "REWARDS EARNED · 2024 DATA · INTEREST + FEES PAID · 2024 DATA"
     },
     {
      "id": 74,
      "text": "The same report counts $47.5 billion in rewards earned. Cash back, points and miles.",
      "spoken": "The same report counts forty-seven and a half billion dollars in rewards earned. Cash back, points and miles.",
-     "hero": "ch5 A: 47.5 pads · CASH BACK · POINTS · MILES",
-     "typed": "$47.5B"
+     "hero": "ch5 A: $47.5B on 'forty-seven', 47.5 pads fill gold; LEDs CASH BACK / POINTS / MILES light on their words",
+     "typed": "$47.5B · CASH BACK · POINTS · MILES · ONE PAD = $1 BILLION"
     },
     {
      "id": 75,
      "text": "Next to the interest and fees they paid, that's only about a quarter.",
      "spoken": "Next to the interest and fees they paid, that's only about a quarter.",
-     "hero": "ch5 A: 47.5 next to the 191.3 pads of interest + fees: ≈ 25%",
-     "typed": "≈ 25%",
+     "hero": "ch5 A: the 191.3 slots fill gold on 'interest' ($191.3B = $160B INTEREST + $31.3B FEES); the first 47.5 light blue on 'quarter', ≈ 25% lands",
+     "typed": "$191.3B · $160B INTEREST + $31.3B FEES · BLUE = REWARDS · ≈ 25% · OF INTEREST + FEES · WHAT CARDHOLDERS PAID",
      "gap_after": 0.55
     },
     {
      "id": 76,
      "text": "So where does the reward money come from? Largely, from swipe fees.",
      "spoken": "So where does the reward money come from? Largely, from swipe fees.",
-     "hero": "ch5 B: where the reward money comes from",
-     "typed": ""
+     "hero": "ch5 B: REWARDS pings on 'where'; on 'swipe' STORES lights, gold runs into 13.9 big pads, $13.9B lands",
+     "typed": "CAPITAL ONE · INTERCHANGE (SWIPE) FEES · 2024 · STORES · ON EVERY CARD SALE · $13.9B · INTERCHANGE, BEFORE REWARDS"
     },
     {
      "id": 77,
      "text": "At Capital One, rewards cost $9 billion in a year, taken straight out of its swipe fee income.",
      "spoken": "At Capital One, rewards cost nine billion dollars in a year, taken straight out of its swipe fee income.",
-     "hero": "ch5 B: Capital One 2024 (consolidated): $13.9B swipe fees, 9.0 pads go hollow and leave as REWARDS, $4.9B kept",
-     "typed": "$13.9B · −$9.0B · $4.9B"
+     "hero": "ch5 B: on 'nine' the last 9.0 pads go hollow and −$9.0B lands over REWARDS · TO CARDHOLDERS; gold runs out to it on 'taken'; $4.9B KEPT on 'income'",
+     "typed": "REWARDS · TO CARDHOLDERS · −$9.0B · $4.9B KEPT · NET OF REWARDS · NOTE 18 (ITS WORDS) · COF SOURCE"
     },
     {
      "id": 78,
      "text": "About two of every three dollars of swipe fees went back out as rewards.",
      "spoken": "About two of every three dollars of swipe fees went back out as rewards.",
-     "hero": "ch5 B: 65%",
-     "typed": "65%"
+     "hero": "ch5 B: 65% lands on 'two' (OF ITS INTERCHANGE); gold runs out again on 'back out'",
+     "typed": "65% · OF ITS INTERCHANGE"
     },
     {
      "id": 79,
      "text": "And it becomes a loop.",
      "spoken": "And it becomes a loop.",
-     "hero": "ch5 C: the loop",
-     "typed": ""
+     "hero": "ch5 C: THE REWARDS LOOP: five chips on a loop of three traces; a blue lap on 'loop'",
+     "typed": "THE REWARDS LOOP · AN ILLUSTRATION"
     },
     {
      "id": 80,
      "text": "Rewards make people use their cards more. More spending means more swipe fees, and for some, bigger balances.",
      "spoken": "Rewards make people use their cards more. More spending means more swipe fees, and for some, bigger balances.",
-     "hero": "ch5 C: the loop's steps as chips on a ring",
-     "typed": ""
+     "hero": "ch5 C: REWARDS lights; the loop lights arc by arc: MORE SPENDING ('more'), SWIPE FEES ('swipe'), BIGGER BALANCES · FOR SOME ('bigger')",
+     "typed": "REWARDS · MORE SPENDING · SWIPE FEES · BIGGER BALANCES · FOR SOME"
     },
     {
      "id": 81,
      "text": "The interest and fees on those balances help fund even richer rewards.",
      "spoken": "The interest and fees on those balances help fund even richer rewards.",
-     "hero": "ch5 C: the loop closes; a bead keeps turning",
-     "typed": "",
+     "hero": "ch5 C: INTEREST + FEES lights on 'interest', the arc closes back to REWARDS (ping on 'richer'); gold keeps running round from 'fund'",
+     "typed": "INTEREST + FEES · EACH TURN FEEDS THE NEXT",
      "gap_after": 0.55
     },
     {
      "id": 82,
      "text": "So who collects the rewards? Mostly people with the best credit.",
      "spoken": "So who collects the rewards? Mostly people with the best credit.",
-     "hero": "ch5 D: rewards by credit score",
-     "typed": ""
+     "hero": "ch5 D: REWARDS REDEEMED BY CREDIT SCORE: four rows of pad slots; a ping at SUPERPRIME on 'best'",
+     "typed": "REWARDS REDEEMED BY CREDIT SCORE · 2024 DATA · SUPERPRIME · PRIME PLUS · PRIME · BELOW PRIME"
     },
     {
      "id": 83,
      "text": "Superprime cardholders redeemed $18.5 billion. Below-prime cardholders, under $3 billion.",
      "spoken": "Superprime cardholders redeemed eighteen and a half billion dollars. Below-prime cardholders, under three billion.",
-     "hero": "ch5 D: redeemed: SUPERPRIME $18.5B · PRIME PLUS $16.6B · PRIME $5.0B · BELOW PRIME $2.9B",
-     "typed": "$18.5B · $16.6B · $5.0B · $2.9B"
+     "hero": "ch5 D: SUPERPRIME fills on 'Superprime', $18.5B on 'eighteen'; PRIME PLUS $16.6B and PRIME $5.0B in the pause; BELOW PRIME on 'Below', $2.9B on 'three'",
+     "typed": "$18.5B · $16.6B · $5.0B · $2.9B · ONE PAD = $1 BILLION · CFPB FIGURE 103"
     },
     {
      "id": 84,
      "text": "The two best credit groups took about four of every five reward dollars.",
      "spoken": "The two best credit groups took about four of every five reward dollars.",
-     "hero": "ch5 D: TOP TWO 82%",
-     "typed": "82%",
+     "hero": "ch5 D: the top two rows light blue and a bracket draws on 'two best'; 82% lands on 'four' (TOP TWO GROUPS)",
+     "typed": "82% · TOP TWO GROUPS",
      "gap_after": 0.55
     },
     {
      "id": 85,
      "text": "Cash users chip in too, because most stores charge one price however you pay.",
      "spoken": "Cash users chip in too, because most stores charge one price however you pay.",
-     "hero": "ch5 E: one price at the checkout",
-     "typed": ""
+     "hero": "ch5 E: AT THE CHECKOUT: PAYS CASH on 'Cash', STORE on 'stores', ONE PRICE on 'one price', both households wired up to the store, gold up on 'pay'",
+     "typed": "AT THE CHECKOUT · STORE · ONE PRICE · PAYS CASH · PAYS BY CARD"
     },
     {
      "id": 86,
      "text": "An older Boston Fed study estimated each household paying cash hands about $149 a year to card users.",
      "spoken": "An older Boston Fed study estimated each household paying cash hands about one hundred and forty-nine dollars a year to card users.",
-     "hero": "ch5 E: CASH HOUSEHOLD −$149 A YEAR (BOSTON FED, 2010 STUDY)",
-     "typed": "−$149"
+     "hero": "ch5 E: BOSTON FED · 2010 STUDY on 'Boston'; gold runs from the cash household to the card household on 'hands'; the cash bar drops below the zero line, −$149 on 'forty-nine'",
+     "typed": "BOSTON FED · 2010 STUDY · PER HOUSEHOLD, PER YEAR · PAYS CASH · −$149"
     },
     {
      "id": 87,
      "text": "Each card-using household gained about $1,133.",
      "spoken": "Each card-using household gained about eleven hundred and thirty-three dollars.",
-     "hero": "ch5 E: CARD HOUSEHOLD +$1,133",
-     "typed": "+$1,133"
+     "hero": "ch5 E: PAYS BY CARD lights on 'card-using', its bar rises on one scale, +$1,133 on 'eleven'",
+     "typed": "PAYS BY CARD · +$1,133"
     },
     {
      "id": 88,
      "text": "A study published by the Federal Reserve estimates rewards cards move about $15 billion a year.",
      "spoken": "A study published by the Federal Reserve estimates rewards cards move about fifteen billion dollars a year.",
-     "hero": "ch5 F: $15B A YEAR (FEDS 2023-007 · THE AUTHORS' VIEWS)",
-     "typed": "$15B A YEAR"
+     "hero": "ch5 F: P04 (the Fed's Eccles Building) pings on 'Federal' (FEDS WORKING PAPER 2023-007 · THE AUTHORS' VIEWS, NOT THE FED'S); gold runs the trace from 'move'; $15B on 'fifteen' with 15 pads (A YEAR)",
+     "typed": "PHOTO: THE FED'S ECCLES BUILDING · $15B · A YEAR · MOVED BY REWARDS CARDS · FEDS WORKING PAPER 2023-007 · THE AUTHORS' VIEWS, NOT THE FED'S"
     },
     {
      "id": 89,
      "text": "From poorer, less educated areas, to richer, more educated ones.",
      "spoken": "From poorer, less educated areas, to richer, more educated ones.",
-     "hero": "ch5 F: from poorer to richer areas",
-     "typed": ""
+     "hero": "ch5 F: POORER AREAS · LESS EDUCATED on 'poorer', RICHER AREAS · MORE EDUCATED on 'richer'",
+     "typed": "POORER AREAS · LESS EDUCATED · RICHER AREAS · MORE EDUCATED"
     },
     {
      "id": 90,
      "text": "That's why critics call rewards a reverse Robin Hood.",
      "spoken": "That's why critics call rewards a reverse Robin Hood.",
-     "hero": "ch5 F: reverse Robin Hood; the arrow out down",
-     "typed": "",
+     "hero": "ch5 F: ROBIN HOOD (a ghost arrow the other way) lights on 'critics' and is struck on 'reverse'; the arrow out DOWN on 'Hood'",
+     "typed": "ROBIN HOOD",
      "gap_after": 2.4
     }
    ]
