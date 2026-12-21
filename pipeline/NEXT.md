@@ -126,3 +126,8 @@
   loans (old 069, financing_traps), 18:30 LEGO (old 065, case_study), 22:30 side hustle tax (old 074, earn_more).
   Wed 30 Dec: 06:30 mortgage prepay (old 048, money_math), 18:30 Starbucks (old 060, business), 22:30 S&P top 10
   (old 072, markets).
+- 21 Dec 09:15 IST daily production run: nothing pending to upload; every video due so far is public, and every
+  scheduled one (through Mon 28 Dec 23:30) is processed and waiting. The 10 "MISSING" rows are the old copies the
+  owner deleted (each has a public new-film entry). The trigger's "don't start new films while >24 h is scheduled"
+  check was for the 16-19 Dec pause (stock ran out on 19 Dec and production resumed per the owner's order); production
+  continues one film at a time. In progress: L024 inflation stage 4 (Wed 30 Dec 23:30).
