@@ -392,3 +392,45 @@ SHORT_V = (0 - YOY_SEP26) * 100                                               # 
 assert round(EXACT_V, 1) == -3.6 and round(SHORT_V, 1) == -3.7
 assert round(P * -EXACT_V / 100, -1) == 360 and round(P * -SHORT_V / 100) == 370      # -$360 (the drawer) vs -$370
 IDX_STEP_S = f"{IDX0_S} TO {IDX1_S}  ·  ×{R4_S}"                              # "324.8 TO 336.9 · ×1.0374"
+
+# ==================================================================== film-only checks (stage 4, 21 Dec 2026)
+# Arithmetic on the verbatim figures above only (on-screen forms for chapter 6 and the finale). Every one asserted.
+
+# ---- ch6 A: the same $10,000 in three homes for the same year (buying power lost, in Sept 2025 prices; bills of $100)
+HOMES_LOST_V = (lost, P - sav_real, P - ex_real)                              # 360.3, 322.7, 22.9 dollars
+HOMES_LOST_BILLS = tuple(v / BILL for v in HOMES_LOST_V)                      # 3.60, 3.23, 0.23 bills go hollow
+assert [round(v, 2) for v in HOMES_LOST_BILLS] == [3.6, 3.23, 0.23]
+assert [h[2] for h in HOMES] == ["−" + D(round(v)) for v in HOMES_LOST_V]
+EX_RATE_S = f"{ex_rate * 100:.1f}%"                                           # "3.5%" (an example rate, not a quote)
+assert EX_RATE_S == "3.5%" == HOMES[2][1] and HOMES[1][1] == SAV_S and HOMES[0][1] == "0%"
+assert ex_rate * 100 < (r - 1) * 100                                          # 3.5% < 3.74%: even the example loses a little
+# ---- ch6 B: twenty years at the assumed 3% inflation: what the $10,000 buys, in today's prices (bills of $100)
+Y20_BILLS = (round(cash20 / BILL), int(round(ex20 / BILL, -1)))                    # 55 (≈ $5,500) and 110 (≈ $11,000) bills
+assert Y20_BILLS == (55, 110) and Y20 == ("≈ " + D(Y20_BILLS[0] * BILL), "≈ " + D(Y20_BILLS[1] * BILL))
+Y20_PATH = {"CASH": [v / BILL for v in path(0)], "EXAMPLE": [v / BILL for v in path(ex_rate)]}   # bills, year 0 .. 20
+assert len(Y20_PATH["CASH"]) == 21 and abs(Y20_PATH["CASH"][0] - 100) < 1e-9 and abs(Y20_PATH["CASH"][-1] * BILL - cash20) < 1e-6
+assert abs(Y20_PATH["EXAMPLE"][-1] * BILL - ex20) < 1e-6 and all(a_ < b_ for a_, b_ in zip(Y20_PATH["EXAMPLE"], Y20_PATH["EXAMPLE"][1:]))
+assert abs(P * (1 + ex_rate) ** 20 / (1 + INF_EX) ** 20 - ex20) < 1e-6 and abs(P / (1 + INF_EX) ** 20 - cash20) < 1e-6
+# ---- ch6 C: move 1, the emergency fund: the FDIC national average (as of Nov 16, 2026) is the only rate shown
+SRC_FDIC_AVG = "FDIC NATIONAL RATES, NOV 16, 2026"
+# ---- ch6 D: move 2, TIPS (no figures: how they work, per TreasuryDirect [TD-T])
+TIPS_TERMS = "5, 10 OR 30 YEARS"                                              # [TD-T] terms
+SRC_TIPS = "TREASURYDIRECT, TIPS"
+# ---- ch6 E: move 2, I bonds [TD-I]
+IBOND_V = (IBOND_RATE * 100, IBOND_FIXED * 100)                               # 5.51, 1.40
+IBOND_FIXED_SHARE = IBOND_FIXED / IBOND_RATE                                  # the fixed part's share of the bar (a picture)
+assert IBOND == ("5.51%", "1.40%", "$10,000") and 0.25 < IBOND_FIXED_SHARE < 0.26
+IBOND_ISSUED = "NOV 2026 – APR 2027"                                          # bonds issued Nov 1, 2026 - Apr 30, 2027
+IBOND_HOLD_S, IBOND_EARLY_S, IBOND_PENALTY_S = "12 MONTHS", "5 YEARS", "−3 MONTHS' INTEREST"   # [TD-I]
+SRC_IBOND = "TREASURYDIRECT, I BONDS · RATE FOR BONDS ISSUED NOV 1, 2026 – APR 30, 2027"
+# ---- ch6 F: move 4, a 3% raise in a year when prices rise 3.7% (the old spec's Sept 2026 pay and prices: [RE], [CPI26])
+RAISE_EX = (PCT(AHE_SEP26, 0, True), YOY_PLUS, PCT((1 + AHE_SEP26) / (1 + YOY_SEP26) - 1))     # "+3%", "+3.7%", "−0.7%"
+RAISE_V = (AHE_SEP26 * 100, YOY_SEP26 * 100, ((1 + AHE_SEP26) / (1 + YOY_SEP26) - 1) * 100)   # 3.0, 3.7, -0.675
+assert RAISE_EX == ("+3%", "+3.7%", "−0.7%") and RAISE_EX[2] == WAGE26[2] and round(RAISE_V[2], 1) == -0.7
+RAISE_MATH = "1.03 ÷ 1.037 − 1 ≈ −0.7%"
+assert abs(1.03 / 1.037 - 1 - RAISE_V[2] / 100) < 1e-12
+# ---- the finale: the drawer's year as a share of the whole coin (the hollow wedge) and its figure
+FINALE_SHARE = lost / P                                                       # 0.036: the share of buying power gone
+assert abs(FINALE_SHARE * 100 - float(LOST_PCT_S[:-1])) < 0.05 and LOST_S == "−$360"
+# ---- the hallmark struck after chapter 6 (stage 1's wording "MEASURE IT" made precise)
+PAYOFF[6] = ("VI · WHAT YOU CAN DO", "KEEP PACE", "MEASURE IT AGAINST PRICES")

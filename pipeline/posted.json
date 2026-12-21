@@ -2560,5 +2560,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L024_inflation",
+    "video_id": "27l_OaGg_RI",
+    "url": "https://youtu.be/27l_OaGg_RI",
+    "title": "Inflation Explained: Why Your Money Quietly Shrinks",
+    "uploaded_at": "2026-12-21T05:11:07Z",
+    "publish_at": "2026-12-30T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

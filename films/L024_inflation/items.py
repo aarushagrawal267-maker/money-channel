@@ -51,6 +51,12 @@ Written for L024 (stage 3):
     Gauge       a half dial whose needle swings on cue (price pressure cooling)
     Ring        a plain circle drawn on (a target's rings); dash=(on, off) for a dashed one
     icons       'drawer' (a cash drawer), 'mirror' (a rear-view mirror), 'clock' (draw_icon)
+Written for L024 (stage 4):
+    Rail        a time rail (a thin line with end ticks) whose verdigris bead runs from x0 to x1 between t0 and t1,
+                the passed part drawn verdigris (ch6 B's twenty years)
+    CoinWedge   the finale: a share of the WHOLE coin's face turns hollow (its copper drained to dark, a faint
+                verdigris fill, a dashed verdigris edge), sweeping open from 12 o'clock; screen-sized strokes
+    BossMark    the finale: a figure struck into the raised centre boss (MEDAL_INK on bright copper, a flash)
 Copied from films/L023_netflix_blockbuster/items.py (recoloured through the constants below): Strike, Rule, Arrow,
 Block, Hatch, Shift, Bracket, Words, Grow, Excerpt, NameCard, QuoteSlip, LoopArrow, Sticker, Marker, CurveArrow,
 Zigzag (paper slips: dark ink on cream paper, verdigris marks).
@@ -2599,3 +2605,107 @@ class Ring(Item):
             c.drawOval(R, p)
         else:
             c.drawArc(R, -90, 360 * u, False, p)
+
+
+# ====================================================================== stage 4 (chapter 6, the finale)
+
+class Rail(Item):
+    """A time rail: a thin MUTE line from x0 to x1 at y with end ticks; a verdigris bead runs from x0 (at t0) to x1 (at
+    t1), linear (time passing), the passed part drawn verdigris. Rail(x0, x1, y, t_in, t0, t1, bead=34, width=8)"""
+    z = 26
+
+    def __init__(self, x0, x1, y, t_in, t0, t1, bead=34, width=8, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.t0, self.t1, self.bead, self.wd = x0, x1, y, t0, t1, bead, width
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - 200, self.x1 + 200, self.y + 200)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x0, x1, y = self.x0, self.x1, self.y
+        c.drawLine(x0, y, x1, y, paint(MUTE, 0.7 * a, stroke=self.wd))
+        for x in (x0, x1):
+            c.drawLine(x, y - 30, x, y + 30, paint(MUTE, 0.8 * a, stroke=self.wd))
+        if t < self.t0:
+            c.drawCircle(x0, y, self.bead, paint(GHOST, a))
+            return
+        u = clamp((t - self.t0) / max(1e-3, self.t1 - self.t0))
+        xb = x0 + (x1 - x0) * u
+        c.drawLine(x0, y, xb, y, paint(ACCENT, a, stroke=self.wd * 1.6))
+        c.drawCircle(xb, y, self.bead * 1.25, paint(FIELD, a))
+        c.drawCircle(xb, y, self.bead, paint(ACCENT, a))
+
+
+class CoinWedge(Item):
+    """The finale: `share` of the WHOLE coin's face (between the centre boss and the rim's outer edge) turns hollow,
+    like a bill whose buying power is gone: the copper inside is drained toward dark, a faint verdigris fill and a dashed
+    verdigris edge; it sweeps open over `dur` from 12 o'clock, counter-clockwise (the end of the turn). Strokes are sized
+    in screen px (it is seen from far away). CoinWedge(share, t_in, dur=0.6, r0=R_BOSS + 60, r1=R_COIN)"""
+    z = 70
+
+    def __init__(self, share, t_in, dur=0.6, r0=None, r1=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.share, self.dur = share, dur
+        self.r0 = R_BOSS + 60 if r0 is None else r0
+        self.r1 = R_COIN if r1 is None else r1
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(-self.r1 - 400, -self.r1 - 400, self.r1 + 400, self.r1 + 400)
+
+    def cues(self):
+        return [("snip", self.t_in, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        sweep = 360.0 * self.share * u
+        k = max(res.screen_scale, 1e-4)
+        r0, r1 = self.r0, self.r1
+        path = skia.Path()
+        o1 = skia.Rect.MakeLTRB(-r1, -r1, r1, r1); o0 = skia.Rect.MakeLTRB(-r0, -r0, r0, r0)
+        path.arcTo(o1, -90.0, -sweep, True)                    # skia: 0 deg = 3 o'clock; -90 = 12 o'clock; negative = ccw
+        path.arcTo(o0, -90.0 - sweep, sweep, False)
+        path.close()
+        c.drawPath(path, paint((14, 12, 16), 0.62 * a))
+        c.drawPath(path, paint(ACCENT_FILL, 0.18 * a))
+        p = paint(ACCENT, a, stroke=max(3.0 / k, 40)); p.setStrokeJoin(skia.Paint.kRound_Join)
+        p.setPathEffect(skia.DashPathEffect.Make([9.0 / k, 6.0 / k], 0))
+        c.drawPath(path, p)
+
+
+class BossMark(Item):
+    """The finale: a figure struck into the raised centre boss (MEDAL_INK, or rgb, on the boss's bright copper): scale
+    1.08 -> 1 and a white flash over the boss at t_in (stamp sound). BossMark(text, t_in, size=2600, rgb=MEDAL_INK)"""
+    z = 72
+
+    def __init__(self, text, t_in, size=2600, rgb=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.text, self.size, self.rgb = text, size, MEDAL_INK if rgb is None else rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(-R_BOSS - 300, -R_BOSS - 300, R_BOSS + 300, R_BOSS + 300)
+
+    def check_rect(self, res):
+        w = text_width(res, self.text, self.size, "cond", 0.02)
+        return (-w / 2, -self.size * 0.36, w / 2, self.size * 0.36), "Txt BossMark " + self.text
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.6, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.08)
+        if a <= 0:
+            return
+        s = 1.08 - 0.08 * ease_out_cubic(ramp(t, self.t_in, 0.22))
+        c.save(); c.scale(s, s)
+        draw_text(c, res, self.text, 14, self.size * 0.36 + 22, self.size, "cond", (255, 224, 190), 0.35 * a, 0.02, "center")
+        draw_text(c, res, self.text, 0, self.size * 0.36, self.size, "cond", self.rgb, a, 0.02, "center")
+        c.restore()
+        fl = (1 - ramp(t, self.t_in, 0.5)) ** 2
+        if fl > 0:
+            p = paint((255, 246, 226), 0.55 * fl); p.setBlendMode(skia.BlendMode.kScreen)
+            c.drawCircle(0, 0, R_BOSS, p)

@@ -1,0 +1,822 @@
+{
+ "id": "L024_inflation",
+ "film": true,
+ "format": "long",
+ "title": "Inflation Explained: Why Your Money Quietly Shrinks",
+ "description": "Inflation explained simply: what the Consumer Price Index (CPI) measures, why US prices rose 3.7% in the year to September 2026, and why $10,000 in cash lost about $360 of buying power. Plus the 9.1% peak of 2022, what causes inflation, the Fed's 2% goal, who wins and who loses, and four things you can do.\n\nFigures as checked on 25 Nov 2026: CPI figures as published by 25 Nov 2026 (the latest 12-month figure is for Sept 2026, released Oct 14, 2026; the 10 Dec 2026 CPI release is not included); FDIC savings rate of 16 Nov 2026; Fed target range as of 25 Nov 2026 (3.75%-4%, held 28 Oct 2026; the Fed's 9 Dec 2026 decision is not included). There is no 12-month CPI figure for October 2026: October 2025 prices were not collected during the 2025 shutdown.\n\nAssumptions: the $10,000 drawer is an example on the CPI-U index (Sept 2025 324.800, Sept 2026 336.940). The 3.5% rate, the $2,000 mortgage payment and 3% inflation are illustrations, not quotes or forecasts; before tax. The I bond rate of 5.51% (bonds issued Nov 2026 - Apr 2027) covers the first six months (1.40% fixed for life). Nothing here is a product recommendation or a forecast. The coin, bills, tags, icons and charts marked as illustrations are drawings made for this video, not real currency, prices or data; the BLS notice and Fed statement are typeset recreations quoting only their real words.\n\nSources:\n- BLS, Consumer Price Index, Sept 2026 (Oct 14, 2026) and Oct 2026 (Nov 10, 2026): https://www.bls.gov/cpi/\n- BLS, CPI-U series CUUR0000SA0: https://data.bls.gov/timeseries/CUUR0000SA0\n- BLS, CPI, June 2022 (Jul 13, 2022): https://www.bls.gov/news.release/archives/cpi_07132022.htm\n- BLS, CPI Questions and Answers: https://www.bls.gov/cpi/questions-and-answers.htm\n- BLS, Relative importance of CPI components, Dec 2025: https://www.bls.gov/cpi/tables/relative-importance/2025.htm\n- BLS, Real Earnings (June 2022, Sept 2026): https://www.bls.gov/news.release/realer.htm\n- Minneapolis Fed, CPI 1913-: https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-\n- Federal Reserve, Statement on Longer-Run Goals (reaffirmed Jan 2026): https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals.pdf\n- FOMC statements (Mar 16, 2022 - Oct 28, 2026): https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n- St. Louis Fed, Why 2 Percent? (Jan 16, 2019): https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent\n- FDIC, National Rates (Nov 16, 2026): https://www.fdic.gov/national-rates-and-rate-caps\n- TreasuryDirect, I bonds: https://www.treasurydirect.gov/savings-bonds/i-bonds/\n- TreasuryDirect, TIPS: https://www.treasurydirect.gov/marketable-securities/tips/\n\nFor education only. Not financial advice. Investments can lose value; past results don't guarantee future ones.\n\n#inflation #personalfinance #economics #savings #moneymath",
+ "tags": [
+  "inflation explained",
+  "what is inflation",
+  "consumer price index",
+  "CPI",
+  "inflation 2026",
+  "purchasing power",
+  "why prices rise",
+  "federal reserve 2 percent",
+  "real return",
+  "I bonds",
+  "TIPS",
+  "savings and inflation",
+  "money math",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La inflación explicada: por qué tu dinero se encoge",
+   "summary": "Qué mide el IPC, por qué los precios en EE. UU. subieron un 3,7% en el año hasta septiembre de 2026 y por qué $10,000 en efectivo perdieron unos $360 de poder de compra. Causas, el objetivo del 2% de la Fed, quién gana y quién pierde, y qué puedes hacer."
+  },
+  "pt": {
+   "title": "Inflação explicada: por que seu dinheiro encolhe",
+   "summary": "O que o CPI mede, por que os preços nos EUA subiram 3,7% no ano até setembro de 2026 e por que $10,000 em dinheiro perderam cerca de $360 de poder de compra. Causas, a meta de 2% do Fed, quem ganha e quem perde, e o que você pode fazer."
+  },
+  "hi": {
+   "title": "महंगाई समझिए: आपका पैसा चुपचाप कैसे घटता है",
+   "summary": "CPI क्या मापता है, सितंबर 2026 तक के साल में अमेरिका में कीमतें 3.7% क्यों बढ़ीं, और नकद $10,000 की ख़रीदने की ताक़त लगभग $360 क्यों घट गई। महंगाई के कारण, Fed का 2% लक्ष्य, किसे फ़ायदा और किसे नुकसान, और आप क्या कर सकते हैं।"
+  },
+  "id": {
+   "title": "Inflasi Dijelaskan: Kenapa Uangmu Diam-diam Menyusut",
+   "summary": "Apa yang diukur CPI, kenapa harga di AS naik 3,7% dalam setahun hingga September 2026, dan kenapa uang tunai $10,000 kehilangan sekitar $360 daya beli. Penyebab, target 2% The Fed, siapa untung dan rugi, dan apa yang bisa kamu lakukan."
+  },
+  "de": {
+   "title": "Inflation erklärt: Warum dein Geld still schrumpft",
+   "summary": "Was der Verbraucherpreisindex misst, warum die US-Preise im Jahr bis September 2026 um 3,7 % stiegen und warum $10,000 in bar rund $360 Kaufkraft verloren. Ursachen, das 2-%-Ziel der Fed, Gewinner und Verlierer und was du tun kannst."
+  },
+  "fr": {
+   "title": "L'inflation expliquée : pourquoi votre argent fond",
+   "summary": "Ce que mesure l'indice des prix, pourquoi les prix américains ont augmenté de 3,7 % sur l'année jusqu'à septembre 2026 et pourquoi $10,000 en espèces ont perdu environ $360 de pouvoir d'achat. Causes, la cible de 2 % de la Fed, gagnants et perdants, et ce que vous pouvez faire."
+  }
+ },
+ "thumbnail": {
+  "big": "−$360",
+  "line": "$10K in a drawer",
+  "tag": "NOBODY TOOK IT",
+  "color": "green",
+  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py); this block is the old spec's text"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Ten thousand dollars in a drawer quietly lost about three hundred and sixty dollars in one year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nobody took a single bill.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On paper, it's still ten thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it buys only what about nine thousand six hundred and forty dollars bought a year earlier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From September twenty twenty-five to September twenty twenty-six, US prices rose three point seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's inflation. It never sends you a bill.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It just shrinks what every dollar can do.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And some people actually come out ahead when prices rise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Inflation is a rise in prices across the whole economy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not one thing getting pricier, but most things, over time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the US, the Bureau of Labor Statistics measures it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every month, it records the prices of about eighty thousand items, in more than two hundred categories.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent, groceries, gas, car insurance, doctor visits, phone bills.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Together they form a basket. Its price is the Consumer Price Index: the CPI.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The basket is weighted by what households actually spend.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Shelter, meaning rent and the rental value of owned homes, is the biggest piece: about thirty-six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Food is about fourteen percent. Energy, about six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In September twenty twenty-five, the index stood at three twenty-four point eight. A year later, three thirty-six point nine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the three point seven percent: the latest yearly figure when these numbers were checked, in late November twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For October twenty twenty-six, there is no yearly figure at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The twenty twenty-five government shutdown meant October twenty twenty-five prices were never collected.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three point seven percent sounds small. So is it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To find out, go back to nineteen thirteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Something that cost one dollar then cost about thirty-two dollars and fifty cents a hundred and twelve years later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's a little over three percent a year, on average, for more than a century.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Put the other way, a nineteen thirteen dollar now buys about three cents' worth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ninety-seven percent of its buying power, gone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twelve, the Federal Reserve made two percent a year its official goal.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From twenty fifteen to twenty twenty, yearly inflation mostly stayed around two percent or less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then it jumped. Four point seven percent in twenty twenty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And eight percent for twenty twenty-two as a whole.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The worst moment came in June twenty twenty-two: prices up nine point one percent from a year before.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The biggest yearly jump in more than forty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And pay didn't keep up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year to June twenty twenty-two, average hourly pay rose about five percent. Prices, about nine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So real pay, meaning pay after inflation, fell three point six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what pushed prices up so fast?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Economists usually point to three engines.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Demand. Supply shocks. And money and credit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, demand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When people, businesses and governments try to buy more than the economy can make, sellers raise prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Too much money chasing too few goods.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, supply shocks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When something essential, like oil, suddenly gets scarce or expensive, the cost ripples through everything.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In June twenty twenty-two, energy prices were up forty-two percent from a year before. Gasoline, sixty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it's happening again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year to September twenty twenty-six, energy rose about twenty percent, and gasoline thirty-four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But prices without food and energy rose just two point six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third, money and credit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When borrowing is cheap and money flows freely, spending can outrun what the economy produces.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Fed itself says that over the longer run, inflation is primarily determined by monetary policy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And inflation can feed itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If people expect higher prices, workers push for bigger raises.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Businesses raise prices to cover them, and the cycle keeps turning.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So who's supposed to stop it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That job falls to the Federal Reserve. Its goal: inflation of two percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Measured by a cousin of the CPI, the PCE price index.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It reaffirmed that goal in January twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why not zero? A Saint Louis Fed economist gives three reasons.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Price measures may run slightly high, so two percent measured may be closer to zero in reality.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Falling prices, called deflation, may do more harm.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a little inflation leaves room to cut interest rates in a recession.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not every economist agrees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Fed's main tool is interest rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To fight the surge, it raised its key rate from near zero to between five and a quarter and five and a half percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then it cut, to between three and a half and three and three-quarters percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In September twenty twenty-six, with inflation elevated again, it raised them a quarter point.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To between three and three-quarters and four percent. That's where they stood in late November.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Higher rates make borrowing more expensive.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "People and businesses spend less, and price pressure cools.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it works with a lag. The Fed is always steering by the rear-view mirror.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And even the target adds up. At two percent, prices double about every thirty-five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If it stayed at three point seven percent, about every nineteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But inflation doesn't hit everyone the same way.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start with the losers: cash savers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Money in a drawer, or in an account paying less than inflation, loses buying power every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In mid-November, the national average savings rate was just zero point three nine percent, according to the Federal Deposit Insurance Corporation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the winners: borrowers with fixed-rate loans.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say your fixed mortgage payment, principal and interest, is two thousand dollars a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If prices rise three percent a year, in ten years that payment feels like about fourteen hundred and ninety dollars in today's money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty years, about eleven hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the twist. Inflation quietly moves value from lenders to fixed-rate borrowers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The bank gets paid back in cheaper dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Especially when inflation turns out higher than expected, and as long as the borrower's income keeps rising.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Workers are in the middle. It depends on whether pay keeps up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year to September twenty twenty-six, average pay rose three percent. Prices rose three point seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Real pay fell zero point seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, roughly: cash savers and lenders tend to lose. Fixed-rate borrowers tend to win.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Workers win or lose, depending on their raises.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To know which side you're on, you need one formula.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your real return is one plus your rate, divided by one plus inflation, minus one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "As a shortcut: your rate minus inflation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's why the drawer lost about three hundred and sixty dollars, not three hundred and seventy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Prices rose three point seven four percent, and ten thousand divided by one point zero three seven four is about nine thousand six hundred and forty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now give that ten thousand dollars three homes for the same year, before tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In cash: down about three hundred and sixty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the average savings rate: down about three hundred and twenty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At three and a half percent, an example rate, not a quote: down only about twenty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over twenty years, at three percent inflation, the gap gets huge.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cash ends up worth about five thousand five hundred in today's money. At three and a half percent, about eleven thousand, before tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can you actually do? Four moves. None of them is a product pitch.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, your emergency fund. It needs to be safe and easy to reach.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it doesn't have to earn nothing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Some banks pay more than the national average, and rates change, so compare.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, inflation-protected bonds from the US Treasury.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With TIPS, the principal rises with the CPI, and interest is paid on the adjusted amount.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Held to maturity, you never get back less than the original principal.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "I bonds work differently: the rate has an inflation part that resets every six months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bought from November twenty twenty-six to April twenty twenty-seven, they start at five point five one percent, including a one point four percent fixed part.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The trade-offs: up to ten thousand dollars a year, electronically. No cashing out for twelve months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And before five years, you lose the last three months of interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "These are built to keep pace with inflation, not to make you rich.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third, money you won't need for many years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over long periods, a diversified mix of investments has historically had a better chance of beating inflation than cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it can fall sharply, sometimes for years, and past results don't guarantee future ones.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fourth, check your raise against inflation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A three percent raise in a year when prices rise three point seven percent is a small pay cut in disguise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Inflation never takes your money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It takes what your money can do.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/grocery_aisle_prices.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/gas_station_price_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/federal_reserve_eccles_building.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/house_keys_on_money.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/construction_worker_welding.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/piggy_bank_coins.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/us_treasury_building.jpg"
+   }
+  }
+ ]
+}

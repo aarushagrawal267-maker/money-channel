@@ -131,3 +131,9 @@
   owner deleted (each has a public new-film entry). The trigger's "don't start new films while >24 h is scheduled"
   check was for the 16-19 Dec pause (stock ran out on 19 Dec and production resumed per the owner's order); production
   continues one film at a time. In progress: L024 inflation stage 4 (Wed 30 Dec 23:30).
+- L024 inflation (old L006; look "the penny", a giant polished copper coin with a spiral groove, verdigris accent, one
+  bill = $100 with hollow bills) uploaded https://youtu.be/27l_OaGg_RI, 8:13, airs Wed 30 Dec 23:30 IST. Built in 4
+  stages (21 Dec). Dating: screen and description say "as of 25 Nov 2026" (Fed 9 Dec decision and 10 Dec CPI not
+  included). Note: `tools/film_build.sh final` would drop its coin cues and score; rebuild steps are in its STATE.md.
+  Next: 114 payday loans (old 069, Tue 29 Dec 06:30; agent started 21 Dec), then LEGO (Tue 18:30), side hustle tax
+  (Tue 22:30), mortgage prepay / Starbucks / S&P top 10 (Wed 30 Dec), next long for Fri 1 Jan 23:30.

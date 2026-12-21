@@ -69,7 +69,7 @@
   },
   {
    "id": "P06",
-   "what": "A piggy bank and coins (an emergency fund)",
+   "what": "A piggy bank and coins (an illustrative photo for an emergency fund; ch6 C)",
    "kind": "photo",
    "file": "P06_piggy_bank_coins.jpg",
    "asset": "piggy_bank_coins",
@@ -81,7 +81,7 @@
   },
   {
    "id": "P07",
-   "what": "The US Treasury Building, Washington DC",
+   "what": "The US Treasury Building, Washington DC (ch6 D, TIPS)",
    "kind": "photo",
    "file": "P07_us_treasury_building.jpg",
    "asset": "us_treasury_building",
@@ -89,42 +89,6 @@
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/72752141@N00/6785076032",
-   "license_ok": true
-  },
-  {
-   "id": "P08",
-   "what": "US $100 bills (cash)",
-   "kind": "photo",
-   "file": "P08_dollar_bills_100s.jpg",
-   "asset": "dollar_bills_100s",
-   "credit": "Ervins Strauhmanis",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/76523360@N03/9544834557",
-   "license_ok": true
-  },
-  {
-   "id": "P09",
-   "what": "A shopping basket of groceries in a supermarket aisle",
-   "kind": "photo",
-   "file": "P09_grocery_basket_in_aisle.jpg",
-   "asset": "grocery_basket_in_aisle",
-   "credit": "qmnonic",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/58575431@N00/218410335",
-   "license_ok": true
-  },
-  {
-   "id": "P10",
-   "what": "An apartment building (shelter: rent)",
-   "kind": "photo",
-   "file": "P10_apartment_building_brick.jpg",
-   "asset": "apartment_building_brick",
-   "credit": "Jason Pratt",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/84108876@N00/721626479",
    "license_ok": true
   }
  ],
@@ -134,6 +98,7 @@
   "R0c DRAWINGS: the envelope, the paper price tags (grey rows, no prices: labelled AN ILLUSTRATION · NO REAL PRICES; ch2's PAY / PRICES / REAL PAY tags carry only BLS's published changes), the line icons (home, basket, fuel pump, car, medical cross, phone, person, shop, columned building, crate, truck, oil drop, chart), the copper medallions of ch2-3 (THE GOAL 2%, the three engines, the loop) and the copper cents of ch2 B are generic drawings, no brand, no real coin design. Ch3 B, E and F are labelled AN ILLUSTRATION. Stage 3 (ch4-5): the target (rings), the gauge, the beam balance, the cash-drawer, clock and rear-view-mirror icons, the verdict seals (LOSE, WIN, IT DEPENDS) and the sunk plates are generic drawings; ch4 E and ch5 C are labelled AN ILLUSTRATION, ch5 B AN EXAMPLE (its 20 bills are the $2,000 payment at ONE BILL = $100).",
   "R1 BLS NOTICE (ch1 F): a typeset excerpt (items.Excerpt, labelled TYPESET EXCERPT) of the BLS notice '12-month changes for October 2026' (Nov 10, 2026); it sets only the notice's real words as quoted by the old spec: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations.' Grey rows stand for the rest of the page.",
   "R2 FOMC STATEMENT (ch3 E): a typeset excerpt (items.Excerpt, labelled TYPESET EXCERPT) of the FOMC's Statement on Longer-Run Goals and Monetary Policy Strategy (adopted effective Jan 24, 2012; reaffirmed effective Jan 27, 2026); it sets only the statement's real words as quoted by the old spec: 'The inflation rate over the longer run is primarily determined by monetary policy.' No grey rows are needed; nothing else of the page is shown.",
-  "R3 FOMC STATEMENT, SEPT 16, 2026 (ch4 D): a typeset slip (items.QuoteSlip, labelled TYPESET EXCERPT) quoting only the statement's words as the old spec records them: 'Inflation remains elevated.' No other text of the statement is shown."
+  "R3 FOMC STATEMENT, SEPT 16, 2026 (ch4 D): a typeset slip (items.QuoteSlip, labelled TYPESET EXCERPT) quoting only the statement's words as the old spec records them: 'Inflation remains elevated.' No other text of the statement is shown.",
+  "R4 CH6 AND THE FINALE (drawn in code): the three drawers of 100 bills (ONE BILL = $100: the $10,000 in cash, at the FDIC's average savings rate and at an example 3.5% rate; the hollow bills are the buying power lost, computed from the CPI-U), the two twenty-year piles (an example at an assumed 3% inflation, labelled AN EXAMPLE, NOT A FORECAST) with their year rails, the four numbered copper discs, the generic bank icons with '?%' tags (labelled THE BANKS: AN ILLUSTRATION; no real bank or rate), the TIPS columns (labelled AN ILLUSTRATION · NO REAL AMOUNTS), the I bond rate bar (its fixed part drawn to its share of 5.51%), the long-term line of mixed investments (labelled AN ILLUSTRATION · NOT REAL DATA · NOT A FORECAST), the paper tags RAISE / PRICES / REAL PAY (an example), the seals KEEPS PACE and NO GUARANTEE, and in the finale the ring round the whole coin, the hollow wedge (3.6 % of the face: the drawer's year) and −$360 struck into the centre boss."
  ]
 }

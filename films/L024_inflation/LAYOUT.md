@@ -77,7 +77,7 @@ constants and asserts, copied verbatim, plus film-only checks). Coordinates belo
 | 3 | 15 · 16-21 · 22 | bottom-left, up the left side | 38-55 | III · WHAT CAUSES IT · 2022–2026 | DEMAND · SUPPLY · CREDIT / + EXPECTATIONS |
 | 4 | 23 · 24-29 · 30 | top again (one turn in), r ≈ 14,000-12,200 | 56-74 | IV · THE FED'S BRAKE · 2012–2026 | GOAL 2% / RATES 3¾–4% · NOV 25, 2026 |
 | 5 | 31 · 32-37 · 38 | right side down, bottom, r ≈ 12,000-9,800 | 75-94 | V · WHO WINS, WHO LOSES · SEPT–NOV 2026 | REAL RETURN / ≈ RATE − INFLATION |
-| 6 | 39 · 40-45 · 46 | the inner turn, top -> right -> bottom-left, r ≈ 9,400-6,500 | 95-117 | VI · WHAT YOU CAN DO · FOUR MOVES | KEEP PACE / MEASURE IT (stage 4 may reword) |
+| 6 | 39 · 40-45 · 46 | the inner turn, top -> right -> bottom-left, r ≈ 9,400-6,500 | 95-117 | VI · WHAT YOU CAN DO · FOUR MOVES | KEEP PACE / MEASURE IT AGAINST PRICES (stage 4) |
 | Finale | the centre boss, then the whole coin | | 118-119 | | |
 
 ## The camera path and the turns
@@ -144,25 +144,32 @@ or as static text. Do not type what the voice says word for word (3+ words; year
   tags from the Sept 2025 level (ch2 F's callback); E 88-89 the scoreboard (three rows: LOSE / WIN / IT DEPENDS); F 90-94 the
   formula lit term by term, ≈ RATE − INFLATION, chapter I's drawer: −$360 vs −$370 struck, PRICES +3.74%, $10,000 ÷ 1.0374
   ≈ $9,640, arrow out.
-- **Ch 6 VI · WHAT YOU CAN DO** (95-117). A 95-98: three drawers of 100 bills each, side by side (`F.HOMES`): CASH −$360 (3.6
-  hollow), AVERAGE SAVINGS 0.39% −$323 (3.2), AN EXAMPLE RATE 3.5% −$23 (0.2); before tax; `F.WATERFALL` may show without
-  words. B 99-100: 20 years at an ASSUMED 3%: cash ≈ $5,500 vs 3.5% ≈ $11,000 (`F.Y20`; NOT A FORECAST). C 101-104: FOUR
-  MOVES (1-4 list) and 1 · the emergency fund (P06 piggy bank): SAFE · EASY TO REACH · EARNING SOMETHING; COMPARE. D 105-107:
-  2 · TIPS (P07 the Treasury): PRINCIPAL RISES WITH THE CPI · AT MATURITY, NEVER LESS THAN YOU PUT IN. E 108-112: I BONDS
-  5.51% incl. 1.40% FIXED (`F.IBOND`), BOUGHT NOV 2026 – APR 2027, $10,000 A YEAR, 12 MONTHS, −3 MONTHS' INTEREST BEFORE 5
-  YEARS. F 113-117: 3 · LONG-TERM MONEY (CAN FALL, SOMETIMES FOR YEARS) and 4 · YOUR RAISE: +3% vs +3.7% = A SMALL PAY CUT.
-  Chapter 6's last key at `E(117) − 0.15`; its hallmark is struck at `ctx.t_final` (= E(117) + 0.1) as the finale lifts off.
+- **Ch 6 VI · WHAT YOU CAN DO (built in stage 4, see `chapters/ch06.py`)**: A 95-98 three drawers of 100 bills (CASH · 0%,
+  AVERAGE SAVINGS · 0.39%, EXAMPLE RATE · 3.5%), laid out dim, lit on "three homes", each column on its line: 3.6 / 3.23 / 0.23
+  bills hollow, −$360 / −$323 / −$23 (the last ringed on "only"), PRICES +3.74% as the yardstick; B 99-100 TWENTY YEARS (an
+  example, not a forecast; ASSUMED: 3% INFLATION): two piles of 100 bills with year rails: the cash pile's bills go hollow
+  year by year to ≈ $5,500, the 3.5% pile grows to 110 bills, ≈ $11,000; C 101-104 THE FOUR MOVES (four copper discs struck
+  on "Four"), EDUCATION, NOT ADVICE, then move 1 (the lower half under a veil until "First"): P06, SAFE / QUICK ACCESS /
+  EARNS SOMETHING, the FDIC's US AVERAGE 0.39% vs three generic banks with ?% tags (an illustration), COMPARE RATES; D 105-107
+  move 2 · TIPS: P07, three columns (AT THE START, IF PRICES RISE + CPI with interest coins, IF PRICES FALL) and the floor
+  AT MATURITY: THE GREATER OF THE TWO (an illustration); E 108-112 move 2 · I BONDS: a close-up on the rate (one bar:
+  1.40% FIXED + the INFLATION PART; 5.51%, NOV 2026 – APR 2027), the pull-back to TRADE-OFFS ($10,000 · 12 MONTHS ·
+  −3 MONTHS), a seal KEEPS PACE; F 113-117 move 3 · LONG-TERM MONEY (an illustrative line vs KEEPING PACE WITH PRICES, DROPS
+  CAN LAST YEARS, NO GUARANTEE) and move 4 · YOUR RAISE VS PRICES (paper tags: RAISE +3%, PRICES +3.7%, REAL PAY −0.7%, the
+  right half under a veil until "Fourth"); the arrow out on "disguise". Last key `E(117) − 0.15`.
 
-## The finale and the end screen
+## The finale and the end screen (built in stage 4, see `chapters/finale.py`)
 
-Line 117's `gap_after` is **3.2 s**: the pull-back. From `E(117)` the camera lifts off the groove (from ch6's hallmark at zoom
-0.62) to the WHOLE COIN at `ctx.Z_END` 0.0345 with its centre at 30 % across / 42 % down (it spans 9-51 % across, 4-80 %
-down), reached by `L(118) − 0.45`. The end screen is the last 16 s, from `L(118) − 0.4` (`meta.json` `end_screen`):
-**from then on nothing may enter the right 40 % of the frame** (plain navy velvet: YouTube's end-screen elements go
-there); lines 118-119 ("Inflation never takes your money. It takes what your money can do.") are spoken over the whole
-coin, then the tail, a slow push-in about the coin's centre (its right edge stays left of 56 %). The placeholder
-(`scene._placeholder_finale`) does exactly this; stage 4's `chapters/finale.py` may re-set the six hallmark lines or the
-centre boss (e.g. "$1 · 1913 -> ≈ 3¢ · 2025" or "−$360") but must keep the right 40 % plain from `L(118) − 0.4`.
+Line 117's `gap_after` is **3.2 s**. From `E(117)` the camera follows the groove onto hallmark plate VI, struck at
+`E(117) + 0.30` (KEEP PACE / MEASURE IT AGAINST PRICES; `finale.py` moves the strike from `ctx.t_final` so it falls as in
+every turn), holds it `E + 0.55 .. E + 0.85` (zoom 0.62-0.63), then lifts off in ONE zoom about a fixed point (log zoom,
+smoothstep, 16 keys) to the WHOLE COIN at `ctx.Z_END` 0.0345, its centre at 30 % across / 42 % down (it spans 9-51 % across,
+4-80 % down), reached at `L(118) − 0.45`. The end screen is the last 16 s, from `L(118) − 0.4` (`meta.json` `end_screen`):
+**from then on nothing enters the right 40 % of the frame** (plain navy velvet: YouTube's end-screen elements go there).
+Line 118: a dashed verdigris ring draws round the whole coin on "never" (it is all still there); line 119: on "takes" a
+wedge of the coin's face (3.6 %: the drawer's year, `F.FINALE_SHARE`) turns hollow like the bills; just after "do" −$360 is
+struck into the centre boss (`items.BossMark`, the film's one boom). Then a slow 1.5 % push-in about the coin's centre to
+the last frame (its right edge stays left of 56 %; the ring left of 60 %), `film.fade_out` 0.6.
 
 ## Photos (`photos.json`; all CC BY 2.0, graded natural; credits go in the description automatically)
 
@@ -173,11 +180,11 @@ centre boss (e.g. "$1 · 1913 -> ≈ 3¢ · 2025" or "−$360") but must keep th
 | P03 | The Federal Reserve's Eccles Building | pedrik | ch4 A (used) |
 | P04 | House keys on dollar bills | Images_of_Money | ch5 B (used) |
 | P05 | A construction worker (unnamed; label as an illustrative photo) | runneralan2004 | ch5 D (used; AN ILLUSTRATIVE PHOTO) |
-| P06 | A piggy bank and coins | Images_of_Money | ch6 C |
-| P07 | The US Treasury Building | Supermac1961 | ch6 D |
-| P08 | US $100 bills (a photo) | Ervins Strauhmanis | optional (thumbnail / ch5 A) |
-| P09 | A shopping basket of groceries in an aisle | qmnonic | optional (ch3 B demand) |
-| P10 | An apartment building (shelter) | Jason Pratt | optional (ch1 E / ch5 B) |
+| P06 | A piggy bank and coins | Images_of_Money | ch6 C (used; PHOTO: A PIGGY BANK) |
+| P07 | The US Treasury Building | Supermac1961 | ch6 D (used) |
+| P08 | US $100 bills (a photo) | Ervins Strauhmanis | not used (removed from photos.json in stage 4) |
+| P09 | A shopping basket of groceries in an aisle | qmnonic | not used (removed from photos.json in stage 4) |
+| P10 | An apartment building (shelter) | Jason Pratt | not used (removed from photos.json in stage 4) |
 
 Photos a chapter does not use drop out of the credits. Recreations: R0 (the coin and the world), R0b (bills), R0c
-(envelope, price tags, icons, medallions, cents), R1 (the BLS notice excerpt), R2 (ch3 E's FOMC statement excerpt), R3 (ch4 D's FOMC Sept 16, 2026 slip).
+(envelope, price tags, icons, medallions, cents), R1 (the BLS notice excerpt), R2 (ch3 E's FOMC statement excerpt), R3 (ch4 D's FOMC Sept 16, 2026 slip), R4 (ch6's drawings and the finale).

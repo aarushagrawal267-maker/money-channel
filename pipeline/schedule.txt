@@ -44,3 +44,4 @@ L023_netflix_blockbuster    2026-12-28T23:30:00+05:30
 111_car_depreciation        2026-12-28T06:30:00+05:30
 112_mcdonalds_rent          2026-12-28T18:30:00+05:30
 113_stock_splits            2026-12-28T22:30:00+05:30
+L024_inflation              2026-12-30T23:30:00+05:30

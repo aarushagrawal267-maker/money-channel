@@ -96,7 +96,7 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "L024_inflation"
   },
   {
@@ -760,7 +760,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "114_payday_loans"
   },
   {
    "old_id": "065_lego_comeback",

@@ -65,14 +65,18 @@ def build(film, doc, ctx):
     add(Txt("ALL 100 STILL THERE", gx + gw, gy + gh + 170, 104, t_single + 0.05, align="right", track=0.06))
     add(PenMark("ellipse", hx + 40, hy, 700, 200, t_in=W(1, "quietly") + 0.05, dur=0.45, width=12, seed=3, rgb=ACCENT))
     # camera: nearly still at frame 0 (the hook reads at once); the light walks question -> bills -> the hollow ones
-    z0 = frame(0.0, ax - 10, ay + 10, SW, SH, rot=-0.15, strength=0.14, radius=3300)
-    frame(W(1, "quietly") - 0.2, ax + 5, ay + 10, SW, SH, zoom=z0 * 1.012, rot=-0.05, strength=0.16, radius=3000,
+    # frame 0 (stage 4): a tighter hold on the whole hook (the thumbnail's frame, meta.json thumb_t), then a slow pull-back
+    # to the station's framing over lines 1-2 (the hook's content box: question left, drawer right, notes bottom left)
+    zt = 0.985
+    frame(0.0, ax - 8, ay - 10, 3470, 1490, zoom=zt, rot=-0.1, strength=0.14, radius=3300)
+    frame(0.55, ax - 8, ay - 10, 3470, 1490, zoom=zt * 0.999, rot=-0.1, strength=0.14, radius=3300)
+    frame(W(1, "quietly") - 0.2, ax - 2, ay + 4, SW, SH, zoom=0.97, rot=-0.05, strength=0.16, radius=3000,
           light=(gx + gw * 0.6, gy + gh * 0.6))
-    frame(W(1, "year") + 0.1, ax + 15, ay + 5, SW, SH, zoom=z0 * 1.025, rot=0.05, strength=0.18, radius=2800,
+    frame(W(1, "year") + 0.1, ax + 10, ay + 5, SW, SH, zoom=0.955, rot=0.05, strength=0.18, radius=2800,
           light=(gx + gw * 0.7, ay + 300))
-    frame(t_single + 0.3, ax + 25, ay + 5, SW, SH, zoom=z0 * 1.035, rot=0.12, strength=0.18, radius=2900,
+    frame(t_single + 0.3, ax + 22, ay + 5, SW, SH, zoom=0.943, rot=0.12, strength=0.18, radius=2900,
           light=(gx + gw / 2, gy + gh / 2))
-    frame(E(2) + 0.05, ax + 30, ay + 5, SW, SH, zoom=z0 * 1.04, rot=0.15, strength=0.18, radius=2900,
+    frame(E(2) + 0.05, ax + 30, ay + 5, SW, SH, zoom=0.935, rot=0.15, strength=0.18, radius=2900,
           light=(gx + gw / 2, gy + gh / 2))
 
     # ================================================================ B  on paper vs what it buys; +3.7%: lines 3-5

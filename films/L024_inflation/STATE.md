@@ -3,10 +3,13 @@
 Long cinematic film, 1920x1080, **8:13.1 (493.09 s)**, 119 lines, 1,430 spoken words, 6 takes. "Inflation Explained: Why Your Money
 Quietly Shrinks". Airs Wednesday 30 Dec 2026, 23:30 IST. Remake of `L006_inflation` (owner order: OLD RESEARCH ONLY; no new
 research, no newer CPI release). Built in 4 stages by separate agents (stage 1: 20 Dec 2026).
-**STATE: STAGE 3 DONE (21 Dec 2026).** Stage 1: facts, script, voice (FINAL, frozen), metadata, photos, layout, the scaffold
-and chapter 1. Stage 2: the copper board made to read as polished metal, two chapter-1 fixes, chapters 2 and 3. Stage 3:
-**chapters 4 and 5 built and reviewed** (see "Done (stage 3)") and ch3 E's off-centre close-up fixed. Chapter 6 and the
-finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: FINISHED (stage 4, 21 Dec 2026).** All six chapters and the finale are built, the sound is mixed (effects with
+this film's own coin ring, a quiet synthesised score), the full 1080p film is rendered, captioned and reviewed, and the
+pipeline files are written (`pipeline/specs/L024_inflation.json`, `output/L024_inflation.mp4`, `_thumb.png`,
+`_chapters.txt`). Read "Done (stage 4)" for chapter 6, the finale, the sound, the render and how to rebuild them. Nothing is
+uploaded, scheduled, committed or pushed (upload is the owner's pipeline's job; it airs Wed 30 Dec 2026, 23:30 IST).
+Earlier: stage 1 (facts, script, voice (FINAL, frozen), metadata, photos, layout, scaffold, chapter 1), stage 2 (the copper
+made to read as metal, chapters 2 and 3), stage 3 (chapters 4 and 5).
 
 Models for structure and quality: `films/L023_netflix_blockbuster/` (finished 20 Dec; the same 4-stage plan, the same `ctx`
 pattern, turns and end-screen method) and `films/L022_compounding/` (a money-math film). This film must NOT look like them:
@@ -14,6 +17,180 @@ it is **THE PENNY: one giant copper coin on navy velvet, a spiral groove cut int
 film travels the groove INWARD (every turn smaller than the last: money that quietly shrinks); stations are dark
 mirror-polished fields sunk into the copper; ONE accent, VERDIGRIS (the green time leaves on copper)**. Second motif: **ONE
 BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill that is still there). See LAYOUT.md.
+
+## Done (stage 4, 21 Dec 2026): chapter 6, the finale, continuity, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, slots 40-45, the inner turn: down the right side, then along the bottom)
+
+- A (95-98) $10,000 · THREE HOMES · ONE YEAR (PRICES +3.74% as the yardstick in the header): three drawers of 100 bills (w 96),
+  laid out dim on arrival with −$??? skeletons; they light on "three homes"; each column lights on its line: CASH · 0% (the
+  last 3.6 bills go hollow, −$360 on "three"), AVERAGE SAVINGS · 0.39% (3.23 hollow, −$323 on "three"), EXAMPLE RATE · 3.5%
+  (3.5% lands on "three"; 0.23 of the last bill hollow, −$23 on "twenty-three", the sliver ringed on "only"). Notes: WHAT EACH
+  BUYS AFTER ONE YEAR, IN SEPT 2025 PRICES · ONE BILL = $100 · BEFORE TAX; 3.5%: AN EXAMPLE ONLY · FDIC · CPI-U.
+- B (99-100) 20 YEARS · AN EXAMPLE, NOT A FORECAST; ASSUMED: 3% INFLATION (verdigris) on "three": two piles of 100 bills (w 96,
+  a pile = buying power in today's prices). The cash pile's rail (YEAR 0 ... YEAR 20) runs from "twenty" to "five" while its
+  bills go hollow year by year (`F.Y20_PATH`, 20 paints), ≈ $5,500 on "five"; the 3.5% pile's rail runs from "three" to
+  "eleven" and the pile grows to 110 bills, ≈ $11,000 on "eleven". A BILL SHOWS BUYING POWER (...), NOT THE DOLLAR COUNT.
+- C (101-104) THE FOUR MOVES: four blank copper discs struck 1-4 on "Four" (0.13 s apart: EMERGENCY FUND, TIPS · I BONDS,
+  LONG-TERM MONEY, YOUR RAISE); EDUCATION, NOT ADVICE (a verdigris tag) on "None". The lower half is laid out from the
+  arrival under a veil (strength 0.8) that lifts on "First": disc 1 ringed, discs 2-4 sink (veil 0.6); P06 (PHOTO: A PIGGY
+  BANK); SAFE on "safe", QUICK ACCESS on "easy", EARNS SOMETHING on "earn" (verdigris check rings); US AVERAGE 0.39% · NOV 16,
+  2026 on a sunk plate, ringed on "national"; three generic banks (GHOST -> ink on "banks") with ?% paper tags that lift on
+  "more" (verdigris arrows) and shift on "change"; a bracket and COMPARE RATES on "compare" (THE BANKS: AN ILLUSTRATION).
+- D (105-107) move 2 · TIPS (disc 2 struck on "Second"; TREASURY INFLATION-PROTECTED SECURITIES): P07 (PHOTO: THE TREASURY
+  BUILDING, WASHINGTON DC); an illustration in three columns on one base line, dashed on arrival: AT THE START (the original
+  principal fills on "principal"), IF PRICES RISE (its top grows verdigris on "rises", + CPI on "CPI", three coins on
+  "interest"; INTEREST = FIXED RATE × ADJUSTED PRINCIPAL / PAID EVERY 6 MONTHS), IF PRICES FALL (on "maturity" the principal
+  sinks below its start; a dashed verdigris floor at the start level on "never"; the gap fills verdigris with an arrow on
+  "original": AT MATURITY: THE GREATER OF THE TWO). AN ILLUSTRATION · NO REAL AMOUNTS · TERMS: 5, 10 OR 30 YEARS.
+- E (108-112) move 2 · I BONDS (US SAVINGS BONDS): a CLOSE-UP on the left half for lines 108-109 (zoom 1.14-1.17): the rate as
+  one bar (dashed on arrival), its INFLATION PART fills verdigris on "inflation", CHANGES TWICE A YEAR on "resets"; BONDS
+  BOUGHT NOV 2026 – APR 2027 on "November"; 5.51% (300, verdigris) on "five", THE FIRST 6 MONTHS on "start"; the bar's fixed
+  part (25.4 % of it, `F.IBOND_FIXED_SHARE`) and 1.40% FIXED on "one point four", FOR THE BOND'S LIFE on "fixed". Line 110
+  pulls back (L(110) − 0.55 .. + 0.75) and the right half appears as the camera leaves the close-up: TRADE-OFFS as three
+  sunk plates with ? skeletons: $10,000 on "ten" (MAXIMUM PER SSN, EACH CALENDAR YEAR · ELECTRONIC), 12 MONTHS on "twelve"
+  (BEFORE YOU CAN CASH IN), −3 MONTHS (verdigris) on "three" (OF INTEREST LOST IF CASHED IN UNDER 5 YEARS lights on "five");
+  a solid seal KEEPS PACE on "keep", NOT A WAY TO GET RICH on "not".
+- F (113-117) left: move 3 · LONG-TERM MONEY (disc 3 on "Third"): an illustration (AN ILLUSTRATION · NOT REAL DATA · NOT A
+  FORECAST): a dashed KEEPING PACE WITH PRICES line; the wavy line of MIXED INVESTMENTS draws on from "long" to "beating"
+  and ends above it; its long dip below the line ringed on "fall", DROPS CAN LAST YEARS; a hollow seal NO GUARANTEE on
+  "guarantee". Right: move 4 · YOUR RAISE VS PRICES (disc 4 on "Fourth"; the right half sunk under a veil (0.7) until then):
+  paper tags on one scale from last year's level (170 px a point; ch2 F / ch5 D's look): RAISE +3% on "three", PRICES +3.7%
+  on "three point", a hollow REAL PAY tag sinks −0.7% on "cut" (AN EXAMPLE · REAL PAY: 1.03 ÷ 1.037 − 1 ≈ −0.7% / AS IN THE
+  YEAR TO SEPT 2026 (BLS)); the verdigris arrow out (left, up) on "disguise". Last key `E(117) − 0.15`.
+
+### The finale (`chapters/finale.py`, from E(117) = 474.29 to the last frame at 493.09)
+- The turn onto hallmark VI as in every turn: `finale.py` sets its strike to E(117) + 0.30 (scene.py planted it at
+  `ctx.t_final`); the camera holds the plate 474.84-475.14 (zoom 0.62-0.63): VI · WHAT YOU CAN DO / KEEP PACE / MEASURE IT
+  AGAINST PRICES (`F.PAYOFF[6]` reworded in the stage-4 block of facts.py; was MEASURE IT).
+- The lift-off 475.14 -> 477.04 (= L(118) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  coin at `ctx.Z_END` 0.0345, its centre at 30 % / 42 % (9-51 % across): the whole journey at once.
+- Line 118: a dashed verdigris ring draws round the whole coin on "never" (`Ring`, z 96: drawn over the caption mask; ch1
+  A's frame round all 100 bills). Line 119: on "takes" a 3.6 % wedge of the coin's face (`F.FINALE_SHARE`, the drawer's
+  year) turns hollow like the bills (`items.CoinWedge`, from 12 o'clock counter-clockwise); just after "do" (E(119) + 0.02)
+  −$360 is struck into the centre boss (`items.BossMark`, ACCENT_DEEP on bright copper): the answer to WHO TOOK $360?
+- The hold: a 1.5 % push-in about the coin's centre to the end; `film.fade_out` 0.6. Asserted: the coin's right edge stays
+  left of 56 % and the ring's left of 60 %.
+
+### Continuity pass
+- Frame 0 / the thumbnail: chapter 1 A's camera now holds the whole hook tighter (zoom 0.985 instead of 0.899, 0-0.55 s:
+  the question, the drawer and −$360 fill the frame inside the 5 % margins; the notes stay above the 74 % line) and pulls
+  back slowly over lines 1-2 to 0.935 (the same end key as before). `meta.json` `thumb_t` 0.25 (inside the hold).
+- Hallmark VI reworded (`F.PAYOFF[6]`: KEEP PACE / MEASURE IT AGAINST PRICES); its strike moved to E(117) + 0.30 like the
+  other turns.
+- Stage 2's open question (the coin's reflection band under the caption box): checked with the highlighter captions
+  composited onto 1080p stills where the band's pale core sits right behind the caption (`scratchpad/L024/s4/capsim.py`,
+  e.g. 339.5 s "AVERAGE PAY ROSE 3%", 463.5 s): the caption's dark box (62 %) keeps the cream type readable once it has
+  faded in (0.12 s). Left as it is (softening it would have meant a different look in the captions' band only).
+- Checks on the final code (scratch tools): `margin.py ... 374.5 493`: only scene.py's known turn sliver (376.1-376.4 s);
+  `textsize.py ... 374.5 474.3 0.1 20`: 0 of 100 texts under 20 px; `rule4.py ... 374.5 493 95 119`: nothing (fixed: "year
+  before tax" in a note, "the US Treasury" in the photo label). Fixed after the probes: ch6 C's ring touched EMERGENCY FUND
+  (discs raised, ring 176); E's TRADE-OFFS ran into the header's sub (sub shortened to US SAVINGS BONDS); E's and F's seals
+  were 17-19 px type (r 170 / 185); F's right note shrank to 16 px (split, shortened); F's tags had their punched hole on
+  the label (taller tags, the labels lower); E's right half peeked in at the close-up's edge for one frame (the close-up's
+  last key moved to L(110) − 0.55, the right half appears at L(110) − 0.1); F's right half was empty-looking for 13 s (now
+  laid out under a veil until "Fourth"); the C bottom half the same (veil until "First").
+
+### Sound pass
+- Effects: `sfx_cues.json` 219 cues (boom 1, coin 29, marker 5, pencil 22, pop 20, riser 1, shimmer 1, slide 24, snip 2, stamp
+  39, tick 7, ticks 4, whoosh 64): 0.44 cues/s. Hand cues in `finale._sound`: **coin rings** (this film's own synthesised
+  sound, `make_sfx.py` 'coin': five inharmonic partials of a struck disc, slow beating, a click) a little after every copper
+  medallion strike in the turns (0.22) and every copper disc struck on its word (0.17; the silent ones in ch6 C's quick run
+  0.12) and after −$360 struck into the boss (0.34); **bill flutters** (a soft paper slide, 0.18-0.2) when a drawer's or a
+  pile's bills turn hollow or a pile grows (once per item and moment); **the turns**: one soft groove whoosh each (0.28) on
+  the run from the hallmark to the medallion (the strikes keep their own stamps); **the finale**: a whoosh onto hallmark VI,
+  a riser (0.22) under the lift-off that peaks as the whole coin lands, a soft shimmer as the ring draws round the coin, a
+  snip as the wedge opens, and **the film's ONE boom** (0.42) with the coin ring as −$360 is struck into the boss just after
+  the last word. Restrained as in L023: camera whooshes on the narrator's words ≤ 0.34 (pauses ≤ 0.5); texture sounds
+  (pencil, slide, ticks, whoosh, marker) halved while the narrator speaks.
+- Score (`make_score.py`, L023's method re-voiced: pure sine voices, just intonation in D minor, deterministic): one held chord
+  per chapter (I Dm, II Bb, III Gm, IV F, V A (the dominant: who wins, who loses), VI Bb) with a few slow held notes on top,
+  swelling in after each chapter's first line and dying away inside the turn; the finale swells in under the lift-off and
+  settles on D minor through the end screen, 5 dB lower once the voice has ended.
+- Mix: `mix_soundtrack.py --project films/L024_inflation --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3
+  --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -2.0 dBTP, LRA 2.5**,
+  sample peak 0.80 (no clipping); the ducked score stem -33.1 LUFS (felt, not followed). Voice band check
+  (`scratchpad/L024/s4/audio_check.py`, L023's: 100 ms windows where the voice is up, voice vs effects + score in 1-4 kHz):
+  264 of 3,899 voiced windows have effects + score within 6 dB of the voice (6.8 %; L023: 7.3 %): short overlaps, mostly a
+  stamp or coin on its word or a medallion strike as the next chapter's first word starts. The boss strike was moved from
+  "do" to just after it (it masked the last word). The ending: the voice ends at 480.64 s, the score holds the end screen at
+  about -26.7 dBFS and fades to silence with the picture (-133 dBFS in the last 50 ms).
+- **A plain `tools/film_build.sh ... final` would break here**: build_sfx.py refuses the 'coin' cues and the plain mix has no
+  score. Rebuild the sound with: `render.py --project films/L024_inflation --cues`, `python3 films/L024_inflation/make_sfx.py`,
+  `python3 films/L024_inflation/make_score.py`, then the mix command above.
+
+### Render and review
+- Render (`scratchpad/L024/s4/render_full.sh`): `render.py --size 1920x1080 --workers 3` in two sequential halves (0-246.5 s,
+  246.5-493.085 s; video only), 3,007 s + 2,606 s, joined losslessly (concat), then `audio/mix.m4a` muxed in (stream copy)
+  -> **`out/final.mp4`: 14,793 frames, 493.1 s (8:13.1), 1920x1080, 30 fps, 1.70 GB, -15.0 LUFS, true peak -2.0 dBTP**. Then
+  `burn_captions.py --style highlighter --workers 3` -> `out/final_captions.mp4`; `--srt-only` -> `out/captions.srt`.
+  Speed: 0.8-1.0 fps a worker (1.0-1.25 s a frame on 3 busy workers; the lift-off frames cost about 7.6 s each at 1080p:
+  every item of the film is in view and the camera blurs).
+- Reviewed on the render (sheets in `out/review_*.jpg`): 24 evenly spaced frames, chapter 6 at its hits (24 frames: every
+  figure lands on its word), the finale and the turns IV -> V and V -> VI (hallmark, medallion, arrival), the first half's
+  turns I -> II -> III -> IV, frame 0 / the thumbnail, the captioned film.
+- **End screen, measured** (`scratchpad/L024/s4/endcheck.py` on the render, the right 40 % above the 80 % line, every 0.5 s
+  from 477.085 s to 493.0 s, 32 frames): plain navy velvet only: max luminance 34 (mean 13-15), no verdigris, no copper, no
+  bright pixel. The coin spans 9-51 % across; the ring reaches about 52 %. The burned captions of lines 118-119 run in their
+  band at the bottom centre (477.5-480.9 s), as in L022 / L023.
+- Voice over the effects and score: `tools/voice_check.py` (Whisper base.en) on `audio/mix.m4a` and on the bare
+  `audio/narration.m4a`: 88.8 % vs 88.9 % match, 106 vs 107 differing spans (the ASR's own number formatting and names);
+  the four spans heard differently in the mix are ASR noise (e.g. "barrowers"), none sits under an effect.
+- Captions (`out/review_captions.jpg`): in their band at the bottom, never on a figure; readable over the copper band.
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **0.25** (frame 0's hold: WHO TOOK $360?, the drawer of 100 bills with 3.6 hollow, −$360 BUYING
+  POWER GONE and the notes, all on from t = 0, the camera still; the tighter frame-0 camera is the most the layout allows:
+  the question and −$360 sit at opposite corners, so the width binds). Long films use no `thumb_cut`. Looked at full size and
+  at phone sizes (400 / 246 / 168 px wide): the question and −$360 read at 400 and 246 px. `output/L024_inflation_thumb.png` looked at full size: WHO TOOK / $360? about 11 % of the height a line, −$360
+  about 9 %.
+- `meta.json`: the description's dating made honest for airing on 30 Dec 2026 ("CPI figures as published by 25 Nov 2026 ... the
+  10 Dec 2026 CPI release is not included", "Fed target range as of 25 Nov 2026 (3.75%-4%, held 28 Oct 2026; the Fed's 9 Dec
+  2026 decision is not included)"), "charts marked as illustrations" added to the drawings line, "Nothing here is a product
+  recommendation or a forecast." added; the old thumbnail block's `photo` (P08, not in the film) removed so it is not
+  credited; `end_screen.note` updated. As `pipeline/upload.py` `build_body` builds it (chapters + 7 photo credits at the
+  fullest level, with the license links, AI line, subscribe line, 4 hashtags): **4,581 bytes** (limit 5,000; target
+  4,700); the localized descriptions es/pt/id/de/fr fit with the English text (4,815-4,865 bytes), hi falls back to summary +
+  subscribe line (the uploader's rule).
+- `photos.json`: P08, P09, P10 removed (unused); P06 / P07 described; recreation R4 (ch6 and the finale) added. `credits.md`
+  written (7 photos, all CC BY 2.0, R0-R4, the synthesised sound and voice, the fonts).
+- `python3 tools/film_spec.py films/L024_inflation` -> `pipeline/specs/L024_inflation.json` (title 51 characters, 126 scenes =
+  119 lines + 7 photos), `output/L024_inflation.mp4` (re-encoded crf 21 from the captioned master: 818 MB, 493.1 s, 1920x1080, 13.3 Mb/s), `output/L024_inflation_thumb.png` (1440 x 810, 1.68 MB), `output/L024_inflation_chapters.txt`: 11
+  chapters, first at 0:00, the shortest 23 s: 0:00 The $360 drawer · 0:34 How the CPI is measured · 1:29 A century of prices ·
+  1:58 The 2021-2022 surge · 2:30 What causes inflation · 3:35 Why the Fed aims for 2% · 4:05 Interest rates, 2022-2026 ·
+  4:49 Who wins, who loses · 5:53 The real-return formula · 6:16 $10,000 in three places · 6:41 Four moves you can make.
+- Disk: the 720p drafts (`out/draft_ch0*.mp4`), the render halves, chunks, caption chunks and the score stem
+  (`audio/mix_music.wav`) deleted; kept `out/final.mp4` (clean master, the thumbnail's source), `out/final_captions.mp4`,
+  `out/captions.srt`, the contact sheets, strips and `out/review_*.jpg`.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the score and the effects by measurement only (levels, the voice band, a
+  transcript of the mix); the coin ring is this film's own synthesis (felt at 0.12-0.34 gain, never on its own).
+- The end screen is calm but plain: the whole coin with its ring, the hollow wedge and −$360 on the boss for 12 s after the
+  voice, the right 40 % empty velvet (as required). −$360 on the boss is about 30 px cap height at 1080p.
+- Ch6 B's piles show 110 bills for ≈ $11,000 (ex20 = $11,017 rounds to 110.2 bills; the last count is 110 so no lone sliver of
+  a bill sits on a 12th row); the cash pile keeps the exact 55.4.
+- Ch6 C's three banks and their ?% tags are an illustration (no real bank or rate: the old research left current high-yield
+  rates out); only the FDIC's 0.39% is a figure.
+- Ch6 D's TIPS columns (heights 1.22 and 0.86 of the start) and ch6 F's long-term line are illustrations without figures,
+  labelled so; the I bond bar's fixed part is drawn to its share of 5.51% (1.40 ÷ 5.51), the inflation part has no figure
+  (the old research does not give it).
+- Ch6 F's RAISE example: a 3% raise vs 3.7% prices = −0.7% (1.03 ÷ 1.037 − 1 = −0.675%), the same as the BLS real earnings to
+  Sept 2026 (pay +3.0%, CPI +3.7%); labelled AN EXAMPLE and AS IN THE YEAR TO SEPT 2026 (BLS).
+- The 5 turns' medallion strikes (scene.py) land 0.3 s before each chapter's first word; their stamp + coin ring overlap the
+  first syllable a little (the voice-band check's worst window, 376.5 s).
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's hand cues), `make_score.py`, `make_sfx.py`, `credits.md`.
+- `items.py` (docstring): `Rail` (a year rail with a running bead), `CoinWedge` (the finale's hollow wedge of the whole coin),
+  `BossMark` (a figure struck into the centre boss).
+- `facts.py` stage-4 block (all asserted; `python3 facts.py` passes): `HOMES_LOST_V` / `HOMES_LOST_BILLS` (3.60 / 3.23 / 0.23),
+  `EX_RATE_S`, `Y20_BILLS` (55, 110), `Y20_PATH`, `SRC_FDIC_AVG`, `TIPS_TERMS`, `SRC_TIPS`, `IBOND_V`, `IBOND_FIXED_SHARE`,
+  `IBOND_ISSUED`, `IBOND_HOLD_S` / `IBOND_EARLY_S` / `IBOND_PENALTY_S`, `SRC_IBOND`, `RAISE_EX` / `RAISE_V` / `RAISE_MATH`,
+  `FINALE_SHARE`; `PAYOFF[6]` reworded.
+- `chapters/ch01.py`: frame 0's tighter hold and the slow pull-back over lines 1-2 (see "Continuity pass").
+- `script.json`: `hero` / `typed` of lines 95-119 rewritten to what is built (text / spoken / gap_after / takes / fact_notes
+  diffed: unchanged); `make_beats.py` re-run: 0 warnings. `LAYOUT.md`: ch6, the finale, the photo table.
 
 ## Done (stage 3, 21 Dec 2026)
 
@@ -441,8 +618,8 @@ BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill 
 | 3 III What causes it | `chapters/ch03.py` | 38-55 | 150.33 | 213.27 | 62.9 s | 171 | 16-21 | DEMAND · SUPPLY · CREDIT / + EXPECTATIONS | BUILT (stage 2) |
 | 4 IV The Fed's brake | `chapters/ch04.py` | 56-74 | 215.27 | 287.60 | 72.3 s | 225 | 24-29 | GOAL 2% / RATES 3¾–4% · NOV 25, 2026 | BUILT (stage 3) |
 | 5 V Who wins, who loses | `chapters/ch05.py` | 75-94 | 289.60 | 374.57 | 85.0 s | 263 | 32-37 | REAL RETURN / ≈ RATE − INFLATION | BUILT (stage 3) |
-| 6 VI What you can do | `chapters/ch06.py` | 95-117 | 376.57 | 474.29 | 97.7 s | 316 | 40-45 | KEEP PACE / MEASURE IT (struck at t_final) | placeholder |
-| Finale | `chapters/finale.py` | 118-119 | 477.49 | 480.64 | 3.2 s + 12.44 s tail (end 493.09) | 12 | the pull-back (474.3-477.0) to the whole coin | | placeholder |
+| 6 VI What you can do | `chapters/ch06.py` | 95-117 | 376.57 | 474.29 | 97.7 s | 316 | 40-45 | KEEP PACE / MEASURE IT AGAINST PRICES (struck at E + 0.30 by finale.py) | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 118-119 | 477.49 | 480.64 | 3.2 s + 12.44 s tail (end 493.09) | 12 | hallmark VI, then the lift-off (475.1-477.0) to the whole coin | | BUILT (stage 4) |
 
 Words: 1,430 spoken. Pauses between chapters: 2.00 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 **End screen**: the last 16 s are 477.085-493.085 (`meta.json` `end_screen`), from `L(118) − 0.4`; line 117 ends at 474.285
@@ -556,6 +733,6 @@ Scratch tools (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-5
       fixes to chapter 1 (the copper, E's empty bar, C's grey bill); STATE.md updated (21 Dec 2026).
 - [x] Stage 3: chapters 4 and 5, probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p drafts; ch3 E centred;
       STATE.md updated (21 Dec 2026).
-- [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (score: `make_score.py` as in L023), full 1080p
-      render and review, `credits.md`, `meta.json` `thumb_t`, `tools/film_spec.py`.
+- [x] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (score: `make_score.py`, effects: `make_sfx.py`),
+      full 1080p render and review, `credits.md`, `meta.json` `thumb_t` 0.25, `tools/film_spec.py` (21 Dec 2026).
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job.
