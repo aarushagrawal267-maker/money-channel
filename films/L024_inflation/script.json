@@ -422,138 +422,138 @@
      "id": 56,
      "text": "That job falls to the Federal Reserve. Its goal: inflation of 2% a year.",
      "spoken": "That job falls to the Federal Reserve. Its goal: inflation of two percent a year.",
-     "hero": "ch4 A: P03 the Fed's Eccles Building; 2%",
-     "typed": "2%"
+     "hero": "ch4 A: P03 (the Eccles Building) left; a target whose bullseye takes 2% (verdigris) on 'two'; the CPI and PCE plates wait",
+     "typed": "THE GOAL · FEDERAL RESERVE · PHOTO: THE ECCLES BUILDING, FEDERAL RESERVE BOARD, WASHINGTON DC · 2% · INFLATION, PER YEAR · CPI · CHAPTER I · PCE · ADOPTED JAN 24, 2012 · FOMC, STATEMENT ON LONGER-RUN GOALS AND MONETARY POLICY STRATEGY"
     },
     {
      "id": 57,
      "text": "Measured by a cousin of the CPI, the PCE price index.",
      "spoken": "Measured by a cousin of the CPI, the PCE price index.",
-     "hero": "ch4 A: PCE",
-     "typed": "PCE"
+     "hero": "ch4 A: an arrow from the PCE plate to the target on 'Measured'; CPI lights on 'CPI', PCE (verdigris) on 'PCE'",
+     "typed": "THE GOAL'S YARDSTICK"
     },
     {
      "id": 58,
      "text": "It reaffirmed that goal in January 2026.",
      "spoken": "It reaffirmed that goal in January twenty twenty-six.",
-     "hero": "ch4 A: REAFFIRMED JAN 27, 2026",
-     "typed": "JAN 2026",
+     "hero": "ch4 A: the ruler draws on from ADOPTED JAN 24, 2012; a verdigris tag REAFFIRMED JAN 27, 2026 on 'reaffirmed'",
+     "typed": "REAFFIRMED JAN 27, 2026",
      "gap_after": 0.6
     },
     {
      "id": 59,
      "text": "Why not zero? A St. Louis Fed economist gives three reasons.",
      "spoken": "Why not zero? A Saint Louis Fed economist gives three reasons.",
-     "hero": "ch4 B: WHY NOT 0%? · ST. LOUIS FED, 2019",
-     "typed": "0%?"
+     "hero": "ch4 B: 0%? on 'zero'; three sunk plates laid out dim (blank copper numerals); the St. Louis Fed's post as the source",
+     "typed": "WHY AIM FOR 2% · 0%? · AS THE GOAL, INSTEAD OF 2% · FEDERAL RESERVE BANK OF ST. LOUIS, OPEN VAULT BLOG, JAN 16, 2019 · POST: THE FED'S INFLATION TARGET: WHY 2 PERCENT?"
     },
     {
      "id": 60,
      "text": "Price measures may run slightly high, so 2% measured may be closer to zero in reality.",
      "spoken": "Price measures may run slightly high, so two percent measured may be closer to zero in reality.",
-     "hero": "ch4 B: reason 1",
-     "typed": "1"
+     "hero": "ch4 B: plate 1 struck and lit on 'Price'; a measured bar on 'two', a shorter dashed one and ? on 'closer'",
+     "typed": "1 · MEASUREMENT BIAS · THE INDEXES MAY READ A LITTLE HIGH"
     },
     {
      "id": 61,
      "text": "Falling prices, called deflation, may do more harm.",
      "spoken": "Falling prices, called deflation, may do more harm.",
-     "hero": "ch4 B: reason 2",
-     "typed": "2"
+     "hero": "ch4 B: plate 2 struck on 'Falling'; three paper tags sink",
+     "typed": "2 · DEFLATION · FALLING PRICES MAY HURT MORE"
     },
     {
      "id": 62,
      "text": "And a little inflation leaves room to cut interest rates in a recession.",
      "spoken": "And a little inflation leaves room to cut interest rates in a recession.",
-     "hero": "ch4 B: reason 3",
-     "typed": "3"
+     "hero": "ch4 B: plate 3 struck; a rate bar and a verdigris arrow down on 'cut'",
+     "typed": "3 · SPACE FOR RATE CUTS · WHEN A RECESSION HITS"
     },
     {
      "id": 63,
      "text": "Not every economist agrees.",
      "spoken": "Not every economist agrees.",
-     "hero": "ch4 B: a caveat tag",
-     "typed": "",
+     "hero": "ch4 B: a verdigris tag on 'Not'",
+     "typed": "SOME ECONOMISTS DISAGREE",
      "gap_after": 0.6
     },
     {
      "id": 64,
      "text": "The Fed's main tool is interest rates.",
      "spoken": "The Fed's main tool is interest rates.",
-     "hero": "ch4 C: the key rate",
-     "typed": ""
+     "hero": "ch4 C: the key rate's chart laid out (dashed columns, ? ranges, the dates); the 2% and 4% lines draw on 'interest'",
+     "typed": "THE KEY RATE · ITS TARGET RANGE, DECISION BY DECISION · 0% · 2% · 4% · MAR 2022 · JUL 2023 · SEPT 2024 · DEC 2025 · FOMC STATEMENTS: MAR 16, 2022 · JUL 26, 2023 · SEPT 18, 2024 · DEC 10, 2025 · SELECTED DECISIONS ONLY · OTHER MEETINGS NOT SHOWN"
     },
     {
      "id": 65,
      "text": "To fight the surge, it raised its key rate from near zero to between 5¼% and 5½%.",
      "spoken": "To fight the surge, it raised its key rate from near zero to between five and a quarter and five and a half percent.",
-     "hero": "ch4 C: MAR 2022 0–¼% -> JUL 2023 5¼–5½%",
-     "typed": "5¼–5½% · MAR 2022 · JUL 2023"
+     "hero": "ch4 C: MAR 2022 0–¼% on 'near'; the dashed line climbs from 'raised'; JUL 2023's column jumps, 5¼–5½% (verdigris) on 'five'",
+     "typed": "0–¼% · BEFORE THE FIRST HIKE · 5¼–5½% · PEAK"
     },
     {
      "id": 66,
      "text": "Then it cut, to between 3½% and 3¾%.",
      "spoken": "Then it cut, to between three and a half and three and three-quarters percent.",
-     "hero": "ch4 C: cuts 2024-2025 -> 3½–3¾%",
-     "typed": "3½–3¾% · SEPT 2024 · DEC 2025"
+     "hero": "ch4 C: SEPT 2024 4¾–5% on 'cut'; DEC 2025 3½–3¾% (verdigris) on 'three'",
+     "typed": "4¾–5% · FIRST CUT · 3½–3¾% · AFTER THE CUTS"
     },
     {
      "id": 67,
      "text": "In September 2026, with inflation elevated again, it raised them a quarter point.",
      "spoken": "In September twenty twenty-six, with inflation elevated again, it raised them a quarter point.",
-     "hero": "ch4 D: +¼ POINT · SEPT 16, 2026",
-     "typed": "+¼"
+     "hero": "ch4 D: a magnified ruler with the DEC 2025 range; SEPT 16, 2026; the FOMC's words marked on 'elevated' (R3); on 'quarter' the SEPT 2026 range slides up a quarter point: +¼ POINT",
+     "typed": "THE KEY RATE IN 2026 · TARGET RANGE · 3¼% · 3½% · 3¾% · 4% · 4¼% · DEC 2025 · SEPT 2026 · SEPT 16, 2026 · +¼ POINT · FOMC STATEMENT · TYPESET EXCERPT"
     },
     {
      "id": 68,
      "text": "To between 3¾% and 4%. That's where they stood in late November.",
      "spoken": "To between three and three-quarters and four percent. That's where they stood in late November.",
-     "hero": "ch4 D: 3¾–4% · AS OF NOV 25, 2026",
-     "typed": "3¾–4%",
+     "hero": "ch4 D: 3¾–4% on 'three'; HELD OCT 28, 2026; AS OF NOV 25, 2026 on 'late'",
+     "typed": "3¾–4% · AS OF NOV 25, 2026 · HELD OCT 28, 2026 · FOMC STATEMENTS: SEPT 16, 2026 · OCT 28, 2026 · TARGET RANGE OF THE KEY RATE",
      "gap_after": 0.6
     },
     {
      "id": 69,
      "text": "Higher rates make borrowing more expensive.",
      "spoken": "Higher rates make borrowing more expensive.",
-     "hero": "ch4 E: rates up",
-     "typed": ""
+     "hero": "ch4 E: three sunk plates laid out dim; RATES UP (a bank, a verdigris arrow up) lights on 'Higher'",
+     "typed": "THE BRAKE · HOW IT WORKS · RATES UP · BORROWING COSTS MORE · AN ILLUSTRATION · FOMC, STATEMENT ON LONGER-RUN GOALS AND MONETARY POLICY STRATEGY"
     },
     {
      "id": 70,
      "text": "People and businesses spend less, and price pressure cools.",
      "spoken": "People and businesses spend less, and price pressure cools.",
-     "hero": "ch4 E: spending down, prices cool",
-     "typed": ""
+     "hero": "ch4 E: SPENDING DOWN (a person, a shop, an arrow down) on 'People' / 'less'; INFLATION EASES: the gauge's needle drops out of its verdigris band on 'cools'",
+     "typed": "SPENDING DOWN · PEOPLE AND FIRMS BUY LESS · INFLATION EASES · PRICES RISE MORE SLOWLY"
     },
     {
      "id": 71,
      "text": "But it works with a lag. The Fed is always steering by the rear-view mirror.",
      "spoken": "But it works with a lag. The Fed is always steering by the rear-view mirror.",
-     "hero": "ch4 E: WITH A LAG",
-     "typed": "",
+     "hero": "ch4 E: a verdigris bracket under all three and LAG (a clock) on 'lag'; a rear-view mirror on 'rear'",
+     "typed": "LAG",
      "gap_after": 0.6
     },
     {
      "id": 72,
      "text": "And even the target adds up. At 2%, prices double about every 35 years.",
      "spoken": "And even the target adds up. At two percent, prices double about every thirty-five years.",
-     "hero": "ch4 F: 35 YEARS",
-     "typed": "35"
+     "hero": "ch4 F: DOUBLING TIME: the 2% bar grows from 'prices' to ≈ 35 YEARS on 'thirty-five'; its bill turns half hollow",
+     "typed": "DOUBLING TIME · SIMPLE MATH, NOT A FORECAST · 2% · THE GOAL · ≈ 35 YEARS · ONE BILL BUYS HALF · 0 · 10 · 20 · 30 YEARS · YEARS TO DOUBLE = LN 2 ÷ LN (1 + RATE)"
     },
     {
      "id": 73,
      "text": "If it stayed at 3.7%, about every 19.",
      "spoken": "If it stayed at three point seven percent, about every nineteen.",
-     "hero": "ch4 F: 19 YEARS · SIMPLE MATH, NOT A FORECAST",
-     "typed": "19"
+     "hero": "ch4 F: the 3.7% bar (verdigris) grows from 'If' to ≈ 19 YEARS on 'nineteen'; its bill turns half hollow",
+     "typed": "3.7% · 12 MONTHS TO SEPT 2026 · ≈ 19 YEARS"
     },
     {
      "id": 74,
      "text": "But inflation doesn't hit everyone the same way.",
      "spoken": "But inflation doesn't hit everyone the same way.",
-     "hero": "ch4 F: arrow on",
-     "typed": "",
+     "hero": "ch4 F: three people on 'everyone' move apart on 'same'; the verdigris arrow out on 'way' (hallmark IV, medallion V)",
+     "typed": "(icons only)",
      "gap_after": 2.0
     }
    ]
@@ -565,147 +565,147 @@
      "id": 75,
      "text": "Start with the losers: cash savers.",
      "spoken": "Start with the losers: cash savers.",
-     "hero": "ch5 A: CASH SAVERS",
-     "typed": ""
+     "hero": "ch5 A: a hollow verdigris seal LOSE on 'losers'; CASH SAVERS on 'cash'; three columns laid out (CASH, SAVINGS, PRICES)",
+     "typed": "RATE PER YEAR · WHAT THE MONEY EARNS VS PRICES · LOSE · CASH SAVERS · CASH · SAVINGS · PRICES"
     },
     {
      "id": 76,
      "text": "Money in a drawer, or in an account paying less than inflation, loses buying power every year.",
      "spoken": "Money in a drawer, or in an account paying less than inflation, loses buying power every year.",
-     "hero": "ch5 A: the drawer again",
-     "typed": ""
+     "hero": "ch5 A: CASH 0% on 'drawer'; the savings bar on 'account'; PRICES +3.7% jumps on 'inflation'; on 'loses' the prices level (dashed verdigris) and the hatched gaps: BEHIND PRICES",
+     "typed": "CASH AT HOME, · LOW-RATE ACCOUNTS · 0% · NO INTEREST · +3.7% · CPI-U, TO SEPT 2026 · BEHIND PRICES"
     },
     {
      "id": 77,
      "text": "In mid-November, the national average savings rate was just 0.39%, according to the Federal Deposit Insurance Corporation.",
      "spoken": "In mid-November, the national average savings rate was just zero point three nine percent, according to the Federal Deposit Insurance Corporation.",
-     "hero": "ch5 A: 0.39% vs 3.7% · FDIC, NOV 16, 2026",
-     "typed": "0.39% · 3.7% · FDIC",
+     "hero": "ch5 A: 0.39% (verdigris) on 'zero', ringed on 'according'; the FDIC source",
+     "typed": "0.39% · US AVG, NOV 16 · FDIC NATIONAL RATES, NOV 16, 2026 (SAVINGS) · PRICES: CPI-U, 12 MONTHS TO SEPT 2026 · BLS CPI, SEPT 2026 (RELEASED OCT 14, 2026)",
      "gap_after": 0.6
     },
     {
      "id": 78,
      "text": "Now the winners: borrowers with fixed-rate loans.",
      "spoken": "Now the winners: borrowers with fixed-rate loans.",
-     "hero": "ch5 B: P04 house keys on money",
-     "typed": ""
+     "hero": "ch5 B: P04 (house keys on dollar bills); a solid verdigris seal WIN on 'winners' (pays off chapter I's WHO WINS? tag); three rows of 20 bills, dim",
+     "typed": "FIXED-RATE BORROWERS · AN EXAMPLE · WIN · PHOTO: HOUSE KEYS ON DOLLAR BILLS"
     },
     {
      "id": 79,
      "text": "Say your fixed mortgage payment, principal and interest, is $2,000 a month.",
      "spoken": "Say your fixed mortgage payment, principal and interest, is two thousand dollars a month.",
-     "hero": "ch5 B: $2,000 (AN EXAMPLE)",
-     "typed": "$2,000 · AN EXAMPLE"
+     "hero": "ch5 B: START: the 20 bills light, $2,000 on 'two'",
+     "typed": "START · $2,000 · THE PAYMENT: 20 BILLS"
     },
     {
      "id": 80,
      "text": "If prices rise 3% a year, in ten years that payment feels like about $1,490 in today's money.",
      "spoken": "If prices rise three percent a year, in ten years that payment feels like about fourteen hundred and ninety dollars in today's money.",
-     "hero": "ch5 B: 10 YEARS ≈ $1,490",
-     "typed": "≈ $1,490 · ASSUMED: 3% INFLATION"
+     "hero": "ch5 B: ASSUMED: 3% INFLATION on 'three'; YEAR 10 lights on 'ten'; its last 5.1 bills go hollow and ≈ $1,490 (verdigris) lands on 'fourteen'",
+     "typed": "ASSUMED: 3% INFLATION · YEAR 10 · ≈ $1,490 · IN TODAY'S PRICES · AN EXAMPLE, NOT A QUOTE · THE PAYMENT DEFLATED AT THE ASSUMED 3%, COMPOUNDED YEARLY · ONE BILL = $100"
     },
     {
      "id": 81,
      "text": "In twenty years, about $1,100.",
      "spoken": "In twenty years, about eleven hundred.",
-     "hero": "ch5 B: 20 YEARS ≈ $1,100",
-     "typed": "≈ $1,100",
+     "hero": "ch5 B: YEAR 20 lights on 'twenty'; its last 8.9 bills go hollow, ≈ $1,100 (verdigris) on 'eleven'",
+     "typed": "YEAR 20 · ≈ $1,100",
      "gap_after": 0.6
     },
     {
      "id": 82,
      "text": "That's the twist. Inflation quietly moves value from lenders to fixed-rate borrowers.",
      "spoken": "That's the twist. Inflation quietly moves value from lenders to fixed-rate borrowers.",
-     "hero": "ch5 C: lender -> borrower",
-     "typed": ""
+     "hero": "ch5 C: a beam balance (an illustration): LENDER and FIXED-RATE BORROWER; on 'moves' bills slide along the beam and it tips the borrower's way: VALUE",
+     "typed": "THE TWIST · AN ILLUSTRATION · VALUE · LENDER · FIXED-RATE BORROWER · NO REAL AMOUNTS"
     },
     {
      "id": 83,
      "text": "The bank gets paid back in cheaper dollars.",
      "spoken": "The bank gets paid back in cheaper dollars.",
-     "hero": "ch5 C: cheaper dollars",
-     "typed": ""
+     "hero": "ch5 C: every bill left with the lender turns partly hollow on 'cheaper'",
+     "typed": "THE BANK IS REPAID IN · DOLLARS THAT BUY LESS"
     },
     {
      "id": 84,
      "text": "Especially when inflation turns out higher than expected, and as long as the borrower's income keeps rising.",
      "spoken": "Especially when inflation turns out higher than expected, and as long as the borrower's income keeps rising.",
-     "hero": "ch5 C: two conditions",
-     "typed": "",
+     "hero": "ch5 C: the two conditions struck in turn on 'higher' and 'income'",
+     "typed": "THE TWIST IS BIGGEST WHEN · 1 · INFLATION HIGHER · THAN PEOPLE EXPECTED · 2 · INCOME STILL · GROWING",
      "gap_after": 0.6
     },
     {
      "id": 85,
      "text": "Workers are in the middle. It depends on whether pay keeps up.",
      "spoken": "Workers are in the middle. It depends on whether pay keeps up.",
-     "hero": "ch5 D: P05 a worker",
-     "typed": ""
+     "hero": "ch5 D: P05 (an illustrative photo); a cream seal IT DEPENDS on 'depends'; the PAY and PRICES tags wait at the Sept 2025 level",
+     "typed": "PAY VS PRICES · 12 MONTHS TO SEPT 2026 · AN ILLUSTRATIVE PHOTO: · AN UNNAMED WORKER · IT DEPENDS · SEPT 2025 · PAY · PRICES"
     },
     {
      "id": 86,
      "text": "In the year to September 2026, average pay rose 3%. Prices rose 3.7%.",
      "spoken": "In the year to September twenty twenty-six, average pay rose three percent. Prices rose three point seven.",
-     "hero": "ch5 D: PAY +3.0% · PRICES +3.7%",
-     "typed": "+3.0% · +3.7%"
+     "hero": "ch5 D: PAY rises 3.0 on 'rose', +3.0% on 'three'; PRICES rises 3.7 on 'Prices', +3.7% on 'three point'",
+     "typed": "+3.0% · +3.7% · PAY: AVERAGE HOURLY EARNINGS · PRICES: CPI-U · REAL PAY: PAY ADJUSTED FOR PRICES · BLS REAL EARNINGS, SEPT 2026 (RELEASED OCT 14, 2026)"
     },
     {
      "id": 87,
      "text": "Real pay fell 0.7%.",
      "spoken": "Real pay fell zero point seven percent.",
-     "hero": "ch5 D: REAL PAY −0.7%",
-     "typed": "−0.7%",
+     "hero": "ch5 D: a hollow REAL PAY tag on 'Real' sinks 0.7 on 'fell', −0.7% on 'zero'",
+     "typed": "REAL PAY · −0.7%",
      "gap_after": 0.6
     },
     {
      "id": 88,
      "text": "So, roughly: cash savers and lenders tend to lose. Fixed-rate borrowers tend to win.",
      "spoken": "So, roughly: cash savers and lenders tend to lose. Fixed-rate borrowers tend to win.",
-     "hero": "ch5 E: the scoreboard",
-     "typed": ""
+     "hero": "ch5 E: THE SCOREBOARD, three rows laid out dim with ? seal slots; CASH SAVERS · LENDERS lights on 'cash', LOSE on 'lose'; FIXED-RATE BORROWERS on 'Fixed', WIN on 'win'",
+     "typed": "THE SCOREBOARD · ROUGHLY · CASH SAVERS · LENDERS · EARNING LESS THAN PRICES RISE · LOSE · FIXED-RATE BORROWERS · REPAYING WITH CHEAPER DOLLARS · WIN · TENDENCIES, NOT RULES · THE FIGURES ARE IN THIS CHAPTER'S STATIONS"
     },
     {
      "id": 89,
      "text": "Workers win or lose, depending on their raises.",
      "spoken": "Workers win or lose, depending on their raises.",
-     "hero": "ch5 E: workers: it depends",
-     "typed": "",
+     "hero": "ch5 E: WORKERS on 'Workers', IT DEPENDS on 'depending'",
+     "typed": "WORKERS · DEPENDS ON PAY VS PRICES · IT DEPENDS",
      "gap_after": 0.6
     },
     {
      "id": 90,
      "text": "To know which side you're on, you need one formula.",
      "spoken": "To know which side you're on, you need one formula.",
-     "hero": "ch5 F: the formula",
-     "typed": ""
+     "hero": "ch5 F: the formula on a sunk plate and chapter I's drawer, laid out dim; REAL RETURN = lights on 'formula'",
+     "typed": "THE REAL RETURN · WHICH SIDE ARE YOU ON? · REAL RETURN = · THE DRAWER · CHAPTER I · PRICES · CPI-U: 324.8 TO 336.9 · ×1.0374"
     },
     {
      "id": 91,
      "text": "Your real return is one plus your rate, divided by one plus inflation, minus one.",
      "spoken": "Your real return is one plus your rate, divided by one plus inflation, minus one.",
-     "hero": "ch5 F: (1 + RATE) ÷ (1 + INFLATION) − 1",
-     "typed": "(1 + RATE) ÷ (1 + INFLATION) − 1"
+     "hero": "ch5 F: the formula lights term by term: 1 + RATE on 'one', the fraction bar on 'divided', 1 + INFLATION, − 1 on 'minus'",
+     "typed": "(1 + RATE) ÷ (1 + INFLATION) − 1 (set as a fraction)"
     },
     {
      "id": 92,
      "text": "As a shortcut: your rate minus inflation.",
      "spoken": "As a shortcut: your rate minus inflation.",
-     "hero": "ch5 F: ≈ RATE − INFLATION",
-     "typed": "≈",
+     "hero": "ch5 F: SHORTCUT on 'shortcut'; ≈ RATE − INFLATION (verdigris) on 'rate'",
+     "typed": "SHORTCUT · ≈ RATE − INFLATION",
      "gap_after": 0.6
     },
     {
      "id": 93,
      "text": "That's why the drawer lost about $360, not $370.",
      "spoken": "That's why the drawer lost about three hundred and sixty dollars, not three hundred and seventy.",
-     "hero": "ch6 A: the drawer: −$360, not −$370",
-     "typed": "−$360 · −$370"
+     "hero": "ch5 F: the drawer lights on 'drawer', its last 3.6 bills go hollow on 'lost'; −$360 on 'three'; −$370 (RATE − INFLATION) on 'not', struck through on 'seventy'",
+     "typed": "−$360 · BUYING POWER GONE · −$370 · RATE − INFLATION"
     },
     {
      "id": 94,
      "text": "Prices rose 3.74%, and $10,000 divided by 1.0374 is about $9,640.",
      "spoken": "Prices rose three point seven four percent, and ten thousand divided by one point zero three seven four is about nine thousand six hundred and forty.",
-     "hero": "ch6 A: $10,000 ÷ 1.0374 ≈ $9,640",
-     "typed": "$10,000 ÷ 1.0374 ≈ $9,640",
+     "hero": "ch5 F: PRICES +3.74% on 'three'; $10,000 on 'ten', ÷ 1.0374 on 'divided', ≈ $9,640 (verdigris) on 'nine'; the verdigris arrow out on 'forty' (hallmark V, medallion VI)",
+     "typed": "+3.74% · $10,000 ÷ 1.0374 ≈ $9,640",
      "gap_after": 2.0
     }
    ]

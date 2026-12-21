@@ -43,6 +43,14 @@ Written for L024 (stage 2):
     Burst       short rays that flash out from a point (a bar breaking through a line)
     Orbit       a bead that runs round a circle (the loop keeps turning)
     BillFlow    bills sliding along a line from a to b, one after another (money flowing)
+Written for L024 (stage 3):
+    LitTxt      kit Txt drawn dim (an unlit print: the station is laid out on arrival) until lit_t, then lit
+    Seal        a verdict seal stamped on (LOSE 'hollow', WIN 'solid', IT DEPENDS 'plain'); ghost_from: a dashed '?' slot
+    Balance     a beam balance (scales) whose beam tips on cue; flow=: bills sliding along the beam; pan_xy(side, t)
+    OnPan       carries an item (a pile of bills, an icon) with one of a Balance's pans
+    Gauge       a half dial whose needle swings on cue (price pressure cooling)
+    Ring        a plain circle drawn on (a target's rings); dash=(on, off) for a dashed one
+    icons       'drawer' (a cash drawer), 'mirror' (a rear-view mirror), 'clock' (draw_icon)
 Copied from films/L023_netflix_blockbuster/items.py (recoloured through the constants below): Strike, Rule, Arrow,
 Block, Hatch, Shift, Bracket, Words, Grow, Excerpt, NameCard, QuoteSlip, LoopArrow, Sticker, Marker, CurveArrow,
 Zigzag (paper slips: dark ink on cream paper, verdigris marks).
@@ -1158,6 +1166,29 @@ def draw_icon(c, res, kind, x, y, w, rgb, a, lw=None, bg=FIELD):
         c.drawLine(-w * 0.40, -h * 0.38, -w * 0.40, h * 0.34, p); c.drawLine(-w * 0.40, h * 0.34, w * 0.42, h * 0.34, p)
         path = skia.Path(); path.moveTo(-w * 0.30, h * 0.20); path.lineTo(-w * 0.06, h * 0.02); path.lineTo(w * 0.10, h * 0.10); path.lineTo(w * 0.36, -h * 0.26)
         c.drawPath(path, p)
+    elif kind == "drawer":                                       # stage 3: a cash drawer (a cabinet front, a handle)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-w * 0.42, -h * 0.34, w * 0.42, h * 0.34), w * 0.04, w * 0.04), p)
+        c.drawLine(-w * 0.42, -h * 0.02, w * 0.42, -h * 0.02, p)
+        c.drawLine(-w * 0.12, -h * 0.18, w * 0.12, -h * 0.18, p)
+        c.drawLine(-w * 0.12, h * 0.16, w * 0.12, h * 0.16, p)
+    elif kind == "mirror":                                       # stage 3: a rear-view mirror: a mount, a wide glass, the road behind
+        c.drawLine(0, -h * 0.40, 0, -h * 0.16, p)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-w * 0.10, -h * 0.44, w * 0.10, -h * 0.36), lw, lw), f)
+        glass = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-w * 0.48, -h * 0.16, w * 0.48, h * 0.22), h * 0.16, h * 0.16)
+        c.drawRRect(glass, paint((34, 40, 52), a))
+        c.save(); c.clipRRect(glass, skia.ClipOp.kIntersect, True)
+        road = skia.Path(); road.moveTo(-w * 0.30, h * 0.24); road.lineTo(-w * 0.03, -h * 0.06); road.lineTo(w * 0.03, -h * 0.06)
+        road.lineTo(w * 0.30, h * 0.24); road.close(); c.drawPath(road, paint(rgb, 0.22 * a))
+        c.drawLine(0, h * 0.20, 0, h * 0.10, paint(rgb, 0.6 * a, stroke=lw * 0.6)); c.drawLine(0, h * 0.04, 0, -h * 0.02, paint(rgb, 0.6 * a, stroke=lw * 0.5))
+        c.drawLine(-w * 0.48, -h * 0.06, w * 0.48, -h * 0.06, paint(rgb, 0.35 * a, stroke=lw * 0.5))
+        c.restore()
+        c.drawRRect(glass, p)
+    elif kind == "clock":                                        # stage 3: a clock face, two hands
+        c.drawCircle(0, 0, w * 0.38, p)
+        c.drawLine(0, 0, 0, -h * 0.24, p); c.drawLine(0, 0, w * 0.17, h * 0.08, p)
+        for k in range(12):
+            th = k * math.pi / 6
+            c.drawCircle(math.sin(th) * w * 0.30, -math.cos(th) * w * 0.30, lw * 0.28, f)
     c.restore()
 
 
@@ -2287,3 +2318,284 @@ class BillFlow(Item):
             u = (e_k / self.trip) % 1.0
             fa = min(1.0, u / 0.12, (1 - u) / 0.12)
             draw_unit(c, "bill", x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, self.w, "ink", a * fa)
+
+
+# ====================================================================== stage 3 (chapters 4-5)
+
+class LitTxt(kit.Txt):
+    """kit Txt drawn in `dim_rgb` from t_in (an unlit print: a station laid out on arrival, never half-empty) until
+    lit_t, then lit to rgb over 0.3 s. LitTxt(text, x, y, size, t_in, lit_t, rgb=INK, dim_rgb=GHOST, **Txt_kwargs)"""
+
+    def __init__(self, text, x, y, size, t_in, lit_t, rgb=INK, dim_rgb=GHOST, **k):
+        super().__init__(text, x, y, size, t_in, rgb=rgb, **k)
+        self.lit_t, self.lit_rgb, self.dim_rgb = lit_t, rgb, dim_rgb
+
+    def draw(self, c, res, t):
+        v = ramp(t, self.lit_t, 0.3)
+        self.rgb = tuple(int(self.dim_rgb[i] + (self.lit_rgb[i] - self.dim_rgb[i]) * v) for i in range(3))
+        super().draw(c, res, t)
+
+
+class Seal(Item):
+    """A verdict seal stamped onto a station: scale 1.5 -> 1, a stamp sound and a small shake. style 'hollow' (a dashed
+    verdigris ring, a faint fill, verdigris type: LOSE, buying power gone), 'solid' (a verdigris disc, dark type: WIN),
+    'plain' (a cream ring, cream type: IT DEPENDS). ghost_from=t: a dashed GHOST ring with a '?' from t until t_in (the
+    verdict's slot, waiting). text may hold '\n'. Seal(x, y, r, t_in, text, style="solid", rot=-10, ghost_from=None)"""
+    z = 62
+
+    def __init__(self, x, y, r, t_in, text, style="solid", rot=-10.0, ghost_from=None, t_out=None, z=None, sfx=True,
+                 shake=True):
+        super().__init__(t_in if ghost_from is None else min(ghost_from, t_in), t_out, z, sfx)
+        self.x, self.y, self.r, self.t_hit, self.text, self.style, self.rot = x, y, r, t_in, text, style, rot
+        self.ghost_from, self.shake = ghost_from, shake
+
+    def bounds(self, res):
+        R = self.r * 1.7 + 200
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def check_rect(self, res):
+        return (self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r), "Seal " + self.text
+
+    def texts_for_check(self, res):
+        lns = self.text.split("\n")
+        return [(ln, self._size(res, lns), "cond", (self.x, self.y)) for ln in lns]
+
+    def cues(self):
+        return [("stamp", self.t_hit, 0.6, {})] if self.sfx and self.t_hit > 0 else []
+
+    def shakes(self):
+        return [(self.t_hit + 0.06, 5, 0.22)] if (self.shake and self.t_hit > 0) else []
+
+    def _size(self, res, lns):
+        n = len(lns)
+        return min([self.r * (0.56 if n == 1 else 0.40)] + [kit.fit(res, ln, self.r * (1.45 if n == 1 else 1.38), "cond", 0.05)
+                                                             for ln in lns])
+
+    def _type(self, c, res, rgb, a):
+        lns = self.text.split("\n")
+        sz = self._size(res, lns)
+        lead = sz * 1.04
+        y0 = -(len(lns) - 1) * lead / 2 + sz * 0.36
+        for j, ln in enumerate(lns):
+            draw_text(c, res, ln, 0, y0 + j * lead, sz, "cond", rgb, a, 0.05, "center")
+
+    def draw(self, c, res, t):
+        r = self.r
+        if t < self.t_hit:
+            if self.ghost_from is None:
+                return
+            ga = self.fade(t) * ramp(t, self.ghost_from, 0.3)
+            if ga <= 0:
+                return
+            p = paint(GHOST, ga, stroke=max(6, r * 0.035)); p.setPathEffect(skia.DashPathEffect.Make([r * 0.16, r * 0.11], 0))
+            c.drawCircle(self.x, self.y, r * 0.94, p)
+            draw_text(c, res, "?", self.x, self.y + r * 0.22, r * 0.62, "cond", GHOST, ga, 0.0, "center")
+            return
+        a = self.fade(t) * ramp(t, self.t_hit, 0.10)
+        if a <= 0:
+            return
+        ss = 1.5 - 0.5 * ease_out_cubic(ramp(t, self.t_hit, 0.18))
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(ss, ss)
+        if self.style == "solid":
+            c.drawCircle(r * 0.05, r * 0.08, r, paint((0, 0, 0), 0.45 * a, blur=r * 0.12))
+            c.drawCircle(0, 0, r, paint(ACCENT_FILL, a))
+            c.drawCircle(0, 0, r * 0.88, paint((10, 34, 28), 0.45 * a, stroke=max(5, r * 0.025)))
+            self._type(c, res, (10, 34, 28), a)
+        elif self.style == "hollow":
+            c.drawCircle(0, 0, r, paint(ACCENT_FILL, 0.14 * a))
+            p = paint(ACCENT, a, stroke=max(7, r * 0.04)); p.setPathEffect(skia.DashPathEffect.Make([r * 0.16, r * 0.10], 0))
+            c.drawCircle(0, 0, r * 0.96, p)
+            c.drawCircle(0, 0, r * 0.84, paint(ACCENT, 0.5 * a, stroke=max(4, r * 0.015)))
+            self._type(c, res, ACCENT, a)
+        else:                                                          # 'plain'
+            c.drawCircle(0, 0, r, paint(FIELD, 0.55 * a))
+            c.drawCircle(0, 0, r * 0.96, paint(INK, a, stroke=max(7, r * 0.04)))
+            c.drawCircle(0, 0, r * 0.84, paint(INK, 0.5 * a, stroke=max(4, r * 0.015)))
+            self._type(c, res, INK, a)
+        c.restore()
+        fl = (1 - ramp(t, self.t_hit, 0.4)) ** 2
+        if fl > 0:
+            pf = paint((255, 246, 226), 0.45 * fl); pf.setBlendMode(skia.BlendMode.kScreen)
+            c.drawCircle(self.x, self.y, r * 1.05, pf)
+
+
+class Balance(Item):
+    """A beam balance (scales) drawn in ink on a field: a post standing on a foot, a beam pivoting at (x, y) (the post's
+    top), two pans hanging `hang` below the beam's ends (half-length `arm`), each pan `pan_w` wide. tilt=[(t, deg, dur)]:
+    the beam turns to deg from t over dur (positive = the RIGHT pan goes down), with a small settle. flow=(t0, t1, n,
+    trip, w): from t0 to t1, n bills at a time slide along the beam from the left end to the right (they ride the beam's
+    tilt). pan_xy(side, t): the middle of a pan's rim ('L' / 'R'), where things sit; OnPan carries an item with its pan.
+    Balance(x, y, arm, hang, t_in, tilt=(), post=900, pan_w=560)"""
+    z = 16
+
+    def __init__(self, x, y, arm, hang, t_in, tilt=(), post=900, pan_w=560, flow=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.arm, self.hang, self.post, self.pan_w = x, y, arm, hang, post, pan_w
+        self.tilt, self.flow = sorted(tilt), flow
+
+    def bounds(self, res):
+        R = self.arm + self.pan_w
+        return skia.Rect.MakeLTRB(self.x - R - 200, self.y - R * 0.5 - 300, self.x + R + 200, self.y + self.post + self.hang + 300)
+
+    def check_rect(self, res):
+        return (self.x - self.arm - self.pan_w / 2, self.y - 60, self.x + self.arm + self.pan_w / 2, self.y + self.post + 60), "Balance"
+
+    def cues(self):
+        return [("whoosh", t, 0.3, {}) for t, _, _ in self.tilt] if self.sfx else []
+
+    def angle(self, t):
+        ang = 0.0
+        for t0, deg, dur in self.tilt:
+            if t < t0:
+                break
+            ang = ang + (deg - ang) * ease_out_back(ramp(t, t0, dur), 1.5)
+        return ang
+
+    def end_xy(self, side, t):
+        th = math.radians(self.angle(t)); s = -1.0 if side == "L" else 1.0
+        return self.x + s * self.arm * math.cos(th), self.y + s * self.arm * math.sin(th)
+
+    def pan_xy(self, side, t):
+        ex, ey = self.end_xy(side, t)
+        return ex, ey + self.hang
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y = self.x, self.y
+        ink = paint(INK, a, stroke=16)
+        # the post and its foot
+        c.drawLine(x, y, x, y + self.post, ink)
+        foot = skia.Path(); foot.moveTo(x - 330, y + self.post); foot.lineTo(x - 140, y + self.post - 90)
+        foot.lineTo(x + 140, y + self.post - 90); foot.lineTo(x + 330, y + self.post); foot.close()
+        c.drawPath(foot, paint(INK, 0.9 * a))
+        # the beam
+        th = self.angle(t)
+        c.save(); c.translate(x, y); c.rotate(th)
+        beam = skia.Path(); beam.moveTo(-self.arm, -10); beam.lineTo(0, -34); beam.lineTo(self.arm, -10); beam.lineTo(self.arm, 10)
+        beam.lineTo(0, 30); beam.lineTo(-self.arm, 10); beam.close()
+        c.drawPath(beam, paint(INK, a))
+        if self.flow:
+            t0, t1, n, trip, w = self.flow
+            if t0 <= t <= t1 + trip:
+                for k in range(n):
+                    e_k = t - t0 - k * trip / n
+                    if e_k < 0 or t0 + k * trip / n + (int(e_k / trip) * trip) > t1:
+                        continue
+                    u = (e_k / trip) % 1.0
+                    fa = min(1.0, u / 0.15, (1 - u) / 0.15) * a
+                    draw_unit(c, "bill", -self.arm * 0.8 + 1.6 * self.arm * ease_in_out(u), -w * 0.46 - 30, w, "ink", fa)
+        c.restore()
+        c.drawCircle(x, y, 44, paint(INK, a)); c.drawCircle(x, y, 20, paint(FIELD, a))
+        # the pans on their strings
+        for side in ("L", "R"):
+            ex, ey = self.end_xy(side, t)
+            px, py = ex, ey + self.hang
+            hw = self.pan_w / 2
+            sp = paint(MUTE, 0.75 * a, stroke=6)
+            c.drawLine(ex, ey, px - hw, py, sp); c.drawLine(ex, ey, px + hw, py, sp)
+            c.drawCircle(ex, ey, 18, paint(INK, a))
+            bowl = skia.Path(); bowl.moveTo(px - hw - 20, py); bowl.quadTo(px, py + self.pan_w * 0.42, px + hw + 20, py); bowl.close()
+            c.drawPath(bowl, paint((40, 38, 44), a)); c.drawPath(bowl, paint(INK, a, stroke=12))
+
+
+class OnPan(Item):
+    """Carries an item with one pan of a Balance (it moves as the beam tips): add the OnPan, not the child.
+    OnPan(child, balance, side='L' | 'R')"""
+
+    def __init__(self, child, balance, side):
+        super().__init__(child.t_in, child.t_out, child.z, child.sfx)
+        self.child, self.bal, self.side = child, balance, side
+        self.rest = balance.pan_xy(side, -1e9)
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def bounds(self, res):
+        bb = self.child.bounds(res)
+        if bb is None:
+            return None
+        k = self.bal.arm * 0.4 + 100
+        return skia.Rect.MakeLTRB(bb.left() - 100, bb.top() - k, bb.right() + 100, bb.bottom() + k)
+
+    def cues(self):
+        return self.child.cues() if self.sfx else []
+
+    def shakes(self):
+        return self.child.shakes()
+
+    def draw(self, c, res, t):
+        px, py = self.bal.pan_xy(self.side, t)
+        c.save(); c.translate(px - self.rest[0], py - self.rest[1]); self.child.draw(c, res, t); c.restore()
+
+
+class Gauge(Item):
+    """A half dial (a pressure gauge) in ink: an arc over 180 degrees with ticks, its top-right third marked HOT (a
+    verdigris band), a needle at v (0 = far left, 1 = far right). keys=[(t, v, dur)]: the needle swings to v from t over
+    dur with a small overshoot. Gauge(x, y, r, t_in, v0=0.85, keys=())   (x, y) = the needle's pivot"""
+    z = 28
+
+    def __init__(self, x, y, r, t_in, v0=0.85, keys=(), t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.v0, self.keys = x, y, r, v0, sorted(keys)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.r - 200, self.y - self.r - 200, self.x + self.r + 200, self.y + 200)
+
+    def cues(self):
+        return [("whoosh", t, 0.25, {}) for t, _, _ in self.keys] if self.sfx else []
+
+    def value(self, t):
+        v = self.v0
+        for t0, v1, dur in self.keys:
+            if t < t0:
+                break
+            v = v + (v1 - v) * ease_out_back(ramp(t, t0, dur), 1.3)
+        return v
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        R = skia.Rect.MakeLTRB(x - r, y - r, x + r, y + r)
+        c.drawArc(R.makeInset(r * 0.06, r * 0.06), 300, 60, False, paint(ACCENT_FILL, 0.85 * a, stroke=r * 0.10))
+        c.drawArc(R, 180, 180, False, paint(INK, a, stroke=max(10, r * 0.05)))
+        for k in range(11):
+            th = math.radians(180 + 18 * k)
+            r0 = r * (0.80 if k % 5 == 0 else 0.86)
+            c.drawLine(x + math.cos(th) * r0, y + math.sin(th) * r0, x + math.cos(th) * r * 0.94, y + math.sin(th) * r * 0.94,
+                       paint(INK, 0.8 * a, stroke=max(5, r * 0.02)))
+        c.drawLine(x - r * 1.05, y, x + r * 1.05, y, paint(MUTE, 0.6 * a, stroke=max(5, r * 0.02)))
+        th = math.radians(180 + 180 * clamp(self.value(t), -0.05, 1.05))
+        nx, ny = x + math.cos(th) * r * 0.82, y + math.sin(th) * r * 0.82
+        c.drawLine(x, y, nx, ny, paint(ACCENT, a, stroke=max(10, r * 0.05)))
+        c.drawCircle(x, y, r * 0.09, paint(INK, a)); c.drawCircle(x, y, r * 0.04, paint(FIELD, a))
+
+
+class Ring(Item):
+    """A plain circle (stroke) drawn on clockwise from 12 o'clock over dur: a target's rings, a mark round a figure.
+    Ring(x, y, r, t_in, width=10, rgb=INK, dur=0.01, dash=None)"""
+    z = 20
+
+    def __init__(self, x, y, r, t_in, width=10, rgb=INK, dur=0.01, dash=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.wd, self.rgb, self.dur, self.dash = x, y, r, width, rgb, dur, dash
+
+    def bounds(self, res):
+        R = self.r + self.wd + 100
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t) * min(1.0, ramp(t, self.t_in, 0.15) * 1.5)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        R = skia.Rect.MakeLTRB(self.x - self.r, self.y - self.r, self.x + self.r, self.y + self.r)
+        if u >= 0.999:
+            c.drawOval(R, p)
+        else:
+            c.drawArc(R, -90, 360 * u, False, p)

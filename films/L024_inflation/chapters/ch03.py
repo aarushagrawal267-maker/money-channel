@@ -16,10 +16,11 @@ Stations (ctx.st(3, k), k = 0..5 in visiting order):
     D k=3  lines 46-48  AND AGAIN, SEPT 2026: four horizontal bars on one scale (45 px a point) over the dashed June 2022
                         bars (ENERGY +42%, GASOLINE +60%, from C): ENERGY +20.4% on "twenty", GASOLINE +34.2% on
                         "thirty-four", ALL ITEMS +3.7% on "But", CORE +2.6% (verdigris) on "two point six"
-    E k=4  lines 49-51  ENGINE 3 · MONEY & CREDIT: lines 49-50 a CLOSE-UP on the left half (an illustration): a bank and
-                        CHEAP LOANS on "cheap", bills stream from it on "flows", SPENDING outruns OUTPUT on "outrun" (the
-                        overshoot hatched verdigris); line 51 pulls back as the FOMC statement drops in (a typeset excerpt of
-                        its real words, R2), "primarily determined by monetary policy" marked from "primarily"
+    E k=4  lines 49-51  ENGINE 3 · MONEY & CREDIT (an illustration on the left half): a bank and CHEAP LOANS on "cheap",
+                        bills stream from it on "flows", SPENDING outruns OUTPUT on "outrun" (the overshoot hatched
+                        verdigris); the FOMC statement (a typeset excerpt of its real words, R2) lies on the right from the
+                        arrival, sunk dim, and lights up on "Fed" (stage 3: the station holds centred; the old off-centre
+                        close-up showed the field's corner); "primarily determined by monetary policy" marked from "primarily"
     F k=5  lines 52-55  THE LOOP (an illustration): three medallions on a ring, struck in turn (EXPECTATIONS on "expect",
                         WAGES UP on "raises", PRICES UP on "raise prices"), the ring's arrows drawing on between them; on
                         "turning" a verdigris bead starts running round; "?" on "who's" and the arrow out on "stop"
@@ -31,7 +32,7 @@ from kit import Txt
 from engine import Print
 
 from items import (ACCENT, ACCENT_FILL, GHOST, INK, MUTE, Arrow, BillFlow, Block, CurveArrow, Disc, Excerpt, Hatch, Icon,
-                   LoopArrow, Marker, Orbit, PriceTags, Rule, Units)
+                   LoopArrow, Marker, Orbit, PriceTags, Rule, Units, Veil)
 
 
 def build(film, doc, ctx):
@@ -179,18 +180,21 @@ def build(film, doc, ctx):
     add(Rule((xb0 + wb, yb_s - 60), (xb0 + wb, yb_o + 140), t_prod - 0.1, dur=0.3, width=8, rgb=MUTE, dash=(22, 16)))
     # line 51: the Fed's own words (a typeset excerpt, recreation R2)
     t_fed, t_prim = W(51, "Fed"), W(51, "primarily")
-    exc = add(Excerpt(ex + 1000, ey + 40, 1440, 1000, t_fed - 0.2, kicker=F.Q_FED_KICKER.replace(" · REAFFIRMED", "\nREAFFIRMED"),
+    exc = add(Excerpt(ex + 1000, ey + 40, 1440, 1000, t_e0 + 0.1, kicker=F.Q_FED_KICKER.replace(" · REAFFIRMED", "\nREAFFIRMED"),
                       text=F.Q_FED + ".", size=106, rows_before=0, rows_after=0, rot=-1.0))
     assert exc.margin(res) >= 0.07, exc.margin(res)
     for k, ((mx_, my_), mw) in enumerate(exc.spans(res, F.Q_FED_MARK)):
         add(Marker(mx_, my_ - 30, mw, 100, t_prim - 0.15 + 0.35 * k, dur=0.4, rot=-1.0, rgb=ACCENT, alpha=0.55))
-    note("AN ILLUSTRATION  ·  NO REAL AMOUNTS", xb0, ey + 660, t_fed + 0.3, align="left", max_w=1800)   # after the close-up
+    # stage 3: the excerpt lies on the field from the arrival, sunk dim (an unlit document), and lights up on "Fed"
+    add(Veil(ctx.board, ex + 1000 - 770, ey + 40 - 540, ex + 1000 + 790, ey + 40 + 590, t_e0, t_out=t_fed - 0.25, strength=0.8,
+             dur=0.01))
+    note("AN ILLUSTRATION  ·  NO REAL AMOUNTS", xb0, ey + 660, t_e0 + 0.3, align="left", max_w=1800)
     note(F.SRC_FED + ", REAFFIRMED " + F.GOAL_REAFFIRMED, ex + 1720, ey + 765, t_fed + 0.3, align="right", max_w=3400)
-    # lines 49-50: CLOSE on the left half (the right half fills on the pull-back)
-    frame(L(49) + 0.45, ex - 820, ey - 105, 1900, 1400, zoom=1.12, rot=0.1, strength=0.18, light=(ex - 1300, ey - 300), radius=1800)
-    frame(t_cheap + 0.3, ex - 815, ey - 103, 1900, 1400, zoom=1.13, rot=0.05, strength=0.18, light=(ex - 1100, ey - 100), radius=1800)
-    frame(t_spend + 0.2, ex - 810, ey - 100, 1900, 1400, zoom=1.14, rot=0.0, strength=0.18, light=(ex - 1000, ey + 350), radius=1800)
-    frame(E(50) + 0.05, ex - 805, ey - 98, 1900, 1400, zoom=1.145, rot=-0.05, strength=0.18, light=(ex - 900, ey + 350), radius=1800)
+    # lines 49-50: the station centred (stage 3: the off-centre close-up showed the field's corner), the light on the left
+    frame(L(49) + 0.45, ex + 10, ey, SW, SH, rot=0.1, strength=0.2, light=(ex - 1100, ey - 250), radius=1900)
+    frame(t_cheap + 0.3, ex + 15, ey + 3, SW, SH, zoom=Z * 1.01, rot=0.05, strength=0.2, light=(ex - 950, ey - 100), radius=1900)
+    frame(t_spend + 0.2, ex + 18, ey + 5, SW, SH, zoom=Z * 1.017, rot=0.0, strength=0.2, light=(ex - 950, ey + 300), radius=1900)
+    frame(E(50) + 0.05, ex + 20, ey + 5, SW, SH, zoom=Z * 1.02, rot=-0.03, strength=0.2, light=(ex - 800, ey + 300), radius=2000)
     frame(t_fed + 0.6, ex + 10, ey + 5, SW, SH, zoom=Z * 1.02, rot=-0.05, strength=0.2, light=(ex + 1000, ey), radius=2400)
     frame(t_prim + 0.4, ex + 20, ey + 5, SW, SH, zoom=Z * 1.035, rot=-0.1, strength=0.2, light=(ex + 1000, ey + 150), radius=2200)
     frame(E(51) - 0.1, ex + 30, ey + 10, SW, SH, zoom=Z * 1.045, rot=-0.15, strength=0.2, light=(ex + 600, ey + 100), radius=2700)

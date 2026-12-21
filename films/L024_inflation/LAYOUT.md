@@ -121,24 +121,29 @@ or as static text. Do not type what the voice says word for word (3+ words; year
   illustration: buyers, a pile of bills, five crates, tags lift, bills stream toward the goods); C 43-45 P02 (PHOTO, MAY
   2011; ITS PRICE IS NOT A 2022 FIGURE), an oil drop rippling through truck / crate / basket, ENERGY +42% · GASOLINE +60%;
   D 46-48 Sept 2026 bars over the dashed June 2022 bars (ENERGY +20.4%, GASOLINE +34.2%, ALL ITEMS +3.7%, CORE (EX. FOOD,
-  ENERGY) +2.6%); E 49-51 close on an illustration (CHEAP LOANS, bills flowing, SPENDING outruns OUTPUT), then the FOMC
-  excerpt (R2) marked from "primarily"; F 52-55 the loop (three medallions: EXPECTATIONS, WAGES UP, PRICES UP; a bead keeps
+  ENERGY) +2.6%); E 49-51 an illustration (CHEAP LOANS, bills flowing, SPENDING outruns OUTPUT) beside the FOMC excerpt
+  (R2), which waits dim and lights on "Fed" (stage 3: the station now holds centred), marked from "primarily"; F 52-55 the loop (three medallions: EXPECTATIONS, WAGES UP, PRICES UP; a bead keeps
   turning), ?, arrow out.
-- **Ch 4 IV · THE FED'S BRAKE** (56-74). A 56-58: P03 the Eccles Building, 2% · PCE PRICE INDEX · ADOPTED JAN 24, 2012 ·
-  REAFFIRMED JAN 27, 2026. B 59-63: WHY NOT 0%? three reasons (three cards), ST. LOUIS FED, OPEN VAULT, JAN 16, 2019; a tag
-  NOT ALL ECONOMISTS AGREE (reword: the voice says "Not every economist agrees"). C 64-66: the key rate as a step line
-  (`F.RATES`: MAR 2022 0–¼% -> JUL 2023 5¼–5½% -> SEPT 2024 first cut -> DEC 2025 3½–3¾%); the voice gives no years here
-  (time only moves forward after line 58), so the screen dates every step. D 67-68: SEPT 16, 2026 +¼ POINT -> 3¾–4% · HELD
-  OCT 28, 2026 · AS OF NOV 25, 2026 (never report the Dec 9 decision: the old research does not have it). E 69-71: HIGHER RATES
-  -> LESS BORROWING & SPENDING -> PRICES COOL, WITH A LAG (a three-step flow). F 72-74: doubling bars 35 YEARS (2%) / 19 YEARS
-  (3.7%) (`F.DBL_S`) + `F.NOT_A_FORECAST`, arrow out.
-- **Ch 5 V · WHO WINS, WHO LOSES** (75-94). A 75-77: cash savers: a small drawer of bills going hollow; 0.39% vs 3.7%
-  (`F.SAV_S`, FDIC NOV 16, 2026). B 78-81: P04 house keys on money; $2,000 -> ≈ $1,490 (10 YEARS) -> ≈ $1,100 (20 YEARS)
-  bars on one scale (`F.PAY_S` …), AN EXAMPLE · ASSUMED 3% INFLATION A YEAR. This pays off ch1's tease (WHO WINS? · CHAPTER
-  V). C 82-84: value flows lender -> fixed-rate borrower; CHEAPER DOLLARS; two conditions. D 85-87: P05 a worker (unnamed:
-  label it AN ILLUSTRATIVE PHOTO); PAY +3.0% vs PRICES +3.7% -> REAL PAY −0.7% (`F.WAGE26`). E 88-91: the scoreboard (LOSE /
-  WIN / IT DEPENDS) and the formula (1 + RATE) ÷ (1 + INFLATION) − 1. F 92-94: ≈ RATE − INFLATION; the drawer comes back:
-  −$360, not −$370 (`F.NOT_370`), `F.DIV_S` $10,000 ÷ 1.0374 ≈ $9,640 (a callback to ch1 A), arrow out.
+- **Ch 4 IV · THE FED'S BRAKE (built in stage 3, see `chapters/ch04.py`)**: A 56-58 P03 the Eccles Building; a target whose
+  bullseye takes 2% on "two"; CPI (chapter I) and PCE plates (PCE lights on its word), REAFFIRMED JAN 27, 2026 tagged at the
+  end of a ruler from ADOPTED JAN 24, 2012; B 59-63 WHY AIM FOR 2%: 0%?, three sunk plates struck and lit in turn
+  (MEASUREMENT BIAS, DEFLATION, SPACE FOR RATE CUTS, each with a small drawing), SOME ECONOMISTS DISAGREE, the St. Louis
+  Fed's post; C 64-66 the key rate's target range at four dated decisions (columns with the quarter-point range on top, ?
+  skeletons; MAR 2022 0–¼% -> JUL 2023 5¼–5½% -> SEPT 2024 4¾–5% -> DEC 2025 3½–3¾%; selected decisions only); D 67-68 a
+  magnified ruler: the SEPT 2026 range slides up a quarter point out of DEC 2025's, +¼ POINT, 3¾–4%, AS OF NOV 25, 2026,
+  HELD OCT 28, 2026, the FOMC's "Inflation remains elevated." (R3); E 69-71 the brake as three lit plates (RATES UP,
+  SPENDING DOWN, INFLATION EASES with a gauge), LAG and a rear-view mirror (an illustration); F 72-74 DOUBLING TIME: 2% to
+  ≈ 35 YEARS, 3.7% to ≈ 19 YEARS (simple math, not a forecast), a bill turning half hollow at each bar's end, three people
+  who move apart on "same", arrow out.
+- **Ch 5 V · WHO WINS, WHO LOSES (built in stage 3, see `chapters/ch05.py`)**: A 75-77 a hollow seal LOSE, CASH SAVERS;
+  CASH 0% / SAVINGS 0.39% (FDIC, NOV 16, 2026) / PRICES +3.7% as columns, the gaps under the prices level hatched: BEHIND
+  PRICES; B 78-81 P04 + a solid seal WIN (pays off ch1's WHO WINS?); the $2,000 payment as 20 bills, YEAR 10 ≈ $1,490 and
+  YEAR 20 ≈ $1,100 with the rest hollow (AN EXAMPLE, ASSUMED: 3% INFLATION); C 82-84 a beam balance LENDER / FIXED-RATE
+  BORROWER that tips the borrower's way as bills slide along the beam, the lender's bills turning partly hollow (DOLLARS
+  THAT BUY LESS), two conditions; D 85-87 P05 + a cream seal IT DEPENDS; PAY +3.0% / PRICES +3.7% / REAL PAY −0.7% as paper
+  tags from the Sept 2025 level (ch2 F's callback); E 88-89 the scoreboard (three rows: LOSE / WIN / IT DEPENDS); F 90-94 the
+  formula lit term by term, ≈ RATE − INFLATION, chapter I's drawer: −$360 vs −$370 struck, PRICES +3.74%, $10,000 ÷ 1.0374
+  ≈ $9,640, arrow out.
 - **Ch 6 VI · WHAT YOU CAN DO** (95-117). A 95-98: three drawers of 100 bills each, side by side (`F.HOMES`): CASH −$360 (3.6
   hollow), AVERAGE SAVINGS 0.39% −$323 (3.2), AN EXAMPLE RATE 3.5% −$23 (0.2); before tax; `F.WATERFALL` may show without
   words. B 99-100: 20 years at an ASSUMED 3%: cash ≈ $5,500 vs 3.5% ≈ $11,000 (`F.Y20`; NOT A FORECAST). C 101-104: FOUR
@@ -165,9 +170,9 @@ centre boss (e.g. "$1 · 1913 -> ≈ 3¢ · 2025" or "−$360") but must keep th
 |---|---|---|---|
 | P01 | A supermarket aisle with price signs (the basket) | rutlo | ch1 D (used) |
 | P02 | A gas station price sign, photo of May 5, 2011 (stage 2 cropped it to the regular-gasoline price panel: no brand panel; labelled PHOTO, MAY 2011) | Tate Nations | ch3 C (used) |
-| P03 | The Federal Reserve's Eccles Building | pedrik | ch4 A |
-| P04 | House keys on dollar bills | Images_of_Money | ch5 B |
-| P05 | A construction worker (unnamed; label as an illustrative photo) | runneralan2004 | ch5 D |
+| P03 | The Federal Reserve's Eccles Building | pedrik | ch4 A (used) |
+| P04 | House keys on dollar bills | Images_of_Money | ch5 B (used) |
+| P05 | A construction worker (unnamed; label as an illustrative photo) | runneralan2004 | ch5 D (used; AN ILLUSTRATIVE PHOTO) |
 | P06 | A piggy bank and coins | Images_of_Money | ch6 C |
 | P07 | The US Treasury Building | Supermac1961 | ch6 D |
 | P08 | US $100 bills (a photo) | Ervins Strauhmanis | optional (thumbnail / ch5 A) |
@@ -175,4 +180,4 @@ centre boss (e.g. "$1 · 1913 -> ≈ 3¢ · 2025" or "−$360") but must keep th
 | P10 | An apartment building (shelter) | Jason Pratt | optional (ch1 E / ch5 B) |
 
 Photos a chapter does not use drop out of the credits. Recreations: R0 (the coin and the world), R0b (bills), R0c
-(envelope, price tags, icons, medallions, cents), R1 (the BLS notice excerpt), R2 (ch3 E's FOMC statement excerpt).
+(envelope, price tags, icons, medallions, cents), R1 (the BLS notice excerpt), R2 (ch3 E's FOMC statement excerpt), R3 (ch4 D's FOMC Sept 16, 2026 slip).

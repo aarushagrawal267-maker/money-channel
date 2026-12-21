@@ -3,10 +3,10 @@
 Long cinematic film, 1920x1080, **8:13.1 (493.09 s)**, 119 lines, 1,430 spoken words, 6 takes. "Inflation Explained: Why Your Money
 Quietly Shrinks". Airs Wednesday 30 Dec 2026, 23:30 IST. Remake of `L006_inflation` (owner order: OLD RESEARCH ONLY; no new
 research, no newer CPI release). Built in 4 stages by separate agents (stage 1: 20 Dec 2026).
-**STATE: STAGE 2 DONE (21 Dec 2026).** Stage 1: facts, script, voice (FINAL, frozen), metadata, photos, layout, the scaffold
-and chapter 1. Stage 2: the copper board made to read as polished metal (all chapters), two chapter-1 fixes, and
-**chapters 2 and 3 built and reviewed** (see "Done (stage 2)"). Chapters 4-6 and the finale are placeholders (the film builds
-and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 3 DONE (21 Dec 2026).** Stage 1: facts, script, voice (FINAL, frozen), metadata, photos, layout, the scaffold
+and chapter 1. Stage 2: the copper board made to read as polished metal, two chapter-1 fixes, chapters 2 and 3. Stage 3:
+**chapters 4 and 5 built and reviewed** (see "Done (stage 3)") and ch3 E's off-centre close-up fixed. Chapter 6 and the
+finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
 
 Models for structure and quality: `films/L023_netflix_blockbuster/` (finished 20 Dec; the same 4-stage plan, the same `ctx`
 pattern, turns and end-screen method) and `films/L022_compounding/` (a money-math film). This film must NOT look like them:
@@ -14,6 +14,140 @@ it is **THE PENNY: one giant copper coin on navy velvet, a spiral groove cut int
 film travels the groove INWARD (every turn smaller than the last: money that quietly shrinks); stations are dark
 mirror-polished fields sunk into the copper; ONE accent, VERDIGRIS (the green time leaves on copper)**. Second motif: **ONE
 BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill that is still there). See LAYOUT.md.
+
+## Done (stage 3, 21 Dec 2026)
+
+- **Chapter 4 built** (`chapters/ch04.py`, lines 56-74, 215.3-287.6 s): see "What chapter 4 contains".
+- **Chapter 5 built** (`chapters/ch05.py`, lines 75-94, 289.6-374.6 s): see "What chapter 5 contains".
+- **Ch3 E fixed** (192-197 s held off-centre with the field's lower-left corner showing; `out/contact_ch03.jpg` regenerated): lines 49-50 now hold the station
+  centred (zoom 0.899-0.917, the light on the left illustration); the FOMC excerpt (R2) lies on the right from the arrival,
+  sunk dim under a `Veil` (strength 0.8), and lights up on "Fed" (the veil lifts from `W(51, "Fed") - 0.25`); its
+  AN ILLUSTRATION note now shows from the arrival. Checked in stills 191.8-202.3 s.
+- `items.py` (docstring updated, a "stage 3" block): `LitTxt` (Txt drawn dim until its word, so a station is laid out on
+  arrival), `Seal` (a verdict seal: 'hollow' LOSE, 'solid' WIN, 'plain' IT DEPENDS; `ghost_from` = a dashed '?' slot),
+  `Balance` + `OnPan` (a beam balance that tips on cue, bills sliding along the beam; items ride a pan), `Gauge` (a half
+  dial whose needle swings), `Ring`; icons 'drawer', 'mirror' (rear-view), 'clock'.
+- `facts.py`: a stage-3 block below stage 2's (all asserted): `SRC_GOAL`, `SRC_STL`, `STL_TITLE`, `RATE_BANDS` (the four
+  dated target ranges in % points, each a quarter point wide), `RATE_MONTHS` (asserted from the dates), `RATE_NOW` /
+  `RATE_NOW_S` 3¾–4%, `STEP_S` +¼ POINT, `RATE_RAISED` / `RATE_HELD`, `Q_ELEVATED` (the Sept 16, 2026 statement's words, as
+  the old spec quotes them), `SRC_FOMC`, `SRC_FOMC26`, `DBL_V` / `DBL_YRS_S` (≈ 35 / ≈ 19 YEARS; (1+rate)^years = 2
+  asserted), `DBL_MATH`, `NOT_FORECAST_S`, `SAV_V`, `SRC_FDIC`, `PAY_BILLS` / `PAY10_BILLS` / `PAY20_BILLS` (20, 14.88, 11.07),
+  `ASSUMED_S`, `WAGE26_V`, `SRC_RE26`, `R_PLUS` +3.74%, `R4_S` 1.0374, `EXACT_V` / `SHORT_V` (−3.6 % vs −3.7 % -> −$360 vs
+  −$370), `IDX_STEP_S`. `python3 facts.py` passes.
+- `script.json`: `hero` / `typed` of lines 56-94 rewritten to what chapters 4-5 show (diffed: text, spoken, gap_after,
+  takes and fact_notes unchanged); `beats.md` rebuilt with `make_beats.py` (0 warnings).
+- `photos.json`: recreation R3 (ch4 D's typeset slip of the FOMC's Sept 16, 2026 words "Inflation remains elevated.") and R0c
+  extended (the target, gauge, balance, seals, new icons). P03, P04, P05 now used (LAYOUT's photo table says so).
+- Checks (final code): `out/contact_ch04.jpg` (44 stills) and `out/contact_ch05.jpg` (54 stills), `out/strips_ch04_05.jpg`
+  (the turns 3->4, 4->5, 5->6 and every move inside both chapters; 8 frames each), 720p drafts with voice
+  `out/draft_ch04.mp4` (211.5-290.6 s) and `out/draft_ch05.mp4` (286.6-377.6 s), frames pulled at the hit words
+  (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`). `margin.py ... 188 376.6`: only scene.py's turn holds (a
+  text-free sliver of the previous hallmark plate at a frame edge while a medallion holds: 214.8-215.1, 289.2-289.4,
+  376.1-376.4 s); `textsize.py ... 188 376.6 0.1 20`: 0 texts under 20 px (201); `rule4.py ... 188 376.6 49 94`: only the
+  FOMC excerpt's own words (a document) and the category label FIXED-RATE BORROWERS (the group the voice names, like
+  ch3's DEMAND / SUPPLY SHOCKS). Fixed after the passes: ch4 A's and ch5 A's items peeked into the medallion holds at the
+  frame edge (they now appear at `L(first) - 0.1`, as the camera leaves the medallion); ch4 C's quarter-point ranges were
+  thin dashes (now columns with the range on top, dashed skeletons on arrival); ch4 E's lower half was empty for 6 s (larger
+  plates, a dashed LAG skeleton); ch5 A's BEHIND PRICES ran into the header, and its hatch covered the 0% / 0.39% figures;
+  ch5 B's and D's seals covered the headers; ch5 E's seal type was 18.9 px (seals r 168); ch5 F's lone +?.??% (PRICES now
+  waits dim beside it) and a stray ÷ beside the fraction; REPAYING IN CHEAPER DOLLARS repeated the voice (now WITH).
+
+### What chapter 4 contains (`chapters/ch04.py`, slots 24-29, from the top right of the coin down its right side)
+
+- A (56-58) THE GOAL · FEDERAL RESERVE: P03 (PHOTO: THE ECCLES BUILDING, / FEDERAL RESERVE BOARD, WASHINGTON DC); a target
+  (three rings, a cross) whose bullseye takes 2% (verdigris) on "two", INFLATION, PER YEAR; two sunk plates: CPI · CHAPTER I
+  (lights on "CPI") and PCE · THE GOAL'S YARDSTICK (PCE verdigris on "PCE"); an arrow from PCE to the target on "Measured";
+  a ruler from ADOPTED JAN 24, 2012 draws on to a verdigris tag REAFFIRMED JAN 27, 2026 on "reaffirmed"; FOMC source.
+- B (59-63) WHY AIM FOR 2%: 0%? on "zero" (AS THE GOAL, INSTEAD OF 2%); three sunk plates laid out dim with blank copper
+  numerals, each struck and lit on its line: 1 MEASUREMENT BIAS / THE INDEXES MAY READ A LITTLE HIGH (a measured bar on
+  "two", a shorter dashed one and ? on "closer"), 2 DEFLATION / FALLING PRICES MAY HURT MORE (three paper tags sink), 3
+  SPACE FOR RATE CUTS / WHEN A RECESSION HITS (a rate bar, a verdigris arrow down on "cut"); SOME ECONOMISTS DISAGREE
+  (a verdigris tag) on "Not"; FEDERAL RESERVE BANK OF ST. LOUIS, OPEN VAULT BLOG, JAN 16, 2019 + the post's title.
+- C (64-66) THE KEY RATE · ITS TARGET RANGE, DECISION BY DECISION: one scale (130 px a point, 63 px a month from Mar 2022),
+  0 / 2 / 4% lines (on "interest"); four columns, dashed with ? ranges on arrival: MAR 2022 0–¼% (BEFORE THE FIRST HIKE) on
+  "near", JUL 2023 5¼–5½% (PEAK, verdigris) jumps on "five", SEPT 2024 4¾–5% (FIRST CUT) on "cut", DEC 2025 3½–3¾% (AFTER
+  THE CUTS, verdigris) on "three"; a dashed line joins the ranges as the voice moves; SELECTED DECISIONS ONLY · OTHER
+  MEETINGS NOT SHOWN. The voice says no years here: the screen dates every step.
+- D (67-68) THE KEY RATE IN 2026: a magnified ruler (3¼-4¼%, 880 px a point) with the DEC 2025 range; on "quarter" the SEPT
+  2026 range (verdigris) slides up out of it, an arrow, +¼ POINT; SEPT 16, 2026 on "September"; 3¾–4% on "three"; AS OF
+  NOV 25, 2026 on "late"; HELD OCT 28, 2026; a typeset slip of the FOMC's words "Inflation remains elevated." (R3), marked
+  on "elevated". Never the Dec 9 decision.
+- E (69-71) THE BRAKE · HOW IT WORKS (an illustration): three sunk plates laid out dim: RATES UP / BORROWING COSTS MORE (a
+  bank, an arrow up) on "Higher"; SPENDING DOWN / PEOPLE AND FIRMS BUY LESS (a person, a shop, an arrow down) on
+  "People" / "less"; INFLATION EASES / PRICES RISE MORE SLOWLY (a gauge's needle drops out of its verdigris band) on
+  "cools"; a dashed skeleton under them becomes a verdigris bracket and LAG (a clock) on "lag"; a rear-view mirror on
+  "rear".
+- F (72-74) DOUBLING TIME · SIMPLE MATH, NOT A FORECAST: two bars on one scale (60 px a year) that grow linearly while the
+  voice speaks: 2% · THE GOAL to ≈ 35 YEARS on "thirty-five", 3.7% · 12 MONTHS TO SEPT 2026 (verdigris) to ≈ 19 YEARS on
+  "nineteen"; at each bar's end one bill turns half hollow (ONE BILL BUYS HALF); a years axis; YEARS TO DOUBLE = LN 2 ÷
+  LN (1 + RATE); three people on "everyone" who move apart on "same" (one up, verdigris; one down, grey: a lead into
+  chapter V); the arrow out (down-left) on "way". Last key `E(74) − 0.15`. Then hallmark IV (GOAL 2% / RATES 3¾–4% · NOV
+  25, 2026) and medallion V.
+
+### What chapter 5 contains (`chapters/ch05.py`, slots 32-37, along the bottom and up the left side)
+
+- A (75-77) RATE PER YEAR · WHAT THE MONEY EARNS VS PRICES: a hollow verdigris seal LOSE on "losers" (a dashed ? slot on
+  arrival); CASH SAVERS on "cash" (CASH AT HOME, / LOW-RATE ACCOUNTS); three columns on one scale (160 px a point): CASH 0%
+  (NO INTEREST) on "drawer", SAVINGS (its bar on "account"; US AVG, NOV 16), PRICES +3.7% (CPI-U, TO SEPT 2026) jumps on
+  "inflation"; on "loses" a dashed verdigris line at the prices level and the gaps under it hatched, BEHIND PRICES; 0.39%
+  (verdigris) on "zero", ringed on "according"; FDIC and BLS sources.
+- B (78-81) FIXED-RATE BORROWERS · AN EXAMPLE: P04 (PHOTO: HOUSE KEYS ON DOLLAR BILLS) with a solid verdigris seal WIN on
+  "winners" (the payoff of ch1's WHO WINS? · CHAPTER V tag); ASSUMED: 3% INFLATION on "three"; the payment as 20 bills (ONE
+  BILL = $100) in three rows, dim on arrival: START $2,000 on "two" (THE PAYMENT: 20 BILLS); YEAR 10 on "ten", the last 5.1
+  bills go hollow, ≈ $1,490 (verdigris) on "fourteen"; YEAR 20 on "twenty", the last 8.9 hollow, ≈ $1,100 on "eleven" (IN
+  TODAY'S PRICES); AN EXAMPLE, NOT A QUOTE · THE PAYMENT DEFLATED AT THE ASSUMED 3%, COMPOUNDED YEARLY · ONE BILL = $100.
+- C (82-84) THE TWIST · AN ILLUSTRATION: a beam balance (`Balance`), LENDER (a bank, 12 bills) and FIXED-RATE BORROWER (a
+  home, 4 bills); on "moves" three bills slide along the beam to the borrower's pan (9 / 7 left) and the beam tips 8° the
+  borrower's way, VALUE (verdigris); labels light on "lenders" / "borrowers"; on "cheaper" every bill left with the lender
+  turns 30 % hollow: THE BANK IS REPAID IN / DOLLARS THAT BUY LESS; THE TWIST IS BIGGEST WHEN: 1 INFLATION HIGHER / THAN
+  PEOPLE EXPECTED (struck on "higher"), 2 INCOME STILL / GROWING (on "income").
+- D (85-87) PAY VS PRICES · 12 MONTHS TO SEPT 2026: P05 (AN ILLUSTRATIVE PHOTO: / AN UNNAMED WORKER) with a cream seal IT
+  DEPENDS on "depends"; paper tags on one scale from the SEPT 2025 level (120 px a point; ch2 F's look as a callback): PAY
+  rises 3.0 on "rose", +3.0% on "three"; PRICES 3.7 on "Prices", +3.7% on "three point"; a hollow REAL PAY tag on "Real"
+  sinks 0.7 on "fell", −0.7% on "zero"; legend and BLS REAL EARNINGS, SEPT 2026 as notes.
+- E (88-89) THE SCOREBOARD · ROUGHLY: one sunk plate, three rows laid out dim with dashed ? seal slots: CASH SAVERS ·
+  LENDERS / EARNING LESS THAN PRICES RISE (drawer + bank) lights on "cash", LOSE on "lose"; FIXED-RATE BORROWERS /
+  REPAYING WITH CHEAPER DOLLARS (home) on "Fixed", WIN on "win"; WORKERS / DEPENDS ON PAY VS PRICES (person) on "Workers",
+  IT DEPENDS on "depending"; TENDENCIES, NOT RULES.
+- F (90-94) THE REAL RETURN · WHICH SIDE ARE YOU ON?: left, a sunk plate with the formula set as a fraction, laid out dim
+  and lit as the voice reads it (REAL RETURN = on "formula", 1 + RATE on "one", the bar on "divided", 1 + INFLATION, − 1
+  on "minus"); SHORTCUT, ≈ RATE − INFLATION (verdigris) on "rate"; line 94: $10,000 on "ten", ÷ 1.0374 on "divided",
+  ≈ $9,640 (verdigris) on "nine"; CPI-U: 324.8 TO 336.9 · ×1.0374. Right: THE DRAWER · CHAPTER I (100 bills, w 120, dim)
+  lights on "drawer", its last 3.6 bills go hollow on "lost"; −$360 (verdigris) on "three", BUYING POWER GONE; −$370 (RATE −
+  INFLATION) on "not", struck through on "seventy"; PRICES +3.74% on "three" (line 94); the arrow out (up-right) on "forty".
+  Last key `E(94) − 0.15`. Then hallmark V (REAL RETURN / ≈ RATE − INFLATION) and medallion VI.
+
+### What stage 4 must know (stage 3)
+
+- Chapter 6 starts at slot 40 (top right of the inner turn) and runs down the right side and along the bottom (`along`
+  of 6F = (−0.90, −0.43)): moves down, then left. Its station A appears in medallion VI's hold frame at the edge, as 4A and 5A
+  did: start its items at `L(95) - 0.1` (not `- 0.8`) or `margin.py` flags them.
+- Reusable now: `Seal` (ch6's four moves could be struck seals or Discs), `LitTxt` (lay a station out dim, light on the word),
+  `Units` drawers (ch6 A's three homes: the same 10 x 10 look as ch1 A / ch5 F), `Gauge`, `Ring`, `Balance` + `OnPan`.
+- `ctx.W` traps met in stage 3: W(66, "three") = "three and a half"; W(68, "three") = "three and three-quarters"; W(86,
+  "three", nth=1) = "three point seven"; W(91, "one", nth=1) = the second "one plus"; W(93, "not") = 365.47 (the "not" before
+  "three hundred and seventy"); W(94, "nine") = "nine thousand" (373.06); W(80, "ten") = "in ten years".
+- Rule 5: typed labels must not repeat 3+ spoken words; hyphenated words count as two for `rule4.py` (FIXED-RATE BORROWERS is
+  kept as the voice's category name). Spoken "if it stayed" made stage 1's `F.NOT_A_FORECAST` unusable in full: use
+  `F.NOT_FORECAST_S`.
+- Sound (stage 4): the new items cue their own sounds: `Seal` "stamp" (+ a small shake), `Balance` "whoosh" on the tip,
+  `Gauge` "whoosh" on the needle swing, `JumpBar` "whoosh", `Disc` "stamp" (ch4 B numerals: shake off), `Strike` "pencil"
+  (ch5 F's −$370), `Marker` "marker", `Tag` "slide", `Arrow` out "pencil".
+- Renders: the 720p drafts (3 workers, CRF 20) took about 7-8 min each: 79 s of film (draft_ch04, 72 MB) and 91 s
+  (draft_ch05, 84 MB). A probe sheet of 40-55 stills takes about 20-30 s; `strips.py` with 13 moves about 2.5 min.
+
+### Unsure (stage 3)
+
+- Ch4 C joins the four dated ranges with a dashed line (SELECTED DECISIONS ONLY · OTHER MEETINGS NOT SHOWN on screen): the
+  real path had many steps in between that the old research does not list.
+- Ch4 B's three reasons are short paraphrases of the St. Louis Fed post as the old spec summarises it (MEASUREMENT BIAS is
+  the old spec's own term); the small drawings are illustrations without figures.
+- Ch4 F's "ONE BILL BUYS HALF" restates "prices double" in the film's unit (no new figure). Its three people on line 74 are a
+  lead into chapter V, not data.
+- Ch5 C's 30 % hollow bills and the 8° tilt are a picture (labelled AN ILLUSTRATION · NO REAL AMOUNTS), not an amount.
+- Ch5 A shows cash as 0% (NO INTEREST): definitional, not a sourced rate.
+- FIXED-RATE BORROWERS is typed in ch5 B's header and E's scoreboard while the voice says it in lines 82 and 88 (a category
+  label; `rule4.py` lists it).
 
 ## Done (stage 2, 21 Dec 2026)
 
@@ -97,10 +231,11 @@ BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill 
 - D (46-48) AGAIN · 12 MONTHS TO SEPT 2026: four bars on one scale (52 px a point) over the dashed June 2022 bars (+42%,
   +60%): ENERGY +20.4% on "twenty" (the 3rd "twenty"), GASOLINE +34.2% on "thirty-four", ALL ITEMS +3.7% on "But", CORE
   (EX. FOOD, ENERGY) +2.6% (verdigris) on "two point six".
-- E (49-51) 3 · MONEY & CREDIT: lines 49-50 a CLOSE-UP (zoom 1.12-1.145) on the left half (an illustration): a bank, CHEAP
+- E (49-51) 3 · MONEY & CREDIT: (stage 3: the station now holds CENTRED for lines 49-50 and the FOMC excerpt waits dim on
+  the right from the arrival, lighting up on "Fed"; stage 2 had a close-up on the left half) an illustration: a bank, CHEAP
   LOANS on "cheap", bills flowing to a basket on "flows", SPENDING outruns OUTPUT on "outrun" (the overshoot hatched
-  verdigris); line 51 pulls back as the FOMC statement drops in (R2, a typeset excerpt of its real words, size 106) and
-  "primarily determined by monetary policy" is marked from "primarily".
+  verdigris); the FOMC statement (R2, a typeset excerpt of its real words, size 106) and "primarily determined by monetary
+  policy" marked from "primarily".
 - F (52-55) THE LOOP · AN ILLUSTRATION: three blank medallions on a ring round INFLATION; struck in turn: EXPECTATIONS (a
   rising chart) on "expect", WAGES UP (a worker) on "raises", PRICES UP (a shop) on "raise prices"; the ring's arrows draw
   on "workers", "Businesses", "cycle"; a verdigris bead runs round from "turning" (`Orbit`); ? on "who's"; the arrow out on
@@ -304,8 +439,8 @@ BILL = $100** (cream bills; buying power that is gone = a HOLLOW verdigris bill 
 | 1 I The quiet loss | `chapters/ch01.py` | 1-22 | 0.40 | 87.69 | 87.3 s | 264 | 0-5 (top, 12 -> 3 o'clock) | THE DRAWER, ONE YEAR / −$360 · NO BILL TAKEN | BUILT (stage 1) |
 | 2 II A century of prices | `chapters/ch02.py` | 23-37 | 89.69 | 148.33 | 58.6 s | 179 | 8-13 | A 1913 DOLLAR / ≈ 3¢ OF BUYING POWER | BUILT (stage 2) |
 | 3 III What causes it | `chapters/ch03.py` | 38-55 | 150.33 | 213.27 | 62.9 s | 171 | 16-21 | DEMAND · SUPPLY · CREDIT / + EXPECTATIONS | BUILT (stage 2) |
-| 4 IV The Fed's brake | `chapters/ch04.py` | 56-74 | 215.27 | 287.60 | 72.3 s | 225 | 24-29 | GOAL 2% / RATES 3¾–4% · NOV 25, 2026 | placeholder |
-| 5 V Who wins, who loses | `chapters/ch05.py` | 75-94 | 289.60 | 374.57 | 85.0 s | 263 | 32-37 | REAL RETURN / ≈ RATE − INFLATION | placeholder |
+| 4 IV The Fed's brake | `chapters/ch04.py` | 56-74 | 215.27 | 287.60 | 72.3 s | 225 | 24-29 | GOAL 2% / RATES 3¾–4% · NOV 25, 2026 | BUILT (stage 3) |
+| 5 V Who wins, who loses | `chapters/ch05.py` | 75-94 | 289.60 | 374.57 | 85.0 s | 263 | 32-37 | REAL RETURN / ≈ RATE − INFLATION | BUILT (stage 3) |
 | 6 VI What you can do | `chapters/ch06.py` | 95-117 | 376.57 | 474.29 | 97.7 s | 316 | 40-45 | KEEP PACE / MEASURE IT (struck at t_final) | placeholder |
 | Finale | `chapters/finale.py` | 118-119 | 477.49 | 480.64 | 3.2 s + 12.44 s tail (end 493.09) | 12 | the pull-back (474.3-477.0) to the whole coin | | placeholder |
 
@@ -419,7 +554,8 @@ Scratch tools (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-5
 
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns in and out), 720p drafts;
       fixes to chapter 1 (the copper, E's empty bar, C's grey bill); STATE.md updated (21 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5, probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p drafts; STATE.md updated.
+- [x] Stage 3: chapters 4 and 5, probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p drafts; ch3 E centred;
+      STATE.md updated (21 Dec 2026).
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (score: `make_score.py` as in L023), full 1080p
       render and review, `credits.md`, `meta.json` `thumb_t`, `tools/film_spec.py`.
 - [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job.

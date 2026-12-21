@@ -329,3 +329,66 @@ SRC_FED = "FOMC, STATEMENT ON LONGER-RUN GOALS AND MONETARY POLICY STRATEGY"
 Q_FED_KICKER = f"FOMC · LONGER-RUN GOALS · REAFFIRMED {GOAL_REAFFIRMED} · TYPESET EXCERPT"
 Q_FED_MARK = "primarily determined by monetary policy"
 assert Q_FED_MARK in Q_FED
+
+# ==================================================================== film-only checks (stage 3, 21 Dec 2026)
+# Arithmetic on the verbatim figures above only (on-screen forms for chapters 4 and 5). Every one asserted.
+
+# ---- ch4 A: the goal and its measure
+SRC_GOAL = SRC_FED + " · ADOPTED " + GOAL_SINCE
+# ---- ch4 B: why 2% and not 0% (the St. Louis Fed's three reasons; no figures)
+SRC_STL = "FEDERAL RESERVE BANK OF ST. LOUIS, OPEN VAULT BLOG, JAN 16, 2019"
+STL_TITLE = "THE FED'S INFLATION TARGET: WHY 2 PERCENT?"                     # the post's title [STL]
+# ---- ch4 C / D: the key rate's target range at the dated decisions (in % points; the chart's bands)
+_pts = lambda rg: (round(rg[0] * 100, 4), round(rg[1] * 100, 4))           # noqa: E731  (fractions -> % points)
+RATE_BANDS = [("MAR 2022", _pts((0.0, RATE_2022_TOP_BEFORE)), RATES[0][1], "BEFORE THE FIRST HIKE"),
+              ("JUL 2023", _pts(RATE_2023), RATES[1][1], "PEAK"),
+              ("SEPT 2024", _pts(RATE_SEP24), RATES[2][1], "FIRST CUT"),
+              ("DEC 2025", _pts(RATE_DEC25), RATES[3][1], "AFTER THE CUTS")]
+RATE_MONTHS = {"MAR 2022": 0, "JUL 2023": 16, "SEPT 2024": 30, "DEC 2025": 45, "SEPT 2026": 54, "OCT 2026": 55}   # months after Mar 2022
+_MON = {"MAR": 3, "JUL": 7, "SEPT": 9, "OCT": 10, "DEC": 12}
+assert all(v == (int(k.split()[1]) - 2022) * 12 + _MON[k.split()[0]] - 3 for k, v in RATE_MONTHS.items())
+for (_d, (_lo, _hi), _s, _n) in RATE_BANDS:
+    assert abs(_hi - _lo - 0.25) < 1e-9, _d                                   # every range is a quarter point wide
+assert [b[2] for b in RATE_BANDS] == ["0–¼%", "5¼–5½%", "4¾–5%", "3½–3¾%"]
+assert RATE_BANDS[1][1] == (5.25, 5.5) and RATE_BANDS[2][1] == (4.75, 5.0) and RATE_BANDS[3][1] == (3.5, 3.75)
+RATE_NOW = _pts(RATE_SEP26)                      # 3.75 .. 4.0
+RATE_NOW_S = RATES[4][1]                                                      # "3¾–4%"
+assert RATE_NOW == (3.75, 4.0) and RATE_NOW_S == "3¾–4%" and RATES[5][1] == RATE_NOW_S          # held Oct 28, 2026
+STEP_S = "+¼ POINT"
+assert abs(RATE_NOW[0] - RATE_BANDS[3][1][0] - 0.25) < 1e-9                  # Dec 2025 -> Sept 2026: a quarter point up
+RATE_RAISED, RATE_HELD = "SEPT 16, 2026", "OCT 28, 2026"
+Q_ELEVATED = "Inflation remains elevated"                                     # [FOMC] Sep 16, 2026 statement, its words
+SRC_FOMC = "FOMC STATEMENTS: MAR 16, 2022 · JUL 26, 2023 · SEPT 18, 2024 · DEC 10, 2025"
+SRC_FOMC26 = "FOMC STATEMENTS: SEPT 16, 2026 · OCT 28, 2026 · TARGET RANGE OF THE KEY RATE"
+# ---- ch4 F: doubling times (the voice's "about every thirty-five / nineteen years")
+DBL_V = (dbl_2, dbl_37)                                                       # 35.0 and 19.1 years
+DBL_YRS_S = (f"≈ {DBL_S[0]} YEARS", f"≈ {DBL_S[1]} YEARS")
+assert DBL_YRS_S == ("≈ 35 YEARS", "≈ 19 YEARS") and abs(dbl_2 - 35.0) < 0.1 and abs(dbl_37 - 19.1) < 0.1
+assert abs((1 + FED_TARGET) ** dbl_2 - 2) < 1e-9 and abs((1 + YOY_SEP26) ** dbl_37 - 2) < 1e-9
+DBL_MATH = "YEARS TO DOUBLE = LN 2 ÷ LN (1 + RATE)"
+NOT_FORECAST_S = NOT_A_FORECAST.split(" · ")[1]                               # "SIMPLE MATH, NOT A FORECAST"
+assert NOT_FORECAST_S == "SIMPLE MATH, NOT A FORECAST"
+
+# ---- ch5 A: cash savers (the rates per year, % points: cash 0, the FDIC average 0.39, prices 3.7)
+SAV_V = SAVINGS_AVG * 100
+assert abs(SAV_V - 0.39) < 1e-9 and SAV_S == "0.39%" and SAV_V < YOY_SEP26 * 100
+SRC_FDIC = "FDIC NATIONAL RATES, NOV 16, 2026 (SAVINGS)"
+# ---- ch5 B: the $2,000 payment as 20 bills; what it is worth in today's prices after 10 / 20 years (3% assumed)
+PAY_BILLS = PAY / BILL                                                        # 20 bills
+PAY10_BILLS, PAY20_BILLS = pay10 / BILL, pay20 / BILL                         # 14.88 and 11.07 bills
+assert PAY_BILLS == 20 and 14.8 < PAY10_BILLS < 14.95 and 11.0 < PAY20_BILLS < 11.1
+ASSUMED_S = f"ASSUMED: {INF_EX * 100:.0f}% INFLATION"                         # "ASSUMED: 3% INFLATION"
+assert ASSUMED_S == "ASSUMED: 3% INFLATION"
+# ---- ch5 D: pay vs prices, 12 months to Sept 2026 (the tags move by these % points)
+WAGE26_V = (AHE_SEP26 * 100, YOY_SEP26 * 100, REAL_AHE_SEP26 * 100)           # 3.0, 3.7, -0.7
+assert [round(v, 1) for v in WAGE26_V] == [3.0, 3.7, -0.7]
+SRC_RE26 = "BLS REAL EARNINGS, SEPT 2026 (RELEASED OCT 14, 2026)"
+# ---- ch5 F: the formula and the drawer's math
+R_PLUS = "+" + R_S                                                            # "+3.74%" (the unrounded index ratio)
+R4_S = f"{r:.4f}"                                                             # "1.0374"
+assert R_PLUS == "+3.74%" and R4_S == "1.0374" and DIV_S == f"{P_S} ÷ {R4_S} ≈ {KEPT_S[2:]}"
+EXACT_V = (1 / r - 1) * 100                                                   # -3.6 %: the real return of cash, exact
+SHORT_V = (0 - YOY_SEP26) * 100                                               # -3.7 %: the shortcut (rate 0 minus inflation)
+assert round(EXACT_V, 1) == -3.6 and round(SHORT_V, 1) == -3.7
+assert round(P * -EXACT_V / 100, -1) == 360 and round(P * -SHORT_V / 100) == 370      # -$360 (the drawer) vs -$370
+IDX_STEP_S = f"{IDX0_S} TO {IDX1_S}  ·  ×{R4_S}"                              # "324.8 TO 336.9 · ×1.0374"
