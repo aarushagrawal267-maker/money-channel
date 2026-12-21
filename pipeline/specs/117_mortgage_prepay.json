@@ -1,0 +1,131 @@
+{
+ "id": "117_mortgage_prepay",
+ "film": true,
+ "format": "short",
+ "title": "One Extra Mortgage Payment a Year: $143K Saved?",
+ "description": "What does one extra mortgage payment a year save? On a $400,000, 30-year fixed loan at 7.28% (the US average as of Nov 19, 2026), the monthly payment is about $2,737 and total interest comes to about $585,000, more than the amount borrowed. Making one extra monthly payment each year pays the loan off in 23 years and 9 months, about 6 years early, and cuts total interest to about $442,000: about $143,000 saved, for about $63,000 of extra payments.\n\nThe math (our example): monthly payment = $400,000 × r ÷ (1 − (1 + r)^−360), with r = 7.28% ÷ 12, which gives $2,736.85 (principal and interest only). Each month's interest is the balance × 7.28% ÷ 12, so money that goes straight to the balance stops costing interest from then on. We ran the loan month by month twice: 12 payments a year (360 payments, $585,266 of interest), and the same loan with one extra full payment ($2,736.85) applied to principal every 12th month (paid off in month 285, $442,057 of interest, $143,209 less).\n\nRate source: Freddie Mac Primary Mortgage Market Survey (freddiemac.com/pmms), 30-year fixed-rate average of 7.28% as of November 19, 2026. Rates change weekly, so this is a dated example: your rate and your numbers will differ.\n\nAssumptions (our own example): principal and interest only (no property tax, insurance or PMI), the extra payment is made once a year and applied fully to principal, and the rate stays fixed for the whole loan. Interest saved is in plain dollars, not adjusted for inflation or for what that money could have earned elsewhere.\n\nBefore you prepay: check that your loan has no prepayment penalty, keep an emergency fund, pay off higher-interest debt first, and ask your lender to apply extra payments to principal.\n\nIn the video, the tape measure stands for the loan's term (1 foot = 1 year, 1 inch = 1 monthly payment) and the strips of tape are drawn to scale (one length per dollar). Everything on screen is drawn for this video except one photo of a house (credited below). No lender or product is shown or recommended.\n\nFor education only. Not financial advice.\n\n#mortgage #homebuying #personalfinance #debtfree",
+ "tags": [
+  "extra mortgage payment",
+  "pay off mortgage early",
+  "mortgage prepayment",
+  "one extra payment a year",
+  "mortgage interest",
+  "30 year mortgage",
+  "mortgage rates",
+  "personal finance",
+  "money math"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Un pago extra de hipoteca al año: ¿$143K ahorrados?",
+   "summary": "Hipoteca de 400.000 dólares a 30 años al 7,28% (promedio de EE. UU. al 19 de noviembre de 2026, Freddie Mac): cuota de unos 2.737 dólares al mes e intereses de unos 585.000. Con un pago extra al año se liquida en 23 años y 9 meses, unos 6 años antes, y los intereses bajan a unos 442.000: unos 143.000 dólares ahorrados. Antes, revisa si hay penalización por pago anticipado, ten un fondo de emergencia y pide que el extra vaya al capital. Ejemplo fechado; no es asesoría financiera."
+  },
+  "pt": {
+   "title": "Uma parcela extra do financiamento por ano: US$143 mil?",
+   "summary": "Financiamento de US$ 400 mil em 30 anos a 7,28% (média dos EUA em 19 de novembro de 2026, Freddie Mac): parcela de cerca de US$ 2.737 e juros de cerca de US$ 585 mil. Com uma parcela extra por ano, quita em 23 anos e 9 meses, uns 6 anos antes, e os juros caem para cerca de US$ 442 mil: uns US$ 143 mil economizados. Antes, veja se há multa por pagamento antecipado, tenha uma reserva de emergência e peça que o extra abata o principal. Exemplo datado; não é consultoria financeira."
+  },
+  "hi": {
+   "title": "साल में एक एक्स्ट्रा होम लोन किस्त: $143K की बचत?",
+   "summary": "$400,000 का 30 साल का होम लोन, 7.28% ब्याज (19 नवंबर 2026 को अमेरिका का औसत, Freddie Mac): किस्त करीब $2,737 महीना और कुल ब्याज करीब $585,000। साल में एक एक्स्ट्रा किस्त देने से लोन 23 साल 9 महीने में, यानी करीब 6 साल पहले खत्म होता है और ब्याज करीब $442,000 रह जाता है: लगभग $143,000 की बचत। पहले प्रीपेमेंट पेनल्टी देखें, इमरजेंसी फंड रखें और बैंक से कहें कि एक्स्ट्रा पैसा मूलधन में जाए। तारीख वाला उदाहरण; वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "Satu Cicilan KPR Ekstra per Tahun: Hemat $143 Ribu?",
+   "summary": "KPR 400.000 dolar tenor 30 tahun bunga 7,28% (rata-rata AS per 19 November 2026, Freddie Mac): cicilan sekitar 2.737 dolar per bulan dan total bunga sekitar 585.000 dolar. Dengan satu cicilan ekstra per tahun, lunas dalam 23 tahun 9 bulan, sekitar 6 tahun lebih cepat, dan bunga turun menjadi sekitar 442.000 dolar: hemat sekitar 143.000 dolar. Sebelumnya, cek denda pelunasan dipercepat, siapkan dana darurat, dan minta pembayaran ekstra masuk ke pokok. Contoh bertanggal; bukan saran keuangan."
+  },
+  "de": {
+   "title": "Eine Extra-Rate pro Jahr: 143.000 $ Zinsen gespart?",
+   "summary": "Hypothek über 400.000 $, 30 Jahre, 7,28 % (US-Durchschnitt am 19. November 2026, Freddie Mac): Rate rund 2.737 $ im Monat, Zinsen insgesamt rund 585.000 $. Mit einer zusätzlichen Monatsrate pro Jahr ist sie nach 23 Jahren und 9 Monaten getilgt, rund 6 Jahre früher, und die Zinsen sinken auf rund 442.000 $: etwa 143.000 $ gespart. Vorher prüfen: keine Vorfälligkeitsgebühr, Notgroschen vorhanden, die Extra-Zahlung geht in die Tilgung. Beispiel mit Stand; keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Une mensualité de prêt en plus par an : 143 000 $ ?",
+   "summary": "Prêt immobilier de 400 000 $ sur 30 ans à 7,28 % (moyenne américaine au 19 novembre 2026, Freddie Mac) : mensualité d'environ 2 737 $ et environ 585 000 $ d'intérêts. Avec une mensualité en plus par an, il est soldé en 23 ans et 9 mois, environ 6 ans plus tôt, et les intérêts tombent à environ 442 000 $ : environ 143 000 $ économisés. Avant : vérifiez les pénalités de remboursement anticipé, gardez une épargne de précaution et demandez que le supplément aille au capital. Exemple daté ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "≈$143K",
+  "line": "One extra payment a year",
+  "color": "green"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "One extra mortgage payment a year can save about one hundred forty-three thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say you borrow four hundred thousand dollars for thirty years,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "at seven point two eight percent, the US average in late November.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's twenty-seven hundred thirty-seven dollars a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Interest alone: about five hundred eighty-five thousand. More than you borrowed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now pay thirteen times a year, not twelve.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The extra goes straight to the balance, so interest shrinks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Paid off in twenty-three years and nine months: about six years early.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Interest falls to about four hundred forty-two thousand. That's one hundred forty-three thousand saved.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, check your loan has no prepayment penalty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep an emergency fund, and clear higher-interest debt first.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then ask your lender to apply the extra to principal.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/single_family_home_brick.jpg"
+   }
+  }
+ ]
+}

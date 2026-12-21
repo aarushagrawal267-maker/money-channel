@@ -2604,5 +2604,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "117_mortgage_prepay",
+    "video_id": "fBO4aAp6Pf4",
+    "url": "https://youtu.be/fBO4aAp6Pf4",
+    "title": "One Extra Mortgage Payment a Year: $143K Saved?",
+    "uploaded_at": "2026-12-21T08:47:35Z",
+    "publish_at": "2026-12-30T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

@@ -147,3 +147,7 @@
   complete.** Kit tip from its agent: tile textures with drawImageRect, not skia image shaders (2-3 s/frame -> 0.25 s).
   Next: 117 mortgage prepay (old 048, Wed 30 Dec 06:30), then Starbucks (old 060, Wed 18:30), S&P top 10 (old 072,
   Wed 22:30); long for Fri 1 Jan 23:30 (next long topic: L004 credit cards business).
+- 117 mortgage prepay (old 048; look "the drywall and tape measure", 1 ft = 1 year, painter's-tape money strips,
+  stencilled numbers) uploaded https://youtu.be/fBO4aAp6Pf4, airs Wed 30 Dec 06:30 IST. Rate kept at the old 7.28%
+  (Freddie Mac, Nov 19, 2026), dated on screen ("late November" in the voice) per the owner's old-research-only
+  order. Next: 118 Starbucks (old 060, Wed 18:30), then S&P top 10 (old 072, Wed 22:30).

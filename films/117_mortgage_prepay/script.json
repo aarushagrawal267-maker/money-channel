@@ -1,0 +1,172 @@
+{
+ "title": "One Extra Mortgage Payment a Year: $143K Saved?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One extra mortgage payment a year can save about $143,000.",
+     "spoken": "One extra mortgage payment a year can save about one hundred forty-three thousand dollars.",
+     "hero": "frame 0: the top of a tall unfinished drywall wall under a work light. Stencil-sprayed ONE EXTRA / PAYMENT A YEAR (black) and ≈$143,000 (green) + pencil INTEREST SAVED? · $400,000 MORTGAGE · 30 YEARS · 7.28%; a 30-ft tape measure hooked over a screw at the top runs down the left of the frame; ≈$143,000 swells on 'one hundred'",
+     "typed": "ONE EXTRA PAYMENT A YEAR · ≈$143,000 · INTEREST SAVED? · $400,000 MORTGAGE · 30 YEARS · 7.28%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_loan",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Say you borrow $400,000 for 30 years,",
+     "spoken": "Say you borrow four hundred thousand dollars for thirty years,",
+     "hero": "down to B: a photo of a house taped to the wall with blue painter's tape; $400,000 sprayed on 'four'; on 'thirty' the camera pulls back down the whole wall: the tape hangs 30 ft to its case, pencil 1 FT = 1 YEAR · 1 INCH = 1 PAYMENT, 30′ = 30 YEARS = 360 PAYMENTS by the case",
+     "typed": "$400,000 · BORROWED · 1 FT = 1 YEAR · 1 INCH = 1 MONTHLY PAYMENT · 30′ = 30 YEARS · 360 PAYMENTS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_rate",
+   "lines": [
+    {
+     "id": 3,
+     "text": "at 7.28%, the US average in late November.",
+     "spoken": "at seven point two eight percent, the US average in late November.",
+     "hero": "push into C (right column): 7.28% sprayed on 'seven'; a strip of painter's tape note 30-YEAR FIXED · US AVERAGE and pencil FREDDIE MAC · AS OF NOV 19, 2026 · RATES CHANGE WEEKLY",
+     "typed": "7.28% · 30-YEAR FIXED · US AVERAGE · FREDDIE MAC · AS OF NOV 19, 2026 · RATES CHANGE WEEKLY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_pay",
+   "lines": [
+    {
+     "id": 4,
+     "text": "That's $2,737 a month.",
+     "spoken": "That's twenty-seven hundred thirty-seven dollars a month.",
+     "hero": "down C: $2,737 sprayed on 'twenty-seven' (??? until then), A MONTH; pencil PRINCIPAL + INTEREST ONLY (NO TAX OR INSURANCE)",
+     "typed": "$2,737 · A MONTH · PRINCIPAL + INTEREST ONLY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_interest",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Interest alone: about $585,000. More than you borrowed.",
+     "spoken": "Interest alone: about five hundred eighty-five thousand. More than you borrowed.",
+     "hero": "down to D: two torn strips of tape to scale: blue BORROWED $400,000 (lands at line start), red INTEREST ≈$585,000 torn off the roll on 'five'; a pencil bracket marks the red overhang past the blue on 'More': MORE THAN THE LOAN",
+     "typed": "BORROWED · $400,000 · INTEREST · OVER 30 YEARS · ≈$585,000 · MORE THAN THE LOAN",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_13",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Now pay 13 times a year, not 12.",
+     "spoken": "Now pay thirteen times a year, not twelve.",
+     "hero": "left to E beside the tape: PAYMENTS A YEAR; pencil tally of twelve strokes, the thirteenth in green spray on 'thirteen'; 13 sprayed green, NOT 12 struck in pencil on 'twelve'; pencil THE 13TH = ONE EXTRA $2,737",
+     "typed": "PAYMENTS A YEAR · 13 · NOT 12 · THE 13TH = ONE EXTRA $2,737",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_balance",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The extra goes straight to the balance, so interest shrinks.",
+     "spoken": "The extra goes straight to the balance, so interest shrinks.",
+     "hero": "down E: pencil INTEREST THIS MONTH = BALANCE × 7.28% ÷ 12; a pencil arrow chain EXTRA → BALANCE ↓ → INTEREST ↓, each arrow on its word",
+     "typed": "INTEREST THIS MONTH = BALANCE × 7.28% ÷ 12 · EXTRA → BALANCE ↓ → INTEREST ↓",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_payoff",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Paid off in 23 years and 9 months: about 6 years early.",
+     "spoken": "Paid off in twenty-three years and nine months: about six years early.",
+     "hero": "down to F, the bottom of the tape: the case reels up the blade from 30′ to 23′ 9″ on 'Paid off'; 23 YRS 9 MO sprayed on 'twenty-three'; the old 30′ end left as a pencil outline, bracket ≈6 YEARS EARLY on 'six'",
+     "typed": "23′ 9″ · 23 YRS 9 MO · 30′ · ≈6 YEARS EARLY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_saved",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Interest falls to about $442,000. That's $143,000 saved.",
+     "spoken": "Interest falls to about four hundred forty-two thousand. That's one hundred forty-three thousand saved.",
+     "hero": "right to D: the red strip is torn at the $442,000 mark on 'falls'; ≈$585,000 struck, ≈$442,000 written on 'four'; the torn-off piece peels away and ≈$143,000 SAVED is sprayed green on 'one hundred'; pencil FOR ≈$63,000 OF EXTRA PAYMENTS; then the camera pulls back over the whole wall",
+     "typed": "≈$442,000 · ≈$143,000 · SAVED · FOR ≈$63,000 OF EXTRA PAYMENTS",
+     "gap_after": 0.75
+    }
+   ]
+  },
+  {
+   "take": "T10_penalty",
+   "lines": [
+    {
+     "id": 10,
+     "text": "First, check your loan has no prepayment penalty.",
+     "spoken": "First, check your loan has no prepayment penalty.",
+     "hero": "up to G (right column, top): BEFORE YOU PREPAY sprayed; pencil checkbox NO PREPAYMENT PENALTY? ticked green on 'penalty'",
+     "typed": "BEFORE YOU PREPAY · NO PREPAYMENT PENALTY?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_fund",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Keep an emergency fund, and clear higher-interest debt first.",
+     "spoken": "Keep an emergency fund, and clear higher-interest debt first.",
+     "hero": "G: checkbox EMERGENCY FUND IN PLACE ticked on 'emergency'; HIGHER-INTEREST DEBT PAID OFF ticked on 'debt'",
+     "typed": "EMERGENCY FUND IN PLACE · HIGHER-INTEREST DEBT PAID OFF",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_lender",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Then ask your lender to apply the extra to principal.",
+     "spoken": "Then ask your lender to apply the extra to principal.",
+     "hero": "G: a strip of blue painter's tape with LENDER: EXTRA GOES TO PRINCIPAL, ticked on 'principal'; then a whip left onto the frame-0 key of the hook (the Short loops)",
+     "typed": "LENDER: EXTRA GOES TO PRINCIPAL",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 048_mortgage_prepay (owner order: no new research). The rate, its source comment, the example loan, the amortisation code and every assert are copied from pipeline/specs/048_mortgage_prepay.py; facts.py re-runs them and pins every on-screen string.",
+  "Freddie Mac Primary Mortgage Market Survey (freddiemac.com/pmms, read 2026-11-25): 'The 30-year fixed-rate mortgage averaged 7.28% as of November 19, 2026, up from last week when it averaged 7.11%. A year ago at this time, the 30-year FRM averaged 6.26%.' -> line 3 (7.28%, shown dated AS OF NOV 19, 2026; 'late November' spoken). The survey is weekly: on screen 'RATES CHANGE WEEKLY'.",
+  "Example loan (ours, old spec): $400,000, 30-year fixed, 7.28%, principal and interest only (no property tax, insurance or PMI). Payment = 400,000 × r / (1 − (1 + r)^−360), r = 0.0728/12 -> $2,736.85 ≈ $2,737 (line 4; the old spec said 'about twenty-seven hundred forty', assert 2,735 < pay < 2,740). Interest over 360 payments = 360 × 2,736.85 − 400,000 = $585,265.69 ≈ $585,000 (line 5), more than the $400,000 borrowed.",
+  "Extra payment (old spec's amortise(True)): one more full monthly payment ($2,736.85) goes to principal each 12th month. Payoff in month 285 = 23 years 9 months (line 8), 75 months (6.25 years) before month 360: 'about six years early'. Total interest $442,056.94 ≈ $442,000 (line 9); saved $585,265.69 − $442,056.94 = $143,208.75 ≈ $143,000 (lines 1, 9); extra paid $62,947.53 ≈ $63,000 (on screen, line 9).",
+  "Mechanism (old spec's code, i = balance × r each month): 'INTEREST THIS MONTH = BALANCE × 7.28% ÷ 12' (line 7). Old spec scene: 'The extra goes straight to the balance, so interest shrinks.'",
+  "Before prepaying (old spec description): check your loan has no prepayment penalty, tell your lender to apply extra money to principal, keep an emergency fund and pay off higher-interest debt first. Interest saved is in plain dollars, not adjusted for inflation or for what that money could have earned elsewhere (description). -> lines 10-12.",
+  "The tape measure is the loan term: 1 ft = 1 year, 1 inch = 1 monthly payment; 30 ft = 360 payments; the payoff, 285 months, reads 23 ft 9 in. The strips of tape are to scale (one length per dollar): borrowed 0.684 of the interest strip, the tear at 0.755 ($442,057 of $585,266), the torn-off piece 0.245 ($143,209).",
+  "Voice: Chatterbox reads plain words; numbers are words in 'spoken'; captions show 'text'.",
+  "Line 9 was first voiced 'Interest falls to about four hundred forty-two thousand: one hundred forty-three thousand saved.'; small.en and medium.en (beam 5) split the numbers ('$400,042,000', '400 AL42,000'), so it was reworded with 'That's' and re-voiced alone (21 Dec)."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A brick single-family house (Flickr: 'Lincoln Square Single Family Homes'), cropped to the house",
+   "kind": "photo",
+   "file": "P01_single_family_home_brick.jpg",
+   "asset": "single_family_home_brick",
+   "credit": "LincolnSquareInsider",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/19810784@N05/10580435183",
+   "license_ok": true,
+   "crop": [
+    0.12,
+    0.02,
+    0.86,
+    0.82
+   ]
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "Everything on screen except photo P01 is drawn in code for this film (make_board.py, scene.py): the drywall wall, its taped and mudded seams and screw dabs, the 30-ft tape measure (blade, end hook, screw and case; no brand), the stencil-sprayed headings and numbers, the carpenter's-pencil notes, tallies, arrows, brackets and checkboxes, and the strips of painter's tape. No lender, product, brand or logo is shown; no document is drawn.",
+  "To scale: the tape is the loan's term at 1 ft = 1 year and 1 inch = 1 monthly payment (30 ft = 360 payments); the case reels up to 23 ft 9 in = 285 months. The strips of tape are one length per dollar: blue $400,000 borrowed = 0.684 of the red interest strip ($585,266); the red strip is torn at $442,057 (0.755) and the torn-off piece is the $143,209 saved (0.245).",
+  "Every figure on screen comes from facts.py (the old spec 048's Freddie Mac rate, example loan, amortisation code and asserts): 7.28% as of Nov 19, 2026; $400,000; 30 years = 360 payments; $2,737 a month; ≈$585,000 interest; 13 payments a year, not 12; the 13th = one extra $2,737; paid off in 23 yrs 9 mo (≈6 years early); ≈$442,000 interest; ≈$143,000 saved; ≈$63,000 of extra payments."
+ ]
+}

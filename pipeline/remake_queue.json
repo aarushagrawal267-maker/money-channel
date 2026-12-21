@@ -680,7 +680,7 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "117_mortgage_prepay"
   },
   {
@@ -748,7 +748,8 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "118_starbucks_bank"
   },
   {
    "old_id": "069_payday_loans",
