@@ -3,11 +3,13 @@
 Long cinematic film, 1920x1080, **7:34.5 (454.47 s)**, 108 lines, 1,348 spoken words, 6 takes. "Rent vs Buy a Home: The Full
 Math Nobody Shows You". Airs Mon 4 Jan 2027, 23:30 IST. Remake of `L009_rent_vs_buy` (owner order: OLD RESEARCH ONLY; no new
 research). Built in 4 stages by separate agents (stage 1: 24 Dec 2026).
-**STATE: STAGE 2 DONE.** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter
+**STATE: STAGE 3 DONE.** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter
 1. Stage 2 (24 Dec 2026): chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), built, probed, stripped, 720p drafts; the hook's
-thread loop in ch1 re-drawn so it crosses no label (see "Done (stage 2)"). Chapters 4-6 and the finale are still placeholders
-in `scene.py` (the camera visits their blocks over a TO BUILD line), so the film builds and probes end to end. Nothing is
-uploaded, scheduled, committed or pushed.
+thread loop in ch1 re-drawn so it crosses no label (see "Done (stage 2)"). Stage 3 (24 Dec 2026): chapters 4 and 5
+(`chapters/ch04.py`, `ch05.py`: the fees and the rules; the 30-year race sewn as ONE chart across row 5), built, probed,
+stripped, 720p drafts (see "Done (stage 3)"). Chapter 6 and the finale are still placeholders in `scene.py` (the camera visits
+their blocks over a TO BUILD line), so the film builds and probes end to end. Nothing is uploaded, scheduled, committed or
+pushed.
 
 Models for structure and quality: `films/L025_credit_cards_business/`, `films/L024_inflation/`, `films/L023_netflix_blockbuster/`
 (finished; the same 4-stage plan, the same `ctx` pattern, turns and end-screen method). This film must NOT look like them: it
@@ -368,6 +370,159 @@ button, an empty ring with four thread holes, = money gone for good). Years and 
 - The ch1 loop now circles the whole price panel (prices, their labels and the ≈ YEARS labels), not the two prices alone: no
   closed loop round the prices alone can avoid the labels. Its right edge is 18 world px from the ≈ YEARS labels.
 
+## Done (stage 3, 24 Dec 2026)
+
+- `facts.py`: a stage-3 block BELOW stage 2's (arithmetic on the verbatim figures only, every rounding asserted): ch4
+  `BUY_PCT_S` 3% / `SELL_PCT_S` 6%, `BUY_PATCHES` 3 / `COMM_PATCHES` 5.46 / `SELL_PATCHES` 6 (the doors: one patch = 1% of the
+  price), `SELL_COST == 2 × BUY_COST`, `SELL_YEAR` 5, `SELL_5_BTN` 29.35 / `FEES_5_BTN` 42.00 (= `CLOSE_BTN` 12.66 + 29.35; $13K +
+  $29K = $42K asserted on the rounded forms), `VALUE_Y` / `BAL_Y` (the home's value and the loan still owed, end of each year;
+  `BAL_Y[30]` = 0), `RENT_Y` (rent a month, years 1-30 = `ROWS[y][1]`), `CGT_S` 15%, `EXCL_JOINT_S` $500,000 / `EXCL_SINGLE_S`
+  $250,000, `GAIN_Y` (the home's profit if sold at the end of year y, the old spec's `GAIN`; year 0 = minus both fees),
+  `Y_JOINT_S` YEAR 29 (with stage 1's `Y_SINGLE_S` YEAR 19, `BE_SINGLE_S` YEAR 22); ch5 `LEAD_Y` (the buyer's lead = buyer −
+  renter net worth by year; negative to year 20, positive from 21; = −`gap`), `CROSS_X` 20.07 (where the drawn threads cross: a
+  position, never a label), `GAP0` / `GAP0_S` $38K (= 3% to buy + 6% to sell at once; $97K − $59K), `NW0_B_BTN` 59.07 /
+  `SELL0_BTN` 25.31 (59.07 + 12.66 + 25.31 = 97.04), `GAP5_BTN` 42.92 / `GAP10_BTN` 40.72, `NW5_S` ($184K, $141K) / `NW10_S`
+  ($282K, $241K) (their differences = $43K / $41K asserted), `OWN20_S` $3,855 / `RENT20_S` $3,933 / `RENT_OVER20_S` $78 (rent
+  passes owning in year 19: asserted), $908K + $126K = $1.034M asserted. `python3 films/L026_rent_vs_buy/facts.py`: all pass.
+- `items.py` (docstring updated, a stage-3 block at the end): `draw_thread`, `PatchDoor`, `RaceThreads`, `XStitch`, `SewnCurve`,
+  `Wedge`, `YearBars`, `Pocket`, `ButtonDrop`, `VBracket`, `HeadGap` (see the docstring). Nothing old changed.
+- `chapters/ch04.py`, `chapters/ch05.py` (each docstring lists its stations and hits).
+- `script.json` `hero` / `typed` of lines 54-85 rewritten to what is built (scratch `scratchpad/L026/s3/heroes_s3.py`; text,
+  spoken, gap_after, id, fact_notes asserted unchanged; written back with the file's own indent); `beats.md` re-made
+  (`make_beats.py`: 0 warnings, 7:34.5). It caught "AT 6% A YEAR" (line 65) and "+3% A YEAR" (line 66): now EARNING 6% YEARLY
+  and +3% YEARLY on 4E.
+- `photos.json`: R2 (stage 3's drawn explainers) added; R0b / R0c "where" updated; P05 (the FOR SALE sign, cropped: no agency
+  name) is now used (4B). Photos used: P01, P03 (ch1), P04 (2C), P08 (3D), P05 (4B). P02, P06, P07 are free for ch6 / the finale.
+  `LAYOUT.md`: ch4 / ch5 marked built, the photo table, R2. `meta.json` not touched.
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, travelled LEFT: 4A at x = 27,000 ... 4F at x = 0)
+- A (54-56), laid out at `L(54) − 0.6`: THE FEES · EACH DOOR = THE HOME IN 100 PATCHES · ONE PATCH = 1% OF THE PRICE: two PATCH
+  DOORS (3F's doors come back; leaf 5 x 20 patches, a lintel, a doorstep). IN lit on "Getting in"; 3% lands on "closing"
+  (CLOSING COSTS · ASSUMPTION, = $12,657 · CHAPTER I), the 3 threshold patches are marked in marigold and cut out (dark holes) on
+  "costs" (3 PATCHES CUT OUT). OUT lit on "out"; "?%" breathes from "more"; 5.46 patches marked and 5.46% lands on "five" (AGENT
+  COMMISSIONS; AVERAGE · CLEVER REAL ESTATE · 2026 EDITION lit on "survey"); on "six" the mark grows to 6 patches and 6% lands
+  (IN TOTAL · ASSUMPTION / AGENTS + OTHER COSTS); the 6 are cut out just before "sell" ends. Source note (Clever, Oct 26, 2026).
+- B (57-58): THE SALE · YEAR 5: P05 (PHOTO: A FOR SALE SIGN (ILLUSTRATIVE)) over 5 year-stitches sewn on "five" (+3% A YEAR ·
+  ASSUMED lit on "house"); the buyer's house lit on "house", VALUE IN YEAR 5 on "worth", $489K on "four" (FROM $421,900 · +3% A
+  YEAR); × 6% TO SELL on "Six" (29.3 horn buttons sew in), = $29K on "twenty-nine" and the buttons go missing (GONE AT THE SALE).
+- C (59-60): BOTH FEES · ONE BUTTON = $1,000: the buyer's house; $13K on "thirteen" (12.7 missing buttons fill the TO BUY · DAY
+  ONE grid) + $29K (B's 29.3 missing, laid out: TO SELL · YEAR 5); = $42K on "forty-two" (IN FEES · IF SOLD IN YEAR 5) and a
+  dashed marigold loop round both grids; on "win" the 42 turn into marigold rings ('lost' style): TO WIN BACK.
+- D (61-63): HOW THE BUYER CATCHES UP · 30 YEARS: left, the home's value sewn year by year on "Rising" (PRICES RISE · +3% A YEAR ·
+  ASSUMED, from $421,900) and the loan still owed sewn on "paying" (LOAN SHRINKS), the wedge between them fills (EQUITY);
+  middle, 30 indigo rent bars grow from "rent" (RENT +3% A YEAR, 0.12 px = $1) and one flat terracotta thread at $2,309 is sewn
+  across them on "mortgage" (THE PAYMENT), FIXED on "fixed"; right, C's 42 marigold rings: FEES · FIRST on "first" (a ping), a
+  needle sews four back from "Time", SLOWLY on "slowly" (AN ILLUSTRATION). Note: the model's value / loan / rent.
+- E (64-66): THE RULES as a big linen sampler (cross-stitch border): 30 year-stitches sewn on "Thirty" (30 YEARS · ONE STITCH =
+  ONE YEAR); THE RULES lit on "rules"; three numbered rules laid out dim, each ring sewn and lit on its word: 1 WHO PAYS LESS EACH
+  MONTH INVESTS THE GAP ("invests"), EARNING 6% YEARLY ("six"); 2 RENT, PRICES, TAX, INSURANCE, REPAIRS ("Rent"), +3% YEARLY
+  ("three"); 3 AN EXAMPLE, NOT A FORECAST ("Assumptions"); right column SET EARLIER (20% DOWN · 7.28% FIXED, 3% TO BUY · 6% TO
+  SELL, REPAIRS 1% A YEAR, NO PMI (20% DOWN), NO INTEREST DEDUCTION, NO RENTERS INSURANCE).
+- F (67-71): CASHING OUT: left, THE RENTER (house lit on "renter"), 15% on "fifteen" and an indigo piece flies into a TAX
+  envelope, TAX ON THE GAINS / IRS TOPIC 409 on "tax"; THE BUYER (house lit on "buyer"), 6% on "six" and a terracotta piece flies
+  into a FEES pocket (TO SELL · ASSUMPTION). Right, THE HOME'S PROFIT IF SOLD (lit on "profit"): the $500,000 limit lit on
+  "married" ($500,000 · MARRIED · IRS TOPIC 701); the profit (`F.GAIN_Y`) sewn year by year from "profit" over 2 s with the 30
+  year-stitches (it starts just below $0: the fees); a ring and YEAR 29 where it passes $500,000 on "end"; the $250,000 limit lit
+  on "single" ($250,000 · SINGLE), a cross-stitch X and YEAR 19 on "nineteen"; IF SINGLE: BREAK-EVEN YEAR 22 on "later"; the arrow
+  out LEFT on "race". Last key `E(71) − 0.15`. Then U4 (IV · THE FEES / FEES COME FIRST / $42K IF SOLD IN YEAR 5), J5.
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, travelled RIGHT: 5A at x = 0 ... 5F at x = 27,000)
+- THE RACE is ONE chart sewn across the whole row (`items.RaceThreads`): year j at x = 720 j (year 0 at 5A's centre, year 30 at
+  5E's centre), two embroidery threads, one stitch a year (a small gap at each year boundary; a chalk tick a year and a chalk
+  level line wait ahead). The RENTER's thread (indigo) is kept LEVEL 261 px below the row's centre; the BUYER's (terracotta)
+  sits at `y_r − 0.006 × F.LEAD_Y[year]` (6 world px = $1,000): below the renter's by the renter's lead, crossing at ≈ 20.07,
+  above it after. So the distance between the threads is the gap in net worth, true to one scale; higher = more. The sewing head
+  follows keys: year 0 just after "fees" (line 74), 5 on "five" (75), 10 on "ten" (76), 12.4 on the arrival at C, 17.6 near
+  C's end, 20 on "twenty" (79), 25.3 at line 80's end, 30 on "thirty" (81): the threads are sewn over the patchwork gutters during
+  the glides, with a needle at each head.
+- A (72-74), laid out at `L(72) − 0.6`: THE RACE · NET WORTH IF EACH CASHED OUT; right, a legend lit on line 72 (TWO THREADS · ONE
+  SCALE: THE RENTER · KEPT LEVEL / THE BUYER · ABOVE IT = AHEAD / THE DISTANCE BETWEEN THEM = THE GAP IN NET WORTH, TO SCALE);
+  left, DAY ONE as two 10 x 10 button grids (1F's callback): the renter's 97 indigo on "Day one", $97K on "cash" (INVESTED); the
+  buyer's 59.1 terracotta on "buyer", $59K on "behind" (IF SOLD AT ONCE), the other 38 go missing on "fees" (12.7 to buy + 25.3
+  to sell at once); a marigold bracket between the two thread knots at YEAR 0 and $38K · THE FEES on "behind" / "fees".
+- B (75-76): THE RENTER'S LEAD · ONE BUTTON = $1,000: year 5 (x 3,600, the block's left content edge) and year 10 (x 7,200, its
+  right edge): a bracket between the threads and a dashed guide up to a grid of the lead in indigo buttons (42.9 / 40.7), YEAR 5
+  on "five", +$43K on "forty-three" (NET WORTH $184K VS $141K); YEAR 10 on "ten", +$41K on "forty-one" ($282K VS $241K).
+- C (77-78): WHY THE BUYER CATCHES UP: years 12-18 sewn slowly with a dashed marigold GAP bracket riding behind the needle
+  (`HeadGap`; no number); YEAR 15; four small samplers (years 10-20 each): RENT +3% A YEAR (indigo bars rise, lit on "Rent"), THE
+  PAYMENT $2,309 · FIXED (flat terracotta bars on the same scale, "mortgage" / "doesn't"), PRINCIPAL · A BIGGER SHARE EACH YEAR
+  (split year-patches, 3B's look, "pays"), THE HOUSE'S VALUE +3% A YEAR (bars rise, "growing").
+- D (79-80): THE CROSSING: the crossing sits at x ≈ 14,450, just inside D's left edge; ≈ YEAR 20 lands on "twenty" (upper left),
+  a marigold cross-stitch X + ping on "cross" with THE THREADS CROSS and a dashed leader; year 20 a month on one scale (0.45 px
+  = $1): RENT $3,933 on "rent" (YEAR 20 · A MONTH inside the strip), OWNING $3,855 on "owning", the rent's overhang ringed;
+  BUYER AHEAD on "pulls" while the buyer's thread climbs to year 25.
+- E (81-82): YEAR 30 · 360 OF 360 PAYMENTS MADE: sewn to year 30 (the threads end at E's centre); the buyer's house + LOAN: $0
+  OWED on "paid off"; a bracket from the renter's thread up to the buyer's end on "ahead", +$126K on "twenty-six" (BUYER AHEAD);
+  right, NET WORTH IN YEAR 30 (1B's question paid off, lit on "thirty"): THE BUYER $1.03M on "one point", THE RENTER $908K on
+  "nine", two strips on one scale (1.4 px = $1,000), the difference ringed in marigold.
+- F (83-85): THE CATCH: two pockets with chalk button slots, each by its house. The renter's fills with indigo buttons (one every
+  0.09 s) from "invests", ONLY IF INVESTED on "only"; on "don't" the buttons are lifted out (IF SPENT: THE POCKET EMPTIES); the
+  buyer's fills on "mortgage", FORCED SAVING on "forces", its opening is sewn shut in marigold just after "save" (EQUITY, BUILT
+  INTO EACH PAYMENT); A CHOICE under the renter on "Renting"; a big ? on "deal"; THE BIGGEST NUMBER · CHAPTER VI (1A's tease,
+  word for word) on "number"; the arrow out RIGHT on "does". Note: AN ILLUSTRATION. Last key `E(85) − 0.15`. Then U5 (V · THIRTY
+  YEARS / LINES CROSS ≈ YEAR 20 / ONLY IF THE RENTER INVESTS), J6 -> 6A (the ch6 placeholder).
+
+### Checked (stage 3, final code)
+- `out/contact_ch04.jpg` and `out/contact_ch05.jpg` (a still per line + the turns U3 -> J4 -> 4A and U4 -> J5 -> 5A, the hits, the
+  glides, U5 -> J6 -> 6A); `out/strips_ch04.jpg` (the turn 3->4, A->B ... E->F, the turn 4->5) and `out/strips_ch05.jpg` (the turn
+  4->5, A->B ... E->F, the turn 5->6 to the ch6 placeholder): every glide shows the patchwork between two blocks (in ch5 with the
+  race threads carried over it), no empty frame; 4A and 5A are not in the J holds; the joins are clean.
+- `scratchpad/L026/tools/checks.py films/L026_rent_vs_buy 216 342 0.2`: 0 findings (it found 4E's NO MORTGAGE-INTEREST DEDUCTION
+  at 19.9 px caps: now NO INTEREST DEDUCTION); `rule4.py ... 54 85`: nothing; `make_beats.py`: 0 warnings.
+- 720p drafts with voice: `out/draft_ch04.mp4` (214.8-289.0 s: from U3's embroidery through J4, ch4, U4, J5 to 5A) and
+  `out/draft_ch05.mp4` (285.3-344.2 s: from U4 through J5, ch5, U5, J6 to the ch6 placeholder), and frames pulled at the hit words
+  (+0.15 s; video time = film time − t0): `out/draft_ch04_frames.jpg` (38 hits) and `out/draft_ch05_frames.jpg` (38 hits): every
+  hit lands on its word.
+- Full-size frames looked at (`scratchpad/L026/s3/*.jpg`): every station of both chapters at 720p, 4A's doors and 5F's pocket at
+  1080p.
+- Fixed after the passes: 4A's IN holes were drawn BEFORE their marks (W(54, "costs") hit the line's first "costs": now nth=1)
+  and the OUT column ran past the right margin (5.46% line split); 4B's photo caption touched the photo and the +3% label (photo
+  up, stitches down); 4C's $42K label ran into the loop (smaller grids); 4D's SLOWLY sat on AN ILLUSTRATION and LOAN SHRINKS on
+  its curve; 4F's break-even and YEAR 29 labels sat on the $500,000 line / the curve, BELOW $0: THE FEES sat on the curve (removed),
+  TAX ON THE GAINS ran into IRS TOPIC 409 (re-spaced); the OUT holes were cut as the camera left (now just before "sell" ends);
+  5A's two sub-labels overlapped (INVESTED); 5C's sampler titles sat on the cross-stitch border (taller samplers) and the last
+  patch filled as the camera left (faster); 5E's house touched the note; 5F's A CHOICE ran into ONLY IF INVESTED (re-laid) and
+  the empty pockets read as blank cards before their buttons (chalk slots from the arrival).
+
+### What stage 4 must know (from stage 3)
+- Same key pattern as chapters 1-5 (first key `L(first) + 0.45 .. 0.5`, last `E(last) − 0.15`, glides of about 1.0 s, holds
+  drift zoom ×1.0 -> 1.036-1.04 and 10-35 px, `strength` 0.28). 6A sits 5,400 px from J6 (not in the J hold): lay it out at
+  `L(86) − 0.6`.
+- Ch5 ends on "So is buying a bad deal? Not necessarily. Watch what one number does." with a big ?, THE BIGGEST NUMBER · CHAPTER
+  VI (1A's tease repeated) and the arrow out RIGHT; U5 embroiders V · THIRTY YEARS / LINES CROSS ≈ YEAR 20 / ONLY IF THE RENTER
+  INVESTS; ch6 A opens "One number: the price-to-rent ratio": it should pay the tease off at once (e.g. light THE BIGGEST NUMBER
+  again over PRICE ÷ (RENT × 12)).
+- Ch6 F question 1 (−$43K IN YEAR 5) can call back 5B (+$43K and its 42.9 indigo buttons, `F.GAP5_BTN`) and 4B's sale in year 5.
+  Ch6 B's break-even stitch runs can reuse 5D's ≈ YEAR 20 / `XStitch`.
+- Station types used in ch4-5 (vary ch6): patch doors with holes (4A), photo + year stitches + buttons gone (4B), two missing-button
+  grids + loop (4C), two sewn curves with a wedge + year bars against a flat thread + rings sewn back (4D), a sampler of rules
+  (4E), pockets / envelope + a curve against two limit lines (4F), ONE race chart across a row with brackets (5A-E), button grids
+  of the lead (5B), four mini samplers (5C), a cross-stitch X + two strips (5D), two long strips (5E), button pockets (5F).
+- `ctx.W` substrings met: W(54, "costs", nth=1) (the plain "costs" is "Getting in COSTS"), W(81, "paid off"), W(82, "one point"),
+  W(80, "rent") / W(77, "Rent") (no clash here), W(84, "don't") (not "doesn't").
+- Sound (stage 4): the new items cue their own sounds: `PatchDoor` pop on a mark / pencil on a cut, `RaceThreads` a pencil when a
+  long stretch starts sewing, `XStitch` pencil, `SewnCurve` pencil, `YearBars` ticks, `Pocket` pencil when sewn shut,
+  `ButtonDrop` ticks when the stream starts, `VBracket` pencil; `Wedge`, `HeadGap` are silent. A soft "sewing" tick on the race's
+  glides (the threads cross the gutters) may suit.
+- Render speed (720p drafts, 3 workers): ch4's 74.2 s (2,226 frames) in 304 s, ch5's 58.9 s (1,767 frames) in 282 s (2.1-2.7
+  frames/s a worker); drafts 132 MB / 107 MB. Probe sheets of 45 stills: about 15 s; `checks.py` over 126 s: about 2 s.
+
+### Unsure (stage 3)
+- 5's race shows the GAP: the renter's thread is drawn level and the buyer's sits above or below it by the true gap (6 px =
+  $1,000), so both threads' absolute growth is not drawn; the absolute net worths are given as numbers at years 0 ($97K / $59K),
+  5 ($184K / $141K), 10 ($282K / $241K) and 30 ($1.03M / $908K). Two absolute threads on one honest scale would sit 40-50 px apart
+  for 20 years and cross at a near-flat angle; the legend says KEPT LEVEL and ABOVE IT = AHEAD. Worth a look by the owner.
+- The race's x-scale is one uniform 720 px a year across the row, so year 5 / 10 sit at 5B's content edges and the crossing just
+  inside 5D's left edge (the X and its label are inside the frame and the 5 % margin).
+- 4A shows the fees as patches of the CURRENT price (3 and 6 of 100); the 6% is of the price at the sale (B shows $489K × 6%).
+- 4D's EQUITY wedge = value − loan (before selling costs); its rent bars compare the rent with the payment alone, as the voice does.
+- 4F's profit curve is the old spec's `GAIN(y)` (value × 94% − price × 103%), drawn year by year; only the limits, YEAR 19, YEAR 29
+  and YEAR 22 are labelled. "IF SINGLE: BREAK-EVEN YEAR 22" (the voice: "about a year later"); the married couple's own break-even
+  (year 21 in the model) is shown in ch5 as ≈ YEAR 20, as the voice says.
+- 4D's four buttons sewn back and 5F's pockets are illustrations (labelled AN ILLUSTRATION), not data.
+- 5D shows year 20's rent $3,933 vs owning $3,855 (the voice: rent costs more "by then"); in the model rent first passes owning
+  in year 19 (asserted), not shown.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
@@ -375,8 +530,8 @@ button, an empty ring with four thread holes, = money gone for good). Years and 
 | 1 I Two homes, one street | `chapters/ch01.py` | 1-20 | 0.40 | 79.50 | 79.1 s | 241 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II The monthly bill | `chapters/ch02.py` | 21-35 | 81.90 | 140.62 | 58.7 s | 187 | row 2 (y 2,700), left | BUILT (stage 2) |
 | 3 III Gone or kept | `chapters/ch03.py` | 36-53 | 143.02 | 215.32 | 72.3 s | 235 | row 3 (y 5,400), right | BUILT (stage 2) |
-| 4 IV In and out | `chapters/ch04.py` | 54-71 | 217.72 | 285.64 | 67.9 s | 210 | row 4 (y 8,100), left | placeholder (stage 3) |
-| 5 V Thirty years | `chapters/ch05.py` | 72-85 | 288.04 | 341.04 | 53.0 s | 172 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 4 IV In and out | `chapters/ch04.py` | 54-71 | 217.72 | 285.64 | 67.9 s | 210 | row 4 (y 8,100), left | BUILT (stage 3) |
+| 5 V Thirty years | `chapters/ch05.py` | 72-85 | 288.04 | 341.04 | 53.0 s | 172 | row 5 (y 10,800), right | BUILT (stage 3) |
 | 6 VI Change one number | `chapters/ch06.py` | 86-106 | 343.44 | 435.67 | 92.2 s | 280 | row 6 (y 13,500), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 107-108 | 438.87 | 445.32 | 6.4 s + 9.15 s tail (end 454.47) | 23 | U6, then the lift-off to the whole quilt | placeholder (stage 4) |
 
@@ -446,8 +601,10 @@ binding, legend label, the thread (chalk ahead, marigold stitches behind, the ne
 `base()` redraws the plain board), `BoardBand` (caption mask), `Veil`, `Tack`, `LabelMark`, `LabelLit`, `draw_button` +
 `ButtonGrid` (the unit), `House`, `Strip`, `StitchRun` (with its needle), `Patch`, `Check`, `Ping`, `draw_stitches`,
 `draw_needle`. Copied from L025 (via L024 / L023): `Strike`, `Rule`, `Arrow`, `Block`, `Bracket`, `Marker`, `LitTxt`, `Ring`
-(`Ring` takes `ry=` for an oval thread loop). Worth copying when needed: L025 `RateTrace` (a line chart drawn point to point:
-ch5's race), `StackBar`, `Ribbon`; L024 `Rail`, `Seal`; L023 `Series`.
+(`Ring` takes `ry=` for an oval thread loop). Stage 2 added `Piece`, `MonthGrid`, `StitchGrid`, `SplitColumns`, `Glint`,
+`Sampler`, `ValueSquare`, `MendPatch`, `Door`, `Loop`; stage 3 `draw_thread`, `PatchDoor`, `RaceThreads`, `XStitch`, `SewnCurve`,
+`Wedge`, `YearBars`, `Pocket`, `ButtonDrop`, `VBracket`, `HeadGap` (the docstring lists them all). Worth copying when needed:
+L025 `StackBar`, `Ribbon`; L024 `Rail`, `Seal`; L023 `Series`.
 
 ### Sizes that read in 16:9 (world px, station zoom 0.90)
 
@@ -469,7 +626,8 @@ python3 .claude/skills/cinematic-film/scripts/render.py --project films/L026_ren
 Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304593061043/scratchpad/L026/tools/`:
 `checks.py PROJECT T0 T1 [step] [maxspeed]` (every text at the camera's holds: EDGE 5 % / 7 %, LOW under 74 %, SMALL under
 20 px caps at 1080p, OVER overlaps), `rule4.py PROJECT first last` (+ `checks_lib.py`), `still.py PROJECT OUT t [size]`,
-`strips.py PROJECT OUT t0:t1[:n] ...`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py` (Whisper medium.en,
+`strips.py PROJECT OUT t0:t1[:n] ...`, `stills.py PROJECT OUTPREFIX t,t,... [size]` (stage 3: several stills, one build),
+`frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py` (Whisper medium.en,
 beam 5), `name_test.py` (pronunciation tests), `make_meta.py` (writes meta.json and measures the description as
 `pipeline/upload.py` builds it). `scratchpad/L026/make_script.py` + `notes.json` wrote script.json (do NOT re-run for text:
 the voice is frozen; it may rewrite hero / typed only, asserting text / spoken / gap_after unchanged).
@@ -499,7 +657,8 @@ the voice is frozen; it may rewrite hero / typed only, asserting text / spoken /
       deterministic across machines).
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p drafts
       with frames at the hit words; hero/typed of lines 21-53; the ch1 hook loop; STATE.md updated (24 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5, likewise (lines 54-85).
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts with frames at the hit words; hero/typed of lines 54-85; photos.json R2; STATE.md updated (24 Dec 2026).
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects, score), full 1080p render and review,
       `credits.md`, `meta.json` `thumb_t`, `tools/film_spec.py`.
 

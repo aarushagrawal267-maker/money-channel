@@ -62,6 +62,21 @@ Written for L026 (stage 2, chapters II-III):
     Door          a quilt door block (linen frame, fabric door, panels, knob); from lit_t it opens a lit crack
     Loop          a thread loop that is a rounded rectangle with its own corner radii (where an ellipse would cross text)
     draw_button   new styles 'gone' ('missing' drawn stronger) and 'lost' (gone, its ring marigold: never earned)
+Written for L026 (stage 3, chapters IV-V):
+    draw_thread   a thick embroidery thread along a polyline (cream halo so it reads on patchwork, floss, highlight)
+    PatchDoor     a quilt door whose leaf is the home as cols x rows patches (one patch = 1% of the price), a lintel and a
+                  doorstep; cuts=[(t, lo, hi, style, dur)] 'mark' (marigold dashed) / 'lit' / 'hole' (cut out = gone)
+    RaceThreads   THE RACE sewn across a whole row: the renter's thread kept LEVEL, the buyer's at y_r - k * lead[year]
+                  (the true gap, one scale), one stitch a year, sewn up to keys=[(t, year)] with a needle at each head;
+                  a chalk level line and yearly ticks wait ahead. xy(year), level_xy(year), head(t), yb(year)
+    XStitch       a marigold cross-stitch X (two strokes of floss and a knot) where two threads cross
+    SewnCurve     a polyline sewn as a thread (or running stitches with dash=) from sew_t over dur, needle at the head
+    Wedge         the area between two polylines, revealed left -> right (equity between value and loan)
+    YearBars      a row of thin fabric bars, one a year, growing in turn (chalk outlines first)
+    Pocket        a fabric pocket / envelope sewn onto a block (part 'front' / 'back'; kind 'envelope'; sewn_t = sewn shut)
+    ButtonDrop    buttons dropping one by one into slots (a pocket); out_t lifts them out again (spent: missing rings)
+    VBracket      a vertical bracket between two points (the gap between two threads measured)
+    HeadGap       a dashed marigold bracket between two RaceThreads that rides behind the sewing head (the gap closing)
 Copied from films/L025_credit_cards_business/items.py (via L024 / L023), recoloured through the constants below:
     Strike, Rule, Arrow, Block, Bracket, Marker, LitTxt, Ring.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -2072,3 +2087,541 @@ class Loop(Item):
         if self.dash:
             p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
         c.drawPath(partial_path(self.path(), u), p)
+
+
+# ====================================================================== stage 3 (chapters IV and V)
+
+PATCH_TONES = ((206, 192, 164), (186, 170, 140), (196, 176, 150), (214, 202, 178))   # ValueSquare's muted cottons
+
+
+def draw_thread(c, pts, a, rgb, width, halo=True):
+    """A thick embroidery thread along a polyline (a cream halo so it reads on patchwork, the floss, a highlight)."""
+    if a <= 0 or len(pts) < 2:
+        return
+    path = skia.Path(); path.moveTo(*pts[0])
+    for p in pts[1:]:
+        path.lineTo(*p)
+    if halo:
+        hp = paint(MUSLIN, 0.85 * a, stroke=width + 16); hp.setStrokeCap(skia.Paint.kRound_Cap); hp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(path, hp)
+    sp = paint((0, 0, 0), 0.28 * a, stroke=width); sp.setStrokeCap(skia.Paint.kRound_Cap); sp.setStrokeJoin(skia.Paint.kRound_Join)
+    c.save(); c.translate(width * 0.25, width * 0.4); c.drawPath(path, sp); c.restore()
+    q = paint(rgb, a, stroke=width); q.setStrokeCap(skia.Paint.kRound_Cap); q.setStrokeJoin(skia.Paint.kRound_Join)
+    c.drawPath(path, q)
+    hq = paint(_shade(rgb, 1.45) if rgb != ACCENT else ACCENT_HI, 0.5 * a, stroke=width * 0.28)
+    hq.setStrokeCap(skia.Paint.kRound_Cap); hq.setStrokeJoin(skia.Paint.kRound_Join)
+    c.save(); c.translate(-width * 0.08, -width * 0.18); c.drawPath(path, hq); c.restore()
+
+
+class PatchDoor(Item):
+    """(stage 3) A quilt DOOR whose leaf is the home as cols x rows patches (100 patches: one patch = 1% of the price),
+    standing on (x, y) = the middle of its sill, in a linen frame with a brass knob. cuts=[(t, lo, hi, style, dur)] restyle
+    the patches lo..hi (fractional, counted from the threshold: the bottom row left -> right, then up) from t, sweeping
+    over dur: 'mark' (a marigold dashed outline: chalked to be cut), 'lit' (marigold), 'hole' (cut out: the dark
+    backing shows, frayed threads round it = money gone). PatchDoor(x, y, cols, rows, cell, gap, t_in, cuts=[...])
+    leaf_rect() -> (l, t, r, b); patch_rect(i)."""
+    z = 26
+
+    def __init__(self, x, y, cols, rows, cell, gap, t_in, cuts=(), pad=56, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cols, self.rows, self.cell, self.gap, self.pad = x, y, cols, rows, cell, gap, pad
+        self.cuts = sorted(cuts, key=lambda q: q[0])
+
+    def leaf_rect(self):
+        W = self.cols * self.cell + (self.cols - 1) * self.gap
+        H = self.rows * self.cell + (self.rows - 1) * self.gap
+        return (self.x - W / 2, self.y - self.pad * 0.4 - H, self.x + W / 2, self.y - self.pad * 0.4)
+
+    def patch_rect(self, i):
+        l, t, r, b = self.leaf_rect()
+        col, row = i % self.cols, i // self.cols
+        x0 = l + col * (self.cell + self.gap)
+        y1 = b - row * (self.cell + self.gap)
+        return (x0, y1 - self.cell, x0 + self.cell, y1)
+
+    def bounds(self, res):
+        l, t, r, b = self.leaf_rect()
+        return skia.Rect.MakeLTRB(l - self.pad - 200, t - self.pad - 200, r + self.pad + 200, self.y + 200)
+
+    def cues(self):
+        return [("pop" if st != "hole" else "pencil", tq, 0.4, {}) for (tq, lo, hi, st, dur) in self.cuts
+                if self.sfx and tq > 0.05]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        l, tp, r, b = self.leaf_rect()
+        F_ = skia.Rect.MakeLTRB(l - self.pad, tp - self.pad, r + self.pad, self.y)
+        c.drawRect(F_.makeOffset(22, 34), paint((0, 0, 0), 0.34 * a, blur=26))
+        c.drawRect(F_, paint(LINEN, a))
+        wp = paint(_shade(LINEN, 0.93), 0.5 * a, stroke=2.0)
+        yy = F_.top() + 6
+        while yy < F_.bottom():
+            c.drawLine(F_.left(), yy, F_.right(), yy, wp); yy += 12
+        lint = skia.Rect.MakeLTRB(F_.left() - 30, F_.top() - 40, F_.right() + 30, F_.top() + self.pad * 0.55)
+        draw_fabric(c, lint, _shade(LINEN, 0.78), a, True, True, True, False)            # the lintel
+        step = skia.Rect.MakeLTRB(F_.left() - 50, self.y, F_.right() + 50, self.y + 34)
+        draw_fabric(c, step, _shade(LINEN, 0.7), a, False, True, True, False)            # the doorstep
+        c.drawRect(F_, paint((20, 14, 10), 0.5 * a, stroke=6))
+        sp = paint(MUSLIN_DK, 0.95 * a, stroke=6); sp.setPathEffect(skia.DashPathEffect.Make([22.0, 16.0], 0))
+        c.drawRect(F_.makeInset(self.pad * 0.35, self.pad * 0.35), sp)
+        n = self.cols * self.rows
+        for i in range(n):
+            R = skia.Rect.MakeLTRB(*self.patch_rect(i))
+            row, col = i // self.cols, i % self.cols
+            c.drawRect(R, paint(PATCH_TONES[(col * 7 + row * 3 + (col * row) % 3) % 4], a))
+            c.drawRect(R, paint((60, 46, 34), 0.45 * a, stroke=3))
+        # the cuts, in time order (later ones paint over earlier ones)
+        for (tq, lo, hi, st, dur) in self.cuts:
+            if t < tq:
+                continue
+            for i in range(int(math.floor(lo)), int(math.ceil(hi))):
+                if not 0 <= i < n:
+                    continue
+                ti = tq + dur * ((i - lo) / max(1e-6, hi - lo))
+                u = ease_out_cubic(ramp(t, ti, 0.25))
+                if u <= 0:
+                    continue
+                f0, f1 = max(lo, i) - i, min(hi, i + 1) - i
+                pl, pt_, pr, pb = self.patch_rect(i)
+                R = skia.Rect.MakeLTRB(pl + (pr - pl) * f0, pt_, pl + (pr - pl) * (f0 + (f1 - f0) * u), pb)
+                if st == "lit":
+                    c.drawRect(R, paint(ACCENT, a))
+                    c.drawRect(R, paint((120, 70, 0), 0.6 * a, stroke=4))
+                elif st == "mark":
+                    c.drawRect(R, paint(ACCENT_HI, 0.35 * a))
+                    mp = paint(ACCENT, a, stroke=8); mp.setPathEffect(skia.DashPathEffect.Make([18.0, 12.0], 0))
+                    c.drawRect(R.makeInset(4, 4), mp)
+                elif st == "hole":
+                    c.drawRect(R.makeOutset(3, 3), paint((28, 20, 14), a))
+                    g_ = skia.GradientShader.MakeLinear([skia.Point(0, R.top()), skia.Point(0, R.bottom())],
+                                                        [color((20, 14, 10), a), color((70, 52, 38), a)])
+                    hp_ = skia.Paint(AntiAlias=True); hp_.setShader(g_)
+                    c.drawRect(R.makeInset(min(5.0, R.width() * 0.2), 5), hp_)
+                    fp = paint(THREAD_CREAM, 0.75 * a, stroke=3.5)
+                    k_ = int(R.width() / 14) + 1
+                    for j in range(k_):                      # frayed threads along the cut edges
+                        xx = R.left() + (j + 0.5) * R.width() / k_
+                        c.drawLine(xx, R.top(), xx + 5, R.top() + 9 + 5 * (j % 3), fp)
+                        c.drawLine(xx, R.bottom(), xx - 4, R.bottom() - 9 - 5 * ((j + 1) % 3), fp)
+        # the knob (brass), right side, half way up
+        c.drawCircle(r + self.pad * 0.5, (tp + b) / 2, self.pad * 0.28, paint(BRASS, a))
+        c.drawCircle(r + self.pad * 0.5 - 4, (tp + b) / 2 - 4, self.pad * 0.1, paint((240, 214, 150), 0.8 * a))
+
+
+class RaceThreads(Item):
+    """(stage 3, chapter V) THE RACE sewn across a whole row: two embroidery threads, one stitch a year.
+    The RENTER's thread (indigo) is kept LEVEL at y_r; the BUYER's (terracotta) sits above it by the buyer's lead
+    (below it while the renter is ahead): y = y_r - k * lead[year] (lead in $, k world px per $), so the distance
+    between the two threads is the gap in net worth, true to one scale everywhere. Years run along x: year j at
+    x0 + j * px. keys=[(t, year)]: the sewing head's year (piecewise linear, never going back); both threads are sewn
+    up to it with a needle at each head while it moves. From t_in a chalk level line and a chalk tick a year wait
+    ahead (the axis). RaceThreads(x0, px, y_r, k, lead, t_in, keys, width=26)  xy(year) -> the buyer's point,
+    head(t) -> the year sewn at t, level_xy(year)."""
+    z = 34
+
+    def __init__(self, x0, px, y_r, k, lead, t_in, keys, width=26, gap_frac=0.2, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.px, self.y_r, self.k, self.lead, self.keys = x0, px, y_r, k, list(lead), sorted(keys)
+        self.wd, self.gf = width, gap_frac
+        self.n = len(self.lead) - 1
+
+    def yb(self, yr):
+        j = int(clamp(math.floor(yr), 0, self.n - 1))
+        u = yr - j
+        return self.y_r - self.k * (self.lead[j] + (self.lead[j + 1] - self.lead[j]) * u)
+
+    def xy(self, yr):
+        return self.x0 + yr * self.px, self.yb(yr)
+
+    def level_xy(self, yr):
+        return self.x0 + yr * self.px, self.y_r
+
+    def head(self, t):
+        ks = self.keys
+        if t <= ks[0][0]:
+            return ks[0][1]
+        for (ta, ya), (tb, yb_) in zip(ks, ks[1:]):
+            if t <= tb:
+                return ya + (yb_ - ya) * clamp((t - ta) / max(1e-6, tb - ta))
+        return ks[-1][1]
+
+    def bounds(self, res):
+        ys = [self.yb(j) for j in range(self.n + 1)] + [self.y_r]
+        return skia.Rect.MakeLTRB(self.x0 - 300, min(ys) - 400, self.x0 + self.n * self.px + 300, max(ys) + 400)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for (ta, ya), (tb, yb_) in zip(self.keys, self.keys[1:]):
+                if yb_ - ya >= 1.5 and ta > 0.05:
+                    out.append(("pencil", ta, 0.25, {}))
+        return out
+
+    def _seg(self, j, f, level):
+        """stitch j (year j -> j + 1), the first f (0..1) of it: list of 2 points"""
+        g = self.gf / 2
+        a0, a1 = j + g, j + 1 - g
+        e = a0 + (a1 - a0) * clamp(f)
+        if level:
+            return [self.level_xy(a0), self.level_xy(e)]
+        return [self.xy(a0), self.xy(e)]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        h = self.head(t)
+        # the axis waiting ahead: a chalk level line and a chalk tick each year
+        x_h = self.x0 + h * self.px
+        x_end = self.x0 + self.n * self.px
+        if x_h < x_end:
+            cp = paint(GHOST, 0.75 * a, stroke=8); cp.setPathEffect(skia.DashPathEffect.Make([30.0, 22.0], 0))
+            c.drawLine(x_h, self.y_r, x_end, self.y_r, cp)
+        tp = paint(GHOST, 0.8 * a, stroke=7)
+        for j in range(self.n + 1):
+            xx = self.x0 + j * self.px
+            c.drawLine(xx, self.y_r - 34, xx, self.y_r + 34, tp)
+        if h <= 0:
+            for (rgb, y_) in ((INDIGO, self.y_r), (TERRA, self.yb(0))):
+                c.drawCircle(self.x0, y_, self.wd * 0.9, paint(rgb, a))
+            return
+        for level, rgb in ((True, INDIGO), (False, TERRA)):
+            for j in range(int(math.ceil(h))):
+                f = clamp((h - j - self.gf / 2) / (1 - self.gf))
+                if f <= 0:
+                    continue
+                draw_thread(c, self._seg(j, f, level), a, rgb, self.wd)
+            y0_ = self.y_r if level else self.yb(0)                 # the knot where each thread starts
+            c.drawCircle(self.x0, y0_, self.wd * 0.9, paint(_shade(rgb, 0.8), a))
+        # the needles while the head moves
+        v = h - self.head(t - 0.15)
+        if 0 < h < self.n and v > 0.02:
+            na = a * clamp(v * 6)
+            for level in (True, False):
+                hx, hy = self.level_xy(h) if level else self.xy(h)
+                hx2, hy2 = self.level_xy(min(self.n, h + 0.05)) if level else self.xy(min(self.n, h + 0.05))
+                dx, dy = hx2 - hx, hy2 - hy
+                L_ = math.hypot(dx, dy) or 1.0
+                draw_needle(c, hx + dx / L_ * 300, hy + dy / L_ * 300 - 20, dx / L_, dy / L_, na, L=360)
+
+
+class XStitch(Item):
+    """(stage 3) A marigold cross-stitch X where two threads cross: two strokes of floss (\\ then /), a knot.
+    XStitch(x, y, s, t_in, dur=0.45, width=34)"""
+    z = 46
+
+    def __init__(self, x, y, s, t_in, dur=0.45, width=34, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.dur, self.wd = x, y, s, dur, width
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s * 1.5, self.y - self.s * 1.5, self.s * 3, self.s * 3)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.45, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        s = self.s / 2
+        for k_, (p0, p1) in enumerate((((-s, -s), (s, s)), ((s, -s), (-s, s)))):
+            u = ease_out_cubic(ramp(t, self.t_in + k_ * self.dur * 0.5, self.dur * 0.5))
+            if u <= 0:
+                continue
+            q0 = (self.x + p0[0], self.y + p0[1])
+            q1 = (self.x + p0[0] + (p1[0] - p0[0]) * u, self.y + p0[1] + (p1[1] - p0[1]) * u)
+            draw_thread(c, [q0, q1], a, ACCENT, self.wd)
+        v = ramp(t, self.t_in + self.dur, 0.2)
+        if v > 0:
+            c.drawCircle(self.x, self.y, self.wd * 0.55, paint(ACCENT_DEEP, a * v))
+        fl = ramp(t, self.t_in + self.dur * 0.6, 0.8)
+        if 0 < fl < 1:
+            c.drawCircle(self.x, self.y, self.s * (0.6 + 0.9 * ease_out_cubic(fl)), paint(ACCENT, 0.7 * (1 - fl), stroke=12))
+
+
+class SewnCurve(Item):
+    """(stage 3) A curve sewn as a thread along a polyline (points in world px) from sew_t over dur, left -> right, a
+    needle at the head; chalk=True shows a dashed chalk preview from t_in (only for an axis or a limit line, never for
+    data before its word). dash=(on, off) sews it as running stitches. SewnCurve(pts, t_in, sew_t, dur, rgb, width)
+    point_at(f) -> the point at fraction f of its length."""
+    z = 32
+
+    def __init__(self, pts, t_in, sew_t=None, dur=1.0, rgb=TERRA, width=22, chalk=False, dash=None, halo=True,
+                 needle=True, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.sew_t, self.dur, self.rgb, self.wd, self.chalk, self.dash = list(pts), sew_t, dur, rgb, width, chalk, dash
+        self.halo, self.needle = halo, needle
+        self.cum = _poly_len(self.pts)
+
+    def point_at(self, f):
+        return _poly_point(self.pts, self.cum, self.cum[-1] * clamp(f))
+
+    def bounds(self, res):
+        xs, ys = [p[0] for p in self.pts], [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 300, min(ys) - 300, max(xs) + 300, max(ys) + 300)
+
+    def cues(self):
+        return [("pencil", self.sew_t, 0.35, {})] if (self.sfx and self.sew_t is not None and self.sew_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        if self.chalk:
+            cp = paint(GHOST, 0.85 * a, stroke=self.wd * 0.4); cp.setPathEffect(skia.DashPathEffect.Make([30.0, 22.0], 0))
+            c.drawPath(_poly_path(self.pts, 0.0, None, self.cum), cp)
+        if self.sew_t is None:
+            return
+        u = ramp(t, self.sew_t, self.dur)
+        if u <= 0:
+            return
+        s1 = self.cum[-1] * u
+        path = _poly_path(self.pts, 0.0, s1, self.cum)
+        if self.dash:
+            draw_stitches(c, path, a, self.wd, self.rgb, on=self.dash[0], off=self.dash[1])
+        else:
+            pts_ = [self.pts[0]] + [self.pts[i] for i in range(1, len(self.pts)) if self.cum[i] < s1]
+            pts_.append(_poly_point(self.pts, self.cum, s1))
+            draw_thread(c, pts_, a, self.rgb, self.wd, self.halo)
+        if self.needle and 0 < u < 1:
+            hx, hy = _poly_point(self.pts, self.cum, s1)
+            dx, dy = _poly_dir(self.pts, self.cum, s1)
+            draw_needle(c, hx + dx * 260, hy + dy * 260 - 16, dx, dy, a * min(1.0, (1 - u) * 6), L=330)
+
+
+class Wedge(Item):
+    """(stage 3) The area between two polylines over the same xs (top, bottom), filled with a fabric tint and revealed
+    left -> right from t_in over dur (in step with a SewnCurve). Wedge(xs, top, bot, t_in, dur, rgb, alpha=0.55)"""
+    z = 22
+
+    def __init__(self, xs, top, bot, t_in, dur=1.0, rgb=TERRA_HI, alpha=0.55, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.xs, self.top, self.bot, self.dur, self.rgb, self.alpha = list(xs), list(top), list(bot), dur, rgb, alpha
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.xs) - 200, min(self.top) - 200, max(self.xs) + 200, max(self.bot) + 200)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * self.alpha
+        u = ramp(t, self.t_in, self.dur)
+        if a <= 0 or u <= 0:
+            return
+        p = skia.Path(); p.moveTo(self.xs[0], self.top[0])
+        for x, y in zip(self.xs[1:], self.top[1:]):
+            p.lineTo(x, y)
+        for x, y in zip(reversed(self.xs), reversed(self.bot)):
+            p.lineTo(x, y)
+        p.close()
+        x_cut = self.xs[0] + (self.xs[-1] - self.xs[0]) * u
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(self.xs[0] - 5, min(self.top) - 50, x_cut, max(self.bot) + 50))
+        c.drawPath(p, paint(self.rgb, a))
+        hp = paint(_shade(self.rgb, 1.15), 0.5 * a, stroke=6)
+        c.clipPath(p, skia.ClipOp.kIntersect, True)
+        x = self.xs[0] - 2000
+        while x < self.xs[-1]:
+            c.drawLine(x, max(self.bot) + 50, x + 1200, min(self.top) - 50, hp); x += 60
+        c.restore()
+
+
+class YearBars(Item):
+    """(stage 3) A row of thin fabric bars, one a year, standing on base_y: bar i is heights[i] tall (one scale) and
+    grows at fill_t + dur * i / (n - 1). Chalk outlines from t_in. YearBars(x0, base_y, pitch, w, heights, t_in, fill_t,
+    dur, rgb)  bar_x(i) -> centre x."""
+    z = 24
+
+    def __init__(self, x0, base_y, pitch, w, heights, t_in, fill_t, dur=1.2, rgb=INDIGO, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.base, self.pitch, self.w, self.h = x0, base_y, pitch, w, list(heights)
+        self.fill_t, self.dur, self.rgb = fill_t, dur, rgb
+
+    def bar_x(self, i):
+        return self.x0 + i * self.pitch + self.w / 2
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.base - max(self.h) - 200, self.x0 + len(self.h) * self.pitch + 200, self.base + 200)
+
+    def cues(self):
+        return [("ticks", self.fill_t, 0.4, {})] if (self.sfx and self.fill_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        ga = a * ramp(t, self.t_in, 0.3)
+        n = len(self.h)
+        for i in range(n):
+            l = self.x0 + i * self.pitch
+            R = skia.Rect.MakeLTRB(l, self.base - self.h[i], l + self.w, self.base)
+            u = ease_out_cubic(ramp(t, self.fill_t + self.dur * i / max(1, n - 1), 0.25))
+            if u < 1:
+                draw_ghost(c, R, ga, width=6)
+            if u > 0:
+                rr = skia.Rect.MakeLTRB(l, self.base - self.h[i] * u, l + self.w, self.base)
+                draw_fabric(c, rr, self.rgb, a, True, True, True, False)
+
+
+class Pocket(Item):
+    """(stage 3) A fabric pocket sewn onto the block (things drop INTO it): part='back' (z 20: the dark inside) and
+    part='front' (z 40: the pocket's face, a stitched hem and a trim in rgb). Add both; items with z between them sit
+    inside. kind='envelope': the face carries a closed triangular flap (a tax envelope). sewn_t: a marigold running stitch
+    is sewn across the opening from then on (the pocket sewn shut: savings locked in). Pocket(x, y, w, h, t_in, part,
+    rgb=INDIGO, kind='pocket', sewn_t=None)  (x, y = the centre of the face; the opening is its top edge)"""
+
+    def __init__(self, x, y, w, h, t_in, part="front", rgb=INDIGO, kind="pocket", sewn_t=None, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z if z is not None else (20 if part == "back" else 40), sfx)
+        self.x, self.y, self.w, self.h, self.part, self.rgb, self.kind, self.sewn_t = x, y, w, h, part, rgb, kind, sewn_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 200, self.y - self.h / 2 - 500, self.w + 400, self.h + 700)
+
+    def cues(self):
+        return [("pencil", self.sewn_t, 0.4, {})] if (self.sfx and self.part == "front" and self.sewn_t and self.sewn_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        if self.part == "back":
+            back = skia.Rect.MakeLTRB(R.left() + 20, R.top() - 60, R.right() - 20, R.bottom())
+            c.drawRect(back, paint(_shade(LINEN, 0.62), a))
+            c.drawRect(back, paint((20, 14, 10), 0.4 * a, stroke=5))
+            return
+        c.drawRect(R.makeOffset(16, 28), paint((0, 0, 0), 0.34 * a, blur=22))
+        c.drawRect(R, paint(LINEN, a))
+        wp = paint(_shade(LINEN, 0.93), 0.5 * a, stroke=2.0)
+        yy = R.top() + 6
+        while yy < R.bottom():
+            c.drawLine(R.left(), yy, R.right(), yy, wp); yy += 12
+        trim = skia.Rect.MakeLTRB(R.left(), R.top(), R.right(), R.top() + 54)
+        draw_fabric(c, trim, self.rgb, a, True, False, True, False)
+        c.drawRect(R, paint((20, 14, 10), 0.5 * a, stroke=6))
+        sp = paint(MUSLIN_DK, 0.95 * a, stroke=6); sp.setPathEffect(skia.DashPathEffect.Make([22.0, 16.0], 0))
+        c.drawRect(skia.Rect.MakeLTRB(R.left() + 26, R.top() + 74, R.right() - 26, R.bottom() - 26), sp)
+        if self.kind == "envelope":
+            fp = skia.Path(); fp.moveTo(R.left(), R.top() + 54); fp.lineTo(self.x, R.top() + 54 + self.h * 0.42)
+            fp.lineTo(R.right(), R.top() + 54)
+            c.drawPath(fp, paint((20, 14, 10), 0.45 * a, stroke=6))
+        if self.sewn_t is not None and t >= self.sewn_t:
+            u = ramp(t, self.sewn_t, 0.5)
+            path = skia.Path(); path.moveTo(R.left() + 20, R.top() + 27); path.lineTo(R.left() + 20 + (R.width() - 40) * u, R.top() + 27)
+            draw_stitches(c, path, a, 16, ACCENT, on=44.0, off=24.0)
+            if 0 < u < 1:
+                draw_needle(c, R.left() + 20 + (R.width() - 40) * u + 120, R.top() + 10, 1.0, -0.1, a, L=300)
+
+
+class ButtonDrop(Item):
+    """(stage 3) Buttons dropping one by one from (sx, sy) into slots (a pocket): button i leaves at t0 + i * every and
+    lands in slots[i] (its top-left) 0.35 s later. out_t: from then on they lift out of the pocket in turn (every
+    out_every) and fade as they rise (spent). ButtonDrop(slots, d, sx, sy, t0, every, style, out_t=None)"""
+    z = 30
+
+    def __init__(self, slots, d, sx, sy, t0, every, style="renter", out_t=None, out_every=0.05, stop_t=None, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t0, t_out, z, sfx)
+        self.slots, self.d, self.sx, self.sy, self.every, self.style = list(slots), d, sx, sy, every, style
+        self.out_t, self.out_every, self.stop_t = out_t, out_every, stop_t
+
+    def bounds(self, res):
+        xs = [s[0] for s in self.slots] + [self.sx]
+        ys = [s[1] for s in self.slots] + [self.sy]
+        return skia.Rect.MakeLTRB(min(xs) - 300, min(ys) - 900, max(xs) + self.d + 300, max(ys) + self.d + 300)
+
+    def cues(self):
+        return [("ticks", self.t_in, 0.35, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        for i, (x, y) in enumerate(self.slots):
+            ti = self.t_in + i * self.every
+            if t < ti or (self.stop_t is not None and ti > self.stop_t):
+                continue
+            u = ramp(t, ti, 0.35)
+            e = u * u
+            px = self.sx + (x - self.sx) * u
+            py = self.sy + (y - self.sy) * e
+            aa = a
+            if self.out_t is not None:
+                to = self.out_t + (len(self.slots) - 1 - i) * self.out_every
+                v = ramp(t, to, 0.45)
+                if v >= 1:
+                    draw_button(c, x, y, self.d, "missing", a)
+                    continue
+                if v > 0:
+                    py -= 420 * ease_out_cubic(v)
+                    px += 90 * math.sin(i * 1.7) * v
+                    aa = a * (1 - v)
+                    draw_button(c, x, y, self.d, "missing", a * v)
+            draw_button(c, px, py, self.d, self.style, aa)
+
+
+class VBracket(Item):
+    """(stage 3) A vertical bracket from (x, y0) to (x, y1), drawn on from y0, with end ticks `tick` long pointing to
+    side=+1 (right) or -1 (left): the gap between two threads measured. VBracket(x, y0, y1, t_in, tick=50, dur=0.4,
+    width=14, rgb=ACCENT, side=1, dash=None)"""
+    z = 55
+
+    def __init__(self, x, y0, y1, t_in, tick=50, dur=0.4, width=14, rgb=ACCENT, side=1, dash=None, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y0, self.y1, self.tick, self.dur, self.wd, self.rgb, self.side, self.dash = x, y0, y1, tick, dur, width, rgb, side, dash
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - abs(self.tick) - 200, min(self.y0, self.y1) - 200, self.x + abs(self.tick) + 200,
+                                  max(self.y0, self.y1) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.35, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        tk = self.tick * self.side
+        ye = self.y0 + (self.y1 - self.y0) * u
+        c.drawLine(self.x + tk, self.y0, self.x, self.y0, p)
+        c.drawLine(self.x, self.y0, self.x, ye, p)
+        if u > 0.98:
+            c.drawLine(self.x, self.y1, self.x + tk, self.y1, p)
+
+
+class HeadGap(Item):
+    """(stage 3, chapter V) A dashed marigold bracket between the two RaceThreads that follows the sewing head (lag
+    years behind it) between years yr0 and yr1, with a small label: the gap closing as the race is sewn.
+    HeadGap(race, t_in, t_out, yr0, yr1, lag=0.4, label="GAP")"""
+    z = 54
+
+    def __init__(self, race, t_in, t_out, yr0, yr1, lag=0.4, label="GAP", size=84):
+        super().__init__(t_in, t_out, None, False)
+        self.race, self.yr0, self.yr1, self.lag, self.label, self.size = race, yr0, yr1, lag, label, size
+
+    def bounds(self, res):
+        r = self.race
+        return skia.Rect.MakeLTRB(r.x0 + self.yr0 * r.px - 600, r.y_r - 1200, r.x0 + self.yr1 * r.px + 600, r.y_r + 1200)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        r = self.race
+        yr = clamp(r.head(t) - self.lag, self.yr0, self.yr1)
+        x, yb = r.xy(yr)
+        if abs(yb - r.y_r) < 40:
+            return
+        y0, y1 = sorted((r.y_r, yb))
+        p = paint(ACCENT, a, stroke=12); p.setStrokeCap(skia.Paint.kRound_Cap)
+        p.setPathEffect(skia.DashPathEffect.Make([22.0, 14.0], 0))
+        c.drawLine(x, y0 + 22, x, y1 - 22, p)
+        q = paint(ACCENT, a, stroke=12); q.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(x - 34, y0 + 22, x + 34, y0 + 22, q)
+        c.drawLine(x - 34, y1 - 22, x + 34, y1 - 22, q)
+        draw_text(c, res, self.label, x - 50, (y0 + y1) / 2 + self.size * 0.35, self.size, "cond", ACCENT_DEEP, a, 0.08, "right")

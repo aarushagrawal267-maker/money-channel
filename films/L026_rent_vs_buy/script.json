@@ -402,126 +402,126 @@
      "id": 54,
      "text": "Getting in costs those closing costs. Getting out costs more.",
      "spoken": "Getting in costs those closing costs. Getting out costs more.",
-     "hero": "ch4 A: IN 3% ($12,657) vs OUT ?",
-     "typed": "IN · 3% · OUT"
+     "hero": "ch4 A: two door blocks (3F's doors come back), each leaf the home as 100 patches (ONE PATCH = 1% OF THE PRICE); IN lit on 'Getting in', 3% lands on 'closing' and 3 patches are marked and cut out (holes) on 'costs'; OUT lit on 'out', ?% breathes from 'more'",
+     "typed": "THE FEES · EACH DOOR = THE HOME IN 100 PATCHES · ONE PATCH = 1% OF THE PRICE · IN · TO BUY · 3% · CLOSING COSTS · ASSUMPTION · = $12,657 · CHAPTER I · 3 PATCHES CUT OUT · OUT · TO SELL · ?%"
     },
     {
      "id": 55,
      "text": "In one 2026 survey, agent commissions alone averaged about five and a half percent.",
      "spoken": "In one twenty twenty-six survey, agent commissions alone averaged about five and a half percent.",
-     "hero": "ch4 A: 5.46% (Clever Real Estate, 2026 edition)",
-     "typed": "5.46% · CLEVER REAL ESTATE · 2026 EDITION"
+     "hero": "ch4 A: 5.46 patches of the OUT door marked in marigold and 5.46% lands on 'five' (AGENT COMMISSIONS); AVERAGE · CLEVER REAL ESTATE · 2026 EDITION lit on 'survey'",
+     "typed": "5.46% · AGENT COMMISSIONS · AVERAGE · CLEVER REAL ESTATE · 2026 EDITION"
     },
     {
      "id": 56,
      "text": "This example assumes 6% in total to sell.",
      "spoken": "This example assumes six percent in total to sell.",
-     "hero": "ch4 A: 6% TO SELL · ASSUMPTION (agents + other costs)",
-     "typed": "6% · ASSUMPTION"
+     "hero": "ch4 A: on 'six' the mark grows to 6 patches and 6% lands (IN TOTAL · ASSUMPTION · AGENTS + OTHER COSTS); the 6 patches are cut out on 'sell'",
+     "typed": "6% · IN TOTAL · ASSUMPTION · AGENTS + OTHER COSTS · 3% TO BUY AND 6% TO SELL: THIS FILM'S ASSUMPTIONS · 5.46%: CLEVER REAL ESTATE, TRUE COST OF SELLING A HOME, 2026 EDITION (OCT 26, 2026)"
     },
     {
      "id": 57,
      "text": "Sell after five years, and the house might be worth about $489,000.",
      "spoken": "Sell after five years, and the house might be worth about four hundred eighty-nine thousand dollars.",
-     "hero": "ch4 B: P05 (a for-sale sign, photo) + $489K IN YEAR 5 (at +3% a year)",
-     "typed": "YEAR 5 · $489K · +3% A YEAR"
+     "hero": "ch4 B: THE SALE · YEAR 5: P05 (a FOR SALE sign, photo) left over 5 year-stitches sewn on 'five' (+3% A YEAR · ASSUMED); right: the buyer's house lit on 'house', VALUE IN YEAR 5 on 'worth', $489K lands on 'four'",
+     "typed": "THE SALE · YEAR 5 · PHOTO: A FOR SALE SIGN (ILLUSTRATIVE) · +3% A YEAR · ASSUMED · YEAR 1 · YEAR 5 · VALUE IN YEAR 5 · $489K · FROM $421,900 · +3% A YEAR"
     },
     {
      "id": 58,
      "text": "Six percent of that is about $29,000.",
      "spoken": "Six percent of that is about twenty-nine thousand.",
-     "hero": "ch4 B: −$29K (29 missing buttons)",
-     "typed": "$29K"
+     "hero": "ch4 B: × 6% TO SELL lights on 'Six' and 29.3 horn buttons sew in; = $29K lands on 'twenty-nine' and the buttons go missing: GONE AT THE SALE",
+     "typed": "× 6% TO SELL · = $29K · GONE AT THE SALE · $489K = $421,900 + 3% A YEAR FOR 5 YEARS · 6% TO SELL: THIS FILM'S ASSUMPTION · AN EXAMPLE, NOT A FORECAST"
     },
     {
      "id": 59,
      "text": "Add the $13,000 to buy: about $42,000 in fees.",
      "spoken": "Add the thirteen thousand to buy: about forty-two thousand dollars in fees.",
-     "hero": "ch4 C: $13K + $29K = $42K (42 missing buttons)",
-     "typed": "$13K + $29K = $42K"
+     "hero": "ch4 C: BOTH FEES · ONE BUTTON = $1,000: the buyer's house; $13K lands on 'thirteen' and 12.7 missing buttons fill the TO BUY grid; B's 29.3 missing buttons (TO SELL · YEAR 5); = $42K lands on 'forty-two' with a marigold loop round both grids",
+     "typed": "BOTH FEES · ONE BUTTON = $1,000 · THE BUYER · $13K · + · $29K · TO BUY · DAY ONE · TO SELL · YEAR 5 · = $42K · IN FEES · IF SOLD IN YEAR 5"
     },
     {
      "id": 60,
      "text": "To come out ahead, the buyer has to win those fees back.",
      "spoken": "To come out ahead, the buyer has to win those fees back.",
-     "hero": "ch4 C: the 42 missing buttons to win back",
-     "typed": "TO WIN BACK"
+     "hero": "ch4 C: on 'win' the 42 missing buttons turn into marigold rings waiting to be sewn back: TO WIN BACK",
+     "typed": "TO WIN BACK · 42 MARIGOLD RINGS: BUTTONS THE BUYER MUST SEW BACK · $13K = 3% TO BUY ($12,657) · $29K = 6% OF $489K IN YEAR 5"
     },
     {
      "id": 61,
      "text": "Rising prices help. So does paying down the loan.",
      "spoken": "Rising prices help. So does paying down the loan.",
-     "hero": "ch4 D: two strands sew buttons back: PRICES RISE · LOAN SHRINKS",
-     "typed": "PRICES RISE · LOAN SHRINKS"
+     "hero": "ch4 D: HOW THE BUYER CATCHES UP · 30 YEARS: left, the home's value sewn year by year on 'Rising' (PRICES RISE), the loan still owed sewn on 'paying' (LOAN SHRINKS), the wedge between them fills (EQUITY)",
+     "typed": "HOW THE BUYER CATCHES UP · 30 YEARS · PRICES RISE · +3% A YEAR · ASSUMED · $421,900 · LOAN SHRINKS · EQUITY · $0 · YEAR 0 · YEAR 30"
     },
     {
      "id": 62,
      "text": "And while rent rises every year, the mortgage payment stays fixed.",
      "spoken": "And while rent rises every year, the mortgage payment stays fixed.",
-     "hero": "ch4 D: rent strip grows +3% a year, the $2,309 strip stays",
-     "typed": "RENT +3% A YEAR · $2,309 FIXED"
+     "hero": "ch4 D (middle): 30 indigo year-bars of the rent grow from 'rent' (RENT +3% A YEAR); one flat terracotta thread at $2,309 sewn across them on 'mortgage' (THE PAYMENT); FIXED on 'fixed'",
+     "typed": "RENT · +3% A YEAR · THE PAYMENT · $2,309 · FIXED · YEAR 1 · YEAR 30"
     },
     {
      "id": 63,
      "text": "Fees come first. Time pays them back, slowly.",
      "spoken": "Fees come first. Time pays them back, slowly.",
-     "hero": "ch4 D: a slow stitch line across the years",
-     "typed": "FIRST · SLOWLY"
+     "hero": "ch4 D (right): C's 42 marigold rings; FEES · FIRST on 'first' (a ping); a needle sews a few back from 'Time'; SLOWLY on 'slowly' (AN ILLUSTRATION)",
+     "typed": "FEES · FIRST · SLOWLY · AN ILLUSTRATION · VALUE: $421,900 + 3% A YEAR · LOAN: $337,520 AT 7.28%, 30 YEARS · RENT: $2,243 + 3% A YEAR · THIS FILM'S MODEL"
     },
     {
      "id": 64,
      "text": "So when does the buyer catch up? Thirty years, under a few rules.",
      "spoken": "So when does the buyer catch up? Thirty years, under a few rules.",
-     "hero": "ch4 E: THE RULES · ASSUMPTIONS (a sampler)",
-     "typed": "THE RULES"
+     "hero": "ch4 E: a big linen sampler with a cross-stitch border; 30 year-stitches sewn on 'Thirty' (30 YEARS · ONE STITCH = ONE YEAR); THE RULES lit on 'rules'; three numbered rules laid out dim; right column SET EARLIER",
+     "typed": "THE RULES · OF THIS FILM'S RACE · ASSUMPTIONS, LABELLED · YEAR 1 · 30 YEARS · ONE STITCH = ONE YEAR · YEAR 30 · SET EARLIER · 20% DOWN · 7.28% FIXED · 3% TO BUY · 6% TO SELL · REPAIRS 1% A YEAR · NO PMI (20% DOWN) · NO INTEREST DEDUCTION · NO RENTERS INSURANCE"
     },
     {
      "id": 65,
      "text": "Each month, whoever spends less invests the difference, at 6% a year.",
      "spoken": "Each month, whoever spends less invests the difference, at six percent a year.",
-     "hero": "ch4 E: rule 1 · AT 6%",
-     "typed": "AT 6%"
+     "hero": "ch4 E: rule 1 lit on 'invests' (WHO PAYS LESS EACH MONTH INVESTS THE GAP); EARNING 6% YEARLY on 'six'",
+     "typed": "1 · WHO PAYS LESS EACH MONTH INVESTS THE GAP · EARNING 6% YEARLY"
     },
     {
      "id": 66,
      "text": "Rent, prices and every cost rise 3% a year. Assumptions, not predictions.",
      "spoken": "Rent, prices and every cost rise three percent a year. Assumptions, not predictions.",
-     "hero": "ch4 E: rule 2 · +3% YEARLY · NOT A FORECAST",
-     "typed": "+3% YEARLY"
+     "hero": "ch4 E: rule 2 lit on 'Rent' (RENT, PRICES, TAX, INSURANCE, REPAIRS), +3% YEARLY on 'three'; rule 3 on 'Assumptions' (AN EXAMPLE, NOT A FORECAST)",
+     "typed": "2 · RENT, PRICES, TAX, INSURANCE, REPAIRS · +3% YEARLY · 3 · AN EXAMPLE, NOT A FORECAST"
     },
     {
      "id": 67,
      "text": "Cashing out, the renter pays 15% tax on investment gains.",
      "spoken": "Cashing out, the renter pays fifteen percent tax on investment gains.",
-     "hero": "ch4 F: 15% (IRS TOPIC 409)",
-     "typed": "15% · IRS TOPIC 409"
+     "hero": "ch4 F: CASHING OUT: THE RENTER (house lit on 'renter'); 15% lands on 'fifteen' and a piece of indigo flies into a TAX envelope; TAX ON THE GAINS · IRS TOPIC 409 on 'tax'",
+     "typed": "CASHING OUT · THE RENTER · 15% · TAX ON THE GAINS · IRS TOPIC 409 · TAX"
     },
     {
      "id": 68,
      "text": "The buyer pays 6% to sell.",
      "spoken": "The buyer pays six percent to sell.",
-     "hero": "ch4 F: 6% TO SELL",
-     "typed": "6%"
+     "hero": "ch4 F: THE BUYER (house lit on 'buyer'); 6% lands on 'six' and a terracotta piece flies into a FEES pocket (TO SELL · ASSUMPTION)",
+     "typed": "THE BUYER · 6% · TO SELL · ASSUMPTION · FEES"
     },
     {
      "id": 69,
      "text": "The buyers are a married couple, so their home profit stays tax-free under the IRS limit until almost the end.",
      "spoken": "The buyers are a married couple, so their home profit stays tax-free under the IRS limit until almost the end.",
-     "hero": "ch4 F: $500,000 MARRIED · IRS TOPIC 701; the gain under the limit to year 29",
-     "typed": "$500,000 · MARRIED · TOPIC 701"
+     "hero": "ch4 F (right): THE HOME'S PROFIT IF SOLD: the $500,000 limit lit on 'married' (MARRIED · IRS TOPIC 701); the profit sewn year by year from 'profit' (below $0 at first: the fees); a ring and YEAR 29 where it passes $500,000 on 'end'",
+     "typed": "THE HOME'S PROFIT IF SOLD · $500,000 · MARRIED · IRS TOPIC 701 · $0 · YEAR 1 · YEAR 30 · YEAR 29"
     },
     {
      "id": 70,
      "text": "A single owner would pass the limit around year nineteen, and break even about a year later.",
      "spoken": "A single owner would pass the limit around year nineteen, and break even about a year later.",
-     "hero": "ch4 F: $250,000 SINGLE: passed in YEAR 19, break-even YEAR 22",
-     "typed": "$250,000 · SINGLE · YEAR 19 · YEAR 22"
+     "hero": "ch4 F: the $250,000 limit lit on 'single' (SINGLE); a marigold cross-stitch X and YEAR 19 where the profit passes it on 'nineteen'; IF SINGLE: BREAK-EVEN YEAR 22 on 'later'",
+     "typed": "$250,000 · SINGLE · YEAR 19 · IF SINGLE: BREAK-EVEN · YEAR 22 · 15%: IRS TOPIC 409 · $250,000 / $500,000: IRS TOPIC 701 · PROFIT AFTER 3% TO BUY AND 6% TO SELL · THIS FILM'S MODEL, AN EXAMPLE"
     },
     {
      "id": 71,
      "text": "Now, the race, year by year.",
      "spoken": "Now, the race, year by year.",
-     "hero": "ch4 F: arrow out",
+     "hero": "ch4 F: the thread's marigold arrow out LEFT on 'race', into the turn (U4: IV · THE FEES / FEES COME FIRST / $42K IF SOLD IN YEAR 5)",
      "typed": "",
      "gap_after": 2.4
     }
@@ -534,99 +534,99 @@
      "id": 72,
      "text": "Here's how far ahead the renter would be, if both cashed out, year by year.",
      "spoken": "Here's how far ahead the renter would be, if both cashed out, year by year.",
-     "hero": "ch5 A: the 30-year race chart (the quilt grid, one column a year), NET WORTH IF BOTH CASHED OUT",
-     "typed": "NET WORTH IF BOTH CASHED OUT · THIS FILM'S MODEL"
+     "hero": "ch5 A: THE RACE · NET WORTH IF EACH CASHED OUT, one chart sewn across the whole row (one stitch a year): a legend lit on the line (TWO THREADS · ONE SCALE: THE RENTER · KEPT LEVEL / THE BUYER · ABOVE IT = AHEAD); the two thread knots at YEAR 0",
+     "typed": "THE RACE · NET WORTH IF EACH CASHED OUT · TWO THREADS · ONE SCALE · THE RENTER · KEPT LEVEL · THE BUYER · ABOVE IT = AHEAD · THE DISTANCE BETWEEN THEM = THE GAP IN NET WORTH, TO SCALE · YEAR 0 · THIS FILM'S MODEL · AN EXAMPLE, NOT A FORECAST"
     },
     {
      "id": 73,
      "text": "Day one: the renter starts ahead, with all that cash invested.",
      "spoken": "Day one: the renter starts ahead, with all that cash invested.",
-     "hero": "ch5 A: YEAR 0: renter $97K",
-     "typed": "YEAR 0 · $97K"
+     "hero": "ch5 A: DAY ONE as two button grids (1F's callback): the renter's 97 indigo buttons on 'Day one', $97K lands on 'cash' (INVESTED)",
+     "typed": "THE RENTER · $97K · INVESTED"
     },
     {
      "id": 74,
      "text": "The buyer starts behind, because of the fees.",
      "spoken": "The buyer starts behind, because of the fees.",
-     "hero": "ch5 A: YEAR 0: buyer $59K (if sold at once)",
-     "typed": "$59K"
+     "hero": "ch5 A: the buyer's 59.1 terracotta buttons on 'buyer', $59K (IF SOLD AT ONCE) on 'behind', the other 38 go missing on 'fees'; a marigold bracket between the two knots: $38K · THE FEES; the race starts to sew",
+     "typed": "THE BUYER · $59K · IF SOLD AT ONCE · $38K · THE FEES"
     },
     {
      "id": 75,
      "text": "After five years, the renter is about $43,000 ahead.",
      "spoken": "After five years, the renter is about forty-three thousand dollars ahead.",
-     "hero": "ch5 B: YEAR 5: RENTER +$43K",
-     "typed": "YEAR 5 · +$43K"
+     "hero": "ch5 B: THE RENTER'S LEAD · ONE BUTTON = $1,000: the threads sewn to year 5 on 'five'; a bracket at year 5, 42.9 indigo buttons and +$43K on 'forty-three' (NET WORTH $184K VS $141K)",
+     "typed": "THE RENTER'S LEAD · ONE BUTTON = $1,000 · YEAR 5 · +$43K · NET WORTH $184K VS $141K"
     },
     {
      "id": 76,
      "text": "After ten, still about $41,000.",
      "spoken": "After ten, still about forty-one thousand.",
-     "hero": "ch5 B: YEAR 10: +$41K",
-     "typed": "YEAR 10 · +$41K"
+     "hero": "ch5 B: sewn to year 10 on 'ten'; a bracket, 40.7 indigo buttons and +$41K on 'forty-one' (NET WORTH $282K VS $241K)",
+     "typed": "YEAR 10 · +$41K · NET WORTH $282K VS $241K"
     },
     {
      "id": 77,
      "text": "Then the gap shrinks. Rent keeps rising; the mortgage payment doesn't.",
      "spoken": "Then the gap shrinks. Rent keeps rising; the mortgage payment doesn't.",
-     "hero": "ch5 C: the two threads converge",
-     "typed": ""
+     "hero": "ch5 C: WHY THE BUYER CATCHES UP: years 12-18 sewn slowly with a dashed GAP bracket riding behind the needle; sampler patches lit on 'Rent' (RENT +3% A YEAR, rising bars) and 'mortgage' (THE PAYMENT $2,309 · FIXED, flat bars)",
+     "typed": "WHY THE BUYER CATCHES UP · GAP · YEAR 15 · RENT · +3% A YEAR · THE PAYMENT · $2,309 · FIXED"
     },
     {
      "id": 78,
      "text": "Each year, more of the buyer's payment pays down the loan, and the house keeps growing in value.",
      "spoken": "Each year, more of the buyer's payment pays down the loan, and the house keeps growing in value.",
-     "hero": "ch5 C: the buyer's thread climbs faster (principal + value)",
-     "typed": ""
+     "hero": "ch5 C: PRINCIPAL (split year-patches, A BIGGER SHARE EACH YEAR) on 'pays'; THE HOUSE'S VALUE (+3% A YEAR, rising bars) on 'growing'",
+     "typed": "PRINCIPAL · A BIGGER SHARE EACH YEAR · THE HOUSE'S VALUE · +3% A YEAR"
     },
     {
      "id": 79,
      "text": "Around year twenty, the lines cross.",
      "spoken": "Around year twenty, the lines cross.",
-     "hero": "ch5 D: a marigold cross-stitch X where they cross (≈ YEAR 20)",
-     "typed": "≈ YEAR 20"
+     "hero": "ch5 D: THE CROSSING: sewn to year 20 on 'twenty' (≈ YEAR 20 lands); a marigold cross-stitch X where the threads cross on 'cross' (THE THREADS CROSS)",
+     "typed": "THE CROSSING · ≈ YEAR 20 · THE THREADS CROSS"
     },
     {
      "id": 80,
      "text": "By then, rent costs more than owning each month, and the buyer pulls ahead.",
      "spoken": "By then, rent costs more than owning each month, and the buyer pulls ahead.",
-     "hero": "ch5 D: YEAR 20: rent $3,933 > owning $3,855 a month",
-     "typed": "YEAR 20 · $3,933 · $3,855"
+     "hero": "ch5 D: year 20, a month, one scale: RENT $3,933 on 'rent', OWNING $3,855 on 'owning' (the rent's overhang ringed in marigold); BUYER AHEAD on 'pulls' as the buyer's thread climbs to year 25",
+     "typed": "RENT · YEAR 20 · A MONTH · $3,933 · OWNING · $3,855 · BUYER AHEAD"
     },
     {
      "id": 81,
      "text": "By year thirty, with the mortgage paid off, the buyer is ahead by about $126,000.",
      "spoken": "By year thirty, with the mortgage paid off, the buyer is ahead by about a hundred and twenty-six thousand dollars.",
-     "hero": "ch5 E: YEAR 30: BUYER +$126K ($1.03M vs $0.91M): pays off 1B's $?.??M",
-     "typed": "YEAR 30 · +$126K · $1.03M · $0.91M"
+     "hero": "ch5 E: YEAR 30 · 360 OF 360 PAYMENTS MADE: sewn to 30 on 'thirty'; the buyer's house, LOAN: $0 OWED on 'paid off'; a bracket on 'ahead' and +$126K on 'twenty-six' (BUYER AHEAD)",
+     "typed": "YEAR 30 · 360 OF 360 PAYMENTS MADE · LOAN: $0 OWED · +$126K · BUYER AHEAD · NET WORTH IN YEAR 30"
     },
     {
      "id": 82,
      "text": "That's about $1.03 million, against about $908,000.",
      "spoken": "That's about one point zero three million dollars, against about nine hundred and eight thousand.",
-     "hero": "ch5 E: $1.03M vs $908K (the 1B $?.??M paid off)",
-     "typed": "$1.03M · $908K"
+     "hero": "ch5 E (right): NET WORTH IN YEAR 30 (1B's question paid off): THE BUYER $1.03M on 'one point', THE RENTER $908K on 'nine', two strips on one scale, the difference ringed",
+     "typed": "THE BUYER · $1.03M · THE RENTER · $908K · BOTH CASHED OUT: THE HOME SOLD (6% TO SELL), THE RENTER'S GAINS TAXED 15%"
     },
     {
      "id": 83,
      "text": "But only if the renter really invests the difference, every month, for decades.",
      "spoken": "But only if the renter really invests the difference, every month, for decades.",
-     "hero": "ch5 F: the renter's buttons: ONLY IF INVESTED",
-     "typed": "ONLY IF"
+     "hero": "ch5 F: THE CATCH: the renter's pocket fills with indigo buttons from 'invests'; ONLY IF INVESTED on 'only'",
+     "typed": "THE CATCH · THE RENTER · THE BUYER · ONLY IF INVESTED"
     },
     {
      "id": 84,
      "text": "Many people don't. A mortgage forces you to save. Renting doesn't.",
      "spoken": "Many people don't. A mortgage forces you to save. Renting doesn't.",
-     "hero": "ch5 F: FORCED SAVING (the principal) vs a choice",
-     "typed": "FORCED SAVING"
+     "hero": "ch5 F: on 'don't' the buttons are lifted out (IF SPENT: THE POCKET EMPTIES, an illustration); the buyer's pocket fills on 'mortgage', FORCED SAVING on 'forces', the pocket sewn shut on 'save' (EQUITY, BUILT INTO EACH PAYMENT); A CHOICE on 'Renting'",
+     "typed": "IF SPENT: THE POCKET EMPTIES · FORCED SAVING · EQUITY, BUILT INTO EACH PAYMENT · A CHOICE"
     },
     {
      "id": 85,
      "text": "So is buying a bad deal? Not necessarily. Watch what one number does.",
      "spoken": "So is buying a bad deal? Not necessarily. Watch what one number does.",
-     "hero": "ch5 F: ? and the arrow out",
-     "typed": "?",
+     "hero": "ch5 F: a big ? on 'deal'; THE BIGGEST NUMBER · CHAPTER VI (1A's tease) on 'number'; the thread's arrow out RIGHT on 'does', into the turn (U5: V · THIRTY YEARS / LINES CROSS ≈ YEAR 20 / ONLY IF THE RENTER INVESTS)",
+     "typed": "? · THE BIGGEST NUMBER · CHAPTER VI · AN ILLUSTRATION · IN THIS FILM'S MODEL THE RENTER INVESTS EVERY MONTHLY GAP AT 6% A YEAR",
      "gap_after": 2.4
     }
    ]

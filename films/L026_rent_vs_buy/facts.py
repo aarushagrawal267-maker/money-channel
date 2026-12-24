@@ -488,3 +488,64 @@ CLOSE_GAP_S = USD(CLOSE_GAP)
 assert CLOSE_GAP_S == "$108" and round(net_gone_m) - RENT == 108
 assert PRICE_YOY < GROWTH                             # the past year's +0.4% (all types, NAR) is far below the assumed +3%
 D_YOY = "OCT 2025 – OCT 2026"                  # (Bebas Neue has no arrow glyph)
+
+# ==================================================================== film-only checks (stage 3, 24 Dec 2026: chapters IV and V)
+# Arithmetic on the figures above only (no new source); every rounding the screen shows is asserted.
+# ---- chapter 4 A: the two fees as patches of the home (ONE PATCH = 1% OF THE PRICE, as 2B's 100-patch square)
+BUY_PCT_S, SELL_PCT_S = f"{BUY_COST:.0%}", f"{SELL_COST:.0%}"       # "3%" (to buy), "6%" (to sell): ASSUMPTIONS
+assert (BUY_PCT_S, SELL_PCT_S) == ("3%", "6%")
+BUY_PATCHES, COMM_PATCHES, SELL_PATCHES = BUY_COST * 100, COMMISSION * 100, SELL_COST * 100   # 3, 5.46, 6 patches
+assert abs(BUY_PATCHES - 3) < 1e-9 and abs(COMM_PATCHES - 5.46) < 1e-9 and abs(SELL_PATCHES - 6) < 1e-9
+assert COMM_PATCHES < SELL_PATCHES                    # the agents' 5.46% sits INSIDE the assumed 6%
+assert SELL_COST == 2 * BUY_COST                      # getting out costs twice getting in (in this example)
+# ---- chapter 4 B / C: selling in year 5 (ONE BUTTON = $1,000; a missing button = gone)
+SELL_YEAR = 5
+assert abs(value_5 - PRICE * (1 + GROWTH) ** SELL_YEAR) < 1e-6 and abs(sell_5 - SELL_COST * value_5) < 1e-9
+SELL_5_BTN = buttons(sell_5)                          # 29.35 buttons to sell in year 5
+FEES_5_BTN = buttons(fees_5)                          # 42.00 buttons: the $13K to buy + the $29K to sell
+assert abs(CLOSE_BTN + SELL_5_BTN - FEES_5_BTN) < 1e-9 and round(FEES_5_BTN) == 42
+assert int(CLOSE_K[1:-1]) + int(SELL_5_S[1:-1]) == int(FEES_5_S[1:-1]) == 42    # $13K + $29K = $42K (rounded add up)
+# ---- chapter 4 D: what helps the buyer catch up (curves drawn by year; no figure printed but these)
+VALUE_Y = [PRICE * (1 + GROWTH) ** y for y in range(YEARS + 1)]                      # the home's value, end of year y
+BAL_Y = [loan - sum(b for _, b in AMORT[:12 * y]) for y in range(YEARS + 1)]         # the loan still owed, end of year y
+assert abs(VALUE_Y[5] - value_5) < 1e-6 and BAL_Y[0] == loan and abs(BAL_Y[YEARS]) < 1e-3
+assert all(BAL_Y[y + 1] < BAL_Y[y] for y in range(YEARS)) and all(VALUE_Y[y + 1] > VALUE_Y[y] for y in range(YEARS))
+RENT_Y = [ROWS[y][1] for y in range(1, YEARS + 1)]                                   # rent a month in years 1..30
+assert abs(RENT_Y[0] - RENT) < 1e-9 and all(abs(RENT_Y[k + 1] / RENT_Y[k] - (1 + GROWTH)) < 1e-12 for k in range(YEARS - 1))
+assert RENT_Y[-1] > 2 * pmt                           # the rent's 30th year is more than twice the fixed payment
+# ---- chapter 4 F: cashing out (IRS Topic 409: 15%; Topic 701: $250,000 single / $500,000 married filing jointly)
+CGT_S = f"{CGT:.0%}"                                  # "15%"
+EXCL_JOINT_S, EXCL_SINGLE_S = USD(EXCL_JOINT), USD(EXCL_SINGLE)   # "$500,000", "$250,000"
+assert (CGT_S, EXCL_JOINT_S, EXCL_SINGLE_S) == ("15%", "$500,000", "$250,000")
+GAIN_Y = [GAIN(y) for y in range(YEARS + 1)]          # the home's profit if sold at the end of year y (after 3% + 6%)
+assert abs(GAIN_Y[0] + closing + PRICE * SELL_COST) < 1e-6                    # day one: minus both fees
+assert GAIN_Y[Y_SINGLE - 1] <= EXCL_SINGLE < GAIN_Y[Y_SINGLE] and GAIN_Y[Y_JOINT - 1] <= EXCL_JOINT < GAIN_Y[Y_JOINT]
+Y_JOINT_S = f"YEAR {Y_JOINT}"                         # "YEAR 29" ("until almost the end")
+assert Y_JOINT_S == "YEAR 29" and Y_SINGLE_S == "YEAR 19" and BE_SINGLE_S == "YEAR 22"
+# ---- chapter 5: the race (net worth if both cashed out, buyer minus renter, by year)
+LEAD_Y = [ROWS[y][2] - ROWS[y][3] for y in range(YEARS + 1)]  # the BUYER's lead (negative = the renter is ahead)
+assert all(LEAD_Y[y] < 0 for y in range(21)) and all(LEAD_Y[y] > 0 for y in range(21, YEARS + 1))
+assert all(abs(LEAD_Y[y] + gap[y]) < 1e-9 for y in gap)
+CROSS_X = 20 + LEAD_Y[20] / (LEAD_Y[20] - LEAD_Y[21])  # 20.07: where the drawn threads cross (a position, not a label)
+assert 20 < CROSS_X < 20.1 and CROSS_S == "≈ YEAR 20"
+GAP0 = -LEAD_Y[0]                                     # day one: $37,971 = the two fees (3% to buy + 6% to sell at once)
+GAP0_S = K(GAP0)                                      # "$38K"
+assert GAP0_S == "$38K" and abs(GAP0 - (closing + PRICE * SELL_COST)) < 1e-6
+assert abs(NW[0][0] - (PRICE * (1 - SELL_COST) - loan)) < 1e-6 and abs(NW[0][1] - cash) < 1e-6
+assert int(NW0_R_K[1:-1]) - int(NW0_B_K[1:-1]) == 38   # $97K - $59K = $38K
+NW0_B_BTN, SELL0_BTN = buttons(NW[0][0]), buttons(PRICE * SELL_COST)   # 59.07 buttons kept, 25.31 to sell at once
+assert abs(NW0_B_BTN + CLOSE_BTN + SELL0_BTN - CASH_BTN) < 1e-9          # 59.07 + 12.66 + 25.31 = 97.04
+GAP5_BTN, GAP10_BTN = gap[5] / BUTTON, gap[10] / BUTTON                 # 42.92 and 40.72 buttons: the renter's lead
+NW5_S = (K(NW[5][1]), K(NW[5][0]))                    # ("$184K", "$141K"): renter, buyer in year 5
+NW10_S = (K(NW[10][1]), K(NW[10][0]))                 # ("$282K", "$241K") in year 10
+assert NW5_S == ("$184K", "$141K") and NW10_S == ("$282K", "$241K")
+assert int(NW5_S[0][1:-1]) - int(NW5_S[1][1:-1]) == int(GAP5_S[1:-1]) == 43
+assert int(NW10_S[0][1:-1]) - int(NW10_S[1][1:-1]) == int(GAP10_S[1:-1]) == 41
+OWN20_S, RENT20_S = USD(ROWS[20][0]), USD(ROWS[20][1])   # "$3,855" owning vs "$3,933" rent a month, year 20
+RENT_OVER20 = ROWS[20][1] - ROWS[20][0]
+RENT_OVER20_S = USD(RENT_OVER20)                      # "$78" a month more to rent
+assert (OWN20_S, RENT20_S, RENT_OVER20_S) == ("$3,855", "$3,933", "$78") and 3_933 - 3_855 == 78
+assert all(ROWS[y][0] > ROWS[y][1] for y in range(1, 19)) and ROWS[19][0] < ROWS[19][1]   # rent passes owning in year 19
+assert abs(sum(BAL_Y[30:])) < 1e-3                    # year 30: the 360th payment clears the loan
+NW30_GAP = ROWS[30][2] - ROWS[30][3]
+assert int(NW30_R_K[1:-1]) + int(GAP30_S[1:-1]) == 1_034 and round(ROWS[30][2] / 1e3) == 1_034   # $908K + $126K = $1.034M

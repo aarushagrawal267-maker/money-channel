@@ -139,7 +139,9 @@ measure, two button grids).
   +3% ($12,657 a year, $1,055 a month, ASSUMPTION) next to ACTUAL +0.4% (NAR, all homes, OCT 2025 -> OCT 2026); $3,406 −
   $1,055 = $2,351 vs $2,243 (two near-equal strips): CLOSE; then two doors IN / OUT with "?"; arrow out RIGHT. (Line 48-53 is
   6 lines: split F's beats with a half-block close-up, or move 48 into E.)
-- **Ch 4 IV · IN AND OUT (row 4, leftward; lines 54-71)**: A 54-56: IN 3% ($12,657) vs OUT 6% as two strips on one scale;
+- **Ch 4 IV · IN AND OUT (row 4, leftward; lines 54-71; BUILT in stage 3: see `chapters/ch04.py` and STATE.md, which differ
+  in detail from this plan: A is two PATCH DOORS (the home as 100 patches, the fees cut out), D adds the equity wedge and
+  rent bars, F the home's profit against the IRS limits)**: A 54-56: IN 3% ($12,657) vs OUT 6% as two strips on one scale;
   Clever's 5.46% agent fees (2026 edition) inside the 6% (ASSUMPTION: agents + other costs); B 57-58: P05 (the FOR SALE sign)
   + YEAR 5 value $489K (+3% a year: five stitches) -> 6% = $29K (29 missing buttons); C 59-60: $13K + $29K = $42K (a grid of
   42 missing buttons): TO WIN BACK; D 61-63: how the buyer catches up: PRICES RISE · LOAN SHRINKS sew buttons back; the rent
@@ -148,7 +150,9 @@ measure, two button grids).
   year; NOT A FORECAST; F 67-71: cashing out: 15% on the renter's gains (IRS TOPIC 409); 6% to sell; the married couple's
   $500,000 exclusion (TOPIC 701): the home-gain line under the $500,000 limit until YEAR 29, the single $250,000 limit passed
   in YEAR 19 -> break-even YEAR 22 (`F.Y_SINGLE_S`, `F.BE_SINGLE_S`); arrow out LEFT on "race".
-- **Ch 5 V · THIRTY YEARS (row 5, rightward; lines 72-85)**: the payoff chapter. Suggested: **the race as ONE long chart
+- **Ch 5 V · THIRTY YEARS (row 5, rightward; lines 72-85; BUILT in stage 3: see `chapters/ch05.py` and STATE.md: the race is
+  ONE chart sewn across the row, year j at x = 720 j (year 0 at 5A, year 30 at 5E), the renter's thread kept LEVEL and the
+  buyer's at the true gap (6 world px = $1,000); A also shows day one as two button grids, F two pockets)**: the payoff chapter. Suggested: **the race as ONE long chart
   across the whole row** (years along x: each block about 6 years, the two net-worth threads (indigo renter, terracotta
   buyer, from `F.NW`) sewn year by year as the camera travels, the gaps between blocks bridged by the threads stitched over
   the patchwork); or one chart per block. A 72-74: NET WORTH IF BOTH CASHED OUT · THIS FILM'S MODEL; YEAR 0: renter $97K,
@@ -189,7 +193,7 @@ does the lift-off and the hold already.
 | P02 | A street of single-family homes, Cedar Park, Texas | rutlo · CC BY 2.0 | ch2 E or ch5 (the street) |
 | P03 | House keys on dollar bills | Images_of_Money · CC BY 2.0 | ch1 E (used) |
 | P04 | Single-family homes in snow, Hartford, Vermont | NNECAPA · CC BY 2.0 | ch2 C (insurance; used) |
-| P05 | A FOR SALE sign (cropped: no agency name) | Diana Parkhouse · CC BY 2.0 | ch4 B (selling in year 5) |
+| P05 | A FOR SALE sign (cropped: no agency name) | Diana Parkhouse · CC BY 2.0 | ch4 B (selling in year 5; used) |
 | P06 | A brick apartment building | Jason Pratt · CC BY 2.0 | ch6 E ("throwing money away") |
 | P07 | Row houses, Logan Circle, Washington DC | Elvert Barnes · CC BY 2.0 | ch6 F or the finale |
 | P08 | US $100 bills | Ervins Strauhmanis · CC BY 2.0 | ch3 D (the lost return; used) |
@@ -197,4 +201,4 @@ does the lift-off and the hold already.
 All eight come from `assets/photos/` (earlier videos; credit files checked). Openverse searches (Columbus / San Diego
 skylines) timed out on 429s in stage 1: the cities are type. Recreations (`photos.json` `recreations`): R0 (the quilt and
 its blocks, labels, thread), R0b (the buttons), R0c (house blocks, fabric strips, stitch runs, the tape measure). No
-document is recreated; later stages add R1... for their drawn explainers.
+document is recreated; R1 (stage 2: chapters II-III) and R2 (stage 3: chapters IV-V) list the drawn explainers.
