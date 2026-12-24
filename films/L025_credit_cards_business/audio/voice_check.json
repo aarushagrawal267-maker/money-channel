@@ -1,0 +1,765 @@
+[
+ [
+  1,
+  0.86,
+  true,
+  "In twenty twenty-four, US cardholders were charged one hundred and sixty billion dollars in interest.",
+  " In 2024, U.S. cardholders were charged $160 billion in interest."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "Plus thirty-one billion dollars in fees.",
+  " plus $31 billion in fees."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "Yet on most cards, pay the full balance on time, and you pay no interest on purchases.",
+  " Yet on most cards, pay the full balance on time and you pay no interest on purchases."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Many even pay you back in rewards.",
+  " Many even pay you back in rewards."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "So who really pays for all of it? Follow a single tap.",
+  " So who really pays for all of it?  Follow a single tap."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "You buy something for a hundred dollars, and tap your card.",
+  " you buy something for $100 and tap your card."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "Every card payment involves five parties.",
+  " Every card payment involves five parties."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "You. Your bank, which gave you the card.",
+  " You, your bank which gave you the card."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "The network, like Visa or Mastercard.",
+  " The network, like Visa or MasterCard,"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "The store. And the store's bank, which handles its card payments.",
+  " the store, and the store's bank, which handles its card payments."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "The two that people mix up are the network and your bank.",
+  " The two that people mix up are the network and your bank."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "The network runs the rails that move the payment.",
+  " the network runs the rails that move the payment."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "Your bank lends you the money, and sends you the bill.",
+  " Your bank lends you the money and sends you the bill."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "Visa says it plainly in its annual report.",
+  " Visa says it plainly in its annual report."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "It does not issue cards, extend credit, or set the rates and fees you pay.",
+  " It does not issue cards, extend credit, or set the rates and fees you pay."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "That's your bank's job.",
+  " That's your bank's job."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "When you tap, the store's bank sends the request through the network to your bank.",
+  " When you tap, the store's bank sends the request  through the network to your bank."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "Your bank approves it, in moments.",
+  " Your bank approves it in moments."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "Then the money flows back the other way, minus a few small cuts.",
+  " Then the money flows back the other way, minus a few small cuts."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "The biggest cut is one you never see.",
+  " The biggest cut is one you never see."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "That's the interchange fee, also called the swipe fee.",
+  " That's the interchange fee, also called the swipe fee."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "The store pays it, and it goes to the bank that issued your card.",
+  " The store pays it and it goes to the bank that issued your card."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "On a one hundred dollar purchase with a premium rewards card, Visa's published rate works out to two dollars and twenty cents.",
+  " On a $100 purchase with a premium rewards card, Visa's published rate works out to $2.20."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "That's two point one percent of the sale, plus ten cents.",
+  " That's 2.1% of the sale plus 10 cents."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "And the fancier the card, the bigger the fee.",
+  " And the fancier the card, the bigger the fee."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "A basic card costs the store a dollar sixty-one. A top-tier card, two dollars forty.",
+  " A basic card costs the store $1.61,  a top tier card $2.40."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Where you shop matters too.",
+  " where you shop matters too."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "On that premium card, a hundred dollar grocery run can cost the store a dollar seventy. A restaurant meal, two sixty.",
+  " On that premium card, a $100 grocery run can cost the store $1.70.  A restaurant meal, $2.60."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "So follow the hundred dollars.",
+  " So follow the $100."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "The swipe fee goes to your bank.",
+  " The swipe fee goes to your bank."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "Before its own processing charges, the store ends up with about ninety-seven dollars and eighty cents.",
+  " before its own processing charges, the store ends up with about $97.80."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "Now multiply that by every swipe in America.",
+  " Now multiply that by every swipe in America."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "In twenty twenty-four, people bought three point six trillion dollars of stuff on credit cards.",
+  " In 2024, people bought $3.6 trillion of stuff on credit cards."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "A cut of around two percent of that is tens of billions of dollars a year.",
+  " A cut of around 2% of that is tens of billions of dollars a year."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "And notice who never sees the fee: you.",
+  " And notice who never sees the fee.  You."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "It's built into the store's prices.",
+  " It's built into the store's prices."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "So everyone pays it. Even people paying with cash.",
+  " So everyone pays it, even people paying with cash."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "Now, the network in the middle of every tap. Take Visa.",
+  " Now, the network in the middle of every tap, take Visa."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "In its latest fiscal year, over fifteen trillion dollars was paid on Visa cards.",
+  " In its latest fiscal year,  over $15 trillion was paid on Visa cards."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "Visa's revenue was forty-five point nine billion dollars.",
+  " Visa's revenue was $45.9 billion."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "That's about thirty cents for every hundred dollars paid.",
+  " That's about 30 cents for every $100 paid."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "A tiny slice of a giant flow.",
+  " A tiny slice of a giant flow."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Its net profit was twenty-three point five billion dollars.",
+  " its net profit was $23.5 billion."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "That's about fifty-one cents in profit on every dollar of revenue.",
+  " That's about 51 cents in profit on every dollar of revenue."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "Costco, for comparison, keeps about three cents.",
+  " Costco, for comparison, keeps about three cents."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Why so much? Visa doesn't lend.",
+  " Why so much? Visa doesn't lend."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "So it never loses money when someone can't pay.",
+  " so it never loses money when someone can't pay."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "Your bank takes that risk, and funds your rewards.",
+  " Your bank takes that risk and funds your rewards."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "Visa even paid eighteen point three billion dollars in incentives to banks and partners, to win their business.",
+  " Visa even paid $18.3 billion in incentives to banks and partners to win their business."
+ ],
+ [
+  50,
+  0.97,
+  true,
+  "So if the network takes only cents, where does your bank make its real money?",
+  " So if the network takes only sense, where does your bank make its real money?"
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "By law, your bill must reach you at least twenty-one days before it's due.",
+  " By law, your bill must reach you at least 21 days before it's due."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "Pay it all by then, and on most cards you owe no interest on those purchases.",
+  " Pay it all by then, and on most cards you owe no interest on those purchases."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "But about half of all card accounts carry a balance from month to month.",
+  " but about half of all card accounts  carry a balance from month to month."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "And about fifteen percent of cardholders pay only the minimum.",
+  " and about 15% of cardholders pay only the minimum."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "The highest share in at least nine years.",
+  " the highest share in at least nine years."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "By the third quarter of twenty twenty-six, Americans owed about one point two nine trillion dollars on their cards.",
+  " By the third quarter of 2026, Americans owed about $1.29 trillion on their cards."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "And the price of carrying it is steep.",
+  " and the price of carrying it is steep."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "The Federal Reserve says cards charging interest averaged an APR of twenty-two point three six percent that quarter.",
+  " The Federal Reserve says cards charging interest averaged an APR of 22.36% that quarter."
+ ],
+ [
+  59,
+  0.91,
+  true,
+  "Five years earlier, it was about sixteen and a half percent.",
+  " Five years earlier, it was about 16.5%."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Within two years it passed twenty-two, and it has stayed there.",
+  " Within two years, it passed 22 and it has stayed there."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "Carry a five thousand dollar balance for a year at that rate, and you'd pay about eleven hundred dollars in interest.",
+  " carry a $5,000 balance for a year at that rate,  and you'd pay about $1,100 in interest."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "That's roughly three dollars, every single day.",
+  " That's roughly $3 every single day."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "Across the country, that's how interest reached the hundred and sixty billion from the start.",
+  " Across the country, that's how interest reached the $160 billion from the start."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "That's up fifty-two percent in just two years, while the number of cardholders grew less than ten percent.",
+  " That's up 52% in just two years, while the number of cardholders grew less than 10%."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "Interest isn't the only charge.",
+  " Interest isn't the only charge."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "The CFPB also counted thirty-one point three billion dollars in card fees.",
+  " The CFPB also counted $31.3 billion in card fees."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "Late fees were the biggest piece, at seventeen billion dollars. Annual fees came next, at eight point seven billion.",
+  " Late fees were the biggest piece at $17 billion.  Annual fees came next at $8.7 billion."
+ ],
+ [
+  68,
+  1.0,
+  true,
+  "And late fees don't land evenly.",
+  " and late fees don't land evenly."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "People with the lowest credit scores hold about fourteen percent of card accounts.",
+  " People with the lowest credit scores hold about 14% of card accounts."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "But they pay forty percent of all late fees.",
+  " But they pay 40% of all late fees."
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "People with the best scores hold fifty-nine percent of accounts, and pay under eight percent.",
+  " People with the best scores hold 59% of accounts and pay under 8%."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Keep that in mind, because the next part is about who benefits.",
+  " Keep that in mind, because the next part is about who benefits."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "Now, the part everyone loves.",
+  " Now, the part everyone loves."
+ ],
+ [
+  74,
+  0.82,
+  true,
+  "The same report counts forty-seven and a half billion dollars in rewards earned. Cash back, points and miles.",
+  " The same report counts $47.5 billion in rewards earned.  Cashback, points and miles."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "Next to the interest and fees they paid, that's only about a quarter.",
+  " Next to the interest and fees they paid, that's only about a quarter."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "So where does the reward money come from? Largely, from swipe fees.",
+  " So where does the reward money come from?  Largely from swipe fees."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "At Capital One, rewards cost nine billion dollars in a year, taken straight out of its swipe fee income.",
+  " At Capital One, rewards cost $9 billion in a year, taken straight out of its swipe fee income."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "About two of every three dollars of swipe fees went back out as rewards.",
+  " About two of every three dollars of swipe fees went back out as rewards."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "And it becomes a loop.",
+  " and it becomes a loop."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "Rewards make people use their cards more. More spending means more swipe fees, and for some, bigger balances.",
+  " Rewards make people use their cards more.  More spending means more swipe fees and for some, bigger balances."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "The interest and fees on those balances help fund even richer rewards.",
+  " The interest and fees on those balances help fund even richer rewards."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "So who collects the rewards? Mostly people with the best credit.",
+  " So, who collects the rewards?  Mostly people with the best credit."
+ ],
+ [
+  83,
+  0.75,
+  true,
+  "Superprime cardholders redeemed eighteen and a half billion dollars. Below-prime cardholders, under three billion.",
+  " Super Prime cardholders redeemed $18.5 billion, below Prime cardholders under $3 billion."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "The two best credit groups took about four of every five reward dollars.",
+  " The two best credit groups took about four of every five reward dollars."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "Cash users chip in too, because most stores charge one price however you pay.",
+  " Cash users chip in too, because most stores charge one price however you pay."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "An older Boston Fed study estimated each household paying cash hands about one hundred and forty-nine dollars a year to card users.",
+  " An older Boston Fed study estimated each household paying cash hands about $149 a year to card users."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "Each card-using household gained about eleven hundred and thirty-three dollars.",
+  " Each card using household gained about $1,133."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "A study published by the Federal Reserve estimates rewards cards move about fifteen billion dollars a year.",
+  " A study published by the Federal Reserve Estimates Rewards Cards move about $15 billion a year."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "From poorer, less educated areas, to richer, more educated ones.",
+  " from poorer, less-educated areas to richer, more-educated ones."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "That's why critics call rewards a reverse Robin Hood.",
+  " That's why critics call rewards a reverse Robin Hood."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "Now, what does a card bank keep? Look inside one year of Capital One's card business.",
+  " Now, what does a card bank keep? Look inside one year of Capital One's card business."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "It brought in twenty-eight point two billion dollars.",
+  " It brought in $28.2 billion."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "Almost four of every five of those dollars came from interest, after its own borrowing costs.",
+  " Almost four of every five of those dollars came from interest after its own borrowing  costs."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "Minus ten point three billion set aside for loans that won't be repaid.",
+  " minus 10.3 billion set aside for loans that won't be repaid."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "Minus thirteen point six billion in running costs and marketing.",
+  " minus $13.6 billion in running costs and marketing."
+ ],
+ [
+  96,
+  1.0,
+  true,
+  "Minus taxes. Left over: three point three billion.",
+  " minus taxes, left over $3.3 billion."
+ ],
+ [
+  97,
+  1.0,
+  true,
+  "About twelve cents of each revenue dollar. Visa kept fifty-one.",
+  " about 12 cents of each revenue dollar.  Visa kept 51."
+ ],
+ [
+  98,
+  0.93,
+  true,
+  "The difference is risk. That year, Capital One wrote off nearly six percent of its card loans.",
+  " The difference is risk.  That year, Capital One rode off nearly 6% of its card loans."
+ ],
+ [
+  99,
+  1.0,
+  true,
+  "So what does all this mean for you?",
+  " So what does all this mean for you?"
+ ],
+ [
+  100,
+  1.0,
+  true,
+  "Say you put a thousand dollars a month on a card with two percent cash back, and pay in full.",
+  " Say you put $1,000 a month on a card with 2% cash back and pay in full."
+ ],
+ [
+  101,
+  1.0,
+  true,
+  "That's two hundred and forty dollars a year back, and zero interest.",
+  " That's $240 a year back and zero interest."
+ ],
+ [
+  102,
+  1.0,
+  true,
+  "But carry a five thousand dollar balance at that average rate, and the interest is more than four times the rewards.",
+  " but carry a $5,000 balance at that average rate  and the interest is more than four times the rewards."
+ ],
+ [
+  103,
+  1.0,
+  true,
+  "You'd be about eight hundred and seventy-eight dollars a year behind.",
+  " you'd be about $878 a year behind."
+ ],
+ [
+  104,
+  1.0,
+  true,
+  "So, pay the full statement balance every month.",
+  " So, pay the full statement balance every month."
+ ],
+ [
+  105,
+  0.82,
+  true,
+  "Set up autopay, so you're never late.",
+  " Set up auto pay so you're never late."
+ ],
+ [
+  106,
+  1.0,
+  true,
+  "Pay an annual fee only if the perks you actually use are worth more.",
+  " Pay an annual fee only if the perks you actually use are worth more."
+ ],
+ [
+  107,
+  1.0,
+  true,
+  "And if you already carry a balance, pay it down before chasing rewards.",
+  " And if you already carry a balance, pay it down before chasing rewards."
+ ],
+ [
+  108,
+  1.0,
+  true,
+  "This business makes the most from people who pay late and carry balances.",
+  " This business makes the most from people who pay late and carry balances."
+ ],
+ [
+  109,
+  1.0,
+  true,
+  "Be the customer it makes the least from.",
+  " Be the customer it makes the least from."
+ ]
+]
