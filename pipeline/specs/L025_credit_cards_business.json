@@ -1,0 +1,767 @@
+{
+ "id": "L025_credit_cards_business",
+ "film": true,
+ "format": "long",
+ "title": "How Credit Card Companies Really Make Money",
+ "description": "How do credit card companies really make money? US cardholders were charged $160 billion in interest in 2024, plus $31.3 billion in fees. Follow one $100 tap through the five parties on every card payment: the swipe (interchange) fee a store pays, what the Visa network keeps, the interest engine, late fees, who really pays for credit card rewards, and why a big card bank keeps about 12 cents of each revenue dollar while Visa keeps about 51.\n\nDates: CFPB figures are 2024 data; card balances ($1.29 trillion) are for Q3 2026; the 22.36% card rate is the Fed's preliminary Q3 2026 average for accounts charged interest; swipe fees are Visa's US rates effective Oct 24, 2026; Visa figures are for fiscal 2026 (to Sept 30, 2026); Capital One figures are for its credit card business in 2024.\n\nAssumptions: the $100 purchase, the $5,000 balance kept for a year at 22.36% (no compounding) and the 2% cash-back card ($1,000 a month, paid in full) are examples, not products. Swipe fees are Visa's default card-present retail rates; big stores can negotiate lower and also pay network and processor fees (not shown). The circuit board, cards, chips and statements are drawings made for this video (no real logos or card designs); the Visa 10-K excerpts are typeset recreations of its real words. Not affiliated with Visa, Mastercard, Capital One, Costco or any bank; nothing here recommends a card or a bank.\n\nSources:\n- New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/microeconomics/hhdc\n- Federal Reserve G.19 Consumer Credit (Nov 6, 2026): https://www.federalreserve.gov/releases/g19/current/\n- CFPB, The Consumer Credit Card Market (Dec 30, 2025; 2024 data): https://www.consumerfinance.gov/data-research/research-reports/the-consumer-credit-card-market-2025/\n- Visa USA Interchange Reimbursement Fees (effective Oct 24, 2026): https://usa.visa.com/support/small-business/regulations-fees.html\n- Visa fiscal 2026 Form 10-K (Nov 5, 2026) and Q4 FY2026 results (Oct 27, 2026): https://investor.visa.com\n- Capital One 2025 Form 10-K (Feb 19, 2026; 2024 figures): https://investor.capitalone.com\n- Agarwal, Presbitero, Silva & Wix, \"Who Pays For Your Rewards?\", Federal Reserve FEDS 2023-007 (Jan 2023): https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm\n- Schuh, Shy & Stavins, \"Who Gains and Who Loses from Credit Card Payments?\", Boston Fed (2010)\n- Credit CARD Act of 2009 / Regulation Z, 12 CFR 1026.5(b)(2)(ii) (the 21-day rule)\n- Costco FY2026 results (net income $9.2B on $303.2B revenue)\n\nFor education only. Not financial advice.\n\n#creditcards #personalfinance #businessbreakdown #creditcarddebt #moneytips",
+ "tags": [
+  "how credit card companies make money",
+  "credit card business model",
+  "interchange fees",
+  "swipe fees",
+  "credit card interest",
+  "credit card rewards",
+  "who pays for credit card rewards",
+  "visa business model",
+  "credit card late fees",
+  "credit card debt",
+  "business breakdown",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo ganan dinero realmente las tarjetas de crédito",
+   "summary": "Los estadounidenses deben 1,29 billones de dólares en tarjetas de crédito, y en 2024 los bancos cobraron 160.000 millones en intereses y 31.300 millones en comisiones. Seguimos el dinero: comisiones por pago, intereses, cargos y quién paga de verdad las recompensas."
+  },
+  "pt": {
+   "title": "Como as empresas de cartão de crédito realmente lucram",
+   "summary": "Os americanos devem US$ 1,29 trilhão no cartão de crédito, e em 2024 os bancos cobraram US$ 160 bilhões em juros e US$ 31,3 bilhões em tarifas. Seguimos o dinheiro: taxas de transação, juros, tarifas e quem realmente paga pelas recompensas."
+  },
+  "hi": {
+   "title": "क्रेडिट कार्ड कंपनियाँ असल में पैसे कैसे कमाती हैं",
+   "summary": "अमेरिकियों पर क्रेडिट कार्ड का 1.29 ट्रिलियन डॉलर बकाया है, और 2024 में बैंकों ने 160 अरब डॉलर ब्याज और 31.3 अरब डॉलर फ़ीस वसूली। स्वाइप फ़ीस, ब्याज, लेट फ़ीस और रिवॉर्ड्स का असली खर्च कौन उठाता है, यह आसान भाषा में समझिए।"
+  },
+  "id": {
+   "title": "Cara Perusahaan Kartu Kredit Benar-benar Untung",
+   "summary": "Warga AS berutang US$1,29 triliun di kartu kredit, dan pada 2024 bank menagih US$160 miliar bunga plus US$31,3 miliar biaya. Kita telusuri uangnya: biaya gesek, bunga, denda, dan siapa yang sebenarnya membayar hadiah kartu."
+  },
+  "de": {
+   "title": "Wie Kreditkartenfirmen wirklich Geld verdienen",
+   "summary": "Amerikaner schulden 1,29 Billionen Dollar auf Kreditkarten, und 2024 berechneten Banken 160 Milliarden Dollar Zinsen plus 31,3 Milliarden Gebühren. Wir folgen dem Geld: Händlergebühren, Zinsen, Gebühren und wer Prämien wirklich bezahlt."
+  },
+  "fr": {
+   "title": "Comment les cartes de crédit gagnent vraiment de l'argent",
+   "summary": "Les Américains doivent 1 290 milliards de dollars sur leurs cartes de crédit, et en 2024 les banques ont facturé 160 milliards d'intérêts et 31,3 milliards de frais. Suivons l'argent : commissions, intérêts, frais et qui paie vraiment les récompenses."
+  }
+ },
+ "thumbnail": {
+  "big": "$160B",
+  "line": "Interest in one year",
+  "tag": "WHO REALLY PAYS?",
+  "color": "gold",
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 6.4 s (tools/film_thumb.py: WHO REALLY PAYS?, $160B over 160 gold pads, +$31.3B FEES landed, the camera at rest); this block is the old spec's text (its photo, real card logos, is dropped)"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "In twenty twenty-four, US cardholders were charged one hundred and sixty billion dollars in interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Plus thirty-one billion dollars in fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet on most cards, pay the full balance on time, and you pay no interest on purchases.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Many even pay you back in rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So who really pays for all of it? Follow a single tap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You buy something for a hundred dollars, and tap your card.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every card payment involves five parties.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You. Your bank, which gave you the card.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The network, like Visa or Mastercard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The store. And the store's bank, which handles its card payments.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The two that people mix up are the network and your bank.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The network runs the rails that move the payment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your bank lends you the money, and sends you the bill.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Visa says it plainly in its annual report.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It does not issue cards, extend credit, or set the rates and fees you pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's your bank's job.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When you tap, the store's bank sends the request through the network to your bank.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your bank approves it, in moments.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the money flows back the other way, minus a few small cuts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The biggest cut is one you never see.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the interchange fee, also called the swipe fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The store pays it, and it goes to the bank that issued your card.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On a one hundred dollar purchase with a premium rewards card, Visa's published rate works out to two dollars and twenty cents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's two point one percent of the sale, plus ten cents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the fancier the card, the bigger the fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A basic card costs the store a dollar sixty-one. A top-tier card, two dollars forty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Where you shop matters too.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On that premium card, a hundred dollar grocery run can cost the store a dollar seventy. A restaurant meal, two sixty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So follow the hundred dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The swipe fee goes to your bank.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before its own processing charges, the store ends up with about ninety-seven dollars and eighty cents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now multiply that by every swipe in America.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-four, people bought three point six trillion dollars of stuff on credit cards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A cut of around two percent of that is tens of billions of dollars a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And notice who never sees the fee: you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It's built into the store's prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So everyone pays it. Even people paying with cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, the network in the middle of every tap. Take Visa.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In its latest fiscal year, over fifteen trillion dollars was paid on Visa cards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Visa's revenue was forty-five point nine billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's about thirty cents for every hundred dollars paid.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A tiny slice of a giant flow.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its net profit was twenty-three point five billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's about fifty-one cents in profit on every dollar of revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costco, for comparison, keeps about three cents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why so much? Visa doesn't lend.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So it never loses money when someone can't pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your bank takes that risk, and funds your rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Visa even paid eighteen point three billion dollars in incentives to banks and partners, to win their business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So if the network takes only cents, where does your bank make its real money?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By law, your bill must reach you at least twenty-one days before it's due.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Pay it all by then, and on most cards you owe no interest on those purchases.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But about half of all card accounts carry a balance from month to month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And about fifteen percent of cardholders pay only the minimum.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The highest share in at least nine years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the third quarter of twenty twenty-six, Americans owed about one point two nine trillion dollars on their cards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the price of carrying it is steep.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Federal Reserve says cards charging interest averaged an APR of twenty-two point three six percent that quarter.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Five years earlier, it was about sixteen and a half percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Within two years it passed twenty-two, and it has stayed there.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Carry a five thousand dollar balance for a year at that rate, and you'd pay about eleven hundred dollars in interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's roughly three dollars, every single day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Across the country, that's how interest reached the hundred and sixty billion from the start.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's up fifty-two percent in just two years, while the number of cardholders grew less than ten percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Interest isn't the only charge.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The CFPB also counted thirty-one point three billion dollars in card fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Late fees were the biggest piece, at seventeen billion dollars. Annual fees came next, at eight point seven billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And late fees don't land evenly.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "People with the lowest credit scores hold about fourteen percent of card accounts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But they pay forty percent of all late fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "People with the best scores hold fifty-nine percent of accounts, and pay under eight percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep that in mind, because the next part is about who benefits.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, the part everyone loves.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same report counts forty-seven and a half billion dollars in rewards earned. Cash back, points and miles.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next to the interest and fees they paid, that's only about a quarter.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where does the reward money come from? Largely, from swipe fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At Capital One, rewards cost nine billion dollars in a year, taken straight out of its swipe fee income.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About two of every three dollars of swipe fees went back out as rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it becomes a loop.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rewards make people use their cards more. More spending means more swipe fees, and for some, bigger balances.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The interest and fees on those balances help fund even richer rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So who collects the rewards? Mostly people with the best credit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Superprime cardholders redeemed eighteen and a half billion dollars. Below-prime cardholders, under three billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The two best credit groups took about four of every five reward dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cash users chip in too, because most stores charge one price however you pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An older Boston Fed study estimated each household paying cash hands about one hundred and forty-nine dollars a year to card users.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each card-using household gained about eleven hundred and thirty-three dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A study published by the Federal Reserve estimates rewards cards move about fifteen billion dollars a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From poorer, less educated areas, to richer, more educated ones.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's why critics call rewards a reverse Robin Hood.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, what does a card bank keep? Look inside one year of Capital One's card business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It brought in twenty-eight point two billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Almost four of every five of those dollars came from interest, after its own borrowing costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Minus ten point three billion set aside for loans that won't be repaid.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Minus thirteen point six billion in running costs and marketing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Minus taxes. Left over: three point three billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About twelve cents of each revenue dollar. Visa kept fifty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The difference is risk. That year, Capital One wrote off nearly six percent of its card loans.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what does all this mean for you?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say you put a thousand dollars a month on a card with two percent cash back, and pay in full.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's two hundred and forty dollars a year back, and zero interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But carry a five thousand dollar balance at that average rate, and the interest is more than four times the rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You'd be about eight hundred and seventy-eight dollars a year behind.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, pay the full statement balance every month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Set up autopay, so you're never late.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Pay an annual fee only if the perks you actually use are worth more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And if you already carry a balance, pay it down before chasing rewards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This business makes the most from people who pay late and carry balances.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Be the customer it makes the least from.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_card_tap_terminal_hand.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/card_payment_terminal.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/visa_hq_san_francisco.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/federal_reserve_building.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/ny_fed_cornerstone.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/costco_storefront_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/grocery_aisle_prices.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bill_due_dates_planner.jpg"
+   }
+  }
+ ]
+}

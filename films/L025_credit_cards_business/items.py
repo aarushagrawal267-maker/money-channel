@@ -51,6 +51,11 @@ Written for L025 (stage 3):
     StackBar    ch4 F: a 100 % bar outline whose segments fill on their words ('lit', 'gold', 'dim'), seg_x(k)
     Ribbon      ch4 F: a copper pour (Sankey band) joining a segment of one bar to one of another, lit blue at lit_t
     LoopBus     ch5 C: a closed elliptical loop of three traces; arcs light in order with chevrons; gold beads run round
+Written for L025 (stage 4):
+    DecapChip   ch6 A: an IC whose lid comes off ("look inside"): pins, the lid's name, at open_t the cavity (gold seal ring,
+                the die with bond wires) shows; die() = the rect for what is inside (a PadGrid with z above 39)
+    ZoneGlow    the finale: zones outlined in signal blue, seen from far away (the stations a line is about)
+    BusRun      the finale: a train of gold pads running the whole bus (board.point) from s0 to s1 over dur
 Copied from films/L024_inflation/items.py (recoloured through the constants below): Strike, Rule, Arrow, Block,
 Hatch, Shift, Bracket, Excerpt (typeset document excerpt on paper: a RECREATION), Marker, LitTxt, Ring.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -2625,3 +2630,182 @@ class LoopBus(Item):
                 for j in range(3):
                     bx_, by_ = self.point((ab - j * 0.012) % 1.0)
                     draw_pad(c, bx_ - bw / 2, by_ - bw / 2, bw, "gold", a * fade_)
+
+
+# ====================================================================== stage 4 (chapter VI and the finale)
+
+class DecapChip(Item):
+    """6A: an IC whose lid comes off ("look inside"): a dark package with tin pins on four sides, its name etched on the lid
+    (GHOST until lit_t, then INK; the pin-1 LED glows); at open_t the lid's middle fades away over 0.6 s and shows the
+    cavity: a gold seal ring, the die (dark silicon with a faint grid, bond pads) and gold bond wires; the name moves into
+    the package's top band. die() = the die's rect (l, t, r, b): put what is inside there (an item with z above 39).
+    DecapChip(x, y, w, h, t_in, name, sub=None, lit_t=None, open_t=None, name_size=150, band=0.17)"""
+    z = 39
+
+    def __init__(self, x, y, w, h, t_in, name, sub=None, lit_t=None, open_t=None, name_size=150, band=0.17, sub_size=90,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.name, self.sub = x, y, w, h, name, sub
+        self.lit_t, self.open_t, self.name_size, self.band, self.sub_size = lit_t, open_t, name_size, band, sub_size
+        self.pl = 80.0
+
+    def cavity(self):
+        l, t = self.x - self.w / 2, self.y - self.h / 2
+        return (l + self.w * 0.045, t + self.h * self.band, l + self.w * 0.955, t + self.h * 0.95)
+
+    def die(self):
+        l, t, r, b = self.cavity()
+        return (l + 70, t + 60, r - 70, b - 60)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2 + 400)
+
+    def check_rect(self, res):
+        return (self.x - self.w / 2 - self.pl, self.y - self.h / 2 - self.pl, self.x + self.w / 2 + self.pl,
+                self.y + self.h / 2 + self.pl), "Sign DecapChip"
+
+    def texts_for_check(self, res):
+        out = [("CHIP " + self.name, self._band_size(res), "cond", (self.x, self.y - self.h / 2))]
+        if self.sub:
+            out.append(("CHIP-SUB " + self.sub, self.sub_size, "cond", (self.x, self.y + self.h / 2)))
+        return out
+
+    def _band_size(self, res):
+        return min(self.h * self.band * 0.55, kit.fit(res, self.name, self.w * 0.8, "cond", 0.06))
+
+    def cues(self):
+        out = []
+        if self.sfx and self.lit_t is not None and self.lit_t > 0.05:
+            out.append(("pop", self.lit_t, 0.4, {}))
+        if self.sfx and self.open_t is not None and self.open_t > 0.05:
+            out.append(("slide", self.open_t, 0.3, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w, h, x, y = self.w, self.h, self.x, self.y
+        v = 1.0 if self.lit_t is None else ramp(t, self.lit_t, 0.3)
+        o = 0.0 if self.open_t is None else ease_in_out(ramp(t, self.open_t, 0.6))
+        R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+        pp = paint(TIN, a * (0.65 + 0.35 * v)); ph = paint((240, 244, 242), 0.45 * a)
+        n_lr, n_tb = max(3, int(h / 95)), max(3, int(w / 95))
+        for i in range(n_lr):
+            py = R.top() + (i + 0.5) * h / n_lr
+            for xx in (R.left() - self.pl, R.right()):
+                c.drawRect(skia.Rect.MakeXYWH(xx, py - 17, self.pl, 34), pp)
+        for i in range(n_tb):
+            px = R.left() + (i + 0.5) * w / n_tb
+            for yy in (R.top() - self.pl, R.bottom()):
+                c.drawRect(skia.Rect.MakeXYWH(px - 17, yy, 34, self.pl), pp)
+                c.drawRect(skia.Rect.MakeXYWH(px - 17, yy, 10, self.pl), ph)
+        c.drawRoundRect(R.makeOffset(24, 36), 34, 34, paint((0, 0, 0), 0.5 * a, blur=50))
+        c.drawRoundRect(R, 34, 34, paint(CHIP, a))
+        cl, ct, cr, cb = self.cavity()
+        C = skia.Rect.MakeLTRB(cl, ct, cr, cb)
+        if o > 0:                                                # the cavity, under the lid
+            c.drawRoundRect(C, 24, 24, paint((14, 16, 18), a))
+            c.drawRoundRect(C.makeInset(14, 14), 18, 18, paint(GOLD, a * o, stroke=22))
+            dl, dt, dr, db = self.die()
+            D = skia.Rect.MakeLTRB(dl, dt, dr, db)
+            for k in range(0, int((dr - dl) / 120) + 1):             # bond wires from the die's edge to the seal ring
+                xx = dl + 60 + k * 120
+                if xx > dr - 40:
+                    break
+                for (y0, y1) in ((dt, ct + 30), (db, cb - 30)):
+                    c.drawLine(xx, y0, xx + (xx - (dl + dr) / 2) * 0.04, y1, paint(GOLD_HI, 0.55 * a * o, stroke=5))
+            g = skia.GradientShader.MakeLinear([skia.Point(dl, dt), skia.Point(dr, db)],
+                                               [color((58, 64, 74), a * o), color((34, 38, 46), a * o)], [0.0, 1.0])
+            gp = skia.Paint(); gp.setShader(g); c.drawRoundRect(D, 10, 10, gp)
+            lp = paint((90, 100, 112), 0.22 * a * o, stroke=3)
+            xx = dl + 80
+            while xx < dr:
+                c.drawLine(xx, dt + 10, xx, db - 10, lp); xx += 80
+            yy = dt + 80
+            while yy < db:
+                c.drawLine(dl + 10, yy, dr - 10, yy, lp); yy += 80
+            c.drawRoundRect(D, 10, 10, paint((120, 130, 140), 0.5 * a * o, stroke=6))
+        # the lid: everything outside the cavity always; the cavity part fades away as it opens
+        g = skia.GradientShader.MakeLinear([skia.Point(R.left(), R.top()), skia.Point(R.right(), R.bottom())],
+                                           [color(CHIP_HI, 0.6 * a), color(CHIP, 0.0), color((0, 0, 0), 0.3 * a)], [0.0, 0.5, 1.0])
+        c.save()
+        c.clipRect(C, skia.ClipOp.kDifference)
+        lp = skia.Paint(); lp.setShader(g); c.drawRoundRect(R, 34, 34, lp)
+        c.restore()
+        if o < 1:
+            c.save(); c.clipRect(C)
+            c.drawRoundRect(R, 34, 34, paint(CHIP, a * (1 - o)))
+            lp2 = skia.Paint(); lp2.setShader(g); lp2.setAlphaf(1 - o); c.drawRoundRect(R, 34, 34, lp2)
+            c.restore()
+        c.drawRoundRect(R.makeInset(18, 18), 24, 24, paint(CHIP_HI, 0.4 * a, stroke=6))
+        rgb = tuple(int(GHOST[i] + (INK[i] - GHOST[i]) * v) for i in range(3))
+        nsz = min(self.name_size, kit.fit(res, self.name, w * 0.8, "cond", 0.05))
+        if o < 1:
+            draw_text(c, res, self.name, x, y + nsz * 0.36, nsz, "cond", rgb, a * (1 - o), 0.05, "center")
+        if o > 0:
+            bs = self._band_size(res)
+            draw_text(c, res, self.name, x, R.top() + h * self.band / 2 + bs * 0.36, bs, "cond", rgb, a * o, 0.06, "center")
+        lx, ly, lr = R.left() + 60, R.top() + 60, 24
+        c.drawCircle(lx, ly, lr, paint((40, 54, 62), a))
+        if v > 0:
+            _glow(c, lx, ly, lr, a * v)
+        if self.sub:
+            srgb = tuple(int(GHOST[i] + (MUTE[i] - GHOST[i]) * v) for i in range(3))
+            draw_text(c, res, self.sub, x, R.bottom() + self.pl + 60 + self.sub_size * 0.7, self.sub_size, "cond", srgb, a, 0.07,
+                      "center")
+
+
+class ZoneGlow(Item):
+    """The finale: outlines lit SIGNAL BLUE round some of the board's zones (seen from far away: the stations a line is
+    about). rects=[(x, y, w, h)] (centres); width in world px (from far away: hundreds). ZoneGlow(rects, t_in, t_out, width)"""
+    z = 96
+
+    def __init__(self, rects, t_in, t_out=None, width=150, dur=0.5, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.rects, self.wd, self.dur = list(rects), width, dur
+
+    def bounds(self, res):
+        xs = [r[0] for r in self.rects]; ys = [r[1] for r in self.rects]
+        return skia.Rect.MakeLTRB(min(xs) - 4000, min(ys) - 3000, max(xs) + 4000, max(ys) + 3000)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ease_out_cubic(ramp(t, self.t_in, self.dur))
+        if a <= 0:
+            return
+        for (x, y, w, h) in self.rects:
+            R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+            c.drawRoundRect(R, 120, 120, paint(ACCENT, 0.30 * a))
+            c.drawRoundRect(R, 120, 120, paint(ACCENT, 0.55 * a, stroke=self.wd * 2.2, blur=self.wd * 1.2))
+            c.drawRoundRect(R, 120, 120, paint(ACCENT_GLOW, a, stroke=self.wd))
+
+
+class BusRun(Item):
+    """The finale: a train of gold pads (money) running the whole bus from arc length s0 to s1 over dur (board.point),
+    each with a soft glow. BusRun(board, s0, s1, t_in, dur, n=10, size=300, spacing=1400)"""
+    z = 97
+
+    def __init__(self, board, s0, s1, t_in, dur, n=10, size=300, spacing=1400, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.board, self.s0, self.s1, self.dur, self.n, self.size, self.spacing = board, s0, s1, dur, n, size, spacing
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_in + self.dur + 0.6
+
+    def bounds(self, res):
+        return None
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0 or t > self.t_in + self.dur + 0.5:
+            return
+        head = self.s0 + (self.s1 - self.s0) * ease_in_out(u)
+        tail_fade = 1.0 - ramp(t, self.t_in + self.dur, 0.5)
+        for k in range(self.n):
+            s = head - k * self.spacing
+            if s < self.s0:
+                break
+            bx, by = self.board.point(s)
+            a = (1.0 - k / self.n) * tail_fade
+            _glow(c, bx, by, self.size * 0.5, 0.55 * a, rgb=GOLD)
+            draw_pad(c, bx - self.size / 2, by - self.size / 2, self.size, "gold", a)

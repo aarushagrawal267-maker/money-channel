@@ -146,13 +146,20 @@ static text. Do not type what the voice says word for word (3+ words; years too)
   SUPERPRIME $18.5B · PRIME PLUS $16.6B · PRIME $5.0B · BELOW PRIME $2.9B, TOP TWO 82%; E 85-87 the checkout: ONE PRICE
   however you pay, CASH HOUSEHOLD −$149 / CARD HOUSEHOLD +$1,133 A YEAR (BOSTON FED, 2010 STUDY); F 88-90 $15B A YEAR from
   poorer to richer areas (FEDS 2023-007 · THE AUTHORS' VIEWS), arrow out down.
-- **Ch 6 VI · THE BOTTOM LINE (stage 4)**: A 91-93 Capital One card business 2024: 28.2 pads, $22.1B (78%) from interest;
+- **Ch 6 VI · THE BOTTOM LINE (BUILT in stage 4: see `chapters/ch06.py`'s docstring and STATE.md; the plan as written; built:
+  A as a YOUR BANK chip with its lid off (items.DecapChip) and the 28.2 pads inside, the source line TABLE 8, CREDIT CARD BUSINESS
+  RESULTS · 2024 COLUMN (not 5B's consolidated Note 18); B a waterfall of five pad columns sharing one pile; C adds a CARD LOANS
+  bar with 5.88 % cut off; E four $240 bars under the $1,118 bar; F four LED rows with what each habit saves)**: A 91-93 Capital One card business 2024: 28.2 pads, $22.1B (78%) from interest;
   B 94-96 the waterfall in pads: −$10.3B CREDIT LOSSES, −$13.6B COSTS, −$1.0B TAX, $3.3B LEFT; C 97-98 12¢ vs VISA 51¢,
   THE DIFFERENCE: RISK, 5.88% WRITTEN OFF; D 99-101 AN EXAMPLE CARD, NOT A PRODUCT: $1,000 A MONTH, 2% BACK, PAID IN FULL:
   +$240, $0 INTEREST; E 102-103 CARRY $5,000 AT 22.36%: $1,118 vs $240: −$878 A YEAR; F 104-107 the four habits as four
   LEDs that light: PAY THE FULL BALANCE · AUTOPAY · ANNUAL FEE < PERKS YOU USE · PAY DOWN FIRST; the arrow out up to U6.
 
-## The finale and the end screen (stage 4)
+## The finale and the end screen (BUILT in stage 4)
+
+Built in `chapters/finale.py`: U6 etched at E(107) + 0.30, the lift-off, a gold train along the bus under line 108, chapter IV's
+interest and fee stations lit on 'late' / 'carry', 6F + U6 lit on 'least', PAY IN FULL · BE THE CHEAPEST CUSTOMER under the board
+after the last word (see STATE.md). The plan as written:
 
 Line 107's `gap_after` is **3.2 s**. From `E(107)` the camera follows the bus up onto U6, etched at `E(107) + 0.30` (move
 `ctx.marks[6]` there as L024's finale did), holds it, then lifts off in ONE zoom about a fixed point to the WHOLE BOARD
@@ -180,4 +187,5 @@ Recreations (`photos.json` `recreations`): R0 (the board), R0b (the pads), R0c (
 slips: illustrations), R1 (the Visa 10-K excerpt, ch1 E), R2 (the IRF excerpt, ch2 A), R3 (stage 2's drawn explainers:
 fee meters, the silkscreen rate table, the price tag, the loupe, $1 share bars, empty footprints), R4 (stage 3's: the delay
 line, LED matrices, the etched rate trace, the $5,000 bar, pad stacks, 100 % bars with copper pours, the rewards loop,
-zero-line bars, the poorer -> richer flow).
+zero-line bars, the poorer -> richer flow), R5 (stage 4's: the lidless bank chip, the pad waterfall, the card-loans bar, the
+example card's month LEDs, the four $240 bars, the habit LEDs, the finale's lit zones and gold train).

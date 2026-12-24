@@ -3,10 +3,14 @@
 Long cinematic film, 1920x1080, **7:01.7 (421.68 s)**, 109 lines, 1279 spoken words, 6 takes. "How Credit Card Companies
 Really Make Money". Airs Friday 1 Jan 2027, 23:30 IST. Remake of `L004_credit_cards_business` (owner order: OLD RESEARCH
 ONLY; no new research). Built in 4 stages by separate agents (stage 1: 21 Dec 2026).
-**STATE: STAGE 3 DONE (21 Dec 2026).** Facts, script, the voice (FINAL, frozen), metadata, photos, layout, the scaffold and
-chapters 1-5 are done; chapter 6 and the finale are placeholders (the film builds and probes end to end). Next: stage 4
-(chapter 6, the finale, sound, the 1080p render, credits, thumbnail, pipeline files). Nothing is uploaded, scheduled,
-committed or pushed.
+**STATE: FINISHED (stage 4, 24 Dec 2026).** All six chapters and the finale are built, the sound is mixed (effects with this
+board's own blips, clinks, chirps and relay clicks, guarded so no effect sits on a word; a quiet synthesised score), the full
+1080p film is rendered, captioned and reviewed, and the pipeline files are written (`pipeline/specs/L025_credit_cards_business.json`,
+`output/L025_credit_cards_business.mp4`, `_thumb.png`, `_chapters.txt`). Read "Done (stage 4)" for chapter 6, the finale, the
+sound, the render and how to rebuild them. Nothing is uploaded, scheduled, committed or pushed (upload is the owner's
+pipeline's job; it airs Fri 1 Jan 2027, 23:30 IST). Earlier: stage 1 (facts, script, voice (FINAL, frozen), metadata, photos,
+layout, scaffold, chapter 1), stage 2 (chapters 2-3), stage 3 (chapters 4-5); the voice was re-recorded on a new machine on
+24 Dec with the same seeds and identical timings, and committed with the fonts.
 
 Models for structure and quality: `films/L024_inflation/` and `films/L023_netflix_blockbuster/` (finished; the same 4-stage
 plan, the same `ctx` pattern, turns and end-screen method). This film must NOT look like them: it is **THE PAYMENT CIRCUIT:
@@ -16,6 +20,215 @@ chapter); stations are calm ZONES (dark copper pours with silkscreen outlines); 
 camera; ONE accent, SIGNAL BLUE (a lit status LED)**. Second motif: **ONE GOLD PAD = $1 BILLION** (gold SMD pads; a HOLLOW
 pad = money that went elsewhere). The five parties are IC chips; messages run as blue beads, money as gold pads. See
 LAYOUT.md.
+
+## Done (stage 4, 24 Dec 2026): chapter 6, the finale, continuity, sound, render, thumbnail, pipeline files
+
+Started from the committed state on a new machine (the earlier stage-4 attempt's files were gone). The re-recorded voice was
+checked first: chapters 1-5 probed again (`out/contact_ch01.jpg` ... `contact_ch05.jpg`, a still per line) and every one of the
+1,279 word starts in `audio/words.json` sits on voiced audio in `audio/narration.m4a` (one exception: line 88's first word "A",
+a near-silent cut, as before): the chapters land on their words with this audio.
+
+### What chapter 6 contains (`chapters/ch06.py`, column 6, travelled UP: 6A at y = 13,500 ... 6F at y = 0; read its docstring)
+- A (91-93) LOOK INSIDE A CARD BANK: right, a big YOUR BANK chip (`items.DecapChip`) lights on "card bank" and its lid comes off on
+  "Look"; inside, the die holds 28.2 pad slots (the unit, 8 a row) that fill gold on "twenty-eight" ($28.2B TOTAL NET REVENUE · IN
+  ONE YEAR lands); on "four" the first 22.1 light blue and 78% lands on "five" (FROM INTEREST; $22.1B NET INTEREST INCOME on
+  "interest"; $6.1B NON-INTEREST INCOME after it). Left: CREDIT CARD BUSINESS · 2024 and CAPITAL ONE light on "Capital". The source
+  line says TABLE 8, CREDIT CARD BUSINESS RESULTS · 2024 COLUMN (`F.SRC_COF_T8`): the card-business column, not 5B's consolidated
+  Note 18. Note: NET INTEREST INCOME = INTEREST EARNED − INTEREST PAID · BLUE PADS = INTEREST · ONE PAD = $1 BILLION.
+- B (94-96) FROM REVENUE TO PROFIT: a waterfall in pads, five columns that share ONE pile (5 pads a row, piling up, pad 108):
+  REVENUE 28.2 gold from the arrival; the other columns wait as dashed slots of their own slice of the pile (`F.WATERFALL`); on
+  "ten" CREDIT LOSSES goes hollow (−$10.3B, BAD LOANS) and the revenue column's top slice dims; on "thirteen" COSTS (−$13.6B, INCL.
+  MARKETING on "marketing"); on "taxes" TAX (−$1.0B); on "three" the 3.3 pads left light blue: $3.3B NET INCOME · WHAT IT KEPT.
+- C (97-98) left, PROFIT PER $1 OF REVENUE: two $1 bars (3C's look): CAPITAL ONE · CARDS 12¢ on "twelve" (2024 · $3.3B ÷ $28.2B),
+  VISA 51¢ on "fifty-one" (FISCAL 2026 · $23.5B ÷ $45.9B). Right: RISK on "risk" (WHO HOLDS THE LOANS / AND TAKES THE LOSSES); a
+  CARD LOANS gold bar laid out from the arrival loses its last 5.88 % in blue on "six" and 5.88% lands (WRITTEN OFF IN 2024 · NET
+  CHARGE-OFF RATE); VISA: NO LOANS TO WRITE OFF (3D's callback). Both sources as notes.
+- D (99-101) AN EXAMPLE CARD, NOT A PRODUCT: a generic card (rewards tier) and a YOU chip (lit on "you"); the card's chip pings on
+  "card"; PAID IN FULL (an LED) on "full". Right: $1,000 on "thousand" · A MONTH; twelve month LEDs light across the year; × 12
+  MONTHS × 2% (on "two") CASH BACK; +$240 on "two hundred" (IN REWARDS · PER YEAR); $0 INTEREST on "zero". Note: AN EXAMPLE ·
+  $1,000 × 12 × 2% = $240 · NO CARD OR BANK IS RECOMMENDED.
+- E (102-103) THE SAME EXAMPLE CARD · A $5,000 BALANCE KEPT 12 MONTHS: left, 4D's look (the $5,000 bar slides in on "five", the
+  22.36 % blue piece on "rate", = $1,118 on "interest", A YEAR IN INTEREST / AT THE Q3 2026 RATE); right, one scale: the INTEREST
+  $1,118 bar grows on "interest", the REWARDS +$240 bar sits under it; on "four" four copies of the $240 bar tick in under the
+  interest bar and still fall short (4 ×); +$240 − $1,118 = −$878 lands on "eight" (A YEAR). The G.19 source and SIMPLE
+  ARITHMETIC, NO COMPOUNDING as notes.
+- F (104-107) FOUR HABITS · GENERAL, NOT ADVICE / WHAT EACH ONE SAVES: four LED rows laid out dark, each lit on its line with what
+  it saves on the right (a trace between them lights, a bead runs it): PAY IN FULL -> $0 INTEREST (ON PURCHASES · MOST CARDS);
+  AUTOPAY -> NO LATE FEES ($17.0B OF THEM IN 2024); ANNUAL FEE < PERKS YOU USE -> PERKS > FEE ($8.7B IN ANNUAL FEES IN 2024); PAY
+  DOWN A BALANCE FIRST -> 22.36% > 2% (THE RATE OUTRUNS CASH BACK) (`F.HABITS`); the arrow out UP on "rewards". Last key
+  `E(107) − 0.15`. Note: THE OLD RULES OF THUMB, NOTHING MORE · NO CARD OR BANK IS RECOMMENDED · the CFPB source.
+
+### The finale (`chapters/finale.py`, from E(107) = 402.88 to the last frame at 421.68)
+- The turn onto U6 as in every turn: `finale.py` moves U6's etch (and its shakes) from `ctx.t_final` to E(107) + 0.30; the camera
+  holds the chip 403.43-403.73 (zoom 0.62-0.63): VI · THE BOTTOM LINE / PAY IN FULL / BE THE CHEAPEST CUSTOMER.
+- The lift-off 403.73 -> 405.63 (= L(108) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  board at `ctx.Z_END` 0.0535, its centre at 30.5 % / 39 % (6-55 % across, 7-71 % down): the whole meander lit blue.
+- Line 108: a train of 14 gold pads runs the whole bus J1 -> U6 from "business" (2.6 s, `items.BusRun`); on "late" chapter IV's
+  fee stations (4E fees, 4F late fees by score) are outlined in signal blue (`items.ZoneGlow`), on "carry" its interest stations
+  (4C the rate and balances, 4D the interest) too: where the business makes the most.
+- Line 109: on "least" chapter IV's glow goes out and 6F (the four habits) and U6 (PAY IN FULL) light instead. After the last word
+  (E(109) + 0.25) U6's payoff is re-set under the board, readable on a phone (about 28 px caps at 1080p, 6-38 % across, 73-76 %
+  down, above the captions' band at 84-92 %): PAY IN FULL · BE THE CHEAPEST CUSTOMER.
+- The hold: a 1.2 % push-in about the board's centre to the end; `film.fade_out` 0.6. Asserted: the board's right edge and every
+  glow stay left of 57-58 %, the payoff line ends left of 57 %.
+
+### Continuity pass
+- Frame 0 / the thumbnail: chapter 1 A's camera now holds the hook tight (zoom 0.975 -> 0.968, nearly still, the light walking from
+  the question to $160B to the fee pads) until the fees have landed (+$31.3B on "thirty-one" at 5.58 s, the pad sweep done by
+  6.0 s), then pulls back to 0.935 over the end of line 2 into the glide to B (was: a slow pull-back from 0.6 s). `meta.json`
+  `thumb_t` = 6.4: WHO REALLY / PAYS?, ONE PAD = $1 BILLION, $160B INTEREST CHARGED · 2024 over 160 gold pads, the 31.3 fee pads
+  gold and +$31.3B FEES · 2024 landed, the CFPB source; the camera at rest (no blur).
+- The turns 5 -> 6 (U5, J6, 6A) and 6 -> the finale (6F, U6) probed: 6A (laid out at L(91) − 0.6) is not in the J6 hold.
+- Checks on the final code (scratch `scratchpad/L025/tools/checks.py`, written again here: every Txt / Num at the camera's holds):
+  0-402.9 s: nothing within 5 % of the sides or 5 % of the top, nothing readable under the 74 % line in a hold except stations
+  peeking in under the caption mask during the turns' holds (hidden by it: 122.9, 257.3, 403.7 s); no two texts overlap; the
+  smallest cap height in a hold 21.4 px (a 3D note), chapter 6's 25.7 px. Rule 5 (no 3+ spoken words typed while they are
+  said): nothing in chapter 6; the matches it lists are earlier chapters' labels seen from far away in the finale, PAY IN FULL
+  (6F / U6, not shown while line 100 says "pay in full") and CAPITAL ONE · CARD LOANS (6C) vs line 91. The end line under the
+  board sits at 73-76 % (after the last caption; the captions' box is at 84-92 %).
+
+### Sound pass
+- Effects: `sfx_cues.json` 240 cues (blip 14, boom 1, chirp 6, clink 15, clinks 29, marker 3, pencil 7, pop 89, relay 11, riser 1,
+  shimmer 1, slide 8, snip 2, stamp 7, whoosh 46): 0.57 cues/s (chapters 0.40-0.81/s, the finale 0.32/s). `finale._sound` builds
+  the final cue list itself (`film.sfx`, automatic cues off) from the items' own cues, re-voiced for this board with this film's
+  own synthesised sounds (`make_sfx.py`): **gold pads clink** ('clinks', a settling run of small metal clinks at 4.2-10 kHz, for a
+  grid filling gold; 'clink' for one; fills that only lay out dashed slots or dim pads are silent); **message beads blip** (a soft
+  electronic tick at 3.6-4.2 kHz, one per wire on its first pulse, never within 0.45 s of another or 0.3 s of a hit; gold beads
+  clink instead); **card taps chirp** (two quick rising tones, 2.6-3.9 kHz: where a card's chip pings, and the taps of lines 6 and
+  17; each moved into the first gap after its word); **relay clicks in the turns** (as the signal leaves each U chip along the turn
+  row, and as the next J header's LED lights, replacing its pop). The U chips' etch keeps its stamp (0.55). The finale: **the film's
+  ONE boom** (0.4) on U6's payoff in the pause after line 107, a relay as the camera lifts off, a riser (0.2) peaking as the whole
+  board is reached, a soft shimmer as the gold runs the bus, blips as the zones light, a soft chirp as the payoff line appears.
+  Restrained: camera whooshes <= 0.22 if any word falls in their 0.55 s, else <= 0.45; texture sounds (pencil, slide, clinks,
+  whoosh, marker) halved while the narrator speaks.
+- **The voice always wins (a guard in `make_sfx.py`)**: before it writes `audio/sfx.wav` it renders the effects as the mix hears
+  them (peak normalisation, the -8 dB bus) plus the ducked score of the last mix, compares every spoken word (`audio/words.json`)
+  with them in the voice's 1-4 kHz band and turns down the cues under any word with less than 8 dB of margin, until none is left
+  (4 passes; 22 cues turned down, e.g. 1B's PAID IN FULL stamp 0.55 -> 0.29; `sfx_cues_final.json` keeps the gains used).
+- Score (`make_score.py`, L023 / L024's method re-voiced: pure sine voices, just intonation in E minor, deterministic): one held
+  chord per chapter (I Em, II C, III Am, IV B (the dominant: the interest engine), V G, VI C) with a few slow held notes on top,
+  swelling in after each chapter's first line and dying away inside the turn; the finale swells in under the lift-off and settles
+  on E minor through the end screen, 5 dB lower once the voice has ended.
+- Mix: `mix_soundtrack.py --project films/L025_credit_cards_business --music audio/score.wav --music-db -5 --sfx-db -8
+  --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -2.1 dBTP, LRA
+  2.6**, sample peak 0.79 (no clipping); the ducked score stem -33.0 LUFS (felt, not followed). Per word (scratch
+  `tools/word_mask.py`: each word's span, voice vs effects + score in 1-4 kHz, a conservative downmix): 1,277 of 1,279 words keep
+  6 dB or more, 1,259 keep 10 dB; the two under 6 dB are line 88's silent first cut "A" and line 105's soft first word "Set"
+  (4.1 dB: the score just before the ducker closes, no effect there). The 100 ms window measure of L023 / L024: 120 of 3,358
+  voiced windows (3.6 %; L024 6.8 %, L023 7.3 %). Whisper base.en on the whole mix vs the bare narration: 89.1 % vs 89.5 % match;
+  the spans heard differently were re-heard with small.en beam 5 on both files (390.4-399.0, 165.7-169.6, 8.0-12.0, 209.5-212.5 s):
+  identical transcripts ("Set up auto pay, so you're never late." in both). The ending: the voice ends at 411.82 s, the score holds
+  the end screen at about -27 dBFS and fades with the picture (-121 dBFS in the last 80 ms).
+- **A plain `tools/film_build.sh ... final` would break here** (build_sfx.py refuses this film's sounds and the plain mix has no
+  score). Rebuild the sound with: `render.py --project films/L025_credit_cards_business --cues`, `python3
+  films/L025_credit_cards_business/make_sfx.py`, `python3 films/L025_credit_cards_business/make_score.py`, then the mix command above
+  (run the mix once more after a changed score: the guard reads the ducked score stem of the last mix).
+
+### Render and review
+- Render: `render.py --size 1920x1080 --workers 3` in two sequential halves (0-211 s, 211-421.678 s; video only; scratch
+  `scratchpad/L025/render_part.sh`), 1,602 s + 1,627 s (1.3-1.6 frames/s a worker; a hold costs about 0.4-0.7 s a frame, a glide
+  with motion blur about 2.7 s, the lift-off about 3.5 s, the end screen about 0.6 s), joined losslessly (concat), then
+  `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 12,650 frames, 421.7 s (7:01.7), 1920x1080, 30 fps, 1.37 GB,
+  -15.0 LUFS, true peak -2.1 dBTP**. Captions: the kit's highlighter style, burned by **`burn_captions_end.py`** (new, in this
+  folder: the skill's burn_captions.py imported unchanged, plus one patch: the caption chunks that start inside the end screen,
+  lines 108-109, are centred under the board at 30.5 % across instead of the frame's middle; asserted inside 4-58 % across, so
+  they stay out of the right 40 %; measured on the layer: 6.8-54.2 % across, 84-92 % down; every earlier caption is exactly the
+  skill's) -> `out/final_captions.mp4` (`--workers 3`, about 14 min); `burn_captions.py --srt-only` -> `out/captions.srt` (189
+  cues). The first burn with the plain script centred lines 108-109 at 26-74 % across, into the end-screen area: re-burned.
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames), `review_ch06_render.jpg` (32 frames
+  at chapter 6's hit words and the turn onto U6: every figure lands on its word: $28.2B "twenty-eight", 78% "five", −$10.3B
+  "ten", −$13.6B "thirteen", −$1.0B "taxes", $3.3B "three", 12¢ "twelve", 51¢ "fifty-one", RISK "risk", 5.88% "six", YOU "you",
+  $1,000 "thousand", 2% "two", PAID IN FULL "full", +$240 "two hundred", $0 "zero", the $5,000 bar "five", 22.36 % "rate", $1,118
+  and the four $240 bars "interest" / "four", −$878 "eight", the four LEDs on "full", "autopay", "annual", "pay", the arrow on
+  "rewards"), `review_finale_render.jpg` (the lift-off, the gold train, the lit zones, the end line), `review_turns.jpg` (frame 0,
+  the thumbnail frame, the turns I -> II -> III -> IV at the etch, the U hold, the run, the J hold and the arrival),
+  `review_captions.jpg` (the captioned film). `out/contact_ch01.jpg` ... `contact_ch07.jpg` are the probes on the final code.
+- **End screen, measured** (scratch `tools/endcheck.py` on `out/final.mp4`: the right 40 % above the 80 % line, every 0.5 s from
+  405.678 s to the end, 33 frames): plain bench mat only: max luminance 34 (the mat's grain), max channel spread 12 (no blue, no
+  gold, no green), no pixel brighter than luma 60. The board spans 6-55 % across, 7-71 % down; the payoff line 6-38 % across.
+- Captions (`out/review_captions.jpg`): in their band at the bottom, never on a figure; lines 108-109 under the board, left of
+  55 %. The captioned film's right 40 % (full height) from 405.7 s to the end: max luminance 32 (plain mat, no caption).
+- Audio of the render: the muxed `audio/mix.m4a` (stream copy): no clipping, the voice clear (the guard and the transcripts
+  above), a clean ending.
+- Found and fixed during stage 4: 6C's first $1 bar label (CAPITAL ONE · CARD BUSINESS) was too wide for its bar (now CAPITAL
+  ONE · CARDS); 6B's waterfall pads were small with empty space around them (pad 100 -> 108, the gutters computed from the width);
+  the finale's gold train was invisible from far away (pads 330 -> 640 world px, 2.6 s); the end hold had nothing to read
+  (the payoff line under the board, after the last word); the thumbnail frame had +$??.?B (the tight frame-0 hold now lasts until
+  the fees land; `thumb_t` 6.4); effects moved out of the voice's band (blip 3.6-4.2 kHz, clink 4.2+ kHz, chirp 2.6-3.9 kHz),
+  chirps moved into the gap after their word (the line-6 chirp sat on "your"), whooshes softened where a word falls inside them,
+  and the word guard added (before it, 20 words had effects within 6 dB; after it none but the two above); the first caption burn
+  put lines 108-109 into the end-screen area (re-burned with `burn_captions_end.py`).
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **6.4** (frame 0's composition, tight, with +$31.3B landed and the camera at rest; long films use no
+  `thumb_cut`). `output/L025_credit_cards_business_thumb.png`: 1440 x 810, 1.70 MB (< 2 MB). Looked at full size and at phone
+  sizes (400 / 246 px wide): WHO REALLY / PAYS? about 10.5 % of the height a line, $160B about 10 %, +$31.3B about 6 %; all read at
+  246 px. A tighter frame would cut the pad grid (the width binds: the question and the grid span 6-95 % across).
+- `meta.json`: the description shortened (the dates paragraph without the release dates the sources list repeats, the swipe-fee
+  sentence, "not products"), the FEDS paper's date (Jan 2023) added to its source (description and `sources`), `end_screen.note`
+  and `thumbnail.note` updated. Kept: every source with its date and URL, the dates paragraph, the assumptions, "drawings made for
+  this video (no real logos or card designs)", the typeset-recreations line, "Not affiliated with Visa, Mastercard, Capital One,
+  Costco or any bank; nothing here recommends a card or a bank", "For education only. Not financial advice." As
+  `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at=...)` builds it (chapters + all 8
+  photo credits at the fullest level with the license links, AI line, subscribe line, 4 hashtags): **4,656 bytes** (target 4,700,
+  limit 5,000). The localized descriptions fall back to summary + subscribe line (the uploader's rule).
+- `photos.json`: recreation R5 (stage 4's drawings) added, R0b / R0c "where" extended. `credits.md` written (8 photos: 2 CC0, 6 CC
+  BY 2.0; R0-R5; the synthesised sound and voice; the fonts).
+- `python3 tools/film_spec.py films/L025_credit_cards_business` -> `pipeline/specs/L025_credit_cards_business.json` (title 43
+  characters, 117 scenes = 109 lines + 8 photos), `output/L025_credit_cards_business.mp4` (re-encoded crf 21 from the captioned
+  master: 617 MB, 421.7 s, 1920x1080, 11.7 Mb/s, 12,650 frames), `output/L025_credit_cards_business_thumb.png`, `output/L025_credit_cards_business_chapters.txt`: 10 chapters, first at
+  0:00, the shortest 14 s: 0:00 Who really pays? · 0:18 Five parties on every tap · 0:32 Network vs your bank · 1:03 The swipe fee
+  (interchange) · 2:04 How Visa makes money · 2:51 The interest engine · 3:47 Late fees: who pays them · 4:19 Who pays for your
+  rewards · 5:40 What a card bank keeps · 6:12 How to come out ahead.
+- Disk: the render halves, chunks, caption chunks and the score stem (`audio/mix_music.wav`) deleted; kept `out/final.mp4` (clean
+  master, the thumbnail's source), `out/final_captions.mp4`, `out/captions.srt`, the contact sheets and `out/review_*.jpg`.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the score and the effects by measurement only (levels, the voice band per word,
+  transcripts of the mix); this board's sounds (blip, clink, chirp, relay) are new syntheses, felt at 0.1-0.4 gain.
+- 6A shows Capital One's card business as a YOUR BANK chip (the film's name for the issuer since 1C), with CAPITAL ONE and the
+  Table 8 source beside it; 78% is the voice's "almost four of every five" ($22.1B ÷ $28.2B = 78.4 %, asserted).
+- 6B's waterfall slices are drawn at the filed values (28.164 / 10.272 / 13.576 / 1.024 / 3.292 pads) under one-decimal labels.
+- 6F's right column ("what each one saves") pairs each habit with figures shown earlier ($0 interest on purchases, the CFPB's
+  $17.0B of late fees and $8.7B of annual fees in 2024, 22.36% > 2%); the habits are the old spec's four rules, general, with
+  NO CARD OR BANK IS RECOMMENDED on screen. "Know who pays for rewards" is chapter V and the finale's line 108, not a fifth LED.
+- The finale's end line PAY IN FULL · BE THE CHEAPEST CUSTOMER sits at 73-76 % of the height, below the usual 74 % line, after the
+  last caption (the captions' box is at 84-92 %): nothing overlaps it.
+- The end-screen captions (lines 108-109) are centred under the board instead of the frame's middle (only those two lines).
+- The thumbnail is the film's own frame (6.4 s): readable at phone size, but its lower fifth is plain board.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (this board's sounds and the
+  word guard), `make_score.py`, `burn_captions_end.py`, `credits.md`, `sfx_cues.json` / `sfx_cues_final.json`.
+- `items.py` (docstring): `DecapChip`, `ZoneGlow`, `BusRun`.
+- `facts.py` stage-4 block (all asserted; `python3 facts.py` passes): `D_COF_T8`, `SRC_COF_T8`, `C_REV_PADS` / `C_NII_PADS` /
+  `C_NONII_PADS`, `C_INT_SHARE_S` 78%, `C_PROV_PADS` / `C_EXP_PADS` / `C_TAX_PADS` / `C_NI_PADS`, `WATERFALL`, `C_MARGIN_FRAC`,
+  `NCO_FRAC`, `SPEND_MO_S`, `CASHBACK_S`, `MONTHS`, `EX_YEAR_S`, `INT_VS_REWARDS` (4 × $240 < $1,118 < 5 × $240), `NET_CARRY_MATH`,
+  `HABITS`.
+- `chapters/ch01.py`: frame 0's tight hold until the fees land, then the pull-back (see "Continuity pass").
+- `script.json`: `hero` / `typed` of lines 91-109 rewritten to what is built (text / spoken / gap_after / takes / fact_notes
+  asserted unchanged); `make_beats.py` re-run: 0 warnings. `LAYOUT.md`: ch6 and the finale marked built, R5. `photos.json`: R5.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L025_credit_cards_business; S=.claude/skills/cinematic-film/scripts
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+python3 $S/mix_soundtrack.py --project $P --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 \
+    --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems    # once first: the guard reads the ducked score stem
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $S/mix_soundtrack.py --project $P --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 \
+    --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4             # audio/mix.m4a
+python3 $S/render.py --project $P --size 1920x1080 --t0 0 --t1 211 --workers 3 --out out/part_A.mp4        # ~27 min
+python3 $S/render.py --project $P --size 1920x1080 --t0 211 --t1 421.678 --workers 3 --out out/part_B.mp4  # ~27 min
+# join part_A + part_B (ffmpeg concat, -c:v copy) and mux audio/mix.m4a (-c:a copy) -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score and the end-screen caption placement.)
 
 ## Done (stage 1)
 
@@ -522,8 +735,8 @@ LAYOUT.md.
 | 3 III The network's slice | `chapters/ch03.py` | 38-50 | 124.72 | 169.47 | 44.7 s | 133 | col 3 (x 10,400), down | BUILT (stage 2) |
 | 4 IV Interest and fees | `chapters/ch04.py` | 51-72 | 171.87 | 256.71 | 84.8 s | 281 | col 4 (x 15,600), up | BUILT (stage 3) |
 | 5 V Who pays for rewards | `chapters/ch05.py` | 73-90 | 259.11 | 337.60 | 78.5 s | 236 | col 5 (x 20,800), down | BUILT (stage 3) |
-| 6 VI The bottom line | `chapters/ch06.py` | 91-107 | 340.00 | 402.88 | 62.9 s | 212 | col 6 (x 26,000), up | placeholder (stage 4) |
-| Finale | `chapters/finale.py` (placeholder in scene.py) | 108-109 | 406.08 | 411.82 | 5.7 s + 9.86 s tail (end 421.68) | 21 | U6, then the lift-off to the whole board | placeholder (stage 4) |
+| 6 VI The bottom line | `chapters/ch06.py` | 91-107 | 340.00 | 402.88 | 62.9 s | 212 | col 6 (x 26,000), up | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 108-109 | 406.08 | 411.82 | 5.7 s + 9.86 s tail (end 421.68) | 21 | U6, then the lift-off to the whole board | BUILT (stage 4) |
 
 Words: 1279 spoken. Pauses between chapters: 2.40 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 **End screen**: the last 16 s are 405.678-421.678 (`meta.json` `end_screen`), from `L(108) − 0.4`; line 107 ends at 402.88
@@ -590,7 +803,8 @@ Written for L025: `pcb_tex`, `Circuit` (the board: mat, PCB texture, edge, holes
 part, zones, U chips, J headers; `base()` redraws the plain board), `BoardBand` (caption mask), `Veil`, `Etch`, `ChipMark`,
 `SectionLit`, `draw_pad` + `PadGrid` (the unit), `PartChip`, `Wire` (traces with blue message beads or gold money pads),
 `LED`, `PayCard`, `Slip`, `MoneyBar`, `Check`, `Ping`; stage 2: `FeeMeter`, `Footprint`, `Loupe`, `PriceTag`, `ShareBar`,
-`Shine`; stage 3: `DelayLine`, `LedMatrix`, `RateTrace`, `StackBar`, `Ribbon`, `LoopBus`. Copied from L024 (via L023): `Strike`,
+`Shine`; stage 3: `DelayLine`, `LedMatrix`, `RateTrace`, `StackBar`, `Ribbon`, `LoopBus`; stage 4: `DecapChip`, `ZoneGlow`,
+`BusRun`. Copied from L024 (via L023): `Strike`,
 `Rule`, `Arrow`, `Block`,
 `Hatch`, `Shift`, `Bracket`, `Excerpt`, `Marker`, `LitTxt`, `Ring`. Worth copying when needed: L024 `Units`/`Seal`/`Gauge`/
 `Rail`/`Orbit` (ch5 C's loop bead), L023 `DateRail`, `Series` (ch4 C's rate line), L022 `Columns`.
@@ -613,7 +827,9 @@ python3 films/L025_credit_cards_business/probe_ch.py 7                      # th
 python3 .claude/skills/cinematic-film/scripts/render.py --project films/L025_credit_cards_business --t0 80 --t1 150 \
     --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
 ```
-Scratch tools (may be gone): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-58d88a110d6f/scratchpad/L025/tools/`
+Scratch tools (stages 1-3, gone with the old machine): `/tmp/claude-0/-home-user/c283dfc0-975e-58fb-a197-58d88a110d6f/scratchpad/L025/tools/`;
+stage 4 wrote `still.py`, `checks.py` (margins, overlaps, cap heights, rule 5), `word_mask.py`, `audio_check.py`, `frames.py`, `endcheck.py`,
+`desc_bytes.py` in `/tmp/claude-0/s/304593061043/scratchpad/L025/tools/` (may be gone too).
 `sheet.py PROJECT OUT t,t,...` (stills with 5 % / 7 % / 74 % guides), `margin.py PROJECT T0 T1 [step] [maxspeed] [margin]`,
 `textsize.py PROJECT T0 T1 [step] [min_px]`, `rule4.py PROJECT T0 T1 first last`, `strips.py PROJECT OUT t0:t1 ...`,
 `frames.py MP4 OUT t,t,...`, `beam5.py ids [model]` (re-hear lines with Whisper medium.en, beam 5), `name_test.py`
@@ -644,6 +860,8 @@ frozen); `heroes.py` rewrote hero/typed of lines 21-109 to LAYOUT's plan.
       drafts with frames at the hit words; hero/typed of lines 21-50; R2 + R3; STATE.md updated (21 Dec 2026).
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts with frames at the hit words; hero/typed of lines 51-90; R4; STATE.md updated (21 Dec 2026).
-- [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes, full 1080p render and review, `credits.md`,
-      `meta.json` `thumb_t`, `tools/film_spec.py`.
-- [ ] Commit `audio/takes/*.wav` with the film (Chatterbox is not deterministic). Upload is the owner's pipeline's job.
+- [x] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects: `make_sfx.py` with the word guard, score:
+      `make_score.py`), full 1080p render and review, `credits.md`, `meta.json` `thumb_t` 6.4, `tools/film_spec.py` (24 Dec 2026).
+- [x] `audio/takes/*.wav`, the timing files and `fonts/` are committed (24 Dec, the re-recorded voice). Upload is the owner's
+      pipeline's job; commit the stage-4 files with the film (chapters/ch06.py, finale.py, make_sfx.py, make_score.py, burn_captions_end.py, sfx_cues*.json,
+      credits.md and the edited facts.py, items.py, chapters/ch01.py, script.json, beats.md, photos.json, meta.json, LAYOUT.md).

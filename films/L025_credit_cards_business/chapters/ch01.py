@@ -76,10 +76,14 @@ def build(film, doc, ctx):
     zt = 0.975
     frame(0.0, ax - 6, ay - 10, 3500, 1500, zoom=zt, rot=-0.1, strength=0.14, radius=3300)
     frame(0.6, ax - 6, ay - 10, 3500, 1500, zoom=zt * 0.999, rot=-0.1, strength=0.14, radius=3300)
-    frame(W(1, "hundred") + 0.1, ax, ay, SW, SH, zoom=0.96, rot=-0.05, strength=0.16, radius=3000,
+    # (stage 4: the tight hold lasts until the fees have landed, so the thumbnail frame, meta.json thumb_t, has +$31.3B
+    # on it with the camera at rest; then the pull-back over the end of line 2 into the glide to B)
+    frame(W(1, "hundred") + 0.1, ax - 4, ay - 8, 3500, 1500, zoom=zt * 0.997, rot=-0.06, strength=0.15, radius=3200,
           light=(gx + gw * 0.4, ay - 200))
-    frame(t_31 + 0.3, ax + 15, ay + 5, SW, SH, zoom=0.945, rot=0.08, strength=0.18, radius=2800,
-          light=(gx + gw * 0.5, fy0 + 100))
+    frame(t_31 + 0.3, ax - 2, ay - 6, 3500, 1500, zoom=zt * 0.995, rot=-0.03, strength=0.14, radius=3300,
+          light=(ax + 300, fy0 - 100))
+    frame(t_31 + 1.05, ax, ay - 5, 3500, 1500, zoom=zt * 0.993, rot=-0.02, strength=0.14, radius=3300,
+          light=(ax + 300, fy0 - 100))
     frame(E(2) + 0.05, ax + 25, ay + 5, SW, SH, zoom=0.935, rot=0.12, strength=0.18, radius=2900, light=(ax, ay))
 
     # ================================================================ B  pay in full: no interest, even rewards; who pays? 3-5

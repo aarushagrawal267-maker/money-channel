@@ -447,3 +447,42 @@ CASH_PAYS_LBL, CARD_GETS_LBL = CASH_PAYS_S + " A YEAR", CARD_GETS_S + " A YEAR"
 assert CARD_GETS / CASH_PAYS > 7                     # 5E's two bars on one scale (the card bar is 7.6 x the cash bar)
 SRC_BOS_S = "BOSTON FED PUBLIC POLICY DISCUSSION PAPER 10-3 · 2010"
 SRC_FRB_S = "FEDERAL RESERVE FEDS 2023-007 · JAN 2023 · THE AUTHORS' VIEWS, NOT THE FED'S"
+
+# ==================================================================== film-only checks (stage 4, 24 Dec 2026): chapter VI and the finale
+# Arithmetic on the verbatim figures above, rounded for the screen; every rounding asserted. Nothing new is sourced here.
+# ---- 6A: Capital One's CREDIT CARD BUSINESS (Table 8, 2024 column), not the consolidated Note 18 of 5B
+D_COF_T8 = "CAPITAL ONE  ·  CREDIT CARD BUSINESS  ·  2024"
+SRC_COF_T8 = "CAPITAL ONE 2025 FORM 10-K  ·  TABLE 8, CREDIT CARD BUSINESS RESULTS  ·  2024 COLUMN"
+C_REV_PADS, C_NII_PADS, C_NONII_PADS = pads(C_REV), pads(C_NII), pads(C_NONII)          # 28.164 / 22.088 / 6.076
+assert abs(C_NII_PADS + C_NONII_PADS - C_REV_PADS) < 1e-9 and round(C_REV_PADS, 1) == 28.2 and round(C_NII_PADS, 1) == 22.1
+C_INT_SHARE_S = f"{c_interest_share:.0%}"            # "78%": "almost four of every five of those dollars"
+assert C_INT_SHARE_S == "78%" and 0.75 < c_interest_share < 0.80
+# ---- 6B: the waterfall in pads (one pile, five pads a row; every column shows its own slice of the same pile)
+C_PROV_PADS, C_EXP_PADS, C_TAX_PADS, C_NI_PADS = pads(C_PROV), pads(C_EXP), pads(C_TAX), pads(C_NI)
+WATERFALL = [("REVENUE", 0.0, C_REV_PADS), ("CREDIT LOSSES", C_REV_PADS - C_PROV_PADS, C_REV_PADS),
+             ("COSTS", C_NI_PADS + C_TAX_PADS, C_REV_PADS - C_PROV_PADS), ("TAX", C_NI_PADS, C_NI_PADS + C_TAX_PADS),
+             ("NET INCOME", 0.0, C_NI_PADS)]
+assert abs((C_REV_PADS - C_PROV_PADS) - (C_NI_PADS + C_TAX_PADS + C_EXP_PADS)) < 1e-9      # the slices tile the pile
+assert abs(WATERFALL[2][2] - WATERFALL[2][1] - C_EXP_PADS) < 1e-9 and abs(C_PRETAX - C_NI - C_TAX) < 1e6
+# ---- 6C: profit per $1 of revenue (Visa fiscal 2026 vs Capital One's card business 2024), the risk
+C_MARGIN_FRAC = c_margin                             # 12¢ of a $1 bar
+assert 0.115 < C_MARGIN_FRAC < 0.12 and C_MARGIN_S == "12¢" and V_MARGIN_S == "51¢"
+NCO_FRAC = C_NCO_RATE                                # 5.88 % of a CARD LOANS bar nicked off ("nearly six percent")
+assert NCO_S == "5.88%" and NCO_FRAC < 0.06
+# ---- 6D / 6E: the example card (not a product): $1,000 a month, 2% cash back, paid in full; then a $5,000 balance carried
+SPEND_MO_S = USD(SPEND_MO, 0)                        # "$1,000"
+CASHBACK_S = f"{CASHBACK:.0%}"                       # "2%"
+MONTHS = 12
+assert (SPEND_MO_S, CASHBACK_S) == ("$1,000", "2%") and SPEND_MO * MONTHS * CASHBACK == rewards_2pct
+EX_YEAR_S = ("× " + str(MONTHS) + " MONTHS", "× " + CASHBACK_S)                 # $1,000 × 12 MONTHS × 2% = +$240
+assert EX_YEAR_S == ("× 12 MONTHS", "× 2%")
+INT_VS_REWARDS = interest_5k / rewards_2pct          # 4.66: "more than four times the rewards" (6E: four $240 blocks under
+assert 4 * rewards_2pct < interest_5k < 5 * rewards_2pct   # the $1,118 bar leave a piece over; the 5th would not fit)
+NET_CARRY_MATH = (REWARDS_2_S, "− " + INT5K_S, "= " + NET_CARRY_S)              # +$240 − $1,118 = −$878
+assert NET_CARRY_MATH == ("+$240", "− $1,118", "= −$878") and abs(rewards_2pct - interest_5k - net_carry) < 1e-9
+# ---- 6F: four general habits (the old spec's four rules), each with what it saves, from figures shown earlier
+HABITS = [("PAY IN FULL", "THE WHOLE BILL, BY THE DUE DATE", ZERO_S + " INTEREST", "ON PURCHASES · MOST CARDS"),
+          ("AUTOPAY", "NEVER MISS A DUE DATE", "NO LATE FEES", LATE_S + " OF THEM IN 2024"),
+          ("ANNUAL FEE < PERKS YOU USE", "OTHERWISE, SKIP THE FEE", "PERKS > FEE", ANNUAL_S + " IN ANNUAL FEES IN 2024"),
+          ("PAY DOWN A BALANCE FIRST", "THEN THINK ABOUT REWARDS", APR_S + " > " + CASHBACK_S, "THE RATE OUTRUNS CASH BACK")]
+assert APR * 100 > CASHBACK * 100 and HABITS[1][3] == "$17.0B OF THEM IN 2024" and HABITS[2][3].startswith("$8.7B")
