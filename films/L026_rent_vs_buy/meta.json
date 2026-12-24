@@ -1,0 +1,136 @@
+{
+ "id": "L026_rent_vs_buy",
+ "format": "long",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 9.151,
+ "remake_of": "L009_rent_vs_buy",
+ "title": "Rent vs Buy a Home: The Full Math Nobody Shows You",
+ "description": "Rent vs buy a home: the full math nobody shows you. Two households on one street, one renting, one buying a median-priced US home at the Nov 19, 2026 mortgage rate, followed for 30 years: the monthly bill, money gone vs money kept, the fees, and what the down payment could earn. In this example the renter who invests the difference stays ahead until about year 20; the price-to-rent ratio can move break-even from about 3 years to more than 30. Plus five questions to ask before you sign.\n\nDates: price $421,900 = NAR median existing single-family, October 2026; rent $2,243 a month = Zillow typical single-family rent, October 2026; 30-year fixed 7.28% = Freddie Mac, Nov 19, 2026. Zillow's break-even estimates (about 6 years nationally; Columbus 4.1, San Diego 23.3, San Francisco and San Jose never) are from Jun 4, 2026, on assumptions Zillow does not publish; at its typical home value ($364,812) this model gives about 9.\n\nAssumptions (an example, not a forecast): 20% down, no PMI, 3% to buy, 6% to sell, tax 0.9% and repairs 1% of value a year, insurance $2,564 a year, prices, rent and costs +3% a year, investments 6% a year, whoever spends less invests the difference, 15% tax on investment gains, a married couple (home gain tax-free to $500,000), no mortgage-interest deduction. Sale prices and asking rents are not the same homes; real returns vary and can be negative. The quilt, houses and buttons are drawings (illustrations, not recreations of documents). No lender, agent or product is recommended.\n\nSources:\n- National Association of Realtors, existing-home sales, October 2026 (Nov 12, 2026): https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report\n- Zillow, single-family rent, Zillow Observed Rent Index, October 2026 (Nov 12, 2026): https://s25.q4cdn.com/975009107/files/doc_news/A-house-doesnt-have-to-mean-a-mortgage-Renting-requires-14K-less-income-than-buying-2026.pdf\n- Zillow, Rent or buy: how long it takes for buying to pay off (Jun 4, 2026): https://zillow.mediaroom.com/2026-06-04-Rent-or-buy-How-long-it-takes-for-buying-a-home-to-pay-off-in-each-metro\n- Zillow Home Value Index, October 2026 (Nov 2026 market report)\n- Freddie Mac, Primary Mortgage Market Survey (Nov 19, 2026): https://www.freddiemac.com/pmms\n- ATTOM, 2025 property tax analysis (Apr 9, 2026): https://www.attomdata.com/news/market-trends/home-sales-prices/2025-annual-tax-report\n- NerdWallet, home insurance pricing report 2026 (Oct 2, 2026): https://www.nerdwallet.com/insurance/homeowners/home-insurance-pricing-report-2026\n- Redfin, closing costs (Apr 24, 2026): https://www.redfin.com/blog/closing-costs-when-buying-a-home/\n- Clever Real Estate, cost of selling a home, 2026 edition (Oct 26, 2026): https://listwithclever.com/research/how-much-does-it-cost-to-sell-a-house/\n- IRS Topics 409 and 701: https://www.irs.gov/taxtopics/tc409 , https://www.irs.gov/taxtopics/tc701\n\nFor education only. Not financial advice.\n\n#rentvsbuy #realestate #personalfinance #homebuying #mortgage",
+ "tags": [
+  "rent vs buy",
+  "rent or buy a house",
+  "renting vs buying a home",
+  "is renting throwing money away",
+  "price to rent ratio",
+  "break even buying a house",
+  "mortgage rates 2026",
+  "home buying",
+  "real estate math",
+  "personal finance",
+  "first time home buyer",
+  "opportunity cost"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Alquilar o comprar casa: las cuentas que nadie te muestra",
+   "summary": "Alquilar o comprar vivienda en EE. UU.: hacemos todas las cuentas con una casa típica y las tasas hipotecarias actuales (7,28%), incluyendo impuestos, seguro, reparaciones, costos de compra y venta, y lo que podría rendir el pago inicial. Con nuestros supuestos, comprar tarda unos 20 años en superar al alquiler, pero un solo número puede bajarlo a 5."
+  },
+  "pt": {
+   "title": "Alugar ou comprar casa: a conta que ninguém mostra",
+   "summary": "Alugar ou comprar imóvel nos EUA: fazemos a conta completa com uma casa típica e os juros atuais (7,28%), incluindo impostos, seguro, reparos, custos de compra e venda e o que a entrada poderia render. Com nossas premissas, comprar leva cerca de 20 anos para superar o aluguel, mas um único número pode reduzir isso para 5."
+  },
+  "hi": {
+   "title": "किराया या घर ख़रीदें: पूरा हिसाब जो कोई नहीं दिखाता",
+   "summary": "अमेरिका में किराए पर रहें या घर ख़रीदें? आज की 7.28% मॉर्गेज दर पर एक सामान्य घर का पूरा हिसाब: टैक्स, बीमा, मरम्मत, ख़रीदने-बेचने का ख़र्च, और डाउन पेमेंट निवेश करने पर कितना कमाता। हमारी मान्यताओं पर ख़रीदना लगभग 20 साल में किराए से आगे निकलता है, लेकिन एक संख्या इसे 5 साल तक ला सकती है।"
+  },
+  "id": {
+   "title": "Sewa atau Beli Rumah: Hitungan Lengkap yang Jarang Dibahas",
+   "summary": "Sewa atau beli rumah di AS: kami hitung lengkap untuk rumah biasa dengan bunga KPR saat ini (7,28%), termasuk pajak, asuransi, perbaikan, biaya beli dan jual, serta hasil yang bisa didapat dari uang muka. Dengan asumsi kami, membeli butuh sekitar 20 tahun untuk mengalahkan sewa, tetapi satu angka bisa memangkasnya jadi 5 tahun."
+  },
+  "de": {
+   "title": "Mieten oder kaufen: Die ganze Rechnung, die keiner zeigt",
+   "summary": "Mieten oder kaufen in den USA: Wir rechnen ein typisches Haus zum aktuellen Zins von 7,28 % komplett durch, mit Grundsteuer, Versicherung, Reparaturen, Kauf- und Verkaufskosten und dem, was das Eigenkapital anderswo bringen könnte. Mit unseren Annahmen dauert es rund 20 Jahre, bis Kaufen das Mieten schlägt; eine Zahl kann daraus 5 Jahre machen."
+  },
+  "fr": {
+   "title": "Louer ou acheter : le vrai calcul que personne ne montre",
+   "summary": "Louer ou acheter aux États-Unis : nous faisons le calcul complet pour une maison type au taux actuel de 7,28 %, avec taxe foncière, assurance, travaux, frais d'achat et de vente, et ce que l'apport aurait pu rapporter. Avec nos hypothèses, acheter met environ 20 ans à battre la location, mais un seul chiffre peut ramener cela à 5 ans."
+  }
+ },
+ "sources": [
+  "National Association of Realtors, Existing-Home Sales Decreased 5.5% in October (Nov 12, 2026): https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report",
+  "Zillow, A house doesn't have to mean a mortgage: Renting requires $14K less income than buying (Nov 12, 2026; typical single-family rent, Zillow Observed Rent Index): https://s25.q4cdn.com/975009107/files/doc_news/A-house-doesnt-have-to-mean-a-mortgage-Renting-requires-14K-less-income-than-buying-2026.pdf",
+  "Zillow, Rent or buy: How long it takes for buying a home to pay off in each metro (Jun 4, 2026): https://zillow.mediaroom.com/2026-06-04-Rent-or-buy-How-long-it-takes-for-buying-a-home-to-pay-off-in-each-metro",
+  "Zillow, Newly pending listings fell 17% in October (Nov 2026; typical home value, ZHVI): https://s25.q4cdn.com/975009107/files/doc_news/Newly-pending-listings-fell-17-in-October-the-biggest-year-over-year-drop-since-2023-2026.pdf",
+  "Freddie Mac, Primary Mortgage Market Survey (Nov 19, 2026 and Jun 4, 2026): https://www.freddiemac.com/pmms",
+  "ATTOM, 2025 property tax analysis (Apr 9, 2026): https://www.attomdata.com/news/market-trends/home-sales-prices/2025-annual-tax-report",
+  "NerdWallet, Home insurance pricing report 2026 (Oct 2, 2026): https://www.nerdwallet.com/insurance/homeowners/home-insurance-pricing-report-2026",
+  "Redfin, What are closing costs (Apr 24, 2026): https://www.redfin.com/blog/closing-costs-when-buying-a-home/",
+  "Clever Real Estate, True cost of selling a home: 2026 edition (Oct 26, 2026): https://listwithclever.com/research/how-much-does-it-cost-to-sell-a-house/",
+  "IRS Topic 409, Capital gains and losses: https://www.irs.gov/taxtopics/tc409",
+  "IRS Topic 701, Sale of your home: https://www.irs.gov/taxtopics/tc701"
+ ],
+ "disclaimer": "An example with stated assumptions · education, not financial advice · no lender, agent or product is recommended",
+ "thumbnail": {
+  "big": "5 OR 20",
+  "line": "Years to beat renting",
+  "tag": "RENT VS BUY: FULL MATH",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/for_sale_sign_generic.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: 5 YEARS / OR 20?, the two prices and their year stitches); this block is the old spec's text and photo (P05's sign)"
+ },
+ "chapters": [
+  {
+   "title": "5 years or 20?",
+   "line": 1
+  },
+  {
+   "title": "Two homes, one street",
+   "line": 6
+  },
+  {
+   "title": "The loan and day one's cash",
+   "line": 12
+  },
+  {
+   "title": "The real monthly cost of owning",
+   "line": 21
+  },
+  {
+   "title": "Interest vs principal: gone or kept",
+   "line": 36
+  },
+  {
+   "title": "Will price growth close the gap?",
+   "line": 48
+  },
+  {
+   "title": "The fees to buy and to sell",
+   "line": 54
+  },
+  {
+   "title": "The rules of the race",
+   "line": 64
+  },
+  {
+   "title": "30 years, year by year",
+   "line": 72
+  },
+  {
+   "title": "The price-to-rent ratio",
+   "line": 86
+  },
+  {
+   "title": "Zillow's break-even by city",
+   "line": 91
+  },
+  {
+   "title": "Five questions before you buy",
+   "line": 99
+  }
+ ],
+ "end_screen": {
+  "start": 438.466,
+  "end": 454.466,
+  "after_line": 106,
+  "note": "the last 16.0 s: line 106 ends at 435.666; its 3.2 s gap_after is the turn onto U6 and the lift-off to the whole quilt (the placeholder finale in scene.py; chapters/finale.py in stage 4); from the end screen's start the quilt sits about 6.5-54.5 % across and nothing enters the right 40 % (plain floorboards); lines 107-108 are spoken over it"
+ },
+ "thumb_t": 9.6
+}

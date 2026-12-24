@@ -1,0 +1,830 @@
+{
+ "title": "Rent vs Buy a Home: The Full Math Nobody Shows You",
+ "takes": [
+  {
+   "take": "T01_two_homes",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Buying a home can take five years to beat renting. Or twenty.",
+     "spoken": "Buying a home can take five years to beat renting. Or twenty.",
+     "hero": "FRAME 0 (ch1 A): 5 YEARS / OR 20? (left; OR 20? marigold) over UNTIL BUYING BEATS RENTING and SAME RENT $2,243 · SAME RATE 7.28%; right: two terracotta house blocks, $421,900 (MEDIAN PRICE · OCT 2026) and $322,992 (12 × A YEAR'S RENT), each over a chalked run of year stitches on one scale (ONE STITCH = ONE YEAR) and its ≈ YEARS label; the sources row and EVERY FIGURE CARRIES ITS DATE · THIS FILM'S MODEL · AN EXAMPLE, NOT A FORECAST below; all on screen at t = 0",
+     "typed": "5 YEARS · OR 20? · UNTIL BUYING BEATS RENTING · SAME RENT $2,243 · SAME RATE 7.28% · $421,900 · MEDIAN PRICE · OCT 2026 · ≈ 20 YEARS · $322,992 · 12 × A YEAR'S RENT · ≈ 5 YEARS · ONE STITCH = ONE YEAR",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "Same rent. At the median sale price, about twenty years.",
+     "spoken": "Same rent. At the median sale price, about twenty years.",
+     "hero": "ch1 A: on 'twenty' the 20 year-stitches under the $421,900 house sew in (marigold thread) and ≈ 20 YEARS lights",
+     "typed": ""
+    },
+    {
+     "id": 3,
+     "text": "At a cheaper price, about five.",
+     "spoken": "At a cheaper price, about five.",
+     "hero": "ch1 A: on 'five' the 5 year-stitches under the $322,992 house sew in and ≈ 5 YEARS lights",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "It comes down to a few numbers, and most buyers never check the biggest one.",
+     "spoken": "It comes down to a few numbers, and most buyers never check the biggest one.",
+     "hero": "ch1 A: a marigold thread loop round the two prices on 'biggest'; THE BIGGEST NUMBER · CHAPTER VI appears (a tease)",
+     "typed": "THE BIGGEST NUMBER · CHAPTER VI",
+     "gap_after": 0.7
+    },
+    {
+     "id": 5,
+     "text": "Here's the full math nobody shows you, with every number sourced and dated.",
+     "spoken": "Here's the full math nobody shows you, with every number sourced and dated.",
+     "hero": "ch1 A: the sources row along the bottom (NAR · ZILLOW · FREDDIE MAC · ATTOM · NERDWALLET · REDFIN · CLEVER · IRS) stitches in on 'sourced'",
+     "typed": "SOURCES: NAR · ZILLOW · FREDDIE MAC · ATTOM · NERDWALLET · REDFIN · CLEVER REAL ESTATE · IRS · EVERY FIGURE CARRIES ITS DATE · THIS FILM'S MODEL · ASSUMPTIONS ON SCREEN · AN EXAMPLE, NOT A FORECAST",
+     "gap_after": 0.8
+    },
+    {
+     "id": 6,
+     "text": "Two households, on the same street, in the same kind of house.",
+     "spoken": "Two households, on the same street, in the same kind of house.",
+     "hero": "ch1 B: ONE STREET · TWO HOUSEHOLDS; two big house blocks on one street strip, laid out pale on arrival: THE RENTER (indigo) and THE BUYER (terracotta) light on 'households'",
+     "typed": "ONE STREET · TWO HOUSEHOLDS · THE RENTER · THE BUYER"
+    },
+    {
+     "id": 7,
+     "text": "One rents. One buys. Thirty years later, which one has more?",
+     "spoken": "One rents. One buys. Thirty years later, which one has more?",
+     "hero": "ch1 B: RENTS and the renter's windows light on 'rents', BUYS + the buyer's windows and a brass key on 'buys'; a 30-stitch ruler YEAR 0 ... YEAR 30 sews in on 'Thirty' (a needle leads); NET WORTH / IN YEAR 30 between the houses; a big marigold ? on 'more'",
+     "typed": "RENTS · BUYS · YEAR 0 · YEAR 30 · NET WORTH · IN YEAR 30 · ?"
+    },
+    {
+     "id": 8,
+     "text": "The house: $421,900.",
+     "spoken": "The house: four hundred twenty-one thousand nine hundred dollars.",
+     "hero": "ch1 C: P01 (a detached house, a photo) left; THE HOUSE: $421,900 lands on 'four' and a small terracotta house lights",
+     "typed": "THE HOUSE · $421,900 · PHOTO: A DETACHED HOUSE (ILLUSTRATIVE)"
+    },
+    {
+     "id": 9,
+     "text": "That's what the median existing single-family home sold for in October, says the National Association of Realtors.",
+     "spoken": "That's what the median existing single-family home sold for in October, says the National Association of Realtors.",
+     "hero": "ch1 C: OCT 2026 · HALF SOLD FOR MORE, HALF FOR LESS lights on 'median', SOURCE: NAR · NOV 12, 2026 on 'National'",
+     "typed": "OCT 2026 · HALF SOLD FOR MORE, HALF FOR LESS · SOURCE: NAR · NOV 12, 2026"
+    },
+    {
+     "id": 10,
+     "text": "The rent: $2,243 a month, Zillow's typical single-family rent.",
+     "spoken": "The rent: two thousand two hundred forty-three dollars a month, Zillow's typical single-family rent.",
+     "hero": "ch1 C: THE RENT: $2,243 A MONTH (indigo) lands on 'two thousand' and a small indigo house lights; +3.2% IN A YEAR · ZILLOW RENT INDEX · OCT 2026 lights on 'Zillow's'",
+     "typed": "THE RENT · $2,243 · A MONTH · +3.2% IN A YEAR · ZILLOW RENT INDEX · OCT 2026"
+    },
+    {
+     "id": 11,
+     "text": "A sale price and an asking rent aren't the same homes, but they're a fair national match.",
+     "spoken": "A sale price and an asking rent aren't the same homes, but they're a fair national match.",
+     "hero": "ch1 C: a marigold ≈ between the two small houses on 'match'; DIFFERENT HOMES · A FAIR PAIR",
+     "typed": "≈ · DIFFERENT HOMES · A FAIR PAIR",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "The buyer puts 20% down, about $84,000.",
+     "spoken": "The buyer puts twenty percent down, about eighty-four thousand dollars.",
+     "hero": "ch1 D: THE PRICE · $421,900 as one long fabric strip (laid out on arrival); on 'twenty' its first 20 % turns terracotta: 20% DOWN, $84,380 lands on 'eighty-four'",
+     "typed": "THE PRICE · $421,900 · 20% DOWN · $84,380 · AN EXAMPLE · 20% DOWN IS THIS FILM'S ASSUMPTION · NO PMI"
+    },
+    {
+     "id": 13,
+     "text": "And borrows the rest, about $337,500, for thirty years.",
+     "spoken": "And borrows the rest, about three hundred thirty-seven and a half thousand, for thirty years.",
+     "hero": "ch1 D: the other 80 % turns to the loan's fabric on 'borrows' (THE LOAN); $337,520 lands on 'three'; 30-YEAR FIXED · BORROWED on 'thirty'",
+     "typed": "THE LOAN · $337,520 · 30-YEAR FIXED · BORROWED"
+    },
+    {
+     "id": 14,
+     "text": "The rate: 7.28%, Freddie Mac's weekly average on November 19.",
+     "spoken": "The rate: seven point two eight percent, Freddie Mac's weekly average on November nineteenth.",
+     "hero": "ch1 D (right): 7.28% (marigold) lands on 'seven'; FREDDIE MAC · 30-YEAR FIXED and WEEKLY AVERAGE · NOV 19, 2026 light on 'Freddie'; the NOV 19, 2026 · 7.28% strip sews on (one scale, 0-8 %)",
+     "typed": "7.28% · FREDDIE MAC · 30-YEAR FIXED · WEEKLY AVERAGE · NOV 19, 2026 · NOV 19, 2026 · 7.28% · ONE SCALE, 0–8%"
+    },
+    {
+     "id": 15,
+     "text": "A year earlier, it was 6.26.",
+     "spoken": "A year earlier, it was six point two six.",
+     "hero": "ch1 D (right): two fabric bars on one scale: NOV 2025 6.26% (lands on 'six') under NOV 19, 2026 7.28%",
+     "typed": "NOV 2025 · 6.26%"
+    },
+    {
+     "id": 16,
+     "text": "Then closing costs. Redfin says buyers usually pay two to five percent of the price.",
+     "spoken": "Then closing costs. Redfin says buyers usually pay two to five percent of the price.",
+     "hero": "ch1 E: P03 (house keys on dollar bills, a photo) left; right CLOSING COSTS · PAID TO BUY over a 0-6 % tape measure (laid out on arrival) whose 2 %-5 % band is shaded on 'two to five' (USUALLY: 2%–5% · REDFIN)",
+     "typed": "CLOSING COSTS · PAID TO BUY · 0% ... 6% · USUALLY: 2%–5% · REDFIN · REDFIN · WHAT ARE CLOSING COSTS · APR 24, 2026"
+    },
+    {
+     "id": 17,
+     "text": "This example uses three percent: almost thirteen thousand dollars.",
+     "spoken": "This example uses three percent: almost thirteen thousand dollars.",
+     "hero": "ch1 E: a marigold pin at 3% on 'three' (3% · ASSUMPTION); $12,657 lands on 'thirteen' (= 3% × $421,900)",
+     "typed": "3% · ASSUMPTION · $12,657 · = 3% × $421,900"
+    },
+    {
+     "id": 18,
+     "text": "So on day one, the buyer needs about $97,000 in cash.",
+     "spoken": "So on day one, the buyer needs about ninety-seven thousand dollars in cash.",
+     "hero": "ch1 F: a button = $1,000; two grids of 98 chalk rings (THE BUYER left, THE RENTER right) laid out on arrival; on 'ninety' = $97,037 lands and the buyer's 97 horn buttons sew on, then 84.4 turn terracotta ($84,380 DOWN PAYMENT) and 12.7 go missing (+ $12,657 CLOSING COSTS · GONE); 84.4 IN THE HOUSE · 12.7 GONE",
+     "typed": "THE BUYER · THE RENTER · = $1,000 · $84,380 · DOWN PAYMENT · + $12,657 · CLOSING COSTS · GONE · = $97,037 · DAY-ONE CASH · 84.4 IN THE HOUSE · 12.7 GONE"
+    },
+    {
+     "id": 19,
+     "text": "The renter keeps that cash, and invests it.",
+     "spoken": "The renter keeps that cash, and invests it.",
+     "hero": "ch1 F: the renter's 97 horn buttons sew on on 'keeps' and turn indigo on 'invests'; INVESTED · 6% A YEAR, ASSUMED",
+     "typed": "INVESTED · 6% A YEAR, ASSUMED"
+    },
+    {
+     "id": 20,
+     "text": "Now, what does owning really cost each month? More than the mortgage.",
+     "spoken": "Now, what does owning really cost each month? More than the mortgage.",
+     "hero": "ch1 F: EACH MONTH? (marigold) on 'month'; the thread's arrow out to the right on 'mortgage', into the turn (U1: I · DAY ONE / THE BUYER PAYS $97K / THE RENTER INVESTS $97K)",
+     "typed": "EACH MONTH?",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T02_the_monthly_bill",
+   "lines": [
+    {
+     "id": 21,
+     "text": "First, the mortgage payment: principal plus interest.",
+     "spoken": "First, the mortgage payment: principal plus interest.",
+     "hero": "ch2 A: the payment as the first strip of a strip-pieced bill (terracotta), PRINCIPAL + INTEREST",
+     "typed": "MORTGAGE · PRINCIPAL + INTEREST"
+    },
+    {
+     "id": 22,
+     "text": "About $2,309 a month, fixed for thirty years.",
+     "spoken": "About two thousand three hundred nine dollars a month, fixed for thirty years.",
+     "hero": "ch2 A: $2,309 A MONTH lands; FIXED · 360 PAYMENTS (a row of 360 tiny stitches)",
+     "typed": "$2,309 · A MONTH · 360 PAYMENTS"
+    },
+    {
+     "id": 23,
+     "text": "With 20% down, there's no mortgage insurance, or PMI.",
+     "spoken": "With twenty percent down, there's no mortgage insurance, or PMI.",
+     "hero": "ch2 A: NO PMI (20% DOWN) · NO MORTGAGE-INTEREST DEDUCTION · ASSUMPTIONS",
+     "typed": "NO PMI · NO MORTGAGE-INTEREST DEDUCTION · ASSUMPTIONS"
+    },
+    {
+     "id": 24,
+     "text": "Then come three costs that every owner pays.",
+     "spoken": "Then come three costs that every owner pays.",
+     "hero": "ch2 B: three empty strips waiting under the payment (TAX · INSURANCE · REPAIRS)",
+     "typed": "TAX · INSURANCE · REPAIRS"
+    },
+    {
+     "id": 25,
+     "text": "Property tax. The data firm ATTOM puts the average rate at about 0.9% a year.",
+     "spoken": "Property tax. The data firm ATTOM puts the average rate at about zero point nine percent a year.",
+     "hero": "ch2 B: 0.9% of $421,900 a year, the ATTOM source",
+     "typed": "0.9% OF VALUE · ATTOM · 2025 ANALYSIS"
+    },
+    {
+     "id": 26,
+     "text": "Here, that's about $316 a month.",
+     "spoken": "Here, that's about three hundred sixteen dollars a month.",
+     "hero": "ch2 B: +$316 strip sewn onto the bill",
+     "typed": "+$316 · MONTHLY"
+    },
+    {
+     "id": 27,
+     "text": "Home insurance: NerdWallet's typical US premium in early 2026 was $2,564 a year.",
+     "spoken": "Home insurance: NerdWallet's typical US premium in early twenty twenty-six was two thousand five hundred sixty-four dollars a year.",
+     "hero": "ch2 C: P04 (snowy houses) + $2,564 A YEAR (NerdWallet)",
+     "typed": "$2,564 YEARLY · NERDWALLET · EARLY 2026"
+    },
+    {
+     "id": 28,
+     "text": "About $214 a month, and far more in some states.",
+     "spoken": "About two hundred fourteen a month, and far more in some states.",
+     "hero": "ch2 C: +$214 strip sewn on",
+     "typed": "+$214"
+    },
+    {
+     "id": 29,
+     "text": "And repairs. A common rule of thumb: about 1% of the home's value every year.",
+     "spoken": "And repairs. A common rule of thumb: about one percent of the home's value every year.",
+     "hero": "ch2 D: 1% A YEAR · A RULE OF THUMB",
+     "typed": "REPAIRS · 1% OF VALUE, YEARLY"
+    },
+    {
+     "id": 30,
+     "text": "About $350 a month. A rough guide, not data: older homes can need more.",
+     "spoken": "About three hundred fifty a month. A rough guide, not data: older homes can need more.",
+     "hero": "ch2 D: +$352 strip sewn on",
+     "typed": "+$352"
+    },
+    {
+     "id": 31,
+     "text": "Add it up: about $3,190 a month to own.",
+     "spoken": "Add it up: about three thousand one hundred ninety dollars a month to own.",
+     "hero": "ch2 E: the whole strip-pieced bill $3,191 (four strips)",
+     "typed": "$3,191 · A MONTH · OWNING"
+    },
+    {
+     "id": 32,
+     "text": "Renting the same kind of home: $2,243.",
+     "spoken": "Renting the same kind of home: two thousand two hundred forty-three.",
+     "hero": "ch2 E: the renter's one indigo strip $2,243 beside it, one scale",
+     "typed": "$2,243 · RENTING"
+    },
+    {
+     "id": 33,
+     "text": "About $950 more to own, every month.",
+     "spoken": "About nine hundred fifty dollars more to own, every month.",
+     "hero": "ch2 F: the difference +$948 marked in marigold",
+     "typed": "+$948 · A MONTH"
+    },
+    {
+     "id": 34,
+     "text": "Over a year, that's more than $11,000.",
+     "spoken": "Over a year, that's more than eleven thousand dollars.",
+     "hero": "ch2 F: × 12 = $11,376 A YEAR",
+     "typed": "× 12 · $11,376 A YEAR"
+    },
+    {
+     "id": 35,
+     "text": "But that's unfair to the buyer. Part of that payment isn't a cost at all.",
+     "spoken": "But that's unfair to the buyer. Part of that payment isn't a cost at all.",
+     "hero": "ch2 F: the mortgage strip's principal sliver glints, arrow out",
+     "typed": "?",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T03_gone_or_kept",
+   "lines": [
+    {
+     "id": 36,
+     "text": "Each payment is split in two: interest for the bank, and principal, which pays down the loan.",
+     "spoken": "Each payment is split in two: interest for the bank, and principal, which pays down the loan.",
+     "hero": "ch3 A: one month's payment as a patch split by a seam: INTEREST | PRINCIPAL",
+     "typed": "INTEREST · PRINCIPAL"
+    },
+    {
+     "id": 37,
+     "text": "In year one, the buyer pays the bank about $27,700.",
+     "spoken": "In year one, the buyer pays the bank about twenty-seven thousand seven hundred dollars.",
+     "hero": "ch3 B: YEAR ONE as 12 month-patches, $27,712",
+     "typed": "YEAR ONE · 12 PAYMENTS · $27,712"
+    },
+    {
+     "id": 38,
+     "text": "About $24,500 of it is interest.",
+     "spoken": "About twenty-four and a half thousand of it is interest.",
+     "hero": "ch3 B: each patch's interest part greys out (GONE): $24,465",
+     "typed": "INTEREST · $24,465"
+    },
+    {
+     "id": 39,
+     "text": "Only about $3,200 pays down the loan.",
+     "spoken": "Only about three thousand two hundred pays down the loan.",
+     "hero": "ch3 B: the terracotta slivers: PRINCIPAL $3,248 (≈ 12%)",
+     "typed": "PRINCIPAL · $3,248 · ≈ 12%"
+    },
+    {
+     "id": 40,
+     "text": "That split flips slowly: principal only overtakes interest in year 21.",
+     "spoken": "That split flips slowly: principal only overtakes interest in year twenty-one.",
+     "hero": "ch3 B: a strip of 30 year-patches, the split moving; YEAR 21 marked",
+     "typed": "YEAR 21"
+    },
+    {
+     "id": 41,
+     "text": "The principal part is savings. It still belongs to the buyer.",
+     "spoken": "The principal part is savings. It still belongs to the buyer.",
+     "hero": "ch3 C: 3.2 buttons sewn into the buyer's house (EQUITY · KEPT)",
+     "typed": "EQUITY · KEPT"
+    },
+    {
+     "id": 42,
+     "text": "So the fair comparison is the money that's gone for good.",
+     "spoken": "So the fair comparison is the money that's gone for good.",
+     "hero": "ch3 C: the gone pile (missing buttons)",
+     "typed": "GONE"
+    },
+    {
+     "id": 43,
+     "text": "Interest, tax, insurance and repairs. These are often called unrecoverable costs.",
+     "spoken": "Interest, tax, insurance and repairs. These are often called unrecoverable costs.",
+     "hero": "ch3 C: four strips with their year-one totals, UNRECOVERABLE",
+     "typed": "UNRECOVERABLE"
+    },
+    {
+     "id": 44,
+     "text": "Plus one that's easy to miss: that $97,000 of cash.",
+     "spoken": "Plus one that's easy to miss: that ninety-seven thousand dollars of cash.",
+     "hero": "ch3 D: the 97 buttons from day one (1F's callback)",
+     "typed": "$97,037"
+    },
+    {
+     "id": 45,
+     "text": "Invested at an assumed 6%, it could have earned about $5,800 in year one.",
+     "spoken": "Invested at an assumed six percent, it could have earned about five thousand eight hundred in year one.",
+     "hero": "ch3 D: × 6% = $5,822 LOST RETURN (5.8 missing buttons)",
+     "typed": "× 6% · ASSUMPTION · $5,822 · LOST RETURN"
+    },
+    {
+     "id": 46,
+     "text": "Add it all up: about $3,400 a month, gone.",
+     "spoken": "Add it all up: about three thousand four hundred dollars a month, gone.",
+     "hero": "ch3 E: the gone bar $3,406 a month",
+     "typed": "$3,406 · A MONTH"
+    },
+    {
+     "id": 47,
+     "text": "The renter's rent is gone too: $2,243.",
+     "spoken": "The renter's rent is gone too: two thousand two hundred forty-three.",
+     "hero": "ch3 E: the rent bar $2,243 beside it",
+     "typed": "$2,243 · RENT"
+    },
+    {
+     "id": 48,
+     "text": "Now the buyer's big advantage: the house can grow in value.",
+     "spoken": "Now the buyer's big advantage: the house can grow in value.",
+     "hero": "ch3 F: the house's value strip grows",
+     "typed": "HOME VALUE"
+    },
+    {
+     "id": 49,
+     "text": "At an assumed 3% a year, about $12,700 in year one.",
+     "spoken": "At an assumed three percent a year, about twelve thousand seven hundred in year one.",
+     "hero": "ch3 F: +3% = $12,657 (ASSUMPTION), ≈ $1,055 A MONTH",
+     "typed": "+3% · ASSUMPTION · $12,657 · $1,055 A MONTH"
+    },
+    {
+     "id": 50,
+     "text": "But prices don't always rise. Over the past year, the national median rose just 0.4%.",
+     "spoken": "But prices don't always rise. Over the past year, the national median rose just zero point four percent.",
+     "hero": "ch3 F: ACTUAL: +0.4% (NAR, all homes, OCT 2025 – OCT 2026)",
+     "typed": "+0.4% · NAR · OCT 2025 – OCT 2026"
+    },
+    {
+     "id": 51,
+     "text": "Take that growth off, and owning costs about $2,350 a month.",
+     "spoken": "Take that growth off, and owning costs about two thousand three hundred fifty a month.",
+     "hero": "ch3 F: $3,406 − $1,055 = $2,351",
+     "typed": "$3,406 − $1,055 = $2,351"
+    },
+    {
+     "id": 52,
+     "text": "Against $2,243 for renting. Close.",
+     "spoken": "Against two thousand two hundred forty-three for renting. Close.",
+     "hero": "ch3 F: two near-equal bars",
+     "typed": "$2,351 · $2,243"
+    },
+    {
+     "id": 53,
+     "text": "So why could break-even take twenty years? Two big fees: one to get in, one to get out.",
+     "spoken": "So why could break-even take twenty years? Two big fees: one to get in, one to get out.",
+     "hero": "ch3 F: two doors IN / OUT with ?, arrow out",
+     "typed": "IN · OUT",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T04_in_and_out",
+   "lines": [
+    {
+     "id": 54,
+     "text": "Getting in costs those closing costs. Getting out costs more.",
+     "spoken": "Getting in costs those closing costs. Getting out costs more.",
+     "hero": "ch4 A: IN 3% ($12,657) vs OUT ?",
+     "typed": "IN · 3% · OUT"
+    },
+    {
+     "id": 55,
+     "text": "In one 2026 survey, agent commissions alone averaged about five and a half percent.",
+     "spoken": "In one twenty twenty-six survey, agent commissions alone averaged about five and a half percent.",
+     "hero": "ch4 A: 5.46% (Clever Real Estate, 2026 edition)",
+     "typed": "5.46% · CLEVER REAL ESTATE · 2026 EDITION"
+    },
+    {
+     "id": 56,
+     "text": "This example assumes 6% in total to sell.",
+     "spoken": "This example assumes six percent in total to sell.",
+     "hero": "ch4 A: 6% TO SELL · ASSUMPTION (agents + other costs)",
+     "typed": "6% · ASSUMPTION"
+    },
+    {
+     "id": 57,
+     "text": "Sell after five years, and the house might be worth about $489,000.",
+     "spoken": "Sell after five years, and the house might be worth about four hundred eighty-nine thousand dollars.",
+     "hero": "ch4 B: P05 (a for-sale sign, photo) + $489K IN YEAR 5 (at +3% a year)",
+     "typed": "YEAR 5 · $489K · +3% A YEAR"
+    },
+    {
+     "id": 58,
+     "text": "Six percent of that is about $29,000.",
+     "spoken": "Six percent of that is about twenty-nine thousand.",
+     "hero": "ch4 B: −$29K (29 missing buttons)",
+     "typed": "$29K"
+    },
+    {
+     "id": 59,
+     "text": "Add the $13,000 to buy: about $42,000 in fees.",
+     "spoken": "Add the thirteen thousand to buy: about forty-two thousand dollars in fees.",
+     "hero": "ch4 C: $13K + $29K = $42K (42 missing buttons)",
+     "typed": "$13K + $29K = $42K"
+    },
+    {
+     "id": 60,
+     "text": "To come out ahead, the buyer has to win those fees back.",
+     "spoken": "To come out ahead, the buyer has to win those fees back.",
+     "hero": "ch4 C: the 42 missing buttons to win back",
+     "typed": "TO WIN BACK"
+    },
+    {
+     "id": 61,
+     "text": "Rising prices help. So does paying down the loan.",
+     "spoken": "Rising prices help. So does paying down the loan.",
+     "hero": "ch4 D: two strands sew buttons back: PRICES RISE · LOAN SHRINKS",
+     "typed": "PRICES RISE · LOAN SHRINKS"
+    },
+    {
+     "id": 62,
+     "text": "And while rent rises every year, the mortgage payment stays fixed.",
+     "spoken": "And while rent rises every year, the mortgage payment stays fixed.",
+     "hero": "ch4 D: rent strip grows +3% a year, the $2,309 strip stays",
+     "typed": "RENT +3% A YEAR · $2,309 FIXED"
+    },
+    {
+     "id": 63,
+     "text": "Fees come first. Time pays them back, slowly.",
+     "spoken": "Fees come first. Time pays them back, slowly.",
+     "hero": "ch4 D: a slow stitch line across the years",
+     "typed": "FIRST · SLOWLY"
+    },
+    {
+     "id": 64,
+     "text": "So when does the buyer catch up? Thirty years, under a few rules.",
+     "spoken": "So when does the buyer catch up? Thirty years, under a few rules.",
+     "hero": "ch4 E: THE RULES · ASSUMPTIONS (a sampler)",
+     "typed": "THE RULES"
+    },
+    {
+     "id": 65,
+     "text": "Each month, whoever spends less invests the difference, at 6% a year.",
+     "spoken": "Each month, whoever spends less invests the difference, at six percent a year.",
+     "hero": "ch4 E: rule 1 · AT 6%",
+     "typed": "AT 6%"
+    },
+    {
+     "id": 66,
+     "text": "Rent, prices and every cost rise 3% a year. Assumptions, not predictions.",
+     "spoken": "Rent, prices and every cost rise three percent a year. Assumptions, not predictions.",
+     "hero": "ch4 E: rule 2 · +3% YEARLY · NOT A FORECAST",
+     "typed": "+3% YEARLY"
+    },
+    {
+     "id": 67,
+     "text": "Cashing out, the renter pays 15% tax on investment gains.",
+     "spoken": "Cashing out, the renter pays fifteen percent tax on investment gains.",
+     "hero": "ch4 F: 15% (IRS TOPIC 409)",
+     "typed": "15% · IRS TOPIC 409"
+    },
+    {
+     "id": 68,
+     "text": "The buyer pays 6% to sell.",
+     "spoken": "The buyer pays six percent to sell.",
+     "hero": "ch4 F: 6% TO SELL",
+     "typed": "6%"
+    },
+    {
+     "id": 69,
+     "text": "The buyers are a married couple, so their home profit stays tax-free under the IRS limit until almost the end.",
+     "spoken": "The buyers are a married couple, so their home profit stays tax-free under the IRS limit until almost the end.",
+     "hero": "ch4 F: $500,000 MARRIED · IRS TOPIC 701; the gain under the limit to year 29",
+     "typed": "$500,000 · MARRIED · TOPIC 701"
+    },
+    {
+     "id": 70,
+     "text": "A single owner would pass the limit around year nineteen, and break even about a year later.",
+     "spoken": "A single owner would pass the limit around year nineteen, and break even about a year later.",
+     "hero": "ch4 F: $250,000 SINGLE: passed in YEAR 19, break-even YEAR 22",
+     "typed": "$250,000 · SINGLE · YEAR 19 · YEAR 22"
+    },
+    {
+     "id": 71,
+     "text": "Now, the race, year by year.",
+     "spoken": "Now, the race, year by year.",
+     "hero": "ch4 F: arrow out",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T05_thirty_years",
+   "lines": [
+    {
+     "id": 72,
+     "text": "Here's how far ahead the renter would be, if both cashed out, year by year.",
+     "spoken": "Here's how far ahead the renter would be, if both cashed out, year by year.",
+     "hero": "ch5 A: the 30-year race chart (the quilt grid, one column a year), NET WORTH IF BOTH CASHED OUT",
+     "typed": "NET WORTH IF BOTH CASHED OUT · THIS FILM'S MODEL"
+    },
+    {
+     "id": 73,
+     "text": "Day one: the renter starts ahead, with all that cash invested.",
+     "spoken": "Day one: the renter starts ahead, with all that cash invested.",
+     "hero": "ch5 A: YEAR 0: renter $97K",
+     "typed": "YEAR 0 · $97K"
+    },
+    {
+     "id": 74,
+     "text": "The buyer starts behind, because of the fees.",
+     "spoken": "The buyer starts behind, because of the fees.",
+     "hero": "ch5 A: YEAR 0: buyer $59K (if sold at once)",
+     "typed": "$59K"
+    },
+    {
+     "id": 75,
+     "text": "After five years, the renter is about $43,000 ahead.",
+     "spoken": "After five years, the renter is about forty-three thousand dollars ahead.",
+     "hero": "ch5 B: YEAR 5: RENTER +$43K",
+     "typed": "YEAR 5 · +$43K"
+    },
+    {
+     "id": 76,
+     "text": "After ten, still about $41,000.",
+     "spoken": "After ten, still about forty-one thousand.",
+     "hero": "ch5 B: YEAR 10: +$41K",
+     "typed": "YEAR 10 · +$41K"
+    },
+    {
+     "id": 77,
+     "text": "Then the gap shrinks. Rent keeps rising; the mortgage payment doesn't.",
+     "spoken": "Then the gap shrinks. Rent keeps rising; the mortgage payment doesn't.",
+     "hero": "ch5 C: the two threads converge",
+     "typed": ""
+    },
+    {
+     "id": 78,
+     "text": "Each year, more of the buyer's payment pays down the loan, and the house keeps growing in value.",
+     "spoken": "Each year, more of the buyer's payment pays down the loan, and the house keeps growing in value.",
+     "hero": "ch5 C: the buyer's thread climbs faster (principal + value)",
+     "typed": ""
+    },
+    {
+     "id": 79,
+     "text": "Around year twenty, the lines cross.",
+     "spoken": "Around year twenty, the lines cross.",
+     "hero": "ch5 D: a marigold cross-stitch X where they cross (≈ YEAR 20)",
+     "typed": "≈ YEAR 20"
+    },
+    {
+     "id": 80,
+     "text": "By then, rent costs more than owning each month, and the buyer pulls ahead.",
+     "spoken": "By then, rent costs more than owning each month, and the buyer pulls ahead.",
+     "hero": "ch5 D: YEAR 20: rent $3,933 > owning $3,855 a month",
+     "typed": "YEAR 20 · $3,933 · $3,855"
+    },
+    {
+     "id": 81,
+     "text": "By year thirty, with the mortgage paid off, the buyer is ahead by about $126,000.",
+     "spoken": "By year thirty, with the mortgage paid off, the buyer is ahead by about a hundred and twenty-six thousand dollars.",
+     "hero": "ch5 E: YEAR 30: BUYER +$126K ($1.03M vs $0.91M): pays off 1B's $?.??M",
+     "typed": "YEAR 30 · +$126K · $1.03M · $0.91M"
+    },
+    {
+     "id": 82,
+     "text": "That's about $1.03 million, against about $908,000.",
+     "spoken": "That's about one point zero three million dollars, against about nine hundred and eight thousand.",
+     "hero": "ch5 E: $1.03M vs $908K (the 1B $?.??M paid off)",
+     "typed": "$1.03M · $908K"
+    },
+    {
+     "id": 83,
+     "text": "But only if the renter really invests the difference, every month, for decades.",
+     "spoken": "But only if the renter really invests the difference, every month, for decades.",
+     "hero": "ch5 F: the renter's buttons: ONLY IF INVESTED",
+     "typed": "ONLY IF"
+    },
+    {
+     "id": 84,
+     "text": "Many people don't. A mortgage forces you to save. Renting doesn't.",
+     "spoken": "Many people don't. A mortgage forces you to save. Renting doesn't.",
+     "hero": "ch5 F: FORCED SAVING (the principal) vs a choice",
+     "typed": "FORCED SAVING"
+    },
+    {
+     "id": 85,
+     "text": "So is buying a bad deal? Not necessarily. Watch what one number does.",
+     "spoken": "So is buying a bad deal? Not necessarily. Watch what one number does.",
+     "hero": "ch5 F: ? and the arrow out",
+     "typed": "?",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T06_change_one_number",
+   "lines": [
+    {
+     "id": 86,
+     "text": "One number: the price-to-rent ratio. The price, divided by a full year of rent.",
+     "spoken": "One number: the price-to-rent ratio. The price, divided by a full year of rent.",
+     "hero": "ch6 A: PRICE ÷ (RENT × 12)",
+     "typed": "PRICE ÷ (RENT × 12)"
+    },
+    {
+     "id": 87,
+     "text": "Here, $421,900, over about $27,000: about 15.7.",
+     "spoken": "Here, four hundred twenty-one thousand nine hundred, over about twenty-seven thousand: about fifteen point seven.",
+     "hero": "ch6 A: $421,900 ÷ $26,916 = 15.7",
+     "typed": "$421,900 ÷ $26,916 = 15.7"
+    },
+    {
+     "id": 88,
+     "text": "Keep the same rent, and change only the price.",
+     "spoken": "Keep the same rent, and change only the price.",
+     "hero": "ch6 B: the same rent strip, the price strip slides",
+     "typed": "SAME RENT $2,243"
+    },
+    {
+     "id": 89,
+     "text": "At twelve times a year's rent, break-even drops to about five years. At ten times, about three.",
+     "spoken": "At twelve times a year's rent, break-even drops to about five years. At ten times, about three.",
+     "hero": "ch6 B: 12× ≈ 5 YEARS, 10× ≈ 3 YEARS (year stitches, as at frame 0)",
+     "typed": "12× · ≈ 5 YEARS · 10× · ≈ 3 YEARS"
+    },
+    {
+     "id": 90,
+     "text": "At fourteen, about ten. At eighteen, the buyer doesn't catch up within thirty years.",
+     "spoken": "At fourteen, about ten. At eighteen, the buyer doesn't catch up within thirty years.",
+     "hero": "ch6 B: 14× ≈ 10, 15.7× (this example) ≈ 20, 18× NOT WITHIN 30",
+     "typed": "14× · ≈ 10 YEARS · 18× · 30+"
+    },
+    {
+     "id": 91,
+     "text": "Real cities show the same spread. Zillow's own national estimate, from June: about six years.",
+     "spoken": "Real cities show the same spread. Zillow's own national estimate, from June: about six years.",
+     "hero": "ch6 C: ZILLOW · JUN 4, 2026: US ≈ 6 YEARS",
+     "typed": "ZILLOW · JUN 4, 2026 · US ≈ 6 YEARS"
+    },
+    {
+     "id": 92,
+     "text": "It uses Zillow's own assumptions, not given in its release, and a lower typical home value.",
+     "spoken": "It uses Zillow's own assumptions, not given in its release, and a lower typical home value.",
+     "hero": "ch6 C: ASSUMPTIONS NOT PUBLISHED; ZHVI $364,812 (OCT 2026, INCL. CONDOS)",
+     "typed": "$364,812 · ZHVI · OCT 2026"
+    },
+    {
+     "id": 93,
+     "text": "Plug that value into this model, and break-even comes in around nine years.",
+     "spoken": "Plug that value into this model, and break-even comes in around nine years.",
+     "hero": "ch6 C: THIS MODEL AT $364,812: ≈ 9 YEARS",
+     "typed": "≈ 9 YEARS"
+    },
+    {
+     "id": 94,
+     "text": "In Columbus, Ohio, about four. In San Diego, over twenty-three. In San Francisco and San Jose, never.",
+     "spoken": "In Columbus, Ohio, about four. In San Diego, over twenty-three. In San Francisco and San Jose, never.",
+     "hero": "ch6 D: Zillow metros: COLUMBUS 4.1 · SAN DIEGO 23.3 · SF / SAN JOSE / NEW ORLEANS NEVER (WITHIN 30 YEARS)",
+     "typed": "COLUMBUS, OH 4.1 · SAN DIEGO 23.3 · NEVER"
+    },
+    {
+     "id": 95,
+     "text": "Other dials matter too. A six percent mortgage rate: about nine years.",
+     "spoken": "Other dials matter too. A six percent mortgage rate: about nine years.",
+     "hero": "ch6 E: the dials: RATE 6% · 9 YEARS",
+     "typed": "RATE 6% · 9 YEARS"
+    },
+    {
+     "id": 96,
+     "text": "Prices growing two percent a year: about thirty. Investments earning seven percent: the renter stays ahead.",
+     "spoken": "Prices growing two percent a year: about thirty. Investments earning seven percent: the renter stays ahead.",
+     "hero": "ch6 E: PRICES +2% · 30; RETURNS 7% · RENTER AHEAD 30+ (also +4% · 10, 5% · 14 on screen)",
+     "typed": "+2% · 30 YEARS · 7% · 30+"
+    },
+    {
+     "id": 97,
+     "text": "From three years to more than thirty, from small changes.",
+     "spoken": "From three years to more than thirty, from small changes.",
+     "hero": "ch6 E: the range 3 -> 30+ as one long stitched ruler",
+     "typed": "3 · 30+"
+    },
+    {
+     "id": 98,
+     "text": "So anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.",
+     "spoken": "So anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.",
+     "hero": "ch6 E: P06 (an apartment building, photo)",
+     "typed": ""
+    },
+    {
+     "id": 99,
+     "text": "Before you sign, ask five questions.",
+     "spoken": "Before you sign, ask five questions.",
+     "hero": "ch6 F: FIVE QUESTIONS (a sampler with five rows, laid out dark)",
+     "typed": "FIVE QUESTIONS"
+    },
+    {
+     "id": 100,
+     "text": "How long will you stay? Short stays usually favor renting: sell after five years, and this buyer is about $43,000 behind.",
+     "spoken": "How long will you stay? Short stays usually favor renting: sell after five years, and this buyer is about forty-three thousand behind.",
+     "hero": "ch6 F: 1 · HOW LONG YOU STAY · −$43K IN YEAR 5",
+     "typed": "1 · −$43K"
+    },
+    {
+     "id": 101,
+     "text": "What's the price-to-rent ratio where you live?",
+     "spoken": "What's the price-to-rent ratio where you live?",
+     "hero": "ch6 F: 2 · PRICE ÷ A YEAR OF RENT",
+     "typed": "2"
+    },
+    {
+     "id": 102,
+     "text": "What's the full monthly cost? Count interest, tax, insurance, repairs, and what your cash could earn.",
+     "spoken": "What's the full monthly cost? Count interest, tax, insurance, repairs, and what your cash could earn.",
+     "hero": "ch6 F: 3 · THE FULL MONTHLY COST",
+     "typed": "3"
+    },
+    {
+     "id": 103,
+     "text": "Can you afford the fees to buy, and to sell?",
+     "spoken": "Can you afford the fees to buy, and to sell?",
+     "hero": "ch6 F: 4 · THE FEES IN AND OUT",
+     "typed": "4"
+    },
+    {
+     "id": 104,
+     "text": "And if you rent, will you really invest the difference?",
+     "spoken": "And if you rent, will you really invest the difference?",
+     "hero": "ch6 F: 5 · INVEST THE GAP",
+     "typed": "5"
+    },
+    {
+     "id": 105,
+     "text": "The math leaves things out. Owning brings stability and control.",
+     "spoken": "The math leaves things out. Owning brings stability and control.",
+     "hero": "ch6 F: the buyer's house: STABILITY · CONTROL",
+     "typed": "STABILITY · CONTROL"
+    },
+    {
+     "id": 106,
+     "text": "Renting brings flexibility, and the landlord pays for the new roof.",
+     "spoken": "Renting brings flexibility, and the landlord pays for the new roof.",
+     "hero": "ch6 F: the renter's house: FLEXIBILITY · NO ROOF BILLS; arrow out to U6",
+     "typed": "FLEXIBILITY",
+     "gap_after": 3.2
+    },
+    {
+     "id": 107,
+     "text": "Rent versus buy isn't a moral question. It's a math question, and a life question.",
+     "spoken": "Rent versus buy isn't a moral question. It's a math question, and a life question.",
+     "hero": "finale: the whole quilt (the end screen: the right 40 % plain floor)",
+     "typed": ""
+    },
+    {
+     "id": 108,
+     "text": "Run your own numbers before you sign anything.",
+     "spoken": "Run your own numbers before you sign anything.",
+     "hero": "finale: the whole quilt, the two houses lit; a closing line under it after the last word",
+     "typed": ""
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L009_rent_vs_buy, 'Rent vs Buy a Home: The Full Math Nobody Shows You' (owner order 15 Dec 2026: no new research; owner order for this film 24 Dec 2026: OLD RESEARCH ONLY). Every number, date and source comes from pipeline/specs/L009_rent_vs_buy.py and .json (sources checked there on 2026-11-25); nothing was added. Its constants, the model() / breakeven() monthly simulation (unchanged), the derived numbers and every factual assert are copied verbatim into films/L026_rent_vs_buy/facts.py; every on-screen and spoken figure is computed and asserted there (python3 facts.py).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [NAR] National Association of Realtors, \"Existing-Home Sales Decreased 5.5% in October\" (Nov 12, 2026): median existing single-family home price $421,900 in October 2026 (all types $416,700, up 0.4% from $414,900 a year earlier).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [Z] Zillow press release \"A house doesn't have to mean a mortgage: Renting requires $14K less income than buying\" (Nov 12, 2026, PR Newswire): typical US single-family rent $2,243/month in October 2026 (Zillow Observed Rent Index), up 3.2% from a year ago.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [ZB] Zillow press release \"Rent or buy: How long it takes for buying a home to pay off in each metro\" (Jun 4, 2026): typical buyer breaks even vs renting in \"about six years nationally\"; Columbus, OH 4.1 years; San Diego 23.3 years; San Francisco, San Jose and New Orleans: buying never surpasses renting within 30 years. Zillow's numeric assumptions are not given in the release.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [ZV] Zillow October 2026 market report release (\"Newly pending listings fell 17% in October...\", Nov 2026): typical US home value $364,812 (Zillow Home Value Index; includes condos).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [FM] Freddie Mac Primary Mortgage Market Survey (Nov 19, 2026): 30-year fixed averaged 7.28%; 6.26% a year earlier. Jun 4, 2026 release: 6.48%.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [AT] ATTOM 2025 property tax analysis (Apr 9, 2026): effective tax rate on US single-family homes 0.9%.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [NW] NerdWallet home insurance pricing report (Oct 2, 2026): typical US premium $2,564 a year in early 2026 (dwelling coverage $300K-$500K, around a ~$410K typical rebuild cost).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [RF] Redfin, \"What Are Closing Costs\" (Apr 24, 2026): buyers usually pay 2%-5% of the purchase price.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [CL] Clever Real Estate, \"True Cost of Selling a Home: 2026 Edition\" (updated Oct 26, 2026): average agent commission 5.46% of the sale price.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [IRS] IRS Topic 409 (most net capital gain taxed at no more than 15% for most individuals) and Topic 701 (home-sale gain exclusion up to $250,000 single / $500,000 married filing jointly, 2-of-5-year tests).",
+  "OLD SPEC ASSUMPTIONS (verbatim): Assumptions (ours, said on screen): 20% down, 3% buying costs (inside Redfin's range), 6% selling costs (agent fees ~5.5% plus other costs), maintenance 1% of value a year (rule of thumb), home prices, rent, tax, insurance and repairs grow 3% a year, investments earn 6% a year, 15% tax on investment gains when cashed out, home gain tax-free (within the IRS exclusion), no mortgage-interest deduction, no renters insurance, no PMI (20% down).",
+  "OLD SPEC SOURCES (URLs, verbatim): see facts.SOURCES (11 entries: NAR Nov 12, 2026; Zillow Nov 12, 2026 rent; Zillow Jun 4, 2026 break-even; Zillow Nov 2026 ZHVI; Freddie Mac PMMS Nov 19 and Jun 4, 2026; ATTOM Apr 9, 2026; NerdWallet Oct 2, 2026; Redfin Apr 24, 2026; Clever Oct 26, 2026; IRS Topics 409 and 701).",
+  "DATING (as the old spec): the price is the NAR median existing single-family price for OCTOBER 2026; the rent is Zillow's typical single-family asking rent for OCTOBER 2026; the rate is Freddie Mac's 30-year fixed average of NOV 19, 2026 (6.26% a year earlier); tax ATTOM 2025 analysis (Apr 9, 2026); insurance NerdWallet early 2026; closing Redfin (Apr 24, 2026); commission Clever 2026 edition (Oct 26, 2026); Zillow's break-even release Jun 4, 2026 (its assumptions not given); ZHVI October 2026 (includes condos). The voice says 'in October', 'on November nineteenth', 'a year earlier', 'in early twenty twenty-six', 'in one twenty twenty-six survey', 'from June'; the screen carries every date. The film airs Mon 4 Jan 2027.",
+  "CH1 ARITHMETIC: down = 421,900 x 20% = 84,380 ('about eighty-four thousand'); loan = 337,520 ('about three hundred thirty-seven and a half thousand'); closing = 3% = 12,657 ('almost thirteen thousand'; Redfin's usual range 2%-5%); cash on day one = 97,037 ('about ninety-seven thousand'); one button = $1,000, so 97.04 buttons (84.38 down payment + 12.66 closing costs). The hook: breakeven() = 21 at the median price (the lines cross between year 20 and 21: 'about twenty years'), and breakeven(price = 12 x 12 x 2,243 = 322,992) = 5 ('at a cheaper price, about five'; same rent, same rate).",
+  "CH2 ARITHMETIC: payment = 337,520 at 7.28%/12 over 360 months = 2,309.35 ('about two thousand three hundred nine'); tax 421,900 x 0.9% / 12 = 316.4; insurance 2,564 / 12 = 213.7; repairs 421,900 x 1% / 12 = 351.6 ('about three hundred fifty'); owning 3,191.03 ('about three thousand one hundred ninety'); minus rent 2,243 = 948 ('about nine hundred fifty'); x 12 = 11,376 ('more than eleven thousand dollars'). No PMI (20% down) and no mortgage-interest deduction are the old spec's assumptions.",
+  "CH3 ARITHMETIC: year-one payments 27,712 ('about twenty-seven thousand seven hundred'); interest 24,465 ('about twenty-four and a half thousand'); principal 3,248 ('only about three thousand two hundred'; 11.7%, shown as about 12%); the same loan's schedule (facts.amort) has principal first larger than interest in payment 247 = year 21 ('principal only overtakes interest in year twenty-one'); lost return 97,037 x 6% = 5,822 ('about five thousand eight hundred'); money gone a month = (24,465 + 3,797 tax + 2,564 + 4,219 repairs + 5,822) / 12 = 3,406 ('about three thousand four hundred'); growth 421,900 x 3% = 12,657 ('about twelve thousand seven hundred'), 1,055 a month; net 2,351 ('about two thousand three hundred fifty') vs rent 2,243; the actual national median +0.4% (NAR, all types, Oct 2025 -> Oct 2026).",
+  "CH4 ARITHMETIC: Clever's average agent commission 5.46% ('about five and a half percent'); the assumption 6% to sell; value after 5 years 421,900 x 1.03^5 = 489,098 ('about four hundred eighty-nine thousand'); 6% of it = 29,346 ('about twenty-nine thousand'); + 12,657 = 42,003 ('about forty-two thousand'). The rules (old spec): whoever spends less each month invests the difference at 6%; rent, prices, tax, insurance and repairs +3% a year; 15% tax on investment gains (IRS Topic 409); 6% to sell; the married couple's home gain is tax-free up to $500,000 (IRS Topic 701; passed only in year 29: 'until almost the end'); a single owner ($250,000) passes the limit in year 19 and breaks even in year 22 ('about a year later').",
+  "CH5 ARITHMETIC (model() rows, renter minus buyer, if both cashed out): year 0 renter 97,037 vs buyer 59,066 (the house sold at once: 421,900 x 94% - 337,520); year 5 +42,918 ('about forty-three thousand'); year 10 +40,716 ('about forty-one thousand'); year 20 +514; year 21 -7,366 (the lines cross between 20 and 21: 'around year twenty'); in year 20 owning costs 3,855 a month and rent 3,933; year 30 the buyer leads by 125,759 ('about a hundred and twenty-six thousand'): 1,034,208 ('about one point zero three million') vs 908,449 ('about nine hundred and eight thousand'). Only if the renter invests the difference every month (the model's rule).",
+  "CH6 ARITHMETIC: price-to-rent 421,900 / (2,243 x 12 = 26,916, 'about twenty-seven thousand') = 15.67 ('about fifteen point seven'); same rent, price at 10 / 12 / 14 / 18 years of rent: break-even 3 / 5 / 10 / none within 30 (and none within 60); Zillow (Jun 4, 2026): about 6 years nationally, Columbus 4.1, San Diego 23.3, San Francisco / San Jose / New Orleans never within 30 years, its numeric assumptions not given; at Zillow's typical value $364,812 (ZHVI, Oct 2026, incl. condos) this model gives 9 years; one dial at a time: rate 6% -> 9, prices +4% -> 10, +2% -> 30, returns 5% -> 14, 7% -> none within 30 (or 60). 'From three years to more than thirty.' The five questions are the old spec's checklist (how long you stay; the price-to-rent ratio; the full monthly cost; the fees to buy and sell; investing the difference); question one's 'about forty-three thousand behind' is year 5's gap; question three's list is the old spec's own.",
+  "FAIRNESS (old spec): renting wins only if the difference is invested ('Many people don't. A mortgage forces you to save. Renting doesn't.'); buying has non-money benefits (stability, control) and renting has flexibility (the landlord pays for the roof); 'anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.' Not financial advice; no lender, agent or product is recommended; the example is an example, labelled on screen with its assumptions.",
+  "VOICE ROUNDING: the voice says 'about' where the screen shows the exact computed figure ($84,380, $337,520, $12,657, $97,037, $2,309, $316, $214, $352, $3,191, $948, $11,376, $27,712, $24,465, $3,248, $5,822, $3,406, $12,657, $2,351, $489K, $29K, $42K, $43K, $41K, $126K, $1.03M, $908K, 15.7). Numbers are written as words in `spoken`.",
+  "CUT from the old video: the 'Chapter n.' lines, the subscribe line (no spoken subscribe), every 'we' / 'our' (the narrator never speaks as a person: 'this example', 'this model'), renters insurance as a spoken item (still in the description's assumptions), the old 'flywheel' card. Re-ordered: the rules of the 30-year simulation close chapter IV so chapter V is the race itself; the checklist closes chapter VI.",
+  "STORY: hook (5 or 20 years; same rent, different price; the biggest number is the tease for chapter VI) -> I two households on one street, the house, the rent, the loan, day one ($97K: the buyer's into the house and fees, the renter's invested) -> II the monthly bill ($3,191 vs $2,243) -> III gone or kept (interest vs principal, the lost return, growth: $2,351 vs $2,243, close) -> IV the fees in and out ($42K after 5 years) and the rules -> V the race (the renter ahead $43K, $41K, the lines cross around year 20, the buyer +$126K at 30, only if the renter invests) -> VI change one number (the price-to-rent ratio, Zillow's cities, the other dials, five questions, what the math leaves out) -> close.",
+  "PRONUNCIATION TESTS (Chatterbox, heard by Whisper small.en and medium.en, beam 5; scratchpad/L026/tools/name_test.py): 'Zillow', 'Zillow's', 'Freddie Mac's', 'PMI' (and 'P M I'), 'the National Association of Realtors', 'NAR', 'Columbus, Ohio', 'San Diego', 'NerdWallet', 'Redfin', 'Clever Real Estate' all heard right; 'Attom' is heard 'Adam', 'ATTOM' heard 'ATOM' (the company says 'atom'): the spoken text uses 'ATTOM'; 'principal' is heard 'principal' by medium.en (small.en once wrote the homophone 'principle': the same sound).",
+  "THE WORLD: THE QUILT UNDER THE LAMP, an heirloom patchwork quilt seen from above on dark floorboards; the stations are plain muslin blocks; the path is a marigold thread sewn behind the camera; ONE BUTTON = $1,000 (indigo = the renter's, terracotta = the buyer's, a missing button = money gone). All drawn for this video (recreations R0-R0c in photos.json)."
+ ]
+}

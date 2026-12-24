@@ -1,0 +1,758 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Buying a home can take five years to beat renting. Or twenty.",
+  " buying a home can take five years to beat renting, or 20."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "Same rent. At the median sale price, about twenty years.",
+  " same rent, at the median sale price about 20 years."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "At a cheaper price, about five.",
+  " at a cheaper price, about five."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "It comes down to a few numbers, and most buyers never check the biggest one.",
+  " It comes down to a few numbers, and most buyers never check the biggest one."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Here's the full math nobody shows you, with every number sourced and dated.",
+  " Here's the full math nobody shows you, with every number sourced and dated."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Two households, on the same street, in the same kind of house.",
+  " two households on the same street in the same kind of house."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "One rents. One buys. Thirty years later, which one has more?",
+  " One rents, one buys.  30 years later, which one has more?"
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "The house: four hundred twenty-one thousand nine hundred dollars.",
+  " The house, $421,900."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "That's what the median existing single-family home sold for in October, says the National Association of Realtors.",
+  " That's what the median existing single-family home sold for in October, says the National  Association of Realtors."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "The rent: two thousand two hundred forty-three dollars a month, Zillow's typical single-family rent.",
+  " The Rent $2,243 a month Zillow's Typical Single Family Rent"
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "A sale price and an asking rent aren't the same homes, but they're a fair national match.",
+  " A sale price and an asking rent aren't the same homes, but they're a fair national match."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "The buyer puts twenty percent down, about eighty-four thousand dollars.",
+  " The buyer puts 20% down, about $84,000."
+ ],
+ [
+  13,
+  0.92,
+  true,
+  "And borrows the rest, about three hundred thirty-seven and a half thousand, for thirty years.",
+  " and borrows the rest, about $337,500 for 30 years."
+ ],
+ [
+  14,
+  0.95,
+  true,
+  "The rate: seven point two eight percent, Freddie Mac's weekly average on November nineteenth.",
+  " the rate, 7.28%, Freddie Mac's weekly average on November 19th."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "A year earlier, it was six point two six.",
+  " A year earlier, it was 6.26."
+ ],
+ [
+  16,
+  0.96,
+  true,
+  "Then closing costs. Redfin says buyers usually pay two to five percent of the price.",
+  " then closing costs. Redfin says buyers usually pay 2-5% of the price."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "This example uses three percent: almost thirteen thousand dollars.",
+  " This example uses 3%, almost $13,000."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "So on day one, the buyer needs about ninety-seven thousand dollars in cash.",
+  " So on day one, the buyer needs about $97,000 in cash."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "The renter keeps that cash, and invests it.",
+  " the renter keeps that cash and invests it."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "Now, what does owning really cost each month? More than the mortgage.",
+  " Now, what does owning really cost each month?  More than the mortgage."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "First, the mortgage payment: principal plus interest.",
+  " First, the mortgage payment, principal plus interest."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "About two thousand three hundred nine dollars a month, fixed for thirty years.",
+  " about $2,309 a month fixed for 30 years."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "With twenty percent down, there's no mortgage insurance, or PMI.",
+  " With 20% down, there's no mortgage insurance or PMI."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "Then come three costs that every owner pays.",
+  " Then come three costs that every owner pays."
+ ],
+ [
+  25,
+  0.92,
+  true,
+  "Property tax. The data firm ATTOM puts the average rate at about zero point nine percent a year.",
+  " property tax. The data firm ATOM puts the average rate at about 0.9% a year."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "Here, that's about three hundred sixteen dollars a month.",
+  " Here, that's about $316 a month."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Home insurance: NerdWallet's typical US premium in early twenty twenty-six was two thousand five hundred sixty-four dollars a year.",
+  " Home insurance. NerdWallet's typical US premium in early 2026 was $2,564 a year."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "About two hundred fourteen a month, and far more in some states.",
+  " about 214 a month, and far more in some states."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "And repairs. A common rule of thumb: about one percent of the home's value every year.",
+  " and repairs, a common rule of thumb about 1% of the home's value every year."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "About three hundred fifty a month. A rough guide, not data: older homes can need more.",
+  " about 350 a month.  A rough guide, not data.  Older homes can need more."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "Add it up: about three thousand one hundred ninety dollars a month to own.",
+  " Add it up, about $3,190 a month to own."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "Renting the same kind of home: two thousand two hundred forty-three.",
+  " renting the same kind of home, 2,243."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "About nine hundred fifty dollars more to own, every month.",
+  " About $950 more to own every month."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "Over a year, that's more than eleven thousand dollars.",
+  " Over a year, that's more than $11,000."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "But that's unfair to the buyer. Part of that payment isn't a cost at all.",
+  " But that's unfair to the buyer.  Part of that payment isn't a cost at all."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Each payment is split in two: interest for the bank, and principal, which pays down the loan.",
+  " Each payment is split in two, interest for the bank and principal, which pays down the  loan."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "In year one, the buyer pays the bank about twenty-seven thousand seven hundred dollars.",
+  " In year one, the buyer pays the bank about $27,700."
+ ],
+ [
+  38,
+  0.91,
+  true,
+  "About twenty-four and a half thousand of it is interest.",
+  " About 24,500 of it is interest."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "Only about three thousand two hundred pays down the loan.",
+  " only about 3,200 pays down the loan."
+ ],
+ [
+  40,
+  0.9,
+  true,
+  "That split flips slowly: principal only overtakes interest in year twenty-one.",
+  " that split flips slowly, principle only overtakes interest in year 21."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "The principal part is savings. It still belongs to the buyer.",
+  " The principal part is savings.  It still belongs to the buyer."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "So the fair comparison is the money that's gone for good.",
+  " So, the fair comparison is the money that's gone for good."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Interest, tax, insurance and repairs. These are often called unrecoverable costs.",
+  " interest, tax, insurance, and repairs. These are often called unrecoverable costs."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "Plus one that's easy to miss: that ninety-seven thousand dollars of cash.",
+  " plus one that's easy to miss, that $97,000 of cash."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "Invested at an assumed six percent, it could have earned about five thousand eight hundred in year one.",
+  " invested at an assumed 6%, it could have earned about $5,800 in year one."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Add it all up: about three thousand four hundred dollars a month, gone.",
+  " Add it all up, about $3,400 a month, gone."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "The renter's rent is gone too: two thousand two hundred forty-three.",
+  " The renter's rent is gone too, 2,243."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "Now the buyer's big advantage: the house can grow in value.",
+  " Now the buyer's big advantage, the house can grow in value."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "At an assumed three percent a year, about twelve thousand seven hundred in year one.",
+  " at an assumed 3% a year, about 12,700 in year one."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "But prices don't always rise. Over the past year, the national median rose just zero point four percent.",
+  " But prices don't always rise.  Over the past year, the national median rose just 0.4%."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "Take that growth off, and owning costs about two thousand three hundred fifty a month.",
+  " take that growth off, and owning costs about $2,350 a month."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "Against two thousand two hundred forty-three for renting. Close.",
+  " against 2,243 for renting. Close."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "So why could break-even take twenty years? Two big fees: one to get in, one to get out.",
+  " So why could break even take 20 years?  Two big fees, one to get in, one to get out."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "Getting in costs those closing costs. Getting out costs more.",
+  " getting in costs, those closing costs, getting out costs more."
+ ],
+ [
+  55,
+  0.93,
+  true,
+  "In one twenty twenty-six survey, agent commissions alone averaged about five and a half percent.",
+  " In one 2026 survey,  agent commissions alone averaged about 5.5%."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "This example assumes six percent in total to sell.",
+  " This example assumes 6% in total to sell."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "Sell after five years, and the house might be worth about four hundred eighty-nine thousand dollars.",
+  " sell after five years, and the house might be worth about $489,000."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "Six percent of that is about twenty-nine thousand.",
+  " 6% of that is about 29,000."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "Add the thirteen thousand to buy: about forty-two thousand dollars in fees.",
+  " Add the 13,000 to buy, about $42,000 in fees."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "To come out ahead, the buyer has to win those fees back.",
+  " To come out ahead, the buyer has to win those fees back."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "Rising prices help. So does paying down the loan.",
+  " Rising prices help, so does paying down the loan."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "And while rent rises every year, the mortgage payment stays fixed.",
+  " And while rent rises every year, the mortgage payment stays fixed."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "Fees come first. Time pays them back, slowly.",
+  " Fees come first. Time pays them back slowly."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "So when does the buyer catch up? Thirty years, under a few rules.",
+  " So when does the buyer catch up?  30 years, under a few rules."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "Each month, whoever spends less invests the difference, at six percent a year.",
+  " Each month, whoever spends less  invests the difference at 6% a year."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "Rent, prices and every cost rise three percent a year. Assumptions, not predictions.",
+  " Rent, prices and every cost rise 3% a year.  Assumptions, not predictions."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "Cashing out, the renter pays fifteen percent tax on investment gains.",
+  " Cashing out, the renter pays 15% tax on investment gains."
+ ],
+ [
+  68,
+  1.0,
+  true,
+  "The buyer pays six percent to sell.",
+  " the buyer pays 6% to sell."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "The buyers are a married couple, so their home profit stays tax-free under the IRS limit until almost the end.",
+  " The buyers are a married couple, so their home profit stays tax-free under the IRS limit  until almost the end."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "A single owner would pass the limit around year nineteen, and break even about a year later.",
+  " A single owner would pass the limit around year 19 and break even about a year later."
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "Now, the race, year by year.",
+  " Now the race year by year."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Here's how far ahead the renter would be, if both cashed out, year by year.",
+  " Here's how far ahead the renter would be if both cashed out year by year."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "Day one: the renter starts ahead, with all that cash invested.",
+  " Day one, the renter starts ahead with all that cash invested."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "The buyer starts behind, because of the fees.",
+  " the buyer starts behind because of the fees."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "After five years, the renter is about forty-three thousand dollars ahead.",
+  " After five years, the renter is about $43,000 ahead."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "After ten, still about forty-one thousand.",
+  " After 10, still about 41,000."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "Then the gap shrinks. Rent keeps rising; the mortgage payment doesn't.",
+  " Then the gap shrinks. Rent keeps rising. The mortgage payment doesn't."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "Each year, more of the buyer's payment pays down the loan, and the house keeps growing in value.",
+  " Each year, more of the buyer's payment pays down the loan and the house keeps growing  in value."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "Around year twenty, the lines cross.",
+  " Around year 20, the lines cross."
+ ],
+ [
+  80,
+  0.96,
+  true,
+  "By then, rent costs more than owning each month, and the buyer pulls ahead.",
+  " By then, rent costs more than owning each month and a buyer pulls ahead."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "By year thirty, with the mortgage paid off, the buyer is ahead by about a hundred and twenty-six thousand dollars.",
+  " By year 30, with the mortgage paid off, the buyer is ahead by about $126,000."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "That's about one point zero three million dollars, against about nine hundred and eight thousand.",
+  " That's about $1.03 million against about $908,000."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "But only if the renter really invests the difference, every month, for decades.",
+  " but only if the renter really invests the difference every month for decades."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "Many people don't. A mortgage forces you to save. Renting doesn't.",
+  " Many people don't. A mortgage forces you to save. Renting doesn't."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "So is buying a bad deal? Not necessarily. Watch what one number does.",
+  " So, is buying a bad deal? Not necessarily. Watch what one number does."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "One number: the price-to-rent ratio. The price, divided by a full year of rent.",
+  " One number, the price-to-rent ratio, the price divided by a full year of rent."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "Here, four hundred twenty-one thousand nine hundred, over about twenty-seven thousand: about fifteen point seven.",
+  " Here, 421,900, over about 27,000, about 15.7."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "Keep the same rent, and change only the price.",
+  " Keep the same rent and change only the price."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "At twelve times a year's rent, break-even drops to about five years. At ten times, about three.",
+  " At 12 times a year's rent, break even drops to about 5 years.  At 10 times, about 3."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "At fourteen, about ten. At eighteen, the buyer doesn't catch up within thirty years.",
+  " At 14, about 10.  At 18, the buyer doesn't catch up within 30 years."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "Real cities show the same spread. Zillow's own national estimate, from June: about six years.",
+  " Real cities show the same spread, Zillow's own national estimate,  from June about six years."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "It uses Zillow's own assumptions, not given in its release, and a lower typical home value.",
+  " It uses Zillow's own assumptions, not given in its release, and a lower typical home value."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "Plug that value into this model, and break-even comes in around nine years.",
+  " Plug that value into this model, and break even comes in around 9 years."
+ ],
+ [
+  94,
+  0.96,
+  true,
+  "In Columbus, Ohio, about four. In San Diego, over twenty-three. In San Francisco and San Jose, never.",
+  " Columbus, Ohio, about four, in San Diego, over 23, in San Francisco and San Jose, never."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "Other dials matter too. A six percent mortgage rate: about nine years.",
+  " Other dials matter too. A 6% mortgage rate about 9 years."
+ ],
+ [
+  96,
+  1.0,
+  true,
+  "Prices growing two percent a year: about thirty. Investments earning seven percent: the renter stays ahead.",
+  " Prices growing 2% a year, about 30.  Investments earning 7%.  The renter stays ahead."
+ ],
+ [
+  97,
+  1.0,
+  true,
+  "From three years to more than thirty, from small changes.",
+  " from three years to more than 30 from small changes."
+ ],
+ [
+  98,
+  1.0,
+  true,
+  "So anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.",
+  " So anyone who says renting is throwing money away,  or that buying is always a trap, is skipping the math."
+ ],
+ [
+  99,
+  1.0,
+  true,
+  "Before you sign, ask five questions.",
+  " Before you sign, ask five questions."
+ ],
+ [
+  100,
+  1.0,
+  true,
+  "How long will you stay? Short stays usually favor renting: sell after five years, and this buyer is about forty-three thousand behind.",
+  " How long will you stay? Short stays usually favor renting, sell after five years, and  this buyer is about $43,000 behind."
+ ],
+ [
+  101,
+  1.0,
+  true,
+  "What's the price-to-rent ratio where you live?",
+  " What's the price to rent ratio where you live?"
+ ],
+ [
+  102,
+  1.0,
+  true,
+  "What's the full monthly cost? Count interest, tax, insurance, repairs, and what your cash could earn.",
+  " What's the full monthly cost?  Count interest, tax, insurance, repairs,  and what your cash could earn."
+ ],
+ [
+  103,
+  1.0,
+  true,
+  "Can you afford the fees to buy, and to sell?",
+  " Can you afford the fees to buy and to sell?"
+ ],
+ [
+  104,
+  1.0,
+  true,
+  "And if you rent, will you really invest the difference?",
+  " And if you rent, will you really invest the difference?"
+ ],
+ [
+  105,
+  1.0,
+  true,
+  "The math leaves things out. Owning brings stability and control.",
+  " The math leaves things out.  Owning brings stability and control."
+ ],
+ [
+  106,
+  1.0,
+  true,
+  "Renting brings flexibility, and the landlord pays for the new roof.",
+  " Renting brings flexibility and the landlord pays for the new roof."
+ ],
+ [
+  107,
+  0.92,
+  true,
+  "Rent versus buy isn't a moral question. It's a math question, and a life question.",
+  " Rent vs Buy isn't a moral question, it's a math question and a life question."
+ ],
+ [
+  108,
+  1.0,
+  true,
+  "Run your own numbers before you sign anything.",
+  " Run your own numbers before you sign anything."
+ ]
+]

@@ -1,0 +1,125 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A brick single-family house (an illustrative photo; not the example's house)",
+   "kind": "photo",
+   "file": "P01_single_family_home_brick.jpg",
+   "asset": "single_family_home_brick",
+   "credit": "LincolnSquareInsider",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/19810784@N05/10580435183",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A street of single-family homes, Cedar Park, Texas (an illustrative photo)",
+   "kind": "photo",
+   "file": "P02_suburban_houses_texas.jpg",
+   "asset": "suburban_houses_texas",
+   "credit": "rutlo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/26809429@N02/3607041961",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "House keys on dollar bills (an illustrative photo)",
+   "kind": "photo",
+   "file": "P03_house_keys_on_money.jpg",
+   "asset": "house_keys_on_money",
+   "credit": "Images_of_Money",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/59937401@N07/5856943775",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Single-family homes in snow, Hartford, Vermont (an illustrative photo)",
+   "kind": "photo",
+   "file": "P04_single_family_homes_snow.jpg",
+   "asset": "single_family_homes_snow",
+   "credit": "NNECAPA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/23163410@N02/3241613717",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "A FOR SALE sign (cropped so no agency name shows)",
+   "kind": "photo",
+   "file": "P05_for_sale_sign_generic.jpg",
+   "asset": "for_sale_sign_generic",
+   "credit": "Diana Parkhouse",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/48600099935@N01/4880157508",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.74
+   ]
+  },
+  {
+   "id": "P06",
+   "what": "A brick apartment building (an illustrative photo)",
+   "kind": "photo",
+   "file": "P06_apartment_building_brick.jpg",
+   "asset": "apartment_building_brick",
+   "credit": "Jason Pratt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/84108876@N00/721626479",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Row houses, Logan Circle, Washington DC (an illustrative photo)",
+   "kind": "photo",
+   "file": "P07_houses_dc_logan_circle.jpg",
+   "asset": "houses_dc_logan_circle",
+   "credit": "Elvert Barnes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/95413346@N00/280042499",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "US $100 bills (an illustrative photo)",
+   "kind": "photo",
+   "file": "P08_dollar_bills_100s.jpg",
+   "asset": "dollar_bills_100s",
+   "credit": "Ervins Strauhmanis",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/76523360@N03/9544834557",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE QUILT UNDER THE LAMP: the patchwork quilt, its muslin station blocks, the label blocks, the floorboards and the marigold thread are drawn in code for this video (not a real quilt)",
+   "where": "the whole film"
+  },
+  {
+   "id": "R0b",
+   "what": "The unit: sewing buttons, ONE BUTTON = $1,000 (indigo = the renter's money, terracotta = the buyer's, horn = cash, a missing button = money gone): a drawn picture of computed amounts",
+   "where": "ch1 F (97 buttons on day one); later chapters"
+  },
+  {
+   "id": "R0c",
+   "what": "Drawn explainers (illustrations, no real documents): patchwork house blocks for the two example households, fabric strips on one scale (the price, the loan, the rate bars), stitch runs (one stitch = one year), the 0-6 % tape measure of closing costs",
+   "where": "ch1 A-F; later chapters"
+  }
+ ],
+ "note": "No document is recreated: every drawn object is an illustration of the example, labelled on screen (AN EXAMPLE / ASSUMPTION / ILLUSTRATIVE photos)."
+}
