@@ -584,7 +584,7 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "123_start_early"
   },
   {
@@ -889,7 +889,8 @@
    "pillar": "case_study",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "124_toys_r_us"
   },
   {
    "old_id": "058_quick_commerce",

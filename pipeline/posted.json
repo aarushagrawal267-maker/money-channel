@@ -2681,5 +2681,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "123_start_early",
+    "video_id": "PCyhX4-uwD4",
+    "url": "https://youtu.be/PCyhX4-uwD4",
+    "title": "Start Investing at 25 vs 35: $792K vs $368K",
+    "uploaded_at": "2026-12-24T12:56:48Z",
+    "publish_at": "2027-01-01T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

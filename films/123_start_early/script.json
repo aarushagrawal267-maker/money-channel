@@ -1,0 +1,198 @@
+{
+ "title": "Start Investing at 25 vs 35: $792K vs $368K",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Same $300 a month. One ends with more than double.",
+     "spoken": "Same three hundred dollars a month. One ends with more than double.",
+     "hero": "frame 0, the organ loft: the right end of the facade, Maya's gilded 65 pipe towering over Jake's tin 65 pipe beside it; gilded crest board SAME $300 EVERY MONTH; plaques MAYA $792K and JAKE $368K",
+     "typed": "SAME $300 EVERY MONTH · MAYA · JAKE · $792K · $368K",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_values",
+   "lines": [
+    {
+     "id": 2,
+     "text": "At 65, about $792,000, versus $368,000.",
+     "spoken": "At sixty-five, about seven hundred ninety-two thousand, versus three hundred sixty-eight thousand.",
+     "hero": "push in on the two plaques: a glint runs over $792K on 'seven hundred', over $368K on 'three hundred'; AT 65 on the age plate",
+     "typed": "AT 65 · $792K · $368K",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_example",
+   "lines": [
+    {
+     "id": 3,
+     "text": "An example: both invest monthly at an assumed 7% a year.",
+     "spoken": "An example: both invest monthly, at an assumed seven percent a year.",
+     "hero": "the facade rewinds (pipes sink, 65 back to 30) as the camera drops to the console: drawstop knob $300 EVERY MONTH pulls out on 'monthly', knob 7% A YEAR / ASSUMED on 'seven'",
+     "typed": "AN EXAMPLE · $300 · EVERY MONTH · 7% · PER YEAR · ASSUMED · START OF EACH MONTH · COMPOUNDED MONTHLY · TO AGE 65 · NO FEES OR TAXES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_vary",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Real returns vary; some years are negative.",
+     "spoken": "Real returns vary; some years are negative.",
+     "hero": "a card on a cord swings down from the 7% knob: NOT GUARANTEED / UP SOME YEARS, DOWN IN OTHERS",
+     "typed": "NOT GUARANTEED · UP SOME YEARS, DOWN IN OTHERS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_maya",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Maya starts at 25.",
+     "spoken": "Maya starts at twenty-five.",
+     "hero": "up to the left end of the empty facade: the age plate 25 lights, name board MAYA · FROM 25; her first gilded pipes start to rise",
+     "typed": "MAYA · FROM 25 · 25 · 30 · 35",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T06_jake",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Jake waits until 35.",
+     "spoken": "Jake waits until thirty-five.",
+     "hero": "Jake's two empty slots (30, 35) under a dark bracket WAITS 10 YEARS; on 'thirty-five' his name board JAKE · FROM 35 and his first tin pipe starts",
+     "typed": "JAKE · FROM 35 · WAITS 10 YEARS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T07_run",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Both keep investing until 65.",
+     "spoken": "Both keep investing until sixty-five.",
+     "hero": "the camera pulls back and tilts up the whole rank as the pipes rise, five years a pair; the last gilded pipes shoot up; the 65 pair tops out on 'sixty-five'",
+     "typed": "40 · 45 · 50 · 55 · 60 · 65",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_putin",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Maya puts in $144,000. Jake, $108,000.",
+     "spoken": "Maya puts in one hundred forty-four thousand. Jake, one hundred eight thousand.",
+     "hero": "the 65 pair's dull feet (money put in, up to the mouths): plates PUT IN $144,000 lands on 'one hundred forty-four', PUT IN $108,000 on 'one hundred eight'",
+     "typed": "PUT IN · $144,000 · $108,000 · SHINE = GROWTH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_gap",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Only $36,000 more, yet she ends over $400,000 ahead.",
+     "spoken": "Only thirty-six thousand more, yet she ends over four hundred thousand ahead.",
+     "hero": "a small bracket between the two mouths: +$36,000; the camera tilts up the gilded pipe to a tall bracket between the two tops: +$424K",
+     "typed": "+$36,000 · +$424K",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_level",
+   "lines": [
+    {
+     "id": 10,
+     "text": "By 55, Maya already has what Jake ends with at 65.",
+     "spoken": "By fifty-five, Maya already has what Jake ends with at sixty-five.",
+     "hero": "a gold thread pulls level from the top of Jake's 65 pipe to the top of Maya's 55 pipe: same height; tags MAYA AT 55 and JAKE AT 65",
+     "typed": "MAYA AT 55 · JAKE AT 65",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T11_early",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Ten years early.",
+     "spoken": "Ten years early.",
+     "hero": "the age plates 55 and 65 light and an arrow runs between them along the toe board: 10 YEARS SOONER",
+     "typed": "10 YEARS SOONER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_end",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Compounding saves its biggest gains for the end.",
+     "spoken": "Compounding saves its biggest gains for the end.",
+     "hero": "up Maya's last two pipes: everything above the gold thread glows, bracket HER LAST 10 YEARS +$424K",
+     "typed": "HER LAST 10 YEARS · +$424K",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T13_cut",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Waiting doesn't just delay them. It cuts them off.",
+     "spoken": "Waiting doesn't just delay them. It cuts them off.",
+     "hero": "the thread turns red across Jake's pipe top; a dashed outline shows the pipe he never grows, up to Maya's height: CUT OFF",
+     "typed": "CUT OFF",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T14_close",
+   "lines": [
+    {
+     "id": 14,
+     "text": "If investing is on your list this year, start early, even small.",
+     "spoken": "If investing is on your list this year, start early, even small.",
+     "hero": "pull back to the whole organ loft (both ranks, the crest), then back onto the frame-0 picture (the loop)",
+     "typed": "SAME $300 EVERY MONTH · $792K · $368K"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 018_start_early_us (owner order 15 Dec 2026: no new research). Every figure comes from pipeline/specs/018_start_early_us.py: MONTHLY=300, ANNUAL=0.07, END=65, r=ANNUAL/12, fv(months)=MONTHLY*(((1+r)**months-1)/r)*(1+r) (invested at the start of each month, compounded monthly), copied unchanged into facts.py with the old asserts.",
+  "The two friends are an example (old spec: Maya and Jake), not real people. No fees or taxes; returns assumed constant at 7% a year (old spec description: 'Illustration only: real returns vary year to year, can be negative, and are not guaranteed').",
+  "Maya: $300 a month from 25 to 65 = 480 months: fv(480) = $792,037 (said 'about seven hundred ninety-two thousand', shown $792K, the old title's form). Jake: from 35 = 360 months: fv(360) = $368,126 (shown $368K).",
+  "792,037 / 368,126 = 2.15: 'more than double' (old assert M65/J65 > 2).",
+  "Money put in: 300 x 12 x 40 = $144,000; 300 x 12 x 30 = $108,000; difference $36,000 (old asserts).",
+  "Gap at 65: 792,037 - 368,126 = $423,911: 'over four hundred thousand', shown +$424K (the old spec's equation visual '+$424K at 65').",
+  "Maya at 55 = fv(360) = Jake at 65 (old assert abs(maya[55] - J65) < 1): 'by fifty-five ... ten years early'.",
+  "Jake's balance at every age equals Maya's ten years earlier (same fv(), ten years later), so her last ten years (55 to 65) add exactly the gap, $423,911 (+$424K): 'compounding saves its biggest gains for the end ... it cuts them off' (old script scene 8). Each five-year span gains more than the one before (facts.py assert).",
+  "Pipe heights (one per friend per fifth birthday, 30 ... 65) are fv() at that age, to one scale; the dull foot of each pipe is the money put in by then (300 x 12 x years). Only the figures above are written on screen.",
+  "New Year nod (airs 1 Jan 2027 06:30 IST = New Year's Eve evening in the US): 'If investing is on your list this year' adds no fact."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "123_start_early",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "018_start_early_us",
+ "tail": 1.4,
+ "title": "Start Investing at 25 vs 35: $792K vs $368K",
+ "description": "Start investing at 25 or at 35: how much difference do ten years make? Two example friends invest the same $300 every month until 65. Maya starts at 25 and ends with about $792,000. Jake waits until 35 and ends with about $368,000: less than half. If investing is on your list this year, this is the compound interest math behind starting early.\n\nThe example (two example friends, not real people): $300 invested at the start of every month until age 65, an assumed 7% average yearly return compounded monthly, no fees or taxes.\nMaya, from 25: 480 months, about $792,037 at 65; money put in $144,000.\nJake, from 35: 360 months, about $368,126 at 65; money put in $108,000.\nMaya puts in only $36,000 more but ends about $424,000 ahead (more than double). By 55 she already has what Jake ends with at 65: ten years early. Her last ten years (55 to 65) add about $424,000, the whole gap, because compounding saves its biggest gains for the end; waiting ten years cuts those years off.\n\n7% is an assumption, not a promise: real returns vary from year to year, can be negative, and are not guaranteed. Your numbers will differ.\n\nIn the video: the organ, its pipes and every sign are drawn for this video (an illustration). Each pipe is that friend's balance at that age, to one scale; the dull lower part of a pipe is the money put in by then. Voice: Chatterbox (open voice model). Music: an organ bed synthesised for this video. Fonts: Cinzel, Barlow Condensed (SIL Open Font License). No product, broker or fund is promoted.\n\nFor education only. Not financial advice.\n\n#investing #compoundinterest #personalfinance #retirement #moneytips",
+ "tags": [
+  "compound interest",
+  "start investing early",
+  "investing at 25 vs 35",
+  "investing for beginners",
+  "retirement savings",
+  "power of compounding",
+  "personal finance",
+  "money tips",
+  "financial literacy",
+  "new year money goals"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Invertir a los 25 o a los 35: $792K vs $368K",
+   "summary": "Dos amigos de ejemplo invierten los mismos 300 dólares al mes hasta los 65, con un 7% anual supuesto, capitalizado cada mes, sin comisiones ni impuestos. Maya empieza a los 25 y termina con unos 792.000 dólares; Jake espera hasta los 35 y termina con unos 368.000. Ella aporta solo 36.000 dólares más (144.000 frente a 108.000), pero acaba unos 424.000 por delante, más del doble. A los 55 ya tiene lo que Jake logra a los 65. El interés compuesto guarda sus mayores ganancias para el final: esperar las recorta. Los rendimientos reales varían, pueden ser negativos y no están garantizados. Contenido educativo, no es asesoría financiera."
+  },
+  "pt": {
+   "title": "Investir aos 25 ou aos 35: US$ 792 mil x US$ 368 mil",
+   "summary": "Dois amigos de exemplo investem os mesmos US$ 300 por mês até os 65, com 7% ao ano presumidos, capitalizados mensalmente, sem taxas nem impostos. Maya começa aos 25 e termina com cerca de US$ 792 mil; Jake espera até os 35 e termina com cerca de US$ 368 mil. Ela aplica só US$ 36 mil a mais (144 mil contra 108 mil), mas termina uns US$ 424 mil à frente, mais que o dobro. Aos 55 ela já tem o que Jake tem aos 65. Os juros compostos guardam os maiores ganhos para o fim: esperar corta esses ganhos. Retornos reais variam, podem ser negativos e não são garantidos. Conteúdo educativo, não é recomendação financeira."
+  },
+  "hi": {
+   "title": "25 बनाम 35 की उम्र में निवेश: $792K बनाम $368K",
+   "summary": "दो उदाहरण दोस्त 65 की उम्र तक हर महीने वही $300 निवेश करते हैं, 7% सालाना मानकर, हर महीने चक्रवृद्धि, बिना फ़ीस या टैक्स के। Maya 25 से शुरू करती है और करीब $792,000 पर पहुँचती है; Jake 35 तक रुकता है और करीब $368,000 पर। Maya सिर्फ़ $36,000 ज़्यादा लगाती है ($144,000 बनाम $108,000), फिर भी करीब $424,000 आगे रहती है, दोगुने से ज़्यादा। 55 पर ही उसके पास उतना है जितना Jake के पास 65 पर। चक्रवृद्धि सबसे बड़ा फ़ायदा आख़िर में देती है: इंतज़ार उसे काट देता है। असली रिटर्न बदलते हैं, नेगेटिव हो सकते हैं और गारंटी नहीं है। शैक्षिक सामग्री, वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "Mulai Investasi di 25 vs 35: $792K vs $368K",
+   "summary": "Dua teman contoh menginvestasikan 300 dolar yang sama setiap bulan sampai usia 65, dengan asumsi 7% per tahun, dimajemukkan bulanan, tanpa biaya atau pajak. Maya mulai di usia 25 dan berakhir dengan sekitar 792.000 dolar; Jake menunggu sampai 35 dan berakhir dengan sekitar 368.000 dolar. Maya hanya menyetor 36.000 dolar lebih banyak (144.000 vs 108.000), tetapi unggul sekitar 424.000 dolar, lebih dari dua kali lipat. Di usia 55 ia sudah punya apa yang Jake punya di 65. Bunga majemuk menyimpan keuntungan terbesar di akhir: menunda memotongnya. Imbal hasil nyata berubah, bisa negatif, dan tidak dijamin. Konten edukasi, bukan saran keuangan."
+  },
+  "de": {
+   "title": "Mit 25 oder 35 anfangen zu investieren: $792K vs. $368K",
+   "summary": "Zwei Beispiel-Freunde investieren bis 65 jeden Monat dieselben 300 Dollar, bei angenommenen 7 % im Jahr, monatlich verzinst, ohne Gebühren oder Steuern. Maya beginnt mit 25 und hat am Ende rund 792.000 Dollar; Jake wartet bis 35 und hat rund 368.000 Dollar. Sie zahlt nur 36.000 Dollar mehr ein (144.000 gegen 108.000), liegt aber rund 424.000 Dollar vorn, mehr als das Doppelte. Mit 55 hat sie schon, was Jake mit 65 hat. Der Zinseszins hebt seine größten Gewinne für das Ende auf: Warten schneidet sie ab. Echte Renditen schwanken, können negativ sein und sind nicht garantiert. Bildungsinhalt, keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Investir à 25 ou à 35 ans : 792 000 $ contre 368 000 $",
+   "summary": "Deux amis pris en exemple investissent les mêmes 300 dollars par mois jusqu'à 65 ans, avec 7 % par an supposés, capitalisés chaque mois, sans frais ni impôts. Maya commence à 25 ans et finit avec environ 792 000 dollars ; Jake attend 35 ans et finit avec environ 368 000 dollars. Elle ne verse que 36 000 dollars de plus (144 000 contre 108 000), mais termine environ 424 000 dollars devant, plus du double. Dès 55 ans, elle a ce que Jake a à 65 ans. Les intérêts composés gardent leurs plus gros gains pour la fin : attendre les coupe. Les rendements réels varient, peuvent être négatifs et ne sont pas garantis. Contenu éducatif, pas un conseil financier."
+  }
+ },
+ "sources": [
+  "Example and math from the old spec pipeline/specs/018_start_early_us.py (owner order: remakes use the old research): $300 at the start of every month to 65, an assumed 7% a year compounded monthly, no fees or taxes; fv() and its asserts re-run in films/123_start_early/facts.py"
+ ],
+ "thumbnail": {
+  "big": "$792K vs $368K",
+  "line": "Same $300 a month",
+  "color": "gold"
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 0.66,
+ "music": "audio/score.wav (synthesised by make_score.py)"
+}

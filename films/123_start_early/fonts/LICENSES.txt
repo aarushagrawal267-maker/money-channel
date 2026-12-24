@@ -1,0 +1,6 @@
+fig.ttf: Cinzel, weight 900 static instance (Natanael Gama; made with fontTools instancer from Cinzel[wght].ttf), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf
+eng.ttf: Cinzel, weight 700 static instance (Natanael Gama; made with fontTools instancer from Cinzel[wght].ttf), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf
+note.ttf: Barlow Condensed Bold (Jeremy Tribby), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf
+notes.ttf: Barlow Condensed SemiBold (Jeremy Tribby), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

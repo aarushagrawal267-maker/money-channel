@@ -1,0 +1,134 @@
+{
+  "total_duration": 43.77,
+  "lead_in": 0.3,
+  "tail_out": 1.4,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Same $300 a month. One ends with more than double.",
+      "vo": "Same three hundred dollars a month. One ends with more than double.",
+      "start": 0.3,
+      "end": 3.382,
+      "duration": 3.082
+    },
+    {
+      "id": 2,
+      "scene": "T02_values",
+      "caption": "At 65, about $792,000, versus $368,000.",
+      "vo": "At sixty-five, about seven hundred ninety-two thousand, versus three hundred sixty-eight thousand.",
+      "start": 3.682,
+      "end": 8.049,
+      "duration": 4.367
+    },
+    {
+      "id": 3,
+      "scene": "T03_example",
+      "caption": "An example: both invest monthly at an assumed 7% a year.",
+      "vo": "An example: both invest monthly, at an assumed seven percent a year.",
+      "start": 8.399,
+      "end": 11.999,
+      "duration": 3.6
+    },
+    {
+      "id": 4,
+      "scene": "T04_vary",
+      "caption": "Real returns vary; some years are negative.",
+      "vo": "Real returns vary; some years are negative.",
+      "start": 12.299,
+      "end": 14.399,
+      "duration": 2.1
+    },
+    {
+      "id": 5,
+      "scene": "T05_maya",
+      "caption": "Maya starts at 25.",
+      "vo": "Maya starts at twenty-five.",
+      "start": 14.699,
+      "end": 16.183,
+      "duration": 1.484
+    },
+    {
+      "id": 6,
+      "scene": "T06_jake",
+      "caption": "Jake waits until 35.",
+      "vo": "Jake waits until thirty-five.",
+      "start": 16.433,
+      "end": 17.82,
+      "duration": 1.387
+    },
+    {
+      "id": 7,
+      "scene": "T07_run",
+      "caption": "Both keep investing until 65.",
+      "vo": "Both keep investing until sixty-five.",
+      "start": 18.27,
+      "end": 20.133,
+      "duration": 1.863
+    },
+    {
+      "id": 8,
+      "scene": "T08_putin",
+      "caption": "Maya puts in $144,000. Jake, $108,000.",
+      "vo": "Maya puts in one hundred forty-four thousand. Jake, one hundred eight thousand.",
+      "start": 20.433,
+      "end": 24.765,
+      "duration": 4.332
+    },
+    {
+      "id": 9,
+      "scene": "T09_gap",
+      "caption": "Only $36,000 more, yet she ends over $400,000 ahead.",
+      "vo": "Only thirty-six thousand more, yet she ends over four hundred thousand ahead.",
+      "start": 25.065,
+      "end": 28.543,
+      "duration": 3.478
+    },
+    {
+      "id": 10,
+      "scene": "T10_level",
+      "caption": "By 55, Maya already has what Jake ends with at 65.",
+      "vo": "By fifty-five, Maya already has what Jake ends with at sixty-five.",
+      "start": 28.843,
+      "end": 32.622,
+      "duration": 3.779
+    },
+    {
+      "id": 11,
+      "scene": "T11_early",
+      "caption": "Ten years early.",
+      "vo": "Ten years early.",
+      "start": 32.822,
+      "end": 33.6,
+      "duration": 0.778
+    },
+    {
+      "id": 12,
+      "scene": "T12_end",
+      "caption": "Compounding saves its biggest gains for the end.",
+      "vo": "Compounding saves its biggest gains for the end.",
+      "start": 33.9,
+      "end": 36.198,
+      "duration": 2.298
+    },
+    {
+      "id": 13,
+      "scene": "T13_cut",
+      "caption": "Waiting doesn't just delay them. It cuts them off.",
+      "vo": "Waiting doesn't just delay them. It cuts them off.",
+      "start": 36.448,
+      "end": 38.642,
+      "duration": 2.194
+    },
+    {
+      "id": 14,
+      "scene": "T14_close",
+      "caption": "If investing is on your list this year, start early, even small.",
+      "vo": "If investing is on your list this year, start early, even small.",
+      "start": 38.942,
+      "end": 42.37,
+      "duration": 3.428
+    }
+  ]
+}
