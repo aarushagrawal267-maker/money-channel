@@ -195,3 +195,7 @@
   https://youtu.be/GuyfQRJAYyY, airs Fri 1 Jan 22:30 IST (one fix after review: line 10 had a ~2 s empty hold, now
   a to-scale 2,751 vs 1,240 bar pair). **Friday 1 Jan complete** (123, 124, 125 + long L025). Still open: Sun 27 Dec
   22:30 news Short (make Sat 26 Dec), Sat 2 / Sun 3 Jan Shorts, long for Mon 4 Jan 23:30.
+- Long for Mon 4 Jan 23:30: `L026_rent_vs_buy` (old L009, the only remaining long with low overlap: L017 debt payoff
+  repeats 122, L016 McDonald's repeats 112, L015 Nike repeats 104). Stage 1 started 24 Dec. Suggested order after:
+  Wed 6 Jan L016 McDonald's, Fri 8 Jan L015 Nike, Mon 11 Jan L017 debt payoff. L007 UPI, L008 stock market, L011
+  Buffett, L012 Nokia, L013 Dhirubhai were only ideas (no old spec, never made): they need new research.
