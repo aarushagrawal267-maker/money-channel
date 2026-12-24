@@ -1,0 +1,213 @@
+{
+ "title": "WeWork: From a $47B Valuation to Bankruptcy",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$47 billion in 2019. Bankrupt by 2023. Why?",
+     "spoken": "Forty-seven billion dollars in twenty nineteen. Bankrupt by twenty twenty-three. Why?",
+     "hero": "frame 0: an office tower at night seen face on; its lit windows spell $47B in gold; projected on the glass WEWORK above, VALUED · JAN 2019 under it, and in red BANKRUPT · NOV 2023; on 'Bankrupt' the gold windows stutter and the red line pulses",
+     "typed": "WEWORK · $47B · VALUED · JAN 2019 · BANKRUPT · NOV 2023",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_price",
+   "lines": [
+    {
+     "id": 2,
+     "text": "That was WeWork's price in a SoftBank funding round.",
+     "spoken": "That was WeWork's price in a SoftBank funding round.",
+     "hero": "down to B: a photo of a WeWork sign shown across a block of windows (the mullions run through it); projected SOFTBANK ROUND · JAN 2019 and A PRIVATE PRICE, NOT A STOCK MARKET VALUE",
+     "typed": "SOFTBANK ROUND · JAN 2019 · A PRIVATE PRICE, NOT A STOCK MARKET VALUE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_leases",
+   "lines": [
+    {
+     "id": 3,
+     "text": "It signed office leases of about 15 years.",
+     "spoken": "It signed office leases of about fifteen years.",
+     "hero": "down to C: a photo of a bare office floor across a block of windows; under it one floor of 15 windows lights amber one by one, one window a year, YEAR 1 to YEAR 15; OFFICE LEASES · ~15 YEARS · U.S. AVERAGE",
+     "typed": "OFFICE LEASES · ~15 YEARS · U.S. AVERAGE · YEAR 1 · YEAR 15",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_members",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Members signed much shorter deals.",
+     "spoken": "Members signed much shorter deals.",
+     "hero": "C: a photo of a WeWork lounge across windows; rows of cool white windows blink on and off in short bursts under the steady amber lease floor; MEMBERS · SHORTER DEALS",
+     "typed": "MEMBERS · SHORTER DEALS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_rev",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In 2018, it took in $1.8 billion.",
+     "spoken": "In twenty eighteen, it took in one point eight billion.",
+     "hero": "down to D: 2018; a floor of warm windows lights left to right, 18.2 windows (one window = $100 million): REVENUE $1.8B (??? until 'one point eight')",
+     "typed": "2018 · REVENUE · $1.8B · ONE WINDOW = $100 MILLION",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T06_loss",
+   "lines": [
+    {
+     "id": 6,
+     "text": "It lost $1.9 billion.",
+     "spoken": "It lost one point nine billion.",
+     "hero": "D: the floor below lights red, 19.3 windows, running past the revenue floor: NET LOSS $1.9B; WEWORK S-1 · AUG 14, 2019",
+     "typed": "NET LOSS · $1.9B · WEWORK S-1 · AUG 14, 2019",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_per",
+   "lines": [
+    {
+     "id": 7,
+     "text": "$1.06 lost per dollar of revenue.",
+     "spoken": "A dollar six lost per dollar of revenue.",
+     "hero": "down to E: lit red windows spell $1.06 (dark until 'dollar six'); projected LOST above and FOR EVERY $1.00 OF REVENUE",
+     "typed": "$1.06 · LOST · FOR EVERY $1.00 OF REVENUE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T08_twist",
+   "lines": [
+    {
+     "id": 8,
+     "text": "The twist: its future rent bill was about $47 billion too.",
+     "spoken": "The twist: its future rent bill was about forty-seven billion too.",
+     "hero": "right to F: the camera rides up a stack of floors lighting red one by one, one floor per $1 billion, 47.2 floors; at the top FUTURE RENT SIGNED · $47.2B · JUNE 30, 2019 beside a small gold $47B VALUED",
+     "typed": "FUTURE RENT SIGNED · $47.2B · JUNE 30, 2019 · ONE FLOOR = $1 BILLION · VALUED $47B",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T09_ipo",
+   "lines": [
+    {
+     "id": 9,
+     "text": "When its filing revealed massive losses, the IPO was pulled.",
+     "spoken": "When its filing revealed massive losses, the I-P-O was pulled.",
+     "hero": "up to G: a long vertical IPO banner hangs down the facade; on 'pulled' it is hauled up and rolls away; PULLED · SEPT 30, 2019 projected in red",
+     "typed": "IPO · SEPT 2019 · PULLED · SEPT 30, 2019",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T10_space",
+   "lines": [
+    {
+     "id": 10,
+     "text": "By 2023, space costs ate 74% of revenue.",
+     "spoken": "By twenty twenty-three, space costs ate seventy-four percent of revenue.",
+     "hero": "up to H: a 10 x 10 block of warm windows = revenue; 74 of them turn red in a sweep; 74% (??? until 'seventy-four'); PAYING FOR SPACE · Q2 2023",
+     "typed": "74% · OF REVENUE · PAYING FOR SPACE · Q2 2023",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T11_ch11",
+   "lines": [
+    {
+     "id": 11,
+     "text": "That November, WeWork filed for Chapter 11.",
+     "spoken": "That November, WeWork filed for Chapter eleven.",
+     "hero": "up to I: the windows go dark floor by floor; CHAPTER 11 projected in red on 'Chapter eleven', FILED NOV 6, 2023",
+     "typed": "CHAPTER 11 · FILED NOV 6, 2023",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_owed",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Liabilities: $18.7 billion. Assets: $15.1 billion.",
+     "spoken": "Liabilities: eighteen point seven billion. Assets: fifteen point one billion.",
+     "hero": "I: two floors of windows, one window = $1 billion: LIABILITIES 18.66 red windows, ASSETS 15.06 warm windows; the gap marked $3.6B SHORT; AS OF JUNE 30, 2023 · REUTERS",
+     "typed": "LIABILITIES · $18.7B · ASSETS · $15.1B · $3.6B SHORT · AS OF JUNE 30, 2023",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T13_lesson",
+   "lines": [
+    {
+     "id": 13,
+     "text": "The lesson: a company's valuation is an opinion.",
+     "spoken": "The lesson: a company's valuation is an opinion.",
+     "hero": "up to J: THE LESSON; a gold lit $47B whose windows go out one by one; A VALUATION = AN OPINION",
+     "typed": "THE LESSON · A VALUATION = AN OPINION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T14_bills",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Profit and cash pay the bills.",
+     "spoken": "Profit and cash pay the bills.",
+     "hero": "J: WHAT PAYS THE BILLS: PROFIT + CASH in warm light",
+     "typed": "WHAT PAYS THE BILLS · PROFIT + CASH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T15_loop",
+   "lines": [
+    {
+     "id": 15,
+     "text": "Forget that, and you go from...",
+     "spoken": "Forget that, and you go from...",
+     "hero": "a whip left onto the frame-0 key of the hook: the gold $47B windows light up again (the Short loops into line 1)",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 052_wework (owner order: no new research). The constants, their source comments and every assert are copied from pipeline/specs/052_wework.py; facts.py re-runs them and pins every on-screen string.",
+  "Reuters (Jan 8, 2019): WeWork received $2 billion of new funding from SoftBank, valuing it at $47 billion. CNBC (Nov 6, 2023): 'Valued in 2019 at $47 billion in a round led by Masayoshi Son's SoftBank'. -> line 1 '$47 billion in 2019', line 2 'a SoftBank funding round'. The valuation was a private funding-round price, not a stock market value (on screen at line 2, and in the description).",
+  "WeWork Companies / The We Company Form S-1 (SEC EDGAR, filed Aug 14, 2019), selected financial data ($ thousands): 2018 revenue 1,821,751; 2018 net loss (1,927,419). -> line 5 '$1.8 billion', line 6 '$1.9 billion'; 1,927,419 / 1,821,751 = 1.058 -> line 7 '$1.06 lost per dollar of revenue'. The net loss includes minority owners' (noncontrolling interests') share; the loss attributable to WeWork was about $1.6 billion (old spec description; said in the description).",
+  "S-1 risk factors: 'The average length of the initial term of our U.S. leases is approximately 15 years, and our future undiscounted minimum lease cost payment obligations under signed operating and finance leases was $47.2 billion as of June 30, 2019'; leases 'are for terms that are significantly longer than the terms of our membership agreements'. -> line 3 'about 15 years', line 4 'much shorter deals', line 8 'about $47 billion too' ($47.2B on screen).",
+  "AP (Sept 30, 2019): new leaders formally suspended the planned stock market debut; the company failed to generate enthusiasm 'after its IPO filings revealed massive losses'. IPO filing withdrawn Sept 30, 2019 (CBS News, TechCrunch). -> line 9. NPR (Sept 24, 2019): co-founder Adam Neumann stepped down as CEO (description only).",
+  "Reuters (Nov 7, 2023, Roumeliotis/Knauth/Dey): Chapter 11 filed Monday (Nov 6, 2023) in New Jersey; 'listed assets of $15.06 billion and liabilities of $18.66 billion as of June 30'; 'Paying for space consumed 74% of WeWork's revenue in the second quarter of 2023, the last time it reported financial results.' -> line 10 '74%' (Q2 2023 on screen), line 11 'That November ... Chapter 11', line 12 '$18.7 billion' / '$15.1 billion' (exact $18.66B / $15.06B on screen), gap $3.6B. facts.py checks Nov 6, 2023 was a Monday.",
+  "AP (June 12, 2024, via NY1): WeWork emerged from bankruptcy (description only).",
+  "To scale: line 5-6 one lit window = $100 million (revenue 18.22 windows, net loss 19.27); line 8 one floor = $1 billion of future rent (47.2 floors); line 10 a 10 x 10 block of windows = revenue, 74 turn red; line 12 one window = $1 billion (liabilities 18.66, assets 15.06). The lease row at line 3 is one window per year (15). The member windows at line 4 blink on and off as an illustration of short deals (not to scale).",
+  "Fair framing (old spec + brief): no mockery of named people (none is named on screen); the lesson is 'a valuation is an opinion; profit and cash pay the bills'. No investment advice.",
+  "Voice: Chatterbox reads plain words; numbers are words in 'spoken'; captions show 'text'.",
+  "Line 13 was first voiced 'The lesson: a valuation is an opinion.'; small.en and medium.en (beam 5) both heard 'evaluation' (the article merges into the word), so it was reworded 'a company's valuation is an opinion' and re-voiced alone (24 Dec; same seed, tested in a scratch project first)."
+ ]
+}

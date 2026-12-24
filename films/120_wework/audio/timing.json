@@ -1,0 +1,143 @@
+{
+  "total_duration": 46.329,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$47 billion in 2019. Bankrupt by 2023. Why?",
+      "vo": "Forty-seven billion dollars in twenty nineteen. Bankrupt by twenty twenty-three. Why?",
+      "start": 0.3,
+      "end": 5.103,
+      "duration": 4.803
+    },
+    {
+      "id": 2,
+      "scene": "T02_price",
+      "caption": "That was WeWork's price in a SoftBank funding round.",
+      "vo": "That was WeWork's price in a SoftBank funding round.",
+      "start": 5.403,
+      "end": 7.726,
+      "duration": 2.323
+    },
+    {
+      "id": 3,
+      "scene": "T03_leases",
+      "caption": "It signed office leases of about 15 years.",
+      "vo": "It signed office leases of about fifteen years.",
+      "start": 8.026,
+      "end": 10.299,
+      "duration": 2.273
+    },
+    {
+      "id": 4,
+      "scene": "T04_members",
+      "caption": "Members signed much shorter deals.",
+      "vo": "Members signed much shorter deals.",
+      "start": 10.599,
+      "end": 12.283,
+      "duration": 1.685
+    },
+    {
+      "id": 5,
+      "scene": "T05_rev",
+      "caption": "In 2018, it took in $1.8 billion.",
+      "vo": "In twenty eighteen, it took in one point eight billion.",
+      "start": 12.633,
+      "end": 15.448,
+      "duration": 2.815
+    },
+    {
+      "id": 6,
+      "scene": "T06_loss",
+      "caption": "It lost $1.9 billion.",
+      "vo": "It lost one point nine billion.",
+      "start": 15.698,
+      "end": 17.678,
+      "duration": 1.98
+    },
+    {
+      "id": 7,
+      "scene": "T07_per",
+      "caption": "$1.06 lost per dollar of revenue.",
+      "vo": "A dollar six lost per dollar of revenue.",
+      "start": 17.978,
+      "end": 19.782,
+      "duration": 1.804
+    },
+    {
+      "id": 8,
+      "scene": "T08_twist",
+      "caption": "The twist: its future rent bill was about $47 billion too.",
+      "vo": "The twist: its future rent bill was about forty-seven billion too.",
+      "start": 20.132,
+      "end": 23.663,
+      "duration": 3.531
+    },
+    {
+      "id": 9,
+      "scene": "T09_ipo",
+      "caption": "When its filing revealed massive losses, the IPO was pulled.",
+      "vo": "When its filing revealed massive losses, the I-P-O was pulled.",
+      "start": 24.013,
+      "end": 27.221,
+      "duration": 3.208
+    },
+    {
+      "id": 10,
+      "scene": "T10_space",
+      "caption": "By 2023, space costs ate 74% of revenue.",
+      "vo": "By twenty twenty-three, space costs ate seventy-four percent of revenue.",
+      "start": 27.571,
+      "end": 31.102,
+      "duration": 3.531
+    },
+    {
+      "id": 11,
+      "scene": "T11_ch11",
+      "caption": "That November, WeWork filed for Chapter 11.",
+      "vo": "That November, WeWork filed for Chapter eleven.",
+      "start": 31.452,
+      "end": 33.795,
+      "duration": 2.343
+    },
+    {
+      "id": 12,
+      "scene": "T12_owed",
+      "caption": "Liabilities: $18.7 billion. Assets: $15.1 billion.",
+      "vo": "Liabilities: eighteen point seven billion. Assets: fifteen point one billion.",
+      "start": 34.095,
+      "end": 38.495,
+      "duration": 4.401
+    },
+    {
+      "id": 13,
+      "scene": "T13_lesson",
+      "caption": "The lesson: a company's valuation is an opinion.",
+      "vo": "The lesson: a company's valuation is an opinion.",
+      "start": 38.845,
+      "end": 41.451,
+      "duration": 2.606
+    },
+    {
+      "id": 14,
+      "scene": "T14_bills",
+      "caption": "Profit and cash pay the bills.",
+      "vo": "Profit and cash pay the bills.",
+      "start": 41.751,
+      "end": 43.324,
+      "duration": 1.573
+    },
+    {
+      "id": 15,
+      "scene": "T15_loop",
+      "caption": "Forget that, and you go from...",
+      "vo": "Forget that, and you go from...",
+      "start": 43.624,
+      "end": 45.129,
+      "duration": 1.504
+    }
+  ]
+}

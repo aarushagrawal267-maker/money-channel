@@ -1,0 +1,47 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A WeWork sign over a building entrance in downtown Miami (Flickr: 'Wework Downtown Miami')",
+   "kind": "photo",
+   "file": "P01_wework_miami_sign.jpg",
+   "asset": "wework_miami_sign",
+   "credit": "Phillip Pessar",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/25955895@N03/41615901825",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A bare office floor with full-height windows (Flickr: 'WeWork Transbay', San Francisco)",
+   "kind": "photo",
+   "file": "P02_wework_empty_floor_sf.jpg",
+   "asset": "wework_empty_floor_sf",
+   "credit": "eekim",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/63669472@N00/16851382705",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A WeWork coworking lounge, 333 Seymour, Vancouver",
+   "kind": "photo",
+   "file": "P03_wework_coworking_vancouver.jpg",
+   "asset": "wework_coworking_vancouver",
+   "credit": "GoToVan",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/47022937@N03/31392420497",
+   "license_ok": true
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "Everything on screen except photos P01-P03 is drawn in code for this film (make_board.py, scene.py): the office tower's glass curtain wall at night, the lit office windows, the projected words, the red vinyl IPO banner (an illustration of a listing that was pulled; no company name or logo on it). No WeWork or SoftBank logo is drawn; only the credited sign photo P01 shows the real WeWork sign.",
+  "To scale: one lit window = $100 million (2018 revenue 18.2 windows, net loss 19.3); one floor = $1 billion of future rent (47.2 floors); a 10 x 10 block = Q2 2023 revenue, 74 windows red; one window = $1 billion (liabilities 18.66, assets 15.06). The 15-window lease row is one window a year; the blinking member windows are an illustration of short deals (not to scale).",
+  "Every figure on screen comes from facts.py (the old spec 052's constants and asserts)."
+ ]
+}

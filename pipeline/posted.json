@@ -2648,5 +2648,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "120_wework",
+    "video_id": "cgG0giqsr60",
+    "url": "https://youtu.be/cgG0giqsr60",
+    "title": "WeWork: From a $47B Valuation to Bankruptcy",
+    "uploaded_at": "2026-12-24T08:37:13Z",
+    "publish_at": "2026-12-31T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

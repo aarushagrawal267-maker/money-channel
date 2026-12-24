@@ -1,0 +1,6 @@
+head.ttf: Big Shoulders Display, weight 800 static instance (made with fontTools instancer from BigShouldersDisplay[wght].ttf), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf
+headb.ttf: Big Shoulders Display, weight 900 static instance (same source and licence)
+lab.ttf: Barlow Condensed SemiBold, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf
+labb.ttf: Barlow Condensed Bold, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

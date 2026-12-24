@@ -1,0 +1,63 @@
+{
+ "id": "120_wework",
+ "format": "short",
+ "pillar": "case_study",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "052_wework",
+ "title": "WeWork: From a $47B Valuation to Bankruptcy",
+ "description": "How did WeWork go from a $47 billion valuation to bankruptcy? A SoftBank funding round valued WeWork at $47 billion in January 2019; in November 2023 it filed for Chapter 11. Its own IPO filing showed why: it lost more than it took in, and it had signed long office leases while its members signed much shorter deals.\n\nThe numbers: WeWork's Form S-1 (filed Aug 14, 2019) showed 2018 revenue of $1.82 billion and a net loss of $1.93 billion, about $1.06 lost for every $1 of revenue. The 2018 net loss includes minority owners' share; the loss attributable to WeWork was about $1.6 billion. It had signed $47.2 billion of future lease payments (as of June 30, 2019), about the same as its valuation; its U.S. leases averaged about 15 years, much longer than its membership agreements. After the filing revealed massive losses, the IPO was pulled in September 2019 (AP); co-founder Adam Neumann had stepped down as CEO days earlier (NPR). In Q2 2023, paying for space took 74% of WeWork's revenue (Reuters). The Chapter 11 filing on Nov 6, 2023 listed $18.66 billion of liabilities against $15.06 billion of assets as of June 30, 2023, a gap of $3.6 billion. WeWork emerged from bankruptcy in June 2024 under new owners.\n\nThe 2019 valuation was a private funding-round price, not a stock market value. The lesson: a valuation is an opinion; profit and cash pay the bills.\n\nSources: Reuters (Jan 8, 2019; Nov 7, 2023); WeWork Form S-1 (SEC EDGAR, filed Aug 14, 2019); AP (Sept 30, 2019; June 12, 2024); NPR (Sept 24, 2019); CNBC (Nov 6, 2023); CBS News and TechCrunch (IPO filing withdrawn Sept 30, 2019).\n\nIn the video: the office tower, its lit windows, the projected words and the IPO banner are drawn for this video (an illustration; no WeWork logo is drawn). The lit windows are to scale: one window = $100 million (2018 revenue and loss), one floor = $1 billion of future rent, one window = 1% of revenue (Q2 2023), one window = $1 billion (June 30, 2023). Photos: \"Wework Downtown Miami\" by Phillip Pessar, \"WeWork Transbay\" by eekim and \"WeWork Coworking Space, 333 Seymour, Vancouver\" by GoToVan, all CC BY 2.0 (links below).\n\nNot affiliated with or endorsed by WeWork or SoftBank. Educational content, not investment advice.\n\n#wework #business #casestudy #startups #valuation",
+ "tags": [
+  "wework",
+  "wework bankruptcy",
+  "wework ipo",
+  "what happened to wework",
+  "wework valuation",
+  "softbank wework",
+  "business case study",
+  "startup valuation",
+  "business lessons",
+  "chapter 11"
+ ],
+ "localizations": {
+  "es": {
+   "title": "WeWork: de 47.000 millones de dólares a la quiebra",
+   "summary": "En 2019 WeWork fue valorada en 47.000 millones de dólares en una ronda de SoftBank; en noviembre de 2023 se acogió al Capítulo 11. En 2018 perdió 1.930 millones con ingresos de 1.820 millones (1,06 dólares perdidos por cada dólar), y había firmado 47.200 millones en alquileres futuros. La lección: una valoración es una opinión; los beneficios y la caja pagan las facturas. Contenido educativo, no es asesoría de inversión."
+  },
+  "pt": {
+   "title": "WeWork: de 47 bilhões de dólares à falência",
+   "summary": "Em 2019 a WeWork foi avaliada em US$ 47 bilhões numa rodada do SoftBank; em novembro de 2023 pediu recuperação judicial (Chapter 11). Em 2018 perdeu US$ 1,93 bilhão com receita de US$ 1,82 bilhão (US$ 1,06 perdido por dólar) e tinha assinado US$ 47,2 bilhões em aluguéis futuros. A lição: valuation é uma opinião; lucro e caixa pagam as contas. Conteúdo educativo, não é recomendação de investimento."
+  },
+  "hi": {
+   "title": "WeWork: 47 अरब डॉलर के मूल्यांकन से दिवालियापन तक",
+   "summary": "2019 में SoftBank के फ़ंडिंग राउंड में WeWork का मूल्य 47 अरब डॉलर आँका गया और नवंबर 2023 में उसने Chapter 11 दिवालियापन के लिए आवेदन किया। 2018 में उसकी आय 1.82 अरब डॉलर थी और घाटा 1.93 अरब डॉलर (हर 1 डॉलर पर 1.06 डॉलर का घाटा), और वह 47.2 अरब डॉलर का भविष्य का किराया साइन कर चुकी थी। सीख: वैल्यूएशन एक राय है; मुनाफ़ा और कैश ही बिल चुकाते हैं। शैक्षिक सामग्री, निवेश सलाह नहीं।"
+  },
+  "id": {
+   "title": "WeWork: Dari Valuasi $47 Miliar ke Kebangkrutan",
+   "summary": "Pada 2019 WeWork divaluasi 47 miliar dolar dalam putaran pendanaan SoftBank; pada November 2023 mengajukan Chapter 11. Pada 2018 rugi 1,93 miliar dolar dengan pendapatan 1,82 miliar (rugi 1,06 dolar per dolar), dan sudah menandatangani sewa masa depan 47,2 miliar dolar. Pelajarannya: valuasi adalah opini; laba dan kas yang membayar tagihan. Konten edukasi, bukan saran investasi."
+  },
+  "de": {
+   "title": "WeWork: Von 47 Mrd. $ Bewertung zur Insolvenz",
+   "summary": "2019 wurde WeWork in einer SoftBank-Finanzierungsrunde mit 47 Milliarden Dollar bewertet, im November 2023 folgte die Insolvenz nach Chapter 11. 2018 verlor WeWork 1,93 Milliarden Dollar bei 1,82 Milliarden Umsatz (1,06 Dollar Verlust pro Dollar) und hatte 47,2 Milliarden Dollar künftige Mieten unterschrieben. Die Lehre: Eine Bewertung ist eine Meinung; Gewinn und Cash zahlen die Rechnungen. Bildungsinhalt, keine Anlageberatung."
+  },
+  "fr": {
+   "title": "WeWork : de 47 milliards de dollars à la faillite",
+   "summary": "En 2019, une levée de fonds menée par SoftBank valorisait WeWork 47 milliards de dollars ; en novembre 2023, elle s'est placée sous le Chapter 11. En 2018, elle a perdu 1,93 milliard pour 1,82 milliard de chiffre d'affaires (1,06 dollar perdu par dollar) et avait signé 47,2 milliards de loyers futurs. La leçon : une valorisation est une opinion ; les bénéfices et la trésorerie paient les factures. Contenu éducatif, pas un conseil en investissement."
+  }
+ },
+ "sources": [
+  "Reuters (Jan 8, 2019): WeWork received $2 billion of new funding from SoftBank, valuing it at $47 billion; CNBC (Nov 6, 2023): 'Valued in 2019 at $47 billion in a round led by Masayoshi Son's SoftBank'",
+  "WeWork Companies / The We Company Form S-1 (SEC EDGAR, filed Aug 14, 2019): 2018 revenue $1,821,751K, net loss $1,927,419K; U.S. leases average ~15 years; future undiscounted minimum lease payments $47.2B as of June 30, 2019; leases significantly longer than membership agreements",
+  "AP (Sept 30, 2019): planned stock market debut suspended after the IPO filings revealed massive losses; IPO filing withdrawn Sept 30, 2019 (CBS News, TechCrunch); NPR (Sept 24, 2019): Adam Neumann stepped down as CEO",
+  "Reuters (Nov 7, 2023): Chapter 11 filed Nov 6, 2023; assets $15.06B, liabilities $18.66B as of June 30, 2023; paying for space consumed 74% of revenue in Q2 2023",
+  "AP (June 12, 2024): WeWork emerged from bankruptcy (description only)",
+  "Every figure carried over from the old spec pipeline/specs/052_wework.py (owner order: remakes use the old research); checks re-run in films/120_wework/facts.py"
+ ],
+ "thumbnail": {
+  "big": "$47B",
+  "line": "Bankrupt by 2023",
+  "color": "gold"
+ },
+ "thumb_t": 1.0,
+ "thumb_cut": 1.0
+}

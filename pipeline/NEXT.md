@@ -172,3 +172,6 @@
   business, India), 22:30 avalanche vs snowball (old 070, financing_traps). Fri 1 Jan: 06:30 start early (old 018,
   money_math, New Year), 18:30 Toys R Us (old 066, case_study), 22:30 quick commerce (old 058, business, India).
   News Short for Sun 27 Dec 22:30 is made Sat 26 Dec. Next long for Mon 4 Jan 23:30.
+- 120 WeWork (old 052; look "the office tower at night", face-on facade, lit windows spell the figures and draw the
+  bars at $100M / $1B a window, a red IPO banner unrolls and is pulled) uploaded https://youtu.be/cgG0giqsr60, airs
+  Thu 31 Dec 06:30 IST. Next: 121 IPL money (old 057, Thu 18:30), then avalanche vs snowball (old 070, Thu 22:30).
