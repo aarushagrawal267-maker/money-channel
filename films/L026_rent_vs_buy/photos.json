@@ -113,12 +113,17 @@
   {
    "id": "R0b",
    "what": "The unit: sewing buttons, ONE BUTTON = $1,000 (indigo = the renter's money, terracotta = the buyer's, horn = cash, a missing button = money gone): a drawn picture of computed amounts",
-   "where": "ch1 F (97 buttons on day one); later chapters"
+   "where": "ch1 F (97 buttons on day one); ch3 B (3.2 kept), C (year one, kept vs gone), D (the lost return); later chapters"
   },
   {
    "id": "R0c",
    "what": "Drawn explainers (illustrations, no real documents): patchwork house blocks for the two example households, fabric strips on one scale (the price, the loan, the rate bars), stitch runs (one stitch = one year), the 0-6 % tape measure of closing costs",
-   "where": "ch1 A-F; later chapters"
+   "where": "ch1 A-F; ch2 B-F (the monthly bill as fabric strips); ch3 E-F; later chapters"
+  },
+  {
+   "id": "R1",
+   "what": "Drawn explainers for chapters II-III (illustrations of computed amounts, no real documents): the monthly bill as a strip-pieced bar on one scale, each yearly cost cut into 12 month-patches, a 30 x 12 grid of stitches for the 360 payments, a sampler tag of assumptions, the home as 100 patches (one patch = 1%), a repair patch on the house block, one payment split into interest and principal, 30 year-patches split by the loan's schedule, two door blocks (the fees in and out)",
+   "where": "ch2 A-F, ch3 A-F"
   }
  ],
  "note": "No document is recreated: every drawn object is an illustration of the example, labelled on screen (AN EXAMPLE / ASSUMPTION / ILLUSTRATIVE photos)."

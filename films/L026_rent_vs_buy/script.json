@@ -159,106 +159,106 @@
      "id": 21,
      "text": "First, the mortgage payment: principal plus interest.",
      "spoken": "First, the mortgage payment: principal plus interest.",
-     "hero": "ch2 A: the payment as the first strip of a strip-pieced bill (terracotta), PRINCIPAL + INTEREST",
-     "typed": "MORTGAGE · PRINCIPAL + INTEREST"
+     "hero": "ch2 A: the terracotta mortgage strip sews onto THE BILL row (one scale, 1 px = $1) on 'mortgage'; PRINCIPAL + INTEREST lights on 'principal'; three chalk slots wait beside it with +$???",
+     "typed": "MORTGAGE · PRINCIPAL + INTEREST · 7.28% · 30-YEAR FIXED · ON A $337,520 LOAN · THE BILL · MORTGAGE · ONE SCALE · EACH COST A STRIP · +$???"
     },
     {
      "id": 22,
      "text": "About $2,309 a month, fixed for thirty years.",
      "spoken": "About two thousand three hundred nine dollars a month, fixed for thirty years.",
-     "hero": "ch2 A: $2,309 A MONTH lands; FIXED · 360 PAYMENTS (a row of 360 tiny stitches)",
-     "typed": "$2,309 · A MONTH · 360 PAYMENTS"
+     "hero": "ch2 A: $2,309 A MONTH lands on 'two thousand'; right: 360 PAYMENTS as a 30 x 12 grid of chalk stitches, sewn in marigold column by column from 'fixed' (EVERY PAYMENT THE SAME)",
+     "typed": "$2,309 · A MONTH · 360 PAYMENTS · 30 YEARS × 12 · YEAR 1 · YEAR 30 · EVERY PAYMENT THE SAME"
     },
     {
      "id": 23,
      "text": "With 20% down, there's no mortgage insurance, or PMI.",
      "spoken": "With twenty percent down, there's no mortgage insurance, or PMI.",
-     "hero": "ch2 A: NO PMI (20% DOWN) · NO MORTGAGE-INTEREST DEDUCTION · ASSUMPTIONS",
-     "typed": "NO PMI · NO MORTGAGE-INTEREST DEDUCTION · ASSUMPTIONS"
+     "hero": "ch2 A: a linen sampler tag with a cross-stitch border lights on 'PMI': ASSUMED: NO PMI · 20% DOWN / NO MORTGAGE-INTEREST DEDUCTION",
+     "typed": "ASSUMED: NO PMI · 20% DOWN · NO MORTGAGE-INTEREST DEDUCTION"
     },
     {
      "id": 24,
      "text": "Then come three costs that every owner pays.",
      "spoken": "Then come three costs that every owner pays.",
-     "hero": "ch2 B: three empty strips waiting under the payment (TAX · INSURANCE · REPAIRS)",
-     "typed": "TAX · INSURANCE · REPAIRS"
+     "hero": "ch2 B: the bill row (MORTGAGE $2,309 sewn, three chalk slots); TAX · INSURANCE · REPAIRS appear under the slots on 'three'",
+     "typed": "PROPERTY TAX · MORTGAGE $2,309 · TAX · INSURANCE · REPAIRS"
     },
     {
      "id": 25,
      "text": "Property tax. The data firm ATTOM puts the average rate at about 0.9% a year.",
      "spoken": "Property tax. The data firm ATTOM puts the average rate at about zero point nine percent a year.",
-     "hero": "ch2 B: 0.9% of $421,900 a year, the ATTOM source",
-     "typed": "0.9% OF VALUE · ATTOM · 2025 ANALYSIS"
+     "hero": "ch2 B: the home as a little quilt of 100 patches (ONE PATCH = 1%); 0.9% lands on 'zero' and 0.9 of the last patch turns marigold on 'nine' (ATTOM · AVERAGE RATE lit on 'ATTOM'); $3,797 A YEAR on 'year' and the year's 12 month-patches sew in",
+     "typed": "THE HOME · $421,900 · 100 PATCHES · 0.9% · OF THE VALUE, YEARLY · ATTOM · AVERAGE RATE · ONE PATCH = 1% · $3,797 · A YEAR · ATTOM · 2025 PROPERTY TAX ANALYSIS · APR 9, 2026 · AVERAGE EFFECTIVE RATE, U.S. SINGLE-FAMILY HOMES"
     },
     {
      "id": 26,
      "text": "Here, that's about $316 a month.",
      "spoken": "Here, that's about three hundred sixteen dollars a month.",
-     "hero": "ch2 B: +$316 strip sewn onto the bill",
-     "typed": "+$316 · MONTHLY"
+     "hero": "ch2 B: ÷ 12 = $316 A MONTH lands on 'three'; one month-patch flies onto the bill's TAX slot (+$316)",
+     "typed": "÷ 12 = · $316 · A MONTH · +$316"
     },
     {
      "id": 27,
      "text": "Home insurance: NerdWallet's typical US premium in early 2026 was $2,564 a year.",
      "spoken": "Home insurance: NerdWallet's typical US premium in early twenty twenty-six was two thousand five hundred sixty-four dollars a year.",
-     "hero": "ch2 C: P04 (snowy houses) + $2,564 A YEAR (NerdWallet)",
-     "typed": "$2,564 YEARLY · NERDWALLET · EARLY 2026"
+     "hero": "ch2 C: P04 left; HOME INSURANCE: $2,564 A YEAR lands on 'two thousand'; NERDWALLET · TYPICAL U.S. PREMIUM / EARLY 2026 light on 'NerdWallet's'; the year's 12 month-patches sew in on 'year'",
+     "typed": "PHOTO: HOMES IN SNOW (ILLUSTRATIVE) · HOME INSURANCE · $2,564 · A YEAR · NERDWALLET · TYPICAL U.S. PREMIUM · EARLY 2026 · NERDWALLET · HOME INSURANCE PRICING REPORT · EARLY 2026 · REPORT OF OCT 2, 2026"
     },
     {
      "id": 28,
      "text": "About $214 a month, and far more in some states.",
      "spoken": "About two hundred fourteen a month, and far more in some states.",
-     "hero": "ch2 C: +$214 strip sewn on",
-     "typed": "+$214"
+     "hero": "ch2 C: ÷ 12 = $214 A MONTH on 'two hundred'; VARIES WIDELY BY STATE on 'states'; a month-patch flies onto the INSURANCE slot (+$214)",
+     "typed": "÷ 12 = · $214 · A MONTH · VARIES WIDELY BY STATE · +$214"
     },
     {
      "id": 29,
      "text": "And repairs. A common rule of thumb: about 1% of the home's value every year.",
      "spoken": "And repairs. A common rule of thumb: about one percent of the home's value every year.",
-     "hero": "ch2 D: 1% A YEAR · A RULE OF THUMB",
-     "typed": "REPAIRS · 1% OF VALUE, YEARLY"
+     "hero": "ch2 D: the buyer's house block gets a marigold repair patch sewn on (on 'repairs'); 1% lands on 'one' (OF THE VALUE, YEARLY · ASSUMPTION); $4,219 A YEAR on 'every year' and its 12 month-patches sew in",
+     "typed": "REPAIRS · 1% · OF THE VALUE, YEARLY · ASSUMPTION · $4,219 · A YEAR · REPAIRS AND UPKEEP: 1% OF VALUE YEARLY · THIS FILM'S ASSUMPTION, NOT A SOURCED FIGURE"
     },
     {
      "id": 30,
      "text": "About $350 a month. A rough guide, not data: older homes can need more.",
      "spoken": "About three hundred fifty a month. A rough guide, not data: older homes can need more.",
-     "hero": "ch2 D: +$352 strip sewn on",
-     "typed": "+$352"
+     "hero": "ch2 D: ÷ 12 = $352 A MONTH on 'three'; a month-patch flies onto the REPAIRS slot (+$352); AN ESTIMATE, NOT DATA on 'rough'; OLDER HOMES: OFTEN MORE on 'older'",
+     "typed": "÷ 12 = · $352 · A MONTH · +$352 · AN ESTIMATE, NOT DATA · OLDER HOMES: OFTEN MORE"
     },
     {
      "id": 31,
      "text": "Add it up: about $3,190 a month to own.",
      "spoken": "Add it up: about three thousand one hundred ninety dollars a month to own.",
-     "hero": "ch2 E: the whole strip-pieced bill $3,191 (four strips)",
-     "typed": "$3,191 · A MONTH · OWNING"
+     "hero": "ch2 E: THE WHOLE BILL · AND THE RENT · ONE SCALE: the four loose pieces slide into one strip (OWNING) and $3,191 A MONTH lands on 'three thousand'",
+     "typed": "THE WHOLE BILL · AND THE RENT · ONE SCALE · OWNING · MORTGAGE $2,309 · $316 · $214 · $352 · $3,191 · A MONTH · OWNING = MORTGAGE + TAX + INSURANCE + REPAIRS, YEAR ONE · RENT: ZILLOW · OCTOBER 2026"
     },
     {
      "id": 32,
      "text": "Renting the same kind of home: $2,243.",
      "spoken": "Renting the same kind of home: two thousand two hundred forty-three.",
-     "hero": "ch2 E: the renter's one indigo strip $2,243 beside it, one scale",
-     "typed": "$2,243 · RENTING"
+     "hero": "ch2 E: the renter's single indigo strip sews in on 'Renting' (the same scale) and $2,243 A MONTH lands on 'two thousand'",
+     "typed": "RENTING · RENT · $2,243 · A MONTH"
     },
     {
      "id": 33,
      "text": "About $950 more to own, every month.",
      "spoken": "About nine hundred fifty dollars more to own, every month.",
-     "hero": "ch2 F: the difference +$948 marked in marigold",
+     "hero": "ch2 E: on 'nine' a marigold line at the rent's end, the overhang picked out in marigold, +$948 A MONTH",
      "typed": "+$948 · A MONTH"
     },
     {
      "id": 34,
      "text": "Over a year, that's more than $11,000.",
      "spoken": "Over a year, that's more than eleven thousand dollars.",
-     "hero": "ch2 F: × 12 = $11,376 A YEAR",
-     "typed": "× 12 · $11,376 A YEAR"
+     "hero": "ch2 F: THE GAP, FOR A YEAR: 12 marigold month-patches of $948 sew in on 'Over'; 12 × $948 = $11,376 A YEAR lands on 'eleven'",
+     "typed": "THE GAP, FOR A YEAR · $948 (× 12 PATCHES) · 12 × $948 · = $11,376 · A YEAR · YEAR ONE · $3,191 − $2,243 = $948 A MONTH · THIS FILM'S MODEL"
     },
     {
      "id": 35,
      "text": "But that's unfair to the buyer. Part of that payment isn't a cost at all.",
      "spoken": "But that's unfair to the buyer. Part of that payment isn't a cost at all.",
-     "hero": "ch2 F: the mortgage strip's principal sliver glints, arrow out",
-     "typed": "?",
+     "hero": "ch2 F: the buyer's house lights on 'buyer'; ONE PAYMENT · $2,309 as a terracotta strip; on 'Part' its principal sliver brightens, glints and is outlined in marigold; a big ? on 'cost'; the thread's arrow out LEFT on 'all'",
+     "typed": "ONE PAYMENT · $2,309 · ?",
      "gap_after": 2.4
     }
    ]
@@ -270,127 +270,127 @@
      "id": 36,
      "text": "Each payment is split in two: interest for the bank, and principal, which pays down the loan.",
      "spoken": "Each payment is split in two: interest for the bank, and principal, which pays down the loan.",
-     "hero": "ch3 A: one month's payment as a patch split by a seam: INTEREST | PRINCIPAL",
-     "typed": "INTEREST · PRINCIPAL"
+     "hero": "ch3 A: PAYMENT 1 OF 360 · $2,309.35 as one big terracotta patch; a seam sewn on 'split'; the left part turns grey on 'interest' (INTEREST $2,047.62 · TO THE BANK · GONE); the principal sliver lights on 'principal' (PRINCIPAL $261.73 · KEPT)",
+     "typed": "PAYMENT 1 OF 360 · $2,309.35 · INTEREST · $2,047.62 · TO THE BANK · GONE · PRINCIPAL · $261.73 · KEPT · INTEREST = 7.28% ÷ 12 × WHAT IS STILL OWED"
     },
     {
      "id": 37,
      "text": "In year one, the buyer pays the bank about $27,700.",
      "spoken": "In year one, the buyer pays the bank about twenty-seven thousand seven hundred dollars.",
-     "hero": "ch3 B: YEAR ONE as 12 month-patches, $27,712",
-     "typed": "YEAR ONE · 12 PAYMENTS · $27,712"
+     "hero": "ch3 A (right): YEAR ONE · 12 PAYMENTS as 12 stacked strips that sew in on 'year one'; PAID $27,712 lands on 'twenty-seven'",
+     "typed": "YEAR ONE · 12 PAYMENTS · PAID · $27,712 · THE SAME LOAN: $337,520 AT 7.28%, 30-YEAR FIXED · $2,309 A MONTH · YEAR-ONE FIGURES EACH ROUNDED"
     },
     {
      "id": 38,
      "text": "About $24,500 of it is interest.",
      "spoken": "About twenty-four and a half thousand of it is interest.",
-     "hero": "ch3 B: each patch's interest part greys out (GONE): $24,465",
-     "typed": "INTEREST · $24,465"
+     "hero": "ch3 A: the strips' interest parts turn grey on 'twenty-four'; INTEREST · ≈ 88% and $24,465 land",
+     "typed": "INTEREST · ≈ 88% · $24,465 · GREY = INTEREST · TERRACOTTA = PRINCIPAL"
     },
     {
      "id": 39,
      "text": "Only about $3,200 pays down the loan.",
      "spoken": "Only about three thousand two hundred pays down the loan.",
-     "hero": "ch3 B: the terracotta slivers: PRINCIPAL $3,248 (≈ 12%)",
-     "typed": "PRINCIPAL · $3,248 · ≈ 12%"
+     "hero": "ch3 A: the principal slivers light on 'three thousand'; PRINCIPAL · ≈ 12% and $3,248 land",
+     "typed": "PRINCIPAL · ≈ 12% · $3,248"
     },
     {
      "id": 40,
      "text": "That split flips slowly: principal only overtakes interest in year 21.",
      "spoken": "That split flips slowly: principal only overtakes interest in year twenty-one.",
-     "hero": "ch3 B: a strip of 30 year-patches, the split moving; YEAR 21 marked",
-     "typed": "YEAR 21"
+     "hero": "ch3 B: 30 tall year-patches, each split grey (interest) over terracotta (principal) by that year's sums, fill year by year from 'slowly'; on 'twenty-one' year 21 is framed in marigold, YEAR 21 lands and the half line is re-sewn in marigold (MORE PRINCIPAL THAN INTEREST)",
+     "typed": "30 YEARS · ONE PATCH = A YEAR OF PAYMENTS · INTEREST · GONE · PRINCIPAL · KEPT · YEAR 1 · YEAR 30 · HALF · YEAR 21 · MORE PRINCIPAL THAN INTEREST · EACH PATCH: ONE YEAR'S 12 PAYMENTS, SPLIT BY THEIR SUMS"
     },
     {
      "id": 41,
      "text": "The principal part is savings. It still belongs to the buyer.",
      "spoken": "The principal part is savings. It still belongs to the buyer.",
-     "hero": "ch3 C: 3.2 buttons sewn into the buyer's house (EQUITY · KEPT)",
-     "typed": "EQUITY · KEPT"
+     "hero": "ch3 B: a glint runs over every terracotta part on 'savings' and 3.2 terracotta buttons are sewn under the buyer's house; EQUITY · KEPT on 'belongs'",
+     "typed": "EQUITY · KEPT · YEAR ONE: $3,248 = 3.2 BUTTONS"
     },
     {
      "id": 42,
      "text": "So the fair comparison is the money that's gone for good.",
      "spoken": "So the fair comparison is the money that's gone for good.",
-     "hero": "ch3 C: the gone pile (missing buttons)",
-     "typed": "GONE"
+     "hero": "ch3 C: year one in buttons: KEPT (3.2 terracotta, principal $3,248) dims on 'fair' (KEPT · NOT COUNTED); four rows of chalk rings fill with horn buttons on 'gone' (GONE)",
+     "typed": "YEAR ONE · ONE BUTTON = $1,000 · PRINCIPAL · $3,248 · KEPT · NOT COUNTED · GONE"
     },
     {
      "id": 43,
      "text": "Interest, tax, insurance and repairs. These are often called unrecoverable costs.",
      "spoken": "Interest, tax, insurance and repairs. These are often called unrecoverable costs.",
-     "hero": "ch3 C: four strips with their year-one totals, UNRECOVERABLE",
-     "typed": "UNRECOVERABLE"
+     "hero": "ch3 C: the rows go missing one by one on 'Interest' ($24,465), 'tax' ($3,797), 'insurance' ($2,564), 'repairs' ($4,219); = $35,045 A YEAR; UNRECOVERABLE on 'unrecoverable'",
+     "typed": "INTEREST · $24,465 · PROPERTY TAX · $3,797 · INSURANCE · $2,564 · REPAIRS · $4,219 · = $35,045 · A YEAR · UNRECOVERABLE · YEAR ONE · TAX 0.9% (ATTOM) · INSURANCE (NERDWALLET) · REPAIRS 1% (ASSUMPTION) · A MISSING BUTTON = $1,000 GONE"
     },
     {
      "id": 44,
      "text": "Plus one that's easy to miss: that $97,000 of cash.",
      "spoken": "Plus one that's easy to miss: that ninety-seven thousand dollars of cash.",
-     "hero": "ch3 D: the 97 buttons from day one (1F's callback)",
-     "typed": "$97,037"
+     "hero": "ch3 D: THE HIDDEN COST: P08 left; day one's 97 buttons as chapter I left them (84.4 terracotta + 12.7 gone); DAY-ONE CASH $97,037 lands on 'ninety-seven'",
+     "typed": "THE HIDDEN COST · YEAR ONE · PHOTO: U.S. $100 BILLS (ILLUSTRATIVE) · DAY-ONE CASH · $97,037 · DAY ONE (CHAPTER I): $84,380 DOWN + $12,657 CLOSING = $97,037 · 6% A YEAR: THIS FILM'S ASSUMPTION FOR INVESTMENTS"
     },
     {
      "id": 45,
      "text": "Invested at an assumed 6%, it could have earned about $5,800 in year one.",
      "spoken": "Invested at an assumed six percent, it could have earned about five thousand eight hundred in year one.",
-     "hero": "ch3 D: × 6% = $5,822 LOST RETURN (5.8 missing buttons)",
-     "typed": "× 6% · ASSUMPTION · $5,822 · LOST RETURN"
+     "hero": "ch3 D: × 6% A YEAR · ASSUMPTION on 'six' (5.8 chalk rings appear after the 97); = $5,822 on 'five thousand': the 5.8 buttons flash marigold, then are lost (marigold empty rings): LOST RETURN · YEAR ONE",
+     "typed": "× 6% A YEAR · ASSUMPTION · = $5,822 · LOST RETURN · YEAR ONE · 5.8 BUTTONS, NEVER SEWN"
     },
     {
      "id": 46,
      "text": "Add it all up: about $3,400 a month, gone.",
      "spoken": "Add it all up: about three thousand four hundred dollars a month, gone.",
-     "hero": "ch3 E: the gone bar $3,406 a month",
-     "typed": "$3,406 · A MONTH"
+     "hero": "ch3 E: GONE EACH MONTH on one scale: the buyer's five grey pieces sew on (INTEREST $2,039, $316, $214, $352, $485); $3,406 A MONTH on 'three thousand'; GONE FOR GOOD on 'gone'",
+     "typed": "GONE EACH MONTH · YEAR ONE · ONE SCALE · THE BUYER · GONE FOR GOOD · INTEREST $2,039 · $316 · $214 · $352 · $485 · $3,406 · A MONTH · GONE = INTEREST + TAX + INSURANCE + REPAIRS + LOST RETURN, YEAR ONE ÷ 12 · RENT: ZILLOW · OCTOBER 2026 · +3% YEARLY: ASSUMED"
     },
     {
      "id": 47,
      "text": "The renter's rent is gone too: $2,243.",
      "spoken": "The renter's rent is gone too: two thousand two hundred forty-three.",
-     "hero": "ch3 E: the rent bar $2,243 beside it",
-     "typed": "$2,243 · RENT"
+     "hero": "ch3 E: the renter's indigo strip sews on on 'rent is' (RENT · GONE TOO); $2,243 A MONTH on 'two thousand'",
+     "typed": "THE RENTER · RENT · GONE TOO · $2,243 · A MONTH"
     },
     {
      "id": 48,
      "text": "Now the buyer's big advantage: the house can grow in value.",
      "spoken": "Now the buyer's big advantage: the house can grow in value.",
-     "hero": "ch3 F: the house's value strip grows",
-     "typed": "HOME VALUE"
+     "hero": "ch3 E: a third row: THE HOME'S VALUE lights on 'house' and the buyer's third house block lights on 'grow'",
+     "typed": "THE HOME'S VALUE"
     },
     {
      "id": 49,
      "text": "At an assumed 3% a year, about $12,700 in year one.",
      "spoken": "At an assumed three percent a year, about twelve thousand seven hundred in year one.",
-     "hero": "ch3 F: +3% = $12,657 (ASSUMPTION), ≈ $1,055 A MONTH",
-     "typed": "+3% · ASSUMPTION · $12,657 · $1,055 A MONTH"
+     "hero": "ch3 E: +3% YEARLY · ASSUMPTION on 'three percent'; $12,657 A YEAR ÷ 12 = on 'twelve'; a terracotta piece ≈ $1,055 A MONTH sews in under the gone bar's end (a marigold guide line)",
+     "typed": "+3% YEARLY · ASSUMPTION · $12,657 · A YEAR ÷ 12 = · ≈ $1,055 A MONTH"
     },
     {
      "id": 50,
      "text": "But prices don't always rise. Over the past year, the national median rose just 0.4%.",
      "spoken": "But prices don't always rise. Over the past year, the national median rose just zero point four percent.",
-     "hero": "ch3 F: ACTUAL: +0.4% (NAR, all homes, OCT 2025 – OCT 2026)",
-     "typed": "+0.4% · NAR · OCT 2025 – OCT 2026"
+     "hero": "ch3 F: HOME PRICES, ONE YEAR: ASSUMED +3% A YEAR (a long strip) vs ACTUAL · OCT 2025 – OCT 2026 +0.4% (a short marigold strip) on 'zero' (NAR · MEDIAN PRICE, ALL HOME TYPES)",
+     "typed": "HOME PRICES, ONE YEAR · ASSUMED · +3% A YEAR · ACTUAL · OCT 2025 – OCT 2026 · +0.4% · NAR · MEDIAN PRICE, ALL HOME TYPES · +0.4%: NAR, MEDIAN PRICE, ALL HOME TYPES, OCT 2025 – OCT 2026 · +3% A YEAR: THIS FILM'S ASSUMPTION · AN EXAMPLE, NOT A FORECAST"
     },
     {
      "id": 51,
      "text": "Take that growth off, and owning costs about $2,350 a month.",
      "spoken": "Take that growth off, and owning costs about two thousand three hundred fifty a month.",
-     "hero": "ch3 F: $3,406 − $1,055 = $2,351",
-     "typed": "$3,406 − $1,055 = $2,351"
+     "hero": "ch3 F: $3,406 on 'Take', − $1,055 on 'off', = $2,351 on 'two thousand'; the OWNING · NET OF GROWTH strip sews in",
+     "typed": "$3,406 · − $1,055 · = $2,351 · OWNING · NET OF GROWTH · $2,351"
     },
     {
      "id": 52,
      "text": "Against $2,243 for renting. Close.",
      "spoken": "Against two thousand two hundred forty-three for renting. Close.",
-     "hero": "ch3 F: two near-equal bars",
-     "typed": "$2,351 · $2,243"
+     "hero": "ch3 F: the RENTING $2,243 strip on the same scale on 'two thousand'; a marigold loop round the two ends and CLOSE on 'Close' ($108 A MONTH APART)",
+     "typed": "RENTING · $2,243 · CLOSE · $108 A MONTH APART"
     },
     {
      "id": 53,
      "text": "So why could break-even take twenty years? Two big fees: one to get in, one to get out.",
      "spoken": "So why could break-even take twenty years? Two big fees: one to get in, one to get out.",
-     "hero": "ch3 F: two doors IN / OUT with ?, arrow out",
-     "typed": "IN · OUT",
+     "hero": "ch3 F (right): two pale doors; WHY ≈ 20 YEARS? on 'twenty'; ? on both doors on 'fees' (TO BUY · TO SELL); IN opens on 'get in', OUT on 'get out'; the thread's arrow out RIGHT",
+     "typed": "WHY ≈ 20 YEARS? · IN · OUT · ? · TO BUY · TO SELL",
      "gap_after": 2.4
     }
    ]
