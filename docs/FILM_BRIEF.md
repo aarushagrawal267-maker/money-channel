@@ -155,6 +155,17 @@ outstanding. One film = one folder `films/<id>/`. Repo root: `/home/user/money-c
   (default 1.6 s) picks the frame; Shorts also `thumb_cut` (default 0.67, share of the height kept). Choose a moment
   where the hook question and the payoff number are both sharp (no motion blur), then LOOK at the png.
 
+## Saving work across machines (lesson of 24 Dec 2026)
+- The session's machine can be replaced at any time; only what is pushed to git survives. On 22-24 Dec a new
+  machine lost L025's frozen voice and fonts (both were git-ignored then), so the voice had to be re-recorded.
+- `.gitignore` now keeps each film's `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
+  `audio/words.json`, `audio/voice_check.json` and its `fonts/`. Commit them as soon as the voice is frozen (and
+  fonts as soon as they are chosen), so a later stage can resume without re-voicing. `out/` stays ignored: renders
+  are rebuilt from code + audio.
+- Fonts: `cond`/`hand` come back with `get_fonts.py --project <film> --force`; record any other font's source and
+  licence in `fonts/LICENSES.txt`.
+- Chatterbox needs `/home/user/tts-venv` and the models: `./setup.sh` rebuilds them (about 5 minutes).
+
 ## Report back (<= 300 words)
 Title, length, look, items used, photos (file + licence), every fact with its source, anything uncertain or left
 out, what you checked in the stills, the path of the final file, and any engine quirk the next writer should know.

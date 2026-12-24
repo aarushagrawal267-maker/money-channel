@@ -14,9 +14,15 @@ client_secret*.json
 *.token
 .env
 review/
-films/*/audio/
+films/*/audio/*
+# keep what a film needs to resume on a new machine without re-voicing (Chatterbox is not deterministic)
+!films/*/audio/takes
+!films/*/audio/takes/*.wav
+!films/*/audio/narration.m4a
+!films/*/audio/timing.json
+!films/*/audio/words.json
+!films/*/audio/voice_check.json
 films/*/out/
 films/*/assets/prep/
 films/*/assets/data/
-films/*/fonts/
 previews/
