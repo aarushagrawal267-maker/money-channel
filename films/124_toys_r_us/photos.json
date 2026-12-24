@@ -1,0 +1,30 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Toys R Us store front with its sign, Waterbury CT, June 2014 (Flickr: 'Toys R Us Store 6/2014 Waterbury CT')",
+   "kind": "photo",
+   "file": "P01_toys_r_us_store_front.jpg",
+   "asset": "toys_r_us_store_front",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/14163478118",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A Toys R Us store with a GOING OUT OF BUSINESS banner (Flickr: 'toys r us store')",
+   "kind": "photo",
+   "file": "P02_toys_r_us_going_out_of_business.jpg",
+   "asset": "toys_r_us_going_out_of_business",
+   "credit": "watts_photos",
+   "license": "Public Domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://www.flickr.com/photos/126288307@N05/39404150800",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

@@ -1,0 +1,20 @@
+# Why Did Toys R Us Go Bankrupt? Debt From a Buyout: beat table
+
+12 lines, 0:41.5 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 3.4s | Toys "R" Us made $460 million in operating profit. | frame 0, THE STOCKROOM AFTER CLOSING: bay A of blue-and-orange pallet racking under a hanging aisle sign WHAT REALLY KILLED TOYS "R" US?; its top shelf holds 46 kraft toy cartons (sign OPERATING PROFIT · FISCAL 2016 · $460M), the shelf below 45.7 cartons strapped in red for the lenders (sign INTEREST · $457M); tag 1 CARTON = $10M | WHAT REALLY KILLED · TOYS "R" US? · OPERATING PROFIT · FISCAL 2016 · $460M · INTEREST · $457M · 1 CARTON = $10M |
+| 2 | 0:04.0 | 2.2s | Interest ate $457 million of it. | push in on the two shelves: a glint runs along the red straps of the interest row on 'four hundred'; the rows are the same length but for a sliver of one carton | INTEREST · TO LENDERS · $457M |
+| 3 | 0:06.6 | 4.9s | In 2005, Bain Capital, KKR and Vornado bought it for $6.6 billion. | whip right to the bare block wall between the bays: the store-front photo taped up (JeepersMedia), a manila SOLD tag on a string under it: JULY 2005, the buyers' names stamped as each is spoken, the marker price $6.6B on 'six point six' | SOLD · JULY 2005 · BAIN CAPITAL · KKR · VORNADO · $6.6B |
+| 4 | 0:11.8 | 3.7s | A leveraged buyout: much was borrowed, put on the company itself. | right to bay B, the company's own racking (header TOYS "R" US): a chain hoist lowers row after row of charcoal DEBT crates onto its shelves, the orange beams bow under them; tag LEVERAGED BUYOUT | TOYS "R" US · LEVERAGED BUYOUT · DEBT · 1 CRATE = $100M |
+| 5 | 0:15.8 | 2.8s | Debt jumped from $2.3 billion to nearly $6 billion. | bay B: a bracket clamps the 23 crates that were there before (JAN 2005 · $2.3B on 'two point three'), then all 59 (JAN 2006 · $5.9B on 'nearly six') | JAN 2005 · $2.3B · JAN 2006 · $5.9B |
+| 6 | 0:18.9 | 3.3s | Yearly interest tripled, to $394 million. | right to bay C: FISCAL 2004 interest, 13 red-strapped cartons ($130M); on 'tripled' the shelf below fills to 39.4 cartons, $394M on 'three hundred', tag ×3 | FISCAL 2004 · $130M · FISCAL 2005 · $394M · ×3 |
+| 7 | 0:22.5 | 2.7s | By 2016, it still owed $4.8 billion. | back to bay B: the hoist lifts the top row of crates away, 48 remain: JAN 2017 · STILL OWED · $4.8B on 'four point eight' | JAN 2017 · STILL OWED · $4.8B |
+| 8 | 0:25.5 | 2.5s | 12 years after the buyout, it filed for Chapter 11. | a red rack-inspection tag swings onto bay B's upright: CHAPTER 11 · SEPT 2017 · 12 YEARS ON; the loaded beams give with a jolt, the lamp over the bay flickers | CHAPTER 11 · SEPT 2017 · 12 YEARS ON |
+| 9 | 0:28.2 | 2.8s | It moved to close all 735 U.S. stores. | up bay C to its top shelf: 735 small store parcels, one per U.S. store, take a wave of red CLOSED stamps on 'seven hundred'; above them the photo of a closing store (watts_photos); sign 735 U.S. STORES · TO CLOSE · MARCH 2018 | 735 · U.S. STORES · TO CLOSE · MARCH 2018 |
+| 10 | 0:31.3 | 3.2s | Big-box and online rivals hurt too; debt was a big part. | pull back to the tops of bays B and C: two plain signs swing in, BIG-BOX RIVALS and ONLINE RIVALS; on 'debt' the DEBT header over bay B lights | BIG-BOX RIVALS · ONLINE RIVALS · DEBT |
+| 11 | 0:34.9 | 2.7s | Before you borrow, ask: could you still pay in a bad year? | left to the lesson sign hanging over the wall between the bays: GOOD YEAR / DEBT FEELS EASY, then BAD YEAR / CAN YOU STILL PAY? lights on 'bad year' | GOOD YEAR · DEBT FEELS EASY · BAD YEAR · CAN YOU STILL PAY? |
+| 12 | 0:37.8 | 2.2s | Debt never takes a year off. Just ask... | pull back over the whole stockroom (every bay, the crates, the closed parcels), then back onto the frame-0 picture of bay A (the loop) | WHAT REALLY KILLED · TOYS "R" US? |

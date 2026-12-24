@@ -187,3 +187,6 @@
   gold and Jake's tin, pipe height = balance to one scale, dull lower part = money put in; quiet synthesised organ
   bed) uploaded https://youtu.be/PCyhX4-uwD4, airs Fri 1 Jan 06:30 IST. Next: 124 Toys R Us (old 066, Fri 18:30),
   then quick commerce (old 058, Fri 22:30).
+- 124 Toys R Us (old 066; look "the toy store stockroom at night", blue-and-orange pallet racking, kraft cartons =
+  $10M, charcoal DEBT crates = $100M bow the beams, 735 parcels stamped CLOSED; synthesised music box) uploaded
+  https://youtu.be/DUgb7qauNDY, airs Fri 1 Jan 18:30 IST. Next: 125 quick commerce (old 058, Fri 22:30).

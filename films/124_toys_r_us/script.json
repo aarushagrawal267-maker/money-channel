@@ -1,0 +1,170 @@
+{
+ "title": "Why Did Toys R Us Go Bankrupt? Debt From a Buyout",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Toys \"R\" Us made $460 million in operating profit.",
+     "spoken": "Toys R Us made four hundred sixty million in operating profit.",
+     "hero": "frame 0, THE STOCKROOM AFTER CLOSING: bay A of blue-and-orange pallet racking under a hanging aisle sign WHAT REALLY KILLED TOYS \"R\" US?; its top shelf holds 46 kraft toy cartons (sign OPERATING PROFIT · FISCAL 2016 · $460M), the shelf below 45.7 cartons strapped in red for the lenders (sign INTEREST · $457M); tag 1 CARTON = $10M",
+     "typed": "WHAT REALLY KILLED · TOYS \"R\" US? · OPERATING PROFIT · FISCAL 2016 · $460M · INTEREST · $457M · 1 CARTON = $10M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_ate",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Interest ate $457 million of it.",
+     "spoken": "Interest ate four hundred fifty-seven million of it.",
+     "hero": "push in on the two shelves: a glint runs along the red straps of the interest row on 'four hundred'; the rows are the same length but for a sliver of one carton",
+     "typed": "INTEREST · TO LENDERS · $457M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_buyout",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In 2005, Bain Capital, KKR and Vornado bought it for $6.6 billion.",
+     "spoken": "In twenty oh five, Bain Capital, KKR and Vornado bought it for six point six billion.",
+     "hero": "whip right to the bare block wall between the bays: the store-front photo taped up (JeepersMedia), a manila SOLD tag on a string under it: JULY 2005, the buyers' names stamped as each is spoken, the marker price $6.6B on 'six point six'",
+     "typed": "SOLD · JULY 2005 · BAIN CAPITAL · KKR · VORNADO · $6.6B",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_lbo",
+   "lines": [
+    {
+     "id": 4,
+     "text": "A leveraged buyout: much was borrowed, put on the company itself.",
+     "spoken": "A leveraged buyout: much was borrowed, put on the company itself.",
+     "hero": "right to bay B, the company's own racking (header TOYS \"R\" US): a chain hoist lowers row after row of charcoal DEBT crates onto its shelves, the orange beams bow under them; tag LEVERAGED BUYOUT",
+     "typed": "TOYS \"R\" US · LEVERAGED BUYOUT · DEBT · 1 CRATE = $100M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_debt",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Debt jumped from $2.3 billion to nearly $6 billion.",
+     "spoken": "Debt jumped from two point three to nearly six billion.",
+     "hero": "bay B: a bracket clamps the 23 crates that were there before (JAN 2005 · $2.3B on 'two point three'), then all 59 (JAN 2006 · $5.9B on 'nearly six')",
+     "typed": "JAN 2005 · $2.3B · JAN 2006 · $5.9B",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_interest",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Yearly interest tripled, to $394 million.",
+     "spoken": "Yearly interest tripled, to three hundred ninety-four million.",
+     "hero": "right to bay C: FISCAL 2004 interest, 13 red-strapped cartons ($130M); on 'tripled' the shelf below fills to 39.4 cartons, $394M on 'three hundred', tag ×3",
+     "typed": "FISCAL 2004 · $130M · FISCAL 2005 · $394M · ×3",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_owed",
+   "lines": [
+    {
+     "id": 7,
+     "text": "By 2016, it still owed $4.8 billion.",
+     "spoken": "By twenty sixteen, it still owed four point eight billion.",
+     "hero": "back to bay B: the hoist lifts the top row of crates away, 48 remain: JAN 2017 · STILL OWED · $4.8B on 'four point eight'",
+     "typed": "JAN 2017 · STILL OWED · $4.8B",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_ch11",
+   "lines": [
+    {
+     "id": 8,
+     "text": "12 years after the buyout, it filed for Chapter 11.",
+     "spoken": "Twelve years after the buyout, it filed for Chapter Eleven.",
+     "hero": "a red rack-inspection tag swings onto bay B's upright: CHAPTER 11 · SEPT 2017 · 12 YEARS ON; the loaded beams give with a jolt, the lamp over the bay flickers",
+     "typed": "CHAPTER 11 · SEPT 2017 · 12 YEARS ON",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_stores",
+   "lines": [
+    {
+     "id": 9,
+     "text": "It moved to close all 735 U.S. stores.",
+     "spoken": "It moved to close all seven hundred thirty-five U.S. stores.",
+     "hero": "up bay C to its top shelf: 735 small store parcels, one per U.S. store, take a wave of red CLOSED stamps on 'seven hundred'; above them the photo of a closing store (watts_photos); sign 735 U.S. STORES · TO CLOSE · MARCH 2018",
+     "typed": "735 · U.S. STORES · TO CLOSE · MARCH 2018",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_fair",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Big-box and online rivals hurt too; debt was a big part.",
+     "spoken": "Big-box and online rivals hurt too; debt was a big part.",
+     "hero": "pull back to the tops of bays B and C: two plain signs swing in, BIG-BOX RIVALS and ONLINE RIVALS; on 'debt' the DEBT header over bay B lights",
+     "typed": "BIG-BOX RIVALS · ONLINE RIVALS · DEBT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Before you borrow, ask: could you still pay in a bad year?",
+     "spoken": "Before you borrow, ask: could you still pay in a bad year?",
+     "hero": "left to the lesson sign hanging over the wall between the bays: GOOD YEAR / DEBT FEELS EASY, then BAD YEAR / CAN YOU STILL PAY? lights on 'bad year'",
+     "typed": "GOOD YEAR · DEBT FEELS EASY · BAD YEAR · CAN YOU STILL PAY?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Debt never takes a year off. Just ask...",
+     "spoken": "Debt never takes a year off. Just ask...",
+     "hero": "pull back over the whole stockroom (every bay, the crates, the closed parcels), then back onto the frame-0 picture of bay A (the loop)",
+     "typed": "WHAT REALLY KILLED · TOYS \"R\" US?"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 066_toys_r_us (owner order 15 Dec 2026: no new research). Every figure, date and source comes from pipeline/specs/066_toys_r_us.py; its constants, source comments and asserts are copied unchanged into facts.py.",
+  "Form 10-K for fiscal 2016 (SEC EDGAR, CIK 1005414, filed Apr 12, 2017): 'On July 21, 2005, we were acquired through a $6.6 billion merger (the \"Merger\") by an investment group led by ... Bain Capital ..., Kohlberg Kravis Roberts & Co. ... and Vornado Realty Trust'. Fiscal 2016 (year ended Jan 28, 2017): operating earnings $460M; interest expense $457M; net loss $29M; net sales $11,540M; 'As of January 28, 2017, our total indebtedness was $4.8 billion'.",
+  "Form 10-K for fiscal 2005 (filed Apr 28, 2006): long-term debt $5,540M + current portion $407M at Jan 28, 2006 (= $5,947M, 'nearly six billion', shown $5.9B), vs $1,860M + $452M at Jan 29, 2005 (= $2,312M, shown $2.3B); interest expense $394M in fiscal 2005 vs $130M in fiscal 2004 (x3.03, 'tripled'), 'primarily due to the substantial increased borrowings as a result of the' Merger.",
+  "Form 8-K (Sept 19, 2017): Chapter 11 petitions filed Sept 18, 2017 (E.D. Virginia); 2017 - 2005 = 12 ('twelve years after the buyout'). Form 8-K exhibit 99.3 (press release, Mar 15, 2018): motion to wind down the U.S. business and liquidate inventory 'in all 735 of the Company's U.S. stores' ('it moved to close all 735 U.S. stores').",
+  "Line 1-2 are fiscal 2016: $460M operating profit (10-K 'operating earnings'), $457M interest = 99.3% of it (old assert > 0.99, 'ate ... of it'). The net loss ($29M) is in the description, not spoken.",
+  "Fairness (old spec description): 'Reporting at the time also pointed to competition from big-box and online sellers.' Line 10 says rivals hurt too and debt was a big part, not the only cause. The buyers are named as buyers only; nothing about their intent.",
+  "To scale on screen: one toy carton = $10 million of a year's money (46 cartons = $460M operating profit; 45.7 = $457M interest; 13 = $130M; 39.4 = $394M; part-cartons drawn as a smaller carton); one debt crate = $100 million of debt, rounded to the nearest crate (23 = $2.312B, 59 = $5.947B, 48 = $4.8B). The 735 parcels are one per U.S. store.",
+  "Lesson (old spec): 'check that you could still pay your debts in a bad year'; loop line 'Debt never takes a year off. Just ask...' flows into line 1 'Toys R Us made ...' (old spec's own loop)."
+ ]
+}

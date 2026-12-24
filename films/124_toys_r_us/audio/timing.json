@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.46,
+  "lead_in": 0.3,
+  "tail_out": 1.4,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Toys \"R\" Us made $460 million in operating profit.",
+      "vo": "Toys R Us made four hundred sixty million in operating profit.",
+      "start": 0.3,
+      "end": 3.744,
+      "duration": 3.444
+    },
+    {
+      "id": 2,
+      "scene": "T02_ate",
+      "caption": "Interest ate $457 million of it.",
+      "vo": "Interest ate four hundred fifty-seven million of it.",
+      "start": 4.044,
+      "end": 6.293,
+      "duration": 2.249
+    },
+    {
+      "id": 3,
+      "scene": "T03_buyout",
+      "caption": "In 2005, Bain Capital, KKR and Vornado bought it for $6.6 billion.",
+      "vo": "In twenty oh five, Bain Capital, KKR and Vornado bought it for six point six billion.",
+      "start": 6.593,
+      "end": 11.496,
+      "duration": 4.902
+    },
+    {
+      "id": 4,
+      "scene": "T04_lbo",
+      "caption": "A leveraged buyout: much was borrowed, put on the company itself.",
+      "vo": "A leveraged buyout: much was borrowed, put on the company itself.",
+      "start": 11.796,
+      "end": 15.537,
+      "duration": 3.741
+    },
+    {
+      "id": 5,
+      "scene": "T05_debt",
+      "caption": "Debt jumped from $2.3 billion to nearly $6 billion.",
+      "vo": "Debt jumped from two point three to nearly six billion.",
+      "start": 15.837,
+      "end": 18.606,
+      "duration": 2.768
+    },
+    {
+      "id": 6,
+      "scene": "T06_interest",
+      "caption": "Yearly interest tripled, to $394 million.",
+      "vo": "Yearly interest tripled, to three hundred ninety-four million.",
+      "start": 18.906,
+      "end": 22.226,
+      "duration": 3.321
+    },
+    {
+      "id": 7,
+      "scene": "T07_owed",
+      "caption": "By 2016, it still owed $4.8 billion.",
+      "vo": "By twenty sixteen, it still owed four point eight billion.",
+      "start": 22.526,
+      "end": 25.182,
+      "duration": 2.656
+    },
+    {
+      "id": 8,
+      "scene": "T08_ch11",
+      "caption": "12 years after the buyout, it filed for Chapter 11.",
+      "vo": "Twelve years after the buyout, it filed for Chapter Eleven.",
+      "start": 25.482,
+      "end": 27.95,
+      "duration": 2.468
+    },
+    {
+      "id": 9,
+      "scene": "T09_stores",
+      "caption": "It moved to close all 735 U.S. stores.",
+      "vo": "It moved to close all seven hundred thirty-five U.S. stores.",
+      "start": 28.25,
+      "end": 31.045,
+      "duration": 2.795
+    },
+    {
+      "id": 10,
+      "scene": "T10_fair",
+      "caption": "Big-box and online rivals hurt too; debt was a big part.",
+      "vo": "Big-box and online rivals hurt too; debt was a big part.",
+      "start": 31.345,
+      "end": 34.57,
+      "duration": 3.225
+    },
+    {
+      "id": 11,
+      "scene": "T11_lesson",
+      "caption": "Before you borrow, ask: could you still pay in a bad year?",
+      "vo": "Before you borrow, ask: could you still pay in a bad year?",
+      "start": 34.87,
+      "end": 37.526,
+      "duration": 2.656
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "Debt never takes a year off. Just ask...",
+      "vo": "Debt never takes a year off. Just ask...",
+      "start": 37.826,
+      "end": 40.06,
+      "duration": 2.234
+    }
+  ]
+}

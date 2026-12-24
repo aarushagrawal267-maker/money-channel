@@ -1,0 +1,6 @@
+fig.ttf: Sofia Sans Condensed, weight 900 static instance (made with fontTools instancer from SofiaSansCondensed[wght].ttf), Lettersoup / Botio Nikoltchev & Ani Petrova, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasanscondensed/SofiaSansCondensed%5Bwght%5D.ttf
+note.ttf: Sofia Sans Condensed, weight 700 static instance (same source and licence)
+sten.ttf: Stardos Stencil Bold, Vernon Adams, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/stardosstencil/StardosStencil-Bold.ttf
+mark.ttf: Permanent Marker, Font Diner, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/permanentmarker/PermanentMarker-Regular.ttf
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf
