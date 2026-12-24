@@ -199,3 +199,9 @@
   repeats 122, L016 McDonald's repeats 112, L015 Nike repeats 104). Stage 1 started 24 Dec. Suggested order after:
   Wed 6 Jan L016 McDonald's, Fri 8 Jan L015 Nike, Mon 11 Jan L017 debt payoff. L007 UPI, L008 stock market, L011
   Buffett, L012 Nokia, L013 Dhirubhai were only ideas (no old spec, never made): they need new research.
+- L026 rent vs buy (old L009; look "the quilt under the lamp", one patchwork quilt on dark floorboards, cream muslin
+  stations, a marigold thread, renter indigo / buyer terracotta, one button = $1,000; felt-piano waltz score) built
+  in 4 stages 24 Dec, uploaded https://youtu.be/BvifoYcg0tc, airs Mon 4 Jan 23:30 IST (7:35, 12 chapters,
+  description 4,666 bytes). Still open: Sun 27 Dec 22:30 news Short (make Sat 26 Dec, id 126), Sat 2 / Sun 3 Jan
+  Shorts (6 slots; remaining old topics 051 insurance types, 073 online income ads, 063 Ray Kroc, 075 Costco hot
+  dog, 061 extended warranty; the 6th slot needs a new topic), next long Wed 6 Jan (L016 McDonald's).

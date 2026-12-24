@@ -2714,5 +2714,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L026_rent_vs_buy",
+    "video_id": "BvifoYcg0tc",
+    "url": "https://youtu.be/BvifoYcg0tc",
+    "title": "Rent vs Buy a Home: The Full Math Nobody Shows You",
+    "uploaded_at": "2026-12-24T22:53:30Z",
+    "publish_at": "2027-01-04T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
