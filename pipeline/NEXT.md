@@ -158,3 +158,10 @@
   10 ringed in marking paint) uploaded https://youtu.be/098Xk0zzoxc, airs Wed 30 Dec 22:30 IST. **Wednesday 30 Dec
   complete** (117, 118, 119 + long L024). Next: long `L025_credit_cards_business` (old L004) for Fri 1 Jan 23:30
   (4 stages, started 21 Dec); then Thu 31 Dec Shorts (06:30 / 18:30 / 22:30) and Fri 1 Jan Shorts.
+- 22-24 Dec: the account hit its weekly usage limit on 21 Dec (stage 4 of L025 stopped) and the session moved to a new
+  machine, losing everything not in git (models, tts-venv, renders, L025's voice and fonts). 24 Dec: setup.sh rebuilt
+  the tools; daily checks caught up (all 28 due films public, 22 scheduled ones processed, nothing missing); analytics
+  note docs/analytics/2026-12-24.md (watched share 53.6%, about double the pre-restart videos; Tata Nano Short 1,015
+  views; still 0 subscribers). L025's voice re-recorded with the same seeds: identical timings; audio and fonts now
+  committed (new .gitignore rule + FILM_BRIEF "Saving work across machines"). L025 stage 4 restarted 24 Dec.
+  Still to make: Sun 27 Dec 22:30 news Short (on Sat 26 Dec), Thu 31 Dec and Fri 1 Jan Shorts (3 each).
