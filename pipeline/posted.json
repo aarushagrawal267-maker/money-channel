@@ -2637,5 +2637,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L025_credit_cards_business",
+    "video_id": "i6i2ZuQvjB0",
+    "url": "https://youtu.be/i6i2ZuQvjB0",
+    "title": "How Credit Card Companies Really Make Money",
+    "uploaded_at": "2026-12-24T07:35:16Z",
+    "publish_at": "2027-01-01T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

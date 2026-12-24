@@ -165,3 +165,10 @@
   views; still 0 subscribers). L025's voice re-recorded with the same seeds: identical timings; audio and fonts now
   committed (new .gitignore rule + FILM_BRIEF "Saving work across machines"). L025 stage 4 restarted 24 Dec.
   Still to make: Sun 27 Dec 22:30 news Short (on Sat 26 Dec), Thu 31 Dec and Fri 1 Jan Shorts (3 each).
+- L025 credit cards business (old L004; look "the payment circuit", a green circuit board with chips for the five
+  parties, gold money beads on copper traces, one pad = $1B) uploaded https://youtu.be/i6i2ZuQvjB0, 7:02, airs Fri
+  1 Jan 23:30 IST. Built in 4 stages (stage 4 redone 24 Dec on the new machine with the re-recorded, identical voice).
+  Next: Thu 31 Dec Shorts: 06:30 `120_wework` (old 052, case_study; agent started 24 Dec), 18:30 IPL (old 057,
+  business, India), 22:30 avalanche vs snowball (old 070, financing_traps). Fri 1 Jan: 06:30 start early (old 018,
+  money_math, New Year), 18:30 Toys R Us (old 066, case_study), 22:30 quick commerce (old 058, business, India).
+  News Short for Sun 27 Dec 22:30 is made Sat 26 Dec. Next long for Mon 4 Jan 23:30.
