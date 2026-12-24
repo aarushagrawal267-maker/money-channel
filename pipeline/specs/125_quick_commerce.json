@@ -1,0 +1,131 @@
+{
+ "id": "125_quick_commerce",
+ "film": true,
+ "format": "short",
+ "title": "How Does 10-Minute Delivery Make Money? (India)",
+ "description": "How does 10-minute grocery delivery work in India, and does it make money? Apps like Blinkit and Swiggy Instamart run \"dark stores\", small warehouses close to customers, so a rider can bring a small basket in minutes. In July-September 2026, Instamart's average order was about ₹506 and its adjusted loss was ₹895 crore, roughly ₹69 per order, while Blinkit made an adjusted profit of 0.9% of order value.\n\nThe numbers (July-September 2026): Instamart had 1,240 dark stores in 133 cities and handled 130.3 million orders; its net average order value was ₹506 and its adjusted EBITDA loss ₹895 crore (-9.7% of gross order value). Blinkit had 2,751 stores, net order value of ₹20,940 crore and an adjusted EBITDA profit of ₹184 crore, 0.9% of net order value: under ₹1 for every ₹100 sold.\n\nOur calculation: the ~₹69 loss per order is ₹895 crore ÷ 130.3 million orders (about 14% of an average basket). It is our own calculation, not a company figure. Adjusted EBITDA leaves out some costs such as depreciation and share-based pay. 1 crore = 10 million, so ₹895 crore = ₹8.95 billion.\n\nThe bet: more orders per store make each order cheaper. Whether that works out is not certain.\n\nSources: Swiggy Q2 FY27 results (Oct 2026), as reported by Inc42 (Oct 22, 2026) and Kotak Neo (Oct 23, 2026); Eternal (Zomato's parent, owner of Blinkit) Q2 FY27 results (Oct 21, 2026), as reported by Kotak Neo and Open magazine (Oct 21, 2026).\n\nIn the video: the night city, its dark stores, ten-minute rings, riders and the basket are an illustration drawn for this video (not a real map, not real store locations); no photos are used. To scale: one dot = one dark store; the 10 x 10 grid = ₹100 of orders. No Blinkit or Swiggy logos are shown. Voice: Chatterbox (open voice model). Music: synthesised for this video. Not affiliated with or endorsed by Swiggy, Eternal or Blinkit.\n\nFor education only. Not financial or investment advice.\n\n#quickcommerce #blinkit #swiggy #india #business",
+ "tags": [
+  "quick commerce",
+  "10 minute delivery",
+  "how blinkit makes money",
+  "swiggy instamart",
+  "dark stores",
+  "blinkit",
+  "quick commerce india",
+  "instamart loss per order",
+  "business breakdown",
+  "india story"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo gana dinero la entrega en 10 minutos? (India)",
+   "summary": "Blinkit y Swiggy Instamart usan 'dark stores', pequeños almacenes cerca de ti, y un repartidor lleva una cesta pequeña en minutos. En julio-septiembre de 2026, el pedido medio de Instamart fue de ₹506 y su pérdida ajustada de ₹895 crore (1 crore = 10 millones): unas ₹69 por pedido (cálculo propio, no una cifra de la empresa). Blinkit, con más del doble de tiendas (2.751 frente a 1.240), ganó un beneficio ajustado del 0,9% del valor de los pedidos: menos de ₹1 por cada ₹100. La apuesta: más pedidos por tienda abaratan cada pedido; no está garantizado. Contenido educativo, no es asesoría financiera."
+  },
+  "pt": {
+   "title": "Como a entrega em 10 minutos ganha dinheiro? (Índia)",
+   "summary": "Blinkit e Swiggy Instamart usam 'dark stores', pequenos armazéns perto de você, e um entregador leva uma cesta pequena em minutos. Em julho-setembro de 2026, o pedido médio da Instamart foi de ₹506 e o prejuízo ajustado de ₹895 crore (1 crore = 10 milhões): cerca de ₹69 por pedido (cálculo nosso, não um número da empresa). A Blinkit, com mais que o dobro de lojas (2.751 contra 1.240), teve lucro ajustado de 0,9% do valor dos pedidos: menos de ₹1 a cada ₹100. A aposta: mais pedidos por loja barateiam cada pedido; não é garantido. Conteúdo educativo, não é recomendação financeira."
+  },
+  "hi": {
+   "title": "10 मिनट डिलीवरी से कमाई कैसे होती है?",
+   "summary": "Blinkit और Swiggy Instamart 'डार्क स्टोर' चलाते हैं, यानी आपके पास छोटे गोदाम, जहाँ से राइडर मिनटों में छोटी टोकरी पहुँचाता है। जुलाई-सितंबर 2026 में Instamart का औसत ऑर्डर ₹506 था और समायोजित घाटा ₹895 करोड़, यानी हर ऑर्डर पर लगभग ₹69 (हमारी गणना, कंपनी का आंकड़ा नहीं)। दोगुने से ज़्यादा स्टोर (2,751 बनाम 1,240) वाले Blinkit ने ऑर्डर वैल्यू का 0.9% समायोजित मुनाफ़ा कमाया: हर ₹100 पर ₹1 से कम। दांव यह है कि हर स्टोर पर ज़्यादा ऑर्डर से हर ऑर्डर सस्ता होगा; यह तय नहीं है। शैक्षिक सामग्री, वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "Bagaimana Pengiriman 10 Menit Menghasilkan Uang? (India)",
+   "summary": "Blinkit dan Swiggy Instamart memakai 'dark store', gudang kecil dekat pelanggan, dan kurir membawa keranjang kecil dalam hitungan menit. Juli-September 2026, rata-rata pesanan Instamart ₹506 dan rugi yang disesuaikan ₹895 crore (1 crore = 10 juta): sekitar ₹69 per pesanan (hitungan kami, bukan angka perusahaan). Blinkit, dengan toko lebih dari dua kali lipat (2.751 vs 1.240), meraih laba yang disesuaikan 0,9% dari nilai pesanan: kurang dari ₹1 per ₹100. Taruhannya: lebih banyak pesanan per toko membuat tiap pesanan lebih murah; belum pasti. Konten edukasi, bukan saran keuangan."
+  },
+  "de": {
+   "title": "Wie verdient 10-Minuten-Lieferung Geld? (Indien)",
+   "summary": "Blinkit und Swiggy Instamart nutzen 'Dark Stores', kleine Lager nahe der Kunden, von denen ein Fahrer einen kleinen Einkauf in Minuten bringt. Im Juli-September 2026 lag Instamarts durchschnittliche Bestellung bei ₹506 und der bereinigte Verlust bei ₹895 Crore (1 Crore = 10 Millionen): rund ₹69 pro Bestellung (eigene Rechnung, keine Firmenzahl). Blinkit, mit mehr als doppelt so vielen Läden (2.751 gegenüber 1.240), erzielte einen bereinigten Gewinn von 0,9 % des Bestellwerts: weniger als ₹1 je ₹100. Die Wette: mehr Bestellungen pro Laden machen jede Bestellung billiger; sicher ist das nicht. Bildungsinhalt, keine Finanzberatung."
+  },
+  "fr": {
+   "title": "La livraison en 10 minutes est-elle rentable ? (Inde)",
+   "summary": "Blinkit et Swiggy Instamart utilisent des 'dark stores', de petits entrepôts proches des clients, d'où un livreur apporte un petit panier en quelques minutes. En juillet-septembre 2026, la commande moyenne d'Instamart était de ₹506 et sa perte ajustée de ₹895 crore (1 crore = 10 millions) : environ ₹69 par commande (notre calcul, pas un chiffre de l'entreprise). Blinkit, avec plus de deux fois plus de magasins (2 751 contre 1 240), a dégagé un bénéfice ajusté de 0,9 % de la valeur des commandes : moins de ₹1 pour ₹100. Le pari : plus de commandes par magasin rendent chaque commande moins chère ; rien n'est garanti. Contenu éducatif, pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "-₹69",
+  "line": "Lost per order",
+  "color": "red"
+ },
+ "currency": "inr",
+ "scenes": [
+  {
+   "say": "Swiggee's ten-minute grocery delivery lost about sixty-nine rupees per order.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why keep going?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It runs on dark stores: small warehouses minutes from your door.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blinkit has two thousand seven hundred fifty-one. Instamart, twelve hundred forty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Instamart's average order? About five hundred rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Small baskets, many trips: a hundred thirty million orders in three months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each must cover rent, packing and a rider.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The catch: Instamart's adjusted loss was eight hundred ninety-five crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A crore is ten million: about sixty-nine rupees per order.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Blinkit, with over twice the stores, made an adjusted profit:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "under one rupee per hundred sold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The bet: more orders per store make each order cheaper.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not proven yet. Until then, someone pays for those ten minutes.",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

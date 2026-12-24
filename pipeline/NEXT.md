@@ -190,3 +190,8 @@
 - 124 Toys R Us (old 066; look "the toy store stockroom at night", blue-and-orange pallet racking, kraft cartons =
   $10M, charcoal DEBT crates = $100M bow the beams, 735 parcels stamped CLOSED; synthesised music box) uploaded
   https://youtu.be/DUgb7qauNDY, airs Fri 1 Jan 18:30 IST. Next: 125 quick commerce (old 058, Fri 22:30).
+- 125 quick commerce (old 058; look "the ten-minute city", an invented Indian city at night from above, dark stores
+  as cool-white roofs with dashed 10-minute rings, riders as headlight trails, neon words; no photos) uploaded
+  https://youtu.be/GuyfQRJAYyY, airs Fri 1 Jan 22:30 IST (one fix after review: line 10 had a ~2 s empty hold, now
+  a to-scale 2,751 vs 1,240 bar pair). **Friday 1 Jan complete** (123, 124, 125 + long L025). Still open: Sun 27 Dec
+  22:30 news Short (make Sat 26 Dec), Sat 2 / Sun 3 Jan Shorts, long for Mon 4 Jan 23:30.

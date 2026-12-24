@@ -1,0 +1,189 @@
+{
+ "title": "How Does 10-Minute Delivery Make Money? (India)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Swiggy's 10-minute grocery delivery lost about ₹69 per order.",
+     "spoken": "Swiggee's ten-minute grocery delivery lost about sixty-nine rupees per order.",
+     "hero": "frame 0, THE TEN-MINUTE CITY at night: over the bay, the neon question DOES 10-MINUTE DELIVERY MAKE MONEY?; below it one dark store, its cyan 10-minute ring and a rider's light trail to a home where the basket ring sits: AVG ORDER ₹506 with a red arc eaten out of it, –₹69 LOST PER ORDER · OUR CALC; SWIGGY INSTAMART · JUL–SEP 2026",
+     "typed": "DOES 10-MINUTE · DELIVERY MAKE MONEY? · SWIGGY INSTAMART · JUL–SEP 2026 · AVG ORDER · ₹506 · –₹69 · LOST PER ORDER · OUR CALC",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_why",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Why keep going?",
+     "spoken": "Why keep going?",
+     "hero": "push in on the red –₹69 and the arc it eats out of the basket ring; the rider trail keeps running",
+     "typed": "–₹69",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_dark",
+   "lines": [
+    {
+     "id": 3,
+     "text": "It runs on dark stores: small warehouses minutes from your door.",
+     "spoken": "It runs on dark stores: small warehouses minutes from your door.",
+     "hero": "down into a neighbourhood: a shuttered warehouse roof lights cool white, DARK STORE / SMALL WAREHOUSE; on 'minutes' its 10 MIN ring sweeps out over the roofs; on 'door' a home inside the ring lights and a rider trail runs to it",
+     "typed": "DARK STORE · SMALL WAREHOUSE · 10 MIN",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_stores",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Blinkit has 2,751. Instamart, 1,240.",
+     "spoken": "Blinkit has two thousand seven hundred fifty-one. Instamart, twelve hundred forty.",
+     "hero": "over the dark sea: two columns of city lights, 1 DOT = 1 STORE, 25 across; BLINKIT's column fills to 2,751 (lands on 'two thousand'), INSTAMART's to 1,240 (lands on 'twelve hundred'), IN 133 CITIES; DARK STORES · SEPT 2026",
+     "typed": "DARK STORES · SEPT 2026 · BLINKIT · 2,751 · INSTAMART · 1,240 · IN 133 CITIES · 1 DOT = 1 STORE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_basket",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Instamart's average order? About ₹500.",
+     "spoken": "Instamart's average order? About five hundred rupees.",
+     "hero": "a home's doorstep: the neon basket (milk, bread, eggs, greens) with its price tag, empty until 'five hundred', then ₹506; AVERAGE ORDER · INSTAMART · JUL–SEP 2026",
+     "typed": "AVERAGE ORDER · INSTAMART · ₹506 · JUL–SEP 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_trips",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Small baskets, many trips: 130 million orders in three months.",
+     "spoken": "Small baskets, many trips: a hundred thirty million orders in three months.",
+     "hero": "pull up over the district: rider trails multiply from every dark store to homes; 130.3 MILLION ORDERS lands on 'hundred thirty'; INSTAMART · JUL–SEP 2026; SMALL BASKETS, MANY TRIPS",
+     "typed": "SMALL BASKETS · MANY TRIPS · 130.3 MILLION · ORDERS · INSTAMART · JUL–SEP 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_costs",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Each must cover rent, packing and a rider.",
+     "spoken": "Each must cover rent, packing and a rider.",
+     "hero": "along one route: three neon signs light in turn, RENT over the dark store, PACKING over the bag, RIDER over the scooter; EVERY ORDER PAYS FOR",
+     "typed": "EVERY ORDER PAYS FOR · RENT · PACKING · RIDER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_catch",
+   "lines": [
+    {
+     "id": 8,
+     "text": "The catch: Instamart's adjusted loss was ₹895 crore.",
+     "spoken": "The catch: Instamart's adjusted loss was eight hundred ninety-five crore rupees.",
+     "hero": "whip out over the sea: THE CATCH flickers on; –₹895 CRORE lands on 'eight hundred'; INSTAMART · ADJUSTED LOSS · JUL–SEP 2026; –9.7% OF GROSS ORDER VALUE; the district behind dims",
+     "typed": "THE CATCH · –₹895 · CRORE · INSTAMART · ADJUSTED LOSS · JUL–SEP 2026 · –9.7% OF GROSS ORDER VALUE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_crore",
+   "lines": [
+    {
+     "id": 9,
+     "text": "A crore is 10 million: about ₹69 per order.",
+     "spoken": "A crore is ten million: about sixty-nine rupees per order.",
+     "hero": "1 CRORE = 10 MILLION lands on 'ten million' (= ₹8.95 BILLION); then the basket ring returns: ₹895 CR ÷ 130.3M ORDERS, ≈ –₹69 PER ORDER on 'sixty-nine', OUR CALC, ≈ 14% OF AN AVERAGE BASKET",
+     "typed": "1 CRORE = 10 MILLION · = ₹8.95 BILLION · ₹895 CR ÷ 130.3M ORDERS · –₹69 · OUR CALC · ≈ 14% OF AN AVERAGE BASKET",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_blinkit",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Blinkit, with over twice the stores, made an adjusted profit:",
+     "spoken": "Blinkit, with over twice the stores, made an adjusted profit:",
+     "hero": "long whip across the city to the lake: BLINKIT, DARK STORES · SEPT 2026; on 'with' two to-scale store bars in the same cyan grow, BLINKIT · 2,751 over INSTAMART · 1,240, OVER 2× on 'twice'; ADJUSTED PROFIT, ₹184 CRORE lands on 'profit' (green); ON ₹20,940 CRORE OF ORDERS · JUL–SEP 2026 · ETERNAL RESULTS",
+     "typed": "BLINKIT · DARK STORES · SEPT 2026 · BLINKIT · 2,751 · INSTAMART · 1,240 · OVER 2× · ADJUSTED PROFIT · ₹184 · CRORE · ON ₹20,940 CRORE OF ORDERS · JUL–SEP 2026 · ETERNAL RESULTS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_rupee",
+   "lines": [
+    {
+     "id": 11,
+     "text": "under ₹1 per ₹100 sold.",
+     "spoken": "under one rupee per hundred sold.",
+     "hero": "slide down the same cluster: a 10 x 10 grid of ₹1 cells; on 'one rupee' 0.88 of the first cell lights green, 0.9% OF ORDER VALUE; ₹100 SOLD on 'hundred'; LESS THAN ₹1 OF EVERY ₹100",
+     "typed": "₹100 SOLD · 0.9% · LESS THAN ₹1 OF EVERY ₹100",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_bet",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The bet: more orders per store make each order cheaper.",
+     "spoken": "The bet: more orders per store make each order cheaper.",
+     "hero": "up to one dark store: its light split into wedges, one per home it serves, 3, 6, 12, then 24 slices, each thinner (the store's cost per order), a rider running out along each; THE BET · SAME STORE · MORE ORDERS · = CHEAPER PER ORDER on 'cheaper'",
+     "typed": "THE BET · SAME STORE · MORE ORDERS · = CHEAPER PER ORDER · ILLUSTRATION · SLICE = STORE COST PER ORDER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Not proven yet. Until then, someone pays for those ten minutes.",
+     "spoken": "Not proven yet. Until then, someone pays for those ten minutes.",
+     "hero": "NOT CERTAIN half-lights in red above THE BET; on 'Until' every store in the city switches on with its ring and riders and the camera pulls back over the whole night city, then returns to the frame-0 picture over the bay (the loop)",
+     "typed": "NOT CERTAIN · DOES 10-MINUTE · DELIVERY MAKE MONEY?"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 058_quick_commerce (owner order 15 Dec 2026: no new research). Every figure, date and source comes from pipeline/specs/058_quick_commerce.py; its constants, source comments and asserts are copied unchanged into facts.py.",
+  "Swiggy Q2 FY27 results / shareholder letter (Oct 2026), as reported by Inc42 (Oct 22, 2026) and Kotak Neo (Oct 23, 2026): Instamart 1,240 dark stores in 133 cities (+69 in the quarter); 130.3 million orders; net average order value Rs 506; GOV Rs 9,230 crore; NOV Rs 6,594 crore; contribution margin -1% of GOV; adjusted EBITDA loss Rs 895 crore (-9.7% of GOV). -> lines 1, 4, 5, 6, 8, 9.",
+  "Eternal (Zomato's parent) Q2 FY27 results / shareholder letter (Oct 21, 2026), as reported by Kotak Neo and Open magazine (Oct 21, 2026): Blinkit 2,751 stores (+308 in the quarter); NOV Rs 20,940 crore (+79.3% YoY); adjusted EBITDA Rs 184 crore (profit), '0.9% of net order value'. -> lines 4, 10, 11.",
+  "OUR CALCULATION (not a company figure): Rs 895 crore / 130.3 million orders = Rs 68.7, 'about sixty-nine rupees per order' (lines 1, 9; on screen OUR CALC and the division). 68.7 / 506 = 13.6%, '≈ 14% of an average basket'. Check: 130.3M x Rs 506 = Rs 6,593 crore = NOV Rs 6,594 crore (old assert).",
+  "Line 5: net average order value Rs 506, spoken 'about five hundred rupees' (old assert round(506, -2) == 500); Rs 506 on screen.",
+  "Line 6: 130.3 million orders in Jul-Sep 2026, spoken 'a hundred thirty million orders in three months'; 130.3 MILLION on screen.",
+  "Line 9: 1 crore = 10 million (definition); Rs 895 crore = Rs 8.95 billion (unit conversion only).",
+  "Line 10: 2,751 / 1,240 = 2.22, 'over twice the stores' (old assert > 2). Line 11: 184 / 20,940 = 0.88%, Eternal's '0.9% of net order value': 'under one rupee per hundred sold' (old assert < 1).",
+  "Adjusted EBITDA leaves out some costs such as depreciation and share-based pay (old spec description): spoken as 'adjusted loss' / 'adjusted profit' for both companies; said in the description.",
+  "Fairness: both companies' results are from the same quarter; Blinkit has more than twice Instamart's stores; both labelled in the same neutral colours; no logos or brand colours drawn. The future is not stated as certain: line 12 'The bet', line 13 'Not proven yet' (on screen NOT CERTAIN).",
+  "To scale on screen: line 4, one dot = one dark store, 25 dots per row in both columns (Blinkit 110.04 rows, Instamart 49.6 rows); line 11, a 10 x 10 grid = Rs 100 of orders, 0.88 of one cell lit (0.88%, shown 0.9%); the basket ring (lines 1, 2, 9) is Rs 506 round, the red arc 13.6% of it.",
+  "Loop: line 13 'someone pays for those ten minutes' flows into line 1 'Swiggy's ten-minute grocery delivery lost ...' (the old spec's own loop line, re-worded).",
+  "Voice: line 1 is spelled 'Swiggee's' in `spoken` only (Chatterbox's first take of 'Swiggy's' was heard as 'Sweetie's' by small.en and medium.en; the respelling was heard as 'Swiggy's' by both in the pretest). Captions show the real spelling.",
+  "Line 10 bars: Blinkit 2,751 and Instamart 1,240 stores to one scale (ratio 2.22, asserted), labelled OVER 2× to match 'over twice'."
+ ]
+}

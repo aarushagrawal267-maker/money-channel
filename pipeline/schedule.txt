@@ -57,3 +57,4 @@ L025_credit_cards_business  2027-01-01T23:30:00+05:30
 122_avalanche_snowball      2026-12-31T22:30:00+05:30
 123_start_early             2027-01-01T06:30:00+05:30
 124_toys_r_us               2027-01-01T18:30:00+05:30
+125_quick_commerce          2027-01-01T22:30:00+05:30

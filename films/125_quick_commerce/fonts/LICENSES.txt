@@ -1,0 +1,7 @@
+fig.ttf: Archivo, static instance wdth 62 / wght 850 (made with fontTools instancer from Archivo[wdth,wght].ttf), Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/Archivo%5Bwdth,wght%5D.ttf
+head.ttf: Archivo, static instance wdth 75 / wght 700 (same source and licence)
+neon.ttf: Tilt Neon, static instance XROT 0 / YROT 0 (made with fontTools instancer from TiltNeon[XROT,YROT].ttf), Andy Clymer, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/tiltneon/TiltNeon%5BXROT,YROT%5D.ttf
+note.ttf: IBM Plex Sans Condensed SemiBold, IBM, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsanscondensed/IBMPlexSansCondensed-SemiBold.ttf
+noteb.ttf: IBM Plex Sans Condensed Bold, IBM, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsanscondensed/IBMPlexSansCondensed-Bold.ttf
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

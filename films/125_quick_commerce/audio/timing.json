@@ -1,0 +1,125 @@
+{
+  "total_duration": 43.547,
+  "lead_in": 0.3,
+  "tail_out": 1.4,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Swiggy's 10-minute grocery delivery lost about \u20b969 per order.",
+      "vo": "Swiggee's ten-minute grocery delivery lost about sixty-nine rupees per order.",
+      "start": 0.3,
+      "end": 3.732,
+      "duration": 3.432
+    },
+    {
+      "id": 2,
+      "scene": "T02_why",
+      "caption": "Why keep going?",
+      "vo": "Why keep going?",
+      "start": 4.032,
+      "end": 4.979,
+      "duration": 0.947
+    },
+    {
+      "id": 3,
+      "scene": "T03_dark",
+      "caption": "It runs on dark stores: small warehouses minutes from your door.",
+      "vo": "It runs on dark stores: small warehouses minutes from your door.",
+      "start": 5.279,
+      "end": 8.47,
+      "duration": 3.191
+    },
+    {
+      "id": 4,
+      "scene": "T04_stores",
+      "caption": "Blinkit has 2,751. Instamart, 1,240.",
+      "vo": "Blinkit has two thousand seven hundred fifty-one. Instamart, twelve hundred forty.",
+      "start": 8.77,
+      "end": 12.785,
+      "duration": 4.015
+    },
+    {
+      "id": 5,
+      "scene": "T05_basket",
+      "caption": "Instamart's average order? About \u20b9500.",
+      "vo": "Instamart's average order? About five hundred rupees.",
+      "start": 13.085,
+      "end": 15.756,
+      "duration": 2.671
+    },
+    {
+      "id": 6,
+      "scene": "T06_trips",
+      "caption": "Small baskets, many trips: 130 million orders in three months.",
+      "vo": "Small baskets, many trips: a hundred thirty million orders in three months.",
+      "start": 16.056,
+      "end": 20.291,
+      "duration": 4.235
+    },
+    {
+      "id": 7,
+      "scene": "T07_costs",
+      "caption": "Each must cover rent, packing and a rider.",
+      "vo": "Each must cover rent, packing and a rider.",
+      "start": 20.591,
+      "end": 22.808,
+      "duration": 2.217
+    },
+    {
+      "id": 8,
+      "scene": "T08_catch",
+      "caption": "The catch: Instamart's adjusted loss was \u20b9895 crore.",
+      "vo": "The catch: Instamart's adjusted loss was eight hundred ninety-five crore rupees.",
+      "start": 23.108,
+      "end": 26.979,
+      "duration": 3.871
+    },
+    {
+      "id": 9,
+      "scene": "T09_crore",
+      "caption": "A crore is 10 million: about \u20b969 per order.",
+      "vo": "A crore is ten million: about sixty-nine rupees per order.",
+      "start": 27.279,
+      "end": 30.473,
+      "duration": 3.194
+    },
+    {
+      "id": 10,
+      "scene": "T10_blinkit",
+      "caption": "Blinkit, with over twice the stores, made an adjusted profit:",
+      "vo": "Blinkit, with over twice the stores, made an adjusted profit:",
+      "start": 30.773,
+      "end": 33.859,
+      "duration": 3.086
+    },
+    {
+      "id": 11,
+      "scene": "T11_rupee",
+      "caption": "under \u20b91 per \u20b9100 sold.",
+      "vo": "under one rupee per hundred sold.",
+      "start": 34.159,
+      "end": 35.529,
+      "duration": 1.37
+    },
+    {
+      "id": 12,
+      "scene": "T12_bet",
+      "caption": "The bet: more orders per store make each order cheaper.",
+      "vo": "The bet: more orders per store make each order cheaper.",
+      "start": 35.829,
+      "end": 38.838,
+      "duration": 3.009
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "Not proven yet. Until then, someone pays for those ten minutes.",
+      "vo": "Not proven yet. Until then, someone pays for those ten minutes.",
+      "start": 39.138,
+      "end": 42.147,
+      "duration": 3.009
+    }
+  ]
+}
