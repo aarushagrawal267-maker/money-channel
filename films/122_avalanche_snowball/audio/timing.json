@@ -1,0 +1,134 @@
+{
+  "total_duration": 44.647,
+  "lead_in": 0.3,
+  "tail_out": 1.4,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Same debts, same budget: one plan costs $1,000 more.",
+      "vo": "Same debts, same budget: one plan costs a thousand dollars more.",
+      "start": 0.3,
+      "end": 4.401,
+      "duration": 4.101
+    },
+    {
+      "id": 2,
+      "scene": "T02_card",
+      "caption": "An example: a credit card at 24%,",
+      "vo": "An example: a credit card at twenty-four percent,",
+      "start": 4.751,
+      "end": 7.347,
+      "duration": 2.596
+    },
+    {
+      "id": 3,
+      "scene": "T03_loans",
+      "caption": "a car loan at 7%, a personal loan at 12%.",
+      "vo": "a car loan at seven, a personal loan at twelve.",
+      "start": 7.597,
+      "end": 10.089,
+      "duration": 2.491
+    },
+    {
+      "id": 4,
+      "scene": "T04_budget",
+      "caption": "$800 a month: every minimum, plus $220 extra.",
+      "vo": "Eight hundred a month: every minimum, plus two hundred twenty extra.",
+      "start": 10.389,
+      "end": 13.639,
+      "duration": 3.251
+    },
+    {
+      "id": 5,
+      "scene": "T05_avalanche",
+      "caption": "Avalanche: extra goes to the highest rate first.",
+      "vo": "Avalanche: extra goes to the highest rate first.",
+      "start": 13.939,
+      "end": 16.308,
+      "duration": 2.368
+    },
+    {
+      "id": 6,
+      "scene": "T06_snowball",
+      "caption": "Snowball: the smallest balance first.",
+      "vo": "Snowball: the smallest balance first.",
+      "start": 16.558,
+      "end": 18.419,
+      "duration": 1.861
+    },
+    {
+      "id": 7,
+      "scene": "T07_roll",
+      "caption": "Clear one, and its payment rolls into the next.",
+      "vo": "Clear one, and its payment rolls into the next.",
+      "start": 18.719,
+      "end": 20.766,
+      "duration": 2.047
+    },
+    {
+      "id": 8,
+      "scene": "T08_seven",
+      "caption": "Month 7: the snowball clears its first debt.",
+      "vo": "Month seven: the snowball clears its first debt.",
+      "start": 20.966,
+      "end": 23.365,
+      "duration": 2.399
+    },
+    {
+      "id": 9,
+      "scene": "T09_wait",
+      "caption": "The avalanche waits until month 24,",
+      "vo": "The avalanche waits until month twenty-four,",
+      "start": 23.565,
+      "end": 25.586,
+      "duration": 2.021
+    },
+    {
+      "id": 10,
+      "scene": "T10_free",
+      "caption": "but it's debt-free in 27 months. Snowball: 28.",
+      "vo": "but it's debt-free in twenty-seven months. Snowball: twenty-eight.",
+      "start": 25.786,
+      "end": 29.21,
+      "duration": 3.425
+    },
+    {
+      "id": 11,
+      "scene": "T11_interest",
+      "caption": "Interest: about $3,300 versus $4,300.",
+      "vo": "Interest: about thirty-three hundred versus forty-three hundred.",
+      "start": 29.61,
+      "end": 32.819,
+      "duration": 3.209
+    },
+    {
+      "id": 12,
+      "scene": "T12_study",
+      "caption": "A Northwestern study linked closing accounts, whatever their balance, to clearing all debt.",
+      "vo": "A Northwestern study linked closing accounts, whatever their balance, to clearing all debt.",
+      "start": 33.219,
+      "end": 37.274,
+      "duration": 4.055
+    },
+    {
+      "id": 13,
+      "scene": "T13_rule",
+      "caption": "Lowest cost? Avalanche. Quick wins? Snowball.",
+      "vo": "Lowest cost? Avalanche. Quick wins? Snowball.",
+      "start": 37.624,
+      "end": 40.581,
+      "duration": 2.957
+    },
+    {
+      "id": 14,
+      "scene": "T14_finish",
+      "caption": "Next year, the best plan is the one you finish.",
+      "vo": "Next year, the best plan is the one you finish.",
+      "start": 40.881,
+      "end": 43.247,
+      "duration": 2.366
+    }
+  ]
+}

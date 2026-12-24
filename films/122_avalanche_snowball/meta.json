@@ -1,0 +1,60 @@
+{
+ "id": "122_avalanche_snowball",
+ "format": "short",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "070_avalanche_vs_snowball",
+ "tail": 1.4,
+ "title": "Debt Snowball vs Avalanche: Which One Costs Less?",
+ "description": "Debt snowball vs debt avalanche: which payoff method costs less? If paying off debt is your goal for next year, here is one example run both ways, month by month: the same three debts and the same $800 a month. The avalanche (highest interest rate first) paid about $3,302 in interest and was debt-free in 27 months. The snowball (smallest balance first) paid about $4,303, about $1,000 more, and took 28 months. But the snowball cleared its first debt in month 7; the avalanche's first payoff came in month 24 (the card and the personal loan together).\n\nThe example (an example household, not a real person): credit card $9,000 at 24% APR (minimum = interest + 1% of the balance, at least $35), car loan $7,000 at 7% ($220 a month), personal loan $2,000 at 12% ($90 a month); $18,000 in all. $800 a month covers every minimum first ($580 in month 1), and the rest ($220 in month 1) goes to one debt; when a debt is paid off, its payment rolls into the next. Rates fixed, no new spending. Snowball: personal loan paid off in month 7, car loan month 18, card month 28. Avalanche: card and personal loan month 24, car loan month 27. Your numbers will differ.\n\nResearch: Gal, D. & McShane, B. (2012), \"Can Small Victories Help Win the War? Evidence from Consumer Debt Management\", Journal of Marketing Research 49(4): 487-501 (Kellogg School, Northwestern University). In data from a debt settlement firm, closing accounts, regardless of their balance, was linked with paying off all the debt. A link, not proof that the snowball works for everyone.\n\nThe lesson: want the lowest cost? Avalanche. Need quick wins? Snowball. The best plan is the one you finish.\n\nIn the video: the trains, wagons and signs are drawn for this video (an illustration). Each wagon's coal heap is that debt's balance, to scale, month by month; the two interest troughs are to scale with each other. Voice: Chatterbox (open voice model). Fonts: Anton, Saira Stencil One, Fira Sans (SIL Open Font License). No product, lender or service is promoted.\n\nFor education only. Not financial advice.\n\n#debtfree #debtsnowball #debtavalanche #personalfinance #moneytips",
+ "tags": [
+  "debt snowball vs avalanche",
+  "debt avalanche",
+  "debt snowball",
+  "how to pay off debt",
+  "pay off credit card debt",
+  "debt payoff method",
+  "debt free",
+  "personal finance",
+  "budgeting",
+  "new year money goals"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Bola de nieve vs avalancha: ¿qué método cuesta menos?",
+   "summary": "Mismas tres deudas (un ejemplo), mismos 800 dólares al mes, mes a mes. La avalancha (la tasa más alta primero) pagó unos 3.302 dólares de intereses y quedó libre de deudas en 27 meses; la bola de nieve (el saldo más pequeño primero) pagó unos 4.303, unos 1.000 dólares más, en 28 meses. Pero la bola de nieve liquidó su primera deuda en el mes 7, frente al mes 24. Un estudio de Northwestern (2012) vinculó cerrar cuentas, de cualquier tamaño, con pagar toda la deuda: un vínculo, no una prueba. El mejor plan es el que terminas. Contenido educativo, no es asesoría financiera."
+  },
+  "pt": {
+   "title": "Bola de neve x avalanche: qual método custa menos?",
+   "summary": "Mesmas três dívidas (um exemplo), mesmos US$ 800 por mês, mês a mês. A avalanche (maior juro primeiro) pagou cerca de US$ 3.302 de juros e quitou tudo em 27 meses; a bola de neve (menor saldo primeiro) pagou cerca de US$ 4.303, uns US$ 1.000 a mais, em 28 meses. Mas a bola de neve quitou a primeira dívida no mês 7, contra o mês 24. Um estudo da Northwestern (2012) ligou fechar contas, de qualquer tamanho, a quitar toda a dívida: uma ligação, não uma prova. O melhor plano é o que você termina. Conteúdo educativo, não é recomendação financeira."
+  },
+  "hi": {
+   "title": "Debt Snowball vs Avalanche: कौन सा तरीका सस्ता है?",
+   "summary": "वही तीन क़र्ज़ (एक उदाहरण), वही $800 महीना, महीने-दर-महीने। Avalanche (सबसे ऊँची ब्याज दर पहले) ने करीब $3,302 ब्याज दिया और 27 महीनों में क़र्ज़-मुक्त हुआ; snowball (सबसे छोटा बकाया पहले) ने करीब $4,303, यानी लगभग $1,000 ज़्यादा, और 28 महीने लगे। लेकिन snowball ने पहला क़र्ज़ 7वें महीने में चुका दिया, avalanche ने 24वें में। Northwestern की एक स्टडी (2012) ने खाते बंद करने को, चाहे वे छोटे हों या बड़े, पूरा क़र्ज़ चुकाने से जोड़ा: यह एक संबंध है, सबूत नहीं। सबसे अच्छा प्लान वही है जिसे आप पूरा करें। शैक्षिक सामग्री, वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "Debt Snowball vs Avalanche: Mana yang Lebih Murah?",
+   "summary": "Tiga utang yang sama (sebuah contoh), 800 dolar per bulan, dihitung bulan demi bulan. Avalanche (bunga tertinggi dulu) membayar sekitar 3.302 dolar bunga dan lunas dalam 27 bulan; snowball (saldo terkecil dulu) membayar sekitar 4.303 dolar, sekitar 1.000 dolar lebih, dalam 28 bulan. Tapi snowball melunasi utang pertamanya di bulan ke-7, avalanche di bulan ke-24. Studi Northwestern (2012) mengaitkan menutup akun, besar atau kecil, dengan melunasi semua utang: sebuah kaitan, bukan bukti. Rencana terbaik adalah yang kamu selesaikan. Konten edukasi, bukan saran keuangan."
+  },
+  "de": {
+   "title": "Schneeball vs. Lawine: Welche Methode kostet weniger?",
+   "summary": "Dieselben drei Schulden (ein Beispiel), dieselben 800 Dollar im Monat, Monat für Monat gerechnet. Die Lawine (höchster Zins zuerst) zahlte rund 3.302 Dollar Zinsen und war nach 27 Monaten schuldenfrei; der Schneeball (kleinster Saldo zuerst) zahlte rund 4.303 Dollar, etwa 1.000 Dollar mehr, und brauchte 28 Monate. Dafür tilgte der Schneeball seine erste Schuld schon in Monat 7, die Lawine erst in Monat 24. Eine Northwestern-Studie (2012) brachte das Schließen von Konten, ob groß oder klein, mit dem Abbau aller Schulden in Verbindung: ein Zusammenhang, kein Beweis. Der beste Plan ist der, den du durchziehst. Bildungsinhalt, keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Boule de neige ou avalanche : quelle méthode coûte moins ?",
+   "summary": "Les mêmes trois dettes (un exemple), les mêmes 800 dollars par mois, calculés mois par mois. L'avalanche (taux le plus élevé d'abord) a payé environ 3 302 dollars d'intérêts et a tout remboursé en 27 mois ; la boule de neige (plus petit solde d'abord) a payé environ 4 303 dollars, soit environ 1 000 dollars de plus, en 28 mois. Mais la boule de neige a soldé sa première dette dès le mois 7, contre le mois 24. Une étude de Northwestern (2012) a lié le fait de fermer des comptes, petits ou grands, au remboursement de toute la dette : un lien, pas une preuve. Le meilleur plan est celui que vous terminez. Contenu éducatif, pas un conseil financier."
+  }
+ },
+ "sources": [
+  "Gal, D. & McShane, B. (2012), 'Can Small Victories Help Win the War? Evidence from Consumer Debt Management', Journal of Marketing Research 49(4): 487-501 (Kellogg School, Northwestern University): closing debt accounts, regardless of their balances, predicted eliminating all the debt (a correlation; said as 'linked')",
+  "Example household and month-by-month model (simulate()) from the old spec pipeline/specs/070_avalanche_vs_snowball.py (owner order: remakes use the old research); re-run with its asserts in films/122_avalanche_snowball/facts.py"
+ ],
+ "thumbnail": {
+  "big": "$1,000",
+  "line": "Same debts, extra cost",
+  "color": "red"
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 0.66
+}

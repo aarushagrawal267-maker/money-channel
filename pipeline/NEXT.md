@@ -178,3 +178,8 @@
 - 121 IPL money (old 057; look "the hand-operated cricket scoreboard", green timber boards, steel number plates
   dropping onto brass hooks, cream name boards, marquee bulbs) uploaded https://youtu.be/taSNVsOXiA4, airs Thu 31 Dec
   18:30 IST. Next: 122 avalanche vs snowball (old 070, Thu 22:30).
+- 122 avalanche vs snowball (old 070; look "the goods line at dawn", two rail lines on a blue-brick wall, AVALANCHE
+  and SNOWBALL engines hauling the same three coal wagons, heaps shrink month by month to scale, interest shown as
+  ember troughs) uploaded https://youtu.be/0GqN4UnoQXw, airs Thu 31 Dec 22:30 IST. **Thursday 31 Dec complete**
+  (120, 121, 122). Next: 123 start early (old 018, Fri 06:30), then Toys R Us (old 066, Fri 18:30), quick commerce
+  (old 058, Fri 22:30).

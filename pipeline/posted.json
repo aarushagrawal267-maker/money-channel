@@ -2670,5 +2670,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "122_avalanche_snowball",
+    "video_id": "0GqN4UnoQXw",
+    "url": "https://youtu.be/0GqN4UnoQXw",
+    "title": "Debt Snowball vs Avalanche: Which One Costs Less?",
+    "uploaded_at": "2026-12-24T11:18:46Z",
+    "publish_at": "2026-12-31T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

@@ -584,7 +584,8 @@
    "pillar": "money_math",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "in_progress",
+   "new_id": "123_start_early"
   },
   {
    "old_id": "041_save_for_million",
@@ -914,7 +915,7 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "in_progress",
+   "status": "scheduled",
    "new_id": "122_avalanche_snowball"
   },
   {

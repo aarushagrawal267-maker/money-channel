@@ -1,0 +1,196 @@
+{
+ "title": "Debt Snowball vs Avalanche: Which One Costs Less?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Same debts, same budget: one plan costs $1,000 more.",
+     "spoken": "Same debts, same budget: one plan costs a thousand dollars more.",
+     "hero": "frame 0 at the terminus at dawn: two lone steam tank engines at their buffer stops, AVALANCHE on the upper line (DEBT-FREE · MONTH 27), SNOWBALL on the lower line (DEBT-FREE · MONTH 28); two interest bins of red embers on the ground, to scale; header SAME DEBTS · SAME $800 A MONTH in the sky; bracket ABOUT $1,000 MORE on the snowball's bin",
+     "typed": "SAME DEBTS · SAME $800 A MONTH · ABOUT $1,000 MORE · AVALANCHE · SNOWBALL · DEBT-FREE · MONTH 27 · MONTH 28 · INTEREST",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_card",
+   "lines": [
+    {
+     "id": 2,
+     "text": "An example: a credit card at 24%,",
+     "spoken": "An example: a credit card at twenty-four percent,",
+     "hero": "whip back along the line to the start (MONTH 0): the upper train's three open coal wagons; the CARD wagon lit, 24% on its side, its gold balance plate $9,000 drops in on 'credit card'",
+     "typed": "AN EXAMPLE · CARD · 24% · $9,000 · MIN. = INTEREST + 1%",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T03_loans",
+   "lines": [
+    {
+     "id": 3,
+     "text": "a car loan at 7%, a personal loan at 12%.",
+     "spoken": "a car loan at seven, a personal loan at twelve.",
+     "hero": "the CAR wagon (7%, $7,000, $220 A MONTH) and the LOAN wagon (12%, $2,000, $90 A MONTH) light in turn; heaps to scale; $18,000 IN ALL",
+     "typed": "CAR · 7% · $7,000 · $220 A MONTH · LOAN · 12% · $2,000 · $90 A MONTH · $18,000 IN ALL",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_budget",
+   "lines": [
+    {
+     "id": 4,
+     "text": "$800 a month: every minimum, plus $220 extra.",
+     "spoken": "Eight hundred a month: every minimum, plus two hundred twenty extra.",
+     "hero": "the enamel sign over the two engines: $800 EVERY MONTH lands on 'Eight hundred'; MONTH 1: $580 MINIMUMS on 'every minimum', + $220 EXTRA on 'two hundred'",
+     "typed": "BOTH TRAINS · $800 EVERY MONTH · MONTH 1: $580 MINIMUMS · + $220 EXTRA",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_avalanche",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Avalanche: extra goes to the highest rate first.",
+     "spoken": "Avalanche: extra goes to the highest rate first.",
+     "hero": "the upper train AVALANCHE: order discs 1-3-2 on the wagons' lamp irons, the gold EXTRA flag on the CARD wagon (24%) on 'highest rate'",
+     "typed": "AVALANCHE · TOP RATE FIRST · 1 · 2 · 3 · EXTRA",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T06_snowball",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Snowball: the smallest balance first.",
+     "spoken": "Snowball: the smallest balance first.",
+     "hero": "down to the lower train SNOWBALL: discs 3-2-1, the gold EXTRA flag on the LOAN wagon ($2,000, the smallest heap) on 'smallest'",
+     "typed": "SNOWBALL · SMALLEST DEBT FIRST · 1 · 2 · 3 · EXTRA",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_roll",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Clear one, and its payment rolls into the next.",
+     "spoken": "Clear one, and its payment rolls into the next.",
+     "hero": "both trains pull away together, one milepost a month; the heaps shrink with the model's balances; a chalk arrow shows the EXTRA flag's next stop",
+     "typed": "MONTH 1 … 6 · ITS PAYMENT ROLLS ON",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T08_seven",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Month 7: the snowball clears its first debt.",
+     "spoken": "Month seven: the snowball clears its first debt.",
+     "hero": "milepost 7 on the lower line: the snowball's LOAN wagon is empty, lifts off the train; a green PAID OFF · MONTH 7 board is planted; the EXTRA flag rolls to the CAR wagon",
+     "typed": "7 · PAID OFF · MONTH 7 · FIRST WIN",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T09_wait",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The avalanche waits until month 24,",
+     "spoken": "The avalanche waits until month twenty-four,",
+     "hero": "the race runs on (snowball's CAR wagon goes at 18); at milepost 24 the avalanche's CARD and LOAN wagons lift off together: PAID OFF · MONTH 24",
+     "typed": "18 · 24 · PAID OFF · MONTH 24",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T10_free",
+   "lines": [
+    {
+     "id": 10,
+     "text": "but it's debt-free in 27 months. Snowball: 28.",
+     "spoken": "but it's debt-free in twenty-seven months. Snowball: twenty-eight.",
+     "hero": "the avalanche engine stops at its buffer: DEBT-FREE · MONTH 27 on 'twenty-seven'; the snowball one milepost later: MONTH 28",
+     "typed": "DEBT-FREE · MONTH 27 · MONTH 28",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T11_interest",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Interest: about $3,300 versus $4,300.",
+     "spoken": "Interest: about thirty-three hundred versus forty-three hundred.",
+     "hero": "the two interest bins of red embers, to scale: empty plates until spoken, then $3,302 lands on 'thirty-three', $4,303 on 'forty-three'; the ABOUT $1,000 MORE bracket",
+     "typed": "INTEREST PAID · $3,302 · $4,303 · ABOUT $1,000 MORE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T12_study",
+   "lines": [
+    {
+     "id": 12,
+     "text": "A Northwestern study linked closing accounts, whatever their balance, to clearing all debt.",
+     "spoken": "A Northwestern study linked closing accounts, whatever their balance, to clearing all debt.",
+     "hero": "right to the terminus wall: an enamel NOTICE board, NORTHWESTERN UNIVERSITY · GAL & McSHANE (2012) · CLOSING ACCOUNTS, BIG OR SMALL, LINKED TO PAYING OFF ALL DEBT · A LINK, NOT PROOF",
+     "typed": "NORTHWESTERN UNIVERSITY · GAL & MCSHANE (2012) · CLOSING ACCOUNTS · BIG OR SMALL · LINKED TO PAYING OFF ALL DEBT · A LINK, NOT PROOF",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T13_rule",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Lowest cost? Avalanche. Quick wins? Snowball.",
+     "spoken": "Lowest cost? Avalanche. Quick wins? Snowball.",
+     "hero": "two platform signs light in turn: LOWEST COST → AVALANCHE (blue), QUICK WINS → SNOWBALL (warm)",
+     "typed": "LOWEST COST · AVALANCHE · QUICK WINS · SNOWBALL",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T14_finish",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Next year, the best plan is the one you finish.",
+     "spoken": "Next year, the best plan is the one you finish.",
+     "hero": "painted on the terminus wall: BEST PLAN? / ONE YOU'LL FINISH; then back left onto the frame-0 picture (the loop)",
+     "typed": "BEST PLAN? · ONE YOU'LL FINISH"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 070_avalanche_vs_snowball (owner order: no new research). The example household, the card minimum rule, simulate() and every assert are copied from pipeline/specs/070_avalanche_vs_snowball.py unchanged; facts.py re-runs them, adds track() (the same model step for step, recording balances; asserted equal to simulate()) and pins every on-screen string.",
+  "Gal, D. & McShane, B. (2012), 'Can Small Victories Help Win the War? Evidence from Consumer Debt Management', Journal of Marketing Research 49(4): 487-501 (Kellogg School, Northwestern University). Data from a debt settlement firm: closing debt accounts, regardless of their dollar balances, predicted eliminating all the debt. A correlation, not proof that the snowball works for everyone: said as 'linked' (line 12), 'A LINK, NOT PROOF' on screen.",
+  "Example (ours, an example household, not a real person): credit card $9,000 at 24% APR (minimum = interest + 1% of balance, at least $35); car loan $7,000 at 7% ($220/month); personal loan $2,000 at 12% ($90/month). Total $18,000. Budget $800 a month for all three; first-month minimums 9,000*0.24/12 + 9,000*0.01 + 220 + 90 = $580, so $220 extra in month 1 (lines 2-4).",
+  "Avalanche (highest rate first: card, personal, car): interest $3,302.48 (said 'about thirty-three hundred', shown $3,302), debt-free in 27 months, first payoff month 24 (card AND personal loan both cleared in month 24), car loan month 27 (lines 5, 9, 10, 11).",
+  "Snowball (smallest balance first: personal, car, card): interest $4,302.96 (said 'about forty-three hundred', shown $4,303), debt-free in 28 months, first payoff month 7 (personal loan), car loan month 18, card month 28 (lines 6, 8, 10, 11).",
+  "Difference $1,000.48 (said 'a thousand dollars more', shown ABOUT $1,000 MORE; the two shown totals differ by $1,001).",
+  "Old spec script (kept in spirit): 'Same debts, same budget: one payoff method costs a thousand more', 'Avalanche: highest rate first. Snowball: smallest balance first.', 'the snowball clears its first debt in month seven', 'A Northwestern study linked closing accounts to clearing all debt', 'Want the lowest cost? Avalanche. Need quick wins? Snowball.', 'The best plan is the one you finish.' New Year's Eve nod in line 14 ('Next year') only; no new fact.",
+  "To scale: every wagon heap's height is proportional to that debt's balance at that moment (one scale for all six wagons, $9,000 = the full card heap), month by month from track(); the two interest bins share their own scale ($3,302 vs $4,303). One milepost = one month."
+ ]
+}

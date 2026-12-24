@@ -1,0 +1,22 @@
+# Debt Snowball vs Avalanche: Which One Costs Less?: beat table
+
+14 lines, 0:44.6 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 4.1s | Same debts, same budget: one plan costs $1,000 more. | frame 0 at the terminus at dawn: two lone steam tank engines at their buffer stops, AVALANCHE on the upper line (DEBT-FREE · MONTH 27), SNOWBALL on the lower line (DEBT-FREE · MONTH 28); two interest bins of red embers on the ground, to scale; header SAME DEBTS · SAME $800 A MONTH in the sky; bracket ABOUT $1,000 MORE on the snowball's bin | SAME DEBTS · SAME $800 A MONTH · ABOUT $1,000 MORE · AVALANCHE · SNOWBALL · DEBT-FREE · MONTH 27 · MONTH 28 · INTEREST |
+| 2 | 0:04.8 | 2.6s | An example: a credit card at 24%, | whip back along the line to the start (MONTH 0): the upper train's three open coal wagons; the CARD wagon lit, 24% on its side, its gold balance plate $9,000 drops in on 'credit card' | AN EXAMPLE · CARD · 24% · $9,000 · MIN. = INTEREST + 1% |
+| 3 | 0:07.6 | 2.5s | a car loan at 7%, a personal loan at 12%. | the CAR wagon (7%, $7,000, $220 A MONTH) and the LOAN wagon (12%, $2,000, $90 A MONTH) light in turn; heaps to scale; $18,000 IN ALL | CAR · 7% · $7,000 · $220 A MONTH · LOAN · 12% · $2,000 · $90 A MONTH · $18,000 IN ALL |
+| 4 | 0:10.4 | 3.3s | $800 a month: every minimum, plus $220 extra. | the enamel sign over the two engines: $800 EVERY MONTH lands on 'Eight hundred'; MONTH 1: $580 MINIMUMS on 'every minimum', + $220 EXTRA on 'two hundred' | BOTH TRAINS · $800 EVERY MONTH · MONTH 1: $580 MINIMUMS · + $220 EXTRA |
+| 5 | 0:13.9 | 2.4s | Avalanche: extra goes to the highest rate first. | the upper train AVALANCHE: order discs 1-3-2 on the wagons' lamp irons, the gold EXTRA flag on the CARD wagon (24%) on 'highest rate' | AVALANCHE · TOP RATE FIRST · 1 · 2 · 3 · EXTRA |
+| 6 | 0:16.6 | 1.9s | Snowball: the smallest balance first. | down to the lower train SNOWBALL: discs 3-2-1, the gold EXTRA flag on the LOAN wagon ($2,000, the smallest heap) on 'smallest' | SNOWBALL · SMALLEST DEBT FIRST · 1 · 2 · 3 · EXTRA |
+| 7 | 0:18.7 | 2.0s | Clear one, and its payment rolls into the next. | both trains pull away together, one milepost a month; the heaps shrink with the model's balances; a chalk arrow shows the EXTRA flag's next stop | MONTH 1 … 6 · ITS PAYMENT ROLLS ON |
+| 8 | 0:21.0 | 2.4s | Month 7: the snowball clears its first debt. | milepost 7 on the lower line: the snowball's LOAN wagon is empty, lifts off the train; a green PAID OFF · MONTH 7 board is planted; the EXTRA flag rolls to the CAR wagon | 7 · PAID OFF · MONTH 7 · FIRST WIN |
+| 9 | 0:23.6 | 2.0s | The avalanche waits until month 24, | the race runs on (snowball's CAR wagon goes at 18); at milepost 24 the avalanche's CARD and LOAN wagons lift off together: PAID OFF · MONTH 24 | 18 · 24 · PAID OFF · MONTH 24 |
+| 10 | 0:25.8 | 3.4s | but it's debt-free in 27 months. Snowball: 28. | the avalanche engine stops at its buffer: DEBT-FREE · MONTH 27 on 'twenty-seven'; the snowball one milepost later: MONTH 28 | DEBT-FREE · MONTH 27 · MONTH 28 |
+| 11 | 0:29.6 | 3.2s | Interest: about $3,300 versus $4,300. | the two interest bins of red embers, to scale: empty plates until spoken, then $3,302 lands on 'thirty-three', $4,303 on 'forty-three'; the ABOUT $1,000 MORE bracket | INTEREST PAID · $3,302 · $4,303 · ABOUT $1,000 MORE |
+| 12 | 0:33.2 | 4.1s | A Northwestern study linked closing accounts, whatever their balance, to clearing all debt. | right to the terminus wall: an enamel NOTICE board, NORTHWESTERN UNIVERSITY · GAL & McSHANE (2012) · CLOSING ACCOUNTS, BIG OR SMALL, LINKED TO PAYING OFF ALL DEBT · A LINK, NOT PROOF | NORTHWESTERN UNIVERSITY · GAL & MCSHANE (2012) · CLOSING ACCOUNTS · BIG OR SMALL · LINKED TO PAYING OFF ALL DEBT · A LINK, NOT PROOF |
+| 13 | 0:37.6 | 3.0s | Lowest cost? Avalanche. Quick wins? Snowball. | two platform signs light in turn: LOWEST COST → AVALANCHE (blue), QUICK WINS → SNOWBALL (warm) | LOWEST COST · AVALANCHE · QUICK WINS · SNOWBALL |
+| 14 | 0:40.9 | 2.4s | Next year, the best plan is the one you finish. | painted on the terminus wall: BEST PLAN? / ONE YOU'LL FINISH; then back left onto the frame-0 picture (the loop) | BEST PLAN? · ONE YOU'LL FINISH |

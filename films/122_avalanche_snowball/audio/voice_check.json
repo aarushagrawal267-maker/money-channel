@@ -1,0 +1,100 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Same debts, same budget: one plan costs a thousand dollars more.",
+  " Same debts, same budget. One plan costs $1,000 more."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "An example: a credit card at twenty-four percent,",
+  " An example, a credit card at 24%."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "a car loan at seven, a personal loan at twelve.",
+  " A car loan at 7, a personal loan at 12."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Eight hundred a month: every minimum, plus two hundred twenty extra.",
+  " 800 a month, every minimum plus 220 extra."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Avalanche: extra goes to the highest rate first.",
+  " Avalanche extra goes to the highest rate first."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Snowball: the smallest balance first.",
+  " Snowball, the smallest balance first."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "Clear one, and its payment rolls into the next.",
+  " clear one, and its payment rolls into the next."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "Month seven: the snowball clears its first debt.",
+  " Month 7, the snowball clears its first debt."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "The avalanche waits until month twenty-four,",
+  " The avalanche waits until month 24."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "but it's debt-free in twenty-seven months. Snowball: twenty-eight.",
+  " But it's debt-free in 27 months.  Snowball 28."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "Interest: about thirty-three hundred versus forty-three hundred.",
+  " interest about 3300 versus 4300."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "A Northwestern study linked closing accounts, whatever their balance, to clearing all debt.",
+  " A Northwestern study linked closing accounts, whatever their balance, to clearing all debt."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "Lowest cost? Avalanche. Quick wins? Snowball.",
+  " Lowest cost?  Avalanche.  Quick wins?  Snowball."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "Next year, the best plan is the one you finish.",
+  " Next year, the best plan is the one you finish."
+ ]
+]

@@ -1,0 +1,6 @@
+sign.ttf: Anton Regular (Vernon Adams), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf
+sten.ttf: Saira Stencil One (Omnibus-Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sairastencilone/SairaStencilOne-Regular.ttf
+note.ttf: Fira Sans Extra Condensed Bold (Mozilla / Carrois), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/firasansextracondensed/FiraSansExtraCondensed-Bold.ttf
+notes.ttf: Fira Sans Condensed SemiBold (Mozilla / Carrois), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/firasanscondensed/FiraSansCondensed-SemiBold.ttf
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

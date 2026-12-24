@@ -1,0 +1,10 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [],
+ "illustrations": [
+  "Everything on screen is drawn in code for this film (make_board.py, scene.py): the two railway lines, the blue-brick retaining wall, the dawn sky and skyline, the steam tank engines AVALANCHE and SNOWBALL, the coal wagons, the enamel signs, the green PAID OFF tags, the ember troughs and the terminus wall. It is an illustration; no photos are used.",
+  "The household is an example (the old spec 070's), not a real person. To scale: each wagon's coal heap is that debt's balance at that month (facts.track(), one scale for every wagon, $9,000 = the full card heap); the two interest troughs' lengths are to scale with each other ($3,302 vs $4,303). One white tick post = one month.",
+  "The study notice quotes no sentence from the paper: it states the finding as the old spec did (closing accounts, regardless of balance, linked to paying off all debt) and says A LINK, NOT PROOF."
+ ]
+}
