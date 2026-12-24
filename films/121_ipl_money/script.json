@@ -1,0 +1,190 @@
+{
+ "title": "How Does the IPL Make Money? The $6.2 Billion Answer",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$6.2 billion. Just to show five seasons of cricket.",
+     "spoken": "Six point two billion dollars. Just to show five seasons of cricket.",
+     "hero": "frame 0: the top panel of an old hand-operated cricket scoreboard (green painted timber): sign-written IPL · TV + STREAMING RIGHTS · 2023-27; $6.2B hung on gold number plates; THE RIGHT TO SHOW / plate 5 SEASONS / OF CRICKET; a row of bulbs chases on 'Six'",
+     "typed": "IPL · TV + STREAMING RIGHTS · 2023-27 · $6.2B · THE RIGHT TO SHOW · 5 · SEASONS · OF CRICKET · $ AT THE JUNE 2022 RATE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_league",
+   "lines": [
+    {
+     "id": 2,
+     "text": "That's the IPL, India's top cricket league.",
+     "spoken": "That's the IPL, India's top cricket league.",
+     "hero": "down to B: the operator's window shutter slides up on the floodlit IPL stadium photo; a cream name board IPL slides along its rail; INDIAN PREMIER LEAGUE painted; TOP LEAGUE IN INDIAN CRICKET flips over on 'top'",
+     "typed": "IPL · INDIAN PREMIER LEAGUE · TOP LEAGUE IN INDIAN CRICKET",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_rupees",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In rupees, that's over 48,000 crore, for TV and streaming.",
+     "spoken": "In rupees, that's over forty-eight thousand crore, for TV and streaming.",
+     "hero": "down to C: IN RUPEES; empty plate slots until 'forty-eight', then ₹48,390 drops onto its hooks, CR painted beside; TV + STREAMING · SEASONS 2023-27; 1 CRORE = 10 MILLION; BCCI · JUNE 15, 2022",
+     "typed": "IN RUPEES · ₹48,390 · CR · TV + STREAMING · SEASONS 2023-27 · 1 CRORE = 10 MILLION · BCCI · JUNE 15, 2022",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T04_triple",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Almost three times the previous deal.",
+     "spoken": "Almost three times the previous deal.",
+     "hero": "C, lower: two rows of tally plates, one plate = ₹2,000 crore: 2018-22 ₹16,348 CR (8.2 plates), 2023-27 ₹48,390 CR (24.2 plates); three brackets, each the old row's length, under the new row; 2.96× lands on 'three'",
+     "typed": "2018-22 · ₹16,348 CR · 2023-27 · ₹48,390 CR · ONE PLATE = ₹2,000 CR · 2.96× · 1 · 2 · 3",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_why",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Why? Huge crowds watch, and advertisers pay to reach them.",
+     "spoken": "Why? Huge crowds watch, and advertisers pay to reach them.",
+     "hero": "down to D: WHY? flips over; a second operator's window opens on a stadium crowd waving Indian flags (photo: Cricket World Cup 2015); a cream board MILLIONS WATCH, a painted arrow down, a gold board ADVERTISERS PAY",
+     "typed": "WHY? · MILLIONS WATCH · ADVERTISERS PAY · PHOTO: CRICKET WORLD CUP 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_tata",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Then Tata pays to put its name on it.",
+     "spoken": "Then Tata pays to put its name on it.",
+     "hero": "right to E: TITLE SPONSOR painted over an empty rail; on 'name' a cream board TATA IPL (plain lettering) slides along the rail and knocks home",
+     "typed": "TITLE SPONSOR · TATA IPL",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T07_price",
+   "lines": [
+    {
+     "id": 7,
+     "text": "₹2,500 crore, about $300 million, over five seasons.",
+     "spoken": "Two thousand five hundred crore rupees, about three hundred million dollars, over five seasons.",
+     "hero": "E: ₹2,500 drops onto its hooks on 'Two thousand', CR beside; $300M on 'three hundred'; 5 SEASONS · 2024-28 flips over on 'five seasons'; BCCI / IPL · REUTERS · JAN 20, 2024 · $ AT THE JAN 2024 RATE",
+     "typed": "₹2,500 · CR · $300M · 5 SEASONS · 2024-28 · BCCI / IPL · REUTERS · JAN 20, 2024 · $ AT THE JAN 2024 RATE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_twist",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Now the twist: that money goes to India's cricket board first.",
+     "spoken": "Now the twist: that money goes to India's cricket board first.",
+     "hero": "up to F: THE TWIST painted on; boards TV + STREAMING and TATA at the bottom, painted arrows run up into a big board BCCI on 'cricket board': BOARD OF CONTROL FOR CRICKET IN INDIA · SELLS THE RIGHTS",
+     "typed": "THE TWIST · TV + STREAMING · TATA · BCCI · BOARD OF CONTROL FOR CRICKET IN INDIA · SELLS THE RIGHTS",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T09_teams",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Teams get a share, plus their own sponsors and ticket sales.",
+     "spoken": "Teams get a share, plus their own sponsors and ticket sales.",
+     "hero": "F, upper: an arrow from BCCI up to a board TEAMS; A SHARE flips over on 'share', + OWN SPONSORS on 'sponsors', + TICKETS on 'ticket'",
+     "typed": "TEAMS · A SHARE · + OWN SPONSORS · + TICKETS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_rcb",
+   "lines": [
+    {
+     "id": 10,
+     "text": "In March, a deal valued Bengaluru's team at about $1.8 billion.",
+     "spoken": "In March, a deal valued Bengaluru's team at about one point eight billion dollars.",
+     "hero": "up to G: ONE TEAM; the board ROYAL CHALLENGERS BENGALURU slides in on 'Bengaluru's'; empty slots until 'one point eight', then $1.78B and ₹16,660 CR drop onto their hooks; DEAL ANNOUNCED MARCH 2026 · SUBJECT TO APPROVALS; UNITED SPIRITS FILING, MARCH 24, 2026 · $ AT THE MARCH 2026 RATE",
+     "typed": "ONE TEAM · ROYAL CHALLENGERS BENGALURU · $1.78B · ₹16,660 · CR · DEAL ANNOUNCED MARCH 2026 · SUBJECT TO APPROVALS · UNITED SPIRITS FILING, MARCH 24, 2026 · $ AT THE MARCH 2026 RATE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: own what millions want to watch,",
+     "spoken": "The lesson: own what millions want to watch,",
+     "hero": "up to H: THE LESSON; OWN WHAT / MILLIONS WATCH sign-written on in cream",
+     "typed": "THE LESSON · OWN WHAT MILLIONS WATCH",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T12_sell",
+   "lines": [
+    {
+     "id": 12,
+     "text": "and sell access to it.",
+     "spoken": "And sell access to it.",
+     "hero": "H: SELL ACCESS. in gold on 'sell'; the panel's bulbs chase all the way round",
+     "typed": "SELL ACCESS.",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "That's why broadcasters paid...",
+     "spoken": "That's why broadcasters paid...",
+     "hero": "every panel lights again; the camera pulls back over the whole scoreboard (HOW DOES THE IPL MAKE MONEY? painted across its top), then pushes left into the frame-0 key of the hook (the Short loops into line 1)",
+     "typed": "HOW DOES THE IPL MAKE MONEY?",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 057_ipl_money (owner order: no new research). The constants, their source comments and every assert are copied from pipeline/specs/057_ipl_money.py; facts.py re-runs them and pins every on-screen string.",
+  "BCCI media advisory, June 15, 2022 ('BCCI announces the successful bidders for acquiring the media rights for the IPL seasons 2023-2027'): 'cumulative INR 48,390.32 crores' for seasons 2023 to 2027 (TV + digital packages). -> line 1 'five seasons', line 3 'over 48,000 crore, for TV and streaming' (₹48,390 CR on screen).",
+  "ESPNcricinfo, '196%, 2, $950m - the key numbers from a record-breaking IPL rights auction' (June 2022): about INR 48,390.5 crore = 'US$ 6.2 billion approx' (at the 2022 exchange rate); '2.96 times' the previous (2018-22) deal of INR 16,347.5 crore. -> line 1 '$6.2 billion' (with '$ AT THE JUNE 2022 RATE' on screen), line 4 'almost three times the previous deal' (48,390.32 / 16,347.5 = 2.96; ₹16,348 CR and 2.96× on screen).",
+  "BCCI / IPL media advisory, Jan 20, 2024 ('Tata Group secures title sponsorship rights for IPL 2024-28'): INR 2,500 crore for five seasons; Reuters (Jan 20, 2024): '$300 million'. -> lines 6-7 (Tata as plain lettering only; no logo).",
+  "United Spirits (Diageo's Indian unit) stock-exchange filing, Mar 24, 2026, as reported by ThePrint, Outlook Business and Sportcal (Mar 24-25, 2026): sale of 100% of Royal Challengers Sports Pvt Ltd (RCB's IPL + WPL teams) to a consortium of Aditya Birla Group, Times of India Group, Bolt Ventures and Blackstone for Rs 16,660 crore ($1.78 billion); subject to approvals (BCCI). -> line 10 'In March, a deal valued Bengaluru's team at about $1.8 billion' ($1.78B and ₹16,660 CR on screen, SUBJECT TO APPROVALS). We say 'a deal valued' the team, not that the sale has closed.",
+  "BCCI media advisory, Oct 25, 2021: two new teams, RPSG Ventures - Lucknow for 'INR 7090 crores' (description only; the RCB deal is more than twice that).",
+  "Teams' share: ESPNcricinfo (2018) reported that franchises receive 50% of the BCCI's central rights income (45% fixed + 5% by league position) for the 2018-22 cycle. Not shown as a number (current split not published): line 9 says only 'Teams get a share'; the description names the 50% as the 2018-22 cycle's figure.",
+  "Old spec script (kept): 'Why? Huge crowds watch, and advertisers pay to reach them.' (line 5), 'that money goes to the cricket board first' (line 8), 'Teams get a share, plus their own sponsors and ticket sales' (line 9), 'The lesson: own what millions want to watch, and sell access to it.' (lines 11-12).",
+  "Dollar figures use the exchange rate at the time of each deal (implied ~78 Rs/$ June 2022, ~83 Jan 2024, ~94 Mar 2026; old spec asserts). On screen in small type next to each $ figure and in the fixed line; also in the description. 1 crore = 10 million (on screen at line 3).",
+  "To scale: line 4 one tally plate = ₹2,000 crore (2018-22: 8.17 plates; 2023-27: 24.20 plates); each bracket under the new row is the old row's length (the third ends just past the new row: 2.96, not 3).",
+  "Photos: the IPL stadium at night (Flickr 'IPL-5', ramnath bhat, CC BY 2.0) at line 2; a crowd waving Indian flags (Flickr 'Cricket World Cup 2015', Visit Victoria, CC BY 2.0) at line 5, labelled on screen as a World Cup 2015 photo so it is not taken for an IPL crowd.",
+  "Hard rules kept: no betting or fantasy-app angle, no investment advice, no team or league logos (team, league and sponsor names in plain lettering only).",
+  "Voice: Chatterbox reads plain words; numbers are words in 'spoken'; captions show 'text'.",
+  "Line 12 was first voiced 'and sell access to it.'; small.en and medium.en (beam 5) both heard 'Sell access to it.' (the soft leading 'and'). Re-voiced 24 Dec as 'And sell access to it.' with Chatterbox seed 12002 (the tool's third attempt for line 12; tested in scratch vt3/ with four variants): small.en and medium.en both hear 'and sell access to it.'. The take was swapped in and the narration rebuilt with KEEP_TAKES=1."
+ ]
+}

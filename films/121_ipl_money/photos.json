@@ -1,0 +1,37 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "An IPL stadium under floodlights at night, the stands full (Flickr: 'IPL-5'), shown through the scoreboard's operator window (line 2)",
+   "kind": "photo",
+   "file": "P01_ipl_stadium_floodlights.jpg",
+   "asset": "ipl_stadium_floodlights",
+   "credit": "ramnath bhat",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/31341155@N07/6911345138",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A stadium crowd waving Indian flags at the 2015 Cricket World Cup (Flickr: 'Cricket World Cup 2015'), shown through the second operator window (line 5) and labelled as a World Cup photo",
+   "kind": "photo",
+   "file": "P02_cricket_fans_india_flags.jpg",
+   "asset": "cricket_fans_india_flags",
+   "credit": "Visit Victoria",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/49768282@N04/16432255010",
+   "license_ok": true
+  }
+ ],
+ "recreations": [],
+ "illustrations": [
+  "Everything on screen except photos P01-P02 is drawn in code for this film (make_board.py, scene.py): the hand-operated scoreboard (painted timber boards), its steel number plates, brass hooks, cream name boards on steel rails, flap boards, the operator's windows and shutters, marquee bulbs, painted arrows and sign-written words. It is an illustration, not a real scoreboard.",
+  "No team, league or sponsor logo is drawn: IPL, TATA IPL, BCCI and ROYAL CHALLENGERS BENGALURU appear only as plain lettering.",
+  "To scale: the tally plates at line 4, one plate = ₹2,000 crore (2018-22: 8.17 plates; 2023-27: 24.20 plates); each bracket under the new row is the old row's length.",
+  "P02 shows a crowd at the 2015 Cricket World Cup (labelled on screen), not an IPL crowd; it illustrates 'huge crowds watch'.",
+  "Every figure on screen comes from facts.py (the old spec 057's constants and asserts)."
+ ]
+}

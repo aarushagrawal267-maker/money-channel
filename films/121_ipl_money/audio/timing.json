@@ -1,0 +1,125 @@
+{
+  "total_duration": 40.57,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$6.2 billion. Just to show five seasons of cricket.",
+      "vo": "Six point two billion dollars. Just to show five seasons of cricket.",
+      "start": 0.3,
+      "end": 3.679,
+      "duration": 3.379
+    },
+    {
+      "id": 2,
+      "scene": "T02_league",
+      "caption": "That's the IPL, India's top cricket league.",
+      "vo": "That's the IPL, India's top cricket league.",
+      "start": 4.029,
+      "end": 6.311,
+      "duration": 2.282
+    },
+    {
+      "id": 3,
+      "scene": "T03_rupees",
+      "caption": "In rupees, that's over 48,000 crore, for TV and streaming.",
+      "vo": "In rupees, that's over forty-eight thousand crore, for TV and streaming.",
+      "start": 6.611,
+      "end": 10.429,
+      "duration": 3.819
+    },
+    {
+      "id": 4,
+      "scene": "T04_triple",
+      "caption": "Almost three times the previous deal.",
+      "vo": "Almost three times the previous deal.",
+      "start": 10.679,
+      "end": 12.297,
+      "duration": 1.618
+    },
+    {
+      "id": 5,
+      "scene": "T05_why",
+      "caption": "Why? Huge crowds watch, and advertisers pay to reach them.",
+      "vo": "Why? Huge crowds watch, and advertisers pay to reach them.",
+      "start": 12.597,
+      "end": 15.824,
+      "duration": 3.227
+    },
+    {
+      "id": 6,
+      "scene": "T06_tata",
+      "caption": "Then Tata pays to put its name on it.",
+      "vo": "Then Tata pays to put its name on it.",
+      "start": 16.124,
+      "end": 18.014,
+      "duration": 1.89
+    },
+    {
+      "id": 7,
+      "scene": "T07_price",
+      "caption": "\u20b92,500 crore, about $300 million, over five seasons.",
+      "vo": "Two thousand five hundred crore rupees, about three hundred million dollars, over five seasons.",
+      "start": 18.264,
+      "end": 22.743,
+      "duration": 4.479
+    },
+    {
+      "id": 8,
+      "scene": "T08_twist",
+      "caption": "Now the twist: that money goes to India's cricket board first.",
+      "vo": "Now the twist: that money goes to India's cricket board first.",
+      "start": 23.043,
+      "end": 25.867,
+      "duration": 2.824
+    },
+    {
+      "id": 9,
+      "scene": "T09_teams",
+      "caption": "Teams get a share, plus their own sponsors and ticket sales.",
+      "vo": "Teams get a share, plus their own sponsors and ticket sales.",
+      "start": 26.117,
+      "end": 29.018,
+      "duration": 2.901
+    },
+    {
+      "id": 10,
+      "scene": "T10_rcb",
+      "caption": "In March, a deal valued Bengaluru's team at about $1.8 billion.",
+      "vo": "In March, a deal valued Bengaluru's team at about one point eight billion dollars.",
+      "start": 29.318,
+      "end": 33.272,
+      "duration": 3.954
+    },
+    {
+      "id": 11,
+      "scene": "T11_lesson",
+      "caption": "The lesson: own what millions want to watch,",
+      "vo": "The lesson: own what millions want to watch,",
+      "start": 33.622,
+      "end": 35.942,
+      "duration": 2.32
+    },
+    {
+      "id": 12,
+      "scene": "T12_sell",
+      "caption": "and sell access to it.",
+      "vo": "And sell access to it.",
+      "start": 36.142,
+      "end": 37.401,
+      "duration": 1.259
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "That's why broadcasters paid...",
+      "vo": "That's why broadcasters paid...",
+      "start": 37.701,
+      "end": 39.37,
+      "duration": 1.669
+    }
+  ]
+}

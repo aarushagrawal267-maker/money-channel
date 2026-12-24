@@ -175,3 +175,6 @@
 - 120 WeWork (old 052; look "the office tower at night", face-on facade, lit windows spell the figures and draw the
   bars at $100M / $1B a window, a red IPO banner unrolls and is pulled) uploaded https://youtu.be/cgG0giqsr60, airs
   Thu 31 Dec 06:30 IST. Next: 121 IPL money (old 057, Thu 18:30), then avalanche vs snowball (old 070, Thu 22:30).
+- 121 IPL money (old 057; look "the hand-operated cricket scoreboard", green timber boards, steel number plates
+  dropping onto brass hooks, cream name boards, marquee bulbs) uploaded https://youtu.be/taSNVsOXiA4, airs Thu 31 Dec
+  18:30 IST. Next: 122 avalanche vs snowball (old 070, Thu 22:30).
