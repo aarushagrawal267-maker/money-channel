@@ -638,163 +638,163 @@
      "id": 86,
      "text": "One number: the price-to-rent ratio. The price, divided by a full year of rent.",
      "spoken": "One number: the price-to-rent ratio. The price, divided by a full year of rent.",
-     "hero": "ch6 A: PRICE ÷ (RENT × 12)",
-     "typed": "PRICE ÷ (RENT × 12)"
+     "hero": "ch6 A: THE BIGGEST NUMBER (1A's tease, paid off; lit as the station arrives, a dashed marigold loop round it); PRICE ÷ (RENT × 12) lights word by word: PRICE on 'price', ÷ on 'divided', (RENT × 12) on 'year'",
+     "typed": "THE BIGGEST NUMBER · FROM THE START: 5 YEARS OR 20? · PRICE ÷ (RENT × 12) =  · THE PRICE · A YEAR'S RENT"
     },
     {
      "id": 87,
      "text": "Here, $421,900, over about $27,000: about 15.7.",
      "spoken": "Here, four hundred twenty-one thousand nine hundred, over about twenty-seven thousand: about fifteen point seven.",
-     "hero": "ch6 A: $421,900 ÷ $26,916 = 15.7",
-     "typed": "$421,900 ÷ $26,916 = 15.7"
+     "hero": "ch6 A: $421,900 lands on 'four' (the price as one terracotta strip sews on), indigo patches of a year's rent sew under it from 'over', $26,916 on 'twenty-seven', 15.7 on 'fifteen' (a ping) with PRICE-TO-RENT RATIO and × 15.7 at the strip's end",
+     "typed": "$421,900 ÷ $26,916 = 15.7 · PRICE-TO-RENT RATIO · × 15.7 · PRICE: NAR MEDIAN, OCT 2026 · RENT: ZILLOW, OCT 2026, $2,243 × 12 = $26,916 · ONE SCALE"
     },
     {
      "id": 88,
      "text": "Keep the same rent, and change only the price.",
      "spoken": "Keep the same rent, and change only the price.",
-     "hero": "ch6 B: the same rent strip, the price strip slides",
-     "typed": "SAME RENT $2,243"
+     "hero": "ch6 B: five rows laid out dim (a house block, the ratio, the price, 30 chalk year stitches, the break-even); 15.7 × ($421,900, this example) lights on 'same', its 20 stitches sew and ≈ 20 YEARS · THIS EXAMPLE lights in a dashed marigold loop (frame 0's picture again); THE PRICE column lights on 'price'",
+     "typed": "SAME RENT · $2,243 A MONTH · ANOTHER PRICE · RATIO · THE PRICE · BREAK-EVEN · ONE STITCH = ONE YEAR · 15.7 × · $421,900 · ≈ 20 YEARS · THIS EXAMPLE"
     },
     {
      "id": 89,
      "text": "At twelve times a year's rent, break-even drops to about five years. At ten times, about three.",
      "spoken": "At twelve times a year's rent, break-even drops to about five years. At ten times, about three.",
-     "hero": "ch6 B: 12× ≈ 5 YEARS, 10× ≈ 3 YEARS (year stitches, as at frame 0)",
-     "typed": "12× · ≈ 5 YEARS · 10× · ≈ 3 YEARS"
+     "hero": "ch6 B: 12 × ($322,992) lights on 'twelve', its 5 stitches sew into ≈ 5 YEARS on 'five'; 10 × ($269,160) on 'ten', 3 stitches, ≈ 3 YEARS on 'three'",
+     "typed": "12 × · $322,992 · ≈ 5 YEARS · 10 × · $269,160 · ≈ 3 YEARS"
     },
     {
      "id": 90,
      "text": "At fourteen, about ten. At eighteen, the buyer doesn't catch up within thirty years.",
      "spoken": "At fourteen, about ten. At eighteen, the buyer doesn't catch up within thirty years.",
-     "hero": "ch6 B: 14× ≈ 10, 15.7× (this example) ≈ 20, 18× NOT WITHIN 30",
-     "typed": "14× · ≈ 10 YEARS · 18× · 30+"
+     "hero": "ch6 B: 14 × ($376,824) on 'fourteen', 10 stitches, ≈ 10 YEARS on 'ten'; 18 × ($484,488) on 'eighteen': all 30 stitches sew in grey and NOT WITHIN 30 YEARS lands on 'thirty'",
+     "typed": "14 × · $376,824 · ≈ 10 YEARS · 18 × · $484,488 · NOT WITHIN 30 YEARS"
     },
     {
      "id": 91,
      "text": "Real cities show the same spread. Zillow's own national estimate, from June: about six years.",
      "spoken": "Real cities show the same spread. Zillow's own national estimate, from June: about six years.",
-     "hero": "ch6 C: ZILLOW · JUN 4, 2026: US ≈ 6 YEARS",
-     "typed": "ZILLOW · JUN 4, 2026 · US ≈ 6 YEARS"
+     "hero": "ch6 C: BREAK-EVEN ON ONE TAPE: a tape measure of years 0-30 (then 30+), Zillow's places laid out above it, this film's model below; THIS FILM'S EXAMPLE ≈ 20 YEARS (AT $421,900, NAR'S MEDIAN) pinned on 'spread'; THE U.S. on 'Zillow's', ≈ 6 YEARS lands on 'six' and its pin drops",
+     "typed": "BREAK-EVEN ON ONE TAPE · ZILLOW · RENT OR BUY · JUN 4, 2026 · ABOVE: ZILLOW · BELOW: THIS FILM · THE U.S. · ≈ 6 YEARS · THIS FILM'S EXAMPLE · ≈ 20 YEARS · AT $421,900, NAR'S MEDIAN"
     },
     {
      "id": 92,
      "text": "It uses Zillow's own assumptions, not given in its release, and a lower typical home value.",
      "spoken": "It uses Zillow's own assumptions, not given in its release, and a lower typical home value.",
-     "hero": "ch6 C: ASSUMPTIONS NOT PUBLISHED; ZHVI $364,812 (OCT 2026, INCL. CONDOS)",
-     "typed": "$364,812 · ZHVI · OCT 2026"
+     "hero": "ch6 C: ITS ASSUMPTIONS ARE NOT GIVEN lights under ≈ 6 YEARS on 'assumptions'; AT $364,812, ZILLOW'S VALUE lights on 'lower' (the note: ZILLOW HOME VALUE INDEX · OCT 2026 · INCLUDES CONDOS)",
+     "typed": "ITS ASSUMPTIONS ARE NOT GIVEN · AT $364,812, ZILLOW'S VALUE · $364,812: ZILLOW HOME VALUE INDEX · OCT 2026 · INCLUDES CONDOS"
     },
     {
      "id": 93,
      "text": "Plug that value into this model, and break-even comes in around nine years.",
      "spoken": "Plug that value into this model, and break-even comes in around nine years.",
-     "hero": "ch6 C: THIS MODEL AT $364,812: ≈ 9 YEARS",
-     "typed": "≈ 9 YEARS"
+     "hero": "ch6 C: THIS FILM'S MODEL lights on 'model'; ≈ 9 YEARS lands on 'nine' and its pin drops below the tape at 9",
+     "typed": "THIS FILM'S MODEL · ≈ 9 YEARS"
     },
     {
      "id": 94,
      "text": "In Columbus, Ohio, about four. In San Diego, over twenty-three. In San Francisco and San Jose, never.",
      "spoken": "In Columbus, Ohio, about four. In San Diego, over twenty-three. In San Francisco and San Jose, never.",
-     "hero": "ch6 D: Zillow metros: COLUMBUS 4.1 · SAN DIEGO 23.3 · SF / SAN JOSE / NEW ORLEANS NEVER (WITHIN 30 YEARS)",
-     "typed": "COLUMBUS, OH 4.1 · SAN DIEGO 23.3 · NEVER"
+     "hero": "ch6 C: COLUMBUS, OH 4.1 YEARS on 'four', SAN DIEGO 23.3 YEARS on 'twenty-three', SAN FRANCISCO · SAN JOSE / AND NEW ORLEANS: NEVER on 'never' (its pin in the 30+ end of the tape)",
+     "typed": "COLUMBUS, OH · 4.1 YEARS · SAN DIEGO · 23.3 YEARS · SAN FRANCISCO · SAN JOSE · NEVER · AND NEW ORLEANS · THE CITIES: ZILLOW'S METRO ESTIMATES, SAME RELEASE"
     },
     {
      "id": 95,
      "text": "Other dials matter too. A six percent mortgage rate: about nine years.",
      "spoken": "Other dials matter too. A six percent mortgage rate: about nine years.",
-     "hero": "ch6 E: the dials: RATE 6% · 9 YEARS",
-     "typed": "RATE 6% · 9 YEARS"
+     "hero": "ch6 D: OTHER DIALS: three sewing-machine dials laid out (their centres light on 'dials'); the MORTGAGE RATE dial turns from 7.28% to 6% on 'six', ≈ 9 YEARS lands on 'nine'",
+     "typed": "OTHER DIALS · BREAK-EVEN IF ONE CHANGES · THIS FILM'S MODEL · MORTGAGE RATE · THIS FILM: 7.28% · 6% · ≈ 9 YEARS"
     },
     {
      "id": 96,
      "text": "Prices growing two percent a year: about thirty. Investments earning seven percent: the renter stays ahead.",
      "spoken": "Prices growing two percent a year: about thirty. Investments earning seven percent: the renter stays ahead.",
-     "hero": "ch6 E: PRICES +2% · 30; RETURNS 7% · RENTER AHEAD 30+ (also +4% · 10, 5% · 14 on screen)",
-     "typed": "+2% · 30 YEARS · 7% · 30+"
+     "hero": "ch6 D: HOME PRICES turns +3% -> +2% on 'two', ≈ 30 YEARS on 'thirty' (+4%: ≈ 10 YEARS); INVESTMENTS turns 6% -> 7% on 'seven', RENTER AHEAD on 'ahead' (IN ALL 30 YEARS; 5%: ≈ 14 YEARS)",
+     "typed": "HOME PRICES · THIS FILM: +3% · +2% · ≈ 30 YEARS · +4%: ≈ 10 YEARS · INVESTMENTS · THIS FILM: 6% · 7% · RENTER AHEAD · IN ALL 30 YEARS · 5%: ≈ 14 YEARS"
     },
     {
      "id": 97,
      "text": "From three years to more than thirty, from small changes.",
      "spoken": "From three years to more than thirty, from small changes.",
-     "hero": "ch6 E: the range 3 -> 30+ as one long stitched ruler",
-     "typed": "3 · 30+"
+     "hero": "ch6 D: the range: 30 year stitches sew on 'From', a marigold bracket from ≈ 3 YEARS ('three') to 30+ YEARS ('thirty')",
+     "typed": "≈ 3 YEARS · 30+ YEARS · BREAK-EVEN, ACROSS THIS CHAPTER · ONE STITCH = ONE YEAR"
     },
     {
      "id": 98,
      "text": "So anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.",
      "spoken": "So anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.",
-     "hero": "ch6 E: P06 (an apartment building, photo)",
-     "typed": ""
+     "hero": "ch6 D: the indigo house at the long end lights on 'renting' (RENTING), the terracotta house at the short end on 'buying' (BUYING); EITHER CAN WIN · THE NUMBERS DECIDE on 'math' (the quote is not typed)",
+     "typed": "RENTING · BUYING · EITHER CAN WIN · THE NUMBERS DECIDE · ONE INPUT CHANGED AT A TIME, ALL ELSE AS IN CHAPTERS I–V"
     },
     {
      "id": 99,
      "text": "Before you sign, ask five questions.",
      "spoken": "Before you sign, ask five questions.",
-     "hero": "ch6 F: FIVE QUESTIONS (a sampler with five rows, laid out dark)",
-     "typed": "FIVE QUESTIONS"
+     "hero": "ch6 E: FIVE QUESTIONS: a big linen sampler, five rows laid out dim (a chalk ring, the question, a picture); the numerals 1-5 light in turn on 'five'",
+     "typed": "FIVE QUESTIONS · GENERAL, NOT ADVICE · 1 · 2 · 3 · 4 · 5 · THE OLD QUESTIONS, ASKED OF THIS EXAMPLE · NO LENDER, AGENT OR PRODUCT IS RECOMMENDED"
     },
     {
      "id": 100,
      "text": "How long will you stay? Short stays usually favor renting: sell after five years, and this buyer is about $43,000 behind.",
      "spoken": "How long will you stay? Short stays usually favor renting: sell after five years, and this buyer is about forty-three thousand behind.",
-     "hero": "ch6 F: 1 · HOW LONG YOU STAY · −$43K IN YEAR 5",
-     "typed": "1 · −$43K"
+     "hero": "ch6 E: row 1's ring is sewn and HOW LONG YOU STAY lights; 42.9 indigo buttons (5B's lead) sew in on 'five', THE BUYER, SOLD IN YEAR 5; −$43K lands on 'forty-three'",
+     "typed": "1 · HOW LONG YOU STAY · −$43K · THE BUYER, SOLD IN YEAR 5"
     },
     {
      "id": 101,
      "text": "What's the price-to-rent ratio where you live?",
      "spoken": "What's the price-to-rent ratio where you live?",
-     "hero": "ch6 F: 2 · PRICE ÷ A YEAR OF RENT",
-     "typed": "2"
+     "hero": "ch6 E: row 2: PRICE ÷ A YEAR'S RENT, LOCALLY; A's strip and its patches of rent sew in small, 15.7 HERE on 'ratio' (THIS FILM'S EXAMPLE)",
+     "typed": "2 · PRICE ÷ A YEAR'S RENT, LOCALLY · 15.7 · HERE · THIS FILM'S EXAMPLE"
     },
     {
      "id": 102,
      "text": "What's the full monthly cost? Count interest, tax, insurance, repairs, and what your cash could earn.",
      "spoken": "What's the full monthly cost? Count interest, tax, insurance, repairs, and what your cash could earn.",
-     "hero": "ch6 F: 3 · THE FULL MONTHLY COST",
-     "typed": "3"
+     "hero": "ch6 E: row 3: THE WHOLE COST, EACH MONTH; 3E's five grey pieces sew on, one per word ('interest', 'tax', 'insurance', 'repairs', 'earn': the lost return); = $3,406 GONE A MONTH · YEAR ONE",
+     "typed": "3 · THE WHOLE COST, EACH MONTH · = $3,406 · GONE A MONTH · YEAR ONE"
     },
     {
      "id": 103,
      "text": "Can you afford the fees to buy, and to sell?",
      "spoken": "Can you afford the fees to buy, and to sell?",
-     "hero": "ch6 F: 4 · THE FEES IN AND OUT",
-     "typed": "4"
+     "hero": "ch6 E: row 4: THE FEES, IN AND OUT; two door blocks: IN 3% opens on 'buy', OUT 6% on 'sell'; = $42K IF SOLD IN YEAR 5",
+     "typed": "4 · THE FEES, IN AND OUT · IN 3% · OUT 6% · = $42K · IF SOLD IN YEAR 5"
     },
     {
      "id": 104,
      "text": "And if you rent, will you really invest the difference?",
      "spoken": "And if you rent, will you really invest the difference?",
-     "hero": "ch6 F: 5 · INVEST THE GAP",
-     "typed": "5"
+     "hero": "ch6 E: row 5: RENTING? INVEST THE GAP; indigo buttons drop into a pocket from 'invest' (5F); ONLY IF INVESTED on 'really'",
+     "typed": "5 · RENTING? INVEST THE GAP · ONLY IF INVESTED · THE GAP, EVERY MONTH"
     },
     {
      "id": 105,
      "text": "The math leaves things out. Owning brings stability and control.",
      "spoken": "The math leaves things out. Owning brings stability and control.",
-     "hero": "ch6 F: the buyer's house: STABILITY · CONTROL",
-     "typed": "STABILITY · CONTROL"
+     "hero": "ch6 F: NOT IN THE NUMBERS: P07 (row houses, a photo) with a terracotta house block, P06 (an apartment building, a photo) with an indigo one, laid out dim; OWNING and its house on 'Owning', STABILITY on 'stability', CONTROL on 'control'",
+     "typed": "NOT IN THE NUMBERS · OWNING · STABILITY · CONTROL · PHOTO: ROW HOUSES, WASHINGTON, DC (ILLUSTRATIVE) · PHOTO: AN APARTMENT BUILDING (ILLUSTRATIVE)"
     },
     {
      "id": 106,
      "text": "Renting brings flexibility, and the landlord pays for the new roof.",
      "spoken": "Renting brings flexibility, and the landlord pays for the new roof.",
-     "hero": "ch6 F: the renter's house: FLEXIBILITY · NO ROOF BILLS; arrow out to U6",
-     "typed": "FLEXIBILITY",
+     "hero": "ch6 F: RENTING and its house on 'Renting', FLEXIBILITY on 'flexibility'; a marigold patch is sewn onto the indigo house's roof on 'new' and NO ROOF BILLS lights on 'roof'; the thread's arrow out LEFT, into the turn (U6: VI · IT DEPENDS / PRICE ÷ RENT · HOW LONG YOU STAY / AND INVESTING THE GAP) and the lift-off to the whole quilt",
+     "typed": "RENTING · FLEXIBILITY · NO ROOF BILLS",
      "gap_after": 3.2
     },
     {
      "id": 107,
      "text": "Rent versus buy isn't a moral question. It's a math question, and a life question.",
      "spoken": "Rent versus buy isn't a moral question. It's a math question, and a life question.",
-     "hero": "finale: the whole quilt (the end screen: the right 40 % plain floor)",
-     "typed": ""
+     "hero": "finale: the whole quilt left of the middle (the end screen: the right 40 % plain floorboards); on 'math' a glow of marigold light runs the whole thread J1 -> U6 and leaves it lit; on 'life' block 1B (the two households) glows",
+     "typed": "--"
     },
     {
      "id": 108,
      "text": "Run your own numbers before you sign anything.",
      "spoken": "Run your own numbers before you sign anything.",
-     "hero": "finale: the whole quilt, the two houses lit; a closing line under it after the last word",
-     "typed": ""
+     "hero": "finale: on 'numbers' 1B's glow goes out and 6A (the ratio) and 6E (the five questions) glow; after the last word a closing line under the quilt: AN EXAMPLE, NOT ADVICE / YOUR CITY, YOUR STAY, YOUR NUMBERS",
+     "typed": "AN EXAMPLE, NOT ADVICE · YOUR CITY, YOUR STAY, YOUR NUMBERS"
     }
    ]
   }

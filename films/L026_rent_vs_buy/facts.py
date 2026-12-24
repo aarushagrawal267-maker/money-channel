@@ -549,3 +549,47 @@ assert all(ROWS[y][0] > ROWS[y][1] for y in range(1, 19)) and ROWS[19][0] < ROWS
 assert abs(sum(BAL_Y[30:])) < 1e-3                    # year 30: the 360th payment clears the loan
 NW30_GAP = ROWS[30][2] - ROWS[30][3]
 assert int(NW30_R_K[1:-1]) + int(GAP30_S[1:-1]) == 1_034 and round(ROWS[30][2] / 1e3) == 1_034   # $908K + $126K = $1.034M
+
+# ==================================================================== film-only checks (stage 4, 24 Dec 2026: chapter VI and the finale)
+# Arithmetic on the figures above only (no new source); every rounding the screen shows is asserted.
+# ---- chapter 6 A: the ratio, the price measured in years of rent
+YEAR_RENT = 12 * RENT                                 # $26,916 ("about twenty-seven thousand")
+RATIO_PATCHES = PRICE / YEAR_RENT                     # 15.67 patches of a year's rent in the price
+assert abs(RATIO_PATCHES - ratio) < 1e-12 and f"{RATIO_PATCHES:.1f}" == RATIO_V == "15.7"
+RATIO_FORMULA = "PRICE ÷ (RENT × 12)"
+# ---- chapter 6 B: the same rent, the price at 10 / 12 / 14 / 15.7 / 18 years of rent (the old spec's SENS_RATIO runs)
+RATIO_ROWS = []                                       # (ratio label, the price, break-even label, stitches sewn, is this example)
+for x_ in (10, 12, 14):
+    RATIO_ROWS.append((f"{x_} ×", USD(YEAR_RENT * x_), SENS_S[x_], SENS_RATIO[x_], False))
+RATIO_ROWS.append((RATIO_V + " ×", PRICE_S, BE_BASE_S, BE_BASE - 1, True))     # this example: the lines cross 20 -> 21
+RATIO_ROWS.append(("18 ×", USD(YEAR_RENT * 18), SENS_S[18], 0, False))
+assert [r[1] for r in RATIO_ROWS] == ["$269,160", "$322,992", "$376,824", "$421,900", "$484,488"]
+assert RATIO_ROWS[1][1] == PRICE_LOW_S and [r[3] for r in RATIO_ROWS] == [3, 5, 10, 20, 0]
+assert all(breakeven(price=YEAR_RENT * x_) == SENS_RATIO[x_] for x_ in (10, 12, 14, 18))
+# ---- chapter 6 C: Zillow's break-even (its release of Jun 4, 2026; its assumptions not given) and this model at its value
+ZILLOW_PLACES = [("COLUMBUS, OH", ZILLOW_COLUMBUS, ZILLOW_S["COLUMBUS, OH"]), ("THE U.S.", ZILLOW_BE, ZILLOW_S["US"]),
+                 ("SAN DIEGO", ZILLOW_SD, ZILLOW_S["SAN DIEGO"])]
+assert [p[2] for p in ZILLOW_PLACES] == ["4.1 YEARS", "≈ 6 YEARS", "23.3 YEARS"]
+assert ZILLOW_COLUMBUS < ZILLOW_BE < BE_ZHVI < BE_BASE - 1 < ZILLOW_SD < YEARS   # the order along one tape of years
+ZHVI_K = K(ZHVI, 1)                                   # "$364.8K" (not shown; the screen writes $364,812)
+assert ZHVI_S == "$364,812" and PRICE - ZHVI == 57_088
+# ---- chapter 6 D: the other dials (the old spec's sensitivity runs: one input changed, everything else as before)
+DIAL_SET = {"rate": (RATE_S, "6%", 0.06), "g2": (GROWTH_S, "+2%", 0.02), "g4": (GROWTH_S, "+4%", 0.04),
+            "r7": (RETURN_S, "7%", 0.07), "r5": (RETURN_S, "5%", 0.05)}
+assert (breakeven(rate=DIAL_SET["rate"][2]), breakeven(g=DIAL_SET["g4"][2]), breakeven(g=DIAL_SET["g2"][2]),
+        breakeven(r=DIAL_SET["r5"][2]), breakeven(r=DIAL_SET["r7"][2])) == (S_RATE6, S_G4, S_G2, S_R5, S_R7) == (9, 10, 30, 14, None)
+DIAL_BE_S = {"rate": f"≈ {S_RATE6} YEARS", "g2": f"≈ {S_G2} YEARS", "g4": f"≈ {S_G4} YEARS", "r5": f"≈ {S_R5} YEARS",
+             "r7": "RENTER AHEAD"}                    # 7%: the buyer never catches up (not within 30, nor 60, years)
+assert DIAL_BE_S == {"rate": "≈ 9 YEARS", "g2": "≈ 30 YEARS", "g4": "≈ 10 YEARS", "r5": "≈ 14 YEARS", "r7": "RENTER AHEAD"}
+assert all(ROWS_r7[2] < ROWS_r7[3] for ROWS_r7 in model(r=0.07)[1][1:])      # 7%: the renter is ahead in every year 1-30
+# the range of this chapter's break-evens: from 3 years (10 x a year's rent) to never within 30 (18 x; investments at 7%)
+RANGE_LO, RANGE_HI_S = min([v for v in SENS_RATIO.values() if v] + [S_RATE6, S_G4, S_G2, S_R5]), "30+ YEARS"
+assert RANGE_LO == 3 and SENS_RATIO[18] is None and S_R7 is None
+RANGE_LO_S = f"≈ {RANGE_LO} YEARS"
+# ---- chapter 6 E: the five questions (the old spec's CHECKS, re-worded so the screen never types the voice's words)
+QUESTIONS = ["HOW LONG YOU STAY", "PRICE ÷ A YEAR'S RENT, LOCALLY", "THE WHOLE COST, EACH MONTH", "THE FEES, IN AND OUT",
+             "RENTING? INVEST THE GAP"]
+assert len(QUESTIONS) == len(CHECKS) == 5
+Q1_S = "−" + GAP5_S                                   # "−$43K": the buyer behind if sold in year 5 (= the renter's lead)
+assert Q1_S == "−$43K" and 42 < GAP5_BTN < 43
+assert abs(sum(v for _, v in GONE_M_PARTS) - gone_m) < 1e-6 and GONE_M_S == "$3,406"

@@ -161,7 +161,10 @@ measure, two button grids).
   marigold cross-stitch X); YEAR 20: rent $3,933 > owning $3,855 a month (`F.ROWS[20]`, assert the rounding); E 81-82: YEAR 30:
   BUYER +$126K, $1.03M vs $908K (pays off 1B's NET WORTH IN YEAR 30 ?); F 83-85: ONLY IF INVESTED (the renter's buttons
   unpicked as an illustration, labelled), FORCED SAVING (the principal); "?"; arrow out RIGHT.
-- **Ch 6 VI · CHANGE ONE NUMBER (row 6, leftward; lines 86-106)**: A 86-87: PRICE ÷ (RENT × 12): $421,900 ÷ $26,916 = 15.7,
+- **Ch 6 VI · CHANGE ONE NUMBER (row 6, leftward; lines 86-106; BUILT in stage 4: see `chapters/ch06.py` and STATE.md: A is 86-87,
+  B 88-90, C 91-94 (Zillow's national estimate, this model at its value and the cities on ONE tape of years with pins), D
+  95-98 (three sewing-machine dials, the range 3 -> 30+, two houses at its ends), E 99-104 (the five questions as one sampler),
+  F 105-106 (P07 / P06 with two houses: what the math leaves out); the plan below differs in detail)**: A 86-87: PRICE ÷ (RENT × 12): $421,900 ÷ $26,916 = 15.7,
   shown as the price strip measured in 15.7 "year of rent" patches; B 88-90: the same rent, the price changes: rows 10× / 12× /
   14× / 15.7× (THIS EXAMPLE) / 18× with their break-even stitch runs (3 / 5 / 10 / ≈ 20 / NOT WITHIN 30): frame 0's picture
   again (callback); C 91-93: ZILLOW · JUN 4, 2026: US ≈ 6 YEARS (ITS ASSUMPTIONS ARE NOT GIVEN), ZHVI $364,812 (OCT 2026, INCL.
@@ -172,7 +175,7 @@ measure, two button grids).
   −$43K IN YEAR 5), then the two house blocks again: OWNING · STABILITY · CONTROL / RENTING · FLEXIBILITY · NO ROOF BILLS;
   arrow out LEFT to U6. (F has 8 lines: use half-block close-ups, or move the questions' first two into E.)
 
-## The finale and the end screen (stage 4)
+## The finale and the end screen (BUILT in stage 4: `chapters/finale.py`; see STATE.md "Done (stage 4)")
 
 Line 106's `gap_after` is **3.2 s**. From `E(106)` the camera follows the thread onto U6 (left column, y = 13,500),
 embroidered at `E(106) + 0.30` (move `ctx.marks[6]` there as L024 / L025's finales did), holds it, then lifts off in ONE
@@ -194,11 +197,12 @@ does the lift-off and the hold already.
 | P03 | House keys on dollar bills | Images_of_Money · CC BY 2.0 | ch1 E (used) |
 | P04 | Single-family homes in snow, Hartford, Vermont | NNECAPA · CC BY 2.0 | ch2 C (insurance; used) |
 | P05 | A FOR SALE sign (cropped: no agency name) | Diana Parkhouse · CC BY 2.0 | ch4 B (selling in year 5; used) |
-| P06 | A brick apartment building | Jason Pratt · CC BY 2.0 | ch6 E ("throwing money away") |
-| P07 | Row houses, Logan Circle, Washington DC | Elvert Barnes · CC BY 2.0 | ch6 F or the finale |
+| P06 | A brick apartment building | Jason Pratt · CC BY 2.0 | ch6 F (renting: flexibility; used) |
+| P07 | Row houses, Logan Circle, Washington DC | Elvert Barnes · CC BY 2.0 | ch6 F (owning: stability, control; used) |
 | P08 | US $100 bills | Ervins Strauhmanis · CC BY 2.0 | ch3 D (the lost return; used) |
 
 All eight come from `assets/photos/` (earlier videos; credit files checked). Openverse searches (Columbus / San Diego
 skylines) timed out on 429s in stage 1: the cities are type. Recreations (`photos.json` `recreations`): R0 (the quilt and
 its blocks, labels, thread), R0b (the buttons), R0c (house blocks, fabric strips, stitch runs, the tape measure). No
-document is recreated; R1 (stage 2: chapters II-III) and R2 (stage 3: chapters IV-V) list the drawn explainers.
+document is recreated; R1 (stage 2: chapters II-III), R2 (stage 3: chapters IV-V) and R3 (stage 4: chapter VI and the
+finale) list the drawn explainers. P02 (the Texas street) is not used: it drops out of the credits.

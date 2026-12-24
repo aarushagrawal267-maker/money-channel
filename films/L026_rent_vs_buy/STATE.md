@@ -3,13 +3,15 @@
 Long cinematic film, 1920x1080, **7:34.5 (454.47 s)**, 108 lines, 1,348 spoken words, 6 takes. "Rent vs Buy a Home: The Full
 Math Nobody Shows You". Airs Mon 4 Jan 2027, 23:30 IST. Remake of `L009_rent_vs_buy` (owner order: OLD RESEARCH ONLY; no new
 research). Built in 4 stages by separate agents (stage 1: 24 Dec 2026).
-**STATE: STAGE 3 DONE.** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter
-1. Stage 2 (24 Dec 2026): chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), built, probed, stripped, 720p drafts; the hook's
-thread loop in ch1 re-drawn so it crosses no label (see "Done (stage 2)"). Stage 3 (24 Dec 2026): chapters 4 and 5
-(`chapters/ch04.py`, `ch05.py`: the fees and the rules; the 30-year race sewn as ONE chart across row 5), built, probed,
-stripped, 720p drafts (see "Done (stage 3)"). Chapter 6 and the finale are still placeholders in `scene.py` (the camera visits
-their blocks over a TO BUILD line), so the film builds and probes end to end. Nothing is uploaded, scheduled, committed or
-pushed.
+**STATE: FINISHED (stage 4, 24 Dec 2026).** All six chapters and the finale are built, the sound is mixed (THE QUILT's own
+synthesised effects: thread pulls, button clicks, scissor snips, a thimble tap, pins, dial clicks, felt pops, cloth swishes,
+guarded so no effect sits under a word; a quiet felt-piano waltz in 3/4), the full 1080p film is rendered, captioned and
+reviewed, and the pipeline files are written (`pipeline/specs/L026_rent_vs_buy.json`, `output/L026_rent_vs_buy.mp4`,
+`_thumb.png`, `_chapters.txt`). Read "Done (stage 4)" for chapter 6, the finale, the sound, the render and how to rebuild
+them. Nothing is uploaded, scheduled, committed or pushed (upload is the owner's pipeline's job; it airs Mon 4 Jan 2027,
+23:30 IST). Earlier: stage 1 (facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter
+1), stage 2 (chapters 2-3, the hook's loop), stage 3 (chapters 4-5). Still to do by the owner: commit the voice
+(`audio/takes/*.wav` etc.) and `fonts/` (see the checklist).
 
 Models for structure and quality: `films/L025_credit_cards_business/`, `films/L024_inflation/`, `films/L023_netflix_blockbuster/`
 (finished; the same 4-stage plan, the same `ctx` pattern, turns and end-screen method). This film must NOT look like them: it
@@ -21,6 +23,216 @@ fabric: **THE RENTER = INDIGO, THE BUYER = TERRACOTTA**. Second motif: **ONE BUT
 button, an empty ring with four thread holes, = money gone for good). Years and payments are **stitches**
 (`StitchRun`: one stitch = one year), monthly amounts are **fabric strips** on one scale (`Strip`), the households are quilt
 **house blocks** (`House`). See LAYOUT.md.
+
+## Done (stage 4, 24 Dec 2026): chapter 6, the finale, continuity, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, row 6, travelled LEFT: 6A at x = 27,000 ... 6F at x = 0; read its docstring)
+- The eight closing lines are split over two stations (the five questions on E, 99-104; what the math leaves out on F, 105-106)
+  and the cities share C with Zillow's national estimate (one source, one tape): A 86-87, B 88-90, C 91-94, D 95-98, E 99-104,
+  F 105-106 (9.7 / 11.9 / 20.8 / 18.2 / 22.9 / 6.6 s).
+- A (86-87), laid out at `L(86) − 0.6`: THE BIGGEST NUMBER (1A's tease, paid off at once: lit as the station arrives, a dashed
+  marigold loop round it; FROM THE START: 5 YEARS OR 20? top right); PRICE ÷ (RENT × 12) lit word by word ("price", "divided",
+  "year"); $421,900 on "four", $26,916 on "twenty-seven", 15.7 on "fifteen" (a ping) + PRICE-TO-RENT RATIO (typed only after
+  line 86, rule 5); below, the price as one terracotta strip and 15.7 indigo patches of a year's rent sewn under it from "over"
+  (one scale, × 15.7 at its end).
+- B (88-90): SAME RENT · $2,243 A MONTH · ANOTHER PRICE: five rows (a house block, RATIO, THE PRICE, 30 chalk year stitches on
+  one scale, the break-even) laid out dim; 15.7 × $421,900 (this example) sewn on "same" to ≈ 20 YEARS · THIS EXAMPLE in a
+  dashed loop (frame 0's picture again); 12 × $322,992 on "twelve" (≈ 5 YEARS on "five"), 10 × $269,160 on "ten" (≈ 3 on
+  "three"), 14 × $376,824 on "fourteen" (≈ 10 on "ten"), 18 × $484,488 on "eighteen": all 30 stitches sew in grey, NOT WITHIN
+  30 YEARS on "thirty" (`F.RATIO_ROWS`, the old spec's `SENS_RATIO` runs).
+- C (91-94): BREAK-EVEN ON ONE TAPE · ZILLOW · RENT OR BUY · JUN 4, 2026: a tape measure of years (0-30, a 30+ end); pins
+  (`items.Pin`) drop on the words, ABOVE the tape Zillow's estimates (THE U.S. ≈ 6 YEARS on "six", ITS ASSUMPTIONS ARE NOT GIVEN
+  on "assumptions"; COLUMBUS, OH 4.1 YEARS on "four"; SAN DIEGO 23.3 YEARS on "twenty-three"; SAN FRANCISCO · SAN JOSE / AND NEW
+  ORLEANS: NEVER on "never"), BELOW it this film's model (THIS FILM'S EXAMPLE ≈ 20 AT $421,900, NAR'S MEDIAN on "spread"; AT
+  $364,812, ZILLOW'S VALUE on "lower", ≈ 9 YEARS on "nine"); note: $364,812 = ZILLOW HOME VALUE INDEX · OCT 2026 · INCLUDES
+  CONDOS; THE CITIES: ZILLOW'S METRO ESTIMATES, SAME RELEASE.
+- D (95-98): OTHER DIALS · BREAK-EVEN IF ONE CHANGES · THIS FILM'S MODEL: three sewing-machine dials (`items.Dial`; a chalk
+  marker at this film's setting, the pointer turns and the centre value SWAPS on the word): MORTGAGE RATE 7.28% -> 6% on "six",
+  ≈ 9 YEARS on "nine"; HOME PRICES +3% -> +2% on "two", ≈ 30 YEARS on "thirty" (+4%: ≈ 10 YEARS); INVESTMENTS 6% -> 7% on
+  "seven", RENTER AHEAD on "ahead" (IN ALL 30 YEARS; 5%: ≈ 14 YEARS) (`F.DIAL_SET`, `F.DIAL_BE_S`: the old spec's runs); the
+  range: 30 year stitches sewn on "From", a bracket from ≈ 3 YEARS ("three") to 30+ YEARS ("thirty"); a terracotta house at
+  the short end (BUYING, lit on "buying") and an indigo one at the long end (RENTING, on "renting"); EITHER CAN WIN · THE
+  NUMBERS DECIDE on "math". The "throwing money away" quote is not typed.
+- E (99-104): FIVE QUESTIONS · GENERAL, NOT ADVICE: a big linen sampler, five rows laid out dim; the numerals light in turn on
+  "five"; each row's ring is sewn and its question lit on its line (`F.QUESTIONS`: the old spec's `CHECKS` re-worded so the
+  screen never types the voice's words): 1 HOW LONG YOU STAY, 42.9 indigo buttons on "five" (5B's lead), −$43K on
+  "forty-three" (THE BUYER, SOLD IN YEAR 5); 2 PRICE ÷ A YEAR'S RENT, LOCALLY, A's strip and patches small, 15.7 HERE on
+  "ratio"; 3 THE WHOLE COST, EACH MONTH, 3E's five grey pieces sewn one per word ("interest", "tax", "insurance", "repairs",
+  "earn"), = $3,406 GONE A MONTH · YEAR ONE; 4 THE FEES, IN AND OUT, two door blocks IN 3% on "buy" and OUT 6% on "sell", =
+  $42K IF SOLD IN YEAR 5; 5 RENTING? INVEST THE GAP, indigo buttons drop into a pocket from "invest", ONLY IF INVESTED on
+  "really". Note: THE OLD QUESTIONS, ASKED OF THIS EXAMPLE · NO LENDER, AGENT OR PRODUCT IS RECOMMENDED.
+- F (105-106): NOT IN THE NUMBERS: P07 (row houses) with a terracotta house block: OWNING on "Owning", STABILITY on
+  "stability", CONTROL on "control"; P06 (an apartment building) with an indigo house: RENTING, FLEXIBILITY, a marigold patch
+  sewn onto its roof on "new" and NO ROOF BILLS on "roof"; the arrow out LEFT. Last key `E(106) − 0.15`.
+
+### The finale (`chapters/finale.py`, from E(106) = 435.67 to the last frame at 454.47)
+- The turn onto U6 as in every turn: `finale.py` moves U6's embroidery (and its Tack and shakes) from `ctx.t_final` to
+  E(106) + 0.30; the camera holds the label 436.22-436.77 (zoom 0.62-0.63, leaning toward the quilt's centre): VI · IT DEPENDS
+  / PRICE ÷ RENT · HOW LONG YOU STAY / AND INVESTING THE GAP.
+- The lift-off 436.77 -> 438.42 (= L(107) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  quilt at `ctx.Z_END` 0.0394, its centre at 30.5 % / 37 % (6.5-54.5 % across, 18-56 % down).
+- Line 107: on "math" a glow of marigold light runs the whole thread J1 -> U6 in 2.4 s with a needle at its head
+  (`items.ThreadRun`) and leaves the thread lit (a marigold line 190 world px wide, visible from far away); on "life" block 1B
+  (the two households on one street) glows (`items.BlockGlow`).
+- Line 108: on "numbers" 1B's glow goes out and 6A (the ratio) and 6E (the five questions) glow.
+- After the last word (E(108) + 0.25 = 445.56): a closing line under the quilt, 28 px caps at 1080p, left-aligned with the
+  quilt: AN EXAMPLE, NOT ADVICE (cream) / YOUR CITY, YOUR STAY, YOUR NUMBERS (marigold), at 65.5 % and 71 % of the height,
+  6.5-35 % across (rule 5: not "run your own numbers"; it appears after line 108).
+- The hold: a 1.2 % push-in about the quilt's centre to the end; `film.fade_out` 0.6. Asserted: the quilt's right edge, every
+  glow and the thread stay left of 56-57 %; the closing lines end left of 57 %.
+
+### Continuity pass
+- Frame 0 / the thumbnail: chapter 1 A unchanged (stage 1's tight hold at zoom 0.975, nearly still to 12.9 s). The hook spans the
+  whole block's width (the question at the left content edge, the ≈ YEARS labels at the right one), so a tighter camera would cut
+  it: frame 0's framing stays. `meta.json` `thumb_t` = **9.6** (checked on the render: 5 YEARS / OR 20? and both prices on,
+  both stitch runs sewn (the 5 finish at 8.9 s), both ≈ YEARS labels lit, no loop or tease yet, the camera at rest).
+- The hook's thread loop (12.5-17.5 s, stage 2's rounded loop) is in the full render for the first time: checked on frames
+  12.6, 13.2, 15.0, 16.6, 17.4 s of `out/final.mp4` (the loop clears every label; the sources row lights on "sourced").
+- The turns 5 -> 6 (U5, J6, 6A laid out at L(86) − 0.6, not in the J6 hold) and 6 -> the finale (6F, U6) checked on the render.
+- `scratchpad/L026/tools/checks.py films/L026_rent_vs_buy 341 437 0.2`: 0 findings in chapter 6's holds (nothing within 5 % / 7 %
+  of an edge, nothing readable under the 74 % line, no overlaps, no text under 20 px caps; the smallest are the 84-size notes,
+  26 px). In the end screen it lists only the far-away quilt's own labels (1-2 px, not meant to be read); the closing lines are 28
+  px caps at 65.5 % / 71 %. `rule4.py ... 86 108`: nothing (it caught 6B's "× A YEAR'S RENT" header during line 89: now RATIO).
+  `make_beats.py`: 0 warnings (hero / typed of lines 86-108 rewritten to what is built; text / spoken / gap_after / id asserted
+  unchanged by `scratchpad/L026/s4/heroes_s4.py`).
+
+### Sound pass
+- Effects (`finale._sound` builds the whole cue list; `render.py --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE
+  QUILT's own sounds and writes `audio/sfx.wav` + `sfx_cues_final.json`): **173 cues, 0.38 a second** (thread 40, felt 42, swish
+  47, buttons 16, snip 10, thimble 7, pin 6, dial 3, riser 1, shimmer 1). The items' cues are re-voiced by kind: a StitchRun /
+  SewnCurve / Bracket sewing = a soft **thread** pull (airy, 3.5-9 kHz, a tiny tug); buttons sewn onto a grid or dropped into a
+  pocket = a short run of **button** clicks (horn, 3.4-4.4 kHz); buttons going missing and patches cut out of a door (4A) = a
+  dressmaker's **scissor snip** (two metallic snips, 4.5-7 kHz); the U labels' embroidery = a **thimble** tap (a bright tink over a
+  soft wooden knock; LabelMark's and Tack's stamps merged into one); a pin dropped into 6C's tape = a **pin** tick; a 6D dial
+  turning = four ratchet **dial** clicks; a label / house / J numeral lit = a soft **felt** pop (low, muffled); camera glides = a
+  soft cloth **swish**; Piece slides = a low **cloth** slide, dropped wherever a word falls on it. Chalk rings laid out are
+  silent. Restrained: no two hits of a kind within 0.18 s (felt pops 0.35 s), swishes <= 0.16 under words (else 0.3), texture
+  sounds halved while the narrator speaks. The finale: a thread drawn as the camera lifts off, a soft riser (0.16) into the whole
+  quilt, a soft run of high glints (shimmer) as the light runs the thread, felt pops as 1B and 6A / 6E glow, a last thimble tap
+  as the closing line appears. No boom, no whoosh-heavy moves.
+- **The voice always wins (`make_sfx.py`'s guard, L025's method)**: every spoken word vs the effects as mixed plus the ducked
+  score of the last mix, in the voice's 1-4 kHz band; cues under any word with less than 8 dB of margin are turned down (3 cues).
+- Score (`make_score.py`): a homely felt-piano waltz (3/4 at 66 a minute, F major; a low root on beat 1, a soft two-note chord on
+  beats 2 and 3, a held melody note every other bar; stretched partials with a muted attack; nothing above 2.6 kHz: no partial past
+  it and a gentle low-pass; a 4 dB pre-duck while the narrator speaks so a line's first word never meets it at full level). One
+  progression per chapter (I F Dm Bb C · II Dm Bb F C · III Am Dm Bb C · IV Bb F Gm C · V F Am Bb C F Dm Gm C · VI Dm Bb F C Bb C F
+  F), swelling in after each chapter's first line and dying away inside the turn (the thimble is heard alone); the finale swells
+  under the lift-off, cadences Bb-C-F as the quilt is reached and holds F through the end screen, 5 dB lower once the voice has
+  ended. 99 % of its energy is under 1 kHz.
+- Mix: `mix_soundtrack.py --project films/L026_rent_vs_buy --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3
+  --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems` -> **-15.0 LUFS integrated, true peak -1.9 dBTP, LRA 2.5**,
+  sample peak 0.80 (no clipping), the ducked score stem -34.2 LUFS (felt, not followed). Per word (scratch
+  `tools/word_mask.py`: voice vs effects + score in 1-4 kHz): 1,345 of 1,347 voiced words keep 6 dB or more, 1,337 keep 10 dB;
+  under 6 dB only line 8's "nine" (a nasal with almost no 1-4 kHz energy; the voice is 14 dB above the score there overall) and
+  line 85's first word "So" (6.0 dB: the score just before the ducker closes); no effect sits within 8 dB of any word. The
+  ending: the voice ends at 445.31 s, the score holds the end screen at about -28 dBFS and fades with the picture (-131 dBFS in
+  the last 80 ms).
+- Whisper **medium.en, beam 5** on the final mix, line by line (scratch `tools/mix_check.py`: each line's span cut from
+  `audio/mix.m4a`, the same scoring as `audio/voice_check_medium.json`): mean match **0.991** (the bare voice check: 0.989); 98
+  lines >= 0.97 (voice check: 97). Two lines score lower than the voice check: 55 "aging commissions" and 104 "if you rant"; both
+  re-heard on the BARE narration cut the same way give the same words (the voice's own reading, as stage 1 found for its 11
+  lines), and no effect sits near either word (55: a felt pop 0.9 s after "agent"; 104: nothing near "rent"): the mix hides no
+  word. (Stage 1's misheard-but-fine list: 13, 14, 16, 25, 27, 47, 55, 75, 80, 89, 96.)
+
+### Render and review
+- Render: `render.py --size 1920x1080 --workers 3` in two sequential halves (0-227 s, 227-454.466 s; video only; scratch
+  `scratchpad/L026/render/part.sh`, each started with `nohup setsid`): 1,751 s + 1,606 s (1.3-1.5 frames/s a worker), joined
+  losslessly (concat), `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 13,634 frames, 454.5 s (7:34.5), 1920x1080,
+  30 fps, 1.69 GB, -15.0 LUFS, -1.9 dBTP**. The render halves and chunks deleted.
+- Captions: the kit's highlighter, burned by **`burn_captions_end.py`** (new here, L025's method: the skill's burn_captions.py
+  imported unchanged plus one patch: caption chunks that start inside the end screen, lines 107-108, are centred under the quilt at
+  30.5 % across, asserted inside 4-58 %) -> `out/final_captions.mp4`; `burn_captions.py --srt-only` -> `out/captions.srt` (218
+  cues).
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames), `review_ch06_render.jpg` (42
+  frames at chapter 6's hit words + 0.15 s and the turn 5 -> 6: every figure lands on its word: 15.7 "fifteen", ≈ 5 "five", ≈ 3
+  "three", ≈ 10 "ten", NOT WITHIN 30 YEARS "thirty", ≈ 6 "six", ITS ASSUMPTIONS... "assumptions", $364,812 "lower", ≈ 9 "nine",
+  4.1 "four", 23.3 "twenty-three", NEVER "never", the dials on "six" / "two" / "seven", ≈ 9 "nine", ≈ 30 "thirty", RENTER AHEAD
+  "ahead", the range on "From" / "three" / "thirty", the houses on "renting" / "buying", EITHER CAN WIN "math", −$43K
+  "forty-three", the grey pieces one per word, the doors "buy" / "sell", the buttons "invest", OWNING / RENTING, the roof patch
+  "new", the arrow "roof"), `review_finale_render.jpg` (the turn onto U6, the lift-off, the thread run, the glows, the closing
+  lines, the fade), `review_captions.jpg` (the captioned film), plus `scratchpad/L026/s4/partA_sheet.jpg` (frame 0, 9.6 s, the
+  hook loop at 12.6-17.4 s, the turns I -> II -> III -> IV).
+- **End screen, measured** (scratch `tools/endcheck.py` on `out/final.mp4`: the right 40 %, full height, every 0.5 s from 438.466 s
+  to the end, 32 frames): plain floorboards only: max luminance 50 (the boards' grain), max channel spread 26, no pixel brighter
+  than luma 60. The quilt spans 6.5-54.5 % across, 18-56 % down; the closing lines 6.5-35 % across.
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **9.6** (frame 0's composition at rest, both stitch runs sewn, both ≈ YEARS lit; long films use no
+  `thumb_cut`). `output/L026_rent_vs_buy_thumb.png`: 1324 x 745, 1.65 MB (< 2 MB; film_thumb.py shrank it to fit). Looked at full size and at phone sizes (400 / 246 px wide):
+  5 YEARS / OR 20? about 10 % of the height a line, the prices about 5 %, ≈ 20 YEARS / ≈ 5 YEARS about 4 %; the question and
+  the prices read at 246 px. Its lower fifth is patchwork (the hook spans the block's width, so frame 0 cannot be framed tighter).
+- `meta.json` description shortened from 3,029 to 2,810 bytes (the summary's last sentence, "different homes; returns vary",
+  shorter source titles) and a NOT AFFILIATED line added ("Not affiliated with NAR, Zillow, Freddie Mac or any company named; no
+  lender, agent or product is recommended"); kept: every source with its date (URLs for 9), the dates paragraph, the assumptions,
+  "illustrations drawn for this video, not recreations of documents", "For education only. Not financial advice." As
+  `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at=...)` builds it (the 12 chapters
+  + all 7 photo credits at the fullest level with the license links, the AI line, the subscribe line, 4 hashtags): **4,667
+  bytes** (target 4,700, limit 5,000). `end_screen.note` and `thumbnail.note` updated.
+- `photos.json`: P02 (the Texas street, never used) removed so it is not credited (its asset stays in `assets/photos/`); recreation
+  R3 (stage 4's drawings) added, R0b / R0c "where" extended. Photos used: P01, P03, P04, P05, P06, P07, P08 (all CC BY 2.0).
+  `credits.md` written (the photos, R0-R3, the synthesised sound and voice, the fonts).
+- `python3 tools/film_spec.py films/L026_rent_vs_buy` -> `pipeline/specs/L026_rent_vs_buy.json` (title 50 characters, 115 scenes =
+  108 lines + 7 photos), `output/L026_rent_vs_buy.mp4` (re-encoded crf 21 from the captioned master: 706 MB, 454.5 s, 1920x1080,
+  12.4 Mb/s, 13,634 frames), `output/L026_rent_vs_buy_thumb.png`,
+  `output/L026_rent_vs_buy_chapters.txt`: 12 chapters, the first at 0:00, the shortest 18 s: 0:00 5 years or 20? · 0:18 Two homes,
+  one street · 0:44 The loan and day one's cash · 1:21 The real monthly cost of owning · 2:23 Interest vs principal: gone or kept ·
+  3:09 Will price growth close the gap? · 3:37 The fees to buy and to sell · 4:14 The rules of the race · 4:48 30 years, year by
+  year · 5:43 The price-to-rent ratio · 6:05 Zillow's break-even by city · 6:45 Five questions before you buy.
+- Disk: the render halves, chunks, caption chunks, the 720p drafts `out/draft_ch0*.mp4` and the score stem (`audio/mix_music.wav`)
+  deleted; kept `out/final.mp4` (the clean master, the thumbnail's source), `out/final_captions.mp4`, `out/captions.srt`, the
+  contact sheets, the strips, the draft frame sheets and `out/review_*.jpg`.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the score and the effects by measurement only (levels, the voice band per word,
+  Whisper on the mix). The quilt's sounds (thread, button, snip, thimble, pin, dial, felt, swish) and the felt-piano waltz are new
+  syntheses, kept soft (effects 0.08-0.42 before the -8 dB bus; the score stem -34 LUFS).
+- 6B's prices ($269,160, $376,824, $484,488) are 10 / 14 / 18 × the year's rent (`F.RATIO_ROWS`, asserted against the old spec's
+  `SENS_RATIO` runs); the voice names only the multiples. 6C pins Zillow's estimates and this model's on one tape (above / below,
+  labelled ABOVE: ZILLOW / BELOW: THIS FILM, ITS ASSUMPTIONS ARE NOT GIVEN): the two are different models, shown apart.
+- 6D's dial faces are drawings (ticks only, no scale numbers); the settings are the old spec's sensitivity runs. RENTER AHEAD /
+  IN ALL 30 YEARS is the 7 % run (asserted: the renter ahead in every year 1-30). The range 3 -> 30+ is the chapter's spread
+  (10 × a year's rent -> 3; 18 × and 7 % -> never within 30). EITHER CAN WIN · THE NUMBERS DECIDE paraphrases line 98's point
+  without typing the quote.
+- 6E's five questions are the old spec's CHECKS re-worded (rule 5); question 1's −$43K is the buyer behind if sold in year 5 (=
+  the renter's lead, 5B's 42.9 indigo buttons). 6F pairs owning with row houses (P07) and renting with an apartment building
+  (P06), both labelled ILLUSTRATIVE.
+- The end screen is calm: the whole quilt is small (6.5-54.5 % across); its life is the thread run, the three glows and the
+  closing lines. The lit thread is about 4 px wide at 1080p.
+- Line 104's "rent" is heard "rant" by medium.en on the bare voice too (the take's own vowel; not re-voiced: the voice is FINAL).
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (THE QUILT's sounds and the
+  word guard), `make_score.py` (the felt-piano waltz), `burn_captions_end.py`, `credits.md`, `sfx_cues.json` /
+  `sfx_cues_final.json`.
+- `items.py` (docstring): `Pin`, `Dial`, `ThreadRun`, `BlockGlow`.
+- `facts.py` stage-4 block (all asserted; `python3 facts.py` passes): `YEAR_RENT`, `RATIO_PATCHES`, `RATIO_FORMULA`,
+  `RATIO_ROWS`, `ZILLOW_PLACES`, `ZHVI_K`, `DIAL_SET`, `DIAL_BE_S`, `RANGE_LO` / `RANGE_LO_S` / `RANGE_HI_S`, `QUESTIONS`,
+  `Q1_S`. The verbatim block is untouched.
+- `script.json`: `hero` / `typed` of lines 86-108 (text / spoken / gap_after / id / takes / fact_notes asserted unchanged);
+  `beats.md` re-made (0 warnings). `LAYOUT.md`: ch6 and the finale marked built, the photo table, R3. `photos.json`: R3, P02 out.
+  `meta.json`: description, notes (`thumb_t` stays 9.6).
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L026_rent_vs_buy; S=.claude/skills/cinematic-film/scripts
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $S/mix_soundtrack.py --project $P --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 \
+    --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $S/mix_soundtrack.py --project $P --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 \
+    --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4             # audio/mix.m4a
+python3 $S/render.py --project $P --size 1920x1080 --t0 0 --t1 227 --workers 3 --out <scratch>/part_A.mp4      # ~29 min
+python3 $S/render.py --project $P --size 1920x1080 --t0 227 --t1 454.466 --workers 3 --out <scratch>/part_B.mp4 # ~27 min
+# join part_A + part_B (ffmpeg concat, -c:v copy) and mux audio/mix.m4a (-c:a copy) -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3                                                                       # ~16 min
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score and the end-screen caption placement.)
 
 ## Done (stage 1, 24 Dec 2026)
 
@@ -532,8 +744,8 @@ button, an empty ring with four thread holes, = money gone for good). Years and 
 | 3 III Gone or kept | `chapters/ch03.py` | 36-53 | 143.02 | 215.32 | 72.3 s | 235 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV In and out | `chapters/ch04.py` | 54-71 | 217.72 | 285.64 | 67.9 s | 210 | row 4 (y 8,100), left | BUILT (stage 3) |
 | 5 V Thirty years | `chapters/ch05.py` | 72-85 | 288.04 | 341.04 | 53.0 s | 172 | row 5 (y 10,800), right | BUILT (stage 3) |
-| 6 VI Change one number | `chapters/ch06.py` | 86-106 | 343.44 | 435.67 | 92.2 s | 280 | row 6 (y 13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 107-108 | 438.87 | 445.32 | 6.4 s + 9.15 s tail (end 454.47) | 23 | U6, then the lift-off to the whole quilt | placeholder (stage 4) |
+| 6 VI Change one number | `chapters/ch06.py` | 86-106 | 343.44 | 435.67 | 92.2 s | 280 | row 6 (y 13,500), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 107-108 | 438.87 | 445.32 | 6.4 s + 9.15 s tail (end 454.47) | 23 | U6, then the lift-off to the whole quilt | BUILT (stage 4) |
 
 Words: 1,348 spoken. Pauses between chapters: 2.40 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 **End screen**: the last 16 s are 438.466-454.466 (`meta.json` `end_screen`), from `L(107) − 0.4`; line 106 ends at 435.67
@@ -659,6 +871,7 @@ the voice is frozen; it may rewrite hero / typed only, asserting text / spoken /
       with frames at the hit words; hero/typed of lines 21-53; the ch1 hook loop; STATE.md updated (24 Dec 2026).
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts with frames at the hit words; hero/typed of lines 54-85; photos.json R2; STATE.md updated (24 Dec 2026).
-- [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects, score), full 1080p render and review,
-      `credits.md`, `meta.json` `thumb_t`, `tools/film_spec.py`.
+- [x] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects: `make_sfx.py` with the word guard, score:
+      `make_score.py`), full 1080p render (two halves) and review, captions (`burn_captions_end.py`), `credits.md`,
+      `meta.json` `thumb_t` 9.6 and the description (4,667 bytes as built), `tools/film_spec.py` (24 Dec 2026).
 

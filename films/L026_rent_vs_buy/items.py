@@ -77,6 +77,13 @@ Written for L026 (stage 3, chapters IV-V):
     ButtonDrop    buttons dropping one by one into slots (a pocket); out_t lifts them out again (spent: missing rings)
     VBracket      a vertical bracket between two points (the gap between two threads measured)
     HeadGap       a dashed marigold bracket between two RaceThreads that rides behind the sewing head (the gap closing)
+Written for L026 (stage 4, chapter VI and the finale):
+    Pin           a dressmaker's pin (steel shaft, marigold glass head) dropped into a tape at a value (6C's years tape)
+    Dial          a sewing-machine dial: knurled rim, ticks, a chalk marker at this film's setting, a pointer that turns
+                  to the new setting and a centre value that swaps (never rolls) (6D's other dials)
+    ThreadRun     the finale: a glow of marigold light running the whole sewn thread, a needle at its head; the thread
+                  stays lit behind it (seen from far away)
+    BlockGlow     the finale: marigold outlines glowing round some of the quilt's blocks (seen from far away)
 Copied from films/L025_credit_cards_business/items.py (via L024 / L023), recoloured through the constants below:
     Strike, Rule, Arrow, Block, Bracket, Marker, LitTxt, Ring.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -2625,3 +2632,166 @@ class HeadGap(Item):
         c.drawLine(x - 34, y0 + 22, x + 34, y0 + 22, q)
         c.drawLine(x - 34, y1 - 22, x + 34, y1 - 22, q)
         draw_text(c, res, self.label, x - 50, (y0 + y1) / 2 + self.size * 0.35, self.size, "cond", ACCENT_DEEP, a, 0.08, "right")
+
+
+# ====================================================================== stage 4 (chapter VI and the finale)
+
+class Pin(Item):
+    """(stage 4, chapter VI) A dressmaker's PIN stuck into a tape at (x, y) (the point where the shaft meets the tape):
+    a steel shaft and a marigold glass head, `up` = the head above the point (else below). It drops in at t_in (falls
+    a little and settles with a bounce). Pin(x, y, t_in, up=True, length=200, r=38)"""
+    z = 46
+
+    def __init__(self, x, y, t_in, up=True, length=200, r=38, rgb=ACCENT, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.up, self.len, self.r, self.rgb = x, y, up, length, r, rgb
+
+    def head(self):
+        return self.x, self.y + (-self.len if self.up else self.len)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 400, self.y - self.len - 500, 800, 2 * self.len + 1000)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.35, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.24)
+        if u <= 0:
+            return
+        a = self.fade(t) * min(1.0, u * 3)
+        s = -1.0 if self.up else 1.0
+        drop = (1.0 - ease_out_back(u)) * 120 * s                 # falls in from beyond its head
+        hx, hy = self.x, self.y + s * self.len + drop
+        tx, ty = self.x, self.y + drop * 0.3 - s * 30             # the tip, just through the tape
+        c.drawLine(hx + 14, hy + 22, tx + 14, ty + 22, paint((0, 0, 0), 0.30 * a, stroke=10, blur=6))
+        g = skia.GradientShader.MakeLinear([skia.Point(hx - 6, 0), skia.Point(hx + 6, 0)],
+                                           [color((250, 252, 255), a), color(STEEL, a), color((110, 116, 124), a)], [0.0, 0.5, 1.0])
+        sp = skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=11); sp.setShader(g)
+        sp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(hx, hy, tx, ty, sp)
+        c.drawCircle(hx + 10, hy + 16, self.r, paint((0, 0, 0), 0.35 * a, blur=10))
+        c.drawCircle(hx, hy, self.r, paint(_shade(self.rgb, 0.72), a))
+        c.drawCircle(hx - self.r * 0.06, hy - self.r * 0.06, self.r * 0.86, paint(self.rgb, a))
+        c.drawCircle(hx - self.r * 0.32, hy - self.r * 0.34, self.r * 0.28, paint((255, 248, 226), 0.75 * a))
+
+
+class Dial(Item):
+    """(stage 4, chapter VI) A sewing-machine DIAL: a knurled horn rim, a cream face with a 270-degree arc of ticks
+    (n_ticks), a chalk marker at the base setting (base_f, 0..1 along the arc) and a pointer that turns to the new
+    setting (new_f) at turn_t (0.35 s); the face's centre reads base_txt (ink) and, from the middle of the turn,
+    new_txt (marigold): a swap, never a roll. Dial(x, y, r, t_in, base_f, new_f, turn_t, base_txt, new_txt, size)"""
+    z = 26
+
+    def __init__(self, x, y, r, t_in, base_f, new_f, turn_t, base_txt, new_txt, size=120, n_ticks=9, lit_t=None,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.base_f, self.new_f, self.turn_t = x, y, r, base_f, new_f, turn_t
+        self.base_txt, self.new_txt, self.size, self.n_ticks, self.lit_t = base_txt, new_txt, size, n_ticks, lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.2, self.r * 3.2)
+
+    def cues(self):
+        return [("ticks", self.turn_t, 0.3, {})] if (self.sfx and self.turn_t > 0.05) else []
+
+    def _ang(self, f):
+        return math.radians(135.0 + 270.0 * f)                    # 0 = lower left, 1 = lower right (clockwise)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.06, y + r * 0.1, r * 1.12, paint((0, 0, 0), 0.38 * a, blur=r * 0.08))
+        c.drawCircle(x, y, r * 1.12, paint(HORN_DK, a))
+        for k in range(48):                                       # the knurled rim
+            an = 2 * math.pi * k / 48
+            c.drawLine(x + math.cos(an) * r * 1.0, y + math.sin(an) * r * 1.0, x + math.cos(an) * r * 1.11,
+                       y + math.sin(an) * r * 1.11, paint(HORN, 0.9 * a, stroke=r * 0.035))
+        c.drawCircle(x, y, r * 0.98, paint(PAPER, a))
+        c.drawCircle(x, y, r * 0.98, paint(LINEN_DK, a, stroke=r * 0.03))
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+        for k in range(self.n_ticks):
+            an = self._ang(k / (self.n_ticks - 1))
+            major = k % 2 == 0
+            r0 = r * (0.74 if major else 0.8)
+            c.drawLine(x + math.cos(an) * r0, y + math.sin(an) * r0, x + math.cos(an) * r * 0.9, y + math.sin(an) * r * 0.9,
+                       paint(INK if major else MUTE, 0.85 * a, stroke=r * (0.035 if major else 0.022)))
+        ab = self._ang(self.base_f)                               # the chalk marker at the setting this film uses
+        mp = skia.Path()
+        mp.moveTo(x + math.cos(ab) * r * 1.02, y + math.sin(ab) * r * 1.02)
+        mp.lineTo(x + math.cos(ab + 0.09) * r * 1.2, y + math.sin(ab + 0.09) * r * 1.2)
+        mp.lineTo(x + math.cos(ab - 0.09) * r * 1.2, y + math.sin(ab - 0.09) * r * 1.2); mp.close()
+        c.drawPath(mp, paint(CHALK, 0.95 * a))
+        u = ease_in_out(ramp(t, self.turn_t, 0.35))
+        an = self._ang(self.base_f + (self.new_f - self.base_f) * u)
+        prgb = _mix(INK, ACCENT, u)
+        c.drawLine(x + math.cos(an) * r * 0.12 + 8, y + math.sin(an) * r * 0.12 + 14, x + math.cos(an) * r * 0.9 + 8,
+                   y + math.sin(an) * r * 0.9 + 14, paint((0, 0, 0), 0.3 * a, stroke=r * 0.07, blur=6))
+        pp = paint(prgb, a, stroke=r * 0.07); pp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(x + math.cos(an) * r * 0.58, y + math.sin(an) * r * 0.58, x + math.cos(an) * r * 0.9,
+                   y + math.sin(an) * r * 0.9, pp)
+        txt, rgb = (self.new_txt, ACCENT_DEEP) if t >= self.turn_t + 0.17 else (self.base_txt, _mix(GHOST, INK, lit))
+        draw_text(c, res, txt, x, y + self.size * 0.36, self.size, "cond", rgb, a, 0.02, "center")
+
+
+class ThreadRun(Item):
+    """(stage 4, the finale) A glow of marigold light running the whole sewn thread (the path) from arc length s0 to
+    s1 over dur, a needle at its head, seen from far away: the thirty years travelled once more. Behind the light the
+    thread stays lit (a marigold line size * 0.2 wide) to the end.
+    ThreadRun(board, s0, s1, t_in, dur, size=900)"""
+    z = 97
+
+    def __init__(self, board, s0, s1, t_in, dur, size=900, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.board, self.s0, self.s1, self.dur, self.size = board, s0, s1, dur, size
+
+    def bounds(self, res):
+        return None
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0:
+            return
+        fade = 1.0 - ramp(t, self.t_in + self.dur, 0.8)
+        b = self.board
+        head = self.s0 + (self.s1 - self.s0) * ease_in_out(u)
+        # behind the light the thread stays lit: the whole path sewn, visible from far away
+        sewn = _poly_path(b.path, self.s0, head, b.cum)
+        c.drawPath(sewn, paint(ACCENT, 0.85 * self.fade(t), stroke=self.size * 0.2))
+        if fade <= 0:
+            return
+        tail = max(self.s0, head - (self.s1 - self.s0) * 0.16)
+        path = _poly_path(b.path, tail, head, b.cum)
+        c.drawPath(path, paint(ACCENT, 0.45 * fade, stroke=self.size * 0.9, blur=self.size * 0.5))
+        c.drawPath(path, paint(ACCENT_HI, 0.9 * fade, stroke=self.size * 0.22))
+        hx, hy = b.point(head)
+        c.drawCircle(hx, hy, self.size * 0.9, paint(ACCENT_HI, 0.55 * fade, blur=self.size * 0.45))
+        if u < 1:
+            dx, dy = b.direction(head)
+            draw_needle(c, hx + dx * self.size * 1.6, hy + dy * self.size * 1.6, dx, dy, fade, L=self.size * 4.5)
+
+
+class BlockGlow(Item):
+    """(stage 4, the finale) Marigold outlines glowing round some of the quilt's blocks, seen from far away (the
+    stations a line is about). rects=[(x, y, w, h)] (centres). BlockGlow(rects, t_in, t_out=None, width=150)"""
+    z = 96
+
+    def __init__(self, rects, t_in, t_out=None, width=150, dur=0.5, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.rects, self.wd, self.dur = list(rects), width, dur
+
+    def bounds(self, res):
+        xs = [r[0] for r in self.rects]; ys = [r[1] for r in self.rects]
+        return skia.Rect.MakeLTRB(min(xs) - 4000, min(ys) - 3000, max(xs) + 4000, max(ys) + 3000)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ease_out_cubic(ramp(t, self.t_in, self.dur))
+        if a <= 0:
+            return
+        for (x, y, w, h) in self.rects:
+            R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+            c.drawRoundRect(R, 120, 120, paint(ACCENT_HI, 0.16 * a))
+            c.drawRoundRect(R, 120, 120, paint(ACCENT, 0.55 * a, stroke=self.wd * 2.2, blur=self.wd * 1.2))
+            c.drawRoundRect(R, 120, 120, paint(ACCENT_HI, a, stroke=self.wd))

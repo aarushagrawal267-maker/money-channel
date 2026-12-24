@@ -1,0 +1,761 @@
+{
+ "id": "L026_rent_vs_buy",
+ "film": true,
+ "format": "long",
+ "title": "Rent vs Buy a Home: The Full Math Nobody Shows You",
+ "description": "Rent vs buy a home: the full math nobody shows you. Two households on one street, one renting, one buying a median-priced US home at the Nov 19, 2026 rate, over 30 years: the monthly bill, money gone vs kept, the fees, the lost return. Here the renter who invests the difference stays ahead until about year 20; the price-to-rent ratio moves break-even from about 3 years to more than 30.\n\nDates: price $421,900 = NAR median existing single-family, October 2026; rent $2,243 a month = Zillow typical single-family rent, October 2026; 30-year fixed 7.28% = Freddie Mac, Nov 19, 2026. Zillow's break-even (about 6 years nationally; Columbus 4.1, San Diego 23.3, San Francisco and San Jose never) is from Jun 4, 2026, on assumptions it does not publish; at its typical home value ($364,812) this model gives about 9.\n\nAssumptions (an example, not a forecast): 20% down, no PMI, 3% to buy, 6% to sell, tax 0.9% and repairs 1% of value a year, insurance $2,564 a year, prices, rent and costs +3% a year, investments 6% a year (whoever spends less invests the difference), 15% tax on investment gains, a married couple (home gain tax-free to $500,000), no mortgage-interest deduction. The quilt, houses and buttons are illustrations drawn for this video, not recreations of documents. Not affiliated with NAR, Zillow, Freddie Mac or any company named; no lender, agent or product is recommended.\n\nSources:\n- NAR, existing-home sales, October 2026 (Nov 12, 2026): https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report\n- Zillow Observed Rent Index, single-family, October 2026 (Nov 12, 2026): https://s25.q4cdn.com/975009107/files/doc_news/A-house-doesnt-have-to-mean-a-mortgage-Renting-requires-14K-less-income-than-buying-2026.pdf\n- Zillow, Rent or buy, by metro (Jun 4, 2026): https://zillow.mediaroom.com/2026-06-04-Rent-or-buy-How-long-it-takes-for-buying-a-home-to-pay-off-in-each-metro\n- Zillow Home Value Index, October 2026 (Nov 2026 market report)\n- Freddie Mac, Primary Mortgage Market Survey (Nov 19, 2026): https://www.freddiemac.com/pmms\n- ATTOM, 2025 property tax analysis (Apr 9, 2026): https://www.attomdata.com/news/market-trends/home-sales-prices/2025-annual-tax-report\n- NerdWallet, home insurance report 2026 (Oct 2, 2026): https://www.nerdwallet.com/insurance/homeowners/home-insurance-pricing-report-2026\n- Redfin, closing costs (Apr 24, 2026): https://www.redfin.com/blog/closing-costs-when-buying-a-home/\n- Clever Real Estate, cost of selling, 2026 edition (Oct 26, 2026): https://listwithclever.com/research/how-much-does-it-cost-to-sell-a-house/\n- IRS Topics 409 and 701: https://www.irs.gov/taxtopics/tc409 , https://www.irs.gov/taxtopics/tc701\n\nFor education only. Not financial advice.\n\n#rentvsbuy #realestate #personalfinance #homebuying #mortgage",
+ "tags": [
+  "rent vs buy",
+  "rent or buy a house",
+  "renting vs buying a home",
+  "is renting throwing money away",
+  "price to rent ratio",
+  "break even buying a house",
+  "mortgage rates 2026",
+  "home buying",
+  "real estate math",
+  "personal finance",
+  "first time home buyer",
+  "opportunity cost"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Alquilar o comprar casa: las cuentas que nadie te muestra",
+   "summary": "Alquilar o comprar vivienda en EE. UU.: hacemos todas las cuentas con una casa típica y las tasas hipotecarias actuales (7,28%), incluyendo impuestos, seguro, reparaciones, costos de compra y venta, y lo que podría rendir el pago inicial. Con nuestros supuestos, comprar tarda unos 20 años en superar al alquiler, pero un solo número puede bajarlo a 5."
+  },
+  "pt": {
+   "title": "Alugar ou comprar casa: a conta que ninguém mostra",
+   "summary": "Alugar ou comprar imóvel nos EUA: fazemos a conta completa com uma casa típica e os juros atuais (7,28%), incluindo impostos, seguro, reparos, custos de compra e venda e o que a entrada poderia render. Com nossas premissas, comprar leva cerca de 20 anos para superar o aluguel, mas um único número pode reduzir isso para 5."
+  },
+  "hi": {
+   "title": "किराया या घर ख़रीदें: पूरा हिसाब जो कोई नहीं दिखाता",
+   "summary": "अमेरिका में किराए पर रहें या घर ख़रीदें? आज की 7.28% मॉर्गेज दर पर एक सामान्य घर का पूरा हिसाब: टैक्स, बीमा, मरम्मत, ख़रीदने-बेचने का ख़र्च, और डाउन पेमेंट निवेश करने पर कितना कमाता। हमारी मान्यताओं पर ख़रीदना लगभग 20 साल में किराए से आगे निकलता है, लेकिन एक संख्या इसे 5 साल तक ला सकती है।"
+  },
+  "id": {
+   "title": "Sewa atau Beli Rumah: Hitungan Lengkap yang Jarang Dibahas",
+   "summary": "Sewa atau beli rumah di AS: kami hitung lengkap untuk rumah biasa dengan bunga KPR saat ini (7,28%), termasuk pajak, asuransi, perbaikan, biaya beli dan jual, serta hasil yang bisa didapat dari uang muka. Dengan asumsi kami, membeli butuh sekitar 20 tahun untuk mengalahkan sewa, tetapi satu angka bisa memangkasnya jadi 5 tahun."
+  },
+  "de": {
+   "title": "Mieten oder kaufen: Die ganze Rechnung, die keiner zeigt",
+   "summary": "Mieten oder kaufen in den USA: Wir rechnen ein typisches Haus zum aktuellen Zins von 7,28 % komplett durch, mit Grundsteuer, Versicherung, Reparaturen, Kauf- und Verkaufskosten und dem, was das Eigenkapital anderswo bringen könnte. Mit unseren Annahmen dauert es rund 20 Jahre, bis Kaufen das Mieten schlägt; eine Zahl kann daraus 5 Jahre machen."
+  },
+  "fr": {
+   "title": "Louer ou acheter : le vrai calcul que personne ne montre",
+   "summary": "Louer ou acheter aux États-Unis : nous faisons le calcul complet pour une maison type au taux actuel de 7,28 %, avec taxe foncière, assurance, travaux, frais d'achat et de vente, et ce que l'apport aurait pu rapporter. Avec nos hypothèses, acheter met environ 20 ans à battre la location, mais un seul chiffre peut ramener cela à 5 ans."
+  }
+ },
+ "thumbnail": {
+  "big": "5 OR 20",
+  "line": "Years to beat renting",
+  "tag": "RENT VS BUY: FULL MATH",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/for_sale_sign_generic.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t 9.6: 5 YEARS / OR 20?, both prices with their year stitches sewn and both ≈ YEARS labels lit, the camera at rest; frame 0's camera cannot go tighter: the hook spans the whole block's width); this block is the old spec's text and photo (P05's sign)"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Buying a home can take five years to beat renting. Or twenty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same rent. At the median sale price, about twenty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At a cheaper price, about five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It comes down to a few numbers, and most buyers never check the biggest one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's the full math nobody shows you, with every number sourced and dated.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two households, on the same street, in the same kind of house.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One rents. One buys. Thirty years later, which one has more?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The house: four hundred twenty-one thousand nine hundred dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's what the median existing single-family home sold for in October, says the National Association of Realtors.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rent: two thousand two hundred forty-three dollars a month, Zillow's typical single-family rent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A sale price and an asking rent aren't the same homes, but they're a fair national match.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The buyer puts twenty percent down, about eighty-four thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And borrows the rest, about three hundred thirty-seven and a half thousand, for thirty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rate: seven point two eight percent, Freddie Mac's weekly average on November nineteenth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A year earlier, it was six point two six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then closing costs. Redfin says buyers usually pay two to five percent of the price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This example uses three percent: almost thirteen thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So on day one, the buyer needs about ninety-seven thousand dollars in cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The renter keeps that cash, and invests it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, what does owning really cost each month? More than the mortgage.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, the mortgage payment: principal plus interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About two thousand three hundred nine dollars a month, fixed for thirty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With twenty percent down, there's no mortgage insurance, or PMI.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then come three costs that every owner pays.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Property tax. The data firm ATTOM puts the average rate at about zero point nine percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here, that's about three hundred sixteen dollars a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Home insurance: NerdWallet's typical US premium in early twenty twenty-six was two thousand five hundred sixty-four dollars a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About two hundred fourteen a month, and far more in some states.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And repairs. A common rule of thumb: about one percent of the home's value every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About three hundred fifty a month. A rough guide, not data: older homes can need more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Add it up: about three thousand one hundred ninety dollars a month to own.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Renting the same kind of home: two thousand two hundred forty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About nine hundred fifty dollars more to own, every month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over a year, that's more than eleven thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But that's unfair to the buyer. Part of that payment isn't a cost at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each payment is split in two: interest for the bank, and principal, which pays down the loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In year one, the buyer pays the bank about twenty-seven thousand seven hundred dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About twenty-four and a half thousand of it is interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Only about three thousand two hundred pays down the loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That split flips slowly: principal only overtakes interest in year twenty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The principal part is savings. It still belongs to the buyer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the fair comparison is the money that's gone for good.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Interest, tax, insurance and repairs. These are often called unrecoverable costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Plus one that's easy to miss: that ninety-seven thousand dollars of cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Invested at an assumed six percent, it could have earned about five thousand eight hundred in year one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Add it all up: about three thousand four hundred dollars a month, gone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The renter's rent is gone too: two thousand two hundred forty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the buyer's big advantage: the house can grow in value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At an assumed three percent a year, about twelve thousand seven hundred in year one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But prices don't always rise. Over the past year, the national median rose just zero point four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take that growth off, and owning costs about two thousand three hundred fifty a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Against two thousand two hundred forty-three for renting. Close.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why could break-even take twenty years? Two big fees: one to get in, one to get out.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Getting in costs those closing costs. Getting out costs more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In one twenty twenty-six survey, agent commissions alone averaged about five and a half percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This example assumes six percent in total to sell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sell after five years, and the house might be worth about four hundred eighty-nine thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Six percent of that is about twenty-nine thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Add the thirteen thousand to buy: about forty-two thousand dollars in fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To come out ahead, the buyer has to win those fees back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rising prices help. So does paying down the loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And while rent rises every year, the mortgage payment stays fixed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fees come first. Time pays them back, slowly.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So when does the buyer catch up? Thirty years, under a few rules.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each month, whoever spends less invests the difference, at six percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent, prices and every cost rise three percent a year. Assumptions, not predictions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cashing out, the renter pays fifteen percent tax on investment gains.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The buyer pays six percent to sell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The buyers are a married couple, so their home profit stays tax-free under the IRS limit until almost the end.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A single owner would pass the limit around year nineteen, and break even about a year later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, the race, year by year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's how far ahead the renter would be, if both cashed out, year by year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Day one: the renter starts ahead, with all that cash invested.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The buyer starts behind, because of the fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After five years, the renter is about forty-three thousand dollars ahead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After ten, still about forty-one thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the gap shrinks. Rent keeps rising; the mortgage payment doesn't.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each year, more of the buyer's payment pays down the loan, and the house keeps growing in value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Around year twenty, the lines cross.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By then, rent costs more than owning each month, and the buyer pulls ahead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By year thirty, with the mortgage paid off, the buyer is ahead by about a hundred and twenty-six thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's about one point zero three million dollars, against about nine hundred and eight thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But only if the renter really invests the difference, every month, for decades.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Many people don't. A mortgage forces you to save. Renting doesn't.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So is buying a bad deal? Not necessarily. Watch what one number does.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One number: the price-to-rent ratio. The price, divided by a full year of rent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here, four hundred twenty-one thousand nine hundred, over about twenty-seven thousand: about fifteen point seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep the same rent, and change only the price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At twelve times a year's rent, break-even drops to about five years. At ten times, about three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At fourteen, about ten. At eighteen, the buyer doesn't catch up within thirty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Real cities show the same spread. Zillow's own national estimate, from June: about six years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It uses Zillow's own assumptions, not given in its release, and a lower typical home value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Plug that value into this model, and break-even comes in around nine years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In Columbus, Ohio, about four. In San Diego, over twenty-three. In San Francisco and San Jose, never.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Other dials matter too. A six percent mortgage rate: about nine years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Prices growing two percent a year: about thirty. Investments earning seven percent: the renter stays ahead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From three years to more than thirty, from small changes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So anyone who says renting is throwing money away, or that buying is always a trap, is skipping the math.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before you sign, ask five questions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How long will you stay? Short stays usually favor renting: sell after five years, and this buyer is about forty-three thousand behind.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What's the price-to-rent ratio where you live?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What's the full monthly cost? Count interest, tax, insurance, repairs, and what your cash could earn.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Can you afford the fees to buy, and to sell?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And if you rent, will you really invest the difference?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The math leaves things out. Owning brings stability and control.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Renting brings flexibility, and the landlord pays for the new roof.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent versus buy isn't a moral question. It's a math question, and a life question.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Run your own numbers before you sign anything.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/single_family_home_brick.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/house_keys_on_money.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/single_family_homes_snow.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/for_sale_sign_generic.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apartment_building_brick.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/houses_dc_logan_circle.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/dollar_bills_100s.jpg"
+   }
+  }
+ ]
+}

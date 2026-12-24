@@ -1,0 +1,872 @@
+{
+ "duration": 454.466,
+ "cues": [
+  {
+   "type": "thread",
+   "t": 6.17,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 8.57,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 16.41,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 17.533,
+   "gain": 0.16
+  },
+  {
+   "type": "felt",
+   "t": 21.96,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 22.86,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 23.809,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 25.433,
+   "gain": 0.16
+  },
+  {
+   "type": "felt",
+   "t": 25.469,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 44.2,
+   "gain": 0.16
+  },
+  {
+   "type": "felt",
+   "t": 45.25,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 48.45,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 59.7,
+   "gain": 0.16
+  },
+  {
+   "type": "felt",
+   "t": 59.741,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 68.833,
+   "gain": 0.16
+  },
+  {
+   "type": "buttons",
+   "t": 71.27,
+   "gain": 0.15
+  },
+  {
+   "type": "buttons",
+   "t": 72.22,
+   "gain": 0.15
+  },
+  {
+   "type": "snip",
+   "t": 72.77,
+   "gain": 0.16
+  },
+  {
+   "type": "buttons",
+   "t": 73.868,
+   "gain": 0.15
+  },
+  {
+   "type": "buttons",
+   "t": 74.85,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 78.93,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 79.3,
+   "gain": 0.08
+  },
+  {
+   "type": "thimble",
+   "t": 79.795,
+   "gain": 0.42
+  },
+  {
+   "type": "swish",
+   "t": 80.8,
+   "gain": 0.3
+  },
+  {
+   "type": "felt",
+   "t": 81.595,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 82.233,
+   "gain": 0.08
+  },
+  {
+   "type": "thread",
+   "t": 87.658,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 92.2,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 99.24,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 103.6,
+   "gain": 0.16
+  },
+  {
+   "type": "felt",
+   "t": 103.639,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 113.467,
+   "gain": 0.08
+  },
+  {
+   "type": "thread",
+   "t": 114.24,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 124.067,
+   "gain": 0.08
+  },
+  {
+   "type": "swish",
+   "t": 133.867,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 138.015,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 138.873,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 140.14,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 140.4,
+   "gain": 0.08
+  },
+  {
+   "type": "thimble",
+   "t": 140.924,
+   "gain": 0.42
+  },
+  {
+   "type": "swish",
+   "t": 141.933,
+   "gain": 0.3
+  },
+  {
+   "type": "felt",
+   "t": 142.724,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 143.333,
+   "gain": 0.08
+  },
+  {
+   "type": "thread",
+   "t": 143.51,
+   "gain": 0.15
+  },
+  {
+   "type": "felt",
+   "t": 151.92,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 154.97,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 157.033,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 160.53,
+   "gain": 0.34
+  },
+  {
+   "type": "buttons",
+   "t": 162.52,
+   "gain": 0.15
+  },
+  {
+   "type": "felt",
+   "t": 163.53,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 164.567,
+   "gain": 0.16
+  },
+  {
+   "type": "buttons",
+   "t": 166.75,
+   "gain": 0.15
+  },
+  {
+   "type": "snip",
+   "t": 167.886,
+   "gain": 0.16
+  },
+  {
+   "type": "swish",
+   "t": 172.667,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 172.721,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 174.75,
+   "gain": 0.34
+  },
+  {
+   "type": "buttons",
+   "t": 179.89,
+   "gain": 0.15
+  },
+  {
+   "type": "snip",
+   "t": 180.69,
+   "gain": 0.16
+  },
+  {
+   "type": "swish",
+   "t": 181.9,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 191.52,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 196.833,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 213.83,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 214.67,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 214.77,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 215.1,
+   "gain": 0.08
+  },
+  {
+   "type": "thimble",
+   "t": 215.615,
+   "gain": 0.42
+  },
+  {
+   "type": "swish",
+   "t": 216.633,
+   "gain": 0.3
+  },
+  {
+   "type": "felt",
+   "t": 217.415,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 218.033,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 218.9,
+   "gain": 0.34
+  },
+  {
+   "type": "snip",
+   "t": 219.415,
+   "gain": 0.16
+  },
+  {
+   "type": "felt",
+   "t": 224.814,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 227.04,
+   "gain": 0.34
+  },
+  {
+   "type": "snip",
+   "t": 228.3,
+   "gain": 0.16
+  },
+  {
+   "type": "swish",
+   "t": 228.733,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 228.784,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 229.61,
+   "gain": 0.15
+  },
+  {
+   "type": "felt",
+   "t": 230.695,
+   "gain": 0.34
+  },
+  {
+   "type": "buttons",
+   "t": 233.982,
+   "gain": 0.15
+  },
+  {
+   "type": "snip",
+   "t": 235.09,
+   "gain": 0.16
+  },
+  {
+   "type": "swish",
+   "t": 236.367,
+   "gain": 0.08
+  },
+  {
+   "type": "snip",
+   "t": 236.434,
+   "gain": 0.32
+  },
+  {
+   "type": "snip",
+   "t": 237.13,
+   "gain": 0.16
+  },
+  {
+   "type": "snip",
+   "t": 242.73,
+   "gain": 0.16
+  },
+  {
+   "type": "swish",
+   "t": 243.767,
+   "gain": 0.16
+  },
+  {
+   "type": "thread",
+   "t": 244.256,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 245.75,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 249.134,
+   "gain": 0.15
+  },
+  {
+   "type": "felt",
+   "t": 251.43,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 253.533,
+   "gain": 0.16
+  },
+  {
+   "type": "thread",
+   "t": 255.495,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 267.367,
+   "gain": 0.08
+  },
+  {
+   "type": "thread",
+   "t": 275.505,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 280.87,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 284.21,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 285.433,
+   "gain": 0.08
+  },
+  {
+   "type": "thimble",
+   "t": 285.943,
+   "gain": 0.42
+  },
+  {
+   "type": "swish",
+   "t": 286.933,
+   "gain": 0.3
+  },
+  {
+   "type": "felt",
+   "t": 287.743,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 288.367,
+   "gain": 0.08
+  },
+  {
+   "type": "buttons",
+   "t": 291.693,
+   "gain": 0.15
+  },
+  {
+   "type": "buttons",
+   "t": 295.047,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 295.582,
+   "gain": 0.15
+  },
+  {
+   "type": "snip",
+   "t": 296.515,
+   "gain": 0.16
+  },
+  {
+   "type": "thread",
+   "t": 296.715,
+   "gain": 0.125
+  },
+  {
+   "type": "swish",
+   "t": 296.967,
+   "gain": 0.08
+  },
+  {
+   "type": "thread",
+   "t": 297.709,
+   "gain": 0.125
+  },
+  {
+   "type": "buttons",
+   "t": 298.82,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 299.02,
+   "gain": 0.15
+  },
+  {
+   "type": "buttons",
+   "t": 301.901,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 302.101,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 303.127,
+   "gain": 0.25
+  },
+  {
+   "type": "swish",
+   "t": 303.133,
+   "gain": 0.16
+  },
+  {
+   "type": "thread",
+   "t": 304.127,
+   "gain": 0.125
+  },
+  {
+   "type": "thread",
+   "t": 311.354,
+   "gain": 0.125
+  },
+  {
+   "type": "swish",
+   "t": 311.767,
+   "gain": 0.16
+  },
+  {
+   "type": "thread",
+   "t": 313.684,
+   "gain": 0.125
+  },
+  {
+   "type": "felt",
+   "t": 313.984,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 317.908,
+   "gain": 0.125
+  },
+  {
+   "type": "swish",
+   "t": 318.0,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 319.83,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 321.13,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 328.067,
+   "gain": 0.08
+  },
+  {
+   "type": "buttons",
+   "t": 329.48,
+   "gain": 0.15
+  },
+  {
+   "type": "buttons",
+   "t": 333.7,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 334.87,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 340.4,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 340.833,
+   "gain": 0.08
+  },
+  {
+   "type": "thimble",
+   "t": 341.343,
+   "gain": 0.42
+  },
+  {
+   "type": "swish",
+   "t": 342.333,
+   "gain": 0.3
+  },
+  {
+   "type": "felt",
+   "t": 343.143,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 343.767,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 352.17,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 353.067,
+   "gain": 0.08
+  },
+  {
+   "type": "thread",
+   "t": 353.977,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 358.2,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 360.335,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 361.87,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 363.139,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 365.367,
+   "gain": 0.08
+  },
+  {
+   "type": "pin",
+   "t": 366.88,
+   "gain": 0.3
+  },
+  {
+   "type": "pin",
+   "t": 369.74,
+   "gain": 0.3
+  },
+  {
+   "type": "pin",
+   "t": 379.46,
+   "gain": 0.3
+  },
+  {
+   "type": "pin",
+   "t": 382.04,
+   "gain": 0.3
+  },
+  {
+   "type": "pin",
+   "t": 383.64,
+   "gain": 0.3
+  },
+  {
+   "type": "pin",
+   "t": 385.88,
+   "gain": 0.3
+  },
+  {
+   "type": "swish",
+   "t": 386.6,
+   "gain": 0.16
+  },
+  {
+   "type": "dial",
+   "t": 388.585,
+   "gain": 0.3
+  },
+  {
+   "type": "dial",
+   "t": 391.67,
+   "gain": 0.3
+  },
+  {
+   "type": "dial",
+   "t": 394.319,
+   "gain": 0.3
+  },
+  {
+   "type": "thread",
+   "t": 396.755,
+   "gain": 0.15
+  },
+  {
+   "type": "thread",
+   "t": 396.995,
+   "gain": 0.15
+  },
+  {
+   "type": "felt",
+   "t": 400.81,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 403.001,
+   "gain": 0.34
+  },
+  {
+   "type": "swish",
+   "t": 405.233,
+   "gain": 0.16
+  },
+  {
+   "type": "buttons",
+   "t": 411.45,
+   "gain": 0.15
+  },
+  {
+   "type": "felt",
+   "t": 424.23,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 425.15,
+   "gain": 0.34
+  },
+  {
+   "type": "buttons",
+   "t": 427.53,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 428.533,
+   "gain": 0.08
+  },
+  {
+   "type": "felt",
+   "t": 428.585,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 430.365,
+   "gain": 0.34
+  },
+  {
+   "type": "felt",
+   "t": 432.58,
+   "gain": 0.34
+  },
+  {
+   "type": "thread",
+   "t": 435.055,
+   "gain": 0.15
+  },
+  {
+   "type": "swish",
+   "t": 435.467,
+   "gain": 0.08
+  },
+  {
+   "type": "thimble",
+   "t": 435.966,
+   "gain": 0.42
+  },
+  {
+   "type": "riser",
+   "t": 436.716,
+   "gain": 0.16,
+   "dur": 1.7
+  },
+  {
+   "type": "thread",
+   "t": 436.766,
+   "gain": 0.3
+  },
+  {
+   "type": "swish",
+   "t": 436.9,
+   "gain": 0.3
+  },
+  {
+   "type": "shimmer",
+   "t": 441.06,
+   "gain": 0.12
+  },
+  {
+   "type": "felt",
+   "t": 442.09,
+   "gain": 0.22
+  },
+  {
+   "type": "felt",
+   "t": 443.71,
+   "gain": 0.22
+  },
+  {
+   "type": "thimble",
+   "t": 445.565,
+   "gain": 0.2
+  }
+ ],
+ "room_tone": []
+}
