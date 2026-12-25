@@ -227,3 +227,4 @@
   now remade. Still open: Sun 27 Dec 22:30 news Short (make Sat 26 Dec), Sun 3 Jan 22:30 (news Short, Sat 2 Jan run),
   longs from Wed 6 Jan (L016 McDonald's, L015 Nike, L017 debt payoff), then new Short topics from Mon 4 Jan.
 - L027 McDonald's long (old L016) stage 1 started 25 Dec for Wed 6 Jan 23:30 IST (4-stage build).
+- L027 stage 1 committed (3f87aa7; voice frozen, hash in scratchpad/L027/voice_hash.txt). Stage 2 (ch2-3) started 25 Dec.
