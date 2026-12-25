@@ -236,3 +236,4 @@
 - L028 Nike stage 3 committed (864463f: ch4 the cash gap, ch5 going public and the Jordan bet). Stage 4 (ch6, finale, sound, render, thumbnail, spec) started 25 Dec.
 - L028 Nike finished and uploaded (rQB6KVUb6sw, private, goes public Fri 8 Jan 23:30 IST). Next long: L029 debt payoff (from L017 spec) for Mon 11 Jan; news Short 131 for Sun 27 Dec 22:30 IST on the Sat 26 Dec run.
 - L029 debt payoff (remake of L017, airs Mon 11 Jan 23:30 IST) stage 1 started 25 Dec, brief adapted from L028's.
+- L029 debt payoff stage 1 committed (12d9fc4: the pump room, ch1 why debt costs so much). Stage 2 (ch2-3) started 25 Dec.
