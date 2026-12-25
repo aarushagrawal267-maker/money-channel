@@ -238,3 +238,4 @@
 - L029 debt payoff (remake of L017, airs Mon 11 Jan 23:30 IST) stage 1 started 25 Dec, brief adapted from L028's.
 - L029 debt payoff stage 1 committed (12d9fc4: the pump room, ch1 why debt costs so much). Stage 2 (ch2-3) started 25 Dec.
 - L029 debt payoff stage 2 committed (e841c51: ch2 one household four debts, ch3 the race). Stage 3 (ch4-5) started 25 Dec.
+- L029 debt payoff stage 3 committed (9072bd5: ch4 what research says, ch5 lower the rate?). Stage 4 (ch6, finale, sound, render, thumbnail, spec) started 25 Dec.
