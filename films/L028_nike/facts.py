@@ -480,3 +480,75 @@ JORDAN_SIGNED_S, JORDAN_SALE_S = "OCT 1984", "APR 1985"
 assert PAYOFF[5][2] == "SIGNED " + JORDAN_SIGNED_S + " · ON SALE " + JORDAN_SALE_S
 JORDAN_CAVEAT = "THE WIDELY DOCUMENTED DATE · ONE HISTORY SAYS 1985"
 assert JORDAN_SALE_S.endswith("1985") and JORDAN_SIGNED_S.endswith(str(1984))
+
+# ==================================================================== film-only checks (stage 4, 25 Dec 2026): chapter VI and the finale
+# Arithmetic on the figures above only (no new source); every rounded or derived form the screen shows is asserted. The
+# words quoted on screen are the old spec's source comments ([K17] [K26], in the docstring above), checked against it here.
+import re as _re
+_DOC = _re.sub(r"\s+", " ", __doc__)
+
+# ---- VI (6A): the June 2017 push ([K17]: "In June 2017, we announced the Consumer Direct Offense"), attributed
+CDO_WORDS = "CONSUMER DIRECT OFFENSE"
+CDO_DATE = "JUNE 2017"
+assert "In June 2017, we announced the Consumer Direct Offense" in _DOC and CDO_WORDS.title() in _DOC
+# the direct share of NIKE Brand revenue as three strips of 25 studs (ONE STUD = 4% of that year's NIKE Brand revenue)
+STRIP_N = 25
+STRIP_UNIT = "ONE STUD = 4%"
+assert 100 // STRIP_N == 4 and STRIP_UNIT == f"ONE STUD = {100 // STRIP_N}%"
+DIRECT_STUDS = {y: v * STRIP_N for y, v in direct_share.items()}          # 7.04 / 10.91 / 9.80 studs of 25
+assert abs(DIRECT_STUDS[2017] - 7.04) < 0.01 and abs(DIRECT_STUDS[2024] - 10.91) < 0.01 and abs(DIRECT_STUDS[2026] - 9.80) < 0.01
+assert [round(DIRECT_STUDS[y] / STRIP_N * 100) for y in (2017, 2024, 2026)] == [28, 44, 39]
+
+# ---- VI (6B): the strategy in the 10-K's own words ([K26]), on a RECREATED page; wholesale vs NIKE Direct (ONE STUD = $1 BILLION)
+K26_QUOTE = ("Repositioning NIKE Brand Digital", "as a full-price platform and", "reinvesting in wholesale",
+             "distribution")
+assert '"' + " ".join(K26_QUOTE) + '"' in _DOC
+WHOLE25_STUDS, WHOLE26_STUDS = studs(WHOLE_25, STUD_B), studs(WHOLE_26, STUD_B)      # 25.883 -> 27.453
+DIRECT25_STUDS, DIRECT26_STUDS = studs(DIRECT_25, STUD_B), studs(DIRECT_26, STUD_B)  # 18.783 -> 17.720
+assert WHOLE26_STUDS > WHOLE25_STUDS and DIRECT26_STUDS < DIRECT25_STUDS
+WHOLE_CHG_S, DIRECT_CHG_S = f"+{whole_chg * 100:.0f}%", f"−{-direct_chg * 100:.0f}%"  # "+6%", "−6%"
+assert (WHOLE_CHG_S, DIRECT_CHG_S) == ("+6%", "−6%")
+WHOLE25_S, DIRECT25_S = B(WHOLE_25), B(DIRECT_25)       # "$25.9B", "$18.8B" (fiscal 2025, in pencil)
+assert (WHOLE25_S, DIRECT25_S) == ("$25.9B", "$18.8B")
+UNIT_BACK = UNIT_B + " · AS ON CARD 1A"                 # the unit goes back to frame 0's ($1 MILLION in IV-V)
+
+# ---- VI (6C): fiscal 2026 on 1A's sheet; profit two years apart; Jordan Brand's share of the same sheet ([K26])
+FY_END_S = "YEAR ENDED MAY 31, 2026"
+assert FY_END_S.endswith("MAY 31, 2026") and SRC_K26.endswith("YEAR TO MAY 31, 2026")
+REV_PAST_S = "FY2024 " + REV_S[2024] + "  ·  FY2025 " + REV_S[2025]                # "$51.4B", "$46.3B"
+assert REV_PAST_S == "FY2024 $51.4B  ·  FY2025 $46.3B"
+NET24_STUDS, NET26_STUDS = studs(NET[2024], STUD_B), studs(NET[2026], STUD_B)        # 5.7 and 3.108 studs
+assert abs(NET24_STUDS - 5.7) < 1e-9 and abs(NET26_STUDS - 3.108) < 1e-9
+assert PROFIT_DROP_S == "−45%" and 2026 - 2024 == 2                                  # "down about 45% from two years earlier"
+JORDAN_STUDS = studs(JORDAN_26, STUD_B)                 # 7.034 of the 46.398 studs
+assert abs(JORDAN_STUDS / REV26_STUDS - jordan_share) < 1e-12 and 7.0 < JORDAN_STUDS < 7.05
+JORDAN_SHARE_LONG = "≈ " + JORDAN_SHARE_S + " OF ALL SALES"                         # "≈ 15% OF ALL SALES"
+assert JORDAN_SHARE_LONG == "≈ 15% OF ALL SALES"
+
+# ---- VI (6D): who controls Nike ([K26]: Swoosh, LLC, formed by Philip Knight, "our Chairman Emeritus", owns ~79% of the
+# Class A stock (Jun 30, 2026); Class A holders elect three-quarters of the board)
+assert "formed by Philip Knight" in _DOC and '"our Chairman Emeritus"' in _DOC and "(Jun 30, 2026)" in _DOC
+SWOOSH_LLC_DATE = "JUN 30, 2026"
+assert SWOOSH_LLC_S == "≈ 79%" and BOARD_S == "3/4" and "three-quarters of the board" in _DOC
+BOARD_PIC = (3, 4)                                      # a picture: 3 of 4 seats lit (not the board's size)
+assert BOARD_PIC[0] / BOARD_PIC[1] == 0.75
+
+# ---- VI (6E): lesson one: what is tied up at May 31, 2026 (inventories + receivables, [K26]) as GUM studs ($1 BILLION each);
+# chapter IV's example bill again (4C: 15 of 20 studs, 5 punched; ONE STUD = $1,000 there)
+INV_STUDS, AR_STUDS = studs(INV_26, STUD_B), studs(AR_26, STUD_B)                   # 7.501 + 5.931 = 13.432
+assert abs(INV_STUDS + AR_STUDS - studs(tied_up, STUD_B)) < 1e-12 and TIED_S == "$13.4B"
+TIED_DATE = "MAY 31, 2026"
+SINCE_S = "SINCE 1964  ·  60+ YEARS"                    # line 80: "after more than sixty years" (the handshake, 1964)
+assert 2026 - 1964 >= 60
+assert (EX_STUDS["out2"], EX_STUDS["back1"], EX_STUDS["short"]) == (20, 15, 5)
+
+# ---- VI (6F): lesson two: the $35 fee and 55 years (1971-2026); lesson three; hindsight; the team ([K26] ~73,000 employees)
+YEARS_SPAN_S = f"{SWOOSH_YEAR}–2026"
+assert YEARS_SPAN_S == "1971–2026" and YEARS_S == "55 YEARS" and 2026 - SWOOSH_YEAR == years_since_swoosh
+EMP_S = f"≈ {EMP_26:,} PEOPLE WORK AT NIKE TODAY"       # "THOUSANDS MORE" ([K26] ~73,000 employees, fiscal 2026)
+assert EMP_S == "≈ 73,000 PEOPLE WORK AT NIKE TODAY" and EMP_26 > 2000
+TEAM = ("KNIGHT", "BOWERMAN", "DAVIDSON", "NISSHO IWAI", "THOUSANDS MORE")
+
+# ---- the finale's closing line (under the whole bench, after the last word)
+CLOSE_1, CLOSE_2 = " · ".join(NOT_ADVICE.split(" · ")[:2]), NOT_ADVICE.split(" · ")[2]
+assert (CLOSE_1, CLOSE_2) == ("FOR EDUCATION ONLY · NOT INVESTMENT ADVICE", "NOT AFFILIATED WITH NIKE")

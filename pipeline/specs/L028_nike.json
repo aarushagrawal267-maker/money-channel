@@ -1,0 +1,678 @@
+{
+ "id": "L028_nike",
+ "film": true,
+ "format": "long",
+ "title": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
+ "description": "How did Phil Knight build Nike, and why did it nearly run out of cash? This founder story follows Nike from Blue Ribbon Sports, selling Onitsuka Tiger running shoes out of a car trunk, to the breakup with its only supplier, the $35 Swoosh logo, Bill Bowerman's waffle iron, the cash crunch of a company whose sales nearly doubled every year, the 1980 IPO, the Air Jordan bet, and Nike today ($46.4 billion in sales in fiscal 2026). Plus three business lessons you can use: growth eats cash, a brand is earned, and never depend on one source.\n\nNotes: Nike's fiscal year ends May 31 (fiscal 2026 = the year to May 31, 2026); dollar figures are not adjusted for inflation. The car-trunk sales, the borrowing and the 1975 bank episode are Phil Knight's own account in Shoe Dog. The 1971 offer for 51% and the lawsuit settlement are as reported by KGW; the 1983 gift to Carolyn Davidson is widely reported. Jordan signed with Nike in October 1984 (one company history says 1985) and the Air Jordan went on sale in April 1985; the \"banned\" story was Nike's ad, and historians say the Air Ship was most likely the shoe the NBA objected to. The $10 / $15 shoe example is illustrative, not Nike's numbers. The pattern bench, studs and icons are drawn for this video; the invoice, the term paper and the other documents shown are recreations, not images of the originals.\n\nSources:\n- Nike Form 10-K, fiscal 2026 (filed Jul 15, 2026; year to May 31, 2026): https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm\n- Nike Form 10-K, fiscal 2024 and fiscal 2017 (SEC EDGAR)\n- Nike, The Handshake That Started It All; The Nike Swoosh logo; From Waffle Iron to World Stage (about.nike.com)\n- US Patent 3,793,750, W. J. Bowerman (filed Aug 30, 1972; granted Feb 26, 1974)\n- International Directory of Company Histories, NIKE, Inc.: https://www.encyclopedia.com/books/politics-and-business-magazines/nike-inc-0\n- AP, Nike's empire grows by leaps and bounds (Oregon Daily Emerald, Oct 2, 1981): https://oregonnews.uoregon.edu/lccn/2004260239/1981-10-02/ed-1/seq-7/\n- KGW, Ten business lessons from the lawsuit that gave birth to Nike: https://www.kgw.com/article/money/business/ten-business-lessons-from-the-lawsuit-that-gave-birth-to-nike/283-143350858\n- Motley Fool, If you invested $10,000 in Nike's IPO (Nov 11, 2019; the IPO date)\n- CNBC, How much Nike paid for its Swoosh logo (Sep 5, 2018)\n- Complex, The true story behind the 'banned' Air Jordan (2017)\n- Phil Knight, Shoe Dog (Scribner, 2016)\n\nFor education only. Not financial or investment advice. Not affiliated with Nike.\n\n#nike #philknight #shoedog #founderstory #business",
+ "tags": [
+  "phil knight",
+  "nike",
+  "how nike started",
+  "shoe dog",
+  "nike history",
+  "blue ribbon sports",
+  "bill bowerman waffle",
+  "nike swoosh 35 dollars",
+  "air jordan history",
+  "founder story",
+  "business case study",
+  "cash flow"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo Phil Knight creó Nike y casi se quedó sin caja",
+   "summary": "Cómo Phil Knight construyó Nike: de vender zapatillas Onitsuka Tiger desde su coche con Blue Ribbon Sports, a la suela waffle de Bill Bowerman, el logo Swoosh de 35 dólares, la crisis de caja de una empresa que crecía muy rápido, la salida a bolsa de 1980, la apuesta por Air Jordan y la Nike de hoy (46.400 millones de dólares en ventas). Y tres lecciones: crecer consume caja, una marca se gana y no dependas de una sola fuente."
+  },
+  "pt": {
+   "title": "Como Phil Knight criou a Nike e quase ficou sem caixa",
+   "summary": "Como Phil Knight construiu a Nike: de vender tênis Onitsuka Tiger no porta-malas do carro com a Blue Ribbon Sports, ao solado waffle de Bill Bowerman, o logo Swoosh de US$ 35, a crise de caixa de uma empresa que crescia rápido demais, o IPO de 1980, a aposta no Air Jordan e a Nike de hoje (US$ 46,4 bilhões em vendas). E três lições: crescer consome caixa, marca se conquista e não dependa de uma única fonte."
+  },
+  "hi": {
+   "title": "Phil Knight ने Nike कैसे बनाई, और कैश लगभग ख़त्म हुआ",
+   "summary": "Phil Knight ने Nike कैसे बनाई: कार से Onitsuka Tiger जूते बेचने वाली Blue Ribbon Sports से लेकर Bill Bowerman के waffle सोल, 35 डॉलर के Swoosh लोगो, तेज़ी से बढ़ती कंपनी के कैश संकट, 1980 के IPO, Air Jordan के दांव और आज की Nike (46.4 अरब डॉलर की बिक्री) तक। साथ में तीन सबक: ग्रोथ कैश खाती है, ब्रांड कमाया जाता है, और एक ही स्रोत पर निर्भर न रहें।"
+  },
+  "id": {
+   "title": "Cara Phil Knight Membangun Nike, Nyaris Kehabisan Kas",
+   "summary": "Cara Phil Knight membangun Nike: dari menjual sepatu Onitsuka Tiger dari bagasi mobil lewat Blue Ribbon Sports, sol waffle Bill Bowerman, logo Swoosh seharga 35 dolar, krisis kas perusahaan yang tumbuh terlalu cepat, IPO 1980, taruhan Air Jordan, hingga Nike hari ini (penjualan 46,4 miliar dolar AS). Plus tiga pelajaran: pertumbuhan memakan kas, merek harus diraih, dan jangan bergantung pada satu sumber."
+  },
+  "de": {
+   "title": "Wie Phil Knight Nike aufbaute und fast pleite war",
+   "summary": "Wie Phil Knight Nike aufbaute: vom Verkauf von Onitsuka-Tiger-Schuhen aus dem Kofferraum (Blue Ribbon Sports) über Bill Bowermans Waffelsohle, das Swoosh-Logo für 35 Dollar, die Geldknappheit trotz rasantem Wachstum, den Börsengang 1980 und die Air-Jordan-Wette bis zu Nike heute (46,4 Mrd. Dollar Umsatz). Dazu drei Lektionen: Wachstum frisst Cash, eine Marke muss man sich verdienen, und verlass dich nie auf nur eine Quelle."
+  },
+  "fr": {
+   "title": "Comment Phil Knight a bâti Nike, à court de cash",
+   "summary": "Comment Phil Knight a construit Nike : des chaussures Onitsuka Tiger vendues depuis le coffre de sa voiture (Blue Ribbon Sports) à la semelle gaufrée de Bill Bowerman, au logo Swoosh à 35 dollars, à la crise de trésorerie d'une entreprise en forte croissance, à l'introduction en bourse de 1980, au pari Air Jordan et à Nike aujourd'hui (46,4 Md$ de ventes). Et trois leçons : la croissance consomme du cash, une marque se mérite, et ne dépendez jamais d'une seule source."
+  }
+ },
+ "thumbnail": {
+  "big": "$35",
+  "line": "What Nike's logo cost",
+  "tag": "PHIL KNIGHT'S NIKE",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/nike_swoosh_store_sign.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t 14.5: card 1A held still at the closest framing the 5 % margins allow, $46.4 BILLION / NIKE'S SALES · FISCAL 2026 beside the 46.4-stud sheet and $35 / THE LOGO'S DESIGN FEE · 1971 landed, the invoice visible; checked at 540 px wide); this block is the old spec's text and photo (the Swoosh sign, P01, which the film shows in ch2 D)"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Last year, Nike sold about forty-six billion dollars' worth of shoes, clothes and gear.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It started with one man selling Japanese running shoes out of the trunk of his car.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And its famous Swoosh logo? A design student sent an invoice for thirty-five dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet for years, this company kept running short of cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not because sales were falling. Sales nearly doubled every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its only supplier turned on it. Even its bank gave up on it, Knight writes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So how does a business grow that fast and still nearly go broke? It's a trap that can catch your money, too.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Around nineteen sixty-two, a Stanford business student named Phil Knight wrote a class paper around one question.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He went to Japan, and won the right to sell Onitsuka Tiger running shoes in the western United States.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His business partner was his old college track coach, Bill Bowerman.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On January twenty-fifth, nineteen sixty-four, they shook hands over lunch in Portland, Oregon. Each put in five hundred dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In his telling, Knight sold the shoes himself, often from the trunk of his Plymouth Valiant, at track meets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen sixty-four, Blue Ribbon sold thirteen hundred pairs, for eight thousand dollars. About six dollars a pair.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The next year, sales reached twenty thousand dollars: two and a half times as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Still a side business: Knight kept a day job, including teaching accounting at Portland State University.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And every shoe came from one supplier in Japan. That was about to become a problem.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-one, according to records from the later lawsuit, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The new shoes needed a brand of their own.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Her invoice: thirty-five dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Knight's verdict, as Nike tells it: Well, I don't love it, but it will grow on me.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The brand was named Nike, after the Greek goddess of victory.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-one, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the idea worked: a sole covered in little square studs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Runners wore early versions, nicknamed the Moon Shoe, at the nineteen seventy-two Olympic trials in Eugene.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, Nike's own products brought in about two million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bowerman filed a patent that August. It was granted in February nineteen seventy-four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A Portland news outlet reports a settlement of about four hundred thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And sales that year reached about five million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sales were exploding. So why did Knight keep running out of money?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's the trap. A shoe company pays its factories months before stores pay for the shoes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So every bigger order needs more cash up front, before the profit arrives.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Try a simple example. Each pair costs you ten dollars and sells for fifteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sell a thousand pairs this year: you pay ten thousand dollars up front, and get fifteen thousand back. Five thousand dollars profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next year, demand doubles to two thousand pairs. Now the factory wants twenty thousand dollars up front.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You only have fifteen. You're profitable, and five thousand dollars short.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled every year, and the orders kept getting bigger.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He borrowed as much as banks would lend to pay for them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In his telling, the banks got nervous. In nineteen seventy-five, his bank dropped the company.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nissho Iwai, the trading company financing its orders, paid off the bank. That's Knight's account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sales kept climbing: fourteen million dollars in nineteen seventy-six, and twenty-eight point seven million in nineteen seventy-seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Borrowing kept the company alive. But the lasting fix for a cash-hungry company is different.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You sell a piece of it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On December second, nineteen eighty, Nike went public, offering two million shares.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Money raised by selling shares never has to be paid back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Knight kept control, with two classes of stock.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By fiscal nineteen eighty-one, sales were four hundred fifty-seven point seven million dollars: about sixteen times the level of four years earlier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Profit grew from one point five million dollars to twenty-five point nine million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nike had just passed Adidas as America's top athletic shoe seller.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen eighty-three, Nike gave Carolyn Davidson a gold Swoosh ring and company shares, according to many later reports.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the middle of that slump, Nike bet big on one player.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In October nineteen eighty-four, it signed a rookie named Michael Jordan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In April nineteen eighty-five, the Air Jordan shoe went on sale.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You may have heard the N B A banned the shoe. That was Nike's famous ad.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what does Nike look like now, and why is it reversing one of its biggest bets?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Direct sales grew from twenty-eight percent of Nike Brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since then, they've slipped back to thirty-nine percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In fiscal twenty twenty-six, the year to May thirty-first, Nike's revenue was about forty-six point four billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Profit was about three point one billion: down about forty-five percent from two years earlier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the Jordan bet? Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Knight is now chairman emeritus. A company he formed still holds about seventy-nine percent of Nike's Class A shares.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Class A holders elect three-quarters of the board.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, after more than sixty years, what can you actually use?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lesson one: growth eats cash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If your side business or your household is growing, plan the cash before the growth, not after.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lesson two: a brand is earned, not bought. The Swoosh cost thirty-five dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its value came from fifty-five years of products and athletes behind it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If all your income comes from one employer or one client, start building a second source, even a small one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not one genius. A team.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So how does a company grow that fast, and still nearly go broke?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nike_swoosh_store_sign.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/plymouth_valiant_1962.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/onitsuka_tiger_mexico66.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/hayward_field_eugene.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nike_stockroom_shoeboxes.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/air_jordan_1_sneaker.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nike_store_canada.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nike_world_campus_sign.jpg"
+   }
+  }
+ ]
+}

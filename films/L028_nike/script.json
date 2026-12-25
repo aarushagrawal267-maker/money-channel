@@ -585,183 +585,183 @@
      "id": 70,
      "text": "In 2017, Nike announced a push to sell directly to customers, through its own stores and app.",
      "spoken": "In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app.",
-     "hero": "ch6 A (stage 4): P07 (a Nike store, Canada) + JUNE 2017 · CONSUMER DIRECT OFFENSE (the 10-K's words)",
-     "typed": "JUNE 2017 · NIKE 10-K",
+     "hero": "ch6 A (card 6A, answering 5F's ? at once): P07 (a Nike store, Canada) with the blue tag JUNE 2017 on 'announced'; the 10-K's own name for the push, 'CONSUMER DIRECT OFFENSE', lights in blue on 'push'; NIKE DIRECT on 'directly', ITS OWN SHOPS + ITS APP on 'stores'; three strips of 25 studs laid out in pencil (EACH STRIP = 100% OF THE NIKE BRAND'S REVENUE · ONE STUD = 4%)",
+     "typed": "JUNE 2017 · PHOTO: A NIKE STORE, CANADA · 'CONSUMER DIRECT OFFENSE' · NIKE DIRECT · ITS OWN SHOPS + ITS APP · EACH STRIP = 100% OF THE NIKE BRAND'S REVENUE · FISCAL 2017 · FISCAL 2024 · FISCAL 2026 · BLUE = SOLD DIRECT · BLACK = THE REST · ONE STUD = 4% · SOURCES: NIKE 10-K, FISCAL 2017 (ITS WORDS, 28%) · NIKE 10-K, FISCAL 2024 (44%) · NIKE 10-K · FISCAL 2026 (39%)",
      "gap_after": 0.65
     },
     {
      "id": 71,
      "text": "Direct sales grew from 28% of Nike Brand revenue in fiscal 2017 to about 44% in 2024.",
      "spoken": "Direct sales grew from twenty-eight percent of Nike Brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four.",
-     "hero": "ch6 B: three 100% stud strips (each = NIKE BRAND REVENUE): FY2017 28% blue, FY2024 44%",
-     "typed": "FY2017 28% · FY2024 44%",
+     "hero": "ch6 A: the FISCAL 2017 strip is set down, 7 of 25 studs blue, and 28% lands on 'twenty-eight'; FISCAL 2024: 10.9 studs blue and 44% on 'forty-four'",
+     "typed": "28% · 44%",
      "gap_after": 0.65
     },
     {
      "id": 72,
      "text": "Since then, they've slipped back to 39%.",
      "spoken": "Since then, they've slipped back to thirty-nine percent.",
-     "hero": "ch6 B: FY2026 39%",
-     "typed": "FY2026 39%",
+     "hero": "ch6 A: FISCAL 2026: 9.8 studs blue and 39% on 'thirty-nine'; 2024's level stays in pencil and a dashed blue mark drops from it onto the 2026 strip on 'slipped'",
+     "typed": "39%",
      "gap_after": 0.7
     },
     {
      "id": 73,
      "text": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
      "spoken": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
-     "hero": "ch6 C: the 10-K's strategy words on a RECREATED page (grey rows, one quoted phrase highlighted: 'a full-price platform')",
-     "typed": "10-K, FISCAL 2026 · RECREATION",
+     "hero": "ch6 B (card 6B): a RECREATED 10-K page (serif, a blue FISCAL 2026 index tab, FORM 10-K; the only other words are the filing's own: 'Repositioning NIKE Brand Digital as a full-price platform and reinvesting in wholesale distribution'), a pencil bracket on 'report', highlighted line by line on 'online' / 'full-price' / 'reinvesting' / 'wholesale'",
+     "typed": "FORM 10-K · FISCAL 2026 · RECREATION · THE FILING'S OWN WORDS · SOURCE: NIKE 10-K · FISCAL 2026 (FILED JUL 15, 2026): ITS WORDS (THE QUOTE) AND ITS FIGURES · THE PAGE: RECREATION",
      "gap_after": 0.65
     },
     {
      "id": 74,
      "text": "Last year, wholesale sales rose 6%, while Nike Direct fell 6%.",
      "spoken": "Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
-     "hero": "ch6 C: WHOLESALE $27.5B +6% · NIKE DIRECT $17.7B −6% (ONE STUD = $1 BILLION)",
-     "typed": "+6% · −6%",
+     "hero": "ch6 B: FISCAL 2026 VS 2025 at ONE STUD = $1 BILLION (AS ON CARD 1A): WHOLESALE $27.5B, 27.5 black studs (the extra 1.6 over 2025 set down on 'rose'), +6% on 'six'; NIKE DIRECT $17.7B, 18.8 blue studs, the last 1.1 go back to pencil on 'fell', −6% on 'six'",
+     "typed": "FISCAL 2026 VS 2025 · WHOLESALE · $27.5B · +6% · NIKE DIRECT · $17.7B · −6% · FISCAL 2025: WHOLESALE $25.9B · NIKE DIRECT $18.8B · PENCIL = THE CHANGE · ONE STUD = $1 BILLION · AS ON CARD 1A",
      "gap_after": 0.8
     },
     {
      "id": 75,
      "text": "In fiscal 2026, the year to May 31st, Nike's revenue was about $46.4 billion.",
      "spoken": "In fiscal twenty twenty-six, the year to May thirty-first, Nike's revenue was about forty-six point four billion dollars.",
-     "hero": "ch6 D: 1A's sheet of 46.4 studs again (callback)",
-     "typed": "FISCAL 2026 · $46.4B",
+     "hero": "ch6 C (card 6C): 1A's sheet again, 46.4 black studs (ONE STUD = $1 BILLION · THE SHEET OF CARD 1A); $46.4B lands on 'forty-six'; REVENUE · YEAR ENDED MAY 31, 2026 lights on 'revenue'; FY2024 $51.4B · FY2025 $46.3B",
+     "typed": "NIKE TODAY · FISCAL 2026 · ONE STUD = $1 BILLION · THE SHEET OF CARD 1A · $46.4B · REVENUE · YEAR ENDED MAY 31, 2026 · FY2024 $51.4B · FY2025 $46.3B · SOURCE: NIKE 10-K · FISCAL 2026 (REVENUE, PROFIT, JORDAN BRAND) · NOT ADJUSTED FOR INFLATION",
      "gap_after": 0.65
     },
     {
      "id": 76,
      "text": "Profit was about $3.1 billion: down about 45% from two years earlier.",
      "spoken": "Profit was about three point one billion: down about forty-five percent from two years earlier.",
-     "hero": "ch6 D: PROFIT FY2024 $5.7B -> FY2026 $3.1B (−45%) as two stud strips; REVENUE $51.4B -> $46.3B -> $46.4B as a note",
-     "typed": "$5.7B · $3.1B · −45%",
+     "hero": "ch6 C: PROFIT on the same scale: FY2024 5.7 blue studs ($5.7B); FY2026 3.1 studs set in blue on 'three' ($3.1B), the rest of 2024's in pencil; −45% on 'forty-five' (IN TWO YEARS · PENCIL = FY2024'S PROFIT)",
+     "typed": "PROFIT · FY2024 · $5.7B · FY2026 · $3.1B · −45% · IN TWO YEARS · PENCIL = FY2024'S PROFIT",
      "gap_after": 0.7
     },
     {
      "id": 77,
      "text": "And the Jordan bet? Jordan Brand sales were about $7 billion, roughly 15% of all Nike revenue.",
      "spoken": "And the Jordan bet? Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue.",
-     "hero": "ch6 E: 7.0 of the 46.4 studs light blue (JORDAN BRAND $7.0B · 15%)",
-     "typed": "JORDAN BRAND · $7.0B · 15%",
+     "hero": "ch6 C: 5E's swing tag swings in on 'bet' (THE BET, 1984) and JORDAN BRAND lands on it on 'Brand'; on 'seven' the first 7.0 of the 46.4 studs turn blue (a blue loop round them) and $7.0B lands; ≈ 15% on 'fifteen' (OF ALL SALES)",
+     "typed": "THE BET, 1984 · JORDAN BRAND · $7.0B · ≈ 15% · OF ALL SALES",
      "gap_after": 0.8
     },
     {
      "id": 78,
      "text": "Knight is now chairman emeritus. A company he formed still holds about 79% of Nike's Class A shares.",
      "spoken": "Knight is now chairman emeritus. A company he formed still holds about seventy-nine percent of Nike's Class A shares.",
-     "hero": "ch6 E: SWOOSH, LLC · ≈ 79% OF CLASS A (JUN 30, 2026) + P08 (the Nike World Campus sign)",
-     "typed": "SWOOSH, LLC · ≈ 79% OF CLASS A",
+     "hero": "ch6 D (card 6D): P08 (the Nike World Campus sign) with the blue tag PHIL KNIGHT · 'OUR CHAIRMAN EMERITUS' (the 10-K's words) on 'chairman'; WHO CONTROLS NIKE: 5B's chips, CLASS A lit on 'Class'; CLASS A STOCK = 100% as a leather strip: a blue thread is sewn along 79% of it on 'seventy-nine', ≈ 79% lands; SWOOSH, LLC · FORMED BY KNIGHT on 'company' (OF CLASS A · JUN 30, 2026)",
+     "typed": "PHIL KNIGHT · 'OUR CHAIRMAN EMERITUS' · PHOTO: THE NIKE WORLD CAMPUS SIGN, OREGON · WHO CONTROLS NIKE · CHIPS AS ON CARD 5B · CLASS A · CLASS B · CLASS A STOCK = 100% · ≈ 79% · SWOOSH, LLC · FORMED BY KNIGHT · OF CLASS A · JUN 30, 2026 · SOURCE: NIKE 10-K · FISCAL 2026 (SWOOSH, LLC'S STAKE AT JUN 30, 2026; THE BOARD; ITS WORDS)",
      "gap_after": 0.65
     },
     {
      "id": 79,
      "text": "And Class A holders elect three-quarters of the board.",
      "spoken": "And Class A holders elect three-quarters of the board.",
-     "hero": "ch6 E: 3/4 OF THE BOARD (callback of 5B's two classes)",
-     "typed": "3/4",
+     "hero": "ch6 D: four seats (a picture, not the board's size), three lit blue one by one on 'three-quarters': 3/4 OF THE SEATS · ELECTED BY CLASS A",
+     "typed": "3/4 · OF THE SEATS · ELECTED BY CLASS A · FOUR SEATS: A PICTURE, NOT THE BOARD'S SIZE",
      "gap_after": 0.7
     },
     {
      "id": 80,
      "text": "So, after more than sixty years, what can you actually use?",
      "spoken": "So, after more than sixty years, what can you actually use?",
-     "hero": "ch6 F: three lesson tags laid out",
-     "typed": "",
+     "hero": "ch6 E (card 6E): THREE LESSONS (SINCE 1964 · 60+ YEARS on 'sixty'; FOR EDUCATION ONLY · NOT INVESTMENT ADVICE); three leather lesson tags laid out: 1 · CASH FIRST · 2 · A NAME IS EARNED · 3 · NEVER ONE SOURCE; the lesson-one picture laid out in pencil",
+     "typed": "THREE LESSONS · SINCE 1964 · 60+ YEARS · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · 1 · CASH FIRST · 2 · A NAME IS EARNED · 3 · NEVER ONE SOURCE",
      "gap_after": 1.0
     },
     {
      "id": 81,
      "text": "Lesson one: growth eats cash.",
      "spoken": "Lesson one: growth eats cash.",
-     "hero": "ch6 F: LESSON 1 tag lit; 4C's punched sole again",
-     "typed": "",
+     "hero": "ch6 E: the tag 1 · CASH FIRST lights on 'one'; card 4C again: CARD 4C, AGAIN and STILL PROFITABLE light on 'growth', a steel punch goes through the last five of its 20 studs on 'cash': $5,000 SHORT (THE EXAMPLE · ONE STUD = $1,000)",
+     "typed": "CARD 4C, AGAIN · STILL PROFITABLE · $5,000 SHORT · THE EXAMPLE · ONE STUD = $1,000",
      "gap_after": 0.65
     },
     {
      "id": 82,
      "text": "Even today, Nike has about $13.4 billion tied up in unsold goods and bills stores haven't paid yet.",
      "spoken": "Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet.",
-     "hero": "ch6 F: INVENTORY $7.5B + OWED BY STORES $5.9B = $13.4B (MAY 31, 2026) as gum studs",
-     "typed": "$7.5B + $5.9B = $13.4B · MAY 31, 2026",
+     "hero": "ch6 E: 13.4 GUM studs set down (ONE STUD = $1 BILLION · GUM = TIED UP) and = $13.4B lands on 'thirteen'; TIED UP · MAY 31, 2026 lights on 'tied'; INVENTORY $7.5B on 'unsold'; OWED BY STORES $5.9B on 'bills'",
+     "typed": "TIED UP · MAY 31, 2026 · INVENTORY · $7.5B · OWED BY STORES · $5.9B · = $13.4B · ONE STUD = $1 BILLION · GUM = TIED UP · SOURCES: NIKE 10-K · FISCAL 2026 (INVENTORIES, RECEIVABLES AT MAY 31, 2026) · CARD 4C: AN ILLUSTRATIVE EXAMPLE · NOT NIKE'S NUMBERS",
      "gap_after": 0.65
     },
     {
      "id": 83,
      "text": "If your side business or your household is growing, plan the cash before the growth, not after.",
      "spoken": "If your side business or your household is growing, plan the cash before the growth, not after.",
-     "hero": "ch6 F: CASH FIRST (a blue tag)",
-     "typed": "",
+     "hero": "ch6 E: chips SIDE BUSINESS (1F's) on 'side' and HOUSEHOLD on 'household'; CASH, THEN GROWTH lights in blue on 'before': a row of ten pencil studs, four set in blue on 'cash', six in black on 'growth'",
+     "typed": "SIDE BUSINESS · HOUSEHOLD · CASH, THEN GROWTH",
      "gap_after": 0.9
     },
     {
      "id": 84,
      "text": "Lesson two: a brand is earned, not bought. The Swoosh cost $35.",
      "spoken": "Lesson two: a brand is earned, not bought. The Swoosh cost thirty-five dollars.",
-     "hero": "ch6 G: 2C's $35 invoice again",
-     "typed": "$35 · 1971",
+     "hero": "ch6 F (card 6F), the RIGHT half close: the tag 2 · A NAME IS EARNED lights on 'two' (FOR EDUCATION ONLY / NOT INVESTMENT ADVICE); 2C's $35 invoice (INVOICE: RECREATION) and 5C's plain ring; on 'thirty-five' a blue ring circles the invoice's $35 and $35 lands big (THE LOGO'S FEE, lit on 'Swoosh')",
+     "typed": "2 · A NAME IS EARNED · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · INVOICE: RECREATION · $35 · THE LOGO'S FEE",
      "gap_after": 0.65
     },
     {
      "id": 85,
      "text": "Its value came from fifty-five years of products and athletes behind it.",
      "spoken": "Its value came from fifty-five years of products and athletes behind it.",
-     "hero": "ch6 G: 55 YEARS (1971-2026)",
-     "typed": "1971–2026 · 55 YEARS",
+     "hero": "ch6 F right half: a blue thread is drawn from 1971 to 2026 and 55 YEARS lands on 'fifty-five'; PRODUCTS · ATHLETES on 'products'",
+     "typed": "1971 · 2026 · 55 YEARS · PRODUCTS · ATHLETES",
      "gap_after": 0.65
     },
     {
      "id": 86,
      "text": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
      "spoken": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
-     "hero": "ch6 G: stitches added one by one",
-     "typed": "",
+     "hero": "ch6 F right half: YOUR REPUTATION on 'reputation', CHEAP AT FIRST on 'cheap'; a leather strip is sewn in blue stitch by stitch from 'builds' to 'promise' (A STITCH PER PROMISE KEPT)",
+     "typed": "YOUR REPUTATION · CHEAP AT FIRST · A STITCH PER PROMISE KEPT",
      "gap_after": 0.9
     },
     {
      "id": 87,
      "text": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
      "spoken": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
-     "hero": "ch6 H: 1F's single thread to ONITSUKA, cut (callback)",
-     "typed": "",
+     "hero": "ch6 F, the LEFT half close: the tag 3 · NEVER ONE SOURCE lights on 'three'; 1971 · BLUE RIBBON on 'Blue': its studs tied by 1F's blue threads to the chip ONITSUKA · ONE SUPPLIER, cut by the round knife on 'turned' (2A's cut); the chip goes pale",
+     "typed": "3 · NEVER ONE SOURCE · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · 1971 · BLUE RIBBON · ONITSUKA · ONE SUPPLIER",
      "gap_after": 0.65
     },
     {
      "id": 88,
      "text": "If all your income comes from one employer or one client, start building a second source, even a small one.",
      "spoken": "If all your income comes from one employer or one client, start building a second source, even a small one.",
-     "hero": "ch6 H: a second thin thread",
-     "typed": "SOURCE NO. 2",
+     "hero": "ch6 F left half: YOUR INCOME on 'income' (six studs set in blue, threads to EMPLOYER / CLIENT, lit on 'employer'); a second, thinner thread to SOURCE NO. 2 on 'second'; SMALL IS FINE on 'small'",
+     "typed": "YOUR INCOME · EMPLOYER / CLIENT · SOURCE NO. 2 · SMALL IS FINE",
      "gap_after": 0.9
     },
     {
      "id": 89,
      "text": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
      "spoken": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
-     "hero": "ch6 H: HINDSIGHT",
-     "typed": "",
+     "hero": "ch6 F: the camera pulls back to the whole card (the band below is laid out as it starts; the two lessons sink back a little, their tags and disclaimers stay bright): HINDSIGHT stamped in brown ink on 'hindsight'; SIMILAR BETS SANK OTHERS on 'companies'; A SURVIVOR'S STORY, NOT A RECIPE on 'failed'",
+     "typed": "HINDSIGHT · SIMILAR BETS SANK OTHERS · A SURVIVOR'S STORY, NOT A RECIPE · ≈ 73,000 PEOPLE WORK AT NIKE TODAY · NIKE 10-K · FISCAL 2026",
      "gap_after": 0.65
     },
     {
      "id": 90,
      "text": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
      "spoken": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
-     "hero": "ch6 H: the names as tags along the seam: KNIGHT · BOWERMAN · DAVIDSON · NISSHO IWAI · THOUSANDS MORE",
-     "typed": "KNIGHT · BOWERMAN · DAVIDSON · NISSHO IWAI",
+     "hero": "ch6 F: the people as leather chips, each lit on its word: LUCK, PATIENT LENDERS, KNIGHT (on 'people'), BOWERMAN, DAVIDSON, NISSHO IWAI (on 'Japanese'), THOUSANDS MORE (≈ 73,000 PEOPLE WORK AT NIKE TODAY)",
+     "typed": "LUCK · PATIENT LENDERS · KNIGHT · BOWERMAN · DAVIDSON · NISSHO IWAI · THOUSANDS MORE",
      "gap_after": 0.65
     },
     {
      "id": 91,
      "text": "Not one genius. A team.",
      "spoken": "Not one genius. A team.",
-     "hero": "ch6 H: the last stitch; the arrow out",
-     "typed": "",
+     "hero": "ch6 F: NO LONE GENIUS on 'genius'; a blue stitched loop closes round all the chips and A TEAM lands in blue on 'team'; the blue arrow points out left along the seam (into the turn: U6 is stamped, then the lift-off)",
+     "typed": "NO LONE GENIUS · A TEAM",
      "gap_after": 3.6
     },
     {
      "id": 92,
      "text": "So how does a company grow that fast, and still nearly go broke?",
      "spoken": "So how does a company grow that fast, and still nearly go broke?",
-     "hero": "FINALE: the lift-off to the whole bench (the right 40 % stays empty for the end screen)",
+     "hero": "FINALE: the lift-off to the whole bench (the right 40 % stays plain walnut for the end screen; every card's small type faded); on 'fast' card 1A ($46.4 BILLION beside its 46.4-stud sheet) glows",
      "typed": "",
      "gap_after": 0.65
     },
@@ -769,8 +769,8 @@
      "id": 93,
      "text": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
      "spoken": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
-     "hero": "FINALE: the whole seam lit blue; the closing line",
-     "typed": "",
+     "hero": "FINALE: on 'pays' a glow of blue light runs the whole seam end to end and leaves it stitched brighter; on 'gap' card 4A (THE CASH GAP) glows; on 'trap' 1B's tag THE GROWTH TRAP glows (1A pulses); after the last word the closing line under the hide: FOR EDUCATION ONLY · NOT INVESTMENT ADVICE / NOT AFFILIATED WITH NIKE",
+     "typed": "FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · NOT AFFILIATED WITH NIKE",
      "gap_after": 1.0
     }
    ]

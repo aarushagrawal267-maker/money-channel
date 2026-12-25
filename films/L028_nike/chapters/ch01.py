@@ -78,11 +78,12 @@ def build(film, doc, ctx):
     add(LitTxt("AT THIS SCALE: TOO SMALL TO SEE", x0 + 190, ay + 285, 84, -1.0, t_tr + 0.3, rgb=MUTE, align="left", track=0.05))
     # the logo's invoice (a RECREATION: no real document's words, no logo drawn), $35 written in, then big in blue
     add(Invoice(x0 + 270, ay + 510, 520, 360, t_inv - 0.1, t_35 - 0.05, amount=F.SWOOSH_S, rot=-4.0))
-    add(Land(x0 + 590, ay + 610, 230, F.SWOOSH_FEE, t_35 - 0.02, fmt=lambda v: F.SWOOSH_S, align="left", rgb=BLUE_DEEP,
+    add(Land(x0 + 590, ay + 615, 255, F.SWOOSH_FEE, t_35 - 0.02, fmt=lambda v: F.SWOOSH_S, align="left", rgb=BLUE_DEEP,
              spin_from=-1.0))
-    add(LitTxt("THE LOGO'S DESIGN FEE  ·  1971", x0 + 960, ay + 530, 92, -1.0, t_sw, rgb=INK, align="left", track=0.05))
-    add(LitTxt("NIKE'S ACCOUNT  ·  INVOICE: " + F.RECREATION, x0 + 960, ay + 620, 84, -1.0, t_sw + 0.2, rgb=MUTE, align="left",
-               track=0.05, max_w=900))
+    # (stage 4: the $35 and its label a little bigger, for the thumbnail at phone size)
+    add(LitTxt("THE LOGO'S DESIGN FEE  ·  1971", x0 + 1010, ay + 530, 112, -1.0, t_sw, rgb=INK, align="left", track=0.05))
+    add(LitTxt("NIKE'S ACCOUNT  ·  INVOICE: " + F.RECREATION, x0 + 1010, ay + 628, 84, -1.0, t_sw + 0.2, rgb=MUTE, align="left",
+               track=0.05, max_w=1000))
     # right: 46.4 black studs on one sheet (ONE STUD = $1 BILLION)
     p_ = 165.0
     sheet = add(StudSheet(ax + 300, ay - 600, F.REV26_STUDS, 8, p_, -1.0, fills=[(-1.0, 0, 50, "black", 0.0)], sfx=False))
@@ -96,7 +97,10 @@ def build(film, doc, ctx):
           light=(ax - 900, ay + 150))
     frame(t_inv + 0.2, ax - 2, ay - 2, 3600, 1500, zoom=zt * 0.993, rot=0.0, strength=0.24, radius=3100,
           light=(ax - 900, ay + 450))
-    frame(E(3) - 0.1, ax + 20, ay + 5, SW, SH, zoom=zt * 0.985, rot=0.12, strength=0.24, radius=3200, light=(ax, ay + 100))
+    # (stage 4) a short still hold, framed as close as the 5 % margins allow (the thumbnail's frame, meta.json thumb_t 14.5):
+    # every text of 1A inside, the $35 landed; two identical keys stop the camera dead
+    frame(t_35 + 0.30, ax - 60, ay + 15, SW, SH, zoom=1.0, rot=0.0, strength=0.24, radius=3200, light=(ax - 500, ay + 300))
+    frame(E(3) + 0.06, ax - 60, ay + 15, SW, SH, zoom=1.0, rot=0.0, strength=0.24, radius=3200, light=(ax - 500, ay + 300))
 
     # ================================================================ B  the growth trap (the tease): lines 4-7
     bx, by = ctx.st(1, 1)

@@ -77,7 +77,7 @@
     0.5
    ]
   },
-  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: $46.4 BILLION beside the 46.4-stud sheet, the $35 landed, thumb_t 14.2 = just before the camera leaves 1A; stage 4 decides); this block is the old spec's text and photo (the Swoosh sign, P01, which the film shows in ch2)"
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t 14.5: card 1A held still at the closest framing the 5 % margins allow, $46.4 BILLION / NIKE'S SALES · FISCAL 2026 beside the 46.4-stud sheet and $35 / THE LOGO'S DESIGN FEE · 1971 landed, the invoice visible; checked at 540 px wide); this block is the old spec's text and photo (the Swoosh sign, P01, which the film shows in ch2 D)"
  },
  "chapters": [
   {
@@ -145,7 +145,7 @@
   "start": 465.699,
   "end": 481.699,
   "after_line": 91,
-  "note": "the last 16.0 s, from L(92) - 0.4: line 91's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole hide; from the end screen's start the bench work sits about 6.5-54.5 % across, 17-57 % down, and nothing enters the right 40 % (the plain dark walnut bench); lines 92-93 are spoken over it (stage 4: chapters/finale.py)"
+  "note": "the last 16.0 s, from L(92) - 0.4: line 91's 3.6 s gap_after is the turn onto U6 (stamped) and the lift-off to the whole hide; from the end screen's start the bench work sits about 6.5-54.5 % across, 17-57 % down, and nothing enters the right 40 % (the plain dark walnut bench); lines 92-93 are spoken over it, their captions centred under the hide (burn_captions_end.py); glows on 1A ('fast'), the whole seam ('pays'), 4A ('gap'), 1B's tag ('trap'); the closing line under the hide at 64.5-70 % of the height (chapters/finale.py)"
  },
- "thumb_t": 14.2
+ "thumb_t": 14.5
 }

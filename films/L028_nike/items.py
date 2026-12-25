@@ -76,6 +76,15 @@ block's own cells when k is shorter than a row):
     GoldRing      a plain gold ring, generic, no emblem (5C: the 1983 gift)
     SwapPlates    two name plates in plain type; the lower slides up past the upper (5C: Nike passes Adidas)
     CurveArrow    a curved arrow (bow either side), dashed if wanted, a blue cross struck through at strike_s
+Written for L028 (stage 4: chapter VI and the finale; old items keep their defaults: an optional .type_out on Chip / LeatherTag /
+SwingTag / ShareBar fades only their TYPE (the finale's lift-off), and Veil(feather=) softens a veil's edge (0 = as before)):
+    FilingPage    a RECREATION of a printed 10-K page: a running head (FORM 10-K), grey rows, a blue index tab, ONE real passage
+                  in serif type highlighted line by line, a pencil bracket in the margin (6B)
+    ShareBar      one class of shares as a leather strip (= 100%); a blue thread is sewn along its first frac, a needle leading (6D)
+    Seats         a picture of a board: n seats from above, the first k lit blue one by one (6D: 3/4)
+    StitchRow     a leather strip pricked with holes; a blue saddle stitch sewn through them one by one (6F: a stitch per promise)
+    SeamRun       (finale) a glow of blue light running the whole seam end to end, leaving it stitched brighter
+    CardGlow      (finale) blue outlines glowing round cards or tags seen from far away, with an optional pulse
 Copied from films/L027_mcdonalds/items.py (via L026 / L025 / L024), recoloured through the constants below:
     Rule, Arrow, Bracket, Marker, LitTxt, Ring, Loop, Ping, Check; the texture, tiling and polyline helpers.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -197,6 +206,13 @@ def _mix(a, b, u):
 
 def _shade(rgb, k):
     return tuple(int(clamp(v * k, 0, 255)) for v in rgb)
+
+
+def _type_a(item, t):
+    """(stage 4) the alpha of an item's own TYPE: an item may carry .type_out (the finale fades every card's small type
+    during the lift-off while the item itself stays); None (the default) = always 1"""
+    to = getattr(item, "type_out", None)
+    return 1.0 if to is None else 1.0 - ramp(t, to, 0.5)
 
 
 def _arr_img(base, v, n):
@@ -1086,12 +1102,13 @@ class BoardBand(Item):
 
 class Veil(Item):
     """Lets an old cluster sink back into its card: the plain board drawn over a world rect at `strength` (0.6-0.9);
-    t_out lifts it again.  Veil(board, x0, y0, x1, y1, t_in, t_out=None, strength=0.8, dur=0.5)"""
+    t_out lifts it again.  Veil(board, x0, y0, x1, y1, t_in, t_out=None, strength=0.8, dur=0.5, feather=0)
+    (stage 4: feather > 0 softens its edge over about that many world px, so no seam shows; 0 = as before)"""
     z = 90
 
-    def __init__(self, board, x0, y0, x1, y1, t_in, t_out=None, strength=0.8, dur=0.5, z=None):
+    def __init__(self, board, x0, y0, x1, y1, t_in, t_out=None, strength=0.8, dur=0.5, z=None, feather=0.0):
         super().__init__(t_in, t_out, z, False)
-        self.board, self.strength, self.dur = board, strength, dur
+        self.board, self.strength, self.dur, self.feather = board, strength, dur, feather
         self.rect = skia.Rect.MakeLTRB(min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
 
     def bounds(self, res):
@@ -1104,9 +1121,26 @@ class Veil(Item):
                                min(self.rect.right(), v.right()), min(self.rect.bottom(), v.bottom()))
         if a <= 0 or r.width() <= 0 or r.height() <= 0:
             return
-        c.saveLayerAlpha(r, int(255 * clamp(a)))
-        c.clipRect(r)
+        if self.feather <= 0:
+            c.saveLayerAlpha(r, int(255 * clamp(a)))
+            c.clipRect(r)
+            self.board.base(c, res, r, None, shadow=False)
+            c.restore()
+            return
+        # (stage 4) a feathered edge: a blurred rect is the mask, the plain board is drawn into it (SrcIn): no hard seam
+        R = self.rect
+        lr = r.makeOutset(2, 2)
+        c.save(); c.clipRect(r)
+        c.saveLayer(lr, None)
+        mp = skia.Paint(AntiAlias=True)
+        mp.setColor(skia.Color4f(0, 0, 0, clamp(a)))
+        mp.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, self.feather / 2.5))
+        c.drawRect(R.makeInset(self.feather, self.feather), mp)
+        sp = skia.Paint(); sp.setBlendMode(skia.BlendMode.kSrcIn)
+        c.saveLayer(lr, sp)
         self.board.base(c, res, r, None, shadow=False)
+        c.restore()
+        c.restore()
         c.restore()
 
 
@@ -1811,7 +1845,8 @@ class Chip(Item):
         if v > 0:
             c.drawRoundRect(skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, 26, self.h), 12, 12, paint(BLUE, a * v))
         sz = min(self.size, kit.fit(res, self.text, self.w - 110, "cond", 0.06))
-        draw_text(c, res, self.text, -self.w / 2 + 60, sz * 0.36, sz, "cond", _mix(DIMTXT, (40, 26, 16), v), a, 0.06, "left")
+        draw_text(c, res, self.text, -self.w / 2 + 60, sz * 0.36, sz, "cond", _mix(DIMTXT, (40, 26, 16), v), a * _type_a(self, t),
+                  0.06, "left")
         c.restore()
 
 
@@ -2257,7 +2292,7 @@ class LeatherTag(Item):
             y += sz * (1.0 if j == 0 else 1.18)
             sz2 = min(sz, kit.fit(res, s_, R.right() - x0 - self.h * 0.2, "cond", 0.05))
             draw_text(c, res, s_, x0, y - sz * 0.08, sz2, "cond", _mix(DIMTXT, self.ink, v) if j == 0 else _mix(DIMTXT, _shade(self.ink, 1.6), v),
-                      a, 0.05, "left")
+                      a * _type_a(self, t), 0.05, "left")
         fl = (1 - ramp(t, self.lit_t, 0.6)) * (t >= self.lit_t)
         if fl > 0:
             c.drawRoundRect(R.makeOutset(20 + 90 * (1 - fl), 20 + 90 * (1 - fl)), r, r, paint(BLUE, 0.55 * fl * a, stroke=14))
@@ -2605,7 +2640,7 @@ class SwingTag(Item):
         for (s_, sz, rgb) in self.lines:
             y += sz * 1.12
             sz2 = min(sz, kit.fit(res, s_, w * 0.84, "cond", 0.06))
-            draw_text(c, res, s_, 0, y, sz2, "cond", rgb, a, 0.06, "center")
+            draw_text(c, res, s_, 0, y, sz2, "cond", rgb, a * _type_a(self, t), 0.06, "center")
         if self.hand and self.hand_t is not None:
             v = ramp(t, self.hand_t, 0.12)
             if v > 0:
@@ -2613,7 +2648,7 @@ class SwingTag(Item):
                 sz = min(self.hand_size, kit.fit(res, self.hand, w * 0.86, self.hand_font, 0.03))
                 k = 1 + 0.15 * (1 - ease_out_cubic(ramp(t, self.hand_t, 0.35)))
                 c.save(); c.translate(0, hy2 - sz * 0.3); c.scale(k, k); c.translate(0, -(hy2 - sz * 0.3))
-                draw_text(c, res, self.hand, 0, hy2, sz, self.hand_font, self.hand_rgb, a * v, 0.03, "center")
+                draw_text(c, res, self.hand, 0, hy2, sz, self.hand_font, self.hand_rgb, a * v * _type_a(self, t), 0.03, "center")
                 c.restore()
         c.restore()
         c.drawCircle(self.ax + 6, self.ay + 10, 26, paint((0, 0, 0), 0.45 * a, blur=6))
@@ -3566,3 +3601,312 @@ class CurveArrow(Item):
                 c.drawLine(mx - s, my - s, mx - s + 2 * s * v1, my - s + 2 * s * v1, sp)
                 if v2 > 0:
                     c.drawLine(mx + s, my - s, mx + s - 2 * s * v2, my - s + 2 * s * v2, sp)
+
+
+# ====================================================================== stage 4 (chapter VI and the finale)
+
+class FilingPage(Item):
+    """(stage 4) A RECREATION of a page of an annual report (Form 10-K): white paper, a running head (`head`: the only
+    typeset words besides the quote, e.g. 'FORM 10-K'), a thin rule, a grey section bar, grey rows of body copy, and ONE
+    real passage set in serif type (the lines given), swept with a blue highlighter line by line at hl=[t per line]; a
+    pencil bracket in the left margin at bracket_t; a blue index tab sticking out of the right edge (`tab`). Unlike the
+    typed term paper (1C) it is a printed page: serif type, two columns of rows, a page tab. (x, y) = centre top.
+    FilingPage(x, y, w, h, t_in, lines, hl=(), size=82, rot=1.0, head='', tab='', note=None, note_size=72, bracket_t=None)"""
+    z = 12
+
+    def __init__(self, x, y, w, h, t_in, lines, hl=(), size=82, rot=1.0, head="", tab="", note=None, note_size=72,
+                 bracket_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lines, self.hl = x, y, w, h, list(lines), list(hl)
+        self.size, self.rot, self.head, self.tab, self.note, self.note_size = size, rot, head, tab, note, note_size
+        self.bracket_t = bracket_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 400, self.y - 300, self.w + 800, self.h + 600)
+
+    def cues(self):
+        out = [("marker", t_, 0.35, {}) for t_ in self.hl if t_ > 0.05] if self.sfx else []
+        if self.sfx and self.bracket_t is not None:
+            out.append(("pencil", self.bracket_t, 0.3, {}))
+        return out
+
+    def line_y(self, i):
+        return self.y + 560 + i * self.size * 1.42
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y, self.w, self.h)
+        # the index tab behind the page's right edge
+        if self.tab:
+            T = skia.Rect.MakeXYWH(R.right() - 40, self.y + 170, 170, 520)
+            c.drawRoundRect(T.makeOffset(16, 26), 26, 26, paint((0, 0, 0), 0.3 * a, blur=16))
+            c.drawRoundRect(T, 26, 26, paint(BLUE, a))
+            c.save(); c.translate(T.right() - 52, T.centerY()); c.rotate(90)
+            sz = min(78, kit.fit(res, self.tab, T.height() - 70, "cond", 0.08))
+            draw_text(c, res, self.tab, 0, sz * 0.36, sz, "cond", (255, 255, 255), a, 0.08, "center")
+            c.restore()
+        c.drawRect(R.makeOffset(22, 36), paint((0, 0, 0), 0.32 * a, blur=26))
+        c.drawRect(R, paint(PAPER, a))
+        L_, Rr = R.left() + 120, R.right() - 120
+        if self.head:
+            draw_text(c, res, self.head, L_, self.y + 120, 64, "serif", (96, 94, 90), a, 0.02, "left")
+        c.drawRoundRect(skia.Rect.MakeXYWH(Rr - 380, self.y + 82, 380, 30), 8, 8, paint((214, 212, 206), a))
+        c.drawLine(L_, self.y + 160, Rr, self.y + 160, paint((120, 118, 112), 0.8 * a, stroke=4))
+        gp = paint((214, 212, 206), a)
+        c.drawRoundRect(skia.Rect.MakeXYWH(L_, self.y + 220, (Rr - L_) * 0.52, 40), 8, 8, paint((176, 174, 168), a))
+        for j in range(3):
+            ww = (Rr - L_) * (0.97 if j < 2 else 0.62)
+            c.drawRoundRect(skia.Rect.MakeXYWH(L_, self.y + 310 + j * 58, ww, 22), 6, 6, gp)
+        for i, s_ in enumerate(self.lines):
+            yb = self.line_y(i)
+            if i < len(self.hl) and t >= self.hl[i]:
+                u = ease_out_cubic(ramp(t, self.hl[i], 0.35))
+                wl = text_width(res, s_, self.size, "serif", 0.0)
+                hp = paint(BLUE, 0.30 * a); hp.setBlendMode(skia.BlendMode.kMultiply)
+                c.drawRect(skia.Rect.MakeLTRB(L_ - 14, yb - self.size * 0.80, L_ - 14 + (wl + 28) * u, yb + self.size * 0.26), hp)
+            draw_text(c, res, s_, L_, yb, self.size, "serif", PAPER_INK, a, 0.0, "left")
+        y0, y1 = self.line_y(0) - self.size * 0.85, self.line_y(len(self.lines) - 1) + self.size * 0.3
+        if self.bracket_t is not None:
+            v = ease_out_cubic(ramp(t, self.bracket_t, 0.4))
+            if v > 0:
+                bp = paint((120, 116, 108), 0.9 * a, stroke=8); bp.setStrokeCap(skia.Paint.kRound_Cap)
+                xb = L_ - 60
+                p = skia.Path(); p.moveTo(xb + 26, y0); p.lineTo(xb, y0); p.lineTo(xb, y1); p.lineTo(xb + 26, y1)
+                c.drawPath(partial_path(p, v), bp)
+        yb = y1 + 90
+        k = 0
+        while yb + 30 < R.bottom() - (130 if self.note else 60):
+            ww = (Rr - L_) * (0.97 if k % 4 != 3 else 0.48)
+            c.drawRoundRect(skia.Rect.MakeXYWH(L_, yb, ww, 22), 6, 6, gp)
+            yb += 58; k += 1
+        if self.note:
+            sz = min(self.note_size, kit.fit(res, self.note, self.w - 240, "cond", 0.10))
+            draw_text(c, res, self.note, L_, R.bottom() - 50, sz, "cond", (120, 118, 112), a, 0.10, "left")
+        c.restore()
+
+
+class ShareBar(Item):
+    """(stage 4) One class of shares as a strip of leather (= 100%: a cream saddle stitch round it, a label in foil); at
+    stitch_t a BLUE waxed thread is sewn along its first `frac` (stitches appear left to right over dur, a needle
+    leading; a stitched cross-seam marks where the part ends) and the part darkens blue. (x, y) = left centre.
+    ShareBar(x, y, w, h, t_in, frac, stitch_t, dur=0.8, base=CHESTNUT, hi=CHESTNUT_HI, label='', label_size=None)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, frac, stitch_t, dur=0.8, base=CHESTNUT, hi=CHESTNUT_HI, label="", label_size=None,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.frac, self.stitch_t, self.dur = x, y, w, h, frac, stitch_t, dur
+        self.base, self.hi, self.label = base, hi, label
+        self.label_size = label_size or h * 0.42
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - self.h, self.w + 400, self.h * 2)
+
+    def cues(self):
+        return [("zip", self.stitch_t, 0.4, {"dur": self.dur})] if self.sfx else []
+
+    def end_x(self):
+        return self.x + self.w * self.frac
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x, self.y - self.h / 2, self.w, self.h)
+        r = self.h * 0.16
+        c.drawRoundRect(R.makeOffset(20, 32), r, r, paint((0, 0, 0), 0.35 * a, blur=22))
+        _leather(c, R, r, self.base, self.hi, a, tex=0.35)
+        sp = paint(FOIL_MUTE, 0.7 * a, stroke=7); sp.setPathEffect(skia.DashPathEffect.Make([30.0, 20.0], 0))
+        c.drawRoundRect(R.makeInset(self.h * 0.1, self.h * 0.1), r * 0.6, r * 0.6, sp)
+        u = ease_in_out(ramp(t, self.stitch_t, self.dur))
+        if u > 0:
+            xe = self.x + self.w * self.frac * u
+            P = skia.Rect.MakeLTRB(self.x, R.top(), xe, R.bottom())
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, r, r), skia.ClipOp.kIntersect, True)
+            c.drawRect(P, paint(BLUE, 0.42 * a))
+            c.restore()
+            st = paint(BLUE_HI, a, stroke=9); st.setStrokeCap(skia.Paint.kRound_Cap)
+            sd = paint((0, 0, 0), 0.4 * a, stroke=9); sd.setStrokeCap(skia.Paint.kRound_Cap)
+            pitch = 56.0
+            for yy in (R.top() + self.h * 0.2, R.bottom() - self.h * 0.2):
+                x_ = self.x + 40
+                while x_ + 30 < xe:
+                    c.drawLine(x_ + 4, yy + 6, x_ + 34, yy - 2, sd)
+                    c.drawLine(x_, yy + 4, x_ + 30, yy - 4, st)
+                    x_ += pitch
+            if u >= 1:
+                y_ = R.top() + 30
+                while y_ + 30 < R.bottom() - 20:
+                    c.drawLine(xe - 4, y_, xe + 4, y_ + 30, st)
+                    y_ += pitch
+            elif u > 0.02:
+                draw_needle(c, xe + 180, R.top() + self.h * 0.2, 1.0, 0.0, 300, a, thread_to=(xe, R.top() + self.h * 0.2))
+        if self.label:
+            sz = min(self.label_size, kit.fit(res, self.label, self.w * 0.8, "cond", 0.05))
+            draw_text(c, res, self.label, self.x + self.h * 0.35, self.y + sz * 0.36, sz, "cond", FOIL, a * _type_a(self, t), 0.05,
+                      "left")
+
+
+class Seats(Item):
+    """(stage 4) A picture of a board: n seats seen from above (a rounded leather cushion and a back rest each) in a row;
+    the first k are lit BLUE one by one from lit_t (stagger), the rest stay pale tan. (x, y) = left centre, s = a seat's
+    size, gap between seats. Seats(x, y, n, k, s, t_in, lit_t, gap=None, stagger=0.15)"""
+    z = 32
+
+    def __init__(self, x, y, n, k, s, t_in, lit_t, gap=None, stagger=0.15, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.k, self.s, self.lit_t, self.stagger = x, y, n, k, s, lit_t, stagger
+        self.gap = gap if gap is not None else s * 0.35
+
+    def width(self):
+        return self.n * self.s + (self.n - 1) * self.gap
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - self.s * 1.5, self.width() + 400, self.s * 3)
+
+    def cues(self):
+        return [("tap", self.lit_t, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        for i in range(self.n):
+            x0 = self.x + i * (s + self.gap)
+            v = ramp(t, self.lit_t + self.stagger * i, 0.25) if i < self.k else 0.0
+            pop = 1.0 + 0.12 * (1 - ease_out_cubic(v)) * (v > 0)
+            cx_, cy_ = x0 + s / 2, self.y + s * 0.08
+            c.save(); c.translate(cx_, cy_); c.scale(pop, pop)
+            back = skia.Rect.MakeXYWH(-s * 0.46, -s * 0.62, s * 0.92, s * 0.2)
+            seat = skia.Rect.MakeXYWH(-s * 0.42, -s * 0.36, s * 0.84, s * 0.78)
+            pale, pale_hi = (214, 190, 150), (232, 214, 182)
+            col, hi = _mix(pale, BLUE, v), _mix(pale_hi, BLUE_HI, v)
+            for Rr in (back, seat):
+                c.drawRoundRect(Rr.makeOffset(12, 20), s * 0.12, s * 0.12, paint((0, 0, 0), 0.3 * a, blur=12))
+            c.drawRoundRect(back, s * 0.08, s * 0.08, paint(_mix((150, 120, 84), BLUE_DK, v), a))
+            c.drawRoundRect(seat, s * 0.14, s * 0.14, paint(col, a))
+            c.drawRoundRect(seat.makeInset(s * 0.08, s * 0.08), s * 0.1, s * 0.1, paint(hi, 0.45 * a))
+            c.drawRoundRect(seat, s * 0.14, s * 0.14, paint(_shade(col, 0.7), 0.8 * a, stroke=5))
+            c.restore()
+
+
+class StitchRow(Item):
+    """(stage 4) A strip of tan leather pricked with n holes along its middle; a BLUE saddle stitch is sewn through them
+    one by one at times[i] (each stitch drawn in 0.12 s, the needle and its thread leading the newest while sewing).
+    (x, y) = left centre. StitchRow(x, y, w, h, n, t_in, times)"""
+    z = 30
+
+    def __init__(self, x, y, w, h, n, t_in, times, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.n, self.times = x, y, w, h, n, list(times)
+
+    def hole(self, i):
+        return self.x + self.h * 0.5 + (self.w - self.h) * i / max(1, self.n - 1), self.y
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - self.h * 2, self.w + 600, self.h * 4)
+
+    def cues(self):
+        if not self.sfx or not self.times:
+            return []
+        return [("zip", self.times[0], 0.35, {"dur": max(0.3, self.times[-1] - self.times[0])})]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x, self.y - self.h / 2, self.w, self.h)
+        r = self.h * 0.22
+        c.drawRoundRect(R.makeOffset(16, 26), r, r, paint((0, 0, 0), 0.32 * a, blur=18))
+        _leather(c, R, r, HIDE, _shade(HIDE, 1.15), a, tex=0.4)
+        c.drawRoundRect(R, r, r, paint(HIDE_EDGE, 0.7 * a, stroke=6))
+        st = paint(BLUE, a, stroke=16); st.setStrokeCap(skia.Paint.kRound_Cap)
+        sh = paint(BLUE_HI, 0.75 * a, stroke=5); sh.setStrokeCap(skia.Paint.kRound_Cap)
+        sd = paint((0, 0, 0), 0.35 * a, stroke=16); sd.setStrokeCap(skia.Paint.kRound_Cap)
+        newest = None
+        for i in range(self.n):
+            hx, hy = self.hole(i)
+            c.drawLine(hx - 8, hy + 10, hx + 8, hy - 10, paint((52, 32, 18), 0.9 * a, stroke=9))
+            if i == 0:
+                continue
+            ti = self.times[i - 1] if i - 1 < len(self.times) else None
+            if ti is None or t < ti:
+                continue
+            u = ease_out_cubic(ramp(t, ti, 0.12))
+            px, py = self.hole(i - 1)
+            ex = px + 14 + (hx - 14 - px - 14) * u
+            c.drawLine(px + 20, py + 8, ex + 6, py + 8, sd)
+            c.drawLine(px + 14, py + 4, ex, py - 4, st)
+            c.drawLine(px + 22, py - 2, ex - 6, py - 8, sh)
+            if t < ti + 0.5:
+                newest = (ex, py)
+        if newest is not None:
+            draw_needle(c, newest[0] + 200, newest[1] - 60, 0.95, -0.3, 300, a, thread_to=newest)
+
+
+class SeamRun(Item):
+    """(stage 4, the finale) A glow of blue light running the whole seam from arc length s0 to s1 over dur, seen from far
+    away: every card passed once more; behind it the seam stays stitched brighter (a blue line size * 0.22 wide).
+    SeamRun(board, s0, s1, t_in, dur, size=900)"""
+    z = 97
+
+    def __init__(self, board, s0, s1, t_in, dur, size=900, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.board, self.s0, self.s1, self.dur, self.size = board, s0, s1, dur, size
+
+    def bounds(self, res):
+        return None
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0:
+            return
+        b = self.board
+        head = self.s0 + (self.s1 - self.s0) * ease_in_out(u)
+        lp = paint(BLUE_HI, 0.8 * self.fade(t), stroke=self.size * 0.2); lp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(_poly_path(b.path, self.s0, head, b.cum), lp)
+        fade = 1.0 - ramp(t, self.t_in + self.dur, 0.8)
+        if fade <= 0:
+            return
+        tail = max(self.s0, head - (self.s1 - self.s0) * 0.12)
+        path = _poly_path(b.path, tail, head, b.cum)
+        gp = paint(BLUE, 0.45 * fade, stroke=self.size * 0.9, blur=self.size * 0.5); gp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(path, gp)
+        hp = paint(BLUE_HI, 0.95 * fade, stroke=self.size * 0.24); hp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(path, hp)
+        hx, hy = b.point(head)
+        c.drawCircle(hx, hy, self.size * 0.9, paint(BLUE_HI, 0.55 * fade, blur=self.size * 0.45))
+        c.drawCircle(hx, hy, self.size * 0.28, paint((255, 255, 255), 0.9 * fade))
+
+
+class CardGlow(Item):
+    """(stage 4, the finale) Blue outlines glowing round some cards or tags, seen from far away (what a line is about),
+    with an optional pulse at pulse_t. rects=[(x, y, w, h)] (centres). CardGlow(rects, t_in, t_out=None, width=150)"""
+    z = 96
+
+    def __init__(self, rects, t_in, t_out=None, width=150, dur=0.5, pulse_t=None, radius=120, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.rects, self.wd, self.dur, self.pulse_t, self.radius = list(rects), width, dur, pulse_t, radius
+
+    def bounds(self, res):
+        xs = [r[0] for r in self.rects]; ys = [r[1] for r in self.rects]
+        return skia.Rect.MakeLTRB(min(xs) - 4000, min(ys) - 3000, max(xs) + 4000, max(ys) + 3000)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ease_out_cubic(ramp(t, self.t_in, self.dur))
+        if a <= 0:
+            return
+        p = 0.0
+        if self.pulse_t is not None and t >= self.pulse_t:
+            v = ramp(t, self.pulse_t, 1.0)
+            p = math.sin(math.pi * v) if v < 1 else 0.0
+        rr = self.radius
+        for (x, y, w, h) in self.rects:
+            R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+            c.drawRoundRect(R, rr, rr, paint(BLUE_HI, (0.12 + 0.16 * p) * a))
+            c.drawRoundRect(R, rr, rr, paint(BLUE, (0.55 + 0.3 * p) * a, stroke=self.wd * (2.2 + 1.5 * p), blur=self.wd * 1.2))
+            c.drawRoundRect(R, rr, rr, paint(BLUE_HI, a, stroke=self.wd))

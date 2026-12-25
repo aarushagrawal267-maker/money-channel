@@ -183,18 +183,22 @@ an icon analogy; photo + ribbon + names + two half studs joining; photo + pair i
   64-66: OCT 1984 · SIGNED (THE WIDELY DOCUMENTED DATE; ONE HISTORY SAYS 1985), P06 (an Air Jordan 1, A MODERN REISSUE
   SHOWN) + APR 1985 · ON SALE (no contract value, no first-year sales); F 67-69: MYTH CHECK: THE AD SAID "BANNED" vs
   HISTORIANS: MOST LIKELY THE AIR SHIP · COMPLEX, 2017; a blue ?; the arrow out RIGHT.
-- **Ch 6 VI · NIKE TODAY, AND THREE LESSONS (row 6, leftward; lines 70-91; stage 4)**: A 70: P07 (a Nike store) + JUNE
-  2017 · CONSUMER DIRECT OFFENSE (the 10-K's words, attributed); B 71-72: three 100% strips (each = NIKE BRAND REVENUE):
-  FY2017 28%, FY2024 44%, FY2026 39% (the voice says no years for 2024/2026 except as written: check rule 5); C 73-74: the
-  10-K's strategy phrase on a RECREATED page (grey rows, the one quoted phrase highlighted); WHOLESALE $27.5B +6% · NIKE
-  DIRECT $17.7B −6% (ONE STUD = $1 BILLION); D 75-76: 1A's 46.4-stud sheet again (FISCAL 2026 · $46.4B), PROFIT FY2024 $5.7B
-  -> FY2026 $3.1B (−45%), REVENUE $51.4B -> $46.3B -> $46.4B as a note; E 77-79: 7.0 of the 46.4 studs light blue (JORDAN
-  BRAND $7.0B · 15%), SWOOSH, LLC · ≈ 79% OF CLASS A (JUN 30, 2026) + P08 (the Nike World Campus sign), 3/4 OF THE BOARD;
-  F 80-91 the lessons (three leather lesson tags; split over two cards or half-card close-ups as L027 did): 1 GROWTH EATS
-  CASH: INVENTORY $7.5B + OWED BY STORES $5.9B = $13.4B (MAY 31, 2026) as gum studs, 4C's punched sheet again, CASH FIRST;
-  2 A BRAND IS EARNED: the $35 invoice, 1971–2026 · 55 YEARS; 3 NEVER ONE SOURCE: 1F's single thread to ONITSUKA cut, a
-  second thread; HINDSIGHT; KNIGHT · BOWERMAN · DAVIDSON · NISSHO IWAI · THOUSANDS MORE as chips along the seam; the arrow
-  out LEFT. FOR EDUCATION ONLY · NOT INVESTMENT ADVICE on the lesson cards.
+- **Ch 6 VI · NIKE TODAY, AND THREE LESSONS (BUILT in stage 4, see `chapters/ch06.py`; row 6, leftward)**: the plan's
+  stations were re-cut so the twelve lesson lines get two cards: A 70-72 (P07 + JUNE 2017 · 'CONSUMER DIRECT OFFENSE', the
+  10-K's words; NIKE DIRECT · ITS OWN SHOPS + ITS APP; three strips of 25 studs, each = 100% of that year's NIKE Brand revenue,
+  ONE STUD = 4%: FISCAL 2017 28%, 2024 44%, 2026 39% with 2024's level left in pencil); B 73-74 (a RECREATED 10-K page, R4,
+  with the filing's own strategy sentence highlighted; FISCAL 2026 VS 2025 at ONE STUD = $1 BILLION · AS ON CARD 1A:
+  WHOLESALE $27.5B +6%, NIKE DIRECT $17.7B −6%, the change in pencil); C 75-77 (1A's 46.4-stud sheet again: $46.4B, REVENUE ·
+  YEAR ENDED MAY 31, 2026; PROFIT FY2024 5.7 vs FY2026 3.1 blue studs, −45% IN TWO YEARS; 5E's swing tag THE BET, 1984 /
+  JORDAN BRAND, 7.0 of the 46.4 studs lit blue, $7.0B, ≈ 15% OF ALL SALES); D 78-79 (P08 + PHIL KNIGHT · 'OUR CHAIRMAN
+  EMERITUS'; 5B's CLASS A / CLASS B chips; CLASS A STOCK = 100% as a leather strip with 79% sewn in blue: ≈ 79% · SWOOSH, LLC
+  · FORMED BY KNIGHT · JUN 30, 2026; four seats, three lit: 3/4 OF THE SEATS · ELECTED BY CLASS A); E 80-83 (THREE LESSONS,
+  three leather lesson tags 1 · CASH FIRST / 2 · A NAME IS EARNED / 3 · NEVER ONE SOURCE; card 4C again, punched; TIED UP ·
+  MAY 31, 2026: INVENTORY $7.5B + OWED BY STORES $5.9B as gum studs = $13.4B; CASH, THEN GROWTH; SIDE BUSINESS / HOUSEHOLD);
+  F 84-91 (half-card close-ups: right half lesson two, the $35 invoice + the plain ring, 1971 → 2026 · 55 YEARS, YOUR
+  REPUTATION, a stitch row; left half lesson three, 1F's threads to ONITSUKA cut by the round knife, YOUR INCOME and a second
+  thread to SOURCE NO. 2; then the whole card: HINDSIGHT stamped, SIMILAR BETS SANK OTHERS, the people as chips, NO LONE
+  GENIUS, A TEAM; the arrow out LEFT). FOR EDUCATION ONLY · NOT INVESTMENT ADVICE on E and on both halves of F.
 
 ## The finale and the end screen
 
@@ -204,11 +208,13 @@ an icon analogy; photo + ribbon + names + two half studs joining; photo + pair i
   (30.5 %, 37 %): the bench work spans 6.5-54.5 % across and 17-57 % down; **the right 40 % of the frame (above and
   below) stays the plain dark walnut bench for the whole last 16 s** (YouTube's end-screen elements go there). Lines
   92-93 are spoken over it; their captions should be centred under the hide (L027's `burn_captions_end.py` method).
-- The placeholder finale (`scene._placeholder_finale`) already does the pull-back. Stage 4 gives it life: the whole seam
-  stitched blue end to end (a glow running the route, L027's `RouteRun` idea), 1B's tag THE GROWTH TRAP glowing on
-  "trap", 1A's sheet on "fast", a closing line under the hide (FOR EDUCATION ONLY · NOT INVESTMENT ADVICE / NOT AFFILIATED
-  WITH NIKE) at about 64-70 % of the height, left of 56 %. Every card's small type should fade during the lift-off (from far
-  away it would be specks).
+- BUILT in stage 4 (`chapters/finale.py`): U6 is stamped as the camera arrives (E(91) + 0.70; chapter 6 holds 6F until
+  E(91) + 0.2 because A TEAM lands on the line's last word), held, then ONE lift-off zoom to `ctx.Z_END` with the hide's
+  centre at `ctx.END_AT`; every card's small type fades as it begins (the chips and tags keep their leather, only their type
+  fades); on "fast" 1A glows (`CardGlow`); on "pays" a blue light runs the whole seam end to end (`SeamRun`) and leaves it
+  stitched; on "gap" 4A (THE CASH GAP) glows; on "trap" 1B's tag THE GROWTH TRAP glows and 1A pulses; after the last word the
+  closing line (FOR EDUCATION ONLY · NOT INVESTMENT ADVICE / NOT AFFILIATED WITH NIKE, about 28 px caps) at 64.5 % and 70 %
+  of the height, left of 56 %. Captions of lines 92-93 centred under the hide (`burn_captions_end.py`).
 
 ## Photos (all CC BY 2.0, `photos.json`; graded natural)
 
@@ -222,9 +228,7 @@ an icon analogy; photo + ribbon + names + two half studs joining; photo + pair i
 | P06 | air_jordan_1_sneaker | An Air Jordan 1, a modern reissue | Mak Ting Him | ch5 E |
 | P07 | nike_store_canada | A Nike store, Canada | bargainmoose | ch6 A |
 | P08 | nike_world_campus_sign | The Nike World Campus street sign | jumpyjodes | ch6 E |
-| P09 | nike_campus_building | A building on Nike's campus | three6ohchris | spare (ch6) |
-| P10 | onitsuka_tiger_shoe | An Onitsuka Tiger shoe (cropped above the sock) | jim212jim | spare (ch2 A) |
 
-Unused photos drop out of the credits at stage 4 (remove them from `photos.json`). Recreations: R0 (the bench and
-everything drawn), R0b (the units), R1 (the invoice, 1A), R2 (the term paper, 1C); later stages add theirs (the patent
-drawing, the 10-K page ...).
+P09 (a building on Nike's campus) and P10 (an Onitsuka Tiger shoe) were never used: stage 4 removed them from
+`photos.json` (their assets stay in `assets/photos/`). Recreations: R0 (the bench and everything drawn), R0b (the units
+and explainers), R1 (the invoice), R2 (the term paper, 1C), R3 (the patent drawing, 3D), R4 (the 10-K page, 6B).

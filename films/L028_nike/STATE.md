@@ -4,10 +4,16 @@ Long cinematic film, 1920x1080, **8:01.7 (481.70 s)**, 93 lines, 1,387 spoken wo
 Nearly Ran Out of Cash". Airs Fri 8 Jan 2027, 23:30 IST (a Short on the $50 loan from Knight's father, `films/104_phil_knight/`,
 aired 25 Dec: the loan is not in the old research and is NOT mentioned; its cinder-track look is not reused). Remake of the
 deleted long video `L015_nike` (owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
-**STATE: STAGE 3 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout,
-the scaffold and chapter 1. Stage 2: chapters 2 and 3. Stage 3: chapters 4 and 5 (see "Done (stage 3)" below). Chapter 6
-and the finale are still placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
-pushed.
+**STATE: FINISHED (stage 4, 25 Dec 2026).** All six chapters and the finale are built, the sound is mixed (THE PATTERN
+BENCH's own synthesised effects: a brass die, leather snaps, a mallet's tap on leather, rubber flicks and thuds, an awl
+punch, a needle drawing waxed thread, a round knife's snip, pencil on manila, a ring's ting, the gavel's knock, the waffle
+iron's clunk, guarded so no effect sits under a word; a quiet pluck / felt-piano / pad / brush score in 4/4 at 96 a minute
+that thins under the 1984 slump and resolves on the last word), the full 1080p film is rendered, captioned and reviewed, and
+the pipeline files are written (`pipeline/specs/L028_nike.json`, `output/L028_nike.mp4`, `_thumb.png`, `_chapters.txt`).
+Read "Done (stage 4)" for chapter 6, the finale, the sound, the render and how to rebuild them. Nothing is uploaded,
+scheduled, committed or pushed (upload is the owner's pipeline's job; it airs Fri 8 Jan 2027, 23:30 IST). Earlier: stage 1
+(facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter 1), stage 2 (chapters
+2-3), stage 3 (chapters 4-5).
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/overrides.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -23,6 +29,261 @@ die in cream foil; ONE accent, BLUE (Blue Ribbon blue: cash, the key figure)**. 
 sheet** (Bowerman's waffle idea, drawn generic) = **$1,000 / $1 MILLION / $1 BILLION**, always stated on the card; the
 materials code the money: **BLACK RUBBER = sales, BLUE = cash / the key figure, GUM RUBBER = owed / tied up / borrowed, a
 PUNCHED HOLE = cash that is not there, PENCIL = laid out**. See LAYOUT.md.
+
+## Done (stage 4, 25 Dec 2026): chapter 6, the finale, continuity, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, row 6, travelled LEFT: 6A at x = 27,000 ... 6F at x = 0; read its docstring)
+- The 22 lines are re-cut from LAYOUT's plan so that the twelve lesson lines get two cards: A 70-72, B 73-74, C 75-77, D 78-79,
+  E 80-83, F 84-91 (15.4 / 10.6 / 17.9 / 8.7 / 17.3 / 39.4 s). Every callback of the plan is kept (only the letters moved: the
+  brief's "6D" 46.4-stud sheet is on 6C, its "6E" class chips on 6D, the swing tag on 6C).
+- A (70-72), laid out at `L(70) − 0.6`, answering 5F's ? at once: P07 (a Nike store, Canada) with the blue tag JUNE 2017 on
+  "announced" and the 10-K's own name for the push, 'CONSUMER DIRECT OFFENSE' (attributed: NIKE 10-K, FISCAL 2017 (ITS WORDS)),
+  in blue on "push"; NIKE DIRECT on "directly", ITS OWN SHOPS + ITS APP on "stores"; three strips of 25 studs (EACH STRIP =
+  100% OF THE NIKE BRAND'S REVENUE · ONE STUD = 4% · BLUE = SOLD DIRECT · BLACK = THE REST) laid out in pencil and set down on
+  their words: FISCAL 2017 28% on "twenty-eight", 2024 44% on "forty-four", 2026 39% on "thirty-nine" (2024's level stays in
+  pencil on the 2026 strip; a dashed blue mark drops from it on "slipped"). The reversal is shown as the filings state it.
+- B (73-74): a RECREATED 10-K page (`FilingPage`, R4: serif type, FORM 10-K, a blue FISCAL 2026 index tab, grey rows; the only
+  other words are the filing's own: "Repositioning NIKE Brand Digital as a full-price platform and reinvesting in wholesale
+  distribution"), a pencil bracket on "report", the passage highlighted line by line on "online" / "full-price" /
+  "reinvesting" / "wholesale"; right FISCAL 2026 VS 2025 at ONE STUD = $1 BILLION · AS ON CARD 1A (the unit back to frame 0's):
+  WHOLESALE $27.5B (27.5 black studs; its 1.6 studs over 2025 set down on "rose"), +6% on "six"; NIKE DIRECT $17.7B (18.8 blue
+  studs, the last 1.1 back to pencil on "fell"), −6% on "six"; FISCAL 2025: WHOLESALE $25.9B · NIKE DIRECT $18.8B, PENCIL =
+  THE CHANGE.
+- C (75-77): 1A's sheet again (46.4 black studs, ONE STUD = $1 BILLION · THE SHEET OF CARD 1A); $46.4B on "forty-six" (REVENUE ·
+  YEAR ENDED MAY 31, 2026 on "revenue"; FY2024 $51.4B · FY2025 $46.3B); PROFIT on the same scale: FY2024 5.7 blue studs
+  ($5.7B), FY2026 3.1 set in blue on "three" ($3.1B), the rest of 2024's in pencil, −45% on "forty-five" (IN TWO YEARS);
+  line 77: 5E's swing tag swings in on "bet" (THE BET, 1984) and JORDAN BRAND lands on it on "Brand"; the first 7.0 studs of the
+  sheet turn blue with a loop and $7.0B lands on "seven"; ≈ 15% (OF ALL SALES) on "fifteen".
+- D (78-79): P08 (the Nike World Campus sign) with the blue tag PHIL KNIGHT · 'OUR CHAIRMAN EMERITUS' (the 10-K's words) on
+  "chairman"; WHO CONTROLS NIKE: 5B's chips (CLASS A lit on "Class", CLASS B tan); CLASS A STOCK = 100% as a leather strip
+  (`ShareBar`): a blue thread is sewn along 79% of it, ≈ 79% on "seventy-nine", SWOOSH, LLC · FORMED BY KNIGHT on "company"
+  (OF CLASS A · JUN 30, 2026); four seats (`Seats`, FOUR SEATS: A PICTURE, NOT THE BOARD'S SIZE), three lit one by one on
+  "three-quarters": 3/4 OF THE SEATS · ELECTED BY CLASS A.
+- E (80-83): THREE LESSONS (SINCE 1964 · 60+ YEARS on "sixty"; FOR EDUCATION ONLY · NOT INVESTMENT ADVICE); three chestnut
+  leather lesson tags laid out: 1 · CASH FIRST (lit on "one"), 2 · A NAME IS EARNED, 3 · NEVER ONE SOURCE (lit on F). Lesson
+  one: card 4C again (CARD 4C, AGAIN · STILL PROFITABLE on "growth"; 20 studs, 15 blue, the steel punch through the last five
+  on "cash": $5,000 SHORT · THE EXAMPLE · ONE STUD = $1,000); TIED UP · MAY 31, 2026: 13.4 GUM studs set down with = $13.4B on
+  "thirteen" (ONE STUD = $1 BILLION · GUM = TIED UP), INVENTORY $7.5B on "unsold", OWED BY STORES $5.9B on "bills"; CASH, THEN
+  GROWTH on "before" (ten pencil studs: four set blue on "cash", six black on "growth"); chips SIDE BUSINESS (1F's) on "side",
+  HOUSEHOLD on "household".
+- F (84-91), two half-card close-ups (blocks 1,520 / 1,440 x 965 world px, zoom ≈ 1.49; asserted: the other half never enters a
+  close-up), then the whole card. RIGHT half (84-86): 2 · A NAME IS EARNED on "two" (FOR EDUCATION ONLY / NOT INVESTMENT
+  ADVICE); 2C's $35 invoice (INVOICE: RECREATION; written already: no figure ever half-written) and 5C's plain ring; $35 lands
+  on "thirty-five" with a blue ring on the invoice (THE LOGO'S FEE on "Swoosh"); a blue thread 1971 → 2026 drawn and 55 YEARS
+  on "fifty-five"; PRODUCTS · ATHLETES on "products"; YOUR REPUTATION on "reputation", CHEAP AT FIRST on "cheap", a leather
+  strip sewn stitch by stitch from "builds" to "promise" (`StitchRow`, A STITCH PER PROMISE KEPT). LEFT half (87-88): 3 ·
+  NEVER ONE SOURCE on "three"; 1971 · BLUE RIBBON on "Blue": studs tied by 1F's blue threads to ONITSUKA · ONE SUPPLIER, cut by
+  2A's round knife on "turned" (the chip goes pale); YOUR INCOME on "income" (threads to EMPLOYER / CLIENT, lit on
+  "employer"); a second, thinner thread to SOURCE NO. 2 on "second"; SMALL IS FINE on "small". Then the pull-back (the band is
+  laid out as it starts; the two halves sink back under a feathered veil, their tags and disclaimers stay bright): HINDSIGHT
+  stamped in brown ink on "hindsight", SIMILAR BETS SANK OTHERS on "companies", A SURVIVOR'S STORY, NOT A RECIPE on "failed";
+  the people as chips on their words: LUCK, PATIENT LENDERS, KNIGHT, BOWERMAN, DAVIDSON, NISSHO IWAI (on "Japanese"), THOUSANDS
+  MORE (≈ 73,000 PEOPLE WORK AT NIKE TODAY · NIKE 10-K · FISCAL 2026); NO LONE GENIUS on "genius"; a blue stitched loop round the
+  chips and A TEAM in blue on "team"; the blue arrow out LEFT. The last key is `E(91) + 0.2` (A TEAM lands on the line's last
+  word; the finale's turn is shifted to match).
+
+### The finale (`chapters/finale.py`, from E(91) = 462.50 to the last frame at 481.70)
+- The turn onto U6: `finale.py` moves U6's stamp (its Flash and shakes) from `ctx.t_final` to `E(91) + 0.70` = 463.20, as the
+  camera arrives from 6F (chapter 6's last key is E(91) + 0.2, a 0.75 s glide); the tag is held 463.45-463.95 (zoom 0.62-0.63,
+  leaning toward the hide's centre): VI · THE LESSONS / GROWTH EATS CASH · A BRAND IS EARNED / NEVER ONE SOURCE.
+- The lift-off 463.95 -> 465.65 (= L(92) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  hide at `ctx.Z_END` 0.0381, its centre at 30.5 % / 37 % (6.5-54.5 % across, 17-57 % down). Every card's small type fades from
+  t_go + 0.25 (Txt / Num / Tag, the U payoffs, ink stamps and name plates fade; Chip / LeatherTag / SwingTag / ShareBar keep
+  their leather, only their type fades through the new optional `type_out`); 1B's blue tag THE GROWTH TRAP stays.
+- Line 92: on "fast" card 1A glows (`CardGlow`). Line 93: on "pays" a blue light runs the whole seam end to end in 2.6 s
+  (`SeamRun`) and leaves it stitched brighter; on "gap" card 4A (THE CASH GAP) glows; on "trap" 1B's tag glows and 1A pulses.
+- After the last word (E(93) + 0.25 = 475.04): the closing line under the hide, 28 px caps at 1080p, two rows (FOR EDUCATION
+  ONLY · NOT INVESTMENT ADVICE / NOT AFFILIATED WITH NIKE) at 64.5 % and 70 % of the height, left of 56 % (asserted). The hold:
+  a 1.2 % push-in about the hide's centre; `film.fade_out` 0.6. Asserted: the hide's right edge, every glow, the seam and the
+  closing rows stay left of 56-57 %.
+
+### Continuity pass
+- `scratchpad/L028/tools/checks.py films/L028_nike 347 482 0.2`: **0 findings** (603 hold times over chapter 6, the turn and the
+  finale); `... 0 347 0.25`: 0 findings (the earlier chapters after stage 4's changes). Fixed on the way: 6B's source note and
+  2025 legend shrank under 20 px caps (split / full width), 6D's ≈ 79% sat on its label and OF THE SEATS ran past 95 % (re-laid
+  out), 6F's disclaimers touched the 7 % line in the close-ups (lowered), 6F's right half ran under the 74 % line (the halves'
+  blocks re-spaced to 965 px), WHAT GAVE IT VALUE shrank under 20 px (now PRODUCTS · ATHLETES under 55 YEARS). Found by eye in
+  the probes: 6C's swing tag crowded the sheet (now the middle column, the sheet lower), 6E's CASH, THEN GROWTH ran into its
+  chips, 6F's CHEAP AT FIRST ran into the stitch line, the hindsight veil showed a hard seam (`Veil(feather=)`), CLASS B read
+  as missing (now tan), the team loop crossed the note.
+- `rule4.py films/L028_nike 1 93`: nothing. The extended check (`scratchpad/L028/s4/rule5x.py 69 93`: chips, leather tags,
+  swing tags, the share strip, stamps, the invoice and the page's own words; text and spoken, digits kept): nothing. Rule-5 traps
+  avoided while writing: "its own stores and app" (70) -> ITS OWN SHOPS + ITS APP; "of Nike Brand revenue" (71) -> EACH STRIP =
+  100% OF THE NIKE BRAND'S REVENUE; "the year to May" (75) -> YEAR ENDED MAY 31, 2026 (SRC_K26's "YEAR TO MAY 31" is not used on
+  6C); "Class A shares" (78) -> CLASS A STOCK; "Class A holders" / "of the board" (79) -> ELECTED BY CLASS A / 3/4 OF THE SEATS;
+  "growth eats cash" (81) -> 1 · CASH FIRST; "a brand is earned" / "earned, not bought" (84) -> 2 · A NAME IS EARNED; "years of
+  products and athletes" (85) -> PRODUCTS · ATHLETES; "cheap to start" / "keep a promise" (86) -> CHEAP AT FIRST / A STITCH PER
+  PROMISE KEPT; "one employer or one client" / "a second source" / "even a small one" (88) -> EMPLOYER / CLIENT / SOURCE NO. 2 /
+  SMALL IS FINE; "the same risks and failed" (89) -> SIMILAR BETS SANK OTHERS; "luck, patient lenders" (90) -> two chips; "Not
+  one genius. A team." (91) -> NO LONE GENIUS + A TEAM (two items, no 3-word run).
+- `make_beats.py`: 0 warnings (hero / typed of lines 70-93 rewritten to what is built by `scratchpad/L028/tools/heroes_s4.py`;
+  text / spoken / gap_after / id / fact_notes and lines 1-69 asserted unchanged). The voice files' md5 (takes, narration,
+  timing, words, overrides, segments) checked unchanged against `scratchpad/L028/s4/voice_md5_before.txt`.
+- Probed: `out/contact_ch06.jpg` (a still per line + in-between moments), `out/contact_ch07.jpg` (the turn, the lift-off, the
+  end screen), `out/strips_ch06.jpg` (the turn 5->6, every glide of chapter 6, the right -> left half pan, the pull-back, the
+  turn onto U6 and the lift-off: the hide and its tools between the cards, the needle leading, no empty frame).
+- Chapter 1 (the thumbnail, see below): the $35 and its label a little bigger (255 / 112 world px) and a short still hold at the
+  closest framing the 5 % margins allow at the end of line 3 (two identical keys at `W(3, "thirty") + 0.30` and `E(3) + 0.06`;
+  `checks.py ... 0 20 0.1`: 0 findings).
+
+### Sound pass
+- Effects (`finale._sound` builds the whole cue list from the items' own cues, re-voiced by the ITEM that makes them; `render.py
+  --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE PATTERN BENCH's sounds and writes `audio/sfx.wav` +
+  `sfx_cues_final.json`): **224 cues, 0.47 a second** (glide 43, tap 39, studs 35, pencil 29, snap 26, marker 8, die 7, punch
+  7, flick 7, stamp 5, zip 4, slide 2, snip 2, and one each of clunk, knock, ting, peel, pour, tumble, stitches, riser,
+  seamrun, mallet). The kinds: U tags / brand tag = a brass **die** (LabelMark + Flash merged); ink stamps = a rubber **stamp**;
+  labels lit, chips, the J numerals, seats = a soft mallet **tap** on leather; leather tags = a leather **snap**; stud sheets set
+  down = a run of soft rubber **studs**; studs that travel = rubber **flicks**; the steel punch = an awl **punch**'s click; the
+  round knife = a **snip**; threads, the share strip, the stitch row = a needle drawing waxed thread (**zip**, **stitches**);
+  the gold ring = a soft **ting**; the gavel = a wooden **knock**; the waffle iron = a metal **clunk** (and a **pour**); the
+  peeled sheet = a sticky **peel**; 5D's falling studs = a rubber **tumble**; lines and arrows = **pencil**; highlighters =
+  **marker**; camera glides = the needle's thread drawn through leather (**glide**). Restrained: never two of a kind within 0.25 s
+  (taps / snaps 0.6 s, markers 0.5 s, glides 1 s), never two hits within 0.12 s, textures at half gain while the narrator speaks.
+  The finale: a soft riser under the lift-off, a long thread drawn the length of the seam under the light (**seamrun**), taps as
+  1A / 4A / 1B glow, a last mallet tap as the closing line appears.
+- **The voice always wins (`make_sfx.py`'s guard, L025-L027's method)**: every spoken word vs the effects as mixed plus the ducked
+  score of the last mix, in the voice's 1-4 kHz band; cues under a word with less than 8 dB are turned down (8), cues pushed
+  under 0.03 left out (1).
+- Score (`make_score.py`): a workshop at dawn, a runner's even stride, its own character (not L027's 84-bpm mallet ostinato, not
+  L026's 3/4, not L025's pulse): a steady 4/4 at 96 a minute in D major; a PLUCKED arpeggio (nylon / harp-like: additive
+  strings whose upper partials die fast) in eighth notes through the chord with the bass string on beat 1; warm FELT-PIANO chords
+  every two bars (three detuned strings, a muffled hammer); a low PAD; a soft BRUSHED tick on 2 and 4 (filtered noise under 2.6
+  kHz). One progression per chapter (I D Bm7 Gmaj7 Asus4-A · II Bm7 G D/F# A · III G A F#m7 Bm7 · IV Em7 Bm7 Gmaj7 Asus4-A · V
+  D A/C# Bm7 G Em7 F#m7 G A · VI Bm7 G D A Em7 G Asus4-A A), swelling in after each chapter's first line and dying away inside
+  the turn (the die is heard alone). Under the 1984 slump (5D, 307.9-319.4 s) it thins: no brushes, the arpeggio on the beats
+  only, Bm7 / Em7, no piano. The finale lifts a little (the pad opens under the lift-off on Gmaj7, then G | Em7 | Asus4-A with
+  the arpeggio doubled an octave up) and lands on D exactly on the last word ("trap", 474.42 s): a rolled pluck chord, a
+  felt-piano D chord, the pad held through the end screen, 5 dB lower once the voice ends, a last quiet echo, fading over the
+  last 2.2 s with the picture. The strings keep no partial above 2.2 kHz, the bed is low-passed at 2.8 kHz (energy above 4 kHz:
+  5e-12 of the total), an 8 dB pre-duck from 0.35 s before every line, and under every word the bed's band above 900 Hz steps
+  down a further 10 dB (a first pass with brighter plucks and brushes left 12 words under 6 dB, all under the score: fixed).
+- Mix: `mix_soundtrack.py --project films/L028_nike --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3
+  --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems` -> **-15.0 LUFS integrated, true peak -1.8 dBTP (sample peak
+  -1.78 dBFS, flat factor 0: no clipping), LRA 2.8**; the ducked score stem -36.9 LUFS (felt, not followed). Per word (scratch
+  `scratchpad/L026/tools/word_mask.py`: voice vs effects + score in 1-4 kHz): **0 of 1,386 words under 6 dB**, 5 under 8 dB
+  (6.8-7.9), 15 under 10 dB.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the effects and the score by measurement only (levels, the voice band per
+  word, Whisper on the mix). The bench's sounds and the pluck / felt-piano / pad / brush score are new syntheses, kept soft
+  (effects 0.10-0.42 before the -8 dB bus; the score stem -36.9 LUFS).
+- The stations of chapter 6 are re-cut from LAYOUT's plan (A 70-72 ... F 84-91) so the lessons get two cards; the brief's card
+  letters for the callbacks (6D's sheet, 6E's chips) now sit on 6C / 6D.
+- 6A's strips use a share unit (ONE STUD = 4% of that year's NIKE Brand revenue: 7.04 / 10.91 / 9.80 studs of 25, asserted),
+  said on the card. 6B's pencil studs show the change from fiscal 2025 (both years are the FY2026 10-K's).
+- 6C: "the Jordan bet?" brings back 5E's swing tag as THE BET, 1984 (the signing year, as 5E dated it).
+- 6D: CLASS A / CLASS B are 5B's chips; the four seats are a picture of three-quarters (FOUR SEATS: A PICTURE, NOT THE BOARD'S
+  SIZE). The tag quotes the 10-K's "our Chairman Emeritus".
+- 6E: SINCE 1964 · 60+ YEARS reads line 80's "more than sixty years" from the handshake (1964) to fiscal 2026 (asserted ≥ 60).
+- 6F: THOUSANDS MORE is backed by the old spec's ~73,000 employees ([K26]); the hindsight band carries no figure (SIMILAR BETS
+  SANK OTHERS / A SURVIVOR'S STORY, NOT A RECIPE restate line 89). The $35 invoice on 6F arrives already written (a callback).
+- The thumbnail framing changed chapter 1 a little (a 7 % push-in and a still hold over the last 0.5 s of line 3; the $35 and its
+  label about 10-20 % bigger from frame 0); the opening still plays the same.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (THE PATTERN BENCH's sounds
+  and the word guard), `make_score.py` (the pluck / felt piano / pad / brush score), `burn_captions_end.py`, `sfx_cues.json` /
+  `sfx_cues_final.json`, `credits.md` (rewritten).
+- `items.py` (docstring): `FilingPage`, `ShareBar`, `Seats`, `StitchRow`, `SeamRun`, `CardGlow`; optional `.type_out` on Chip /
+  LeatherTag / SwingTag (default None: unchanged), `Veil(feather=)` (default 0: unchanged).
+- `facts.py` stage-4 block (all asserted; `python3 facts.py` passes; the first 482 lines identical to stage 3's): the June 2017
+  words checked against the docstring, `STRIP_N` / `STRIP_UNIT` / `DIRECT_STUDS`, `K26_QUOTE` (checked against the docstring),
+  `WHOLE25/26_STUDS`, `DIRECT25/26_STUDS`, `WHOLE_CHG_S` / `DIRECT_CHG_S`, `WHOLE25_S` / `DIRECT25_S`, `UNIT_BACK`, `FY_END_S`,
+  `REV_PAST_S`, `NET24/26_STUDS`, `JORDAN_STUDS`, `JORDAN_SHARE_LONG`, `SWOOSH_LLC_DATE`, `BOARD_PIC`, `INV_STUDS` / `AR_STUDS`,
+  `TIED_DATE`, `SINCE_S`, `YEARS_SPAN_S`, `EMP_S`, `TEAM`, `CLOSE_1` / `CLOSE_2`. The verbatim model block and the earlier
+  asserts are untouched.
+- `chapters/ch01.py`: the thumbnail's hold and the bigger $35 / label (see Continuity pass).
+- `script.json`: `hero` / `typed` of lines 70-93; `beats.md` re-made (0 warnings). `LAYOUT.md`: ch6 and the finale marked built,
+  the photo table (P09 / P10 out), R4. `photos.json`: P09 / P10 out, R4 (the 10-K page) added, R0b / R1 extended, P07 / P08
+  "what" updated. `meta.json`: `thumb_t` 14.5, the thumbnail and end-screen notes.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L028_nike; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $S/mix_soundtrack.py --project $P $MIX --stems
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $S/mix_soundtrack.py --project $P $MIX                 # audio/mix.m4a
+for p in "A 0 160" "B 160 320" "C 320 481.699"; do set -- $p    # three parts, one at a time (video only, 3 workers)
+  python3 $S/render.py --project $P --size 1920x1080 --t0 $2 --t1 $3 --workers 3 --out <scratch>/part_$1.mp4; done
+# join the parts (ffmpeg concat, -c:v copy) and mux audio/mix.m4a (-c:a copy) -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score and the end-screen caption placement.)
+
+### Whisper on the final mix
+- Whisper **medium.en, beam 5** on the final mix, line by line (scratch `scratchpad/L028/s4/mix_check.py`: `audio/mix.m4a`
+  decoded to a 16 kHz wav, read with soundfile, the numpy array passed to faster_whisper; the same cut and scoring as
+  `audio/voice_check_medium.json`): mean match **0.989** (the voice checks re-scored the same way, medium.en where it exists
+  and small.en elsewhere: 0.994); 81 lines ≥ 0.97 (voice: 85). The four lines more than 0.05 under their voice score are
+  Whisper's reading of the bare voice itself: cut from `audio/narration.m4a` the same way, medium.en hears line 79 "holder
+  select" (the mix: "holders select"), 23 "nightmare" (the mix: "night-met"; both homophones of "Knight met"), 33 "a soul
+  covered" (sole), and 45 "upfront" (formatting) (scratch `s4/recheck.py`: voice / voice + score / mix): no effect or score
+  sits on a word.
+
+### Render and review
+- Render: `render.py --size 1920x1080 --workers 3` in three sequential parts, each its own background job (0-160 s, 160-320 s,
+  320-481.699 s; video only; scratch `scratchpad/L028/render/part.sh`, started with `nohup setsid`): 1,703 s + 1,778 s + 1,788 s
+  (0.9-1.1 frames/s a worker: holds about 0.5 s a frame, glides more), joined losslessly (concat), `audio/mix.m4a` muxed in
+  (stream copy) -> **`out/final.mp4`: 14,451 frames, 481.70 s (8:01.7), 1920x1080, 30 fps, 1.57 GB, -15.0 LUFS, -1.8 dBTP**.
+  The parts and chunks deleted.
+- Captions: the kit's highlighter, burned by **`burn_captions_end.py`** (L025-L027's method: the skill's burn_captions.py
+  imported unchanged plus one patch: caption chunks that start inside the end screen, lines 92-93, are centred under the hide at
+  30.5 % across, asserted inside 4-58 %) -> `out/final_captions.mp4` (981 s, 1.17 GB, 14,451 frames); `burn_captions.py
+  --srt-only` -> `out/captions.srt` (213 cues).
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames, 10.0 ... 471.0 s: every card
+  laid out, nothing cut, the finale composed), `review_turns.jpg` (the five turns U1 -> J2 ... U5 -> J6: the payoff stamped and
+  readable, the seam round the corner, the numeral foil-stamped), `review_finale_render.jpg` (the E -> F glide into the
+  close-up, the right -> left half pan, the pull-back with the band, 6F's last frame, the U6 stamp and hold, the lift-off, the
+  end screen from 465.7 s, the glows on 1A / the seam / 4A / 1B's tag, the closing line, the fade), `review_captions.jpg` (the
+  captioned film incl. the end-screen captions under the hide), `scratchpad/L028/s4/partA_sheet.jpg` / `partB_sheet.jpg`
+  (frame 0, the thumbnail frame at 14.5 s, the turns I -> IV on the parts). Found and fixed before the final render (in the
+  probes): see "Continuity pass"; nothing new was found on the render, so no part was re-rendered.
+- **End screen, measured** (scratch `scratchpad/L026/tools/endcheck.py`, the right 40 %, full height, every 0.5 s from 465.699 s
+  to the end, 32 frames): `out/final.mp4` max luminance 47, max channel spread 22 (the walnut's own warm grain: mean RGB 26 / 17
+  / 12.5), no pixel brighter than luma 60; `out/final_captions.mp4` the same (47 / 22 / 0). The hide spans 6.5-54.5 % across,
+  17-57 % down; the closing rows 6.9-42 % across.
+- Audio on the render: sample peak -1.78 dBFS (no clipping; astats flat factor 0), -15.0 LUFS, LRA 2.8; the ending clean: the
+  voice ends at 474.79 s, the D chord holds about -26 dBFS (rms) and falls to -37 dBFS by 480.5 s, -87 dBFS over the last 0.4 s.
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **14.5** (stage 1's 14.2 checked: everything landed, but at 540 px wide the $35's label THE LOGO'S
+  DESIGN FEE · 1971 was about 8 px caps). Now the hook is framed closer at that moment: chapter 1 holds 1A still from 14.25 to
+  14.72 s at the closest framing the 5 % margins allow (zoom 1.0, every text of 1A inside, `checks.py ... 0 20`: 0 findings),
+  and the $35 / its label are 255 / 112 world px (were 230 / 92). The frame: $46.4 BILLION / NIKE'S SALES · FISCAL 2026 beside
+  the 46.4-stud sheet, $35 / THE LOGO'S DESIGN FEE · 1971 landed, the invoice visible, no motion. `output/L028_nike_thumb.png`:
+  1440 x 810, 1.66 MB (< 2 MB; film_thumb.py shrank it). Looked at full size and at 540 / 320 px wide: $46.4 BILLION, $35 and
+  THE LOGO'S DESIGN FEE · 1971 read at 540 px (about 32 / 26 / 11 px caps); the sheet reads at 320. Its lower fifth is the hide
+  and the seam (the caption band).
+- `meta.json`: `thumb_t`, the thumbnail and end-screen notes (the thumbnail block's text and photo are the old spec's; P01 is
+  shown in the film, so its credit appears once). The description is unchanged (2,644 bytes before credits and chapters; its
+  "the invoice, the term paper and the other documents shown are recreations" covers the 10-K page). As `pipeline/upload.py`
+  `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at="2027-01-08T18:00:00Z")` builds it from the spec
+  film_spec.py wrote (the 15 chapters + the 8 photo credits at the FULLEST level with the license links, the AI line, the
+  subscribe line, 5 hashtags -> 4): **4,510 bytes** (level 0 forced gives the same text; scratch `scratchpad/L028/s4/
+  measure_desc.py`; P09 / P10 out freed 290 bytes from stage 1's 4,800); the pt / id / de / fr / es localizations keep the full
+  English description (4,929 / 4,918 / 4,941 / 4,993 / 4,947 bytes; hi falls back to summary + subscribe, 815).
+- `photos.json`: P09 and P10 removed (never used; their assets stay in `assets/photos/`); R4 (the 10-K page) added; R0b's "what"
+  / "where" extended to stage 4's drawings, R1's "where" to 6F. Photos used: P01-P08 (all CC BY 2.0). `credits.md` rewritten
+  (the photos with title, creator, licence, source and where they appear; R0-R4; the synthesised sound, score and voice; the
+  fonts).
+- `python3 tools/film_spec.py films/L028_nike` -> `pipeline/specs/L028_nike.json` (title 54 characters, 101 scenes = 93 lines + 8
+  photos), `output/L028_nike.mp4` (re-encoded crf 21 from the captioned master: 691 MB, 481.7 s, 1920x1080, 11.5 Mb/s, 14,451
+  frames), `output/L028_nike_thumb.png`, `output/L028_nike_chapters.txt`: 15 chapters, the first at 0:00, the shortest 11 s (The
+  Jordan bet): 0:00 $46 billion, from a car trunk · 0:15 The growth trap · 0:33 Phil Knight's Stanford question · 1:05 Year one:
+  $8,000 · 1:34 The breakup with Onitsuka · 1:54 The $35 logo · 2:28 Bowerman's waffle iron · 3:04 The lawsuit, and sales take
+  off · 3:28 Growing broke: the cash gap · 4:08 The 1975 cash crisis · 4:34 Going public in 1980 · 5:19 The Jordan bet · 5:30
+  The 'banned' shoe myth · 5:49 Nike today · 6:44 Three lessons. `pipeline/specs/L015_nike.py` / `.json` untouched.
+- Disk: the render parts and chunks, the caption chunks, the 720p drafts `out/draft_ch0*.mp4` and the score stem
+  `audio/mix_music.wav` deleted; kept `out/final.mp4` (the clean master, the thumbnail's source), `out/final_captions.mp4`,
+  `out/captions.srt`, the contact sheets, strips, draft frame sheets and `out/review_*.jpg`.
 
 ## Done (stage 1, 25 Dec 2026)
 
@@ -645,8 +906,8 @@ PUNCHED HOLE = cash that is not there, PENCIL = laid out**. See LAYOUT.md.
 | 3 III The waffle iron | `chapters/ch03.py` | 30-41 | 148.16 | 205.75 | 57.6 s | 168 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV Growing broke | `chapters/ch04.py` | 42-54 | 208.55 | 271.69 | 63.1 s | 192 | row 4 (y 8,100), left | BUILT (stage 3) |
 | 5 V Going public, and the Jordan bet | `chapters/ch05.py` | 55-69 | 274.49 | 346.53 | 72.0 s | 220 | row 5 (y 10,800), right | BUILT (stage 3) |
-| 6 VI Nike today, and three lessons | `chapters/ch06.py` | 70-91 | 349.33 | 462.50 | 113.2 s | 332 | row 6 (y 13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 92-93 | 466.10 | 474.79 | 8.7 s + 6.91 s tail (end 481.70) | 33 | U6, then the lift-off to the whole hide | placeholder (stage 4) |
+| 6 VI Nike today, and three lessons | `chapters/ch06.py` | 70-91 | 349.33 | 462.50 | 113.2 s | 332 | row 6 (y 13,500), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 92-93 | 466.10 | 474.79 | 8.7 s + 6.91 s tail (end 481.70) | 33 | U6, then the lift-off to the whole hide | BUILT (stage 4) |
 
 Words: 1,387 spoken. Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 **End screen**: the last 16 s are 465.699-481.699 (`meta.json` `end_screen`), from `L(92) − 0.4`; line 91 ends at 462.50
@@ -760,6 +1021,6 @@ is frozen). The scratch copy for estimated timing needs `scratchpad/L028/_kit` -
       drafts with their frames; hero / typed of lines 19-41; photos.json (R3, the patent drawing); STATE.md updated (25 Dec 2026).
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts with their frames; hero / typed of lines 42-69; photos.json (R0b, R1 extended); STATE.md updated (25 Dec 2026).
-- [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects with a word guard, a score), full 1080p
-      render and review, captions (end-screen captions under the hide: L027's `burn_captions_end.py`), `credits.md`,
-      `meta.json` (`thumb_t`, unused photos out of photos.json), `tools/film_spec.py`.
+- [x] Stage 4: chapter 6 (`chapters/ch06.py`), `chapters/finale.py`, continuity and sound passes (effects with a word guard,
+      a score), full 1080p render and review, captions (end-screen captions under the hide: `burn_captions_end.py`),
+      `credits.md`, `meta.json` (`thumb_t` 14.5), unused photos out of `photos.json`, `tools/film_spec.py` (25 Dec 2026).

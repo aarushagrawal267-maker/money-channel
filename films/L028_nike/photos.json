@@ -81,7 +81,7 @@
   },
   {
    "id": "P07",
-   "what": "A Nike store, Canada (Nike's own stores: the direct push)",
+   "what": "A Nike store, Canada (Nike's own stores: the 2017 direct push; the store's own signage is inside the photo)",
    "kind": "photo",
    "file": "P07_nike_store_canada.jpg",
    "asset": "nike_store_canada",
@@ -93,7 +93,7 @@
   },
   {
    "id": "P08",
-   "what": "The Nike World Campus street sign, Beaverton, Oregon (illustrative)",
+   "what": "The Nike World Campus street sign, Beaverton, Oregon (illustrative: Knight, chairman emeritus)",
    "kind": "photo",
    "file": "P08_nike_world_campus_sign.jpg",
    "asset": "nike_world_campus_sign",
@@ -102,36 +102,6 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/24649496@N00/105159582",
    "license_ok": true
-  },
-  {
-   "id": "P09",
-   "what": "A building on Nike's campus (illustrative)",
-   "kind": "photo",
-   "file": "P09_nike_campus_building.jpg",
-   "asset": "nike_campus_building",
-   "credit": "three6ohchris",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/76675292@N00/4990296140",
-   "license_ok": true
-  },
-  {
-   "id": "P10",
-   "what": "An Onitsuka Tiger shoe (illustrative)",
-   "kind": "photo",
-   "file": "P10_onitsuka_tiger_shoe.jpg",
-   "asset": "onitsuka_tiger_shoe",
-   "credit": "jim212jim",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/65484630@N00/305401637",
-   "license_ok": true,
-   "crop": [
-    0.0,
-    0.25,
-    1.0,
-    1.0
-   ]
   }
  ],
  "recreations": [
@@ -142,13 +112,13 @@
   },
   {
    "id": "R0b",
-   "what": "The units and explainers: ONE STUD of a generic rubber sole sheet = $1,000 / $1 MILLION / $1 BILLION as each card states (black rubber = sales, blue = cash, gum = owed or borrowed, a punched hole = cash that is not there); the 1964 speck; eight blue CASH studs punched through (a picture of Knight's account, not data); 13 shoe-pair icons (ONE ICON = 100 PAIRS); two half studs ($500 + $500) joining into one; threads from 20 studs to one supplier; the cameras / sports shoes analogy icons (generic outlines, no real product); a blue prize ribbon: drawn pictures of the old research's figures and words; stage 2 (chapters II-III): a sheet of 100 studs for the company (ONE STUD = 1% OF THE COMPANY) with 51 lifted; threads to one supplier cut with a round knife and re-tied to three FACTORY chips; a gum-leather tag for Nissho Iwai and shoe-pair order icons stamped FINANCED; a dark leather brand tag (blank with a pencil layout, then stamped NIKE in plain serif type, not the logo's lettering) and an empty brass die; a generic football boot drawn as a pattern, a generic running shoe struck through, a paper price tag ($16.95); an empty sole outline; sole sketches, a last and an awl; a generic waffle iron (urethane poured, shut, opened) and a gift tag (A WEDDING PRESENT / RUINED); the studded sheet peeled off (one stud = $1 MILLION from chapter III); a generic studded sole (the Moon Shoe, not its real look); a generic trainer with a row of studs (not the Waffle Trainer's real look); a gavel and a stamp FOR KNIGHT; 0.4 of one stud for the settlement; an empty CASH slot; stage 3 (chapters IV-V): THE CASH GAP as a picture with no figures (a pattern-maker's rule marked in months with no numerals, blue studs out at month 0 and back months later, a row of punched holes between that deepens with a bigger order); the ILLUSTRATIVE EXAMPLE (a generic shoe pattern with two dimension lines, COST $10 / PRICE $15; a cash sheet of studs at ONE STUD = $1,000 flying to a FACTORY chip and back from a STORES chip; a 20-stud bill filled by 15 and punched through by a steel punch: SHORT $5,000); the squeeze as a picture (gum studs = borrowed money pressed into the holes, pulled out when the bank drops the company, filled again from a NISSHO IWAI tag; a picture of Knight's account, not data); 1976 and 1977 sales as stud sheets (ONE STUD = $1 MILLION); an ownership sheet with a piece cut out (a picture); borrowed vs shares lanes (a return arrow struck out); two leather class chips; 1977 vs fiscal 1981 sales and profits on one scale; two name plates in plain type (ADIDAS, NIKE: no logos); a plain gold ring (generic, no emblem); a strip of ten studs with three falling (a picture of a profit down almost 30%); 2.2 studs punched through (the $2.2M loss); a paper swing tag (THE BET / MICHAEL JORDAN, plain type); a stamp \"BANNED\" (the word in Nike's ad, attributed)",
-   "where": "ch1 A (46.4 studs, the speck), B (1.96 vs 457.7 studs, the cash strip), C (the analogy), D (the ribbon, the half studs), E (pair icons, 8 studs), F (20 studs, threads); ch2 A-F; ch3 A-F; ch4 A-F; ch5 A-F"
+   "what": "The units and explainers: ONE STUD of a generic rubber sole sheet = $1,000 / $1 MILLION / $1 BILLION as each card states (black rubber = sales, blue = cash, gum = owed or borrowed, a punched hole = cash that is not there); the 1964 speck; eight blue CASH studs punched through (a picture of Knight's account, not data); 13 shoe-pair icons (ONE ICON = 100 PAIRS); two half studs ($500 + $500) joining into one; threads from 20 studs to one supplier; the cameras / sports shoes analogy icons (generic outlines, no real product); a blue prize ribbon: drawn pictures of the old research's figures and words; stage 2 (chapters II-III): a sheet of 100 studs for the company (ONE STUD = 1% OF THE COMPANY) with 51 lifted; threads to one supplier cut with a round knife and re-tied to three FACTORY chips; a gum-leather tag for Nissho Iwai and shoe-pair order icons stamped FINANCED; a dark leather brand tag (blank with a pencil layout, then stamped NIKE in plain serif type, not the logo's lettering) and an empty brass die; a generic football boot drawn as a pattern, a generic running shoe struck through, a paper price tag ($16.95); an empty sole outline; sole sketches, a last and an awl; a generic waffle iron (urethane poured, shut, opened) and a gift tag (A WEDDING PRESENT / RUINED); the studded sheet peeled off (one stud = $1 MILLION from chapter III); a generic studded sole (the Moon Shoe, not its real look); a generic trainer with a row of studs (not the Waffle Trainer's real look); a gavel and a stamp FOR KNIGHT; 0.4 of one stud for the settlement; an empty CASH slot; stage 3 (chapters IV-V): THE CASH GAP as a picture with no figures (a pattern-maker's rule marked in months with no numerals, blue studs out at month 0 and back months later, a row of punched holes between that deepens with a bigger order); the ILLUSTRATIVE EXAMPLE (a generic shoe pattern with two dimension lines, COST $10 / PRICE $15; a cash sheet of studs at ONE STUD = $1,000 flying to a FACTORY chip and back from a STORES chip; a 20-stud bill filled by 15 and punched through by a steel punch: SHORT $5,000); the squeeze as a picture (gum studs = borrowed money pressed into the holes, pulled out when the bank drops the company, filled again from a NISSHO IWAI tag; a picture of Knight's account, not data); 1976 and 1977 sales as stud sheets (ONE STUD = $1 MILLION); an ownership sheet with a piece cut out (a picture); borrowed vs shares lanes (a return arrow struck out); two leather class chips; 1977 vs fiscal 1981 sales and profits on one scale; two name plates in plain type (ADIDAS, NIKE: no logos); a plain gold ring (generic, no emblem); a strip of ten studs with three falling (a picture of a profit down almost 30%); 2.2 studs punched through (the $2.2M loss); a paper swing tag (THE BET / MICHAEL JORDAN, plain type); a stamp \"BANNED\" (the word in Nike's ad, attributed); stage 4 (chapter VI and the finale): three strips of 25 studs, each = 100% of that year's NIKE Brand revenue (ONE STUD = 4%; blue = sold direct, black = the rest); wholesale and NIKE Direct as stud sheets on one scale (ONE STUD = $1 BILLION; pencil = the change from fiscal 2025); 1A's 46.4-stud sheet again with Jordan Brand's 7.0 studs lit; profit as stud strips (fiscal 2024 in pencil); a paper swing tag (THE BET, 1984 / JORDAN BRAND, plain type); two leather class chips and a leather strip for the Class A stock with 79% sewn in blue thread; four seats (a picture of three-quarters, not the board's size); three leather lesson tags; card 4C's 20-stud bill again (the example, punched); 13.4 gum studs for inventories and receivables; a row of studs (cash, then growth); chips SIDE BUSINESS / HOUSEHOLD; a blue thread from 1971 to 2026; a leather strip sewn stitch by stitch; threads to one supplier cut by a round knife and a second thread to SOURCE NO. 2; a stamp HINDSIGHT; leather chips for the people (LUCK, PATIENT LENDERS, KNIGHT, BOWERMAN, DAVIDSON, NISSHO IWAI, THOUSANDS MORE); in the finale, blue glows over cards 1A and 4A, 1B's tag and the whole seam (no figures added)",
+   "where": "ch1 A (46.4 studs, the speck), B (1.96 vs 457.7 studs, the cash strip), C (the analogy), D (the ribbon, the half studs), E (pair icons, 8 studs), F (20 studs, threads); ch2 A-F; ch3 A-F; ch4 A-F; ch5 A-F; ch6 A-F; the finale"
   },
   {
    "id": "R1",
    "what": "RECREATION of an invoice slip: the header word INVOICE, grey rows for its lines, TOTAL and the amount $35 written in (Carolyn Davidson's 1971 fee for the logo, per Nike's account); not an image of the real invoice; no logo drawn; labelled RECREATION on screen",
-   "where": "ch1 A; ch2 C (bigger, $35 written in) and ch2 F (small); ch5 C (small: the 1983 gift recalls her fee)"
+   "where": "ch1 A; ch2 C (bigger, $35 written in) and ch2 F (small); ch5 C (small: the 1983 gift recalls her fee); ch6 F (small, with the plain ring: lesson two)"
   },
   {
    "id": "R2",
@@ -159,6 +129,11 @@
    "id": "R3",
    "what": "RECREATION of a patent drawing sheet: a ruled border, a header with only the patent's own words (US 3,793,750 · W. J. BOWERMAN / ATHLETIC SHOE FOR ARTIFICIAL TURF) and a generic line drawing of a sole covered in square studs (top and side views, no shoe's trade dress, no reference numerals); not an image of the real patent drawing; labelled RECREATION on screen",
    "where": "ch3 D"
+  },
+  {
+   "id": "R4",
+   "what": "RECREATION of a page of Nike's Form 10-K for fiscal 2026: white paper, a running head with the words FORM 10-K, grey bars for its headings and body copy, a blue index tab FISCAL 2026; the only other words typeset are the filing's own strategy sentence: 'Repositioning NIKE Brand Digital as a full-price platform and reinvesting in wholesale distribution', highlighted; not an image of the filing; no logo drawn; labelled RECREATION · THE FILING'S OWN WORDS on screen",
+   "where": "ch6 B"
   }
  ]
 }
