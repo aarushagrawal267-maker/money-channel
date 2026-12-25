@@ -2769,5 +2769,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "130_extended_warranty",
+    "video_id": "DWxsStFMRDo",
+    "url": "https://youtu.be/DWxsStFMRDo",
+    "title": "Are Extended Warranties Worth It? Why Stores Push Them",
+    "uploaded_at": "2026-12-25T04:38:47Z",
+    "publish_at": "2027-01-03T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

@@ -222,3 +222,7 @@
   Uploaded https://youtu.be/n0RxROrrBmQ, airs Sun 3 Jan 06:30 IST. Still open for Sun 3 Jan: 18:30 (old 061
   extended warranty) and 22:30 (new topic).
 - 130 extended warranty (old 061) started 25 Dec for Sun 3 Jan 18:30 IST.
+- 130 extended warranty (old 061): fortune teller's table at a night fair, 44 s, 124 words, voice medium.en 13/13,
+  -15.0 LUFS. Uploaded https://youtu.be/DWxsStFMRDo, airs Sun 3 Jan 18:30 IST. All old Short topics with research are
+  now remade. Still open: Sun 27 Dec 22:30 news Short (make Sat 26 Dec), Sun 3 Jan 22:30 (news Short, Sat 2 Jan run),
+  longs from Wed 6 Jan (L016 McDonald's, L015 Nike, L017 debt payoff), then new Short topics from Mon 4 Jan.

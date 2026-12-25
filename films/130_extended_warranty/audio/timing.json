@@ -1,0 +1,125 @@
+{
+  "total_duration": 44.112,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "TV warranties: estimated profit up to 73%. Who keeps it?",
+      "vo": "TV warranties: estimated profit up to seventy-three percent. Who keeps it?",
+      "start": 0.3,
+      "end": 4.468,
+      "duration": 4.168
+    },
+    {
+      "id": 2,
+      "scene": "T02_study",
+      "caption": "Researchers tracked about 45,000 sales of electronics.",
+      "vo": "Researchers tracked about forty-five thousand sales of electronics.",
+      "start": 4.768,
+      "end": 7.945,
+      "duration": 3.177
+    },
+    {
+      "id": 3,
+      "scene": "T03_quarter",
+      "caption": "Warranties added about a quarter to the price.",
+      "vo": "Warranties added about a quarter to the price.",
+      "start": 8.245,
+      "end": 10.143,
+      "duration": 1.898
+    },
+    {
+      "id": 4,
+      "scene": "T04_broke",
+      "caption": "Televisions broke only 5 to 8% of the time.",
+      "vo": "Televisions broke only five to eight percent of the time.",
+      "start": 10.443,
+      "end": 12.88,
+      "duration": 2.437
+    },
+    {
+      "id": 5,
+      "scene": "T05_felt",
+      "caption": "Real risk: 5%. Buyers acted like 13%.",
+      "vo": "Real risk: five percent. Buyers acted like thirteen.",
+      "start": 13.18,
+      "end": 16.097,
+      "duration": 2.917
+    },
+    {
+      "id": 6,
+      "scene": "T06_catch",
+      "caption": "That's the catch: you're paying for fear, not repairs.",
+      "vo": "That's the catch: you're paying for fear, not repairs.",
+      "start": 16.397,
+      "end": 19.331,
+      "duration": 2.933
+    },
+    {
+      "id": 7,
+      "scene": "T07_margin",
+      "caption": "The store keeps it: one study estimated margins up to 73%.",
+      "vo": "The store keeps it: one study estimated margins up to seventy-three percent.",
+      "start": 19.631,
+      "end": 23.584,
+      "duration": 3.954
+    },
+    {
+      "id": 8,
+      "scene": "T08_cr",
+      "caption": "Consumer Reports: big appliance warranties average $126.",
+      "vo": "Consumer Reports: big appliance warranties average one hundred twenty-six dollars.",
+      "start": 23.884,
+      "end": 27.649,
+      "duration": 3.765
+    },
+    {
+      "id": 9,
+      "scene": "T09_ftc",
+      "caption": "The FTC notes your maker's warranty may cover the same repairs.",
+      "vo": "The F-T-C notes your maker's warranty may cover the same repairs.",
+      "start": 27.949,
+      "end": 31.08,
+      "duration": 3.131
+    },
+    {
+      "id": 10,
+      "scene": "T10_fund",
+      "caption": "Usually, skip it, and put that money in a repair fund.",
+      "vo": "Usually, skip it, and put that money in a repair fund.",
+      "start": 31.38,
+      "end": 34.155,
+      "duration": 2.775
+    },
+    {
+      "id": 11,
+      "scene": "T11_card",
+      "caption": "Holiday buys? Check your credit card: some add warranty coverage.",
+      "vo": "Holiday buys? Check your credit card: some add warranty coverage.",
+      "start": 34.455,
+      "end": 37.478,
+      "duration": 3.023
+    },
+    {
+      "id": 12,
+      "scene": "T12_fair",
+      "caption": "No savings for repairs? Then it can make sense.",
+      "vo": "No savings for repairs? Then it can make sense.",
+      "start": 37.778,
+      "end": 40.213,
+      "duration": 2.435
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "Otherwise, keep that profit in your pocket.",
+      "vo": "Otherwise, keep that profit in your pocket.",
+      "start": 40.513,
+      "end": 42.912,
+      "duration": 2.4
+    }
+  ]
+}

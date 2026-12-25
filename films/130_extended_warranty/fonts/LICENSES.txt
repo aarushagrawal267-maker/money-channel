@@ -1,0 +1,6 @@
+sign.ttf: Rye Regular, Nicole Fally (Sorkin Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/rye/Rye-Regular.ttf (sign-painter headings, FEAR, the SKIP stamp)
+fig.ttf: Alfa Slab One Regular, JM Sole, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/alfaslabone/AlfaSlabOne-Regular.ttf (figures)
+noteb.ttf: Antonio Bold (static instance wght 700 of the variable font, made with fontTools.varLib.instancer), Vernon Adams, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/antonio/Antonio%5Bwght%5D.ttf (labels)
+note.ttf: Antonio SemiBold (static instance wght 600), same source and licence (notes, the fixed line)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

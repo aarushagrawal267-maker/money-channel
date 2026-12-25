@@ -1,0 +1,185 @@
+{
+ "title": "Are Extended Warranties Worth It? Why Stores Push Them",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "TV warranties: estimated profit up to 73%. Who keeps it?",
+     "spoken": "TV warranties: estimated profit up to seventy-three percent. Who keeps it?",
+     "hero": "frame 0, THE FORTUNE TELLER'S TABLE seen from above at night: plum velvet, candles, the crystal ball glowing violet on its brass stand; inside the ball, over a hazy vision of a TV (real photo), UP TO 73% in gold; TV WARRANTIES above, ESTIMATED PROFIT MARGIN · ONE RETAILER · STUDY: 1998–2004 SALES under it, WHO KEEPS THE PROFIT? in sign-painter's letters",
+     "typed": "TV WARRANTIES · UP TO · 73% · ESTIMATED PROFIT MARGIN · ONE RETAILER · STUDY: 1998–2004 SALES · WHO KEEPS · THE PROFIT?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_study",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Researchers tracked about 45,000 sales of electronics.",
+     "spoken": "Researchers tracked about forty-five thousand sales of electronics.",
+     "hero": "along the gold thread to the fortune teller's ticket roll: a long strip of paper sale tickets pays out across the velvet; ABOUT 45,000 SALES lands on 'forty-five' (AT ONE BIG U.S. ELECTRONICS RETAILER · 1998–2004 · ABITO & SALANT · REVIEW OF ECONOMIC STUDIES (2019))",
+     "typed": "ONE STUDY TRACKED · ABOUT · 45,000 · SALES · AT ONE BIG U.S. ELECTRONICS RETAILER · 1998–2004 · ABITO & SALANT · REVIEW OF ECONOMIC STUDIES (2019) · TICKETS: AN ILLUSTRATION, NOT A COUNT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_quarter",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Warranties added about a quarter to the price.",
+     "spoken": "Warranties added about a quarter to the price.",
+     "hero": "the ticket strip ends in two fairground price tickets on one scale: THE PRODUCT'S PRICE (long) and THE WARRANTY clipped on after it; 24% lands on 'quarter' with ≈ ¼ (ACROSS ELECTRONICS)",
+     "typed": "ACROSS ELECTRONICS · THE PRODUCT'S PRICE · THE WARRANTY · 24% · ≈ ¼ · ONE SCALE · STUDY: 1998–2004 SALES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_broke",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Televisions broke only 5 to 8% of the time.",
+     "spoken": "Televisions broke only five to eight percent of the time.",
+     "hero": "the spread: 100 small fortune cards, each with a little TV, dealt in a 10 x 10 square (EVERY 100 TVs SOLD); on 'five' five cards turn over cracked red, on 'eight' three more are ringed: 5–8% (BROKE IN THE WARRANTY PERIOD · CONSUMER REPORTS DATA, IN THE STUDY)",
+     "typed": "EVERY 100 TVs SOLD · 5–8% · BROKE IN THE WARRANTY PERIOD · CONSUMER REPORTS DATA, IN THE STUDY · 1 CARD = 1 TV IN 100",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_felt",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Real risk: 5%. Buyers acted like 13%.",
+     "spoken": "Real risk: five percent. Buyers acted like thirteen.",
+     "hero": "REAL RISK 5% (5 IN 100) on the five red cards; the crystal ball rolls down the table onto the spread and, through its glass, eight more cards light violet: FELT LIKE 13% (13 IN 100) lands on 'thirteen'; the gap seen at true scale",
+     "typed": "REAL RISK · 5% · 5 IN 100 · FELT LIKE · 13% · 13 IN 100 · 2.6× THE REAL RISK",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_catch",
+   "lines": [
+    {
+     "id": 6,
+     "text": "That's the catch: you're paying for fear, not repairs.",
+     "spoken": "That's the catch: you're paying for fear, not repairs.",
+     "hero": "THE CATCH: a violet bracket FEAR over the eight cards only the ball lights, a small red bracket REPAIRS over the five that really broke",
+     "typed": "THE CATCH · FEAR · REPAIRS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_margin",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The store keeps it: one study estimated margins up to 73%.",
+     "spoken": "The store keeps it: one study estimated margins up to seventy-three percent.",
+     "hero": "down to the brass coin tray: THE WARRANTY'S PRICE as a long ticket, EST. PROFIT filling 62% to 73% of it in gold, REPAIRS & COSTS the rest; 62–73% lands on 'seventy-three'; the gold coins slide off to THE STORE (ESTIMATED MARGIN, TV WARRANTIES · STUDY: 1998–2004 SALES · TODAY'S MARGINS MAY DIFFER)",
+     "typed": "THE WARRANTY'S PRICE · EST. PROFIT · REPAIRS & COSTS · 62% · 73% · 62–73% · ESTIMATED MARGIN, TV WARRANTIES · THE STORE · STUDY: 1998–2004 SALES · TODAY'S MARGINS MAY DIFFER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_cr",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Consumer Reports: big appliance warranties average $126.",
+     "spoken": "Consumer Reports: big appliance warranties average one hundred twenty-six dollars.",
+     "hero": "across the table, two manila price tags on strings, one scale: $126 (LARGE APPLIANCES) lands on 'twenty-six', $21 (SMALL APPLIANCES) beside it (AVERAGE EXTENDED WARRANTY · CONSUMER REPORTS · NOV 27, 2026)",
+     "typed": "AVERAGE EXTENDED WARRANTY · $126 · LARGE APPLIANCES · $21 · SMALL APPLIANCES · CONSUMER REPORTS · NOV 27, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_ftc",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The FTC notes your maker's warranty may cover the same repairs.",
+     "spoken": "The F-T-C notes your maker's warranty may cover the same repairs.",
+     "hero": "two fortune cards slide together: THE MAKER'S WARRANTY (COMES WITH IT) and EXTENDED WARRANTY (COSTS EXTRA) overlap almost wholly and their check rows line up and light gold (the same repairs); under them the FTC's own words: “YOUR WARRANTY MAY COVER THE SAME REPAIRS FOR THE SAME TIME.” (FTC CONSUMER ADVICE, WARRANTIES)",
+     "typed": "THE MAKER'S WARRANTY · COMES WITH IT · EXTENDED WARRANTY · COSTS EXTRA · “YOUR WARRANTY MAY COVER THE SAME REPAIRS FOR THE SAME TIME.” · FTC CONSUMER ADVICE, WARRANTIES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_fund",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Usually, skip it, and put that money in a repair fund.",
+     "spoken": "Usually, skip it, and put that money in a repair fund.",
+     "hero": "the extended warranty card is stamped SKIP (USUALLY); its coins roll off the card into a small tin box on the velvet, hand-lettered REPAIR FUND (YOUR OWN)",
+     "typed": "SKIP · USUALLY · REPAIR FUND · YOUR OWN",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_card",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Holiday buys? Check your credit card: some add warranty coverage.",
+     "spoken": "Holiday buys? Check your credit card: some add warranty coverage.",
+     "hero": "a small wrapped gift box and a plain card (no issuer, no logo: YOUR CARD) slide in; a gold ring of light runs round the card: CHECK YOUR CARD'S BENEFITS · SOME ISSUERS COVER BIG PURCHASES · READ THE TERMS · CONSUMER REPORTS",
+     "typed": "YOUR CARD · CHECK YOUR CARD'S BENEFITS · SOME ISSUERS COVER BIG PURCHASES · READ THE TERMS · CONSUMER REPORTS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_fair",
+   "lines": [
+    {
+     "id": 12,
+     "text": "No savings for repairs? Then it can make sense.",
+     "spoken": "No savings for repairs? Then it can make sense.",
+     "hero": "one fair card turned over, THE EXCEPTION: A REPAIR YOU / COULDN'T COVER? / A WARRANTY CAN HELP; a small note CR: SMARTPHONES TOO (THEY GO EVERYWHERE)",
+     "typed": "THE EXCEPTION · A REPAIR YOU · COULDN'T COVER? · A WARRANTY CAN HELP · CR: SMARTPHONES TOO (THEY GO EVERYWHERE)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Otherwise, keep that profit in your pocket.",
+     "spoken": "Otherwise, keep that profit in your pocket.",
+     "hero": "the camera lifts off the table to show the whole spread at once, the crystal ball rolling home along the gold thread, then sinks back into the ball: UP TO 73% · WHO KEEPS THE PROFIT? (the frame-0 picture, so the Short loops)",
+     "typed": "--",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 061_extended_warranty (owner order 15 Dec 2026: no new research). Every figure, date, quote and source comes from pipeline/specs/061_extended_warranty.py; its constants, source comments and claim asserts are copied unchanged into facts.py.",
+  "Abito, J.M. & Salant, Y. (2019), 'The Effect of Product Misperception on Economic Outcomes: Evidence from the Extended Warranty Market', Review of Economic Studies 86(6): 2285-2318 (doi 10.1093/restud/rdy045); figures as summarised by Kellogg Insight ('No, Extended Warranties Are Usually Not Worth It', R. Kwok, Oct 3, 2019): ~45,000 transactions at a major U.S. electronics retailer, 1998-2004; across electronics an extended warranty cost 24% of the product's price; TVs failed 5-8% of the time in the warranty period (Consumer Reports data); when the actual failure rate was 5%, buyers behaved as if it was 13%; the authors estimate TV warranty profit margins as high as 62% to 73%. -> lines 1-7.",
+  "Spoken forms: 'up to seventy-three percent' (MARGIN_HIGH, the old spec's hook); 'about forty-five thousand sales of electronics' (STUDY_SALES, '~45,000'); 'about a quarter' = 24% (old assert round(24/100*4) == 1); 'five to eight percent of the time' (FAIL_LOW, FAIL_HIGH; in the warranty period, on screen); 'real risk: five percent, buyers acted like thirteen' (REAL_RISK, FELT_RISK; 13/5 = 2.6, 'more than twice'); 'one study estimated margins up to seventy-three percent' (on screen 62-73%).",
+  "Honesty: one study, one unnamed retailer, 1998-2004 sales: today's margins may differ and retailers don't publish them (on screen ONE RETAILER · STUDY: 1998-2004 SALES and TODAY'S MARGINS MAY DIFFER; said in the description). 'Usually', not 'always': a warranty can make sense for someone without savings to cover a repair (line 12), and Consumer Reports suggests one for smartphones (on screen and in the description).",
+  "Consumer Reports, '3 questions to ask yourself before opting for an extended warranty' (Nov 27, 2026, syndicated on News4JAX): 'on average, extended warranties cost $126 for large appliances and $21 for small appliances'; 'Some card issuers offer warranties on big ticket purchases.' -> lines 8, 11.",
+  "FTC consumer advice, 'Warranties' (consumer.ftc.gov): extended warranties and service contracts 'cost extra' and 'your warranty may cover the same repairs for the same time.' -> line 9 (quoted on screen word for word).",
+  "The catch and the lesson are the old spec's own: 'you're paying for fear, not repairs'; 'usually skip it, and put that money in a repair fund'; 'check your credit card too'; the loop line 'that profit stays in your pocket, not the store's' (re-worded: 'keep that profit in your pocket'). 'Holiday buys?' is the season nod (airs Sun 3 Jan 2027): no fact or number.",
+  "The 10 x 10 spread is the per-100 picture of the percentages (1 card = 1 TV in 100): 5 cracked = 5%, 13 lit by the ball = 13%. The ticket roll is an illustration, not a count. No retailer, brand, card issuer or product is named or drawn: the study's retailer stays unnamed, the credit card is plain (YOUR CARD).",
+  "Photo: tv_remote_hand.jpg ('TV, Television and remote controller - stock photo' by espensorvik, CC BY 2.0, https://www.flickr.com/photos/28478778@N05/5728486437), cropped above the remote's maker logo: the vision in the crystal ball."
+ ]
+}

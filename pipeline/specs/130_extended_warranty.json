@@ -1,0 +1,145 @@
+{
+ "id": "130_extended_warranty",
+ "film": true,
+ "format": "short",
+ "title": "Are Extended Warranties Worth It? Why Stores Push Them",
+ "description": "Are extended warranties worth it? Usually not, and stores push them because they are so profitable. One study of a big U.S. electronics chain estimated profit margins on TV warranties as high as 62% to 73%: warranties added about 24% to the price, TVs broke only 5-8% of the time during the warranty period, and buyers acted as if a 5% risk were 13%, more than twice as high. You're paying for fear, not repairs.\n\nThe study used about 45,000 sales from 1998-2004 at one retailer, so today's margins may differ; retailers don't publish them. Consumer Reports (Nov 2026) puts the average extended warranty at $126 for large appliances and $21 for small ones. The FTC notes the manufacturer's warranty may already cover the same repairs for the same time.\n\nWhat to do instead: usually skip it and put that money in your own repair fund. Check your credit card's benefits first: some card issuers add warranty coverage on big purchases (read the terms). Exceptions exist: if you have no savings to cover a repair, a warranty can make sense, and Consumer Reports suggests one for smartphones, which go everywhere and break easily.\n\nSources: J.M. Abito and Y. Salant, The Effect of Product Misperception on Economic Outcomes: Evidence from the Extended Warranty Market, Review of Economic Studies 86(6), 2019 (summary: Kellogg Insight, No, Extended Warranties Are Usually Not Worth It, Oct 3, 2019); Consumer Reports, 3 questions to ask yourself before opting for an extended warranty (Nov 27, 2026); FTC consumer advice, Warranties (consumer.ftc.gov).\n\nIn the video: the fortune teller's table, the crystal ball, the cards, tickets, tags and the plain payment card are drawn for this video (an illustration; the 100 cards stand for percentages, the tickets are not a count). No retailer, brand or card issuer is shown. Photo in the crystal ball: \"TV, Television and remote controller\" by espensorvik (CC BY 2.0, https://www.flickr.com/photos/28478778@N05/5728486437), cropped. Voice: Chatterbox (open voice model). Music: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#extendedwarranty #moneytips #personalfinance #shopping #savemoney",
+ "tags": [
+  "are extended warranties worth it",
+  "extended warranty",
+  "should i buy extended warranty",
+  "protection plan worth it",
+  "money traps",
+  "personal finance",
+  "save money",
+  "consumer tips",
+  "tv warranty",
+  "repair fund"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Vale la pena la garantía extendida? Por qué la venden",
+   "summary": "Un estudio estimó márgenes de hasta el 73% en garantías extendidas de televisores. Los clientes creían que el riesgo de avería era de 13% cuando era de 5%. Qué hacer en su lugar."
+  },
+  "pt": {
+   "title": "Garantia estendida vale a pena? Por que as lojas empurram",
+   "summary": "Um estudo estimou margens de até 73% em garantias estendidas de TVs. Os clientes agiam como se o risco de defeito fosse 13%, quando era 5%. O que fazer em vez disso."
+  },
+  "hi": {
+   "title": "क्या एक्सटेंडेड वारंटी लेना सही है? दुकानें क्यों बेचती हैं",
+   "summary": "एक स्टडी के मुताबिक़ TV की एक्सटेंडेड वारंटी पर मुनाफ़ा 73% तक था। ख़रीदार 5% ख़राबी के जोखिम को 13% मानकर चलते थे। इसकी जगह क्या करें, जानिए।"
+  },
+  "id": {
+   "title": "Apakah Garansi Tambahan Layak? Kenapa Toko Menawarkannya",
+   "summary": "Sebuah studi memperkirakan margin garansi tambahan TV hingga 73%. Pembeli menganggap risiko rusak 13% padahal hanya 5%. Ini yang sebaiknya dilakukan."
+  },
+  "de": {
+   "title": "Lohnt sich eine Garantieverlängerung? Warum Händler drängen",
+   "summary": "Eine Studie schätzt die Gewinnmarge bei TV-Garantieverlängerungen auf bis zu 73 %. Käufer handelten, als läge das Ausfallrisiko bei 13 % statt 5 %. Was du stattdessen tun kannst."
+  },
+  "fr": {
+   "title": "Extension de garantie : utile ? Pourquoi on vous la vend",
+   "summary": "Une étude estime des marges allant jusqu'à 73 % sur les extensions de garantie de téléviseurs. Les acheteurs voyaient un risque de panne de 13 % au lieu de 5 %. Que faire à la place."
+  }
+ },
+ "thumbnail": {
+  "big": "73%",
+  "line": "Est. warranty margin",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/tv_remote_hand.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "TV warranties: estimated profit up to seventy-three percent. Who keeps it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Researchers tracked about forty-five thousand sales of electronics.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Warranties added about a quarter to the price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Televisions broke only five to eight percent of the time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Real risk: five percent. Buyers acted like thirteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the catch: you're paying for fear, not repairs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The store keeps it: one study estimated margins up to seventy-three percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Consumer Reports: big appliance warranties average one hundred twenty-six dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The F-T-C notes your maker's warranty may cover the same repairs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Usually, skip it, and put that money in a repair fund.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Holiday buys? Check your credit card: some add warranty coverage.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No savings for repairs? Then it can make sense.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Otherwise, keep that profit in your pocket.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/tv_remote_hand.jpg"
+   }
+  }
+ ]
+}

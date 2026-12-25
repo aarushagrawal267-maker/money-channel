@@ -1,0 +1,24 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A hand pointing a TV remote at a blurred TV: the vision in the crystal ball (cropped above the remote's maker logo)",
+   "kind": "photo",
+   "file": "P01_tv_remote_hand.jpg",
+   "asset": "tv_remote_hand",
+   "credit": "espensorvik",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/28478778@N05/5728486437",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ]
+  }
+ ],
+ "recreations": []
+}
