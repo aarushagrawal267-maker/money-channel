@@ -1,0 +1,159 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Swoosh sign over a Nike store (illustrative; the logo appears only in real photos)",
+   "kind": "photo",
+   "file": "P01_nike_swoosh_store_sign.jpg",
+   "asset": "nike_swoosh_store_sign",
+   "credit": "hyku",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/12734746@N00/379995118",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A 1962 Plymouth Valiant, the model Knight says he sold shoes from (not Knight's own car)",
+   "kind": "photo",
+   "file": "P02_plymouth_valiant_1962.jpg",
+   "asset": "plymouth_valiant_1962",
+   "credit": "Hugo-90",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/32109282@N00/4103100295",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.17,
+    0.72,
+    1.0
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Onitsuka Tiger running shoes (a modern reissue shown)",
+   "kind": "photo",
+   "file": "P03_onitsuka_tiger_mexico66.jpg",
+   "asset": "onitsuka_tiger_mexico66",
+   "credit": "Kazuhiro Keino",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/55095409@N02/9534028771",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Hayward Field, Eugene: the University of Oregon track where Bowerman coached",
+   "kind": "photo",
+   "file": "P04_hayward_field_eugene.jpg",
+   "asset": "hayward_field_eugene",
+   "credit": "firepile",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/17643132@N00/446579145",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "A Nike stockroom of shoeboxes (illustrative: stock paid for before it sells)",
+   "kind": "photo",
+   "file": "P05_nike_stockroom_shoeboxes.jpg",
+   "asset": "nike_stockroom_shoeboxes",
+   "credit": "hyku",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/12734746@N00/379988190",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "An Air Jordan 1 (a modern reissue shown)",
+   "kind": "photo",
+   "file": "P06_air_jordan_1_sneaker.jpg",
+   "asset": "air_jordan_1_sneaker",
+   "credit": "Mak Ting Him",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/61412481@N06/29361675221",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "A Nike store, Canada (Nike's own stores: the direct push)",
+   "kind": "photo",
+   "file": "P07_nike_store_canada.jpg",
+   "asset": "nike_store_canada",
+   "credit": "bargainmoose",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/31954284@N07/16871604696",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "The Nike World Campus street sign, Beaverton, Oregon (illustrative)",
+   "kind": "photo",
+   "file": "P08_nike_world_campus_sign.jpg",
+   "asset": "nike_world_campus_sign",
+   "credit": "jumpyjodes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24649496@N00/105159582",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "A building on Nike's campus (illustrative)",
+   "kind": "photo",
+   "file": "P09_nike_campus_building.jpg",
+   "asset": "nike_campus_building",
+   "credit": "three6ohchris",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/76675292@N00/4990296140",
+   "license_ok": true
+  },
+  {
+   "id": "P10",
+   "what": "An Onitsuka Tiger shoe (illustrative)",
+   "kind": "photo",
+   "file": "P10_onitsuka_tiger_shoe.jpg",
+   "asset": "onitsuka_tiger_shoe",
+   "credit": "jim212jim",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/65484630@N00/305401637",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.25,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE PATTERN BENCH: the walnut bench, the vegetable-tanned hide, the tools on it (beech lasts, an awl, a round knife, a spool of thread, a pricking iron, brass tacks, leather offcuts, rubber sole sheets, a hammer, a rotary punch), the manila pattern cards, the leather chapter tags, the stitched seam and the needle are drawn in code for this video (not a real bench, no real product)",
+   "where": "the whole film"
+  },
+  {
+   "id": "R0b",
+   "what": "The units and explainers: ONE STUD of a generic rubber sole sheet = $1,000 / $1 MILLION / $1 BILLION as each card states (black rubber = sales, blue = cash, gum = owed or borrowed, a punched hole = cash that is not there); the 1964 speck; eight blue CASH studs punched through (a picture of Knight's account, not data); 13 shoe-pair icons (ONE ICON = 100 PAIRS); two half studs ($500 + $500) joining into one; threads from 20 studs to one supplier; the cameras / sports shoes analogy icons (generic outlines, no real product); a blue prize ribbon: drawn pictures of the old research's figures and words",
+   "where": "ch1 A (46.4 studs, the speck), B (1.96 vs 457.7 studs, the cash strip), C (the analogy), D (the ribbon, the half studs), E (pair icons, 8 studs), F (20 studs, threads)"
+  },
+  {
+   "id": "R1",
+   "what": "RECREATION of an invoice slip: the header word INVOICE, grey rows for its lines, TOTAL and the amount $35 written in (Carolyn Davidson's 1971 fee for the logo, per Nike's account); not an image of the real invoice; no logo drawn; labelled RECREATION on screen",
+   "where": "ch1 A"
+  },
+  {
+   "id": "R2",
+   "what": "RECREATION of a typed page: grey bars stand for its title and body copy; the only words typed are Phil Knight's Stanford question as Nike quotes it: 'Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?'; not an image of the paper; labelled RECREATION · THE QUESTION AS NIKE QUOTES IT",
+   "where": "ch1 C"
+  }
+ ]
+}

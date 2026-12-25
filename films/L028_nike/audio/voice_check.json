@@ -1,0 +1,653 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Last year, Nike sold about forty-six billion dollars' worth of shoes, clothes and gear.",
+  " Last year, Nike sold about $46 billion worth of shoes, clothes, and gear."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "It started with one man selling Japanese running shoes out of the trunk of his car.",
+  " It started with one man selling Japanese running shoes out of the trunk of his car."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "And its famous Swoosh logo? A design student sent an invoice for thirty-five dollars.",
+  " and its famous swoosh logo, a design student sent an invoice for $35."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Yet for years, this company kept running short of cash.",
+  " Yet for years, this company kept running short of cash."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Not because sales were falling. Sales nearly doubled every year.",
+  " Not because sales were falling, sales nearly doubled every year."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Its only supplier turned on it. Even its bank gave up on it, Knight writes.",
+  " Its only supplier turned on it.  Even its bank gave up on it, Knight writes."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "So how does a business grow that fast and still nearly go broke? It's a trap that can catch your money, too.",
+  " So how does a business grow that fast and still nearly go broke?  It's a trap that can catch your money too."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "Around nineteen sixty-two, a Stanford business student named Phil Knight wrote a class paper around one question.",
+  " Around 1962, a Stanford business student named Phil Knight wrote a class paper around one  question."
+ ],
+ [
+  9,
+  0.94,
+  true,
+  "Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?",
+  " Can Japanese sports shoes, due to German sports shoes, what Japanese cameras did to German cameras?"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "He went to Japan, and won the right to sell Onitsuka Tiger running shoes in the western United States.",
+  " He went to Japan and won the right to sell Onitsuka tiger running shoes in the western  United States."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+  " His Japanese partners expected a real company, so he named one Blue Ribbon Sports."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "His business partner was his old college track coach, Bill Bowerman.",
+  " His business partner was his old college track coach, Bill Bowerman."
+ ],
+ [
+  13,
+  0.96,
+  true,
+  "On January twenty-fifth, nineteen sixty-four, they shook hands over lunch in Portland, Oregon. Each put in five hundred dollars.",
+  " On January 25, 1964, they shook hands over lunch in Portland, Oregon. Each put in $500."
+ ],
+ [
+  14,
+  0.95,
+  true,
+  "In his telling, Knight sold the shoes himself, often from the trunk of his Plymouth Valiant, at track meets.",
+  " In his telling, Knight sold the shoes himself, often from the trunk of his plenith valiant  at track meets."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "In nineteen sixty-four, Blue Ribbon sold thirteen hundred pairs, for eight thousand dollars. About six dollars a pair.",
+  " In 1964, Blue Ribbon sold 1,300 pairs for $8,000, about $6 a pair."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "The next year, sales reached twenty thousand dollars: two and a half times as much.",
+  " The next year, sales reached $20,000, two and a half times as much."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "Still a side business: Knight kept a day job, including teaching accounting at Portland State University.",
+  " Still a side business, Knight kept a day job, including teaching accounting at Portland  State University."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "And every shoe came from one supplier in Japan. That was about to become a problem.",
+  " and every shoe came from one supplier in Japan.  That was about to become a problem."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "In nineteen seventy-one, according to records from the later lawsuit, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon.",
+  " In 1971, according to records from the later lawsuit, an Onitsuka representative offered  to buy 51% of Blue Ribbon."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
+  " Knight read it as a sign the relationship was ending, so he lined up his own factories."
+ ],
+ [
+  21,
+  0.92,
+  true,
+  "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
+  " and a Japanese trading company, Nisho Iwai,  began financing the company's shoe orders."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "The new shoes needed a brand of their own.",
+  " The new shoes needed a brand of their own."
+ ],
+ [
+  23,
+  0.93,
+  true,
+  "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
+  " The logo came from Carolyn Davidson, a design student night-met while teaching at Portland State."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "Her invoice: thirty-five dollars.",
+  " Her invoice, $35."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "Knight's verdict, as Nike tells it: Well, I don't love it, but it will grow on me.",
+  " Knight's verdict, as Nike tells it.  Well, I don't love it, but it will grow on me."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "The brand was named Nike, after the Greek goddess of victory.",
+  " The brand was named Nike after the Greek goddess of victory."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
+  " Nike's archive says the first shoe with the new logo was made in Mexico, and it wasn't  a running shoe."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
+  " It was a soccer boot priced at $16.95."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
+  " Nike had a name and a logo.  Now it needed a shoe nobody else had.  That idea started in a kitchen."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
+  " Bill Bowerman coached track at the University of Oregon in Eugene and he never stopped tinkering  with shoes."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "In nineteen seventy-one, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
+  " In 1971, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic,  into his family's waffle iron."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
+  " the iron glued shut. Nike's own history says it ruined the couple's wedding present."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "But the idea worked: a sole covered in little square studs.",
+  " But the idea worked, a sole covered in little square studs."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "Runners wore early versions, nicknamed the Moon Shoe, at the nineteen seventy-two Olympic trials in Eugene.",
+  " Runners wore early versions, nicknamed the Moon Shoe, at the 1972 Olympic Trials in Eugene."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "That year, Nike's own products brought in about two million dollars.",
+  " That year, Nike's own products brought in about $2 million."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Bowerman filed a patent that August. It was granted in February nineteen seventy-four.",
+  " Bowerman filed a patent that August.  It was granted in February 1974."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
+  " That same year, the breakup ended in court.  After a 10-day trial, the judge sided with Knight."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "A Portland news outlet reports a settlement of about four hundred thousand dollars.",
+  " A Portland news outlet reports a settlement of about $400,000."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "And sales that year reached about five million dollars.",
+  " and sales that year reached about $5 million."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "In nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
+  " In 1975 came The Waffle Trainer, which Nike calls its first blockbuster."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "Sales were exploding. So why did Knight keep running out of money?",
+  " Sales were exploding.  So why did Knight keep running out of money?"
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "Here's the trap. A shoe company pays its factories months before stores pay for the shoes.",
+  " Here's the trap.  A shoe company pays its factories months before stores pay for the shoes."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "So every bigger order needs more cash up front, before the profit arrives.",
+  " So every bigger order needs more cash up front before the profit arrives."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "Try a simple example. Each pair costs you ten dollars and sells for fifteen.",
+  " Try a simple example. Each pair costs you $10 and sells for $15."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "Sell a thousand pairs this year: you pay ten thousand dollars up front, and get fifteen thousand back. Five thousand dollars profit.",
+  " Sell a thousand pairs this year, you pay $10,000 up front and get $15,000 back.  $5,000 profit."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Next year, demand doubles to two thousand pairs. Now the factory wants twenty thousand dollars up front.",
+  " Next year, demand doubles to 2,000 pairs.  Now the factory wants $20,000 up front."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "You only have fifteen. You're profitable, and five thousand dollars short.",
+  " You only have 15, you're profitable, and $5,000 short."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled every year, and the orders kept getting bigger.",
+  " That's the squeeze Knight describes in Shoe Dog.  Sales nearly doubled every year, and the orders kept getting bigger."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "He borrowed as much as banks would lend to pay for them.",
+  " He borrowed as much as banks would lend to pay for them."
+ ],
+ [
+  50,
+  0.92,
+  true,
+  "In his telling, the banks got nervous. In nineteen seventy-five, his bank dropped the company.",
+  " In his telling, the bank got nervous.  In 1975, his bank dropped the company."
+ ],
+ [
+  51,
+  0.94,
+  true,
+  "Nissho Iwai, the trading company financing its orders, paid off the bank. That's Knight's account.",
+  " Nisho Iwai, the trading company financing its orders, paid off the bank. That's Knight's  account."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "Sales kept climbing: fourteen million dollars in nineteen seventy-six, and twenty-eight point seven million in nineteen seventy-seven.",
+  " Sales kept climbing, $14 million in 1976 and $28.7 million in 1977."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "Borrowing kept the company alive. But the lasting fix for a cash-hungry company is different.",
+  " Borrowing kept the company alive, but the lasting fix for a cash-hungry company is different."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "You sell a piece of it.",
+  " you sell a piece of it."
+ ],
+ [
+  55,
+  0.93,
+  true,
+  "On December second, nineteen eighty, Nike went public, offering two million shares.",
+  " On December 2, 1980, Nike went public, offering 2 million shares."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "Money raised by selling shares never has to be paid back.",
+  " Money raised by selling shares never has to be paid back."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "And Knight kept control, with two classes of stock.",
+  " and Knight kept control with two classes of stock."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "By fiscal nineteen eighty-one, sales were four hundred fifty-seven point seven million dollars: about sixteen times the level of four years earlier.",
+  " By fiscal 1981, sales were $457.7 million, about 16 times the level of four years earlier."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "Profit grew from one point five million dollars to twenty-five point nine million.",
+  " Profit grew from $1.5 million to $25.9 million."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Nike had just passed Adidas as America's top athletic shoe seller.",
+  " Nike had just passed Adidas as America's top athletic shoe seller."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "In nineteen eighty-three, Nike gave Carolyn Davidson a gold Swoosh ring and company shares, according to many later reports.",
+  " In 1983, Nike gave Carolyn Davidson a gold swoosh ring and company shares, according to  many later reports."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent.",
+  " then growth stalled. In the year to May 1984, profit fell almost 30%."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
+  " In the three months to November, Nike lost $2.2 million.  About 400 workers were laid off."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "In the middle of that slump, Nike bet big on one player.",
+  " In the middle of that slump, Nike bet big on one player."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "In October nineteen eighty-four, it signed a rookie named Michael Jordan.",
+  " In October 1984, it signed a rookie named Michael Jordan."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "In April nineteen eighty-five, the Air Jordan shoe went on sale.",
+  " In April 1985, the Air Jordan shoe went on sale."
+ ],
+ [
+  67,
+  0.9,
+  true,
+  "You may have heard the N B A banned the shoe. That was Nike's famous ad.",
+  " You may have heard the NBA banned the shoe.  That was Nike's famous ad."
+ ],
+ [
+  68,
+  0.93,
+  true,
+  "Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+  " Sneaker historians, including complex, say the shoe the league objected to was most likely  an earlier Nike model, the Airship."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "So what does Nike look like now, and why is it reversing one of its biggest bets?",
+  " So, what does Nike look like now, and why is it reversing one of its biggest bets?"
+ ],
+ [
+  70,
+  0.93,
+  true,
+  "In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app.",
+  " In 2017, Nike announced a push to sell directly to customers through its own stores and apps"
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "Direct sales grew from twenty-eight percent of Nike Brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four.",
+  " Direct sales grew from 28% of Nike brand revenue in fiscal 2017 to about 44% in 2024."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Since then, they've slipped back to thirty-nine percent.",
+  " Since then, they've slipped back to 39%."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
+  " Its latest annual report says it's turning its online store back into a full-price shop  and reinvesting in wholesale."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
+  " Last year, wholesale sales rose 6%, while Nike Direct fell 6%."
+ ],
+ [
+  75,
+  0.96,
+  true,
+  "In fiscal twenty twenty-six, the year to May thirty-first, Nike's revenue was about forty-six point four billion dollars.",
+  " In fiscal 2026, the year to May 31st, Nike's revenue was about $46.4 billion."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "Profit was about three point one billion: down about forty-five percent from two years earlier.",
+  " Profit was about $3.1 billion, down about 45% from two years earlier."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "And the Jordan bet? Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue.",
+  " And the Jordan bet? Jordan brand sales were about $7 billion, roughly 15% of all Nike revenue."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "Knight is now chairman emeritus. A company he formed still holds about seventy-nine percent of Nike's Class A shares.",
+  " Knight is now Chairman Emeritus. A company he formed still holds about 79% of Nike's  Class A shares."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "And Class A holders elect three-quarters of the board.",
+  " and Class A holders elect three-quarters of the board."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "So, after more than sixty years, what can you actually use?",
+  " So, after more than 60 years, what can you actually use?"
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "Lesson one: growth eats cash.",
+  " Lesson one, growth eats cash."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet.",
+  " Even today, Nike has about $13.4 billion tied up in unsold goods and bills stores haven't  paid yet."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "If your side business or your household is growing, plan the cash before the growth, not after.",
+  " If your side business or your household is growing, plan the cash before the growth,  not after."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "Lesson two: a brand is earned, not bought. The Swoosh cost thirty-five dollars.",
+  " Lesson 2, a brand is earned, not bought. The swoosh cost $35."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "Its value came from fifty-five years of products and athletes behind it.",
+  " Its value came from 55 years of products and athletes behind it."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
+  " Your version is your reputation, cheap to start, and it builds every time you keep a promise."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
+  " Lesson 3, don't depend on one source.  Blue ribbon nearly died when its only supplier turned on it."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "If all your income comes from one employer or one client, start building a second source, even a small one.",
+  " If all your income comes from one employer or one client,  start building a second source, even a small one."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
+  " and a fair warning about hindsight,  plenty of companies took the same risks and failed."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
+  " Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson  to its Japanese financiers."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "Not one genius. A team.",
+  " Not one genius. A team."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "So how does a company grow that fast, and still nearly go broke?",
+  " So how does a company grow that fast and still nearly go broke?"
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
+  " It pays for tomorrow's shoes before today's are paid for.  Plan for that gap and growth stops being a trap."
+ ]
+]

@@ -1,0 +1,806 @@
+{
+ "title": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
+ "takes": [
+  {
+   "take": "T01_shoe_dog",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Last year, Nike sold about $46 billion worth of shoes, clothes and gear.",
+     "spoken": "Last year, Nike sold about forty-six billion dollars' worth of shoes, clothes and gear.",
+     "hero": "FRAME 0 (ch1 A, card 1A): $46.4 BILLION / NIKE'S SALES · FISCAL 2026 (left, huge); right a rubber sole sheet of 46.4 black studs (ONE STUD = $1 BILLION); below the number, laid out dim: 1964: $8,000 IN SALES (a speck in a blue ring), FROM A CAR TRUNK · KNIGHT'S ACCOUNT · SHOE DOG, AT THIS SCALE: TOO SMALL TO SEE, and $?? · THE LOGO'S DESIGN FEE · 1971 · NIKE'S ACCOUNT · INVOICE: RECREATION; the source line; all on screen at t = 0, the camera nearly still",
+     "typed": "$46.4 BILLION · NIKE'S SALES · FISCAL 2026 · ONE STUD = $1 BILLION · 1964: $8,000 IN SALES · FROM A CAR TRUNK · KNIGHT'S ACCOUNT · SHOE DOG · AT THIS SCALE: TOO SMALL TO SEE · THE LOGO'S DESIGN FEE · 1971 · NIKE'S ACCOUNT · INVOICE: RECREATION · SOURCE: NIKE 10-K, FISCAL 2026 · YEAR TO MAY 31, 2026 · NOT ADJUSTED FOR INFLATION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 2,
+     "text": "It started with one man selling Japanese running shoes out of the trunk of his car.",
+     "spoken": "It started with one man selling Japanese running shoes out of the trunk of his car.",
+     "hero": "ch1 A: the speck's blue ring draws on and 1964: $8,000 IN SALES lights on 'started'; FROM A CAR TRUNK · KNIGHT'S ACCOUNT · SHOE DOG lights on 'trunk', then AT THIS SCALE: TOO SMALL TO SEE",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 3,
+     "text": "And its famous Swoosh logo? A design student sent an invoice for $35.",
+     "spoken": "And its famous Swoosh logo? A design student sent an invoice for thirty-five dollars.",
+     "hero": "ch1 A: THE LOGO'S DESIGN FEE · 1971 lights on 'Swoosh'; a paper invoice slip (RECREATION, no logo) drops in on 'invoice', $35 is written on it by hand and $35 lands big in blue on 'thirty-five'",
+     "typed": "$35 · INVOICE · TOTAL · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 4,
+     "text": "Yet for years, this company kept running short of cash.",
+     "spoken": "Yet for years, this company kept running short of cash.",
+     "hero": "ch1 B (card 1B, THE GROWTH TRAP): laid out: two sole sheets in pencil (1972 and FISCAL 1981, ONE STUD = $1 MILLION), CASH = eight blue studs, two pale chips; on 'short' six cash studs are punched through (holes) and NEVER ENOUGH · KNIGHT'S ACCOUNT · SHOE DOG lights",
+     "typed": "CASH · NEVER ENOUGH · KNIGHT'S ACCOUNT · SHOE DOG · ONE STUD = $1 MILLION",
+     "gap_after": 0.65
+    },
+    {
+     "id": 5,
+     "text": "Not because sales were falling. Sales nearly doubled every year.",
+     "spoken": "Not because sales were falling. Sales nearly doubled every year.",
+     "hero": "ch1 B: on 'doubled' the FISCAL 1981 sheet is set down in black rubber, 457.7 studs, beside 1972's 1.96 ($2.0M); ≈ +83% A YEAR lands in blue (AVERAGE SALES GROWTH · 1972 TO FISCAL 1981); FISCAL 1981: $457.7M lights",
+     "typed": "1972 · $2.0M · FISCAL 1981: $457.7M · ≈ +83% A YEAR · AVERAGE SALES GROWTH · 1972 TO FISCAL 1981",
+     "gap_after": 0.8
+    },
+    {
+     "id": 6,
+     "text": "Its only supplier turned on it. Even its bank gave up on it, Knight writes.",
+     "spoken": "Its only supplier turned on it. Even its bank gave up on it, Knight writes.",
+     "hero": "ch1 B: the chip 1971 · THE ONLY SUPPLIER: AN OFFER FOR 51% lights on 'supplier', 1975 · THE BANK DROPS IT · KNIGHT'S ACCOUNT on 'bank'",
+     "typed": "1971 · THE ONLY SUPPLIER: AN OFFER FOR 51% · 1975 · THE BANK DROPS IT · KNIGHT'S ACCOUNT",
+     "gap_after": 0.65
+    },
+    {
+     "id": 7,
+     "text": "So how does a business grow that fast and still nearly go broke? It's a trap that can catch your money, too.",
+     "spoken": "So how does a business grow that fast and still nearly go broke? It's a trap that can catch your money, too.",
+     "hero": "ch1 B: a blue ? beside the punched cash strip on 'broke'; the blue tag THE GROWTH TRAP · CHAPTER IV on 'trap' (chapter IV pays it off)",
+     "typed": "? · THE GROWTH TRAP · CHAPTER IV · SOURCES: INTERNATIONAL DIRECTORY OF COMPANY HISTORIES (1972) · AP · OCT 2, 1981 · KGW · SHOE DOG",
+     "gap_after": 1.0
+    },
+    {
+     "id": 8,
+     "text": "Around 1962, a Stanford business student named Phil Knight wrote a class paper around one question.",
+     "spoken": "Around nineteen sixty-two, a Stanford business student named Phil Knight wrote a class paper around one question.",
+     "hero": "ch1 C (card 1C): a typed page (RECREATION · THE QUESTION AS NIKE QUOTES IT: grey rows and the question typed in mono); PHIL KNIGHT lights on 'Phil', STANFORD · C. 1962 · HIS CLASS PAPER; the question as a picture laid out dim (GERMANY | JAPAN, SPORTS SHOES, CAMERAS)",
+     "typed": "PHIL KNIGHT · STANFORD · C. 1962 · HIS CLASS PAPER · GERMANY · JAPAN · SPORTS SHOES · CAMERAS · SOURCE: NIKE, 'THE HANDSHAKE THAT STARTED IT ALL'",
+     "gap_after": 0.65
+    },
+    {
+     "id": 9,
+     "text": "\"Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?\"",
+     "spoken": "Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?",
+     "hero": "ch1 C: the page's four typed lines are highlighted blue as they are spoken ('Can' ... 'cameras'); the SPORTS SHOES row draws on with a dashed blue arrow Japan -> Germany and a ? on 'shoes'; the CAMERAS row with a solid arrow on 'cameras'",
+     "typed": "?",
+     "gap_after": 0.9
+    },
+    {
+     "id": 10,
+     "text": "He went to Japan, and won the right to sell Onitsuka Tiger running shoes in the western United States.",
+     "spoken": "He went to Japan, and won the right to sell Onitsuka Tiger running shoes in the western United States.",
+     "hero": "ch1 D (card 1D): P03 (Onitsuka Tiger shoes, a modern reissue, on a white border with brass tacks) + the blue tag ONITSUKA TIGER · JAPAN on 'Onitsuka'; SALES RIGHTS: THE WESTERN U.S. lights on 'western'",
+     "typed": "ONITSUKA TIGER · JAPAN · PHOTO: ONITSUKA TIGER SHOES · A MODERN REISSUE SHOWN · SALES RIGHTS: THE WESTERN U.S.",
+     "gap_after": 0.65
+    },
+    {
+     "id": 11,
+     "text": "His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+     "spoken": "His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+     "hero": "ch1 D: a blue prize ribbon (1964) drops in and BLUE RIBBON lights on 'Blue', SPORTS · THE COMPANY'S NAME",
+     "typed": "BLUE RIBBON · SPORTS · THE COMPANY'S NAME · 1964",
+     "gap_after": 0.65
+    },
+    {
+     "id": 12,
+     "text": "His business partner was his old college track coach, Bill Bowerman.",
+     "spoken": "His business partner was his old college track coach, Bill Bowerman.",
+     "hero": "ch1 D: BILL BOWERMAN lights on 'Bill', TRACK COACH · UNIVERSITY OF OREGON",
+     "typed": "BILL BOWERMAN · TRACK COACH · UNIVERSITY OF OREGON",
+     "gap_after": 0.65
+    },
+    {
+     "id": 13,
+     "text": "On January 25th, 1964, they shook hands over lunch in Portland, Oregon. Each put in $500.",
+     "spoken": "On January twenty-fifth, nineteen sixty-four, they shook hands over lunch in Portland, Oregon. Each put in five hundred dollars.",
+     "hero": "ch1 D: JAN 25, 1964 · PORTLAND, OREGON lights on 'January'; two half studs ($500 KNIGHT, $500 BOWERMAN) slide together into one blue stud on 'five' (+0.25 s); = ONE STUD / = $1,000 lands",
+     "typed": "JAN 25, 1964 · PORTLAND, OREGON · $500 · KNIGHT · BOWERMAN · = ONE STUD · = $1,000 · SOURCES: NIKE, 'THE HANDSHAKE THAT STARTED IT ALL' · INTERNATIONAL DIRECTORY OF COMPANY HISTORIES (THE $500 STAKES)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 14,
+     "text": "In his telling, Knight sold the shoes himself, often from the trunk of his Plymouth Valiant, at track meets.",
+     "spoken": "In his telling, Knight sold the shoes himself, often from the trunk of his Plymouth Valiant, at track meets.",
+     "hero": "ch1 E (card 1E): P02 (a 1962 Plymouth Valiant, not Knight's car) + the blue tag KNIGHT'S ACCOUNT · SHOE DOG on 'telling'; a blue ring round its trunk on 'trunk'; right 1964 · YEAR ONE laid out (pencil pair icons, pencil studs, ? figures)",
+     "typed": "KNIGHT'S ACCOUNT · SHOE DOG · PHOTO: A 1962 PLYMOUTH VALIANT · NOT KNIGHT'S OWN CAR · 1964 · YEAR ONE · ONE ICON = 100 PAIRS · ONE STUD = $1,000",
+     "gap_after": 0.65
+    },
+    {
+     "id": 15,
+     "text": "In 1964, Blue Ribbon sold 1,300 pairs, for $8,000. About $6 a pair.",
+     "spoken": "In nineteen sixty-four, Blue Ribbon sold thirteen hundred pairs, for eight thousand dollars. About six dollars a pair.",
+     "hero": "ch1 E: 13 shoe-pair icons set down and 1,300 PAIRS lands on 'thirteen'; 8 black studs set down and $8,000 lands on 'eight'; ≈ $6 A PAIR lands in blue on 'six dollars'",
+     "typed": "1,300 PAIRS · $8,000 · ≈ $6 A PAIR · SOURCES: KNIGHT'S ACCOUNT · SHOE DOG (THE TRUNK) · INTERNATIONAL DIRECTORY OF COMPANY HISTORIES (1964)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 16,
+     "text": "The next year, sales reached $20,000: two and a half times as much.",
+     "spoken": "The next year, sales reached twenty thousand dollars: two and a half times as much.",
+     "hero": "ch1 F (card 1F): 1965 · YEAR TWO: 20 studs laid out in pencil, set down in black on 'twenty' and $20,000 lands; ×2.5 IN A YEAR lands in blue on 'half'",
+     "typed": "1965 · YEAR TWO · $20,000 · ×2.5 IN A YEAR · ONE STUD = $1,000",
+     "gap_after": 0.65
+    },
+    {
+     "id": 17,
+     "text": "Still a side business: Knight kept a day job, including teaching accounting at Portland State University.",
+     "spoken": "Still a side business: Knight kept a day job, including teaching accounting at Portland State University.",
+     "hero": "ch1 F: the chip SIDE BUSINESS lights on 'side', DAY JOB: TEACHING ACCOUNTING · PORTLAND STATE on 'accounting'",
+     "typed": "SIDE BUSINESS · DAY JOB: TEACHING ACCOUNTING · PORTLAND STATE · SOURCES: INTERNATIONAL DIRECTORY OF COMPANY HISTORIES · NIKE, 'THE NIKE SWOOSH LOGO'",
+     "gap_after": 0.65
+    },
+    {
+     "id": 18,
+     "text": "And every shoe came from one supplier in Japan. That was about to become a problem.",
+     "spoken": "And every shoe came from one supplier in Japan. That was about to become a problem.",
+     "hero": "ch1 F: on 'one supplier' blue threads run from all 20 studs to ONE chip, ONITSUKA · JAPAN; 100% OF ITS SHOES / ONE SUPPLIER light on 'supplier'; the threads pull taut, a blue ? and the blue arrow out right along the seam on 'problem' (into the turn: U1 is stamped)",
+     "typed": "ONITSUKA · JAPAN · 100% OF ITS SHOES · ONE SUPPLIER · ?",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_breakup",
+   "lines": [
+    {
+     "id": 19,
+     "text": "In 1971, according to records from the later lawsuit, an Onitsuka representative offered to buy 51% of Blue Ribbon.",
+     "spoken": "In nineteen seventy-one, according to records from the later lawsuit, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon.",
+     "hero": "ch2 A (stage 2): 1971 · THE OFFER: a stud sheet of the company (100 studs = 100%) with 51 studs outlined blue and lifted toward an ONITSUKA tag on 'fifty-one'; AS REPORTED BY KGW · FROM THE LAWSUIT RECORDS",
+     "typed": "1971 · 51% · AS REPORTED BY KGW · FROM THE 1974 LAWSUIT'S RECORDS",
+     "gap_after": 0.65
+    },
+    {
+     "id": 20,
+     "text": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
+     "spoken": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
+     "hero": "ch2 A: the thread from ONITSUKA is cut (a skiving knife's cut on 'ending'); new threads run to OWN FACTORIES tags on 'factories'",
+     "typed": "OWN FACTORIES",
+     "gap_after": 0.7
+    },
+    {
+     "id": 21,
+     "text": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
+     "spoken": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
+     "hero": "ch2 B: NISSHO IWAI · TRADING COMPANY tag; a ledger of orders with FINANCED stamped in blue; FROM 1971 (IDCH) (pays off in ch4)",
+     "typed": "NISSHO IWAI · TRADING HOUSE, JAPAN · FINANCING FROM 1971",
+     "gap_after": 0.7
+    },
+    {
+     "id": 22,
+     "text": "The new shoes needed a brand of their own.",
+     "spoken": "The new shoes needed a brand of their own.",
+     "hero": "ch2 C: a blank leather tag (no logo) waiting on the pattern card",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 23,
+     "text": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
+     "spoken": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
+     "hero": "ch2 C: CAROLYN DAVIDSON · DESIGN STUDENT, PORTLAND STATE (type only, no photo of her)",
+     "typed": "CAROLYN DAVIDSON · DESIGNER · 1971",
+     "gap_after": 0.65
+    },
+    {
+     "id": 24,
+     "text": "Her invoice: $35.",
+     "spoken": "Her invoice: thirty-five dollars.",
+     "hero": "ch2 C: the invoice (a RECREATION, no Swoosh drawn) and $35 lands in blue on 'thirty-five'",
+     "typed": "$35 · 1971 · RECREATION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 25,
+     "text": "Knight's verdict, as Nike tells it: \"Well, I don't love it, but it will grow on me.\"",
+     "spoken": "Knight's verdict, as Nike tells it: Well, I don't love it, but it will grow on me.",
+     "hero": "ch2 D: P01 (a Nike store's Swoosh sign, a real credited photo: the only Swoosh in the film is in photos) + KNIGHT, 1971 · NIKE'S ACCOUNT",
+     "typed": "KNIGHT, 1971 · NIKE'S ACCOUNT",
+     "gap_after": 0.8
+    },
+    {
+     "id": 26,
+     "text": "The brand was named Nike, after the Greek goddess of victory.",
+     "spoken": "The brand was named Nike, after the Greek goddess of victory.",
+     "hero": "ch2 D: NIKE in plain type (not the wordmark) stamped on the tag; GODDESS OF VICTORY (GREEK)",
+     "typed": "NIKE",
+     "gap_after": 0.7
+    },
+    {
+     "id": 27,
+     "text": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
+     "spoken": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
+     "hero": "ch2 E: a generic boot drawn as a pattern (no trade dress), MEXICO · 1971 · NIKE'S ARCHIVE",
+     "typed": "MEXICO, 1971 · NIKE'S ARCHIVE",
+     "gap_after": 0.65
+    },
+    {
+     "id": 28,
+     "text": "It was a soccer boot, priced at $16.95.",
+     "spoken": "It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
+     "hero": "ch2 E: a price tag $16.95 lands in blue on 'sixteen'",
+     "typed": "$16.95 · THE FIRST NIKE SHOE",
+     "gap_after": 0.8
+    },
+    {
+     "id": 29,
+     "text": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
+     "spoken": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
+     "hero": "ch2 F: the tag, the logo invoice and the boot gathered; a blue ? on 'nobody'; the blue arrow out (to the waffle iron)",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_the_waffle_iron",
+   "lines": [
+    {
+     "id": 30,
+     "text": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
+     "spoken": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
+     "hero": "ch3 A (stage 2): P04 (Hayward Field, Eugene) + BILL BOWERMAN · TRACK COACH, UNIVERSITY OF OREGON",
+     "typed": "BILL BOWERMAN · EUGENE, OREGON",
+     "gap_after": 0.7
+    },
+    {
+     "id": 31,
+     "text": "In 1971, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
+     "spoken": "In nineteen seventy-one, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
+     "hero": "ch3 B: a generic waffle iron drawn from above (open), the urethane poured in on 'poured'; 1971 · NIKE'S OWN HISTORY",
+     "typed": "1971 · LIQUID URETHANE",
+     "gap_after": 0.65
+    },
+    {
+     "id": 32,
+     "text": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
+     "spoken": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
+     "hero": "ch3 B: the iron snaps shut (a thud) and a blue stamp RUINED",
+     "typed": "A WEDDING PRESENT · RUINED",
+     "gap_after": 0.65
+    },
+    {
+     "id": 33,
+     "text": "But the idea worked: a sole covered in little square studs.",
+     "spoken": "But the idea worked: a sole covered in little square studs.",
+     "hero": "ch3 C: the rubber sheet peeled from the iron: square studs (the film's unit motif is born: ONE STUD = ...)",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 34,
+     "text": "Runners wore early versions, nicknamed the Moon Shoe, at the 1972 Olympic trials in Eugene.",
+     "spoken": "Runners wore early versions, nicknamed the Moon Shoe, at the nineteen seventy-two Olympic trials in Eugene.",
+     "hero": "ch3 C: MOON SHOE · 1972 U.S. OLYMPIC TRIALS, EUGENE (type; a generic prototype sole)",
+     "typed": "1972 U.S. OLYMPIC TRIALS · EUGENE",
+     "gap_after": 0.65
+    },
+    {
+     "id": 35,
+     "text": "That year, Nike's own products brought in about $2 million.",
+     "spoken": "That year, Nike's own products brought in about two million dollars.",
+     "hero": "ch3 D: sales bars as stud sheets on ONE scale (ONE STUD = $1 MILLION): 1972 = 2 studs ($2.0M) on 'two'",
+     "typed": "1972 · $2.0M · ONE STUD = $1 MILLION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 36,
+     "text": "Bowerman filed a patent that August. It was granted in February 1974.",
+     "spoken": "Bowerman filed a patent that August. It was granted in February nineteen seventy-four.",
+     "hero": "ch3 D: the patent drawing (a RECREATION: a studded sole, no shoe trade dress) FILED AUG 30, 1972 · GRANTED FEB 26, 1974 · US 3,793,750",
+     "typed": "US PATENT 3,793,750 · RECREATION",
+     "gap_after": 0.65
+    },
+    {
+     "id": 37,
+     "text": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
+     "spoken": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
+     "hero": "ch3 E: KNIGHT SUES ONITSUKA · 1973 -> TRIAL, APR 1974 · 10 DAYS; a stamp FOR KNIGHT on 'sided'",
+     "typed": "1973 · 1974 · AS REPORTED BY KGW",
+     "gap_after": 0.65
+    },
+    {
+     "id": 38,
+     "text": "A Portland news outlet reports a settlement of about $400,000.",
+     "spoken": "A Portland news outlet reports a settlement of about four hundred thousand dollars.",
+     "hero": "ch3 E: ≈ $400,000 SETTLEMENT · REPORTED BY KGW lands on 'four hundred'",
+     "typed": "≈ $400,000",
+     "gap_after": 0.65
+    },
+    {
+     "id": 39,
+     "text": "And sales that year reached about $5 million.",
+     "spoken": "And sales that year reached about five million dollars.",
+     "hero": "ch3 F: the 1974 bar: 5 studs ($5M) beside 1972's 2",
+     "typed": "1974 · $5M",
+     "gap_after": 0.7
+    },
+    {
+     "id": 40,
+     "text": "In 1975 came the Waffle Trainer, which Nike calls its first blockbuster.",
+     "spoken": "In nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
+     "hero": "ch3 F: WAFFLE TRAINER · 1975 · NIKE'S FIRST BLOCKBUSTER (its words, attributed); a generic trainer outline (no trade dress)",
+     "typed": "1975 · WAFFLE TRAINER",
+     "gap_after": 0.8
+    },
+    {
+     "id": 41,
+     "text": "Sales were exploding. So why did Knight keep running out of money?",
+     "spoken": "Sales were exploding. So why did Knight keep running out of money?",
+     "hero": "ch3 F: the bars 1972 -> 1974 (x2.5); a blue ? over an empty cash slot on 'money'; the arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_growing_broke",
+   "lines": [
+    {
+     "id": 42,
+     "text": "Here's the trap. A shoe company pays its factories months before stores pay for the shoes.",
+     "spoken": "Here's the trap. A shoe company pays its factories months before stores pay for the shoes.",
+     "hero": "ch4 A (stage 3): THE CASH GAP: a timeline strip (a pattern-maker's rule marked in months): money OUT to FACTORY at month 0 (blue studs leave), BACK FROM STORES months later",
+     "typed": "FACTORY · STORES · MONTHS",
+     "gap_after": 0.65
+    },
+    {
+     "id": 43,
+     "text": "So every bigger order needs more cash up front, before the profit arrives.",
+     "spoken": "So every bigger order needs more cash up front, before the profit arrives.",
+     "hero": "ch4 A: the gap between OUT and BACK widens with a bigger order: the hole in the sole (studs punched out) = CASH GAP",
+     "typed": "CASH GAP",
+     "gap_after": 0.8
+    },
+    {
+     "id": 44,
+     "text": "Try a simple example. Each pair costs you $10 and sells for $15.",
+     "spoken": "Try a simple example. Each pair costs you ten dollars and sells for fifteen.",
+     "hero": "ch4 B: AN ILLUSTRATIVE EXAMPLE · NOT NIKE'S NUMBERS; COST $10 · PRICE $15 on a pair (a generic shoe pattern)",
+     "typed": "AN ILLUSTRATIVE EXAMPLE · COST $10 · PRICE $15",
+     "gap_after": 0.65
+    },
+    {
+     "id": 45,
+     "text": "Sell 1,000 pairs this year: you pay $10,000 up front, and get $15,000 back. $5,000 profit.",
+     "spoken": "Sell a thousand pairs this year: you pay ten thousand dollars up front, and get fifteen thousand back. Five thousand dollars profit.",
+     "hero": "ch4 B: ONE STUD = $1,000: 10 blue studs go OUT (paid up front), 15 come BACK, +5 profit (YEAR 1)",
+     "typed": "YEAR 1 · −$10,000 · +$15,000 · +$5,000",
+     "gap_after": 0.8
+    },
+    {
+     "id": 46,
+     "text": "Next year, demand doubles to 2,000 pairs. Now the factory wants $20,000 up front.",
+     "spoken": "Next year, demand doubles to two thousand pairs. Now the factory wants twenty thousand dollars up front.",
+     "hero": "ch4 C: YEAR 2: an order of 20 studs laid out in pencil",
+     "typed": "YEAR 2 · $20,000",
+     "gap_after": 0.65
+    },
+    {
+     "id": 47,
+     "text": "You only have fifteen. You're profitable, and $5,000 short.",
+     "spoken": "You only have fifteen. You're profitable, and five thousand dollars short.",
+     "hero": "ch4 C: the 15 blue studs fill 15 of the 20; the other 5 are PUNCHED THROUGH (holes): SHORT $5,000 on 'short'",
+     "typed": "SHORT $5,000 · STILL PROFITABLE",
+     "gap_after": 1.0
+    },
+    {
+     "id": 48,
+     "text": "That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled every year, and the orders kept getting bigger.",
+     "spoken": "That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled every year, and the orders kept getting bigger.",
+     "hero": "ch4 D: KNIGHT'S ACCOUNT · SHOE DOG; P05 (a stockroom of shoeboxes: cash tied up in boxes) + ≈ +83% A YEAR (1972-81 average)",
+     "typed": "KNIGHT'S ACCOUNT · SHOE DOG",
+     "gap_after": 0.65
+    },
+    {
+     "id": 49,
+     "text": "He borrowed as much as banks would lend to pay for them.",
+     "spoken": "He borrowed as much as banks would lend to pay for them.",
+     "hero": "ch4 D: gum-rubber studs (BORROWED) fill the holes one by one",
+     "typed": "BORROWED",
+     "gap_after": 0.7
+    },
+    {
+     "id": 50,
+     "text": "In his telling, the banks got nervous. In 1975, his bank dropped the company.",
+     "spoken": "In his telling, the banks got nervous. In nineteen seventy-five, his bank dropped the company.",
+     "hero": "ch4 E: 1975 · THE BANK DROPS IT (stamp) · KNIGHT'S ACCOUNT; the borrowed studs pulled out again",
+     "typed": "1975 · KNIGHT'S ACCOUNT",
+     "gap_after": 0.65
+    },
+    {
+     "id": 51,
+     "text": "Nissho Iwai, the trading company financing its orders, paid off the bank. That's Knight's account.",
+     "spoken": "Nissho Iwai, the trading company financing its orders, paid off the bank. That's Knight's account.",
+     "hero": "ch4 E: 2B's NISSHO IWAI tag returns; BANK DEBT CLEARED (callback of ch2)",
+     "typed": "NISSHO IWAI · BANK DEBT CLEARED",
+     "gap_after": 0.8
+    },
+    {
+     "id": 52,
+     "text": "Sales kept climbing: $14 million in 1976, and $28.7 million in 1977.",
+     "spoken": "Sales kept climbing: fourteen million dollars in nineteen seventy-six, and twenty-eight point seven million in nineteen seventy-seven.",
+     "hero": "ch4 F: 3D/3F's bars continued on ONE STUD = $1 MILLION: 1976 14 studs, 1977 28.7 studs (x2)",
+     "typed": "1976 · $14M · 1977 · $28.7M",
+     "gap_after": 0.7
+    },
+    {
+     "id": 53,
+     "text": "Borrowing kept the company alive. But the lasting fix for a cash-hungry company is different.",
+     "spoken": "Borrowing kept the company alive. But the lasting fix for a cash-hungry company is different.",
+     "hero": "ch4 F: BORROWED = MUST BE PAID BACK (gum studs with a return arrow)",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 54,
+     "text": "You sell a piece of it.",
+     "spoken": "You sell a piece of it.",
+     "hero": "ch4 F: a piece of the stud sheet cut out with a blue line on 'piece'; the arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_going_public",
+   "lines": [
+    {
+     "id": 55,
+     "text": "On December 2nd, 1980, Nike went public, offering two million shares.",
+     "spoken": "On December second, nineteen eighty, Nike went public, offering two million shares.",
+     "hero": "ch5 A (stage 3): DEC 2, 1980 · IPO · 2,000,000 SHARES OFFERED (IDCH; date per the Motley Fool); no price per share (left out)",
+     "typed": "DEC 2, 1980 · 2,000,000 SHARES",
+     "gap_after": 0.65
+    },
+    {
+     "id": 56,
+     "text": "Money raised by selling shares never has to be paid back.",
+     "spoken": "Money raised by selling shares never has to be paid back.",
+     "hero": "ch5 A: blue studs (cash from shares) with no return arrow vs 4F's gum studs with one",
+     "typed": "SHARES · NO REPAYMENT",
+     "gap_after": 0.8
+    },
+    {
+     "id": 57,
+     "text": "And Knight kept control, with two classes of stock.",
+     "spoken": "And Knight kept control, with two classes of stock.",
+     "hero": "ch5 B: CLASS A · CLASS B as two leather tags",
+     "typed": "CLASS A · CLASS B",
+     "gap_after": 0.65
+    },
+    {
+     "id": 58,
+     "text": "By fiscal 1981, sales were $457.7 million: about sixteen times the level of four years earlier.",
+     "spoken": "By fiscal nineteen eighty-one, sales were four hundred fifty-seven point seven million dollars: about sixteen times the level of four years earlier.",
+     "hero": "ch5 B: a big sheet of 457.7 studs (ONE STUD = $1 MILLION) beside 1977's 28.7; x16 on 'sixteen'; AP, OCT 2, 1981",
+     "typed": "FISCAL 1981 · $457.7M · ×16 · AP, OCT 2, 1981",
+     "gap_after": 0.65
+    },
+    {
+     "id": 59,
+     "text": "Profit grew from $1.5 million to $25.9 million.",
+     "spoken": "Profit grew from one point five million dollars to twenty-five point nine million.",
+     "hero": "ch5 B: PROFIT 1977 $1.5M -> FISCAL 1981 $25.9M (AP, OCT 2, 1981) as two small stud strips (ONE STUD = $1 MILLION)",
+     "typed": "PROFIT · $1.5M · $25.9M",
+     "gap_after": 0.7
+    },
+    {
+     "id": 60,
+     "text": "Nike had just passed Adidas as America's top athletic shoe seller.",
+     "spoken": "Nike had just passed Adidas as America's top athletic shoe seller.",
+     "hero": "ch5 C: #1 IN U.S. ATHLETIC SHOES · 1980 · AP (type only, no logos)",
+     "typed": "#1 IN THE U.S. · 1980",
+     "gap_after": 0.65
+    },
+    {
+     "id": 61,
+     "text": "In 1983, Nike gave Carolyn Davidson a gold Swoosh ring and company shares, according to many later reports.",
+     "spoken": "In nineteen eighty-three, Nike gave Carolyn Davidson a gold Swoosh ring and company shares, according to many later reports.",
+     "hero": "ch5 C: callback of 2C's $35 invoice: 1983 · A RING AND SHARES · REPORTED (CNBC, SEP 5, 2018); no share count (left out); no ring drawn as a Swoosh",
+     "typed": "1983 · REPORTED",
+     "gap_after": 0.8
+    },
+    {
+     "id": 62,
+     "text": "Then growth stalled. In the year to May 1984, profit fell almost 30%.",
+     "spoken": "Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent.",
+     "hero": "ch5 D: FISCAL 1984 · PROFIT −30% (almost)",
+     "typed": "FISCAL 1984 · ≈ −30%",
+     "gap_after": 0.65
+    },
+    {
+     "id": 63,
+     "text": "In the three months to November, Nike lost $2.2 million. About 400 workers were laid off.",
+     "spoken": "In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
+     "hero": "ch5 D: −$2.2M · SEP–NOV 1984 punched as holes; ≈ 400 LAYOFFS",
+     "typed": "−$2.2M · ≈ 400",
+     "gap_after": 0.7
+    },
+    {
+     "id": 64,
+     "text": "In the middle of that slump, Nike bet big on one player.",
+     "spoken": "In the middle of that slump, Nike bet big on one player.",
+     "hero": "ch5 E: a single tag laid out",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 65,
+     "text": "In October 1984, it signed a rookie named Michael Jordan.",
+     "spoken": "In October nineteen eighty-four, it signed a rookie named Michael Jordan.",
+     "hero": "ch5 E: OCT 1984 · SIGNED (THE WIDELY DOCUMENTED DATE; ONE HISTORY SAYS 1985); no contract value (left out)",
+     "typed": "OCT 1984",
+     "gap_after": 0.65
+    },
+    {
+     "id": 66,
+     "text": "In April 1985, the Air Jordan shoe went on sale.",
+     "spoken": "In April nineteen eighty-five, the Air Jordan shoe went on sale.",
+     "hero": "ch5 E: P06 (an Air Jordan 1, a modern reissue shown) + APR 1985 · ON SALE; no first-year sales (left out)",
+     "typed": "APR 1985 · A MODERN REISSUE SHOWN",
+     "gap_after": 0.8
+    },
+    {
+     "id": 67,
+     "text": "You may have heard the NBA banned the shoe. That was Nike's famous ad.",
+     "spoken": "You may have heard the N B A banned the shoe. That was Nike's famous ad.",
+     "hero": "ch5 F: MYTH CHECK: THE AD SAID 'BANNED'",
+     "typed": "THE AD",
+     "gap_after": 0.65
+    },
+    {
+     "id": 68,
+     "text": "Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+     "spoken": "Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+     "hero": "ch5 F: HISTORIANS: MOST LIKELY THE AIR SHIP · COMPLEX, 2017",
+     "typed": "AIR SHIP · COMPLEX, 2017",
+     "gap_after": 0.7
+    },
+    {
+     "id": 69,
+     "text": "So what does Nike look like now, and why is it reversing one of its biggest bets?",
+     "spoken": "So what does Nike look like now, and why is it reversing one of its biggest bets?",
+     "hero": "ch5 F: a blue ?; the arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_today_and_lessons",
+   "lines": [
+    {
+     "id": 70,
+     "text": "In 2017, Nike announced a push to sell directly to customers, through its own stores and app.",
+     "spoken": "In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app.",
+     "hero": "ch6 A (stage 4): P07 (a Nike store, Canada) + JUNE 2017 · CONSUMER DIRECT OFFENSE (the 10-K's words)",
+     "typed": "JUNE 2017 · NIKE 10-K",
+     "gap_after": 0.65
+    },
+    {
+     "id": 71,
+     "text": "Direct sales grew from 28% of Nike Brand revenue in fiscal 2017 to about 44% in 2024.",
+     "spoken": "Direct sales grew from twenty-eight percent of Nike Brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four.",
+     "hero": "ch6 B: three 100% stud strips (each = NIKE BRAND REVENUE): FY2017 28% blue, FY2024 44%",
+     "typed": "FY2017 28% · FY2024 44%",
+     "gap_after": 0.65
+    },
+    {
+     "id": 72,
+     "text": "Since then, they've slipped back to 39%.",
+     "spoken": "Since then, they've slipped back to thirty-nine percent.",
+     "hero": "ch6 B: FY2026 39%",
+     "typed": "FY2026 39%",
+     "gap_after": 0.7
+    },
+    {
+     "id": 73,
+     "text": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
+     "spoken": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
+     "hero": "ch6 C: the 10-K's strategy words on a RECREATED page (grey rows, one quoted phrase highlighted: 'a full-price platform')",
+     "typed": "10-K, FISCAL 2026 · RECREATION",
+     "gap_after": 0.65
+    },
+    {
+     "id": 74,
+     "text": "Last year, wholesale sales rose 6%, while Nike Direct fell 6%.",
+     "spoken": "Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
+     "hero": "ch6 C: WHOLESALE $27.5B +6% · NIKE DIRECT $17.7B −6% (ONE STUD = $1 BILLION)",
+     "typed": "+6% · −6%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 75,
+     "text": "In fiscal 2026, the year to May 31st, Nike's revenue was about $46.4 billion.",
+     "spoken": "In fiscal twenty twenty-six, the year to May thirty-first, Nike's revenue was about forty-six point four billion dollars.",
+     "hero": "ch6 D: 1A's sheet of 46.4 studs again (callback)",
+     "typed": "FISCAL 2026 · $46.4B",
+     "gap_after": 0.65
+    },
+    {
+     "id": 76,
+     "text": "Profit was about $3.1 billion: down about 45% from two years earlier.",
+     "spoken": "Profit was about three point one billion: down about forty-five percent from two years earlier.",
+     "hero": "ch6 D: PROFIT FY2024 $5.7B -> FY2026 $3.1B (−45%) as two stud strips; REVENUE $51.4B -> $46.3B -> $46.4B as a note",
+     "typed": "$5.7B · $3.1B · −45%",
+     "gap_after": 0.7
+    },
+    {
+     "id": 77,
+     "text": "And the Jordan bet? Jordan Brand sales were about $7 billion, roughly 15% of all Nike revenue.",
+     "spoken": "And the Jordan bet? Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue.",
+     "hero": "ch6 E: 7.0 of the 46.4 studs light blue (JORDAN BRAND $7.0B · 15%)",
+     "typed": "JORDAN BRAND · $7.0B · 15%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 78,
+     "text": "Knight is now chairman emeritus. A company he formed still holds about 79% of Nike's Class A shares.",
+     "spoken": "Knight is now chairman emeritus. A company he formed still holds about seventy-nine percent of Nike's Class A shares.",
+     "hero": "ch6 E: SWOOSH, LLC · ≈ 79% OF CLASS A (JUN 30, 2026) + P08 (the Nike World Campus sign)",
+     "typed": "SWOOSH, LLC · ≈ 79% OF CLASS A",
+     "gap_after": 0.65
+    },
+    {
+     "id": 79,
+     "text": "And Class A holders elect three-quarters of the board.",
+     "spoken": "And Class A holders elect three-quarters of the board.",
+     "hero": "ch6 E: 3/4 OF THE BOARD (callback of 5B's two classes)",
+     "typed": "3/4",
+     "gap_after": 0.7
+    },
+    {
+     "id": 80,
+     "text": "So, after more than sixty years, what can you actually use?",
+     "spoken": "So, after more than sixty years, what can you actually use?",
+     "hero": "ch6 F: three lesson tags laid out",
+     "typed": "",
+     "gap_after": 1.0
+    },
+    {
+     "id": 81,
+     "text": "Lesson one: growth eats cash.",
+     "spoken": "Lesson one: growth eats cash.",
+     "hero": "ch6 F: LESSON 1 tag lit; 4C's punched sole again",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 82,
+     "text": "Even today, Nike has about $13.4 billion tied up in unsold goods and bills stores haven't paid yet.",
+     "spoken": "Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet.",
+     "hero": "ch6 F: INVENTORY $7.5B + OWED BY STORES $5.9B = $13.4B (MAY 31, 2026) as gum studs",
+     "typed": "$7.5B + $5.9B = $13.4B · MAY 31, 2026",
+     "gap_after": 0.65
+    },
+    {
+     "id": 83,
+     "text": "If your side business or your household is growing, plan the cash before the growth, not after.",
+     "spoken": "If your side business or your household is growing, plan the cash before the growth, not after.",
+     "hero": "ch6 F: CASH FIRST (a blue tag)",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 84,
+     "text": "Lesson two: a brand is earned, not bought. The Swoosh cost $35.",
+     "spoken": "Lesson two: a brand is earned, not bought. The Swoosh cost thirty-five dollars.",
+     "hero": "ch6 G: 2C's $35 invoice again",
+     "typed": "$35 · 1971",
+     "gap_after": 0.65
+    },
+    {
+     "id": 85,
+     "text": "Its value came from fifty-five years of products and athletes behind it.",
+     "spoken": "Its value came from fifty-five years of products and athletes behind it.",
+     "hero": "ch6 G: 55 YEARS (1971-2026)",
+     "typed": "1971–2026 · 55 YEARS",
+     "gap_after": 0.65
+    },
+    {
+     "id": 86,
+     "text": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
+     "spoken": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
+     "hero": "ch6 G: stitches added one by one",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 87,
+     "text": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
+     "spoken": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
+     "hero": "ch6 H: 1F's single thread to ONITSUKA, cut (callback)",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 88,
+     "text": "If all your income comes from one employer or one client, start building a second source, even a small one.",
+     "spoken": "If all your income comes from one employer or one client, start building a second source, even a small one.",
+     "hero": "ch6 H: a second thin thread",
+     "typed": "SOURCE NO. 2",
+     "gap_after": 0.9
+    },
+    {
+     "id": 89,
+     "text": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
+     "spoken": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
+     "hero": "ch6 H: HINDSIGHT",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 90,
+     "text": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
+     "spoken": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
+     "hero": "ch6 H: the names as tags along the seam: KNIGHT · BOWERMAN · DAVIDSON · NISSHO IWAI · THOUSANDS MORE",
+     "typed": "KNIGHT · BOWERMAN · DAVIDSON · NISSHO IWAI",
+     "gap_after": 0.65
+    },
+    {
+     "id": 91,
+     "text": "Not one genius. A team.",
+     "spoken": "Not one genius. A team.",
+     "hero": "ch6 H: the last stitch; the arrow out",
+     "typed": "",
+     "gap_after": 3.6
+    },
+    {
+     "id": 92,
+     "text": "So how does a company grow that fast, and still nearly go broke?",
+     "spoken": "So how does a company grow that fast, and still nearly go broke?",
+     "hero": "FINALE: the lift-off to the whole bench (the right 40 % stays empty for the end screen)",
+     "typed": "",
+     "gap_after": 0.65
+    },
+    {
+     "id": 93,
+     "text": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
+     "spoken": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
+     "hero": "FINALE: the whole seam lit blue; the closing line",
+     "typed": "",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L015_nike, 'How Phil Knight Built Nike, and Nearly Ran Out of Cash' (owner order 15 Dec 2026: no new research; owner order for this film 25 Dec 2026: OLD RESEARCH ONLY). Every number, date, quote and source comes from pipeline/specs/L015_nike.py and .json (sources checked there on 2026-12-02); nothing was added. Its constants, derived values and every factual assert (lines 50-113) are copied verbatim into films/L028_nike/facts.py (the MODEL BLOCK), with its docstring, LOOPS, SOURCES and DESCRIPTION; every on-screen and spoken figure is computed and asserted there (python3 facts.py).",
+  "OLD SPEC (verbatim): Long-form L015 (founder story / case study): Phil Knight and Nike, from a car trunk to $46 billion.",
+  "OLD SPEC (verbatim): Sources (checked 2026-12-02). Nike's fiscal year ends May 31. Dollar figures in $, not inflation-adjusted.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [K26] Nike Form 10-K for fiscal 2026 (filed Jul 15, 2026; year ended May 31, 2026): revenues FY24/25/26 $51,362M / $46,309M / $46,398M; net income $5,700M / $3,219M / $3,108M; NIKE Brand revenues FY26 $45,222M (wholesale $27,453M, NIKE Direct $17,720M); FY25 wholesale $25,883M, NIKE Direct $18,783M; Jordan Brand sales (inside NIKE Brand) FY26 $7,034M; inventories $7,501M, accounts receivable $5,931M (May 31, 2026); ~73,000 employees; strategy: \"Repositioning NIKE Brand Digital as a full-price platform and reinvesting in wholesale distribution\"; Class A holders elect three-quarters of the board; Swoosh, LLC (formed by Philip Knight, \"our Chairman Emeritus\") owns ~79% of Class A stock (Jun 30, 2026); Elliott Hill CEO since 2024; \"incorporated in 1967\".",
+  "OLD SPEC SOURCE COMMENT (verbatim): [K24] Nike Form 10-K for fiscal 2024: NIKE Direct $21,519M, NIKE Brand revenues $49,322M.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [K17] Nike Form 10-K for fiscal 2017: direct-to-consumer sales $9,082M, NIKE Brand revenues $32,233M; \"In June 2017, we announced the Consumer Direct Offense\".",
+  "OLD SPEC SOURCE COMMENT (verbatim): [NHS] Nike, \"The Handshake That Started It All\" (about.nike.com): Knight and Bowerman shook hands Jan 25, 1964 at lunch in Portland -> Blue Ribbon Sports; Bowerman was Knight's University of Oregon track coach; Knight's Stanford paper: \"Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?\"",
+  "OLD SPEC SOURCE COMMENT (verbatim): [NSW] Nike, \"The Nike Swoosh logo\" (about.nike.com): Carolyn Davidson, Portland State design student (Knight taught accounting there), invoiced $35 in 1971; Knight: \"Well, I don't love it, but it will grow on me\"; first Swoosh shoe: \"the Nike\" football (soccer) boot, made in Mexico, $16.95.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [NMS] Nike, \"From Waffle Iron to World Stage: The True Story of the Nike Moon Shoe\" (about.nike.com): Bowerman's waffle-iron experiment in 1971 (liquid urethane, iron glued shut, a wedding present ruined); Moon Shoe prototypes for the 1972 U.S. Olympic Trials in Eugene; Waffle Trainer 1975 (\"first blockbuster\").",
+  "OLD SPEC SOURCE COMMENT (verbatim): [PAT] US Patent 3,793,750, W. J. Bowerman, \"Athletic shoe for artificial turf\" (studded sole), filed Aug 30, 1972, granted Feb 26, 1974, application by BRS Inc.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [IDCH] International Directory of Company Histories, \"NIKE, Inc.\" (Gale, via Encyclopedia.com): Knight set up BRS for his Japanese partner; Bowerman put in $500 to equal Knight's investment (1964); 1964: 1,300 pairs, $8,000; 1965: $20,000; Nissho Iwai financing from 1971; first year of own products $1.96M (1972); 1974 ~$5M; 1976 $14M; Dec 1980 IPO, two million shares (exact date Dec 2, 1980 per [FOOL]); fiscal 1984 profit down almost 30%; $2.2M loss in the quarter to Nov 1984; ~400 layoffs in 1984.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [AP81] Associated Press, \"Nike's empire grows by leaps and bounds\" (Oregon Daily Emerald, Oct 2, 1981): sales $28.7M (1977) -> $457.7M (fiscal 1981); net income $1.5M -> $25.9M; overtook Adidas as top U.S. athletic shoe seller \"last year\" (1980).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [KGW] KGW (Portland), \"Ten business lessons from the lawsuit that gave birth to Nike\": Onitsuka's rep offered to buy 51% (1971; Shoji Kitami, per Knight's deposition and the case file); Knight sued in 1973; 10-day trial Apr 1974; judge sided with Knight; ~$400,000 settlement.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [SD]  Phil Knight, \"Shoe Dog\" (Scribner, 2016), and the publisher's description (via Stanford GSB): sold shoes from the trunk of his Plymouth Valiant; borrowed heavily as sales doubled; in 1975 the bank dropped the company and Nissho Iwai paid off the bank debt. MEMOIR-ONLY claims are labelled as Knight's account.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [CPX] Complex, \"The true story behind the 'banned' Air Jordan\" (2017): the shoe the NBA objected to in 1984 was most likely the Nike Air Ship. Jordan signed Oct 1984 and the Air Jordan 1 went on sale Apr 1985 (sneaker press, e.g. Sneaker News; IDCH says 1985 for the signing, the 1984 date is the widely documented one).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [FOOL] Motley Fool, \"If you invested $10,000 in Nike's IPO\" (2019): \"Nike had its IPO on Dec. 2, 1980.\"",
+  "OLD SPEC SOURCE COMMENT (verbatim): [CNBC] CNBC (Sep 5, 2018), what Knight paid for the Swoosh: in 1983 Nike \"gifted her Nike stock and a gold swoosh ring\".",
+  "OLD SPEC SOURCE COMMENT (verbatim): [AP81] also: the Onitsuka agreement \"fell apart in 1972 and ... Blue Ribbon Sports Inc. nearly went bankrupt\".",
+  "OLD SPEC SOURCE COMMENT (verbatim): LEFT OUT: Left out (unconfirmed or conflicting): IPO price per share, Jordan's contract value, Air Jordan first-year sales ($107M-$130M in different sources), the number of shares given to Davidson, the bank's name and any FBI story.",
+  "HONESTY NOTES (kept on screen and in the description): Nike's fiscal year ends May 31 ('fiscal 2026' = the year to May 31, 2026); dollars are not inflation-adjusted. Shoe Dog-only claims are Knight's account: the voice says 'Knight writes' (line 6), 'in his telling' (lines 14, 50), 'Knight describes' (48) and 'That's Knight's account' (51); the screen says KNIGHT'S ACCOUNT · SHOE DOG. The 51% offer and the ~$400,000 settlement are as reported by KGW (line 19 'according to records from the later lawsuit', line 38 'A Portland news outlet reports'; KGW is named on screen). The Swoosh story, the verdict quote and the first shoe are Nike's own account ('as Nike tells it', 'Nike's archive says'). The 1983 gift is 'according to many later reports' (line 61). Jordan: signed Oct 1984 (widely documented; IDCH says 1985: on screen), the Air Jordan 1 on sale Apr 1985, the 'banned' shoe most likely the Air Ship (Complex). The $10/$15, 1,000/2,000-pair example is ILLUSTRATIVE (said and shown). LEFT OUT (the old spec's list): IPO price per share, Jordan's contract value, Air Jordan first-year sales, the number of Davidson's shares, the bank's name, any FBI story. Not affiliated with Nike; for education only, not investment advice.",
+  "ARITHMETIC (all asserted in facts.py): $46.4B = 46,398M (FY2026); 1964: 8,000 / 1,300 = $6.15 a pair ('about six dollars'); 1965 / 1964 = 20,000 / 8,000 = 2.5 ('two and a half times'); 1972-81: (457.7 / 1.96)^(1/9) − 1 = 83.2% a year ('nearly doubled every year'); 1977 -> fiscal 1981: 457.7 / 28.7 = 15.9 ('about sixteen times ... four years earlier'); profit 1977 -> 1981: $1.5M -> $25.9M; FY2024 -> FY2026 profit: 1 − 3,108 / 5,700 = 45.5% ('down about forty-five percent'); Jordan Brand 7,034 / 46,398 = 15.2% ('roughly fifteen percent'); direct share of NIKE Brand revenue: 9,082 / 32,233 = 28.2% (FY2017), 21,519 / 49,322 = 43.6% (FY2024, 'about forty-four'), 17,720 / 45,222 = 39.2% (FY2026); wholesale 27,453 / 25,883 − 1 = +6.1%, Direct 17,720 / 18,783 − 1 = −5.7% ('six percent'); tied up 7,501 + 5,931 = 13,432 ('about thirteen point four billion', May 31, 2026); 2026 − 1971 = 55 years; the example: 1,000 x $10 = $10,000 out, 1,000 x $15 = $15,000 back, +$5,000; 2,000 x $10 = $20,000 needed, $15,000 on hand, $5,000 short.",
+  "DATING ON SCREEN: today's figures = NIKE 10-K, FISCAL 2026 (YEAR TO MAY 31, 2026; FILED JUL 15, 2026); Swoosh LLC's stake as of JUN 30, 2026; inventories and receivables as of MAY 31, 2026; FY2024 and FY2017 shares from those years' 10-Ks; the early years from the International Directory of Company Histories (1964, 1965, 1972, 1974, 1976) and AP, OCT 2, 1981 (1977, fiscal 1981, the Adidas pass in 1980); the handshake JAN 25, 1964 (Nike); the patent FILED AUG 30, 1972 · GRANTED FEB 26, 1974; the IPO DEC 2, 1980 (Motley Fool, 2019); CNBC SEP 5, 2018 (the 1983 gift); Complex, 2017 (the Air Ship).",
+  "QUOTES (only real words, attributed): Knight's Stanford question as quoted by Nike ([NHS]); 'Well, I don't love it, but it will grow on me' (Knight on the Swoosh, Nike's account [NSW]); 'first blockbuster' (Nike on the Waffle Trainer [NMS]); 'Repositioning NIKE Brand Digital as a full-price platform and reinvesting in wholesale distribution' (10-K FY2026 [K26], paraphrased in line 76, its phrase may be shown on a recreated page); 'In June 2017, we announced the Consumer Direct Offense' ([K17]).",
+  "WHAT CHANGED FROM THE OLD VIDEO: the hook now teases the growth trap at once (sales nearly doubling every year, still short of cash; the supplier and the bank) and the finale answers it; the story only moves forward (the lawsuit's end, 1974, sits in chapter III in its year; the 1983 gift to Davidson moved to chapter V; Nissho Iwai is introduced in 1971 (chapter II) and pays off the bank in chapter IV; the 1976-77 sales moved after the 1975 bank episode; the 2017-2024 direct-sales swing is told before the fiscal-2026 figures). Seven chapters became six: 'Nike today' and 'Three lessons' merged into VI. Cut: the 'Chapter n.' lines, every 'we / our', the subscribe line, 'Using Nike's own filings and Shoe Dog, we'll follow...'; added from the old spec's own constants only: profit $1.5M -> $25.9M (AP81). Not used: the $50 loan from Knight's father (not in the old research; a Short on it aired 25 Dec). Re-worded after the voice check: line 6 'In Knight's telling, even its bank gave up on it' -> 'Even its bank gave up on it, Knight writes' (both Whisper models heard 'and night's telling'); line 67 'the NBA banned it' -> 'the NBA banned the shoe' (heard 'bandit'); line 38 'Portland's KGW reports' -> 'A Portland news outlet reports' (the pronunciation test heard 'KDW').",
+  "PRONUNCIATION (Chatterbox + Whisper small.en and medium.en, beam 5, scratchpad/L028/tools/name_test.py): see STATE.md for the results of 'Nike' (NY-kee), Onitsuka, Bowerman, Nissho Iwai, Swoosh, Plymouth Valiant, Eugene, Michael Jordan, Blue Ribbon Sports, 'forty-six billion', 'fiscal twenty twenty-six', 'K G W'."
+ ]
+}

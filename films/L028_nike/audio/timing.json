@@ -1,0 +1,845 @@
+{
+  "total_duration": 481.699,
+  "lead_in": 0.4,
+  "tail_out": 6.905,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_shoe_dog",
+      "caption": "Last year, Nike sold about $46 billion worth of shoes, clothes and gear.",
+      "vo": "Last year, Nike sold about forty-six billion dollars' worth of shoes, clothes and gear.",
+      "start": 0.4,
+      "end": 4.833,
+      "duration": 4.433
+    },
+    {
+      "id": 2,
+      "scene": "T01_shoe_dog",
+      "caption": "It started with one man selling Japanese running shoes out of the trunk of his car.",
+      "vo": "It started with one man selling Japanese running shoes out of the trunk of his car.",
+      "start": 5.533,
+      "end": 9.369,
+      "duration": 3.837
+    },
+    {
+      "id": 3,
+      "scene": "T01_shoe_dog",
+      "caption": "And its famous Swoosh logo? A design student sent an invoice for $35.",
+      "vo": "And its famous Swoosh logo? A design student sent an invoice for thirty-five dollars.",
+      "start": 10.019,
+      "end": 14.656,
+      "duration": 4.637
+    },
+    {
+      "id": 4,
+      "scene": "T01_shoe_dog",
+      "caption": "Yet for years, this company kept running short of cash.",
+      "vo": "Yet for years, this company kept running short of cash.",
+      "start": 15.556,
+      "end": 18.139,
+      "duration": 2.583
+    },
+    {
+      "id": 5,
+      "scene": "T01_shoe_dog",
+      "caption": "Not because sales were falling. Sales nearly doubled every year.",
+      "vo": "Not because sales were falling. Sales nearly doubled every year.",
+      "start": 18.789,
+      "end": 22.12,
+      "duration": 3.331
+    },
+    {
+      "id": 6,
+      "scene": "T01_shoe_dog",
+      "caption": "Its only supplier turned on it. Even its bank gave up on it, Knight writes.",
+      "vo": "Its only supplier turned on it. Even its bank gave up on it, Knight writes.",
+      "start": 22.921,
+      "end": 26.477,
+      "duration": 3.556
+    },
+    {
+      "id": 7,
+      "scene": "T01_shoe_dog",
+      "caption": "So how does a business grow that fast and still nearly go broke? It's a trap that can catch your money, too.",
+      "vo": "So how does a business grow that fast and still nearly go broke? It's a trap that can catch your money, too.",
+      "start": 27.127,
+      "end": 32.669,
+      "duration": 5.542
+    },
+    {
+      "id": 8,
+      "scene": "T01_shoe_dog",
+      "caption": "Around 1962, a Stanford business student named Phil Knight wrote a class paper around one question.",
+      "vo": "Around nineteen sixty-two, a Stanford business student named Phil Knight wrote a class paper around one question.",
+      "start": 33.669,
+      "end": 38.868,
+      "duration": 5.199
+    },
+    {
+      "id": 9,
+      "scene": "T01_shoe_dog",
+      "caption": "\"Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?\"",
+      "vo": "Can Japanese sports shoes do to German sports shoes what Japanese cameras did to German cameras?",
+      "start": 39.518,
+      "end": 44.263,
+      "duration": 4.745
+    },
+    {
+      "id": 10,
+      "scene": "T01_shoe_dog",
+      "caption": "He went to Japan, and won the right to sell Onitsuka Tiger running shoes in the western United States.",
+      "vo": "He went to Japan, and won the right to sell Onitsuka Tiger running shoes in the western United States.",
+      "start": 45.163,
+      "end": 49.546,
+      "duration": 4.383
+    },
+    {
+      "id": 11,
+      "scene": "T01_shoe_dog",
+      "caption": "His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+      "vo": "His Japanese partners expected a real company, so he named one: Blue Ribbon Sports.",
+      "start": 50.196,
+      "end": 54.475,
+      "duration": 4.279
+    },
+    {
+      "id": 12,
+      "scene": "T01_shoe_dog",
+      "caption": "His business partner was his old college track coach, Bill Bowerman.",
+      "vo": "His business partner was his old college track coach, Bill Bowerman.",
+      "start": 55.125,
+      "end": 58.341,
+      "duration": 3.215
+    },
+    {
+      "id": 13,
+      "scene": "T01_shoe_dog",
+      "caption": "On January 25th, 1964, they shook hands over lunch in Portland, Oregon. Each put in $500.",
+      "vo": "On January twenty-fifth, nineteen sixty-four, they shook hands over lunch in Portland, Oregon. Each put in five hundred dollars.",
+      "start": 58.991,
+      "end": 64.833,
+      "duration": 5.842
+    },
+    {
+      "id": 14,
+      "scene": "T01_shoe_dog",
+      "caption": "In his telling, Knight sold the shoes himself, often from the trunk of his Plymouth Valiant, at track meets.",
+      "vo": "In his telling, Knight sold the shoes himself, often from the trunk of his Plymouth Valiant, at track meets.",
+      "start": 65.633,
+      "end": 70.67,
+      "duration": 5.037
+    },
+    {
+      "id": 15,
+      "scene": "T01_shoe_dog",
+      "caption": "In 1964, Blue Ribbon sold 1,300 pairs, for $8,000. About $6 a pair.",
+      "vo": "In nineteen sixty-four, Blue Ribbon sold thirteen hundred pairs, for eight thousand dollars. About six dollars a pair.",
+      "start": 71.32,
+      "end": 76.714,
+      "duration": 5.394
+    },
+    {
+      "id": 16,
+      "scene": "T01_shoe_dog",
+      "caption": "The next year, sales reached $20,000: two and a half times as much.",
+      "vo": "The next year, sales reached twenty thousand dollars: two and a half times as much.",
+      "start": 77.514,
+      "end": 81.407,
+      "duration": 3.892
+    },
+    {
+      "id": 17,
+      "scene": "T01_shoe_dog",
+      "caption": "Still a side business: Knight kept a day job, including teaching accounting at Portland State University.",
+      "vo": "Still a side business: Knight kept a day job, including teaching accounting at Portland State University.",
+      "start": 82.057,
+      "end": 87.075,
+      "duration": 5.018
+    },
+    {
+      "id": 18,
+      "scene": "T01_shoe_dog",
+      "caption": "And every shoe came from one supplier in Japan. That was about to become a problem.",
+      "vo": "And every shoe came from one supplier in Japan. That was about to become a problem.",
+      "start": 87.725,
+      "end": 91.588,
+      "duration": 3.863
+    },
+    {
+      "id": 19,
+      "scene": "T02_the_breakup",
+      "caption": "In 1971, according to records from the later lawsuit, an Onitsuka representative offered to buy 51% of Blue Ribbon.",
+      "vo": "In nineteen seventy-one, according to records from the later lawsuit, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon.",
+      "start": 94.388,
+      "end": 101.272,
+      "duration": 6.885
+    },
+    {
+      "id": 20,
+      "scene": "T02_the_breakup",
+      "caption": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
+      "vo": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
+      "start": 101.922,
+      "end": 106.314,
+      "duration": 4.391
+    },
+    {
+      "id": 21,
+      "scene": "T02_the_breakup",
+      "caption": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
+      "vo": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
+      "start": 107.014,
+      "end": 111.497,
+      "duration": 4.483
+    },
+    {
+      "id": 22,
+      "scene": "T02_the_breakup",
+      "caption": "The new shoes needed a brand of their own.",
+      "vo": "The new shoes needed a brand of their own.",
+      "start": 112.197,
+      "end": 113.991,
+      "duration": 1.794
+    },
+    {
+      "id": 23,
+      "scene": "T02_the_breakup",
+      "caption": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
+      "vo": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
+      "start": 114.641,
+      "end": 118.672,
+      "duration": 4.031
+    },
+    {
+      "id": 24,
+      "scene": "T02_the_breakup",
+      "caption": "Her invoice: $35.",
+      "vo": "Her invoice: thirty-five dollars.",
+      "start": 119.322,
+      "end": 120.909,
+      "duration": 1.587
+    },
+    {
+      "id": 25,
+      "scene": "T02_the_breakup",
+      "caption": "Knight's verdict, as Nike tells it: \"Well, I don't love it, but it will grow on me.\"",
+      "vo": "Knight's verdict, as Nike tells it: Well, I don't love it, but it will grow on me.",
+      "start": 121.709,
+      "end": 125.639,
+      "duration": 3.929
+    },
+    {
+      "id": 26,
+      "scene": "T02_the_breakup",
+      "caption": "The brand was named Nike, after the Greek goddess of victory.",
+      "vo": "The brand was named Nike, after the Greek goddess of victory.",
+      "start": 126.439,
+      "end": 129.269,
+      "duration": 2.831
+    },
+    {
+      "id": 27,
+      "scene": "T02_the_breakup",
+      "caption": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
+      "vo": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
+      "start": 129.969,
+      "end": 134.743,
+      "duration": 4.773
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_breakup",
+      "caption": "It was a soccer boot, priced at $16.95.",
+      "vo": "It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
+      "start": 135.393,
+      "end": 139.048,
+      "duration": 3.655
+    },
+    {
+      "id": 29,
+      "scene": "T02_the_breakup",
+      "caption": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
+      "vo": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
+      "start": 139.848,
+      "end": 145.361,
+      "duration": 5.513
+    },
+    {
+      "id": 30,
+      "scene": "T03_the_waffle_iron",
+      "caption": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
+      "vo": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
+      "start": 148.161,
+      "end": 153.242,
+      "duration": 5.081
+    },
+    {
+      "id": 31,
+      "scene": "T03_the_waffle_iron",
+      "caption": "In 1971, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
+      "vo": "In nineteen seventy-one, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
+      "start": 153.942,
+      "end": 161.441,
+      "duration": 7.499
+    },
+    {
+      "id": 32,
+      "scene": "T03_the_waffle_iron",
+      "caption": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
+      "vo": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
+      "start": 162.091,
+      "end": 166.261,
+      "duration": 4.171
+    },
+    {
+      "id": 33,
+      "scene": "T03_the_waffle_iron",
+      "caption": "But the idea worked: a sole covered in little square studs.",
+      "vo": "But the idea worked: a sole covered in little square studs.",
+      "start": 166.911,
+      "end": 169.587,
+      "duration": 2.675
+    },
+    {
+      "id": 34,
+      "scene": "T03_the_waffle_iron",
+      "caption": "Runners wore early versions, nicknamed the Moon Shoe, at the 1972 Olympic trials in Eugene.",
+      "vo": "Runners wore early versions, nicknamed the Moon Shoe, at the nineteen seventy-two Olympic trials in Eugene.",
+      "start": 170.487,
+      "end": 175.454,
+      "duration": 4.968
+    },
+    {
+      "id": 35,
+      "scene": "T03_the_waffle_iron",
+      "caption": "That year, Nike's own products brought in about $2 million.",
+      "vo": "That year, Nike's own products brought in about two million dollars.",
+      "start": 176.104,
+      "end": 179.332,
+      "duration": 3.227
+    },
+    {
+      "id": 36,
+      "scene": "T03_the_waffle_iron",
+      "caption": "Bowerman filed a patent that August. It was granted in February 1974.",
+      "vo": "Bowerman filed a patent that August. It was granted in February nineteen seventy-four.",
+      "start": 180.032,
+      "end": 184.215,
+      "duration": 4.183
+    },
+    {
+      "id": 37,
+      "scene": "T03_the_waffle_iron",
+      "caption": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
+      "vo": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
+      "start": 184.865,
+      "end": 189.606,
+      "duration": 4.742
+    },
+    {
+      "id": 38,
+      "scene": "T03_the_waffle_iron",
+      "caption": "A Portland news outlet reports a settlement of about $400,000.",
+      "vo": "A Portland news outlet reports a settlement of about four hundred thousand dollars.",
+      "start": 190.256,
+      "end": 193.581,
+      "duration": 3.325
+    },
+    {
+      "id": 39,
+      "scene": "T03_the_waffle_iron",
+      "caption": "And sales that year reached about $5 million.",
+      "vo": "And sales that year reached about five million dollars.",
+      "start": 194.231,
+      "end": 196.727,
+      "duration": 2.496
+    },
+    {
+      "id": 40,
+      "scene": "T03_the_waffle_iron",
+      "caption": "In 1975 came the Waffle Trainer, which Nike calls its first blockbuster.",
+      "vo": "In nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
+      "start": 197.427,
+      "end": 201.861,
+      "duration": 4.434
+    },
+    {
+      "id": 41,
+      "scene": "T03_the_waffle_iron",
+      "caption": "Sales were exploding. So why did Knight keep running out of money?",
+      "vo": "Sales were exploding. So why did Knight keep running out of money?",
+      "start": 202.661,
+      "end": 205.748,
+      "duration": 3.086
+    },
+    {
+      "id": 42,
+      "scene": "T04_growing_broke",
+      "caption": "Here's the trap. A shoe company pays its factories months before stores pay for the shoes.",
+      "vo": "Here's the trap. A shoe company pays its factories months before stores pay for the shoes.",
+      "start": 208.548,
+      "end": 213.105,
+      "duration": 4.557
+    },
+    {
+      "id": 43,
+      "scene": "T04_growing_broke",
+      "caption": "So every bigger order needs more cash up front, before the profit arrives.",
+      "vo": "So every bigger order needs more cash up front, before the profit arrives.",
+      "start": 213.755,
+      "end": 217.228,
+      "duration": 3.473
+    },
+    {
+      "id": 44,
+      "scene": "T04_growing_broke",
+      "caption": "Try a simple example. Each pair costs you $10 and sells for $15.",
+      "vo": "Try a simple example. Each pair costs you ten dollars and sells for fifteen.",
+      "start": 218.028,
+      "end": 222.073,
+      "duration": 4.046
+    },
+    {
+      "id": 45,
+      "scene": "T04_growing_broke",
+      "caption": "Sell 1,000 pairs this year: you pay $10,000 up front, and get $15,000 back. $5,000 profit.",
+      "vo": "Sell a thousand pairs this year: you pay ten thousand dollars up front, and get fifteen thousand back. Five thousand dollars profit.",
+      "start": 222.723,
+      "end": 228.198,
+      "duration": 5.474
+    },
+    {
+      "id": 46,
+      "scene": "T04_growing_broke",
+      "caption": "Next year, demand doubles to 2,000 pairs. Now the factory wants $20,000 up front.",
+      "vo": "Next year, demand doubles to two thousand pairs. Now the factory wants twenty thousand dollars up front.",
+      "start": 228.998,
+      "end": 234.0,
+      "duration": 5.002
+    },
+    {
+      "id": 47,
+      "scene": "T04_growing_broke",
+      "caption": "You only have fifteen. You're profitable, and $5,000 short.",
+      "vo": "You only have fifteen. You're profitable, and five thousand dollars short.",
+      "start": 234.65,
+      "end": 238.533,
+      "duration": 3.883
+    },
+    {
+      "id": 48,
+      "scene": "T04_growing_broke",
+      "caption": "That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled every year, and the orders kept getting bigger.",
+      "vo": "That's the squeeze Knight describes in Shoe Dog. Sales nearly doubled every year, and the orders kept getting bigger.",
+      "start": 239.533,
+      "end": 244.706,
+      "duration": 5.173
+    },
+    {
+      "id": 49,
+      "scene": "T04_growing_broke",
+      "caption": "He borrowed as much as banks would lend to pay for them.",
+      "vo": "He borrowed as much as banks would lend to pay for them.",
+      "start": 245.356,
+      "end": 248.139,
+      "duration": 2.783
+    },
+    {
+      "id": 50,
+      "scene": "T04_growing_broke",
+      "caption": "In his telling, the banks got nervous. In 1975, his bank dropped the company.",
+      "vo": "In his telling, the banks got nervous. In nineteen seventy-five, his bank dropped the company.",
+      "start": 248.839,
+      "end": 253.52,
+      "duration": 4.681
+    },
+    {
+      "id": 51,
+      "scene": "T04_growing_broke",
+      "caption": "Nissho Iwai, the trading company financing its orders, paid off the bank. That's Knight's account.",
+      "vo": "Nissho Iwai, the trading company financing its orders, paid off the bank. That's Knight's account.",
+      "start": 254.17,
+      "end": 258.508,
+      "duration": 4.338
+    },
+    {
+      "id": 52,
+      "scene": "T04_growing_broke",
+      "caption": "Sales kept climbing: $14 million in 1976, and $28.7 million in 1977.",
+      "vo": "Sales kept climbing: fourteen million dollars in nineteen seventy-six, and twenty-eight point seven million in nineteen seventy-seven.",
+      "start": 259.308,
+      "end": 264.879,
+      "duration": 5.571
+    },
+    {
+      "id": 53,
+      "scene": "T04_growing_broke",
+      "caption": "Borrowing kept the company alive. But the lasting fix for a cash-hungry company is different.",
+      "vo": "Borrowing kept the company alive. But the lasting fix for a cash-hungry company is different.",
+      "start": 265.579,
+      "end": 270.025,
+      "duration": 4.446
+    },
+    {
+      "id": 54,
+      "scene": "T04_growing_broke",
+      "caption": "You sell a piece of it.",
+      "vo": "You sell a piece of it.",
+      "start": 270.675,
+      "end": 271.693,
+      "duration": 1.018
+    },
+    {
+      "id": 55,
+      "scene": "T05_going_public",
+      "caption": "On December 2nd, 1980, Nike went public, offering two million shares.",
+      "vo": "On December second, nineteen eighty, Nike went public, offering two million shares.",
+      "start": 274.493,
+      "end": 278.796,
+      "duration": 4.303
+    },
+    {
+      "id": 56,
+      "scene": "T05_going_public",
+      "caption": "Money raised by selling shares never has to be paid back.",
+      "vo": "Money raised by selling shares never has to be paid back.",
+      "start": 279.446,
+      "end": 282.214,
+      "duration": 2.768
+    },
+    {
+      "id": 57,
+      "scene": "T05_going_public",
+      "caption": "And Knight kept control, with two classes of stock.",
+      "vo": "And Knight kept control, with two classes of stock.",
+      "start": 283.014,
+      "end": 285.564,
+      "duration": 2.55
+    },
+    {
+      "id": 58,
+      "scene": "T05_going_public",
+      "caption": "By fiscal 1981, sales were $457.7 million: about sixteen times the level of four years earlier.",
+      "vo": "By fiscal nineteen eighty-one, sales were four hundred fifty-seven point seven million dollars: about sixteen times the level of four years earlier.",
+      "start": 286.214,
+      "end": 292.677,
+      "duration": 6.463
+    },
+    {
+      "id": 59,
+      "scene": "T05_going_public",
+      "caption": "Profit grew from $1.5 million to $25.9 million.",
+      "vo": "Profit grew from one point five million dollars to twenty-five point nine million.",
+      "start": 293.327,
+      "end": 297.196,
+      "duration": 3.869
+    },
+    {
+      "id": 60,
+      "scene": "T05_going_public",
+      "caption": "Nike had just passed Adidas as America's top athletic shoe seller.",
+      "vo": "Nike had just passed Adidas as America's top athletic shoe seller.",
+      "start": 297.896,
+      "end": 301.373,
+      "duration": 3.477
+    },
+    {
+      "id": 61,
+      "scene": "T05_going_public",
+      "caption": "In 1983, Nike gave Carolyn Davidson a gold Swoosh ring and company shares, according to many later reports.",
+      "vo": "In nineteen eighty-three, Nike gave Carolyn Davidson a gold Swoosh ring and company shares, according to many later reports.",
+      "start": 302.023,
+      "end": 307.667,
+      "duration": 5.644
+    },
+    {
+      "id": 62,
+      "scene": "T05_going_public",
+      "caption": "Then growth stalled. In the year to May 1984, profit fell almost 30%.",
+      "vo": "Then growth stalled. In the year to May nineteen eighty-four, profit fell almost thirty percent.",
+      "start": 308.467,
+      "end": 313.028,
+      "duration": 4.561
+    },
+    {
+      "id": 63,
+      "scene": "T05_going_public",
+      "caption": "In the three months to November, Nike lost $2.2 million. About 400 workers were laid off.",
+      "vo": "In the three months to November, Nike lost two point two million dollars. About four hundred workers were laid off.",
+      "start": 313.678,
+      "end": 319.033,
+      "duration": 5.355
+    },
+    {
+      "id": 64,
+      "scene": "T05_going_public",
+      "caption": "In the middle of that slump, Nike bet big on one player.",
+      "vo": "In the middle of that slump, Nike bet big on one player.",
+      "start": 319.733,
+      "end": 322.135,
+      "duration": 2.402
+    },
+    {
+      "id": 65,
+      "scene": "T05_going_public",
+      "caption": "In October 1984, it signed a rookie named Michael Jordan.",
+      "vo": "In October nineteen eighty-four, it signed a rookie named Michael Jordan.",
+      "start": 322.785,
+      "end": 326.405,
+      "duration": 3.62
+    },
+    {
+      "id": 66,
+      "scene": "T05_going_public",
+      "caption": "In April 1985, the Air Jordan shoe went on sale.",
+      "vo": "In April nineteen eighty-five, the Air Jordan shoe went on sale.",
+      "start": 327.055,
+      "end": 330.002,
+      "duration": 2.947
+    },
+    {
+      "id": 67,
+      "scene": "T05_going_public",
+      "caption": "You may have heard the NBA banned the shoe. That was Nike's famous ad.",
+      "vo": "You may have heard the N B A banned the shoe. That was Nike's famous ad.",
+      "start": 330.802,
+      "end": 334.303,
+      "duration": 3.501
+    },
+    {
+      "id": 68,
+      "scene": "T05_going_public",
+      "caption": "Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+      "vo": "Sneaker historians, including Complex, say the shoe the league objected to was most likely an earlier Nike model, the Air Ship.",
+      "start": 334.953,
+      "end": 341.093,
+      "duration": 6.139
+    },
+    {
+      "id": 69,
+      "scene": "T05_going_public",
+      "caption": "So what does Nike look like now, and why is it reversing one of its biggest bets?",
+      "vo": "So what does Nike look like now, and why is it reversing one of its biggest bets?",
+      "start": 341.793,
+      "end": 346.533,
+      "duration": 4.741
+    },
+    {
+      "id": 70,
+      "scene": "T06_today_and_lessons",
+      "caption": "In 2017, Nike announced a push to sell directly to customers, through its own stores and app.",
+      "vo": "In twenty seventeen, Nike announced a push to sell directly to customers, through its own stores and app.",
+      "start": 349.333,
+      "end": 354.195,
+      "duration": 4.862
+    },
+    {
+      "id": 71,
+      "scene": "T06_today_and_lessons",
+      "caption": "Direct sales grew from 28% of Nike Brand revenue in fiscal 2017 to about 44% in 2024.",
+      "vo": "Direct sales grew from twenty-eight percent of Nike Brand revenue in fiscal twenty seventeen to about forty-four percent in twenty twenty-four.",
+      "start": 354.845,
+      "end": 361.602,
+      "duration": 6.757
+    },
+    {
+      "id": 72,
+      "scene": "T06_today_and_lessons",
+      "caption": "Since then, they've slipped back to 39%.",
+      "vo": "Since then, they've slipped back to thirty-nine percent.",
+      "start": 362.252,
+      "end": 364.781,
+      "duration": 2.529
+    },
+    {
+      "id": 73,
+      "scene": "T06_today_and_lessons",
+      "caption": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
+      "vo": "Its latest annual report says it's turning its online store back into a full-price shop, and reinvesting in wholesale.",
+      "start": 365.481,
+      "end": 371.38,
+      "duration": 5.899
+    },
+    {
+      "id": 74,
+      "scene": "T06_today_and_lessons",
+      "caption": "Last year, wholesale sales rose 6%, while Nike Direct fell 6%.",
+      "vo": "Last year, wholesale sales rose six percent, while Nike Direct fell six percent.",
+      "start": 372.03,
+      "end": 376.039,
+      "duration": 4.009
+    },
+    {
+      "id": 75,
+      "scene": "T06_today_and_lessons",
+      "caption": "In fiscal 2026, the year to May 31st, Nike's revenue was about $46.4 billion.",
+      "vo": "In fiscal twenty twenty-six, the year to May thirty-first, Nike's revenue was about forty-six point four billion dollars.",
+      "start": 376.839,
+      "end": 382.868,
+      "duration": 6.029
+    },
+    {
+      "id": 76,
+      "scene": "T06_today_and_lessons",
+      "caption": "Profit was about $3.1 billion: down about 45% from two years earlier.",
+      "vo": "Profit was about three point one billion: down about forty-five percent from two years earlier.",
+      "start": 383.518,
+      "end": 387.86,
+      "duration": 4.342
+    },
+    {
+      "id": 77,
+      "scene": "T06_today_and_lessons",
+      "caption": "And the Jordan bet? Jordan Brand sales were about $7 billion, roughly 15% of all Nike revenue.",
+      "vo": "And the Jordan bet? Jordan Brand sales were about seven billion dollars, roughly fifteen percent of all Nike revenue.",
+      "start": 388.56,
+      "end": 394.719,
+      "duration": 6.159
+    },
+    {
+      "id": 78,
+      "scene": "T06_today_and_lessons",
+      "caption": "Knight is now chairman emeritus. A company he formed still holds about 79% of Nike's Class A shares.",
+      "vo": "Knight is now chairman emeritus. A company he formed still holds about seventy-nine percent of Nike's Class A shares.",
+      "start": 395.519,
+      "end": 401.341,
+      "duration": 5.822
+    },
+    {
+      "id": 79,
+      "scene": "T06_today_and_lessons",
+      "caption": "And Class A holders elect three-quarters of the board.",
+      "vo": "And Class A holders elect three-quarters of the board.",
+      "start": 401.991,
+      "end": 404.192,
+      "duration": 2.201
+    },
+    {
+      "id": 80,
+      "scene": "T06_today_and_lessons",
+      "caption": "So, after more than sixty years, what can you actually use?",
+      "vo": "So, after more than sixty years, what can you actually use?",
+      "start": 404.892,
+      "end": 408.318,
+      "duration": 3.426
+    },
+    {
+      "id": 81,
+      "scene": "T06_today_and_lessons",
+      "caption": "Lesson one: growth eats cash.",
+      "vo": "Lesson one: growth eats cash.",
+      "start": 409.318,
+      "end": 411.501,
+      "duration": 2.184
+    },
+    {
+      "id": 82,
+      "scene": "T06_today_and_lessons",
+      "caption": "Even today, Nike has about $13.4 billion tied up in unsold goods and bills stores haven't paid yet.",
+      "vo": "Even today, Nike has about thirteen point four billion dollars tied up in unsold goods and bills stores haven't paid yet.",
+      "start": 412.151,
+      "end": 417.271,
+      "duration": 5.12
+    },
+    {
+      "id": 83,
+      "scene": "T06_today_and_lessons",
+      "caption": "If your side business or your household is growing, plan the cash before the growth, not after.",
+      "vo": "If your side business or your household is growing, plan the cash before the growth, not after.",
+      "start": 417.921,
+      "end": 422.207,
+      "duration": 4.286
+    },
+    {
+      "id": 84,
+      "scene": "T06_today_and_lessons",
+      "caption": "Lesson two: a brand is earned, not bought. The Swoosh cost $35.",
+      "vo": "Lesson two: a brand is earned, not bought. The Swoosh cost thirty-five dollars.",
+      "start": 423.107,
+      "end": 427.735,
+      "duration": 4.629
+    },
+    {
+      "id": 85,
+      "scene": "T06_today_and_lessons",
+      "caption": "Its value came from fifty-five years of products and athletes behind it.",
+      "vo": "Its value came from fifty-five years of products and athletes behind it.",
+      "start": 428.385,
+      "end": 431.828,
+      "duration": 3.443
+    },
+    {
+      "id": 86,
+      "scene": "T06_today_and_lessons",
+      "caption": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
+      "vo": "Your version is your reputation: cheap to start, and it builds every time you keep a promise.",
+      "start": 432.478,
+      "end": 437.063,
+      "duration": 4.585
+    },
+    {
+      "id": 87,
+      "scene": "T06_today_and_lessons",
+      "caption": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
+      "vo": "Lesson three: don't depend on one source. Blue Ribbon nearly died when its only supplier turned on it.",
+      "start": 437.963,
+      "end": 442.62,
+      "duration": 4.657
+    },
+    {
+      "id": 88,
+      "scene": "T06_today_and_lessons",
+      "caption": "If all your income comes from one employer or one client, start building a second source, even a small one.",
+      "vo": "If all your income comes from one employer or one client, start building a second source, even a small one.",
+      "start": 443.27,
+      "end": 448.497,
+      "duration": 5.227
+    },
+    {
+      "id": 89,
+      "scene": "T06_today_and_lessons",
+      "caption": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
+      "vo": "And a fair warning about hindsight: plenty of companies took the same risks and failed.",
+      "start": 449.397,
+      "end": 453.801,
+      "duration": 4.404
+    },
+    {
+      "id": 90,
+      "scene": "T06_today_and_lessons",
+      "caption": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
+      "vo": "Nike survived with luck, patient lenders, and a lot of people, from Bowerman and Davidson to its Japanese financiers.",
+      "start": 454.451,
+      "end": 460.221,
+      "duration": 5.77
+    },
+    {
+      "id": 91,
+      "scene": "T06_today_and_lessons",
+      "caption": "Not one genius. A team.",
+      "vo": "Not one genius. A team.",
+      "start": 460.871,
+      "end": 462.499,
+      "duration": 1.628
+    },
+    {
+      "id": 92,
+      "scene": "T06_today_and_lessons",
+      "caption": "So how does a company grow that fast, and still nearly go broke?",
+      "vo": "So how does a company grow that fast, and still nearly go broke?",
+      "start": 466.099,
+      "end": 469.141,
+      "duration": 3.042
+    },
+    {
+      "id": 93,
+      "scene": "T06_today_and_lessons",
+      "caption": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
+      "vo": "It pays for tomorrow's shoes before today's are paid for. Plan for that gap, and growth stops being a trap.",
+      "start": 469.791,
+      "end": 474.794,
+      "duration": 5.003
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (copied from films/L027_mcdonalds/fonts)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (copied from films/L027_mcdonalds/fonts)
+serif.ttf: Liberation Serif Regular (SIL Open Font License 1.1), from the system fonts-liberation package (copied from films/L027_mcdonalds/fonts)
+mono.ttf: Liberation Mono Regular (SIL Open Font License 1.1), from the system fonts-liberation package (/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf): the typewriter on the recreated term paper
