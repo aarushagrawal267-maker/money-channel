@@ -1,0 +1,844 @@
+{
+ "title": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+ "takes": [
+  {
+   "take": "T01_why_debt_costs",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$25,000 of debt, in four accounts.",
+     "spoken": "Twenty-five thousand dollars of debt, in four accounts.",
+     "hero": "FRAME 0 (panel 1A): $25,000 (huge) / OWED ON FOUR DEBTS / ONE HOUSEHOLD · OUR EXAMPLE over four glass tanks of debt ink on one scale (Card A 9 marks, Card B 1.5, the loan 4.5, the car 10; the taps dripping); right DEBT-FREE IN: two empty glass pipes on one time scale, 30 MONTHS (vermilion) and 21+ YEARS (debt ink); all on screen at t = 0; the tanks' names and balances light on 'four'",
+     "typed": "$25,000 · OWED ON FOUR DEBTS · ONE HOUSEHOLD · OUR EXAMPLE · CARD A $9,000 · CARD B $1,500 · LOAN $4,500 · CAR $10,000 · DEBT-FREE IN · 30 MONTHS · 21+ YEARS · ONE TICK = ONE YEAR · ONE MARK = $1,000 · RATES FIXED · NO NEW SPENDING · NOT FINANCIAL ADVICE",
+     "gap_after": 0.72
+    },
+    {
+     "id": 2,
+     "text": "Paid off in 30 months, or in more than 21 years.",
+     "spoken": "Paid off in thirty months, or in more than twenty-one years.",
+     "hero": "1A: the short pipe fills vermilion on 'thirty'; the long one fills with debt ink on 'twenty-one' (it takes longer), 259 MONTHS lights",
+     "typed": "259 MONTHS",
+     "gap_after": 0.92
+    },
+    {
+     "id": 3,
+     "text": "Same family. Same debts. The difference is the plan.",
+     "spoken": "Same family. Same debts. The difference is the plan.",
+     "hero": "1A: a dashed vermilion loop round the four tanks on 'debts'; A FIXED $1,000 A MONTH and MINIMUM PAYMENTS ONLY light on 'plan'",
+     "typed": "A FIXED $1,000 A MONTH · MINIMUM PAYMENTS ONLY",
+     "gap_after": 1.02
+    },
+    {
+     "id": 4,
+     "text": "Two famous plans race to empty them: the avalanche and the snowball.",
+     "spoken": "Two famous plans race to empty them: the avalanche and the snowball.",
+     "hero": "1B (THE RACE, paused): two rigs of four tanks on a manifold, a MONTH dial between them; AVALANCHE / HIGHEST RATE FIRST lights and its Card A lever turns vermilion on 'avalanche'; SNOWBALL / SMALLEST BALANCE FIRST and Card B's lever on 'snowball'; on 'race' both drain from the real simulated balances (the dial runs from month 0)",
+     "typed": "AN EXAMPLE HOUSEHOLD · OUR SIMULATION · BOTH PAY $1,000 A MONTH · ONE MARK = $1,000 · AVALANCHE · HIGHEST RATE FIRST · SNOWBALL · SMALLEST BALANCE FIRST · MONTH",
+     "gap_after": 0.77
+    },
+    {
+     "id": 5,
+     "text": "One saves more money. The other crosses off its first debt 16 months sooner.",
+     "spoken": "One saves more money. The other crosses off its first debt sixteen months sooner.",
+     "hero": "1B: PAYS LESS INTEREST lights under the avalanche on 'saves'; the snowball's Card B runs dry at MONTH 5 on 'first debt' (the glass rings clean, FIRST EMPTY: MONTH 5) and the dial stops; a dashed ring round the avalanche's Card A and FIRST EMPTY: MONTH 21 on 'sixteen'",
+     "typed": "PAYS LESS INTEREST · FIRST EMPTY: MONTH 5 · FIRST EMPTY: MONTH 21",
+     "gap_after": 0.82
+    },
+    {
+     "id": 6,
+     "text": "So which one wins? The math has an answer. Research on who actually finishes adds a twist.",
+     "spoken": "So which one wins? The math has an answer. Research on who actually finishes adds a twist.",
+     "hero": "1B: a vermilion ? between the rigs on 'wins'; the tags THE RACE · CHAPTER III on 'math' and WHAT RESEARCH SAYS · CHAPTER IV on 'twist'",
+     "typed": "? · THE RACE · CHAPTER III · WHAT RESEARCH SAYS · CHAPTER IV",
+     "gap_after": 1.02
+    },
+    {
+     "id": 7,
+     "text": "But first: why does debt grow so fast?",
+     "spoken": "But first: why does debt grow so fast?",
+     "hero": "1C (THE BIG PICTURE): P01, the New York Fed's cornerstone, in a brass bezel; a tall tank (ONE MARK = $1 TRILLION), $??.? TRILLION waiting",
+     "typed": "THE BIG PICTURE · PHOTO: THE FEDERAL RESERVE BANK OF NEW YORK · ONE MARK = $1 TRILLION",
+     "gap_after": 0.77
+    },
+    {
+     "id": 8,
+     "text": "Americans owed about $19.1 trillion at the end of September, the New York Fed says. Credit cards alone: $1.29 trillion.",
+     "spoken": "Americans owed about nineteen point one trillion dollars at the end of September, the New York Fed says. Credit cards alone: one point two nine trillion.",
+     "hero": "1C: $19.1 TRILLION lands on 'nineteen' (US HOUSEHOLD DEBT · Q3 2026); the cards' 1.29 marks fill vermilion at the tank's foot and CARDS: $1.29 TRILLION lands on 'Credit'",
+     "typed": "$19.1 TRILLION · US HOUSEHOLD DEBT · Q3 2026 · CARDS: $1.29 TRILLION · SOURCE: FEDERAL RESERVE BANK OF NEW YORK · HOUSEHOLD DEBT AND CREDIT · Q3 2026 · NOV 10, 2026",
+     "gap_after": 0.82
+    },
+    {
+     "id": 9,
+     "text": "In just three months, household debt rose $334 billion. Card balances rose $22 billion.",
+     "spoken": "In just three months, household debt rose three hundred thirty-four billion dollars. Card balances rose twenty-two billion.",
+     "hero": "1C: the plates +$334 BILLION IN THREE MONTHS (+1.8%) on 'three hundred' and +$22 BILLION ON CARDS, SAME QUARTER on 'twenty-two'",
+     "typed": "+$334 BILLION · +1.8% · +$22 BILLION ON CARDS, SAME QUARTER",
+     "gap_after": 0.87
+    },
+    {
+     "id": 10,
+     "text": "Card debt is also expensive. The Fed says card accounts that paid interest averaged 22.36% in the third quarter.",
+     "spoken": "Card debt is also expensive. The Fed says card accounts that paid interest averaged twenty-two point three six percent in the third quarter.",
+     "hero": "1D (THE CARD RATE · CARD ACCOUNTS PAYING INTEREST): P02, a fan of credit cards, in a bezel; a chart recorder's pen draws the G.19 card rate 2021 -> Q3 2026 from 'expensive'; 22.36% lands on 'twenty-two'",
+     "typed": "THE CARD RATE · PHOTO: A FAN OF CREDIT CARDS · 2021 … Q3 2026 · 22.36% · SOURCE: FEDERAL RESERVE G.19 · COMMERCIAL BANKS · NOV 6, 2026 · 2026: THIRD QUARTER, PRELIMINARY",
+     "gap_after": 0.82
+    },
+    {
+     "id": 11,
+     "text": "In 2021, it was 16.45%.",
+     "spoken": "In twenty twenty-one, it was sixteen point four five.",
+     "hero": "1D: 16.45% (2021) lands with a vermilion ring on the first point on 'sixteen'",
+     "typed": "16.45%",
+     "gap_after": 0.92
+    },
+    {
+     "id": 12,
+     "text": "At that rate, a balance grows by about 1.86% every month.",
+     "spoken": "At that rate, a balance grows by about one point eight six percent every month.",
+     "hero": "1E (ONE CARD, AT THE AVERAGE RATE): a big brass tap over a $5,000 tank (five marks); 22.36% ÷ 12 and ≈ 1.86% A MONTH land on 'one point'",
+     "typed": "22.36% ÷ 12 · ≈ 1.86% A MONTH · THE YEAR'S RATE, SPREAD OVER 12 MONTHS · $5,000 ON A CARD",
+     "gap_after": 0.77
+    },
+    {
+     "id": 13,
+     "text": "On $5,000, that's about $93 of interest in the first month alone.",
+     "spoken": "On five thousand dollars, that's about ninety-three dollars of interest in the first month alone.",
+     "hero": "1E: one drop falls on 'ninety' and lands as a thin vermilion band on top of the ink; ≈ $93 lands (INTEREST IN MONTH ONE, ON $5,000)",
+     "typed": "≈ $93 · INTEREST IN MONTH ONE, ON $5,000",
+     "gap_after": 0.92
+    },
+    {
+     "id": 14,
+     "text": "Think of every debt as a tank, with interest dripping in, month after month.",
+     "spoken": "Think of every debt as a tank, with interest dripping in, month after month.",
+     "hero": "1E: the plate EVERY MONTH, THE TAP DRIPS AGAIN lights on 'tank'; the tap drips on from 'dripping'",
+     "typed": "EVERY MONTH, THE TAP DRIPS AGAIN · AT THE G.19 AVERAGE CARD RATE · Q3 2026, PRELIMINARY · ROUNDED",
+     "gap_after": 0.87
+    },
+    {
+     "id": 15,
+     "text": "Many households juggle several debts, at very different rates.",
+     "spoken": "Many households juggle several debts, at very different rates.",
+     "hero": "1F (SEVERAL DEBTS): the example's four tanks, their taps dripping at four speeds from 'different'; the rate plates 24% / 18% / 12% / 7.5% light on 'several' / 'different'; FOUR RATES, FOUR SPEEDS OF DRIP; a blank clipboard waits",
+     "typed": "24% · 18% · 12% · 7.5% · FOUR RATES, FOUR SPEEDS OF DRIP",
+     "gap_after": 0.77
+    },
+    {
+     "id": 16,
+     "text": "So where do you even start? With a list.",
+     "spoken": "So where do you even start? With a list.",
+     "hero": "1F: a vermilion ? on 'start'; the clipboard's DEBT LIST form prints on at 'list' (a RECREATION: DEBT · BALANCE · RATE · MINIMUM, empty rows), the three columns light in turn; the vermilion arrow points out right along the main pipe, into the turn (U1)",
+     "typed": "? · DEBT LIST · DEBT · BALANCE · RATE · MINIMUM · RECREATION: AN EXAMPLE FORM",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_list",
+   "lines": [
+    {
+     "id": 17,
+     "text": "Step one is boring, and it's the easiest one to skip.",
+     "spoken": "Step one is boring, and it's the easiest one to skip.",
+     "hero": "2A: a planner photo (P03); STEP 1",
+     "typed": "STEP 1",
+     "gap_after": 0.77
+    },
+    {
+     "id": 18,
+     "text": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+     "spoken": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+     "hero": "2A: the list's three columns light",
+     "typed": "BALANCE · RATE · MINIMUM",
+     "gap_after": 0.87
+    },
+    {
+     "id": 19,
+     "text": "Here's an example household. The numbers are made up, but realistic.",
+     "spoken": "Here's an example household. The numbers are made up, but realistic.",
+     "hero": "2B: four empty tanks; AN EXAMPLE · ILLUSTRATION",
+     "typed": "EXAMPLE · OUR SIMULATION",
+     "gap_after": 0.77
+    },
+    {
+     "id": 20,
+     "text": "A big card: $9,000 at 24%, a bit above the national average.",
+     "spoken": "A big card: nine thousand dollars at twenty-four percent, a bit above the national average.",
+     "hero": "2B: Card A fills to 9 marks; 24% vs the 22.36% average",
+     "typed": "CARD A · $9,000 · 24%",
+     "gap_after": 0.82
+    },
+    {
+     "id": 21,
+     "text": "A smaller card: $1,500 at 18%.",
+     "spoken": "A smaller card: fifteen hundred dollars at eighteen percent.",
+     "hero": "2B: Card B 1.5 marks",
+     "typed": "CARD B · $1,500 · 18%",
+     "gap_after": 0.77
+    },
+    {
+     "id": 22,
+     "text": "A personal loan at 12%, and a car loan at 7.5%, both close to average bank rates.",
+     "spoken": "A personal loan at twelve percent, and a car loan at seven and a half, both close to average bank rates.",
+     "hero": "2C: the two loans fill; the Fed's averages 11.9% / 7.54%",
+     "typed": "PERSONAL LOAN · CAR LOAN",
+     "gap_after": 0.87
+    },
+    {
+     "id": 23,
+     "text": "On the cards, the minimum is a common formula: the month's interest plus 1% of the balance, at least $35.",
+     "spoken": "On the cards, the minimum is a common formula: the month's interest plus one percent of the balance, at least thirty-five dollars.",
+     "hero": "2D: the formula on Card A's valve: $180 + $90 = $270",
+     "typed": "INTEREST + 1% · MIN. $35",
+     "gap_after": 0.87
+    },
+    {
+     "id": 24,
+     "text": "The loans have fixed payments: $160 and $260 a month.",
+     "spoken": "The loans have fixed payments: one hundred sixty and two hundred sixty dollars a month.",
+     "hero": "2D: two fixed valves",
+     "typed": "$160 · $260",
+     "gap_after": 0.77
+    },
+    {
+     "id": 25,
+     "text": "In total, they owe $25,000, and the minimums add up to about $728 a month.",
+     "spoken": "In total, they owe twenty-five thousand dollars, and the minimums add up to about seven hundred twenty-eight dollars a month.",
+     "hero": "2E: the whole rig; the pump reads ≈ $728",
+     "typed": "$25,000 · ≈ $728 A MONTH",
+     "gap_after": 0.92
+    },
+    {
+     "id": 26,
+     "text": "Now the key decision. They pick one fixed number: $1,000 a month for debt, every month, even as minimums fall.",
+     "spoken": "Now the key decision. They pick one fixed number: one thousand dollars a month for debt, every month, even as minimums fall.",
+     "hero": "2E: the pump's dial locked at $1,000",
+     "typed": "$1,000 / MONTH, FIXED",
+     "gap_after": 0.82
+    },
+    {
+     "id": 27,
+     "text": "That leaves about $272 extra in month one.",
+     "spoken": "That leaves about two hundred seventy-two dollars extra in month one.",
+     "hero": "2F: $1,000 - $727.50 = ≈ $272 EXTRA (vermilion flow)",
+     "typed": "≈ $272 EXTRA",
+     "gap_after": 0.92
+    },
+    {
+     "id": 28,
+     "text": "The real question is where that extra money goes. And that's exactly where the two methods split.",
+     "spoken": "The real question is where that extra money goes. And that's exactly where the two methods split.",
+     "hero": "2F: the extra flow reaches a T: AVALANCHE / SNOWBALL; arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_the_race",
+   "lines": [
+    {
+     "id": 29,
+     "text": "The avalanche sends the extra to the highest interest rate first.",
+     "spoken": "The avalanche sends the extra to the highest interest rate first.",
+     "hero": "3A: AVALANCHE rig: the vermilion valve on Card A (24%)",
+     "typed": "AVALANCHE: HIGHEST RATE",
+     "gap_after": 0.77
+    },
+    {
+     "id": 30,
+     "text": "The snowball sends it to the smallest balance first, whatever its rate.",
+     "spoken": "The snowball sends it to the smallest balance first, whatever its rate.",
+     "hero": "3A: SNOWBALL rig: the vermilion valve on Card B ($1,500)",
+     "typed": "SNOWBALL: SMALLEST BALANCE",
+     "gap_after": 0.87
+    },
+    {
+     "id": 31,
+     "text": "Both pay every minimum, every month.",
+     "spoken": "Both pay every minimum, every month.",
+     "hero": "3B: every valve open a little",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 32,
+     "text": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+     "spoken": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+     "hero": "3B: a dry tank's flow re-routed into the next",
+     "typed": "",
+     "gap_after": 0.92
+    },
+    {
+     "id": 33,
+     "text": "Avalanche first. All the extra goes to Card A, at 24%.",
+     "spoken": "Avalanche first. All the extra goes to Card A, at twenty-four percent.",
+     "hero": "3C: the avalanche rig runs month by month (real balances)",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 34,
+     "text": "It's the biggest debt, so it takes a while: gone in month 21.",
+     "spoken": "It's the biggest debt, so it takes a while: gone in month twenty-one.",
+     "hero": "3C: Card A runs dry at MONTH 21",
+     "typed": "MONTH 21",
+     "gap_after": 0.92
+    },
+    {
+     "id": 35,
+     "text": "Then Card B in month 23, the personal loan in 25, and the car in month 30.",
+     "spoken": "Then Card B in month twenty-three, the personal loan in twenty-five, and the car in month thirty.",
+     "hero": "3C: 23 · 25 · 30",
+     "typed": "23 · 25 · 30",
+     "gap_after": 0.92
+    },
+    {
+     "id": 36,
+     "text": "Notice something. For 20 months, not a single debt gets crossed off.",
+     "spoken": "Notice something. For twenty months, not a single debt gets crossed off.",
+     "hero": "3D: twenty months with nothing crossed off",
+     "typed": "20 MONTHS",
+     "gap_after": 0.92
+    },
+    {
+     "id": 37,
+     "text": "That's a long time to keep going on willpower.",
+     "spoken": "That's a long time to keep going on willpower.",
+     "hero": "3D",
+     "typed": "",
+     "gap_after": 1.02
+    },
+    {
+     "id": 38,
+     "text": "Now the snowball. Card B is gone in month 5.",
+     "spoken": "Now the snowball. Card B is gone in month five.",
+     "hero": "3E: the snowball rig runs; Card B dry at MONTH 5",
+     "typed": "MONTH 5",
+     "gap_after": 0.77
+    },
+    {
+     "id": 39,
+     "text": "The personal loan in month 14. Card A in month 26, and the car in month 31.",
+     "spoken": "The personal loan in month fourteen. Card A in month twenty-six, and the car in month thirty-one.",
+     "hero": "3E: 14 · 26 · 31",
+     "typed": "14 · 26 · 31",
+     "gap_after": 0.92
+    },
+    {
+     "id": 40,
+     "text": "Now the cost. While the big card waits at 24%, the snowball's extra interest keeps growing. Then it stops.",
+     "spoken": "Now the cost. While the big card waits at twenty-four percent, the snowball's extra interest keeps growing. Then it stops.",
+     "hero": "3F: the chart recorder draws the gap, month by month, to ≈ $587",
+     "typed": "",
+     "gap_after": 0.92
+    },
+    {
+     "id": 41,
+     "text": "Final score. Avalanche: debt-free in 30 months, about $4,470 of interest.",
+     "spoken": "Final score. Avalanche: debt-free in thirty months, about four thousand four hundred seventy dollars of interest.",
+     "hero": "3F: two interest cylinders on one scale: $4,470",
+     "typed": "30 MONTHS · ≈ $4,470",
+     "gap_after": 0.87
+    },
+    {
+     "id": 42,
+     "text": "Snowball: 31 months, about $5,055.",
+     "spoken": "Snowball: thirty-one months, about five thousand fifty-five.",
+     "hero": "3F: $5,055",
+     "typed": "31 MONTHS · ≈ $5,055",
+     "gap_after": 0.77
+    },
+    {
+     "id": 43,
+     "text": "So the avalanche saves about $587, and a month.",
+     "spoken": "So the avalanche saves about five hundred eighty-seven dollars, and a month.",
+     "hero": "3F: ≈ $587 + 1 MONTH",
+     "typed": "≈ $587",
+     "gap_after": 0.82
+    },
+    {
+     "id": 44,
+     "text": "On the math alone, the avalanche wins. The snowball paid about 13% more interest here.",
+     "spoken": "On the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here.",
+     "hero": "3F: ≈ 13% MORE",
+     "typed": "≈ 13% MORE",
+     "gap_after": 0.92
+    },
+    {
+     "id": 45,
+     "text": "But the snowball got its first win 16 months sooner.",
+     "spoken": "But the snowball got its first win sixteen months sooner.",
+     "hero": "3F: month 5 vs month 21: 16 MONTHS",
+     "typed": "MONTH 5 · MONTH 21",
+     "gap_after": 1.02
+    },
+    {
+     "id": 46,
+     "text": "Does that matter? Researchers have actually tested it.",
+     "spoken": "Does that matter? Researchers have actually tested it.",
+     "hero": "3F: a ?; arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_what_research_says",
+   "lines": [
+    {
+     "id": 47,
+     "text": "In 2012, Kellogg researchers David Gal and Blakeley McShane studied about 6,000 people in a debt settlement program.",
+     "spoken": "In twenty twelve, Kellogg researchers David Gal and Blakeley McShane studied about six thousand people in a debt settlement program.",
+     "hero": "4A: GAL & MCSHANE · 2012 · ≈ 6,000 PEOPLE",
+     "typed": "≈ 6,000 PEOPLE",
+     "gap_after": 0.82
+    },
+    {
+     "id": 48,
+     "text": "Closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+     "spoken": "Closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+     "hero": "4A: the paper's own words, highlighted",
+     "typed": "",
+     "gap_after": 0.92
+    },
+    {
+     "id": 49,
+     "text": "In 2016, Kettle, Trudel and colleagues found something similar.",
+     "spoken": "In twenty sixteen, Kettle, Trudel and colleagues found something similar.",
+     "hero": "4B: KETTLE, TRUDEL, BLANCHARD & HÄUBL · 2016",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 50,
+     "text": "Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt.",
+     "spoken": "Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt.",
+     "hero": "4B: one valve wide open vs four half-open",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 51,
+     "text": "The boost was biggest when the money went to the smallest balances.",
+     "spoken": "The boost was biggest when the money went to the smallest balances.",
+     "hero": "4B: the smallest tank",
+     "typed": "",
+     "gap_after": 0.87
+    },
+    {
+     "id": 52,
+     "text": "Two honest caveats. These studies link small wins with sticking with it.",
+     "spoken": "Two honest caveats. These studies link small wins with sticking with it.",
+     "hero": "4C: LINKED, NOT PROOF",
+     "typed": "LINKED",
+     "gap_after": 0.92
+    },
+    {
+     "id": 53,
+     "text": "They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+     "spoken": "They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+     "hero": "4C: ≈ $587 still saved",
+     "typed": "≈ $587",
+     "gap_after": 0.87
+    },
+    {
+     "id": 54,
+     "text": "So here's a fair rule. If you'll stick with it no matter what, use the avalanche.",
+     "spoken": "So here's a fair rule. If you'll stick with it no matter what, use the avalanche.",
+     "hero": "4D: a two-way valve: AVALANCHE",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 55,
+     "text": "If you need early wins to keep going, the snowball's extra cost may be worth it.",
+     "spoken": "If you need early wins to keep going, the snowball's extra cost may be worth it.",
+     "hero": "4D: SNOWBALL",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 56,
+     "text": "The best method is the one you finish.",
+     "spoken": "The best method is the one you finish.",
+     "hero": "4E: the line, set big",
+     "typed": "",
+     "gap_after": 1.12
+    },
+    {
+     "id": 57,
+     "text": "But what if you could shrink the interest rate itself?",
+     "spoken": "But what if you could shrink the interest rate itself?",
+     "hero": "4F: the tap, turned down? a ?",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 58,
+     "text": "That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+     "spoken": "That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+     "hero": "4F: two valves labelled TRANSFER / CONSOLIDATION; arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_lower_the_rate",
+   "lines": [
+    {
+     "id": 59,
+     "text": "A balance transfer moves card debt to a new card, at a low or zero percent rate for a set time.",
+     "spoken": "A balance transfer moves card debt to a new card, at a low or zero percent rate for a set time.",
+     "hero": "5A: a card-terminal photo; a generic card",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 60,
+     "text": "It's rarely free. Experian says transfer fees are typically 3% to 5% of the amount.",
+     "spoken": "It's rarely free. Experian says transfer fees are typically three to five percent of the amount.",
+     "hero": "5A: 3%-5% (EXPERIAN, SEP 28, 2026)",
+     "typed": "3%–5%",
+     "gap_after": 0.87
+    },
+    {
+     "id": 61,
+     "text": "Say Card A's $9,000 moves to an example offer: 0% for 15 months, with a 3% fee.",
+     "spoken": "Say Card A's nine thousand dollars moves to an example offer: zero percent for fifteen months, with a three percent fee.",
+     "hero": "5B: an offer letter (RECREATION / EXAMPLE)",
+     "typed": "0% · 15 MONTHS · 3% FEE",
+     "gap_after": 0.77
+    },
+    {
+     "id": 62,
+     "text": "That's $270, added to the balance.",
+     "spoken": "That's two hundred seventy dollars, added to the balance.",
+     "hero": "5B: + $270 poured into Card A's tank",
+     "typed": "+ $270",
+     "gap_after": 0.82
+    },
+    {
+     "id": 63,
+     "text": "With the same plan, interest plus the fee falls from about $4,470 to about $2,570.",
+     "spoken": "With the same plan, interest plus the fee falls from about four thousand four hundred seventy dollars to about two thousand five hundred seventy.",
+     "hero": "5C: two cylinders on one scale: $4,470 -> $2,570",
+     "typed": "≈ $4,470 · ≈ $2,570",
+     "gap_after": 0.77
+    },
+    {
+     "id": 64,
+     "text": "Debt-free two months sooner. Even so, about $1,100 is still on that card when the promo ends.",
+     "spoken": "Debt-free two months sooner. Even so, about eleven hundred dollars is still on that card when the promo ends.",
+     "hero": "5C: 28 MONTHS; ≈ $1,105 left at month 15",
+     "typed": "≈ $1,100",
+     "gap_after": 0.92
+    },
+    {
+     "id": 65,
+     "text": "Now the trap: pay only the minimum on that card during the promo.",
+     "spoken": "Now the trap: pay only the minimum on that card during the promo.",
+     "hero": "5D: the same tank, minimum only",
+     "typed": "",
+     "gap_after": 0.92
+    },
+    {
+     "id": 66,
+     "text": "Fifteen months later, almost $8,000 is still there, back at 24%.",
+     "spoken": "Fifteen months later, almost eight thousand dollars is still there, back at twenty-four percent.",
+     "hero": "5D: ≈ $7,973 left, the tap back at 24%",
+     "typed": "ALMOST $8,000",
+     "gap_after": 0.87
+    },
+    {
+     "id": 67,
+     "text": "And new purchases on that card may be charged interest right away.",
+     "spoken": "And new purchases on that card may be charged interest right away.",
+     "hero": "5D: a tap-to-pay photo (CC0); CFPB",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 68,
+     "text": "A consolidation loan rolls several debts into one fixed loan.",
+     "spoken": "A consolidation loan rolls several debts into one fixed loan.",
+     "hero": "5E: two card tanks piped into one loan tank",
+     "typed": "",
+     "gap_after": 0.92
+    },
+    {
+     "id": 69,
+     "text": "The Fed's average rate on a two-year bank personal loan was 11.9%.",
+     "spoken": "The Fed's average rate on a two-year bank personal loan was eleven point nine percent.",
+     "hero": "5E: 11.9% (G.19, Q3 2026)",
+     "typed": "11.9%",
+     "gap_after": 0.77
+    },
+    {
+     "id": 70,
+     "text": "Card accounts paying interest averaged 22.36%. Almost double.",
+     "spoken": "Card accounts paying interest averaged twenty-two point three six. Almost double.",
+     "hero": "5E: 22.36% vs 11.9% on one scale",
+     "typed": "22.36%",
+     "gap_after": 0.82
+    },
+    {
+     "id": 71,
+     "text": "The two cards, $10,500, over two years at that rate, if you qualify: about $494 a month, then done.",
+     "spoken": "The two cards, ten and a half thousand dollars, over two years at that rate, if you qualify: about four hundred ninety-four dollars a month, then done.",
+     "hero": "5F: $10,500 · 24 MONTHS · 11.9% -> ≈ $494 A MONTH (EXAMPLE)",
+     "typed": "≈ $494 A MONTH",
+     "gap_after": 0.87
+    },
+    {
+     "id": 72,
+     "text": "Compare the APR, the interest rate plus the fees, not just the rate itself.",
+     "spoken": "Compare the A-P-R, the interest rate plus the fees, not just the rate itself.",
+     "hero": "5F: APR = RATE + FEES (CFPB)",
+     "typed": "APR",
+     "gap_after": 0.92
+    },
+    {
+     "id": 73,
+     "text": "The catch with both: they only work if the cards stay at zero.",
+     "spoken": "The catch with both: they only work if the cards stay at zero.",
+     "hero": "5F: the two card tanks, dry",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 74,
+     "text": "Run them up again, and you owe the loan and the cards.",
+     "spoken": "Run them up again, and you owe the loan and the cards.",
+     "hero": "5F: an online-shopping photo; the card tanks refill",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 75,
+     "text": "The FTC also warns that a loan backed by your home puts the home at risk.",
+     "spoken": "The F-T-C also warns that a loan backed by your home puts the home at risk.",
+     "hero": "5F: FTC",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 76,
+     "text": "Which leads to the most common debt plan of all, and the most expensive.",
+     "spoken": "Which leads to the most common debt plan of all, and the most expensive.",
+     "hero": "5F: arrow out",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_the_trap_and_the_plan",
+   "lines": [
+    {
+     "id": 77,
+     "text": "Paying only the minimums. Same household, same debts.",
+     "spoken": "Paying only the minimums. Same household, same debts.",
+     "hero": "6A: the rig, the pump set to MINIMUMS ONLY",
+     "typed": "MINIMUMS ONLY",
+     "gap_after": 0.77
+    },
+    {
+     "id": 78,
+     "text": "Instead of 30 months, it takes 259 months. That's more than 21 years.",
+     "spoken": "Instead of thirty months, it takes two hundred fifty-nine months. That's more than twenty-one years.",
+     "hero": "6A/6B: the chart recorder's paper unrolls: 30 vs 259 months on one time scale",
+     "typed": "259 MONTHS · 21+ YEARS",
+     "gap_after": 0.92
+    },
+    {
+     "id": 79,
+     "text": "Why? The minimum shrinks as the balance shrinks.",
+     "spoken": "Why? The minimum shrinks as the balance shrinks.",
+     "hero": "6C: the pump slows as the tank falls",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 80,
+     "text": "Five years in, Card A still owes about $4,900, and its minimum is down to about $148.",
+     "spoken": "Five years in, Card A still owes about four thousand nine hundred dollars, and its minimum is down to about one hundred forty-eight.",
+     "hero": "6C: YEAR 5: ≈ $4,900 · MINIMUM ≈ $148 (was $270)",
+     "typed": "≈ $4,900 · ≈ $148",
+     "gap_after": 0.87
+    },
+    {
+     "id": 81,
+     "text": "You pay less, so you pay longer.",
+     "spoken": "You pay less, so you pay longer.",
+     "hero": "6C",
+     "typed": "",
+     "gap_after": 0.92
+    },
+    {
+     "id": 82,
+     "text": "In total, about $19,600 of interest, on $25,000 borrowed. About $44,600 in all.",
+     "spoken": "In total, about nineteen thousand six hundred dollars of interest, on twenty-five thousand borrowed. About forty-four thousand six hundred in all.",
+     "hero": "6D: interest 19.6 marks beside the 25 borrowed, one scale",
+     "typed": "≈ $19,600 · ≈ $44,600",
+     "gap_after": 0.92
+    },
+    {
+     "id": 83,
+     "text": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
+     "spoken": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
+     "hero": "6E: the pump's dial locked",
+     "typed": "",
+     "gap_after": 0.87
+    },
+    {
+     "id": 84,
+     "text": "Keep paying the first month's $728, and the same plan is done in 47 months, with less than half the interest.",
+     "spoken": "Keep paying the first month's seven hundred twenty-eight dollars, and the same plan is done in forty-seven months, with less than half the interest.",
+     "hero": "6E: 47 MONTHS on the same time scale",
+     "typed": "$728 · 47 MONTHS",
+     "gap_after": 0.92
+    },
+    {
+     "id": 85,
+     "text": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
+     "spoken": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
+     "hero": "6F: a statement (RECREATION) with the warning box; REGULATION Z",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 86,
+     "text": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
+     "spoken": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
+     "hero": "6G: a meeting photo; NONPROFIT CREDIT COUNSELING",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 87,
+     "text": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
+     "spoken": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
+     "hero": "6G: NFCC.ORG",
+     "typed": "NFCC",
+     "gap_after": 0.87
+    },
+    {
+     "id": 88,
+     "text": "The FTC says a counselor reviews your finances and can set up a debt management plan.",
+     "spoken": "The F-T-C says a counselor reviews your finances and can set up a debt management plan.",
+     "hero": "6G: DEBT MANAGEMENT PLAN (FTC)",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 89,
+     "text": "It covers unsecured debts, and can take 48 months or more.",
+     "spoken": "It covers unsecured debts, and can take forty-eight months or more.",
+     "hero": "6G: 48+ MONTHS",
+     "typed": "48+ MONTHS",
+     "gap_after": 0.87
+    },
+    {
+     "id": 90,
+     "text": "Ask about fees first. Nonprofit doesn't always mean free.",
+     "spoken": "Ask about fees first. Nonprofit doesn't always mean free.",
+     "hero": "6H: RED FLAGS (FTC)",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 91,
+     "text": "And be careful with debt settlement companies. The FTC says they can't charge you before they settle a debt.",
+     "spoken": "And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt.",
+     "hero": "6H: NO FEES BEFORE A SETTLEMENT",
+     "typed": "",
+     "gap_after": 0.77
+    },
+    {
+     "id": 92,
+     "text": "You could be sued while you wait, and forgiven debt may be taxed.",
+     "spoken": "You could be sued while you wait, and forgiven debt may be taxed.",
+     "hero": "6H",
+     "typed": "",
+     "gap_after": 0.87
+    },
+    {
+     "id": 93,
+     "text": "Here's the whole plan, in four steps. One: list every debt.",
+     "spoken": "Here's the whole plan, in four steps. One: list every debt.",
+     "hero": "6I: four valves, numbered; 1 lit",
+     "typed": "1",
+     "gap_after": 0.82
+    },
+    {
+     "id": 94,
+     "text": "Two: pick one fixed monthly number, and never let it shrink.",
+     "spoken": "Two: pick one fixed monthly number, and never let it shrink.",
+     "hero": "6I: 2",
+     "typed": "2",
+     "gap_after": 0.82
+    },
+    {
+     "id": 95,
+     "text": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
+     "spoken": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
+     "hero": "6I: 3",
+     "typed": "3",
+     "gap_after": 0.82
+    },
+    {
+     "id": 96,
+     "text": "Four: when a debt is gone, roll its payment into the next.",
+     "spoken": "Four: when a debt is gone, roll its payment into the next.",
+     "hero": "6I: 4",
+     "typed": "4",
+     "gap_after": 3.6
+    },
+    {
+     "id": 97,
+     "text": "Same $25,000. Avalanche or snowball: about 30 months. Minimums only: more than 21 years.",
+     "spoken": "Same twenty-five thousand dollars. Avalanche or snowball: about thirty months. Minimums only: more than twenty-one years.",
+     "hero": "FINALE: the lift-off to the whole board (the right 40 % stays empty for the end screen)",
+     "typed": "",
+     "gap_after": 0.82
+    },
+    {
+     "id": 98,
+     "text": "The method matters less than the plan. And the plan only works if you start.",
+     "spoken": "The method matters less than the plan. And the plan only works if you start.",
+     "hero": "FINALE: the main pipe lit end to end; the closing line",
+     "typed": "",
+     "gap_after": 1.12
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L017_debt_payoff, 'How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math' (owner order 15 Dec 2026: no new research; owner order for this film: OLD RESEARCH ONLY). Every number, date, quote and source comes from pipeline/specs/L017_debt_payoff.py and .json (sources checked there on 2026-12-02); nothing was added. Its constants, the example household, card_min, simulate, the derived values and every assert (lines 38-193) are copied verbatim into films/L029_debt_payoff/facts.py (the MODEL BLOCK), with its docstring, LOOPS, SOURCES and DESCRIPTION; every on-screen and spoken figure is computed and asserted there (python3 facts.py).",
+  "OLD SPEC (verbatim): Long-form L017 (smart financing, USD): How to pay off debt fast, avalanche vs snowball with real math. Sources (checked 2026-12-02):",
+  "OLD SPEC (verbatim): [NYF] New York Fed, Household Debt and Credit Report Q3 2026, press release \"Household Debt Increased Moderately; Delinquency Transition Rates Remain Flat\" (Nov 10, 2026): total household debt +$334B (1.8%) to $19.1 trillion; credit card balances +$22B to $1.29 trillion; 5.0% of debt in some stage of delinquency.",
+  "OLD SPEC (verbatim): [G19] Federal Reserve G.19 Consumer Credit, Nov 6, 2026 release, Terms of Credit (commercial banks, %): credit card plans, accounts assessed interest: 2021 16.45, 2022 17.91, 2023 22.15, 2024 22.89, 2025 22.32, 2026 Q3 (preliminary) 22.36. 24-month personal loan: 2026 Q3 (p) 11.90. 60-month new car loan: 2026 Q3 (p) 7.54.",
+  "OLD SPEC (verbatim): [GM] Gal & McShane, \"Can Small Victories Help Win the War? Evidence from Consumer Debt Management\", Journal of Marketing Research 49(4), Aug 2012 (Kellogg School of Management summary, Aug 7, 2012): ~6,000 consumers in a debt settlement program; \"closing debt accounts, independent of the dollar balances of the closed accounts, predicted successful debt elimination.\"",
+  "OLD SPEC (verbatim): [KT] Kettle, Trudel, Blanchard & Haeubl, \"Repayment Concentration and Consumer Motivation to Get Out of Debt\", Journal of Consumer Research 43(3), 2016: concentrating repayments on one account (vs spreading them) increases motivation to get out of debt, most when it goes to the smallest balances. Described by Remi Trudel in Harvard Business Review, \"Research: The Best Strategy for Paying Off Credit Card Debt\" (Dec 27, 2016). Both are correlational field data + lab experiments: we say \"linked to\", not \"proves\".",
+  "OLD SPEC (verbatim): [EXP] Experian, \"What Is a Balance Transfer Fee?\" (Sep 28, 2026): \"typically 3% to 5% of the amount being transferred.\"",
+  "OLD SPEC (verbatim): [CFPB] CFPB blog \"You could still end up paying interest on a zero percent interest credit card offer\" (updated Jun 25, 2026): new purchases on the card \"may get dinged with regular interest charges right away\"; pay off promotional balances before the promotion ends.",
+  "OLD SPEC (verbatim): [APR] CFPB Ask CFPB #733: \"The Annual Percentage Rate (APR) is a measure of the interest rate plus the additional fees charged with the loan.\"",
+  "OLD SPEC (verbatim): [REGZ] Regulation Z, 12 CFR 1026.7(b)(12) (Credit CARD Act of 2009): card statements must show a minimum payment warning with how long paying only the minimum would take.",
+  "OLD SPEC (verbatim): [FTC] FTC Consumer Advice, \"How To Get Out of Debt\" (Dec 2025): credit counselors review your finances and can set up a debt management plan (unsecured debts only; \"can take 48 months or more\"); non-profit status doesn't guarantee services are free; debt settlement companies can't collect fees before they settle a debt; you could be sued while waiting; forgiven debt may be taxable; consolidation loans can be \"an expensive way to get money\", and with a home equity loan \"you could lose your home\".",
+  "OLD SPEC (verbatim): [NFCC] National Foundation for Credit Counseling (nfcc.org): nonprofit network of credit counseling agencies. Example household and all its numbers are ours (an illustration, said on screen). Card minimum = interest + 1% of the balance, at least $35 (a common formula; our assumption, same as Short 014). No new spending, rates fixed.",
+  "HONESTY NOTES (the old spec's, kept on screen and in the description): the example household and all its numbers are ours, an illustration (said on screen: AN EXAMPLE HOUSEHOLD · OUR SIMULATION); the card minimum is interest + 1% of the balance, at least $35 (a common formula, our assumption); rates are fixed and there is no new spending; the balance-transfer offer (0% for 15 months, 3% fee, 24% after) and the consolidation loan (24 months at the Fed's 11.9% average) are EXAMPLES, 'your terms will differ'; the research [GM] [KT] is correlational field data plus lab studies: 'linked to', never 'proves'; the New York Fed figures are Q3 2026 (release Nov 10, 2026); the G.19 2026 rates are Q3 2026, PRELIMINARY (release Nov 6, 2026).",
+  "FTC cautions, kept accurate ([FTC], Dec 2025): a debt management plan covers unsecured debts only and 'can take 48 months or more'; non-profit status doesn't guarantee free services; debt settlement companies can't collect fees before they settle a debt; you could be sued while waiting; forgiven debt may be taxable; with a home equity loan 'you could lose your home'.",
+  "Hard rules: 'For education only. Not financial advice. We don't recommend any lender, card or company.' (description, the board's legend and the end). Examples are examples. Nothing drawn is a real document: the debt list, the offer letter and the card statement with the minimum payment warning are RECREATIONS / EXAMPLES (photos.json recreations). No card network, bank or lender logo is drawn; cards are generic.",
+  "ARITHMETIC (re-run in facts.py, all asserted): minimums month 1 = Card A $9,000 x 24%/12 = $180 interest + 1% x $9,000 = $90 -> $270; Card B $1,500 x 18%/12 = $22.50 + $15 = $37.50; loans $160 + $260; total $727.50 ('about $728'); extra = $1,000 - $727.50 = $272.50 ('about $272'). simulate(AVAL): 30 months, interest $4,468.30 ('about $4,470'), paid off Card A 21, Card B 23, personal loan 25, car 30. simulate(SNOW): 31 months, $5,055.11 ('about $5,055'), Card B 5, personal loan 14, Card A 26, car 31. Savings $586.81 ('about $587') and one month; $586.81 / $4,468.30 = 13.1% ('about 13% more'); first win 21 - 5 = 16 months sooner; months 1-20 of the avalanche cross off nothing.",
+  "ARITHMETIC (minimums only, the trap): simulate(AVAL, minimum_only=True): 259 months (21.6 years, 'more than 21 years'), interest $19,629.56 ('about $19,600'), paid $44,629.56 ('about $44,600'); Card A at month 60: $4,924 ('about $4,900'), its minimum then $147.73 ('about $148', was $270). simulate(AVAL, budget=$727.50): 47 months, interest $8,472.86 = 43% of $19,629.56 ('less than half').",
+  "ARITHMETIC (rates): 22.36% / 12 = 1.863% a month ('about 1.86%'); $5,000 x 22.36% / 12 = $93.17 ('about $93'). Card rate 22.36% / personal loan 11.9% = 1.88 ('almost double').",
+  "ARITHMETIC (balance transfer, an EXAMPLE): fee 3% x $9,000 = $270 (Experian: typically 3% to 5%); simulate(AVAL, promo=(Card A, 15 months, 3%)): 28 months (2 sooner), interest $2,302.81 + fee $270 = $2,572.81 ('about $2,570'), $1,895.48 less than $4,468.30; Card A at month 15: $1,104.75 ('about $1,100'). Minimum only on the transferred card for 15 months (1%, $35 floor, 0%): $9,270 -> $7,972.74 ('almost $8,000'), back at 24%.",
+  "ARITHMETIC (consolidation, an EXAMPLE): $9,000 + $1,500 = $10,500 over 24 months at 11.9% a year: payment = 10,500 x (0.119/12) / (1 - (1 + 0.119/12)^-24) = $493.78 ('about $494'), 'if you qualify'.",
+  "DATING on screen: NEW YORK FED · Q3 2026 (end of September 2026; release Nov 10, 2026): $19.1 trillion household debt, +$334 billion (1.8%) in the quarter, card balances $1.29 trillion, +$22 billion; FEDERAL RESERVE G.19 (Nov 6, 2026), commercial banks: card accounts assessed interest 2021 16.45% ... 2026 Q3 (preliminary) 22.36%; 24-month personal loan 11.90% and 60-month new car loan 7.54% (Q3 2026, preliminary); GAL & MCSHANE, Journal of Marketing Research 49(4), Aug 2012 (Kellogg summary Aug 7, 2012); KETTLE, TRUDEL, BLANCHARD & HÄUBL, Journal of Consumer Research 43(3), 2016 (HBR, Dec 27, 2016); EXPERIAN Sep 28, 2026; CFPB (updated Jun 25, 2026; Ask CFPB #733); REGULATION Z 12 CFR 1026.7(b)(12); FTC 'How To Get Out of Debt' (Dec 2025); NFCC (nfcc.org).",
+  "WHAT CHANGED from the old video (story only; no fact added): the old 7 chapters became 6 (Why debt costs so much + the hook · One household, four debts · The race · What research says · Lower the rate? · The minimum trap, and your plan): 'Getting help' merged into the last chapter. Cut: the 'Chapter n.' lines, every 'we / our', the subscribe line, the old promise line, the 5.0% delinquency figure (not spoken). Re-worded: the hook adds 'in four accounts' (the example's four debts) and the tease 'The math has an answer. Research on who actually finishes adds a twist.'; 'Which brings us to' -> 'Which leads to'; the APR line ('the interest rate plus the fees', Ask CFPB #733) because Chatterbox read 'the loan's fees' as 'the loan speeds' in the pronunciation test; the finale's first line says 'Avalanche or snowball: about 30 months' (30 and 31 months, both from the model). After the first voice check (Whisper medium.en, beam 5) three lines were re-worded and re-voiced: line 9 'and card balances twenty-two billion' (heard 'card balance is $22 billion') -> 'Card balances rose twenty-two billion.' (the old spec's own wording); line 14 'Picture every debt...' -> 'Think of every debt as a tank...'; line 40 'While Card A waits' (heard 'Carday' / 'Cartier') -> 'While the big card waits' (Card A was introduced as 'a big card').",
+  "PRONUNCIATION (Chatterbox + Whisper small.en / medium.en, before the build): avalanche, snowball, Kellogg, Gal and McShane, Kettle, Trudel, Experian, Regulation Z, the New York Fed, credit counseling, consolidation, CFPB / C-F-P-B, APR / A-P-R, FTC / F-T-C all heard right; 'A-P-R' and 'F-T-C' are spelled with hyphens in `spoken` (the brief's order), the captions show APR / FTC (`text`). Voice check results: STATE.md."
+ ]
+}

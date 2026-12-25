@@ -1,0 +1,890 @@
+{
+  "total_duration": 488.979,
+  "lead_in": 0.4,
+  "tail_out": 5.422,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_why_debt_costs",
+      "caption": "$25,000 of debt, in four accounts.",
+      "vo": "Twenty-five thousand dollars of debt, in four accounts.",
+      "start": 0.4,
+      "end": 3.445,
+      "duration": 3.045
+    },
+    {
+      "id": 2,
+      "scene": "T01_why_debt_costs",
+      "caption": "Paid off in 30 months, or in more than 21 years.",
+      "vo": "Paid off in thirty months, or in more than twenty-one years.",
+      "start": 4.165,
+      "end": 7.293,
+      "duration": 3.128
+    },
+    {
+      "id": 3,
+      "scene": "T01_why_debt_costs",
+      "caption": "Same family. Same debts. The difference is the plan.",
+      "vo": "Same family. Same debts. The difference is the plan.",
+      "start": 8.213,
+      "end": 10.996,
+      "duration": 2.783
+    },
+    {
+      "id": 4,
+      "scene": "T01_why_debt_costs",
+      "caption": "Two famous plans race to empty them: the avalanche and the snowball.",
+      "vo": "Two famous plans race to empty them: the avalanche and the snowball.",
+      "start": 12.016,
+      "end": 15.457,
+      "duration": 3.441
+    },
+    {
+      "id": 5,
+      "scene": "T01_why_debt_costs",
+      "caption": "One saves more money. The other crosses off its first debt 16 months sooner.",
+      "vo": "One saves more money. The other crosses off its first debt sixteen months sooner.",
+      "start": 16.227,
+      "end": 20.037,
+      "duration": 3.81
+    },
+    {
+      "id": 6,
+      "scene": "T01_why_debt_costs",
+      "caption": "So which one wins? The math has an answer. Research on who actually finishes adds a twist.",
+      "vo": "So which one wins? The math has an answer. Research on who actually finishes adds a twist.",
+      "start": 20.857,
+      "end": 26.123,
+      "duration": 5.266
+    },
+    {
+      "id": 7,
+      "scene": "T01_why_debt_costs",
+      "caption": "But first: why does debt grow so fast?",
+      "vo": "But first: why does debt grow so fast?",
+      "start": 27.143,
+      "end": 29.206,
+      "duration": 2.063
+    },
+    {
+      "id": 8,
+      "scene": "T01_why_debt_costs",
+      "caption": "Americans owed about $19.1 trillion at the end of September, the New York Fed says. Credit cards alone: $1.29 trillion.",
+      "vo": "Americans owed about nineteen point one trillion dollars at the end of September, the New York Fed says. Credit cards alone: one point two nine trillion.",
+      "start": 29.976,
+      "end": 37.114,
+      "duration": 7.138
+    },
+    {
+      "id": 9,
+      "scene": "T01_why_debt_costs",
+      "caption": "In just three months, household debt rose $334 billion. Card balances rose $22 billion.",
+      "vo": "In just three months, household debt rose three hundred thirty-four billion dollars. Card balances rose twenty-two billion.",
+      "start": 37.934,
+      "end": 43.773,
+      "duration": 5.839
+    },
+    {
+      "id": 10,
+      "scene": "T01_why_debt_costs",
+      "caption": "Card debt is also expensive. The Fed says card accounts that paid interest averaged 22.36% in the third quarter.",
+      "vo": "Card debt is also expensive. The Fed says card accounts that paid interest averaged twenty-two point three six percent in the third quarter.",
+      "start": 44.643,
+      "end": 51.509,
+      "duration": 6.866
+    },
+    {
+      "id": 11,
+      "scene": "T01_why_debt_costs",
+      "caption": "In 2021, it was 16.45%.",
+      "vo": "In twenty twenty-one, it was sixteen point four five.",
+      "start": 52.329,
+      "end": 54.821,
+      "duration": 2.492
+    },
+    {
+      "id": 12,
+      "scene": "T01_why_debt_costs",
+      "caption": "At that rate, a balance grows by about 1.86% every month.",
+      "vo": "At that rate, a balance grows by about one point eight six percent every month.",
+      "start": 55.741,
+      "end": 59.5,
+      "duration": 3.759
+    },
+    {
+      "id": 13,
+      "scene": "T01_why_debt_costs",
+      "caption": "On $5,000, that's about $93 of interest in the first month alone.",
+      "vo": "On five thousand dollars, that's about ninety-three dollars of interest in the first month alone.",
+      "start": 60.27,
+      "end": 64.093,
+      "duration": 3.823
+    },
+    {
+      "id": 14,
+      "scene": "T01_why_debt_costs",
+      "caption": "Think of every debt as a tank, with interest dripping in, month after month.",
+      "vo": "Think of every debt as a tank, with interest dripping in, month after month.",
+      "start": 65.013,
+      "end": 68.838,
+      "duration": 3.825
+    },
+    {
+      "id": 15,
+      "scene": "T01_why_debt_costs",
+      "caption": "Many households juggle several debts, at very different rates.",
+      "vo": "Many households juggle several debts, at very different rates.",
+      "start": 69.708,
+      "end": 72.729,
+      "duration": 3.022
+    },
+    {
+      "id": 16,
+      "scene": "T01_why_debt_costs",
+      "caption": "So where do you even start? With a list.",
+      "vo": "So where do you even start? With a list.",
+      "start": 73.499,
+      "end": 76.188,
+      "duration": 2.688
+    },
+    {
+      "id": 17,
+      "scene": "T02_the_list",
+      "caption": "Step one is boring, and it's the easiest one to skip.",
+      "vo": "Step one is boring, and it's the easiest one to skip.",
+      "start": 78.988,
+      "end": 81.862,
+      "duration": 2.874
+    },
+    {
+      "id": 18,
+      "scene": "T02_the_list",
+      "caption": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+      "vo": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+      "start": 82.632,
+      "end": 88.115,
+      "duration": 5.483
+    },
+    {
+      "id": 19,
+      "scene": "T02_the_list",
+      "caption": "Here's an example household. The numbers are made up, but realistic.",
+      "vo": "Here's an example household. The numbers are made up, but realistic.",
+      "start": 88.985,
+      "end": 91.928,
+      "duration": 2.942
+    },
+    {
+      "id": 20,
+      "scene": "T02_the_list",
+      "caption": "A big card: $9,000 at 24%, a bit above the national average.",
+      "vo": "A big card: nine thousand dollars at twenty-four percent, a bit above the national average.",
+      "start": 92.698,
+      "end": 97.12,
+      "duration": 4.423
+    },
+    {
+      "id": 21,
+      "scene": "T02_the_list",
+      "caption": "A smaller card: $1,500 at 18%.",
+      "vo": "A smaller card: fifteen hundred dollars at eighteen percent.",
+      "start": 97.94,
+      "end": 100.619,
+      "duration": 2.679
+    },
+    {
+      "id": 22,
+      "scene": "T02_the_list",
+      "caption": "A personal loan at 12%, and a car loan at 7.5%, both close to average bank rates.",
+      "vo": "A personal loan at twelve percent, and a car loan at seven and a half, both close to average bank rates.",
+      "start": 101.389,
+      "end": 106.91,
+      "duration": 5.521
+    },
+    {
+      "id": 23,
+      "scene": "T02_the_list",
+      "caption": "On the cards, the minimum is a common formula: the month's interest plus 1% of the balance, at least $35.",
+      "vo": "On the cards, the minimum is a common formula: the month's interest plus one percent of the balance, at least thirty-five dollars.",
+      "start": 107.78,
+      "end": 114.145,
+      "duration": 6.364
+    },
+    {
+      "id": 24,
+      "scene": "T02_the_list",
+      "caption": "The loans have fixed payments: $160 and $260 a month.",
+      "vo": "The loans have fixed payments: one hundred sixty and two hundred sixty dollars a month.",
+      "start": 115.015,
+      "end": 118.548,
+      "duration": 3.533
+    },
+    {
+      "id": 25,
+      "scene": "T02_the_list",
+      "caption": "In total, they owe $25,000, and the minimums add up to about $728 a month.",
+      "vo": "In total, they owe twenty-five thousand dollars, and the minimums add up to about seven hundred twenty-eight dollars a month.",
+      "start": 119.318,
+      "end": 124.784,
+      "duration": 5.466
+    },
+    {
+      "id": 26,
+      "scene": "T02_the_list",
+      "caption": "Now the key decision. They pick one fixed number: $1,000 a month for debt, every month, even as minimums fall.",
+      "vo": "Now the key decision. They pick one fixed number: one thousand dollars a month for debt, every month, even as minimums fall.",
+      "start": 125.704,
+      "end": 132.242,
+      "duration": 6.538
+    },
+    {
+      "id": 27,
+      "scene": "T02_the_list",
+      "caption": "That leaves about $272 extra in month one.",
+      "vo": "That leaves about two hundred seventy-two dollars extra in month one.",
+      "start": 133.062,
+      "end": 136.467,
+      "duration": 3.405
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_list",
+      "caption": "The real question is where that extra money goes. And that's exactly where the two methods split.",
+      "vo": "The real question is where that extra money goes. And that's exactly where the two methods split.",
+      "start": 137.387,
+      "end": 141.263,
+      "duration": 3.877
+    },
+    {
+      "id": 29,
+      "scene": "T03_the_race",
+      "caption": "The avalanche sends the extra to the highest interest rate first.",
+      "vo": "The avalanche sends the extra to the highest interest rate first.",
+      "start": 144.063,
+      "end": 146.596,
+      "duration": 2.532
+    },
+    {
+      "id": 30,
+      "scene": "T03_the_race",
+      "caption": "The snowball sends it to the smallest balance first, whatever its rate.",
+      "vo": "The snowball sends it to the smallest balance first, whatever its rate.",
+      "start": 147.366,
+      "end": 150.488,
+      "duration": 3.122
+    },
+    {
+      "id": 31,
+      "scene": "T03_the_race",
+      "caption": "Both pay every minimum, every month.",
+      "vo": "Both pay every minimum, every month.",
+      "start": 151.358,
+      "end": 153.516,
+      "duration": 2.158
+    },
+    {
+      "id": 32,
+      "scene": "T03_the_race",
+      "caption": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+      "vo": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+      "start": 154.286,
+      "end": 159.286,
+      "duration": 5.001
+    },
+    {
+      "id": 33,
+      "scene": "T03_the_race",
+      "caption": "Avalanche first. All the extra goes to Card A, at 24%.",
+      "vo": "Avalanche first. All the extra goes to Card A, at twenty-four percent.",
+      "start": 160.206,
+      "end": 163.919,
+      "duration": 3.713
+    },
+    {
+      "id": 34,
+      "scene": "T03_the_race",
+      "caption": "It's the biggest debt, so it takes a while: gone in month 21.",
+      "vo": "It's the biggest debt, so it takes a while: gone in month twenty-one.",
+      "start": 164.689,
+      "end": 167.927,
+      "duration": 3.238
+    },
+    {
+      "id": 35,
+      "scene": "T03_the_race",
+      "caption": "Then Card B in month 23, the personal loan in 25, and the car in month 30.",
+      "vo": "Then Card B in month twenty-three, the personal loan in twenty-five, and the car in month thirty.",
+      "start": 168.847,
+      "end": 173.806,
+      "duration": 4.959
+    },
+    {
+      "id": 36,
+      "scene": "T03_the_race",
+      "caption": "Notice something. For 20 months, not a single debt gets crossed off.",
+      "vo": "Notice something. For twenty months, not a single debt gets crossed off.",
+      "start": 174.726,
+      "end": 177.962,
+      "duration": 3.236
+    },
+    {
+      "id": 37,
+      "scene": "T03_the_race",
+      "caption": "That's a long time to keep going on willpower.",
+      "vo": "That's a long time to keep going on willpower.",
+      "start": 178.882,
+      "end": 181.005,
+      "duration": 2.123
+    },
+    {
+      "id": 38,
+      "scene": "T03_the_race",
+      "caption": "Now the snowball. Card B is gone in month 5.",
+      "vo": "Now the snowball. Card B is gone in month five.",
+      "start": 182.025,
+      "end": 184.993,
+      "duration": 2.968
+    },
+    {
+      "id": 39,
+      "scene": "T03_the_race",
+      "caption": "The personal loan in month 14. Card A in month 26, and the car in month 31.",
+      "vo": "The personal loan in month fourteen. Card A in month twenty-six, and the car in month thirty-one.",
+      "start": 185.763,
+      "end": 190.283,
+      "duration": 4.519
+    },
+    {
+      "id": 40,
+      "scene": "T03_the_race",
+      "caption": "Now the cost. While the big card waits at 24%, the snowball's extra interest keeps growing. Then it stops.",
+      "vo": "Now the cost. While the big card waits at twenty-four percent, the snowball's extra interest keeps growing. Then it stops.",
+      "start": 191.203,
+      "end": 196.867,
+      "duration": 5.664
+    },
+    {
+      "id": 41,
+      "scene": "T03_the_race",
+      "caption": "Final score. Avalanche: debt-free in 30 months, about $4,470 of interest.",
+      "vo": "Final score. Avalanche: debt-free in thirty months, about four thousand four hundred seventy dollars of interest.",
+      "start": 197.787,
+      "end": 203.127,
+      "duration": 5.341
+    },
+    {
+      "id": 42,
+      "scene": "T03_the_race",
+      "caption": "Snowball: 31 months, about $5,055.",
+      "vo": "Snowball: thirty-one months, about five thousand fifty-five.",
+      "start": 203.997,
+      "end": 207.132,
+      "duration": 3.135
+    },
+    {
+      "id": 43,
+      "scene": "T03_the_race",
+      "caption": "So the avalanche saves about $587, and a month.",
+      "vo": "So the avalanche saves about five hundred eighty-seven dollars, and a month.",
+      "start": 207.902,
+      "end": 211.774,
+      "duration": 3.872
+    },
+    {
+      "id": 44,
+      "scene": "T03_the_race",
+      "caption": "On the math alone, the avalanche wins. The snowball paid about 13% more interest here.",
+      "vo": "On the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here.",
+      "start": 212.594,
+      "end": 217.005,
+      "duration": 4.411
+    },
+    {
+      "id": 45,
+      "scene": "T03_the_race",
+      "caption": "But the snowball got its first win 16 months sooner.",
+      "vo": "But the snowball got its first win sixteen months sooner.",
+      "start": 217.925,
+      "end": 220.435,
+      "duration": 2.51
+    },
+    {
+      "id": 46,
+      "scene": "T03_the_race",
+      "caption": "Does that matter? Researchers have actually tested it.",
+      "vo": "Does that matter? Researchers have actually tested it.",
+      "start": 221.455,
+      "end": 223.905,
+      "duration": 2.449
+    },
+    {
+      "id": 47,
+      "scene": "T04_what_research_says",
+      "caption": "In 2012, Kellogg researchers David Gal and Blakeley McShane studied about 6,000 people in a debt settlement program.",
+      "vo": "In twenty twelve, Kellogg researchers David Gal and Blakeley McShane studied about six thousand people in a debt settlement program.",
+      "start": 226.705,
+      "end": 232.763,
+      "duration": 6.059
+    },
+    {
+      "id": 48,
+      "scene": "T04_what_research_says",
+      "caption": "Closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+      "vo": "Closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+      "start": 233.583,
+      "end": 237.422,
+      "duration": 3.838
+    },
+    {
+      "id": 49,
+      "scene": "T04_what_research_says",
+      "caption": "In 2016, Kettle, Trudel and colleagues found something similar.",
+      "vo": "In twenty sixteen, Kettle, Trudel and colleagues found something similar.",
+      "start": 238.342,
+      "end": 241.888,
+      "duration": 3.546
+    },
+    {
+      "id": 50,
+      "scene": "T04_what_research_says",
+      "caption": "Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt.",
+      "vo": "Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt.",
+      "start": 242.658,
+      "end": 247.055,
+      "duration": 4.398
+    },
+    {
+      "id": 51,
+      "scene": "T04_what_research_says",
+      "caption": "The boost was biggest when the money went to the smallest balances.",
+      "vo": "The boost was biggest when the money went to the smallest balances.",
+      "start": 247.875,
+      "end": 250.77,
+      "duration": 2.894
+    },
+    {
+      "id": 52,
+      "scene": "T04_what_research_says",
+      "caption": "Two honest caveats. These studies link small wins with sticking with it.",
+      "vo": "Two honest caveats. These studies link small wins with sticking with it.",
+      "start": 251.64,
+      "end": 255.742,
+      "duration": 4.102
+    },
+    {
+      "id": 53,
+      "scene": "T04_what_research_says",
+      "caption": "They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+      "vo": "They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+      "start": 256.662,
+      "end": 262.124,
+      "duration": 5.462
+    },
+    {
+      "id": 54,
+      "scene": "T04_what_research_says",
+      "caption": "So here's a fair rule. If you'll stick with it no matter what, use the avalanche.",
+      "vo": "So here's a fair rule. If you'll stick with it no matter what, use the avalanche.",
+      "start": 262.994,
+      "end": 266.847,
+      "duration": 3.853
+    },
+    {
+      "id": 55,
+      "scene": "T04_what_research_says",
+      "caption": "If you need early wins to keep going, the snowball's extra cost may be worth it.",
+      "vo": "If you need early wins to keep going, the snowball's extra cost may be worth it.",
+      "start": 267.617,
+      "end": 271.098,
+      "duration": 3.481
+    },
+    {
+      "id": 56,
+      "scene": "T04_what_research_says",
+      "caption": "The best method is the one you finish.",
+      "vo": "The best method is the one you finish.",
+      "start": 271.918,
+      "end": 273.617,
+      "duration": 1.698
+    },
+    {
+      "id": 57,
+      "scene": "T04_what_research_says",
+      "caption": "But what if you could shrink the interest rate itself?",
+      "vo": "But what if you could shrink the interest rate itself?",
+      "start": 274.737,
+      "end": 276.917,
+      "duration": 2.18
+    },
+    {
+      "id": 58,
+      "scene": "T04_what_research_says",
+      "caption": "That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+      "vo": "That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+      "start": 277.687,
+      "end": 281.9,
+      "duration": 4.213
+    },
+    {
+      "id": 59,
+      "scene": "T05_lower_the_rate",
+      "caption": "A balance transfer moves card debt to a new card, at a low or zero percent rate for a set time.",
+      "vo": "A balance transfer moves card debt to a new card, at a low or zero percent rate for a set time.",
+      "start": 284.7,
+      "end": 289.494,
+      "duration": 4.795
+    },
+    {
+      "id": 60,
+      "scene": "T05_lower_the_rate",
+      "caption": "It's rarely free. Experian says transfer fees are typically 3% to 5% of the amount.",
+      "vo": "It's rarely free. Experian says transfer fees are typically three to five percent of the amount.",
+      "start": 290.264,
+      "end": 295.045,
+      "duration": 4.781
+    },
+    {
+      "id": 61,
+      "scene": "T05_lower_the_rate",
+      "caption": "Say Card A's $9,000 moves to an example offer: 0% for 15 months, with a 3% fee.",
+      "vo": "Say Card A's nine thousand dollars moves to an example offer: zero percent for fifteen months, with a three percent fee.",
+      "start": 295.915,
+      "end": 301.456,
+      "duration": 5.541
+    },
+    {
+      "id": 62,
+      "scene": "T05_lower_the_rate",
+      "caption": "That's $270, added to the balance.",
+      "vo": "That's two hundred seventy dollars, added to the balance.",
+      "start": 302.226,
+      "end": 304.821,
+      "duration": 2.595
+    },
+    {
+      "id": 63,
+      "scene": "T05_lower_the_rate",
+      "caption": "With the same plan, interest plus the fee falls from about $4,470 to about $2,570.",
+      "vo": "With the same plan, interest plus the fee falls from about four thousand four hundred seventy dollars to about two thousand five hundred seventy.",
+      "start": 305.641,
+      "end": 311.435,
+      "duration": 5.793
+    },
+    {
+      "id": 64,
+      "scene": "T05_lower_the_rate",
+      "caption": "Debt-free two months sooner. Even so, about $1,100 is still on that card when the promo ends.",
+      "vo": "Debt-free two months sooner. Even so, about eleven hundred dollars is still on that card when the promo ends.",
+      "start": 312.205,
+      "end": 317.195,
+      "duration": 4.99
+    },
+    {
+      "id": 65,
+      "scene": "T05_lower_the_rate",
+      "caption": "Now the trap: pay only the minimum on that card during the promo.",
+      "vo": "Now the trap: pay only the minimum on that card during the promo.",
+      "start": 318.115,
+      "end": 321.02,
+      "duration": 2.905
+    },
+    {
+      "id": 66,
+      "scene": "T05_lower_the_rate",
+      "caption": "Fifteen months later, almost $8,000 is still there, back at 24%.",
+      "vo": "Fifteen months later, almost eight thousand dollars is still there, back at twenty-four percent.",
+      "start": 321.94,
+      "end": 325.922,
+      "duration": 3.982
+    },
+    {
+      "id": 67,
+      "scene": "T05_lower_the_rate",
+      "caption": "And new purchases on that card may be charged interest right away.",
+      "vo": "And new purchases on that card may be charged interest right away.",
+      "start": 326.792,
+      "end": 330.215,
+      "duration": 3.422
+    },
+    {
+      "id": 68,
+      "scene": "T05_lower_the_rate",
+      "caption": "A consolidation loan rolls several debts into one fixed loan.",
+      "vo": "A consolidation loan rolls several debts into one fixed loan.",
+      "start": 330.985,
+      "end": 334.198,
+      "duration": 3.213
+    },
+    {
+      "id": 69,
+      "scene": "T05_lower_the_rate",
+      "caption": "The Fed's average rate on a two-year bank personal loan was 11.9%.",
+      "vo": "The Fed's average rate on a two-year bank personal loan was eleven point nine percent.",
+      "start": 335.118,
+      "end": 339.118,
+      "duration": 4.0
+    },
+    {
+      "id": 70,
+      "scene": "T05_lower_the_rate",
+      "caption": "Card accounts paying interest averaged 22.36%. Almost double.",
+      "vo": "Card accounts paying interest averaged twenty-two point three six. Almost double.",
+      "start": 339.888,
+      "end": 344.234,
+      "duration": 4.346
+    },
+    {
+      "id": 71,
+      "scene": "T05_lower_the_rate",
+      "caption": "The two cards, $10,500, over two years at that rate, if you qualify: about $494 a month, then done.",
+      "vo": "The two cards, ten and a half thousand dollars, over two years at that rate, if you qualify: about four hundred ninety-four dollars a month, then done.",
+      "start": 345.054,
+      "end": 351.954,
+      "duration": 6.9
+    },
+    {
+      "id": 72,
+      "scene": "T05_lower_the_rate",
+      "caption": "Compare the APR, the interest rate plus the fees, not just the rate itself.",
+      "vo": "Compare the A-P-R, the interest rate plus the fees, not just the rate itself.",
+      "start": 352.824,
+      "end": 356.981,
+      "duration": 4.157
+    },
+    {
+      "id": 73,
+      "scene": "T05_lower_the_rate",
+      "caption": "The catch with both: they only work if the cards stay at zero.",
+      "vo": "The catch with both: they only work if the cards stay at zero.",
+      "start": 357.901,
+      "end": 360.83,
+      "duration": 2.929
+    },
+    {
+      "id": 74,
+      "scene": "T05_lower_the_rate",
+      "caption": "Run them up again, and you owe the loan and the cards.",
+      "vo": "Run them up again, and you owe the loan and the cards.",
+      "start": 361.6,
+      "end": 363.917,
+      "duration": 2.317
+    },
+    {
+      "id": 75,
+      "scene": "T05_lower_the_rate",
+      "caption": "The FTC also warns that a loan backed by your home puts the home at risk.",
+      "vo": "The F-T-C also warns that a loan backed by your home puts the home at risk.",
+      "start": 364.737,
+      "end": 368.235,
+      "duration": 3.499
+    },
+    {
+      "id": 76,
+      "scene": "T05_lower_the_rate",
+      "caption": "Which leads to the most common debt plan of all, and the most expensive.",
+      "vo": "Which leads to the most common debt plan of all, and the most expensive.",
+      "start": 369.055,
+      "end": 372.451,
+      "duration": 3.396
+    },
+    {
+      "id": 77,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Paying only the minimums. Same household, same debts.",
+      "vo": "Paying only the minimums. Same household, same debts.",
+      "start": 375.251,
+      "end": 378.116,
+      "duration": 2.865
+    },
+    {
+      "id": 78,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Instead of 30 months, it takes 259 months. That's more than 21 years.",
+      "vo": "Instead of thirty months, it takes two hundred fifty-nine months. That's more than twenty-one years.",
+      "start": 378.886,
+      "end": 383.174,
+      "duration": 4.288
+    },
+    {
+      "id": 79,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Why? The minimum shrinks as the balance shrinks.",
+      "vo": "Why? The minimum shrinks as the balance shrinks.",
+      "start": 384.094,
+      "end": 386.618,
+      "duration": 2.524
+    },
+    {
+      "id": 80,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Five years in, Card A still owes about $4,900, and its minimum is down to about $148.",
+      "vo": "Five years in, Card A still owes about four thousand nine hundred dollars, and its minimum is down to about one hundred forty-eight.",
+      "start": 387.388,
+      "end": 393.114,
+      "duration": 5.726
+    },
+    {
+      "id": 81,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "You pay less, so you pay longer.",
+      "vo": "You pay less, so you pay longer.",
+      "start": 393.984,
+      "end": 395.837,
+      "duration": 1.853
+    },
+    {
+      "id": 82,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "In total, about $19,600 of interest, on $25,000 borrowed. About $44,600 in all.",
+      "vo": "In total, about nineteen thousand six hundred dollars of interest, on twenty-five thousand borrowed. About forty-four thousand six hundred in all.",
+      "start": 396.757,
+      "end": 403.199,
+      "duration": 6.441
+    },
+    {
+      "id": 83,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
+      "vo": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
+      "start": 404.119,
+      "end": 407.536,
+      "duration": 3.417
+    },
+    {
+      "id": 84,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Keep paying the first month's $728, and the same plan is done in 47 months, with less than half the interest.",
+      "vo": "Keep paying the first month's seven hundred twenty-eight dollars, and the same plan is done in forty-seven months, with less than half the interest.",
+      "start": 408.406,
+      "end": 414.67,
+      "duration": 6.264
+    },
+    {
+      "id": 85,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
+      "vo": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
+      "start": 415.59,
+      "end": 421.308,
+      "duration": 5.718
+    },
+    {
+      "id": 86,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
+      "vo": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
+      "start": 422.128,
+      "end": 426.046,
+      "duration": 3.917
+    },
+    {
+      "id": 87,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
+      "vo": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
+      "start": 426.816,
+      "end": 430.742,
+      "duration": 3.927
+    },
+    {
+      "id": 88,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "The FTC says a counselor reviews your finances and can set up a debt management plan.",
+      "vo": "The F-T-C says a counselor reviews your finances and can set up a debt management plan.",
+      "start": 431.612,
+      "end": 435.489,
+      "duration": 3.876
+    },
+    {
+      "id": 89,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "It covers unsecured debts, and can take 48 months or more.",
+      "vo": "It covers unsecured debts, and can take forty-eight months or more.",
+      "start": 436.259,
+      "end": 439.303,
+      "duration": 3.045
+    },
+    {
+      "id": 90,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Ask about fees first. Nonprofit doesn't always mean free.",
+      "vo": "Ask about fees first. Nonprofit doesn't always mean free.",
+      "start": 440.173,
+      "end": 443.094,
+      "duration": 2.92
+    },
+    {
+      "id": 91,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "And be careful with debt settlement companies. The FTC says they can't charge you before they settle a debt.",
+      "vo": "And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt.",
+      "start": 443.914,
+      "end": 448.811,
+      "duration": 4.898
+    },
+    {
+      "id": 92,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "You could be sued while you wait, and forgiven debt may be taxed.",
+      "vo": "You could be sued while you wait, and forgiven debt may be taxed.",
+      "start": 449.581,
+      "end": 452.82,
+      "duration": 3.239
+    },
+    {
+      "id": 93,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Here's the whole plan, in four steps. One: list every debt.",
+      "vo": "Here's the whole plan, in four steps. One: list every debt.",
+      "start": 453.69,
+      "end": 456.846,
+      "duration": 3.156
+    },
+    {
+      "id": 94,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Two: pick one fixed monthly number, and never let it shrink.",
+      "vo": "Two: pick one fixed monthly number, and never let it shrink.",
+      "start": 457.666,
+      "end": 460.761,
+      "duration": 3.095
+    },
+    {
+      "id": 95,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
+      "vo": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
+      "start": 461.581,
+      "end": 465.971,
+      "duration": 4.39
+    },
+    {
+      "id": 96,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Four: when a debt is gone, roll its payment into the next.",
+      "vo": "Four: when a debt is gone, roll its payment into the next.",
+      "start": 466.791,
+      "end": 469.779,
+      "duration": 2.988
+    },
+    {
+      "id": 97,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "Same $25,000. Avalanche or snowball: about 30 months. Minimums only: more than 21 years.",
+      "vo": "Same twenty-five thousand dollars. Avalanche or snowball: about thirty months. Minimums only: more than twenty-one years.",
+      "start": 473.379,
+      "end": 479.295,
+      "duration": 5.917
+    },
+    {
+      "id": 98,
+      "scene": "T06_the_trap_and_the_plan",
+      "caption": "The method matters less than the plan. And the plan only works if you start.",
+      "vo": "The method matters less than the plan. And the plan only works if you start.",
+      "start": 480.115,
+      "end": 483.557,
+      "duration": 3.441
+    }
+  ]
+}

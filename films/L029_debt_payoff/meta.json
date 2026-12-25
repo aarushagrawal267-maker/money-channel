@@ -1,0 +1,156 @@
+{
+ "id": "L029_debt_payoff",
+ "format": "long",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 5.422,
+ "remake_of": "L017_debt_payoff",
+ "airs": "Mon 11 Jan 2027, 23:30 IST",
+ "title": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+ "description": "How to pay off debt fast: the debt avalanche vs the debt snowball, raced month by month for one example household with $25,000 of debt and a fixed $1,000 a month. The avalanche saves about $587 in interest and a month; the snowball crosses off its first debt 16 months sooner. Paying only the minimums would take more than 21 years. Plus why card debt costs so much, what research says about small wins, balance transfers, consolidation loans, the minimum payment trap, credit counseling and a simple 4-step plan.\n\nExample (ours, an illustration): Card A $9,000 at 24%, Card B $1,500 at 18%, personal loan $4,500 at 12% ($160/month), car loan $10,000 at 7.5% ($260/month). Card minimum = interest + 1% of the balance, at least $35 (a common formula; our assumption). Rates fixed, no new spending. Balance transfer example: 0% for 15 months, 3% fee, 24% after. Consolidation example: $10,500 over 24 months at 11.9%. Your terms and results will differ. The research links small wins to finishing; it does not prove the snowball works better for everyone. The debt list, offer and statement shown are recreations; the pump room is drawn for this video.\n\nSources:\n- New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/newsevents/news/research/2026/20261110\n- Federal Reserve, G.19 Consumer Credit (Nov 6, 2026; Q3 2026 rates preliminary): https://www.federalreserve.gov/releases/g19/current/default.htm\n- Gal & McShane, Journal of Marketing Research (2012); Kellogg summary (Aug 7, 2012)\n- Kettle, Trudel, Blanchard & Häubl, Journal of Consumer Research (2016); HBR summary (Dec 27, 2016)\n- Experian, What Is a Balance Transfer Fee? (Sep 28, 2026)\n- CFPB, zero percent offers (updated Jun 25, 2026); Ask CFPB #733, interest rate vs APR\n- Regulation Z, 12 CFR 1026.7(b)(12), minimum payment warning\n- FTC, How To Get Out of Debt (Dec 2025): https://consumer.ftc.gov/articles/how-get-out-debt\n- National Foundation for Credit Counseling: https://www.nfcc.org\n\nFor education only. Not financial advice. We don't recommend any lender, card or company.\n\n#debtfree #personalfinance #creditcarddebt #debtsnowball #moneytips",
+ "tags": [
+  "how to pay off debt fast",
+  "debt avalanche vs debt snowball",
+  "debt snowball",
+  "debt avalanche",
+  "pay off credit card debt",
+  "minimum payment trap",
+  "balance transfer",
+  "debt consolidation loan",
+  "credit counseling",
+  "get out of debt",
+  "personal finance",
+  "debt free"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo pagar deudas rápido: avalancha vs bola de nieve",
+   "summary": "Cómo salir de deudas rápido: comparamos mes a mes el método avalancha y el método bola de nieve para un hogar de ejemplo con 25.000 dólares de deuda y 1.000 dólares al mes. La avalancha ahorra unos 587 dólares; la bola de nieve elimina la primera deuda 16 meses antes. Pagando solo el mínimo, tardarían más de 21 años."
+  },
+  "pt": {
+   "title": "Como quitar dívidas rápido: avalanche vs bola de neve",
+   "summary": "Como sair das dívidas mais rápido: comparamos mês a mês o método avalanche e o bola de neve para uma família de exemplo com 25.000 dólares de dívida e 1.000 dólares por mês. O avalanche economiza cerca de 587 dólares; o bola de neve quita a primeira dívida 16 meses antes. Pagando só o mínimo, levariam mais de 21 anos."
+  },
+  "hi": {
+   "title": "क़र्ज़ जल्दी कैसे चुकाएँ: एवलांच बनाम स्नोबॉल, असली हिसाब",
+   "summary": "क़र्ज़ जल्दी चुकाने के दो मशहूर तरीक़े, एवलांच और स्नोबॉल, एक उदाहरण परिवार पर महीने-दर-महीने: 25,000 डॉलर का क़र्ज़ और हर महीने 1,000 डॉलर। एवलांच लगभग 587 डॉलर बचाता है; स्नोबॉल पहला क़र्ज़ 16 महीने पहले ख़त्म करता है। सिर्फ़ मिनिमम भरने पर 21 साल से ज़्यादा लगेंगे।"
+  },
+  "id": {
+   "title": "Cara Cepat Lunasi Utang: Avalanche vs Snowball",
+   "summary": "Cara cepat melunasi utang: kami bandingkan metode avalanche dan snowball bulan demi bulan untuk satu rumah tangga contoh dengan utang 25.000 dolar dan 1.000 dolar per bulan. Avalanche menghemat sekitar 587 dolar; snowball melunasi utang pertama 16 bulan lebih cepat. Jika hanya membayar minimum, butuh lebih dari 21 tahun."
+  },
+  "de": {
+   "title": "Schulden schnell abbezahlen: Lawine vs Schneeball",
+   "summary": "Schulden schneller abbezahlen: Wir vergleichen die Lawinen- und die Schneeball-Methode Monat für Monat für einen Beispielhaushalt mit 25.000 Dollar Schulden und 1.000 Dollar im Monat. Die Lawine spart rund 587 Dollar; der Schneeball tilgt die erste Schuld 16 Monate früher. Nur mit Mindestzahlungen dauert es über 21 Jahre."
+  },
+  "fr": {
+   "title": "Rembourser ses dettes vite : avalanche ou boule de neige",
+   "summary": "Rembourser ses dettes plus vite : nous comparons mois par mois la méthode avalanche et la boule de neige pour un foyer type avec 25 000 dollars de dettes et 1 000 dollars par mois. L'avalanche économise environ 587 dollars ; la boule de neige solde la première dette 16 mois plus tôt. Avec seulement le minimum, plus de 21 ans."
+  }
+ },
+ "sources": [
+  "New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+  "Federal Reserve, G.19 Consumer Credit (Nov 6, 2026; Terms of Credit, commercial banks): https://www.federalreserve.gov/releases/g19/current/default.htm",
+  "Gal & McShane, Can Small Victories Help Win the War? Evidence from Consumer Debt Management, Journal of Marketing Research (2012); Kellogg summary: https://www.kellogg.northwestern.edu/news/blog/2012/08/07/the-snowball-approach-to-debt/",
+  "Kettle, Trudel, Blanchard & Häubl, Repayment Concentration and Consumer Motivation to Get Out of Debt, Journal of Consumer Research 43(3) (2016); HBR summary (Dec 27, 2016): https://hbr.org/2016/12/research-the-best-strategy-for-paying-off-credit-card-debt",
+  "Experian, What Is a Balance Transfer Fee? (Sep 28, 2026): https://www.experian.com/blogs/ask-experian/what-is-a-balance-transfer-fee/",
+  "CFPB, You could still end up paying interest on a zero percent interest credit card offer: https://www.consumerfinance.gov/about-us/blog/you-could-still-end-up-paying-interest-on-a-zero-percent-interest-credit-card-offer/",
+  "CFPB, What is the difference between a loan interest rate and the APR?: https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/",
+  "Regulation Z, 12 CFR 1026.7(b)(12), minimum payment warning: https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+  "FTC, How To Get Out of Debt (Dec 2025): https://consumer.ftc.gov/articles/how-get-out-debt",
+  "National Foundation for Credit Counseling: https://www.nfcc.org"
+ ],
+ "disclaimer": "Example household · our simulation · education, not financial advice · we don't recommend any lender, card or company",
+ "thumbnail": {
+  "big": "21 YRS",
+  "line": "On minimum payments",
+  "tag": "AVALANCHE VS SNOWBALL",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/credit_cards_fanned.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: $25,000 over the four tanks, 30 MONTHS with its short vermilion pipe filled and 21+ YEARS with its long pipe filling; stage 4 decides the moment); this block is the old spec's text and photo (P02, the fan of cards, which the film shows in 1D)"
+ },
+ "chapters": [
+  {
+   "title": "$25,000: 30 months or 21 years?",
+   "line": 1
+  },
+  {
+   "title": "Why debt costs so much",
+   "line": 7
+  },
+  {
+   "title": "The card rate: 22.36%",
+   "line": 10
+  },
+  {
+   "title": "Step one: list your debts",
+   "line": 17
+  },
+  {
+   "title": "The example household: four debts",
+   "line": 20
+  },
+  {
+   "title": "A fixed $1,000 a month",
+   "line": 25
+  },
+  {
+   "title": "Avalanche vs snowball: the rules",
+   "line": 29
+  },
+  {
+   "title": "The avalanche, month by month",
+   "line": 33
+  },
+  {
+   "title": "The snowball, month by month",
+   "line": 38
+  },
+  {
+   "title": "Final score: $587 and a month",
+   "line": 41
+  },
+  {
+   "title": "What research says",
+   "line": 47
+  },
+  {
+   "title": "Pick the one you'll finish",
+   "line": 54
+  },
+  {
+   "title": "Balance transfers and the 0% trap",
+   "line": 59
+  },
+  {
+   "title": "Consolidation loans",
+   "line": 68
+  },
+  {
+   "title": "The minimum payment trap",
+   "line": 77
+  },
+  {
+   "title": "Credit counseling and red flags",
+   "line": 86
+  },
+  {
+   "title": "Your 4-step plan",
+   "line": 93
+  }
+ ],
+ "end_screen": {
+  "start": 472.979,
+  "end": 488.979,
+  "after_line": 96,
+  "note": "the last 16.0 s, from L(97) - 0.4: line 96's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole control wall; from the end screen's start the wall sits about 6.5-54.5 % across and nothing enters the right 40 % (the plain dark plaster); lines 97-98 are spoken over it (stage 4: chapters/finale.py)"
+ },
+ "thumb_t": 10.8
+}

@@ -1,0 +1,688 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Twenty-five thousand dollars of debt, in four accounts.",
+  " $25,000 of debt in four accounts."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "Paid off in thirty months, or in more than twenty-one years.",
+  " paid off in 30 months or in more than 21 years."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "Same family. Same debts. The difference is the plan.",
+  " Same family, same debts, the difference is the plan."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Two famous plans race to empty them: the avalanche and the snowball.",
+  " Two famous plans race to empty them, the avalanche and the snowball."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "One saves more money. The other crosses off its first debt sixteen months sooner.",
+  " One saves more money. The other crosses off its first debt 16 months sooner."
+ ],
+ [
+  6,
+  0.93,
+  true,
+  "So which one wins? The math has an answer. Research on who actually finishes adds a twist.",
+  " So, which one wins?  The map has an answer.  Research on who actually finishes adds a twist."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "But first: why does debt grow so fast?",
+  " But first, why does debt grow so fast?"
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "Americans owed about nineteen point one trillion dollars at the end of September, the New York Fed says. Credit cards alone: one point two nine trillion.",
+  " Americans owed about $19.1 trillion at the end of September, the New York Fed says.  Credit cards alone, $1.29 trillion."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "In just three months, household debt rose three hundred thirty-four billion dollars. Card balances rose twenty-two billion.",
+  " In just three months, household debt rose $334 billion.  Card balances rose $22 billion."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "Card debt is also expensive. The Fed says card accounts that paid interest averaged twenty-two point three six percent in the third quarter.",
+  " Card debt is also expensive.  The Fed says card accounts that paid interest averaged 22.36% in the third quarter."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "In twenty twenty-one, it was sixteen point four five.",
+  " In 2021, it was 16.45."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "At that rate, a balance grows by about one point eight six percent every month.",
+  " At that rate, a balance grows by about 1.86% every month."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "On five thousand dollars, that's about ninety-three dollars of interest in the first month alone.",
+  " On $5,000, that's about $93 of interest in the first month alone."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "Think of every debt as a tank, with interest dripping in, month after month.",
+  " Think of every debt as a tank, with interest dripping in month after month."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "Many households juggle several debts, at very different rates.",
+  " Many households juggle several debts at very different rates."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "So where do you even start? With a list.",
+  " So where do you even start? With a list."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "Step one is boring, and it's the easiest one to skip.",
+  " Step one is boring, and it's the easiest one to skip."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+  " Write every debt down, the balance, the interest rate, and the minimum payment, all of them  in one place."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "Here's an example household. The numbers are made up, but realistic.",
+  " Here's an example household.  The numbers are made up, but realistic."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "A big card: nine thousand dollars at twenty-four percent, a bit above the national average.",
+  " A big card, $9,000 at 24%, a bit above the national average."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "A smaller card: fifteen hundred dollars at eighteen percent.",
+  " A smaller card, $1,500 at 18%."
+ ],
+ [
+  22,
+  0.96,
+  true,
+  "A personal loan at twelve percent, and a car loan at seven and a half, both close to average bank rates.",
+  " a personal loan at 12%, and a car loan at 7.5, both close to average bank rates."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "On the cards, the minimum is a common formula: the month's interest plus one percent of the balance, at least thirty-five dollars.",
+  " On the cards, the minimum is a common formula. The month's interest plus 1% of the balance  at least $35."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "The loans have fixed payments: one hundred sixty and two hundred sixty dollars a month.",
+  " The loans have fixed payments, $160 and $260 a month."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "In total, they owe twenty-five thousand dollars, and the minimums add up to about seven hundred twenty-eight dollars a month.",
+  " In total, they owe $25,000 and the minimums add up to about $728 a month."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "Now the key decision. They pick one fixed number: one thousand dollars a month for debt, every month, even as minimums fall.",
+  " Now the key decision.  They pick one fixed number, $1,000 a month for debt, every month, even as minimums fall."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "That leaves about two hundred seventy-two dollars extra in month one.",
+  " That leaves about $272 extra in month one."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "The real question is where that extra money goes. And that's exactly where the two methods split.",
+  " The real question is where that extra money goes.  And that's exactly where the two methods split."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "The avalanche sends the extra to the highest interest rate first.",
+  " The Avalanche sends the extra to the highest interest rate first."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "The snowball sends it to the smallest balance first, whatever its rate.",
+  " The snowball sends it to the smallest balance first, whatever its rate."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "Both pay every minimum, every month.",
+  " Both pay every minimum, every month."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+  " And when a debt is gone, its whole payment rolls into the next one.  That's why both pick up speed."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "Avalanche first. All the extra goes to Card A, at twenty-four percent.",
+  " Avalanche first. All the extra goes to card A at 24%."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "It's the biggest debt, so it takes a while: gone in month twenty-one.",
+  " It's the biggest debt, so it takes a while.  Gone in month 21."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "Then Card B in month twenty-three, the personal loan in twenty-five, and the car in month thirty.",
+  " then Card B in month 23, the personal loan in 25, and the car in month 30."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Notice something. For twenty months, not a single debt gets crossed off.",
+  " Notice something. For 20 months, not a single debt gets crossed off."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "That's a long time to keep going on willpower.",
+  " That's a long time to keep going on willpower."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "Now the snowball. Card B is gone in month five.",
+  " Now the snowball. Card B is gone in month 5."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "The personal loan in month fourteen. Card A in month twenty-six, and the car in month thirty-one.",
+  " the personal loan in month 14, card A in month 26, and the car in month 31."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "Now the cost. While the big card waits at twenty-four percent, the snowball's extra interest keeps growing. Then it stops.",
+  " Now the cost. While the big card waits at 24%, the snowball's extra interest keeps  growing. Then it stops."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "Final score. Avalanche: debt-free in thirty months, about four thousand four hundred seventy dollars of interest.",
+  " Final score \u2013 avalanche, debt-free in 30 months, about $4,470 of interest."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "Snowball: thirty-one months, about five thousand fifty-five.",
+  " Snowball 31 months, about 5,055."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "So the avalanche saves about five hundred eighty-seven dollars, and a month.",
+  " So the Avalanche saves about $587 and a month."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "On the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here.",
+  " On the math alone, the avalanche wins.  The snowball paid about 13% more interest here."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "But the snowball got its first win sixteen months sooner.",
+  " But the snowball got its first win 16 months sooner."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Does that matter? Researchers have actually tested it.",
+  " Does that matter? Researchers have actually tested it."
+ ],
+ [
+  47,
+  0.86,
+  true,
+  "In twenty twelve, Kellogg researchers David Gal and Blakeley McShane studied about six thousand people in a debt settlement program.",
+  " In 2012, Kellogg researchers David Gall and Blakely McShane studied about 6,000 people  in a debt settlement program."
+ ],
+ [
+  48,
+  0.92,
+  true,
+  "Closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+  " Closing accounts, no matter how small the balance is, predicted who went on to wipe  out all their debt."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "In twenty sixteen, Kettle, Trudel and colleagues found something similar.",
+  " In 2016, Kettle, Trudel, and colleagues found something similar."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt.",
+  " Focusing payments on one account,  instead of spreading them out,  boosted people's motivation to get out of debt."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "The boost was biggest when the money went to the smallest balances.",
+  " The boost was biggest when the money went to the smallest balances."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "Two honest caveats. These studies link small wins with sticking with it.",
+  " Two honest caveats.  These studies link small wins with sticking with it."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+  " They don't prove the snowball works better for everyone.  And the math doesn't change, the avalanche still costs less."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "So here's a fair rule. If you'll stick with it no matter what, use the avalanche.",
+  " So here's a fair rule.  If you'll stick with it no matter what, use the avalanche."
+ ],
+ [
+  55,
+  0.91,
+  true,
+  "If you need early wins to keep going, the snowball's extra cost may be worth it.",
+  " If you need early wins to keep going, the Snowballs' extra cost may be worth it."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "The best method is the one you finish.",
+  " The best method is the one you finish."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "But what if you could shrink the interest rate itself?",
+  " But what if you could shrink the interest rate itself?"
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+  " That's the pitch of balance transfers and consolidation loans.  Both can help.  Both have traps."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "A balance transfer moves card debt to a new card, at a low or zero percent rate for a set time.",
+  " A balance transfer moves card debt to a new card at a low or 0% rate for a set time."
+ ],
+ [
+  60,
+  0.96,
+  true,
+  "It's rarely free. Experian says transfer fees are typically three to five percent of the amount.",
+  " It's rarely free.  Experian says transfer fees are typically 3-5% of the amount."
+ ],
+ [
+  61,
+  0.92,
+  true,
+  "Say Card A's nine thousand dollars moves to an example offer: zero percent for fifteen months, with a three percent fee.",
+  " Say Carday's $9,000 moves to an example offer 0% for 15 months with a 3% fee."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "That's two hundred seventy dollars, added to the balance.",
+  " That's $270 added to the balance."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "With the same plan, interest plus the fee falls from about four thousand four hundred seventy dollars to about two thousand five hundred seventy.",
+  " With the same plan, interest plus the fee falls from about $4470 to about $2570."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "Debt-free two months sooner. Even so, about eleven hundred dollars is still on that card when the promo ends.",
+  " debt-free two months sooner.  Even so, about $1,100 is still on that card when the promo ends."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "Now the trap: pay only the minimum on that card during the promo.",
+  " Now the trap, pay only the minimum on that card during the promo."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "Fifteen months later, almost eight thousand dollars is still there, back at twenty-four percent.",
+  " 15 months later, almost $8,000 is still there, back at 24%."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "And new purchases on that card may be charged interest right away.",
+  " and new purchases on that card may be charged interest right away."
+ ],
+ [
+  68,
+  1.0,
+  true,
+  "A consolidation loan rolls several debts into one fixed loan.",
+  " A consolidation loan rolls several debts into one fixed loan."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "The Fed's average rate on a two-year bank personal loan was eleven point nine percent.",
+  " The Fed's average rate on a two-year bank personal loan was 11.9%."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "Card accounts paying interest averaged twenty-two point three six. Almost double.",
+  " card accounts paying interest averaged 22.36.  Almost double."
+ ],
+ [
+  71,
+  0.97,
+  true,
+  "The two cards, ten and a half thousand dollars, over two years at that rate, if you qualify: about four hundred ninety-four dollars a month, then done.",
+  " The two cards, $10,500, over two years at that rate, if you qualify, about $494 a month,  then done."
+ ],
+ [
+  72,
+  0.9,
+  true,
+  "Compare the A-P-R, the interest rate plus the fees, not just the rate itself.",
+  " Compare the APR, the interest rate plus the fees,  not just the rate itself."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "The catch with both: they only work if the cards stay at zero.",
+  " The catch with both, they only work if the cards stay at zero."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "Run them up again, and you owe the loan and the cards.",
+  " Run them up again and you owe the loan and the cards."
+ ],
+ [
+  75,
+  0.88,
+  true,
+  "The F-T-C also warns that a loan backed by your home puts the home at risk.",
+  " The FTC also warns that a loan backed by your home puts the home at risk."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "Which leads to the most common debt plan of all, and the most expensive.",
+  " which leads to the most common debt plan of all  and the most expensive."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "Paying only the minimums. Same household, same debts.",
+  " paying only the minimums. Same household, same debts."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "Instead of thirty months, it takes two hundred fifty-nine months. That's more than twenty-one years.",
+  " Instead of 30 months, it takes 259 months.  That's more than 21 years."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "Why? The minimum shrinks as the balance shrinks.",
+  " Why? The minimum shrinks as the balance shrinks."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "Five years in, Card A still owes about four thousand nine hundred dollars, and its minimum is down to about one hundred forty-eight.",
+  " Five years in, Card A still owes about $4,900, and its minimum is down to about $148."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "You pay less, so you pay longer.",
+  " You pay less, so you pay longer."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "In total, about nineteen thousand six hundred dollars of interest, on twenty-five thousand borrowed. About forty-four thousand six hundred in all.",
+  " In total, about $19,600 of interest on 25,000 borrowed, about $44,600 in all."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
+  " The fix doesn't even need a bigger budget.  Just never let the payment shrink."
+ ],
+ [
+  84,
+  0.97,
+  true,
+  "Keep paying the first month's seven hundred twenty-eight dollars, and the same plan is done in forty-seven months, with less than half the interest.",
+  " Keep paying the first month $728 and the same plan is done in 47 months with less than half  the interest."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
+  " In the US, most card statements must show how long the minimum alone would take.  Look for the minimum payment warning."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
+  " If you're missing payments or the minimums don't fit, talk to a nonprofit credit counselor."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
+  " In the US, the National Foundation for Credit Counseling is one nonprofit network."
+ ],
+ [
+  88,
+  0.86,
+  true,
+  "The F-T-C says a counselor reviews your finances and can set up a debt management plan.",
+  " The FTC says a counselor reviews your finances and can set up a debt management plan."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "It covers unsecured debts, and can take forty-eight months or more.",
+  " It covers unsecured debts and can take 48 months or more."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "Ask about fees first. Nonprofit doesn't always mean free.",
+  " Ask about fees first.  Nonprofit doesn't always mean free."
+ ],
+ [
+  91,
+  0.89,
+  true,
+  "And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt.",
+  " and be careful with debt settlement companies.  The FTC says they can't charge you before they settle a debt."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "You could be sued while you wait, and forgiven debt may be taxed.",
+  " You could be sued while you wait, and forgiven debt may be taxed."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "Here's the whole plan, in four steps. One: list every debt.",
+  " Here's the whole plan, in 4 steps.  1. List every debt."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "Two: pick one fixed monthly number, and never let it shrink.",
+  " Two, pick one fixed monthly number and never let it shrink."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "Three: choose avalanche or snowball, and aim all the extra at one debt.",
+  " 3. Choose Avalanche or Snowball and aim all the extra at one debt."
+ ],
+ [
+  96,
+  0.95,
+  true,
+  "Four: when a debt is gone, roll its payment into the next.",
+  " For, when a debt is gone, roll its payment into the next."
+ ],
+ [
+  97,
+  1.0,
+  true,
+  "Same twenty-five thousand dollars. Avalanche or snowball: about thirty months. Minimums only: more than twenty-one years.",
+  " Same $25,000. Avalanche or snowball about 30 months. Minimums only more than 21 years."
+ ],
+ [
+  98,
+  1.0,
+  true,
+  "The method matters less than the plan. And the plan only works if you start.",
+  " The method matters less than the plan, and the plan only works if you start."
+ ]
+]

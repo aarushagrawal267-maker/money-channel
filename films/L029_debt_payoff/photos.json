@@ -1,0 +1,142 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The cornerstone of the Federal Reserve Bank of New York (the New York Fed publishes the household debt report)",
+   "kind": "photo",
+   "file": "P01_ny_fed_cornerstone.jpg",
+   "asset": "ny_fed_cornerstone",
+   "credit": "epicharmus",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8256808@N02/2397332061",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A fan of credit cards (a real photo: network logos appear only in real photos, never drawn)",
+   "kind": "photo",
+   "file": "P02_credit_cards_fanned.jpg",
+   "asset": "credit_cards_fanned",
+   "credit": "frankieleon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/23307937@N04/5463888252",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A planner page with bills and pay days written in (step one: the list)",
+   "kind": "photo",
+   "file": "P03_bill_due_dates_planner.jpg",
+   "asset": "bill_due_dates_planner",
+   "credit": "trenttsd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/84335369@N00/7048273247",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "A coin dropped into a piggy bank (small wins)",
+   "kind": "photo",
+   "file": "P04_piggy_bank_coin_drop.jpg",
+   "asset": "piggy_bank_coin_drop",
+   "credit": "Alan Cleaver",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11121568@N06/2638883650",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "A card payment terminal at a shop counter (balance transfers)",
+   "kind": "photo",
+   "file": "P05_card_payment_terminal.jpg",
+   "asset": "card_payment_terminal",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/26777683142",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "A card held to a payment terminal (new purchases may be charged interest right away)",
+   "kind": "photo",
+   "file": "P06_credit_card_tap_terminal_hand.jpg",
+   "asset": "credit_card_tap_terminal_hand",
+   "credit": "rawpixel.com (photographer not named)",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Online shopping on a phone (running the cards up again)",
+   "kind": "photo",
+   "file": "P07_online_shopping_phone_cart.jpg",
+   "asset": "online_shopping_phone_cart",
+   "credit": "Robbert Noordzij",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30760216@N08/22257890101",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "Letter tiles: CHECK CREDIT REPORT (check your statement)",
+   "kind": "photo",
+   "file": "P08_check_credit_report_tiles.jpg",
+   "asset": "check_credit_report_tiles",
+   "credit": "cafecredit",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/143215168@N08/27324040861",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "Two people talking over papers at a table (a counselor reviews your finances; no one identifiable)",
+   "kind": "photo",
+   "file": "P09_business_meeting_coworkers.jpg",
+   "asset": "business_meeting_coworkers",
+   "credit": "Rawpixel Ltd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/147875007@N03/43972155510",
+   "license_ok": true
+  },
+  {
+   "id": "P10",
+   "what": "A family in silhouette on a beach at sunset (not the example household; no one identifiable)",
+   "kind": "photo",
+   "file": "P10_family_beach_sunset.jpg",
+   "asset": "family_beach_sunset",
+   "credit": "Weekend Wayfarers",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/135146612@N03/21242605585",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE PUMP ROOM: the eau-de-nil enamelled control wall, its steel frame and the plaster round it, the brass plumbing between the panels (pipe runs, gate-valve wheels, pressure gauges, a water meter, sight glasses, stop-cocks, junction boxes, number plates), the cream instrument panels, the navy enamel chapter signs, the glass main pipe and its float are drawn in code for this video (not a real place, no real product)",
+   "where": "the whole film"
+  },
+  {
+   "id": "R0b",
+   "what": "The units and explainers: glass tanks of debt ink, ONE MARK = $1,000 (1C: $1 TRILLION), filled to the old research's balances and drained by the old spec's own month-by-month simulation (an example household, ours); interest taps dripping at speeds in proportion to the example's rates; drain valves (a vermilion lever = where the extra goes); glass time pipes on one time scale (30 vs 259 months); a month dial (a clock); a chart recorder tracing the Federal Reserve's G.19 card rates 2021-Q3 2026; a big brass tap over a $5,000 tank: drawn pictures of the old research's figures, not real devices",
+   "where": "chapter 1 (1A-1F) and later chapters"
+  },
+  {
+   "id": "R1",
+   "what": "A blank DEBT LIST form on a clipboard (columns DEBT · BALANCE · RATE · MINIMUM, empty rows): an example form drawn for this video, labelled RECREATION: AN EXAMPLE FORM",
+   "where": "1F (and planned 2A)"
+  }
+ ]
+}

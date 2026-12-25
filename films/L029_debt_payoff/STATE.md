@@ -1,0 +1,429 @@
+# L029_debt_payoff: build state (read this first, then LAYOUT.md)
+
+Long cinematic film, 1920x1080, **8:09.0 (488.98 s)**, 98 lines, 1,407 spoken words, 6 takes. "How to Pay Off Debt Fast:
+Avalanche vs Snowball, Real Math". Airs **Mon 11 Jan 2027, 23:30 IST**. Remake of the deleted long video `L017_debt_payoff`
+(owner order: OLD RESEARCH ONLY; no new research). Related Shorts (their looks are NOT reused; the long film goes deeper,
+one full household month by month): `122_avalanche_snowball` (goods railway at dawn, airs Thu 31 Dec), `096_minimum_payment_trap`
+(aired 22 Dec), `114_payday_loans` (time-clock wall), `102_car_loan_cost`; the long `L025_credit_cards_business` (green circuit
+board: how card companies earn) is neither repeated in look nor in content. Built in 4 stages by separate agents.
+**STATE: STAGE 1 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the
+scaffold and chapter 1 (built, probed, stripped, 720p draft with its frames). Next: **stage 2 = chapters 2 and 3**
+(`chapters/ch02.py`, `ch03.py`), stage 3 = chapters 4 and 5, stage 4 = chapter 6, the finale, continuity, sound, the full
+render, the thumbnail and the pipeline files. Nothing is uploaded, scheduled, committed or pushed.
+Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
+`audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
+
+Models for structure: `films/L028_nike/`, `films/L027_mcdonalds/`, `films/L026_rent_vs_buy/` (the same 4-stage plan, the same
+`ctx` pattern, turns and end-screen method; L026 is the closest in kind: a personal-finance how-to with an example
+household). This film must NOT look like them: it is **THE PUMP ROOM: a 1930s waterworks control wall seen face-on under
+one lamp: riveted sheets of EAU-DE-NIL enamelled steel in a dark steel frame on a dark plaster wall, generic brass plumbing
+between the work (pipe runs, gate-valve wheels, pressure gauges, a water meter, sight glasses, stop-cocks, junction boxes,
+number plates); the stations are cream enamel INSTRUMENT PANELS in brass bezels, one ROW of six per chapter (odd rows left
+-> right, even rows right -> left); the path is ONE MAIN PIPE of glass between brass couplings under every row, FILLING
+with flowing VERMILION behind the camera, a brass float leading; navy vitreous-enamel SIGNS at the row ends (the payoff
+under a brass cover plate that drops away; the next numeral repainted vermilion); ONE accent, VERMILION (the plan's
+payment, the aimed extra, the key figure)**. The money: **DEBT INK (deep indigo) in glass TANKS** = what is owed, interest
+**DRIPS** in from a brass tap above each tank (drip speed = the rate), the payment leaves through the **drain valve** (a
+**vermilion lever** = where the extra is aimed), an **EMPTY tank** = a debt paid off. The unit: **ONE MARK etched on the
+glass = $1,000** (one diameter, one ppm per panel: one scale; 1C: $1 TRILLION, said there). Time on one scale: glass
+**TimePipes** (1A: 30 vs 259 months) and a **ChartRecorder**. See LAYOUT.md.
+
+## Done (stage 1, 25 Dec 2026)
+
+- `facts.py`: a header (the remake statement, the HONESTY NOTES, the old spec's docstring verbatim: every source comment
+  [NYF] [G19] [GM] [KT] [EXP] [CFPB] [APR] [REGZ] [FTC] [NFCC] and its example / assumption note), then **lines 38-193 of
+  `pipeline/specs/L017_debt_payoff.py` copied VERBATIM between the two `====` markers: THE MODEL BLOCK** (imports, the
+  sourced constants, the example household `DEBTS`, `BUDGET`, `card_min`, **`simulate` exactly as written**, `AVAL` /
+  `SNOW`, the runs `A` / `SN` / `MO` / `FX` / `BT`, `GAP_CUM`, every derived value and assert, its summary prints, its `K` /
+  `D` formatters; checked with `diff`); then its LOOPS (a record of the old chapter endings), SOURCES and DESCRIPTION,
+  verbatim (its scene-list asserts are not applicable and are named as such). Below them the film-only stage-1 block (all
+  asserted): `USD()` / `ABOUT()` / `PCTS()` / `N()` formatters (**`PCTS`, not `PCT`: the model's `PCT = 0.01` is the card
+  minimum's 1% and `simulate` reads it; never shadow a model name**); the example as the board shows it (`NAMES`, `SHORT`,
+  `BAL0`, `RATE_S`, `BAL0_S`, `MINS1_S`, `TOTAL_S`, `MIN_TOTAL_S` ≈ $728, `EXTRA1_S` ≈ $272, `BUDGET_S`, `EXAMPLE`, `ASSUME`,
+  `MIN_RULE`); the unit (`MARK` = $1,000, `MARK_T` = $1 trillion, `UNIT`, `UNIT_T`, `MARKS0` 9 / 1.5 / 4.5 / 10); **`bal(sim,
+  k, m)` and `total(sim, m)`: the month-by-month balances for tanks and charts (a fractional m interpolates between month
+  ends: a picture; facts land at whole months)**, asserted against `total[]`; dated source labels (`SRC_NYF` ... `SRC_NFCC`,
+  `P_NOTE`, `RECREATION`, `LINKED`, `NOT_ADVICE`, `NO_RECO`, `TERMS`); every on-screen string of ch1 (`HOOK_BIG` $25,000,
+  `PLAN_MONTHS_S` 30 MONTHS, `MO_MONTHS_S` 259 MONTHS, `MO_YEARS_S` 21+ YEARS, `PLAN_LABEL`, `MO_LABEL`, `FIRST_S_S` /
+  `FIRST_A_S` MONTH 5 / MONTH 21, `GAP_FIRST_S` 16 MONTHS, `AVAL_RULE` / `SNOW_RULE`, `HH_S` $19.1 TRILLION, `CARD_S` $1.29
+  TRILLION, `HH_QOQ_S` +$334 BILLION, `CARD_QOQ_S` +$22 BILLION, `HH_PCT_S` +1.8%, `HH_MARKS` / `CARD_MARKS`, `APR_S`,
+  `APR_XLAB`, `MONTHLY_S` ≈ 1.86% A MONTH, `TAP_BAL_S` $5,000, `TAP_INT_S` ≈ $93, `DIV_S`, `TAP_SPEED`); ch2-6: the voice's
+  figures, asserted now so later stages only lay them out (`AVG_NOTE`, `PL_S` 11.9%, `CAR_S` 7.54%, `CARD_A_INT1` $180 /
+  `CARD_A_ONE1` $90, `MIN_SUM_S`, `FIX_PAY_S`, `PAID_A` [21, 23, 25, 30], `PAID_S` [26, 5, 14, 31], `A_INT_S` ≈ $4,470,
+  `SN_INT_S` ≈ $5,055, `SAVE_S` ≈ $587, `MORE_S` ≈ 13% MORE, `A_INT_MARKS` / `SN_INT_MARKS`, `GAP_CUM_END`, `GAP_FLAT_FROM`,
+  `GM_N_S` ≈ 6,000 PEOPLE, `GM_QUOTE` (the paper's own words), `BT_FEE_S` 3%–5%, `FEE_S` $270, `BT_COST_S` ≈ $2,570,
+  `BT_LEFT_S` ≈ $1,100, `LONE_S` ALMOST $8,000, `CONS_S` $10,500, `CONS_PMT_S` ≈ $494, `DOUBLE_S` ×1.88, `MO_INT_S` ≈
+  $19,600, `PAID_MO_S` ≈ $44,600, `Y5_BAL_S` ≈ $4,900, `Y5_MIN_S` ≈ $148, `FX_MONTHS_S` 47 MONTHS, `FX_SHARE` 0.43,
+  `MO_INT_MARKS`, `PAID_MO_MARKS`, `DMP_S` 48+ MONTHS); `CHAPTERS` (the J signs), `PAYOFF` (the U signs), `DISCLAIMER`,
+  `LEGEND`. `python3 films/L029_debt_payoff/facts.py` re-runs every assert (all pass; it prints the old spec's summary lines).
+- `script.json`: 98 lines in 6 takes (= the 6 chapters; lines 97-98 are the finale, inside take 6), `text` / `spoken` /
+  `hero` / `typed` / `gap_after`, and 23 `fact_notes` (the remake statement, the old spec's docstring source by source,
+  verbatim, the honesty notes, the FTC cautions, the hard rules, the arithmetic, the dating, what changed from the old
+  video, the pronunciation test). Lint: 0 warnings; `beats.md` is timed (8:09.0 (488.98 s)). Generated by
+  `scratchpad/L029/make_script.py` + `notes.json` + `gaps.py` (scratch; do NOT regenerate text: the voice is frozen); hero /
+  typed of lines 1-16 rewritten to what chapter 1 builds by `scratchpad/L029/tools/heroes_s1.py` (it asserts text / spoken
+  / gap_after unchanged); lines 17-98 carry stage 1's plan (LAYOUT.md).
+  Story (only forward after the hook): THE HOOK (line 1-6: $25,000 of debt, in four accounts; paid off in 30 months, or in
+  more than 21 years; same family, same debts, the difference is the plan; two famous plans race to empty them, the
+  avalanche and the snowball; one saves more money, the other crosses off its first debt 16 months sooner; so which one
+  wins? the math has an answer, research on who actually finishes adds a twist) · I WHY DEBT COSTS SO MUCH (7-16: why does
+  debt grow so fast? $19.1T, cards $1.29T, +$334B and +$22B in three months [NYF]; card rate 22.36% Q3 2026 vs 16.45% in
+  2021 [G19]; ≈ 1.86% a month, ≈ $93 on $5,000 in month one; every debt as a tank with interest dripping in; several debts,
+  different rates; "So where do you even start? With a list.") · II ONE HOUSEHOLD, FOUR DEBTS (17-28: step one, the list;
+  the example: Card A $9,000 at 24%, Card B $1,500 at 18%, a personal loan at 12%, a car loan at 7.5%; the minimum formula,
+  the loans' $160 / $260; $25,000 and ≈ $728 of minimums; the fixed $1,000; ≈ $272 extra; "that's exactly where the two
+  methods split") · III THE RACE (29-46: the two rules; minimums always, payments roll on; the avalanche 21 / 23 / 25 / 30;
+  20 months with nothing crossed off; the snowball 5 / 14 / 26 / 31; the cost line; final score ≈ $4,470 vs ≈ $5,055, ≈ $587
+  and a month; ≈ 13% more; first win 16 months sooner; "Researchers have actually tested it.") · IV WHAT RESEARCH SAYS
+  (47-58: Gal & McShane 2012, ≈ 6,000 people, closing accounts predicted finishing; Kettle, Trudel and colleagues 2016,
+  focusing on one account boosted motivation, most for the smallest balances; LINKED, not proof; the math still favours the
+  avalanche; the fair rule; the best method is the one you finish; "Both can help. Both have traps.") · V LOWER THE RATE?
+  (59-76: balance transfers, 3%–5% fees [EXP]; the example 0% / 15 months / 3% = $270; ≈ $4,470 -> ≈ $2,570, two months
+  sooner, ≈ $1,100 left; the trap: minimum only -> almost $8,000 back at 24%; new purchases [CFPB]; consolidation 11.9% vs
+  22.36%, ≈ $494 a month on $10,500 over two years, if you qualify; compare the APR [APR]; the catch; the FTC's home
+  warning; "the most common debt plan of all, and the most expensive") · VI THE MINIMUM TRAP, AND YOUR PLAN (77-96: 259
+  months, 21+ years; the minimum shrinks: year 5 ≈ $4,900 owed, minimum ≈ $148; ≈ $19,600 interest, ≈ $44,600 in all; keep
+  the first month's $728: 47 months, less than half the interest; the minimum payment warning [REGZ]; nonprofit credit
+  counseling, the NFCC, a debt management plan, unsecured debts, 48+ months [FTC]; fees, settlement cautions; the plan in
+  four steps) · FINALE (97-98: "Same $25,000. Avalanche or snowball: about 30 months. Minimums only: more than 21 years. The
+  method matters less than the plan. And the plan only works if you start.").
+  The SPINE: same family, same debts, the difference is the plan (1A's two pipes: 30 vs 259 months), set up in the hook,
+  raced in III, weighed in IV, its danger in VI, back in the finale. The tease (1B: the race paused at month 5; tags THE
+  RACE · CHAPTER III and WHAT RESEARCH SAYS · CHAPTER IV) **must be paid off**: III shows the full race month by month (the
+  avalanche wins on the math: ≈ $587 and a month), IV the twist (small wins LINKED to finishing; the best method is the one
+  you finish), the finale says both beat minimums by years.
+  Cut from the old video: the "Chapter n." lines, every "we / our", the subscribe line, the old promise line, the 5.0%
+  delinquency figure (not spoken), "Which brings us to" (-> "Which leads to"). Merged: the old chapters 6 (the minimum trap)
+  and 7 (getting help, and your plan) into VI. Re-worded (pronunciation test): the APR line ("the interest rate plus the
+  fees"; Chatterbox once read "the loan's fees" as "the loan speeds").
+- Voice: **Chatterbox** (`films/_kit/voice.json`), lead 0.4 s, tail **5.422 s** (`meta.json`; set by
+  `scratchpad/L029/tools/set_tail.py` so the end screen is exactly the last 16.0 s from `L(97) − 0.4` = 472.979 s), one take
+  per chapter, chapter pauses **2.8 s** (`gap_after` of lines 16, 28, 46, 58, 76: the turn), line 96's `gap_after` **3.6 s**
+  (the finale's lift-off), breathing gaps 0.72-1.12 s on every other line (`scratchpad/L029/gaps.py`: the first build ran
+  7:59 with 0.6-1.0 s gaps; every non-turn gap then got +0.12 s; the gaps are assembly only). `audio/takes/*.wav` (COMMIT
+  them: Chatterbox is not deterministic across machines; a line's seed is 1000 x id), `audio/narration.m4a`,
+  `audio/timing.json`, `audio/words.json` (measured word times, newer than timing.json), `audio/voice_check.json` (all 98
+  lines, small.en: takes 2, 4, 5, 6 from the first build, takes 1 and 3 from the re-voice, merged) and
+  `audio/voice_check_medium.json` (Whisper **medium.en, beam 5**: lines 1-16 and 29-46 (the re-voiced takes) and every line
+  under 0.97 that was not number formatting). Speech 388.7 s + pauses, lead and tail; total **488.98 s (8:09.0)**.
+  Pronunciation test before the build (Chatterbox + small.en and medium.en, `scratchpad/L029/tools/name_test.py`, phrases
+  `scratchpad/L029/names.txt`, log `scratchpad/L029/name_test.log`, clips `scratchpad/L029/names/`): "avalanche",
+  "snowball", "Kellogg", "Gal and McShane" (heard "Gall" / "Blakely": the same sounds), "Kettle, Trudel", "Experian",
+  "Regulation Z", "the New York Fed", "credit counseling", "consolidation", "C-F-P-B" and "CFPB", "A-P-R" and "APR", "F-T-C"
+  and "FTC" all heard right (`spoken` spells A-P-R and F-T-C with hyphens, as the brief asks; captions show APR / FTC);
+  "the loan's fees" was once heard "the loan speeds" -> the APR line says "the interest rate plus the fees"; "backed" was
+  once heard "batched" (a seed; the built line 75 is heard right).
+  First build: small.en found 14 lines under 0.97; re-heard with medium.en, beam 5: three really misheard: line 9 "and card
+  balances twenty-two billion" (both models: "card balance is $22 billion", which changes the meaning) -> "Card balances rose
+  twenty-two billion."; line 14 "Picture every debt..." (medium.en: "Exure") -> "Think of every debt as a tank..."; line 40
+  "While Card A waits" (small.en "Carday", medium.en "Cartier") -> "While the big card waits" (Card A was introduced as "a
+  big card", line 20). Takes 1 and 3 re-voiced (`--only T01_why_debt_costs,T03_the_race`; the other 32 lines of those takes
+  have the same text and seeds), re-split (`KEEP_TAKES=1`), the voice check merged. Final: small.en 86 of 98 lines ≥ 0.97
+  (min 0.86); the 12 below are number formatting (22, 60, 96 "Four:" -> "4."), the spelled acronyms (72 A-P-R, 75 / 88 / 91
+  F-T-C: heard APR / FTC), name spellings (47 Gall / Blakely), homophones (48 "the balances" / "the balance is", 55 "the
+  snowball's" / "this snowball's"), or heard right by medium.en (6 "math", 61 "Card A's"); line 30 "sends it" is "sent it" in
+  medium.en only (small.en heard "sends"): kept. Nothing is misheard. `split_takes` flags 0 lines. **THE VOICE IS FINAL. Do
+  not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice` (except with `KEEP_TAKES=1`, which
+  only re-splits the same takes):** every time in every chapter would move. (`hero` / `typed` may be edited; then run only
+  `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project films/L029_debt_payoff`.) md5 of the frozen files:
+  `scratchpad/L029/voice_hash.txt`. Logs: `audio/chatterbox.log` (the first build, all 98 lines; a copy in `scratchpad/L029/chatterbox_v1.log`),
+  `scratchpad/L029/revoice.log` (the re-voice of takes 1 and 3), `scratchpad/L029/medium.log`, `medium2.log`; the first
+  takes are in `scratchpad/L029/takes_v1/`, the first build's voice check in `scratchpad/L029/voice_check_full1.json`.
+- `meta.json`: title **How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math** (58 characters, the old spec's; no
+  clearly better one: it is the question people type), description **2,161 bytes before credits and chapters**
+  (summary with search phrases, the example's terms, the honesty notes, the recreations line, 9 sources with dates (full URLs
+  for the New York Fed, the G.19, the FTC and the NFCC), "For education only. Not financial advice. We don't recommend any
+  lender, card or company.", 5 hashtags); as `pipeline/upload.py` `build_body` builds it with ALL 10 registered photos
+  credited and the 17 chapters: **4,673 bytes** (limit 5,000; unused photos drop out at stage 4 and free room: do not
+  lengthen it). Tags and localizations (es, pt, hi, id, de, fr; titles 46-57 characters) = the old spec's; `sources` (the old
+  spec's 10), `disclaimer`, the old thumbnail block (its text and photo, P02's card fan; the real thumbnail is the hook
+  frame, `thumb_t` 10.8 (proposed: both pipes filled, the frame still; stage 4 decides; checked only in probes)),
+  `pillar` **financing_traps** (L017 has no pillar in `pipeline/remake_queue.json`; its badge is SMART FINANCING and the
+  related Short 122 is financing_traps), `remake_of`, `airs`, YouTube chapters as `{"title", "line"}`: $25,000: 30 months or 21 years? (1) · Why debt costs so much (7) · The card rate: 22.36% (10) · Step one: list your debts (17) · The example household: four debts (20) · A fixed $1,000 a month (25) · Avalanche vs snowball: the rules (29) · The avalanche, month by month (33) · The snowball, month by month (38) · Final score: $587 and a month (41) · What research says (47) · Pick the one you'll finish (54) · Balance transfers and the 0% trap (59) · Consolidation loans (68) · The minimum payment trap (77) · Credit counseling and red flags (86) · Your 4-step plan (93) (0:00, 0:27, 0:44, 1:18, 1:32, 1:59, 2:24, 2:40, 3:02, 3:17, 3:46, 4:22, 4:44, 5:30, 6:15, 7:02, 7:33: the shortest is 14 s, Step one; the marker of 'The example household' sits on line 20, not 19, because L(19) − L(17) is 9.997 s); if a later stage changes nothing in the voice these times hold;
+  `end_screen` {start 472.979, end 488.979, after line 96} (16.0 s; lines 97-98 are spoken under it). Scratch generator:
+  `scratchpad/L029/tools/make_meta.py` (it also measures the description as upload.py builds it).
+- `photos.json` + `assets/`: 10 credited photos from `assets/photos/` (CC BY 2.0 unless noted; none downloaded:
+  Openverse and Wikimedia answer 429 here), graded `natural`: P01 the New York Fed's cornerstone (epicharmus), P02 a fan of
+  credit cards (frankieleon), P03 a planner page with bills (trenttsd), P04 a coin into a piggy bank (Alan Cleaver), P05 a
+  card terminal (JeepersMedia), P06 a card held to a terminal (rawpixel.com, **CC0**), P07 online shopping on a phone
+  (Robbert Noordzij), P08 CHECK CREDIT REPORT tiles (cafecredit), P09 two people over papers (Rawpixel Ltd), P10 a family in
+  silhouette at sunset (Weekend Wayfarers). Used so far: P01, P02. Planned (LAYOUT.md): P03 2A, P05 5A, P06 5D, P07 5F, P09
+  6G; optional P04, P08, P10. Unused photos drop out of the credits: stage 4 removes them from photos.json. Recreations: R0
+  (the pump room and everything drawn), R0b (the units and explainers), R1 (the blank DEBT LIST form). `credits.md` (draft:
+  all 10 photos, R0-R1, fonts; stage 4 rewrites it).
+- `LAYOUT.md`: look, world, metaphor, accent, the money's materials, the unit, time on one scale, geometry (rows, the main
+  pipe, sign columns), the camera path and the turn, a panel plan for chapters 2-6 (the race side by side month by month in
+  III; the minimum trap's 259 months on 1A's time scale in VI), the finale and end screen, the photo table.
+- `scene.py` (scaffold: the look, the board, the caption mask, the U sign payoffs (`LabelMark` + `Flash`) and the J numerals
+  (`LabelLit`), the turns, placeholders, the placeholder finale with the end-screen composition), `items.py` (this film's
+  items; the docstring lists them), `probe_ch.py` (contact sheet per chapter; `L029_PROJECT=<dir>` probes a scratch copy),
+  `fonts/` (Bebas Neue cond, Homemade Apple hand, Liberation Serif, Liberation Mono; LICENSES.txt).
+- **Chapter 1 complete**: `chapters/ch01.py`, lines 1-16. See below.
+
+### What chapter 1 contains (`chapters/ch01.py`, row 1, travelled RIGHT, panels 1A..1F at x = 0 ... 27,000; read its docstring)
+
+- A (lines 1-3), **frame 0**: $25,000 (300, ink) / OWED ON FOUR DEBTS / ONE HOUSEHOLD · OUR EXAMPLE (top left) over the
+  example's four glass tanks of debt ink on ONE scale (ppm 56: Card A 9 marks, Card B 1.5, the loan 4.5, the car 10), their
+  taps dripping (speed in proportion to the rate), names and balances laid out dim; right DEBT-FREE IN: two empty glass
+  pipes on ONE time scale (259 months = 1,580 px; ONE TICK = ONE YEAR), 30 MONTHS (270, vermilion) beside the short one and
+  21+ YEARS (270, debt ink) under the long one; notes ONE MARK = $1,000 · RATES FIXED / NO NEW SPENDING · NOT FINANCIAL
+  ADVICE. All on screen at t = 0 (`fade_in` 0), the camera nearly still at zoom 0.95. On "four" the tanks' names and balances
+  light; on "thirty" the short pipe fills vermilion (0.45 s); on "twenty-one" the long one fills with debt ink (1.7 s: it
+  takes longer) and 259 MONTHS lights; on "debts" a dashed vermilion loop round the four tanks; on "plan" A FIXED $1,000 A
+  MONTH and MINIMUM PAYMENTS ONLY light. (`thumb_t` 10.8 proposed: everything lit, the frame still.)
+- B (4-6) THE RACE, PAUSED: header AN EXAMPLE HOUSEHOLD · OUR SIMULATION · BOTH PAY $1,000 A MONTH · ONE MARK = $1,000; two
+  rigs (ppm 46), AVALANCHE / HIGHEST RATE FIRST and SNOWBALL / SMALLEST BALANCE FIRST, four tanks each on a brass manifold, a
+  MONTH dial (odometer, 000) between them. On "avalanche" its name lights and Card A's lever turns vermilion; on "snowball"
+  the same for Card B; on "race" the dial runs and both rigs drain from the REAL balances (`F.bal(F.A / F.SN, k, clock(t))`)
+  until month 5 lands on "first debt", where the snowball's Card B runs dry (its glass rings clean once), FIRST EMPTY: MONTH
+  5 lights and the dial stops at 005; PAYS LESS INTEREST lights under the avalanche on "saves"; on "sixteen" a dashed ring
+  round the avalanche's Card A (still more than half full) and FIRST EMPTY: MONTH 21; a vermilion ? between the rigs on
+  "wins"; the vermilion tags THE RACE · CHAPTER III ("math") and WHAT RESEARCH SAYS · CHAPTER IV ("twist"). **Chapter III must
+  finish this race and chapter IV pay off the twist.**
+- C (7-9) THE BIG PICTURE: P01 (the New York Fed's cornerstone) in a brass bezel, PHOTO: THE FEDERAL RESERVE BANK OF NEW
+  YORK; a tall tank (ONE MARK = $1 TRILLION) of 19.1 marks; $19.1 TRILLION (220, ink) / US HOUSEHOLD DEBT · Q3 2026 on
+  "nineteen"; the cards' 1.29 marks fill vermilion at the tank's foot and CARDS: $1.29 TRILLION (150, vermilion) on "Credit";
+  plates +$334 BILLION IN THREE MONTHS (+1.8%) ("three hundred") and +$22 BILLION ON CARDS, SAME QUARTER ("twenty-two");
+  SOURCE: FEDERAL RESERVE BANK OF NEW YORK / HOUSEHOLD DEBT AND CREDIT · Q3 2026 · NOV 10, 2026.
+- D (10-11) THE CARD RATE · CARD ACCOUNTS PAYING INTEREST: P02 (a fan of credit cards) in a bezel; a chart recorder (graph
+  paper behind glass in a steel case, a pen on a carriage) draws the G.19 rates 2021 ... Q3 2026 from "expensive" to
+  "twenty-two" (16.45, 17.91, 22.15, 22.89, 22.32, 22.36); 22.36% (200, vermilion) lands on "twenty-two"; 16.45% with a
+  vermilion ring on the first point on "sixteen"; SOURCE: FEDERAL RESERVE G.19 · COMMERCIAL BANKS · NOV 6, 2026 / 2026: THIRD
+  QUARTER, PRELIMINARY.
+- E (12-14) ONE CARD, AT THE AVERAGE RATE: a big brass tap over a $5,000 tank (five marks, ppm 150: $5,000 ON A CARD / ONE
+  MARK = $1,000); 22.36% ÷ 12 and ≈ 1.86% A MONTH (210, vermilion) on "one point" (THE YEAR'S RATE, SPREAD OVER 12 MONTHS);
+  on "ninety" one drop forms and falls and lands as a thin vermilion band on top of the ink (the month's interest, to scale),
+  ≈ $93 (300, vermilion) / INTEREST IN MONTH ONE, ON $5,000; the enamel plate EVERY MONTH, THE TAP DRIPS AGAIN on "tank"; the
+  tap drips on from "dripping"; note AT THE G.19 AVERAGE CARD RATE · Q3 2026, PRELIMINARY · ROUNDED.
+- F (15-16) SEVERAL DEBTS · AN EXAMPLE HOUSEHOLD · OUR SIMULATION: the four tanks again (ppm 60), their taps start dripping
+  at four speeds on "different" (24% fastest, 7.5% slowest); enamel rate plates 24% / 18% / 12% / 7.5% light on "several" /
+  "different"; FOUR RATES, FOUR SPEEDS OF DRIP; a clipboard with a blank sheet waits on the right from the panel's arrival;
+  a vermilion ? on "start"; on "list" the DEBT LIST form prints on (a RECREATION: DEBT · BALANCE · RATE · MINIMUM, empty
+  rows) and its three columns light vermilion in turn; RECREATION: AN EXAMPLE FORM; the vermilion arrow out right along the
+  main pipe. Last key `E(16) − 0.15`.
+- Then scene.py's turn: U1 revealed at E(16) + 0.30 (the brass cover plate jiggles and drops away: I · WHY DEBT COSTS SO MUCH
+  / CARD RATE 22.36% · Q3 2026 / ≈ 1.86% ADDED EVERY MONTH, the accent line in vermilion), held, the camera follows the pipe
+  round the corner down to J2 (II · ONE HOUSEHOLD, FOUR DEBTS · STEP ONE: THE LIST · AN EXAMPLE), whose numeral is repainted
+  vermilion at L(17) − 0.30; chapter 2 (placeholder) lands on 2A.
+- Checked (final code, final timing): `out/contact_ch01.jpg` (frame 0 and a still per line), `out/strips_ch01.jpg` (A->B,
+  B->C, C->D, D->E, E->F: 8 frames each; F->U1->J2->2A: 12 frames: every glide shows the enamel wall and its plumbing between
+  two panels (a gate-valve wheel, a sight glass, a water meter, gauges, a junction box) with the float leading and the
+  vermilion flow filling the main pipe behind, motion-blurred; no empty frame), the 720p draft with voice
+  `out/draft_ch01.mp4` (0-83 s) and frames pulled from it at the hit words (`out/draft_ch01_frames.jpg`).
+  `scratchpad/L029/tools/checks.py films/L029_debt_payoff 0 79 0.2` finds nothing closer than 5 % to a side or 7 % to the top
+  in a hold, nothing readable under the 74 % line, no text under 20 px caps at 1080p and no overlapping texts (it does not
+  see ListForm / MonthDial / Tag texts: those were checked by eye in the stills); `rule4.py ... 1 17` finds nothing. Frame 0
+  and the thumbnail candidate (10.8 s) were looked at full size at 1080p (`scratchpad/L029/hd_0.00.jpg`, `hd_10.70.jpg`).
+  Fixed after the passes: the tanks' balance + rate labels were shrunk below the floor (now the balance only; rates show
+  in 1F); 1B's claim plates shrank to 18.8 px (wider plates), its tank names sat on the manifold (moved down), the dashed
+  ring cut the valve (smaller), the month dial drew no leading zeros (a bug in its drums); 1C/1E/1A phrases that repeated
+  three spoken words (PAID OFF IN, SAVES MORE MONEY, END OF SEPTEMBER, THE FIRST MONTH, NEW YORK FED) re-worded; 1D's 22.36%
+  sat on the chart's case (moved under the trace) and a long pen arm crossed the empty chart (now a pen carriage); 1F's
+  right half was empty during line 15 (the clipboard now waits blank) and its column heads ran together; the empty main
+  pipe was invisible against the wall (a darker glass rim, a highlight, a shadow edge); the U sign lost its corner bolts
+  under LabelMark (the repainted area shrunk); ONE TICK = ONE YEAR crowded MINIMUM PAYMENTS ONLY (moved above the long
+  pipe); the first draft showed 1F's form printing and its arrow only as the camera left (the form now prints on "With",
+  the columns light on "list", the arrow follows at once) and the "plan" labels still lighting at the thumbnail moment (now
+  lit 0.1 s before the word). The draft was rendered again with the final code.
+
+### What stages 2-4 must know
+- Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15`; arrive on a panel about 0.45 s after its first line starts,
+  leave it about 0.1 s before its last line ends; the glide between two panels is 5,400 px (about 1.0 s, motion blur; the
+  brass float leads the vermilion flow); holds drift zoom × 1.0 -> 1.034 and 10-35 px, the lamp (`light=`) walking to each
+  line's hero, `strength` 0.28.
+- **Even chapters travel LEFT** (panel A at x = 27,000, the arrow out points left); odd ones right. The J sign sits 5,400 px
+  from panel A: panel A is not in the J hold, so it may be laid out at `L(first) − 0.6`.
+- **No panel may arrive half-empty**: ch1 lays every panel out on arrival (full or empty tanks, dim `LitTxt`, pale `Plate`s,
+  `Land(spin_from=...)` ? figures, a blank clipboard) and lights things on their words.
+- Lines are quick (Chatterbox reads about 3.5 words a second): most panels have 7-14 s.
+- **One scale per comparison; the materials code the money** (debt ink = owed, vermilion = the plan's payment / the aimed
+  extra / the key figure, brass = plumbing, an empty tank = paid off); facts land at once (`ctx.Land`), never roll; tank
+  levels driven by `F.bal(sim, k, clock(t))` are pictures of the model (fine to move: they are the real balances). **State
+  the unit on every panel that shows tanks** (`F.UNIT`; `F.UNIT_T` for trillions). Keep ONE ppm for tanks compared side by
+  side (1A 56, 1B 46, 1F 60; 1E's single tank 150, said ONE MARK = $1,000 beside it).
+- **Example labelling**: every panel with the household's numbers says `F.EXAMPLE` (AN EXAMPLE HOUSEHOLD · OUR SIMULATION)
+  somewhere on it; offers say `F.TERMS`; research says `F.LINKED`.
+- `Tank(x, base, w, ppm, cap, level, t_in, drip=, tap=, open=, aim_t=, dry_t=, unit=)`: `level` may be a function of t
+  (`lambda t: F.bal(F.A, k, clock(t))`), `open` too (the lever: 0 closed, 1 open), `aim_t` paints the lever vermilion,
+  `dry_t` rings the glass once when it runs dry; `drip` = drops a second (or a function). The tap rises about `0.95 w` above
+  the glass and the valve hangs `0.62 w` below the base: leave room (label baselines at `base + 1.0 w` or lower). `TankBand(tank,
+  lo, hi, t_in)` paints a $ band inside a tank (1C's cards, 1E's month of interest). `Manifold` joins valves. `MonthDial(x,
+  y, h, t_in, clock)` is a clock (it shows the true month at every moment). `TimePipe(x0, x1, y, d, t_in, t_fill, dur, rgb,
+  tick)` fills left -> right. `ChartRecorder(x, y, w, h, values, t_in, t_draw, dur, y_min, y_max)` draws through the
+  points in order; `.pt(i)` gives a point. `Plate(x, y, w, h, t_in, lit_t, text, style='brass'|'enamel'|'verm')`.
+  `ListForm` (1F's clipboard: `form_t`, `lit`). `Bezel` + `Print(border=0.0, pin=False, sfx=False)` + `Glint` for photos
+  (`photo()` in ch01.py).
+- Callbacks set up in ch1: **1B's paused race and its tags THE RACE · CHAPTER III / WHAT RESEARCH SAYS · CHAPTER IV** ->
+  ch3 (finish the race: MONTH 5 vs MONTH 21, 16 months) and ch4 (the twist); **1A's two time pipes (30 vs 259 months, one
+  tick = one year)** -> ch6 A/B (the trap on the same time scale) and the finale; **1F's DEBT LIST clipboard** -> ch2 A (its
+  columns light on "balance" / "rate" / "minimum"); **1E's dripping tap** -> ch4 F ("shrink the interest rate itself") and
+  ch5 (the 0% offer stops the drip for 15 months, then 24% again); **1D's chart recorder** -> ch3 F (the snowball's extra
+  interest, `F.GAP_CUM`) and ch6 (the trap's balance over 259 months).
+- Sizes that read in 16:9 (world px at the panel zoom 0.899): hook 300; hero numbers 200-300; labels 92-110; headers 110;
+  notes 84 (the floor: ≈ 26 px caps at 1080p); plates 110-130 high with 76-88 type; tags 84; tank widths 180-430; pipes 96;
+  arrows 18; rings 10-14.
+- Photos: `Bezel` (brass, four bolts) + `Print(border=0.0, pin=False, sfx=False)` + `Glint`, a PHOTO: ... note under it.
+  No logo drawn; cards generic. Recreations go in `photos.json` (stage 2: none new unless drawn; stage 3: the offer letter;
+  stage 4: the statement with the warning box).
+- The PumpBoard is drawn LIVE when the camera is close (every zoom where the cached image would blur) and from one cached
+  image far away (the finale, wide pull-backs); the main pipe's flow is drawn live close up (vermilion liquid, moving
+  streaks, the float) and as a vermilion line far away. `lit_s` follows the camera.
+- Sound (stage 4): the items cue their own sounds (`LabelMark` / `Flash` stamp = the cover plate dropping, `LabelLit` pop,
+  `Plate` pop, `TankBand` pop, `TimePipe` slide, `ListForm` slide + pencil, `ChartRecorder` pencil, `Ping` pop). Good fits
+  for this world: drips (a soft plink per drop on the hero tank), a valve's squeak and clunk on the vermilion lever, water
+  running in pipes under glides, a brass clank for the cover plates, the odometer's tick, a pen's scratch on chart paper.
+- The end screen: `meta.json` `end_screen` {start 472.979, end 488.979, after line 96}; the placeholder finale already
+  parks the whole wall about 7.5-54 % across, 19-55 % down (the right 40 % is the dark plaster).
+- `meta.json` description: 4,673 bytes as `build_body` builds it with ALL 10 photos and the 17 chapters (limit 5,000):
+  do not lengthen it; unused photos drop out and free room.
+- Render speed: the 720p draft of 0-83 s (2,490 frames) with 3 workers took 484 s (1.7-2.3 frames/s a worker:
+  glides with motion blur are the slow part); at 1080p expect about 2.2x the pixels, so budget roughly 1.5 h for the full
+  render (14,670 frames) in two sequential parts (L027 / L028's method). Probe sheets of 20 stills take about 15-25 s.
+- Openverse / Wikimedia answer 429 here: reuse `assets/photos/` (the 10 in photos.json).
+
+### Unsure (stage 1)
+- The look: a pump-room control wall (eau-de-nil enamel, brass plumbing, glass tanks, a glass main pipe) is new for the
+  channel; conceptually it shares the "rows of stations + a path that lights behind the camera + signs at the row ends"
+  structure with L025-L028 (the scaffold the stages rely on), but no material, colour or object repeats. The "debt as a
+  tank, interest dripping in" picture is our illustration (the script says "Think of every debt as a tank"). Worth a look by
+  the owner (frame 0 / the thumbnail: $25,000 over the four tanks, 30 MONTHS vs 21+ YEARS on one time scale).
+- 1B shows the race running from the real balances only to month 5 (where it pauses) as a tease; III must show it in full.
+  The "drip speed = the rate" in 1A / 1B / 1F is a picture (no figure is read from it).
+- 1C: ONE MARK = $1 TRILLION is a different unit on the same kind of tank; the panel says so.
+- 1E: the vermilion band of the month's interest on the $5,000 tank is to scale (0.093 of a mark): thin on purpose.
+- Pace: Chatterbox reads quickly (about 3.6 words a second); the breathing gaps were widened once (+0.12 s) to reach 8:09.
+  Ch1 has 16 lines in 75.8 s, ch5 and ch6 are the longest chapters (87.8 s and 94.5 s; ch6 also holds help + the plan:
+  LAYOUT suggests folding two panels).
+- Line 30 "sends it" (medium.en "sent it"), line 48 "the balances" (both models "the balance is") and line 55 "the
+  snowball's" ("this snowball's") were kept as homophones (meaning unchanged).
+- `pillar` "financing_traps": `pipeline/remake_queue.json` has no pillar for L017; its badge is SMART FINANCING and the
+  related Short 122 is financing_traps.
+- The FTC line 89 says "It covers unsecured debts, and can take forty-eight months or more" ([FTC]: a debt management plan
+  covers unsecured debts only; "can take 48 months or more"): exact.
+- The old spec's "about eleven hundred dollars" for the card at the promo's end: the screen may say ≈ $1,100 (`BT_LEFT_S`)
+  or $1,105 (`USD(BT_LEFT)`); both are asserted.
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I Why debt costs so much | `chapters/ch01.py` | 1-16 | 0.40 | 76.19 | 75.8 s | 216 | row 1 (y 0), right | BUILT (stage 1) |
+| 2 II One household, four debts | `chapters/ch02.py` | 17-28 | 78.99 | 141.26 | 62.3 s | 193 | row 2 (y 2,700), left | placeholder (stage 2) |
+| 3 III The race | `chapters/ch03.py` | 29-46 | 144.06 | 223.91 | 79.8 s | 228 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 4 IV What research says | `chapters/ch04.py` | 47-58 | 226.71 | 281.90 | 55.2 s | 174 | row 4 (y 8,100), left | placeholder (stage 3) |
+| 5 V Lower the rate? | `chapters/ch05.py` | 59-76 | 284.70 | 372.45 | 87.8 s | 281 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 6 VI The minimum trap, and your plan | `chapters/ch06.py` | 77-96 | 375.25 | 469.78 | 94.5 s | 284 | row 6 (y 13,500), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 97-98 | 473.38 | 483.56 | 10.2 s + 5.42 s tail (end 488.98) | 31 | U6, then the lift-off to the whole wall | placeholder (stage 4) |
+
+Words: 1,407 spoken. Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+**End screen**: the last 16 s are 472.979-488.979 (`meta.json` `end_screen`), from `L(97) − 0.4`; line 96 ends at 469.78
+and its 3.6 s gap is the lift-off. Stage loads: stage 2 = 421 words (142.1 s of lines), stage 3 = 455 words (143.0 s),
+stage 4 = 284 + 31 words (94.5 s + the finale) plus sound, render, thumbnail and pipeline files.
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
+chapter is a placeholder (the camera visits its six panels over a TO BUILD line), so the film always builds. Copy the
+shape of `chapters/ch01.py` (one block per panel, A ... F, each ending with its camera keys).
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) − 0.3, E(last) + 0.4]`. Items may appear up to
+   0.8 s before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there** (the U sign
+   revealed at `E + 0.30`, held `E + 0.55 .. E + 1.10`, the J sign held `L − 0.45 .. L − 0.10`, its numeral repainted
+   vermilion at `L − 0.30`). Put a chapter's LAST key at **`E(last) − 0.15`** and its FIRST key at **`L(first) + 0.45 ..
+   0.55`**. Chapter 6 ends on its last panel at `E(96) − 0.15`; the finale owns everything after.
+2. **Own panels only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1780` and `y ± 780`
+   of a panel's centre (type at least 7 % below the frame's top, everything else 5 % inside, nothing readable below the
+   74 % line = `y + 841` at the panel zoom). Do not draw on the signs (scene.py owns them). End the chapter with a vermilion
+   `Arrow` out of panel F along `ctx.along(n)`. Panels are upright: never rotate a whole panel; small `rot` on photos and
+   paper is fine.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived
+   arithmetic is fine when `facts.py` asserts it: add the assert in a new block at the END of facts.py, never inside the
+   verbatim MODEL BLOCK or stage 1's block). **A fact lands at once: `ctx.Land(x, y, size, value, t, fmt=lambda v:
+   F.SOME_S, spin_from=...)`** or is static text; never a rolling number. Tank levels from `F.bal()` are pictures of the
+   model (fine to move); a `MonthDial` is a clock.
+4. **Dating, as the old spec**: NEW YORK FED · Q3 2026 (end of September 2026; released Nov 10, 2026); FEDERAL RESERVE G.19
+   (Nov 6, 2026; commercial banks; 2026 = Q3, PRELIMINARY: card accounts assessed interest, the 24-month personal loan 11.9%,
+   the 60-month new car loan 7.54%); GAL & MCSHANE · JOURNAL OF MARKETING RESEARCH · 2012 (Kellogg, Aug 7, 2012); KETTLE,
+   TRUDEL, BLANCHARD & HÄUBL · JOURNAL OF CONSUMER RESEARCH · 2016 (HBR, Dec 27, 2016); EXPERIAN · SEP 28, 2026; CFPB ·
+   UPDATED JUN 25, 2026 (0% offers) and ASK CFPB #733 (APR); REGULATION Z · 12 CFR 1026.7(B)(12); FTC · HOW TO GET OUT OF
+   DEBT · DEC 2025; NFCC.ORG. The example household says AN EXAMPLE HOUSEHOLD · OUR SIMULATION; the card minimum says OUR
+   ASSUMPTION; the transfer and the consolidation say AN EXAMPLE · YOUR TERMS WILL DIFFER; the research says LINKED TO, NOT
+   PROOF; every drawn document says RECREATION. FTC cautions exactly as [FTC]. "For education only, not financial advice."
+   "We don't recommend any lender, card or company."
+5. **Show a phrase one way**: do not type on screen, word for word, what the narrator says (3+ consecutive words). Check
+   with `scratchpad/L029/tools/rule4.py PROJECT first last` (and `make_beats.py` for `typed`).
+6. **One accent: VERMILION** (`VERM` fills / rings / arrows / levers / tags, `VERM_DEEP` type) = the plan's payment, the
+   aimed extra, the key figure of a line. `INK` for everything plain; `MUTE` for notes; `GHOST` / `DIMTXT` for unlit
+   labels; `DEBT` / `DEBT_INK` for what is owed. Brass is plumbing. No other colour.
+7. **No panel may arrive half-empty**; no empty slot that reads as a missing image. Lay a panel out on arrival and light
+   things on their words.
+8. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New
+   reusable items go in `items.py` (add a line to its docstring). No lender / card / company recommended; no logo drawn.
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the spoken text: use `nth` or a longer piece, e.g. W(9, "twenty-two") not "two") |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once |
+| `ctx.st(ch, k)` | centre of panel k (0..5) in visiting order; `ctx.ulabel(ch)` its U sign, `ctx.jlabel(ch)` its J sign, `ctx.along(ch)` the pipe's direction ((1, 0) odd, (-1, 0) even), `ctx.seam_y(ch)` the main pipe's y |
+| `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + lamp key that frames a block in the safe box (6 %-72 % of the height); returns the zoom; `ctx.fit(w, h)` = 0.899 for a panel |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down (half-panel close-ups) |
+| `ctx.head(text, x, y, t, size=110)`, `ctx.note(text, x, y, t, size=84)` | panel header (MUTE, tracked; `y − 640`) and source line (84 is the floor; `y + 640 .. 750`) |
+| `ctx.S`, `ctx.INK`, `ctx.MUTE`, `ctx.ACCENT` (VERM), `ctx.ACCENT_DEEP`, `ctx.GHOST` | colours (`DEBT`, `DEBT_INK`, `BRASS`, `DIMTXT`, `CREAM` ... from items) |
+| `ctx.F` | `facts.py` |
+| `ctx.board`, `ctx.band`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.PumpBoard`; `Veil(ctx.board, ...)` sinks an old cluster back into its panel; `board.lit_s(t)`, `board.point(s)`), the caption mask, the revealed payoffs (`items.LabelMark`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(96) + 0.1`) |
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L029_debt_payoff/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L029_debt_payoff/probe_ch.py 2 --extra 101.5,104    # add in-between moments
+python3 films/L029_debt_payoff/probe_ch.py 0 --times 95.2,96.0 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L029_debt_payoff/probe_ch.py 7                      # the finale (lines 97-98 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L029_debt_payoff --t0 75 --t1 160 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+```
+Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304593061043/scratchpad/L029/tools/`:
+`checks.py PROJECT T0 T1 [step] [maxspeed]` (every text at the camera's holds: EDGE 5 % / 7 %, LOW under 74 %, SMALL under
+20 px caps at 1080p, OVER overlaps; it sees Txt / LitTxt / Num / Plate / LabelMark texts, not ListForm / MonthDial / Tag),
+`rule4.py PROJECT first last` (+ `checks_lib.py`), `strips.py PROJECT OUT t0:t1[:n] ...`, `stills.py PROJECT OUTPREFIX
+t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py` (Whisper medium.en, beam 5), `name_test.py`
+(pronunciation tests), `make_meta.py` (writes meta.json and measures the description as `pipeline/upload.py` builds it),
+`set_tail.py`, `heroes_s1.py`, `make_est.py` (a scratch copy with an estimated timing). `scratchpad/L029/make_script.py` +
+`notes.json` + `gaps.py` wrote script.json (do NOT re-run for text: the voice is frozen).
+
+## Known quirks and traps
+
+- `cond` = Bebas Neue: CAPS ONLY; it HAS "≈ − – · ¢ × ÷ $ %"; NO "✓" or "→" (boxes): `items.Check`, `Arrow`. `mono` = Liberation
+  Mono (mixed case is fine there), `hand` = Homemade Apple.
+- skia's `Image.toarray()` is BGRA by default; textures here are built from numpy with `kRGBA_8888_ColorType`.
+- skia-python `Path` has no `makeOffset`: translate the canvas instead. `_tile` clips to its rect.
+- `Land` / `Num(spin_from=...)` shows ? figures from `spin_from` until the word: a panel can be laid out on arrival.
+- `LitTxt`'s dim colour (`DIMTXT`) reads as laid out; a tease that must be INVISIBLE before its word should be a plain
+  `Txt` with `t_in` on the word.
+- facts.py: **never define `PCT` (or any model name) in a later block**: `simulate` / `card_min` read the module globals.
+- `Tank` with a callable `level` evaluates it every frame: keep the function cheap (`F.bal` is a list lookup).
+- `LabelMark` repaints the U sign's middle (inset 225) and animates the cover plate itself; the board's cached image still
+  holds the cover, so a U sign is never drawn without its LabelMark (scene.py adds all six).
+- The PumpBoard's sheet seams, rivets and fittings are part of the cached board: far away (zoom < ~0.35 at 1080p) the
+  board is one cached image, close up live vectors (`PumpBoard.base`). `lit_s` follows the camera: a wide pull-back centred
+  on another row would fill the pipe ahead; keep pull-backs centred on the chapter's own row.
+- Kit `Txt` takes no `sfx=`. `kit.Tag(text, x, y, size, t_in, rgb=VERM, text_rgb=(255,255,255))`: (x, y) = TOP centre.
+
+## Remaining checklist
+
+- [x] Stage 1: facts, script (lint clean), the voice (built, checked with medium.en, FROZEN), meta.json, photos.json +
+      assets, LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py), chapter 1 built, probed, stripped, 720p draft with
+      its frames (25 Dec 2026).
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`
+      and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
+- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts with their frames; hero / typed of lines 17-46; STATE.md updated.
+- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts with their frames; hero / typed of lines 47-76; photos.json (the offer letter recreation); STATE.md updated.
+- [ ] Stage 4: chapter 6 (`chapters/ch06.py`), `chapters/finale.py`, continuity and sound passes (effects with a word guard,
+      a score), full 1080p render and review, captions (end-screen captions under the wall), `credits.md`, `meta.json`
+      (`thumb_t`), unused photos out of `photos.json`, `tools/film_spec.py`.
