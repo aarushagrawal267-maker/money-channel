@@ -1,0 +1,894 @@
+{
+ "title": "How McDonald's Really Makes Money",
+ "takes": [
+  {
+   "take": "T01_who_runs_it",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2025, McDonald's collected $10.4 billion in rent.",
+     "spoken": "In twenty twenty-five, McDonald's collected ten point four billion dollars in rent.",
+     "hero": "FRAME 0 (ch1 A, lot 1A): $10.4 BILLION (teal) / IN RENT (left, huge) over COLLECTED BY MCDONALD'S IN 2025; BURGER COMPANY · OR LANDLORD? laid out dim; right: two towers of massing blocks on ONE scale (ONE BLOCK = $1 BILLION): ROYALTIES = six pencil outlines waiting ($?.?B) and RENT = 10.4 teal acrylic blocks, $10.4B; the source line (MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026); all on screen at t = 0, the camera nearly still",
+     "typed": "$10.4 BILLION · IN RENT · COLLECTED BY MCDONALD'S IN 2025 · BURGER COMPANY · OR LANDLORD? · ROYALTIES · RENT · $10.4B · ONE BLOCK · = $1 BILLION · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · RENT AND ROYALTIES PAID BY ITS FRANCHISEES",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "That's more than it made in royalties on everything its franchisees sold.",
+     "spoken": "That's more than it made in royalties on everything its franchisees sold.",
+     "hero": "ch1 A: on 'royalties' six basswood blocks drop into the royalties tower and $6.0B lands; then a teal dashed level from its top to the rent tower, a bracket and + $4.4B",
+     "typed": "$6.0B · + $4.4B",
+     "gap_after": 0.5
+    },
+    {
+     "id": 3,
+     "text": "So is McDonald's a burger company? Or a landlord that sells burgers?",
+     "spoken": "So is McDonald's a burger company? Or a landlord that sells burgers?",
+     "hero": "ch1 A: BURGER COMPANY lights on 'burger', · OR LANDLORD? (teal) on 'landlord'",
+     "typed": "BURGER COMPANY · OR LANDLORD?",
+     "gap_after": 0.7
+    },
+    {
+     "id": 4,
+     "text": "Its own annual report answers that, line by line.",
+     "spoken": "Its own annual report answers that, line by line.",
+     "hero": "ch1 B (lot 1B): left P01 (a McDonald's on its lot, a photo on a white mount, taped); right a RECREATION of the 10-K's 2025 revenue table ($ millions: rents 10,442 · royalties 6,018 · initial fees 88 · franchised restaurants 16,548 · company-operated sales 9,690 · other revenues 647 · total revenues 26,885), its rows highlighted teal one after another on 'line by line'",
+     "typed": "FROM THE 10-K FOR 2025 · RECREATION · REVENUES, $ MILLIONS · MCDONALD'S CORPORATION · RENTS · ROYALTIES · INITIAL FEES · FRANCHISED RESTAURANTS · COMPANY-OPERATED SALES · OTHER REVENUES · TOTAL REVENUES · PHOTO: A MCDONALD'S AND ITS LOT (ILLUSTRATIVE)"
+    },
+    {
+     "id": 5,
+     "text": "Who runs the restaurants, where the money comes from, and who owns the ground underneath.",
+     "spoken": "Who runs the restaurants, where the money comes from, and who owns the ground underneath.",
+     "hero": "ch1 B: on 'ground' a teal dashed property line runs round the lot in the photo (the building and the parking lot) and THE SITE · CHAPTER IV appears (a tease)",
+     "typed": "THE SITE · CHAPTER IV"
+    },
+    {
+     "id": 6,
+     "text": "And one restaurant's payments to McDonald's? About $1,500. Every single day.",
+     "spoken": "And one restaurant's payments to McDonald's? About fifteen hundred dollars. Every single day.",
+     "hero": "ch1 B: on 'fifteen' a teal ticket drops in under the table: ≈ $1,500 A DAY · ONE EXAMPLE RESTAURANT · CHAPTER V (the tease; chapter V pays it off: $1,534)",
+     "typed": "≈ $1,500 A DAY · ONE EXAMPLE RESTAURANT · CHAPTER V",
+     "gap_after": 0.8
+    },
+    {
+     "id": 7,
+     "text": "At the end of 2025, there were 45,356 McDonald's restaurants worldwide.",
+     "spoken": "At the end of twenty twenty-five, there were forty-five thousand, three hundred fifty-six McDonald's restaurants worldwide.",
+     "hero": "ch1 C (lot 1C): MCDONALD'S RESTAURANTS · YEAR-END 2025; 100 tiny restaurant models in pencil outline (ONE MODEL = 1% ≈ 454 RESTAURANTS) are set down on 'forty-five' and 45,356 lands",
+     "typed": "MCDONALD'S RESTAURANTS · YEAR-END 2025 · 45,356 · RESTAURANTS · YEAR-END 2025 · ONE MODEL = 1% ≈ 454 RESTAURANTS · SOURCE: MCDONALD'S 10-K · 2025 · RESTAURANTS AT YEAR END"
+    },
+    {
+     "id": 8,
+     "text": "About 95% were franchised.",
+     "spoken": "About ninety-five percent were franchised.",
+     "hero": "ch1 C: on 'franchised' 95.5 models turn basswood; ≈ 95% FRANCHISED lands; 43,317 RUN BY FRANCHISEES AND PARTNERS",
+     "typed": "≈ 95% FRANCHISED · 43,317 RUN BY FRANCHISEES AND PARTNERS"
+    },
+    {
+     "id": 9,
+     "text": "McDonald's itself ran only about 2,000.",
+     "spoken": "McDonald's itself ran only about two thousand.",
+     "hero": "ch1 C: on 'two thousand' the 4.5 front models light white with teal rings; 2,039 RUN BY MCDONALD'S",
+     "typed": "2,039 · RUN BY MCDONALD'S"
+    },
+    {
+     "id": 10,
+     "text": "So the person handing you your fries usually doesn't work for McDonald's.",
+     "spoken": "So the person handing you your fries usually doesn't work for McDonald's.",
+     "hero": "ch1 D (lot 1D): left P02 (a McDonald's counter, a photo); on 'work' a teal ring round the counter and WHO EMPLOYS THEM? (teal) top right",
+     "typed": "PHOTO: A MCDONALD'S COUNTER (ILLUSTRATIVE) · WHO EMPLOYS THEM?"
+    },
+    {
+     "id": 11,
+     "text": "Over two million people work in franchised restaurants.",
+     "spoken": "Over two million people work in franchised restaurants.",
+     "hero": "ch1 D: on 'million' 20 basswood scale figures stand up one by one (ONE FIGURE = 100,000 PEOPLE) and 2,000,000+ lands: AT FRANCHISEES' RESTAURANTS",
+     "typed": "2,000,000+ · AT FRANCHISEES' RESTAURANTS"
+    },
+    {
+     "id": 12,
+     "text": "McDonald's own staff: about 150,000, offices included.",
+     "spoken": "McDonald's own staff: about a hundred and fifty thousand, offices included.",
+     "hero": "ch1 D: on 'hundred' 1.5 white figures stand up and 150,000+ lands: MCDONALD'S EMPLOYEES · INCL. OFFICES (both 'over' in the 10-K)",
+     "typed": "150,000+ · MCDONALD'S EMPLOYEES · INCL. OFFICES · ONE FIGURE = 100,000 PEOPLE · SOURCE: MCDONALD'S 10-K · 2025 · BOTH 'OVER' IN THE 10-K"
+    },
+    {
+     "id": 13,
+     "text": "And the franchises come in three kinds.",
+     "spoken": "And the franchises come in three kinds.",
+     "hero": "ch1 E (lot 1E): THREE KINDS OF FRANCHISE · YEAR-END 2025: three rows laid out (pale site plates, dim labels, pencil parcels on ONE scale, '?' counts); P03 (a McDonald's in Tokyo, a photo) right",
+     "typed": "THREE KINDS OF FRANCHISE · YEAR-END 2025 · PHOTO: A MCDONALD'S IN TOKYO (ILLUSTRATIVE) · SOURCE: MCDONALD'S 10-K · 2025 · ONE SCALE: RESTAURANTS PER KIND"
+    },
+    {
+     "id": 14,
+     "text": "Conventional franchisees, about 22,500 restaurants, rent their site. Their landlord is McDonald's.",
+     "spoken": "Conventional franchisees, about twenty-two and a half thousand restaurants, rent their site. Their landlord is McDonald's.",
+     "hero": "ch1 E: row 1 lights on 'Conventional': a restaurant model on a TEAL site plate (McDonald's land), CONVENTIONAL; on 'twenty-two' 22,570 lands and its teal parcel grows; SITE: MCDONALD'S · PAYS RENT + ROYALTY",
+     "typed": "CONVENTIONAL · 22,570 · SITE: MCDONALD'S · PAYS RENT + ROYALTY"
+    },
+    {
+     "id": 15,
+     "text": "Developmental licensees put up their own property, and mainly pay a royalty.",
+     "spoken": "Developmental licensees put up their own property, and mainly pay a royalty.",
+     "hero": "ch1 E: row 2 on 'Developmental': a model on a BASSWOOD plate (own site), DEVELOPMENTAL LICENSE, 9,675 and its parcel; OWN SITE · MAINLY ROYALTY",
+     "typed": "DEVELOPMENTAL LICENSE · 9,675 · OWN SITE · MAINLY ROYALTY"
+    },
+    {
+     "id": 16,
+     "text": "So do affiliates, mostly in China and Japan.",
+     "spoken": "So do affiliates, mostly in China and Japan.",
+     "hero": "ch1 E: row 3 on 'affiliates': AFFILIATES, 11,072 and its parcel; MOSTLY CHINA, JAPAN · MAINLY ROYALTY",
+     "typed": "AFFILIATES · 11,072 · MOSTLY CHINA, JAPAN · MAINLY ROYALTY"
+    },
+    {
+     "id": 17,
+     "text": "Either way, McDonald's takes a cut of what they sell.",
+     "spoken": "Either way, McDonald's takes a cut of what they sell.",
+     "hero": "ch1 E: on 'cut' a teal loop gathers the three site plates: ALL THREE: A % OF SALES TO MCDONALD'S",
+     "typed": "ALL THREE: A % OF SALES TO MCDONALD'S"
+    },
+    {
+     "id": 18,
+     "text": "Here's the first surprise. Customers spent about $139 billion at McDonald's restaurants.",
+     "spoken": "Here's the first surprise. Customers spent about a hundred and thirty-nine billion dollars at McDonald's restaurants.",
+     "hero": "ch1 F (lot 1F): ALL SALES, ALL 45,356 RESTAURANTS · 2025: a wall of 139.4 foam massing blocks (15 a row, ONE BLOCK = $1 BILLION) is set down row by row on 'hundred'; $139.4B ALL SALES lands",
+     "typed": "ALL SALES, ALL 45,356 RESTAURANTS · 2025 · $139.4B · ALL SALES · ONE BLOCK = $1 BILLION · SOURCE: MCDONALD'S 10-K · 2025 · SALES AT ALL MCDONALD'S RESTAURANTS $129.7B FRANCHISED + $9.7B RUN BY MCDONALD'S"
+    },
+    {
+     "id": 19,
+     "text": "But McDonald's own revenue was just under $27 billion.",
+     "spoken": "But McDonald's own revenue was just under twenty-seven billion.",
+     "hero": "ch1 F: on 'twenty-seven' the bottom 26.9 blocks pull forward with teal outlines in their materials (10.4 teal = rent, 6.1 basswood = royalties and initial fees, 9.7 white = its own restaurants' sales, 0.6 grey = other: the answer chapter II gives), the other 112.5 fade; $26.9B MCDONALD'S REVENUE lands",
+     "typed": "$26.9B · MCDONALD'S REVENUE"
+    },
+    {
+     "id": 20,
+     "text": "About 19 cents of every dollar.",
+     "spoken": "About nineteen cents of every dollar.",
+     "hero": "ch1 F: 19¢ lands on 'nineteen': OF EACH $1 SPENT",
+     "typed": "19¢ · OF EACH $1 SPENT",
+     "gap_after": 0.7
+    },
+    {
+     "id": 21,
+     "text": "So where does that $27 billion come from?",
+     "spoken": "So where does that twenty-seven billion come from?",
+     "hero": "ch1 F: a teal ? beside the wall on 'where'; the teal arrow out to the right along the road on 'from', into the turn (U1: I · WHO RUNS IT / 45,356 RESTAURANTS · ≈ 95% FRANCHISED / MCDONALD'S REVENUE: 19¢ OF EACH $1 SPENT, then J2)",
+     "typed": "?",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T02_where_the_money_comes_from",
+   "lines": [
+    {
+     "id": 22,
+     "text": "McDonald's revenue comes from three places.",
+     "spoken": "McDonald's revenue comes from three places.",
+     "hero": "ch2 A: the 26.9 lifted blocks of 1F carried over and sorted into three piles by material (plan)",
+     "typed": ""
+    },
+    {
+     "id": 23,
+     "text": "Fees from franchisees: $16.5 billion, about 62%.",
+     "spoken": "Fees from franchisees: sixteen and a half billion dollars, about sixty-two percent.",
+     "hero": "ch2 A: FRANCHISEE FEES $16.5B · 62% (plan)",
+     "typed": "$16.5B · 62%"
+    },
+    {
+     "id": 24,
+     "text": "Sales at the restaurants it runs itself: $9.7 billion, about 36%.",
+     "spoken": "Sales at the restaurants it runs itself: nine point seven billion, about thirty-six percent.",
+     "hero": "ch2 A: OWN RESTAURANTS' SALES $9.7B · 36% (white foam blocks) (plan)",
+     "typed": "$9.7B · 36%"
+    },
+    {
+     "id": 25,
+     "text": "And a small slice of other revenue, mostly technology fees and brand licensing.",
+     "spoken": "And a small slice of other revenue, mostly technology fees and brand licensing.",
+     "hero": "ch2 B: OTHER $0.6B (grey card) (plan)",
+     "typed": "$0.6B"
+    },
+    {
+     "id": 26,
+     "text": "That's fees from about 43,000 restaurants it doesn't run, and sales from 2,000 it does.",
+     "spoken": "That's fees from about forty-three thousand restaurants it doesn't run, and sales from two thousand it does.",
+     "hero": "ch2 B: 43,317 FRANCHISED vs 2,039 RUN BY MCDONALD'S (plan)",
+     "typed": "43,317 · 2,039"
+    },
+    {
+     "id": 27,
+     "text": "Now split those franchise fees.",
+     "spoken": "Now split those franchise fees.",
+     "hero": "ch2 C: the 16.5 fee blocks split by material (plan)",
+     "typed": ""
+    },
+    {
+     "id": 28,
+     "text": "Rent: $10.4 billion.",
+     "spoken": "Rent: ten point four billion dollars.",
+     "hero": "ch2 C: RENT $10.4B (teal acrylic) (plan)",
+     "typed": "$10.4B"
+    },
+    {
+     "id": 29,
+     "text": "Royalties, a percentage of every sale: $6 billion.",
+     "spoken": "Royalties, a percentage of every sale: six billion.",
+     "hero": "ch2 C: ROYALTIES $6.0B (basswood) (plan)",
+     "typed": "$6.0B"
+    },
+    {
+     "id": 30,
+     "text": "And initial fees, paid when a restaurant opens or a franchise is granted: just $88 million.",
+     "spoken": "And initial fees, paid when a restaurant opens or a franchise is granted: just eighty-eight million.",
+     "hero": "ch2 D: INITIAL FEES $88M (a sliver of a block) (plan)",
+     "typed": "$88M"
+    },
+    {
+     "id": 31,
+     "text": "So rent alone is about 63% of what franchisees pay.",
+     "spoken": "So rent alone is about sixty-three percent of what franchisees pay.",
+     "hero": "ch2 E: 63% OF FEES (plan)",
+     "typed": "63%"
+    },
+    {
+     "id": 32,
+     "text": "And nearly four in ten dollars of all McDonald's revenue.",
+     "spoken": "And nearly four in ten dollars of all McDonald's revenue.",
+     "hero": "ch2 E: 39% OF ALL REVENUE (plan)",
+     "typed": "39%"
+    },
+    {
+     "id": 33,
+     "text": "Rent even topped the combined sales of all the restaurants McDonald's runs itself.",
+     "spoken": "Rent even topped the combined sales of all the restaurants McDonald's runs itself.",
+     "hero": "ch2 F: two towers on one scale: RENT $10.4B vs OWN RESTAURANTS' SALES $9.7B (plan)",
+     "typed": "$10.4B · $9.7B",
+     "gap_after": 0.7
+    },
+    {
+     "id": 34,
+     "text": "But revenue isn't profit. So which part does McDonald's actually keep?",
+     "spoken": "But revenue isn't profit. So which part does McDonald's actually keep?",
+     "hero": "ch2 F: ? and the arrow out (left) into the turn (plan)",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T03_what_it_keeps",
+   "lines": [
+    {
+     "id": 35,
+     "text": "Take the restaurants McDonald's runs: $9.7 billion in sales.",
+     "spoken": "Take the restaurants McDonald's runs: nine point seven billion in sales.",
+     "hero": "ch3 A: OWN RESTAURANTS $9.7B as white blocks (plan)",
+     "typed": "$9.7B"
+    },
+    {
+     "id": 36,
+     "text": "Minus about $3 billion for food and paper.",
+     "spoken": "Minus about three billion for food and paper.",
+     "hero": "ch3 A: −$3.0B FOOD & PAPER (plan)",
+     "typed": "−$3.0B"
+    },
+    {
+     "id": 37,
+     "text": "Minus $2.9 billion for staff.",
+     "spoken": "Minus two point nine billion for staff.",
+     "hero": "ch3 B: −$2.9B STAFF (plan)",
+     "typed": "−$2.9B"
+    },
+    {
+     "id": 38,
+     "text": "Minus $2.4 billion for occupancy and other costs.",
+     "spoken": "Minus two point four billion for occupancy and other costs.",
+     "hero": "ch3 B: −$2.4B OCCUPANCY & OTHER (plan)",
+     "typed": "−$2.4B"
+    },
+    {
+     "id": 39,
+     "text": "What's left: $1.4 billion.",
+     "spoken": "What's left: one point four billion dollars.",
+     "hero": "ch3 B: $1.4B LEFT (plan)",
+     "typed": "$1.4B"
+    },
+    {
+     "id": 40,
+     "text": "About 15 cents on the dollar.",
+     "spoken": "About fifteen cents on the dollar.",
+     "hero": "ch3 C: 14.7% (plan)",
+     "typed": "14.7%"
+    },
+    {
+     "id": 41,
+     "text": "That's the burger business: busy, real, and thin.",
+     "spoken": "That's the burger business: busy, real, and thin.",
+     "hero": "ch3 C: P05 (a burger, a photo) (plan)",
+     "typed": ""
+    },
+    {
+     "id": 42,
+     "text": "A price war, a jump in wages, or pricier beef lands right here.",
+     "spoken": "A price war, a jump in wages, or pricier beef lands right here.",
+     "hero": "ch3 C: three pressures on the thin margin (plan)",
+     "typed": ""
+    },
+    {
+     "id": 43,
+     "text": "That year, margins at its own US restaurants fell 14%, under what it called ongoing inflationary cost pressures.",
+     "spoken": "That year, margins at its own US restaurants fell fourteen percent, under what it called ongoing inflationary cost pressures.",
+     "hero": "ch3 C: US COMPANY-OPERATED MARGINS $417M -> $360M, −14% (2024 -> 2025) (plan)",
+     "typed": "−14%"
+    },
+    {
+     "id": 44,
+     "text": "Now the franchise side: $16.5 billion in fees.",
+     "spoken": "Now the franchise side: sixteen and a half billion dollars in fees.",
+     "hero": "ch3 D: FEES $16.5B (plan)",
+     "typed": "$16.5B"
+    },
+    {
+     "id": 45,
+     "text": "The main cost is the property itself: $2.6 billion of leases and depreciation.",
+     "spoken": "The main cost is the property itself: two point six billion of leases and depreciation.",
+     "hero": "ch3 D: −$2.6B OCCUPANCY (plan)",
+     "typed": "−$2.6B"
+    },
+    {
+     "id": 46,
+     "text": "No food to buy. No crew to pay.",
+     "spoken": "No food to buy. No crew to pay.",
+     "hero": "ch3 D: no kitchen costs on the franchise side (plan)",
+     "typed": ""
+    },
+    {
+     "id": 47,
+     "text": "What's left is $13.9 billion. A margin of about 84%.",
+     "spoken": "What's left is thirteen point nine billion. A margin of about eighty-four percent.",
+     "hero": "ch3 E: $13.9B · 84% (plan)",
+     "typed": "$13.9B · 84%"
+    },
+    {
+     "id": 48,
+     "text": "Same arches. Very different math.",
+     "spoken": "Same arches. Very different math.",
+     "hero": "ch3 E: 15% vs 84% side by side (plan)",
+     "typed": "15% · 84%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 49,
+     "text": "So franchisees bring in about 62% of revenue,",
+     "spoken": "So franchisees bring in about sixty-two percent of revenue,",
+     "hero": "ch3 F: 62% OF REVENUE (plan)",
+     "typed": "62%"
+    },
+    {
+     "id": 50,
+     "text": "but about 90% of restaurant margin, the annual report says.",
+     "spoken": "but about ninety percent of restaurant margin, the annual report says.",
+     "hero": "ch3 F: ≈ 90% OF MARGIN (plan)",
+     "typed": "≈ 90%"
+    },
+    {
+     "id": 51,
+     "text": "Which raises the real question: what exactly are they paying rent for?",
+     "spoken": "Which raises the real question: what exactly are they paying rent for?",
+     "hero": "ch3 F: ? and the arrow out (right) into the turn (plan)",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T04_the_landlord",
+   "lines": [
+    {
+     "id": 52,
+     "text": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
+     "spoken": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
+     "hero": "ch4 A: P01 again / a model of one restaurant lot (plan)",
+     "typed": ""
+    },
+    {
+     "id": 53,
+     "text": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
+     "spoken": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
+     "hero": "ch4 A: the site in teal (plan)",
+     "typed": ""
+    },
+    {
+     "id": 54,
+     "text": "And it rents the site to the franchisee.",
+     "spoken": "And it rents the site to the franchisee.",
+     "hero": "ch4 A: rent arrow (plan)",
+     "typed": ""
+    },
+    {
+     "id": 55,
+     "text": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
+     "spoken": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
+     "hero": "ch4 B: SONNEBORN · FIRST PRESIDENT (plan)",
+     "typed": ""
+    },
+    {
+     "id": 56,
+     "text": "A famous quote is widely attributed to him. No original record of it has been found.",
+     "spoken": "A famous quote is widely attributed to him. No original record of it has been found.",
+     "hero": "ch4 B: the quote on screen with WIDELY ATTRIBUTED TO HARRY SONNEBORN · NO PRIMARY RECORD FOUND (plan)",
+     "typed": "WIDELY ATTRIBUTED TO HARRY SONNEBORN · NO PRIMARY RECORD FOUND",
+     "gap_after": 0.6
+    },
+    {
+     "id": 57,
+     "text": "The filings are clearer.",
+     "spoken": "The filings are clearer.",
+     "hero": "ch4 C (plan)",
+     "typed": ""
+    },
+    {
+     "id": 58,
+     "text": "In the markets it manages directly, McDonald's owns about 56% of the land under its restaurants.",
+     "spoken": "In the markets it manages directly, McDonald's owns about fifty-six percent of the land under its restaurants.",
+     "hero": "ch4 C: 56% OF THE LAND (plan)",
+     "typed": "56%"
+    },
+    {
+     "id": 59,
+     "text": "And about 80% of the buildings.",
+     "spoken": "And about eighty percent of the buildings.",
+     "hero": "ch4 C: 80% OF THE BUILDINGS (plan)",
+     "typed": "80%"
+    },
+    {
+     "id": 60,
+     "text": "On land McDonald's leases, the lease usually runs around twenty years.",
+     "spoken": "On land McDonald's leases, the lease usually runs around twenty years.",
+     "hero": "ch4 C: LEASES ≈ 20 YEARS (plan)",
+     "typed": ""
+    },
+    {
+     "id": 61,
+     "text": "On the balance sheet, at original cost: $8.2 billion of land.",
+     "spoken": "On the balance sheet, at original cost: eight point two billion dollars of land.",
+     "hero": "ch4 D: LAND $8.2B (plan)",
+     "typed": "$8.2B"
+    },
+    {
+     "id": 62,
+     "text": "$22.2 billion of buildings on land it owns.",
+     "spoken": "Twenty-two point two billion of buildings on land it owns.",
+     "hero": "ch4 D: $22.2B (plan)",
+     "typed": "$22.2B"
+    },
+    {
+     "id": 63,
+     "text": "$15.5 billion of buildings on land it leases.",
+     "spoken": "Fifteen and a half billion of buildings on land it leases.",
+     "hero": "ch4 D: $15.5B (plan)",
+     "typed": "$15.5B"
+    },
+    {
+     "id": 64,
+     "text": "After depreciation, property and equipment is on the books at $28.2 billion.",
+     "spoken": "After depreciation, property and equipment is on the books at twenty-eight point two billion dollars.",
+     "hero": "ch4 E: $28.2B NET (plan)",
+     "typed": "$28.2B"
+    },
+    {
+     "id": 65,
+     "text": "Nearly half of all its assets.",
+     "spoken": "Nearly half of all its assets.",
+     "hero": "ch4 E: 47% OF $59.5B (plan)",
+     "typed": "47%",
+     "gap_after": 0.6
+    },
+    {
+     "id": 66,
+     "text": "And here's the clever part. A franchise usually lasts twenty years.",
+     "spoken": "And here's the clever part. A franchise usually lasts twenty years.",
+     "hero": "ch4 F: a 20-year timeline (plan)",
+     "typed": ""
+    },
+    {
+     "id": 67,
+     "text": "When it ends, McDonald's still controls the land and the building.",
+     "spoken": "When it ends, McDonald's still controls the land and the building.",
+     "hero": "ch4 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 68,
+     "text": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
+     "spoken": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
+     "hero": "ch4 F: three options (plan)",
+     "typed": ""
+    },
+    {
+     "id": 69,
+     "text": "So what does one restaurant actually pay, year after year?",
+     "spoken": "So what does one restaurant actually pay, year after year?",
+     "hero": "ch4 F: ? and the arrow out (left) into the turn (plan)",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T05_one_restaurants_checks",
+   "lines": [
+    {
+     "id": 70,
+     "text": "Here's an example. It's illustrative, not one real restaurant.",
+     "spoken": "Here's an example. It's illustrative, not one real restaurant.",
+     "hero": "ch5 A: AN ILLUSTRATIVE EXAMPLE (plan)",
+     "typed": ""
+    },
+    {
+     "id": 71,
+     "text": "Picture a US McDonald's selling $4 million of food a year.",
+     "spoken": "Picture a US McDonald's selling four million dollars of food a year.",
+     "hero": "ch5 A: $4M; P06 (a meal, a photo); a model lot of 400 parking spaces (ONE SPACE = $10,000 OF SALES) (plan)",
+     "typed": "$4M"
+    },
+    {
+     "id": 72,
+     "text": "That's close to the average for a franchised US restaurant, based on the annual report.",
+     "spoken": "That's close to the average for a franchised US restaurant, based on the annual report.",
+     "hero": "ch5 A: US AVERAGE ≈ $3.99M (plan)",
+     "typed": "$3.99M"
+    },
+    {
+     "id": 73,
+     "text": "The typical terms come from summaries of McDonald's franchise disclosure document.",
+     "spoken": "The typical terms come from summaries of McDonald's franchise disclosure document.",
+     "hero": "ch5 B: a franchise term sheet, RECREATION (plan)",
+     "typed": "RECREATION"
+    },
+    {
+     "id": 74,
+     "text": "A royalty of 4% of sales for most existing US restaurants. 5% for new ones since 2024.",
+     "spoken": "A royalty of four percent of sales for most existing US restaurants. Five percent for new ones since twenty twenty-four.",
+     "hero": "ch5 B: 4% · 5% IF NEW (plan)",
+     "typed": "4% · 5%"
+    },
+    {
+     "id": 75,
+     "text": "At least 4% for advertising. And a $45,000 fee at the start.",
+     "spoken": "At least four percent for advertising. And a forty-five thousand dollar fee at the start.",
+     "hero": "ch5 B: 4%+ · $45,000 (plan)",
+     "typed": "4%+ · $45,000"
+    },
+    {
+     "id": 76,
+     "text": "Rent is also a share of sales, and it varies a lot by site.",
+     "spoken": "Rent is also a share of sales, and it varies a lot by site.",
+     "hero": "ch5 B: RENT: ? (plan)",
+     "typed": ""
+    },
+    {
+     "id": 77,
+     "text": "So how much rent is typical?",
+     "spoken": "So how much rent is typical?",
+     "hero": "ch5 C (plan)",
+     "typed": ""
+    },
+    {
+     "id": 78,
+     "text": "In the US, everything franchisees paid McDonald's came to about 14.2% of their sales.",
+     "spoken": "In the US, everything franchisees paid McDonald's came to about fourteen point two percent of their sales.",
+     "hero": "ch5 C: $7.37B ÷ $51.9B = 14.2% (plan)",
+     "typed": "14.2%"
+    },
+    {
+     "id": 79,
+     "text": "Take out a 4% royalty, and rent is roughly 10%. That's an estimate, not a quoted rate.",
+     "spoken": "Take out a four percent royalty, and rent is roughly ten percent. That's an estimate, not a quoted rate.",
+     "hero": "ch5 C: − 4% ≈ 10% ESTIMATE (plan)",
+     "typed": "≈ 10%"
+    },
+    {
+     "id": 80,
+     "text": "As a cross-check, rent worldwide was about 11% of conventional franchisees' sales.",
+     "spoken": "As a cross-check, rent worldwide was about eleven percent of conventional franchisees' sales.",
+     "hero": "ch5 C: $10.4B ÷ $93.8B ≈ 11% (plan)",
+     "typed": "≈ 11%"
+    },
+    {
+     "id": 81,
+     "text": "So, for this $4 million restaurant: a 4% royalty is $160,000.",
+     "spoken": "So, for this four million dollar restaurant: a four percent royalty is a hundred and sixty thousand dollars.",
+     "hero": "ch5 D: 16 spaces = $160K (plan)",
+     "typed": "$160K"
+    },
+    {
+     "id": 82,
+     "text": "About 10% rent: $400,000.",
+     "spoken": "About ten percent rent: four hundred thousand.",
+     "hero": "ch5 D: 40 spaces = $400K (plan)",
+     "typed": "$400K"
+    },
+    {
+     "id": 83,
+     "text": "4% for advertising: another $160,000, which funds marketing.",
+     "spoken": "Four percent for advertising: another hundred and sixty thousand, which funds marketing.",
+     "hero": "ch5 D: 16 spaces = $160K (plan)",
+     "typed": "$160K"
+    },
+    {
+     "id": 84,
+     "text": "That leaves about $3.28 million for everything else.",
+     "spoken": "That leaves about three point two eight million for everything else.",
+     "hero": "ch5 D: 328 spaces = $3.28M (plan)",
+     "typed": "$3.28M"
+    },
+    {
+     "id": 85,
+     "text": "McDonald's part, royalty plus rent, is about $560,000 a year.",
+     "spoken": "McDonald's part, royalty plus rent, is about five hundred and sixty thousand dollars a year.",
+     "hero": "ch5 E: $560K A YEAR (plan)",
+     "typed": "$560K"
+    },
+    {
+     "id": 86,
+     "text": "About $47,000 a month. Roughly $1,500, every single day.",
+     "spoken": "About forty-seven thousand a month. Roughly fifteen hundred dollars, every single day.",
+     "hero": "ch5 E: $46,667 A MONTH · $1,534 A DAY (pays off 1B's tease) (plan)",
+     "typed": "$46,667 · $1,534",
+     "gap_after": 0.9
+    },
+    {
+     "id": 87,
+     "text": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
+     "spoken": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
+     "hero": "ch5 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 88,
+     "text": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
+     "spoken": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
+     "hero": "ch5 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 89,
+     "text": "And notice what McDonald's is paid on: sales, not profit.",
+     "spoken": "And notice what McDonald's is paid on: sales, not profit.",
+     "hero": "ch5 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 90,
+     "text": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
+     "spoken": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
+     "hero": "ch5 F: ? and the arrow out (right) into the turn (plan)",
+     "typed": "",
+     "gap_after": 2.4
+    }
+   ]
+  },
+  {
+   "take": "T06_when_sales_fall",
+   "lines": [
+    {
+     "id": 91,
+     "text": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
+     "spoken": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
+     "hero": "ch6 A: 2020 VS 2019 (plan)",
+     "typed": "2020 VS 2019"
+    },
+    {
+     "id": 92,
+     "text": "Sales at McDonald's own restaurants fell about 14%.",
+     "spoken": "Sales at McDonald's own restaurants fell about fourteen percent.",
+     "hero": "ch6 A: −14% (plan)",
+     "typed": "−14%"
+    },
+    {
+     "id": 93,
+     "text": "Rent from franchisees fell only about 9%.",
+     "spoken": "Rent from franchisees fell only about nine percent.",
+     "hero": "ch6 A: −9% (plan)",
+     "typed": "−9%"
+    },
+    {
+     "id": 94,
+     "text": "Profit shows it more. Margins at its own restaurants fell 30%.",
+     "spoken": "Profit shows it more. Margins at its own restaurants fell thirty percent.",
+     "hero": "ch6 B: −30% (plan)",
+     "typed": "−30%"
+    },
+    {
+     "id": 95,
+     "text": "Franchised margins fell about 10%. The landlord's own costs barely moved.",
+     "spoken": "Franchised margins fell about ten percent. The landlord's own costs barely moved.",
+     "hero": "ch6 B: −10% (plan)",
+     "typed": "−10%"
+    },
+    {
+     "id": 96,
+     "text": "Since then, rent has climbed every single year, to $10.4 billion.",
+     "spoken": "Since then, rent has climbed every single year, to ten point four billion.",
+     "hero": "ch6 C: towers of rent blocks by year, 2019-2025 (plan)",
+     "typed": "$10.4B"
+    },
+    {
+     "id": 97,
+     "text": "And there's a floor: existing deals set a minimum rent of about $3 billion a year.",
+     "spoken": "And there's a floor: existing deals set a minimum rent of about three billion dollars a year.",
+     "hero": "ch6 C: ≈ $3B A YEAR (plan)",
+     "typed": "≈ $3B"
+    },
+    {
+     "id": 98,
+     "text": "$31.5 billion over the life of those deals.",
+     "spoken": "Thirty-one and a half billion over the life of those deals.",
+     "hero": "ch6 C: $31.5B (plan)",
+     "typed": "$31.5B",
+     "gap_after": 0.6
+    },
+    {
+     "id": 99,
+     "text": "But a landlord is only as strong as its tenants. The annual report says so itself.",
+     "spoken": "But a landlord is only as strong as its tenants. The annual report says so itself.",
+     "hero": "ch6 D: the 10-K risk factor quote (plan)",
+     "typed": ""
+    },
+    {
+     "id": 100,
+     "text": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
+     "spoken": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
+     "hero": "ch6 D: CNBC · MAY 21, 2024 (plan)",
+     "typed": "CNBC · MAY 21, 2024"
+    },
+    {
+     "id": 101,
+     "text": "Then Extra Value Meals came back, at least 15% off.",
+     "spoken": "Then Extra Value Meals came back, at least fifteen percent off.",
+     "hero": "ch6 D: FORTUNE · SEP 2, 2025 (plan)",
+     "typed": "15%+"
+    },
+    {
+     "id": 102,
+     "text": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early 2026.",
+     "spoken": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early twenty twenty-six.",
+     "hero": "ch6 D: Q3 2025 CALL (plan)",
+     "typed": "HALF"
+    },
+    {
+     "id": 103,
+     "text": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
+     "spoken": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
+     "hero": "ch6 E: P07 (menu boards, a photo) (plan)",
+     "typed": ""
+    },
+    {
+     "id": 104,
+     "text": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
+     "spoken": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
+     "hero": "ch6 E (plan)",
+     "typed": ""
+    },
+    {
+     "id": 105,
+     "text": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
+     "spoken": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
+     "hero": "ch6 E: Q3 2025 (plan)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 106,
+     "text": "So what can you take from all this? Three lessons.",
+     "spoken": "So what can you take from all this? Three lessons.",
+     "hero": "ch6 F: three lessons (plan)",
+     "typed": ""
+    },
+    {
+     "id": 107,
+     "text": "One: judge income by what you keep, not by what comes in.",
+     "spoken": "One: judge income by what you keep, not by what comes in.",
+     "hero": "ch6 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 108,
+     "text": "Its own restaurants brought in 36% of revenue, but only about 9% of restaurant margin.",
+     "spoken": "Its own restaurants brought in thirty-six percent of revenue, but only about nine percent of restaurant margin.",
+     "hero": "ch6 F: 36% vs ≈ 9% (plan)",
+     "typed": "36% · ≈ 9%"
+    },
+    {
+     "id": 109,
+     "text": "Before you chase a bigger side hustle, check its margin.",
+     "spoken": "Before you chase a bigger side hustle, check its margin.",
+     "hero": "ch6 F (plan)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 110,
+     "text": "Two: build your fixed costs on your floor, not your best month.",
+     "spoken": "Two: build your fixed costs on your floor, not your best month.",
+     "hero": "ch6 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 111,
+     "text": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+     "spoken": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+     "hero": "ch6 F (plan)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 112,
+     "text": "Three: add up every percentage before you sign.",
+     "spoken": "Three: add up every percentage before you sign.",
+     "hero": "ch6 F (plan)",
+     "typed": ""
+    },
+    {
+     "id": 113,
+     "text": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
+     "spoken": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
+     "hero": "ch6 F (plan)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 114,
+     "text": "In the example, royalty, rent and advertising took 18% of sales before a single bun was bought.",
+     "spoken": "In the example, royalty, rent and advertising took eighteen percent of sales before a single bun was bought.",
+     "hero": "ch6 F: 4% + ≈10% + 4% = 18% (plan); then the lift-off",
+     "typed": "18%",
+     "gap_after": 3.2
+    },
+    {
+     "id": 115,
+     "text": "So, burger company or landlord? Honestly, both.",
+     "spoken": "So, burger company or landlord? Honestly, both.",
+     "hero": "FINALE: the whole site model; the lit route (plan)",
+     "typed": ""
+    },
+    {
+     "id": 116,
+     "text": "The burgers make the sales. And the sales pay the rent.",
+     "spoken": "The burgers make the sales. And the sales pay the rent.",
+     "hero": "FINALE: (plan)",
+     "typed": "",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of L016_mcdonalds, 'How McDonald's Really Makes Money' (owner order 15 Dec 2026: no new research; owner order for this film 25 Dec 2026: OLD RESEARCH ONLY). Every number, date, quote and source comes from pipeline/specs/L016_mcdonalds.py and .json (sources checked there on 2026-12-02); nothing was added. Its constants, derived values and every factual assert (lines 50-168) are copied verbatim into films/L027_mcdonalds/facts.py (the MODEL BLOCK), with its docstring, LOOPS, SOURCES and DESCRIPTION; every on-screen and spoken figure is computed and asserted there (python3 facts.py).",
+  "OLD SPEC (verbatim): Sources (checked 2026-12-02). McDonald's fiscal year = calendar year. Dollar figures in $ millions unless noted.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [K25] McDonald's Form 10-K for 2025 (filed Feb 24, 2026): revenues 2025: franchised restaurants $16,548 (rents $10,442, royalties $6,018, initial fees $88), sales by Company-owned and operated restaurants $9,690, other revenues $647, total $26,885; franchised sales $129,675 (conventional franchised $93,761; US $51,946); US franchised revenues $7,371; restaurant margins: franchised $13,930 (= franchised revenues less franchised occupancy $2,618), Company- operated $1,422 (sales less food & paper $3,006, payroll & benefits $2,905, occupancy & other $2,358); \"Franchised margins represented approximately 90% of restaurant margin dollars\"; US Company-operated margins $360 vs $417 (-14%), \"ongoing inflationary cost pressures\"; restaurants at year end 45,356: conventional franchised 22,570, developmental licensed 9,675, foreign affiliated 11,072 (affiliates \"primarily China and Japan\"), Company-owned and operated 2,039; \"approximately 95%\" franchised (US 95%); US restaurants 13,706; over 150,000 Company employees; \"over two million\" people work in franchised restaurants; \"owned approximately 56% of the land and approximately 80% of the buildings for restaurants in its consolidated markets\"; property & equipment at cost: land $8,169, buildings on owned land $22,202, buildings on leased land $15,506, equipment/signs/seating $2,954, other $459 = $49,290; net $28,241; total assets $59,515; franchise arrangements generally 20 years, at the end McDonald's \"maintains control of the underlying real estate and building\" and can re-sign, pick a different franchisee or close; franchisees generally pay property taxes, insurance and site maintenance; minimum rent payments due under existing conventional franchise arrangements: 2026 $3,045, total $31,451; restaurant leases generally 20 years; long-term debt $39,973; interest expense $1,582; operating income $12,393; net income $8,563; risk factor: success \"relies to a large degree on the financial success and cooperation of our franchisees\".",
+  "OLD SPEC SOURCE COMMENT (verbatim): [K22] McDonald's 10-K for 2022: rents 2020/2021/2022 $6,844.7 / $8,381.1 / $9,045.7; Company-operated sales 2021/2022 $9,787 / $8,748.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [K20] McDonald's 10-K for 2020: 2019 -> 2020 Company-operated sales $9,421 -> $8,139; franchised revenues $11,656 -> $10,726; rents $7,500.2 -> $6,844.7; franchised margins $9,455 -> $8,519; Company-operated margins $1,660 -> $1,158. [K25] rents 2023/2024 $9,840 / $10,017; Company-operated sales 2023/2024 $9,742 / $9,782.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [RD]  Restaurant Dive (Sept 22, 2023): royalty for new US franchised restaurants raised from 4% to 5% from Jan 1, 2024 (not for existing operators re-signing; applies to new restaurants, relocations, some sales).",
+  "OLD SPEC SOURCE COMMENT (verbatim): [FDD] McDonald's Franchise Disclosure Document as summarised by Entrepreneur (data as of Jul 31, 2024) and Franchise Chatter (2026 FDD review): initial franchise fee $45,000; advertising \"not less than 4%\" of gross sales; 20-year term. (Secondary summaries of the FDD; McDonald's own site blocks automated fetches.)",
+  "OLD SPEC SOURCE COMMENT (verbatim): [CNBC] CNBC (May 21, 2024, before the June 25 launch): the National Owners Association, a franchisee group, said the $5 meal deal could not be sustained without company investment. Fortune (Sept 2, 2025): Extra Value Meals from Sept 8, 2025, 15% less than buying items separately; $5 Meal Deal launched June 2024.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [Q325] McDonald's Q3 2025 earnings call (Nov 5, 2025; transcript via The Motley Fool): CFO Ian Borden: \"a minimum discount level of 15%, and we're co-investing half of that reduction\"; half covered Sept-Dec 2025 (~$75M in Q4), smaller different support in Q1 2026, then ends; CFO separately said 'high single digit'; CEO: QSR traffic from lower-income consumers \"declining nearly double digits\" in Q3 2025.",
+  "OLD SPEC SOURCE COMMENT (verbatim): [HS]  Harry Sonneborn, McDonald's first president (1959-1967), proposed owning the land under restaurants and leasing it to franchisees (Ray Kroc, \"Grinding It Out\", 1977; Chicago Tribune obituary, Oct 6, 1992, via Wikipedia: appointed first president and CEO in 1959). The line \"We are not technically in the food business. We are in the real estate business\" is widely attributed to him in later retellings; we found no primary record, so the video labels it as such.",
+  "OLD SPEC SOURCE COMMENT (verbatim): Left out: average franchisee profit, total investment to open (secondary sources disagree), exact US rent rate (10-K does not split US rent from royalties; the example's 10% is derived and labelled as an estimate).",
+  "HONESTY NOTES (the old spec's, kept on screen and in the description): figures are McDonald's 10-K filings ('2025', 'end of 2025') unless stated; 'margin' = restaurant margin as defined in the 10-K; the $4 million restaurant is an ILLUSTRATIVE example (US franchised average about $3.99M = US franchised sales $51,946M / (13,706 restaurants × 95%)); the ~10% rent rate is an ESTIMATE (US franchised revenues $7,371M / US franchised sales $51,946M = 14.19%, minus the 4% royalty), real rent varies by site (cross-check in the old spec: rent $10,442M / conventional franchised sales $93,761M = 11.1%); fee terms come from SUMMARIES of the Franchise Disclosure Document (Entrepreneur, Franchise Chatter) and Restaurant Dive; the Sonneborn line is WIDELY ATTRIBUTED, NO PRIMARY RECORD FOUND (the screen says so); the value-menu tension is reported with both sides (the franchisee group's warning, McDonald's co-investment of half the discount, and the CEO's stated reason); no stock recommendation, not affiliated with McDonald's; documents drawn in code are labelled RECREATION.",
+  "DATING (as the old spec states it; the film airs Wed 6 Jan 2027): McDonald's fiscal year = calendar year; 2025 figures from the 10-K for 2025 (filed Feb 24, 2026); restaurants 'at year end' = end of 2025; minimum rents due 2026 $3,045M / 2027 $2,943M / total $31,451M under existing conventional franchise arrangements; history: rents 2019-2025 ($7,500.2M, $6,844.7M, $8,381.1M, $9,045.7M, $9,840M, $10,017M, $10,442M; 10-Ks for 2020, 2022, 2025); royalty for new US restaurants 4% -> 5% from Jan 1, 2024 (Restaurant Dive, Sep 22, 2023); CNBC May 21, 2024; Fortune Sep 2, 2025 (Extra Value Meals from Sep 8, 2025); Q3 2025 call Nov 5, 2025. Every figure carries its date on screen. The voice says a year only in chapter I (2025) and then only forward (2024 in V, 2026 in VI; the pandemic year 2020 is on screen, not in the voice), so the beats lint stays clean.",
+  "ARITHMETIC, chapter I (facts.py asserts each): rent $10,442M > royalties $6,018M (by $4.4B); systemwide sales $139,365M = franchised sales $129,675M + company-operated sales $9,690M ('about a hundred and thirty-nine billion'); revenue $26,885M ('just under twenty-seven billion') = 19.3% of systemwide ('about nineteen cents of every dollar'); restaurants 45,356 = 22,570 conventional + 9,675 developmental licensed + 11,072 foreign affiliated + 2,039 company-operated; franchised 43,317 = 95.5% ('about ninety-five percent'); over 2,000,000 people in franchised restaurants vs over 150,000 company employees ('about a hundred and fifty thousand, offices included'); the units: ONE BLOCK = $1 BILLION (10.44 teal rent blocks, 6.02 basswood royalty blocks, 139.37 foam blocks of systemwide sales, 26.89 lifted for revenue), ONE MODEL = 1% of restaurants (95.5 basswood + 4.5 white), ONE FIGURE = 100,000 PEOPLE (20 + 1.5); the tease $1,534 a day = ($160,000 + $400,000) / 365 ('about fifteen hundred dollars').",
+  "ARITHMETIC, chapters II-III: franchised revenues $16,548M = rents $10,442M + royalties $6,018M + initial fees $88M = 61.5% of revenue ('about sixty-two'); company-operated sales $9,690M = 36.0% ('about thirty-six'); other $647M; rent / franchise fees 63.1% ('about sixty-three'), rent / revenue 38.8% ('nearly four in ten'); rent $10,442M > company-operated sales $9,690M (line 33, arithmetic on the same 10-K figures); franchised restaurants 43,317 ('about forty-three thousand') vs 2,039; company-operated margin $1,422M = $9,690M − food & paper $3,006M − payroll & benefits $2,905M − occupancy & other $2,358M (± $1M rounding, as the old spec asserts) = 14.7% ('about fifteen cents on the dollar'); US company-operated margins $417M (2024) -> $360M (2025) = −13.7% ('fell fourteen percent'), 'ongoing inflationary cost pressures'; franchised margin $13,930M = $16,548M − franchised occupancy $2,618M = 84.2%; franchised share of restaurant margin $13,930M / $15,351M = 90.7% ('about ninety'; the 10-K: 'approximately 90%'), company-operated 9.3% ('about nine').",
+  "ARITHMETIC, chapters IV-V: land owned about 56%, buildings about 80% (consolidated markets); property & equipment at cost: land $8,169M, buildings on owned land $22,202M, buildings on leased land $15,506M, equipment etc. $2,954M, other $459M = $49,290M; net $28,241M / total assets $59,515M = 47.5% ('nearly half'); franchise term generally 20 years; restaurant leases generally 20 years. The example (illustrative): sales $4,000,000; royalty 4% = $160,000; rent ~10% (estimate) = $400,000; advertising at least 4% = $160,000 (funds marketing, not McDonald's revenue); left $3,280,000; to McDonald's $560,000 a year = $46,667 a month ('about forty-seven thousand') = $1,534 a day ('roughly fifteen hundred dollars'); royalty + rent + advertising = 18% of sales; planned unit ONE PARKING SPACE = $10,000 OF SALES (400 spaces = $4M: 16 royalty + 40 rent + 16 advertising + 328 left).",
+  "ARITHMETIC, chapter VI: 2019 -> 2020: company-operated sales $9,421M -> $8,139M = −13.6% ('about fourteen'); rents $7,500.2M -> $6,844.7M = −8.7% ('about nine'); franchised revenues −8.0%; company-operated margins $1,660M -> $1,158M = −30.2% ('thirty percent'); franchised margins $9,455M -> $8,519M = −9.9% ('about ten'); franchised occupancy costs $2,201M -> $2,207M ('barely moved'); rents rose every year 2020 -> 2025 to $10,442M; minimum rents about $3 billion a year (2026 $3,045M, 2027 $2,943M), $31,451M in total ('thirty-one and a half billion'); Extra Value Meals at least 15% off, McDonald's co-investing half (Q3 2025 call: half covered Sept-Dec 2025, about $75M in Q4, smaller different support in Q1 2026, then it ends); lesson one: 36% of revenue, about 9% of restaurant margin; lesson three: 4% + ~10% + 4% = 18% of sales.",
+  "QUOTES (only words really written or said): the 10-K risk factor 'relies to a large degree on the financial success and cooperation of our franchisees' (10-K for 2025); 'Franchised margins represented approximately 90% of restaurant margin dollars' (10-K for 2025); 'ongoing inflationary cost pressures' (10-K for 2025); CFO Ian Borden on the Q3 2025 call: 'a minimum discount level of 15%, and we're co-investing half of that reduction'; CEO: lower-income QSR traffic 'declining nearly double digits' (Q3 2025). Harry Sonneborn's 'We are not technically in the food business. We are in the real estate business' is WIDELY ATTRIBUTED with no primary record found: on screen only with that label, never spoken as his words.",
+  "WHAT CHANGED FROM THE OLD VIDEO: 7 chapters -> 6 ('The risks' and 'Three lessons' merged into VI 'When sales fall, and three lessons'; the old 'Why rent is steadier' opens VI). Cut: the 'Chapter n.' lines, every 'we / our' (the narrator says 'this example', 'an estimate'), the subscribe line, the old flywheel scene ('That's the machine...'), the long-term debt / interest line, the old founder detail beyond one line on Sonneborn's idea (a Short on Ray Kroc airs Sat 2 Jan 2027). Added (arithmetic on the old facts only): rent topped the sales of the restaurants McDonald's runs (II), the restaurant counts behind fees vs sales (II), the US company-operated margin drop as the example of a thin margin (III; old VI), the 11% cross-check of the rent estimate (V; the old spec's own assert), the landlord's occupancy costs barely moving in 2020 (VI; the old spec's own assert).",
+  "STORY: the hook ($10.4B of rent in 2025, more than royalties; 'a burger company, or a landlord that sells burgers?'; the annual report line by line; the tease: one example restaurant pays about $1,500 a day, paid off in V); I who runs the restaurants (45,356, about 95% franchised, 2,039 run by McDonald's, over 2 million people in franchised restaurants vs about 150,000 staff, three kinds of franchise; loop: '$139B spent, $27B of revenue: where does it come from?'); II where the money comes from (fees 62%, own sales 36%, other; rent $10.4B, royalties $6.0B, initial fees $88M; rent 63% of fees, nearly 4 in 10 of revenue; rent topped its own restaurants' sales; loop: which part does it keep?); III what it keeps (15% vs 84% margins, 90% of margin from franchisees; loop: what are they paying rent for?); IV the landlord (the site, Sonneborn's idea, the attributed quote labelled, 56% / 80%, $8.2B / $22.2B / $15.5B, $28.2B = nearly half of assets, 20-year term and who controls the site after; loop: what does one restaurant pay?); V one restaurant's checks (the $4M example, terms, the 10% estimate and its 11% cross-check, $160K / $400K / $160K / $3.28M, $560K a year = $1,534 a day, paid on sales not profit; loop: when sales fall?); VI when sales fall (2020: −14% vs −9%, margins −30% vs −10%, rent up every year since, the minimum-rent floor, 'only as strong as its tenants', the value-menu tension, both sides; three lessons); finale: 'burger company or landlord? Honestly, both. The burgers make the sales. And the sales pay the rent.'",
+  "PRONUNCIATION (Chatterbox + Whisper small.en and medium.en beam 5, scratchpad L027/tools/name_test.py, 25 Dec 2026): 'McDonald's', 'ten point four billion dollars', 'franchisee(s)', 'royalties', 'Harry Sonneborn' (small.en wrote 'Saunaborn', medium.en heard it right), 'Developmental licensees ... affiliates', 'forty-five thousand, three hundred fifty-six', 'Extra Value Meals', 'occupancy and depreciation' (small.en 'appreciation', medium.en right), 'franchise disclosure document', 'fifteen hundred dollars' all heard right; 'Ten-K' / 'ten K' heard '10K' (fine, but the voice says 'annual report' everywhere instead).",
+  "THE WORLD: THE SITE MODEL, an architect's model of an imaginary town (basswood base, grey-card roads, cork and flocked-grass parcels, lichen trees, small white generic restaurant models with drive-thru lanes and parking stalls, no logo or trade dress) on a dark worktable under one daylight lamp; the stations are white foam-board LOTS (lot tags 1A ... 6F) along ONE ROAD that runs through the whole model; the travelled road lights up teal behind the camera (fibre-optic studs) with a small white model van leading; chapter title plates are black acrylic, payoffs laser-engraved at each chapter's end. ONE accent: TEAL ACRYLIC (rent, the land, the key figure). Units: ONE BLOCK = $1 BILLION (massing blocks: teal acrylic = rent, basswood = royalties, white foam = sales at the restaurants McDonald's runs, grey card = other), ONE MODEL = 1% OF RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, ONE PARKING SPACE = $10,000 OF SALES (V). All drawn for this video; RECREATION labels on the 10-K table and any term sheet.",
+  "VOICE (25 Dec 2026, FINAL): Chatterbox, one take per chapter. First build: two lines really misheard on re-hearing with Whisper medium.en (beam 5): line 60 'Where it leases the land' (heard 'Where at least it's the land' by small.en and medium.en) -> 'On land McDonald's leases, the lease usually runs around twenty years.'; line 14 'rent their site from McDonald's' ('from' mumbled: small.en 'from' p 0.43, medium.en 'for' p 0.69) -> 'rent their site. Their landlord is McDonald's.' (the same fact: conventional franchisees rent the site from McDonald's, [K25]). Takes 1 and 4 re-voiced with --only; the other 37 lines came out identical. Breathing gaps added before the freeze (lines 20, 33, 48, 56, 65, 86, 98, 105, 109, 111, 113) so the film runs 8:01."
+ ]
+}

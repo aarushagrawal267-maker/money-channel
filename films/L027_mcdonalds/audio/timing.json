@@ -1,0 +1,1052 @@
+{
+  "total_duration": 481.217,
+  "lead_in": 0.4,
+  "tail_out": 9.171,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_who_runs_it",
+      "caption": "In 2025, McDonald's collected $10.4 billion in rent.",
+      "vo": "In twenty twenty-five, McDonald's collected ten point four billion dollars in rent.",
+      "start": 0.4,
+      "end": 4.459,
+      "duration": 4.059
+    },
+    {
+      "id": 2,
+      "scene": "T01_who_runs_it",
+      "caption": "That's more than it made in royalties on everything its franchisees sold.",
+      "vo": "That's more than it made in royalties on everything its franchisees sold.",
+      "start": 4.959,
+      "end": 8.114,
+      "duration": 3.155
+    },
+    {
+      "id": 3,
+      "scene": "T01_who_runs_it",
+      "caption": "So is McDonald's a burger company? Or a landlord that sells burgers?",
+      "vo": "So is McDonald's a burger company? Or a landlord that sells burgers?",
+      "start": 8.614,
+      "end": 12.017,
+      "duration": 3.404
+    },
+    {
+      "id": 4,
+      "scene": "T01_who_runs_it",
+      "caption": "Its own annual report answers that, line by line.",
+      "vo": "Its own annual report answers that, line by line.",
+      "start": 12.717,
+      "end": 15.555,
+      "duration": 2.838
+    },
+    {
+      "id": 5,
+      "scene": "T01_who_runs_it",
+      "caption": "Who runs the restaurants, where the money comes from, and who owns the ground underneath.",
+      "vo": "Who runs the restaurants, where the money comes from, and who owns the ground underneath.",
+      "start": 16.005,
+      "end": 19.661,
+      "duration": 3.655
+    },
+    {
+      "id": 6,
+      "scene": "T01_who_runs_it",
+      "caption": "And one restaurant's payments to McDonald's? About $1,500. Every single day.",
+      "vo": "And one restaurant's payments to McDonald's? About fifteen hundred dollars. Every single day.",
+      "start": 20.111,
+      "end": 25.026,
+      "duration": 4.916
+    },
+    {
+      "id": 7,
+      "scene": "T01_who_runs_it",
+      "caption": "At the end of 2025, there were 45,356 McDonald's restaurants worldwide.",
+      "vo": "At the end of twenty twenty-five, there were forty-five thousand, three hundred fifty-six McDonald's restaurants worldwide.",
+      "start": 25.826,
+      "end": 30.603,
+      "duration": 4.777
+    },
+    {
+      "id": 8,
+      "scene": "T01_who_runs_it",
+      "caption": "About 95% were franchised.",
+      "vo": "About ninety-five percent were franchised.",
+      "start": 31.053,
+      "end": 32.858,
+      "duration": 1.805
+    },
+    {
+      "id": 9,
+      "scene": "T01_who_runs_it",
+      "caption": "McDonald's itself ran only about 2,000.",
+      "vo": "McDonald's itself ran only about two thousand.",
+      "start": 33.308,
+      "end": 35.701,
+      "duration": 2.393
+    },
+    {
+      "id": 10,
+      "scene": "T01_who_runs_it",
+      "caption": "So the person handing you your fries usually doesn't work for McDonald's.",
+      "vo": "So the person handing you your fries usually doesn't work for McDonald's.",
+      "start": 36.151,
+      "end": 39.099,
+      "duration": 2.948
+    },
+    {
+      "id": 11,
+      "scene": "T01_who_runs_it",
+      "caption": "Over two million people work in franchised restaurants.",
+      "vo": "Over two million people work in franchised restaurants.",
+      "start": 39.549,
+      "end": 42.034,
+      "duration": 2.485
+    },
+    {
+      "id": 12,
+      "scene": "T01_who_runs_it",
+      "caption": "McDonald's own staff: about 150,000, offices included.",
+      "vo": "McDonald's own staff: about a hundred and fifty thousand, offices included.",
+      "start": 42.484,
+      "end": 46.246,
+      "duration": 3.762
+    },
+    {
+      "id": 13,
+      "scene": "T01_who_runs_it",
+      "caption": "And the franchises come in three kinds.",
+      "vo": "And the franchises come in three kinds.",
+      "start": 46.696,
+      "end": 48.669,
+      "duration": 1.973
+    },
+    {
+      "id": 14,
+      "scene": "T01_who_runs_it",
+      "caption": "Conventional franchisees, about 22,500 restaurants, rent their site. Their landlord is McDonald's.",
+      "vo": "Conventional franchisees, about twenty-two and a half thousand restaurants, rent their site. Their landlord is McDonald's.",
+      "start": 49.119,
+      "end": 54.903,
+      "duration": 5.784
+    },
+    {
+      "id": 15,
+      "scene": "T01_who_runs_it",
+      "caption": "Developmental licensees put up their own property, and mainly pay a royalty.",
+      "vo": "Developmental licensees put up their own property, and mainly pay a royalty.",
+      "start": 55.353,
+      "end": 58.533,
+      "duration": 3.18
+    },
+    {
+      "id": 16,
+      "scene": "T01_who_runs_it",
+      "caption": "So do affiliates, mostly in China and Japan.",
+      "vo": "So do affiliates, mostly in China and Japan.",
+      "start": 58.983,
+      "end": 61.318,
+      "duration": 2.335
+    },
+    {
+      "id": 17,
+      "scene": "T01_who_runs_it",
+      "caption": "Either way, McDonald's takes a cut of what they sell.",
+      "vo": "Either way, McDonald's takes a cut of what they sell.",
+      "start": 61.768,
+      "end": 63.931,
+      "duration": 2.163
+    },
+    {
+      "id": 18,
+      "scene": "T01_who_runs_it",
+      "caption": "Here's the first surprise. Customers spent about $139 billion at McDonald's restaurants.",
+      "vo": "Here's the first surprise. Customers spent about a hundred and thirty-nine billion dollars at McDonald's restaurants.",
+      "start": 64.381,
+      "end": 69.92,
+      "duration": 5.539
+    },
+    {
+      "id": 19,
+      "scene": "T01_who_runs_it",
+      "caption": "But McDonald's own revenue was just under $27 billion.",
+      "vo": "But McDonald's own revenue was just under twenty-seven billion.",
+      "start": 70.37,
+      "end": 73.303,
+      "duration": 2.933
+    },
+    {
+      "id": 20,
+      "scene": "T01_who_runs_it",
+      "caption": "About 19 cents of every dollar.",
+      "vo": "About nineteen cents of every dollar.",
+      "start": 73.753,
+      "end": 75.688,
+      "duration": 1.935
+    },
+    {
+      "id": 21,
+      "scene": "T01_who_runs_it",
+      "caption": "So where does that $27 billion come from?",
+      "vo": "So where does that twenty-seven billion come from?",
+      "start": 76.388,
+      "end": 78.818,
+      "duration": 2.43
+    },
+    {
+      "id": 22,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "McDonald's revenue comes from three places.",
+      "vo": "McDonald's revenue comes from three places.",
+      "start": 81.218,
+      "end": 83.358,
+      "duration": 2.14
+    },
+    {
+      "id": 23,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "Fees from franchisees: $16.5 billion, about 62%.",
+      "vo": "Fees from franchisees: sixteen and a half billion dollars, about sixty-two percent.",
+      "start": 83.808,
+      "end": 88.002,
+      "duration": 4.193
+    },
+    {
+      "id": 24,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "Sales at the restaurants it runs itself: $9.7 billion, about 36%.",
+      "vo": "Sales at the restaurants it runs itself: nine point seven billion, about thirty-six percent.",
+      "start": 88.452,
+      "end": 93.502,
+      "duration": 5.051
+    },
+    {
+      "id": 25,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "And a small slice of other revenue, mostly technology fees and brand licensing.",
+      "vo": "And a small slice of other revenue, mostly technology fees and brand licensing.",
+      "start": 93.952,
+      "end": 97.987,
+      "duration": 4.035
+    },
+    {
+      "id": 26,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "That's fees from about 43,000 restaurants it doesn't run, and sales from 2,000 it does.",
+      "vo": "That's fees from about forty-three thousand restaurants it doesn't run, and sales from two thousand it does.",
+      "start": 98.437,
+      "end": 103.751,
+      "duration": 5.314
+    },
+    {
+      "id": 27,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "Now split those franchise fees.",
+      "vo": "Now split those franchise fees.",
+      "start": 104.201,
+      "end": 105.808,
+      "duration": 1.607
+    },
+    {
+      "id": 28,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "Rent: $10.4 billion.",
+      "vo": "Rent: ten point four billion dollars.",
+      "start": 106.258,
+      "end": 108.201,
+      "duration": 1.943
+    },
+    {
+      "id": 29,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "Royalties, a percentage of every sale: $6 billion.",
+      "vo": "Royalties, a percentage of every sale: six billion.",
+      "start": 108.651,
+      "end": 111.437,
+      "duration": 2.787
+    },
+    {
+      "id": 30,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "And initial fees, paid when a restaurant opens or a franchise is granted: just $88 million.",
+      "vo": "And initial fees, paid when a restaurant opens or a franchise is granted: just eighty-eight million.",
+      "start": 111.887,
+      "end": 116.75,
+      "duration": 4.862
+    },
+    {
+      "id": 31,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "So rent alone is about 63% of what franchisees pay.",
+      "vo": "So rent alone is about sixty-three percent of what franchisees pay.",
+      "start": 117.2,
+      "end": 120.561,
+      "duration": 3.361
+    },
+    {
+      "id": 32,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "And nearly four in ten dollars of all McDonald's revenue.",
+      "vo": "And nearly four in ten dollars of all McDonald's revenue.",
+      "start": 121.011,
+      "end": 123.631,
+      "duration": 2.62
+    },
+    {
+      "id": 33,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "Rent even topped the combined sales of all the restaurants McDonald's runs itself.",
+      "vo": "Rent even topped the combined sales of all the restaurants McDonald's runs itself.",
+      "start": 124.081,
+      "end": 127.525,
+      "duration": 3.445
+    },
+    {
+      "id": 34,
+      "scene": "T02_where_the_money_comes_from",
+      "caption": "But revenue isn't profit. So which part does McDonald's actually keep?",
+      "vo": "But revenue isn't profit. So which part does McDonald's actually keep?",
+      "start": 128.225,
+      "end": 132.198,
+      "duration": 3.973
+    },
+    {
+      "id": 35,
+      "scene": "T03_what_it_keeps",
+      "caption": "Take the restaurants McDonald's runs: $9.7 billion in sales.",
+      "vo": "Take the restaurants McDonald's runs: nine point seven billion in sales.",
+      "start": 134.598,
+      "end": 138.324,
+      "duration": 3.725
+    },
+    {
+      "id": 36,
+      "scene": "T03_what_it_keeps",
+      "caption": "Minus about $3 billion for food and paper.",
+      "vo": "Minus about three billion for food and paper.",
+      "start": 138.774,
+      "end": 140.982,
+      "duration": 2.208
+    },
+    {
+      "id": 37,
+      "scene": "T03_what_it_keeps",
+      "caption": "Minus $2.9 billion for staff.",
+      "vo": "Minus two point nine billion for staff.",
+      "start": 141.432,
+      "end": 143.407,
+      "duration": 1.976
+    },
+    {
+      "id": 38,
+      "scene": "T03_what_it_keeps",
+      "caption": "Minus $2.4 billion for occupancy and other costs.",
+      "vo": "Minus two point four billion for occupancy and other costs.",
+      "start": 143.857,
+      "end": 146.986,
+      "duration": 3.128
+    },
+    {
+      "id": 39,
+      "scene": "T03_what_it_keeps",
+      "caption": "What's left: $1.4 billion.",
+      "vo": "What's left: one point four billion dollars.",
+      "start": 147.436,
+      "end": 149.87,
+      "duration": 2.435
+    },
+    {
+      "id": 40,
+      "scene": "T03_what_it_keeps",
+      "caption": "About 15 cents on the dollar.",
+      "vo": "About fifteen cents on the dollar.",
+      "start": 150.32,
+      "end": 151.753,
+      "duration": 1.432
+    },
+    {
+      "id": 41,
+      "scene": "T03_what_it_keeps",
+      "caption": "That's the burger business: busy, real, and thin.",
+      "vo": "That's the burger business: busy, real, and thin.",
+      "start": 152.203,
+      "end": 154.574,
+      "duration": 2.371
+    },
+    {
+      "id": 42,
+      "scene": "T03_what_it_keeps",
+      "caption": "A price war, a jump in wages, or pricier beef lands right here.",
+      "vo": "A price war, a jump in wages, or pricier beef lands right here.",
+      "start": 155.024,
+      "end": 158.32,
+      "duration": 3.296
+    },
+    {
+      "id": 43,
+      "scene": "T03_what_it_keeps",
+      "caption": "That year, margins at its own US restaurants fell 14%, under what it called ongoing inflationary cost pressures.",
+      "vo": "That year, margins at its own US restaurants fell fourteen percent, under what it called ongoing inflationary cost pressures.",
+      "start": 158.77,
+      "end": 164.647,
+      "duration": 5.877
+    },
+    {
+      "id": 44,
+      "scene": "T03_what_it_keeps",
+      "caption": "Now the franchise side: $16.5 billion in fees.",
+      "vo": "Now the franchise side: sixteen and a half billion dollars in fees.",
+      "start": 165.097,
+      "end": 168.601,
+      "duration": 3.505
+    },
+    {
+      "id": 45,
+      "scene": "T03_what_it_keeps",
+      "caption": "The main cost is the property itself: $2.6 billion of leases and depreciation.",
+      "vo": "The main cost is the property itself: two point six billion of leases and depreciation.",
+      "start": 169.051,
+      "end": 173.47,
+      "duration": 4.418
+    },
+    {
+      "id": 46,
+      "scene": "T03_what_it_keeps",
+      "caption": "No food to buy. No crew to pay.",
+      "vo": "No food to buy. No crew to pay.",
+      "start": 173.92,
+      "end": 175.883,
+      "duration": 1.964
+    },
+    {
+      "id": 47,
+      "scene": "T03_what_it_keeps",
+      "caption": "What's left is $13.9 billion. A margin of about 84%.",
+      "vo": "What's left is thirteen point nine billion. A margin of about eighty-four percent.",
+      "start": 176.333,
+      "end": 180.474,
+      "duration": 4.14
+    },
+    {
+      "id": 48,
+      "scene": "T03_what_it_keeps",
+      "caption": "Same arches. Very different math.",
+      "vo": "Same arches. Very different math.",
+      "start": 180.924,
+      "end": 183.004,
+      "duration": 2.081
+    },
+    {
+      "id": 49,
+      "scene": "T03_what_it_keeps",
+      "caption": "So franchisees bring in about 62% of revenue,",
+      "vo": "So franchisees bring in about sixty-two percent of revenue,",
+      "start": 183.804,
+      "end": 186.391,
+      "duration": 2.587
+    },
+    {
+      "id": 50,
+      "scene": "T03_what_it_keeps",
+      "caption": "but about 90% of restaurant margin, the annual report says.",
+      "vo": "but about ninety percent of restaurant margin, the annual report says.",
+      "start": 186.841,
+      "end": 190.25,
+      "duration": 3.409
+    },
+    {
+      "id": 51,
+      "scene": "T03_what_it_keeps",
+      "caption": "Which raises the real question: what exactly are they paying rent for?",
+      "vo": "Which raises the real question: what exactly are they paying rent for?",
+      "start": 190.7,
+      "end": 193.75,
+      "duration": 3.05
+    },
+    {
+      "id": 52,
+      "scene": "T04_the_landlord",
+      "caption": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
+      "vo": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
+      "start": 196.15,
+      "end": 200.094,
+      "duration": 3.943
+    },
+    {
+      "id": 53,
+      "scene": "T04_the_landlord",
+      "caption": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
+      "vo": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
+      "start": 200.544,
+      "end": 205.139,
+      "duration": 4.595
+    },
+    {
+      "id": 54,
+      "scene": "T04_the_landlord",
+      "caption": "And it rents the site to the franchisee.",
+      "vo": "And it rents the site to the franchisee.",
+      "start": 205.589,
+      "end": 207.324,
+      "duration": 1.735
+    },
+    {
+      "id": 55,
+      "scene": "T04_the_landlord",
+      "caption": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
+      "vo": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
+      "start": 207.774,
+      "end": 212.751,
+      "duration": 4.978
+    },
+    {
+      "id": 56,
+      "scene": "T04_the_landlord",
+      "caption": "A famous quote is widely attributed to him. No original record of it has been found.",
+      "vo": "A famous quote is widely attributed to him. No original record of it has been found.",
+      "start": 213.201,
+      "end": 216.883,
+      "duration": 3.681
+    },
+    {
+      "id": 57,
+      "scene": "T04_the_landlord",
+      "caption": "The filings are clearer.",
+      "vo": "The filings are clearer.",
+      "start": 217.483,
+      "end": 218.533,
+      "duration": 1.05
+    },
+    {
+      "id": 58,
+      "scene": "T04_the_landlord",
+      "caption": "In the markets it manages directly, McDonald's owns about 56% of the land under its restaurants.",
+      "vo": "In the markets it manages directly, McDonald's owns about fifty-six percent of the land under its restaurants.",
+      "start": 218.983,
+      "end": 224.322,
+      "duration": 5.339
+    },
+    {
+      "id": 59,
+      "scene": "T04_the_landlord",
+      "caption": "And about 80% of the buildings.",
+      "vo": "And about eighty percent of the buildings.",
+      "start": 224.772,
+      "end": 226.7,
+      "duration": 1.928
+    },
+    {
+      "id": 60,
+      "scene": "T04_the_landlord",
+      "caption": "On land McDonald's leases, the lease usually runs around twenty years.",
+      "vo": "On land McDonald's leases, the lease usually runs around twenty years.",
+      "start": 227.15,
+      "end": 230.774,
+      "duration": 3.624
+    },
+    {
+      "id": 61,
+      "scene": "T04_the_landlord",
+      "caption": "On the balance sheet, at original cost: $8.2 billion of land.",
+      "vo": "On the balance sheet, at original cost: eight point two billion dollars of land.",
+      "start": 231.224,
+      "end": 235.458,
+      "duration": 4.235
+    },
+    {
+      "id": 62,
+      "scene": "T04_the_landlord",
+      "caption": "$22.2 billion of buildings on land it owns.",
+      "vo": "Twenty-two point two billion of buildings on land it owns.",
+      "start": 235.908,
+      "end": 238.605,
+      "duration": 2.696
+    },
+    {
+      "id": 63,
+      "scene": "T04_the_landlord",
+      "caption": "$15.5 billion of buildings on land it leases.",
+      "vo": "Fifteen and a half billion of buildings on land it leases.",
+      "start": 239.055,
+      "end": 242.174,
+      "duration": 3.12
+    },
+    {
+      "id": 64,
+      "scene": "T04_the_landlord",
+      "caption": "After depreciation, property and equipment is on the books at $28.2 billion.",
+      "vo": "After depreciation, property and equipment is on the books at twenty-eight point two billion dollars.",
+      "start": 242.624,
+      "end": 247.312,
+      "duration": 4.687
+    },
+    {
+      "id": 65,
+      "scene": "T04_the_landlord",
+      "caption": "Nearly half of all its assets.",
+      "vo": "Nearly half of all its assets.",
+      "start": 247.762,
+      "end": 249.387,
+      "duration": 1.625
+    },
+    {
+      "id": 66,
+      "scene": "T04_the_landlord",
+      "caption": "And here's the clever part. A franchise usually lasts twenty years.",
+      "vo": "And here's the clever part. A franchise usually lasts twenty years.",
+      "start": 249.987,
+      "end": 253.623,
+      "duration": 3.636
+    },
+    {
+      "id": 67,
+      "scene": "T04_the_landlord",
+      "caption": "When it ends, McDonald's still controls the land and the building.",
+      "vo": "When it ends, McDonald's still controls the land and the building.",
+      "start": 254.073,
+      "end": 256.829,
+      "duration": 2.756
+    },
+    {
+      "id": 68,
+      "scene": "T04_the_landlord",
+      "caption": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
+      "vo": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
+      "start": 257.279,
+      "end": 260.645,
+      "duration": 3.366
+    },
+    {
+      "id": 69,
+      "scene": "T04_the_landlord",
+      "caption": "So what does one restaurant actually pay, year after year?",
+      "vo": "So what does one restaurant actually pay, year after year?",
+      "start": 261.095,
+      "end": 264.377,
+      "duration": 3.282
+    },
+    {
+      "id": 70,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "Here's an example. It's illustrative, not one real restaurant.",
+      "vo": "Here's an example. It's illustrative, not one real restaurant.",
+      "start": 266.777,
+      "end": 269.576,
+      "duration": 2.799
+    },
+    {
+      "id": 71,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "Picture a US McDonald's selling $4 million of food a year.",
+      "vo": "Picture a US McDonald's selling four million dollars of food a year.",
+      "start": 270.026,
+      "end": 273.375,
+      "duration": 3.349
+    },
+    {
+      "id": 72,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "That's close to the average for a franchised US restaurant, based on the annual report.",
+      "vo": "That's close to the average for a franchised US restaurant, based on the annual report.",
+      "start": 273.825,
+      "end": 277.87,
+      "duration": 4.045
+    },
+    {
+      "id": 73,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "The typical terms come from summaries of McDonald's franchise disclosure document.",
+      "vo": "The typical terms come from summaries of McDonald's franchise disclosure document.",
+      "start": 278.32,
+      "end": 282.318,
+      "duration": 3.998
+    },
+    {
+      "id": 74,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "A royalty of 4% of sales for most existing US restaurants. 5% for new ones since 2024.",
+      "vo": "A royalty of four percent of sales for most existing US restaurants. Five percent for new ones since twenty twenty-four.",
+      "start": 282.768,
+      "end": 288.099,
+      "duration": 5.331
+    },
+    {
+      "id": 75,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "At least 4% for advertising. And a $45,000 fee at the start.",
+      "vo": "At least four percent for advertising. And a forty-five thousand dollar fee at the start.",
+      "start": 288.549,
+      "end": 292.456,
+      "duration": 3.907
+    },
+    {
+      "id": 76,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "Rent is also a share of sales, and it varies a lot by site.",
+      "vo": "Rent is also a share of sales, and it varies a lot by site.",
+      "start": 292.906,
+      "end": 295.707,
+      "duration": 2.801
+    },
+    {
+      "id": 77,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "So how much rent is typical?",
+      "vo": "So how much rent is typical?",
+      "start": 296.157,
+      "end": 297.898,
+      "duration": 1.741
+    },
+    {
+      "id": 78,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "In the US, everything franchisees paid McDonald's came to about 14.2% of their sales.",
+      "vo": "In the US, everything franchisees paid McDonald's came to about fourteen point two percent of their sales.",
+      "start": 298.348,
+      "end": 303.236,
+      "duration": 4.888
+    },
+    {
+      "id": 79,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "Take out a 4% royalty, and rent is roughly 10%. That's an estimate, not a quoted rate.",
+      "vo": "Take out a four percent royalty, and rent is roughly ten percent. That's an estimate, not a quoted rate.",
+      "start": 303.686,
+      "end": 309.01,
+      "duration": 5.324
+    },
+    {
+      "id": 80,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "As a cross-check, rent worldwide was about 11% of conventional franchisees' sales.",
+      "vo": "As a cross-check, rent worldwide was about eleven percent of conventional franchisees' sales.",
+      "start": 309.46,
+      "end": 314.099,
+      "duration": 4.639
+    },
+    {
+      "id": 81,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "So, for this $4 million restaurant: a 4% royalty is $160,000.",
+      "vo": "So, for this four million dollar restaurant: a four percent royalty is a hundred and sixty thousand dollars.",
+      "start": 314.549,
+      "end": 319.761,
+      "duration": 5.212
+    },
+    {
+      "id": 82,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "About 10% rent: $400,000.",
+      "vo": "About ten percent rent: four hundred thousand.",
+      "start": 320.211,
+      "end": 322.407,
+      "duration": 2.196
+    },
+    {
+      "id": 83,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "4% for advertising: another $160,000, which funds marketing.",
+      "vo": "Four percent for advertising: another hundred and sixty thousand, which funds marketing.",
+      "start": 322.857,
+      "end": 326.724,
+      "duration": 3.867
+    },
+    {
+      "id": 84,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "That leaves about $3.28 million for everything else.",
+      "vo": "That leaves about three point two eight million for everything else.",
+      "start": 327.174,
+      "end": 330.07,
+      "duration": 2.896
+    },
+    {
+      "id": 85,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "McDonald's part, royalty plus rent, is about $560,000 a year.",
+      "vo": "McDonald's part, royalty plus rent, is about five hundred and sixty thousand dollars a year.",
+      "start": 330.52,
+      "end": 335.159,
+      "duration": 4.638
+    },
+    {
+      "id": 86,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "About $47,000 a month. Roughly $1,500, every single day.",
+      "vo": "About forty-seven thousand a month. Roughly fifteen hundred dollars, every single day.",
+      "start": 335.609,
+      "end": 339.439,
+      "duration": 3.83
+    },
+    {
+      "id": 87,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
+      "vo": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
+      "start": 340.339,
+      "end": 344.23,
+      "duration": 3.891
+    },
+    {
+      "id": 88,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
+      "vo": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
+      "start": 344.68,
+      "end": 348.867,
+      "duration": 4.187
+    },
+    {
+      "id": 89,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "And notice what McDonald's is paid on: sales, not profit.",
+      "vo": "And notice what McDonald's is paid on: sales, not profit.",
+      "start": 349.317,
+      "end": 352.158,
+      "duration": 2.841
+    },
+    {
+      "id": 90,
+      "scene": "T05_one_restaurants_checks",
+      "caption": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
+      "vo": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
+      "start": 352.608,
+      "end": 356.509,
+      "duration": 3.901
+    },
+    {
+      "id": 91,
+      "scene": "T06_when_sales_fall",
+      "caption": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
+      "vo": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
+      "start": 358.909,
+      "end": 362.603,
+      "duration": 3.694
+    },
+    {
+      "id": 92,
+      "scene": "T06_when_sales_fall",
+      "caption": "Sales at McDonald's own restaurants fell about 14%.",
+      "vo": "Sales at McDonald's own restaurants fell about fourteen percent.",
+      "start": 363.053,
+      "end": 365.898,
+      "duration": 2.845
+    },
+    {
+      "id": 93,
+      "scene": "T06_when_sales_fall",
+      "caption": "Rent from franchisees fell only about 9%.",
+      "vo": "Rent from franchisees fell only about nine percent.",
+      "start": 366.348,
+      "end": 368.658,
+      "duration": 2.31
+    },
+    {
+      "id": 94,
+      "scene": "T06_when_sales_fall",
+      "caption": "Profit shows it more. Margins at its own restaurants fell 30%.",
+      "vo": "Profit shows it more. Margins at its own restaurants fell thirty percent.",
+      "start": 369.108,
+      "end": 373.404,
+      "duration": 4.296
+    },
+    {
+      "id": 95,
+      "scene": "T06_when_sales_fall",
+      "caption": "Franchised margins fell about 10%. The landlord's own costs barely moved.",
+      "vo": "Franchised margins fell about ten percent. The landlord's own costs barely moved.",
+      "start": 373.854,
+      "end": 378.176,
+      "duration": 4.323
+    },
+    {
+      "id": 96,
+      "scene": "T06_when_sales_fall",
+      "caption": "Since then, rent has climbed every single year, to $10.4 billion.",
+      "vo": "Since then, rent has climbed every single year, to ten point four billion.",
+      "start": 378.626,
+      "end": 382.732,
+      "duration": 4.106
+    },
+    {
+      "id": 97,
+      "scene": "T06_when_sales_fall",
+      "caption": "And there's a floor: existing deals set a minimum rent of about $3 billion a year.",
+      "vo": "And there's a floor: existing deals set a minimum rent of about three billion dollars a year.",
+      "start": 383.182,
+      "end": 387.242,
+      "duration": 4.06
+    },
+    {
+      "id": 98,
+      "scene": "T06_when_sales_fall",
+      "caption": "$31.5 billion over the life of those deals.",
+      "vo": "Thirty-one and a half billion over the life of those deals.",
+      "start": 387.692,
+      "end": 390.096,
+      "duration": 2.404
+    },
+    {
+      "id": 99,
+      "scene": "T06_when_sales_fall",
+      "caption": "But a landlord is only as strong as its tenants. The annual report says so itself.",
+      "vo": "But a landlord is only as strong as its tenants. The annual report says so itself.",
+      "start": 390.696,
+      "end": 394.925,
+      "duration": 4.229
+    },
+    {
+      "id": 100,
+      "scene": "T06_when_sales_fall",
+      "caption": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
+      "vo": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
+      "start": 395.375,
+      "end": 400.098,
+      "duration": 4.723
+    },
+    {
+      "id": 101,
+      "scene": "T06_when_sales_fall",
+      "caption": "Then Extra Value Meals came back, at least 15% off.",
+      "vo": "Then Extra Value Meals came back, at least fifteen percent off.",
+      "start": 400.548,
+      "end": 403.874,
+      "duration": 3.326
+    },
+    {
+      "id": 102,
+      "scene": "T06_when_sales_fall",
+      "caption": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early 2026.",
+      "vo": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early twenty twenty-six.",
+      "start": 404.324,
+      "end": 409.959,
+      "duration": 5.635
+    },
+    {
+      "id": 103,
+      "scene": "T06_when_sales_fall",
+      "caption": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
+      "vo": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
+      "start": 410.409,
+      "end": 414.863,
+      "duration": 4.454
+    },
+    {
+      "id": 104,
+      "scene": "T06_when_sales_fall",
+      "caption": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
+      "vo": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
+      "start": 415.313,
+      "end": 418.835,
+      "duration": 3.522
+    },
+    {
+      "id": 105,
+      "scene": "T06_when_sales_fall",
+      "caption": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
+      "vo": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
+      "start": 419.285,
+      "end": 425.153,
+      "duration": 5.868
+    },
+    {
+      "id": 106,
+      "scene": "T06_when_sales_fall",
+      "caption": "So what can you take from all this? Three lessons.",
+      "vo": "So what can you take from all this? Three lessons.",
+      "start": 425.853,
+      "end": 428.536,
+      "duration": 2.683
+    },
+    {
+      "id": 107,
+      "scene": "T06_when_sales_fall",
+      "caption": "One: judge income by what you keep, not by what comes in.",
+      "vo": "One: judge income by what you keep, not by what comes in.",
+      "start": 428.986,
+      "end": 431.994,
+      "duration": 3.008
+    },
+    {
+      "id": 108,
+      "scene": "T06_when_sales_fall",
+      "caption": "Its own restaurants brought in 36% of revenue, but only about 9% of restaurant margin.",
+      "vo": "Its own restaurants brought in thirty-six percent of revenue, but only about nine percent of restaurant margin.",
+      "start": 432.444,
+      "end": 436.851,
+      "duration": 4.407
+    },
+    {
+      "id": 109,
+      "scene": "T06_when_sales_fall",
+      "caption": "Before you chase a bigger side hustle, check its margin.",
+      "vo": "Before you chase a bigger side hustle, check its margin.",
+      "start": 437.301,
+      "end": 440.061,
+      "duration": 2.76
+    },
+    {
+      "id": 110,
+      "scene": "T06_when_sales_fall",
+      "caption": "Two: build your fixed costs on your floor, not your best month.",
+      "vo": "Two: build your fixed costs on your floor, not your best month.",
+      "start": 440.661,
+      "end": 443.951,
+      "duration": 3.29
+    },
+    {
+      "id": 111,
+      "scene": "T06_when_sales_fall",
+      "caption": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+      "vo": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+      "start": 444.401,
+      "end": 448.659,
+      "duration": 4.259
+    },
+    {
+      "id": 112,
+      "scene": "T06_when_sales_fall",
+      "caption": "Three: add up every percentage before you sign.",
+      "vo": "Three: add up every percentage before you sign.",
+      "start": 449.259,
+      "end": 451.455,
+      "duration": 2.196
+    },
+    {
+      "id": 113,
+      "scene": "T06_when_sales_fall",
+      "caption": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
+      "vo": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
+      "start": 451.905,
+      "end": 456.049,
+      "duration": 4.144
+    },
+    {
+      "id": 114,
+      "scene": "T06_when_sales_fall",
+      "caption": "In the example, royalty, rent and advertising took 18% of sales before a single bun was bought.",
+      "vo": "In the example, royalty, rent and advertising took eighteen percent of sales before a single bun was bought.",
+      "start": 456.649,
+      "end": 462.417,
+      "duration": 5.768
+    },
+    {
+      "id": 115,
+      "scene": "T06_when_sales_fall",
+      "caption": "So, burger company or landlord? Honestly, both.",
+      "vo": "So, burger company or landlord? Honestly, both.",
+      "start": 465.617,
+      "end": 468.738,
+      "duration": 3.121
+    },
+    {
+      "id": 116,
+      "scene": "T06_when_sales_fall",
+      "caption": "The burgers make the sales. And the sales pay the rent.",
+      "vo": "The burgers make the sales. And the sales pay the rent.",
+      "start": 469.188,
+      "end": 472.046,
+      "duration": 2.858
+    }
+  ]
+}

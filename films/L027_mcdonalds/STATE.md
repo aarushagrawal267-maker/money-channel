@@ -1,0 +1,367 @@
+# L027_mcdonalds: build state (read this first, then LAYOUT.md)
+
+Long cinematic film, 1920x1080, **8:01.2 (481.22 s)**, 116 lines, 1,364 spoken words, 6 takes. "How McDonald's Really Makes Money".
+Airs Wed 6 Jan 2027, 23:30 IST (a Short on Ray Kroc buying out the McDonald brothers airs Sat 2 Jan: the founder story is
+not retold here beyond one line on Harry Sonneborn's real-estate idea). Remake of the deleted long video `L016_mcdonalds`
+(owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
+**STATE: STAGE 1 DONE (25 Dec 2026).** Facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and
+chapter 1 are built and reviewed. Next: stage 2 (chapters 2-3), stage 3 (chapters 4-5), stage 4 (chapter 6, the finale,
+continuity, sound, full render, thumbnail, pipeline files). Nothing is uploaded, scheduled, committed or pushed.
+Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
+`audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
+
+Models for structure: `films/L026_rent_vs_buy/` and `films/L025_credit_cards_business/` (the same 4-stage plan, the same
+`ctx` pattern, turns and end-screen method). This film must NOT look like them: it is **THE SITE MODEL: an architect's
+model of an imaginary town seen from straight above on a dark worktable under one daylight lamp (basswood base, grey-card
+roads, cork and flocked-grass parcels, lichen trees, generic white restaurant models with drive-thru lanes and parking,
+tiny cars, a highway along the top); the stations are white FOAM-BOARD LOTS set into the model, one ROW of six per
+chapter (odd rows left -> right, even rows right -> left); the path is ONE ROAD under every row, its fibre-optic studs
+lit TEAL behind the camera, a small white model van leading; black acrylic title plates, payoffs laser-engraved; ONE
+accent, TEAL ACRYLIC (rent, the land, the key figure)**. The money has materials: **TEAL ACRYLIC = rent, BASSWOOD =
+royalties / the franchisees' side, WHITE FOAM = the restaurants McDonald's runs, GREY CARD = other, PLAIN FOAM = sales
+at all restaurants**. The unit: **ONE BLOCK = $1 BILLION** (massing blocks in cabinet view), plus ONE MODEL = 1% OF THE
+RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, and (planned, ch5) ONE PARKING SPACE = $10,000 OF SALES. See LAYOUT.md.
+
+## Done (stage 1, 25 Dec 2026)
+
+- `facts.py`: a header (the remake statement, the HONESTY NOTES, the old spec's docstring verbatim: every source comment
+  [K25] [K22] [K20] [RD] [FDD] [CNBC] [Q325] [HS] and its "Left out" note), then **lines 50-168 of
+  `pipeline/specs/L016_mcdonalds.py` copied VERBATIM between the two `====` markers: THE MODEL BLOCK** (constants, the
+  history, the franchise terms, every derived value, the worked example and every assert, the summary print); then its
+  LOOPS (a record of the old chapter endings), SOURCES and DESCRIPTION, verbatim (its scene-list asserts are not
+  applicable and are named as such); below them the film-only stage-1 block (all asserted): `B()` / `USD()` / `K()` /
+  `PCT()` / `N()` formatters; the units (`BLOCK`, `UNIT` = ONE BLOCK = $1 BILLION, `blocks()`, `RENT_BLK` 10.442,
+  `ROY_BLK` 6.018, `INIT_BLK`, `FR_REV_BLK` 16.548, `CO_BLK` 9.69, `OTHER_BLK`, `REV_BLK` 26.885, `SYS_BLK` 139.365;
+  `FR_MODELS` 95.5 / `CO_MODELS` 4.5 (ONE MODEL = 1%); `FR_FIG` 20 / `CO_FIG` 1.5 (ONE FIGURE = 100,000 PEOPLE);
+  `SPACE` / `EX_SPACES` (ONE PARKING SPACE = $10,000: 400 = 16 + 40 + 16 + 328, for ch5)); dated source labels
+  (`SRC_K25` ... `SRC_HS`, `RECREATION`, `MARGIN_NOTE`, `EXAMPLE_NOTE`, `RENT_EST_NOTE`, `NOT_ADVICE`); every on-screen
+  string per chapter (ch1: `RENT_S` $10.4B, `ROY_S` $6.0B, `HOOK_BIG`, `HOOK_IN`, `HOOK_KICK`, `RENT_GT_ROY` ($4.4B),
+  `TEASE_DAY_S` ≈ $1,500 A DAY, `UNITS_TOTAL_S` 45,356, `FR_SHARE_S` ≈ 95%, `CO_UNITS_S` 2,039, `FR_UNITS_S` 43,317,
+  `FR_WORKERS_S` 2,000,000+, `EMPLOYEES_S` 150,000+, `CONV_S` / `DEV_S` / `AFF_S`, `SYS_S` $139.4B, `REV_S` $26.9B,
+  `CENTS_S` 19¢, `SYS_NOTE`; ch2-6: the voice's figures, asserted now so later stages only lay them out: `FR_REV_S`,
+  `CO_REV_S`, `OTHER_S`, the shares, `RENT_GT_CO` (rent $10.4B > own sales $9.7B), the margins, the property, the
+  example (`EX_*_S`), the 2020 drops, `RENTS_S`, `MIN_RENT_*`, `RISK_QUOTE`, `EVM_*`, `HS_QUOTE` (screen ONLY with
+  `SRC_HS`)); the voice's spans (every spoken number of lines 1-116 is asserted in the model block or here); `CHAPTERS`
+  (the J plates), `PAYOFF` (the U plates), `DISCLAIMER`. `python3 films/L027_mcdonalds/facts.py` re-runs every assert
+  (all pass; it prints the old spec's summary line).
+- `script.json`: 116 lines in 6 takes (= the 6 chapters; lines 115-116 are the finale, inside take 6), `text` / `spoken`
+  / `hero` / `typed` / `gap_after`, and 23 `fact_notes` (the remake statement, the old spec's title and its 9 source
+  comments verbatim, the honesty notes, the dating, the arithmetic of every figure per chapter, the quotes, what changed
+  from the old video, the story, the pronunciation tests, the world, the voice). Lint: 0 warnings; `beats.md` is timed (8:01.2).
+  Generated by `scratchpad/L027/make_script.py` + `notes.json` (scratch; do NOT regenerate text: the voice is frozen);
+  hero / typed of lines 1-21 rewritten to what chapter 1 builds by `scratchpad/L027/tools/heroes_s1.py` (it asserts text
+  / spoken / gap_after unchanged); lines 22-116 carry stage 1's plan (LAYOUT.md).
+  Story: the hook (in 2025 McDonald's collected $10.4B in rent, more than its royalties; burger company or a landlord
+  that sells burgers?; the annual report line by line; who runs it, where the money comes from, who owns the ground;
+  the tease: one restaurant pays about $1,500 a day, paid off in V); I who runs the restaurants (45,356, about 95%
+  franchised, about 2,000 run by McDonald's; your fries; over 2 million people in franchised restaurants vs about
+  150,000 staff; three kinds of franchise, conventional ones rent the site; either way McDonald's takes a cut of sales;
+  $139B spent, under $27B of revenue = 19 cents; loop: where does that $27B come from?); II where the money comes from
+  (fees $16.5B 62%, own sales $9.7B 36%, other; fees from about 43,000 restaurants it doesn't run vs sales from 2,000 it
+  does; rent $10.4B, royalties $6B, initial fees $88M; rent 63% of fees, nearly 4 in 10 of revenue; rent topped the
+  combined sales of the restaurants it runs; loop: revenue isn't profit, which part does it keep?); III what it keeps
+  (own restaurants $9.7B − $3.0B − $2.9B − $2.4B = $1.4B, about 15 cents; busy, real and thin; that year US company
+  margins −14%; the franchise side $16.5B − $2.6B = $13.9B, 84%; same arches, very different math; 62% of revenue, about
+  90% of margin; loop: what are they paying rent for?); IV the landlord (the site; Sonneborn's idea in one line; the
+  widely attributed quote, no record; 56% of land, 80% of buildings; leases about 20 years; $8.2B / $22.2B / $15.5B at
+  cost; $28.2B net = nearly half of assets; the 20-year franchise and who controls the site after; loop: what does one
+  restaurant pay?); V one restaurant's checks (the $4M example, close to the $3.99M average; FDD terms; the 14.2% − 4% ≈
+  10% estimate and its 11% cross-check; $160K / $400K / $160K / $3.28M; $560K a year, $47K a month, about $1,500 a day;
+  what the franchisee pays; paid on sales, not profit; loop: when sales fall?); VI when sales fall (the pandemic year:
+  −14% vs −9%, margins −30% vs −10%, the landlord's costs barely moved; rent up every year since to $10.4B; the minimum-
+  rent floor about $3B a year, $31.5B in all; only as strong as its tenants; the value-menu tension, both sides; three
+  lessons: what you keep, your floor, every percentage); finale: "So, burger company or landlord? Honestly, both. The
+  burgers make the sales. And the sales pay the rent."
+  Cut from the old video: the "Chapter n." lines, every "we / our", the subscribe line, the flywheel scene, the long-term
+  debt / interest line, any founder detail beyond Sonneborn's idea. Merged: the old chapters 6 (risks) and 7 (lessons)
+  into VI. The voice says a year only in take 1 (2025), then 2024 (V) and 2026 (VI) only forward; 2020 is "the pandemic
+  year" (on screen as 2020 VS 2019).
+- Voice: **Chatterbox** (`films/_kit/voice.json`), lead 0.4 s, tail **9.171 s** (`meta.json`; it makes the end screen exactly
+  the last 16.0 s from `L(115) − 0.4` = 465.217 s), one take per chapter, chapter pauses **2.4 s** (`gap_after` of lines 21,
+  34, 51, 69, 90: the turn), line 114's `gap_after` **3.2 s** (the finale's lift-off), breathing beats (lines 1 0.5, 2 0.5,
+  3 0.7, 6 0.8, 20 0.7, 33 0.7, 48 0.8, 56 0.6, 65 0.6, 86 0.9, 98 0.6, 105 0.7, 109 0.6, 111 0.6, 113 0.6, 116 1.0).
+  `audio/takes/*.wav` (COMMIT them: Chatterbox is not deterministic across machines; a line's seed is 1000 x id),
+  `audio/narration.m4a`, `audio/timing.json`, `audio/words.json` (measured word times, newer than timing.json),
+  `audio/voice_check.json` (all 116 lines, small.en: 77 from the first build, takes 1 and 4 from the re-voice, merged) and
+  `audio/voice_check_medium.json` (Whisper **medium.en, beam 5**: lines 1-13, every line under 0.97 and the two re-voiced
+  lines). Speech 404.2 s + pauses, lead and tail; total **481.22 s (8:01.2)**. Pronunciation test before the build
+  (Chatterbox + small.en and medium.en, `scratchpad/L027/tools/name_test.py`): "McDonald's", "ten point four billion
+  dollars", "franchisee(s)", "royalties", "Harry Sonneborn" (small.en wrote "Saunaborn", medium.en heard it right),
+  "Developmental licensees ... affiliates", "forty-five thousand, three hundred fifty-six", "Extra Value Meals",
+  "occupancy and depreciation" (small.en "appreciation", medium.en right), "franchise disclosure document", "fifteen
+  hundred dollars" all heard right; "Ten-K" / "ten K" are heard "10K": the voice says "annual report" instead. First
+  build: small.en found 14 lines under 0.97; re-heard with medium.en (beam 5, word probabilities): two really misheard:
+  line 60 "Where it leases the land" (heard "Where at least it's the land" by both models) -> "On land McDonald's leases,
+  the lease usually runs around twenty years."; line 14 "rent their site from McDonald's" ("from" mumbled: small.en p 0.43,
+  medium.en heard "for", p 0.69) -> "... rent their site. Their landlord is McDonald's." Takes 1 and 4 re-voiced
+  (`--only T01_who_runs_it,T04_the_landlord`; the other 37 lines came out identical: same seeds, same machine), re-split
+  (`KEEP_TAKES=1`), the voice check merged. Final: small.en 103 of 116 lines ≥ 0.97 (min 0.88); the 13 below are number
+  formatting (23, 43, 44, 63, 71, 74, 98: "$16.5 billion", "14%", "U.S.", "15.5 billion"), the same sound (2 "it's
+  franchisees", 92 "McDonald's-owned", 95 "Franchise margins"), or heard right by medium.en (14 0.96, 45, 55, 60, 97 1.00):
+  nothing is misheard. `split_takes` flags 0 lines. The breathing gaps were added after the voice check and before the
+  freeze (only the narration's assembly changed). **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do
+  not run `tools/film_build.sh ... voice` (except with `KEEP_TAKES=1`, which only re-splits the same takes):** every time in
+  every chapter would move. (`hero` / `typed` may be edited; then run only `python3
+  .claude/skills/cinematic-film/scripts/make_beats.py --project films/L027_mcdonalds`.) Logs: `audio/chatterbox.log` (first
+  build), `scratchpad/L027/revoice.log`, `scratchpad/L027/medium.log`; the first takes are in `scratchpad/L027/takes_v1/`.
+- `meta.json`: title **How McDonald's Really Makes Money** (33 characters, the old spec's; no clearly better one), description
+  **2,818 bytes before credits and chapters** (summary with search phrases, the honesty notes, the recreations line, 9
+  sources with dates and URLs, "For education only. Not financial or investment advice. Not affiliated with McDonald's.",
+  5 hashtags); as `pipeline/upload.py` `build_body` builds it with ALL 9 photos credited at the fullest level and the 15
+  chapters: **4,743 bytes** (limit 5,000; unused photos drop out and free room: do not lengthen it). Tags and
+  localizations (es, pt, hi, id, de, fr; titles 38-46 characters) = the old spec's; `sources` (the old spec's 9),
+  `disclaimer`, the old thumbnail block (its text and photo; the real thumbnail is the hook frame, `thumb_t` 11.2:
+  both towers filled, $6.0B and + $4.4B on, the question laid out; stage 4 decides), `pillar` **business** (the brief's
+  "pillar business breakdown"; `pipeline/remake_queue.json` has `null` for L016), `remake_of`, YouTube chapters as
+  `{"title", "line"}`: $10.4 billion in rent (1) · Who runs the restaurants (7) · Three kinds of franchise (13) · 19 cents of every dollar (18) · Where the money comes from (22) · Rent vs royalties (27) · What McDonald's keeps (35) · The franchise side: 84% margins (44) · The landlord under the arches (52) · The land and buildings it owns (58) · One restaurant's checks (70) · $1,500 a day, worked out (81) · When sales fell (91) · The value-menu tension (99) · Three lessons (106) (0:00, 0:25, 0:46, 1:04, 1:21, 1:44, 2:14, 2:45, 3:16, 3:38, 4:26, 5:14, 5:58, 6:30, 7:05: the shortest is 17 s); `end_screen` {start 465.217, end 481.217, after line 114} (16.0 s; lines 115-116 are spoken under it).
+  Scratch generator: `scratchpad/L027/tools/make_meta.py` (it also measures the description as upload.py builds it).
+- `photos.json` + `assets/`: 9 credited photos from `assets/photos/` (CC BY 2.0, one CC0; none fetched: Openverse and
+  Wikimedia answer 429 here), graded `natural`: P01 a McDonald's on its lot (Random Retail), P02 a counter, Miles City
+  (dave_mcmt), P03 Tokyo (Goat Tree Designs), P04 a burger in its box (pointnshoot), P05 a restaurant building, Miles
+  City (dave_mcmt), P06 a burger meal (herval), P07 drive-thru menu boards at night (dankeck, CC0), P08 a sign, Meriden CT
+  (JeepersMedia), P09 a drive-thru (Clotee Pridgen Allochuku). Used so far: P01, P02, P03 (unused photos drop out of the
+  credits). Recreations: R0 (the site model and everything in it), R0b (the units), R1 (the 10-K revenue table, ch1 B).
+  `credits.md` (draft: all 9 photos, R0-R1; stage 4 rewrites it).
+- `LAYOUT.md`: look, world, metaphor, accent, the money's materials, the units, geometry (rows, the road, plate columns),
+  the chapter table, the camera path and the turn, a lot plan for chapters 2-6, the finale and end screen, the photo
+  table.
+- `scene.py` (scaffold: the look, the board, the caption mask, the U plate payoffs (`LabelMark` + `Flash`) and the J
+  numerals (`LabelLit`), the turns, placeholders, the placeholder finale with the end-screen composition), `items.py`
+  (this film's items; the docstring lists them), `probe_ch.py` (contact sheet per chapter; `L027_PROJECT=<dir>` probes a
+  scratch copy), `fonts/` (Bebas Neue cond, Liberation Serif, Homemade Apple; LICENSES.txt; copied from L026).
+- **Chapter 1 complete**: `chapters/ch01.py`, lines 1-21. See below.
+
+### What chapter 1 contains (`chapters/ch01.py`, row 1, travelled RIGHT, lots 1A..1F at x = 0 ... 27,000; read its docstring)
+
+- A (lines 1-3), **frame 0**: $10.4 BILLION (300, teal) / IN RENT (300) / COLLECTED BY MCDONALD'S IN 2025 (left) and BURGER
+  COMPANY · OR LANDLORD? laid out dim; right two towers of massing blocks on ONE scale (block 110 px): ROYALTIES = six
+  pencil outlines with $?.?B, RENT = 10.44 teal acrylic blocks with $10.4B; ONE BLOCK / = $1 BILLION beside the rent
+  tower; SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · RENT AND ROYALTIES PAID BY ITS FRANCHISEES. All on
+  screen at t = 0 (`fade_in` 0), the camera nearly still at zoom 0.95. On "royalties" (5.88 s) six basswood blocks drop
+  in, $6.0B lands 0.45 s later, then a teal dashed level from its top to the rent tower, a bracket and + $4.4B; BURGER
+  COMPANY lights on "burger", OR LANDLORD? (teal) on "landlord".
+- B (4-6): P01 (a McDonald's on its lot) on a white mount with tape, left; right the RECREATION of the 10-K's 2025 revenue
+  table (`PaperTable`, serif rows, $ millions), its seven rows highlighted teal one after another on "line by line", all
+  but RENTS fading again 1.6 s later; on "ground" a teal dashed property line round the photo's lot and a teal tag THE
+  SITE · CHAPTER IV; on "fifteen" the teal ticket ≈ $1,500 A DAY / ONE EXAMPLE RESTAURANT · CHAPTER V drops in under the
+  table (chapter V must pay it off: $1,534, `F.EX_DAY_S`).
+- C (7-9): MCDONALD'S RESTAURANTS · YEAR-END 2025; 100 tiny restaurant models (`ShopGrid`, 10 x 10 in cabinet view, ONE
+  MODEL = 1% ≈ 454 RESTAURANTS) in pencil, set down (grey) on "forty-five" with 45,356; 95.5 turn basswood on
+  "franchised" (≈ 95% FRANCHISED · 43,317 RUN BY FRANCHISEES AND PARTNERS); the front 4.5 light white with teal rings on
+  "two thousand" (2,039 RUN BY MCDONALD'S).
+- D (10-12): P02 (a counter) left, a teal ring round the counter and WHO EMPLOYS THEM? on "work"; right two rows of scale
+  figures (`FigureRow`, ONE FIGURE = 100,000 PEOPLE): 20 basswood figures stand up on "million" (2,000,000+ AT
+  FRANCHISEES' RESTAURANTS), 1.5 white ones on "hundred" (150,000+ MCDONALD'S EMPLOYEES · INCL. OFFICES; both "over" in
+  the 10-K).
+- E (13-17): THREE KINDS OF FRANCHISE · YEAR-END 2025: three rows laid out (pale `SitePlate`s, dim labels, pencil
+  `Parcel`s on ONE scale, ? counts); CONVENTIONAL (teal plate = McDonald's land) on "Conventional", 22,570 + its parcel on
+  "twenty-two", SITE: MCDONALD'S · PAYS RENT + ROYALTY; DEVELOPMENTAL LICENSE (basswood plate) 9,675 on "Developmental",
+  OWN SITE · MAINLY ROYALTY; AFFILIATES 11,072 on "affiliates", MOSTLY CHINA, JAPAN · MAINLY ROYALTY; P03 (Tokyo) right;
+  on "cut" a teal loop round the three plates: ALL THREE: A % OF SALES TO MCDONALD'S.
+- F (18-21): ALL SALES, ALL 45,356 RESTAURANTS · 2025: a wall of 139.4 foam blocks (`BlockWall`, 15 a row, block 100 px)
+  set down row by row on "hundred" ($139.4B ALL SALES); on "twenty-seven" the bottom 26.9 blocks pull forward with teal
+  outlines IN THEIR MATERIALS (10.44 teal rent, 6.11 basswood royalties + initial fees, 9.69 white own restaurants, 0.65
+  grey other: chapter II explains them; frame 0 already taught teal = rent, basswood = royalties) and the other 112.5
+  fade ($26.9B MCDONALD'S REVENUE); 19¢ OF EACH $1 SPENT on "nineteen"; a teal ? beside the wall on "where"; the teal
+  arrow out to the right on "from". Last key `E(21) − 0.15`.
+- Then scene.py's turn: U1 laser-engraved at E(21) + 0.30 (I · WHO RUNS IT / 45,356 RESTAURANTS · ≈ 95% FRANCHISED /
+  MCDONALD'S REVENUE: 19¢ OF EACH $1 SPENT), held, the camera follows the road down to J2 (II · WHERE THE MONEY COMES
+  FROM · 2025 REVENUE), whose numeral lights teal at L(22) − 0.30; chapter 2 (placeholder) lands on 2A.
+- Checked (final code, final timing): `out/contact_ch01.jpg` (frame 0, a still per line and 15 in-between moments at the
+  hits and the turn U1 -> J2 -> 2A), `out/strips_ch01.jpg` (A->B, B->C, C->D, D->E, E->F: 8 frames each; F->U1->J2->2A: 12
+  frames: every glide shows the town between two lots (gravel lots with cars, parks, restaurant parcels, a cross street)
+  with the van leading and the studs lighting behind, motion-blurred; no empty frame), the 720p draft with voice
+  `out/draft_ch01.mp4` (0-83 s) and 26 frames pulled from it at the hit words (`out/draft_ch01_frames.jpg`): every hit
+  lands on its word (the royalty blocks on "royalties", the question on "burger" / "landlord", the table rows on "line
+  by line", the property line on "ground", the ticket on "fifteen", 45,356 on "forty", the basswood models on
+  "franchised", 2,039 on "two thousand", the ring on "work", the figures on "million" / "hundred", CONVENTIONAL on
+  "Conventional", 22,570 on "twenty-two", DEVELOPMENTAL on "Developmental", AFFILIATES on "affiliates", the loop on
+  "cut", the wall on "hundred", the 26.9 lit blocks on "twenty-seven", 19¢ on "nineteen", ? on "where", the arrow on
+  "from"). `scratchpad/L027/tools/checks.py films/L027_mcdonalds 0 82 0.2` finds nothing closer than 5 % to a side or 7 %
+  to the top in a hold, nothing readable under the 74 % line, no text under 20 px caps at 1080p (it flagged 1D's photo
+  note at 18 px in an earlier pass: shortened) and no overlapping texts; `rule4.py ... 1 22` finds nothing. Frame 0 and
+  1B were looked at full size at 1080p (`scratchpad/L027/hd_*.jpg`). Fixed after the passes: the texture tiles spilled
+  past the lots (`_tile` now clips); the plywood read as sand (now a long grain along x); every stacked block cast its
+  own shadow (a sawtooth: one ground shadow per tower now); the unit legend collided with the rent tower (now beside its
+  foot); the 1B ticket covered the table (now under it) and its sub line was 17 px (bigger); THE SITE · CHAPTER IV was
+  teal type over the busy photo (now a teal tag); all seven table rows stayed teal (only RENTS stays); the 1E loop
+  crossed the labels (labels moved right, plates smaller); 1F was first a field of 139 blocks in rows receding (the back
+  rows hid behind the front: unreadable) and is now a WALL with every block countable, the foam darker so the blocks read
+  on the white lot; the cached far image blurred the plates at the turns in 720p probes (the board now draws live
+  whenever the cache would blur).
+- The whole film builds and probes end to end (placeholders for chapters 2-6 and the finale; probed at 100, 200, 300, 400,
+  463, 465.3 s). The placeholder finale was measured on the final timing (every second from 465.217 s): the right 40 % of the
+  frame above the caption band is the plain dark worktable (max luma 40 of 255, max channel spread 7: no model, no route);
+  the whole model sits about 6.5-54.5 % across, 18-56 % down, its route lit as a teal serpentine. The composition is plain:
+  stage 4 should give it life (a light running the route, lots glowing, a closing line).
+
+### What stages 2-4 must know
+- Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15`; arrive on a lot about 0.45 s after its first line
+  starts, leave it about 0.1 s before its last line ends; the glide between two lots is 5,400 px (about 1.0 s, motion
+  blur; the van leads it); holds drift zoom × 1.0 -> 1.036 and 5-35 px, the lamp (`light=`) walking to each line's hero,
+  `strength` 0.28.
+- **Even chapters travel LEFT** (lot A at x = 27,000, the arrow out points left); odd ones right. The J plate sits 5,400
+  px from lot A: lot A is not in the J hold, so it may be laid out at `L(first) − 0.6`.
+- **No lot may arrive half-empty**: ch1 lays every lot out on arrival (pencil block outlines, `ShopGrid` 'ghost',
+  `FigureRow` outlines, pale `SitePlate`s, pencil `Parcel`s, dim `LitTxt`, `Land(spin_from=...)` ? figures) and lights
+  things on their words.
+- Lines are quick (Chatterbox reads about 3.5 words a second): many lots have 8-15 s.
+- **One scale per comparison; the materials code the money** (teal acrylic rent, basswood royalties / franchisees,
+  white foam McDonald's own restaurants, grey card other, plain foam systemwide); facts land at once (`ctx.Land`), never
+  roll; `BlockTower` / `BlockWall` / `ShopGrid` / `FigureRow` fills are pictures of the unit (fine to sweep).
+- Callbacks set up in ch1: 1F's 26.9 lit blocks in their materials -> ch2 A sorts them into piles; 1B's ticket ≈ $1,500 A
+  DAY · CHAPTER V -> ch5 E pays it off ($1,534; the ticket can come back and be punched); 1B's THE SITE · CHAPTER IV ->
+  ch4 A (P01 or a model lot, its land outlined teal); 1A's question BURGER COMPANY · OR LANDLORD? -> the finale ("both");
+  1C's restaurant models -> ch2 B (43,317 vs 2,039).
+- Sizes that read in 16:9 (world px at the lot zoom 0.899): hook 300; hero numbers 190-260; labels 92-130; headers 110;
+  notes 84 (the floor: ≈ 26 px caps at 1080p); paper rows (serif) 74; blocks 96-120; restaurant models 118; scale
+  figures 250 tall; parcels 46 thick; arrows 20; loops / rings 14-16.
+- Photos: `Mount` + `Print(border=0.0, pin=False, sfx=False)` + `Tape` (see `photo()` in ch01.py) and a PHOTO: ...
+  (ILLUSTRATIVE) note. No logo drawn; "McDonald's" in plain type only. Recreations go in `photos.json` (stage 3: R2 for
+  the term sheet).
+- The SiteModel is drawn LIVE when the camera is close (every zoom where the cached image would blur, `k > cs`) and from
+  one cached image far away (the finale, wide pull-backs at zoom < ~0.35 at 1080p, < ~0.52 at 720p); the lit route is
+  studs close up and a teal line far away. `lit_s` follows the camera: a wide pull-back centred on ANOTHER row would light
+  the route ahead; keep pull-backs centred on the chapter's own row.
+- Sound (stage 4): the items cue their own sounds (`LabelMark` / `Flash` stamp = the laser engraving, `LabelLit` pop,
+  `BlockTower` / `BlockWall` / `FigureRow` ticks, `Parcel` slide, `PaperTable` marker, `Ticket` pop, `Ping` pop, `Arrow`
+  pencil when sfx=True). Good fits for this world: a soft laser hiss for the engraving, wooden block clacks for blocks
+  set down, a tiny electric hum as studs light, a soft rubber-tyre roll for the van on glides, foam-board taps.
+- The end screen: `meta.json` `end_screen` {start 465.217, end 481.217, after line 114}; the placeholder finale already parks the whole model about 6.5-54.5
+  % across, 18-56 % down (probed: the right 40 % is the plain dark table).
+- `meta.json` description: 4,743 bytes as `build_body` builds it with ALL 9 photos and the 15 chapters (limit 5,000): do
+  not lengthen it; unused photos drop out and free room.
+- Render speed (720p draft, 3 workers): 83 s of film (2,490 frames) in about 270 s, 3.1-3.8 frames/s a worker (glides with motion blur are the slow part); the draft is about 113 MB. Probe sheets of 30-40 stills take 1-2 min. Not measured at 1080p (the 1080p stills take about 1-2 s each).
+- Openverse / Wikimedia answer 429 here: reuse `assets/photos/` (the 9 in photos.json).
+
+### Unsure (stage 1)
+- The look: a physical architect's model in daylight is far from every earlier film, but conceptually near the 112 Short
+  (an ink plat of a town of lots, red ink = what McDonald's holds); here everything is material (basswood, grey card,
+  foam board, acrylic), the accent is teal, and the stations are 3D foam lots with massing blocks. Worth a look by the
+  owner (frame 0 / the thumbnail: $10.4 BILLION / IN RENT beside the two block towers).
+- 1F colours the 26.9 revenue blocks by material before chapter II explains them (teal and basswood were taught at frame
+  0; white = its own restaurants and grey = other are new): a deliberate preview that chapter II pays off.
+- Line 33 ("Rent even topped the combined sales of all the restaurants McDonald's runs itself") and line 26 (43,000 vs
+  2,000 restaurants) are arithmetic on the old spec's figures, not new facts (asserted). Line 43 ("That year ... US
+  restaurants fell fourteen percent ... ongoing inflationary cost pressures") moves the old chapter 6 risk into III.
+- The photos show real McDonald's signage (P01, P03, P08): allowed (credited CC photos); nothing is drawn as a logo.
+- `pillar` "business": `pipeline/remake_queue.json` has `null` for L016; the brief says business breakdown.
+- Film length 8:01.2: at the bottom of the 8-9 minute target (1,364 words at Chatterbox's pace, inside the brief's 1,250-
+  1,450; the voice ran 7:57.8 before the breathing gaps were added).
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I Who runs the restaurants | `chapters/ch01.py` | 1-21 | 0.40 | 78.82 | 78.4 s | 224 | row 1 (y 0), right | BUILT (stage 1) |
+| 2 II Where the money comes from | `chapters/ch02.py` | 22-34 | 81.22 | 132.20 | 51.0 s | 142 | row 2 (y 2,700), left | placeholder (stage 2) |
+| 3 III What it keeps | `chapters/ch03.py` | 35-51 | 134.60 | 193.75 | 59.2 s | 174 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 4 IV The landlord under the arches | `chapters/ch04.py` | 52-69 | 196.15 | 264.38 | 68.2 s | 216 | row 4 (y 8,100), left | placeholder (stage 3) |
+| 5 V One restaurant's checks | `chapters/ch05.py` | 70-90 | 266.78 | 356.51 | 89.7 s | 274 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 6 VI When sales fall | `chapters/ch06.py` | 91-114 | 358.91 | 462.42 | 103.5 s | 316 | row 6 (y 13,500), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 115-116 | 465.62 | 472.05 | 6.4 s + 9.17 s tail (end 481.22) | 18 | U6, then the lift-off to the whole model | placeholder (stage 4) |
+
+Words: 1,364 spoken. Pauses between chapters: 2.40 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+**End screen**: the last 16 s are 465.217-481.217 (`meta.json` `end_screen`), from `L(115) − 0.4`; line 114 ends at 462.42
+and its 3.2 s gap is the lift-off. Stage loads: stage 2 = 316 words (96.9 s of lines), stage 3 = 490 words (140.6 s:
+the heaviest; chapter V's 21 lines), stage 4 = 334 words (98.3 s) plus the finale, sound, render, thumbnail and pipeline
+files.
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
+chapter is a placeholder (the camera visits its six lots over a TO BUILD line), so the film always builds. Copy the shape
+of `chapters/ch01.py` (one block per lot, A ... F, each ending with its camera keys).
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) − 0.3, E(last) + 0.4]`. Items may appear up to
+   0.8 s before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there** (the U plate
+   engraved at `E + 0.30`, held `E + 0.55 .. E + 1.10`, the J plate held `L − 0.45 .. L − 0.10`, lit at `L − 0.30`). Put a
+   chapter's LAST key at **`E(last) − 0.15`** and its FIRST key at **`L(first) + 0.45 .. 0.55`**. Chapter 6 ends on its
+   last lot at `E(114) − 0.15`; the finale owns everything after.
+2. **Own lots only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1780` and `y ± 780`
+   of a lot's centre (type at least 7 % below the frame's top, everything else 5 % inside, nothing readable below the 74 %
+   line = `y + 841` at the lot zoom). Do not draw on the plates (scene.py owns them). End the chapter with a teal `Arrow`
+   out of lot F along `ctx.along(n)`. Lots are upright: never rotate a whole lot; small `rot` on photos and paper is fine.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived
+   arithmetic is fine when `facts.py` asserts it: add the assert in a new block at the END of facts.py, never inside the
+   verbatim MODEL BLOCK or stage 1's block). **A fact lands at once: `ctx.Land(x, y, size, value, t, fmt=lambda v:
+   F.SOME_S, spin_from=...)`** or is static text; never a rolling number.
+4. **Dating, as the old spec**: 2025 figures = MCDONALD'S 10-K FOR 2025 (FILED FEB 24, 2026); restaurants / property =
+   END OF 2025; history = 10-Ks FOR 2020 / 2022 / 2025; terms = FDD SUMMARIES (ENTREPRENEUR, JUL 31, 2024; FRANCHISE
+   CHATTER, 2026) and RESTAURANT DIVE (SEP 22, 2023); CNBC MAY 21, 2024; FORTUNE SEP 2, 2025; Q3 2025 CALL NOV 5, 2025.
+   The example says AN ILLUSTRATIVE EXAMPLE, the 10% says ESTIMATE, the Sonneborn quote says WIDELY ATTRIBUTED · NO
+   PRIMARY RECORD FOUND, every drawn document says RECREATION. The voice avoids years after take 1 except 2024 (V) and
+   2026 (VI); put years on screen.
+5. **Show a phrase one way**: do not type on screen, word for word, what the narrator says (3+ consecutive words). Check
+   with `scratchpad/L027/tools/rule4.py PROJECT first last`.
+6. **One accent: TEAL** (`TEAL` fills / rings / arrows, `TEAL_DEEP` type) = rent, the land, the key figure of a line.
+   `INK` for everything plain; `MUTE` for notes; `GHOST` / `DIMTXT` for pencil skeletons and unlit labels. The money's
+   materials as above. No other colour.
+7. **No lot may arrive half-empty**; no empty slot that reads as a missing image.
+8. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New
+   reusable items go in `items.py` (add a line to its docstring). No stock recommendation; no logo drawn.
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the spoken text: use `nth` or a longer piece) |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once |
+| `ctx.st(ch, k)` | centre of lot k (0..5) in visiting order; `ctx.ulabel(ch)` its U plate, `ctx.jlabel(ch)` its J plate, `ctx.along(ch)` the road's direction ((1, 0) odd, (-1, 0) even), `ctx.road_y(ch)` the road's y |
+| `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + lamp key that frames a block in the safe box (6 %-72 % of the height); returns the zoom; `ctx.fit(w, h)` = 0.899 for a lot |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down (half-lot close-ups) |
+| `ctx.head(text, x, y, t, size=110)`, `ctx.note(text, x, y, t, size=84)` | lot header (MUTE, tracked; `y − 620`) and source line (84 is the floor; `y + 640 .. 760`) |
+| `ctx.S`, `ctx.INK`, `ctx.MUTE`, `ctx.ACCENT` (TEAL), `ctx.ACCENT_DEEP`, `ctx.GHOST` | colours (`WOOD`, `WOOD_INK`, `WHITE`, `GREY`, `DIMTXT` ... from items) |
+| `ctx.F` | `facts.py` |
+| `ctx.board`, `ctx.band`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.SiteModel`; `Veil(ctx.board, ...)` sinks an old cluster back into its lot; `board.lit_s(t)`, `board.point(s)`), the caption mask, the engraved payoffs (`items.LabelMark`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(114) + 0.1`) |
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L027_mcdonalds/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L027_mcdonalds/probe_ch.py 2 --extra 101.5,104    # add in-between moments
+python3 films/L027_mcdonalds/probe_ch.py 0 --times 95.2,96.0 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L027_mcdonalds/probe_ch.py 7                      # the finale (lines 115-116 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L027_mcdonalds --t0 80 --t1 150 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+```
+Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304593061043/scratchpad/L027/tools/`:
+`checks.py PROJECT T0 T1 [step] [maxspeed]` (every text at the camera's holds: EDGE 5 % / 7 %, LOW under 74 %, SMALL under
+20 px caps at 1080p, OVER overlaps; it does not see PaperTable / Ticket / plate texts), `rule4.py PROJECT first last`
+(+ `checks_lib.py`), `strips.py PROJECT OUT t0:t1[:n] ...`, `stills.py PROJECT OUTPREFIX t,t,... [size]`, `frames.py VIDEO
+OUT t,t,... [cols] [labels]`, `medium_check.py` (Whisper medium.en, beam 5), `name_test.py` (pronunciation tests),
+`make_meta.py` (writes meta.json and measures the description as `pipeline/upload.py` builds it), `set_tail.py`,
+`heroes_s1.py`, `make_est.py` (a scratch copy with an estimated timing). `scratchpad/L027/make_script.py` + `notes.json`
+wrote script.json (do NOT re-run for text: the voice is frozen).
+
+## Known quirks and traps
+
+- `cond` = Bebas Neue: CAPS ONLY; it HAS "≈ − – · ¢ × ÷"; NO "✓" or "→" (boxes): `items.Check`, `Arrow`.
+- skia's `Image.toarray()` is BGRA by default; textures here are built from numpy with `kRGBA_8888_ColorType`.
+- skia-python `Path` has no `makeOffset`: translate the canvas instead. `_tile` clips to its rect (a texture tile drawn
+  without a clip spills over the neighbours).
+- `Land` / `Num(spin_from=...)` shows ? figures from `spin_from` until the word: a lot can be laid out on arrival.
+- `LitTxt`'s dim colour (`DIMTXT`) reads as laid out; a tease that must be INVISIBLE before its word should be a plain
+  `Txt` with `t_in` on the word.
+- In cabinet view blocks behind other blocks are hidden: a `BlockField` (rows receding) hides its back rows; use
+  `BlockWall` (stacked rows, every block countable) when the count matters.
+- The SiteModel's town is deterministic (`_make_fillers`); the restaurant models carry no logo.
+- Kit `Txt` takes no `sfx=`.
+
+## Remaining checklist
+
+- [x] Stage 1: facts, script (lint clean), the voice (built, checked with medium.en, FROZEN), meta.json, photos.json +
+      assets, LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py), chapter 1 built, probed, stripped, 720p draft with
+      its frames (25 Dec 2026).
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`
+      and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
+- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts; hero / typed of lines 22-51; STATE.md updated.
+- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, drafts; hero / typed of lines 52-90;
+      photos.json R2 (the term sheet); STATE.md updated.
+- [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects and a score made for this world, the
+      voice-first guard), full 1080p render and review, captions (the end-screen caption placement as L025 / L026's
+      `burn_captions_end.py`), `credits.md`, `meta.json` `thumb_t` and the description, `tools/film_spec.py`.
+

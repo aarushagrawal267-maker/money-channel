@@ -1,0 +1,146 @@
+{
+ "id": "L027_mcdonalds",
+ "format": "long",
+ "pillar": "business",
+ "speed": 1.0,
+ "lead": 0.4,
+ "tail": 9.171,
+ "remake_of": "L016_mcdonalds",
+ "title": "How McDonald's Really Makes Money",
+ "description": "How does McDonald's really make money? Its 2025 annual report shows McDonald's collected $10.4 billion in rent from its franchisees, more than it earned in royalties ($6.0 billion). This McDonald's business model breakdown follows the money: who runs its 45,356 restaurants (about 95% franchised), rent vs royalties vs its own restaurants, restaurant margins of about 84% vs 15%, the land and buildings it owns, one example restaurant's payments worked out line by line, why rent held up in 2020, the value-menu tension with franchisees, and three money lessons.\n\nNotes: figures are from McDonald's 10-K filings (2025, end of 2025) unless stated; \"margin\" = restaurant margin as defined in the 10-K. The $4 million restaurant is an illustrative example (the US franchised average is about $3.99 million); the ~10% rent rate is an estimate (US franchise fees were 14.2% of US franchisee sales in 2025, minus a 4% royalty); real rent varies widely by site. Fee terms come from summaries of McDonald's Franchise Disclosure Document. The Sonneborn quote is widely attributed, but no primary record of the exact words has been found. The value-menu section reports the franchisee group's warning and McDonald's response. The site model, blocks and figures are drawn for this video; the 10-K table and the franchise terms shown are recreations of the figures, not images of the documents.\n\nSources:\n- McDonald's Form 10-K for 2025 (filed Feb 24, 2026): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm\n- McDonald's 10-K for 2022 (rents and own-restaurant sales, 2020-2022): https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm\n- McDonald's 10-K for 2020 (2019 vs 2020): https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm\n- Restaurant Dive, royalty on new US restaurants 4% to 5% (Sept 22, 2023): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/\n- Entrepreneur, McDonald's franchise listing (FDD summary, data as of Jul 31, 2024): https://www.entrepreneur.com/franchises/mcdonalds/282570\n- CNBC, franchisee group on the $5 meal deal (May 21, 2024): https://www.cnbc.com/2024/05/21/mcdonalds-franchisee-group-value-meal.html\n- Fortune, Extra Value Meals (Sept 2, 2025): https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/\n- McDonald's Q3 2025 earnings call (Nov 5, 2025): https://www.fool.com/earnings/call-transcripts/2025/11/05/mcdonalds-mcd-q3-2025-earnings-call-transcript\n- Ray Kroc, Grinding It Out (1977); Harry J. Sonneborn: https://en.wikipedia.org/wiki/Harry_J._Sonneborn\n\nFor education only. Not financial or investment advice. Not affiliated with McDonald's.\n\n#mcdonalds #businessmodel #franchise #realestate #business",
+ "tags": [
+  "how mcdonalds makes money",
+  "mcdonalds business model",
+  "mcdonalds real estate",
+  "mcdonalds franchise",
+  "mcdonalds rent",
+  "franchise royalty",
+  "business breakdown",
+  "how franchises work",
+  "harry sonneborn",
+  "mcdonalds value menu",
+  "business model explained",
+  "real estate business"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo gana dinero McDonald's realmente",
+   "summary": "McDonald's cobró más de 10.000 millones de dólares en alquiler a sus franquiciados en 2025, más que en regalías. Con su informe anual explicamos el modelo de negocio: el 95% de restaurantes franquiciados, alquiler frente a regalías, márgenes del 84% frente al 15%, los terrenos que posee, los pagos de un restaurante de ejemplo, los riesgos y tres lecciones de dinero."
+  },
+  "pt": {
+   "title": "Como o McDonald's realmente ganha dinheiro",
+   "summary": "O McDonald's recebeu mais de US$ 10 bilhões em aluguel dos franqueados em 2025, mais do que em royalties. Com o relatório anual, explicamos o modelo de negócio: 95% de restaurantes franqueados, aluguel vs royalties, margens de 84% vs 15%, os terrenos que possui, os pagamentos de um restaurante de exemplo, os riscos e três lições de dinheiro."
+  },
+  "hi": {
+   "title": "McDonald's असल में पैसे कैसे कमाता है",
+   "summary": "2025 में McDonald's ने अपने फ्रैंचाइज़ी से 10 अरब डॉलर से ज़्यादा किराया वसूला, जो रॉयल्टी से भी ज़्यादा है। सालाना रिपोर्ट से समझिए बिज़नेस मॉडल: 95% रेस्टोरेंट फ्रैंचाइज़्ड, किराया बनाम रॉयल्टी, 84% बनाम 15% मार्जिन, ज़मीन और इमारतें, एक उदाहरण रेस्टोरेंट का भुगतान, जोखिम और पैसों के तीन सबक।"
+  },
+  "id": {
+   "title": "Cara McDonald's Sebenarnya Menghasilkan Uang",
+   "summary": "Pada 2025 McDonald's menerima lebih dari 10 miliar dolar AS sewa dari pewaralabanya, lebih besar dari royalti. Dari laporan tahunannya kita bedah model bisnisnya: 95% gerai waralaba, sewa vs royalti, margin 84% vs 15%, tanah dan gedung yang dimiliki, pembayaran satu gerai contoh, risikonya, dan tiga pelajaran keuangan."
+  },
+  "de": {
+   "title": "Wie McDonald's wirklich Geld verdient",
+   "summary": "McDonald's hat 2025 über 10 Milliarden Dollar Miete von seinen Franchisenehmern kassiert, mehr als an Lizenzgebühren. Anhand des Geschäftsberichts zeigen wir das Geschäftsmodell: 95 % Franchise-Restaurants, Miete vs. Lizenzgebühren, Margen von 84 % vs. 15 %, Grundstücke und Gebäude, die Zahlungen eines Beispiel-Restaurants, Risiken und drei Geld-Lektionen."
+  },
+  "fr": {
+   "title": "Comment McDonald's gagne vraiment de l'argent",
+   "summary": "En 2025, McDonald's a encaissé plus de 10 milliards de dollars de loyers auprès de ses franchisés, plus que ses redevances. Avec son rapport annuel, on décortique le modèle : 95 % de restaurants franchisés, loyers contre redevances, marges de 84 % contre 15 %, terrains et bâtiments, les paiements d'un restaurant type, les risques et trois leçons."
+  }
+ },
+ "sources": [
+  "McDonald's Form 10-K for 2025 (revenues, margins, restaurants, property, franchise terms, minimum rents, risks): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+  "McDonald's Form 10-K for 2022 (rents and own-restaurant sales 2020-2022): https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm",
+  "McDonald's Form 10-K for 2020 (2019 vs 2020): https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm",
+  "Restaurant Dive, McDonald's raises royalty rate on new restaurants (Sept 22, 2023): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/",
+  "Entrepreneur, McDonald's franchise listing (FDD summary: $45,000 initial fee, 4%+ advertising): https://www.entrepreneur.com/franchises/mcdonalds/282570",
+  "CNBC, franchisee group says $5 value meal can't last without company investment (May 21, 2024): https://www.cnbc.com/2024/05/21/mcdonalds-franchisee-group-value-meal.html",
+  "Fortune, McDonald's Extra Value Meals (Sept 2, 2025): https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/",
+  "McDonald's Q3 2025 earnings call transcript (Nov 5, 2025): https://www.fool.com/earnings/call-transcripts/2025/11/05/mcdonalds-mcd-q3-2025-earnings-call-transcript",
+  "Ray Kroc, Grinding It Out (1977), and Harry J. Sonneborn biography: https://en.wikipedia.org/wiki/Harry_J._Sonneborn"
+ ],
+ "disclaimer": "Figures: McDonald's 10-K filings · the example restaurant is illustrative · not investment advice · not affiliated with McDonald's",
+ "thumbnail": {
+  "big": "$10.4B",
+  "line": "of rent in one year",
+  "tag": "MCDONALD'S",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/mcdonalds_arches_sign.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: $10.4 BILLION / IN RENT beside the two block towers, both filled, + $4.4B marked); this block is the old spec's text and photo"
+ },
+ "chapters": [
+  {
+   "title": "$10.4 billion in rent",
+   "line": 1
+  },
+  {
+   "title": "Who runs the restaurants",
+   "line": 7
+  },
+  {
+   "title": "Three kinds of franchise",
+   "line": 13
+  },
+  {
+   "title": "19 cents of every dollar",
+   "line": 18
+  },
+  {
+   "title": "Where the money comes from",
+   "line": 22
+  },
+  {
+   "title": "Rent vs royalties",
+   "line": 27
+  },
+  {
+   "title": "What McDonald's keeps",
+   "line": 35
+  },
+  {
+   "title": "The franchise side: 84% margins",
+   "line": 44
+  },
+  {
+   "title": "The landlord under the arches",
+   "line": 52
+  },
+  {
+   "title": "The land and buildings it owns",
+   "line": 58
+  },
+  {
+   "title": "One restaurant's checks",
+   "line": 70
+  },
+  {
+   "title": "$1,500 a day, worked out",
+   "line": 81
+  },
+  {
+   "title": "When sales fell",
+   "line": 91
+  },
+  {
+   "title": "The value-menu tension",
+   "line": 99
+  },
+  {
+   "title": "Three lessons",
+   "line": 106
+  }
+ ],
+ "end_screen": {
+  "start": 465.217,
+  "end": 481.217,
+  "after_line": 114,
+  "note": "the last 16.0 s, from L(115) - 0.4: line 114's 3.2 s gap_after is the turn onto U6 and the lift-off to the whole model; from the end screen's start the model sits about 6.5-54.5 % across, 18-56 % down, and nothing enters the right 40 % (the plain dark worktable); lines 115-116 are spoken over it (stage 4: chapters/finale.py)"
+ },
+ "thumb_t": 11.2
+}

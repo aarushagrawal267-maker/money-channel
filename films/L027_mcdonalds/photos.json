@@ -1,0 +1,131 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A McDonald's restaurant on its lot, with its parking lot and pole sign (illustrative)",
+   "kind": "photo",
+   "file": "P01_mcdonalds_restaurant_lot.jpg",
+   "asset": "mcdonalds_restaurant_lot",
+   "credit": "Random Retail",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/67408512@N03/12682258045",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Customers at a McDonald's counter, Miles City, Montana (illustrative)",
+   "kind": "photo",
+   "file": "P02_mcdonalds_counter_customers.jpg",
+   "asset": "mcdonalds_counter_customers",
+   "credit": "dave_mcmt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30512529@N00/6030451200",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A McDonald's in Tokyo, Japan (illustrative)",
+   "kind": "photo",
+   "file": "P03_mcdonalds_tokyo.jpg",
+   "asset": "mcdonalds_tokyo",
+   "credit": "Goat Tree Designs",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/188326905@N04/52211982682",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "A burger in its box (illustrative)",
+   "kind": "photo",
+   "file": "P04_mcdonalds_big_mac.jpg",
+   "asset": "mcdonalds_big_mac",
+   "credit": "pointnshoot",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/18244673@N00/432984523",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "A McDonald's restaurant building, Miles City, Montana (illustrative)",
+   "kind": "photo",
+   "file": "P05_mcdonalds_restaurant_exterior.jpg",
+   "asset": "mcdonalds_restaurant_exterior",
+   "credit": "dave_mcmt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30512529@N00/6029896519",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "A burger, fries and a drink (illustrative)",
+   "kind": "photo",
+   "file": "P06_mcdonalds_big_mac_meal.jpg",
+   "asset": "mcdonalds_big_mac_meal",
+   "credit": "herval",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/38685293@N00/58961110",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Drive-thru menu boards at night (illustrative)",
+   "kind": "photo",
+   "file": "P07_mcdonalds_menu_boards.jpg",
+   "asset": "mcdonalds_menu_boards",
+   "credit": "dankeck",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/140641142@N05/31600249242",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "A McDonald's sign, Meriden, Connecticut (illustrative)",
+   "kind": "photo",
+   "file": "P08_mcdonalds_arches_sign.jpg",
+   "asset": "mcdonalds_arches_sign",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/14311637346",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "A McDonald's drive-thru (illustrative)",
+   "kind": "photo",
+   "file": "P09_mcdonalds_drive_thru.jpg",
+   "asset": "mcdonalds_drive_thru",
+   "credit": "Clotee Pridgen Allochuku",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/44846110@N07/14215140751",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE SITE MODEL: the architect's model town (basswood base, grey-card roads, cork and flocked-grass parcels, lichen trees, generic white restaurant models without any logo or trade dress, tiny cars), its white foam-board lots, the black acrylic title plates, the lit route and the lead van are drawn in code for this video (not a real model, not a real place)",
+   "where": "the whole film"
+  },
+  {
+   "id": "R0b",
+   "what": "The units: massing blocks, ONE BLOCK = $1 BILLION (teal acrylic = rent, basswood = royalties, white foam = sales at the restaurants McDonald's runs, grey card = other, plain foam = sales at all restaurants); tiny restaurant models, ONE MODEL = 1% OF THE RESTAURANTS (basswood = franchised, white = run by McDonald's); scale figures, ONE FIGURE = 100,000 PEOPLE: drawn pictures of the 10-K's figures",
+   "where": "ch1 A (10.4 rent vs 6.0 royalty blocks), C (100 models), D (20 + 1.5 figures), E (site plates and parcels), F (139.4 blocks, 26.9 lifted); later chapters"
+  },
+  {
+   "id": "R1",
+   "what": "RECREATION of figures from McDonald's 10-K for 2025 (revenues, $ millions: rents 10,442; royalties 6,018; initial fees 88; franchised restaurants 16,548; Company-operated sales 9,690; other 647; total 26,885), typeset for this video in its own row labels (not an image of the filing), labelled RECREATION on screen",
+   "where": "ch1 B"
+  }
+ ],
+ "note": "Photos are illustrative and credited; no photo shows a worker as a victim or villain. Documents drawn in code are labelled RECREATION and show only the filing's figures."
+}
