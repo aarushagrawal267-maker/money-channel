@@ -348,3 +348,57 @@ PAYOFF = {1: ("I · THE SHOE DOG", "1964: " + SALES64_S + " · 1965: " + SALES65
           6: ("VI · THE LESSONS", "GROWTH EATS CASH · A BRAND IS EARNED", "NEVER ONE SOURCE")}
 assert PAYOFF[1][1] == "1964: $8,000 · 1965: $20,000"
 DISCLAIMER = "Figures: Nike 10-K filings & cited reports · the cash example is illustrative · not investment advice · not affiliated with Nike"
+
+# ==================================================================== film-only checks (stage 2, 25 Dec 2026): chapters II-III
+# Arithmetic on the figures above only (no new source); every rounded or derived form the screen shows is asserted. The
+# dates and words below are the old spec's source comments ([KGW] [IDCH] [NSW] [NMS] [PAT], in the docstring above).
+
+# ---- II (2A): the offer as a sheet of 100 studs = the whole company (here ONE STUD = 1% OF THE COMPANY, said on the card)
+COMPANY_STUDS = 100
+OFFER_STUDS = round(OWN_SHARE_OFFER * COMPANY_STUDS)    # 51 of the 100 studs lift toward Onitsuka
+assert OFFER_STUDS == 51 and abs(OFFER_STUDS / COMPANY_STUDS - OWN_SHARE_OFFER) < 1e-12
+UNIT_PCT = "ONE STUD = 1% OF THE COMPANY"
+assert UNIT_PCT == f"ONE STUD = {PCT(1 / COMPANY_STUDS)} OF THE COMPANY"
+OFFER_OF_S = f"{OFFER_STUDS} OF {COMPANY_STUDS} STUDS"     # "51 OF 100 STUDS"
+assert OFFER_OF_S == "51 OF 100 STUDS" and OFFER_S == PCT(OFFER_STUDS / COMPANY_STUDS)
+OFFER_YEAR = 1971                                       # [KGW] the offer, 1971 (Knight's deposition and the case file)
+NISSHO_FROM = 1971                                      # [IDCH] "Nissho Iwai financing from 1971"
+assert OFFER_YEAR == NISSHO_FROM == SWOOSH_YEAR == 1971
+
+# ---- II (2C-2F): the logo, the name, the first shoe ([NSW]: Nike's own account)
+FIRST_SHOE_TAG = FIRST_SHOE_S                           # "$16.95" on the swing tag (written by hand) and landed big
+assert FIRST_SHOE_TAG == "$16.95" and abs(FIRST_SHOE_PRICE - 16.95) < 1e-9
+
+# ---- III: the unit grows a thousandfold (ONE STUD = $1,000 in 1964-65 -> $1 MILLION from 1972), said on 3C
+UNIT_GROWS = STUD_M // STUD_K
+assert UNIT_GROWS == 1_000
+UNIT_FROM_S, UNIT_TO_S = USD(STUD_K), "$1 MILLION"      # "$1,000" -> "$1 MILLION"
+assert UNIT_FROM_S == "$1,000" and UNIT_M == "ONE STUD = " + UNIT_TO_S
+WAFFLE_YEAR, MOON_YEAR, TRAINER_YEAR = 1971, 1972, 1975   # [NMS] the iron (1971), the Moon Shoe at the 1972 trials, 1975
+assert WAFFLE_YEAR == SWOOSH_YEAR and MOON_YEAR == 1972 and TRAINER_YEAR == 1975
+S72_STUDS = EARLY_STUDS[1972]                           # 1.96 studs at ONE STUD = $1 MILLION (3D, 3F)
+S74_STUDS = EARLY_STUDS[1974]                           # 5 studs (3F)
+assert abs(S72_STUDS - 1.96) < 1e-9 and abs(S74_STUDS - 5.0) < 1e-9
+X72_74 = EARLY[1974] / EARLY[1972]                      # 1972 -> 1974: x2.55 ("sales were exploding")
+X74_S = f"≈ ×{X72_74:.1f}"                             # "≈ ×2.6" IN TWO YEARS
+assert X74_S == "≈ ×2.6" and 2.5 < X72_74 < 2.6 and 1974 - 1972 == 2
+
+# ---- III (3D): the patent ([PAT]); the recreated drawing quotes only these words
+PAT_NO = "US 3,793,750"
+PAT_TITLE = "ATHLETIC SHOE FOR ARTIFICIAL TURF"
+PAT_BY = "W. J. BOWERMAN"
+PAT_FILED, PAT_GRANTED = "FILED AUG 30, 1972", "GRANTED FEB 26, 1974"
+assert PAT_FILED in SRC_PAT and PAT_GRANTED in SRC_PAT and PAT_NO.replace("US ", "US PATENT ") in SRC_PAT
+assert PAT_FILED.endswith(str(MOON_YEAR))               # filed "that August" (line 36: the year of line 35)
+
+# ---- III (3E): the lawsuit ([KGW]: Knight sued in 1973; a 10-day trial in Apr 1974; the judge sided with Knight;
+# a settlement of about $400,000, as reported). On the 3E card at ONE STUD = $1 MILLION: 0.4 of one stud.
+SUIT_YEAR, TRIAL_S, TRIAL_DAYS = 1973, "APR 1974", 10
+assert TRIAL_S.endswith("1974") and PAT_GRANTED.endswith("1974")    # "That same year" (line 37) = the patent's grant year
+SETTLE_STUDS = studs(SETTLEMENT, STUD_M)               # 0.4 of one stud
+assert abs(SETTLE_STUDS - 0.4) < 1e-12 and SETTLE_S == "≈ $400,000"
+SETTLE_OF_S = f"≈ {SETTLE_STUDS:.1f} OF ONE STUD"        # "≈ 0.4 OF ONE STUD"
+assert SETTLE_OF_S == "≈ 0.4 OF ONE STUD"
+assert EARLY[1974] / SETTLEMENT == 12.5                 # 1974's sales on the next card: 5 studs vs 0.4 (one scale)
+PAT_FILED_D, PAT_GRANTED_D = "AUG 30, 1972", "FEB 26, 1974"     # the two dates alone (3D's span: FILED ... GRANTED)
+assert PAT_FILED == "FILED " + PAT_FILED_D and PAT_GRANTED == "GRANTED " + PAT_GRANTED_D

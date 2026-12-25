@@ -4,9 +4,9 @@ Long cinematic film, 1920x1080, **8:01.7 (481.70 s)**, 93 lines, 1,387 spoken wo
 Nearly Ran Out of Cash". Airs Fri 8 Jan 2027, 23:30 IST (a Short on the $50 loan from Knight's father, `films/104_phil_knight/`,
 aired 25 Dec: the loan is not in the old research and is NOT mentioned; its cinder-track look is not reused). Remake of the
 deleted long video `L015_nike` (owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
-**STATE: STAGE 1 DONE (25 Dec 2026).** Facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the scaffold
-and chapter 1 are built; chapters 2-6 and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout,
+the scaffold and chapter 1. Stage 2: chapters 2 and 3 (see "Done (stage 2)" below). Chapters 4-6 and the finale are still
+placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/overrides.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -273,13 +273,178 @@ PUNCHED HOLE = cash that is not there, PENCIL = laid out**. See LAYOUT.md.
   the voice ran 7:41 before the breathing gaps were added).
 - `pillar` "founder" (pipeline/remake_queue.json for L015).
 
+## Done (stage 2, 25 Dec 2026)
+
+- `facts.py`: a stage-2 block at the END (below stage 1's; the MODEL BLOCK and stage 1's lines 1-350 are byte-identical to
+  stage 1's copy, checked with `diff`; arithmetic on the verbatim figures only, every rounding asserted): `COMPANY_STUDS` 100 /
+  `OFFER_STUDS` 51 / `UNIT_PCT` ONE STUD = 1% OF THE COMPANY / `OFFER_OF_S` 51 OF 100 STUDS (2A); `OFFER_YEAR`,
+  `NISSHO_FROM` 1971; `FIRST_SHOE_TAG` $16.95; `UNIT_GROWS` ×1,000, `UNIT_FROM_S` $1,000, `UNIT_TO_S` (3C); `WAFFLE_YEAR`
+  1971, `MOON_YEAR` 1972, `TRAINER_YEAR` 1975 ([NMS]); `S72_STUDS` 1.96, `S74_STUDS` 5; `X72_74` 2.55 -> `X74_S` ≈ ×2.6 (IN
+  TWO YEARS); the patent's own words `PAT_NO` US 3,793,750, `PAT_TITLE` ATHLETIC SHOE FOR ARTIFICIAL TURF, `PAT_BY` W. J.
+  BOWERMAN, `PAT_FILED` / `PAT_GRANTED` (+ `_D`: the dates alone), asserted against `SRC_PAT`; the lawsuit ([KGW]):
+  `SUIT_YEAR` 1973, `TRIAL_S` APR 1974, `TRIAL_DAYS` 10; `SETTLE_STUDS` 0.4 (at ONE STUD = $1 MILLION), `SETTLE_OF_S` ≈ 0.4
+  OF ONE STUD. `python3 films/L028_nike/facts.py`: every assert passes.
+- `items.py` (docstring updated): two optional arguments on old items, defaults unchanged (chapter 1 renders as before):
+  `Threads(rgb=, cut_t=, cut_u=)` (a colour; a knife's cut: both ends fall slack and fade) and `Chip(off_t=)` (goes pale).
+  New: `BlockSheet` (a sheet whose first k studs are a block: lit blue, cut round, lifted, set back), `RoundKnife`,
+  `LeatherTag` (gum leather hang tag), `InkStamp` (a rubber stamp in ink, any colour), `BrandTag` (blank with a pencil
+  layout / an empty die face up beside it / a die strike leaving plain SERIF type in cream foil / `stamped=True`),
+  `BootPattern`, `ShoeOutline` (draw_shoe as an item; `waffle=True`), `SwingTag` (a pinned paper tag that swings; a word or
+  figure lands whole, `hand_font='cond'` for a printed figure), `SoleSlot`, `SoleSketches`, `Prop` (a bench tool laid on a
+  card), `WaffleIron` (pour / shut / cured / peel_t; `grid()`), `PeelSheet`, `PatentSheet`, `Gavel`, `StudSole`.
+- `chapters/ch02.py`, `chapters/ch03.py` (each docstring lists its cards and hits).
+- `script.json`: `hero` / `typed` of lines 19-41 rewritten to what is built (`scratchpad/L028/tools/heroes_s2.py`: it asserts
+  text / spoken / gap_after / id / fact_notes and every other line unchanged); `beats.md` re-made with `make_beats.py`
+  (0 warnings, 8:01.7). The voice files are untouched (md5 of `audio/takes/*.wav`, `timing.json`, `words.json`,
+  `narration.m4a` checked against the pre-stage copy).
+- `photos.json`: R3 added (the patent drawing, a RECREATION: only the patent's own words, a generic studded sole); R0b and
+  R1 extended to chapters II-III. Photos used so far: P01 (2D), P02, P03, P04 (3A). Not used: P10 (2A did not need it; stage 4
+  drops it with the other unused ones). `meta.json` unchanged (its "the other documents shown are recreations" covers R3).
+
+### What chapter 2 contains (`chapters/ch02.py`, row 2, travelled LEFT: 2A at x = 27,000 ... 2F at x = 0)
+- A (19-20) 1971 · THE OFFER: the company as a 10 x 10 sheet of grey ("dim") studs, ONE STUD = 1% OF THE COMPANY, still tied
+  by 1F's blue threads (from its right edge) to the chip ONITSUKA · JAPAN / THE ONLY SUPPLIER; AS REPORTED BY KGW, PORTLAND /
+  FROM THE LAWSUIT'S RECORDS on "records", ONITSUKA'S OFFER on "Onitsuka"; on "fifty-one" 51 studs turn blue, a cut line runs
+  round them, 51% lands (??% before), 51 OF 100 STUDS, and the block lifts toward Onitsuka (a dashed blue arrow). On
+  "ending" a round knife sweeps down through the threads (they fall slack and fade), the block settles back, the ONITSUKA chip
+  goes pale; on "factories" new threads run to three FACTORY chips and OWN FACTORIES lights (one source -> several).
+- B (21-22) FROM 1971 · FINANCING: the GUM-leather tag NISSHO IWAI / TRADING HOUSE · JAPAN on "Nissho" (gum = borrowed money,
+  first used here); CREDIT FOR ITS SHOE ORDERS and three orders (shoe-pair icons) set down and stamped FINANCED in gum ink on
+  "financing". Right: THE BRAND / NOT YET NAMED on "brand", a dark leather brand tag with a pencil layout (dashed box, corner
+  ticks, the pencil word NAME) and an empty brass die lying face up beside it: the blank reads as waiting, not missing art.
+- C (23-24) 1971 · THE LOGO: the invoice (RECREATION, 1300 x 980, no logo drawn); CAROLYN DAVIDSON on "Carolyn", DESIGN
+  STUDENT · PORTLAND STATE on "design", the chip KNIGHT TAUGHT ACCOUNTING THERE on "Knight" (1F callback); on "thirty-five"
+  $35 is written on the invoice (a blue ring) and lands big in blue: HER FEE FOR THE LOGO · 1971 · NIKE'S ACCOUNT · INVOICE:
+  RECREATION.
+- D (25-26): P01 (the logo on a Nike store sign: the chapter's only Swoosh, in a credited photo) with the blue tag KNIGHT'S
+  VERDICT · NIKE'S ACCOUNT on "verdict" (the quote is spoken, never typed); THE NAME and the same brand tag: on "Nike" a brass
+  die strikes it and leaves NIKE in plain serif type, cream foil; IN GREEK MYTH / THE GODDESS NIKE = VICTORY (blue, on
+  "victory").
+- E (27-28) THE FIRST NIKE SHOE (no year: the archive note gives none): a generic shoe drawn as a pattern in pencil (studs
+  hidden); MEXICO · NIKE'S ARCHIVE on "Mexico"; a pencil running shoe inked on "running" and struck through in blue on
+  "shoe"; on "soccer" SOCCER BOOT lights, the pattern is inked as a football boot and six studs are pressed in black rubber; a
+  paper price tag swings in, PRICE / $16.95 lands whole on "sixteen".
+- F (29) THE PIECES SO FAR: the NIKE tag (NAME, a tick on "name"), the small $35 invoice (LOGO, a tick on "logo"; $35 ·
+  INVOICE: RECREATION), an empty dashed sole (THE SHOE) with a blue ? on "nobody"; from "idea" a pencil grid of square studs
+  draws inside the empty sole (the tease of the waffle sole); on "kitchen" the blue arrow points out LEFT. Last key `E(29) − 0.15`.
+  Then U2 (II · THE BREAKUP / A 51% OFFER · OWN FACTORIES / A $35 LOGO · A $16.95 BOOT), J3.
+
+### What chapter 3 contains (`chapters/ch03.py`, row 3, travelled RIGHT: 3A at x = 0 ... 3F at x = 27,000)
+- A (30): P04 (Hayward Field, Eugene) with the blue tag EUGENE, OREGON on "Eugene"; BILL BOWERMAN (lit on "Bill") / TRACK
+  COACH · KNIGHT'S PARTNER SINCE 1964; a beech last and an awl laid on the card; three sole sketches inked one by one on
+  "tinkering" (ribs, chevrons, square studs) with DRAWN: AN IMPRESSION, NOT HIS DESIGNS.
+- B (31-32) 1971 · THE KITCHEN EXPERIMENT: a generic chrome waffle iron from above, open; GOAL: MORE GRIP, LESS WEIGHT on
+  "grip"; on "poured" dark urethane spreads over the left plate's pockets (studs form); LIQUID URETHANE on "urethane"; a gift
+  tag A WEDDING / PRESENT pinned on the card. On "glued" the right plate folds over (its back, with a dial, comes down on the
+  left plate; a thud and a shake), urethane squeezes out at the seam and GLUED SHUT appears in blue where the open lid lay; on
+  "ruined" the tag jolts and RUINED lands on it in blue.
+- C (33-34) 1971–1972 · THE STUDDED SOLE: the iron open again with the cured sheet in it; on "worked" the 6 x 6 sheet of black
+  studs peels off (a curl of light, a widening shadow), travels and lands bigger; its studs pop on "square"; on "studs" the
+  top-left stud turns BLUE with a blue ring: THE UNIT GROWS ×1,000 / ONE STUD = $1 MILLION / IN 1964–65 IT WAS $1,000 (the
+  card that says the unit changes). Right: a generic sole seen from below, set in black studded rubber on "Moon": MOON SHOE,
+  1972 U.S. OLYMPIC TRIALS · EUGENE on "Olympic".
+- D (35-36): left the patent drawing (R3, RECREATION; header US 3,793,750 · W. J. BOWERMAN / ATHLETIC SHOE FOR ARTIFICIAL
+  TURF) laid out faint, inked on "patent" (a studded sole, top and side views); right SALES OF ITS OWN SHOES on "products",
+  1972 / 1.96 studs set in black / $2.0M on "two" (ONE STUD = $1 MILLION); BOWERMAN'S PATENT; a dated span: FILED · AUG 30,
+  1972 on "August", a blue line runs to GRANTED · FEB 26, 1974 on "February" (it draws on between the two words), a tick on
+  "seventy-four".
+- E (37-38) 1973–1974 · IN COURT: 1973 · KNIGHT SUES ONITSUKA on "breakup", APR 1974 · A 10-DAY TRIAL on "ten"; a gavel held
+  over its block (a wide shadow) strikes on "sided" (blue rings, a shake) and FOR KNIGHT / THE JUDGE'S RULING is stamped in
+  blue; THE SETTLEMENT on "settlement", ≈ $400,000 on "four" (≈ $???,??? before), AS REPORTED BY KGW, PORTLAND; one stud
+  outlined in pencil fills 0.4 blue: ≈ 0.4 OF ONE STUD / ONE STUD = $1 MILLION (the record as it stands: the offer, the
+  suit, the ruling, the settlement; no heroes or villains drawn).
+- F (39-41) 1972 AND 1974 · SALES: one scale (ONE STUD = $1 MILLION, pitch 170, five a row): 1972 1.96 studs $2.0M, 1974 five
+  studs set down with $5M on "five"; a generic trainer inked with a row of black square studs under its sole, 1975 · WAFFLE
+  TRAINER on "Waffle", IN NIKE'S WORDS: 'FIRST BLOCKBUSTER' on "blockbuster"; ≈ ×2.6 IN TWO YEARS on "exploding"; on "So"
+  an empty CASH slot (five pencil studs) appears, a blue ? lands over it on "why" (seen 1.4 s before the camera leaves) and
+  pulses on "money", the blue arrow points out RIGHT. Last key
+  `E(41) − 0.15`. Then U3 (III · THE WAFFLE IRON / 1972: $2.0M · 1974: $5M / A SOLE NOBODY ELSE HAD), J4.
+
+### Checked (stage 2, final code)
+- `out/contact_ch02.jpg` (a still per line + the U1 -> J2 -> 2A turn, the hits, every glide's middle, the 2F -> U2 -> J3 turn)
+  and `out/contact_ch03.jpg` (a still per line + the hits, the pour, the shut, the peel, every glide, the U3 -> J4 turn to
+  the ch4 placeholder); `out/strips_ch02.jpg` (the turn 1->2 in 12 frames, A->B ... E->F in 8, the turn 2->3 in 12) and
+  `out/strips_ch03.jpg` (A->B ... E->F, the turn 3->4): every glide shows the hide and its tools between two cards with the
+  needle leading and the blue stitches closing behind, no empty frame; the joins J2 -> 2A, J3 -> 3A and U3 -> J4 are clean.
+- Full-size 1080p frames looked at (`scratchpad/L028/hd2_*.jpg`): 2A, 2B, 2D, 2F, 3B, 3C, 3D, 3E.
+- 720p drafts with voice: `out/draft_ch02.mp4` (88-150 s: from 1F's last line through U1, J2, chapter 2, U2, J3 to 3A) and
+  `out/draft_ch03.mp4` (142-211 s: from 2F through U2, J3, chapter 3, U3, J4 to the ch4 placeholder); frames pulled at the
+  hit words: `out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`.
+- `scratchpad/L028/tools/checks.py films/L028_nike 92 209 0.2`: 0 findings; `rule4.py ... 19 41` and `... 1 18`: nothing.
+  Texts drawn inside items (Chip, LeatherTag, InkStamp, BrandTag, SwingTag, PatentSheet, Invoice) checked by hand: no 3-word
+  repeat of a line spoken while visible; sizes computed (the smallest: BrandTag's pencil NAME ≈ 22-24 px caps, the 2C invoice's
+  own RECREATION ≈ 22 px (also typed at 84 beside it), the patent header ≈ 24-26 px caps).
+- Rule-5 traps avoided while writing: "of Blue Ribbon" (19), "offered to buy" (19), "his own factories" (20), "the company's
+  shoe orders" (21), "the new shoes" (22), "design student Knight" (23), "goddess of victory" / "the Greek goddess" (26), "the
+  first shoe" / "made in Mexico" / "a running shoe" (27), "University of Oregon" (30), "family's waffle iron" / "more grip
+  without" (31), "Nike's own history" / "couple's wedding present" (32; the source note dropped "NIKE'S OWN HISTORY" after
+  rule4 caught it), "the Moon Shoe" / "Olympic trials in" (34), "Nike's own products" (35), "the breakup ended" / "the judge
+  sided" (37), "its first blockbuster" / "Nike calls its" (40).
+- Fixed after the passes: 2A's text column left the lower left empty (re-spaced, bigger); 2C's right column ended high
+  (moved down, $35 bigger); 2F's three slots were small (enlarged); the price was hand-written in Homemade Apple (its $ reads
+  like #): now printed (`SwingTag(hand_font='cond')`) and landing whole (no letter-by-letter reveal of a figure); the gift
+  tag's RUINED overlapped PRESENT and was a scribble (a taller tag, printed blue type); 3B's middle was empty after the lid
+  closed (GLUED SHUT now takes the lid's place); 3D's right half was empty (the patent dates became a dated span across the
+  card, the 1972 row bigger); 3E's 0.4 stud was small (pitch 440); the over-long source notes of 3D / 3F shrank below the
+  84 floor (split into two lines); the patent's RECREATION note was 20 px (now 84); the BrandTag's pencil box and NAME
+  were faint and small (brighter, ≈ 23 px caps); the waffle iron's squeezed urethane read as dots (now smears along the
+  edges); the years 1971 on 2E / 2F were dropped (the archive gives no year for the boot). After the first drafts: 2F's
+  pencil grid (the kitchen tease) started on "kitchen" and was seen only in the glide out (now from "idea"); 3C's unit
+  words, laid out dim, sat under the peeled sheet's flight (now they appear when it has landed); 3F's ? landed on
+  "money", 0.3 s before the camera left (now on "why", with a pulse on "money"). Both drafts were re-rendered on the
+  final code.
+
+### What stages 3-4 must know (from stage 2)
+- Same key pattern as ch1 (first key `L(first) + 0.45`, last `E(last) − 0.15`, glides about 1.0-1.2 s; holds drift zoom
+  × 1.0 -> 1.036 and 10-35 px; even chapters drift −x). Card A of a chapter is laid out at `L(first) − 0.6`.
+- **Chapter IV must open on the cash gap** (3F ends on an empty CASH slot with a blue ?: "So why did Knight keep running out
+  of money?") and pay off 1B's tag THE GROWTH TRAP · CHAPTER IV (bring the tag back on 4A).
+- **NISSHO IWAI (planted on 2B) for 4E**: `LeatherTag(x, y, 1080, 320, t_in, lit_t, lines=[("NISSHO IWAI", 140),
+  ("TRADING HOUSE  ·  JAPAN", 84)])` (GUM leather; the same look reads as the same lender). GUM = borrowed money was
+  introduced there (the tag, CREDIT FOR ITS SHOE ORDERS and the FINANCED stamps in `GUM_INK`): ch4's borrowed studs in gum match.
+- **The unit**: 3C says ONE STUD = $1 MILLION from 1972 (THE UNIT GROWS ×1,000 / IN 1964–65 IT WAS $1,000). Chapters IV-V
+  stay at $1 MILLION (4F: 1976 14 studs, 1977 28.7 studs: continue 3F's sheets, pitch 170, five a row, black; 5B: 457.7);
+  the illustrative example of 4B-4C is at ONE STUD = $1,000: say so on those cards (it is not Nike's money). 2A used a share
+  unit (ONE STUD = 1% OF THE COMPANY) said on the card.
+- Card types used in ch2-3 (vary them in ch4-6): a 100-stud sheet with a lifted block + threads cut by a knife (2A); a gum
+  tag + order icons stamped (2B); a brand tag with a pencil layout + an empty die (2B, 2D stamped, 2F small); a big invoice +
+  name + chip (2C); photo + brand tag stamped (2D); a boot pattern + a struck shoe + a swing tag (2E); three slots with ticks
+  + an empty sole (2F); photo + tools + sole sketches (3A); a waffle iron poured and shut + a gift tag (3B); a sheet peeled
+  off the iron + a studded sole (3C); a patent drawing + a dated span (3D); a gavel + an ink stamp + a fraction of a stud
+  (3E); two stud rows on one scale + a trainer + an empty cash slot (3F).
+- Sounds the new items cue (stage 4): `BlockSheet` clacks + slide (lift) + click (set back), `RoundKnife` snip, `LeatherTag`
+  pop, `InkStamp` stamp, `BrandTag` stamp (the die), `BootPattern` pencil + clacks, `ShoeOutline` pencil, `SwingTag` pop +
+  pencil, `SoleSlot` pencil, `SoleSketches` pencil, `WaffleIron` slide (pour) + impact (the lid; a heavier metal clunk would
+  fit), `PeelSheet` slide + clacks + pop, `PatentSheet` pencil, `Gavel` impact (a wooden knock would fit), `StudSole`
+  clacks. Several sibling items pass `sfx=False` so a hit sounds once.
+- `ctx.W` words met: W(27, "shoe", nth=1) (the running shoe), W(29, "shoe") (THE SHOE), W(36, "seventy") ("seventy-four").
+- Render speed (720p, 3 workers): ch2's 62 s (1,860 frames) in 341 s, ch3's 69 s (2,070 frames) in 343 s (1.4-2.4
+  frames/s a worker); probe sheets of 30-40 stills take under a minute; `checks.py` over 117 s takes seconds.
+- A probe of a scratch copy is not needed any more: the real timing is in `audio/`.
+
+### Unsure (stage 2)
+- 2A: the company as 100 studs uses a SHARE unit (ONE STUD = 1% OF THE COMPANY), not dollars; said on the card. The block
+  settles back on "ending": the offer was not taken (the breakup and the lawsuit follow); the screen claims nothing more.
+- 2A: OWN FACTORIES as three FACTORY chips = "several": the old research names no number and no places for them.
+- 2B: "financing the company's shoe orders" is drawn as CREDIT FOR ITS SHOE ORDERS (IDCH: "Nissho Iwai financing from 1971")
+  with order icons (a picture, no figures).
+- 2D: the P01 note says THE LOGO TODAY, ON A NIKE STORE SIGN (the photo's date is not known exactly; it is a modern sign).
+- 2E: the boot pattern, the running shoe, 3C's Moon Shoe sole and 3F's trainer are generic drawings (no real model's look).
+- 3A: KNIGHT'S PARTNER SINCE 1964 comes from chapter I's handshake (Jan 25, 1964, [NHS]); the sole sketches are labelled an
+  impression.
+- 3B: GOAL: MORE GRIP, LESS WEIGHT restates the voice (line 31) in other words, sourced to Nike's history ([NMS]).
+- 3C: the peeled sheet travels and lands bigger (a stylised close-up); the unit change is said in words on the card.
+- 3E: who paid the ≈ $400,000 is not in the old research: the card says THE SETTLEMENT only. 1973 · KNIGHT SUES ONITSUKA and
+  APR 1974 · A 10-DAY TRIAL are [KGW] (the old spec's source comment).
+- 3F: ≈ ×2.6 IN TWO YEARS is 5 / 1.96 = 2.55, rounded (asserted); the voice says only "sales were exploding".
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The shoe dog | `chapters/ch01.py` | 1-18 | 0.40 | 91.59 | 91.2 s | 281 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The breakup, and a $35 logo | `chapters/ch02.py` | 19-29 | 94.39 | 145.36 | 51.0 s | 161 | row 2 (y 2,700), left | placeholder (stage 2) |
-| 3 III The waffle iron | `chapters/ch03.py` | 30-41 | 148.16 | 205.75 | 57.6 s | 168 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 2 II The breakup, and a $35 logo | `chapters/ch02.py` | 19-29 | 94.39 | 145.36 | 51.0 s | 161 | row 2 (y 2,700), left | BUILT (stage 2) |
+| 3 III The waffle iron | `chapters/ch03.py` | 30-41 | 148.16 | 205.75 | 57.6 s | 168 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV Growing broke | `chapters/ch04.py` | 42-54 | 208.55 | 271.69 | 63.1 s | 192 | row 4 (y 8,100), left | placeholder (stage 3) |
 | 5 V Going public, and the Jordan bet | `chapters/ch05.py` | 55-69 | 274.49 | 346.53 | 72.0 s | 220 | row 5 (y 10,800), right | placeholder (stage 3) |
 | 6 VI Nike today, and three lessons | `chapters/ch06.py` | 70-91 | 349.33 | 462.50 | 113.2 s | 332 | row 6 (y 13,500), left | placeholder (stage 4) |
@@ -393,8 +558,8 @@ is frozen). The scratch copy for estimated timing needs `scratchpad/L028/_kit` -
       its frames (25 Dec 2026).
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/overrides.json`,
       `audio/voice_check*.json` and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
-      drafts with their frames; hero / typed of lines 19-41; photos.json (the patent drawing as a recreation); STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts with their frames; hero / typed of lines 19-41; photos.json (R3, the patent drawing); STATE.md updated (25 Dec 2026).
 - [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, drafts; hero / typed of lines 42-69.
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects with a word guard, a score), full 1080p
       render and review, captions (end-screen captions under the hide: L027's `burn_captions_end.py`), `credits.md`,

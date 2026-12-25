@@ -157,88 +157,88 @@
      "id": 19,
      "text": "In 1971, according to records from the later lawsuit, an Onitsuka representative offered to buy 51% of Blue Ribbon.",
      "spoken": "In nineteen seventy-one, according to records from the later lawsuit, an Onitsuka representative offered to buy fifty-one percent of Blue Ribbon.",
-     "hero": "ch2 A (stage 2): 1971 · THE OFFER: a stud sheet of the company (100 studs = 100%) with 51 studs outlined blue and lifted toward an ONITSUKA tag on 'fifty-one'; AS REPORTED BY KGW · FROM THE LAWSUIT RECORDS",
-     "typed": "1971 · 51% · AS REPORTED BY KGW · FROM THE 1974 LAWSUIT'S RECORDS",
+     "hero": "ch2 A (card 2A, 1971 · THE OFFER): the company as a sheet of 100 grey studs (ONE STUD = 1% OF THE COMPANY), still tied by 1F's blue threads to ONITSUKA · JAPAN (THE ONLY SUPPLIER); AS REPORTED BY KGW, PORTLAND / FROM THE LAWSUIT'S RECORDS light on 'records', ONITSUKA'S OFFER on 'Onitsuka'; on 'fifty-one' 51 studs turn blue, a cut line runs round them, 51% lands, 51 OF 100 STUDS lights and the block lifts toward Onitsuka (a dashed arrow)",
+     "typed": "1971 · THE OFFER · 51% · ONITSUKA'S OFFER · 51 OF 100 STUDS · AS REPORTED BY KGW, PORTLAND · FROM THE LAWSUIT'S RECORDS · ONE STUD = 1% OF THE COMPANY · ONITSUKA · JAPAN · THE ONLY SUPPLIER · SOURCES: AS REPORTED BY KGW, PORTLAND (THE OFFER) · INTERNATIONAL DIRECTORY OF COMPANY HISTORIES",
      "gap_after": 0.65
     },
     {
      "id": 20,
      "text": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
      "spoken": "Knight read it as a sign the relationship was ending. So he lined up his own factories.",
-     "hero": "ch2 A: the thread from ONITSUKA is cut (a skiving knife's cut on 'ending'); new threads run to OWN FACTORIES tags on 'factories'",
-     "typed": "OWN FACTORIES",
+     "hero": "ch2 A: on 'ending' a round knife cuts the threads to ONITSUKA (they fall slack and fade), the block settles back and the chip goes pale; on 'factories' new threads run from the sheet to three FACTORY chips and OWN FACTORIES lights (one source becomes several: callback of 1F)",
+     "typed": "OWN FACTORIES · FACTORY · FACTORY · FACTORY",
      "gap_after": 0.7
     },
     {
      "id": 21,
      "text": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
      "spoken": "And a Japanese trading company, Nissho Iwai, began financing the company's shoe orders.",
-     "hero": "ch2 B: NISSHO IWAI · TRADING COMPANY tag; a ledger of orders with FINANCED stamped in blue; FROM 1971 (IDCH) (pays off in ch4)",
-     "typed": "NISSHO IWAI · TRADING HOUSE, JAPAN · FINANCING FROM 1971",
+     "hero": "ch2 B (card 2B, FROM 1971 · FINANCING): the gum-leather tag NISSHO IWAI / TRADING HOUSE · JAPAN lights on 'Nissho' (gum = borrowed money; chapter IV brings it back); on 'financing' CREDIT FOR ITS SHOE ORDERS lights, three orders (shoe-pair icons) are set down and each is stamped FINANCED in gum ink",
+     "typed": "FROM 1971 · FINANCING · NISSHO IWAI · TRADING HOUSE · JAPAN · CREDIT FOR ITS SHOE ORDERS · ORDER · FINANCED · SOURCE: INTERNATIONAL DIRECTORY OF COMPANY HISTORIES (FINANCING FROM 1971)",
      "gap_after": 0.7
     },
     {
      "id": 22,
      "text": "The new shoes needed a brand of their own.",
      "spoken": "The new shoes needed a brand of their own.",
-     "hero": "ch2 C: a blank leather tag (no logo) waiting on the pattern card",
-     "typed": "",
+     "hero": "ch2 B: THE BRAND / NOT YET NAMED light on 'brand' over a dark leather brand tag with a pencil layout on its face (a dashed box, corner ticks, the pencil word NAME) and an empty brass die lying face up beside it: a gap left on purpose, waiting",
+     "typed": "THE BRAND · NOT YET NAMED · NAME",
      "gap_after": 0.65
     },
     {
      "id": 23,
      "text": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
      "spoken": "The logo came from Carolyn Davidson, a design student Knight met while teaching at Portland State.",
-     "hero": "ch2 C: CAROLYN DAVIDSON · DESIGN STUDENT, PORTLAND STATE (type only, no photo of her)",
-     "typed": "CAROLYN DAVIDSON · DESIGNER · 1971",
+     "hero": "ch2 C (card 2C, 1971 · THE LOGO): the invoice (a RECREATION, bigger than 1A's; no logo drawn); CAROLYN DAVIDSON lights on 'Carolyn', DESIGN STUDENT · PORTLAND STATE on 'design', the chip KNIGHT TAUGHT ACCOUNTING THERE on 'Knight' (callback of 1F)",
+     "typed": "1971 · THE LOGO · INVOICE · TOTAL · RECREATION · CAROLYN DAVIDSON · DESIGN STUDENT · PORTLAND STATE · KNIGHT TAUGHT ACCOUNTING THERE · SOURCE: NIKE, 'THE NIKE SWOOSH LOGO'",
      "gap_after": 0.65
     },
     {
      "id": 24,
      "text": "Her invoice: $35.",
      "spoken": "Her invoice: thirty-five dollars.",
-     "hero": "ch2 C: the invoice (a RECREATION, no Swoosh drawn) and $35 lands in blue on 'thirty-five'",
-     "typed": "$35 · 1971 · RECREATION",
+     "hero": "ch2 C: HER FEE FOR THE LOGO · 1971 · NIKE'S ACCOUNT · INVOICE: RECREATION light on 'invoice'; $35 is written on the invoice and lands big in blue on 'thirty-five'; a blue ring round the written amount",
+     "typed": "$35 · HER FEE FOR THE LOGO · 1971 · NIKE'S ACCOUNT · INVOICE: RECREATION",
      "gap_after": 0.8
     },
     {
      "id": 25,
      "text": "Knight's verdict, as Nike tells it: \"Well, I don't love it, but it will grow on me.\"",
      "spoken": "Knight's verdict, as Nike tells it: Well, I don't love it, but it will grow on me.",
-     "hero": "ch2 D: P01 (a Nike store's Swoosh sign, a real credited photo: the only Swoosh in the film is in photos) + KNIGHT, 1971 · NIKE'S ACCOUNT",
-     "typed": "KNIGHT, 1971 · NIKE'S ACCOUNT",
+     "hero": "ch2 D (card 2D): P01 (the logo on a Nike store sign: the only Swoosh in the chapter, in a credited photo) on a white border with brass tacks; the blue tag KNIGHT'S VERDICT · NIKE'S ACCOUNT on 'verdict'; the quote is spoken, never typed; right the brand tag waiting (pencil NAME)",
+     "typed": "KNIGHT'S VERDICT · NIKE'S ACCOUNT · PHOTO: THE LOGO TODAY, ON A NIKE STORE SIGN · THE NAME · SOURCE: NIKE, 'THE NIKE SWOOSH LOGO' (THE QUOTE)",
      "gap_after": 0.8
     },
     {
      "id": 26,
      "text": "The brand was named Nike, after the Greek goddess of victory.",
      "spoken": "The brand was named Nike, after the Greek goddess of victory.",
-     "hero": "ch2 D: NIKE in plain type (not the wordmark) stamped on the tag; GODDESS OF VICTORY (GREEK)",
-     "typed": "NIKE",
+     "hero": "ch2 D: on 'Nike' a brass die strikes the brand tag and leaves NIKE in plain serif type in cream foil (not the logo's lettering); IN GREEK MYTH / THE GODDESS NIKE = light on 'goddess', VICTORY in blue on 'victory'",
+     "typed": "NIKE · IN GREEK MYTH · THE GODDESS NIKE = VICTORY",
      "gap_after": 0.7
     },
     {
      "id": 27,
      "text": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
      "spoken": "Nike's archive says the first shoe with the new logo was made in Mexico. And it wasn't a running shoe.",
-     "hero": "ch2 E: a generic boot drawn as a pattern (no trade dress), MEXICO · 1971 · NIKE'S ARCHIVE",
-     "typed": "MEXICO, 1971 · NIKE'S ARCHIVE",
+     "hero": "ch2 E (card 2E, THE FIRST NIKE SHOE): a generic shoe drawn as a pattern in pencil (no stripes, no logo); MEXICO · NIKE'S ARCHIVE lights on 'Mexico'; a pencil running shoe is inked on 'running' and struck through in blue on 'shoe'",
+     "typed": "THE FIRST NIKE SHOE · SOCCER BOOT · MEXICO · NIKE'S ARCHIVE · RUNNING SHOE · SOURCE: NIKE, 'THE NIKE SWOOSH LOGO' (NIKE'S ARCHIVE)",
      "gap_after": 0.65
     },
     {
      "id": 28,
      "text": "It was a soccer boot, priced at $16.95.",
      "spoken": "It was a soccer boot, priced at sixteen dollars and ninety-five cents.",
-     "hero": "ch2 E: a price tag $16.95 lands in blue on 'sixteen'",
-     "typed": "$16.95 · THE FIRST NIKE SHOE",
+     "hero": "ch2 E: on 'soccer' SOCCER BOOT lights, the pattern is inked as a football boot and six studs are pressed in black rubber; a paper price tag swings in and $16.95 lands on it on 'sixteen'",
+     "typed": "SOCCER BOOT · PRICE · $16.95",
      "gap_after": 0.8
     },
     {
      "id": 29,
      "text": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
      "spoken": "Nike had a name and a logo. Now it needed a shoe nobody else had. That idea started in a kitchen.",
-     "hero": "ch2 F: the tag, the logo invoice and the boot gathered; a blue ? on 'nobody'; the blue arrow out (to the waffle iron)",
-     "typed": "",
+     "hero": "ch2 F (card 2F, THE PIECES SO FAR): the NIKE tag (NAME, a tick on 'name'), the $35 invoice (LOGO, a tick on 'logo'), an empty dashed sole (THE SHOE) with a blue ? on 'nobody'; from 'idea' a pencil grid of square studs draws inside the empty sole (the tease of chapter III); on 'kitchen' the blue arrow points out left along the seam (into the turn: U2 is stamped)",
+     "typed": "THE PIECES SO FAR · NIKE · NAME · LOGO · $35 · INVOICE: RECREATION · THE SHOE · ? · SOURCES: NIKE, 'THE NIKE SWOOSH LOGO' · NIKE, 'FROM WAFFLE IRON TO WORLD STAGE'",
      "gap_after": 2.8
     }
    ]
@@ -250,96 +250,96 @@
      "id": 30,
      "text": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
      "spoken": "Bill Bowerman coached track at the University of Oregon, in Eugene, and he never stopped tinkering with shoes.",
-     "hero": "ch3 A (stage 2): P04 (Hayward Field, Eugene) + BILL BOWERMAN · TRACK COACH, UNIVERSITY OF OREGON",
-     "typed": "BILL BOWERMAN · EUGENE, OREGON",
+     "hero": "ch3 A (card 3A): P04 (Hayward Field, Eugene) with the blue tag EUGENE, OREGON on 'Eugene'; BILL BOWERMAN (lit on 'Bill') / TRACK COACH · KNIGHT'S PARTNER SINCE 1964; a beech last and an awl on the card and three sole sketches inked one by one on 'tinkering' (ribs, chevrons, square studs; DRAWN: AN IMPRESSION, NOT HIS DESIGNS)",
+     "typed": "EUGENE, OREGON · PHOTO: HAYWARD FIELD, EUGENE · BILL BOWERMAN · TRACK COACH · KNIGHT'S PARTNER SINCE 1964 · DRAWN: AN IMPRESSION, NOT HIS DESIGNS · SOURCES: NIKE, 'THE HANDSHAKE THAT STARTED IT ALL' · NIKE, 'FROM WAFFLE IRON TO WORLD STAGE'",
      "gap_after": 0.7
     },
     {
      "id": 31,
      "text": "In 1971, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
      "spoken": "In nineteen seventy-one, chasing more grip without more weight, he poured liquid urethane, a rubbery plastic, into his family's waffle iron.",
-     "hero": "ch3 B: a generic waffle iron drawn from above (open), the urethane poured in on 'poured'; 1971 · NIKE'S OWN HISTORY",
-     "typed": "1971 · LIQUID URETHANE",
+     "hero": "ch3 B (card 3B, 1971 · THE KITCHEN EXPERIMENT): a generic waffle iron from above, open; GOAL: MORE GRIP, LESS WEIGHT lights on 'grip'; on 'poured' dark urethane spreads over the left plate's pockets; LIQUID URETHANE lights on 'urethane'; a pinned gift tag A WEDDING PRESENT",
+     "typed": "1971 · THE KITCHEN EXPERIMENT · GOAL: MORE GRIP, LESS WEIGHT · LIQUID URETHANE · A WEDDING · PRESENT · SOURCE: NIKE, 'FROM WAFFLE IRON TO WORLD STAGE'",
      "gap_after": 0.65
     },
     {
      "id": 32,
      "text": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
      "spoken": "The iron glued shut. Nike's own history says it ruined the couple's wedding present.",
-     "hero": "ch3 B: the iron snaps shut (a thud) and a blue stamp RUINED",
-     "typed": "A WEDDING PRESENT · RUINED",
+     "hero": "ch3 B: on 'glued' the lid swings shut over the left plate (a thud), urethane squeezes out at the seam and GLUED SHUT appears in blue where the open lid lay; on 'ruined' the gift tag jolts and RUINED lands on it in blue",
+     "typed": "GLUED SHUT · RUINED",
      "gap_after": 0.65
     },
     {
      "id": 33,
      "text": "But the idea worked: a sole covered in little square studs.",
      "spoken": "But the idea worked: a sole covered in little square studs.",
-     "hero": "ch3 C: the rubber sheet peeled from the iron: square studs (the film's unit motif is born: ONE STUD = ...)",
-     "typed": "",
+     "hero": "ch3 C (card 3C, 1971–1972 · THE STUDDED SOLE): the iron open; on 'worked' the cured studded sheet peels off it, travels and lands bigger; its studs pop on 'square'; one stud turns blue with a ring on 'studs': THE UNIT GROWS ×1,000 / ONE STUD = $1 MILLION / IN 1964–65 IT WAS $1,000 (the unit of chapters III-V)",
+     "typed": "1971–1972 · THE STUDDED SOLE · THE UNIT GROWS ×1,000 · ONE STUD = $1 MILLION · IN 1964–65 IT WAS $1,000 · SOURCE: NIKE, 'FROM WAFFLE IRON TO WORLD STAGE'",
      "gap_after": 0.9
     },
     {
      "id": 34,
      "text": "Runners wore early versions, nicknamed the Moon Shoe, at the 1972 Olympic trials in Eugene.",
      "spoken": "Runners wore early versions, nicknamed the Moon Shoe, at the nineteen seventy-two Olympic trials in Eugene.",
-     "hero": "ch3 C: MOON SHOE · 1972 U.S. OLYMPIC TRIALS, EUGENE (type; a generic prototype sole)",
-     "typed": "1972 U.S. OLYMPIC TRIALS · EUGENE",
+     "hero": "ch3 C: a generic sole seen from below set in black studded rubber and MOON SHOE lights on 'Moon'; 1972 U.S. OLYMPIC TRIALS · EUGENE on 'Olympic'",
+     "typed": "MOON SHOE · 1972 U.S. OLYMPIC TRIALS · EUGENE",
      "gap_after": 0.65
     },
     {
      "id": 35,
      "text": "That year, Nike's own products brought in about $2 million.",
      "spoken": "That year, Nike's own products brought in about two million dollars.",
-     "hero": "ch3 D: sales bars as stud sheets on ONE scale (ONE STUD = $1 MILLION): 1972 = 2 studs ($2.0M) on 'two'",
-     "typed": "1972 · $2.0M · ONE STUD = $1 MILLION",
+     "hero": "ch3 D (card 3D): left the patent drawing (a RECREATION) laid out faint; right SALES OF ITS OWN SHOES lights on 'products'; 1972: 1.96 studs set in black rubber and $2.0M lands on 'two' (ONE STUD = $1 MILLION)",
+     "typed": "US 3,793,750 · W. J. BOWERMAN · ATHLETIC SHOE FOR ARTIFICIAL TURF · RECREATION · SALES OF ITS OWN SHOES · 1972 · $2.0M · ONE STUD = $1 MILLION · SOURCE: INTERNATIONAL DIRECTORY OF COMPANY HISTORIES (1972) · SOURCE: US PATENT 3,793,750",
      "gap_after": 0.7
     },
     {
      "id": 36,
      "text": "Bowerman filed a patent that August. It was granted in February 1974.",
      "spoken": "Bowerman filed a patent that August. It was granted in February nineteen seventy-four.",
-     "hero": "ch3 D: the patent drawing (a RECREATION: a studded sole, no shoe trade dress) FILED AUG 30, 1972 · GRANTED FEB 26, 1974 · US 3,793,750",
-     "typed": "US PATENT 3,793,750 · RECREATION",
+     "hero": "ch3 D: the patent drawing is inked (a sole covered in square studs, top and side views) and BOWERMAN'S PATENT lights on 'patent'; a dated span: FILED · AUG 30, 1972 on 'August', a blue line runs to GRANTED · FEB 26, 1974 on 'February', a tick on 'seventy-four'",
+     "typed": "BOWERMAN'S PATENT · FILED · AUG 30, 1972 · GRANTED · FEB 26, 1974",
      "gap_after": 0.65
     },
     {
      "id": 37,
      "text": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
      "spoken": "That same year, the breakup ended in court. After a ten-day trial, the judge sided with Knight.",
-     "hero": "ch3 E: KNIGHT SUES ONITSUKA · 1973 -> TRIAL, APR 1974 · 10 DAYS; a stamp FOR KNIGHT on 'sided'",
-     "typed": "1973 · 1974 · AS REPORTED BY KGW",
+     "hero": "ch3 E (card 3E, 1973–1974 · IN COURT): 1973 · KNIGHT SUES ONITSUKA lights on 'breakup', APR 1974 · A 10-DAY TRIAL on 'ten'; a gavel held over its block strikes on 'sided' and FOR KNIGHT / THE JUDGE'S RULING is stamped in blue",
+     "typed": "1973–1974 · IN COURT · 1973 · KNIGHT SUES ONITSUKA · APR 1974 · A 10-DAY TRIAL · FOR KNIGHT · THE JUDGE'S RULING · SOURCES: AS REPORTED BY KGW, PORTLAND (THE SUIT, THE TRIAL, THE RULING, THE SETTLEMENT)",
      "gap_after": 0.65
     },
     {
      "id": 38,
      "text": "A Portland news outlet reports a settlement of about $400,000.",
      "spoken": "A Portland news outlet reports a settlement of about four hundred thousand dollars.",
-     "hero": "ch3 E: ≈ $400,000 SETTLEMENT · REPORTED BY KGW lands on 'four hundred'",
-     "typed": "≈ $400,000",
+     "hero": "ch3 E: AS REPORTED BY KGW, PORTLAND lights on 'Portland', THE SETTLEMENT on 'settlement'; ≈ $400,000 lands in blue on 'four', 0.4 of one stud fills blue (ONE STUD = $1 MILLION) and ≈ 0.4 OF ONE STUD lights",
+     "typed": "THE SETTLEMENT · ≈ $400,000 · AS REPORTED BY KGW, PORTLAND · ≈ 0.4 OF ONE STUD · ONE STUD = $1 MILLION",
      "gap_after": 0.65
     },
     {
      "id": 39,
      "text": "And sales that year reached about $5 million.",
      "spoken": "And sales that year reached about five million dollars.",
-     "hero": "ch3 F: the 1974 bar: 5 studs ($5M) beside 1972's 2",
-     "typed": "1974 · $5M",
+     "hero": "ch3 F (card 3F, 1972 AND 1974 · SALES): on one scale (ONE STUD = $1 MILLION) 1972's 1.96 studs ($2.0M) and 1974's five studs, set down in black rubber with $5M on 'five'",
+     "typed": "1972 AND 1974 · SALES · 1972 · $2.0M · 1974 · $5M · ONE STUD = $1 MILLION · SOURCE (SALES): INTERNATIONAL DIRECTORY OF COMPANY HISTORIES · SOURCE (THE TRAINER): NIKE, 'FROM WAFFLE IRON TO WORLD STAGE'",
      "gap_after": 0.7
     },
     {
      "id": 40,
      "text": "In 1975 came the Waffle Trainer, which Nike calls its first blockbuster.",
      "spoken": "In nineteen seventy-five came the Waffle Trainer, which Nike calls its first blockbuster.",
-     "hero": "ch3 F: WAFFLE TRAINER · 1975 · NIKE'S FIRST BLOCKBUSTER (its words, attributed); a generic trainer outline (no trade dress)",
-     "typed": "1975 · WAFFLE TRAINER",
+     "hero": "ch3 F: a generic trainer inked with a row of black square studs under its sole and 1975 · WAFFLE TRAINER on 'Waffle'; IN NIKE'S WORDS: 'FIRST BLOCKBUSTER' on 'blockbuster'",
+     "typed": "1975 · WAFFLE TRAINER · IN NIKE'S WORDS: 'FIRST BLOCKBUSTER'",
      "gap_after": 0.8
     },
     {
      "id": 41,
      "text": "Sales were exploding. So why did Knight keep running out of money?",
      "spoken": "Sales were exploding. So why did Knight keep running out of money?",
-     "hero": "ch3 F: the bars 1972 -> 1974 (x2.5); a blue ? over an empty cash slot on 'money'; the arrow out",
-     "typed": "",
+     "hero": "ch3 F: ≈ ×2.6 IN TWO YEARS lands in blue on 'exploding'; on 'So' an empty CASH slot (five pencil studs) appears, a blue ? lands over it on 'why' and pulses on 'money'; the blue arrow points out right along the seam (into the turn: U3 is stamped)",
+     "typed": "≈ ×2.6 IN TWO YEARS · CASH · ?",
      "gap_after": 2.8
     }
    ]

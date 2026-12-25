@@ -45,6 +45,26 @@ Written for L028 (stage 1):
     Analogy       two rows (cameras, shoes): GERMANY | JAPAN, an arrow per row, the second row dashed with a '?'
     PairRow       a row of shoe-pair icons (two soles, top view): ONE ICON = n PAIRS, set down in a sweep
     Chip          a small tag of pale leather with a label, lit at lit_t
+Written for L028 (stage 2: chapters II-III; nothing above changed except two optional arguments, defaults as before:
+Threads(rgb=, cut_t=, cut_u=) (a colour; a knife's cut: both ends fall slack and fade) and Chip(off_t=) (it goes pale)):
+    BlockSheet    a square sheet of studs whose first k studs are a block: lit blue, a cut line round it, lifted off
+                  (pencil outlines where it lay) and set back (2A: the 51 of 100)
+    RoundKnife    a round knife sweeps along a line and cuts (2A: the threads to the one supplier)
+    LeatherTag    a hang tag of gum leather (borrowed money's colour) with an eyelet and type, lit at lit_t (2B: NISSHO IWAI)
+    InkStamp      a rubber stamp's impression in blue ink (a double-ruled box, uneven ink) landing with a small shake
+    BrandTag      a dark leather brand tag: blank with a pencil layout (a gap left on purpose), an empty brass die face
+                  up beside it, or a die strike that leaves plain serif type in cream foil (2B, 2D, 2F)
+    BootPattern   a generic football boot drawn as a pattern: pencil, inked at ink_t, black studs pressed at stud_t (2E)
+    ShoeOutline   draw_shoe as an item (pencil -> ink), waffle=True adds a row of black square studs under the sole
+    SwingTag      a small paper tag pinned by a brass tack that swings in; lines of type and a word written by hand
+    SoleSlot      an empty dashed sole outline; a pencil grid of square studs draws in at grid_t (2F: the tease)
+    SoleSketches  sole outlines inked one by one with different treads (3A: tinkering)
+    Prop          one of the bench's tools laid on a card (last, awl, knife, hammer, punch, iron, spool)
+    WaffleIron    a family waffle iron from above: urethane poured, the lid swings shut (glued), or cured and peeled
+    PeelSheet     the studded sheet lifts off the iron, travels and lands bigger; studs pop; one turns blue (3C: the unit)
+    PatentSheet   a RECREATION of a patent drawing sheet: the patent's own words, a studded sole top and side views
+    Gavel         a judge's gavel held up, then struck on its sound block (a ring, a shake) (3E)
+    StudSole      a generic sole seen from below covered in square studs: pencil, then black rubber (3C: the Moon Shoe)
 Copied from films/L027_mcdonalds/items.py (via L026 / L025 / L024), recoloured through the constants below:
     Rule, Arrow, Bracket, Marker, LitTxt, Ring, Loop, Ping, Check; the texture, tiling and polyline helpers.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -1567,9 +1587,11 @@ class Threads(Item):
     taut (straightens, a pulse) at taut_t. Threads(points=[(x, y)], to=(x, y), t_in, spread=0.6, taut_t=None, width=9)"""
     z = 26
 
-    def __init__(self, points, to, t_in, spread=0.6, taut_t=None, width=9, sag=120, t_out=None, z=None, sfx=True):
+    def __init__(self, points, to, t_in, spread=0.6, taut_t=None, width=9, sag=120, t_out=None, z=None, sfx=True,
+                 rgb=BLUE, cut_t=None, cut_u=0.55):
         super().__init__(t_in, t_out, z, sfx)
         self.points, self.to, self.spread, self.taut_t, self.wd, self.sag = points, to, spread, taut_t, width, sag
+        self.rgb, self.cut_t, self.cut_u = rgb, cut_t, cut_u
         xs = [p[0] for p in points] + [to[0]]
         ys = [p[1] for p in points] + [to[1]]
         self.bb = skia.Rect.MakeLTRB(min(xs) - 300, min(ys) - 300, max(xs) + 300, max(ys) + 300)
@@ -1591,6 +1613,10 @@ class Threads(Item):
         tight = 0.0 if self.taut_t is None else ease_out_cubic(ramp(t, self.taut_t, 0.25))
         pulse = 0.0 if self.taut_t is None else (1 - ramp(t, self.taut_t, 0.6)) * (t >= self.taut_t)
         tx, ty = self.to
+        rgb_hi = BLUE_HI if self.rgb == BLUE else _mix(self.rgb, (255, 255, 255), 0.45)
+        if self.cut_t is not None and t >= self.cut_t:
+            self._draw_cut(c, t, a, tight)
+            return
         for i, (x, y) in enumerate(self.points):
             t0 = self.t_in + self.spread * (i / max(1, n - 1))
             u = ease_out_cubic(ramp(t, t0, 0.45))
@@ -1600,10 +1626,34 @@ class Threads(Item):
             p = skia.Path(); p.moveTo(x, y); p.quadTo(mx, my, tx, ty)
             pp = partial_path(p, u)
             c.drawPath(pp, paint((0, 0, 0), 0.25 * a, stroke=self.wd, blur=4))
-            c.drawPath(pp, paint(BLUE, a, stroke=self.wd))
+            c.drawPath(pp, paint(self.rgb, a, stroke=self.wd))
             if pulse > 0:
-                c.drawPath(pp, paint(BLUE_HI, 0.8 * pulse * a, stroke=self.wd * 0.6))
-        c.drawCircle(tx, ty, self.wd * 2.4, paint(BLUE_DK, a * ramp(t, self.t_in + self.spread, 0.3)))
+                c.drawPath(pp, paint(rgb_hi, 0.8 * pulse * a, stroke=self.wd * 0.6))
+        c.drawCircle(tx, ty, self.wd * 2.4, paint(BLUE_DK if self.rgb == BLUE else _shade(self.rgb, 0.7),
+                                                  a * ramp(t, self.t_in + self.spread, 0.3)))
+
+    def _draw_cut(self, c, t, a, tight):
+        """after cut_t: every thread is cut at cut_u (of its length): both ends fall slack and fade within 0.8 s"""
+        v = ease_out_cubic(ramp(t, self.cut_t, 0.8))
+        fa = a * (1 - v)
+        if fa <= 0.01:
+            return
+        tx, ty = self.to
+        cu = self.cut_u
+        for (x, y) in self.points:
+            mx, my = (x + tx) / 2, (y + ty) / 2 + self.sag * (1 - tight)
+            for (s0, s1, end) in ((0.0, cu, 1), (cu, 1.0, 0)):
+                p = skia.Path()
+                for j in range(13):
+                    s_ = s0 + (s1 - s0) * j / 12
+                    bx = (1 - s_) ** 2 * x + 2 * (1 - s_) * s_ * mx + s_ * s_ * tx
+                    by = (1 - s_) ** 2 * y + 2 * (1 - s_) * s_ * my + s_ * s_ * ty
+                    f = ((s_ - s0) / max(1e-6, s1 - s0)) if end == 1 else ((s1 - s_) / max(1e-6, s1 - s0))
+                    by += f * f * (150 if end == 1 else 210) * v
+                    (p.moveTo if j == 0 else p.lineTo)(bx, by)
+                c.drawPath(p, paint((0, 0, 0), 0.2 * fa, stroke=self.wd, blur=4))
+                c.drawPath(p, paint(self.rgb, fa, stroke=self.wd))
+        c.drawCircle(tx, ty, self.wd * 2.4, paint(BLUE_DK if self.rgb == BLUE else _shade(self.rgb, 0.7), fa))
 
 
 class Analogy(Item):
@@ -1722,10 +1772,11 @@ class Chip(Item):
     darkens to tan, the text to ink, a blue left edge). (x, y) = centre. Chip(x, y, w, h, t_in, lit_t, text, size=None)"""
     z = 28
 
-    def __init__(self, x, y, w, h, t_in, lit_t, text, size=None, rot=0.0, t_out=None, z=None, sfx=True):
+    def __init__(self, x, y, w, h, t_in, lit_t, text, size=None, rot=0.0, t_out=None, z=None, sfx=True, off_t=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.w, self.h, self.lit_t, self.text, self.rot = x, y, w, h, lit_t, text, rot
         self.size = size or h * 0.46
+        self.off_t = off_t
 
     def bounds(self, res):
         return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h * 2, self.w * 2, self.h * 4)
@@ -1738,6 +1789,8 @@ class Chip(Item):
         if a <= 0:
             return
         v = ramp(t, self.lit_t, 0.3)
+        if self.off_t is not None:
+            v *= 1 - 0.85 * ramp(t, self.off_t, 0.5)
         c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
         R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
         c.drawRoundRect(R.makeOffset(12, 18), 22, 22, paint((0, 0, 0), 0.25 * a * (0.4 + 0.6 * v), blur=12))
@@ -1987,3 +2040,1119 @@ class Check(Item):
         p.lineTo(self.x + s * 0.45, self.y - s * 0.34)
         q = paint(self.rgb, a, stroke=self.wd); q.setStrokeCap(skia.Paint.kRound_Cap); q.setStrokeJoin(skia.Paint.kRound_Join)
         c.drawPath(partial_path(p, u), q)
+
+
+# ====================================================================== stage 2 (chapters II-III)
+
+def _leather(c, R, radius, base, hi, a=1.0, tex=0.35):
+    """a piece of leather: a vertical light fall (hi -> base -> darker) with the hide's grain multiplied in"""
+    g = skia.GradientShader.MakeLinear([skia.Point(0, R.top()), skia.Point(0, R.bottom())],
+                                       [color(hi, a), color(base, a), color(_shade(base, 0.8), a)], [0.0, 0.45, 1.0])
+    gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+    c.drawRoundRect(R, radius, radius, gp)
+    c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, radius, radius), skia.ClipOp.kIntersect, True)
+    p2 = skia.Paint(); p2.setAlphaf(tex * a); p2.setBlendMode(skia.BlendMode.kMultiply)
+    _tile(c, hide_tex(), R, 1300.0, p2)
+    c.restore()
+
+
+def _die_face(c, R, a, empty=True):
+    """a brass stamping die lying face up: a bevelled block, its type bed sunk in the middle (EMPTY: no letters set)"""
+    c.drawRoundRect(R.makeOffset(22, 34), 26, 26, paint((0, 0, 0), 0.45 * a, blur=22))
+    c.drawRoundRect(R, 26, 26, paint(BRASS, a))
+    c.drawRoundRect(R.makeInset(18, 18), 18, 18, paint(BRASS_HI, 0.6 * a, stroke=10))
+    bed = R.makeInset(R.height() * 0.2, R.height() * 0.2)
+    c.drawRoundRect(bed, 10, 10, paint(BRASS_DK, a))
+    c.drawRoundRect(bed.makeOffset(6, 8).makeInset(4, 4), 8, 8, paint(_shade(BRASS_DK, 0.7), 0.7 * a))
+    if empty:
+        dp = paint(BRASS_HI, 0.55 * a, stroke=6); dp.setPathEffect(skia.DashPathEffect.Make([22.0, 16.0], 0))
+        c.drawRoundRect(bed.makeInset(18, 18), 6, 6, dp)
+    for (sx, sy) in ((R.left() + 30, R.top() + 30), (R.right() - 30, R.top() + 30), (R.left() + 30, R.bottom() - 30),
+                     (R.right() - 30, R.bottom() - 30)):
+        c.drawCircle(sx, sy, 10, paint(BRASS_DK, 0.9 * a))
+
+
+class BlockSheet(Item):
+    """A square sheet of studs (cols x rows, laid out from (x, y) = its TOP-LEFT; one stud = the unit stated beside it)
+    of which the first k studs (row by row from the top-left) are a BLOCK: lit blue at blue_t (a quick sweep), a cut
+    line drawn round them at cut_t, the block LIFTED off the sheet at lift_t (it rises toward the lamp: a wider shadow,
+    a small shift along lift_vec; pencil outlines show where it lay) and set back at drop_t.
+    BlockSheet(x, y, cols, rows, pitch, t_in, k, blue_t, cut_t=None, lift_t=None, drop_t=None, lift_vec=(70, -70),
+               base='dim').  cell(i) -> the centre of stud i on the sheet."""
+    z = 30
+
+    def __init__(self, x, y, cols, rows, pitch, t_in, k, blue_t, cut_t=None, lift_t=None, drop_t=None, lift_vec=(70, -70),
+                 base="dim", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cols, self.rows, self.pitch, self.k = x, y, cols, rows, pitch, k
+        self.blue_t, self.cut_t, self.lift_t, self.drop_t, self.lift_vec, self.base = blue_t, cut_t, lift_t, drop_t, lift_vec, base
+        self.n = cols * rows
+
+    def cell(self, i):
+        col, row = i % self.cols, i // self.cols
+        return self.x + (col + 0.5) * self.pitch, self.y + (row + 0.5) * self.pitch
+
+    def width(self):
+        return self.cols * self.pitch
+
+    def height(self):
+        return self.rows * self.pitch
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.width() + 600, self.height() + 600)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        out = [("clacks", self.blue_t, 0.35, {"dur": 0.35})]
+        if self.lift_t is not None:
+            out.append(("slide", self.lift_t, 0.3, {}))
+        if self.drop_t is not None:
+            out.append(("click", self.drop_t + 0.3, 0.4, {}))
+        return out
+
+    def lift(self, t):
+        if self.lift_t is None:
+            return 0.0
+        u = ease_in_out(ramp(t, self.lift_t, 0.45))
+        if self.drop_t is not None:
+            u *= 1 - ease_in_out(ramp(t, self.drop_t, 0.35))
+        return u
+
+    def poly(self, dx=0.0, dy=0.0):
+        p, C = self.pitch, self.cols
+        x0, y0 = self.x + dx, self.y + dy
+        rf, rem = divmod(self.k, C)
+        path = skia.Path(); path.moveTo(x0, y0); path.lineTo(x0 + C * p, y0); path.lineTo(x0 + C * p, y0 + rf * p)
+        if rem:
+            path.lineTo(x0 + rem * p, y0 + rf * p); path.lineTo(x0 + rem * p, y0 + (rf + 1) * p); path.lineTo(x0, y0 + (rf + 1) * p)
+        else:
+            path.lineTo(x0, y0 + rf * p)
+        path.close()
+        return path
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        p = self.pitch
+        detail = p * res.screen_scale > 6
+        u = self.lift(t)
+        dx, dy = self.lift_vec[0] * u, self.lift_vec[1] * u
+        for i in range(self.k, self.n):
+            draw_stud(c, *self.cell(i), p, self.base, a, 1.0, 1.0, detail)
+        if u > 0.01:
+            for i in range(self.k):
+                draw_stud(c, *self.cell(i), p, "ghost", a * min(1.0, u * 3), 1.0, 1.0, detail)
+            c.save(); c.translate(26 + 70 * u, 40 + 100 * u)
+            c.drawPath(self.poly(dx, dy), paint((0, 0, 0), 0.42 * a * min(1.0, u * 2), blur=18 + 46 * u))
+            c.restore()
+        for i in range(self.k):
+            tc = self.blue_t + 0.35 * i / max(1, self.k - 1)
+            cx_, cy_ = self.cell(i)
+            if t >= tc:
+                kk = 1.0 + 0.25 * (1 - ease_out_cubic(ramp(t, tc, 0.14)))
+                draw_stud(c, cx_ + dx, cy_ + dy, p, "blue", a, 1.0, kk, detail)
+            else:
+                draw_stud(c, cx_ + dx, cy_ + dy, p, self.base, a, 1.0, 1.0, detail)
+        if self.cut_t is not None and t >= self.cut_t:
+            v = ease_out_cubic(ramp(t, self.cut_t, 0.45))
+            c.drawPath(partial_path(self.poly(dx, dy), v), paint(BLUE_DK, a, stroke=max(8.0, p * 0.10)))
+            c.drawPath(partial_path(self.poly(dx, dy), v), paint(BLUE_HI, 0.7 * a, stroke=max(3.0, p * 0.03)))
+
+
+class RoundKnife(Item):
+    """A round (half-moon) knife cuts along a line: it comes down beside a at t_in - 0.3, sweeps from a to b over dur
+    (blade first; a bright cut glint follows it) and lifts away within 0.6 s.  RoundKnife(a, b, t_in, dur=0.35, s=170)"""
+    z = 82
+
+    def __init__(self, a, b, t_in, dur=0.35, s=170, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.dur, self.s = a, b, dur, s
+
+    def visible(self, t):
+        return self.t_in - 0.35 <= t < self.t_in + self.dur + 0.9
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        R = self.s * 2.5
+        return skia.Rect.MakeLTRB(min(x0, x1) - R, min(y0, y1) - R, max(x0, x1) + R, max(y0, y1) + R)
+
+    def cues(self):
+        return [("snip", self.t_in + self.dur * 0.4, 0.6, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        (x0, y0), (x1, y1) = self.a, self.b
+        L_ = math.hypot(x1 - x0, y1 - y0) or 1.0
+        ux, uy = (x1 - x0) / L_, (y1 - y0) / L_
+        come = ease_out_cubic(ramp(t, self.t_in - 0.3, 0.3))
+        go = ramp(t, self.t_in + self.dur + 0.1, 0.5)
+        u = ease_in_out(ramp(t, self.t_in, self.dur))
+        px, py = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+        if t >= self.t_in:
+            ga = 0.85 * (1 - ramp(t, self.t_in + self.dur, 0.6))
+            if ga > 0:
+                c.drawLine(x0, y0, px, py, paint((255, 248, 228), ga, stroke=8))
+        al = come * (1 - go) * self.fade(t)
+        if al <= 0:
+            return
+        lift = (1 - come) + go
+        rot = math.degrees(math.atan2(uy, ux)) + 90
+        kx, ky = px - ux * self.s * 0.2 - 60 * lift, py - uy * self.s * 0.2 - 90 * lift
+        draw_knife(c, kx, ky, self.s * (1 + 0.12 * lift), rot, al)
+
+
+class LeatherTag(Item):
+    """A hang tag of leather (GUM by default: the colour of borrowed money) with a saddle stitch, a brass eyelet at its
+    left end and lines of dark type; laid out pale from t_in and lit at lit_t (full colour, a blue flash round it).
+    (x, y) = centre. LeatherTag(x, y, w, h, t_in, lit_t, lines=[(text, size)], base=GUM, hi=GUM_HI, ink=INK)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, lit_t, lines=(), base=GUM, hi=GUM_HI, ink=INK, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t, self.lines = x, y, w, h, lit_t, lines
+        self.base, self.hi, self.ink = base, hi, ink
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h * 1.5, self.w * 2, self.h * 3)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.45, {})] if self.sfx else []
+
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.35)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        r = min(self.w, self.h) * 0.16
+        c.drawRoundRect(R.makeOffset(22, 34), r, r, paint((0, 0, 0), (0.2 + 0.25 * v) * a, blur=24))
+        pale = _mix(MANILA, self.base, 0.35)
+        _leather(c, R, r, _mix(pale, self.base, v), _mix(pale, self.hi, v), a, tex=0.15 + 0.25 * v)
+        sp = paint(_mix(MANILA_DK, (250, 236, 210), v), 0.8 * a, stroke=7); sp.setPathEffect(skia.DashPathEffect.Make([30.0, 20.0], 0))
+        c.drawRoundRect(R.makeInset(self.h * 0.09, self.h * 0.09), r * 0.6, r * 0.6, sp)
+        c.drawRoundRect(R, r, r, paint(_shade(self.base, 0.6), 0.7 * a, stroke=6))
+        draw_eyelet(c, R.left() + self.h * 0.24, self.y, self.h * 0.085, a)
+        tot = sum(sz * 1.18 for (_, sz) in self.lines)
+        y = self.y - tot / 2
+        x0 = R.left() + self.h * 0.48
+        for j, (s_, sz) in enumerate(self.lines):
+            y += sz * (1.0 if j == 0 else 1.18)
+            sz2 = min(sz, kit.fit(res, s_, R.right() - x0 - self.h * 0.2, "cond", 0.05))
+            draw_text(c, res, s_, x0, y - sz * 0.08, sz2, "cond", _mix(DIMTXT, self.ink, v) if j == 0 else _mix(DIMTXT, _shade(self.ink, 1.6), v),
+                      a, 0.05, "left")
+        fl = (1 - ramp(t, self.lit_t, 0.6)) * (t >= self.lit_t)
+        if fl > 0:
+            c.drawRoundRect(R.makeOutset(20 + 90 * (1 - fl), 20 + 90 * (1 - fl)), r, r, paint(BLUE, 0.55 * fl * a, stroke=14))
+
+
+class InkStamp(Item):
+    """A rubber stamp's impression in blue ink: a double-ruled box round a word (and a small second line), landing at
+    t_in (it shrinks onto the card from 1.35x, a small shake), slightly rotated, the ink a little uneven.
+    (x, y) = centre. InkStamp(x, y, text, size, t_in, rot=-6, sub='', sub_size=None, rgb=BLUE_DEEP)"""
+    z = 62
+
+    def __init__(self, x, y, text, size, t_in, rot=-6.0, sub="", sub_size=None, rgb=BLUE_DEEP, alpha=0.9, shake=True, seed=1,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.text, self.size, self.rot, self.sub = x, y, text, size, rot, sub
+        self.sub_size = sub_size or size * 0.42
+        self.rgb, self.alpha, self.shake, self.seed = rgb, alpha, shake, seed
+
+    def visible(self, t):
+        return t >= self.t_in - 0.01 and (self.t_out is None or t < self.t_out + 0.6)
+
+    def bounds(self, res):
+        R = self.size * (len(self.text) * 0.5 + 2)
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.45, {})] if self.sfx else []
+
+    def shakes(self):
+        return [(self.t_in + 0.02, 3, 0.18)] if self.shake else []
+
+    def texts_for_check(self, res):
+        return []
+
+    def draw(self, c, res, t):
+        if t < self.t_in:
+            return
+        u = ramp(t, self.t_in, 0.14)
+        al = self.alpha * self.fade(t) * min(1.0, u * 2.5)
+        if al <= 0:
+            return
+        k = 1 + 0.35 * (1 - ease_out_cubic(u))
+        sz, ss = self.size, self.sub_size
+        tw = text_width(res, self.text, sz, "cond", 0.08)
+        sw = text_width(res, self.sub, ss, "cond", 0.12) if self.sub else 0
+        w = max(tw, sw) + sz * 0.8
+        h = sz * 1.12 + (ss * 1.3 if self.sub else 0)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(k, k)
+        R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+        c.saveLayerAlpha(R.makeOutset(40, 40), int(255 * al))
+        c.drawRoundRect(R, sz * 0.10, sz * 0.10, paint(self.rgb, 1.0, stroke=sz * 0.075))
+        c.drawRoundRect(R.makeInset(sz * 0.12, sz * 0.12), sz * 0.05, sz * 0.05, paint(self.rgb, 1.0, stroke=sz * 0.025))
+        yb = -h / 2 + sz * 0.92 if self.sub else sz * 0.36
+        draw_text(c, res, self.text, 0, yb, sz, "cond", self.rgb, 1.0, 0.08, "center")
+        if self.sub:
+            draw_text(c, res, self.sub, 0, h / 2 - ss * 0.55, ss, "cond", self.rgb, 1.0, 0.12, "center")
+        hp = paint((0, 0, 0), 0.55); hp.setBlendMode(skia.BlendMode.kDstOut)
+        for j in range(70):
+            hx = -w / 2 + w * _hash(self.seed * 17.1 + j * 3.3)
+            hy = -h / 2 + h * _hash(self.seed * 9.7 + j * 5.9)
+            c.drawCircle(hx, hy, sz * (0.015 + 0.05 * _hash(self.seed + j * 1.31)), hp)
+        c.restore(); c.restore()
+
+
+class BrandTag(Item):
+    """A brand tag of dark leather (a hang tag: a cream saddle stitch inset, a brass eyelet at its left end with a loop
+    of blue thread). Blank, it carries a PENCIL LAYOUT on its face (a dashed box, corner ticks and the pencil word
+    `pencil`): a gap left on purpose, waiting. die='bed': a brass die lies face up beside it at die_off (x, y offset of
+    its centre), its type bed EMPTY. stamp_t: a brass die comes down onto the box (its shadow closes, a strike: a warm
+    flash, a blue ring, a small shake), lifts away and leaves `text` in cream foil in plain SERIF type (never a logo's
+    lettering). stamped=True: the foil is there from t_in. (x, y) = centre.
+    BrandTag(x, y, w, h, t_in, stamp_t=None, text='', size=None, die=None, die_off=(0, 0), pencil='NAME', stamped=False)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, stamp_t=None, text="", size=None, die=None, die_off=(0.0, 0.0), pencil="NAME",
+                 stamped=False, track=0.30, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.stamp_t, self.text = x, y, w, h, stamp_t, text
+        self.size = size or h * 0.34
+        self.die, self.die_off, self.pencil, self.stamped, self.track = die, die_off, pencil, stamped, track
+
+    def box(self):
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        return skia.Rect.MakeLTRB(R.left() + self.h * 0.50, self.y - self.h * 0.27, R.right() - self.h * 0.22, self.y + self.h * 0.27)
+
+    def bounds(self, res):
+        dx, dy = self.die_off
+        return skia.Rect.MakeXYWH(self.x - self.w - abs(dx), self.y - self.h * 1.6 - abs(dy), 2 * self.w + 2 * abs(dx),
+                                  3.2 * self.h + 2 * abs(dy))
+
+    def cues(self):
+        return [("stamp", self.stamp_t, 0.55, {})] if (self.sfx and self.stamp_t is not None) else []
+
+    def shakes(self):
+        return [(self.stamp_t + 0.02, 4, 0.2)] if self.stamp_t is not None else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        r = self.h * 0.16
+        B = self.box()
+        # the loop of blue thread through the eyelet (under the tag)
+        ex, ey = R.left() + self.h * 0.22, self.y
+        lp = skia.Path(); lp.moveTo(ex, ey - 12)
+        lp.cubicTo(ex - self.h * 0.32, ey - self.h * 0.42, ex - self.h * 0.62, ey - self.h * 0.1, ex - self.h * 0.50, ey + self.h * 0.22)
+        lp.cubicTo(ex - self.h * 0.40, ey + self.h * 0.42, ex - self.h * 0.14, ey + self.h * 0.28, ex, ey + 12)
+        c.drawPath(lp, paint((0, 0, 0), 0.3 * a, stroke=14, blur=6))
+        c.drawPath(lp, paint(BLUE, a, stroke=12))
+        c.drawRoundRect(R.makeOffset(28, 44), r, r, paint((0, 0, 0), 0.5 * a, blur=30))
+        _leather(c, R, r, CHESTNUT, CHESTNUT_HI, a)
+        sp = paint(FOIL_MUTE, 0.75 * a, stroke=8); sp.setPathEffect(skia.DashPathEffect.Make([34.0, 22.0], 0))
+        c.drawRoundRect(R.makeInset(self.h * 0.09, self.h * 0.09), r * 0.6, r * 0.6, sp)
+        c.drawRoundRect(R.makeInset(4, 4), r, r, paint((40, 20, 10), 0.6 * a, stroke=10))
+        draw_eyelet(c, ex, ey, self.h * 0.07, a)
+        st = 1.0 if self.stamped else (0.0 if self.stamp_t is None else ramp(t, self.stamp_t + 0.06, 0.12))
+        pa = a * (1 - st)
+        if pa > 0:                                   # the pencil layout: a gap left on purpose
+            chalk = (226, 206, 172)
+            dp = paint(chalk, 0.9 * pa, stroke=8); dp.setPathEffect(skia.DashPathEffect.Make([30.0, 20.0], 0))
+            c.drawRect(B, dp)
+            q = self.h * 0.07
+            tp = paint(chalk, 0.95 * pa, stroke=8)
+            for (cx_, cy_, sx, sy) in ((B.left(), B.top(), -1, -1), (B.right(), B.top(), 1, -1), (B.left(), B.bottom(), -1, 1),
+                                       (B.right(), B.bottom(), 1, 1)):
+                c.drawLine(cx_ + sx * 10, cy_, cx_ + sx * (10 + q), cy_, tp)
+                c.drawLine(cx_, cy_ + sy * 10, cx_, cy_ + sy * (10 + q), tp)
+            if self.pencil:
+                draw_text(c, res, self.pencil, B.left() + 30, B.top() + self.h * 0.17, self.h * 0.135, "cond", chalk, 0.95 * pa, 0.25, "left")
+        if self.die == "bed" and (self.stamp_t is None or t < self.stamp_t - 0.3):
+            dx, dy = self.die_off
+            DW, DH = B.width() * 0.86, B.height() * 1.02
+            _die_face(c, skia.Rect.MakeXYWH(self.x + dx - DW / 2, self.y + dy - DH / 2, DW, DH), a)
+        if st > 0:
+            fx, fy = B.centerX(), B.centerY() + self.size * 0.36
+            sz = min(self.size, kit.fit(res, self.text, B.width() * 0.9, "serif", self.track))
+            draw_text(c, res, self.text, fx + 6, fy + 7, sz, "serif", (20, 10, 4), 0.55 * a * st, self.track, "center")
+            draw_text(c, res, self.text, fx, fy, sz, "serif", FOIL, a * st, self.track, "center")
+        if self.stamp_t is not None and not self.stamped:
+            d = t - self.stamp_t
+            if -0.3 < d < 0.4:                       # the die (seen from above: its back) closes onto the box and lifts away
+                lift = clamp(-d / 0.3) if d < 0 else clamp(d / 0.4)
+                aa = a * (1 - lift) * (0.95 if d < 0 else 0.85)
+                W_, H_ = B.width() * (1.02 + 0.12 * lift), B.height() * (1.1 + 0.12 * lift)
+                off = 40 + 260 * lift
+                c.drawRoundRect(skia.Rect.MakeXYWH(B.centerX() - W_ / 2 + off, B.centerY() - H_ / 2 + off * 1.4, W_, H_), 30, 30,
+                                paint((0, 0, 0), 0.5 * aa, blur=30 + 80 * lift))
+                if d < 0.12:
+                    DR = skia.Rect.MakeXYWH(B.centerX() - W_ / 2, B.centerY() - H_ / 2 - 140 * lift, W_, H_)
+                    c.drawRoundRect(DR, 30, 30, paint(BRASS, aa))
+                    c.drawRoundRect(DR.makeInset(26, 26), 20, 20, paint(BRASS_HI, 0.5 * aa, stroke=12))
+                    c.drawCircle(DR.centerX(), DR.centerY(), DR.height() * 0.18, paint(BRASS_DK, 0.8 * aa))
+            fl = (1 - ramp(t, self.stamp_t, 0.55)) ** 2 if d >= 0 else 0.0
+            if fl > 0:
+                p_ = paint((255, 236, 200), 0.35 * fl * a); p_.setBlendMode(skia.BlendMode.kScreen)
+                c.drawRoundRect(R, r, r, p_)
+                s_ = 1 + 0.25 * (1 - fl)
+                c.drawRoundRect(skia.Rect.MakeXYWH(self.x - self.w * s_ / 2, self.y - self.h * s_ / 2, self.w * s_, self.h * s_), r, r,
+                                paint(BLUE, 0.65 * fl * a, stroke=18))
+
+
+def _boot_paths(L):
+    """a generic low football boot in profile, toe to the right, sole on y = 0: (upper outline, pattern seams,
+    stitch lines, eyelet points, sole plate rect, stud x positions)"""
+    up = skia.Path()
+    up.moveTo(-0.47 * L, 0)
+    up.cubicTo(-0.52 * L, -0.12 * L, -0.53 * L, -0.30 * L, -0.45 * L, -0.37 * L)
+    up.lineTo(-0.37 * L, -0.39 * L)
+    up.cubicTo(-0.29 * L, -0.33 * L, -0.19 * L, -0.32 * L, -0.11 * L, -0.35 * L)
+    up.cubicTo(0.02 * L, -0.31 * L, 0.20 * L, -0.20 * L, 0.35 * L, -0.14 * L)
+    up.cubicTo(0.46 * L, -0.10 * L, 0.51 * L, -0.05 * L, 0.48 * L, 0)
+    up.close()
+    seams = skia.Path()
+    seams.moveTo(-0.11 * L, -0.35 * L); seams.cubicTo(-0.06 * L, -0.22 * L, -0.02 * L, -0.10 * L, 0.04 * L, 0)  # vamp | quarter
+    seams.moveTo(-0.40 * L, -0.38 * L); seams.cubicTo(-0.34 * L, -0.25 * L, -0.33 * L, -0.12 * L, -0.30 * L, 0)  # heel counter
+    seams.moveTo(0.30 * L, -0.15 * L); seams.cubicTo(0.33 * L, -0.08 * L, 0.36 * L, -0.03 * L, 0.38 * L, 0)    # toe cap
+    stitch = skia.Path()
+    stitch.moveTo(-0.08 * L, -0.33 * L); stitch.cubicTo(-0.03 * L, -0.21 * L, 0.01 * L, -0.10 * L, 0.07 * L, -0.01 * L)
+    stitch.moveTo(-0.36 * L, -0.35 * L); stitch.cubicTo(-0.29 * L, -0.30 * L, -0.19 * L, -0.29 * L, -0.12 * L, -0.31 * L)
+    stitch.moveTo(-0.45 * L, -0.04 * L); stitch.lineTo(0.44 * L, -0.04 * L)
+    eyes = [(-0.04 * L + k * 0.055 * L, -0.315 * L + k * 0.032 * L) for k in range(5)]
+    plate = skia.Rect.MakeLTRB(-0.48 * L, 0, 0.48 * L, 0.055 * L)
+    studs = [-0.40, -0.27, -0.08, 0.10, 0.25, 0.39]
+    return up, seams, stitch, eyes, plate, studs
+
+
+class BootPattern(Item):
+    """A football (soccer) boot drawn as a PATTERN: generic (a low boot in profile, toe to the right, its upper cut as
+    pattern pieces with V notches, a stitch line, five eyelets, a sole plate with six round studs; no stripes, no logo,
+    no real boot's look). Laid out in pencil from t_in, traced in ink at ink_t (the outline draws on), the studs
+    pressed in black rubber at stud_t (not drawn before, unless stud_ghost=True: pencil outlines). (x, y) = the middle
+    of the sole line; L = its length. BootPattern(x, y, L, t_in, ink_t, stud_t=None, stud_ghost=False)"""
+    z = 30
+
+    def __init__(self, x, y, L, t_in, ink_t, stud_t=None, stud_ghost=False, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.ink_t, self.stud_t, self.stud_ghost = x, y, L, ink_t, stud_t, stud_ghost
+        self.paths = _boot_paths(L)
+
+    def bounds(self, res):
+        L = self.L
+        return skia.Rect.MakeLTRB(self.x - 0.6 * L, self.y - 0.5 * L, self.x + 0.6 * L, self.y + 0.2 * L)
+
+    def cues(self):
+        out = [("pencil", self.ink_t, 0.4, {})] if self.sfx else []
+        if self.sfx and self.stud_t is not None:
+            out.append(("clacks", self.stud_t, 0.3, {"dur": 0.3}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        L = self.L
+        up, seams, stitch, eyes, plate, studs = self.paths
+        w = max(6.0, L * 0.007)
+        u = ease_in_out(ramp(t, self.ink_t, 0.8))
+        c.save(); c.translate(self.x, self.y)
+        pen = paint(_shade(GHOST, 0.86), 0.95 * a, stroke=w)
+        if u > 0:
+            c.drawPath(up, paint((250, 244, 228), 0.55 * a * u))
+        for pth in (up, seams):
+            c.drawPath(pth, pen)
+        sp = paint(_shade(GHOST, 0.86), 0.9 * a, stroke=w * 0.7); sp.setPathEffect(skia.DashPathEffect.Make([w * 3, w * 2.2], 0))
+        c.drawPath(stitch, sp)
+        c.drawRect(plate, pen)
+        if u > 0:
+            ip = paint(INK, a, stroke=w * 1.25)
+            c.drawPath(partial_path(up, u), ip)
+            c.drawPath(partial_path(seams, u), paint(INK, a, stroke=w))
+            isp = paint(INK, 0.85 * a * u, stroke=w * 0.75); isp.setPathEffect(skia.DashPathEffect.Make([w * 3, w * 2.2], 0))
+            c.drawPath(stitch, isp)
+            for (ex, ey) in eyes:
+                c.drawCircle(ex, ey, L * 0.009, paint(INK, a * u, stroke=w * 0.7))
+            # V notches on the pattern edges
+            for (nx_, ny_, ang) in ((-0.30 * L, -0.33 * L, 0), (0.18 * L, -0.21 * L, 20), (-0.50 * L, -0.20 * L, -90)):
+                c.save(); c.translate(nx_, ny_); c.rotate(ang)
+                v = skia.Path(); v.moveTo(-L * 0.012, -2); v.lineTo(0, L * 0.022); v.lineTo(L * 0.012, -2); v.close()
+                c.drawPath(v, paint(INK, a * u)); c.restore()
+        sv = 0.0 if self.stud_t is None else ramp(t, self.stud_t, 0.4)
+        c.drawRect(plate, paint(RUBBER, a * sv))
+        for j, sx in enumerate(studs):
+            tc = (self.stud_t or 0) + 0.3 * j / (len(studs) - 1)
+            r_ = skia.Rect.MakeLTRB((sx - 0.026) * L, 0.055 * L, (sx + 0.026) * L, 0.095 * L)
+            if self.stud_t is not None and t >= tc:
+                kk = 1 + 0.3 * (1 - ease_out_cubic(ramp(t, tc, 0.14)))
+                c.save(); c.translate(r_.centerX(), r_.top()); c.scale(kk, kk); c.translate(-r_.centerX(), -r_.top())
+                c.drawRoundRect(r_, L * 0.008, L * 0.008, paint(RUBBER, a))
+                c.drawLine(r_.left(), r_.top() + 4, r_.right(), r_.top() + 4, paint(RUBBER_HI, 0.8 * a, stroke=5))
+                c.restore()
+            elif self.stud_ghost:
+                c.drawRoundRect(r_, L * 0.008, L * 0.008, paint(_shade(GHOST, 0.86), 0.9 * a, stroke=w * 0.7))
+        c.restore()
+
+
+class ShoeOutline(Item):
+    """A generic shoe in profile (draw_shoe: one outline, a sole line, lace marks; no stripes, no logo): pencil from
+    t_in, inked at lit_t; waffle=True adds a row of small square studs under the sole in black rubber (the waffle
+    tread, generic). (x, y) = the middle of its sole. ShoeOutline(x, y, L, t_in, lit_t=None, waffle=False, flip=False)"""
+    z = 30
+
+    def __init__(self, x, y, L, t_in, lit_t=None, waffle=False, flip=False, fill=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.lit_t, self.waffle, self.flip, self.fill = x, y, L, lit_t, waffle, flip, fill
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.L * 0.6, self.y - self.L * 0.45, self.L * 1.2, self.L * 0.6)
+
+    def cues(self):
+        return [("pencil", self.lit_t, 0.35, {})] if (self.sfx and self.lit_t is not None) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = 0.0 if self.lit_t is None else ramp(t, self.lit_t, 0.35)
+        w = max(8.0, self.L * 0.012)
+        draw_shoe(c, self.x, self.y, self.L, a, _mix(_shade(GHOST, 0.86), INK, v), self.fill, w, self.flip)
+        if self.waffle:
+            L = self.L
+            s = L * 0.042
+            n = 15
+            for k in range(n):
+                sx = self.x - 0.46 * L + (0.90 * L) * (k + 0.5) / n
+                r_ = skia.Rect.MakeXYWH(sx - s / 2, self.y + 4, s, s * 0.8)
+                if v > 0:
+                    c.drawRect(r_, paint(RUBBER, a * v))
+                    c.drawLine(r_.left(), r_.top() + 3, r_.right(), r_.top() + 3, paint(RUBBER_HI, 0.8 * a * v, stroke=4))
+                else:
+                    c.drawRect(r_, paint(_shade(GHOST, 0.86), 0.9 * a, stroke=5))
+
+
+class SwingTag(Item):
+    """A small swing tag (a card with clipped top corners, a punched, reinforced hole) pinned by a brass tack at (ax, ay):
+    it swings in at t_in (a damped swing about the tack; again at jolt_t) with lines of type on it; an amount or a word
+    written by hand in blue lands whole at hand_t (no letter-by-letter reveal: a figure never shows half-written).
+    SwingTag(ax, ay, w, h, t_in, lines=[(text, size, rgb)], hand='', hand_t=None, hand_size=None, drop=60, rot0=6,
+    amp=14, paper=PAPER, jolt_t=None, hand_font='hand' ('cond' for a printed figure))"""
+    z = 40
+
+    def __init__(self, ax, ay, w, h, t_in, lines=(), hand="", hand_t=None, hand_size=None, drop=60, rot0=6.0, amp=14.0,
+                 paper=PAPER, hand_rgb=BLUE_DEEP, hand_y=None, jolt_t=None, hand_font="hand", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.ax, self.ay, self.w, self.h, self.lines, self.hand, self.hand_t = ax, ay, w, h, lines, hand, hand_t
+        self.jolt_t, self.hand_font = jolt_t, hand_font
+        self.hand_size = hand_size or h * 0.22
+        self.drop, self.rot0, self.amp, self.paper, self.hand_rgb = drop, rot0, amp, paper, hand_rgb
+        self.hand_y = hand_y
+
+    def bounds(self, res):
+        R = self.drop + self.h + 200
+        return skia.Rect.MakeXYWH(self.ax - R, self.ay - 200, 2 * R, R + 200)
+
+    def cues(self):
+        out = [("pop", self.t_in, 0.4, {})] if self.sfx else []
+        if self.sfx and self.hand_t is not None:
+            out.append(("pencil", self.hand_t, 0.4, {}))
+        return out
+
+    def angle(self, t):
+        t0 = self.jolt_t if (self.jolt_t is not None and t >= self.jolt_t) else self.t_in
+        tau = max(0.0, t - t0)
+        return self.rot0 + self.amp * math.exp(-2.4 * tau) * math.cos(6.5 * tau)
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.3)
+        a = self.fade(t) * min(1.0, u * 3)
+        if a <= 0:
+            return
+        w, h, cl = self.w, self.h, self.w * 0.18
+        c.save(); c.translate(self.ax, self.ay); c.rotate(self.angle(t))
+        top = self.drop - cl * 0.6
+        p = skia.Path()
+        p.moveTo(-w / 2 + cl, top); p.lineTo(w / 2 - cl, top); p.lineTo(w / 2, top + cl); p.lineTo(w / 2, top + h)
+        p.lineTo(-w / 2, top + h); p.lineTo(-w / 2, top + cl); p.close()
+        _shadow(c, p, 18, 30, 0.4 * a, 16)
+        c.drawPath(p, paint(self.paper, a))
+        c.drawPath(p, paint(_shade(self.paper, 0.75), 0.8 * a, stroke=5))
+        hy = top + cl * 0.75
+        c.drawCircle(0, hy, w * 0.07, paint(_shade(self.paper, 0.86), a))
+        c.drawCircle(0, hy, w * 0.035, paint((70, 50, 34), a))
+        c.drawLine(0, 0, 0, hy, paint((120, 92, 64), a, stroke=7))
+        y = hy + w * 0.12
+        for (s_, sz, rgb) in self.lines:
+            y += sz * 1.12
+            sz2 = min(sz, kit.fit(res, s_, w * 0.84, "cond", 0.06))
+            draw_text(c, res, s_, 0, y, sz2, "cond", rgb, a, 0.06, "center")
+        if self.hand and self.hand_t is not None:
+            v = ramp(t, self.hand_t, 0.12)
+            if v > 0:
+                hy2 = self.hand_y if self.hand_y is not None else top + h * 0.80
+                sz = min(self.hand_size, kit.fit(res, self.hand, w * 0.86, self.hand_font, 0.03))
+                k = 1 + 0.15 * (1 - ease_out_cubic(ramp(t, self.hand_t, 0.35)))
+                c.save(); c.translate(0, hy2 - sz * 0.3); c.scale(k, k); c.translate(0, -(hy2 - sz * 0.3))
+                draw_text(c, res, self.hand, 0, hy2, sz, self.hand_font, self.hand_rgb, a * v, 0.03, "center")
+                c.restore()
+        c.restore()
+        c.drawCircle(self.ax + 6, self.ay + 10, 26, paint((0, 0, 0), 0.45 * a, blur=6))
+        c.drawCircle(self.ax, self.ay, 26, paint(BRASS, a))
+        c.drawCircle(self.ax - 8, self.ay - 8, 9, paint(BRASS_HI, 0.9 * a))
+
+
+class SoleSlot(Item):
+    """An empty place for a shoe: a sole (top view, toe up) outlined in dashed pencil from t_in; at grid_t a faint
+    pencil grid of square studs draws in inside it, heel to toe (a tease of what comes next). (x, y) = centre.
+    SoleSlot(x, y, L, t_in, grid_t=None, cell=None)"""
+    z = 28
+
+    def __init__(self, x, y, L, t_in, grid_t=None, cell=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.grid_t = x, y, L, grid_t
+        self.cell = cell or L * 0.075
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.L * 0.4, self.y - self.L * 0.6, self.L * 0.8, self.L * 1.2)
+
+    def cues(self):
+        return [("pencil", self.grid_t, 0.35, {})] if (self.sfx and self.grid_t is not None) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        sp = _sole_path(self.L)
+        c.save(); c.translate(self.x, self.y)
+        if self.grid_t is not None and t >= self.grid_t:
+            v = ramp(t, self.grid_t, 0.7)
+            c.save(); c.clipPath(sp, skia.ClipOp.kIntersect, True)
+            s = self.cell
+            n = int(self.L / s) + 2
+            gp = paint(_shade(GHOST, 0.84), 0.95 * a, stroke=max(3.0, s * 0.06))
+            for j in range(n):
+                yy = self.L * 0.5 - (j + 0.5) * s
+                if (self.L * 0.5 - yy) / self.L > v:
+                    continue
+                for i in range(-n // 2, n // 2 + 1):
+                    xx = i * s
+                    q = s * 0.32
+                    c.drawRect(skia.Rect.MakeLTRB(xx - q, yy - q, xx + q, yy + q), gp)
+            c.restore()
+        dp = paint(_shade(GHOST, 0.80), 0.95 * a, stroke=max(6.0, self.L * 0.012))
+        dp.setPathEffect(skia.DashPathEffect.Make([self.L * 0.04, self.L * 0.028], 0))
+        c.drawPath(sp, dp)
+        c.restore()
+
+
+class SoleSketches(Item):
+    """Sole outlines sketched one after another (top view, toe up), each inked at its time with a different tread:
+    plain ribs, chevrons, a grid of square studs. A picture of a coach trying new soles, not a record of real ones.
+    (x, y) = the first sole's centre. SoleSketches(x, y, L, pitch, t_in, times)"""
+    z = 30
+
+    def __init__(self, x, y, L, pitch, t_in, times, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.pitch, self.times = x, y, L, pitch, list(times)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.L, self.y - self.L, self.pitch * len(self.times) + 2 * self.L, 2 * self.L)
+
+    def cues(self):
+        return [("pencil", t_, 0.3, {}) for t_ in self.times] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        L = self.L
+        sp = _sole_path(L)
+        w = max(6.0, L * 0.018)
+        for k, tk in enumerate(self.times):
+            v = ramp(t, tk, 0.5)
+            c.save(); c.translate(self.x + k * self.pitch, self.y); c.rotate(-6 + 6 * k)
+            c.drawPath(sp, paint(_shade(GHOST, 0.86), 0.95 * a, stroke=w))
+            if v > 0:
+                c.drawPath(sp, paint((250, 244, 228), 0.6 * a * v))
+                c.drawPath(partial_path(sp, ease_out_cubic(v)), paint(INK, a, stroke=w * 1.2))
+                c.save(); c.clipPath(sp, skia.ClipOp.kIntersect, True)
+                ip = paint(INK, 0.85 * a * v, stroke=w * 0.8)
+                if k == 0:
+                    for j in range(9):
+                        yy = -L * 0.42 + j * L * 0.105
+                        c.drawLine(-L * 0.3, yy, L * 0.3, yy, ip)
+                elif k == 1:
+                    for j in range(8):
+                        yy = -L * 0.40 + j * L * 0.11
+                        pth = skia.Path(); pth.moveTo(-L * 0.3, yy + L * 0.05); pth.lineTo(0, yy); pth.lineTo(L * 0.3, yy + L * 0.05)
+                        c.drawPath(pth, ip)
+                else:
+                    s = L * 0.085
+                    for j in range(-6, 7):
+                        for i in range(-3, 4):
+                            q = s * 0.33
+                            c.drawRect(skia.Rect.MakeXYWH(i * s - q, j * s - q, 2 * q, 2 * q), paint(RUBBER, a * v))
+                c.restore()
+            c.restore()
+
+
+class Prop(Item):
+    """One of the bench's tools laid on a card (top view, generic): kind 'last' | 'awl' | 'knife' | 'hammer' | 'punch' |
+    'iron' | 'spool'. Prop(kind, x, y, size, rot, t_in)"""
+    z = 22
+
+    def __init__(self, kind, x, y, size, rot, t_in, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.kind, self.x, self.y, self.size, self.rot = kind, x, y, size, rot
+
+    def bounds(self, res):
+        R = self.size * 1.2
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k, x, y, s, r = self.kind, self.x, self.y, self.size, self.rot
+        if k == "last":
+            draw_last(c, x, y, s, r, a)
+        elif k == "awl":
+            draw_awl(c, x, y, s, r, a)
+        elif k == "knife":
+            draw_knife(c, x, y, s, r, a)
+        elif k == "hammer":
+            draw_hammer(c, x, y, s, r, a)
+        elif k == "punch":
+            draw_punch(c, x, y, s, r, a)
+        elif k == "iron":
+            draw_iron(c, x, y, s, r, a)
+        elif k == "spool":
+            draw_spool(c, x, y, s, a)
+
+
+class WaffleIron(Item):
+    """A family waffle iron seen from straight above (generic: two square chrome plates on a hinge, each with a grid of
+    square pockets, a wooden handle on each outer side, a cord). Open from t_in. pour_t: liquid urethane (dark, glossy)
+    is poured into the left plate and spreads over its pockets. shut_t: the right plate swings over onto the left (it
+    folds toward the hinge, its back comes down over the left plate; a thud, a shake); glued shut: urethane squeezes out
+    at the seam. cured=True: the left plate holds the cured studded sheet from t_in; peel_t: from then on it is gone
+    (PeelSheet takes it). (x, y) = the hinge's middle; s = one plate's side.
+    WaffleIron(x, y, s, t_in, pour_t=None, shut_t=None, cured=False, peel_t=None, n=6).  grid() -> (x0, y0, pitch, n)"""
+    z = 26
+
+    def __init__(self, x, y, s, t_in, pour_t=None, shut_t=None, cured=False, peel_t=None, n=6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.pour_t, self.shut_t, self.cured, self.peel_t, self.n = x, y, s, pour_t, shut_t, cured, peel_t, n
+        self.g = s * 0.04
+
+    def plate(self, side):
+        s, g = self.s, self.g
+        x0 = self.x - g - s if side < 0 else self.x + g
+        return skia.Rect.MakeXYWH(x0, self.y - s / 2, s, s)
+
+    def grid(self, side=-1):
+        P = self.plate(side)
+        ins = self.s * 0.08
+        pitch = (self.s - 2 * ins) / self.n
+        return P.left() + ins, P.top() + ins, pitch, self.n
+
+    def bounds(self, res):
+        s = self.s
+        return skia.Rect.MakeXYWH(self.x - s * 1.6, self.y - s, s * 3.2, s * 2.2)
+
+    def cues(self):
+        out = []
+        if self.sfx and self.pour_t is not None:
+            out.append(("slide", self.pour_t, 0.35, {}))
+        if self.sfx and self.shut_t is not None:
+            out.append(("impact", self.shut_t + 0.32, 0.6, {}))
+        return out
+
+    def shakes(self):
+        return [(self.shut_t + 0.34, 5, 0.22)] if self.shut_t is not None else []
+
+    def _body(self, c, P, a, back=False):
+        r = self.s * 0.1
+        c.drawRoundRect(P.makeOffset(24, 38), r, r, paint((0, 0, 0), 0.5 * a, blur=26))
+        g = skia.GradientShader.MakeLinear([skia.Point(P.left(), P.top()), skia.Point(P.right(), P.bottom())],
+                                           [color((226, 230, 234), a), color(STEEL, a), color((132, 136, 142), a)], [0.0, 0.5, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRoundRect(P, r, r, gp)
+        c.drawRoundRect(P, r, r, paint(STEEL_DK, 0.9 * a, stroke=8))
+        if back:                                     # the lid's back: a domed cover, a dial
+            c.drawRoundRect(P.makeInset(self.s * 0.1, self.s * 0.1), r * 0.7, r * 0.7, paint((255, 255, 255), 0.18 * a, stroke=10))
+            c.drawCircle(P.centerX(), P.centerY(), self.s * 0.11, paint((40, 36, 34), a))
+            c.drawCircle(P.centerX(), P.centerY(), self.s * 0.11, paint(STEEL_DK, a, stroke=6))
+            c.drawLine(P.centerX(), P.centerY(), P.centerX() + self.s * 0.06, P.centerY() - self.s * 0.07, paint((230, 230, 230), a, stroke=8))
+
+    def _pockets(self, c, side, a):
+        x0, y0, p, n = self.grid(side)
+        c.drawRect(skia.Rect.MakeXYWH(x0, y0, p * n, p * n), paint((150, 154, 160), a))
+        for i in range(n):
+            for j in range(n):
+                R = skia.Rect.MakeXYWH(x0 + i * p + p * 0.12, y0 + j * p + p * 0.12, p * 0.76, p * 0.76)
+                c.drawRect(R, paint((96, 100, 106), a))
+                c.drawLine(R.left(), R.bottom(), R.right(), R.bottom(), paint((210, 214, 218), 0.7 * a, stroke=p * 0.05))
+                c.drawLine(R.right(), R.top(), R.right(), R.bottom(), paint((200, 204, 208), 0.5 * a, stroke=p * 0.04))
+
+    def _sheet(self, c, a, frac=1.0, cx=None, cy=None):
+        """the urethane in the left plate: a dark glossy spread (frac of the way out from the pour point); fully spread
+        it shows the studs forming in the pockets"""
+        x0, y0, p, n = self.grid(-1)
+        R = skia.Rect.MakeXYWH(x0, y0, p * n, p * n)
+        c.save(); c.clipRect(R)
+        cx = R.centerX() if cx is None else cx
+        cy = R.centerY() if cy is None else cy
+        rad = frac * p * n * 0.75
+        c.drawCircle(cx, cy, rad, paint((40, 38, 38), a))
+        c.drawCircle(cx - rad * 0.25, cy - rad * 0.3, rad * 0.35, paint((255, 255, 255), 0.10 * a, blur=p * 0.6))
+        if frac >= 0.999:
+            for i in range(n):
+                for j in range(n):
+                    q = p * 0.33
+                    sx, sy = x0 + (i + 0.5) * p, y0 + (j + 0.5) * p
+                    c.drawRect(skia.Rect.MakeLTRB(sx - q, sy - q, sx + q, sy + q), paint(RUBBER, a))
+                    c.drawLine(sx - q, sy - q, sx + q, sy - q, paint(RUBBER_HI, 0.8 * a, stroke=p * 0.05))
+        c.restore()
+
+    def _handle(self, c, side, a, P=None):
+        P = P or self.plate(side)
+        s = self.s
+        hl, hw = s * 0.30, s * 0.15
+        x0 = P.left() - hl if side < 0 else P.right()
+        H = skia.Rect.MakeXYWH(x0, P.centerY() - hw / 2, hl, hw)
+        c.drawRoundRect(H.makeOffset(18, 28), hw / 2, hw / 2, paint((0, 0, 0), 0.4 * a, blur=16))
+        c.drawRoundRect(H, hw / 2, hw / 2, paint(BEECH, a))
+        c.drawRoundRect(H, hw / 2, hw / 2, paint(BEECH_DK, 0.8 * a, stroke=6))
+        c.drawLine(H.left() + 20, H.top() + hw * 0.3, H.right() - 20, H.top() + hw * 0.3, paint((255, 255, 255), 0.25 * a, stroke=6))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s, g = self.s, self.g
+        L, Rr = self.plate(-1), self.plate(1)
+        # the cord from the hinge's bottom
+        cp = skia.Path(); cp.moveTo(self.x, self.y + s / 2)
+        cp.cubicTo(self.x + s * 0.08, self.y + s * 0.62, self.x - s * 0.30, self.y + s * 0.60, self.x - s * 0.22, self.y + s * 0.76)
+        c.drawPath(cp, paint((0, 0, 0), 0.3 * a, stroke=26, blur=8))
+        c.drawPath(cp, paint((30, 28, 28), a, stroke=22))
+        self._handle(c, -1, a)
+        self._body(c, L, a)
+        self._pockets(c, -1, a)
+        # what is in the left plate
+        if self.cured and (self.peel_t is None or t < self.peel_t):
+            self._sheet(c, a, 1.0)
+        elif self.pour_t is not None and t >= self.pour_t:
+            v = ease_out_cubic(ramp(t, self.pour_t, 1.3))
+            self._sheet(c, a, v)
+            if t < self.pour_t + 1.0:                # the stream from above: a glossy blob growing at the pour point
+                k = 1 - ramp(t, self.pour_t + 0.6, 0.4)
+                c.drawCircle(L.centerX(), L.centerY(), s * 0.06 * k, paint((70, 68, 68), a * k))
+        # the hinge
+        for hy in (self.y - s * 0.32, self.y + s * 0.32):
+            c.drawRoundRect(skia.Rect.MakeXYWH(self.x - g * 1.6, hy - s * 0.07, g * 3.2, s * 0.14), 10, 10, paint(STEEL_DK, a))
+        u = 0.0 if self.shut_t is None else ramp(t, self.shut_t, 0.34)
+        if u <= 0:
+            self._handle(c, 1, a)
+            self._body(c, Rr, a)
+            self._pockets(c, 1, a)
+            return
+        if u < 0.5:                                  # the right plate folds up toward the hinge (seen from above: it narrows)
+            k = 1 - ease_in_out(u / 0.5)
+            c.save(); c.translate(self.x, 0); c.scale(max(0.02, k), 1); c.translate(-self.x, 0)
+            self._handle(c, 1, a)
+            self._body(c, Rr, a)
+            self._pockets(c, 1, a * k)
+            c.restore()
+            return
+        k = ease_out_cubic((u - 0.5) / 0.5)          # its back comes down over the left plate
+        c.save(); c.translate(self.x, 0); c.scale(-max(0.02, k), 1); c.translate(-self.x, 0)
+        self._handle(c, 1, a)
+        self._body(c, Rr, a, back=True)
+        c.restore()
+        if u >= 1:                                   # glued shut: urethane squeezed out at the seam
+            v = ease_out_cubic(ramp(t, self.shut_t + 0.34, 0.6))
+            for j, (side, f, ln) in enumerate(((0, 0.30, 0.22), (0, 0.72, 0.14), (1, 0.45, 0.26), (2, 0.35, 0.18),
+                                                (2, 0.78, 0.12), (1, 0.84, 0.10))):
+                if side == 0:                        # top edge
+                    bx, by, ang = L.left() + s * f, L.top() + 4, 0
+                elif side == 1:                      # bottom edge
+                    bx, by, ang = L.left() + s * f, L.bottom() - 4, 0
+                else:                                # left edge
+                    bx, by, ang = L.left() + 4, L.top() + s * f, 90
+                c.save(); c.translate(bx, by); c.rotate(ang)
+                lw_, th_ = s * ln * v, s * 0.045 * (0.6 + 0.4 * v)
+                blob = skia.Rect.MakeXYWH(-lw_ / 2, -th_ / 2, lw_, th_)
+                c.drawRoundRect(blob.makeOffset(6, 10), th_ / 2, th_ / 2, paint((0, 0, 0), 0.35 * a, blur=6))
+                c.drawRoundRect(blob, th_ / 2, th_ / 2, paint((40, 38, 38), a))
+                c.drawRoundRect(skia.Rect.MakeXYWH(-lw_ * 0.35, -th_ * 0.3, lw_ * 0.5, th_ * 0.22), th_ * 0.1, th_ * 0.1,
+                                paint((255, 255, 255), 0.28 * a))
+                c.restore()
+
+
+class PeelSheet(Item):
+    """The studded sheet comes off the iron: a cols x rows sheet of black studs lying with its top-left at (x0, y0)
+    (pitch p0) peels away at peel_t: it lifts (a curl of light runs across it, its shadow widens, it turns a little),
+    travels to (x1, y1) and lands at pitch p1 (0.9 s). pop_t: every stud pops (they are what the idea made);
+    unit_t: stud hi_i turns BLUE (the film's unit). cell(i) -> its centre where it lands.
+    PeelSheet(x0, y0, x1, y1, cols, rows, p0, p1, t_in, peel_t, pop_t=None, unit_t=None, hi_i=0)"""
+    z = 36
+
+    def __init__(self, x0, y0, x1, y1, cols, rows, p0, p1, t_in, peel_t, pop_t=None, unit_t=None, hi_i=0, dur=0.9,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.x1, self.y1, self.cols, self.rows, self.p0, self.p1 = x0, y0, x1, y1, cols, rows, p0, p1
+        self.peel_t, self.pop_t, self.unit_t, self.hi_i, self.dur = peel_t, pop_t, unit_t, hi_i, dur
+
+    def visible(self, t):
+        return t >= self.peel_t - 0.01 and (self.t_out is None or t < self.t_out + 0.6)
+
+    def cell(self, i):
+        col, row = i % self.cols, i // self.cols
+        return self.x1 + (col + 0.5) * self.p1, self.y1 + (row + 0.5) * self.p1
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.x0, self.x1) - 400, min(self.y0, self.y1) - 400,
+                                  max(self.x0 + self.cols * self.p0, self.x1 + self.cols * self.p1) + 400,
+                                  max(self.y0 + self.rows * self.p0, self.y1 + self.rows * self.p1) + 400)
+
+    def cues(self):
+        out = [("slide", self.peel_t, 0.4, {})] if self.sfx else []
+        if self.sfx and self.pop_t is not None:
+            out.append(("clacks", self.pop_t, 0.35, {"dur": 0.3}))
+        if self.sfx and self.unit_t is not None:
+            out.append(("pop", self.unit_t, 0.5, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.peel_t:
+            return
+        u = ease_in_out(ramp(t, self.peel_t, self.dur))
+        h = math.sin(math.pi * u)
+        p = self.p0 + (self.p1 - self.p0) * u
+        x = self.x0 + (self.x1 - self.x0) * u
+        y = self.y0 + (self.y1 - self.y0) * u
+        W, H = self.cols * p, self.rows * p
+        k = 1 + 0.06 * h
+        c.save(); c.translate(x + W / 2, y + H / 2); c.rotate(-4 * h); c.scale(k, k); c.translate(-W / 2, -H / 2)
+        R = skia.Rect.MakeXYWH(0, 0, W, H)
+        c.drawRoundRect(R.makeOffset(24 + 110 * h, 36 + 150 * h), p * 0.2, p * 0.2, paint((0, 0, 0), 0.45 * a, blur=18 + 50 * h))
+        c.drawRoundRect(R, p * 0.2, p * 0.2, paint((58, 55, 54), a))
+        detail = p * res.screen_scale > 6
+        for i in range(self.cols * self.rows):
+            col, row = i % self.cols, i // self.cols
+            cx_, cy_ = (col + 0.5) * p, (row + 0.5) * p
+            kk = 1.0
+            if self.pop_t is not None and t >= self.pop_t:
+                tc = self.pop_t + 0.3 * i / max(1, self.cols * self.rows - 1)
+                if t >= tc:
+                    kk = 1 + 0.22 * (1 - ease_out_cubic(ramp(t, tc, 0.16)))
+            st = "blue" if (self.unit_t is not None and i == self.hi_i and t >= self.unit_t) else "black"
+            if st == "blue":
+                kk = max(kk, 1 + 0.3 * (1 - ease_out_cubic(ramp(t, self.unit_t, 0.2))))
+            draw_stud(c, cx_, cy_, p, st, a, 1.0, kk, detail)
+        if u < 1:                                    # the curl of light running across as it peels
+            bx = W * (1.2 - 1.6 * ramp(t, self.peel_t, self.dur * 0.6))
+            g = skia.GradientShader.MakeLinear([skia.Point(bx - p * 1.5, 0), skia.Point(bx + p * 1.5, 0)],
+                                               [color((255, 255, 255), 0.0), color((255, 250, 235), 0.35 * a * h + 0.1 * a),
+                                                color((255, 255, 255), 0.0)], [0.0, 0.5, 1.0])
+            gp = skia.Paint(AntiAlias=True); gp.setShader(g); gp.setBlendMode(skia.BlendMode.kScreen)
+            c.drawRoundRect(R, p * 0.2, p * 0.2, gp)
+        c.restore()
+
+
+class PatentSheet(Item):
+    """A RECREATION of a patent's drawing sheet: a white sheet, a ruled border, a header typed in the patent's own words
+    (header lines given), a line drawing of a sole covered in square studs (top view, toe up) and the same sole from the
+    side (studs below): generic, no shoe's look; laid out faint from t_in, inked at draw_t (the outline draws on, the
+    studs fill in rows). A note at its foot. (x, y) = centre. PatentSheet(x, y, w, h, t_in, draw_t, header=[(text, size)],
+    note='RECREATION', rot=-1.2)"""
+    z = 14
+
+    def __init__(self, x, y, w, h, t_in, draw_t, header=(), note="RECREATION", rot=-1.2, note_size=72, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.draw_t, self.header, self.note, self.rot = x, y, w, h, draw_t, header, note, rot
+        self.note_size = note_size
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, 2 * self.w, 2 * self.h)
+
+    def cues(self):
+        return [("pencil", self.draw_t, 0.45, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w, h = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+        c.drawRect(R.makeOffset(22, 36), paint((0, 0, 0), 0.35 * a, blur=26))
+        c.drawRect(R, paint(PAPER, a))
+        B = R.makeInset(w * 0.06, w * 0.06)
+        c.drawRect(B, paint(PAPER_INK, 0.55 * a, stroke=5))
+        y = B.top() + 40
+        for (s_, sz) in self.header:
+            y += sz * 1.1
+            sz2 = min(sz, kit.fit(res, s_, B.width() - 80, "cond", 0.06))
+            draw_text(c, res, s_, 0, y, sz2, "cond", PAPER_INK, a, 0.06, "center")
+        y += 40
+        c.drawLine(B.left() + 40, y, B.right() - 40, y, paint(PAPER_INK, 0.5 * a, stroke=4))
+        # FIG: the sole, top view (toe up), and from the side
+        v = ease_in_out(ramp(t, self.draw_t, 0.9))
+        Ls = min(B.height() - (y - B.top()) - 360, B.width() * 1.6)
+        sx, sy = -B.width() * 0.12, y + 40 + Ls / 2
+        sp = _sole_path(Ls)
+        lw = max(4.0, Ls * 0.007)
+        c.save(); c.translate(sx, sy); c.rotate(8)
+        c.drawPath(sp, paint((196, 194, 188), a, stroke=lw))
+        if v > 0:
+            c.drawPath(partial_path(sp, v), paint(PAPER_INK, a, stroke=lw * 1.3))
+            c.save(); c.clipPath(sp, skia.ClipOp.kIntersect, True)
+            s = Ls * 0.075
+            for j in range(-8, 9):
+                yy = j * s
+                if (Ls * 0.5 - yy) / Ls > v * 1.05:
+                    continue
+                for i in range(-4, 5):
+                    q = s * 0.32
+                    c.drawRect(skia.Rect.MakeXYWH(i * s - q, yy - q, 2 * q, 2 * q), paint(PAPER_INK, 0.9 * a, stroke=lw * 0.8))
+            c.restore()
+        c.restore()
+        # the side view: a sole strip with studs below it, to the right of the top view
+        ox, oy, sl = B.width() * 0.30, sy - Ls * 0.42, Ls * 0.84
+        c.save(); c.translate(ox, oy)
+        side = skia.Path(); side.addRoundRect(skia.Rect.MakeXYWH(-Ls * 0.05, 0, Ls * 0.10, sl), Ls * 0.04, Ls * 0.04)
+        c.drawPath(side, paint((196, 194, 188), a, stroke=lw))
+        if v > 0:
+            c.drawPath(partial_path(side, v), paint(PAPER_INK, a, stroke=lw * 1.2))
+            nst = 11
+            for j in range(nst):
+                if j / nst > v:
+                    break
+                yy = sl * (j + 0.5) / nst
+                c.drawRect(skia.Rect.MakeXYWH(Ls * 0.05, yy - Ls * 0.018, Ls * 0.04, Ls * 0.036), paint(PAPER_INK, 0.9 * a, stroke=lw * 0.8))
+        c.restore()
+        # leader lines from the drawing to the margin (no reference numerals)
+        if v > 0.6:
+            la = a * ramp(t, self.draw_t + 0.6, 0.3)
+            c.drawLine(sx + Ls * 0.1, sy - Ls * 0.15, ox - Ls * 0.10, sy - Ls * 0.25, paint(PAPER_INK, 0.6 * la, stroke=3))
+        if self.note:
+            sz = min(self.note_size, kit.fit(res, self.note, B.width() - 60, "cond", 0.12))
+            draw_text(c, res, self.note, 0, R.bottom() - w * 0.025, sz, "cond", (110, 108, 102), a, 0.12, "center")
+        c.restore()
+
+
+class Gavel(Item):
+    """A judge's gavel (generic, top view: a turned wooden head with two bands on a handle) over its round sound block:
+    held up from t_in (a wide soft shadow, the gavel a little bigger, nearer the lamp), it comes down at strike_t (the
+    shadow closes, a ring pulses from the block, a small shake) and stays. (x, y) = the block's centre.
+    Gavel(x, y, s, t_in, strike_t, rot=-28)"""
+    z = 40
+
+    def __init__(self, x, y, s, t_in, strike_t, rot=-28.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.strike_t, self.rot = x, y, s, strike_t, rot
+
+    def bounds(self, res):
+        R = self.s * 2.4
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("impact", self.strike_t, 0.6, {})] if self.sfx else []
+
+    def shakes(self):
+        return [(self.strike_t + 0.02, 5, 0.22)]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        WOOD, WOOD_DK, WOOD_HI = (112, 70, 40), (70, 42, 24), (160, 112, 70)
+        # the sound block
+        c.drawCircle(self.x + 18, self.y + 30, s * 0.62, paint((0, 0, 0), 0.45 * a, blur=22))
+        c.drawCircle(self.x, self.y, s * 0.62, paint(WOOD_DK, a))
+        c.drawCircle(self.x, self.y, s * 0.56, paint(WOOD, a))
+        for k in range(4):
+            c.drawCircle(self.x, self.y, s * (0.12 + 0.11 * k), paint(WOOD_DK, 0.35 * a, stroke=4))
+        if t < self.strike_t:
+            lift = 1.0 - ease_in_out(ramp(t, self.strike_t - 0.16, 0.16)) + 0.04 * math.sin(t * 4.0) * (t < self.strike_t - 0.16)
+        else:
+            lift = 0.10 * math.exp(-8 * (t - self.strike_t)) * abs(math.sin(14 * (t - self.strike_t)))
+        k = 1 + 0.14 * lift
+        hx, hy = self.x + s * 0.05 - 70 * lift, self.y - s * 0.05 - 110 * lift
+        c.save(); c.translate(hx, hy); c.rotate(self.rot); c.scale(k, k)
+        head = skia.Rect.MakeXYWH(-s * 0.55, -s * 0.21, s * 1.10, s * 0.42)
+        handle = skia.Rect.MakeXYWH(-s * 0.06, s * 0.15, s * 0.12, s * 1.25)
+        for (Rr, rr) in ((handle, s * 0.06), (head, s * 0.2)):
+            c.save(); c.translate(30 + 170 * lift, 46 + 230 * lift)
+            c.drawRoundRect(Rr, rr, rr, paint((0, 0, 0), (0.45 - 0.15 * lift) * a, blur=14 + 40 * lift))
+            c.restore()
+        c.drawRoundRect(handle, s * 0.06, s * 0.06, paint(WOOD, a))
+        c.drawLine(handle.left() + s * 0.03, handle.top(), handle.left() + s * 0.03, handle.bottom() - 20, paint(WOOD_HI, 0.6 * a, stroke=6))
+        g = skia.GradientShader.MakeLinear([skia.Point(0, head.top()), skia.Point(0, head.bottom())],
+                                           [color(WOOD_HI, a), color(WOOD, a), color(WOOD_DK, a)], [0.0, 0.45, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRoundRect(head, s * 0.2, s * 0.2, gp)
+        for bx in (-s * 0.30, s * 0.30):
+            c.drawRect(skia.Rect.MakeXYWH(bx - s * 0.03, head.top(), s * 0.06, head.height()), paint(WOOD_DK, 0.8 * a))
+        c.restore()
+        if t >= self.strike_t:
+            for j in range(2):
+                v = ramp(t, self.strike_t + 0.12 * j, 0.8)
+                if 0 < v < 1:
+                    c.drawCircle(self.x, self.y, s * (0.7 + 1.2 * ease_out_cubic(v)), paint(BLUE, 0.7 * (1 - v) * a, stroke=14))
+
+
+class StudSole(Item):
+    """A shoe's sole seen from below (generic: toe up before `rot`), black rubber covered in square studs; laid out in
+    pencil from t_in, set in rubber at lit_t (the studs pop heel to toe). (x, y) = centre.
+    StudSole(x, y, L, t_in, lit_t, rot=90, cell=None)"""
+    z = 30
+
+    def __init__(self, x, y, L, t_in, lit_t, rot=90.0, cell=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.lit_t, self.rot = x, y, L, lit_t, rot
+        self.cell = cell or L * 0.08
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.L * 0.7, self.y - self.L * 0.7, self.L * 1.4, self.L * 1.4)
+
+    def cues(self):
+        return [("clacks", self.lit_t, 0.3, {"dur": 0.4})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        L = self.L
+        sp = _sole_path(L)
+        v = ramp(t, self.lit_t, 0.5)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        if v > 0:
+            c.save(); c.translate(20, 30); c.drawPath(sp, paint((0, 0, 0), 0.4 * a * v, blur=18)); c.restore()
+            c.drawPath(sp, paint((58, 55, 54), a * v))
+        c.save(); c.clipPath(sp, skia.ClipOp.kIntersect, True)
+        s = self.cell
+        n = int(L / s) + 2
+        for j in range(n):
+            yy = L * 0.5 - (j + 0.5) * s
+            f = (L * 0.5 - yy) / L
+            for i in range(-n // 2, n // 2 + 1):
+                xx = i * s
+                q = s * 0.34
+                if v > 0 and f <= v * 1.05:
+                    draw_stud(c, xx, yy, s, "black", a, 1.0, 1.0, s * res.screen_scale > 6)
+                else:
+                    c.drawRect(skia.Rect.MakeLTRB(xx - q, yy - q, xx + q, yy + q), paint(_shade(GHOST, 0.86), 0.9 * a, stroke=max(3.0, s * 0.05)))
+        c.restore()
+        c.drawPath(sp, paint(INK if v > 0 else _shade(GHOST, 0.86), a, stroke=max(6.0, L * 0.01)))
+        c.restore()
