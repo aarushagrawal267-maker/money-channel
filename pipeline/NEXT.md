@@ -221,3 +221,4 @@
 - 129 online income ads (old 073): floodlit billboard at night, 43 s, 124 words, voice medium.en 12/12, -15.0 LUFS.
   Uploaded https://youtu.be/n0RxROrrBmQ, airs Sun 3 Jan 06:30 IST. Still open for Sun 3 Jan: 18:30 (old 061
   extended warranty) and 22:30 (new topic).
+- 130 extended warranty (old 061) started 25 Dec for Sun 3 Jan 18:30 IST.
