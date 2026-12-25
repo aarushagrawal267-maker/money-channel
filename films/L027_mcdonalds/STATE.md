@@ -4,10 +4,10 @@ Long cinematic film, 1920x1080, **8:01.2 (481.22 s)**, 116 lines, 1,364 spoken w
 Airs Wed 6 Jan 2027, 23:30 IST (a Short on Ray Kroc buying out the McDonald brothers airs Sat 2 Jan: the founder story is
 not retold here beyond one line on Harry Sonneborn's real-estate idea). Remake of the deleted long video `L016_mcdonalds`
 (owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
-**STATE: STAGE 2 DONE (25 Dec 2026).** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the
-scaffold and chapter 1. Stage 2: chapters 2 and 3 (lines 22-51) built, probed, stripped, drafted at 720p and reviewed (see
-"Done (stage 2)"). Next: stage 3 (chapters 4-5), stage 4 (chapter 6, the finale, continuity, sound, full render,
-thumbnail, pipeline files). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 3 DONE (25 Dec 2026).** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the
+scaffold and chapter 1. Stage 2: chapters 2 and 3 (lines 22-51). Stage 3: chapters 4 and 5 (lines 52-90) built, probed,
+stripped, drafted at 720p and reviewed (see "Done (stage 3)"). Next: stage 4 (chapter 6, the finale, continuity, sound,
+full render, thumbnail, pipeline files). Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -383,6 +383,185 @@ RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, and (planned, ch5) ONE PARKING SPACE =
   company-operated margin drop.
 - The 3A crane's jib sits near the frame top (about 7 % down; no text there); the space under it is the hook's working space.
 
+## Done (stage 3, 25 Dec 2026)
+
+- `facts.py`: a stage-3 block BELOW stage 2's (arithmetic on the verbatim figures only, every rounding asserted; the MODEL
+  BLOCK and the asserts of stages 1-2 untouched; `diff` of the first 471 lines against stage 2's copy: identical): ch4
+  `LAND_PARCELS` 56 / `BLDG_MODELS` 80 (ONE SQUARE = 1% OF THE SITES), `LEASE_YEARS` = `TERM_YEARS` (the old spec's [K25]
+  "restaurant leases generally 20 years") and `LEASE_S` ≈ 20 YEARS, `CONTROL_QUOTE` (the 10-K's words, [K25]), the 4D piles
+  `PPE_LAND_BLK` / `PPE_BOWN_BLK` / `PPE_BLEASE_BLK` / `PPE_EQOTH_BLK` (equipment + other = 3.413: `PPE_EQOTH_S` $3.4B, so the
+  four rounded piles 8.2 + 22.2 + 15.5 + 3.4 add to `PPE_COST_S` $49.3B: asserted), `ASSETS_BLK` 59.515 / `PPE_NET_BLK` 28.241 /
+  `HALF_BLK` (net property sits just under half: asserted), `DEPREC_S` $21.0B; ch5 `SPACE_S`, `EX_N` (400 = 16 + 40 + 16 + 328,
+  each × $10,000 asserted), `EX_CUT_S` 14% (4% + ≈ 10%), `EX_MCD_SPACES` 56, `MONTHS` 12 / `DAYS` 365 (the divisions asserted),
+  `US_FR_REV_S` $7.37B, `US_FR_SALES_S` $51.9B, `CONV_SALES_S` $93.8B, `CONV_RENT_S` ≈ 11%, `US_REST_S` 13,706, `US_FR_SHARE_S` 95%
+  (the average's base), `ROY_NEW_FROM` JAN 1, 2024 ([RD]), `AD_FDD_S` NOT LESS THAN 4% OF SALES ([FDD]'s wording),
+  `EX_SALES_LONG_S` $4,000,000, `SRC_HS_IDEA` (Kroc's book 1977, the Chicago Tribune obituary Oct 6, 1992: [HS]).
+  `python3 films/L027_mcdonalds/facts.py`: all asserts pass.
+- `items.py` (docstring updated; a stage-3 block at the end): `LotPlan`, `QuoteCard` + `CardBack`, `ParcelGrid`, `GroundPlate`,
+  `YearRoad`, `CarPark`, `Chip`, `Receipt`, `YearPlanner`, `PunchTicket` (a `Ticket` subclass), `draw_cost_icon` + `CostTray`;
+  `PaperTable` got ONE new optional argument `vals=[t per row]` (a row's value is a dotted blank until its t, then written in;
+  default None: chapters 1-3 draw exactly as before). Nothing else old changed.
+- `chapters/ch04.py`, `chapters/ch05.py` (each docstring lists its lots and hits).
+- `script.json` `hero` / `typed` of lines 52-90 rewritten to what is built (`scratchpad/L027/tools/heroes_s3.py`: text, spoken,
+  gap_after, id, fact_notes, title asserted unchanged; lines outside 52-90 byte-identical); `beats.md` re-made (`make_beats.py`:
+  0 warnings, 8:01.2). The lint caught the term sheet's ROYALTY row "4% OF SALES" (line 74 says "4% of sales"): now "4%".
+  `audio/timing.json` / `words.json` / takes untouched (md5 checked).
+- `photos.json`: R2 added (the franchise term sheet, a RECREATION, ch5 B); R0b's "what" / "where" name stage 3's drawn
+  explainers. Photos used so far: P01, P02, P03, P04, P05 (4A), P06 (5A). Free for chapter 6 / the finale: P07, P08, P09.
+- `LAYOUT.md`: ch4 / ch5 marked built, the photo table (P04-P06 used), the recreations line (R1b, R2).
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, travelled LEFT: 4A at x = 27,000 ... 4F at x = 0)
+- A (52-54), laid out at `L(52) − 0.6`: THE SITE: 1B's teal tag THE SITE · CHAPTER IV comes back on the property line of ONE
+  restaurant's lot, drawn as a cut-out of the town seen from above (`LotPlan`: building, drive-thru lane, two rows of parking
+  with model cars, two grey-card streets meeting at the corner, a plain grey pole sign, trees; no logo); dark tags BUILDING /
+  PARKING / CORNER (with pings) on "building" / "parking" / "corner"; on "owns" the property line is drawn over in teal and
+  the land takes a teal tint: THE SITE: MCDONALD'S, OWNED, OR LEASED LONG-TERM on "lease"; on "rents" a teal arrow RENT runs
+  FRANCHISEE (basswood) -> MCDONALD'S (teal); P05 (PHOTO: A MCDONALD'S (ILLUSTRATIVE)) right; notes A MODEL, NOT A REAL SITE ·
+  CONVENTIONAL FRANCHISES, SOURCE (10-K).
+- B (55-57) SONNEBORN'S ONE IDEA, type only: HARRY SONNEBORN · FIRST PRESIDENT · HIS IDEA; HOLD THE LAND (a teal parcel grows)
+  on "own", LEASE IT TO THE OPERATOR (a model on a teal plate) on "rent"; right a quote card lies FACE DOWN (`CardBack`: a teal
+  quote mark and a ?, no words) and turns over on "quote": F.HS_QUOTE in serif caps with F.SRC_HS in full ON the card (two lines:
+  WIDELY ATTRIBUTED TO HARRY SONNEBORN / NO PRIMARY RECORD FOUND), a teal highlighter over NO PRIMARY RECORD FOUND on "No"; WHAT
+  THE FILINGS SHOW + a teal arrow pointing on along the road (left) on "filings"; note HIS IDEA: `F.SRC_HS_IDEA`.
+- C (58-60) A LAND-PARCEL GRID: WHO OWNS THE SITES · ITS 'CONSOLIDATED MARKETS' · END OF 2025; 10 x 10 parcels from above with a
+  pale roof on each (ONE SQUARE = 1% OF ITS RESTAURANT SITES THERE); 56 parcels turn teal acrylic on "fifty-six" (THE LAND 56%
+  OWNED); 80 crisp white roofs set on on "eighty" (THE BUILDINGS 80% OWNED); a dashed teal lease line round the other 44 on
+  "leases" (WHERE IT LEASES); ≈ 20 YEARS on "twenty" (A TYPICAL LEASE); legend swatches; the 10-K's 'APPROXIMATELY'.
+- D (61-63) PROPERTY AT COST as a massing model on ONE scale (ONE BLOCK = $1 BILLION, block 88): LAND 8.2 teal blocks set down on
+  "eight" ($8.2B); BUILDINGS ON OWNED LAND 22.2 white blocks on "Twenty-two" ($22.2B), their teal ground plate lights on "owns";
+  BUILDINGS ON LEASED LAND 15.5 on "Fifteen" ($15.5B), a dashed teal lease plate on "leases"; EQUIPMENT & OTHER 3.4 grey (laid
+  out); ALL PROPERTY AT COST $49.3B (static).
+- E (64-65) A TOWER OF ALL ITS ASSETS: 59.5 foam blocks, 5 a floor (TOTAL ASSETS $59.5B); PROPERTY & EQUIPMENT, AT COST $49.3B,
+  − DEPRECIATION $21.0B on "depreciation"; on "twenty-eight" the bottom 28.2 light (white, teal outlines, a teal bracket) and
+  the rest turn grey card (OTHER ASSETS): $28.2B NET; on "half" a dashed teal HALF line across the tower: the lit part stops just
+  under it; 47% OF TOTAL ASSETS.
+- F (66-69) A ROAD OF YEARS, laid out at `E(65) − 0.2`: A FRANCHISE ON MCDONALD'S SITE · THE 10-K'S TERMS; 20 grey-card year
+  segments (YEAR 0 · 5 · 10 · 15 · YEAR 20) lying on the site's teal band; a basswood model car drives YEAR 0 -> YEAR 20 from
+  "franchise" to "years", each year's stud lighting teal behind it (the film's own lit route in miniature); THE FRANCHISE 20 YEARS
+  on "twenty"; TERM ENDS + a ping at YEAR 20 on "ends"; the teal band runs on past year 20 on "controls" (THE SITE STAYS WITH
+  MCDONALD'S + THE 10-K: 'MAINTAINS CONTROL OF THE UNDERLYING REAL ESTATE AND BUILDING'); three branches fork, each on teal:
+  SAME OWNER (the car drives on) on "same", A NEW FRANCHISEE (a white car) on "different", CLOSED (a barrier) on "close"; a teal
+  ? on "pay"; the arrow out LEFT on "after". Last key `E(69) − 0.15`. Then U4 (IV · THE LANDLORD / 56% OF THE LAND · 80% OF THE
+  BUILDINGS / IT KEEPS THE SITE AFTER 20 YEARS), J5.
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, travelled RIGHT: 5A at x = 0 ... 5F at x = 27,000)
+- A (70-72), laid out at `L(70) − 0.6`: a teal tag AN ILLUSTRATIVE EXAMPLE on "example"; P06 (PHOTO: A BURGER MEAL
+  (ILLUSTRATIVE)); $4M on "four" (OF SALES A YEAR); ≈ $3.99M on "average" (US FRANCHISED AVERAGE; the note works it out: US
+  FRANCHISEE SALES $51.9B ÷ 95% OF 13,706 US RESTAURANTS); right the restaurant's car park (`CarPark`, 400 spaces in 10 rows of
+  40, its building at the head): the stall lines are painted on on "million" (400 SPACES = $4M OF SALES · ONE SPACE = $10,000 OF
+  SALES); `F.EXAMPLE_NOTE` appears just after line 70 (it repeats "not one real restaurant": rule 5).
+- B (73-76) THE TERM SHEET, a RECREATION (`PaperTable` as a form filled in on the words): TERM 20 YEARS on "document", ROYALTY 4%
+  on "four", IF NEW, FROM JAN 1, 2024: 5% ROYALTY on "Five", ADVERTISING NOT LESS THAN 4% OF SALES on "four", INITIAL FEE $45,000
+  on "forty-five", RENT A % OF SALES on "Rent" (its row stays highlighted); right EACH A % OF SALES: three material chips set in
+  on their words: ROYALTY 4% (basswood, "royalty"), ADVERTISING 4%+ (grey, "advertising"), RENT ?% (teal, "Rent"), VARIES BY SITE on
+  "varies". The sources (`F.SRC_FDD` in two lines, 5%: `F.SRC_RD`) appear at `E(73) + 0.05` (they name the "franchise disclosure
+  document" that line 73 speaks).
+- C (77-80) AN ADDING-MACHINE TAPE (`Receipt`) prints the estimate line by line: TYPICAL RENT, ESTIMATED · US, 2025 (on arrival);
+  US FRANCHISED REVENUES $7.37B ("everything"), ÷ US FRANCHISEE SALES $51.9B ("came"), = FEES, AS A % OF SALES 14.2% ("fourteen"),
+  − ROYALTY 4% ("four"), = RENT ≈ 10% ("ten", highlighted); a rule, then CHECK · RENT, ALL MARKETS $10.4B ("rent"), ÷ SALES,
+  CONVENTIONAL FRANCHISES $93.8B ("was"), = RENT, AS A % OF THOSE SALES ≈ 11% ("eleven"); right TYPICAL RENT? on "typical", ≈ 10%
+  big on "ten" (RENT AS A % OF SALES), a teal ESTIMATE tag on "estimate", A CHECK ≈ 11% WORLDWIDE, 2025; `F.RENT_EST_NOTE`.
+- D (81-84) THE 400 SPACES PAINTED (5A's car park, big: stall 45 x 76; painted in COLUMN order so each cut reads as a band from
+  the left): 16 basswood on "royalty" ($160K on "sixty", ROYALTY 4% · 16 SPACES), 40 teal on "rent" ($400K on "four", RENT ≈ 10%
+  · 40 SPACES), 16 grey on "advertising" ($160K on "sixty", ADVERTISING 4% · 16 SPACES · FUNDS MARKETING), the other 328 marked
+  fresh white on "leaves" ($3.28M on "three", LEFT · 328 SPACES); a one-stall legend per row.
+- E (85-86) WHAT THE $4M RESTAURANT PAYS MCDONALD'S · ROYALTY + RENT: $560K A YEAR on "five"; a wall planner (`YearPlanner`, 12
+  month tiles) whose months get their teal (rent) + basswood (royalty) strips on "year" (TEAL = RENT / BASSWOOD = ROYALTY); ÷ 12
+  $46,667 A MONTH on "forty-seven" (one month lifts out on "month"); ÷ 365 $1,534 A DAY on "fifteen"; one day lights in the lifted
+  month on "every"; right 1B's teal ticket ≈ $1,500 A DAY · ONE EXAMPLE RESTAURANT · CHAPTER V is back from arrival (THE TICKET
+  FROM LOT 1B) and is PUNCHED on "fifteen" (`PunchTicket`: a hole, the paper disc pops away), CHECKED: $1,534 A DAY + a tick:
+  the tease paid off.
+- F (87-90), laid out at `E(86) − 0.2`: THE FRANCHISEE'S OWN COSTS · FROM THE $3.28M LEFT: a basswood-rimmed model tray
+  (`CostTray`) of plain costs, pale until their words: FOOD, CREW, UTILITIES, EQUIPMENT ("food" / "crew" / "utilities" /
+  "equipment"), PROPERTY TAXES, INSURANCE, UPKEEP, LOANS ("property" / "insurance" / "upkeep" / "loans"); right ITS CUT: 14% OF
+  SALES on "sales", TAKEN BEFORE ANY COSTS on "profit" (worded unlike line 89); COSTS UP (an arrow by the tray) on "rise"; ITS
+  14%: UNCHANGED on "shrink" (a ping on the 14%); a teal ? on "happens"; the arrow out RIGHT on "fall". Notes: THE 10-K:
+  FRANCHISEES GENERALLY COVER A SITE'S TAXES, INSURANCE, UPKEEP / AN ILLUSTRATIVE EXAMPLE · FOR EDUCATION ONLY · NOT INVESTMENT
+  ADVICE. Last key `E(90) − 0.15`. Then U5 (V · ONE RESTAURANT / $560K A YEAR · $1,534 A DAY / PAID ON SALES, NOT PROFIT,
+  engraved in the pause after line 90), J6 -> 6A (the ch6 placeholder).
+
+### Checked (stage 3, final code)
+- `out/contact_ch04.jpg` and `out/contact_ch05.jpg` (a still per line + the turns U3 -> J4 -> 4A, U4 -> J5 -> 5A, U5 -> J6 and the
+  hits); `out/strips_ch04.jpg` (the turn 3->4, A->B ... E->F, the turn 4->5) and `out/strips_ch05.jpg` (the turn 4->5, A->B ...
+  E->F, the turn 5->6 to the ch6 placeholder): every glide shows the town between two lots, motion-blurred, no empty frame; 4A
+  and 5A are not in the J holds; the joins are clean.
+- 720p drafts with voice: `out/draft_ch04.mp4` (192.5-268.0 s: U3, J4, chapter 4, U4, J5, 5A) and `out/draft_ch05.mp4`
+  (263.5-360.0 s: U4, J5, chapter 5, U5, J6, the ch6 placeholder), and frames pulled at the hit words (video time = film time −
+  t0): `out/draft_ch04_frames.jpg` (38) and `out/draft_ch05_frames.jpg` (55): every hit lands on its word.
+- Full-size frames looked at (1080p, `scratchpad/L027/s3/hd*.jpg`): every lot of both chapters.
+- `scratchpad/L027/tools/checks.py films/L027_mcdonalds 194 360 0.2`: 0 findings. `rule4.py ... 1 91`: ONE finding, deliberate:
+  line 56 vs `F.SRC_HS` (WIDELY ATTRIBUTED TO HARRY SONNEBORN repeats "widely attributed to" of "A famous quote is widely
+  attributed to him"); the brief requires the quote ONLY with `F.SRC_HS` in full beside / under it, so the honesty label wins (it
+  is ON the card, from the turn-over; before it the card is face down with no words, so line 55 is clean). U5's PAID ON SALES, NOT
+  PROFIT is engraved after line 90 and passes (lines 89-91 checked). An extended check that also reads PaperTable rows, tags,
+  tickets, chips and the tape with digits kept (`scratchpad/L027/s3/rule5x.py`) finds the same line 56 plus one false hit (the
+  advertising row's value, still a dotted blank during line 74). `make_beats.py`: 0 warnings.
+- Fixed after the passes: 4A's parking was squeezed under the drive-thru lane (now two rows right of the building), its photo
+  note and the RENT label overlapped the lines under them (re-spaced), the CORNER tag sat on the lot, not the corner (now on the
+  street corner), a note shrank to 18.7 px caps (shortened); 4B's quote ran into its rule (re-laid) and the face-down card's
+  words counted for line 55 (the back is now its own item with no words); 4D/4E's notes said "property and equipment" during line
+  64 (now PROPERTY & EQUIPMENT); 4E's tower was slim and pale and touched the header (5 a floor, lower; the other assets turn grey
+  card on "twenty-eight"); 4F's ? sat on the note and TERM ENDS on the fork (moved); 5A's ONE SPACE line touched the note (car
+  park smaller, building bigger); 5B's ROYALTY row echoed line 74 (now 4%); 5C's tape stood blank on arrival (its heading prints
+  first); 5E's punch and tick covered CHAPTER V on the ticket (the hole is in the top corner; the tick sits by CHECKED) and the
+  legend ran into CHECKED (two lines); 5F's icons were small and PROPERTY TAXES shrank (bigger tray and icons); 4F and 5F were
+  laid out mid-glide in view (now before the camera leaves the lot before).
+
+### What stage 4 must know (from stage 3)
+- Same key pattern as chapters 1-5 (first key `L(first) + 0.45`, last `E(last) − 0.15`, glides of about 1.0 s (1.45 s after
+  line 86's 0.9 s pause), holds drift zoom × 1.0 -> 1.036 and 10-35 px, `strength` 0.28). 6A sits 5,400 px from J6 (not in the J
+  hold): lay it out at `L(91) − 0.6`. A lot after a long pause should be laid out before the camera leaves the lot before
+  (`E(prev) − 0.2`), or it pops in during the glide.
+- Ch5 ends on "If costs rise, its cut doesn't shrink. So what happens when sales fall?" with a teal ?, ITS 14%: UNCHANGED and the
+  arrow out RIGHT; U5 engraves V · ONE RESTAURANT / $560K A YEAR · $1,534 A DAY / PAID ON SALES, NOT PROFIT. Ch6 A (2020 vs 2019:
+  own-restaurant sales −14% vs rent −9%) should answer the ? at once.
+- Callbacks set up in ch4-5 for ch6 / the finale: the teal site (4A's lot model, 4F's band that runs on past year 20) -> 6C's
+  minimum-rent floor / the finale's lit route (the land McDonald's holds); 5D's 400-space car park (16 / 40 / 16 / 328) and 5F's
+  14% -> 6F lesson three (4% + ≈ 10% + 4% = 18%: the 16 + 40 + 16 painted spaces = 72 of 400 = 18%: `F.EX_STACK_S`; a repaint of
+  the car park would be an honest callback); 5F's tray (plain costs) -> 6E (owners live on profit); 1B's ticket is now paid off
+  (5E): do not reuse it.
+- Colours used in ch4-5 (kept): TEAL ACRYLIC = rent and the land McDonald's holds (4A's land, 4C's owned parcels, 4D's land
+  blocks and owned-land plate, 4F's site band, 5B/5D's rent chip / spaces, 5E's rent strips); BASSWOOD = royalties and the
+  franchisee's side (5B/5D royalty, the franchisee's car in 4F, the cost tray's rim, FRANCHISEE in 4A); `white2` = its buildings
+  / property (4C's owned roofs, 4D's buildings, 4E's net property); GREY CARD = other (4D equipment & other, 4E other assets, 5B/5D
+  advertising); plain fresh white = what the franchisee has left (5D's 328 spaces). Dashed teal = a lease (4C, 4D).
+- Lot types used in ch4-5 (vary ch6): a site model of one lot + photo + tags (4A); a quote card turned over + type (4B); a
+  land-parcel grid (4C); a massing model on ground plates (4D); a tower of assets with a half line (4E); a road of years with a
+  fork (4F); photo + numbers + a car park laid out (5A); a form-like term sheet + material chips (5B); an adding-machine tape (5C);
+  a car park painted by material (5D); numbers + a wall planner + a punched ticket (5E); a tray of cost icons (5F). Also see the
+  ch1-3 list above.
+- New items cue their own sounds (stage 4's sound pass): `LotPlan` pencil (the teal property line), `QuoteCard` pop (the turn) +
+  marker (the highlighter), `ParcelGrid` ticks (land, roofs) + pencil (lease line), `GroundPlate` slide, `YearRoad` slide (the
+  car sets off) + pop per branch, `CarPark` slide (lines painted) + ticks per paint, `Chip` pop, `Receipt` ticks per printed line,
+  `YearPlanner` ticks / slide / pop, `PunchTicket` pop (the punch), `CostTray` pop per icon; `PaperTable` marker per highlight (as
+  before). Good fits for this world: a till's dot-matrix chatter for the tape, a spray-can hiss or a line-marking roll for the
+  car park, a ticket punch's click, a toy car's roll on the road of years, wooden clacks for blocks and icons set down.
+- Render speed (720p, 3 workers): ch4's 75.5 s (2,265 frames) in 208 s (3.7-3.8 frames/s a worker); ch5's 96.5 s (2,895 frames)
+  in 313 s (3.1-3.9 frames/s a worker); drafts 104 MB / 131 MB; probe sheets of 40-60 stills about 1-2 min; `checks.py` over 166 s a few seconds.
+- `ctx.W` substrings met (no clash): W(55, "own"), W(55, "rent") (not in "president"), W(56, "No"), W(61, "eight"), W(79, "ten"),
+  W(82, "four") / W(75, "four") / W(74, "four") (first "four" of each line), W(86, "every").
+
+### Unsure (stage 3)
+- Rule 5 vs the Sonneborn label: line 56 ("A famous quote is widely attributed to him") is spoken while F.SRC_HS (WIDELY
+  ATTRIBUTED TO HARRY SONNEBORN / NO PRIMARY RECORD FOUND) is on the card. The brief requires the quote only with F.SRC_HS in
+  full; the honesty label was kept word for word (the one deliberate rule-5 exception in lines 1-90). Worth a look by the owner.
+- 4C draws a dashed teal lease line round the 44 parcels McDonald's does not own (the voice: "On land McDonald's leases ...");
+  the old research gives only the 56% owned, so no "44%" is typed; the rest being leased is the natural reading of the 10-K's
+  owned-or-leased wording, not a separate figure.
+- `LEASE_YEARS` (≈ 20 YEARS, line 60) comes from the old spec's [K25] summary ("restaurant leases generally 20 years"), which has
+  no constant of its own in the model block; it is set equal to `TERM_YEARS` (also 20) with the source in a comment.
+- `CONTROL_QUOTE` and the 5F note (franchisees generally cover a site's taxes, insurance, upkeep) are the old spec's [K25]
+  summary of the 10-K's words (the old spec quoted "maintains control of the underlying real estate and building").
+- 4D shows equipment + other as one pile ($3.4B) so the four rounded piles add to the rounded $49.3B; 4E's grey part is all the
+  assets that are not net property (not itemised in the old research).
+- 5A's car park (400 spaces = $4M) and 5E's planner (each month's strip in the 400 : 160 rent : royalty split) are pictures of
+  the example's figures, not a real car park or monthly data; 5F's cost icons carry no figures (the old research left out
+  franchisee costs and profit on purpose).
+- 4B's sources (Ray Kroc's book, 1977; the Chicago Tribune obituary, Oct 6, 1992) are the old spec's [HS] note (secondary, via
+  Wikipedia), typed as `F.SRC_HS_IDEA`.
+- P05 (4A) and P06 (5A) show real signage / packaging (credited CC BY 2.0 photos); nothing is drawn as a logo; the lot model
+  and the restaurant roofs are generic.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
@@ -390,8 +569,8 @@ RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, and (planned, ch5) ONE PARKING SPACE =
 | 1 I Who runs the restaurants | `chapters/ch01.py` | 1-21 | 0.40 | 78.82 | 78.4 s | 224 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II Where the money comes from | `chapters/ch02.py` | 22-34 | 81.22 | 132.20 | 51.0 s | 142 | row 2 (y 2,700), left | BUILT (stage 2) |
 | 3 III What it keeps | `chapters/ch03.py` | 35-51 | 134.60 | 193.75 | 59.2 s | 174 | row 3 (y 5,400), right | BUILT (stage 2) |
-| 4 IV The landlord under the arches | `chapters/ch04.py` | 52-69 | 196.15 | 264.38 | 68.2 s | 216 | row 4 (y 8,100), left | placeholder (stage 3) |
-| 5 V One restaurant's checks | `chapters/ch05.py` | 70-90 | 266.78 | 356.51 | 89.7 s | 274 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 4 IV The landlord under the arches | `chapters/ch04.py` | 52-69 | 196.15 | 264.38 | 68.2 s | 216 | row 4 (y 8,100), left | BUILT (stage 3) |
+| 5 V One restaurant's checks | `chapters/ch05.py` | 70-90 | 266.78 | 356.51 | 89.7 s | 274 | row 5 (y 10,800), right | BUILT (stage 3) |
 | 6 VI When sales fall | `chapters/ch06.py` | 91-114 | 358.91 | 462.42 | 103.5 s | 316 | row 6 (y 13,500), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 115-116 | 465.62 | 472.05 | 6.4 s + 9.17 s tail (end 481.22) | 18 | U6, then the lift-off to the whole model | placeholder (stage 4) |
 
@@ -467,9 +646,10 @@ Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304
 (+ `checks_lib.py`), `strips.py PROJECT OUT t0:t1[:n] ...`, `stills.py PROJECT OUTPREFIX t,t,... [size]`, `frames.py VIDEO
 OUT t,t,... [cols] [labels]`, `medium_check.py` (Whisper medium.en, beam 5), `name_test.py` (pronunciation tests),
 `make_meta.py` (writes meta.json and measures the description as `pipeline/upload.py` builds it), `set_tail.py`,
-`heroes_s1.py`, `heroes_s2.py` (lines 22-51), `make_est.py` (a scratch copy with an estimated timing). Stage 2's stills, its
+`heroes_s1.py`, `heroes_s2.py` (lines 22-51), `heroes_s3.py` (lines 52-90), `make_est.py` (a scratch copy with an estimated timing). Stage 2's stills, its
 backups of the stage-1 files and its logs are in `scratchpad/L027/s2/` (`tw.py SIZE 'TEXT'` measures Bebas Neue widths). `scratchpad/L027/make_script.py` + `notes.json`
-wrote script.json (do NOT re-run for text: the voice is frozen).
+wrote script.json (do NOT re-run for text: the voice is frozen). Stage 3's stills, logs, backups of the stage-2 files
+and `rule5x.py` (rule 5 incl. paper / tags / tickets, digits kept) are in `scratchpad/L027/s3/`.
 
 ## Known quirks and traps
 
@@ -494,8 +674,8 @@ wrote script.json (do NOT re-run for text: the voice is frozen).
       and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
       drafts with their frames; hero / typed of lines 22-51; photos.json (P04, R1b); STATE.md updated (25 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, drafts; hero / typed of lines 52-90;
-      photos.json R2 (the term sheet); STATE.md updated.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts with their frames; hero / typed of lines 52-90; photos.json R2 (the term sheet); STATE.md updated (25 Dec 2026).
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects and a score made for this world, the
       voice-first guard), full 1080p render and review, captions (the end-screen caption placement as L025 / L026's
       `burn_captions_end.py`), `credits.md`, `meta.json` `thumb_t` and the description, `tools/film_spec.py`.

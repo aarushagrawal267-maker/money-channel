@@ -469,3 +469,58 @@ TOTAL_MARGIN_S = B(TOTAL_MARGIN)                       # "$15.4B": all restauran
 assert TOTAL_MARGIN_S == "$15.4B"
 assert abs(fr_share_margin + CO_MARGIN / TOTAL_MARGIN - 1) < 1e-3
 MARGIN_NOTE_NP = MARGIN_NOTE + " · NOT NET PROFIT"      # restaurant margins are before office costs, interest and tax
+
+# ==================================================================== film-only checks (stage 3, 25 Dec 2026: chapters IV-V)
+# Arithmetic on the figures above only (no new source); every rounding the screen shows is asserted here.
+# ---- chapter 4 (IV · THE LANDLORD UNDER THE ARCHES)
+LAND_PARCELS = round(LAND_OWNED * 100)                 # 4C: 10 x 10 parcels, ONE PARCEL = 1% OF THE SITES: 56 teal
+BLDG_MODELS = round(BLDG_OWNED * 100)                  # 4C: 80 of the 100 buildings owned
+assert (LAND_PARCELS, BLDG_MODELS) == (56, 80) and LAND_S == "56%" and BLDG_S == "80%"
+LEASE_YEARS = TERM_YEARS                               # [K25] (old spec docstring): "restaurant leases generally 20 years",
+LEASE_S = "≈ " + f"{LEASE_YEARS} YEARS"                # the same 20 as the franchise term (line 60 "around twenty years")
+assert LEASE_YEARS == 20 and LEASE_S == "≈ 20 YEARS"
+CONTROL_QUOTE = "'MAINTAINS CONTROL OF THE UNDERLYING REAL ESTATE AND BUILDING'"   # [K25] the 10-K's words (old spec docstring)
+# 4D: property at cost on ONE scale (ONE BLOCK = $1 BILLION)
+PPE_LAND_BLK, PPE_BOWN_BLK, PPE_BLEASE_BLK = blocks(PPE["land"]), blocks(PPE["bldg_owned_land"]), blocks(PPE["bldg_leased_land"])
+PPE_EQOTH = PPE["equipment"] + PPE["other"]            # equipment, signs, seating + other: shown as one pile
+PPE_EQOTH_BLK = blocks(PPE_EQOTH)                      # 3.413
+PPE_EQOTH_S, PPE_COST_S = B(PPE_EQOTH), B(PPE_COST)    # "$3.4B", "$49.3B"
+assert (PPE_EQOTH_S, PPE_COST_S) == ("$3.4B", "$49.3B")
+assert abs(PPE_LAND_BLK + PPE_BOWN_BLK + PPE_BLEASE_BLK + PPE_EQOTH_BLK - blocks(PPE_COST)) < 1e-9
+assert round(sum(round(blocks(v), 1) for v in (PPE["land"], PPE["bldg_owned_land"], PPE["bldg_leased_land"], PPE_EQOTH)), 1) \
+    == round(PPE_COST / 1e3, 1)                        # the four rounded piles (8.2 + 22.2 + 15.5 + 3.4) add to the rounded total
+# 4E: net property in a tower of all assets (ONE BLOCK = $1 BILLION)
+ASSETS_BLK, PPE_NET_BLK = blocks(ASSETS), blocks(PPE_NET)   # 59.515, 28.241
+HALF_BLK = ASSETS_BLK / 2                              # the half-height line: 29.76
+assert PPE_NET_BLK < HALF_BLK and PPE_NET_BLK / ASSETS_BLK == ppe_share_assets   # "nearly half": just under the line
+DEPREC_S = B(PPE_COST - PPE_NET)                       # "$21.0B" of depreciation (at cost $49.3B -> net $28.2B)
+assert DEPREC_S == "$21.0B"
+# ---- chapter 5 (V · ONE RESTAURANT'S CHECKS): the illustrative example
+SPACE_S = "ONE SPACE = " + USD(SPACE) + " OF SALES"   # "ONE SPACE = $10,000 OF SALES"
+assert SPACE_S == "ONE SPACE = $10,000 OF SALES"
+EX_N = {k: int(v) for k, v in EX_SPACES.items()}       # 400 = 16 + 40 + 16 + 328 spaces
+assert EX_N["royalty"] + EX_N["rent"] + EX_N["ads"] + EX_N["left"] == EX_N["sales"] == 400
+assert EX_N["royalty"] * SPACE == ex_royalty and EX_N["rent"] * SPACE == ex_rent and EX_N["ads"] * SPACE == ex_ads
+assert EX_N["left"] * SPACE == ex_left
+EX_CUT = ex_to_mcd / EX_SALES                          # McDonald's part: 4% royalty + ≈ 10% rent = 14% of sales
+EX_CUT_S = PCT(EX_CUT)
+assert EX_CUT_S == "14%" and abs(EX_CUT - (ROYALTY_OLD + EX_RENT_RATE)) < 1e-12
+EX_MCD_SPACES = EX_N["royalty"] + EX_N["rent"]         # 56 spaces = $560K
+assert EX_MCD_SPACES * SPACE == ex_to_mcd
+MONTHS, DAYS = 12, 365                                 # a year
+assert ex_month == ex_to_mcd / MONTHS and ex_day == ex_to_mcd / DAYS
+US_FR_REV_S = B(US_FR_REV, 2)                          # "$7.37B": everything US franchisees paid McDonald's, 2025
+US_FR_SALES_S = B(US_FR_SALES)                         # "$51.9B": US franchisees' sales, 2025
+CONV_SALES_S = B(CONV_SALES)                           # "$93.8B": conventional franchisees' sales (all markets), 2025
+CONV_RENT_S = "≈ " + PCT(conv_rent_rate)               # "≈ 11%" (line 80's cross-check)
+assert (US_FR_REV_S, US_FR_SALES_S, CONV_SALES_S, CONV_RENT_S) == ("$7.37B", "$51.9B", "$93.8B", "≈ 11%")
+assert f"{(US_FR_REV / US_FR_SALES) * 100:.1f}%" == US_FEE_S == "14.2%"
+US_REST_S, US_FR_SHARE_S = N(US_RESTAURANTS), PCT(US_FR_SHARE)   # "13,706" US restaurants, "95%" franchised (the average's base)
+assert (US_REST_S, US_FR_SHARE_S) == ("13,706", "95%") and f"${us_avg_sales / 1e6:.2f}M" == US_AVG_S
+ROY_NEW_FROM = "JAN 1, 2024"                           # [RD]: 5% for new US franchised restaurants from Jan 1, 2024
+AD_FDD_S = "NOT LESS THAN " + AD_S + " OF SALES"       # [FDD]: advertising "not less than 4%" of gross sales
+assert AD_FDD_S == "NOT LESS THAN 4% OF SALES"
+EX_SALES_LONG_S = USD(EX_SALES)                        # "$4,000,000" (= 400 spaces x $10,000)
+assert EX_SALES_LONG_S == "$4,000,000" and EX_N["sales"] * SPACE == EX_SALES and EX_SALES_S == "$4M"
+assert abs(ex_day - 1_500) < 50                         # 1B's ticket "≈ $1,500 A DAY" is $1,534 (punched on lot 5E)
+SRC_HS_IDEA = "RAY KROC, 'GRINDING IT OUT' (1977) · CHICAGO TRIBUNE OBITUARY (OCT 6, 1992)"   # [HS]: his idea, first president

@@ -390,129 +390,129 @@
      "id": 52,
      "text": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
      "spoken": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
-     "hero": "ch4 A: P01 again / a model of one restaurant lot (plan)",
-     "typed": ""
+     "hero": "ch4 A (lot 4A): THE SITE (1B's teal tag THE SITE · CHAPTER IV is back): ONE restaurant's lot as a site model from above (the building, a drive-thru lane, parking, two streets at the corner, a plain pole sign; no logo); dark tags BUILDING / PARKING / CORNER on 'building' / 'parking' / 'corner'; P05 (a restaurant building, a photo) right",
+     "typed": "THE SITE · CHAPTER IV · BUILDING · PARKING · CORNER · PHOTO: A MCDONALD'S (ILLUSTRATIVE) · A MODEL, NOT A REAL SITE · CONVENTIONAL FRANCHISES · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026"
     },
     {
      "id": 53,
      "text": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
      "spoken": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
-     "hero": "ch4 A: the site in teal (plan)",
-     "typed": ""
+     "hero": "ch4 A: on 'owns' the property line is drawn over in teal and the land takes a teal tint: THE SITE: MCDONALD'S; OWNED, OR LEASED LONG-TERM on 'lease'",
+     "typed": "THE SITE: MCDONALD'S · OWNED, OR LEASED LONG-TERM"
     },
     {
      "id": 54,
      "text": "And it rents the site to the franchisee.",
      "spoken": "And it rents the site to the franchisee.",
-     "hero": "ch4 A: rent arrow (plan)",
-     "typed": ""
+     "hero": "ch4 A: on 'rents' a teal arrow RENT runs FRANCHISEE -> MCDONALD'S (FRANCHISEE lights on 'franchisee')",
+     "typed": "FRANCHISEE · RENT · MCDONALD'S"
     },
     {
      "id": 55,
      "text": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
      "spoken": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
-     "hero": "ch4 B: SONNEBORN · FIRST PRESIDENT (plan)",
-     "typed": ""
+     "hero": "ch4 B (lot 4B): type only, no photo: HARRY SONNEBORN · FIRST PRESIDENT · HIS IDEA; HOLD THE LAND (a teal parcel) on 'own', LEASE IT TO THE OPERATOR (a model on a teal plate) on 'rent'; a quote card lies face down right (no words on its back)",
+     "typed": "HARRY SONNEBORN · FIRST PRESIDENT · HIS IDEA · HOLD THE LAND · LEASE IT TO THE OPERATOR · HIS IDEA: RAY KROC, 'GRINDING IT OUT' (1977) · CHICAGO TRIBUNE OBITUARY (OCT 6, 1992)"
     },
     {
      "id": 56,
      "text": "A famous quote is widely attributed to him. No original record of it has been found.",
      "spoken": "A famous quote is widely attributed to him. No original record of it has been found.",
-     "hero": "ch4 B: the quote on screen with WIDELY ATTRIBUTED TO HARRY SONNEBORN · NO PRIMARY RECORD FOUND (plan)",
-     "typed": "WIDELY ATTRIBUTED TO HARRY SONNEBORN · NO PRIMARY RECORD FOUND",
+     "hero": "ch4 B: the card turns over on 'quote': the quote (F.HS_QUOTE) with F.SRC_HS in full ON the card (two lines); a teal highlighter on NO PRIMARY RECORD FOUND on 'No'",
+     "typed": "WE ARE NOT TECHNICALLY IN THE FOOD BUSINESS. WE ARE IN THE REAL ESTATE BUSINESS. · WIDELY ATTRIBUTED TO HARRY SONNEBORN · NO PRIMARY RECORD FOUND",
      "gap_after": 0.6
     },
     {
      "id": 57,
      "text": "The filings are clearer.",
      "spoken": "The filings are clearer.",
-     "hero": "ch4 C (plan)",
-     "typed": ""
+     "hero": "ch4 B: WHAT THE FILINGS SHOW and a teal arrow pointing on along the road (left) on 'filings'",
+     "typed": "WHAT THE FILINGS SHOW"
     },
     {
      "id": 58,
      "text": "In the markets it manages directly, McDonald's owns about 56% of the land under its restaurants.",
      "spoken": "In the markets it manages directly, McDonald's owns about fifty-six percent of the land under its restaurants.",
-     "hero": "ch4 C: 56% OF THE LAND (plan)",
-     "typed": "56%"
+     "hero": "ch4 C (lot 4C): WHO OWNS THE SITES · ITS 'CONSOLIDATED MARKETS' · END OF 2025: a 10 x 10 grid of land parcels with a roof on each (ONE SQUARE = 1% OF ITS RESTAURANT SITES THERE); 56 parcels turn teal acrylic on 'fifty-six': THE LAND 56% OWNED",
+     "typed": "WHO OWNS THE SITES · ITS 'CONSOLIDATED MARKETS' · END OF 2025 · THE LAND · 56% · OWNED · ONE SQUARE = 1% OF ITS RESTAURANT SITES THERE · THE 10-K: 'APPROXIMATELY' 56% AND 80% · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · LAND AND BUILDINGS OWNED, LEASES"
     },
     {
      "id": 59,
      "text": "And about 80% of the buildings.",
      "spoken": "And about eighty percent of the buildings.",
-     "hero": "ch4 C: 80% OF THE BUILDINGS (plan)",
-     "typed": "80%"
+     "hero": "ch4 C: 80 white roofs set on on 'eighty': THE BUILDINGS 80% OWNED",
+     "typed": "THE BUILDINGS · 80% · OWNED"
     },
     {
      "id": 60,
      "text": "On land McDonald's leases, the lease usually runs around twenty years.",
      "spoken": "On land McDonald's leases, the lease usually runs around twenty years.",
-     "hero": "ch4 C: LEASES ≈ 20 YEARS (plan)",
-     "typed": ""
+     "hero": "ch4 C: a dashed teal lease line round the other 44 parcels on 'leases' (WHERE IT LEASES); ≈ 20 YEARS lands on 'twenty' (A TYPICAL LEASE)",
+     "typed": "WHERE IT LEASES · ≈ 20 YEARS · A TYPICAL LEASE"
     },
     {
      "id": 61,
      "text": "On the balance sheet, at original cost: $8.2 billion of land.",
      "spoken": "On the balance sheet, at original cost: eight point two billion dollars of land.",
-     "hero": "ch4 D: LAND $8.2B (plan)",
-     "typed": "$8.2B"
+     "hero": "ch4 D (lot 4D): PROPERTY AT COST · BALANCE SHEET, END OF 2025: a massing model on ONE scale (ONE BLOCK = $1 BILLION); LAND: 8.2 teal blocks set down on 'eight', $8.2B; EQUIPMENT & OTHER $3.4B (grey) laid out; ALL PROPERTY AT COST $49.3B",
+     "typed": "PROPERTY AT COST · BALANCE SHEET, END OF 2025 · $8.2B · LAND · BUILDINGS · ON OWNED LAND · BUILDINGS · ON LEASED LAND · $3.4B · EQUIPMENT · & OTHER · ALL PROPERTY AT COST · $49.3B · ONE BLOCK = $1 BILLION · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · PROPERTY & EQUIPMENT AT COST, BEFORE DEPRECIATION"
     },
     {
      "id": 62,
      "text": "$22.2 billion of buildings on land it owns.",
      "spoken": "Twenty-two point two billion of buildings on land it owns.",
-     "hero": "ch4 D: $22.2B (plan)",
+     "hero": "ch4 D: BUILDINGS ON OWNED LAND: 22.2 white blocks on 'Twenty-two', $22.2B; their teal ground plate lights on 'owns'",
      "typed": "$22.2B"
     },
     {
      "id": 63,
      "text": "$15.5 billion of buildings on land it leases.",
      "spoken": "Fifteen and a half billion of buildings on land it leases.",
-     "hero": "ch4 D: $15.5B (plan)",
+     "hero": "ch4 D: BUILDINGS ON LEASED LAND: 15.5 white blocks on 'Fifteen', $15.5B; a dashed teal lease plate under them on 'leases'",
      "typed": "$15.5B"
     },
     {
      "id": 64,
      "text": "After depreciation, property and equipment is on the books at $28.2 billion.",
      "spoken": "After depreciation, property and equipment is on the books at twenty-eight point two billion dollars.",
-     "hero": "ch4 E: $28.2B NET (plan)",
-     "typed": "$28.2B"
+     "hero": "ch4 E (lot 4E): PROPERTY VS ALL ASSETS · END OF 2025: a tower of all its assets (59.5 blocks, 5 a floor; TOTAL ASSETS $59.5B); AT COST $49.3B, − DEPRECIATION $21.0B on 'depreciation'; on 'twenty-eight' the bottom 28.2 light (white, teal outlines, a teal bracket) and the rest turn grey (OTHER ASSETS): $28.2B NET",
+     "typed": "PROPERTY VS ALL ASSETS · END OF 2025 · PROPERTY & EQUIPMENT · LAND · BUILDINGS · EQUIPMENT · AT COST $49.3B · − DEPRECIATION $21.0B · $28.2B · NET · OTHER ASSETS · TOTAL ASSETS · $59.5B · ONE BLOCK = $1 BILLION · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · NET PROPERTY & EQUIPMENT ÷ TOTAL ASSETS"
     },
     {
      "id": 65,
      "text": "Nearly half of all its assets.",
      "spoken": "Nearly half of all its assets.",
-     "hero": "ch4 E: 47% OF $59.5B (plan)",
-     "typed": "47%",
+     "hero": "ch4 E: a dashed teal HALF line across the tower on 'half': the lit part stops just under it; 47% lands (OF TOTAL ASSETS)",
+     "typed": "HALF · 47% · OF TOTAL ASSETS",
      "gap_after": 0.6
     },
     {
      "id": 66,
      "text": "And here's the clever part. A franchise usually lasts twenty years.",
      "spoken": "And here's the clever part. A franchise usually lasts twenty years.",
-     "hero": "ch4 F: a 20-year timeline (plan)",
-     "typed": ""
+     "hero": "ch4 F (lot 4F): A FRANCHISE ON MCDONALD'S SITE · THE 10-K'S TERMS: a road of 20 grey-card year segments (YEAR 0 ... YEAR 20) on the site's teal band; a basswood car drives YEAR 0 -> YEAR 20 from 'franchise' to 'years', the studs lighting behind it; THE FRANCHISE, 20 YEARS on 'twenty'",
+     "typed": "A FRANCHISE ON MCDONALD'S SITE · THE 10-K'S TERMS · THE FRANCHISE · 20 YEARS · YEAR 0 · 5 · 10 · 15 · YEAR 20 · ONE SEGMENT = ONE YEAR · FRANCHISE ARRANGEMENTS: GENERALLY 20 YEARS · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026"
     },
     {
      "id": 67,
      "text": "When it ends, McDonald's still controls the land and the building.",
      "spoken": "When it ends, McDonald's still controls the land and the building.",
-     "hero": "ch4 F (plan)",
-     "typed": ""
+     "hero": "ch4 F: TERM ENDS on 'ends' (a ping at YEAR 20); the teal band runs on past year 20 on 'controls': THE SITE STAYS WITH MCDONALD'S, the 10-K's words",
+     "typed": "TERM ENDS · THE SITE STAYS WITH MCDONALD'S · THE 10-K: 'MAINTAINS CONTROL OF THE UNDERLYING REAL ESTATE AND BUILDING'"
     },
     {
      "id": 68,
      "text": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
      "spoken": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
-     "hero": "ch4 F: three options (plan)",
-     "typed": ""
+     "hero": "ch4 F: three branches fork, each on teal: SAME OWNER (the car drives on) on 'same', A NEW FRANCHISEE (a white car) on 'different', CLOSED (a barrier) on 'close'",
+     "typed": "SAME OWNER · A NEW FRANCHISEE · CLOSED"
     },
     {
      "id": 69,
      "text": "So what does one restaurant actually pay, year after year?",
      "spoken": "So what does one restaurant actually pay, year after year?",
-     "hero": "ch4 F: ? and the arrow out (left) into the turn (plan)",
-     "typed": "",
+     "hero": "ch4 F: a teal ? on 'pay'; the teal arrow out LEFT along the road on 'after', into the turn (U4: IV · THE LANDLORD / 56% OF THE LAND · 80% OF THE BUILDINGS / IT KEEPS THE SITE AFTER 20 YEARS, then J5)",
+     "typed": "?",
      "gap_after": 2.4
     }
    ]
@@ -524,149 +524,149 @@
      "id": 70,
      "text": "Here's an example. It's illustrative, not one real restaurant.",
      "spoken": "Here's an example. It's illustrative, not one real restaurant.",
-     "hero": "ch5 A: AN ILLUSTRATIVE EXAMPLE (plan)",
-     "typed": ""
+     "hero": "ch5 A (lot 5A): AN ILLUSTRATIVE EXAMPLE (a teal tag on 'example'); P06 (a burger meal, a photo); $?M and ≈ $?.??M laid out; the restaurant's car park of 400 spaces (asphalt, its building at the head); EXAMPLE_NOTE appears after this line",
+     "typed": "AN ILLUSTRATIVE EXAMPLE · PHOTO: A BURGER MEAL (ILLUSTRATIVE) · AVERAGE: US FRANCHISEE SALES $51.9B ÷ 95% OF 13,706 US RESTAURANTS · MCDONALD'S 10-K · 2025"
     },
     {
      "id": 71,
      "text": "Picture a US McDonald's selling $4 million of food a year.",
      "spoken": "Picture a US McDonald's selling four million dollars of food a year.",
-     "hero": "ch5 A: $4M; P06 (a meal, a photo); a model lot of 400 parking spaces (ONE SPACE = $10,000 OF SALES) (plan)",
-     "typed": "$4M"
+     "hero": "ch5 A: $4M lands on 'four' (OF SALES A YEAR); the car park's 400 stall lines are painted on on 'million': 400 SPACES = $4M OF SALES · ONE SPACE = $10,000 OF SALES",
+     "typed": "$4M · OF SALES A YEAR · 400 SPACES = $4M OF SALES · ONE SPACE = $10,000 OF SALES · AN ILLUSTRATIVE EXAMPLE, NOT ONE REAL RESTAURANT"
     },
     {
      "id": 72,
      "text": "That's close to the average for a franchised US restaurant, based on the annual report.",
      "spoken": "That's close to the average for a franchised US restaurant, based on the annual report.",
-     "hero": "ch5 A: US AVERAGE ≈ $3.99M (plan)",
-     "typed": "$3.99M"
+     "hero": "ch5 A: ≈ $3.99M lands on 'average': US FRANCHISED AVERAGE (worked out in the note)",
+     "typed": "≈ $3.99M · US FRANCHISED AVERAGE"
     },
     {
      "id": 73,
      "text": "The typical terms come from summaries of McDonald's franchise disclosure document.",
      "spoken": "The typical terms come from summaries of McDonald's franchise disclosure document.",
-     "hero": "ch5 B: a franchise term sheet, RECREATION (plan)",
-     "typed": "RECREATION"
+     "hero": "ch5 B (lot 5B): the franchise term sheet, a RECREATION (a form filled in on the words): TERM 20 YEARS on 'document'; right three material chips laid out pale (EACH A % OF SALES); the sources appear after this line (they name the document)",
+     "typed": "FRANCHISE TERMS, US · RECREATION · AS SUMMARISED · SOURCES BELOW · TERM · 20 YEARS · ROYALTY · IF NEW, FROM JAN 1, 2024 · ADVERTISING · INITIAL FEE · RENT · EACH A % OF SALES"
     },
     {
      "id": 74,
      "text": "A royalty of 4% of sales for most existing US restaurants. 5% for new ones since 2024.",
      "spoken": "A royalty of four percent of sales for most existing US restaurants. Five percent for new ones since twenty twenty-four.",
-     "hero": "ch5 B: 4% · 5% IF NEW (plan)",
-     "typed": "4% · 5%"
+     "hero": "ch5 B: ROYALTY 4% written on 'four' (the basswood chip ROYALTY 4% on 'royalty'); IF NEW, FROM JAN 1, 2024: 5% ROYALTY on 'Five'",
+     "typed": "4% · ROYALTY 4% · 5% ROYALTY · SOURCE: FRANCHISE DISCLOSURE DOCUMENT, AS SUMMARISED BY ENTREPRENEUR (JUL 31, 2024) AND FRANCHISE CHATTER (2026) · 5%: RESTAURANT DIVE · SEP 22, 2023"
     },
     {
      "id": 75,
      "text": "At least 4% for advertising. And a $45,000 fee at the start.",
      "spoken": "At least four percent for advertising. And a forty-five thousand dollar fee at the start.",
-     "hero": "ch5 B: 4%+ · $45,000 (plan)",
-     "typed": "4%+ · $45,000"
+     "hero": "ch5 B: ADVERTISING: NOT LESS THAN 4% OF SALES on 'four' (the grey chip ADVERTISING 4%+ on 'advertising'); INITIAL FEE $45,000 on 'forty-five'",
+     "typed": "NOT LESS THAN 4% OF SALES · ADVERTISING 4%+ · $45,000"
     },
     {
      "id": 76,
      "text": "Rent is also a share of sales, and it varies a lot by site.",
      "spoken": "Rent is also a share of sales, and it varies a lot by site.",
-     "hero": "ch5 B: RENT: ? (plan)",
-     "typed": ""
+     "hero": "ch5 B: RENT: A % OF SALES written on 'Rent' (its row stays highlighted), the teal chip RENT ?% lights; VARIES BY SITE on 'varies'",
+     "typed": "A % OF SALES · RENT ?% · VARIES BY SITE"
     },
     {
      "id": 77,
      "text": "So how much rent is typical?",
      "spoken": "So how much rent is typical?",
-     "hero": "ch5 C (plan)",
-     "typed": ""
+     "hero": "ch5 C (lot 5C): an adding-machine tape (TYPICAL RENT, ESTIMATED · US, 2025); right TYPICAL RENT? lights on 'typical', ≈ ??% laid out; RENT_EST_NOTE",
+     "typed": "TYPICAL RENT, ESTIMATED · US, 2025 · TYPICAL RENT? · ESTIMATE: US FEES 14.2% OF US FRANCHISEE SALES − 4% ROYALTY · REAL RENT VARIES BY SITE · SOURCE: MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · US FRANCHISED REVENUES AND SALES, RENTS"
     },
     {
      "id": 78,
      "text": "In the US, everything franchisees paid McDonald's came to about 14.2% of their sales.",
      "spoken": "In the US, everything franchisees paid McDonald's came to about fourteen point two percent of their sales.",
-     "hero": "ch5 C: $7.37B ÷ $51.9B = 14.2% (plan)",
-     "typed": "14.2%"
+     "hero": "ch5 C: the tape prints US FRANCHISED REVENUES $7.37B on 'everything', ÷ US FRANCHISEE SALES $51.9B on 'came', = FEES, AS A % OF SALES 14.2% on 'fourteen'",
+     "typed": "US FRANCHISED REVENUES $7.37B · ÷ US FRANCHISEE SALES $51.9B · = FEES, AS A % OF SALES 14.2%"
     },
     {
      "id": 79,
      "text": "Take out a 4% royalty, and rent is roughly 10%. That's an estimate, not a quoted rate.",
      "spoken": "Take out a four percent royalty, and rent is roughly ten percent. That's an estimate, not a quoted rate.",
-     "hero": "ch5 C: − 4% ≈ 10% ESTIMATE (plan)",
-     "typed": "≈ 10%"
+     "hero": "ch5 C: − ROYALTY 4% on 'four'; = RENT ≈ 10% on 'ten' (highlighted) and ≈ 10% lands big right (RENT AS A % OF SALES); a teal ESTIMATE tag on 'estimate'",
+     "typed": "− ROYALTY 4% · = RENT ≈ 10% · ≈ 10% · RENT AS A % OF SALES · ESTIMATE"
     },
     {
      "id": 80,
      "text": "As a cross-check, rent worldwide was about 11% of conventional franchisees' sales.",
      "spoken": "As a cross-check, rent worldwide was about eleven percent of conventional franchisees' sales.",
-     "hero": "ch5 C: $10.4B ÷ $93.8B ≈ 11% (plan)",
-     "typed": "≈ 11%"
+     "hero": "ch5 C: the tape prints the check: CHECK · RENT, ALL MARKETS $10.4B ('rent'), ÷ SALES, CONVENTIONAL FRANCHISES $93.8B ('was'), = RENT, AS A % OF THOSE SALES ≈ 11% ('eleven'); A CHECK ≈ 11% WORLDWIDE, 2025 right",
+     "typed": "CHECK · RENT, ALL MARKETS $10.4B · ÷ SALES, CONVENTIONAL FRANCHISES $93.8B · = RENT, AS A % OF THOSE SALES ≈ 11% · A CHECK · ≈ 11% · WORLDWIDE, 2025"
     },
     {
      "id": 81,
      "text": "So, for this $4 million restaurant: a 4% royalty is $160,000.",
      "spoken": "So, for this four million dollar restaurant: a four percent royalty is a hundred and sixty thousand dollars.",
-     "hero": "ch5 D: 16 spaces = $160K (plan)",
-     "typed": "$160K"
+     "hero": "ch5 D (lot 5D): THE $4M RESTAURANT · ONE SPACE = $10,000 OF SALES: 5A's car park, big (400 spaces in 10 rows of 40); 16 spaces painted basswood on 'royalty', $160K on 'sixty' (ROYALTY 4% · 16 SPACES); a legend stall per row",
+     "typed": "THE $4M RESTAURANT · ONE SPACE = $10,000 OF SALES · $160K · ROYALTY 4% · 16 SPACES · AN ILLUSTRATIVE EXAMPLE, NOT ONE REAL RESTAURANT · RENT ≈ 10% IS AN ESTIMATE · ONE SPACE = 1/400 OF $4,000,000 IN SALES · TERMS: FDD SUMMARIES (ENTREPRENEUR, FRANCHISE CHATTER)"
     },
     {
      "id": 82,
      "text": "About 10% rent: $400,000.",
      "spoken": "About ten percent rent: four hundred thousand.",
-     "hero": "ch5 D: 40 spaces = $400K (plan)",
-     "typed": "$400K"
+     "hero": "ch5 D: 40 spaces painted teal on 'rent', $400K on 'four' (RENT ≈ 10% · 40 SPACES)",
+     "typed": "$400K · RENT ≈ 10% · 40 SPACES"
     },
     {
      "id": 83,
      "text": "4% for advertising: another $160,000, which funds marketing.",
      "spoken": "Four percent for advertising: another hundred and sixty thousand, which funds marketing.",
-     "hero": "ch5 D: 16 spaces = $160K (plan)",
-     "typed": "$160K"
+     "hero": "ch5 D: 16 spaces painted grey on 'advertising', $160K on 'sixty' (ADVERTISING 4% · 16 SPACES · FUNDS MARKETING)",
+     "typed": "$160K · ADVERTISING 4% · 16 SPACES · FUNDS MARKETING"
     },
     {
      "id": 84,
      "text": "That leaves about $3.28 million for everything else.",
      "spoken": "That leaves about three point two eight million for everything else.",
-     "hero": "ch5 D: 328 spaces = $3.28M (plan)",
-     "typed": "$3.28M"
+     "hero": "ch5 D: the other 328 spaces marked fresh white on 'leaves', $3.28M on 'three' (LEFT · 328 SPACES)",
+     "typed": "$3.28M · LEFT · 328 SPACES"
     },
     {
      "id": 85,
      "text": "McDonald's part, royalty plus rent, is about $560,000 a year.",
      "spoken": "McDonald's part, royalty plus rent, is about five hundred and sixty thousand dollars a year.",
-     "hero": "ch5 E: $560K A YEAR (plan)",
-     "typed": "$560K"
+     "hero": "ch5 E (lot 5E): WHAT THE $4M RESTAURANT PAYS MCDONALD'S · ROYALTY + RENT: $560K A YEAR on 'five'; a wall planner's 12 months get their teal (rent) and basswood (royalty) strips on 'year'; 1B's teal ticket ≈ $1,500 A DAY · ONE EXAMPLE RESTAURANT · CHAPTER V is back right (THE TICKET FROM LOT 1B)",
+     "typed": "WHAT THE $4M RESTAURANT PAYS MCDONALD'S · ROYALTY + RENT · $560K · A YEAR · ÷ 12 · ÷ 365 · TEAL = RENT · BASSWOOD = ROYALTY · ≈ $1,500 A DAY · ONE EXAMPLE RESTAURANT · CHAPTER V · THE TICKET FROM LOT 1B · AN ILLUSTRATIVE EXAMPLE, NOT ONE REAL RESTAURANT"
     },
     {
      "id": 86,
      "text": "About $47,000 a month. Roughly $1,500, every single day.",
      "spoken": "About forty-seven thousand a month. Roughly fifteen hundred dollars, every single day.",
-     "hero": "ch5 E: $46,667 A MONTH · $1,534 A DAY (pays off 1B's tease) (plan)",
-     "typed": "$46,667 · $1,534",
+     "hero": "ch5 E: $46,667 A MONTH on 'forty-seven' (one month lifts out of the planner); $1,534 A DAY on 'fifteen' and the ticket is PUNCHED (CHECKED: $1,534 A DAY, a tick); one day lights in the lifted month on 'every' (1B's tease paid off)",
+     "typed": "$46,667 · A MONTH · $1,534 · A DAY · CHECKED: $1,534 A DAY",
      "gap_after": 0.9
     },
     {
      "id": 87,
      "text": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
      "spoken": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
-     "hero": "ch5 F (plan)",
-     "typed": ""
+     "hero": "ch5 F (lot 5F): THE FRANCHISEE'S OWN COSTS · FROM THE $3.28M LEFT: a model tray of plain costs, pale until their words: FOOD, CREW, UTILITIES, EQUIPMENT set down on 'food' / 'crew' / 'utilities' / 'equipment'; right ITS CUT laid out",
+     "typed": "THE FRANCHISEE'S OWN COSTS · FROM THE $3.28M LEFT · FOOD · CREW · UTILITIES · EQUIPMENT · ITS CUT · THE 10-K: FRANCHISEES GENERALLY COVER A SITE'S TAXES, INSURANCE, UPKEEP · AN ILLUSTRATIVE EXAMPLE · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE"
     },
     {
      "id": 88,
      "text": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
      "spoken": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
-     "hero": "ch5 F (plan)",
-     "typed": ""
+     "hero": "ch5 F: PROPERTY TAXES, INSURANCE, UPKEEP, LOANS set down on 'property' / 'insurance' / 'upkeep' / 'loans'",
+     "typed": "PROPERTY TAXES · INSURANCE · UPKEEP · LOANS"
     },
     {
      "id": 89,
      "text": "And notice what McDonald's is paid on: sales, not profit.",
      "spoken": "And notice what McDonald's is paid on: sales, not profit.",
-     "hero": "ch5 F (plan)",
-     "typed": ""
+     "hero": "ch5 F: 14% OF SALES lands on 'sales' (its cut: 4% royalty + ≈ 10% rent); TAKEN BEFORE ANY COSTS on 'profit' (worded unlike the voice)",
+     "typed": "14% OF SALES · TAKEN BEFORE ANY COSTS"
     },
     {
      "id": 90,
      "text": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
      "spoken": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
-     "hero": "ch5 F: ? and the arrow out (right) into the turn (plan)",
-     "typed": "",
+     "hero": "ch5 F: COSTS UP (an arrow by the tray) on 'rise'; ITS 14%: UNCHANGED on 'shrink' (a ping on 14%); a teal ? on 'happens'; the teal arrow out RIGHT along the road on 'fall', into the turn (U5: V · ONE RESTAURANT / $560K A YEAR · $1,534 A DAY / PAID ON SALES, NOT PROFIT, engraved after the line, then J6)",
+     "typed": "COSTS UP · ITS 14%: UNCHANGED · ?",
      "gap_after": 2.4
     }
    ]

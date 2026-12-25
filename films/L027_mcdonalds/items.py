@@ -67,6 +67,26 @@ Written for L027 (stage 2: chapters II-III; nothing above changed):
     StruckIcon    a cost that is not there: a food / crew icon in a pencil box, struck through teal (3D)
     Column        a clear acrylic column = $1, filled with a material to a fraction; a restaurant model drops on top (3E)
     StackBar      a 100 % bar as a slab cut into materials, each piece set in on its word (3F)
+Written for L027 (stage 3: chapters IV-V; one argument added to an old item, nothing else old changed):
+    PaperTable    + vals=[t per row]: a row's value is a dotted blank until its t, then written in (5B: a form filled in)
+    LotPlan       ONE restaurant's lot as a site model from above (building, drive-thru lane, parking, two streets at the
+                  corner, a plain pole sign); the property line drawn over in teal and the land tinted at land_t (4A)
+    QuoteCard     a quote card that turns over at flip_t: the quote + its attribution lines ON the card, a highlighter on
+                  one attribution line (4B); card.back() = CardBack, the face-down card before the turn (no words)
+    ParcelGrid    a grid of land parcels from above, each with a roof: land turns teal acrylic, roofs set on ('own'),
+                  dashed teal lease outlines, legend swatches (4C)
+    GroundPlate   a flat ground plate under a pile of blocks: teal acrylic (land it owns) or a dashed teal lease plate (4D)
+    YearRoad      a road of years (grey-card segments on a teal site band, studs lit as a basswood car drives), the band
+                  running on past the end, a three-way fork: same owner (the car drives on), a new one (a white car),
+                  closed (a barrier) (4F)
+    CarPark       the example's car park (ONE SPACE = $10,000 OF SALES): stall lines painted on, stalls painted by material
+                  in column order (5A, 5D; a one-stall CarPark is a legend swatch)
+    Chip          a small slab of a material with a label on its face, pale until lit (5B)
+    Receipt       an adding-machine tape printing a calculation line by line ('plain', 'sum', 'key', 'rule', 'head') (5C)
+    YearPlanner   a wall planner: 12 month tiles get rent/royalty strips, one month lifts out, one day lights (5E)
+    PunchTicket   1B's teal ticket again, punched (a hole, the disc pops away) at punch_t (5E)
+    draw_cost_icon, CostTray   small model icons of the franchisee's own costs (food, crew, power, fryer, tax, shield,
+                  wrench, loan) on a basswood-rimmed tray, pale until their words (5F)
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -1600,11 +1620,14 @@ class PaperTable(Item):
     """A sheet of paper with a typeset table (a RECREATION of a filing's figures: the numbers only, in this film's own
     labels): a header, a sub-header, rows (label left, value right) with thin rules, two strips of tape; rows light in
     turn (a teal highlighter) at hl=[(t, row_index[, t_off])] (t_off: that highlight fades again). rows=[(label, value, bold)].
-    PaperTable(x, y, w, t_in, header, sub, rows, row_h=120, size=78, hl=(), note=None, rot=0)  (x, y = centre top)"""
+    PaperTable(x, y, w, t_in, header, sub, rows, row_h=120, size=78, hl=(), note=None, rot=0)  (x, y = centre top)
+    vals=[t or None per row] (stage 3): a row's value is a dotted blank until its t, then written in (a form filled in)."""
     z = 12
 
-    def __init__(self, x, y, w, t_in, header, sub, rows, row_h=118, size=76, hl=(), note=None, rot=0.0, t_out=None, z=None, sfx=True):
+    def __init__(self, x, y, w, t_in, header, sub, rows, row_h=118, size=76, hl=(), note=None, rot=0.0, t_out=None, z=None, sfx=True,
+                 vals=None):
         super().__init__(t_in, t_out, z, sfx)
+        self.vals = vals
         self.x, self.y, self.w, self.header, self.sub, self.rows = x, y, w, header, sub, rows
         self.row_h, self.size, self.hl, self.note, self.rot = row_h, size, sorted(hl), note, rot
         self.top_pad = 330
@@ -1645,7 +1668,13 @@ class PaperTable(Item):
                     c.drawRect(skia.Rect.MakeLTRB(L - 30, yb - self.size * 0.95, L - 30 + (Rr - L + 60) * u, yb + self.size * 0.30), hp)
             col = PAPER_INK if not bold else (10, 12, 16)
             draw_text(c, res, lab, L + (0 if bold else 40), yb, self.size, "serif", col, a, 0.0, "left")
-            draw_text(c, res, val, Rr, yb, self.size, "serif", col, a, 0.0, "right")
+            tv = self.vals[i] if (self.vals and i < len(self.vals)) else None
+            if tv is not None and t < tv:
+                dp = paint(GHOST, 0.9 * a, stroke=5); dp.setPathEffect(skia.DashPathEffect.Make([6.0, 14.0], 0))
+                c.drawLine(Rr - (Rr - L) * 0.42, yb, Rr, yb, dp)
+            else:
+                rv = None if tv is None else len(val) * ramp(t, tv, 0.35) + 0.999
+                draw_text(c, res, val, Rr, yb, self.size, "serif", col, a, 0.0, "right", reveal=rv)
             c.drawLine(L, yb + self.row_h * 0.30, Rr, yb + self.row_h * 0.30, paint(GHOST, 0.9 * a, stroke=4 if not bold else 7))
         if self.note:
             draw_text(c, res, self.note, L, R.bottom() - 60, 56, "cond", MUTE, a, 0.08, "left")
@@ -2921,3 +2950,1034 @@ class StruckIcon(Item):
             p = paint(TEAL, a, stroke=max(14.0, S * 0.05)); p.setStrokeCap(skia.Paint.kRound_Cap)
             xa, ya, xb, yb = R.left() + S * 0.08, R.bottom() - S * 0.08, R.right() - S * 0.08, R.top() + S * 0.08
             c.drawLine(xa, ya, xa + (xb - xa) * u, ya + (yb - ya) * u, p)
+
+
+# ====================================================================== stage 3 (chapters IV-V)
+
+def _slab_path(x0, y0, x1, y1, dx, dy):
+    """the top face (parallelogram) above a front rect's top edge y0 in cabinet view"""
+    T = skia.Path(); T.moveTo(x0, y0); T.lineTo(x0 + dx, y0 + dy); T.lineTo(x1 + dx, y0 + dy); T.lineTo(x1, y0); T.close()
+    return T
+
+
+def _arrowhead(c, x, y, ang, h, rgb, a):
+    p = skia.Path()
+    p.moveTo(x + math.cos(ang) * h * 0.5, y + math.sin(ang) * h * 0.5)
+    p.lineTo(x + math.cos(ang + 2.5) * h, y + math.sin(ang + 2.5) * h)
+    p.lineTo(x + math.cos(ang - 2.5) * h, y + math.sin(ang - 2.5) * h)
+    p.close()
+    c.drawPath(p, paint(rgb, a))
+
+
+class LotPlan(Item):
+    """ONE restaurant's lot as a site model seen from straight above (4A): the lot (a grass verge, an asphalt yard), the
+    building (a white flat roof, rooftop units), a drive-thru lane round it with arrows, parking stalls with model cars,
+    a plain grey pole sign at the corner, trees, and TWO grey-card streets meeting at the corner (bottom and right of the
+    footprint). The property line is a pencil dash-dot from t_in; at land_t it is drawn over in teal and the land takes a
+    teal acrylic tint (McDonald's holds the site). LotPlan(x0, y0, x1, y1, t_in, land_t=None, street=190)
+    (the footprint's corners). Anchors: building(), parking(), drive(), corner(), lot() -> world points / the lot rect."""
+    z = 18
+
+    def __init__(self, x0, y0, x1, y1, t_in, land_t=None, street=190.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.R = skia.Rect.MakeLTRB(x0, y0, x1, y1)
+        self.sw, self.land_t = street, land_t
+        self.L = skia.Rect.MakeLTRB(x0, y0, x1 - street, y1 - street)       # the lot (the land)
+        A = self.L.makeInset(90, 90)
+        self.A = A
+        self.bw, self.bh = A.width() * 0.30, A.height() * 0.36
+        self.bx, self.by = A.left() + 190 + self.bw / 2, A.top() + 190 + self.bh / 2
+        self.lane = skia.Rect.MakeXYWH(self.bx - self.bw / 2 - 150, self.by - self.bh / 2 - 150, self.bw + 300, self.bh + 300)
+        self.P = skia.Rect.MakeLTRB(self.lane.right() + 120, A.top() + 40, A.right() - 40, A.bottom() - 40)
+
+    def lot(self):
+        return self.L
+
+    def building(self):
+        return self.bx, self.by
+
+    def parking(self):
+        return self.P.centerX(), self.P.centerY()
+
+    def drive(self):
+        return self.lane.right(), self.lane.centerY()
+
+    def corner(self):
+        return self.R.right() - self.sw / 2, self.R.bottom() - self.sw / 2
+
+    def bounds(self, res):
+        return self.R.makeOutset(300, 300)
+
+    def cues(self):
+        return [("pencil", self.land_t, 0.4, {})] if (self.sfx and self.land_t) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R, L, A, sw = self.R, self.L, self.A, self.sw
+        # the model's base board (basswood edge) with a shadow: a piece cut out of the town
+        c.drawRect(R.makeOffset(26, 40), paint((0, 0, 0), 0.32 * a, blur=26))
+        c.drawRect(R.makeOutset(26, 26), paint(PLY_DK, a))
+        c.drawRect(R, paint(PLY, a))
+        # streets: bottom and right, meeting at the corner
+        Sb = skia.Rect.MakeLTRB(R.left(), R.bottom() - sw, R.right(), R.bottom())
+        Sr = skia.Rect.MakeLTRB(R.right() - sw, R.top(), R.right(), R.bottom())
+        for S in (Sb, Sr):
+            c.drawRect(S, paint(CARD, a))
+        kp = paint(CARD_LT, a, stroke=22)
+        c.drawLine(R.left(), Sb.top() + 11, Sr.left() - 70, Sb.top() + 11, kp)
+        c.drawLine(Sr.left() + 11, R.top(), Sr.left() + 11, Sb.top() - 70, kp)
+        cp = skia.Path(); cp.moveTo(Sr.left() - 70, Sb.top() + 11); cp.quadTo(Sr.left() + 11, Sb.top() + 11, Sr.left() + 11, Sb.top() - 70)
+        c.drawPath(cp, kp)
+        dp = paint((236, 236, 228), 0.85 * a, stroke=10); dp.setPathEffect(skia.DashPathEffect.Make([70.0, 60.0], 0))
+        c.drawLine(R.left(), Sb.centerY(), Sr.left() - 20, Sb.centerY(), dp)
+        c.drawLine(Sr.centerX(), R.top(), Sr.centerX(), Sb.top() - 20, dp)
+        zp = paint((236, 236, 228), 0.8 * a, stroke=16)                  # a zebra crossing at the corner
+        for k in range(5):
+            xx = Sr.left() - 120 - k * 46
+            c.drawLine(xx, Sb.top() + 30, xx, Sb.bottom() - 30, zp)
+        # the lot: grass verge, asphalt yard
+        c.drawRect(L, paint(FLOCK, a)); _tile(c, flock_tex(), L, 1100.0, paint((255, 255, 255), a))
+        c.drawRect(A, paint(_shade(CARD, 1.05), a))
+        # the land: teal acrylic tint from land_t
+        lt = ramp(t, self.land_t, 0.6) if self.land_t is not None else 0.0
+        if lt > 0:
+            tp = paint(TEAL, 0.30 * lt * a); tp.setBlendMode(skia.BlendMode.kMultiply)
+            c.drawRect(L, tp)
+            c.drawRect(L, paint(TEAL, 0.10 * lt * a))
+        # drive-thru lane with arrows
+        c.drawRoundRect(self.lane, 150, 150, paint(_shade(CARD_LT, 0.86), a, stroke=110))
+        for j in range(3):
+            ax_ = self.lane.left() + self.lane.width() * (0.28 + 0.22 * j)
+            ay_ = self.lane.bottom()
+            ar = skia.Path(); ar.moveTo(ax_ + 40, ay_ - 24); ar.lineTo(ax_ - 30, ay_); ar.lineTo(ax_ + 40, ay_ + 24)
+            c.drawPath(ar, paint((240, 240, 232), 0.9 * a, stroke=11))
+        for j in range(2):
+            ax_ = self.lane.right()
+            ay_ = self.lane.top() + self.lane.height() * (0.35 + 0.3 * j)
+            ar = skia.Path(); ar.moveTo(ax_ - 24, ay_ + 40); ar.lineTo(ax_, ay_ - 30); ar.lineTo(ax_ + 24, ay_ + 40)
+            c.drawPath(ar, paint((240, 240, 232), 0.9 * a, stroke=11))
+        draw_restaurant(c, self.bx, self.by, self.bw, self.bh, a, WHITE, 5, True)
+        # parking: two rows of stalls facing each other across an aisle, cars in some
+        P = self.P
+        n = max(3, int(P.width() / 150))
+        sw_ = P.width() / n
+        sd = P.height() * 0.34
+        lp = paint((232, 232, 226), 0.9 * a, stroke=8)
+        for r_, (ya, yb) in enumerate(((P.top(), P.top() + sd), (P.bottom() - sd, P.bottom()))):
+            for j in range(n + 1):
+                xx = P.left() + j * sw_
+                c.drawLine(xx, ya, xx, yb, lp)
+            yl = ya if r_ == 0 else yb
+            c.drawLine(P.left(), yl, P.right(), yl, lp)
+            for j in range(n):
+                if _hash(j * 2.3 + 0.7 + r_ * 5.1) < 0.6:
+                    draw_car(c, P.left() + (j + 0.5) * sw_, (ya + yb) / 2, sd * 0.78, sw_ * 0.56, 90 + 5 * (_hash(j + r_) - 0.5),
+                             CAR_RGB[(j + 3 * r_) % len(CAR_RGB)], a)
+        for j in range(2):
+            ax_ = P.left() + P.width() * (0.35 + 0.3 * j)
+            ay_ = P.centerY()
+            ar = skia.Path(); ar.moveTo(ax_ - 40, ay_ - 24); ar.lineTo(ax_ + 30, ay_); ar.lineTo(ax_ - 40, ay_ + 24)
+            c.drawPath(ar, paint((240, 240, 232), 0.9 * a, stroke=11))
+        # the pole sign: a plain grey disc on a post at the corner (no logo); trees
+        sx_, sy_ = L.right() - 120, L.bottom() - 120
+        c.drawCircle(sx_ + 34, sy_ + 50, 62, paint((0, 0, 0), 0.3 * a))
+        c.drawCircle(sx_, sy_, 62, paint((210, 212, 214), a))
+        c.drawCircle(sx_, sy_, 62, paint((120, 124, 130), a, stroke=9))
+        for j, (fx, fy) in enumerate(((L.left() + 60, L.top() + 60), (L.right() - 60, L.top() + 60), (L.left() + 60, L.bottom() - 60),
+                                       (self.lane.centerX(), A.bottom() - 30))):
+            draw_tree(c, fx, fy, 70, a, 40 + j, True)
+        # the property line: pencil dash-dot, then teal drawn over it
+        I = L.makeInset(22, 22)
+        gp = paint(GHOST, 0.95 * a, stroke=12); gp.setPathEffect(skia.DashPathEffect.Make([60.0, 24.0, 10.0, 24.0], 0))
+        c.drawRect(I, gp)
+        if self.land_t is not None and t >= self.land_t:
+            u = ease_out_cubic(ramp(t, self.land_t, 0.7))
+            pth = skia.Path(); pth.addRect(I)
+            tp2 = paint(TEAL, a, stroke=16); tp2.setPathEffect(skia.DashPathEffect.Make([52.0, 26.0], 0))
+            c.drawPath(partial_path(pth, u), tp2)
+
+
+class QuoteCard(Item):
+    """A quote on a paper card that lies FACE DOWN from t_in (its back: a teal quote mark and a '?', no words) and turns
+    over at flip_t: the quote in serif caps (one card line per entry of `lines`), a rule, and the attribution lines in
+    condensed caps, which are part of the card (so the quote is never on screen without them); at hl_t a teal
+    highlighter sweeps over attribution line hl_line. Add card.back() too (the face-down card before the turn: a separate
+    item, so the face's words do not exist before flip_t). QuoteCard(x, y, w, h, t_in, flip_t, lines, attrib, hl_t=None,
+    hl_line=1, rot=0.6)  (x, y = centre; attrib = a list of lines)."""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, flip_t, lines, attrib, hl_t=None, hl_line=1, rot=0.6, size=None, asize=92, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.flip_t, self.lines, self.attrib = x, y, w, h, flip_t, lines, list(attrib)
+        self.lay_t = t_in                                  # CardBack lies face down from here; this item exists from flip_t
+        self.t_in = flip_t
+        self.hl_t, self.hl_line, self.rot, self.size, self.asize = hl_t, hl_line, rot, size, asize
+
+    def _layout(self, res):
+        size = self.size or min(kit.fit(res, ln, self.w * 0.80, "serif", 0.02) for ln in self.lines)
+        lh = size * 1.24
+        y0 = self.y - self.h / 2 + 190 + size
+        asz = min([self.asize] + [kit.fit(res, ln, self.w * 0.86, "cond", 0.06) for ln in self.attrib])
+        ya = [self.y + self.h / 2 - 90 - (len(self.attrib) - 1 - i) * asz * 1.25 for i in range(len(self.attrib))]
+        return size, lh, y0, asz, ya
+
+    def texts_for_check(self, res):
+        size, lh, y0, asz, ya = self._layout(res)
+        out = [(ln, size, "serif", (self.x, y0 + i * lh)) for i, ln in enumerate(self.lines)]
+        out += [(ln, asz, "cond", (self.x, ya[i])) for i, ln in enumerate(self.attrib)]
+        return out
+
+    def visible(self, t):
+        return t >= self.flip_t - 0.01 and (self.t_out is None or t < self.t_out + 0.6)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 300, self.y - self.h / 2 - 300, self.w + 600, self.h + 600)
+
+    def cues(self):
+        return ([("pop", self.flip_t, 0.45, {})] + ([("marker", self.hl_t, 0.4, {})] if self.hl_t else [])) if self.sfx else []
+
+    def back(self):
+        """the face-down card before flip_t (a separate item, so the face's words do not exist before the turn)"""
+        return CardBack(self)
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        u = ramp(t, self.flip_t, 0.36)
+        face = u >= 0.5
+        sx = abs(math.cos(math.pi * u)) if 0 < u < 1 else 1.0
+        lift = math.sin(math.pi * u) * 40 if 0 < u < 1 else 0.0
+        c.save(); c.translate(self.x, self.y - lift); c.rotate(self.rot); c.scale(max(0.02, sx), 1.0); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRect(R.makeOffset(22, 36 + lift), paint((0, 0, 0), 0.30 * a, blur=26))
+        c.drawRect(R, paint(PAPER, a))
+        if not face:
+            c.drawRect(R.makeInset(40, 40), paint(TEAL, 0.5 * a, stroke=8))
+            draw_text(c, res, "\u201c", self.x - 60, self.y + 260, 620, "serif", TEAL, 0.85 * a, 0.0, "center")
+            draw_text(c, res, "?", self.x + 300, self.y + 110, 300, "cond", TEAL_DEEP, 0.8 * a, 0.0, "center")
+        else:
+            size, lh, y0, asz, ya = self._layout(res)
+            draw_text(c, res, "\u201c", R.left() + 130, R.top() + 255, 300, "serif", TEAL, 0.9 * a, 0.0, "center")
+            for i, ln in enumerate(self.lines):
+                draw_text(c, res, ln, self.x, y0 + i * lh, size, "serif", PAPER_INK, a, 0.02, "center")
+            yr = ya[0] - asz * 1.15
+            c.drawLine(self.x - self.w * 0.36, yr, self.x + self.w * 0.36, yr, paint(GHOST, a, stroke=6))
+            for i, ln in enumerate(self.attrib):
+                if self.hl_t is not None and t >= self.hl_t and i == self.hl_line:
+                    full = text_width(res, ln, asz, "cond", 0.06)
+                    v = ease_out_cubic(ramp(t, self.hl_t, 0.45))
+                    hp = paint(TEAL, 0.34 * a); hp.setBlendMode(skia.BlendMode.kMultiply)
+                    c.drawRect(skia.Rect.MakeLTRB(self.x - full / 2 - 18, ya[i] - asz * 0.92, self.x - full / 2 - 18 + (full + 36) * v,
+                                                  ya[i] + asz * 0.22), hp)
+                draw_text(c, res, ln, self.x, ya[i], asz, "cond", PAPER_INK, a, 0.06, "center")
+        for (tx, ty, rr) in ((R.left() + 70, R.top() - 6, -16), (R.right() - 70, R.top() - 6, 14)):
+            c.save(); c.translate(tx, ty); c.rotate(rr)
+            c.drawRect(skia.Rect.MakeXYWH(-140, -40, 280, 80), paint(TAPE, 0.78 * a))
+            c.restore()
+        c.restore()
+
+
+class CardBack(Item):
+    """A QuoteCard lying face down, from the card's t_in until its flip_t (then the QuoteCard draws the turn-over)."""
+    z = 34
+
+    def __init__(self, card):
+        super().__init__(card.lay_t, None, None, False)
+        self.card = card
+
+    def visible(self, t):
+        return self.card.lay_t - 0.01 <= t < self.card.flip_t
+
+    def bounds(self, res):
+        return self.card.bounds(res)
+
+    def draw(self, c, res, t):
+        k = self.card
+        a = ramp(t, k.lay_t, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(k.x, k.y); c.rotate(k.rot); c.translate(-k.x, -k.y)
+        R = skia.Rect.MakeXYWH(k.x - k.w / 2, k.y - k.h / 2, k.w, k.h)
+        c.drawRect(R.makeOffset(22, 36), paint((0, 0, 0), 0.30 * a, blur=26))
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R.makeInset(40, 40), paint(TEAL, 0.5 * a, stroke=8))
+        draw_text(c, res, "\u201c", k.x - 60, k.y + 260, 620, "serif", TEAL, 0.85 * a, 0.0, "center")
+        draw_text(c, res, "?", k.x + 300, k.y + 110, 300, "cond", TEAL_DEEP, 0.8 * a, 0.0, "center")
+        for (tx, ty, rr) in ((R.left() + 70, R.top() - 6, -16), (R.right() - 70, R.top() - 6, 14)):
+            c.save(); c.translate(tx, ty); c.rotate(rr)
+            c.drawRect(skia.Rect.MakeXYWH(-140, -40, 280, 80), paint(TAPE, 0.78 * a))
+            c.restore()
+        c.restore()
+
+
+class ParcelGrid(Item):
+    """A grid of land parcels seen from straight above (4C; ONE PARCEL = 1% OF THE SITES): each a square of bare ground
+    with a building roof on it. land=[(t, lo, hi, mat)] sets parcels' ground in a material in order (a sweep, 'teal' =
+    teal acrylic: land McDonald's owns); roofs=[(t, lo, hi, style)] restyles roofs ('own' = a crisp white roof with a
+    rooftop unit: a building it owns; 'dim' = pale); lease=[(t, lo, hi)] draws a dashed teal outline round parcels (held
+    on a lease). Index order: row by row from the top-left. keys=[(x, y, kind, t)] draw legend swatches ('teal', 'own',
+    'lease') at points. ParcelGrid(x, y, n, cols, s, t_in, gap=12, land=(), roofs=(), lease=(), keys=())  (x, y = top-left)"""
+    z = 26
+
+    def __init__(self, x, y, n, cols, s, t_in, gap=12, land=(), roofs=(), lease=(), keys=(), sweep=0.6, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.cols, self.s, self.gap = x, y, n, cols, s, gap
+        self.land, self.roofs, self.lease, self.keys, self.sweep = land, roofs, lease, keys, sweep
+        self.rows = int(math.ceil(n / cols))
+
+    def cell(self, i):
+        col, row = i % self.cols, i // self.cols
+        return self.x + col * (self.s + self.gap), self.y + row * (self.s + self.gap)
+
+    def width(self):
+        return self.cols * (self.s + self.gap) - self.gap
+
+    def height(self):
+        return self.rows * (self.s + self.gap) - self.gap
+
+    def bounds(self, res):
+        R = skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.width() + 600, self.height() + 600)
+        for (kx, ky, _, _) in self.keys:
+            R.join(skia.Rect.MakeXYWH(kx - 200, ky - 200, 400, 400))
+        return R
+
+    def cues(self):
+        out = [("ticks", t_, 0.4, {}) for (t_, lo, hi, m) in self.land if t_ > 0.05]
+        out += [("ticks", t_, 0.35, {}) for (t_, lo, hi, m) in self.roofs if t_ > 0.05]
+        out += [("pencil", t_, 0.35, {}) for (t_, lo, hi) in self.lease if t_ > 0.05]
+        return out if self.sfx else []
+
+    def _state(self, i, t, ranges):
+        """the latest (style, u) applied to index i at time t (u = 0..1, the sweep reaching it)"""
+        st, uu = None, 0.0
+        for r in ranges:
+            t_, lo, hi = r[0], r[1], r[2]
+            if lo <= i < hi:
+                ti = t_ + self.sweep * (i - lo) / max(1, hi - lo)
+                if t >= ti:
+                    st, uu = (r[3] if len(r) > 3 else True), ramp(t, ti, 0.18)
+        return st, uu
+
+    def _ground(self, c, x, y, s, mat, a, u=1.0):
+        if mat == "teal":
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint((214, 196, 160), a))
+            g = skia.GradientShader.MakeLinear([skia.Point(x, y), skia.Point(x + s, y + s)],
+                                               [color((70, 206, 196), a * u), color(TEAL, a * u)])
+            gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), gp)
+            c.drawLine(x + 5, y + 5, x + s - 5, y + 5, paint(TEAL_HI, 0.7 * a * u, stroke=4))
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint(TEAL_DK, 0.7 * a * u, stroke=3))
+        else:
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint((214, 196, 160), a))
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint((178, 160, 126), 0.8 * a, stroke=3))
+
+    def _roof(self, c, x, y, s, style, a, u=1.0):
+        rs = s * 0.50
+        rx, ry = x + (s - rs) / 2, y + (s - rs) / 2 - s * 0.02
+        if style == "own":
+            k = ease_out_back(u, 1.3)
+            c.drawRect(skia.Rect.MakeXYWH(rx + s * 0.07, ry + s * 0.09, rs, rs), paint((0, 0, 0), 0.32 * a * u))
+            c.drawRect(skia.Rect.MakeXYWH(rx, ry - (1 - k) * 10, rs, rs), paint(WHITE, a * u))
+            c.drawRect(skia.Rect.MakeXYWH(rx, ry - (1 - k) * 10, rs, rs), paint((120, 124, 130), a * u, stroke=4))
+            c.drawRect(skia.Rect.MakeXYWH(rx + rs * 0.20, ry + rs * 0.22 - (1 - k) * 10, rs * 0.30, rs * 0.26), paint((168, 170, 176), a * u))
+        else:
+            p = paint((150, 152, 150), 0.85 * a, stroke=4); p.setPathEffect(skia.DashPathEffect.Make([10.0, 7.0], 0))
+            c.drawRect(skia.Rect.MakeXYWH(rx, ry, rs, rs), paint((236, 236, 232), 0.55 * a))
+            c.drawRect(skia.Rect.MakeXYWH(rx, ry, rs, rs), p)
+
+    def _lease(self, c, x, y, s, a, u=1.0):
+        p = paint(TEAL, a * u, stroke=6); p.setPathEffect(skia.DashPathEffect.Make([14.0, 9.0], 0))
+        c.drawRect(skia.Rect.MakeXYWH(x - 5, y - 5, s + 10, s + 10), p)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        c.drawRect(skia.Rect.MakeXYWH(self.x - 30, self.y - 30, self.width() + 60, self.height() + 60).makeOffset(16, 24),
+                   paint((0, 0, 0), 0.16 * a, blur=16))
+        for i in range(self.n):
+            x, y = self.cell(i)
+            m, u = self._state(i, t, self.land)
+            self._ground(c, x, y, s, "teal" if m == "teal" else "ground", a, u if m == "teal" else 1.0)
+        for i in range(self.n):
+            x, y = self.cell(i)
+            st, u = self._state(i, t, self.roofs)
+            self._roof(c, x, y, s, "own" if st == "own" else "dim", a, u if st == "own" else 1.0)
+            lv, lu = self._state(i, t, self.lease)
+            if lv:
+                self._lease(c, x, y, s, a, lu)
+        for (kx, ky, kind, kt) in self.keys:
+            if t < kt:
+                continue
+            ka = a * ramp(t, kt, 0.3)
+            if kind == "teal":
+                self._ground(c, kx - s / 2, ky - s / 2, s, "teal", ka)
+            elif kind == "own":
+                self._ground(c, kx - s / 2, ky - s / 2, s, "ground", ka)
+                self._roof(c, kx - s / 2, ky - s / 2, s, "own", ka)
+            elif kind == "lease":
+                self._ground(c, kx - s / 2, ky - s / 2, s, "ground", ka)
+                self._lease(c, kx - s / 2, ky - s / 2, s, ka)
+
+
+class GroundPlate(Item):
+    """A flat ground plate under a pile of blocks (cabinet view, 4D): pale foam from t_in; at lit_t it becomes TEAL acrylic
+    ('teal': land McDonald's owns) or a LEASE plate ('lease': faint teal with a dashed teal edge). GroundPlate(x, y, w, d,
+    t_in, style='teal', lit_t=None)  (x, y = the front edge's left end; w = its width; d = its depth)"""
+    z = 24
+
+    def __init__(self, x, y, w, d, t_in, style="teal", lit_t=None, th=26.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.d, self.style, self.lit_t, self.th = x, y, w, d, style, lit_t, th
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.y - self.d - 200, self.x + self.w + self.d + 200, self.y + 200)
+
+    def cues(self):
+        return [("slide", self.lit_t, 0.35, {})] if (self.sfx and self.lit_t and self.lit_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, w, th = self.x, self.y, self.w, self.th
+        dx, dy = DEPTH[0] * self.d, DEPTH[1] * self.d
+        T = _slab_path(x, y - th, x + w, y - th, dx, dy)
+        F = skia.Rect.MakeLTRB(x, y - th, x + w, y)
+        S = skia.Path(); S.moveTo(x + w, y); S.lineTo(x + w + dx, y + dy); S.lineTo(x + w + dx, y - th + dy); S.lineTo(x + w, y - th); S.close()
+        c.drawRect(F.makeOffset(14, 20), paint((0, 0, 0), 0.14 * a, blur=10))
+        u = ramp(t, self.lit_t, 0.45) if self.lit_t is not None else 1.0
+        base = MATS["dim"]
+        for P_, k in ((S, 2), (T, 1)):
+            c.drawPath(P_, paint(base[k], a))
+        c.drawRect(F, paint(base[0], a))
+        if u > 0:
+            if self.style == "teal":
+                front, top, side, edge = MATS["teal"]
+                c.drawPath(S, paint(side, a * u)); c.drawPath(T, paint(top, a * u)); c.drawRect(F, paint(front, a * u))
+                c.drawLine(x, y - th, x + w, y - th, paint(TEAL_HI, 0.8 * a * u, stroke=5))
+            else:
+                c.drawPath(T, paint(TEAL, 0.16 * a * u)); c.drawRect(F, paint(TEAL, 0.16 * a * u))
+                p = paint(TEAL, a * u, stroke=7); p.setPathEffect(skia.DashPathEffect.Make([22.0, 13.0], 0))
+                c.drawPath(T, p); c.drawRect(F, p)
+        ep = paint((150, 152, 150), 0.5 * a, stroke=3)
+        c.drawPath(T, ep); c.drawRect(F, ep); c.drawPath(S, ep)
+
+
+class YearRoad(Item):
+    """A road of years (4F): `years` grey-card segments from x0 (YEAR 0) to x0 + length (YEAR N) at y, a dashed centre
+    line, a seam and a fibre-optic stud per year that lights teal once a model car (basswood: the franchisee) has passed
+    it (the car drives from drive[0] to drive[1]); the road lies on a TEAL acrylic band (the site, McDonald's) from t_in;
+    at site_t the band runs on past YEAR N under the fork; branches=[(x1, y1, t, kind)] fork from the road's end, each
+    drawn on (road + its teal band) at its t, ending on a model: 'same' (the same basswood car drives on), 'new' (a white
+    car arrives), 'closed' (a grey barrier). YearRoad(x0, y, length, years, t_in, drive, site_t, branches, rw=120)"""
+    z = 22
+
+    def __init__(self, x0, y, length, years, t_in, drive, site_t, branches, rw=120.0, band=300.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.length, self.years, self.drive, self.site_t = x0, y, length, years, drive, site_t
+        self.branches, self.rw, self.band = branches, rw, band
+        self.xe = x0 + length
+
+    def year_x(self, k):
+        return self.x0 + self.length * k / self.years
+
+    def _bpath(self, x1, y1):
+        p = skia.Path(); p.moveTo(self.xe, self.y)
+        mx = self.xe + (x1 - self.xe) * 0.55
+        p.cubicTo(mx, self.y, mx, y1, x1, y1)
+        return p
+
+    def bounds(self, res):
+        ys = [b[1] for b in self.branches] + [self.y]
+        xs = [b[0] for b in self.branches] + [self.xe]
+        return skia.Rect.MakeLTRB(self.x0 - 400, min(ys) - 500, max(xs) + 600, max(ys) + 500)
+
+    def cues(self):
+        out = [("slide", self.drive[0], 0.35, {})] + [("pop", b[2], 0.4, {}) for b in self.branches if b[2] > 0.05]
+        return out if self.sfx else []
+
+    def _road(self, c, path, a, u=1.0, band=True, band_a=1.0):
+        if band:
+            bp = paint(TEAL, 0.95 * a * band_a, stroke=self.band); bp.setStrokeCap(skia.Paint.kButt_Cap)
+            c.drawPath(partial_path(path, u), bp)
+            hp = paint(TEAL_HI, 0.45 * a * band_a, stroke=self.band * 0.92); hp.setStrokeCap(skia.Paint.kButt_Cap)
+            hp.setStyle(skia.Paint.kStroke_Style)
+            c.drawPath(partial_path(path, u), paint(TEAL_DK, 0.25 * a * band_a, stroke=self.band * 0.06))
+        kp = paint(CARD_LT, a, stroke=self.rw + 26); kp.setStrokeCap(skia.Paint.kButt_Cap)
+        c.drawPath(partial_path(path, u), kp)
+        rp = paint(CARD, a, stroke=self.rw); rp.setStrokeCap(skia.Paint.kButt_Cap)
+        c.drawPath(partial_path(path, u), rp)
+        dp = paint((236, 236, 228), 0.85 * a, stroke=8); dp.setPathEffect(skia.DashPathEffect.Make([34.0, 30.0], 0))
+        c.drawPath(partial_path(path, u), dp)
+
+    def _car_pos(self, t):
+        t0, t1 = self.drive
+        u = ease_in_out(ramp(t, t0, t1 - t0))
+        return self.x0 + 40 + (self.length - 80) * u, u
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        main = skia.Path(); main.moveTo(self.x0 - 60, self.y); main.lineTo(self.xe, self.y)
+        # the site's band past YEAR N (drawn on at site_t) under the fork
+        su = ease_out_cubic(ramp(t, self.site_t, 0.6))
+        if su > 0:
+            pad = skia.Path(); pad.moveTo(self.xe - 10, self.y); pad.lineTo(self.xe + 260, self.y)
+            bp = paint(TEAL, 0.95 * a, stroke=self.band); bp.setStrokeCap(skia.Paint.kButt_Cap)
+            c.drawPath(partial_path(pad, su), bp)
+        for (x1, y1, bt, kind) in self.branches:
+            if t >= bt:
+                bu = ease_out_cubic(ramp(t, bt, 0.45))
+                p = self._bpath(x1, y1)
+                bp = paint(TEAL, 0.95 * a, stroke=self.band * 0.8); bp.setStrokeCap(skia.Paint.kButt_Cap)
+                c.drawPath(partial_path(p, bu), bp)
+        self._road(c, main, a)
+        for (x1, y1, bt, kind) in self.branches:
+            if t >= bt:
+                bu = ease_out_cubic(ramp(t, bt, 0.45))
+                self._road(c, self._bpath(x1, y1), a, bu, band=False)
+        # seams and studs, one per year
+        cx_, cu = self._car_pos(t)
+        for k in range(self.years + 1):
+            xk = self.year_x(k)
+            c.drawLine(xk, self.y - self.rw / 2, xk, self.y + self.rw / 2, paint((70, 72, 76), 0.8 * a, stroke=5))
+            if k < self.years:
+                xs = xk + self.length / self.years / 2
+                lit = t >= self.drive[0] and cx_ >= xs
+                ys = self.y + self.rw * 0.30
+                if lit:
+                    c.drawCircle(xs, ys, 26, paint(TEAL_HI, 0.35 * a))
+                    c.drawCircle(xs, ys, 12, paint(TEAL_HI, a))
+                else:
+                    c.drawCircle(xs, ys, 10, paint((40, 42, 46), 0.9 * a))
+        # the cars and the closed barrier at the branch ends
+        same = [b for b in self.branches if b[3] == "same"]
+        drawn_main = True
+        if same and t >= same[0][2]:
+            x1, y1, bt, _ = same[0]
+            p = self._bpath(x1, y1)
+            pm = skia.PathMeasure(p, False)
+            u = ease_in_out(ramp(t, bt, 0.9))
+            pos, tan = pm.getPosTan(pm.getLength() * u * 0.92)
+            draw_car(c, pos.x(), pos.y(), 150, 74, math.degrees(math.atan2(tan.y(), tan.x())), WOOD, a)
+            drawn_main = False
+        if drawn_main:
+            draw_car(c, cx_, self.y - self.rw * 0.18, 150, 74, 0.0, WOOD, a)
+        for (x1, y1, bt, kind) in self.branches:
+            if t < bt + 0.3:
+                continue
+            ka = a * ramp(t, bt + 0.3, 0.3)
+            if kind == "new":
+                u = ease_out_cubic(ramp(t, bt + 0.3, 0.6))
+                draw_car(c, x1 - 120 + 60 * u, y1, 150, 74, 0.0, (236, 236, 232), ka)
+            elif kind == "closed":
+                bx_ = x1 - 40
+                c.drawRect(skia.Rect.MakeXYWH(bx_ + 8, y1 - self.rw * 0.75 + 10, 30, self.rw * 1.5), paint((0, 0, 0), 0.25 * ka))
+                c.drawRect(skia.Rect.MakeXYWH(bx_, y1 - self.rw * 0.75, 30, self.rw * 1.5), paint(GREY, ka))
+                for j in range(4):
+                    yy = y1 - self.rw * 0.75 + j * self.rw * 0.4 + 6
+                    c.drawRect(skia.Rect.MakeXYWH(bx_, yy, 30, self.rw * 0.18), paint((60, 62, 66), ka))
+
+
+class CarPark(Item):
+    """The example restaurant's car park (ONE SPACE = $10,000 OF SALES): n stalls in `rows` rows (pairs of rows face
+    each other across an aisle), numbered COLUMN by column from the top-left (so a range reads as a band from the left).
+    The asphalt card from t_in; the white stall lines are painted on at lines_t (a sweep, left to right); paints=[(t, lo,
+    hi, mat)] paint stalls in a material ('wood' royalty, 'teal' rent, 'grey' advertising, 'plain' = fresh white: what is
+    left), a sweep over `sweep` s. building=True puts the restaurant's roof at the head of the car park.
+    CarPark(x, y, n, rows, sw, sd, t_in, lines_t=None, aisle=46, paints=(), building=False)  (x, y = top-left)"""
+    z = 26
+
+    def __init__(self, x, y, n, rows, sw, sd, t_in, lines_t=None, aisle=46.0, paints=(), building=False, sweep=0.7, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.rows, self.sw, self.sd, self.aisle = x, y, n, rows, sw, sd, aisle
+        self.lines_t = t_in if lines_t is None else lines_t
+        self.paints, self.building, self.sweep = paints, building, sweep
+        self.cols = int(math.ceil(n / rows))
+        self.bh = sd * 3.0 if building else 0.0
+
+    def row_y(self, r):
+        return self.y + self.bh + r * self.sd + (r // 2) * self.aisle + (self.aisle * 0.6 if self.building else 0.0)
+
+    def stall(self, i):
+        col, row = i // self.rows, i % self.rows
+        return skia.Rect.MakeXYWH(self.x + col * self.sw, self.row_y(row), self.sw, self.sd)
+
+    def width(self):
+        return self.cols * self.sw
+
+    def height(self):
+        return self.row_y(self.rows - 1) + self.sd - self.y
+
+    def bbox(self, lo, hi):
+        R = self.stall(lo)
+        for i in range(lo, hi):
+            R.join(self.stall(i))
+        return R
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.width() + 600, self.height() + 600)
+
+    def cues(self):
+        out = [("slide", self.lines_t, 0.4, {})] if self.lines_t > 0.05 else []
+        out += [("ticks", t_, 0.45, {}) for (t_, lo, hi, m) in self.paints if t_ > 0.05]
+        return out if self.sfx else []
+
+    def _fill(self, c, R, mat, a):
+        I = R.makeInset(self.sw * 0.10, self.sd * 0.07)
+        if mat == "plain":
+            c.drawRect(I, paint((236, 236, 230), 0.92 * a))
+            return
+        front, top, side, edge = MATS[mat]
+        if mat == "teal":
+            g = skia.GradientShader.MakeLinear([skia.Point(I.left(), I.top()), skia.Point(I.left(), I.bottom())],
+                                               [color((70, 206, 196), a), color(TEAL, a)])
+            gp = skia.Paint(AntiAlias=True); gp.setShader(g); c.drawRect(I, gp)
+            c.drawLine(I.left() + 3, I.top() + 4, I.right() - 3, I.top() + 4, paint(TEAL_HI, 0.8 * a, stroke=3))
+        else:
+            c.drawRect(I, paint(front, a))
+            if mat == "wood":
+                for k in range(2):
+                    yy = I.top() + I.height() * (0.3 + 0.4 * k)
+                    c.drawLine(I.left() + 3, yy, I.right() - 3, yy, paint(WOOD_DK, 0.35 * a, stroke=2))
+        c.drawRect(I, paint(_shade(side, 0.85), 0.8 * a, stroke=2.5))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        W_, H_ = self.width(), self.height()
+        Rr = skia.Rect.MakeXYWH(self.x - 40, self.y - 40, W_ + 80, H_ + 80)
+        c.drawRect(Rr.makeOffset(16, 26), paint((0, 0, 0), 0.22 * a, blur=18))
+        c.drawRect(Rr, paint(CARD_LT, a))
+        A = skia.Rect.MakeXYWH(self.x - 20, self.y + (self.bh if self.building else 0) - 20, W_ + 40,
+                               H_ - (self.bh if self.building else 0) + 40)
+        c.drawRect(A, paint(_shade(CARD, 0.95), a))
+        if self.building:
+            draw_restaurant(c, self.x + W_ * 0.30, self.y + self.bh * 0.42, W_ * 0.34, self.bh * 0.62, a, WHITE, 7, True)
+            for j in range(3):
+                draw_tree(c, self.x + W_ * (0.62 + 0.13 * j), self.y + self.bh * 0.40, self.sd * 0.55, a, 60 + j, True)
+        # paints (under the lines)
+        for (t_, lo, hi, mat) in self.paints:
+            for i in range(lo, min(hi, self.n)):
+                ti = t_ + self.sweep * (i - lo) / max(1, hi - lo)
+                if t >= ti:
+                    self._fill(c, self.stall(i), mat, a * ramp(t, ti, 0.12))
+        # the lines, painted on left -> right
+        u = ramp(t, self.lines_t, 0.8)
+        if u <= 0:
+            return
+        xl = self.x + (W_ + 2) * u
+        lp = paint((240, 240, 234), 0.95 * a, stroke=max(3.0, self.sw * 0.07))
+        for r in range(self.rows):
+            yt = self.row_y(r)
+            facing_down = (r % 2 == 0)
+            for k in range(self.cols + 1):
+                xx = self.x + k * self.sw
+                if xx > xl:
+                    break
+                if facing_down:
+                    c.drawLine(xx, yt, xx, yt + self.sd * 0.86, lp)
+                else:
+                    c.drawLine(xx, yt + self.sd * 0.14, xx, yt + self.sd, lp)
+            yb = yt if facing_down else yt + self.sd
+            c.drawLine(self.x, yb, min(xl, self.x + W_), yb, lp)
+
+
+class Chip(Item):
+    """A small slab of a material with a label on its front face (5B: a term's cut of sales): pale until lit_t, then its
+    material with a pop. Chip(x, y, w, h, t_in, mat, text, lit_t, size=110)  (x, y = the front face's top-left)"""
+    z = 30
+
+    def __init__(self, x, y, w, h, t_in, mat, text, lit_t, size=110, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.mat, self.text, self.lit_t, self.size = x, y, w, h, mat, text, lit_t, size
+
+    def texts_for_check(self, res):
+        sz = min(self.size, kit.fit(res, self.text, self.w * 0.84, "cond", 0.04))
+        return [(self.text, sz, "cond", (self.x + self.w / 2, self.y + self.h / 2 + sz * 0.36))]
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - self.h - 200, self.w + self.h + 400, self.h * 2 + 400)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.4, {})] if (self.sfx and self.lit_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        lit = t >= self.lit_t
+        mat = self.mat if lit else "dim"
+        k = 1 + 0.08 * (1 - ease_out_cubic(ramp(t, self.lit_t, 0.35))) if lit else 1.0
+        x, y, w, h = self.x, self.y, self.w, self.h
+        cx, cy = x + w / 2, y + h / 2
+        c.save(); c.translate(cx, cy); c.scale(k, k); c.translate(-cx, -cy)
+        d = h * 0.55
+        dx, dy = DEPTH[0] * d, DEPTH[1] * d
+        F = skia.Rect.MakeXYWH(x, y, w, h)
+        T = _slab_path(x, y, x + w, y, dx, dy)
+        S = skia.Path(); S.moveTo(x + w, y + h); S.lineTo(x + w + dx, y + h + dy); S.lineTo(x + w + dx, y + dy); S.lineTo(x + w, y); S.close()
+        front, top, side, edge = MATS[mat]
+        c.drawRect(F.makeOffset(16, 22), paint((0, 0, 0), 0.16 * a, blur=12))
+        c.drawPath(S, paint(side, a)); c.drawPath(T, paint(top, a)); c.drawRect(F, paint(front, a))
+        if mat == "wood":
+            for j in range(3):
+                yy = y + h * (0.25 + 0.25 * j)
+                c.drawLine(x + 10, yy, x + w - 10, yy + 5 * (_hash(j) - 0.5), paint(WOOD_DK, 0.3 * a, stroke=3))
+        c.drawLine(x, y, x + w, y, paint(edge, 0.9 * a, stroke=4))
+        ep = paint(_shade(side, 0.8), 0.6 * a, stroke=3)
+        c.drawRect(F, ep); c.drawPath(T, ep); c.drawPath(S, ep)
+        ink = (255, 255, 255) if (mat == "teal" and lit) else (INK if lit else DIMTXT)
+        sz = min(self.size, kit.fit(res, self.text, w * 0.84, "cond", 0.04))
+        draw_text(c, res, self.text, cx, cy + sz * 0.36, sz, "cond", ink, a, 0.04, "center")
+        c.restore()
+
+
+class Receipt(Item):
+    """An adding-machine tape (5C): a narrow paper strip that prints line by line as the voice works the sum out (the
+    paper feeds down; a torn zigzag edge at its foot). lines=[(label, value, t, style)]: style 'plain', 'sum' (bold, after
+    a rule), 'key' (the result, a teal highlight), 'stamp' (a teal ESTIMATE-style stamp; label only), 'rule' (a dashed
+    separator), 'head' (small caps heading). Receipt(x, y, w, t_in, lines, row_h=100, size=84)  (x = centre, y = top)"""
+    z = 34
+
+    def __init__(self, x, y, w, t_in, lines, row_h=100.0, size=84, rot=-0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.lines, self.row_h, self.size, self.rot = x, y, w, lines, row_h, size, rot
+        self.top = 70.0
+
+    def _row_y(self, i):
+        return self.y + self.top + (i + 1) * self.row_h - self.row_h * 0.28
+
+    def texts_for_check(self, res):
+        out = []
+        L, R = self.x - self.w / 2 + 70, self.x + self.w / 2 - 70
+        for i, (lab, val, t_, st) in enumerate(self.lines):
+            if st == "rule":
+                continue
+            yb = self._row_y(i)
+            sz = self.size if st != "head" else self.size
+            if lab:
+                wl = text_width(res, lab, sz, "cond", 0.05)
+                xc = (self.x if st == "stamp" else L + wl / 2)
+                out.append((lab, sz, "cond", (xc, yb)))
+            if val:
+                wv = text_width(res, val, sz, "cond", 0.04)
+                out.append((val, sz, "cond", (R - wv / 2, yb)))
+        return out
+
+    def height(self):
+        return self.top + len(self.lines) * self.row_h + 80
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 300, self.y - 300, self.w + 600, self.height() + 600)
+
+    def cues(self):
+        return [("ticks", t_, 0.3, {}) for (_, _, t_, st) in self.lines if t_ > 0.05 and st != "rule"] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        # how far the paper has fed: up to the last printed line
+        shown = [i for i, ln in enumerate(self.lines) if t >= ln[2]]
+        last = max(shown) if shown else -1
+        feed = self.top + (last + 1) * self.row_h + 80
+        if shown:
+            tl = self.lines[last][2]
+            feed -= self.row_h * (1 - ease_out_cubic(ramp(t, tl, 0.25)))
+        feed = max(feed, self.top + 140)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        x0, x1 = self.x - self.w / 2, self.x + self.w / 2
+        y1 = self.y + feed
+        P = skia.Path(); P.moveTo(x0, self.y); P.lineTo(x1, self.y); P.lineTo(x1, y1)
+        nz = int(self.w / 50)
+        for k in range(nz + 1):
+            xx = x1 - k * self.w / nz
+            P.lineTo(xx, y1 + (18 if k % 2 else 0))
+        P.lineTo(x0, self.y); P.close()
+        c.save(); c.translate(18, 30); c.drawPath(P, paint((0, 0, 0), 0.28 * a, blur=20)); c.restore()
+        c.drawPath(P, paint(PAPER, a))
+        c.drawLine(x0 + 30, self.y + 24, x1 - 30, self.y + 24, paint(GHOST, 0.7 * a, stroke=5))
+        L, R = x0 + 70, x1 - 70
+        for i, (lab, val, t_, st) in enumerate(self.lines):
+            if t < t_:
+                continue
+            k = ramp(t, t_, 0.18)
+            yb = self._row_y(i)
+            if st == "rule":
+                p = paint(INK, 0.6 * a * k, stroke=5); p.setPathEffect(skia.DashPathEffect.Make([18.0, 12.0], 0))
+                c.drawLine(L, yb - self.size * 0.3, R, yb - self.size * 0.3, p)
+                continue
+            if st == "key":
+                hp = paint(TEAL, 0.30 * a * k); hp.setBlendMode(skia.BlendMode.kMultiply)
+                c.drawRect(skia.Rect.MakeLTRB(L - 24, yb - self.size * 0.95, R + 24, yb + self.size * 0.28), hp)
+            if st == "sum":
+                c.drawLine(L, yb - self.row_h * 0.86, R, yb - self.row_h * 0.86, paint(INK, 0.85 * a * k, stroke=6))
+            if st == "stamp":
+                sw_ = text_width(res, lab, self.size, "cond", 0.12) + 80
+                c.save(); c.translate(self.x, yb - self.size * 0.35); c.rotate(-4)
+                c.drawRoundRect(skia.Rect.MakeXYWH(-sw_ / 2, -self.size * 0.72, sw_, self.size * 1.44), 14, 14,
+                                paint(TEAL, a * k, stroke=8))
+                draw_text(c, res, lab, 0, self.size * 0.36, self.size, "cond", TEAL_DEEP, a * k, 0.12, "center")
+                c.restore()
+                continue
+            col = TEAL_DEEP if st == "key" else (MUTE if st == "head" else PAPER_INK)
+            if lab:
+                draw_text(c, res, lab, L, yb, self.size, "cond", col, a * k, 0.05, "left")
+            if val:
+                draw_text(c, res, val, R, yb, self.size, "cond", col, a * k, 0.04, "right")
+        c.restore()
+
+
+class YearPlanner(Item):
+    """A year as a wall planner (5E): 12 month tiles (paper, a faint grid of days); at fill_t each month gets its
+    payment strip (basswood royalty + teal rent, in the example's proportion `split` = rent share); at month_t one tile
+    lifts out (a teal outline); at day_t one day cell in it lights teal. YearPlanner(x, y, cols, rows, tw, th, t_in,
+    fill_t, month_t, day_t, split=0.714, gap=26)  (x, y = top-left). month_xy() / day_xy() = anchors."""
+    z = 28
+
+    def __init__(self, x, y, cols, rows, tw, th, t_in, fill_t, month_t, day_t, split=0.714, gap=26.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cols, self.rows, self.tw, self.th, self.gap = x, y, cols, rows, tw, th, gap
+        self.fill_t, self.month_t, self.day_t, self.split = fill_t, month_t, day_t, split
+        self.mi, self.di = 0, 17
+
+    def tile(self, k):
+        col, row = k % self.cols, k // self.cols
+        return self.x + col * (self.tw + self.gap), self.y + row * (self.th + self.gap)
+
+    def _day_rect(self, tx, ty, d):
+        gx, gy = tx + self.tw * 0.08, ty + self.th * 0.20
+        cw, ch = self.tw * 0.84 / 7, self.th * 0.48 / 5
+        col, row = d % 7, d // 7
+        return skia.Rect.MakeXYWH(gx + col * cw, gy + row * ch, cw, ch)
+
+    def _lift(self, t):
+        k = ease_out_back(ramp(t, self.month_t, 0.35), 1.3)
+        return -DEPTH[0] * 90 * k, -DEPTH[1] * 90 * k - 40 * k
+
+    def month_xy(self):
+        tx, ty = self.tile(self.mi)
+        return tx + self.tw / 2, ty + self.th / 2
+
+    def day_xy(self, t=1e9):
+        tx, ty = self.tile(self.mi)
+        ox, oy = self._lift(t)
+        r = self._day_rect(tx + ox, ty + oy, self.di)
+        return r.centerX(), r.centerY()
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.cols * (self.tw + self.gap) + 600, self.rows * (self.th + self.gap) + 600)
+
+    def cues(self):
+        out = [("ticks", self.fill_t, 0.4, {}), ("slide", self.month_t, 0.35, {}), ("pop", self.day_t, 0.45, {})]
+        return [q for q in out if q[1] > 0.05] if self.sfx else []
+
+    def _tile(self, c, tx, ty, a, fu, lifted=False, du=0.0):
+        R = skia.Rect.MakeXYWH(tx, ty, self.tw, self.th)
+        c.drawRect(R.makeOffset(10 if not lifted else 30, 14 if not lifted else 44), paint((0, 0, 0), (0.16 if not lifted else 0.3) * a, blur=10))
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(skia.Rect.MakeXYWH(tx, ty, self.tw, self.th * 0.12), paint((214, 216, 214), a))
+        gp = paint(GHOST, 0.9 * a, stroke=2.5)
+        for d in range(31):
+            c.drawRect(self._day_rect(tx, ty, d).makeInset(3, 3), gp)
+        if fu > 0:
+            yb = ty + self.th * 0.74
+            hh = self.th * 0.16
+            ww = (self.tw * 0.84) * fu
+            x0 = tx + self.tw * 0.08
+            wr = ww * self.split
+            c.drawRect(skia.Rect.MakeXYWH(x0, yb, wr, hh), paint(TEAL, a))
+            c.drawRect(skia.Rect.MakeXYWH(x0 + wr, yb, ww - wr, hh), paint(WOOD, a))
+        if du > 0:
+            r = self._day_rect(tx, ty, self.di).makeInset(2, 2)
+            c.drawRect(r, paint(TEAL, a * du))
+        c.drawRect(R, paint((150, 152, 150), 0.7 * a, stroke=3 if not lifted else 0.01))
+        if lifted:
+            c.drawRect(R.makeOutset(8, 8), paint(TEAL, a, stroke=10))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for k in range(self.cols * self.rows):
+            tx, ty = self.tile(k)
+            fu = ease_out_cubic(ramp(t, self.fill_t + 0.05 * k, 0.3))
+            if k == self.mi and t >= self.month_t:
+                c.drawRect(skia.Rect.MakeXYWH(tx, ty, self.tw, self.th), paint(GHOST, 0.6 * a, stroke=4))
+                continue
+            self._tile(c, tx, ty, a, fu)
+        if t >= self.month_t:
+            tx, ty = self.tile(self.mi)
+            ox, oy = self._lift(t)
+            self._tile(c, tx + ox, ty + oy, a, 1.0, lifted=True, du=ramp(t, self.day_t, 0.2))
+
+
+class PunchTicket(Ticket):
+    """1B's teal ticket again, punched at punch_t (5E): a round hole is punched through its top-right corner (the foam
+    shows; the paper disc pops away). PunchTicket(x, y, w, h, t_in, line, sub, punch_t, rot=-2.5)"""
+
+    def __init__(self, x, y, w, h, t_in, line, sub, punch_t, rot=-2.5, size=None, t_out=None, z=None, sfx=True):
+        super().__init__(x, y, w, h, t_in, line, sub, rot, size, t_out, z, sfx)
+        self.punch_t = punch_t
+
+    def cues(self):
+        return ([("pop", self.punch_t, 0.55, {})] if self.punch_t > 0.05 else []) if self.sfx else []
+
+    def draw(self, c, res, t):
+        super().draw(c, res, t)
+        if t < self.punch_t:
+            return
+        a = self.fade(t)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        hx, hy, r = self.w / 2 - self.h * 0.26, -self.h * 0.27, self.h * 0.11
+        c.drawCircle(hx, hy, r, paint(FOAM_DK, a))
+        c.drawCircle(hx, hy, r, paint(TEAL_DK, a, stroke=6))
+        c.drawCircle(hx + r * 0.25, hy + r * 0.25, r * 0.75, paint((0, 0, 0), 0.12 * a))
+        u = ramp(t, self.punch_t, 0.7)
+        if u < 1:                                  # the paper disc pops away and falls
+            dx_, dy_ = 90 * u, -120 * u + 420 * u * u
+            c.drawCircle(hx + dx_, hy + dy_, r, paint(TEAL, a * (1 - u)))
+        c.restore()
+
+
+def draw_cost_icon(c, x, y, s, kind, a=1.0, lit=True):
+    """A small model icon on the franchisee's cost tray (5F), centred on (x, y), about s across; lit=False draws it pale.
+    kinds: food (a box and a cup), crew (a figure), power (a bulb), fryer (a steel fryer with a basket), tax (a tax bill on
+    a site), shield (insurance), wrench (upkeep), loan (a stack of coins)."""
+    if a <= 0:
+        return
+    W_ = WHITE if lit else (230, 230, 226)
+    WD = WHITE_DK if lit else (214, 214, 210)
+    STL = (178, 184, 190) if lit else (222, 222, 218)
+    WO = WOOD if lit else (232, 226, 214)
+    WK = WOOD_DK if lit else (214, 206, 192)
+    IK = INK if lit else (196, 196, 192)
+    sh = 0.22 * a if lit else 0.06 * a
+    if kind == "food":
+        bs = s * 0.42
+        draw_block(c, x - s * 0.40, y + s * 0.30, bs, "white" if lit else "dim", a, hfrac=0.62, shadow=False)
+        cx_, cb, cw, ch = x + s * 0.20, y + s * 0.30, s * 0.24, s * 0.46
+        P = skia.Path(); P.moveTo(cx_ - cw / 2, cb - ch); P.lineTo(cx_ + cw / 2, cb - ch); P.lineTo(cx_ + cw * 0.38, cb); P.lineTo(cx_ - cw * 0.38, cb); P.close()
+        c.drawPath(P, paint(W_, a)); c.drawPath(P, paint(WD, a, stroke=4))
+        c.drawLine(cx_ + 6, cb - ch - 6, cx_ + 22, cb - ch - 60, paint(GREY if lit else (220, 220, 216), a, stroke=6))
+    elif kind == "crew":
+        draw_figure(c, x, y + s * 0.40, s * 0.80, "wood" if lit else "dim", a, seed=4)
+    elif kind == "power":
+        c.drawCircle(x + s * 0.06, y - s * 0.06, s * 0.27, paint((0, 0, 0), sh))
+        c.drawCircle(x, y - s * 0.10, s * 0.26, paint((252, 248, 228) if lit else (236, 236, 232), a))
+        c.drawCircle(x, y - s * 0.10, s * 0.26, paint(WD, a, stroke=5))
+        c.drawRect(skia.Rect.MakeXYWH(x - s * 0.12, y + s * 0.14, s * 0.24, s * 0.22), paint(STL, a))
+        for k in range(3):
+            c.drawLine(x - s * 0.12, y + s * (0.18 + 0.06 * k), x + s * 0.12, y + s * (0.18 + 0.06 * k), paint(IK, 0.5 * a, stroke=3))
+        fp = skia.Path(); fp.moveTo(x - s * 0.08, y - s * 0.02); fp.lineTo(x - s * 0.02, y - s * 0.18); fp.lineTo(x + s * 0.03, y - s * 0.04)
+        fp.lineTo(x + s * 0.08, y - s * 0.18)
+        c.drawPath(fp, paint(WK if lit else (210, 210, 206), a, stroke=5))
+    elif kind == "fryer":
+        R = skia.Rect.MakeXYWH(x - s * 0.34, y - s * 0.18, s * 0.68, s * 0.52)
+        c.drawRect(R.makeOffset(s * 0.05, s * 0.06), paint((0, 0, 0), sh))
+        c.drawRect(R, paint(STL, a)); c.drawRect(R, paint(IK, 0.4 * a, stroke=4))
+        c.drawRect(skia.Rect.MakeXYWH(x - s * 0.28, y - s * 0.30, s * 0.56, s * 0.12), paint((150, 156, 162) if lit else (226, 226, 222), a))
+        c.drawLine(x + s * 0.10, y - s * 0.30, x + s * 0.30, y - s * 0.44, paint(IK, 0.8 * a, stroke=7))
+        for k in range(3):
+            c.drawLine(x - s * 0.24 + k * s * 0.2, y + s * 0.02, x - s * 0.16 + k * s * 0.2, y + s * 0.02, paint(IK, 0.5 * a, stroke=4))
+    elif kind == "tax":
+        R = skia.Rect.MakeXYWH(x - s * 0.26, y - s * 0.38, s * 0.52, s * 0.70)
+        c.drawRect(R.makeOffset(s * 0.05, s * 0.06), paint((0, 0, 0), sh))
+        c.drawRect(R, paint(PAPER if lit else (240, 240, 236), a)); c.drawRect(R, paint(IK, 0.35 * a, stroke=3))
+        hp = skia.Path(); hp.moveTo(x - s * 0.14, y - s * 0.10); hp.lineTo(x, y - s * 0.24); hp.lineTo(x + s * 0.14, y - s * 0.10)
+        hp.lineTo(x + s * 0.14, y + s * 0.04); hp.lineTo(x - s * 0.14, y + s * 0.04); hp.close()
+        c.drawPath(hp, paint(WO, a)); c.drawPath(hp, paint(WK, a, stroke=3))
+        for k in range(3):
+            c.drawLine(x - s * 0.18, y + s * (0.12 + 0.06 * k), x + s * 0.18, y + s * (0.12 + 0.06 * k), paint(IK, 0.45 * a, stroke=3))
+    elif kind == "shield":
+        P = skia.Path(); P.moveTo(x, y - s * 0.38); P.lineTo(x + s * 0.30, y - s * 0.26); P.lineTo(x + s * 0.26, y + s * 0.08)
+        P.quadTo(x + s * 0.18, y + s * 0.30, x, y + s * 0.40); P.quadTo(x - s * 0.18, y + s * 0.30, x - s * 0.26, y + s * 0.08)
+        P.lineTo(x - s * 0.30, y - s * 0.26); P.close()
+        c.save(); c.translate(s * 0.05, s * 0.06); c.drawPath(P, paint((0, 0, 0), sh)); c.restore()
+        c.drawPath(P, paint(W_, a)); c.drawPath(P, paint(IK, 0.45 * a, stroke=5))
+        c.drawLine(x, y - s * 0.28, x, y + s * 0.30, paint(WD, a, stroke=5))
+    elif kind == "wrench":
+        c.save(); c.translate(x, y); c.rotate(-40)
+        c.drawRoundRect(skia.Rect.MakeXYWH(-s * 0.07 + s * 0.04, -s * 0.30 + s * 0.05, s * 0.14, s * 0.62), s * 0.05, s * 0.05, paint((0, 0, 0), sh))
+        c.drawRoundRect(skia.Rect.MakeXYWH(-s * 0.07, -s * 0.30, s * 0.14, s * 0.62), s * 0.05, s * 0.05, paint(STL, a))
+        c.drawCircle(0, -s * 0.34, s * 0.15, paint(STL, a))
+        c.drawRect(skia.Rect.MakeXYWH(-s * 0.05, -s * 0.52, s * 0.10, s * 0.18), paint(FOAM if lit else (240, 240, 236), a))
+        c.drawCircle(0, -s * 0.34, s * 0.15, paint(IK, 0.4 * a, stroke=3))
+        c.restore()
+    elif kind == "loan":
+        for k in range(4):
+            yy = y + s * 0.26 - k * s * 0.12
+            R = skia.Rect.MakeXYWH(x - s * 0.26, yy - s * 0.08, s * 0.52, s * 0.14)
+            if k == 0:
+                c.drawOval(R.makeOffset(s * 0.05, s * 0.05), paint((0, 0, 0), sh))
+            c.drawOval(R, paint(WO, a)); c.drawOval(R, paint(WK, a, stroke=3))
+        R = skia.Rect.MakeXYWH(x + s * 0.06, y - s * 0.36, s * 0.30, s * 0.30)
+        c.drawRect(R, paint(PAPER if lit else (240, 240, 236), a)); c.drawRect(R, paint(IK, 0.4 * a, stroke=3))
+        c.drawLine(R.left() + 8, R.centerY(), R.right() - 8, R.centerY(), paint(IK, 0.5 * a, stroke=3))
+
+
+class CostTray(Item):
+    """A model-maker's tray of the franchisee's own costs (5F): a basswood-rimmed foam tray with cells (cols a row); each
+    cell holds a small model icon, pale from t_in, set down in colour on its word. icons=[(kind, t)] (see
+    draw_cost_icon). CostTray(x, y, w, h, t_in, icons, cols=4)  (x, y = top-left). cell_xy(k) = a cell's icon centre."""
+    z = 26
+
+    def __init__(self, x, y, w, h, t_in, icons, cols=4, icon=260.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.icons, self.cols, self.icon = x, y, w, h, icons, cols, icon
+        self.rows = int(math.ceil(len(icons) / cols))
+        self.cw, self.ch = (w - 80) / cols, (h - 80) / self.rows
+
+    def cell_xy(self, k):
+        col, row = k % self.cols, k // self.cols
+        return self.x + 40 + (col + 0.5) * self.cw, self.y + 40 + row * self.ch + self.ch * 0.40
+
+    def label_y(self, k):
+        row = k // self.cols
+        return self.y + 40 + row * self.ch + self.ch * 0.86
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.w + 600, self.h + 600)
+
+    def cues(self):
+        return [("pop", t_, 0.35, {}) for (_, t_) in self.icons if t_ > 0.05] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x, self.y, self.w, self.h)
+        c.drawRoundRect(R.makeOffset(20, 30), 40, 40, paint((0, 0, 0), 0.28 * a, blur=22))
+        c.drawRoundRect(R, 40, 40, paint(WOOD, a))
+        for k in range(4):
+            yy = R.top() + 12 + k * 7
+            c.drawLine(R.left() + 50, yy, R.right() - 50, yy + 3, paint(WOOD_DK, 0.25 * a, stroke=3))
+        I = R.makeInset(30, 30)
+        c.drawRoundRect(I, 22, 22, paint(FOAM, a))
+        c.drawRoundRect(I, 22, 22, paint(WOOD_DK, 0.7 * a, stroke=6))
+        gp = paint(GHOST, 0.8 * a, stroke=4)
+        for col in range(1, self.cols):
+            xx = self.x + 40 + col * self.cw
+            c.drawLine(xx, I.top() + 30, xx, I.bottom() - 30, gp)
+        for row in range(1, self.rows):
+            yy = self.y + 40 + row * self.ch
+            c.drawLine(I.left() + 30, yy, I.right() - 30, yy, gp)
+        for k, (kind, t_) in enumerate(self.icons):
+            cx, cy = self.cell_xy(k)
+            if t < t_:
+                draw_cost_icon(c, cx, cy, self.icon, kind, a, lit=False)
+                continue
+            u = ramp(t, t_, 0.3)
+            drop = (1 - ease_out_back(u, 1.4)) * 120
+            draw_cost_icon(c, cx, cy - drop, self.icon, kind, a, lit=True)

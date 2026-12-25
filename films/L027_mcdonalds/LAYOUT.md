@@ -144,7 +144,7 @@ site plates with parcels on one scale + a photo, a field of 139 blocks).
   no kitchen costs (struck icons); E 47-48: LEFT $13.9B = 84%; 15% vs 84% side by side on one scale (same arches, very
   different math: do not type it); F 49-51: 62% OF REVENUE vs ≈ 90% OF RESTAURANT MARGIN (two stacked bars), MARGIN_NOTE;
   ? and the arrow out RIGHT.
-- **Ch 4 IV · THE LANDLORD UNDER THE ARCHES (row 4, leftward; lines 52-69; stage 3)**: A 52-54: a big model of ONE
+- **Ch 4 IV · THE LANDLORD UNDER THE ARCHES (row 4, leftward; lines 52-69; BUILT in stage 3: see `chapters/ch04.py` and STATE.md; the plan as it was:)**: A 52-54: a big model of ONE
   restaurant lot (building, parking, drive-thru, the corner) whose land is outlined teal (OWNED OR LEASED BY MCDONALD'S),
   a teal arrow RENT from the franchisee's restaurant to the land; P05 (a restaurant building) or P01 again; B 55-57:
   HARRY SONNEBORN · FIRST PRESIDENT (type only, no photo); the quote on a card, `F.HS_QUOTE`, with `F.SRC_HS` in full
@@ -154,7 +154,7 @@ site plates with parcels on one scale + a photo, a field of 139 blocks).
   ON LEASED LAND $15.5B (white blocks), EQUIPMENT $3.0B (grey), one scale (= $49.3B with other $0.5B); E 64-65: NET
   $28.2B of TOTAL ASSETS $59.5B = 47% (59.5 blocks, 28.2 lit); F 66-69: a 20-year franchise as 20 road segments, YEAR 0
   -> YEAR 20, then three branches: SAME OWNER · A NEW ONE · CLOSED; the site stays teal; ? and the arrow out LEFT.
-- **Ch 5 V · ONE RESTAURANT'S CHECKS (row 5, rightward; lines 70-90; stage 3)**: A 70-72: AN ILLUSTRATIVE EXAMPLE: P06
+- **Ch 5 V · ONE RESTAURANT'S CHECKS (row 5, rightward; lines 70-90; BUILT in stage 3: see `chapters/ch05.py` and STATE.md; the plan as it was:)**: A 70-72: AN ILLUSTRATIVE EXAMPLE: P06
   (a meal) + $4M OF SALES A YEAR + US FRANCHISED AVERAGE ≈ $3.99M; the restaurant's model lot with **400 parking spaces
   (ONE SPACE = $10,000 OF SALES)** laid out; B 73-76: a franchise term sheet, RECREATION (`PaperTable`): ROYALTY 4% (5% IF
   NEW, SINCE JAN 1, 2024), ADVERTISING AT LEAST 4%, INITIAL FEE $45,000, RENT: A % OF SALES, VARIES BY SITE, TERM 20
@@ -199,14 +199,15 @@ edge stays left of 56 %), `film.fade_out` 0.6. The placeholder in `scene.py` doe
 | P01 | A McDonald's on its lot, parking lot and pole sign | Random Retail · CC BY 2.0 | ch1 B (used); ch4 A |
 | P02 | Customers at a McDonald's counter, Miles City, MT | dave_mcmt · CC BY 2.0 | ch1 D (used) |
 | P03 | A McDonald's in Tokyo | Goat Tree Designs · CC BY 2.0 | ch1 E (used) |
-| P04 | A burger in its box | pointnshoot · CC BY 2.0 | ch3 C (the thin burger business) |
-| P05 | A McDonald's restaurant building, Miles City, MT | dave_mcmt · CC BY 2.0 | ch4 A (the building and the corner) |
-| P06 | A burger, fries and a drink | herval · CC BY 2.0 | ch5 A (the example restaurant's food) |
+| P04 | A burger in its box | pointnshoot · CC BY 2.0 | ch3 C (used) |
+| P05 | A McDonald's restaurant building, Miles City, MT | dave_mcmt · CC BY 2.0 | ch4 A (used: beside the site model) |
+| P06 | A burger, fries and a drink | herval · CC BY 2.0 | ch5 A (used: the example restaurant's food) |
 | P07 | Drive-thru menu boards at night | dankeck · CC0 | ch6 E (the value-menu tension) |
 | P08 | A McDonald's sign, Meriden, CT | JeepersMedia · CC BY 2.0 | finale or ch6 F (both) |
 | P09 | A McDonald's drive-thru | Clotee Pridgen Allochuku · CC BY 2.0 | ch5 or ch4 (spare) |
 
 All nine come from `assets/photos/` (earlier videos; credit files checked: CC BY 2.0 / CC0). None fetched (Openverse and
 Wikimedia answer 429 here). No photo shows a worker as a victim or villain. Recreations (`photos.json` `recreations`):
-R0 (the site model and everything in it), R0b (the units), R1 (the 10-K revenue table, ch1 B). Stage 3 adds the term
-sheet (ch5 B) as R2; stage 4 the risk-factor card (ch6 D) if it is drawn as paper.
+R0 (the site model and everything in it), R0b (the units and the drawn explainers), R1 (the 10-K revenue table, ch1 B),
+R1b (the 10-K lines of its own restaurants, ch3 B), R2 (the franchise term sheet, ch5 B: stage 3); stage 4 adds the
+risk-factor card (ch6 D) if it is drawn as paper.
