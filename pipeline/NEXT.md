@@ -231,3 +231,4 @@
 - L027 stage 2 committed (c7c9f4a: ch2 where the money comes from, ch3 what it keeps). Stage 3 (ch4-5) started 25 Dec.
 - L027 stage 3 committed (c981339: ch4 the landlord, ch5 one restaurant's checks). Stage 4 (ch6, finale, sound, render, thumb, spec) started 25 Dec.
 - L027 McDonald's finished and uploaded 25 Dec: BsvH97Csw-o, private, public Wed 6 Jan 23:30 IST (8:02, thumbnail set). L028 Nike (remake of L015, airs Fri 8 Jan 23:30 IST) stage 1 started 25 Dec.
+- L028 Nike stage 1 committed (c4e8835: the pattern bench, 93 lines, 8:01.7, ch1 the shoe dog). Stage 2 (ch2-3) started 25 Dec.
