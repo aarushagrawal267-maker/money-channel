@@ -6,10 +6,12 @@ Avalanche vs Snowball, Real Math". Airs **Mon 11 Jan 2027, 23:30 IST**. Remake o
 one full household month by month): `122_avalanche_snowball` (goods railway at dawn, airs Thu 31 Dec), `096_minimum_payment_trap`
 (aired 22 Dec), `114_payday_loans` (time-clock wall), `102_car_loan_cost`; the long `L025_credit_cards_business` (green circuit
 board: how card companies earn) is neither repeated in look nor in content. Built in 4 stages by separate agents.
-**STATE: STAGE 1 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the
-scaffold and chapter 1 (built, probed, stripped, 720p draft with its frames). Next: **stage 2 = chapters 2 and 3**
-(`chapters/ch02.py`, `ch03.py`), stage 3 = chapters 4 and 5, stage 4 = chapter 6, the finale, continuity, sound, the full
-render, the thumbnail and the pipeline files. Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the
+scaffold and chapter 1 (built, probed, stripped, 720p draft with its frames). Stage 2: chapters 2 and 3 (`chapters/ch02.py`,
+`ch03.py`: built, probed, stripped incl. the turns 1->2, 2->3, 3->4, 720p drafts with their frames), facts.py's stage-2
+block, nine new items, hero / typed of lines 17-46 (see "Done (stage 2)" below). Next: **stage 3 = chapters 4 and 5**
+(`chapters/ch04.py`, `ch05.py`), stage 4 = chapter 6, the finale, continuity, sound, the full render, the thumbnail and the
+pipeline files. Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -303,13 +305,185 @@ glass = $1,000** (one diameter, one ppm per panel: one scale; 1C: $1 TRILLION, s
 - The old spec's "about eleven hundred dollars" for the card at the promo's end: the screen may say ≈ $1,100 (`BT_LEFT_S`)
   or $1,105 (`USD(BT_LEFT)`); both are asserted.
 
+## Done (stage 2, 25 Dec 2026)
+
+- `facts.py`: a stage-2 block at the END (lines 1-487, the MODEL BLOCK and stage 1's block, are byte-identical: `git diff`
+  shows additions only; every rounding asserted; no model name shadowed). Helpers `pay(sim, k, m)` (what debt k received in
+  month m: last balance + interest − this balance; asserted to sum to $1,000 every full month of A and SN) and
+  `mins_due(sim, m)` (the minimums due in month m, as `simulate` works them out). 2A `LIST_COLS`; 2B-2C `RATES` (24 / 18 /
+  12 / 7.5), `AVG_RATES` (22.36 card, 11.9 personal loan, 7.54 car), `AVG_CARD_S`, `ABOVE_AVG_PTS` +1.64 POINTS, `PL_AVG_S`,
+  `CAR_AVG_S`, `LOAN_AVG_NOTE`; 2D `FLOOR_S` $35, `CARD_A_INT1_S` $180, `CARD_A_ONE1_S` $90, `CARD_A_MIN1_S` $270,
+  `CARD_A_INT_EQ` $9,000 × 24% ÷ 12, `CARD_A_ONE_EQ` 1% × $9,000, `CARD_A_SUM_EQ`, `CARD_B_MIN1_S` $37.50; 2E `MINS_DUE_A`
+  (the avalanche run's minimums due, months 1-30: $727.50 falling to $260), `MIN_TOTAL_2S` $727.50, `EXTRA1_2S` $272.50,
+  `EXTRA_EQ` $1,000 − $727.50 = $272.50, `DIAL_MAX` / `DIAL_STEP` (the pump's dial, $0-$1,200); 2F `FLOW_PX` 0.30 (world px of
+  liquid width per $ a month: ONE width scale), `PAY1`; 3A `AVAL_POS` / `SNOW_POS` (the order badges); 3B `ROLL_M0` / `ROLL_M1`
+  (months 4 / 6), `ROLL_B_S` ≈ $318 (Card B's month-4 payment), `ROLL_L0_S` $160 -> `ROLL_L1_S` ≈ $483 (the loan's month-6
+  payment, after Card B's roll), `ROLL_X_S` ×3.0; 3C / 3E `PAID_A_S` / `PAID_S_S` (MONTH 21 ... / MONTH 26 ...); 3D
+  `CROSSED_A` (debts at $0 after each month: 0 for months 0-20, 1 at 21), `NONE_MONTHS_S` 20 MONTHS, `A_M20_LEFT_S` $145 (Card A
+  after month 20); 3E `GAP_TICKS` / `GAP_TICK_S` ($0-$600); 3F `A_MONTHS_S` / `SN_MONTHS_S`, `MONTH_MORE_S` AND 1 MONTH,
+  `INT_CAP` 5,500 (the interest cylinders), `FIRST_EMPTY_S` (1B's plates). `python3 films/L029_debt_payoff/facts.py`: every
+  assert passes.
+- `items.py` (docstring updated): optional arguments on old items, defaults unchanged (chapter 1 renders as before):
+  `Plate(pre=)`, `ListForm(col_size=, title_size=, fill=)`, `ChartRecorder(dots=, u_fn=)`, `TimePipe(frac=)`. New:
+  `RateGauge`, `RateRail`, `EngravedPlate`, `BigValve`, `Pump`, `FlowPipe`, `Fitting`, `Badge`, `MonthCells` (see the
+  docstring).
+- `chapters/ch02.py`, `chapters/ch03.py` (each docstring lists its panels and hits).
+- `script.json`: `hero` / `typed` of lines 17-46 rewritten to what is built (`scratchpad/L029/s2/heroes_s2.py`: it asserts
+  text / spoken / gap_after / id / fact_notes and every other line unchanged; `git diff` shows only hero / typed lines);
+  `beats.md` re-made with `make_beats.py` (0 warnings, 8:09.0). The voice files are untouched (md5 of `audio/takes/*.wav`,
+  `timing.json`, `words.json`, `narration.m4a` checked against the pre-stage copy: `scratchpad/L029/s2/voice_md5_before.txt`).
+- `photos.json` / `credits.md` / `meta.json`: unchanged (P03 was already registered; nothing new drawn that looks like a
+  document except 1F's DEBT LIST form, R1, which 2A reuses).
+
+### What chapter 2 contains (`chapters/ch02.py`, row 2, travelled LEFT: 2A at x = 27,000 ... 2F at x = 0)
+- A (17-18) STEP 1 · THE LIST: P03 (a planner page with bills and pay days) in a brass bezel, PHOTO: ... and RECREATION: THE
+  FORM, AN EXAMPLE notes; a vermilion STEP 1 plate on "one"; 1F's DEBT LIST clipboard comes back bigger, printed: BALANCE /
+  RATE / MINIMUM light on their words; on "All of them" its four rows fill with grey pencil strokes (rows, no words); a
+  vermilion tick on "place".
+- B (19-21) THE TWO CARDS: EXAMPLE HOUSEHOLD · OUR SIMULATION on "example" (not F.EXAMPLE here: "an example household" is
+  spoken in line 19); the enamel plate NUMBERS: OURS · RATES: NEAR REAL AVERAGES on "realistic"; two empty tanks (ppm 66, no
+  taps) fill: Card A to 9 marks / $9,000 on "nine", Card B to 1.5 / $1,500 on "fifteen"; a big RATE GAUGE (CARD RATES · %
+  A YEAR, 0-30) whose needles A / B swing to 24% on "twenty-four" and 18% on "eighteen"; the national average marked in
+  vermilion on the dial on "national": NATIONAL AVERAGE 22.36% · +1.64 POINTS (CARD A); notes ONE MARK = $1,000 ·
+  NATIONAL AVERAGE: FEDERAL RESERVE G.19, Q3 2026 (P) · CARD ACCOUNTS PAYING INTEREST · COMMERCIAL BANKS.
+- C (22) THE LOANS: one horizontal RATE RAIL 0-25% (THIS HOUSEHOLD: the cards' pointers grey from arrival, the loans'
+  pointers drop in on "twelve" / "seven" with 12% / 7.5%; the Fed's averages tick under it in vermilion on "average", 11.9%
+  / 7.54%, THE FED'S AVERAGES · Q3 2026 (P)); the two loan tanks (same ppm as 2B) fill on "personal" / "car", $4,500 /
+  $10,000; notes 24-MONTH PERSONAL LOAN · 60-MONTH NEW CAR LOAN · Q3 2026 (P) and SOURCE: FEDERAL RESERVE G.19 · COMMERCIAL
+  BANKS · NOV 6, 2026.
+- D (23-24) THE MINIMUMS, MONTH 1: Card A's drain valve CLOSE UP (CARD A · $9,000 painted on its glass); the engraved brass
+  plate CARD MINIMUM / INTEREST + 1% OF BALANCE / NEVER UNDER $35 / OUR ASSUMPTION (vermilion) on "formula"; $9,000 × 24% ÷
+  12 = $180 on "interest", 1% × $9,000 = $90 on "one percent", a vermilion ring round NEVER UNDER $35 on "thirty-five", $180
+  + $90 = $270 (vermilion, MONTH 1) after "dollars" and the valve's lever opens, a grey stream runs; right: the loans' two
+  valves open on "fixed" (PERSONAL LOAN · FIXED / CAR LOAN · FIXED), $160 / $260 EACH MONTH land on their words.
+- E (25-26) THE PUMP: the four tanks (ppm 46) on one manifold into a brass PUMP (flywheel turning) under a big dial ($ A
+  MONTH, $0-$1,200); $25,000 OWED IN ALL on "twenty-five"; the dark needle to ≈ $728 (MINIMUMS DUE, IN MONTH 1 · DARK
+  NEEDLE) on "seven hundred"; THEY PAY $1,000 and the vermilion needle on "one thousand"; on "every month" a vermilion lock
+  pin goes through the bezel (LOCKED · EVERY MONTH); on "minimums fall" the dark needle sinks through the avalanche run's
+  minimums due (THE DARK NEEDLE SINKS / MONTHS 1–28, SIMULATED) while the locked needle stays.
+- F (27-28) MONTH 1 · WHERE THE $1,000 GOES · WIDTH = DOLLARS, ONE SCALE: four grey flows (CARD A · $270, CARD B · $37.50,
+  LOAN · $160, CAR · $260; $270 + $37.50 + $160 + $260 = $727.50) and the vermilion EXTRA join a brass header into the
+  $1,000 A MONTH, TO THE PUMP (all flowing right, toward 2E's pump); the extra fills, $1,000 − $727.50 = $272.50 and ≈ $272
+  EXTRA · MONTH 1 on "two hundred"; its pipe ends in a T: a vermilion ? on "question"; on "split" the two arms fill
+  vermilion out of the T, AVALANCHE / SNOWBALL; the arrow out LEFT. Last key `E(28) − 0.15`. Then U2 ($25,000 · MINIMUMS ≈
+  $728 / $1,000 FIXED: ≈ $272 EXTRA), J3.
+
+### What chapter 3 contains (`chapters/ch03.py`, row 3, travelled RIGHT: 3A at x = 0 ... 3F at x = 27,000)
+- A (29-30) THE TWO RULES: two rigs side by side (ppm 44, full, month 0), AVALANCHE / SNOWBALL (lit on their names); AIM:
+  HIGHEST RATE on "highest" (Card A's lever vermilion, a dashed ring, its 24% vermilion; the rates under the tanks) and AIM:
+  SMALLEST BALANCE on "smallest" (Card B's lever, $1,500 vermilion; the balances under the tanks); round enamel badges on the
+  glass give each rig's order (1-4; the first vermilion), lit on "first"; VS; notes (the number on each tank = the order).
+- B (31-32) THE ROLL · THE SNOWBALL'S FIRST, MONTHS 3–9: four tanks draining from the real snowball balances on a month
+  dial (held at 5 between "gone" and "rolls"); every payment is a flow out of its valve into a brass header to the pump
+  (width = dollars, one scale); on "every minimum" the valves open and the flows run (grey minimums, Card B vermilion:
+  ≈ $318), RULE 1: ALL MINIMUMS PAID; on "gone" Card B runs dry (month 5, as 1B showed: the glass rings, MONTH 5, its lever
+  closes and its flow stops); on "rolls" a vermilion arrow runs along the header to the loan, whose lever turns vermilion
+  and whose flow widens from $160 to ≈ $483, RULE 2: A FREED PAYMENT MOVES ON; on "speed" THE LOAN'S PAYMENT ×3.0 and the
+  loan drains faster (months 6-9). Note: THE AVALANCHE ROLLS THE SAME WAY.
+- C (33-35) THE AVALANCHE: one rig (ppm 62, taps dripping while a balance is left) runs months 0 -> 30 on a big dial,
+  keyed so 21 / 23 / 25 / 30 land on their words; EXTRA AIMED AT: CARD A · 24% and its lever on "Card A"; at each dry moment
+  the glass rings, MONTH 21 / 23 / 25 / 30 lands on its plate (MONTH ?? before) and a vermilion arrow runs along the
+  manifold to the next aimed tank, whose lever turns vermilion.
+- D (36-37) 20 MONTHS, NOTHING CROSSED OFF: twenty small cells (months 1-20; in each, the avalanche's four balances after
+  that month as little glass columns on one scale) fill in a sweep from "Notice"; a START cell (month 0); 20 MONTHS
+  (vermilion) on "twenty"; MONTH 20: CARD A STILL OWES $145 and a ring on that column on "single"; CROSSED OFF: 0 on
+  "crossed"; the 21st cell (Card A empty, a vermilion tick, 21) shows with a ring on "going".
+- E (38-40) THE SNOWBALL: the same kind of rig (ppm 50, no taps) runs 0 -> 31 (5 / 14 / 26 / 31 on their words, plates,
+  roll arrows); EXTRA AIMED AT: CARD B · $1,500; then a chart recorder: INTEREST PAID SO FAR: SNOWBALL MINUS AVALANCHE on
+  "cost", UNTIL MONTH 26: CARD A UNPAID, AT 24% on "waits"; the pen draws `F.GAP_CUM` month by month ($0 / $200 / $400 on a
+  $0-$600 grid) from "While", reaching month 26 on "growing" and flattening on "stops" (a ring at month 26, 26 in vermilion).
+  ≈ $587 is NOT shown here (it is spoken in line 43).
+- F (41-46) FINAL SCORE: two interest cylinders on one scale (ppm 150, ONE MARK = $1,000): AVALANCHE / 30 MONTHS on
+  "thirty", it fills to 4.47 marks and ≈ $4,470 lands on "four"; SNOWBALL / 31 MONTHS on "thirty-one", 5.06 marks, ≈ $5,055
+  on "five"; a dashed vermilion level line, the snowball's extra 0.59 marks turn vermilion and ≈ $587 (THE AVALANCHE'S
+  SAVING) on "five hundred", AND 1 MONTH on "a month"; MATH WINNER: AVALANCHE on "wins"; ≈ 13% MORE (INTEREST, SNOWBALL VS
+  AVALANCHE) on "thirteen"; FIRST TANK EMPTY · MONTHS, ONE SCALE: two glass time pipes (0-31) fill to MONTH 5 (vermilion,
+  snowball) and MONTH 21 (debt ink, avalanche) on "win", a vermilion bracket and 16 MONTHS on "sixteen" (1B's tease paid
+  off); a vermilion ? on "matter"; the tag WHAT RESEARCH SAYS · CHAPTER IV on "Researchers" (1B's tag); the arrow out RIGHT.
+  Last key `E(46) − 0.15`. Then U3 (AVALANCHE: ≈ $587 LESS INTEREST / SNOWBALL: FIRST WIN 16 MONTHS SOONER), J4.
+
+### Checked (stage 2, final code)
+- `out/contact_ch02.jpg` (a still per line + 2A's arrival and 2F's split) and `out/contact_ch03.jpg` (a still per line + the
+  roll, a mid-run avalanche, the 3D sweep, the chart mid-draw); `out/strips_ch02.jpg` (the turn 1->2 in 12 frames, A->B, the
+  2B hold, C->D, D->E, E->F, the turn 2->3 in 12) and `out/strips_ch03.jpg` (B->C of ch2, A->B ... E->F of ch3, the turn
+  3->4 in 12 to the ch4 placeholder): every glide shows the enamel wall and its plumbing between panels with the float
+  leading and the vermilion flow filling behind, every panel arrives laid out (dim labels, ?-figures, empty tanks, blank
+  plates), the joins J2 -> 2A, J3 -> 3A and U3 -> J4 are clean.
+- 1080p stills looked at full size (`scratchpad/L029/s2/hd/hd_*.jpg`): 2A, 2B, 2C, 2D, 2E, 2F, 3A, 3B, 3C, 3D, 3E, 3F.
+- 720p drafts with voice: `out/draft_ch02.mp4` (75-146 s: 1F's last line, U1, J2, chapter 2, U2, J3, 3A) and
+  `out/draft_ch03.mp4` (140-229 s: 2F, U2, J3, chapter 3, U3, J4, the ch4 placeholder); frames at the hit words:
+  `out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`.
+- `scratchpad/L029/tools/checks.py films/L029_debt_payoff 76 226 0.2`: 0 findings (it also sees the new items' texts:
+  `texts_for_check` on RateGauge, RateRail, EngravedPlate, BigValve, Pump, Badge, MonthCells); `rule4.py ... 1 46`: nothing.
+  `make_beats.py`: 0 warnings. Texts it cannot see: ListForm heads (92 world px, ≈ 29 px caps), MonthDial digits (big) and
+  its small MONTH label (as in 1B), Tag (84).
+- Rule-5 traps avoided while writing: "an example household" (19: the 2B header drops "AN"), "of the balance" / "balance, at
+  least" / "a common formula" / "the month's interest" (23: the formula plate says INTEREST + 1% OF BALANCE · NEVER UNDER
+  $35), "$260 a month" (24: EACH MONTH), "smallest balance first" (30: AIM: SMALLEST BALANCE), "all the extra" / "the extra
+  goes" (33), "the snowball's extra interest" (40: INTEREST PAID SO FAR: SNOWBALL MINUS AVALANCHE), "on the math alone" (44:
+  MATH WINNER), "extra in month" (27: ≈ $272 EXTRA · MONTH 1).
+- Fixed after the passes: 2B's names sat on the note line (notes moved under the gauge); 2D was three crowded columns with
+  the valve over the header (re-laid: a bigger valve, the formula plate and the worked month in the middle, bigger fixed
+  valves right; the ring round NEVER UNDER $35 drew under the plate: z raised); 2C's FED'S AVERAGES label sat on 11.9%; 2E's
+  right column ran off the panel (the pump moved left) and its sink note was 15 px caps (re-worded, 84); 2F's header touched
+  the 7 % line; 2F's arms filled toward the T after the camera left (now out of the T, from just before "split"); the big
+  pipes to the pump ran onto the bezel (shortened); 3A's two note lines overlapped and its badges were 19.6 px caps
+  (bigger); 3B's flows looked like bottles (square-cut glass), its labels sat beside the flows over the next one (now under
+  the header), the $160 / ≈ $483 overlap while fading, the roll arrow under the header (now along it) and THE LOAN'S PAYMENT
+  ran into TO THE PUMP; 3C / 3E's roll arrows crossed the tank names (now along the manifold); 3E's $600 label sat in the
+  chart's case and two chart labels overlapped the trace (now titles above the chart, the month-26 mark on the axis); 3F's
+  source note was 16 px caps (two lines); "VERMILION LEVER = WHERE THE EXTRA GOES" repeated line 33 (re-worded).
+
+### What stages 3-4 must know (from stage 2)
+- Same key pattern as ch1 (first key `L(first) + 0.45`, last `E(last) − 0.15`, glides about 1.0-1.5 s; holds drift zoom ×
+  1.0 -> 1.03 and 10-28 px, the lamp walking; even chapters drift −x). Panel A of a chapter is laid out at `L(first) − 0.6`.
+- **Chapter IV must open on 3F's open question** ("Does that matter? Researchers have actually tested it."): 3F ends on a
+  vermilion ? and the tag WHAT RESEARCH SAYS · CHAPTER IV (1B's tag, `kit.Tag(..., rgb=VERM, text_rgb=white)`, 84): bring
+  it back on 4A. 4C's "the avalanche still ≈ $587 cheaper" can reuse 3F's two interest cylinders: `Tank(x, base, 300, 150.0,
+  F.INT_CAP, F.A["interest"] / F.SN["interest"], t, valve=False, tap=False)` + `TankBand(tank_S, F.A["interest"],
+  F.SN["interest"], t, rgb=VERM)`.
+- **Callbacks available**: 2E's PUMP with its locked dial (`Pump(x, y, r, t_in, mins(t), pays(t), lock_t=)`) -> 6E ("keep
+  the first month's $728 fixed": lock the dial at `F.MIN_TOTAL`; the dark needle = `F.mins_due(F.MO, m)` sinking is the
+  trap: add a series in facts for MO / FX if needed); 2F's width-scaled flows (`FlowPipe`, `F.FLOW_PX` = 0.30 px per $ a
+  month) -> 5F / 6C if payments are compared; 2D's close-up valve + engraved plate (`BigValve`, `EngravedPlate`) -> 5B's
+  offer terms or 6I's four numbered valves; 3B's roll -> 6I's ROLL IT ON; 2B's rate gauge (`RateGauge`) -> 5E (11.9% vs
+  22.36%) or 4F's "turn the rate down"; 2C's rate rail (`RateRail`) -> 5E; 3D's month cells (`MonthCells`) -> 6A/6B if the
+  trap needs months; 3E's chart recorder (`ChartRecorder(dots=False, u_fn=)` for a long monthly series).
+- Panel types used in ch2-3 (vary them in ch4-6): a photo + a returning clipboard (2A); two tanks + a big rate gauge (2B);
+  a rate rail + two tanks (2C); a close-up valve + engraved formula + worked arithmetic + two small valves (2D); four tanks
+  on a manifold into a pump with a locked dial (2E); width-scaled flows + a T-junction (2F); two rigs with order badges (3A);
+  a roll on width-scaled flows + a dial (3B); one rig running with plates + a big dial (3C); 20 small-multiple cells (3D); a
+  rig + a chart recorder (3E); two interest cylinders + a verdict plate + two time pipes with a bracket (3F).
+- Sounds the new items cue (stage 4): `RateGauge` tick (each needle), `RateRail` tick (each marker), `EngravedPlate` pop,
+  `BigValve` click (aim) / pop, `Pump` click + a soft stamp (the lock pin), `FlowPipe` slide (fill), `Badge` (silent: many),
+  `MonthCells` tick per cell (twenty in 0.85 s: thin them or mute with sfx=False if it chatters). Good fits: a valve squeak
+  on 2D's lever and 3C/3E's vermilion lever moves, water in pipes under 2F / 3B, a soft clunk at each dry tank (3C / 3E).
+- `ctx.W` words met: W(23, "dollars") (the $270), W(27, "two hundred"), W(33, "Card A"), W(41, "four") ("four thousand"),
+  W(42, "five") ("five thousand"), W(43, "five") ("five hundred"), W(43, "a month"), W(45, "win").
+- Render speed (720p, 3 workers): ch2's 71 s (2,130 frames) in 387 s, ch3's 89 s (2,670 frames) in 471 s (1.8-2.3
+  frames/s a worker); probe sheets of 12-31 stills take 5-25 s; `checks.py` over 226 s takes about 30 s.
+
+### Unsure (stage 2)
+- 2B: NUMBERS: OURS · RATES: NEAR REAL AVERAGES rests on Card A vs the national card average and the loans vs the Fed's
+  loan averages (asserted); Card B's 18% has no reference average in the old research (none is claimed for it).
+- 2E: the dark needle's sink is the avalanche run's minimums due, months 1-28 (`F.MINS_DUE_A`), said on the panel; the
+  tanks beside it stay full (the household at the start).
+- 3B: the roll is shown with the snowball's first roll (months 3-9; Card B gone at month 5 as in 1B), not the avalanche's
+  (its first roll, month 21, is 3C's payoff); ≈ $318 / ≈ $483 / ×3.0 are the model's payments (`F.pay`), asserted.
+- 3C / 3E: the month dials run at uneven speeds (keyed to the spoken months: 0 -> 21 in 4.9 s, 21 -> 23 in 2.7 s ...); each
+  shows the true simulated month at every moment.
+- 3D: a cell column never shows less than 6 world px of ink while its balance is above $0 (month 20's Card A, $145, would be
+  3 px): a drawing convention so "not crossed off" stays visible; the $145 is said in type.
+- 3E: the chart's top grid line is $600 (unlabelled; $0 / $200 / $400 labelled); the trace still rises a little after month 26
+  (≈ $572 -> ≈ $587, the car's last months): "then it stops" is shown as a flattening, as the stage-1 assert describes.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I Why debt costs so much | `chapters/ch01.py` | 1-16 | 0.40 | 76.19 | 75.8 s | 216 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II One household, four debts | `chapters/ch02.py` | 17-28 | 78.99 | 141.26 | 62.3 s | 193 | row 2 (y 2,700), left | placeholder (stage 2) |
-| 3 III The race | `chapters/ch03.py` | 29-46 | 144.06 | 223.91 | 79.8 s | 228 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 2 II One household, four debts | `chapters/ch02.py` | 17-28 | 78.99 | 141.26 | 62.3 s | 193 | row 2 (y 2,700), left | BUILT (stage 2) |
+| 3 III The race | `chapters/ch03.py` | 29-46 | 144.06 | 223.91 | 79.8 s | 228 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV What research says | `chapters/ch04.py` | 47-58 | 226.71 | 281.90 | 55.2 s | 174 | row 4 (y 8,100), left | placeholder (stage 3) |
 | 5 V Lower the rate? | `chapters/ch05.py` | 59-76 | 284.70 | 372.45 | 87.8 s | 281 | row 5 (y 10,800), right | placeholder (stage 3) |
 | 6 VI The minimum trap, and your plan | `chapters/ch06.py` | 77-96 | 375.25 | 469.78 | 94.5 s | 284 | row 6 (y 13,500), left | placeholder (stage 4) |
@@ -420,8 +594,8 @@ t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py
       its frames (25 Dec 2026).
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`
       and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
-      drafts with their frames; hero / typed of lines 17-46; STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts with their frames; hero / typed of lines 17-46; STATE.md updated (25 Dec 2026).
 - [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts with their frames; hero / typed of lines 47-76; photos.json (the offer letter recreation); STATE.md updated.
 - [ ] Stage 4: chapter 6 (`chapters/ch06.py`), `chapters/finale.py`, continuity and sound passes (effects with a word guard,

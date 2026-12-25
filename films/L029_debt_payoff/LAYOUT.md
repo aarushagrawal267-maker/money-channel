@@ -98,40 +98,20 @@ a chart recorder; a big tap over one tank + figures; four dripping tanks + a cli
 **I · WHY DEBT COSTS SO MUCH** (lines 1-16, row 1, RIGHT; BUILT in stage 1, see STATE.md). U1: I · WHY DEBT COSTS SO
 MUCH / CARD RATE 22.36% · Q3 2026 / ≈ 1.86% ADDED EVERY MONTH.
 
-**II · ONE HOUSEHOLD, FOUR DEBTS** (lines 17-28, row 2, LEFT: 2A at x = 27,000 ... 2F at x = 0).
-- 2A (17-18): P03 (a planner page with bills) in a brass bezel + STEP 1; 1F's clipboard returns as the hero: its three
-  columns BALANCE · RATE · MINIMUM light on "balance" / "rate" / "minimum" (the form is `items.ListForm`, a RECREATION).
-- 2B (19-21): four EMPTY tanks laid out (one ppm, ONE MARK = $1,000) under a plate AN EXAMPLE HOUSEHOLD · OUR SIMULATION
-  (`F.EXAMPLE`); Card A fills to 9 marks on "nine" (24%, a plate NATIONAL AVERAGE 22.36% · G.19, Q3 2026 (P): `F.AVG_NOTE`),
-  Card B to 1.5 on "fifteen".
-- 2C (22): the personal loan (4.5 marks, 12%) and the car loan (10 marks, 7.5%) fill; the Fed's averages 11.9% / 7.54%
-  (`F.PL_S`, `F.CAR_S`) as plates.
-- 2D (23-24): Card A's valve close up: the formula as an engraved plate INTEREST + 1% OF THE BALANCE · AT LEAST $35 (OUR
-  ASSUMPTION) and month one worked: $180 + $90 = $270 (`F.CARD_A_INT1`, `F.CARD_A_ONE1`); the loans' fixed valves $160 /
-  $260 (`F.FIX_PAY_S`).
-- 2E (25-26): the whole rig of four tanks on a manifold into one PUMP (a brass pump with a dial): $25,000 · MINIMUMS ≈ $728
-  A MONTH on "twenty-five" / "seven hundred"; on "one thousand" the dial is set and LOCKED at $1,000 (a vermilion lock pin).
-- 2F (27-28): month one split as flows on one width scale: $270 + $37.50 + $160 + $260 = $727.50 (`F.MIN_SUM_S`) and the
-  EXTRA ≈ $272 in vermilion on "two hundred"; the extra flow runs to a T-junction: AVALANCHE one way, SNOWBALL the other
-  ("split"); the arrow out left.
-- U2: II · ONE HOUSEHOLD, FOUR DEBTS / $25,000 · MINIMUMS ≈ $728 / $1,000 FIXED: ≈ $272 EXTRA.
+**II · ONE HOUSEHOLD, FOUR DEBTS** (lines 17-28, row 2, LEFT: 2A at x = 27,000 ... 2F at x = 0; BUILT in stage 2, see
+STATE.md "What chapter 2 contains"). 2A P03 + STEP 1 + 1F's clipboard (columns lit, rows pencilled); 2B the two cards (tanks)
++ a big rate gauge with the national average; 2C the loans + one rate rail with the Fed's averages; 2D Card A's valve close up
++ the engraved formula (OUR ASSUMPTION) + month one worked ($180 + $90 = $270) + the loans' fixed valves $160 / $260; 2E four
+tanks into a PUMP: $25,000, minimums ≈ $728, the dial LOCKED at $1,000, the minimums' needle sinking; 2F month one as flows on
+one width scale + the ≈ $272 extra into a T: AVALANCHE / SNOWBALL. U2: II · ONE HOUSEHOLD, FOUR DEBTS / $25,000 · MINIMUMS
+≈ $728 / $1,000 FIXED: ≈ $272 EXTRA.
 
-**III · THE RACE** (lines 29-46, row 3, RIGHT). The main event: BOTH METHODS SIDE BY SIDE, month by month, from the real
-balances (`F.A["hist"]`, `F.SN["hist"]`), one ppm for both rigs, one MonthDial each (or one shared clock).
-- 3A (29-30): two rigs (as 1B, bigger): the avalanche's vermilion lever on Card A (HIGHEST RATE · 24%) on "highest"; the
-  snowball's on Card B (SMALLEST BALANCE · $1,500) on "smallest".
-- 3B (31-32): every valve cracked open on "every minimum"; then the ROLL: when a tank runs dry its lever closes and its
-  flow is re-routed along the manifold into the next aimed tank (a vermilion flow arrow jumps along; "rolls").
-- 3C (33-35): the AVALANCHE rig runs months 0 -> 30 on the dial (clock keyed so month 21 lands on "twenty-one", 23 / 25 /
-  30 on their words); each tank's dry moment gets a plate MONTH 21 / 23 / 25 / 30 (`F.PAID_A`).
-- 3D (36-37): FOR 20 MONTHS: a row of 20 month marks (a strip of the chart recorder or 20 small gauges) with nothing
-  crossed off; the avalanche's Card A still half full at month 20 (`F.bal(F.A, 0, 20)`), "willpower".
-- 3E (38-39): the SNOWBALL rig runs 0 -> 31: Card B dry at MONTH 5 on "five", then 14, 26, 31 (`F.PAID_S`).
-- 3F (40-46): the chart recorder draws `F.GAP_CUM` (the snowball's extra interest so far, month by month: it grows while
-  Card A waits, flat from month 26-30) to ≈ $587; FINAL SCORE: two interest cylinders on one scale, 4.47 vs 5.06 marks
-  (`F.A_INT_MARKS`, `F.SN_INT_MARKS`), 30 MONTHS · ≈ $4,470 and 31 MONTHS · ≈ $5,055; ≈ $587 AND 1 MONTH; ≈ 13% MORE;
-  MONTH 5 vs MONTH 21 (16 MONTHS: 1B's tease paid off); a ? on "matter"; the arrow out right.
-- U3: III · THE RACE / AVALANCHE: ≈ $587 LESS INTEREST / SNOWBALL: FIRST WIN 16 MONTHS SOONER.
+**III · THE RACE** (lines 29-46, row 3, RIGHT; BUILT in stage 2, see STATE.md "What chapter 3 contains"). 3A two rigs + the
+two aims + order badges; 3B the roll (the snowball's first, months 3-9) on width-scaled flows; 3C the avalanche run 0 -> 30
+(21 / 23 / 25 / 30 on their words); 3D twenty month cells, nothing crossed off ($145 left on Card A at month 20); 3E the
+snowball run 0 -> 31 (5 / 14 / 26 / 31) + the chart recorder (GAP_CUM, line 40); 3F the final score (lines 41-46): two
+interest cylinders, ≈ $587 and 1 month, MATH WINNER, ≈ 13% MORE, MONTH 5 vs MONTH 21 = 16 MONTHS, a ? and the tag WHAT
+RESEARCH SAYS · CHAPTER IV. U3: III · THE RACE / AVALANCHE: ≈ $587 LESS INTEREST / SNOWBALL: FIRST WIN 16 MONTHS SOONER.
 
 **IV · WHAT RESEARCH SAYS** (lines 47-58, row 4, LEFT).
 - 4A (47-48): GAL & MCSHANE · 2012 · KELLOGG, ≈ 6,000 PEOPLE (`F.GM_N_S`) in a debt settlement program; their own words

@@ -485,3 +485,106 @@ DISCLAIMER = "Example household · our simulation · education, not financial ad
 LEGEND = ("HOW TO PAY OFF DEBT FAST · THE PUMP ROOM\n"
           "ONE MARK ON THE GLASS = $1,000 · AN EXAMPLE HOUSEHOLD, OUR SIMULATION · RATES FIXED, NO NEW SPENDING\n"
           "DRAWN FOR THIS VIDEO · FOR EDUCATION ONLY, NOT FINANCIAL ADVICE · WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY")
+
+# ==================================================================== film-only checks (stage 2, 25 Dec 2026): chapters II-III
+# Arithmetic on the model's own runs and figures above (no new source); every rounding asserted. Names never shadow a
+# model name (simulate / card_min read the module globals).
+
+
+def pay(sim, k, m):
+    """what debt k received in month m (m >= 1) of a run: last month's balance + this month's interest - this month's
+    balance (the model's own numbers; promo runs are not used here)"""
+    b0 = sim["hist"][m - 1][k]
+    return b0 * (1 + DEBTS[k][2] / 12) - sim["hist"][m][k]
+
+
+def mins_due(sim, m):
+    """the minimums due in month m (m >= 1) of a run, as simulate works them out (cards: card_min; loans: the fixed
+    payment, never more than what is left)"""
+    s_ = 0.0
+    for k_, (_, _, apr_, kind_, pay_) in enumerate(DEBTS):
+        b_ = sim["hist"][m - 1][k_]
+        if b_ <= 0:
+            continue
+        it_ = b_ * apr_ / 12
+        s_ += min(card_min(b_, it_) if kind_ == "card" else pay_, b_ + it_)
+    return s_
+
+
+assert all(abs(sum(pay(A, k, m) for k in range(4)) - BUDGET) < 0.01 for m in range(1, A["months"]))
+assert all(abs(sum(pay(SN, k, m) for k in range(4)) - BUDGET) < 0.01 for m in range(1, SN["months"]))
+# II, 2A: the list's columns (1F's form returns)
+LIST_COLS = ("DEBT", "BALANCE", "RATE", "MINIMUM")
+# II, 2B-2C: the four debts and the averages they sit near ([G19], Q3 2026, preliminary)
+RATES = [d[2] * 100 for d in DEBTS]                        # 24, 18, 12, 7.5 (% a year)
+AVG_RATES = {0: CARD_AVG * 100, 2: PL_AVG * 100, 3: CAR_AVG * 100}      # national card average; the Fed's loan averages
+assert RATES == [24, 18, 12, 7.5] and abs(AVG_RATES[0] - 22.36) < 1e-9
+AVG_CARD_S = "NATIONAL AVERAGE " + APR_S[2026]             # "NATIONAL AVERAGE 22.36%"
+ABOVE_AVG_PTS = f"+{RATES[0] - AVG_RATES[0]:.2f} POINTS"    # "+1.64 POINTS" (Card A over the average)
+assert ABOVE_AVG_PTS == "+1.64 POINTS"
+PL_AVG_S, CAR_AVG_S = "FED AVERAGE " + PL_S, "FED AVERAGE " + CAR_S      # 11.9%, 7.54%
+LOAN_AVG_NOTE = "24-MONTH PERSONAL LOAN · 60-MONTH NEW CAR LOAN · Q3 2026 (P)"
+assert abs(RATES[2] - AVG_RATES[2]) < 0.2 and abs(RATES[3] - AVG_RATES[3]) < 0.1
+# II, 2D: Card A's first minimum, worked out (the formula is OUR ASSUMPTION)
+FLOOR_S = USD(FLOOR)                                       # "$35"
+CARD_A_INT1_S, CARD_A_ONE1_S, CARD_A_MIN1_S = USD(CARD_A_INT1), USD(CARD_A_ONE1), USD(mins1[0])   # $180, $90, $270
+assert (FLOOR_S, CARD_A_INT1_S, CARD_A_ONE1_S, CARD_A_MIN1_S) == ("$35", "$180", "$90", "$270")
+CARD_A_INT_EQ = BAL0_S[0] + " × " + RATE_S[0] + " ÷ 12"    # "$9,000 × 24% ÷ 12"
+CARD_A_ONE_EQ = "1% × " + BAL0_S[0]                        # "1% × $9,000"
+CARD_A_SUM_EQ = CARD_A_INT1_S + " + " + CARD_A_ONE1_S + " = " + CARD_A_MIN1_S     # "$180 + $90 = $270"
+assert BAL0[0] * DEBTS[0][2] / 12 == CARD_A_INT1 and PCT * BAL0[0] == CARD_A_ONE1 and CARD_A_INT1 + CARD_A_ONE1 > FLOOR
+CARD_B_MIN1_S = MINS1_S[1]                                 # "$37.50" (Card B: $22.50 interest + $15)
+assert abs(BAL0[1] * DEBTS[1][2] / 12 + PCT * BAL0[1] - 37.5) < 1e-9
+# II, 2E: the pump: $25,000; the minimums ≈ $728; the fixed $1,000; the minimums fall month by month (avalanche run)
+MINS_DUE_A = [mins_due(A, m) for m in range(1, A["months"] + 1)]   # month 1 .. 30
+assert abs(MINS_DUE_A[0] - MIN_TOTAL) < 1e-9 and all(MINS_DUE_A[i + 1] <= MINS_DUE_A[i] + 1e-9 for i in range(29))
+assert round(MINS_DUE_A[-1]) == 260 and max(MINS_DUE_A) < BUDGET
+MIN_TOTAL_2S = USD(MIN_TOTAL, 2)                           # "$727.50"
+EXTRA1_2S = USD(EXTRA1, 2)                                 # "$272.50"
+assert (MIN_TOTAL_2S, EXTRA1_2S) == ("$727.50", "$272.50") and MIN_SUM_S.endswith(MIN_TOTAL_2S)
+EXTRA_EQ = BUDGET_S + " − " + MIN_TOTAL_2S + " = " + EXTRA1_2S     # "$1,000 − $727.50 = $272.50"
+DIAL_MAX, DIAL_STEP = 1_200, 200                           # the pump's dial: $0 .. $1,200 a month, labels every $200
+assert BUDGET < DIAL_MAX and DIAL_MAX % DIAL_STEP == 0
+# II, 2F: month one as flows on one width scale
+FLOW_PX = 0.30                                             # world px of liquid width per $ a month ($1,000 = 300 px)
+PAY1 = list(mins1) + [EXTRA1]                              # $270, $37.50, $160, $260 + the extra $272.50
+assert abs(sum(PAY1) - BUDGET) < 1e-9
+# III, 3A: the two orders (the model's AVAL / SNOW)
+AVAL_POS = [AVAL.index(k) + 1 for k in range(4)]           # Card A 1, Card B 2, loan 3, car 4
+SNOW_POS = [SNOW.index(k) + 1 for k in range(4)]           # Card B 1, loan 2, Card A 3, car 4
+assert AVAL_POS == [1, 2, 3, 4] and SNOW_POS == [3, 1, 2, 4]
+# III, 3B: the roll, in the snowball run: Card B is gone in month 5; from month 6 its payment goes to the loan
+ROLL_M0, ROLL_M1 = 4, 6                                    # a month before, a month after
+ROLL_B_PAY = pay(SN, 1, ROLL_M0)                           # Card B got ≈ $318 in month 4 (its minimum + the extra)
+ROLL_L_PAY0, ROLL_L_PAY1 = pay(SN, 2, ROLL_M0), pay(SN, 2, ROLL_M1)       # the loan: $160 -> ≈ $483
+assert PAID_S[1] == 5 and pay(SN, 1, ROLL_M1) == 0 and abs(ROLL_L_PAY0 - 160) < 1e-9
+assert abs(ROLL_L_PAY1 - (ROLL_B_PAY + ROLL_L_PAY0)) < 6                 # Card B's payment moved on (Card A's minimum fell ≈ $5)
+ROLL_B_S, ROLL_L0_S, ROLL_L1_S = ABOUT(ROLL_B_PAY), USD(ROLL_L_PAY0), ABOUT(ROLL_L_PAY1)
+assert (ROLL_B_S, ROLL_L0_S, ROLL_L1_S) == ("≈ $318", "$160", "≈ $483")
+ROLL_X = ROLL_L_PAY1 / ROLL_L_PAY0                         # the loan's payment ×3.0
+assert abs(ROLL_X - 3.02) < 0.01
+ROLL_X_S = f"×{ROLL_X:.1f}"                                # "×3.0"
+# III, 3C / 3E: the dry months (PAID_A / PAID_S, stage 1); the month dial runs on the real balances (F.bal)
+PAID_A_S = [f"MONTH {m}" for m in PAID_A]                  # MONTH 21 / 23 / 25 / 30 (Card A, Card B, loan, car)
+PAID_S_S = [f"MONTH {m}" for m in PAID_S]                  # MONTH 26 / 5 / 14 / 31
+assert sorted(PAID_A)[-1] == A["months"] and sorted(PAID_S)[-1] == SN["months"]
+# III, 3D: twenty months with nothing crossed off (the avalanche's balances, month by month)
+CROSSED_A = [sum(1 for b in A["hist"][m] if b <= 0) for m in range(A["months"] + 1)]
+assert CROSSED_A[:FIRST_A] == [0] * FIRST_A and CROSSED_A[FIRST_A] == 1 and FIRST_A == 21
+NONE_MONTHS_S = f"{FIRST_A - 1} MONTHS"                    # "20 MONTHS"
+assert NONE_MONTHS_S == "20 MONTHS"
+assert all(min(A["hist"][m]) > 100 for m in range(1, FIRST_A))      # every cell of 3D shows four non-empty columns
+# III, 3E: the chart recorder: the snowball's extra interest so far (GAP_CUM, stage 1), month 0 .. 31, on $0 .. $600
+GAP_TICKS = [0, 200, 400, 600]
+assert max(GAP_CUM) < GAP_TICKS[-1] and len(GAP_CUM) == SN["months"] + 1
+GAP_TICK_S = [USD(v) for v in GAP_TICKS]
+# III, 3F: the final score
+A_MONTHS_S, SN_MONTHS_S = f"{A['months']} MONTHS", f"{SN['months']} MONTHS"      # "30 MONTHS", "31 MONTHS"
+MONTH_MORE_S = f"AND {SN['months'] - A['months']} MONTH"   # "AND 1 MONTH"
+assert (A_MONTHS_S, SN_MONTHS_S, MONTH_MORE_S) == ("30 MONTHS", "31 MONTHS", "AND 1 MONTH")
+INT_CAP = 5_500                                            # the interest cylinders' glass (5.5 marks)
+assert SN["interest"] < INT_CAP and abs(A_INT_MARKS - 4.47) < 0.01 and abs(SN_INT_MARKS - 5.06) < 0.01
+A_M20_LEFT = A["hist"][FIRST_A - 1][0]                     # 3D: Card A still owes $145 after month 20 (avalanche)
+A_M20_LEFT_S = USD(A_M20_LEFT)
+assert A_M20_LEFT_S == "$145" and A_M20_LEFT > 0
+FIRST_EMPTY_S = ["FIRST EMPTY: " + FIRST_S_S, "FIRST EMPTY: " + FIRST_A_S]      # 1B's plates, paid off in 3F

@@ -141,15 +141,15 @@
      "id": 17,
      "text": "Step one is boring, and it's the easiest one to skip.",
      "spoken": "Step one is boring, and it's the easiest one to skip.",
-     "hero": "2A: a planner photo (P03); STEP 1",
-     "typed": "STEP 1",
+     "hero": "2A (STEP 1 · THE LIST): P03, a planner page with bills and pay days, in a brass bezel; a vermilion STEP 1 plate on 'one'; 1F's DEBT LIST clipboard comes back bigger (a RECREATION), printed",
+     "typed": "STEP 1 · THE LIST · EVERY DEBT ON ONE SHEET · DEBT LIST · DEBT · BALANCE · RATE · MINIMUM · PHOTO: A PLANNER PAGE, BILLS AND PAY DAYS WRITTEN IN · RECREATION: THE FORM, AN EXAMPLE",
      "gap_after": 0.77
     },
     {
      "id": 18,
      "text": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
      "spoken": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
-     "hero": "2A: the list's three columns light",
+     "hero": "2A: the clipboard's columns BALANCE / RATE / MINIMUM light vermilion on 'balance' / 'rate' / 'minimum'; on 'All of them' its four rows fill with grey pencil (rows, no words); a vermilion tick on 'place'",
      "typed": "BALANCE · RATE · MINIMUM",
      "gap_after": 0.87
     },
@@ -157,23 +157,23 @@
      "id": 19,
      "text": "Here's an example household. The numbers are made up, but realistic.",
      "spoken": "Here's an example household. The numbers are made up, but realistic.",
-     "hero": "2B: four empty tanks; AN EXAMPLE · ILLUSTRATION",
-     "typed": "EXAMPLE · OUR SIMULATION",
+     "hero": "2B (THE TWO CARDS): EXAMPLE HOUSEHOLD · OUR SIMULATION lights on 'example'; two empty glass tanks (ONE MARK = $1,000) and a big rate gauge laid out, $?,??? / ??%; the enamel plate NUMBERS: OURS · RATES: NEAR REAL AVERAGES on 'realistic'",
+     "typed": "EXAMPLE HOUSEHOLD · OUR SIMULATION · NUMBERS: OURS · RATES: NEAR REAL AVERAGES · CARD RATES · % A YEAR · ONE MARK = $1,000 · NATIONAL AVERAGE: FEDERAL RESERVE G.19, Q3 2026 (P) · CARD ACCOUNTS PAYING INTEREST · COMMERCIAL BANKS",
      "gap_after": 0.77
     },
     {
      "id": 20,
      "text": "A big card: $9,000 at 24%, a bit above the national average.",
      "spoken": "A big card: nine thousand dollars at twenty-four percent, a bit above the national average.",
-     "hero": "2B: Card A fills to 9 marks; 24% vs the 22.36% average",
-     "typed": "CARD A · $9,000 · 24%",
+     "hero": "2B: CARD A lights on 'big'; its tank fills to 9 marks and $9,000 lands on 'nine'; needle A swings to 24% and 24% A YEAR lands on 'twenty-four'; the national average 22.36% marked in vermilion on the dial, NATIONAL AVERAGE 22.36% and +1.64 POINTS (CARD A) on 'national'",
+     "typed": "CARD A · $9,000 · 24% · A YEAR · NATIONAL AVERAGE · 22.36% · +1.64 POINTS · CARD A",
      "gap_after": 0.82
     },
     {
      "id": 21,
      "text": "A smaller card: $1,500 at 18%.",
      "spoken": "A smaller card: fifteen hundred dollars at eighteen percent.",
-     "hero": "2B: Card B 1.5 marks",
+     "hero": "2B: CARD B lights on 'smaller'; its tank fills to 1.5 marks, $1,500 on 'fifteen'; needle B to 18%, 18% on 'eighteen'",
      "typed": "CARD B · $1,500 · 18%",
      "gap_after": 0.77
     },
@@ -181,56 +181,56 @@
      "id": 22,
      "text": "A personal loan at 12%, and a car loan at 7.5%, both close to average bank rates.",
      "spoken": "A personal loan at twelve percent, and a car loan at seven and a half, both close to average bank rates.",
-     "hero": "2C: the two loans fill; the Fed's averages 11.9% / 7.54%",
-     "typed": "PERSONAL LOAN · CAR LOAN",
+     "hero": "2C (THE LOANS): all four rates on one horizontal rate rail (the cards' pointers grey); the personal loan fills to 4.5 marks ($4,500) on 'personal', its pointer and 12% on 'twelve'; the car loan fills to 10 marks ($10,000) on 'car', 7.5% on 'seven'; the Fed's averages tick in vermilion on 'average', 11.9% and 7.54% beside them",
+     "typed": "THE LOANS · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · RATES · % A YEAR · ONE SCALE · THIS HOUSEHOLD · 7.5% · 12% · CARD B 18% · CARD A 24% · 7.54% · 11.9% · THE FED'S AVERAGES · Q3 2026 (P) · $4,500 · $10,000 · PERSONAL LOAN · CAR LOAN · 24-MONTH PERSONAL LOAN · 60-MONTH NEW CAR LOAN · ONE MARK = $1,000 · SOURCE: FEDERAL RESERVE G.19 · COMMERCIAL BANKS · NOV 6, 2026",
      "gap_after": 0.87
     },
     {
      "id": 23,
      "text": "On the cards, the minimum is a common formula: the month's interest plus 1% of the balance, at least $35.",
      "spoken": "On the cards, the minimum is a common formula: the month's interest plus one percent of the balance, at least thirty-five dollars.",
-     "hero": "2D: the formula on Card A's valve: $180 + $90 = $270",
-     "typed": "INTEREST + 1% · MIN. $35",
+     "hero": "2D (THE MINIMUMS, MONTH 1): Card A's drain valve close up; the engraved brass plate CARD MINIMUM / INTEREST + 1% OF BALANCE / NEVER UNDER $35 / OUR ASSUMPTION lights on 'formula'; $9,000 × 24% ÷ 12 = $180 on 'interest'; 1% × $9,000 = $90 on 'one percent'; a vermilion ring round NEVER UNDER $35 on 'thirty-five'; $180 + $90 = $270 (vermilion) and the valve opens",
+     "typed": "THE MINIMUMS, MONTH 1 · CARD A · $9,000 · ITS DRAIN VALVE, CLOSE UP · CARD MINIMUM · INTEREST + 1% OF BALANCE · NEVER UNDER $35 · OUR ASSUMPTION · INTEREST, MONTH 1 · $9,000 × 24% ÷ 12 = $180 · + 1% OF BALANCE · 1% × $9,000 = $90 · $180 + $90 = $270 · MONTH 1",
      "gap_after": 0.87
     },
     {
      "id": 24,
      "text": "The loans have fixed payments: $160 and $260 a month.",
      "spoken": "The loans have fixed payments: one hundred sixty and two hundred sixty dollars a month.",
-     "hero": "2D: two fixed valves",
-     "typed": "$160 · $260",
+     "hero": "2D: the loans' two fixed valves open on 'fixed'; $160 and $260 (EACH MONTH) land on their words",
+     "typed": "PERSONAL LOAN · FIXED · $160 · EACH MONTH · CAR LOAN · FIXED · $260 · EACH MONTH",
      "gap_after": 0.77
     },
     {
      "id": 25,
      "text": "In total, they owe $25,000, and the minimums add up to about $728 a month.",
      "spoken": "In total, they owe twenty-five thousand dollars, and the minimums add up to about seven hundred twenty-eight dollars a month.",
-     "hero": "2E: the whole rig; the pump reads ≈ $728",
-     "typed": "$25,000 · ≈ $728 A MONTH",
+     "hero": "2E (THE PUMP): the four tanks on one manifold into a brass pump with a big dial ($ A MONTH); $25,000 OWED IN ALL on 'twenty-five'; the dark needle swings to ≈ $728 (MINIMUMS DUE, IN MONTH 1) on 'seven hundred'",
+     "typed": "AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE MARK = $1,000 · $25,000 · OWED IN ALL · MINIMUMS DUE · ≈ $728 · IN MONTH 1 · DARK NEEDLE · FOR DEBT, NOTHING ELSE · RATES FIXED · NO NEW SPENDING",
      "gap_after": 0.92
     },
     {
      "id": 26,
      "text": "Now the key decision. They pick one fixed number: $1,000 a month for debt, every month, even as minimums fall.",
      "spoken": "Now the key decision. They pick one fixed number: one thousand dollars a month for debt, every month, even as minimums fall.",
-     "hero": "2E: the pump's dial locked at $1,000",
-     "typed": "$1,000 / MONTH, FIXED",
+     "hero": "2E: on 'one thousand' the vermilion needle goes to $1,000 (THEY PAY $1,000); on 'every month' a vermilion lock pin goes through the bezel, LOCKED · EVERY MONTH; on 'minimums fall' the dark needle sinks (the avalanche run's minimums due, months 1-28) while the locked needle stays",
+     "typed": "THEY PAY · $1,000 · LOCKED · EVERY MONTH · THE DARK NEEDLE SINKS · MONTHS 1–28, SIMULATED",
      "gap_after": 0.82
     },
     {
      "id": 27,
      "text": "That leaves about $272 extra in month one.",
      "spoken": "That leaves about two hundred seventy-two dollars extra in month one.",
-     "hero": "2F: $1,000 - $727.50 = ≈ $272 EXTRA (vermilion flow)",
-     "typed": "≈ $272 EXTRA",
+     "hero": "2F (MONTH 1 AS FLOWS, width = dollars, one scale): four grey flows (the minimums) and the vermilion extra join a brass header into the $1,000 to the pump; the extra fills and ≈ $272 EXTRA · MONTH 1 lands on 'two hundred'",
+     "typed": "MONTH 1 · WHERE THE $1,000 GOES · WIDTH = DOLLARS, ONE SCALE · CARD A · $270 · CARD B · $37.50 · LOAN · $160 · CAR · $260 · $270 + $37.50 + $160 + $260 = $727.50 · TO THE PUMP · $1,000 A MONTH · $1,000 − $727.50 = $272.50 · ≈ $272 EXTRA · MONTH 1 · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · OUR ROUNDING",
      "gap_after": 0.92
     },
     {
      "id": 28,
      "text": "The real question is where that extra money goes. And that's exactly where the two methods split.",
      "spoken": "The real question is where that extra money goes. And that's exactly where the two methods split.",
-     "hero": "2F: the extra flow reaches a T: AVALANCHE / SNOWBALL; arrow out",
-     "typed": "",
+     "hero": "2F: the extra's pipe ends in a T; a vermilion ? on 'question'; on 'split' its two arms fill vermilion, AVALANCHE / SNOWBALL light; the vermilion arrow points out left along the main pipe, into the turn (U2)",
+     "typed": "? · AVALANCHE · SNOWBALL",
      "gap_after": 2.8
     }
    ]
@@ -242,47 +242,47 @@
      "id": 29,
      "text": "The avalanche sends the extra to the highest interest rate first.",
      "spoken": "The avalanche sends the extra to the highest interest rate first.",
-     "hero": "3A: AVALANCHE rig: the vermilion valve on Card A (24%)",
-     "typed": "AVALANCHE: HIGHEST RATE",
+     "hero": "3A (THE TWO RULES): two rigs side by side, full at month 0; AVALANCHE on 'avalanche'; AIM: HIGHEST RATE on 'highest' (Card A's lever vermilion, a dashed ring, 24% vermilion); the order badges 1-4 on the glass light on 'first'",
+     "typed": "AVALANCHE · AIM: HIGHEST RATE · 1 · 2 · 3 · 4 · CARD A · CARD B · LOAN · CAR · 24% · 18% · 12% · 7.5% · VS · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · BOTH PAY $1,000 A MONTH · ONE MARK = $1,000 · THE NUMBER ON EACH TANK: THE ORDER IT GETS THE EXTRA",
      "gap_after": 0.77
     },
     {
      "id": 30,
      "text": "The snowball sends it to the smallest balance first, whatever its rate.",
      "spoken": "The snowball sends it to the smallest balance first, whatever its rate.",
-     "hero": "3A: SNOWBALL rig: the vermilion valve on Card B ($1,500)",
-     "typed": "SNOWBALL: SMALLEST BALANCE",
+     "hero": "3A: SNOWBALL on 'snowball'; AIM: SMALLEST BALANCE on 'smallest' (Card B's lever vermilion, a dashed ring, $1,500 vermilion); its badges 3 · 1 · 2 · 4 light on 'first'",
+     "typed": "SNOWBALL · AIM: SMALLEST BALANCE · $9,000 · $1,500 · $4,500 · $10,000",
      "gap_after": 0.87
     },
     {
      "id": 31,
      "text": "Both pay every minimum, every month.",
      "spoken": "Both pay every minimum, every month.",
-     "hero": "3B: every valve open a little",
-     "typed": "",
+     "hero": "3B (THE ROLL, the snowball's first, months 3-9 on a month dial): every payment as a flow out of its valve into a brass header to the pump (width = dollars); on 'every minimum' every valve opens and the flows run (grey = minimums, vermilion = Card B's minimum + the extra, ≈ $318); RULE 1: ALL MINIMUMS PAID",
+     "typed": "THE ROLL · THE SNOWBALL'S FIRST, MONTHS 3–9 · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · CARD A · CARD B · LOAN · CAR · MONTH · RULE 1: ALL MINIMUMS PAID · ≈ $318 · $160 · A MONTH · TO THE PUMP · $1,000 A MONTH · ONE MARK = $1,000 · FLOW WIDTH = DOLLARS A MONTH, ONE SCALE · THE AVALANCHE ROLLS THE SAME WAY",
      "gap_after": 0.77
     },
     {
      "id": 32,
      "text": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
      "spoken": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
-     "hero": "3B: a dry tank's flow re-routed into the next",
-     "typed": "",
+     "hero": "3B: on 'gone' Card B runs dry at month 5 (the glass rings clean, its lever closes, its flow stops, MONTH 5); on 'rolls' a vermilion arrow runs along the header to the loan, its lever turns vermilion and its flow widens, $160 -> ≈ $483 a month, RULE 2: A FREED PAYMENT MOVES ON; on 'speed' THE LOAN'S PAYMENT ×3.0 and the loan drains faster",
+     "typed": "MONTH 5 · RULE 2: A FREED PAYMENT MOVES ON · ≈ $483 · THE LOAN'S PAYMENT ×3.0",
      "gap_after": 0.92
     },
     {
      "id": 33,
      "text": "Avalanche first. All the extra goes to Card A, at 24%.",
      "spoken": "Avalanche first. All the extra goes to Card A, at twenty-four percent.",
-     "hero": "3C: the avalanche rig runs month by month (real balances)",
-     "typed": "",
+     "hero": "3C (THE AVALANCHE, month by month): one rig, taps dripping; EXTRA AIMED AT: CARD A · 24% and Card A's lever vermilion on 'Card A'; the month dial starts and the tanks drain from the real balances",
+     "typed": "AVALANCHE · EXTRA AIMED AT: CARD A · 24% · MONTH · VERMILION LEVER: WHERE THE EXTRA IS AIMED · EACH PAID-OFF PAYMENT MOVES ON · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE MARK = $1,000 · $1,000 A MONTH · MONTH ??",
      "gap_after": 0.77
     },
     {
      "id": 34,
      "text": "It's the biggest debt, so it takes a while: gone in month 21.",
      "spoken": "It's the biggest debt, so it takes a while: gone in month twenty-one.",
-     "hero": "3C: Card A runs dry at MONTH 21",
+     "hero": "3C: the dial reaches 21 on 'twenty-one': Card A runs dry (the glass rings clean), MONTH 21 lands on its plate, a vermilion arrow rolls its flow along the manifold to Card B",
      "typed": "MONTH 21",
      "gap_after": 0.92
     },
@@ -290,96 +290,96 @@
      "id": 35,
      "text": "Then Card B in month 23, the personal loan in 25, and the car in month 30.",
      "spoken": "Then Card B in month twenty-three, the personal loan in twenty-five, and the car in month thirty.",
-     "hero": "3C: 23 · 25 · 30",
-     "typed": "23 · 25 · 30",
+     "hero": "3C: Card B dry at MONTH 23 on 'twenty-three', the loan at MONTH 25 on 'twenty-five', the car at MONTH 30 on 'thirty' (each roll arrowed along the manifold)",
+     "typed": "MONTH 23 · MONTH 25 · MONTH 30",
      "gap_after": 0.92
     },
     {
      "id": 36,
      "text": "Notice something. For 20 months, not a single debt gets crossed off.",
      "spoken": "Notice something. For twenty months, not a single debt gets crossed off.",
-     "hero": "3D: twenty months with nothing crossed off",
-     "typed": "20 MONTHS",
+     "hero": "3D (20 MONTHS, NOTHING CROSSED OFF): twenty small cells (months 1-20, the four balances in each, one scale) fill in a sweep on 'Notice'; 20 MONTHS lands on 'twenty'; MONTH 20: CARD A STILL OWES $145 with a ring on 'single'; CROSSED OFF: 0 on 'crossed'",
+     "typed": "THE AVALANCHE, MONTH BY MONTH · EACH CELL: CARD A · CARD B · LOAN · CAR, ONE SCALE · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · 20 MONTHS · CROSSED OFF: 0 · MONTH 20: CARD A STILL OWES $145 · 1 … 20 · START · START = MONTH 0, THE FOUR DEBTS FULL · THE SAME SCALE IN EVERY CELL",
      "gap_after": 0.92
     },
     {
      "id": 37,
      "text": "That's a long time to keep going on willpower.",
      "spoken": "That's a long time to keep going on willpower.",
-     "hero": "3D",
-     "typed": "",
+     "hero": "3D: the 21st cell (Card A empty, a vermilion tick, 21 in vermilion) shows with a ring on 'going'",
+     "typed": "21",
      "gap_after": 1.02
     },
     {
      "id": 38,
      "text": "Now the snowball. Card B is gone in month 5.",
      "spoken": "Now the snowball. Card B is gone in month five.",
-     "hero": "3E: the snowball rig runs; Card B dry at MONTH 5",
-     "typed": "MONTH 5",
+     "hero": "3E (THE SNOWBALL, month by month): the same rig; SNOWBALL / EXTRA AIMED AT: CARD B · $1,500 on 'snowball'; the dial runs; Card B dry at MONTH 5 on 'five'",
+     "typed": "SNOWBALL · EXTRA AIMED AT: CARD B · $1,500 · MONTH · CARD A · CARD B · LOAN · CAR · MONTH 5 · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE MARK = $1,000 · MONTH ??",
      "gap_after": 0.77
     },
     {
      "id": 39,
      "text": "The personal loan in month 14. Card A in month 26, and the car in month 31.",
      "spoken": "The personal loan in month fourteen. Card A in month twenty-six, and the car in month thirty-one.",
-     "hero": "3E: 14 · 26 · 31",
-     "typed": "14 · 26 · 31",
+     "hero": "3E: the loan dry at MONTH 14 on 'fourteen', Card A at MONTH 26 on 'twenty-six', the car at MONTH 31 on 'thirty-one' (each roll arrowed)",
+     "typed": "MONTH 14 · MONTH 26 · MONTH 31",
      "gap_after": 0.92
     },
     {
      "id": 40,
      "text": "Now the cost. While the big card waits at 24%, the snowball's extra interest keeps growing. Then it stops.",
      "spoken": "Now the cost. While the big card waits at twenty-four percent, the snowball's extra interest keeps growing. Then it stops.",
-     "hero": "3F: the chart recorder draws the gap, month by month, to ≈ $587",
-     "typed": "",
+     "hero": "3E: a chart recorder: INTEREST PAID SO FAR: SNOWBALL MINUS AVALANCHE lights on 'cost'; UNTIL MONTH 26: CARD A UNPAID, AT 24% on 'waits'; the pen draws the gap month by month (F.GAP_CUM, $0-$600) from 'While' to 'growing'; it flattens on 'stops', a ring at month 26 and 26 in vermilion",
+     "typed": "INTEREST PAID SO FAR: SNOWBALL MINUS AVALANCHE · UNTIL MONTH 26: CARD A UNPAID, AT 24% · $0 · $200 · $400 · MONTH 0 · 10 · 20 · 26 · 31",
      "gap_after": 0.92
     },
     {
      "id": 41,
      "text": "Final score. Avalanche: debt-free in 30 months, about $4,470 of interest.",
      "spoken": "Final score. Avalanche: debt-free in thirty months, about four thousand four hundred seventy dollars of interest.",
-     "hero": "3F: two interest cylinders on one scale: $4,470",
-     "typed": "30 MONTHS · ≈ $4,470",
+     "hero": "3F (FINAL SCORE): two interest cylinders on one scale; AVALANCHE, 30 MONTHS on 'thirty', its cylinder fills to 4.47 marks and ≈ $4,470 lands on 'four'",
+     "typed": "AVALANCHE · 30 MONTHS · ≈ $4,470 · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE MARK = $1,000 · BOTH PAY $1,000 A MONTH · MATH WINNER: AVALANCHE · FIRST TANK EMPTY · MONTHS, ONE SCALE",
      "gap_after": 0.87
     },
     {
      "id": 42,
      "text": "Snowball: 31 months, about $5,055.",
      "spoken": "Snowball: thirty-one months, about five thousand fifty-five.",
-     "hero": "3F: $5,055",
-     "typed": "31 MONTHS · ≈ $5,055",
+     "hero": "3F: SNOWBALL, 31 MONTHS on 'thirty-one'; its cylinder fills to 5.06 marks, ≈ $5,055 on 'five'",
+     "typed": "SNOWBALL · 31 MONTHS · ≈ $5,055",
      "gap_after": 0.77
     },
     {
      "id": 43,
      "text": "So the avalanche saves about $587, and a month.",
      "spoken": "So the avalanche saves about five hundred eighty-seven dollars, and a month.",
-     "hero": "3F: ≈ $587 + 1 MONTH",
-     "typed": "≈ $587",
+     "hero": "3F: a dashed vermilion level line from the avalanche's ink across; the snowball's extra 0.59 marks turn vermilion and ≈ $587 lands on 'five hundred' (THE AVALANCHE'S SAVING); AND 1 MONTH on 'a month'",
+     "typed": "THE AVALANCHE'S SAVING · ≈ $587 · AND 1 MONTH",
      "gap_after": 0.82
     },
     {
      "id": 44,
      "text": "On the math alone, the avalanche wins. The snowball paid about 13% more interest here.",
      "spoken": "On the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here.",
-     "hero": "3F: ≈ 13% MORE",
-     "typed": "≈ 13% MORE",
+     "hero": "3F: MATH WINNER: AVALANCHE lights on 'wins'; ≈ 13% MORE (INTEREST, SNOWBALL VS AVALANCHE) lands on 'thirteen'",
+     "typed": "MATH WINNER: AVALANCHE · ≈ 13% MORE · INTEREST, SNOWBALL VS AVALANCHE",
      "gap_after": 0.92
     },
     {
      "id": 45,
      "text": "But the snowball got its first win 16 months sooner.",
      "spoken": "But the snowball got its first win sixteen months sooner.",
-     "hero": "3F: month 5 vs month 21: 16 MONTHS",
-     "typed": "MONTH 5 · MONTH 21",
+     "hero": "3F: FIRST TANK EMPTY on one month scale: the snowball's pipe fills to MONTH 5, the avalanche's to MONTH 21 on 'win'; a vermilion bracket between them and 16 MONTHS on 'sixteen' (1B's paused race paid off)",
+     "typed": "FIRST TANK EMPTY · MONTHS, ONE SCALE · SNOWBALL · AVALANCHE · MONTH 5 · MONTH 21 · 16 MONTHS",
      "gap_after": 1.02
     },
     {
      "id": 46,
      "text": "Does that matter? Researchers have actually tested it.",
      "spoken": "Does that matter? Researchers have actually tested it.",
-     "hero": "3F: a ?; arrow out",
-     "typed": "",
+     "hero": "3F: a vermilion ? on 'matter'; the tag WHAT RESEARCH SAYS · CHAPTER IV on 'Researchers' (1B's tag, paid off in chapter IV); the vermilion arrow points out right along the main pipe, into the turn (U3)",
+     "typed": "? · WHAT RESEARCH SAYS · CHAPTER IV",
      "gap_after": 2.8
     }
    ]
