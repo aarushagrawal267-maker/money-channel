@@ -934,7 +934,8 @@
    "pillar": "business",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "128_costco_hot_dog"
   },
   {
    "old_id": "061_extended_warranty",

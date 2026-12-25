@@ -1,0 +1,116 @@
+{
+  "total_duration": 40.066,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Costco's hot dog and soda: $1.50 since 1985. Why?",
+      "vo": "Costco's hot dog and soda: a dollar fifty since nineteen eighty-five. Why?",
+      "start": 0.3,
+      "end": 4.123,
+      "duration": 3.823
+    },
+    {
+      "id": 2,
+      "scene": "T02_inflation",
+      "caption": "Adjusted for inflation, that's about $4.50 in 2025.",
+      "vo": "Adjusted for inflation, that's about four fifty in twenty twenty-five.",
+      "start": 4.423,
+      "end": 7.997,
+      "duration": 3.575
+    },
+    {
+      "id": 3,
+      "scene": "T03_ask",
+      "caption": "Ex-CEO Craig Jelinek recalls asking co-founder Jim Sinegal to raise it.",
+      "vo": "Ex-CEO Craig Jelinek recalls asking co-founder Jim Sinegal to raise it.",
+      "start": 8.297,
+      "end": 11.957,
+      "duration": 3.659
+    },
+    {
+      "id": 4,
+      "scene": "T04_reply",
+      "caption": "His reported reply: raise it, and I'll kill you. Figure it out.",
+      "vo": "His reported reply: raise it, and I'll kill you. Figure it out.",
+      "start": 12.257,
+      "end": 15.257,
+      "duration": 3.001
+    },
+    {
+      "id": 5,
+      "scene": "T05_ceo",
+      "caption": "Costco's CEO said it won't change while he's around.",
+      "vo": "Costco's CEO said it won't change while he's around.",
+      "start": 15.557,
+      "end": 17.757,
+      "duration": 2.2
+    },
+    {
+      "id": 6,
+      "scene": "T06_catch",
+      "caption": "But here's the catch: the hot dog isn't the real product. The membership is.",
+      "vo": "But here's the catch: the hot dog isn't the real product. The membership is.",
+      "start": 18.057,
+      "end": 22.38,
+      "duration": 4.323
+    },
+    {
+      "id": 7,
+      "scene": "T07_fees",
+      "caption": "Fees brought in $5.9 billion in fiscal 2026.",
+      "vo": "Fees brought in five point nine billion dollars in fiscal twenty twenty-six.",
+      "start": 22.68,
+      "end": 26.409,
+      "duration": 3.729
+    },
+    {
+      "id": 8,
+      "scene": "T08_half",
+      "caption": "That's equal to about half of Costco's operating profit,",
+      "vo": "That's equal to about half of Costco's operating profit,",
+      "start": 26.709,
+      "end": 29.456,
+      "duration": 2.747
+    },
+    {
+      "id": 9,
+      "scene": "T09_members",
+      "caption": "from 84.1 million paid members.",
+      "vo": "from eighty-four point one million paid members.",
+      "start": 29.756,
+      "end": 31.951,
+      "duration": 2.195
+    },
+    {
+      "id": 10,
+      "scene": "T10_lesson",
+      "caption": "The lesson: when something's cheap on purpose, ask what it's really selling.",
+      "vo": "The lesson: when something's cheap on purpose, ask what it's really selling.",
+      "start": 32.251,
+      "end": 35.758,
+      "duration": 3.507
+    },
+    {
+      "id": 11,
+      "scene": "T11_here",
+      "caption": "Here, it's the membership.",
+      "vo": "Here, it's the membership.",
+      "start": 36.058,
+      "end": 37.306,
+      "duration": 1.248
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "The hot dog just brings you in.",
+      "vo": "The hot dog just brings you in.",
+      "start": 37.606,
+      "end": 38.866,
+      "duration": 1.259
+    }
+  ]
+}

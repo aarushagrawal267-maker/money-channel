@@ -1,0 +1,36 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A hot dog and soda at a Costco food court (frozen into the ice block of the hook)",
+   "kind": "photo",
+   "file": "P01_costco_hot_dog_soda.jpg",
+   "asset": "costco_hot_dog_soda",
+   "credit": "GoToVan",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/47022937@N03/30503545445",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A Costco food court sign: hot dog or Polish sausage and 20 oz. soda, 1.50 (cropped to the sign)",
+   "kind": "photo",
+   "file": "P02_costco_food_court_hot_dog_sign.jpg",
+   "asset": "costco_food_court_hot_dog_sign",
+   "credit": "basykes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/11399912@N00/1001240989",
+   "license_ok": true,
+   "crop": [
+    0.28,
+    0.14,
+    0.76,
+    0.452
+   ]
+  }
+ ],
+ "recreations": []
+}

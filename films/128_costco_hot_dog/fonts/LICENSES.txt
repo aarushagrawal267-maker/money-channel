@@ -1,0 +1,10 @@
+sten.ttf: Big Shoulders Stencil (Display, static instance wght 800, opsz 72, made with fontTools.varLib.instancer), The Big Shoulders Project Authors (Patric King, XO Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersstencil/BigShouldersStencil%5Bopsz,wght%5D.ttf (stencilled wall lettering, figures)
+head.ttf: Big Shoulders (Display, static instance wght 800, opsz 72), The Big Shoulders Project Authors (Patric King, XO Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshoulders/BigShoulders%5Bopsz,wght%5D.ttf (clean figures, engraved nameplate)
+headb.ttf: Big Shoulders (Display, static instance wght 900, opsz 72), same source (heavy figures)
+note.ttf: Encode Sans Condensed SemiBold, The Encode Project Authors (Impallari Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/encodesanscondensed/EncodeSansCondensed-SemiBold.ttf (notes, credits, the fixed line)
+noteb.ttf: Encode Sans Condensed Bold, same authors and licence, from https://raw.githubusercontent.com/google/fonts/main/ofl/encodesanscondensed/EncodeSansCondensed-Bold.ttf (labels)
+mono.ttf: Space Mono Bold, Colophon Foundry, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/SpaceMono-Bold.ttf (stock tags, scale numerals)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

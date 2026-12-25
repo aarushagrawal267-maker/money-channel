@@ -1,0 +1,172 @@
+{
+ "title": "Why Is the Costco Hot Dog Still $1.50? The Real Reason",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Costco's hot dog and soda: $1.50 since 1985. Why?",
+     "spoken": "Costco's hot dog and soda: a dollar fifty since nineteen eighty-five. Why?",
+     "hero": "frame 0, THE COLD STORE: COSTCO FOOD COURT · HOT DOG + SODA / WHY IS IT STILL $1.50? stencilled on the frosted steel wall; the real photo of a hot dog and soda frozen in a block of ice; under it $1.50 in ice (SINCE 1985) against ABOUT $4.50 in ember (WITH INFLATION, 2025); the light moves to the ice on 'hot dog', to $1.50 on 'dollar fifty', to $4.50 on 'Why'",
+     "typed": "COSTCO FOOD COURT · HOT DOG + SODA · WHY IS IT STILL $1.50? · $1.50 · SINCE 1985 · ABOUT · $4.50 · WITH INFLATION, 2025 · PHOTO: GOTOVAN · CC BY 2.0",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_inflation",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Adjusted for inflation, that's about $4.50 in 2025.",
+     "spoken": "Adjusted for inflation, that's about four fifty in twenty twenty-five.",
+     "hero": "down the wall: five glass thermometers on one dollar scale, one per year of the CPI table; each fills with ember to what 1985's $1.50 is in that year's dollars, 1985 $1.50, 1990 $1.82, 2000 $2.40, 2010 $3.04, and 2025 $4.49 lands on 'four fifty'; an ice rod stays level at $1.50 across all five (HOT DOG + SODA: STILL $1.50)",
+     "typed": "WITH INFLATION · $1.50 OF 1985, IN EACH YEAR'S DOLLARS · $1 · $2 · $3 · $4 · $5 · 1985 · 1990 · 2000 · 2010 · 2025 · $1.50 · $1.82 · $2.40 · $3.04 · $4.49 · HOT DOG + SODA: STILL $1.50 · CPI-U ANNUAL AVERAGES, BLS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_ask",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Ex-CEO Craig Jelinek recalls asking co-founder Jim Sinegal to raise it.",
+     "spoken": "Ex-CEO Craig Jelinek recalls asking co-founder Jim Sinegal to raise it.",
+     "hero": "two steel stock tags swing in on hooks: CRAIG JELINEK, EX-CEO (on 'Jelinek') and JIM SINEGAL, CO-FOUNDER (on 'Sinegal'); an ember arrow runs from one to the other, ASKED HIM TO RAISE IT on 'raise'; AS JELINEK RECALLS IT · 2018 TALK on 'recalls'",
+     "typed": "CRAIG · JELINEK · EX-CEO · JIM · SINEGAL · CO-FOUNDER · ASKED HIM TO RAISE IT · AS JELINEK RECALLS IT · 2018 TALK",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_reply",
+   "lines": [
+    {
+     "id": 4,
+     "text": "His reported reply: raise it, and I'll kill you. Figure it out.",
+     "spoken": "His reported reply: raise it, and I'll kill you. Figure it out.",
+     "hero": "the frosted panel below the tags: the reported reply is wiped into the frost by hand, “…I WILL KILL YOU. on 'kill', FIGURE IT OUT.” on 'Figure' (SINEGAL'S REPLY, AS JELINEK RECALLS IT · 2018 TALK, REPORTED BY 425 BUSINESS); the swear word is never shown",
+     "typed": "“…I WILL KILL YOU. · FIGURE IT OUT.” · SINEGAL'S REPLY, AS JELINEK RECALLS IT · 2018 TALK, REPORTED BY 425 BUSINESS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_ceo",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Costco's CEO said it won't change while he's around.",
+     "spoken": "Costco's CEO said it won't change while he's around.",
+     "hero": "a riveted aluminium nameplate with the CEO's words engraved: “THE HOT DOG PRICE WILL NOT CHANGE AS LONG AS I'M AROUND.” RON VACHRIS, COSTCO CEO · 2026 (on 'CEO'); above it the real photo of a Costco food court sign with the 1.50 combo, STILL $1.50 IN 2026 in ice on 'around'",
+     "typed": "A COSTCO FOOD COURT SIGN · PHOTO: BASYKES · CC BY 2.0 · “THE HOT DOG PRICE · WILL NOT CHANGE AS · LONG AS I'M AROUND.” · RON VACHRIS, COSTCO CEO · 2026 · STILL $1.50 IN 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_catch",
+   "lines": [
+    {
+     "id": 6,
+     "text": "But here's the catch: the hot dog isn't the real product. The membership is.",
+     "spoken": "But here's the catch: the hot dog isn't the real product. The membership is.",
+     "hero": "the cold-store door in the middle of the wall: its catch clunks on 'catch'; THE REAL / PRODUCT: stencilled on the door with an empty slot (?) on 'real product'; a plain member card (no logo) slides into the reader on 'membership', the light turns green, MEMBERSHIP lands in the slot and the door's seal cracks open with warm light",
+     "typed": "THE REAL · PRODUCT: · ? · MEMBER · MEMBERSHIP",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_fees",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Fees brought in $5.9 billion in fiscal 2026.",
+     "spoken": "Fees brought in five point nine billion dollars in fiscal twenty twenty-six.",
+     "hero": "up the wall along the green-lit line from the reader: MEMBERSHIP FEES, and $5.9B in green stencil lands on 'five point nine' (FISCAL 2026 · YEAR ENDED AUG 30, 2026 · COSTCO FORM 10-K, FILED OCT 7, 2026)",
+     "typed": "MEMBERSHIP FEES · $5.9B · FISCAL 2026 · YEAR ENDED AUG 30, 2026 · COSTCO FORM 10-K, FILED OCT 7, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_half",
+   "lines": [
+    {
+     "id": 8,
+     "text": "That's equal to about half of Costco's operating profit,",
+     "spoken": "That's equal to about half of Costco's operating profit,",
+     "hero": "two sight-glass gauges side by side on one scale (COSTCO, FISCAL 2026): OPERATING PROFIT fills to $11.7B on 'operating', MEMBERSHIP FEES ($5.9B) stands at about half its length; a dashed mark at the halfway point, ABOUT HALF on 'half' (EQUAL TO ABOUT HALF OF OPERATING PROFIT)",
+     "typed": "COSTCO, FISCAL 2026 · OPERATING PROFIT · $11.7B · MEMBERSHIP FEES · $5.9B · ABOUT HALF · EQUAL TO ABOUT HALF OF OPERATING PROFIT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_members",
+   "lines": [
+    {
+     "id": 9,
+     "text": "from 84.1 million paid members.",
+     "spoken": "from eighty-four point one million paid members.",
+     "hero": "below the gauges: a field of tiny member cards lights up and 84.1M lands on 'eighty-four' (PAID MEMBERS; 92.3% RENEW IN THE U.S. & CANADA · 89.8% WORLDWIDE); then the camera pulls back over the whole cold store",
+     "typed": "84.1M · PAID MEMBERS · 92.3% RENEW IN THE U.S. & CANADA · 89.8% WORLDWIDE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The lesson: when something's cheap on purpose, ask what it's really selling.",
+     "spoken": "The lesson: when something's cheap on purpose, ask what it's really selling.",
+     "hero": "back at the frame-0 wall: frost blooms over the question and the lesson is stencilled in its place, CHEAP ON PURPOSE? (on 'cheap') / WHAT IS IT REALLY SELLING? (on 'ask'), over the frozen hot dog and the $1.50 against $4.50",
+     "typed": "CHEAP ON PURPOSE? · WHAT IS IT REALLY SELLING?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_here",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Here, it's the membership.",
+     "spoken": "Here, it's the membership.",
+     "hero": "the second row turns into the answer: HERE, IT'S / THE MEMBERSHIP. in green, a member card glowing beside it",
+     "typed": "HERE, IT'S · THE MEMBERSHIP.",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The hot dog just brings you in.",
+     "spoken": "The hot dog just brings you in.",
+     "hero": "the frost blooms again and the question comes back, WHY IS IT STILL $1.50?, over the frozen hot dog: the frame-0 picture, so the Short loops",
+     "typed": "COSTCO FOOD COURT · HOT DOG + SODA · WHY IS IT STILL $1.50?",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 075_costco_hot_dog (owner order 15 Dec 2026: no new research). Every figure, date, quote and source comes from pipeline/specs/075_costco_hot_dog.py; its constants, source comments and asserts are copied unchanged into facts.py.",
+  "Price: $1.50 hot dog + soda since 1985 (Costco; NPR, June 3, 2024; Spokesman-Review, Mar 19, 2026: began with a cart outside Costco's Portland, Oregon, warehouse in 1985). Still $1.50 in 2026 (Axios, May 2, 2026: water option added, price unchanged). -> lines 1, 5, 12.",
+  "CPI-U annual averages (BLS, via Minneapolis Fed CPI table, 1982-84=100): 1985 107.6; 1990 130.7; 2000 172.2; 2010 218.1; 2025 321.9. Arithmetic (facts.py): $1.50 x CPI(year) / 107.6 = 1990 $1.82, 2000 $2.40, 2010 $3.04, 2025 $4.49 ('about four fifty'). -> lines 1, 2.",
+  "Quote: former CEO W. Craig Jelinek's recollection at a 2018 Seattle-area business luncheon (first reported by 425 Business; repeated by Business Insider 2020, Spokesman-Review 2026): he told co-founder Jim Sinegal they could not sell it for a buck fifty, and Sinegal replied 'If you raise the effing hot dog, I will kill you. Figure it out.' Presented as reported (one person's recollection): spoken 'His reported reply: raise it, and I'll kill you. Figure it out.'; on screen only the verbatim end of the quote, '...I will kill you. Figure it out.' The swear word is never shown or spoken. Jelinek also said: 'We keep it at $1.50 and make enough money to get a fair return.' -> the film does NOT claim the hot dog loses money (Jelinek's 'losing our rear ends' is left out). -> lines 3, 4.",
+  "CEO Ron Vachris (Spokesman-Review, Mar 19, 2026): 'The hot dog price will not change as long as I'm around.' (verbatim on the nameplate; spoken as 'Costco's CEO said it won't change while he's around'). CFO Gary Millerchip, Q3 FY2024 earnings call (May 30, 2024): 'the $1.50 hot dog price is safe.' (description only). -> line 5.",
+  "Costco Form 10-K for fiscal 2026 (52 weeks ended Aug 30, 2026; filed Oct 7, 2026): membership fees $5,907M ('five point nine billion'); operating income $11,685M ($11.7B); fees / operating income = 50.6% ('equal to about half of Costco's operating profit': a size comparison, shown as two separate gauges, never as a share of profit); paid members 84,100 thousand ('eighty-four point one million'); renewal rate 92.3% U.S./Canada, 89.8% worldwide (small note under 84.1M). -> lines 7, 8, 9.",
+  "Lesson (the old spec's own): when something's cheap on purpose, ask what it's really selling. Here, it's the membership; the hot dog just brings you in. -> lines 10-12. Neutral: Costco is not 'tricking' anyone; education only, not investment advice; no stock recommendation.",
+  "Photos: costco_hot_dog_soda.jpg ('Food Court of Costco Wholesale' by GoToVan, CC BY 2.0: a hot dog and soda, frozen into the ice block of the hook, uncredited location and date so neither is claimed); costco_food_court_hot_dog_sign.jpg ('Lunch' by basykes, CC BY 2.0: a Costco food court sign showing the hot dog or Polish sausage and 20 oz. soda at 1.50; cropped to the sign, no date claimed). Real signage appears only in these credited photos.",
+  "Drawn for the film: the cold store (steel panels, frost, pipes, lamps, the evaporator), the ice block, the five thermometers (one scale; liquid height = 1985's $1.50 in that year's dollars), the steel stock tags, the frosted panel, the aluminium nameplate (quotes only words reported as said), the cold-store door with a card reader and a plain MEMBER card (no logo, not Costco's card design), the two sight-glass gauges (one scale, side by side) and the field of tiny cards (decorative). No Costco logo, wordmark, Kirkland branding or membership-card design is drawn; 'Costco' appears only as plain text."
+ ]
+}

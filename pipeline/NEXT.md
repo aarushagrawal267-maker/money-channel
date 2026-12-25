@@ -214,3 +214,6 @@
   https://youtu.be/xvX31WOjXiY, airs Sat 2 Jan 18:30 IST. Still open for Sat 2 / Sun 3 Jan: 4 Short slots
   (old 073, 075, 061 + one new topic).
 - 128 Costco hot dog (old 075) started 25 Dec for Sat 2 Jan 22:30 IST.
+- 128 Costco hot dog (old 075): walk-in freezer at night, 40 s, 119 words, voice medium.en 12/12, -14.9 LUFS. Uploaded
+  https://youtu.be/zlNZeCZKeqY, airs Sat 2 Jan 22:30 IST. Still open for Sun 3 Jan: 3 Short slots (old 073, 061 +
+  one new topic).
