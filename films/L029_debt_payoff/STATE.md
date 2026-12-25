@@ -6,12 +6,13 @@ Avalanche vs Snowball, Real Math". Airs **Mon 11 Jan 2027, 23:30 IST**. Remake o
 one full household month by month): `122_avalanche_snowball` (goods railway at dawn, airs Thu 31 Dec), `096_minimum_payment_trap`
 (aired 22 Dec), `114_payday_loans` (time-clock wall), `102_car_loan_cost`; the long `L025_credit_cards_business` (green circuit
 board: how card companies earn) is neither repeated in look nor in content. Built in 4 stages by separate agents.
-**STATE: STAGE 2 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the
+**STATE: STAGE 3 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the
 scaffold and chapter 1 (built, probed, stripped, 720p draft with its frames). Stage 2: chapters 2 and 3 (`chapters/ch02.py`,
-`ch03.py`: built, probed, stripped incl. the turns 1->2, 2->3, 3->4, 720p drafts with their frames), facts.py's stage-2
-block, nine new items, hero / typed of lines 17-46 (see "Done (stage 2)" below). Next: **stage 3 = chapters 4 and 5**
-(`chapters/ch04.py`, `ch05.py`), stage 4 = chapter 6, the finale, continuity, sound, the full render, the thumbnail and the
-pipeline files. Nothing is uploaded, scheduled, committed or pushed.
+`ch03.py`), facts.py's stage-2 block, nine new items, hero / typed of lines 17-46. Stage 3: chapters 4 and 5
+(`chapters/ch04.py`, `ch05.py`: built, probed, stripped incl. the turns 3->4, 4->5, 5->6, 720p drafts with their frames),
+facts.py's stage-3 block, thirteen new items (+ two optional `Faucet` arguments), hero / typed of lines 47-76, photos.json
+recreations R2-R5 (see "Done (stage 3)" below). Next: **stage 4 = chapter 6, the finale, continuity, sound, the full render,
+the thumbnail and the pipeline files.** Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -477,6 +478,186 @@ glass = $1,000** (one diameter, one ppm per panel: one scale; 1C: $1 TRILLION, s
 - 3E: the chart's top grid line is $600 (unlabelled; $0 / $200 / $400 labelled); the trace still rises a little after month 26
   (≈ $572 -> ≈ $587, the car's last months): "then it stops" is shown as a flattening, as the stage-1 assert describes.
 
+## Done (stage 3, 25 Dec 2026)
+
+- `facts.py`: a stage-3 block at the END (everything above it, the MODEL BLOCK and the stage-1 and stage-2 blocks, is
+  byte-identical: `diff` against the pre-stage copy shows additions only; every rounding asserted; no model name shadowed).
+  4A `SRC_GM_K` (KELLOGG SCHOOL OF MANAGEMENT SUMMARY · AUG 7, 2012), `GM_HL` (the two highlighted spans of `GM_QUOTE`),
+  `GM_FIG` / `GM_FIGS` / `GM_FIG_S` (ONE FIGURE = 100 PEOPLE, 60 figures); 4B `SRC_KT_H`; 4C `STUDY_KIND` (FIELD DATA +
+  LAB STUDIES); 4C-4D `SAVE_MORE_S` / `SAVE_LESS_S` (≈ $587 MORE / LESS); 4E `ZERO_S` ($0); 5B `BT_TERMS` (0% INTRO RATE,
+  15 MONTHS · 3% TRANSFER FEE · 24% AFTER: NOT "0% FOR 15 MONTHS", which is the voice's own words in line 61), `FEE_EQ`
+  (3% × $9,000 = $270), `BT_BAL0` / `BT_BAL0_S` ($9,270), `BT_PLUS_S` (+ $270), `BT_PROMO_S` (15 MONTHS AT 0%); 5C `BT_INT`
+  (≈ $2,303), `BT_SAVE` / `BT_SAVE_S` (≈ $1,900: the old spec's "about one thousand nine hundred less"), `BT_MONTHS_S` (28
+  MONTHS), `SOONER_S` (2 MONTHS SOONER), `BT_A_HIST` (Card A under the offer, months 0-15, the model's BT run),
+  `BT_END_S` (MONTH 15: THE 0% ENDS); 5D `LONE_HIST` (the model's own minimum-only loop month by month, ends at `lone`
+  ≈ $7,973), `LONE_MIN1`, `BACK_S` (BACK TO 24%), `MIN_ONLY_S`, `CFPB_BUY_Q` (“MAY GET DINGED WITH REGULAR INTEREST CHARGES
+  RIGHT AWAY”: [CFPB]'s own words), `CFPB_PAYOFF` (PAY OFF PROMOTIONAL BALANCES BEFORE THE PROMOTION ENDS); 5E `CONS_N` (24,
+  re-asserted against `CONS_PMT`), `CONS_TERMS_S` ($10,500 · 24 MONTHS · 11.9%), `CONS_MARKS` (10.5), `RATE_CMP` (11.9 vs
+  22.36, `DOUBLE_S` re-asserted); 5F `APR_EQ` (APR = RATE + FEES), `FTC_HOME_Q` (“YOU COULD LOSE YOUR HOME”: [FTC]'s own
+  words), `CARDS_ZERO_S` (CARDS KEPT AT $0). `python3 films/L029_debt_payoff/facts.py`: every assert passes.
+- `items.py` (docstring updated): `Faucet(on=, wheel=)` (optional; defaults unchanged, 1E renders as before: `on(t0)`
+  decides whether a drop due at t0 forms, `wheel(t)` turns the handle). New: `Excerpt`, `People`, `Chain`, `TwoWayValve`,
+  `FinishFlag`, `TurnArrow`, `Warn`, `HandWheel`, `PipeRun`, `CardBlank`, `OfferLetter`, `PromoTimer`, `HomeGauge` (see the
+  docstring) and a helper `_house`.
+- `chapters/ch04.py`, `chapters/ch05.py` (each docstring lists its panels and hits).
+- `script.json`: `hero` / `typed` of lines 47-76 rewritten to what is built (`scratchpad/L029/s3/heroes_s3.py`: it asserts
+  text / spoken / gap_after / id / fact_notes and every other line unchanged; a diff against the pre-stage copy shows
+  only hero / typed of 47-76); `beats.md` re-made with `make_beats.py` (0 warnings, 8:09.0). The voice files are untouched
+  (md5 of `audio/takes/*.wav`, `timing.json`, `words.json`, `narration.m4a` checked against
+  `scratchpad/L029/s3/voice_md5_before.txt`).
+- `photos.json`: recreations R2 (4A's typed card with the paper's words, RECREATION), R3 (5B's example offer letter,
+  RECREATION, no lender), R4 (5A's two generic cards), R5 (the chapter IV-V explainers: the figures, the rigs, the chain,
+  the three-way valve, the finish flag, the timer, the roll into one loan tank, the gauge with a house). The photo list is
+  unchanged. Photos now used: P01, P02, P03, P05 (5A), P06 (5D), P07 (5F). P04 (piggy bank) is NOT used (stage 4 may use
+  it or drop it). Recreations do not enter the YouTube description (`pipeline/upload.py` credits photos only).
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, travelled LEFT: 4A at x = 27,000 ... 4F at x = 0)
+- A (47-48) GAL & MCSHANE · 2012: the tag WHAT RESEARCH SAYS · CHAPTER IV (3F's tag, back, from arrival) top left; GAL &
+  MCSHANE (170) on "Gal", 2012 · KELLOGG SCHOOL OF MANAGEMENT on "Kellogg"; ≈ 6,000 PEOPLE (210, vermilion) lands on "six"
+  and sixty small figures (15 x 4) ink in a sweep (ONE FIGURE = 100 PEOPLE); ENROLLED IN DEBT SETTLEMENT on "debt"; right:
+  `Excerpt`: the paper's own words (`F.GM_QUOTE`, with curly quotes, wrapped in six typewriter lines) on a card behind
+  glass in a brass frame, label plate THE PAPER'S OWN WORDS; the vermilion highlighter sweeps “closing debt accounts” on
+  "Closing" and “predicted successful debt elimination” on "predicted"; notes SOURCE: GAL & MCSHANE · JOURNAL OF MARKETING
+  RESEARCH · 2012 · KELLOGG ... SUMMARY · AUG 7, 2012 / RECREATION: THE CARD, WITH THE QUOTE AS PUBLISHED · FIELD DATA: LINKED
+  TO, NOT PROOF.
+- B (49-51) KETTLE, TRUDEL, BLANCHARD & HÄUBL · 2016 on "Kettle"; two rigs of the example's four tanks (ppm 38, an
+  ILLUSTRATION, said): ONE ACCOUNT AT A TIME (lit on "one"): on "Focusing" Card B's valve opens wide (vermilion lever) and one
+  thick vermilion flow runs into a brass header; SPREAD ACROSS ALL FOUR (on "spreading"): four valves half-open, four thin
+  flows (one width scale) and the plate THE SAME MONEY, SPLIT FOUR WAYS; MORE MOTIVATION (plate) under the focused rig on
+  "boosted"; on "smallest" a dashed ring round its smallest tank and MOST OF ALL: THE SMALLEST TANK (vermilion).
+- C (52-53) TWO CAVEATS (vermilion badges 1 / 2 on "Two" / "caveats"): 1 · WHAT THE STUDIES SHOW on "These": the plates
+  SMALL WINS and FINISHING joined by a brass `Chain` on "link" (LINKED); the vermilion plate LINKED TO, NOT PROOF on "prove"
+  and FIELD DATA + LAB STUDIES: A LINK, NOT THE CAUSE; 2 · THE MATH STAYS THE SAME on "math": 3F's two interest cylinders
+  return (ppm 120, ≈ $4,470 / ≈ $5,055 static: a callback), a dashed level line, the snowball's extra turns vermilion and
+  ≈ $587 (LESS FOR THE AVALANCHE) lands on "costs"; notes INTEREST PAID IN ALL · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE
+  MARK = $1,000 / CHAPTER III'S RESULT, UNCHANGED · LINKED TO, NOT PROOF.
+- D (54-55) WHICH WAY FOR YOU? (on "rule"): THE EXTRA, EACH MONTH rises (vermilion) into a brass `TwoWayValve`; IF YOU'LL
+  STAY ON TRACK on "stick"; on "avalanche" its vermilion lever swings left and that arm fills: AVALANCHE · LEAST INTEREST ·
+  ≈ $587 LESS; IF A QUICK FIRST WIN HELPS on "early"; on "snowball's" the lever swings right, the left arm empties and the
+  right fills: SNOWBALL · FIRST WIN 16 MONTHS SOONER · ≈ $587 MORE (on "cost").
+- E (56) the line as a PICTURE (nothing typed of it): the example's four tanks (ppm 64) drain through one manifold into a
+  pipe (AVALANCHE / OR / SNOWBALL lit on "method"), the vermilion flow runs right to a chequered `FinishFlag` that springs up
+  on "finish", the last tank rings dry and $0 OWED (230, vermilion) lands; PICTURED: EVERY TANK EMPTY. A short beat: the
+  camera holds 272.37-273.92 (line 56 is 1.7 s; its 1.12 s gap is used).
+- F (57-58) 1E's tap returns (`Faucet`, dripping fast) over Card A's tank (CARD A · $9,000, 24% A YEAR on "rate", THE DRIP =
+  THE RATE); on "shrink" a vermilion `TurnArrow` round its wheel (the wheel turns) and a vermilion ?; on the tap's brass supply
+  pipe two gate valves (`HandWheel`) light vermilion with their plates on "balance" / "consolidation": BALANCE TRANSFER /
+  CONSOLIDATION LOAN; THE PITCH: A LOWER RATE on "pitch"; a vermilion tick under each on "help", a `Warn` triangle on "traps";
+  the tag LOWER THE RATE? · CHAPTER V; the vermilion arrow out LEFT. Last key `E(58) − 0.15`. Then U4 (SMALL WINS: LINKED TO,
+  NOT PROOF / PICK THE ONE YOU'LL FINISH), J5.
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, travelled RIGHT: 5A at x = 0 ... 5F at x = 27,000)
+- A (59-60) BALANCE TRANSFER (on "balance"): P05 (card terminal) in a bezel, PHOTO: A CARD TERMINAL AT A SHOP COUNTER; two
+  `CardBlank`s (OLD CARD navy, NEW CARD cream; no logo): on "moves" debt ink runs through a glass pipe from the old to the new
+  card; HIGH RATE on "card", LOW OR 0% · FOR A WHILE (vermilion) on "low"; on "fees" a brass FEE plate on the pipe lights with a
+  ping; 3%–5% (250, vermilion) lands on "three", TYPICAL TRANSFER FEE, OF WHAT YOU MOVE, SOURCE: EXPERIAN · SEP 28, 2026; note
+  CARDS DRAWN GENERIC: NO REAL CARD OR LENDER · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE.
+- B (61-62) the example offer: `OfferLetter` in a brass bulldog clip (TRANSFER OFFER; terms highlighted: 0% INTRO RATE, 15
+  MONTHS on "zero", 3% TRANSFER FEE on "three", 24% AFTER after "fee"); right: Card A's tank (ppm 82) under the tap: CARD A
+  on "Card", $9,000 on "nine"; the drip STOPS on "zero" (`Faucet(on=)`, a turn arrow on the wheel), 15 MONTHS AT 0% (vermilion
+  plate) on "fifteen"; 3% × $9,000 = $270 on "fee"; + $270 (210, vermilion) lands on "two hundred" and is poured in (a vermilion
+  stream, then a $270 band on top of the ink); NEW BALANCE $9,270 on "balance"; notes RECREATION: THE OFFER LETTER (AN
+  EXAMPLE), NO REAL LENDER · ONE MARK = $1,000 / AN EXAMPLE · YOUR TERMS WILL DIFFER · WE DON'T RECOMMEND ANY LENDER, CARD OR
+  COMPANY.
+- C (63-64) SAME PLAN, WITH THE 0% OFFER: one floor, one scale (ppm 112): interest + fee cylinders NO OFFER (fills, ≈ $4,470
+  on "four") and 0% OFFER (≈ $2,570 on "two"; its $270 FEE a vermilion band at the bottom), ≈ $1,900 LESS (not spoken: lands
+  0.45 s after ≈ $2,570); DEBT-FREE IN 28 MONTHS on "Debt-free", 2 MONTHS SOONER on "two"; right: Card A's tank under the offer
+  (cap 9,500: the tallest glass, its top about 6 % below the frame top) drains months 0 -> 15 on a `MonthDial` (vermilion
+  lever, no drip: 0%), ≈ $1,100 (STILL ON CARD A) lands on "eleven" beside the ink, MONTH 15: THE 0% ENDS on "promo"; notes
+  F.TERMS + the offer's terms / AN EXAMPLE HOUSEHOLD · OUR SIMULATION · THE SAME $1,000 A MONTH · ONE MARK = $1,000.
+- D (65-67) THE TRAP: the same tank ($9,270, ppm 62) under the tap, with a `PromoTimer` (0-15 months) beside it: MINIMUM
+  ONLY on "minimum", the timer runs 0 -> 15 to "later" while the ink barely falls (`F.LONE_HIST`), ALMOST $8,000 (STILL OWED
+  AT MONTH 15) on "eight"; on "back" the tap opens (turn arrow) and drips fast; BACK TO 24% on "twenty-four"; right: P06
+  (CC0), PHOTO: A CARD HELD TO A TERMINAL, NEW PURCHASES: on "new" and the CFPB's own words (two lines, vermilion) on
+  "charged"; notes MINIMUM: 1% OF BALANCE, AT LEAST $35 (OUR ASSUMPTION) / CFPB: PAY OFF PROMOTIONAL BALANCES BEFORE THE
+  PROMOTION ENDS / CFPB · UPDATED JUN 25, 2026 / AN EXAMPLE · YOUR TERMS WILL DIFFER.
+- E (68-71) CONSOLIDATION LOAN (on "consolidation"): Card A's and Card B's tanks (ppm 52, taps dripping) roll into one loan
+  tank on "rolls" (their ink runs through a brass header into it: 10.5 marks; 1 s, a picture); ONE FIXED PAYMENT and the
+  loan's vermilion lever on "fixed"; right: two glass rate bars on one scale (0-25%, `TimePipe(frac=)`): 24-MONTH PERSONAL
+  LOAN · FED AVERAGE fills vermilion, 11.9% on "eleven"; CARD ACCOUNTS CHARGED INTEREST · G.19 fills debt ink, 22.36% on
+  "twenty-two"; a vermilion bracket and ×1.88 on "double"; $10,500 · 24 MONTHS · 11.9% on "ten"; ≈ $494 A MONTH (180,
+  vermilion) on "four"; notes AN EXAMPLE · YOUR TERMS WILL DIFFER · WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY /
+  AVERAGES: FEDERAL RESERVE G.19 · ... · Q3 2026 (P) · ONE MARK = $1,000. (5E holds 4 lines, 21 s; 5F 5 lines, 20 s: LAYOUT's
+  5F was 71-76.)
+- F (72-76) the engraved plate COMPARE THIS / APR = RATE + FEES on "A-P-R" (CFPB · ASK CFPB #733); P07 (shopping on a
+  phone) under it; the loan tank and the two card tanks, empty: CARDS KEPT AT $0 and two vermilion ticks on "zero"; on "Run"
+  the ticks go and the card tanks fill again (an illustration, said), their taps dripping; YOU OWE BOTH on "owe"; right: a
+  `HomeGauge` (a house in its vermilion zone): the needle swings in on "backed", HOME-EQUITY LOAN, FTC: “YOU COULD / LOSE
+  YOUR HOME” on "warns" (FTC · HOW TO GET OUT OF DEBT · DEC 2025); the tag THE MINIMUM TRAP · CHAPTER VI on "common"; the
+  vermilion arrow out RIGHT on "most". Last key `E(76) − 0.15`. Then U5 (0% OFFER: ≈ $2,570 INSTEAD OF ≈ $4,470 / ONLY WITH
+  THE CARDS KEPT AT $0), J6.
+
+### Checked (stage 3, final code)
+- `out/contact_ch04.jpg` (a still per line + J4 hold, 4A mid-glide, 4B ring, 4C before ≈ $587, 4E arrival and finish, the
+  turn) and `out/contact_ch05.jpg` (a still per line + 5B before the fee, 5C mid-drain, 5D mid-timer, 5E roll, 5F refill,
+  the last frame); `out/strips_ch04.jpg` (the turn 3->4 in 12 frames, A->B ... E->F, the turn 4->5 in 12) and
+  `out/strips_ch05.jpg` (the turn 4->5, A->B ... E->F, the turn 5->6 in 12 to the ch6 placeholder): every glide shows the
+  enamel wall and its plumbing with the float leading and the vermilion flow behind; every panel arrives laid out (dim
+  labels, ?-figures, empty or full tanks, pale plates); the joins U3 -> J4 -> 4A, U4 -> J5 -> 5A and U5 -> J6 -> 6A are clean.
+- 1080p stills looked at full size (`scratchpad/L029/s3/hd/hd_*.jpg`, `hd2_*.jpg`): every panel 4A-5F.
+- 720p drafts with voice: `out/draft_ch04.mp4` (219-287 s: 3F, U3, J4, chapter 4, U4, J5, 5A) and `out/draft_ch05.mp4`
+  (280-378.5 s: 4F, U4, J5, chapter 5, U5, J6, the ch6 placeholder); frames at the hit words: `out/draft_ch04_frames.jpg`,
+  `out/draft_ch05_frames.jpg`.
+- `scratchpad/L029/tools/checks.py films/L029_debt_payoff 224 375 0.2`: 0 findings (the new items give `texts_for_check`:
+  Excerpt, CardBlank, OfferLetter, PromoTimer, HomeGauge); `rule4.py ... 1 76`: nothing; `make_beats.py`: 0 warnings.
+- Rule-5 traps avoided while writing: "in a debt settlement program" (47: ENROLLED IN DEBT SETTLEMENT), "a fair rule" (54:
+  WHICH WAY FOR YOU?), "no matter what" / "need early wins" (54-55: IF YOU'LL STAY ON TRACK / IF A QUICK FIRST WIN HELPS),
+  "the avalanche still" (53: LESS FOR THE AVALANCHE), "for a set time" (59: FOR A WHILE), "of the amount" (60: OF WHAT YOU
+  MOVE), "an example offer" (61: THE OFFER LETTER (AN EXAMPLE)), "0% for 15 months" (61: 0% INTRO RATE, 15 MONTHS),
+  "the promo ends" (64: MONTH 15: THE 0% ENDS), "card accounts paying interest" (70: CARD ACCOUNTS CHARGED INTEREST),
+  "if you qualify" (71: not typed), "the interest rate plus the fees" (72: APR = RATE + FEES), "not just the rate" (72),
+  "home at risk" (75: the FTC's own words “YOU COULD LOSE YOUR HOME”).
+- Fixed after the passes: 4A's figure grid sat on its label (15 x 4 now); 4B's rig labels touched the tank names, its
+  "smallest" plate sat under the wrong rig and the ring cut CARD B's label (re-laid; the plate is now type under the focused
+  rig); 4D's inlet crossed the note; 4E had an empty middle (bigger tanks, AVALANCHE / OR / SNOWBALL in the middle); 4F
+  sat too high (its header touched the frame top), its tank base touched the note line and its tag wiped in as the camera
+  left; 5B's promo plate covered CARD A; 5C's header ran through the tall tank and $270 FEE sat on 2 MONTHS SOONER; 5D's
+  header lay under the tap, its photo note on NEW PURCHASES and its tank valve on the note line; 5E's card labels ran
+  together, ONE FIXED PAYMENT sat on the note and the rate labels touched 22.36%; 5F's APR source hid under the photo
+  bezel; small type (THE SAME MONEY..., OLD / NEW CARD, 19 px caps) enlarged; the timer's numbers touched its ticks.
+
+### What stage 4 must know (from stage 3)
+- **Chapter VI must open on 5F's tag THE MINIMUM TRAP · CHAPTER VI** (vermilion `kit.Tag`, 84; 4A brought 3F's tag back the
+  same way: `tag(...)` top left from `t_lay`). 5F ends with the vermilion arrow out RIGHT (row 5) into U5 / J6.
+- Callbacks available: 5D's minimum-only tank (`F.LONE_HIST`) and `PromoTimer` (a clock in months) -> 6A-6C (the minimum
+  trap: a timer / dial running 259 months on 1A's scale, or `MonthDial`); 4F / 5B / 5D's tap (`Faucet(on=, wheel=)`: stop or
+  restart the drip, turn the wheel) -> 6C / 6E; `HandWheel` (lit_t paints the wheel vermilion) -> 6I's four numbered valves
+  along one pipe ("One" ... "Four"); `TwoWayValve` -> 6I step 3 (AIM THE EXTRA: avalanche or snowball); `FinishFlag` -> the
+  end of 6I's pipe or the finale ("the plan only works if you start"); `Warn` -> 6H's red flags (FTC); `OfferLetter`'s style
+  (grey bars, typed lines) -> 6F's card statement RECREATION with the minimum-payment warning box (the box's words are not
+  quoted: write a small `StatementSheet` or add a box option); `CardBlank` -> 6F; `Excerpt` -> any quoted source; `People` ->
+  6G (counselors) only if a figure needs it; 2E's `Pump` with the locked dial -> 6E (STATE stage 2).
+- Sounds the new items cue (stage 4): `Excerpt` marker (each highlight), `People` ticks (the sweep), `Chain` slide,
+  `TwoWayValve` click (each swing), `FinishFlag` pop, `Warn` pop, `HandWheel` click (lit_t), `OfferLetter` marker (each
+  term), `PromoTimer` click (end_t), `HomeGauge` tick (swing_t); `TurnArrow`, `CardBlank`, `PipeRun` silent. Good fits: a
+  valve-wheel squeak on 4F "shrink", 5B "zero" (the drip stops: the plinks stop) and 5D "back" (the plinks return, faster),
+  a timer's ticking through 5D's 15 months (319.4-322.45) and a ding at 15, a pour on 5B's + $270, water running in pipes
+  under 5E's roll (331.9-332.9), a flag snap / small bell at 4E's "finish", a clunk at 4D's lever swings.
+- Render speed (720p, 3 workers): ch4's 68 s (2,040 frames) in 401 s; ch5's 98.5 s (2,955 frames) in 500 s (1.7-2.3
+  frames/s a worker, as before); probe sheets of 17-30 stills take 10-25 s; `checks.py` over 151 s takes a few seconds.
+- `ctx.W` words met: W(47, "twenty twelve"), W(48, "Closing"), W(53, "costs"), W(55, "snowball's"), W(56, "finish"),
+  W(61, "zero"), W(62, "two") ("two hundred"), W(63, "four") / W(63, "two"), W(64, "eleven"), W(66, "eight"), W(70,
+  "twenty-two"), W(71, "four"), W(72, "A-P-R").
+- `make_beats.py` lints `typed` against the line's `text` (digits included): a typed term like 0% FOR 15 MONTHS is
+  flagged even on a drawn document; `rule4.py` compares words only (digits dropped).
+
+### Unsure (stage 3)
+- 4A: the quote is the paper's sentence as the Kellogg summary (Aug 7, 2012) quotes it (the old spec's [GM]); the plate
+  says THE PAPER'S OWN WORDS and the note names the summary. ONE FIGURE = 100 PEOPLE (60 figures) pictures "about 6,000".
+- 4B: the two rigs use the example's four tanks as an ILLUSTRATION of [KT]'s finding (said on the panel); MORE MOTIVATION
+  and MOST OF ALL: THE SMALLEST TANK paraphrase [KT] as the old spec states it ("increases motivation ... most when it goes
+  to the smallest balances").
+- 4E: the four tanks drain in about 1 s (a picture of finishing; PICTURED: EVERY TANK EMPTY); $0 OWED is `F.ZERO_S`.
+- 5B: the offer's first term reads 0% INTRO RATE, 15 MONTHS (not the voice's "0% for 15 months"); "intro rate" is a generic
+  word for such offers, part of our example.
+- 5C: ≈ $1,900 LESS is shown though not spoken (the old spec's "about one thousand nine hundred less", asserted); the tall
+  Card A tank's top glass (an object, not type) sits about 6 % below the frame top.
+- 5D: the timer runs 15 months in 3.1 s; the drip restarts on "back" (2.1 s after the timer reaches 15 on "later") so it lands
+  with "back at 24%"; the timer's hand covers its "15" at the end. MINIMUM ONLY uses the model's own loop (1%, $35 floor).
+- 5E: the roll is a 1 s picture; the loan's slower drip (11.9%) is a picture. 5F: the cards refill to their old $9,000 /
+  $1,500 (an illustration, said); 5F carries no F.TERMS (no offer on it: the APR point is general, the home caution the FTC's).
+- P04 (piggy bank) is unused: stage 4 removes it from photos.json (or uses it) so it drops out of the credits.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
@@ -484,8 +665,8 @@ glass = $1,000** (one diameter, one ppm per panel: one scale; 1C: $1 TRILLION, s
 | 1 I Why debt costs so much | `chapters/ch01.py` | 1-16 | 0.40 | 76.19 | 75.8 s | 216 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II One household, four debts | `chapters/ch02.py` | 17-28 | 78.99 | 141.26 | 62.3 s | 193 | row 2 (y 2,700), left | BUILT (stage 2) |
 | 3 III The race | `chapters/ch03.py` | 29-46 | 144.06 | 223.91 | 79.8 s | 228 | row 3 (y 5,400), right | BUILT (stage 2) |
-| 4 IV What research says | `chapters/ch04.py` | 47-58 | 226.71 | 281.90 | 55.2 s | 174 | row 4 (y 8,100), left | placeholder (stage 3) |
-| 5 V Lower the rate? | `chapters/ch05.py` | 59-76 | 284.70 | 372.45 | 87.8 s | 281 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 4 IV What research says | `chapters/ch04.py` | 47-58 | 226.71 | 281.90 | 55.2 s | 174 | row 4 (y 8,100), left | BUILT (stage 3) |
+| 5 V Lower the rate? | `chapters/ch05.py` | 59-76 | 284.70 | 372.45 | 87.8 s | 281 | row 5 (y 10,800), right | BUILT (stage 3) |
 | 6 VI The minimum trap, and your plan | `chapters/ch06.py` | 77-96 | 375.25 | 469.78 | 94.5 s | 284 | row 6 (y 13,500), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 97-98 | 473.38 | 483.56 | 10.2 s + 5.42 s tail (end 488.98) | 31 | U6, then the lift-off to the whole wall | placeholder (stage 4) |
 
@@ -586,6 +767,12 @@ t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py
   board is one cached image, close up live vectors (`PumpBoard.base`). `lit_s` follows the camera: a wide pull-back centred
   on another row would fill the pipe ahead; keep pull-backs centred on the chapter's own row.
 - Kit `Txt` takes no `sfx=`. `kit.Tag(text, x, y, size, t_in, rgb=VERM, text_rgb=(255,255,255))`: (x, y) = TOP centre.
+  A Tag wipes in over 0.4 s: light it at least 0.5 s before the camera leaves (4F's first try was still wiping).
+- (stage 3) Items that draw their own type must give `texts_for_check` or `checks.py` / `rule4.py` cannot see them
+  (stage 3's do). A Plate shrinks its text to fit `w − 110`: a long plate text in a narrow plate falls under the floor
+  (checks.py flags SMALL). `Faucet(on=)` also shows the next drop forming (a 0.45 s lead); without `on` it is as before.
+- (stage 3) `make_beats.py` compares `typed` phrases of 3+ words with the line's `text` (digits included), `rule4.py`
+  compares spoken words (digits dropped): run both.
 
 ## Remaining checklist
 
@@ -596,8 +783,9 @@ t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py
       and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
       drafts with their frames; hero / typed of lines 17-46; STATE.md updated (25 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
-      drafts with their frames; hero / typed of lines 47-76; photos.json (the offer letter recreation); STATE.md updated.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts with their frames; hero / typed of lines 47-76; photos.json (recreations R2-R5: the research card, the offer
+      letter, the generic cards, the explainers); STATE.md updated (25 Dec 2026).
 - [ ] Stage 4: chapter 6 (`chapters/ch06.py`), `chapters/finale.py`, continuity and sound passes (effects with a word guard,
       a score), full 1080p render and review, captions (end-screen captions under the wall), `credits.md`, `meta.json`
       (`thumb_t`), unused photos out of `photos.json`, `tools/film_spec.py`.

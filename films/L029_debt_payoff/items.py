@@ -62,6 +62,24 @@ TimePipe(frac=) fill only part of the glass; FlowPipe(round_ends=False)):
     Badge         a round enamel tag stuck on a tank's glass: the order 1..4 a method pays in (3A)
     MonthCells    small multiples: cells of four little glass columns (a run's four balances after a month, one scale),
                   appearing one by one; an empty column gets a vermilion tick (3D)
+Added in stage 3 (chapters IV-V; old items got optional arguments only, defaults unchanged: Faucet(on=, wheel=) on(t0)
+decides whether a drop due at t0 forms (the 0% offer stops the drip, 5B / 5D), wheel(t) turns its handle):
+    Excerpt       a typed research excerpt (mono lines) on a card behind glass in a brass frame with an engraved label
+                  plate; a vermilion highlighter sweeps character spans hl=[(t, [(line, c0, c1)])] (4A)
+    People        a grid of small person figures inked in a sweep (ONE FIGURE = 100 PEOPLE) (4A)
+    Chain         a brass chain drawn on between two points: a LINK (4C)
+    TwoWayValve   a brass three-way valve face-on (ports left / right / down) with a vermilion lever lever(t) degrees (4D)
+    FinishFlag    a chequered vermilion / cream flag that runs up a brass pole and flutters (4E)
+    TurnArrow     a curved vermilion arrow round a handle (turn it), drawn on (4F, 5B, 5D)
+    Warn          a vermilion warning triangle with a white '!' (4F)
+    HandWheel     a gate valve on a pipe: bonnet, stem, a hand wheel turned by rot(t), its rim vermilion from lit_t (4F)
+    PipeRun       plain brass pipe along h / v segments with corner collars (4F)
+    CardBlank     a GENERIC payment card (no name, number or logo): enamel, a brass chip, grey dot groups, a label (5A)
+    OfferLetter   an EXAMPLE offer letter in a brass bulldog clip (a RECREATION: grey bars, no lender), its terms typed big
+                  and highlighted on their words terms=[(text, lit_t)] (5B)
+    PromoTimer    a brass interval timer 0..months (number every 5), a vermilion sector and a hand on clock(t); a ring
+                  flashes at end_t (5D)
+    HomeGauge     a pressure gauge read as risk: no numbers, a vermilion zone with a small house, needle(t) 0..1 (5F)
 Copied from films/L028_nike/items.py (via L027 / L026 / L025), recoloured through the constants below:
     Rule, Arrow, Bracket, Marker, LitTxt, Ring, Loop, Ping, Check; BoardBand, Veil; the texture, tiling and polyline
     helpers.
@@ -1664,10 +1682,13 @@ class Faucet(Item):
     t_drip on. (x, y) = the spout's mouth. Faucet(x, y, s, t_in, t_drip=None, per=1.2, ink=DEBT)"""
     z = 24
 
-    def __init__(self, x, y, s, t_in, t_drip=None, per=1.2, ink=None, fall=700.0, t_out=None, z=None, sfx=False, drop_t=None):
+    def __init__(self, x, y, s, t_in, t_drip=None, per=1.2, ink=None, fall=700.0, t_out=None, z=None, sfx=False, drop_t=None,
+                 on=None, wheel=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.s, self.t_drip, self.per, self.ink, self.fall = x, y, s, t_drip, per, ink or DEBT, fall
         self.drop_t = drop_t or []                                    # extra single drops at given times
+        self.on = on                                                  # (stage 3) on(t0) -> bool: a drop due at t0 forms only if True
+        self.wheel = wheel                                            # (stage 3) wheel(t) -> degrees: the handle turns
 
     def bounds(self, res):
         s = self.s
@@ -1689,12 +1710,15 @@ class Faucet(Item):
         c.drawRect(Rm, _brass_grad(Rm.left(), 0, Rm.right(), 0, BRASS, a))
         Rb = skia.Rect.MakeXYWH(x + s * 3.6, y - s * 2.5, s * 0.9, s * 1.2)
         c.drawRoundRect(Rb, s * 0.15, s * 0.15, _brass_grad(Rb.left(), 0, Rb.right(), 0, BRASS, a))
-        draw_wheel(c, x + s * 1.9, y - s * 2.35, s * 0.62, a, BRASS_DK, 12)
+        draw_wheel(c, x + s * 1.9, y - s * 2.35, s * 0.62, a, BRASS_DK, 12 + (self.wheel(t) if self.wheel else 0.0))
         # drops: each forms at the mouth (grows), then falls `fall` px
         times = []
-        if self.t_drip is not None and t >= self.t_drip:
-            k0 = int((t - self.t_drip) / self.per)
+        lead = 0.45 if self.on is not None else 0.0                   # (stage 3, with on=) the next drop is seen forming
+        if self.t_drip is not None and t >= self.t_drip - lead:
+            k0 = int((t - self.t_drip + lead) / self.per)
             times += [self.t_drip + k * self.per for k in range(max(0, k0 - 2), k0 + 1)]
+            if self.on is not None:
+                times = [tt for tt in times if self.on(tt)]
         times += [tt for tt in self.drop_t if tt - 0.6 <= t]
         r_ = s * 0.16
         for t0 in times:
@@ -2669,3 +2693,671 @@ class MonthCells(Item):
             rgb = _mix((190, 186, 172), VERM_DEEP if m in self.hot else INK, v)
             draw_text(c, res, self.names.get(m, str(m)), x, y + h / 2 + self.num_size * 1.05, self.num_size, "cond", rgb, a0, 0.02,
                       "center")
+
+
+# ====================================================================== stage 3 (chapters IV-V, 25 Dec 2026)
+
+def _house(c, x, y, s, rgb, a):
+    """a small house silhouette (a roof and a body with a door) centred on (x, y), s = its width"""
+    p = skia.Path()
+    p.moveTo(x - s * 0.5, y - s * 0.02); p.lineTo(x, y - s * 0.5); p.lineTo(x + s * 0.5, y - s * 0.02); p.close()
+    c.drawPath(p, paint(rgb, a))
+    c.drawRect(skia.Rect.MakeLTRB(x - s * 0.36, y - s * 0.06, x + s * 0.36, y + s * 0.42), paint(rgb, a))
+    c.drawRect(skia.Rect.MakeLTRB(x + s * 0.16, y - s * 0.40, x + s * 0.27, y - s * 0.18), paint(rgb, a))     # chimney
+    c.drawRect(skia.Rect.MakeLTRB(x - s * 0.08, y + s * 0.14, x + s * 0.08, y + s * 0.42), paint((255, 255, 255), 0.85 * a))
+
+
+class Excerpt(Item):
+    """A typed research excerpt behind glass: a cream index card with typewriter (mono) lines in a thin brass frame with
+    four bolts, a faint glint over the glass, an engraved brass label plate on the frame's top edge (`label`), and a
+    VERMILION highlighter that sweeps the given spans at their times: hl = [(t, [(line, c0, c1), ...]), ...] (character
+    spans; one stroke after another over 0.45 s each). (x, y) = the card's TOP centre; w = its width.
+    Excerpt(x, y, w, lines, t_in, hl=(), size=88, label=None, lead=1.62)"""
+    z = 24
+
+    def __init__(self, x, y, w, lines, t_in, hl=(), size=88, label=None, lead=1.62, pad=110, t_out=None, z=None, sfx=True,
+                 label_size=76):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.lines, self.hl, self.size = x, y, w, list(lines), list(hl), size
+        self.label, self.lead, self.pad, self.label_size = label, lead, pad, label_size
+
+    def height(self):
+        return self.pad * 2 + self.size * self.lead * len(self.lines) + self.size * 0.2
+
+    def line_y(self, i):
+        return self.y + self.pad + self.size * (0.95 + self.lead * i)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 300, self.y - 300, self.w + 600, self.height() + 600)
+
+    def cues(self):
+        return [("marker", t_, 0.6, {}) for (t_, _) in self.hl] if self.sfx else []
+
+    def texts_for_check(self, res):
+        x0 = self.x - self.w / 2 + self.pad
+        out = []
+        for i, s_ in enumerate(self.lines):
+            w = text_width(res, s_, self.size, "mono", 0.0)
+            out.append((s_, self.size, "mono", (x0 + w / 2, self.line_y(i))))
+        if self.label:
+            out.append((self.label, self.label_size, "cond", (self.x, self.y + self.label_size * 0.36)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        h = self.height()
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y, self.w, h)
+        F_ = R.makeOutset(46, 46)
+        c.drawRoundRect(F_.makeOffset(26, 40), 24, 24, paint((0, 0, 0), 0.4 * a, blur=28))
+        c.drawRoundRect(F_, 24, 24, _brass_grad(F_.left(), F_.top(), F_.left() + 500, F_.top() + 500, BRASS, a))
+        c.drawRoundRect(F_.makeInset(14, 14), 14, 14, paint(BRASS_DK, 0.75 * a, stroke=5))
+        for (bx, by) in ((F_.left() + 24, F_.top() + 24), (F_.right() - 24, F_.top() + 24), (F_.left() + 24, F_.bottom() - 24),
+                         (F_.right() - 24, F_.bottom() - 24)):
+            draw_bolt(c, bx, by, 12, a, True, (180, 156, 96))
+        c.drawRect(R, paint(PAPER, a))
+        # a faint ruled card: a vermilion margin line, pale rules under the lines
+        x0 = R.left() + self.pad
+        c.drawLine(x0 - 40, R.top() + 20, x0 - 40, R.bottom() - 20, paint(VERM_HI, 0.45 * a, stroke=4))
+        for i in range(len(self.lines)):
+            yy = self.line_y(i) + self.size * 0.32
+            c.drawLine(R.left() + 30, yy, R.right() - 30, yy, paint(GRID, 0.45 * a, stroke=2.5))
+        # the highlighter (under the type: multiply, so the type stays dark)
+        cw = text_width(res, "M", self.size, "mono", 0.0)
+        for (t_, spans) in self.hl:
+            for j, (li, c0, c1) in enumerate(spans):
+                u = ease_out_cubic(ramp(t, t_ + 0.32 * j, 0.45))
+                if u <= 0:
+                    continue
+                yb = self.line_y(li)
+                xa, xb = x0 + c0 * cw - 12, x0 + c1 * cw + 12
+                hp = paint(VERM, 0.34 * a); hp.setBlendMode(skia.BlendMode.kMultiply)
+                c.drawRoundRect(skia.Rect.MakeLTRB(xa, yb - self.size * 0.86, xa + (xb - xa) * u, yb + self.size * 0.28), 10, 10, hp)
+        for i, s_ in enumerate(self.lines):
+            draw_text(c, res, s_, x0, self.line_y(i), self.size, "mono", PAPER_INK, a, 0.0, "left")
+        # the glass
+        g = skia.GradientShader.MakeLinear([skia.Point(R.left(), R.top()), skia.Point(R.right(), R.bottom())],
+                                           [color((255, 255, 255), 0.0), color((255, 255, 255), 0.14 * a),
+                                            color((255, 255, 255), 0.0), color((255, 255, 255), 0.0)], [0.0, 0.28, 0.4, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRect(R, gp)
+        # the engraved label plate on the frame's top edge
+        if self.label:
+            lw = text_width(res, self.label, self.label_size, "cond", 0.06) + 120
+            L_ = skia.Rect.MakeXYWH(self.x - lw / 2, self.y - self.label_size * 0.75, lw, self.label_size * 1.5)
+            c.drawRoundRect(L_.makeOffset(10, 16), 14, 14, paint((0, 0, 0), 0.3 * a, blur=10))
+            c.drawRoundRect(L_, 14, 14, _brass_grad(L_.left(), L_.top(), L_.left(), L_.bottom(), (214, 180, 104), a))
+            c.drawRoundRect(L_, 14, 14, paint(BRASS_DK, 0.7 * a, stroke=4))
+            draw_text(c, res, self.label, self.x, self.y + self.label_size * 0.36, self.label_size, "cond", (40, 28, 10), a, 0.06,
+                      "center")
+
+
+class TwoWayValve(Item):
+    """A brass THREE-WAY valve seen face-on: a round cast body with three flanged ports (left, right, down) and a big
+    lever on top that points at the outlet the flow is sent to: lever(t) -> degrees (180 = left, 0 = right, 90 = down;
+    None or a number). The lever is VERMILION (the plan's choice). clicks = times it snaps over (sound).
+    (x, y) = the body's centre; s = its diameter.  TwoWayValve(x, y, s, t_in, lever, clicks=())"""
+    z = 26
+
+    def __init__(self, x, y, s, t_in, lever, clicks=(), t_out=None, z=None, sfx=True, ports=("left", "right", "down")):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.lever, self.clicks, self.ports = x, y, s, lever, list(clicks), ports
+
+    def bounds(self, res):
+        s = self.s
+        return skia.Rect.MakeXYWH(self.x - s * 1.6, self.y - s * 1.6, s * 3.2, s * 3.2)
+
+    def cues(self):
+        return [("click", t_, 0.5, {}) for t_ in self.clicks] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, s = self.x, self.y, self.s
+        r = s / 2
+        dirs = {"left": (-1, 0), "right": (1, 0), "down": (0, 1), "up": (0, -1)}
+        # the ports (stubs with flanges), under the body
+        for pname in self.ports:
+            dx, dy = dirs[pname]
+            d = s * 0.42
+            ex, ey = x + dx * s * 0.95, y + dy * s * 0.95
+            if dx:
+                c.drawRect(skia.Rect.MakeLTRB(min(x, ex), y - d / 2, max(x, ex), y + d / 2), _brass_grad(0, y - d / 2, 0, y + d / 2, BRASS, a))
+                Rf = skia.Rect.MakeXYWH(ex - s * 0.07, y - d * 0.78, s * 0.14, d * 1.56)
+            else:
+                c.drawRect(skia.Rect.MakeLTRB(x - d / 2, min(y, ey), x + d / 2, max(y, ey)), _brass_grad(x - d / 2, 0, x + d / 2, 0, BRASS, a))
+                Rf = skia.Rect.MakeXYWH(x - d * 0.78, ey - s * 0.07, d * 1.56, s * 0.14)
+            c.drawRoundRect(Rf, s * 0.03, s * 0.03, _brass_grad(Rf.left(), Rf.top(), Rf.right(), Rf.bottom(), BRASS_DK, a))
+        # the body
+        c.drawCircle(x + r * 0.08, y + r * 0.12, r * 1.02, paint((0, 0, 0), 0.38 * a, blur=r * 0.1))
+        c.drawCircle(x, y, r, _brass_grad(x - r, y - r, x + r, y + r, BRASS, a))
+        c.drawCircle(x, y, r, paint(BRASS_DK, 0.8 * a, stroke=max(2.0, s * 0.02)))
+        c.drawCircle(x, y, r * 0.78, paint(_shade(BRASS, 0.82), a))
+        c.drawCircle(x, y, r * 0.78, paint(BRASS_DK, 0.5 * a, stroke=max(2.0, s * 0.012)))
+        for k in range(6):
+            ang = math.radians(30 + 60 * k)
+            draw_bolt(c, x + math.cos(ang) * r * 0.89, y + math.sin(ang) * r * 0.89, s * 0.03, a, False, (170, 140, 80))
+        # the lever (vermilion), pointing at the open outlet
+        lv = _val(self.lever, t)
+        if lv is not None:
+            ang = math.radians(lv)
+            Lh = s * 0.95
+            ex, ey = x + math.cos(ang) * Lh, y + math.sin(ang) * Lh
+            c.drawLine(x + s * 0.03, y + s * 0.05, ex + s * 0.03, ey + s * 0.05, paint((0, 0, 0), 0.3 * a, stroke=s * 0.13, blur=s * 0.03))
+            q = paint(VERM, a, stroke=s * 0.13); q.setStrokeCap(skia.Paint.kRound_Cap)
+            c.drawLine(x - math.cos(ang) * s * 0.25, y - math.sin(ang) * s * 0.25, ex, ey, q)
+            c.drawLine(x, y - s * 0.03, ex, ey - s * 0.03, paint(VERM_HI, 0.55 * a, stroke=s * 0.03))
+            c.drawCircle(ex, ey, s * 0.11, paint(VERM_DK, a))
+            c.drawCircle(ex, ey, s * 0.06, paint(VERM_HI, 0.7 * a))
+        c.drawCircle(x, y, s * 0.13, paint(_shade(VERM, 0.7), a))
+        c.drawCircle(x, y, s * 0.06, paint(BRASS_HI, 0.85 * a))
+
+
+class FinishFlag(Item):
+    """A FINISH flag on a brass pole standing on a pipe: the chequered flag (vermilion and cream) runs up the pole and
+    unfurls at t_up, then flutters gently. (x, y) = the pole's foot; h = the pole's height.
+    FinishFlag(x, y, h, t_in, t_up)"""
+    z = 30
+
+    def __init__(self, x, y, h, t_in, t_up, t_out=None, z=None, sfx=True, fw=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.h, self.t_up = x, y, h, t_up
+        self.fw = fw or h * 0.62
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - self.h - 200, self.fw + 500, self.h + 400)
+
+    def cues(self):
+        return [("pop", self.t_up, 0.5, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, h = self.x, self.y, self.h
+        pw = max(10.0, h * 0.035)
+        c.drawRect(skia.Rect.MakeLTRB(x - pw / 2 + 10, y - h + 14, x + pw / 2 + 10, y + 14), paint((0, 0, 0), 0.25 * a, blur=10))
+        c.drawRect(skia.Rect.MakeLTRB(x - pw / 2, y - h, x + pw / 2, y), _brass_grad(x - pw / 2, 0, x + pw / 2, 0, BRASS, a))
+        c.drawCircle(x, y - h - pw * 0.6, pw * 1.1, _brass_grad(x - pw, y - h - pw * 2, x + pw, y - h, BRASS, a))
+        Rb = skia.Rect.MakeXYWH(x - pw * 2.2, y - pw * 0.8, pw * 4.4, pw * 1.2)
+        c.drawRoundRect(Rb, pw * 0.3, pw * 0.3, _brass_grad(Rb.left(), Rb.top(), Rb.left(), Rb.bottom(), BRASS_DK, a))
+        u = ease_out_cubic(ramp(t, self.t_up, 0.45))
+        if u <= 0:
+            return
+        fw, fh = self.fw * (0.25 + 0.75 * u), self.fw * 0.66
+        top = y - h + pw * 0.6 + (1 - u) * h * 0.45
+        nx, ny = 6, 4
+        for i in range(nx):
+            for j in range(ny):
+                def P(ii, jj):
+                    xx = x + pw / 2 + fw * ii / nx
+                    yy = top + fh * jj / ny + math.sin(t * 5.0 - ii * 0.9) * fh * 0.05 * (ii / nx)
+                    return xx, yy
+                p = skia.Path()
+                p.moveTo(*P(i, j)); p.lineTo(*P(i + 1, j)); p.lineTo(*P(i + 1, j + 1)); p.lineTo(*P(i, j + 1)); p.close()
+                c.drawPath(p, paint(VERM if (i + j) % 2 == 0 else (250, 244, 232), a))
+        # a thin outline round the flag
+        p = skia.Path()
+        pts = [(x + pw / 2 + fw * ii / nx, top + math.sin(t * 5.0 - ii * 0.9) * fh * 0.05 * (ii / nx)) for ii in range(nx + 1)]
+        pts += [(x + pw / 2 + fw * ii / nx, top + fh + math.sin(t * 5.0 - ii * 0.9) * fh * 0.05 * (ii / nx)) for ii in range(nx, -1, -1)]
+        p.moveTo(*pts[0])
+        for q in pts[1:]:
+            p.lineTo(*q)
+        p.close()
+        c.drawPath(p, paint(VERM_DK, 0.7 * a, stroke=4))
+
+
+class CardBlank(Item):
+    """A GENERIC payment card (no name, no logo, no number): navy (or cream) enamel, a brass chip, four groups of grey
+    dots where a number would be, a small label (e.g. OLD CARD) in the corner. (x, y) = centre; w = width (h = 0.63 w).
+    CardBlank(x, y, w, t_in, label='', rgb=NAVY, rot=0.0)"""
+    z = 26
+
+    def __init__(self, x, y, w, t_in, label="", rgb=None, rot=0.0, t_out=None, z=None, sfx=False, label_size=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.label, self.rgb, self.rot = x, y, w, label, rgb or NAVY, rot
+        self.label_size = label_size or w * 0.11
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.w, self.w * 2, self.w * 2)
+
+    def texts_for_check(self, res):
+        if not self.label:
+            return []
+        h = self.w * 0.63
+        w = text_width(res, self.label, self.label_size, "cond", 0.06)
+        return [(self.label, self.label_size, "cond", (self.x - self.w / 2 + self.w * 0.08 + w / 2, self.y + h / 2 - h * 0.12))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w, h = self.w, self.w * 0.63
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+        rad = w * 0.06
+        c.drawRoundRect(R.makeOffset(w * 0.025, w * 0.04), rad, rad, paint((0, 0, 0), 0.35 * a, blur=w * 0.03))
+        g = skia.GradientShader.MakeLinear([skia.Point(R.left(), R.top()), skia.Point(R.right(), R.bottom())],
+                                           [color(_mix(self.rgb, (255, 255, 255), 0.18), a), color(self.rgb, a),
+                                            color(_shade(self.rgb, 0.72), a)], [0.0, 0.5, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRoundRect(R, rad, rad, gp)
+        dark = sum(self.rgb) < 360
+        ink = (236, 232, 220) if dark else INK
+        Ch = skia.Rect.MakeXYWH(-w / 2 + w * 0.09, -h / 2 + h * 0.30, w * 0.15, h * 0.22)
+        c.drawRoundRect(Ch, w * 0.02, w * 0.02, _brass_grad(Ch.left(), Ch.top(), Ch.right(), Ch.bottom(), (220, 186, 104), a))
+        for k in (1, 2):
+            c.drawLine(Ch.left(), Ch.top() + Ch.height() * k / 3, Ch.right(), Ch.top() + Ch.height() * k / 3,
+                       paint(BRASS_DK, 0.6 * a, stroke=max(1.5, w * 0.004)))
+        c.drawLine(Ch.centerX(), Ch.top(), Ch.centerX(), Ch.bottom(), paint(BRASS_DK, 0.6 * a, stroke=max(1.5, w * 0.004)))
+        for gi in range(4):
+            for di in range(4):
+                c.drawCircle(-w / 2 + w * 0.10 + gi * w * 0.205 + di * w * 0.038, h * 0.10, w * 0.012, paint(ink, 0.55 * a))
+        if self.label:
+            draw_text(c, res, self.label, -w / 2 + w * 0.08, h / 2 - h * 0.12, self.label_size, "cond", ink, 0.95 * a, 0.06, "left")
+        c.drawLine(-w / 2 + w * 0.06, -h / 2 + h * 0.08, w / 2 - w * 0.2, -h / 2 + h * 0.08,
+                   paint((255, 255, 255), 0.18 * a, stroke=max(2.0, w * 0.01)))
+        c.restore()
+
+
+class OfferLetter(Item):
+    """An EXAMPLE offer letter in a brass clip (a RECREATION: no lender, no name, no logo): white paper held at its top by
+    a brass bulldog clip, grey bars where a letterhead and greeting would be, grey rows of body copy, then the offer's
+    TERMS typed big (terms = [(text, lit_t)]: pale until lit, then ink with a vermilion highlighter), then more grey rows.
+    (x, y) = the paper's top centre. OfferLetter(x, y, w, h, t_in, terms, size=104, rot=-1.0)"""
+    z = 24
+
+    def __init__(self, x, y, w, h, t_in, terms, size=104, rot=-1.0, t_out=None, z=None, sfx=True, title=None, title_size=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.terms, self.size, self.rot = x, y, w, h, list(terms), size, rot
+        self.title = title
+        self.title_size = title_size or size * 0.9
+
+    def term_y(self, i):
+        return self.y + 470 + (self.title_size * 1.4 if self.title else 0) + i * self.size * 1.5
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 300, self.y - 400, self.w + 600, self.h + 700)
+
+    def cues(self):
+        return [("marker", lt, 0.5, {}) for (_, lt) in self.terms] if self.sfx else []
+
+    def texts_for_check(self, res):
+        x0 = self.x - self.w / 2 + 130
+        out = []
+        for i, (s_, _) in enumerate(self.terms):
+            w = text_width(res, s_, self.size, "cond", 0.05)
+            out.append((s_, self.size, "cond", (x0 + 60 + w / 2, self.term_y(i))))
+        if self.title:
+            w = text_width(res, self.title, self.title_size, "cond", 0.05)
+            out.append((self.title, self.title_size, "cond", (x0 + w / 2, self.y + 470)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y, self.w, self.h)
+        c.drawRect(R.makeOffset(24, 38), paint((0, 0, 0), 0.34 * a, blur=26))
+        c.drawRect(R, paint(PAPER, a))
+        L_, Rr = R.left() + 130, R.right() - 130
+        gp = paint((212, 210, 204), a)
+        # letterhead and greeting: grey bars only (an example: no lender named)
+        c.drawRoundRect(skia.Rect.MakeXYWH(L_, self.y + 150, (Rr - L_) * 0.34, 46), 10, 10, paint((178, 176, 170), a))
+        c.drawRoundRect(skia.Rect.MakeXYWH(Rr - (Rr - L_) * 0.24, self.y + 160, (Rr - L_) * 0.24, 26), 8, 8, gp)
+        c.drawLine(L_, self.y + 240, Rr, self.y + 240, paint((150, 148, 142), 0.8 * a, stroke=4))
+        for j in range(2):
+            c.drawRoundRect(skia.Rect.MakeXYWH(L_, self.y + 300 + j * 56, (Rr - L_) * (0.95 if j == 0 else 0.6), 22), 6, 6, gp)
+        if self.title:
+            draw_text(c, res, self.title, L_, self.y + 470, self.title_size, "cond", PAPER_INK, a, 0.05, "left")
+        for i, (s_, lt) in enumerate(self.terms):
+            yb = self.term_y(i)
+            v = ramp(t, lt, 0.3)
+            c.drawCircle(L_ + 18, yb - self.size * 0.33, self.size * 0.11, paint(_mix((200, 198, 190), VERM, v), a))
+            if v > 0:
+                wl = text_width(res, s_, self.size, "cond", 0.05)
+                u = ease_out_cubic(ramp(t, lt, 0.4))
+                hp = paint(VERM, 0.30 * a); hp.setBlendMode(skia.BlendMode.kMultiply)
+                c.drawRoundRect(skia.Rect.MakeLTRB(L_ + 44, yb - self.size * 0.82, L_ + 44 + (wl + 32) * u, yb + self.size * 0.2), 10, 10, hp)
+            draw_text(c, res, s_, L_ + 60, yb, self.size, "cond", _mix((178, 174, 166), PAPER_INK, v), a, 0.05, "left")
+        yb = self.term_y(len(self.terms) - 1) + 110
+        k = 0
+        while yb + 30 < R.bottom() - 70:
+            c.drawRoundRect(skia.Rect.MakeXYWH(L_, yb, (Rr - L_) * (0.95 if k % 3 != 2 else 0.5), 22), 6, 6, gp)
+            yb += 56; k += 1
+        # the brass bulldog clip at the top
+        Cw = self.w * 0.30
+        Cl = skia.Rect.MakeXYWH(self.x - Cw / 2, self.y - 70, Cw, 150)
+        c.drawRoundRect(Cl.makeOffset(12, 18), 22, 22, paint((0, 0, 0), 0.35 * a, blur=12))
+        c.drawRoundRect(Cl, 22, 22, _brass_grad(Cl.left(), Cl.top(), Cl.left(), Cl.bottom(), BRASS, a))
+        c.drawRoundRect(Cl, 22, 22, paint(BRASS_DK, 0.75 * a, stroke=5))
+        c.drawLine(Cl.left() + 30, Cl.top() + 52, Cl.right() - 30, Cl.top() + 52, paint(BRASS_HI, 0.6 * a, stroke=6))
+        for xx in (self.x - Cw * 0.22, self.x + Cw * 0.22):
+            p = skia.Path(); p.moveTo(xx, Cl.top() + 10); p.quadTo(xx, Cl.top() - 90, xx + (60 if xx > self.x else -60), Cl.top() - 110)
+            c.drawPath(p, paint((120, 120, 124), a, stroke=12))
+        c.restore()
+
+
+class PromoTimer(Item):
+    """A brass interval TIMER on the tap (how long the 0% lasts): a cream dial 0 .. months (a tick a month, a number every
+    5), a VERMILION sector that fills as the months pass and a black hand, both driven by clock(t) (a clock: it shows the
+    month at every moment); `label` under the hub. When the hand reaches the end, a vermilion ring flashes once.
+    (x, y) = centre; r = radius.  PromoTimer(x, y, r, t_in, clock, months=15, label='0% · MONTHS')"""
+    z = 28
+
+    def __init__(self, x, y, r, t_in, clock, months=15, label="0% · MONTHS", t_out=None, z=None, sfx=True, num_size=None,
+                 end_t=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.clock, self.months, self.label = x, y, r, clock, months, label
+        self.num_size = num_size or r * 0.24
+        self.end_t = end_t                               # the moment the hand reaches the end (the ring flashes)
+
+    def ang(self, m):
+        return math.radians(-90 + 360 * clamp(m / self.months) * 0.999)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.2, self.r * 3.2)
+
+    def cues(self):
+        return [("click", self.end_t, 0.6, {})] if (self.sfx and self.end_t is not None) else []
+
+    def texts_for_check(self, res):
+        out = []
+        for m in range(0, self.months + 1, 5):
+            if m == 0:
+                continue
+            a_ = self.ang(m)
+            out.append((str(m), self.num_size, "cond", (self.x + math.cos(a_) * self.r * 0.54,
+                                                         self.y + math.sin(a_) * self.r * 0.54 + self.num_size * 0.35)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        _dial_face(c, x, y, r, a)
+        m = max(0.0, float(self.clock(t)))
+        u = clamp(m / self.months)
+        if u > 0:
+            p = skia.Path(); p.moveTo(x, y)
+            p.arcTo(skia.Rect.MakeXYWH(x - r * 0.88, y - r * 0.88, r * 1.76, r * 1.76), -90, 360 * u * 0.999, False); p.close()
+            c.drawPath(p, paint(VERM, 0.30 * a))
+        for k in range(self.months + 1):
+            ang = self.ang(k) if k < self.months else math.radians(-90)
+            major = k % 5 == 0
+            r0 = r * (0.74 if major else 0.82)
+            c.drawLine(x + math.cos(ang) * r0, y + math.sin(ang) * r0, x + math.cos(ang) * r * 0.9, y + math.sin(ang) * r * 0.9,
+                       paint(INK, 0.85 * a, stroke=max(1.5, r * (0.03 if major else 0.014))))
+        for mm in range(5, self.months + 1, 5):
+            a_ = self.ang(mm)
+            draw_text(c, res, str(mm), x + math.cos(a_) * r * 0.54, y + math.sin(a_) * r * 0.54 + self.num_size * 0.35,
+                      self.num_size, "cond", INK, 0.9 * a, 0.02, "center")
+        if self.label:
+            draw_text(c, res, self.label, x, y + r * 0.42, r * 0.17, "cond", MUTE, 0.9 * a, 0.06, "center")
+        _needle(c, x, y, self.ang(m), r * 0.95, a, (24, 26, 30))
+        c.drawCircle(x, y, r * 0.09, _brass_grad(x - r * 0.08, y - r * 0.08, x + r * 0.08, y + r * 0.08, BRASS, a))
+        _dial_glass(c, x, y, r, a)
+        if self.end_t is not None:
+            v = ramp(t, self.end_t, 0.8)
+            if 0 < v < 1:
+                c.drawCircle(x, y, r * (1.15 + 0.35 * v), paint(VERM, 0.8 * (1 - v) * a, stroke=r * 0.06))
+
+
+class HomeGauge(Item):
+    """A pressure gauge read as RISK: a cream dial with no numbers, a VERMILION zone at the top of the scale with a small
+    house drawn in it, and a black needle that swings to needle(t) (0..1; a picture, not a figure). `label` under the hub.
+    (x, y) = centre; r = radius.  HomeGauge(x, y, r, t_in, needle, label='')"""
+    z = 26
+
+    def __init__(self, x, y, r, t_in, needle, label="", zone=(0.72, 1.0), t_out=None, z=None, sfx=True, swing_t=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.needle, self.label, self.zone, self.swing_t = x, y, r, needle, label, zone, swing_t
+
+    def ang(self, v):
+        return math.radians(135 + 270 * clamp(v))
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.5, self.y - self.r * 1.5, self.r * 3, self.r * 3)
+
+    def cues(self):
+        return [("tick", self.swing_t, 0.5, {})] if (self.sfx and self.swing_t is not None) else []
+
+    def texts_for_check(self, res):
+        return [(self.label, self.r * 0.16, "cond", (self.x, self.y + self.r * 0.5))] if self.label else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        _dial_face(c, x, y, r, a)
+        z0, z1 = self.zone
+        c.drawArc(skia.Rect.MakeXYWH(x - r * 0.82, y - r * 0.82, r * 1.64, r * 1.64), 135 + 270 * z0, 270 * (z1 - z0), False,
+                  paint(VERM, 0.9 * a, stroke=r * 0.14))
+        for k in range(31):
+            ang = self.ang(k / 30)
+            major = k % 5 == 0
+            r0 = r * (0.70 if major else 0.76)
+            c.drawLine(x + math.cos(ang) * r0, y + math.sin(ang) * r0, x + math.cos(ang) * r * 0.9, y + math.sin(ang) * r * 0.9,
+                       paint(INK, 0.8 * a, stroke=max(1.5, r * (0.022 if major else 0.01))))
+        hz = self.ang((z0 + z1) / 2)
+        _house(c, x + math.cos(hz) * r * 0.52, y + math.sin(hz) * r * 0.52, r * 0.30, VERM_DEEP, a)
+        if self.label:
+            draw_text(c, res, self.label, x, y + r * 0.5, r * 0.16, "cond", MUTE, 0.9 * a, 0.06, "center")
+        _needle(c, x, y, self.ang(_val(self.needle, t)), r, a)
+        c.drawCircle(x, y, r * 0.075, _brass_grad(x - r * 0.07, y - r * 0.07, x + r * 0.07, y + r * 0.07, BRASS, a))
+        _dial_glass(c, x, y, r, a)
+
+
+class TurnArrow(Item):
+    """A curved VERMILION arrow round a point (a handle to be turned): an arc of radius r from a0 to a1 degrees (clockwise
+    when a1 > a0) drawn on from t_in over dur, an arrowhead at its end. TurnArrow(x, y, r, a0, a1, t_in, dur=0.4, width=16)"""
+    z = 45
+
+    def __init__(self, x, y, r, a0, a1, t_in, dur=0.4, width=16, rgb=VERM, head=60, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.a0, self.a1, self.dur, self.wd, self.rgb, self.head = x, y, r, a0, a1, dur, width, rgb, head
+
+    def bounds(self, res):
+        R = self.r + 200
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        sweep = (self.a1 - self.a0) * u
+        R = skia.Rect.MakeXYWH(self.x - self.r, self.y - self.r, 2 * self.r, 2 * self.r)
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawArc(R, self.a0, sweep, False, p)
+        ae = math.radians(self.a0 + sweep)
+        ex, ey = self.x + math.cos(ae) * self.r, self.y + math.sin(ae) * self.r
+        sgn = 1 if self.a1 > self.a0 else -1
+        th = ae + sgn * math.pi / 2                                   # the tangent along the sweep
+        h = self.head * clamp(u * 3)
+        q = skia.Path()
+        q.moveTo(ex + math.cos(th) * h * 0.6, ey + math.sin(th) * h * 0.6)
+        q.lineTo(ex + math.cos(th + 2.4) * h, ey + math.sin(th + 2.4) * h)
+        q.lineTo(ex + math.cos(th - 2.4) * h, ey + math.sin(th - 2.4) * h)
+        q.close()
+        c.drawPath(q, paint(self.rgb, a))
+
+
+class Warn(Item):
+    """A small VERMILION warning triangle with a white '!' (a trap), popping in at t_in. (x, y) = centre; s = side.
+    Warn(x, y, s, t_in)"""
+    z = 50
+
+    def __init__(self, x, y, s, t_in, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s = x, y, s
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s, self.y - self.s, self.s * 2, self.s * 2)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        k = 1.0 + 0.25 * math.sin(math.pi * clamp((t - self.t_in) / 0.3)) if 0 < t - self.t_in < 0.3 else 1.0
+        s = self.s * k
+        x, y = self.x, self.y
+        p = skia.Path()
+        p.moveTo(x, y - s * 0.55); p.lineTo(x + s * 0.55, y + s * 0.42); p.lineTo(x - s * 0.55, y + s * 0.42); p.close()
+        c.save(); c.translate(s * 0.04, s * 0.06); c.drawPath(p, paint((0, 0, 0), 0.3 * a, blur=s * 0.05)); c.restore()
+        q = paint(VERM, a); q.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(p, q)
+        q2 = paint(VERM, a, stroke=s * 0.1); q2.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(p, q2)
+        c.drawRoundRect(skia.Rect.MakeXYWH(x - s * 0.05, y - s * 0.26, s * 0.10, s * 0.42), s * 0.04, s * 0.04, paint((255, 255, 255), a))
+        c.drawCircle(x, y + s * 0.28, s * 0.06, paint((255, 255, 255), a))
+
+
+class Chain(Item):
+    """A brass chain hung between two points (a LINK between two things): oval links, alternately face-on and edge-on,
+    drawn on from a to b over dur at t_in. Chain(a, b, t_in, dur=0.5, link=70)"""
+    z = 24
+
+    def __init__(self, a, b, t_in, dur=0.5, link=70.0, t_out=None, z=None, sfx=True, sag=0.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.dur, self.link, self.sag = a, b, dur, link, sag
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 200, min(y0, y1) - 200 - abs(self.sag), max(x0, x1) + 200, max(y0, y1) + 200 + abs(self.sag))
+
+    def cues(self):
+        return [("slide", self.t_in, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        L_ = math.hypot(x1 - x0, y1 - y0)
+        n = max(2, int(L_ / (self.link * 0.78)))
+        th = math.degrees(math.atan2(y1 - y0, x1 - x0))
+        for k in range(n):
+            f = (k + 0.5) / n
+            if f > u:
+                break
+            xx = x0 + (x1 - x0) * f
+            yy = y0 + (y1 - y0) * f + self.sag * 4 * f * (1 - f)
+            c.save(); c.translate(xx, yy); c.rotate(th)
+            if k % 2 == 0:
+                R = skia.Rect.MakeXYWH(-self.link * 0.55, -self.link * 0.30, self.link * 1.1, self.link * 0.60)
+                c.drawOval(R.makeOffset(6, 10), paint((0, 0, 0), 0.25 * a, stroke=self.link * 0.16, blur=6))
+                c.drawOval(R, paint(BRASS_DK, a, stroke=self.link * 0.17))
+                c.drawOval(R, paint(BRASS, a, stroke=self.link * 0.10))
+                c.drawArc(R, 200, 70, False, paint(BRASS_HI, 0.7 * a, stroke=self.link * 0.04))
+            else:
+                R = skia.Rect.MakeXYWH(-self.link * 0.55, -self.link * 0.09, self.link * 1.1, self.link * 0.18)
+                c.drawRoundRect(R, self.link * 0.09, self.link * 0.09, paint(BRASS_DK, a))
+                c.drawRoundRect(R.makeInset(4, 4), self.link * 0.06, self.link * 0.06, paint(BRASS, a))
+            c.restore()
+
+
+class People(Item):
+    """A grid of small person figures (a head and shoulders), laid out pale from t_in and inked one by one in a sweep
+    from t_sweep (dt apart, row by row). (x0, y0) = the first figure's centre; pitch = the grid step; s = a figure's
+    height. People(x0, y0, cols, rows, pitch, t_in, t_sweep, dt=0.012, s=None)"""
+    z = 24
+
+    def __init__(self, x0, y0, cols, rows, pitch, t_in, t_sweep, dt=0.012, s=None, t_out=None, z=None, sfx=True, rgb=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.cols, self.rows, self.pitch, self.t_sweep, self.dt = x0, y0, cols, rows, pitch, t_sweep, dt
+        self.s = s or pitch * 0.8
+        self.rgb = rgb or INK
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.pitch, self.y0 - self.pitch, self.x0 + self.pitch * (self.cols + 1),
+                                  self.y0 + self.pitch * (self.rows + 1))
+
+    def cues(self):
+        return [("ticks", self.t_sweep, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        for j in range(self.rows):
+            for i in range(self.cols):
+                k = j * self.cols + i
+                v = ramp(t, self.t_sweep + k * self.dt, 0.15)
+                x, y = self.x0 + i * self.pitch, self.y0 + j * self.pitch
+                rgb = _mix((214, 208, 192), self.rgb, v)
+                c.drawCircle(x, y - s * 0.26, s * 0.17, paint(rgb, a))
+                p = skia.Path()
+                p.moveTo(x - s * 0.30, y + s * 0.42)
+                p.cubicTo(x - s * 0.30, y - s * 0.02, x + s * 0.30, y - s * 0.02, x + s * 0.30, y + s * 0.42)
+                p.close()
+                c.drawPath(p, paint(rgb, a))
+
+
+class HandWheel(Item):
+    """A gate valve on a brass pipe: a bonnet and a stem from the pipe at (x, y) out to a hand wheel (r) `stem` px away
+    in direction `up` (True: above the pipe), the wheel turned by rot(t) degrees; lit_t paints its rim VERMILION (this is
+    the valve the story turns to). HandWheel(x, y, r, t_in, stem=200, up=True, rot=None, lit_t=None)"""
+    z = 25
+
+    def __init__(self, x, y, r, t_in, stem=200.0, up=True, rot=None, lit_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.stem, self.up, self.rot, self.lit_t = x, y, r, stem, up, rot, lit_t
+
+    def bounds(self, res):
+        R = self.r + self.stem + 200
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("click", self.lit_t, 0.4, {})] if (self.sfx and self.lit_t is not None) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        sg = -1 if self.up else 1
+        wy = y + sg * self.stem
+        # the bonnet on the pipe and the stem
+        Rb = skia.Rect.MakeLTRB(x - r * 0.42, min(y, y + sg * self.stem * 0.45), x + r * 0.42, max(y, y + sg * self.stem * 0.45))
+        c.drawRoundRect(Rb.makeOffset(r * 0.06, r * 0.1), r * 0.08, r * 0.08, paint((0, 0, 0), 0.3 * a, blur=r * 0.06))
+        c.drawRoundRect(Rb, r * 0.08, r * 0.08, _brass_grad(Rb.left(), 0, Rb.right(), 0, BRASS, a))
+        c.drawLine(x, y + sg * self.stem * 0.45, x, wy, paint(IRON_HI, a, stroke=r * 0.14))
+        v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        draw_wheel(c, x, wy, r, a, _mix(IRON, VERM, v), (self.rot(t) if self.rot else 0.0) + 10)
+
+
+class PipeRun(Item):
+    """Plain brass pipe along a polyline of horizontal / vertical segments (d = its diameter), with collars at the
+    corners: plumbing that carries nothing in particular. PipeRun(pts, t_in, d=70)"""
+    z = 17
+
+    def __init__(self, pts, t_in, d=70.0, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.pts, self.d = list(pts), d
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        d = self.d
+        for (x0, y0), (x1, y1) in zip(self.pts, self.pts[1:]):
+            if abs(y1 - y0) < 1:
+                draw_pipe_h(c, min(x0, x1) - d / 2, max(x0, x1) + d / 2, y0, d, a)
+            else:
+                draw_pipe_v(c, x0, min(y0, y1) - d / 2, max(y0, y1) + d / 2, d, a)
+        for (x, y) in self.pts[1:-1]:
+            Rc = skia.Rect.MakeXYWH(x - d * 0.75, y - d * 0.75, d * 1.5, d * 1.5)
+            c.drawRoundRect(Rc, d * 0.3, d * 0.3, _brass_grad(Rc.left(), Rc.top(), Rc.right(), Rc.bottom(), BRASS, a))

@@ -588,3 +588,74 @@ A_M20_LEFT = A["hist"][FIRST_A - 1][0]                     # 3D: Card A still ow
 A_M20_LEFT_S = USD(A_M20_LEFT)
 assert A_M20_LEFT_S == "$145" and A_M20_LEFT > 0
 FIRST_EMPTY_S = ["FIRST EMPTY: " + FIRST_S_S, "FIRST EMPTY: " + FIRST_A_S]      # 1B's plates, paid off in 3F
+
+# ==================================================================== film-only checks (stage 3, 25 Dec 2026): chapters IV-V
+# Arithmetic on the model's own runs and figures above (no new source); every rounding asserted. Names never shadow a
+# model name. Quotes and labels are the old spec's own words and dates (its docstring, [GM] [KT] [EXP] [CFPB] [APR] [FTC]).
+# IV, 4A: Gal & McShane (2012): the paper's own words (GM_QUOTE, stage 1), as the Kellogg summary quotes them
+SRC_GM_K = "KELLOGG SCHOOL OF MANAGEMENT SUMMARY · AUG 7, 2012"
+GM_HL = ("closing debt accounts", "predicted successful debt elimination")     # highlighted on "Closing" / "predicted"
+assert all(h_ in GM_QUOTE for h_ in GM_HL) and GM_QUOTE.startswith(GM_HL[0]) and GM_QUOTE.endswith(GM_HL[1])
+# IV, 4B: Kettle, Trudel, Blanchard & Häubl (2016), described by Remi Trudel in HBR (Dec 27, 2016)
+SRC_KT_H = "HARVARD BUSINESS REVIEW SUMMARY · DEC 27, 2016"
+# IV, 4C: the caveat: correlational field data + lab experiments ([GM] [KT] as the old spec states them)
+STUDY_KIND = "FIELD DATA + LAB STUDIES"
+# IV, 4C-4D: the math does not change: the avalanche's saving in the example (SAVE_S, stage 1: ≈ $587)
+SAVE_MORE_S = SAVE_S + " MORE"                             # "≈ $587 MORE" (the snowball's extra cost, the example)
+SAVE_LESS_S = SAVE_S + " LESS"                             # "≈ $587 LESS"
+assert (SAVE_MORE_S, SAVE_LESS_S) == ("≈ $587 MORE", "≈ $587 LESS")
+# V, 5A: a balance transfer and its typical fee ([EXP]: "typically 3% to 5% of the amount being transferred")
+# V, 5B: the example offer (ours: 0% for 15 months, 3% fee, 24% after) and the fee added to Card A's balance
+BT_TERMS = [f"0% INTRO RATE, {BT_MONTHS} MONTHS", f"{BT_FEE * 100:g}% TRANSFER FEE", f"{DEBTS[0][2] * 100:g}% AFTER"]
+assert BT_TERMS == ["0% INTRO RATE, 15 MONTHS", "3% TRANSFER FEE", "24% AFTER"]     # (not the voice's words: line 61)
+FEE_EQ = f"{BT_FEE * 100:g}% × {BAL0_S[0]} = {FEE_S}"     # "3% × $9,000 = $270"
+assert FEE_EQ == "3% × $9,000 = $270" and FEE == BAL0[0] * BT_FEE
+BT_BAL0 = BT["hist"][0][0]                                 # Card A after the transfer: $9,270 (the fee added)
+BT_BAL0_S = USD(BT_BAL0)
+assert BT_BAL0 == BAL0[0] + FEE == 9_270 and BT_BAL0_S == "$9,270"
+BT_PLUS_S = "+ " + FEE_S                                   # "+ $270"
+BT_PROMO_S = f"{BT_MONTHS} MONTHS AT 0%"                   # the tap's timer
+# V, 5C: the same plan (the avalanche order) with the offer: interest + the fee, months, Card A at month 15
+BT_INT = BT["interest"]                                    # ≈ $2,303 of interest; + the $270 fee = BT_COST ≈ $2,573
+assert abs(BT_INT + FEE - BT_COST) < 1e-9 and 2.5 < BT_COST / MARK < 2.6
+BT_SAVE = A["interest"] - BT_COST
+BT_SAVE_S = ABOUT(BT_SAVE, -2)                             # "≈ $1,900" (the old spec: "about one thousand nine hundred less")
+assert BT_SAVE_S == "≈ $1,900"
+BT_MONTHS_S = f"{BT['months']} MONTHS"                     # "28 MONTHS"
+SOONER_S = f"{A['months'] - BT['months']} MONTHS SOONER"   # "2 MONTHS SOONER"
+assert (BT_MONTHS_S, SOONER_S) == ("28 MONTHS", "2 MONTHS SOONER")
+BT_A_HIST = [BT["hist"][m][0] for m in range(BT_MONTHS + 1)]       # Card A, months 0-15 of the offer (same plan)
+assert BT_A_HIST[0] == BT_BAL0 and BT_A_HIST[-1] == BT_LEFT and all(BT_A_HIST[i + 1] < BT_A_HIST[i] for i in range(BT_MONTHS))
+BT_END_S = f"MONTH {BT_MONTHS}: THE 0% ENDS"               # "MONTH 15: THE 0% ENDS"
+# V, 5D: the trap: only the card minimum (1%, $35 floor) on the transferred card for the 15 months (the model's loop)
+LONE_HIST = [BT_BAL0]
+for _m in range(BT_MONTHS):
+    LONE_HIST.append(LONE_HIST[-1] - max(FLOOR, LONE_HIST[-1] * PCT))
+assert len(LONE_HIST) == BT_MONTHS + 1 and abs(LONE_HIST[-1] - lone) < 1e-9          # ≈ $7,973: ALMOST $8,000
+LONE_MIN1 = max(FLOOR, BT_BAL0 * PCT)                      # month 1's minimum at 0%: 1% of $9,270 = $92.70
+assert abs(LONE_MIN1 - 92.70) < 1e-9
+BACK_S = "BACK TO " + RATE_S[0]                            # "BACK TO 24%"
+MIN_ONLY_S = "MINIMUM ONLY: 1% OF THE BALANCE, AT LEAST " + FLOOR_S     # our assumption (the card minimum at 0%)
+CFPB_BUY_Q = "“MAY GET DINGED WITH REGULAR INTEREST CHARGES RIGHT AWAY”"  # [CFPB] new purchases, its own words
+CFPB_PAYOFF = "PAY OFF PROMOTIONAL BALANCES BEFORE THE PROMOTION ENDS"     # [CFPB], as the old spec states it
+# V, 5E: the consolidation example: the two cards ($10,500) into one 24-month loan at the Fed's 11.9%
+CONS_N = 24
+assert abs(CONS * i_m / (1 - (1 + i_m) ** -CONS_N) - CONS_PMT) < 1e-9 and CONS == BAL0[0] + BAL0[1]
+CONS_TERMS_S = CONS_S + " · " + f"{CONS_N} MONTHS" + " · " + PL_S        # "$10,500 · 24 MONTHS · 11.9%"
+assert CONS_TERMS_S == "$10,500 · 24 MONTHS · 11.9%"
+CONS_MARKS = CONS / MARK                                   # 10.5 marks: the loan tank (the two cards' ink)
+assert CONS_MARKS == MARKS0[0] + MARKS0[1] == 10.5
+RATE_CMP = [PL_AVG * 100, CARD_AVG * 100]                  # 11.9 vs 22.36 (% a year) on one scale
+assert DOUBLE_S == f"×{RATE_CMP[1] / RATE_CMP[0]:.2f}" and 1.85 < RATE_CMP[1] / RATE_CMP[0] < 2.0
+# V, 5F: compare the APR ([APR] Ask CFPB #733); the FTC's home-equity caution, in its own words
+APR_EQ = "APR = RATE + FEES"
+FTC_HOME_Q = "“YOU COULD LOSE YOUR HOME”"                  # [FTC] on a home equity loan, its own words
+CARDS_ZERO_S = "CARDS KEPT AT $0"
+# IV, 4A: about 6,000 people drawn as figures: ONE FIGURE = 100 PEOPLE (60 figures)
+GM_FIG = 100
+GM_FIGS = GM_N // GM_FIG
+assert GM_FIGS * GM_FIG == GM_N and GM_FIGS == 60
+GM_FIG_S = f"ONE FIGURE = {GM_FIG} PEOPLE"
+# IV, 4E: finished: every tank empty
+ZERO_S = USD(0)
+assert ZERO_S == "$0" and A["total"][-1] == 0 and SN["total"][-1] == 0
