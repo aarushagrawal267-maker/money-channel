@@ -1,0 +1,173 @@
+{
+ "title": "Did Ray Kroc Found McDonald's? The $2.7M Buyout",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A milkshake-mixer salesman bought McDonald's for $2.7 million. How?",
+     "spoken": "A milkshake mixer salesman bought McDonald's for two point seven million. How?",
+     "hero": "frame 0, THE SODA FOUNTAIN after closing: the felt letter board DID RAY KROC / FOUND / McDONALD'S?, a chrome milkshake mixer on the glass shelf (HIS JOB: SELLING MILKSHAKE MIXERS), $2.7M in gold leaf on the smoked mirror (THE BUYOUT, 1961); the light moves to the mixer on 'salesman' and to $2.7M on 'two point seven'",
+     "typed": "DID RAY KROC · FOUND · McDONALD'S? · $2.7M · THE BUYOUT, 1961 · HIS JOB: · SELLING MILKSHAKE MIXERS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_mixers",
+   "lines": [
+    {
+     "id": 2,
+     "text": "In 1954, Ray Kroc found a burger stand using eight of his Multimixers.",
+     "spoken": "In nineteen fifty-four, Ray Kroc found a burger stand using eight of his Multimixers.",
+     "hero": "down the back bar: 1954 in gold leaf lands on 'fifty-four' (ONE BURGER STAND / IN SAN BERNARDINO on 'burger'); the photo of Kroc demonstrating the Multimixer slides into the mirror frame on 'Ray Kroc'; eight chrome mixers on a glass shelf light one by one, 8 lands on 'eight' (MULTIMIXERS / BOUGHT FROM KROC)",
+     "typed": "1954 · ONE BURGER STAND · IN SAN BERNARDINO · RAY KROC · DEMONSTRATES · THE MULTIMIXER · PHOTO: MILST1 · CC BY 2.0 · 8 · MULTIMIXERS · BOUGHT FROM KROC",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_brothers",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The McDonald brothers built it: nine items, made fast.",
+     "spoken": "The McDonald brothers built it: nine items, made fast.",
+     "hero": "the menu letter board: RICHARD & MAURICE McDONALD (on 'McDonald'), SAN BERNARDINO, CALIFORNIA (on 'built'); nine grey menu slots fill, 9 lands on 'nine' (ITEMS ON THE MENU); 1948: THE “SPEEDEE SERVICE SYSTEM” on 'fast'",
+     "typed": "RICHARD & MAURICE McDONALD · SAN BERNARDINO, CALIFORNIA · 9 · ITEMS ON THE MENU · 1948: THE “SPEEDEE SERVICE SYSTEM”",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_agent",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Kroc, in his fifties, became their franchise agent.",
+     "spoken": "Kroc, in his fifties, became their franchise agent.",
+     "hero": "MIXER SALESMAN, struck through in pink on 'became'; FRANCHISE / AGENT in gold leaf (on 'franchise', 'agent'), FOR THE McDONALD BROTHERS, 1954; RAY KROC, BORN 1902 on 'fifties'; the photo of the replica of Kroc's 1955 Des Plaines store tucked into the mirror",
+     "typed": "RAY KROC, BORN 1902 · MIXER SALESMAN · FRANCHISE · AGENT · FOR THE McDONALD BROTHERS, 1954 · REPLICA OF KROC'S 1955 DES PLAINES STORE · PHOTO: CHIEF_HUDDLESTON · CC BY 2.0",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_buyout",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In 1961, he bought them out: $2.7 million.",
+     "spoken": "In nineteen sixty-one, he bought them out: two point seven million.",
+     "hero": "a pale green diner guest check slides up: THE BUYOUT; DATE 1961 lands on 'sixty-one'; PAID BY RAY KROC / TO RICHARD & MAURICE McDONALD / MONEY FOUND BY HARRY SONNEBORN; TOTAL $2.7M lands on 'two point seven'",
+     "typed": "THE BUYOUT · DATE · 1961 · PAID BY RAY KROC · TO RICHARD & MAURICE McDONALD · MONEY FOUND BY HARRY SONNEBORN · TOTAL · $2.7M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_split",
+   "lines": [
+    {
+     "id": 6,
+     "text": "A million each after tax, plus $700,000 for taxes.",
+     "spoken": "A million each after tax, plus seven hundred thousand for taxes.",
+     "hero": "three straight soda glasses fill with pink shake to scale (1 GLASS = $1M): RICHARD $1M and MAURICE $1M land on 'each', TAXES $0.7M on 'seven'; $1M + $1M + $0.7M = $2.7M on 'taxes'",
+     "typed": "AFTER TAX · 1 GLASS = $1M · $1M · $0.7M · RICHARD · MAURICE · TAXES · $1M + $1M + $0.7M = $2.7M · LISA NAPOLI ON MARKETPLACE, 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_twist",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The twist: the name went with the sale. Their original restaurant didn't.",
+     "spoken": "The twist: the name went with the sale. Their original restaurant didn't.",
+     "hero": "the name board over the bar: the plain white letters McDONALD'S fly off one by one on 'name'; THE NAME: SOLD in gold leaf on 'sale'; THE SAN BERNARDINO RESTAURANT: on 'original', NOT IN THE DEAL on 'didn't' (the empty board stays)",
+     "typed": "McDONALD'S · THE NAME: SOLD · THE SAN BERNARDINO RESTAURANT: · NOT IN THE DEAL",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_bigm",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Renamed The Big M, it closed after Kroc opened nearby.",
+     "spoken": "Renamed The Big M, it closed after Kroc opened nearby.",
+     "hero": "new letters press into the empty board: THE / BIG M (on 'Big M'); a CLOSED card drops and swings on 'closed'; AFTER KROC OPENED A McDONALD'S NEARBY on 'opened' (KROC'S MEMOIR “GRINDING IT OUT”, 1977)",
+     "typed": "THE · BIG M · CLOSED · AFTER KROC OPENED A McDONALD'S NEARBY · KROC'S MEMOIR “GRINDING IT OUT”, 1977",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_fair",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The brothers built it. Kroc scaled it. The brothers chose to sell.",
+     "spoken": "The brothers built it. Kroc scaled it. The brothers chose to sell.",
+     "hero": "the order-ticket rail: three tickets snap in, one per sentence: THE BROTHERS / BUILT IT, KROC / SCALED IT, THE BROTHERS / SOLD IT; AUTHOR LISA NAPOLI: THE BROTHERS WERE “HAPPY WITH” THE DEAL (MARKETPLACE, 2017) on 'sell'",
+     "typed": "THE BROTHERS · BUILT IT · KROC · SCALED IT · THE BROTHERS · SOLD IT · AUTHOR LISA NAPOLI: THE BROTHERS · WERE “HAPPY WITH” THE DEAL · MARKETPLACE, 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_today",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Today: over 45,000 McDonald's, about 95% locally owned.",
+     "spoken": "Today: over forty-five thousand McDonald's, about ninety-five percent locally owned.",
+     "hero": "45,000+ lands on 'forty-five' (McDONALD'S TODAY · IN 100+ COUNTRIES; photo: a McDonald's in Tokyo); a felt board of 100 dots (1 DOT = 1% OF RESTAURANTS), 95 turn gold and 95% lands on 'ninety-five' (RUN BY INDEPENDENT / LOCAL OWNERS; McDONALD'S RESULTS, FEB 11, 2026); then the camera pulls back over the whole back bar",
+     "typed": "45,000+ · McDONALD'S TODAY · IN 100+ COUNTRIES · TOKYO, JAPAN · PHOTO: GOAT TREE DESIGNS · CC BY 2.0 · 1 DOT = 1% OF RESTAURANTS · 95% · RUN BY INDEPENDENT · LOCAL OWNERS · McDONALD'S RESULTS, FEB 11, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: when you sell, know exactly what you keep.",
+     "spoken": "The lesson: when you sell, know exactly what you keep.",
+     "hero": "back on the frame-0 letter board: the question's letters pop out and new ones press in: SELLING? / WHAT, EXACTLY, / DO YOU KEEP? (over the mixer and $2.7M)",
+     "typed": "SELLING? · WHAT, EXACTLY, · DO YOU KEEP?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "All from eight milkshake mixers…",
+     "spoken": "All from eight milkshake mixers...",
+     "hero": "down to the eight mixers, which glow again on 'eight', then up to the frame-0 picture as the board's letters turn back into the question: the loop",
+     "typed": "8 · MULTIMIXERS · BOUGHT FROM KROC · DID RAY KROC · FOUND · McDONALD'S?",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 063_ray_kroc (owner order 15 Dec 2026: no new research). Every figure, date, quote and source comes from pipeline/specs/063_ray_kroc.py; its constants, source comments and asserts are copied unchanged into facts.py.",
+  "Wikipedia 'Richard and Maurice McDonald' (citing McDonald's corporate history): the brothers bought eight Prince Castle Multimixers from Kroc, a salesman; he visited their San Bernardino restaurant in 1954 and they hired him as their franchise agent that year. Their 1948 redesign cut the menu to nine items (the 'Speedee Service System'). -> lines 2, 3, 4, 12.",
+  "Ray Kroc born Oct 5, 1902 (Wikipedia 'Ray Kroc') -> 51 or 52 at the 1954 visit (spoken: 'in his fifties'; on screen BORN 1902). -> line 4.",
+  "Marketplace (David Brancaccio interviewing Lisa Napoli, author of 'Ray & Joan', Feb 9, 2017): the brothers asked for '$2.7 million', enough for 'a million dollars' each plus $700,000 set aside for taxes; Harry Sonneborn found the money; Napoli says the brothers were 'happy with' the buyout. Wikipedia 'Ray Kroc' (citing American Dream Story / Entrepreneur 2008): 'In 1961, he bought the company for $2.7 million'. Check: 2 x $1M + $0.7M = $2.7M. -> lines 1, 5, 6, 9.",
+  "Wikipedia 'Ray Kroc' (citing Kroc's memoir 'Grinding It Out', 1977, p. 123, and American Dream Story): the brothers' original restaurant was 'renamed the Big M because the brothers had neglected to retain rights to the name'; after Kroc opened a McDonald's nearby, 'the Big M eventually closed'. Wikipedia 'Richard and Maurice McDonald': the brothers said they were giving the original restaurant, 'property and all, to the founding employees' (so it was left out of the sale; the brothers did not keep running it). -> lines 7, 8.",
+  "Disputed (description only, attributed, never on screen as fact): a McDonald brothers' nephew's claim that Kroc promised an ongoing royalty on a handshake; Wikipedia says there is no evidence of this beyond that claim. Richard McDonald reportedly said he had no regrets (The New York Times obituary by Kenneth Gilpin, 1998).",
+  "McDonald's Q4 and full-year 2025 results release (Feb 11, 2026): 'over 45,000 locations in over 100 countries'; 'Approximately 95% of McDonald's restaurants worldwide are owned and operated by independent local business owners'. -> line 10.",
+  "Photos: kroc_multimixer_demo.jpg (milst1, CC BY 2.0; the Flickr source, taken 2022, gives no date for the scene, so no year is shown with it and the museum plaque under the print is cropped off); mcdonalds_des_plaines_museum.jpg (chief_huddleston, CC BY 2.0: the museum replica of Kroc's 1955 Des Plaines store, labelled as a replica); mcdonalds_tokyo.jpg (Goat Tree Designs, CC BY 2.0: a McDonald's in Tokyo, for 'over 100 countries').",
+  "Fair to both sides: the brothers built the restaurant and its system, Kroc scaled it, the brothers chose to sell (line 9). No villain framing. Avoids 'first restaurant': the San Bernardino restaurant is 'their original restaurant'; the Des Plaines store Kroc opened in 1955 is shown only as a labelled replica.",
+  "Drawn for the film: the soda fountain, its chrome mixers (generic, no maker's marks), letter boards, guest check, soda glasses (1 glass = $1M, to scale), the order wheel and the dot grid (1 dot = 1% of restaurants). No golden arches, wordmark or packaging is drawn; McDonald's appears only as plain text."
+ ]
+}

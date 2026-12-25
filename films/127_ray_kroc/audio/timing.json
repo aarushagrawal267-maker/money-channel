@@ -1,0 +1,116 @@
+{
+  "total_duration": 43.487,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "A milkshake-mixer salesman bought McDonald's for $2.7 million. How?",
+      "vo": "A milkshake mixer salesman bought McDonald's for two point seven million. How?",
+      "start": 0.3,
+      "end": 4.294,
+      "duration": 3.994
+    },
+    {
+      "id": 2,
+      "scene": "T02_mixers",
+      "caption": "In 1954, Ray Kroc found a burger stand using eight of his Multimixers.",
+      "vo": "In nineteen fifty-four, Ray Kroc found a burger stand using eight of his Multimixers.",
+      "start": 4.594,
+      "end": 9.059,
+      "duration": 4.464
+    },
+    {
+      "id": 3,
+      "scene": "T03_brothers",
+      "caption": "The McDonald brothers built it: nine items, made fast.",
+      "vo": "The McDonald brothers built it: nine items, made fast.",
+      "start": 9.359,
+      "end": 12.146,
+      "duration": 2.787
+    },
+    {
+      "id": 4,
+      "scene": "T04_agent",
+      "caption": "Kroc, in his fifties, became their franchise agent.",
+      "vo": "Kroc, in his fifties, became their franchise agent.",
+      "start": 12.446,
+      "end": 15.037,
+      "duration": 2.591
+    },
+    {
+      "id": 5,
+      "scene": "T05_buyout",
+      "caption": "In 1961, he bought them out: $2.7 million.",
+      "vo": "In nineteen sixty-one, he bought them out: two point seven million.",
+      "start": 15.337,
+      "end": 18.247,
+      "duration": 2.91
+    },
+    {
+      "id": 6,
+      "scene": "T06_split",
+      "caption": "A million each after tax, plus $700,000 for taxes.",
+      "vo": "A million each after tax, plus seven hundred thousand for taxes.",
+      "start": 18.547,
+      "end": 21.795,
+      "duration": 3.248
+    },
+    {
+      "id": 7,
+      "scene": "T07_twist",
+      "caption": "The twist: the name went with the sale. Their original restaurant didn't.",
+      "vo": "The twist: the name went with the sale. Their original restaurant didn't.",
+      "start": 22.095,
+      "end": 25.296,
+      "duration": 3.201
+    },
+    {
+      "id": 8,
+      "scene": "T08_bigm",
+      "caption": "Renamed The Big M, it closed after Kroc opened nearby.",
+      "vo": "Renamed The Big M, it closed after Kroc opened nearby.",
+      "start": 25.596,
+      "end": 28.784,
+      "duration": 3.188
+    },
+    {
+      "id": 9,
+      "scene": "T09_fair",
+      "caption": "The brothers built it. Kroc scaled it. The brothers chose to sell.",
+      "vo": "The brothers built it. Kroc scaled it. The brothers chose to sell.",
+      "start": 29.084,
+      "end": 32.701,
+      "duration": 3.616
+    },
+    {
+      "id": 10,
+      "scene": "T10_today",
+      "caption": "Today: over 45,000 McDonald's, about 95% locally owned.",
+      "vo": "Today: over forty-five thousand McDonald's, about ninety-five percent locally owned.",
+      "start": 33.001,
+      "end": 37.102,
+      "duration": 4.101
+    },
+    {
+      "id": 11,
+      "scene": "T11_lesson",
+      "caption": "The lesson: when you sell, know exactly what you keep.",
+      "vo": "The lesson: when you sell, know exactly what you keep.",
+      "start": 37.402,
+      "end": 40.198,
+      "duration": 2.796
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "All from eight milkshake mixers\u2026",
+      "vo": "All from eight milkshake mixers...",
+      "start": 40.498,
+      "end": 42.287,
+      "duration": 1.789
+    }
+  ]
+}

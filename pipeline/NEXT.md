@@ -210,3 +210,6 @@
   https://youtu.be/yT_Mi5Q5XDg, airs Sat 2 Jan 06:30 IST. Still open for Sat 2 / Sun 3 Jan: 5 Short slots
   (old 073, 063, 075, 061 + one new topic).
 - 127 Ray Kroc (old 063) started 25 Dec for Sat 2 Jan 18:30 IST.
+- 127 Ray Kroc (old 063): 1950s soda-fountain back bar, 43 s, 124 words, voice medium.en 12/12, -15.0 LUFS. Uploaded
+  https://youtu.be/xvX31WOjXiY, airs Sat 2 Jan 18:30 IST. Still open for Sat 2 / Sun 3 Jan: 4 Short slots
+  (old 073, 075, 061 + one new topic).

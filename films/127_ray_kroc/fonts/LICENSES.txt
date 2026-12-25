@@ -1,0 +1,6 @@
+fig.ttf: Abril Fatface Regular, TypeTogether (Veronika Burian, José Scaglione), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/abrilfatface/AbrilFatface-Regular.ttf (gold-leaf figures and headings, ticket words)
+board.ttf: Barlow Condensed SemiBold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (letter-board letters)
+note.ttf: Barlow Condensed Medium, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Medium.ttf (small notes, credits, the fixed line)
+noteb.ttf: Barlow Condensed Bold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (labels)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

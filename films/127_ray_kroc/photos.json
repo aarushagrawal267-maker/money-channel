@@ -1,0 +1,48 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Ray Kroc demonstrates the Multimixer (a framed print in a museum display; the source gives no date for the scene, so the plaque under it is cropped off)",
+   "kind": "photo",
+   "file": "P01_kroc_multimixer_demo.jpg",
+   "asset": "kroc_multimixer_demo",
+   "credit": "milst1",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9036889@N06/52594130295",
+   "license_ok": true,
+   "crop": [
+    0.186,
+    0.414,
+    0.726,
+    0.962
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "The McDonald's #1 Store Museum in Des Plaines, Illinois: a replica of the store Ray Kroc opened there in 1955",
+   "kind": "photo",
+   "file": "P02_mcdonalds_des_plaines_museum.jpg",
+   "asset": "mcdonalds_des_plaines_museum",
+   "credit": "chief_huddleston",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9265232@N04/7450858660",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A McDonald's in Tokyo, Japan",
+   "kind": "photo",
+   "file": "P03_mcdonalds_tokyo.jpg",
+   "asset": "mcdonalds_tokyo",
+   "credit": "Goat Tree Designs",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/188326905@N04/52211982682",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}
