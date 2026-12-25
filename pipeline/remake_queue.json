@@ -138,8 +138,9 @@
    "pillar": null,
    "news": false,
    "remake": true,
-   "status": "todo",
-   "note": "written and rendered in the old style, never uploaded"
+   "status": "scheduled",
+   "note": "written and rendered in the old style, never uploaded",
+   "new_id": "L027_mcdonalds"
   },
   {
    "old_id": "L009_rent_vs_buy",
