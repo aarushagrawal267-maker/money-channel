@@ -167,7 +167,8 @@
    "pillar": "founder",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "L028_nike"
   },
   {
    "old_id": "L007_upi",

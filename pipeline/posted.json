@@ -2791,5 +2791,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L028_nike",
+    "video_id": "rQB6KVUb6sw",
+    "url": "https://youtu.be/rQB6KVUb6sw",
+    "title": "How Phil Knight Built Nike, and Nearly Ran Out of Cash",
+    "uploaded_at": "2026-12-25T18:36:15Z",
+    "publish_at": "2027-01-08T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

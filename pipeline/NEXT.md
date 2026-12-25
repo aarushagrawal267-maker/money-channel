@@ -234,3 +234,4 @@
 - L028 Nike stage 1 committed (c4e8835: the pattern bench, 93 lines, 8:01.7, ch1 the shoe dog). Stage 2 (ch2-3) started 25 Dec.
 - L028 Nike stage 2 committed (36f2241: ch2 the breakup and $35 logo, ch3 the waffle iron). Stage 3 (ch4-5) started 25 Dec.
 - L028 Nike stage 3 committed (864463f: ch4 the cash gap, ch5 going public and the Jordan bet). Stage 4 (ch6, finale, sound, render, thumbnail, spec) started 25 Dec.
+- L028 Nike finished and uploaded (rQB6KVUb6sw, private, goes public Fri 8 Jan 23:30 IST). Next long: L029 debt payoff (from L017 spec) for Mon 11 Jan; news Short 131 for Sun 27 Dec 22:30 IST on the Sat 26 Dec run.
