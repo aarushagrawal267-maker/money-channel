@@ -1,0 +1,172 @@
+{
+ "title": "Make $10K a Month Online? What FTC Data Shows",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Make $10,000 a month online? Most MLM participants made under $84.",
+     "spoken": "Make ten thousand a month online? Most M-L-M participants made under eighty-four.",
+     "hero": "frame 0, THE BILLBOARD at night: a floodlit roadside billboard on a timber tower, the glossy invented ad MAKE $10K A MONTH ONLINE! (beach photo, a gold cut-out winner, tagged AN AD'S PROMISE · AN ILLUSTRATION, NOT A STATISTIC); under the catwalk the plain paper notice WHAT MOST MLM PARTICIPANTS MADE: <$84 A MONTH · FTC STAFF · 70 MLM INCOME STATEMENTS; the light moves from $10K ('ten thousand') to <$84 ('eighty-four')",
+     "typed": "AN AD'S PROMISE · AN ILLUSTRATION, NOT A STATISTIC · MAKE · $10K · A MONTH · ONLINE! · FROM YOUR LAPTOP · START TODAY · WHAT MOST MLM PARTICIPANTS MADE · <$84 · A MONTH · FTC STAFF · 70 MLM INCOME STATEMENTS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_statements",
+   "lines": [
+    {
+     "id": 2,
+     "text": "FTC staff studied 70 income statements from multi-level marketing companies.",
+     "spoken": "F-T-C staff studied seventy income statements from multi-level marketing companies.",
+     "hero": "down the tower: a plywood board of 70 small paper sheets (no names) stapled on in a quick ripple; 70 lands on 'seventy' (MLM INCOME DISCLOSURE STATEMENTS · ANALYSED BY FTC STAFF · REPORT, AUG 2024)",
+     "typed": "70 · MLM INCOME DISCLOSURE STATEMENTS · ANALYSED BY FTC STAFF · REPORT, AUG 2024 · 1 SHEET = 1 STATEMENT · NO NAMES SHOWN",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_year",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Most participants made $1,000 a year or less.",
+     "spoken": "Most participants made a thousand dollars a year or less.",
+     "hero": "further down: IN A YEAR, one scale: THE AD's $120,000 ($10K × 12) as a tall gold bar, and MOST MADE ≤$1,000 as a red sliver at its foot, landing on 'thousand'; 120× (THE AD PROMISES)",
+     "typed": "IN A YEAR · ONE SCALE · THE AD · $10K × 12 · $120,000 · MOST MADE · ≤$1,000 · THE AD PROMISES · 120×",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_month",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Under $84 a month, maybe before expenses.",
+     "spoken": "Under eighty-four dollars a month, maybe before expenses.",
+     "hero": "a white paper notice above the bars: A MONTH · $1,000 ÷ 12 = $83.33 · UNDER $84 lands on 'eighty-four' · MAY NOT COUNT EXPENSES on 'expenses' · FTC STAFF REPORT, AUG 2024",
+     "typed": "A MONTH · $1,000 ÷ 12 · = $83.33 · UNDER · $84 · MAY NOT COUNT EXPENSES · FTC STAFF REPORT, AUG 2024",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_zero",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In at least 17 of them, most made nothing at all.",
+     "spoken": "In at least seventeen of them... most made nothing at all.",
+     "hero": "back up to the 70 sheets: a red-bordered strip is pasted over the header: 17 lands on 'seventeen' (OR MORE OF THE 70:), MOST MADE $0 lands on 'nothing' as 17 of the sheets are stamped $0 in red",
+     "typed": "17 · OR MORE OF THE 70: · MOST MADE $0",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_why",
+   "lines": [
+    {
+     "id": 6,
+     "text": "So why do the ads look real?",
+     "spoken": "So why do the ads look real?",
+     "hero": "up the tower to the floodlit ad: a glint sweeps the glossy face, the floodlights flare; a new sheet is pasted over the notice: WHY DO THEY / LOOK REAL?",
+     "typed": "WHY DO THEY · LOOK REAL?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_survivor",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Survivorship bias: you see the few winners, not everyone who quit.",
+     "spoken": "Survivorship bias: you see the few winners, not everyone who quit.",
+     "hero": "the ad's paper strips peel off one by one; behind the bare frame, the moon comes out over a field of thousands of tiny figures: everyone who tried; the gold cut-out stays lit (THE FEW WHO WON); SURVIVORSHIP BIAS pasted on the notice; EVERYONE WHO TRIED AND QUIT · ILLUSTRATION, NOT A COUNT over the crowd",
+     "typed": "SURVIVORSHIP BIAS · THE FEW WHO WON · EVERYONE WHO TRIED AND QUIT · ILLUSTRATION, NOT A COUNT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_spotlight",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Even the statements spotlight big earnings by a small few.",
+     "spoken": "Even the statements spotlight big earnings by a small few.",
+     "hero": "the floodlights swing off the crowd onto the gold cut-out; a new sheet on the notice: WHAT THE STATEMENTS EMPHASISE: HIGH AMOUNTS MADE BY A RELATIVELY SMALL NUMBER · FTC STAFF REPORT, AUG 2024",
+     "typed": "WHAT THE STATEMENTS EMPHASISE · HIGH AMOUNTS MADE BY · A RELATIVELY SMALL NUMBER · FTC STAFF REPORT, AUG 2024",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_losses",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Reported losses to job and business opportunity scams: over $750 million.",
+     "spoken": "Reported losses to job and business opportunity scams: over seven hundred fifty million.",
+     "hero": "down to the notice: one more sheet is pasted on, $750.6M in red lands on 'seven' (REPORTED LOST IN 2024 · BUSINESS & JOB OPPORTUNITY SCAMS · FTC CONSUMER SENTINEL DATA · PRESS RELEASE, MAR 10, 2025)",
+     "typed": "$750.6M · REPORTED LOST IN 2024 · BUSINESS & JOB OPPORTUNITY SCAMS · FTC CONSUMER SENTINEL DATA · PRESS RELEASE, MAR 10, 2025",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_real",
+   "lines": [
+    {
+     "id": 10,
+     "text": "New year, new side hustle? Real online work exists.",
+     "spoken": "New year, new side hustle? Real online work exists.",
+     "hero": "into the field through the bare frame: here and there in the crowd a laptop screen lights up warm (real work); NEW YEAR, NEW INCOME PLAN? then REAL ONLINE WORK: YES",
+     "typed": "NEW YEAR, · NEW INCOME PLAN? · REAL ONLINE WORK: · YES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_test",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Before you pay for any opportunity, ask for the median earnings after expenses.",
+     "spoken": "Before you pay for any opportunity, ask for the median earnings after expenses.",
+     "hero": "a billposter's plain white notice is pasted over the bare frame strip by strip: THE TEST / BEFORE PAYING, ASK: / WHAT'S THE MEDIAN, / AFTER EXPENSES?, with a row of nine small figures on pedestals, on the notice board below: the middle one ringed MEDIAN, the tall gold one at the end IN THE AD; the cut-out is taken down for the notice",
+     "typed": "THE TEST · BEFORE PAYING · ASK: · WHAT'S THE MEDIAN · AFTER EXPENSES? · MEDIAN · IN THE AD · THE MIDDLE PERSON, NOT THE TOP ONE · ILLUSTRATION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Because the $10,000 is the exception, not the rule.",
+     "spoken": "Because the ten thousand is the exception, not the rule.",
+     "hero": "the glossy ad is pasted back over the notice; a red tag THE EXCEPTION slaps onto the gold cut-out, then falls away; on 'rule' the pasted sheets peel off the board below and <$84 A MONTH (what most made) shows again; the moon goes in: the frame-0 picture, so the Short loops",
+     "typed": "THE EXCEPTION",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 073_online_income_ads (owner order 15 Dec 2026: no new research). Every figure, date, quote and source comes from pipeline/specs/073_online_income_ads.py; its constants, source comments and claim asserts are copied unchanged into facts.py.",
+  "FTC Business Blog, 'FTC staff report analyzes 70 MLM income disclosure statements' (Sept 4, 2024) and the FTC staff report 'Multi-Level Marketing Income Disclosure Statements' (Aug 2024): 'an analysis of 70 publicly available income disclosure statements'; 'most participants made $1,000 or less per year' ('less than $84 dollars per month', and that may not account for expenses); 'In at least 17 MLMs, most participants didn't make any money at all'; statements emphasize 'the high dollar amounts made by a relatively small number of MLM participants'. A staff report: the views of FTC staff, not necessarily of the Commission (said as 'FTC staff'). -> lines 1-5, 8.",
+  "Arithmetic (facts.py): $1,000 / 12 = $83.33 a month -> 'under eighty-four dollars a month' (FTC: 'less than $84'); 'maybe before expenses' = the FTC's 'may not account for expenses'. -> lines 1, 4.",
+  "The $10,000 a month is the typical ad's promise, an ILLUSTRATION, not a statistic (labelled AN AD'S PROMISE · AN ILLUSTRATION, NOT A STATISTIC on screen). $10,000 x 12 = $120,000 a year = 120 x the $1,000 most participants made (old spec's assert). The ad on the billboard is an invented, generic mock-up: no real ad, platform, company, brand or person. -> lines 1, 3, 12.",
+  "FTC press release, 'New FTC Data Show a Big Jump in Reported Losses to Fraud to $12.5 Billion in 2024' (Mar 10, 2025): 'business and job opportunities, where reported losses totaled $750.6 million' (2024) -> 'over seven hundred fifty million', $750.6M on screen. A separate FTC category (business and job opportunity scams), not the MLM statements. -> line 9.",
+  "Survivorship bias (the old spec's own explanation): the ads show the few who won, not everyone who tried and quit. The field of tiny figures is an illustration, not a count. -> lines 6-8.",
+  "Scope: the FTC data covers MLMs, one common kind of income pitch (on screen: WHAT MOST MLM PARTICIPANTS MADE · FTC STAFF · 70 MLM INCOME STATEMENTS). The film does not claim all online income is a scam: 'Real online work exists.' The test (the old spec's own): before paying for any income opportunity, ask for the median earnings after expenses; the median shown as the middle person of a sorted row is an illustration. -> lines 10-11.",
+  "New Year nod (airs Sun 3 Jan 2027): 'New year, new side hustle?' adds no fact or number.",
+  "Photo: beach_hammock_palms.jpg ('Bohol Beach Club Watch Tower' by Lost In The RP, CC BY 2.0, https://www.flickr.com/photos/46175590@N08/4323800353): the beach in the invented ad, cropped (letterbox and the photographer's corner mark cut off); no people."
+ ]
+}

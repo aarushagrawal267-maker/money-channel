@@ -795,7 +795,8 @@
    "pillar": "earn_more",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "129_online_income_ads"
   },
   {
    "old_id": "056_mcdonalds_rent",

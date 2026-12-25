@@ -1,0 +1,70 @@
+{
+ "id": "129_online_income_ads",
+ "format": "short",
+ "pillar": "earn_more",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "073_online_income_ads",
+ "tail": 1.2,
+ "title": "Make $10K a Month Online? What FTC Data Shows",
+ "description": "Do those make $10K a month online ads tell the truth? When FTC staff analyzed 70 income disclosure statements from multi-level marketing (MLM) companies, most participants made $1,000 or less a year: under $84 a month, and that may not count expenses. In at least 17 of them, most people made nothing at all. The ads show the few who won (survivorship bias), not everyone who tried and quit; FTC staff found the statements themselves emphasize the high dollar amounts made by a relatively small number of participants.\n\nThe $10,000-a-month figure is the typical ad's promise, not a statistic (the ad in the video is an invented mock-up). The FTC data covers MLMs, one common kind of income pitch; other online money schemes publish even less data, and real online work does exist. The test: before you pay for any income opportunity, ask for the median earnings after expenses. The $10K is the exception, not the rule.\n\nThe math: $1,000 / 12 = $83.33 a month. The ad's $10,000 a month x 12 = $120,000 a year, 120 times the $1,000 most participants made. Separately, people reported losing $750.6 million to business and job opportunity scams in 2024 (FTC). The FTC staff report shows the views of FTC staff, not necessarily of the Commission.\n\nSources: FTC Business Blog, FTC staff report analyzes 70 MLM income disclosure statements (Sept 4, 2024) and the FTC staff report Multi-Level Marketing Income Disclosure Statements (Aug 2024); FTC press release, New FTC Data Show a Big Jump in Reported Losses to Fraud to $12.5 Billion in 2024 (Mar 10, 2025): $750.6 million reported lost to business and job opportunities in 2024.\n\nIn the video: the billboard, the ad, its tower, the paper notices, the bars and the field of tiny figures are drawn for this video (an illustration; the figures are not a count). No real ad, platform, company or person is shown. Beach photo in the mock-up ad: \"Bohol Beach Club Watch Tower\" by Lost In The RP (CC BY 2.0, https://www.flickr.com/photos/46175590@N08/4323800353), cropped. Voice: Chatterbox (open voice model). Music: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#makemoneyonline #sidehustle #scams #personalfinance #moneytips",
+ "tags": [
+  "make money online",
+  "make 10k a month online",
+  "online income scams",
+  "mlm income",
+  "survivorship bias",
+  "side hustle",
+  "get rich quick scams",
+  "ftc",
+  "personal finance",
+  "mlm income disclosure",
+  "median income"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Ganar $10.000 al mes online? Lo que muestran los datos",
+   "summary": "La FTC analizó 70 informes de ingresos de empresas de marketing multinivel: la mayoría de participantes ganó 1.000 dólares al año o menos, menos de 84 al mes quizá antes de gastos. Por qué los anuncios solo muestran a los ganadores."
+  },
+  "pt": {
+   "title": "Ganhar US$ 10 mil por mês online? O que os dados mostram",
+   "summary": "A FTC analisou 70 relatórios de renda de empresas de marketing multinível: a maioria dos participantes ganhou US$ 1.000 por ano ou menos, menos de US$ 84 por mês talvez antes das despesas. Por que os anúncios só mostram os vencedores."
+  },
+  "hi": {
+   "title": "ऑनलाइन $10K महीना? FTC के आंकड़े क्या कहते हैं",
+   "summary": "FTC स्टाफ़ ने MLM कंपनियों के 70 इनकम स्टेटमेंट देखे: ज़्यादातर लोगों ने साल में $1,000 या उससे कम कमाए, यानी शायद ख़र्च से पहले महीने के $84 से भी कम। विज्ञापन सिर्फ़ जीतने वालों को क्यों दिखाते हैं।"
+  },
+  "id": {
+   "title": "Hasilkan $10 Ribu Sebulan Online? Ini Kata Data FTC",
+   "summary": "Staf FTC menganalisis 70 laporan pendapatan perusahaan MLM: sebagian besar peserta menghasilkan 1.000 dolar setahun atau kurang, di bawah 84 dolar sebulan mungkin sebelum biaya. Kenapa iklan hanya menunjukkan pemenangnya."
+  },
+  "de": {
+   "title": "10.000 $ im Monat online? Was die FTC-Daten zeigen",
+   "summary": "FTC-Mitarbeiter werteten 70 Einkommensberichte von MLM-Firmen aus: Die meisten Teilnehmer verdienten 1.000 Dollar im Jahr oder weniger, unter 84 Dollar im Monat womöglich vor Kosten. Warum Werbung nur die Gewinner zeigt."
+  },
+  "fr": {
+   "title": "10 000 $ par mois en ligne ? Ce que montrent les données",
+   "summary": "Le personnel de la FTC a analysé 70 déclarations de revenus de sociétés de marketing de réseau : la plupart des participants ont gagné 1 000 dollars par an ou moins, moins de 84 par mois peut-être avant frais. Pourquoi les pubs ne montrent que les gagnants."
+  }
+ },
+ "sources": [
+  "FTC Business Blog, 'FTC staff report analyzes 70 MLM income disclosure statements' (Sept 4, 2024)",
+  "FTC staff report, 'Multi-Level Marketing Income Disclosure Statements' (Aug 2024): 70 publicly available income disclosure statements; most participants made $1,000 or less per year (less than $84 a month, may not account for expenses); in at least 17 MLMs most participants made no money at all",
+  "FTC press release, 'New FTC Data Show a Big Jump in Reported Losses to Fraud to $12.5 Billion in 2024' (Mar 10, 2025): business and job opportunities, reported losses $750.6 million in 2024"
+ ],
+ "thumbnail": {
+  "big": "<$84",
+  "line": "What most made a month",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/beach_hammock_palms.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 0.67,
+ "music": "audio/score.wav (synthesised by make_score.py)"
+}

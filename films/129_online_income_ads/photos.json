@@ -1,0 +1,24 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A beach with a hammock between palms at sunset (no people): the picture in the invented ad",
+   "kind": "photo",
+   "file": "P01_beach_hammock_palms.jpg",
+   "asset": "beach_hammock_palms",
+   "credit": "Lost In The RP",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/46175590@N08/4323800353",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.09,
+    1.0,
+    0.87
+   ]
+  }
+ ],
+ "recreations": []
+}

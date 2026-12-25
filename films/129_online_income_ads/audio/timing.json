@@ -1,0 +1,116 @@
+{
+  "total_duration": 43.327,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Make $10,000 a month online? Most MLM participants made under $84.",
+      "vo": "Make ten thousand a month online? Most M-L-M participants made under eighty-four.",
+      "start": 0.3,
+      "end": 4.528,
+      "duration": 4.228
+    },
+    {
+      "id": 2,
+      "scene": "T02_statements",
+      "caption": "FTC staff studied 70 income statements from multi-level marketing companies.",
+      "vo": "F-T-C staff studied seventy income statements from multi-level marketing companies.",
+      "start": 4.828,
+      "end": 8.991,
+      "duration": 4.163
+    },
+    {
+      "id": 3,
+      "scene": "T03_year",
+      "caption": "Most participants made $1,000 a year or less.",
+      "vo": "Most participants made a thousand dollars a year or less.",
+      "start": 9.291,
+      "end": 11.682,
+      "duration": 2.391
+    },
+    {
+      "id": 4,
+      "scene": "T04_month",
+      "caption": "Under $84 a month, maybe before expenses.",
+      "vo": "Under eighty-four dollars a month, maybe before expenses.",
+      "start": 11.982,
+      "end": 14.83,
+      "duration": 2.849
+    },
+    {
+      "id": 5,
+      "scene": "T05_zero",
+      "caption": "In at least 17 of them, most made nothing at all.",
+      "vo": "In at least seventeen of them... most made nothing at all.",
+      "start": 15.13,
+      "end": 17.519,
+      "duration": 2.389
+    },
+    {
+      "id": 6,
+      "scene": "T06_why",
+      "caption": "So why do the ads look real?",
+      "vo": "So why do the ads look real?",
+      "start": 17.819,
+      "end": 19.808,
+      "duration": 1.989
+    },
+    {
+      "id": 7,
+      "scene": "T07_survivor",
+      "caption": "Survivorship bias: you see the few winners, not everyone who quit.",
+      "vo": "Survivorship bias: you see the few winners, not everyone who quit.",
+      "start": 20.108,
+      "end": 23.92,
+      "duration": 3.812
+    },
+    {
+      "id": 8,
+      "scene": "T08_spotlight",
+      "caption": "Even the statements spotlight big earnings by a small few.",
+      "vo": "Even the statements spotlight big earnings by a small few.",
+      "start": 24.22,
+      "end": 26.871,
+      "duration": 2.651
+    },
+    {
+      "id": 9,
+      "scene": "T09_losses",
+      "caption": "Reported losses to job and business opportunity scams: over $750 million.",
+      "vo": "Reported losses to job and business opportunity scams: over seven hundred fifty million.",
+      "start": 27.171,
+      "end": 31.709,
+      "duration": 4.537
+    },
+    {
+      "id": 10,
+      "scene": "T10_real",
+      "caption": "New year, new side hustle? Real online work exists.",
+      "vo": "New year, new side hustle? Real online work exists.",
+      "start": 32.009,
+      "end": 35.159,
+      "duration": 3.15
+    },
+    {
+      "id": 11,
+      "scene": "T11_test",
+      "caption": "Before you pay for any opportunity, ask for the median earnings after expenses.",
+      "vo": "Before you pay for any opportunity, ask for the median earnings after expenses.",
+      "start": 35.459,
+      "end": 39.095,
+      "duration": 3.636
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "Because the $10,000 is the exception, not the rule.",
+      "vo": "Because the ten thousand is the exception, not the rule.",
+      "start": 39.395,
+      "end": 42.127,
+      "duration": 2.732
+    }
+  ]
+}

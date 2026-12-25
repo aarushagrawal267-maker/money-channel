@@ -1,0 +1,10 @@
+ad.ttf: Anton Regular, Vernon Adams, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf (the invented ad's headline lettering)
+script.ttf: Yellowtail Regular, Astigmatic, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/yellowtail/Yellowtail-Regular.ttf (the ad's script tagline)
+fig.ttf: Libre Franklin (static instance wght 900, made with fontTools.varLib.instancer), The Libre Franklin Project Authors (Impallari Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/librefranklin/LibreFranklin%5Bwght%5D.ttf (figures on the paper notices)
+head.ttf: Libre Franklin (static instance wght 800), same source (notice headings)
+note.ttf: Archivo Narrow (static instance wght 600, made with fontTools.varLib.instancer), The Archivo Project Authors (Omnibus-Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/archivonarrow/ArchivoNarrow%5Bwght%5D.ttf (notes, sources, the fixed line)
+noteb.ttf: Archivo Narrow (static instance wght 700), same source (labels)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

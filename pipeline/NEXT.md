@@ -218,3 +218,6 @@
   https://youtu.be/zlNZeCZKeqY, airs Sat 2 Jan 22:30 IST. Still open for Sun 3 Jan: 3 Short slots (old 073, 061 +
   one new topic).
 - 129 online income ads (old 073) started 25 Dec for Sun 3 Jan 06:30 IST.
+- 129 online income ads (old 073): floodlit billboard at night, 43 s, 124 words, voice medium.en 12/12, -15.0 LUFS.
+  Uploaded https://youtu.be/n0RxROrrBmQ, airs Sun 3 Jan 06:30 IST. Still open for Sun 3 Jan: 18:30 (old 061
+  extended warranty) and 22:30 (new topic).
