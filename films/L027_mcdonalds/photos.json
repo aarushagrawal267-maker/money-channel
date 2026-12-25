@@ -84,30 +84,6 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "source": "https://www.flickr.com/photos/140641142@N05/31600249242",
    "license_ok": true
-  },
-  {
-   "id": "P08",
-   "what": "A McDonald's sign, Meriden, Connecticut (illustrative)",
-   "kind": "photo",
-   "file": "P08_mcdonalds_arches_sign.jpg",
-   "asset": "mcdonalds_arches_sign",
-   "credit": "JeepersMedia",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/39160147@N03/14311637346",
-   "license_ok": true
-  },
-  {
-   "id": "P09",
-   "what": "A McDonald's drive-thru (illustrative)",
-   "kind": "photo",
-   "file": "P09_mcdonalds_drive_thru.jpg",
-   "asset": "mcdonalds_drive_thru",
-   "credit": "Clotee Pridgen Allochuku",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/44846110@N07/14215140751",
-   "license_ok": true
   }
  ],
  "recreations": [
@@ -118,8 +94,8 @@
   },
   {
    "id": "R0b",
-   "what": "The units: massing blocks, ONE BLOCK = $1 BILLION (teal acrylic = rent, basswood = royalties, white foam = sales at the restaurants McDonald's runs, grey card = other, plain foam = sales at all restaurants); tiny restaurant models, ONE MODEL = 1% OF THE RESTAURANTS (basswood = franchised, white = run by McDonald's); scale figures, ONE FIGURE = 100,000 PEOPLE: drawn pictures of the 10-K's figures; stage 2 adds drawn explainers of the same figures: piles sorted by material, a cut bar of blocks and a magnifier (DETAIL A), two architect's scale rules (1 tick = $1 billion), a hanging balance, a model tower crane lifting cost blocks off, grey-card weights on a thin slab, struck kitchen icons, two acrylic columns (each = $1 of its own revenue) and two 100% bars; stage 3 adds drawn explainers of the 10-K's and the example's figures: a site model of one restaurant lot with its land tinted teal (4A), the Sonneborn quote on a card WITH its status line (4B: typed, widely attributed, no primary record found; no photo of him), a 10 x 10 land-parcel grid (ONE SQUARE = 1% OF THE SITES, 4C), a massing model of property at cost on ground plates (4D), a tower of all assets with a half line (4E), a road of 20 years with a three-way fork (4F), a car park of 400 spaces (ONE SPACE = $10,000 OF SALES) painted by material (5A, 5D), material chips (5B), an adding-machine tape working out the rent estimate (5C: a drawn calculation, not a document), a wall planner and 1B's ticket punched (5E), a tray of model cost icons (5F)",
-   "where": "ch1 A (10.4 rent vs 6.0 royalty blocks), C (100 models), D (20 + 1.5 figures), E (site plates and parcels), F (139.4 blocks, 26.9 lifted); ch2 A-F; ch3 A-F; ch4 A-F; ch5 A-F; later chapters"
+   "what": "The units: massing blocks, ONE BLOCK = $1 BILLION (teal acrylic = rent, basswood = royalties, white foam = sales at the restaurants McDonald's runs, grey card = other, plain foam = sales at all restaurants); tiny restaurant models, ONE MODEL = 1% OF THE RESTAURANTS (basswood = franchised, white = run by McDonald's); scale figures, ONE FIGURE = 100,000 PEOPLE: drawn pictures of the 10-K's figures; stage 2 adds drawn explainers of the same figures: piles sorted by material, a cut bar of blocks and a magnifier (DETAIL A), two architect's scale rules (1 tick = $1 billion), a hanging balance, a model tower crane lifting cost blocks off, grey-card weights on a thin slab, struck kitchen icons, two acrylic columns (each = $1 of its own revenue) and two 100% bars; stage 3 adds drawn explainers of the 10-K's and the example's figures: a site model of one restaurant lot with its land tinted teal (4A), the Sonneborn quote on a card WITH its status line (4B: typed, widely attributed, no primary record found; no photo of him), a 10 x 10 land-parcel grid (ONE SQUARE = 1% OF THE SITES, 4C), a massing model of property at cost on ground plates (4D), a tower of all assets with a half line (4E), a road of 20 years with a three-way fork (4F), a car park of 400 spaces (ONE SPACE = $10,000 OF SALES) painted by material (5A, 5D), material chips (5B), an adding-machine tape working out the rent estimate (5C: a drawn calculation, not a document), a wall planner and 1B's ticket punched (5E), a tray of model cost icons (5F); stage 4 adds drawn explainers of the 10-K's and the example's figures: rows of blocks for 2019 vs 2020 whose 2020 loss lifts off and leaves its pencil outline (6A), a skyline of rent towers 2019-2025 with a dashed floor and 2026-2027's minimum rents in pale teal (6B), a timeline of the value-menu moves, both sides (6C), a column of one sale split into costs / McDonald's cut / the owner's margin (6D: ILLUSTRATIVE, no figures), two discs of grey card (each = 100%) with the white wedges of the restaurants McDonald's runs (6E), an example year of 12 basswood months with a floor and three fixed-cost slabs (6F: no figures), lot 5D's car park repainted (6F), and the finale's glows on the whole model",
+   "where": "ch1 A (10.4 rent vs 6.0 royalty blocks), C (100 models), D (20 + 1.5 figures), E (site plates and parcels), F (139.4 blocks, 26.9 lifted); ch2 A-F; ch3 A-F; ch4 A-F; ch5 A-F; ch6 A-F; the finale"
   },
   {
    "id": "R1",
@@ -135,6 +111,11 @@
    "id": "R2",
    "what": "RECREATION of a US McDonald's franchise term sheet (term 20 years; royalty 4%, 5% for new restaurants from Jan 1, 2024; advertising not less than 4% of sales; initial fee $45,000; rent a % of sales), typeset for this video in its own row labels from SUMMARIES of McDonald's Franchise Disclosure Document (Entrepreneur, Jul 31, 2024; Franchise Chatter, 2026) and Restaurant Dive (Sep 22, 2023); not an image of the FDD; labelled RECREATION on screen, the sources under it",
    "where": "ch5 B"
+  },
+  {
+   "id": "R3",
+   "what": "RECREATION of a page of McDonald's 10-K for 2025 (Risk Factors): grey rows stand for the body copy; the only words typeset are the filing's own, quoted: its success '…relies to a large degree on the financial success and cooperation of our franchisees.' (not an image of the filing), labelled RECREATION on screen",
+   "where": "ch6 C"
   }
  ],
  "note": "Photos are illustrative and credited; no photo shows a worker as a victim or villain. Documents drawn in code are labelled RECREATION and show only the filing's figures."

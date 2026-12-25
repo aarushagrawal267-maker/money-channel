@@ -678,189 +678,189 @@
      "id": 91,
      "text": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
      "spoken": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
-     "hero": "ch6 A: 2020 VS 2019 (plan)",
-     "typed": "2020 VS 2019"
+     "hero": "ch6 A (lot 6A): 2020 VS 2019 (the voice: 'the pandemic year'), answering ch5's '?': five rows of blocks on ONE scale (ONE BLOCK = $1 BILLION), each a figure in 2019, laid out with '?' figures; LOCKDOWNS · DINING ROOMS CLOSED on 'Lockdowns'",
+     "typed": "2020 VS 2019 · LOCKDOWNS · DINING ROOMS CLOSED · PENCIL = 2019 · BLOCKS = 2020 · ONE BLOCK = $1 BILLION · SALES · RESTAURANTS IT RUNS · RENT PAID BY FRANCHISEES · MARGIN · RESTAURANTS IT RUNS · MARGIN · FRANCHISED RESTAURANTS · OCCUPANCY · FRANCHISED SITES · SOURCE: MCDONALD'S 10-K FOR 2020 · 2019 VS 2020 · ALL FRANCHISED REVENUES −8% · MARGIN = RESTAURANT MARGIN AS DEFINED IN THE 10-K · NOT NET PROFIT"
     },
     {
      "id": 92,
      "text": "Sales at McDonald's own restaurants fell about 14%.",
      "spoken": "Sales at McDonald's own restaurants fell about fourteen percent.",
-     "hero": "ch6 A: −14% (plan)",
-     "typed": "−14%"
+     "hero": "ch6 A: on 'fell' the white row's 2020 loss lifts off (its pencil outline stays), −14% on 'fourteen' ($9.4B TO $8.1B)",
+     "typed": "−14% · $9.4B TO $8.1B"
     },
     {
      "id": 93,
      "text": "Rent from franchisees fell only about 9%.",
      "spoken": "Rent from franchisees fell only about nine percent.",
-     "hero": "ch6 A: −9% (plan)",
-     "typed": "−9%"
+     "hero": "ch6 A: the teal rent row loses its part on 'fell', −9% on 'nine' ($7.5B TO $6.8B)",
+     "typed": "−9% · $7.5B TO $6.8B"
     },
     {
      "id": 94,
      "text": "Profit shows it more. Margins at its own restaurants fell 30%.",
      "spoken": "Profit shows it more. Margins at its own restaurants fell thirty percent.",
-     "hero": "ch6 B: −30% (plan)",
-     "typed": "−30%"
+     "hero": "ch6 A: the white margin row on 'fell', −30% on 'thirty' ($1.66B TO $1.16B)",
+     "typed": "−30% · $1.66B TO $1.16B"
     },
     {
      "id": 95,
      "text": "Franchised margins fell about 10%. The landlord's own costs barely moved.",
      "spoken": "Franchised margins fell about ten percent. The landlord's own costs barely moved.",
-     "hero": "ch6 B: −10% (plan)",
-     "typed": "−10%"
+     "hero": "ch6 A: the basswood margin row on 'fell', −10% on 'ten' ($9.46B TO $8.52B); the grey occupancy row: BARELY MOVED on 'barely' ($2.20B TO $2.21B)",
+     "typed": "−10% · $9.46B TO $8.52B · BARELY MOVED · $2.20B TO $2.21B"
     },
     {
      "id": 96,
      "text": "Since then, rent has climbed every single year, to $10.4 billion.",
      "spoken": "Since then, rent has climbed every single year, to ten point four billion.",
-     "hero": "ch6 C: towers of rent blocks by year, 2019-2025 (plan)",
-     "typed": "$10.4B"
+     "hero": "ch6 B (lot 6B): RENT BY YEAR · 2019–2025: a skyline of teal towers on one scale (2019 $7.5B and 2020 $6.8B standing); 2021-2025 set down one by one on 'climbed'; $10.4B on 'ten'; 2026 and 2027 in pencil",
+     "typed": "RENT BY YEAR · 2019–2025 · $7.5B · $6.8B · $8.4B · $9.0B · $9.8B · $10.0B · $10.4B · 2019 ... 2027 · MINIMUM RENTS DUE UNDER EXISTING CONVENTIONAL FRANCHISE DEALS · MCDONALD'S 10-K FOR 2025 · FILED FEB 24, 2026 · RENTS 2019-2025: MCDONALD'S 10-K FOR 2020, 2022 AND 2025 · ONE BLOCK = $1 BILLION"
     },
     {
      "id": 97,
      "text": "And there's a floor: existing deals set a minimum rent of about $3 billion a year.",
      "spoken": "And there's a floor: existing deals set a minimum rent of about three billion dollars a year.",
-     "hero": "ch6 C: ≈ $3B A YEAR (plan)",
-     "typed": "≈ $3B"
+     "hero": "ch6 B: a dashed teal FLOOR line at three blocks on 'floor'; 2026 and 2027's minimum rents set in pale teal on 'minimum' ($3.0B, $2.9B · MINIMUM DUE); ≈ $3B A YEAR on 'three'",
+     "typed": "FLOOR · $3.0B · $2.9B · MINIMUM DUE · ≈ $3B A YEAR · MINIMUM RENT DUE · 2026 $3.0B · 2027 $2.9B"
     },
     {
      "id": 98,
      "text": "$31.5 billion over the life of those deals.",
      "spoken": "Thirty-one and a half billion over the life of those deals.",
-     "hero": "ch6 C: $31.5B (plan)",
-     "typed": "$31.5B",
+     "hero": "ch6 B: $31.5B on 'Thirty' (IN ALL · ALREADY SIGNED)",
+     "typed": "$31.5B · IN ALL · ALREADY SIGNED",
      "gap_after": 0.6
     },
     {
      "id": 99,
      "text": "But a landlord is only as strong as its tenants. The annual report says so itself.",
      "spoken": "But a landlord is only as strong as its tenants. The annual report says so itself.",
-     "hero": "ch6 D: the 10-K risk factor quote (plan)",
-     "typed": ""
+     "hero": "ch6 C (lot 6C): the 10-K's risk factor on a page, a RECREATION (grey rows; the quoted words F.RISK_QUOTE typeset), highlighted on 'report'; a teal tag TENANTS = FRANCHISEES on 'tenants'; right THE VALUE MENU · BOTH SIDES, four entries laid out pale",
+     "typed": "MCDONALD'S 10-K FOR 2025 · RISK FACTORS · RECREATION · QUOTED: THE FILING'S OWN WORDS · '…RELIES TO A LARGE DEGREE ON THE FINANCIAL SUCCESS AND COOPERATION OF OUR FRANCHISEES.' · TENANTS = FRANCHISEES · THE VALUE MENU · BOTH SIDES · THE PAGE IS A RECREATION; THE WORDS ARE THE 10-K'S · BOTH SIDES: CNBC · MAY 21, 2024 · FORTUNE · SEP 2, 2025 · MCDONALD'S Q3 2025 EARNINGS CALL · NOV 5, 2025"
     },
     {
      "id": 100,
      "text": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
      "spoken": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
-     "hero": "ch6 D: CNBC · MAY 21, 2024 (plan)",
-     "typed": "CNBC · MAY 21, 2024"
+     "hero": "ch6 C: MAY 2024 (a basswood chip: the franchisees' side) on 'five'; FRANCHISEES WARN ON THE $5 MEAL DEAL on 'warned'; NOT SUSTAINABLE WITHOUT COMPANY INVESTMENT on 'without' (NATIONAL OWNERS ASSOCIATION · CNBC · MAY 21, 2024)",
+     "typed": "MAY 2024 · FRANCHISEES WARN ON THE $5 MEAL DEAL · NOT SUSTAINABLE WITHOUT COMPANY INVESTMENT · NATIONAL OWNERS ASSOCIATION · CNBC · MAY 21, 2024"
     },
     {
      "id": 101,
      "text": "Then Extra Value Meals came back, at least 15% off.",
      "spoken": "Then Extra Value Meals came back, at least fifteen percent off.",
-     "hero": "ch6 D: FORTUNE · SEP 2, 2025 (plan)",
-     "typed": "15%+"
+     "hero": "ch6 C: SEP 8, 2025 on 'Extra'; VALUE MEALS BACK: 15%+ OFF on 'fifteen' (VS BUYING THE SAME ITEMS ONE BY ONE · FORTUNE · SEP 2, 2025)",
+     "typed": "SEP 8, 2025 · VALUE MEALS BACK: 15%+ OFF · VS BUYING THE SAME ITEMS ONE BY ONE · FORTUNE · SEP 2, 2025"
     },
     {
      "id": 102,
      "text": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early 2026.",
      "spoken": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early twenty twenty-six.",
-     "hero": "ch6 D: Q3 2025 CALL (plan)",
-     "typed": "HALF"
+     "hero": "ch6 C: SEP–DEC 2025: MCDONALD'S PAYS HALF THE DISCOUNT on 'half' (IT CO-INVESTS WITH ITS FRANCHISEES · Q3 2025 CALL); Q1 2026: SMALLER SUPPORT, THEN NONE on 'Smaller'",
+     "typed": "SEP–DEC 2025 · MCDONALD'S PAYS HALF THE DISCOUNT · IT CO-INVESTS WITH ITS FRANCHISEES · Q1 2026 · SMALLER SUPPORT, THEN NONE · AS SET OUT ON THE SAME CALL · Q3 2025 CALL · NOV 5, 2025"
     },
     {
      "id": 103,
      "text": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
      "spoken": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
-     "hero": "ch6 E: P07 (menu boards, a photo) (plan)",
-     "typed": ""
+     "hero": "ch6 D (lot 6D): ONE SALE, TWO SIDES: P07 (drive-thru menu boards at night, a CC0 photo); a column of one sale (ILLUSTRATIVE, no figures): COSTS; MCDONALD'S CUT · % OF SALES lit on 'sales'; OWNER'S MARGIN · WHAT'S LEFT on 'profit'",
+     "typed": "ONE SALE, TWO SIDES · PHOTO: DRIVE-THRU MENU BOARDS (ILLUSTRATIVE) · COSTS · FOOD, CREW, MORE · MCDONALD'S CUT · % OF SALES · OWNER'S MARGIN · WHAT'S LEFT · THE COLUMN IS ILLUSTRATIVE: NO REAL FIGURES · FRANCHISEES PAY THEIR OWN COSTS"
     },
     {
      "id": 104,
      "text": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
      "spoken": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
-     "hero": "ch6 E (plan)",
-     "typed": ""
+     "hero": "ch6 D: WITH A DISCOUNT (a teal tag) on 'discount'; the column grows on 'customers' (MORE CUSTOMERS · SALES UP; a dashed line keeps the old top) and McDonald's cut grows with it; the owner's margin thins on 'squeezing' (a ping)",
+     "typed": "WITH A DISCOUNT · MORE CUSTOMERS · SALES UP"
     },
     {
      "id": 105,
      "text": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
      "spoken": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
-     "hero": "ch6 E: Q3 2025 (plan)",
-     "typed": "",
+     "hero": "ch6 D: MCDONALD'S SIDE on 'reason'; THE CEO · Q3 2025 (a chip) on 'chief'; FEWER VISITS FROM LOW-INCOME DINERS on 'visits'; a teal arrow down (INDUSTRY TRAFFIC) on 'down'",
+     "typed": "MCDONALD'S SIDE · THE CEO · Q3 2025 · FEWER VISITS FROM LOW-INCOME DINERS · INDUSTRY TRAFFIC · THE CEO: MCDONALD'S Q3 2025 EARNINGS CALL · NOV 5, 2025",
      "gap_after": 0.7
     },
     {
      "id": 106,
      "text": "So what can you take from all this? Three lessons.",
      "spoken": "So what can you take from all this? Three lessons.",
-     "hero": "ch6 F: three lessons (plan)",
-     "typed": ""
+     "hero": "ch6 E (lot 6E): THREE LESSONS · GENERAL, NOT ADVICE: three small black acrylic plates set on 'Three' (1 MARGIN, NOT REVENUE · 2 YOUR FLOOR · 3 EVERY %); two discs of grey card (each = 100%) laid out",
+     "typed": "THREE LESSONS · GENERAL, NOT ADVICE · 1 MARGIN, NOT REVENUE · 2 YOUR FLOOR · 3 EVERY % · EACH DISC = 100% · WHITE = THE 2,039 RESTAURANTS IT RUNS · MCDONALD'S 10-K · 2025 · MARGIN AS DEFINED IN THE 10-K · LOT 3F SHOWED THE OTHER SIDE: 62% OF REVENUE, ≈ 90% OF THE MARGIN · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE"
     },
     {
      "id": 107,
      "text": "One: judge income by what you keep, not by what comes in.",
      "spoken": "One: judge income by what you keep, not by what comes in.",
-     "hero": "ch6 F (plan)",
-     "typed": ""
+     "hero": "ch6 E: plate 1's numeral lights teal on 'One'; RESTAURANT MARGIN · $15.4B lights on 'keep', REVENUE · $26.9B on 'comes'",
+     "typed": "RESTAURANT MARGIN · $15.4B · REVENUE · $26.9B"
     },
     {
      "id": 108,
      "text": "Its own restaurants brought in 36% of revenue, but only about 9% of restaurant margin.",
      "spoken": "Its own restaurants brought in thirty-six percent of revenue, but only about nine percent of restaurant margin.",
-     "hero": "ch6 F: 36% vs ≈ 9% (plan)",
+     "hero": "ch6 E: the revenue disc's white 36% wedge sweeps in on 'thirty-six' (36%); the margin disc's white ≈ 9% on 'nine' (≈ 9%)",
      "typed": "36% · ≈ 9%"
     },
     {
      "id": 109,
      "text": "Before you chase a bigger side hustle, check its margin.",
      "spoken": "Before you chase a bigger side hustle, check its margin.",
-     "hero": "ch6 F (plan)",
-     "typed": "",
+     "hero": "ch6 E: a teal tag MARGIN FIRST on 'check' (FOR ANY SIDE / INCOME, TOO)",
+     "typed": "MARGIN FIRST · FOR ANY SIDE · INCOME, TOO",
      "gap_after": 0.6
     },
     {
      "id": 110,
      "text": "Two: build your fixed costs on your floor, not your best month.",
      "spoken": "Two: build your fixed costs on your floor, not your best month.",
-     "hero": "ch6 F (plan)",
-     "typed": ""
+     "hero": "ch6 F (lot 6F), a half-lot close-up of its right half: 2 YOUR FLOOR (plate lit on 'Two'): an example year of 12 basswood months (AN EXAMPLE YEAR · NO REAL FIGURES); BEST MONTH on 'best'; a dashed teal floor at the lowest month on 'floor' (FLOOR)",
+     "typed": "FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · 2 YOUR FLOOR · AN EXAMPLE YEAR · NO REAL FIGURES · J F M A M J J A S O N D · BEST MONTH · FLOOR · FIXED COSTS"
     },
     {
      "id": 111,
      "text": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
      "spoken": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
-     "hero": "ch6 F (plan)",
-     "typed": "",
+     "hero": "ch6 F: the lowest month ringed teal on 'lowest' (LOWEST); RENT, BILLS, DEBT slide in as grey slabs under the floor on their words",
+     "typed": "LOWEST · RENT · BILLS · DEBT",
      "gap_after": 0.6
     },
     {
      "id": 112,
      "text": "Three: add up every percentage before you sign.",
      "spoken": "Three: add up every percentage before you sign.",
-     "hero": "ch6 F (plan)",
-     "typed": ""
+     "hero": "ch6 F, the camera pans to the left half: 3 EVERY % (plate lit on 'Three'); lot 5D's car park of the $4M example, small; four grey chips laid out pale",
+     "typed": "FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · 3 EVERY % · ROYALTY 4% + RENT ≈ 10% + ADS 4% · THE $4M EXAMPLE"
     },
     {
      "id": 113,
      "text": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
      "spoken": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
-     "hero": "ch6 F (plan)",
-     "typed": "",
+     "hero": "ch6 F: FRANCHISE FEES, DELIVERY APPS, PAYMENT FEES, FUND FEES light one by one on their words and stack; a ping on 'stack'",
+     "typed": "FRANCHISE FEES · DELIVERY APPS · PAYMENT FEES · FUND FEES",
      "gap_after": 0.6
     },
     {
      "id": 114,
      "text": "In the example, royalty, rent and advertising took 18% of sales before a single bun was bought.",
      "spoken": "In the example, royalty, rent and advertising took eighteen percent of sales before a single bun was bought.",
-     "hero": "ch6 F: 4% + ≈10% + 4% = 18% (plan); then the lift-off",
-     "typed": "18%",
+     "hero": "ch6 F: the car park repainted: 16 basswood on 'royalty', 40 teal on 'rent', 16 grey on 'advertising'; 18% on 'eighteen' (OF SALES, OFF THE TOP · 72 OF 400 SPACES); the camera pulls back to the whole lot, the teal arrow out LEFT on 'bought', into the turn (U6: VI · STEADY, NOT SAFE / RENT −9% WHEN SALES FELL 14% / ONLY AS STRONG AS ITS TENANTS, engraved after the line; then the lift-off to the whole model)",
+     "typed": "18% · OF SALES, OFF THE TOP · 72 OF 400 SPACES · LESSON 2: AN EXAMPLE YEAR, NO REAL FIGURES · LESSON 3: THE ILLUSTRATIVE $4M RESTAURANT OF CHAPTER V, RENT ≈ 10% AN ESTIMATE · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · NOT AFFILIATED WITH MCDONALD'S",
      "gap_after": 3.2
     },
     {
      "id": 115,
      "text": "So, burger company or landlord? Honestly, both.",
      "spoken": "So, burger company or landlord? Honestly, both.",
-     "hero": "FINALE: the whole site model; the lit route (plan)",
+     "hero": "FINALE: the whole site model (the end screen: its right 40 % the plain worktable); lot 1A (the rent tower beside the royalties) glows on 'burger'; on 'both' a glow of teal light runs the whole route, J1 -> U6, and leaves it lit",
      "typed": ""
     },
     {
      "id": 116,
      "text": "The burgers make the sales. And the sales pay the rent.",
      "spoken": "The burgers make the sales. And the sales pay the rent.",
-     "hero": "FINALE: (plan)",
-     "typed": "",
+     "hero": "FINALE: lot 5E (one restaurant's $1,534 a day) glows on 'sales'; 1A's glow pulses on 'rent'; after the line a closing line under the model: FOR EDUCATION ONLY · NOT INVESTMENT ADVICE / NOT AFFILIATED WITH MCDONALD'S",
+     "typed": "FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · NOT AFFILIATED WITH MCDONALD'S",
      "gap_after": 1.0
     }
    ]

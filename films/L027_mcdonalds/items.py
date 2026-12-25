@@ -87,6 +87,20 @@ Written for L027 (stage 3: chapters IV-V; one argument added to an old item, not
     PunchTicket   1B's teal ticket again, punched (a hole, the disc pops away) at punch_t (5E)
     draw_cost_icon, CostTray   small model icons of the franchisee's own costs (food, crew, power, fryer, tax, shield,
                   wrench, loan) on a basswood-rimmed tray, pale until their words (5F)
+Written for L027 (stage 4: chapter VI and the finale; one material and new items, nothing above changed):
+    MATS 'teal_lt' (pale teal acrylic: rent already signed, the minimum rents of 6B)
+    DropBar       one figure in two years as a row of blocks on one scale: the 2020 loss lifts off at drop_t and leaves its
+                  pencil outline, a dashed teal tick where 2019 ended (6A)
+    FilingPage    a page of a filing, a RECREATION: grey rows of body copy, the one quoted passage typeset in serif and
+                  highlighted line by line (6C)
+    SaleColumn    one sale as a column of slabs (costs / McDonald's cut / the owner's margin), labels beside, heights gliding
+                  between states (6D: ILLUSTRATIVE, no figures)
+    Disc          a round grey-card disc (= 100 %) seen from above with a white wedge set in at lit_t (6E)
+    LessonTab     a small black acrylic plate for a lesson: numeral + title, laid out as a ghost, set, its numeral lit (6E-6F)
+    MonthBars     an example year: 12 thin basswood columns, laid out in pencil, set up in a sweep (6F)
+    CostSlabs     fixed costs as grey-card slabs sliding in, stacked from a base, labels on the face or beside (6F)
+    RouteRun      (finale) a glow of teal light running the whole route, leaving it lit brighter
+    LotGlow       (finale) teal outlines glowing round some lots seen from far away, with an optional pulse
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -3981,3 +3995,505 @@ class CostTray(Item):
             u = ramp(t, t_, 0.3)
             drop = (1 - ease_out_back(u, 1.4)) * 120
             draw_cost_icon(c, cx, cy - drop, self.icon, kind, a, lit=True)
+
+
+# ==================================================================== stage 4 (chapter VI and the finale; nothing above changed)
+MATS["teal_lt"] = ((150, 214, 208), (192, 234, 228), (96, 168, 160), (226, 250, 246))   # pale teal acrylic: rent already signed
+
+
+class DropBar(Item):
+    """(stage 4, 6A) One figure in two years as a ROW of massing blocks on ONE scale (ONE BLOCK = $1 BILLION): n0 blocks
+    (2019) from t_in; at drop_t the part beyond n1 (2020) lifts off and fades, leaving its pencil outline (what the year
+    took) and a dashed teal tick where 2019 ended. With n1 >= n0 nothing lifts ('barely moved').
+    DropBar(x, y, n0, n1, s, t_in, mat, drop_t)  (x, y = the first block's front-face bottom-left); end_x(n)"""
+    z = 30
+
+    def __init__(self, x, y, n0, n1, s, t_in, mat, drop_t=None, gap=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n0, self.n1, self.s, self.mat, self.drop_t = x, y, n0, n1, s, mat, drop_t
+        self.gap = s * 0.05 if gap is None else gap
+        self.pitch = s + self.gap
+
+    def end_x(self, n):
+        i = int(math.floor(n - 1e-9))
+        return self.x + i * self.pitch + (n - i) * self.s
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.y - self.s * 2.4 - 200, self.end_x(max(self.n0, self.n1)) + self.s + 300,
+                                  self.y + 250)
+
+    def cues(self):
+        return [("slide", self.drop_t, 0.35, {})] if (self.sfx and self.drop_t and self.n1 < self.n0) else []
+
+    def _pieces(self, lo, hi):
+        out, i = [], int(math.floor(lo + 1e-9))
+        while i < hi - 1e-9:
+            a_, b_ = max(lo, i), min(hi, i + 1)
+            if b_ - a_ > 1e-6:
+                out.append((self.x + i * self.pitch + (a_ - i) * self.s, b_ - a_, i))
+            i += 1
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        dropped = self.drop_t is not None and t >= self.drop_t
+        keep = min(self.n0, self.n1) if dropped else self.n0
+        if self.n1 > self.n0 and dropped:
+            keep = self.n1
+        if dropped and self.n1 < self.n0:
+            for (xx, wf, i) in self._pieces(self.n1, self.n0):
+                draw_block(c, xx, self.y, s, "ghost", a, wfrac=wf)
+        # one ground shadow along the row (the lamp is up-left)
+        xe = self.end_x(keep)
+        Sh = skia.Path(); Sh.moveTo(self.x + s * 0.2, self.y); Sh.lineTo(xe + s * 0.45, self.y)
+        Sh.lineTo(xe + s * 0.45 + DEPTH[0] * s, self.y + s * 0.10); Sh.lineTo(self.x + s * 0.2, self.y + s * 0.10); Sh.close()
+        c.drawPath(Sh, paint((0, 0, 0), 0.12 * a, blur=s * 0.08))
+        pcs = self._pieces(0.0, keep)
+        for k, (xx, wf, i) in enumerate(pcs):
+            draw_block(c, xx, self.y, s, self.mat, a, wfrac=wf, seed=i, shadow=(k == len(pcs) - 1))
+        if dropped and self.n1 < self.n0:
+            u = ramp(t, self.drop_t, 0.7)
+            if u < 1:
+                lift = ease_out_cubic(u) * s * 1.1
+                for (xx, wf, i) in self._pieces(self.n1, self.n0):
+                    draw_block(c, xx, self.y - lift, s, self.mat, a * (1 - u), wfrac=wf, seed=i, shadow=False,
+                               outline=TEAL if u < 0.5 else None)
+            xe0 = self.end_x(self.n0) + DEPTH[0] * s * 0.5
+            dp = paint(TEAL, a * ramp(t, self.drop_t + 0.2, 0.3), stroke=max(5.0, s * 0.05))
+            dp.setPathEffect(skia.DashPathEffect.Make([s * 0.12, s * 0.08], 0))
+            c.drawLine(xe0, self.y + s * 0.18, xe0, self.y - s * 1.45, dp)
+
+
+class FilingPage(Item):
+    """(stage 4, 6C) A page of a filing, a RECREATION: a header and a sub in condensed caps, grey rows of body copy (no
+    filler words) above and below the ONE passage that is quoted, its words typeset in serif; a teal highlighter sweeps
+    over the passage, line by line, from hl_t. FilingPage(x, y, w, h, t_in, header, sub, quote_lines, hl_t, rot=0.0,
+    size=74)  (x, y = centre top)"""
+    z = 12
+
+    def __init__(self, x, y, w, h, t_in, header, sub, quote_lines, hl_t, rot=0.0, size=74, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.header, self.sub, self.q = x, y, w, h, header, sub, quote_lines
+        self.hl_t, self.rot, self.size = hl_t, rot, size
+        self.L = x - w / 2 + 100
+        self.q0 = y + 300 + 3 * 74 + 40                # the quote's first baseline (after three grey rows)
+
+    def q_y(self, i):
+        return self.q0 + i * self.size * 1.32
+
+    def texts_for_check(self, res):
+        out = [(self.header, 84, "cond", (self.L + kit.text_width(res, self.header, 84, "cond", 0.06) / 2, self.y + 140)),
+               (self.sub, 70, "cond", (self.L + kit.text_width(res, self.sub, 70, "cond", 0.08) / 2, self.y + 230))]
+        for i, s_ in enumerate(self.q):
+            out.append((s_, self.size * 0.95, "cond", (self.L + kit.text_width(res, s_, self.size, "serif", 0.0) / 2, self.q_y(i))))
+        return out
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 300, self.y - 300, self.w + 600, self.h + 600)
+
+    def cues(self):
+        return [("marker", self.hl_t, 0.4, {})] if (self.sfx and self.hl_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y, self.w, self.h)
+        c.drawRect(R.makeOffset(22, 36), paint((0, 0, 0), 0.30 * a, blur=26))
+        c.drawRect(R, paint(PAPER, a))
+        L, Rr = self.L, R.right() - 100
+        draw_text(c, res, self.header, L, self.y + 140, 84, "cond", PAPER_INK, a, 0.06, "left")
+        draw_text(c, res, self.sub, L, self.y + 230, 70, "cond", MUTE, a, 0.08, "left")
+        c.drawLine(L, self.y + 270, Rr, self.y + 270, paint(PAPER_INK, 0.8 * a, stroke=6))
+        gp = paint((206, 206, 200), a, stroke=20)
+
+        def rows(y0, n, seed):
+            for k in range(n):
+                yy = y0 + k * 74
+                wfrac = 1.0 if (k % 4) != 3 else 0.55 + 0.25 * _hash(seed + k)
+                c.drawLine(L, yy, L + (Rr - L) * wfrac * (0.94 + 0.06 * _hash(seed * 7 + k)), yy, gp)
+        rows(self.y + 330, 3, 3)
+        nq = len(self.q)
+        for i, s_ in enumerate(self.q):
+            yb = self.q_y(i)
+            u = ease_out_cubic(ramp(t, self.hl_t + 0.30 * i, 0.4))
+            if u > 0:
+                wq = kit.text_width(res, s_, self.size, "serif", 0.0)
+                hp = paint(TEAL, 0.32 * a); hp.setBlendMode(skia.BlendMode.kMultiply)
+                c.drawRect(skia.Rect.MakeLTRB(L - 18, yb - self.size * 0.80, L - 18 + (wq + 36) * u, yb + self.size * 0.22), hp)
+            draw_text(c, res, s_, L, yb, self.size, "serif", PAPER_INK, a, 0.0, "left")
+        y_after = self.q_y(nq - 1) + 110
+        n_after = int(max(0, (R.bottom() - 90 - y_after) // 74)) + 1
+        rows(y_after, n_after, 11)
+        for (tx, ty, rr) in ((R.left() + 60, self.y - 10, -14), (R.right() - 60, self.y - 10, 12)):
+            c.save(); c.translate(tx, ty); c.rotate(rr)
+            c.drawRect(skia.Rect.MakeXYWH(-150, -45, 300, 90), paint(TAPE, 0.78 * a))
+            c.restore()
+        c.restore()
+
+
+class SaleColumn(Item):
+    """(stage 4, 6D) ONE SALE split three ways, a column of slabs in cabinet view (ILLUSTRATIVE, no figures): from the
+    bottom, segs=[(mat, label, lit_t)] (here COSTS grey card, MCDONALD'S CUT teal, OWNER'S MARGIN basswood), pale until
+    lit; states=[(t, [h per seg])]: the heights glide to each state over 0.7 s; when the column grows a dashed pencil
+    line keeps the first state's top. Labels sit right of their slabs, pale until lit.
+    SaleColumn(x, base, w, t_in, segs, states, size=92)  (x = the front face's left, base = its bottom)"""
+    z = 30
+
+    def __init__(self, x, base, w, t_in, segs, states, size=92, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.base, self.w, self.segs, self.states, self.size = x, base, w, segs, sorted(states, key=lambda q: q[0]), size
+
+    def heights(self, t):
+        hs = list(self.states[0][1])
+        for k in range(1, len(self.states)):
+            tk, h1 = self.states[k]
+            u = ease_in_out(ramp(t, tk, 0.7))
+            if u <= 0:
+                break
+            hs = [a_ + (b_ - a_) * u for a_, b_ in zip(hs, h1)]
+        return hs
+
+    def label_pos(self, i, hs):
+        y0 = self.base - sum(hs[:i])
+        return self.x + self.w * (1 + DEPTH[0] * 0.6) + 70, y0 - hs[i] / 2 + self.size * 0.36
+
+    def texts_for_check(self, res):
+        hs = self.states[-1][1]
+        out = []
+        for i, (mat, lab, lt) in enumerate(self.segs):
+            x_, y_ = self.label_pos(i, hs)
+            out.append((lab, self.size, "cond", (x_ + kit.text_width(res, lab, self.size, "cond", 0.05) / 2, y_)))
+        return out
+
+    def bounds(self, res):
+        H = max(sum(h) for _, h in self.states)
+        return skia.Rect.MakeLTRB(self.x - 200, self.base - H - 400, self.x + self.w + 2200, self.base + 250)
+
+    def cues(self):
+        out = [("pop", lt, 0.35, {}) for (_, _, lt) in self.segs if lt > 0.05]
+        out += [("slide", tk, 0.35, {}) for (tk, _) in self.states[1:]]
+        return out if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        hs = self.heights(t)
+        H, H0 = sum(hs), sum(self.states[0][1])
+        w = self.w
+        dx, dy = DEPTH[0] * w * 0.6, DEPTH[1] * w * 0.6
+        c.drawRect(skia.Rect.MakeLTRB(self.x + w * 0.3, self.base - 10, self.x + w + H * 0.25, self.base + 30),
+                   paint((0, 0, 0), 0.14 * a, blur=20))
+        y = self.base
+        for i, (mat, lab, lt) in enumerate(self.segs):
+            h = hs[i]
+            lit = t >= lt
+            m = mat if lit else "dim"
+            front, top, side, edge = MATS[m]
+            F_ = skia.Rect.MakeLTRB(self.x, y - h, self.x + w, y)
+            S_ = skia.Path(); S_.moveTo(self.x + w, y); S_.lineTo(self.x + w + dx, y + dy); S_.lineTo(self.x + w + dx, y - h + dy)
+            S_.lineTo(self.x + w, y - h); S_.close()
+            c.drawPath(S_, paint(side, a)); c.drawRect(F_, paint(front, a))
+            if m == "wood":
+                for k in range(3):
+                    yy = y - h * (0.25 + 0.25 * k)
+                    c.drawLine(self.x + 8, yy, self.x + w - 8, yy + 4 * (_hash(k + i) - 0.5), paint(WOOD_DK, 0.3 * a, stroke=3))
+            ep = paint(_shade(side, 0.8), 0.6 * a, stroke=3)
+            c.drawRect(F_, ep); c.drawPath(S_, ep)
+            c.drawLine(self.x, y - h, self.x + w, y - h, paint(edge, 0.9 * a, stroke=4))
+            v = ramp(t, lt, 0.3)
+            col = tuple(int(DIMTXT[j] + ((TEAL_DEEP if mat == "teal" else WOOD_INK if mat == "wood" else INK)[j] - DIMTXT[j]) * v)
+                        for j in range(3))
+            lx, ly = self.label_pos(i, hs)
+            c.drawLine(self.x + w + dx + 12, y - h / 2, lx - 22, y - h / 2, paint(GHOST if not lit else MUTE, 0.9 * a, stroke=4))
+            draw_text(c, res, lab, lx, ly, self.size, "cond", col, a, 0.05, "left")
+            y -= h
+        T_ = _slab_path(self.x, y, self.x + w, y, dx, dy)
+        front, top, side, edge = MATS[self.segs[-1][0] if t >= self.segs[-1][2] else "dim"]
+        c.drawPath(T_, paint(top, a)); c.drawPath(T_, paint(_shade(side, 0.8), 0.6 * a, stroke=3))
+        if H > H0 + 4:
+            dp = paint(MUTE, a * ramp(t, self.states[1][0], 0.3), stroke=5)
+            dp.setPathEffect(skia.DashPathEffect.Make([18.0, 12.0], 0))
+            c.drawLine(self.x - 40, self.base - H0, self.x + w + dx + 20, self.base - H0, dp)
+
+
+class Disc(Item):
+    """(stage 4, 6E) A round disc of grey card seen from above (= 100 %), its edge lit by the lamp; a wedge of `frac`
+    from 12 o'clock, clockwise, set in white foam at lit_t (it sweeps in over 0.6 s, raised, teal laser cuts along its
+    edges); faint pencil spokes every 10 %. Disc(x, y, r, t_in, frac, lit_t, mat='white')"""
+    z = 30
+
+    def __init__(self, x, y, r, t_in, frac, lit_t, mat="white", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.frac, self.lit_t, self.mat = x, y, r, frac, lit_t, mat
+
+    def bounds(self, res):
+        R = self.r * 1.4 + 200
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def cues(self):
+        return [("slide", self.lit_t, 0.4, {})] if (self.sfx and self.lit_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.07, y + r * 0.10, r, paint((0, 0, 0), 0.26 * a, blur=r * 0.06))
+        c.drawCircle(x + r * 0.015, y + r * 0.035, r, paint((120, 122, 126), a))           # the card's cut edge
+        c.drawCircle(x, y, r, paint((196, 198, 199), a))
+        sp = paint((172, 174, 176), 0.9 * a, stroke=4)
+        for k in range(10):
+            ang = -math.pi / 2 + 2 * math.pi * k / 10
+            c.drawLine(x + math.cos(ang) * r * 0.10, y + math.sin(ang) * r * 0.10, x + math.cos(ang) * r * 0.97,
+                       y + math.sin(ang) * r * 0.97, sp)
+        c.drawCircle(x, y, r, paint((150, 152, 156), a, stroke=6))
+        u = ease_out_cubic(ramp(t, self.lit_t, 0.6))
+        if u <= 0:
+            return
+        sweep = 360.0 * self.frac * u
+        lift = r * 0.035 * u
+        W_ = skia.Path(); W_.moveTo(x, y); W_.arcTo(skia.Rect.MakeLTRB(x - r, y - r, x + r, y + r), -90, sweep, False); W_.close()
+        c.save(); c.translate(lift * 1.2, lift * 1.6)
+        c.drawPath(W_, paint((0, 0, 0), 0.22 * a, blur=r * 0.03))
+        c.restore()
+        c.save(); c.translate(-lift * 0.4, -lift * 0.6)
+        front = MATS[self.mat][0]
+        c.drawPath(W_, paint(front, a))
+        c.drawPath(W_, paint(TEAL, a, stroke=max(6.0, r * 0.022)))
+        c.restore()
+
+
+class LessonTab(Item):
+    """(stage 4, 6E-6F) A small black acrylic plate for one lesson: an engraved numeral and a short title. A pale ghost
+    plate from t_in (laid out), the plate set at on_t, its numeral turning teal at lit_t (a soft pop).
+    LessonTab(x, y, w, h, t_in, num, title, on_t, lit_t)  (x, y = top-left)"""
+    z = 32
+
+    def __init__(self, x, y, w, h, t_in, num, title, on_t, lit_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.num, self.title, self.on_t, self.lit_t = x, y, w, h, num, title, on_t, lit_t
+        self.nsize, self.tsize = h * 0.78, min(h * 0.50, 110)
+
+    def _tx(self, res):
+        return self.x + self.h * 0.30 + kit.text_width(res, self.num, self.nsize, "cond", 0.02) + self.h * 0.28
+
+    def texts_for_check(self, res):
+        tx = self._tx(res)
+        ts = min(self.tsize, kit.fit(res, self.title, self.x + self.w - self.h * 0.25 - tx, "cond", 0.06))
+        return [(self.num, self.nsize, "cond", (self.x + self.h * 0.30 + kit.text_width(res, self.num, self.nsize, "cond", 0.02) / 2,
+                                                self.y + self.h / 2 + self.nsize * 0.36)),
+                (self.title, ts, "cond", (tx + kit.text_width(res, self.title, ts, "cond", 0.06) / 2, self.y + self.h / 2 + ts * 0.36))]
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - 200, self.w + 400, self.h + 400)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.35, {})] if (self.sfx and self.lit_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        on = ramp(t, self.on_t, 0.35)
+        R = skia.Rect.MakeXYWH(self.x, self.y, self.w, self.h)
+        if on < 1:
+            gp = paint(GHOST, a * (1 - on), stroke=6); gp.setPathEffect(skia.DashPathEffect.Make([22.0, 14.0], 0))
+            c.drawRoundRect(R, 26, 26, gp)
+            draw_text(c, res, self.num, self.x + self.h * 0.30, self.y + self.h / 2 + self.nsize * 0.36, self.nsize, "cond",
+                      DIMTXT, a * (1 - on), 0.02, "left")
+            tx = self._tx(res)
+            ts = min(self.tsize, kit.fit(res, self.title, self.x + self.w - self.h * 0.25 - tx, "cond", 0.06))
+            draw_text(c, res, self.title, tx, self.y + self.h / 2 + ts * 0.36, ts, "cond", DIMTXT, a * (1 - on), 0.06, "left")
+        if on <= 0:
+            return
+        b = a * on
+        c.drawRoundRect(R.makeOffset(16, 24), 26, 26, paint((0, 0, 0), 0.35 * b, blur=16))
+        c.drawRoundRect(R, 26, 26, paint(PLATE, b))
+        c.drawRoundRect(R.makeInset(16, 16), 16, 16, paint(PLATE_HI, 0.8 * b, stroke=3))
+        lit = ramp(t, self.lit_t, 0.3)
+        ncol = tuple(int(PLATE_MUTE[j] + (TEAL[j] - PLATE_MUTE[j]) * lit) for j in range(3))
+        draw_text(c, res, self.num, self.x + self.h * 0.30, self.y + self.h / 2 + self.nsize * 0.36, self.nsize, "cond", ncol, b,
+                  0.02, "left")
+        tx = self._tx(res)
+        ts = min(self.tsize, kit.fit(res, self.title, self.x + self.w - self.h * 0.25 - tx, "cond", 0.06))
+        draw_text(c, res, self.title, tx, self.y + self.h / 2 + ts * 0.36, ts, "cond", PLATE_INK if lit > 0.5 else PLATE_MUTE, b,
+                  0.06, "left")
+        if lit > 0:
+            c.drawCircle(self.x + self.w - self.h * 0.22, self.y + self.h * 0.24, self.h * 0.06, paint(TEAL_HI, b * lit))
+            c.drawCircle(self.x + self.w - self.h * 0.22, self.y + self.h * 0.24, self.h * 0.16, paint(TEAL, 0.35 * b * lit, blur=12))
+
+
+class MonthBars(Item):
+    """(stage 4, 6F) An example year (no figures): 12 thin basswood columns of income, one a month, laid out in pencil
+    from t_in and set up at rise_t (a sweep left to right). MonthBars(x, base, w, pitch, heights, t_in, rise_t)
+    top(i) -> (x of the column's centre, y of its top)"""
+    z = 30
+
+    def __init__(self, x, base, w, pitch, heights, t_in, rise_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.base, self.w, self.pitch, self.hs, self.rise_t = x, base, w, pitch, list(heights), rise_t
+
+    def top(self, i):
+        return self.x + i * self.pitch + self.w / 2, self.base - self.hs[i]
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.base - max(self.hs) - 300, self.x + 12 * self.pitch + 300, self.base + 250)
+
+    def cues(self):
+        return [("ticks", self.rise_t, 0.35, {})] if (self.sfx and self.rise_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w = self.w
+        dx, dy = DEPTH[0] * w, DEPTH[1] * w
+        c.drawLine(self.x - 30, self.base + 4, self.x + 11 * self.pitch + w + 50, self.base + 4, paint(GHOST, a, stroke=5))
+        for i, h0 in enumerate(self.hs):
+            x0 = self.x + i * self.pitch
+            u = ease_out_cubic(ramp(t, self.rise_t + 0.05 * i, 0.4))
+            h = h0 * u
+            if u < 1:
+                gp = paint(GHOST, a, stroke=4); gp.setPathEffect(skia.DashPathEffect.Make([12.0, 9.0], 0))
+                c.drawRect(skia.Rect.MakeLTRB(x0, self.base - h0, x0 + w, self.base), gp)
+            if h <= 1:
+                continue
+            F_ = skia.Rect.MakeLTRB(x0, self.base - h, x0 + w, self.base)
+            S_ = skia.Path(); S_.moveTo(x0 + w, self.base); S_.lineTo(x0 + w + dx, self.base + dy); S_.lineTo(x0 + w + dx, self.base - h + dy)
+            S_.lineTo(x0 + w, self.base - h); S_.close()
+            T_ = _slab_path(x0, self.base - h, x0 + w, self.base - h, dx, dy)
+            c.drawRect(skia.Rect.MakeLTRB(x0 + w, self.base - 6, x0 + w + h * 0.22, self.base + 12), paint((0, 0, 0), 0.12 * a, blur=8))
+            c.drawPath(S_, paint(WOOD_DK, a)); c.drawRect(F_, paint(WOOD, a)); c.drawPath(T_, paint(WOOD_HI, a))
+            ep = paint(_shade(WOOD_DK, 0.8), 0.6 * a, stroke=3)
+            c.drawRect(F_, ep); c.drawPath(S_, ep); c.drawPath(T_, ep)
+
+
+class CostSlabs(Item):
+    """(stage 4, 6F) Fixed costs as grey-card slabs stacked from a base, each sliding in from the right at its t with its
+    label on its face (pale outlines wait from t_in). CostSlabs(x, base, w, t_in, slabs=[(label, h, t)], size=84)"""
+    z = 31
+
+    def __init__(self, x, base, w, t_in, slabs, size=84, side=False, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.base, self.w, self.slabs, self.size, self.side = x, base, w, slabs, size, side
+
+    def _lab(self, res, lab, h, y):
+        """(label size, centre x, baseline y): on the slab's face, or (side=True) beside the stack, in graphite"""
+        if self.side:
+            sz = self.size
+            return sz, self.x + self.w * (1 + DEPTH[0] * 0.4) + 40 + kit.text_width(res, lab, sz, "cond", 0.06) / 2, y - h / 2 + sz * 0.36
+        sz = min(self.size, h * 0.62)
+        return sz, self.x + self.w / 2, y - h / 2 + sz * 0.36
+
+    def texts_for_check(self, res):
+        out, y = [], self.base
+        for (lab, h, tt) in self.slabs:
+            sz, cx_, yb = self._lab(res, lab, h, y)
+            out.append((lab, sz, "cond", (cx_, yb)))
+            y -= h
+        return out
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.base - sum(h for _, h, _ in self.slabs) - 300, self.x + self.w + 700,
+                                  self.base + 250)
+
+    def cues(self):
+        return [("slide", tt, 0.3, {}) for (_, _, tt) in self.slabs if tt > 0.05] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        y = self.base
+        w = self.w
+        dx, dy = DEPTH[0] * w * 0.4, DEPTH[1] * w * 0.4
+        for (lab, h, tt) in self.slabs:
+            gp = paint(GHOST, a, stroke=4); gp.setPathEffect(skia.DashPathEffect.Make([12.0, 9.0], 0))
+            c.drawRect(skia.Rect.MakeLTRB(self.x, y - h, self.x + w, y), gp)
+            u = ease_out_cubic(ramp(t, tt, 0.45))
+            if u > 0:
+                off = (1 - u) * 500
+                x0 = self.x + off
+                F_ = skia.Rect.MakeLTRB(x0, y - h + 3, x0 + w, y)
+                T_ = _slab_path(x0, y - h + 3, x0 + w, y - h + 3, dx, dy)
+                S_ = skia.Path(); S_.moveTo(x0 + w, y); S_.lineTo(x0 + w + dx, y + dy); S_.lineTo(x0 + w + dx, y - h + 3 + dy)
+                S_.lineTo(x0 + w, y - h + 3); S_.close()
+                front, top, side, edge = MATS["grey"]
+                b = a * min(1.0, u * 2)
+                c.drawPath(S_, paint(side, b)); c.drawRect(F_, paint(front, b)); c.drawPath(T_, paint(top, b))
+                c.drawRect(F_, paint(_shade(side, 0.8), 0.6 * b, stroke=3))
+                sz, cx_, yb = self._lab(res, lab, h, y)
+                if self.side:
+                    draw_text(c, res, lab, cx_ + off, yb, sz, "cond", INK, b, 0.06, "center")
+                else:
+                    draw_text(c, res, lab, x0 + w / 2, yb, sz, "cond", (255, 255, 255), b, 0.06, "center")
+            y -= h
+
+
+class RouteRun(Item):
+    """(stage 4, the finale) A glow of teal light running the whole route (the road) from arc length s0 to s1 over dur,
+    seen from far away: every lot passed once more; behind it the route stays lit brighter (a teal line size * 0.22
+    wide). RouteRun(board, s0, s1, t_in, dur, size=900)"""
+    z = 97
+
+    def __init__(self, board, s0, s1, t_in, dur, size=900, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.board, self.s0, self.s1, self.dur, self.size = board, s0, s1, dur, size
+
+    def bounds(self, res):
+        return None
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0:
+            return
+        b = self.board
+        head = self.s0 + (self.s1 - self.s0) * ease_in_out(u)
+        lp = paint(TEAL_HI, 0.85 * self.fade(t), stroke=self.size * 0.22); lp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(_poly_path(b.path, self.s0, head, b.cum), lp)
+        fade = 1.0 - ramp(t, self.t_in + self.dur, 0.8)
+        if fade <= 0:
+            return
+        tail = max(self.s0, head - (self.s1 - self.s0) * 0.12)
+        path = _poly_path(b.path, tail, head, b.cum)
+        gp = paint(TEAL, 0.45 * fade, stroke=self.size * 0.9, blur=self.size * 0.5); gp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(path, gp)
+        hp = paint(TEAL_HI, 0.95 * fade, stroke=self.size * 0.24); hp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(path, hp)
+        hx, hy = b.point(head)
+        c.drawCircle(hx, hy, self.size * 0.9, paint(TEAL_HI, 0.55 * fade, blur=self.size * 0.45))
+        c.drawCircle(hx, hy, self.size * 0.28, paint((255, 255, 255), 0.9 * fade))
+
+
+class LotGlow(Item):
+    """(stage 4, the finale) Teal outlines glowing round some lots, seen from far away (the lots a line is about), with
+    an optional pulse at pulse_t. rects=[(x, y, w, h)] (centres). LotGlow(rects, t_in, t_out=None, width=150)"""
+    z = 96
+
+    def __init__(self, rects, t_in, t_out=None, width=150, dur=0.5, pulse_t=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.rects, self.wd, self.dur, self.pulse_t = list(rects), width, dur, pulse_t
+
+    def bounds(self, res):
+        xs = [r[0] for r in self.rects]; ys = [r[1] for r in self.rects]
+        return skia.Rect.MakeLTRB(min(xs) - 4000, min(ys) - 3000, max(xs) + 4000, max(ys) + 3000)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ease_out_cubic(ramp(t, self.t_in, self.dur))
+        if a <= 0:
+            return
+        p = 0.0
+        if self.pulse_t is not None and t >= self.pulse_t:
+            v = ramp(t, self.pulse_t, 1.0)
+            p = math.sin(math.pi * v) if v < 1 else 0.0
+        for (x, y, w, h) in self.rects:
+            R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+            c.drawRoundRect(R, 120, 120, paint(TEAL_HI, (0.14 + 0.16 * p) * a))
+            c.drawRoundRect(R, 120, 120, paint(TEAL, (0.55 + 0.3 * p) * a, stroke=self.wd * (2.2 + 1.5 * p), blur=self.wd * 1.2))
+            c.drawRoundRect(R, 120, 120, paint(TEAL_HI, a, stroke=self.wd))

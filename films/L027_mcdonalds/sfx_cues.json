@@ -1,0 +1,1067 @@
+{
+ "duration": 481.217,
+ "cues": [
+  {
+   "type": "clacks",
+   "t": 5.83,
+   "gain": 0.15
+  },
+  {
+   "type": "roll",
+   "t": 11.967,
+   "gain": 0.12
+  },
+  {
+   "type": "marker",
+   "t": 14.667,
+   "gain": 0.1
+  },
+  {
+   "type": "marker",
+   "t": 15.267,
+   "gain": 0.1
+  },
+  {
+   "type": "card",
+   "t": 19.13,
+   "gain": 0.09
+  },
+  {
+   "type": "card",
+   "t": 22.476,
+   "gain": 0.13
+  },
+  {
+   "type": "roll",
+   "t": 25.0,
+   "gain": 0.12
+  },
+  {
+   "type": "roll",
+   "t": 35.6,
+   "gain": 0.06
+  },
+  {
+   "type": "clacks",
+   "t": 39.91,
+   "gain": 0.11
+  },
+  {
+   "type": "clacks",
+   "t": 44.084,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 46.133,
+   "gain": 0.06
+  },
+  {
+   "type": "card",
+   "t": 50.53,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 55.653,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 59.57,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 63.833,
+   "gain": 0.12
+  },
+  {
+   "type": "clacks",
+   "t": 66.845,
+   "gain": 0.15
+  },
+  {
+   "type": "pencil",
+   "t": 78.43,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 78.6,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 79.118,
+   "gain": 0.4
+  },
+  {
+   "type": "roll",
+   "t": 80.133,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 80.918,
+   "gain": 0.22
+  },
+  {
+   "type": "clacks",
+   "t": 82.43,
+   "gain": 0.14
+  },
+  {
+   "type": "roll",
+   "t": 93.4,
+   "gain": 0.06
+  },
+  {
+   "type": "roll",
+   "t": 103.633,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 104.84,
+   "gain": 0.22
+  },
+  {
+   "type": "card",
+   "t": 105.155,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 111.333,
+   "gain": 0.06
+  },
+  {
+   "type": "pop",
+   "t": 112.242,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 115.73,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 116.633,
+   "gain": 0.06
+  },
+  {
+   "type": "card",
+   "t": 117.95,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 120.966,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 123.5,
+   "gain": 0.06
+  },
+  {
+   "type": "clack",
+   "t": 124.4,
+   "gain": 0.3
+  },
+  {
+   "type": "card",
+   "t": 128.525,
+   "gain": 0.09
+  },
+  {
+   "type": "pencil",
+   "t": 131.8,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 132.0,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 132.498,
+   "gain": 0.4
+  },
+  {
+   "type": "roll",
+   "t": 133.5,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 134.298,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 134.9,
+   "gain": 0.06
+  },
+  {
+   "type": "winch",
+   "t": 139.049,
+   "gain": 0.15
+  },
+  {
+   "type": "winch",
+   "t": 141.707,
+   "gain": 0.15
+  },
+  {
+   "type": "roll",
+   "t": 143.267,
+   "gain": 0.06
+  },
+  {
+   "type": "marker",
+   "t": 143.357,
+   "gain": 0.2
+  },
+  {
+   "type": "marker",
+   "t": 143.99,
+   "gain": 0.1
+  },
+  {
+   "type": "winch",
+   "t": 144.157,
+   "gain": 0.15
+  },
+  {
+   "type": "marker",
+   "t": 148.226,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 151.667,
+   "gain": 0.12
+  },
+  {
+   "type": "thud",
+   "t": 155.184,
+   "gain": 0.3
+  },
+  {
+   "type": "thud",
+   "t": 156.09,
+   "gain": 0.3
+  },
+  {
+   "type": "thud",
+   "t": 157.21,
+   "gain": 0.3
+  },
+  {
+   "type": "card",
+   "t": 158.86,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 159.11,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 164.533,
+   "gain": 0.06
+  },
+  {
+   "type": "clacks",
+   "t": 170.741,
+   "gain": 0.14
+  },
+  {
+   "type": "pencil",
+   "t": 174.04,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 174.833,
+   "gain": 0.11
+  },
+  {
+   "type": "pencil",
+   "t": 175.18,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 175.767,
+   "gain": 0.06
+  },
+  {
+   "type": "card",
+   "t": 176.84,
+   "gain": 0.11
+  },
+  {
+   "type": "pop",
+   "t": 180.874,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 182.074,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 183.0,
+   "gain": 0.12
+  },
+  {
+   "type": "card",
+   "t": 183.304,
+   "gain": 0.22
+  },
+  {
+   "type": "card",
+   "t": 184.875,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 187.06,
+   "gain": 0.11
+  },
+  {
+   "type": "pencil",
+   "t": 193.34,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 193.533,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 194.05,
+   "gain": 0.4
+  },
+  {
+   "type": "roll",
+   "t": 195.067,
+   "gain": 0.2
+  },
+  {
+   "type": "card",
+   "t": 195.55,
+   "gain": 0.18
+  },
+  {
+   "type": "pop",
+   "t": 195.85,
+   "gain": 0.22
+  },
+  {
+   "type": "card",
+   "t": 197.675,
+   "gain": 0.09
+  },
+  {
+   "type": "card",
+   "t": 198.325,
+   "gain": 0.09
+  },
+  {
+   "type": "card",
+   "t": 199.195,
+   "gain": 0.09
+  },
+  {
+   "type": "pencil",
+   "t": 202.59,
+   "gain": 0.11
+  },
+  {
+   "type": "pencil",
+   "t": 205.73,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 207.233,
+   "gain": 0.12
+  },
+  {
+   "type": "card",
+   "t": 211.274,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 213.396,
+   "gain": 0.13
+  },
+  {
+   "type": "marker",
+   "t": 215.151,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 218.433,
+   "gain": 0.06
+  },
+  {
+   "type": "clacks",
+   "t": 221.75,
+   "gain": 0.12
+  },
+  {
+   "type": "clacks",
+   "t": 225.002,
+   "gain": 0.12
+  },
+  {
+   "type": "pencil",
+   "t": 227.95,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 230.667,
+   "gain": 0.06
+  },
+  {
+   "type": "clacks",
+   "t": 233.404,
+   "gain": 0.15
+  },
+  {
+   "type": "clacks",
+   "t": 235.858,
+   "gain": 0.15
+  },
+  {
+   "type": "card",
+   "t": 238.11,
+   "gain": 0.11
+  },
+  {
+   "type": "clacks",
+   "t": 239.005,
+   "gain": 0.15
+  },
+  {
+   "type": "card",
+   "t": 241.53,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 242.067,
+   "gain": 0.06
+  },
+  {
+   "type": "roll",
+   "t": 249.333,
+   "gain": 0.12
+  },
+  {
+   "type": "toycar",
+   "t": 251.412,
+   "gain": 0.15
+  },
+  {
+   "type": "pop",
+   "t": 254.233,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 258.255,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 259.15,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 259.81,
+   "gain": 0.22
+  },
+  {
+   "type": "pencil",
+   "t": 263.57,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 264.167,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 264.677,
+   "gain": 0.4
+  },
+  {
+   "type": "roll",
+   "t": 265.667,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 266.477,
+   "gain": 0.22
+  },
+  {
+   "type": "card",
+   "t": 266.972,
+   "gain": 0.09
+  },
+  {
+   "type": "roll",
+   "t": 267.067,
+   "gain": 0.06
+  },
+  {
+   "type": "liner",
+   "t": 271.84,
+   "gain": 0.14
+  },
+  {
+   "type": "roll",
+   "t": 277.767,
+   "gain": 0.06
+  },
+  {
+   "type": "marker",
+   "t": 281.315,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "t": 282.753,
+   "gain": 0.24
+  },
+  {
+   "type": "marker",
+   "t": 283.23,
+   "gain": 0.1
+  },
+  {
+   "type": "marker",
+   "t": 285.968,
+   "gain": 0.1
+  },
+  {
+   "type": "marker",
+   "t": 288.765,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "t": 289.49,
+   "gain": 0.24
+  },
+  {
+   "type": "marker",
+   "t": 290.75,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "t": 292.856,
+   "gain": 0.24
+  },
+  {
+   "type": "roll",
+   "t": 295.6,
+   "gain": 0.06
+  },
+  {
+   "type": "till",
+   "t": 295.657,
+   "gain": 0.28
+  },
+  {
+   "type": "till",
+   "t": 299.178,
+   "gain": 0.14
+  },
+  {
+   "type": "till",
+   "t": 300.77,
+   "gain": 0.14
+  },
+  {
+   "type": "till",
+   "t": 301.245,
+   "gain": 0.14
+  },
+  {
+   "type": "till",
+   "t": 303.95,
+   "gain": 0.14
+  },
+  {
+   "type": "till",
+   "t": 306.415,
+   "gain": 0.14
+  },
+  {
+   "type": "card",
+   "t": 307.67,
+   "gain": 0.09
+  },
+  {
+   "type": "till",
+   "t": 310.53,
+   "gain": 0.14
+  },
+  {
+   "type": "till",
+   "t": 311.01,
+   "gain": 0.14
+  },
+  {
+   "type": "till",
+   "t": 311.565,
+   "gain": 0.14
+  },
+  {
+   "type": "liner",
+   "t": 312.049,
+   "gain": 0.14
+  },
+  {
+   "type": "roll",
+   "t": 314.0,
+   "gain": 0.12
+  },
+  {
+   "type": "liner",
+   "t": 317.175,
+   "gain": 0.1
+  },
+  {
+   "type": "liner",
+   "t": 320.686,
+   "gain": 0.1
+  },
+  {
+   "type": "liner",
+   "t": 323.35,
+   "gain": 0.1
+  },
+  {
+   "type": "liner",
+   "t": 327.264,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 329.967,
+   "gain": 0.06
+  },
+  {
+   "type": "clacks",
+   "t": 334.66,
+   "gain": 0.1
+  },
+  {
+   "type": "card",
+   "t": 336.73,
+   "gain": 0.1
+  },
+  {
+   "type": "punch",
+   "t": 337.554,
+   "gain": 0.36
+  },
+  {
+   "type": "pop",
+   "t": 338.189,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 339.467,
+   "gain": 0.2
+  },
+  {
+   "type": "clack",
+   "t": 342.17,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 342.45,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 342.73,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 343.63,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 345.37,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 345.95,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 346.97,
+   "gain": 0.24
+  },
+  {
+   "type": "clack",
+   "t": 348.23,
+   "gain": 0.24
+  },
+  {
+   "type": "pencil",
+   "t": 352.803,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "t": 354.23,
+   "gain": 0.22
+  },
+  {
+   "type": "pencil",
+   "t": 355.985,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 356.3,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 356.809,
+   "gain": 0.4
+  },
+  {
+   "type": "roll",
+   "t": 357.8,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 358.609,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 359.2,
+   "gain": 0.06
+  },
+  {
+   "type": "lift",
+   "t": 364.355,
+   "gain": 0.3
+  },
+  {
+   "type": "lift",
+   "t": 367.17,
+   "gain": 0.3
+  },
+  {
+   "type": "lift",
+   "t": 371.995,
+   "gain": 0.3
+  },
+  {
+   "type": "lift",
+   "t": 374.419,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 377.04,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 378.067,
+   "gain": 0.06
+  },
+  {
+   "type": "clacks",
+   "t": 379.69,
+   "gain": 0.15
+  },
+  {
+   "type": "clacks",
+   "t": 380.13,
+   "gain": 0.15
+  },
+  {
+   "type": "clacks",
+   "t": 380.57,
+   "gain": 0.15
+  },
+  {
+   "type": "pop",
+   "t": 381.456,
+   "gain": 0.22
+  },
+  {
+   "type": "card",
+   "t": 383.57,
+   "gain": 0.11
+  },
+  {
+   "type": "clacks",
+   "t": 385.05,
+   "gain": 0.15
+  },
+  {
+   "type": "roll",
+   "t": 390.033,
+   "gain": 0.12
+  },
+  {
+   "type": "card",
+   "t": 392.215,
+   "gain": 0.09
+  },
+  {
+   "type": "marker",
+   "t": 393.451,
+   "gain": 0.11
+  },
+  {
+   "type": "pop",
+   "t": 395.64,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 400.69,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 404.925,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 407.294,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 409.759,
+   "gain": 0.22
+  },
+  {
+   "type": "roll",
+   "t": 409.867,
+   "gain": 0.12
+  },
+  {
+   "type": "pop",
+   "t": 412.39,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 414.27,
+   "gain": 0.22
+  },
+  {
+   "type": "card",
+   "t": 415.31,
+   "gain": 0.09
+  },
+  {
+   "type": "card",
+   "t": 416.13,
+   "gain": 0.12
+  },
+  {
+   "type": "card",
+   "t": 417.51,
+   "gain": 0.12
+  },
+  {
+   "type": "pop",
+   "t": 420.81,
+   "gain": 0.24
+  },
+  {
+   "type": "pencil",
+   "t": 423.91,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 425.1,
+   "gain": 0.12
+  },
+  {
+   "type": "pop",
+   "t": 428.936,
+   "gain": 0.24
+  },
+  {
+   "type": "card",
+   "t": 433.41,
+   "gain": 0.12
+  },
+  {
+   "type": "card",
+   "t": 435.305,
+   "gain": 0.12
+  },
+  {
+   "type": "liner",
+   "t": 437.861,
+   "gain": 0.14
+  },
+  {
+   "type": "card",
+   "t": 439.161,
+   "gain": 0.09
+  },
+  {
+   "type": "roll",
+   "t": 440.0,
+   "gain": 0.12
+  },
+  {
+   "type": "clacks",
+   "t": 440.061,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 440.611,
+   "gain": 0.24
+  },
+  {
+   "type": "pencil",
+   "t": 442.45,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 446.27,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 446.831,
+   "gain": 0.11
+  },
+  {
+   "type": "card",
+   "t": 447.29,
+   "gain": 0.11
+  },
+  {
+   "type": "roll",
+   "t": 448.633,
+   "gain": 0.12
+  },
+  {
+   "type": "pop",
+   "t": 449.209,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 451.855,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 452.665,
+   "gain": 0.24
+  },
+  {
+   "type": "pop",
+   "t": 453.535,
+   "gain": 0.24
+  },
+  {
+   "type": "liner",
+   "t": 457.839,
+   "gain": 0.1
+  },
+  {
+   "type": "liner",
+   "t": 458.99,
+   "gain": 0.1
+  },
+  {
+   "type": "pencil",
+   "t": 461.77,
+   "gain": 0.1
+  },
+  {
+   "type": "roll",
+   "t": 462.2,
+   "gain": 0.06
+  },
+  {
+   "type": "laser",
+   "t": 462.717,
+   "gain": 0.4
+  },
+  {
+   "type": "riser",
+   "t": 463.467,
+   "gain": 0.14,
+   "dur": 1.7
+  },
+  {
+   "type": "roll",
+   "t": 463.633,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 466.367,
+   "gain": 0.2
+  },
+  {
+   "type": "glint",
+   "t": 468.067,
+   "gain": 0.12
+  },
+  {
+   "type": "pop",
+   "t": 469.83,
+   "gain": 0.2
+  },
+  {
+   "type": "clack",
+   "t": 472.296,
+   "gain": 0.16
+  }
+ ],
+ "room_tone": []
+}

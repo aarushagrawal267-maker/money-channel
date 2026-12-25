@@ -1,0 +1,802 @@
+{
+ "id": "L027_mcdonalds",
+ "film": true,
+ "format": "long",
+ "title": "How McDonald's Really Makes Money",
+ "description": "How does McDonald's really make money? Its 2025 annual report shows McDonald's collected $10.4 billion in rent from its franchisees, more than it earned in royalties ($6.0 billion). This McDonald's business model breakdown follows the money: who runs its 45,356 restaurants (about 95% franchised), rent vs royalties vs its own restaurants, restaurant margins of about 84% vs 15%, the land and buildings it owns, one example restaurant's payments worked out line by line, why rent held up in 2020, the value-menu tension with franchisees, and three money lessons.\n\nNotes: figures are from McDonald's 10-K filings (2025, end of 2025) unless stated; \"margin\" = restaurant margin as defined in the 10-K. The $4 million restaurant is an illustrative example (the US franchised average is about $3.99 million); the ~10% rent rate is an estimate (US franchise fees were 14.2% of US franchisee sales in 2025, minus a 4% royalty); real rent varies widely by site. Fee terms come from summaries of McDonald's Franchise Disclosure Document. The Sonneborn quote is widely attributed, but no primary record of the exact words has been found. The value-menu section reports the franchisee group's warning and McDonald's response. The site model, blocks and figures are drawn for this video; the 10-K table, risk-factor page and franchise terms shown are recreations, not images of the documents.\n\nSources:\n- McDonald's Form 10-K for 2025 (filed Feb 24, 2026): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm\n- McDonald's 10-K for 2022 (rents and own-restaurant sales, 2020-2022): https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm\n- McDonald's 10-K for 2020 (2019 vs 2020): https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm\n- Restaurant Dive, royalty on new US restaurants 4% to 5% (Sept 22, 2023): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/\n- Entrepreneur, McDonald's franchise listing (FDD summary, data as of Jul 31, 2024): https://www.entrepreneur.com/franchises/mcdonalds/282570\n- CNBC, franchisee group on the $5 meal deal (May 21, 2024): https://www.cnbc.com/2024/05/21/mcdonalds-franchisee-group-value-meal.html\n- Fortune, Extra Value Meals (Sept 2, 2025): https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/\n- McDonald's Q3 2025 earnings call (Nov 5, 2025): https://www.fool.com/earnings/call-transcripts/2025/11/05/mcdonalds-mcd-q3-2025-earnings-call-transcript\n- Ray Kroc, Grinding It Out (1977); Harry J. Sonneborn: https://en.wikipedia.org/wiki/Harry_J._Sonneborn\n\nFor education only. Not financial or investment advice. Not affiliated with McDonald's.\n\n#mcdonalds #businessmodel #franchise #realestate #business",
+ "tags": [
+  "how mcdonalds makes money",
+  "mcdonalds business model",
+  "mcdonalds real estate",
+  "mcdonalds franchise",
+  "mcdonalds rent",
+  "franchise royalty",
+  "business breakdown",
+  "how franchises work",
+  "harry sonneborn",
+  "mcdonalds value menu",
+  "business model explained",
+  "real estate business"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo gana dinero McDonald's realmente",
+   "summary": "McDonald's cobró más de 10.000 millones de dólares en alquiler a sus franquiciados en 2025, más que en regalías. Con su informe anual explicamos el modelo de negocio: el 95% de restaurantes franquiciados, alquiler frente a regalías, márgenes del 84% frente al 15%, los terrenos que posee, los pagos de un restaurante de ejemplo, los riesgos y tres lecciones de dinero."
+  },
+  "pt": {
+   "title": "Como o McDonald's realmente ganha dinheiro",
+   "summary": "O McDonald's recebeu mais de US$ 10 bilhões em aluguel dos franqueados em 2025, mais do que em royalties. Com o relatório anual, explicamos o modelo de negócio: 95% de restaurantes franqueados, aluguel vs royalties, margens de 84% vs 15%, os terrenos que possui, os pagamentos de um restaurante de exemplo, os riscos e três lições de dinheiro."
+  },
+  "hi": {
+   "title": "McDonald's असल में पैसे कैसे कमाता है",
+   "summary": "2025 में McDonald's ने अपने फ्रैंचाइज़ी से 10 अरब डॉलर से ज़्यादा किराया वसूला, जो रॉयल्टी से भी ज़्यादा है। सालाना रिपोर्ट से समझिए बिज़नेस मॉडल: 95% रेस्टोरेंट फ्रैंचाइज़्ड, किराया बनाम रॉयल्टी, 84% बनाम 15% मार्जिन, ज़मीन और इमारतें, एक उदाहरण रेस्टोरेंट का भुगतान, जोखिम और पैसों के तीन सबक।"
+  },
+  "id": {
+   "title": "Cara McDonald's Sebenarnya Menghasilkan Uang",
+   "summary": "Pada 2025 McDonald's menerima lebih dari 10 miliar dolar AS sewa dari pewaralabanya, lebih besar dari royalti. Dari laporan tahunannya kita bedah model bisnisnya: 95% gerai waralaba, sewa vs royalti, margin 84% vs 15%, tanah dan gedung yang dimiliki, pembayaran satu gerai contoh, risikonya, dan tiga pelajaran keuangan."
+  },
+  "de": {
+   "title": "Wie McDonald's wirklich Geld verdient",
+   "summary": "McDonald's hat 2025 über 10 Milliarden Dollar Miete von seinen Franchisenehmern kassiert, mehr als an Lizenzgebühren. Anhand des Geschäftsberichts zeigen wir das Geschäftsmodell: 95 % Franchise-Restaurants, Miete vs. Lizenzgebühren, Margen von 84 % vs. 15 %, Grundstücke und Gebäude, die Zahlungen eines Beispiel-Restaurants, Risiken und drei Geld-Lektionen."
+  },
+  "fr": {
+   "title": "Comment McDonald's gagne vraiment de l'argent",
+   "summary": "En 2025, McDonald's a encaissé plus de 10 milliards de dollars de loyers auprès de ses franchisés, plus que ses redevances. Avec son rapport annuel, on décortique le modèle : 95 % de restaurants franchisés, loyers contre redevances, marges de 84 % contre 15 %, terrains et bâtiments, les paiements d'un restaurant type, les risques et trois leçons."
+  }
+ },
+ "thumbnail": {
+  "big": "$10.4B",
+  "line": "of rent in one year",
+  "tag": "MCDONALD'S",
+  "color": "gold",
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: $10.4 BILLION / IN RENT beside the teal rent tower and the basswood royalty tower, both filled, $6.0B and + $4.4B marked, BURGER COMPANY · OR LANDLORD? lit, the camera at rest); this block is the old spec's text (its photo, the arches sign, is dropped: the film never shows it)"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "In twenty twenty-five, McDonald's collected ten point four billion dollars in rent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's more than it made in royalties on everything its franchisees sold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So is McDonald's a burger company? Or a landlord that sells burgers?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its own annual report answers that, line by line.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Who runs the restaurants, where the money comes from, and who owns the ground underneath.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And one restaurant's payments to McDonald's? About fifteen hundred dollars. Every single day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the end of twenty twenty-five, there were forty-five thousand, three hundred fifty-six McDonald's restaurants worldwide.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About ninety-five percent were franchised.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "McDonald's itself ran only about two thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the person handing you your fries usually doesn't work for McDonald's.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over two million people work in franchised restaurants.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "McDonald's own staff: about a hundred and fifty thousand, offices included.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the franchises come in three kinds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Conventional franchisees, about twenty-two and a half thousand restaurants, rent their site. Their landlord is McDonald's.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Developmental licensees put up their own property, and mainly pay a royalty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So do affiliates, mostly in China and Japan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Either way, McDonald's takes a cut of what they sell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's the first surprise. Customers spent about a hundred and thirty-nine billion dollars at McDonald's restaurants.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But McDonald's own revenue was just under twenty-seven billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About nineteen cents of every dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where does that twenty-seven billion come from?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "McDonald's revenue comes from three places.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fees from franchisees: sixteen and a half billion dollars, about sixty-two percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sales at the restaurants it runs itself: nine point seven billion, about thirty-six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a small slice of other revenue, mostly technology fees and brand licensing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's fees from about forty-three thousand restaurants it doesn't run, and sales from two thousand it does.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now split those franchise fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent: ten point four billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Royalties, a percentage of every sale: six billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And initial fees, paid when a restaurant opens or a franchise is granted: just eighty-eight million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So rent alone is about sixty-three percent of what franchisees pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And nearly four in ten dollars of all McDonald's revenue.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent even topped the combined sales of all the restaurants McDonald's runs itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But revenue isn't profit. So which part does McDonald's actually keep?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take the restaurants McDonald's runs: nine point seven billion in sales.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Minus about three billion for food and paper.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Minus two point nine billion for staff.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Minus two point four billion for occupancy and other costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What's left: one point four billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About fifteen cents on the dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the burger business: busy, real, and thin.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A price war, a jump in wages, or pricier beef lands right here.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, margins at its own US restaurants fell fourteen percent, under what it called ongoing inflationary cost pressures.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the franchise side: sixteen and a half billion dollars in fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The main cost is the property itself: two point six billion of leases and depreciation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No food to buy. No crew to pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What's left is thirteen point nine billion. A margin of about eighty-four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same arches. Very different math.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So franchisees bring in about sixty-two percent of revenue,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "but about ninety percent of restaurant margin, the annual report says.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Which raises the real question: what exactly are they paying rent for?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Look at a typical McDonald's: the building, the parking lot, the corner it sits on.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For most conventional franchises, McDonald's owns that site, or holds a long lease on it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it rents the site to the franchisee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The idea goes back to Harry Sonneborn, McDonald's first president: own the land, and rent it out.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A famous quote is widely attributed to him. No original record of it has been found.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The filings are clearer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the markets it manages directly, McDonald's owns about fifty-six percent of the land under its restaurants.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And about eighty percent of the buildings.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On land McDonald's leases, the lease usually runs around twenty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the balance sheet, at original cost: eight point two billion dollars of land.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty-two point two billion of buildings on land it owns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifteen and a half billion of buildings on land it leases.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After depreciation, property and equipment is on the books at twenty-eight point two billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nearly half of all its assets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And here's the clever part. A franchise usually lasts twenty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When it ends, McDonald's still controls the land and the building.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It can sign a new deal with the same owner, pick a different one, or close the restaurant.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what does one restaurant actually pay, year after year?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's an example. It's illustrative, not one real restaurant.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Picture a US McDonald's selling four million dollars of food a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's close to the average for a franchised US restaurant, based on the annual report.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The typical terms come from summaries of McDonald's franchise disclosure document.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A royalty of four percent of sales for most existing US restaurants. Five percent for new ones since twenty twenty-four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At least four percent for advertising. And a forty-five thousand dollar fee at the start.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent is also a share of sales, and it varies a lot by site.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So how much rent is typical?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the US, everything franchisees paid McDonald's came to about fourteen point two percent of their sales.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take out a four percent royalty, and rent is roughly ten percent. That's an estimate, not a quoted rate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "As a cross-check, rent worldwide was about eleven percent of conventional franchisees' sales.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, for this four million dollar restaurant: a four percent royalty is a hundred and sixty thousand dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About ten percent rent: four hundred thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Four percent for advertising: another hundred and sixty thousand, which funds marketing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That leaves about three point two eight million for everything else.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "McDonald's part, royalty plus rent, is about five hundred and sixty thousand dollars a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About forty-seven thousand a month. Roughly fifteen hundred dollars, every single day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Out of what's left, the franchisee pays for food, crew, utilities and equipment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Usually the site's property taxes, insurance and upkeep too. Plus any loans.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And notice what McDonald's is paid on: sales, not profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If costs rise, its cut doesn't shrink. So what happens when sales fall?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The pandemic year was the test. Lockdowns shut dining rooms around the world.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sales at McDonald's own restaurants fell about fourteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rent from franchisees fell only about nine percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Profit shows it more. Margins at its own restaurants fell thirty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Franchised margins fell about ten percent. The landlord's own costs barely moved.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since then, rent has climbed every single year, to ten point four billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And there's a floor: existing deals set a minimum rent of about three billion dollars a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty-one and a half billion over the life of those deals.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But a landlord is only as strong as its tenants. The annual report says so itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before the five-dollar meal deal launched, a franchisee group warned it couldn't last without company money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then Extra Value Meals came back, at least fifteen percent off.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "McDonald's covered half of that discount for the rest of the year. Smaller support ended in early twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why the tension? McDonald's is paid on sales. Franchisees live on profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A discount can bring in customers and lift sales, while squeezing the owner's margin.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "McDonald's had a reason too: its chief executive said fast-food visits by lower-income customers were down nearly double digits.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can you take from all this? Three lessons.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One: judge income by what you keep, not by what comes in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its own restaurants brought in thirty-six percent of revenue, but only about nine percent of restaurant margin.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before you chase a bigger side hustle, check its margin.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: build your fixed costs on your floor, not your best month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Find your lowest month of the past year, and fit rent, bills and debt payments inside it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: add up every percentage before you sign.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Franchises, delivery apps, payment fees, fund fees: small percentages stack.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the example, royalty, rent and advertising took eighteen percent of sales before a single bun was bought.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, burger company or landlord? Honestly, both.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The burgers make the sales. And the sales pay the rent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_restaurant_lot.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_counter_customers.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_tokyo.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_big_mac.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_restaurant_exterior.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_big_mac_meal.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_menu_boards.jpg"
+   }
+  }
+ ]
+}

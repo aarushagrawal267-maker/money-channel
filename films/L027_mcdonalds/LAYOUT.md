@@ -165,7 +165,7 @@ site plates with parcels on one scale + a photo, a field of 139 blocks).
   off); F 87-90: what the franchisee pays from the $3.28M (FOOD · CREW · UTILITIES · EQUIPMENT · TAXES · INSURANCE ·
   UPKEEP · LOANS as small model icons), % OF SALES · NOT OF PROFIT (do not type line 89's words); ? and the arrow out
   RIGHT.
-- **Ch 6 VI · WHEN SALES FALL (row 6, leftward; lines 91-114; stage 4)**: A 91-93: 2020 VS 2019 (`F.CO_SALES` /
+- **Ch 6 VI · WHEN SALES FALL (row 6, leftward; lines 91-114; BUILT in stage 4: see `chapters/ch06.py` and STATE.md "Done (stage 4)": A 91-95 2020 VS 2019 as five rows of blocks (sales, rent, both margins, occupancy), B 96-98 the rent skyline and the floor, C 99-102 the risk factor page + the value-menu timeline (both sides), D 103-105 one sale, two sides (P07, an illustrative column, the CEO), E 106-109 three lessons + lesson one (two discs), F 110-114 lessons two and three as two half-lot close-ups; the plan as it was:)**: A 91-93: 2020 VS 2019 (`F.CO_SALES` /
   `F.RENTS`): two bars on one scale shrink: OWN-RESTAURANT SALES −14%, RENT −9% (all franchise fees −8% as a note);
   B 94-95: margins: own restaurants $1.66B -> $1.16B (−30%) vs franchised $9.46B -> $8.52B (−10%) as block stacks;
   franchised occupancy $2.20B -> $2.21B (barely moved); C 96-98: the rent skyline 2019-2025 (seven teal towers: 7.5,
@@ -178,7 +178,7 @@ site plates with parcels on one scale + a photo, a field of 139 blocks).
   107-114: three plates 1 JUDGE BY WHAT YOU KEEP (36% vs ≈ 9%) · 2 BUDGET ON YOUR FLOOR (the lowest month) · 3 ADD UP
   EVERY % (4% + ≈ 10% + 4% = 18%); use half-lot close-ups (8 lines); arrow out LEFT to U6.
 
-## The finale and the end screen (stage 4: `chapters/finale.py`)
+## The finale and the end screen (BUILT in stage 4: `chapters/finale.py`; U6 engraved at E(114) + 0.30, one lift-off zoom to `ctx.Z_END`, lot type faded as the camera lifts off, 1A glows on "burger", a teal light runs the route on "both", 5E glows on "sales", 1A pulses on "rent", the closing line in two rows after the last word; the plan as it was:)
 
 Line 114's `gap_after` is **3.2 s**. From `E(114)` the camera follows the road onto U6 (left column, y = 13,500),
 engraved at `E(114) + 0.30` (move `ctx.marks[6]` there as L024-L026's finales did), holds it, then lifts off in ONE
@@ -202,12 +202,12 @@ edge stays left of 56 %), `film.fade_out` 0.6. The placeholder in `scene.py` doe
 | P04 | A burger in its box | pointnshoot · CC BY 2.0 | ch3 C (used) |
 | P05 | A McDonald's restaurant building, Miles City, MT | dave_mcmt · CC BY 2.0 | ch4 A (used: beside the site model) |
 | P06 | A burger, fries and a drink | herval · CC BY 2.0 | ch5 A (used: the example restaurant's food) |
-| P07 | Drive-thru menu boards at night | dankeck · CC0 | ch6 E (the value-menu tension) |
-| P08 | A McDonald's sign, Meriden, CT | JeepersMedia · CC BY 2.0 | finale or ch6 F (both) |
-| P09 | A McDonald's drive-thru | Clotee Pridgen Allochuku · CC BY 2.0 | ch5 or ch4 (spare) |
+| P07 | Drive-thru menu boards at night | dankeck · CC0 | ch6 D (used: one sale, two sides) |
+| P08 | A McDonald's sign, Meriden, CT | JeepersMedia · CC BY 2.0 | not used (removed from photos.json in stage 4) |
+| P09 | A McDonald's drive-thru | Clotee Pridgen Allochuku · CC BY 2.0 | not used (removed from photos.json in stage 4) |
 
 All nine come from `assets/photos/` (earlier videos; credit files checked: CC BY 2.0 / CC0). None fetched (Openverse and
 Wikimedia answer 429 here). No photo shows a worker as a victim or villain. Recreations (`photos.json` `recreations`):
 R0 (the site model and everything in it), R0b (the units and the drawn explainers), R1 (the 10-K revenue table, ch1 B),
 R1b (the 10-K lines of its own restaurants, ch3 B), R2 (the franchise term sheet, ch5 B: stage 3); stage 4 adds the
-risk-factor card (ch6 D) if it is drawn as paper.
+risk-factor page as R3 (ch6 C, a RECREATION).

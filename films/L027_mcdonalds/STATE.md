@@ -4,10 +4,15 @@ Long cinematic film, 1920x1080, **8:01.2 (481.22 s)**, 116 lines, 1,364 spoken w
 Airs Wed 6 Jan 2027, 23:30 IST (a Short on Ray Kroc buying out the McDonald brothers airs Sat 2 Jan: the founder story is
 not retold here beyond one line on Harry Sonneborn's real-estate idea). Remake of the deleted long video `L016_mcdonalds`
 (owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
-**STATE: STAGE 3 DONE (25 Dec 2026).** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the
-scaffold and chapter 1. Stage 2: chapters 2 and 3 (lines 22-51). Stage 3: chapters 4 and 5 (lines 52-90) built, probed,
-stripped, drafted at 720p and reviewed (see "Done (stage 3)"). Next: stage 4 (chapter 6, the finale, continuity, sound,
-full render, thumbnail, pipeline files). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: FINISHED (stage 4, 25 Dec 2026).** All six chapters and the finale are built, the sound is mixed (THE SITE MODEL's own
+synthesised effects: wooden clacks, card slides, pencil scratches, a laser engraver's hiss, a model crane's winch, a till's dot-matrix
+chatter, a line-marking roll, a ticket punch, a toy car's roll, soft pops, the van's tyre roll, guarded so no effect sits under a word;
+a quiet mallet / pad / bass score in 4/4 at 84 a minute that resolves on the last word), the full 1080p film is rendered, captioned
+and reviewed, and the pipeline files are written (`pipeline/specs/L027_mcdonalds.json`, `output/L027_mcdonalds.mp4`, `_thumb.png`,
+`_chapters.txt`). Read "Done (stage 4)" for chapter 6, the finale, the sound, the render and how to rebuild them. Nothing is uploaded,
+scheduled, committed or pushed (upload is the owner's pipeline's job; it airs Wed 6 Jan 2027, 23:30 IST). Earlier: stage 1 (facts,
+script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter 1), stage 2 (chapters 2-3), stage 3 (chapters
+4-5).
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -22,6 +27,242 @@ accent, TEAL ACRYLIC (rent, the land, the key figure)**. The money has materials
 royalties / the franchisees' side, WHITE FOAM = the restaurants McDonald's runs, GREY CARD = other, PLAIN FOAM = sales
 at all restaurants**. The unit: **ONE BLOCK = $1 BILLION** (massing blocks in cabinet view), plus ONE MODEL = 1% OF THE
 RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, and (planned, ch5) ONE PARKING SPACE = $10,000 OF SALES. See LAYOUT.md.
+
+## Done (stage 4, 25 Dec 2026): chapter 6, the finale, continuity, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, row 6, travelled LEFT: 6A at x = 27,000 ... 6F at x = 0; read its docstring)
+- The 24 lines are split A 91-95, B 96-98, C 99-102, D 103-105, E 106-109, F 110-114 (19.3 / 11.5 / 19.3 / 14.7 / 14.2 /
+  21.8 s): the pandemic year's two figures share one lot (A), and the three lessons are split over E (lesson one) and F (lessons
+  two and three, one half each, with half-lot close-ups).
+- A (91-95), laid out at `L(91) − 0.6`, answering ch5's "?" at once: 2020 (teal) VS 2019; LOCKDOWNS · DINING ROOMS CLOSED on
+  "Lockdowns"; PENCIL = 2019 · BLOCKS = 2020 · ONE BLOCK = $1 BILLION; five ROWS of blocks on one scale (`DropBar`): each row is
+  the 2019 figure; on "fell" its 2020 loss lifts off (a teal outline as it goes) and leaves its pencil outline and a dashed teal
+  tick where 2019 ended: SALES · RESTAURANTS IT RUNS (white2) −14% on "fourteen" ($9.4B TO $8.1B), RENT PAID BY FRANCHISEES (teal)
+  −9% on "nine" ($7.5B TO $6.8B), MARGIN · RESTAURANTS IT RUNS (white2) −30% on "thirty" ($1.66B TO $1.16B), MARGIN · FRANCHISED
+  RESTAURANTS (basswood) −10% on "ten" ($9.46B TO $8.52B), OCCUPANCY · FRANCHISED SITES (grey) BARELY MOVED on "barely" ($2.20B TO
+  $2.21B, a ping). Notes: SOURCE: MCDONALD'S 10-K FOR 2020 · 2019 VS 2020 · ALL FRANCHISED REVENUES −8% / MARGIN_NOTE_NP.
+- B (96-98): RENT BY YEAR · 2019–2025: a skyline of teal towers on one scale (2019 $7.5B and 2020 $6.8B standing as A left them;
+  2021-2025 set down one by one from "climbed"; $10.4B on "ten" with a ping); the FLOOR: a dashed teal line at three blocks on
+  "floor", 4A / 4F's teal site band back as a teal ground plate under 2026-2027 (lit on "floor"), 2026 and 2027's minimum rents
+  set in pale teal (`teal_lt`) on "minimum" ($3.0B, $2.9B, MINIMUM DUE); right ≈ $3B A YEAR on "three" (MINIMUM RENT DUE · 2026
+  $3.0B · 2027 $2.9B), FLOOR, $31.5B on "Thirty" (IN ALL · ALREADY SIGNED). Notes: the 10-K's minimum rents and the rents' sources.
+- C (99-102): the 10-K's risk factor on a page (`FilingPage`, a RECREATION, R3: grey rows; the only typeset words are the filing's
+  own: "…relies to a large degree on the financial success and cooperation of our franchisees."), highlighted line by line on
+  "report"; a teal tag TENANTS = FRANCHISEES on "tenants"; right THE VALUE MENU · BOTH SIDES: four entries on a spine, each a dated
+  chip + title + sub + source, lit on their words: MAY 2024 (basswood: the franchisees' side) FRANCHISEES WARN ON THE $5 MEAL DEAL /
+  NOT SUSTAINABLE WITHOUT COMPANY INVESTMENT / NATIONAL OWNERS ASSOCIATION · CNBC · MAY 21, 2024 ("five" / "warned" / "without");
+  SEP 8, 2025 VALUE MEALS BACK: 15%+ OFF / VS BUYING THE SAME ITEMS ONE BY ONE / FORTUNE · SEP 2, 2025 ("Extra" / "fifteen");
+  SEP–DEC 2025 MCDONALD'S PAYS HALF THE DISCOUNT / IT CO-INVESTS WITH ITS FRANCHISEES ("half"); Q1 2026 SMALLER SUPPORT, THEN NONE
+  / AS SET OUT ON THE SAME CALL ("Smaller"). Rule 5 kept "Extra Value Meals", "last without company", "a franchisee group",
+  "covered half of" off the screen.
+- D (103-105): ONE SALE, TWO SIDES: P07 (drive-thru menu boards at night, CC0); a column of ONE sale (`SaleColumn`, ILLUSTRATIVE,
+  no figures): COSTS · FOOD, CREW, MORE (grey), MCDONALD'S CUT · % OF SALES (teal, lit on "sales"), OWNER'S MARGIN · WHAT'S LEFT
+  (basswood, on "profit"); WITH A DISCOUNT (a teal tag) on "discount"; on "customers" the column grows (MORE CUSTOMERS · SALES UP,
+  a dashed line keeps the old top) and McDonald's cut grows with it; on "squeezing" the owner's margin thins (a ping); right
+  MCDONALD'S SIDE on "reason", THE CEO · Q3 2025 (a chip) on "chief", FEWER VISITS FROM / LOW-INCOME DINERS on "visits", a teal
+  arrow down (INDUSTRY TRAFFIC) on "down" (the voice says "nearly double digits"; the screen does not repeat it: rule 5).
+- E (106-109): THREE LESSONS · GENERAL, NOT ADVICE: three small black acrylic plates (`LessonTab`) set on "Three": 1 MARGIN, NOT
+  REVENUE (its numeral lit teal on "One") · 2 YOUR FLOOR · 3 EVERY %; two grey-card discs (`Disc`, each = 100%): REVENUE · $26.9B
+  (lit on "comes") and RESTAURANT MARGIN · $15.4B (on "keep"); the white wedge of the 2,039 restaurants it runs sweeps in: 36% on
+  "thirty-six", ≈ 9% on "nine"; MARGIN FIRST (a teal tag) on "check" (FOR ANY SIDE / INCOME, TOO). Notes: EACH DISC = 100% · WHITE
+  = THE 2,039 RESTAURANTS IT RUNS · source / LOT 3F SHOWED THE OTHER SIDE: 62% OF REVENUE, ≈ 90% OF THE MARGIN · FOR EDUCATION ONLY
+  · NOT INVESTMENT ADVICE.
+- F (110-114), two half-lot close-ups (blocks 1,560 x 855 world px, zoom about 1.69; asserted: the other half never enters a
+  close-up): the RIGHT half first (110-111): FOR EDUCATION ONLY / NOT INVESTMENT ADVICE, 2 YOUR FLOOR (lit on "Two"), AN EXAMPLE YEAR
+  · NO REAL FIGURES; 12 basswood months (`MonthBars`, J ... D); BEST MONTH on "best"; a dashed teal floor at the lowest month on
+  "floor" (FLOOR); the lowest ringed on "lowest" (LOWEST); RENT / BILLS / DEBT slide in as grey slabs under the floor on their
+  words (`CostSlabs`, FIXED COSTS). The camera pans to the LEFT half (112-114): the same disclaimer, 3 EVERY % (lit on "Three"),
+  ROYALTY 4% + RENT ≈ 10% + ADS 4% · THE $4M EXAMPLE (lit on "royalty"); four grey chips FRANCHISE FEES / DELIVERY APPS / PAYMENT
+  FEES / FUND FEES on their words (a silent ping on "stack"); lot 5D's car park of the $4M example repainted: 16 basswood on
+  "royalty", 40 teal on "rent", 16 grey on "advertising"; 18% on "eighteen" (OF SALES, OFF THE TOP · 72 OF 400 SPACES); then the
+  camera pulls back to the whole lot (both lessons; notes LESSON 2: AN EXAMPLE YEAR, NO REAL FIGURES · LESSON 3: THE ILLUSTRATIVE
+  $4M RESTAURANT OF CHAPTER V, RENT ≈ 10% AN ESTIMATE / F.NOT_ADVICE) and the teal arrow points out LEFT on "bought". Last key
+  `E(114) − 0.15`.
+
+### The finale (`chapters/finale.py`, from E(114) = 462.42 to the last frame at 481.22)
+- The turn onto U6 as in every turn: `finale.py` moves U6's engraving (its Flash and shakes) from `ctx.t_final` to E(114) + 0.30;
+  the camera holds the plate 462.97-463.52 (zoom 0.62-0.63, leaning toward the model's centre): VI · STEADY, NOT SAFE / RENT −9% WHEN
+  SALES FELL 14% / ONLY AS STRONG AS ITS TENANTS.
+- The lift-off 463.52 -> 465.17 (= L(115) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole model
+  at `ctx.Z_END` 0.0384, its centre at 30.5 % / 37 % (6.5-54.5 % across, 18-56 % down). Every lot's TYPE (Txt / Num / Tag and the
+  items with `texts_for_check`, incl. the U payoffs) fades from t_go + 0.25: from far away it would be 1-3 px specks; the model keeps
+  its towers, blocks, photos, car parks, plates and the lit route.
+- Line 115: on "burger" lot 1A (the rent tower beside the royalties) glows (`LotGlow`); on "both" a glow of teal light runs the whole
+  route J1 -> U6 in 2.4 s (`RouteRun`) and leaves it lit brighter. Line 116: on "sales" lot 5E (one restaurant's $1,534 a day) glows;
+  on "rent" 1A's glow pulses.
+- After the last word (E(116) + 0.25 = 472.30): the closing line under the model, 28 px caps at 1080p, in two rows (one row would
+  run to 72 % across): FOR EDUCATION ONLY · NOT INVESTMENT ADVICE (light) / NOT AFFILIATED WITH MCDONALD'S (grey), at 64.5 % and 70 %
+  of the height, 6.5-42 % across. The hold: a 1.2 % push-in about the model's centre; `film.fade_out` 0.6. Asserted: the model's
+  right edge, every glow, the route and the closing rows stay left of 56-57 %.
+
+### Continuity pass
+- `scratchpad/L027/tools/checks.py films/L027_mcdonalds 356 481.2 0.2`: **0 findings** over chapter 6, the turn and the finale
+  (557 hold times: nothing within 5 % / 7 % of an edge, nothing readable under the 74 % line, no text under 20 px caps, no overlaps).
+  Fixed on the way: the halves' disclaimer touched the 7 % line (blocks re-framed), the C timeline's sub-lines shrank under 20 px
+  (one line each now), E's discs' titles collided, F's chips overlapped the car park, the risk page's sub ran off the paper.
+- `rule4.py films/L027_mcdonalds 1 116`: only line 56's Sonneborn honesty label (the accepted exception). The extended check
+  (`scratchpad/L027/s4/rule5x.py 89 116`, incl. chips, tags, plates, digits kept): nothing. It caught on the way "THE $4M EXAMPLE:
+  ROYALTY ..." (line 114 "the example, royalty, rent"), "SALES · ITS OWN RESTAURANTS" (line 94), "RENT FROM FRANCHISEES" (93),
+  "EXTRA VALUE MEALS" (101), "LAST WITHOUT COMPANY" (100), "OF RESTAURANT MARGIN" (108), "WHAT YOU KEEP" (107), "ON YOUR FLOOR" (110).
+- `make_beats.py`: 0 warnings (hero / typed of lines 91-116 rewritten to what is built by `scratchpad/L027/tools/heroes_s4.py`;
+  text / spoken / gap_after / id / fact_notes and lines 1-90 asserted unchanged). The voice files' md5 (takes, narration, timing,
+  words, segments) checked unchanged.
+- The turn 5 -> 6 (U5, J6, 6A laid out at L(91) − 0.6) and every glide of chapter 6 probed (`out/contact_ch06.jpg`, the lots and
+  in-between moments; the glides show the town, no pop-in).
+
+### Sound pass
+- Effects (`finale._sound` builds the whole cue list from the items' own cues, re-voiced by the ITEM that makes them; `render.py
+  --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE SITE MODEL's sounds and writes `audio/sfx.wav` +
+  `sfx_cues_final.json`): **205 cues, 0.43 a second** (roll 46, pop 36, card 37, clacks 15, pencil 13, marker 11, clack 10, liner 9,
+  till 9, laser 7, lift 4, thud 3, winch 2, punch 1, toycar 1, riser 1). The kinds: blocks set down (BlockTower / Wall / Field /
+  SortBlocks / ShopGrid / FigureRow / MonthBars) = a run of wooden **clacks**; one block or icon = a **clack**; 6A's lifted blocks =
+  a **lift** (a light knock and a card brush); 3C's weights = a muffled **thud**; card and foam (Parcel, ScaleRule, StackBar, Column,
+  SaleColumn, Disc, CostSlabs, GroundPlate, Tag, the 1B ticket, the quote card's turn) = a soft **card** slide; Rule / Arrow /
+  Bracket / Check / StruckIcon / LotPlan / ParcelGrid lines = a light graphite **pencil**; highlighters = a soft felt **marker**;
+  the U plates' engraving = a short **laser** engraver's hiss (LabelMark + Flash merged; 2C's cut too); 3A/3B's crane lifts = the
+  model crane's **winch**; 5C's tape = a till's dot-matrix chatter (**till**); 5A/5D/6F's car park = a **liner** (a line-marking
+  roll); 5E's punch = a ticket **punch**; 4F's car = a **toycar** roll; labels lit (LabelLit, Ping, Chip, LessonTab, Magnifier,
+  YearRoad branches) = a soft round **pop**; camera glides = the van's soft rubber-tyre **roll**. Restrained: never two of a kind
+  within 0.25 s (pops 0.6 s, markers 0.5 s, rolls 1 s), never two hits of any kind within 0.12 s, texture sounds at half gain while
+  the narrator speaks. The finale: a soft riser under the lift-off, pops as 1A and 5E glow, a last soft clack as the closing line
+  appears (a glint run under "both" was left out by the guard).
+- **The voice always wins (`make_sfx.py`'s guard, L025/L026's method)**: every spoken word vs the effects as mixed plus the ducked
+  score of the last mix, in the voice's 1-4 kHz band; cues under a word with less than 8 dB of margin are turned down (45 cues);
+  cues pushed under 0.03 are left out (7); each cue keeps its own seed, so leaving one out changes no other sound. 6F's ping on
+  "stack" is silent (`sfx=False`).
+- Score (`make_score.py`): an architect's studio at work, its own character (not L026's 3/4 felt piano, not L025's circuit pulse):
+  an unhurried clean 4/4 at 84 a minute in G major with soft sevenths and ninths; a soft wooden **mallet** ostinato (marimba-like:
+  a round fundamental, the bar's quiet 4th partial, a felt attack) playing eighth-note figures that never fill all eight; a warm low
+  **pad**; a round **bass** note on beat 1 of every bar. One progression per chapter (I Gmaj7 Em7 Cmaj9 Dsus4-D · II Em7 Cmaj7 G/B D
+  · III Am7 D Gmaj7 Cmaj7 · IV Cmaj7 G Am7 Dsus4-D · V G Bm7 Cmaj7 D Em7 Am7 Cmaj7 D · VI Em7 Cmaj7 Am7 D Cmaj7 D G G), swelling in
+  after each chapter's first line, dying away inside the turn (the laser is heard alone). The finale lifts a little (the mallet
+  doubles an octave up, the pad opens) over Em7 | Cmaj9 | Dsus4-D and lands on G exactly on the last word ("rent", 471.70 s): a
+  soft rolled G chord, the pad and the bass held through the end screen, 5 dB lower once the voice ends, a last quiet echo, fading
+  with the picture. Nothing above 3.6 kHz (partials left out) and a 3 kHz low-pass (energy above 4 kHz: 3e-8 of the total); a 6 dB
+  pre-duck from 0.35 s before every line.
+- Mix: `mix_soundtrack.py --project films/L027_mcdonalds --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3
+  --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems` -> **-15.0 LUFS integrated, true peak -1.4 dBTP (sample peak
+  -1.37 dBFS), LRA 2.6**; the ducked score stem -37.0 LUFS (felt, not followed). Per word (scratch `tools/word_mask.py`: voice vs
+  effects + score in 1-4 kHz): **0 of 1,364 words under 6 dB**, 3 under 8 dB (7.7-7.9 dB), 44 under 10 dB. (A first pass found 4
+  words under 6 dB: line 3 "So" and line 81 "four" under the score: the mallet's 4th partial halved, the low-pass 3.6 -> 3 kHz, the
+  pre-duck 4 -> 6 dB from 0.35 s before a line; line 74 "four" and line 116 "the" under two cues the guard could not save: left out.)
+  The ending: the voice ends at 472.05 s, the G chord holds about -28 dB, the picture and the score fade together (the last 80 ms at
+  -68 dB).
+- Whisper **medium.en, beam 5** on the final mix, line by line (scratch `scratchpad/L026/tools/mix_check.py`, the same cut and
+  scoring as `audio/voice_check_medium.json`; the soundfile/numpy path): mean match **0.99** (the voice checks, medium.en where it
+  exists and small.en elsewhere, re-scored the same way: 0.992); 104 lines >= 0.97 (voice: 106). The three below their voice score:
+  72 and 80 (medium.en hears the BARE voice the same way: "franchisee's", the scoring), and 113 "small percentage of stock" where the
+  bare voice gives "small percentages stack": the mix without its limiter is heard right; the limiter here changes nothing but a
+  5 ms look-ahead delay, and the bare voice cut 5 ms later is ALSO heard "percentage of stock" (scratch `s4/shift.py`): a
+  window-edge flip of Whisper on a quick phrase, no effect or score on the word. Lines 97 and 112-114 re-heard after the last
+  change of the cues: same as the first pass.
+
+### Render and review
+- Render: `render.py --size 1920x1080 --workers 3` in two sequential parts (0-240 s, 240-481.217 s; video only; scratch
+  `scratchpad/L027/render/render_all.sh`, started with `nohup setsid`): 1,660 s + 1,626 s (1.4-1.5 frames/s a worker), joined
+  losslessly (concat), `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 14,437 frames, 481.2 s (8:01.2), 1920x1080, 30
+  fps, 1.44 GB, -15.0 LUFS, -1.4 dBTP**. The parts and chunks deleted.
+- Captions: the kit's highlighter, burned by **`burn_captions_end.py`** (L025 / L026's method: the skill's burn_captions.py imported
+  unchanged plus one patch: caption chunks that start inside the end screen, lines 115-116, are centred under the model at 30.5 %
+  across, asserted inside 4-58 %) -> `out/final_captions.mp4` (972 s, 1.04 GB); `burn_captions.py --srt-only` -> `out/captions.srt`
+  (214 cues).
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames, 10.0 ... 471.2 s: every lot laid
+  out, nothing cut, the finale composed), `review_ch06_hits_a.jpg` / `review_ch06_hits_b.jpg` (64 frames at chapter 6's and the
+  finale's hit words + 0.2 s, plus the U6 engraving, the hold and the lift-off: every figure lands on its word: LOCKDOWNS, the rows
+  lifting on each "fell", −14% "fourteen", −9% "nine", −30% "thirty", −10% "ten", BARELY MOVED "barely", the towers on "climbed",
+  $10.4B "ten", the floor "floor", 2026-27 "minimum", ≈ $3B "three", $31.5B "Thirty", TENANTS = FRANCHISEES "tenants", the quote's
+  highlight "report", the four timeline entries on "five" / "warned" / "without" / "Extra" / "fifteen" / "half" / "Smaller", the
+  cut "sales", the margin "profit", WITH A DISCOUNT "discount", the column "customers" / "squeezing", MCDONALD'S SIDE "reason", the
+  CEO chip "chief", FEWER VISITS "visits", the arrow "down", the plates "Three", 1 lit "One", the disc titles "keep" / "comes",
+  36% "thirty-six", ≈ 9% "nine", MARGIN FIRST "check", 2 lit "Two", the floor "floor", BEST MONTH "best", LOWEST "lowest", RENT /
+  BILLS / DEBT on their words, 3 lit "Three", the four chips on their words, the car park on "royalty" / "rent" / "advertising", 18%
+  "eighteen", the arrow "bought"), `review_finale_render.jpg` (the end-screen start, 1A's glow on "burger", the route run on "both",
+  5E's glow on "sales", the pulse on "rent", the closing line, the hold, the fade, the last frame), `review_captions.jpg` (the
+  captioned film incl. the end-screen captions under the model), `scratchpad/L027/s4/partA_sheet.jpg` (frame 0, 11.2 s, the turns I
+  -> II -> III -> IV on the render). Found and fixed before the final render (in the probes): see "Continuity pass"; nothing new was
+  found on the render, so no part was re-rendered.
+- **End screen, measured** (scratch `scratchpad/L026/tools/endcheck.py`, the right 40 %, full height, every 0.5 s from 465.217 s to
+  the end, 32 frames): `out/final.mp4` max luminance 38, max channel spread 8, no pixel brighter than luma 60; `out/final_captions.mp4`
+  37 / 10 / 0. The model spans 6.5-54.5 % across, 18-56 % down; the closing rows 6.5-42 % across.
+- Audio on the render: sample peak -1.37 dBFS (no clipping; astats flat factor 0), -15.0 LUFS, the ending clean (see "Sound pass").
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **11.2** (checked on the render: frame 0's composition at rest, both towers filled, $6.0B and + $4.4B on,
+  BURGER COMPANY · OR LANDLORD? lit; at 12.0 the camera is already moving). The hook already fills the safe box vertically (7.4-71.3
+  % of the height: a closer camera would push the source line under the 74 % line while line 3's caption is up), so frame 0's framing
+  stays. `output/L027_mcdonalds_thumb.png`: 1440 x 810, 1.35 MB (< 2 MB; film_thumb.py shrank it). Looked at full size and at phone
+  sizes (400 / 246 px wide): $10.4 BILLION and IN RENT about 9 % of the height a line, the towers and $6.0B / $10.4B read at 246 px;
+  + $4.4B and the question are small there (they read at 400 px). Its lower fifth is the road (the caption band).
+- `meta.json`: the thumbnail block's old photo (the arches sign, never shown in the film) removed so the upload does not credit it;
+  `thumbnail.note` and `end_screen.note` updated; the description's recreations line now names the risk-factor page ("the 10-K table,
+  risk-factor page and franchise terms shown are recreations, not images of the documents"; kept: every source with its date, the
+  honesty notes, "Not affiliated with McDonald's", "For education only. Not financial or investment advice."). As
+  `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at=...)` builds it (the 15 chapters +
+  all 7 photo credits at the FULLEST level with the license links, the AI line, the subscribe line, 5 hashtags -> 4): **4,628 bytes**
+  (level 0 forced gives the same text; scratch `scratchpad/L027/s4/measure_desc.py`); the pt / id / de / fr localizations keep the
+  full English description (4,978 / 4,949 / 4,994 / 4,985 bytes; es and hi fall back to summary + subscribe, as before).
+- `photos.json`: P08 and P09 (registered in stage 1, never used) removed so they are not credited (their assets stay in
+  `assets/photos/`); recreation R3 (the risk-factor page) added, R0b's "what" / "where" extended to stage 4's drawings. Photos used:
+  P01-P07 (six CC BY 2.0, P07 CC0). `credits.md` rewritten (the photos and where they appear, R0-R3, the synthesised sound, score and
+  voice, the fonts).
+- `python3 tools/film_spec.py films/L027_mcdonalds` -> `pipeline/specs/L027_mcdonalds.json` (title 33 characters, 123 scenes = 116 lines + 7 photos, no thumbnail photo), `output/L027_mcdonalds.mp4`
+  (re-encoded crf 21 from the captioned master: 600 MB, 481.2 s, 1920x1080, 10.0 Mb/s, 14,437 frames), `output/L027_mcdonalds_thumb.png`, `output/L027_mcdonalds_chapters.txt`: 15 chapters, the first at 0:00, the shortest
+  17 s: 0:00 $10.4 billion in rent · 0:25 Who runs the restaurants · 0:46 Three kinds of franchise · 1:04 19 cents of every dollar · 1:21 Where the money comes from · 1:44 Rent vs royalties · 2:14 What McDonald's keeps · 2:45 The franchise side: 84% margins · 3:16 The landlord under the arches · 3:38 The land and buildings it owns · 4:26 One restaurant's checks · 5:14 $1,500 a day, worked out · 5:58 When sales fell · 6:30 The value-menu tension · 7:05 Three lessons.
+- Disk: the render parts and chunks, the caption chunks, the 720p drafts `out/draft_ch0*.mp4`, the score stem `audio/mix_music.wav`
+  and scratch test mixes deleted; kept `out/final.mp4` (the clean master, the thumbnail's source), `out/final_captions.mp4`,
+  `out/captions.srt`, the contact sheets, strips, draft frame sheets and `out/review_*.jpg`.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the effects and the score by measurement only (levels, the voice band per word,
+  Whisper on the mix). The site model's sounds (clacks, card, pencil, laser, winch, till, liner, punch, toy car, pops, the tyre roll)
+  and the mallet / pad / bass score are new syntheses, kept soft (effects 0.12-0.40 before the -8 dB bus; the score stem -37 LUFS).
+- The pandemic year's two figures (sales vs rent, then the margins) share lot 6A as five rows; 6A's legend says PENCIL = 2019 ·
+  BLOCKS = 2020, but each row shows 2019 in blocks until its "fell" (the loss then lifts off and leaves the pencil outline).
+- 6B's floor: the minimum rents are the 10-K's figures for 2026 ($3.0B) and 2027 ($2.9B) and the total ($31.5B); the dashed line
+  at three blocks across 2019-2025 compares them with the past years' rent, it is not a floor for those years. The teal ground plate
+  under 2026-2027 is a picture (the sites whose rent is already signed), not a figure.
+- 6C's timeline titles are the old research's facts reworded so the screen never types the voice (rule 5): "not sustainable without
+  company investment" paraphrases CNBC's report (no quote marks); VALUE MEALS BACK: 15%+ OFF avoids typing "Extra Value Meals" while
+  line 101 says it. The CEO's "nearly double digits" is only spoken; the screen says FEWER VISITS FROM LOW-INCOME DINERS (INDUSTRY
+  TRAFFIC).
+- 6D's column of one sale and 6F's example year carry no figures (labelled ILLUSTRATIVE / AN EXAMPLE YEAR · NO REAL FIGURES).
+- The thumbnail keeps frame 0's framing (see above): + $4.4B and the question are small at the smallest phone size.
+- The true peak is -1.4 dBTP (mix_soundtrack's loudnorm targets -1.5; the AAC encode adds 0.1 dB).
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (THE SITE MODEL's sounds and the
+  word guard), `make_score.py` (the mallet / pad / bass score), `burn_captions_end.py`, `credits.md`, `sfx_cues.json` /
+  `sfx_cues_final.json`.
+- `items.py` (docstring): `MATS['teal_lt']`, `DropBar`, `FilingPage`, `SaleColumn`, `Disc`, `LessonTab`, `MonthBars`, `CostSlabs`,
+  `RouteRun`, `LotGlow`.
+- `facts.py` stage-4 block (all asserted; `python3 facts.py` passes; the first 526 lines identical to stage 3's): `Y20`, `Y20_BLK`,
+  `Y20_DROP_S`, `Y20_S` (2019 vs 2020: sales, rent, both margins, franchised occupancy $2.20B -> $2.21B), `FR_REV_20_NOTE`,
+  `RENT_YR_BLK`, `MIN_RENT_BLK`, `MIN_RENT_YR`, `FLOOR_BLK`, `RISK_SRC`, `VM_TIMELINE`, `CEO_LINE`, `L1_REV_FRAC` / `L1_MARGIN_FRAC`,
+  `L3_SPACES` / `L3_S` (72 OF 400 SPACES), `L3_SUM_S`. The verbatim model block and the earlier asserts are untouched.
+- `script.json`: `hero` / `typed` of lines 91-116 (text / spoken / gap_after / id / fact_notes and lines 1-90 asserted unchanged);
+  `beats.md` re-made (0 warnings). `LAYOUT.md`: ch6 and the finale marked built, the photo table, R3. `photos.json`: R3, P08 / P09
+  out. `meta.json`: the description's recreations line, the thumbnail block's photo out, notes (`thumb_t` stays 11.2).
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L027_mcdonalds; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $S/mix_soundtrack.py --project $P $MIX --stems
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $S/mix_soundtrack.py --project $P $MIX                 # audio/mix.m4a
+python3 $S/render.py --project $P --size 1920x1080 --t0 0 --t1 240 --workers 3 --out <scratch>/part_A.mp4        # ~28 min
+python3 $S/render.py --project $P --size 1920x1080 --t0 240 --t1 481.217 --workers 3 --out <scratch>/part_B.mp4  # ~27 min
+# join part_A + part_B (ffmpeg concat, -c:v copy) and mux audio/mix.m4a (-c:a copy) -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3                                                                       # ~16 min
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score and the end-screen caption placement.)
 
 ## Done (stage 1, 25 Dec 2026)
 
@@ -571,8 +812,8 @@ RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, and (planned, ch5) ONE PARKING SPACE =
 | 3 III What it keeps | `chapters/ch03.py` | 35-51 | 134.60 | 193.75 | 59.2 s | 174 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV The landlord under the arches | `chapters/ch04.py` | 52-69 | 196.15 | 264.38 | 68.2 s | 216 | row 4 (y 8,100), left | BUILT (stage 3) |
 | 5 V One restaurant's checks | `chapters/ch05.py` | 70-90 | 266.78 | 356.51 | 89.7 s | 274 | row 5 (y 10,800), right | BUILT (stage 3) |
-| 6 VI When sales fall | `chapters/ch06.py` | 91-114 | 358.91 | 462.42 | 103.5 s | 316 | row 6 (y 13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 115-116 | 465.62 | 472.05 | 6.4 s + 9.17 s tail (end 481.22) | 18 | U6, then the lift-off to the whole model | placeholder (stage 4) |
+| 6 VI When sales fall | `chapters/ch06.py` | 91-114 | 358.91 | 462.42 | 103.5 s | 316 | row 6 (y 13,500), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 115-116 | 465.62 | 472.05 | 6.4 s + 9.17 s tail (end 481.22) | 18 | U6, then the lift-off to the whole model | BUILT (stage 4) |
 
 Words: 1,364 spoken. Pauses between chapters: 2.40 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 **End screen**: the last 16 s are 465.217-481.217 (`meta.json` `end_screen`), from `L(115) − 0.4`; line 114 ends at 462.42
@@ -676,7 +917,6 @@ and `rule5x.py` (rule 5 incl. paper / tags / tickets, digits kept) are in `scrat
       drafts with their frames; hero / typed of lines 22-51; photos.json (P04, R1b); STATE.md updated (25 Dec 2026).
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts with their frames; hero / typed of lines 52-90; photos.json R2 (the term sheet); STATE.md updated (25 Dec 2026).
-- [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects and a score made for this world, the
-      voice-first guard), full 1080p render and review, captions (the end-screen caption placement as L025 / L026's
-      `burn_captions_end.py`), `credits.md`, `meta.json` `thumb_t` and the description, `tools/film_spec.py`.
-
+- [x] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects: `make_sfx.py` with the word guard, score:
+      `make_score.py`), full 1080p render and review, captions (`burn_captions_end.py`), `credits.md`, `meta.json` (`thumb_t` 11.2, the
+      description: 4,628 bytes as uploaded), `tools/film_spec.py` (25 Dec 2026).

@@ -524,3 +524,55 @@ EX_SALES_LONG_S = USD(EX_SALES)                        # "$4,000,000" (= 400 spa
 assert EX_SALES_LONG_S == "$4,000,000" and EX_N["sales"] * SPACE == EX_SALES and EX_SALES_S == "$4M"
 assert abs(ex_day - 1_500) < 50                         # 1B's ticket "≈ $1,500 A DAY" is $1,534 (punched on lot 5E)
 SRC_HS_IDEA = "RAY KROC, 'GRINDING IT OUT' (1977) · CHICAGO TRIBUNE OBITUARY (OCT 6, 1992)"   # [HS]: his idea, first president
+
+# ==================================================================== film-only checks (stage 4, 25 Dec 2026: chapter VI and the finale)
+# Arithmetic on the figures above only (no new source); every rounding the screen shows is asserted here.
+# ---- 6A: the pandemic year, 2020 VS 2019 (the voice says "the pandemic year"; the screen says 2020 VS 2019), [K20]
+# five rows of blocks on ONE scale (ONE BLOCK = $1 BILLION): 2019 in pencil, 2020 in its material
+Y20 = {"sales": (CO_SALES[2019], CO_SALES[2020]), "rent": (RENTS[2019], RENTS[2020]), "co_m": (CO_M[2019], CO_M[2020]),
+       "fr_m": (FR_M[2019], FR_M[2020]), "occ": (fr_occ_2019, fr_occ_2020)}
+Y20_BLK = {k: (blocks(a), blocks(b)) for k, (a, b) in Y20.items()}
+Y20_DROP_S = {"sales": "−" + CO_SALES_20_S, "rent": "−" + RENT_20_S, "co_m": "−" + CO_M_20_S, "fr_m": "−" + FR_M_20_S}
+assert Y20_DROP_S == {"sales": "−14%", "rent": "−9%", "co_m": "−30%", "fr_m": "−10%"}
+Y20_S = {"sales": (B(CO_SALES[2019]), B(CO_SALES[2020])), "rent": (B(RENTS[2019]), B(RENTS[2020])),
+         "co_m": (B(CO_M[2019], 2), B(CO_M[2020], 2)), "fr_m": (B(FR_M[2019], 2), B(FR_M[2020], 2)),
+         "occ": (B(fr_occ_2019, 2), B(fr_occ_2020, 2))}
+assert Y20_S == {"sales": ("$9.4B", "$8.1B"), "rent": ("$7.5B", "$6.8B"), "co_m": ("$1.66B", "$1.16B"),
+                 "fr_m": ("$9.46B", "$8.52B"), "occ": ("$2.20B", "$2.21B")}
+assert (fr_occ_2019, fr_occ_2020) == (2_201, 2_207)      # franchised occupancy: "barely moved" (+0.3 %)
+assert abs(fr_occ_2020 / fr_occ_2019 - 1) < 0.005
+FR_REV_20_NOTE = "ALL FRANCHISED REVENUES −" + FR_REV_20_S     # rent + royalties + fees: −8% (a note)
+assert FR_REV_20_NOTE == "ALL FRANCHISED REVENUES −8%"
+# ---- 6B: the rent skyline 2019-2025 and the floor (minimum rents under existing conventional franchise deals) [K25]
+RENT_YR_BLK = {y: blocks(v) for y, v in RENTS.items()}   # 7.50, 6.84, 8.38, 9.05, 9.84, 10.02, 10.44 blocks
+assert max(RENT_YR_BLK.values()) == RENT_BLK and RENT_YR_BLK[2025] == RENT_BLK
+assert [RENTS_S[y] for y in range(2019, 2026)] == ["$7.5B", "$6.8B", "$8.4B", "$9.0B", "$9.8B", "$10.0B", "$10.4B"]
+MIN_RENT_BLK = {2026: blocks(MIN_RENT_2026), 2027: blocks(MIN_RENT_2027)}     # 3.045, 2.943 blocks: the floor
+MIN_RENT_YR = {2026: B(MIN_RENT_2026), 2027: B(MIN_RENT_2027)}
+assert MIN_RENT_YR == {2026: "$3.0B", 2027: "$2.9B"} and MIN_RENT_YR_S == "≈ $3B A YEAR"
+FLOOR_BLK = 3.0                                          # the floor line drawn at ≈ 3 blocks ("about three billion a year")
+assert all(abs(v - FLOOR_BLK) < 0.1 for v in MIN_RENT_BLK.values())
+assert MIN_RENT_TOTAL_S == "$31.5B"
+# ---- 6C: the risk factor (the 10-K's own words) and the value-menu timeline, both sides [K25] [CNBC] [Q325]
+RISK_SRC = "MCDONALD'S 10-K FOR 2025 · RISK FACTORS · " + RECREATION
+VM_TIMELINE = [   # (date, title, sub, source, side)  side: 'wood' = the franchisees, 'white2' = McDonald's
+    ("MAY 2024", "FRANCHISEES WARN ON THE $5 MEAL DEAL", "NOT SUSTAINABLE WITHOUT COMPANY INVESTMENT",
+     "NATIONAL OWNERS ASSOCIATION · " + SRC_CNBC, "wood"),
+    ("SEP 8, 2025", "VALUE MEALS BACK: " + EVM_S, "VS BUYING THE SAME ITEMS ONE BY ONE", SRC_FORTUNE, "white2"),
+    ("SEP–DEC 2025", "MCDONALD'S PAYS " + EVM_SHARE_S + " THE DISCOUNT", "IT CO-INVESTS WITH ITS FRANCHISEES",
+     "Q3 2025 CALL · NOV 5, 2025", "white2"),
+    ("Q1 2026", "SMALLER SUPPORT, THEN NONE", "AS SET OUT ON THE SAME CALL", "Q3 2025 CALL · NOV 5, 2025", "white2"),
+]
+assert EVM_S == "15%+ OFF" and EVM_SHARE_S == "HALF" and EVM_DISCOUNT == 0.15 and EVM_COMPANY_SHARE == 0.5
+CEO_LINE = "THE CEO: FEWER VISITS FROM LOW-INCOME DINERS"  # [Q325] QSR traffic from lower-income consumers "declining
+                                                       # nearly double digits" (Q3 2025): the voice says the figure
+# ---- 6E: lesson one: what it keeps (its own restaurants: 36% of revenue, ≈ 9% of restaurant margin) [K25]
+L1_REV_FRAC, L1_MARGIN_FRAC = co_share_rev, CO_MARGIN / TOTAL_MARGIN       # 0.360, 0.093
+assert (PCT(L1_REV_FRAC), "≈ " + PCT(L1_MARGIN_FRAC)) == L1_S == ("36%", "≈ 9%")
+assert abs(L1_MARGIN_FRAC - (1 - fr_share_margin)) < 1e-3
+# ---- 6F: lesson three: 5D's car park repainted (royalty 16 + rent 40 + advertising 16 = 72 of 400 spaces = 18%)
+L3_SPACES = EX_N["royalty"] + EX_N["rent"] + EX_N["ads"]
+L3_S = str(L3_SPACES) + " OF " + str(EX_N["sales"]) + " SPACES"
+assert L3_SPACES == 72 and abs(L3_SPACES / EX_N["sales"] - ex_stack) < 1e-12 and EX_STACK_S == "18%" and L3_S == "72 OF 400 SPACES"
+L3_SUM_S = ROY_OLD_S + " + " + RENT_RATE_S + " + " + AD_S + " = " + EX_STACK_S
+assert L3_SUM_S == "4% + ≈ 10% + 4% = 18%"
