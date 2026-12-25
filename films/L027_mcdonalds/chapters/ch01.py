@@ -121,7 +121,8 @@ def build(film, doc, ctx):
             ("INITIAL FEES", F.N(F.FEES["initial"]), False), ("FRANCHISED RESTAURANTS", F.N(F.REV["franchised"]), True),
             ("COMPANY-OPERATED SALES", F.N(F.REV["company"]), False), ("OTHER REVENUES", F.N(F.REV["other"]), False),
             ("TOTAL REVENUES", F.N(F.REV["total"]), True)]
-    hl = [(t_line - 0.1 + 0.16 * i, i) + (() if i == 0 else (t_line + 1.6,)) for i in range(len(rows))]
+    # the highlight sweeps down the table and passes (each row fades again just after it lit); only RENTS stays
+    hl = [(t_line - 0.1 + 0.12 * i, i) + (() if i == 0 else (t_line - 0.1 + 0.12 * i + 0.28,)) for i in range(len(rows))]
     add(PaperTable(bx + 960, by - 770, 1560, t_lay, "FROM THE 10-K FOR 2025  ·  " + F.RECREATION,
                    "REVENUES, $ MILLIONS  ·  MCDONALD'S CORPORATION", rows, row_h=116, size=74, hl=hl, rot=0.6))
     add(Ticket(bx + 980, by + 590, 1360, 300, t_15 - 0.05, F.TEASE_DAY_S, "ONE EXAMPLE RESTAURANT  ·  CHAPTER V", rot=-2.5))

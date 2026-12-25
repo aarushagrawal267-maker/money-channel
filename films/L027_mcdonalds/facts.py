@@ -426,3 +426,46 @@ PAYOFF = {1: ("I · WHO RUNS IT", UNITS_TOTAL_S + " RESTAURANTS · " + FR_SHARE_
 assert PAYOFF[1][1] == "45,356 RESTAURANTS · ≈ 95% FRANCHISED" and PAYOFF[5][1] == "$560K A YEAR · $1,534 A DAY"
 assert round(co_margin_pct * 100) == 15                # "15% VS 84%" (14.7% rounds to 15)
 DISCLAIMER = "Figures: McDonald's 10-K filings · the example restaurant is illustrative · not investment advice · not affiliated with McDonald's"
+
+# ==================================================================== film-only checks (stage 2, 25 Dec 2026: chapters II-III)
+# Arithmetic on the figures above only (no new source); every rounding the screen shows is asserted here.
+# ---- chapter 2 (II · WHERE THE MONEY COMES FROM)
+INIT_SLIVER_BLK = INIT_BLK                             # the initial fees: 0.088 of one block (2C / 2D)
+assert INIT_SLIVER_BLK < 0.1                           # "LESS THAN 1/10 OF ONE BLOCK"
+INIT_SHARE_FEES = FEES["initial"] / REV["franchised"]  # 0.53 % of the franchise fees
+INIT_SHARE_FEES_S = "≈ " + f"{INIT_SHARE_FEES * 100:.1f}%"
+assert INIT_SHARE_FEES_S == "≈ 0.5%"
+OTHER_SHARE = REV["other"] / REV["total"]              # 2.4 % of revenue
+OTHER_SHARE_S = "≈ " + PCT(OTHER_SHARE)
+assert OTHER_SHARE_S == "≈ 2%"
+assert abs(fr_share_rev + co_share_rev + OTHER_SHARE - 1) < 1e-9
+RENT_TENTHS = rent_share_total * 10                    # 3.88 of every 10 revenue dollars ("nearly four in ten")
+RENT_TENTHS_S = f"{RENT_TENTHS:.1f}"
+assert RENT_TENTHS_S == "3.9" and 3.8 < RENT_TENTHS < 4.0
+RENT_GT_CO_S = B(RENT_GT_CO)                           # "$0.8B": rent above the sales of the restaurants it runs (2F)
+assert RENT_GT_CO_S == "$0.8B"
+# ---- chapter 3 (III · WHAT IT KEEPS)
+# its own restaurants as one stack of white blocks (3A-3B): from the top, food & paper, staff, occupancy & other come off;
+# what stays is the margin (9,690 - 3,006 - 2,905 - 2,358 = 1,421: the 10-K's own figure is 1,422, each line rounded)
+CO_TOP = CO_BLK
+CO_FOOD_AT = CO_TOP - blocks(CO_COSTS["food"])         # 6.684
+CO_STAFF_AT = CO_FOOD_AT - blocks(CO_COSTS["payroll"])  # 3.779
+CO_OCC_AT = CO_STAFF_AT - blocks(CO_COSTS["occupancy"])  # 1.421 = what is left
+assert abs(CO_OCC_AT - blocks(CO_MARGIN)) <= 0.002 and B(CO_OCC_AT * BLOCK) == CO_MARGIN_S == "$1.4B"
+CO_ROUND_NOTE = ("EACH LINE ROUNDED IN THE 10-K: THEY ADD TO " + N(REV["company"] - sum(CO_COSTS.values())) + ", NOT "
+                 + N(CO_MARGIN))                     # the sheet's note (3B)
+assert REV["company"] - sum(CO_COSTS.values()) == 1_421 and CO_MARGIN == 1_422
+CO_PCT_ROUND_S = f"{round(co_margin_pct * 100)}%"      # "15%" (14.7 % rounded, as U3's payoff)
+assert CO_PCT_ROUND_S == "15%"
+CO_CENTS_S = f"≈ {round(co_margin_pct * 100)}¢"        # "≈ 15¢" of each $1 of its restaurants' sales
+assert CO_CENTS_S == "≈ 15¢"
+US_CO_M_S = {y: f"${v}M" for y, v in US_CO_MARGIN.items()}   # "$417M" (2024), "$360M" (2025)
+US_CO_DROP_S = "−" + PCT(-us_co_m_change)              # "−14%"
+assert US_CO_M_S == {2024: "$417M", 2025: "$360M"} and US_CO_DROP_S == "−14%"
+FR_OCC_BLK, FR_MARGIN_BLK = blocks(FR_OCC), blocks(FR_MARGIN)   # 2.618, 13.93 (3D)
+assert abs(FR_REV_BLK - FR_OCC_BLK - FR_MARGIN_BLK) < 1e-9
+FR_WOOD_BLK = ROY_BLK + INIT_BLK                       # 6.106: royalties + initial fees (basswood) under the rent (teal)
+TOTAL_MARGIN_S = B(TOTAL_MARGIN)                       # "$15.4B": all restaurant margin, 2025 (3F)
+assert TOTAL_MARGIN_S == "$15.4B"
+assert abs(fr_share_margin + CO_MARGIN / TOTAL_MARGIN - 1) < 1e-3
+MARGIN_NOTE_NP = MARGIN_NOTE + " · NOT NET PROFIT"      # restaurant margins are before office costs, interest and tax

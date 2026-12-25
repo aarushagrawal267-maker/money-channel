@@ -118,13 +118,18 @@
   },
   {
    "id": "R0b",
-   "what": "The units: massing blocks, ONE BLOCK = $1 BILLION (teal acrylic = rent, basswood = royalties, white foam = sales at the restaurants McDonald's runs, grey card = other, plain foam = sales at all restaurants); tiny restaurant models, ONE MODEL = 1% OF THE RESTAURANTS (basswood = franchised, white = run by McDonald's); scale figures, ONE FIGURE = 100,000 PEOPLE: drawn pictures of the 10-K's figures",
-   "where": "ch1 A (10.4 rent vs 6.0 royalty blocks), C (100 models), D (20 + 1.5 figures), E (site plates and parcels), F (139.4 blocks, 26.9 lifted); later chapters"
+   "what": "The units: massing blocks, ONE BLOCK = $1 BILLION (teal acrylic = rent, basswood = royalties, white foam = sales at the restaurants McDonald's runs, grey card = other, plain foam = sales at all restaurants); tiny restaurant models, ONE MODEL = 1% OF THE RESTAURANTS (basswood = franchised, white = run by McDonald's); scale figures, ONE FIGURE = 100,000 PEOPLE: drawn pictures of the 10-K's figures; stage 2 adds drawn explainers of the same figures: piles sorted by material, a cut bar of blocks and a magnifier (DETAIL A), two architect's scale rules (1 tick = $1 billion), a hanging balance, a model tower crane lifting cost blocks off, grey-card weights on a thin slab, struck kitchen icons, two acrylic columns (each = $1 of its own revenue) and two 100% bars",
+   "where": "ch1 A (10.4 rent vs 6.0 royalty blocks), C (100 models), D (20 + 1.5 figures), E (site plates and parcels), F (139.4 blocks, 26.9 lifted); ch2 A-F; ch3 A-F; later chapters"
   },
   {
    "id": "R1",
    "what": "RECREATION of figures from McDonald's 10-K for 2025 (revenues, $ millions: rents 10,442; royalties 6,018; initial fees 88; franchised restaurants 16,548; Company-operated sales 9,690; other 647; total 26,885), typeset for this video in its own row labels (not an image of the filing), labelled RECREATION on screen",
    "where": "ch1 B"
+  },
+  {
+   "id": "R1b",
+   "what": "RECREATION of figures from McDonald's 10-K for 2025 (the restaurants McDonald's runs, $ millions: sales 9,690; food & paper 3,006; payroll & benefits 2,905; occupancy & other 2,358; restaurant margin 1,422), typeset for this video in its own row labels (not an image of the filing), labelled RECREATION on screen, with a note that the rounded lines add to 1,421",
+   "where": "ch3 B"
   }
  ],
  "note": "Photos are illustrative and credited; no photo shows a worker as a victim or villain. Documents drawn in code are labelled RECREATION and show only the filing's figures."

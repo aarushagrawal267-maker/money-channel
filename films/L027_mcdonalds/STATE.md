@@ -4,9 +4,10 @@ Long cinematic film, 1920x1080, **8:01.2 (481.22 s)**, 116 lines, 1,364 spoken w
 Airs Wed 6 Jan 2027, 23:30 IST (a Short on Ray Kroc buying out the McDonald brothers airs Sat 2 Jan: the founder story is
 not retold here beyond one line on Harry Sonneborn's real-estate idea). Remake of the deleted long video `L016_mcdonalds`
 (owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
-**STATE: STAGE 1 DONE (25 Dec 2026).** Facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and
-chapter 1 are built and reviewed. Next: stage 2 (chapters 2-3), stage 3 (chapters 4-5), stage 4 (chapter 6, the finale,
-continuity, sound, full render, thumbnail, pipeline files). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (25 Dec 2026).** Stage 1: facts, script, voice (**FINAL, frozen**), metadata, photos, layout, the
+scaffold and chapter 1. Stage 2: chapters 2 and 3 (lines 22-51) built, probed, stripped, drafted at 720p and reviewed (see
+"Done (stage 2)"). Next: stage 3 (chapters 4-5), stage 4 (chapter 6, the finale, continuity, sound, full render,
+thumbnail, pipeline files). Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -249,13 +250,146 @@ RESTAURANTS, ONE FIGURE = 100,000 PEOPLE, and (planned, ch5) ONE PARKING SPACE =
 - Film length 8:01.2: at the bottom of the 8-9 minute target (1,364 words at Chatterbox's pace, inside the brief's 1,250-
   1,450; the voice ran 7:57.8 before the breathing gaps were added).
 
+## Done (stage 2, 25 Dec 2026)
+
+- `facts.py`: a stage-2 block BELOW stage 1's (arithmetic on the verbatim figures only, every rounding asserted; the MODEL
+  BLOCK and stage 1's asserts untouched): `INIT_SLIVER_BLK` (0.088 < 1/10 of a block), `INIT_SHARE_FEES_S` ≈ 0.5%,
+  `OTHER_SHARE` / `OTHER_SHARE_S` ≈ 2%, `RENT_TENTHS_S` "3.9" (of every $10 of revenue), `RENT_GT_CO_S` $0.8B; the stack of
+  its own restaurants `CO_TOP` / `CO_FOOD_AT` / `CO_STAFF_AT` / `CO_OCC_AT` (9.69 − 3.006 − 2.905 − 2.358 = 1.421 blocks: the
+  10-K's lines add to 1,421, its margin is 1,422; `CO_ROUND_NOTE` says so on screen, computed), `CO_PCT_ROUND_S` 15%,
+  `CO_CENTS_S` ≈ 15¢, `US_CO_M_S` $417M / $360M, `US_CO_DROP_S` −14%, `FR_OCC_BLK` 2.618 / `FR_MARGIN_BLK` 13.93,
+  `FR_WOOD_BLK` 6.106 (royalties + initial fees), `TOTAL_MARGIN_S` $15.4B, `MARGIN_NOTE_NP` (= `MARGIN_NOTE` + " · NOT NET
+  PROFIT": restaurant margins are not net profit; on every margin lot). `python3 films/L027_mcdonalds/facts.py`: all asserts pass.
+- `items.py` (docstring updated; nothing old changed): materials `wood_lt` (the initial fees' paler basswood) and `white2`
+  (white foam blocks that read on the white lot: its own restaurants' money everywhere in ch2-3); `SortBlocks`, `CutBar`,
+  `Magnifier`, `ScaleRule`, `Balance`, `CostStack` (with an optional model tower crane), `Squeeze`, `StruckIcon`, `Column`,
+  `StackBar`.
+- `chapters/ch02.py`, `chapters/ch03.py` (each docstring lists its lots and hits).
+- `chapters/ch01.py`: ONLY lot 1B's table highlight changed (the optional fix): the teal highlight now sweeps down the seven
+  rows and passes (each row fades 0.28 s after it lights, 0.12 s apart from "line by line"); only RENTS stays; by 16.2 s
+  (line 5 starts at 16.0) the other rows are clear (`scratchpad/L027/s2/`, probe 14.7-16.2 s). `out/draft_ch01.mp4` still
+  shows the old behaviour: stage 4's full render replaces it.
+- `script.json` `hero` / `typed` of lines 22-51 rewritten to what is built (`scratchpad/L027/tools/heroes_s2.py`; text,
+  spoken, gap_after and id asserted unchanged); `beats.md` re-made (`make_beats.py`: 0 warnings, 8:01.2).
+- `photos.json`: P04 (a burger in its box) now used (3C); `R1b` added (the RECREATION of the 10-K's lines for the
+  restaurants McDonald's runs, 3B); R0b's "what" / "where" name stage 2's drawn explainers. Photos used so far: P01, P02, P03,
+  P04. Free for chapters 4-6: P05, P06, P07, P08, P09.
+
+### What chapter 2 contains (`chapters/ch02.py`, row 2, travelled LEFT: 2A at x = 27,000 ... 2F at x = 0)
+- A (22-24) SORTED BY MATERIAL: 1F's 26.9 lit blocks arrive as 1F left them (two rows of 15, teal outlines, in their
+  materials; $26.9B ALL REVENUE · THE BLOCKS LIT ON LOT 1F top right); on "three" they fly (arcs, 1 s stagger) into three
+  piles on one scale (5 a row, block 130; pencil outlines waiting): FRANCHISE FEES (teal under basswood, a paler sliver),
+  ITS OWN RESTAURANTS' SALES (white2, 'COMPANY-OPERATED' IN THE 10-K), OTHER (grey card, $?.?B until 2B); $16.5B on
+  "sixteen", · 62% on "sixty-two", $9.7B on "nine", · 36% on "thirty-six".
+- B (25-26): OTHER REVENUE · AND WHO PAYS WHAT: one pencil block outline ($1 billion) with its 0.647 set in grey card on
+  "other" ($0.6B, TECH FEES · BRAND LICENSING · ≈ 2%); 1C's restaurant models, sorted apart: 95.5 pale models turn
+  basswood on "forty-three" (43,317 FRANCHISED · THEY PAY FEES · THEIR FEES: $16.5B), 4.5 light white with teal rings on
+  "two thousand" (2,039 RUN BY MCDONALD'S · ITS SALES: $9.7B).
+- C (27-29) A SLICED MASSING MODEL: the 16.5 fee blocks in ONE row (block 170); a teal laser cuts it on "franchise", the
+  basswood part slides off on "fees"; RENT on "Rent", $10.4B on "ten" (FOR THE SITE); ROYALTIES, $6.0B on "six" (A % OF
+  SALES); a small teal ring finds the paler sliver at the end.
+- D (30) DETAIL A: the same bar small; a teal detail ring round its end, a dashed leader and a magnifier lens (x9) showing
+  the sliver; INITIAL FEES; $88M on "eighty-eight" (the sliver outlined teal, a ping); ONE-OFF: NEW RESTAURANTS, NEW
+  FRANCHISES; LESS THAN 1/10 OF ONE BLOCK · ≈ 0.5% OF THE FEES.
+- E (31-32) HOW BIG IS RENT?: two architect's scale rules on one scale (1 tick = $1 billion): ALL FRANCHISE FEES $16.5B,
+  its teal inlay (RENT $10.4B) grows on "about", 63% on "sixty-three"; ALL REVENUE $26.9B in tenths (1-10), its inlay grows
+  on "nearly", 39% on "four", a teal pointer 3.9 OF EVERY $10 on "ten".
+- F (33-34) A HANGING BALANCE: rent's tower (10.4 teal) and its own restaurants' sales (9.7 white2) on two pans; the beam
+  tips toward rent on "topped" (+ $0.8B); a teal tag REVENUE ≠ PROFIT on "isn't"; a teal ? on "keep"; the arrow out LEFT.
+  Last key `E(34) − 0.15`. Then U2 (II · WHERE IT COMES FROM / RENT $10.4B · ROYALTIES $6.0B / RENT > SALES OF ITS OWN
+  RESTAURANTS), J3.
+
+### What chapter 3 contains (`chapters/ch03.py`, row 3, travelled RIGHT: 3A at x = 0 ... 3F at x = 27,000)
+- A (35-37) A MODEL TOWER CRANE: its own restaurants' sales as one tower of 9.7 white2 blocks (block 100; ITS OWN 2,039
+  RESTAURANTS, $9.7B on "nine", SALES · 2025); on "Minus" the hook lifts the top 3.0 blocks and sets them down to the side
+  (pencil outlines stay), −$3.0B on "three" (FOOD & PAPER); then the next 2.9 (−$2.9B on "two", STAFF).
+- B (38-40): a RECREATION of the 10-K's lines for the restaurants it runs ($ millions; food and staff marked on arrival,
+  occupancy on "two", the margin on "one"); the tower as 3A left it (outlines); the occupancy blocks lift off on "Minus",
+  −$2.4B on "point" (OCCUPANCY & OTHER); LEFT $1.4B · 14.7% on "one" with a teal loop round what stays; ≈ 15¢ OF EACH $1 OF
+  SALES on "fifteen"; notes: the rounding (1,421 vs 1,422) and MARGIN_NOTE_NP.
+- C (41-43): P04 (a burger in its box) with a teal ring on "burger"; the thin slab (LEFT: $1.4B OF $9.7B · 14.7%) flashes
+  teal on "thin"; three grey-card weights PRICE WAR / WAGES / BEEF drop onto it on "war" / "wages" / "beef" and press it
+  thinner; a teal pulse runs along it on "here"; 'U.S. COMPANY-OPERATED MARGINS' (the filing's own term, quoted; its reason,
+  spoken, is NOT typed: rule 5) 2024 $417M / 2025 $360M as two slabs on one scale, −14% on "fourteen".
+- D (44-46): WHAT THE FEES COST MCDONALD'S: the 16.5 fee blocks as 2A's pile (5 a row, block 130) but with rent on top
+  (basswood royalties under teal rent); $16.5B on "sixteen"; the 2.6 blocks of occupancy (taken from the rent, the cost of
+  the sites) lift off the top on "two" and land aside (−$2.6B, OCCUPANCY, LEASES · DEPRECIATION), outlines left; KITCHEN
+  COSTS: NONE ON ITS SIDE: a food icon struck through teal on "food", a crew figure on "crew"; THE FRANCHISEES PAY THEIR OWN
+  FOOD AND CREW (basswood: their side, for fairness).
+- E (47-48): WHAT EACH SIDE KEEPS OF $1: two clear acrylic columns on one scale (EACH COLUMN = $1 OF ITS OWN REVENUE): RUN
+  BY MCDONALD'S filled 15% (white2; $1.4B OF $9.7B IN SALES); FRANCHISED fills to 84% (basswood) on "thirteen", $13.9B then
+  (OF $16.5B IN FEES), 84% on "eighty-four"; on "Same" the same plain restaurant model drops onto both columns; teal pings
+  at both levels on "different".
+- F (49-51): SHARE OF REVENUE VS SHARE OF MARGIN: two 100% bars: REVENUE $26.9B (FROM FRANCHISEES sets in on "sixty-two"
+  with 62%; ITS OWN RESTAURANTS 36%; OTHER) and RESTAURANT MARGIN $15.4B (FROM FRANCHISEES on "ninety", ≈ 90%, a teal loop;
+  ≈ 9%); THE 10-K'S OWN WORDS: 'APPROXIMATELY 90%'; a teal ? on "question"; a restaurant on a teal site plate (McDonald's
+  land: chapter IV's subject) lights on "rent"; the arrow out RIGHT on "for". Last key `E(51) − 0.15`. Then U3 (III · WHAT IT
+  KEEPS / 15% VS 84% MARGIN / ≈ 90% OF THE MARGIN FROM FRANCHISEES), J4.
+
+### Checked (stage 2, final code)
+- `out/contact_ch02.jpg` (a still per line + the U1 -> J2 -> 2A turn and the hits) and `out/contact_ch03.jpg` (a still per
+  line + the hits, the crane's lifts, the U2 -> J3 -> 3A and U3 -> J4 turns); `out/strips_ch02.jpg` (the turn 1->2, A->B ...
+  E->F, the turn 2->3) and `out/strips_ch03.jpg` (A->B ... E->F, the turn 3->4 to the ch4 placeholder): every glide shows the
+  town between two lots, motion-blurred, no empty frame; the joins J2 -> 2A, J3 -> 3A and U3 -> J4 are clean.
+- 720p drafts with voice: `out/draft_ch02.mp4` (78.5-135.5 s: from 1F's last line through U1, J2, chapter 2, U2, J3 to 3A)
+  and `out/draft_ch03.mp4` (132.0-197.5 s: from U2 through J3, chapter 3, U3, J4 to the ch4 placeholder), and frames pulled at
+  the hit words: `out/draft_ch02_frames.jpg` and `out/draft_ch03_frames.jpg`: every hit lands on its word.
+- Full-size frames looked at (`scratchpad/L027/s2/hd_*.jpg`): 2A, 3A, 3B, 3C, 3D.
+- `scratchpad/L027/tools/checks.py films/L027_mcdonalds 80 197 0.2`: 0 findings (nothing closer than 5 % / 7 % to an edge in
+  a hold, nothing readable under the 74 % line, no text under 20 px caps, no overlapping texts); `rule4.py ... 1 51`: nothing
+  (rule 5 traps avoided while writing: "fees from franchisees", "the franchise side", "on the dollar", "of every sale", "when a
+  restaurant opens", "restaurants it runs", "of restaurant margin", "ongoing inflationary cost pressures" (line 43: the
+  filing's reason is spoken, never typed), "sales at the"); `make_beats.py`: 0 warnings.
+- Fixed after the passes: white foam blocks read as empty pencil outlines on the white lot (new material `white2`); the sorted
+  piles showed a seam inside every block cut by the two layouts (pieces of one block are drawn as one); 2B's pencil models
+  were invisible before their word (pale 'dim' models now); 3A's tower was too thin and the crane's cab touched the frame top
+  (block 100, no header, the cab under the jib, a tower shadow); labels above the cost drops were crossed by the blocks
+  being lowered (labels now beside the drops, 3A, 3B, 3D); 3D's lifted chunk floated (a wall chunk is now re-laid by
+  `SortBlocks`); 3D's wall now matches 2A's pile.
+
+### What stages 3-4 must know (from stage 2)
+- Same key pattern as ch1: first key `L(first) + 0.45 .. 0.5`, last `E(last) − 0.15`, glides about 1.0 s (leave `E(i) − 0.1`,
+  arrive `L(i+1) + 0.3 .. 0.45`: arrive at + 0.3 when the first hit word comes early, as 2C, 2F, 3B do).
+- 4A sits 5,400 px from J4 (not in the J hold): lay it out at `L(52) − 0.6`. Ch3 ends on "what exactly are they paying rent
+  for?" with a teal ? and a restaurant on a teal site plate (3F): ch4 A should open on the site (P01 or a model lot, its land
+  outlined teal), paying off 1B's THE SITE · CHAPTER IV and 3F's plate.
+- Colours used in ch2-3 (keep them): TEAL ACRYLIC = rent (the inlays, the rent tower, the occupancy lifted from it);
+  BASSWOOD = royalties AND the franchise side (3E's franchised column, 3F's FROM FRANCHISEES, the fairness line in 3D);
+  `white2` = its own restaurants (blocks, columns, bar parts); GREY CARD = other revenue, and the weights of 3C (pressures,
+  not money); `wood_lt` = the initial fees. Units: ONE BLOCK = $1 BILLION everywhere except 3E's columns (EACH COLUMN = $1 OF
+  ITS OWN REVENUE, said on screen) and 3F's 100% bars.
+- Lot types used so far (vary them in ch4-6): hook towers (1A); photo + paper table + ticket (1B); 100 restaurant models (1C,
+  2B); photo + scale figures (1D); site plates + parcels + photo (1E); a block wall (1F); piles sorted by material (2A); a
+  pencil block with a fraction (2B); a cut bar (2C); a magnifier detail (2D); scale rules (2E); a hanging balance (2F); a
+  crane and a tower (3A); a paper recreation + tower (3B); photo + weights on a slab + two slabs (3C); a wall + struck icons
+  (3D); acrylic columns (3E); two 100% bars (3F).
+- New items cue their own sounds: `SortBlocks` ticks, `CutBar` pencil + slide (the laser), `Magnifier` pop, `ScaleRule`
+  slide, `Balance` pop (the tip), `CostStack` slide per lift (a crane hum / winch would fit), `Squeeze` ticks per weight
+  (a heavy thud would fit), `StruckIcon` pencil, `Column` slide (fill) + pop (the model), `StackBar` slide.
+- Render speed (720p, 3 workers): ch2's 57 s (1,710 frames) in 211 s, ch3's 65.5 s (1,965 frames) in 267 s; probe sheets of 25-50 stills take under a minute;
+  `checks.py` over 117 s takes seconds.
+- `ctx.W` words met: W(36/37/38, "Minus"), W(38, "point") (the −$2.4B lands on "point": "two" is spoken before 3B's
+  arrival), W(26, "two thousand"), W(47, "thirteen"), W(51, "question").
+
+### Unsure (stage 2)
+- 3D lifts the occupancy cost off the RENT part of the fee pile (the cost of the sites McDonald's leases to franchisees);
+  the 10-K does not split occupancy between rent and royalties: it is a picture of the totals ($16.5B − $2.6B = $13.9B),
+  not a claim about which fee pays it.
+- 3E's columns use a second unit (each column = $1 of its own revenue) so 15% and 84% stand on one scale; said on screen.
+- "Same arches": the two restaurant models on 3E's columns are the same plain generic model (no arches, no logo).
+- 2B's line 25 "mostly technology fees and brand licensing" comes from the old video's script (old research), typed as TECH
+  FEES · BRAND LICENSING; ≈ 2% is derived (647 / 26,885, asserted).
+- 3C's weights (price war, wages, beef) are the voice's examples of pressure, not figures; the only figure is the 10-K's US
+  company-operated margin drop.
+- The 3A crane's jib sits near the frame top (about 7 % down; no text there); the space under it is the hook's working space.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I Who runs the restaurants | `chapters/ch01.py` | 1-21 | 0.40 | 78.82 | 78.4 s | 224 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II Where the money comes from | `chapters/ch02.py` | 22-34 | 81.22 | 132.20 | 51.0 s | 142 | row 2 (y 2,700), left | placeholder (stage 2) |
-| 3 III What it keeps | `chapters/ch03.py` | 35-51 | 134.60 | 193.75 | 59.2 s | 174 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 2 II Where the money comes from | `chapters/ch02.py` | 22-34 | 81.22 | 132.20 | 51.0 s | 142 | row 2 (y 2,700), left | BUILT (stage 2) |
+| 3 III What it keeps | `chapters/ch03.py` | 35-51 | 134.60 | 193.75 | 59.2 s | 174 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV The landlord under the arches | `chapters/ch04.py` | 52-69 | 196.15 | 264.38 | 68.2 s | 216 | row 4 (y 8,100), left | placeholder (stage 3) |
 | 5 V One restaurant's checks | `chapters/ch05.py` | 70-90 | 266.78 | 356.51 | 89.7 s | 274 | row 5 (y 10,800), right | placeholder (stage 3) |
 | 6 VI When sales fall | `chapters/ch06.py` | 91-114 | 358.91 | 462.42 | 103.5 s | 316 | row 6 (y 13,500), left | placeholder (stage 4) |
@@ -333,7 +467,8 @@ Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304
 (+ `checks_lib.py`), `strips.py PROJECT OUT t0:t1[:n] ...`, `stills.py PROJECT OUTPREFIX t,t,... [size]`, `frames.py VIDEO
 OUT t,t,... [cols] [labels]`, `medium_check.py` (Whisper medium.en, beam 5), `name_test.py` (pronunciation tests),
 `make_meta.py` (writes meta.json and measures the description as `pipeline/upload.py` builds it), `set_tail.py`,
-`heroes_s1.py`, `make_est.py` (a scratch copy with an estimated timing). `scratchpad/L027/make_script.py` + `notes.json`
+`heroes_s1.py`, `heroes_s2.py` (lines 22-51), `make_est.py` (a scratch copy with an estimated timing). Stage 2's stills, its
+backups of the stage-1 files and its logs are in `scratchpad/L027/s2/` (`tw.py SIZE 'TEXT'` measures Bebas Neue widths). `scratchpad/L027/make_script.py` + `notes.json`
 wrote script.json (do NOT re-run for text: the voice is frozen).
 
 ## Known quirks and traps
@@ -357,8 +492,8 @@ wrote script.json (do NOT re-run for text: the voice is frozen).
       its frames (25 Dec 2026).
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`
       and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
-      drafts; hero / typed of lines 22-51; STATE.md updated.
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts with their frames; hero / typed of lines 22-51; photos.json (P04, R1b); STATE.md updated (25 Dec 2026).
 - [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, drafts; hero / typed of lines 52-90;
       photos.json R2 (the term sheet); STATE.md updated.
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects and a score made for this world, the

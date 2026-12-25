@@ -52,6 +52,21 @@ Written for L027 (stage 1):
     Mount, Tape   a white photo mount with a shadow under a Print (z below it); masking tape over its corners
 Copied from films/L026_rent_vs_buy/items.py (via L025 / L024), recoloured through the constants below:
     Rule, Arrow, Bracket, Marker, LitTxt, Ring, Loop, Ping, Check.
+Written for L027 (stage 2: chapters II-III; nothing above changed):
+    MATS 'wood_lt' (paler basswood: the initial fees) and 'white2' (white foam blocks that read on a white lot: its own
+                  restaurants' money in ch2-3)
+    SortBlocks    the same blocks re-sorted from one block-wall layout to another (2A: 1F's 26.9 into three piles; 3D: a
+                  cost lifted off a wall, src_ghost leaves its pencil outlines); pieces of one block are drawn as one
+    CutBar        a row of blocks cut by a teal laser, the right part sliding off (2C); already cut (2D); x_of(u)
+    Magnifier     an architect's DETAIL callout: a teal ring, a dashed leader, a lens showing a source item x mag (2D)
+    ScaleRule     an architect's scale rule (1 tick = 1 unit) with a teal acrylic inlay growing to a value; tenths (2E)
+    Balance       a hanging balance with a block tower on each pan, tipping toward the heavier (2F)
+    CostStack     a tower / wall of blocks whose costs are lifted off and set down aside (pencil outlines stay), with an
+                  optional model tower crane doing the lifting (3A, 3B)
+    Squeeze       a thin white slab with grey-card weights dropping onto it on their words, a teal pulse (3C)
+    StruckIcon    a cost that is not there: a food / crew icon in a pencil box, struck through teal (3D)
+    Column        a clear acrylic column = $1, filled with a material to a fraction; a restaurant model drops on top (3E)
+    StackBar      a 100 % bar as a slab cut into materials, each piece set in on its word (3F)
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -2057,3 +2072,852 @@ class BlockWall(Item):
                             mat = st
                     draw_block(c, x + a0 * self.s + ox, y + oy - drop, self.s, mat, aa * min(1.0, u * 2.5),
                                wfrac=a1 - a0, seed=i, outline=outline, shadow=False)
+
+
+# ====================================================================== stage 2 (chapters II-III)
+
+MATS["wood_lt"] = ((236, 210, 168), (246, 228, 196), (192, 158, 108), (252, 240, 216))   # paler basswood: initial fees
+MATS["white2"] = ((221, 222, 218), (250, 250, 247), (165, 167, 163), (255, 255, 255))  # white foam blocks that read on a white lot
+
+
+class _Lay:
+    """A block-wall layout: x, y = the first block's front-face bottom-left; filled left -> right, bottom -> top, `cols`
+    a row; s = block size, gap. vertical=True (a one-column tower): a fraction of a block is a lower slab (hfrac),
+    otherwise a narrower block (wfrac)."""
+
+    def __init__(self, x, y, cols, s, gap):
+        self.x, self.y, self.cols, self.s, self.gap = x, y, cols, s, gap
+        self.vertical = cols == 1
+
+    def cell(self, i):
+        col, row = i % self.cols, i // self.cols
+        return self.x + col * (self.s + self.gap), self.y - row * (self.s + self.gap)
+
+    def piece(self, u0, u1):
+        """(x, y, wfrac, hfrac) of the stretch [u0, u1) inside one block (u0, u1 in blocks, same block)."""
+        i = int(math.floor(u0 + 1e-9))
+        x, y = self.cell(i)
+        f0, f1 = u0 - i, u1 - i
+        if self.vertical:
+            return x, y - f0 * self.s, 1.0, f1 - f0
+        return x + f0 * self.s, y, f1 - f0, 1.0
+
+
+def _cuts(a, b, extra=()):
+    """[a, b) cut at every whole number and at `extra` points inside it."""
+    pts = {a, b} | {float(k) for k in range(int(math.floor(a)) + 1, int(math.ceil(b)))} | {p for p in extra if a < p < b}
+    pts = sorted(pts)
+    return [(pts[k], pts[k + 1]) for k in range(len(pts) - 1) if pts[k + 1] - pts[k] > 1e-6]
+
+
+class SortBlocks(Item):
+    """The same blocks re-sorted (ONE BLOCK = $1 BILLION): each segment of money moves from one block-wall layout to
+    another. segs=[(mat, amount, src_lay, src_at, dst_lay, dst_at)] (lay = (x, y, cols, s, gap); at = where the segment
+    starts in that layout, in blocks); pieces are cut at both layouts' block edges. Until its move a piece sits at src
+    (with a teal outline when src_outline, as lot 1F lit them); it flies in an arc (lift px) over dur, the pieces
+    staggered over `stagger` s from t_move; dst_ghost draws the destination's pencil outlines from t_in until each piece
+    lands; src_ghost leaves pencil outlines where a piece was (a cost taken off). SortBlocks(segs, t_in, t_move, dur=0.65,
+    stagger=0.9, lift=260)"""
+    z = 30
+
+    def __init__(self, segs, t_in, t_move, dur=0.65, stagger=0.9, lift=260, src_outline=True, dst_ghost=True, src_ghost=False,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.t_move, self.dur, self.lift, self.src_outline, self.dst_ghost = t_move, dur, lift, src_outline, dst_ghost
+        self.src_ghost = src_ghost
+        self.pieces = []                       # (mat, src (x, y, wf, hf), dst (x, y, wf, hf), s, seed)
+        sk, dk = [], []                        # the source / destination block each piece belongs to
+        for k, (mat, amt, sl, sa, dl, da) in enumerate(segs):
+            S, D = _Lay(*sl), _Lay(*dl)
+            # cut [0, amt) where either layout crosses a block edge
+            ext = [math.ceil(sa) - sa + j for j in range(int(amt) + 2)] + [math.ceil(da) - da + j for j in range(int(amt) + 2)]
+            pts = sorted({0.0, amt} | {q for q in ext if 1e-6 < q < amt - 1e-6})
+            for (u0, u1) in zip(pts[:-1], pts[1:]):
+                self.pieces.append((mat, S.piece(sa + u0, sa + u1), D.piece(da + u0, da + u1), S.s, k * 31 + int(u0)))
+                sk.append((id(sl), math.floor(sa + u0 + 1e-9), mat))
+                dk.append((id(dl), math.floor(da + u0 + 1e-9), mat))
+        n = len(self.pieces)
+        # pieces of one source block leave together; pieces of one block (at rest) are drawn as one block, no seam
+        groups = sorted({g for g in sk}, key=lambda g: min((self.pieces[j][1][0], -self.pieces[j][1][1]) for j in range(n) if sk[j] == g))
+        rank = {g: r for r, g in enumerate(groups)}
+        self.ts = [t_move + stagger * rank[sk[j]] / max(1, len(groups) - 1) for j in range(n)]
+        self.sgrp, self.dgrp = {}, {}
+        for j in range(n):
+            self.sgrp.setdefault(sk[j], []).append(j)
+            self.dgrp.setdefault(dk[j], []).append(j)
+        xs = [p[q][0] for p in self.pieces for q in (1, 2)]
+        ys = [p[q][1] for p in self.pieces for q in (1, 2)]
+        self.bb = (min(xs) - 300, min(ys) - 700, max(xs) + 400, max(ys) + 200)
+
+    @staticmethod
+    def _merge(geoms):
+        """one (x, y, wf, hf) for pieces that tile one block side by side (or stacked, in a tower)"""
+        x0 = min(g[0] for g in geoms)
+        if all(abs(g[1] - geoms[0][1]) < 1e-6 for g in geoms):
+            return x0, geoms[0][1], sum(g[2] for g in geoms), geoms[0][3]
+        return x0, max(g[1] for g in geoms), geoms[0][2], sum(g[3] for g in geoms)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(*self.bb)
+
+    def cues(self):
+        return [("ticks", self.t_move, 0.45, {})] if (self.sfx and self.t_move > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        if self.dst_ghost:
+            for g, js in self.dgrp.items():
+                if any(t < self.ts[j] + self.dur for j in js):
+                    x, y, wf, hf = self._merge([self.pieces[j][2] for j in js])
+                    draw_block(c, x, y, self.pieces[js[0]][3], "ghost", a * 0.9, hfrac=hf, wfrac=wf, shadow=False)
+        if self.src_ghost:
+            for g, js in self.sgrp.items():
+                if all(t >= self.ts[j] for j in js):
+                    x, y, wf, hf = self._merge([self.pieces[j][1] for j in js])
+                    draw_block(c, x, y, self.pieces[js[0]][3], "ghost", a * 0.95, hfrac=hf, wfrac=wf, shadow=False)
+        live = []
+        done = set()
+        for grp, key in ((self.sgrp, 0.0), (self.dgrp, 1.0)):       # whole blocks at rest (before / after the move)
+            for g, js in grp.items():
+                us = [ease_in_out(ramp(t, self.ts[j], self.dur)) for j in js]
+                if len(js) > 1 and all(abs(u - key) < 1e-9 for u in us):
+                    x, y, wf, hf = self._merge([self.pieces[j][1 if key == 0.0 else 2] for j in js])
+                    mat, s, seed = self.pieces[js[0]][0], self.pieces[js[0]][3], self.pieces[js[0]][4]
+                    ol = (TEAL_HI if mat == "teal" else TEAL) if (self.src_outline and key == 0.0) else None
+                    live.append((y, x, mat, wf, hf, s, seed, ol, key))
+                    done.update(js)
+        for j, (mat, src, dst, s, seed) in enumerate(self.pieces):
+            if j in done:
+                continue
+            u = ease_in_out(ramp(t, self.ts[j], self.dur))
+            x = src[0] + (dst[0] - src[0]) * u
+            y = src[1] + (dst[1] - src[1]) * u - self.lift * math.sin(math.pi * u)
+            wf = src[2] + (dst[2] - src[2]) * u
+            hf = src[3] + (dst[3] - src[3]) * u
+            ol = None
+            if self.src_outline and u < 1.0:
+                ol = TEAL_HI if mat == "teal" else TEAL
+            live.append((y, x, mat, wf, hf, s, seed, ol, u))
+        live.sort(key=lambda q: (-round(q[0], 1), q[1]))
+        for (y, x, mat, wf, hf, s, seed, ol, u) in live:
+            oa = a * (1.0 - ease_out_cubic(clamp((u - 0.85) / 0.15))) if ol is not None else a
+            draw_block(c, x, y, s, mat, a, hfrac=hf, wfrac=wf, seed=seed, shadow=False)
+            if ol is not None and oa > 0:
+                draw_block(c, x, y, s, mat, oa, hfrac=hf, wfrac=wf, seed=seed, shadow=False, outline=ol)
+
+
+class CutBar(Item):
+    """A bar of massing blocks in ONE row (ONE BLOCK = $1 BILLION), materials by range: ranges=[(mat, a, b)] (in blocks,
+    0-based). At t_cut a teal laser runs down through position `cut` (a block may be cut in two); from t_slide the part
+    right of the cut slides `slide` px to the right. outlines=[(t, a, b, rgb)] outline a stretch (a sliver to notice).
+    t_cut < t_in: already cut and apart. CutBar(x, y, ranges, s, t_in, gap=8, cut=None, t_cut=None, t_slide=None,
+    slide=300)  (x, y = the first block's front-face bottom-left). x_of(u, t) = world x of position u."""
+    z = 30
+
+    def __init__(self, x, y, ranges, s, t_in, gap=8, cut=None, t_cut=None, t_slide=None, slide=300, outlines=(), t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.ranges, self.s, self.gap = x, y, ranges, s, gap
+        self.cut, self.t_cut, self.slide = cut, t_cut, slide
+        self.t_slide = t_slide if t_slide is not None else (t_cut + 0.35 if t_cut is not None else None)
+        self.outlines = list(outlines)
+        self.n = max(b for (_, _, b) in ranges)
+        pts = [cut] if cut is not None else []
+        pts += [a for (_, a, _) in ranges] + [b for (_, _, b) in ranges]
+        self.pieces = []
+        for (mat, a, b) in ranges:
+            for (u0, u1) in _cuts(a, b, pts):
+                self.pieces.append((mat, u0, u1))
+
+    def pitch(self):
+        return self.s + self.gap
+
+    def _off(self, t):
+        if self.cut is None or self.t_slide is None:
+            return 0.0
+        return self.slide * ease_in_out(ramp(t, self.t_slide, 0.5))
+
+    def x_of(self, u, t=1e9):
+        i = int(math.floor(u + 1e-9))
+        x = self.x + i * self.pitch() + (u - i) * self.s
+        if self.cut is not None and u >= self.cut - 1e-9:
+            x += self._off(t)
+        return x
+
+    def top_y(self):
+        return self.y - self.s
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 300, self.y - self.s * 1.6 - 400, self.x + (self.n + 1) * self.pitch() + self.slide + 300,
+                                  self.y + 300)
+
+    def cues(self):
+        out = [("pencil", self.t_cut, 0.5, {}), ("slide", self.t_slide, 0.4, {})] if (self.t_cut or 0) > 0.05 else []
+        return out if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        # one soft ground shadow for each part
+        for (mat, u0, u1) in self.pieces:
+            x0 = self.x_of(u0, t)
+            i = int(math.floor(u0 + 1e-9))
+            draw_block(c, x0, self.y, s, mat, a, wfrac=u1 - u0, seed=i, shadow=False)
+            for (to, oa_, ob_, rgb) in self.outlines:
+                if t >= to and u0 >= oa_ - 1e-9 and u1 <= ob_ + 1e-9:
+                    k = ease_out_cubic(ramp(t, to, 0.3))
+                    draw_block(c, x0, self.y, s, mat, a * k, wfrac=u1 - u0, seed=i, shadow=False, outline=rgb)
+        if self.cut is not None and self.t_cut is not None and self.t_cut <= t < self.t_cut + 0.9:
+            u = ease_out_cubic(ramp(t, self.t_cut, 0.32))
+            xc = self.x_of(self.cut, self.t_cut)
+            y0, y1 = self.y - s * 1.55, self.y + s * 0.25
+            ye = y0 + (y1 - y0) * u
+            fa = a * (1 - ramp(t, self.t_cut + 0.4, 0.45))
+            c.drawLine(xc, y0, xc, ye, paint(TEAL_HI, 0.9 * fa, stroke=10, blur=4))
+            c.drawLine(xc, y0, xc, ye, paint((255, 255, 255), 0.9 * fa, stroke=4))
+            if u < 1:
+                _laser(c, xc, ye, fa, r=18)
+
+
+class Magnifier(Item):
+    """An architect's DETAIL callout as a magnifier: a small teal ring round a point (sx, sy) of a source item, a
+    dashed teal leader to a lens at (x, y) of radius r, and inside the lens the source drawn `mag` times bigger round
+    that point (teal acrylic rim, a basswood handle down-right). Pops in from t_in. Magnifier(x, y, r, t_in, src, sx,
+    sy, mag=8, bubble=80)"""
+    z = 45
+
+    def __init__(self, x, y, r, t_in, src, sx, sy, mag=8.0, bubble=80, handle=True, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.src, self.sx, self.sy, self.mag, self.bubble, self.handle = x, y, r, src, sx, sy, mag, bubble, handle
+
+    def bounds(self, res):
+        R = self.r * 1.7
+        return skia.Rect.MakeLTRB(min(self.x - R, self.sx - 300), min(self.y - R, self.sy - 300), max(self.x + R, self.sx + 300),
+                                  max(self.y + R, self.sy + 300))
+
+    def cues(self):
+        return [("pop", self.t_in, 0.45, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        # the detail bubble and its dashed leader
+        u0 = ease_out_cubic(ramp(t, self.t_in, 0.35))
+        c.drawCircle(self.sx, self.sy, self.bubble, paint(TEAL, a, stroke=12))
+        dx, dy = self.x - self.sx, self.y - self.sy
+        d = math.hypot(dx, dy)
+        if d > self.bubble + self.r:
+            ux, uy = dx / d, dy / d
+            ax_, ay_ = self.sx + ux * self.bubble, self.sy + uy * self.bubble
+            bx_, by_ = self.x - ux * self.r, self.y - uy * self.r
+            p = paint(TEAL, a, stroke=10); p.setPathEffect(skia.DashPathEffect.Make([34, 22], 0))
+            c.drawLine(ax_, ay_, ax_ + (bx_ - ax_) * u0, ay_ + (by_ - ay_) * u0, p)
+        k = ease_out_back(ramp(t, self.t_in + 0.15, 0.4), 1.4)
+        if k <= 0.01:
+            return
+        r = self.r * k
+        if self.handle:
+            hx, hy = self.x + r * 0.72, self.y + r * 0.72
+            c.save(); c.translate(hx, hy); c.rotate(45)
+            c.drawRoundRect(skia.Rect.MakeXYWH(10, -r * 0.13 + 18, r * 0.62, r * 0.26), 30, 30, paint((0, 0, 0), 0.25 * a, blur=16))
+            c.drawRoundRect(skia.Rect.MakeXYWH(0, -r * 0.13, r * 0.62, r * 0.26), 30, 30, paint(WOOD, a))
+            c.drawRoundRect(skia.Rect.MakeXYWH(0, -r * 0.13, r * 0.62, r * 0.26), 30, 30, paint(WOOD_DK, 0.6 * a, stroke=6))
+            c.restore()
+        c.drawCircle(self.x + 18, self.y + 30, r, paint((0, 0, 0), 0.28 * a, blur=24))
+        c.save()
+        clip = skia.Path(); clip.addCircle(self.x, self.y, r)
+        c.clipPath(clip, skia.ClipOp.kIntersect, True)
+        c.drawCircle(self.x, self.y, r, paint(FOAM, a))
+        c.translate(self.x, self.y); c.scale(self.mag, self.mag); c.translate(-self.sx, -self.sy)
+        self.src.draw(c, res, t)
+        c.restore()
+        g = skia.GradientShader.MakeLinear([skia.Point(self.x - r, self.y - r), skia.Point(self.x + r, self.y + r)],
+                                           [color((255, 255, 255), 0.22 * a), color((255, 255, 255), 0.0)])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawCircle(self.x, self.y, r, gp)
+        c.drawCircle(self.x, self.y, r, paint(TEAL, a, stroke=max(8.0, r * 0.075)))
+        c.drawArc(skia.Rect.MakeXYWH(self.x - r * 0.93, self.y - r * 0.93, r * 1.86, r * 1.86), 200, 60, False,
+                  paint(TEAL_HI, 0.8 * a, stroke=max(4.0, r * 0.02)))
+
+
+class ScaleRule(Item):
+    """An architect's scale rule lying on the lot (cabinet view, pale plastic), `length` px long = `units` (one tick a
+    unit, a longer one every 5); a teal acrylic inlay grows along its front from the left to `fill` units at fill_t.
+    tenths=True adds ten equal divisions under it, numbered 1-10 (`num_size`). ScaleRule(x, y, length, units, t_in,
+    fill, fill_t, thick=110)  (x, y = the front face's top-left)."""
+    z = 30
+
+    def __init__(self, x, y, length, units, t_in, fill=0.0, fill_t=None, thick=110, tenths=False, num_size=84, dur=0.7,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.length, self.units, self.fill, self.thick, self.tenths, self.num_size, self.dur = \
+            x, y, length, units, fill, thick, tenths, num_size, dur
+        self.fill_t = t_in if fill_t is None else fill_t
+
+    def ux(self, u):
+        return self.x + self.length * u / self.units
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.y - self.thick - 200, self.x + self.length + self.thick + 200,
+                                  self.y + self.thick + 400)
+
+    def cues(self):
+        return [("slide", self.fill_t, 0.4, {})] if (self.sfx and self.fill_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, L, h = self.x, self.y, self.length, self.thick
+        dx, dy = DEPTH[0] * h * 0.9, DEPTH[1] * h * 0.9
+        body, top, side = (236, 238, 236), (250, 251, 250), (200, 203, 202)
+        c.drawRect(skia.Rect.MakeLTRB(x + 14, y + 20, x + L + 20, y + h + 26), paint((0, 0, 0), 0.18 * a, blur=14))
+        T = skia.Path(); T.moveTo(x, y); T.lineTo(x + dx, y + dy); T.lineTo(x + L + dx, y + dy); T.lineTo(x + L, y); T.close()
+        S = skia.Path(); S.moveTo(x + L, y); S.lineTo(x + L + dx, y + dy); S.lineTo(x + L + dx, y + h + dy); S.lineTo(x + L, y + h); S.close()
+        c.drawPath(T, paint(top, a)); c.drawPath(S, paint(side, a))
+        c.drawRect(skia.Rect.MakeLTRB(x, y, x + L, y + h), paint(body, a))
+        u = ease_out_cubic(ramp(t, self.fill_t, self.dur))
+        if u > 0 and self.fill > 0:
+            xf = self.ux(self.fill * u)
+            g = skia.GradientShader.MakeLinear([skia.Point(x, y), skia.Point(x, y + h)],
+                                               [color(_shade(TEAL, 1.15), a * 0.95), color(_shade(TEAL, 0.85), a * 0.95)])
+            fp = skia.Paint(AntiAlias=True); fp.setShader(g)
+            c.drawRect(skia.Rect.MakeLTRB(x + 6, y + h * 0.18, xf, y + h - 6), fp)
+            c.drawLine(x + 6, y + h * 0.18 + 6, xf, y + h * 0.18 + 6, paint(TEAL_HI, 0.8 * a, stroke=5))
+            T2 = skia.Path(); T2.moveTo(x, y); T2.lineTo(x + dx, y + dy); T2.lineTo(xf + dx, y + dy); T2.lineTo(xf, y); T2.close()
+            c.drawPath(T2, paint((90, 210, 200), 0.55 * a))
+        # ticks on the top face: one per unit, a longer one every 5
+        for k in range(int(self.units) + 1):
+            xk = self.ux(k)
+            ln = 0.75 if k % 5 == 0 else 0.4
+            c.drawLine(xk, y, xk + dx * ln, y + dy * ln, paint(INK, 0.55 * a, stroke=4 if k % 5 == 0 else 2.5))
+        ep = paint(_shade(side, 0.8), 0.6 * a, stroke=3)
+        c.drawPath(T, ep); c.drawPath(S, ep); c.drawRect(skia.Rect.MakeLTRB(x, y, x + L, y + h), ep)
+        if self.tenths:
+            for k in range(11):
+                xk = x + L * k / 10
+                c.drawLine(xk, y + h + 18, xk, y + h + (70 if k % 5 == 0 else 50), paint(MUTE, a, stroke=5))
+                if k:
+                    draw_text(c, res, str(k), xk - L / 20, y + h + 60 + self.num_size * 0.72, self.num_size, "cond", MUTE, a, 0.04,
+                              "center")
+            c.drawLine(x, y + h + 18, x + L, y + h + 18, paint(MUTE, a, stroke=5))
+
+
+class Balance(Item):
+    """A hanging balance on the lot (a model in basswood and grey card): a post, a beam on a pivot, two pans on strings;
+    a tower of massing blocks stands on each pan (ONE BLOCK = $1 BILLION, one scale). At t_tip the beam tips `angle`
+    degrees toward the heavier left pan (a small overshoot). Balance(x, base, pivot_y, half, t_in, left=(n, mat),
+    right=(n, mat), s=78, gap=5, drop=900, t_tip=None, angle=2.6)  (x = the post; drop = string length to the pans).
+    pan_xy(side, t) = the pan's top centre; tower_top(side, t)."""
+    z = 30
+
+    def __init__(self, x, base, pivot_y, half, t_in, left, right, s=78, gap=5, drop=900, t_tip=None, angle=2.6, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.base, self.py, self.half, self.left, self.right = x, base, pivot_y, half, left, right
+        self.s, self.gap, self.drop, self.t_tip, self.angle = s, gap, drop, t_tip, angle
+        self.pan_w = s * 2.6
+
+    def theta(self, t):
+        if self.t_tip is None:
+            return 0.0
+        return self.angle * ease_out_back(ramp(t, self.t_tip, 0.9), 2.2)
+
+    def end_xy(self, side, t):
+        th = math.radians(self.theta(t))
+        sg = -1 if side == "left" else 1
+        return self.x + sg * self.half * math.cos(th), self.py - sg * self.half * math.sin(th)
+
+    def pan_xy(self, side, t=1e9):
+        ex, ey = self.end_xy(side, t)
+        return ex, ey + self.drop
+
+    def tower_top(self, side, t=1e9):
+        n = self.left[0] if side == "left" else self.right[0]
+        px, py = self.pan_xy(side, t)
+        k = int(math.ceil(n - 1e-9))
+        return px, py - self.pan_w * 0.06 - (k - 1) * (self.s + self.gap) - (n - (k - 1)) * self.s
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.half - self.pan_w, self.py - 300, self.x + self.half + self.pan_w,
+                                  self.base + 200)
+
+    def cues(self):
+        return [("pop", self.t_tip, 0.4, {})] if (self.sfx and self.t_tip and self.t_tip > 0.05) else []
+
+    def _tower(self, c, px, py, n, mat, a):
+        s = self.s
+        x0 = px - s * (1 + DEPTH[0]) / 2
+        k = int(math.ceil(n - 1e-9))
+        hset = n * (s + self.gap)
+        Sh = skia.Path(); Sh.moveTo(x0 + s, py); Sh.lineTo(x0 + s + hset * 0.18, py + s * 0.05)
+        Sh.lineTo(x0 + s + hset * 0.18 + DEPTH[0] * s, py + s * 0.05 + DEPTH[1] * s); Sh.lineTo(x0 + s + DEPTH[0] * s, py + DEPTH[1] * s); Sh.close()
+        c.drawPath(Sh, paint((0, 0, 0), 0.14 * a, blur=s * 0.1))
+        for i in range(k):
+            draw_block(c, x0, py - i * (s + self.gap), s, mat, a, hfrac=min(1.0, n - i), seed=i, shadow=False)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, py = self.x, self.py
+        # the foot and the post
+        c.drawRect(skia.Rect.MakeLTRB(x - 260 + 16, self.base - 40 + 22, x + 260 + 16, self.base + 22), paint((0, 0, 0), 0.2 * a, blur=12))
+        c.drawRect(skia.Rect.MakeLTRB(x - 260, self.base - 40, x + 260, self.base), paint(GREY, a))
+        c.drawRect(skia.Rect.MakeLTRB(x - 260, self.base - 40, x + 260, self.base - 30), paint((176, 178, 182), a))
+        c.drawRect(skia.Rect.MakeLTRB(x - 22, py, x + 22, self.base - 40), paint(WOOD, a))
+        c.drawRect(skia.Rect.MakeLTRB(x - 22, py, x + 22, self.base - 40), paint(WOOD_DK, 0.6 * a, stroke=4))
+        # the needle and its little arc scale
+        th = self.theta(t)
+        c.drawArc(skia.Rect.MakeXYWH(x - 170, py - 170 + 220, 340, 340), 250, 40, False, paint(MUTE, 0.8 * a, stroke=5))
+        for k in (-2, -1, 0, 1, 2):
+            ang = math.radians(-90 + k * 5)
+            cx_, cy_ = x, py + 220
+            c.drawLine(cx_ + 170 * math.cos(ang), cy_ + 170 * math.sin(ang), cx_ + 195 * math.cos(ang), cy_ + 195 * math.sin(ang),
+                       paint(MUTE, 0.8 * a, stroke=4))
+        nang = math.radians(-90 - th * 1.8)
+        c.drawLine(x, py, x + 200 * math.cos(nang), py + 200 * math.sin(nang) + 0, paint(TEAL, a, stroke=8))
+        # the beam (rotated about the pivot), strings, pans, towers
+        (lx, ly), (rx, ry) = self.end_xy("left", t), self.end_xy("right", t)
+        for (ex, ey, side) in ((lx, ly, "left"), (rx, ry, "right")):
+            px, pyy = ex, ey + self.drop
+            for f in (-0.42, 0.42):
+                c.drawLine(ex, ey, px + f * self.pan_w, pyy - self.pan_w * 0.04, paint((120, 124, 130), 0.9 * a, stroke=4))
+            pw = self.pan_w
+            P = skia.Path(); P.moveTo(px - pw / 2, pyy); P.lineTo(px - pw / 2 + pw * 0.18, pyy - pw * 0.10)
+            P.lineTo(px + pw / 2 + pw * 0.18, pyy - pw * 0.10); P.lineTo(px + pw / 2, pyy); P.close()
+            c.drawPath(P, paint((176, 178, 182), a))
+            c.drawRect(skia.Rect.MakeLTRB(px - pw / 2, pyy, px + pw / 2, pyy + pw * 0.06), paint(GREY, a))
+            n, mat = self.left if side == "left" else self.right
+            self._tower(c, px - pw * 0.02, pyy - pw * 0.035, n, mat, a)
+        c.save(); c.translate(x, py); c.rotate(-th)
+        c.drawRoundRect(skia.Rect.MakeLTRB(-self.half - 30 + 14, -26 + 20, self.half + 30 + 14, 26 + 20), 20, 20, paint((0, 0, 0), 0.2 * a, blur=12))
+        c.drawRoundRect(skia.Rect.MakeLTRB(-self.half - 30, -26, self.half + 30, 26), 20, 20, paint(WOOD, a))
+        c.drawRoundRect(skia.Rect.MakeLTRB(-self.half - 30, -26, self.half + 30, 26), 20, 20, paint(WOOD_DK, 0.6 * a, stroke=5))
+        c.restore()
+        c.drawCircle(x, py, 34, paint(STEEL, a)); c.drawCircle(x, py, 34, paint((120, 124, 130), a, stroke=5))
+
+
+class Column(Item):
+    """A clear acrylic column standing on the lot = $1 (ONE SCALE: each column is one dollar of its own revenue), filled
+    from the bottom with a material to `frac` (what is kept) at fill_t; ten faint marks (10 % each); at model_t a plain
+    restaurant model drops onto its top. Column(x, base, w, h, t_in, frac, mat, fill_t=None, model_t=None)  (x = the
+    front face's centre). level_y(t) = the fill's top (front face)."""
+    z = 30
+
+    def __init__(self, x, base, w, h, t_in, frac, mat, fill_t=None, model_t=None, dur=0.8, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.base, self.w, self.h, self.frac, self.mat, self.dur, self.model_t = x, base, w, h, frac, mat, dur, model_t
+        self.fill_t = t_in if fill_t is None else fill_t
+
+    def level_y(self, t=1e9):
+        return self.base - self.h * self.frac * ease_out_cubic(ramp(t, self.fill_t, self.dur))
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.base - self.h - self.w * 1.4, self.x + self.w * 1.2, self.base + 200)
+
+    def cues(self):
+        out = [("slide", self.fill_t, 0.4, {})] if self.fill_t > 0.05 else []
+        out += [("pop", self.model_t, 0.4, {})] if (self.model_t or 0) > 0.05 else []
+        return out if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w, h = self.w, self.h
+        x0, x1, y0, y1 = self.x - w / 2, self.x + w / 2, self.base - h, self.base
+        dx, dy = DEPTH[0] * w, DEPTH[1] * w
+        c.drawRect(skia.Rect.MakeLTRB(x0 + 20, y1 - 10, x1 + dx + 60, y1 + 30), paint((0, 0, 0), 0.16 * a, blur=16))
+        # back edges (seen through the acrylic)
+        bp = paint((176, 184, 188), 0.7 * a, stroke=4)
+        c.drawLine(x0 + dx, y0 + dy, x0 + dx, y1 + dy, bp); c.drawLine(x0 + dx, y1 + dy, x1 + dx, y1 + dy, bp)
+        c.drawLine(x0, y1, x0 + dx, y1 + dy, bp)
+        # the fill: a box of material from the base up
+        yl = self.level_y(t)
+        hf = y1 - yl
+        if hf > 0.5:
+            front, top, side, edge = MATS[self.mat]
+            S = skia.Path(); S.moveTo(x1, y1); S.lineTo(x1 + dx, y1 + dy); S.lineTo(x1 + dx, yl + dy); S.lineTo(x1, yl); S.close()
+            T = skia.Path(); T.moveTo(x0, yl); T.lineTo(x0 + dx, yl + dy); T.lineTo(x1 + dx, yl + dy); T.lineTo(x1, yl); T.close()
+            c.drawPath(S, paint(side, a)); c.drawPath(T, paint(top, a))
+            c.drawRect(skia.Rect.MakeLTRB(x0, yl, x1, y1), paint(front, a))
+            if self.mat == "wood":
+                for k in range(int(hf / 90)):
+                    yy = y1 - 45 - k * 90 - 20 * _hash(k)
+                    c.drawLine(x0 + 8, yy, x1 - 8, yy + 6 * (_hash(k + 3) - 0.5), paint(WOOD_DK, 0.3 * a, stroke=3))
+            c.drawLine(x0, yl, x1, yl, paint(edge, 0.9 * a, stroke=5))
+            ep = paint(_shade(side, 0.8), 0.6 * a, stroke=3)
+            c.drawPath(S, ep); c.drawPath(T, ep); c.drawRect(skia.Rect.MakeLTRB(x0, yl, x1, y1), ep)
+        # the acrylic: a faint sheen, bright edges, ten marks
+        g = skia.GradientShader.MakeLinear([skia.Point(x0, 0), skia.Point(x1, 0)],
+                                           [color((255, 255, 255), 0.30 * a), color((255, 255, 255), 0.05 * a), color((255, 255, 255), 0.16 * a)],
+                                           [0.0, 0.55, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRect(skia.Rect.MakeLTRB(x0, y0, x1, y1), gp)
+        T = skia.Path(); T.moveTo(x0, y0); T.lineTo(x0 + dx, y0 + dy); T.lineTo(x1 + dx, y0 + dy); T.lineTo(x1, y0); T.close()
+        c.drawPath(T, paint((236, 244, 246), 0.35 * a))
+        fp = paint((150, 160, 166), 0.95 * a, stroke=5)
+        c.drawRect(skia.Rect.MakeLTRB(x0, y0, x1, y1), fp); c.drawPath(T, fp)
+        c.drawLine(x1, y1, x1 + dx, y1 + dy, fp); c.drawLine(x1 + dx, y0 + dy, x1 + dx, y1 + dy, fp)
+        for k in range(1, 10):
+            yk = y1 - h * k / 10
+            c.drawLine(x0, yk, x0 + (w * 0.22 if k == 5 else w * 0.12), yk, paint((130, 138, 144), 0.8 * a, stroke=4))
+        c.drawLine(x0 + 10, y0 + 12, x0 + 10, y1 - 12, paint((255, 255, 255), 0.55 * a, stroke=6))
+        # the restaurant model on top
+        if self.model_t is not None and t >= self.model_t:
+            u = ramp(t, self.model_t, 0.45)
+            drop = (1 - ease_out_back(u, 1.3)) * 260
+            sm = w * 0.78
+            draw_shop(c, self.x - sm / 2 + dx * 0.15, y0 + dy * 0.45 - drop, sm, "foam", a * min(1.0, u * 3), seed=3)
+
+
+class StackBar(Item):
+    """A 100 % bar as a long slab cut into materials (cabinet view): segs=[(frac, mat, t)], each piece set in from the
+    left at its t; a pencil outline of the whole bar from t_in. StackBar(x, y, w, h, segs, t_in, gap=10)  (x, y = the
+    front face's top-left). seg_x(i) = (x0, x1) of piece i."""
+    z = 30
+
+    def __init__(self, x, y, w, h, segs, t_in, gap=10, dur=0.45, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.segs, self.gap, self.dur = x, y, w, h, segs, gap, dur
+
+    def seg_x(self, i):
+        tot = sum(f for (f, _, _) in self.segs)
+        avail = self.w - self.gap * (len(self.segs) - 1)
+        x = self.x + sum(f for (f, _, _) in self.segs[:i]) / tot * avail + i * self.gap
+        return x, x + self.segs[i][0] / tot * avail
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.y - self.h - 200, self.x + self.w + self.h + 200, self.y + self.h + 200)
+
+    def cues(self):
+        return [("slide", st, 0.35, {}) for (_, _, st) in self.segs if st > 0.05] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        h = self.h
+        dx, dy = DEPTH[0] * h * 0.8, DEPTH[1] * h * 0.8
+        gp = paint(GHOST, 0.95 * a, stroke=5); gp.setPathEffect(skia.DashPathEffect.Make([22, 14], 0))
+        x1 = self.x + self.w
+        c.drawRect(skia.Rect.MakeLTRB(self.x, self.y, x1, self.y + h), gp)
+        G = skia.Path(); G.moveTo(self.x, self.y); G.lineTo(self.x + dx, self.y + dy); G.lineTo(x1 + dx, self.y + dy); G.lineTo(x1, self.y)
+        c.drawPath(G, gp)
+        for i, (f, mat, st) in enumerate(self.segs):
+            u = ease_out_cubic(ramp(t, st, self.dur))
+            if u <= 0:
+                continue
+            xa, xb = self.seg_x(i)
+            xb = xa + (xb - xa) * u
+            front, top, side, edge = MATS[mat]
+            F = skia.Rect.MakeLTRB(xa, self.y, xb, self.y + h)
+            T = skia.Path(); T.moveTo(xa, self.y); T.lineTo(xa + dx, self.y + dy); T.lineTo(xb + dx, self.y + dy); T.lineTo(xb, self.y); T.close()
+            S = skia.Path(); S.moveTo(xb, self.y); S.lineTo(xb + dx, self.y + dy); S.lineTo(xb + dx, self.y + h + dy); S.lineTo(xb, self.y + h); S.close()
+            c.drawRect(F.makeOffset(16, 22), paint((0, 0, 0), 0.14 * a, blur=10))
+            c.drawPath(S, paint(side, a)); c.drawPath(T, paint(top, a)); c.drawRect(F, paint(front, a))
+            if mat == "wood":
+                for k in range(3):
+                    yy = self.y + h * (0.25 + 0.25 * k)
+                    c.drawLine(xa + 10, yy, xb - 10, yy + 5 * (_hash(k + i) - 0.5), paint(WOOD_DK, 0.3 * a, stroke=3))
+            c.drawLine(xa, self.y, xb, self.y, paint(edge, 0.9 * a, stroke=4))
+            ep = paint(_shade(side, 0.8), 0.6 * a, stroke=3)
+            c.drawRect(F, ep); c.drawPath(T, ep); c.drawPath(S, ep)
+
+
+class Squeeze(Item):
+    """The thin slab and what lands on it: a long white foam slab (what is left) on the lot; weights=[(label, cx, w, h,
+    t)] (grey card blocks with a label on their front) drop onto it on their words and press it a little thinner; at
+    ping_t a teal pulse runs along it. Squeeze(x, y, length, thick, t_in, weights, ping_t=None, label_size=88)  (x, y = the
+    slab's front-face bottom-left)."""
+    z = 32
+
+    def __init__(self, x, y, length, thick, t_in, weights, ping_t=None, label_size=88, lit_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.thick, self.weights, self.ping_t, self.size = x, y, length, thick, weights, ping_t, label_size
+        self.lit_t = lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 300, self.y - 1200, self.x + self.L + 500, self.y + 300)
+
+    def cues(self):
+        return [("ticks", wt, 0.5, {}) for (_, _, _, _, wt) in self.weights if wt > 0.05] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        landed = sum(1 for w_ in self.weights if t >= w_[4] + 0.28)
+        hit = 0.0
+        for w_ in self.weights:
+            u = ramp(t, w_[4] + 0.22, 0.35)
+            if 0 < u < 1:
+                hit = max(hit, math.sin(math.pi * u))
+        th = self.thick * (1 - 0.07 * landed - 0.12 * hit)
+        x, y, L = self.x, self.y, self.L
+        d = 160.0
+        dx, dy = DEPTH[0] * d, DEPTH[1] * d
+        c.drawRect(skia.Rect.MakeLTRB(x + 20, y - 4, x + L + dx + 30, y + 26), paint((0, 0, 0), 0.18 * a, blur=12))
+        front, top, side, edge = MATS["white"]
+        T = skia.Path(); T.moveTo(x, y - th); T.lineTo(x + dx, y - th + dy); T.lineTo(x + L + dx, y - th + dy); T.lineTo(x + L, y - th); T.close()
+        S = skia.Path(); S.moveTo(x + L, y); S.lineTo(x + L + dx, y + dy); S.lineTo(x + L + dx, y - th + dy); S.lineTo(x + L, y - th); S.close()
+        c.drawPath(S, paint(side, a)); c.drawPath(T, paint(top, a))
+        c.drawRect(skia.Rect.MakeLTRB(x, y - th, x + L, y), paint(front, a))
+        ep = paint(_shade(side, 0.8), 0.7 * a, stroke=4)
+        c.drawPath(T, ep); c.drawPath(S, ep); c.drawRect(skia.Rect.MakeLTRB(x, y - th, x + L, y), ep)
+        if self.lit_t is not None and t >= self.lit_t:
+            k = 1 - ramp(t, self.lit_t + 0.4, 0.6)
+            if k > 0:
+                c.drawRect(skia.Rect.MakeLTRB(x - 12, y - th - 12, x + L + 12, y + 12), paint(TEAL, a * k, stroke=10))
+        if self.ping_t is not None and self.ping_t <= t < self.ping_t + 1.0:
+            u = ramp(t, self.ping_t, 0.9)
+            xx = x + L * ease_out_cubic(u)
+            g = skia.GradientShader.MakeLinear([skia.Point(xx - 400, 0), skia.Point(xx + 80, 0)],
+                                               [color(TEAL, 0.0), color(TEAL_HI, 0.75 * a * (1 - u)), color(TEAL, 0.0)], [0.0, 0.83, 1.0])
+            gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+            c.drawRect(skia.Rect.MakeLTRB(x, y - th - 30, x + L, y + 30), gp)
+        # the weights: grey card blocks, labels on their fronts
+        for (label, cx, w, h, wt) in self.weights:
+            if t < wt:
+                continue
+            u = ramp(t, wt, 0.32)
+            fall = (1 - u * u) * 900 if u < 1 else 0.0
+            yb = y - th - fall
+            x0 = cx - w / 2
+            wd = h * 0.9
+            wdx, wdy = DEPTH[0] * wd * 0.6, DEPTH[1] * wd * 0.6
+            fr, tp, sd, ed = MATS["grey"]
+            aa = a * min(1.0, u * 4)
+            if u >= 1:
+                c.drawRect(skia.Rect.MakeLTRB(x0 + 10, yb - 6, x0 + w + wdx + 24, yb + 10), paint((0, 0, 0), 0.22 * aa, blur=8))
+            S2 = skia.Path(); S2.moveTo(x0 + w, yb); S2.lineTo(x0 + w + wdx, yb + wdy); S2.lineTo(x0 + w + wdx, yb - h + wdy); S2.lineTo(x0 + w, yb - h); S2.close()
+            T2 = skia.Path(); T2.moveTo(x0, yb - h); T2.lineTo(x0 + wdx, yb - h + wdy); T2.lineTo(x0 + w + wdx, yb - h + wdy); T2.lineTo(x0 + w, yb - h); T2.close()
+            c.drawPath(S2, paint(sd, aa)); c.drawPath(T2, paint(tp, aa))
+            c.drawRect(skia.Rect.MakeLTRB(x0, yb - h, x0 + w, yb), paint(fr, aa))
+            ep2 = paint(_shade(sd, 0.8), 0.7 * aa, stroke=4)
+            c.drawPath(S2, ep2); c.drawPath(T2, ep2); c.drawRect(skia.Rect.MakeLTRB(x0, yb - h, x0 + w, yb), ep2)
+            sz = min(self.size, kit.fit(res, label, w * 0.86, "cond", 0.05))
+            draw_text(c, res, label, cx, yb - h / 2 + sz * 0.36, sz, "cond", INK, aa, 0.05, "center")
+
+
+class CostStack(Item):
+    """A stack (cols=1: a tower) or wall of massing blocks (ONE BLOCK = $1 BILLION), materials by range (mats=[(mat, a,
+    b)], from the bottom); costs taken off: lifts=[(t, a, b, dx, dy, gone)] lift the stretch [a, b) up, carry it by (dx,
+    dy) and set it down there (gone=True: it fades away on the way), leaving its pencil outlines in place. crane=dict(
+    mast_x, jib_y, x0, x1, base) draws a model tower crane whose hook does the lifting. CostStack(x, y, n, cols, s,
+    t_in, mats, lifts=(), gap=6, crane=None, dur=1.1, lift=150)  (x, y = the first block's front-face bottom-left).
+    chunk_xy(k) = (x, y) of lift k's set-down bottom-left; top_y(a, b) = the top of a stretch where it stands."""
+    z = 30
+
+    def __init__(self, x, y, n, cols, s, t_in, mats, lifts=(), gap=6, crane=None, dur=1.1, lift=150, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.lay = _Lay(x, y, cols, s, gap)
+        self.n, self.mats, self.lifts, self.crane, self.dur, self.lift = n, mats, list(lifts), crane, dur, lift
+        cutpts = [p for (_, a_, b_) in mats for p in (a_, b_)] + [p for L_ in lifts for p in (L_[1], L_[2])]
+        self.pieces = []                       # (mat, u0, u1, lift index or None)
+        for (mat, a_, b_) in mats:
+            for (u0, u1) in _cuts(a_, b_, cutpts):
+                k = next((j for j, L_ in enumerate(lifts) if L_[1] - 1e-9 <= u0 and u1 <= L_[2] + 1e-9), None)
+                self.pieces.append((mat, u0, u1, k))
+
+    def top_y(self, a, b):
+        ys = []
+        for (mat, u0, u1, k) in self.pieces:
+            if u0 >= a - 1e-9 and u1 <= b + 1e-9:
+                x, y, wf, hf = self.lay.piece(u0, u1)
+                ys.append(y - hf * self.lay.s)
+        return min(ys) + DEPTH[1] * self.lay.s
+
+    def span_x(self, a, b):
+        xs = []
+        for (mat, u0, u1, k) in self.pieces:
+            if u0 >= a - 1e-9 and u1 <= b + 1e-9:
+                x, y, wf, hf = self.lay.piece(u0, u1)
+                xs += [x, x + wf * self.lay.s]
+        return min(xs), max(xs) + DEPTH[0] * self.lay.s
+
+    def _off(self, k, t):
+        tl, a_, b_, dx, dy = self.lifts[k][:5]
+        d = self.dur
+        e1 = ease_in_out(ramp(t, tl + 0.25 * d, 0.2 * d))
+        e2 = ease_in_out(ramp(t, tl + 0.45 * d, 0.35 * d))
+        e3 = ease_in_out(ramp(t, tl + 0.80 * d, 0.2 * d))
+        return dx * e2, -self.lift * e1 * (1 - e3) + dy * e3
+
+    def bounds(self, res):
+        xs, ys = [self.lay.x - 400], [self.lay.y + 300]
+        for L_ in self.lifts:
+            xs.append(self.lay.x + L_[3] + 1200); ys.append(self.lay.y + L_[4] - 2000)
+        xs.append(self.lay.x + self.lay.cols * (self.lay.s + self.lay.gap) + 400)
+        ys.append(self.lay.y - (self.n / self.lay.cols + 2) * (self.lay.s + self.lay.gap) - 400)
+        if self.crane:
+            xs += [self.crane["x0"] - 300, self.crane["x1"] + 300]; ys += [self.crane["jib_y"] - 300, self.crane["base"] + 200]
+        return skia.Rect.MakeLTRB(min(xs), min(ys), max(xs), max(ys))
+
+    def cues(self):
+        return [("slide", L_[0] + 0.25 * self.dur, 0.4, {}) for L_ in self.lifts if L_[0] > 0.05] if self.sfx else []
+
+    def _hook_state(self, t):
+        """(trolley x, hook y) of the crane at t."""
+        cr = self.crane
+        idle_y = cr["jib_y"] + 140
+        cent = []
+        for k, L_ in enumerate(self.lifts):
+            x0, x1 = self.span_x(L_[1], L_[2])
+            cent.append(((x0 + x1) / 2 - DEPTH[0] * self.lay.s * 0.5, self.top_y(L_[1], L_[2])))
+        if not cent:
+            return (cr["x0"] + cr["x1"]) / 2, idle_y
+        d = self.dur
+        for k, L_ in enumerate(self.lifts):
+            tl = L_[0]
+            cx, ty = cent[k]
+            if t < tl:
+                if k == 0:
+                    return cx, idle_y
+                pcx, pty = cent[k - 1]
+                ox, oy = self._off(k - 1, 1e9)
+                ta = self.lifts[k - 1][0] + d
+                u = ease_in_out(clamp((t - ta) / max(0.01, tl - ta)))
+                hy0 = pty + oy - 20
+                return (pcx + ox) + (cx - pcx - ox) * u, hy0 + (idle_y - hy0) * min(1.0, u * 2.2)
+            if t < tl + 0.25 * d:
+                u = ease_in_out(ramp(t, tl, 0.25 * d))
+                return cx, idle_y + (ty - 20 - idle_y) * u
+            if t < tl + d:
+                ox, oy = self._off(k, t)
+                return cx + ox, ty + oy - 20
+        k = len(self.lifts) - 1
+        cx, ty = cent[k]
+        ox, oy = self._off(k, 1e9)
+        u = ease_in_out(ramp(t, self.lifts[k][0] + d, 0.5))
+        hy0 = ty + oy - 20
+        return cx + ox, hy0 + (idle_y - hy0) * u
+
+    def _draw_crane(self, c, t, a):
+        cr = self.crane
+        mx, jy, base = cr["mast_x"], cr["jib_y"], cr["base"]
+        x0, x1 = cr["x0"], cr["x1"]
+        steel, dark = (226, 228, 230), (120, 124, 130)
+        mw = 70
+        c.drawRect(skia.Rect.MakeLTRB(mx - mw / 2 + 18, jy + 24, mx + mw / 2 + 18, base + 24), paint((0, 0, 0), 0.18 * a, blur=12))
+        c.drawRect(skia.Rect.MakeLTRB(mx - 150, base - 40, mx + 150, base), paint(GREY, a))
+        lp = paint(dark, a, stroke=6)
+        c.drawLine(mx - mw / 2, jy, mx - mw / 2, base - 40, lp); c.drawLine(mx + mw / 2, jy, mx + mw / 2, base - 40, lp)
+        y = base - 40
+        k = 0
+        while y > jy + mw:
+            c.drawLine(mx - mw / 2, y, mx + mw / 2, y - mw, paint(dark, 0.8 * a, stroke=4))
+            c.drawLine(mx - mw / 2, y - mw, mx + mw / 2, y - mw, paint(dark, 0.6 * a, stroke=3))
+            y -= mw; k += 1
+        jh = 54
+        c.drawRect(skia.Rect.MakeLTRB(x0 + 14, jy - jh / 2 + 20, x1 + 14, jy + jh / 2 + 20), paint((0, 0, 0), 0.16 * a, blur=10))
+        c.drawLine(x0, jy - jh / 2, x1, jy - jh / 2, lp); c.drawLine(x0, jy + jh / 2, x1, jy + jh / 2, lp)
+        xx = x0
+        while xx < x1 - 1:
+            c.drawLine(xx, jy + jh / 2, min(x1, xx + jh), jy - jh / 2, paint(dark, 0.8 * a, stroke=4))
+            xx += jh
+        c.drawRect(skia.Rect.MakeLTRB(mx - 70, jy + jh / 2, mx + 70, jy + jh / 2 + 110), paint(steel, a))    # the cab
+        c.drawRect(skia.Rect.MakeLTRB(mx - 70, jy + jh / 2, mx + 70, jy + jh / 2 + 110), paint(dark, a, stroke=4))
+        c.drawRect(skia.Rect.MakeLTRB(mx - 50, jy + jh / 2 + 20, mx + 50, jy + jh / 2 + 60), paint((64, 78, 92), 0.9 * a))
+        cw_x = cr.get("cw_x", x1 - 140)
+        c.drawRect(skia.Rect.MakeLTRB(cw_x - 90, jy - jh / 2 - 10, cw_x + 90, jy + jh / 2 + 70), paint(GREY, a))   # counterweight
+        c.drawRect(skia.Rect.MakeLTRB(cw_x - 90, jy - jh / 2 - 10, cw_x + 90, jy + jh / 2 + 70), paint(dark, a, stroke=4))
+        tx, hy = self._hook_state(t)
+        c.drawRect(skia.Rect.MakeLTRB(tx - 40, jy + jh / 2 - 6, tx + 40, jy + jh / 2 + 22), paint(TEAL, a))      # trolley
+        c.drawLine(tx - 10, jy + jh / 2 + 22, tx - 10, hy - 30, paint(dark, a, stroke=3))
+        c.drawLine(tx + 10, jy + jh / 2 + 22, tx + 10, hy - 30, paint(dark, a, stroke=3))
+        c.drawRect(skia.Rect.MakeLTRB(tx - 26, hy - 44, tx + 26, hy - 18), paint(TEAL_DK, a))                     # hook block
+        hp = skia.Path(); hp.moveTo(tx, hy - 18); hp.lineTo(tx, hy + 2); hp.arcTo(skia.Rect.MakeXYWH(tx - 22, hy - 14, 32, 32), 0, 160, False)
+        c.drawPath(hp, paint(dark, a, stroke=7))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.lay.s
+        still, ghosts, moving = [], [], []
+        for (mat, u0, u1, k) in self.pieces:
+            x, y, wf, hf = self.lay.piece(u0, u1)
+            if k is None or t < self.lifts[k][0] + 0.25 * self.dur:
+                still.append((y, x, mat, wf, hf, int(u0)))
+                continue
+            ghosts.append((x, y, wf, hf))
+            ox, oy = self._off(k, t)
+            aa = a
+            if len(self.lifts[k]) > 5 and self.lifts[k][5]:
+                aa = a * (1 - ease_in_out(ramp(t, self.lifts[k][0] + 0.45 * self.dur, 0.5 * self.dur)))
+            if aa > 0.01:
+                moving.append((y + oy, x + ox, mat, wf, hf, int(u0), aa))
+        # one ground shadow per column of what still stands (a tower: a strip as tall as it, the lamp up-left)
+        if self.lay.vertical and still:
+            hset = self.lay.y - min(y - hf * s for (y, x, mat, wf, hf, i) in still)
+            x0_ = self.lay.x
+            L_ = hset * 0.30
+            dx_, dy_ = DEPTH[0] * s, DEPTH[1] * s
+            Sh = skia.Path(); Sh.moveTo(x0_ + s, self.lay.y); Sh.lineTo(x0_ + s + L_, self.lay.y + s * 0.06)
+            Sh.lineTo(x0_ + s + L_ + dx_, self.lay.y + s * 0.06 + dy_); Sh.lineTo(x0_ + s + dx_, self.lay.y + dy_); Sh.close()
+            c.drawPath(Sh, paint((0, 0, 0), 0.16 * a, blur=s * 0.08))
+        for (y, x, mat, wf, hf, i) in still:
+            if abs(y - self.lay.y) < 1:
+                c.drawRect(skia.Rect.MakeLTRB(x + s * 0.2, y - 4, x + wf * s + s * 0.55, y + 16), paint((0, 0, 0), 0.12 * a, blur=10))
+        for (x, y, wf, hf) in ghosts:
+            draw_block(c, x, y, s, "ghost", a, hfrac=hf, wfrac=wf, shadow=False)
+        for (y, x, mat, wf, hf, i) in sorted(still, key=lambda q: (-round(q[0], 1), q[1])):
+            draw_block(c, x, y, s, mat, a, hfrac=hf, wfrac=wf, seed=i, shadow=False)
+        for (y, x, mat, wf, hf, i, aa) in sorted(moving, key=lambda q: (-round(q[0], 1), q[1])):
+            draw_block(c, x, y, s, mat, aa, hfrac=hf, wfrac=wf, seed=i, shadow=False)
+        if self.crane:
+            self._draw_crane(c, t, a)
+
+
+class StruckIcon(Item):
+    """A cost that is not there: a small model icon in a pencil box ('food': a takeaway box and a cup; 'crew': a scale
+    figure), struck through with a teal line at strike_t (then it pales). StruckIcon(x, y, size, kind, t_in, strike_t)
+    (x, y = the box's centre)."""
+    z = 32
+
+    def __init__(self, x, y, size, kind, t_in, strike_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.size, self.kind, self.strike_t = x, y, size, kind, strike_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.size, self.y - self.size, self.size * 2, self.size * 2)
+
+    def cues(self):
+        return [("pencil", self.strike_t, 0.45, {})] if (self.sfx and self.strike_t > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        S = self.size
+        R = skia.Rect.MakeXYWH(self.x - S / 2, self.y - S / 2, S, S)
+        gp = paint(GHOST, 0.95 * a, stroke=6); gp.setPathEffect(skia.DashPathEffect.Make([26, 16], 0))
+        c.drawRoundRect(R, 30, 30, gp)
+        pale = 1 - 0.55 * ramp(t, self.strike_t + 0.15, 0.4)
+        ia = a * pale
+        if self.kind == "crew":
+            draw_figure(c, self.x, self.y + S * 0.36, S * 0.70, "white", ia, seed=2)
+        else:
+            bs = S * 0.36
+            draw_block(c, self.x - S * 0.34, self.y + S * 0.30, bs, "white", ia, hfrac=0.62, shadow=False)
+            c.drawLine(self.x - S * 0.34, self.y + S * 0.30 - bs * 0.62 + bs * 0.12, self.x - S * 0.34 + bs, self.y + S * 0.30 - bs * 0.62 + bs * 0.12,
+                       paint(WHITE_DK, ia, stroke=4))
+            cx_, cb = self.x + S * 0.20, self.y + S * 0.30
+            cw, ch = S * 0.22, S * 0.42
+            P = skia.Path(); P.moveTo(cx_ - cw / 2, cb - ch); P.lineTo(cx_ + cw / 2, cb - ch); P.lineTo(cx_ + cw * 0.38, cb); P.lineTo(cx_ - cw * 0.38, cb); P.close()
+            c.drawPath(P, paint(WHITE, ia)); c.drawPath(P, paint(WHITE_DK, ia, stroke=4))
+            c.drawOval(skia.Rect.MakeXYWH(cx_ - cw / 2 - 4, cb - ch - 14, cw + 8, 28), paint((226, 226, 222), ia))
+            c.drawLine(cx_ + 6, cb - ch - 8, cx_ + 22, cb - ch - 60, paint(GREY, ia, stroke=6))
+        u = ease_out_cubic(ramp(t, self.strike_t, 0.28))
+        if u > 0:
+            p = paint(TEAL, a, stroke=max(14.0, S * 0.05)); p.setStrokeCap(skia.Paint.kRound_Cap)
+            xa, ya, xb, yb = R.left() + S * 0.08, R.bottom() - S * 0.08, R.right() - S * 0.08, R.top() + S * 0.08
+            c.drawLine(xa, ya, xa + (xb - xa) * u, ya + (yb - ya) * u, p)
