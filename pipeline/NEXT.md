@@ -209,3 +209,4 @@
 - 126 term vs whole life (old 051): THE LANTERN GARDEN, 41 s, 110 words, voice checked 1.00, -15.0 LUFS. Uploaded
   https://youtu.be/yT_Mi5Q5XDg, airs Sat 2 Jan 06:30 IST. Still open for Sat 2 / Sun 3 Jan: 5 Short slots
   (old 073, 063, 075, 061 + one new topic).
+- 127 Ray Kroc (old 063) started 25 Dec for Sat 2 Jan 18:30 IST.
