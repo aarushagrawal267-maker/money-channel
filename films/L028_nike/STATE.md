@@ -4,9 +4,10 @@ Long cinematic film, 1920x1080, **8:01.7 (481.70 s)**, 93 lines, 1,387 spoken wo
 Nearly Ran Out of Cash". Airs Fri 8 Jan 2027, 23:30 IST (a Short on the $50 loan from Knight's father, `films/104_phil_knight/`,
 aired 25 Dec: the loan is not in the old research and is NOT mentioned; its cinder-track look is not reused). Remake of the
 deleted long video `L015_nike` (owner order: OLD RESEARCH ONLY; no new research). Built in 4 stages by separate agents.
-**STATE: STAGE 2 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout,
-the scaffold and chapter 1. Stage 2: chapters 2 and 3 (see "Done (stage 2)" below). Chapters 4-6 and the finale are still
-placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 3 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout,
+the scaffold and chapter 1. Stage 2: chapters 2 and 3. Stage 3: chapters 4 and 5 (see "Done (stage 3)" below). Chapter 6
+and the finale are still placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
+pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/overrides.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -438,6 +439,203 @@ PUNCHED HOLE = cash that is not there, PENCIL = laid out**. See LAYOUT.md.
   APR 1974 · A 10-DAY TRIAL are [KGW] (the old spec's source comment).
 - 3F: ≈ ×2.6 IN TWO YEARS is 5 / 1.96 = 2.55, rounded (asserted); the voice says only "sales were exploding".
 
+## Done (stage 3, 25 Dec 2026)
+
+- `facts.py`: a stage-3 block at the END (the MODEL BLOCK and the blocks of stages 1-2, lines 1-404, are byte-identical to
+  stage 2's copy, checked with `diff`; arithmetic on the verbatim figures only, every rounding asserted): `GAP_OUT` (2, 4) /
+  `GAP_BACK` (3, 6) / `GAP_PROFIT` (1, 2) (4A's picture: the example's cost : price = 10 : 15 and its doubling); `COST_S`
+  $10, `PRICE_S` $15, `PAIRS_Y1_S` / `PAIRS_Y2_S`, `OUT1_S` −$10,000, `BACK1_S` +$15,000, `PROFIT1_S` +$5,000, `OUT2_S`
+  $20,000, `SHORT_S` $5,000, `DEMAND_X_S` ×2, `ROW5` (five studs a row on the example sheets); `BANK_YEAR` 1975; `S76_STUDS`
+  14 / `S77_STUDS` 28.7, `X76_77` / `X77_S` ≈ ×2 IN A YEAR (asserted, not shown); `IPO_SHARES_LONG` 2,000,000 SHARES;
+  `FY81_ROW` 24, `NI77_STUDS` 1.5 / `NI81_STUDS` 25.9, `X16_S` ×16 IN FOUR YEARS (457.7 / 28.7 = 15.9); `ADIDAS_PASS_YEAR`
+  1980 ([AP81] "last year" in an Oct 1981 story), `NO1_S`, `GIFT_YEAR` 1983; `PROFIT84_PIC` (10, 7) (≈ −30% as a picture),
+  `QLOSS84_STUDS` 2.2, `LAYOFFS_LONG_S` ≈ 400 LAYOFFS; `JORDAN_SIGNED_S` OCT 1984, `JORDAN_SALE_S` APR 1985, `JORDAN_CAVEAT`
+  (asserted against `PAYOFF[5]`). `python3 films/L028_nike/facts.py`: every assert passes.
+- `items.py` (docstring updated): `BlockSheet(block_style=)` (optional, default "blue": 2A renders as before) and
+  `BlockSheet.poly` draws only the block's own cells when k is shorter than one row (2A's k = 51 is not affected; ch2's
+  contact sheet re-probed). New: `MonthRule`, `StudMove`, `Punch`, `CropPrint`, `FallSheet`, `GoldRing`, `SwapPlates`,
+  `CurveArrow` (see "What stage 4 must know").
+- `chapters/ch04.py`, `chapters/ch05.py` (each docstring lists its cards and hits).
+- `script.json`: `hero` / `typed` of lines 42-69 rewritten to what is built (`scratchpad/L028/tools/heroes_s3.py`: it asserts
+  text / spoken / gap_after / id / fact_notes and every other line unchanged; re-checked against the pre-stage copy);
+  `beats.md` re-made with `make_beats.py` (0 warnings, 8:01.7; it caught "$20,000 UP FRONT" on 4C: now "$20,000"). The voice
+  files are untouched (md5 of `audio/takes/*.wav`, `timing.json`, `words.json`, `narration.m4a`, `overrides.json` checked
+  against the pre-stage copy).
+- `photos.json`: R0b extended to chapters IV-V (every drawn picture listed), R1 to 5C. Photos used so far: P01, P02, P03, P04,
+  P05 (4D, cropped: its top 10 %, a poster on the stockroom wall, is left out), P06 (5E). Still unused: P07-P09 (ch6's) and P10.
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, travelled LEFT: 4A at x = 27,000 ... 4F at x = 0)
+- A (42-43) THE CASH GAP, a picture with no figures (A PICTURE OF HOW IT WORKS · NO REAL DATES OR AMOUNTS): 1B's blue tag THE
+  GROWTH TRAP · CHAPTER IV at the head (a pulse as the camera lands, just after "trap"); a beech pattern-maker's rule marked
+  in MONTHS (ticks, no numerals) across the card; 3F's blue ? over it. On "factories" the FACTORY chip lights and two blue
+  studs hang under the rule at month 0 (PAID UP FRONT); from "factories" to "stores" the months pass and a row of PUNCHED
+  HOLES opens column by column along the rule (13 columns); on "pay" three blue studs stand over the rule at month 6 (STORES ·
+  PAY MONTHS LATER), the top one marked + PROFIT; the blue bracket over the span closes and the ? becomes THE CASH GAP. On
+  "bigger" A BIGGER ORDER lights and both columns double in pencil; the studs out fill on "cash", the holes deepen to four
+  rows ("up front" -> "profit"), the six studs back fill on "profit" (+ PROFIT: the top two). Legend: CASH (blue) / CASH
+  STILL OUT (a hole).
+- B (44-45) AN ILLUSTRATIVE EXAMPLE · NOT NIKE'S NUMBERS (lit on "example"): a generic shoe drawn as a pattern, inked on
+  "Each pair"; two pattern-maker's dimension lines (one unit = $1): COST $10 on "ten", PRICE $15 on "fifteen" (the extra
+  length in blue), A PAIR. YEAR 1 · 1,000 PAIRS (on "thousand"): the CASH sheet (5 a row, ONE STUD = $1,000 · IN THIS
+  EXAMPLE) holds ten blue studs; on "pay" they fly off one by one into the FACTORY chip (−$10,000); on "fifteen thousand
+  back" fifteen fly in from the STORES chip and fill the sheet (+$15,000); on "Five" its third row is looped in blue:
+  +$5,000 PROFIT. Note: THE PAIRS, COSTS AND PRICES ARE MADE UP TO SHOW HOW THE TRAP WORKS.
+- C (46-47) YEAR 2 · 2,000 PAIRS (on "two") · DEMAND ×2 (on "doubles"); left CASH FROM YEAR 1 (15 blue studs, $15,000); on
+  "factory" THE FACTORY'S BILL is laid out in pencil (20 studs), $20,000 on "twenty"; on "fifteen" the 15 blue studs fly over
+  and fill 15 of the 20 (pencil outlines stay behind); STILL PROFITABLE on "profitable" (YEAR 1 MADE +$5,000); on "short" a
+  steel punch goes down the last five (a click each, the discs jump aside): punched through, SHORT $5,000 lands in blue. The
+  camera holds 0.45 s after "short" (the line's last word) and reaches 4D at L(48) + 0.5.
+- D (48-49) P05 (PHOTO: A MODERN NIKE STOCKROOM; cropped) with the blue tag KNIGHT'S ACCOUNT · SHOE DOG (on "Knight"); THE
+  SQUEEZE (on "squeeze") ≈ +83% A YEAR on "doubled" (AVERAGE SALES GROWTH · 1972 TO FISCAL 1981, as 1B); the bill sheet
+  again as a picture (15 blue, 5 holes; EACH ORDER, PAID FOR FIRST on "orders"; A PICTURE, NOT DATA); on "bigger" a fifth row
+  is punched (10 holes); on "borrowed" the gum tag BANK LOANS lights and ten GUM studs fly from it into the holes up to
+  "lend": BORROWED (gum) · GUM = BORROWED MONEY.
+- E (50-51) 1975 (on "nineteen") and the blue tag KNIGHT'S ACCOUNT · SHOE DOG (on "telling"); the gum tag HIS BANK (on
+  "banks", a pulse on "nervous"); the sheet with its ten gum studs; on "dropped" a blue ink stamp THE BANK DROPS IT · 1975
+  lands under the bank's tag and the ten gum studs fly back into it (holes again); on "Nissho" 2B's NISSHO IWAI / TRADING
+  HOUSE · JAPAN tag lights (stage 2's recipe; SINCE 1971: CREDIT FOR ORDERS); on "paid off" ten gum studs fly from it into the
+  holes; BANK PAID OFF with a blue tick on "bank"; the KNIGHT'S ACCOUNT tag pulses on "account". The bank is never named.
+- F (52-54) 1976 AND 1977 · SALES on 3F's scale (ONE STUD = $1 MILLION, pitch 170, five a row, black, rows stacked up from
+  the bottom): 14 studs and $14M on "fourteen", 28.7 studs and $28.7M on "twenty-eight"; right four gum studs set on
+  "Borrowing" with a gum U-turn arrow (MUST BE REPAID), BORROWED · KEPT IT ALIVE on "alive"; THE COMPANY (a 6 x 3 sheet of
+  pale studs: OWNERSHIP, AS A PICTURE) on "company"; on "piece" four of its studs are cut round in blue and lifted: FOR SALE;
+  the blue arrow out LEFT. Last key `E(54) − 0.15`. Then U4 (IV · GROWING BROKE / PROFITABLE, AND STILL SHORT / THE BIGGER THE
+  ORDER, THE BIGGER THE GAP), J5.
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, travelled RIGHT: 5A at x = 0 ... 5F at x = 27,000)
+- A (55-56) DEC 2, 1980 (on "December") · NIKE GOES PUBLIC (on "public") · 2,000,000 SHARES in blue (on "two"; no price per
+  share). Top right THE COMPANY with 4F's piece cut round in blue: the piece flies into the INVESTORS chip on "offering";
+  on "shares" four blue studs come back from it along the SHARES lane (a blue arrow in). Two lanes compare: BORROWED (4F's
+  gum studs, lit on "Money"; BANKS; an arrow in and a curved return arrow: MUST BE REPAID) and SHARES (lit on "selling"; the
+  return arc in pencil is struck through with a blue cross on "never": NO REPAYMENT).
+- B (57-59) The camera lands CLOSE (zoom ≈ 1.55) on the left half: two leather class chips, CLASS A (dark chestnut, lit on
+  "control") and CLASS B (tan, on "classes"), CONTROL STAYS WITH KNIGHT; 1977 · $28.7M as a small sheet (28.7 black studs,
+  six a row, pitch 56; ONE STUD = $1 MILLION). On "fiscal" the camera pulls back to the whole card (≈ 1.4 s): a big sheet of
+  457.7 studs (24 a row, the SAME pitch) laid out in pencil as the pull-back starts, set down in black from "four hundred":
+  FISCAL 1981 · $457.7M (ONE STUD = $1 MILLION · ONE SCALE FOR BOTH); a blue arrow from the small sheet to the big one and
+  ×16 IN FOUR YEARS on "sixteen". PROFIT (blue, same scale): 1977 1.5 studs, $1.5M on "one point five"; FISCAL 1981 25.9
+  studs, $25.9M on "twenty-five".
+- C (60-61) Left (1980): a blue #1 beside two name plates in plain type, ADIDAS over NIKE; on "passed" NIKE slides up past it
+  into the #1 place (lit); #1 IN U.S. ATHLETIC SHOES · 1980 on "America's" (SOURCE: AP · OCT 2, 1981). A stitched divider.
+  Right: 1983 · A RING AND SHARES (on "nineteen"), CAROLYN DAVIDSON (on "Carolyn"), 2C's $35 invoice (RECREATION; HER $35
+  INVOICE · 1971); a plain gold ring (A PLAIN RING, DRAWN: no emblem, not a Swoosh) on "gold"; a SHARES chip on "shares" (no
+  count); REPORTED on "according" (SOURCE: CNBC · SEP 5, 2018).
+- D (62-63) 1984 · THE SLUMP: FISCAL 1984 (on "eighty-four"), YEAR ENDING MAY 1984 (on "May"); PROFIT as a picture (A
+  PICTURE: 10 STUDS = THE YEAR BEFORE'S PROFIT): on "fell" three studs break off and fall down the card while the strip tips
+  down 4°; ≈ −30% on "thirty". SEP–NOV 1984 (on "November") · A QUARTERLY LOSS (on "lost"): a steel punch goes through 2.2 of
+  three cells (ONE STUD = $1 MILLION), −$2.2M on "two"; ≈ 400 LAYOFFS on "four hundred", 1984 (plain type, no drama).
+- E (64-66) P06 (PHOTO: AN AIR JORDAN 1 · A MODERN REISSUE SHOWN) laid out left, its blue tag AIR JORDAN 1 on "Air"; the chip
+  1984 · PROFIT ≈ −30% · THE SLUMP lights on "slump"; a paper swing tag swings in on "bet": THE BET, and MICHAEL JORDAN lands
+  on it in plain type on "Michael"; OCT 1984 · SIGNED on "October" with THE WIDELY DOCUMENTED DATE / ONE HISTORY SAYS 1985;
+  ROOKIE on "rookie"; APR 1985 · ON SALE in blue on "April". No contract value, no first-year sales, no picture of Jordan.
+- F (67-69) MYTH CHECK, two columns and a stitched divider: an ink stamp "BANNED" (in brown ink, not blue) lands on "banned";
+  THE AD SAID and WHAT NIKE'S AD CLAIMED light on "famous"; SNEAKER HISTORIANS (on "historians") · COMPLEX · 2017 (on
+  "Complex") · MOST LIKELY: (on "most") · AN EARLIER MODEL (on "earlier") · AIR SHIP in blue on "Air"; line 69: the chip
+  NEXT: NIKE TODAY · FISCAL 2017–2026 lights on "now", a blue ? on "why" (a pulse on "bets"), the blue arrow out RIGHT. Last
+  key `E(69) − 0.15`. Then U5 (V · THE JORDAN BET / DEC 2, 1980 · 2,000,000 SHARES / SIGNED OCT 1984 · ON SALE APR 1985), J6.
+
+### Checked (stage 3, final code)
+- `out/contact_ch04.jpg` (43 stills: a still per line, the U3 -> J4 -> 4A turn, every glide's middle, the hits, the U4 -> J5
+  turn) and `out/contact_ch05.jpg` (44 stills: per line, the glides, the hits incl. 5B's pull-back, the U5 -> J6 turn to the
+  ch6 placeholder); strips of every glide and the three turns (`out/strips_ch04.jpg`: the turn 3->4, A->B ... E->F, the turn 4->5;
+  `out/strips_ch05.jpg`: A->B (the zoom-in), 5B's pull-back, B->C ... E->F, the turn 5->6): the
+  hide and its tools between the cards, the needle leading, the blue stitches closing behind, no empty frame; the joins U3 ->
+  J4 -> 4A, U4 -> J5 -> 5A and U5 -> J6 -> 6A (placeholder) are clean. `out/contact_ch02.jpg` was overwritten by a check probe
+  and re-made (a still per line + the turns, glides and hits).
+- Full-size 1080p frames of every card looked at (`scratchpad/L028/stage3/hd3_*.jpg`, `hd4_*.jpg`).
+- 720p drafts with voice: `out/draft_ch04.mp4` (202.5-276 s: from 3F's last line through U3, J4, chapter 4, U4, J5 to 5A) and
+  `out/draft_ch05.mp4` (271.5-351 s: from 4F through U4, J5, chapter 5, U5, J6 to the ch6 placeholder); frames pulled at the
+  hit words: `out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`.
+- `scratchpad/L028/tools/checks.py films/L028_nike 206 349 0.2`: 0 findings; `rule4.py ... 1 69`: nothing. Texts drawn inside
+  items checked by hand against the lines spoken while visible (Chip FACTORY / STORES / BANKS / INVESTORS / SHARES / 1984 ·
+  PROFIT ≈ −30% · THE SLUMP / NEXT: NIKE TODAY · FISCAL 2017–2026; LeatherTag BANK LOANS / HIS BANK / NISSHO IWAI · TRADING
+  HOUSE · JAPAN / CLASS A / CLASS B; InkStamp THE BANK DROPS IT · 1975 / "BANNED"; SwingTag THE BET / MICHAEL JORDAN;
+  SwapPlates ADIDAS / NIKE; Invoice INVOICE / TOTAL / $35 / RECREATION): no 3-word repeat. Sizes: the smallest readable item
+  text is the stamp's 1975 (≈ 22 px caps); the small 5C invoice's own TOTAL / RECREATION words are decorative (≈ 13-16 px, as
+  2F's small invoice), RECREATION is typed at 84 under it.
+- Rule-5 traps avoided while writing: "a shoe company" (42), "the factory wants" -> THE FACTORY'S BILL (46), "$20,000 UP
+  FRONT" -> $20,000 (46, caught by make_beats), "Knight kept control" -> CONTROL STAYS WITH KNIGHT (57), "two classes of"
+  (57), "top athletic shoe seller" -> #1 IN U.S. ATHLETIC SHOES (60), "gold Swoosh ring" -> A RING AND SHARES (61), "many
+  later reports" -> REPORTED (61), "the year to May" -> YEAR ENDING MAY 1984 (62), "the three months" (63), "the Air Ship" ->
+  MOST LIKELY: AIR SHIP (68), "an earlier Nike model" -> AN EARLIER MODEL (68), "the league objected" (68), "never has to be
+  paid back" -> NO REPAYMENT (56), "financing its orders" -> SINCE 1971: CREDIT FOR ORDERS (51), "paid off the bank" -> BANK
+  PAID OFF (51), "a piece of" (54), "the lasting fix" (53).
+- Fixed after the passes: 4A's ? and THE CASH GAP overlapped while the ? faded (the ? now leaves 0.5 s earlier); 4A was
+  crowded at the top and empty below (the picture moved down and grew: pitch 110, 260 px a month); 4A's + PROFIT had no mark
+  (a short blue bar now marks the profit studs); 4B's loop cut into row 2; 4C's SHORT $5,000 landed as the camera left (the
+  card now holds 0.45 s after "short"); 4D's photo tag ran into THE SQUEEZE and its photo note into A PICTURE, NOT DATA
+  (re-spaced, the note shortened); 4E's pulse ran off the card top (smaller), its stamp repeated the tag (now 1975), the gum
+  legend had no swatch; 4F's piece-cut line ran along the whole top row (BlockSheet.poly fixed), the U-turn arrow bowed into
+  the studs, MUST BE REPAID crowded THE COMPANY; 5A's strike cross sat on NO REPAYMENT (the cross moved along the arc, the
+  labels centred further right); 5B's close-up showed the big sheet's pencil and FISCAL 1981 cut at its right edge and ×?? in
+  its middle (they now appear with the pull-back, ×16 only on its word), its PROFIT label sat in the caption band (laid out
+  halfway through the pull-back), the close-up was left-heavy (its column is centred under the chips); 5C's left half was
+  empty (bigger plates; a meta line PLAIN TYPE · NO LOGOS SHOWN dropped) and REPORTED was said twice; 5E's source note was
+  below 84 (now full width); 4E's source note was 19.9 px caps (shortened).
+
+### What stage 4 must know (from stage 3)
+- Same key pattern (first key `L(first) + 0.45 .. 0.5`, last `E(last) − 0.15`, glides 1.0-1.2 s, holds drift zoom × 1.0 ->
+  1.036 and 10-35 px; even chapters drift −x). A hit on a card's LAST word: hold 0.4-0.5 s after it and shorten the glide
+  (4C does: its last key is `W(47, "short") + 0.45`, 4D's first `L(48) + 0.5`). A close-up arrival followed by a pull-back
+  reveal works (5B: `frame(..., 1800, 900, zoom=1.55)` then the card frame 1.4 s later); lay out the hidden half only as
+  the pull-back starts so nothing is cut by the frame edge during the close hold.
+- **Chapter VI opens on Nike today**: 5F ends on the chip NEXT: NIKE TODAY · FISCAL 2017–2026 and a blue ? (line 69: "why is
+  it reversing one of its biggest bets?"); 6A (P07 + the June 2017 push) answers it.
+- **Callbacks for chapter VI**: lesson one GROWTH EATS CASH (6F) should bring back **4C's punched bill** (5 a row: 15 blue
+  studs, the last five punched through) and/or **4A's cash-gap picture** (rule in months, blue out under it, blue back over
+  it, punched holes between); 4D-4E's GUM studs = borrowed (gum is also "tied up": inventories + receivables $13.4B as gum
+  studs fits the code); **5A's two lanes** (BORROWED: MUST BE REPAID / SHARES: NO REPAYMENT) for any financing point;
+  **5B's CLASS A / CLASS B chips** (LeatherTag, chestnut with FOIL ink for A, tan for B) for 6E's Swoosh, LLC ≈ 79% OF CLASS A
+  and 3/4 OF THE BOARD; **5E's swing tag** (MICHAEL JORDAN) and the 1A sheet for Jordan Brand $7.0B (6E); **5C's invoice +
+  plain gold ring** for lesson two (A BRAND IS EARNED: $35 in 1971 ... 55 YEARS).
+- **Unit**: chapters IV-V used ONE STUD = $1 MILLION for Nike's figures and ONE STUD = $1,000 only on 4B-4C (the example, said
+  on the cards); pictures without a unit say so (4A A PICTURE OF HOW IT WORKS · NO REAL DATES OR AMOUNTS, 4D A PICTURE, NOT
+  DATA, 4F OWNERSHIP, AS A PICTURE, 5D A PICTURE: 10 STUDS = THE YEAR BEFORE'S PROFIT). Chapter VI switches to $1 BILLION
+  (frame 0 already showed it): say so on the card where it changes.
+- **New items (items.py) and the sounds they cue** (stage 4's sound pass): `MonthRule` (none: a good place for a soft wood
+  tap as it lands, 4A), `StudMove` "clacks" over its stagger (studs flying: a soft rubber flick per stud would fit; 4B's
+  flights to FACTORY / from STORES, 4C's 15 studs into the bill, 4D-4E's gum studs, 5A's piece and blue studs), `Punch`
+  "click" per hole (a hole punch's click; 4C ×5, 4D ×5, 5D ×3; it also shakes the camera lightly on its first hit), `CropPrint`
+  none, `FallSheet` "slide" (studs falling: a light tumble, 5D), `GoldRing` "pop" (a small metallic ting would fit, 5C),
+  `SwapPlates` "slide" (5C), `CurveArrow` silent by default (sfx=True gives pencil + pencil on the strike; 5A's strike is
+  silent now: a pencil scratch on "never" would fit). Old items used: `StudSheet` clacks (most sheets with only static fills
+  pass `sfx=False`; the 4A hole columns sound once), `Chip` pop, `LeatherTag` pop (BANK LOANS, HIS BANK, NISSHO IWAI, CLASS
+  A, CLASS B), `InkStamp` stamp (THE BANK DROPS IT, "BANNED"), `SwingTag` pop + pencil, `Bracket` pencil, `Loop` silent,
+  `Ping` pop (4A tag, 4E bank and tag, 5F ?), `Check` pencil, `BlockSheet` clacks/slide (4F's piece), `Arrow` pencil (the
+  chapter arrows), `Invoice` silent on 5C (sfx=False).
+- `ctx.W` words met: W(42, "pay for") (the second "pay": "pays" comes first), W(53, "company", nth=1) (the second
+  "company"), W(51, "bank") (only once there; in line 50 "banks" comes first), W(66, "Air"), W(68, "Air Ship"),
+  W(61, "according").
+- Render speed (720p, 3 workers): ch4's 73.5 s (2,205 frames) in 333 s; ch5's 79.5 s (2,385 frames) in 423-440 s (1.9-2.6 frames/s a
+  worker); probe sheets of 40-45 stills take under a minute; `checks.py` over 143 s takes seconds.
+- Probe sheets and drafts land in `out/` (git-ignored); `probe_ch.py N` OVERWRITES `out/contact_chNN.jpg`: use
+  `probe_ch.py 0 --times ...` (contact_custom.jpg) for ad-hoc looks at finished chapters.
+
+### Unsure (stage 3)
+- 4A is a picture of the mechanism (no figures, no months numbered): the rule's month ticks and "month 6" for the stores'
+  payment are schematic; the card says A PICTURE OF HOW IT WORKS · NO REAL DATES OR AMOUNTS. Its stud counts keep the
+  example's proportions (out 2 -> back 3, doubled to 4 -> 6; `GAP_*` asserted).
+- 4B's dimension lines use one length unit per dollar (COST 10 units, PRICE 15); no figure beyond the example's own.
+- 4D: P05 is a modern Nike stockroom (PHOTO: A MODERN NIKE STOCKROOM), not a 1970s one; it illustrates stock paid for before
+  it sells. The sheet with holes and gum studs is a picture of Knight's account (A PICTURE, NOT DATA); the fifth punched row on
+  "orders kept getting bigger" is a picture too. ≈ +83% A YEAR is the 1972-81 average (stage 1's, as 1B).
+- 4E: "Nissho Iwai paid off the bank" is drawn as gum studs from the NISSHO IWAI tag filling the holes (still borrowed money:
+  gum); the screen does not say the debt moved to Nissho Iwai or on what terms (not in the old research). HIS BANK is unnamed.
+- 4F: the four gum studs with a return arrow (MUST BE REPAID) and THE COMPANY sheet with a piece FOR SALE are pictures; the
+  company sheet carries no share unit (OWNERSHIP, AS A PICTURE).
+- 5A: the INVESTORS / BANKS chips and the four studs in each lane are a picture of the difference (no amounts); the IPO raised
+  money from 2,000,000 shares, its price is left out (old spec).
+- 5B: CONTROL STAYS WITH KNIGHT restates line 57; the old research does not give 1980's class rights (the 3/4-of-the-board
+  rule is the fiscal 2026 10-K's), so the chips say only CLASS A / CLASS B.
+- 5C: the name plates show only the order (Adidas, then Nike on top) and #1 for Nike in 1980 (AP: "overtook Adidas as top U.S.
+  athletic shoe seller 'last year'"); no rank is given to Adidas.
+- 5D: the ten-stud profit strip is a picture of "almost 30%" (3 of 10 fall); fiscal 1983's profit in dollars is not in the
+  old research.
+- 5E: the swing tag says THE BET and MICHAEL JORDAN (plain type; no likeness); the photo is a modern reissue of the Air Jordan
+  1 (its own logos are inside the credited photo).
+- 5F: "BANNED" is shown as THE AD SAID / WHAT NIKE'S AD CLAIMED, the historians' view as MOST LIKELY: AIR SHIP (Complex, 2017),
+  hedged as the voice is; no ad date is given (not in the old research).
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
@@ -445,8 +643,8 @@ PUNCHED HOLE = cash that is not there, PENCIL = laid out**. See LAYOUT.md.
 | 1 I The shoe dog | `chapters/ch01.py` | 1-18 | 0.40 | 91.59 | 91.2 s | 281 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II The breakup, and a $35 logo | `chapters/ch02.py` | 19-29 | 94.39 | 145.36 | 51.0 s | 161 | row 2 (y 2,700), left | BUILT (stage 2) |
 | 3 III The waffle iron | `chapters/ch03.py` | 30-41 | 148.16 | 205.75 | 57.6 s | 168 | row 3 (y 5,400), right | BUILT (stage 2) |
-| 4 IV Growing broke | `chapters/ch04.py` | 42-54 | 208.55 | 271.69 | 63.1 s | 192 | row 4 (y 8,100), left | placeholder (stage 3) |
-| 5 V Going public, and the Jordan bet | `chapters/ch05.py` | 55-69 | 274.49 | 346.53 | 72.0 s | 220 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 4 IV Growing broke | `chapters/ch04.py` | 42-54 | 208.55 | 271.69 | 63.1 s | 192 | row 4 (y 8,100), left | BUILT (stage 3) |
+| 5 V Going public, and the Jordan bet | `chapters/ch05.py` | 55-69 | 274.49 | 346.53 | 72.0 s | 220 | row 5 (y 10,800), right | BUILT (stage 3) |
 | 6 VI Nike today, and three lessons | `chapters/ch06.py` | 70-91 | 349.33 | 462.50 | 113.2 s | 332 | row 6 (y 13,500), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 92-93 | 466.10 | 474.79 | 8.7 s + 6.91 s tail (end 481.70) | 33 | U6, then the lift-off to the whole hide | placeholder (stage 4) |
 
@@ -560,7 +758,8 @@ is frozen). The scratch copy for estimated timing needs `scratchpad/L028/_kit` -
       `audio/voice_check*.json` and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
       drafts with their frames; hero / typed of lines 19-41; photos.json (R3, the patent drawing); STATE.md updated (25 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped, drafts; hero / typed of lines 42-69.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
+      drafts with their frames; hero / typed of lines 42-69; photos.json (R0b, R1 extended); STATE.md updated (25 Dec 2026).
 - [ ] Stage 4: chapter 6, `chapters/finale.py`, continuity and sound passes (effects with a word guard, a score), full 1080p
       render and review, captions (end-screen captions under the hide: L027's `burn_captions_end.py`), `credits.md`,
       `meta.json` (`thumb_t`, unused photos out of photos.json), `tools/film_spec.py`.

@@ -65,6 +65,17 @@ Threads(rgb=, cut_t=, cut_u=) (a colour; a knife's cut: both ends fall slack and
     PatentSheet   a RECREATION of a patent drawing sheet: the patent's own words, a studded sole top and side views
     Gavel         a judge's gavel held up, then struck on its sound block (a ring, a shake) (3E)
     StudSole      a generic sole seen from below covered in square studs: pencil, then black rubber (3C: the Moon Shoe)
+Written for L028 (stage 3: chapters IV-V; one optional argument on an old item, default as before: BlockSheet(block_style=)
+(the lifted block keeps this style instead of turning blue; 4F's piece of the company) and BlockSheet.poly draws only the
+block's own cells when k is shorter than a row):
+    MonthRule     a pattern-maker's rule (beech, brass caps) marked in months, no numerals; .mx(m) (4A: THE CASH GAP)
+    StudMove      studs that travel src -> dst along a low arc, staggered; show_src / vanish (paid away into a chip)
+    Punch         a steel hole punch comes down on each point in turn (a click each); the disc jumps aside
+    CropPrint     a photo cropped to a part of itself (P05 without the poster at its top), on a Mount with Tacks
+    FallSheet     a strip of studs whose last k break off and fall while the rest tips down (5D: profit down)
+    GoldRing      a plain gold ring, generic, no emblem (5C: the 1983 gift)
+    SwapPlates    two name plates in plain type; the lower slides up past the upper (5C: Nike passes Adidas)
+    CurveArrow    a curved arrow (bow either side), dashed if wanted, a blue cross struck through at strike_s
 Copied from films/L027_mcdonalds/items.py (via L026 / L025 / L024), recoloured through the constants below:
     Rule, Arrow, Bracket, Marker, LitTxt, Ring, Loop, Ping, Check; the texture, tiling and polyline helpers.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -2082,9 +2093,10 @@ class BlockSheet(Item):
     z = 30
 
     def __init__(self, x, y, cols, rows, pitch, t_in, k, blue_t, cut_t=None, lift_t=None, drop_t=None, lift_vec=(70, -70),
-                 base="dim", t_out=None, z=None, sfx=True):
+                 base="dim", t_out=None, z=None, sfx=True, block_style="blue"):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.cols, self.rows, self.pitch, self.k = x, y, cols, rows, pitch, k
+        self.block_style = block_style
         self.blue_t, self.cut_t, self.lift_t, self.drop_t, self.lift_vec, self.base = blue_t, cut_t, lift_t, drop_t, lift_vec, base
         self.n = cols * rows
 
@@ -2123,7 +2135,11 @@ class BlockSheet(Item):
         p, C = self.pitch, self.cols
         x0, y0 = self.x + dx, self.y + dy
         rf, rem = divmod(self.k, C)
-        path = skia.Path(); path.moveTo(x0, y0); path.lineTo(x0 + C * p, y0); path.lineTo(x0 + C * p, y0 + rf * p)
+        path = skia.Path()
+        if rf == 0:                                      # a block shorter than one row: just its own cells
+            path.addRect(skia.Rect.MakeXYWH(x0, y0, rem * p, p))
+            return path
+        path.moveTo(x0, y0); path.lineTo(x0 + C * p, y0); path.lineTo(x0 + C * p, y0 + rf * p)
         if rem:
             path.lineTo(x0 + rem * p, y0 + rf * p); path.lineTo(x0 + rem * p, y0 + (rf + 1) * p); path.lineTo(x0, y0 + (rf + 1) * p)
         else:
@@ -2152,7 +2168,7 @@ class BlockSheet(Item):
             cx_, cy_ = self.cell(i)
             if t >= tc:
                 kk = 1.0 + 0.25 * (1 - ease_out_cubic(ramp(t, tc, 0.14)))
-                draw_stud(c, cx_ + dx, cy_ + dy, p, "blue", a, 1.0, kk, detail)
+                draw_stud(c, cx_ + dx, cy_ + dy, p, self.block_style, a, 1.0, kk, detail)
             else:
                 draw_stud(c, cx_ + dx, cy_ + dy, p, self.base, a, 1.0, 1.0, detail)
         if self.cut_t is not None and t >= self.cut_t:
@@ -3156,3 +3172,397 @@ class StudSole(Item):
         c.restore()
         c.drawPath(sp, paint(INK if v > 0 else _shade(GHOST, 0.86), a, stroke=max(6.0, L * 0.01)))
         c.restore()
+
+
+# ====================================================================== stage 3 (chapters IV-V)
+
+class MonthRule(Item):
+    """A pattern-maker's rule (beech, brass end caps) lying across a card, marked in MONTHS: a long tick at every month
+    from x0 (month 0) every `step` px, a short one at each half month, along its top edge. No numerals: the picture
+    claims no particular number of months. (x0, y) = month 0 at the rule's centre line.
+    MonthRule(x0, y, step, months, t_in, h=110, pad=100)  .mx(m) -> the x of month m"""
+    z = 24
+
+    def __init__(self, x0, y, step, months, t_in, h=110, pad=100, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x0, self.y, self.step, self.months, self.h, self.pad = x0, y, step, months, h, pad
+
+    def mx(self, m):
+        return self.x0 + m * self.step
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.pad - 200, self.y - self.h - 200, self.mx(self.months) + self.pad + 200,
+                                  self.y + self.h + 200)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        h = self.h
+        R = skia.Rect.MakeLTRB(self.x0 - self.pad, self.y - h / 2, self.mx(self.months) + self.pad, self.y + h / 2)
+        c.drawRect(R.makeOffset(16, 26), paint((0, 0, 0), 0.38 * a, blur=16))
+        g = skia.GradientShader.MakeLinear([skia.Point(0, R.top()), skia.Point(0, R.bottom())],
+                                           [color(_shade(BEECH, 1.08), a), color(BEECH, a), color(BEECH_DK, a)], [0.0, 0.5, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g)
+        c.drawRect(R, gp)
+        for j in range(5):                                   # a faint straight grain
+            yy = R.top() + h * (0.18 + 0.17 * j)
+            c.drawLine(R.left() + 20, yy, R.right() - 20, yy + 3, paint(BEECH_DK, 0.18 * a, stroke=3))
+        c.drawRect(R, paint(_shade(BEECH_DK, 0.8), 0.8 * a, stroke=5))
+        for xe in (R.left(), R.right() - 46):                # brass end caps
+            cap = skia.Rect.MakeXYWH(xe, R.top() - 4, 46, h + 8)
+            c.drawRect(cap, paint(BRASS, a)); c.drawRect(cap, paint(BRASS_DK, 0.8 * a, stroke=4))
+            c.drawLine(cap.left() + 10, cap.top() + 6, cap.left() + 10, cap.bottom() - 6, paint(BRASS_HI, 0.7 * a, stroke=4))
+        tp = paint(INK, 0.9 * a, stroke=6)
+        for k in range(2 * self.months + 1):
+            x = self.x0 + k * self.step / 2
+            L_ = h * (0.46 if k % 2 == 0 else 0.24)
+            c.drawLine(x, R.top() + 2, x, R.top() + L_, tp)
+
+
+class StudMove(Item):
+    """Studs that TRAVEL: stud k leaves src[k] at t_go + stagger * k / (n - 1) and lands on dst[k] after dur, along a low
+    arc (it lifts toward the lamp: bigger, a wider shadow). Before it leaves it lies at src (show_src) from t_in; after
+    it lands it lies at dst (a small pop), unless vanish=True (it shrinks into dst and is gone: paid away).
+    StudMove(src=[(x, y)], dst=[(x, y)], pitch, t_in, t_go, style='blue', stagger=0.5, dur=0.5, arc=0.18,
+             show_src=True, vanish=False, pitch_to=None)"""
+    z = 46
+
+    def __init__(self, src, dst, pitch, t_in, t_go, style="blue", stagger=0.5, dur=0.5, arc=0.18, show_src=True,
+                 vanish=False, pitch_to=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.src, self.dst, self.pitch, self.t_go, self.style = list(src), list(dst), pitch, t_go, style
+        self.stagger, self.dur, self.arc, self.show_src, self.vanish = stagger, dur, arc, show_src, vanish
+        self.pitch_to = pitch_to or pitch
+        xs = [p[0] for p in self.src + self.dst]
+        ys = [p[1] for p in self.src + self.dst]
+        m = max(self.pitch, self.pitch_to) * 2
+        span = max(max(xs) - min(xs), max(ys) - min(ys))
+        self.bb = skia.Rect.MakeLTRB(min(xs) - m, min(ys) - m - span * arc, max(xs) + m, max(ys) + m)
+
+    def bounds(self, res):
+        return self.bb
+
+    def t_land(self):
+        return self.t_go + self.stagger + self.dur
+
+    def cues(self):
+        return [("clacks", self.t_go, 0.35, {"dur": self.stagger + self.dur})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        n = len(self.src)
+        detail = self.pitch * res.screen_scale > 6
+        for k in range(n):
+            tk = self.t_go + self.stagger * (k / max(1, n - 1))
+            u = ramp(t, tk, self.dur)
+            (x0, y0), (x1, y1) = self.src[k], self.dst[k]
+            if u <= 0:
+                if self.show_src:
+                    draw_stud(c, x0, y0, self.pitch, self.style, a, 1.0, 1.0, detail)
+                continue
+            if u >= 1:
+                if not self.vanish:
+                    kk = 1.0 + 0.22 * (1 - ease_out_cubic(ramp(t, tk + self.dur, 0.16)))
+                    draw_stud(c, x1, y1, self.pitch_to, self.style, a, 1.0, kk, detail)
+                continue
+            e = ease_in_out(u)
+            d = math.hypot(x1 - x0, y1 - y0)
+            lift = math.sin(math.pi * e)
+            x = x0 + (x1 - x0) * e
+            y = y0 + (y1 - y0) * e - self.arc * d * lift
+            p = self.pitch + (self.pitch_to - self.pitch) * e
+            s = 1.0 + 0.2 * lift
+            aa = a
+            if self.vanish:
+                s *= 1.0 - 0.75 * ramp(e, 0.6, 0.4)
+                aa = a * (1.0 - ramp(e, 0.75, 0.25))
+            q = p * s
+            c.drawRect(skia.Rect.MakeXYWH(x - q / 2 + 14 + 50 * lift, y - q / 2 + 20 + 80 * lift, q, q),
+                       paint((0, 0, 0), 0.32 * aa, blur=8 + 26 * lift))
+            draw_stud(c, x, y, q, self.style, aa, 1.0, 1.0, detail)
+
+
+class Punch(Item):
+    """A steel hole punch comes down on each point in turn (seen from above: its round die and shadow close in, a
+    strike, it lifts away) and the punched-out disc of rubber jumps aside and fades. The hole itself is a StudSheet
+    'hole' fill at the same times. Punch(points=[(x, y)], times=[t], pitch, chad=BLUE)"""
+    z = 72
+
+    def __init__(self, points, times, pitch, chad=BLUE, t_out=None, z=None, sfx=True):
+        super().__init__(min(times) - 0.3, t_out, z, sfx)
+        self.points, self.times, self.pitch, self.chad = list(points), list(times), pitch, chad
+        xs = [p[0] for p in points]; ys = [p[1] for p in points]
+        self.bb = skia.Rect.MakeLTRB(min(xs) - 3 * pitch, min(ys) - 3 * pitch, max(xs) + 3 * pitch, max(ys) + 3 * pitch)
+
+    def visible(self, t):
+        return min(self.times) - 0.3 <= t < max(self.times) + 0.8
+
+    def bounds(self, res):
+        return self.bb
+
+    def cues(self):
+        return [("click", ti, 0.45, {}) for ti in self.times] if self.sfx else []
+
+    def shakes(self):
+        return [(self.times[0] + 0.01, 2, 0.12)]
+
+    def draw(self, c, res, t):
+        p = self.pitch
+        for (x, y), ti in zip(self.points, self.times):
+            d = t - ti
+            if 0 <= d < 0.55:                                # the punched-out disc jumps aside and fades
+                v = d / 0.55
+                cx_, cy_ = x + 90 * v + 30 * math.sin(7 * v), y + 160 * v * v - 70 * math.sin(math.pi * v)
+                s = p * 0.5
+                c.save(); c.translate(cx_, cy_); c.rotate(140 * v)
+                c.drawRect(skia.Rect.MakeXYWH(-s / 2, -s / 2, s, s), paint(self.chad, 1 - v))
+                c.restore()
+            if 0 <= d < 0.3:                                 # a blue ring at the strike
+                u = d / 0.3
+                c.drawCircle(x, y, p * (0.45 + 0.5 * u), paint(BLUE, 0.7 * (1 - u), stroke=8))
+            if -0.2 < d < 0.18:                              # the die: comes down, strikes, lifts away
+                lift = clamp(-d / 0.2) if d < 0 else clamp(d / 0.18)
+                aa = 1 - lift
+                r = p * 0.48 * (1 + 0.18 * lift)
+                yy = y - 50 * lift
+                c.drawCircle(x + 14 + 60 * lift, yy + 22 + 90 * lift, r, paint((0, 0, 0), 0.4 * aa, blur=10 + 24 * lift))
+                c.drawCircle(x, yy, r, paint(STEEL, aa))
+                c.drawCircle(x, yy, r * 0.72, paint(STEEL_DK, 0.55 * aa))
+                c.drawCircle(x, yy, r * 0.5, paint(_shade(STEEL, 1.08), aa))
+                c.drawCircle(x - r * 0.28, yy - r * 0.28, r * 0.16, paint((255, 255, 255), 0.6 * aa))
+                c.drawCircle(x, yy, r, paint(STEEL_DK, 0.8 * aa, stroke=5))
+
+
+class CropPrint(Item):
+    """A photo cropped to a part of itself (crop = (l, t, r, b) as fractions of the prepped image), drawn like a Print with
+    border=0 and no pin (put it on a Mount with Tacks), dropping in at t_in. CropPrint(key, x, y, w, crop, t_in, rot=0)
+    .h(res) -> its height"""
+    z = 10
+
+    def __init__(self, key, x, y, w, crop, t_in, rot=0.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.key, self.x, self.y, self.w, self.crop, self.rot = key, x, y, w, crop, rot
+
+    def size(self, res):
+        m = res.meta[self.key]
+        l, tp, r, b = self.crop
+        return self.w, self.w * (m["h"] * (b - tp)) / (m["w"] * (r - l))
+
+    def bounds(self, res):
+        w, h = self.size(res)
+        R = max(w, h) * 0.8 + 400
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def draw(self, c, res, t):
+        from engine import drop_anim
+        s, a, lift = drop_anim(t, self.t_in)
+        a *= self.fade(t)
+        if a <= 0:
+            return
+        w, h = self.size(res)
+        img = res.image(self.key)
+        iw, ih = img.width(), img.height()
+        l, tp, r, b = self.crop
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot + 3.0 * lift); c.scale(s, s)
+        off = 18 + 70 * lift
+        c.drawRect(skia.Rect.MakeXYWH(-w / 2 + off * 0.4, -h / 2 + off, w, h), paint((0, 0, 0), 0.55 * a, blur=22 + 50 * lift))
+        ip = skia.Paint(AntiAlias=True); ip.setAlphaf(a)
+        c.drawImageRect(img, skia.Rect.MakeLTRB(l * iw, tp * ih, r * iw, b * ih), skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h),
+                        SAMPLING, ip)
+        c.restore()
+
+
+class FallSheet(Item):
+    """A strip of n studs (cols a row, from (x, y) = its TOP-LEFT); at fall_t the LAST k studs break off one after the
+    other and fall down the card (turning, a growing shadow, fading), leaving pencil outlines; the rest of the strip
+    tips down to the right by `tilt` degrees about its left end (a downturn). FallSheet(x, y, n, cols, pitch, t_in, k,
+    fall_t, style='blue', tilt=6.0, drop=520, drift=60) (drift: how far right they fall)"""
+    z = 32
+
+    def __init__(self, x, y, n, cols, pitch, t_in, k, fall_t, style="blue", tilt=6.0, drop=520, drift=60, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.cols, self.pitch, self.k, self.fall_t = x, y, n, cols, pitch, k, fall_t
+        self.style, self.tilt, self.drop, self.drift = style, tilt, drop, drift
+
+    def cell(self, i):
+        return self.x + (i % self.cols + 0.5) * self.pitch, self.y + (i // self.cols + 0.5) * self.pitch
+
+    def bounds(self, res):
+        rows = -(-self.n // self.cols)
+        return skia.Rect.MakeLTRB(self.x - 300, self.y - 400, self.x + self.cols * self.pitch + 400,
+                                  self.y + rows * self.pitch + self.drop + 400)
+
+    def cues(self):
+        return [("slide", self.fall_t, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        p = self.pitch
+        keep = self.n - self.k
+        tip = self.tilt * ease_out_cubic(ramp(t, self.fall_t + 0.15, 0.6))
+        for i in range(keep, self.n):                        # pencil outlines where the fallen studs were (they stay put)
+            if t >= self.fall_t:
+                draw_stud(c, *self.cell(i), p, "ghost", a * min(1.0, ramp(t, self.fall_t, 0.3) * 2))
+        c.save(); c.translate(self.x, self.y + p / 2); c.rotate(tip); c.translate(-self.x, -(self.y + p / 2))
+        for i in range(keep):
+            draw_stud(c, *self.cell(i), p, self.style, a)
+        c.restore()
+        for j, i in enumerate(range(keep, self.n)):
+            tj = self.fall_t + 0.12 * j
+            u = ramp(t, tj, 0.9)
+            x0, y0 = self.cell(i)
+            if u <= 0:
+                draw_stud(c, x0, y0, p, self.style, a)
+                continue
+            if u >= 1:
+                continue
+            x = x0 + (self.drift + 60 * j) * u
+            y = y0 + self.drop * u * u
+            aa = a * (1 - ramp(u, 0.55, 0.45))
+            c.save(); c.translate(x, y); c.rotate((25 + 15 * j) * u)
+            c.drawRect(skia.Rect.MakeXYWH(-p / 2 + 16 + 40 * u, -p / 2 + 24 + 60 * u, p, p), paint((0, 0, 0), 0.3 * aa, blur=10 + 20 * u))
+            draw_stud(c, 0, 0, p, self.style, aa)
+            c.restore()
+
+
+class GoldRing(Item):
+    """A plain gold ring lying on the card, seen from above at a slight tilt: a generic band (no emblem, no logo).
+    (x, y) = centre, r = outer radius. GoldRing(x, y, r, t_in)"""
+    z = 36
+
+    def __init__(self, x, y, r, t_in, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r = x, y, r
+
+    def bounds(self, res):
+        R = self.r * 2
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.35)
+        a = self.fade(t) * min(1.0, u * 2.5)
+        if a <= 0:
+            return
+        k = ease_out_back(u, 1.6)
+        r, ry = self.r * k, self.r * 0.78 * k
+        w = self.r * 0.26
+        x, y = self.x, self.y - (1 - u) * 60
+        R = skia.Rect.MakeLTRB(x - r + w / 2, y - ry + w / 2, x + r - w / 2, y + ry - w / 2)
+        c.drawOval(R.makeOffset(18, 30), paint((0, 0, 0), 0.4 * a, stroke=w, blur=12))
+        c.drawOval(R, paint(BRASS_DK, a, stroke=w + 8))
+        c.drawOval(R, paint((214, 172, 70), a, stroke=w))
+        c.drawOval(R.makeInset(w * 0.28, w * 0.28), paint((186, 142, 48), 0.9 * a, stroke=w * 0.3))
+        c.drawArc(R, 195, 80, False, paint(BRASS_HI, 0.95 * a, stroke=w * 0.32))
+        c.drawArc(R, 20, 50, False, paint((255, 244, 200), 0.6 * a, stroke=w * 0.18))
+
+
+class SwapPlates(Item):
+    """Two name plates (pale leather strips with a name in plain type) stacked one above the other, `gap` apart: at
+    swap_t the LOWER one slides up past the upper one (they bow apart sideways as they pass) and the upper one drops to
+    its place; the climber is then lit (tan face, a blue left edge). (x, y) = centre of the TOP place.
+    SwapPlates(x, y, w, h, gap, t_in, swap_t, top='', bottom='', size=None)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, gap, t_in, swap_t, top="", bottom="", size=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.gap, self.swap_t, self.top, self.bottom = x, y, w, h, gap, swap_t, top, bottom
+        self.size = size or h * 0.5
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h * 2, self.w * 2, self.gap + self.h * 4)
+
+    def cues(self):
+        return [("slide", self.swap_t, 0.4, {})] if self.sfx else []
+
+    def _plate(self, c, res, x, y, text, v, a, lift):
+        R = skia.Rect.MakeXYWH(x - self.w / 2, y - self.h / 2, self.w, self.h)
+        c.drawRoundRect(R.makeOffset(14 + 30 * lift, 22 + 50 * lift), 22, 22, paint((0, 0, 0), (0.28 + 0.15 * lift) * a,
+                                                                                    blur=12 + 20 * lift))
+        face = _mix((226, 210, 176), (196, 150, 104), v)
+        c.drawRoundRect(R, 22, 22, paint(face, a))
+        c.drawRoundRect(R, 22, 22, paint(_shade(face, 0.75), 0.8 * a, stroke=5))
+        if v > 0:
+            c.drawRoundRect(skia.Rect.MakeXYWH(R.left(), R.top(), 30, self.h), 12, 12, paint(BLUE, a * v))
+        sz = min(self.size, kit.fit(res, text, self.w - 160, "cond", 0.06))
+        draw_text(c, res, text, R.left() + 80, y + sz * 0.36, sz, "cond", INK, a, 0.06, "left")
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.swap_t, 0.7))
+        bow = math.sin(math.pi * u)
+        v = ramp(t, self.swap_t + 0.5, 0.3)
+        self._plate(c, res, self.x + 0.12 * self.w * bow, self.y + self.gap * u, self.top, 0.0, a, 0.0)
+        self._plate(c, res, self.x - 0.12 * self.w * bow, self.y + self.gap * (1 - u), self.bottom, v, a, bow)
+
+
+class CurveArrow(Item):
+    """A curved arrow: a quadratic arc from a to b bowing by bend x its length (positive = to the left of a -> b), drawn
+    on over dur with a head at b; dash=(on, off) for a pencil line. strike_t: a blue cross is struck through it at
+    strike_s (0..1 along it). CurveArrow(a, b, t_in, bend=0.3, dur=0.5, width=14, head=60, rgb=BLUE, dash=None, strike_t=None,
+    strike_s=0.5)"""
+    z = 58
+
+    def __init__(self, a, b, t_in, bend=0.3, dur=0.5, width=14, head=60, rgb=BLUE, dash=None, strike_t=None, strike_s=0.5,
+                 t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.bend, self.dur, self.wd, self.head, self.rgb, self.dash = a, b, bend, dur, width, head, rgb, dash
+        self.strike_t, self.strike_s = strike_t, strike_s
+        (x0, y0), (x1, y1) = a, b
+        L_ = math.hypot(x1 - x0, y1 - y0) or 1.0
+        nx, ny = (y0 - y1) / L_, (x1 - x0) / L_
+        self.ctrl = ((x0 + x1) / 2 + nx * bend * L_, (y0 + y1) / 2 + ny * bend * L_)
+        xs = [x0, x1, self.ctrl[0]]; ys = [y0, y1, self.ctrl[1]]
+        self.bb = skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def bounds(self, res):
+        return self.bb
+
+    def cues(self):
+        out = [("pencil", self.t_in, 0.35, {})] if self.sfx else []
+        if self.sfx and self.strike_t is not None:
+            out.append(("pencil", self.strike_t, 0.4, {}))
+        return out
+
+    def pt(self, s):
+        (x0, y0), (x1, y1), (cx_, cy_) = self.a, self.b, self.ctrl
+        return ((1 - s) ** 2 * x0 + 2 * (1 - s) * s * cx_ + s * s * x1, (1 - s) ** 2 * y0 + 2 * (1 - s) * s * cy_ + s * s * y1)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = skia.Path(); p.moveTo(*self.a); p.quadTo(*self.ctrl, *self.b)
+        q = paint(self.rgb, a, stroke=self.wd); q.setStrokeCap(skia.Paint.kRound_Cap)
+        if self.dash:
+            q.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawPath(partial_path(p, u), q)
+        if u > 0.1:
+            ex, ey = self.pt(u); bx, by = self.pt(max(0.0, u - 0.04))
+            th = math.atan2(ey - by, ex - bx); h = self.head * clamp(u * 3)
+            hp = skia.Path()
+            hp.moveTo(ex + math.cos(th) * h * 0.5, ey + math.sin(th) * h * 0.5)
+            hp.lineTo(ex + math.cos(th + 2.5) * h, ey + math.sin(th + 2.5) * h)
+            hp.lineTo(ex + math.cos(th - 2.5) * h, ey + math.sin(th - 2.5) * h)
+            hp.close()
+            c.drawPath(hp, paint(self.rgb, a))
+        if self.strike_t is not None:
+            v = ramp(t, self.strike_t, 0.25)
+            if v > 0:
+                mx, my = self.pt(self.strike_s)
+                s = self.head * 1.6
+                sp = paint(BLUE, a, stroke=self.wd * 1.6); sp.setStrokeCap(skia.Paint.kRound_Cap)
+                v1, v2 = clamp(v * 2), clamp(v * 2 - 1)
+                c.drawLine(mx - s, my - s, mx - s + 2 * s * v1, my - s + 2 * s * v1, sp)
+                if v2 > 0:
+                    c.drawLine(mx + s, my - s, mx + s - 2 * s * v2, my - s + 2 * s * v2, sp)

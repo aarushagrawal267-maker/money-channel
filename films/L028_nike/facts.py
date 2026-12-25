@@ -402,3 +402,81 @@ assert SETTLE_OF_S == "≈ 0.4 OF ONE STUD"
 assert EARLY[1974] / SETTLEMENT == 12.5                 # 1974's sales on the next card: 5 studs vs 0.4 (one scale)
 PAT_FILED_D, PAT_GRANTED_D = "AUG 30, 1972", "FEB 26, 1974"     # the two dates alone (3D's span: FILED ... GRANTED)
 assert PAT_FILED == "FILED " + PAT_FILED_D and PAT_GRANTED == "GRANTED " + PAT_GRANTED_D
+
+# ==================================================================== film-only checks (stage 3, 25 Dec 2026): chapters IV-V
+# Arithmetic on the figures above only (no new source); every rounded or derived form the screen shows is asserted. The
+# dates and words below are the old spec's source comments ([IDCH] [AP81] [SD] [FOOL] [CNBC] [CPX], in the docstring).
+
+# ---- IV (4A): THE CASH GAP as a picture (no figures on the card): money OUT at month 0 hangs under the rule as blue
+# studs, money BACK months later stands over it; the studs keep the example's proportions (cost : price = 10 : 15), and a
+# bigger order (×2, as the example's year two) doubles both columns and the depth of the punched gap between them.
+GAP_OUT = (2, 4)                                        # studs out: an order, then one twice as big
+GAP_BACK = (3, 6)                                       # studs back from the stores
+assert all(b * COST == o * PRICE for o, b in zip(GAP_OUT, GAP_BACK)) and GAP_OUT[1] == 2 * GAP_OUT[0]
+assert Y2 == 2 * Y1                                     # the bigger order is the example's own doubling
+GAP_PROFIT = tuple(b - o for o, b in zip(GAP_OUT, GAP_BACK))   # (1, 2): the top stud(s) of BACK are the profit
+assert GAP_PROFIT == (1, 2)
+
+# ---- IV (4B-4C): THE ILLUSTRATIVE EXAMPLE (EXAMPLE_NOTE on both cards; ONE STUD = $1,000 there)
+COST_S, PRICE_S = USD(COST), USD(PRICE)                 # "$10", "$15" a pair
+assert (COST_S, PRICE_S) == ("$10", "$15")
+PAIRS_Y1_S, PAIRS_Y2_S = N(Y1) + " PAIRS", N(Y2) + " PAIRS"     # "1,000 PAIRS", "2,000 PAIRS"
+assert (PAIRS_Y1_S, PAIRS_Y2_S) == ("1,000 PAIRS", "2,000 PAIRS")
+OUT1_S, BACK1_S, PROFIT1_S = "−" + EX_S["out1"], "+" + EX_S["back1"], "+" + EX_S["profit1"]   # −$10,000 · +$15,000 · +$5,000
+assert (OUT1_S, BACK1_S, PROFIT1_S) == ("−$10,000", "+$15,000", "+$5,000")
+assert EX_STUDS["back1"] - EX_STUDS["out1"] == EX_STUDS["profit1"] == 5
+OUT2_S, SHORT_S = EX_S["out2"], EX_S["short"]          # "$20,000" wanted up front; "$5,000" short
+assert (OUT2_S, SHORT_S) == ("$20,000", "$5,000")
+assert EX_STUDS["out2"] - EX_STUDS["back1"] == EX_STUDS["short"] == 5 and EX_STUDS["out2"] == 20
+assert y1_profit > 0                                    # "You're profitable" (year 1 made $5,000) ... and short in year 2
+DEMAND_X_S = f"×{Y2 // Y1}"                             # "×2" ("demand doubles")
+assert DEMAND_X_S == "×2"
+ROW5 = 5                                                # five studs a row on the example sheets: 10 = 2 rows, 15 = 3, 20 = 4
+assert EX_STUDS["out1"] % ROW5 == EX_STUDS["back1"] % ROW5 == EX_STUDS["out2"] % ROW5 == 0
+
+# ---- IV (4D-4E): Knight's account ([SD]); the squeeze as a picture (the example's sheet: its 5 holes filled with gum =
+# borrowed, then pulled out and filled again from Nissho Iwai's tag); the near-doubling = the 1972-81 average (stage 1)
+BANK_YEAR = 1975                                        # [SD] "in 1975 the bank dropped the company"
+assert BANK_YEAR == TRAINER_YEAR == 1975
+assert CAGR_S == "≈ +83% A YEAR"                        # line 48: "Sales nearly doubled every year"
+
+# ---- IV (4F): sales 1976 and 1977 on 3F's scale (ONE STUD = $1 MILLION, five a row)
+S76_STUDS, S77_STUDS = EARLY_STUDS[1976], EARLY_STUDS[1977]    # 14 and 28.7 studs
+assert abs(S76_STUDS - 14) < 1e-9 and abs(S77_STUDS - 28.7) < 1e-9 and (S76_S, S77_S) == ("$14M", "$28.7M")
+X76_77 = EARLY[1977] / EARLY[1976]                      # ×2.05 in a year (the model block asserts > 2)
+X77_S = f"≈ ×{X76_77:.0f} IN A YEAR"                    # "≈ ×2 IN A YEAR"
+assert X77_S == "≈ ×2 IN A YEAR" and 2.0 < X76_77 < 2.1
+
+# ---- V (5A): going public ([FOOL] the date, [IDCH] the shares; no price per share: left out)
+IPO_SHARES_LONG = IPO_SHARES_S + " SHARES"              # "2,000,000 SHARES"
+assert IPO_SHARES_LONG == "2,000,000 SHARES" and IPO_S == "DEC 2, 1980"
+
+# ---- V (5B): fiscal 1981 against 1977 on ONE scale (ONE STUD = $1 MILLION) ([AP81]); profit 1977 -> fiscal 1981
+FY81_ROW = 24                                           # the big sheet: 24 a row -> 20 rows (19 full + 1.7)
+assert -(-FY81_STUDS // FY81_ROW) == 20
+NI77_STUDS, NI81_STUDS = studs(NI_77, STUD_M), studs(NI_81, STUD_M)     # 1.5 and 25.9 studs
+assert abs(NI77_STUDS - 1.5) < 1e-9 and abs(NI81_STUDS - 25.9) < 1e-9
+X16_S = X77_81_S + " IN FOUR YEARS"                     # "×16 IN FOUR YEARS" (457.7 / 28.7 = 15.9)
+assert X16_S == "×16 IN FOUR YEARS" and 15.9 < FY81_STUDS / S77_STUDS < 16.0
+
+# ---- V (5C): the Adidas pass ([AP81]: "last year", i.e. 1980, in an Oct 1981 story) and the 1983 gift ([CNBC], reported)
+ADIDAS_PASS_YEAR = 1981 - 1                             # "overtook Adidas as top U.S. athletic shoe seller 'last year'"
+assert ADIDAS_PASS_YEAR == 1980
+NO1_S = "#1 IN U.S. ATHLETIC SHOES · " + str(ADIDAS_PASS_YEAR)
+GIFT_YEAR = 1983                                        # [CNBC] "in 1983 ... gifted her Nike stock and a gold swoosh ring"
+assert GIFT_YEAR - SWOOSH_YEAR == 12
+
+# ---- V (5D): fiscal 1984 ([IDCH]): profit down almost 30% (a picture: 10 studs = the year before's profit, 3 fall off);
+# the quarter to Nov 1984: a $2.2M loss = 2.2 studs punched through at ONE STUD = $1 MILLION; about 400 layoffs
+PROFIT84_PIC = (10, 7)
+assert abs(1 - PROFIT84_PIC[1] / PROFIT84_PIC[0] - FY84_PROFIT_DROP) < 1e-9
+QLOSS84_STUDS = studs(Q_LOSS_84, STUD_M)                # 2.2 holes
+assert abs(QLOSS84_STUDS - 2.2) < 1e-9
+LAYOFFS_LONG_S = LAYOFFS_S + " LAYOFFS"                 # "≈ 400 LAYOFFS"
+assert LAYOFFS_LONG_S == "≈ 400 LAYOFFS"
+
+# ---- V (5E-5F): the Jordan dates ([CPX]; IDCH says 1985 for the signing) and the "banned" story ([CPX])
+JORDAN_SIGNED_S, JORDAN_SALE_S = "OCT 1984", "APR 1985"
+assert PAYOFF[5][2] == "SIGNED " + JORDAN_SIGNED_S + " · ON SALE " + JORDAN_SALE_S
+JORDAN_CAVEAT = "THE WIDELY DOCUMENTED DATE · ONE HISTORY SAYS 1985"
+assert JORDAN_SALE_S.endswith("1985") and JORDAN_SIGNED_S.endswith(str(1984))
