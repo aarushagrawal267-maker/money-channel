@@ -206,3 +206,6 @@
   Shorts (6 slots; remaining old topics 051 insurance types, 073 online income ads, 063 Ray Kroc, 075 Costco hot
   dog, 061 extended warranty; the 6th slot needs a new topic), next long Wed 6 Jan (L016 McDonald's).
 - 126 term vs whole life (old 051) started 24 Dec for Sat 2 Jan 06:30 IST.
+- 126 term vs whole life (old 051): THE LANTERN GARDEN, 41 s, 110 words, voice checked 1.00, -15.0 LUFS. Uploaded
+  https://youtu.be/yT_Mi5Q5XDg, airs Sat 2 Jan 06:30 IST. Still open for Sat 2 / Sun 3 Jan: 5 Short slots
+  (old 073, 063, 075, 061 + one new topic).

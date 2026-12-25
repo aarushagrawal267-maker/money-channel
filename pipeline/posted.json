@@ -2725,5 +2725,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "126_term_vs_whole",
+    "video_id": "yT_Mi5Q5XDg",
+    "url": "https://youtu.be/yT_Mi5Q5XDg",
+    "title": "Term vs Whole Life Insurance: The $1M Question",
+    "uploaded_at": "2026-12-25T00:04:56Z",
+    "publish_at": "2027-01-02T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

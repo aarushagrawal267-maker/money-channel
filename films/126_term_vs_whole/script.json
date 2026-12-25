@@ -1,0 +1,198 @@
+{
+ "title": "Term vs Whole Life Insurance: The $1M Question",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Same $1M payout: $49 a month, or $920.",
+     "spoken": "Same million-dollar payout: forty-nine dollars a month, or nine hundred twenty.",
+     "hero": "frame 0, THE LANTERN GARDEN at night: TERM VS WHOLE LIFE INSURANCE / SAME $1M PAYOUT over two lanterns at the head of two stepping-stone paths: a jade paper lantern (TERM · 20 YEARS, price tag $48.89 A MONTH) and a gold stone lantern (WHOLE LIFE · FOR LIFE, $920 A MONTH), the same pool of light under each (PAYS $1M); MAN, 30 · NON-SMOKER · PER MONTH; the age stones start at 30",
+     "typed": "TERM VS WHOLE LIFE INSURANCE · SAME $1M · PAYOUT · MAN, 30 · NON-SMOKER · PER MONTH · TERM · 20 YEARS · $48.89 · A MONTH · WHOLE LIFE · FOR LIFE · $920 · A MONTH · PAYS $1M · 30",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_source",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Policygenius sample rates, for a healthy 30-year-old man.",
+     "spoken": "Policy Genius sample rates, for a healthy thirty-year-old man.",
+     "hero": "a slate garden sign beside the lanterns: SAMPLE RATES (on 'sample'), POLICYGENIUS · OCT 2024, HEALTHY MAN, 30 · NON-SMOKER (on 'healthy'), $1,000,000 COVER · MONTHLY, TERM: AVERAGE OF 11 INSURERS / WHOLE LIFE: ONE SAMPLE POLICY, ILLUSTRATIVE, NOT A QUOTE",
+     "typed": "SAMPLE RATES · POLICYGENIUS · OCT 2024 · HEALTHY MAN, 30 · NON-SMOKER · $1,000,000 COVER · MONTHLY · TERM: AVERAGE OF 11 INSURERS · WHOLE LIFE: ONE SAMPLE POLICY · ILLUSTRATIVE, NOT A QUOTE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_ratio",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Whole life costs nearly 19 times more. Why?",
+     "spoken": "Whole life costs nearly nineteen times more. Why?",
+     "hero": "lamp oil, to scale: one jade drop for term, then gold drops fall one by one for whole life, 18 and most of a 19th (1 DROP = $48.89 A MONTH); 18.8× lands on 'nineteen' ($920 ÷ $48.89, THE MONTHLY PRICE OF WHOLE LIFE); on 'Why?' the camera turns back toward the paths",
+     "typed": "18.8× · $920 ÷ $48.89 · THE MONTHLY PRICE OF WHOLE LIFE · 1 DROP = $48.89 A MONTH · TERM · WHOLE LIFE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_term",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Term covers a set number of years, then ends.",
+     "spoken": "Term covers a set number of years, then ends.",
+     "hero": "down the term path: the jade light runs from the age-30 stone down to 50 on 'set number of years' (20 YEARS); on 'ends' a bar of light closes it at 50: COVER ENDS AT 50",
+     "typed": "20 YEARS · COVER ENDS AT 50 · 30 · 40 · 50",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_outlive",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Outlive it, and it pays nothing.",
+     "spoken": "Outlive it, and it pays nothing.",
+     "hero": "your footprints keep walking down the term path past 50 onto dark stones; $0 IF YOU OUTLIVE IT lands on 'nothing'",
+     "typed": "$0 · IF YOU OUTLIVE IT · 60",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_whole",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Whole life lasts for life and builds cash value.",
+     "spoken": "Whole life lasts for life and builds cash value.",
+     "hero": "pull back over the whole garden: the gold light runs down the whole-life path to 100 (COVER FOR LIFE); on 'cash value' the stone lantern's base fills with banked light: + CASH VALUE",
+     "typed": "COVER FOR LIFE · + CASH VALUE · 70 · 80 · 90 · 100",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_term_total",
+   "lines": [
+    {
+     "id": 7,
+     "text": "20 years of premiums: about $12,000…",
+     "spoken": "Twenty years of premiums: about twelve thousand dollars...",
+     "hero": "a bamboo grove: PREMIUMS PAID IN 20 YEARS, 1 SEGMENT = $10,000; the jade bamboo grows 1.17 segments, $11,734 lands on 'twelve thousand'",
+     "typed": "PREMIUMS PAID IN 20 YEARS · 1 SEGMENT = $10,000 · TERM · $11,734 · $48.89 OR $920 × 12 × 20",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_whole_total",
+   "lines": [
+    {
+     "id": 8,
+     "text": "…versus $221,000.",
+     "spoken": "versus two hundred twenty-one thousand.",
+     "hero": "the golden bamboo shoots up beside it, 22.08 segments, the camera riding up with it; $220,800 lands on 'two hundred'",
+     "typed": "WHOLE LIFE · $220,800",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_ignore",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Those totals ignore cash value and any dividends.",
+     "spoken": "Those totals ignore cash value and any dividends.",
+     "hero": "pull back to both bamboos: a note card NOT IN THESE TOTALS: / WHOLE LIFE'S CASH VALUE / OR ANY DIVIDENDS, pinned beside the golden bamboo",
+     "typed": "NOT IN THESE TOTALS: · WHOLE LIFE'S CASH VALUE · OR ANY DIVIDENDS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_which",
+   "lines": [
+    {
+     "id": 10,
+     "text": "So which is better? It depends on one question:",
+     "spoken": "So which is better? It depends on one question:",
+     "hero": "pull back over the whole garden (both lanterns, the short jade path, the long gold path, the bamboo): TERM OR WHOLE LIFE? across the night sky above it (on 'better'), ONE QUESTION DECIDES (on 'depends')",
+     "typed": "TERM OR WHOLE LIFE? · ONE QUESTION DECIDES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_question",
+   "lines": [
+    {
+     "id": 11,
+     "text": "How long will someone depend on your income?",
+     "spoken": "How long will someone depend on your income?",
+     "hero": "push in beside the lanterns: the old spec's question, big: How long do others / rely on your income? (KIDS, A PARTNER, A MORTGAGE…); small footprints set off from it toward the paths",
+     "typed": "How long do others rely on your income? · KIDS, A PARTNER, A MORTGAGE…",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_fixed",
+   "lines": [
+    {
+     "id": 12,
+     "text": "A fixed number of years? Term fits.",
+     "spoken": "A fixed number of years? Term fits.",
+     "hero": "the small footprints walk down the term path from 30 and stop inside its jade light; a jade bracket A NEED THAT ENDS; TERM with a check mark lands on 'fits'",
+     "typed": "A NEED THAT ENDS · TERM · ✓",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_lifelong",
+   "lines": [
+    {
+     "id": 13,
+     "text": "A lifelong need? Whole life fits.",
+     "spoken": "A lifelong need? Whole life fits.",
+     "hero": "pull back: a second trail of small footprints runs down the gold path all the way to 100; a gold bracket A NEED THAT LASTS; WHOLE LIFE with a check mark lands on 'fits'",
+     "typed": "A NEED THAT LASTS · WHOLE LIFE · ✓",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T14_loop",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Need first, policy second. Otherwise you're just comparing…",
+     "spoken": "Need first, policy second. Otherwise, you're just comparing...",
+     "hero": "up over the garden: NEED FIRST. / POLICY SECOND. across the night sky above it, then the camera settles on the frame-0 picture (same $1M payout, $48.89 vs $920): the loop",
+     "typed": "NEED FIRST. · POLICY SECOND.",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "REMAKE of 051_insurance_types (owner order 15 Dec 2026: no new research). Every figure, date and source comes from pipeline/specs/051_insurance_types.py; its constants, source comments and asserts are copied unchanged into facts.py.",
+  "Policygenius, 'How much does a $1 million life insurance policy cost?' (page updated Oct 15, 2024; read 2026-11-25 for the old spec): https://www.policygenius.com/life-insurance/million-dollar-life-insurance-policy/ . 'Rate illustration valid as of 10/01/2024.' $1,000,000 coverage, monthly premiums, age 30. 20-year term: female $36.90, male $48.89 (average of a composite of policies from 11 carriers, non-smokers, Preferred health classification). Whole life: female $801, male $920 (sample rates, non-smokers, Preferred Plus health classification, whole life policy paid up at age 100 offered through MassMutual). -> lines 1, 2, 3.",
+  "The two tables use different health classes and products, so the comparison is illustrative, not a quote (on screen: SAMPLE RATES, ILLUSTRATIVE, NOT A QUOTE; fixed line SAMPLE RATES · POLICYGENIUS, OCT 2024 · NOT ADVICE).",
+  "Our arithmetic (old spec): ratio $920 / $48.89 = 18.82 ('nearly nineteen times more', 18.8× on screen). 20 years of premiums = monthly x 12 x 20: term $11,733.60 (shown $11,734, said 'about twelve thousand'), whole life $220,800 (said 'two hundred twenty-one thousand'). They ignore the cash value a whole life policy builds and any dividends (said and shown, line 9). -> lines 3, 7, 8, 9.",
+  "Product facts (old spec script): term covers a set number of years, then ends, and pays nothing if you outlive it; whole life lasts for life and builds cash value. A 20-year term bought at 30 ends at 50 (30 + 20). -> lines 4, 5, 6.",
+  "The deciding question (old spec script): how long will someone depend on your income? A fixed number of years: term fits; a lifelong need: whole life fits. Need first, policy second. KIDS, A PARTNER, A MORTGAGE... is the old spec's on-screen line. The dependants' footprints are an illustration with no ages. -> lines 10-14.",
+  "Units on screen: 1 drop of lamp oil = $48.89 a month (whole life 18.82 drops); 1 bamboo segment = $10,000 of premiums paid (term 1.17, whole life 22.08). Both from facts.py.",
+  "Women, same tables: $36.90 term vs $801 whole life (~21.7x), description only.",
+  "Neutral explainer: not insurance or financial advice; no insurer is shown or promoted; Policygenius and MassMutual appear only as plain source text."
+ ]
+}

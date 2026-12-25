@@ -1,0 +1,6 @@
+fig.ttf: Fraunces, static instance wght 600 / opsz 144 / SOFT 100 / WONK 0 (made with fontTools instancer from Fraunces[SOFT,WONK,opsz,wght].ttf), Undercase Type (Phaedra Charles, Flavia Zimbardi), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf
+head.ttf: Fraunces, static instance wght 700 / opsz 144 / SOFT 50 / WONK 0 (same source and licence)
+note.ttf: Asap Condensed SemiBold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-SemiBold.ttf
+noteb.ttf: Asap Condensed Bold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-Bold.ttf
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

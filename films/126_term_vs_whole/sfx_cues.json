@@ -1,0 +1,166 @@
+{
+ "duration": 41.054,
+ "cues": [
+  {
+   "type": "whoosh",
+   "t": 4.021,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 4.171,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 7.355,
+   "gain": 0.3
+  },
+  {
+   "type": "tick",
+   "t": 7.865,
+   "gain": 0.12
+  },
+  {
+   "type": "tick",
+   "t": 8.3,
+   "gain": 0.07
+  },
+  {
+   "type": "tick",
+   "t": 8.467,
+   "gain": 0.07
+  },
+  {
+   "type": "tick",
+   "t": 8.633,
+   "gain": 0.07
+  },
+  {
+   "type": "tick",
+   "t": 8.8,
+   "gain": 0.07
+  },
+  {
+   "type": "impact",
+   "t": 8.86,
+   "gain": 0.16
+  },
+  {
+   "type": "boom",
+   "t": 8.88,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 10.696,
+   "gain": 0.3
+  },
+  {
+   "type": "shimmer",
+   "t": 11.336,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "t": 12.26,
+   "gain": 0.16
+  },
+  {
+   "type": "impact",
+   "t": 12.95,
+   "gain": 0.22
+  },
+  {
+   "type": "whoosh",
+   "t": 13.415,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 14.88,
+   "gain": 0.16
+  },
+  {
+   "type": "whoosh",
+   "t": 15.52,
+   "gain": 0.18
+  },
+  {
+   "type": "shimmer",
+   "t": 15.98,
+   "gain": 0.12
+  },
+  {
+   "type": "shimmer",
+   "t": 16.99,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 17.896,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 18.746,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 19.931,
+   "gain": 0.16
+  },
+  {
+   "type": "whoosh",
+   "t": 20.849,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 21.049,
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "t": 21.559,
+   "gain": 0.16
+  },
+  {
+   "type": "whoosh",
+   "t": 25.818,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 28.842,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 31.079,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 33.43,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 36.587,
+   "gain": 0.18
+  },
+  {
+   "type": "whoosh",
+   "t": 39.32,
+   "gain": 0.25
+  }
+ ],
+ "room_tone": [
+  [
+   0,
+   41.054
+  ]
+ ]
+}

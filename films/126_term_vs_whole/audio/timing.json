@@ -1,0 +1,134 @@
+{
+  "total_duration": 41.054,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Same $1M payout: $49 a month, or $920.",
+      "vo": "Same million-dollar payout: forty-nine dollars a month, or nine hundred twenty.",
+      "start": 0.3,
+      "end": 4.221,
+      "duration": 3.921
+    },
+    {
+      "id": 2,
+      "scene": "T02_source",
+      "caption": "Policygenius sample rates, for a healthy 30-year-old man.",
+      "vo": "Policy Genius sample rates, for a healthy thirty-year-old man.",
+      "start": 4.521,
+      "end": 7.555,
+      "duration": 3.034
+    },
+    {
+      "id": 3,
+      "scene": "T03_ratio",
+      "caption": "Whole life costs nearly 19 times more. Why?",
+      "vo": "Whole life costs nearly nineteen times more. Why?",
+      "start": 7.855,
+      "end": 10.896,
+      "duration": 3.041
+    },
+    {
+      "id": 4,
+      "scene": "T04_term",
+      "caption": "Term covers a set number of years, then ends.",
+      "vo": "Term covers a set number of years, then ends.",
+      "start": 11.196,
+      "end": 13.615,
+      "duration": 2.419
+    },
+    {
+      "id": 5,
+      "scene": "T05_outlive",
+      "caption": "Outlive it, and it pays nothing.",
+      "vo": "Outlive it, and it pays nothing.",
+      "start": 13.915,
+      "end": 15.366,
+      "duration": 1.451
+    },
+    {
+      "id": 6,
+      "scene": "T06_whole",
+      "caption": "Whole life lasts for life and builds cash value.",
+      "vo": "Whole life lasts for life and builds cash value.",
+      "start": 15.666,
+      "end": 18.096,
+      "duration": 2.43
+    },
+    {
+      "id": 7,
+      "scene": "T07_term_total",
+      "caption": "20 years of premiums: about $12,000\u2026",
+      "vo": "Twenty years of premiums: about twelve thousand dollars...",
+      "start": 18.396,
+      "end": 21.049,
+      "duration": 2.653
+    },
+    {
+      "id": 8,
+      "scene": "T08_whole_total",
+      "caption": "\u2026versus $221,000.",
+      "vo": "versus two hundred twenty-one thousand.",
+      "start": 21.349,
+      "end": 23.078,
+      "duration": 1.729
+    },
+    {
+      "id": 9,
+      "scene": "T09_ignore",
+      "caption": "Those totals ignore cash value and any dividends.",
+      "vo": "Those totals ignore cash value and any dividends.",
+      "start": 23.378,
+      "end": 26.018,
+      "duration": 2.64
+    },
+    {
+      "id": 10,
+      "scene": "T10_which",
+      "caption": "So which is better? It depends on one question:",
+      "vo": "So which is better? It depends on one question:",
+      "start": 26.318,
+      "end": 29.042,
+      "duration": 2.724
+    },
+    {
+      "id": 11,
+      "scene": "T11_question",
+      "caption": "How long will someone depend on your income?",
+      "vo": "How long will someone depend on your income?",
+      "start": 29.342,
+      "end": 31.279,
+      "duration": 1.938
+    },
+    {
+      "id": 12,
+      "scene": "T12_fixed",
+      "caption": "A fixed number of years? Term fits.",
+      "vo": "A fixed number of years? Term fits.",
+      "start": 31.579,
+      "end": 33.63,
+      "duration": 2.051
+    },
+    {
+      "id": 13,
+      "scene": "T13_lifelong",
+      "caption": "A lifelong need? Whole life fits.",
+      "vo": "A lifelong need? Whole life fits.",
+      "start": 33.93,
+      "end": 36.166,
+      "duration": 2.236
+    },
+    {
+      "id": 14,
+      "scene": "T14_loop",
+      "caption": "Need first, policy second. Otherwise you're just comparing\u2026",
+      "vo": "Need first, policy second. Otherwise, you're just comparing...",
+      "start": 36.466,
+      "end": 39.854,
+      "duration": 3.388
+    }
+  ]
+}

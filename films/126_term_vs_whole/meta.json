@@ -1,0 +1,62 @@
+{
+ "id": "126_term_vs_whole",
+ "format": "short",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "currency": "usd",
+ "remake_of": "051_insurance_types",
+ "tail": 1.2,
+ "title": "Term vs Whole Life Insurance: The $1M Question",
+ "description": "Term vs whole life insurance: for the same $1 million payout, Policygenius sample rates for a healthy 30-year-old man were $48.89 a month for 20-year term life and $920 a month for whole life, nearly 19 times more (18.8x). Term covers a set number of years and then ends; it pays nothing if you outlive it. Whole life lasts for life and builds cash value. Which fits depends on one question: how long will someone depend on your income?\n\n20 years of premiums (monthly premium x 240 months, our arithmetic): term about $11,734, whole life $220,800. These totals ignore the cash value a whole life policy builds and any dividends. A fixed number of years of need (kids at home, a mortgage) points to term; a lifelong need points to whole life. Need first, policy second. If getting your money in order is on your list this year, that question is a good place to start.\n\nSource: Policygenius, \"How much does a $1 million life insurance policy cost?\" (page updated Oct 15, 2024; rate illustration valid as of Oct 1, 2024): https://www.policygenius.com/life-insurance/million-dollar-life-insurance-policy/ . Term rates: average of 11 carriers, non-smokers, Preferred health class. Whole life rates: sample policy paid up at age 100 through MassMutual, non-smokers, Preferred Plus health class. The two tables use different health classes and products, so the comparison is illustrative, not a quote. For a 30-year-old woman the same tables show $36.90 vs $801. Real premiums depend on your age, health, insurer, state and the date.\n\nIn the video: the lantern garden, its stepping-stone path of ages, the lamp-oil drops (1 drop = $48.89 a month) and the bamboo (1 segment = $10,000 of premiums) are illustrations drawn for this video; no photos are used. The footprints and the cash-value rill are illustrations without figures. No insurer is shown, recommended or affiliated. Voice: Chatterbox (open voice model). Music: synthesised for this video.\n\nThis is a general explainer, not insurance or financial advice; compare quotes and policy documents before you buy.\n\n#lifeinsurance #personalfinance #insurance #moneytips #financialliteracy",
+ "tags": [
+  "term vs whole life insurance",
+  "term life insurance",
+  "whole life insurance",
+  "1 million life insurance cost",
+  "life insurance explained",
+  "cash value life insurance",
+  "life insurance for beginners",
+  "personal finance",
+  "money tips",
+  "financial literacy"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Seguro de vida a plazo vs vida entera: $1M",
+   "summary": "Mismo pago de $1 millón: unos $49 al mes con seguro a plazo de 20 años, o $920 con vida entera (tarifas de ejemplo de Policygenius, octubre de 2024, hombre sano de 30 años), casi 19 veces más. En 20 años: unos $11,734 frente a $220,800 en primas, sin contar el valor en efectivo ni los dividendos. El plazo cubre unos años y termina; la vida entera dura toda la vida y acumula valor en efectivo. La pregunta clave: ¿cuánto tiempo dependerá alguien de tus ingresos? No es asesoría financiera ni de seguros."
+  },
+  "pt": {
+   "title": "Seguro de vida temporário vs vitalício: US$1M",
+   "summary": "Mesma indenização de US$1 milhão: cerca de US$49 por mês no temporário de 20 anos ou US$920 no vitalício (taxas de exemplo da Policygenius, outubro de 2024, homem saudável de 30 anos), quase 19 vezes mais. Em 20 anos: cerca de US$11.734 contra US$220.800 em prêmios, sem contar o valor de resgate e dividendos. O temporário cobre alguns anos e termina; o vitalício dura a vida toda e acumula valor. A pergunta-chave: por quanto tempo alguém vai depender da sua renda? Não é consultoria financeira nem de seguros."
+  },
+  "hi": {
+   "title": "टर्म बनाम होल लाइफ़ इंश्योरेंस: $1M का सवाल",
+   "summary": "एक ही $10 लाख डॉलर के कवर के लिए 30 साल के स्वस्थ पुरुष का 20 साल का टर्म प्लान करीब $49 महीना, होल लाइफ़ $920 महीना (Policygenius के नमूना रेट, अक्टूबर 2024), यानी लगभग 19 गुना। 20 साल में प्रीमियम: करीब $11,734 बनाम $220,800 (कैश वैल्यू और डिविडेंड शामिल नहीं)। टर्म तय सालों तक चलता है और फिर खत्म; होल लाइफ़ पूरी उम्र चलता है और कैश वैल्यू बनाता है। असली सवाल: कोई आपकी आमदनी पर कितने साल निर्भर रहेगा? यह बीमा या वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Asuransi Jiwa Berjangka vs Seumur Hidup: $1 Juta",
+   "summary": "Untuk uang pertanggungan $1 juta yang sama: sekitar $49 per bulan untuk berjangka 20 tahun, atau $920 untuk seumur hidup (contoh tarif Policygenius, Oktober 2024, pria sehat 30 tahun), hampir 19 kali lipat. Dalam 20 tahun: sekitar $11.734 vs $220.800 premi, belum termasuk nilai tunai dan dividen. Berjangka melindungi beberapa tahun lalu berakhir; seumur hidup berlaku seumur hidup dan membangun nilai tunai. Pertanyaan kuncinya: berapa lama orang lain bergantung pada penghasilan Anda? Bukan nasihat keuangan atau asuransi."
+  },
+  "de": {
+   "title": "Risikoleben vs. Kapitalleben: Die $1-Mio.-Frage",
+   "summary": "Gleiche Auszahlung von 1 Mio. Dollar: rund 49 Dollar im Monat für 20 Jahre Risikoschutz oder 920 Dollar für eine lebenslange Police (Beispieltarife von Policygenius, Oktober 2024, gesunder Mann, 30), fast 19-mal so viel. In 20 Jahren: etwa 11.734 gegen 220.800 Dollar Beiträge, ohne Rückkaufswert und Überschüsse. Die Risikoversicherung läuft eine feste Zeit und endet; die lebenslange gilt ein Leben lang und baut einen Rückkaufswert auf. Die Kernfrage: Wie lange ist jemand auf Ihr Einkommen angewiesen? Keine Finanz- oder Versicherungsberatung."
+  },
+  "fr": {
+   "title": "Assurance vie temporaire ou entière : la question à 1 M$",
+   "summary": "Même capital de 1 million de dollars : environ 49 $ par mois en temporaire 20 ans, ou 920 $ en vie entière (tarifs d'exemple Policygenius, octobre 2024, homme en bonne santé de 30 ans), près de 19 fois plus. Sur 20 ans : environ 11 734 $ contre 220 800 $ de primes, hors valeur de rachat et participations. La temporaire couvre un nombre d'années puis s'arrête ; la vie entière dure toute la vie et constitue une valeur de rachat. La question clé : combien de temps quelqu'un dépendra-t-il de vos revenus ? Pas un conseil financier ni en assurance."
+  }
+ },
+ "sources": [
+  "Policygenius, 'How much does a $1 million life insurance policy cost?' (page updated Oct 15, 2024; rate illustration valid as of Oct 1, 2024): https://www.policygenius.com/life-insurance/million-dollar-life-insurance-policy/ . $1,000,000 coverage, monthly premiums, age 30. 20-year term: male $48.89, female $36.90 (average of 11 carriers, non-smokers, Preferred). Whole life: male $920, female $801 (sample policy paid up at age 100 through MassMutual, non-smokers, Preferred Plus).",
+  "Our arithmetic: $920 / $48.89 = 18.8x; 20 years of premiums = monthly x 240: term $11,733.60, whole life $220,800 (cash value and dividends ignored)",
+  "Every figure carried over from the old spec pipeline/specs/051_insurance_types.py (owner order: remakes use the old research); checks re-run in films/126_term_vs_whole/facts.py"
+ ],
+ "thumbnail": {
+  "big": "$49 vs $920",
+  "line": "Same $1M payout",
+  "color": "gold"
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 1.0,
+ "music": "audio/score.wav (synthesised by make_score.py)"
+}

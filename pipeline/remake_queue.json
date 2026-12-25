@@ -725,7 +725,8 @@
    "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo"
+   "status": "scheduled",
+   "new_id": "126_term_vs_whole"
   },
   {
    "old_id": "052_wework",
