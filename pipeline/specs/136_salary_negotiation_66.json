@@ -1,0 +1,133 @@
+{
+ "id": "136_salary_negotiation_66",
+ "film": true,
+ "format": "short",
+ "title": "Should You Negotiate Salary? 66% Who Asked Got More",
+ "description": "Should you negotiate your salary? In a Pew Research Center survey of U.S. workers (February 2023), 60% said they did not ask for more pay than the first offer the last time they were hired; 30% asked. Of those who asked, 28% got the pay they asked for and 38% got more than first offered but less than they asked: 66% came out above the first offer. 35% got only the first offer.\n\nWhy it matters: raises are a percentage of your pay, so your first salary is the base every raise multiplies. An example (our own math, not a Pew figure): if asking adds $3,000 to your starting pay and you get 3% raises for 30 years, that extra adds up to $3,000 × (1.03^30 − 1) ÷ 0.03 = $142,726, about $143,000 before tax. The lesson: ask once, politely, with a market number (what the same role pays, from salary data).\n\nSources:\n- Pew Research Center, \"When negotiating starting salaries, most U.S. women and men don't ask for higher pay\", short read by Kim Parker (published Apr 5, 2023): https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/\n- Pew Research Center, topline of the American Trends Panel Wave 121 Survey of U.S. Workers, fielded Feb 6-12, 2023 (published Apr 4, 2023): https://www.pewresearch.org/wp-content/uploads/2023/04/sr_2023.04.04_salaryneg_topline.pdf (asked of 5,188 workers who are not self-employed; the outcome question of the 1,673 who asked)\n\nNotes: 66% = 28% + 38%; Pew's shares are rounded, so with the 35% they add to 101%. The survey asked about the last time people were hired. The $143,000 example is in nominal dollars with no job changes and no investment return: an illustration, not a promise. In the video, 1 brick = 1% of workers (or of those who asked), and 1 brick = $100 of extra pay.\n\nVoice: Chatterbox (open voice model). Music and sound effects: synthesised for this video. No photos used.\n\nFor education only. Not financial advice.\n\n#salarynegotiation #negotiatesalary #careeradvice #personalfinance #money",
+ "tags": [
+  "should you negotiate salary",
+  "salary negotiation",
+  "how to negotiate salary",
+  "negotiate job offer",
+  "ask for more pay",
+  "pew research salary negotiation",
+  "starting salary",
+  "first salary",
+  "salary negotiation tips",
+  "career advice",
+  "earn more money",
+  "raises compound"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Negociar el sueldo? El 66% de quienes pidieron obtuvo más",
+   "summary": "En una encuesta de Pew Research (febrero de 2023), el 60% de los trabajadores de EE. UU. no pidió más sueldo que la primera oferta la última vez que lo contrataron. De quienes pidieron, el 28% obtuvo lo que pidió y el 38% más de lo ofrecido, aunque menos de lo pedido: el 66% en total. Ejemplo: $3,000 más al empezar, con aumentos del 3% durante 30 años, suman unos $143,000 antes de impuestos. La lección: pide una vez, con cortesía y con un dato de mercado."
+  },
+  "pt": {
+   "title": "Negociar o salário? 66% de quem pediu ganhou mais",
+   "summary": "Numa pesquisa do Pew Research (fevereiro de 2023), 60% dos trabalhadores dos EUA não pediram mais do que a primeira oferta da última vez que foram contratados. Entre os que pediram, 28% receberam o que pediram e 38% mais do que a oferta, mas menos do que pediram: 66% no total. Exemplo: $3,000 a mais no início, com aumentos de 3% por 30 anos, somam cerca de $143,000 antes de impostos. A lição: peça uma vez, com educação e com um número de mercado."
+  },
+  "hi": {
+   "title": "क्या सैलरी पर मोलभाव करें? माँगने वाले 66% को ज़्यादा मिला",
+   "summary": "Pew Research के सर्वे (फ़रवरी 2023) में अमेरिका के 60% कर्मचारियों ने पिछली नौकरी मिलते समय पहले ऑफ़र से ज़्यादा वेतन नहीं माँगा। जिन्होंने माँगा, उनमें 28% को माँगा हुआ वेतन मिला और 38% को ऑफ़र से ज़्यादा पर माँग से कम: कुल 66%। उदाहरण: शुरुआत में $3,000 ज़्यादा और 30 साल तक 3% सालाना बढ़ोतरी, टैक्स से पहले करीब $143,000 बनते हैं। सीख: एक बार, विनम्रता से और बाज़ार के आँकड़े के साथ माँगें।"
+  },
+  "id": {
+   "title": "Perlu nego gaji? 66% yang meminta dapat lebih",
+   "summary": "Dalam survei Pew Research (Februari 2023), 60% pekerja AS tidak meminta gaji lebih tinggi dari tawaran pertama saat terakhir kali diterima kerja. Dari yang meminta, 28% mendapat gaji yang diminta dan 38% mendapat lebih dari tawaran tetapi kurang dari permintaan: total 66%. Contoh: tambahan $3,000 di awal dengan kenaikan 3% selama 30 tahun berjumlah sekitar $143,000 sebelum pajak. Pelajarannya: minta sekali, dengan sopan, dengan angka pasar."
+  },
+  "de": {
+   "title": "Gehalt verhandeln? 66 % der Fragenden bekamen mehr",
+   "summary": "In einer Umfrage von Pew Research (Februar 2023) haben 60 % der US-Beschäftigten bei ihrer letzten Einstellung nicht mehr Gehalt als das erste Angebot verlangt. Von denen, die fragten, bekamen 28 % das Verlangte und 38 % mehr als angeboten, aber weniger als verlangt: zusammen 66 %. Beispiel: 3.000 $ mehr zum Start, mit 3 % Erhöhung pro Jahr über 30 Jahre, ergeben rund 143.000 $ vor Steuern. Die Lehre: einmal fragen, höflich und mit einer Marktzahl."
+  },
+  "fr": {
+   "title": "Négocier son salaire ? 66 % de ceux qui ont osé ont eu plus",
+   "summary": "Dans une enquête du Pew Research (février 2023), 60 % des salariés américains n'ont pas demandé plus que la première offre lors de leur dernière embauche. Parmi ceux qui ont demandé, 28 % ont obtenu le salaire demandé et 38 % plus que l'offre mais moins que la demande : 66 % au total. Exemple : 3 000 $ de plus au départ, avec 3 % d'augmentation par an pendant 30 ans, font environ 143 000 $ avant impôts. La leçon : demander une fois, poliment, avec un chiffre du marché."
+  }
+ },
+ "thumbnail": {
+  "big": "66%",
+  "line": "Should You Negotiate Salary?",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Sixty-six percent of U.S. workers who asked for more pay got more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet six out of ten didn't ask.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Pew Research asked: when you were last hired, did you ask for more pay?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sixty percent said no. Thirty percent said yes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Of those who asked, twenty-eight percent got what they asked for.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Another thirty-eight percent got more, just not all of it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's sixty-six percent who came out ahead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty-five percent got just the first offer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why it matters: say asking adds three thousand dollars to your starting pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With three percent raises for thirty years,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "that's about one hundred forty-three thousand dollars more, before tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your first salary is the base every raise multiplies.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So ask once, politely, with a market number, because...",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

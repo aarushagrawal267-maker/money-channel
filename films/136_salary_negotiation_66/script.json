@@ -1,0 +1,185 @@
+{
+ "title": "Should You Negotiate Salary? 66% Who Asked Got More",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "66% of U.S. workers who asked for more pay got more.",
+     "spoken": "Sixty-six percent of U.S. workers who asked for more pay got more.",
+     "hero": "frame 0, THE NIGHT BRICKYARD: under a halogen work lamp, 66% stencilled huge in safety yellow beside a pier of 66 yellow-painted bricks (1 brick = 1% of those who asked); above it the question SHOULD YOU NEGOTIATE YOUR SALARY?",
+     "typed": "SHOULD YOU NEGOTIATE YOUR SALARY? · 66% · OF THOSE WHO ASKED · GOT MORE THAN THE FIRST OFFER · PEW RESEARCH, FEB 2023",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_yet",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Yet 6 out of 10 didn't ask.",
+     "spoken": "Yet six out of ten didn't ask.",
+     "hero": "under the pier, a grey stencil line lands: YET 60% DIDN'T ASK (placeholder until 'six')",
+     "typed": "YET 60% DIDN'T · WHEN LAST HIRED",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_pew",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Pew Research asked: when you were last hired, did you ask for more pay?",
+     "spoken": "Pew Research asked: when you were last hired, did you ask for more pay?",
+     "hero": "a plywood site board: THE QUESTION, Pew's exact wording in quotes, 5,188 US WORKERS · FEB 6-12, 2023; below it a pallet of 100 bricks (10 x 10 face, 1 BRICK = 1% OF WORKERS), still raw",
+     "typed": "THE QUESTION · “THINKING ABOUT THE LAST TIME YOU WERE HIRED FOR A JOB, DID YOU ASK FOR HIGHER PAY THAN WHAT WAS OFFERED AT FIRST?” · 5,188 US WORKERS · FEB 6-12, 2023",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_no",
+   "lines": [
+    {
+     "id": 4,
+     "text": "60% said no. 30% said yes.",
+     "spoken": "Sixty percent said no. Thirty percent said yes.",
+     "hero": "the pallet's bricks are painted on cue: 60 concrete grey (NO 60%) on 'sixty', 30 safety yellow (YES 30%) on 'thirty', 10 pale (DON'T REMEMBER 10%)",
+     "typed": "NO 60% · YES 30% · DON'T REMEMBER 10% · 1 BRICK = 1% OF WORKERS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_full",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Of those who asked, 28% got what they asked for.",
+     "spoken": "Of those who asked, twenty-eight percent got what they asked for.",
+     "hero": "THE ASKERS: a pier of 28 yellow bricks is laid course by course (1 BRICK = 1% OF THOSE WHO ASKED); 28% lands on 'twenty-eight'",
+     "typed": "OF 1,673 WHO ASKED · 28% · THE FULL ASK · 1 BRICK = 1% OF THOSE WHO ASKED",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_some",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Another 38% got more, just not all of it.",
+     "spoken": "Another thirty-eight percent got more, just not all of it.",
+     "hero": "a second pier of 38 amber bricks rises beside it; 38% lands on 'thirty-eight'",
+     "typed": "38% · MORE, NOT ALL",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_ahead",
+   "lines": [
+    {
+     "id": 7,
+     "text": "That's 66% who came out ahead.",
+     "spoken": "That's sixty-six percent who came out ahead.",
+     "hero": "the 38 amber bricks fly over and are laid on top of the 28: one pier of 66 bricks; 66% lands on 'sixty-six'; 28% + 38% = 66%",
+     "typed": "66% · ABOVE THE FIRST OFFER · 28% + 38% = 66%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_first",
+   "lines": [
+    {
+     "id": 8,
+     "text": "35% got just the first offer.",
+     "spoken": "Thirty-five percent got just the first offer.",
+     "hero": "a third pier of 35 grey bricks: 35% FIRST OFFER ONLY; the 66 pier stays lit",
+     "typed": "35% · FIRST OFFER ONLY · SHARES ROUNDED (PEW)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_why",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Why it matters: say asking adds $3,000 to your starting pay.",
+     "spoken": "Why it matters: say asking adds three thousand dollars to your starting pay.",
+     "hero": "THE PAYOFF at true scale: close on one pier of 30 gold bricks (1 BRICK = $100 OF EXTRA PAY), +$3,000, YEAR 1; EXAMPLE",
+     "typed": "THE PAYOFF · +$3,000 · YEAR 1 · 1 BRICK = $100 OF EXTRA PAY · EXAMPLE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_raises",
+   "lines": [
+    {
+     "id": 10,
+     "text": "With 3% raises for 30 years,",
+     "spoken": "With three percent raises for thirty years,",
+     "hero": "the camera pulls back as 29 more piers rise left to right, each 3% taller than the last, to YEAR 30: $7,070",
+     "typed": "3% RAISES · 30 YEARS · YEAR 30: $7,070",
+     "gap_after": 0.15
+    }
+   ]
+  },
+  {
+   "take": "T11_total",
+   "lines": [
+    {
+     "id": 11,
+     "text": "that's about $143,000 more, before tax.",
+     "spoken": "that's about one hundred forty-three thousand dollars more, before tax.",
+     "hero": "all 1,427 bricks of the 30 piers at true scale; ≈ $143,000 lands on 'one hundred forty-three'; the formula in small type",
+     "typed": "≈ $143,000 · BEFORE TAX · $3,000 + $3,090 + … + $7,070 = $142,726",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_base",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Your first salary is the base every raise multiplies.",
+     "spoken": "Your first salary is the base every raise multiplies.",
+     "hero": "THE LESSON: a concrete footing stencilled FIRST SALARY; brick courses rise on it, each chalked ×1.03; a spirit level settles on the footing",
+     "typed": "THE LESSON · FIRST SALARY · ×1.03 · RAISES MULTIPLY THE BASE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_ask",
+   "lines": [
+    {
+     "id": 13,
+     "text": "So ask once, politely, with a market number, because...",
+     "spoken": "So ask once, politely, with a market number, because...",
+     "hero": "a site checklist board: ASK ONCE, POLITELY, MARKET NUMBER, each ticked in chalk on its word; then the camera pulls back over the yard and glides to the 66% (loops into 'Sixty-six percent')",
+     "typed": "ASK ONCE · POLITELY · MARKET NUMBER · EDUCATION, NOT ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Two primary sources, both from Pew Research Center, both opened with curl (HTTP 200) and read in full: (1) Pew Research Center, short read by Kim Parker, 'When negotiating starting salaries, most U.S. women and men don't ask for higher pay' (published 5 Apr 2023): https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/; (2) Pew Research Center, topline 'Survey of U.S. Workers, American Trends Panel Wave 121, February 6-12, 2023' (file dated 4 Apr 2023): https://www.pewresearch.org/wp-content/uploads/2023/04/sr_2023.04.04_salaryneg_topline.pdf. The lead's legacy.pewresearch.org copy of the topline fails TLS on this machine; the www copy is the one the short read links to. Every number shown or spoken is a constant in facts.py with its source; computed numbers are asserted there.",
+  "Lines 2-4: topline p.1, JOBNEG1, asked of employed adults with one job or a primary job and not self-employed, n=5,188, fielded Feb 6-12, 2023: 'Thinking about the last time you were hired for a job, did you ask for higher pay than what was offered at first?' 30% yes, 60% no, 10% don't remember (sum 100). Short read (5 Apr 2023): 'Most U.S. workers who are not self-employed say they did not ask for higher pay than what was initially offered the last time they were hired for a job'. 'Six in ten didn't ask' = 60% (asserted). The quoted question on screen is Pew's exact wording.",
+  "Lines 5-8: topline p.2, JOBNEG2, asked of those who asked for higher pay (n=1,673): 28% 'Given the pay you asked for', 38% 'Given more than was offered at first, but less than what you asked for', 35% 'Only given the pay that was offered at first'; the same figures in the short read (5 Apr 2023). They sum to 101 because of rounding (the topline: rows may not total 100%); on screen in small type: SHARES ROUNDED (PEW).",
+  "Lines 1 and 7: 66% = 28% + 38% = those who asked and were given more than the first offer (our own sum of Pew's two published shares, asserted; because the inputs are rounded the unrounded share lies between 65% and 67%). 'Got more' / 'came out ahead' = given more than was offered at first. On screen: 28% + 38% = 66%, chalked as a column sum beside the merged pier.",
+  "Lines 9-11: an EXAMPLE, our own arithmetic, not a Pew figure (on screen: EXAMPLE · BEFORE TAX · NOT A PROMISE). Assumptions: asking adds $3,000 to the starting salary; every raise is 3% of pay, so the extra $3,000 grows 3% a year; 30 years; nominal dollars, before tax, no investment return, no job changes. Extra pay = $3,000 x (1.03^30 - 1) / 0.03 = $142,726.24 (asserted, and equal to the year-by-year sum), said as 'about one hundred forty-three thousand dollars'. Year 1: $3,000; year 30: $3,000 x 1.03^29 = $7,069.70, shown as $7,070. Without raises it would be 30 x $3,000 = $90,000 (not shown). On screen 1 brick = $100 of extra pay: 30 piers of 30 to 70.7 bricks, 1,427.3 bricks in all (asserted; the last brick of each pier is drawn at its fraction). The small arithmetic line on screen is the year-by-year sum: $3,000 + $3,090 + … + $7,070 = $142,726 (year 2 = $3,000 x 1.03 = $3,090, asserted).",
+  "Line 12 (the lesson): logic, not a statistic: percentage raises are computed on current pay, so a higher starting salary raises every later raise. Line 13: practical advice in general terms (ask once, politely, with a market number = a pay figure for the same role from salary data); no promise of results.",
+  "Bricks as units: hook and lines 5-8, 1 brick = 1% of those who asked (the hook's 66-brick pier = 28 + 38); line 4, 1 brick = 1% of workers (10 x 10 pallet face: 60 + 30 + 10 = 100); lines 9-11, 1 brick = $100 of extra pay.",
+  "Leads: 60% did not ask (confirmed in the topline itself, not only via NBC); 28% / 38% / 35% (confirmed, topline and short read); $3,000 x ((1.03^30 - 1) / 0.03) = about $142,700 (confirmed: $142,726, shown as about $143,000 with the exact figure in the formula line). 'About 6 in 10 never asked' is worded as 'didn't ask' (the question is about the last time they were hired, not about ever).",
+  "Left out (true but not needed): men 32% vs women 28% asked; women more likely than men to get only the first offer (38% vs 31%); reasons for not asking (39% satisfied with the offer, 38% not comfortable asking, 23% other); age differences. Survey covers workers who were hired, so it says nothing about offers withdrawn."
+ ]
+}

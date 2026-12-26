@@ -1,0 +1,7 @@
+fig.ttf: Big Shoulders Stencil Display, Black (wght 900) static instance made with fontTools.varLib.instancer from the variable font, Patric King / XYZ Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersstencildisplay/BigShouldersStencilDisplay%5Bwght%5D.ttf (the figures, = THE BASE)
+head.ttf: Barlow Condensed Black, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Black.ttf (headings, labels, checklist)
+noteb.ttf: Barlow Condensed Bold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (notes, the fixed lines)
+note.ttf: Barlow Condensed SemiBold, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (kept with the set; not used on screen)
+stencil.ttf: Saira Stencil One, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sairastencilone/SairaStencilOne-Regular.ttf (THE QUESTION, FIRST SALARY)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

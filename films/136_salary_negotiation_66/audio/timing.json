@@ -1,0 +1,125 @@
+{
+  "total_duration": 41.583,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "66% of U.S. workers who asked for more pay got more.",
+      "vo": "Sixty-six percent of U.S. workers who asked for more pay got more.",
+      "start": 0.3,
+      "end": 4.134,
+      "duration": 3.834
+    },
+    {
+      "id": 2,
+      "scene": "T02_yet",
+      "caption": "Yet 6 out of 10 didn't ask.",
+      "vo": "Yet six out of ten didn't ask.",
+      "start": 4.434,
+      "end": 6.261,
+      "duration": 1.827
+    },
+    {
+      "id": 3,
+      "scene": "T03_pew",
+      "caption": "Pew Research asked: when you were last hired, did you ask for more pay?",
+      "vo": "Pew Research asked: when you were last hired, did you ask for more pay?",
+      "start": 6.561,
+      "end": 9.951,
+      "duration": 3.39
+    },
+    {
+      "id": 4,
+      "scene": "T04_no",
+      "caption": "60% said no. 30% said yes.",
+      "vo": "Sixty percent said no. Thirty percent said yes.",
+      "start": 10.252,
+      "end": 13.234,
+      "duration": 2.982
+    },
+    {
+      "id": 5,
+      "scene": "T05_full",
+      "caption": "Of those who asked, 28% got what they asked for.",
+      "vo": "Of those who asked, twenty-eight percent got what they asked for.",
+      "start": 13.534,
+      "end": 16.224,
+      "duration": 2.69
+    },
+    {
+      "id": 6,
+      "scene": "T06_some",
+      "caption": "Another 38% got more, just not all of it.",
+      "vo": "Another thirty-eight percent got more, just not all of it.",
+      "start": 16.524,
+      "end": 18.97,
+      "duration": 2.446
+    },
+    {
+      "id": 7,
+      "scene": "T07_ahead",
+      "caption": "That's 66% who came out ahead.",
+      "vo": "That's sixty-six percent who came out ahead.",
+      "start": 19.27,
+      "end": 21.253,
+      "duration": 1.983
+    },
+    {
+      "id": 8,
+      "scene": "T08_first",
+      "caption": "35% got just the first offer.",
+      "vo": "Thirty-five percent got just the first offer.",
+      "start": 21.553,
+      "end": 23.761,
+      "duration": 2.208
+    },
+    {
+      "id": 9,
+      "scene": "T09_why",
+      "caption": "Why it matters: say asking adds $3,000 to your starting pay.",
+      "vo": "Why it matters: say asking adds three thousand dollars to your starting pay.",
+      "start": 24.061,
+      "end": 28.266,
+      "duration": 4.206
+    },
+    {
+      "id": 10,
+      "scene": "T10_raises",
+      "caption": "With 3% raises for 30 years,",
+      "vo": "With three percent raises for thirty years,",
+      "start": 28.566,
+      "end": 30.591,
+      "duration": 2.024
+    },
+    {
+      "id": 11,
+      "scene": "T11_total",
+      "caption": "that's about $143,000 more, before tax.",
+      "vo": "that's about one hundred forty-three thousand dollars more, before tax.",
+      "start": 30.741,
+      "end": 33.876,
+      "duration": 3.135
+    },
+    {
+      "id": 12,
+      "scene": "T12_base",
+      "caption": "Your first salary is the base every raise multiplies.",
+      "vo": "Your first salary is the base every raise multiplies.",
+      "start": 34.176,
+      "end": 37.125,
+      "duration": 2.949
+    },
+    {
+      "id": 13,
+      "scene": "T13_ask",
+      "caption": "So ask once, politely, with a market number, because...",
+      "vo": "So ask once, politely, with a market number, because...",
+      "start": 37.425,
+      "end": 40.383,
+      "duration": 2.959
+    }
+  ]
+}
