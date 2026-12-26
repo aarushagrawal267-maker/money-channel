@@ -1,0 +1,125 @@
+{
+  "total_duration": 39.901,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "100 million users in 170 days.",
+      "vo": "A hundred million users in a hundred seventy days.",
+      "start": 0.3,
+      "end": 2.698,
+      "duration": 2.398
+    },
+    {
+      "id": 2,
+      "scene": "T02_second",
+      "caption": "Reliance Jio signed up about 7 new users every second.",
+      "vo": "Reliance Jio signed up about seven new users every second.",
+      "start": 2.998,
+      "end": 6.133,
+      "duration": 3.135
+    },
+    {
+      "id": 3,
+      "scene": "T03_launch",
+      "caption": "On September 5, 2016, Jio switched on its 4G network.",
+      "vo": "On September fifth, twenty sixteen, Jio switched on its four G network.",
+      "start": 6.833,
+      "end": 10.456,
+      "duration": 3.624
+    },
+    {
+      "id": 4,
+      "scene": "T04_free",
+      "caption": "Data, calls and apps were all free, under a Welcome Offer.",
+      "vo": "Data, calls and apps were all free, under a Welcome Offer.",
+      "start": 10.756,
+      "end": 14.081,
+      "duration": 3.324
+    },
+    {
+      "id": 5,
+      "scene": "T05_march",
+      "caption": "In December, free was stretched to March.",
+      "vo": "In December, free was stretched to March.",
+      "start": 14.381,
+      "end": 16.522,
+      "duration": 2.141
+    },
+    {
+      "id": 6,
+      "scene": "T06_100m",
+      "caption": "February 21, 2017: Reliance said Jio passed 100 million.",
+      "vo": "February twenty-first, twenty seventeen: Reliance said Jio passed a hundred million.",
+      "start": 16.822,
+      "end": 20.775,
+      "duration": 3.953
+    },
+    {
+      "id": 7,
+      "scene": "T07_prime",
+      "caption": "The same day came the bill: Jio Prime, \u20b999 to join,",
+      "vo": "The same day came the bill: Jio Prime, ninety-nine rupees to join,",
+      "start": 21.075,
+      "end": 24.824,
+      "duration": 3.749
+    },
+    {
+      "id": 8,
+      "scene": "T08_month",
+      "caption": "then \u20b9303 a month from April.",
+      "vo": "then three hundred three rupees a month from April.",
+      "start": 25.124,
+      "end": 27.217,
+      "duration": 2.093
+    },
+    {
+      "id": 9,
+      "scene": "T09_gift",
+      "caption": "Free wasn't a gift.",
+      "vo": "Free wasn't a gift.",
+      "start": 27.517,
+      "end": 28.703,
+      "duration": 1.186
+    },
+    {
+      "id": 10,
+      "scene": "T10_price",
+      "caption": "It was the price Reliance paid to buy a market, almost overnight.",
+      "vo": "It was the price Reliance paid to buy a market, almost overnight.",
+      "start": 29.003,
+      "end": 32.031,
+      "duration": 3.027
+    },
+    {
+      "id": 11,
+      "scene": "T11_who",
+      "caption": "So when something is free, ask who is paying for it,",
+      "vo": "So when something is free, ask who is paying for it,",
+      "start": 32.331,
+      "end": 34.771,
+      "duration": 2.44
+    },
+    {
+      "id": 12,
+      "scene": "T12_back",
+      "caption": "and how they plan to earn it back.",
+      "vo": "and how they plan to earn it back.",
+      "start": 35.071,
+      "end": 36.744,
+      "duration": 1.673
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "Because free is how you get...",
+      "vo": "Because free is how you get...",
+      "start": 37.044,
+      "end": 38.701,
+      "duration": 1.656
+    }
+  ]
+}

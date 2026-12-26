@@ -1,0 +1,189 @@
+{
+ "title": "How Did Jio Get 100 Million Users in 170 Days?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "100 million users in 170 days.",
+     "spoken": "A hundred million users in a hundred seventy days.",
+     "hero": "frame 0, THE TOWER IN THE MONSOON: a white enamel plate bolted to a red-and-white lattice tower in the rain; RELIANCE JIO 2016-17, 100 MILLION USERS over 170 DAYS in navy, HOW? in aviation red, RIL 21 FEB 2017; red beacons blink, signal rings pulse",
+     "typed": "RELIANCE JIO · 2016-17 · 100 MILLION · USERS · 170 DAYS · HOW? · RIL, 21 FEB 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_second",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Reliance Jio signed up about 7 new users every second.",
+     "spoken": "Reliance Jio signed up about seven new users every second.",
+     "hero": "TRUE SCALE IN TIME: a station-clock dial whose red hand ticks real seconds; beside it a tray of user pips that light at 6.8 a second, in real time, a row of 7 per second; ≈7 lands on 'seven'; the arithmetic",
+     "typed": "EVERY SECOND · IN REAL TIME · ≈7 · NEW USERS · 100,000,000 ÷ (170 × 86,400 s) = 6.8 · AVERAGE, 5 SEP 2016 – 21 FEB 2017",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T03_launch",
+   "lines": [
+    {
+     "id": 3,
+     "text": "On September 5, 2016, Jio switched on its 4G network.",
+     "spoken": "On September fifth, twenty sixteen, Jio switched on its four G network.",
+     "hero": "the camera dives down the tower to its foot (the bridge back in time); the launch plate: 5 SEP 2016 lands on 'fifth'; the antennas beside it switch on and send out signal rings on 'switched'",
+     "typed": "LAUNCH · 5 · SEP 2016 · 4G SERVICES START · ALL 22 SERVICE AREAS · RIL, 2 SEP 2016",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_free",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Data, calls and apps were all free, under a Welcome Offer.",
+     "spoken": "Data, calls and apps were all free, under a Welcome Offer.",
+     "hero": "three enamel chips DATA / CALLS / APPS click on with each word; a big red ₹0 lands on 'free'; JIO WELCOME OFFER · FREE TO 31 DEC 2016",
+     "typed": "DATA · CALLS · APPS · ₹0 · JIO WELCOME OFFER · FREE TO 31 DEC 2016 · RIL, 1 SEP 2016",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_march",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In December, free was stretched to March.",
+     "spoken": "In December, free was stretched to March.",
+     "hero": "climb one section: TRUE SCALE, the 170 days as 170 tiles in month rows (SEP 5 .. FEB 21) lighting in a sweep; the Welcome Offer bracket (to 31 Dec 2016), then the Happy New Year Offer bracket FREE TO 31 MAR 2017 on 'March'; below, 100 SIM cards (1 SIM = 1 MILLION) light 16 at day 26 and 50 at day 83",
+     "typed": "THE 170 DAYS · SEP OCT NOV DEC JAN FEB · WELCOME OFFER · HAPPY NEW YEAR OFFER · FREE TO 31 MAR 2017 · 1 SIM = 1 MILLION CUSTOMERS · 16M SEP 2016 · 50M DAY 83",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_100m",
+   "lines": [
+    {
+     "id": 6,
+     "text": "February 21, 2017: Reliance said Jio passed 100 million.",
+     "spoken": "February twenty-first, twenty seventeen: Reliance said Jio passed a hundred million.",
+     "hero": "the sweep reaches the 170th tile (21 FEB 2017) and all 100 SIMs light on 'hundred million'; 100M · 21 FEB 2017 lands whole",
+     "typed": "21 FEB 2017 · 100M · RIL, 21 FEB 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_prime",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The same day came the bill: Jio Prime, ₹99 to join,",
+     "spoken": "The same day came the bill: Jio Prime, ninety-nine rupees to join,",
+     "hero": "climb again (each plate's work lamp flickers on as the camera arrives): SAME DAY, 21 FEB 2017; JIO PRIME typed on 'bill'; a red price tag swings in on its string on 'Prime' with its figure waiting in a placeholder, ₹99 lands on 'ninety', TO JOIN · ONE-TIME FEE",
+     "typed": "SAME DAY · 21 FEB 2017 · JIO PRIME · ₹99 · TO JOIN · ONE-TIME",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_month",
+   "lines": [
+    {
+     "id": 8,
+     "text": "then ₹303 a month from April.",
+     "spoken": "then three hundred three rupees a month from April.",
+     "hero": "a second red tag swings in under it: ₹303 lands on 'three', A MONTH, FROM 1 APR 2017 on 'April'; INTRODUCTORY PRICE, AS ANNOUNCED",
+     "typed": "₹303 · A MONTH · FROM 1 APR 2017 · INTRODUCTORY PRICE, AS ANNOUNCED · RIL, 21 FEB 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_gift",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Free wasn't a gift.",
+     "spoken": "Free wasn't a gift.",
+     "hero": "across the tower: the word FREE in huge navy letters; on 'gift' a red NOT A GIFT stamp slams across it",
+     "typed": "FREE · NOT A GIFT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_price",
+   "lines": [
+    {
+     "id": 10,
+     "text": "It was the price Reliance paid to buy a market, almost overnight.",
+     "spoken": "It was the price Reliance paid to buy a market, almost overnight.",
+     "hero": "a red price tag swings in under FREE as the line starts: PRICE PAID BY RELIANCE; BUYING A MARKET on 'market'; Fortune's words 'BY GIVING AWAY FREE WIRELESS SERVICE', FORTUNE, 28 FEB 2017",
+     "typed": "PRICE PAID BY · RELIANCE · BUYING A MARKET · \"BY GIVING AWAY FREE WIRELESS SERVICE\" · FORTUNE, 28 FEB 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_who",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So when something is free, ask who is paying for it,",
+     "spoken": "So when something is free, ask who is paying for it,",
+     "hero": "down one section: the lesson plate; WHEN IT'S FREE, then WHO IS PAYING? on 'paying'",
+     "typed": "LESSON · WHEN IT'S FREE · WHO IS PAYING?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_back",
+   "lines": [
+    {
+     "id": 12,
+     "text": "and how they plan to earn it back.",
+     "spoken": "and how they plan to earn it back.",
+     "hero": "HOW WILL THEY EARN IT BACK? on 'earn'; EDUCATION, NOT FINANCIAL ADVICE",
+     "typed": "HOW WILL THEY EARN IT BACK? · EDUCATION, NOT FINANCIAL ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Because free is how you get...",
+     "spoken": "Because free is how you get...",
+     "hero": "the camera pulls back to show the tower in the rain, beacons blinking, then settles on the frame-0 plate: the line loops into line 1",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200; RIL PDFs read with pdftotext). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Currency: Indian rupees, nominal, as announced.",
+  "Lines 1 and 6 (and the hook): Reliance Industries (RIL) media release 'Jio family 100 million strong in 170 days', Mumbai, 21 Feb 2017: 'the Jio family of subscribers is a 100 million strong! Jio's offering saw record additions of 7 new members per second, every single day for the last 170 days': https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf. Same day, Mukesh D. Ambani's speech (RIL, 21 Feb 2017): 'Jio launched its services on Sept 5th of last year. Today... just 170 days later... Jio has crossed the 100 MILLION CUSTOMER mark': https://www.ril.com/sites/default/files/2023-01/RIL%20Sh%20Mukesh%20D%20Ambani%20Speech%20-%2021%20Feb%202017.pdf. 5 Sep 2016 to 21 Feb 2017 is 170 days counting both days (169 days apart; asserted). Confirmed by Fortune, 28 Feb 2017: 'Jio, added 100 million subscribers in its first 170 days of availability by giving away free wireless service': https://fortune.com/2017/02/28/jio-india-mobile-subscribers/. 'Users' = RIL's 'subscribers' / 'customers' / 'members'.",
+  "Line 2: RIL release, 21 Feb 2017: '7 new members per second'; the speech: 'For 170 days... Jio has added... on average... nearly 7 customers on its network every single second'. Checked: 100,000,000 / (170 x 86,400 s) = 6.81 a second (asserted), said 'about seven', shown ≈7 with the arithmetic on screen. The pips on screen light at 6.81 a second in real time (one pip = one user); an average over the 170 days, labelled AVERAGE.",
+  "Line 3: RIL media release 'Jio announces commencement of services from 5th September across the country', 2 Sep 2016: commencement of wireless services 'in all 22 service areas from 5 September 2016': https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf; the 21 Feb 2017 speech: 'Jio launched its services on Sept 5th'. The brief's scheduling note: some outlets give 1 Sept (the day of the announcement at RIL's AGM); the film uses 5 Sept, the start of services.",
+  "Line 4: RIL media release 'Launch of Digital Services by Reliance Jio Infocomm Limited', 1 Sep 2016: 'Jio Welcome Offer which will be effective from 5 September, 2016. As part of the Jio Welcome Offer, users will have access to unlimited LTE data and national voice, video and messaging services along with the full bouquet of Jio applications and content, free of cost up to 31 December 2016': https://www.ril.com/sites/default/files/2023-01/Media-Release-Jio-01092016-1.pdf. On screen: DATA, CALLS, APPS, ₹0 (free of cost), JIO WELCOME OFFER, FREE TO 31 DEC 2016.",
+  "Line 5: Mukesh D. Ambani's 'Jio Happy New Year Offer' speech, RIL, 1 Dec 2016: 'Every new Jio user will get... Jio's Data, Voice, Video and the full bouquet of Jio applications and content, absolutely FREE, till 31st March 2017'; existing Welcome Offer users were moved onto it on New Year's Day: https://www.ril.com/sites/default/files/2023-11/RIL-Chairmans-Speech-01122016.pdf. So every one of the 170 days fell inside a free offer (118 days of the Welcome Offer to 31 Dec 2016 + 52 days of the Happy New Year Offer to 21 Feb 2017; asserted). On screen: the 170 days as 170 tiles (SEP 5-30, OCT, NOV, DEC, JAN, FEB 1-21; asserted to add up to 170).",
+  "Lines 5-6 (on screen only, the SIM grid: 1 SIM = 1 million customers, lit in three steps, never in between): 16 million in the first month, Sept 2016 (RIL media release 'Jio creates a world record', 9 Oct 2016: 'crossing 16 Million subscribers in its first month of operations (September, 2016)', headline '16 Million customers in 26 days'): https://www.ril.com/sites/default/files/2023-01/Media_Release_Jio_09102016.pdf; 50 million 'In 83 days' (speech of 1 Dec 2016, above); 100 million on 21 Feb 2017 (above). The day tiles and the SIM steps are drawn to these counts (day 26, day 83, day 170).",
+  "Line 7: RIL release, 21 Feb 2017 (the same day as the 100 million): 'Jio Prime Membership' for existing customers, 'for a nominal, one-time enrolment fee of just Rs. 99/-'; the speech: 'enroll for the JIO PRIME MEMBERSHIP for a full year... for a nominal, one-time fee of only Rs. 99'. 'The bill' = the first charges after the free months (the film's wording).",
+  "Line 8: RIL release, 21 Feb 2017: 'a rock-bottom introductory price of only Rs. 303/- per month' for Prime members; 'Jio announced that its tariff plans will become applicable from 1 April 2017'; the speech: 'Happy New Year Offer is approaching its end on 31st March of this year. Starting 1st April, Jio will start offering its tariff plans.' Fortune, 28 Feb 2017: 'all customers who sign up for free before the start of April will be eligible for the pay service starting at 303 rupees, or about $4.50, per month.' On screen: ₹303, A MONTH, FROM 1 APR 2017, INTRODUCTORY PRICE, AS ANNOUNCED (what RIL announced on 21 Feb 2017; later promotions are not covered by the film).",
+  "Lines 9-10: the film's reading of the facts above, not a quote: every day of the first 170 was free (lines 4-5), and paid plans were announced only once 100 million had joined (lines 6-8). Supported by Fortune, 28 Feb 2017: Jio 'added 100 million subscribers in its first 170 days of availability by giving away free wireless service' (quoted on screen as 'BY GIVING AWAY FREE WIRELESS SERVICE', FORTUNE, 28 FEB 2017) and 'Many competitors and other telecom carriers worldwide question how Jio can ever become profitable.' No allegation is made; no claim about legality or pricing rules.",
+  "Lines 11-12: the lesson (no new fact). Education only, not financial advice (on screen and in the description).",
+  "Line 13: the loop line (no fact): 'Because free is how you get...' flows into line 1, 'A hundred million users in a hundred seventy days'.",
+  "Not used: the 'Rs 10 a day' framing and the Rs 10,000 of apps (release), the Rs 149-4,999 tariff range, the 'fastest ... including the likes of Facebook, WhatsApp and Skype' claim (a company claim), Jio's data-traffic records, Reliance's investment in Jio (not checked to a primary source today), the person behind the company's life story (left for the long film)."
+ ]
+}

@@ -1,0 +1,7 @@
+fig.ttf: Overpass, static instance wght 900 (Overpass Black; made with fontTools instancer from Overpass[wght].ttf), Delve Withrington / Red Hat, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/overpass/Overpass%5Bwght%5D.ttf (figures, the question)
+label.ttf: Overpass, static instance wght 800 (Overpass ExtraBold; same variable font), SIL Open Font License 1.1 (plate headings and labels)
+noteb.ttf: Overpass, static instance wght 700 (Overpass Bold; same variable font), SIL Open Font License 1.1 (notes, the fixed lines)
+note.ttf: Overpass, static instance wght 600 (Overpass SemiBold; same variable font), SIL Open Font License 1.1 (small notes)
+mono.ttf: Overpass Mono, static instance wght 700 (made with fontTools instancer from OverpassMono[wght].ttf), Delve Withrington / Red Hat, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/overpassmono/OverpassMono%5Bwght%5D.ttf (the arithmetic, the plate site codes)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
