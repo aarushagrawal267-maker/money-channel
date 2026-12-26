@@ -2912,5 +2912,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "140_subscriptions_86_vs_219",
+    "video_id": "pWDqFUozyYE",
+    "url": "https://youtu.be/pWDqFUozyYE",
+    "title": "Subscription Trap: You Guess $86, the Average Is $219",
+    "uploaded_at": "2026-12-26T10:51:39Z",
+    "publish_at": "2027-01-06T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
