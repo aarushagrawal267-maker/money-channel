@@ -2978,5 +2978,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "146_crocs_comeback",
+    "video_id": "8uQh2R7BodQ",
+    "url": "https://youtu.be/8uQh2R7BodQ",
+    "title": "How Crocs Came Back: $185.1M Loss to $4.1B Sales",
+    "uploaded_at": "2026-12-26T18:23:13Z",
+    "publish_at": "2027-01-08T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
