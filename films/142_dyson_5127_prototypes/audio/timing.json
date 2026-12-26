@@ -1,0 +1,116 @@
+{
+  "total_duration": 43.978,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "5,127 prototypes. That's what James Dyson's vacuum took.",
+      "vo": "Five thousand, one hundred twenty-seven prototypes. That's what James Dyson's vacuum took.",
+      "start": 0.3,
+      "end": 5.097,
+      "duration": 4.797
+    },
+    {
+      "id": 2,
+      "scene": "T02_bag",
+      "caption": "In 1979, dust kept clogging his vacuum bag.",
+      "vo": "In nineteen seventy-nine, dust kept clogging his vacuum bag.",
+      "start": 5.397,
+      "end": 8.575,
+      "duration": 3.179
+    },
+    {
+      "id": 3,
+      "scene": "T03_sawmill",
+      "caption": "A sawmill's cyclone gave him the idea: spin the dust out, no bag.",
+      "vo": "A sawmill's cyclone gave him the idea: spin the dust out, no bag.",
+      "start": 8.825,
+      "end": 12.466,
+      "duration": 3.641
+    },
+    {
+      "id": 4,
+      "scene": "T04_cardboard",
+      "caption": "His first one was cardboard and tape.",
+      "vo": "His first one was cardboard and tape.",
+      "start": 12.766,
+      "end": 14.415,
+      "duration": 1.649
+    },
+    {
+      "id": 5,
+      "scene": "T05_failed",
+      "caption": "Then came prototype after prototype. 5,126 failed.",
+      "vo": "Then came prototype after prototype. Five thousand, one hundred twenty-six failed.",
+      "start": 14.665,
+      "end": 19.515,
+      "duration": 4.849
+    },
+    {
+      "id": 6,
+      "scene": "T06_no",
+      "caption": "Big vacuum makers said no. Bags were worth over $500 million in Europe.",
+      "vo": "Big vacuum makers said no. Bags were worth over five hundred million dollars in Europe.",
+      "start": 19.915,
+      "end": 24.211,
+      "duration": 4.296
+    },
+    {
+      "id": 7,
+      "scene": "T07_japan",
+      "caption": "In 1986, a small Japanese firm licensed it: the G-Force.",
+      "vo": "In nineteen eighty-six, a small Japanese firm licensed it: the G-Force.",
+      "start": 24.611,
+      "end": 28.354,
+      "duration": 3.743
+    },
+    {
+      "id": 8,
+      "scene": "T08_price",
+      "caption": "Each one sold for nearly $2,000.",
+      "vo": "Each one sold for nearly two thousand dollars.",
+      "start": 28.604,
+      "end": 30.955,
+      "duration": 2.351
+    },
+    {
+      "id": 9,
+      "scene": "T09_dc01",
+      "caption": "That money helped fund his own machine in 1993.",
+      "vo": "That money helped fund his own machine in nineteen ninety-three.",
+      "start": 31.255,
+      "end": 33.687,
+      "duration": 2.432
+    },
+    {
+      "id": 10,
+      "scene": "T10_years",
+      "caption": "14 years, from cardboard to store shelves.",
+      "vo": "Fourteen years, from cardboard to store shelves.",
+      "start": 34.037,
+      "end": 36.328,
+      "duration": 2.291
+    },
+    {
+      "id": 11,
+      "scene": "T11_lesson",
+      "caption": "Lesson: fail small and cheap. Let a license help fund the big bet.",
+      "vo": "Lesson: fail small and cheap. Let a license help fund the big bet.",
+      "start": 36.628,
+      "end": 40.585,
+      "duration": 3.958
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "So when a test fails, remember:",
+      "vo": "So when a test fails, remember:",
+      "start": 40.935,
+      "end": 42.778,
+      "duration": 1.843
+    }
+  ]
+}

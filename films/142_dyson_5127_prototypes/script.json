@@ -1,0 +1,176 @@
+{
+ "title": "How Did Dyson Start? 5,127 Prototypes Before One Worked",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "5,127 prototypes. That's what James Dyson's vacuum took.",
+     "spoken": "Five thousand, one hundred twenty-seven prototypes. That's what James Dyson's vacuum took.",
+     "hero": "frame 0, THE CARDBOARD SHED: a kraft cardboard sheet gaffer-taped to a dark corrugated-iron wall under a caged work lamp; HOW DID DYSON START? in black marker over a giant white 5,127 PROTOTYPES; behind it the prototype log (5,127 marker boxes, every one struck in red but the last, ringed green); FROM 1979 · DYSON",
+     "typed": "HOW DID DYSON START? · 5,127 · PROTOTYPES · FROM 1979",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_bag",
+   "lines": [
+    {
+     "id": 2,
+     "text": "In 1979, dust kept clogging his vacuum bag.",
+     "spoken": "In nineteen seventy-nine, dust kept clogging his vacuum bag.",
+     "hero": "down the wall to sheet B: 1979 in a taped label; a marker drawing of a vacuum bag whose pores fill with grey dust specks; a SUCTION needle falls on 'clogging'",
+     "typed": "1979 · THE BAG · DUST CLOGS THE PORES · SUCTION",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T03_sawmill",
+   "lines": [
+    {
+     "id": 3,
+     "text": "A sawmill's cyclone gave him the idea: spin the dust out, no bag.",
+     "spoken": "A sawmill's cyclone gave him the idea: spin the dust out, no bag.",
+     "hero": "same sheet: LIKE A SAWMILL: a marker cone with dust particles spiralling down it (animated) on 'cyclone'; DUST SPINS OUT; the bag drawing is struck through with a red X on 'No bag'",
+     "typed": "LIKE A SAWMILL · DUST SPINS OUT · NO BAG",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_cardboard",
+   "lines": [
+    {
+     "id": 4,
+     "text": "His first one was cardboard and tape.",
+     "spoken": "His first one was cardboard and tape.",
+     "hero": "sheet C: a real-looking cardboard cone with silver gaffer-tape strips slapped on, one by one, on 'cardboard' and 'tape'; PROTOTYPE #1 · CARDBOARD + GAFFER TAPE · 1979",
+     "typed": "PROTOTYPE #1 · CARDBOARD + GAFFER TAPE · 1979",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T05_failed",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Then came prototype after prototype. 5,126 failed.",
+     "spoken": "Then came prototype after prototype. Five thousand, one hundred twenty-six failed.",
+     "hero": "same sheet, TRUE SCALE: the prototype log, 1 box = 1 prototype, 5,127 marker boxes drawn row by row; on 'failed' a red stroke runs through 5,126 of them and 5,126 FAILED lands (a #???? placeholder until 'five'); the last box ringed: #5,127 WORKED",
+     "typed": "1 BOX = 1 PROTOTYPE · 5,126 FAILED · #5,127 WORKED",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_no",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Big vacuum makers said no. Bags were worth over $500 million in Europe.",
+     "spoken": "Big vacuum makers said no. Bags were worth over five hundred million dollars in Europe.",
+     "hero": "whip across to sheet D: LICENSE IT? with a red NO stamp from THE BIG VACUUM MAKERS on 'no'; TRUE SCALE: 50 drawn bags, 1 bag = $10M, OVER $500M lands on 'five hundred'; EUROPE'S BAG MARKET · EARLY 1980s · PER DYSON",
+     "typed": "LICENSE IT? · NO · THE BIG VACUUM MAKERS · OVER $500M · EUROPE'S BAG MARKET · 1 BAG = $10M · EARLY 1980s",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T07_japan",
+   "lines": [
+    {
+     "id": 7,
+     "text": "In 1986, a small Japanese firm licensed it: the G-Force.",
+     "spoken": "In nineteen eighty-six, a small Japanese firm licensed it: the G-Force.",
+     "hero": "up to sheet E: 1986 · JAPAN in a taped label; a pale-pink upright cyclone vacuum drawn in paint pen (generic, no logo); G-FORCE · MADE UNDER LICENSE BY APEX, JAPAN",
+     "typed": "1986 · JAPAN · G-FORCE · LICENSED TO APEX",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T08_price",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Each one sold for nearly $2,000.",
+     "spoken": "Each one sold for nearly two thousand dollars.",
+     "hero": "a kraft price tag swings in on a string: A QUARTER-MILLION YEN, ¥250,000 EACH, then NEARLY $2,000 lands on 'two thousand' (a $?,??? placeholder until then); AT THE TIME, PER DYSON (FORTUNE, 2017)",
+     "typed": "¥250,000 EACH · NEARLY $2,000 · AT THE TIME",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_dc01",
+   "lines": [
+    {
+     "id": 9,
+     "text": "That money helped fund his own machine in 1993.",
+     "spoken": "That money helped fund his own machine in nineteen ninety-three.",
+     "hero": "same sheet: a marker arrow from the price tag to a yellow taped card HIS OWN: DC01 · 1993 on 'his own'; LICENSE MONEY + A BANK LOAN; FIRST OFF THE LINE: 1 JUL 1993",
+     "typed": "LICENSE MONEY + A BANK LOAN · HIS OWN: DC01 · 1993 · FIRST OFF THE LINE: 1 JUL 1993",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T10_years",
+   "lines": [
+    {
+     "id": 10,
+     "text": "14 years, from cardboard to store shelves.",
+     "spoken": "Fourteen years, from cardboard to store shelves.",
+     "hero": "up to sheet F: a gaffer-tape timeline 1979 → 1993 with the cardboard cone at one end and the DC01 card at the other; 14 YEARS in big white paint pen on 'Fourteen'",
+     "typed": "1979 → 1993 · 14 YEARS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Lesson: fail small and cheap. Let a license help fund the big bet.",
+     "spoken": "Lesson: fail small and cheap. Let a license help fund the big bet.",
+     "hero": "same sheet: THE LESSON; one tiny red-struck box: SMALL, CHEAP TESTS on 'small'; a small tag LICENSE MONEY with an arrow to a big box THE BIG BET on 'license'; EDUCATION, NOT FINANCIAL ADVICE",
+     "typed": "THE LESSON · SMALL, CHEAP TESTS · LICENSE MONEY → THE BIG BET · EDUCATION, NOT FINANCIAL ADVICE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So when a test fails, remember:",
+     "spoken": "So when a test fails, remember:",
+     "hero": "pull back over the whole shed wall (six cardboard sheets, the lamp, cable), then back to the hook sheet: the line loops into line 1",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200, text read from the page; Gizmodo with WebFetch after curl got HTTP 403). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Currency: US dollars as stated by the source (the G-Force price also in yen). The Wikipedia article 'Dyson (company)' was used only to find sources; no number is taken from it.",
+  "Line 1 (hook) and line 5: Dyson, 'Only a Dyson works like a Dyson: The engineering behind Dyson vacuums' (undated, accessed 26 Dec 2026, https://www.dyson.com/discover/innovation/behind-the-invention/only-a-dyson-works-like-a-dyson): 'James Dyson started his journey in a coach house, gaining inspiration for the first ever cyclones from a sawmill. He then created 5,127 prototypes, to reach the first bagless vacuum.' Dyson, 'James Dyson' page (undated, accessed 26 Dec 2026, https://www.dyson.com/james-dyson): 'four years and 5,127 prototypes later, the first cyclonic vacuum cleaner was ready for production' and 'the 5,126 failed vacuum prototypes'. James Dyson in The Globe and Mail, 11 Aug 2014 (https://www.theglobeandmail.com/report-on-business/careers/leadership-lab/yes-its-ok-it-took-me-5127-attempts-to-make-a-bagless-vaccuum/article19992476/): 'It took me 15 years and 5,127 attempts to develop the first bagless cyclonic vacuum.' 5,126 + 1 = 5,127 (asserted). On screen: FROM 1979 as the year label (the prototyping years differ between Dyson's own pages, four vs five, so no count of years is given for the prototypes).",
+  "Line 2: Dyson Careers 'Who we are' timeline (undated, accessed 26 Dec 2026, https://careers.dyson.com/who-we-are), 1979: 'James was fed up with the lousy suction on his new Hoover. He emptied the bag to try to improve it and noticed the layers of dust inside clogging the pores.' Fortune (Dinah Eng, 'How James Dyson Created a $3 Billion Vacuum Empire', 9 Sep 2017, Dyson's own account, https://fortune.com/2017/09/09/james-dyson-vacuum/): 'in 1979, I was doing chores at home ... I decided to make a bagless vacuum cleaner.' The vacuum brand is not named in the film.",
+  "Line 3: James Dyson Foundation 'Our story' (undated, accessed 26 Dec 2026, https://www.jamesdysonfoundation.co.uk/who-we-are/our-story.html): he 'spotted a local sawmill using cyclone technology to separate sawdust particles from the air. Could this work on a vacuum cleaner?'; Dyson Careers 1979: 'Inspired by the technology found in industrial saw mills, he rigged up a mini cyclone'.",
+  "Line 4: Dyson Careers 1979: 'he rigged up a mini cyclone on his hoover at home from cardboard and gaffer tape. It cleaned the carpet much better.' Dyson, 'James Dyson' page: 'James constructed a rudimentary cyclone made from cardboard and strapped it to his upright vacuum cleaner in place of the bag.' The cardboard cone on screen is a drawing, not a photo of the real prototype.",
+  "Line 5: see line 1 (5,127 prototypes, 5,126 failed). TRUE SCALE: one marker box per prototype, 85 rows of 60 plus 27 = 5,127 (asserted); 5,126 struck through, the last ringed. Gizmodo (Jack Loftus, 'Praising Failure: James Dyson Talks Vacuum's 5,127 Prototypes', 10 Apr 2011, https://gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556), the lead, is commentary on Dyson's Wired column, not an interview, and does not contain 5,126; it quotes Dyson: 'each failure brought me closer to solving the problem.'",
+  "Line 6: Dyson, 'James Dyson' page: 'The vacuum cleaner bag market was worth over $500m in Europe alone at the time and James' designs for a cyclonic vacuum were rejected by all major vacuum manufacturers.' Dyson Careers (entry headed 1983): 'The bagless vacuum's licence had been rejected in Europe by manufacturers who feared a loss in profit from replacement bags.' 'At the time' = when he looked for licensees: 'In the early 1980s, I started trying to get licensing agreements' (Fortune 2017), so the label reads EARLY 1980s, PER DYSON. TRUE SCALE: 1 drawn bag = $10 million, 50 bags = $500 million (asserted), labelled OVER $500M. The lead's 'British manufacturers didn't take it' was changed to 'big vacuum makers said no' (Dyson's own words; Fortune also names US firms Conair and Black & Decker; a small UK licence, the Kleeneze Rotork Cyclon of 1983-84, only 550 made, is in Dyson's 'Invention: A Life', ch. 5, https://www.dyson.in/james-dyson/invention-a-life/05, and is not in the film).",
+  "Line 7: Fortune 2017 (Dyson): 'We had a breakthrough in 1986. I got a licensing agreement with a little Japanese company named Apex, so we had some income coming in.' Victoria and Albert Museum, object M.64:1 to 5-1993 (https://collections.vam.ac.uk/item/O146046, gallery label 2021): 'Pink bagless vacuum cleaner / G-force, 1986 / Designed by James Dyson / Manufactured by APEX, Japan'. (Dyson's careers timeline heads its G-Force entry '1983'; the licence year 1986 is Dyson's own in Fortune and matches the V&A.) The pale-pink machine on screen is a generic drawing, not the product's exact design, and no logo is drawn.",
+  "Line 8: Fortune 2017 (Dyson): 'They sold the machine as a niche product called the G-Force for a quarter-million yen each, nearly $2,000 at the time.' On screen: ¥250,000 EACH and NEARLY $2,000, AT THE TIME, PER DYSON (FORTUNE, 2017). The dollar figure is Dyson's conversion as published; no exchange rate is computed in the film.",
+  "Line 9: Design Museum, 'Dyson G-Force' (Adopt an Object, undated, accessed 26 Dec 2026, https://designmuseum.org/adopt/move/dyson-g-force): 'Unable to find support for his invention in the UK, James Dyson licensed his first design for a bagless vacuum cleaner in Japan. ... the G-Force were a success and in 1993 funded his production of the DCO1.' Fortune 2017 (Dyson): the licence gave 'some income' and in 1993 Lloyds Bank lent 'the money I needed for tooling', so the film says the money 'helped fund' it and shows LICENSE MONEY + A BANK LOAN. Dyson, 'James Dyson' page: 'In 1993, his first mass-produced vacuum cleaner – DC01 - was launched'; Dyson Careers: 'The first DC01 vacuum came off the production line on 1 July 1993.' Sources differ on the DC01's start (Jan, May or July 1993 in secondary accounts): the film says 1993 and shows only Dyson's own 1 Jul 1993 date.",
+  "Line 10: computed: 1993 - 1979 = 14 years (asserted), from the first cardboard cyclone (Dyson Careers, 1979) to the DC01 (1993). Dyson himself writes '15 years and 5,127 attempts' (Globe and Mail, 2014) and Gizmodo (2011) '15 years'; the film shows the two years, 1979 -> 1993.",
+  "Line 11 (the lesson) is the film's own reading of the story, not a sourced fact: the prototypes were small tests and the Japanese licence brought in income that helped fund the DC01 (Design Museum; Fortune). Shown with EDUCATION, NOT FINANCIAL ADVICE. No stock tip, no product endorsement.",
+  "Line 12 loops into line 1 ('So when a test fails, remember: 5,127 prototypes. That's what James Dyson's vacuum took.')."
+ ]
+}

@@ -1,0 +1,7 @@
+mark.ttf: Permanent Marker Regular, Font Diner, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/permanentmarker/PermanentMarker-Regular.ttf (black-marker headings and labels, masking-tape labels, the stamp)
+fig.ttf: Knewave Regular, Tyler Finck, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/knewave/Knewave-Regular.ttf (the white paint-brush figures: 5,127, $500M, DC01, 14 YEARS)
+kal.ttf: Kalam Bold, Indian Type Foundry, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Bold.ttf (handwritten notes)
+noteb.ttf: Barlow Condensed Bold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (dates, sources, the fixed lines)
+notes.ttf: Barlow Condensed SemiBold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (spare weight, not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
