@@ -1,0 +1,135 @@
+{
+ "id": "145_tax_bracket_myth",
+ "film": true,
+ "format": "short",
+ "title": "Can a Raise Push You Into a Higher Tax Bracket? The Math",
+ "description": "Can a raise push you into a higher tax bracket, and does that shrink your paycheck? No: a higher tax bracket only taxes the dollars above the line. With the 2026 US federal income tax brackets for a single filer, $55,000 of taxable income pays 10% on the first $12,400, 12% up to $50,400 and 22% only on the last $4,600: $6,812 of federal income tax, an average tax rate of 12.4% in the 22% bracket.\n\nThe lesson: use your marginal tax rate (22% here) for decisions about extra income, like a raise, overtime or a side job, and your average tax rate (12.4% here) for budgeting. Each extra $100 above $50,400 costs $22 of federal income tax, so moving up a bracket can't shrink your take-home pay.\n\nThe math (tax year 2026, returns filed in 2027, single filer; taxable income = income after deductions, e.g. $71,100 of income minus the $16,100 standard deduction):\n10% × $12,400 = $1,240\n12% × $38,000 = $4,560\n22% × $4,600 = $1,012\nTotal $6,812; $6,812 ÷ $55,000 = 12.4% (12.385%, rounded).\n\nNotes: federal income tax only (no Social Security, Medicare or state tax). The figures use the IRS tax rate schedule; returns with taxable income under $100,000 use the IRS Tax Table, which works in $50 rows, so a return can show a few dollars more. Some credits and benefits phase out or stop at income limits (\"cliffs\"); that is a separate issue, not covered here. On the chalkboard chart, income runs up and the rate runs across, both to scale, so each band's area is its tax.\n\nSources:\n- IRS, IR-2025-103, \"IRS releases tax inflation adjustments for tax year 2026, including amendments from the One, Big, Beautiful Bill\" (Oct 9, 2025): https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\n- IRS, Revenue Procedure 2025-32, section 4.01, Table 3, Unmarried Individuals (Oct 9, 2025): https://www.irs.gov/pub/irs-drop/rp-25-32.pdf\n\nImages: everything is drawn for this video; no photos used. No logos are drawn. Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video.\n\nFor education only. Not financial or tax advice.\n\n#taxes #taxbrackets #personalfinance #moneytips",
+ "tags": [
+  "tax brackets explained",
+  "can a raise push you into a higher tax bracket",
+  "tax bracket myth",
+  "marginal tax rate",
+  "average tax rate",
+  "effective tax rate",
+  "2026 tax brackets",
+  "federal income tax",
+  "single filer",
+  "how tax brackets work",
+  "raise and taxes",
+  "standard deduction 2026",
+  "personal finance",
+  "money math"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Un aumento te sube de tramo de impuestos? Las cuentas",
+   "summary": "Con los tramos federales de EE. UU. de 2026 para un contribuyente soltero, $55.000 de ingreso gravable pagan 10% sobre los primeros $12.400, 12% hasta $50.400 y 22% solo sobre los últimos $4.600: $6.812 de impuesto federal sobre la renta, un promedio del 12,4%, aunque el tramo sea del 22%. Cada $100 extra por encima de $50.400 cuestan $22, así que subir de tramo no reduce tu sueldo neto. Lección: usa tu tasa marginal para decidir y tu tasa promedio para tu presupuesto."
+  },
+  "pt": {
+   "title": "Um aumento te joga numa faixa de imposto maior? A conta",
+   "summary": "Com as faixas federais dos EUA de 2026 para quem declara como solteiro, $55.000 de renda tributável pagam 10% sobre os primeiros $12.400, 12% até $50.400 e 22% só sobre os últimos $4.600: $6.812 de imposto de renda federal, uma média de 12,4%, mesmo na faixa de 22%. Cada $100 a mais acima de $50.400 custa $22, então subir de faixa não reduz o seu salário líquido. Lição: use a alíquota marginal para decidir e a média para o orçamento."
+  },
+  "hi": {
+   "title": "क्या वेतन बढ़ने से टैक्स ब्रैकेट बढ़ जाता है? पूरा गणित",
+   "summary": "2026 के अमेरिकी फ़ेडरल टैक्स ब्रैकेट में, सिंगल फ़ाइलर की $55,000 टैक्सेबल आय पर पहले $12,400 पर 10%, $50,400 तक 12% और सिर्फ़ आख़िरी $4,600 पर 22% टैक्स लगता है: कुल $6,812 फ़ेडरल इनकम टैक्स, यानी औसत 12.4%, भले ही ब्रैकेट 22% का हो। $50,400 के ऊपर हर $100 पर $22 टैक्स लगता है, इसलिए ऊँचे ब्रैकेट में जाने से हाथ में आने वाली तनख़्वाह कम नहीं होती। सीख: फ़ैसलों के लिए मार्जिनल रेट और बजट के लिए औसत रेट देखिए।"
+  },
+  "id": {
+   "title": "Naik Gaji Bikin Bracket Pajak Lebih Tinggi? Ini Hitungannya",
+   "summary": "Dengan bracket pajak federal AS 2026 untuk wajib pajak lajang, penghasilan kena pajak $55.000 membayar 10% atas $12.400 pertama, 12% sampai $50.400, dan 22% hanya atas $4.600 terakhir: total $6.812 pajak penghasilan federal, rata-rata 12,4%, meski bracket-nya 22%. Setiap tambahan $100 di atas $50.400 dikenai $22, jadi naik bracket tidak mengurangi gaji bersihmu. Pelajaran: pakai tarif marginal untuk keputusan dan tarif rata-rata untuk anggaran."
+  },
+  "de": {
+   "title": "Rutscht man mit einer Gehaltserhöhung in eine höhere Stufe?",
+   "summary": "Mit den US-Bundessteuerstufen 2026 für Alleinstehende zahlt man auf 55.000 $ zu versteuerndes Einkommen 10 % auf die ersten 12.400 $, 12 % bis 50.400 $ und 22 % nur auf die letzten 4.600 $: insgesamt 6.812 $ Bundeseinkommensteuer, im Schnitt 12,4 %, obwohl die Stufe 22 % beträgt. Jede zusätzlichen 100 $ über 50.400 $ kosten 22 $, eine höhere Stufe senkt also nie das Nettogehalt. Lektion: Grenzsteuersatz für Entscheidungen, Durchschnittssatz fürs Budget."
+  },
+  "fr": {
+   "title": "Une augmentation vous fait-elle changer de tranche d'impôt ?",
+   "summary": "Avec les tranches fédérales américaines de 2026 pour un célibataire, 55 000 $ de revenu imposable paient 10 % sur les 12 400 premiers dollars, 12 % jusqu'à 50 400 $ et 22 % seulement sur les 4 600 derniers : 6 812 $ d'impôt fédéral sur le revenu, soit 12,4 % en moyenne, alors que la tranche est à 22 %. Chaque 100 $ de plus au-dessus de 50 400 $ coûte 22 $ : changer de tranche ne réduit jamais le salaire net. Leçon : taux marginal pour décider, taux moyen pour le budget."
+  }
+ },
+ "thumbnail": {
+  "big": "22% BRACKET · 12.4% TAX",
+  "line": "Can a raise push you into a higher bracket?",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Twenty-two percent bracket. Twelve point four percent tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A higher bracket only taxes the dollars above the line.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's the math: twenty twenty-six federal brackets, single filer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The first twelve thousand four hundred dollars of taxable income: ten percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Up to fifty thousand four hundred: twelve percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Only the part above that line pays twenty-two percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At fifty-five thousand, that's just the last four thousand six hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Total income tax: six thousand, eight hundred twelve dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An average of twelve point four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each extra hundred dollars above the line costs twenty-two dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So moving up a bracket can't shrink your take-home pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Use your marginal rate for decisions, your average rate for budgeting.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Next time a raise pushes you up a bracket, remember:",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

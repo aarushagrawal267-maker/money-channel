@@ -1,0 +1,125 @@
+{
+  "total_duration": 41.945,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "22% bracket. 12.4% tax.",
+      "vo": "Twenty-two percent bracket. Twelve point four percent tax.",
+      "start": 0.3,
+      "end": 3.334,
+      "duration": 3.034
+    },
+    {
+      "id": 2,
+      "scene": "T02_line",
+      "caption": "A higher bracket only taxes the dollars above the line.",
+      "vo": "A higher bracket only taxes the dollars above the line.",
+      "start": 3.634,
+      "end": 6.146,
+      "duration": 2.512
+    },
+    {
+      "id": 3,
+      "scene": "T03_math",
+      "caption": "Here's the math: 2026 federal brackets, single filer.",
+      "vo": "Here's the math: twenty twenty-six federal brackets, single filer.",
+      "start": 6.496,
+      "end": 10.027,
+      "duration": 3.531
+    },
+    {
+      "id": 4,
+      "scene": "T04_ten",
+      "caption": "The first $12,400 of taxable income: 10%.",
+      "vo": "The first twelve thousand four hundred dollars of taxable income: ten percent.",
+      "start": 10.377,
+      "end": 13.768,
+      "duration": 3.391
+    },
+    {
+      "id": 5,
+      "scene": "T05_twelve",
+      "caption": "Up to $50,400: 12%.",
+      "vo": "Up to fifty thousand four hundred: twelve percent.",
+      "start": 14.068,
+      "end": 16.332,
+      "duration": 2.264
+    },
+    {
+      "id": 6,
+      "scene": "T06_line22",
+      "caption": "Only the part above that line pays 22%.",
+      "vo": "Only the part above that line pays twenty-two percent.",
+      "start": 16.632,
+      "end": 18.881,
+      "duration": 2.248
+    },
+    {
+      "id": 7,
+      "scene": "T07_last",
+      "caption": "At $55,000, that's just the last $4,600.",
+      "vo": "At fifty-five thousand, that's just the last four thousand six hundred.",
+      "start": 19.231,
+      "end": 22.745,
+      "duration": 3.514
+    },
+    {
+      "id": 8,
+      "scene": "T08_total",
+      "caption": "Total income tax: $6,812.",
+      "vo": "Total income tax: six thousand, eight hundred twelve dollars.",
+      "start": 23.145,
+      "end": 26.038,
+      "duration": 2.894
+    },
+    {
+      "id": 9,
+      "scene": "T09_avg",
+      "caption": "An average of 12.4%.",
+      "vo": "An average of twelve point four percent.",
+      "start": 26.338,
+      "end": 28.132,
+      "duration": 1.794
+    },
+    {
+      "id": 10,
+      "scene": "T10_raise",
+      "caption": "Each extra $100 above the line costs $22.",
+      "vo": "Each extra hundred dollars above the line costs twenty-two dollars.",
+      "start": 28.582,
+      "end": 31.851,
+      "duration": 3.269
+    },
+    {
+      "id": 11,
+      "scene": "T11_takehome",
+      "caption": "So moving up a bracket can't shrink your take-home pay.",
+      "vo": "So moving up a bracket can't shrink your take-home pay.",
+      "start": 32.151,
+      "end": 34.296,
+      "duration": 2.144
+    },
+    {
+      "id": 12,
+      "scene": "T12_lesson",
+      "caption": "Use your marginal rate for decisions, your average rate for budgeting.",
+      "vo": "Use your marginal rate for decisions, your average rate for budgeting.",
+      "start": 34.696,
+      "end": 37.759,
+      "duration": 3.063
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "Next time a raise pushes you up a bracket, remember:",
+      "vo": "Next time a raise pushes you up a bracket, remember:",
+      "start": 38.209,
+      "end": 40.745,
+      "duration": 2.536
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+ "title": "Can a Raise Push You Into a Higher Tax Bracket? The Math",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "22% bracket. 12.4% tax.",
+     "spoken": "Twenty-two percent bracket. Twelve point four percent tax.",
+     "hero": "frame 0, THE LECTURE THEATRE AFTER CLASS: the top-left slate of a triple sliding chalkboard: CAN A RAISE PUSH YOU INTO A HIGHER TAX BRACKET? in chalk; YOUR BRACKET 22% (pink chalk) beside YOUR TAX ? (yellow); 12.4% is chalked over the ? on 'twelve'",
+     "typed": "2026 · US FEDERAL · SINGLE · $55,000 TAXABLE · CAN A RAISE PUSH YOU INTO A HIGHER TAX BRACKET? · YOUR BRACKET · 22% · YOUR TAX · 12.4%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_line",
+   "lines": [
+    {
+     "id": 2,
+     "text": "A higher bracket only taxes the dollars above the line.",
+     "spoken": "A higher bracket only taxes the dollars above the line.",
+     "hero": "down to the middle slate: an income column in chalk with a dashed LINE across it; on 'above the line' the part above fills with pink hatching (HIGHER RATE), the part below stays white (UNCHANGED)",
+     "typed": "THE RULE · HIGHER RATE · UNCHANGED · THE LINE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_math",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Here's the math: 2026 federal brackets, single filer.",
+     "spoken": "Here's the math: twenty twenty-six federal brackets, single filer.",
+     "hero": "down to the bottom slate: the chart's header and source line are chalked, then the two axes draw on (TAXABLE INCOME across, RATE up)",
+     "typed": "TAX YEAR 2026 · SINGLE FILER · IRS IR-2025-103 · Rev. Proc. 2025-32 · OCT 9, 2025 · TAXABLE INCOME · RATE · TAXABLE = INCOME AFTER DEDUCTIONS (STANDARD: $16,100)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_ten",
+   "lines": [
+    {
+     "id": 4,
+     "text": "The first $12,400 of taxable income: 10%.",
+     "spoken": "The first twelve thousand four hundred dollars of taxable income: ten percent.",
+     "hero": "TRUE SCALE (1 px = $20 across, 1 point = 80 px up): the first step draws on, $12,400 tick lands on 'twelve', the block fills with white hatching, 10% chalked on it on 'ten'",
+     "typed": "$0 · $12,400 · 10%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_twelve",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Up to $50,400: 12%.",
+     "spoken": "Up to fifty thousand four hundred: twelve percent.",
+     "hero": "the second, long step: $50,400 tick on 'fifty', yellow hatching, 12% on 'twelve'",
+     "typed": "$50,400 · 12%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_line22",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Only the part above that line pays 22%.",
+     "spoken": "Only the part above that line pays twenty-two percent.",
+     "hero": "a vertical chalk line at $50,400; the 22% level drawn above it, 22% BRACKET: $50,400 – $105,700 chalked small",
+     "typed": "22% · 22% BRACKET: $50,400 – $105,700",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T07_last",
+   "lines": [
+    {
+     "id": 7,
+     "text": "At $55,000, that's just the last $4,600.",
+     "spoken": "At fifty-five thousand, that's just the last four thousand six hundred.",
+     "hero": "push in: the chart ends at $55,000 (tick on 'fifty-five'); the thin pink 22% column fills; LAST $4,600 with a chalk arrow on 'four thousand'",
+     "typed": "$55,000 · LAST $4,600",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T08_total",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Total income tax: $6,812.",
+     "spoken": "Total income tax: six thousand, eight hundred twelve dollars.",
+     "hero": "pull back: each block gets its tax chalked in ($1,240 / $4,560 / $1,012, = AREA AT TRUE SCALE), then $6,812 lands big above the chart on 'six thousand'",
+     "typed": "$1,240 · $4,560 · $1,012 · FEDERAL INCOME TAX · $6,812",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_avg",
+   "lines": [
+    {
+     "id": 9,
+     "text": "An average of 12.4%.",
+     "spoken": "An average of twelve point four percent.",
+     "hero": "the stepped hatching levels out into one flat block of the same area: the 12.4% line (yellow) lands on 'twelve' under a dashed pink 22% line; $6,812 ÷ $55,000",
+     "typed": "$6,812 ÷ $55,000 · AVERAGE · 12.4% · YOUR BRACKET 22% · SAME AREA",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T10_raise",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Each extra $100 above the line costs $22.",
+     "spoken": "Each extra hundred dollars above the line costs twenty-two dollars.",
+     "hero": "whip right to the bottom-right slate: +$100 RAISE, a 10 x 10 grid of chalk squares (1 square = $1), 22 squares fill pink on 'twenty-two'; $22 FEDERAL INCOME TAX",
+     "typed": "+$100 · 1 SQUARE = $1 · $22 · FEDERAL INCOME TAX",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_takehome",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So moving up a bracket can't shrink your take-home pay.",
+     "spoken": "So moving up a bracket can't shrink your take-home pay.",
+     "hero": "up to the middle-right slate: RAISE with an up arrow, TAKE-HOME with an up arrow and a chalk tick; small: BRACKETS ONLY: CREDIT AND BENEFIT CLIFFS ARE A SEPARATE ISSUE",
+     "typed": "RAISE · TAKE-HOME · STILL UP · BRACKETS ONLY: CREDIT AND BENEFIT CLIFFS ARE A SEPARATE ISSUE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T12_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Use your marginal rate for decisions, your average rate for budgeting.",
+     "spoken": "Use your marginal rate for decisions, your average rate for budgeting.",
+     "hero": "up to the top-right slate: LESSON boxed; MARGINAL 22% -> DECISIONS (A RAISE, OVERTIME, A SIDE JOB); AVERAGE 12.4% -> BUDGETING; EDUCATION, NOT FINANCIAL ADVICE",
+     "typed": "LESSON · MARGINAL · 22% · DECISIONS · A RAISE, OVERTIME, A SIDE JOB · AVERAGE · 12.4% · BUDGETING",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Next time a raise pushes you up a bracket, remember:",
+     "spoken": "Next time a raise pushes you up a bracket, remember:",
+     "hero": "pull back over the whole board wall of the lecture theatre, then glide back to the top-left slate, where 12.4% is wiped back to ? (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Federal income tax only, tax year 2026 (returns filed in 2027), single filer, US dollars.",
+  "Primary source 1: IRS news release IR-2025-103, Oct. 9, 2025, 'IRS releases tax inflation adjustments for tax year 2026, including amendments from the One, Big, Beautiful Bill': https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill . Quotes: 'The tax year 2026 adjustments described below generally apply to tax returns filed in 2027.'; '22% for incomes over $50,400'; '12% for incomes over $12,400'; 'The lowest rate is 10% for incomes of single individuals with incomes of $12,400 or less'; '24% for incomes over $105,700'; standard deduction 'rises to $16,100 for tax year 2026' (single).",
+  "Primary source 2: IRS Revenue Procedure 2025-32 (linked from the release, same date), section 4.01 TABLE 3 (Unmarried Individuals): 'Not over $12,400: 10% of the taxable income'; 'Over $12,400 but not over $50,400: $1,240 plus 12% of the excess over $12,400'; 'Over $50,400 but not over $105,700: $5,800 plus 22% of the excess over $50,400'; standard deduction (single) $16,100: https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+  "Line 1 (hook) and line 9: own calculation from the IRS rate schedule: 10% x $12,400 = $1,240; 12% x $38,000 = $4,560; 22% x $4,600 = $1,012; total $6,812 (= the schedule's $5,800 + 22% x $4,600); $6,812 / $55,000 = 12.385% -> 'twelve point four percent' (asserted in facts.py). $55,000 is the film's example of TAXABLE income (after deductions; e.g. $71,100 of income with the $16,100 standard deduction, description only).",
+  "Line 2: the rule of the rate schedule: each rate applies only to the excess over the bracket's start (Rev. Proc. 2025-32 Table 3 wording 'of the excess over'). The drawing has no numbers.",
+  "Line 3: tax year 2026, single filer, IR-2025-103 + Rev. Proc. 2025-32 (Oct 9, 2025). Small on screen: taxable income = income after deductions; standard deduction (single, 2026) $16,100.",
+  "Lines 4-6: 10% up to $12,400; 12% over $12,400 up to $50,400; 22% over $50,400 up to $105,700 (both sources). TRUE SCALE on the chart: 1 world px = $20 across, 1 percentage point = 80 px up, so each block's area = its tax.",
+  "Line 7: $55,000 - $50,400 = $4,600 taxed at 22% (asserted).",
+  "Line 8: $1,240 + $4,560 + $1,012 = $6,812 federal income tax from the rate schedule (asserted). Note: returns with taxable income under $100,000 use the IRS Tax Table ($50 rows, tax at the row's middle), so a return can show a few dollars more; said in the description.",
+  "Line 9: average rate $6,812 / $55,000 = 12.4% (rounded); on screen the hatched steps level into one flat block of the same area (asserted: same area at 12.385 points), under a dashed 22% line (the bracket).",
+  "Line 10: 22% x $100 = $22 (asserted; $55,100 is still inside the 22% bracket). Grid: 100 squares = $100, 22 shaded.",
+  "Line 11: the film's conclusion from the schedule: a bracket rate (at most 37%) applies only to the extra dollars, so moving into a higher bracket cannot shrink take-home pay. On screen: 'BRACKETS ONLY: CREDIT AND BENEFIT CLIFFS ARE A SEPARATE ISSUE' (some credits and benefits phase out or stop at income limits; not covered here).",
+  "Line 12: the lesson (the film's advice, no sourced figure): marginal rate (22% here) for decisions about extra income; average rate (12.4% here) for budgeting. Education only, not financial advice (on screen and in the description).",
+  "Line 13: the loop line (no fact): 'Next time a raise pushes you up a bracket, remember:' flows into line 1.",
+  "Leads: both confirmed as given (IRS IR-2025-103, 9 Oct 2025, and the lead's own calculation, re-done from Rev. Proc. 2025-32 Table 3). Lead wording kept: '$50,401 to $105,700' is shown as the IRS writes it ('over $50,400 but not over $105,700' -> '$50,400 – $105,700'). Changed: the lead's 'A raise can't shrink your take-home through income tax' is said as 'moving up a bracket can't shrink your take-home pay' (some income-tax credits have cliffs; the claim is about the brackets). Not used: married/head-of-household figures, the 24%-37% brackets (24% checked), the myth's $12,100 (22% of $55,000; checked, not shown)."
+ ]
+}

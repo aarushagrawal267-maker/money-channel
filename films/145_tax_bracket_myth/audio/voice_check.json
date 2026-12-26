@@ -1,0 +1,93 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Twenty-two percent bracket. Twelve point four percent tax.",
+  " 22% bracket, 12.4% tax."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "A higher bracket only taxes the dollars above the line.",
+  " A higher bracket only taxes the dollars above the line."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "Here's the math: twenty twenty-six federal brackets, single filer.",
+  " Here's the math, 2026 federal brackets, single filer."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "The first twelve thousand four hundred dollars of taxable income: ten percent.",
+  " the first $12,400 of taxable income, 10%."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Up to fifty thousand four hundred: twelve percent.",
+  " up to 50,400, 12%."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Only the part above that line pays twenty-two percent.",
+  " Only the part above that line pays 22%."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "At fifty-five thousand, that's just the last four thousand six hundred.",
+  " at 55,000, that's just the last 4,600."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "Total income tax: six thousand, eight hundred twelve dollars.",
+  " Total income tax, $6,812."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "An average of twelve point four percent.",
+  " an average of 12.4%."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "Each extra hundred dollars above the line costs twenty-two dollars.",
+  " Each extra $100 above the line costs $22."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "So moving up a bracket can't shrink your take-home pay.",
+  " So moving up a bracket can't shrink your take-home pay."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "Use your marginal rate for decisions, your average rate for budgeting.",
+  " Use your marginal rate for decisions, your average rate for budgeting."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "Next time a raise pushes you up a bracket, remember:",
+  " Next time a raise pushes you up a bracket, remember..."
+ ]
+]
