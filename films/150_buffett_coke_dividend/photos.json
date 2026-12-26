@@ -1,0 +1,24 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Warren Buffett (cropped; the student beside him cut out)",
+   "kind": "photo",
+   "file": "P01_warren_buffett_student_visit.jpg",
+   "asset": "warren_buffett_student_visit",
+   "credit": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9887729@N03/4395161160",
+   "license_ok": true,
+   "crop": [
+    0.537,
+    0.11,
+    0.83,
+    0.74
+   ]
+  }
+ ],
+ "recreations": []
+}

@@ -1,0 +1,147 @@
+{
+ "title": "Buffett's Coca-Cola Dividend: $1.3B In, $704M a Year",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$704 million a year, from a $1.3 billion buy.",
+     "spoken": "Seven hundred four million a year, from a one point three billion dollar buy.",
+     "hero": "frame 0, THE PROPAGATION HOUSE AT NIGHT: a kraft seed packet printed $704M A YEAR / FROM A $1.3B PURCHASE? above a black plug-tray bed of 1,300 cells under magenta grow light, 704 seedlings already up (true scale)",
+     "typed": "$704M · A YEAR · FROM A $1.3B PURCHASE? · 2022 · BUFFETT'S COCA-COLA DIVIDEND",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "That's Coca-Cola's dividend to Buffett's Berkshire, in 2022.",
+     "spoken": "That's Coca-Cola's dividend to Buffett's Berkshire, in twenty twenty-two.",
+     "hero": "push into the packet: printed COCA-COLA -> BERKSHIRE HATHAWAY types on; a round 2022 seal stamps on 'twenty'; source line BUFFETT'S 2022 LETTER · FEB 25, 2023",
+     "typed": "COCA-COLA → BERKSHIRE HATHAWAY · 2022 · BUFFETT'S 2022 LETTER · FEB 25, 2023",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_purchase",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In August 1994, Berkshire finished buying its Coca-Cola shares.",
+     "spoken": "In August nineteen ninety-four, Berkshire finished buying its Coca-Cola shares.",
+     "hero": "down to the bed: time runs back, the seedlings sink into the peat; a white plant label is pushed in, grease pencil AUG 1994; printed 400 MILLION SHARES, AS COUNTED IN 2022",
+     "typed": "AUG 1994 · 400 MILLION SHARES · AS COUNTED IN 2022",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "It took seven years, and $1.3 billion.",
+     "spoken": "It took seven years, and one point three billion dollars.",
+     "hero": "the 1,300 cells fill with peat row by row (the buying); label BOUGHT OVER 7 YEARS; COST $1.3B lands on 'one'; legend 1 CELL = $1 MILLION · 1,300 CELLS",
+     "typed": "BOUGHT OVER 7 YEARS · COST $1.3B · 1 CELL = $1 MILLION · 1,300 CELLS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "That year's dividend: $75 million.",
+     "spoken": "That year's dividend: seventy-five million dollars.",
+     "hero": "push in on the top rows: 75 seedlings pop up on 'seventy-five' (three full rows); plant label 1994 · $75M; 1 SEEDLING = $1 MILLION A YEAR",
+     "typed": "1994 · $75M · 1 SEEDLING = $1 MILLION A YEAR",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_growth",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Then it grew every year. “As certain as birthdays,” Buffett wrote.",
+     "spoken": "Then it grew every year. As certain as birthdays, Buffett wrote.",
+     "hero": "pull back: seedlings come up row after row down the bed (no figure rolls); left of it a print of Warren Buffett (P01) and a printed card with his words",
+     "typed": "“JUST AS CERTAIN AS BIRTHDAYS.” · WARREN BUFFETT · 2022 LETTER",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "By 2022: $704 million.",
+     "spoken": "By twenty twenty-two: seven hundred four million.",
+     "hero": "the seedlings stop at 704 on 'seven'; plant label 2022 · $704M",
+     "typed": "2022 · $704M",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "One year's dividend: over half the whole cost.",
+     "spoken": "One year's dividend: over half the whole cost.",
+     "hero": "a grease-pencil line across the bed under row 26: HALF = 650; the green runs past it; 704 OF 1,300 = 54%",
+     "typed": "HALF = 650 · 704 OF 1,300 = 54%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "At year-end, the shares were worth $25 billion.",
+     "spoken": "At year-end, the shares were worth twenty-five billion.",
+     "hero": "TRUE SCALE pull-back: the grow lights come on over 19 beds and a part bed, 25,000 cells; $25B lands on 'twenty-five'; YEAR-END 2022",
+     "typed": "$25B · YEAR-END 2022 · 25,000 CELLS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_bond",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Buffett's contrast: the same money in a high-grade 30-year bond.",
+     "spoken": "Buffett's contrast: the same money in a high-grade thirty-year bond.",
+     "hero": "whip right to a galvanised steel tray of 1,300 cells on its own bench, a printed label BOND · HIGH GRADE · 30 YEARS, SAME $1.3B, FLAT; BUFFETT'S EXAMPLE",
+     "typed": "BOND · HIGH GRADE · 30 YEARS · SAME $1.3B, FLAT · BUFFETT'S EXAMPLE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "It would still pay about $80 million a year.",
+     "spoken": "It would still pay about eighty million a year.",
+     "hero": "80 pale seedlings stand in its first rows (they never multiply); ≈$80M A YEAR lands on 'eighty'; stamp UNCHANGED",
+     "typed": "≈$80M A YEAR · UNCHANGED",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Income that grows is compounding you can see.",
+     "spoken": "Income that grows is compounding you can see.",
+     "hero": "pull back over both benches: the green bed beside the steel one; labels $75M → $704M and ≈$80M, FLAT",
+     "typed": "$75M → $704M · ≈$80M · FLAT",
+     "gap_after": 0.4
+    },
+    {
+     "id": 13,
+     "text": "A past example, not a stock tip: one dividend, left to grow.",
+     "spoken": "A past example, not a stock tip: one dividend, left to grow.",
+     "hero": "a stamp PAST EXAMPLE on the packet; the camera returns to the frame-0 shot (loops into line 1)",
+     "typed": "PAST EXAMPLE"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$704 million: the cash dividend Berkshire received from Coca-Cola in 2022 (\"By 2022, the dividend had increased to $704 million.\"). Warren E. Buffett, Berkshire Hathaway 2022 shareholder letter, signed Feb 25, 2023, p. 4: https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+  "$1.3 billion: \"In August 1994 ... Berkshire completed its seven-year purchase of the 400 million shares of Coca-Cola we now own. The total cost was $1.3 billion\". Same letter, p. 4. Corroborated: 1994 Chairman's letter (signed Mar 7, 1995), 12/31/94 table: 100,000,000 shares, cost $1,298,888 thousand: https://www.berkshirehathaway.com/letters/1994.html",
+  "August 1994, seven years, 400 million shares (counted as in 2022; 100 million at year-end 1994): 2022 letter p. 4 and 1994 letter table. On screen: 400 MILLION SHARES, AS COUNTED IN 2022.",
+  "$75 million: \"The cash dividend we received from Coke in 1994 was $75 million.\" 2022 letter p. 4.",
+  "\"Growth occurred every year, just as certain as birthdays.\" 2022 letter p. 4 (quoted on screen: “JUST AS CERTAIN AS BIRTHDAYS.”; spoken: as certain as birthdays, Buffett wrote).",
+  "54%: $704M / $1.3B = 0.5415 (computed, asserted in facts.py): one year's dividend (2022) is more than half the original cost; 650 of 1,300 cells = half.",
+  "$25 billion: \"At yearend, our Coke investment was valued at $25 billion\" (year-end 2022). 2022 letter p. 4-5. 25,000 cells = 19 beds of 1,300 + 300 cells (computed, asserted).",
+  "About $80 million: Buffett's hypothetical, a similarly sized investment that \"flat-lined and simply retained its $1.3 billion value in 2022. (An example would be a high-grade 30-year bond.)\" would deliver \"an unchanged $80 million or so of annual income\". 2022 letter p. 5.",
+  "$75M -> $704M (1994 -> 2022, x9.4, computed): description only as a ratio; on screen as the two sourced figures.",
+  "Lesson (the film's own line, not a sourced figure): income that grows is compounding you can see. A past example, not a stock tip; nothing says to buy Coca-Cola or Berkshire.",
+  "Photo P01: Warren Buffett, cropped from \"Warren Buffett with Fisher College of Business Student\" by Aaron Friedman, CC BY 2.0, https://www.flickr.com/photos/9887729@N03/4395161160 (assets/photos/warren_buffett_student_visit.json).",
+  "True-scale picture (not data): 1 tray cell = $1 million of cost or value; 1 seedling = $1 million of dividend a year. The seedlings that come up during line 6 are not year-by-year data (no years or figures are shown on them)."
+ ]
+}

@@ -1,0 +1,125 @@
+{
+  "total_duration": 44.108,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$704 million a year, from a $1.3 billion buy.",
+      "vo": "Seven hundred four million a year, from a one point three billion dollar buy.",
+      "start": 0.3,
+      "end": 3.733,
+      "duration": 3.433
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's Coca-Cola's dividend to Buffett's Berkshire, in 2022.",
+      "vo": "That's Coca-Cola's dividend to Buffett's Berkshire, in twenty twenty-two.",
+      "start": 4.083,
+      "end": 7.297,
+      "duration": 3.214
+    },
+    {
+      "id": 3,
+      "scene": "T02_purchase",
+      "caption": "In August 1994, Berkshire finished buying its Coca-Cola shares.",
+      "vo": "In August nineteen ninety-four, Berkshire finished buying its Coca-Cola shares.",
+      "start": 7.747,
+      "end": 11.282,
+      "duration": 3.535
+    },
+    {
+      "id": 4,
+      "scene": "T02_purchase",
+      "caption": "It took seven years, and $1.3 billion.",
+      "vo": "It took seven years, and one point three billion dollars.",
+      "start": 11.682,
+      "end": 14.337,
+      "duration": 2.654
+    },
+    {
+      "id": 5,
+      "scene": "T02_purchase",
+      "caption": "That year's dividend: $75 million.",
+      "vo": "That year's dividend: seventy-five million dollars.",
+      "start": 14.737,
+      "end": 17.33,
+      "duration": 2.593
+    },
+    {
+      "id": 6,
+      "scene": "T03_growth",
+      "caption": "Then it grew every year. \u201cAs certain as birthdays,\u201d Buffett wrote.",
+      "vo": "Then it grew every year. As certain as birthdays, Buffett wrote.",
+      "start": 17.78,
+      "end": 21.271,
+      "duration": 3.491
+    },
+    {
+      "id": 7,
+      "scene": "T03_growth",
+      "caption": "By 2022: $704 million.",
+      "vo": "By twenty twenty-two: seven hundred four million.",
+      "start": 21.671,
+      "end": 24.504,
+      "duration": 2.833
+    },
+    {
+      "id": 8,
+      "scene": "T03_growth",
+      "caption": "One year's dividend: over half the whole cost.",
+      "vo": "One year's dividend: over half the whole cost.",
+      "start": 24.904,
+      "end": 26.705,
+      "duration": 1.802
+    },
+    {
+      "id": 9,
+      "scene": "T03_growth",
+      "caption": "At year-end, the shares were worth $25 billion.",
+      "vo": "At year-end, the shares were worth twenty-five billion.",
+      "start": 27.105,
+      "end": 29.854,
+      "duration": 2.749
+    },
+    {
+      "id": 10,
+      "scene": "T04_bond",
+      "caption": "Buffett's contrast: the same money in a high-grade 30-year bond.",
+      "vo": "Buffett's contrast: the same money in a high-grade thirty-year bond.",
+      "start": 30.304,
+      "end": 33.449,
+      "duration": 3.145
+    },
+    {
+      "id": 11,
+      "scene": "T04_bond",
+      "caption": "It would still pay about $80 million a year.",
+      "vo": "It would still pay about eighty million a year.",
+      "start": 33.849,
+      "end": 36.183,
+      "duration": 2.334
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "Income that grows is compounding you can see.",
+      "vo": "Income that grows is compounding you can see.",
+      "start": 36.633,
+      "end": 39.065,
+      "duration": 2.432
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "A past example, not a stock tip: one dividend, left to grow.",
+      "vo": "A past example, not a stock tip: one dividend, left to grow.",
+      "start": 39.465,
+      "end": 42.908,
+      "duration": 3.444
+    }
+  ]
+}
