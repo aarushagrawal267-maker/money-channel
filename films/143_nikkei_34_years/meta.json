@@ -1,0 +1,69 @@
+{
+ "id": "143_nikkei_34_years",
+ "format": "short",
+ "pillar": "markets",
+ "speed": 1.0,
+ "currency": "usd",
+ "tail": 1.2,
+ "title": "Japan's Stock Market Took 34 Years to Recover. Why?",
+ "description": "Why did Japan's stock market take 34 years to recover? On December 29, 1989, at the height of Japan's asset bubble, the Nikkei 225 closed at a record 38,915.87. The bubble burst: the index closed as low as 7,054.98 on March 10, 2009 (about 82% below the record), and it did not close above its 1989 high again until February 22, 2024, at 39,098.68, more than 34 years later. The companies kept earning; the starting price was simply far too high. At the 1989 peak, Nikkei companies traded at about 60 times their yearly earnings; in February 2024, with the index near the same level, at about 16 (Reuters).\n\nThe lesson: the price you pay matters. Spreading your money across countries and over time means you never put everything in at one peak. This is not a stock tip.\n\nNotes: all figures are Nikkei 225 index points (no currency). 34 years = Dec 29, 1989 to Feb 22, 2024 (34 years, 1 month and 24 days). In the video, the length of the scroll is time (every year gets the same length) and the line is drawn from the index's daily closes; 1 square = 1 year's profit (about 60 in 1989, about 16 in 2024). Some outlets give a higher 1989 price-to-earnings ratio, measured other ways; this video uses Reuters' \"about 60\". The broader TOPIX index closed above its own December 1989 record later, on July 4, 2024.\n\nSources:\n- Reuters, \"Nikkei rockets to all-time peak as Nvidia optimism drives chips rally\" (Feb 22, 2024): https://sg.finance.yahoo.com/news/nikkei-soars-past-time-closing-015731144.html\n- The Japan Times (Kazuaki Nagata), \"Nikkei tops late ‘80s peak, but is a bubble forming?\" (Feb 22, 2024): https://www.japantimes.co.jp/business/2024/02/22/markets/japan-stocks-hits-record-high/\n- Nippon.com, \"Nikkei Index Sets First Record High Since 1989\" (Mar 6, 2024): https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html\n- The Irish Times (Reuters), \"Nikkei dips 0.4 % to fresh 26-year closing low\" (Mar 10, 2009): https://www.irishtimes.com/news/nikkei-dips-0-4-to-fresh-26-year-closing-low-1.837366\n- Reuters (Rocky Swift), \"FACTBOX-Japan's Nikkei then and now, as shares near '89 record\" (Feb 21, 2024; via Investing.com): https://www.investing.com/news/stock-market-news/factboxjapans-nikkei-then-and-now-as-shares-near-89-record-3310556\n- The Japan Times (Jiji, Reuters, Bloomberg), \"Japan’s main stock indexes close at record highs\" (Jul 4, 2024): https://www.japantimes.co.jp/business/2024/07/04/markets/japan-topix-record-high/\n- Chart data: Nikkei 225 daily closes, Jan 6, 1986 to Feb 22, 2024 (index data © Nikkei Inc., via Yahoo Finance; accessed Dec 26, 2026): https://finance.yahoo.com/quote/%5EN225/history/\n\nImages: everything is drawn for this video; no photos are used. Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#nikkei #japan #stockmarket #investing #personalfinance",
+ "tags": [
+  "japan stock market 34 years",
+  "nikkei 225",
+  "nikkei 1989 record",
+  "nikkei record high 2024",
+  "japan asset bubble",
+  "japan lost decades",
+  "how long do stocks take to recover",
+  "stock market recovery",
+  "price to earnings ratio",
+  "diversification",
+  "investing lesson",
+  "nikkei 38915",
+  "japan bubble 1989"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La bolsa de Japón tardó 34 años en recuperarse. ¿Por qué?",
+   "summary": "El 29 de diciembre de 1989, en plena burbuja, el Nikkei 225 de Japón cerró en un récord de 38.915,87 puntos. La burbuja estalló: el índice llegó a cerrar en 7.054,98 el 10 de marzo de 2009 (un 82% por debajo) y no volvió a cerrar por encima de su récord hasta el 22 de febrero de 2024, en 39.098,68: más de 34 años después. Las empresas siguieron ganando dinero; el precio de partida era demasiado alto: en 1989 las acciones costaban unas 60 veces el beneficio de un año y en 2024, unas 16. Lección: el precio que pagas importa; repartir el dinero entre países y a lo largo del tiempo evita comprarlo todo en un pico. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "A bolsa do Japão levou 34 anos para se recuperar. Por quê?",
+   "summary": "Em 29 de dezembro de 1989, no auge da bolha, o Nikkei 225 do Japão fechou no recorde de 38.915,87 pontos. A bolha estourou: o índice chegou a fechar em 7.054,98 em 10 de março de 2009 (82% abaixo) e só voltou a fechar acima do recorde em 22 de fevereiro de 2024, a 39.098,68: mais de 34 anos depois. As empresas continuaram lucrando; o preço de partida é que era alto demais: em 1989 as ações custavam cerca de 60 vezes o lucro de um ano e, em 2024, cerca de 16. Lição: o preço que você paga importa; dividir o dinheiro entre países e ao longo do tempo evita comprar tudo num pico. Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "जापान के शेयर बाज़ार को उबरने में 34 साल लगे। क्यों?",
+   "summary": "29 दिसंबर 1989 को, बबल के चरम पर, जापान का Nikkei 225 रिकॉर्ड 38,915.87 अंक पर बंद हुआ। बबल फूटा: 10 मार्च 2009 को इंडेक्स 7,054.98 तक गिर गया (रिकॉर्ड से 82% नीचे), और 22 फ़रवरी 2024 को 39,098.68 पर जाकर ही वह फिर उस रिकॉर्ड के ऊपर बंद हुआ: 34 साल से भी ज़्यादा बाद। कंपनियाँ कमाती रहीं; शुरुआती कीमत ही बहुत ऊँची थी: 1989 में शेयर एक साल के मुनाफ़े के लगभग 60 गुना पर थे, 2024 में लगभग 16 गुना। सीख: आप जो कीमत चुकाते हैं, वह मायने रखती है; पैसा अलग-अलग देशों में और समय के साथ लगाने से सब कुछ एक ही शिखर पर नहीं खरीदा जाता। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Bursa Jepang Butuh 34 Tahun untuk Pulih. Kenapa?",
+   "summary": "Pada 29 Desember 1989, di puncak gelembung, Nikkei 225 Jepang ditutup di rekor 38.915,87 poin. Gelembung pecah: indeks sempat ditutup di 7.054,98 pada 10 Maret 2009 (82% di bawah rekor) dan baru ditutup di atas rekor itu lagi pada 22 Februari 2024, di 39.098,68: lebih dari 34 tahun kemudian. Perusahaannya tetap untung; harga awalnya saja yang terlalu tinggi: pada 1989 saham dihargai sekitar 60 kali laba setahun, pada 2024 sekitar 16 kali. Pelajaran: harga yang Anda bayar itu penting; menyebar uang ke banyak negara dan sepanjang waktu mencegah membeli semuanya di satu puncak. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Japans Börse brauchte 34 Jahre zur Erholung. Warum?",
+   "summary": "Am 29. Dezember 1989, auf dem Höhepunkt der Blase, schloss Japans Nikkei 225 auf dem Rekord von 38.915,87 Punkten. Die Blase platzte: Am 10. März 2009 schloss der Index bei nur 7.054,98 (82 % unter dem Rekord), und erst am 22. Februar 2024 schloss er mit 39.098,68 wieder darüber: mehr als 34 Jahre später. Die Unternehmen verdienten weiter; nur der Einstiegspreis war viel zu hoch: 1989 kosteten die Aktien etwa das 60-Fache eines Jahresgewinns, 2024 etwa das 16-Fache. Die Lehre: Der Preis, den man zahlt, zählt; wer sein Geld über Länder und über die Zeit verteilt, kauft nie alles an einem Gipfel. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "La Bourse japonaise a mis 34 ans à se redresser. Pourquoi ?",
+   "summary": "Le 29 décembre 1989, au sommet de la bulle, le Nikkei 225 japonais clôture à un record de 38 915,87 points. La bulle éclate : l'indice clôture jusqu'à 7 054,98 le 10 mars 2009 (82 % sous le record) et ne repasse au-dessus de ce record que le 22 février 2024, à 39 098,68 : plus de 34 ans plus tard. Les entreprises ont continué de gagner de l'argent ; c'est le prix de départ qui était bien trop élevé : en 1989, les actions valaient environ 60 fois un an de bénéfices, en 2024 environ 16 fois. La leçon : le prix payé compte ; répartir son argent entre pays et dans le temps évite de tout acheter au sommet. Ceci n'est pas un conseil financier."
+  }
+ },
+ "sources": [
+  "Reuters, \"Nikkei rockets to all-time peak as Nvidia optimism drives chips rally\" (Feb 22, 2024): https://sg.finance.yahoo.com/news/nikkei-soars-past-time-closing-015731144.html",
+  "The Japan Times (Kazuaki Nagata), \"Nikkei tops late ‘80s peak, but is a bubble forming?\" (Feb 22, 2024): https://www.japantimes.co.jp/business/2024/02/22/markets/japan-stocks-hits-record-high/",
+  "Nippon.com, \"Nikkei Index Sets First Record High Since 1989\" (Mar 6, 2024): https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html",
+  "The Irish Times (Reuters), \"Nikkei dips 0.4 % to fresh 26-year closing low\" (Mar 10, 2009): https://www.irishtimes.com/news/nikkei-dips-0-4-to-fresh-26-year-closing-low-1.837366",
+  "Reuters (Rocky Swift), \"FACTBOX-Japan's Nikkei then and now, as shares near '89 record\" (Feb 21, 2024; via Investing.com): https://www.investing.com/news/stock-market-news/factboxjapans-nikkei-then-and-now-as-shares-near-89-record-3310556",
+  "The Japan Times (Jiji, Reuters, Bloomberg), \"Japan’s main stock indexes close at record highs\" (Jul 4, 2024): https://www.japantimes.co.jp/business/2024/07/04/markets/japan-topix-record-high/",
+  "Chart data: Nikkei 225 daily closes, Jan 6, 1986 to Feb 22, 2024 (index data © Nikkei Inc., via Yahoo Finance; accessed Dec 26, 2026): https://finance.yahoo.com/quote/%5EN225/history/"
+ ],
+ "thumbnail": {
+  "big": "34 YEARS",
+  "line": "Japan's stock market. Why?",
+  "color": "gold"
+ },
+ "music": "audio/score.wav (synthesised by make_score.py: D in-scale, ~84 bpm; a koto-like pluck, a soft taiko-like drum, a sho-like cluster for the bubble, a falling koto run on 'bursts', one note a beat and a breathy flute for the climb back, struck bowls on the record, 2024 and 34 years, a woodblock pulse for the price, the last bar on A to loop)",
+ "air": "Thu 7 Jan 2027 22:30 IST (Thu 7 Jan 2027, 12:00 pm ET)",
+ "thumb_t": 1.0,
+ "thumb_cut": 0.66
+}

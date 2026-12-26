@@ -1,0 +1,173 @@
+{
+ "title": "Japan's Stock Market Took 34 Years to Recover. Why?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "34 years. That's how long Japan's stock market took to beat its record.",
+     "spoken": "Thirty-four years. That's how long Japan's stock market took to beat its record.",
+     "hero": "frame 0, THE HANGING SCROLL: the top of a long washi hanging scroll in a dark clay alcove at night; JAPAN'S NIKKEI 225; a giant sumi-brush 34 and YEARS; TO BEAT ITS 1989 RECORD; WHY? in vermilion brush; a vermilion seal 1989 → 2024",
+     "typed": "JAPAN'S NIKKEI 225 · 34 · YEARS · TO BEAT ITS 1989 RECORD · WHY?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_peak",
+   "lines": [
+    {
+     "id": 2,
+     "text": "December 29th, 1989. Japan's bubble is at its height.",
+     "spoken": "December twenty-ninth, nineteen eighty-nine. Japan's bubble is at its height.",
+     "hero": "down the scroll to the chart (time runs DOWN the scroll, 1 year = 400 px; points run across, 0 to 40,000): the sumi line climbs from 1986 to the peak through scattered gold leaf; seals 1986-1989; DEC 29, 1989 stamped on 'twenty-ninth'",
+     "typed": "10,000 · 20,000 · 30,000 · DEC 29, 1989 · NIKKEI 225, DAILY CLOSE",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T03_record",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The Nikkei 225 closes at a record, just under 39,000.",
+     "spoken": "The Nikkay two twenty-five closes at a record, just under thirty-nine thousand.",
+     "hero": "the peak: RECORD CLOSE; a strip of gold leaf is laid straight down the scroll from the peak on 'record' (the record line, all the way to 2024); 38,915.87 lands on 'thirty-nine' (a placeholder until then)",
+     "typed": "RECORD CLOSE · 38,915.87",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_burst",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Then the bubble bursts. By 2009, it has lost over 80%.",
+     "spoken": "Then the bubble bursts. By two thousand nine, it has lost over eighty percent.",
+     "hero": "the gold flakes fall off the scroll on 'bursts'; the camera falls down the scroll with the sumi line, one vermilion year seal stamping per year; the line hits its low: MAR 10, 2009 · 7,054.98 and −82% lands on 'eighty'",
+     "typed": "MAR 10, 2009 · 7,054.98 · −82%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_back",
+   "lines": [
+    {
+     "id": 5,
+     "text": "It doesn't close above that record until February 22nd, 2024.",
+     "spoken": "It doesn't close above that record until February twenty-second, twenty twenty-four.",
+     "hero": "on down the scroll: the line climbs back right towards the gold strip and touches it at the bottom; a vermilion brush circle and FEB 22, 2024 · 39,098.68 land on 'twenty-four' (a placeholder until then)",
+     "typed": "FEB 22, 2024 · 39,098.68 · FIRST CLOSE ABOVE IT",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_years",
+   "lines": [
+    {
+     "id": 6,
+     "text": "34 years below the old peak.",
+     "spoken": "Thirty-four years below the old peak.",
+     "hero": "TRUE SCALE: pull back over the whole scroll (1989 to 2024, 34 years of paper); a grey ink wash fills the gap between the line and the gold record strip; 34 YEARS brushed into the gap on 'Thirty-four'",
+     "typed": "34 YEARS · EVERY CLOSE BELOW THE RECORD",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T07_price",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The companies kept earning. The price was just too high.",
+     "spoken": "The companies kept earning. The price was just too high.",
+     "hero": "whip to the scroll on the left, which unrolls: THE PRICE, IN YEARS OF PROFIT (price ÷ a year's profit); STILL EARNING ticks on 'earning'; a vermilion underline on 'high'",
+     "typed": "THE PRICE, IN YEARS OF PROFIT · 1 SQUARE = 1 YEAR'S PROFIT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_sixty",
+   "lines": [
+    {
+     "id": 8,
+     "text": "At the bubble's peak, shares cost about 60 times a year's profit.",
+     "spoken": "At the bubble's peak, shares cost about sixty times a year's profit.",
+     "hero": "TRUE SCALE: a 1989 seal (the peak); 60 ink squares stamp in (6 x 10); ABOUT 60× lands on 'sixty'",
+     "typed": "1989 · ABOUT 60×",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T09_sixteen",
+   "lines": [
+    {
+     "id": 9,
+     "text": "In 2024, near the same level: about 16.",
+     "spoken": "In twenty twenty-four, near the same level, about sixteen.",
+     "hero": "TRUE SCALE: a 2024 seal; 16 ink squares (4 x 4) beside the 60; ABOUT 16× lands on 'sixteen'; P/E OF NIKKEI COMPANIES · REUTERS, FEB 2024",
+     "typed": "2024 · ABOUT 16× · NIKKEI COMPANIES' P/E · REUTERS, FEB 2024",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T10_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Lesson: the price you pay matters.",
+     "spoken": "Lesson: the price you pay matters.",
+     "hero": "whip to the scroll on the right, which unrolls: THE LESSON; WATCH THE PRICE with a brush circle round PRICE on 'price'",
+     "typed": "THE LESSON · WATCH THE PRICE",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T11_spread",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Spread your money across countries and over time.",
+     "spoken": "Spread your money across countries and over time.",
+     "hero": "same scroll: a grid of small ink dots: rows MANY COUNTRIES fill on 'countries', columns MANY YEARS fill on 'time'",
+     "typed": "MANY COUNTRIES · MANY YEARS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Buy it all at one peak, and you might be waiting...",
+     "spoken": "Buy it all at one peak, and you might be waiting",
+     "hero": "same scroll: ALL AT ONE PEAK? one big ink blot drops on 'peak'; on 'waiting' the camera whips back to the top of the long scroll: the frame-0 hook (the line loops into line 1)",
+     "typed": "ALL AT ONE PEAK?",
+     "gap_after": 0.15
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200, text read from the page, unless noted). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. All figures are Nikkei 225 index points (no currency). The official index site (indexes.nikkei.co.jp) answers this machine with a Cloudflare challenge (HTTP 403), so the closes are confirmed in three news reports and in the daily series used for the chart. Wikipedia was not used.",
+  "Line 1 (hook) and line 6: 34 years = the complete years from the 29 Dec 1989 record close to the first close above it on 22 Feb 2024 (34 years, 1 month and 24 days; 12,473 days; asserted in facts.py). Nippon.com (Japan Data, 'Nikkei Index Sets First Record High Since 1989', 6 Mar 2024, https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html): 'It took 34 years and 2 months to surpass its former all-time high of 38,915.87 recorded on December 29, 1989, the last trading day of that year.' 'Japan's stock market' in the spoken hook = its benchmark index, the Nikkei 225, which is named on screen at frame 0 and in line 3 (the broader TOPIX closed above its own December 1989 record later, on 4 Jul 2024, at 2,898.47: The Japan Times, 'Japan's main stock indexes close at record highs', 4 Jul 2024, https://www.japantimes.co.jp/business/2024/07/04/markets/japan-topix-record-high/; mentioned in the description only).",
+  "Lines 2 and 3: Reuters, 'Nikkei rockets to all-time peak as Nvidia optimism drives chips rally' (22 Feb 2024, via Yahoo Finance, https://sg.finance.yahoo.com/news/nikkei-soars-past-time-closing-015731144.html): the 2024 close topped 'the previous all-time closing and intraday highs set on Dec. 29, 1989, at the peak of the nation's bubble economy. The previous intraday high for the index was 38,957.44 and closing high was 38,915.87.' The Japan Times (Kazuaki Nagata, 'Nikkei tops late '80s peak, but is a bubble forming?', 22 Feb 2024, https://www.japantimes.co.jp/business/2024/02/22/markets/japan-stocks-hits-record-high/) (the lead, CONFIRMED): 'an all-time high that was recorded at the height of the economic bubble era in 1989 ... surpassing 1989's 38,915.87.' Spoken 'just under thirty-nine thousand'; on screen 38,915.87 · DEC 29, 1989 (the closing record, not the 38,957.44 intraday high).",
+  "Line 4: Nippon.com (6 Mar 2024): 'Following the collapse of an asset bubble, Japan's economy experienced a long period of stagnation ... caused the Nikkei index to fall to 7,054.98 in March 2009, its low point in the post-bubble period.' The Irish Times (Reuters), 'Nikkei dips 0.4 % to fresh 26-year closing low', 10 Mar 2009 (https://www.irishtimes.com/news/nikkei-dips-0-4-to-fresh-26-year-closing-low-1.837366): 'The benchmark Nikkei shed 31.05 points in light trade to 7,054.98, a new 26-year closing low'; RNZ, 10 Mar 2009 (https://www.rnz.co.nz/news/business/40848/nikkei-stock-index-drops-to-new-low): 'slipped 31.05 points, or 0.44%, to 7,054.98'. Computed: 1 - 7,054.98 / 38,915.87 = 81.87 % (asserted): spoken 'over eighty percent', shown −82% (rounded).",
+  "Line 5: Reuters (22 Feb 2024): 'The Nikkei closed up 2.19% at 39,098.68'. The Japan Times (22 Feb 2024): 'The index closed at 39,098.68, up by 836.52 points from the previous day.' Nippon.com: 'closed at 39,098.68 on February 22'. On screen FEB 22, 2024 · 39,098.68 · FIRST CLOSE ABOVE IT. The daily series below has no close above 38,915.87 between 29 Dec 1989 and 22 Feb 2024 (asserted in facts.py).",
+  "Chart line (lines 2-6): daily closes of the Nikkei 225 from 6 Jan 1986 to 22 Feb 2024 (9,370 trading days; data/nikkei225_daily.csv), index data (c) Nikkei Inc., downloaded 26 Dec 2026 from Yahoo Finance's chart service for ^N225 (https://finance.yahoo.com/quote/%5EN225/history/). The series matches the news reports at every labelled point: highest close up to 1990 = 38,915.87 on 1989-12-29; first close above it = 39,098.68 on 2024-02-22; lowest close in between = 7,054.98 on 2009-03-10. TRUE SCALE: the scroll's length is time, 1 year = 400 world px, so the 34 years under the record are 34 x 400 px of scroll; across, 0 to 40,000 points.",
+  "Line 7 (interpretation, supported by line 8-9's figures): with the index near the same level, the price-to-earnings ratio fell from about 60 (1989) to about 16 (Feb 2024), so the earnings behind each index point grew roughly 3.7 times (38,262.16 / 16) / (38,915.87 / 60) = 3.69 (asserted; not shown). Reuters (22 Feb 2024) also cites 'rising exporters' profits'. 'The price was just too high' is the film's reading of the 60 vs 16 comparison.",
+  "Lines 8 and 9 (line 8 says 'at the bubble's peak' = 1989, shown on a 1989 seal): Reuters (Rocky Swift), 'FACTBOX-Japan's Nikkei then and now, as shares near '89 record', 21 Feb 2024 (Investing.com timestamp; curl HTTP 403, read with WebFetch; https://www.investing.com/news/stock-market-news/factboxjapans-nikkei-then-and-now-as-shares-near-89-record-3310556): 'The price-to-earnings ratio, a popular valuation measure, for Nikkei companies rose to about 60 during the previous peak, whereas now it is about 16.' 'Near the same level': the Nikkei closed at 38,262.16 on 21 Feb 2024 (98 % of the 1989 record; asserted). Other outlets (seen in search results only, not used) give a higher 1989 figure by other measures; the film uses Reuters' 'about 60'. 'A year's profit' explains the ratio: price = about 60 (16) times one year's earnings. TRUE SCALE: 60 and 16 ink squares, 1 square = 1 year's profit.",
+  "Lines 10 to 12 (the lesson) are the film's own reading of the story, not sourced facts: the price paid matters, and spreading money across countries and over time avoids putting everything in at one peak. Shown with EDUCATION ONLY · NOT FINANCIAL ADVICE. No stock tip, no product named.",
+  "Line 12 loops into line 1 ('Buy it all at one peak, and you might be waiting... 34 years. That's how long Japan's stock market took to beat its record.')."
+ ]
+}

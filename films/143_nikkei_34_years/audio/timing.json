@@ -1,0 +1,116 @@
+{
+  "total_duration": 39.787,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "34 years. That's how long Japan's stock market took to beat its record.",
+      "vo": "Thirty-four years. That's how long Japan's stock market took to beat its record.",
+      "start": 0.3,
+      "end": 4.217,
+      "duration": 3.917
+    },
+    {
+      "id": 2,
+      "scene": "T02_peak",
+      "caption": "December 29th, 1989. Japan's bubble is at its height.",
+      "vo": "December twenty-ninth, nineteen eighty-nine. Japan's bubble is at its height.",
+      "start": 4.517,
+      "end": 8.379,
+      "duration": 3.862
+    },
+    {
+      "id": 3,
+      "scene": "T03_record",
+      "caption": "The Nikkei 225 closes at a record, just under 39,000.",
+      "vo": "The Nikkay two twenty-five closes at a record, just under thirty-nine thousand.",
+      "start": 8.629,
+      "end": 12.205,
+      "duration": 3.576
+    },
+    {
+      "id": 4,
+      "scene": "T04_burst",
+      "caption": "Then the bubble bursts. By 2009, it has lost over 80%.",
+      "vo": "Then the bubble bursts. By two thousand nine, it has lost over eighty percent.",
+      "start": 12.555,
+      "end": 15.908,
+      "duration": 3.353
+    },
+    {
+      "id": 5,
+      "scene": "T05_back",
+      "caption": "It doesn't close above that record until February 22nd, 2024.",
+      "vo": "It doesn't close above that record until February twenty-second, twenty twenty-four.",
+      "start": 16.208,
+      "end": 19.994,
+      "duration": 3.786
+    },
+    {
+      "id": 6,
+      "scene": "T06_years",
+      "caption": "34 years below the old peak.",
+      "vo": "Thirty-four years below the old peak.",
+      "start": 20.344,
+      "end": 21.998,
+      "duration": 1.655
+    },
+    {
+      "id": 7,
+      "scene": "T07_price",
+      "caption": "The companies kept earning. The price was just too high.",
+      "vo": "The companies kept earning. The price was just too high.",
+      "start": 22.398,
+      "end": 24.851,
+      "duration": 2.453
+    },
+    {
+      "id": 8,
+      "scene": "T08_sixty",
+      "caption": "At the bubble's peak, shares cost about 60 times a year's profit.",
+      "vo": "At the bubble's peak, shares cost about sixty times a year's profit.",
+      "start": 25.151,
+      "end": 28.7,
+      "duration": 3.549
+    },
+    {
+      "id": 9,
+      "scene": "T09_sixteen",
+      "caption": "In 2024, near the same level: about 16.",
+      "vo": "In twenty twenty-four, near the same level, about sixteen.",
+      "start": 28.95,
+      "end": 31.638,
+      "duration": 2.688
+    },
+    {
+      "id": 10,
+      "scene": "T10_lesson",
+      "caption": "Lesson: the price you pay matters.",
+      "vo": "Lesson: the price you pay matters.",
+      "start": 32.038,
+      "end": 33.794,
+      "duration": 1.755
+    },
+    {
+      "id": 11,
+      "scene": "T11_spread",
+      "caption": "Spread your money across countries and over time.",
+      "vo": "Spread your money across countries and over time.",
+      "start": 34.044,
+      "end": 36.232,
+      "duration": 2.188
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "Buy it all at one peak, and you might be waiting...",
+      "vo": "Buy it all at one peak, and you might be waiting",
+      "start": 36.532,
+      "end": 38.587,
+      "duration": 2.056
+    }
+  ]
+}
