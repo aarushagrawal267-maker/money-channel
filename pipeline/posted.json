@@ -2824,5 +2824,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "132_new_coke_79_days",
+    "video_id": "4BbR_05d-To",
+    "url": "https://youtu.be/4BbR_05d-To",
+    "title": "Why Did New Coke Fail? Coca-Cola Gave Up After 79 Days",
+    "uploaded_at": "2026-12-26T02:40:44Z",
+    "publish_at": "2027-01-04T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
