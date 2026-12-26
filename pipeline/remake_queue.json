@@ -121,11 +121,12 @@
    "copies": 0,
    "first_published": null,
    "aired": false,
-   "pillar": null,
+   "pillar": "financing_traps",
    "news": false,
    "remake": true,
-   "status": "todo",
-   "note": "written and rendered in the old style, never uploaded"
+   "status": "scheduled",
+   "note": "written and rendered in the old style, never uploaded",
+   "new_id": "L029_debt_payoff"
   },
   {
    "old_id": "L016_mcdonalds",

@@ -239,3 +239,4 @@
 - L029 debt payoff stage 1 committed (12d9fc4: the pump room, ch1 why debt costs so much). Stage 2 (ch2-3) started 25 Dec.
 - L029 debt payoff stage 2 committed (e841c51: ch2 one household four debts, ch3 the race). Stage 3 (ch4-5) started 25 Dec.
 - L029 debt payoff stage 3 committed (9072bd5: ch4 what research says, ch5 lower the rate?). Stage 4 (ch6, finale, sound, render, thumbnail, spec) started 25 Dec.
+- L029 debt payoff finished and uploaded 26 Dec (mytcnh3Hhes, private, public Mon 11 Jan 23:30 IST, 8:09, thumbnail set). All remakes with old research are now done. News Short 131 (Sun 27 Dec 22:30 IST) started; a Trend Researcher is picking new Short topics for Mon 4 Jan onward. Next longs: the 5 planned topics with no old spec (fresh research allowed by AUTOPILOT), first for Wed 13 Jan.

@@ -2802,5 +2802,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L029_debt_payoff",
+    "video_id": "mytcnh3Hhes",
+    "url": "https://youtu.be/mytcnh3Hhes",
+    "title": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+    "uploaded_at": "2026-12-26T01:26:44Z",
+    "publish_at": "2027-01-11T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
