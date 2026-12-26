@@ -1,0 +1,189 @@
+{
+ "title": "How Ferrari Makes Money: €117,000 Profit per Car",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "€117,000 of profit per car.",
+     "spoken": "One hundred seventeen thousand euros of profit per car.",
+     "hero": "frame 0, THE ROSSO ATELIER AT NIGHT: a red supercar silhouette (no badge) on a black plinth under a light bar; above it €117,000 in gold Bodoni and the question HOW DOES FERRARI MAKE ... PER CAR?",
+     "typed": "HOW DOES FERRARI MAKE · €117,000 · PER CAR? · NET PROFIT ÷ CARS SHIPPED · FY2025",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_how",
+   "lines": [
+    {
+     "id": 2,
+     "text": "That's Ferrari in 2025, a year it sold fewer cars. How?",
+     "spoken": "That's Ferrari in twenty twenty-five, a year it sold fewer cars. How?",
+     "hero": "the light bar sweeps across the lacquer; a small aluminium tag on the plinth: FEWER CARS SOLD IN 2025",
+     "typed": "FY2025 · FEWER CARS SOLD",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_ship",
+   "lines": [
+    {
+     "id": 3,
+     "text": "It shipped 13,640 cars,",
+     "spoken": "It shipped thirteen thousand six hundred forty cars,",
+     "hero": "THE YEAR'S CARS at true scale: a brushed-aluminium production board of tiny red car icons (1 ICON = 1 CAR SHIPPED); the camera starts close on a few cars and pulls back to all of them; 13,640 lands on 'thirteen thousand'",
+     "typed": "1 ICON = 1 CAR SHIPPED · 13,640 CARS SHIPPED · 2025",
+     "gap_after": 0.15
+    }
+   ]
+  },
+  {
+   "take": "T04_fewer",
+   "lines": [
+    {
+     "id": 4,
+     "text": "112 fewer than the year before.",
+     "spoken": "one hundred twelve fewer than the year before.",
+     "hero": "the last 112 icons of the board go hollow (13,752 in 2024); a red ring circles the tiny gap: −112, 13,752 IN 2024",
+     "typed": "−112 · 13,752 IN 2024 · −0.8%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_rev",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Yet revenue rose 7%, to €7.1 billion.",
+     "spoken": "Yet revenue rose seven percent, to seven point one billion.",
+     "hero": "THE DASHBOARD: two rev-counter dials on carbon; the REVENUE needle swings to +7% on 'seven'; €7.1 BILLION lands on 'seven point one'",
+     "typed": "REVENUE · +7% · €7.1 BILLION · €7,146M VS €6,677M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_profit",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Net profit rose about 5%, to €1.6 billion.",
+     "spoken": "Net profit rose about five percent, to one point six billion.",
+     "hero": "the NET PROFIT dial's needle swings to +5% on 'five'; €1.6 BILLION lands on 'one point six'",
+     "typed": "NET PROFIT · +5% · €1.6 BILLION · €1,600M VS €1,526M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_divide",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Divided by cars shipped: about €117,000 each.",
+     "spoken": "Divided by cars shipped: about one hundred seventeen thousand each.",
+     "hero": "an engraved plaque: €1.6 BILLION ÷ 13,640 CARS; below it a board of 117 red paint chips (1 CHIP = €1,000 OF NET PROFIT) fills at true scale; ≈ €117,000 EACH lands on 'one hundred seventeen'",
+     "typed": "€1.6 BILLION ÷ 13,640 CARS · ≈ €117,000 EACH · 1 CHIP = €1,000 OF NET PROFIT · €1,600,000,000 ÷ 13,640 = €117,302",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_other",
+   "lines": [
+    {
+     "id": 8,
+     "text": "That also counts sponsorship, Formula 1 and brand income.",
+     "spoken": "That also counts sponsorship, Formula One and brand income.",
+     "hero": "NOT ALL FROM CARS: a lacquered revenue bar of FY2025 (€7,146M): CARS & SPARE PARTS €6,005M, SPONSORSHIP, F1 & BRAND €820M (+22%) lights in yellow on 'sponsorship', OTHER €321M",
+     "typed": "NOT ALL FROM CARS · CARS & SPARE PARTS €6,005M · SPONSORSHIP, F1 & BRAND €820M +22% · OTHER €321M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_trick",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The trick: Ferrari builds fewer cars than buyers want, on purpose.",
+     "spoken": "The trick: Ferrari builds fewer cars than buyers want, on purpose.",
+     "hero": "a velvet rope on brass posts in front of a covered car; SUPPLY BELOW DEMAND, ON PURPOSE; the CEO's words on an aluminium card: 'CAREFULLY-MANAGED VOLUME STRATEGY'",
+     "typed": "SUPPLY BELOW DEMAND · ON PURPOSE · “CAREFULLY-MANAGED VOLUME STRATEGY” · CEO BENEDETTO VIGNA, 10 FEB 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_orders",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Its order book runs toward the end of 2027.",
+     "spoken": "Its order book runs toward the end of twenty twenty-seven.",
+     "hero": "THE ORDER BOOK: a wall planner of months, FEB 2026 to DEC 2027; tiles fill red (BOOKED) month by month to the end of 2027; ORDER BOOK: BOOKED INTO LATE 2027",
+     "typed": "ORDER BOOK · 2026 · 2027 · BOOKED INTO LATE 2027 · FERRARI, 10 FEB 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_mix",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So buyers wait, and pay for pricier models and personalization.",
+     "spoken": "So buyers wait, and pay for pricier models and personalization.",
+     "hero": "a fan deck of paint chips opens beside leather swatches with contrast stitching; CARS & SPARE PARTS REVENUE +5% ON FEWER CARS",
+     "typed": "PRICIER MODELS · PERSONALIZATION · CARS & SPARE PARTS REVENUE +5% · ON FEWER CARS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "The lesson: scarcity is a pricing strategy.",
+     "spoken": "The lesson: scarcity is a pricing strategy.",
+     "hero": "THE LESSON engraved on a brushed-aluminium plaque on the carbon wall: SCARCITY = PRICING POWER",
+     "typed": "THE LESSON · SCARCITY = PRICING POWER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Selling less is how Ferrari makes...",
+     "spoken": "Selling less is how Ferrari makes...",
+     "hero": "SELL LESS THAN PEOPLE WANT written under it; the camera pulls back over the atelier, then glides to the red car: the last 0.6 s hold the frame-0 key (loops into 'One hundred seventeen thousand euros')",
+     "typed": "SELL LESS THAN PEOPLE WANT · EDUCATION, NOT ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). One primary source for every figure: Ferrari N.V., FY 2025 results press release, 'Strong performance in 2025 sets the foundation for continued growth in 2026' (published 10 Feb 2026): https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Results%20Press%20Release.pdf WebFetch answered 403; the PDF was downloaded with curl (HTTP 200, 12 pages) and read with pdftotext. The figures are Ferrari's consolidated preliminary unaudited FY2025 results (IFRS). Every number shown or spoken is a constant in facts.py with this source; computed numbers are asserted there.",
+  "Lines 2-4: shipments. Press release p.1 table and p.8: 'Shipments (units) 13,640 13,752 (112) units' (twelve months to 31 Dec 2025 vs 2024; excluding strictly limited racing cars, one-offs, pre-owned cars and other special sales). p.2: 'Deliveries, at 13,640 units in the year, were deliberately designed to be substantially flat to ease the significant model change-over'. 13,752 - 13,640 = 112; -0.81% (asserted).",
+  "Line 5: net revenues EUR 7,146 million in 2025 vs EUR 6,677 million in 2024, 'up 7% versus prior year' (p.1); 7,146 / 6,677 - 1 = 7.02% (asserted); 'over Euro 7.1 billion' (CEO, p.1).",
+  "Line 6: net profit EUR 1,600 million in 2025 vs EUR 1,526 million in 2024, +5% (p.1 table; p.4: 'the Net profit for the year was Euro 1.6 billion, up 5% versus the prior year'); 1,600 / 1,526 - 1 = 4.85%, said as 'about five percent' (asserted).",
+  "Lines 1 and 7: about EUR 117,000 of net profit per car shipped = own calculation from the release: EUR 1,600,000,000 / 13,640 = EUR 117,302 (asserted), rounded to EUR 117,000. Net profit includes all of Ferrari's businesses (sponsorship, Formula 1, brand), so the film says 'net profit divided by cars shipped' (on screen from frame 0: NET PROFIT ÷ CARS SHIPPED, FY2025). On screen 1 chip = EUR 1,000: 117 chips (13 x 9, asserted).",
+  "Line 8: revenue by line, FY2025 (p.3 table): Cars and spare parts EUR 6,005 million (+5%); Sponsorship, commercial and brand EUR 820 million (+22%; racing sponsorship, Ferrari's share of Formula 1 commercial revenues, lifestyle, licensing and royalties, footnote 4); Other EUR 321 million. 6,005 + 820 + 321 = 7,146 (asserted).",
+  "Line 9: the volume strategy. CEO Benedetto Vigna (p.1): 'In 2025, Ferrari confirmed the strength of its carefully-managed volume strategy, pursuing value' and 'Demand for Ferrari remains very solid and is managed with discipline in every market reflecting our exclusivity model'; p.2: deliveries 'deliberately designed to be substantially flat'; p.6: 'its low volume and controlled growth strategy'. 'Fewer cars than buyers want' = the order book (line 10) reaching nearly two years ahead. Quoted on screen: 'carefully-managed volume strategy'.",
+  "Line 10: CEO (p.1): 'our order book extends towards the end of 2027' (10 Feb 2026). The planner on screen: Feb 2026 to Dec 2027 = 23 months (asserted); the last tiles fade ('towards').",
+  "Line 11: p.3: 'Revenues from Cars and spare parts were more than Euro 6.0 billion, up nearly 5%, thanks to a richer product and country mix, as well as personalizations' (shipments -0.8% in the same year). CEO: performance 'sustained by product mix, personalizations and sponsorships'. 'Pricier models' = the richer product mix (e.g. the 12Cilindri and SF90 XX families, F80 deliveries, p.2).",
+  "Lines 12-13 (the lesson): an interpretation, not a fact: keeping supply a little below demand lets a seller earn more per sale. No stock tip; education, not advice (on screen and in the description).",
+  "Company story rule: no myths (the often-quoted 'one car less than the market demands' line is not used); every claim is from Ferrari's own release, dated. No Ferrari logo (prancing horse, shield) is drawn: the cars are generic silhouettes in red lacquer with no badge.",
+  "Leads: all confirmed in the primary source (13,640 / 13,752; EUR 1,600m, +5%; EUR 7,146m, +7%; EBIT margin 29.5%; EUR 117,300 per car). EBIT margin 29.5% confirmed but not used (one margin too many for a Short). Added from the same release: order book toward the end of 2027, EUR 820m sponsorship/commercial/brand (+22%), cars and spare parts +5%.",
+  "Left out: 2026 guidance, share buybacks, EPS, EBITDA, regional shipments (China -221), US tariffs; any converted dollar figure (euros stay on screen)."
+ ]
+}

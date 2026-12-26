@@ -1,0 +1,8 @@
+fig.ttf: DM Serif Display Regular, Colophon Foundry, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf (the figures)
+serif.ttf: DM Serif Display Regular (same file as fig.ttf; the CEO's quoted words on the plaque)
+head.ttf: Titillium Web Black, Accademia di Belle Arti di Urbino, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/TitilliumWeb-Black.ttf (headings, readouts, planner months)
+noteb.ttf: Titillium Web Bold, Accademia di Belle Arti di Urbino, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/TitilliumWeb-Bold.ttf (labels, the fixed lines)
+note.ttf: Titillium Web SemiBold, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/TitilliumWeb-SemiBold.ttf (kept with the set; not used on screen)
+dial.ttf: Michroma Regular, Vernon Adams, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/michroma/Michroma-Regular.ttf (dial numerals, planner years)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

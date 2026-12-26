@@ -1,0 +1,133 @@
+{
+ "id": "135_ferrari_profit_per_car",
+ "film": true,
+ "format": "short",
+ "title": "How Ferrari Makes Money: €117,000 Profit per Car",
+ "description": "How does Ferrari make money? In 2025 Ferrari shipped 13,640 cars, 112 fewer than in 2024, yet its net revenues rose 7% to €7.1 billion and its net profit rose about 5% to €1.6 billion. Divide that net profit by the cars shipped and it comes to about €117,000 per car (€1,600,000,000 ÷ 13,640 = €117,302), a figure that also includes sponsorship, Formula 1 and brand income (€820 million of revenue in 2025, +22%).\n\nThe lesson: scarcity is a pricing strategy. Ferrari calls it a \"carefully-managed volume strategy\": deliveries were deliberately kept flat, the order book extends towards the end of 2027, and revenue from cars and spare parts still rose about 5% on a richer mix of models and personalizations. Selling a little less than people want can earn more on every sale.\n\nSources:\n- Ferrari N.V., \"Strong performance in 2025 sets the foundation for continued growth in 2026\", FY 2025 results press release (published Feb 10, 2026): https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Results%20Press%20Release.pdf (shipments 13,640 vs 13,752; net revenues €7,146m, +7%; net profit €1,600m, +5%; revenue by line; CEO Benedetto Vigna: \"carefully-managed volume strategy\", \"our order book extends towards the end of 2027\")\n\nNotes: about €117,000 is our own calculation (net profit ÷ cars shipped), not a figure Ferrari reports, and it is not the profit on the car alone. Figures are Ferrari's preliminary unaudited FY2025 results, in euros. Shipments exclude strictly limited racing cars, one-offs and pre-owned cars. In the video, 1 icon = 1 car shipped and 1 chip = €1,000 of net profit; the cars are drawn for this video (generic, no Ferrari logo).\n\nVoice: Chatterbox (open voice model). Music and sound effects: synthesised for this video. No photos used.\n\nFor education only. Not financial advice, and not a recommendation to buy or sell any stock.\n\n#ferrari #businessmodel #howcompaniesmakemoney #luxury #pricingstrategy",
+ "tags": [
+  "how ferrari makes money",
+  "ferrari profit per car",
+  "ferrari business model",
+  "ferrari 2025 results",
+  "ferrari net profit",
+  "ferrari cars shipped",
+  "ferrari order book",
+  "scarcity pricing",
+  "pricing strategy",
+  "luxury business model",
+  "how companies make money",
+  "business explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo gana dinero Ferrari: €117.000 de beneficio por coche",
+   "summary": "En 2025 Ferrari entregó 13.640 coches, 112 menos que en 2024, pero sus ingresos subieron un 7% hasta €7.100 millones y su beneficio neto cerca de un 5% hasta €1.600 millones: unos €117.000 por coche entregado (beneficio neto ÷ coches). La lección: la escasez es una estrategia de precios; su cartera de pedidos llega hasta finales de 2027."
+  },
+  "pt": {
+   "title": "Como a Ferrari ganha dinheiro: €117.000 de lucro por carro",
+   "summary": "Em 2025 a Ferrari entregou 13.640 carros, 112 a menos que em 2024, mas a receita subiu 7% para €7,1 bilhões e o lucro líquido cerca de 5% para €1,6 bilhão: cerca de €117.000 por carro entregue (lucro líquido ÷ carros). A lição: escassez é uma estratégia de preço; a carteira de pedidos vai até o fim de 2027."
+  },
+  "hi": {
+   "title": "Ferrari पैसे कैसे कमाती है: हर कार पर €117,000 मुनाफ़ा",
+   "summary": "2025 में Ferrari ने 13,640 कारें भेजीं, 2024 से 112 कम, फिर भी उसकी आय 7% बढ़कर €7.1 अरब और शुद्ध मुनाफ़ा करीब 5% बढ़कर €1.6 अरब हुआ: भेजी गई हर कार पर करीब €117,000 (शुद्ध मुनाफ़ा ÷ कारें)। सीख: कमी (scarcity) कीमत तय करने की रणनीति है; उसकी ऑर्डर बुक 2027 के अंत तक भरी है।"
+  },
+  "id": {
+   "title": "Cara Ferrari menghasilkan uang: laba €117.000 per mobil",
+   "summary": "Pada 2025 Ferrari mengirim 13.640 mobil, 112 lebih sedikit dari 2024, tetapi pendapatannya naik 7% menjadi €7,1 miliar dan laba bersihnya naik sekitar 5% menjadi €1,6 miliar: sekitar €117.000 per mobil yang dikirim (laba bersih ÷ mobil). Pelajarannya: kelangkaan adalah strategi harga; buku pesanannya penuh hingga akhir 2027."
+  },
+  "de": {
+   "title": "Wie Ferrari Geld verdient: 117.000 € Gewinn pro Auto",
+   "summary": "2025 lieferte Ferrari 13.640 Autos aus, 112 weniger als 2024, doch der Umsatz stieg um 7 % auf 7,1 Mrd. € und der Nettogewinn um rund 5 % auf 1,6 Mrd. €: rund 117.000 € pro ausgeliefertem Auto (Nettogewinn ÷ Autos). Die Lehre: Knappheit ist eine Preisstrategie; das Auftragsbuch reicht bis Ende 2027."
+  },
+  "fr": {
+   "title": "Comment Ferrari gagne 117 000 € de bénéfice par voiture",
+   "summary": "En 2025, Ferrari a livré 13 640 voitures, 112 de moins qu'en 2024, mais son chiffre d'affaires a augmenté de 7 % à 7,1 milliards d'euros et son bénéfice net d'environ 5 % à 1,6 milliard : environ 117 000 € par voiture livrée (bénéfice net ÷ voitures). La leçon : la rareté est une stratégie de prix ; son carnet de commandes s'étend jusqu'à fin 2027."
+  }
+ },
+ "thumbnail": {
+  "big": "€117,000",
+  "line": "How Ferrari Makes Money",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "One hundred seventeen thousand euros of profit per car.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's Ferrari in twenty twenty-five, a year it sold fewer cars. How?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It shipped thirteen thousand six hundred forty cars,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "one hundred twelve fewer than the year before.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet revenue rose seven percent, to seven point one billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Net profit rose about five percent, to one point six billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Divided by cars shipped: about one hundred seventeen thousand each.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That also counts sponsorship, Formula One and brand income.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The trick: Ferrari builds fewer cars than buyers want, on purpose.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its order book runs toward the end of twenty twenty-seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So buyers wait, and pay for pricier models and personalization.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The lesson: scarcity is a pricing strategy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Selling less is how Ferrari makes...",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

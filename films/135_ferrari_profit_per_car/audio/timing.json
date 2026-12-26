@@ -1,0 +1,125 @@
+{
+  "total_duration": 43.162,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20ac117,000 of profit per car.",
+      "vo": "One hundred seventeen thousand euros of profit per car.",
+      "start": 0.3,
+      "end": 2.865,
+      "duration": 2.565
+    },
+    {
+      "id": 2,
+      "scene": "T02_how",
+      "caption": "That's Ferrari in 2025, a year it sold fewer cars. How?",
+      "vo": "That's Ferrari in twenty twenty-five, a year it sold fewer cars. How?",
+      "start": 3.165,
+      "end": 7.704,
+      "duration": 4.539
+    },
+    {
+      "id": 3,
+      "scene": "T03_ship",
+      "caption": "It shipped 13,640 cars,",
+      "vo": "It shipped thirteen thousand six hundred forty cars,",
+      "start": 8.004,
+      "end": 10.659,
+      "duration": 2.654
+    },
+    {
+      "id": 4,
+      "scene": "T04_fewer",
+      "caption": "112 fewer than the year before.",
+      "vo": "one hundred twelve fewer than the year before.",
+      "start": 10.809,
+      "end": 12.605,
+      "duration": 1.796
+    },
+    {
+      "id": 5,
+      "scene": "T05_rev",
+      "caption": "Yet revenue rose 7%, to \u20ac7.1 billion.",
+      "vo": "Yet revenue rose seven percent, to seven point one billion.",
+      "start": 12.905,
+      "end": 16.306,
+      "duration": 3.401
+    },
+    {
+      "id": 6,
+      "scene": "T06_profit",
+      "caption": "Net profit rose about 5%, to \u20ac1.6 billion.",
+      "vo": "Net profit rose about five percent, to one point six billion.",
+      "start": 16.606,
+      "end": 19.408,
+      "duration": 2.802
+    },
+    {
+      "id": 7,
+      "scene": "T07_divide",
+      "caption": "Divided by cars shipped: about \u20ac117,000 each.",
+      "vo": "Divided by cars shipped: about one hundred seventeen thousand each.",
+      "start": 19.708,
+      "end": 22.954,
+      "duration": 3.247
+    },
+    {
+      "id": 8,
+      "scene": "T08_other",
+      "caption": "That also counts sponsorship, Formula 1 and brand income.",
+      "vo": "That also counts sponsorship, Formula One and brand income.",
+      "start": 23.254,
+      "end": 26.212,
+      "duration": 2.957
+    },
+    {
+      "id": 9,
+      "scene": "T09_trick",
+      "caption": "The trick: Ferrari builds fewer cars than buyers want, on purpose.",
+      "vo": "The trick: Ferrari builds fewer cars than buyers want, on purpose.",
+      "start": 26.512,
+      "end": 30.109,
+      "duration": 3.598
+    },
+    {
+      "id": 10,
+      "scene": "T10_orders",
+      "caption": "Its order book runs toward the end of 2027.",
+      "vo": "Its order book runs toward the end of twenty twenty-seven.",
+      "start": 30.409,
+      "end": 32.983,
+      "duration": 2.574
+    },
+    {
+      "id": 11,
+      "scene": "T11_mix",
+      "caption": "So buyers wait, and pay for pricier models and personalization.",
+      "vo": "So buyers wait, and pay for pricier models and personalization.",
+      "start": 33.283,
+      "end": 36.523,
+      "duration": 3.24
+    },
+    {
+      "id": 12,
+      "scene": "T12_lesson",
+      "caption": "The lesson: scarcity is a pricing strategy.",
+      "vo": "The lesson: scarcity is a pricing strategy.",
+      "start": 36.823,
+      "end": 39.602,
+      "duration": 2.78
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "Selling less is how Ferrari makes...",
+      "vo": "Selling less is how Ferrari makes...",
+      "start": 39.902,
+      "end": 41.962,
+      "duration": 2.06
+    }
+  ]
+}
