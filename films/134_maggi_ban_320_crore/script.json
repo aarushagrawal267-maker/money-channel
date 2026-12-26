@@ -1,0 +1,202 @@
+{
+ "title": "Why Was Maggi Banned? Nestlé Burned ₹320 Crore of It",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹320 crore of Maggi noodles, burned.",
+     "spoken": "Three hundred twenty crore rupees of Maggie noodles, burned.",
+     "hero": "frame 0, A KIRANA LANE AT NIGHT: a stack of recalled noodle cartons burning in front of a steel shutter; ₹320 CRORE sign-painted on the shutter above the flames, MAGGI NOODLES, RECALLED AND BURNED; the question WHY WAS MAGGI BANNED? on top",
+     "typed": "WHY WAS MAGGI BANNED? · ₹320 CRORE · MAGGI NOODLES, RECALLED AND BURNED · NESTLÉ INDIA'S ESTIMATE, JUN 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_why",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Why? And how did it win back half the market?",
+     "spoken": "Why? And how did it win back half the market?",
+     "hero": "the camera rides up the flames to the question; a small chalk tick-box BACK ABOVE HALF THE MARKET? waits with three dots",
+     "typed": "WITHIN A YEAR, BACK ABOVE HALF THE MARKET?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_share",
+   "lines": [
+    {
+     "id": 3,
+     "text": "It once held 77% of India's instant noodle market.",
+     "spoken": "It once held seventy-seven percent of India's instant noodle market.",
+     "hero": "the open kirana: a steel shelf of 100 packs under a tube light (1 PACK = 1% OF THE MARKET); 77 turmeric-yellow packs (MAGGI) against 23 of other brands; 77% lands on 'seventy-seven'",
+     "typed": "1 PACK = 1% OF INDIA'S INSTANT-NOODLE MARKET · MAGGI · OTHERS · 77% · NIELSEN, JAN 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_ban",
+   "lines": [
+    {
+     "id": 4,
+     "text": "In June 2015, regulator FSSAI ordered it off the shelves.",
+     "spoken": "In June twenty fifteen, regulator F S S A I ordered it off the shelves.",
+     "hero": "the yellow packs drop off the shelf and the steel shutter rolls down on 'off the shelves'; an FSSAI order (recreation) is pasted on the shutter: 5 JUN 2015",
+     "typed": "FSSAI ORDER · 5 JUN 2015 · RECREATION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_lead",
+   "lines": [
+    {
+     "id": 5,
+     "text": "It cited lab tests showing too much lead.",
+     "spoken": "It cited lab tests showing too much lead.",
+     "hero": "the order's quoted words 'unsafe and hazardous' (FSSAI, as reported) highlighted; LEAD ABOVE THE 2.5 PPM LIMIT, FSSAI SAID",
+     "typed": "UNSAFE AND HAZARDOUS · FSSAI SAID: LEAD ABOVE THE 2.5 PPM LIMIT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_safe",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Nestlé said Maggi was safe.",
+     "spoken": "Nestlé said Maggie was safe.",
+     "hero": "a second sheet pasted beside it: NESTLÉ INDIA STATEMENT, 5 JUN 2015: 'MAGGI NOODLES ARE COMPLETELY SAFE'; NESTLÉ'S POSITION",
+     "typed": "NESTLÉ'S POSITION · “MAGGI NOODLES ARE COMPLETELY SAFE” · 5 JUN 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_destroy",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Still, it destroyed about ₹320 crore of stock.",
+     "spoken": "Still, it destroyed about three hundred twenty crore rupees of stock.",
+     "hero": "32 recalled cartons at true scale (1 CARTON = ₹10 CRORE): 21 from the market (₹210 CR) + 11 from factories and depots (₹110 CR); ≈ ₹320 CRORE lands on 'three hundred'",
+     "typed": "1 CARTON = ₹10 CRORE OF STOCK · IN THE MARKET ₹210 CR · FACTORIES & DEPOTS ₹110 CR · ≈ ₹320 CRORE · NESTLÉ INDIA, JUN 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_burn",
+   "lines": [
+    {
+     "id": 8,
+     "text": "It was burned as fuel in cement plants.",
+     "spoken": "It was burned as fuel in cement plants.",
+     "hero": "the cartons ride a chute into the white-hot mouth of a cement plant's furnace; FED TO CEMENT FURNACES; 27,420 TONNES · 5 CEMENT PLANTS",
+     "typed": "FED TO CEMENT FURNACES · 27,420 TONNES · 5 CEMENT PLANTS · NESTLÉ'S PLAN, JUN 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_court",
+   "lines": [
+    {
+     "id": 9,
+     "text": "In August, the Bombay High Court set the ban aside as arbitrary.",
+     "spoken": "In August, the Bombay High Court set the ban aside as arbitrary.",
+     "hero": "the court's order (recreation of its title page: WRIT PETITION (L) NO. 1688 OF 2015, NESTLE INDIA LTD. vs FSSAI & ORS.); BAN SET ASIDE stamps on 'aside'; ARBITRARY lands on 'arbitrary'",
+     "typed": "IN THE HIGH COURT OF JUDICATURE AT BOMBAY (on the recreated title page) · 13 AUG 2015 · BAN SET ASIDE · THE COURT CALLED THE BAN “ARBITRARY”",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_tests",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Fresh tests at three labs cleared it.",
+     "spoken": "Fresh tests at three labs cleared it.",
+     "hero": "three lab sample bags (JAIPUR, MOHALI, HYDERABAD) each get a green CLEARED tick; ALL 90 SAMPLES CLEARED",
+     "typed": "FRESH TESTS AT 3 LABS · JAIPUR · MOHALI · HYDERABAD · CLEARED · ALL 90 SAMPLES CLEARED · NESTLÉ, 16 OCT 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_back",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Maggi returned in November.",
+     "spoken": "Maggie returned in November.",
+     "hero": "back at the kirana: the shutter rolls up on 'returned' (the notices roll away with it); RELAUNCHED 9 NOV 2015",
+     "typed": "RELAUNCHED 9 NOV 2015",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_share2",
+   "lines": [
+    {
+     "id": 12,
+     "text": "By January, 42%. By March, 51%.",
+     "spoken": "By January, forty-two percent. By March, fifty-one.",
+     "hero": "the same shelf refills at true scale: 42 yellow packs (JAN 2016, 42% on 'forty-two'), then 51 (MAR 2016, 51% on 'fifty-one'); the tick-box from line 2 fills: BACK ABOVE HALF",
+     "typed": "JAN 2016 · 42% · MAR 2016 · 51% · NIELSEN · BACK ABOVE HALF",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_lesson",
+   "lines": [
+    {
+     "id": 13,
+     "text": "The lesson: trust and habit are a brand's real balance sheet.",
+     "spoken": "The lesson: trust and habit are a brand's real balance sheet.",
+     "hero": "the shopkeeper's red cloth ledger (bahi-khata) open on the counter, headed BALANCE SHEET; TRUST and HABIT written in as the assets on their words",
+     "typed": "THE LESSON · BALANCE SHEET · ASSETS · TRUST · HABIT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T14_loop",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Protect them before a crisis. Nestlé had to rebuild them after...",
+     "spoken": "Protect them before a crisis. Nestlé had to rebuild them after...",
+     "hero": "BEFORE THE CRISIS, NOT AFTER written under the entries; the camera pulls back over the lane, then glides down to the burning cartons: the last 0.6 s hold the frame-0 key (loops into 'three hundred twenty crore rupees')",
+     "typed": "BEFORE THE CRISIS, NOT AFTER · EDUCATION, NOT ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every number shown or spoken is a constant in facts.py with its source, URL and date; computed numbers are asserted there. business-standard.com, nestle.in, deccanherald.com, moneylife.in and qz.com answer 403 to this machine, so their articles were read through domain-restricted web search (mode standard), and every figure is also confirmed on a page that opened directly.",
+  "Lines 1 and 7: about Rs 320 crore of Maggi stock destroyed. FoodNavigator, Joseph James Whitworth, 'Nestle India to destroy Maggi noodles worth $50m' (16 Jun 2015): https://www.foodnavigator.com/Article/2015/06/16/Nestle-estimates-cost-of-withdrawn-Maggi-stock/ : 'Nestle India is destroying Maggi noodles worth an estimated Rs 320 crore'; stock in the market 'around INR 210 Crores'; noodles and related materials in factories and distribution centres 'around INR 110 Crores'. Business Standard (16 Jun 2015): https://www.business-standard.com/amp/article/news-cm/nestle-india-slips-as-maggi-worth-rs-320-crore-being-destroyed-115061600183_1.html (same split; Nestle called them broad estimates). 210 + 110 = 320 (asserted). On screen 1 carton = Rs 10 crore: 21 + 11 = 32 cartons (asserted).",
+  "Lines 1 and 8: burned as fuel in cement plants. Swissinfo, 'Nestle noodle recall in India a logistical nightmare' (16 Jun 2015): https://www.swissinfo.ch/eng/business/nestl%c3%a9-noodle-recall-in-india-a-logistical-nightmare/41493756 : 'Nestle has obtained permission to burn the banned noodles in the incinerators of cement factories'; 'five incineration facilities'; '27,420 tonnes'. Business Standard, 'Recalled Maggi noodles to feed cement plants' furnaces' (16 Jun 2015): https://www.business-standard.com/article/companies/maggi-heads-to-cement-plants-115061600034_1.html : 'About 27,420 tonnes of Maggi noodles, under recall process, will end up in furnaces of cement plants across the country'; 'tied up with five cement manufacturing units'. Later estimates (about 30,000 tonnes, 11 plants) not used; on screen labelled NESTLE'S PLAN, JUN 2015.",
+  "Line 3: 77% of India's instant-noodle market in Jan 2015 (Nielsen). Business Standard, 'Post-ban, Maggi noodles still No.1 despite ceding large market share' (22 Feb 2016): https://business-standard.com/article/companies/post-ban-maggi-noodles-still-no-1-despite-ceding-large-market-share-116022200412_1.html : share 'falling to 42%, down from 77% in January 2015' (Nielsen). Cross-check opened: siliconindia (18 Apr 2016): 77 percent a year earlier.",
+  "Lines 4-5: FSSAI's order of 5 Jun 2015. Al Jazeera, 'Indian Maggi instant noodles unsafe and hazardous' (5 Jun 2015): https://www.aljazeera.com/economy/2015/6/5/indian-maggi-instant-noodles-unsafe-and-hazardous : FSSAI found the noodles 'unsafe and hazardous' and ordered Nestle to withdraw nine versions; tests showed lead far above legal limits. Down To Earth (14 Aug 2015): https://www.downtoearth.org.in/news/food/temporary-relief-for-nestle-india-after-bombay-high-court-sets-aside-maggi-ban-50720 : 'ban imposed by ... FSSAI on June 5'; 'the permissible limit of 2.5 parts per million'. The order on the shutter is a RECREATION: it quotes only 'unsafe and hazardous'; its other rows are grey bars.",
+  "Line 6: Nestle's position. Al Jazeera (5 Jun 2015): Nestle's statement 'Maggi noodles are completely safe and have been trusted in India for over 30 years.' FoodNavigator (16 Jun 2015): 'Nestle India has insisted they are safe.' Shown on screen as a recreated statement sheet quoting only 'Maggi noodles are completely safe'.",
+  "Line 9: Bombay High Court, 13 Aug 2015. Al Jazeera, 'India court lifts government ban on Maggi noodles' (13 Aug 2015): https://www.aljazeera.com/amp/economy/2015/8/13/india-court-lifts-government-ban-on-maggi-noodles : the court called the ban 'arbitrary' and said it violated the 'principles of natural justice'. Legally India (13 Aug 2015): https://www.legallyindia.com/the-bench-and-the-bar/bombay-hc-rules-for-maggi-fssai-acted-arbitrarily-20150813-6432 : FSSAI 'had acted in an arbitrary manner'. Down To Earth: the court 'set the ban aside'. The title page on screen is a RECREATION of the case caption (Writ Petition (L) No. 1688 of 2015, Nestle India Ltd v. FSSAI & Ors.); it quotes no reasoning.",
+  "Line 10: fresh tests at three labs cleared it. Al Jazeera (13 Aug 2015): 'We direct that Nestle send five samples from each batch of Maggi for testing to three labs.' Legally India: labs in Punjab, Jaipur and Hyderabad (NABL-accredited). Reuters via Yahoo Finance, 'Nestle's India unit says new tests find Maggi noodles safe' (16 Oct 2015): https://sg.finance.yahoo.com/news/nestles-india-unit-tests-maggi-noodle-safe-084602907--sector.html : all 90 samples, six varieties, safe; lead well below limits. Swissinfo, 'Nestle's noodles cleared by Indian labs' (4 Nov 2015): https://www.swissinfo.ch/eng/business/maggi-lead-contamination_nestl%c3%a9-s-noodles-cleared-by-indian-labs/41758320 : labs in Jaipur, Mohali and Hyderabad; 'a ban lasting five months'. On screen attributed: NESTLE, 16 OCT 2015.",
+  "Line 11: relaunched 9 Nov 2015. domain-b (19 Apr 2016): https://domain-b.com/companies/companies_n/Nestle_India/20160419_noodle.html : 'Nestle had re-launched Maggi on 9 November'; Nestle India press release 'Welcome back MAGGI Noodles' (9 Nov 2015). 5 Jun to 9 Nov 2015 = 157 days, about five months (asserted).",
+  "Line 12: 42% in Jan 2016 (Nielsen; Business Standard, 22 Feb 2016, as above) and 51% by March 2016 (Nielsen). Business Standard, 'Maggi back with a vengeance' (20 Apr 2016): https://www.business-standard.com/amp/article/companies/maggi-back-with-a-vengeance-116042000031_1.html : 'by March 2016, it recaptured 51 per cent of the market'. Retail4Growth (20 Apr 2016, opened): https://retail4growth.com/news/maggi-back-with-a-vengeance-1957 (same words; gains every month since the November relaunch, as per Nielsen). Nestle India (19 Apr 2016): 'more than 50 per cent market share'. 51 > 50 = above half; Jun 2015 to Mar 2016 = 9 months, within a year (asserted). On the shelf 1 pack = 1% of the market.",
+  "Lines 13-14 (the lesson): an interpretation, not a fact: a brand's trust and buying habit carried it back after the ban, so protect them before a crisis. No stock tip; education, not advice (on screen and in the description).",
+  "Allegation rule: FSSAI (the regulator) and the Bombay High Court are named; Nestle's position (safe) is on screen on line 6; 'lead' is not in the title or the thumbnail. No Maggi or Nestle logo or packaging is drawn: the packs are plain turmeric-yellow pillow packs with no mark, the cartons plain corrugated board.",
+  "Left out: the MSG labelling issue, the Supreme Court appeal and the NCDRC damages claim (they need more than a Short can carry), later quantity estimates (30,000 tonnes, 11 plants), market-size figures (they differ between sources), Maggi's share after March 2016."
+ ]
+}

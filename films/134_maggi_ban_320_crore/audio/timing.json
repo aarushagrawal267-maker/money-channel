@@ -1,0 +1,134 @@
+{
+  "total_duration": 42.128,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b9320 crore of Maggi noodles, burned.",
+      "vo": "Three hundred twenty crore rupees of Maggie noodles, burned.",
+      "start": 0.3,
+      "end": 2.957,
+      "duration": 2.657
+    },
+    {
+      "id": 2,
+      "scene": "T02_why",
+      "caption": "Why? And how did it win back half the market?",
+      "vo": "Why? And how did it win back half the market?",
+      "start": 3.257,
+      "end": 5.396,
+      "duration": 2.139
+    },
+    {
+      "id": 3,
+      "scene": "T03_share",
+      "caption": "It once held 77% of India's instant noodle market.",
+      "vo": "It once held seventy-seven percent of India's instant noodle market.",
+      "start": 5.696,
+      "end": 9.221,
+      "duration": 3.525
+    },
+    {
+      "id": 4,
+      "scene": "T04_ban",
+      "caption": "In June 2015, regulator FSSAI ordered it off the shelves.",
+      "vo": "In June twenty fifteen, regulator F S S A I ordered it off the shelves.",
+      "start": 9.521,
+      "end": 13.353,
+      "duration": 3.832
+    },
+    {
+      "id": 5,
+      "scene": "T05_lead",
+      "caption": "It cited lab tests showing too much lead.",
+      "vo": "It cited lab tests showing too much lead.",
+      "start": 13.653,
+      "end": 15.887,
+      "duration": 2.235
+    },
+    {
+      "id": 6,
+      "scene": "T06_safe",
+      "caption": "Nestl\u00e9 said Maggi was safe.",
+      "vo": "Nestl\u00e9 said Maggie was safe.",
+      "start": 16.187,
+      "end": 17.511,
+      "duration": 1.323
+    },
+    {
+      "id": 7,
+      "scene": "T07_destroy",
+      "caption": "Still, it destroyed about \u20b9320 crore of stock.",
+      "vo": "Still, it destroyed about three hundred twenty crore rupees of stock.",
+      "start": 17.811,
+      "end": 20.897,
+      "duration": 3.087
+    },
+    {
+      "id": 8,
+      "scene": "T08_burn",
+      "caption": "It was burned as fuel in cement plants.",
+      "vo": "It was burned as fuel in cement plants.",
+      "start": 21.197,
+      "end": 23.42,
+      "duration": 2.222
+    },
+    {
+      "id": 9,
+      "scene": "T09_court",
+      "caption": "In August, the Bombay High Court set the ban aside as arbitrary.",
+      "vo": "In August, the Bombay High Court set the ban aside as arbitrary.",
+      "start": 23.72,
+      "end": 27.009,
+      "duration": 3.289
+    },
+    {
+      "id": 10,
+      "scene": "T10_tests",
+      "caption": "Fresh tests at three labs cleared it.",
+      "vo": "Fresh tests at three labs cleared it.",
+      "start": 27.309,
+      "end": 29.166,
+      "duration": 1.857
+    },
+    {
+      "id": 11,
+      "scene": "T11_back",
+      "caption": "Maggi returned in November.",
+      "vo": "Maggie returned in November.",
+      "start": 29.466,
+      "end": 30.785,
+      "duration": 1.319
+    },
+    {
+      "id": 12,
+      "scene": "T12_share2",
+      "caption": "By January, 42%. By March, 51%.",
+      "vo": "By January, forty-two percent. By March, fifty-one.",
+      "start": 31.085,
+      "end": 33.572,
+      "duration": 2.486
+    },
+    {
+      "id": 13,
+      "scene": "T13_lesson",
+      "caption": "The lesson: trust and habit are a brand's real balance sheet.",
+      "vo": "The lesson: trust and habit are a brand's real balance sheet.",
+      "start": 33.872,
+      "end": 37.094,
+      "duration": 3.222
+    },
+    {
+      "id": 14,
+      "scene": "T14_loop",
+      "caption": "Protect them before a crisis. Nestl\u00e9 had to rebuild them after...",
+      "vo": "Protect them before a crisis. Nestl\u00e9 had to rebuild them after...",
+      "start": 37.394,
+      "end": 40.928,
+      "duration": 3.534
+    }
+  ]
+}
