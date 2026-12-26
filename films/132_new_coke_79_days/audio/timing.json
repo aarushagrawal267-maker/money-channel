@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.156,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "79 days: that's how long Coca-Cola's original formula was gone in 1985.",
+      "vo": "Seventy-nine days. That's how long Coca-Cola's original formula was gone in nineteen eighty-five.",
+      "start": 0.3,
+      "end": 5.291,
+      "duration": 4.991
+    },
+    {
+      "id": 2,
+      "scene": "T02_slip",
+      "caption": "Its lead over its rival had slipped for 15 years.",
+      "vo": "Its lead over its rival had slipped for fifteen years.",
+      "start": 5.591,
+      "end": 8.355,
+      "duration": 2.764
+    },
+    {
+      "id": 3,
+      "scene": "T03_test",
+      "caption": "So it tested a new formula on nearly 200,000 consumers.",
+      "vo": "So it tested a new formula on nearly two hundred thousand consumers.",
+      "start": 8.655,
+      "end": 11.842,
+      "duration": 3.187
+    },
+    {
+      "id": 4,
+      "scene": "T04_won",
+      "caption": "The new taste won.",
+      "vo": "The new taste won.",
+      "start": 12.142,
+      "end": 13.46,
+      "duration": 1.318
+    },
+    {
+      "id": 5,
+      "scene": "T05_switch",
+      "caption": "On April 23, 1985, the original was replaced.",
+      "vo": "On April twenty-third, nineteen eighty-five, the original was replaced.",
+      "start": 13.76,
+      "end": 17.271,
+      "duration": 3.511
+    },
+    {
+      "id": 6,
+      "scene": "T06_calls",
+      "caption": "Hotline calls jumped from 400 a day to 1,500 by June.",
+      "vo": "Hotline calls jumped from four hundred a day to fifteen hundred by June.",
+      "start": 17.571,
+      "end": 20.47,
+      "duration": 2.899
+    },
+    {
+      "id": 7,
+      "scene": "T07_back",
+      "caption": "On July 11, the original came back as Coca-Cola Classic.",
+      "vo": "On July eleventh, the original came back, as Coca-Cola Classic.",
+      "start": 20.77,
+      "end": 24.127,
+      "duration": 3.356
+    },
+    {
+      "id": 8,
+      "scene": "T08_2days",
+      "caption": "In the next two days, the hotline took 31,600 calls.",
+      "vo": "In the next two days, the hotline took thirty-one thousand six hundred calls.",
+      "start": 24.427,
+      "end": 28.009,
+      "duration": 3.583
+    },
+    {
+      "id": 9,
+      "scene": "T09_twist",
+      "caption": "The twist: losing it reminded people how much they loved it.",
+      "vo": "The twist: losing it reminded people how much they loved it.",
+      "start": 28.309,
+      "end": 31.19,
+      "duration": 2.88
+    },
+    {
+      "id": 10,
+      "scene": "T10_sip",
+      "caption": "The lesson: a taste test measures a sip, not loyalty.",
+      "vo": "The lesson: a taste test measures a sip, not loyalty.",
+      "start": 31.49,
+      "end": 34.794,
+      "duration": 3.304
+    },
+    {
+      "id": 11,
+      "scene": "T11_know",
+      "caption": "Before you change what customers love, know what they're really buying.",
+      "vo": "Before you change what customers love, know what they're really buying.",
+      "start": 35.094,
+      "end": 37.945,
+      "duration": 2.851
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "Coca-Cola learned that in just...",
+      "vo": "Coca-Cola learned that in just...",
+      "start": 38.245,
+      "end": 39.956,
+      "duration": 1.711
+    }
+  ]
+}

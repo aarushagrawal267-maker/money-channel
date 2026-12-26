@@ -1,0 +1,10 @@
+fig.ttf: Russo One Regular, Jovanny Lemonad, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/russoone/RussoOne-Regular.ttf (big figures)
+head.ttf: Teko SemiBold (static instance wght 600 of the variable font, made with fontTools.varLib.instancer), Indian Type Foundry, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/teko/Teko%5Bwght%5D.ttf (headings)
+headb.ttf: Teko Bold (static instance wght 700 of the same variable font), Indian Type Foundry, SIL Open Font License 1.1 (tags, stamps)
+noteb.ttf: Mohave Bold (static instance wght 700 of the variable font), Gumpita Rahayu / Tokotype, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/mohave/Mohave%5Bwght%5D.ttf (labels)
+note.ttf: Mohave SemiBold (static instance wght 600 of the same variable font), SIL Open Font License 1.1 (notes, the fixed lines)
+plate.ttf: Share Tech Mono Regular, Carrois Apostrophe, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sharetechmono/ShareTechMono-Regular.ttf (machine plates, valve tags)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; fetched by get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (fetched by get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

@@ -1,0 +1,174 @@
+{
+ "title": "Why Did New Coke Fail? Coca-Cola Gave Up After 79 Days",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "79 days: that's how long Coca-Cola's original formula was gone in 1985.",
+     "spoken": "Seventy-nine days. That's how long Coca-Cola's original formula was gone in nineteen eighty-five.",
+     "hero": "frame 0, THE BOTTLING LINE AT NIGHT (side-on): a backlit inspection panel behind four stainless conveyor tiers carrying 79 plain bottles of dark cola (1 BOTTLE = 1 DAY), 79 DAYS in huge type, WHY DID NEW COKE FAIL?, COCA-COLA, APR 23 - JUL 11, 1985",
+     "typed": "79 DAYS · WHY DID NEW COKE FAIL? · COCA-COLA · APR 23 – JUL 11, 1985 · 1 BOTTLE = 1 DAY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_slip",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Its lead over its rival had slipped for 15 years.",
+     "spoken": "Its lead over its rival had slipped for fifteen years.",
+     "hero": "down the line to a run of 15 bottles whose fill levels sink one by one (a schematic, one bottle per year); 15 lands on 'fifteen', YEARS IN A ROW",
+     "typed": "SHARE LEAD OVER ITS CHIEF RIVAL · 15 · YEARS IN A ROW · SLIPPING · SCHEMATIC · AS OF 1985",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_test",
+   "lines": [
+    {
+     "id": 3,
+     "text": "So it tested a new formula on nearly 200,000 consumers.",
+     "spoken": "So it tested a new formula on nearly two hundred thousand consumers.",
+     "hero": "the taste-test station: two paper sample cups A and B on a steel tray; NEARLY 200,000 lands on 'two hundred'",
+     "typed": "TASTE TESTS · NEARLY · 200,000 · CONSUMERS · TASTE TESTS BEFORE THE APR 23, 1985 CHANGE · A · B · ORIGINAL · NEW",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_won",
+   "lines": [
+    {
+     "id": 4,
+     "text": "The new taste won.",
+     "spoken": "The new taste won.",
+     "hero": "a PREFERRED stamp slams on the new formula's cup on 'won'",
+     "typed": "PREFERRED · NEW FORMULA",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_switch",
+   "lines": [
+    {
+     "id": 5,
+     "text": "On April 23, 1985, the original was replaced.",
+     "spoken": "On April twenty-third, nineteen eighty-five, the original was replaced.",
+     "hero": "the formula valves: the red ORIGINAL valve wheel turns shut and the silver NEW valve opens on 'replaced'; APR 23, 1985 lands on 'April'; FIRST FORMULA CHANGE IN 99 YEARS",
+     "typed": "APR 23, 1985 · ORIGINAL · NEW · FIRST FORMULA CHANGE IN 99 YEARS · NEW COKE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_calls",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Hotline calls jumped from 400 a day to 1,500 by June.",
+     "spoken": "Hotline calls jumped from four hundred a day to fifteen hundred by June.",
+     "hero": "the hotline wall: a 1985 wall phone with its red lamp flashing; two cap boards at true scale, 40 caps (400 a day, before) and 150 caps (1,500 a day, by June 1985), 1 CAP = 10 CALLS; the figures land on 'four' and 'fifteen'",
+     "typed": "CONSUMER HOTLINE · CALLS A DAY · 400 · BEFORE THE CHANGE · 1,500 · BY JUNE 1985 · 1 CAP = 10 CALLS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_back",
+   "lines": [
+    {
+     "id": 7,
+     "text": "On July 11, the original came back as Coca-Cola Classic.",
+     "spoken": "On July eleventh, the original came back, as Coca-Cola Classic.",
+     "hero": "on a warm-lit panel the silver-capped bottles of the new formula run off the line and red-capped ones slide back on; JUL 11, 1985 lands on 'July'; COCA-COLA CLASSIC tag on 'Classic'; 79 DAYS LATER",
+     "typed": "JUL 11, 1985 · 79 DAYS LATER · COCA-COLA CLASSIC",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_2days",
+   "lines": [
+    {
+     "id": 8,
+     "text": "In the next two days, the hotline took 31,600 calls.",
+     "spoken": "In the next two days, the hotline took thirty-one thousand six hundred calls.",
+     "hero": "a bank of four 1985 wall phones, all ringing; 31,600 lands on 'thirty-one'; CALLS IN 2 DAYS, AFTER THE RETURN WAS ANNOUNCED, JUL 1985",
+     "typed": "31,600 · CALLS IN 2 DAYS · AFTER THE RETURN WAS ANNOUNCED, JUL 1985",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_twist",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The twist: losing it reminded people how much they loved it.",
+     "spoken": "The twist: losing it reminded people how much they loved it.",
+     "hero": "the company's own words on an inspection panel: \"...MORE THAN JUST A SOFT DRINK\" (THE COCA-COLA COMPANY), THE TWIST",
+     "typed": "THE TWIST · “…MORE THAN JUST A SOFT DRINK” · THE COCA-COLA COMPANY, HISTORY PAGE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_sip",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The lesson: a taste test measures a sip, not loyalty.",
+     "spoken": "The lesson: a taste test measures a sip, not loyalty.",
+     "hero": "one small sample cup (A SIP) beside a whole crate of bottles (LOYALTY); the company's words: WHAT THESE TESTS DIDN'T SHOW ... WAS THE BOND",
+     "typed": "THE LESSON · ONE SIP · LOYALTY · “WHAT THESE TESTS DIDN’T SHOW… WAS THE BOND” · THE COCA-COLA COMPANY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_know",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Before you change what customers love, know what they're really buying.",
+     "spoken": "Before you change what customers love, know what they're really buying.",
+     "hero": "a quality-control tag tied to the crate: CHECK BEFORE A CHANGE, THE TASTE ticked, THE BOND circled on 'really buying'",
+     "typed": "CHECK BEFORE A CHANGE · THE TASTE ✓ · THE BOND ?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Coca-Cola learned that in just...",
+     "spoken": "Coca-Cola learned that in just...",
+     "hero": "the camera pulls back over the whole bottling line at night, then glides back to the hook: the last 0.6 s hold the frame-0 key (the Short loops into 'Seventy-nine days')",
+     "typed": "(no new type: the wide shot of the line)",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research). Every number shown or spoken is a constant in facts.py with its source, URL and date; computed numbers are asserted there. Main source: The Coca-Cola Company, 'New Coke: The Most Memorable Marketing Blunder Ever?', company history page (undated; accessed 26 Dec 2026): https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever. Cross-check: HISTORY.com Editors, 'New Coke debuts in one of the biggest product flops in history' (published Apr 22, 2024; updated May 27, 2025): https://www.history.com/this-day-in-history/April-23/new-coke-debuts-one-of-the-biggest-product-flops-in-history.",
+  "Lines 1, 7, 12: 79 days. Company page: 'The return of original formula Coca-Cola on July 11, 1985, put the cap on 79 days ...'. HISTORY.com: 'On July 11, 1985, 79 days after the release of New Coke, Coke's original formula returned to market, rebranded as Coca-Cola Classic.' Computed: Apr 23 -> Jul 11, 1985 = 7 + 31 + 30 + 11 = 79 days (asserted). On screen: 79 bottles, one per day (illustration).",
+  "Line 2: company page: 'In 1985, The Coca-Cola Company's share lead over its chief competitor, in its flagship market, with its flagship product, had been slowly slipping for 15 consecutive years.' The sinking fill levels are a SCHEMATIC (labelled), not data; no share figure is shown.",
+  "Lines 3-4: company page: the formula was changed, 'adopting a formula preferred in taste tests of nearly 200,000 consumers'. Shown as NEARLY 200,000. HISTORY.com: 'In blind taste tests, consumers generally preferred New Coke over Pepsi and the original Coke.' Line 4 'The new taste won' = preferred in those tests. (The lead's word 'sweeter' is NOT on the company page, so the film does not say it.)",
+  "Line 5: company page: 'April 23, 1985' ... reformulated Coca-Cola, often referred to as 'new Coke', 'marking the first formula change in 99 years'. HISTORY.com: 'On April 23, 1985, The Coca-Cola Company announces that it is changing the formula of its signature soft drink for the first time in 99 years.' Apr 23, 1985 was a Tuesday (asserted).",
+  "Line 6: company page: 'By June 1985, The Coca-Cola Company was getting 1,500 calls a day on its consumer hotline, compared with 400 a day before the taste change.' True scale on screen: 40 caps vs 150 caps, 1 cap = 10 calls (1,500 / 400 = 3.75, asserted). HISTORY.com's 'up to 8,000 calls a day' is a different count and is not used.",
+  "Line 7: company page: original formula returned July 11, 1985 as 'Coca-Cola classic'. HISTORY.com: returned July 11, 1985, rebranded as Coca-Cola Classic.",
+  "Line 8: company page: 'In just two days after the announcement of Coca-Cola classic, the Company received 31,600 telephone calls on the hotline.'",
+  "Line 9 (the twist): company page: the episode showed that 'Coca-Cola was obviously more than just a soft drink' and the brand 'soared to new heights' after Coca-Cola classic returned (no sales figure given, none shown). The on-screen quote is the page's own words.",
+  "Lines 10-11 (the lesson): company page: 'What these tests didn't show, of course, was the bond consumers felt with their Coca-Cola.' The on-screen quote is the page's own words (shortened with an ellipsis). The lesson is general business advice, not financial advice.",
+  "Myths left out: the idea that the switch was a deliberate plot (the company page says it 'didn't set out to create the firestorm'); HISTORY.com's 40,000 letters and 8,000 calls a day; hoarding anecdotes ($1,000 of Coca-Cola, 900 bottles); the protest group's claim of 100,000 recruits. No Pepsi branding, no dividends or share-price figures (the Buffett Coca-Cola dividend Short airs Jan 10)."
+ ]
+}

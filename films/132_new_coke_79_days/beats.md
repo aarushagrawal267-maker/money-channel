@@ -1,0 +1,20 @@
+# Why Did New Coke Fail? Coca-Cola Gave Up After 79 Days: beat table
+
+12 lines, 0:41.2 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 5.0s | 79 days: that's how long Coca-Cola's original formula was gone in 1985. | frame 0, THE BOTTLING LINE AT NIGHT (side-on): a backlit inspection panel behind four stainless conveyor tiers carrying 79 plain bottles of dark cola (1 BOTTLE = 1 DAY), 79 DAYS in huge type, WHY DID NEW COKE FAIL?, COCA-COLA, APR 23 - JUL 11, 1985 | 79 DAYS · WHY DID NEW COKE FAIL? · COCA-COLA · APR 23 – JUL 11, 1985 · 1 BOTTLE = 1 DAY |
+| 2 | 0:05.6 | 2.8s | Its lead over its rival had slipped for 15 years. | down the line to a run of 15 bottles whose fill levels sink one by one (a schematic, one bottle per year); 15 lands on 'fifteen', YEARS IN A ROW | SHARE LEAD OVER ITS CHIEF RIVAL · 15 · YEARS IN A ROW · SLIPPING · SCHEMATIC · AS OF 1985 |
+| 3 | 0:08.7 | 3.2s | So it tested a new formula on nearly 200,000 consumers. | the taste-test station: two paper sample cups A and B on a steel tray; NEARLY 200,000 lands on 'two hundred' | TASTE TESTS · NEARLY · 200,000 · CONSUMERS · TASTE TESTS BEFORE THE APR 23, 1985 CHANGE · A · B · ORIGINAL · NEW |
+| 4 | 0:12.1 | 1.3s | The new taste won. | a PREFERRED stamp slams on the new formula's cup on 'won' | PREFERRED · NEW FORMULA |
+| 5 | 0:13.8 | 3.5s | On April 23, 1985, the original was replaced. | the formula valves: the red ORIGINAL valve wheel turns shut and the silver NEW valve opens on 'replaced'; APR 23, 1985 lands on 'April'; FIRST FORMULA CHANGE IN 99 YEARS | APR 23, 1985 · ORIGINAL · NEW · FIRST FORMULA CHANGE IN 99 YEARS · NEW COKE |
+| 6 | 0:17.6 | 2.9s | Hotline calls jumped from 400 a day to 1,500 by June. | the hotline wall: a 1985 wall phone with its red lamp flashing; two cap boards at true scale, 40 caps (400 a day, before) and 150 caps (1,500 a day, by June 1985), 1 CAP = 10 CALLS; the figures land on 'four' and 'fifteen' | CONSUMER HOTLINE · CALLS A DAY · 400 · BEFORE THE CHANGE · 1,500 · BY JUNE 1985 · 1 CAP = 10 CALLS |
+| 7 | 0:20.8 | 3.4s | On July 11, the original came back as Coca-Cola Classic. | on a warm-lit panel the silver-capped bottles of the new formula run off the line and red-capped ones slide back on; JUL 11, 1985 lands on 'July'; COCA-COLA CLASSIC tag on 'Classic'; 79 DAYS LATER | JUL 11, 1985 · 79 DAYS LATER · COCA-COLA CLASSIC |
+| 8 | 0:24.4 | 3.6s | In the next two days, the hotline took 31,600 calls. | a bank of four 1985 wall phones, all ringing; 31,600 lands on 'thirty-one'; CALLS IN 2 DAYS, AFTER THE RETURN WAS ANNOUNCED, JUL 1985 | 31,600 · CALLS IN 2 DAYS · AFTER THE RETURN WAS ANNOUNCED, JUL 1985 |
+| 9 | 0:28.3 | 2.9s | The twist: losing it reminded people how much they loved it. | the company's own words on an inspection panel: "...MORE THAN JUST A SOFT DRINK" (THE COCA-COLA COMPANY), THE TWIST | THE TWIST · “…MORE THAN JUST A SOFT DRINK” · THE COCA-COLA COMPANY, HISTORY PAGE |
+| 10 | 0:31.5 | 3.3s | The lesson: a taste test measures a sip, not loyalty. | one small sample cup (A SIP) beside a whole crate of bottles (LOYALTY); the company's words: WHAT THESE TESTS DIDN'T SHOW ... WAS THE BOND | THE LESSON · ONE SIP · LOYALTY · “WHAT THESE TESTS DIDN’T SHOW… WAS THE BOND” · THE COCA-COLA COMPANY |
+| 11 | 0:35.1 | 2.9s | Before you change what customers love, know what they're really buying. | a quality-control tag tied to the crate: CHECK BEFORE A CHANGE, THE TASTE ticked, THE BOND circled on 'really buying' | CHECK BEFORE A CHANGE · THE TASTE ✓ · THE BOND ? |
+| 12 | 0:38.2 | 1.7s | Coca-Cola learned that in just... | the camera pulls back over the whole bottling line at night, then glides back to the hook: the last 0.6 s hold the frame-0 key (the Short loops into 'Seventy-nine days') | (no new type: the wide shot of the line) |
