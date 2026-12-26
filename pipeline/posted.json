@@ -2857,5 +2857,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "135_ferrari_profit_per_car",
+    "video_id": "lxXRCyuB2S0",
+    "url": "https://youtu.be/lxXRCyuB2S0",
+    "title": "How Ferrari Makes Money: €117,000 Profit per Car",
+    "uploaded_at": "2026-12-26T05:49:32Z",
+    "publish_at": "2027-01-05T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
