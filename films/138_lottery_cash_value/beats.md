@@ -1,0 +1,21 @@
+# Powerball Lump Sum vs Annuity: $2.04B Was Really $997.6M: beat table
+
+13 lines, 0:40.4 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 3.1s | $2.04 billion. The record Powerball jackpot. | frame 0, THE DRAW STUDIO AFTER THE BROADCAST: a glossy black set panel in a ring of chasing marquee bulbs; ADVERTISED JACKPOT over an amber LED dot-matrix board reading $2.04 BILLION (lit at frame 0), the question WHAT WAS IT REALLY WORTH?, and a CASH VALUE row waiting as $???.? on dark LEDs | ADVERTISED JACKPOT · U.S. RECORD · NOV 7, 2022 DRAW · $2.04 BILLION · WHAT WAS IT REALLY WORTH? · CASH VALUE $???.? |
+| 2 | 0:03.7 | 3.3s | Its real cash value? $997.6 million. | the CASH VALUE row: the green LEDs light $997.6 MILLION whole on 'Nine' (placeholder until then); BEFORE TAXES | $997.6 MILLION · CASH VALUE · BEFORE TAXES |
+| 3 | 0:07.3 | 2.7s | One California ticket won. The winner took the cash. | the draw: six numbered balls roll into a tray (10 33 41 47 56, Powerball 10), NOV 7, 2022; 1 WINNING TICKET · CALIFORNIA; PAYOUT CHOSEN: two lamps ANNUITY / CASH, the CASH lamp lights with a tick on 'cash' | NOV 7, 2022 DRAW · 10 33 41 47 56 10 · 1 WINNING TICKET · CALIFORNIA · PAYOUT CHOSEN · ANNUITY · CASH · CALIFORNIA LOTTERY, FEB 14, 2023 |
+| 4 | 0:10.3 | 3.5s | The headline was the annuity: 30 payments over 29 years, | the annuity: THE HEADLINE = THE ANNUITY; thirty amber bars light one after another, each taller than the last (to scale), YEAR 0 ... YEAR 29; 30 PAYMENTS · ACROSS 29 YEARS | THE HEADLINE = THE ANNUITY · 30 PAYMENTS · ACROSS 29 YEARS · YEAR 0 · YEAR 29 |
+| 5 | 0:14.1 | 2.0s | each one 5% bigger than the last. | +5% ticks hop along the bar tops; EACH ONE +5% lands on 'five'; the rule's source | +5% · EACH ONE · POWERBALL.COM PRIZE RULES (2026) |
+| 6 | 0:16.3 | 2.4s | The cash value is what's in the prize pool on draw day. | to scale: the thirty payments stacked into one tall amber column ALL 30 PAYMENTS $2.04B; beside it the green CASH VALUE column rises to 48.9% of its height: HELD IN THE POOL ON NOV 7, 2022 | ALL 30 PAYMENTS · $2.04B · CASH VALUE · $997.6M · HELD IN THE POOL · ON NOV 7, 2022 · DRAWN TO SCALE |
+| 7 | 0:19.1 | 3.1s | Invested for 29 years, it would pay all 30. | an arrow climbs from the cash column's top to the top of the stack: + 29 YEARS OF INTEREST; the thirty segments flash bottom to top on 'all thirty' | + 29 YEARS OF INTEREST · = ALL 30 PAYMENTS |
+| 8 | 0:22.4 | 1.2s | Less than half the headline. | a dashed HALF line across the stack at half its height: the cash column stops just under it; UNDER HALF · 48.9% OF $2.04B | HALF · UNDER HALF · 48.9% OF $2.04B |
+| 9 | 0:23.9 | 2.7s | Then federal income tax, with a top rate of 37%. | push in on the cash column: its top 37% turns red and hatched; 37% TOP FEDERAL RATE · IRS, TAX YEAR 2026 | 37% · TOP FEDERAL RATE · IRS · TAX YEAR 2026 |
+| 10 | 0:26.9 | 2.9s | At that rate, roughly $630 million would be left. | the red slice falls away; the column that is left, ≈ $630M (to scale), with ROUGHLY · FEDERAL ONLY and the arithmetic | ≈ $630M · LEFT · ROUGHLY · FEDERAL ONLY · 997.6 × (1 − 0.37) = 628.5 |
+| 11 | 0:30.1 | 3.2s | The odds of winning? 1 in 292 million. | a clear acrylic ball drum tumbling white balls; an LED board ODDS OF THE JACKPOT · 1 IN 292,201,338 (lights on 'One'); PER $2 PLAY · POWERBALL PRIZE CHART (2026) | ODDS OF THE JACKPOT · 1 IN · 292,201,338 · PER $2 PLAY · POWERBALL PRIZE CHART (2026) |
+| 12 | 0:33.6 | 3.8s | Lesson: turn big numbers into today's cash before you get excited. | the lesson on a marquee sign: LESSON; BIG NUMBER $2.04B (dim) -> TODAY'S CASH $997.6M (green); EDUCATION, NOT FINANCIAL ADVICE | LESSON · BIG NUMBER · $2.04B · TODAY'S CASH · $997.6M · EDUCATION, NOT FINANCIAL ADVICE |
+| 13 | 0:37.7 | 1.6s | Even when the headline says... | a wide pull-back over the studio, then home to the jackpot board of frame 0 (the loop: the next word is 'Two point oh four billion dollars') | (none new) |

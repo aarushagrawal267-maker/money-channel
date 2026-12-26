@@ -1,0 +1,68 @@
+{
+ "id": "138_lottery_cash_value",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "usd",
+ "tail": 1.2,
+ "title": "Powerball Lump Sum vs Annuity: $2.04B Was Really $997.6M",
+ "description": "Powerball lump sum vs annuity: the record $2.04 billion Powerball jackpot (the Nov 7, 2022 drawing) had a cash value of $997.6 million, and the winner took the cash, less than half the headline. The advertised jackpot is the annuity: 30 payments over 29 years, each 5% bigger than the last. The cash value is the money in the prize pool on draw day, the amount that, invested, would fund those 30 payments. With a top federal income tax rate of 37%, roughly $630 million would be left, and the odds of winning the jackpot are 1 in 292,201,338.\n\nThe lesson: turn big numbers into today's cash before you get excited.\n\nNotes: both prize figures are before taxes. \"Roughly $630 million\" = $997.6 million x (1 - 0.37) = $628.5 million: the top 2026 federal rate (also 37% in 2023, when the prize was claimed) applied to all of it, federal only, before any deduction, no state tax; the real federal bill would be a little lower, because income in the lower brackets is taxed at less than 37%. $997.6 million / $2.04 billion = 48.9%. In the video the columns are drawn to scale; the 30 annuity payments are drawn as bars that grow 5% a year (the 30th is about 4.1 times the first).\n\nSources:\n- Powerball, draw result for Nov 7, 2022 (estimated jackpot $2.04 billion, cash value $997.6 million): https://www.powerball.com/draw-result?gc=powerball&date=2022-11-07\n- California Lottery, \"CA Lottery Announces Sole Winner of Record-Breaking $2.04 Billion Jackpot\" (Feb 14, 2023): https://www.powerball.com/ca-lottery-announces-sole-winner-of-record-breaking-2.04-billion-powerball-jackpot\n- CBS News Los Angeles, \"Edwin Castro announced as $2.04 billion Powerball jackpot winner\" (Feb 14, 2023): https://www.cbsnews.com/losangeles/news/edwin-castro-announced-as-2-04-billion-powerball-jackpot-winner/\n- Powerball, prize chart (30 graduated payments over 29 years; odds 1 in 292,201,338 per $2 play; accessed Dec 26, 2026): https://www.powerball.com/powerball-prize-chart\n- Powerball, FAQs (annuity payments rise 5% a year; what the cash value is; accessed Dec 26, 2026): https://www.powerball.com/faqs\n- The Hill (WGHP), \"Annuity or lump sum? Calculating how much a $1.9 billion Powerball win is worth\" (Nov 7, 2022): https://news.yahoo.com/annuity-lump-sum-calculating-much-174515536.html\n- IRS, IR-2025-103, tax year 2026 inflation adjustments (top rate 37%; Oct 9, 2025): https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\n- AP via PBS NewsHour, \"A look at the 10 largest U.S. lottery jackpots ever won\" (Dec 16, 2025): https://www.pbs.org/newshour/nation/a-look-at-the-10-largest-u-s-lottery-jackpots-ever-won\n\nImages: everything is drawn for this video; no photos used. Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#powerball #lottery #personalfinance #moneymath #lumpsum",
+ "tags": [
+  "powerball lump sum vs annuity",
+  "lottery lump sum vs annuity",
+  "powerball cash value",
+  "2.04 billion powerball",
+  "biggest lottery jackpot",
+  "lottery taxes",
+  "powerball annuity explained",
+  "lump sum or annuity",
+  "present value",
+  "money math",
+  "personal finance",
+  "powerball odds"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Powerball, pago único o anualidad: $2.04B eran $997.6M",
+   "summary": "El récord de $2.04 mil millones del Powerball (sorteo del 7 de noviembre de 2022) tenía un valor en efectivo de $997.6 millones, y el ganador eligió el efectivo: menos de la mitad del titular. El premio anunciado es la anualidad: 30 pagos en 29 años, cada uno 5% mayor que el anterior. Con la tasa federal máxima del 37%, quedarían unos $630 millones. Probabilidad de ganar: 1 entre 292,201,338. Lección: convierte las cifras grandes en efectivo de hoy antes de emocionarte."
+  },
+  "pt": {
+   "title": "Powerball à vista ou anuidade: $2,04 bi eram $997,6 mi",
+   "summary": "O recorde de $2,04 bilhões da Powerball (sorteio de 7 de novembro de 2022) valia $997,6 milhões à vista, e o ganhador escolheu o dinheiro à vista: menos da metade da manchete. O prêmio anunciado é a anuidade: 30 pagamentos em 29 anos, cada um 5% maior que o anterior. Com a alíquota federal máxima de 37%, sobrariam cerca de $630 milhões. Chance de ganhar: 1 em 292.201.338. Lição: transforme números grandes em dinheiro de hoje antes de se empolgar."
+  },
+  "hi": {
+   "title": "Powerball एकमुश्त या किस्तें: $2.04B असल में $997.6M",
+   "summary": "Powerball का रिकॉर्ड $2.04 अरब जैकपॉट (7 नवंबर 2022 का ड्रॉ) नकद में $997.6 मिलियन का था, और विजेता ने नकद चुना: सुर्ख़ी के आधे से भी कम। विज्ञापित जैकपॉट किस्तों (annuity) वाला है: 29 साल में 30 भुगतान, हर भुगतान पिछले से 5% बड़ा। 37% की सबसे ऊँची संघीय टैक्स दर पर करीब $630 मिलियन बचते। जीतने की संभावना: 292,201,338 में 1। सीख: उत्साहित होने से पहले बड़ी रकम को आज की नकदी में बदलकर देखें।"
+  },
+  "id": {
+   "title": "Powerball Tunai vs Anuitas: $2,04 Miliar Cuma $997,6 Juta",
+   "summary": "Jackpot rekor Powerball $2,04 miliar (undian 7 November 2022) bernilai tunai $997,6 juta, dan pemenangnya memilih tunai: kurang dari separuh angka di berita. Jackpot yang diiklankan adalah anuitas: 30 pembayaran selama 29 tahun, masing-masing 5% lebih besar dari sebelumnya. Dengan tarif pajak federal tertinggi 37%, tersisa sekitar $630 juta. Peluang menang: 1 banding 292.201.338. Pelajaran: ubah angka besar menjadi uang tunai hari ini sebelum terlalu senang."
+  },
+  "de": {
+   "title": "Powerball bar oder Rente? 2,04 Mrd. $ waren 997,6 Mio. $",
+   "summary": "Der Rekord-Jackpot von 2,04 Mrd. $ (Powerball-Ziehung vom 7. November 2022) war in bar 997,6 Mio. $ wert, und der Gewinner nahm das Geld sofort: weniger als die Hälfte der Schlagzeile. Der beworbene Jackpot ist die Rente: 30 Zahlungen über 29 Jahre, jede 5 % größer als die vorige. Beim US-Spitzensteuersatz von 37 % blieben rund 630 Mio. $. Gewinnchance: 1 zu 292.201.338. Die Lehre: Rechne große Zahlen in heutiges Bargeld um, bevor du dich freust."
+  },
+  "fr": {
+   "title": "Powerball : capital ou rente ? 2,04 Md$ valaient 997,6 M$",
+   "summary": "Le jackpot record de 2,04 milliards de dollars (tirage Powerball du 7 novembre 2022) valait 997,6 millions en capital, et le gagnant a pris le capital : moins de la moitié du gros titre. Le jackpot annoncé est la rente : 30 versements sur 29 ans, chacun 5 % plus élevé que le précédent. Au taux fédéral maximal de 37 %, il resterait environ 630 millions. Chances de gagner : 1 sur 292 201 338. La leçon : convertissez les grands chiffres en argent d'aujourd'hui avant de vous emballer."
+  }
+ },
+ "sources": [
+  "Powerball, draw result for Nov 7, 2022 (estimated jackpot $2.04 billion, cash value $997.6 million): https://www.powerball.com/draw-result?gc=powerball&date=2022-11-07",
+  "California Lottery, \"CA Lottery Announces Sole Winner of Record-Breaking $2.04 Billion Jackpot\" (Feb 14, 2023): https://www.powerball.com/ca-lottery-announces-sole-winner-of-record-breaking-2.04-billion-powerball-jackpot",
+  "CBS News Los Angeles, \"Edwin Castro announced as $2.04 billion Powerball jackpot winner\" (Feb 14, 2023): https://www.cbsnews.com/losangeles/news/edwin-castro-announced-as-2-04-billion-powerball-jackpot-winner/",
+  "Powerball, prize chart (30 graduated payments over 29 years; odds 1 in 292,201,338 per $2 play; accessed Dec 26, 2026): https://www.powerball.com/powerball-prize-chart",
+  "Powerball, FAQs (annuity payments rise 5% a year; what the cash value is; accessed Dec 26, 2026): https://www.powerball.com/faqs",
+  "The Hill (WGHP), \"Annuity or lump sum? Calculating how much a $1.9 billion Powerball win is worth\" (Nov 7, 2022): https://news.yahoo.com/annuity-lump-sum-calculating-much-174515536.html",
+  "IRS, IR-2025-103, tax year 2026 inflation adjustments (top rate 37%; Oct 9, 2025): https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+  "AP via PBS NewsHour, \"A look at the 10 largest U.S. lottery jackpots ever won\" (Dec 16, 2025): https://www.pbs.org/newshour/nation/a-look-at-the-10-largest-u-s-lottery-jackpots-ever-won"
+ ],
+ "thumbnail": {
+  "big": "$2.04 BILLION?",
+  "line": "What was it really worth?",
+  "color": "gold"
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 0.655,
+ "music": "audio/score.wav (synthesised by make_score.py: a warm pad in E minor, a pulsing synth bass, a glitter of bell tones, drum rolls into the two reveals, an empty-studio room tone)"
+}

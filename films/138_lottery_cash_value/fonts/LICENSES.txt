@@ -1,0 +1,8 @@
+fig.ttf: Anton Regular, Vernon Adams, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf (figures, the question)
+sign.ttf: Bungee Regular, David Jonathan Ross, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bungee/Bungee-Regular.ttf (marquee sign headings)
+label.ttf: Asap Condensed ExtraBold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-ExtraBold.ttf (labels)
+noteb.ttf: Asap Condensed Bold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-Bold.ttf (notes, the fixed lines)
+note.ttf: Asap Condensed SemiBold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-SemiBold.ttf (small notes)
+The LED dot-matrix figures are drawn dot by dot in scene.py (a 5 x 7 grid per character, no font file).
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

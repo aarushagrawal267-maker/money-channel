@@ -1,0 +1,190 @@
+{
+ "title": "Powerball Lump Sum vs Annuity: $2.04B Was Really $997.6M",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$2.04 billion. The record Powerball jackpot.",
+     "spoken": "Two point oh four billion dollars: the record Powerball jackpot.",
+     "hero": "frame 0, THE DRAW STUDIO AFTER THE BROADCAST: a glossy black set panel in a ring of chasing marquee bulbs; ADVERTISED JACKPOT over an amber LED dot-matrix board reading $2.04 BILLION (lit at frame 0), the question WHAT WAS IT REALLY WORTH?, and a CASH VALUE row waiting as $???.? on dark LEDs",
+     "typed": "ADVERTISED JACKPOT · U.S. RECORD · NOV 7, 2022 DRAW · $2.04 BILLION · WHAT WAS IT REALLY WORTH? · CASH VALUE $???.?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_cash",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Its real cash value? $997.6 million.",
+     "spoken": "Its real cash value? Nine hundred ninety-seven point six million.",
+     "hero": "the CASH VALUE row: the green LEDs light $997.6 MILLION whole on 'Nine' (placeholder until then); BEFORE TAXES",
+     "typed": "$997.6 MILLION · CASH VALUE · BEFORE TAXES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_draw",
+   "lines": [
+    {
+     "id": 3,
+     "text": "One California ticket won. The winner took the cash.",
+     "spoken": "One California ticket won. The winner took the cash.",
+     "hero": "the draw: six numbered balls roll into a tray (10 33 41 47 56, Powerball 10), NOV 7, 2022; 1 WINNING TICKET · CALIFORNIA; PAYOUT CHOSEN: two lamps ANNUITY / CASH, the CASH lamp lights with a tick on 'cash'",
+     "typed": "NOV 7, 2022 DRAW · 10 33 41 47 56 10 · 1 WINNING TICKET · CALIFORNIA · PAYOUT CHOSEN · ANNUITY · CASH · CALIFORNIA LOTTERY, FEB 14, 2023",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_annuity",
+   "lines": [
+    {
+     "id": 4,
+     "text": "The headline was the annuity: 30 payments over 29 years,",
+     "spoken": "The headline was the annuity: thirty payments over twenty-nine years,",
+     "hero": "the annuity: THE HEADLINE = THE ANNUITY; thirty amber bars light one after another, each taller than the last (to scale), YEAR 0 ... YEAR 29; 30 PAYMENTS · ACROSS 29 YEARS",
+     "typed": "THE HEADLINE = THE ANNUITY · 30 PAYMENTS · ACROSS 29 YEARS · YEAR 0 · YEAR 29",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_step",
+   "lines": [
+    {
+     "id": 5,
+     "text": "each one 5% bigger than the last.",
+     "spoken": "each one five percent bigger than the last.",
+     "hero": "+5% ticks hop along the bar tops; EACH ONE +5% lands on 'five'; the rule's source",
+     "typed": "+5% · EACH ONE · POWERBALL.COM PRIZE RULES (2026)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_pool",
+   "lines": [
+    {
+     "id": 6,
+     "text": "The cash value is what's in the prize pool on draw day.",
+     "spoken": "The cash value is what's in the prize pool on draw day.",
+     "hero": "to scale: the thirty payments stacked into one tall amber column ALL 30 PAYMENTS $2.04B; beside it the green CASH VALUE column rises to 48.9% of its height: HELD IN THE POOL ON NOV 7, 2022",
+     "typed": "ALL 30 PAYMENTS · $2.04B · CASH VALUE · $997.6M · HELD IN THE POOL · ON NOV 7, 2022 · DRAWN TO SCALE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_invest",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Invested for 29 years, it would pay all 30.",
+     "spoken": "Invested for twenty-nine years, it would pay all thirty.",
+     "hero": "an arrow climbs from the cash column's top to the top of the stack: + 29 YEARS OF INTEREST; the thirty segments flash bottom to top on 'all thirty'",
+     "typed": "+ 29 YEARS OF INTEREST · = ALL 30 PAYMENTS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_half",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Less than half the headline.",
+     "spoken": "Less than half the headline.",
+     "hero": "a dashed HALF line across the stack at half its height: the cash column stops just under it; UNDER HALF · 48.9% OF $2.04B",
+     "typed": "HALF · UNDER HALF · 48.9% OF $2.04B",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_tax",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Then federal income tax, with a top rate of 37%.",
+     "spoken": "Then federal income tax, with a top rate of thirty-seven percent.",
+     "hero": "push in on the cash column: its top 37% turns red and hatched; 37% TOP FEDERAL RATE · IRS, TAX YEAR 2026",
+     "typed": "37% · TOP FEDERAL RATE · IRS · TAX YEAR 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_left",
+   "lines": [
+    {
+     "id": 10,
+     "text": "At that rate, roughly $630 million would be left.",
+     "spoken": "At that rate, roughly six hundred thirty million would be left.",
+     "hero": "the red slice falls away; the column that is left, ≈ $630M (to scale), with ROUGHLY · FEDERAL ONLY and the arithmetic",
+     "typed": "≈ $630M · LEFT · ROUGHLY · FEDERAL ONLY · 997.6 × (1 − 0.37) = 628.5",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_odds",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The odds of winning? 1 in 292 million.",
+     "spoken": "The odds of winning? One in two hundred ninety-two million.",
+     "hero": "a clear acrylic ball drum tumbling white balls; an LED board ODDS OF THE JACKPOT · 1 IN 292,201,338 (lights on 'One'); PER $2 PLAY · POWERBALL PRIZE CHART (2026)",
+     "typed": "ODDS OF THE JACKPOT · 1 IN · 292,201,338 · PER $2 PLAY · POWERBALL PRIZE CHART (2026)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Lesson: turn big numbers into today's cash before you get excited.",
+     "spoken": "Lesson: turn big numbers into today's cash before you get excited.",
+     "hero": "the lesson on a marquee sign: LESSON; BIG NUMBER $2.04B (dim) -> TODAY'S CASH $997.6M (green); EDUCATION, NOT FINANCIAL ADVICE",
+     "typed": "LESSON · BIG NUMBER · $2.04B · TODAY'S CASH · $997.6M · EDUCATION, NOT FINANCIAL ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Even when the headline says...",
+     "spoken": "Even when the headline says...",
+     "hero": "a wide pull-back over the studio, then home to the jackpot board of frame 0 (the loop: the next word is 'Two point oh four billion dollars')",
+     "typed": "(none new)",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Currency: US dollars, nominal, before taxes unless said.",
+  "Lines 1-2 (and the hook): Powerball, draw result for Mon, Nov 7, 2022 (powerball.com, accessed 26 Dec 2026): 'Estimated Jackpot: $2.04 Billion  Cash Value: $997.6 Million', jackpot winners: CA: https://www.powerball.com/draw-result?gc=powerball&date=2022-11-07. On screen: ADVERTISED JACKPOT, U.S. RECORD, NOV 7, 2022 DRAW. Confirmed by the California Lottery release of 14 Feb 2023 (record-breaking $2.04 billion jackpot; cash value $997.6 million) and CBS News Los Angeles, 14 Feb 2023 ('The overall jackpot was $2.04 billion, the largest lottery jackpot in U.S. history. Castro opted for the lump sum payment of $997.6 million.'): https://www.cbsnews.com/losangeles/news/edwin-castro-announced-as-2-04-billion-powerball-jackpot-winner/. 'Record': AP's list of the 10 largest U.S. lottery jackpots (PBS NewsHour, 16 Dec 2025) has '$2.04 billion, Powerball, Nov. 7, 2022' first: https://www.pbs.org/newshour/nation/a-look-at-the-10-largest-u-s-lottery-jackpots-ever-won; the larger 2025-2026 jackpots found were $1.817 billion (24 Dec 2025) and $1.04 billion (2026), and powerball.com showed the next jackpot at $113 million on 26 Dec 2026, so it is still the record when the film airs (6 Jan 2027). 'Real cash value' = the cash value option, before taxes (Powerball FAQs: 'Both advertised prize options are prior to federal and jurisdictional taxes').",
+  "Line 3: California Lottery release 'CA Lottery Announces Sole Winner of Record-Breaking $2.04 Billion Jackpot', Sacramento, 14 Feb 2023 (published on powerball.com): 'the only winner of the record-breaking $2.04 billion Powerball jackpot, which was hit with a single winning ticket sold in Los Angeles County'; 'he had the choice to receive his winnings via the lump sum or 30 annual payments. Castro elected to take the cash value of his prize money, totaling $997.6 million.': https://www.powerball.com/ca-lottery-announces-sole-winner-of-record-breaking-2.04-billion-powerball-jackpot. Draw date and winning numbers (10 33 41 47 56, Powerball 10): the draw result page above. The winner is not named on screen or in the voice.",
+  "Line 4: Powerball prize chart (undated, accessed 26 Dec 2026): 'Jackpot winners may choose to receive their prize as an annuity, paid in 30 graduated payments over 29 years, or a lump-sum payment.': https://www.powerball.com/powerball-prize-chart. 'The headline was the annuity': the advertised jackpot is the annuity prize (Powerball FAQs: 'the estimated jackpot annuity prize'; 'The advertised jackpot annuity and cash value are estimates').",
+  "Line 5: Powerball FAQs (undated, accessed 26 Dec 2026): 'A jackpot winner who selects the annuity will receive one immediate payment followed by 29 annual payments that increase by 5% each year.': https://www.powerball.com/faqs. The same rule in Nov 2022: The Hill (WGHP; on Yahoo News), 'Annuity or lump sum? Calculating how much a $1.9 billion Powerball win is worth', 7 Nov 2022: 'Each payment is supposed to be 5% larger than the last.': https://news.yahoo.com/annuity-lump-sum-calculating-much-174515536.html (the lead said USA Today; the page's provider is The Hill). The 30 bars are drawn to scale: bar k is 1.05^k of the first, the 30th = 4.12 x the first (asserted; no dollar figure shown for any one payment).",
+  "Line 6: Powerball FAQs: 'The cash value option, in general, is the amount of money required to be in the jackpot prize pool, on the day of the drawing, to fund the estimated jackpot annuity prize.' The columns are drawn to one scale: the stack of the 30 graduated payments = $2.04 billion; the cash column = 997.6 / 2040 = 48.9% of its height (asserted).",
+  "Line 7: Powerball FAQs: the cash value is the amount required on the day of the drawing 'to fund the estimated jackpot annuity prize'; 'The annuity factor, or the cost to fund an annuity prize ... is made up of interest rates for securities purchased to fund prize payments.' So the cash, invested (in securities) over the 29 years, pays the 30 payments. On screen: + 29 YEARS OF INTEREST, = ALL 30 PAYMENTS.",
+  "Line 8: $997.6 million / $2.04 billion = 0.489 = 48.9%, less than half (asserted in facts.py). On screen: HALF (a dashed line at half the stack), UNDER HALF, 48.9% OF $2.04B.",
+  "Line 9: IRS news release IR-2025-103, 9 Oct 2025: 'For tax year 2026, the top tax rate remains 37% for individual single taxpayers with incomes greater than $640,600 ($768,700 for married couples filing jointly).': https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill. The top rate was also 37% for tax year 2023, when the prize was claimed (IRS IR-2022-182, 18 Oct 2022): https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023. On screen: 37% TOP FEDERAL RATE, IRS, TAX YEAR 2026. The red slice is 37% of the cash column's height.",
+  "Line 10: computed, federal only, before any deduction, and an upper bound (income in the lower brackets is taxed at less than 37%): $997.6 million x (1 - 0.37) = $628.5 million, said and shown as 'roughly $630 million' (asserted: |628.5 - 630| < 2). State tax not included (California does not tax state lottery prizes; not said in the film). On screen: ≈ $630M, ROUGHLY, FEDERAL ONLY, 997.6 × (1 − 0.37) = 628.5. The column left is 30.8% of the stack's height (asserted).",
+  "Line 11: Powerball prize chart (accessed 26 Dec 2026): 'Grand Prize 1 in 292,201,338.00'; 'The odds presented here are based on a $2 play': https://www.powerball.com/powerball-prize-chart. CBS News Los Angeles (14 Feb 2023) gave the odds for this jackpot as '1 in 292.2 million' (same game matrix). Spoken 'one in two hundred ninety-two million' (292,201,338 rounded down to whole millions); on screen 1 IN 292,201,338, PER $2 PLAY, POWERBALL PRIZE CHART (2026).",
+  "Line 12: the lesson (no new fact): the headline was $2.04 billion, today's cash $997.6 million (lines 1-2). Education only, not financial advice (on screen).",
+  "Line 13: the loop line (no fact): 'Even when the headline says...' flows into line 1, 'Two point oh four billion dollars'.",
+  "Not used: the winner's name (public in the California Lottery release; not needed), the payment amounts (implied first payment about $30.7M and last about $126.4M, computed in facts.py only), state taxes, the ticket's retailer bonus."
+ ]
+}
