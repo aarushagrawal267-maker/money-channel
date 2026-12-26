@@ -65,7 +65,7 @@
   ],
   "related_long": null,
   "why_it_should_work": "A famous-product failure with the twist and the number in the first line, the exact format that won last week, and instantly recognisable to the US audience.",
-  "scheduling_note": "Keep at least a week from buffett_coke_dividend (both Coca-Cola).",
+  "scheduling_note": "Buffett's Coca-Cola dividend Short airs six days later (Sun 10 Jan): keep the two clearly different (this one is the 1985 formula flop, no dividends).",
   "planned_id": "132",
   "planned_slot_ist": "2027-01-04T06:30"
  },
@@ -206,8 +206,8 @@
   "related_long": null,
   "why_it_should_work": "Famous Indian product, a near-death twist and a 40x comeback number, the turnaround format the analytics favour.",
   "scheduling_note": "Eicher's Q4 filing gives 10,02,893; use the company release figure and its date label.",
-  "planned_id": "145",
-  "planned_slot_ist": "2027-01-08T18:30"
+  "planned_id": "144",
+  "planned_slot_ist": "2027-01-08T06:30"
  },
  {
   "slug": "ferrari_profit_per_car",
@@ -340,8 +340,8 @@
   "related_long": null,
   "why_it_should_work": "A product everyone has an opinion about, a comeback twist and two clean numbers.",
   "scheduling_note": "Some outlets say $185 million loss; use the company's $183.6 million.",
-  "planned_id": "150",
-  "planned_slot_ist": "2027-01-10T06:30"
+  "planned_id": "146",
+  "planned_slot_ist": "2027-01-08T22:30"
  },
  {
   "slug": "lottery_cash_value",
@@ -410,8 +410,8 @@
   "related_long": null,
   "why_it_should_work": "One myth and one rule, the format that held 99% in the old Rule of 72 Short, and timely while 2026 returns are filed in early 2027.",
   "scheduling_note": "Keep 14+ days from tax_refund_3366.",
-  "planned_id": "144",
-  "planned_slot_ist": "2027-01-08T06:30"
+  "planned_id": "145",
+  "planned_slot_ist": "2027-01-08T18:30"
  },
  {
   "slug": "social_security_62_vs_70",
@@ -467,9 +467,9 @@
   ],
   "related_long": "L011_buffett",
   "why_it_should_work": "Feeds the Buffett long film with a fresh angle (not 'rich after 52') and is money math like the dividends-vs-buybacks Short that held 62.7%.",
-  "scheduling_note": "On-screen disclaimer (returns shown); never imply buying Coca-Cola.",
-  "planned_id": "142",
-  "planned_slot_ist": "2027-01-07T18:30"
+  "scheduling_note": "On-screen disclaimer (returns shown); never imply buying Coca-Cola. The New Coke Short airs six days earlier (Mon 4 Jan): do not retell New Coke here.",
+  "planned_id": "150",
+  "planned_slot_ist": "2027-01-10T06:30"
  },
  {
   "slug": "nikkei_34_years",
@@ -662,8 +662,8 @@
   "related_long": null,
   "why_it_should_work": "A founder story with a documented, odd-looking number and a usable lesson about iteration, without myths.",
   "scheduling_note": "Sits right before the Nike long film (Fri 23:30 IST): founder audience. Sources differ on DC01 month (Jan, May or July 1993); say 1993.",
-  "planned_id": "146",
-  "planned_slot_ist": "2027-01-08T22:30"
+  "planned_id": "142",
+  "planned_slot_ist": "2027-01-07T18:30"
  },
  {
   "slug": "penny_doubling_30_days",
