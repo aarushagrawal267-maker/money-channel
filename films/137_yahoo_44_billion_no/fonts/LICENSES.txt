@@ -1,0 +1,8 @@
+fig.ttf: Cinzel, Black (wght 900) static instance made with fontTools.varLib.instancer from the variable font, Natanael Gama, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf (figures, the question: gilt lettering)
+head.ttf: Cinzel, Bold (wght 700) static instance of the same variable font, SIL Open Font License 1.1 (headings)
+label.ttf: Fira Sans Extra Condensed ExtraBold, Carrois Apostrophe / Mozilla, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/firasansextracondensed/FiraSansExtraCondensed-ExtraBold.ttf (labels)
+noteb.ttf: Fira Sans Extra Condensed Bold, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/firasansextracondensed/FiraSansExtraCondensed-Bold.ttf (notes, the fixed lines)
+note.ttf: Fira Sans Extra Condensed SemiBold, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/firasansextracondensed/FiraSansExtraCondensed-SemiBold.ttf (document body)
+script.ttf: Pinyon Script, Nicole Fally, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/pinyonscript/PinyonScript-Regular.ttf (lot-card flourishes)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

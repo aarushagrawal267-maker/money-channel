@@ -1,0 +1,191 @@
+{
+ "title": "Why Did Yahoo Say No to $44.6 Billion From Microsoft?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$44.6 billion. Microsoft offered it for Yahoo.",
+     "spoken": "Forty-four point six billion dollars. Microsoft offered it for Yahoo.",
+     "hero": "frame 0, THE SALEROOM AFTER HOURS: a black-glass bid board in a gilt frame under a brass picture light, the question WHY DID YAHOO SAY NO TO and $44.6 BILLION? in gold leaf; a shine runs over the figure on 'Forty-four'",
+     "typed": "WHY DID YAHOO SAY NO TO $44.6 BILLION? · MICROSOFT'S OFFER · FEB 1, 2008",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_no",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Yahoo said no. Nine years later, its core business sold for a tenth.",
+     "spoken": "Yahoo said no. Nine years later, its core business sold for a tenth.",
+     "hero": "under the board: a NO stamp on 'no'; two gilt bars to scale, the 2008 offer full width and the 2017 sale of the core one tenth as long; 1/10 lands on 'tenth'",
+     "typed": "NO · 2008 OFFER · 2017: THE CORE BUSINESS SOLD · 1/10 · BARS TO SCALE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_bid",
+   "lines": [
+    {
+     "id": 3,
+     "text": "February 2008: $31 a share, a 62% premium.",
+     "spoken": "February two thousand eight: thirty-one dollars a share, a sixty-two percent premium.",
+     "hero": "a bidder's paddle MICROSOFT · $31 PER SHARE (placeholder until 'thirty-one'); beside it two gilt columns to ratio, YAHOO'S CLOSE JAN 31, 2008 and THE OFFER, 1.62 times as tall; +62% lands on 'sixty-two'",
+     "typed": "FEB 1, 2008 · $31 PER SHARE · HALF CASH, HALF STOCK · +62% · OVER YAHOO'S JAN 31, 2008 CLOSE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_reply",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Yahoo's board said the offer substantially undervalued Yahoo.",
+     "spoken": "Yahoo's board said the offer substantially undervalued Yahoo.",
+     "hero": "Yahoo's 11 Feb 2008 press release (a recreation: the real headline and dateline, grey rows) in a gilt frame; SUBSTANTIALLY UNDERVALUES highlighted in gold on 'substantially'",
+     "typed": "FEB 11, 2008 · RECREATION, HEADLINE AS PUBLISHED",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_raise",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Even $33 wasn't enough.",
+     "spoken": "Even thirty-three dollars wasn't enough.",
+     "hero": "a second paddle $33 PER SHARE rises (placeholder until 'thirty-three'); a WITHDRAWN stamp lands across it on 'enough'; both sides' words in small type: Microsoft's letter IT HAS PROVEN INSUFFICIENT, Yahoo: UNDERVALUED THE COMPANY",
+     "typed": "$33 PER SHARE · WITHDRAWN · MAY 3, 2008 · MICROSOFT: “IT HAS PROVEN INSUFFICIENT” · YAHOO: “UNDERVALUED THE COMPANY”",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_google",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Then ad money poured into Google, and Yahoo's revenue fell.",
+     "spoken": "Then ad money poured into Google, and Yahoo's revenue fell.",
+     "hero": "four gilt columns to one scale: Google ad revenue 2008 and 2016 rise on 'Google' ($21.1B, $79.4B); Yahoo revenue 2008 and 2016 ($7.2B, $5.2B) on 'revenue' and 'fell'",
+     "typed": "GOOGLE AD REVENUE · YAHOO REVENUE · 2008 · 2016 · $21.1B · $79.4B · $7.2B · $5.2B · TO SCALE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_verizon",
+   "lines": [
+    {
+     "id": 7,
+     "text": "In 2016, Verizon agreed to pay $4.83 billion.",
+     "spoken": "In twenty sixteen, Verizon agreed to pay four point eight three billion.",
+     "hero": "the gold-leaf panel: 446 empty leaf places in a gilt frame (1 LEAF = $100 MILLION); 48.3 leaves are laid on 'four point eight three' and $4.83 BILLION lands; FOR YAHOO'S OPERATING BUSINESS · JUL 2016",
+     "typed": "VERIZON · $4.83 BILLION · FOR YAHOO'S OPERATING BUSINESS · JUL 2016 · 1 LEAF = $100 MILLION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_breach",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Two data breaches came out. $350 million came off.",
+     "spoken": "Two data breaches came out. Three hundred fifty million came off.",
+     "hero": "2 DATA BREACHES, DISCLOSED 2016 on 'breaches'; 3.5 leaves lift off the panel and fall; −$350 MILLION lands on 'three hundred'",
+     "typed": "2 DATA BREACHES · DISCLOSED 2016 · −$350 MILLION · FEB 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_sold",
+   "lines": [
+    {
+     "id": 9,
+     "text": "June 2017: sold, for $4.48 billion.",
+     "spoken": "June twenty seventeen: sold, for four point four eight billion.",
+     "hero": "a gavel strikes its block on 'sold'; $4.83 is struck through and $4.48 BILLION lands on 'four point four eight'; SOLD · JUN 13, 2017; 44.8 leaves",
+     "typed": "SOLD · JUN 13, 2017 · $4.48 BILLION · 44.8 LEAVES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_stakes",
+   "lines": [
+    {
+     "id": 10,
+     "text": "That price left out Yahoo's Asian stakes.",
+     "spoken": "That price left out Yahoo's Asian stakes.",
+     "hero": "the camera pulls back over the whole panel: 44.8 gold leaves in 446 places = MICROSOFT'S 2008 OFFER, 446 LEAVES, about 1/10; a lot card under it: NOT IN THE PRICE: STAKES IN ALIBABA AND YAHOO JAPAN, KEPT (RENAMED ALTABA)",
+     "typed": "MICROSOFT'S 2008 OFFER: 446 LEAVES · ≈ 1/10 · NOT IN THE PRICE · STAKES IN ALIBABA AND YAHOO JAPAN · KEPT BY ALTABA",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Lesson: a business is worth its future cash, not its past headlines.",
+     "spoken": "Lesson: a business is worth its future cash, not its past headlines.",
+     "hero": "THE LESSON on an engraved brass plaque: two rows, a gold coin stack WORTH: CASH TO COME (lit) and NOT: OLD HEADLINES (struck)",
+     "typed": "THE LESSON · VALUE = CASH TO COME · NOT OLD HEADLINES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_bet",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Thinking you're worth more is a bet, not a fact.",
+     "spoken": "Thinking you're worth more is a bet, not a fact.",
+     "hero": "an auction estimate tag “WORTH MORE”: A BET (gold, on 'bet'); A FACT struck through (on 'fact')",
+     "typed": "“WORTH MORE” · A BET · A FACT (struck) · EDUCATION, NOT ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "And Yahoo bet against...",
+     "spoken": "And Yahoo bet against...",
+     "hero": "the camera pulls back over the saleroom wall and glides to the bid board, $44.6 BILLION? (loops into 'Forty-four point six billion dollars')",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (SEC EDGAR and news.microsoft.com with curl, HTTP 200; the lead's CNBC article answers 403 here, so the closing is confirmed by Reuters/Fortune of the same day and by the SEC filings). Every number shown or spoken is a constant in facts.py with its source; computed numbers are asserted there.",
+  "Line 1 (and the hook): Microsoft news release 'Microsoft Proposes Acquisition of Yahoo! for $31 per Share' (1 Feb 2008): https://news.microsoft.com/source/2008/02/01/microsoft-proposes-acquisition-of-yahoo-for-31-per-share/: 'per share consideration of $31 representing a total equity value of approximately $44.6 billion' (one-half cash, one-half Microsoft stock). Confirmed by Microsoft statement of 11 Feb 2008 responding to Yahoo's rejection, filed with the SEC as a Form 425 exhibit (repeats $31, about $44.6 billion, 62%): https://www.sec.gov/Archives/edgar/data/0001011006/000095012308001445/y48607exv99w1.htm. On screen: MICROSOFT'S OFFER · FEB 1, 2008.",
+  "Line 2: Yahoo's board rejected the offer on 11 Feb 2008 (Yahoo! press release 'Yahoo! Board of Directors Says Microsoft's Proposal Substantially Undervalues Yahoo!' (11 Feb 2008, 8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/1011006/000095013408002131/f37925exv99w1.htm). 'Nine years later': the Verizon sale closed on 13 Jun 2017 (9.4 years after 1 Feb 2008; Altaba Inc. (formerly Yahoo!) Form 8-K (filed 19 Jun 2017): https://www.sec.gov/Archives/edgar/data/1011006/000119312517206955/d389206d8k.htm). 'A tenth': $4.48 billion / $44.6 billion = 0.100 (asserted). The comparison is of the 2008 price for ALL of Yahoo with the 2017 price for Yahoo's operating business only; line 10 says so (the Asian stakes were not in the 2017 price). The two bars on screen are drawn to scale (ratio 0.1004).",
+  "Line 3: Microsoft news release 'Microsoft Proposes Acquisition of Yahoo! for $31 per Share' (1 Feb 2008): https://news.microsoft.com/source/2008/02/01/microsoft-proposes-acquisition-of-yahoo-for-31-per-share/: $31 a share; 'The offer represents a 62 percent premium above the closing price of Yahoo! common stock on Jan. 31, 2008.' The two columns are drawn to the ratio 1 : 1.62 (no dollar figure for the close is shown; implied about $19.1).",
+  "Line 4: Yahoo! press release 'Yahoo! Board of Directors Says Microsoft's Proposal Substantially Undervalues Yahoo!' (11 Feb 2008, 8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/1011006/000095013408002131/f37925exv99w1.htm: headline 'YAHOO! BOARD OF DIRECTORS SAYS MICROSOFT'S PROPOSAL SUBSTANTIALLY UNDERVALUES YAHOO!'; the board 'has unanimously concluded that the proposal is not in the best interests of Yahoo! and our stockholders' and 'believes that Microsoft's proposal substantially undervalues Yahoo!'. The release on screen is a recreation (listed in photos.json): only the real headline and dateline (Sunnyvale, Calif., February 11, 2008) are written; the body is grey rows.",
+  "Line 5: Microsoft news release 'Microsoft Withdraws Proposal to Acquire Yahoo!' with Steve Ballmer's letter to Jerry Yang (3 May 2008): https://news.microsoft.com/source/2008/05/03/microsoft-withdraws-proposal-to-acquire-yahoo/: Ballmer's letter: 'we conveyed our willingness to raise our offer to $33.00 per share ... Yet it has proven insufficient, as your final position insisted on Microsoft paying yet another $5 billion or more, or at least another $4 per share above our $33.00 offer'; Microsoft withdrew its proposal on 3 May 2008. Yahoo's position the same day (Yahoo! press release 'Yahoo! Issues Statement in Response to Microsoft' (3 May 2008, 8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/1011006/000089161808000244/f40484exv99w1.htm): 'our independent board and our management have been steadfast in our belief that Microsoft's offer undervalued the company'. Both are quoted on screen as each side's own words.",
+  "Line 6: revenue figures from the SEC filings (XBRL facts, US$): Google advertising revenue 2008 $21,129 million (Google Inc. Form 10-K for 2010 (filed 11 Feb 2011): https://www.sec.gov/Archives/edgar/data/1288776/000119312511032930/d10k.htm) and Google advertising revenues 2016 $79,383 million (Alphabet Inc. Form 10-K for 2016 (filed 3 Feb 2017): https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/goog10-kq42016.htm); Yahoo revenues 2008 $7,208.5 million (Yahoo! Form 10-K for 2009 (filed 26 Feb 2010): https://www.sec.gov/Archives/edgar/data/1011006/000119312510043149/d10k.htm) and 2016 $5,169.1 million (Yahoo! Form 10-K for 2016 (filed 1 Mar 2017): https://www.sec.gov/Archives/edgar/data/1011006/000119312517065791/d293630d10k.htm). Shown as $21.1B, $79.4B, $7.2B, $5.2B, four columns to one scale. 'Ad money poured into Google' = Google's ad revenue grew 3.8 times; 'Yahoo's revenue fell' = -28% (both asserted, not shown as figures). Nominal dollars.",
+  "Line 7: Yahoo! Form 8-K (filed 25 Jul 2016), Stock Purchase Agreement with Verizon of 23 Jul 2016: https://www.sec.gov/Archives/edgar/data/1011006/000119312516656036/d178500d8k.htm: 'The consideration to be paid by Verizon to Yahoo in connection with the Sale is $4,825,800,000 in cash' for Yahoo's operating business (agreement of 23 Jul 2016); shown as $4.83 BILLION · JUL 2016.",
+  "Line 8: Verizon and Yahoo joint news release 'Verizon and Yahoo amend terms of definitive agreement' (21 Feb 2017, Verizon 8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/732712/000119312517049433/d331353dex991.htm: 'agreed to reduce the price Verizon will pay to acquire Yahoo's operating business by $350 million', related to 'certain data breaches incurred by Yahoo'. 'Two data breaches' disclosed in 2016: Reuters via Fortune, 'Verizon Closes Yahoo Acquisition, Marking End of an Era' (13 Jun 2017): https://fortune.com/2017/06/13/verizon-closes-yahoo-acquisition/ ('two data breaches that Yahoo disclosed last year'). These are breaches Yahoo itself disclosed, not allegations.",
+  "Line 9: Verizon and Yahoo joint news release 'Verizon and Yahoo amend terms of definitive agreement' (21 Feb 2017, Verizon 8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/732712/000119312517049433/d331353dex991.htm: 'now valued at approximately $4.48 billion in cash, subject to closing adjustments' ($4,825.8m - $350m = $4,475.8m, asserted); Altaba Inc. (formerly Yahoo!) Form 8-K (filed 19 Jun 2017): https://www.sec.gov/Archives/edgar/data/1011006/000119312517206955/d389206d8k.htm: 'On June 13, 2017, Yahoo! Inc. completed the sale of its operating business to Verizon'; Reuters via Fortune, 'Verizon Closes Yahoo Acquisition, Marking End of an Era' (13 Jun 2017): https://fortune.com/2017/06/13/verizon-closes-yahoo-acquisition/: 'Verizon said on Tuesday it closed its $4.48 billion acquisition of Yahoo's core business'.",
+  "Line 10: Reuters via Fortune, 'Verizon Closes Yahoo Acquisition, Marking End of an Era' (13 Jun 2017): https://fortune.com/2017/06/13/verizon-closes-yahoo-acquisition/: 'the remainder of Yahoo not acquired by Verizon will be renamed Altaba, a holding company whose primary assets will be its 15.5% stake in Alibaba and a 35.5% holding in Yahoo Japan'; Altaba Inc. (formerly Yahoo!) Form 8-K (filed 19 Jun 2017): https://www.sec.gov/Archives/edgar/data/1011006/000119312517206955/d389206d8k.htm (renamed Altaba Inc. on 16 Jun 2017). On screen the stakes are named without percentages.",
+  "Gold leaf as the unit, true scale: 1 LEAF = $100 MILLION. Microsoft's offer = 446 leaves (20 rows of 22 + 6); Verizon's agreed price = 48.3 leaves (48.258); the cut = 3.5 leaves; the final price = 44.8 leaves (44.758); 44.758 / 446 = 0.1004 (all asserted). The fractional last leaf is drawn at its fraction.",
+  "Lines 11-12 (the lesson): reasoning, not a statistic. A company's value rests on the cash it can produce from now on; Yahoo's board said Microsoft's offer undervalued it, and nine years later its operating business sold for about a tenth of that offer. 'Thinking you're worth more is a bet, not a fact' generalises the lesson to the viewer. No forecast, no advice on any security.",
+  "Leads: $31 a share, about $44.6 billion, 62% premium over the 31 Jan 2008 close: confirmed (Microsoft release, 1 Feb 2008). 'Yahoo's board rejected the proposal (Yahoo letter filed with the SEC)': the lead's SEC link is Microsoft's 11 Feb 2008 statement responding to the rejection; the rejection itself is confirmed from Yahoo's own 11 Feb 2008 release (8-K). Verizon $4.48 billion, $350 million below the first agreed price after two data breaches: confirmed (8-K 25 Jul 2016: $4,825,800,000; joint release 21 Feb 2017; Altaba 8-K; Reuters/Fortune 13 Jun 2017). The lead's CNBC page answers 403 here. Added from primary sources: the $33 raise and the 3 May 2008 withdrawal (Microsoft) with Yahoo's reply; revenue 2008/2016 for Google (ads) and Yahoo (10-Ks).",
+  "Left out (true but not needed): Microsoft's later 2009 search deal with Yahoo; Marissa Mayer's resignation on the closing day; Verizon's later sale of Yahoo to Apollo (2021); Yahoo's own past market value peaks. No allegation about any person is made."
+ ]
+}

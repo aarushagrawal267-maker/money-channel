@@ -1,0 +1,125 @@
+{
+  "total_duration": 42.541,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$44.6 billion. Microsoft offered it for Yahoo.",
+      "vo": "Forty-four point six billion dollars. Microsoft offered it for Yahoo.",
+      "start": 0.3,
+      "end": 3.377,
+      "duration": 3.078
+    },
+    {
+      "id": 2,
+      "scene": "T02_no",
+      "caption": "Yahoo said no. Nine years later, its core business sold for a tenth.",
+      "vo": "Yahoo said no. Nine years later, its core business sold for a tenth.",
+      "start": 3.677,
+      "end": 6.968,
+      "duration": 3.291
+    },
+    {
+      "id": 3,
+      "scene": "T03_bid",
+      "caption": "February 2008: $31 a share, a 62% premium.",
+      "vo": "February two thousand eight: thirty-one dollars a share, a sixty-two percent premium.",
+      "start": 7.268,
+      "end": 11.626,
+      "duration": 4.358
+    },
+    {
+      "id": 4,
+      "scene": "T04_reply",
+      "caption": "Yahoo's board said the offer substantially undervalued Yahoo.",
+      "vo": "Yahoo's board said the offer substantially undervalued Yahoo.",
+      "start": 11.926,
+      "end": 14.824,
+      "duration": 2.898
+    },
+    {
+      "id": 5,
+      "scene": "T05_raise",
+      "caption": "Even $33 wasn't enough.",
+      "vo": "Even thirty-three dollars wasn't enough.",
+      "start": 15.124,
+      "end": 16.791,
+      "duration": 1.667
+    },
+    {
+      "id": 6,
+      "scene": "T06_google",
+      "caption": "Then ad money poured into Google, and Yahoo's revenue fell.",
+      "vo": "Then ad money poured into Google, and Yahoo's revenue fell.",
+      "start": 17.091,
+      "end": 19.911,
+      "duration": 2.819
+    },
+    {
+      "id": 7,
+      "scene": "T07_verizon",
+      "caption": "In 2016, Verizon agreed to pay $4.83 billion.",
+      "vo": "In twenty sixteen, Verizon agreed to pay four point eight three billion.",
+      "start": 20.211,
+      "end": 23.607,
+      "duration": 3.396
+    },
+    {
+      "id": 8,
+      "scene": "T08_breach",
+      "caption": "Two data breaches came out. $350 million came off.",
+      "vo": "Two data breaches came out. Three hundred fifty million came off.",
+      "start": 23.907,
+      "end": 27.045,
+      "duration": 3.138
+    },
+    {
+      "id": 9,
+      "scene": "T09_sold",
+      "caption": "June 2017: sold, for $4.48 billion.",
+      "vo": "June twenty seventeen: sold, for four point four eight billion.",
+      "start": 27.345,
+      "end": 30.394,
+      "duration": 3.049
+    },
+    {
+      "id": 10,
+      "scene": "T10_stakes",
+      "caption": "That price left out Yahoo's Asian stakes.",
+      "vo": "That price left out Yahoo's Asian stakes.",
+      "start": 30.694,
+      "end": 32.778,
+      "duration": 2.084
+    },
+    {
+      "id": 11,
+      "scene": "T11_lesson",
+      "caption": "Lesson: a business is worth its future cash, not its past headlines.",
+      "vo": "Lesson: a business is worth its future cash, not its past headlines.",
+      "start": 33.078,
+      "end": 37.082,
+      "duration": 4.004
+    },
+    {
+      "id": 12,
+      "scene": "T12_bet",
+      "caption": "Thinking you're worth more is a bet, not a fact.",
+      "vo": "Thinking you're worth more is a bet, not a fact.",
+      "start": 37.382,
+      "end": 39.635,
+      "duration": 2.252
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "And Yahoo bet against...",
+      "vo": "And Yahoo bet against...",
+      "start": 39.935,
+      "end": 41.341,
+      "duration": 1.406
+    }
+  ]
+}
