@@ -1,0 +1,172 @@
+{
+ "title": "US-China Trade Truce Extended to July 2027: What It Means",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "America and China just added 6 months to their trade truce.",
+     "spoken": "America and China just added six months to their trade truce.",
+     "hero": "frame 0, THE NIGHT CONTAINER TERMINAL from straight above: wet asphalt under sodium floodlights, the quay and black water at the left; MONEY NEWS badge and DEC 23, 2026, US-CHINA TARIFF TRUCE, three container roofs, +6 MONTHS painted huge in yellow road paint (a glint sweeps across on 'six'), TO JUL 10, 2027, WHAT IT MEANS FOR PRICES?",
+     "typed": "MONEY NEWS · DEC 23, 2026 · US-CHINA TARIFF TRUCE · +6 MONTHS · TO JUL 10, 2027 · ADDED TO THE TRUCE · WHAT IT MEANS FOR PRICES? · ANNOUNCED DEC 23, 2026 · CHINA CONFIRMED DEC 24, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_end",
+   "lines": [
+    {
+     "id": 2,
+     "text": "It was due to end January 10.",
+     "spoken": "It was due to end January tenth.",
+     "hero": "down the painted lane arrow to a white container roof stencilled TRUCE WAS DUE TO END; the date waits in a placeholder and lands JAN 10, 2027 on 'January'; the empty painted slots of the yard below",
+     "typed": "TRUCE WAS DUE TO END · JAN 10, 2027 · SET IN BUSAN, SOUTH KOREA, LATE 2025 · EXTENDED ONCE BEFORE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_new",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Now it runs to July 10: 181 more days.",
+     "spoken": "Now it runs to July tenth: one hundred eighty-one more days.",
+     "hero": "a red paint strike through JAN 10, 2027 on 'Now'; NOW JUL 10, 2027 lands on 'July'; the camera drops to the calendar yard: a gantry crane loads 181 containers in week rows (M-S), coloured by month, JAN 11 to JUL 10; 181 MORE DAYS lands on 'one hundred', the gold last box glows on 'days'",
+     "typed": "NOW · JUL 10, 2027 · 181 · MORE DAYS · 1 BOX = 1 DAY · JAN 11 - JUL 10, 2027 · M T W T F S S · JAN ... JUL",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_peak",
+   "lines": [
+    {
+     "id": 4,
+     "text": "In 2025, American tariffs on Chinese goods reached 145%.",
+     "spoken": "In twenty twenty-five, American tariffs on Chinese goods reached one hundred forty-five percent.",
+     "hero": "2025 PEAK at true scale: a kraft-brown container $100 long (ON $100 OF GOODS) and a red tariff container that runs out to 1.45x its length; 145% lands on 'one hundred' (AS HIGH AS, UP TO $145 TARIFF)",
+     "typed": "2025 PEAK · US TARIFFS ON CHINESE IMPORTS · AS HIGH AS · 145% · ON $100 OF GOODS · UP TO $145 TARIFF · ILLUSTRATION ON $100 · SOURCE: AP, DEC 23, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_low",
+   "lines": [
+    {
+     "id": 5,
+     "text": "The truce keeps tariffs low.",
+     "spoken": "The truce keeps tariffs low.",
+     "hero": "the red tariff container fades to a dashed outline; a yellow stamp UNDER THE TRUCE: TARIFFS KEPT LOW slams on 'low'",
+     "typed": "UNDER THE TRUCE · TARIFFS KEPT LOW",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_rare",
+   "lines": [
+    {
+     "id": 6,
+     "text": "And it eases China's limits on rare earths, used in electric vehicles.",
+     "spoken": "And it eases China's limits on rare earths, used in electric vehicles.",
+     "hero": "across the lane to an open-top container whose tarp rolls back on sacks of rare-earth ore on 'eases'; CHINA'S EXPORT LIMITS EASED; an electric car (top view) drives in on 'electric'",
+     "typed": "RARE EARTHS · CHINA'S EXPORT LIMITS · EASED · USED IN · ELECTRIC VEHICLES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_why",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Washington says it avoids unnecessary disruption to the economy.",
+     "spoken": "Washington says it avoids unnecessary disruption to the economy.",
+     "hero": "the real photo of the US Treasury building taped to the asphalt, the clerk's clipboard under it: JOINT STATEMENT, DEC 23, 2026 (a recreation), the statement's own words highlighted on 'disruption'",
+     "typed": "US TREASURY, WASHINGTON · JOINT STATEMENT · DEC 23, 2026 · SCOTT BESSENT, US TREASURY SECRETARY · JAMIESON GREER, US TRADE REP. · RECREATION · WORDS FROM THEIR STATEMENT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_you",
+   "lines": [
+    {
+     "id": 8,
+     "text": "For you: tariffs are import taxes, and they often show up in prices.",
+     "spoken": "For you: tariffs are import taxes, and they often show up in prices.",
+     "hero": "a cardboard carton with a shop price tag: PRICE, a bar split GOODS / TARIFF; the TARIFF slice turns red on 'prices'",
+     "typed": "TARIFF = A TAX ON IMPORTS · PAID BY THE IMPORTER · OFTEN PASSED ON IN PRICES · PRICE · GOODS · TARIFF · SOURCE: COUNCIL ON FOREIGN RELATIONS, NOV 4, 2025",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_frozen",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Frozen tariffs mean no new jump, at least until July.",
+     "spoken": "Frozen tariffs mean no new jump, at least until July.",
+     "hero": "a yellow bolt seal snaps onto the tariff slice on 'Frozen' and frost creeps over it; NO NEW TARIFF JUMP; UNTIL JUL 10, 2027 lands on 'July'",
+     "typed": "SEALED · NO NEW TARIFF JUMP · UNTIL JUL 10, 2027",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_risk",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The risk: Congress just passed limits on advanced chip sales to China.",
+     "spoken": "The risk: Congress just passed limits on advanced chip sales to China.",
+     "hero": "up to the gate: a dark container with a chip glyph behind a red-and-white boom barrier; HOLD stamped on 'chip'; 331-0 HOUSE VOTE DEC 21, 2026 lands on 'passed'",
+     "typed": "THE RISK · A BOX OF ADVANCED AI CHIPS · HOLD · CONGRESS PASSED LIMITS ON ADVANCED AI CHIP SALES TO CHINA · 331-0 · HOUSE VOTE · DEC 21, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_warn",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Beijing has warned of possible countermeasures.",
+     "spoken": "Beijing has warned of possible countermeasures.",
+     "hero": "the amber beacon on the barrier post starts to turn on 'warned'; BEIJING: POSSIBLE COUNTERMEASURES",
+     "typed": "BEIJING: · POSSIBLE COUNTERMEASURES · AP, DEC 23, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_holds",
+   "lines": [
+    {
+     "id": 12,
+     "text": "For now, the truce holds.",
+     "spoken": "For now, the truce holds.",
+     "hero": "the camera pulls back over the whole terminal at night (the moored ship, the stacks, every cluster), then dives back to the hook: the last 0.6 s hold the frame-0 key (the Short loops)",
+     "typed": "(no new type: the wide shot of the terminal)",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEWS (new research allowed for this film). Story week: Sat 19 - Sat 26 Dec 2026. Every number shown or spoken is a constant in facts.py with its source, URL and date; computed numbers are asserted there.",
+  "Lines 1-3: Joint statement by US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, posted on X on Wed Dec 23, 2026: 'today, the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027. This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.' (X post not reachable from this machine (HTTP 402); text as quoted by AP and AFP and reproduced in full by Breitbart, Dec 23, 2026: https://www.breitbart.com/economy/2026/12/23/scott-bessent-jameison-greer-announce-six-month-extension-of-china-trade-truce/).",
+  "Lines 1-3, 5-6, 10-11: AP, 'Trump administration says the US and China have agreed to extend their trade truce for 6 months', Dec 23, 2026 (updated Dec 24, 2026): truce extended by six months to July 10, 2027; it was set to expire Jan 10 after an earlier extension; agreed by Trump and Xi in Busan, South Korea, in late 2025; both sides agreed to keep tariff rates low and ease export restrictions, including on China's rare earth elements, used in products ranging from electric vehicles to fighter jets and missiles; China's Ministry of Commerce confirmed the six-month extension early Thursday (Dec 24); in 2025 Trump pushed tariffs on Chinese imports as high as 145%; Congress passed a bill to further restrict China's access to high-powered chips, which Trump has not yet signed, and Beijing has warned of possible countermeasures that could upset the truce. https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/ (also https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848).",
+  "Lines 1-3, 9: AFP via The Korea Times, 'US says China trade truce extended until July 10', Dec 24, 2026: the two countries agreed to extend their trade truce by six months, freezing tariff levels through July 10; Bessent on X: 'This avoids unnecessary disruption to the economy...'. https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10",
+  "Line 3, computed: days from Jan 10, 2027 to Jul 10, 2027 = 181 (date arithmetic, asserted in facts.py): the six months added are 181 days (Jan 11 ... Jul 10). On screen one container = one day, 181 containers.",
+  "Line 10: NPR (via OPB), 'Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill', Dec 21-22, 2026: the House approved the bill 331-0 on Dec 21, a day after the Senate passed it by unanimous consent; it tightens controls on exports of advanced AI chips to China; awaits the President's signature. https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+  "Line 8: Council on Foreign Relations, Benn Steil, 'Who Pays Trump's Tariffs?', Nov 4, 2025: 'U.S. Customs and Border Protection bills the U.S. importer directly ... The cost can also be passed on to U.S. consumers ... in the form of higher prices' (an estimated 55% passed on to consumers by October 2025). https://www.cfr.org/articles/who-pays-trumps-tariffs . Spoken as 'they often show up in prices' (no number).",
+  "Line 12 'For now, the truce holds': as of the announcement (Dec 23-24, 2026) and China's confirmation (AP). No forecast is made.",
+  "Not used (checked but left out): US PCE inflation for November 2026 (BEA, Dec 23, 2026: 3.8% y/y, core 3.4%), runner-up story; S&P 500 +0.8% on Dec 23 (AP via CBA newsroom); current average tariff level on Chinese goods (sources disagree after the Feb 2026 Supreme Court ruling on IEEPA tariffs), so no current rate is shown."
+ ]
+}

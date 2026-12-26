@@ -1,0 +1,7 @@
+sten.ttf: Allerta Stencil Regular, Matt McInerney, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/allertastencil/AllertaStencil-Regular.ttf (container markings, stencilled words)
+fig.ttf: Overpass Black (static instance wght 900 of the variable font, made with fontTools.varLib.instancer), Delve Withrington / Red Hat, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/overpass/Overpass%5Bwght%5D.ttf (figures painted on the quay)
+head.ttf: Saira Condensed ExtraBold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sairacondensed/SairaCondensed-ExtraBold.ttf (headings)
+noteb.ttf: Saira Condensed Bold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sairacondensed/SairaCondensed-Bold.ttf (labels)
+note.ttf: Saira Condensed SemiBold, Omnibus-Type, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sairacondensed/SairaCondensed-SemiBold.ttf (notes, the fixed line)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

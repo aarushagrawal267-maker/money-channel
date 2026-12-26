@@ -1,0 +1,116 @@
+{
+  "total_duration": 38.968,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "America and China just added 6 months to their trade truce.",
+      "vo": "America and China just added six months to their trade truce.",
+      "start": 0.3,
+      "end": 3.172,
+      "duration": 2.872
+    },
+    {
+      "id": 2,
+      "scene": "T02_end",
+      "caption": "It was due to end January 10.",
+      "vo": "It was due to end January tenth.",
+      "start": 3.472,
+      "end": 5.203,
+      "duration": 1.731
+    },
+    {
+      "id": 3,
+      "scene": "T03_new",
+      "caption": "Now it runs to July 10: 181 more days.",
+      "vo": "Now it runs to July tenth: one hundred eighty-one more days.",
+      "start": 5.503,
+      "end": 8.374,
+      "duration": 2.871
+    },
+    {
+      "id": 4,
+      "scene": "T04_peak",
+      "caption": "In 2025, American tariffs on Chinese goods reached 145%.",
+      "vo": "In twenty twenty-five, American tariffs on Chinese goods reached one hundred forty-five percent.",
+      "start": 8.674,
+      "end": 13.381,
+      "duration": 4.706
+    },
+    {
+      "id": 5,
+      "scene": "T05_low",
+      "caption": "The truce keeps tariffs low.",
+      "vo": "The truce keeps tariffs low.",
+      "start": 13.681,
+      "end": 15.266,
+      "duration": 1.585
+    },
+    {
+      "id": 6,
+      "scene": "T06_rare",
+      "caption": "And it eases China's limits on rare earths, used in electric vehicles.",
+      "vo": "And it eases China's limits on rare earths, used in electric vehicles.",
+      "start": 15.566,
+      "end": 19.502,
+      "duration": 3.936
+    },
+    {
+      "id": 7,
+      "scene": "T07_why",
+      "caption": "Washington says it avoids unnecessary disruption to the economy.",
+      "vo": "Washington says it avoids unnecessary disruption to the economy.",
+      "start": 19.802,
+      "end": 22.711,
+      "duration": 2.909
+    },
+    {
+      "id": 8,
+      "scene": "T08_you",
+      "caption": "For you: tariffs are import taxes, and they often show up in prices.",
+      "vo": "For you: tariffs are import taxes, and they often show up in prices.",
+      "start": 23.011,
+      "end": 26.369,
+      "duration": 3.358
+    },
+    {
+      "id": 9,
+      "scene": "T09_frozen",
+      "caption": "Frozen tariffs mean no new jump, at least until July.",
+      "vo": "Frozen tariffs mean no new jump, at least until July.",
+      "start": 26.669,
+      "end": 29.442,
+      "duration": 2.773
+    },
+    {
+      "id": 10,
+      "scene": "T10_risk",
+      "caption": "The risk: Congress just passed limits on advanced chip sales to China.",
+      "vo": "The risk: Congress just passed limits on advanced chip sales to China.",
+      "start": 29.742,
+      "end": 33.636,
+      "duration": 3.894
+    },
+    {
+      "id": 11,
+      "scene": "T11_warn",
+      "caption": "Beijing has warned of possible countermeasures.",
+      "vo": "Beijing has warned of possible countermeasures.",
+      "start": 33.936,
+      "end": 36.012,
+      "duration": 2.076
+    },
+    {
+      "id": 12,
+      "scene": "T12_holds",
+      "caption": "For now, the truce holds.",
+      "vo": "For now, the truce holds.",
+      "start": 36.312,
+      "end": 37.768,
+      "duration": 1.456
+    }
+  ]
+}

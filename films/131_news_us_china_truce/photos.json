@@ -1,0 +1,27 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The US Treasury building in Washington, where the joint statement came from (the Treasury Secretary)",
+   "kind": "photo",
+   "file": "P01_us_treasury_building.jpg",
+   "asset": "us_treasury_building",
+   "credit": "Supermac1961",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/72752141@N00/6785076032",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R01",
+   "what": "The clerk's clipboard with the joint statement of US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer (Dec 23, 2026): a recreation drawn in code; it quotes only the statement's own words ('avoids unnecessary disruption to the economy'); the rest is grey rows"
+  },
+  {
+   "id": "R02",
+   "what": "The shop price tag with GOODS and TARIFF parts: an illustration, not a real price split"
+  }
+ ]
+}

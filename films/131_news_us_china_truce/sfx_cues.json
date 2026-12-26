@@ -1,0 +1,172 @@
+{
+ "duration": 38.968,
+ "cues": [
+  {
+   "type": "whoosh",
+   "t": 2.972,
+   "gain": 0.3
+  },
+  {
+   "type": "drop",
+   "t": 3.222,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 4.18,
+   "gain": 0.2
+  },
+  {
+   "type": "marker",
+   "t": 5.453,
+   "gain": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 6.02,
+   "gain": 0.4
+  },
+  {
+   "type": "ticks",
+   "t": 6.09,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 6.12,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "t": 6.57,
+   "gain": 0.2
+  },
+  {
+   "type": "boom",
+   "t": 6.59,
+   "gain": 0.12
+  },
+  {
+   "type": "drop",
+   "t": 7.93,
+   "gain": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 8.174,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 8.574,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 11.43,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 11.86,
+   "gain": 0.2
+  },
+  {
+   "type": "impact",
+   "t": 11.88,
+   "gain": 0.15
+  },
+  {
+   "type": "stamp",
+   "t": 14.29,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 15.066,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 15.98,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 18.27,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 19.302,
+   "gain": 0.3
+  },
+  {
+   "type": "slide",
+   "t": 19.702,
+   "gain": 0.35
+  },
+  {
+   "type": "marker",
+   "t": 20.925,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "t": 22.511,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 25.66,
+   "gain": 0.3
+  },
+  {
+   "type": "click",
+   "t": 26.669,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 28.89,
+   "gain": 0.2
+  },
+  {
+   "type": "whoosh",
+   "t": 29.242,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 31.02,
+   "gain": 0.2
+  },
+  {
+   "type": "stamp",
+   "t": 32.2,
+   "gain": 0.5
+  },
+  {
+   "type": "riser",
+   "t": 34.2,
+   "gain": 0.25,
+   "dur": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 35.812,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 37.353,
+   "gain": 0.4
+  }
+ ],
+ "room_tone": [
+  [
+   0,
+   38.968
+  ]
+ ]
+}

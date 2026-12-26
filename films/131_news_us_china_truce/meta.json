@@ -1,0 +1,72 @@
+{
+ "id": "131_news_us_china_truce",
+ "format": "short",
+ "pillar": "news",
+ "speed": 1.0,
+ "currency": "usd",
+ "tail": 1.2,
+ "badge": "MONEY NEWS",
+ "title": "US-China Trade Truce Extended to July 2027: What It Means",
+ "description": "US-China trade truce extended: on December 23, 2026, the US and China agreed to extend their tariff truce by six months, to July 10, 2027 (it was due to end January 10, 2027), and China's Commerce Ministry confirmed it on December 24. The truce keeps tariffs low and eases China's export limits on rare earths, used in electric vehicles. In 2025, US tariffs on Chinese imports reached as high as 145%.\n\nWhat it means for you: tariffs are taxes on imports, paid by the importer and often passed on in prices. Frozen tariffs mean no new tariff jump on Chinese-made goods, at least until July 10, 2027 (181 more days). The risk: Congress passed limits on advanced AI chip sales to China (House vote 331-0 on December 21, 2026), and Beijing has warned of possible countermeasures.\n\nSources:\n- Joint statement by US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, posted on X (Dec 23, 2026): six-month extension of the Busan Agreement to July 10, 2027; \"This avoids unnecessary disruption to the economy\".\n- AP, \"Trump administration says the US and China have agreed to extend their trade truce for 6 months\" (Dec 23, 2026, updated Dec 24, 2026): https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/\n- AFP via The Korea Times, \"US says China trade truce extended until July 10\" (Dec 24, 2026): https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10\n- NPR via OPB, \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (Dec 22, 2026): https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/\n- Council on Foreign Relations, Benn Steil, \"Who Pays Trump's Tariffs?\" (Nov 4, 2025): https://www.cfr.org/articles/who-pays-trumps-tariffs\n\n181 days = January 10 to July 10, 2027. The $100 / $145 bars illustrate a 145% tariff; the price tag's goods/tariff split is an illustration. Facts as reported on the dates shown. In the video, the container terminal, the calendar of 181 containers, the clipboard (a recreation that quotes only the statement's own words) and the price tag are drawn for this video. Photo: \"The US Treasury Building\" by Supermac1961 (CC BY 2.0, https://www.flickr.com/photos/72752141@N00/6785076032). Voice: Chatterbox (open voice model). Music: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#tariffs #tradewar #china #economy #moneynews",
+ "tags": [
+  "us china trade truce",
+  "trade truce extended",
+  "us china tariffs",
+  "tariff truce july 2027",
+  "trade war",
+  "tariffs explained",
+  "rare earths",
+  "busan agreement",
+  "chip export controls",
+  "money news",
+  "economy news"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Tregua comercial EE.UU.-China hasta julio 2027: qué implica",
+   "summary": "El 23 de diciembre de 2026, EE.UU. y China extendieron su tregua comercial seis meses, hasta el 10 de julio de 2027 (181 días más). Los aranceles se mantienen bajos; en 2025 llegaron al 145%. Qué significa para los precios."
+  },
+  "pt": {
+   "title": "Trégua comercial EUA-China até julho de 2027: o que muda",
+   "summary": "Em 23 de dezembro de 2026, EUA e China estenderam a trégua comercial por seis meses, até 10 de julho de 2027 (mais 181 dias). As tarifas seguem baixas; em 2025 chegaram a 145%. O que isso significa para os preços."
+  },
+  "hi": {
+   "title": "अमेरिका-चीन ट्रेड युद्धविराम जुलाई 2027 तक: मतलब क्या?",
+   "summary": "23 दिसंबर 2026 को अमेरिका और चीन ने व्यापार युद्धविराम छह महीने बढ़ाकर 10 जुलाई 2027 तक कर दिया (181 दिन और)। टैरिफ़ कम रहेंगे; 2025 में ये 145% तक पहुँचे थे। क़ीमतों के लिए इसका क्या मतलब है, जानिए।"
+  },
+  "id": {
+   "title": "Gencatan Dagang AS-China Diperpanjang ke Juli 2027: Artinya?",
+   "summary": "Pada 23 Desember 2026, AS dan China memperpanjang gencatan dagang enam bulan, hingga 10 Juli 2027 (181 hari lagi). Tarif tetap rendah; pada 2025 sempat mencapai 145%. Apa artinya bagi harga."
+  },
+  "de": {
+   "title": "Handelsfrieden USA-China bis Juli 2027: Was das bedeutet",
+   "summary": "Am 23. Dezember 2026 haben die USA und China ihren Handelsfrieden um sechs Monate verlängert, bis zum 10. Juli 2027 (181 Tage mehr). Die Zölle bleiben niedrig; 2025 erreichten sie bis zu 145 %. Was das für Preise heißt."
+  },
+  "fr": {
+   "title": "Trêve commerciale USA-Chine jusqu'en juillet 2027 : l'enjeu",
+   "summary": "Le 23 décembre 2026, les États-Unis et la Chine ont prolongé leur trêve commerciale de six mois, jusqu'au 10 juillet 2027 (181 jours de plus). Les droits de douane restent bas ; en 2025, ils ont atteint 145 %. Ce que cela change pour les prix."
+  }
+ },
+ "sources": [
+  "Joint statement, US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, posted on X, Dec 23, 2026: six-month extension of the Busan Agreement to July 10, 2027; 'This avoids unnecessary disruption to the economy' (text as quoted by AP and AFP; reproduced in full by Breitbart, Dec 23, 2026: https://www.breitbart.com/economy/2026/12/23/scott-bessent-jameison-greer-announce-six-month-extension-of-china-trade-truce/)",
+  "AP, Dec 23, 2026 (updated Dec 24, 2026): truce extended six months to July 10, 2027, was set to expire Jan 10; keep tariff rates low and ease export restrictions incl. rare earths (used in electric vehicles); China's Ministry of Commerce confirmed Thursday Dec 24; 2025 tariffs on Chinese imports as high as 145%; Beijing warned of possible countermeasures: https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+  "AFP via The Korea Times, Dec 24, 2026: freezing tariff levels through July 10: https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10",
+  "NPR via OPB, Dec 21-22, 2026: House approved the chip export bill 331-0 on Dec 21: https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+  "Council on Foreign Relations, Benn Steil, 'Who Pays Trump's Tariffs?', Nov 4, 2025: importer pays; cost can be passed on to consumers in higher prices: https://www.cfr.org/articles/who-pays-trumps-tariffs"
+ ],
+ "thumbnail": {
+  "big": "+6 MONTHS",
+  "line": "US-China truce to Jul 10, 2027",
+  "color": "gold",
+  "photo": {
+   "file": "assets/photos/us_treasury_building.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 1.0,
+ "music": "audio/score.wav (synthesised by make_score.py)"
+}
