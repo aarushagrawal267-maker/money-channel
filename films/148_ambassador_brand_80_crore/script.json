@@ -1,0 +1,162 @@
+{
+ "title": "Why Did the Ambassador Fail? Its Name Sold for ₹80 Crore",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹80 crore: what Peugeot paid, in 2017, for the Ambassador's name.",
+     "spoken": "Eighty crore rupees: what Peugeot paid, in twenty seventeen, for the Ambassador's name.",
+     "hero": "frame 0, THE LAST AMBASSADORS UNDER A GARAGE BULB: a grimy taxi-yellow boot lid with a chrome nameplate AMBASSADOR; wiped into the grime: WHY DID IT FAIL? and ₹80 CRORE (2017, NAME + TRADEMARKS)",
+     "typed": "AMBASSADOR · WHY DID IT FAIL? · ITS NAME SOLD FOR · ₹80 CRORE · 2017",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "Not the cars. Just the name.",
+     "spoken": "Not the cars. Just the name.",
+     "hero": "a small car outline finger-drawn in the grime is struck out in red grease pencil on 'cars'; the chrome nameplate glints and is ringed on 'name'",
+     "typed": "BRAND + TRADEMARKS ONLY",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_icon",
+   "lines": [
+    {
+     "id": 3,
+     "text": "For decades, it was India's official car and taxi.",
+     "spoken": "For decades, it was India's official car and taxi.",
+     "hero": "down to a grimy white roof with a red beacon dome (OFFICIAL CAR) beside a yellow roof with a TAXI sign (AND TAXI)",
+     "typed": "INDIA, FOR DECADES · OFFICIAL CAR · TAXI",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "At its peak: about 24,000 a year.",
+     "spoken": "At its peak: about twenty-four thousand a year.",
+     "hero": "down to a white bonnet: TRUE SCALE, a field of 24,000 wiped dots, one per car sold in a peak year; 24,000 lands on 'twenty'; PEAK · 1980s; 1 DOT = 1 CAR SOLD",
+     "typed": "PEAK · 1980s · 24,000 · CARS SOLD A YEAR · 1 DOT = 1 CAR",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "Licence rules kept foreign cars out. It barely changed.",
+     "spoken": "Licence rules kept foreign cars out. It barely changed.",
+     "hero": "a chrome rail fence draws round the field; a plate on it: LICENCE RAJ · NO IMPORTED CARS OR TECHNOLOGY; BARELY CHANGED",
+     "typed": "LICENCE RAJ · NO IMPORTED CARS OR TECHNOLOGY · BARELY CHANGED",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_rivals",
+   "lines": [
+    {
+     "id": 6,
+     "text": "In the '80s, the Maruti 800 arrived.",
+     "spoken": "In the eighties, the Maruti eight hundred arrived.",
+     "hero": "whip right to a yellow door panel: a small car finger-drawn in the grime drives up to the fence; 1980s · MARUTI 800",
+     "typed": "1980s · MARUTI 800 ARRIVES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Then mid-size cars and SUVs. It was too costly to make.",
+     "spoken": "Then mid-size cars and SUVs. It was too costly to make.",
+     "hero": "a sedan and an SUV drawn on behind it: MID-SIZE CARS · SUVs; red grease pencil: HIGH COST TO MAKE",
+     "typed": "MID-SIZE CARS · SUVs · HIGH COST TO MAKE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_fall",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Its last full year: just 2,214 sold.",
+     "spoken": "Its last full year: just two thousand two hundred fourteen sold.",
+     "hero": "back to the field, TRUE SCALE: grime runs down over the dots until only 2,214 are left clean; 2,214 lands on 'two'; FY2014 (APR 2013–MAR 2014); LESS THAN 1/10 OF PEAK",
+     "typed": "FY2014 · APR 2013–MAR 2014 · 2,214 · LESS THAN 1/10 OF PEAK",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "May 2014: the plant stopped, short of buyers and cash.",
+     "spoken": "May twenty fourteen: the plant stopped, short of buyers and cash.",
+     "hero": "down to a white panel: a paper notice tucked under a wiper blade (recreation): SUSPENSION OF WORK · UTTARPARA PLANT · W.E.F. 24 MAY 2014; wiped, the company's own words: LACK OF DEMAND · SHORTAGE OF FUNDS",
+     "typed": "SUSPENSION OF WORK · UTTARPARA PLANT · 24 MAY 2014 · LACK OF DEMAND · SHORTAGE OF FUNDS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "Its name went to Peugeot, to clear its dues to workers and lenders.",
+     "spoken": "Its name went to Peugeot, to clear its dues to workers and lenders.",
+     "hero": "right to a yellow boot lid: the chrome nameplate is unbolted, letter by letter; a manila tag: SOLD TO PEUGEOT SA · AGREEMENT 10 FEB 2017; wiped: ₹80 CRORE → DUES: WORKERS · LENDERS",
+     "typed": "SOLD TO PEUGEOT SA · 10 FEB 2017 · ₹80 CRORE · DUES: WORKERS · LENDERS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "A protected market is not a moat.",
+     "spoken": "A protected market is not a moat.",
+     "hero": "back to the fenced field: PROTECTED MARKET ≠ MOAT wiped over it; the fence breaks open",
+     "typed": "LESSON · PROTECTED MARKET ≠ MOAT",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "When rivals arrive, the product must win on its own.",
+     "spoken": "When rivals arrive, the product must win on its own.",
+     "hero": "right to the rivals' door: RIVALS ARRIVE → WIN ON MERIT; EDUCATION ONLY, NOT FINANCIAL ADVICE",
+     "typed": "RIVALS ARRIVE · WIN ON MERIT · EDUCATION ONLY · NOT FINANCIAL ADVICE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T06_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "So, why did the Ambassador fail?",
+     "spoken": "So, why did the Ambassador fail?",
+     "hero": "pull back over the parked bodywork, then glide back to the boot lid and the wiped question (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (BSE annual-report PDFs and news pages with curl, HTTP 200; PDFs read with pdftotext). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Indian rupees; 1 crore = 100 lakh = 10 million; Indian fiscal years run April to March.",
+  "Primary source 1: Hindustan Motors Ltd, Annual Report & Accounts 2016-2017 (Directors' Report approved 29 May 2017): https://www.bseindia.com/bseplus/AnnualReport/500500/5005000317.pdf . 'executed an agreement with Peugeot S.A. on 10th February, 2017 for the sale of the Ambassador Brand (including the trademarks having application numbers 2803570, 2803571 and 2821821) and certain related rights (Ambassador Brand) by the Company to Peugeot S.A. for a consideration of Rs 80 Crores ... the brand consideration will be utilized for the clearance of most of the liabilities of the Company including that of employees.' Note 44: 'Rs 8000 lakhs'. 'due to low productivity, growing indiscipline, shortage of funds and lack of demand for products, the Company was compelled to declare Suspension of work at its Uttarpara Plant with effect from 24th May, 2014'.",
+  "Primary source 2: Hindustan Motors Ltd, Annual Report & Accounts 2017-2018 (filed with BSE 27 Sep 2018): https://www.bseindia.com/bseplus/AnnualReport/500500/5005000318.pdf . 'Sale of Brand Ambassador to PSA Automobiles SA ultimately materialized and the consideration of nearly Rs 80 crores was received during the year and as a result the Company managed to reduce its debt liabilities including the loan liabilities of banks and financial institutions. In fact, as on 31st March, 2018, there is no outstanding secured loan taken from banks and financial institutions'. Note 56: consideration 'foreign currency equivalent to INR 8000 lakhs, received during the year INR 7897 lakhs, net of exchange loss of Rs 103 lakhs'.",
+  "Primary source 3: Hindustan Motors Ltd, Annual Report for the six-month period ended 31 Mar 2014 (AGM notice dated 22 Aug 2014): https://www.bseindia.com/bseplus/AnnualReport/500500/5005000314.pdf . 'The Ambassador car is predominantly sold in niche segments such as taxis, institutional and commercial segments and sales have been declining due to intensity of competition from mid-size car and utility vehicles. The high cost of production has also made the vehicle uncompetitive in the market.' Suspension of work at Uttarpara from 24 May 2014.",
+  "Business Standard, 'Brand Ambassador to drive into Peugeot stable for Rs 80 cr' (Ishita Ayan Dutt and Avishek Rakshit, 11 Feb 2017): https://www.business-standard.com/article/companies/brand-ambassador-to-drive-into-psa-stable-for-rs-80-cr-117021001320_1.html . 'The iconic Ambassador brand, once ubiquitous in official use, will now belong to Peugeot SA (PSA) - for Rs 80 crore.' Hindustan Motors' statement: 'We intend to use the proceeds from the sale in clearing dues of employees, lenders and others.' Production suspended 24 May 2014 (citing the annual report).",
+  "Business Standard editorial 'End of the road' (31 May 2014): https://www.business-standard.com/article/opinion/end-of-the-road-114053101685_1.html . 'Hindustan Motors, powered mainly by the Ambassador ... led in car sales till the 1980s, when the Maruti 800 arrived'; 'At its peak, the company sold 24,000 cars in a year.'; 'official policy under the licence-permit raj did not allow the import of technology, not to speak of entire cars'; Hindustan Motors 'technologically largely stayed where it was'.",
+  "Autocar India, 'Hindustan Ambassador production suspended' (25 May 2014): https://www.autocarindia.com/car-news/hindustan-ambassador-production-suspended-386387 . 'only 2,214 units were sold in 2013-14, down from the 3,471 units in 2012-13'; HM cited a 'critical shortage of funds, lack of demand for its core product (the Ambassador)'. CarTrade (26 May 2014), https://www.cartrade.com/news/hindustan-motors-terminates-production-of-ambassador-123963.html : the same 2,214 and 3,471.",
+  "CarDekho, 'HM Ambassador: Fall of an Icon' (6 Jun 2014): https://www.cardekho.com/features-stories/hm-ambassador-fall-of-an-icon.htm . '1980s: Ambassador was on the top of the charts, with annual sales touching to 24,000 units. 1995: The sales were dropped to 18,000 Ambassadors in a year, all thanks to the latest sensation at that time, Maruti 800.' 'Hindustan Motors sold only 2,200 units in the last fiscal.'",
+  "Line 1 (hook): ₹80 crore = the consideration in the agreement of 10 Feb 2017 with Peugeot S.A. for the Ambassador brand, its trademarks and certain related rights (HM AR 2016-17; Business Standard 11 Feb 2017). ₹80 crore = ₹8,000 lakh = ₹800 million (asserted). On screen: 2017, NAME + TRADEMARKS. Received in 2017-18: ₹7,897 lakh after a ₹103 lakh exchange loss (asserted; description only).",
+  "Line 2: the sale covered the brand, its trademarks and related rights, not the plant or cars (HM AR 2016-17). On screen: BRAND + TRADEMARKS ONLY (a small car outline struck out; the nameplate ringed).",
+  "Line 3: 'once ubiquitous in official use' (Business Standard 2017); 'predominantly sold in niche segments such as taxis, institutional and commercial segments' (HM AR 2013-14). On screen: INDIA, FOR DECADES · OFFICIAL CAR · TAXI (a generic beacon dome and taxi roof sign; no logo).",
+  "Line 4: peak sales about 24,000 a year: Business Standard editorial (31 May 2014) 'At its peak, the company sold 24,000 cars in a year'; CarDekho (6 Jun 2014) puts it in the 1980s ('touching to 24,000 units'). On screen: PEAK · 1980s · 24,000 · CARS SOLD A YEAR. TRUE SCALE: 200 x 120 = 24,000 dots (asserted), one per car. The lead's '20,000' was not found in any source opened and is not used.",
+  "Line 5: 'official policy under the licence-permit raj did not allow the import of technology, not to speak of entire cars' and Hindustan Motors 'technologically largely stayed where it was' (Business Standard editorial, 31 May 2014). On screen: LICENCE RAJ · NO IMPORTED CARS OR TECHNOLOGY · BARELY CHANGED.",
+  "Line 6: 'led in car sales till the 1980s, when the Maruti 800 arrived' (Business Standard editorial, 31 May 2014); CarDekho also names the Maruti 800 as the car that took its sales. On screen: 1980s · MARUTI 800 ARRIVES (a generic small car drawn as an outline; no logo).",
+  "Line 7: 'sales have been declining due to intensity of competition from mid-size car and utility vehicles. The high cost of production has also made the vehicle uncompetitive in the market.' (HM AR 2013-14). On screen: MID-SIZE CARS · SUVs ('utility vehicles') · HIGH COST TO MAKE.",
+  "Line 8: 2,214 sold in 2013-14 (April 2013 to March 2014), the last full year before production stopped in May 2014 (Autocar India 25 May 2014; CarTrade 26 May 2014; CarDekho: 'only 2,200'). 2,214 / 24,000 = 9.2%, less than a tenth of the peak (asserted). TRUE SCALE: 11 full rows of 200 + 14 dots = 2,214 dots stay clean (asserted). On screen: FY2014 · APR 2013–MAR 2014 · 2,214 · LESS THAN 1/10 OF PEAK.",
+  "Line 9: 'Suspension of work' at the Uttarpara plant with effect from 24 May 2014, 'due to low productivity, growing indiscipline, shortage of funds and lack of demand for products' (HM AR 2016-17; AR 2013-14; Business Standard 2017; Autocar India 2014). The paper notice is a RECREATION (labelled) quoting only the company's words 'SUSPENSION OF WORK', 'UTTARPARA PLANT', 'W.E.F. 24 MAY 2014'; body rows are grey bars. Spoken 'short of buyers and cash' = lack of demand and shortage of funds; on screen: LACK OF DEMAND · SHORTAGE OF FUNDS (the company's words).",
+  "Line 10 (spoken 'Its name went to Peugeot, to clear its dues to workers and lenders'): the brand went to Peugeot S.A. (agreement 10 Feb 2017; completed with PSA Automobiles SA in 2017-18) for ₹80 crore; Hindustan Motors said it would use the proceeds to clear dues of employees, lenders and others (Business Standard 11 Feb 2017; HM AR 2016-17: 'clearance of most of the liabilities of the Company including that of employees'); in 2017-18 the money reduced its debts and it had no secured bank loans left by 31 Mar 2018 (HM AR 2017-18). On screen: SOLD TO PEUGEOT SA · AGREEMENT 10 FEB 2017 · ₹80 CRORE · DUES: WORKERS · LENDERS.",
+  "Lines 11-12: the lesson (the film's advice, no sourced figure), drawn from the sources above: protected by the licence raj, the car barely changed; when the Maruti 800, mid-size cars and SUVs arrived, it lost. Education only, not financial advice (on screen and in the description). No stock tip.",
+  "Line 13: the loop line (no fact): 'So, why did the Ambassador fail?' flows into line 1.",
+  "Not stated: the start year (1957 or 1958; sources differ, as the brief noted). The chrome nameplate shows the name in the film's own type, not the car's badge; no logo of Hindustan Motors, Peugeot or Maruti is drawn."
+ ]
+}

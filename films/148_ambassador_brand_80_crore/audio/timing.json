@@ -1,0 +1,125 @@
+{
+  "total_duration": 41.016,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b980 crore: what Peugeot paid, in 2017, for the Ambassador's name.",
+      "vo": "Eighty crore rupees: what Peugeot paid, in twenty seventeen, for the Ambassador's name.",
+      "start": 0.3,
+      "end": 4.583,
+      "duration": 4.283
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "Not the cars. Just the name.",
+      "vo": "Not the cars. Just the name.",
+      "start": 4.933,
+      "end": 6.582,
+      "duration": 1.649
+    },
+    {
+      "id": 3,
+      "scene": "T02_icon",
+      "caption": "For decades, it was India's official car and taxi.",
+      "vo": "For decades, it was India's official car and taxi.",
+      "start": 7.032,
+      "end": 9.542,
+      "duration": 2.51
+    },
+    {
+      "id": 4,
+      "scene": "T02_icon",
+      "caption": "At its peak: about 24,000 a year.",
+      "vo": "At its peak: about twenty-four thousand a year.",
+      "start": 9.942,
+      "end": 12.206,
+      "duration": 2.264
+    },
+    {
+      "id": 5,
+      "scene": "T02_icon",
+      "caption": "Licence rules kept foreign cars out. It barely changed.",
+      "vo": "Licence rules kept foreign cars out. It barely changed.",
+      "start": 12.606,
+      "end": 15.357,
+      "duration": 2.751
+    },
+    {
+      "id": 6,
+      "scene": "T03_rivals",
+      "caption": "In the '80s, the Maruti 800 arrived.",
+      "vo": "In the eighties, the Maruti eight hundred arrived.",
+      "start": 15.807,
+      "end": 18.062,
+      "duration": 2.254
+    },
+    {
+      "id": 7,
+      "scene": "T03_rivals",
+      "caption": "Then mid-size cars and SUVs. It was too costly to make.",
+      "vo": "Then mid-size cars and SUVs. It was too costly to make.",
+      "start": 18.462,
+      "end": 21.87,
+      "duration": 3.408
+    },
+    {
+      "id": 8,
+      "scene": "T04_fall",
+      "caption": "Its last full year: just 2,214 sold.",
+      "vo": "Its last full year: just two thousand two hundred fourteen sold.",
+      "start": 22.32,
+      "end": 25.351,
+      "duration": 3.031
+    },
+    {
+      "id": 9,
+      "scene": "T04_fall",
+      "caption": "May 2014: the plant stopped, short of buyers and cash.",
+      "vo": "May twenty fourteen: the plant stopped, short of buyers and cash.",
+      "start": 25.75,
+      "end": 28.916,
+      "duration": 3.165
+    },
+    {
+      "id": 10,
+      "scene": "T04_fall",
+      "caption": "Its name went to Peugeot, to clear its dues to workers and lenders.",
+      "vo": "Its name went to Peugeot, to clear its dues to workers and lenders.",
+      "start": 29.316,
+      "end": 32.394,
+      "duration": 3.078
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "A protected market is not a moat.",
+      "vo": "A protected market is not a moat.",
+      "start": 32.844,
+      "end": 34.611,
+      "duration": 1.767
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "When rivals arrive, the product must win on its own.",
+      "vo": "When rivals arrive, the product must win on its own.",
+      "start": 35.011,
+      "end": 37.415,
+      "duration": 2.404
+    },
+    {
+      "id": 13,
+      "scene": "T06_loop",
+      "caption": "So, why did the Ambassador fail?",
+      "vo": "So, why did the Ambassador fail?",
+      "start": 37.865,
+      "end": 39.816,
+      "duration": 1.95
+    }
+  ]
+}
