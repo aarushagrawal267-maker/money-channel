@@ -2945,5 +2945,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "143_nikkei_34_years",
+    "video_id": "oxqPRCML3HE",
+    "url": "https://youtu.be/oxqPRCML3HE",
+    "title": "Japan's Stock Market Took 34 Years to Recover. Why?",
+    "uploaded_at": "2026-12-26T14:13:48Z",
+    "publish_at": "2027-01-07T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
