@@ -1,0 +1,948 @@
+[
+ {
+  "slug": "maggi_ban_320_crore",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Why Was Maggi Banned? Nestlé Burned ₹320 Crore of It",
+  "hook": "₹320 crore of Maggi noodles were recalled and burned in 2015, yet within a year Maggi was back above half the market.",
+  "story": "June 2015: India's food regulator FSSAI banned Maggi, citing lab tests for excess lead; Nestlé said the noodles were safe but recalled and destroyed stock it valued at about ₹320 crore, much of it burned as fuel in cement kilns. Maggi had held 77% of instant noodles (Nielsen, Jan 2015) and its share collapsed. The twist: on 13 Aug 2015 the Bombay High Court set the ban aside as arbitrary and ordered fresh tests; Maggi relaunched in Nov 2015 and was back to 51% by March 2016. Lesson: trust and habit are a brand's real balance sheet, so protect them before a crisis.",
+  "key_facts": [
+   {
+    "fact": "Nestlé India put the Maggi stock being destroyed at about Rs 320 crore (about Rs 210 crore in the market, Rs 110 crore at factories and distributors)",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/amp/article/news-cm/nestle-india-slips-as-maggi-worth-rs-320-crore-being-destroyed-115061600183_1.html",
+    "date": "2015-06-16"
+   },
+   {
+    "fact": "Recalled Maggi was sent to cement plants to be burned in their furnaces",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/article/companies/maggi-heads-to-cement-plants-115061600034_1.html",
+    "date": "2015-06-16"
+   },
+   {
+    "fact": "Nielsen: Maggi's instant-noodle share was 77% in Jan 2015 and 42% in Jan 2016",
+    "source": "Business Standard",
+    "url": "https://business-standard.com/article/companies/post-ban-maggi-noodles-still-no-1-despite-ceding-large-market-share-116022200412_1.html",
+    "date": "2016-02-22"
+   },
+   {
+    "fact": "Maggi recaptured 51% of the market by March 2016",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/amp/article/companies/maggi-back-with-a-vengeance-116042000031_1.html",
+    "date": "2016-04-20"
+   },
+   {
+    "fact": "Bombay High Court set aside FSSAI's 5 June 2015 ban on 13 Aug 2015, calling it arbitrary, and ordered fresh tests at three labs",
+    "source": "Down To Earth; Al Jazeera",
+    "url": "https://www.downtoearth.org.in/news/food/temporary-relief-for-nestle-india-after-bombay-high-court-sets-aside-maggi-ban-50720",
+    "date": "2015-08-13"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Same shape as the channel's best Short (Tata Nano): a product every Indian knows, a big ₹ number and a comeback twist, and it plays as a brand-crisis story for US viewers too.",
+  "scheduling_note": "Allegation rule: name FSSAI and the court, show Nestlé's position (safe) on screen, keep 'lead' out of the title and thumbnail.",
+  "planned_id": "134",
+  "planned_slot_ist": "2027-01-04T22:30"
+ },
+ {
+  "slug": "new_coke_79_days",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Did New Coke Fail? Coca-Cola Gave Up After 79 Days",
+  "hook": "79 days: that's how long Coca-Cola lasted after it replaced its original formula in 1985.",
+  "story": "Coca-Cola tested a new, sweeter formula on nearly 200,000 consumers, most preferred it, so on 23 April 1985 it replaced the original. Calls to its consumer hotline went from about 400 a day to 1,500 a day by June, and on 11 July 1985 the old formula came back as Coca-Cola Classic, 79 days later. The twist: the flop reminded people how much they loved the original. Lesson: taste tests measure a sip, not loyalty, so know what customers are really buying before you change it.",
+  "key_facts": [
+   {
+    "fact": "New formula tested on nearly 200,000 consumers; announced 23 April 1985; hotline calls rose from 400 a day to 1,500 a day by June 1985; original formula returned 11 July 1985 as Coca-Cola Classic after 79 days",
+    "source": "The Coca-Cola Company, history page",
+    "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+    "date": "undated (accessed 2026-12-26)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A famous-product failure with the twist and the number in the first line, the exact format that won last week, and instantly recognisable to the US audience.",
+  "scheduling_note": "Keep at least a week from buffett_coke_dividend (both Coca-Cola).",
+  "planned_id": "132",
+  "planned_slot_ist": "2027-01-04T06:30"
+ },
+ {
+  "slug": "yahoo_44_billion_no",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Did Yahoo Say No to $44.6 Billion From Microsoft?",
+  "hook": "$44.6 billion: what Microsoft offered for Yahoo in 2008, and nine years later Yahoo's business sold for $4.48 billion.",
+  "story": "Feb 2008: Microsoft offered $31 a share, a 62% premium, about $44.6 billion, and Yahoo's board rejected it as undervaluing the company. Search and ad money kept flowing to Google and Yahoo's core business shrank. June 2017: Verizon closed its purchase of Yahoo's operating business for $4.48 billion, $350 million below the first agreed price after data breaches came out, roughly a tenth of Microsoft's offer. Lesson: a business is worth its future cash, not its past headlines; 'we're worth more' is a bet, not a fact.",
+  "key_facts": [
+   {
+    "fact": "Microsoft proposed to buy Yahoo for $31 a share, about $44.6 billion, a 62% premium over Yahoo's 31 Jan 2008 close",
+    "source": "Microsoft news release",
+    "url": "https://news.microsoft.com/source/2008/02/01/microsoft-proposes-acquisition-of-yahoo-for-31-per-share",
+    "date": "2008-02-01"
+   },
+   {
+    "fact": "Yahoo's board rejected the proposal (Yahoo letter filed with the SEC)",
+    "source": "SEC Form 425 exhibit",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001011006/000095012308001445/y48607exv99w1.htm",
+    "date": "2008-02"
+   },
+   {
+    "fact": "Verizon completed its purchase of Yahoo's operating business for $4.48 billion, $350 million less than the original price after two data breaches were disclosed",
+    "source": "CNBC; Fortune",
+    "url": "https://www.cnbc.com/2017/06/13/verizon-completes-yahoo-acquisition-marissa-mayer-resigns.html",
+    "date": "2017-06-13"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Giant number, a simple 'they said no' twist and a 10x collapse: strong for US viewers with a clean money lesson.",
+  "scheduling_note": null,
+  "planned_id": "137",
+  "planned_slot_ist": "2027-01-05T22:30"
+ },
+ {
+  "slug": "jio_100m_170_days",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "How Did Jio Get 100 Million Users in 170 Days?",
+  "hook": "100 million customers in 170 days: Reliance Jio signed up about seven new users every second.",
+  "story": "5 Sept 2016: Reliance Jio launched 4G with free data and free calls under a welcome offer. On 21 Feb 2017 Reliance said Jio had passed 100 million customers in 170 days, about seven new members a second, and launched Jio Prime (₹99 to join) as paid plans began. The twist: 'free' was the price Reliance paid to buy a market almost overnight. Lesson: when something is free, ask who is paying for it and how they plan to earn it back.",
+  "key_facts": [
+   {
+    "fact": "Jio family 100 million strong in 170 days; about 7 new members per second; Jio Prime membership announced",
+    "source": "Reliance Industries media release",
+    "url": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+    "date": "2017-02-21"
+   },
+   {
+    "fact": "Jio services launched on 5 Sept 2016; Prime enrolment for existing users at a one-time Rs 99",
+    "source": "Mukesh D. Ambani speech, RIL",
+    "url": "https://www.ril.com/DownloadFiles/ChairmanCommunications/RIL%20Sh%20Mukesh%20D%20Ambani%20Speech%20-%2021%20Feb%202017.pdf",
+    "date": "2017-02-21"
+   },
+   {
+    "fact": "Users who signed up free before April 2017 became eligible for paid plans starting at Rs 303",
+    "source": "Fortune",
+    "url": "https://fortune.com/2017/02/28/jio-india-mobile-subscribers/",
+    "date": "2017-02-28"
+   }
+  ],
+  "related_long": "L013_dhirubhai",
+  "why_it_should_work": "India business story with a famous brand and a speed number; a 'what Reliance did next' way into the Dhirubhai long film without repeating his life story.",
+  "scheduling_note": "Some outlets give 1 Sept as the launch; use 5 Sept from the RIL speech.",
+  "planned_id": "139",
+  "planned_slot_ist": "2027-01-06T18:30"
+ },
+ {
+  "slug": "marvel_bankrupt_to_4b",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Did Marvel Go Bankrupt? Then Disney Paid $4 Billion",
+  "hook": "$4 billion: what Disney paid in 2009 for Marvel, a company that filed for bankruptcy in 1996.",
+  "story": "Dec 1996: Marvel filed for Chapter 11 after over-expanding into trading cards and toys, and for years licensed its heroes to other studios. In 2005 it took a $525 million non-recourse loan from Merrill Lynch, secured by the film rights to ten of its characters, so it could make its own films; Iron Man was added to the facility later and came out in 2008. Aug 2009: Disney agreed to buy Marvel and its 5,000+ characters for about $4 billion. Lesson: own your best asset instead of renting it out cheaply.",
+  "key_facts": [
+   {
+    "fact": "Disney agreed to acquire Marvel for about $4 billion ($30 cash plus about 0.745 Disney shares per Marvel share), gaining 5,000+ characters",
+    "source": "The Walt Disney Company press release",
+    "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-marvel-entertainment/",
+    "date": "2009-08-31"
+   },
+   {
+    "fact": "Marvel group filed for Chapter 11 on 27 Dec 1996",
+    "source": "Comichron Marvel timeline (also EBSCO Research Starters)",
+    "url": "https://comichron.com/archives/marveltimeline.html",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "$525 million non-recourse credit facility from Merrill Lynch, secured by film rights to ten Marvel characters, to fund Marvel's own film slate",
+    "source": "Slate; Box Office Mojo",
+    "url": "https://www.slate.com/business/2012/09/marvel-comics-and-the-movies-the-business-story-behind-the-avengers.html",
+    "date": "2012-09"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Everyone knows the Marvel films, few know Marvel went bankrupt, so the hook contradicts what viewers assume.",
+  "scheduling_note": "Sources differ on the loan date (April or Sept 2005) and term (7 or 8 years); say '2005' only. Iron Man was not in the original ten characters (added by amendment in 2006).",
+  "planned_id": "141",
+  "planned_slot_ist": "2027-01-07T06:30"
+ },
+ {
+  "slug": "royal_enfield_comeback",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Royal Enfield Almost Shut Down. Now It Sells 10 Lakh Bikes",
+  "hook": "2,000 bikes a month in 2000, over 10 lakh a year by 2025: and Royal Enfield nearly got shut down.",
+  "story": "Around 2000 Royal Enfield was making barely 2,000 motorcycles a month, a third of its capacity, and the Eicher board was close to deciding whether to shut or sell it. Siddhartha Lal, who believed in the product, got the chance to turn it around. In FY2025 it sold 10,09,900 motorcycles, its first year above one million. Lesson: a loss-making product with loyal fans can be worth fixing rather than killing; the spec writer should source the specific fixes before naming them.",
+  "key_facts": [
+   {
+    "fact": "Royal Enfield was producing barely 2,000 bikes a month, a third of installed capacity, when the board was deliberating shutting the unit",
+    "source": "Business Today, 'Global Dreams'",
+    "url": "https://www.businesstoday.in/amp/magazine/the-hub/story/global-dreams-royal-enfield-bullet-cruiser-bikes-104793-2018-04-16",
+    "date": "2018-04-16"
+   },
+   {
+    "fact": "In 2000 the Eicher board was about to decide on shutting down or selling the motorcycle business",
+    "source": "Business Standard, CEO of the Year profile",
+    "url": "https://business-standard.com/amp/article/companies/ceo-of-the-year-racing-ahead-117031700863_1.html",
+    "date": "2017-03-17"
+   },
+   {
+    "fact": "FY2025 total sales 10,09,900 units (FY2024: 9,12,732), first time above one million",
+    "source": "Royal Enfield release via Free Press Journal / Autocar Professional",
+    "url": "https://www.freepressjournal.in/automobiles/royal-enfield-celebrates-historic-1-million-sales-milestone-for-fy-2025",
+    "date": "2025-04-01"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Famous Indian product, a near-death twist and a 40x comeback number, the turnaround format the analytics favour.",
+  "scheduling_note": "Eicher's Q4 filing gives 10,02,893; use the company release figure and its date label.",
+  "planned_id": "145",
+  "planned_slot_ist": "2027-01-08T18:30"
+ },
+ {
+  "slug": "ferrari_profit_per_car",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Ferrari Makes Money: €117,000 Profit per Car",
+  "hook": "€117,000: Ferrari's 2025 net profit per car sold, in a year when it sold fewer cars.",
+  "story": "Ferrari shipped 13,640 cars in 2025, 112 fewer than in 2024, yet net profit rose about 5% to €1.6 billion and revenue 7% to €7.1 billion. €1.6 billion divided by 13,640 cars is about €117,000 a car; profit also includes sponsorship, F1 and brand income, so say 'net profit divided by cars shipped'. The trick: Ferrari deliberately keeps supply below demand, so it can raise prices and choose its buyers. Lesson: scarcity is a pricing strategy, and selling less can earn more.",
+  "key_facts": [
+   {
+    "fact": "FY2025: 13,640 cars shipped (13,752 in 2024); net profit EUR 1,600 million (about +5%); net revenues EUR 7,146 million (+7%); EBIT margin 29.5%",
+    "source": "Ferrari FY2025 results press release",
+    "url": "https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Results%20Press%20Release.pdf",
+    "date": "2026-02-10"
+   },
+   {
+    "fact": "EUR 1,600,000,000 / 13,640 cars = about EUR 117,300 net profit per car shipped",
+    "source": "own calculation from Ferrari figures",
+    "url": "https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Results%20Press%20Release.pdf",
+    "date": "2026-02-10"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A 'how X really makes money' story with a dream product and a jaw-dropping per-unit number, a cousin of the McDonald's and Costco formats.",
+  "scheduling_note": "Figures are in euros (currency field set to usd as non-INR); keep EUR on screen or convert with a dated rate.",
+  "planned_id": "135",
+  "planned_slot_ist": "2027-01-05T06:30"
+ },
+ {
+  "slug": "ambassador_brand_80_crore",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Why Did the Ambassador Fail? Its Name Sold for ₹80 Crore",
+  "hook": "₹80 crore: what the Ambassador name sold for in 2017, after the car sold only about 2,200 in its last full year.",
+  "story": "The Ambassador was India's official car and taxi for decades, selling around 20,000 to 24,000 a year in the mid-1980s, until Maruti and newer rivals gave buyers better choices. By FY2014 sales were about 2,200, and Hindustan Motors halted production in May 2014, citing lack of demand and a shortage of funds. In Feb 2017 the brand and its trademarks went to Peugeot for ₹80 crore, with the money used to clear dues. Lesson: a protected market is not a moat; when competition arrives, the product has to win on its own.",
+  "key_facts": [
+   {
+    "fact": "Hindustan Motors agreed to sell the Ambassador brand and trademarks to Peugeot SA for Rs 80 crore; proceeds to clear dues of employees, lenders and others; production had stopped in 2014",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/article/companies/brand-ambassador-to-drive-into-psa-stable-for-rs-80-cr-117021001320_1.html",
+    "date": "2017-02-10"
+   },
+   {
+    "fact": "Production at Uttarpara suspended (May 2014), citing low productivity, shortage of funds and lack of demand",
+    "source": "Autocar India",
+    "url": "https://autocarindia.com/car-news/hindustan-ambassador-production-suspended-386387",
+    "date": "2014-05"
+   },
+   {
+    "fact": "About 2,200 Ambassadors sold in FY2014; annual sales touched about 24,000 in the 1980s (other sources say about 20,000)",
+    "source": "CarDekho; Autocar India",
+    "url": "https://www.cardekho.com/features-stories/hm-ambassador-fall-of-an-icon.htm",
+    "date": "undated (accessed 2026-12-26)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Closest cousin to the Tata Nano winner: an iconic Indian car, a failure and a surprising ₹ number.",
+  "scheduling_note": "Start year differs by source (1957 or 1958); avoid stating it.",
+  "planned_id": "148",
+  "planned_slot_ist": "2027-01-09T18:30"
+ },
+ {
+  "slug": "nokia_still_19_billion",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Is Nokia Dead? It Made €19.9 Billion Without Phones",
+  "hook": "€19.9 billion: Nokia's 2025 sales, eleven years after it sold its phone business.",
+  "story": "April 2014: Nokia completed the sale of its phone business to Microsoft for about €5.44 billion. It kept its network equipment and patent businesses, and in 2025 it reported net sales of €19.9 billion. The twist: reinvention is Nokia's habit; it began in 1865 as a groundwood pulp mill and later made rubber boots and cables before phones. Lesson: a famous product can die while the company lives, so judge the business, not the logo.",
+  "key_facts": [
+   {
+    "fact": "Full-year 2025 net sales EUR 19,889 million (2024: EUR 19,220 million)",
+    "source": "Nokia Q4 and full-year 2025 financial report",
+    "url": "https://www.nokia.com/newsroom/nokia-corporation-financial-report-for-q4-2025-and-full-year-2025/",
+    "date": "2026-01-29"
+   },
+   {
+    "fact": "Nokia completed the sale of substantially all of its Devices & Services business to Microsoft; transaction price EUR 5.44 billion before final adjustments",
+    "source": "Nokia press release",
+    "url": "https://www.nokia.com/newsroom/nokia-completes-sale-of-substantially-all-of-its-devices--services-business-to-microsoft/",
+    "date": "2014-04-25"
+   },
+   {
+    "fact": "Nokia's founding date is 12 May 1865 (groundwood mill concession at Tampere); later merged with Finnish Rubber Works and Finnish Cable Works (rubber boots, cables)",
+    "source": "History of Nokia (Wikipedia); finland.fi",
+    "url": "https://finland.fi/business-innovation/nokias-tradition-of-adaptability/",
+    "date": "undated (accessed 2026-12-26)"
+   }
+  ],
+  "related_long": "L012_nokia",
+  "why_it_should_work": "The old Nokia fall Short is still the channel's most-viewed (349 views); this 'what happened next' twist feeds the Nokia long film without repeating its rise-and-fall arc.",
+  "scheduling_note": "Spec writer: confirm who makes Nokia-branded phones in 2026 before mentioning it; figures in euros. Title must stay different from 'The Rise and Fall of Nokia'.",
+  "planned_id": "147",
+  "planned_slot_ist": "2027-01-09T06:30"
+ },
+ {
+  "slug": "crocs_comeback",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Crocs Came Back: $183.6M Loss to $4.1B Sales",
+  "hook": "$183.6 million lost in 2008, $4.1 billion in sales in 2024: and it's the same 'ugly' clog.",
+  "story": "Crocs boomed in 2006 and 2007, then demand collapsed: in 2008 revenue fell to $721.6 million and it lost $183.6 million, and the share price dropped as low as 79 cents. It cut costs and inventory to match real demand, and years later leaned into the classic clog. In 2024 revenue hit a record $4.1 billion. Lesson: fads die when supply runs ahead of demand; brands survive when they fix the basics (spec writer: source the later turnaround steps, e.g. CNBC 2020, before naming them).",
+  "key_facts": [
+   {
+    "fact": "Fiscal 2008: net loss $183.6 million; revenue $721.6 million (2007: $847.3 million)",
+    "source": "Crocs Inc. fiscal 2008 results release",
+    "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2009/CROCS-INC-REPORTS-FISCAL-2008-FOURTH-QUARTER-AND-ANNUAL-FINANCIAL-RESULTS/default.aspx",
+    "date": "2009-02"
+   },
+   {
+    "fact": "Record 2024 revenue of $4.1 billion (+4%)",
+    "source": "Crocs Inc. 2024 results release",
+    "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2025/Crocs-Inc.-Reports-Record-2024-Results-with-Annual-Revenues-of-4.1-Billion-Growing-4-Over-2023/",
+    "date": "2025-02"
+   },
+   {
+    "fact": "Share price low of $0.79 in Nov 2008 after a 2007 peak of $75.21",
+    "source": "Nasdaq",
+    "url": "https://www.nasdaq.com/articles/comeback-stock-2228-and-counting-2011-06-06",
+    "date": "2011-06-06"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A product everyone has an opinion about, a comeback twist and two clean numbers.",
+  "scheduling_note": "Some outlets say $185 million loss; use the company's $183.6 million.",
+  "planned_id": "150",
+  "planned_slot_ist": "2027-01-10T06:30"
+ },
+ {
+  "slug": "lottery_cash_value",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Powerball Lump Sum vs Annuity: $2.04B Was Really $997.6M",
+  "hook": "$997.6 million: the actual cash value of the record $2.04 billion Powerball jackpot.",
+  "story": "The advertised jackpot is the annuity: 30 payments over 29 years, each 5% bigger than the last. The cash option is the money actually in the prize pool today, and the Nov 2022 winner chose $997.6 million, less than half the headline. Federal income tax tops out at 37%, which would leave roughly $630 million, and the odds of winning were 1 in 292,201,338. Lesson: always turn a big number into today's cash before you get excited.",
+  "key_facts": [
+   {
+    "fact": "Record $2.04 billion jackpot (7 Nov 2022); winner took the $997.6 million cash option; annuity is 30 graduated payments over 29 years",
+    "source": "CBS News Los Angeles",
+    "url": "https://www.cbsnews.com/losangeles/news/edwin-castro-announced-as-2-04-billion-powerball-jackpot-winner",
+    "date": "2023-02-14"
+   },
+   {
+    "fact": "Grand prize odds 1 in 292,201,338",
+    "source": "Powerball prize chart",
+    "url": "https://www.powerball.com/powerball-prize-chart",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "Each annuity payment is 5% larger than the previous one",
+    "source": "USA Today via Yahoo News",
+    "url": "https://news.yahoo.com/annuity-lump-sum-calculating-much-174515536.html",
+    "date": "2022-11"
+   },
+   {
+    "fact": "Top federal income tax rate 37% (2026 brackets)",
+    "source": "IRS IR-2025-103",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+    "date": "2025-10-09"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A huge, often-searched number with a 'not what it seems' twist; present value explained through something everyone daydreams about.",
+  "scheduling_note": "$630M is 997.6 x (1 - 0.37), federal only, before deductions; label it 'roughly'. Confirm the 5% step on powerball.com.",
+  "planned_id": "138",
+  "planned_slot_ist": "2027-01-06T06:30"
+ },
+ {
+  "slug": "tax_bracket_myth",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Can a Raise Push You Into a Higher Tax Bracket? The Math",
+  "hook": "22% bracket, 12.4% tax: crossing into a higher bracket only taxes the dollars above the line.",
+  "story": "2026 US federal brackets for a single filer: 12% on taxable income up to $50,400 and 22% only on the part above it. At $55,000 of taxable income just the last $4,600 is taxed at 22%, so total income tax is $6,812, an average of 12.4%. A raise can't shrink your take-home through income tax: each extra $100 above the line costs $22 (benefit cliffs are a separate issue). Lesson: use your marginal rate for decisions and your average rate for budgeting.",
+  "key_facts": [
+   {
+    "fact": "Tax year 2026 (returns filed in 2027), single: 12% bracket to $50,400; 22% from $50,401 to $105,700; standard deduction $16,100",
+    "source": "IRS IR-2025-103",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+    "date": "2025-10-09"
+   },
+   {
+    "fact": "Tax on $55,000 taxable: 10% x 12,400 + 12% x 38,000 + 22% x 4,600 = $6,812 = 12.4% average",
+    "source": "own calculation from IRS brackets",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+    "date": "2025-10-09"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "One myth and one rule, the format that held 99% in the old Rule of 72 Short, and timely while 2026 returns are filed in early 2027.",
+  "scheduling_note": "Keep 14+ days from tax_refund_3366.",
+  "planned_id": "144",
+  "planned_slot_ist": "2027-01-08T06:30"
+ },
+ {
+  "slug": "social_security_62_vs_70",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Social Security at 62 vs 70: Wait 8 Years, Get 77% More",
+  "hook": "77% more every month: that's the gap between claiming Social Security at 62 and at 70.",
+  "story": "For anyone born in 1960 or later, full retirement age is 67: claim at 62 and you get 70% of your full benefit for life, while each year you wait past 67 adds 8%, reaching 124% at 70. 124 divided by 70 is 1.77. The catch: you collect nothing for those 8 years, so the bigger checks only pull ahead in total at about age 80 (simple sum, ignoring cost-of-living raises and interest). Lesson: the right age depends on health, other savings and a spouse; education, not advice.",
+  "key_facts": [
+   {
+    "fact": "Delayed retirement credits for people born 1943 or later: 8% per year (2/3 of 1% per month), stopping at age 70",
+    "source": "Social Security Administration",
+    "url": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "With full retirement age 67: 70% of the benefit at 62, 124% at 70; claiming at 70 instead of 62 raises the check about 77%",
+    "source": "AARP",
+    "url": "https://www.aarp.org/social-security/62-vs-67-vs-70/",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "Break-even: 0.70 x (age - 62) = 1.24 x (age - 70) gives age 80.4",
+    "source": "own calculation",
+    "url": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+    "date": "n/a"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A top US money question answered with one surprising number and a clear catch, aimed at the largest (US) audience.",
+  "scheduling_note": null,
+  "planned_id": "133",
+  "planned_slot_ist": "2027-01-04T18:30"
+ },
+ {
+  "slug": "buffett_coke_dividend",
+  "pillar": "founder",
+  "category": "money_math (dividend growth, told through Buffett)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Buffett's Coca-Cola Dividend: $1.3B In, $704M a Year",
+  "hook": "$704 million a year: the dividend Buffett now collects on a $1.3 billion Coca-Cola purchase.",
+  "story": "Berkshire Hathaway finished buying 400 million Coca-Cola shares in August 1994 for $1.3 billion in total. The dividend was $75 million that year and grew every year to $704 million in 2022, more than half the original cost every single year, and the stake was valued at $25 billion. Buffett's contrast: the same $1.3 billion in a high-grade 30-year bond would still pay about $80 million. Lesson: income that grows is compounding you can see; a past example, not a stock tip.",
+  "key_facts": [
+   {
+    "fact": "Purchase of 400 million Coca-Cola shares completed Aug 1994 for $1.3 billion; dividend $75 million in 1994 and $704 million in 2022; stake valued at $25 billion at year-end 2022; a flat $1.3 billion bond would pay about $80 million",
+    "source": "Warren Buffett, Berkshire Hathaway 2022 shareholder letter",
+    "url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+    "date": "2023-02-25"
+   }
+  ],
+  "related_long": "L011_buffett",
+  "why_it_should_work": "Feeds the Buffett long film with a fresh angle (not 'rich after 52') and is money math like the dividends-vs-buybacks Short that held 62.7%.",
+  "scheduling_note": "On-screen disclaimer (returns shown); never imply buying Coca-Cola.",
+  "planned_id": "142",
+  "planned_slot_ist": "2027-01-07T18:30"
+ },
+ {
+  "slug": "nikkei_34_years",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Japan's Stock Market Took 34 Years to Recover. Why?",
+  "hook": "34 years: how long Japan's Nikkei 225 took to close above its 1989 record.",
+  "story": "29 Dec 1989: at the height of Japan's asset bubble the Nikkei closed at 38,915.87. The bubble burst in the early 1990s, and the index didn't close above that level until 22 Feb 2024, at 39,098.68, more than 34 years later. The companies kept working; the starting price was simply far too high. Lesson: the price you pay matters, and spreading money across countries and over time protects you from buying everything at one peak; not a stock tip.",
+  "key_facts": [
+   {
+    "fact": "Nikkei closed at 39,098.68 on 22 Feb 2024, topping the 29 Dec 1989 closing record of 38,915.87",
+    "source": "Reuters via Yahoo Finance; Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2024/02/22/markets/japan-stocks-hits-record-high/",
+    "date": "2024-02-22"
+   }
+  ],
+  "related_long": "L008_stock_market",
+  "why_it_should_work": "A shocking, checkable number that breaks the 'stocks always bounce back fast' belief; follows the Japan rate-hike news Short that held 63%.",
+  "scheduling_note": "Index points, no currency. Keep 14+ days from loss_recovery_math.",
+  "planned_id": "143",
+  "planned_slot_ist": "2027-01-07T22:30"
+ },
+ {
+  "slug": "toblerone_shrinkflation",
+  "pillar": "financing_traps",
+  "category": "money_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "What Is Shrinkflation? Toblerone Cut 10% and Kept the Box",
+  "hook": "10% less chocolate, same box: Toblerone's wider gaps turned a 400g bar into 360g in 2016.",
+  "story": "Nov 2016: Mondelez widened the gaps between Toblerone's peaks in the UK, cutting the 400g bar to 360g and the 170g bar to 150g, and blamed higher ingredient costs. Shoppers noticed, and in 2018 the classic shape came back at 200g, but the price went from £1 for 150g to an expected £2.50, about 87% more per gram. Lesson: shrinkflation hides a price rise in the pack, so compare the unit price (per 100g), not the sticker or the box.",
+  "key_facts": [
+   {
+    "fact": "UK Toblerone: 400g bar cut to 360g and 170g to 150g by widening the gaps; Mondelez cited higher ingredient costs",
+    "source": "ITV News",
+    "url": "https://itv.com/news/2016-11-08/toblerone-faces-backlash-after-size-reduction",
+    "date": "2016-11-08"
+   },
+   {
+    "fact": "Toblerone returning to the original design; bar to weigh 200g",
+    "source": "ITV News",
+    "url": "https://itv.com/news/2018-07-21/toblerone-to-go-back-to-original-design-and-scrap-the-gaps-after-struggle-to-convince-fans",
+    "date": "2018-07-21"
+   },
+   {
+    "fact": "150g bar sold for £1; new 200g bar expected to retail at £2.50 (£2 on promotion)",
+    "source": "The Grocer",
+    "url": "https://www.thegrocer.co.uk/buying-and-supplying/fmcg-prices-and-promotions/toblerone-bars-lose-the-big-gaps-with-a-price-hike/569676.article",
+    "date": "2018-07"
+   },
+   {
+    "fact": "Unit price: £0.67 per 100g (1/150g) vs £1.25 per 100g (2.50/200g) = +87.5%",
+    "source": "own calculation",
+    "url": "https://www.thegrocer.co.uk/buying-and-supplying/fmcg-prices-and-promotions/toblerone-bars-lose-the-big-gaps-with-a-price-hike/569676.article",
+    "date": "n/a"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Famous product, a visible trick and global relevance: a money-trap story that doesn't feel like a lecture.",
+  "scheduling_note": "UK-only change, figures in GBP; £2.50 was the expected price, label it so. Shrinkflation is not covered in the 30 Dec inflation long (old spec); if you treat it as the same topic, move it to 14 Jan or later."
+ },
+ {
+  "slug": "salary_negotiation_66",
+  "pillar": "earn_more",
+  "category": "money_math (earn more)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Should You Negotiate Salary? 66% Who Asked Got More",
+  "hook": "66% of US workers who asked for more pay when hired got more, yet about 6 in 10 never asked.",
+  "story": "Pew Research (survey Feb 2023): about 60% of workers did not ask for more than the first offer the last time they were hired. Of those who asked, 28% got what they asked for and 38% got more than first offered but less than they asked, 66% in all. The math: an extra $3,000 at the start, carried through 30 years of 3% raises, adds up to about $143,000 more pay before tax. Lesson: your first salary is the base every raise multiplies, so ask once, politely, with a market number.",
+  "key_facts": [
+   {
+    "fact": "Most US workers (about 60%) did not ask for higher pay than first offered when last hired",
+    "source": "Pew Research Center short read",
+    "url": "https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/",
+    "date": "2023-04-05"
+   },
+   {
+    "fact": "Among those who asked: 28% got the pay they asked for, 38% got more than first offered but less than asked, 35% got only the initial offer",
+    "source": "Pew Research Center topline",
+    "url": "https://legacy.pewresearch.org/wp-content/uploads/2023/04/sr_2023.04.04_salaryneg_topline.pdf",
+    "date": "2023-04-04"
+   },
+   {
+    "fact": "$3,000 x ((1.03^30 - 1) / 0.03) = about $142,700 extra pay over 30 years",
+    "source": "own calculation",
+    "url": "https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/",
+    "date": "n/a"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Earn-more with one sourced number and one money-math payoff; the raise-vs-switch Short (70 views) shows this pillar draws.",
+  "scheduling_note": "Pew pages block automated fetches; the 60% is reported by NBC citing Pew, the 28%/38% by the topline. Spec writer: open the Pew topline to confirm.",
+  "planned_id": "136",
+  "planned_slot_ist": "2027-01-05T18:30"
+ },
+ {
+  "slug": "overdraft_17000_apr",
+  "pillar": "financing_traps",
+  "category": "money_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Overdraft Fees Explained: A $34 Fee Is 17,000% APR",
+  "hook": "17,000% APR: what a $34 overdraft fee on a $24 purchase, repaid in three days, works out to as a loan.",
+  "story": "The CFPB found in 2014 that most debit-card overdrafts were for $24 or less and were repaid within three days, while the median fee was $34; priced as a loan, that's about 17,000% APR. A 2024 CFPB fact sheet on the biggest banks still put it above 16,000%. The fix many people miss: since 2010 a US bank can't charge an overdraft fee on ATM or one-time debit card purchases unless you opted in. Lesson: check whether you opted in, opt out if you don't need it, and keep a small buffer.",
+  "key_facts": [
+   {
+    "fact": "Median overdraft fee $34; most debit overdrafts $24 or less and repaid within three days; equivalent to a 17,000% APR",
+    "source": "CFPB press release",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/",
+    "date": "2014-07-31"
+   },
+   {
+    "fact": "Very large banks: average overdraft about $26 repaid within three days, over 16,000% APR equivalent",
+    "source": "CFPB fact sheet",
+    "url": "https://files.consumerfinance.gov/f/documents/cfpb_overdraft-credit-very-large-financial-institutions_fact-sheet_2024-01.pdf",
+    "date": "2024-01"
+   },
+   {
+    "fact": "Regulation E: no overdraft fee on ATM or one-time debit card transactions unless the consumer opts in (rule from 2009-10, now 12 CFR 1005.17)",
+    "source": "Federal Register (Federal Reserve Board rule)",
+    "url": "https://www.federalregister.gov/documents/2010/06/04/2010-13280/electronic-fund-transfers",
+    "date": "2010-06-04"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A shocking, sourced number plus a fix viewers can act on the same day.",
+  "scheduling_note": "Same 'fee turned into an APR' angle as the 29 Dec payday-loan Short, so keep 14+ days from it. Don't claim current status of the 2024 CFPB overdraft rule."
+ },
+ {
+  "slug": "subscriptions_86_vs_219",
+  "pillar": "financing_traps",
+  "category": "money_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Subscription Trap: You Guess $86, the Average Is $219",
+  "hook": "$133 a month: how much more people spend on subscriptions than they think, $219 against a guess of $86.",
+  "story": "C+R Research asked 1,000 US adults in 2022 to guess their monthly subscription spending, and the average guess was $86. After listing every streaming, app, delivery and membership charge, the real average was $219. 72% had all their subscriptions on autopay, and $133 a month is about $1,600 a year. Lesson: once a year, scan three months of statements and cancel anything you didn't use last month.",
+  "key_facts": [
+   {
+    "fact": "Average initial guess $86 a month vs itemised $219; gap $133; survey of about 1,000 US consumers, April-May 2022",
+    "source": "C+R Research",
+    "url": "https://www.crresearch.com/blog/subscription-service-statistics",
+    "date": "2022"
+   },
+   {
+    "fact": "72% had all subscriptions on autopay; respondents had 10 seconds for the first estimate",
+    "source": "Business Insider India",
+    "url": "https://businessinsider.in/tech/news/forgotten-subscriptions-cost-consumers-an-average-of-133-more-than-they-realize-a-month-according-to-a-new-study/amp_articleshow/91970272.cms",
+    "date": "2022-06"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Relatable (everyone does it) with a quick win and no jargon.",
+  "scheduling_note": "Label the figures 2022.",
+  "planned_id": "140",
+  "planned_slot_ist": "2027-01-06T22:30"
+ },
+ {
+  "slug": "dyson_5127_prototypes",
+  "pillar": "founder",
+  "category": "company_story (founder)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Did Dyson Start? 5,127 Prototypes Before One Worked",
+  "hook": "5,127 prototypes: how many vacuums James Dyson built before his bagless design worked.",
+  "story": "Fed up with bags that clogged and lost suction, James Dyson built cyclone prototypes in his shed from 1979 to 1984: 5,127 of them, which he calls 5,126 failures. British manufacturers didn't take it, so a Japanese firm licensed it as the G-Force in 1986, selling for about $2,000, and the royalties helped fund his own DC01 in 1993. Lesson: each failure was a small, cheap test, and licensing paid for the big bet; no myths, it took about 14 years.",
+  "key_facts": [
+   {
+    "fact": "5,127 prototypes to reach the first bagless cyclonic vacuum",
+    "source": "Dyson",
+    "url": "https://www.dyson.com/discover/innovation/behind-the-invention/only-a-dyson-works-like-a-dyson",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "Dyson on 5,127 prototypes and 5,126 failures",
+    "source": "Gizmodo interview",
+    "url": "https://gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556",
+    "date": "2011"
+   },
+   {
+    "fact": "G-Force, licensed to Apex in Japan, produced from 1986 and sold for the equivalent of about $2,000; royalties let Dyson set up his own company; DC01 in 1993",
+    "source": "V&A collection; Wikipedia (Dyson company)",
+    "url": "https://collections.vam.ac.uk/item/O146046",
+    "date": "undated (accessed 2026-12-26)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A founder story with a documented, odd-looking number and a usable lesson about iteration, without myths.",
+  "scheduling_note": "Sits right before the Nike long film (Fri 23:30 IST): founder audience. Sources differ on DC01 month (Jan, May or July 1993); say 1993.",
+  "planned_id": "146",
+  "planned_slot_ist": "2027-01-08T22:30"
+ },
+ {
+  "slug": "penny_doubling_30_days",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "A Penny Doubled for 30 Days: Only $5,243 on Day 20",
+  "hook": "$5.37 million on day 30, but only $5,243 on day 20: that's the secret of the doubling penny.",
+  "story": "Start with one cent and double it every day: day 20 is $5,242.88, day 29 is $2.68 million and day 30 is $5,368,709.12. Half the final pile arrives on the last day and about 97% in the last five. Real money doesn't double daily; at about 7% a year it doubles roughly every 10 years (Rule of 72), so the late surge takes decades. Lesson: compounding pays most at the end, which is why stopping early costs the most.",
+  "key_facts": [
+   {
+    "fact": "Day n = $0.01 x 2^(n-1): day 20 = $5,242.88; day 25 = $167,772.16 (3.1% of final); day 29 = $2,684,354.56; day 30 = $5,368,709.12",
+    "source": "own calculation",
+    "url": "n/a",
+    "date": "n/a"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Fits the channel name (Penny to Billion), a classic viral puzzle, and the day-20 twist keeps people watching to the end.",
+  "scheduling_note": "Compounding topic: keep 14+ days from the 25 Dec compounding long and the 1 Jan start-early Short."
+ },
+ {
+  "slug": "loss_recovery_math",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Lose 50%, Need 100%: The Stock Market Recovery Math",
+  "hook": "131%: the gain the S&P 500 needed just to get back to even after its 57% fall in 2007-09.",
+  "story": "Lose 50% and $100 becomes $50, and getting back to $100 takes +100%. The S&P 500 fell about 57% from its Oct 2007 peak to March 2009, so it needed about +131%, and it only closed at a new record on 28 March 2013, five and a half years after the old high. Small losses are easy to recover (-10% needs +11%, -20% needs +25%), big ones aren't. Lesson: avoiding the big loss matters most, so spread your money, don't invest borrowed money or cash you'll need soon; not a stock tip.",
+  "key_facts": [
+   {
+    "fact": "S&P 500 closed at a record 1,569 on 28 March 2013, above its 9 Oct 2007 record (1,565)",
+    "source": "NPR",
+    "url": "https://www.npr.org/sections/thetwo-way/2013/03/28/175610809/1-569-s-p-closes-at-all-time-high-rising-above-oct-2007-mark",
+    "date": "2013-03-28"
+   },
+   {
+    "fact": "S&P 500 fell 56.8% from 9 Oct 2007 to 9 March 2009 (closing low 676.53)",
+    "source": "Stacker, 'Every major stock market correction since 1950'",
+    "url": "https://stacker.com/stories/business-economy/every-major-stock-market-correction-1950-and-how-long-recovery-took",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "1,565.15 / 676.53 = 2.31, i.e. +131% needed",
+    "source": "own calculation",
+    "url": "n/a",
+    "date": "n/a"
+   }
+  ],
+  "related_long": "L008_stock_market",
+  "why_it_should_work": "One rule and one number, a markets explainer with high retention potential.",
+  "scheduling_note": "Both this and the Nikkei Short are 'how long to recover' stories; keep them 14+ days apart. Spec writer: confirm closes with S&P Dow Jones Indices."
+ },
+ {
+  "slug": "zimbabwe_35_quadrillion",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Zimbabwe's $100 Trillion Note: Hyperinflation Explained",
+  "hook": "35 quadrillion Zimbabwe dollars for one US dollar: the rate when Zimbabwe retired its currency in 2015.",
+  "story": "Jan 2009: Zimbabwe's central bank issued a 100 trillion dollar banknote. Economist Steve Hanke estimated that by mid-November 2008 prices were doubling about every 24.7 hours. In 2015 the bank formally retired the currency, converting bank balances at 35 quadrillion Zimbabwe dollars to one US dollar. Lesson: printing money to pay bills wipes out savings, which is why central banks aim for low, steady inflation of about 2%.",
+  "key_facts": [
+   {
+    "fact": "Zimbabwe 100 trillion dollar banknote (dated 2008, issued Jan 2009) in the national collection",
+    "source": "Smithsonian National Museum of American History",
+    "url": "https://www.si.edu/object/nmah_1694052",
+    "date": "undated (accessed 2026-12-26)"
+   },
+   {
+    "fact": "Central bank exchanged accounts at 35 quadrillion Zimbabwe dollars to US$1; currency lost legal tender status 30 Sept 2015",
+    "source": "Fortune",
+    "url": "https://fortune.com/2015/06/12/zimbabwe-hyperinflation/",
+    "date": "2015-06-12"
+   },
+   {
+    "fact": "Hyperinflation peaked mid-November 2008; prices doubled about every 24.7 hours",
+    "source": "Steve Hanke (Cato Institute; Hanke and Bostrom paper)",
+    "url": "https://www.cato.org/publications/commentary/inflation-inferno-roared-away-until-mid-november-2008",
+    "date": "2009"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A visual, unbelievable number that explains inflation better than any chart.",
+  "scheduling_note": "Keep 14+ days from the 30 Dec inflation long. Economics only: no politicians named."
+ },
+ {
+  "slug": "tax_refund_3366",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Is a Big Tax Refund Good? The Average Was $3,366",
+  "hook": "$3,366: the average IRS refund in 2026, money people lent the government at 0% interest.",
+  "story": "IRS filing-season statistics through 16 Oct 2026 show 110.8 million refunds averaging $3,366, up from $3,052 in 2025. A refund isn't a bonus; it's your own pay withheld too high all year, about $280 a month. Some people like the forced saving, others adjust Form W-4 and send that $280 a month to debt or savings. Lesson: a small refund and a bigger paycheck wins, if you'll actually use the money well.",
+  "key_facts": [
+   {
+    "fact": "Cumulative through week ending 16 Oct 2026: 110,802,000 refunds; average refund $3,366 (2025: $3,052, +10.3%); total $372.945 billion",
+    "source": "IRS filing season statistics",
+    "url": "https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026",
+    "date": "2026-11-18 (page updated)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Timely for the Feb-April refund season with heavy search interest and one clear reframe.",
+  "scheduling_note": "Keep 14+ days from tax_bracket_myth (8 Jan)."
+ },
+ {
+  "slug": "rent_to_own_tv",
+  "pillar": "financing_traps",
+  "category": "money_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Is Rent-to-Own Worth It? A $300 TV for $832",
+  "hook": "$832 for a $300 TV: a typical rent-to-own deal works out to about 254% APR.",
+  "story": "Rent-to-own lets you take a TV home for a weekly payment with no credit check. In the Congressional Research Service's example, a $300 TV at $16 a week for 52 weeks costs $832, about 254% APR, and the FTC told Congress that rent-to-own prices can run two to three times retail. Most customers keep paying until they own the item, so they pay the whole markup. Lesson: saving the same $16 a week for 19 weeks buys the TV outright.",
+  "key_facts": [
+   {
+    "fact": "Example: 19-inch TV, $300 retail, $16 a week for 52 weeks = $832, about 254% APR",
+    "source": "Congressional Research Service RS21467",
+    "url": "https://www.everycrsreport.com/reports/RS21467.html",
+    "date": "undated CRS report (accessed 2026-12-26)"
+   },
+   {
+    "fact": "Rent-to-own prices can be two to three times retail prices, and sometimes more",
+    "source": "FTC prepared statement to Congress",
+    "url": "https://www.ftc.gov/sites/default/files/documents/public_statements/prepared-statement-federal-trade-commission-rent-own-transactions/110726renttoowntestimony.pdf",
+    "date": "2011-07-26"
+   },
+   {
+    "fact": "Rent-to-own deals can carry equivalent interest rates as high as 311%",
+    "source": "Consumer Reports",
+    "url": "https://www.consumerreports.org/media-room/press-releases/2011/06/rent-to-own-services-can-have-equivalent-interest-rates-as-high-as-311-percent-/",
+    "date": "2011-06"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "The brief's named trap, with simple arithmetic and a shocking total.",
+  "scheduling_note": "Keep 14+ days from the 29 Dec payday-loan Short. The often-quoted '70% end up buying' comes from a 2000 FTC survey via secondary sources; leave it out unless confirmed."
+ },
+ {
+  "slug": "sensex_100_to_80000",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Sensex Explained: From 100 to 80,000 in 45 Years",
+  "hook": "100 to 80,000: the Sensex's climb from its 1978-79 base to July 2024.",
+  "story": "The Sensex tracks 30 large companies on the BSE, starting from a base of 100 in 1978-79. On 3 July 2024 it crossed 80,000 for the first time: an 800-fold rise, about 16% a year before dividends, in a country where inflation was also high. The catch: the index keeps replacing companies that fade, and the path had deep crashes along the way. Lesson: an index is a basket that renews itself, so time in the market beats timing; past returns aren't a promise and this is not a stock tip.",
+  "key_facts": [
+   {
+    "fact": "BSE Sensex base: 1978-79 = 100",
+    "source": "RBI Handbook of Statistics on the Indian Economy",
+    "url": "https://website.rbi.org.in/documents/d/rbi/182t_hbs-2024-25_29082025-21",
+    "date": "2025-08-29"
+   },
+   {
+    "fact": "Sensex crossed 80,000 for the first time on 3 July 2024",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/stock-market-news/sensex-crosses-80k-for-the-first-time-gains-10k-since-result-day-low-124070301090_1.html",
+    "date": "2024-07-03"
+   },
+   {
+    "fact": "800x over about 45.25 years (Apr 1979 to Jul 2024) = about 15.9% a year, price only",
+    "source": "own calculation",
+    "url": "n/a",
+    "date": "n/a"
+   }
+  ],
+  "related_long": "L008_stock_market",
+  "why_it_should_work": "India markets explainer with one giant, simple number; fills an India slot without another company story.",
+  "scheduling_note": "Spec writer: source any crash figure (e.g. 2008) before using it; on-screen disclaimer (returns shown).",
+  "planned_id": "151",
+  "planned_slot_ist": "2027-01-10T18:30"
+ },
+ {
+  "slug": "deferred_interest_trap",
+  "pillar": "financing_traps",
+  "category": "money_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "No Interest If Paid in Full? The Deferred Interest Trap",
+  "hook": "$65 of interest on a $100 balance: the catch hidden in 'no interest if paid in full'.",
+  "story": "CFPB's example: a $400 TV on a store card, 'no interest if paid in full in 12 months', at 25% APR. Pay off $300 and leave $100 at the deadline, and the card adds all the interest it had been tracking since day one, $65, so you owe $165. Bankrate's 2025 survey put the average retail card APR at 30.14%. Lesson: the word 'if' signals deferred interest, so divide the price by one month less than the promo and pay that every month, or pick a true 0% offer.",
+  "key_facts": [
+   {
+    "fact": "$400 TV, 'no interest if paid in full in 12 months', 25% rate; $100 left at the end means $65 deferred interest, $165 owed",
+    "source": "CFPB blog",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+    "date": "2017-06-08"
+   },
+   {
+    "fact": "Average retail credit card APR 30.14% (store-only cards 31.64%)",
+    "source": "Bankrate retail card survey",
+    "url": "https://www.bankrate.com/press-releases/average-retail-credit-card-apr-remains-above-30-near-a-record-high/",
+    "date": "2025-09-15"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A checkout trap millions fall into, with a crisp official example.",
+  "scheduling_note": "Keep 14+ days from the 27 Dec no-cost EMI Short and the 1 Jan credit-card long."
+ },
+ {
+  "slug": "degree_earnings_774",
+  "pillar": "earn_more",
+  "category": "money_math (earn more)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Is College Worth It? Degree Holders Earn $774 More a Week",
+  "hook": "$774 a week: the median pay gap between US bachelor's degree holders and high-school graduates in 2025.",
+  "story": "BLS 2025 annual averages: full-time workers aged 25 and over with a bachelor's degree or higher had median weekly earnings of $1,740, against $966 for high-school graduates with no college: $774 a week, about $40,000 a year. The catch: a median hides huge gaps by major, school and debt, so some degrees pay back fast and others barely do. Lesson: before you borrow, check earnings for that specific field and school, not the average degree.",
+  "key_facts": [
+   {
+    "fact": "2025 annual averages, full-time workers 25+: median weekly earnings $1,740 (bachelor's or higher) vs $966 (high school, no college)",
+    "source": "BLS Usual Weekly Earnings news release",
+    "url": "https://www.bls.gov/news.release/archives/wkyeng_01282026.htm",
+    "date": "2026-01-28"
+   },
+   {
+    "fact": "$774 x 52 = $40,248 a year",
+    "source": "own calculation",
+    "url": "n/a",
+    "date": "n/a"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A big debate question with an official number; comment-friendly earn-more topic.",
+  "scheduling_note": null,
+  "planned_id": "149",
+  "planned_slot_ist": "2027-01-09T22:30"
+ },
+ {
+  "slug": "step_up_sip_10_percent",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Step-Up SIP: ₹10,000 a Month, ₹99 Lakh vs ₹1.97 Crore",
+  "hook": "₹1.97 crore vs ₹99 lakh: same ₹10,000 SIP, but one raises it 10% every year.",
+  "story": "Flat: ₹10,000 a month for 20 years at an assumed 12% a year grows to about ₹98.9 lakh, from ₹24 lakh invested. Raise the SIP by 10% every year and it grows to about ₹1.97 crore, though you also invest more, about ₹68.7 lakh, so show both numbers. The point: lifting your SIP with each pay rise moves the result as much as chasing a higher return. Lesson: tie your SIP to your salary; illustrative maths, returns are not guaranteed.",
+  "key_facts": [
+   {
+    "fact": "Flat SIP: 10,000 x ((1.01^240 - 1) / 0.01) = about Rs 98.9 lakh; invested Rs 24 lakh (12% a year as 1% a month, end-of-month payments)",
+    "source": "own calculation",
+    "url": "n/a",
+    "date": "n/a"
+   },
+   {
+    "fact": "10% annual step-up: sum over years k=0..19 of 10,000 x 1.1^k x 12.6825 x 1.126825^(19-k) = about Rs 1.97 crore; invested 1,20,000 x 57.275 = about Rs 68.7 lakh",
+    "source": "own calculation",
+    "url": "n/a",
+    "date": "n/a"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "India money math in ₹ on a huge Indian search topic (SIP), using a lever the channel hasn't covered.",
+  "scheduling_note": "Keep 14+ days from the 1 Jan start-early Short and 26 Dec save-for-$1M Short. Hook number is computed (assert it in the spec); disclaimer on screen."
+ },
+ {
+  "slug": "negative_equity_car_loan",
+  "pillar": "financing_traps",
+  "category": "money_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Underwater on Your Car Loan? 29.6% of Trade-Ins Are",
+  "hook": "29.6% of new-car trade-ins were underwater in mid-2026, by $6,884 on average.",
+  "story": "Edmunds, Q2 2026: 29.6% of trade-ins toward new cars carried negative equity, and those buyers owed on average $6,884 more than the car was worth. Dealers usually roll that debt into the new loan, so you pay interest on a car you no longer own and start the next loan underwater too. Long loans plus fast depreciation cause it. Lesson: before trading in, compare your loan payoff with the car's value, and if you're under, keep driving and pay it down.",
+  "key_facts": [
+   {
+    "fact": "Q2 2026: 29.6% of trade-ins toward new-vehicle purchases had negative equity; average $6,884 (Q1 2026: $7,183; Q2 2025: $6,754)",
+    "source": "Edmunds press release",
+    "url": "https://www.edmunds.com/press/q2-new-vehicle-purchases-with-negative-equity-trade-ins-hit-record-monthly-payments-and-interest-costs-edmunds-reports.html",
+    "date": "2026-07"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A common, costly trap with a fresh, dated number.",
+  "scheduling_note": "Third car-finance topic in a month (car loan 24 Dec, depreciation 28 Dec): keep 14+ days away. A Q3 2026 Edmunds figure (29.1%, $7,107) was seen only secondhand; update if Edmunds has published it."
+ }
+]
