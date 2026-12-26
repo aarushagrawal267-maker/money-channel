@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.882,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "77% more, every month: that's the gap between claiming Social Security at 62 and at 70.",
+      "vo": "Seventy-seven percent more, every month. That's the gap between claiming Social Security at sixty-two and at seventy.",
+      "start": 0.3,
+      "end": 5.683,
+      "duration": 5.383
+    },
+    {
+      "id": 2,
+      "scene": "T02_fra",
+      "caption": "Born in 1960 or later? Your full retirement age is 67.",
+      "vo": "Born in nineteen sixty or later? Your full retirement age is sixty-seven.",
+      "start": 5.983,
+      "end": 9.958,
+      "duration": 3.975
+    },
+    {
+      "id": 3,
+      "scene": "T03_early",
+      "caption": "Claim at 62, and you get 70% of your full benefit, for life.",
+      "vo": "Claim at sixty-two, and you get seventy percent of your full benefit, for life.",
+      "start": 10.258,
+      "end": 14.415,
+      "duration": 4.157
+    },
+    {
+      "id": 4,
+      "scene": "T04_credit",
+      "caption": "Waiting past 67? Each year adds another 8%.",
+      "vo": "Waiting past sixty-seven? Each year adds another eight percent.",
+      "start": 14.715,
+      "end": 17.777,
+      "duration": 3.062
+    },
+    {
+      "id": 5,
+      "scene": "T05_max",
+      "caption": "At 70, you get 124%.",
+      "vo": "At seventy, you get a hundred and twenty-four percent.",
+      "start": 18.077,
+      "end": 20.299,
+      "duration": 2.222
+    },
+    {
+      "id": 6,
+      "scene": "T06_math",
+      "caption": "124 divided by 70 is 1.77.",
+      "vo": "A hundred and twenty-four, divided by seventy, is one point seven seven.",
+      "start": 20.599,
+      "end": 23.664,
+      "duration": 3.066
+    },
+    {
+      "id": 7,
+      "scene": "T07_why",
+      "caption": "So why doesn't everyone wait?",
+      "vo": "So why doesn't everyone wait?",
+      "start": 23.964,
+      "end": 25.742,
+      "duration": 1.778
+    },
+    {
+      "id": 8,
+      "scene": "T08_nothing",
+      "caption": "Because for those 8 years, you collect nothing.",
+      "vo": "Because for those eight years, you collect nothing.",
+      "start": 26.042,
+      "end": 28.255,
+      "duration": 2.213
+    },
+    {
+      "id": 9,
+      "scene": "T09_even",
+      "caption": "Add up every check, and waiting only pulls ahead at about age 80.",
+      "vo": "Add up every check, and waiting only pulls ahead at about age eighty.",
+      "start": 28.555,
+      "end": 31.974,
+      "duration": 3.419
+    },
+    {
+      "id": 10,
+      "scene": "T10_simple",
+      "caption": "A simple sum, ignoring cost-of-living raises and interest.",
+      "vo": "A simple sum, ignoring cost-of-living raises and interest.",
+      "start": 32.274,
+      "end": 35.229,
+      "duration": 2.955
+    },
+    {
+      "id": 11,
+      "scene": "T11_depends",
+      "caption": "The right age depends on health, other savings and a spouse.",
+      "vo": "The right age depends on health, other savings and a spouse.",
+      "start": 35.529,
+      "end": 38.585,
+      "duration": 3.056
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "Whatever you choose, know the number:",
+      "vo": "Whatever you choose, know the number:",
+      "start": 38.885,
+      "end": 40.682,
+      "duration": 1.797
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+ "title": "Social Security at 62 vs 70: Wait 8 Years, Get 77% More",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "77% more, every month: that's the gap between claiming Social Security at 62 and at 70.",
+     "spoken": "Seventy-seven percent more, every month. That's the gap between claiming Social Security at sixty-two and at seventy.",
+     "hero": "frame 0, A POST OFFICE LOBBY AFTER HOURS: 77% in gold leaf on the glass of the service window, MORE EVERY MONTH, the question CLAIM SOCIAL SECURITY AT 62 OR 70? over a bank of brass P.O. box doors",
+     "typed": "77% · MORE EVERY MONTH · SOCIAL SECURITY: CLAIM AT 62 OR 70? · AARP, OCT 12, 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_fra",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Born in 1960 or later? Your full retirement age is 67.",
+     "spoken": "Born in nineteen sixty or later? Your full retirement age is sixty-seven.",
+     "hero": "a postmark slams on an envelope: BORN 1960 OR LATER round the ring, 67 lands in the middle on 'sixty-seven'; AGE FOR YOUR FULL BENEFIT",
+     "typed": "AGE FOR YOUR FULL BENEFIT · BORN 1960 OR LATER · 67 · SSA RULES, AS OF 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_early",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Claim at 62, and you get 70% of your full benefit, for life.",
+     "spoken": "Claim at sixty-two, and you get seventy percent of your full benefit, for life.",
+     "hero": "the stamp sheets at true scale (1 STAMP = 1% OF THE FULL BENEFIT): the CLAIMED AT 62 sheet fills to 70 stamps, 70% lands on 'seventy'; a dashed gilt line marks the FULL BENEFIT (100%); FOR LIFE tag",
+     "typed": "1 STAMP = 1% OF THE FULL BENEFIT · CLAIMED AT 62 · 70% · FULL BENEFIT · FOR LIFE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_credit",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Waiting past 67? Each year adds another 8%.",
+     "spoken": "Waiting past sixty-seven? Each year adds another eight percent.",
+     "hero": "the CLAIMED AT 70 sheet: 100 stamps at 67, then three gold groups of 8 stamps (68, 69, 70) tear on, +8% on 'eight percent'",
+     "typed": "CLAIMED AT 70 · 100% AT 67 · +8% · +8% · +8% · +8% A YEAR (2/3 OF 1% A MONTH), UNTIL 70",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_max",
+   "lines": [
+    {
+     "id": 5,
+     "text": "At 70, you get 124%.",
+     "spoken": "At seventy, you get a hundred and twenty-four percent.",
+     "hero": "124% lands in gold leaf over the tall sheet on 'hundred'",
+     "typed": "124%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_math",
+   "lines": [
+    {
+     "id": 6,
+     "text": "124 divided by 70 is 1.77.",
+     "spoken": "A hundred and twenty-four, divided by seventy, is one point seven seven.",
+     "hero": "both sheets side by side: a gilt bracket spans the 54 extra stamps; 124 ÷ 70 = 1.77 lands on 'one point'; 77% MORE",
+     "typed": "124 ÷ 70 = 1.77 · 77% MORE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_why",
+   "lines": [
+    {
+     "id": 7,
+     "text": "So why doesn't everyone wait?",
+     "spoken": "So why doesn't everyone wait?",
+     "hero": "the question on the glass above a wall of 96 brass P.O. boxes",
+     "typed": "WHY NOT WAIT?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_nothing",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Because for those 8 years, you collect nothing.",
+     "spoken": "Because for those eight years, you collect nothing.",
+     "hero": "the wall of 96 P.O. boxes at true scale (8 rows: ages 62 to 69, 12 months each), every window empty; a postmark $0 slams on 'nothing'; 8 YEARS = 96 MONTHS",
+     "typed": "AGE 62 … 69 · 8 YEARS · 96 MONTHS · $0 · ONE BOX = ONE MONTH, IF YOU WAIT FOR 70",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T09_even",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Add up every check, and waiting only pulls ahead at about age 80.",
+     "spoken": "Add up every check, and waiting only pulls ahead at about age eighty.",
+     "hero": "a running total drawn in two lines (claimed at 62 from 62, claimed at 70 from 70, true slopes 0.70 and 1.24); they cross at 80.4: BREAK-EVEN ≈ AGE 80 lands on 'eighty'",
+     "typed": "TOTAL COLLECTED · CLAIMED AT 62 · CLAIMED AT 70 · 62 · 70 · 80 · 90 · BREAK-EVEN ≈ AGE 80 · 0.70 × (AGE − 62) = 1.24 × (AGE − 70) → AGE 80.4",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_simple",
+   "lines": [
+    {
+     "id": 10,
+     "text": "A simple sum, ignoring cost-of-living raises and interest.",
+     "spoken": "A simple sum, ignoring cost-of-living raises and interest.",
+     "hero": "a note card pinned under the chart: SIMPLE SUM · NO COST-OF-LIVING RAISES · NO INTEREST",
+     "typed": "SIMPLE SUM · NO COST-OF-LIVING RAISES · NO INTEREST",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_depends",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The right age depends on health, other savings and a spouse.",
+     "spoken": "The right age depends on health, other savings and a spouse.",
+     "hero": "a sorting case with three labelled pigeonholes; a letter slides into each on its word: HEALTH, OTHER SAVINGS, A SPOUSE (a postcard photo of a retired couple); EDUCATION, NOT ADVICE",
+     "typed": "WHAT DECIDES IT · HEALTH · OTHER SAVINGS · A SPOUSE · EDUCATION, NOT ADVICE",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Whatever you choose, know the number:",
+     "spoken": "Whatever you choose, know the number:",
+     "hero": "the camera pulls back over the lobby wall, then glides back to the gold-leaf 77%: the last 0.6 s hold the frame-0 key (the Short loops into 'Seventy-seven percent more')",
+     "typed": "(no new type: the wide shot of the lobby wall)",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every number shown or spoken is a constant in facts.py with its source, URL and date; computed numbers are asserted there. ssa.gov answers 403 to this machine (WebFetch and curl), so the SSA pages were confirmed through ssa.gov-restricted web search (mode standard), which returned the pages' own text; the AARP page was opened directly (HTTP 200).",
+  "Line 1 (and frame 0): 77% more every month. AARP, Phil Pruitt, 'Collecting Social Security at 62 vs 67 vs 70' (published Oct 12, 2026): https://www.aarp.org/social-security/62-vs-67-vs-70/ : 'if you file for Social Security at 70, for the rest of your life, you'll get 24 percent more per month than if you'd done so at full retirement age - and 77 percent more than if you'd claimed at 62.' Computed from the SSA percentages: 124 / 70 = 1.7714, i.e. 77% more (asserted).",
+  "Line 2: SSA, Benefits Planner 'Retirement Age and Benefit Reduction' for 1960 (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/1960.html : 'If you were born in 1960 your full retirement age is 67.' AARP (Oct 12, 2026): FRA 'settles at 67 for anyone born in 1960 or afterward'. (SSA: people born on January 1 use the previous year's rule; in the description.)",
+  "Line 3: SSA 1960 page reduction table: at 62 the benefit is 70.0% of the full amount; SSA 'Program Explainer: Benefit Claiming Age' (undated; accessed Dec 26, 2026): https://www.ssa.gov/policy/docs/program-explainers/benefit-claiming-age.html : 'workers born in 1960 or later (FRA of 67) will have their monthly benefits reduced by 30 percent if they claim at age 62' and claiming early means 'permanently reduced monthly benefits' (= 'for life'). AARP: 'You'll get only 70 percent of your full benefit if you file when you turn 62'; 'That reduction is permanent.'",
+  "Line 4: SSA, 'Delayed Retirement Credits' (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/delayret.html : born 1943 or later, 8% a year, 2/3 of 1% a month; 'The benefit increase no longer applies when you reach age 70'. AARP: 'two-thirds of 1 percent for each month you delay, or up to 8 percent for each full year. The increase is capped at age 70.' On screen: 100 -> 108 -> 116 -> 124 stamps (asserted).",
+  "Line 5: SSA, 'Delayed Retirement' for people born 1960 or later (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/1960-delay.html : 'If you start receiving retirement benefits at age 70, you'll get 124 percent of the monthly benefit because you delayed getting benefits for 36 months.' Computed: 100 + 3 x 8 = 124 (asserted).",
+  "Line 6: computed: 124 / 70 = 1.7714 -> 1.77, i.e. 77% more (asserted). On screen the 54 extra stamps (124 - 70) over the 70 stamps of the age-62 sheet: 54 / 70 = 77% (asserted). 1 stamp = 1% of the full benefit (an illustration of the SSA percentages, not dollars).",
+  "Lines 7-8: computed: waiting from 62 to 70 = 8 years = 96 months with no retirement check from Social Security (asserted). On screen one P.O. box per month, 8 rows (ages 62-69) x 12.",
+  "Lines 9-10: break-even, own calculation from the SSA percentages (70% at 62, 124% at 70): a running total in units of the full monthly benefit, 0.70 x (age - 62) = 1.24 x (age - 70) gives age 80.37 -> 'about age 80' (80.4 on screen in the small formula; asserted). It is a simple sum: no cost-of-living adjustments, no interest or investment return, no taxes, no earnings test; said in line 10 and in the description. The chart lines have the true slopes (0.70 and 1.24) and true ages on the axis; the y axis carries no figures.",
+  "Line 11 (the lesson): general considerations named by AARP and SSA (health / life expectancy, other savings, a spouse's benefits); no recommendation of any age. Education, not advice (on screen and in the description). The photo of a retired couple is generic (garryknight, 'Hand in Hand', CC BY 2.0) and implies nothing about the people shown.",
+  "Left out: dollar amounts (they depend on each person's earnings record), the earnings test, spousal and survivor rules, taxes, trust-fund projections. No SSA or USPS logo is drawn; the stamps, envelopes, postmarks and box doors are invented for the film."
+ ]
+}

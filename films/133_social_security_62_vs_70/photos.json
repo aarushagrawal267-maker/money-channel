@@ -1,0 +1,24 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "a retired couple walking hand in hand (generic illustration, seen from behind)",
+   "kind": "photo",
+   "file": "P01_retired_couple_hand_in_hand.jpg",
+   "asset": "retired_couple_hand_in_hand",
+   "credit": "garryknight",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/8176740@N05/5836253352",
+   "license_ok": true,
+   "crop": [
+    0.325,
+    0.0,
+    0.735,
+    0.96
+   ]
+  }
+ ],
+ "recreations": []
+}

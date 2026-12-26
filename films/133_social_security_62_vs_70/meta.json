@@ -1,0 +1,65 @@
+{
+ "id": "133_social_security_62_vs_70",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "usd",
+ "tail": 1.2,
+ "title": "Social Security at 62 vs 70: Wait 8 Years, Get 77% More",
+ "description": "Social Security at 62 vs 70: for anyone born in 1960 or later, full retirement age is 67. Claim at 62 and the monthly benefit is 70% of your full benefit, for life; wait past 67 and delayed retirement credits add 8% a year until 70, for 124%. 124 ÷ 70 = 1.77, so the check at 70 is 77% bigger than the check at 62.\n\nThe catch: waiting from 62 to 70 means 8 years (96 months) with no check. In a simple running total (no cost-of-living raises, no interest), the bigger checks only pull ahead at about age 80 (0.70 × (age − 62) = 1.24 × (age − 70) gives 80.4). The lesson: the right claiming age depends on your health, your other savings and a spouse.\n\nSources:\n- Social Security Administration, \"Delayed Retirement Credits\" (Benefits Planner, undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/delayret.html (born 1943 or later: 8% a year, 2/3 of 1% a month; the increase stops at 70)\n- Social Security Administration, \"Delayed Retirement\" for people born in 1960 or later (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/1960-delay.html (100% of the monthly benefit at 67, 124% at 70)\n- Social Security Administration, \"Retirement Age and Benefit Reduction\" for people born in 1960 (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/1960.html (full retirement age 67; 70% of the benefit at 62)\n- Social Security Administration, \"Program Explainer: Benefit Claiming Age\" (undated; accessed Dec 26, 2026): https://www.ssa.gov/policy/docs/program-explainers/benefit-claiming-age.html (a permanent 30% reduction at 62 for people born in 1960 or later)\n- AARP, Phil Pruitt, \"Collecting Social Security at 62 vs 67 vs 70\" (published Oct 12, 2026): https://www.aarp.org/social-security/62-vs-67-vs-70/ (77% more per month at 70 than at 62)\n\nAssumptions: percentages are of the full benefit at full retirement age (67 for people born in 1960 or later; if you were born on January 1, use the year before). The break-even age is a simple calculation from these percentages: no cost-of-living adjustments, interest, taxes or earnings test. In the video, 1 stamp = 1% of the full benefit and 1 P.O. box = 1 month; the stamps, box doors, postmarks and the chart are drawn for this video (no SSA or USPS logo).\n\nPhoto: \"Hand in Hand\" by garryknight, CC BY 2.0 (https://www.flickr.com/photos/8176740@N05/5836253352). Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#socialsecurity #retirement #retirementplanning #personalfinance",
+ "tags": [
+  "social security",
+  "social security 62 vs 70",
+  "when to claim social security",
+  "social security at 62",
+  "social security at 70",
+  "delayed retirement credits",
+  "full retirement age 67",
+  "social security break even",
+  "retirement planning",
+  "claiming age",
+  "retirement income",
+  "money math"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Seguro Social a los 62 vs 70: espera 8 años, cobra 77% más",
+   "summary": "Para quienes nacieron en 1960 o después, la edad de jubilación plena es 67. Si reclamas a los 62 recibes el 70% de tu beneficio completo de por vida; cada año de espera después de los 67 suma un 8%, hasta el 124% a los 70: un 77% más cada mes. Pero son 8 años sin cheque: en una suma simple, esperar solo sale ganando hacia los 80 años."
+  },
+  "pt": {
+   "title": "Social Security aos 62 vs 70: espere 8 anos, ganhe 77% mais",
+   "summary": "Para quem nasceu em 1960 ou depois, a idade plena de aposentadoria é 67. Quem pede aos 62 recebe 70% do benefício completo para sempre; cada ano de espera depois dos 67 soma 8%, até 124% aos 70: 77% a mais por mês. Mas são 8 anos sem cheque: numa soma simples, esperar só passa à frente por volta dos 80 anos."
+  },
+  "hi": {
+   "title": "Social Security 62 बनाम 70: 8 साल रुकें, 77% ज़्यादा पाएं",
+   "summary": "1960 या उसके बाद जन्मे लोगों के लिए पूरी रिटायरमेंट उम्र 67 है। 62 पर क्लेम करने पर पूरे बेनिफ़िट का 70% जीवन भर मिलता है; 67 के बाद हर साल रुकने पर 8% जुड़ता है, 70 पर 124% तक: हर महीने 77% ज़्यादा। लेकिन 8 साल कोई चेक नहीं: साधारण जोड़ में इंतज़ार करने वाला लगभग 80 की उम्र पर आगे निकलता है।"
+  },
+  "id": {
+   "title": "Social Security 62 vs 70: Tunggu 8 Tahun, Dapat 77% Lebih",
+   "summary": "Bagi yang lahir tahun 1960 atau sesudahnya, usia pensiun penuh adalah 67. Klaim di usia 62 berarti 70% dari manfaat penuh seumur hidup; tiap tahun menunggu setelah 67 menambah 8%, hingga 124% di usia 70: 77% lebih besar tiap bulan. Tetapi 8 tahun tanpa cek: dalam penjumlahan sederhana, menunggu baru unggul sekitar usia 80."
+  },
+  "de": {
+   "title": "Social Security mit 62 oder 70: 8 Jahre warten, 77 % mehr",
+   "summary": "Für alle ab Jahrgang 1960 liegt das volle Rentenalter bei 67. Wer mit 62 beantragt, bekommt lebenslang 70 % der vollen Leistung; jedes Jahr Warten nach 67 bringt 8 % mehr, bis 124 % mit 70: 77 % mehr pro Monat. Aber 8 Jahre ohne Scheck: In einer einfachen Summe liegt das Warten erst mit etwa 80 vorn."
+  },
+  "fr": {
+   "title": "Social Security, 62 ou 70 ans : attendre 8 ans, 77 % de plus",
+   "summary": "Pour les personnes nées en 1960 ou après, l'âge de la retraite à taux plein est 67 ans. Demander à 62 ans donne 70 % de la prestation complète à vie ; chaque année d'attente après 67 ans ajoute 8 %, jusqu'à 124 % à 70 ans : 77 % de plus chaque mois. Mais ce sont 8 ans sans chèque : en somme simple, attendre ne prend l'avantage que vers 80 ans."
+  }
+ },
+ "sources": [
+  "Social Security Administration, \"Delayed Retirement Credits\" (Benefits Planner, undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+  "Social Security Administration, \"Delayed Retirement\" for people born in 1960 or later (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/1960-delay.html",
+  "Social Security Administration, \"Retirement Age and Benefit Reduction\" for people born in 1960 (undated; accessed Dec 26, 2026): https://www.ssa.gov/benefits/retirement/planner/1960.html",
+  "Social Security Administration, \"Program Explainer: Benefit Claiming Age\" (undated; accessed Dec 26, 2026): https://www.ssa.gov/policy/docs/program-explainers/benefit-claiming-age.html",
+  "AARP, Phil Pruitt, \"Collecting Social Security at 62 vs 67 vs 70\" (published Oct 12, 2026): https://www.aarp.org/social-security/62-vs-67-vs-70/"
+ ],
+ "thumbnail": {
+  "big": "77% MORE",
+  "line": "Social Security at 62 vs 70",
+  "color": "gold"
+ },
+ "thumb_t": 0.1,
+ "thumb_cut": 1.0,
+ "music": "audio/score.wav (synthesised by make_score.py)"
+}

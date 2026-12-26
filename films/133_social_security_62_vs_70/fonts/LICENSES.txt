@@ -1,0 +1,7 @@
+fig.ttf: Abril Fatface Regular, TypeTogether (Veronika Burian, José Scaglione), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/abrilfatface/AbrilFatface-Regular.ttf (gold-leaf figures)
+head.ttf: Fjalla One Regular, Sorkin Type Co, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/fjallaone/FjallaOne-Regular.ttf (headings, tags)
+noteb.ttf: PT Sans Narrow Bold, ParaType, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ptsansnarrow/PT_Sans-Narrow-Web-Bold.ttf (labels, notes, the fixed lines)
+note.ttf: PT Sans Narrow Regular, ParaType, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ptsansnarrow/PT_Sans-Narrow-Web-Regular.ttf (kept with the set; not used on screen)
+mono.ttf: Courier Prime Bold, Alan Dague-Greene (Quote-Unquote Apps), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/courierprime/CourierPrime-Bold.ttf (postmarks, box numbers, typed cards)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf
