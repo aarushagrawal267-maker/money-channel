@@ -1,0 +1,116 @@
+{
+  "total_duration": 40.662,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Barely 2,000 bikes a month. That was Royal Enfield around 2000.",
+      "vo": "Barely two thousand bikes a month. That was Royal Enfield, around the year two thousand.",
+      "start": 0.3,
+      "end": 4.417,
+      "duration": 4.117
+    },
+    {
+      "id": 2,
+      "scene": "T02_third",
+      "caption": "A third of what its factory could make.",
+      "vo": "A third of what its factory could make.",
+      "start": 4.717,
+      "end": 6.254,
+      "duration": 1.537
+    },
+    {
+      "id": 3,
+      "scene": "T03_broke",
+      "caption": "The bikes kept breaking down. The business lost money.",
+      "vo": "The bikes kept breaking down. The business lost money.",
+      "start": 6.504,
+      "end": 8.844,
+      "duration": 2.341
+    },
+    {
+      "id": 4,
+      "scene": "T04_fork",
+      "caption": "Eicher's board was deciding: shut it down, or sell it.",
+      "vo": "Aisher's board was deciding: shut it down, or sell it.",
+      "start": 9.144,
+      "end": 12.038,
+      "duration": 2.894
+    },
+    {
+      "id": 5,
+      "scene": "T05_lal",
+      "caption": "Siddhartha Lal, then 26, believed in the bike and took charge.",
+      "vo": "Siddharth Lal, then twenty-six, believed in the bike and took charge.",
+      "start": 12.338,
+      "end": 15.68,
+      "duration": 3.343
+    },
+    {
+      "id": 6,
+      "scene": "T06_dealers",
+      "caption": "He went to dealers to hear from buyers.",
+      "vo": "He went to dealers to hear from buyers.",
+      "start": 16.03,
+      "end": 17.731,
+      "duration": 1.7
+    },
+    {
+      "id": 7,
+      "scene": "T07_fixes",
+      "caption": "Then: a new engine, revamped showrooms, rides for owners.",
+      "vo": "Then, a new engine, revamped showrooms, rides for owners.",
+      "start": 17.981,
+      "end": 21.66,
+      "duration": 3.679
+    },
+    {
+      "id": 8,
+      "scene": "T08_decade",
+      "caption": "Within a decade, demand outgrew the factory.",
+      "vo": "Within a decade, demand outgrew the factory.",
+      "start": 21.96,
+      "end": 24.313,
+      "duration": 2.353
+    },
+    {
+      "id": 9,
+      "scene": "T09_sold",
+      "caption": "In the year to March 2025, it sold 10,09,900 motorcycles.",
+      "vo": "In the year to March twenty twenty-five, it sold ten lakh, nine thousand, nine hundred motorcycles.",
+      "start": 24.663,
+      "end": 29.827,
+      "duration": 5.165
+    },
+    {
+      "id": 10,
+      "scene": "T10_forty",
+      "caption": "Over 40 times the old pace. A year later: over 12 lakh.",
+      "vo": "Over forty times the old pace. A year later, over twelve lakh.",
+      "start": 30.127,
+      "end": 33.843,
+      "duration": 3.716
+    },
+    {
+      "id": 11,
+      "scene": "T11_lesson",
+      "caption": "Lesson: a losing product with loyal fans may be worth fixing, not killing.",
+      "vo": "Lesson: a losing product with loyal fans may be worth fixing, not killing.",
+      "start": 34.193,
+      "end": 37.853,
+      "duration": 3.66
+    },
+    {
+      "id": 12,
+      "scene": "T12_loop",
+      "caption": "Remember where this one started:",
+      "vo": "Remember where this one started.",
+      "start": 38.153,
+      "end": 39.462,
+      "duration": 1.309
+    }
+  ]
+}

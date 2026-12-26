@@ -1,0 +1,175 @@
+{
+ "title": "Royal Enfield Almost Shut Down. Now It Sells 10 Lakh Bikes",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Barely 2,000 bikes a month. That was Royal Enfield around 2000.",
+     "spoken": "Barely two thousand bikes a month. That was Royal Enfield, around the year two thousand.",
+     "hero": "frame 0, THE HIGH PASS: the foot of a Himalayan switchback road at night; 24 headlights crawl up the first bend (1 light = 1,000 bikes a year); painted on the rock: ROYAL ENFIELD · AROUND 2000, a giant 2,000, BIKES PER MONTH; a red road sign NEARLY SHUT DOWN; HOW DID IT GET TO 10 LAKH A YEAR? in road-line yellow",
+     "typed": "ROYAL ENFIELD · AROUND 2000 · 2,000 · BIKES PER MONTH · NEARLY SHUT DOWN · HOW DID IT GET TO 10 LAKH A YEAR?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_third",
+   "lines": [
+    {
+     "id": 2,
+     "text": "A third of what its factory could make.",
+     "spoken": "A third of what its factory could make.",
+     "hero": "push in on the first bend: 48 unlit road studs light up dim after the 24 headlights (72 places = the capacity); a bracket over all 72; A THIRD OF CAPACITY on 'third'; IN USE / IDLE under the road",
+     "typed": "A THIRD OF CAPACITY · IN USE · IDLE · 1 LIGHT = 1,000 BIKES A YEAR",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T03_broke",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The bikes kept breaking down. The business lost money.",
+     "spoken": "The bikes kept breaking down. The business lost money.",
+     "hero": "up to the next bend: a credited photo of a Bullet 350 pasted on the rock; one headlight stops and blinks amber on 'breaking'; PRONE TO BREAKDOWNS; HUGE LOSSES lands in red on 'lost'",
+     "typed": "PRONE TO BREAKDOWNS · HUGE LOSSES · BUSINESS TODAY, APR 2018",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_fork",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Eicher's board was deciding: shut it down, or sell it.",
+     "spoken": "Aisher's board was deciding: shut it down, or sell it.",
+     "hero": "the next bend: a fork in the road with a signpost; EICHER'S BOARD, 2000:; arrow boards SHUT DOWN (left, on 'shut') and SELL IT (right, on 'sell')",
+     "typed": "EICHER'S BOARD, 2000: · SHUT DOWN · SELL IT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_lal",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Siddhartha Lal, then 26, believed in the bike and took charge.",
+     "spoken": "Siddharth Lal, then twenty-six, believed in the bike and took charge.",
+     "hero": "the road goes on up past the fork: SIDDHARTHA LAL, THEN 26; BELIEVED IN THE PRODUCT; TOOK CHARGE in yellow on 'charge'",
+     "typed": "SIDDHARTHA LAL, THEN 26 · BELIEVED IN THE PRODUCT · TOOK CHARGE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_dealers",
+   "lines": [
+    {
+     "id": 6,
+     "text": "He went to dealers to hear from buyers.",
+     "spoken": "He went to dealers to hear from buyers.",
+     "hero": "the next bend: a column of kilometre stones (white, yellow caps); the first lights up: BUYERS' FEEDBACK on 'buyers'",
+     "typed": "THE FIXES · BUYERS' FEEDBACK",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T07_fixes",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Then: a new engine, revamped showrooms, rides for owners.",
+     "spoken": "Then, a new engine, revamped showrooms, rides for owners.",
+     "hero": "the next three stones light up on their words: NEW ENGINE, REVAMPED DEALERS, OWNERS' RIDES",
+     "typed": "NEW ENGINE · REVAMPED DEALERS · OWNERS' RIDES · BUSINESS STANDARD, MAR 2017",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_decade",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Within a decade, demand outgrew the factory.",
+     "spoken": "Within a decade, demand outgrew the factory.",
+     "hero": "the top bend: WITHIN 10 YEARS; DEMAND > CAPACITY lands on 'outgrew'",
+     "typed": "WITHIN 10 YEARS · DEMAND > CAPACITY",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T09_sold",
+   "lines": [
+    {
+     "id": 9,
+     "text": "In the year to March 2025, it sold 10,09,900 motorcycles.",
+     "spoken": "In the year to March twenty twenty-five, it sold ten lakh, nine thousand, nine hundred motorcycles.",
+     "hero": "TRUE SCALE: pull back over the whole mountain as headlights switch on up every bend, 1,010 of them (1 light = 1,000 bikes); 10,09,900 lands on 'ten' (a placeholder until then); MOTORCYCLES SOLD; FY2025 · APR 2024-MAR 2025; ROYAL ENFIELD SALES RELEASE, 1 APR 2025",
+     "typed": "10,09,900 · MOTORCYCLES SOLD · FY2025 · 1 LIGHT = 1,000 BIKES A YEAR",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_forty",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Over 40 times the old pace. A year later: over 12 lakh.",
+     "spoken": "Over forty times the old pace. A year later, over twelve lakh.",
+     "hero": "the same view: a bracket round the first 24 lights at the foot (2,000 x 12 = about 24,000 a year); OVER 40x on 'forty'; FY2026 · 12 LAKH+ on 'twelve'",
+     "typed": "OVER 40× · 2000 PACE: ≈24,000 A YEAR · FY2026 · 12 LAKH+",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T11_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Lesson: a losing product with loyal fans may be worth fixing, not killing.",
+     "spoken": "Lesson: a losing product with loyal fans may be worth fixing, not killing.",
+     "hero": "up to the top of the pass (prayer flags in the wind): THE LESSON; LOYAL FANS?; FIX IT on 'fixing'; BEFORE YOU KILL IT on 'killing'",
+     "typed": "THE LESSON · LOYAL FANS? · FIX IT · BEFORE YOU KILL IT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_loop",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Remember where this one started:",
+     "spoken": "Remember where this one started.",
+     "hero": "the camera dives back down the mountain as the lights switch off behind it, to the foot of the road: the frame-0 hook (the line loops into line 1)",
+     "typed": "",
+     "gap_after": 0.1
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200, text read from the page). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Units are motorcycles; money is not shown. Wikipedia was not used. Spoken respellings (captions keep the real spelling): 'Aisher's' for Eicher's (as said in India, eye-sher) and 'Siddharth Lal' for Siddhartha Lal (the Hindi pronunciation; Whisper heard 'Siddharth Allal' and 'Eiger's' in the whole narration before).",
+  "Line 1 (hook): 'Barely 2,000 bikes a month ... around 2000'. Business Today (Sumant Banerji), 'Global Dreams', 16 Apr 2018 (updated 18 Apr 2018), https://www.businesstoday.in/amp/magazine/the-hub/story/global-dreams-royal-enfield-bullet-cruiser-bikes-104793-2018-04-16: 'When a 26-year-old Siddhartha Lal took over the reins of Royal Enfield at the turn of the millennium, the company was in dire straits. Straddled with huge accumulated losses, the maker of the now ubiquitous Bullet cruiser bikes was producing barely 2,000 bikes a month, a third of its installed capacity.' (lead CONFIRMED). On screen: 2,000 · BIKES PER MONTH · AROUND 2000. The hook question's '10 LAKH A YEAR' is FY2025's 10,09,900 (line 9).",
+  "Line 2: 'A third of what its factory could make.' Business Today, 16 Apr 2018 (above): 'a third of its installed capacity'. TRUE SCALE drawing: 1 headlight = 1,000 motorcycles a year (the film's unit): 2,000 x 12 = 24,000 a year = 24 lights; capacity 3 x 24 = 72 places (about 6,000 a month, 72,000 a year; computed, asserted in facts.py; not spoken).",
+  "Line 3: 'The bikes kept breaking down. The business lost money.' Business Today, 16 Apr 2018: 'The bikes looked rugged, but were fragile and rickety, and prone to breakdowns' and 'huge accumulated losses' / 'this loss-making retro bike unit'. Business Standard (Ajay Modi), BS CEO of the Year 2016 profile, first published 25 Mar 2017 (updated 27 Mar 2017), https://business-standard.com/amp/article/companies/ceo-of-the-year-racing-ahead-117031700863_1.html: 'Royal Enfield, a loss-making unit'. On screen: PRONE TO BREAKDOWNS · HUGE LOSSES (Business Today's words). The photo is a later Bullet 350 (Flickr, iMorpheus, CC BY 2.0), shown as the product, not as a 2000 photo.",
+  "Line 4: 'Eicher's board was deciding: shut it down, or sell it.' Business Standard, 25 Mar 2017 (above; lead dated 17 Mar 2017 by its URL id): 'That was in 2000, when the Eicher board was about to decide on shutting down or selling the motorcycle business.' (lead CONFIRMED). Business Today, 16 Apr 2018: 'The board of directors at the parent firm, Eicher Motors, was deliberating on shutting this loss-making retro bike unit.' On screen: EICHER'S BOARD, 2000: SHUT DOWN / SELL IT.",
+  "Line 5: 'Siddhartha Lal, then 26, believed in the bike and took charge.' Business Today, 16 Apr 2018: 'When a 26-year-old Siddhartha Lal took over the reins of Royal Enfield at the turn of the millennium'. Business Standard, 25 Mar 2017: 'in his mid-twenties when he jumped into the family business to look after Royal Enfield ... He believed in the product and wanted to give it a shot.' On screen: SIDDHARTHA LAL, THEN 26 · BELIEVED IN THE PRODUCT (Business Standard's words) · TOOK CHARGE.",
+  "Lines 6-7 (the fixes, sourced before naming them, as briefed): Business Standard, 25 Mar 2017: 'He visited several dealerships to gain customer feedback on the vehicle. The Bullet was revisited, a new engine was brought in and problems were addressed. Lal also revamped dealerships and gave the motorcycle a new look. A connect with the buyers was reinforced through company-organised rides for owners.' Business Today, 16 Apr 2018: 'streamlining costs, bringing in new technology, making the bikes more reliable and user friendly and overhauling the dealer, service and supply network'. On screen: BUYERS' FEEDBACK · NEW ENGINE · REVAMPED DEALERS · OWNERS' RIDES. No dates are given for each fix, so none are shown.",
+  "Line 8: 'Within a decade, demand outgrew the factory.' Business Standard, 25 Mar 2017: On screen: WITHIN 10 YEARS · DEMAND > CAPACITY. 'Within the span of a decade after Lal took charge, Royal Enfield's gears had reversed: The low capacity utilisation of early 2000 was giving way to a capacity constraint. The pull of Royal Enfield motorcycles created the need for capacity expansion'.",
+  "Line 9: 'In the year to March 2025, it sold 10,09,900 motorcycles.' Royal Enfield's FY2025 sales release of 1 Apr 2025, as reported that day by Autocar Professional (Angitha Suresh), 'Royal Enfield Crosses 1 lakh Sales Mark in March With a 34% Jump', https://www.autocarpro.in/news/royal-enfield-crosses-1-lakh-sales-mark-in-march-as-sales-rise-by-34-125654: 'For the full financial year from April 2024 to March 2025, Royal Enfield achieved total sales of 1,009,900 motorcycles' and by Free Press Journal (Suvasit Shrivastava), 'Royal Enfield Celebrates Historic 1 Million Sales Milestone for FY 2025', 1 Apr 2025, https://www.freepressjournal.in/automobiles/royal-enfield-celebrates-historic-1-million-sales-milestone-for-fy-2025: 'The company sold 10,09,900 units during the year' (lead CONFIRMED; its FY2024 figure 9,12,732 is not in the opened pages and is not used). First year above one million: Business Standard (Capital Market), 14 May 2025, https://www.business-standard.com/amp/markets/capital-market-news/eicher-motors-q4-pat-climbs-27-yoy-to-rs-1-362-cr-recommends-final-dividend-of-rs-70-sh-125051401332_1.html: 'crossing 1 million annual sales for the first time. Total volumes stood at 1,002,893 units' (Eicher's results count; as briefed, the film uses the sales-release figure 10,09,900 with the label FY2025 · ROYAL ENFIELD SALES RELEASE, 1 APR 2025). Eicher's 22 May 2026 filing calls FY2026 'the second consecutive year of crossing the 1 million annual sales'. TRUE SCALE: 10,09,900 / 1,000 = 1,010 lights fill the road.",
+  "Line 10: 'Over 40 times the old pace.' Computed: 10,09,900 / (2,000 x 12) = 42.08 (asserted in facts.py); a production pace around 2000 against FY2025 sales, so shown as OVER 40x with '2,000 x 12 = about 24,000 a year'. 'A year later: over 12 lakh.' Royal Enfield's FY2026 sales release (1 Apr 2026), as reported by BikeAdvice (Mayank Gupta), 'Royal Enfield Registers Highest-Ever Annual Sales in FY26', 2 Apr 2026, https://bikeadvice.in/royal-enfield-registers-highest-ever-annual-sales-in-fy26/: 'The overall sales in FY26 stood at 12,38,659 motorcycles with a growth of 23 percent against FY 2024-25 (10,09,900 units).' Eicher Motors' press release filed with BSE/NSE, 22 May 2026 (primary), https://www.eicher.in/content/dam/eicher-motors/investor/media/press-release/eicher-motors-ltd-records-highest-ever-q4-and-fy-26-revenue-pat-and-ebitda.pdf: 'surpassing 1.2 million units in FY'26 ... Total volumes stood at 1,227,977 units'. Both are over 12 lakh; on screen FY2026 · 12 LAKH+.",
+  "Line 11: 'Lesson: a losing product with loyal fans may be worth fixing, not killing.' The film's own reading of the sourced story (not a sourced claim, not advice). Line 12 ('Remember where this one started:') loops into line 1.",
+  "Leads: all three CONFIRMED (Business Today 16 Apr 2018; Business Standard, dated 25 Mar 2017 on the page; Free Press Journal 1 Apr 2025, plus Autocar Professional the same day). Changed: the FY2024 comparison (9,12,732) is not used. Added: the specific fixes (Business Standard 2017, Business Today 2018) and FY2026 (company release via BikeAdvice, 2 Apr 2026; Eicher filing, 22 May 2026)."
+ ]
+}

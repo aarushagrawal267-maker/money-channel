@@ -1,0 +1,5 @@
+paint.ttf: Barlow Condensed Black (Jeremy Tribby, Copyright 2017 The Barlow Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Black.ttf (the words painted on the rock, the hero numbers)
+noteb.ttf: Barlow Condensed Bold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (sources, notes, the fixed lines)
+roadb.ttf: Overpass Bold (Copyright 2021 The Overpass Project Authors, https://github.com/RedHatOfficial/Overpass), SIL Open Font License 1.1, a static wght=700 instance (fontTools varLib.instancer) of https://raw.githubusercontent.com/google/fonts/main/ofl/overpass/Overpass%5Bwght%5D.ttf (the numbers on the kilometre stones)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
