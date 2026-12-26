@@ -1,0 +1,189 @@
+{
+ "title": "Subscription Trap: You Guess $86, the Average Is $219",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$86 a month: what people guessed they spend on subscriptions.",
+     "spoken": "Eighty-six dollars a month: what people guessed they spend on subscriptions.",
+     "hero": "frame 0, THE NIGHT BILLING RUN: green-bar fanfold paper feeding out of a 1970s line printer in a dark machine room; printed on it: WHAT DO YOUR SUBSCRIPTIONS COST A MONTH?, THE AVERAGE GUESS $86, THE REAL AVERAGE $*** (masked, as a printer masks an amount); $86 underlined in red on 'eighty-six'",
+     "typed": "C+R RESEARCH SURVEY · 2022 · WHAT DO YOUR SUBSCRIPTIONS COST A MONTH? · THE AVERAGE GUESS · $86 · THE REAL AVERAGE · $***",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_real",
+   "lines": [
+    {
+     "id": 2,
+     "text": "The real average? $219.",
+     "spoken": "The real average? Two hundred nineteen dollars.",
+     "hero": "the mask is overprinted: $219 lands whole in red on 'two hundred'; ITEMISED, 2022",
+     "typed": "$219 · ITEMISED, 2022 · C+R RESEARCH · 1,000 CONSUMERS · APR 22 – MAY 2, 2022",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T03_test",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In 2022, a research firm gave 1,000 people ten seconds to guess their monthly total.",
+     "spoken": "In twenty twenty-two, a research firm gave a thousand people ten seconds to guess their monthly total.",
+     "hero": "down the printout: THE TEST, C+R RESEARCH; 1,000 PEOPLE lands on 'thousand'; a row of 10 timer cells starts filling one a second in real time on 'ten seconds'",
+     "typed": "THE TEST · C+R RESEARCH · APR 22 – MAY 2, 2022 · 1,000 · PEOPLE · 10 SECONDS · TO GUESS",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_list",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Later, they listed each one: streaming, clothes, cosmetics, food.",
+     "spoken": "Later, they listed each one: streaming, clothes, cosmetics, food.",
+     "hero": "LATER: EVERY SUBSCRIPTION, ONE BY ONE; itemised rows print one per word (amounts drawn as grey bars, no figures invented); the TOTAL row prints $219",
+     "typed": "LATER: EVERY SUBSCRIPTION · STREAMING · CLOTHES · COSMETICS · FOOD · OTHER · TOTAL · $219",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_gap",
+   "lines": [
+    {
+     "id": 5,
+     "text": "The gap: $133 a month.",
+     "spoken": "The gap: a hundred thirty-three dollars a month.",
+     "hero": "TRUE SCALE: the printer types one $ per dollar, 86 in black ink (the guess), then 133 more in red ink row by row (219 in all); +$133 lands on 'hundred', A MONTH",
+     "typed": "WHAT THE GUESS MISSED · 1 $ = $1 · THE GUESS · +$133 · A MONTH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_year",
+   "lines": [
+    {
+     "id": 6,
+     "text": "That's about $1,600 a year.",
+     "spoken": "That's about sixteen hundred dollars a year.",
+     "hero": "$133 × 12 = $1,596 prints; ≈$1,600 A YEAR lands on 'sixteen'",
+     "typed": "$133 × 12 = $1,596 · ≈$1,600 · A YEAR · 2022 SURVEY AVERAGES",
+     "gap_after": 0.55
+    }
+   ]
+  },
+  {
+   "take": "T07_autopay",
+   "lines": [
+    {
+     "id": 7,
+     "text": "72% set every subscription to autopay.",
+     "spoken": "Seventy-two percent set every subscription to autopay.",
+     "hero": "whip across to the second printout: a 10 × 10 grid of printed cells (1 cell = 1%), 72 inked as 72% lands on 'seventy'; ALL ON AUTOPAY",
+     "typed": "WHY · 1 CELL = 1% OF THOSE ASKED · 72% · ALL ON AUTOPAY",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_forgot",
+   "lines": [
+    {
+     "id": 8,
+     "text": "42% had stopped using one, but forgot they were still paying.",
+     "spoken": "Forty-two percent had stopped using one, but forgot they were still paying.",
+     "hero": "a second grid: 42 cells inked red as 42% lands on 'forty'; PAID FOR ONE THEY NO LONGER USED; C+R RESEARCH, 2022",
+     "typed": "42% · PAID FOR ONE · THEY NO LONGER USED · C+R RESEARCH, 2022",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T09_auto",
+   "lines": [
+    {
+     "id": 9,
+     "text": "No bill to open. Nothing to approve.",
+     "spoken": "No bill to open. Nothing to approve.",
+     "hero": "up the paper: AUTOPAY; two empty check boxes, BILL OPENED and CHARGE APPROVED, stay empty while rows of MONTHLY CHARGE ... PAID AUTOMATICALLY print by themselves",
+     "typed": "AUTOPAY · BILL OPENED · CHARGE APPROVED · MONTHLY CHARGE · PAID AUTOMATICALLY",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T10_once",
+   "lines": [
+    {
+     "id": 10,
+     "text": "So once a year, pull up three months of statements.",
+     "spoken": "So once a year, pull up three months of statements.",
+     "hero": "up again, the lesson page: YEARLY CHECK, 3 MONTHS OF STATEMENTS; three mini statements print side by side (MONTH 1, 2, 3; charges as grey rows)",
+     "typed": "LESSON · YEARLY CHECK · 3 MONTHS OF STATEMENTS · MONTH 1 · MONTH 2 · MONTH 3",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T11_circle",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Circle every charge that repeats.",
+     "spoken": "Circle every charge that repeats.",
+     "hero": "red felt-tip circles land around the same rows in all three months; SAME CHARGE, EVERY MONTH",
+     "typed": "SAME CHARGE, EVERY MONTH",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_cancel",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Didn't use it last month? Cancel it.",
+     "spoken": "Didn't use it last month? Cancel it.",
+     "hero": "NOT USED LAST MONTH?; a red strike through one circled row in every month and CANCEL handwritten in red marker on 'Cancel'; EDUCATION, NOT FINANCIAL ADVICE",
+     "typed": "NOT USED LAST MONTH? · CANCEL · EDUCATION, NOT FINANCIAL ADVICE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Then ask again: what do your subscriptions really cost?",
+     "spoken": "Then ask again: what do your subscriptions really cost?",
+     "hero": "pull back over the print room (two printers, the paper, the tape reels turning); back to the first page, where the real average is masked again ($***) on 'really': the line loops into line 1",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (curl, HTTP 200). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Currency: US dollars, monthly averages from a 2022 survey (labelled 2022 on screen).",
+  "Primary source: C+R Research, 'Subscription Service Statistics and Costs' (published 18 May 2022 per the page metadata; page shows 'Last Updated: July 26, 2024'): https://www.crresearch.com/blog/subscription-service-statistics. Methodology: 'From April 22 to May 2, 2022, we surveyed 1,000 self-reporting consumers across the country'. Confirmed by CNBC (Sarah O'Brien), 'Consumers Spend an Average $133 More Each Month on Subscriptions Than They Realize, Study Shows', 2 Jun 2022 (NBC4 Washington syndication): https://www.nbcwashington.com/news/business/money-report/consumers-spend-an-average-133-more-each-month-on-subscriptions-than-they-realize-study-shows/3067565/.",
+  "Lines 1-2 (and the hook): C+R: 'On average, $86 per month was the initial amount consumers estimated they spent on subscription services.' and 'the average monthly spend for consumers was more than 2.5 times the amount they thought at $219'. CNBC, 2 Jun 2022: guess 'averaged $86'; 'the actual amount was $219 on average'. Both are averages across respondents (shown as THE AVERAGE GUESS / THE REAL AVERAGE, 2022).",
+  "Line 3: C+R: 'we first asked consumers to think generally about the number of subscription services they use and estimate how much they spend per month on them. Respondents were given 10 seconds to complete this question.'; sample 1,000 consumers, 22 Apr - 2 May 2022 (CNBC: 'conducted in late April and early May among 1,000 consumers'). Spoken 'a research firm' (C+R Research is named on screen; CNBC calls it 'market research firm C+R Research'). The 10 timer cells tick one a second in real time.",
+  "Line 4: C+R: 'Then, a while later, these same consumers were asked to individually break down their monthly payments for each subscription service across various categories such as streaming, apparel, cosmetics, food, and other categories.' Spoken 'clothes' for apparel. The itemised rows show the categories only; amounts are grey bars (no per-category figures are claimed). The TOTAL row repeats the $219 average (line 2).",
+  "Line 5: C+R: '$219 - a whopping $133 higher than their original estimate'; CNBC: '$133 more than estimated'. Checked: 219 - 86 = 133 (asserted). TRUE SCALE on screen: one printed $ per dollar, 86 black + 133 red = 219 marks (asserted).",
+  "Line 6: computed: $133 x 12 months = $1,596 a year (asserted), said 'about sixteen hundred dollars a year' and shown '$133 x 12 = $1,596' and '≈$1,600 A YEAR'.",
+  "Line 7: C+R: 'the majority (72%) said they set all their monthly subscription payments to auto-pay.' On screen 72 of 100 cells (1 cell = 1% of those asked).",
+  "Line 8: C+R: 'a significant minority (42%) admit that they've stopped using a subscription service(s) but forgot they were still paying for the service'. A separate grid of 100 cells, 42 red (the two answers are never drawn one inside the other).",
+  "Line 9: the film's reading of autopay (no figure): with autopay there is no bill to open and no payment to approve each month. CNBC quotes a planner: 'it just happens automatically and you're not actively making that purchase every month'.",
+  "Lines 10-12: the lesson (the film's advice, no sourced figure): once a year, pull up three months of statements, circle every charge that repeats, cancel anything not used last month. The three mini statements are drawn for the film (grey rows, no amounts, no brands). Education only, not financial advice (on screen and in the description).",
+  "Line 13: the loop line (no fact): 'Then ask again: what do your subscriptions really cost?' flows into line 1, 'Eighty-six dollars a month: what people guessed...'.",
+  "Leads changed or dropped: the lead's 'US adults' -> C+R says '1,000 self-reporting consumers across the country' (the film says 'people' / 'consumers'); the lead's 'streaming, app, delivery and membership' categories -> C+R's own list 'streaming, apparel, cosmetics, food, and other'; the Business Insider India page (Jun 2022) could not be opened from this machine (host unreachable), so its two figures (72% on autopay, 10 seconds) are cited to C+R's page, where both appear. Not used: 74% 'easy to forget', 30% / 24% underestimate bands, 26% / 18% account sharing, 47% streaming vs cable, one-third cutting back, 22% overwhelmed, the 'more than 2.5 times' ratio (checked, not shown)."
+ ]
+}

@@ -1,0 +1,125 @@
+{
+  "total_duration": 41.522,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$86 a month: what people guessed they spend on subscriptions.",
+      "vo": "Eighty-six dollars a month: what people guessed they spend on subscriptions.",
+      "start": 0.3,
+      "end": 3.524,
+      "duration": 3.224
+    },
+    {
+      "id": 2,
+      "scene": "T02_real",
+      "caption": "The real average? $219.",
+      "vo": "The real average? Two hundred nineteen dollars.",
+      "start": 3.824,
+      "end": 6.294,
+      "duration": 2.471
+    },
+    {
+      "id": 3,
+      "scene": "T03_test",
+      "caption": "In 2022, a research firm gave 1,000 people ten seconds to guess their monthly total.",
+      "vo": "In twenty twenty-two, a research firm gave a thousand people ten seconds to guess their monthly total.",
+      "start": 6.794,
+      "end": 11.593,
+      "duration": 4.798
+    },
+    {
+      "id": 4,
+      "scene": "T04_list",
+      "caption": "Later, they listed each one: streaming, clothes, cosmetics, food.",
+      "vo": "Later, they listed each one: streaming, clothes, cosmetics, food.",
+      "start": 11.893,
+      "end": 15.685,
+      "duration": 3.792
+    },
+    {
+      "id": 5,
+      "scene": "T05_gap",
+      "caption": "The gap: $133 a month.",
+      "vo": "The gap: a hundred thirty-three dollars a month.",
+      "start": 16.085,
+      "end": 18.255,
+      "duration": 2.17
+    },
+    {
+      "id": 6,
+      "scene": "T06_year",
+      "caption": "That's about $1,600 a year.",
+      "vo": "That's about sixteen hundred dollars a year.",
+      "start": 18.555,
+      "end": 20.617,
+      "duration": 2.062
+    },
+    {
+      "id": 7,
+      "scene": "T07_autopay",
+      "caption": "72% set every subscription to autopay.",
+      "vo": "Seventy-two percent set every subscription to autopay.",
+      "start": 21.167,
+      "end": 24.021,
+      "duration": 2.854
+    },
+    {
+      "id": 8,
+      "scene": "T08_forgot",
+      "caption": "42% had stopped using one, but forgot they were still paying.",
+      "vo": "Forty-two percent had stopped using one, but forgot they were still paying.",
+      "start": 24.321,
+      "end": 27.506,
+      "duration": 3.186
+    },
+    {
+      "id": 9,
+      "scene": "T09_auto",
+      "caption": "No bill to open. Nothing to approve.",
+      "vo": "No bill to open. Nothing to approve.",
+      "start": 27.906,
+      "end": 29.995,
+      "duration": 2.088
+    },
+    {
+      "id": 10,
+      "scene": "T10_once",
+      "caption": "So once a year, pull up three months of statements.",
+      "vo": "So once a year, pull up three months of statements.",
+      "start": 30.395,
+      "end": 32.816,
+      "duration": 2.422
+    },
+    {
+      "id": 11,
+      "scene": "T11_circle",
+      "caption": "Circle every charge that repeats.",
+      "vo": "Circle every charge that repeats.",
+      "start": 33.116,
+      "end": 34.844,
+      "duration": 1.728
+    },
+    {
+      "id": 12,
+      "scene": "T12_cancel",
+      "caption": "Didn't use it last month? Cancel it.",
+      "vo": "Didn't use it last month? Cancel it.",
+      "start": 35.144,
+      "end": 36.869,
+      "duration": 1.725
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "Then ask again: what do your subscriptions really cost?",
+      "vo": "Then ask again: what do your subscriptions really cost?",
+      "start": 37.269,
+      "end": 40.322,
+      "duration": 3.053
+    }
+  ]
+}
