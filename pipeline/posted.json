@@ -2890,5 +2890,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "138_lottery_cash_value",
+    "video_id": "9HnNAhq9-YY",
+    "url": "https://youtu.be/9HnNAhq9-YY",
+    "title": "Powerball Lump Sum vs Annuity: $2.04B Was Really $997.6M",
+    "uploaded_at": "2026-12-26T09:09:17Z",
+    "publish_at": "2027-01-06T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
