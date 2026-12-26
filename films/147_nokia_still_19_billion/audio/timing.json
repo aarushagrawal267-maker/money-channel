@@ -1,0 +1,125 @@
+{
+  "total_duration": 39.311,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Nokia had \u20ac19.9 billion in sales in 2025.",
+      "vo": "Nokia had nineteen point nine billion euros in sales in twenty twenty-five.",
+      "start": 0.3,
+      "end": 4.014,
+      "duration": 3.714
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "But Nokia doesn't make phones anymore.",
+      "vo": "But Nokia doesn't make phones anymore.",
+      "start": 4.414,
+      "end": 6.108,
+      "duration": 1.695
+    },
+    {
+      "id": 3,
+      "scene": "T03_pulp",
+      "caption": "It began in 1865, as a wood pulp mill in Finland.",
+      "vo": "It began in eighteen sixty-five, as a wood pulp mill in Finland.",
+      "start": 6.558,
+      "end": 9.838,
+      "duration": 3.28
+    },
+    {
+      "id": 4,
+      "scene": "T04_merge",
+      "caption": "Later it merged with makers of rubber boots and cables.",
+      "vo": "Later it merged with makers of rubber boots and cables.",
+      "start": 10.238,
+      "end": 12.525,
+      "duration": 2.287
+    },
+    {
+      "id": 5,
+      "scene": "T05_phones",
+      "caption": "From the mid-1990s, phones made it famous.",
+      "vo": "From the mid-nineties, phones made it famous.",
+      "start": 12.975,
+      "end": 15.034,
+      "duration": 2.059
+    },
+    {
+      "id": 6,
+      "scene": "T06_sold",
+      "caption": "In April 2014, it sold its phone business to Microsoft.",
+      "vo": "In April twenty fourteen, it sold its phone business to Microsoft.",
+      "start": 15.434,
+      "end": 18.72,
+      "duration": 3.286
+    },
+    {
+      "id": 7,
+      "scene": "T07_deal",
+      "caption": "The deal: \u20ac5.44 billion.",
+      "vo": "The deal: five point four four billion euros.",
+      "start": 19.17,
+      "end": 21.587,
+      "duration": 2.417
+    },
+    {
+      "id": 8,
+      "scene": "T08_kept",
+      "caption": "Nokia kept its network gear and its patents.",
+      "vo": "Nokia kept its network gear and its patents.",
+      "start": 21.987,
+      "end": 24.363,
+      "duration": 2.377
+    },
+    {
+      "id": 9,
+      "scene": "T09_scale",
+      "caption": "Now, in one year, they bring in 3.7 times that.",
+      "vo": "Now, in one year, they bring in three point seven times that.",
+      "start": 24.813,
+      "end": 28.073,
+      "duration": 3.26
+    },
+    {
+      "id": 10,
+      "scene": "T10_list",
+      "caption": "Pulp, rubber boots, cables, phones, networks.",
+      "vo": "Pulp, rubber boots, cables, phones, networks.",
+      "start": 28.473,
+      "end": 31.309,
+      "duration": 2.835
+    },
+    {
+      "id": 11,
+      "scene": "T11_product",
+      "caption": "A famous product can die while the company lives.",
+      "vo": "A famous product can die while the company lives.",
+      "start": 31.759,
+      "end": 34.083,
+      "duration": 2.324
+    },
+    {
+      "id": 12,
+      "scene": "T12_judge",
+      "caption": "Judge the business, not the logo.",
+      "vo": "Judge the business, not the logo.",
+      "start": 34.483,
+      "end": 36.152,
+      "duration": 1.669
+    },
+    {
+      "id": 13,
+      "scene": "T13_loop",
+      "caption": "So, is Nokia dead?",
+      "vo": "So, is Nokia dead?",
+      "start": 36.602,
+      "end": 38.111,
+      "duration": 1.509
+    }
+  ]
+}

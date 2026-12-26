@@ -1,0 +1,190 @@
+{
+ "title": "Is Nokia Dead? It Sold €19.9 Billion Without Phones",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Nokia had €19.9 billion in sales in 2025.",
+     "spoken": "Nokia had nineteen point nine billion euros in sales in twenty twenty-five.",
+     "hero": "frame 0, THE CABLE WORKS FLOOR AT NIGHT: IS NOKIA DEAD? in yellow floor paint beside a painted outline of a generic phone; below, a birch-plywood cable drum stencilled NET SALES · FY2025 €19.9B, a blue cable wound on it",
+     "typed": "IS NOKIA DEAD? · NET SALES · FY2025 · €19.9B",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "But Nokia doesn't make phones anymore.",
+     "spoken": "But Nokia doesn't make phones anymore.",
+     "hero": "a red paint strike slashes the phone outline on 'doesn't'; a cable tag: PHONES WITH THE NOKIA NAME: MADE UNDER LICENCE BY HMD",
+     "typed": "PHONES WITH THE NOKIA NAME: MADE UNDER LICENCE BY HMD",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_pulp",
+   "lines": [
+    {
+     "id": 3,
+     "text": "It began in 1865, as a wood pulp mill in Finland.",
+     "spoken": "It began in eighteen sixty-five, as a wood pulp mill in Finland.",
+     "hero": "down the floor to the first drum of the company's cable: 1865 stencilled, a spruce-log and pulp-sheet stencil; PULP MILL · TAMMERKOSKI RAPIDS, FINLAND; a cream paper-wrapped cable leaves it",
+     "typed": "1865 · PULP MILL · TAMMERKOSKI RAPIDS, FINLAND",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_merge",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Later it merged with makers of rubber boots and cables.",
+     "spoken": "Later it merged with makers of rubber boots and cables.",
+     "hero": "the cable runs down to two drums that join it in 1967: FINNISH RUBBER WORKS (boot stencil, EST. 1898) and FINNISH CABLE WORKS (cable stencil, EST. 1912); the three cables twist into one",
+     "typed": "1967 MERGER · RUBBER BOOTS · EST. 1898 · CABLES · EST. 1912",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_phones",
+   "lines": [
+    {
+     "id": 5,
+     "text": "From the mid-1990s, phones made it famous.",
+     "spoken": "From the mid-nineties, phones made it famous.",
+     "hero": "down to the PHONES drum (phone stencil): MID-1990s–2014; its cable glows",
+     "typed": "MID-1990s–2014 · PHONES",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T06_sold",
+   "lines": [
+    {
+     "id": 6,
+     "text": "In April 2014, it sold its phone business to Microsoft.",
+     "spoken": "In April twenty fourteen, it sold its phone business to Microsoft.",
+     "hero": "the phones cable is cut (red cut marks) on 'sold'; a tag: SOLD TO MICROSOFT · APR 25, 2014",
+     "typed": "SOLD TO MICROSOFT · APR 25, 2014",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T07_deal",
+   "lines": [
+    {
+     "id": 7,
+     "text": "The deal: €5.44 billion.",
+     "spoken": "The deal: five point four four billion euros.",
+     "hero": "a grey cable runs out from the phone drum into the measuring lane, TRUE SCALE (1 mark = €1 billion): €5.44B lands on 'five'; small: €3.79B PHONE BUSINESS + €1.65B PATENT LICENCE",
+     "typed": "2014 DEAL · €5.44B · €3.79B PHONE BUSINESS + €1.65B PATENT LICENCE · 1 MARK = €1 BILLION",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T08_kept",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Nokia kept its network gear and its patents.",
+     "spoken": "Nokia kept its network gear and its patents.",
+     "hero": "whip right to two drums: NETWORK GEAR (blue fibre cable) and PATENTS (gold cable) pop on their words",
+     "typed": "KEPT · NETWORK GEAR · PATENTS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T09_scale",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Now, in one year, they bring in 3.7 times that.",
+     "spoken": "Now, in one year, they bring in three point seven times that.",
+     "hero": "the blue-and-gold sales cable runs down the lane beside the deal cable, TRUE SCALE: 19.9 marks against 5.44; the camera pulls back; 3.7× lands on 'three'; €19.9B FY2025 (network customers €18.4B, patent licensees €1.5B)",
+     "typed": "FY2025 · €19.9B · 3.7× · NETWORK CUSTOMERS €18.4B · PATENT LICENSEES €1.5B · 2014 DEAL €5.44B",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T10_list",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Pulp, rubber boots, cables, phones, networks.",
+     "spoken": "Pulp, rubber boots, cables, phones, networks.",
+     "hero": "pull back over the whole chain of drums: each drum lights on its word",
+     "typed": "PULP · RUBBER BOOTS · CABLES · PHONES · NETWORKS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T11_product",
+   "lines": [
+    {
+     "id": 11,
+     "text": "A famous product can die while the company lives.",
+     "spoken": "A famous product can die while the company lives.",
+     "hero": "up the right side of the floor: LESSON; PRODUCT ≠ COMPANY painted; the cut phone cable dims, the blue cable glows",
+     "typed": "LESSON · PRODUCT ≠ COMPANY",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T12_judge",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Judge the business, not the logo.",
+     "spoken": "Judge the business, not the logo.",
+     "hero": "BUSINESS > LOGO in floor paint; EDUCATION ONLY, NOT FINANCIAL ADVICE",
+     "typed": "BUSINESS > LOGO · EDUCATION ONLY, NOT FINANCIAL ADVICE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "So, is Nokia dead?",
+     "spoken": "So, is Nokia dead?",
+     "hero": "pull back over the whole floor, then glide back to the first drum and the painted question (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (nokia.com and SEC EDGAR pages with curl, HTTP 200). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. Euros; Nokia's fiscal year ends 31 Dec.",
+  "Primary source 1: Nokia Corporation, 'Nokia Corporation Financial Report for Q4 2025 and full year 2025' (29 Jan 2026): https://www.nokia.com/newsroom/nokia-corporation-financial-report-for-q4-2025-and-full-year-2025/ . Table 'FINANCIAL RESULTS, EUR million', Reported results: Net sales Q1-Q4'25 19 889, Q1-Q4'24 19 220, YoY change 3%. (Comparable net sales 19 904, not used.)",
+  "Primary source 2: Nokia Corporation, Annual Report on Form 20-F 2025 (filed 5 Mar 2026): https://www.sec.gov/Archives/edgar/data/924613/000162828026015034/nok-20251231.htm . Net sales 2025 19 889, 2024 19 220 (EURm). Net sales by customer type 2025: Telecom providers 15 313; AI & Cloud and Mission Critical Enterprise & Defense 3 085; Licensees 1 501; Other (10); Total 19 889. 'Nokia Technologies is responsible for managing Nokia's patent portfolio and monetizing Nokia's intellectual property'. HMD: 'In 2016, Nokia entered into a strategic agreement with HMD Global Oy (HMD) granting HMD an exclusive global license to create Nokia branded mobile phones and tablets for 10 years ... In August 2023, Nokia and HMD amended the licensing agreement so that HMD's exclusive license to create Nokia branded devices would expire by March 2026. In October 2025, Nokia and HMD agreed to extend the license period for the Nokia-branded feature phones until March 2029 for limited countries.'",
+  "Primary source 3: Nokia Corporation stock exchange release 'Nokia completes sale of substantially all of its Devices & Services business to Microsoft' (25 Apr 2014): https://www.nokia.com/newsroom/nokia-completes-sale-of-substantially-all-of-its-devices--services-business-to-microsoft/ . 'Nokia today announced that it has completed the sale of substantially all of its Devices & Services business to Microsoft. The transaction, which also includes an agreement to license patents to Microsoft'; 'the earlier-announced transaction price of EUR 5.44 billion' (expected slightly higher after final adjustments).",
+  "Primary source 4: Nokia Corporation, Annual Report on Form 20-F 2014 (filed 19 Mar 2015): https://www.sec.gov/Archives/edgar/data/924613/000119312515098475/d861743d20f.htm . 'The Sale of the D&S Business was completed on April 25, 2014. The total purchase price is EUR 5 440 million comprising the Sale of the D&S Business and a 10-year non-exclusive license to patents ... The value allocated to the Sale of the D&S Business is EUR 3 790 million and the fair value of the mutual patent agreement and the future option is EUR 1 650 million.' 'Nokia emerged with three businesses - Nokia Networks, HERE and Nokia Technologies ... Nokia Networks provides trusted mobile connectivity infrastructure and services; HERE is our mapping and location intelligence business; and Nokia Technologies is our engine for future innovation and licensing.' History: 'Nokia's history dates back to 1865, when mining engineer Fredrik Idestam set up his first wood pulp mill at the Tammerkoski Rapids in Southwestern Finland.' 'In 1967, we took our current form as Nokia Corporation as a result of the merger of Idestam's Nokia AB, Finnish Rubber Works, a manufacturer of rubber boots, tires and other rubber products founded in 1898, and Finnish Cable Works Ltd, a manufacturer of telephone and power cables founded in 1912.' 'From the mid-1990s through to 2014, many came to know Nokia for its mobile phones'; 'Reinventing itself once again'; section '150 years of reinvention'.",
+  "Secondary, checked (the researcher's lead): finland.fi (thisisFINLAND), 'Nokia's tradition of adaptability' (undated, accessed 26 Dec 2026): https://finland.fi/business-innovation/nokias-tradition-of-adaptability/ : 1865 wood pulp mill near Tampere, rubber boots, Finnish Cable Works, formally merged in 1967. Agrees with the 20-F 2014, which the film cites.",
+  "Line 1 (hook): FY2025 reported net sales EUR 19,889M = €19.9B (Q4/FY2025 report, 29 Jan 2026; 20-F 2025).",
+  "Line 2: Nokia does not make phones: phones with the Nokia name are made by HMD under licence (20-F 2025: licence since 2016; exclusive licence to Mar 2026; feature-phone licence extended to Mar 2029 for limited countries). Tag on screen: 'PHONES WITH THE NOKIA NAME: MADE UNDER LICENCE BY HMD'.",
+  "Line 3: 1865, Fredrik Idestam's first wood pulp mill at the Tammerkoski Rapids, Finland (20-F 2014). Only the year is shown (the lead's exact day, 12 May 1865, is a Wikipedia detail, not used).",
+  "Line 4: 1967 merger with Finnish Rubber Works (rubber boots, founded 1898) and Finnish Cable Works (telephone and power cables, founded 1912) (20-F 2014).",
+  "Line 5: 'From the mid-1990s through to 2014, many came to know Nokia for its mobile phones' (20-F 2014): on screen MID-1990s–2014.",
+  "Line 6: sale of substantially all of the Devices & Services business to Microsoft, completed 25 Apr 2014 (release, 25 Apr 2014; 20-F 2014).",
+  "Line 7: total purchase price EUR 5,440M = €5.44B = €3.79B for the business + €1.65B for the patent licence (asserted) (20-F 2014; the release called EUR 5.44 billion the announced price, expected slightly higher after final adjustments: said in the description). TRUE SCALE: one mark per €1 billion: the deal cable is 5.44 marks long.",
+  "Line 8: Nokia emerged with Nokia Networks (mobile connectivity infrastructure: 'network gear'), HERE (maps) and Nokia Technologies (innovation and licensing; Microsoft got a licence to Nokia's patents, not the patents) (20-F 2014). HERE is not mentioned in the film (description only).",
+  "Line 9: 2025 net sales €19,889M / deal €5,440M = 3.656 -> 3.7x (asserted). The sales cable is 19.889 marks (blue 18.388 + gold 1.501, asserted). Split by customer type (20-F 2025): network customers (telecom providers €15,313M + AI & cloud and mission-critical enterprise & defense €3,085M) = €18,398M -> €18.4B; patent licensees €1,501M -> €1.5B; 'other' (€-10M, eliminations) left in the blue part's drawn length (still €18.4B). 'They' = the network gear and patent businesses (all of Nokia's 2025 sales came from network customers and licensees, plus the €-10M other).",
+  "Line 10: the businesses named in the 20-F 2014 history: wood pulp (1865), rubber boots and cables (1967 merger), mobile phones (mid-1990s to 2014), networks (Nokia Networks, today's network business groups).",
+  "Lines 11-12: the lesson (the film's advice, no sourced figure), drawn from Nokia's own account ('150 years of reinvention', 'Reinventing itself once again', 20-F 2014). Education only, not financial advice (on screen and in the description). No stock tip.",
+  "Line 13: the loop line (no fact): 'So, is Nokia dead?' flows into line 1.",
+  "Leads: FY2025 net sales EUR 19,889M (2024: 19,220M) CONFIRMED (report 29 Jan 2026 and 20-F 2025). Sale to Microsoft completed 25 Apr 2014, EUR 5.44 billion CONFIRMED and DETAILED: the 20-F 2014 gives the total purchase price EUR 5,440M as €3.79B for the business + €1.65B for a patent licence, so the film says 'the deal', not 'the phone business', was €5.44B. Founding 1865 groundwood mill CONFIRMED as 'wood pulp mill' (20-F 2014); the exact day (12 May 1865) is not used. Rubber boots and cables CONFIRMED (1967 merger; Finnish Rubber Works 1898, Finnish Cable Works 1912). Brief's check 'who makes Nokia-branded phones in 2026': HMD under licence (20-F 2025), named on one small tag and in the description."
+ ]
+}
