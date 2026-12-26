@@ -1,0 +1,190 @@
+{
+ "title": "How Crocs Came Back: $185.1M Loss to $4.1B Sales",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$185.1 million lost in 2008.",
+     "spoken": "One hundred eighty-five point one million dollars lost in two thousand eight.",
+     "hero": "frame 0, THE MOULD SHOP AFTER THE SHIFT: the top-left foam sheet clamped to the steel mould wall: HOW DID CROCS COME BACK? in raised foam letters; 2008 LOSS $185.1M (coral) above 2024 SALES ? (lime); a row of vent holes",
+     "typed": "HOW DID CROCS COME BACK? · 2008 · NET LOSS · $185.1M · 2024 · SALES · $4.1B",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "$4.1 billion in sales in 2024. Same clog.",
+     "spoken": "Four point one billion in sales in twenty twenty-four. Same clog.",
+     "hero": "the ? is knocked out and $4.1B pressed in on 'four'; on 'same clog' the drawn foam clog beside the numbers lights up",
+     "typed": "$4.1B · FY2024 · SAME CLOG",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_boom",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In 2007, Crocs more than doubled its sales.",
+     "spoken": "In two thousand seven, Crocs more than doubled its sales.",
+     "hero": "down to the second sheet: two perforated panels at TRUE SCALE (1 lit hole = $10M of sales): 2006 35 holes, 2007 85 holes light up; $354.7M -> $847.4M; MORE THAN 2×",
+     "typed": "THE BOOM · 2006 · $354.7M · 2007 · $847.4M · 1 LIT HOLE = $10 MILLION OF SALES · MORE THAN 2×",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_build",
+   "lines": [
+    {
+     "id": 4,
+     "text": "To keep up, it added capacity, warehouses and inventory.",
+     "spoken": "To keep up, it added capacity, warehouses and inventory.",
+     "hero": "three foam tags pop on their words: + FACTORY CAPACITY, + WAREHOUSE SPACE, + INVENTORY; crates of stock stack up (1 crate = $10M): $248.4M of inventory at the end of 2007",
+     "typed": "+ FACTORY CAPACITY · + WAREHOUSE SPACE · + INVENTORY · DEC 31, 2007 · $248.4M",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_fall",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Then demand fell. Sales dropped to $721.6 million.",
+     "spoken": "Then demand fell. Sales dropped to seven hundred twenty-one point six million.",
+     "hero": "down to the third sheet: the 2007 panel's 85 lit holes, 13 go dark on 'fell'; $721.6M lands on 'seven'; DOWN 14.8%",
+     "typed": "2008 · SALES · $721.6M · DOWN 14.8%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_shares",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Its shares traded as low as 79 cents.",
+     "spoken": "Its shares traded as low as seventy-nine cents.",
+     "hero": "down to the fourth sheet: share-price bars at TRUE SCALE: Q4 2007 high $75.21 (tall bar); the Q4 2008 bar drops to a sliver and $0.79 lands on 'seventy-nine'",
+     "typed": "SHARE PRICE · Q4 2007 HIGH · $75.21 · Q4 2008 LOW · $0.79 · TO SCALE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T07_doubt",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Its auditors raised substantial doubt it could keep going.",
+     "spoken": "Its auditors raised substantial doubt it could keep going.",
+     "hero": "whip across to the bottom-right sheet: a stamped steel plate quoting the 10-K: \"SUBSTANTIAL DOUBT ABOUT OUR ABILITY TO CONTINUE AS A GOING CONCERN\" (source line)",
+     "typed": "“SUBSTANTIAL DOUBT ABOUT OUR ABILITY TO CONTINUE AS A GOING CONCERN” · CROCS 2008 ANNUAL REPORT (10-K)",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T08_cut",
+   "lines": [
+    {
+     "id": 8,
+     "text": "So it shut factories, cut jobs and trimmed spending.",
+     "spoken": "So it shut factories, cut jobs and trimmed spending.",
+     "hero": "three cuts pressed in on their words: FACTORIES SHUT (CANADA · BRAZIL), JOBS CUT, SPENDING TRIMMED",
+     "typed": "2008 CUTS · FACTORIES SHUT · CANADA · BRAZIL · JOBS CUT · SPENDING TRIMMED",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T09_core",
+   "lines": [
+    {
+     "id": 9,
+     "text": "In 2014, it cut styles, cut stores, and refocused on core molded shoes.",
+     "spoken": "In twenty fourteen, it cut styles, cut stores, and refocused on core molded shoes.",
+     "hero": "up to the next sheet: JUL 2014 PLAN: a rack of style tags, most drop away (FEWER STYLES); 75-100 OWN STORES TO CLOSE OR CONVERT; the foam clog left in the middle: CORE MOLDED FOOTWEAR",
+     "typed": "JUL 2014 PLAN · FEWER STYLES · 75–100 OWN STORES TO CLOSE OR CONVERT · CORE MOLDED FOOTWEAR",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T10_record",
+   "lines": [
+    {
+     "id": 10,
+     "text": "By 2024, sales hit a record $4.1 billion.",
+     "spoken": "By twenty twenty-four, sales hit a record four point one billion.",
+     "hero": "up to the tall perforated sheet: 2008's 72 lit holes at the bottom, then the lime light climbs up to 410 holes; $4.1B lands on 'four'; 5.7x 2008; small: INCL. HEYDUDE",
+     "typed": "2024 · RECORD SALES · $4.1B · 5.7× 2008 · 2008 $721.6M · 1 LIT HOLE = $10 MILLION OF SALES · INCL. HEYDUDE",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T11_fads",
+   "lines": [
+    {
+     "id": 11,
+     "text": "A fad dies when supply outruns demand.",
+     "spoken": "A fad dies when supply outruns demand.",
+     "hero": "up to the top-right sheet: LESSON boxed; crates of SUPPLY stack up past a dashed DEMAND line, the ones above it turn coral (marked ILLUSTRATION)",
+     "typed": "LESSON · SUPPLY · DEMAND · ILLUSTRATION",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T12_brands",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Brands survive when they fix the basics.",
+     "spoken": "Brands survive when they fix the basics.",
+     "hero": "THE BASICS: COSTS · STOCK · FOCUS, each pressed in on the words; EDUCATION, NOT FINANCIAL ADVICE",
+     "typed": "THE BASICS · COSTS · STOCK · FOCUS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T13_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Remember where it started:",
+     "spoken": "Remember where it started:",
+     "hero": "pull back over the whole mould wall, then glide back to the first sheet, where $4.1B is knocked back to ? (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every source below was opened on 26 Dec 2026 (SEC EDGAR with curl, HTTP 200; the Crocs investor pages and CNBC via a web fetch). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. US dollars; Crocs' fiscal year ends Dec 31.",
+  "Primary source 1: Crocs, Inc. Form 10-K for fiscal 2008, filed Mar 17, 2009 (audited): https://www.sec.gov/Archives/edgar/data/1334036/000104746909002818/a2190961z10-k.htm . Quotes: 'We incurred losses of $185.1 million in the year ended December 31, 2008 and experienced a decline in revenues from $847.4 million for the year ended December 31, 2007 to $721.6 million'; 'Revenues decreased 14.8%'; selected data: revenues 2006 $354,728K, 2007 $847,350K, 2008 $721,589K, net loss 2008 $(185,076)K; 'Our auditors have expressed substantial doubt about our ability to continue as a going concern.'; 'we significantly increased production capacity, warehouse space and inventory in an effort to meet demand. This pattern changed in 2008.'; 'the closing of our Canadian and Brazilian manufacturing operations, personnel reductions, and reductions in certain discretionary spending'; Item 5: Q4 2008 low $0.79, Q4 2007 high $75.21 (NASDAQ per-share sales prices); inventories Dec 31, 2007 $248,391K.",
+  "Primary source 2: Crocs, Inc. release 'Crocs, Inc. Reports Fiscal 2008 Fourth Quarter and Annual Financial Results' (Feb 19, 2009): https://investors.crocs.com/news-and-events/press-releases/press-release-details/2009/CROCS-INC-REPORTS-FISCAL-2008-FOURTH-QUARTER-AND-ANNUAL-FINANCIAL-RESULTS/default.aspx . Revenue $721.6M (2007 $847.4M); 'a net loss of $183.6 million or ($2.22) per diluted share'. LEAD CHANGED: the audited 10-K filed four weeks later reports the 2008 loss as $185.1M (($2.24) per share); the film uses $185.1M and the description says the release first reported $183.6M. The lead's 2007 revenue $847.3M is $847.4M in both company documents.",
+  "Primary source 3: Crocs, Inc. Form 8-K Ex. 99.1 (Jul 21, 2014), 'Crocs, Inc. Reports Second Quarter 2014 Financial Results, Announces Strategic Plan for Driving Business Improvement': https://www.sec.gov/Archives/edgar/data/0001334036/000110465914052535/a14-17453_1ex99d1.htm . Quotes: 'Crocs intends to focus on its core molded footwear heritage'; 'streamline the product portfolio, eliminate non-core product development'; 'a reduction of the SKU proliferation'; 'close or convert approximately 75 to 100 company-owned retail locations around the world'.",
+  "Primary source 4: Crocs, Inc. Form 10-K for fiscal 2024 (filed Feb 13, 2025): https://www.sec.gov/Archives/edgar/data/1334036/000133403625000009/crox-20241231.htm , and the release 'Crocs, Inc. Reports Record 2024 Results with Annual Revenues of $4.1 Billion, Growing 4% Over 2023' (Feb 13, 2025): https://investors.crocs.com/news-and-events/press-releases/press-release-details/2025/Crocs-Inc.-Reports-Record-2024-Results-with-Annual-Revenues-of-4.1-Billion-Growing-4-Over-2023/ . Revenues 2024 $4,102,108K (+3.5%; the headline rounds to 4%); Crocs Brand $3,277,967K, HEYDUDE Brand $824,141K (HEYDUDE bought in 2022: shown as 'INCL. HEYDUDE'); 'Our Classic Clog is our icon'.",
+  "Primary source 5: Crocs, Inc. Form 10-K for fiscal 2025 (filed Feb 12, 2026): https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm . Revenues 2025 $4,040,647K (down 1.5%), so 2024 is still the record year (description).",
+  "Secondary, checked: CNBC 'How Crocs turned a widely-mocked clog into a billion-dollar brand' (May 21, 2020): 'Crocs lost over $185 million that year.' (matches the audited 10-K). The lead's Nasdaq article (Jun 6, 2011, 'peak of $75.21 in October 2007 ... low of $0.79 in November 2008') did not open (HTTP 503); both prices are confirmed by the 10-K's quarterly table, so the film labels them Q4 2007 / Q4 2008.",
+  "Line 1 (hook): 2008 net loss $185.1M (10-K FY2008). Line 2: 2024 revenue $4.1B (10-K FY2024 / release Feb 13, 2025); 'same clog': the 10-K FY2024 calls the Classic Clog 'our icon' (the clog was already the product in 2008).",
+  "Line 3: revenue 2006 $354.7M -> 2007 $847.4M, x2.39 = 'more than doubled' (asserted). TRUE SCALE: 1 lit hole = $10M of revenue, rounded to the nearest hole: 35 and 85 holes (asserted).",
+  "Line 4: 10-K FY2008: increased production capacity, warehouse space and inventory to meet demand. On screen: inventory Dec 31, 2007 $248.4M as 25 crates (1 crate = $10M at cost, asserted).",
+  "Line 5: 2008 revenue $721.6M, down 14.8% (10-K FY2008); 'decreased demand' is the 10-K's own wording. 13 of the 85 holes go dark -> 72 (asserted).",
+  "Line 6: share price low $0.79 in the three months ended Dec 31, 2008, against the Q4 2007 high $75.21 (10-K FY2008 Item 5). Bars to scale: 1 world px = $0.025 (3,008 px vs 32 px, asserted).",
+  "Line 7: 10-K FY2008: 'Our auditors have expressed substantial doubt about our ability to continue as a going concern.' Quoted on screen as the report's own words ('substantial doubt about our ability to continue as a going concern').",
+  "Line 8: 10-K FY2008: closing of Canadian and Brazilian manufacturing operations, personnel reductions, reductions in discretionary spending.",
+  "Line 9: 8-K Ex. 99.1, Jul 21, 2014: streamline the product portfolio / fewer SKUs ('cut styles'), close or convert approximately 75-100 company-owned stores ('stores'), focus on core molded footwear. No figure for the share of styles cut is used (not in the primary source).",
+  "Line 10: revenue 2024 $4,102.1M = record (above 2023 $3,962.3M and 2025 $4,040.6M); $4,102.1M / $721.6M = 5.7x (asserted); 410 holes vs 72 (asserted). Company total, incl. the HEYDUDE brand ($824.1M in 2024; small on screen).",
+  "Lines 11-12: the lesson (the film's advice, no sourced figure), drawn from the 10-K's own account (capacity and inventory built for demand that then fell; costs and focus fixed afterwards). The supply/demand crates are a schematic, marked ILLUSTRATION on screen. Education only, not financial advice (on screen and in the description).",
+  "Line 13: the loop line (no fact): 'Remember where it started:' flows into line 1.",
+  "Leads: fiscal 2008 revenue $721.6M CONFIRMED; 2007 revenue CHANGED to $847.4M (lead: $847.3M); 2008 net loss CHANGED to the audited $185.1M (lead: the Feb 2009 release's preliminary $183.6M); 2024 record revenue $4.1B (+4% headline, +3.5% exact) CONFIRMED; share price $0.79 low / $75.21 high CONFIRMED by the 10-K (quarters, not months; the Nasdaq page did not open). Turnaround steps sourced from the 10-K FY2008 (2008 cuts) and the Jul 2014 8-K (the refocus). Not used: the release's inventory and SG&A figures, CNBC's 'just over $1' (a closing price), 700 million pairs, resale prices, the Nasdaq article's 'more than 99%' (the drop is 98.9%)."
+ ]
+}
