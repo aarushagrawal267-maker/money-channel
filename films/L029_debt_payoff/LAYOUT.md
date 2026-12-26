@@ -140,7 +140,12 @@ RESEARCH SAYS · CHAPTER IV. U3: III · THE RACE / AVALANCHE: ≈ $587 LESS INTE
   #733); the catch: P07 (online shopping) and the card tanks refilling; FTC: a home-backed loan puts the home at risk; arrow out.
 - U5: V · LOWER THE RATE? / 0% OFFER: ≈ $2,570 INSTEAD OF ≈ $4,470 / ONLY WITH THE CARDS KEPT AT $0.
 
-**VI · THE MINIMUM TRAP, AND YOUR PLAN** (lines 77-96, row 6, LEFT) + the finale (97-98).
+**VI · THE MINIMUM TRAP, AND YOUR PLAN** (lines 77-96, row 6, LEFT) + the finale (97-98). **BUILT in stage 4** (see STATE.md
+"Done (stage 4)"): the 20 lines re-cut into six panels, A 77-78 (the trap on one time scale: 1A's pipes over a chart
+recorder on the same month scale) · B 79-81 (Card A, minimums only: tank, flow, dial, the minimum's chart) · C 82-84 (four
+cylinders on one scale + 2E's pump dial locked at ≈ $728, 47 vs 259 months, ≈ $8,500 under HALF) · D 85-86 (the statement
+RECREATION with the warning box + P09) · E 87-92 (two half-panel close-ups: NFCC.ORG / what a counselor can do / 48+ MONTHS,
+then BEFORE YOU SIGN UP, the FTC's cautions) · F 93-96 (YOUR PLAN: four valves on one pipe). The plan below was stage 1's.
 - 6A-6B (77-78): **the trap on ONE TIME SCALE**: 1A's two pipes come back (or a long chart-recorder strip): the plan's 30
   months (`F.A["total"]`) beside the minimums' 259 (`F.MO["total"]`, sample by year: `F.MO["total"][12 * y]`) drawn on one
   month scale, the long trace crawling on far past the short one: 259 MONTHS · 21+ YEARS. (The strip may run long across
@@ -168,8 +173,9 @@ Line 96's `gap_after` is 3.6 s: the turn onto U6 (revealed at `ctx.t_final`) and
 (its centre at `scene.END_AT` = 30.5 % across, 37 % down, zoom `Z_END`), about 6.5-54.5 % across; nothing enters the right
 40 % (the dark plaster: YouTube's end-screen elements go there). Lines 97-98 are spoken over it: give it life (a run of
 vermilion along the whole main pipe on "plan", the 1A panel glowing on "thirty", the U6 sign on "start") and a closing
-line under the wall (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY). The
-placeholder finale in `scene.py` already parks the wall there.
+line under the wall (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY). BUILT in
+stage 4 (`chapters/finale.py`): 1A glows on "thirty", its 259-month pipe on "twenty-one", a vermilion run along the whole
+main pipe on "plan", the U6 sign glows on "start"; the closing line from L(97) + 0.1.
 
 ## Photos (`photos.json`; graded natural; all CC BY 2.0 unless noted; credits in `credits.md`)
 
@@ -177,14 +183,11 @@ placeholder finale in `scene.py` already parks the wall there.
 |---|---|---|---|---|
 | P01 | ny_fed_cornerstone | the Federal Reserve Bank of New York's cornerstone | epicharmus | 1C |
 | P02 | credit_cards_fanned | a fan of credit cards (real logos in a real photo) | frankieleon | 1D |
-| P03 | bill_due_dates_planner | a planner page with bills and pay days | trenttsd | planned 2A |
-| P04 | piggy_bank_coin_drop | a coin into a piggy bank | Alan Cleaver | optional 4A |
-| P05 | card_payment_terminal | a card terminal at a counter | JeepersMedia | planned 5A |
-| P06 | credit_card_tap_terminal_hand | a card held to a terminal (CC0) | rawpixel.com | planned 5D |
-| P07 | online_shopping_phone_cart | online shopping on a phone | Robbert Noordzij | planned 5F |
-| P08 | check_credit_report_tiles | tiles: CHECK CREDIT REPORT | cafecredit | optional 6F |
-| P09 | business_meeting_coworkers | two people over papers (nobody identifiable) | Rawpixel Ltd | planned 6G |
-| P10 | family_beach_sunset | a family in silhouette at sunset (not the example household) | Weekend Wayfarers | optional finale |
+| P03 | bill_due_dates_planner | a planner page with bills and pay days | trenttsd | 2A |
+| P05 | card_payment_terminal | a card terminal at a counter | JeepersMedia | 5A |
+| P06 | credit_card_tap_terminal_hand | a card held to a terminal (CC0) | rawpixel.com | 5D |
+| P07 | online_shopping_phone_cart | online shopping on a phone | Robbert Noordzij | 5F |
+| P09 | business_meeting_coworkers | two people over papers (nobody identifiable) | Rawpixel Ltd | 6D |
 
 Photos sit in a brass `Bezel` (four bolts, an inspection window) with a `Glint` over them, a PHOTO: ... note under each.
-Unused photos are removed from `photos.json` at stage 4 (they would be credited in the description otherwise).
+Unused photos were removed from `photos.json` at stage 4 (P04, P08, P10: their files stay in `assets/photos/`).

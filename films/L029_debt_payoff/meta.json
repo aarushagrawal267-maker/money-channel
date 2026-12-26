@@ -74,7 +74,7 @@
     0.5
    ]
   },
-  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: $25,000 over the four tanks, 30 MONTHS with its short vermilion pipe filled and 21+ YEARS with its long pipe filling; stage 4 decides the moment); this block is the old spec's text and photo (P02, the fan of cards, which the film shows in 1D)"
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t 10.8, stage 4: panel 1A still, everything landed: $25,000 over the four tanks, 30 MONTHS with its short vermilion pipe and A FIXED $1,000 A MONTH, 21+ YEARS with its long pipe full, MINIMUM PAYMENTS ONLY and 259 MONTHS; the labels enlarged in stage 4 so they read at 540 px wide); this block is the old spec's text and photo (P02, the fan of cards, which the film shows in 1D)"
  },
  "chapters": [
   {
@@ -150,7 +150,7 @@
   "start": 472.979,
   "end": 488.979,
   "after_line": 96,
-  "note": "the last 16.0 s, from L(97) - 0.4: line 96's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole control wall; from the end screen's start the wall sits about 6.5-54.5 % across and nothing enters the right 40 % (the plain dark plaster); lines 97-98 are spoken over it (stage 4: chapters/finale.py)"
+  "note": "the last 16.0 s, from L(97) - 0.4: line 96's 3.6 s gap_after is the turn onto U6 (revealed at E(96) + 0.1) and the lift-off to the whole control wall; from the end screen's start the wall sits about 6.5-54.5 % across and nothing enters the right 40 % (the plain dark plaster; measured on the render); lines 97-98 are spoken over it, their captions centred under the wall (burn_captions_end.py); the closing line FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY under the wall (left of 56 %) from L(97) + 0.1"
  },
  "thumb_t": 10.8
 }

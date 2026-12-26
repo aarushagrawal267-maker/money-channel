@@ -38,18 +38,6 @@
    "license_ok": true
   },
   {
-   "id": "P04",
-   "what": "A coin dropped into a piggy bank (small wins)",
-   "kind": "photo",
-   "file": "P04_piggy_bank_coin_drop.jpg",
-   "asset": "piggy_bank_coin_drop",
-   "credit": "Alan Cleaver",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/11121568@N06/2638883650",
-   "license_ok": true
-  },
-  {
    "id": "P05",
    "what": "A card payment terminal at a shop counter (balance transfers)",
    "kind": "photo",
@@ -86,20 +74,8 @@
    "license_ok": true
   },
   {
-   "id": "P08",
-   "what": "Letter tiles: CHECK CREDIT REPORT (check your statement)",
-   "kind": "photo",
-   "file": "P08_check_credit_report_tiles.jpg",
-   "asset": "check_credit_report_tiles",
-   "credit": "cafecredit",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/143215168@N08/27324040861",
-   "license_ok": true
-  },
-  {
    "id": "P09",
-   "what": "Two people talking over papers at a table (a counselor reviews your finances; no one identifiable)",
+   "what": "Two people in conversation over papers at a table (illustrating a talk with a nonprofit credit counselor; not a real counselor, no one identifiable)",
    "kind": "photo",
    "file": "P09_business_meeting_coworkers.jpg",
    "asset": "business_meeting_coworkers",
@@ -107,18 +83,6 @@
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/147875007@N03/43972155510",
-   "license_ok": true
-  },
-  {
-   "id": "P10",
-   "what": "A family in silhouette on a beach at sunset (not the example household; no one identifiable)",
-   "kind": "photo",
-   "file": "P10_family_beach_sunset.jpg",
-   "asset": "family_beach_sunset",
-   "credit": "Weekend Wayfarers",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/135146612@N03/21242605585",
    "license_ok": true
   }
  ],
@@ -131,12 +95,12 @@
   {
    "id": "R0b",
    "what": "The units and explainers: glass tanks of debt ink, ONE MARK = $1,000 (1C: $1 TRILLION), filled to the old research's balances and drained by the old spec's own month-by-month simulation (an example household, ours); interest taps dripping at speeds in proportion to the example's rates; drain valves (a vermilion lever = where the extra goes); glass time pipes on one time scale (30 vs 259 months); a month dial (a clock); a chart recorder tracing the Federal Reserve's G.19 card rates 2021-Q3 2026; a big brass tap over a $5,000 tank: drawn pictures of the old research's figures, not real devices",
-   "where": "chapter 1 (1A-1F) and later chapters"
+   "where": "chapter 1 (1A-1F) and every later chapter (6A: 1A's two time pipes and a chart recorder on one month scale; 6B: Card A's minimum-only tank, its drain flow (width = dollars) and a chart of its minimum due; 6C: four interest / borrowed cylinders and 2E's pump dial; 6F: four valves on one pipe, a clipboard, a locked dial, the three-way valve, small tanks rolling a payment on; the finale: the whole wall)"
   },
   {
    "id": "R1",
    "what": "A blank DEBT LIST form on a clipboard (columns DEBT · BALANCE · RATE · MINIMUM, empty rows): an example form drawn for this video, labelled RECREATION: AN EXAMPLE FORM",
-   "where": "1F (and planned 2A)"
+   "where": "1F, 2A"
   },
   {
    "id": "R2",
@@ -157,6 +121,11 @@
    "id": "R5",
    "what": "Explainers drawn for chapters IV-V (pictures, not real devices or data): sixty small figures (ONE FIGURE = 100 PEOPLE, the about 6,000 people of Gal & McShane 2012); two rigs of the example's four tanks, one valve wide open vs four half-open (an illustration of Kettle, Trudel, Blanchard & Häubl 2016, labelled ILLUSTRATION); a brass chain between SMALL WINS and FINISHING (LINKED TO, NOT PROOF); a three-way valve (the fair rule); a finish flag over four empty tanks; a 15-month timer on the tap (the example's 0% period); the two card tanks rolled into one loan tank; a pressure gauge with a house in its vermilion zone (the FTC's caution on home-equity loans)",
    "where": "chapters IV-V (4A-5F)"
+  },
+  {
+   "id": "R6",
+   "what": "An EXAMPLE card statement drawn for this video (no bank, no card name, no number: grey rows only) with the minimum payment warning box US card statements must show (Regulation Z, 12 CFR 1026.7(b)(12)); the box is drawn as a ruled box with a grey title bar, grey lines and a small grey table: its own words are NOT shown; labelled RECREATION: AN EXAMPLE STATEMENT, NO REAL CARD OR BANK · THE BOX'S OWN WORDS NOT SHOWN",
+   "where": "6D"
   }
  ]
 }

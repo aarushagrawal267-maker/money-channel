@@ -659,3 +659,56 @@ GM_FIG_S = f"ONE FIGURE = {GM_FIG} PEOPLE"
 # IV, 4E: finished: every tank empty
 ZERO_S = USD(0)
 assert ZERO_S == "$0" and A["total"][-1] == 0 and SN["total"][-1] == 0
+
+# ==================================================================== film-only checks (stage 4, 25 Dec 2026): chapter VI and the finale
+# Arithmetic on the model's own runs and figures above (no new source); every rounding asserted. Names never shadow a
+# model name. Labels are the old spec's own words and dates ([REGZ] [FTC] [NFCC]).
+# VI, 6A: the trap on ONE time scale (1A's two pipes + 1D's chart recorder): the balance left, all four debts, month by
+# month, for the plan (A: a fixed $1,000, 30 months) and for minimums only (MO: 259 months)
+CHART_MAX = TOTAL                                          # the chart's top line: $25,000 (both runs start there)
+assert A["total"][0] == MO["total"][0] == CHART_MAX and A["total"][-1] == 0 and MO["total"][-1] == 0
+assert len(A["total"]) == A["months"] + 1 == 31 and len(MO["total"]) == MO["months"] + 1 == 260
+SAME_DEBTS_S = TOTAL_S + " · THE SAME FOUR DEBTS"          # the shared start of both traces (line 77)
+# VI, 6B: why: Card A's minimum shrinks as its balance shrinks (minimums only). MO_MIN_A[m] = the minimum due on the
+# balance left after month m (card_min of the model: interest + 1%, at least $35); m = 60 is five years in.
+Y5_M = 60
+MO_MIN_A = [card_min(MO["hist"][m][0], MO["hist"][m][0] * DEBTS[0][2] / 12) if MO["hist"][m][0] > 0 else 0.0
+            for m in range(MO["months"] + 1)]
+assert MO_MIN_A[0] == 270 and abs(MO_MIN_A[Y5_M] - min_y5) < 1e-9 and ABOUT(MO_MIN_A[Y5_M]) == Y5_MIN_S
+assert all(MO_MIN_A[m + 1] <= MO_MIN_A[m] + 1e-9 for m in range(Y5_M))       # it only shrinks over the five years
+assert abs(MO["hist"][Y5_M][0] - cardA_bal_y5) < 1e-9 and ABOUT(MO["hist"][Y5_M][0], -2) == Y5_BAL_S
+Y5_LAB = f"AFTER {Y5_M} MONTHS"                            # "AFTER 60 MONTHS" (the voice: "five years in")
+WAS_MIN_S = "WAS " + MINS1_S[0] + " IN MONTH 1"            # "WAS $270 IN MONTH 1"
+WAS_BAL_S = "FROM " + BAL0_S[0]                            # "FROM $9,000"
+CARD_A_DRY = MO["paid_off"]["Card A"]
+assert CARD_A_DRY == MO["months"] == 259                   # Card A, minimums only: its last payment in month 259
+CARD_A_DRY_S = f"CARD A RUNS DRY IN MONTH {CARD_A_DRY}"
+MIN_CHART_MAX = 300.0                                      # 6B's chart: $0-$300 a month (Card A's minimum, months 0-60)
+assert max(MO_MIN_A[:Y5_M + 1]) <= MIN_CHART_MAX
+# VI, 6C: in total, minimums only: interest ≈ $19,600 on $25,000 borrowed, ≈ $44,600 in all (MO_INT_S, PAID_MO_S, stage 1);
+# the fix: the first month's ≈ $728 kept every month (FX): 47 months, interest ≈ $8,500, less than half
+FX_INT = FX["interest"]
+FX_INT_S = ABOUT(FX_INT, -2)                               # "≈ $8,500" ($8,473)
+assert FX_INT_S == "≈ $8,500" and FX_INT < 0.5 * MO["interest"] and abs(FX_SHARE - FX_INT / MO["interest"]) < 1e-12
+FX_INT_MARKS = FX_INT / MARK                               # 8.47 marks beside the 19.63
+assert 8.4 < FX_INT_MARKS < 8.5 and abs(PAID_MO_MARKS - (MARKS0[0] + MARKS0[1] + MARKS0[2] + MARKS0[3] + MO_INT_MARKS)) < 1e-9
+assert abs(sum(FX["mins1"]) - MIN_TOTAL) < 0.01            # the fixed run pays month 1's minimums total, $727.50
+MO_MINS_DUE = [mins_due(MO, m) for m in range(1, Y5_M + 2)]  # minimums only: the minimums due, months 1-61 (the dark needle)
+assert abs(MO_MINS_DUE[0] - MIN_TOTAL) < 0.01 and MO_MINS_DUE[-1] < 0.3 * MIN_TOTAL
+KEPT_S = "KEPT FROM MONTH 1"                               # what the locked needle shows (the voice: "the first month's")
+# VI, 6D: the card statement with the minimum payment warning ([REGZ]): a RECREATION, grey rows, the box's words not shown
+STATEMENT_NOTE = RECREATION + ": AN EXAMPLE STATEMENT, NO REAL CARD OR BANK · THE BOX'S OWN WORDS NOT SHOWN"
+# VI, 6E: help ([NFCC] [FTC]): NFCC.ORG, one nonprofit network (plain type, no logo); the FTC's cautions as the old spec
+# states them: non-profit status doesn't guarantee free; settlement companies can't collect fees before they settle a
+# debt; you could be sued while waiting; forgiven debt may be taxable. A debt management plan (DMP): unsecured debts
+# only, "can take 48 months or more".
+NFCC_NOTE = "A US NETWORK OF NONPROFIT AGENCIES"
+DMP_NOTE = "UNSECURED DEBTS ONLY"
+CAUTIONS = ["NONPROFIT STATUS: NO GUARANTEE OF FREE", "SETTLEMENT FIRMS: NO FEE UNTIL A DEBT IS SETTLED",
+            "SUED DURING THE WAIT: POSSIBLE", "FORGIVEN DEBT: POSSIBLY TAXABLE"]
+# VI, 6F: the plan, four steps (general; the same for avalanche or snowball)
+STEPS = [("THE LIST", "BALANCE · RATE · MINIMUM"), ("ONE FIXED NUMBER", "LOCKED, EVERY MONTH"),
+         ("AIM THE EXTRA", "AVALANCHE / SNOWBALL"), ("ROLL IT ON", "A FREED PAYMENT MOVES ON")]
+assert STEPS[0][1].split(" · ") == list(LIST_COLS[1:])
+# the finale's closing line (not words of line 98)
+CLOSE_1, CLOSE_2 = NOT_ADVICE, NO_RECO

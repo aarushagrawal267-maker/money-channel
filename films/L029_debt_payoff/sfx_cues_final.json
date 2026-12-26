@@ -1,0 +1,1418 @@
+{
+ "duration": 488.979,
+ "cues": [
+  {
+   "type": "water",
+   "t": 4.55,
+   "gain": 0.09,
+   "seed": 100
+  },
+  {
+   "type": "water",
+   "t": 6.21,
+   "gain": 0.09,
+   "seed": 101
+  },
+  {
+   "type": "glide",
+   "t": 11.0,
+   "gain": 0.18,
+   "seed": 102
+  },
+  {
+   "type": "odo",
+   "t": 13.716,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 103
+  },
+  {
+   "type": "valve",
+   "t": 13.821,
+   "gain": 0.12,
+   "seed": 104
+  },
+  {
+   "type": "valve",
+   "t": 14.85,
+   "gain": 0.12,
+   "seed": 105
+  },
+  {
+   "type": "odo",
+   "t": 14.876,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 106
+  },
+  {
+   "type": "odo",
+   "t": 16.016,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 107
+  },
+  {
+   "type": "tap",
+   "t": 16.282,
+   "gain": 0.2,
+   "seed": 108
+  },
+  {
+   "type": "odo",
+   "t": 17.176,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 109
+  },
+  {
+   "type": "tap",
+   "t": 18.27,
+   "gain": 0.2,
+   "seed": 110
+  },
+  {
+   "type": "odo",
+   "t": 18.336,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 111
+  },
+  {
+   "type": "slide",
+   "t": 22.492,
+   "gain": 0.09,
+   "seed": 112
+  },
+  {
+   "type": "slide",
+   "t": 25.6,
+   "gain": 0.09,
+   "seed": 113
+  },
+  {
+   "type": "glide",
+   "t": 26.167,
+   "gain": 0.18,
+   "seed": 114
+  },
+  {
+   "type": "tap",
+   "t": 34.696,
+   "gain": 0.18,
+   "seed": 115
+  },
+  {
+   "type": "tap",
+   "t": 39.61,
+   "gain": 0.2,
+   "seed": 116
+  },
+  {
+   "type": "tap",
+   "t": 42.619,
+   "gain": 0.2,
+   "seed": 117
+  },
+  {
+   "type": "glide",
+   "t": 43.733,
+   "gain": 0.11,
+   "seed": 118
+  },
+  {
+   "type": "pen",
+   "t": 45.4,
+   "gain": 0.11,
+   "seed": 119
+  },
+  {
+   "type": "glide",
+   "t": 54.833,
+   "gain": 0.18,
+   "seed": 120
+  },
+  {
+   "type": "plink",
+   "t": 62.065,
+   "gain": 0.16,
+   "seed": 121
+  },
+  {
+   "type": "tap",
+   "t": 65.89,
+   "gain": 0.2,
+   "seed": 122
+  },
+  {
+   "type": "plink",
+   "t": 67.473,
+   "gain": 0.0597,
+   "seed": 123
+  },
+  {
+   "type": "glide",
+   "t": 68.833,
+   "gain": 0.11,
+   "seed": 124
+  },
+  {
+   "type": "plink",
+   "t": 68.853,
+   "gain": 0.16,
+   "seed": 125
+  },
+  {
+   "type": "slide",
+   "t": 69.108,
+   "gain": 0.2,
+   "seed": 126
+  },
+  {
+   "type": "tap",
+   "t": 70.65,
+   "gain": 0.2,
+   "seed": 127
+  },
+  {
+   "type": "tap",
+   "t": 71.93,
+   "gain": 0.2,
+   "seed": 128
+  },
+  {
+   "type": "pen",
+   "t": 75.039,
+   "gain": 0.1,
+   "seed": 129
+  },
+  {
+   "type": "glide",
+   "t": 75.967,
+   "gain": 0.055,
+   "seed": 130
+  },
+  {
+   "type": "clank",
+   "t": 76.488,
+   "gain": 0.4,
+   "seed": 131
+  },
+  {
+   "type": "slide",
+   "t": 78.388,
+   "gain": 0.2,
+   "seed": 132
+  },
+  {
+   "type": "tap",
+   "t": 78.688,
+   "gain": 0.18,
+   "seed": 133
+  },
+  {
+   "type": "glide",
+   "t": 78.833,
+   "gain": 0.055,
+   "seed": 134
+  },
+  {
+   "type": "glide",
+   "t": 88.1,
+   "gain": 0.11,
+   "seed": 135
+  },
+  {
+   "type": "tap",
+   "t": 91.23,
+   "gain": 0.2,
+   "seed": 136
+  },
+  {
+   "type": "tick",
+   "t": 94.35,
+   "gain": 0.22,
+   "seed": 137
+  },
+  {
+   "type": "tick",
+   "t": 99.75,
+   "gain": 0.22,
+   "seed": 138
+  },
+  {
+   "type": "glide",
+   "t": 100.567,
+   "gain": 0.11,
+   "seed": 139
+  },
+  {
+   "type": "tick",
+   "t": 100.789,
+   "gain": 0.2,
+   "seed": 140
+  },
+  {
+   "type": "tick",
+   "t": 102.15,
+   "gain": 0.2,
+   "seed": 141
+  },
+  {
+   "type": "tick",
+   "t": 104.07,
+   "gain": 0.2,
+   "seed": 142
+  },
+  {
+   "type": "tick",
+   "t": 105.83,
+   "gain": 0.2,
+   "seed": 143
+  },
+  {
+   "type": "glide",
+   "t": 106.9,
+   "gain": 0.11,
+   "seed": 144
+  },
+  {
+   "type": "tap",
+   "t": 109.36,
+   "gain": 0.22,
+   "seed": 145
+  },
+  {
+   "type": "glide",
+   "t": 118.5,
+   "gain": 0.11,
+   "seed": 146
+  },
+  {
+   "type": "valve",
+   "t": 130.314,
+   "gain": 0.18,
+   "seed": 147
+  },
+  {
+   "type": "glide",
+   "t": 132.2,
+   "gain": 0.11,
+   "seed": 148
+  },
+  {
+   "type": "water",
+   "t": 132.962,
+   "gain": 0.09,
+   "seed": 149
+  },
+  {
+   "type": "water",
+   "t": 140.585,
+   "gain": 0.09,
+   "seed": 150
+  },
+  {
+   "type": "glide",
+   "t": 141.067,
+   "gain": 0.055,
+   "seed": 151
+  },
+  {
+   "type": "clank",
+   "t": 141.563,
+   "gain": 0.4,
+   "seed": 152
+  },
+  {
+   "type": "tap",
+   "t": 143.763,
+   "gain": 0.18,
+   "seed": 153
+  },
+  {
+   "type": "glide",
+   "t": 143.9,
+   "gain": 0.055,
+   "seed": 154
+  },
+  {
+   "type": "valve",
+   "t": 145.355,
+   "gain": 0.12,
+   "seed": 155
+  },
+  {
+   "type": "valve",
+   "t": 148.335,
+   "gain": 0.12,
+   "seed": 156
+  },
+  {
+   "type": "glide",
+   "t": 150.467,
+   "gain": 0.11,
+   "seed": 157
+  },
+  {
+   "type": "tap",
+   "t": 151.75,
+   "gain": 0.2,
+   "seed": 158
+  },
+  {
+   "type": "water",
+   "t": 151.8,
+   "gain": 0.09,
+   "seed": 159
+  },
+  {
+   "type": "odo",
+   "t": 153.438,
+   "gain": 0.16,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 160
+  },
+  {
+   "type": "tap",
+   "t": 155.04,
+   "gain": 0.2,
+   "seed": 161
+  },
+  {
+   "type": "odo",
+   "t": 155.058,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 162
+  },
+  {
+   "type": "tap",
+   "t": 156.291,
+   "gain": 0.2,
+   "seed": 163
+  },
+  {
+   "type": "odo",
+   "t": 157.078,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 164
+  },
+  {
+   "type": "odo",
+   "t": 157.778,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 165
+  },
+  {
+   "type": "odo",
+   "t": 158.498,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 166
+  },
+  {
+   "type": "odo",
+   "t": 159.218,
+   "gain": 0.16,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 167
+  },
+  {
+   "type": "glide",
+   "t": 159.3,
+   "gain": 0.18,
+   "seed": 168
+  },
+  {
+   "type": "valve",
+   "t": 162.15,
+   "gain": 0.0864,
+   "seed": 169
+  },
+  {
+   "type": "odo",
+   "t": 162.566,
+   "gain": 0.08,
+   "dur": 4.68,
+   "rate": 4.49,
+   "seed": 170
+  },
+  {
+   "type": "tap",
+   "t": 167.215,
+   "gain": 0.2,
+   "seed": 171
+  },
+  {
+   "type": "odo",
+   "t": 168.606,
+   "gain": 0.16,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 172
+  },
+  {
+   "type": "tap",
+   "t": 169.955,
+   "gain": 0.2,
+   "seed": 173
+  },
+  {
+   "type": "odo",
+   "t": 169.986,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 174
+  },
+  {
+   "type": "odo",
+   "t": 170.786,
+   "gain": 0.08,
+   "dur": 0.25,
+   "rate": 5.0,
+   "seed": 175
+  },
+  {
+   "type": "tap",
+   "t": 171.56,
+   "gain": 0.2,
+   "seed": 176
+  },
+  {
+   "type": "odo",
+   "t": 171.586,
+   "gain": 0.08,
+   "dur": 1.72,
+   "rate": 3.49,
+   "seed": 177
+  },
+  {
+   "type": "tap",
+   "t": 173.275,
+   "gain": 0.2,
+   "seed": 178
+  },
+  {
+   "type": "glide",
+   "t": 173.8,
+   "gain": 0.11,
+   "seed": 179
+  },
+  {
+   "type": "tick",
+   "t": 174.798,
+   "gain": 0.16,
+   "seed": 180
+  },
+  {
+   "type": "tick",
+   "t": 175.428,
+   "gain": 0.16,
+   "seed": 181
+  },
+  {
+   "type": "glide",
+   "t": 181.033,
+   "gain": 0.18,
+   "seed": 182
+  },
+  {
+   "type": "valvek",
+   "t": 182.27,
+   "gain": 0.2,
+   "seed": 183
+  },
+  {
+   "type": "odo",
+   "t": 183.405,
+   "gain": 0.08,
+   "dur": 6.28,
+   "rate": 4.94,
+   "seed": 184
+  },
+  {
+   "type": "tap",
+   "t": 184.455,
+   "gain": 0.2,
+   "seed": 185
+  },
+  {
+   "type": "tap",
+   "t": 186.675,
+   "gain": 0.2,
+   "seed": 186
+  },
+  {
+   "type": "tap",
+   "t": 188.255,
+   "gain": 0.2,
+   "seed": 187
+  },
+  {
+   "type": "tap",
+   "t": 189.655,
+   "gain": 0.2,
+   "seed": 188
+  },
+  {
+   "type": "pen",
+   "t": 192.133,
+   "gain": 0.11,
+   "seed": 189
+  },
+  {
+   "type": "glide",
+   "t": 196.867,
+   "gain": 0.11,
+   "seed": 190
+  },
+  {
+   "type": "tap",
+   "t": 209.15,
+   "gain": 0.18,
+   "seed": 191
+  },
+  {
+   "type": "tap",
+   "t": 213.765,
+   "gain": 0.2,
+   "seed": 192
+  },
+  {
+   "type": "water",
+   "t": 218.82,
+   "gain": 0.09,
+   "seed": 193
+  },
+  {
+   "type": "pen",
+   "t": 219.13,
+   "gain": 0.09,
+   "seed": 194
+  },
+  {
+   "type": "slide",
+   "t": 222.355,
+   "gain": 0.09,
+   "seed": 195
+  },
+  {
+   "type": "glide",
+   "t": 223.7,
+   "gain": 0.055,
+   "seed": 196
+  },
+  {
+   "type": "clank",
+   "t": 224.205,
+   "gain": 0.4,
+   "seed": 197
+  },
+  {
+   "type": "slide",
+   "t": 226.105,
+   "gain": 0.18,
+   "seed": 198
+  },
+  {
+   "type": "tap",
+   "t": 226.405,
+   "gain": 0.18,
+   "seed": 199
+  },
+  {
+   "type": "glide",
+   "t": 226.533,
+   "gain": 0.055,
+   "seed": 200
+  },
+  {
+   "type": "ticks",
+   "t": 230.45,
+   "gain": 0.09,
+   "seed": 201
+  },
+  {
+   "type": "marker",
+   "t": 233.533,
+   "gain": 0.1,
+   "seed": 202
+  },
+  {
+   "type": "marker",
+   "t": 235.27,
+   "gain": 0.1,
+   "seed": 203
+  },
+  {
+   "type": "glide",
+   "t": 237.433,
+   "gain": 0.18,
+   "seed": 204
+  },
+  {
+   "type": "valve",
+   "t": 242.448,
+   "gain": 0.2,
+   "seed": 205
+  },
+  {
+   "type": "water",
+   "t": 242.758,
+   "gain": 0.09,
+   "seed": 206
+  },
+  {
+   "type": "water",
+   "t": 244.44,
+   "gain": 0.09,
+   "seed": 207
+  },
+  {
+   "type": "tap",
+   "t": 244.44,
+   "gain": 0.2,
+   "seed": 208
+  },
+  {
+   "type": "glide",
+   "t": 250.733,
+   "gain": 0.11,
+   "seed": 209
+  },
+  {
+   "type": "tap",
+   "t": 253.24,
+   "gain": 0.2,
+   "seed": 210
+  },
+  {
+   "type": "chain",
+   "t": 253.58,
+   "gain": 0.0864,
+   "seed": 211
+  },
+  {
+   "type": "tap",
+   "t": 256.892,
+   "gain": 0.2,
+   "seed": 212
+  },
+  {
+   "type": "tap",
+   "t": 260.577,
+   "gain": 0.18,
+   "seed": 213
+  },
+  {
+   "type": "glide",
+   "t": 262.1,
+   "gain": 0.11,
+   "seed": 214
+  },
+  {
+   "type": "water",
+   "t": 262.594,
+   "gain": 0.18,
+   "seed": 215
+  },
+  {
+   "type": "valve",
+   "t": 266.06,
+   "gain": 0.0627,
+   "seed": 216
+  },
+  {
+   "type": "water",
+   "t": 266.21,
+   "gain": 0.09,
+   "seed": 217
+  },
+  {
+   "type": "valve",
+   "t": 269.342,
+   "gain": 0.168,
+   "seed": 218
+  },
+  {
+   "type": "water",
+   "t": 269.542,
+   "gain": 0.09,
+   "seed": 219
+  },
+  {
+   "type": "glide",
+   "t": 271.067,
+   "gain": 0.11,
+   "seed": 220
+  },
+  {
+   "type": "valvek",
+   "t": 271.968,
+   "gain": 0.2,
+   "seed": 221
+  },
+  {
+   "type": "water",
+   "t": 272.068,
+   "gain": 0.09,
+   "seed": 222
+  },
+  {
+   "type": "bell",
+   "t": 273.62,
+   "gain": 0.2,
+   "seed": 223
+  },
+  {
+   "type": "glide",
+   "t": 274.0,
+   "gain": 0.18,
+   "seed": 224
+  },
+  {
+   "type": "plink",
+   "t": 275.067,
+   "gain": 0.16,
+   "seed": 225
+  },
+  {
+   "type": "tap",
+   "t": 276.06,
+   "gain": 0.2,
+   "seed": 226
+  },
+  {
+   "type": "plink",
+   "t": 277.267,
+   "gain": 0.22,
+   "seed": 227
+  },
+  {
+   "type": "valve",
+   "t": 278.2,
+   "gain": 0.18,
+   "seed": 228
+  },
+  {
+   "type": "valve",
+   "t": 279.09,
+   "gain": 0.18,
+   "seed": 229
+  },
+  {
+   "type": "slide",
+   "t": 280.34,
+   "gain": 0.09,
+   "seed": 230
+  },
+  {
+   "type": "tap",
+   "t": 281.387,
+   "gain": 0.2,
+   "seed": 231
+  },
+  {
+   "type": "glide",
+   "t": 281.7,
+   "gain": 0.055,
+   "seed": 232
+  },
+  {
+   "type": "clank",
+   "t": 282.2,
+   "gain": 0.4,
+   "seed": 233
+  },
+  {
+   "type": "tap",
+   "t": 284.4,
+   "gain": 0.18,
+   "seed": 234
+  },
+  {
+   "type": "glide",
+   "t": 284.533,
+   "gain": 0.055,
+   "seed": 235
+  },
+  {
+   "type": "water",
+   "t": 285.21,
+   "gain": 0.09,
+   "seed": 236
+  },
+  {
+   "type": "tap",
+   "t": 285.69,
+   "gain": 0.2,
+   "seed": 237
+  },
+  {
+   "type": "tap",
+   "t": 287.23,
+   "gain": 0.2,
+   "seed": 238
+  },
+  {
+   "type": "tap",
+   "t": 292.41,
+   "gain": 0.2,
+   "seed": 239
+  },
+  {
+   "type": "glide",
+   "t": 295.033,
+   "gain": 0.11,
+   "seed": 240
+  },
+  {
+   "type": "plink",
+   "t": 296.245,
+   "gain": 0.16,
+   "seed": 241
+  },
+  {
+   "type": "plink",
+   "t": 297.345,
+   "gain": 0.031,
+   "seed": 242
+  },
+  {
+   "type": "plink",
+   "t": 298.545,
+   "gain": 0.16,
+   "seed": 243
+  },
+  {
+   "type": "marker",
+   "t": 298.835,
+   "gain": 0.1,
+   "seed": 244
+  },
+  {
+   "type": "tap",
+   "t": 299.57,
+   "gain": 0.2,
+   "seed": 245
+  },
+  {
+   "type": "marker",
+   "t": 300.59,
+   "gain": 0.1,
+   "seed": 246
+  },
+  {
+   "type": "marker",
+   "t": 301.33,
+   "gain": 0.1,
+   "seed": 247
+  },
+  {
+   "type": "pour",
+   "t": 302.65,
+   "gain": 0.057,
+   "seed": 248
+  },
+  {
+   "type": "tap",
+   "t": 302.8,
+   "gain": 0.0933,
+   "seed": 249
+  },
+  {
+   "type": "glide",
+   "t": 304.767,
+   "gain": 0.11,
+   "seed": 250
+  },
+  {
+   "type": "tap",
+   "t": 310.32,
+   "gain": 0.18,
+   "seed": 251
+  },
+  {
+   "type": "valve",
+   "t": 311.695,
+   "gain": 0.2,
+   "seed": 252
+  },
+  {
+   "type": "odo",
+   "t": 312.081,
+   "gain": 0.08,
+   "dur": 2.3,
+   "rate": 6.52,
+   "seed": 253
+  },
+  {
+   "type": "tap",
+   "t": 316.435,
+   "gain": 0.2,
+   "seed": 254
+  },
+  {
+   "type": "glide",
+   "t": 317.2,
+   "gain": 0.18,
+   "seed": 255
+  },
+  {
+   "type": "tap",
+   "t": 319.31,
+   "gain": 0.2,
+   "seed": 256
+  },
+  {
+   "type": "timer",
+   "t": 319.375,
+   "gain": 0.0746,
+   "dur": 3.075,
+   "seed": 257
+  },
+  {
+   "type": "ding",
+   "t": 322.45,
+   "gain": 0.0821,
+   "seed": 258
+  },
+  {
+   "type": "plink",
+   "t": 324.94,
+   "gain": 0.043,
+   "seed": 259
+  },
+  {
+   "type": "plink",
+   "t": 325.94,
+   "gain": 0.16,
+   "seed": 260
+  },
+  {
+   "type": "plink",
+   "t": 326.38,
+   "gain": 0.22,
+   "seed": 261
+  },
+  {
+   "type": "plink",
+   "t": 327.1,
+   "gain": 0.16,
+   "seed": 262
+  },
+  {
+   "type": "glide",
+   "t": 330.167,
+   "gain": 0.11,
+   "seed": 263
+  },
+  {
+   "type": "water",
+   "t": 331.84,
+   "gain": 0.09,
+   "seed": 264
+  },
+  {
+   "type": "valve",
+   "t": 333.33,
+   "gain": 0.12,
+   "seed": 265
+  },
+  {
+   "type": "water",
+   "t": 337.6,
+   "gain": 0.09,
+   "seed": 266
+  },
+  {
+   "type": "water",
+   "t": 341.388,
+   "gain": 0.09,
+   "seed": 267
+  },
+  {
+   "type": "pen",
+   "t": 343.438,
+   "gain": 0.09,
+   "seed": 268
+  },
+  {
+   "type": "glide",
+   "t": 351.933,
+   "gain": 0.11,
+   "seed": 269
+  },
+  {
+   "type": "tap",
+   "t": 353.15,
+   "gain": 0.22,
+   "seed": 270
+  },
+  {
+   "type": "tap",
+   "t": 360.25,
+   "gain": 0.2,
+   "seed": 271
+  },
+  {
+   "type": "tap",
+   "t": 362.53,
+   "gain": 0.2,
+   "seed": 272
+  },
+  {
+   "type": "tick",
+   "t": 366.24,
+   "gain": 0.22,
+   "seed": 273
+  },
+  {
+   "type": "slide",
+   "t": 369.755,
+   "gain": 0.09,
+   "seed": 274
+  },
+  {
+   "type": "glide",
+   "t": 372.233,
+   "gain": 0.055,
+   "seed": 275
+  },
+  {
+   "type": "clank",
+   "t": 372.751,
+   "gain": 0.4,
+   "seed": 276
+  },
+  {
+   "type": "slide",
+   "t": 374.651,
+   "gain": 0.18,
+   "seed": 277
+  },
+  {
+   "type": "tap",
+   "t": 374.951,
+   "gain": 0.18,
+   "seed": 278
+  },
+  {
+   "type": "glide",
+   "t": 375.1,
+   "gain": 0.055,
+   "seed": 279
+  },
+  {
+   "type": "water",
+   "t": 378.92,
+   "gain": 0.09,
+   "seed": 280
+  },
+  {
+   "type": "pen",
+   "t": 378.92,
+   "gain": 0.11,
+   "seed": 281
+  },
+  {
+   "type": "odo",
+   "t": 378.951,
+   "gain": 0.08,
+   "dur": 3.26,
+   "rate": 9.0,
+   "seed": 282
+  },
+  {
+   "type": "glide",
+   "t": 383.167,
+   "gain": 0.11,
+   "seed": 283
+  },
+  {
+   "type": "plink",
+   "t": 384.54,
+   "gain": 0.16,
+   "seed": 284
+  },
+  {
+   "type": "water",
+   "t": 384.769,
+   "gain": 0.09,
+   "seed": 285
+  },
+  {
+   "type": "pen",
+   "t": 384.869,
+   "gain": 0.11,
+   "seed": 286
+  },
+  {
+   "type": "odo",
+   "t": 384.934,
+   "gain": 0.08,
+   "dur": 2.7,
+   "rate": 9.0,
+   "seed": 287
+  },
+  {
+   "type": "plink",
+   "t": 386.633,
+   "gain": 0.16,
+   "seed": 288
+  },
+  {
+   "type": "plink",
+   "t": 388.337,
+   "gain": 0.043,
+   "seed": 289
+  },
+  {
+   "type": "tap",
+   "t": 395.23,
+   "gain": 0.2,
+   "seed": 290
+  },
+  {
+   "type": "glide",
+   "t": 395.833,
+   "gain": 0.11,
+   "seed": 291
+  },
+  {
+   "type": "tap",
+   "t": 401.987,
+   "gain": 0.18,
+   "seed": 292
+  },
+  {
+   "type": "tap",
+   "t": 405.34,
+   "gain": 0.2,
+   "seed": 293
+  },
+  {
+   "type": "valve",
+   "t": 407.04,
+   "gain": 0.18,
+   "seed": 294
+  },
+  {
+   "type": "water",
+   "t": 411.91,
+   "gain": 0.09,
+   "seed": 295
+  },
+  {
+   "type": "glide",
+   "t": 414.667,
+   "gain": 0.11,
+   "seed": 296
+  },
+  {
+   "type": "pen",
+   "t": 417.73,
+   "gain": 0.11,
+   "seed": 297
+  },
+  {
+   "type": "pen",
+   "t": 420.675,
+   "gain": 0.11,
+   "seed": 298
+  },
+  {
+   "type": "tap",
+   "t": 422.323,
+   "gain": 0.2,
+   "seed": 299
+  },
+  {
+   "type": "tap",
+   "t": 423.95,
+   "gain": 0.2,
+   "seed": 300
+  },
+  {
+   "type": "glide",
+   "t": 426.0,
+   "gain": 0.11,
+   "seed": 301
+  },
+  {
+   "type": "tap",
+   "t": 432.725,
+   "gain": 0.2,
+   "seed": 302
+  },
+  {
+   "type": "tap",
+   "t": 434.57,
+   "gain": 0.2,
+   "seed": 303
+  },
+  {
+   "type": "tap",
+   "t": 436.49,
+   "gain": 0.2,
+   "seed": 304
+  },
+  {
+   "type": "glide",
+   "t": 439.4,
+   "gain": 0.18,
+   "seed": 305
+  },
+  {
+   "type": "tap",
+   "t": 440.45,
+   "gain": 0.2,
+   "seed": 306
+  },
+  {
+   "type": "tap",
+   "t": 444.95,
+   "gain": 0.2,
+   "seed": 307
+  },
+  {
+   "type": "tap",
+   "t": 449.91,
+   "gain": 0.2,
+   "seed": 308
+  },
+  {
+   "type": "tap",
+   "t": 451.256,
+   "gain": 0.2,
+   "seed": 309
+  },
+  {
+   "type": "glide",
+   "t": 452.7,
+   "gain": 0.055,
+   "seed": 310
+  },
+  {
+   "type": "valvek",
+   "t": 455.99,
+   "gain": 0.3,
+   "seed": 311
+  },
+  {
+   "type": "pen",
+   "t": 456.11,
+   "gain": 0.1,
+   "seed": 312
+  },
+  {
+   "type": "valvek",
+   "t": 458.066,
+   "gain": 0.3,
+   "seed": 313
+  },
+  {
+   "type": "valve",
+   "t": 460.29,
+   "gain": 0.156,
+   "seed": 314
+  },
+  {
+   "type": "valve",
+   "t": 462.501,
+   "gain": 0.168,
+   "seed": 315
+  },
+  {
+   "type": "valve",
+   "t": 463.21,
+   "gain": 0.168,
+   "seed": 316
+  },
+  {
+   "type": "valve",
+   "t": 464.03,
+   "gain": 0.168,
+   "seed": 317
+  },
+  {
+   "type": "valve",
+   "t": 465.17,
+   "gain": 0.0322,
+   "seed": 318
+  },
+  {
+   "type": "valvek",
+   "t": 467.181,
+   "gain": 0.3,
+   "seed": 319
+  },
+  {
+   "type": "valve",
+   "t": 468.27,
+   "gain": 0.12,
+   "seed": 320
+  },
+  {
+   "type": "glide",
+   "t": 469.567,
+   "gain": 0.055,
+   "seed": 321
+  },
+  {
+   "type": "clank",
+   "t": 469.879,
+   "gain": 0.4,
+   "seed": 322
+  },
+  {
+   "type": "riser",
+   "t": 470.829,
+   "gain": 0.12,
+   "dur": 2.1,
+   "seed": 323
+  },
+  {
+   "type": "tap",
+   "t": 476.23,
+   "gain": 0.16,
+   "seed": 324
+  },
+  {
+   "type": "tap",
+   "t": 478.33,
+   "gain": 0.16,
+   "seed": 325
+  },
+  {
+   "type": "pipeflow",
+   "t": 481.295,
+   "gain": 0.06,
+   "dur": 2.19,
+   "seed": 326
+  },
+  {
+   "type": "bell",
+   "t": 483.575,
+   "gain": 0.18,
+   "seed": 327
+  }
+ ],
+ "guarded": 12,
+ "left_out": 0
+}

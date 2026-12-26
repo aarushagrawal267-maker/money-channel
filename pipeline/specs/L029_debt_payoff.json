@@ -1,0 +1,701 @@
+{
+ "id": "L029_debt_payoff",
+ "film": true,
+ "format": "long",
+ "title": "How to Pay Off Debt Fast: Avalanche vs Snowball, Real Math",
+ "description": "How to pay off debt fast: the debt avalanche vs the debt snowball, raced month by month for one example household with $25,000 of debt and a fixed $1,000 a month. The avalanche saves about $587 in interest and a month; the snowball crosses off its first debt 16 months sooner. Paying only the minimums would take more than 21 years. Plus why card debt costs so much, what research says about small wins, balance transfers, consolidation loans, the minimum payment trap, credit counseling and a simple 4-step plan.\n\nExample (ours, an illustration): Card A $9,000 at 24%, Card B $1,500 at 18%, personal loan $4,500 at 12% ($160/month), car loan $10,000 at 7.5% ($260/month). Card minimum = interest + 1% of the balance, at least $35 (a common formula; our assumption). Rates fixed, no new spending. Balance transfer example: 0% for 15 months, 3% fee, 24% after. Consolidation example: $10,500 over 24 months at 11.9%. Your terms and results will differ. The research links small wins to finishing; it does not prove the snowball works better for everyone. The debt list, offer and statement shown are recreations; the pump room is drawn for this video.\n\nSources:\n- New York Fed, Household Debt and Credit Report, Q3 2026 (Nov 10, 2026): https://www.newyorkfed.org/newsevents/news/research/2026/20261110\n- Federal Reserve, G.19 Consumer Credit (Nov 6, 2026; Q3 2026 rates preliminary): https://www.federalreserve.gov/releases/g19/current/default.htm\n- Gal & McShane, Journal of Marketing Research (2012); Kellogg summary (Aug 7, 2012)\n- Kettle, Trudel, Blanchard & Häubl, Journal of Consumer Research (2016); HBR summary (Dec 27, 2016)\n- Experian, What Is a Balance Transfer Fee? (Sep 28, 2026)\n- CFPB, zero percent offers (updated Jun 25, 2026); Ask CFPB #733, interest rate vs APR\n- Regulation Z, 12 CFR 1026.7(b)(12), minimum payment warning\n- FTC, How To Get Out of Debt (Dec 2025): https://consumer.ftc.gov/articles/how-get-out-debt\n- National Foundation for Credit Counseling: https://www.nfcc.org\n\nFor education only. Not financial advice. We don't recommend any lender, card or company.\n\n#debtfree #personalfinance #creditcarddebt #debtsnowball #moneytips",
+ "tags": [
+  "how to pay off debt fast",
+  "debt avalanche vs debt snowball",
+  "debt snowball",
+  "debt avalanche",
+  "pay off credit card debt",
+  "minimum payment trap",
+  "balance transfer",
+  "debt consolidation loan",
+  "credit counseling",
+  "get out of debt",
+  "personal finance",
+  "debt free"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo pagar deudas rápido: avalancha vs bola de nieve",
+   "summary": "Cómo salir de deudas rápido: comparamos mes a mes el método avalancha y el método bola de nieve para un hogar de ejemplo con 25.000 dólares de deuda y 1.000 dólares al mes. La avalancha ahorra unos 587 dólares; la bola de nieve elimina la primera deuda 16 meses antes. Pagando solo el mínimo, tardarían más de 21 años."
+  },
+  "pt": {
+   "title": "Como quitar dívidas rápido: avalanche vs bola de neve",
+   "summary": "Como sair das dívidas mais rápido: comparamos mês a mês o método avalanche e o bola de neve para uma família de exemplo com 25.000 dólares de dívida e 1.000 dólares por mês. O avalanche economiza cerca de 587 dólares; o bola de neve quita a primeira dívida 16 meses antes. Pagando só o mínimo, levariam mais de 21 anos."
+  },
+  "hi": {
+   "title": "क़र्ज़ जल्दी कैसे चुकाएँ: एवलांच बनाम स्नोबॉल, असली हिसाब",
+   "summary": "क़र्ज़ जल्दी चुकाने के दो मशहूर तरीक़े, एवलांच और स्नोबॉल, एक उदाहरण परिवार पर महीने-दर-महीने: 25,000 डॉलर का क़र्ज़ और हर महीने 1,000 डॉलर। एवलांच लगभग 587 डॉलर बचाता है; स्नोबॉल पहला क़र्ज़ 16 महीने पहले ख़त्म करता है। सिर्फ़ मिनिमम भरने पर 21 साल से ज़्यादा लगेंगे।"
+  },
+  "id": {
+   "title": "Cara Cepat Lunasi Utang: Avalanche vs Snowball",
+   "summary": "Cara cepat melunasi utang: kami bandingkan metode avalanche dan snowball bulan demi bulan untuk satu rumah tangga contoh dengan utang 25.000 dolar dan 1.000 dolar per bulan. Avalanche menghemat sekitar 587 dolar; snowball melunasi utang pertama 16 bulan lebih cepat. Jika hanya membayar minimum, butuh lebih dari 21 tahun."
+  },
+  "de": {
+   "title": "Schulden schnell abbezahlen: Lawine vs Schneeball",
+   "summary": "Schulden schneller abbezahlen: Wir vergleichen die Lawinen- und die Schneeball-Methode Monat für Monat für einen Beispielhaushalt mit 25.000 Dollar Schulden und 1.000 Dollar im Monat. Die Lawine spart rund 587 Dollar; der Schneeball tilgt die erste Schuld 16 Monate früher. Nur mit Mindestzahlungen dauert es über 21 Jahre."
+  },
+  "fr": {
+   "title": "Rembourser ses dettes vite : avalanche ou boule de neige",
+   "summary": "Rembourser ses dettes plus vite : nous comparons mois par mois la méthode avalanche et la boule de neige pour un foyer type avec 25 000 dollars de dettes et 1 000 dollars par mois. L'avalanche économise environ 587 dollars ; la boule de neige solde la première dette 16 mois plus tôt. Avec seulement le minimum, plus de 21 ans."
+  }
+ },
+ "thumbnail": {
+  "big": "21 YRS",
+  "line": "On minimum payments",
+  "tag": "AVALANCHE VS SNOWBALL",
+  "color": "red",
+  "photo": {
+   "file": "assets/photos/credit_cards_fanned.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t 10.8, stage 4: panel 1A still, everything landed: $25,000 over the four tanks, 30 MONTHS with its short vermilion pipe and A FIXED $1,000 A MONTH, 21+ YEARS with its long pipe full, MINIMUM PAYMENTS ONLY and 259 MONTHS; the labels enlarged in stage 4 so they read at 540 px wide); this block is the old spec's text and photo (P02, the fan of cards, which the film shows in 1D)"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Twenty-five thousand dollars of debt, in four accounts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Paid off in thirty months, or in more than twenty-one years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same family. Same debts. The difference is the plan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two famous plans race to empty them: the avalanche and the snowball.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One saves more money. The other crosses off its first debt sixteen months sooner.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So which one wins? The math has an answer. Research on who actually finishes adds a twist.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But first: why does debt grow so fast?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Americans owed about nineteen point one trillion dollars at the end of September, the New York Fed says. Credit cards alone: one point two nine trillion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In just three months, household debt rose three hundred thirty-four billion dollars. Card balances rose twenty-two billion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Card debt is also expensive. The Fed says card accounts that paid interest averaged twenty-two point three six percent in the third quarter.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-one, it was sixteen point four five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At that rate, a balance grows by about one point eight six percent every month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On five thousand dollars, that's about ninety-three dollars of interest in the first month alone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Think of every debt as a tank, with interest dripping in, month after month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Many households juggle several debts, at very different rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where do you even start? With a list.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Step one is boring, and it's the easiest one to skip.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Write every debt down: the balance, the interest rate, and the minimum payment. All of them, in one place.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's an example household. The numbers are made up, but realistic.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A big card: nine thousand dollars at twenty-four percent, a bit above the national average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A smaller card: fifteen hundred dollars at eighteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A personal loan at twelve percent, and a car loan at seven and a half, both close to average bank rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the cards, the minimum is a common formula: the month's interest plus one percent of the balance, at least thirty-five dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The loans have fixed payments: one hundred sixty and two hundred sixty dollars a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In total, they owe twenty-five thousand dollars, and the minimums add up to about seven hundred twenty-eight dollars a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the key decision. They pick one fixed number: one thousand dollars a month for debt, every month, even as minimums fall.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That leaves about two hundred seventy-two dollars extra in month one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The real question is where that extra money goes. And that's exactly where the two methods split.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The avalanche sends the extra to the highest interest rate first.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The snowball sends it to the smallest balance first, whatever its rate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Both pay every minimum, every month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And when a debt is gone, its whole payment rolls into the next one. That's why both pick up speed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Avalanche first. All the extra goes to Card A, at twenty-four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It's the biggest debt, so it takes a while: gone in month twenty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then Card B in month twenty-three, the personal loan in twenty-five, and the car in month thirty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Notice something. For twenty months, not a single debt gets crossed off.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's a long time to keep going on willpower.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the snowball. Card B is gone in month five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The personal loan in month fourteen. Card A in month twenty-six, and the car in month thirty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the cost. While the big card waits at twenty-four percent, the snowball's extra interest keeps growing. Then it stops.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Final score. Avalanche: debt-free in thirty months, about four thousand four hundred seventy dollars of interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Snowball: thirty-one months, about five thousand fifty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the avalanche saves about five hundred eighty-seven dollars, and a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the math alone, the avalanche wins. The snowball paid about thirteen percent more interest here.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the snowball got its first win sixteen months sooner.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Does that matter? Researchers have actually tested it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twelve, Kellogg researchers David Gal and Blakeley McShane studied about six thousand people in a debt settlement program.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Closing accounts, no matter how small the balances, predicted who went on to wipe out all their debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty sixteen, Kettle, Trudel and colleagues found something similar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Focusing payments on one account, instead of spreading them out, boosted people's motivation to get out of debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The boost was biggest when the money went to the smallest balances.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two honest caveats. These studies link small wins with sticking with it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They don't prove the snowball works better for everyone. And the math doesn't change: the avalanche still costs less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So here's a fair rule. If you'll stick with it no matter what, use the avalanche.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If you need early wins to keep going, the snowball's extra cost may be worth it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The best method is the one you finish.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But what if you could shrink the interest rate itself?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the pitch of balance transfers and consolidation loans. Both can help. Both have traps.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A balance transfer moves card debt to a new card, at a low or zero percent rate for a set time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It's rarely free. Experian says transfer fees are typically three to five percent of the amount.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say Card A's nine thousand dollars moves to an example offer: zero percent for fifteen months, with a three percent fee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's two hundred seventy dollars, added to the balance.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With the same plan, interest plus the fee falls from about four thousand four hundred seventy dollars to about two thousand five hundred seventy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Debt-free two months sooner. Even so, about eleven hundred dollars is still on that card when the promo ends.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the trap: pay only the minimum on that card during the promo.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifteen months later, almost eight thousand dollars is still there, back at twenty-four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And new purchases on that card may be charged interest right away.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A consolidation loan rolls several debts into one fixed loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Fed's average rate on a two-year bank personal loan was eleven point nine percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Card accounts paying interest averaged twenty-two point three six. Almost double.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The two cards, ten and a half thousand dollars, over two years at that rate, if you qualify: about four hundred ninety-four dollars a month, then done.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Compare the A-P-R, the interest rate plus the fees, not just the rate itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The catch with both: they only work if the cards stay at zero.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Run them up again, and you owe the loan and the cards.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The F-T-C also warns that a loan backed by your home puts the home at risk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Which leads to the most common debt plan of all, and the most expensive.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Paying only the minimums. Same household, same debts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Instead of thirty months, it takes two hundred fifty-nine months. That's more than twenty-one years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why? The minimum shrinks as the balance shrinks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Five years in, Card A still owes about four thousand nine hundred dollars, and its minimum is down to about one hundred forty-eight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You pay less, so you pay longer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In total, about nineteen thousand six hundred dollars of interest, on twenty-five thousand borrowed. About forty-four thousand six hundred in all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep paying the first month's seven hundred twenty-eight dollars, and the same plan is done in forty-seven months, with less than half the interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The F-T-C says a counselor reviews your finances and can set up a debt management plan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It covers unsecured debts, and can take forty-eight months or more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ask about fees first. Nonprofit doesn't always mean free.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You could be sued while you wait, and forgiven debt may be taxed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here's the whole plan, in four steps. One: list every debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: pick one fixed monthly number, and never let it shrink.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Four: when a debt is gone, roll its payment into the next.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same twenty-five thousand dollars. Avalanche or snowball: about thirty months. Minimums only: more than twenty-one years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The method matters less than the plan. And the plan only works if you start.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/ny_fed_cornerstone.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_cards_fanned.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bill_due_dates_planner.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/card_payment_terminal.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/credit_card_tap_terminal_hand.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/online_shopping_phone_cart.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/business_meeting_coworkers.jpg"
+   }
+  }
+ ]
+}

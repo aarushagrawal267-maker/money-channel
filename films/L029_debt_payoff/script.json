@@ -641,175 +641,175 @@
      "id": 77,
      "text": "Paying only the minimums. Same household, same debts.",
      "spoken": "Paying only the minimums. Same household, same debts.",
-     "hero": "6A: the rig, the pump set to MINIMUMS ONLY",
-     "typed": "MINIMUMS ONLY",
+     "hero": "6A (THE TRAP ON ONE TIME SCALE: 1A's two pipes and a chart recorder on one month scale): the tag THE MINIMUM TRAP · CHAPTER VI (5F's, back) top left; MINIMUMS ONLY lights on 'minimums'; on 'household' a vermilion ring at the chart's start, where both traces begin, and $25,000 · THE SAME FOUR DEBTS",
+     "typed": "THE MINIMUM TRAP · CHAPTER VI · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · MINIMUMS ONLY · $25,000 · THE SAME FOUR DEBTS · 5 · 10 · 15 · 20 YEARS · BALANCE LEFT, ALL FOUR DEBTS · MONTH · ONE TICK = ONE YEAR, AS ON PANEL 1A · RATES FIXED · NO NEW SPENDING · CARD MINIMUM: INTEREST + 1% OF THE BALANCE, AT LEAST $35 (OUR ASSUMPTION)",
      "gap_after": 0.77
     },
     {
      "id": 78,
      "text": "Instead of 30 months, it takes 259 months. That's more than 21 years.",
      "spoken": "Instead of thirty months, it takes two hundred fifty-nine months. That's more than twenty-one years.",
-     "hero": "6A/6B: the chart recorder's paper unrolls: 30 vs 259 months on one time scale",
-     "typed": "259 MONTHS · 21+ YEARS",
+     "hero": "6A: one clock drives both pipes, both traces and the month dial: the plan's pipe and its vermilion trace stop at month 30 (30 MONTHS and A FIXED $1,000 A MONTH on 'thirty'); the minimums' ink crawls on, 259 MONTHS at the pipe's end on 'fifty-nine'; the ink arrives and 21+ YEARS lands on 'twenty-one'",
+     "typed": "30 MONTHS · A FIXED $1,000 A MONTH · 259 MONTHS · 21+ YEARS",
      "gap_after": 0.92
     },
     {
      "id": 79,
      "text": "Why? The minimum shrinks as the balance shrinks.",
      "spoken": "Why? The minimum shrinks as the balance shrinks.",
-     "hero": "6C: the pump slows as the tank falls",
-     "typed": "",
+     "hero": "6B (CARD A · MINIMUM PAYMENTS ONLY): Card A's tank drains from the real minimum-only balances on a month dial, months 0 -> 60, from 'minimum' to 'years'; its drain flow (width = dollars) narrows with the minimum while a chart recorder's pen draws Card A's minimum due ($270 -> ≈ $148)",
+     "typed": "CARD A · MINIMUM PAYMENTS ONLY · THE MINIMUM, PAID OUT · MONTH · MINIMUM DUE, MONTHS 0–60 · $270 · MONTH 0 · MONTH 60 · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE MARK = $1,000 · WIDTH = DOLLARS",
      "gap_after": 0.77
     },
     {
      "id": 80,
      "text": "Five years in, Card A still owes about $4,900, and its minimum is down to about $148.",
      "spoken": "Five years in, Card A still owes about four thousand nine hundred dollars, and its minimum is down to about one hundred forty-eight.",
-     "hero": "6C: YEAR 5: ≈ $4,900 · MINIMUM ≈ $148 (was $270)",
-     "typed": "≈ $4,900 · ≈ $148",
+     "hero": "6B: AFTER 60 MONTHS on 'Five'; CARD A'S BALANCE on 'Card', ≈ $4,900 on 'four' (FROM $9,000); MINIMUM DUE on 'minimum', ≈ $148 on 'one' (WAS $270 IN MONTH 1) and a ring at the chart's end",
+     "typed": "AFTER 60 MONTHS · CARD A'S BALANCE · ≈ $4,900 · FROM $9,000 · MINIMUM DUE · ≈ $148 · WAS $270 IN MONTH 1",
      "gap_after": 0.87
     },
     {
      "id": 81,
      "text": "You pay less, so you pay longer.",
      "spoken": "You pay less, so you pay longer.",
-     "hero": "6C",
-     "typed": "",
+     "hero": "6B: a ring pulses at the chart's end on 'less'; CARD A RUNS DRY IN MONTH 259 (a vermilion plate) on 'longer'",
+     "typed": "CARD A RUNS DRY IN MONTH 259",
      "gap_after": 0.92
     },
     {
      "id": 82,
      "text": "In total, about $19,600 of interest, on $25,000 borrowed. About $44,600 in all.",
      "spoken": "In total, about nineteen thousand six hundred dollars of interest, on twenty-five thousand borrowed. About forty-four thousand six hundred in all.",
-     "hero": "6D: interest 19.6 marks beside the 25 borrowed, one scale",
-     "typed": "≈ $19,600 · ≈ $44,600",
+     "hero": "6C (IN TOTAL, AND THE FIX): four glass cylinders on one scale: INTEREST ≈ $19,600 on 'nineteen', BORROWED $25,000 on 'twenty-five', IN ALL ≈ $44,600 on 'forty-four' (the interest a paler band on top of the borrowed)",
+     "typed": "BORROWED · $25,000 · INTEREST · ≈ $19,600 · IN ALL · ≈ $44,600 · $728 KEPT · AN EXAMPLE HOUSEHOLD · OUR SIMULATION · ONE MARK = $1,000 · INTEREST PAID IN ALL · ONE TICK = ONE YEAR",
      "gap_after": 0.92
     },
     {
      "id": 83,
      "text": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
      "spoken": "The fix doesn't even need a bigger budget. Just never let the payment shrink.",
-     "hero": "6E: the pump's dial locked",
-     "typed": "",
+     "hero": "6C: 2E's pump dial: the dark needle (the minimums due, minimums only) sinks from 'fix'; NO BIGGER BUDGET on 'budget'; the vermilion needle rises to month 1's total on 'never' and the lock pin goes in on 'shrink'",
+     "typed": "NO BIGGER BUDGET · DARK: MINIMUMS DUE",
      "gap_after": 0.87
     },
     {
      "id": 84,
      "text": "Keep paying the first month's $728, and the same plan is done in 47 months, with less than half the interest.",
      "spoken": "Keep paying the first month's seven hundred twenty-eight dollars, and the same plan is done in forty-seven months, with less than half the interest.",
-     "hero": "6E: 47 MONTHS on the same time scale",
-     "typed": "$728 · 47 MONTHS",
+     "hero": "6C: ≈ $728 and KEPT FROM MONTH 1 on 'seven'; two pipes on one time scale: 47 MONTHS (vermilion, LOCKED AT ≈ $728) on 'forty-seven' vs MINIMUMS ONLY · 259 MONTHS; the fourth cylinder fills to ≈ $8,500 under a dashed HALF line on 'half'",
+     "typed": "≈ $728 · KEPT FROM MONTH 1 · LOCKED AT ≈ $728 · 47 MONTHS · MINIMUMS ONLY · 259 MONTHS · ≈ $8,500 · HALF",
      "gap_after": 0.92
     },
     {
      "id": 85,
      "text": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
      "spoken": "In the US, most card statements must show how long the minimum alone would take. Look for the minimum payment warning.",
-     "hero": "6F: a statement (RECREATION) with the warning box; REGULATION Z",
-     "typed": "",
+     "hero": "6D: an example card statement (a RECREATION: grey rows, no bank) with the minimum payment warning box (its words not shown); US CARD STATEMENTS on 'statements', A REQUIRED BOX: on 'show', the box outlined in vermilion and HOW LONG, MINIMUM ONLY on 'how long', a pen ring on 'warning'",
+     "typed": "US CARD STATEMENTS · A REQUIRED BOX: · HOW LONG, MINIMUM ONLY · REGULATION Z · 12 CFR 1026.7(B)(12) · RECREATION: AN EXAMPLE STATEMENT, NO REAL CARD OR BANK · THE BOX'S OWN WORDS NOT SHOWN · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE",
      "gap_after": 0.82
     },
     {
      "id": 86,
      "text": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
      "spoken": "If you're missing payments, or the minimums don't fit, talk to a nonprofit credit counselor.",
-     "hero": "6G: a meeting photo; NONPROFIT CREDIT COUNSELING",
-     "typed": "",
+     "hero": "6D: P09 (a conversation over papers, nobody identifiable); MISSED PAYMENTS? on 'missing', MINIMUMS TOO HIGH? on 'fit'; NONPROFIT / CREDIT COUNSELING on 'counselor'",
+     "typed": "PHOTO: A CONVERSATION, FOR ILLUSTRATION · MISSED PAYMENTS? · MINIMUMS TOO HIGH? · NONPROFIT · CREDIT COUNSELING",
      "gap_after": 0.77
     },
     {
      "id": 87,
      "text": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
      "spoken": "In the US, the National Foundation for Credit Counseling is one nonprofit network.",
-     "hero": "6G: NFCC.ORG",
-     "typed": "NFCC",
+     "hero": "6E, the right half close up: NFCC.ORG on 'National' (A US NETWORK OF NONPROFIT AGENCIES, plain type, no logo)",
+     "typed": "NFCC.ORG · A US NETWORK OF NONPROFIT AGENCIES · SOURCE: FTC · HOW TO GET OUT OF DEBT · DEC 2025 · NFCC.ORG",
      "gap_after": 0.87
     },
     {
      "id": 88,
      "text": "The FTC says a counselor reviews your finances and can set up a debt management plan.",
      "spoken": "The F-T-C says a counselor reviews your finances and can set up a debt management plan.",
-     "hero": "6G: DEBT MANAGEMENT PLAN (FTC)",
-     "typed": "",
+     "hero": "6E right: FTC · WHAT A COUNSELOR CAN DO on 'F-T-C'; the plates YOUR FINANCES, REVIEWED on 'reviews' and A DMP, ARRANGED on 'management'",
+     "typed": "FTC · WHAT A COUNSELOR CAN DO · YOUR FINANCES, REVIEWED · A DMP, ARRANGED",
      "gap_after": 0.77
     },
     {
      "id": 89,
      "text": "It covers unsecured debts, and can take 48 months or more.",
      "spoken": "It covers unsecured debts, and can take forty-eight months or more.",
-     "hero": "6G: 48+ MONTHS",
-     "typed": "48+ MONTHS",
+     "hero": "6E right: UNSECURED DEBTS (a vermilion plate) on 'unsecured', 48+ MONTHS on 'forty-eight'",
+     "typed": "UNSECURED DEBTS · 48+ MONTHS",
      "gap_after": 0.87
     },
     {
      "id": 90,
      "text": "Ask about fees first. Nonprofit doesn't always mean free.",
      "spoken": "Ask about fees first. Nonprofit doesn't always mean free.",
-     "hero": "6H: RED FLAGS (FTC)",
-     "typed": "",
+     "hero": "6E, the camera pans to the left half: BEFORE YOU SIGN UP (the FTC's cautions, as cautions); a warning triangle and FEES? on 'fees', NONPROFIT ISN'T A PROMISE OF FREE on 'Nonprofit'",
+     "typed": "BEFORE YOU SIGN UP · FTC · HOW TO GET OUT OF DEBT · DEC 2025 · FEES? · NONPROFIT ISN'T A PROMISE OF FREE",
      "gap_after": 0.82
     },
     {
      "id": 91,
      "text": "And be careful with debt settlement companies. The FTC says they can't charge you before they settle a debt.",
      "spoken": "And be careful with debt settlement companies. The F-T-C says they can't charge you before they settle a debt.",
-     "hero": "6H: NO FEES BEFORE A SETTLEMENT",
-     "typed": "",
+     "hero": "6E left: a warning triangle and DEBT SETTLEMENT on 'settlement', NO FEE UNTIL A DEBT IS SETTLED on 'charge'",
+     "typed": "DEBT SETTLEMENT · NO FEE UNTIL A DEBT IS SETTLED",
      "gap_after": 0.77
     },
     {
      "id": 92,
      "text": "You could be sued while you wait, and forgiven debt may be taxed.",
      "spoken": "You could be sued while you wait, and forgiven debt may be taxed.",
-     "hero": "6H",
-     "typed": "",
+     "hero": "6E left: LAWSUITS / SUED DURING THE WAIT: POSSIBLE on 'sued'; TAXES on 'forgiven', FORGIVEN DEBT: POSSIBLY TAXABLE on 'taxed'",
+     "typed": "LAWSUITS · SUED DURING THE WAIT: POSSIBLE · TAXES · FORGIVEN DEBT: POSSIBLY TAXABLE",
      "gap_after": 0.87
     },
     {
      "id": 93,
      "text": "Here's the whole plan, in four steps. One: list every debt.",
      "spoken": "Here's the whole plan, in four steps. One: list every debt.",
-     "hero": "6I: four valves, numbered; 1 lit",
-     "typed": "1",
+     "hero": "6F (YOUR PLAN on 'plan'): one glass pipe through four valves, laid out; on 'One' the pipe fills vermilion to valve 1, its wheel turns vermilion and badge 1 lights: THE LIST over a clipboard whose column heads light on 'list' (BALANCE · RATE · MINIMUM)",
+     "typed": "YOUR PLAN · 1 · THE LIST · BALANCE · RATE · MINIMUM · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY · GENERAL STEPS: YOUR DEBTS, RATES AND TERMS WILL DIFFER",
      "gap_after": 0.82
     },
     {
      "id": 94,
      "text": "Two: pick one fixed monthly number, and never let it shrink.",
      "spoken": "Two: pick one fixed monthly number, and never let it shrink.",
-     "hero": "6I: 2",
-     "typed": "2",
+     "hero": "6F: on 'Two' valve 2 opens: ONE FIXED NUMBER (LOCKED, EVERY MONTH) over a little dial whose dark needle sinks from 'fixed' while the vermilion one is locked by a pin on 'shrink'",
+     "typed": "2 · ONE FIXED NUMBER · LOCKED, EVERY MONTH",
      "gap_after": 0.82
     },
     {
      "id": 95,
      "text": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
      "spoken": "Three: choose avalanche or snowball, and aim all the extra at one debt.",
-     "hero": "6I: 3",
-     "typed": "3",
+     "hero": "6F: on 'Three' 4D's three-way valve: its lever swings left on 'avalanche', right on 'snowball', down on 'aim'; one of three small tanks gets the vermilion lever and a dashed ring on 'one debt' (AIM THE EXTRA · AVALANCHE / SNOWBALL)",
+     "typed": "3 · AIM THE EXTRA · AVALANCHE / SNOWBALL",
      "gap_after": 0.82
     },
     {
      "id": 96,
      "text": "Four: when a debt is gone, roll its payment into the next.",
      "spoken": "Four: when a debt is gone, roll its payment into the next.",
-     "hero": "6I: 4",
-     "typed": "4",
+     "hero": "6F: on 'Four' valve 4 opens: a small tank runs dry on 'gone' and its payment moves on to the next tank (an arrow, its lever vermilion) on 'roll' (ROLL IT ON · A FREED PAYMENT MOVES ON); the pipe fills to its end and the vermilion arrow points out left along the main pipe, into the turn (U6, then the lift-off)",
+     "typed": "4 · ROLL IT ON · A FREED PAYMENT MOVES ON",
      "gap_after": 3.6
     },
     {
      "id": 97,
      "text": "Same $25,000. Avalanche or snowball: about 30 months. Minimums only: more than 21 years.",
      "spoken": "Same twenty-five thousand dollars. Avalanche or snowball: about thirty months. Minimums only: more than twenty-one years.",
-     "hero": "FINALE: the lift-off to the whole board (the right 40 % stays empty for the end screen)",
-     "typed": "",
+     "hero": "FINALE: U6 revealed (VI · THE MINIMUM TRAP, AND YOUR PLAN / MINIMUMS ONLY: 259 MONTHS / ONE FIXED NUMBER: 30 MONTHS), then the lift-off to the whole control wall (left of the middle; the right 40 % stays plain plaster for the end screen); on 'thirty' panel 1A glows, on 'twenty-one' its 259-month pipe glows",
+     "typed": "FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY (the closing line under the wall)",
      "gap_after": 0.82
     },
     {
      "id": 98,
      "text": "The method matters less than the plan. And the plan only works if you start.",
      "spoken": "The method matters less than the plan. And the plan only works if you start.",
-     "hero": "FINALE: the main pipe lit end to end; the closing line",
+     "hero": "FINALE: on 'plan' a run of bright vermilion travels the whole main pipe, end to end, and leaves it lit; on 'start' the U6 sign glows (1A pulses); the closing line stays under the wall to the end",
      "typed": "",
      "gap_after": 1.12
     }

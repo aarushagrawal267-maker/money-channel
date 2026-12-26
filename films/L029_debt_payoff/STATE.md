@@ -6,13 +6,16 @@ Avalanche vs Snowball, Real Math". Airs **Mon 11 Jan 2027, 23:30 IST**. Remake o
 one full household month by month): `122_avalanche_snowball` (goods railway at dawn, airs Thu 31 Dec), `096_minimum_payment_trap`
 (aired 22 Dec), `114_payday_loans` (time-clock wall), `102_car_loan_cost`; the long `L025_credit_cards_business` (green circuit
 board: how card companies earn) is neither repeated in look nor in content. Built in 4 stages by separate agents.
-**STATE: STAGE 3 DONE (25 Dec 2026).** Stage 1: facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the
-scaffold and chapter 1 (built, probed, stripped, 720p draft with its frames). Stage 2: chapters 2 and 3 (`chapters/ch02.py`,
-`ch03.py`), facts.py's stage-2 block, nine new items, hero / typed of lines 17-46. Stage 3: chapters 4 and 5
-(`chapters/ch04.py`, `ch05.py`: built, probed, stripped incl. the turns 3->4, 4->5, 5->6, 720p drafts with their frames),
-facts.py's stage-3 block, thirteen new items (+ two optional `Faucet` arguments), hero / typed of lines 47-76, photos.json
-recreations R2-R5 (see "Done (stage 3)" below). Next: **stage 4 = chapter 6, the finale, continuity, sound, the full render,
-the thumbnail and the pipeline files.** Nothing is uploaded, scheduled, committed or pushed.
+**STATE: FINISHED (stage 4, 26 Dec 2026).** All six chapters and the finale are built, the sound is mixed (THE PUMP ROOM's
+own synthesised effects: a brass cover plate's clank, a valve wheel's squeak and clunk, water plinks on the hero tanks only, water
+in the pipes, an odometer's ticks, a pen on chart paper, a timer's ticking and ding, a pour, a small bell, guarded so no effect sits
+under a word; a quiet mallet-bell / upright-bass / string-pad / shaker score in 4/4 at 76 a minute in F that darkens under the
+minimum trap, brightens at the four steps and resolves on the last word), the full 1080p film is rendered, captioned and reviewed,
+and the pipeline files are written (`pipeline/specs/L029_debt_payoff.json`, `output/L029_debt_payoff.mp4`, `_thumb.png`,
+`_chapters.txt`). Read "Done (stage 4)" for chapter 6, the finale, the sound, the render and how to rebuild them. Nothing is
+uploaded, scheduled, committed or pushed (upload is the owner's pipeline's job; it airs Mon 11 Jan 2027, 23:30 IST). Earlier:
+stage 1 (facts, script, the voice (**FINAL, frozen**), metadata, photos, layout, the scaffold and chapter 1), stage 2 (chapters
+2-3), stage 3 (chapters 4-5).
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -30,6 +33,275 @@ payment, the aimed extra, the key figure)**. The money: **DEBT INK (deep indigo)
 **vermilion lever** = where the extra is aimed), an **EMPTY tank** = a debt paid off. The unit: **ONE MARK etched on the
 glass = $1,000** (one diameter, one ppm per panel: one scale; 1C: $1 TRILLION, said there). Time on one scale: glass
 **TimePipes** (1A: 30 vs 259 months) and a **ChartRecorder**. See LAYOUT.md.
+
+## Done (stage 4, 25-26 Dec 2026): chapter 6, the finale, continuity, sound, render, thumbnail, pipeline files
+
+### What chapter 6 contains (`chapters/ch06.py`, row 6, travelled LEFT: 6A at x = 27,000 ... 6F at x = 0; read its docstring)
+- The 20 lines are re-cut from LAYOUT's 6A-6I into six panels, the longest as two half-panel close-ups: A 77-78 (7.9 s) · B 79-81
+  (11.8 s) · C 82-84 (18.0 s) · D 85-86 (10.5 s) · E 87-92 (26.0 s) · F 93-96 (16.1 s). Every callback the brief lists is kept.
+- A (77-78) THE TRAP ON ONE TIME SCALE, answering 5F's tag at once (THE MINIMUM TRAP · CHAPTER VI back top left, from `L(77) -
+  0.6`): 1A's two glass pipes (ONE TICK = ONE YEAR; 259 months = 2,500 px, years 5 / 10 / 15 / 20 under the ticks) over 1D's chart
+  recorder on the SAME month scale (BALANCE LEFT, ALL FOUR DEBTS, $0-$25,000; `F.MO["total"]` in debt ink, `F.A["total"]` in
+  vermilion: ChartRecorder's new `traces=`); MINIMUMS ONLY lights on "minimums"; a vermilion ring at the traces' shared start and
+  $25,000 · THE SAME FOUR DEBTS on "household"; ONE clock (a month dial, 0 -> 259 at one speed, `TimePipe(fill_fn=)`) drives both
+  pipes, both traces and the dial: the plan's pipe and trace stop at month 30 (30 MONTHS + A FIXED $1,000 A MONTH on "thirty"),
+  the minimums' ink crawls on, 259 MONTHS lands at the pipe's end on "fifty-nine" and 21+ YEARS when the ink arrives, on
+  "twenty-one". Notes: ONE TICK = ONE YEAR, AS ON PANEL 1A · F.EXAMPLE · F.ASSUME / F.MIN_RULE.
+- B (79-81) CARD A · MINIMUM PAYMENTS ONLY (5D's minimum-only tank, 2F's width = dollars, 1D's chart recorder): Card A's tank (its
+  tap dripping at 24%) drains from the real minimum-only balances (`F.bal(F.MO, 0, m)`) on a month dial, months 0 -> 60, from
+  "minimum" to "years"; its drain flow (THE MINIMUM, PAID OUT; width = 0.45 px per $) narrows with Card A's minimum
+  (`F.MO_MIN_A`) while the pen draws that minimum ($270 -> ≈ $148, MINIMUM DUE, MONTHS 0-60); AFTER 60 MONTHS on "Five",
+  CARD A'S BALANCE on "Card", ≈ $4,900 on "four" (FROM $9,000), MINIMUM DUE / ≈ $148 on "one" (WAS $270 IN MONTH 1) with a ring
+  at the chart's end; on "less" the ring pulses; CARD A RUNS DRY IN MONTH 259 (vermilion plate) on "longer".
+- C (82-84) IN TOTAL, AND THE FIX: four glass cylinders on one scale (ppm 22, ONE MARK = $1,000): INTEREST ≈ $19,600 on
+  "nineteen", BORROWED $25,000 on "twenty-five", IN ALL ≈ $44,600 on "forty-four" (the 19.6 marks of interest a paler band on top
+  of the 25 borrowed); right: 2E's pump dial (body off; $0-$1,200 every $300): the dark needle (the minimums due, minimums only,
+  `F.MO_MINS_DUE`, months 1-61) sinks from "fix"; NO BIGGER BUDGET on "budget"; the vermilion needle rises to month 1's total on
+  "never" and the lock pin goes in on "shrink"; ≈ $728 · KEPT FROM MONTH 1 on "seven"; two pipes on one time scale: 47 MONTHS
+  (vermilion, LOCKED AT ≈ $728) on "forty-seven" vs MINIMUMS ONLY · 259 MONTHS (full from arrival); the fourth cylinder ($728
+  KEPT) fills to ≈ $8,500 (`F.FX_INT_S`) under a dashed vermilion HALF line (half of the 19.63 marks) on "less" / "half".
+- D (85-86) THE STATEMENT, AND HELP: an EXAMPLE card statement (`StatementSheet`, R6: two brass pins, grey rows, no bank) with the
+  minimum payment warning box drawn as a ruled grey box (its words NOT shown); US CARD STATEMENTS on "statements", A REQUIRED BOX:
+  on "show", a vermilion outline round the box + HOW LONG, MINIMUM ONLY on "how long", a pen ring on its table on "warning";
+  REGULATION Z · 12 CFR 1026.7(B)(12); right: P09 (a conversation over papers, nobody identifiable; PHOTO: A CONVERSATION, FOR
+  ILLUSTRATION), MISSED PAYMENTS? on "missing", MINIMUMS TOO HIGH? on "fit", NONPROFIT / CREDIT COUNSELING on "counselor"; notes
+  F.STATEMENT_NOTE / SOURCE: REGULATION Z ... · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE.
+- E (87-92), two half-panel close-ups (blocks 1,520 x 965, zoom ≈ 1.49, the RIGHT half first; asserted: the other half's content
+  never enters a close-up's frame), the camera panning left between lines 89 and 90, then on to 6F. Right (87-89): NFCC.ORG on
+  "National" (A US NETWORK OF NONPROFIT AGENCIES; plain type, no logo); FTC · WHAT A COUNSELOR CAN DO on "F-T-C": YOUR FINANCES,
+  REVIEWED on "reviews", A DMP, ARRANGED on "management"; UNSECURED DEBTS (vermilion plate) on "unsecured", 48+ MONTHS on
+  "forty-eight"; SOURCE: FTC · HOW TO GET OUT OF DEBT · DEC 2025 · NFCC.ORG. Left (90-92): BEFORE YOU SIGN UP (the FTC's cautions
+  as cautions; no company, counselor or agency named or drawn): four rows, each a `Warn` triangle popping on its word, a keyword
+  and the caution in the FTC's sense: FEES? / NONPROFIT ISN'T A PROMISE OF FREE ("fees" / "Nonprofit") · DEBT SETTLEMENT / NO FEE
+  UNTIL A DEBT IS SETTLED ("settlement" / "charge") · LAWSUITS / SUED DURING THE WAIT: POSSIBLE ("sued") · TAXES / FORGIVEN DEBT:
+  POSSIBLY TAXABLE ("forgiven" / "taxed").
+- F (93-96) YOUR PLAN (on "plan"): one glass pipe through four valves, filling vermilion step by step; each valve opens on its
+  number (the wheel turns and its rim turns vermilion, a numbered enamel badge on its hub lights): 1 a gate valve (`HandWheel`) over
+  a clipboard (`StepIcon('list')`, its column heads lit on "list"): THE LIST · BALANCE · RATE · MINIMUM; 2 a gate valve over a little
+  locked dial (`StepIcon('lock')`: the dark needle sinks from "fixed", the vermilion one locked by a pin on "shrink"): ONE FIXED
+  NUMBER · LOCKED, EVERY MONTH; 3 4D's `TwoWayValve`: its lever left on "avalanche", right on "snowball", down on "aim", one of
+  three small tanks gets the vermilion lever and a dashed ring on "one debt": AIM THE EXTRA · AVALANCHE / SNOWBALL; 4 a gate valve
+  over 3B's roll: a small tank runs dry on "gone" (it rings), an arrow carries its payment to the next, whose lever turns
+  vermilion, on "roll": ROLL IT ON · A FREED PAYMENT MOVES ON; notes FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · WE DON'T
+  RECOMMEND ANY LENDER, CARD OR COMPANY / GENERAL STEPS: YOUR DEBTS, RATES AND TERMS WILL DIFFER; the vermilion arrow out LEFT on
+  "next". Last key `E(96) - 0.15`.
+
+### The finale (`chapters/finale.py`, from E(96) = 469.78 to the last frame at 488.98)
+- The turn onto U6 as in every turn: the payoff revealed at `ctx.t_final` = E(96) + 0.1 (the cover plate drops away: VI · THE MINIMUM
+  TRAP, AND YOUR PLAN / MINIMUMS ONLY: 259 MONTHS / ONE FIXED NUMBER: 30 MONTHS), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63,
+  leaning toward the wall's centre).
+- The lift-off 470.88 -> 472.93 (= L(97) - 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole wall at
+  `ctx.Z_END` 0.0381, its centre at 30.5 % / 37 % (about 6.5-54.5 % across). Every panel's small type fades from t_go + 0.25: Txt /
+  Num / Tag / Plate / EngravedPlate / Badge fade out; objects that draw their own type (the U payoffs' LabelMarks (they also keep
+  the cover plates away), dials, the pump, the rate gauge and rail, the excerpt, the offer letter, the cards, the timer, the month
+  cells and dials, the clipboard, the big valve, the house gauge) keep their drawing and lose only their type through the new
+  `items.type_out(item, t0)`.
+- Line 97: on "thirty" panel 1A glows (`Glow`); on "twenty-one" its 259-month pipe glows. Line 98: on "plan" a run of bright vermilion
+  travels the whole main pipe end to end (`RouteRun`, 1.8 s, to the word "start") and leaves it lit; on "start" the U6 sign glows
+  and 1A pulses.
+- From L(97) + 0.1 (473.48, so it stands through the whole end screen): the closing line under the wall, 28 px caps at 1080p, two
+  rows: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / WE DON'T RECOMMEND ANY LENDER, CARD OR COMPANY (`F.CLOSE_1` / `F.CLOSE_2`,
+  not words of line 98) at 64.5 % and 70 % of the height, 7-45 % across. The hold: a 1.2 % push-in about the wall's centre;
+  `film.fade_out` 0.6. Asserted: the wall's right edge, every glow, the run and the closing rows stay left of 56-57 %.
+
+### Continuity pass
+- `scratchpad/L029/tools/checks.py films/L029_debt_payoff 373 489 0.2`: **0 findings** (511 hold times over chapter 6, the turn and the
+  finale); `... 0 373 0.25`: 0 findings (the earlier chapters after stage 4's changes); `... 0 20 0.2`: 0 (the hook). checks.py now
+  skips an item whose own type has faded (`type_out`, the finale): that type is no longer drawn. Fixed on the way: 6E's left header
+  at 6.5-7.0 % from the top in the close-up (lowered), A DMP, ARRANGED (was SET UP A DMP: 3 spoken words, rule4), 6B's $270 hidden
+  under the chart's case (moved onto the paper), its flow too pale (darker, wider) and its lever across the glass (half open), 6F's
+  roll arrow over ROLL IT ON and its ring on AIM THE EXTRA (the pictograms and labels re-spaced, badges onto the wheel hubs), the
+  end screen's dial / sign / letter type flagged SMALL (now faded with `type_out`).
+- `rule4.py films/L029_debt_payoff 1 98`: nothing. `make_beats.py`: 0 warnings (hero / typed of lines 77-98 rewritten to what is
+  built by `scratchpad/L029/s4/heroes_s4.py`, which asserts text / spoken / gap_after / id / fact_notes and lines 1-76 unchanged).
+  Rule-5 traps avoided: "only the minimums" (77: MINIMUMS ONLY), "same household, same debts" (77: $25,000 · THE SAME FOUR
+  DEBTS), "five years in" / "Card A still owes" (80: AFTER 60 MONTHS / CARD A'S BALANCE), "the minimum payment warning" (85: A
+  REQUIRED BOX: / HOW LONG, MINIMUM ONLY), "nonprofit credit counselor" (86: NONPROFIT / CREDIT COUNSELING, two items), "In the US" /
+  "National Foundation for Credit Counseling" / "one nonprofit network" (87: NFCC.ORG / A US NETWORK OF NONPROFIT AGENCIES),
+  "reviews your finances" / "set up a debt management plan" (88: YOUR FINANCES, REVIEWED / A DMP, ARRANGED), "48 months or more"
+  (89: 48+ MONTHS), "Ask about fees" / "doesn't always mean free" (90: FEES? / NONPROFIT ISN'T A PROMISE OF FREE), "debt settlement
+  companies" (91: DEBT SETTLEMENT), "you could be sued while you wait" / "forgiven debt may be taxed" (92: SUED DURING THE WAIT:
+  POSSIBLE / FORGIVEN DEBT: POSSIBLY TAXABLE), "in four steps" / "list every debt" / "avalanche or snowball" (93-95: YOUR PLAN / THE
+  LIST / AVALANCHE / SNOWBALL).
+- The voice files' md5 (takes, narration, timing, words, segments, voice checks) checked unchanged against
+  `scratchpad/L029/s4/voice_md5_before.txt`; facts.py's first 661 lines (the model block and stages 1-3) identical (`diff`).
+- Probed: `out/contact_ch06.jpg` (a still per line + in-between moments), `out/contact_ch07.jpg` (the turn, the lift-off, the end
+  screen, the glows and the run), `out/strips_ch06.jpg` (the turn 5->6, every glide of chapter 6, the right -> left close-up pan, the
+  turn onto U6 and the lift-off: the enamel wall and its plumbing between the panels, the float leading, no empty frame).
+- Chapter 1 (the thumbnail, see below): 1A's A FIXED $1,000 A MONTH 100 -> 118 world px, MINIMUM PAYMENTS ONLY now above the long
+  pipe at 116 (was squeezed to ≈ 69 beside 21+ YEARS), 259 MONTHS 92 -> 125 beside 21+ YEARS, ONE TICK = ONE YEAR moved up to the
+  DEBT-FREE IN line; `checks.py ... 0 20 0.2`: 0 findings.
+
+### Sound pass
+- Effects (`finale._sound` builds the whole cue list from the items' own cues, re-voiced by the ITEM that makes them, plus cues placed
+  there; `render.py --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE PUMP ROOM's sounds and writes `audio/sfx.wav` +
+  `sfx_cues_final.json`): **228 cues, 0.47 a second** (tap 59, glide 42, odo 20, valve 20, water 19, plink 15, pen 10, slide 9,
+  tick 9, clank 6, valvek 5, marker 5, bell 2, and one each of ticks, chain, pour, timer, ding, riser, pipeflow). The kinds: the U
+  signs' cover plates dropping = a brass **clank** (LabelMark; Flash silent); a vermilion lever / gate valve / three-way valve / the
+  pump's lock = a valve wheel's dry **squeak and clunk** (`valve`; on a line's first word only its low **clunk**, `valvek`, and
+  6F's numbered valves clunk in the pause after "One:" / "Two:" / "Four:"); drops on the HERO tanks only (1E's tap, 4F, 5B until
+  the 0% stops it, 5D when 24% comes back, 6B's Card A) = soft water **plinks**, 2-4 per moment, never constant; pipes filling,
+  rolls and the camera's glides along the main pipe = water running in the pipes (**water**, **glide**: low, short); month dials =
+  an odometer's soft **ticks** (`odo`, sampled from each dial's clock); chart recorders, the statement's box, brackets = a **pen**
+  on chart paper; 5D's 15 months = a **timer** ticking and its **ding**; 5B's + $270 = a **pour**; 4E's finish flag and the finale's
+  "start" = a small **bell**; plates, badges, numerals, bands of ink = a soft **tap** on enamel; tags = a **slide**; highlighters =
+  **marker**; 4C's chain = **chain**; gauges and month cells = **tick**. Restrained: never two of a kind within 0.25 s (taps /
+  valves / ticks 0.6 s, markers 0.5 s, glides / water 1 s), never two hits within 0.12 s, textures at half gain while the narrator
+  speaks; the hero sounds (plink, bell, ding, pour, a valve's squeak) are nudged into the nearest pause (words.json) where one is
+  close. The finale: a soft riser under the lift-off, water running the length of the main pipe under the vermilion run
+  (`pipeflow`), taps as 1A and its pipe glow, a small bell after "start".
+- **The voice always wins (`make_sfx.py`'s guard, L025-L028's method)**: every spoken word vs the effects as mixed plus the ducked
+  score of the last mix, in the voice's 1-4 kHz band; cues under a word with less than 8 dB are turned down (12; 0 left out).
+- Score (`make_score.py`): THE PUMP ROOM's own character (steady progress, a tank draining; not L028's 96-bpm plucked arpeggio /
+  felt piano, not L027's 84-bpm mallet ostinato, not L026's 3/4, not L025's pulse): a calm 4/4 at **76 a minute in F major**; soft
+  rounded MALLET-BELL tones (marimba / celesta-like: a 10 ms raised-cosine attack, a strong fundamental, a weak bar overtone that
+  dies fast, nothing above 2.4 kHz) in a dotted figure on beats 1, 2-and, 3 (4); a warm UPRIGHT BASS on beats 1 and 3 (root, fifth);
+  a slow STRING-LIKE PAD; a soft SHAKER on the eighths (band-passed near 2 kHz, nothing above 3.6 kHz, silent under a word). One
+  progression per chapter (I Fmaj7 Am7 Bbmaj7 C · II Dm7 Bb F/A C · III Bb C Am7 Dm7 · IV Gm7 Dm7 Bbmaj7 Csus4-C · V F C/E Dm7 Bb
+  Gm7 Am7 Bb C), swelling in after each chapter's first line and dying away inside the turn (the clank is heard alone). Chapter VI
+  darkens under the minimum trap (6A-6C, 374.7-415.2 s: D minor, Dm Bb Gm A, no shaker, the mallets on 1 and 3 only, the pad
+  lower), is plain under the help (Bb F/A Gm7 C) and brightens at the four steps (6F, 453.2-470.4 s: F C/E Dm7 Bbmaj7, the shaker
+  back, the mallets doubled an octave up between the lines, the pad opened); the finale lifts (the pad opens on Bbmaj7 under the
+  lift-off, then Gm7 | Csus4-C) and resolves on F exactly on the last word ("start", 483.19 s): a rolled mallet chord, the bass F,
+  the pad held through the end screen, 5 dB lower once the voice ends, a last quiet echo, fading over the last 2.2 s with the
+  picture. The bed is low-passed at 2.8 kHz (energy above 4 kHz: 5e-9 of the total); an 8 dB pre-duck from 0.35 s before every
+  line; under every word the band above 900 Hz steps down a further 10 dB; no new mallet tone starts in the 0.45 s before a line
+  (found by Whisper: a mallet tone at a bar's start, 0.26 s before line 96, plus the shaker, made medium.en hear "Four:" as "Or,"
+  in the mix; fixed: the shaker and the octave doubling are silent under words, no tone just before a line).
+- Mix: `mix_soundtrack.py --project films/L029_debt_payoff --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3
+  --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -2.2 dBTP (sample peak about
+  -2.2 dBFS, flat factor 0: no clipping), LRA 3.1**; the ducked score stem about -35.5 LUFS (felt, not followed). Per word (scratch
+  `scratchpad/L026/tools/word_mask.py`: voice vs effects + score in 1-4 kHz): **0 of 1,405 words under 6 dB**, 2 under 8 dB (7.6,
+  7.9: effects, guarded), 16 under 10 dB.
+
+### Whisper on the final mix
+- Whisper **medium.en, beam 5** on the final mix, line by line (scratch `scratchpad/L029/s4/mix_check.py`, L028's: `audio/mix.m4a`
+  decoded to a 16 kHz wav, read with soundfile, the numpy array passed to faster_whisper; the same cut and scoring as
+  `audio/voice_check_medium.json`): mean match **0.986** (the voice checks re-scored the same way, medium.en where it exists and
+  small.en elsewhere: 0.990); 83 lines ≥ 0.97 (voice: 88). Every line more than 0.05 under its voice score is Whisper's own reading
+  of the bare voice: cut from `audio/narration.m4a` the same way, medium.en hears line 4 "raced" (the mix: "raced"), 49 "Trudell",
+  73 "They catch" (the mix: "To catch"; small.en heard "The catch"), 85 / 87 "U.S." (formatting) (scratch `s4/recheck.py`: voice /
+  mix). One real masking was found on the way and fixed (line 96 "Four:" heard "Or," only in the mix: see Sound pass); after the
+  fix the mix hears "4." as the voice does.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the effects and the score by measurement only (levels, the voice band per word,
+  Whisper on the mix and on single layers). THE PUMP ROOM's sounds and the mallet / bass / pad / shaker score are new syntheses, kept
+  soft (effects 0.1-0.4 before the -8 dB bus; the ducked score about -35.5 LUFS). The valve's dry squeak survives only where it
+  does not sit on a line's first word (elsewhere a soft low clunk, `valvek`).
+- Chapter 6 is re-cut from LAYOUT's 6A-6I into six panels (A 77-78, B 79-81, C 82-84, D 85-86, E 87-92 as two close-ups, F 93-96);
+  the callbacks of the brief are all there (1A's pipes and 1D's recorder on 6A, 5D's tank / 2F's widths / a recorder on 6B, 2E's
+  pump dial on 6C, `Warn` on 6E, the `HandWheel`s, the `TwoWayValve` and 3B's roll on 6F; the `FinishFlag` is not used in the
+  finale: the brief's alternative, the U6 sign, glows on "start").
+- 6A: the minimum-only trace shows two kinks (months 34 and 45, when the loans' fixed payments end): the model's own balances.
+- 6B: "five years in ... about $148" is Card A's minimum due on its balance after month 60 (`F.min_y5`, as the old spec computes
+  it); the month dial and the pen run 0 -> 60 in 2.7 s (a clock / a picture); the flow's width is 0.45 px per $ (its own scale,
+  WIDTH = DOLLARS said in the notes; not 2F's 0.30).
+- 6C: ≈ $8,500 (the fixed run's interest, `F.FX_INT_S`, asserted < half of ≈ $19,600) is shown though the voice says only "less than
+  half the interest"; the dark needle's 61 months of minimums due sink in about 2 s (a picture). The interest cylinders are debt
+  ink; IN ALL's interest a paler band (DEBT_HI).
+- 6D: the statement is a generic RECREATION (R6); HOW LONG, MINIMUM ONLY paraphrases what the box shows ([REGZ]); its words are not
+  shown. P09 carries a small "rawpixel" mark in its corner (the photo as published, credited).
+- 6E: A DMP, ARRANGED / YOUR FINANCES, REVIEWED / UNSECURED DEBTS / NONPROFIT ISN'T A PROMISE OF FREE / NO FEE UNTIL A DEBT IS
+  SETTLED / SUED DURING THE WAIT: POSSIBLE / FORGIVEN DEBT: POSSIBLY TAXABLE re-word [FTC] as the old spec states it (no new
+  claim); the "nonprofit" caution names no counselor; NFCC.ORG is plain type.
+- 6F: the steps are general; the small tanks in steps 3-4 are pictures (the example's balances as levels, no figures shown).
+- The end screen: the U signs' payoffs lose their type in the lift-off (the signs stay plain navy: from far away the words would be
+  specks); the J signs keep their titles (part of the board's cached image).
+- The mix's true peak is -2.2 dBTP (the brief: about -1.5 to -2): `mix_soundtrack.py`'s limiter and two-pass loudnorm decide it.
+- The thumbnail changed chapter 1 a little (1A's labels bigger, ONE TICK = ONE YEAR moved up); frame 0 and the hook play as before.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (THE PUMP ROOM's sounds and the
+  word guard), `make_score.py` (the mallet / bass / pad / shaker score), `burn_captions_end.py`, `sfx_cues.json` /
+  `sfx_cues_final.json`, `credits.md` (rewritten).
+- `items.py` (docstring): `StatementSheet`, `StepIcon`, `RouteRun`, `Glow`; optional `ChartRecorder(traces=, pen=)` and
+  `TimePipe(fill_fn=)` (defaults unchanged); `draw_text` is now a thin wrapper of engine.draw_text with a type factor, and
+  `type_out(item, t0)` fades an item's own type while its drawing stays (the finale).
+- `facts.py` stage-4 block (all asserted; `python3 facts.py` passes; the first 661 lines identical to stage 3's): `CHART_MAX`,
+  `SAME_DEBTS_S`, `Y5_M`, `MO_MIN_A` (Card A's minimum due, minimums only, months 0-259), `Y5_LAB`, `WAS_MIN_S`, `WAS_BAL_S`,
+  `CARD_A_DRY` / `CARD_A_DRY_S`, `MIN_CHART_MAX`, `FX_INT` / `FX_INT_S` / `FX_INT_MARKS`, `MO_MINS_DUE`, `KEPT_S`, `STATEMENT_NOTE`,
+  `NFCC_NOTE`, `DMP_NOTE`, `CAUTIONS`, `STEPS`, `CLOSE_1` / `CLOSE_2`. The verbatim model block and the earlier asserts are
+  untouched.
+- `chapters/ch01.py`: 1A's labels for the thumbnail (see Continuity pass).
+- `script.json`: `hero` / `typed` of lines 77-98; `beats.md` re-made (0 warnings). `LAYOUT.md`: ch6 and the finale marked built, the
+  photo table (P04 / P08 / P10 out). `photos.json`: P04, P08, P10 removed (never used; their files stay in `assets/photos/`), R6
+  (the statement) added, R0b / R1 "where" extended, P09 "what" updated. `meta.json`: `thumb_t` 10.8 kept, the thumbnail and
+  end-screen notes.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L029_debt_payoff; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+mv $P/audio/sfx.wav /tmp/sfx.wav                               # the first mix: voice + score only, for the guard's stem
+python3 $S/mix_soundtrack.py --project $P $MIX --stems         # (put sfx.wav back afterwards or let make_sfx.py rewrite it)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $S/mix_soundtrack.py --project $P $MIX                 # audio/mix.m4a
+for p in "A 0 165" "B 165 330" "C 330 488.979"; do set -- $p    # three parts, one at a time (video only, 3 workers)
+  python3 $S/render.py --project $P --size 1920x1080 --t0 $2 --t1 $3 --workers 3 --out <scratch>/part_$1.mp4; done
+# join the parts (ffmpeg concat, -c copy) and mux audio/mix.m4a (-c copy) -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score and the end-screen caption placement.)
+
+### Render and review
+- Render: `render.py --size 1920x1080 --workers 3` in three sequential parts, each its own detached job (0-165 s, 165-330 s,
+  330-488.979 s; video only; scratch `scratchpad/L029/render/part.sh` + `chain.sh`, started with `nohup setsid`): 2,253 s + 2,321 s +
+  1,549 s (0.7-1.1 frames/s a worker; the first two shared the CPU with the sound work and Whisper), joined losslessly (concat),
+  `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 14,669 frames, 488.97 s (8:09.0), 1920x1080, 30 fps, 1.53 GB, -15.0
+  LUFS, -2.2 dBTP**. The parts, the joined file and the caption chunks deleted.
+- Captions: the kit's highlighter, burned by **`burn_captions_end.py`** (L025-L028's method: the skill's burn_captions.py imported
+  unchanged plus one patch: caption chunks that start inside the end screen, lines 97-98, are centred under the wall at 30.5 %
+  across, asserted inside 4-58 %) -> `out/final_captions.mp4` (982 s, 1.13 GB, 14,669 frames); `burn_captions.py --srt-only` ->
+  `out/captions.srt` (220 cues). The captions come from `text`: the voice's "A-P-R" / "F-T-C" show as APR / FTC (the old spec's
+  `caption_fix` idea; checked on the render: lines 72, 75, 88, 91).
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames, 10.0 ... 480.0 s: every panel laid
+  out, nothing cut, the finale composed), `review_turns.jpg` (the five turns U1 -> J2 ... U5 -> J6: the payoff revealed and
+  readable, the pipe round the corner, the numeral repainted), `review_finale_render.jpg` (6F, the turn onto U6, its hold, the
+  lift-off, the end screen from 472.95 s, the glows on 1A / its pipe / U6, the vermilion run, the closing line, the fade),
+  `review_captions.jpg` (the captioned film incl. APR / FTC and the end-screen captions under the wall),
+  `scratchpad/L029/s4/partA_sheet.jpg` / `partB_sheet.jpg` (frame 0, the thumbnail frame at 10.8 s, the turns I -> V on the parts).
+  Found and fixed before the render (in the probes): see "Continuity pass"; found after (in the sound): line 96's masking (the
+  audio only: re-mixed and re-muxed, no picture re-rendered); nothing new was found on the picture, so no part was re-rendered.
+- **End screen, measured** (scratch `scratchpad/L026/tools/endcheck.py`, the right 40 %, full height, every 0.5 s from 472.979 s to
+  the end, 32 frames): `out/final.mp4` max luminance 57, max channel spread 8, no pixel brighter than luma 60 (the plaster's own
+  grain: mean luma 26, 99.9th percentile 46, the same with or without the glows); `out/final_captions.mp4` 58 / 10 / 0. The wall
+  spans 6.5-54.5 % across, 17-57 % down; the closing rows about 7-45 % across.
+- Audio on the render: sample peak -2.25 dBFS (no clipping; astats flat factor 0), -15.0 LUFS, LRA 3.1; the ending clean: the
+  voice ends at 483.56 s, the F chord holds about -25 dBFS (rms) and falls to -35 dBFS by 485.5 s, -87 dBFS over the last 0.5 s.
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **10.8** (stage 1's proposal, checked: panel 1A still (the camera between its last two near-identical keys),
+  everything landed: $25,000 / OWED ON FOUR DEBTS over the four tanks, 30 MONTHS with its short vermilion pipe filled and A FIXED
+  $1,000 A MONTH, the long pipe full, MINIMUM PAYMENTS ONLY, 21+ YEARS and 259 MONTHS, the dashed loop round the tanks; no motion
+  blur). At 540 px wide the first version's labels were too small (MINIMUM PAYMENTS ONLY about 6 px caps): 1A's labels were
+  enlarged (see Continuity pass), now about 9-11 px caps at 540 px ($25,000 / 30 MONTHS / 21+ YEARS about 25-28 px). Long films use
+  no `thumb_cut`. `output/L029_debt_payoff_thumb.png`: 1440 x 810, 1.64 MB (< 2 MB; film_thumb.py shrank it), looked at full size
+  and at 540 px wide (scratch `scratchpad/L029/s4/thumb_540.png`).
+- The description is unchanged (meta.json `description`: the example's terms, the honesty notes, the sources with their dates,
+  "For education only. Not financial advice. We don't recommend any lender, card or company."). As `pipeline/upload.py`
+  `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at="2027-01-11T18:00:00Z")` builds it from the spec
+  film_spec.py wrote (the 17 chapters + the 7 photo credits at the FULLEST level with the license links, the AI line, the subscribe
+  line, 4 hashtags): **4,216 bytes** (level 0 forced gives the same text; scratch `scratchpad/L029/s4/measure_desc.py`; P04 / P08 /
+  P10 out freed about 460 bytes from stage 1's 4,673); the localized descriptions 4,539-4,879 bytes (hi the longest).
+- `python3 tools/film_spec.py films/L029_debt_payoff` -> `pipeline/specs/L029_debt_payoff.json` (title 58 characters, 105 scenes = 98
+  lines + 7 photos), `output/L029_debt_payoff.mp4` (re-encoded crf 21 from the captioned master: 662 MB, 488.97 s, 1920x1080,
+  10.8 Mb/s, 14,669 frames), `output/L029_debt_payoff_thumb.png`, `output/L029_debt_payoff_chapters.txt`: 17 chapters, the first at
+  0:00, the shortest 14 s (Step one): 0:00 $25,000: 30 months or 21 years? · 0:27 Why debt costs so much · 0:44 The card rate:
+  22.36% · 1:18 Step one: list your debts · 1:32 The example household: four debts · 1:59 A fixed $1,000 a month · 2:24 Avalanche
+  vs snowball: the rules · 2:40 The avalanche, month by month · 3:02 The snowball, month by month · 3:17 Final score: $587 and a
+  month · 3:46 What research says · 4:22 Pick the one you'll finish · 4:44 Balance transfers and the 0% trap · 5:30 Consolidation
+  loans · 6:15 The minimum payment trap · 7:02 Credit counseling and red flags · 7:33 Your 4-step plan.
+  `pipeline/specs/L017_debt_payoff.py` / `.json` untouched.
+- Disk: the render parts, the joined file, the caption chunks (`out/burn`, `out/chunks`), the 720p drafts `out/draft_ch0*.mp4` and
+  the score stem `audio/mix_music.wav` deleted; kept `out/final.mp4` (the clean master, the thumbnail's source),
+  `out/final_captions.mp4`, `out/captions.srt`, the contact sheets, strips, draft frame sheets and `out/review_*.jpg`.
 
 ## Done (stage 1, 25 Dec 2026)
 
@@ -667,8 +939,8 @@ glass = $1,000** (one diameter, one ppm per panel: one scale; 1C: $1 TRILLION, s
 | 3 III The race | `chapters/ch03.py` | 29-46 | 144.06 | 223.91 | 79.8 s | 228 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV What research says | `chapters/ch04.py` | 47-58 | 226.71 | 281.90 | 55.2 s | 174 | row 4 (y 8,100), left | BUILT (stage 3) |
 | 5 V Lower the rate? | `chapters/ch05.py` | 59-76 | 284.70 | 372.45 | 87.8 s | 281 | row 5 (y 10,800), right | BUILT (stage 3) |
-| 6 VI The minimum trap, and your plan | `chapters/ch06.py` | 77-96 | 375.25 | 469.78 | 94.5 s | 284 | row 6 (y 13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 97-98 | 473.38 | 483.56 | 10.2 s + 5.42 s tail (end 488.98) | 31 | U6, then the lift-off to the whole wall | placeholder (stage 4) |
+| 6 VI The minimum trap, and your plan | `chapters/ch06.py` | 77-96 | 375.25 | 469.78 | 94.5 s | 284 | row 6 (y 13,500), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 97-98 | 473.38 | 483.56 | 10.2 s + 5.42 s tail (end 488.98) | 31 | U6, then the lift-off to the whole wall | BUILT (stage 4) |
 
 Words: 1,407 spoken. Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 **End screen**: the last 16 s are 472.979-488.979 (`meta.json` `end_screen`), from `L(97) − 0.4`; line 96 ends at 469.78
@@ -774,6 +1046,13 @@ t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py
 - (stage 3) `make_beats.py` compares `typed` phrases of 3+ words with the line's `text` (digits included), `rule4.py`
   compares spoken words (digits dropped): run both.
 
+- (stage 4) An item that draws its own type (dials, signs' LabelMarks, letters, cards) can lose ONLY its type with
+  `items.type_out(item, t0)` (items.draw_text multiplies a module-level factor while that item draws); checks.py skips such an
+  item after its `type_out`. Never fade a U sign's LabelMark itself: the board's cached image still holds its cover plate.
+- (stage 4) words.json word spans are contiguous inside a line: there are no pauses between words to tuck a sound into, only between
+  lines (and after a colon). A valve's squeak on a line's first word made Whisper hear "Four:" as "Or," together with the score:
+  check a doubtful line with the layers apart (scratch `scratchpad/L029/s4/which.py` / `recheck.py`).
+
 ## Remaining checklist
 
 - [x] Stage 1: facts, script (lint clean), the voice (built, checked with medium.en, FROZEN), meta.json, photos.json +
@@ -786,6 +1065,6 @@ t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`, `medium_check.py
 - [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`), probed, stripped (incl. the turns 3->4, 4->5, 5->6), 720p
       drafts with their frames; hero / typed of lines 47-76; photos.json (recreations R2-R5: the research card, the offer
       letter, the generic cards, the explainers); STATE.md updated (25 Dec 2026).
-- [ ] Stage 4: chapter 6 (`chapters/ch06.py`), `chapters/finale.py`, continuity and sound passes (effects with a word guard,
+- [x] Stage 4: chapter 6 (`chapters/ch06.py`), `chapters/finale.py`, continuity and sound passes (effects with a word guard,
       a score), full 1080p render and review, captions (end-screen captions under the wall), `credits.md`, `meta.json`
-      (`thumb_t`), unused photos out of `photos.json`, `tools/film_spec.py`.
+      (`thumb_t`), unused photos out of `photos.json`, `tools/film_spec.py` (26 Dec 2026). **FINISHED.**

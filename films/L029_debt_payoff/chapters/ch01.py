@@ -90,14 +90,14 @@ def build(film, doc, ctx):
     y1, y2 = ay - 420, ay + 110
     add(TimePipe(rx, rx + L30, y1, 96, -1.0, t_30 - 0.05, 0.45, rgb=VERM))
     add(Txt(F.PLAN_MONTHS_S, rx + L30 + 110, y1 + 95, 270, -1.0, rgb=VERM_DEEP, align="left", track=0.03))
-    add(LitTxt(F.PLAN_LABEL, rx + L30 + 116, y1 + 210, 100, -1.0, t_plan - 0.1, rgb=INK, align="left", track=0.05))
+    add(LitTxt(F.PLAN_LABEL, rx + L30 + 116, y1 + 220, 118, -1.0, t_plan - 0.1, rgb=INK, align="left", track=0.05))
     add(TimePipe(rx, rx + L259, y2, 96, -1.0, t_21 - 0.05, 1.7, rgb=DEBT, tick=L259 / F.MO["months"] * 12))
     yw = tw(F.MO_YEARS_S, 270, 0.03)
     add(Txt(F.MO_YEARS_S, rx, y2 + 380, 270, -1.0, rgb=DEBT_INK, align="left", track=0.03))
-    add(LitTxt(F.MO_LABEL, rx + yw + 70, y2 + 285, 100, -1.0, t_plan - 0.05, rgb=INK, align="left", track=0.05,
-               max_w=L259 - yw - 60))
-    add(LitTxt(F.MO_MONTHS_S, rx + yw + 70, y2 + 380, 92, -1.0, t_21 + 0.6, rgb=INK, align="left", track=0.05))
-    add(Txt("ONE TICK = ONE YEAR", rx + L259, y2 - 95, 84, -1.0, rgb=MUTE, align="right", track=0.05))
+    add(LitTxt(F.MO_LABEL, rx, y2 - 82, 116, -1.0, t_plan - 0.05, rgb=INK, align="left", track=0.05))   # (stage 4: bigger,
+    add(LitTxt(F.MO_MONTHS_S, rx + yw + 70, y2 + 380, 125, -1.0, t_21 + 0.6, rgb=INK, align="left", track=0.05,  # for the
+               max_w=L259 - yw - 60))                                                                           # thumbnail)
+    add(Txt("ONE TICK = ONE YEAR", rx + L259, ay - 600, 84, -1.0, rgb=MUTE, align="right", track=0.05))   # (stage 4)
     note(F.UNIT + "  ·  RATES FIXED", rx, ay + 650, -1.0, align="left", max_w=1640)
     note("NO NEW SPENDING  ·  NOT FINANCIAL ADVICE", rx, ay + 750, -1.0, align="left", max_w=1640)
     # camera: a tight, nearly still hold at frame 0; the lamp walks number -> pipes -> labels
