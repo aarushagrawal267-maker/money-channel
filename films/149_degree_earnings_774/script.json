@@ -1,0 +1,153 @@
+{
+ "title": "Is College Worth It? Degree Holders Earn $774 More a Week",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$774 a week: how much more college grads earn than high-school grads.",
+     "spoken": "Seven hundred seventy-four dollars a week: how much more college grads earn than high-school grads.",
+     "hero": "frame 0, THE CARD CATALOGUE AFTER HOURS: a big catalogue card typed IS COLLEGE WORTH IT? on the walnut table under the banker's lamp; under it a slip stamped in violet +$774, MORE EVERY WEEK; on 'college' / 'high-school' typed BACHELOR'S DEGREE OR HIGHER vs HIGH SCHOOL, NO COLLEGE",
+     "typed": "IS COLLEGE WORTH IT? · +$774 · MORE EVERY WEEK · BACHELOR'S OR HIGHER vs HIGH SCHOOL, NO COLLEGE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "That's the median for full-time workers, in 2025.",
+     "spoken": "That's the median for full-time workers, in twenty twenty-five.",
+     "hero": "typed on the card: MEDIAN WEEKLY PAY · FULL-TIME WORKERS 25+; a violet date stamp 2025 thumps on 'twenty'; BLS · JAN 28, 2026",
+     "typed": "MEDIAN WEEKLY PAY · FULL-TIME WORKERS 25+ · 2025 · BLS · JAN 28, 2026",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_drawers",
+   "lines": [
+    {
+     "id": 3,
+     "text": "High-school grads, no college: $966 a week.",
+     "spoken": "High-school grads, no college: nine hundred sixty-six dollars a week.",
+     "hero": "down to the table: a catalogue drawer slides in, packed with cards; its brass label frame HIGH SCHOOL, NO COLLEGE; $966 lands whole on 'nine' (a placeholder until then)",
+     "typed": "HIGH SCHOOL, NO COLLEGE · $966",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "A bachelor's degree or higher: $1,740.",
+     "spoken": "A bachelor's degree or higher: one thousand, seven hundred forty.",
+     "hero": "a second drawer slides in beside it, much longer: BACHELOR'S OR HIGHER; $1,740 lands on 'one'",
+     "typed": "BACHELOR'S OR HIGHER · $1,740",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "One card for every dollar. This is the gap.",
+     "spoken": "One card for every dollar. This is the gap.",
+     "hero": "TRUE SCALE: push in until single cards show: 1 CARD = $1 A WEEK; pull back as the 774 extra cards light up in brass, a violet bracket +$774 beside them",
+     "typed": "1 CARD = $1 A WEEK · +$774",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "Over a year, that's about $40,000.",
+     "spoken": "Over a year, that's about forty thousand dollars.",
+     "hero": "right to a library date-due slip: 52 violet stamps $774 run down it, one per week; = $40,248 A YEAR lands on 'forty'; 52 × $774",
+     "typed": "52 WEEKS × $774 · $40,248 A YEAR",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_catch",
+   "lines": [
+    {
+     "id": 7,
+     "text": "But that's a median.",
+     "spoken": "But that's a median.",
+     "hero": "down to a catalogue card: MEDIAN = THE MIDDLE EARNER · HALF EARN MORE, HALF LESS; violet stamp MEDIAN",
+     "typed": "MEDIAN · THE MIDDLE EARNER · HALF EARN MORE, HALF LESS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "The top quarter of high-school grads earn more than the bottom quarter of college grads.",
+     "spoken": "The top quarter of high-school grads earn more than the bottom quarter of college grads.",
+     "hero": "back to the two drawers, same scale: a red-pencil flag at $1,374 past the end of the high-school drawer (TOP 1/4 EARN OVER $1,374) sits further along than a flag at $1,166 in the college drawer (BOTTOM 1/4 EARN UNDER $1,166)",
+     "typed": "TOP 1/4 · OVER $1,374 · BOTTOM 1/4 · UNDER $1,166 · 2025",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "Some degrees pay back fast. Some barely do.",
+     "spoken": "Some degrees pay back fast. Some barely do.",
+     "hero": "right to two library loan cards (illustration): DEGREE LOAN stamped PAID BACK in violet; the other stamped STILL DUE in red",
+     "typed": "PAID BACK · STILL DUE · ILLUSTRATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "It depends on the major, the school, and the debt.",
+     "spoken": "It depends on the major, the school, and the debt.",
+     "hero": "three catalogue drawer fronts in brass label frames light up on their words: MAJOR · SCHOOL · DEBT",
+     "typed": "MAJOR · SCHOOL · DEBT",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Before you borrow, look up earnings for that field at that school.",
+     "spoken": "Before you borrow, look up earnings for that field at that school.",
+     "hero": "left to a catalogue search card typed on as the line is spoken: CHECK BEFORE A LOAN · SEARCH: EARNINGS · FIELD: YOURS · SCHOOL: YOURS · NOT: THE AVERAGE DEGREE",
+     "typed": "CHECK BEFORE A LOAN · SEARCH: EARNINGS · FIELD: YOURS · SCHOOL: YOURS · NOT: THE AVERAGE DEGREE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "The government's College Scorecard lists them.",
+     "spoken": "The government's College Scorecard lists them.",
+     "hero": "a violet stamp COLLEGE SCORECARD on the card; typed: collegescorecard.ed.gov · US DEPT. OF EDUCATION; EDUCATION ONLY, NOT FINANCIAL ADVICE",
+     "typed": "COLLEGE SCORECARD · COLLEGESCORECARD.ED.GOV · US DEPT. OF EDUCATION",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_loop",
+   "lines": [
+    {
+     "id": 13,
+     "text": "So, is college worth it?",
+     "spoken": "So, is college worth it?",
+     "hero": "pull back over the whole table, then glide back to the hook card (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW topic (new research, 26 Dec 2026). Every number shown or spoken is a constant in facts.py with its source and date; computed numbers are asserted there. US dollars. bls.gov, collegescorecard.ed.gov and ed.gov answer 403 to curl from this machine: the BLS release was read with the web fetch tool (three reads, Table 9 rows copied verbatim); the Scorecard was confirmed through web search results and sources quoting it.",
+  "Primary source: US Bureau of Labor Statistics, 'Usual Weekly Earnings of Wage and Salary Workers' news release USDL-26-0119, released 10:00 a.m. ET Wednesday 28 Jan 2026 (2025 annual averages): https://www.bls.gov/news.release/archives/wkyeng_01282026.htm . Text: 'By educational attainment, full-time workers age 25 and over without a high school diploma had median weekly earnings of $770, high school graduates (no college) had earnings of $966, and those holding a bachelor's degree and higher had earnings of $1,740.' Table 9 (2025 annual averages, full-time wage and salary workers, total 25 years and over; first quartile / median / third quartile): high school graduates, no college $729 / $966 / $1,374 (26,126 thousand workers); bachelor's degree and higher $1,166 / $1,740 / $2,586 (52,484 thousand); bachelor's degree only $1,083 / $1,578 / $2,380; advanced degree $1,353 / $1,918 / $2,911. Note: 'Annual estimates for 2025 are 11-month averages that exclude October. (Data for October 2025 were not collected due to the federal government shutdown.)'",
+  "Lead 1 ($1,740 bachelor's or higher vs $966 high school, no college; 2025 annual averages; full-time workers 25+; BLS 28 Jan 2026): CONFIRMED (text and Table 9). Wording: $1,740 is 'bachelor's degree and higher' (bachelor's, master's, professional and doctoral); the film says 'college grads' and shows BACHELOR'S DEGREE OR HIGHER. Bachelor's only is $1,578 (description).",
+  "Lead 2 ($774 x 52 = $40,248 a year): computed and asserted in facts.py (GAP = 1,740 - 966 = 774; GAP_YEAR = 774 x 52 = 40,248). Spoken 'about forty thousand dollars' (within 1%, asserted); on screen 52 x $774 = $40,248 A YEAR.",
+  "Line 1 (hook): $774 = $1,740 - $966, the gap between the 2025 median weekly earnings of full-time workers 25+ with a bachelor's degree or higher and high-school graduates with no college (BLS, 28 Jan 2026). On screen: IS COLLEGE WORTH IT? · +$774 MORE EVERY WEEK · BACHELOR'S OR HIGHER vs HIGH SCHOOL, NO COLLEGE · US, 2025.",
+  "Line 2: median usual weekly earnings, full-time wage and salary workers age 25 and over, 2025 annual averages (11-month averages, October 2025 not collected) (BLS, 28 Jan 2026, Table 9). On screen: MEDIAN WEEKLY PAY · FULL-TIME WORKERS 25+ · 2025 · BLS · JAN 28, 2026.",
+  "Line 3: high school graduates, no college (includes a diploma or equivalent): $966 a week (BLS 2025). On screen: HIGH SCHOOL, NO COLLEGE · $966 · 2025. TRUE SCALE: a drawer of 966 catalogue cards, one per dollar (asserted).",
+  "Line 4: bachelor's degree and higher: $1,740 a week (BLS 2025). On screen: BACHELOR'S OR HIGHER · $1,740 · 2025. TRUE SCALE: a drawer of 1,740 cards at the same spacing (asserted).",
+  "Line 5: one card per dollar of median weekly pay; the 1,740 - 966 = 774 extra cards are the gap (asserted). On screen: 1 CARD = $1 A WEEK · +$774 (a tabbed guide card every 100 cards is the scale: 9 in the high-school drawer, 17 in the college drawer).",
+  "Line 6: $774 x 52 weeks = $40,248 a year (asserted), spoken 'about forty thousand dollars'. On screen: a date-due slip with 52 stamps of $774 (one per week) and 52 x $774 = $40,248 A YEAR. It is the gap between the two medians, not what any one person gains.",
+  "Line 7: a median is the middle value: half the workers earn more, half less (definition; BLS Table 9 gives the median as the second quartile). On screen: MEDIAN = THE MIDDLE EARNER · HALF EARN MORE, HALF LESS.",
+  "Line 8: BLS Table 9 (2025): the third quartile for high school graduates, no college is $1,374 (a quarter earn more); the first quartile for bachelor's degree and higher is $1,166 (a quarter earn less). $1,374 > $1,166 (asserted), so the top quarter of high-school grads earn more than the bottom quarter of college grads. On screen: TOP 1/4 EARN OVER $1,374 · BOTTOM 1/4 EARN UNDER $1,166 · 2025 (flags on the same one-card-per-dollar scale).",
+  "Lines 9-10: Georgetown University Center on Education and the Workforce, 'Buyer Beware: First-Year Earnings and Debt for 37,000 College Majors at 4,400 Institutions' (13 Oct 2020, page updated 19 Aug 2024), from US Department of Education College Scorecard data: https://cew.georgetown.edu/cew-reports/collegemajorroi/ : 'first-year earnings for the same degree in the same major can vary by $80,000 at different colleges and universities'; 'workers with less education can often make more than workers with more education'; 'higher levels of education do not always result in higher student loan payments'. The film's summary: some degrees pay back fast, some barely do; it depends on the major, the school and the debt. The two loan cards (PAID BACK / STILL DUE) are labelled ILLUSTRATION and carry no figures. The $80,000 is not shown or spoken.",
+  "Line 11: the lesson (the film's advice, no figure): before you borrow, look up earnings for that field at that school, not the average degree. Education only, not financial advice (on screen and in the description).",
+  "Line 12: the US Department of Education's College Scorecard (collegescorecard.ed.gov) publishes earnings by field of study for each school (field-of-study files at the credential level and 4-digit CIP code for each institution; technical documentation Sep 2025; release notes v2.8.0, 14 Mar 2022: 1-year and 3-year median earnings in the Field of Study data). CEW's 'Buyer Beware' (2020) is built on these Scorecard data by major and institution. Pages blocked here (403); confirmed through web search results and those sources. On screen: COLLEGE SCORECARD · COLLEGESCORECARD.ED.GOV · US DEPT. OF EDUCATION.",
+  "Line 13: the loop line (no fact): 'So, is college worth it?' flows into line 1.",
+  "Correlation, not cause: the film says graduates 'earn more', never that a degree 'adds' or 'buys' $774; medians compare groups of workers, not one person's choice."
+ ]
+}

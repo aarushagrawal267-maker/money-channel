@@ -1,0 +1,66 @@
+{
+ "id": "149_degree_earnings_774",
+ "format": "short",
+ "pillar": "earn_more",
+ "speed": 1.0,
+ "currency": "usd",
+ "tail": 1.2,
+ "title": "Is College Worth It? Degree Holders Earn $774 More a Week",
+ "description": "Is college worth it? In 2025, US full-time workers aged 25 and over with a bachelor's degree or higher earned a median $1,740 a week, against $966 for high-school graduates with no college: $774 more a week, about $40,000 a year. But a median hides a wide spread, and what a degree pays back depends on the major, the school and the debt.\n\nThe numbers (BLS, 2025 annual averages, full-time wage and salary workers 25 and over, median usual weekly earnings): bachelor's degree or higher $1,740 (bachelor's only $1,578, advanced degree $1,918); high school graduates, no college $966. $774 x 52 weeks = $40,248 a year: the gap between two group medians, not a promise for any one person. The spread: a quarter of high-school graduates earn more than $1,374 a week, while a quarter of bachelor's-or-higher workers earn less than $1,166. BLS notes that the 2025 annual figures are 11-month averages, because October 2025 data were not collected during the federal government shutdown.\n\nThe lesson: before you borrow, look up earnings for that field at that school, not the average degree. The US Department of Education's College Scorecard lists earnings by field of study for each school.\n\nIn the video one catalogue card = $1 of weekly pay: a drawer of 966 cards beside a drawer of 1,740. The two loan cards (paid back / still due) are an illustration, not data.\n\nSources:\n- US Bureau of Labor Statistics, \"Usual Weekly Earnings of Wage and Salary Workers\", news release USDL-26-0119 (28 Jan 2026; 2025 annual averages, text and Table 9): https://www.bls.gov/news.release/archives/wkyeng_01282026.htm\n- Georgetown University Center on Education and the Workforce, \"Buyer Beware: First-Year Earnings and Debt for 37,000 College Majors at 4,400 Institutions\" (13 Oct 2020, updated 19 Aug 2024): https://cew.georgetown.edu/cew-reports/collegemajorroi/\n- US Department of Education, College Scorecard (field-of-study earnings by school): https://collegescorecard.ed.gov/\n\nImages: everything is drawn for this video; no photos used. No logos are drawn; agency names are typed only. Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video. Not affiliated with or endorsed by any agency or school named.\n\nFor education only. Not financial advice.\n\n#college #studentloans #salary #personalfinance #careers",
+ "tags": [
+  "is college worth it",
+  "college degree earnings",
+  "bachelor's degree salary",
+  "college vs high school pay",
+  "degree pay gap",
+  "median weekly earnings",
+  "bls usual weekly earnings 2025",
+  "student loans",
+  "college scorecard",
+  "earnings by major",
+  "earn more",
+  "personal finance",
+  "career advice"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Vale la pena la universidad? Ganan $774 más por semana",
+   "summary": "En 2025, en EE. UU., los trabajadores a tiempo completo de 25 años o más con licenciatura o más ganaron una mediana de $1,740 por semana, frente a $966 de quienes solo terminaron la secundaria: $774 más por semana, unos $40,000 al año (Oficina de Estadísticas Laborales, 28 de enero de 2026). Pero una mediana esconde mucha dispersión: lo que devuelve un título depende de la carrera, la universidad y la deuda. Lección: antes de pedir un préstamo, consulta los ingresos de esa carrera en esa universidad, no el promedio."
+  },
+  "pt": {
+   "title": "Faculdade vale a pena? Diplomados ganham +$774 por semana",
+   "summary": "Em 2025, nos EUA, trabalhadores em tempo integral com 25 anos ou mais e diploma de bacharel ou superior ganharam uma mediana de $1,740 por semana, contra $966 de quem tem só o ensino médio: $774 a mais por semana, cerca de $40,000 por ano (Bureau of Labor Statistics, 28 de janeiro de 2026). Mas a mediana esconde muita variação: o retorno de um diploma depende do curso, da faculdade e da dívida. Lição: antes de pegar um empréstimo, veja os ganhos daquele curso naquela faculdade, não a média."
+  },
+  "hi": {
+   "title": "कॉलेज फ़ायदेमंद? डिग्री वाले हर हफ़्ते $774 ज़्यादा कमाते",
+   "summary": "2025 में अमेरिका में 25 साल और उससे ज़्यादा उम्र के फुल-टाइम कर्मचारियों में बैचलर या उससे ऊँची डिग्री वालों की मीडियन साप्ताहिक कमाई $1,740 थी, जबकि सिर्फ़ हाई स्कूल पास लोगों की $966: हर हफ़्ते $774 ज़्यादा, साल में लगभग $40,000 (Bureau of Labor Statistics, 28 जनवरी 2026)। लेकिन मीडियन बहुत बड़ा फ़र्क छिपा लेता है: डिग्री का फ़ायदा विषय, कॉलेज और कर्ज़ पर निर्भर करता है। सीख: कर्ज़ लेने से पहले उस विषय और उसी कॉलेज के ग्रेजुएट्स की कमाई देखें, औसत डिग्री की नहीं।"
+  },
+  "id": {
+   "title": "Apakah Kuliah Sepadan? Sarjana Dapat $774 Lebih per Minggu",
+   "summary": "Pada 2025 di AS, pekerja penuh waktu berusia 25 tahun ke atas dengan gelar sarjana atau lebih tinggi berpenghasilan median $1,740 per minggu, dibanding $966 bagi lulusan SMA tanpa kuliah: $774 lebih per minggu, sekitar $40,000 setahun (Bureau of Labor Statistics, 28 Januari 2026). Tetapi median menyembunyikan sebaran yang lebar: hasil sebuah gelar bergantung pada jurusan, kampus, dan utangnya. Pelajaran: sebelum meminjam, cek penghasilan lulusan jurusan itu di kampus itu, bukan rata-rata gelar."
+  },
+  "de": {
+   "title": "Lohnt sich ein Studium? Akademiker: $774 mehr pro Woche",
+   "summary": "2025 verdienten Vollzeitbeschäftigte in den USA ab 25 Jahren mit Bachelor oder höherem Abschluss im Median $1,740 pro Woche, Beschäftigte mit Highschool-Abschluss ohne Studium $966: $774 mehr pro Woche, rund $40,000 im Jahr (Bureau of Labor Statistics, 28. Januar 2026). Doch der Median verdeckt große Unterschiede: Was ein Abschluss einbringt, hängt von Fach, Hochschule und Schulden ab. Lektion: Vor einem Kredit die Einkommen in genau diesem Fach an genau dieser Hochschule prüfen, nicht den Durchschnitt."
+  },
+  "fr": {
+   "title": "La fac vaut-elle le coup ? Diplômés : +774 $ par semaine",
+   "summary": "En 2025, aux États-Unis, les salariés à temps plein de 25 ans et plus titulaires d'une licence ou plus gagnaient en médiane 1 740 $ par semaine, contre 966 $ pour les diplômés du secondaire sans études supérieures : 774 $ de plus par semaine, environ 40 000 $ par an (Bureau of Labor Statistics, 28 janvier 2026). Mais une médiane cache de grands écarts : ce que rapporte un diplôme dépend de la filière, de l'établissement et de la dette. Leçon : avant d'emprunter, regardez les revenus de cette filière dans cet établissement, pas la moyenne."
+  }
+ },
+ "sources": [
+  "US Bureau of Labor Statistics, \"Usual Weekly Earnings of Wage and Salary Workers\", news release USDL-26-0119 (28 Jan 2026; 2025 annual averages, text and Table 9): https://www.bls.gov/news.release/archives/wkyeng_01282026.htm",
+  "Georgetown University Center on Education and the Workforce, \"Buyer Beware: First-Year Earnings and Debt for 37,000 College Majors at 4,400 Institutions\" (13 Oct 2020, updated 19 Aug 2024): https://cew.georgetown.edu/cew-reports/collegemajorroi/",
+  "US Department of Education, College Scorecard (field-of-study earnings by school): https://collegescorecard.ed.gov/"
+ ],
+ "thumbnail": {
+  "big": "+$774 A WEEK",
+  "line": "Is college worth it?",
+  "color": "gold"
+ },
+ "music": "audio/score.wav (synthesised by make_score.py: a felt piano, a warm pad, a soft upright-bass pulse and a brushed thud; darker in the catch, lifts in the lesson; a reading room's hum, air, a far wall clock and two page turns)",
+ "air": "Sat 9 Jan 2027 22:30 IST (Sat 9 Jan 2027, 12:00 pm ET)",
+ "photos": [],
+ "thumb_t": 1.6,
+ "thumb_cut": 1.0
+}

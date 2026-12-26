@@ -1,0 +1,125 @@
+{
+  "total_duration": 40.298,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$774 a week: how much more college grads earn than high-school grads.",
+      "vo": "Seven hundred seventy-four dollars a week: how much more college grads earn than high-school grads.",
+      "start": 0.3,
+      "end": 4.466,
+      "duration": 4.166
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's the median for full-time workers, in 2025.",
+      "vo": "That's the median for full-time workers, in twenty twenty-five.",
+      "start": 4.816,
+      "end": 7.647,
+      "duration": 2.831
+    },
+    {
+      "id": 3,
+      "scene": "T02_drawers",
+      "caption": "High-school grads, no college: $966 a week.",
+      "vo": "High-school grads, no college: nine hundred sixty-six dollars a week.",
+      "start": 8.097,
+      "end": 11.626,
+      "duration": 3.528
+    },
+    {
+      "id": 4,
+      "scene": "T02_drawers",
+      "caption": "A bachelor's degree or higher: $1,740.",
+      "vo": "A bachelor's degree or higher: one thousand, seven hundred forty.",
+      "start": 12.026,
+      "end": 15.001,
+      "duration": 2.976
+    },
+    {
+      "id": 5,
+      "scene": "T02_drawers",
+      "caption": "One card for every dollar. This is the gap.",
+      "vo": "One card for every dollar. This is the gap.",
+      "start": 15.401,
+      "end": 17.872,
+      "duration": 2.471
+    },
+    {
+      "id": 6,
+      "scene": "T02_drawers",
+      "caption": "Over a year, that's about $40,000.",
+      "vo": "Over a year, that's about forty thousand dollars.",
+      "start": 18.272,
+      "end": 20.566,
+      "duration": 2.294
+    },
+    {
+      "id": 7,
+      "scene": "T03_catch",
+      "caption": "But that's a median.",
+      "vo": "But that's a median.",
+      "start": 21.016,
+      "end": 22.162,
+      "duration": 1.145
+    },
+    {
+      "id": 8,
+      "scene": "T03_catch",
+      "caption": "The top quarter of high-school grads earn more than the bottom quarter of college grads.",
+      "vo": "The top quarter of high-school grads earn more than the bottom quarter of college grads.",
+      "start": 22.562,
+      "end": 25.849,
+      "duration": 3.287
+    },
+    {
+      "id": 9,
+      "scene": "T03_catch",
+      "caption": "Some degrees pay back fast. Some barely do.",
+      "vo": "Some degrees pay back fast. Some barely do.",
+      "start": 26.249,
+      "end": 28.768,
+      "duration": 2.519
+    },
+    {
+      "id": 10,
+      "scene": "T03_catch",
+      "caption": "It depends on the major, the school, and the debt.",
+      "vo": "It depends on the major, the school, and the debt.",
+      "start": 29.168,
+      "end": 31.33,
+      "duration": 2.162
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "Before you borrow, look up earnings for that field at that school.",
+      "vo": "Before you borrow, look up earnings for that field at that school.",
+      "start": 31.78,
+      "end": 34.874,
+      "duration": 3.094
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "The government's College Scorecard lists them.",
+      "vo": "The government's College Scorecard lists them.",
+      "start": 35.274,
+      "end": 37.267,
+      "duration": 1.993
+    },
+    {
+      "id": 13,
+      "scene": "T05_loop",
+      "caption": "So, is college worth it?",
+      "vo": "So, is college worth it?",
+      "start": 37.717,
+      "end": 39.098,
+      "duration": 1.381
+    }
+  ]
+}
