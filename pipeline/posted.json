@@ -2813,5 +2813,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "131_news_us_china_truce",
+    "video_id": "Cdsk8HAXTk8",
+    "url": "https://youtu.be/Cdsk8HAXTk8",
+    "title": "US-China Trade Truce Extended to July 2027: What It Means",
+    "uploaded_at": "2026-12-26T01:56:32Z",
+    "publish_at": "2026-12-27T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
