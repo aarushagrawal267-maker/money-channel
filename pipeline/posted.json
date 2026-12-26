@@ -2967,5 +2967,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "145_tax_bracket_myth",
+    "video_id": "nFs_XJY7SNk",
+    "url": "https://youtu.be/nFs_XJY7SNk",
+    "title": "Can a Raise Push You Into a Higher Tax Bracket? The Math",
+    "uploaded_at": "2026-12-26T16:53:11Z",
+    "publish_at": "2027-01-08T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
