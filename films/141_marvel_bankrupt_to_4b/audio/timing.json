@@ -1,0 +1,107 @@
+{
+  "total_duration": 40.32,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$4 billion: Disney's price for Marvel in 2009.",
+      "vo": "Four billion dollars: Disney's price for Marvel in two thousand nine.",
+      "start": 0.3,
+      "end": 3.426,
+      "duration": 3.126
+    },
+    {
+      "id": 2,
+      "scene": "T02_rewind",
+      "caption": "Rewind to the 1990s. Marvel piled up debt buying trading-card makers.",
+      "vo": "Rewind to the nineteen nineties. Marvel piled up debt buying trading-card makers.",
+      "start": 3.726,
+      "end": 7.919,
+      "duration": 4.192
+    },
+    {
+      "id": 3,
+      "scene": "T03_bankrupt",
+      "caption": "Then sales slumped. In 1996, it filed for bankruptcy.",
+      "vo": "Then sales slumped. In nineteen ninety-six, it filed for bankruptcy.",
+      "start": 8.219,
+      "end": 11.763,
+      "duration": 3.544
+    },
+    {
+      "id": 4,
+      "scene": "T04_rented",
+      "caption": "Its heroes were rented to other studios, for a small cut.",
+      "vo": "Its heroes were rented to other studios, for a small cut.",
+      "start": 12.213,
+      "end": 14.869,
+      "duration": 2.656
+    },
+    {
+      "id": 5,
+      "scene": "T05_loan",
+      "caption": "In 2005, it lined up a $525 million loan to make its own films.",
+      "vo": "In two thousand five, it lined up a five hundred twenty-five million dollar loan to make its own films.",
+      "start": 15.219,
+      "end": 19.597,
+      "duration": 4.378
+    },
+    {
+      "id": 6,
+      "scene": "T06_collateral",
+      "caption": "The collateral: film rights to ten characters.",
+      "vo": "The collateral: film rights to ten characters.",
+      "start": 19.997,
+      "end": 22.331,
+      "duration": 2.334
+    },
+    {
+      "id": 7,
+      "scene": "T07_flop",
+      "caption": "If films flopped, lenders could take those rights, not the company.",
+      "vo": "If films flopped, lenders could take those rights, not the company.",
+      "start": 22.631,
+      "end": 25.833,
+      "duration": 3.201
+    },
+    {
+      "id": 8,
+      "scene": "T08_ironman",
+      "caption": "Iron Man was added later, hitting theaters in 2008.",
+      "vo": "Iron Man was added later, hitting theaters in two thousand eight.",
+      "start": 26.283,
+      "end": 29.363,
+      "duration": 3.08
+    },
+    {
+      "id": 9,
+      "scene": "T09_disney",
+      "caption": "The next year, Disney agreed to buy Marvel and its 5,000-plus characters.",
+      "vo": "The next year, Disney agreed to buy Marvel and its five thousand-plus characters.",
+      "start": 29.713,
+      "end": 33.584,
+      "duration": 3.871
+    },
+    {
+      "id": 10,
+      "scene": "T10_lesson",
+      "caption": "Lesson: own your best asset. Don't rent it out cheap.",
+      "vo": "Lesson: own your best asset. Don't rent it out cheap.",
+      "start": 34.034,
+      "end": 36.719,
+      "duration": 2.685
+    },
+    {
+      "id": 11,
+      "scene": "T11_loop",
+      "caption": "That's how a bankrupt company ended up worth...",
+      "vo": "That's how a bankrupt company ended up worth...",
+      "start": 37.119,
+      "end": 39.12,
+      "duration": 2.001
+    }
+  ]
+}

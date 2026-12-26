@@ -1,0 +1,7 @@
+burst.ttf: Bangers Regular, Vernon Adams, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bangers/Bangers-Regular.ttf (burst lettering, the big figures, stamps, tags)
+letter.ttf: Shantell Sans, static instance wght 800 BNCE 0 INFM 0 SPAC 0 (made with fontTools instancer from ShantellSans[BNCE,INFM,SPAC,wght].ttf), Arrow Type / Shantell Martin, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/shantellsans/ShantellSans%5BBNCE,INFM,SPAC,wght%5D.ttf (narration and label lettering)
+letterm.ttf: Shantell Sans, static instance wght 600 (same variable font), SIL Open Font License 1.1 (spare weight, not used on screen)
+noteb.ttf: Roboto Condensed, static instance wght 700 (made with fontTools instancer from RobotoCondensed[wght].ttf), Google, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/robotocondensed/RobotoCondensed%5Bwght%5D.ttf (dates, sources, the fixed lines)
+notex.ttf: Roboto Condensed, static instance wght 800 (same variable font), SIL Open Font License 1.1 (the ten character names)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
