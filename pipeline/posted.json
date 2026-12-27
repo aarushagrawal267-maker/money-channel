@@ -3088,5 +3088,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "156_overdraft_17000_apr",
+    "video_id": "XMwGD5ldJIs",
+    "url": "https://youtu.be/XMwGD5ldJIs",
+    "title": "Overdraft Fees Explained: A $34 Fee Is 17,000% APR",
+    "uploaded_at": "2026-12-27T15:47:41Z",
+    "publish_at": "2027-01-12T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
