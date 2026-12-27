@@ -93,3 +93,4 @@ L029_debt_payoff            2027-01-11T23:30:00+05:30
 154_titan_jewellery_90_percent 2027-01-11T22:30:00+05:30
 155_net_worth_median_vs_average 2027-01-12T06:30:00+05:30
 156_overdraft_17000_apr      2027-01-12T18:30:00+05:30
+157_quibi_1_75_billion       2027-01-12T22:30:00+05:30

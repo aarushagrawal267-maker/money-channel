@@ -1,0 +1,159 @@
+{
+ "title": "Why Did Quibi Fail? $1.75 Billion, Shut Down in 6 Months",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Quibi raised $1.75 billion.",
+     "spoken": "Quibby raised one point seven five billion dollars.",
+     "hero": "frame 0, THE DARK STAGE: a soundstage floor at night seen from above; floor-paint words WHY DID / QUIBI FAIL? over the hero $1.75 / BILLION RAISED, a tape strip SHUT DOWN ABOUT 6 MONTHS AFTER LAUNCH, a clapperboard below",
+     "typed": "WHY DID · QUIBI FAIL? · $1.75 · BILLION RAISED · SHUT DOWN ABOUT 6 MONTHS AFTER LAUNCH · 2 ROUNDS, 2018 + 2020 · CRUNCHBASE NEWS, OCT 21, 2020",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "About six months after launch, it said it was shutting down.",
+     "spoken": "About six months after launch, it said it was shutting down.",
+     "hero": "the camera drops to the clapperboard: LAUNCHED APR 6, 2020 lights on 'launch', the sticks clap shut on 'shutting' and SHUTDOWN SAID OCT 21, 2020 lights; ≈ 6 MONTHS lands on 'six'; the founders' line on a tape strip beside it",
+     "typed": "PROD. QUIBI · LAUNCHED APR 6, 2020 · SHUTDOWN SAID OCT 21, 2020 · ≈ 6 MONTHS · “OUR FAILURE WAS NOT FOR LACK OF TRYING” · THE FOUNDERS' LETTER, OCT 21, 2020 (FORTUNE)",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_pitch",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The money came in two rounds, from backers like Disney and NBCUniversal.",
+     "spoken": "The money came in two rounds, from backers like Disney and NBC Universal.",
+     "hero": "TRUE SCALE: 1,750 film cans on the floor, one per $1 million: 1,000 roll in on 'two rounds' ($1 BILLION · 2018), 750 more on 'backers' ($750 MILLION · MAR 2020); label-maker tapes DISNEY, NBCUNIVERSAL, VIACOM",
+     "typed": "$1.75 BILLION, TO SCALE · 1 CAN = $1 MILLION · $1 BILLION · 2018 · $750 MILLION · MAR 2020 · DISNEY · NBCUNIVERSAL · VIACOM · AMONG ITS BACKERS (AP, OCT 22, 2020)",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "The pitch? Hollywood shows in 10-minute bites, made for phones.",
+     "spoken": "The pitch? Hollywood shows in ten-minute bites, made for phones.",
+     "hero": "a whip to a phone lying on the stage floor, playing a show; the play bar runs to 10:00; UP TO 10 MIN lands on 'ten'; MOBILE-FIRST in floor paint on 'phones'",
+     "typed": "MOBILE-FIRST · UP TO 10 MIN · 10:00 · EVERY EPISODE · TECHCRUNCH, MAR 4, 2020",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "It launched in April 2020, with big-name stars.",
+     "spoken": "It launched in April twenty twenty, with big-name stars.",
+     "hero": "LAUNCHED APR 6, 2020 on a tape strip (on 'April'); star-shaped spike-tape marks pop round the phone on 'stars': BIG-NAME STARS",
+     "typed": "LAUNCHED APR 6, 2020 · BIG-NAME STARS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_paid",
+   "lines": [
+    {
+     "id": 6,
+     "text": "But too few people paid.",
+     "spoken": "But too few people paid.",
+     "hero": "a whip to the tape bars: the price tag $4.99/MO WITH ADS · $7.99 WITHOUT; a long dashed tape bar, FIRST-YEAR GOAL 7.4M (reported), runs out on 'few'",
+     "typed": "TOO FEW PAID · $4.99/MO WITH ADS · $7.99 WITHOUT · FIRST-YEAR GOAL · 7.4M",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "By October, it reportedly had under half a million subscribers.",
+     "spoken": "By October, it reportedly had under half a million subscribers.",
+     "hero": "under it, on the same scale, the subscribers' bar: a stub of solid tape, ~450,000 lands on 'half' (~???,??? before); REPORTED · WSJ, VIA NEXT TV, NOV 3, 2020",
+     "typed": "~450,000 · SUBSCRIBERS AT THE SHUTDOWN · REPORTED · WSJ, VIA NEXT TV, NOV 3, 2020",
+     "gap_after": 0.35
+    },
+    {
+     "id": 8,
+     "text": "About $350 million was reportedly left to return to investors.",
+     "spoken": "About three hundred fifty million dollars was reportedly left to return to investors.",
+     "hero": "back to the 1,750 cans: 350 of them (the last 7 rows) light up and slide out on 'three'; ≈$350M LEFT TO RETURN lands; the other 1,400 go dim",
+     "typed": "≈$350M LEFT TO RETURN · REPORTED, OCT 2020 · THE INFORMATION, WSJ",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "On December 1, the app went dark.",
+     "spoken": "On December first, the app went dark.",
+     "hero": "a whip to the ghost light (a bare bulb in a cage on a stand): LAST DAY: DEC 1, 2020 on 'December'; on 'dark' every work light on the stage cuts out, only the ghost light stays on",
+     "typed": "LAST DAY: DEC 1, 2020",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_twist",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The twist? Short vertical video did take over.",
+     "spoken": "The twist? Short vertical video did take over.",
+     "hero": "back at the phone in the dark: its screen wakes with a vertical video feed swiping up, colour washing the floor",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "Just for free, on TikTok and YouTube Shorts:",
+     "spoken": "Just for free, on TikTok and YouTube Shorts:",
+     "hero": "FREE lands on 'free'; label-maker tapes TIKTOK (1B+ PEOPLE A MONTH · SEP 2021) and YOUTUBE SHORTS (200B+ VIEWS A DAY · JUN 2025) on their names",
+     "typed": "FREE · TIKTOK · 1B+ PEOPLE A MONTH · SEP 2021 · YOUTUBE SHORTS · 200B+ VIEWS A DAY · JUN 2025",
+     "gap_after": 0.1
+    },
+    {
+     "id": 12,
+     "text": "the format you're watching right now.",
+     "spoken": "the format you're watching right now.",
+     "hero": "the camera pushes into the phone: the feed's card is this film's own first frame in miniature; a tape arrow YOU ARE HERE",
+     "typed": "YOU ARE HERE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 13,
+     "text": "The lesson: money can't buy demand.",
+     "spoken": "The lesson: money can't buy demand.",
+     "hero": "a whip down the floor: MONEY CAN'T / BUY DEMAND in floor paint, the work lights coming back up",
+     "typed": "MONEY CAN'T · BUY DEMAND",
+     "gap_after": 0.3
+    },
+    {
+     "id": 14,
+     "text": "Test small before you spend big, because...",
+     "spoken": "Test small before you spend big, because...",
+     "hero": "one film can alone in a small taped square, TEST SMALL, gets a tick; a tape arrow to THEN SPEND BIG; then a whip back up the stage to the hook, exactly as at frame 0: the loop",
+     "typed": "TEST SMALL · THEN SPEND BIG",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Quibi raised $1.75 billion: Crunchbase News, Christine Hall, 'Quibi Is Shutting Down After Raising $1.75B In Funding', Oct 21, 2020, https://news.crunchbase.com/news/quibi-shutting-down/: 'In total, Quibi raked in $1.75 billion in funding in two rounds, according to Crunchbase data.' Also TechCrunch, Mar 4, 2020, https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches ('To date, Quibi has raised $1.75 billion.') and AP via PBS NewsHour, Oct 22, 2020, https://www.pbs.org/newshour/arts/short-video-app-quibi-shutting-down-just-months-after-launch ('raised $1.75 billion from investors'). On screen: $1.75 BILLION RAISED, '2 ROUNDS, 2018 + 2020 · CRUNCHBASE NEWS, OCT 21, 2020'.",
+  "About six months after launch, it said it was shutting down: launched Monday Apr 6, 2020 (CNBC, Todd Haselton, Apr 6, 2020, https://www.cnbc.com/2020/04/06/quibi-review-good-shows-but-too-many-ads.html: 'Quibi launched on Monday for iPhone and Android'; Business Insider via Yahoo News, Oct 23, 2020, https://www.yahoo.com/news/ill-fated-startup-quibi-went-155213190.html: 'Quibi launched on April 6'); shutdown announced Wednesday Oct 21, 2020 (NBC News, Oct 21, 2020, https://www.nbcnews.com/news/all/quibi-shutting-down-just-months-after-launching-n1244215: 'announced Wednesday ... that it will be shutting down'); AP, Oct 22, 2020: 'shutting down just six months after its early April launch'. Arithmetic (facts.py): Apr 6 -> Oct 21, 2020 = 198 days = 6.5 months ('about six months', shown '≈ 6 MONTHS'). The company's own position, shown small: the founders' letter 'Our failure was not for lack of trying' (Fortune, Robert Hackett, Oct 21, 2020, https://fortune.com/2020/10/21/quibi-calls-quits-our-failure-was-not-for-lack-of-trying/). No blame on named people; no founder is named.",
+  "The money came in two rounds, from backers like Disney and NBCUniversal: Crunchbase News, Oct 21, 2020, https://news.crunchbase.com/news/quibi-shutting-down/: 'The first was a $1 billion venture round in 2018 led by Madrone Capital Partners' and 'The second was a $750 million private equity round announced in March' [2020; TechCrunch, Mar 4, 2020: 'Quibi has closed on $750 million in new financing']. Backers: AP via PBS NewsHour, Oct 22, 2020, https://www.pbs.org/newshour/arts/short-video-app-quibi-shutting-down-just-months-after-launch: 'raised $1.75 billion from investors including Hollywood players Disney, NBCUniversal and Viacom'. TRUE SCALE on screen: 1,750 film cans, one per $1 million (1,000 + 750 = 1,750, asserted), 50 to a row.",
+  "The pitch? Hollywood shows in 10-minute bites, made for phones: TechCrunch, Jonathan Shieber, Mar 4, 2020, https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches: '8,500 episodes, which run no longer than 10 minutes'; NBC News, Oct 21, 2020: 'five- to 10-minute episodes'; AP, Oct 22, 2020: 'Short-video app ... Quibi, short for \"quick bites\"' (hence 'bites'); 'Hollywood players Disney, NBCUniversal and Viacom' among its investors. Said '10-minute bites' (episodes ran up to 10 minutes); shown 'UP TO 10 MIN'. The phone and its show on screen are a generic illustration (no real show, no logo). MOBILE-FIRST: Fortune, Oct 21, 2020, https://fortune.com/2020/10/21/quibi-calls-quits-our-failure-was-not-for-lack-of-trying/ ('reversing its mobile-first approach').",
+  "It launched in April 2020, with big-name stars: CNBC, Apr 6, 2020 (launched Monday Apr 6, 2020); NBC News, Oct 21, 2020: 'producers and stars such as LeBron James, Jennifer Lopez, Steven Spielberg, Kevin Hart and Chrissy Teigen'; Deadline, Dec 1, 2020: 'the six-month-old star-studded mobile subscription-video platform'. No star is named or pictured. The launch is mentioned neutrally (no pandemic figures).",
+  "But too few people paid: price on screen from CNBC, Apr 6, 2020, https://www.cnbc.com/2020/04/06/quibi-review-good-shows-but-too-many-ads.html: 'After that, it costs $4.99 per month, or $7.99 without ads.' First-year goal (REPORTED): Next TV, Daniel Frankel, Nov 3, 2020, reporting The Wall Street Journal, https://www.nexttv.com/news/quibi-autopsy-service-had-only-450000-paid-users-when-katzenberg-shut-it-down: 'first-year goal of 7.4 million paid subscribers'.",
+  "By October, it reportedly had under half a million subscribers: REPORTED (second-hand; AP: 'Quibi doesn't release subscriber figures'). Next TV, Nov 3, 2020, reporting The Wall Street Journal, https://www.nexttv.com/news/quibi-autopsy-service-had-only-450000-paid-users-when-katzenberg-shut-it-down: 'Quibi had only around 450,000 subscribers at the time it announced its shuttering'. Deadline, Dec 1, 2020, https://www.yahoo.com/news/quibi-last-day-december-1-225446874.html: 'the Quibi app's 500,000 or so sign-ups'. Said 'under half a million'; shown '~450,000 · REPORTED · WSJ, VIA NEXT TV, NOV 3, 2020'. TRUE SCALE: the subscribers' tape bar is 450,000 / 7,400,000 = 6.1% of the goal bar's length (asserted). The brief's lead (Business Insider via Yahoo) does NOT contain the 500,000 figure: CHANGED to these sources.",
+  "About $350 million was reportedly left to return to investors: REPORTED (second-hand). NBC News, Oct 21, 2020, https://www.nbcnews.com/news/all/quibi-shutting-down-just-months-after-launching-n1244215: 'Quibi was reported to be returning $350 million of the $1.75 billion it raised from investors.' TechCrunch, Oct 21, 2020, https://techcrunch.com/2020/10/21/quibi-is-dead (citing The Information): 'Quibi will have $350 million left to return to shareholders.' Next TV, Nov 3, 2020 (WSJ): 'About $350 million will be returned to the company's earliest investors'. On screen: 350 of the 1,750 cans (350/1,750 = 20%, asserted), '≈$350M LEFT TO RETURN · REPORTED, OCT 2020 · THE INFORMATION, WSJ'.",
+  "On December 1, the app went dark: Deadline (Dominic Patten, Dade Hayes) via Yahoo, Dec 1, 2020, https://www.yahoo.com/news/quibi-last-day-december-1-225446874.html: Quibi's statement 'We anticipate that the service will end streaming on or about December 1, 2020'; 'Quibi has declared that December 1 will be its \"last day of service.\"'; 'expected to go fully dark by today, December 1'. On screen: LAST DAY: DEC 1, 2020.",
+  "The twist? Short vertical video did take over: YouTube Official Blog, Neal Mohan, Jun 18, 2025, https://blog.youtube/news-and-events/neal-mohan-cannes-2025/: 'YouTube Shorts are now averaging over 200 billion daily views!'; TikTok Newsroom, 'Thanks a billion!', Sep 27, 2021, https://newsroom.tiktok.com/en-us/1-billion-people-on-tiktok: 'More than 1 billion people around the world now come to TikTok every month'. The feed on the phone is a generic illustration (no logos).",
+  "Just for free, on TikTok and YouTube Shorts: both are free to watch (ad-supported). On screen: TIKTOK · 1B+ PEOPLE A MONTH · SEP 2021 (TikTok Newsroom, Sep 27, 2021) and YOUTUBE SHORTS · 200B+ VIEWS A DAY · JUN 2025 (YouTube Official Blog, Jun 18, 2025). Brand names typed in plain type, no logos.",
+  "the format you're watching right now: this video is a YouTube Short (vertical). The phone's feed shows this film's own first frame in miniature.",
+  "The lesson: money can't buy demand: the channel's lesson, drawn from the story above (the reported ~450,000 subscribers against a reported 7.4 million first-year goal, after $1.75 billion raised). For education only, not financial advice (on screen and in the description).",
+  "Test small before you spend big, because...: the channel's lesson. The line loops into line 1 ('because Quibi raised $1.75 billion ...').",
+  "Not used: the 90-day free trial, Sensor Tower's 9.6 million installs (AP), Kantar's household estimates, the Verge's ~8% trial conversion, the founders' names, the stars' names, the sale of the content library to Roku (2021), and The Information's 400,000-500,000 range (early October 2020)."
+ ]
+}

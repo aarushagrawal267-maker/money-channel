@@ -1,0 +1,134 @@
+{
+  "total_duration": 41.746,
+  "lead_in": 0.3,
+  "tail_out": 0.9,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Quibi raised $1.75 billion.",
+      "vo": "Quibby raised one point seven five billion dollars.",
+      "start": 0.3,
+      "end": 2.952,
+      "duration": 2.652
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "About six months after launch, it said it was shutting down.",
+      "vo": "About six months after launch, it said it was shutting down.",
+      "start": 3.252,
+      "end": 5.663,
+      "duration": 2.41
+    },
+    {
+      "id": 3,
+      "scene": "T02_pitch",
+      "caption": "The money came in two rounds, from backers like Disney and NBCUniversal.",
+      "vo": "The money came in two rounds, from backers like Disney and NBC Universal.",
+      "start": 6.013,
+      "end": 9.559,
+      "duration": 3.546
+    },
+    {
+      "id": 4,
+      "scene": "T02_pitch",
+      "caption": "The pitch? Hollywood shows in 10-minute bites, made for phones.",
+      "vo": "The pitch? Hollywood shows in ten-minute bites, made for phones.",
+      "start": 9.909,
+      "end": 13.54,
+      "duration": 3.632
+    },
+    {
+      "id": 5,
+      "scene": "T02_pitch",
+      "caption": "It launched in April 2020, with big-name stars.",
+      "vo": "It launched in April twenty twenty, with big-name stars.",
+      "start": 13.84,
+      "end": 16.629,
+      "duration": 2.788
+    },
+    {
+      "id": 6,
+      "scene": "T03_paid",
+      "caption": "But too few people paid.",
+      "vo": "But too few people paid.",
+      "start": 17.029,
+      "end": 18.921,
+      "duration": 1.893
+    },
+    {
+      "id": 7,
+      "scene": "T03_paid",
+      "caption": "By October, it reportedly had under half a million subscribers.",
+      "vo": "By October, it reportedly had under half a million subscribers.",
+      "start": 19.171,
+      "end": 22.445,
+      "duration": 3.274
+    },
+    {
+      "id": 8,
+      "scene": "T03_paid",
+      "caption": "About $350 million was reportedly left to return to investors.",
+      "vo": "About three hundred fifty million dollars was reportedly left to return to investors.",
+      "start": 22.795,
+      "end": 26.673,
+      "duration": 3.877
+    },
+    {
+      "id": 9,
+      "scene": "T03_paid",
+      "caption": "On December 1, the app went dark.",
+      "vo": "On December first, the app went dark.",
+      "start": 27.023,
+      "end": 28.766,
+      "duration": 1.743
+    },
+    {
+      "id": 10,
+      "scene": "T04_twist",
+      "caption": "The twist? Short vertical video did take over.",
+      "vo": "The twist? Short vertical video did take over.",
+      "start": 29.216,
+      "end": 32.021,
+      "duration": 2.805
+    },
+    {
+      "id": 11,
+      "scene": "T04_twist",
+      "caption": "Just for free, on TikTok and YouTube Shorts:",
+      "vo": "Just for free, on TikTok and YouTube Shorts:",
+      "start": 32.271,
+      "end": 34.587,
+      "duration": 2.316
+    },
+    {
+      "id": 12,
+      "scene": "T04_twist",
+      "caption": "the format you're watching right now.",
+      "vo": "the format you're watching right now.",
+      "start": 34.687,
+      "end": 36.095,
+      "duration": 1.408
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "The lesson: money can't buy demand.",
+      "vo": "The lesson: money can't buy demand.",
+      "start": 36.495,
+      "end": 38.271,
+      "duration": 1.776
+    },
+    {
+      "id": 14,
+      "scene": "T05_lesson",
+      "caption": "Test small before you spend big, because...",
+      "vo": "Test small before you spend big, because...",
+      "start": 38.571,
+      "end": 40.846,
+      "duration": 2.275
+    }
+  ]
+}
