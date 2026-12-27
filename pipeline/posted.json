@@ -3044,5 +3044,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "152_negative_equity_car_loan",
+    "video_id": "mNHNmNGorV0",
+    "url": "https://youtu.be/mNHNmNGorV0",
+    "title": "Underwater on Your Car Loan? 29.1% of Trade-Ins Are",
+    "uploaded_at": "2026-12-27T02:17:24Z",
+    "publish_at": "2027-01-11T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
