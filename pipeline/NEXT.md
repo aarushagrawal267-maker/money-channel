@@ -242,3 +242,13 @@
 - L029 debt payoff finished and uploaded 26 Dec (mytcnh3Hhes, private, public Mon 11 Jan 23:30 IST, 8:09, thumbnail set). All remakes with old research are now done. News Short 131 (Sun 27 Dec 22:30 IST) started; a Trend Researcher is picking new Short topics for Mon 4 Jan onward. Next longs: the 5 planned topics with no old spec (fresh research allowed by AUTOPILOT), first for Wed 13 Jan.
 - News Short 131 US-China truce uploaded 26 Dec (Cdsk8HAXTk8, private, public Sun 27 Dec 22:30 IST). New Shorts 132-151 planned for 4-10 Jan (pipeline/topics/new_shorts_2027-01.json); 132 New Coke started. Briefs: python3 pipeline/briefs/make_brief.py NUM (looks list: pipeline/briefs/looks_used.txt, add each new look).
 - Schedule lines: use printf '%-28s %s\n' (with a space): a 28-character id ran into its date once (133) and the upload skipped it.
+- 26-27 Dec: Shorts 148 Ambassador (Sat 9 Jan 18:30), 149 degree earnings (Sat 22:30), 150 Buffett Coke (Sun 10 Jan
+  06:30), 151 Sensex (Sun 18:30; line 7 re-voiced to "dipped below 80,000 more than once"), 152 negative equity car
+  loan (Mon 11 Jan 18:30) made, reviewed, uploaded. 32 more new topics researched and planned as 153-191 for 11-24 Jan
+  (planned_id/planned_slot_ist in pipeline/topics/new_shorts_2027-01.json; reserves: rupee_1947_myth,
+  cost_of_raising_child). News Shorts take ids 192+ (Sun 3, 10, 17, 24 Jan 22:30, made each Saturday).
+- L030 UPI long (fresh research, b1af7e9; airs Wed 13 Jan 23:30 IST) stage 1 started 27 Dec. Order from here, one film
+  agent at a time: L030 stage 1 -> Short 153 -> stage 2 -> 154 -> stage 3 -> 155 -> stage 4. Before L030's final
+  render, re-check the 0.4% UPI fee status and the 30% market-cap deadline (FEE_STATUS / STATUS_AS_OF in facts.py).
+  Next longs after L030: Fri 15 Jan and Mon 18 Jan from L011 Buffett, L008 stock market, L012 Nokia, L013 Dhirubhai
+  (each needs a fresh research step like L030's).
