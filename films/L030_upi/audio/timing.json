@@ -1,0 +1,926 @@
+{
+  "total_duration": 470.198,
+  "lead_in": 0.4,
+  "tail_out": 8.158,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cash_country",
+      "caption": "India now makes about 9,500 payments a second, on average.",
+      "vo": "India now makes about nine thousand five hundred payments a second, on average.",
+      "start": 0.4,
+      "end": 4.272,
+      "duration": 3.872
+    },
+    {
+      "id": 2,
+      "scene": "T01_cash_country",
+      "caption": "Nearly nine in ten of its digital payments run on one system: UPI.",
+      "vo": "Nearly nine in ten of its digital payments run on one system: U-P-I.",
+      "start": 5.252,
+      "end": 9.987,
+      "duration": 4.735
+    },
+    {
+      "id": 3,
+      "scene": "T01_cash_country",
+      "caption": "And for the person paying, it's free.",
+      "vo": "And for the person paying, it's free.",
+      "start": 10.767,
+      "end": 12.83,
+      "duration": 2.062
+    },
+    {
+      "id": 4,
+      "scene": "T01_cash_country",
+      "caption": "In March 2016, the whole country had 13.9 lakh card machines.",
+      "vo": "In March twenty sixteen, the whole country had thirteen point nine lakh card machines.",
+      "start": 13.81,
+      "end": 17.995,
+      "duration": 4.186
+    },
+    {
+      "id": 5,
+      "scene": "T01_cash_country",
+      "caption": "By September 2026, there were 88.6 crore UPI QR codes.",
+      "vo": "By September twenty twenty-six, there were eighty-eight point six crore U-P-I Q-R codes.",
+      "start": 18.775,
+      "end": 23.969,
+      "duration": 5.193
+    },
+    {
+      "id": 6,
+      "scene": "T01_cash_country",
+      "caption": "More than 600 for every card machine of 2016.",
+      "vo": "More than six hundred for every card machine of twenty sixteen.",
+      "start": 24.749,
+      "end": 27.554,
+      "duration": 2.806
+    },
+    {
+      "id": 7,
+      "scene": "T01_cash_country",
+      "caption": "How did a country that ran on cash get here, in ten years?",
+      "vo": "How did a country that ran on cash get here, in ten years?",
+      "start": 28.534,
+      "end": 31.545,
+      "duration": 3.011
+    },
+    {
+      "id": 8,
+      "scene": "T01_cash_country",
+      "caption": "This is how it works, why it took off, and where it can crack.",
+      "vo": "This is how it works, why it took off, and where it can crack.",
+      "start": 32.325,
+      "end": 35.197,
+      "duration": 2.872
+    },
+    {
+      "id": 9,
+      "scene": "T01_cash_country",
+      "caption": "And if it's free, who pays the bill?",
+      "vo": "And if it's free, who pays the bill?",
+      "start": 35.977,
+      "end": 37.908,
+      "duration": 1.931
+    },
+    {
+      "id": 10,
+      "scene": "T01_cash_country",
+      "caption": "Ten years ago, India ran on cash.",
+      "vo": "Ten years ago, India ran on cash.",
+      "start": 39.008,
+      "end": 41.013,
+      "duration": 2.005
+    },
+    {
+      "id": 11,
+      "scene": "T01_cash_country",
+      "caption": "In the year to March 2016, nearly nine in ten debit-card uses were cash withdrawals at ATMs.",
+      "vo": "In the year to March twenty sixteen, nearly nine in ten debit card uses were cash withdrawals at ATMs.",
+      "start": 41.793,
+      "end": 46.924,
+      "duration": 5.13
+    },
+    {
+      "id": 12,
+      "scene": "T01_cash_country",
+      "caption": "Card transactions per person: 6.7 in India. In China, 14.4.",
+      "vo": "Card transactions per person: six point seven in India. In China, fourteen point four.",
+      "start": 47.704,
+      "end": 52.414,
+      "duration": 4.71
+    },
+    {
+      "id": 13,
+      "scene": "T01_cash_country",
+      "caption": "Bank transfers by NEFT moved in batches, only in banking hours.",
+      "vo": "Bank transfers by N-E-F-T moved in batches, only in banking hours.",
+      "start": 53.394,
+      "end": 57.138,
+      "duration": 3.744
+    },
+    {
+      "id": 14,
+      "scene": "T01_cash_country",
+      "caption": "A faster system, IMPS, carried about 22 crore transfers in that whole year.",
+      "vo": "A faster system, I-M-P-S, carried about twenty-two crore transfers in that whole year.",
+      "start": 57.918,
+      "end": 63.484,
+      "duration": 5.566
+    },
+    {
+      "id": 15,
+      "scene": "T01_cash_country",
+      "caption": "Today, UPI handles that many in about six and a half hours.",
+      "vo": "Today, U-P-I handles that many in about six and a half hours.",
+      "start": 64.264,
+      "end": 67.833,
+      "duration": 3.569
+    },
+    {
+      "id": 16,
+      "scene": "T01_cash_country",
+      "caption": "The banks had an umbrella body for payments: NPCI, a not-for-profit set up in December 2008.",
+      "vo": "The banks had an umbrella body for payments: N-P-C-I, a not-for-profit set up in December two thousand eight.",
+      "start": 68.813,
+      "end": 73.829,
+      "duration": 5.017
+    },
+    {
+      "id": 17,
+      "scene": "T01_cash_country",
+      "caption": "Its next idea would connect every app to every bank. At first, it was barely a trickle.",
+      "vo": "Its next idea would connect every app to every bank. At first, it was barely a trickle.",
+      "start": 74.609,
+      "end": 79.073,
+      "duration": 4.464
+    },
+    {
+      "id": 18,
+      "scene": "T02_one_address",
+      "caption": "The idea: give every bank account an address, a bit like an email.",
+      "vo": "The idea: give every bank account an address, a bit like an email.",
+      "start": 81.873,
+      "end": 85.086,
+      "duration": 3.213
+    },
+    {
+      "id": 19,
+      "scene": "T02_one_address",
+      "caption": "Something like name@bank: a UPI ID.",
+      "vo": "Something like name at bank: a U-P-I I-D.",
+      "start": 85.866,
+      "end": 88.737,
+      "duration": 2.871
+    },
+    {
+      "id": 20,
+      "scene": "T02_one_address",
+      "caption": "Any app can pay any address, at any bank.",
+      "vo": "Any app can pay any address, at any bank.",
+      "start": 89.717,
+      "end": 92.386,
+      "duration": 2.669
+    },
+    {
+      "id": 21,
+      "scene": "T02_one_address",
+      "caption": "You can push money to someone, or send a request that they approve.",
+      "vo": "You can push money to someone, or send a request that they approve.",
+      "start": 93.166,
+      "end": 96.028,
+      "duration": 2.862
+    },
+    {
+      "id": 22,
+      "scene": "T02_one_address",
+      "caption": "The IMF's word for it: interoperability.",
+      "vo": "The I-M-F's word for it: interoperability.",
+      "start": 96.808,
+      "end": 99.493,
+      "duration": 2.685
+    },
+    {
+      "id": 23,
+      "scene": "T02_one_address",
+      "caption": "The money doesn't sit in the app. It stays in your bank account.",
+      "vo": "The money doesn't sit in the app. It stays in your bank account.",
+      "start": 100.473,
+      "end": 103.637,
+      "duration": 3.164
+    },
+    {
+      "id": 24,
+      "scene": "T02_one_address",
+      "caption": "And one app can reach several of your bank accounts.",
+      "vo": "And one app can reach several of your bank accounts.",
+      "start": 104.417,
+      "end": 106.69,
+      "duration": 2.273
+    },
+    {
+      "id": 25,
+      "scene": "T02_one_address",
+      "caption": "Each payment needs your phone and your PIN: two-factor authentication.",
+      "vo": "Each payment needs your phone and your PIN: two factor authentication.",
+      "start": 107.67,
+      "end": 110.995,
+      "duration": 3.325
+    },
+    {
+      "id": 26,
+      "scene": "T02_one_address",
+      "caption": "Or skip the address, and scan a QR code.",
+      "vo": "Or skip the address, and scan a Q-R code.",
+      "start": 111.775,
+      "end": 114.2,
+      "duration": 2.425
+    },
+    {
+      "id": 27,
+      "scene": "T02_one_address",
+      "caption": "Underneath, it runs on IMPS, the faster system the banks already had.",
+      "vo": "Underneath, it runs on I-M-P-S, the faster system the banks already had.",
+      "start": 115.18,
+      "end": 119.733,
+      "duration": 4.553
+    },
+    {
+      "id": 28,
+      "scene": "T02_one_address",
+      "caption": "It's one layer of what's called India Stack: identity, payments and data.",
+      "vo": "It's one layer of what's called India Stack: identity, payments and data.",
+      "start": 120.513,
+      "end": 124.563,
+      "duration": 4.05
+    },
+    {
+      "id": 29,
+      "scene": "T02_one_address",
+      "caption": "Today, an Aadhaar face check can even help you set your PIN.",
+      "vo": "Today, an Aadhaar face check can even help you set your PIN.",
+      "start": 125.343,
+      "end": 128.629,
+      "duration": 3.286
+    },
+    {
+      "id": 30,
+      "scene": "T02_one_address",
+      "caption": "A pilot began on 11 April 2016, with 21 banks.",
+      "vo": "A pilot began on the eleventh of April, twenty sixteen, with twenty-one banks.",
+      "start": 129.609,
+      "end": 133.558,
+      "duration": 3.949
+    },
+    {
+      "id": 31,
+      "scene": "T02_one_address",
+      "caption": "It opened to the public on 25 August 2016.",
+      "vo": "It opened to the public on the twenty-fifth of August.",
+      "start": 134.338,
+      "end": 136.496,
+      "duration": 2.158
+    },
+    {
+      "id": 32,
+      "scene": "T02_one_address",
+      "caption": "In its first month: about 90,000 payments, as reported.",
+      "vo": "In its first month: about ninety thousand payments, as reported.",
+      "start": 137.276,
+      "end": 140.339,
+      "duration": 3.062
+    },
+    {
+      "id": 33,
+      "scene": "T02_one_address",
+      "caption": "Eleven days after the launch, on 5 September, Jio switched on.",
+      "vo": "Eleven days after the launch, on the fifth of September, Jio switched on.",
+      "start": 141.319,
+      "end": 144.708,
+      "duration": 3.39
+    },
+    {
+      "id": 34,
+      "scene": "T02_one_address",
+      "caption": "The IMF says a new network's entry that year cut the cost of mobile data by 90%.",
+      "vo": "The I-M-F says a new network's entry that year cut the cost of mobile data by ninety percent.",
+      "start": 145.488,
+      "end": 150.024,
+      "duration": 4.535
+    },
+    {
+      "id": 35,
+      "scene": "T02_one_address",
+      "caption": "Then came 8 November 2016.",
+      "vo": "Then came the eighth of November, twenty sixteen.",
+      "start": 151.004,
+      "end": 153.241,
+      "duration": 2.237
+    },
+    {
+      "id": 36,
+      "scene": "T03_shock_and_spark",
+      "caption": "Notes worth nearly 86% of the cash in circulation stopped being legal tender.",
+      "vo": "Notes worth nearly eighty-six percent of the cash in circulation stopped being legal tender.",
+      "start": 156.041,
+      "end": 160.345,
+      "duration": 4.304
+    },
+    {
+      "id": 37,
+      "scene": "T03_shock_and_spark",
+      "caption": "It was called demonetisation.",
+      "vo": "It was called demonetisation.",
+      "start": 161.125,
+      "end": 163.019,
+      "duration": 1.894
+    },
+    {
+      "id": 38,
+      "scene": "T03_shock_and_spark",
+      "caption": "That month, India had about 15.9 lakh card machines.",
+      "vo": "That month, India had about fifteen point nine lakh card machines.",
+      "start": 163.999,
+      "end": 167.545,
+      "duration": 3.546
+    },
+    {
+      "id": 39,
+      "scene": "T03_shock_and_spark",
+      "caption": "The IMF says the shock pushed many people to try digital payments.",
+      "vo": "The I-M-F says the shock pushed many people to try digital payments.",
+      "start": 168.525,
+      "end": 172.039,
+      "duration": 3.514
+    },
+    {
+      "id": 40,
+      "scene": "T03_shock_and_spark",
+      "caption": "And more and more of them chose UPI, the one that worked across banks.",
+      "vo": "And more and more of them chose U-P-I, the one that worked across banks.",
+      "start": 172.819,
+      "end": 177.117,
+      "duration": 4.299
+    },
+    {
+      "id": 41,
+      "scene": "T03_shock_and_spark",
+      "caption": "UPI went from about 3 lakh payments in November to about 20 lakh in December, as reported.",
+      "vo": "U-P-I went from about three lakh payments in November to about twenty lakh in December, as reported.",
+      "start": 177.897,
+      "end": 183.152,
+      "duration": 5.254
+    },
+    {
+      "id": 42,
+      "scene": "T03_shock_and_spark",
+      "caption": "That December, a government app called BHIM arrived.",
+      "vo": "That December, a government app called Bheem arrived.",
+      "start": 183.932,
+      "end": 186.574,
+      "duration": 2.643
+    },
+    {
+      "id": 43,
+      "scene": "T03_shock_and_spark",
+      "caption": "By January 2017: about 42 lakh.",
+      "vo": "By January twenty seventeen: about forty-two lakh.",
+      "start": 187.354,
+      "end": 189.827,
+      "duration": 2.473
+    },
+    {
+      "id": 44,
+      "scene": "T03_shock_and_spark",
+      "caption": "Cheap data, a phone, and one address for every bank.",
+      "vo": "Cheap data, a phone, and one address for every bank.",
+      "start": 190.807,
+      "end": 193.538,
+      "duration": 2.731
+    },
+    {
+      "id": 45,
+      "scene": "T03_shock_and_spark",
+      "caption": "Then a rule made it free for shops too.",
+      "vo": "Then a rule made it free for shops too.",
+      "start": 194.518,
+      "end": 196.57,
+      "duration": 2.052
+    },
+    {
+      "id": 46,
+      "scene": "T03_shock_and_spark",
+      "caption": "From January 2020, the law set the shop fee on UPI and RuPay debit cards to zero.",
+      "vo": "From January twenty twenty, the law set the shop fee on U-P-I and Roo-pay debit cards to zero.",
+      "start": 197.35,
+      "end": 202.291,
+      "duration": 4.941
+    },
+    {
+      "id": 47,
+      "scene": "T03_shock_and_spark",
+      "caption": "That fee, the MDR, had been up to 0.3% on UPI, and up to 0.9% on debit cards.",
+      "vo": "That fee, the M-D-R, had been up to point three percent on U-P-I, and up to point nine percent on debit cards.",
+      "start": 203.071,
+      "end": 208.868,
+      "duration": 5.797
+    },
+    {
+      "id": 48,
+      "scene": "T03_shock_and_spark",
+      "caption": "Free to pay. Free to accept. So how fast can a free thing grow?",
+      "vo": "Free to pay. Free to accept. So how fast can a free thing grow?",
+      "start": 209.848,
+      "end": 213.277,
+      "duration": 3.429
+    },
+    {
+      "id": 49,
+      "scene": "T04_the_curve",
+      "caption": "One billion payments a month: first reached about three years in.",
+      "vo": "One billion payments a month: first reached about three years in.",
+      "start": 216.077,
+      "end": 219.2,
+      "duration": 3.124
+    },
+    {
+      "id": 50,
+      "scene": "T04_the_curve",
+      "caption": "Five billion in March 2022.",
+      "vo": "Five billion in March twenty twenty-two.",
+      "start": 219.98,
+      "end": 222.159,
+      "duration": 2.179
+    },
+    {
+      "id": 51,
+      "scene": "T04_the_curve",
+      "caption": "That year, ACI Worldwide counted India at 46% of the world's real-time payments.",
+      "vo": "That year, A-C-I Worldwide counted India at forty-six percent of the world's real-time payments.",
+      "start": 222.939,
+      "end": 227.931,
+      "duration": 4.992
+    },
+    {
+      "id": 52,
+      "scene": "T04_the_curve",
+      "caption": "In February 2023, UPI linked up with Singapore's PayNow.",
+      "vo": "In February twenty twenty-three, U-P-I linked up with Singapore's PayNow.",
+      "start": 228.911,
+      "end": 233.377,
+      "duration": 4.466
+    },
+    {
+      "id": 53,
+      "scene": "T04_the_curve",
+      "caption": "Ten billion a month by August 2023. That year, ACI's figure for India was 49%.",
+      "vo": "Ten billion a month by August twenty twenty-three. That year, A-C-I's figure for India was forty-nine percent.",
+      "start": 234.157,
+      "end": 239.656,
+      "duration": 5.499
+    },
+    {
+      "id": 54,
+      "scene": "T04_the_curve",
+      "caption": "Twenty billion in August 2025: nearly double, in two years.",
+      "vo": "Twenty billion in August twenty twenty-five: nearly double, in two years.",
+      "start": 240.436,
+      "end": 244.415,
+      "duration": 3.98
+    },
+    {
+      "id": 55,
+      "scene": "T04_the_curve",
+      "caption": "Then a record, in October 2026: over 25 billion, as reported.",
+      "vo": "Then a record, in October twenty twenty-six: over twenty-five billion, as reported.",
+      "start": 245.395,
+      "end": 249.565,
+      "duration": 4.169
+    },
+    {
+      "id": 56,
+      "scene": "T04_the_curve",
+      "caption": "In November: 24.72 billion payments, worth over \u20b931 lakh crore.",
+      "vo": "In November: twenty-four point seven two billion payments, worth over thirty-one lakh crore rupees.",
+      "start": 250.345,
+      "end": 255.431,
+      "duration": 5.087
+    },
+    {
+      "id": 57,
+      "scene": "T04_the_curve",
+      "caption": "More than 800 million payments a day.",
+      "vo": "More than eight hundred million payments a day.",
+      "start": 256.211,
+      "end": 258.326,
+      "duration": 2.114
+    },
+    {
+      "id": 58,
+      "scene": "T04_the_curve",
+      "caption": "From its first financial year to its tenth, yearly volume grew more than 13,000 times.",
+      "vo": "From its first financial year to its tenth, yearly volume grew more than thirteen thousand times.",
+      "start": 259.306,
+      "end": 263.912,
+      "duration": 4.606
+    },
+    {
+      "id": 59,
+      "scene": "T04_the_curve",
+      "caption": "Its value, more than 4,000 times.",
+      "vo": "Its value, more than four thousand times.",
+      "start": 264.692,
+      "end": 266.679,
+      "duration": 1.987
+    },
+    {
+      "id": 60,
+      "scene": "T04_the_curve",
+      "caption": "Banks on board went from 21 to 741.",
+      "vo": "Banks on board went from twenty-one to seven hundred and forty-one.",
+      "start": 267.659,
+      "end": 270.265,
+      "duration": 2.606
+    },
+    {
+      "id": 61,
+      "scene": "T04_the_curve",
+      "caption": "About 55 crore users have signed up: about 40 payments a month each.",
+      "vo": "About fifty-five crore users have signed up: about forty payments a month each.",
+      "start": 271.045,
+      "end": 274.983,
+      "duration": 3.938
+    },
+    {
+      "id": 62,
+      "scene": "T04_the_curve",
+      "caption": "And payments got smaller as they got more common.",
+      "vo": "And payments got smaller as they got more common.",
+      "start": 275.963,
+      "end": 278.498,
+      "duration": 2.535
+    },
+    {
+      "id": 63,
+      "scene": "T04_the_curve",
+      "caption": "The average payment fell from about \u20b93,900 to about \u20b91,260.",
+      "vo": "The average payment fell from about three thousand nine hundred rupees to about twelve hundred and sixty.",
+      "start": 279.278,
+      "end": 283.581,
+      "duration": 4.303
+    },
+    {
+      "id": 64,
+      "scene": "T04_the_curve",
+      "caption": "86% of payments to shops are under \u20b9500: the kirana store, the vegetable cart, the tea stall.",
+      "vo": "Eighty-six percent of payments to shops are under five hundred rupees: the kirana store, the vegetable cart, the tea stall.",
+      "start": 284.361,
+      "end": 290.469,
+      "duration": 6.108
+    },
+    {
+      "id": 65,
+      "scene": "T04_the_curve",
+      "caption": "Yet by value, it's under a tenth. The biggest sums still move through RTGS.",
+      "vo": "Yet by value, it's under a tenth. The biggest sums still move through R-T-G-S.",
+      "start": 291.449,
+      "end": 296.247,
+      "duration": 4.798
+    },
+    {
+      "id": 66,
+      "scene": "T04_the_curve",
+      "caption": "And it's now live in 11 countries.",
+      "vo": "And it's now live in eleven countries.",
+      "start": 297.027,
+      "end": 298.804,
+      "duration": 1.777
+    },
+    {
+      "id": 67,
+      "scene": "T04_the_curve",
+      "caption": "Billions of payments a month, free to the payer. So who pays the bill?",
+      "vo": "Billions of payments a month, free to the payer. So who pays the bill?",
+      "start": 299.784,
+      "end": 303.418,
+      "duration": 3.635
+    },
+    {
+      "id": 68,
+      "scene": "T05_who_pays",
+      "caption": "Running UPI isn't free: servers, fraud checks, bank support.",
+      "vo": "Running U-P-I isn't free: servers, fraud checks, bank support.",
+      "start": 306.218,
+      "end": 309.779,
+      "duration": 3.561
+    },
+    {
+      "id": 69,
+      "scene": "T05_who_pays",
+      "caption": "Industry estimates cited by NPCI put the cost at around \u20b920,000 crore a year.",
+      "vo": "Industry estimates cited by N-P-C-I put the cost at around twenty thousand crore rupees a year.",
+      "start": 310.559,
+      "end": 316.273,
+      "duration": 5.713
+    },
+    {
+      "id": 70,
+      "scene": "T05_who_pays",
+      "caption": "That's about \u20b955 crore a day.",
+      "vo": "That's about fifty-five crore rupees a day.",
+      "start": 317.053,
+      "end": 319.011,
+      "duration": 1.958
+    },
+    {
+      "id": 71,
+      "scene": "T05_who_pays",
+      "caption": "The government pays an incentive on small payments.",
+      "vo": "The government pays an incentive on small payments.",
+      "start": 319.991,
+      "end": 322.171,
+      "duration": 2.18
+    },
+    {
+      "id": 72,
+      "scene": "T05_who_pays",
+      "caption": "Reported payouts more than doubled in two years.",
+      "vo": "Reported payouts more than doubled in two years.",
+      "start": 322.951,
+      "end": 325.12,
+      "duration": 2.17
+    },
+    {
+      "id": 73,
+      "scene": "T05_who_pays",
+      "caption": "In a recent scheme, a tenth of it depended on uptime above 99.5%.",
+      "vo": "In a recent scheme, a tenth of it depended on uptime above ninety-nine point five percent.",
+      "start": 325.9,
+      "end": 330.547,
+      "duration": 4.647
+    },
+    {
+      "id": 74,
+      "scene": "T05_who_pays",
+      "caption": "For 2026-27, the budget sets aside \u20b92,000 crore: about a tenth of the cost.",
+      "vo": "For the year to March twenty twenty-seven, the budget sets aside two thousand crore rupees: about a tenth of the cost.",
+      "start": 331.327,
+      "end": 336.118,
+      "duration": 4.791
+    },
+    {
+      "id": 75,
+      "scene": "T05_who_pays",
+      "caption": "The rest falls on banks and payment companies.",
+      "vo": "The rest falls on banks and payment companies.",
+      "start": 336.898,
+      "end": 339.005,
+      "duration": 2.107
+    },
+    {
+      "id": 76,
+      "scene": "T05_who_pays",
+      "caption": "Some shop payments already carry a charge: up to 1.1% on wallet payments above \u20b92,000.",
+      "vo": "Some shop payments already carry a charge: up to one point one percent on wallet payments above two thousand rupees.",
+      "start": 339.985,
+      "end": 345.101,
+      "duration": 5.116
+    },
+    {
+      "id": 77,
+      "scene": "T05_who_pays",
+      "caption": "The customer doesn't pay it.",
+      "vo": "The customer doesn't pay it.",
+      "start": 345.881,
+      "end": 347.078,
+      "duration": 1.197
+    },
+    {
+      "id": 78,
+      "scene": "T05_who_pays",
+      "caption": "In September 2026, NPCI announced a small fee on bigger shop payments, paid by the shop.",
+      "vo": "In September twenty twenty-six, N-P-C-I announced a small fee on bigger shop payments, paid by the shop.",
+      "start": 348.058,
+      "end": 353.833,
+      "duration": 5.775
+    },
+    {
+      "id": 79,
+      "scene": "T05_who_pays",
+      "caption": "Under that plan: 0.4% above \u20b92,000, capped at \u20b9300, with small shops left out.",
+      "vo": "Under that plan: point four percent above two thousand rupees, capped at three hundred, with small shops left out.",
+      "start": 354.613,
+      "end": 359.465,
+      "duration": 4.852
+    },
+    {
+      "id": 80,
+      "scene": "T05_who_pays",
+      "caption": "Then, in October, it was put on hold.",
+      "vo": "Then, in October, it was put on hold.",
+      "start": 360.245,
+      "end": 362.255,
+      "duration": 2.01
+    },
+    {
+      "id": 81,
+      "scene": "T05_who_pays",
+      "caption": "Payments up to \u20b92,000, more than 95% of shop payments, were never part of it.",
+      "vo": "Payments up to two thousand rupees, more than ninety-five percent of shop payments, were never part of it.",
+      "start": 363.235,
+      "end": 367.389,
+      "duration": 4.154
+    },
+    {
+      "id": 82,
+      "scene": "T05_who_pays",
+      "caption": "So free has a bill. And money isn't the only crack.",
+      "vo": "So free has a bill. And money isn't the only crack.",
+      "start": 368.169,
+      "end": 371.417,
+      "duration": 3.248
+    },
+    {
+      "id": 83,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Crack one: outages. In one stretch of under three weeks, UPI was disrupted three times.",
+      "vo": "Crack one: outages. In one stretch of under three weeks, U-P-I was disrupted three times.",
+      "start": 374.217,
+      "end": 379.231,
+      "duration": 5.014
+    },
+    {
+      "id": 84,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "NPCI pointed to intermittent technical issues.",
+      "vo": "N-P-C-I pointed to intermittent technical issues.",
+      "start": 380.011,
+      "end": 383.154,
+      "duration": 3.143
+    },
+    {
+      "id": 85,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "When one system carries most payments, an outage is felt everywhere.",
+      "vo": "When one system carries most payments, an outage is felt everywhere.",
+      "start": 383.934,
+      "end": 387.016,
+      "duration": 3.083
+    },
+    {
+      "id": 86,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Crack two: fraud.",
+      "vo": "Crack two: fraud.",
+      "start": 387.996,
+      "end": 389.249,
+      "duration": 1.253
+    },
+    {
+      "id": 87,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "A government reply in Parliament counted 17.25 lakh UPI fraud cases in the year to March 2026.",
+      "vo": "A government reply in Parliament counted seventeen point two five lakh U-P-I fraud cases in the year to March twenty twenty-six.",
+      "start": 389.849,
+      "end": 395.859,
+      "duration": 6.01
+    },
+    {
+      "id": 88,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Worth about \u20b91,300 crore: about \u20b94 for every \u20b91 lakh paid.",
+      "vo": "Worth about thirteen hundred crore rupees: about four rupees for every lakh paid.",
+      "start": 396.639,
+      "end": 400.329,
+      "duration": 3.689
+    },
+    {
+      "id": 89,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Small, next to the flow. Real, for every victim.",
+      "vo": "Small, next to the flow. Real, for every victim.",
+      "start": 401.109,
+      "end": 404.216,
+      "duration": 3.107
+    },
+    {
+      "id": 90,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Banks use device binding, PINs and daily limits, plus fraud monitoring by NPCI.",
+      "vo": "Banks use device binding, PINs and daily limits, plus fraud monitoring by N-P-C-I.",
+      "start": 404.996,
+      "end": 410.694,
+      "duration": 5.698
+    },
+    {
+      "id": 91,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Crack three: concentration.",
+      "vo": "Crack three: concentration.",
+      "start": 411.674,
+      "end": 413.463,
+      "duration": 1.789
+    },
+    {
+      "id": 92,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "In November, two apps, PhonePe and Google Pay, carried about 77% of UPI payments, as reported.",
+      "vo": "In November, two apps, Phone-Pay and Google Pay, carried about seventy-seven percent of U-P-I payments, as reported.",
+      "start": 414.063,
+      "end": 420.022,
+      "duration": 5.96
+    },
+    {
+      "id": 93,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "A 30% cap on any one app has been on the books for years.",
+      "vo": "A thirty percent cap on any one app has been on the books for years.",
+      "start": 420.802,
+      "end": 423.803,
+      "duration": 3.001
+    },
+    {
+      "id": 94,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Its deadline has been pushed back more than once.",
+      "vo": "Its deadline has been pushed back more than once.",
+      "start": 424.583,
+      "end": 426.635,
+      "duration": 2.051
+    },
+    {
+      "id": 95,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "And growth is cooling: up about 21% in a year, by November.",
+      "vo": "And growth is cooling: up about twenty-one percent in a year, by November.",
+      "start": 427.615,
+      "end": 431.449,
+      "duration": 3.834
+    },
+    {
+      "id": 96,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "So, three lessons from UPI.",
+      "vo": "So, three lessons from U-P-I.",
+      "start": 432.429,
+      "end": 434.662,
+      "duration": 2.232
+    },
+    {
+      "id": 97,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "One: free is never costless. Ask who pays, and how.",
+      "vo": "One: free is never costless. Ask who pays, and how.",
+      "start": 435.262,
+      "end": 438.789,
+      "duration": 3.528
+    },
+    {
+      "id": 98,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Two: small payments add up. Check your UPI history the way you'd check a card bill.",
+      "vo": "Two: small payments add up. Check your U-P-I history the way you'd check a card bill.",
+      "start": 439.569,
+      "end": 444.306,
+      "duration": 4.736
+    },
+    {
+      "id": 99,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Three: instant cuts both ways. Check the name before you enter your PIN.",
+      "vo": "Three: instant cuts both ways. Check the name before you enter your PIN.",
+      "start": 445.086,
+      "end": 448.36,
+      "duration": 3.275
+    },
+    {
+      "id": 100,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "And you never need your PIN to receive money.",
+      "vo": "And you never need your PIN to receive money.",
+      "start": 449.14,
+      "end": 450.998,
+      "duration": 1.857
+    },
+    {
+      "id": 101,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Ten years ago, a country of cash. Now, about 9,500 payments a second.",
+      "vo": "Ten years ago, a country of cash. Now, about nine thousand five hundred payments a second.",
+      "start": 454.598,
+      "end": 459.136,
+      "duration": 4.538
+    },
+    {
+      "id": 102,
+      "scene": "T06_cracks_and_lessons",
+      "caption": "Free to use. Never free to run.",
+      "vo": "Free to use. Never free to run.",
+      "start": 460.116,
+      "end": 462.04,
+      "duration": 1.924
+    }
+  ]
+}

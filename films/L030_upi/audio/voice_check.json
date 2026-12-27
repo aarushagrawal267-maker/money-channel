@@ -1,0 +1,716 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "India now makes about nine thousand five hundred payments a second, on average.",
+  "India now makes about 9,500 payments a second on average."
+ ],
+ [
+  2,
+  0.82,
+  true,
+  "Nearly nine in ten of its digital payments run on one system: U-P-I.",
+  "Nearly 9 in 10 of its digital payments run on one system, UPI."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "And for the person paying, it's free.",
+  "And for the person paying, it's free."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "In March twenty sixteen, the whole country had thirteen point nine lakh card machines.",
+  "In March 2016, the whole country had 13.9 lakh card machines."
+ ],
+ [
+  5,
+  0.67,
+  true,
+  "By September twenty twenty-six, there were eighty-eight point six crore U-P-I Q-R codes.",
+  "By September 2026, there were 88.6 crore UPIQR codes."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "More than six hundred for every card machine of twenty sixteen.",
+  "More than 600 for every card machine of 2016."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "How did a country that ran on cash get here, in ten years?",
+  "How did a country that ran on cash get here in 10 years?"
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "This is how it works, why it took off, and where it can crack.",
+  "This is how it works, why it took off, and where it can crack."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "And if it's free, who pays the bill?",
+  "And, if it's free, who pays the bill?"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "Ten years ago, India ran on cash.",
+  "Ten years ago, India ran on cash."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "In the year to March twenty sixteen, nearly nine in ten debit card uses were cash withdrawals at ATMs.",
+  "In the year to March 2016, nearly 9 in 10 debit card uses were cash withdrawals at ATMs."
+ ],
+ [
+  12,
+  0.93,
+  true,
+  "Card transactions per person: six point seven in India. In China, fourteen point four.",
+  "Card transactions per person, 6.7 in India, in China, 14.4."
+ ],
+ [
+  13,
+  0.8,
+  true,
+  "Bank transfers by N-E-F-T moved in batches, only in banking hours.",
+  "Bank transfers by NEFT moved in batches, only in banking hours."
+ ],
+ [
+  14,
+  0.77,
+  true,
+  "A faster system, I-M-P-S, carried about twenty-two crore transfers in that whole year.",
+  "A faster system, IMPS, carried about 22 Crore-ray transfers in that whole year."
+ ],
+ [
+  15,
+  0.86,
+  true,
+  "Today, U-P-I handles that many in about six and a half hours.",
+  "Today, UP, I handled that many in about 6 and a half hours."
+ ],
+ [
+  16,
+  0.86,
+  true,
+  "The banks had an umbrella body for payments: N-P-C-I, a not-for-profit set up in December two thousand eight.",
+  "The banks had an umbrella body for payments and PCI, a not-for-profit setup, in December 2008."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "Its next idea would connect every app to every bank. At first, it was barely a trickle.",
+  "Its next idea would connect every app to every bank.  At first, it was barely a trickle."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "The idea: give every bank account an address, a bit like an email.",
+  " The idea, give every bank account an address, a bit like an email."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "Something like name at bank: a U-P-I I-D.",
+  " Something like name at bank, a UPI ID."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "Any app can pay any address, at any bank.",
+  " Any app can pay any address at any bank."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "You can push money to someone, or send a request that they approve.",
+  " You can push money to someone or send a request that they approve."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "The I-M-F's word for it: interoperability.",
+  " The IMF's word for it, interoperability."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "The money doesn't sit in the app. It stays in your bank account.",
+  " The money doesn't sit in the app.  It stays in your bank account."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "And one app can reach several of your bank accounts.",
+  " and one app can reach several of your bank accounts."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "Each payment needs your phone and your PIN: two factor authentication.",
+  " Each payment needs your phone and your PIN, two-factor authentication."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "Or skip the address, and scan a Q-R code.",
+  " or skip the address and scan a QR code."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Underneath, it runs on I-M-P-S, the faster system the banks already had.",
+  " Underneath, it runs on IMPS, the faster system the banks already had."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "It's one layer of what's called India Stack: identity, payments and data.",
+  " It's one layer of what's called India Stack identity payments and data."
+ ],
+ [
+  29,
+  0.92,
+  true,
+  "Today, an Aadhaar face check can even help you set your PIN.",
+  " Today, an Adhar face check can even help you set your pin."
+ ],
+ [
+  30,
+  0.94,
+  true,
+  "A pilot began on the eleventh of April, twenty sixteen, with twenty-one banks.",
+  " A pilot began on the 11th of April 2016 with 21 banks."
+ ],
+ [
+  31,
+  0.95,
+  true,
+  "It opened to the public on the twenty-fifth of August.",
+  " It opened to the public on the 25th of August."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "In its first month: about ninety thousand payments, as reported.",
+  " In its first month, about 90,000 payments, as reported,"
+ ],
+ [
+  33,
+  0.96,
+  true,
+  "Eleven days after the launch, on the fifth of September, Jio switched on.",
+  " 11 days after the launch, on the 5th of September, Jio switched on."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "The I-M-F says a new network's entry that year cut the cost of mobile data by ninety percent.",
+  " The IMF says a new network's entry that year cut the cost of mobile data by 90 percent."
+ ],
+ [
+  35,
+  0.91,
+  true,
+  "Then came the eighth of November, twenty sixteen.",
+  " Then came the 8th of November 2016."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Notes worth nearly eighty-six percent of the cash in circulation stopped being legal tender.",
+  " Notes worth nearly 86% of the cash in circulation stopped being legal tender."
+ ],
+ [
+  37,
+  0.75,
+  true,
+  "It was called demonetisation.",
+  " It was called demonetization."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "That month, India had about fifteen point nine lakh card machines.",
+  " That month, India had about 15.9 lakh card machines."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "The I-M-F says the shock pushed many people to try digital payments.",
+  " The IMF says the shock pushed many people to try digital payments."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "And more and more of them chose U-P-I, the one that worked across banks.",
+  " and more and more of them chose UPI,  the one that worked across banks."
+ ],
+ [
+  41,
+  0.9,
+  true,
+  "U-P-I went from about three lakh payments in November to about twenty lakh in December, as reported.",
+  " U.P. I went from about 3 lakh payments in November to about 20 lakh in December as reported."
+ ],
+ [
+  42,
+  0.86,
+  true,
+  "That December, a government app called Bheem arrived.",
+  " That December, a government app called Beam arrived."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "By January twenty seventeen: about forty-two lakh.",
+  " By January 2017, about 42 lakh."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "Cheap data, a phone, and one address for every bank.",
+  " Cheap data, a phone, and one address for every bank."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "Then a rule made it free for shops too.",
+  " Then a rule made it free for shops too."
+ ],
+ [
+  46,
+  0.9,
+  true,
+  "From January twenty twenty, the law set the shop fee on U-P-I and Roo-pay debit cards to zero.",
+  " From January 2020, the law set the shop fee on UPI and RUPE debit cards to zero."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "That fee, the M-D-R, had been up to point three percent on U-P-I, and up to point nine percent on debit cards.",
+  " That fee, the MDR, had been up to 0.3% on UPI and up to 0.9% on debit cards."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "Free to pay. Free to accept. So how fast can a free thing grow?",
+  " Free to pay, free to accept.  So how fast can a free thing grow?"
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "One billion payments a month: first reached about three years in.",
+  " One billion payments a month first reached about three years in."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "Five billion in March twenty twenty-two.",
+  " $5 billion in March 2022."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "That year, A-C-I Worldwide counted India at forty-six percent of the world's real-time payments.",
+  " That year, ACI Worldwide counted India at 46% of the world's real-time payments."
+ ],
+ [
+  52,
+  0.84,
+  true,
+  "In February twenty twenty-three, U-P-I linked up with Singapore's PayNow.",
+  " In February, 2023, UP.  I linked up with Singapore's PayNow."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "Ten billion a month by August twenty twenty-three. That year, A-C-I's figure for India was forty-nine percent.",
+  " billion a month by August 2023. That year, ACI's figure for India was 49%."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "Twenty billion in August twenty twenty-five: nearly double, in two years.",
+  " 20 billion in August 2025 nearly double in two years."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "Then a record, in October twenty twenty-six: over twenty-five billion, as reported.",
+  " Then a record, in October 2026, over $25 billion as reported."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "In November: twenty-four point seven two billion payments, worth over thirty-one lakh crore rupees.",
+  " In November, 24.72 billion payments, worth over 31 lakh crore rupees."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "More than eight hundred million payments a day.",
+  " more than 800 million payments a day."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "From its first financial year to its tenth, yearly volume grew more than thirteen thousand times.",
+  " From its first financial year to its tenth, yearly volume grew more than 13,000 times."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "Its value, more than four thousand times.",
+  " its value more than 4,000 times."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Banks on board went from twenty-one to seven hundred and forty-one.",
+  " Banks on board went from 21 to 741."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "About fifty-five crore users have signed up: about forty payments a month each.",
+  " About 55 crore users have signed up, about 40 payments a month each."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "And payments got smaller as they got more common.",
+  " and payments got smaller as they got more common."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "The average payment fell from about three thousand nine hundred rupees to about twelve hundred and sixty.",
+  " The average payment fell from about 3,900 rupees to about 1,260."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "Eighty-six percent of payments to shops are under five hundred rupees: the kirana store, the vegetable cart, the tea stall.",
+  " 86% of payments to shops are under 500 rupees.  The Kirana store, the vegetable cart, the tea stall."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "Yet by value, it's under a tenth. The biggest sums still move through R-T-G-S.",
+  " Yet by value, it's under a tenth.  The biggest sums still move through RTGS."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "And it's now live in eleven countries.",
+  " And it's now live in 11 countries."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "Billions of payments a month, free to the payer. So who pays the bill?",
+  " Billions of payments a month, free to the payer.  So who pays the bill?"
+ ],
+ [
+  68,
+  1.0,
+  true,
+  "Running U-P-I isn't free: servers, fraud checks, bank support.",
+  " Running UPI isn't free?  Servers?  Fraud checks?  Bank support?"
+ ],
+ [
+  69,
+  0.89,
+  true,
+  "Industry estimates cited by N-P-C-I put the cost at around twenty thousand crore rupees a year.",
+  " Industry estimates cited by NPC, I put the cost at around 20,000 crore rupees a year."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "That's about fifty-five crore rupees a day.",
+  " That's about 55 Crore rupees a day."
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "The government pays an incentive on small payments.",
+  " the government pays an incentive on small payments."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Reported payouts more than doubled in two years.",
+  "Reported payouts more than doubled in two years."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "In a recent scheme, a tenth of it depended on uptime above ninety-nine point five percent.",
+  " In a recent scheme, a tenth of it depended on uptime above 99.5%."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "For the year to March twenty twenty-seven, the budget sets aside two thousand crore rupees: about a tenth of the cost.",
+  " For the year to March 2027, the budget sets aside 2,000 crore rupees, about a tenth of  the cost."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "The rest falls on banks and payment companies.",
+  " The rest falls on banks and payment companies."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "Some shop payments already carry a charge: up to one point one percent on wallet payments above two thousand rupees.",
+  " Some shop payments already carry a charge up to 1.1% on wallet payments above 2000 rupees."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "The customer doesn't pay it.",
+  " The customer doesn't pay it."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "In September twenty twenty-six, N-P-C-I announced a small fee on bigger shop payments, paid by the shop.",
+  " In September 2026, NPCI announced a small fee on bigger shop payments paid by the shop."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "Under that plan: point four percent above two thousand rupees, capped at three hundred, with small shops left out.",
+  " Under that plan, 0.4% above 2,000 rupees capped at 300 with small shops left out."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "Then, in October, it was put on hold.",
+  " Then, in October, it was put on hold."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "Payments up to two thousand rupees, more than ninety-five percent of shop payments, were never part of it.",
+  " Payments up to 2,000 rupees, more than 95% of shop payments, were never part of it."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "So free has a bill. And money isn't the only crack.",
+  " So Free has a bill. And money isn't the only crack."
+ ],
+ [
+  83,
+  0.87,
+  true,
+  "Crack one: outages. In one stretch of under three weeks, U-P-I was disrupted three times.",
+  " crack one outages. In one stretch of under three weeks, UP, I was disrupted three times."
+ ],
+ [
+  84,
+  0.77,
+  true,
+  "N-P-C-I pointed to intermittent technical issues.",
+  " NPC, I pointed to intermittent technical issues."
+ ],
+ [
+  85,
+  0.95,
+  true,
+  "When one system carries most payments, an outage is felt everywhere.",
+  " when one system carries most payments  and outage is felt everywhere."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "Crack two: fraud.",
+  " Crack 2, fraud."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "A government reply in Parliament counted seventeen point two five lakh U-P-I fraud cases in the year to March twenty twenty-six.",
+  " A government reply in Parliament counted 17.25 lakh UPI fraud cases in the year to March  2026."
+ ],
+ [
+  88,
+  0.9,
+  true,
+  "Worth about thirteen hundred crore rupees: about four rupees for every lakh paid.",
+  " worth about 1300 crores rupees, about 4 rupees for every lakh paid."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "Small, next to the flow. Real, for every victim.",
+  " Small next to the flow.  Real for every victim."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "Banks use device binding, PINs and daily limits, plus fraud monitoring by N-P-C-I.",
+  " Banks use device binding, pins and daily limits, plus fraud monitoring by NPCI."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "Crack three: concentration.",
+  " crack three concentration."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "In November, two apps, Phone-Pay and Google Pay, carried about seventy-seven percent of U-P-I payments, as reported.",
+  " In November, two apps, Phone Pay and Google Pay, carried about 77% of UPI payments as  reported."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "A thirty percent cap on any one app has been on the books for years.",
+  " A 30% cap on any one app has been on the books for years."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "Its deadline has been pushed back more than once.",
+  " its deadline has been pushed back more than once."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "And growth is cooling: up about twenty-one percent in a year, by November.",
+  " and growth is cooling up about 21% in a year by November."
+ ],
+ [
+  96,
+  1.0,
+  true,
+  "So, three lessons from U-P-I.",
+  " So, three lessons from UPI."
+ ],
+ [
+  97,
+  1.0,
+  true,
+  "One: free is never costless. Ask who pays, and how.",
+  " 1. Free is never costless. Ask who pays and how."
+ ],
+ [
+  98,
+  1.0,
+  true,
+  "Two: small payments add up. Check your U-P-I history the way you'd check a card bill.",
+  " 2. Small payments add up. Check your UPI history the way you'd check a card bill."
+ ],
+ [
+  99,
+  1.0,
+  true,
+  "Three: instant cuts both ways. Check the name before you enter your PIN.",
+  " 3. Instant cuts both ways. Check the name before you enter your PIN."
+ ],
+ [
+  100,
+  0.88,
+  true,
+  "And you never need your PIN to receive money.",
+  " and you never need your pen to receive money."
+ ],
+ [
+  101,
+  1.0,
+  true,
+  "Ten years ago, a country of cash. Now, about nine thousand five hundred payments a second.",
+  " Ten years ago, a country of cash.  Now about 9,500 payments a second."
+ ],
+ [
+  102,
+  1.0,
+  true,
+  "Free to use. Never free to run.",
+  " Free to use, never free to run."
+ ]
+]

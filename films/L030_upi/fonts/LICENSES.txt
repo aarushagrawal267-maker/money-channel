@@ -1,0 +1,4 @@
+cond.ttf: Teko, static instance wght 600 (Teko SemiBold; made with fontTools varLib.instancer from Teko[wght].ttf), Copyright 2014 Indian Type Foundry, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/teko/Teko%5Bwght%5D.ttf (labels, numbers, signs; it has the rupee sign ₹ and ≈ − – · × ÷; NO → or ✓: items.Arrow / items.Check)
+mono.ttf: IBM Plex Mono Medium, Copyright 2017 IBM Corp., SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf (typed designation strips, the directory card, recreated forms; it has ₹ @ → ✓)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (copied from films/L029_debt_payoff/fonts)
+serif.ttf: Liberation Serif Regular (SIL Open Font License 1.1), from the system fonts-liberation package (copied from films/L029_debt_payoff/fonts)

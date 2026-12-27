@@ -1,0 +1,77 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A card machine at a shop counter (a real photo; the card networks' logos appear only in real photos, never drawn): 1B, the 13.9 lakh card machines of March 2016",
+   "kind": "photo",
+   "file": "P01_card_payment_terminal.jpg",
+   "asset": "card_payment_terminal",
+   "credit": "JeepersMedia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/39160147@N03/26777683142",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A card held to a card terminal (no person identifiable): 1D, card transactions per person",
+   "kind": "photo",
+   "file": "P02_credit_card_tap_terminal_hand.jpg",
+   "asset": "credit_card_tap_terminal_hand",
+   "credit": "rawpixel.com (photographer not named)",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Shelves of an Indian grocery store with crates of vegetables (small everyday payments)",
+   "kind": "photo",
+   "file": "P03_grocery_shelves_produce_crates.jpg",
+   "asset": "grocery_shelves_produce_crates",
+   "credit": "djanimal",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/7292738@N06/14677320007",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Shopping on a phone (small payments add up)",
+   "kind": "photo",
+   "file": "P04_online_shopping_phone_cart.jpg",
+   "asset": "online_shopping_phone_cart",
+   "credit": "Robbert Noordzij",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30760216@N08/22257890101",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "An Indian vegetable market under tin roofs (stalls, a few shoppers far off, nobody framed): 1D, a country that ran on cash; 4D, everyday small payments",
+   "kind": "photo",
+   "file": "P05_india_vegetable_market.jpg",
+   "asset": "india_vegetable_market",
+   "credit": "shankar s.",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/77742560@N06/7637716258",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE EXCHANGE: the teak switchboard cabinet, its black Bakelite face with jack fields (lamp caps, brass-ringed jacks, ivory designation strips with grey writing), the exchange hardware between the positions (patch cords and plugs, lever keys, a rotary dial, a bell, call meters, card holders, a fuse panel), the satin Bakelite positions, the ivory chapter signs with their drop shutters, the trunk line and its lamps, and the dark wall round it are drawn in code for this video (not a real place, no real product, no maker's name)",
+   "where": "the whole film"
+  },
+  {
+   "id": "R0b",
+   "what": "The units and explainers: lamp fields where ONE LAMP = one stated unit (1% of digital payments; 1 lakh card machines or QR codes; 10 crore debit-card uses; one card transaction a person), lit to the research's figures; the board's flickering lamps (a picture of how busy the exchange is, not data); a call meter counting payments since the film began at November 2026's average rate (a clock); 24-hour exchange clocks (NEFT's batch dots are an ILLUSTRATION, times not to scale; UPI's 6.4 hours to scale); a switch with generic APP plugs and BANK jacks (no real app or bank)",
+   "where": "chapter 1 (1A-1F) and later chapters"
+  }
+ ]
+}

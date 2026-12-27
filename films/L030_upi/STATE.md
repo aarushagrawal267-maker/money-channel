@@ -1,0 +1,431 @@
+# L030_upi: build state (read this first, then LAYOUT.md)
+
+Long cinematic film, 1920x1080, **7:53.1 (473.10 s)**, 102 lines, 1,231 spoken words, 6 takes. "How India's UPI Works: 800
+Million Payments a Day". Airs **Wed 13 Jan 2027, 23:30 IST**. A NEW topic (planned as L007_upi, never made), pillar
+`business`, currency INR, India first. Facts ONLY from the verified research of 27 Dec 2026
+(`pipeline/specs/L030_upi_research.py`, `pipeline/specs/L030_upi_sources.md`): no new research. Related films (their looks
+are NOT reused; the long film goes deeper and covers "who pays" only briefly): `103_upi_free` (Short: "India's UPI Is
+Free. So Who Pays for It?"), `139_jio_100m_170_days` (Jio), `151_sensex_100_to_80000` (flower-market stall). Built in 4
+stages by separate agents.
+
+**STATE: STAGE 1 DONE (27 Dec 2026).** Facts, script (lint clean), the voice (Chatterbox, built, checked with Whisper
+small.en and medium.en, **FINAL, frozen**), metadata, photos, LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and
+chapter 1 built to the full standard, probed, stripped, a 720p draft with its frames. Chapters 2-6 and the finale are
+placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
+`audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
+
+**RE-CHECK BEFORE THE FINAL RENDER AND BEFORE UPLOAD (the owner's coordinator):** two facts can change before 13 Jan 2027.
+Their current status is ON SCREEN and in the description ONLY, from three constants in `facts.py` (FILM BLOCK, section 0):
+`FEE_STATUS = "ON HOLD"` (the 0.4% fee on shop payments above ₹2,000, announced 15 Sep 2026, put on hold 13 Oct 2026),
+`CAP_STATUS = "DEADLINE 31 DEC 2026 · A FURTHER EXTENSION BEING WEIGHED"` (the 30% cap on any one app) and
+`STATUS_AS_OF = "27 DEC 2026"`. If either changes: edit those constants only, re-run `python3 films/L030_upi/facts.py`, re-run
+`scratchpad/L030/tools/make_meta30.py` (or edit the description's "Status as of" line by hand) and re-render the positions
+that show `F.FEE_STATUS_S` (5E) / `F.CAP_STATUS_S` (6C). The voice never says what happens next ("In September 2026, NPCI
+announced a small fee on bigger shop payments, paid by the shop ... Then, in October, it was put on hold." / "A 30% cap on
+any one app has been on the books for years. Its deadline has been pushed back more than once."), so it never needs re-voicing.
+Also time-sensitive (research TIME_SENSITIVE): November 2026 is the latest month (December data arrive about 1 Jan 2027: the
+film keeps "November 2026" on screen; do not add December without re-voicing); 11 countries (PIB, 24 Aug 2026).
+
+Models for structure: `films/L029_debt_payoff/`, `films/L028_nike/`, `films/L027_mcdonalds/` (the same 4-stage plan, the same
+`ctx` pattern, turns and end-screen method). This film must NOT look like them: it is **THE EXCHANGE: a 1970s
+telephone-exchange switchboard seen face-on under one lamp: a long cabinet of oiled TEAK on a dark distempered wall; its
+face black BAKELITE filled with JACK FIELDS (an opal lamp cap over every brass-ringed jack, ivory designation strips with
+grey writing), generic exchange hardware between the stations (hanging patch cords with brass plugs, lever keys, an
+operator's rotary dial, a bell, call meters, card holders, a fuse panel); the stations are POSITIONS (satin black Bakelite
+faces in chrome rims), one ROW of six per chapter (odd rows left -> right, even rows right -> left); the path is THE TRUNK
+LINE, a chrome rail with a row of lamp caps under every row that LIGHT GREEN behind the camera, a lead lamp running ahead;
+ivory enamel SIGNS at the row ends (J: numeral repainted green; U: the payoff under a black DROP SHUTTER that falls); the
+whole board's lamps flicker with the story (`ctx.glow_keys`: a blaze today, nearly dark "ten years ago", rising with the
+curve); ivory type on black; ONE accent, GREEN (a lit lamp = a payment that went through; the key figure)**. The unit:
+**ONE LAMP = one stated unit**, said on every position that counts with lamps (lamps compared side by side share one pitch:
+one scale). Type: Teko SemiBold (has ₹) + IBM Plex Mono. See LAYOUT.md.
+
+## Done (stage 1, 27 Dec 2026)
+
+- `facts.py`: a header (the honesty notes and the time-sensitive rule), the research file's docstring VERBATIM (every source
+  tag [PIB26] [PIB25] [PIB25T] [RBI-PSI] [RBI-ATM16] [RBI-CP16] [RBI-AR17] [RBI-PP19] [RBI-PSR25] [RBI-PSR26] [RBI-NEFT]
+  [NPCI-M] [NPCI-APP] [NPCI-MS] [EARLY] [AIR-10Y] [NPCI16] [MoF26] [MIB21] [AIR-USERS] [LS-FRAUD] [NPCI-MDR] [NPCI-CAP]
+  [NPCI-PPI] [BUD26] [SCF26] [PCI26] [ACI23] [ACI24] [IMF25] [IMFFD] [IMF23] [RIL16] [MAS23] [KT26] [OUT25] [CBDT]), then
+  **lines 185-598 of `pipeline/specs/L030_upi_research.py` copied VERBATIM between the ==== markers: THE MODEL BLOCK**
+  (constants with their source comments, MONTHLY, ANNUAL, the derived values, every assert, TITLE_IDEA, TIME_SENSITIVE,
+  LEFT_OUT, STORY; checked equal line by line). Below it the stage-1 FILM BLOCK (all asserted): section 0 the STATUS
+  constants (`FEE_STATUS`, `CAP_STATUS`, `STATUS_AS_OF`, `FEE_STATUS_S`, `CAP_STATUS_S`, `CAP_DEADLINES` 2022 -> 2024 -> 2026:
+  "pushed back more than once" asserted); formatters `IN` (Indian grouping 1,03,764), `CR`, `LK`, `RS_CR`, `RS_LC`, `PCTS`;
+  the units (`LAMP_QR` 1 lakh, `LAMP_MONTH` 10 crore a month, `LAMP_RS` ₹100 crore; `QR_GRID` 115 x 77 = 8,855;
+  `CURVE_LAMPS` from the real months; `COST_LAMPS` 200 vs `SUPPORT_LAMPS` 20); dated source labels (`SRC_*`, `REPORTED`,
+  `RECREATION`, `NOT_ADVICE`, `NOT_AFFILIATED`, `DISCLAIMER`); every on-screen string of ch1 (`PER_SEC_S` 9,500 (9,537, the
+  average), `METER_RATE`, `SHARE_S` 87% (Sep 2026), `FREE_S` ₹0, `POS_S` 13.9 LAKH, `QR_S` 88.6 CRORE, `RATIO_S` ×639,
+  `ATM_S` 87% / `POSUSE_S` 13% (807 vs 117 crore), `CARD_IN_S` 6.7 / `CARD_CN_S` 14.4, `IMPS_S` 22 CRORE, `IMPS_HOURS_S`
+  ≈ 6.4 HOURS, `NPCI_SUB`, `NPCI_NOTE`); chapters 2-6: the voice's figures asserted now so later stages only lay them out
+  (`VPA_EXAMPLE`, `PILOT_S`, `PUBLIC_S`, `FIRST_MONTH_S` ≈ 90,000, `JIO_DAYS` 11, `SBN_S` ≈ 86%, `POS_NOV16_S` 15.9 LAKH,
+  `EARLY_S` (≈ 3 / 20 / 42 LAKH), `DATA_FALL_S` 90%, `OLD_MDR_S` 0.3%, `DEBIT_MDR_S` 0.9%, `MILESTONES`, `RECORD_S`,
+  `NOV_VOL_S`, `NOV_VAL_S`, `PER_DAY_S`, `FY_MULT_S` OVER 13,000×, `FY_VAL_MULT_S` OVER 4,000×, `USERS_S`, `AVG_FY17_S`
+  ≈ ₹3,900, `AVG_NOV_S` ≈ ₹1,260, `UNDER500_S`, `VALUE_SHARE_S` 9.7%, `ACI_S`, `COST_S`, `COST_DAY_S` ≈ ₹55 CRORE A DAY,
+  `PAID_S`, `UPTIME_SHARE` / `UPTIME_MIN`, `SUPPORT_S` ₹2,000 CRORE, `PPI_S` 1.1%, `MDR_S` 0.4%, `MDR_CAP_S` ₹300,
+  `TOP2_S` 77%, `OUTAGE_DAYS` 17, `FRAUD_CASES_S`, `FRAUD_RS_S`, `FRAUD_PER_LAKH_S` ≈ ₹4 PER ₹1 LAKH PAID, `YOY_S` +21%);
+  `CHAPTERS` (the J signs), `PAYOFF` (the U signs), `LEGEND`. `python3 films/L030_upi/facts.py` re-runs every assert.
+- `script.json`: 102 lines in 6 takes (= the 6 chapters; lines 101-102 are the finale, inside take 6), `text` / `spoken` /
+  `hero` / `typed` / `gap_after`, and 31 `fact_notes` (the no-new-research statement, the honesty notes, the time-sensitive
+  rule, a source note per line group with tag, date and URL, the arithmetic, the pronunciation test, the chronology). Lint:
+  **0 warnings**; `beats.md` is timed (7:53.1). Generated by `scratchpad/L030/make_script.py` (text / spoken / gap; do NOT
+  re-run), hero / typed by `scratchpad/L030/tools/heroes30.py` (asserts text / spoken / gap unchanged; lines 1-17 = what
+  chapter 1 builds, 18-102 = stage 1's plan), fact_notes by `tools/notes30.py`.
+  Story (only forward after the hook; years that would step back stay on screen only): THE HOOK (1-9: about 9,500 payments
+  a second, on average; nearly nine in ten digital payments on one system; free for the person paying; 13.9 lakh card
+  machines in March 2016 vs 88.6 crore UPI QR codes in September 2026, more than 600 for each; how, in ten years? how it
+  works, why it took off, where it can crack; "And if it's free, who pays the bill?" = open loop A, paid off in V) · I A
+  CASH COUNTRY (10-17: ten years ago; 87% of debit-card uses were ATM withdrawals in 2015-16; card transactions per person
+  6.7 vs China 14.4; NEFT in batches in banking hours; IMPS 22 crore transfers that year = 6.4 hours of UPI today; NPCI, a
+  not-for-profit set up in December 2008; "Its next idea would connect every app to every bank. At first, it was barely a
+  trickle.") · II ONE ADDRESS FOR EVERY BANK (18-35: name@bank; any app to any address at any bank; push / request;
+  interoperability (IMF); money stays in the bank; one app, several accounts; phone + PIN; QR; built on IMPS; India Stack;
+  Aadhaar face check; pilot 11 Apr 2016 with 21 banks; public 25 Aug 2016; about 90,000 payments the first month (reported);
+  Jio 11 days later; data cost −90% (IMF); "Then came 8 November 2016.") · III THE SHOCK AND THE SPARK (36-48: nearly 86% of
+  the cash withdrawn (RBI); demonetisation named plainly; 15.9 lakh card machines that month; the IMF on the shock; users chose
+  the interoperable UPI; about 3 lakh -> 20 lakh -> 42 lakh (reported); BHIM; cheap data, a phone, one address; zero shop fee
+  by law from January 2020 (it had been up to 0.3% on UPI, 0.9% on debit cards); "So how fast can a free thing grow?") · IV
+  THE CURVE (49-67: 1 billion a month about three years in; 5 billion Mar 2022; ACI 46% (2022); PayNow Feb 2023; 10 billion
+  Aug 2023, ACI 49% (2023); 20 billion Aug 2025, nearly double in two years; record over 25 billion Oct 2026 (reported); Nov
+  2026 24.72 billion, over ₹31 lakh crore; more than 800 million a day; more than 13,000x yearly volume, 4,000x value; banks 21
+  -> 741; about 55 crore users signed up, about 40 payments a month each; average ₹3,900 -> ₹1,260; 86% of shop payments under
+  ₹500 (the kirana store, the vegetable cart, the tea stall); under a tenth by value (RTGS); 11 countries; "So who pays the
+  bill?") · V WHO PAYS FOR FREE (68-82: about ₹20,000 crore a year (industry estimate cited by NPCI), about ₹55 crore a day;
+  incentive payouts more than doubled in two years (reported; ₹1,389 -> ₹3,631 crore on screen); a tenth of a recent scheme tied to 99.5% uptime; ₹2,000 crore for
+  2026-27, about a tenth; the rest on banks and payment companies; wallets up to 1.1%, not paid by customers; the September
+  2026 fee announcement and its October hold (status on screen only); payments up to ₹2,000, over 95%, never part of it;
+  "money isn't the only crack") · VI WHERE IT CAN CRACK (83-100: outages, three in under three weeks, NPCI's words; fraud
+  17.25 lakh cases, about ₹1,300 crore, about ₹4 per ₹1 lakh, real for every victim, the safeguards; concentration: two apps
+  about 77% (reported), the 30% cap on the books for years, pushed back more than once (status on screen only); growth
+  cooling, +21%; three lessons: free is never costless, small payments add up, instant cuts both ways: check the name before
+  the PIN, no PIN to receive) · FINALE (101-102: "Ten years ago, a country of cash. Now, about 9,500 payments a second. Free to
+  use. Never free to run.").
+  Cut from the researcher's STORY: the "per person" figure for all Indians (no population source), the 1.1% PPI category
+  rates and the 15 bps loading fee (description only: not used), the outage root causes, Malaysia / Uzbekistan agreements,
+  dollar conversions, the "UPI Vyapaar Saksham Scheme", the 49%-"by the IMF" attribution. Added from the research: the uptime
+  condition of the incentive [PIB25], Jio's 11 days [RIL16], push / pull [IMF25].
+- Voice: **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **8.158 s**
+  (`meta.json`; set by `scratchpad/L030/tools/set_tail30.py` so the end screen is exactly the last 16.0 s from `L(101) − 0.4`
+  = 454.198 s), one take per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses, as
+  `tools/chatterbox_film.py` does), chapter pauses **2.8 s** (`gap_after` of lines 17, 35, 48, 67, 82: the turn), line 100's
+  `gap_after` **3.6 s** (the finale's lift-off), breathing gaps 0.6-1.1 s. Speech ≈ 363 s + pauses, lead and tail; total
+  **470.20 s (7:50.2)**, 1,223 spoken words (a little under the brief's 1,250-1,450: the voice reads about 3.4 words a
+  second, and the length sits inside the 7-9 minute target).
+  How it was built (all logged): take 1 by `tools/film_build.sh films/L030_upi voice` (`audio/chatterbox.log`, a copy in
+  `scratchpad/L030/chatterbox_part1.log`). That build was stopped after take 1 because every line with a spelled acronym
+  (U-P-I, N-P-C-I ...) was being regenerated four times (`chatterbox_film.py`'s check splits "U-P-I" into letters while Whisper
+  writes "UPI", so a correct line never passed): takes 2-6 were voiced by `scratchpad/L030/cb30.py`, a copy of
+  `tools/chatterbox_film.py` with ONE change, an acronym-aware check (the same model, voice.json, seeds and joining;
+  `audio/chatterbox_part2.log`). `tools/` was not edited. Then `KEEP_TAKES=1 tools/film_build.sh films/L030_upi voice` (split,
+  narration, fonts, assets, beats).
+  Pronunciation test before the build (Chatterbox + small.en and medium.en, `scratchpad/L030/name_test.py`, phrases
+  `names.txt` / `names2.txt`, logs `name_test.log` / `name_test2.log`): U-P-I, N-P-C-I, R-B-I, I-M-P-S, N-E-F-T, R-T-G-S,
+  M-D-R, I-M-F, Q-R (hyphenated in `spoken`, heard as the acronyms), lakh, crore, India Stack, demonetisation, Jio, PayNow,
+  Aadhaar, kirana, PhonePe ("Phone-Pay"), RuPay ("Roo-pay"), BHIM ("Bheem"; the plain spelling was heard "BHI-HAM") all heard
+  acceptably; "U-P-I PIN" was heard "upipipi" (the line says "your PIN"), "N-P-C-I watches" was heard "NPC iWatch" (the line
+  ends "... fraud monitoring by N-P-C-I"), "A-T-Ms" was heard "ATNs" ("ATMs" unhyphenated is right).
+  Checks after the build: small.en (`audio/voice_check.json`, all 102 lines: takes 2-6 from cb30's own check, take 1 from the
+  first build's log with the heard text re-transcribed from its line clips by `scratchpad/L030/tools/merge_vc.py`) and
+  **medium.en, beam 5** (`audio/voice_check_medium.json`: lines 1-48 and every later line under 0.97, 57 lines;
+  `scratchpad/L030/medium30.py`). Found and fixed: (1) the split cut line 19 in the wrong place (medium heard "... like an
+  email. Something like name at bank." in line 18 and "A UPI ID." in line 19; `split_takes` flagged it): fixed with
+  `audio/overrides.json` {"cut_before": {"19": 3.85}}; (2) "crore" heard as "core" by both models in line 61 ("fifty-five
+  crore users") and line 72 ("fourteen hundred crore rupees ..."): takes 4 and 5 re-voiced with `scratchpad/L030/cb30b.py`
+  (cb30 plus a rule that a line whose heard text has fewer "crore" than its spoken text fails), logs
+  `audio/chatterbox_part3.log` / `_part4.log`: line 61 is now heard right; line 72 failed in every attempt and with three
+  re-wordings (`scratchpad/L030/test72.py`, `test72.log`), so it was re-worded to "Reported payouts more than doubled in two
+  years." (x2.61, asserted; the figures go on screen) and re-voiced ALONE, spliced into the take between its 0.65 s pauses
+  (`scratchpad/L030/splice72.py`, `splice72.log`: both models heard it exactly). The first takes 4-5 are in
+  `scratchpad/L030/takes_v1/`. Final: medium.en lines under 0.95 are only spelling or acronym forms (5 "UPIQR", 15 / 52 / 83 "UP,
+  I", 69 / 84 "NPC, I" / "And PC, I" for N-P-C-I, 16 "setup", 29 "Adhar", 37 "demonetization", 41 "U.P. I", 42 "Beam" for
+  Bheem, 43 "lack" for lakh, 12 "and China", 30 / 35 ordinals); 46 "rupee debit cards" (small.en: "RuPay") is the one doubt
+  (see Unsure). `split_takes` flags only line 96 (slow: "So, three lessons from U-P-I." with the spelled letters).
+  **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice` (except with
+  `KEEP_TAKES=1`, which only re-splits the same takes with `audio/overrides.json`):** every time in every chapter would move.
+  (`hero` / `typed` may be edited; then run only `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project
+  films/L030_upi`.) md5 of the frozen files: `scratchpad/L030/voice_hash.txt`.
+- `meta.json`: title **How India's UPI Works: 800 Million Payments a Day** (49 characters: the researcher's; searchable phrase
+  first, the curiosity gap the film pays off; no clearly better one), description **2,311 bytes before photo credits and
+  chapters** (summary with search phrases, notes on the figures: the average not a peak, what is "reported" and why, ACI not
+  the IMF, the industry estimate, **"Status as of 27 Dec 2026"** built from `F.FEE_STATUS` / `F.CAP_STATUS` /
+  `F.STATUS_AS_OF`, the recreations line, 9 short sources with dates, "For education only. Not financial advice. Not
+  affiliated with NPCI or any app or bank.", 5 hashtags); as `pipeline/upload.py` `build_body` builds it with ALL 5
+  registered photos and the 14 chapters: **3,894 bytes** (limit 5,000). Tags (16), localizations es / pt / hi / id / de / fr
+  (titles 48-60 characters; Hindi in Devanagari with ₹ figures unchanged and 800 million as 80 करोड़), `sources` (10, with
+  URLs where they fit), `disclaimer`, `status` (the three constants and the re-check note), a thumbnail block (the real
+  thumbnail is the hook frame: `thumb_t` 13.13 proposed, 1A with everything lit), `pillar` **business**, `currency` INR,
+  `airs`, YouTube chapters as `{"title", "line"}`: 9,500 payments a second (1) · A cash country: India before UPI (10) · NEFT,
+  IMPS and NPCI (13) · The idea: one address for every bank (18) · The 2016 launch (30) · 8 November 2016 (36) · Zero fee for
+  shops, from 2020 (45) · The curve: 1 to 25 billion a month (49) · Smaller payments, everywhere (62) · Who pays for free UPI?
+  (68) · The 0.4% fee: announced, then on hold (78) · Outages and fraud (83) · Two apps, 77% of payments (91) · Three lessons
+  (96) (0:00, 0:39, 0:53, 1:21, 2:09, 2:36, 3:14, 3:36, 4:35, 5:06, 5:48, 6:14, 6:51, 7:12; the shortest is 14 s);
+  `end_screen` {start 454.198, end 470.198, after line 100} (16.0 s; lines 101-102 are spoken under it). Generator:
+  `scratchpad/L030/tools/make_meta30.py` (re-run it after any status change: it also measures the description).
+- `photos.json` + `assets/`: 5 credited photos, graded `natural`: P01 a card machine (JeepersMedia, CC BY 2.0; 1B), P02 a card
+  at a terminal (rawpixel.com, CC0; spare), P03 an Indian grocery store's shelves (djanimal, CC BY 2.0; planned 4D), P04
+  shopping on a phone (Robbert Noordzij, CC BY 2.0; planned 6E), **P05 an Indian vegetable market (shankar s., CC BY 2.0; NEW,
+  fetched from Openverse on 27 Dec 2026, credit file `assets/photos/india_vegetable_market.json`; 1D)**. Openverse answered
+  429 to most searches (UPI QR, Paytm QR, ATM queue 2016, market crowd: nothing fetched); a second candidate (a Pushkar street
+  vendor, a child in frame) was fetched and removed. Recreations R0 (the exchange and everything on it), R0b (the lamp units,
+  the call meter, the clocks, the generic switch). Unused photos drop out of the credits at stage 4. `credits.md` is a draft.
+- `LAYOUT.md`: the look, the world, the accent, the unit, the geometry, the camera path and the turns, a position plan for
+  chapters 2-6 (the curve as lamp columns from the real monthly values in IV; the bill on one ₹100-crore lamp scale in V; the
+  status plates in V and VI), the finale and end screen, the photo table.
+- `scene.py` (scaffold: the look, the board, the glow keys, the caption mask, the U sign payoffs (`DropMark` + `Flash`) and
+  the J numerals (`LabelLit`), the turns, placeholders, the placeholder finale with the end-screen composition), `items.py`
+  (this film's items; the docstring lists them), `probe_ch.py` (contact sheet per chapter; `L030_PROJECT=<dir>` probes a
+  scratch copy), `fonts/` (Teko SemiBold cond, IBM Plex Mono mono, Homemade Apple hand, Liberation Serif; LICENSES.txt).
+- **Chapter 1 complete**: `chapters/ch01.py`, lines 1-17. See below.
+
+### What chapter 1 contains (`chapters/ch01.py`, row 1, travelled RIGHT, positions 1A..1F at x = 0 ... 27,000; read its docstring)
+
+- A (lines 1-3), **frame 0**: UPI IN INDIA · NOVEMBER 2026 (header); **9,500** (600, ivory) / PAYMENTS EVERY SECOND / ON
+  AVERAGE · NOVEMBER 2026 (green) / NPCI DATA, AS REPORTED · 1 DEC 2026; a **call meter** (Bakelite box, nine white-on-black
+  drums) counting payments SINCE THIS FILM BEGAN, AT THAT RATE (`F.METER_RATE` × t: a clock; fast drums drawn crisp); right
+  a dark 10 x 10 lamp square, ??%, the dim ₹0 row. All on screen at t = 0 (`fade_in` 0), the camera a little wide (zoom 0.80:
+  the switchboard round the position blazing, glow 0.42) easing in to 0.885. On "one system" 87 lamps light from the bottom,
+  87% lands on "U-P-I" (OF ALL DIGITAL / PAYMENTS, BY COUNT / RBI · SEPTEMBER 2026 / ONE LAMP = 1% OF THEM); ₹0 / FEE FOR
+  CONSUMERS (PAYMENTS COUNCIL OF INDIA · 7 AUG 2026 / NPCI MDR FAQ · 15 SEP 2026) lights on "free". `meta.json` `thumb_t`
+  13.13 (E(3) + 0.3: everything lit, the frame still) is proposed; stage 4 decides and LOOKS at the png.
+- B (4-6) ONE LAMP = 1 LAKH · ONE SCALE: one field of 115 x 77 lamp caps (pitch 17); the camera pushes in (zoom 1.13) on its
+  corner where the first 13.86 lamps light on "thirteen", ringed, an arrow from 13.9 LAKH / CARD MACHINES · MARCH 2016; P01 (a
+  card machine) in a chrome bezel with its credit beside it; on "eighty-eight" the camera pulls back as the whole field sweeps
+  on (1.3 s) and 88.6 CRORE (green) / QR CODES FOR UPI · SEPTEMBER 2026 lands; ×639 on an ivory plate in the middle of the lit
+  field on "six hundred" / QR CODES FOR EACH 2016 CARD MACHINE; RBI: STATIC QR CODES ONLY · CARD MACHINES, MARCH 2016.
+- C (7-9) IN THIS FILM: a rail of eleven year-lamps 2016 -> 2026 fills on "ten years" (A CASH COUNTRY / 9,500 A SECOND);
+  five ivory designation strips (II THE IDEA · III THE SHOCK · IV THE CURVE · V THE BILL · VI THE CRACKS) whose lamps light as
+  the voice names them ("works", "took", "crack", "bill"); THE BILL · CHAPTER V (a green tag) on "who" and the plate ₹ ?
+  CRORE A YEAR on "bill" (**the open loop: chapter V must pay it off with ₹20,000 crore a year vs ₹2,000 crore, 1C's plate
+  returning**); the camera holds through line 9's 1.1 s beat (last key E(9) + 0.3) so the loop is read before the glide.
+- D (10-12) 2015-16 · DEBIT CARDS: on "Ten" the whole switchboard's lamps go nearly dark (glow 0.42 -> 0.012 over 1.2 s:
+  "ten years ago"); P05 (an Indian vegetable market) in a bezel; ONE LAMP = 10 CRORE: 80.7 ivory lamps (807 crore ATM
+  withdrawals) and 11.7 green lamps (117 crore shop payments) light on "nine", 87% / AT ATMS: 807 CRORE and 13% / AT SHOPS:
+  117 CRORE land; INDIA 6.7 lamps on "six point", CHINA 14.4 on "fourteen" (one lamp = one; same row length: one scale);
+  RBI BULLETIN · 10 JAN 2017 · YEAR 2015-16 and RBI · CONCEPT PAPER ON CARD ACCEPTANCE · 8 MAR 2016.
+- E (13-15) BEFORE UPI · TWO RAILS BETWEEN BANKS: two 24-hour exchange clocks; NEFT's batch dots appear inside grey bank
+  hours on "batches" (IN BATCHES · BEFORE 16 DEC 2019 / ILLUSTRATION · RBI, 6 DEC 2019: the times are a picture); IMPS 22
+  CRORE lands on "twenty-two" (TRANSFERS, ALL OF 2015-16); an arrow to ONE UPI DAY, NOV 2026, whose green sector sweeps 6.4
+  hours on "six and a half", ≈ 6.4 HOURS lands.
+- F (16-17) THE BANKS' SHARED SWITCH: NPCI in a chrome ring (lit green on "N-P-C-I"), NON-PROFIT · SINCE DEC 2008 / SET UP BY
+  BANKS, GUIDED BY THE RBI AND THE IBA / RBI · POLICY PAPER · 21 JAN 2019; five generic APP plugs left, six generic BANK jacks
+  right; on "connect" patch cords run from the plugs into the switch, on "every bank" arrows run to the jacks and their lamps
+  light; on "At first" the arrows and lamps go out, one faint lamp flickers (THE FIRST MONTHS: A TRICKLE); the green arrow out
+  right along the trunk line. Last key `E(17) − 0.15`.
+- Then scene.py's turn: U1's shutter falls at E(17) + 0.30 (I · A CASH COUNTRY / 2015-16: 87% OF DEBIT-CARD USES WERE AT
+  ATMS / ALL THAT YEAR'S IMPS ≈ 6.4 HOURS OF UPI TODAY, the last line in green), held, the camera follows the trunk line round
+  the corner down to J2 (II · ONE ADDRESS FOR EVERY BANK · 2016: THE IDEA), whose numeral is repainted green at L(18) − 0.30;
+  chapter 2 (placeholder) lands on 2A.
+- Checked (final code, final timing): `out/contact_ch01.jpg` (frame 0 and a still per line), `out/strips_ch01.jpg` (A->B,
+  the B push-in and pull-back, B->C, C->D, D->E, E->F: 8 frames each; F->U1->J2->2A: 12 frames: every glide shows the jack
+  field and the hardware between two positions (a rotary dial, a card holder, call meters, a bell, cords) with the lead lamp
+  running ahead and the trunk line lighting behind, motion-blurred; no empty frame), the 720p draft with voice
+  `out/draft_ch01.mp4` (0-83.5 s) and frames pulled from it at the hit words (`out/draft_ch01_frames.jpg`).
+  `scratchpad/L030/tools/checks.py films/L030_upi 0 79.5 0.25` finds nothing closer than 5 % to a side or 7 % to the top in
+  a hold, nothing readable under the 74 % line, no text under 20 px caps at 1080p and no overlapping texts; `rule4.py ... 1 17`
+  finds nothing; `make_beats.py` 0 warnings. Frame 0 and the thumbnail candidate were looked at full size at 1080p.
+  Fixed after the passes: kit `Land` returns a Num (now added: the first probes showed no figures); the meter's label ran off
+  the position; 1A's 9,500 comma sat on PAYMENTS (raised); the fast meter drums showed two half digits (crisp now); 1B's photo
+  credit and labels fell under the floor or the caption line in the push-in (credit beside the photo, push-in aimed lower,
+  88.6 CRORE appears on its word); 1C's two rail labels ran together; 1D's photo notes and card blocks collided (photo P05
+  instead of a drawn card, notes on two lines); 1E's source note sat under the left clock; 1F's long note ran into the bank
+  column, the trickle label crossed the arrows; phrases that repeated the voice (FEE FOR THE PERSON PAYING, DEBIT-CARD USES,
+  UPI QR CODES, NOT-FOR-PROFIT · SET UP DECEMBER 2008) re-worded; in the draft the bill (1C) and the trickle (1F) landed as
+  the camera was leaving (1C now holds through the beat, 1F dims on "At first"); the U sign's dropped shutter hung as a heavy
+  black block (now a slim slab in the sign's margin).
+
+### What stages 2-4 must know
+
+- Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15` (a position whose hit is the line's LAST word may hold to
+  `E(last) + 0.3` when the next position is in the same chapter: 1C does, so the bill is read); arrive on a position about
+  0.45 s after its first line starts; the glide between two positions is 5,400 px (about 1.0-1.3 s, motion blur; the lead lamp
+  runs ahead, the trunk line lights behind); holds drift zoom × 1.0 -> 1.03 and 4-14 px, the lamp (`light=`) walking to each
+  line's hero, `strength` 0.26-0.34.
+- **Even chapters travel LEFT** (position A at x = 27,000, the arrow out points left); odd ones right. The J sign sits 5,400 px
+  from position A: position A is not in the J hold, so it may be laid out at `L(first) − 0.6`.
+- **No position may arrive half-empty**: ch1 lays every position out on arrival (unlit lamp fields, dim `LitTxt`, pale
+  `Strip`s and `Plate`s, `Land(spin_from=...)` ? figures) and lights things on their words.
+- Lines are quick (Chatterbox reads about 3.4 words a second): most positions have 7-14 s.
+- **One scale per comparison; the lamps are the unit; say the unit on every position that counts with lamps.** Facts land at
+  once (`add(ctx.Land(...))`), never roll. Lamp sweeps are pictures. **Green = a payment that went through / the key figure;
+  nothing else is coloured** (ivory lamps for cash are neutral).
+- **The board's glow (`ctx.glow_keys`)**: stage 1's plan in `scene.py` (0.42 at frame 0 -> 0.012 from line 10 -> 0.006-0.02 in
+  II -> up to 0.10 in III -> 0.12 -> 0.45 across IV -> 0.45 in V-VI -> 0.55 at the end). Chapters may add keys inside their
+  own time (`ctx.glow_keys.append((t, g))`): e.g. III a visible jump after "eighty-six" / the December surge; IV the board
+  following the curve; VI a dip to 0 for half a second on the outages line. Keep ch1's keys.
+- Callbacks set up in ch1: **1C's open loop THE BILL · CHAPTER V and the plate ₹ ? CRORE A YEAR** -> V (5C: 200 lamps vs 20,
+  `F.COST_S` vs `F.SUPPORT_S`, "about a tenth"; let the plate return with ₹20,000 filled in) and 4F (the plate returns, still ?);
+  **1C's five chapter strips** (II THE IDEA · III THE SHOCK · IV THE CURVE · V THE BILL · VI THE CRACKS) -> each chapter's J sign;
+  **1F's switch** (NPCI hub, generic APP plugs, BANK jacks, patch cords) -> 2B (any app to any bank); **1E's IMPS clock** -> 2D
+  ("runs on IMPS"); **1B's lamp field (ONE LAMP = 1 LAKH)** -> 3B (15.9 lakh card machines in Nov 2016 on the same scale);
+  **1A's call meter** -> 4B (824 million a day) and the finale (it has been counting all film: about 4.5 million payments by
+  the end at the average rate); **1D's ivory "cash" lamps** -> 3A (86 of 100 go dark).
+- Sizes that read in 16:9 (world px at the position zoom 0.899, Teko caps 0.636 em): hook 600; hero numbers 210-320;
+  labels 92-110; headers 100-110; notes 86 (the floor: 24 px caps at 1080p); strips 150-210 high with 104 type; lamps r 6
+  (field) to 40 (rails); rings 9-16; arrows 10-16.
+- Photos: `Bezel` (chrome, four screws) + `Print(border=0.0, pin=False, sfx=False)` + `Glint`, a short credit note beside or
+  under it (two lines if long: the floor). No logo drawn; apps and banks generic or plain type. Recreations go in
+  `photos.json` `recreations` (stage 2: the directory card, the QR sticker, the phone + PIN pad, the IMF quote card; stage 3:
+  the fee card; stage 4: the phone in 6F).
+- The ExchangeBoard is drawn LIVE close up and from one cached image far away; the jack-field lamps (glow) and the trunk
+  line's lamps are drawn live at every zoom. `lit_s` follows the camera.
+- Sound (stage 4): items cue their own sounds (`DropMark` / `Flash` stamp = the shutter dropping, `LabelLit` pop, `Plate` /
+  `Strip` pop, `Cord` slide, `Ping` pop). Good fits for this world: relay clicks for lamps lighting (soft, in bursts on the big
+  sweeps), a plug seated in a jack, a lever key's clack, the call meter's ticking, a bell's single ring for a turn, the hum of
+  the exchange under glides; guard them off the words (L029's word guard).
+- The end screen: `meta.json` `end_screen` {start 454.198, end 470.198, after line 100}; the placeholder finale already parks
+  the whole board about 6.5-54.5 % across, above the captions (the right 40 % is the dark wall).
+- `meta.json` description: 3,894 bytes as `build_body` builds it with all 5 photos and 14 chapters (limit 5,000): do not
+  lengthen it much; unused photos drop out and free room.
+- Render speed: the 720p draft of 0-83.5 s (2,505 frames) with 3 workers took about 370 s (2.3 frames/s a worker); at 1080p
+  expect about 2.2x the pixels, so budget roughly 1.5 h for the full render (14,100 frames) in two sequential parts (L027 /
+  L028 / L029's method). Probe sheets of 18 stills take about 15-25 s.
+- **The machine was replaced once during stage 1 (about 04:12 UTC): background jobs died, files survived.** Commit the voice
+  and fonts as soon as the owner can.
+
+### Unsure (stage 1)
+
+- The look: a telephone-exchange switchboard (teak, black Bakelite jack fields, lamp caps, a green trunk line) is new for the
+  channel; structurally it shares the "rows of stations + a lit path + signs at the row ends" scaffold with L025-L029, but no
+  material, colour or object repeats. The green accent was chosen over amber to avoid saffron for an India-first audience.
+  Worth a look by the owner (frame 0 / the thumbnail: 9,500 / PAYMENTS EVERY SECOND with the 87 lamps and ₹0).
+- The call meter (payments since the film began at November 2026's average) is a picture of a rate, labelled as such; stage 4
+  may bring it back in the finale (about 4.5 million by the end).
+- 1E: NEFT's batch dots inside bank hours are an ILLUSTRATION (the research gives "in batches, in banking hours" before
+  16 Dec 2019, no times); labelled so on screen.
+- 1D uses P05 (an Indian vegetable market) for "India ran on cash": the photo shows a market, not cash; its note says what it is.
+- Line 46: medium.en heard "Roo-pay" as "rupee" (small.en: "RuPay"); kept (the name test heard RuPay twice). Line 84 "N-P-C-I"
+  at a sentence start is transcribed "And PC, I" (the letter N); kept.
+- Word count 1,223 (the brief asked about 1,250-1,450); the length (7:50) is inside the 7-9 minute target.
+- `pillar` "business" (the brief's).
+- The cap line says "pushed back more than once": supported by sources.md [NPCI-CAP] (Inc42, 31 Dec 2024: original deadline
+  31 Dec 2022, then 31 Dec 2024; now 31 Dec 2026), asserted in facts.py (`CAP_DEADLINES`).
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I A cash country | `chapters/ch01.py` | 1-17 | 0.40 | 79.07 | 78.7 s | 217 | row 1 (y 0), right | BUILT (stage 1) |
+| 2 II One address for every bank | `chapters/ch02.py` | 18-35 | 81.87 | 153.24 | 71.4 s | 200 | row 2 (y 2,700), left | placeholder (stage 2) |
+| 3 III The shock and the spark | `chapters/ch03.py` | 36-48 | 156.04 | 213.28 | 57.2 s | 160 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 4 IV The curve | `chapters/ch04.py` | 49-67 | 216.08 | 303.42 | 87.3 s | 231 | row 4 (y 8,100), left | placeholder (stage 3) |
+| 5 V Who pays for free | `chapters/ch05.py` | 68-82 | 306.22 | 371.42 | 65.2 s | 191 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 6 VI Where it can crack | `chapters/ch06.py` | 83-100 | 374.22 | 451.00 | 76.8 s | 201 | row 6 (y 13,500), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 101-102 | 454.60 | 462.04 | 7.4 s + 8.16 s tail (end 470.20) | 23 | U6, then the lift-off to the whole board | placeholder (stage 4) |
+
+Total 470.20 s (7:50.2), 1223 spoken words, 102 lines
+lines 18-48: 360 words, 131.4 s
+lines 49-82: 422 words, 155.3 s
+lines 83-100: 201 words, 76.8 s
+Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. **End screen**: the last 16 s
+are 454.198-470.198 (`meta.json` `end_screen`), from `L(101) − 0.4`; line 100 ends at 451.00 and its 3.6 s gap is the lift-off.
+Stage loads: stage 2 = chapters II-III (lines 18-48, 360 words, 131.4 s of lines), stage 3 = IV-V (lines 49-82, 422 words,
+155.3 s), stage 4 = VI (lines 83-100, 201 words, 76.8 s) + the finale (23 words) plus sound, render, thumbnail and pipeline files.
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
+chapter is a placeholder (the camera visits its six positions over a TO BUILD line), so the film always builds. Copy the
+shape of `chapters/ch01.py` (one block per position, A ... F, each ending with its camera keys). Note: `ctx.Land(...)`
+RETURNS a Num; wrap it in `add(...)` (ch01 defines a local `Land` that adds).
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) − 0.3, E(last) + 0.4]`. Items may appear up to
+   0.8 s before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there** (the U sign's
+   shutter falls at `E + 0.30`, held `E + 0.55 .. E + 1.10`, the J sign held `L − 0.45 .. L − 0.10`, its numeral repainted
+   green at `L − 0.30`). Put a chapter's LAST key at **`E(last) − 0.15`** and its FIRST key at **`L(first) + 0.45 ..
+   0.55`**. Chapter 6 ends on its last position at `E(100) − 0.15`; the finale owns everything after.
+2. **Own positions only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1780` and `y ± 780`
+   of a position's centre (type at least 7 % below the frame's top, everything else 5 % inside, nothing readable below the
+   74 % line = `y + 841` at the position zoom). Do not draw on the signs (scene.py owns them). End the chapter with a green
+   `Arrow` out of position F along `ctx.along(n)`. Positions are upright: never rotate a whole position.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived
+   arithmetic is fine when `facts.py` asserts it: add the assert in a NEW block at the END of facts.py, never inside the
+   verbatim MODEL BLOCK or stage 1's FILM BLOCK). **A fact lands at once: `add(ctx.Land(x, y, size, value, t, fmt=lambda v:
+   F.SOME_S, spin_from=...))`** or is static text; never a rolling number. Lamp sweeps (`LampField(lit=lambda t: ...)`)
+   are pictures of the unit; the call meter is a clock.
+4. **Honesty labels**: SECOND figures carry REPORTED (small type) or "about"; the 2016 months are APPROXIMATE (no decimals);
+   ACI's shares say ACI WORLDWIDE; the cost says INDUSTRY ESTIMATE, CITED BY NPCI; the fraud figures say LOK SABHA WRITTEN
+   REPLY, 21 DEC 2026, AS REPORTED and come with the proportion (≈ ₹4 per ₹1 lakh); recreations say RECREATION / EXAMPLE;
+   the fee and cap status come ONLY from `F.FEE_STATUS_S` / `F.CAP_STATUS_S` (screen only). No politics (no politician
+   named or shown, no praise or blame), no logos, apps and banks in plain type or generic.
+5. **Show a phrase one way**: do not type on screen, word for word, what the narrator says (3+ consecutive words). Check
+   with `scratchpad/L030/tools/rule4.py PROJECT first last` and `make_beats.py` (typed).
+6. **One accent: GREEN** (`LAMP` fills / rings / arrows / tags / lit lamps, `LAMP_DEEP` as type on ivory) = a payment that
+   went through, the key figure of a line. `INK` (ivory) for plain type on the black positions; `MUTE` for notes; `DIMTXT` /
+   `GHOST` for unlit labels; `PRINT` (black) on ivory things; neutral ivory lamps `(214, 206, 186)` for cash. No red.
+7. **No position may arrive half-empty**; no empty slot that reads as a missing image. Lay a position out on arrival and
+   light things on their words.
+8. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New
+   reusable items go in `items.py` (add a line to its docstring). Glow keys: append to `ctx.glow_keys` inside your own time.
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the SPOKEN text: write "U-P-I", "N-P-C-I", "Bheem", "Phone-Pay", "Roo-pay" as spoken) |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once (returns the Num: add it) |
+| `ctx.st(ch, k)` | centre of position k (0..5) in visiting order; `ctx.ulabel(ch)` its U sign, `ctx.jlabel(ch)` its J sign, `ctx.along(ch)` the route's direction ((1, 0) odd, (-1, 0) even), `ctx.seam_y(ch)` the trunk line's y |
+| `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + lamp key that frames a block in the safe box; returns the zoom; `ctx.fit(w, h)` = 0.899 for a position |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down (close-ups) |
+| `ctx.head(text, x, y, t, size=110)`, `ctx.note(text, x, y, t, size=86)` | position header (MUTE, tracked) and source line (86 is the floor: 24 px Teko caps at 1080p) |
+| `ctx.S`, `ctx.INK`, `ctx.MUTE`, `ctx.ACCENT` (LAMP), `ctx.ACCENT_DEEP`, `ctx.GHOST` | colours (`PRINT`, `IVORY`, `DIMTXT`, `CHROME` ... from items) |
+| `ctx.F` | `facts.py` |
+| `ctx.board`, `ctx.glow_keys`, `ctx.band`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.ExchangeBoard`; `Veil(ctx.board, ...)` sinks an old cluster back into its position; `board.lit_s(t)`, `board.point(s)`, `board.glow(t)`), the glow keys (append (t, g)), the caption mask, the revealed payoffs (`items.DropMark`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(100) + 0.1`) |
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L030_upi/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L030_upi/probe_ch.py 2 --extra 101.5,104    # add in-between moments
+python3 films/L030_upi/probe_ch.py 0 --times 95.2,96.0 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L030_upi/probe_ch.py 7                      # the finale (lines 101-102 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L030_upi --t0 75 --t1 160 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+```
+Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304593061043/scratchpad/L030/tools/`:
+`checks.py PROJECT T0 T1 [step] [maxspeed]` (every text at the camera's holds: EDGE 5 % / 7 %, LOW under 74 %, SMALL under
+20 px caps at 1080p (CAP = 0.636: Teko), OVER overlaps; it sees Txt / LitTxt / Num and every item with `texts_for_check`:
+Strip, Plate, Jack, CallMeter, DropMark), `rule4.py PROJECT first last` (+ `checks_lib.py`), `strips.py PROJECT OUT
+t0:t1[:n] ...`, `stills.py PROJECT OUTPREFIX t,t,... [size]`, `frames.py VIDEO OUT t,t,... [cols] [labels]`,
+`medium_check.py` (Whisper medium.en, beam 5), `make_meta30.py` (writes meta.json from facts.py and measures the
+description as `pipeline/upload.py` builds it; re-run it after a status change), `heroes30.py` (hero / typed), `notes30.py`
+(fact_notes), `make_est30.py` (a scratch copy with an estimated timing). `scratchpad/L030/make_script.py` wrote script.json
+(do NOT re-run it: it blanks hero / typed and the voice is frozen). `scratchpad/L030/cb30.py`: the voice script used for
+takes 2-6 (see "Voice").
+
+## Known quirks and traps
+
+- `cond` = Teko SemiBold: caps AND lower case; it HAS "₹ ≈ − – · × ÷ %"; NO "→" or "✓" (boxes): `items.Arrow`, `items.Check`.
+  Its comma descends far: leave room under big numbers with commas (1A's 9,500 was raised for it). `mono` = IBM Plex Mono.
+- `LampField(lit=...)` takes a number or a function of t (a float: the last lamp lit in part). Use `glow=False` for big
+  fields (thousands of lamps: 1B) or the blur gets heavy; `n=` for a partial last row; `order='up'` fills from the bottom.
+- The board's jack-field lamps are drawn LIVE every frame (`ExchangeBoard._field_lamps`, numpy-vectorised, culled to the
+  view; sparser far away); the static board (teak, Bakelite, jacks, hardware, positions, signs) is one cached image far away
+  and live vectors close up. `lit_s` follows the camera: keep pull-backs centred on the chapter's own row.
+- `DropMark` repaints the U sign's ivory middle and animates the shutter itself; the board's cached image still holds the
+  closed shutter, so a U sign is never drawn without its DropMark (scene.py adds all six). Never fade a DropMark.
+- `CallMeter(value=lambda t: ...)` is a clock; drums that turn faster than the frame rate are drawn as crisp digits.
+- `Num(spin_from=...)` shows ? figures until its word: lay a position out on arrival with them.
+- Kit `Txt` takes no `sfx=`. `kit.Tag(text, x, y, size, t_in, rgb=LAMP, text_rgb=PRINT)`: (x, y) = TOP centre (ch01's `tag()`
+  helper places it by its top-left).
+- `skia` `Image.toarray()` is BGRA; textures here are built from numpy with `kRGBA_8888_ColorType`.
+- facts.py: never define a model name (`PCT`-like) in a later block; formatters are `IN`, `CR`, `LK`, `RS_CR`, `RS_LC`, `PCTS`.
+
+## Remaining checklist
+
+- [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice
+      (built, checked with small.en and medium.en, the split fixed, two lines fixed, FROZEN), meta.json (description measured),
+      photos.json + assets (5 photos, one new), credits.md (draft), LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py),
+      chapter 1 built, probed, checked (checks.py, rule4.py), stripped, 720p draft with its frames (27 Dec 2026).
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/overrides.json`,
+      `audio/voice_check*.json` and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
+- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+      drafts with their frames; hero / typed of lines 18-48; photos.json recreations (directory card, QR sticker, phone + PIN
+      pad, the IMF quote card); STATE.md updated.
+- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`): the curve from `F.MONTHLY`, the bill on one ₹100-crore scale
+      paying off 1C's open loop, the fee STATUS plate from `F.FEE_STATUS_S`; probed, stripped, drafts; STATE.md updated.
+- [ ] Stage 4: chapter 6 (`chapters/ch06.py`, the cap STATUS plate from `F.CAP_STATUS_S`), `chapters/finale.py`, continuity and
+      sound passes (effects with a word guard, an optional score), **re-check FEE_STATUS / CAP_STATUS / STATUS_AS_OF with the
+      coordinator**, full 1080p render and review, captions (end-screen captions under the board), `credits.md`, `meta.json`
+      (`thumb_t`, re-run make_meta30.py if a status changed), unused photos out of `photos.json`, `tools/film_spec.py`.
