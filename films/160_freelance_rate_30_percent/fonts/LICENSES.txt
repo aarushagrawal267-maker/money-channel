@@ -1,0 +1,7 @@
+big.ttf: Sofia Sans Extra Condensed, wght 900 static instance (made with fontTools instancer from SofiaSansExtraCondensed[wght].ttf; Copyright 2019 The Sofia Sans Project Authors, https://github.com/lettersoup/Sofia-Sans), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasansextracondensed/SofiaSansExtraCondensed%5Bwght%5D.ttf (the question, hero figures, headings)
+bigm.ttf: Sofia Sans Extra Condensed, wght 700 static instance (same source and licence) (labels)
+note.ttf: Sofia Sans Semi Condensed, wght 600 static instance (fontTools instancer; Copyright 2019 The Sofia Sans Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasanssemicondensed/SofiaSansSemiCondensed%5Bwght%5D.ttf (notes, sources, fixed lines)
+noteb.ttf: Sofia Sans Semi Condensed, wght 800 static instance (same source and licence) (tags, the timesheet, the slip, the notes' corner figures)
+mark.ttf: Caveat Brush Regular (designed by Pablo Impallari; Copyright 2015 Google Inc.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/caveatbrush/CaveatBrush-Regular.ttf (the pink marker scrawls)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

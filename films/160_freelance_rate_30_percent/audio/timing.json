@@ -1,0 +1,125 @@
+{
+  "total_duration": 38.835,
+  "lead_in": 0.3,
+  "tail_out": 1.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "30% of what employers spend on a worker isn't wages.",
+      "vo": "Thirty percent of what employers spend on a worker isn't wages.",
+      "start": 0.3,
+      "end": 3.171,
+      "duration": 2.871
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "So what should a freelancer charge?",
+      "vo": "So what should a freelancer charge?",
+      "start": 3.321,
+      "end": 5.085,
+      "duration": 1.764
+    },
+    {
+      "id": 3,
+      "scene": "T02_package",
+      "caption": "On average, US private employers spend $47.39 per hour worked.",
+      "vo": "On average, US private employers spend forty-seven dollars thirty-nine per hour worked.",
+      "start": 5.435,
+      "end": 9.695,
+      "duration": 4.26
+    },
+    {
+      "id": 4,
+      "scene": "T02_package",
+      "caption": "Only $33.17 of it is wages.",
+      "vo": "Only thirty-three seventeen of it is wages.",
+      "start": 9.995,
+      "end": 11.888,
+      "duration": 1.893
+    },
+    {
+      "id": 5,
+      "scene": "T02_package",
+      "caption": "The other $14.22, 30%, is benefits:",
+      "vo": "The other fourteen twenty-two, thirty percent, is benefits:",
+      "start": 12.188,
+      "end": 14.762,
+      "duration": 2.574
+    },
+    {
+      "id": 6,
+      "scene": "T02_package",
+      "caption": "paid leave, insurance, retirement, employer taxes.",
+      "vo": "paid leave, insurance, retirement, employer taxes.",
+      "start": 14.882,
+      "end": 17.941,
+      "duration": 3.059
+    },
+    {
+      "id": 7,
+      "scene": "T03_freelancer",
+      "caption": "A freelancer gets none of it,",
+      "vo": "A freelancer gets none of it,",
+      "start": 18.291,
+      "end": 19.526,
+      "duration": 1.235
+    },
+    {
+      "id": 8,
+      "scene": "T03_freelancer",
+      "caption": "and pays both halves of Social Security and Medicare: 15.3%.",
+      "vo": "and pays both halves of Social Security and Medicare: fifteen point three percent.",
+      "start": 19.646,
+      "end": 23.364,
+      "duration": 3.718
+    },
+    {
+      "id": 9,
+      "scene": "T03_freelancer",
+      "caption": "Plus unpaid hours finding clients.",
+      "vo": "Plus unpaid hours finding clients.",
+      "start": 23.664,
+      "end": 25.654,
+      "duration": 1.991
+    },
+    {
+      "id": 10,
+      "scene": "T03_freelancer",
+      "caption": "So a $33-an-hour job isn't $33 an hour freelancing.",
+      "vo": "So a thirty-three dollar an hour job isn't thirty-three dollars an hour freelancing.",
+      "start": 25.954,
+      "end": 29.586,
+      "duration": 3.631
+    },
+    {
+      "id": 11,
+      "scene": "T04_price",
+      "caption": "Start with the whole package: $47.39.",
+      "vo": "Start with the whole package: forty-seven thirty-nine.",
+      "start": 29.936,
+      "end": 32.357,
+      "duration": 2.421
+    },
+    {
+      "id": 12,
+      "scene": "T04_price",
+      "caption": "If one hour out of four goes unbilled, that's $63.19.",
+      "vo": "If one hour out of four goes unbilled, that's sixty-three nineteen.",
+      "start": 32.657,
+      "end": 36.258,
+      "duration": 3.601
+    },
+    {
+      "id": 13,
+      "scene": "T04_price",
+      "caption": "Because a paycheck hides it:",
+      "vo": "Because a paycheck hides it:",
+      "start": 36.558,
+      "end": 37.835,
+      "duration": 1.277
+    }
+  ]
+}
