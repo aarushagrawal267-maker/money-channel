@@ -3121,5 +3121,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "160_freelance_rate_30_percent",
+    "video_id": "enSo2YFATCA",
+    "url": "https://youtu.be/enSo2YFATCA",
+    "title": "How Much Should You Charge Freelancing? Add the Hidden 30%",
+    "uploaded_at": "2026-12-27T19:39:02Z",
+    "publish_at": "2027-01-13T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

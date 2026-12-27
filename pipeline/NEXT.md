@@ -263,3 +263,4 @@
 - 2026-12-27: Short 157 (Quibi) uploaded, see posted.json; Short 158 (AWS) agent started.
 - 2026-12-27: Short 158 (AWS) uploaded, see posted.json. Short 159 (FD real return) agent started; HOLD its upload until India's Dec 2026 CPI (~12 Jan 16:00 IST), then update CPI constant if needed (films/159_fd_real_return_india/update_cpi.md), schedule 2027-01-13T18:30:00+05:30 and upload.
 - 2026-12-27: Short 159 (FD real return) made and committed (8079846), NOT scheduled: reminder trig_01J4qSKPoG2oboEHuKTcy2gh fires 12 Jan 2027 17:13 IST to check Dec CPI (MoSPI release 12 Jan), update via update_cpi.md if needed, then schedule 2027-01-13T18:30:00+05:30 and upload. Short 160 (freelance rate) agent started.
+- 2026-12-27: Short 160 (freelance rate) uploaded, see posted.json. Short 161 (Google pays Apple) agent started.
