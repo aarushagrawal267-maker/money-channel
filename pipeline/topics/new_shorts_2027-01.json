@@ -531,7 +531,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "Famous product, a visible trick and global relevance: a money-trap story that doesn't feel like a lecture.",
-  "scheduling_note": "UK-only change, figures in GBP; £2.50 was the expected price, label it so. Shrinkflation is not covered in the 30 Dec inflation long (old spec); if you treat it as the same topic, move it to 14 Jan or later."
+  "scheduling_note": "UK-only change, figures in GBP; £2.50 was the expected price, label it so. Shrinkflation is not covered in the 30 Dec inflation long (old spec); if you treat it as the same topic, move it to 14 Jan or later.",
+  "planned_id": "162",
+  "planned_slot_ist": "2027-01-14T18:30:00+05:30"
  },
  {
   "slug": "salary_negotiation_66",
@@ -599,7 +601,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "A shocking, sourced number plus a fix viewers can act on the same day.",
-  "scheduling_note": "Same 'fee turned into an APR' angle as the 29 Dec payday-loan Short, so keep 14+ days from it. Don't claim current status of the 2024 CFPB overdraft rule."
+  "scheduling_note": "Same 'fee turned into an APR' angle as the 29 Dec payday-loan Short, so keep 14+ days from it. Don't claim current status of the 2024 CFPB overdraft rule.",
+  "planned_id": "156",
+  "planned_slot_ist": "2027-01-12T18:30:00+05:30"
  },
  {
   "slug": "subscriptions_86_vs_219",
@@ -684,7 +688,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "Fits the channel name (Penny to Billion), a classic viral puzzle, and the day-20 twist keeps people watching to the end.",
-  "scheduling_note": "Compounding topic: keep 14+ days from the 25 Dec compounding long and the 1 Jan start-early Short."
+  "scheduling_note": "Compounding topic: keep 14+ days from the 25 Dec compounding long and the 1 Jan start-early Short.",
+  "planned_id": "168",
+  "planned_slot_ist": "2027-01-16T18:30:00+05:30"
  },
  {
   "slug": "loss_recovery_math",
@@ -717,7 +723,9 @@
   ],
   "related_long": "L008_stock_market",
   "why_it_should_work": "One rule and one number, a markets explainer with high retention potential.",
-  "scheduling_note": "Both this and the Nikkei Short are 'how long to recover' stories; keep them 14+ days apart. Spec writer: confirm closes with S&P Dow Jones Indices."
+  "scheduling_note": "Both this and the Nikkei Short are 'how long to recover' stories; keep them 14+ days apart. Spec writer: confirm closes with S&P Dow Jones Indices.",
+  "planned_id": "183",
+  "planned_slot_ist": "2027-01-21T22:30:00+05:30"
  },
  {
   "slug": "zimbabwe_35_quadrillion",
@@ -750,7 +758,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "A visual, unbelievable number that explains inflation better than any chart.",
-  "scheduling_note": "Keep 14+ days from the 30 Dec inflation long. Economics only: no politicians named."
+  "scheduling_note": "Keep 14+ days from the 30 Dec inflation long. Economics only: no politicians named.",
+  "planned_id": "167",
+  "planned_slot_ist": "2027-01-16T06:30:00+05:30"
  },
  {
   "slug": "tax_refund_3366",
@@ -771,7 +781,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "Timely for the Feb-April refund season with heavy search interest and one clear reframe.",
-  "scheduling_note": "Keep 14+ days from tax_bracket_myth (8 Jan)."
+  "scheduling_note": "Keep 14+ days from tax_bracket_myth (8 Jan).",
+  "planned_id": "184",
+  "planned_slot_ist": "2027-01-22T06:30:00+05:30"
  },
  {
   "slug": "rent_to_own_tv",
@@ -804,7 +816,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "The brief's named trap, with simple arithmetic and a shocking total.",
-  "scheduling_note": "Keep 14+ days from the 29 Dec payday-loan Short. The often-quoted '70% end up buying' comes from a 2000 FTC survey via secondary sources; leave it out unless confirmed."
+  "scheduling_note": "Keep 14+ days from the 29 Dec payday-loan Short. The often-quoted '70% end up buying' comes from a 2000 FTC survey via secondary sources; leave it out unless confirmed.",
+  "planned_id": "165",
+  "planned_slot_ist": "2027-01-15T18:30:00+05:30"
  },
  {
   "slug": "sensex_100_to_80000",
@@ -866,7 +880,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "A checkout trap millions fall into, with a crisp official example.",
-  "scheduling_note": "Keep 14+ days from the 27 Dec no-cost EMI Short and the 1 Jan credit-card long."
+  "scheduling_note": "Keep 14+ days from the 27 Dec no-cost EMI Short and the 1 Jan credit-card long.",
+  "planned_id": "174",
+  "planned_slot_ist": "2027-01-18T22:30:00+05:30"
  },
  {
   "slug": "degree_earnings_774",
@@ -922,7 +938,9 @@
   ],
   "related_long": null,
   "why_it_should_work": "India money math in ₹ on a huge Indian search topic (SIP), using a lever the channel hasn't covered.",
-  "scheduling_note": "Keep 14+ days from the 1 Jan start-early Short and 26 Dec save-for-$1M Short. Hook number is computed (assert it in the spec); disclaimer on screen."
+  "scheduling_note": "Keep 14+ days from the 1 Jan start-early Short and 26 Dec save-for-$1M Short. Hook number is computed (assert it in the spec); disclaimer on screen.",
+  "planned_id": "177",
+  "planned_slot_ist": "2027-01-19T22:30:00+05:30"
  },
  {
   "slug": "negative_equity_car_loan",
@@ -946,5 +964,1233 @@
   "scheduling_note": "Third car-finance topic in a month (car loan 24 Dec, depreciation 28 Dec): keep 14+ days away. A Q3 2026 Edmunds figure (29.1%, $7,107) was seen only secondhand; update if Edmunds has published it.",
   "planned_id": "152",
   "planned_slot_ist": "2027-01-11T18:30:00+05:30"
+ },
+ {
+  "slug": "nintendo_wii_u_to_switch",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Did the Wii U Fail? Then Switch Sold 157 Million",
+  "hook": "13.56 million: that's all the Wii U ever sold, and Nintendo's very next console sold 157 million.",
+  "story": "Nintendo's Wii U (2012) struggled and sold just 13.56 million units; Nintendo posted three straight years of operating losses (FY to March 2012, 2013 and 2014), the first in its history. The twist: in 2017 it launched the Switch, one machine that works on the TV and in your hands, and by 30 Sept 2026 it had shipped 157.20 million, passing the DS as Nintendo's best-selling hardware ever. Lesson: a flop is information; fix the one thing customers didn't get and keep what you're best at (the games).",
+  "key_facts": [
+   {
+    "fact": "Life-to-date hardware shipments as of 30 Sept 2026: Wii U 13.56 million, Nintendo Switch 157.20 million, Nintendo DS 154.02 million, Switch 2 26.35 million",
+    "source": "Nintendo IR, Dedicated Video Game Sales Units",
+    "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+    "date": "data as of 2026-09-30"
+   },
+   {
+    "fact": "Nintendo's first-ever annual operating loss: 37.3 billion yen for the year to March 2012 (blamed mainly on the 3DS, before the Wii U launched)",
+    "source": "Game Informer; Nintendo IR results summary",
+    "url": "https://www.gameinformer.com/b/news/archive/2012/04/26/nintendo-post-first-annual-loss.aspx",
+    "date": "2012-04-26"
+   },
+   {
+    "fact": "Operating loss of 46.4 billion yen for the year to March 2014, the third year in the red (36.4 billion yen loss the year before); Wii U shipped 2.72 million that year against an original 9 million target",
+    "source": "Game Informer",
+    "url": "https://gameinformer.com/b/news/archive/2014/05/07/nintendo-financial-results-worse-than-expected-on-slumped-wii-u-sales.aspx",
+    "date": "2014-05-07"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A product every US and Indian teen knows, a flop-to-comeback twist and one clean number: the same shape as the channel's best Short (Tata Nano).",
+  "scheduling_note": "Nintendo reports shipments (sell-in): say 'shipped' or 'sold to stores'. Tie only the FY2013-14 losses to the Wii U (FY2012's loss was the 3DS). No comparisons with other console makers. No 14-day conflict.",
+  "planned_id": "153",
+  "planned_slot_ist": "2027-01-11T06:30:00+05:30"
+ },
+ {
+  "slug": "campa_cola_comeback",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Campa Cola Comeback: ₹22 Crore Buy, ₹4,700 Crore Sales",
+  "hook": "₹22 crore: what Reliance reportedly paid for Campa Cola in 2022, and in FY26 Campa sold over ₹4,700 crore.",
+  "story": "When Coca-Cola left India in 1977 after a dispute over a foreign-exchange law, Indian colas like Campa filled the gap; Coke came back in 1993, bought Thums Up and its sister brands, and Campa faded away. In 2022 Reliance bought the old name for a reported ₹22 crore and relaunched it in 2023 at low prices through its huge distribution network. The twist: by FY26 Campa's gross sales passed ₹4,700 crore and it became India's fourth-largest fizzy-drink maker. Lesson: a forgotten brand still carries memory; price and distribution can wake it up.",
+  "key_facts": [
+   {
+    "fact": "Reliance Retail acquired Campa from Delhi-based Pure Drinks Group for around ₹22 crore (price not officially disclosed)",
+    "source": "The Tribune (PTI report)",
+    "url": "https://www.tribuneindia.com/news/business/reliance-acquires-soft-drink-brand-campa-for-rs-22-crore-427417",
+    "date": "2022-08-31"
+   },
+   {
+    "fact": "Campa recorded gross sales of more than ₹4,700 crore in FY26, from Reliance Industries' Q4 FY26 earnings presentation; Campa is now India's fourth-largest carbonated soft drink producer",
+    "source": "Business Today",
+    "url": "https://www.businesstoday.in/latest/corporate/story/campa-adds-rs-4700-crore-fizz-to-reliances-consumer-biz-527453-2026-04-25",
+    "date": "2026-04-25"
+   },
+   {
+    "fact": "Reliance relaunched Campa in three flavours in 2023",
+    "source": "Business Today (visual story)",
+    "url": "https://businesstoday.in/visualstories/corporates/campa-cola-is-back-mukesh-ambani-led-reliance-rolls-out-new-campa-in-3-flavours-25689-10-03-2023",
+    "date": "2023-03-10"
+   },
+   {
+    "fact": "Coca-Cola left India in 1977 after refusing FERA rules on Indian equity and handing over know-how; it returned in 1993 and bought Parle's soft-drink brands (Thums Up, Limca, Gold Spot). SECONDARY source: confirm with a newspaper archive",
+    "source": "Atlas Obscura",
+    "url": "https://www.atlasobscura.com/articles/what-is-thums-up",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": "L013_dhirubhai",
+  "why_it_should_work": "A famous Indian product with a death-and-revival twist and a big ₹ jump, plus a Coca-Cola rivalry US viewers recognise.",
+  "scheduling_note": "Keep 14+ days from the Jio Short (6 Jan, Reliance) and Buffett's Coca-Cola dividend (10 Jan): 24 Jan in the plan. Say 'reportedly' for ₹22 crore; ₹4,700 crore is gross sales, not profit. Name no politicians for the 1977 exit.",
+  "planned_id": "191",
+  "planned_slot_ist": "2027-01-24T18:30:00+05:30"
+ },
+ {
+  "slug": "tata_jlr_2_3_billion",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Jaguar Land Rover: Ford Paid $5.2B, Tata Paid $2.3B",
+  "hook": "$2.3 billion: what Tata Motors paid Ford for Jaguar and Land Rover in 2008, less than half of what Ford had paid.",
+  "story": "Ford bought Jaguar in 1989 and Land Rover in 2000 for about $5.2 billion in total, then sold both to India's Tata Motors in 2008 for $2.3 billion (about ₹9,200 crore at the time) as it shed brands to focus on Ford itself. Under Tata the British brands kept their identity and got new models. The twist: in FY25 JLR made about £2.5 billion profit before tax and exceptional items, its best in a decade and, at FY25 exchange rates, more than the whole 2008 price in a single year. Lesson: a business is worth what its next owner can make it earn, not what the last owner paid.",
+  "key_facts": [
+   {
+    "fact": "Tata Motors completed the acquisition of Jaguar Land Rover on 2 June 2008 at a cost of US$2.3 billion on a cash-free, debt-free basis",
+    "source": "JLR media release (Tata Motors)",
+    "url": "https://media.jaguarlandrover.com/node/4917",
+    "date": "2008-06-02"
+   },
+   {
+    "fact": "Ford paid $2.5 billion for Jaguar in 1989 and $2.7 billion for Land Rover in 2000 (spec writer: confirm wording in the AP text)",
+    "source": "The Daily Record (AP)",
+    "url": "https://thedailyrecord.com/2008/03/26/ford-sells-jaguar-land-rover-to-indias-tata-motors/",
+    "date": "2008-03-26"
+   },
+   {
+    "fact": "Tata got JLR for under half of what Ford had paid, the largest acquisition by an Indian automobile company",
+    "source": "Business Standard",
+    "url": "https://business-standard.com/article/companies/tata-gets-jlr-for-knock-down-price-108032701003_1.html",
+    "date": "2008-03-27"
+   },
+   {
+    "fact": "JLR FY25 (year to March 2025) profit before tax and exceptional items about £2.5 billion, best in a decade",
+    "source": "JLR full-year results release",
+    "url": "https://media.jaguarlandrover.com/news/2025/05/jlr-delivers-strong-full-year-performance",
+    "date": "2025-05"
+   },
+   {
+    "fact": "$2.3 billion was roughly ₹9,200 crore at the time (SECONDARY)",
+    "source": "Autocar Pro",
+    "url": "https://www.autocarpro.in/news-national/throwback-thursday-tata-motors-completes-acquisition-jaguar-land-rover-20180",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "An India story with brands the whole world knows and a clear underdog twist; car fans in the US and India both search it.",
+  "scheduling_note": "Keep 14+ days from Royal Enfield (8 Jan) and Ambassador (9 Jan), also Indian auto stories: 22 Jan in the plan. Label the profit 'FY25' (JLR's FY26 was hit by the Sept 2025 cyberattack) and assert the £-to-$ conversion with a dated rate. Leave out the popular 'Ford humiliated Ratan Tata' anecdote (not documented).",
+  "planned_id": "185",
+  "planned_slot_ist": "2027-01-22T18:30:00+05:30"
+ },
+ {
+  "slug": "pixar_10m_to_7_4b",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Steve Jobs Bought Pixar for $10M. Disney Paid $7.4 Billion",
+  "hook": "$7.4 billion: what Disney paid in 2006 for Pixar, a studio Steve Jobs bought for about $10 million in 1986.",
+  "story": "In 1986 Steve Jobs bought Lucasfilm's computer graphics division for about $10 million (reportedly $5 million to Lucasfilm and $5 million into the company) and named it Pixar; it was meant to sell graphics computers. It pivoted to animation and in 1995 released Toy Story, the first fully computer-animated feature. The twist: in 2006 Disney bought Pixar in an all-stock deal worth $7.4 billion, making Jobs Disney's largest shareholder. Lesson: the real asset was the team and the technology, once it was pointed at the right market.",
+  "key_facts": [
+   {
+    "fact": "Disney agreed to buy Pixar for $7.4 billion in an all-stock deal",
+    "source": "CNN Money",
+    "url": "https://money.cnn.com/2006/01/24/news/companies/disney_pixar_deal/",
+    "date": "2006-01-24"
+   },
+   {
+    "fact": "Jobs bought Pixar for $10 million in 1986, when it was more a computer company than a studio",
+    "source": "AFP via Phys.org",
+    "url": "https://phys.org/news/2011-10-steve-jobs-pixar-vision-cash.pdf",
+    "date": "2011-10"
+   },
+   {
+    "fact": "Lucas first asked $30 million; the deal was $10 million: $5 million to Lucas and $5 million invested in the company (citing The Wall Street Journal)",
+    "source": "The Register",
+    "url": "https://www.theregister.com/2011/10/06/steve_jobs_bio_1?page=6",
+    "date": "2011-10-06"
+   },
+   {
+    "fact": "Contemporary report: Jobs paid an undisclosed amount 'in the millions' for a majority of Pixar; its 43 employees held the rest",
+    "source": "The New York Times (reprint)",
+    "url": "https://tech-insider.org/unix/research/1986/0207.html",
+    "date": "1986-02-07"
+   },
+   {
+    "fact": "Jobs got about 7% of Disney stock and a board seat after the deal",
+    "source": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/january-24/walt-disney-announces-7-4-billion-purchase-of-pixar",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Toy Story and Steve Jobs are known worldwide, and $10 million to $7.4 billion is a jaw-drop number with a pivot lesson.",
+  "scheduling_note": "Keep 14+ days from Marvel (7 Jan, another Disney purchase): 21 Jan in the plan. CNN's Fortune timeline says $5 million: say 'about $10 million, half invested in the company'. Don't call Jobs Pixar's founder.",
+  "planned_id": "181",
+  "planned_slot_ist": "2027-01-21T06:30:00+05:30"
+ },
+ {
+  "slug": "quibi_1_75_billion",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Did Quibi Fail? $1.75 Billion Gone in 6 Months",
+  "hook": "$1.75 billion raised, and Quibi shut down about six months after it launched.",
+  "story": "Quibi raised $1.75 billion from Hollywood studios and investors to sell 10-minute shows made for phones, and launched in April 2020 with big-name stars. Too few people paid: it had about half a million subscribers when it announced its closure in October 2020; it shut on 1 December. The twist: short vertical video did take over, just for free on TikTok and YouTube Shorts, the format you're watching now. Lesson: money can't buy demand; test small before you spend big.",
+  "key_facts": [
+   {
+    "fact": "Quibi raised $1.75 billion in two funding rounds",
+    "source": "Crunchbase News",
+    "url": "https://news.crunchbase.com/news/quibi-shutting-down/",
+    "date": "2020-10-21"
+   },
+   {
+    "fact": "Quibi announced it was shutting down just months after launching in April 2020",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/news/all/quibi-shutting-down-just-months-after-launching-n1244215",
+    "date": "2020-10-21"
+   },
+   {
+    "fact": "About 500,000 subscribers at the announcement; about $350 million left to return to investors (citing The Information: SECOND-HAND)",
+    "source": "Business Insider via Yahoo News",
+    "url": "https://news.yahoo.com/ill-fated-startup-quibi-went-155213190.html",
+    "date": "2020-10"
+   },
+   {
+    "fact": "The founders' letter: 'our failure was not for lack of trying'",
+    "source": "Fortune",
+    "url": "https://fortune.com/2020/10/21/quibi-calls-quits-our-failure-was-not-for-lack-of-trying/",
+    "date": "2020-10-21"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A famous failure with a huge number and a meta twist that pays off inside the Shorts feed itself.",
+  "scheduling_note": "Subscriber count and the $350M return are second-hand: label 'reported'. Mention the April 2020 launch neutrally (no pandemic deaths). No blame on named people.",
+  "planned_id": "157",
+  "planned_slot_ist": "2027-01-12T22:30:00+05:30"
+ },
+ {
+  "slug": "nirma_vs_surf",
+  "pillar": "founder",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Nirma vs Surf: How a ₹3 Detergent Took On a Giant",
+  "hook": "₹3 a kilo against Surf's ₹13: that's how a chemist's backyard detergent, Nirma, took on a giant.",
+  "story": "In 1969 Karsanbhai Patel, a chemist in a Gujarat government department, mixed detergent powder at home and sold it door to door from his bicycle in Ahmedabad for about ₹3 a kilo, when Hindustan Lever's Surf cost about ₹13. Low price, mass distribution and a catchy jingle turned Nirma into a household name. The twist: the giant answered by launching its own cheap detergent, Wheel, copying the underdog. Lesson: there is a huge market below the premium price; whoever serves it well can win.",
+  "key_facts": [
+   {
+    "fact": "Nirma sold at about ₹3 a kilo when the cheapest competing brand cost about ₹13 (summary seen in search; spec writer: confirm article text)",
+    "source": "Business Standard, 'Inventor of low-cost detergents'",
+    "url": "https://www.business-standard.com/amp/article/economy-policy/inventor-of-low-cost-detergents-110080400121_1.html",
+    "date": "2010-08-04"
+   },
+   {
+    "fact": "Patel sold detergent door to door on his bicycle while working as a government chemist",
+    "source": "Business Today (visual story)",
+    "url": "https://businesstoday.in/visualstories/corporates/from-selling-detergent-door-to-door-on-his-bicycle-to-competing-with-unilever-and-pg-meet-nirma-founder-karsanbhai-patel-and-know-the-tragic-story-behind-the-iconic-nirma-girl-61616-10-09-2023",
+    "date": "2023-10-09"
+   },
+   {
+    "fact": "Some sources give the launch price as ₹3.50 a kilo, with Surf at ₹13 (SECONDARY)",
+    "source": "The Better India",
+    "url": "https://www.thebetterindia.com/171504/gujarat-nirma-karsanbhai-patel-make-in-india/",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   },
+   {
+    "fact": "Hindustan Lever launched Wheel (late 1980s) to compete at the low end against Nirma; documented in the LBS case 'Levers for Change' (Butler, 2000). SECOND-HAND (case-study slide decks)",
+    "source": "London Business School case via secondary summaries",
+    "url": "https://www.slideshare.net/slideshow/hll-nirma/73443564",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Every Indian knows the Nirma jingle; an underdog beating a multinational with one price number travels well globally too.",
+  "scheduling_note": "Price is ₹3 or ₹3.50 by source: say 'about ₹3'. Wheel's launch year and any market-share figure are second-hand: confirm or drop. Leave out the Nirma-girl family story (a death). Keep apart from lijjat (also an Indian founder story).",
+  "planned_id": "163",
+  "planned_slot_ist": "2027-01-14T22:30:00+05:30"
+ },
+ {
+  "slug": "meta_reality_labs_83b",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Has Meta Lost on the Metaverse? $83.6 Billion",
+  "hook": "$83.6 billion: what Meta's Reality Labs has lost since 2020, $19.2 billion of it in 2025 alone.",
+  "story": "Facebook renamed itself Meta in 2021 to bet on virtual and augmented reality, and its Reality Labs unit has lost money every year: $19.19 billion in 2025 on only about $2.2 billion of revenue. Add up the yearly losses since 2020 and it's about $83.6 billion. The twist: Meta still made $60.46 billion of net profit in 2025, because ads on Facebook, Instagram and WhatsApp pay for the bet. Lesson: only a business with a cash machine can afford losses this size; everyone else should test small.",
+  "key_facts": [
+   {
+    "fact": "Meta full-year 2025: revenue $200.97 billion, net income $60.46 billion",
+    "source": "Meta Q4 and full-year 2025 results release",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+    "date": "2026-01-28"
+   },
+   {
+    "fact": "Reality Labs 2025 operating loss $19.19 billion vs $17.73 billion in 2024; 2025 revenue about $2.21 billion",
+    "source": "GamesBeat (from Meta's results)",
+    "url": "https://gamesbeat.com/meta-reports-19-2-billion-in-losses-for-its-reality-labs-metaverse-division-in-2025/",
+    "date": "2026-01"
+   },
+   {
+    "fact": "Yearly Reality Labs losses 2020-2025 ($6.62B, $10.19B, $13.71B, $16.12B, $17.72B, $19.19B) sum to about $83.6 billion (computed; assert in spec)",
+    "source": "Outlook Respawn (from Meta filings)",
+    "url": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/meta-retains-optimism-in-vr-after-reality-labs-loses-836-billion",
+    "date": "2026-01"
+   },
+   {
+    "fact": "Meta guided Reality Labs operating losses in 2026 to be similar to 2025",
+    "source": "Meta Q4 and full-year 2025 results release",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+    "date": "2026-01-28"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Everyone uses Instagram or WhatsApp; a giant loss with a 'who pays for it' twist is a classic how-it-makes-money story.",
+  "scheduling_note": "The $83.6B total is a sum of yearly segment losses: assert it and say 'since 2020'. Meta's 2026 results (~late Jan 2027) may come out near air date: keep '2025' labels. No stock talk.",
+  "planned_id": "170",
+  "planned_slot_ist": "2027-01-17T06:30:00+05:30"
+ },
+ {
+  "slug": "amazon_aws_profit",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Amazon Really Makes Money: AWS Is 57% of Profit",
+  "hook": "18% of Amazon's sales but 57% of its operating profit: the part of Amazon you never see.",
+  "story": "Most people think of Amazon as boxes on the doorstep, and shopping does bring in most of the money: $588 billion of 2025's $716.9 billion in sales. But Amazon Web Services, which rents computing power to other companies, made $128.7 billion of sales and $45.6 billion of the company's $80.0 billion operating income. The twist: the cloud business is less than a fifth of revenue but well over half the profit. Lesson: to understand a company, follow the profit, not the sales.",
+  "key_facts": [
+   {
+    "fact": "2025 net sales $716.9 billion: North America $426.3B, International $161.9B, AWS $128.7B (+20%)",
+    "source": "Amazon Q4 2025 results release",
+    "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+    "date": "2026-02-05"
+   },
+   {
+    "fact": "2025 operating income $80.0 billion; AWS segment operating income $45.6 billion (vs $39.8B in 2024)",
+    "source": "Amazon Q4 2025 results release",
+    "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+    "date": "2026-02-05"
+   },
+   {
+    "fact": "Computed shares: AWS 128.7/716.9 = 18% of sales; 45.6/80.0 = 57% of operating income (segment vs consolidated, an approximation)",
+    "source": "Computed from Amazon's figures",
+    "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+    "date": "2026-02-05"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A 'how X really makes money' twist about a company everyone uses, told with two simple percentages.",
+  "scheduling_note": "Assert both percentages in the spec. Amazon's 2026 results arrive in early Feb 2027, after the air date. No 14-day conflict.",
+  "planned_id": "158",
+  "planned_slot_ist": "2027-01-13T06:30:00+05:30"
+ },
+ {
+  "slug": "youtube_1_65_billion",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Google Bought YouTube for $1.65B. Now It Makes $60B a Year",
+  "hook": "$1.65 billion: what Google paid for YouTube in 2006, and in 2025 YouTube brought in over $60 billion.",
+  "story": "In 2006 YouTube was a video site less than two years old, with no profits and plenty of copyright worries, and Google paid $1.65 billion in stock for it, its most expensive deal at the time. Many said Google had overpaid. The twist: in 2025 YouTube's revenue from ads and subscriptions passed $60 billion, and the Short you're watching is part of it. Lesson: Google bought a habit, not a business, and it took nearly two decades to pay off.",
+  "key_facts": [
+   {
+    "fact": "Google to acquire YouTube for $1.65 billion in stock",
+    "source": "Google press release (SEC filing, Exhibit 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+    "date": "2006-10-09"
+   },
+   {
+    "fact": "The deal was the most expensive in Google's eight-year history",
+    "source": "NPR",
+    "url": "https://www.npr.org/transcripts/6227759",
+    "date": "2006-10"
+   },
+   {
+    "fact": "YouTube's annual revenue topped $60 billion across ads and subscriptions in 2025 (Alphabet Q4 2025 earnings call)",
+    "source": "Marketing Dive",
+    "url": "https://www.marketingdive.com/news/youtube-annual-revenue-tops-60b-as-googles-focus-expands-beyond-ads/811445/",
+    "date": "2026-02"
+   },
+   {
+    "fact": "YouTube ad revenue in Q4 2025 alone was $11.38 billion",
+    "source": "9to5Google (Alphabet results)",
+    "url": "https://9to5google.com/2026/02/04/alphabet-q4-2025-earnings/",
+    "date": "2026-02-04"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "The viewer is on YouTube right now; a small-price-to-giant-business number with a self-referential twist.",
+  "scheduling_note": "Keep 14+ days from Yahoo (5 Jan, a tech-deal story): 19 Jan in the plan, 5 days after google_pays_apple. '$60B' includes subscriptions: say 'revenue', not 'ad revenue'; YouTube profit is not disclosed.",
+  "planned_id": "175",
+  "planned_slot_ist": "2027-01-19T06:30:00+05:30"
+ },
+ {
+  "slug": "google_pays_apple_20b",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Google Paid Apple $20 Billion in One Year",
+  "hook": "$20 billion: what Google paid Apple in 2022 just to be the default search engine in Safari.",
+  "story": "Type a search into Safari on an iPhone and it goes to Google, because Google pays Apple a share of the ad money those searches earn. Court documents in the US government's search case showed the payment reached $20 billion in 2022. Why pay so much? Most people never change a default, and every search shows ads. The twist: Apple earns billions for a setting, and a 2025 court ruling let the payments continue as long as the deals aren't exclusive. Lesson: defaults are worth billions, so check yours.",
+  "key_facts": [
+   {
+    "fact": "Court documents unsealed in the Justice Department case showed Alphabet paid Apple $20 billion in 2022 to be Safari's default search engine",
+    "source": "Bloomberg via Yahoo Finance",
+    "url": "https://au.finance.yahoo.com/news/google-payments-apple-reached-20-220947331.html",
+    "date": "2024-05"
+   },
+   {
+    "fact": "Judge Amit Mehta (US District Court, D.C.) ruled the default search deals, including Apple's, violated antitrust law; Google said it would appeal",
+    "source": "9to5Mac",
+    "url": "https://9to5mac.com/2024/08/05/googles-20b-default-search-deal-with-apple-violates-antitrust-law-judge-rules/",
+    "date": "2024-08-05"
+   },
+   {
+    "fact": "Remedies ruling: Google may keep paying Apple for default placement as long as it is not exclusive, with one-year agreements",
+    "source": "AppleInsider",
+    "url": "https://appleinsider.com/articles/25/09/02/google-must-stop-exclusive-contracts-with-companies-like-apple-but-keeps-chrome",
+    "date": "2025-09-02"
+   },
+   {
+    "fact": "The payment is reported as 36% of Google's search ad revenue from Safari (SECOND-HAND, from trial testimony coverage)",
+    "source": "Cult of Mac",
+    "url": "https://www.cultofmac.com/news/apple-google-search-deal",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "The two most famous tech brands and a hidden-money twist about a phone in the viewer's hand.",
+  "scheduling_note": "Court matter: name the court and that Google is appealing; keep 'monopoly'/'illegal' out of the title, hook and thumbnail. The 36% is second-hand. Keep 4+ days from youtube_1_65_billion (also Google).",
+  "planned_id": "161",
+  "planned_slot_ist": "2027-01-14T06:30:00+05:30"
+ },
+ {
+  "slug": "flipkart_walmart_1_lakh_crore",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Why Walmart Paid ₹1.05 Lakh Crore for Flipkart",
+  "hook": "₹1.05 lakh crore: what Walmart paid in 2018 for 77% of Flipkart, an online bookshop started in 2007.",
+  "story": "In 2007 two former Amazon employees, Sachin and Binny Bansal, started Flipkart by selling books online. In 2018 Walmart paid about $16 billion (₹1.05 lakh crore) for 77% of it, valuing Flipkart at $20.8 billion, and in 2023 a stake sale valued it at $35 billion. The twist: a small payments start-up Flipkart bought in 2016, PhonePe, became India's biggest UPI app, with about 45% of UPI transactions. Lesson: buyers pay for customers and habits, not for what a company sells today.",
+  "key_facts": [
+   {
+    "fact": "Walmart to pay approximately $16 billion for an initial stake of approximately 77% in Flipkart; Flipkart was founded in 2007",
+    "source": "Walmart press release",
+    "url": "https://corporate.walmart.com/news/2018/05/09/walmart-to-invest-in-flipkart-group-indias-innovative-ecommerce-company",
+    "date": "2018-05-09"
+   },
+   {
+    "fact": "About USD 16 billion (Rs 1.05 lakh crore) for 77%; deal valued Flipkart at $20.8 billion (Rs 1.39 lakh crore)",
+    "source": "Business Standard (PTI)",
+    "url": "https://www.business-standard.com/article/pti-stories/correction-advisory-118051000559_1.html",
+    "date": "2018-05-10"
+   },
+   {
+    "fact": "Founded in 2007 by former Amazon employees Sachin Bansal and Binny Bansal; like Amazon it started as an online bookstore",
+    "source": "AFP via Phys.org",
+    "url": "https://phys.org/news/2018-05-walmart-india-flipkart-e-commerce-mega.pdf",
+    "date": "2018-05"
+   },
+   {
+    "fact": "Walmart paid about $1.4 billion for Tiger Global's remaining stake, valuing Flipkart at $35 billion",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2023-07-31/walmart-buys-tiger-global-s-flipkart-stake-for-1-4-billion",
+    "date": "2023-07-31"
+   },
+   {
+    "fact": "Flipkart acquired payments start-up PhonePe",
+    "source": "Business Standard (PTI)",
+    "url": "https://www.business-standard.com/article/pti-stories/flipkart-acquires-payment-firm-phonepe-116040100419_1.html",
+    "date": "2016-04-01"
+   },
+   {
+    "fact": "PhonePe held about 45.30% of UPI transaction volume in November 2026 (NPCI data)",
+    "source": "Inc42",
+    "url": "https://inc42.com/buzz/navi-gains-upi-market-share-in-november-google-pay-and-paytm-slip/",
+    "date": "2026-12"
+   }
+  ],
+  "related_long": "L007_upi",
+  "why_it_should_work": "Every Indian shopper knows Flipkart; a huge ₹ number plus a UPI twist gives a natural way into the UPI long film.",
+  "scheduling_note": "Keep 14+ days from quick commerce (1 Jan, Indian e-commerce): 18 Jan in the plan. PhonePe is one beat only; don't retell the UPI film's 'who pays' angle. The PhonePe share comes from NPCI data via a news site.",
+  "planned_id": "173",
+  "planned_slot_ist": "2027-01-18T18:30:00+05:30"
+ },
+ {
+  "slug": "spotify_18_years_profit",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Spotify Makes Money: First Yearly Profit After 18 Years",
+  "hook": "18 years: that's how long Spotify, founded in 2006, waited for its first full-year profit.",
+  "story": "Spotify pays most of what it earns to the music industry, more than $11 billion in 2025 by its own count, so for years more users didn't mean profit. In 2024 it finally made its first annual net profit, €1.14 billion on €15.7 billion of revenue, after raising prices and cutting about a fifth of its staff. The twist: in 2025 operating profit rose to about €2.2 billion. Lesson: when your biggest cost grows with every sale, profit comes from pricing and costs, not only growth.",
+  "key_facts": [
+   {
+    "fact": "2024: net income €1.138 billion vs a €505 million loss a year earlier; revenue €15.673 billion; first annual profit",
+    "source": "Spotify Q4 2024 earnings release (reported by Variety/AOL)",
+    "url": "https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/",
+    "date": "2025-02-04"
+   },
+   {
+    "fact": "Spotify records first-ever annual profit as subscriptions surge (€1.14 billion)",
+    "source": "The Irish Times",
+    "url": "https://www.irishtimes.com/business/2025/02/04/spotify-shares-surge-on-subscriber-gains-first-annual-profit",
+    "date": "2025-02-04"
+   },
+   {
+    "fact": "Full-year 2025 operating income about €2.2 billion; 290 million paid subscribers",
+    "source": "Music Business Worldwide",
+    "url": "https://www.musicbusinessworldwide.com/spotify-subscriber-base-hits-290m-in-q4-as-streaming-giant-posts-2-5bn-annual-operating-profit-for-2025",
+    "date": "2026-02-10"
+   },
+   {
+    "fact": "Spotify says it paid more than $11 billion to the music industry in 2025",
+    "source": "Spotify Loud & Clear",
+    "url": "https://newsroom.spotify.com/2026-03-11/loud-and-clear-music-economics-highlights/",
+    "date": "2026-03-11"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Teens use Spotify daily; 'it took 18 years to make a profit' is a surprising contradiction with a clear business lesson.",
+  "scheduling_note": "Founded 2006, launched 2008: say 'founded in 2006'. Figures are in euros (currency field 'usd' = non-INR): keep € on screen. The 20% headcount cut is from Variety; cite it if used.",
+  "planned_id": "176",
+  "planned_slot_ist": "2027-01-19T18:30:00+05:30"
+ },
+ {
+  "slug": "net_worth_median_vs_average",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Average US Net Worth Is $1.24M. The Median? $215,900",
+  "hook": "$1.24 million is the average US family's net worth, but the typical family has $215,900.",
+  "story": "The Federal Reserve's 2025 Survey of Consumer Finances found mean family net worth of $1.24 million but a median of only $215,900. A few very rich families pull the average up, the way one billionaire walking into a room makes everyone 'rich' on average. By age it's even wider: about $33,000 for families under 35 and about $504,000 for those 75 and older. Lesson: compare yourself with the median for your age, and remember net worth is what you own minus what you owe.",
+  "key_facts": [
+   {
+    "fact": "Real median family net worth rose 2% from 2022 to $215,900 in 2025; real mean rose 7% to $1.24 million",
+    "source": "Federal Reserve Board press release (2025 Survey of Consumer Finances)",
+    "url": "https://federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+    "date": "2026-10-09"
+   },
+   {
+    "fact": "Report: 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances'",
+    "source": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Median net worth about $504,000 for families headed by someone 75+, highest of any age group; under-35 median fell 23% to $33,000",
+    "source": "CBS News",
+    "url": "https://www.cbsnews.com/news/fed-data-americans-over-75-richest/",
+    "date": "2026-10"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "People love to compare themselves; average vs median is one clear rule, like the Rule of 72 that held viewers.",
+  "scheduling_note": "Fresh Fed data (Oct 2026), valid until the 2028 survey. Label figures 'inflation-adjusted, 2025 survey'. No 14-day conflict.",
+  "planned_id": "155",
+  "planned_slot_ist": "2027-01-12T06:30:00+05:30"
+ },
+ {
+  "slug": "sebi_fno_0_5_percent",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Do F&O Traders Make Money? Only 0.5% Profited 5 Years",
+  "hook": "0.5%: the share of Indian F&O traders who made a profit in every one of the last five years, SEBI found.",
+  "story": "SEBI's August 2026 study followed individual traders in equity futures and options: among those who traded in all five years from FY22 to FY26, only 0.5% made money every year, while 65.6% lost money every single year. In FY26 alone 87.7% of individual traders lost money, and from FY22 to FY24 they lost more than ₹1.8 lakh crore in total. The twist: 85% of trader-quarters were losing, yet about 88% of those who had lost over ₹10 lakh kept trading. Lesson: derivatives are a zero-sum game before costs, and costs make it negative for most people.",
+  "key_facts": [
+   {
+    "fact": "Among traders active throughout FY22-FY26, only 0.5% were profitable in all five years, while 65.6% incurred losses in every year; 85% of client-quarters were loss-making; traders with cumulative losses over ₹10 lakh had a continuation rate of about 88%",
+    "source": "SEBI, 'Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26)'",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "date": "2026-08"
+   },
+   {
+    "fact": "FY26: 87.7% of individual equity-derivatives traders were loss-makers (population of 78.6 lakh traders)",
+    "source": "SEBI study, Table 3",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "date": "2026-08"
+   },
+   {
+    "fact": "FY22-FY24: aggregate net losses of individual traders exceeded ₹1.8 lakh crore, with about 93% making losses after costs",
+    "source": "SEBI study (citing its Sept 2024 study)",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "date": "2026-08"
+   },
+   {
+    "fact": "FY26 retail F&O losses ₹91,685 crore; average loss ₹1.17 lakh (government figures)",
+    "source": "Moneylife",
+    "url": "https://www.moneylife.in/article/retail-fo-traders-lose-91685-crore-in-fy2526-despite-sebi-curbs-average-loss-hits-117-lakh-govt/81318.html",
+    "date": "2026"
+   }
+  ],
+  "related_long": "L008_stock_market",
+  "why_it_should_work": "India's hottest money topic, with a regulator's own shocking number that pushes back on get-rich-quick content.",
+  "scheduling_note": "Regulator data, not allegations: name no brokers. On-screen 'not investment advice'. Keep 3+ days from the Sensex Short (10 Jan): 16 Jan in the plan.",
+  "planned_id": "169",
+  "planned_slot_ist": "2027-01-16T22:30:00+05:30"
+ },
+ {
+  "slug": "titan_jewellery_90_percent",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "How Titan Really Makes Money: 90% Isn't Watches",
+  "hook": "Over 90% of Titan's income in FY26 came from jewellery, not the watches it's named after.",
+  "story": "Titan began as a Tata watch company in the 1980s and later launched the jewellery brand Tanishq. In FY26 its jewellery business brought in about ₹79,660 crore, over 90% of income, while watches were about ₹5,267 crore, roughly 6%. The twist: India's best-known watch brand is really a gold business, so gold prices and wedding seasons matter more than wristwatches. Lesson: a company's name isn't its business; read where the money comes from.",
+  "key_facts": [
+   {
+    "fact": "FY26: jewellery contributed about ₹79,660 crore, over 90% of income; watches about ₹5,267 crore, about 6% (bases differ by report)",
+    "source": "Goodreturns (Titan FY26 results coverage)",
+    "url": "https://www.goodreturns.in/amphtml/news/titan-fy26-revenue-rs-88136-crore-driven-by-gold-jewellery-demand-011-1507113.html",
+    "date": "2026-05"
+   },
+   {
+    "fact": "Titan crossed ₹75,000 crore in FY2025-26; Q4 FY26 jewellery grew 50% to ₹18,195 crore (excl. bullion and digi-gold)",
+    "source": "Titan Company FY26 results page",
+    "url": "https://www.titancompany.in/news/titan-FY26-results",
+    "date": "2026-05"
+   },
+   {
+    "fact": "FY26 consolidated total income ₹76,078 crore (other reports give ₹88,136 crore including other income/bullion); PAT ₹5,073 crore",
+    "source": "Business Today",
+    "url": "https://www.businesstoday.in/markets/stocks/story/jhunjhunwala-stock-rs-15-dividend-in-q4-results-revenue-breaches-rs-75000-cr-mark-in-fy26-530598-2026-05-08",
+    "date": "2026-05-08"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A famous Indian brand with an 'it's not what you think' twist, at a time when gold prices are in the news.",
+  "scheduling_note": "Revenue bases conflict (₹76,078 vs ₹88,136 crore): the spec writer must take the jewellery share from Titan's FY26 annual report segment table. Confirm founding and Tanishq dates on titancompany.in. No stock talk.",
+  "planned_id": "154",
+  "planned_slot_ist": "2027-01-11T22:30:00+05:30"
+ },
+ {
+  "slug": "401k_match_50_percent",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Is a 401(k) Match Worth It? A 50% Return on Day One",
+  "hook": "50% instant return: that's what a typical 401(k) match pays on the first 6% of pay you save.",
+  "story": "A common match formula adds 50 cents for every dollar you save, up to 6% of pay. On a $60,000 salary you put in $3,600 and your employer adds $1,800 before the market does anything. Vanguard finds the average promised match is 4.7% of pay, yet even about 1 in 5 workers earning $150,000 or more don't save enough to collect it all. Lesson: find out your plan's match and vesting rules, and know what you leave on the table by saving less than the cap.",
+  "key_facts": [
+   {
+    "fact": "A typical plan design is a 50% match on up to 6% of pay; many workers don't take full advantage of their match; roughly 20% of workers earning $150,000+ don't save enough for the full match; about 43% contribute above the match cap",
+    "source": "Vanguard research, 'Better match formulas for 401(k) plans'",
+    "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/better_match_formulas_401k_plans.pdf",
+    "date": "2026-07"
+   },
+   {
+    "fact": "Average maximum employer match 4.7% of pay, median 4.0% (data as of 31 Dec 2025); average total savings rate 12.1%",
+    "source": "Vanguard, How America Saves 2026",
+    "url": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf",
+    "date": "2026-06"
+   },
+   {
+    "fact": "Worked example: $60,000 x 6% = $3,600 saved; 50% match = $1,800 (computed)",
+    "source": "Computed",
+    "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/better_match_formulas_401k_plans.pdf",
+    "date": "2026-07"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Clear money maths with one big percentage and an action step, for the US, the channel's biggest audience.",
+  "scheduling_note": "Vanguard PDFs refuse automated fetches; figures come from search extracts and trade press (NAPA, PlanSponsor): spec writer opens the PDFs to confirm. Mention vesting; on-screen disclaimer; avoid the phrase 'free money'. Keep away from start-early (1 Jan): 23 Jan in the plan.",
+  "planned_id": "187",
+  "planned_slot_ist": "2027-01-23T06:30:00+05:30"
+ },
+ {
+  "slug": "bessembinder_4_percent_stocks",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "4% of Stocks Made All the Stock Market's Gains. Why?",
+  "hook": "4%: the share of US stocks that account for the stock market's entire net gain since 1926.",
+  "story": "Finance professor Hendrik Bessembinder studied every US stock since 1926 and found that most of them, over their whole lives, did worse than simple one-month Treasury bills. The best-performing 4% of companies explain all of the market's net gain; the rest together just matched T-bills. Why: a few giant winners and many losers, because a stock can only fall 100% but can rise many times over. Lesson: picking a handful of stocks risks missing the few winners, which is why broad diversification matters.",
+  "key_facts": [
+   {
+    "fact": "The majority of CRSP common stocks since 1926 have lifetime buy-and-hold returns below one-month Treasuries; the best-performing 4% of listed companies explain the net gain for the entire US stock market since 1926",
+    "source": "Bessembinder, 'Do stocks outperform Treasury bills?', Journal of Financial Economics 129(3):440-457",
+    "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+    "date": "2018"
+   },
+   {
+    "fact": "Plain-language summary of the research (Arizona State University)",
+    "source": "ASU W. P. Carey School of Business",
+    "url": "https://news.wpcarey.asu.edu/20181212-research-shows-most-stocks-haven%E2%80%99t-outperformed-treasury-bills",
+    "date": "2018-12-12"
+   },
+   {
+    "fact": "Caveat: the 4% maths doesn't hold in every period, e.g. strong bull markets",
+    "source": "Morningstar",
+    "url": "https://www.morningstar.com/columns/rekenthaler-report/how-many-stocks-beat-indexes",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": "L008_stock_market",
+  "why_it_should_work": "A mind-blowing, evergreen statistic that explains diversification without naming a single stock.",
+  "scheduling_note": "Keep 14+ days from the S&P top-10 Short (30 Dec): 15 Jan in the plan, 6 days before loss_recovery_math. Don't name funds; on-screen disclaimer. Confirm the stock count (about 26,000) in the paper before using it.",
+  "planned_id": "164",
+  "planned_slot_ist": "2027-01-15T06:30:00+05:30"
+ },
+ {
+  "slug": "fd_real_return_india",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "FD Real Return: 6.5% Interest, -1.5% After Tax, Inflation",
+  "hook": "Minus 1.5%: what a 6.5% fixed deposit really earns after 30% tax and 6.17% inflation.",
+  "story": "SBI's one-year FD pays 6.50% from 15 December 2026, so ₹1 lakh earns ₹6,500. In the 30% tax slab you keep ₹4,550, or 4.55%, while retail inflation was 6.17% in November 2026. Real return: (1.0455 / 1.0617) − 1 = about −1.5%, so your money buys less after a year, and even with zero tax the gain is only about 0.3%. Lesson: judge every return after tax and inflation; 'safe' isn't the same as growing.",
+  "key_facts": [
+   {
+    "fact": "All-India CPI inflation for November 2026: 6.17% (provisional), on the new 2024=100 base",
+    "source": "MoSPI press release (CPI, November 2026)",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+    "date": "2026-12-14"
+   },
+   {
+    "fact": "SBI raised FD rates by up to 30 bps from 15 Dec 2026; 1-2 year general rate 6.50% (SECOND-HAND: Upstox/Univest; confirm on sbi.co.in)",
+    "source": "Upstox",
+    "url": "https://upstox.com/news/personal-finance/investing/state-bank-of-india-hikes-fixed-deposit-rates-by-up-to-30-bps-check-revised-sbi-fd-interest-rates-for-general-and-senior-citizens-effective-15-december-2026/article-205028/",
+    "date": "2026-12"
+   },
+   {
+    "fact": "Computed: 6.50% x (1 - 0.30) = 4.55%; (1.0455 / 1.0617) - 1 = -1.53% (ignores cess and surcharge)",
+    "source": "Computed",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+    "date": "2026-12-14"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Nearly every Indian family has an FD; a negative number from a 'safe' product is a strong hook with simple, checkable maths.",
+  "scheduling_note": "Keep 14+ days from the inflation long film (30 Dec): 13 Jan in the plan, 3 days before zimbabwe. The December CPI print comes out about 12 Jan 2027: recompute if it differs. Recheck SBI's rate sheet. Don't recommend any alternative product.",
+  "planned_id": "159",
+  "planned_slot_ist": "2027-01-13T18:30:00+05:30"
+ },
+ {
+  "slug": "lijjat_papad_80_rupees",
+  "pillar": "founder",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Lijjat Papad Started With ₹80. Seven Women Built It",
+  "hook": "₹80: that's all seven women borrowed in 1959 to start Lijjat Papad on a Mumbai rooftop.",
+  "story": "On 15 March 1959 seven women in Girgaum, Mumbai, met on their building's terrace and made their first batch, four packets of papad, using ₹80 they had borrowed. They kept making and selling it themselves, and it grew into an organisation run by its women members. The twist: it grew into a brand reported at about ₹1,600 crore turnover (2019), and co-founder Jaswantiben Popat received the Padma Shri. Lesson: tiny capital, strict quality and shared ownership can scale.",
+  "key_facts": [
+   {
+    "fact": "It all began on 15 March 1959; seven women gathered on the terrace of their building; the first production was 4 packets of papad",
+    "source": "Lijjat (official site)",
+    "url": "https://www.lijjat.com/",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   },
+   {
+    "fact": "They had no money and started on a borrowed sum of ₹80",
+    "source": "Lijjat (official site), 'Beginning'",
+    "url": "https://www.lijjat.com/beginning",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   },
+   {
+    "fact": "Jaswantiben Jamnadas Popat received the Padma Shri (Trade and Industry)",
+    "source": "Business Insider India",
+    "url": "https://www.businessinsider.in/thelife/personalities/news/the-91-year-old-woman-behind-indias-most-famous-papad-brand-gets-the-fourth-highest-civilian-honour-she-started-with-80/articleshow/87648125.cms",
+    "date": "2021-11"
+   },
+   {
+    "fact": "Annual turnover of over ₹1,600 crore (2019) and about 45,000 women members (SECOND-HAND news reports)",
+    "source": "YourStory",
+    "url": "https://yourstory.com/2023/10/lijjat-papad-womens-empowerment-success-story",
+    "date": "2023-10"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A feel-good India founder story with a tiny-to-huge ₹ number and no myths needed.",
+  "scheduling_note": "Turnover and membership are second-hand 2019 figures: label 'reported' or drop. Confirm the organisation's structure (cooperative of women members) on lijjat.com/about-us. Popat died in 2023: not a hook. Keep apart from nirma_vs_surf (6 days apart in the plan).",
+  "planned_id": "180",
+  "planned_slot_ist": "2027-01-20T22:30:00+05:30"
+ },
+ {
+  "slug": "jobs_no_degree_109910",
+  "pillar": "earn_more",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Jobs That Pay $100K Without a Degree? Elevator Installers",
+  "hook": "$109,910: the median pay of US elevator installers in 2025, with a high school diploma and an apprenticeship.",
+  "story": "The US Bureau of Labor Statistics lists elevator and escalator installers and repairers at a median $109,910 a year in 2025. The usual path is a high school diploma plus a 4-year paid apprenticeship that starts at about half pay, and most states require a licence. Why so high: about 24,700 jobs, long training and safety-critical work, so skilled people are scarce. Lesson: pay follows skills that are scarce and hard to learn, and some of those you can learn while being paid.",
+  "key_facts": [
+   {
+    "fact": "Elevator and escalator installers and repairers: 2025 median pay $109,910 per year ($52.84/hour); typical entry: high school diploma; training: apprenticeship; 24,700 jobs; 6% growth 2025-35 (page last modified 29 Oct 2026)",
+    "source": "BLS Occupational Outlook Handbook",
+    "url": "https://www.bls.gov/ooh/construction-and-extraction/elevator-installers-and-repairers.htm",
+    "date": "2026-10-29"
+   },
+   {
+    "fact": "A career typically begins with a 4-year paid apprenticeship; apprentices usually start at about 50% of a trained worker's pay; most states require a licence",
+    "source": "BLS Occupational Outlook Handbook, 'How to Become One'",
+    "url": "https://www.bls.gov/ooh/construction-and-extraction/elevator-installers-and-repairers.htm#tab-4",
+    "date": "2026-10-29"
+   },
+   {
+    "fact": "Pay range 2025: lowest 10% earned less than $59,270; highest 10% more than $158,890",
+    "source": "BLS Occupational Outlook Handbook, 'Pay'",
+    "url": "https://www.bls.gov/ooh/construction-and-extraction/elevator-installers-and-repairers.htm#tab-5",
+    "date": "2026-10-29"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'Jobs without a degree' is a huge search among teens and young adults, and one surprising number carries it.",
+  "scheduling_note": "Counterpoint to degree_earnings_774 (9 Jan): keep 14+ days apart, 23 Jan in the plan. Show it's a median, not a promise; the spec writer may add one or two more no-degree jobs from the same BLS Handbook. No get-rich framing.",
+  "planned_id": "188",
+  "planned_slot_ist": "2027-01-23T18:30:00+05:30"
+ },
+ {
+  "slug": "freelance_rate_30_percent",
+  "pillar": "earn_more",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Should You Charge Freelancing? Add the Hidden 30%",
+  "hook": "30%: the share of a US worker's pay package that's benefits, not wages, so freelancers must charge more.",
+  "story": "US private employers spend an average $47.39 per hour worked on each employee, but only $33.17 of it is wages; the other $14.22, or 30%, is benefits like paid leave, insurance and employer taxes. A freelancer gets none of that and also pays both halves of Social Security and Medicare (15.3% self-employment tax), plus has unpaid hours finding clients. So a $33-an-hour job isn't the same as $33 an hour freelancing. Lesson: price your time from the whole pay package plus your unbilled hours.",
+  "key_facts": [
+   {
+    "fact": "September 2026: private industry compensation averaged $47.39 per hour worked; wages and salaries $33.17 (70.0%); benefits $14.22 (30.0%)",
+    "source": "BLS, Employer Costs for Employee Compensation (news release)",
+    "url": "https://www.bls.gov/news.release/ecec.nr0.htm",
+    "date": "2026-12-16"
+   },
+   {
+    "fact": "Self-employment tax rate is 15.3% (12.4% Social Security + 2.9% Medicare) on net earnings (standard IRS rule; spec writer: cite the IRS page)",
+    "source": "IRS Topic No. 554, Self-Employment Tax",
+    "url": "https://www.irs.gov/taxtopics/tc554",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   },
+   {
+    "fact": "From December 2026 data, BLS will remove workers' compensation costs from ECEC, so later benefit shares may not be directly comparable",
+    "source": "BLS (search summary of ECEC releases)",
+    "url": "https://www.bls.gov/ecec",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "An earn-more topic with a concrete formula that side-hustlers and new freelancers search for.",
+  "scheduling_note": "Any 'charge X times your old hourly wage' number must be computed with stated assumptions (billable hours), not presented as a rule. Away from salary_negotiation (5 Jan) and side_hustle_tax (29 Dec): 13 Jan in the plan.",
+  "planned_id": "160",
+  "planned_slot_ist": "2027-01-13T22:30:00+05:30"
+ },
+ {
+  "slug": "timeshare_24740",
+  "pillar": "financing_traps",
+  "category": "financing_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Are Timeshares Worth It? $24,740, Then $1,550 Every Year",
+  "hook": "$24,740 to buy a timeshare, then about $1,550 a year in fees, every single year.",
+  "story": "The timeshare industry's own trade body says the average sale in 2025 was $24,740, and the average yearly maintenance fee was $1,550 per week owned, up from $1,120 a few years earlier. Ten years of fees at today's level add another $15,500, and fees keep rising. The twist: you're buying a week of holiday plus a bill that never ends. Lesson: count the lifetime cost and check how you'd get out before you sign.",
+  "key_facts": [
+   {
+    "fact": "2025: sales volume $10.7 billion; average transaction price $24,740; average billed maintenance fee $1,550 per weekly interval equivalent; occupancy 79.9%",
+    "source": "ARDA, State of the Vacation Timeshare Industry 2026 (executive summary)",
+    "url": "https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-executive-summary.pdf",
+    "date": "2026-06"
+   },
+   {
+    "fact": "Average maintenance fee series in the same report: $1,120, $1,170, $1,260, $1,480, $1,550 (years to confirm in the full report)",
+    "source": "ARDA, State of the Vacation Timeshare Industry 2026",
+    "url": "https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-full-report.pdf",
+    "date": "2026-06"
+   },
+   {
+    "fact": "Average maintenance fees rose 17.5% in 2024 (press release citing ARDA: SECOND-HAND)",
+    "source": "The Podcast Park (press release)",
+    "url": "https://lifestyle.thepodcastpark.com/story/53267188/wesley-financial-group-warns-consumers-to-read-fine-print-as-maintenance-fees-continue-to-surge",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A classic money trap with two clean numbers and strong US relevance.",
+  "scheduling_note": "ARDA is the developers' trade body: say so. Don't claim resale value is zero without a named source (e.g. FTC consumer guidance). No company names. No 14-day conflict.",
+  "planned_id": "186",
+  "planned_slot_ist": "2027-01-22T22:30:00+05:30"
+ },
+ {
+  "slug": "sports_betting_10_percent",
+  "pillar": "financing_traps",
+  "category": "financing_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Do Sportsbooks Make Money? $10.20 of Every $100",
+  "hook": "$10.20 of every $100 bet: what US sportsbooks kept in 2025, a record $16.96 billion.",
+  "story": "Americans legally bet about $167 billion on sports in 2025, and sportsbooks kept $16.96 billion of it as revenue, a 'hold' of about 10.2%, up from 9.2% the year before. The odds are priced so the house takes a cut whichever side wins. The twist: you can win a bet and still lose over a season, because the edge works on volume. Lesson: the more you bet, the closer your result tends to the house's cut.",
+  "key_facts": [
+   {
+    "fact": "2025 US sports betting revenue a record $16.96 billion (+22.8%) on handle of $166.94 billion",
+    "source": "ESPN (AGA data)",
+    "url": "https://www.espn.com/espn/betting/story/_/id/48045855/sports-betting-hits-record-1696-billion-revenue-2025",
+    "date": "2026-02"
+   },
+   {
+    "fact": "AGA research VP: revenue growth helped by an increase in the hold rate to 10.2% in 2025",
+    "source": "Covers (AGA State of the Industry)",
+    "url": "https://www.covers.com/industry/aga-state-of-the-industry-sports-betting-prediction-markets-records-february-2026",
+    "date": "2026-02"
+   },
+   {
+    "fact": "Implied hold about 10.2% in 2025, up from 9.2% in 2024",
+    "source": "Legal Sports Report",
+    "url": "https://www.legalsportsreport.com/263300/",
+    "date": "2026-02"
+   },
+   {
+    "fact": "Commercial gaming revenue reached $78.7 billion in 2025",
+    "source": "American Gaming Association",
+    "url": "https://www.americangaming.org/commercial-gaming-revenue-hits-78-7-billion-in-2025-driving-record-18-1-billion/",
+    "date": "2026-02"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Young viewers see betting ads everywhere; simple house-edge maths is a protective money lesson with a big number.",
+  "scheduling_note": "Keep 14+ days from lottery_cash_value (6 Jan): 21 Jan in the plan. Educational only: no sportsbook names or logos, no betting tips, add a responsible-gambling line. Hold is industry-wide, not a per-bettor guarantee; a parlay-hold figure needs a named state-regulator source.",
+  "planned_id": "182",
+  "planned_slot_ist": "2027-01-21T18:30:00+05:30"
+ },
+ {
+  "slug": "investment_scams_8_6_billion",
+  "pillar": "financing_traps",
+  "category": "financing_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Investment Scams: Americans Lost $8.6 Billion in 2025",
+  "hook": "$8.6 billion: what Americans reported losing to investment scams in 2025, the costliest fraud type the FBI tracks.",
+  "story": "The FBI's Internet Crime Complaint Center logged over a million complaints in 2025 with $20.9 billion in reported losses, and investment fraud was the biggest category at $8.6 billion, most of it crypto. The usual pattern: a friendly stranger online, an app showing big 'profits', then fees to withdraw that never ends. Red flags: guaranteed high returns, pressure to act fast, payment in crypto or gift cards. Lesson: if you can't withdraw it, it was never yours.",
+  "key_facts": [
+   {
+    "fact": "2025: total reported losses $20.877 billion; 1,008,597 complaints; investment fraud losses $8,648,617,756",
+    "source": "FBI IC3 2025 Internet Crime Report (third-party copy; cite the ic3.gov original)",
+    "url": "https://ppc.land/content/files/2026/07/2025_IC3Report.pdf",
+    "date": "2026-04"
+   },
+   {
+    "fact": "Investment scams: $8.6 billion in reported losses",
+    "source": "AARP (FBI/FTC 2025 reports)",
+    "url": "https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses.html",
+    "date": "2026"
+   },
+   {
+    "fact": "Crypto-related fraud losses a record $11.37 billion; crypto investment fraud about $7.2 billion",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-04-12-fbi-says-crypto-related-fraud-losses-hit-record-11-4-billion-in-2025-with-seniors-bearing-the-brunt-397134",
+    "date": "2026-04-12"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A protective topic with a giant number that counters the get-rich-quick content this audience sees.",
+  "scheduling_note": "Keep 14+ days from online_income_ads (3 Jan): 17 Jan in the plan. Use the official ic3.gov PDF in the description. No named victims, scam brands or slang ('pig butchering') in the title.",
+  "planned_id": "171",
+  "planned_slot_ist": "2027-01-17T18:30:00+05:30"
+ },
+ {
+  "slug": "card_vs_cash_spending",
+  "pillar": "financing_traps",
+  "category": "financing_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Do You Spend More With a Credit Card? Up to 2x, MIT Found",
+  "hook": "About 2x: how much more MIT students bid for the same Celtics tickets when they'd pay by card instead of cash.",
+  "story": "In an experiment at MIT, students bid in a sealed auction for sold-out Boston Celtics tickets; half were told the winner would pay in cash, half by credit card. The card group bid about twice as much on average, for exactly the same seats. Researchers call it the 'pain of paying': handing over cash hurts, tapping a card or phone barely registers. Lesson: decide your limit before you tap, and check your spending weekly.",
+  "key_facts": [
+   {
+    "fact": "Prelec and Simester, 'Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay', Marketing Letters 12(1), Feb 2001; the paper notes the premium is potentially large but not always present",
+    "source": "Marketing Letters (Springer)",
+    "url": "https://doi.org/10.1023/A:1008196717017",
+    "date": "2001-02"
+   },
+   {
+    "fact": "Simester: credit card buyers were willing to pay over 100% more for the tickets",
+    "source": "MIT News (Bloomberg clip)",
+    "url": "https://news.mit.edu/news-clip/bloomberg-196",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   },
+   {
+    "fact": "Card bids averaged roughly $60-65 vs about $28 in cash (SECONDARY summary: confirm exact means in the paper)",
+    "source": "Michigan State University Extension",
+    "url": "https://www.canr.msu.edu/news/beware_the_credit_card_premium",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A relatable behavioural trap with one striking ratio that works for card, UPI and Apple Pay users alike.",
+  "scheduling_note": "Keep 14+ days from the credit-card long film (1 Jan) and subscriptions (6 Jan): 20 Jan in the plan. It's one small 2001 study: say 'in one MIT experiment'. Confirm the exact bid means in the paper.",
+  "planned_id": "178",
+  "planned_slot_ist": "2027-01-20T06:30:00+05:30"
+ },
+ {
+  "slug": "us_64_percent_world_stocks",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much of the World Stock Market Is American? 64%",
+  "hook": "64%: America's share of the world stock market index, with only about 4% of the world's people.",
+  "story": "MSCI's All Country World Index, used to track global stocks, put the United States at 64.66% in November 2026; Japan was next at about 5%, then the UK and Taiwan at about 3% each. The US has about 4% of the world's population. Why: very large companies, deep markets and firms that sell worldwide. Lesson: when headlines say 'the market', they mostly mean American companies, and these weights shift over the decades.",
+  "key_facts": [
+   {
+    "fact": "MSCI ACWI (cap-weighted), 30 Nov 2026: United States 64.66%, Japan 5.03%, United Kingdom 3.12%, Taiwan 3.06%, Canada 3.04%; 2,414 constituents (CAD-denominated factsheet; same weights)",
+    "source": "MSCI ACWI factsheet",
+    "url": "https://www.msci.com/documents/10199/255599/msci-acwi-cad-gross.pdf",
+    "date": "2026-11-30"
+   },
+   {
+    "fact": "Standard ACWI US weight was 63.59% in the August 2026 factsheet",
+    "source": "MSCI ACWI factsheet",
+    "url": "https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+    "date": "2026-08-31"
+   },
+   {
+    "fact": "The US is 4.2% of the world population (2025)",
+    "source": "USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/country/united-states/",
+    "date": "2025"
+   },
+   {
+    "fact": "US population estimated at 342,620,143 on 1 July 2026",
+    "source": "US Census Bureau",
+    "url": "https://cdn.www.census.gov/newsroom/stories/world-population-day.html",
+    "date": "2026-07-11"
+   }
+  ],
+  "related_long": "L008_stock_market",
+  "why_it_should_work": "A surprising global comparison that works for both US and Indian viewers.",
+  "scheduling_note": "Use the latest monthly factsheet and label it; spec writer can add India's weight from the same factsheet. Mention Japan's 1989 share only with a source. Keep 3+ days from bessembinder and loss_recovery_math; no country or stock tips.",
+  "planned_id": "172",
+  "planned_slot_ist": "2027-01-18T06:30:00+05:30"
+ },
+ {
+  "slug": "big_mac_index_9_04",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Big Mac Index: Same Burger, $9.04 vs $2.38. Why?",
+  "hook": "$9.04 in Switzerland, $2.38 in Taiwan: the same Big Mac, and it shows which currencies look cheap.",
+  "story": "Since 1986 The Economist has compared the price of a Big Mac around the world in US dollars to test whether exchange rates make sense. In July 2026 a Big Mac cost $6.22 in the US, $9.04 in Switzerland and $2.38 at the cheap end; India uses the chicken Maharaja Mac. If the same burger costs much less in dollars, that currency looks undervalued, or local wages and rents are lower. Lesson: an exchange rate isn't the whole story; the same money buys very different amounts in different countries.",
+  "key_facts": [
+   {
+    "fact": "July 2026 Big Mac index: US $6.22, Switzerland $9.04, Indonesia $2.38 (sources differ on whether Taiwan or Indonesia is lowest)",
+    "source": "datahub.io mirror of The Economist's Big Mac index data",
+    "url": "https://datahub.io/core/big-mac-index",
+    "date": "2026-07"
+   },
+   {
+    "fact": "Israel second most expensive at $7.67; Taiwan $2.42 in the July update",
+    "source": "JNS",
+    "url": "https://www.jns.org/news/israel-news/israel-ranked-second-in-big-mac-index-2026",
+    "date": "2026-07"
+   },
+   {
+    "fact": "India (Maharaja Mac) about $2.62 (SECOND-HAND aggregator)",
+    "source": "World Population Review",
+    "url": "https://worldpopulationreview.com/country-rankings/big-mac-index-by-country",
+    "date": "2026-07-30"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Fun, globally relatable and visual: it explains purchasing power in one burger.",
+  "scheduling_note": "Keep 14+ days from the McDonald's long film (6 Jan): 20 Jan in the plan, 4 days after zimbabwe. Use The Economist's own table, not aggregators; a January 2027 update may appear mid/late January: use the latest edition and its date.",
+  "planned_id": "179",
+  "planned_slot_ist": "2027-01-20T18:30:00+05:30"
+ },
+ {
+  "slug": "ticket_fees_27_percent",
+  "pillar": "financing_traps",
+  "category": "financing_trap",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Are Concert Ticket Fees So High? 27% on Average",
+  "hook": "27%: the average fee primary sellers added to concert and game tickets in a US government study, and 31% on resale sites.",
+  "story": "The US Government Accountability Office found that fees averaged 27% of the ticket price on primary sites and 31% on resale sites, and some resale sites charged over 40%, often shown only at checkout. A $100 ticket became $127. Since 12 May 2025 a Federal Trade Commission rule requires live-event and hotel sellers to show the total price up front. Lesson: compare the all-in price, because the headline price isn't the price.",
+  "key_facts": [
+   {
+    "fact": "In GAO's sample, primary and secondary ticketing companies charged total fees averaging 27% and 31% of the ticket price; some white-label resale sites charged more than 40%; some sites showed fees only after payment details were entered",
+    "source": "GAO-18-347, Event Ticket Sales",
+    "url": "https://www.gao.gov/products/gao-18-347",
+    "date": "2018-04-12"
+   },
+   {
+    "fact": "FTC Rule on Unfair or Deceptive Fees takes effect 12 May 2025: live-event ticket and short-term lodging sellers must show the total price up front",
+    "source": "FTC press release",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/05/ftc-rule-unfair-or-deceptive-fees-take-effect-may-12-2025",
+    "date": "2025-05"
+   },
+   {
+    "fact": "Rule text: Trade Regulation Rule on Unfair or Deceptive Fees",
+    "source": "Federal Register",
+    "url": "https://www.federalregister.gov/documents/2025/01/10/2024-30293/trade-regulation-rule-on-unfair-or-deceptive-fees",
+    "date": "2025-01-10"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Every concert-going teen hits this at checkout; one number plus a recent rule change.",
+  "scheduling_note": "GAO's sample was non-generalisable: say 'in GAO's sample'. Name no ticket company (no allegations; leave out the DOJ case). Keep apart from overdraft and subscriptions.",
+  "planned_id": "189",
+  "planned_slot_ist": "2027-01-23T22:30:00+05:30"
+ },
+ {
+  "slug": "gratuity_formula_india",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Gratuity Calculation: ₹50,000 Salary, 10 Years = ₹2.88 Lakh",
+  "hook": "₹2,88,462: the gratuity on ₹50,000 monthly wages after 10 years, and most people never check the formula.",
+  "story": "Gratuity = last drawn wages × 15/26 × years of service: 15 days' pay for each year, counted on a 26-day month, so ₹50,000 × 15/26 × 10 = ₹2,88,462. Since the labour codes took effect on 21 November 2025, fixed-term employees qualify after one year instead of five, and the wider definition of 'wages' can raise the payout. Up to ₹20 lakh is tax-free for private-sector employees. Lesson: know your basic pay, because gratuity and PF are worked out from it.",
+  "key_facts": [
+   {
+    "fact": "New labour codes in force from 21 Nov 2025: fixed-term employees eligible for gratuity after one year (pro rata); permanent staff still five years",
+    "source": "Business Today",
+    "url": "https://www.businesstoday.in/personal-finance/news/story/govt-scraps-5-year-gratuity-rule-for-fixed-term-workers-now-payable-just-after-1-year-details-here-503266-2025-11-22",
+    "date": "2025-11-22"
+   },
+   {
+    "fact": "Formula: last drawn salary x 15/26 x years of service; maximum tax-free gratuity ₹20 lakh for private employees",
+    "source": "Business Today",
+    "url": "https://www.businesstoday.in/personal-finance/retirement-planning/story/new-gratuity-rules-explained-what-changes-mean-for-you-and-your-retirement-benefits-524961-2026-04-10",
+    "date": "2026-04-10"
+   },
+   {
+    "fact": "Computed: ₹50,000 x 15 / 26 x 10 = ₹2,88,461.5",
+    "source": "Computed",
+    "url": "https://www.businesstoday.in/personal-finance/retirement-planning/story/new-gratuity-rules-explained-what-changes-mean-for-you-and-your-retirement-benefits-524961-2026-04-10",
+    "date": "2026-04-10"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A high-search topic for India's salaried viewers with an exact, checkable ₹ formula and a recent rule change.",
+  "scheduling_note": "Facts come from press reports: the spec writer must check the Code on Social Security, 2020 and its rules (wage definition, 50% rule) and the Income Tax exemption limit. Not next to the other India money Shorts: 15 Jan in the plan (fd_real_return 13 Jan, step_up 19 Jan).",
+  "planned_id": "166",
+  "planned_slot_ist": "2027-01-15T22:30:00+05:30"
+ },
+ {
+  "slug": "social_security_tax_cap_192300",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Social Security Tax Limit 2027: It Stops at $192,300",
+  "hook": "$192,300: above this, US workers stop paying the 6.2% Social Security tax in 2027.",
+  "story": "Every US paycheck loses 6.2% to Social Security and 1.45% to Medicare, but the 6.2% applies only to the first $192,300 of wages in 2027 (it was $184,500 in 2026), so the most anyone pays is $11,922.60. Someone earning $1 million passes that line after about 10 weeks of the year, and from then on take-home pay rises. Medicare has no cap. Lesson: payroll tax isn't flat; read your pay stub and you'll see it.",
+  "key_facts": [
+   {
+    "fact": "2027 maximum taxable earnings for Social Security: $192,300",
+    "source": "Social Security Administration, 2027 COLA fact sheet",
+    "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+    "date": "2026-10-14"
+   },
+   {
+    "fact": "Wage base rises to $192,300 for 2027 from $184,500 for 2026; maximum Social Security tax $11,922.60 each for employee and employer; the 1.45% Medicare rate has no wage limit",
+    "source": "Journal of Accountancy",
+    "url": "https://www.journalofaccountancy.com/news/2026/oct/social-security-wage-base-and-cola-announced-for-2027/",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Computed: $192,300 / $1,000,000 = 19.2% of the year, about 10 weeks of equal paychecks",
+    "source": "Computed",
+    "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+    "date": "2026-10-14"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A surprising 'the tax stops' fact, explained neutrally with one number and simple maths.",
+  "scheduling_note": "Keep 14+ days from Social Security 62 vs 70 (4 Jan) and tax_bracket (8 Jan), and not next to tax_refund_3366: 24 Jan in the plan (tax_refund is 22 Jan). Neutral: no 'raise the cap' policy debate. Mention the extra 0.9% Medicare tax above $200,000 only with an IRS source.",
+  "planned_id": "190",
+  "planned_slot_ist": "2027-01-24T06:30:00+05:30"
+ },
+ {
+  "slug": "rupee_1947_myth",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Was ₹1 Equal to $1 in 1947? No, It Was About ₹3.30",
+  "hook": "About ₹3.30, not ₹1: what one US dollar cost in 1947, despite the viral myth.",
+  "story": "A popular post claims the rupee equalled the dollar at Independence, but in 1947 the rupee was tied to the British pound at 1 shilling 6 pence, ₹13.33 a pound, and a pound was worth about $4.03, so a dollar cost about ₹3.30. The pound's 1949 devaluation took it to about ₹4.75, and the rupee was devalued in 1966. Since then decades of higher inflation in India than in the US explain most of the slide. Lesson: currencies drift with inflation gaps, so compare what money buys, not just exchange rates.",
+  "key_facts": [
+   {
+    "fact": "RBI FAQ gives annual average rupee-dollar rates from 1945-46 (table values to be read by the spec writer)",
+    "source": "Reserve Bank of India, FAQ",
+    "url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=118",
+    "date": "2016-09-15"
+   },
+   {
+    "fact": "The rupee was fixed at 1s 6d, ₹13.33 per pound; the dollar was about ₹3.3085 in 1947 (SECONDARY)",
+    "source": "Wikipedia, 'Exchange rate history of the Indian rupee'",
+    "url": "https://en.wikipedia.org/wiki/Exchange_rate_history_of_the_Indian_rupee",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   },
+   {
+    "fact": "No data supports the claim that the rupee was on a par with the dollar in 1947 (citing Economic Times; SECONDARY)",
+    "source": "Oneindia",
+    "url": "https://www.oneindia.com/india/rupee-s-journey-since-independence-what-was-the-exchange-rate-of-dollar-to-inr-in-august-15-1947-3134343.html",
+    "date": "accessed 2026-12-27 (no publication date shown)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Myth-busting a viral Indian WhatsApp claim with one number; it travels well with Indian viewers.",
+  "scheduling_note": "RESERVE (not in the slot plan). Sourcing is weaker: the spec writer must read the 1947-48 rate from the RBI table and add a current RBI reference rate. Keep 3+ days from zimbabwe and big_mac (currency topics). No politics.",
+  "planned_id": null,
+  "planned_slot_ist": null
+ },
+ {
+  "slug": "cost_of_raising_child",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Does It Cost to Raise a Kid? $310,605",
+  "hook": "$310,605: an estimate of what it costs to raise a US child born in 2015 to age 17, before college.",
+  "story": "The US Department of Agriculture's last report put the cost of raising a child from birth to 17 at $233,610 in 2015 dollars for a middle-income married couple. Brookings re-ran it in 2022 with 4% future inflation and got $310,605, before any college costs. Spread over 17 years that's about $18,000 a year, with housing, food and childcare the biggest pieces. Lesson: big life costs arrive monthly, so plan them as a monthly budget, not one scary number.",
+  "key_facts": [
+   {
+    "fact": "Average total expenditures on children from birth through 17: $233,610 in 2015 dollars (middle-income, married-couple, two-child family)",
+    "source": "USDA, Expenditures on Children by Families, 2015 (Jan 2017)",
+    "url": "https://www.fna.usda.gov/research/cnpp/expenditures-children-families",
+    "date": "2017-01"
+   },
+   {
+    "fact": "Brookings recalculated with 4% future inflation: $310,605, excluding college",
+    "source": "Brookings Institution",
+    "url": "https://www.brookings.edu/wp-content/uploads/2022/08/Brookings_Cost-to-raise-a-child_inflation-adjusted-2.pdf",
+    "date": "2022-08"
+   },
+   {
+    "fact": "Computed: $310,605 / 17 = about $18,271 a year",
+    "source": "Computed",
+    "url": "https://www.brookings.edu/wp-content/uploads/2022/08/Brookings_Cost-to-raise-a-child_inflation-adjusted-2.pdf",
+    "date": "2022-08"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A huge, relatable number that parents share; a clean money-maths breakdown.",
+  "scheduling_note": "RESERVE (not in the slot plan). Data is old (USDA has not updated since 2017): label clearly; confirm the category shares in the USDA report before using them.",
+  "planned_id": null,
+  "planned_slot_ist": null
  }
 ]
