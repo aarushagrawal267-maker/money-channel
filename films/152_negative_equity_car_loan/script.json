@@ -1,0 +1,133 @@
+{
+ "title": "Underwater on Your Car Loan? 29.1% of Trade-Ins Are",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "29.1% of new-car trade-ins were underwater.",
+     "spoken": "Twenty-nine point one percent of new-car trade-ins were underwater.",
+     "hero": "frame 0, THE POOL AFTER CLOSING from above: red deck paint UNDERWATER ON / YOUR CAR LOAN?; floor mosaic 29.1% under the water; the 40 x 25 floor grid of 1,000 tiles, 291 red (true scale, 1 tile = 1 trade-in)",
+     "typed": "UNDERWATER ON YOUR CAR LOAN? · 29.1% · OF TRADE-INS TOWARD NEW CARS · Q3 2026 · 1 TILE = 1 TRADE-IN · 291 OF 1,000",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "On average, they owed $7,107 more than the car was worth.",
+     "spoken": "On average, they owed seven thousand, one hundred seven dollars more than the car was worth.",
+     "hero": "down the pool to the deep end: a red toy car on the pool floor; floor mosaic $7,107 lands on 'seven'; a yellow kickboard OWED MORE THAN / THE CAR WAS WORTH; AVERAGE · Q3 2026; EDMUNDS · OCT 21, 2026",
+     "typed": "$7,107 · OWED MORE THAN THE CAR WAS WORTH · AVERAGE · Q3 2026 · EDMUNDS · OCT 21, 2026",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_trap",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Long loans shrink slowly, while cars lose value fast.",
+     "spoken": "Long loans shrink slowly, while cars lose value fast.",
+     "hero": "the floor's black lane lines bend into a chart: LOAN OWED falls slowly ('slowly'), CAR'S VALUE drops fast ('fast'); the gap between fills dark: UNDERWATER; ILLUSTRATION, NOT REAL DATA",
+     "typed": "LOAN OWED · CAR'S VALUE · UNDERWATER · YEARS OF THE LOAN · ILLUSTRATION, NOT REAL DATA",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Trade in anyway, and that gap rolls into the next loan.",
+     "spoken": "Trade in anyway, and that gap rolls into the next loan.",
+     "hero": "a red float OLD DEBT $7,107 lifts off the gap and drifts across the lane rope into lane 2, where a white new car waits; tow line ties on 'rolls'; UNLESS YOU PAY IT IN CASH",
+     "typed": "OLD DEBT · $7,107 · UNLESS YOU PAY IT IN CASH · NEW LOAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "So you pay interest on a car you no longer own,",
+     "spoken": "So you pay interest on a car you no longer own,",
+     "hero": "the old red car fades to a ghost outline with bubbles (TRADED IN); kickboard STILL PAYING FOR IT",
+     "typed": "TRADED IN · STILL PAYING FOR IT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "and the new loan starts underwater too.",
+     "spoken": "and the new loan starts underwater too.",
+     "hero": "the white new car sinks under the water on 'underwater'; ripples; kickboard UNDERWATER FROM DAY ONE",
+     "typed": "UNDERWATER FROM DAY ONE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_cost",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Those buyers paid $952 a month on average,",
+     "spoken": "Those buyers paid nine hundred fifty-two dollars a month on average,",
+     "hero": "up lane 2: floor mosaic $952 lands on 'nine'; A MONTH · AVERAGE; kickboard BUYERS WHO ROLLED IT IN · Q3 2026",
+     "typed": "$952 · A MONTH · AVERAGE · BUYERS WHO ROLLED IT IN · Q3 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "and face about $16,610 in interest.",
+     "spoken": "and face about sixteen thousand, six hundred ten dollars in interest.",
+     "hero": "floor mosaic $16,610 lands on 'sixteen'; EST. INTEREST · 8.1% APR; EDMUNDS · OCT 21, 2026",
+     "typed": "$16,610 · EST. INTEREST · 8.1% APR · EDMUNDS · OCT 21, 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "Over nine in ten took six-year loans or longer.",
+     "spoken": "Over nine in ten took six-year loans or longer.",
+     "hero": "pull back over the whole lane rope: 72 floats light one by one, a month each (true scale); kickboard 91.2% (on 'nine') OF THEM TOOK 72+ MONTHS; 1 FLOAT = 1 MONTH · 72 = 6 YEARS",
+     "typed": "91.2% · OF THEM TOOK 72+ MONTHS · EDMUNDS · Q3 2026 · 1 FLOAT = 1 MONTH · 72 = 6 YEARS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Before you trade in, compare your loan payoff with the car's value.",
+     "spoken": "Before you trade in, compare your loan payoff with the car's value.",
+     "hero": "up on the deck: a white enamel TRADE-IN RULES sign: 1 CHECK: PAYOFF vs. VALUE (on 'compare')",
+     "typed": "TRADE-IN RULES · CHECK: PAYOFF vs. VALUE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "If you're under, keep driving and pay it down.",
+     "spoken": "If you're under, keep driving and pay it down.",
+     "hero": "2 UNDER? KEEP DRIVING (on 'keep'), 3 PAY IT DOWN FIRST (on 'pay'); stamp NOT FINANCIAL ADVICE",
+     "typed": "UNDER? KEEP DRIVING · PAY IT DOWN FIRST · NOT FINANCIAL ADVICE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "Or you could join the…",
+     "spoken": "Or you could join the",
+     "hero": "whip back to the frame-0 shot (the hook question, 29.1%, the 291 red tiles): loops into line 1",
+     "typed": "UNDERWATER ON YOUR CAR LOAN? · 29.1%"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "29.1% of trade-ins toward new-vehicle purchases had negative equity in Q3 2026 (30.9% in Q1 2026, 28.1% in Q3 2025): Edmunds, \"America's Negative Equity Problem Is Fueling a New Cycle of Record Auto Loan Debt\", Oct 21, 2026, https://www.edmunds.com/car-news/Q3-2026-negative-equity-report.html (edmunds.com refuses this machine with 403; the page's figures were read through WebSearch restricted to edmunds.com on 27 Dec 2026, and in full in CBT News, Oct 22, 2026, https://www.cbtnews.com/?p=254066; CarPro, Oct 27, 2026, https://www.carpro.com/blog/edmunds-car-buyers-are-getting-deeper-upside-down; The Epoch Times via ZeroHedge, Oct 29, 2026, https://www.zerohedge.com/personal-finance/nearly-3-10-new-car-trade-ins-are-underwater-edmunds-finds). Edmunds' wording: trade-ins toward new-vehicle purchases; CarPro and The Epoch Times add 'with outstanding loans', CBT says 'financed trade-ins'.",
+  "$7,107: \"Those buyers owed an average of $7,107 more than their vehicles were worth\" (CBT News, Oct 22, 2026, citing the Edmunds Q3 2026 analysis of Oct 21, 2026, https://www.edmunds.com/car-news/Q3-2026-negative-equity-report.html).",
+  "True scale: 1,000 floor tiles = 1,000 trade-ins; 291 red = 29.1% (round(29.1/100 x 1,000) = 291, asserted in facts.py).",
+  "Long loans shrink slowly while cars lose value fast: the film's explanation, drawn as an ILLUSTRATION (no figures). Edmunds: longer loan terms slow equity build-up; buyers who paid pandemic-era peak prices met falling used-vehicle values (CarPro, Oct 27, 2026; The Epoch Times, Oct 29, 2026).",
+  "Rolls into the next loan unless paid in cash: 'the difference must be accounted for in the transaction' (CarPro, Oct 27, 2026); Edmunds counts buyers 'rolling negative equity into a new loan'. The new loan then starts above the new car's value (it carries the old debt).",
+  "$952 a month: average monthly payment of buyers who rolled negative equity into a new loan, Q3 2026 (from $646 in Q3 2019, +47.4%): Edmunds Q3 2026 analysis, Oct 21, 2026 (https://www.edmunds.com/car-news/Q3-2026-negative-equity-report.html; CBT News Oct 22, 2026; CarPro Oct 27, 2026).",
+  "$16,610: estimated interest over the life of those loans at an 8.1% average APR, Q3 2026: Edmunds, Oct 21, 2026 (https://www.edmunds.com/car-news/Q3-2026-negative-equity-report.html; CBT News Oct 22, 2026; CarPro Oct 27, 2026).",
+  "Over nine in ten took six-year loans or longer: 91.2% of those buyers financed for 72 months or longer (72 months = 6 years): Edmunds, Oct 21, 2026 (https://www.edmunds.com/car-news/Q3-2026-negative-equity-report.html; CBT News Oct 22, 2026; CarPro Oct 27, 2026). True scale: the lane rope's 72 floats = 72 monthly payments.",
+  "Lesson: Edmunds' own advice. Q2 2026 release (July 2026, https://www.edmunds.com/press/q2-new-vehicle-purchases-with-negative-equity-trade-ins-hit-record-monthly-payments-and-interest-costs-edmunds-reports.html, reproduced by CarPro, Jul 27, 2026, https://www.carpro.com/blog/negative-equity-report-the-problem-worsens): 'review their loan payoff amount and compare it to their vehicle's current trade-in value to understand if they're underwater'. Q3 2026 analysis (Jessica Caldwell, Oct 21, 2026, quoted by The Epoch Times, Oct 29, 2026): 'Keeping a vehicle longer or paying down the existing loan before trading can help reduce negative equity when circumstances allow.' Not financial advice.",
+  "Lead checked: Q2 2026, 29.6% with negative equity, average $6,884 (Q1 2026 $7,183, Q2 2025 $6,754): confirmed in the Edmunds Q2 release as reproduced by CarPro (Jul 27, 2026) and Carscoops (Jul 18, 2026); superseded by the Q3 2026 figures, which Edmunds has published (Oct 21, 2026). No Q2 figure is shown.",
+  "No photos. No logo; 'Edmunds' is typed and spoken only as the source. The toy cars are generic shapes drawn for the video (no make or model)."
+ ]
+}

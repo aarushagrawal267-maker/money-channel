@@ -1,0 +1,116 @@
+{
+  "total_duration": 37.932,
+  "lead_in": 0.3,
+  "tail_out": 0.8,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "29.1% of new-car trade-ins were underwater.",
+      "vo": "Twenty-nine point one percent of new-car trade-ins were underwater.",
+      "start": 0.3,
+      "end": 3.13,
+      "duration": 2.83
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "On average, they owed $7,107 more than the car was worth.",
+      "vo": "On average, they owed seven thousand, one hundred seven dollars more than the car was worth.",
+      "start": 3.53,
+      "end": 7.616,
+      "duration": 4.086
+    },
+    {
+      "id": 3,
+      "scene": "T02_trap",
+      "caption": "Long loans shrink slowly, while cars lose value fast.",
+      "vo": "Long loans shrink slowly, while cars lose value fast.",
+      "start": 8.066,
+      "end": 11.012,
+      "duration": 2.946
+    },
+    {
+      "id": 4,
+      "scene": "T02_trap",
+      "caption": "Trade in anyway, and that gap rolls into the next loan.",
+      "vo": "Trade in anyway, and that gap rolls into the next loan.",
+      "start": 11.412,
+      "end": 14.32,
+      "duration": 2.908
+    },
+    {
+      "id": 5,
+      "scene": "T02_trap",
+      "caption": "So you pay interest on a car you no longer own,",
+      "vo": "So you pay interest on a car you no longer own,",
+      "start": 14.72,
+      "end": 17.052,
+      "duration": 2.332
+    },
+    {
+      "id": 6,
+      "scene": "T02_trap",
+      "caption": "and the new loan starts underwater too.",
+      "vo": "and the new loan starts underwater too.",
+      "start": 17.302,
+      "end": 19.273,
+      "duration": 1.972
+    },
+    {
+      "id": 7,
+      "scene": "T03_cost",
+      "caption": "Those buyers paid $952 a month on average,",
+      "vo": "Those buyers paid nine hundred fifty-two dollars a month on average,",
+      "start": 19.723,
+      "end": 22.665,
+      "duration": 2.941
+    },
+    {
+      "id": 8,
+      "scene": "T03_cost",
+      "caption": "and face about $16,610 in interest.",
+      "vo": "and face about sixteen thousand, six hundred ten dollars in interest.",
+      "start": 22.915,
+      "end": 26.425,
+      "duration": 3.511
+    },
+    {
+      "id": 9,
+      "scene": "T03_cost",
+      "caption": "Over nine in ten took six-year loans or longer.",
+      "vo": "Over nine in ten took six-year loans or longer.",
+      "start": 26.825,
+      "end": 29.298,
+      "duration": 2.473
+    },
+    {
+      "id": 10,
+      "scene": "T04_lesson",
+      "caption": "Before you trade in, compare your loan payoff with the car's value.",
+      "vo": "Before you trade in, compare your loan payoff with the car's value.",
+      "start": 29.748,
+      "end": 32.69,
+      "duration": 2.942
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "If you're under, keep driving and pay it down.",
+      "vo": "If you're under, keep driving and pay it down.",
+      "start": 33.09,
+      "end": 35.098,
+      "duration": 2.008
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Or you could join the\u2026",
+      "vo": "Or you could join the",
+      "start": 35.498,
+      "end": 37.132,
+      "duration": 1.634
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf
+tile.ttf: Anton Regular (Copyright 2020 The Anton Project Authors, Vernon Adams), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf (rasterised into the pool-floor tile mosaic: the hero figures)
+paint.ttf: Titan One Regular (Copyright 2011 Rodrigo Fuenzalida), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/titanone/TitanOne-Regular.ttf (red deck paint: the hook question)
+marker.ttf: Gochi Hand Regular (Copyright 2011 Huerta Tipografica), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/gochihand/GochiHand-Regular.ttf (marker on the foam kickboards)
+sign.ttf: Archivo Black Regular (Copyright 2017 The Archivo Black Project Authors, Omnibus-Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/ArchivoBlack-Regular.ttf (the enamel sign's header, deck labels)
+label.ttf: Archivo Narrow, static instance wght=700 (fontTools varLib.instancer) (Copyright 2020 The Archivo Narrow Project Authors, Omnibus-Type), SIL Open Font License 1.1, of https://raw.githubusercontent.com/google/fonts/main/ofl/archivonarrow/ArchivoNarrow%5Bwght%5D.ttf (sign rules, labels, sources)
+fixed.ttf: Archivo Narrow, static instance wght=600 (same source and licence) (the fixed source / disclaimer lines)
