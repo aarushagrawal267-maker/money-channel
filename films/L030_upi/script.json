@@ -407,15 +407,15 @@
      "id": 49,
      "text": "One billion payments a month: first reached about three years in.",
      "spoken": "One billion payments a month: first reached about three years in.",
-     "hero": "4A: THE CURVE: lamp columns for every month (ONE LAMP = 10 CRORE PAYMENTS A MONTH, x by date); 1 BN · OCT 2019 · 38 MONTHS IN",
-     "typed": "ONE LAMP = 10 CRORE PAYMENTS A MONTH · 1 BN · OCT 2019 · 38 MONTHS IN",
+     "hero": "position 4A: THE CURVE: one lamp column for every month with a figure (37 months, Aug 2016 -> Nov 2026), x by date, ONE LAMP = 10 CRORE PAYMENTS IN A MONTH; the dim curve laid out, a green front fills it to Oct 2019; the camera pushes into the low left: 1 BN · OCT 2019 on 'first', 38 MONTHS IN on 'three'",
+     "typed": "UPI PAYMENTS EACH MONTH · ONE LAMP = 10 CRORE · PAYMENTS IN A MONTH · 2017 ... 2026 · NO MONTHLY FIGURE · AS REPORTED · THE REST: RBI · 1 BN · OCT 2019 · 38 MONTHS IN",
      "gap_after": 0.78
     },
     {
      "id": 50,
      "text": "Five billion in March 2022.",
      "spoken": "Five billion in March twenty twenty-two.",
-     "hero": "4A: the columns light to MAR 2022; 5 BN tag",
+     "hero": "4A: back to the whole curve; the front fills to Mar 2022; 5 BN · MAR 2022 on 'March'; the board's lamps brighten",
      "typed": "5 BN · MAR 2022",
      "gap_after": 0.78
     },
@@ -423,71 +423,71 @@
      "id": 51,
      "text": "That year, ACI Worldwide counted India at 46% of the world's real-time payments.",
      "spoken": "That year, A-C-I Worldwide counted India at forty-six percent of the world's real-time payments.",
-     "hero": "4A: a small plate at 2022: ACI: 46% OF THE WORLD'S REAL-TIME PAYMENTS",
-     "typed": "ACI WORLDWIDE · 46% · 2022",
+     "hero": "4A: the plate ACI 2022: INDIA 46% lights on 'forty-six' (ACI Worldwide, not the IMF)",
+     "typed": "ACI 2022: INDIA 46% · ACI WORLDWIDE: INDIA'S SHARE · OF GLOBAL REAL-TIME VOLUME · ACI: MAR 2023 · APR 2024",
      "gap_after": 0.98
     },
     {
      "id": 52,
      "text": "In February 2023, UPI linked up with Singapore's PayNow.",
      "spoken": "In February twenty twenty-three, U-P-I linked up with Singapore's PayNow.",
-     "hero": "4A: a plate at Feb 2023: PAYNOW LINK · 21 FEB 2023 (MAS)",
-     "typed": "PAYNOW · 21 FEB 2023 · MAS",
+     "hero": "4A: the front fills to Mar 2023; PAYNOW LINK · 21 FEB 2023 lights on 'twenty-three', PAYNOW: SINGAPORE · MAS on 'Singapore's'",
+     "typed": "PAYNOW LINK · 21 FEB 2023 · PAYNOW: SINGAPORE · MAS",
      "gap_after": 0.78
     },
     {
      "id": 53,
      "text": "Ten billion a month by August 2023. That year, ACI's figure for India was 49%.",
      "spoken": "Ten billion a month by August twenty twenty-three. That year, A-C-I's figure for India was forty-nine percent.",
-     "hero": "4A: 10 BN · AUG 2023; ACI: 49% (2023)",
-     "typed": "10 BN · AUG 2023 · ACI · 49% · 2023",
+     "hero": "4A: the front fills to Aug 2023: 10 BN · AUG 2023 on 'August'; ACI 2023: INDIA 49% on 'forty-nine'",
+     "typed": "10 BN · AUG 2023 · ACI 2023: INDIA 49%",
      "gap_after": 0.78
     },
     {
      "id": 54,
      "text": "Twenty billion in August 2025: nearly double, in two years.",
      "spoken": "Twenty billion in August twenty twenty-five: nearly double, in two years.",
-     "hero": "4A: 20 BN · AUG 2025, ×1.89 in two years; the camera rides the curve, the board's glow rising",
-     "typed": "20 BN · AUG 2025 · ×1.89",
+     "hero": "4A: the camera rides up to the top right as the front fills to Aug 2025: 20 BN · AUG 2025 on 'August'; a dashed 10 BN level, an arrow, ×1.89 on 'double', IN 24 MONTHS on 'two'; the rest of the curve lights as the camera leaves",
+     "typed": "20 BN · AUG 2025 · ×1.89 · IN 24 MONTHS",
      "gap_after": 0.98
     },
     {
      "id": 55,
      "text": "Then a record, in October 2026: over 25 billion, as reported.",
      "spoken": "Then a record, in October twenty twenty-six: over twenty-five billion, as reported.",
-     "hero": "4B: OCT 2026 25.47 BILLION (REPORTED)",
-     "typed": "25.47 BILLION · OCT 2026 · REPORTED",
+     "hero": "position 4B: THE RECORD: two horizontal lamp bars on 4A's scale; OCT 2026 lights on 'October' (THE RECORD tag on 'record'), 25.47 BILLION · REPORTED on 'twenty-five'",
+     "typed": "THE RECORD · ONE LAMP = 10 CRORE PAYMENTS IN A MONTH · THE CURVE'S SCALE · OCT 2026 · 25.47 BILLION · PAYMENTS · REPORTED",
      "gap_after": 0.78
     },
     {
      "id": 56,
      "text": "In November: 24.72 billion payments, worth over ₹31 lakh crore.",
      "spoken": "In November: twenty-four point seven two billion payments, worth over thirty-one lakh crore rupees.",
-     "hero": "4B: NOV 2026 24.72 BILLION · ₹31.13 LAKH CRORE",
-     "typed": "24.72 BILLION · ₹31.13 LAKH CRORE · NOV 2026 · REPORTED",
+     "hero": "4B: NOV 2026 lights on 'November': 24.72 BILLION on 'twenty-four', ₹31.13 LAKH CRORE on 'thirty-one'",
+     "typed": "NOV 2026 · 24.72 BILLION · ₹31.13 LAKH CRORE · NPCI DATA FOR NOV 2026, AS REPORTED · BUSINESS TODAY, INC42 · 1 DEC 2026",
      "gap_after": 0.78
     },
     {
      "id": 57,
      "text": "More than 800 million payments a day.",
      "spoken": "More than eight hundred million payments a day.",
-     "hero": "4B: ≈ 824 MILLION A DAY; 1A's call meter returns",
-     "typed": "≈ 824 MILLION A DAY",
+     "hero": "4B: 1A's call meter returns (payments since the film began, at the average rate); ≈ 824 MILLION A DAY on 'eight'",
+     "typed": "SINCE THIS FILM BEGAN · ≈ 824 MILLION A DAY · 24.72 BILLION ÷ 30 DAYS · NOV 2026",
      "gap_after": 0.98
     },
     {
      "id": 58,
      "text": "From its first financial year to its tenth, yearly volume grew more than 13,000 times.",
      "spoken": "From its first financial year to its tenth, yearly volume grew more than thirteen thousand times.",
-     "hero": "4C: ONE LAMP = 1 CRORE: FY 2016-17 = 1.79 lamps vs FY 2025-26 = 24,162 lamps (a field), OVER 13,000×",
-     "typed": "FY 2016-17 · FY 2025-26 · OVER 13,000×",
+     "hero": "position 4C: ONE LAMP = 1 CRORE PAYMENTS: a loupe over a field's corner shows FY 2016-17's 1.79 lamps; the whole field (24,162 lamps, FY 2025-26) sweeps on and OVER 13,000× lands on 'thirteen'",
+     "typed": "A YEAR OF UPI PAYMENTS · THEN AND NOW · ONE LAMP = 1 CRORE PAYMENTS · FY 2016-17 · 1.79 CRORE · OVER 13,000× · FY 2025-26: 24,162 CRORE",
      "gap_after": 0.78
     },
     {
      "id": 59,
      "text": "Its value, more than 4,000 times.",
      "spoken": "Its value, more than four thousand times.",
-     "hero": "4C: value OVER 4,000×",
+     "hero": "4C: VALUE · OVER 4,000× on 'four'",
      "typed": "VALUE · OVER 4,000×",
      "gap_after": 0.98
     },
@@ -495,64 +495,64 @@
      "id": 60,
      "text": "Banks on board went from 21 to 741.",
      "spoken": "Banks on board went from twenty-one to seven hundred and forty-one.",
-     "hero": "4C: bank jacks 21 -> 741",
-     "typed": "21 · 741 · BANKS LIVE",
+     "hero": "4C: BANKS LIVE ON UPI: a panel of 741 small jacks; 21 light and 21 lands on 'twenty-one', all light and 741 on 'seven'",
+     "typed": "BANKS LIVE ON UPI · 21 · AT LAUNCH · 741 · JUL 2026 · ONE JACK = ONE BANK (PIB, AUG 2026)",
      "gap_after": 0.78
     },
     {
      "id": 61,
      "text": "About 55 crore users have signed up: about 40 payments a month each.",
      "spoken": "About fifty-five crore users have signed up: about forty payments a month each.",
-     "hero": "4C: 55.49 CRORE USERS SIGNED UP (JUN 2026), ≈ 40 A MONTH EACH",
-     "typed": "55.49 CRORE · JUN 2026 · ≈ 40 A MONTH",
+     "hero": "4C: strips 55.49 CRORE USERS SIGNED UP · JUN 2026 on 'fifty-five', OVER 40 PAYMENTS PER USER, PER MONTH on 'forty'",
+     "typed": "55.49 CRORE USERS SIGNED UP · JUN 2026 · OVER 40 PAYMENTS PER USER, PER MONTH · USERS: LOK SABHA REPLY, AS REPORTED, 21 JUL 2026",
      "gap_after": 0.98
     },
     {
      "id": 62,
      "text": "And payments got smaller as they got more common.",
      "spoken": "And payments got smaller as they got more common.",
-     "hero": "4D: two lamp bars on one scale laid out (one lamp = ₹100)",
-     "typed": "AVERAGE PAYMENT",
+     "hero": "position 4D: SMALLER PAYMENTS: the average payment as two lamp rows on one scale (ONE LAMP = ₹100), laid out; the header lights on 'smaller'",
+     "typed": "SMALLER PAYMENTS · AVERAGE SIZE · ONE LAMP = ₹100 · ONE SCALE · FY 2016-17 · NOV 2026",
      "gap_after": 0.78
     },
     {
      "id": 63,
      "text": "The average payment fell from about ₹3,900 to about ₹1,260.",
      "spoken": "The average payment fell from about three thousand nine hundred rupees to about twelve hundred and sixty.",
-     "hero": "4D: ≈ ₹3,900 (FY17) vs ≈ ₹1,260 (NOV 2026)",
-     "typed": "≈ ₹3,900 · FY 2016-17 · ≈ ₹1,260 · NOV 2026",
+     "hero": "4D: 38.8 lamps and ≈ ₹3,900 on 'three thousand'; 12.6 lamps and ≈ ₹1,260 on 'twelve'",
+     "typed": "≈ ₹3,900 · ≈ ₹1,260 · VALUE ÷ NUMBER OF PAYMENTS · FY 2016-17: MINISTRY OF I&B · NOV 2026: NPCI DATA, AS REPORTED",
      "gap_after": 0.78
     },
     {
      "id": 64,
      "text": "86% of payments to shops are under ₹500: the kirana store, the vegetable cart, the tea stall.",
      "spoken": "Eighty-six percent of payments to shops are under five hundred rupees: the kirana store, the vegetable cart, the tea stall.",
-     "hero": "4D: 86% OF SHOP PAYMENTS UNDER ₹500 (FY26) as a 100-lamp square; P05 / P03",
-     "typed": "86% · UNDER ₹500 · FY 2025-26",
+     "hero": "4D: a 10 x 10 square, 86 lamps on 'Eighty-six' (86% OF SHOP PAYMENTS UNDER ₹500, FY 2025-26, reported); P03 and P05 ringed on 'kirana' / 'vegetable'",
+     "typed": "86% · OF SHOP PAYMENTS · UNDER ₹500 · ONE LAMP = 1% · FY 2025-26 · MINISTRY OF FINANCE, AS REPORTED · SHOP SHELVES · VEGETABLE MARKET · PHOTOS: DJANIMAL · SHANKAR S. · CC BY 2.0",
      "gap_after": 0.98
     },
     {
      "id": 65,
      "text": "Yet by value, it's under a tenth. The biggest sums still move through RTGS.",
      "spoken": "Yet by value, it's under a tenth. The biggest sums still move through R-T-G-S.",
-     "hero": "4E: two 100-lamp squares: ≈ 86% by count vs 9.7% by value (FY26); RTGS in plain type",
-     "typed": "BY COUNT · BY VALUE · 9.7%",
+     "hero": "position 4E: BY COUNT 85.8% (lit on arrival) vs BY VALUE 9.7% (on 'tenth'), FY 2025-26, RBI; THE OTHER 90.3% OF THE VALUE; RTGS on 'R-T-G-S'",
+     "typed": "UPI'S SHARE OF ALL DIGITAL PAYMENTS · FY 2025-26 · BY COUNT · BY VALUE · 85.8% · 9.7% · THE OTHER 90.3% OF THE VALUE · RTGS · CARRIES THE BIG MONEY · RBI BULLETIN · FY 2025-26 DATA",
      "gap_after": 0.78
     },
     {
      "id": 66,
      "text": "And it's now live in 11 countries.",
      "spoken": "And it's now live in eleven countries.",
-     "hero": "4F: eleven jacks with the countries' names, lit",
-     "typed": "11 COUNTRIES · PIB · 24 AUG 2026",
+     "hero": "position 4F: UPI ABROAD: eleven country jacks (plain names, no flags) light on 'eleven', 11 COUNTRIES",
+     "typed": "UPI ABROAD · 11 COUNTRIES · BHUTAN · NEPAL · SINGAPORE · UAE · FRANCE · SRI LANKA · MAURITIUS · QATAR · CAMBODIA · GREECE · MALDIVES · LIVE FOR UPI ACCEPTANCE AND/OR REMITTANCES · PIB RESEARCH · 24 AUG 2026",
      "gap_after": 0.98
     },
     {
      "id": 67,
      "text": "Billions of payments a month, free to the payer. So who pays the bill?",
      "spoken": "Billions of payments a month, free to the payer. So who pays the bill?",
-     "hero": "4F: 1C's ₹ ? CRORE A YEAR plate returns (the open loop); arrow out left",
-     "typed": "₹ ? CRORE A YEAR",
+     "hero": "4F: a small copy of the curve on 'Billions', PAYER ₹0 on 'free'; 1C's tag THE BILL · CHAPTER V on 'So' and its plate ₹ ? CRORE A YEAR (still ?) on 'who'; the arrow out left (the turn: U4, J5)",
+     "typed": "THE CURVE, AUG 2016 – NOV 2026 · PAYER · ₹0 · THE BILL · CHAPTER V · ₹ ? CRORE A YEAR",
      "gap_after": 2.8
     }
    ]
@@ -564,23 +564,23 @@
      "id": 68,
      "text": "Running UPI isn't free: servers, fraud checks, bank support.",
      "spoken": "Running U-P-I isn't free: servers, fraud checks, bank support.",
-     "hero": "5A: three strips SERVERS · FRAUD CHECKS · BANK SUPPORT",
-     "typed": "SERVERS · FRAUD CHECKS · BANK SUPPORT",
+     "hero": "position 5A: THE BILL: strips SERVERS / FRAUD CHECKS / BANK SUPPORT light on their words; ten lamp trays laid out",
+     "typed": "THE BILL · WHAT RUNNING UPI COSTS · ONE LAMP = ₹100 CRORE · SERVERS · FRAUD CHECKS · BANK SUPPORT",
      "gap_after": 0.78
     },
     {
      "id": 69,
      "text": "Industry estimates cited by NPCI put the cost at around ₹20,000 crore a year.",
      "spoken": "Industry estimates cited by N-P-C-I put the cost at around twenty thousand crore rupees a year.",
-     "hero": "5A: ₹20,000 CRORE A YEAR = 200 lamps (ONE LAMP = ₹100 CRORE), INDUSTRY ESTIMATE, CITED BY NPCI",
-     "typed": "₹20,000 CRORE · EACH YEAR · INDUSTRY ESTIMATE · NPCI MDR FAQ · 15 SEP 2026 · ONE LAMP = ₹100 CRORE",
+     "hero": "5A: the trays light (200 lamps) and ₹20,000 CRORE / A YEAR lands on 'twenty'; INDUSTRY ESTIMATE, CITED IN NPCI'S FAQ on 'Industry'",
+     "typed": "₹20,000 CRORE · A YEAR · INDUSTRY ESTIMATE, CITED IN NPCI'S FAQ · NPCI · MDR FAQ · 15 SEP 2026 · 200 LAMPS · 10 TRAYS OF 20",
      "gap_after": 0.78
     },
     {
      "id": 70,
      "text": "That's about ₹55 crore a day.",
      "spoken": "That's about fifty-five crore rupees a day.",
-     "hero": "5A: ≈ ₹55 CRORE A DAY",
+     "hero": "5A: ≈ ₹55 CRORE A DAY on 'fifty-five'",
      "typed": "≈ ₹55 CRORE A DAY",
      "gap_after": 0.98
     },
@@ -588,96 +588,96 @@
      "id": 71,
      "text": "The government pays an incentive on small payments.",
      "spoken": "The government pays an incentive on small payments.",
-     "hero": "5B: the incentive's lamp columns laid out",
-     "typed": "INCENTIVE",
+     "hero": "position 5B: the government's incentive on the same scale: three lamp columns laid out (? figures)",
+     "typed": "THE GOVERNMENT'S INCENTIVE · ONE LAMP = ₹100 CRORE · THE SAME SCALE · INCENTIVE PAID, ₹ CRORE A YEAR · REPORTED",
      "gap_after": 0.78
     },
     {
      "id": 72,
      "text": "Reported payouts more than doubled in two years.",
      "spoken": "Reported payouts more than doubled in two years.",
-     "hero": "5B: ₹1,389 / ₹2,210 / ₹3,631 CRORE (FY22-FY24, REPORTED) on the same scale",
-     "typed": "₹1,389 · ₹2,210 · ₹3,631 CRORE · REPORTED",
+     "hero": "5B: ₹1,389 / ₹2,210 / ₹3,631 (crore, FY 2021-22 .. 2023-24, REPORTED) land in turn, ×2.6 on 'doubled'",
+     "typed": "₹1,389 · ₹2,210 · ₹3,631 · FY 2021-22 · FY 2022-23 · FY 2023-24 · ×2.6 · UPI AND RUPAY DEBIT TOGETHER",
      "gap_after": 0.78
     },
     {
      "id": 73,
      "text": "In a recent scheme, a tenth of it depended on uptime above 99.5%.",
      "spoken": "In a recent scheme, a tenth of it depended on uptime above ninety-nine point five percent.",
-     "hero": "5B: the 2024-25 scheme's split 80% · 10% · 10% (UPTIME > 99.5%)",
-     "typed": "2024-25 · 80% · 10% · 10% · UPTIME > 99.5%",
+     "hero": "5B: THE 2024-25 SCHEME: ten lamps (one = 10% of it), strips 80% / 10% / 10%; the uptime strip ringed on 'tenth', lit on 'ninety-nine'",
+     "typed": "THE 2024-25 SCHEME · ONE LAMP = 10% OF THE SCHEME · 80% · PAID IN ANY CASE · 10% · IF TECHNICAL DECLINES < 0.75% · 10% · IF UPTIME > 99.5% · PIB / MINISTRY OF FINANCE · 24 MAR 2025",
      "gap_after": 0.78
     },
     {
      "id": 74,
      "text": "For 2026-27, the budget sets aside ₹2,000 crore: about a tenth of the cost.",
      "spoken": "For the year to March twenty twenty-seven, the budget sets aside two thousand crore rupees: about a tenth of the cost.",
-     "hero": "5C: 200 lamps vs 20 lamps (₹2,000 CRORE, 2026-27): ABOUT A TENTH (the bill, paid off)",
-     "typed": "₹2,000 CRORE · 2026-27",
+     "hero": "position 5C: THE BILL, PAID OFF: 1C's plate fills in, ₹20,000 CRORE A YEAR; the trays; the top tray turns green on 'budget', ₹2,000 CRORE on 'two'; 1/10 · ONE TRAY IN TEN on 'tenth'",
+     "typed": "THE BILL · CHAPTER V · ₹20,000 CRORE A YEAR · ₹2,000 CRORE · FOR 2026-27 · UNION BUDGET · 1/10 · ONE TRAY IN TEN",
      "gap_after": 0.78
     },
     {
      "id": 75,
      "text": "The rest falls on banks and payment companies.",
      "spoken": "The rest falls on banks and payment companies.",
-     "hero": "5C: the other 180 lamps labelled BANKS AND PAYMENT COMPANIES",
-     "typed": "BANKS · PAYMENT FIRMS",
+     "hero": "5C: a bracket over the other nine trays on 'rest': THE OTHER 180 LAMPS: BANKS · PAYMENT COMPANIES on 'banks'",
+     "typed": "THE OTHER 180 LAMPS: · BANKS · PAYMENT COMPANIES · UNION BUDGET 2026-27 · 1 FEB 2026",
      "gap_after": 0.98
     },
     {
      "id": 76,
      "text": "Some shop payments already carry a charge: up to 1.1% on wallet payments above ₹2,000.",
      "spoken": "Some shop payments already carry a charge: up to one point one percent on wallet payments above two thousand rupees.",
-     "hero": "5D: wallet (PPI) shop payments above ₹2,000: up to 1.1% since 1 APR 2023",
-     "typed": "WALLETS · ≤ 1.1% · SINCE 1 APR 2023",
+     "hero": "position 5D: WALLETS: CUSTOMER -> WALLET (PPI) -> SHOP, a payment travels on 'wallet'; INTERCHANGE on 'charge'; ≤ 1.1% (THE MOST IT CAN BE) on 'one point one'",
+     "typed": "WALLETS · A CHARGE THAT ALREADY EXISTS · CUSTOMER · WALLET (PPI) · SHOP · INTERCHANGE · ABOVE ₹2,000 · ≤ 1.1% · THE MOST IT CAN BE · SINCE 1 APR 2023 · NPCI CIRCULAR · 24 MAR 2023, AS REPORTED",
      "gap_after": 0.78
     },
     {
      "id": 77,
      "text": "The customer doesn't pay it.",
      "spoken": "The customer doesn't pay it.",
-     "hero": "5D: CUSTOMER ₹0",
-     "typed": "CUSTOMER ₹0",
+     "hero": "5D: CUSTOMER ₹0 and a tick on 'pay'",
+     "typed": "CUSTOMER · ₹0 · \"NO CHARGE\" TO CUSTOMERS",
      "gap_after": 0.98
     },
     {
      "id": 78,
      "text": "In September 2026, NPCI announced a small fee on bigger shop payments, paid by the shop.",
      "spoken": "In September twenty twenty-six, N-P-C-I announced a small fee on bigger shop payments, paid by the shop.",
-     "hero": "5E: the announced fee as a designation card (15 SEP 2026, NPCI MDR FAQ)",
-     "typed": "15 SEP 2026 · NPCI MDR FAQ",
+     "hero": "position 5E: THE FEE PLAN: a typed designation card (RECREATION); THE SHOP PAYS, NOT THE CUSTOMER types on on 'paid'",
+     "typed": "THE FEE PLAN · NPCI · MDR FAQ · 15 SEP 2026 · THE PLAN ANNOUNCED 15 SEP 2026 · THE SHOP PAYS, NOT THE CUSTOMER · ANNOUNCED · 15 SEP 2026",
      "gap_after": 0.78
     },
     {
      "id": 79,
      "text": "Under that plan: 0.4% above ₹2,000, capped at ₹300, with small shops left out.",
      "spoken": "Under that plan: point four percent above two thousand rupees, capped at three hundred, with small shops left out.",
-     "hero": "5E: 0.4% ABOVE ₹2,000 · CAP ₹300 · SMALL SHOPS EXEMPT; example ₹5,000 -> ₹20",
-     "typed": "0.4% · ₹2,000 · CAP ₹300 · ₹5,000 -> ₹20",
+     "hero": "5E: 0.4% OVER ₹2,000 (green), CAP ₹300, SMALL SHOPS: EXEMPT type on as spoken; EXAMPLE ₹5,000 -> ₹20",
+     "typed": "0.4% OVER ₹2,000 · CAP ₹300 · SMALL SHOPS: EXEMPT · EXAMPLE · UNDER THE PLAN · ₹5,000 · ₹20 · THE SHOP'S FEE ON A ₹5,000 PAYMENT",
      "gap_after": 0.78
     },
     {
      "id": 80,
      "text": "Then, in October, it was put on hold.",
      "spoken": "Then, in October, it was put on hold.",
-     "hero": "5E: STATUS plate from facts.FEE_STATUS_S (screen only)",
-     "typed": "STATUS: ON HOLD · AS OF 27 DEC 2026",
+     "hero": "5E: DEFERRED · 13 OCT 2026 on 'October'; on 'hold' the STATUS plate drops in under glass (built from facts.FEE_STATUS_S: screen only)",
+     "typed": "DEFERRED · 13 OCT 2026 · STATUS: ON HOLD · AS OF 27 DEC 2026",
      "gap_after": 0.98
     },
     {
      "id": 81,
      "text": "Payments up to ₹2,000, more than 95% of shop payments, were never part of it.",
      "spoken": "Payments up to two thousand rupees, more than ninety-five percent of shop payments, were never part of it.",
-     "hero": "5F: a 100-lamp square, 95 green: MORE THAN 95% ARE UP TO ₹2,000",
-     "typed": "95% · ≤ ₹2,000",
+     "hero": "position 5F: a 10 x 10 square, 95 lamps green on 'ninety-five': OVER 95% OF PAYMENTS TO SHOPS ARE ₹2,000 OR LESS; the five above it ringed on 'never'",
+     "typed": "SHOP PAYMENTS BY SIZE · OVER 95% · OF PAYMENTS TO SHOPS · ARE ₹2,000 OR LESS · ABOVE ₹2,000: THE PLAN'S SCOPE · NPCI · MDR FAQ · 15 SEP 2026",
      "gap_after": 0.78
     },
     {
      "id": 82,
      "text": "So free has a bill. And money isn't the only crack.",
      "spoken": "So free has a bill. And money isn't the only crack.",
-     "hero": "5F: arrow out right",
-     "typed": "",
+     "hero": "5F: TO PAY ₹0 on 'free', TO RUN ₹20,000 CRORE A YEAR on 'bill'; VI · THE CRACKS beside a flickering lamp on 'only'; the arrow out right (the turn: U5, J6)",
+     "typed": "TO PAY · ₹0 · TO RUN · ₹20,000 CRORE · VI · THE CRACKS",
      "gap_after": 2.8
     }
    ]

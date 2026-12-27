@@ -968,6 +968,199 @@ LAW_S = "PAYMENT AND SETTLEMENT SYSTEMS ACT S.10A · INCOME-TAX ACT S.269SU"
 assert "Section 10A of the Payments and Settlement Systems Act, 2007 and Section 269SU of the Income-tax Act, 1961" in _DOC_WORDS
 assert 'debit-card MDR "capped up to 0.90%"' in _DOC_WORDS    # [NPCI-MDR] Q4 (2026): other debit cards keep the cap
 
+# ======================================================================== STAGE 3 BLOCK (chapters IV-V, 27 Dec 2026)
+# Every new on-screen string and lamp count of chapters 4-5, computed from the blocks above and asserted. Nothing above
+# this line is changed (MODEL BLOCK, FILM BLOCK, STAGE 2 BLOCK and the STATUS constants untouched).
+_MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+
+
+def MON_S(k):
+    """'2019-10' -> 'OCT 2019'"""
+    y, m = k.split("-")
+    return f"{_MON[int(m) - 1]} {y}"
+
+
+# 4A the curve (lines 49-54): one lamp column for every month in MONTHLY, x by date (months since the debut month)
+CURVE_KEYS = sorted(MONTHLY)                                  # the 37 months with a figure (Aug 2016 ... Nov 2026)
+CURVE_X0 = "2016-08"                                          # the debut month = slot 0
+CURVE_SLOT = {k: months_between(CURVE_X0, k) for k in CURVE_KEYS}
+CURVE_NSLOT = CURVE_SLOT[LATEST] + 1                          # 124 month slots, Aug 2016 -> Nov 2026
+assert len(CURVE_KEYS) == 37 and CURVE_KEYS[0] == CURVE_X0 and CURVE_KEYS[-1] == LATEST == "2026-11" and CURVE_NSLOT == 124
+CURVE_W = 2                                                   # each column is 2 lamps wide (one lamp = 10 crore a month)
+CURVE_ROWS = math.ceil(max(CURVE_LAMPS.values()) / CURVE_W)   # 128 rows for Oct 2026's 254.7 lamps
+assert CURVE_ROWS == 128
+CURVE_REPORTED = [k for k in CURVE_KEYS if MONTHLY[k]["hand"] == "SECOND"]   # marked "as reported" under the axis
+assert all(MONTHLY[k]["hand"] in ("READ", "SECOND") for k in CURVE_KEYS)
+CURVE_TINY = [k for k in CURVE_KEYS if CURVE_LAMPS[k] < 1]    # the 2016-17 months: under one lamp each (approximate)
+assert CURVE_TINY == ["2016-08", "2016-11", "2016-12", "2017-01"] and all(MONTHLY[k]["approx"] for k in CURVE_TINY)
+MILE_TAGS = []                                               # (tag, month key, threshold in lamps)
+for _lab, _date, _k in MILESTONES:
+    _n = int(_lab.split()[0])
+    assert _date == MON_S(_k) and vol(_k) >= _n * BN              # the month passed the mark
+    MILE_TAGS.append((f"{_n} BN  ·  {_date}", _k, _n * BN / LAMP_MONTH))
+assert [m[0] for m in MILE_TAGS] == ["1 BN  ·  OCT 2019", "5 BN  ·  MAR 2022", "10 BN  ·  AUG 2023", "20 BN  ·  AUG 2025"]
+MONTHS_IN_S = f"{m_launch_to_1bn} MONTHS IN"                  # "38 MONTHS IN" ("about three years in")
+assert MONTHS_IN_S == "38 MONTHS IN"
+DOUBLE_S = f"×{double_23_25:.2f}"                             # "×1.89" (Aug 2023 -> Aug 2025: "nearly double, in two years")
+assert DOUBLE_S == "×1.89" and m_10bn_to_20bn == 24
+ACI_PLATE = {y: f"{y}  ·  ACI WORLDWIDE  ·  INDIA {ACI_S[y]}" for y in (2022, 2023)}
+assert all(ACI_S[y] == PCTS(ACI[y]["share"]) for y in ACI)   # 46% (2022), 49% (2023): ACI, not the IMF
+PAYNOW_S = f"PAYNOW LINK  ·  {PAYNOW_LINK.upper()}"            # "PAYNOW LINK · 21 FEB 2023" [MAS23]
+assert PAYNOW_S == "PAYNOW LINK  ·  21 FEB 2023"
+# 4B the record and November (lines 55-57), on 4A's scale
+REC_LAMPS, NOV_LAMPS = CURVE_LAMPS["2026-10"], CURVE_LAMPS["2026-11"]   # 254.7 and 247.2 lamps
+BAR_ROWS = 5                                                  # the traffic board's bars: 5 lamps high, filled column by column
+BAR_COLS = math.ceil(REC_LAMPS / BAR_ROWS)                    # 51 columns
+assert BAR_COLS == 51 and REC_LAMPS > NOV_LAMPS and RECORD_S == f"{vol('2026-10') / BN:.2f} BILLION" == "25.47 BILLION"
+assert NOV_VOL_S == f"{vol('2026-11') / BN:.2f} BILLION"
+OCT_S, NOV_S = MON_S("2026-10"), MON_S("2026-11")             # "OCT 2026", "NOV 2026"
+# 4C ten years in one field (lines 58-61): ONE LAMP = 1 CRORE PAYMENTS (a year)
+LAMP_FY = 1 * CRORE
+UNIT_FY = "ONE LAMP = 1 CRORE PAYMENTS"
+FY17_LAMPS, FY26_LAMPS = ANNUAL["FY17"]["vol"] / LAMP_FY, ANNUAL["FY26"]["vol"] / LAMP_FY   # 1.79 vs 24,161.7
+FY_GRID = (172, 141)                                          # 172 x 141 = 24,252 slots; 24,162 drawn (a partial last row)
+FY26_N = round(FY26_LAMPS)
+assert abs(FY17_LAMPS - 1.79) < 1e-9 and FY26_N == 24_162 and FY_GRID[0] * (FY_GRID[1] - 1) < FY26_N <= FY_GRID[0] * FY_GRID[1]
+FY17_S, FY26_S = f"{FY17_LAMPS:.2f} CRORE", f"{IN(FY26_LAMPS)} CRORE"   # "1.79 CRORE", "24,162 CRORE"
+assert (FY17_S, FY26_S) == ("1.79 CRORE", "24,162 CRORE") and FY26_LAMPS / FY17_LAMPS > 13_000
+FY17_VAL_S, FY26_VAL_S = RS_CR(ANNUAL["FY17"]["val"]), f"₹{ANNUAL['FY26']['val'] / LAKH_CRORE:.0f} LAKH CRORE"
+assert (FY17_VAL_S, FY26_VAL_S) == ("₹6,947 CRORE", "₹314 LAKH CRORE")
+SRC_FY = "FY 2016-17: MINISTRY OF I&B (2021) · FY 2025-26: RBI BULLETIN, AUG 2026"
+BANKS_A, BANKS_B = BANKS["launch 2016"], BANKS["Jul 2026"]   # 21 -> 741 banks live
+BANK_GRID = (39, 19)
+assert BANK_GRID[0] * BANK_GRID[1] == BANKS_B == 741
+PER_USER = txns_per_user_jun26                               # 40.9 payments a month per user signed up (June 2026)
+PER_USER_S = "OVER 40"                                       # the voice: "about forty" (40.9: over 40, never 41+ said)
+assert 40 < PER_USER < 41
+# 4D smaller payments (lines 62-64): ONE LAMP = ₹100 (the average payment)
+LAMP_AVG = 100
+AVG17_LAMPS, AVGNOV_LAMPS = avg_fy17 / LAMP_AVG, avg_ticket["2026-11"] / LAMP_AVG   # 38.8 vs 12.6 lamps
+assert 38 < AVG17_LAMPS < 39 and 12.5 < AVGNOV_LAMPS < 12.7
+UNDER500_LAMPS = round(P2M_UNDER_500 * 100)                   # 86 of 100 lamps
+assert UNDER500_LAMPS == 86 and UNDER500_S == "86%"
+# 4E by count vs by value, the SAME period (FY 2025-26), both RBI (line 65)
+COUNT_FY26 = share_digital_fy26                               # 85.76% of all digital payments by count
+COUNT_FY26_S = PCTS(COUNT_FY26, 1)                            # "85.8%" (one decimal, like 9.7%)
+assert COUNT_FY26_S == "85.8%" and VALUE_SHARE_S == PCTS(share_value_fy26, 1) == "9.7%"
+REST_VALUE_S = PCTS(1 - share_value_fy26, 1)                  # "90.3%" of the value moved on other rails
+assert REST_VALUE_S == "90.3%"
+SRC_RBI_FY26 = "RBI BULLETIN · PAYMENT SYSTEM INDICATORS · FY 2025-26 (PUB. 25 AUG 2026)"
+assert "RTGS carries the big money" in STORY                  # the research: RTGS carries most of the value
+# 4F eleven countries (lines 66-67)
+COUNTRIES_S = f"{COUNTRIES_LIVE} COUNTRIES"                   # "11 COUNTRIES" [PIB26] (24 Aug 2026)
+COUNTRY_NAMES = [c.upper() for c in COUNTRIES]
+assert COUNTRIES_S == "11 COUNTRIES" and len(COUNTRY_NAMES) == 11
+# 5A the running cost (lines 68-70): ONE LAMP = ₹100 CRORE, ten trays of 20
+TRAY = 20                                                     # lamps per tray (one tray = ₹2,000 crore)
+N_TRAYS = int(COST_LAMPS // TRAY)
+assert N_TRAYS * TRAY == COST_LAMPS == 200 and TRAY == SUPPORT_LAMPS     # 10 trays; the 2026-27 budget = one tray
+COST_EST = "INDUSTRY ESTIMATE, CITED IN NPCI'S FAQ"               # (not the voice's "cited by NPCI": rule 5)
+assert "Industry estimates indicate" in _DOC_WORDS and "~₹20,000 crore annually" in _DOC_WORDS   # [NPCI-MDR] Q10
+assert COST_DAY_S == f"≈ ₹{COST_NPCI_FAQ / 365 / CRORE:.0f} CRORE A DAY"
+# 5B the incentive (lines 71-73), on the same ₹100-crore scale
+PAID_KEYS = ["FY22", "FY23", "FY24"]
+PAID_LAMPS = [INCENTIVE_PAID[k] / LAMP_RS for k in PAID_KEYS]   # 13.89, 22.10, 36.31 lamps
+PAID_YEARS = ["2021-22", "2022-23", "2023-24"]
+assert [round(x, 2) for x in PAID_LAMPS] == [13.89, 22.1, 36.31]
+PAID_MULT_S = f"×{INCENTIVE_PAID['FY24'] / INCENTIVE_PAID['FY22']:.1f}"   # "×2.6" (FY22 -> FY24: "more than doubled")
+assert PAID_MULT_S == "×2.6"
+SRC_PAID = "PIB CABINET RELEASE · 19 MAR 2025, AS REPORTED"
+SPLIT = [(0.80, "PAID IN ANY CASE"), (0.10, "IF TECHNICAL DECLINES < 0.75%"), (UPTIME_SHARE, f"IF UPTIME > {UPTIME_MIN:.1%}")]
+assert abs(sum(s for s, _ in SPLIT) - 1) < 1e-12 and SPLIT[2][1] == "IF UPTIME > 99.5%"
+assert "80% paid unconditionally, 10% only if technical declines < 0.75%, 10% only if uptime > 99.5%" in _DOC_WORDS
+SPLIT_YEAR = "THE 2024-25 SCHEME"
+assert "₹1,500 crore for FY 2024-25" in _DOC_WORDS
+# 5C the bill, paid off (lines 74-75)
+REST_LAMPS = COST_LAMPS - SUPPORT_LAMPS                       # 180 lamps (nine trays)
+assert REST_LAMPS == 180 and SUPPORT_LAMPS / COST_LAMPS == 0.1
+BILL_PLATE = f"{COST_S}  A YEAR"                              # 1C's plate "₹ ?  CRORE A YEAR", filled in
+assert BILL_PLATE == "₹20,000 CRORE  A YEAR"
+SRC_BUD = "UNION BUDGET 2026-27 · 1 FEB 2026"
+SRC_PCI_REST = "WHO CARRIES THE REST: PAYMENTS COUNCIL OF INDIA · 7 AUG 2026"
+# 5D wallets (lines 76-77)
+PPI_LINE = f"≤ {PPI_S}"                                        # "≤ 1.1%" (up to; "up to 1.1%" is spoken)
+PPI_ABOVE_S = f"WALLET (PPI) PAYMENTS TO SHOPS ABOVE ₹{IN(PPI_FLOOR)}"
+assert PPI_LINE == "≤ 1.1%" and PPI_FLOOR == 2_000 and '"no charge" to customers' in _DOC_WORDS
+PPI_SINCE = "SINCE 1 APR 2023"
+SRC_PPI = "NPCI CIRCULAR · 24 MAR 2023, AS REPORTED"
+assert "NPCI circular of 24 Mar 2023: from 1 Apr 2023" in _DOC_WORDS
+# 5E the plan announced in September 2026 (lines 78-80). The STATUS comes ONLY from FEE_STATUS_S (screen only)
+PLAN_HEAD = "THE PLAN ANNOUNCED 15 SEP 2026"
+PLAN_ROWS = [f"{MDR_S} ABOVE ₹{IN(NEW_MDR_FLOOR)}", f"CAP {MDR_CAP_S}",
+             f"SMALL SHOPS (UP TO ₹{IN(SMALL_MERCHANT_MONTHLY)} A MONTH): EXEMPT", "THE SHOP PAYS, NOT THE CUSTOMER"]
+assert PLAN_ROWS[:2] == ["0.4% ABOVE ₹2,000", "CAP ₹300"] and SMALL_MERCHANT_MONTHLY == 1 * LAKH
+EX_AMT, EX_FEE = 5_000, mdr(5_000)
+EX_S, EX_FEE_S = f"₹{IN(EX_AMT)}", f"₹{EX_FEE:.0f}"           # "₹5,000" -> "₹20"
+assert (EX_S, EX_FEE_S) == ("₹5,000", "₹20")
+assert "Deferral: NPCI, 13 Oct 2026" in _DOC_WORDS
+FEE_STATUS_LINES = FEE_STATUS_S.split("  ·  ")                # ["STATUS: ON HOLD", "AS OF 27 DEC 2026"] (built, never typed)
+assert FEE_STATUS_LINES == [f"STATUS: {FEE_STATUS}", f"AS OF {STATUS_AS_OF}"]
+# 5F up to ₹2,000 (lines 81-82)
+UPTO2000_LAMPS = round(P2M_UP_TO_2000 * 100)                  # 95 of 100 lamps ("more than 95%")
+UPTO2000_S = "OVER " + PCTS(P2M_UP_TO_2000)                   # "OVER 95%"
+assert UPTO2000_LAMPS == 95 and UPTO2000_S == "OVER 95%"
+
+# on-screen strings of chapter 4 (rule 5: none repeats 3+ consecutive words of a line spoken while it shows)
+UNIT_MONTH_IN = "ONE LAMP = 10 CRORE PAYMENTS IN A MONTH"     # (UNIT_MONTH's words; "payments a month" is spoken in 49)
+assert UNIT_MONTH_IN.replace(" IN A ", " A ") == UNIT_MONTH and LAMP_MONTH == 10 * CRORE
+UNIT_MONTH_L1, UNIT_MONTH_L2 = "ONE LAMP = 10 CRORE", "PAYMENTS IN A MONTH"   # 4A: the unit on two lines
+assert UNIT_MONTH_L1 + " " + UNIT_MONTH_L2 == UNIT_MONTH_IN
+ACI_PLATE2 = {y: f"ACI {y}: INDIA {ACI_S[y]}" for y in (2022, 2023)}   # "ACI 2022: INDIA 46%"
+ACI_NOTE1, ACI_NOTE2 = "ACI WORLDWIDE: INDIA'S SHARE", "OF GLOBAL REAL-TIME VOLUME"
+ACI_SRC_S = "ACI: MAR 2023 · APR 2024"                       # [ACI23] [ACI24]: the 2023 and 2024 editions
+assert ACI[2022]["report"].endswith("(Mar 2023)") and ACI[2023]["report"].endswith("(Apr 2024)")
+SRC_PAYNOW_S = "PAYNOW: SINGAPORE · MAS"
+REPORTED_KEY_S = "AS REPORTED · THE REST: RBI"
+GAP_S = "NO MONTHLY FIGURE"                                          # 4A: the months without a figure in the research
+DOUBLE_SPAN_S = f"IN {m_10bn_to_20bn} MONTHS"                 # "IN 24 MONTHS" (Aug 2023 -> Aug 2025)
+assert DOUBLE_SPAN_S == "IN 24 MONTHS"
+METER_LABEL4 = "SINCE THIS FILM BEGAN"                         # 1A's meter (a clock at the average rate)
+PER_DAY_NOTE = f"{NOV_VOL_S} ÷ {DAYS['2026-11']} DAYS · NOV 2026"   # "24.72 BILLION ÷ 30 DAYS"
+assert round(vol("2026-11") / DAYS["2026-11"] / MN) == 824
+FIELD26_S = f"FY 2025-26: {FY26_S}"                          # the whole field
+USERS_STRIP = f"{USERS_S} USERS SIGNED UP · JUN 2026"
+PER_USER_STRIP = f"{PER_USER_S} PAYMENTS PER USER, PER MONTH"
+SRC_FY_USERS = "YEARS: MINISTRY OF I&B (2021), RBI BULLETIN (AUG 2026) · USERS: LOK SABHA REPLY, AS REPORTED, 21 JUL 2026"
+BANKS_NOTE = "ONE JACK = ONE BANK (PIB, AUG 2026)"                      # [PIB26] "741 live banks" (Jul 2026)
+UNIT_AVG = f"ONE LAMP = ₹{LAMP_AVG}  ·  ONE SCALE"
+AVG_NOTE = "VALUE ÷ NUMBER OF PAYMENTS · FY 2016-17: MINISTRY OF I&B · NOV 2026: NPCI DATA, AS REPORTED"
+UNDER500_LINE = f"UNDER ₹{500}"
+assert P2M_UNDER_500 == 0.86                                  # [MoF26] "About 86% of FY 2026 P2M transactions ... below Rs 500"
+UNDER500_NOTE1, UNDER500_NOTE2 = "ONE LAMP = 1% · FY 2025-26", "MINISTRY OF FINANCE, AS REPORTED"
+SHARE_HEAD = "UPI'S SHARE OF ALL DIGITAL PAYMENTS  ·  FY 2025-26"
+REST_VALUE_LINE = f"THE OTHER {REST_VALUE_S} OF THE VALUE"
+SRC_RBI_FY26S = "RBI BULLETIN · FY 2025-26 DATA"
+ABROAD_NOTE = "LIVE FOR UPI ACCEPTANCE AND/OR REMITTANCES"
+assert "UPI is live in 11 foreign countries for UPI Acceptance and/or Cross Border Remittances" in _DOC_WORDS
+
+# on-screen strings of chapter 5 (rule 5 checked with rule4.py)
+UNIT_RS_SAME = UNIT_RS + "  ·  THE SAME SCALE"
+PAID_NUM_S = ["₹" + IN(INCENTIVE_PAID[k] / CRORE) for k in PAID_KEYS]   # "₹1,389", "₹2,210", "₹3,631" (crore)
+assert PAID_NUM_S == ["₹1,389", "₹2,210", "₹3,631"] and [PAID_S[k] for k in PAID_KEYS] == [x + " CRORE" for x in PAID_NUM_S]
+PAID_HEAD = "INCENTIVE PAID, ₹ CRORE A YEAR  ·  " + REPORTED
+PAID_NOTE = "UPI AND RUPAY DEBIT TOGETHER"
+SPLIT_S = [f"{PCTS(sh)}  ·  {lab}" for sh, lab in SPLIT]       # "80%  ·  PAID IN ANY CASE", ...
+SPLIT_LAMPS = [round(sh * 10) for sh, _ in SPLIT]             # 8, 1, 1 lamps (ONE LAMP = 10% OF THE SCHEME)
+assert SPLIT_LAMPS == [8, 1, 1] and sum(SPLIT_LAMPS) == 10
+TRAY_NOTE = f"{COST_LAMPS:.0f} LAMPS  ·  {N_TRAYS} TRAYS OF {TRAY}"     # "200 LAMPS · 10 TRAYS OF 20"
+TENTH_S = f"1/{int(COST_LAMPS / SUPPORT_LAMPS)}"               # "1/10"
+assert TENTH_S == "1/10"
+REST_S = f"THE OTHER {REST_LAMPS:.0f} LAMPS:"                 # "THE OTHER 180 LAMPS:"
+WHO_REST_S = "BANKS  ·  PAYMENT COMPANIES"                    # [PCI26] costs "borne by banks and payment service providers"
+assert "borne by banks and payment service providers" in _DOC_WORDS
+SUPPORT_SUB = "FOR 2026-27  ·  UNION BUDGET"
+PPI_HEAD = "WALLETS  ·  A CHARGE THAT ALREADY EXISTS"
+PPI_LINK_S = f"ABOVE ₹{IN(PPI_FLOOR)}"
+NO_CHARGE_S = '"NO CHARGE" TO CUSTOMERS · ' + SRC_PPI       # [NPCI-PPI] "no charge" to customers (quoted)
+PLAN_CARD_ROWS = ["THE SHOP PAYS, NOT THE CUSTOMER", f"{MDR_S} OVER ₹{IN(NEW_MDR_FLOOR)}", f"CAP {MDR_CAP_S}",
+                  "SMALL SHOPS: EXEMPT"]
+SMALL_NOTE = f"SMALL SHOPS: UP TO ₹{SMALL_MERCHANT_MONTHLY / LAKH:.0f} LAKH A MONTH (FAQ Q24)"   # [NPCI-MDR] Q24
+EX_NOTE = f"THE SHOP'S FEE ON A {EX_S} PAYMENT"
+assert mdr(EX_AMT) == NEW_MDR * EX_AMT == 20                  # 0.4% of ₹5,000 (under the ₹300 cap)
+ANNOUNCED_S, DEFERRED_S = "ANNOUNCED  ·  15 SEP 2026", "DEFERRED  ·  13 OCT 2026"
+UPTO_LINE1, UPTO_LINE2 = "OF PAYMENTS TO SHOPS", f"ARE ₹{IN(PPI_FLOOR)} OR LESS"
+SCOPE_S = f"ABOVE ₹{IN(NEW_MDR_FLOOR)}: THE PLAN'S SCOPE"
+
 if __name__ == "__main__":
     print("L030_upi facts: every assert passed (model block + film block)")
     print(f"  hook {PER_SEC_S}/s ({per_sec_nov:,.0f}); share {SHARE_S}; QR {QR_S} vs PoS {POS_S} = {RATIO_S}")

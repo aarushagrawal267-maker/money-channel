@@ -27,7 +27,7 @@
   },
   {
    "id": "P03",
-   "what": "Shelves of an Indian grocery store with crates of vegetables (small everyday payments)",
+   "what": "Shelves of an Indian grocery store with crates of vegetables (small everyday payments): 4D, 86% of shop payments under ₹500 (labelled SHOP SHELVES)",
    "kind": "photo",
    "file": "P03_grocery_shelves_produce_crates.jpg",
    "asset": "grocery_shelves_produce_crates",
@@ -51,7 +51,7 @@
   },
   {
    "id": "P05",
-   "what": "An Indian vegetable market under tin roofs (stalls, a few shoppers far off, nobody framed): 1D, a country that ran on cash; 4D, everyday small payments",
+   "what": "An Indian vegetable market under tin roofs (stalls, a few shoppers far off, nobody framed): 1D, a country that ran on cash; 4D, everyday small payments (labelled VEGETABLE MARKET)",
    "kind": "photo",
    "file": "P05_india_vegetable_market.jpg",
    "asset": "india_vegetable_market",
@@ -102,6 +102,16 @@
    "id": "R2e",
    "what": "The explainers of chapters II-III: the patchboard (generic APP plugs and BANK jacks, lit routes), the push / pull diagram, the India Stack strips, the launch jacks (one jack = one bank), lamp units (one lamp = 10,000 payments; a tenth of the 2016 data cost; 1% of all notes by value; 1 lakh card machines; 1 lakh payments a month), a calendar strip, a breaker on a fuse panel, the fee plates; all lit to the research's figures",
    "where": "2A-3F"
+  },
+  {
+   "id": "R4a",
+   "what": "A typed designation card summarising the merchant-fee plan NPCI announced on 15 Sep 2026 (0.4% over ₹2,000, cap ₹300, small shops exempt, the shop pays, not the customer), marked RECREATION · A SUMMARY OF THE PLAN: our wording of the plan's terms, not a document's text; generic, no logo",
+   "where": "5E"
+  },
+  {
+   "id": "R4b",
+   "what": "The explainers of chapters IV-V: the curve (one lamp column for every month that has a figure in the research, x by date, ONE LAMP = 10 crore payments in a month), the traffic board's lamp bars, the loupe over a field of 24,162 lamps (ONE LAMP = 1 crore payments a year), a panel of 741 small jacks (one per bank), the average-payment lamp rows (ONE LAMP = ₹100), the 100-lamp squares, the eleven country jacks (plain names, no flags), the lamp trays (ONE LAMP = ₹100 crore), the incentive columns and the scheme's ten lamps, a generic wallet diagram (no app named), the STATUS plate under glass (its text built from the research file's status constants) and a flickering lamp; all lit to the research's figures",
+   "where": "4A-5F"
   }
  ]
 }

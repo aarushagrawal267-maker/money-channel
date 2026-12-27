@@ -8,12 +8,13 @@ are NOT reused; the long film goes deeper and covers "who pays" only briefly): `
 Free. So Who Pays for It?"), `139_jio_100m_170_days` (Jio), `151_sensex_100_to_80000` (flower-market stall). Built in 4
 stages by separate agents.
 
-**STATE: STAGE 2 DONE (27 Dec 2026).** Stage 1: facts, script (lint clean), the voice (Chatterbox, built, checked with
+**STATE: STAGE 3 DONE (27 Dec 2026).** Stage 1: facts, script (lint clean), the voice (Chatterbox, built, checked with
 Whisper small.en and medium.en, **FINAL, frozen**), metadata, photos, LAYOUT.md, the scaffold (scene.py, items.py,
-probe_ch.py) and chapter 1. **Stage 2: chapters 2 and 3 built to the same standard** (`chapters/ch02.py`, `ch03.py`; see
-"What chapters 2 and 3 contain"), probed, stripped (incl. the turns 1->2, 2->3, 3->4), checked, 720p drafts. Chapters 4-6
-and the finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
-pushed (stage 2 left git alone: its new and changed files are listed under "Done (stage 2)").
+probe_ch.py) and chapter 1. Stage 2: chapters 2 and 3. **Stage 3: chapters 4 and 5 built to the same standard**
+(`chapters/ch04.py`, `ch05.py`; see "What chapters 4 and 5 contain"), probed, stripped (incl. the turns 3->4, 4->5, 5->6),
+checked, 720p drafts. Chapter 6 and the finale are placeholders (the film builds and probes end to end). Nothing is
+uploaded, scheduled, committed or pushed (stages 2-3 left git alone: their new and changed files are listed under
+"Done (stage 2)" / "Done (stage 3)").
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -322,7 +323,181 @@ unchanged (narration.m4a sha256 = `scratchpad/L030/voice_hash.txt`).
   quote is word for word); the 2A card hung high over a black slot on arrival (lift 230 -> 160 px, the holder's back plate
   now dark Bakelite); 2F's ping swept across the Jio note (smaller).
 
-### What stage 3 must know (chapters 4-5)
+## Done (stage 3, 27 Dec 2026)
+
+Files stage 3 added or changed (git untouched; the owner commits): `chapters/ch04.py`, `chapters/ch05.py` (new);
+`facts.py` (a **STAGE 3 BLOCK** appended after the STAGE 2 BLOCK, before `__main__`: every new on-screen string and lamp
+count of IV-V, computed and asserted; the first 970 lines are byte-identical to stage 2's: MODEL BLOCK, FILM BLOCK, STAGE 2
+BLOCK, their asserts and the STATUS constants untouched); `items.py` (a stage-3 section appended, listed below; one optional
+argument added to the new `PlanCard`; nothing above changed); `script.json` (**hero / typed of lines 49-82 only**, by
+`scratchpad/L030/s3/heroes_s3.py`, which asserts id / text / spoken / gap_after / fact_notes and every other line's hero /
+typed unchanged; then `make_beats.py`: **0 warnings**); `beats.md` (regenerated); `photos.json` (P03 and P05 now used in 4D;
+recreations R4a the fee-plan card, R4b the explainers of IV-V); this file. The voice files are unchanged (md5 of
+`audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json`, `overrides.json` checked against
+`scratchpad/L030/s3/voice_md5_before.txt`).
+
+New items (`items.py`, stage-3 section): `CurveColumns` (lamp columns at x by date, w lamps wide, filled by a time front
+`front(t)` with a lead lamp; unlit lamps drawn dim so the shape is laid out; a chrome axis with January ticks and ivory dots
+under `marks`), `FieldRows` (a very big lamp field, points cached by row: 4C's 24,162 lamps), `Loupe` (a chrome magnifier
+showing a field's corner big, with leader lines), `JackGrid` (many small jacks with lamp caps: 741 banks), `LampTray` (a
+chrome-rimmed tray of n lamps; lit lamps can cross-fade ivory -> green: 5A/5C's ₹100-crore trays), `StatusPlate` (a black
+plate under glass that drops in; its text built from a constant: 5E's `F.FEE_STATUS_S`), `PlanCard` (a typed designation
+card in a holder, rows typing on at their own times, grey placeholder bars before; `footer=`), `Flicker` (a faulty lamp).
+Helpers `_pts`, `_lamp_pts`, `_off_pts`, `_round`. Chapters 4-5 also use a local `LandT(text, ...)`: a label that carries a
+figure shows "?" for its digits until its word (kit `Num` with `fmt` + `spin_from`).
+
+### What chapters 4 and 5 contain (read the docstrings of `chapters/ch04.py` / `ch05.py`)
+
+**Chapter 4 (row 4, LEFT, 4A at x = 27,000):**
+- 4A (49-54) THE CURVE: `CurveColumns` with one column for every month in `F.MONTHLY` (37 months, Aug 2016 -> Nov 2026), x
+  by date (`F.CURVE_SLOT`, 27.2 px a month), 2 lamps wide (pitch 11 x 10.4, r 4), ONE LAMP = 10 CRORE / PAYMENTS IN A MONTH
+  (`F.UNIT_MONTH_L1/L2`: "payments a month" is spoken in 49); years 2017-2026 under the axis; ivory dots under the months
+  whose figure is AS REPORTED (`F.CURVE_REPORTED`, legend • AS REPORTED · THE REST: RBI); NO MONTHLY FIGURE in the big gap
+  (Feb 2017 - Aug 2019). The dim curve is laid out on arrival; the green front climbs with the voice (to Oct 2019 on "first",
+  Mar 2022 on "March", Mar 2023 on "twenty-three", Aug 2023 on "August", Aug 2025 on "August"; the rest to Nov 2026 as the
+  camera leaves, so the finale's pull-back shows the whole curve lit); tags (right-aligned at their columns, with leaders)
+  1 BN · OCT 2019 on "first" + 38 MONTHS IN on "three", 5 BN · MAR 2022 on "March", 10 BN · AUG 2023 on "August", 20 BN ·
+  AUG 2025 on "August"; left plates ACI 2022: INDIA 46% ("forty-six"), PAYNOW LINK · 21 FEB 2023 ("twenty-three"), ACI 2023:
+  INDIA 49% ("forty-nine") with ACI WORLDWIDE: INDIA'S SHARE / OF GLOBAL REAL-TIME VOLUME / ACI: MAR 2023 · APR 2024 /
+  PAYNOW: SINGAPORE · MAS (lit on "Singapore's"); on line 54 a dashed 10 BN level from Aug 2023 to Aug 2025, a green arrow
+  up to 20 BN, ×1.89 on "double", IN 24 MONTHS on "two". The board's glow follows the curve (keys 0.14 / 0.20 / 0.28 / 0.40
+  / 0.45 at the milestones). **The camera rides the curve**: arrives whole (216.6), pushes into the low left (zoom 1.30,
+  the first years and 1 BN, 217.7-219.4), back to the whole curve for 2022-2023 (the lamp walking to each plate and tag),
+  then rides up to the top right on line 54 (zoom 1.56: 20 BN, ×1.89, the lamps big) and glides to 4B from there. The two
+  push-ins are framed so every text is either wholly in the frame or wholly out / under the caption mask (checks.py: 0).
+- 4B (55-57) THE RECORD (on 4A's scale, said in green top right): two horizontal lamp bars 5 high x 51 long (pitch 46),
+  OCT 2026 254.7 lamps (THE RECORD tag on "record", lit on "October", 25.47 BILLION / PAYMENTS · REPORTED on "twenty-five",
+  ringed) and NOV 2026 247.2 lamps (on "November": 24.72 BILLION on "twenty-four", ₹31.13 LAKH CRORE on "thirty-one");
+  NPCI DATA FOR NOV 2026, AS REPORTED · BUSINESS TODAY, INC42 · 1 DEC 2026; **1A's call meter returns** (SINCE THIS FILM
+  BEGAN: the same clock at Nov 2026's average rate, about 2.4 million by then) beside ≈ 824 MILLION A DAY on "eight"
+  (24.72 BILLION ÷ 30 DAYS · NOV 2026).
+- 4C (58-61) A YEAR OF UPI PAYMENTS · THEN AND NOW (ONE LAMP = 1 CRORE PAYMENTS): a `Loupe` over the corner of a
+  `FieldRows` field shows FY 2016-17's 1.79 lamps (1.79 CRORE on "financial"); the whole field (172 x 141 slots, 24,162
+  lamps, pitch 6.8) sweeps on from "yearly" and OVER 13,000× lands on "thirteen" (plate on the field, like 1B's ×639), FY
+  2025-26: 24,162 CRORE (plate), VALUE · OVER 4,000× on "four"; BANKS LIVE ON UPI: 21 -> 741 (on "twenty-one" / "seven"),
+  a `JackGrid` of 741 jacks (39 x 19) lights 21 then all; ONE JACK = ONE BANK (PIB, AUG 2026); strips 55.49 CRORE USERS SIGNED
+  UP · JUN 2026 ("fifty-five") and OVER 40 PAYMENTS PER USER, PER MONTH ("forty"); sources line.
+- 4D (62-64) SMALLER PAYMENTS · AVERAGE SIZE (lit on "smaller"), ONE LAMP = ₹100 · ONE SCALE: FY 2016-17 one row of 38.8
+  lamps, ≈ ₹3,900 on "three thousand"; NOV 2026 12.6 lamps, ≈ ₹1,260 on "twelve"; a 10 x 10 square, 86 lit on
+  "Eighty-six": 86% / OF SHOP PAYMENTS / UNDER ₹500 (on "five hundred") / ONE LAMP = 1% · FY 2025-26 / MINISTRY OF FINANCE,
+  AS REPORTED; P03 (SHOP SHELVES) and P05 (VEGETABLE MARKET) in bezels, ringed on "kirana" / "vegetable".
+- 4E (65) UPI'S SHARE OF ALL DIGITAL PAYMENTS · FY 2025-26: BY COUNT 85.8% (lit on arrival) and BY VALUE 9.7% (on
+  "tenth"), two 10 x 10 squares, the same year and source (RBI BULLETIN · FY 2025-26 DATA); THE OTHER 90.3% OF THE VALUE,
+  an arrow, RTGS (plain type, 300) / CARRIES THE BIG MONEY on "R-T-G-S".
+- 4F (66-67) UPI ABROAD · 11 COUNTRIES (on "eleven"): eleven country `Jack`s with plain-type names (no flags) light in a
+  ripple; LIVE FOR UPI ACCEPTANCE AND/OR REMITTANCES / PIB RESEARCH · 24 AUG 2026 · PLAIN TYPE, NO FLAGS; a small copy of
+  the curve on "Billions", PAYER ₹0 + tick on "free"; **1C's tag THE BILL · CHAPTER V (on "So") and its plate ₹ ? CRORE A
+  YEAR, still ?, lit on "who"**, a ping on "bill"; the green arrow out LEFT. Then U4 (NOV 2026: 24.72 BILLION PAYMENTS /
+  OVER 13,000× IN NINE YEARS), J5.
+**Chapter 5 (row 5, RIGHT, 5A at x = 0):**
+- 5A (68-70) THE BILL · WHAT RUNNING UPI COSTS: strips SERVERS / FRAUD CHECKS / BANK SUPPORT on their words; ten
+  `LampTray`s of 20 ivory lamps (ONE LAMP = ₹100 CRORE; 200 LAMPS · 10 TRAYS OF 20) light tray by tray on "twenty" and
+  ₹20,000 CRORE / A YEAR lands; INDUSTRY ESTIMATE, CITED IN NPCI'S FAQ on "Industry"; ≈ ₹55 CRORE A DAY on "fifty-five";
+  NPCI · MDR FAQ · 15 SEP 2026 · Q10.
+- 5B (71-73) THE GOVERNMENT'S INCENTIVE (ONE LAMP = ₹100 CRORE · THE SAME SCALE): three lamp columns 4 wide, ₹1,389 /
+  ₹2,210 / ₹3,631 (INCENTIVE PAID, ₹ CRORE A YEAR · REPORTED; FY 2021-22 .. 2023-24) light in turn on "payouts" / "more" /
+  "doubled", ×2.6 on "doubled"; UPI AND RUPAY DEBIT TOGETHER · REPORTED / PIB CABINET RELEASE · 19 MAR 2025, AS REPORTED;
+  THE 2024-25 SCHEME: ten lamps (ONE LAMP = 10% OF THE SCHEME; 8 + 1 ivory on "scheme", the last green on "uptime") and three
+  strips 80% · PAID IN ANY CASE / 10% · IF TECHNICAL DECLINES < 0.75% / 10% · IF UPTIME > 99.5% (ringed on "tenth", lit on
+  "ninety-nine"); PIB / MINISTRY OF FINANCE · 24 MAR 2025.
+- 5C (74-75) **THE BILL, PAID OFF**: 1C's tag and plate return; the plate flips ₹ ? -> ₹20,000 CRORE A YEAR with a ping
+  just after arrival (INDUSTRY ESTIMATE, CITED IN NPCI'S FAQ); 5A's ten trays, lit ivory; the top tray turns green on
+  "budget", an arrow and ₹2,000 CRORE on "two" (FOR 2026-27 · UNION BUDGET); 1/10 · ONE TRAY IN TEN on "tenth"; a bracket
+  over the other nine on "rest": THE OTHER 180 LAMPS: / BANKS · PAYMENT COMPANIES on "banks"; UNION BUDGET 2026-27 · 1 FEB
+  2026 / THE REST: PAYMENTS COUNCIL OF INDIA · 7 AUG 2026.
+- 5D (76-77) WALLETS · A CHARGE THAT ALREADY EXISTS (on "charge"): CUSTOMER -> WALLET (PPI) -> SHOP (a generic wallet, no
+  app named), a payment travels on "wallet"; INTERCHANGE on the wallet-to-shop link, ABOVE ₹2,000 on "above"; ≤ 1.1% · THE
+  MOST IT CAN BE on "one point one", WALLET (PPI) PAYMENTS TO SHOPS ABOVE ₹2,000 / SINCE 1 APR 2023 · AN INTERCHANGE FEE /
+  NPCI CIRCULAR · 24 MAR 2023, AS REPORTED; CUSTOMER ₹0 + tick on "pay", "NO CHARGE" TO CUSTOMERS (the circular's words as
+  reported).
+- 5E (78-80) THE FEE PLAN · NPCI · MDR FAQ · 15 SEP 2026: a `PlanCard` (RECREATION · A SUMMARY OF THE PLAN) THE PLAN
+  ANNOUNCED 15 SEP 2026, rows typing on as spoken: THE SHOP PAYS, NOT THE CUSTOMER ("paid"), 0.4% OVER ₹2,000 (green,
+  "point four"), CAP ₹300 ("three"), SMALL SHOPS: EXEMPT ("small"); SMALL SHOPS: UP TO ₹1 LAKH A MONTH (FAQ Q24); EXAMPLE ·
+  UNDER THE PLAN ₹5,000 -> ₹20 / THE SHOP'S FEE ON A ₹5,000 PAYMENT (F.mdr) after "above"; plates ANNOUNCED · 15 SEP 2026 ("announced") and
+  DEFERRED · 13 OCT 2026 (on "October": history, true whatever happens next); **on "hold" the `StatusPlate` drops in:
+  STATUS: ON HOLD / AS OF 27 DEC 2026, built from `F.FEE_STATUS_S` (`F.FEE_STATUS_LINES`), never typed by hand.**
+- 5F (81-82) SHOP PAYMENTS BY SIZE: a 10 x 10 square, 95 green on "ninety-five": OVER 95% / OF PAYMENTS TO SHOPS / ARE
+  ₹2,000 OR LESS (NPCI · MDR FAQ · 15 SEP 2026 · Q2); the five above ringed on "never": ABOVE ₹2,000: THE PLAN'S SCOPE;
+  TO PAY ₹0 on "free", TO RUN ₹20,000 CRORE (A YEAR · INDUSTRY ESTIMATE) on "bill"; **the tease: 1C's strip VI · THE CRACKS
+  beside a faulty, flickering lamp (`Flicker`) on "only"**; the green arrow out RIGHT on "crack". Then U5 (TO RUN: ≈ ₹20,000
+  CRORE A YEAR (INDUSTRY ESTIMATE) / SUPPORT: ₹2,000 CRORE, ABOUT A TENTH), J6.
+- Checked (final code, final timing): `out/contact_ch04.jpg` (31 stills: a still per line plus the J4 hold, the arrival,
+  both push-ins, the ride, the glide out, the arrivals of 4B-4F) and `out/contact_ch05.jpg` (27 stills: per line plus U4,
+  arrivals, the trays' sweep, 5C's flip, 5E's status drop, the glide, U5); `out/strips_ch04.jpg` (the turn 3->4 in 12
+  frames, every glide A->F, the turn 4->5 in 12) and `out/strips_ch05.jpg` (the turn 4->5, every glide, the turn 5->6 to
+  the ch6 placeholder in 12): every glide shows the jack field and hardware with the lead lamp; the joins U3 -> J4 -> 4A,
+  U4 -> J5 -> 5A and U5 -> J6 -> 6A are clean; 1080p close-ups of 4A (push 1, the whole curve, push 2).
+  720p drafts with voice: `out/draft_ch04.mp4` (210-307 s: 3F, U3, J4, chapter 4, U4, J5, 5A) and `out/draft_ch05.mp4`
+  (300.5-376 s: 4F, U4, J5, chapter 5, U5, J6, the ch6 placeholder), with frames pulled at the hit words
+  (`out/draft_ch04_frames.jpg`, 28; `out/draft_ch05_frames.jpg`, 32): every fact lands on its word, the "?" figures turn
+  over on their words, the camera's ride on 4A and the turns play cleanly.
+  `scratchpad/L030/tools/checks.py films/L030_upi 211 374 0.2`: **0 findings**; `rule4.py films/L030_upi 1 82`: nothing;
+  `make_beats.py`: 0 warnings; `python3 films/L030_upi/facts.py`: every assert passes.
+  Fixed after the passes: 4A's left block was over the 74 % / push-in limits (re-set as short lines that end left of the
+  push-in's frame; the unit on two lines), its notes ran into 38 MONTHS IN and the 1 BN tag (tag moved right with a leader),
+  the 5 BN and 10 BN tags covered later columns (right-aligned), the push-ins cut "2025" and the unit line (re-aimed), the
+  doubling's date span ran off the push-in's frame (IN 24 MONTHS); 4B's header ran into the unit line, the meter's label sat
+  on the source note and shrank under the floor (SINCE THIS FILM BEGAN); 4C's labels AT LAUNCH / JUL 2026 touched, the loupe
+  note sat on the strips, the field plate's text shrank under the floor; 4D's photo labels ran together and the notes touched
+  the credit; 4E's count square lit 5 s late (a late-binding lambda: fixed with a default argument), its source shrank under
+  the floor; 5B's source note shrank (two lines); 5C's tag touched the plate; 5D showed ≤ 1.1% twice (the link plate now
+  INTERCHANGE); 5E's card header ran into its corner (RECREATION moved to a footer), the example now reads EXAMPLE · UNDER THE PLAN
+  (the brief: label the September plan's figures as the plan's); 5D's "≤ ?.?%" touched its label (gap widened); 5F's cost ran off the edge; figures in
+  dim labels showed before their words (now `LandT` "?" until spoken: 38 MONTHS IN, UNDER ₹500, 90.3%, 180 LAMPS, ABOVE
+  ₹2,000, ₹5,000, ₹2,000 OR LESS); rule 5 / make_beats: "of shop payments" (5F note), "cited by NPCI" (now CITED IN NPCI'S
+  FAQ), "up to 1.1%" (now ≤ 1.1%), "0.4% above ₹2,000" (now 0.4% OVER ₹2,000), "real-time payments", "a month each",
+  "payments a month", "banks and payment companies", "about a tenth", "paid by the shop", "put on hold" avoided.
+
+### What stage 4 must know (from stage 3)
+
+- **Chapter VI opens on 5F's tease**: the strip VI · THE CRACKS beside a faulty, flickering lamp (`items.Flicker`); 6A
+  (outages) can bring the flicker back (and LAYOUT's dip of the board's glow to 0 on "disrupted").
+- **6C's cap status**: build it like 5E: `StatusPlate(x, y, w, h, t, F.CAP_STATUS_S.split("  ·  "), ...)`. `CAP_STATUS`
+  itself contains " · " (single spaces), so the split gives two lines; the first ("STATUS: DEADLINE 31 DEC 2026 · A FURTHER
+  EXTENSION BEING WEIGHED") is long: give the plate about 2,000 px or 3 lines, and check it is not shrunk under the floor
+  (StatusPlate fits its type to `w - 180`; it gives `texts_for_check`).
+- **6D (growth, +21%)**: NOV 2025 vs NOV 2026 on 4A's scale: `F.CURVE_LAMPS["2025-11"]` (204.7) vs `["2026-11"]` (247.2);
+  4B's horizontal 5-high bars (`LampField(order="cols")`, pitch 46) are a ready pattern.
+- Reusable now: `CurveColumns` (any dated series as lamp columns), `FieldRows`, `Loupe`, `JackGrid`, `LampTray` (cross-fade
+  ivory -> green), `StatusPlate`, `PlanCard` (footer), `Flicker`; the `LandT` pattern for labels that carry a figure.
+- Callbacks for the finale: **4A's curve ends fully lit** (its last columns light at 244.0-244.8 as the camera leaves), so
+  the final pull-back shows it; **1A's call meter** came back in 4B (SINCE THIS FILM BEGAN) and can return in the finale
+  (about 4.5 million at the end); 1C's ₹ ? plate is now paid off (5C).
+- Glow keys added: 4A follows the curve (0.14 at "first", 0.20 at Mar 2022, 0.28 at Aug 2023, 0.40 at Aug 2025, 0.45 by
+  E(54) + 0.4); chapter V stays at scene.py's 0.45.
+- Sound (stage 4): the new items cue: `StatusPlate` "stamp" (hold + 0.28) and a small shake, `PlanCard` "click" per row,
+  `Plate` / `Strip` pops (as before), `LitPath` pops (5D), `Ping` pops (4F, 5C). Silent, worth a relay-click burst: the
+  curve's front (216.2-217.5, 220.0-220.9, 229.0-230.8, 234.2-235.2, 240.3-241.2, 243.95-244.75), 4B's bars (246.2-247.1,
+  250.4-251.3), 4C's field sweep (261.4-262.7) and the jacks (268.6, 269.2-269.9), 5A's trays (314.1-315.4), 5B's lamps
+  (326.3), 5F's square (364.9-365.5); 5E's typed rows suit a teleprinter clatter; 5F's flicker a faint electrical buzz
+  (368-371.4); the meter (4B) its ticking. Guard all off the words (L029's word guard).
+- Render speed (720p, 3 workers): ch4's 97 s (2,910 frames) in 537-606 s, ch5's 75.5 s (2,265 frames) in 410 s (1.8-2.3
+  frames/s a worker, as before); probe sheets of 25-31 stills about 30-60 s; `checks.py` over 163 s about 1-2 min.
+- `ctx.W` words met: W(49, "first"/"three"), W(52, "twenty-three"), W(53, "A-C-I's"), W(54, "two"), W(58, "financial"),
+  W(60, "seven"), W(63, "three thousand"), W(64, "five hundred"), W(65, "R-T-G-S"), W(69, "twenty"), W(74, "two"), W(76,
+  "one point"), W(79, "point four"/"three"/"small"), W(81, "two").
+
+### Unsure (stage 3)
+
+- 4A: columns exist only for the 37 months the research has a figure for (x by date), so the curve has gaps (the big one,
+  Feb 2017 - Aug 2019, is labelled NO MONTHLY FIGURE; smaller ones are not). The 2016-17 months are under one lamp each
+  (approximate, reported): drawn as partly lit lamps, barely visible; no separate label.
+- 4C: OVER 40 PAYMENTS PER USER, PER MONTH (June 2026 volume ÷ 55.49 crore onboarded = 40.9): the voice says "about forty";
+  the brief suggested "≈ 40", but 40.9 rounds to 41, so the screen says OVER 40. FY 2016-17 = 1.79 crore ([MIB21]; the
+  Ministry of Finance says 1.78 crore; either gives over 13,000×).
+- 4E: the count share is shown as 85.8% (FY 2025-26, one decimal like 9.7%) so it is not confused with 4D's 86% (shop
+  payments under ₹500). CARRIES THE BIG MONEY is the research STORY's "(RTGS carries the big money)"; no RTGS figure.
+- 5A / 5C: the cost reads INDUSTRY ESTIMATE, CITED IN NPCI'S FAQ (the brief's "CITED BY NPCI" is the voice's own words in
+  line 69: make_beats flags it). 5C's "about a tenth" is shown as 1/10 · ONE TRAY IN TEN (the voice's words not typed).
+- 5B: the payouts (₹1,389 / ₹2,210 / ₹3,631 crore) are UPI and RuPay debit together ([PIB25T]); said on screen.
+- 5D: ≤ 1.1% · THE MOST IT CAN BE (the voice says "up to 1.1%"); who pays the interchange is not stated (the research gives
+  only "no charge" to customers).
+- 5E: the card is our summary of the plan (RECREATION · A SUMMARY OF THE PLAN), not the FAQ's words; DEFERRED · 13 OCT 2026 is
+  history ([NPCI-MDR] deferral note) and stays true; the status comes only from `F.FEE_STATUS_S`.
+- 4B: the call meter shows payments since the film began at the average rate (about 2.4 million at 4B), a picture of a rate,
+  next to the day figure; cut it if it reads as a second, competing number.
+
+### What stage 3 had to know (stage 2's notes for chapters 4-5; done, kept for the record)
 
 - Chapter 3 ends on 3F with the tag IV · THE CURVE and a green ? (the question "how fast can a free thing grow?"); 4A should
   answer it at once with the curve (the board's glow from 0.10 at E(48) / 0.12 at L(49) rising to 0.45 across IV: stage 1's
@@ -434,8 +609,8 @@ unchanged (narration.m4a sha256 = `scratchpad/L030/voice_hash.txt`).
 | 1 I A cash country | `chapters/ch01.py` | 1-17 | 0.40 | 79.07 | 78.7 s | 217 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II One address for every bank | `chapters/ch02.py` | 18-35 | 81.87 | 153.24 | 71.4 s | 200 | row 2 (y 2,700), left | BUILT (stage 2) |
 | 3 III The shock and the spark | `chapters/ch03.py` | 36-48 | 156.04 | 213.28 | 57.2 s | 160 | row 3 (y 5,400), right | BUILT (stage 2) |
-| 4 IV The curve | `chapters/ch04.py` | 49-67 | 216.08 | 303.42 | 87.3 s | 231 | row 4 (y 8,100), left | placeholder (stage 3) |
-| 5 V Who pays for free | `chapters/ch05.py` | 68-82 | 306.22 | 371.42 | 65.2 s | 191 | row 5 (y 10,800), right | placeholder (stage 3) |
+| 4 IV The curve | `chapters/ch04.py` | 49-67 | 216.08 | 303.42 | 87.3 s | 231 | row 4 (y 8,100), left | BUILT (stage 3) |
+| 5 V Who pays for free | `chapters/ch05.py` | 68-82 | 306.22 | 371.42 | 65.2 s | 191 | row 5 (y 10,800), right | BUILT (stage 3) |
 | 6 VI Where it can crack | `chapters/ch06.py` | 83-100 | 374.22 | 451.00 | 76.8 s | 201 | row 6 (y 13,500), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 101-102 | 454.60 | 462.04 | 7.4 s + 8.16 s tail (end 470.20) | 23 | U6, then the lift-off to the whole board | placeholder (stage 4) |
 
@@ -538,6 +713,15 @@ takes 2-6 (see "Voice").
   helper places it by its top-left).
 - `skia` `Image.toarray()` is BGRA; textures here are built from numpy with `kRGBA_8888_ColorType`.
 - facts.py: never define a model name (`PCT`-like) in a later block; formatters are `IN`, `CR`, `LK`, `RS_CR`, `RS_LC`, `PCTS`.
+- (stage 3) A chapter reuses names like `t_lay` for every position: a `lambda t: ...` that reads such a name sees the LAST
+  position's value when it is called (4E's square lit 5 s late). Bind it: `lambda t, t0_=t_lay: ...`.
+- (stage 3) A dim `LitTxt` is readable: a label that carries a figure must not show it before its word. Use a kit `Num` with
+  `fmt=lambda v: text` and `spin_from=t_lay` (chapters 4-5's `LandT`): digits show as "?" until the word.
+- (stage 3) `make_beats.py` lints `typed` against `text` with digits ("UP TO 1.1%", "0.4% ABOVE ₹2,000", "CITED BY NPCI"
+  were flagged); `rule4.py` drops digits and splits hyphens ("real-time payments" = 3 words). Run both.
+- (stage 3) Push-ins deeper than the position zoom crop the top or the sides: every text must be wholly in (5 % / 7 %
+  margins, above 74 %) or wholly out or wholly under the 80 % caption mask (checks.py ignores what lies wholly under it).
+  4A's two push-ins were framed that way: re-run checks.py after moving anything in 4A.
 
 ## Remaining checklist
 
@@ -550,8 +734,10 @@ takes 2-6 (see "Voice").
 - [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
       drafts with their frames; hero / typed of lines 18-48; photos.json recreations (directory card, QR sticker, phone + PIN
       pad, face outline, the IMF quote cards, the explainers); STATE.md updated (27 Dec 2026).
-- [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`): the curve from `F.MONTHLY`, the bill on one ₹100-crore scale
-      paying off 1C's open loop, the fee STATUS plate from `F.FEE_STATUS_S`; probed, stripped, drafts; STATE.md updated.
+- [x] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`): the curve from `F.MONTHLY` (the camera rides it), the bill
+      on one ₹100-crore scale paying off 1C's open loop (5C), the fee STATUS plate from `F.FEE_STATUS_S` (5E); hero / typed of
+      lines 49-82; photos.json recreations R4a, R4b; probed, stripped (turns 3->4, 4->5, 5->6), checked, 720p drafts;
+      STATE.md updated (27 Dec 2026).
 - [ ] Stage 4: chapter 6 (`chapters/ch06.py`, the cap STATUS plate from `F.CAP_STATUS_S`), `chapters/finale.py`, continuity and
       sound passes (effects with a word guard, an optional score), **re-check FEE_STATUS / CAP_STATUS / STATUS_AS_OF with the
       coordinator**, full 1080p render and review, captions (end-screen captions under the board), `credits.md`, `meta.json`
