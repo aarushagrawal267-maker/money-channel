@@ -1,0 +1,116 @@
+{
+  "total_duration": 38.531,
+  "lead_in": 0.3,
+  "tail_out": 1.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "A 6.5% fixed deposit,",
+      "vo": "A six point five percent fixed deposit,",
+      "start": 0.3,
+      "end": 2.208,
+      "duration": 1.908
+    },
+    {
+      "id": 2,
+      "scene": "T02_real_hook",
+      "caption": "after tax and inflation, earns minus 1.5%.",
+      "vo": "after tax and inflation, earns minus one point five percent.",
+      "start": 2.328,
+      "end": 5.396,
+      "duration": 3.068
+    },
+    {
+      "id": 3,
+      "scene": "T03_rate",
+      "caption": "State Bank of India pays 6.5% on a one-year deposit.",
+      "vo": "State Bank of India pays six point five percent on a one-year deposit.",
+      "start": 5.746,
+      "end": 9.164,
+      "duration": 3.418
+    },
+    {
+      "id": 4,
+      "scene": "T03_rate",
+      "caption": "In a year, \u20b91 lakh earns \u20b96,500.",
+      "vo": "In a year, one lakh rupees earns six thousand five hundred.",
+      "start": 9.464,
+      "end": 12.848,
+      "duration": 3.384
+    },
+    {
+      "id": 5,
+      "scene": "T04_tax",
+      "caption": "In the 30% slab, tax takes \u20b91,950.",
+      "vo": "In the thirty percent slab, tax takes one thousand nine hundred fifty.",
+      "start": 13.148,
+      "end": 16.405,
+      "duration": 3.258
+    },
+    {
+      "id": 6,
+      "scene": "T04_tax",
+      "caption": "You keep \u20b94,550: just 4.55%.",
+      "vo": "You keep four thousand five hundred fifty. Just four point five five percent.",
+      "start": 16.705,
+      "end": 20.365,
+      "duration": 3.659
+    },
+    {
+      "id": 7,
+      "scene": "T05_cpi",
+      "caption": "But retail inflation was 6.17% in November 2026.",
+      "vo": "But retail inflation was six point one seven percent in November twenty twenty-six.",
+      "start": 20.715,
+      "end": 24.643,
+      "duration": 3.928
+    },
+    {
+      "id": 8,
+      "scene": "T06_real",
+      "caption": "At that pace, your real return is about \u22121.5%.",
+      "vo": "At that pace, your real return is about minus one point five percent.",
+      "start": 24.943,
+      "end": 28.144,
+      "duration": 3.201
+    },
+    {
+      "id": 9,
+      "scene": "T07_taxfree",
+      "caption": "Even tax-free, you'd gain only about 0.3%.",
+      "vo": "Even tax-free, you'd gain only about zero point three percent.",
+      "start": 28.444,
+      "end": 31.702,
+      "duration": 3.258
+    },
+    {
+      "id": 10,
+      "scene": "T08_lesson",
+      "caption": "So judge every return after tax and inflation.",
+      "vo": "So judge every return after tax and inflation.",
+      "start": 32.052,
+      "end": 34.577,
+      "duration": 2.525
+    },
+    {
+      "id": 11,
+      "scene": "T08_lesson",
+      "caption": "'Safe' isn't the same as growing.",
+      "vo": "Safe isn't the same as growing.",
+      "start": 34.827,
+      "end": 36.334,
+      "duration": 1.506
+    },
+    {
+      "id": 12,
+      "scene": "T08_lesson",
+      "caption": "Because on paper\u2026",
+      "vo": "Because on paper,",
+      "start": 36.534,
+      "end": 37.531,
+      "duration": 0.997
+    }
+  ]
+}

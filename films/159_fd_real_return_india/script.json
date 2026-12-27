@@ -1,0 +1,155 @@
+{
+ "title": "FD Real Return: 6.5% Interest, -1.5% After Tax & Inflation",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A 6.5% fixed deposit,",
+     "spoken": "A six point five percent fixed deposit,",
+     "hero": "frame 0, STEEL ON GRANITE: a black granite kitchen counter at night from above, a warm bulb; etched WHAT DOES A 6.5% FD / REALLY EARN?; 6.5% ON PAPER (pulses on 'six'), an arrow to the red −1.5% AFTER TAX + INFLATION; one steel katori of rice",
+     "typed": "WHAT DOES A 6.5% FD · REALLY EARN? · 6.5% · ON PAPER · −1.5% · AFTER TAX + INFLATION · SBI 1-YEAR FD, 15 DEC 2026 · 30% TAX SLAB · CPI 6.17%, NOV 2026",
+     "gap_after": 0.12
+    }
+   ]
+  },
+  {
+   "take": "T02_real_hook",
+   "lines": [
+    {
+     "id": 2,
+     "text": "after tax and inflation, earns minus 1.5%.",
+     "spoken": "after tax and inflation, earns minus one point five percent.",
+     "hero": "the red −1.5% pulses on 'minus'; the camera eases onto it (CPI-dependent: its own take)",
+     "typed": "",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_rate",
+   "lines": [
+    {
+     "id": 3,
+     "text": "State Bank of India pays 6.5% on a one-year deposit.",
+     "spoken": "State Bank of India pays six point five percent on a one-year deposit.",
+     "hero": "the camera drops down the counter: SBI etched, 6.50% lands on 'six' (?.??% before), A YEAR · FD OF 1 TO UNDER 2 YEARS, the rate-sheet line FROM 15 DEC 2026",
+     "typed": "SBI · 6.50% · PER YEAR · ON FDs OF 1 TO UNDER 2 YEARS · SBI RATE SHEET · GENERAL PUBLIC · FROM 15 DEC 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "In a year, ₹1 lakh earns ₹6,500.",
+     "spoken": "In a year, one lakh rupees earns six thousand five hundred.",
+     "hero": "TRUE SCALE: 100 steel katoris of rice sweep onto the granite (10 x 10), 1 BOWL = WHAT ₹1,000 BUYS TODAY; ₹1,00,000 lands on 'one'; then 6.5 katoris of turmeric rice drop in a new row and +₹6,500 lands on 'six'",
+     "typed": "₹1,00,000 · IN A ONE-YEAR FD · 1 BOWL = WHAT ₹1,000 BUYS TODAY · +₹6,500 · INTEREST, 1 YEAR · PAID OUT, NOT REINVESTED",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_tax",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In the 30% slab, tax takes ₹1,950.",
+     "spoken": "In the thirty percent slab, tax takes one thousand nine hundred fifty.",
+     "hero": "1.95 of the turmeric katoris are emptied and struck in chilli red; −₹1,950 TAX AT 30% lands on 'one'",
+     "typed": "−₹1,950 · TAX AT 30%, TOP SLAB · FY 2026-27 · CESS LEFT OUT",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "You keep ₹4,550: just 4.55%.",
+     "spoken": "You keep four thousand five hundred fifty. Just four point five five percent.",
+     "hero": "the 4.55 katoris left glow; YOU KEEP ₹4,550 lands on 'four', = 4.55% on 'four point'",
+     "typed": "YOU KEEP · ₹4,550 · = 4.55%",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_cpi",
+   "lines": [
+    {
+     "id": 7,
+     "text": "But retail inflation was 6.17% in November 2026.",
+     "spoken": "But retail inflation was six point one seven percent in November twenty twenty-six.",
+     "hero": "PRICES +6.17% lands on 'six' (PRICES +?.??% before), RETAIL INFLATION · NOV 2026, ALL-INDIA CPI · PROVISIONAL · MOSPI, 14 DEC 2026; a price line: A YEAR ON, 1 BOWL COSTS ₹1,061.70; inflation empties 6.08 katoris from the end of the grid",
+     "typed": "PRICES +6.17% · RETAIL INFLATION · NOV 2026 · ALL-INDIA CPI · PROVISIONAL · MOSPI, 14 DEC 2026 · A YEAR ON, 1 BOWL COSTS ₹1,061.70",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_real",
+   "lines": [
+    {
+     "id": 8,
+     "text": "At that pace, your real return is about −1.5%.",
+     "spoken": "At that pace, your real return is about minus one point five percent.",
+     "hero": "a chilli-red ring around the 1.53 empty katoris inside the first 100; −1.5% REAL RETURN lands on 'minus'; ₹1,04,550 BUYS ≈98.5 BOWLS; (1.0455 ÷ 1.0617) − 1 = −1.53%",
+     "typed": "−1.5% · REAL RETURN · ₹1,04,550 BUYS ≈98.5 BOWLS · (1.0455 ÷ 1.0617) − 1 = −1.53%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T07_taxfree",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Even tax-free, you'd gain only about 0.3%.",
+     "spoken": "Even tax-free, you'd gain only about zero point three percent.",
+     "hero": "the taxed katoris come back as outlines; +0.3% WITH ZERO TAX lands on 'zero'; (1.065 ÷ 1.0617) − 1 = +0.31%",
+     "typed": "+0.3% · WITH ZERO TAX · (1.065 ÷ 1.0617) − 1 = +0.31%",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T08_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "So judge every return after tax and inflation.",
+     "spoken": "So judge every return after tax and inflation.",
+     "hero": "up the counter: CHECK ANY RETURN etched; AFTER TAX and AFTER INFLATION each get a ballpoint tick on their words",
+     "typed": "CHECK ANY RETURN · AFTER TAX · AFTER INFLATION",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "'Safe' isn't the same as growing.",
+     "spoken": "Safe isn't the same as growing.",
+     "hero": "SAFE ≠ GROWING: SAFE in steel grey, the ≠ drawn in chilli red on 'isn't', GROWING in turmeric",
+     "typed": "SAFE ≠ GROWING",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "Because on paper…",
+     "spoken": "Because on paper,",
+     "hero": "a whip back across the granite to the hook, exactly as at frame 0 (ON PAPER pulses): the loop",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "A 6.5% fixed deposit: SBI rate sheet, State Bank of India, Interest Rates on Retail Domestic Term Deposits (below Rs 3 crore), w.e.f. 15.12.2026, page 'Last Updated On : Monday, 14-12-2026', https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits: '1 Year to less than 2 years | 6.50 | 7.00' (Public | Senior Citizen, % p.a.), w.e.f. 15.12.2026. Shown as 6.5% in the hook (6.50% in line 3).",
+  "after tax and inflation, earns minus 1.5%: computed: 6.50% x (1 - 0.30) = 4.55% kept; (1.0455 / 1.0617) - 1 = -1.526% -> -1.5% (asserted in facts.py). Inflation: MoSPI (NSO), Press Release of CPI (base 2024=100) for November 2026, 14 Dec 2026, https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf: 'Year-on-year inflation rate based on All India Consumer Price Index (CPI) with base year 2024 for the month of November, 2026 over November, 2025 is 6.17%(Provisional).' Real return = (1 + after-tax return) / (1 + inflation) - 1 (the Fisher relation); it uses the latest year-on-year CPI as the pace prices keep rising at (line 8 says 'At that pace'). Tax at 30% leaves out the 4% Health & Education cess and any surcharge (with the cess: -1.6%, said in the description). CPI-DEPENDENT.",
+  "State Bank of India pays 6.5% on a one-year deposit: https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits (retail domestic term deposits below Rs 3 crore, revision w.e.f. 15.12.2026, '1 Year to less than 2 years' general public 6.50% p.a.; page last updated 14-12-2026). The brief's lead was second-hand (Upstox, Dec 2026); confirmed on SBI's own page. 'Up to 30 bps' was not used.",
+  "In a year, Rs 1 lakh earns Rs 6,500: 1,00,000 x 6.50% = 6,500 (asserted). SBI's fixed deposit page (https://sbi.co.in/web/personal-banking/investments-deposits/deposits/fixed-deposit): 'Interest on a Term Deposit is payable to the depositor quarterly from the date of issue or at maturity along with principal. But on request from the depositor, interest may be paid at monthly, half-yearly or yearly intervals in case of Term Deposits fixed for a term of twelve months and above.' Rs 6,500 is the year's interest PAID OUT (e.g. Rs 1,625 a quarter); on screen 'PAID OUT, NOT REINVESTED'. Reinvested quarterly it would be about Rs 6,660 (real return about -1.4%). TRUE SCALE: 1 bowl = what Rs 1,000 buys today: 100 bowls, +6.5 bowls (drawn props).",
+  "In the 30% slab, tax takes Rs 1,950: 6,500 x 30% = 1,950 (asserted). Income Tax Department e-filing portal, tax rates for individuals (AY 2026-27), page updated 18 Aug 2026, https://www.incometax.gov.in/iec/foportal/help/individual-business-profession: new regime 'Above Rs 24,00,000 ... + 30% above Rs 24,00,000', old regime 30% above Rs 10,00,000; interest is income from 'Other sources (Interest, Family Pension, Dividend etc.)', taxed at the slab rate; 'Health & Education cess @ 4% to be paid on the amount of income tax plus Surcharge (if any) in both the regimes' (left out; on screen 'CESS LEFT OUT'). Business Today, 01 Apr 2026, https://www.businesstoday.in/amp/personal-finance/tax/story/income-tax-slabs-fy-2026-27-will-rates-change-from-april-1-under-new-tax-rules-details-523303-2026-04-01: 'The government has retained the existing slab structure under both the old and new tax regimes for FY 2026-27.'",
+  "You keep Rs 4,550: just 4.55%: 6,500 - 1,950 = 4,550 = 4.55% of 1,00,000 (= 6.50% x 0.70; asserted).",
+  "But retail inflation was 6.17% in November 2026: MoSPI (NSO), Press Release of CPI (base 2024=100) for November 2026, 14 Dec 2026, https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf: 'Retail inflation based on Consumer Price Index in November, 2026 is 6.17%' (All India, combined, base 2024=100, provisional; October 2026 final: 6.09%). On screen: PRICES +6.17% · RETAIL INFLATION · NOV 2026 · ALL-INDIA CPI · PROVISIONAL · MOSPI, 14 DEC 2026; 'A YEAR ON, 1 BOWL COSTS ₹1,061.70' = Rs 1,000 x 1.0617 (if prices keep rising at that pace; asserted). CPI-DEPENDENT.",
+  "At that pace, your real return is about -1.5%: (1.0455 / 1.0617) - 1 = -1.526% (asserted). TRUE SCALE: Rs 1,04,550 / Rs 1,061.70 a bowl = 98.47 bowls of the first 100: 1.53 empty bowls = the -1.5% (asserted equal). On screen ₹1,04,550 BUYS ≈98.5 BOWLS; (1.0455 ÷ 1.0617) − 1 = −1.53%. CPI-DEPENDENT.",
+  "Even tax-free, you'd gain only about 0.3%: (1.065 / 1.0617) - 1 = 0.311% (asserted); 100.31 bowls. On screen (1.065 ÷ 1.0617) − 1 = +0.31%. CPI-DEPENDENT.",
+  "So judge every return after tax and inflation: the channel's lesson (no product recommended).",
+  "'Safe' isn't the same as growing: the lesson; 'safe' = the principal is not at market risk, not a claim about any product beyond the figures above.",
+  "Because on paper: the loop line back into line 1 (6.5% is the rate on paper)."
+ ]
+}

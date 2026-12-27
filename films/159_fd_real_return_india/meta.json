@@ -1,0 +1,77 @@
+{
+ "id": "159_fd_real_return_india",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "inr",
+ "tail": 1.0,
+ "title": "FD Real Return: 6.5% Interest, -1.5% After Tax & Inflation",
+ "description": "What is the real return on a fixed deposit in India? SBI's one-year FD pays 6.5% a year (from 15 Dec 2026), so ₹1 lakh earns ₹6,500. In the 30% tax slab you keep ₹4,550, or 4.55%, and with retail inflation at 6.17% in November 2026, the real return is about -1.5%: a year later your money buys less than it did. Even with zero tax, the FD gains only about 0.3% after inflation.\n\nThe lesson: judge every return after tax and inflation. \"Safe\" isn't the same as growing.\n\nThe maths:\n- Interest: ₹1,00,000 x 6.50% = ₹6,500 a year (interest paid out, not reinvested)\n- Tax at 30%: ₹1,950, so you keep ₹4,550 = 4.55% (the 4% cess and any surcharge are left out; with the cess the real return is about -1.6%)\n- Real return = (1 + after-tax return) / (1 + inflation) - 1 = (1.0455 / 1.0617) - 1 = -1.53%\n- With zero tax: (1.065 / 1.0617) - 1 = +0.31%\n- In the video, 1 bowl of rice = what ₹1,000 buys today. If prices keep rising 6.17% a year, ₹1,04,550 a year on buys about 98.5 bowls: 1.5 fewer than the 100 you started with.\n\nSources:\n- State Bank of India, interest rates on retail domestic term deposits below ₹3 crore, revised w.e.f. 15 Dec 2026, 1 year to less than 2 years: 6.50% (page updated 14 Dec 2026): https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits\n- MoSPI (National Statistics Office), Press Release of CPI on base 2024=100 for November 2026, 14 Dec 2026: all-India CPI inflation 6.17% (provisional): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf\n- Income Tax Department, tax rates for individuals (AY 2026-27, page updated 18 Aug 2026): 30% top slab, 4% cess: https://www.incometax.gov.in/iec/foportal/help/individual-business-profession\n- Business Today, \"Income Tax slabs FY 2026-27\", 1 Apr 2026 (slabs unchanged for FY 2026-27): https://www.businesstoday.in/amp/personal-finance/tax/story/income-tax-slabs-fy-2026-27-will-rates-change-from-april-1-under-new-tax-rules-details-523303-2026-04-01\n\nFor education only. Not financial advice; no product is recommended.\nVisuals: drawn for this video (no photos used).\n\n#FixedDeposit #Inflation #PersonalFinance #MoneyMath #India",
+ "tags": [
+  "fd real return",
+  "fixed deposit",
+  "real return",
+  "fd interest rate",
+  "sbi fd rates",
+  "sbi fd interest rate",
+  "inflation india",
+  "cpi inflation india",
+  "fd after tax",
+  "30% tax slab",
+  "fd vs inflation",
+  "real rate of return",
+  "money math",
+  "personal finance india",
+  "fixed deposit returns",
+  "is fd safe"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Plazo fijo: 6,5% de interés, rendimiento real de -1,5%",
+   "summary": "El depósito a un año de SBI paga un 6,5% (desde el 15 de diciembre de 2026): ₹1 lakh gana ₹6.500. Con el tramo fiscal del 30% te quedas ₹4.550 (4,55%), y con la inflación minorista de la India en el 6,17% (noviembre de 2026), la rentabilidad real es de -1,5%. Sin impuestos, apenas +0,3%. Lección: mide toda rentabilidad después de impuestos e inflación. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Depósito a prazo: 6,5% de juros, rendimento real de -1,5%",
+   "summary": "O depósito de um ano do SBI paga 6,5% (desde 15 de dezembro de 2026): ₹1 lakh rende ₹6.500. Na faixa de imposto de 30% você fica com ₹4.550 (4,55%), e com a inflação ao consumidor da Índia em 6,17% (novembro de 2026), o rendimento real é de -1,5%. Sem imposto, só +0,3%. Lição: avalie todo rendimento depois de impostos e inflação. Não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "FD का असली रिटर्न: 6.5% ब्याज, टैक्स और महंगाई के बाद -1.5%",
+   "summary": "SBI की एक साल की FD 6.5% देती है (15 दिसंबर 2026 से): ₹1 लाख पर ₹6,500 ब्याज। 30% टैक्स स्लैब में आपके हाथ ₹4,550 (4.55%) आते हैं, और नवंबर 2026 में खुदरा महंगाई 6.17% थी, तो असली रिटर्न लगभग -1.5% है। बिना टैक्स के भी सिर्फ़ +0.3%। सबक: हर रिटर्न को टैक्स और महंगाई के बाद परखें। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Deposito berjangka: bunga 6,5%, imbal hasil riil -1,5%",
+   "summary": "Deposito satu tahun SBI memberi bunga 6,5% (sejak 15 Desember 2026): ₹1 lakh menghasilkan ₹6.500. Di lapisan pajak 30% Anda menyimpan ₹4.550 (4,55%), dan dengan inflasi ritel India 6,17% (November 2026), imbal hasil riilnya sekitar -1,5%. Tanpa pajak pun hanya +0,3%. Pelajaran: nilai setiap imbal hasil setelah pajak dan inflasi. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Realrendite Festgeld: 6,5 % Zinsen, -1,5 % nach Steuer",
+   "summary": "Das einjährige Festgeld der SBI zahlt 6,5 % (seit 15. Dezember 2026): ₹1 Lakh bringt ₹6.500. In der 30-%-Steuerstufe bleiben ₹4.550 (4,55 %), und bei Indiens Verbraucherpreis-Inflation von 6,17 % (November 2026) liegt die Realrendite bei etwa -1,5 %. Ganz ohne Steuer nur +0,3 %. Lehre: Jede Rendite nach Steuern und Inflation beurteilen. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Rendement réel d'un dépôt à terme : 6,5 %, puis -1,5 % net",
+   "summary": "Le dépôt à un an de SBI rapporte 6,5 % (depuis le 15 décembre 2026) : ₹1 lakh rapporte ₹6 500. Dans la tranche d'impôt à 30 %, il vous reste ₹4 550 (4,55 %), et avec une inflation de 6,17 % en Inde (novembre 2026), le rendement réel est d'environ -1,5 %. Même sans impôt, à peine +0,3 %. Leçon : jugez tout rendement après impôt et inflation. Pas un conseil financier."
+  }
+ },
+ "sources": [
+  "State Bank of India, Interest Rates on Retail Domestic Term Deposits (below Rs 3 crore), w.e.f. 15 Dec 2026 (page updated 14 Dec 2026): https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+  "MoSPI (NSO), Press Release of CPI (base 2024=100) for November 2026, 14 Dec 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+  "Income Tax Department e-filing portal, tax rates for individuals, AY 2026-27 (page updated 18 Aug 2026): https://www.incometax.gov.in/iec/foportal/help/individual-business-profession",
+  "Business Today, Income Tax slabs FY 2026-27 (1 Apr 2026): https://www.businesstoday.in/amp/personal-finance/tax/story/income-tax-slabs-fy-2026-27-will-rates-change-from-april-1-under-new-tax-rules-details-523303-2026-04-01",
+  "State Bank of India, Fixed Deposit (interest payment terms): https://sbi.co.in/web/personal-banking/investments-deposits/deposits/fixed-deposit"
+ ],
+ "thumbnail": {
+  "big": "-1.5%",
+  "line": "What does a 6.5% FD really earn?",
+  "color": "gold"
+ },
+ "music": "audio/score.wav (synthesised by make_score.py: a tanpura drone, a soft harmonium-like reed, sparse hammered-dulcimer notes in D, a quiet low drum, a kitchen's mains hum; a small steel-bowl ting when figures land; the chords turn minor for 'a year on')",
+ "air": "Wed 13 Jan 2027 18:30 IST (Wed 13 Jan 2027, 8:00 am ET)",
+ "cpi": {
+  "value": 6.17,
+  "month": "November 2026",
+  "released": "2026-12-14",
+  "note": "see update_cpi.md"
+ },
+ "photos": [],
+ "thumb_t": 0.0,
+ "thumb_cut": 1.0
+}
