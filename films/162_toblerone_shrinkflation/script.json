@@ -1,0 +1,153 @@
+{
+ "title": "What Is Shrinkflation? Toblerone Cut 10% and Kept the Box",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "10% less chocolate, in the same box.",
+     "spoken": "Ten percent less chocolate, in the same box.",
+     "hero": "frame 0, THE AISLE AFTER HOURS: a header card WHAT IS SHRINKFLATION? over a chocolate shelf; a cut-away carton holds the bar drawn to scale by weight, its gaps glowing red; an e-paper label reads 400 G -> 360 G and a big red -10% CHOCOLATE; SAME BOX bracket; the gaps flare on 'Ten'",
+     "typed": "WHAT IS · SHRINKFLATION? · −10% · CHOCOLATE · 400 G → 360 G · SAME BOX · TOBLERONE, UK · 2016 · ITV NEWS, FORTUNE · CHOCOLATE DRAWN TO SCALE BY WEIGHT",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "That's shrinkflation. Toblerone did it in 2016.",
+     "spoken": "That's shrinkflation. Toblerone did it in twenty sixteen.",
+     "hero": "down one shelf: an e-paper label refreshes to SHRINKFLATION: LESS IN THE PACK, SAME PRICE; a tag TOBLERONE · UK · 2016 lands on 'twenty'",
+     "typed": "SHRINKFLATION · LESS IN THE PACK, · SAME PRICE · TOBLERONE · UK · 2016",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_cut",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In the UK, Mondelez widened the gaps between the peaks.",
+     "spoken": "In the UK, Mondelez widened the gaps between the peaks.",
+     "hero": "the next shelf: a full bar (peaks touching) in its carton; on 'widened' the peaks narrow and the gaps open while the carton stays the same length; UK · REPORTED 8 NOV 2016, MONDELEZ WIDENS THE GAPS",
+     "typed": "UK · REPORTED 8 NOV 2016 · MONDELEZ WIDENS THE GAPS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "The 400-gram bar became 360 grams,",
+     "spoken": "The four hundred gram bar became three hundred sixty grams,",
+     "hero": "the big bar's e-paper label: 400 G (on 'four'), then the refresh flash to 360 G (on 'three'); -40 G in red",
+     "typed": "400 G · 360 G · −40 G",
+     "gap_after": 0.15
+    },
+    {
+     "id": 5,
+     "text": "the 170 bar, 150.",
+     "spoken": "the one seventy bar, one fifty.",
+     "hero": "a smaller carton below: 170 G -> 150 G lands on 'fifty'; -20 G",
+     "typed": "170 G · 150 G · −20 G",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Same box, same price.",
+     "spoken": "Same box, same price.",
+     "hero": "the barcode scanner's red line sweeps the two labels; SAME LENGTH · SAME BOX · SAME PRICE tick on",
+     "typed": "SAME LENGTH · SAME BOX · SAME PRICE · THE IRISH TIMES · FORTUNE · NOV 2016",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "Mondelez blamed higher ingredient costs.",
+     "spoken": "Mondelez blamed higher ingredient costs.",
+     "hero": "a printed notice taped to the shelf edge: MONDELEZ, 2016, its own words 'we are experiencing higher costs for numerous ingredients'",
+     "typed": "MONDELEZ, 2016 · “WE ARE EXPERIENCING HIGHER · COSTS FOR NUMEROUS INGREDIENTS” · MONDELEZ STATEMENT, QUOTED BY FORTUNE · NOV 2016",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_back",
+   "lines": [
+    {
+     "id": 8,
+     "text": "After a backlash, the peaks returned in 2018, at 200 grams.",
+     "spoken": "After a backlash, the peaks returned in twenty eighteen, at two hundred grams.",
+     "hero": "the next bay: 2018: THE PEAKS COME BACK; the 150 g gapped bar beside the new 200 g bar with no gaps, both to scale by weight; 200 G lands on 'two'",
+     "typed": "2018: THE PEAKS COME BACK · FANS UNCONVINCED · ITV NEWS, JUL 2018 · 150 G · 200 G",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "The 150 sold for £1. The new bar was expected at £2.50.",
+     "spoken": "The one fifty sold for one pound. The new bar was expected at two pounds fifty.",
+     "hero": "two e-paper price labels: £1.00 lands on 'one pound' with one coin in the tray; £2.50 EXPECTED lands on 'two' with two £1 coins and a 50p (true diameters); THE GROCER · JUL 2018",
+     "typed": "£1.00 · £2.50 · EXPECTED · THE GROCER · JUL 2018 · UK PRICES",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Per 100 grams, that's 67p, then £1.25:",
+     "spoken": "Per hundred grams, that's sixty-seven pence, then one pound twenty-five:",
+     "hero": "a thermal receipt curls out: PRICE PER 100 G; two bars to scale: 67p (on 'sixty') and £1.25 (on 'one pound'); the division lines print",
+     "typed": "PRICE PER 100 G · 67p · £1.25 · £1.00 ÷ 150 G × 100 = 66.7p · £2.50 ÷ 200 G × 100 = £1.25",
+     "gap_after": 0.12
+    },
+    {
+     "id": 11,
+     "text": "87.5% more for every gram.",
+     "spoken": "eighty-seven point five percent more for every gram.",
+     "hero": "the extra part of the £1.25 bar turns red; +87.5% MORE PER GRAM lands on 'eighty'; AT THE EXPECTED £2.50 · 2018",
+     "typed": "+87.5% · MORE PER GRAM · AT THE EXPECTED £2.50 · 2018",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Shrinkflation hides a price rise in the pack.",
+     "spoken": "Shrinkflation hides a price rise in the pack.",
+     "hero": "the header card at the top of bay two: THE PRICE RISE YOU DON'T SEE",
+     "typed": "THE PRICE RISE · YOU DON'T SEE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 13,
+     "text": "So check the price per 100 grams, not the box or sticker,",
+     "spoken": "So check the price per hundred grams, not the box or sticker,",
+     "hero": "a big e-paper shelf label close up: the small PER 100 G line is swept by the red scanner line and circled; UNIT PRICE: THE ONE TO COMPARE; IGNORE BOX SIZE AND STICKER PRICE",
+     "typed": "UNIT PRICE: THE ONE TO COMPARE · IGNORE BOX SIZE AND STICKER PRICE",
+     "gap_after": 0.12
+    },
+    {
+     "id": 14,
+     "text": "or you'll pay the same for...",
+     "spoken": "or you'll pay the same for",
+     "hero": "a whip back up to the hook shelf, exactly as at frame 0: the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "10% less chocolate, in the same box: the UK 400g bar became 360g in Nov 2016 (40 g = 10%, asserted): ITV News, Toblerone faces backlash after size reduction, 08 Nov 2016, https://www.itv.com/news/2016-11-08/toblerone-faces-backlash-after-size-reduction (read in the STV News archive copy, https://archive.news.stv.tv/archive/1372337-toblerone-faces-backlash-after-size-reduction.html: 'The move has resulted in the weight of a 400g bar being reduced to 360g, whilst the 170g bar now weighs 150g.'); The Irish Times (Conor Pope), Toblerone orm: Chocolate bars feel wrath of 'shrinkflation', 08 Nov 2016, https://www.irishtimes.com/news/offbeat/toblerone-orm-chocolate-bars-feel-wrath-of-shrinkflation-1.2859159: Mondelez reduced the weight of its 400g and 170g bars 'while keeping the price and the packaging the same'; ESM Magazine (news by Bloomberg), Higher Costs Take Bite Out of Toblerone, Shrinking U.K. Bars, 08 Nov 2016, https://www.esmmagazine.com/a-brands/higher-costs-take-bite-toblerone-shrinking-u-k-bars-34631: 'about 10 percent smaller'. On screen: 400 G -> 360 G, -10% CHOCOLATE, SAME BOX, TOBLERONE, UK · 2016. The bar is drawn with its chocolate to scale by weight (90% of the carton), an illustration, no brand art.",
+  "That's shrinkflation. Toblerone did it in 2016: The Irish Times (Conor Pope), Toblerone orm: Chocolate bars feel wrath of 'shrinkflation': 'shrinkflation, where shrinking pack contents allows for a backdoor price rise'. Definition on screen: LESS IN THE PACK, SAME PRICE.",
+  "In the UK, Mondelez widened the gaps between the peaks: Fortune (Geoffrey Smith), Mondelez cuts the size of Toblerone, U.K. panics, 08 Nov 2016, https://fortune.com/2016/11/08/mondelez-cuts-the-size-of-toblerone-u-k-panics/: 'The length of the bar will stay the same, but there will be a bigger space between each chunky chocolate triangle'; UK only (Irish Times: the 170g bar stayed full size in the Republic of Ireland). ITV/STV: 'increased the gap between the peaks'.",
+  "The 400-gram bar became 360 grams: ITV/STV 8 Nov 2016 and Fortune 8 Nov 2016 (both quoted above). -40 G asserted.",
+  "the 170 bar, 150: same sources; Fortune calls the 170g bar 'the most common'. -20 G (11.8%) asserted.",
+  "Same box, same price: The Irish Times (Conor Pope), Toblerone orm: Chocolate bars feel wrath of 'shrinkflation': 'while keeping the price and the packaging the same'; Fortune: 'The length of the bar will stay the same'; ESM Magazine (news by Bloomberg), Higher Costs Take Bite Out of Toblerone, Shrinking U.K. Bars: 'Rather than increasing prices'. No 2016 shelf price is shown (none confirmed).",
+  "Mondelez blamed higher ingredient costs: Mondelez's Facebook statement quoted by Fortune (Geoffrey Smith), Mondelez cuts the size of Toblerone, U.K. panics: 'like many other companies, we are experiencing higher costs for numerous ingredients'; ITV/STV: 'the move was due to the higher cost of ingredients'. The notice on screen quotes those words (a recreation, typed, not a copy of the post).",
+  "After a backlash, the peaks returned in 2018, at 200 grams: ITV News, Toblerone faces backlash after size reduction (the backlash, 8 Nov 2016); ITV News, Toblerone to go back to original design and scrap the gaps after struggle to convince fans, 21 Jul 2018, https://www.itv.com/news/2018-07-21/toblerone-to-go-back-to-original-design-and-scrap-the-gaps-after-struggle-to-convince-fans (STV copy https://archive.news.stv.tv/archive/1424076-toblerone-to-go-back-to-original-design-and-scrap-the-gaps-after-struggle-t.html): 'Toblerone is to revert back to its original design', 'increase in weight from 150g to 200g'; ConfectioneryNews (Douglas Yu), Mondelez reverts Toblerone chocolate to original shape, 31 Jul 2018, https://www.confectionerynews.com/Article/2018/07/31/Mondelez-reverts-Toblerone-chocolate-to-original-shape/: '150g Toblerone is no longer being manufactured'. The 200g bar is drawn to scale by weight beside the 150g bar (illustration).",
+  "The 150 sold for £1. The new bar was expected at £2.50: The Grocer, Toblerone bars lose the big gaps - with a price hike, Jul 2018, https://www.thegrocer.co.uk/buying-and-supplying/fmcg-prices-and-promotions/toblerone-bars-lose-the-big-gaps-with-a-price-hike/569676.article: 'The 150g bar sells for £1, while the 200g one is expected to retail at £2.50, or £2 on promotion, a price hike of at least 50% by weight' (the site refused this machine with a captcha; confirmed through two standard web searches of the article, 27 Dec 2026). The £1 is confirmed independently: Confectionery Production, Toblerone to return in larger format after consumer reaction (citing the Guardian), 24 Jul 2018, https://www.confectioneryproduction.com/news/20420/toblerone-to-return-in-larger-format-after-consumer-reaction/: 'more than double previous price of around £1'; the Guardian put the 200g RRP at £3.09 (higher; description only). On screen: £1.00, £2.50 EXPECTED, THE GROCER · JUL 2018 · UK PRICES. Coins: one £1; two £1 + a 50p (Royal Mint diameters 23.43 mm and 27.30 mm, drawn to scale, generic faces).",
+  "Per 100 grams, that's 67p, then £1.25: £1.00 / 150 g x 100 = 66.7p, said and shown as 67p; £2.50 / 200 g x 100 = £1.25 (asserted in facts.py). The two bars on the receipt are to scale (125 : 66.7).",
+  "87.5% more for every gram: £1.25 / £0.6667 - 1 = 0.875 (asserted). At the £2 promotional price it is +50% (The Grocer's 'at least 50% by weight'); at the Guardian's £3.09 RRP it is +131.7% (description only). On screen: AT THE EXPECTED £2.50 · 2018.",
+  "Shrinkflation hides a price rise in the pack: The Irish Times (Conor Pope), Toblerone orm: Chocolate bars feel wrath of 'shrinkflation': 'shrinking pack contents allows for a backdoor price rise'. Same price for 10% less chocolate = 11.1% more per gram (asserted; description only).",
+  "So check the price per 100 grams, not the box or sticker: the lesson (the unit price, price per 100 g, is the comparable figure; shown on an e-paper shelf label drawn for the film, a generic label).",
+  "or you'll pay the same for...: the loop line back into line 1 ('ten percent less chocolate, in the same box')."
+ ]
+}

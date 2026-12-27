@@ -1,0 +1,8 @@
+sign.ttf: Red Hat Display, wght=900 static instance (fontTools instancer; Copyright 2021 The Red Hat Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/redhatdisplay/RedHatDisplay%5Bwght%5D.ttf (header cards, the wobbler, the big label word)
+fig.ttf: Red Hat Display, wght=800 static instance (same source and licence) (prices and figures on the labels, coin faces, +87.5%)
+lab.ttf: Fira Sans Condensed SemiBold (Copyright 2012-2018 The Mozilla Foundation and Telefonica S.A.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/firasanscondensed/FiraSansCondensed-SemiBold.ttf (label rows, the quote)
+labb.ttf: Fira Sans Condensed ExtraBold (same project and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/firasanscondensed/FiraSansCondensed-ExtraBold.ttf (weights, headings, tags)
+note.ttf: Fira Sans Condensed Medium (same project and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/firasanscondensed/FiraSansCondensed-Medium.ttf (sources, notes, fixed lines)
+rcpt.ttf: Share Tech Mono Regular (Copyright 2012 Carrois Type Design), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sharetechmono/ShareTechMono-Regular.ttf (the receipt's arithmetic)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

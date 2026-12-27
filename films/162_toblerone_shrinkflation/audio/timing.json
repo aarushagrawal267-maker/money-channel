@@ -1,0 +1,134 @@
+{
+  "total_duration": 41.719,
+  "lead_in": 0.3,
+  "tail_out": 1.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "10% less chocolate, in the same box.",
+      "vo": "Ten percent less chocolate, in the same box.",
+      "start": 0.3,
+      "end": 2.475,
+      "duration": 2.175
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's shrinkflation. Toblerone did it in 2016.",
+      "vo": "That's shrinkflation. Toblerone did it in twenty sixteen.",
+      "start": 2.595,
+      "end": 5.672,
+      "duration": 3.077
+    },
+    {
+      "id": 3,
+      "scene": "T02_cut",
+      "caption": "In the UK, Mondelez widened the gaps between the peaks.",
+      "vo": "In the UK, Mondelez widened the gaps between the peaks.",
+      "start": 5.972,
+      "end": 8.672,
+      "duration": 2.7
+    },
+    {
+      "id": 4,
+      "scene": "T02_cut",
+      "caption": "The 400-gram bar became 360 grams,",
+      "vo": "The four hundred gram bar became three hundred sixty grams,",
+      "start": 8.922,
+      "end": 11.748,
+      "duration": 2.826
+    },
+    {
+      "id": 5,
+      "scene": "T02_cut",
+      "caption": "the 170 bar, 150.",
+      "vo": "the one seventy bar, one fifty.",
+      "start": 11.898,
+      "end": 13.588,
+      "duration": 1.69
+    },
+    {
+      "id": 6,
+      "scene": "T02_cut",
+      "caption": "Same box, same price.",
+      "vo": "Same box, same price.",
+      "start": 13.838,
+      "end": 15.217,
+      "duration": 1.379
+    },
+    {
+      "id": 7,
+      "scene": "T02_cut",
+      "caption": "Mondelez blamed higher ingredient costs.",
+      "vo": "Mondelez blamed higher ingredient costs.",
+      "start": 15.467,
+      "end": 17.643,
+      "duration": 2.176
+    },
+    {
+      "id": 8,
+      "scene": "T03_back",
+      "caption": "After a backlash, the peaks returned in 2018, at 200 grams.",
+      "vo": "After a backlash, the peaks returned in twenty eighteen, at two hundred grams.",
+      "start": 18.043,
+      "end": 21.842,
+      "duration": 3.799
+    },
+    {
+      "id": 9,
+      "scene": "T03_back",
+      "caption": "The 150 sold for \u00a31. The new bar was expected at \u00a32.50.",
+      "vo": "The one fifty sold for one pound. The new bar was expected at two pounds fifty.",
+      "start": 22.092,
+      "end": 25.97,
+      "duration": 3.878
+    },
+    {
+      "id": 10,
+      "scene": "T03_back",
+      "caption": "Per 100 grams, that's 67p, then \u00a31.25:",
+      "vo": "Per hundred grams, that's sixty-seven pence, then one pound twenty-five:",
+      "start": 26.22,
+      "end": 30.507,
+      "duration": 4.287
+    },
+    {
+      "id": 11,
+      "scene": "T03_back",
+      "caption": "87.5% more for every gram.",
+      "vo": "eighty-seven point five percent more for every gram.",
+      "start": 30.627,
+      "end": 33.033,
+      "duration": 2.406
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Shrinkflation hides a price rise in the pack.",
+      "vo": "Shrinkflation hides a price rise in the pack.",
+      "start": 33.433,
+      "end": 35.342,
+      "duration": 1.909
+    },
+    {
+      "id": 13,
+      "scene": "T04_lesson",
+      "caption": "So check the price per 100 grams, not the box or sticker,",
+      "vo": "So check the price per hundred grams, not the box or sticker,",
+      "start": 35.592,
+      "end": 39.011,
+      "duration": 3.419
+    },
+    {
+      "id": 14,
+      "scene": "T04_lesson",
+      "caption": "or you'll pay the same for...",
+      "vo": "or you'll pay the same for",
+      "start": 39.131,
+      "end": 40.719,
+      "duration": 1.588
+    }
+  ]
+}
