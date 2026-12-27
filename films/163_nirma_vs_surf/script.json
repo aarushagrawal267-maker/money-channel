@@ -1,0 +1,158 @@
+{
+ "title": "Nirma vs Surf: How a ₹3 Detergent Took On a Giant",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹3 a kilo, against Surf's ₹13.",
+     "spoken": "Three rupees a kilo, against Surf's thirteen.",
+     "hero": "frame 0, THE WASH LINE: a bedsheet pegged on a coir line, block-printed HOW DID A RS 3 DETERGENT TAKE ON A GIANT?; below it a yellow cloth NIRMA ABOUT RS 3 A KILO and a blue cloth SURF RS 13 A KILO; on the ledge, stacks of one-rupee coins at true scale, 3 against 13; the 3 stack clinks on 'Three', the 13 on 'thirteen'",
+     "typed": "HOW DID A ₹3 DETERGENT · TAKE ON A GIANT? · NIRMA · ABOUT · ₹3 · A KILO · SURF · ₹13 · 1969 PRICES · NIRMA REPORTED ₹3–₹3.50 · 1 COIN = ₹1 · TO SCALE",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "That's how a backyard detergent took on a giant.",
+     "spoken": "That's how a backyard detergent took on a giant.",
+     "hero": "down one line: a small handkerchief A BACKYARD BRAND (ONE MAN, ONE BICYCLE) pegged beside a huge blue sheet A GIANT (HINDUSTAN LEVER), VS between them; the giant's sheet drops in on 'giant'",
+     "typed": "A BACKYARD BRAND · VS · A GIANT · ONE MAN, ONE BICYCLE · HINDUSTAN LEVER",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_then",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In 1969, Karsanbhai Patel was a government chemist in Gujarat.",
+     "spoken": "In nineteen sixty-nine, Karsanbhai Patel was a government chemist in Gujarat.",
+     "hero": "the next line: a white lab coat on a wire hanger and a towel printed 1969 (lands on 'nineteen'); the name KARSANBHAI PATEL and CHEMIST, GUJARAT GOVT, MINING & GEOLOGY DEPT print on the cloth",
+     "typed": "1969 · KARSANBHAI PATEL · CHEMIST · GUJARAT GOVT · MINING & GEOLOGY DEPT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "At home in Ahmedabad, he mixed detergent powder,",
+     "spoken": "At home in Ahmedabad, he mixed detergent powder,",
+     "hero": "the ledge below: a tin basin heaped with yellow powder (the heap rises on 'mixed'), a jute sack; a cloth AHMEDABAD, MIXED AT HOME",
+     "typed": "AHMEDABAD · MIXED AT HOME · YELLOW DETERGENT POWDER",
+     "gap_after": 0.15
+    },
+    {
+     "id": 5,
+     "text": "and sold it door to door from his bicycle.",
+     "spoken": "and sold it door to door from his bicycle.",
+     "hero": "a bicycle's shadow on the plaster, its carrier loaded; small polythene packets of yellow powder pegged one after another along a line; HOUSE BY HOUSE, IN POLYTHENE PACKETS",
+     "typed": "HOUSE BY HOUSE · IN POLYTHENE PACKETS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_price",
+   "lines": [
+    {
+     "id": 6,
+     "text": "He called it Nirma, and charged about ₹3 a kilo.",
+     "spoken": "He called it Nirma, and charged about three rupees a kilo.",
+     "hero": "column B, the price line: 1 KILO, 1969; the yellow cloth NIRMA, ABOUT RS 3 prints on 'three'; three one-rupee coins drop onto the ledge, true scale; REPORTED RS 3-RS 3.50",
+     "typed": "1 KILO · 1969 · NIRMA · ABOUT ₹3 · REPORTED ₹3–₹3.50",
+     "gap_after": 0.15
+    },
+    {
+     "id": 7,
+     "text": "Surf, from Hindustan Lever, cost about ₹13.",
+     "spoken": "Surf, from Hindustan Lever, cost about thirteen.",
+     "hero": "the blue cloth SURF, RS 13 prints on 'thirteen'; thirteen coins stack up beside the three, true scale",
+     "typed": "SURF · ₹13",
+     "gap_after": 0.12
+    },
+    {
+     "id": 8,
+     "text": "Less than a third of the price.",
+     "spoken": "Less than a third of the price.",
+     "hero": "a red mark cuts the thirteen-coin stack at a third (1/3 OF RS 13); the three-coin stack sits under it; UNDER A THIRD OF THE PRICE",
+     "typed": "1/3 OF ₹13 · UNDER A THIRD · OF SURF'S PRICE · BUSINESS TODAY · THE BETTER INDIA",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_rise",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Wide distribution and a catchy jingle made it a household name.",
+     "spoken": "Wide distribution and a catchy jingle made it a household name.",
+     "hero": "up the column: a long line fills with packets, peg after peg (on 'distribution'); a transistor radio on the ledge sends up printed notes (on 'jingle'); WIDE DISTRIBUTION, THE JINGLE, LOW PRICE",
+     "typed": "WIDE DISTRIBUTION · THE JINGLE · LOW PRICE",
+     "gap_after": 0.2
+    },
+    {
+     "id": 10,
+     "text": "In the 1980s, it moved ahead of Surf.",
+     "spoken": "In the nineteen eighties, it moved ahead of Surf.",
+     "hero": "the yellow NIRMA cloth slides along its line past the blue SURF cloth (on 'ahead'); 1980s lands on 'nineteen'; NIRMA OVERTAKES THE MARKET LEADER",
+     "typed": "1980s · NIRMA OVERTAKES · THE MARKET LEADER · BUSINESS STANDARD · INSEAD CASE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 11,
+     "text": "So the giant answered with the underdog's idea:",
+     "spoken": "So the giant answered with the underdog's idea:",
+     "hero": "the next line: the giant's big blue sheet; THE GIANT'S ANSWER prints",
+     "typed": "THE GIANT'S ANSWER",
+     "gap_after": 0.1
+    },
+    {
+     "id": 12,
+     "text": "a low-price detergent of its own, Wheel.",
+     "spoken": "a low-price detergent of its own, Wheel.",
+     "hero": "a small blue cloth WHEEL is pegged beside the small yellow NIRMA cloth, the same size (on 'Wheel'); LOW PRICE, HINDUSTAN LEVER, 1980s",
+     "typed": "WHEEL · LOW PRICE · HINDUSTAN LEVER · 1980s · HUL · PRAHALAD & HART, 2002",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 13,
+     "text": "The lesson: below every premium price is a huge market.",
+     "spoken": "The lesson: below every premium price is a huge market.",
+     "hero": "the top of column B: one big premium sheet high on its line; the line below it fills edge to edge with small cloths; THE PREMIUM PRICE above, THE MARKET UNDER IT below",
+     "typed": "THE PREMIUM PRICE · THE MARKET UNDER IT",
+     "gap_after": 0.12
+    },
+    {
+     "id": 14,
+     "text": "Serve it well, and you can win, even at...",
+     "spoken": "Serve it well, and you can win, even at",
+     "hero": "a whip back to the hook line, exactly as at frame 0: the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "₹3 a kilo, against Surf's ₹13: Business Today (visual story), From selling detergent door-to-door on his bicycle to competing with Unilever and P&G: Meet Nirma founder Karsanbhai Patel, 2023 (no date on the page; 10-09-2023 in its URL), https://businesstoday.in/visualstories/corporates/from-selling-detergent-door-to-door-on-his-bicycle-to-competing-with-unilever-and-pg-meet-nirma-founder-karsanbhai-patel-and-know-the-tragic-story-behind-the-iconic-nirma-girl-61616-10-09-2023: 'His new yellow detergent powder was priced at Rs 3.50 per kg, at a time when Hindustan Lever's (now HUL) Surf was priced at Rs 13.' The Better India (Tanvi Patel), How a Brilliant Gujarati Created 'Sabki Pasand Nirma' in His Backyard, 04 Feb 2019, https://www.thebetterindia.com/171504/gujarat-nirma-karsanbhai-patel-make-in-india/: 'started selling it for Rs 3'; Surf 'Priced between Rs 10 and Rs 15'. Said 'three rupees a kilo' and shown ABOUT RS 3 with the small line '1969 PRICES · NIRMA REPORTED RS 3-RS 3.50' (the brief: price is Rs 3 or Rs 3.50 by source, say 'about'). The coins are one-rupee coins drawn at true relative scale (generic faces): 3 and 13.",
+  "That's how a backyard detergent took on a giant: Business Standard (Chitra Unnithan), Inventor of low-cost detergents, 04 Aug 2010, https://www.business-standard.com/article/economy-policy/inventor-of-low-cost-detergents-110080400121_1.html (site refused this machine; excerpt confirmed by standard web searches): 'started manufacturing phosphate-free detergent powder ... in his backyard'; INSEAD case (Charlotte Butler, Sumantra Ghoshal), Hindustan Lever Limited: Levers for Change, 18 Dec 2002, https://publishing.insead.edu/case/hindustan-lever-limited-levers-change: Nirma 'overtakes the long-time market leader, Hindustan Lever (HLL)'. 'A giant' = Hindustan Lever, Unilever's Indian company (TBI: Surf 'had complete monopoly').",
+  "In 1969, Karsanbhai Patel was a government chemist in Gujarat: The Better India (Tanvi Patel), How a Brilliant Gujarati Created 'Sabki Pasand Nirma' in His Backyard: 'a chemist at the Gujarat Government's Department of Mining and Geology', 'The year was 1969'; Business Today (visual story), From selling detergent door-to-door on his bicycle to competing with Unilever and P&G: Meet Nirma founder Karsanbhai Patel: 'working as a junior chemist in a government laboratory', 'on a day in 1969'. The lab coat is an illustration (no photo of him is used).",
+  "At home in Ahmedabad, he mixed detergent powder: The Better India (Tanvi Patel), How a Brilliant Gujarati Created 'Sabki Pasand Nirma' in His Backyard: 'make a detergent from scratch in his backyard in Ahmedabad, Gujarat'; Business Today (visual story), From selling detergent door-to-door on his bicycle to competing with Unilever and P&G: Meet Nirma founder Karsanbhai Patel: 'trying to mix Soda Ash and a few other intermediaries', 'His new yellow detergent powder'. The basin of yellow powder is an illustration.",
+  "and sold it door to door from his bicycle: Business Today (visual story), From selling detergent door-to-door on his bicycle to competing with Unilever and P&G: Meet Nirma founder Karsanbhai Patel: 'would pack them in polythene bags and cycle through the neighbourhoods selling the handmade detergent packets door-to-door on his bicycle'; Business Standard (Chitra Unnithan), Inventor of low-cost detergents: 'He continued with his day job, and sold the detergent while cycling to work'; TBI: 'He would go from door to door'.",
+  "He called it Nirma, and charged about ₹3 a kilo: see line 1 (BT Rs 3.50 per kg; TBI Rs 3). On screen: NIRMA, ABOUT RS 3, REPORTED RS 3-RS 3.50, 1 KILO · 1969; three Rs 1 coins.",
+  "Surf, from Hindustan Lever, cost about ₹13: BT 'Hindustan Lever's (now HUL) Surf was priced at Rs 13'; TBI 'Priced between Rs 10 and Rs 15'. On screen: SURF, RS 13; thirteen Rs 1 coins.",
+  "Less than a third of the price: Rs 3 / Rs 13 = 0.231 and Rs 3.50 / Rs 13 = 0.269, both under 1/3 (asserted in facts.py). The third of the 13-coin stack is 4.33 coins high; the 3-coin stack is below it.",
+  "Wide distribution and a catchy jingle made it a household name: strategy+business (C.K. Prahalad, Stuart L. Hart), The fortune at the bottom of the pyramid, 10 Jan 2002, https://www.strategy-business.com/article/11518: 'Nirma created a new business system that included a new product formulation' ... distribution, packaging and value pricing; TBI: 'The catchy jingle ... [was] exactly what Karsanbhai Patel ... used to capture India's attention'. The radio and the packets are illustrations; no jingle words or music are quoted.",
+  "In the 1980s, it moved ahead of Surf: Business Standard (Chitra Unnithan), Inventor of low-cost detergents: 'In the 1980s Nirma took on the might of Hindustan Lever (now Hindustan Unilever) and moved ahead of Surf to capture a large market share' (via search excerpts); TBI: 'overtake the big names in the market in the early 1980s'; INSEAD case: 'overtakes the long-time market leader, Hindustan Lever'. No market-share figure is used (second-hand).",
+  "So the giant answered with the underdog's idea: strategy+business (C.K. Prahalad, Stuart L. Hart), The fortune at the bottom of the pyramid: 'HLL, in typical MNC fashion, initially dismissed Nirma's strategy. However, as Nirma grew rapidly, HLL could see its local competitor was winning in a market it had disregarded.' The company 'responded with its own offering for this market'.",
+  "a low-price detergent of its own, Wheel: strategy+business (C.K. Prahalad, Stuart L. Hart), The fortune at the bottom of the pyramid: 'HLL's new detergent, called Wheel'; 'introduce Wheel at a low price point'; Hindustan Unilever, Active Wheel brand page, https://www.hul.co.in/brands/home-care/wheel-hcbpc/: 'Launched in the 1980s by Hindustan Unilever', 'at an affordable price', 'Mass Fabric Wash segment'. The exact launch year differs between secondary sources (1985/1987/1988; Prahalad and Hart say 1995): only HUL's '1980s' is shown.",
+  "The lesson: below every premium price is a huge market: the film's lesson, from the story above (Prahalad and Hart: HLL had disregarded that market; Nirma's low price won it). Not financial advice.",
+  "Serve it well, and you can win, even at...: the loop line back into line 1 ('three rupees a kilo, against Surf's thirteen')."
+ ]
+}

@@ -1,0 +1,8 @@
+fig.ttf: Alfa Slab One Regular (Copyright 2011 JM Sole, https://github.com/googlefonts/alfa-slab), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/alfaslabone/AlfaSlabOne-Regular.ttf (the block-printed words on the cloths: the question, hero figures, headings)
+lab.ttf: Khand Bold (Copyright 2014 Indian Type Foundry), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/khand/Khand-Bold.ttf (printed labels, tags)
+labm.ttf: Khand SemiBold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/khand/Khand-SemiBold.ttf (smaller printed lines)
+note.ttf: Hind SemiBold (Copyright 2014 Indian Type Foundry), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/hind/Hind-SemiBold.ttf (source notes, dates, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

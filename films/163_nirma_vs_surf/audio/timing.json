@@ -1,0 +1,134 @@
+{
+  "total_duration": 38.847,
+  "lead_in": 0.3,
+  "tail_out": 1.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b93 a kilo, against Surf's \u20b913.",
+      "vo": "Three rupees a kilo, against Surf's thirteen.",
+      "start": 0.3,
+      "end": 2.631,
+      "duration": 2.331
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's how a backyard detergent took on a giant.",
+      "vo": "That's how a backyard detergent took on a giant.",
+      "start": 2.751,
+      "end": 4.943,
+      "duration": 2.191
+    },
+    {
+      "id": 3,
+      "scene": "T02_then",
+      "caption": "In 1969, Karsanbhai Patel was a government chemist in Gujarat.",
+      "vo": "In nineteen sixty-nine, Karsanbhai Patel was a government chemist in Gujarat.",
+      "start": 5.243,
+      "end": 9.234,
+      "duration": 3.992
+    },
+    {
+      "id": 4,
+      "scene": "T02_then",
+      "caption": "At home in Ahmedabad, he mixed detergent powder,",
+      "vo": "At home in Ahmedabad, he mixed detergent powder,",
+      "start": 9.484,
+      "end": 11.905,
+      "duration": 2.421
+    },
+    {
+      "id": 5,
+      "scene": "T02_then",
+      "caption": "and sold it door to door from his bicycle.",
+      "vo": "and sold it door to door from his bicycle.",
+      "start": 12.055,
+      "end": 14.176,
+      "duration": 2.121
+    },
+    {
+      "id": 6,
+      "scene": "T03_price",
+      "caption": "He called it Nirma, and charged about \u20b93 a kilo.",
+      "vo": "He called it Nirma, and charged about three rupees a kilo.",
+      "start": 14.526,
+      "end": 17.489,
+      "duration": 2.963
+    },
+    {
+      "id": 7,
+      "scene": "T03_price",
+      "caption": "Surf, from Hindustan Lever, cost about \u20b913.",
+      "vo": "Surf, from Hindustan Lever, cost about thirteen.",
+      "start": 17.639,
+      "end": 20.322,
+      "duration": 2.684
+    },
+    {
+      "id": 8,
+      "scene": "T03_price",
+      "caption": "Less than a third of the price.",
+      "vo": "Less than a third of the price.",
+      "start": 20.442,
+      "end": 21.923,
+      "duration": 1.48
+    },
+    {
+      "id": 9,
+      "scene": "T04_rise",
+      "caption": "Wide distribution and a catchy jingle made it a household name.",
+      "vo": "Wide distribution and a catchy jingle made it a household name.",
+      "start": 22.273,
+      "end": 25.212,
+      "duration": 2.94
+    },
+    {
+      "id": 10,
+      "scene": "T04_rise",
+      "caption": "In the 1980s, it moved ahead of Surf.",
+      "vo": "In the nineteen eighties, it moved ahead of Surf.",
+      "start": 25.412,
+      "end": 27.627,
+      "duration": 2.214
+    },
+    {
+      "id": 11,
+      "scene": "T04_rise",
+      "caption": "So the giant answered with the underdog's idea:",
+      "vo": "So the giant answered with the underdog's idea:",
+      "start": 27.927,
+      "end": 29.904,
+      "duration": 1.977
+    },
+    {
+      "id": 12,
+      "scene": "T04_rise",
+      "caption": "a low-price detergent of its own, Wheel.",
+      "vo": "a low-price detergent of its own, Wheel.",
+      "start": 30.004,
+      "end": 31.961,
+      "duration": 1.957
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "The lesson: below every premium price is a huge market.",
+      "vo": "The lesson: below every premium price is a huge market.",
+      "start": 32.311,
+      "end": 35.262,
+      "duration": 2.951
+    },
+    {
+      "id": 14,
+      "scene": "T05_lesson",
+      "caption": "Serve it well, and you can win, even at...",
+      "vo": "Serve it well, and you can win, even at",
+      "start": 35.382,
+      "end": 37.847,
+      "duration": 2.465
+    }
+  ]
+}
