@@ -253,3 +253,4 @@
   Next longs after L030: Fri 15 Jan and Mon 18 Jan from L011 Buffett, L008 stock market, L012 Nokia, L013 Dhirubhai
   (each needs a fresh research step like L030's).
 - L030 UPI stage 1 committed (deaa069: the exchange switchboard, 102 lines, 7:50.2, ch1 a cash country). Short 153 Nintendo started 27 Dec; L030 stage 2 brief ready (scratchpad/briefL030_2.txt).
+- 27 Dec: Short 153 Wii U uploaded (GPgpo-UcpIo, public Mon 11 Jan 06:30 IST). L030 stage 2 committed (8d76642: ch2 one address, ch3 the shock). Short 154 Titan started; L030 stage 3 brief ready (scratchpad/briefL030_3.txt).
