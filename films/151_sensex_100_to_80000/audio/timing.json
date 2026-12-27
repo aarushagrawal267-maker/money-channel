@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.017,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "100 points, to 80,000.",
+      "vo": "One hundred points, to eighty thousand.",
+      "start": 0.3,
+      "end": 2.006,
+      "duration": 1.706
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "India's Sensex: 30 big companies on the Bombay Stock Exchange.",
+      "vo": "India's Sensex: thirty big companies on the Bombay Stock Exchange.",
+      "start": 2.406,
+      "end": 5.953,
+      "duration": 3.547
+    },
+    {
+      "id": 3,
+      "scene": "T02_ride",
+      "caption": "Its base: 100, in 1978-79.",
+      "vo": "Its base: one hundred, in nineteen seventy-eight to seventy-nine.",
+      "start": 6.353,
+      "end": 9.82,
+      "duration": 3.466
+    },
+    {
+      "id": 4,
+      "scene": "T02_ride",
+      "caption": "In 2008, it lost more than half.",
+      "vo": "In two thousand eight, it lost more than half.",
+      "start": 10.22,
+      "end": 12.161,
+      "duration": 1.942
+    },
+    {
+      "id": 5,
+      "scene": "T02_ride",
+      "caption": "In July 2024, it crossed 80,000 for the first time.",
+      "vo": "In July twenty twenty-four, it crossed eighty thousand for the first time.",
+      "start": 12.561,
+      "end": 15.787,
+      "duration": 3.226
+    },
+    {
+      "id": 6,
+      "scene": "T03_math",
+      "caption": "800 times: about 16% a year, before dividends and inflation.",
+      "vo": "Eight hundred times: about sixteen percent a year, before dividends and inflation.",
+      "start": 16.187,
+      "end": 20.114,
+      "duration": 3.927
+    },
+    {
+      "id": 7,
+      "scene": "T03_math",
+      "caption": "Since then, it has dipped below 80,000 more than once.",
+      "vo": "Since then, it has dipped below eighty thousand more than once.",
+      "start": 20.514,
+      "end": 23.564,
+      "duration": 3.05
+    },
+    {
+      "id": 8,
+      "scene": "T04_catch",
+      "caption": "The catch: the 30 companies keep changing.",
+      "vo": "The catch: the thirty companies keep changing.",
+      "start": 24.014,
+      "end": 26.351,
+      "duration": 2.337
+    },
+    {
+      "id": 9,
+      "scene": "T04_catch",
+      "caption": "Of the original 30, only three never left.",
+      "vo": "Of the original thirty, only three never left.",
+      "start": 26.751,
+      "end": 29.245,
+      "duration": 2.494
+    },
+    {
+      "id": 10,
+      "scene": "T04_catch",
+      "caption": "Fading ones get swapped out: a basket that renews itself.",
+      "vo": "Fading ones get swapped out: a basket that renews itself.",
+      "start": 29.645,
+      "end": 32.481,
+      "duration": 2.835
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "So time in the market beats timing it, but past returns aren't a promise.",
+      "vo": "So time in the market beats timing it, but past returns aren't a promise.",
+      "start": 32.931,
+      "end": 36.65,
+      "duration": 3.719
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "This isn't a stock tip: just how one basket went from\u2026",
+      "vo": "This isn't a stock tip: just how one basket went from",
+      "start": 37.05,
+      "end": 39.817,
+      "duration": 2.767
+    }
+  ]
+}

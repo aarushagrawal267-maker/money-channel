@@ -1,0 +1,139 @@
+{
+ "title": "Sensex Explained: From 100 to 80,000 in 45 Years",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "100 points, to 80,000.",
+     "spoken": "One hundred points, to eighty thousand.",
+     "hero": "frame 0, THE MARIGOLD STALL AT NIGHT: a painted signboard THE SENSEX · BSE INDIA / 100 → 80,000 / IN ~45 YEARS. HOW? over a bamboo pole: one lone marigold on the first thread, then a curtain of 32 strands x 25 marigolds (800 = 80,000, true scale); tags BASE 1978-79 and 3 JUL 2024",
+     "typed": "THE SENSEX · BSE INDIA · 100 → 80,000 · IN ~45 YEARS. HOW? · BASE 1978-79 · 3 JUL 2024",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "India's Sensex: 30 big companies on the Bombay Stock Exchange.",
+     "spoken": "India's Sensex: thirty big companies on the Bombay Stock Exchange.",
+     "hero": "down past the curtain to a round wicker tray of 30 red roses; kraft tag THE SENSEX / 30 lands on 'thirty' / COMPANIES, 1 ROSE EACH; LISTED ON BSE, MUMBAI",
+     "typed": "THE SENSEX · 30 COMPANIES, 1 ROSE EACH · LISTED ON BSE, MUMBAI",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_ride",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Its base: 100, in 1978-79.",
+     "spoken": "Its base: one hundred, in nineteen seventy-eight to seventy-nine.",
+     "hero": "up to the lone marigold; time runs back, the curtain's 800 marigolds come off their threads; a kraft tag under the lone flower: BASE 1978-79 / 100 (on 'hundred') / 1 MARIGOLD = 100 POINTS / RBI HANDBOOK, TABLE 182",
+     "typed": "BASE 1978-79 · 100 · 1 MARIGOLD = 100 POINTS · RBI HANDBOOK, TABLE 182 · AUG 29, 2025",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "In 2008, it lost more than half.",
+     "spoken": "In two thousand eight, it lost more than half.",
+     "hero": "the first strands fill to 212 marigolds (JAN 2008 PEAK 21,207); on 'lost' 107 wilt brown and drop; tag 10 OCT 2008 · 10,528 · −50% on 'half'; BUSINESS STANDARD · OCT 10, 2008",
+     "typed": "JAN 2008 PEAK · 21,207 · 10 OCT 2008 · 10,528 · −50% · DOWN MORE THAN HALF · BUSINESS STANDARD · OCT 10, 2008",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "In July 2024, it crossed 80,000 for the first time.",
+     "spoken": "In July twenty twenty-four, it crossed eighty thousand for the first time.",
+     "hero": "pull back: the curtain fills strand after strand to 800 marigolds, the last on 'eighty'; tag 3 JUL 2024 · 80,000; FIRST TIME · INTRADAY HIGH 80,074; BUSINESS STANDARD · JUL 3, 2024",
+     "typed": "3 JUL 2024 · 80,000 · FIRST TIME · INTRADAY HIGH 80,074 · BUSINESS STANDARD · JUL 3, 2024",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_math",
+   "lines": [
+    {
+     "id": 6,
+     "text": "800 times: about 16% a year, before dividends and inflation.",
+     "spoken": "Eight hundred times: about sixteen percent a year, before dividends and inflation.",
+     "hero": "up to the sign, which turns over: THE MATH / 800× (on 'Eight') / ≈16% A YEAR (on 'sixteen') / 80,000 ÷ 100 = 800 · OVER ~45 YEARS / NO DIVIDENDS · NOT INFLATION-ADJUSTED; the lone marigold beside the 800",
+     "typed": "THE MATH · 800× · ≈16% A YEAR · 80,000 ÷ 100 = 800 · OVER ~45 YEARS · NO DIVIDENDS · NOT INFLATION-ADJUSTED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Since then, it has dipped below 80,000 more than once.",
+     "spoken": "Since then, it has dipped below eighty thousand more than once.",
+     "hero": "to the curtain's last strands: three dips, one per beat, each marigold group wilts brown and freshens again (10, 47, 44 marigolds = 79,011, 75,318, 75,604); a tag DIPS SINCE JUL 2024 with the dated rows NOV 2024 79,011 · MAR 2025 75,318 · JUN 2026 75,604; MONTHLY AVERAGES UNDER 80,000; ABOVE IT IN DEC 2024 AND MAY 2025; RBI HANDBOOK, TABLE 183 · JUL 31, 2026",
+     "typed": "DIPS SINCE JUL 2024 · NOV 2024 79,011 · MAR 2025 75,318 · JUN 2026 75,604 · MONTHLY AVERAGES UNDER 80,000 · ABOVE IT IN DEC 2024 AND MAY 2025 · RBI HANDBOOK, TABLE 183 · JUL 31, 2026",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_catch",
+   "lines": [
+    {
+     "id": 8,
+     "text": "The catch: the 30 companies keep changing.",
+     "spoken": "The catch: the thirty companies keep changing.",
+     "hero": "down to the tray of roses: one rose wilts and is swapped for a fresh one on 'changing'",
+     "typed": "1 ROSE = 1 COMPANY",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "Of the original 30, only three never left.",
+     "spoken": "Of the original thirty, only three never left.",
+     "hero": "27 roses wilt; three stay red with thread tags RELIANCE · HUL · ITC; tag THE ORIGINAL 30 (JAN 1986) / ONLY 3 NEVER LEFT ('three'); BUSINESS STANDARD · JAN 2, 2026",
+     "typed": "THE ORIGINAL 30 (JAN 1986) · ONLY 3 NEVER LEFT · RELIANCE · HUL · ITC · BUSINESS STANDARD · JAN 2, 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "Fading ones get swapped out: a basket that renews itself.",
+     "spoken": "Fading ones get swapped out: a basket that renews itself.",
+     "hero": "the 27 wilted roses are lifted out and fresh ones dropped in, a wave across the tray; REVIEWED TWICE A YEAR",
+     "typed": "FADING ONES SWAPPED OUT · REVIEWED TWICE A YEAR",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So time in the market beats timing it, but past returns aren't a promise.",
+     "spoken": "So time in the market beats timing it, but past returns aren't a promise.",
+     "hero": "up to the sign over the curtain; its back now reads THE LESSON / TIME IN (on 'time') / > TIMING (on 'beats') / PAST ≠ FUTURE (on 'promise')",
+     "typed": "THE LESSON · TIME IN > TIMING · PAST ≠ FUTURE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "This isn't a stock tip: just how one basket went from…",
+     "spoken": "This isn't a stock tip: just how one basket went from",
+     "hero": "stamp NOT A STOCK TIP on the sign; it turns back to the front, the wilted marigolds are renewed, and the camera returns to the frame-0 shot (loops into line 1)",
+     "typed": "NOT A STOCK TIP"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Base 100 in 1978-79: Reserve Bank of India, Handbook of Statistics on the Indian Economy 2024-25, Table 182 \"Monthly and Annual Averages of BSE SENSEX (Base : 1978-79 = 100)\", Aug 29, 2025 (source: BSE Ltd.): https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23356 (the researcher's link https://website.rbi.org.in/documents/d/rbi/182t_hbs-2024-25_29082025-21 now redirects to the RBI home page).",
+  "30 companies: \"the 30-share index\" (Business Standard, Jul 3, 2024, https://www.business-standard.com/amp/markets/stock-market-news/sensex-crosses-80k-for-the-first-time-gains-10k-since-result-day-low-124070301090_1.html); \"this 30-stock index\" (Business Standard, Jan 2, 2026, https://www.business-standard.com/amp/specials/supplements/in-good-company-sensex-names-that-stayed-on-dropped-out-returned-125122300755_1.html). BSE = BSE Ltd, formerly the Bombay Stock Exchange (Mumbai).",
+  "Crossed 80,000 for the first time on 3 July 2024: \"The benchmark Sensex on Wednesday breached the 80,000 mark for the first time during intraday trading ... After peaking at an intraday high of 80,074, the 30-share index closed at 79,987\". Sundar Sethuraman, Business Standard, Jul 3, 2024: https://www.business-standard.com/amp/markets/stock-market-news/sensex-crosses-80k-for-the-first-time-gains-10k-since-result-day-low-124070301090_1.html. The film says 'crossed' (intraday), never 'closed above'.",
+  "2008, lost more than half: on Oct 10, 2008 the Sensex \"settled ... at 10,528\" and \"is down over 50% (10,679 points) from its peak of 21,207 touched in January this year\". Business Standard (BS Reporter), Oct 10, 2008: https://www.business-standard.com/article/markets/sensex-sheds-another-800pts-down-over-50-from-peak-108101000051_1.html. 10,679 / 21,207 = 50.4% (asserted in facts.py).",
+  "800 times: 80,000 / 100 = 800 (computed). About 16% a year: 800^(1/n) - 1 = 15.9% for n = 45.25 years (from the end of 1978-79, the researcher's Apr 1979), 15.7% for 45.75 (its middle), 15.6% for 46.25 (its start), to 3 Jul 2024; every choice rounds to 16% (asserted). 'About 45 years' = 45.25 to 45.75.",
+  "Before dividends: the Sensex quoted in the news is the price return index, which \"is designed to measure only the capital appreciation (price change) of its constituents\" (S&P Dow Jones Indices, Indexology blog, Jun 7, 2017, https://www.indexologyblog.com/2017/06/07/know-your-price-return-versus-total-return-indices/; the page refused this machine, the sentence is from the search result). Before inflation: it is a nominal index (no inflation figure is used).",
+  "Dipped below 80,000 more than once since: RBI Handbook 2025-26, Table 183, Jul 31, 2026 (https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24008; its rows run from 2021-22 to 2026-27, the last filled for Apr-Jun 2026): monthly averages of daily closes 79,011.40 (Nov 2024), then 80,187.59 (Dec 2024); 75,317.90 (Mar 2025; Jan-Apr 2025 all below 80,000), then 81,327.90 (May 2025); 75,604.20 (Jun 2026). An average below 80,000 means closes below 80,000 that month, an average above means closes above it, so these are three separate dips. Nothing is said about the level after Jun 2026 or today (the film airs 10 Jan 2027).",
+  "Only three of the original 30 never left; reviewed twice a year: \"The index is reviewed and reconstituted twice a year\" ... \"Among the original 30 constituents at launch in January 1986, only three companies have never exited: Reliance Industries, Hindustan Unilever and ITC.\" Business Standard, \"In good company: Sensex names that stayed on, dropped out, returned\", Jan 2, 2026: https://www.business-standard.com/amp/specials/supplements/in-good-company-sensex-names-that-stayed-on-dropped-out-returned-125122300755_1.html.",
+  "Fading ones get swapped out: the same article: \"Once-powerful names such as Zenith, Ballarpur Industries or Mukund Steel have faded into footnotes\"; long-standing names \"lost their spots, reflecting the index's unflinching commitment to size and liquidity over legacy\" (Business Standard, Jan 2, 2026).",
+  "Lesson (the film's own line, not a sourced figure): an index is a basket that renews itself, so time in the market beats timing it; past returns are not a promise; not a stock tip and not financial advice.",
+  "True-scale picture (not data): 1 marigold = 100 index points (800 marigolds = 80,000; 212 = the Jan 2008 peak of 21,207; 105 = 10,528; 756 = the Jun 2026 average of 75,604, each rounded to the nearest marigold). 1 rose = 1 of the 30 companies. The curtain filling between the dated tags is not year-by-year data (no figures are shown on it).",
+  "Names typed on screen (no logos): RELIANCE, HUL (Hindustan Unilever), ITC: the three that never left (Business Standard, Jan 2, 2026). No photos are used."
+ ]
+}
