@@ -1,0 +1,129 @@
+{
+ "id": "156_overdraft_17000_apr",
+ "film": true,
+ "format": "short",
+ "title": "Overdraft Fees Explained: A $34 Fee Is 17,000% APR",
+ "description": "Overdraft fees explained: why a $34 overdraft fee is a 17,000% APR. In 2014 the CFPB found that most debit card overdraft fees hit purchases of $24 or less, most overdrafts were repaid within three days, and the median fee was $34; priced as a loan, that is about 17,000% APR. A 2024 CFPB fact sheet on very large banks still put it at over 16,000% APR.\n\nThe fix many people miss: under Regulation E (in force since July 1, 2010), a US bank cannot charge an overdraft fee on ATM withdrawals or one-time debit card purchases unless you opted in, and you can revoke that consent at any time. So check whether you opted in, opt out if you don't need it, and keep a small buffer in your account. (The opt-in does not cover checks or automatic payments.)\n\nThe math (CFPB's example): $34 fee / $24 borrowed x 365 / 3 days = 17,236%, which the CFPB rounds to 17,000% APR. Pay that fee every three days for a year and the fees come to about $4,137 on a $24 loan, 172 times the loan; in the video the tower of fee slips is drawn to that scale. 2024: large banks typically charge $35, most debit overdrafts are under $26 and repaid within three days: over 16,000% APR.\n\nSources:\n- CFPB, \"CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges\" (press release, Jul 31, 2014): https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/\n- CFPB, \"Data Point: Checking account overdraft\" (Jul 2014): https://files.consumerfinance.gov/f/201407_cfpb_report_data-point_overdrafts.pdf\n- CFPB, \"Fact Sheet: The CFPB's Proposed Rule to Curb Excessive Fees on Overdraft Loans by Very Large Banks and Close a Decades-Old Loophole\" (Jan 2024): https://files.consumerfinance.gov/f/documents/cfpb_overdraft-credit-very-large-financial-institutions_fact-sheet_2024-01.pdf\n- Federal Reserve Board, Regulation E final rule, 74 FR 59033 (Nov 17, 2009; compliance from Jul 1, 2010): https://www.govinfo.gov/content/pkg/FR-2009-11-17/pdf/E9-27474.pdf\n- Federal Reserve Board, \"Electronic Fund Transfers\" (Regulation E clarifications, Jun 4, 2010): https://www.federalregister.gov/documents/2010/06/04/2010-13280/electronic-fund-transfers\n- 12 CFR 1005.17, Requirements for overdraft services (eCFR, as of Dec 2026): https://www.ecfr.gov/current/title-12/part-1005/section-1005.17\n\nNo photos: the bed, phone, alert, fee slips, printouts and note are drawn for this video. The alert is an illustration of the CFPB's example (no real bank or account). The printouts are recreations quoting only the sources' own words. Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video.\n\nFor education only. Not financial advice.\n\n#overdraft #personalfinance #banking #money #debitcard",
+ "tags": [
+  "overdraft fees",
+  "overdraft fee",
+  "overdraft fees explained",
+  "overdraft APR",
+  "overdraft protection",
+  "opt out of overdraft",
+  "debit card overdraft",
+  "regulation e",
+  "cfpb overdraft",
+  "bank fees",
+  "checking account fees",
+  "17000 percent apr",
+  "personal finance",
+  "money tips"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Comisiones por sobregiro: $34 de comisión = 17,000% APR",
+   "summary": "En 2014, la CFPB halló que la mayoría de las comisiones por sobregiro con tarjeta de débito se cobraban en compras de $24 o menos, que la mayoría se pagaba en tres días y que la comisión mediana era de $34: como préstamo, unos 17,000% APR. En 2024 seguía por encima de 16,000% en los grandes bancos. Desde 2010 (Regulación E), un banco de EE. UU. no puede cobrarla en cajeros o compras únicas con débito si no aceptaste. Revisa si aceptaste y deja un pequeño colchón. No es asesoría financiera."
+  },
+  "pt": {
+   "title": "Tarifa de cheque especial: $34 de tarifa = 17,000% APR",
+   "summary": "Em 2014, a CFPB viu que a maioria das tarifas de saldo negativo no cartão de débito vinha de compras de $24 ou menos, que a maioria era paga em três dias e que a tarifa mediana era $34: como empréstimo, cerca de 17,000% APR. Em 2024, ainda passava de 16,000% nos grandes bancos. Desde 2010 (Regulamento E), um banco dos EUA só pode cobrá-la em saques e compras avulsas no débito se você aderiu. Confira se aderiu e mantenha uma pequena reserva. Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "ओवरड्राफ्ट फीस: $34 की फीस = 17,000% APR",
+   "summary": "2014 में CFPB ने पाया कि डेबिट कार्ड की ज़्यादातर ओवरड्राफ्ट फीस $24 या उससे कम की ख़रीद पर लगी, ज़्यादातर ओवरड्राफ्ट तीन दिन में चुका दिए गए और मीडियन फीस $34 थी: लोन के हिसाब से लगभग 17,000% APR. 2024 में बड़े बैंकों के लिए यह अब भी 16,000% से ऊपर था. 2010 से (Regulation E) अमेरिकी बैंक ATM या एक बार की डेबिट कार्ड ख़रीद पर यह फीस तभी ले सकता है जब आपने opt in किया हो. जाँचिए, ज़रूरत न हो तो opt out कीजिए और थोड़ा बफ़र रखिए. यह वित्तीय सलाह नहीं है."
+  },
+  "id": {
+   "title": "Biaya overdraft: biaya $34 = 17,000% APR",
+   "summary": "Pada 2014, CFPB menemukan sebagian besar biaya overdraft kartu debit terjadi pada pembelian $24 atau kurang, sebagian besar dilunasi dalam tiga hari, dan biaya mediannya $34: sebagai pinjaman, sekitar 17,000% APR. Pada 2024, di bank-bank besar masih di atas 16,000%. Sejak 2010 (Regulation E), bank AS tidak boleh mengenakannya pada ATM atau pembelian debit sekali bayar kecuali Anda opt in. Periksa, opt out bila tak perlu, dan sisakan sedikit dana cadangan. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Überziehungsgebühr: $34 Gebühr = 17,000% APR",
+   "summary": "2014 stellte die CFPB fest: Die meisten Überziehungsgebühren mit der Debitkarte fielen bei Käufen von $24 oder weniger an, die meisten Überziehungen waren in drei Tagen ausgeglichen, die mittlere Gebühr lag bei $34: als Kredit rund 17,000% APR. 2024 lag sie bei Großbanken immer noch über 16,000%. Seit 2010 (Regulation E) darf eine US-Bank sie bei Geldautomaten und einmaligen Debitkartenkäufen nur mit Ihrer Zustimmung (Opt-in) verlangen. Prüfen, bei Bedarf widerrufen, kleinen Puffer halten. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Frais de découvert : $34 de frais = 17,000% APR",
+   "summary": "En 2014, la CFPB a constaté que la plupart des frais de découvert par carte de débit portaient sur des achats de $24 ou moins, que la plupart des découverts étaient remboursés en trois jours et que les frais médians étaient de $34 : comme prêt, environ 17,000% APR. En 2024, c'était encore plus de 16,000% dans les grandes banques. Depuis 2010 (Regulation E), une banque américaine ne peut les facturer aux distributeurs ou sur un achat ponctuel par débit sans votre accord (opt-in). Vérifiez, retirez-le si besoin et gardez une petite réserve. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "17,000%",
+  "line": "How is a $34 fee a 17,000% loan?",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "A thirty-four dollar overdraft fee on a twenty-four dollar purchase, repaid in three days.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Priced as a loan, that's seventeen thousand percent APR.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The CFPB did that math in twenty fourteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most debit card overdraft fees hit purchases of twenty-four dollars or less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most overdrafts were repaid within three days.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The median fee was thirty-four dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That fee, every three days for a year? Over four thousand dollars to borrow twenty-four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-four, its big-bank math still topped sixteen thousand percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The fix many people miss:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "a bank can't charge that fee on ATM or one-time debit card purchases unless you opt in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So check if you opted in. Don't need it? Opt out.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep a small buffer, so twenty-four dollars never turns into...",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

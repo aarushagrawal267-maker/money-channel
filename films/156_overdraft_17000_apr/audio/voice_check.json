@@ -1,0 +1,86 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "A thirty-four dollar overdraft fee on a twenty-four dollar purchase, repaid in three days.",
+  " a $34 overdraft fee on a $24 purchase, repaid in three days."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "Priced as a loan, that's seventeen thousand percent APR.",
+  " Priced as a loan, that's 17,000% APR."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "The CFPB did that math in twenty fourteen.",
+  " The CFPB did that math in 2014."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Most debit card overdraft fees hit purchases of twenty-four dollars or less.",
+  " Most debit card overdraft fees hit purchases of $24 or less."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Most overdrafts were repaid within three days.",
+  " Most overdrafts were repaid within three days."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "The median fee was thirty-four dollars.",
+  " The median fee was $34."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "That fee, every three days for a year? Over four thousand dollars to borrow twenty-four.",
+  " That fee, every three days for a year, over $4,000 to borrow 24."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "In twenty twenty-four, its big-bank math still topped sixteen thousand percent.",
+  " In 2024, its big bank math still topped 16,000%."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "The fix many people miss:",
+  " The fix many people miss."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "a bank can't charge that fee on ATM or one-time debit card purchases unless you opt in.",
+  " A bank can't charge that fee on ATM or one-time debit card purchases unless you opt in."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "So check if you opted in. Don't need it? Opt out.",
+  " So check if you opted in, don't need it, opt out."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "Keep a small buffer, so twenty-four dollars never turns into...",
+  " Keep a small buffer so $24 never turns into..."
+ ]
+]

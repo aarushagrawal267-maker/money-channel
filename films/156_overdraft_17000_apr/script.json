@@ -1,0 +1,141 @@
+{
+ "title": "Overdraft Fees Explained: A $34 Fee Is 17,000% APR",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A $34 overdraft fee on a $24 purchase, repaid in three days.",
+     "spoken": "A thirty-four dollar overdraft fee on a twenty-four dollar purchase, repaid in three days.",
+     "hero": "frame 0, THE 2 A.M. ALERT: a phone face-up on a rumpled navy duvet at night, its lock screen glowing; where the clock would be, 17,000% APR; an alert card OVERDRAFT FEE (PURCHASE $24.00 / FEE $34.00 / REPAID IN 3 DAYS); above the phone the question HOW IS A $34 FEE / A 17,000% LOAN?; the alert's rows light on '$34', '$24', 'three days'",
+     "typed": "HOW IS A $34 FEE · A 17,000% LOAN? · 17,000% · APR · YOUR BANK · OVERDRAFT FEE · PURCHASE $24.00 · FEE $34.00 · REPAID IN 3 DAYS · ILLUSTRATION OF THE CFPB'S 2014 EXAMPLE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Priced as a loan, that's 17,000% APR.",
+     "spoken": "Priced as a loan, that's seventeen thousand percent APR.",
+     "hero": "the question fades and the arithmetic appears above the phone in light: $34 ÷ $24 × 365 ÷ 3 DAYS / ≈ 17,000% APR (lands on 'seventeen'); the lock-screen figure pulses",
+     "typed": "$34 ÷ $24 × 365 ÷ 3 DAYS · ≈ 17,000% APR · CFPB, JUL 31, 2014 · EXACT: 17,236%",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_study",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The CFPB did that math in 2014.",
+     "spoken": "The CFPB did that math in twenty fourteen.",
+     "hero": "a whip across the duvet to a printout lying in the lamp light: a recreation of the CFPB press release of JUL 31, 2014 (headline, date, grey body rows)",
+     "typed": "CONSUMER FINANCIAL PROTECTION BUREAU · PRESS RELEASE · JUL 31, 2014 · RECREATION · EXCERPTS, WORD FOR WORD",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Most debit card overdraft fees hit purchases of $24 or less.",
+     "spoken": "Most debit card overdraft fees hit purchases of twenty-four dollars or less.",
+     "hero": "on the printout, the real sentence: '$24 or less' is highlighted in yellow on 'twenty-four'",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "Most overdrafts were repaid within three days.",
+     "spoken": "Most overdrafts were repaid within three days.",
+     "hero": "the highlight runs on to 'repaid within three days.'",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "The median fee was $34.",
+     "spoken": "The median fee was thirty-four dollars.",
+     "hero": "the next real sentence: 'median overdraft fee' ... '$34.' highlighted; the camera pushes in",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_year",
+   "lines": [
+    {
+     "id": 7,
+     "text": "That fee, every three days for a year? Over $4,000 to borrow $24.",
+     "spoken": "That fee, every three days for a year? Over four thousand dollars to borrow twenty-four.",
+     "hero": "back at the phone: on the $24 purchase slip, $34 fee slips stack into a tower up the duvet (height to scale), one per three days for 365 days, a +$34 tag riding the newest; the camera rides up, $4,137 lands on 'four' ($?,??? before), then pulls back: the tower is 172 times the $24 slip ringed at its foot",
+     "typed": "+$34 · $4,137 · IN FEES, ON A $24 LOAN · 172 × THE $24: THE 17,000% APR · A YEAR OF · $34 FEES · 1 SLIP = 3 DAYS · TO SCALE · THE $24",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_2024",
+   "lines": [
+    {
+     "id": 8,
+     "text": "In 2024, its big-bank math still topped 16,000%.",
+     "spoken": "In twenty twenty-four, its big-bank math still topped sixteen thousand percent.",
+     "hero": "a whip to a second printout on the duvet: a recreation of the CFPB fact sheet (JAN 2024); in its real sentence '$35' (on 'big-bank'), 'less than $26' (on 'math') and 'over 16,000 percent.' (on 'sixteen') are highlighted",
+     "typed": "CFPB · FACT SHEET · JAN 2024 · RECREATION · EXCERPT, WORD FOR WORD · CFPB FACT SHEET, JAN 2024",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_fix",
+   "lines": [
+    {
+     "id": 9,
+     "text": "The fix many people miss:",
+     "spoken": "The fix many people miss:",
+     "hero": "a whip to a third printout: a recreation of Regulation E, 12 CFR 1005.17, date pill IN FORCE SINCE JUL 1, 2010",
+     "typed": "REGULATION E · 12 CFR 1005.17 · OVERDRAFT SERVICES · IN FORCE SINCE JUL 1, 2010 · RECREATION · EXCERPTS, WORD FOR WORD · eCFR, AS OF DEC 2026",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "a bank can't charge that fee on ATM or one-time debit card purchases unless you opt in.",
+     "spoken": "a bank can't charge that fee on ATM or one-time debit card purchases unless you opt in.",
+     "hero": "the rule's real words highlighted on cue: 'shall not assess a fee' (on 'charge'), 'ATM or one-time debit card transaction' (on 'ATM'), 'affirmative consent, or opt-in' (on 'opt in')",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "So check if you opted in. Don't need it? Opt out.",
+     "spoken": "So check if you opted in. Don't need it? Opt out.",
+     "hero": "the camera drops to the (f) paragraph and a yellow sticky note under the page: '(f) ... revoke consent at any time' highlighted on 'Opt out'; the note gets two red ticks: OPTED IN? CHECK / NOT NEEDED? OPT OUT; its footnote THE OPT-IN IS FOR ATM + ONE-TIME DEBIT CARD ONLY: NOT CHECKS OR AUTOPAY (CFPB, JUL 2014)",
+     "typed": "OPTED IN? CHECK · NOT NEEDED? OPT OUT · LEAVE A CUSHION · THE OPT-IN IS FOR ATM + ONE-TIME DEBIT CARD ONLY: · NOT CHECKS OR AUTOPAY (CFPB, JUL 2014)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "Keep a small buffer, so $24 never turns into...",
+     "spoken": "Keep a small buffer, so twenty-four dollars never turns into...",
+     "hero": "the third tick, LEAVE A CUSHION; then a whip back across the duvet to the phone, its lock screen as at frame 0: the loop",
+     "typed": "LEAVE A CUSHION",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "A $34 overdraft fee on a $24 purchase, repaid in three days: the CFPB's own example. CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/: 'Put in lending terms, if a consumer borrowed $24 for three days and paid the median overdraft fee of $34, such a loan would carry a 17,000 percent annual percentage rate (APR).' The phone alert on screen is an ILLUSTRATION of that example (labelled), not anyone's real record; no bank is named.",
+  "Priced as a loan, that's 17,000% APR: CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/ ('such a loan would carry a 17,000 percent annual percentage rate (APR)'). Arithmetic, re-checked in facts.py: $34 / $24 x 365 / 3 x 100 = 17,236%, which the CFPB rounds to 17,000% (asserted 17,000 <= 17,236 < 17,500). Shown: 17,000% APR, '$34 ÷ $24 × 365 ÷ 3 DAYS ≈ 17,000% APR', label 'CFPB, JUL 31, 2014 · EXACT: 17,236%'.",
+  "The CFPB did that math in 2014: CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/ (dated JUL 31, 2014; 'Put in lending terms ...'). The press-release printout on screen is a RECREATION (labelled) showing only real sentences word for word; the rest of the page is grey rows.",
+  "Most debit card overdraft fees hit purchases of $24 or less: CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/: 'the majority of debit card overdraft fees are incurred on transactions of $24 or less' (also the subhead 'Majority of Debit Card Overdraft Fees Incurred on Transactions of $24 or Less'). Behind it, CFPB 'Data Point: Checking account overdraft', July 2014, https://files.consumerfinance.gov/f/201407_cfpb_report_data-point_overdrafts.pdf: 'In the case of debit card transactions, the median amount that leads to an overdraft fee is $24'. 'Most' = the CFPB's 'majority'.",
+  "Most overdrafts were repaid within three days: CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/: 'the majority of overdrafts are repaid within three days'; 'More than half become positive within three days; and more than 75 percent become positive within a week.' CFPB 'Data Point: Checking account overdraft', July 2014, https://files.consumerfinance.gov/f/201407_cfpb_report_data-point_overdrafts.pdf: 'More than half of all episodes last three days or fewer'.",
+  "The median fee was $34: CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/: 'The median overdraft fee at the banks studied was $34.' (a set of large banks supervised by the CFPB).",
+  "That fee, every three days for a year? Over $4,000 to borrow $24: our arithmetic on the CFPB's example (asserted in facts.py): 365 / 3 = 121.67 three-day periods; $34 x 121.67 = $4,136.67 (shown $4,137, said 'over four thousand dollars'); $4,136.67 / $24 = 172.4 times the loan = 17,236% (the CFPB's 17,000% APR is exactly this annualisation, rounded). TRUE SCALE on screen: the fee tower is 121 full $34 slips plus two thirds of one, each slip's height proportional to dollars (4 world px per $1), standing on the $24 slip drawn at the same scale (96 px vs 16,547 px); labels $4,137 IN FEES, ON A $24 LOAN and 172 × THE $24: THE 17,000% APR (172.4 asserted).",
+  "In 2024, its big-bank math still topped 16,000%: CFPB 'Fact Sheet: The CFPB's Proposed Rule to Curb Excessive Fees on Overdraft Loans by Very Large Banks and Close a Decades-Old Loophole', January 2024, https://files.consumerfinance.gov/f/documents/cfpb_overdraft-credit-very-large-financial-institutions_fact-sheet_2024-01.pdf: 'Large banks typically charge $35 for an overdraft loan today, even though the majority of consumers' debit card overdrafts are for less than $26 and are repaid within three days—translating to pricing in annual percentage rate (APR) terms of over 16,000 percent.' Check: $35 / $26 x 365 / 3 = 16,378% (> 16,000, asserted). The brief's lead said 'average overdraft about $26': CHANGED, the fact sheet says the majority are for LESS THAN $26 (no average is given). The fact sheet is about a proposed rule; the film does not mention that rule or its status. Shown: recreation of the fact sheet (labelled, date pill JAN 2024) with the real sentence highlighted (one omission marked '...').",
+  "The fix many people miss: the Regulation E opt-in rule. Federal Reserve Board final rule, Regulation E (Electronic Fund Transfers), 74 FR 59033, Nov 17, 2009 (effective Jan 19, 2010; mandatory compliance July 1, 2010), https://www.govinfo.gov/content/pkg/FR-2009-11-17/pdf/E9-27474.pdf: 'The final rule limits the ability of a financial institution to assess an overdraft fee for paying automated teller machine (ATM) and one-time debit card transactions that overdraw a consumer's account, unless the consumer affirmatively consents, or opts in'; 'mandatory compliance date of July 1, 2010'. Federal Reserve Board rule 'Electronic Fund Transfers', 75 FR 31665, Jun 4, 2010, https://www.federalregister.gov/documents/2010/06/04/2010-13280/electronic-fund-transfers (read via the Federal Register API and https://www.govinfo.gov/content/pkg/FR-2010-06-04/pdf/2010-13280.pdf) (the brief's lead; clarifications; 'mandatory compliance date of July 1, 2010'). On screen: 'IN FORCE SINCE JUL 1, 2010' (accounts opened before then: no such fee from Aug 15, 2010 without consent, 12 CFR 1005.17(c)(1)). The year is shown, not spoken (story time only moves forward after the cold open).",
+  "A bank can't charge that fee on ATM or one-time debit card purchases unless you opt in: 12 CFR 1005.17 'Requirements for overdraft services' (eCFR, version as of Dec 1, 2026), https://www.ecfr.gov/current/title-12/part-1005/section-1005.17, (b)(1): 'a financial institution holding a consumer's account shall not assess a fee or charge on a consumer's account for paying an ATM or one-time debit card transaction pursuant to the institution's overdraft service, unless the institution: ... (iii) Obtains the consumer's affirmative consent, or opt-in'. The regulation printout on screen is a RECREATION (labelled) of these real words. Note shown: opting in does not apply to checks or automatic (ACH) payments: CFPB press release 'CFPB Finds Small Debit Purchases Lead to Expensive Overdraft Charges', Jul 31, 2014, https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/ ('Opting in for overdraft coverage does not apply to checks or automated payments'); 12 CFR 1005.17(b)(2).",
+  "So check if you opted in. Don't need it? Opt out: 12 CFR 1005.17 'Requirements for overdraft services' (eCFR, version as of Dec 1, 2026), https://www.ecfr.gov/current/title-12/part-1005/section-1005.17, (f): 'A consumer may also revoke consent at any time in the manner made available to the consumer for providing consent.' The channel's lesson; for education only, not financial advice (on screen and in the description).",
+  "Keep a small buffer, so $24 never turns into...: the channel's lesson (a cushion in the account; the CFPB press release: overdrafts 'impose heavy costs on consumers who have low account balances and no cushion for error', Director Richard Cordray, Jul 31, 2014). The line loops into line 1.",
+  "Not used: the 2014 figures on opted-in accounts (about $260 a year in overdraft and NSF fees vs just over $35; 18% overdraft more than ten times a year); the 2024 fact sheet's savings estimates, enforcement cases and the proposed rule (the brief: do not claim its current status)."
+ ]
+}

@@ -1,0 +1,116 @@
+{
+  "total_duration": 42.509,
+  "lead_in": 0.3,
+  "tail_out": 0.9,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "A $34 overdraft fee on a $24 purchase, repaid in three days.",
+      "vo": "A thirty-four dollar overdraft fee on a twenty-four dollar purchase, repaid in three days.",
+      "start": 0.3,
+      "end": 4.756,
+      "duration": 4.456
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "Priced as a loan, that's 17,000% APR.",
+      "vo": "Priced as a loan, that's seventeen thousand percent APR.",
+      "start": 5.056,
+      "end": 8.562,
+      "duration": 3.506
+    },
+    {
+      "id": 3,
+      "scene": "T02_study",
+      "caption": "The CFPB did that math in 2014.",
+      "vo": "The CFPB did that math in twenty fourteen.",
+      "start": 8.962,
+      "end": 11.104,
+      "duration": 2.142
+    },
+    {
+      "id": 4,
+      "scene": "T02_study",
+      "caption": "Most debit card overdraft fees hit purchases of $24 or less.",
+      "vo": "Most debit card overdraft fees hit purchases of twenty-four dollars or less.",
+      "start": 11.404,
+      "end": 15.025,
+      "duration": 3.621
+    },
+    {
+      "id": 5,
+      "scene": "T02_study",
+      "caption": "Most overdrafts were repaid within three days.",
+      "vo": "Most overdrafts were repaid within three days.",
+      "start": 15.275,
+      "end": 17.598,
+      "duration": 2.323
+    },
+    {
+      "id": 6,
+      "scene": "T02_study",
+      "caption": "The median fee was $34.",
+      "vo": "The median fee was thirty-four dollars.",
+      "start": 17.848,
+      "end": 19.739,
+      "duration": 1.891
+    },
+    {
+      "id": 7,
+      "scene": "T03_year",
+      "caption": "That fee, every three days for a year? Over $4,000 to borrow $24.",
+      "vo": "That fee, every three days for a year? Over four thousand dollars to borrow twenty-four.",
+      "start": 20.139,
+      "end": 24.494,
+      "duration": 4.356
+    },
+    {
+      "id": 8,
+      "scene": "T04_2024",
+      "caption": "In 2024, its big-bank math still topped 16,000%.",
+      "vo": "In twenty twenty-four, its big-bank math still topped sixteen thousand percent.",
+      "start": 24.894,
+      "end": 28.542,
+      "duration": 3.648
+    },
+    {
+      "id": 9,
+      "scene": "T05_fix",
+      "caption": "The fix many people miss:",
+      "vo": "The fix many people miss:",
+      "start": 28.992,
+      "end": 30.446,
+      "duration": 1.454
+    },
+    {
+      "id": 10,
+      "scene": "T05_fix",
+      "caption": "a bank can't charge that fee on ATM or one-time debit card purchases unless you opt in.",
+      "vo": "a bank can't charge that fee on ATM or one-time debit card purchases unless you opt in.",
+      "start": 30.596,
+      "end": 34.938,
+      "duration": 4.342
+    },
+    {
+      "id": 11,
+      "scene": "T05_fix",
+      "caption": "So check if you opted in. Don't need it? Opt out.",
+      "vo": "So check if you opted in. Don't need it? Opt out.",
+      "start": 35.288,
+      "end": 38.251,
+      "duration": 2.963
+    },
+    {
+      "id": 12,
+      "scene": "T05_fix",
+      "caption": "Keep a small buffer, so $24 never turns into...",
+      "vo": "Keep a small buffer, so twenty-four dollars never turns into...",
+      "start": 38.551,
+      "end": 41.609,
+      "duration": 3.058
+    }
+  ]
+}
