@@ -149,143 +149,143 @@
      "id": 18,
      "text": "The idea: give every bank account an address, a bit like an email.",
      "spoken": "The idea: give every bank account an address, a bit like an email.",
-     "hero": "2A: an exchange directory card (RECREATION, generic) slides into a chrome holder on 'address'",
-     "typed": "AN EXAMPLE ADDRESS · RECREATION",
+     "hero": "position 2A: THE DIRECTORY CARD (RECREATION, generic) hangs over a chrome holder and drops in on 'address'; a cord runs to a jack, A BANK ACCOUNT, which lights",
+     "typed": "THE IDEA · ONE ADDRESS PER ACCOUNT · VIRTUAL ADDRESS · RECREATION · A BANK ACCOUNT · VIRTUAL ADDRESSES: · PIB · 24 MAR 2025 · AN EXAMPLE ADDRESS, NOT A REAL ONE",
      "gap_after": 0.78
     },
     {
      "id": 19,
      "text": "Something like name@bank: a UPI ID.",
      "spoken": "Something like name at bank: a U-P-I I-D.",
-     "hero": "2A: name@bank typed on the card; '@bank' lights green on 'I-D'",
-     "typed": "name@bank",
+     "hero": "2A: name@bank types on the card as it is spoken; '@bank' turns green and UPI ID lights on 'I-D'",
+     "typed": "name@bank · UPI ID · \"A UNIQUE VIRTUAL ID\" · IMF · 25 JUN 2025",
      "gap_after": 0.98
     },
     {
      "id": 20,
      "text": "Any app can pay any address, at any bank.",
      "spoken": "Any app can pay any address, at any bank.",
-     "hero": "2B: the patchboard: generic APP plugs left, BANK jacks right, 1F's NPCI switch between; cords patch any app to any bank",
-     "typed": "APP · BANK",
+     "hero": "position 2B: the patchboard: 1F's NPCI switch, five APP plugs corded in, six BANK jacks; three calls put through, app to bank, on 'pay' / 'any address' / 'any bank'",
+     "typed": "ANY TO ANY · THE SHARED SWITCH · NPCI · APP · BANK · GENERIC APPS AND BANKS · IMF FINTECH NOTE 2025/004 · 25 JUN 2025",
      "gap_after": 0.78
     },
     {
      "id": 21,
      "text": "You can push money to someone, or send a request that they approve.",
      "spoken": "You can push money to someone, or send a request that they approve.",
-     "hero": "2B: PAY (push) and REQUEST -> APPROVE (pull) as two green arrows",
-     "typed": "PAY · REQUEST · APPROVE",
+     "hero": "2B: PAY · PUSH: payer -> payee on 'push'; REQUEST · APPROVE · PULL: a request back on 'request', a tick and the money on 'approve'",
+     "typed": "PAY · PUSH · PAYER · PAYEE · REQUEST · APPROVE · PULL · \"PUSH (PAY) AND PULL (RECEIVE)\"",
      "gap_after": 0.78
     },
     {
      "id": 22,
      "text": "The IMF's word for it: interoperability.",
      "spoken": "The I-M-F's word for it: interoperability.",
-     "hero": "2B: a plate INTEROPERABLE · IMF FINTECH NOTE 2025/004 (25 JUN 2025)",
-     "typed": "INTEROPERABLE · IMF FINTECH NOTE 2025/004 · 25 JUN 2025",
+     "hero": "2B: the plate INTEROPERABLE lights on 'interoperability'",
+     "typed": "INTEROPERABLE",
      "gap_after": 0.98
     },
     {
      "id": 23,
      "text": "The money doesn't sit in the app. It stays in your bank account.",
      "spoken": "The money doesn't sit in the app. It stays in your bank account.",
-     "hero": "2C: a bank jack whose balance lamps stay in the bank; the app is only a cord",
-     "typed": "THE MONEY STAYS HERE",
+     "hero": "position 2C: one APP plate corded to a BANK jack whose ivory lamps are the money; THE APP HOLDS NO MONEY on 'app'; THE MONEY STAYS HERE, ringed, on 'stays'",
+     "typed": "WHERE THE MONEY SITS · APP · BANK · THE APP HOLDS NO MONEY · THE MONEY STAYS HERE · \"FUNDS REMAIN IN USERS' BANK ACCOUNTS\" · IMF · 25 JUN 2025 · PIB · 24 MAR 2025",
      "gap_after": 0.78
     },
     {
      "id": 24,
      "text": "And one app can reach several of your bank accounts.",
      "spoken": "And one app can reach several of your bank accounts.",
-     "hero": "2C: one app plug, three cords to three bank jacks",
-     "typed": "THREE ACCOUNTS",
+     "hero": "2C: two more cords run from the app to two more bank jacks on 'several'",
+     "typed": "ONE APP, MANY ACCOUNTS",
      "gap_after": 0.98
     },
     {
      "id": 25,
      "text": "Each payment needs your phone and your PIN: two-factor authentication.",
      "spoken": "Each payment needs your phone and your PIN: two factor authentication.",
-     "hero": "2C: TWO FACTORS: a generic phone outline + a PIN pad (RECREATION), each lighting",
-     "typed": "TWO FACTORS · RECREATION",
+     "hero": "2C: TWO FACTORS: a generic phone outline lights on 'phone', PIN dots fill on 'PIN' (RECREATIONS)",
+     "typed": "TWO FACTORS · 1 · THE PHONE · 2 · THE PIN · RECREATION · A GENERIC PHONE AND PIN PAD · PIB RESEARCH · 24 AUG 2026",
      "gap_after": 0.78
     },
     {
      "id": 26,
      "text": "Or skip the address, and scan a QR code.",
      "spoken": "Or skip the address, and scan a Q-R code.",
-     "hero": "2D: a QR sticker (RECREATION / EXAMPLE, generic pattern, not scannable)",
-     "typed": "QR · EXAMPLE · RECREATION",
+     "hero": "position 2D (four quarters, each lit on its word): a QR sticker (EXAMPLE, not scannable) is scanned on 'scan'",
+     "typed": "EXAMPLE · SCAN TO PAY · EXAMPLE · NOT A REAL CODE · RECREATION · QR PAYMENTS: PIB, MAR 2025",
      "gap_after": 0.98
     },
     {
      "id": 27,
      "text": "Underneath, it runs on IMPS, the faster system the banks already had.",
      "spoken": "Underneath, it runs on I-M-P-S, the faster system the banks already had.",
-     "hero": "2D: 1E's IMPS rail returns as a small dial: BUILT OVER IMPS (IMF 2025)",
-     "typed": "BUILT OVER IMPS · IMF · 25 JUN 2025",
+     "hero": "2D: 1E's 24-hour clock returns small; the layers UPI over IMPS; BUILT OVER IMPS lights on 'I-M-P-S'",
+     "typed": "IMPS · UPI · BUILT OVER IMPS · IMF FINTECH NOTE · 25 JUN 2025",
      "gap_after": 0.78
     },
     {
      "id": 28,
      "text": "It's one layer of what's called India Stack: identity, payments and data.",
      "spoken": "It's one layer of what's called India Stack: identity, payments and data.",
-     "hero": "2D: INDIA STACK as three stacked strips IDENTITY (AADHAAR) · PAYMENTS (UPI) · DATA (IMF WP 23/78)",
-     "typed": "INDIA STACK · IDENTITY (AADHAAR) · PAYMENTS (UPI) · DATA · IMF WORKING PAPER 23/78",
+     "hero": "2D: INDIA STACK: three stacked strips; PAYMENTS · UPI on 'layer' (ringed), IDENTITY · AADHAAR on 'identity', DATA · DIGILOCKER on 'data'",
+     "typed": "INDIA STACK · IMF WP 23/78 · 31 MAR 2023 · DATA · DIGILOCKER · PAYMENTS · UPI · IDENTITY · AADHAAR",
      "gap_after": 0.78
     },
     {
      "id": 29,
      "text": "Today, an Aadhaar face check can even help you set your PIN.",
      "spoken": "Today, an Aadhaar face check can even help you set your PIN.",
-     "hero": "2D: a face outline (no person) -> PIN (PIB 24 AUG 2026: 2025)",
-     "typed": "FACE CHECK · PIN · PIB · 24 AUG 2026",
+     "hero": "2D: a face outline (no person) locks on on 'face', an arrow, PIN dots fill on 'PIN'",
+     "typed": "FACE AUTHENTICATION · 2025 · SETTING THE PIN · PIB · 24 AUG 2026 · AN OUTLINE, NOT A PERSON",
      "gap_after": 0.98
     },
     {
      "id": 30,
      "text": "A pilot began on 11 April 2016, with 21 banks.",
      "spoken": "A pilot began on the eleventh of April, twenty sixteen, with twenty-one banks.",
-     "hero": "2E: the launch strips: PILOT · 11 APR 2016 · 21 BANKS; 21 bank jacks light on 'twenty-one'",
-     "typed": "PILOT · 11 APR 2016 · 21 BANKS",
+     "hero": "position 2E: PILOT · 11 APR 2016 lights on 'eleventh'; 21 bank jacks light and 21 lands on 'twenty-one'",
+     "typed": "THE LAUNCH · 2016 · PILOT · 11 APR 2016 · 21 · BANKS · ONE JACK = ONE BANK · PILOT: PIB · 24 AUG 2026 · NEWS ON AIR · 1 MAY 2026",
      "gap_after": 0.78
     },
     {
      "id": 31,
      "text": "It opened to the public on 25 August 2016.",
      "spoken": "It opened to the public on the twenty-fifth of August.",
-     "hero": "2E: PUBLIC · 25 AUG 2016",
-     "typed": "PUBLIC · 25 AUG 2016",
+     "hero": "2E: PUBLIC · 25 AUG 2016 lights on 'twenty-fifth'",
+     "typed": "PUBLIC · 25 AUG 2016 · PUBLIC: NPCI, AS REPORTED BY PTI · 25 AUG 2016",
      "gap_after": 0.78
     },
     {
      "id": 32,
      "text": "In its first month: about 90,000 payments, as reported.",
      "spoken": "In its first month: about ninety thousand payments, as reported.",
-     "hero": "2E: FIRST MONTH ≈ 90,000 (REPORTED, APPROXIMATE) as a short lamp row (one lamp = 10,000); the board barely glows",
-     "typed": "FIRST MONTH · ≈ 90,000 · REPORTED · APPROXIMATE",
+     "hero": "2E: the debut month: 9 lamps (one lamp = 10,000 payments) and ≈ 90,000 on 'ninety'; ≈ 9 SECONDS OF UPI TODAY on 'payments'; the board barely glows",
+     "typed": "THE DEBUT MONTH · AUG 2016 · ONE LAMP = 10,000 PAYMENTS · ≈ 90,000 · PAYMENTS · REPORTED, APPROXIMATE · MINISTRY OF FINANCE, AS REPORTED · BUSINESS TODAY · 24 AUG 2026 · ≈ 9 SECONDS OF UPI TODAY · AT NOV 2026'S AVERAGE RATE",
      "gap_after": 0.98
     },
     {
      "id": 33,
      "text": "Eleven days after the launch, on 5 September, Jio switched on.",
      "spoken": "Eleven days after the launch, on the fifth of September, Jio switched on.",
-     "hero": "2F: a calendar strip 25 AUG -> 5 SEP 2016 = 11 DAYS; JIO SERVICES FROM 5 SEP 2016 (RIL, 2 SEP 2016)",
-     "typed": "11 DAYS · 5 SEP 2016 · RIL MEDIA RELEASE · 2 SEP 2016",
+     "hero": "position 2F: a calendar strip 25 AUG -> 5 SEP 2016: day lamps run on 'Eleven days', 11 DAYS lands; 5 SEP turns green on 'fifth'; JIO SERVICES BEGIN on 'Jio'",
+     "typed": "AUG 2016 · SEP 2016 · 11 DAYS · UPI LIVE · NPCI · 25 AUG 2016 · JIO SERVICES BEGIN · RIL MEDIA RELEASE · 2 SEP 2016",
      "gap_after": 0.78
     },
     {
      "id": 34,
      "text": "The IMF says a new network's entry that year cut the cost of mobile data by 90%.",
      "spoken": "The I-M-F says a new network's entry that year cut the cost of mobile data by ninety percent.",
-     "hero": "2F: mobile data cost −90% as a lamp bar 10 -> 1 (IMF WP 23/78)",
-     "typed": "MOBILE DATA COST −90% · IMF WORKING PAPER 23/78 · 31 MAR 2023",
+     "hero": "2F: MOBILE DATA COST: ten ivory lamps, nine go dark on 'ninety'; −90% lands",
+     "typed": "MOBILE DATA COST · −90% · IMF: AFTER A NEW OPERATOR ARRIVED, 2016 · ONE LAMP = A TENTH OF THE EARLIER COST · IMF WORKING PAPER 23/78 · 31 MAR 2023",
      "gap_after": 0.98
     },
     {
      "id": 35,
      "text": "Then came 8 November 2016.",
      "spoken": "Then came the eighth of November, twenty sixteen.",
-     "hero": "2F: the date plate 8 NOV 2016 lights on 'eighth' (the open loop); arrow out left",
+     "hero": "2F: the plate ? -> 8 NOV 2016 on 'eighth' (the open loop); the green arrow out left (the turn: U2, J3)",
      "typed": "8 NOV 2016",
      "gap_after": 2.8
     }
@@ -298,63 +298,63 @@
      "id": 36,
      "text": "Notes worth nearly 86% of the cash in circulation stopped being legal tender.",
      "spoken": "Notes worth nearly eighty-six percent of the cash in circulation stopped being legal tender.",
-     "hero": "3A: a 10 x 10 block of ivory lamps (the value of notes in circulation): 86 go dark at once on 'eighty-six'; a breaker trips",
-     "typed": "≈ 86% · 8 NOV 2016 · RBI ANNUAL REPORT 2016-17 · 30 AUG 2017",
+     "hero": "position 3A: a breaker trips and 86 of 100 ivory lamps (the value of all notes) go dark on 'eighty-six'; ≈ 86% lands; the board's glow steps up",
+     "typed": "THE SHOCK · ALL NOTES, BY VALUE · ON · OFF · 8 NOV 2016 · ≈ 86% · OF ALL NOTES, BY VALUE · NO LONGER LEGAL TENDER · RBI ANNUAL REPORT 2016-17 · 30 AUG 2017 · ONE LAMP = 1% OF ALL NOTES, BY VALUE",
      "gap_after": 0.78
     },
     {
      "id": 37,
      "text": "It was called demonetisation.",
      "spoken": "It was called demonetisation.",
-     "hero": "3A: the block holds dark; the word as a plain label at most",
-     "typed": "",
+     "hero": "3A: DEMONETISATION as a plain label on its word",
+     "typed": "DEMONETISATION",
      "gap_after": 0.98
     },
     {
      "id": 38,
      "text": "That month, India had about 15.9 lakh card machines.",
      "spoken": "That month, India had about fifteen point nine lakh card machines.",
-     "hero": "3B: 15.9 LAKH CARD MACHINES · NOV 2016 on 1B's scale (15.9 lamps, tiny)",
-     "typed": "15.9 LAKH · CARD MACHINES · NOV 2016 · ONE LAMP = 1 LAKH",
+     "hero": "position 3B: 1B's field, the same scale: 15.9 lamps light in its corner on 'fifteen', ringed; the whole field = 88.6 crore QR codes (Sep 2026); P02 a card at a terminal",
+     "typed": "ONE LAMP = 1 LAKH · THE SAME SCALE · 15.9 LAKH · CARD MACHINES · NOV 2016 · RBI BULLETIN · 10 JAN 2017 · A CARD AT A TERMINAL · PHOTO: RAWPIXEL.COM · CC0 · THE WHOLE FIELD: 88.6 CRORE QR CODES · SEP 2026",
      "gap_after": 0.98
     },
     {
      "id": 39,
      "text": "The IMF says the shock pushed many people to try digital payments.",
      "spoken": "The I-M-F says the shock pushed many people to try digital payments.",
-     "hero": "3C: the IMF's own words on a typed card (RECREATION of a quote), highlighted",
-     "typed": "\"SHARPLY INCREASED DEMAND FOR NON-CASH PAYMENT FORMS\" · IMF · 25 JUN 2025",
+     "hero": "position 3C: two typed cards (RECREATIONS of the IMF note's own words): its sentence on the shock highlighted line by line from 'shock'",
+     "typed": "IN THE IMF'S OWN WORDS · IMF FINTECH NOTE 2025/004 · \"THE NOVEMBER 2016 DEMONETIZATION SHOCK SHARPLY INCREASED DEMAND FOR NON-CASH PAYMENT FORMS\" · RECREATION · 25 JUN 2025",
      "gap_after": 0.78
     },
     {
      "id": 40,
      "text": "And more and more of them chose UPI, the one that worked across banks.",
      "spoken": "And more and more of them chose U-P-I, the one that worked across banks.",
-     "hero": "3C: the second quote highlighted",
-     "typed": "\"INCREASINGLY CHOSE INTEROPERABLE UPI\"",
+     "hero": "3C: the research's summary in plain type on 'chose'; the note's title, 'The Value of Interoperability' highlighted on 'worked'",
+     "typed": "THE NOTE'S TITLE · \"GROWING RETAIL DIGITAL PAYMENTS: THE VALUE OF INTEROPERABILITY\" · IMF, IN SUMMARY: SAMPLED USERS INCREASINGLY CHOSE INTEROPERABLE UPI",
      "gap_after": 0.78
     },
     {
      "id": 41,
      "text": "UPI went from about 3 lakh payments in November to about 20 lakh in December, as reported.",
      "spoken": "U-P-I went from about three lakh payments in November to about twenty lakh in December, as reported.",
-     "hero": "3D: THE JUMP (ONE LAMP = 1 LAKH, REPORTED, APPROXIMATE): lamp columns ≈ 3 LAKH (NOV 2016), ≈ 20 LAKH (DEC)",
-     "typed": "≈ 3 LAKH · NOV 2016 · ≈ 20 LAKH · DEC 2016 · REPORTED · APPROXIMATE",
+     "hero": "position 3D: THE JUMP: three lamp columns of one scale (ONE LAMP = 1 LAKH PAYMENTS A MONTH): ≈ 3 LAKH (NOV 2016) on 'three', ≈ 20 LAKH (DEC) on 'twenty'; REPORTED · APPROXIMATE",
+     "typed": "≈ 3 LAKH · NOV 2016 · ≈ 20 LAKH · DEC 2016 · THE JUMP · UPI PAYMENTS A MONTH · REPORTED · APPROXIMATE · PRESS REPORTS OF JAN-FEB 2017 · CITING NPCI AND RBI DATA · OUTLETS DIFFER · ONE LAMP = 1 LAKH PAYMENTS A MONTH · ONE SCALE · REPORTED, APPROXIMATE",
      "gap_after": 0.78
     },
     {
      "id": 42,
      "text": "That December, a government app called BHIM arrived.",
      "spoken": "That December, a government app called Bheem arrived.",
-     "hero": "3D: BHIM APP · DEC 2016 (PIB) as a plain strip (no logo)",
-     "typed": "BHIM APP · DEC 2016 · PIB",
+     "hero": "3D: BHIM APP · LAUNCHED DEC 2016 (plain strip, no logo) lights on 'Bheem'",
+     "typed": "BHIM APP · LAUNCHED DEC 2016 · PIB RESEARCH · 24 AUG 2026 · PLAIN TYPE, NO LOGO",
      "gap_after": 0.78
     },
     {
      "id": 43,
      "text": "By January 2017: about 42 lakh.",
      "spoken": "By January twenty seventeen: about forty-two lakh.",
-     "hero": "3D: ≈ 42 LAKH (JAN 2017) column; the board's glow rises",
+     "hero": "3D: ≈ 42 LAKH (JAN 2017) column on 'forty-two'; the board's glow rises",
      "typed": "≈ 42 LAKH · JAN 2017",
      "gap_after": 0.98
     },
@@ -362,40 +362,40 @@
      "id": 44,
      "text": "Cheap data, a phone, and one address for every bank.",
      "spoken": "Cheap data, a phone, and one address for every bank.",
-     "hero": "3E: three strips light: CHEAP DATA −90% · A PHONE · ONE ADDRESS",
-     "typed": "CHEAP DATA −90% · A PHONE · ONE ADDRESS",
+     "hero": "position 3E: THE SPARK: three strips light on their words: CHEAP DATA (2F's lamps), A PHONE (2C's phone), ONE ADDRESS (2A's card)",
+     "typed": "THE SPARK · 2016 · CHEAP DATA · −90% (IMF) · A PHONE · TWO FACTORS · ONE ADDRESS · ANY APP, ANY BANK · name@bank · FROM CHAPTER II · IMF WORKING PAPER 23/78 · 31 MAR 2023",
      "gap_after": 0.98
     },
     {
      "id": 45,
      "text": "Then a rule made it free for shops too.",
      "spoken": "Then a rule made it free for shops too.",
-     "hero": "3F: the fee plates UPI ≤ 0.3% and DEBIT CARDS ≤ 0.9% laid out",
-     "typed": "MDR",
+     "hero": "position 3F: THE RULE: the shop fee's plates laid out with ? (before 2020 / from 1 Jan 2020); the header lights on 'rule'",
+     "typed": "THE RULE · THE FEE A SHOP PAYS (MDR) · BEFORE 2020 · FROM 1 JAN 2020 · UPI ≤ ?% · DEBIT CARDS ≤ ?% · UPI · ? · RUPAY DEBIT · ?",
      "gap_after": 0.78
     },
     {
      "id": 46,
      "text": "From January 2020, the law set the shop fee on UPI and RuPay debit cards to zero.",
      "spoken": "From January twenty twenty, the law set the shop fee on U-P-I and Roo-pay debit cards to zero.",
-     "hero": "3F: both struck to ZERO · FROM 1 JAN 2020 · PSS ACT S.10A, IT ACT S.269SU (PIB 24 MAR 2025)",
-     "typed": "ZERO · FROM 1 JAN 2020 · PSS ACT S.10A · IT ACT S.269SU · PIB · 24 MAR 2025",
+     "hero": "3F: FROM 1 JAN 2020 lights on 'January', the law on 'law'; UPI · ZERO and RUPAY DEBIT · ZERO land on 'zero'",
+     "typed": "UPI · ZERO · RUPAY DEBIT · ZERO · BY LAW: PAYMENT AND SETTLEMENT SYSTEMS ACT S.10A · INCOME-TAX ACT S.269SU · PIB / MINISTRY OF FINANCE · 24 MAR 2025",
      "gap_after": 0.78
     },
     {
      "id": 47,
      "text": "That fee, the MDR, had been up to 0.3% on UPI, and up to 0.9% on debit cards.",
      "spoken": "That fee, the M-D-R, had been up to point three percent on U-P-I, and up to point nine percent on debit cards.",
-     "hero": "3F: the old caps light: 0.3% (UPI) and 0.9% (debit cards)",
-     "typed": "UPI ≤ 0.3% · DEBIT CARDS ≤ 0.9%",
+     "hero": "3F: the old caps land: UPI ≤ 0.3% on 'point three' (struck through), DEBIT CARDS ≤ 0.9% on 'point nine'; other debit cards keep their cap",
+     "typed": "UPI ≤ 0.3% · DEBIT CARDS ≤ 0.9% · OTHER DEBIT CARDS: STILL UP TO 0.9% · NPCI, 2026",
      "gap_after": 0.98
     },
     {
      "id": 48,
      "text": "Free to pay. Free to accept. So how fast can a free thing grow?",
      "spoken": "Free to pay. Free to accept. So how fast can a free thing grow?",
-     "hero": "3F: PAYER ₹0 and SHOP ₹0 with green ticks; a green ? on 'grow'; arrow out right",
-     "typed": "PAYER ₹0 · SHOP ₹0",
+     "hero": "3F: PAYER ₹0 and SHOP ₹0 with green ticks on 'pay' / 'accept'; IV · THE CURVE on 'fast'; a green ? on 'grow'; the arrow out right (the turn: U3, J4)",
+     "typed": "PAYER · ₹0 · SHOP · ₹0 · PAYER: PAYMENTS COUNCIL OF INDIA · 7 AUG 2026 · IV · THE CURVE · ?",
      "gap_after": 2.8
     }
    ]

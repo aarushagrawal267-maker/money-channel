@@ -15,7 +15,7 @@
   },
   {
    "id": "P02",
-   "what": "A card held to a card terminal (no person identifiable): 1D, card transactions per person",
+   "what": "A card held to a card terminal (a stock photo, not India-specific; no person identifiable; a card network's logo shows only in the real photo): 3B, the 15.9 lakh card machines of November 2016",
    "kind": "photo",
    "file": "P02_credit_card_tap_terminal_hand.jpg",
    "asset": "credit_card_tap_terminal_hand",
@@ -72,6 +72,36 @@
    "id": "R0b",
    "what": "The units and explainers: lamp fields where ONE LAMP = one stated unit (1% of digital payments; 1 lakh card machines or QR codes; 10 crore debit-card uses; one card transaction a person), lit to the research's figures; the board's flickering lamps (a picture of how busy the exchange is, not data); a call meter counting payments since the film began at November 2026's average rate (a clock); 24-hour exchange clocks (NEFT's batch dots are an ILLUSTRATION, times not to scale; UPI's 6.4 hours to scale); a switch with generic APP plugs and BANK jacks (no real app or bank)",
    "where": "chapter 1 (1A-1F) and later chapters"
+  },
+  {
+   "id": "R2a",
+   "what": "An exchange directory card in a chrome holder, typed in mono with the generic example address name@bank (not a real UPI ID), marked RECREATION; a small copy of it in 3E",
+   "where": "2A, 3E"
+  },
+  {
+   "id": "R2b",
+   "what": "A generic QR sticker: a random module pattern crossed by a band printed EXAMPLE, so it is not a real or scannable code; marked EXAMPLE / RECREATION",
+   "where": "2D"
+  },
+  {
+   "id": "R2c",
+   "what": "A generic phone outline (no brand, no app screen, only a lamp) and a generic PIN pad with PIN dots (no real PIN), marked RECREATION",
+   "where": "2C, 2D (PIN dots), 3E (small phone)"
+  },
+  {
+   "id": "R2d",
+   "what": "A generic face outline (head and shoulders, no features: no real person) with lock-on corner marks, for Aadhaar-based face authentication",
+   "where": "2D"
+  },
+  {
+   "id": "R3a",
+   "what": "Two typed quote cards with the IMF Fintech Note 2025/004's own words (its sentence on the November 2016 demonetization shock and its title), word for word, marked RECREATION and dated 25 Jun 2025; the research's summary of its finding is in plain type, not quoted",
+   "where": "3C"
+  },
+  {
+   "id": "R2e",
+   "what": "The explainers of chapters II-III: the patchboard (generic APP plugs and BANK jacks, lit routes), the push / pull diagram, the India Stack strips, the launch jacks (one jack = one bank), lamp units (one lamp = 10,000 payments; a tenth of the 2016 data cost; 1% of all notes by value; 1 lakh card machines; 1 lakh payments a month), a calendar strip, a breaker on a fuse panel, the fee plates; all lit to the research's figures",
+   "where": "2A-3F"
   }
  ]
 }

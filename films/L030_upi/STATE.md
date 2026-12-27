@@ -1,6 +1,6 @@
 # L030_upi: build state (read this first, then LAYOUT.md)
 
-Long cinematic film, 1920x1080, **7:53.1 (473.10 s)**, 102 lines, 1,231 spoken words, 6 takes. "How India's UPI Works: 800
+Long cinematic film, 1920x1080, **7:50.2 (470.198 s)**, 102 lines, 1,223 spoken words, 6 takes. "How India's UPI Works: 800
 Million Payments a Day". Airs **Wed 13 Jan 2027, 23:30 IST**. A NEW topic (planned as L007_upi, never made), pillar
 `business`, currency INR, India first. Facts ONLY from the verified research of 27 Dec 2026
 (`pipeline/specs/L030_upi_research.py`, `pipeline/specs/L030_upi_sources.md`): no new research. Related films (their looks
@@ -8,10 +8,12 @@ are NOT reused; the long film goes deeper and covers "who pays" only briefly): `
 Free. So Who Pays for It?"), `139_jio_100m_170_days` (Jio), `151_sensex_100_to_80000` (flower-market stall). Built in 4
 stages by separate agents.
 
-**STATE: STAGE 1 DONE (27 Dec 2026).** Facts, script (lint clean), the voice (Chatterbox, built, checked with Whisper
-small.en and medium.en, **FINAL, frozen**), metadata, photos, LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and
-chapter 1 built to the full standard, probed, stripped, a 720p draft with its frames. Chapters 2-6 and the finale are
-placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (27 Dec 2026).** Stage 1: facts, script (lint clean), the voice (Chatterbox, built, checked with
+Whisper small.en and medium.en, **FINAL, frozen**), metadata, photos, LAYOUT.md, the scaffold (scene.py, items.py,
+probe_ch.py) and chapter 1. **Stage 2: chapters 2 and 3 built to the same standard** (`chapters/ch02.py`, `ch03.py`; see
+"What chapters 2 and 3 contain"), probed, stripped (incl. the turns 1->2, 2->3, 3->4), checked, 720p drafts. Chapters 4-6
+and the finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
+pushed (stage 2 left git alone: its new and changed files are listed under "Done (stage 2)").
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
 
@@ -214,7 +216,7 @@ one scale). Type: Teko SemiBold (has ₹) + IBM Plex Mono. See LAYOUT.md.
 - Then scene.py's turn: U1's shutter falls at E(17) + 0.30 (I · A CASH COUNTRY / 2015-16: 87% OF DEBIT-CARD USES WERE AT
   ATMS / ALL THAT YEAR'S IMPS ≈ 6.4 HOURS OF UPI TODAY, the last line in green), held, the camera follows the trunk line round
   the corner down to J2 (II · ONE ADDRESS FOR EVERY BANK · 2016: THE IDEA), whose numeral is repainted green at L(18) − 0.30;
-  chapter 2 (placeholder) lands on 2A.
+  chapter 2 lands on 2A (built in stage 2).
 - Checked (final code, final timing): `out/contact_ch01.jpg` (frame 0 and a still per line), `out/strips_ch01.jpg` (A->B,
   the B push-in and pull-back, B->C, C->D, D->E, E->F: 8 frames each; F->U1->J2->2A: 12 frames: every glide shows the jack
   field and the hardware between two positions (a rotary dial, a card holder, call meters, a bell, cords) with the lead lamp
@@ -233,7 +235,110 @@ one scale). Type: Teko SemiBold (has ₹) + IBM Plex Mono. See LAYOUT.md.
   the camera was leaving (1C now holds through the beat, 1F dims on "At first"); the U sign's dropped shutter hung as a heavy
   black block (now a slim slab in the sign's margin).
 
-### What stages 2-4 must know
+## Done (stage 2, 27 Dec 2026)
+
+Files stage 2 added or changed (git untouched; the owner commits): `chapters/ch02.py`, `chapters/ch03.py` (new);
+`facts.py` (a **STAGE 2 BLOCK** appended after the FILM BLOCK, before `__main__`: every new on-screen string of II-III,
+computed and asserted, and `QUOTED()`, which asserts each quoted phrase word for word against the research file's docstring
+that this module carries verbatim; MODEL BLOCK, FILM BLOCK, stage 1's asserts and the STATUS constants untouched);
+`items.py` (new items appended in a stage-2 section, listed in its docstring: `DirCard`, `LitPath`, `PhoneOutline`, `PinPad`,
+`QRSticker`, `FaceOutline`, `Breaker`, `QuoteCard`, `DayTiles`, helper `_ivory_card`, colour `HILITE`; `Strip` got an optional
+`pre=` (text shown before `lit_t`), default unchanged); `script.json` (**hero / typed of lines 18-48 only**, by
+`scratchpad/L030/tools/heroes_s2.py`, which asserts id / text / spoken / gap_after unchanged; then `make_beats.py`: 0
+warnings); `beats.md` (regenerated); `photos.json` (P02 now used in 3B; recreations R2a directory card, R2b QR sticker, R2c
+phone + PIN pad, R2d face outline, R3a the IMF quote cards, R2e the explainers of II-III); this file. The voice files are
+unchanged (narration.m4a sha256 = `scratchpad/L030/voice_hash.txt`).
+
+### What chapters 2 and 3 contain (read the docstrings of `chapters/ch02.py` / `ch03.py`)
+
+**Chapter 2 (row 2, LEFT, 2A at x = 27,000):**
+- 2A (18-19) THE IDEA · ONE ADDRESS PER ACCOUNT: an exchange DIRECTORY CARD (`DirCard`, RECREATION, header VIRTUAL ADDRESS)
+  hangs over a chrome holder and drops in on "address" (its lamp lights), a cord runs to a jack A BANK ACCOUNT; name@bank types
+  on as it is spoken; "@bank" turns green and UPI ID lights on "I-D"; "A UNIQUE VIRTUAL ID" · IMF · 25 JUN 2025; VIRTUAL
+  ADDRESSES: PIB · 24 MAR 2025; AN EXAMPLE ADDRESS, NOT A REAL ONE.
+- 2B (20-22) ANY TO ANY · THE SHARED SWITCH: 1F's NPCI hub (lit), five APP plugs corded in, six BANK jacks; three calls put
+  through app -> bank (`LitPath`, pulses keep travelling) on "pay" / "any address" / "any bank"; right: PAY · PUSH (payer ->
+  payee) on "push"; REQUEST · APPROVE · PULL (a request arrow back on "request", a tick and the green money arrow on
+  "approve"); "PUSH (PAY) AND PULL (RECEIVE)"; the plate INTEROPERABLE on "interoperability"; IMF FINTECH NOTE 2025/004.
+- 2C (23-25) WHERE THE MONEY SITS | TWO FACTORS (a chrome divider): an APP plate corded to a BANK jack whose 8 ivory lamps are
+  the money; THE APP HOLDS NO MONEY on "app"; THE MONEY STAYS HERE, ringed, on "stays" ("FUNDS REMAIN IN USERS' BANK
+  ACCOUNTS" · IMF); two more cords to two more banks on "several" (ONE APP, MANY ACCOUNTS · PIB 24 MAR 2025); a generic
+  phone outline lights on "phone", PIN dots fill on "PIN" (RECREATION; PIB RESEARCH · 24 AUG 2026).
+- 2D (26-29) four quarters, all laid out on arrival, each lit on its word: a QR sticker (`QRSticker`: random modules crossed by
+  an EXAMPLE band, not scannable) scanned on "scan" (SCAN TO PAY; QR PAYMENTS: PIB, MAR 2025); 1E's 24-hour clock small (a
+  running hand) + the layers UPI over IMPS, BUILT OVER IMPS on "I-M-P-S" (IMF); INDIA STACK: strips DATA · DIGILOCKER /
+  PAYMENTS · UPI (ringed, on "layer") / IDENTITY · AADHAAR, lit on their words (IMF WP 23/78); a face outline (no person)
+  locks on on "face" -> PIN dots on "PIN" (FACE AUTHENTICATION · 2025; PIB · 24 AUG 2026).
+- 2E (30-32) THE LAUNCH · 2016: strip PILOT -> PILOT · 11 APR 2016 on "eleventh"; 21 bank jacks (ONE JACK = ONE BANK) light
+  and 21 lands on "twenty-one"; PUBLIC -> PUBLIC · 25 AUG 2016 on "twenty-fifth"; THE DEBUT MONTH · AUG 2016: 9 lamps (ONE
+  LAMP = 10,000 PAYMENTS) and ≈ 90,000 on "ninety" (REPORTED, APPROXIMATE; MINISTRY OF FINANCE, AS REPORTED · BUSINESS TODAY ·
+  24 AUG 2026); the plate ≈ 9 SECONDS OF UPI TODAY (at Nov 2026's average: `F.FIRST_SECS`, 9.4 s) on "payments"; holds to
+  E(32) + 0.25 so it is read.
+- 2F (33-35) a calendar strip 25 AUG -> 5 SEP 2016 (`DayTiles`): day lamps run on "Eleven days", 11 DAYS lands under a bracket,
+  5 SEP turns green on "fifth", JIO SERVICES BEGIN on "Jio" (RIL MEDIA RELEASE · 2 SEP 2016; UPI LIVE · NPCI · 25 AUG 2016);
+  MOBILE DATA COST: ten ivory lamps, nine go dark on "ninety", −90% lands (IMF: AFTER A NEW OPERATOR ARRIVED, 2016; ONE LAMP =
+  A TENTH OF THE EARLIER COST; IMF WP 23/78); the plate ? -> 8 NOV 2016 on "eighth" with a ping; the green arrow out LEFT.
+**Chapter 3 (row 3, RIGHT, 3A at x = 0):**
+- 3A (36-37) THE SHOCK · ALL NOTES, BY VALUE: a 10 x 10 block of ivory lamps (ONE LAMP = 1% OF ALL NOTES, BY VALUE; 1D's
+  cash colour); on "eighty-six" (+0.15) a `Breaker` trips ON -> OFF (spark, shake) and 86 lamps go dark at once (14 left);
+  8 NOV 2016 / ≈ 86% / OF ALL NOTES, BY VALUE / NO LONGER LEGAL TENDER (on "legal") / RBI ANNUAL REPORT 2016-17 · 30 AUG
+  2017; DEMONETISATION as a plain label on its word. Glow keys: 0.02 until "eighty-six" + 0.3, then a step to 0.05.
+- 3B (38) 1B's field returns at the same pitch (17) and scale (ONE LAMP = 1 LAKH · THE SAME SCALE, green head): 15.9 lamps light
+  in its corner on "fifteen", ringed, an arrow; 15.9 LAKH / CARD MACHINES · NOV 2016 / RBI BULLETIN · 10 JAN 2017; a plate in
+  the field THE WHOLE FIELD: 88.6 CRORE QR CODES · SEP 2026; P02 (a card at a terminal, rawpixel.com, CC0) in a bezel. A mild
+  push (zoom × 1.03-1.04), not 1B's deep push-in (it cut the plate).
+- 3C (39-40) IN THE IMF'S OWN WORDS: two typed `QuoteCard`s with clips (RECREATION · 25 JUN 2025): the note's sentence "The
+  November 2016 demonetization shock sharply increased demand for non-cash payment forms" highlighted line by line from
+  "shock"; THE NOTE'S TITLE "Growing Retail Digital Payments: The Value of Interoperability", the last two lines highlighted
+  on "worked"; plain type (not a quote): IMF, IN SUMMARY: SAMPLED USERS INCREASINGLY CHOSE INTEROPERABLE UPI on "chose".
+- 3D (41-43) THE JUMP · UPI PAYMENTS A MONTH: three lamp columns 3 x 14 at one pitch (ONE LAMP = 1 LAKH PAYMENTS A MONTH · ONE
+  SCALE · REPORTED, APPROXIMATE): ≈ 3 LAKH (NOV 2016) on "three", ≈ 20 LAKH (DEC 2016) on "twenty", ≈ 42 LAKH (JAN 2017) on
+  "forty-two" (? until each word); the plate REPORTED · APPROXIMATE (PRESS REPORTS OF JAN-FEB 2017 / CITING NPCI AND RBI DATA ·
+  OUTLETS DIFFER); the strip BHIM APP -> BHIM APP · LAUNCHED DEC 2016 on "Bheem" (PIB RESEARCH · 24 AUG 2026 · PLAIN TYPE, NO
+  LOGO). Glow keys 0.06 ("three") -> 0.075 -> 0.10 ("forty-two" + 0.4).
+- 3E (44) THE SPARK · 2016: three strips light on their words, each with a small callback icon: CHEAP DATA · −90% (IMF) (2F's
+  ten lamps -> one), A PHONE · TWO FACTORS (2C's phone), ONE ADDRESS · ANY APP, ANY BANK (2A's card, "@bank" turning green).
+  A 2.1 s hold (line 44 is the only line; the camera arrives at L(44) + 0.25).
+- 3F (45-48) THE RULE · THE FEE A SHOP PAYS (MDR) (lit on "rule"): BEFORE 2020 plates UPI ≤ ?% / DEBIT CARDS ≤ ?% and FROM
+  1 JAN 2020 plates UPI · ? / RUPAY DEBIT · ? (green); arrows and ZERO land on "zero"; BY LAW: PAYMENT AND SETTLEMENT SYSTEMS
+  ACT S.10A · INCOME-TAX ACT S.269SU on "law" (PIB / MINISTRY OF FINANCE · 24 MAR 2025); the old caps land on "point three"
+  (UPI ≤ 0.3%, then struck through) and "point nine" (DEBIT CARDS ≤ 0.9%, NOT struck: OTHER DEBIT CARDS: STILL UP TO 0.9% ·
+  NPCI, 2026, [NPCI-MDR] Q4); PAYER ₹0 and SHOP ₹0 with green ticks on "pay" / "accept" (PAYER: PAYMENTS COUNCIL OF INDIA · 7
+  AUG 2026); the tag IV · THE CURVE on "fast"; the dim ? lights green with a ping on "grow"; the green arrow out RIGHT.
+- The turns 1->2, 2->3 and 3->4 are scene.py's (U shutter, the corner, the J numeral), unchanged; stripped clean.
+- Checked (final code, final timing): `out/contact_ch02.jpg`, `out/contact_ch03.jpg` (a still per line plus extras at the
+  arrivals and big moments), `out/strips_ch02.jpg`, `out/strips_ch03.jpg` (every glide and the three turns), the 720p drafts
+  `out/draft_ch02.mp4` (78.5-156.6 s) and `out/draft_ch03.mp4` (152.6-217.0 s) with frames pulled at the hits
+  (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`), close-ups at 1080p (2A, 2C, 2D, 3A, 3C, 3D, 3F).
+  `scratchpad/L030/tools/checks.py films/L030_upi 79 216 0.2`: 0 findings; `rule4.py films/L030_upi 1 48`: nothing;
+  `make_beats.py`: 0 warnings; `python3 films/L030_upi/facts.py`: every assert passes.
+  Fixed after the passes: 2C's two note columns ran together (re-set; a chrome divider between the halves; TWO FACTORS centred
+  over its half); 2A's card header and corner touched (corner RECREATION only, card narrowed); notes shrunk under the floor by
+  max_w (2A, 2D re-worded / split); the QR sticker's EXAMPLE band was under 20 px caps (sticker and band enlarged); 3A's unit
+  note ran into DEMONETISATION; 3B's push-in cut the field's plate and pushed the photo credit to the caption line (mild push,
+  photo raised); 3C's second card's last line touched its footer; 3D's right half was empty at the bottom (re-laid); 3F's law
+  line sat on the plates, the IV tag was still typing on as the camera left (now on "fast"); make_beats flagged RUPAY DEBIT
+  CARDS as typed and spoken (plate now RUPAY DEBIT · ZERO); the IMF quote card had a full stop inside the quote (removed: the
+  quote is word for word); the 2A card hung high over a black slot on arrival (lift 230 -> 160 px, the holder's back plate
+  now dark Bakelite); 2F's ping swept across the Jio note (smaller).
+
+### What stage 3 must know (chapters 4-5)
+
+- Chapter 3 ends on 3F with the tag IV · THE CURVE and a green ? (the question "how fast can a free thing grow?"); 4A should
+  answer it at once with the curve (the board's glow from 0.10 at E(48) / 0.12 at L(49) rising to 0.45 across IV: stage 1's
+  keys; ch3 added keys only inside its own time).
+- Reusable now: `LitPath` (green routes with travelling pulses), `DayTiles` (a calendar strip with day lamps: 6A's outage dates),
+  `QuoteCard` (typed RECREATION cards with highlighted lines: only words the research file quotes; use `F.QUOTED()` in a new
+  facts block to assert them), `Breaker` (6A's outages?), `PhoneOutline` + `PinPad` (6F's phone: PAYING: A NAME? / RECEIVING:
+  NO PIN), `DirCard` (a typed card in a holder: 5E's fee card could be one), `Strip(pre=)` / `Plate(pre=)` for dates or figures
+  that must not show before their word.
+- Callbacks still open: 1C's ₹ ? CRORE A YEAR plate (4F returns it still ?, 5C fills it with ₹20,000); 1A's call meter (4B, the
+  finale); 2E's ≈ 90,000 first month and 3D's ≈ 3 / 20 / 42 lakh could appear as the first lamp columns at the left of 4A's
+  curve (they are 0.0009 / 0.003 / 0.02 / 0.04 of a lamp at ONE LAMP = 10 CRORE: too small to see; say so or leave them out).
+- Facts blocks: add a STAGE 3 BLOCK after the STAGE 2 BLOCK (before `__main__`). Do not redefine names used above.
+- Draft render speed at 720p with 3 workers: ~6 frames/s (78 s of film in 390 s).
+
+### What stages 2-4 must know (stage 1's notes, still true)
 
 - Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15` (a position whose hit is the line's LAST word may hold to
   `E(last) + 0.3` when the next position is in the same chapter: 1C does, so the bill is read); arrive on a position about
@@ -282,6 +387,28 @@ one scale). Type: Teko SemiBold (has ₹) + IBM Plex Mono. See LAYOUT.md.
 - **The machine was replaced once during stage 1 (about 04:12 UTC): background jobs died, files survived.** Commit the voice
   and fonts as soon as the owner can.
 
+### Unsure (stage 2)
+
+- 3C: the IMF note's second point ("sampled users increasingly chose interoperable UPI") is the RESEARCH FILE'S SUMMARY, not a
+  quotation, so it is plain type ("IMF, IN SUMMARY: ..."), not on a quote card; the second card carries the note's TITLE
+  instead (quoted word for word). The IMF spelling "demonetization" stays inside the quote; 3A's label uses "demonetisation".
+- 3F: the 0.9% cap applied to debit cards; only RuPay debit (and UPI) went to zero, so the debit plate is not struck and a note
+  says OTHER DEBIT CARDS: STILL UP TO 0.9% (NPCI MDR FAQ Q4, 2026). The plate reads RUPAY DEBIT · ZERO (not "RUPAY DEBIT CARDS":
+  make_beats counts that as typing the voice).
+- 2E: ≈ 9 SECONDS OF UPI TODAY compares the approximate, reported first month (≈ 90,000) with Nov 2026's average rate
+  (asserted 9 <= x < 10: `F.FIRST_SECS`); a picture of scale, labelled AT NOV 2026'S AVERAGE RATE. Cut it if the owner finds
+  an approximate-by-average comparison too loose.
+- 2E: the debut month is labelled AUG 2016 (the research's MONTHLY key "2016-08", "debut month"; the public launch was
+  25 Aug 2016).
+- 3B uses P02 (a stock photo of a card at a terminal, not India-specific; a card network's logo shows only in the real photo),
+  labelled A CARD AT A TERMINAL. Drop it (and from photos.json at stage 4) if the owner prefers no non-Indian stock photo.
+- 3E's hold is short (about 2.1 s: line 44 is 2.7 s and the only line there); the three strips are short and light one by
+  one. 3D's ≈ 42 LAKH lands about 0.8 s before the glide to 3E starts (its word is near the end of line 43).
+- 3A: the block is lit for only ~0.3 s before 86 lamps go dark (the J3 -> 3A whip ends at L(36) + 0.5 and "eighty-six" is
+  the line's 4th word); the dark-out sits 0.15 s into the word so the lit block is seen first.
+- The 2A card hangs raised (160 px, the holder's dark back plate under it) for about 1 s after the camera lands, then drops
+  on "address".
+
 ### Unsure (stage 1)
 
 - The look: a telephone-exchange switchboard (teak, black Bakelite jack fields, lamp caps, a green trunk line) is new for the
@@ -305,8 +432,8 @@ one scale). Type: Teko SemiBold (has ₹) + IBM Plex Mono. See LAYOUT.md.
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I A cash country | `chapters/ch01.py` | 1-17 | 0.40 | 79.07 | 78.7 s | 217 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II One address for every bank | `chapters/ch02.py` | 18-35 | 81.87 | 153.24 | 71.4 s | 200 | row 2 (y 2,700), left | placeholder (stage 2) |
-| 3 III The shock and the spark | `chapters/ch03.py` | 36-48 | 156.04 | 213.28 | 57.2 s | 160 | row 3 (y 5,400), right | placeholder (stage 2) |
+| 2 II One address for every bank | `chapters/ch02.py` | 18-35 | 81.87 | 153.24 | 71.4 s | 200 | row 2 (y 2,700), left | BUILT (stage 2) |
+| 3 III The shock and the spark | `chapters/ch03.py` | 36-48 | 156.04 | 213.28 | 57.2 s | 160 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV The curve | `chapters/ch04.py` | 49-67 | 216.08 | 303.42 | 87.3 s | 231 | row 4 (y 8,100), left | placeholder (stage 3) |
 | 5 V Who pays for free | `chapters/ch05.py` | 68-82 | 306.22 | 371.42 | 65.2 s | 191 | row 5 (y 10,800), right | placeholder (stage 3) |
 | 6 VI Where it can crack | `chapters/ch06.py` | 83-100 | 374.22 | 451.00 | 76.8 s | 201 | row 6 (y 13,500), left | placeholder (stage 4) |
@@ -420,9 +547,9 @@ takes 2-6 (see "Voice").
       chapter 1 built, probed, checked (checks.py, rule4.py), stripped, 720p draft with its frames (27 Dec 2026).
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/overrides.json`,
       `audio/voice_check*.json` and `fonts/` with the film as soon as possible (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
+- [x] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), probed, stripped (incl. the turns 1->2, 2->3, 3->4), 720p
       drafts with their frames; hero / typed of lines 18-48; photos.json recreations (directory card, QR sticker, phone + PIN
-      pad, the IMF quote card); STATE.md updated.
+      pad, face outline, the IMF quote cards, the explainers); STATE.md updated (27 Dec 2026).
 - [ ] Stage 3: chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`): the curve from `F.MONTHLY`, the bill on one ₹100-crore scale
       paying off 1C's open loop, the fee STATUS plate from `F.FEE_STATUS_S`; probed, stripped, drafts; STATE.md updated.
 - [ ] Stage 4: chapter 6 (`chapters/ch06.py`, the cap STATUS plate from `F.CAP_STATUS_S`), `chapters/finale.py`, continuity and

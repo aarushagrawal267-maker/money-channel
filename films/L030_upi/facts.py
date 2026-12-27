@@ -890,6 +890,84 @@ LEGEND = ("THE EXCHANGE\n"
           "APPS AND BANKS IN PLAIN TYPE ONLY  ·  NO LOGOS DRAWN  ·  " + NOT_AFFILIATED + "\n"
           + NOT_ADVICE)
 
+# ======================================================================== STAGE 2 BLOCK (chapters II-III, 27 Dec 2026)
+# Every new on-screen string of chapters 2-3, computed from the blocks above and asserted. Quotes are checked word for
+# word against the research file's docstring (copied verbatim into this module's docstring).
+_DOC_WORDS = " ".join(__doc__.split())
+
+
+def QUOTED(s):
+    """a phrase the research file quotes (or states) word for word: asserted, then returned"""
+    assert " ".join(s.split()) in _DOC_WORDS, s
+    return s
+
+
+# 2A the address (lines 18-19)
+VPA_NAME, VPA_BANK = VPA_EXAMPLE.split("@")[0], "@" + VPA_EXAMPLE.split("@")[1]
+assert VPA_NAME + VPA_BANK == VPA_EXAMPLE == "name@bank"
+IMF_VID = QUOTED("a unique virtual ID")                       # [IMF25] "... identified by a unique virtual ID"
+# 2B push / pull, interoperability (lines 20-22)
+IMF_PUSHPULL = QUOTED("push (pay) and pull (receive)")        # [IMF25] "free push (pay) and pull (receive) transactions"
+IMF_TITLE = QUOTED("Growing Retail Digital Payments: The Value of Interoperability")   # [IMF25] the note's title
+# 2C the money stays in the bank; one app, several accounts; two factors (lines 23-25)
+IMF_FUNDS = QUOTED("funds remain in users' bank accounts")    # [IMF25]
+PIB_MULTI = QUOTED("One mobile app to access multiple bank accounts")   # [PIB25] features
+PIB_2FA = QUOTED("two-factor authentication")                 # [PIB26] "Uses two-factor authentication ..."
+# 2D QR, IMPS, India Stack, face check (lines 26-29)
+PIB_QR = QUOTED("QR Code Payments")                           # [PIB25] features
+assert "built over IMPS" in _DOC_WORDS                        # [IMF25] (the research's summary of the note)
+STACK = [("IDENTITY", "AADHAAR"), ("PAYMENTS", "UPI"), ("DATA", "DIGILOCKER")]   # [IMF23] identity (Aadhaar), payments
+assert "identity (Aadhaar), payments (UPI, APB, AePS) and data (DigiLocker, Account Aggregator)" in _DOC_WORDS   # (UPI ...), data (DigiLocker ...)
+FACE_AUTH = QUOTED("Aadhaar-based Face Authentication simplified UPI PIN onboarding")   # [PIB26], 2025
+FACE_YEAR = "2025"
+assert "2025: \"Aadhaar-based Face Authentication" in _DOC_WORDS
+# 2E the launch (lines 30-32)
+PILOT_STRIP, PUBLIC_STRIP = f"PILOT · {PILOT_S}", f"PUBLIC · {PUBLIC_S}"
+BANKS_S = f"{PILOT_BANKS}"                                    # "21" (one jack = one bank)
+LAMP_FIRST = 10_000                                           # 2E: ONE LAMP = 10,000 PAYMENTS
+FIRST_LAMPS = FIRST_MONTH / LAMP_FIRST
+assert FIRST_LAMPS == 9                                       # ≈ 90,000 = 9 lamps
+FIRST_SECS = FIRST_MONTH / per_sec_nov                        # 9.4 s of UPI at Nov 2026's average rate
+assert 9 <= FIRST_SECS < 10
+FIRST_SECS_S = f"≈ {FIRST_SECS:.0f} SECONDS OF UPI TODAY"     # "≈ 9 SECONDS OF UPI TODAY" (approximate base)
+assert FIRST_SECS_S == "≈ 9 SECONDS OF UPI TODAY"
+# 2F 11 days, data cost, 8 Nov (lines 33-35)
+JIO_DAYS_S = f"{JIO_DAYS.days} DAYS"                          # "11 DAYS" (25 Aug -> 5 Sep 2016)
+CAL_DAYS = [f"{d}" for d in range(25, 32)] + [f"{d}" for d in range(1, 6)]    # 25 ... 31 AUG, 1 ... 5 SEP 2016
+assert len(CAL_DAYS) - 1 == JIO_DAYS.days == 11
+DATA_BEFORE, DATA_AFTER = 10, 10 * (1 - DATA_COST_FALL_2016)  # ONE LAMP = a tenth of the earlier cost: 10 -> 1
+assert abs(DATA_AFTER - 1) < 1e-9
+DATA_FALL_NEG_S = "−" + DATA_FALL_S                           # "−90%"
+DEMON_S = "8 NOV 2016"
+assert DEMONETISATION == "8 Nov 2016"
+# 3A the shock (lines 36-37)
+SBN_LAMPS = round(SBN_SHARE * 100)                            # 86 of 100 lamps go dark
+assert SBN_LAMPS == 86 and SBN_S == "≈ 86%"
+# 3B card machines that month, on 1B's scale (line 38)
+POS_NOV16_LAMPS = POS_NOV2016 / LAMP_QR                       # 15.89 lamps at ONE LAMP = 1 LAKH
+assert 15.8 < POS_NOV16_LAMPS < 15.9
+# 3C the IMF's words (lines 39-40): typed cards = RECREATIONS of the note's own words
+IMF_SHOCK_Q = QUOTED("The November 2016 demonetization shock sharply increased demand for non-cash payment forms")
+IMF_CHOSE = "sampled users increasingly chose interoperable UPI"   # the research's SUMMARY (not a quote): plain type only
+assert IMF_CHOSE in _DOC_WORDS
+# 3D the jump (lines 41-43), ONE LAMP = 1 LAKH, reported, approximate
+EARLY_KEYS = ["2016-11", "2016-12", "2017-01"]
+EARLY_LAMPS = [MONTHLY[k]["vol"] / LAMP_QR for k in EARLY_KEYS]
+assert EARLY_LAMPS == [3, 20, 42]
+EARLY_COL = (3, 14)                                           # each column 3 lamps wide, 14 high: room for 42
+assert EARLY_COL[0] * EARLY_COL[1] == max(EARLY_LAMPS)
+EARLY_DATES = ["NOV 2016", "DEC 2016", "JAN 2017"]
+BHIM_S = f"BHIM APP · LAUNCHED {BHIM_LAUNCH.upper()}"         # "BHIM APP · LAUNCHED DEC 2016" [PIB26]
+assert BHIM_S == "BHIM APP · LAUNCHED DEC 2016"
+# 3F the rule (lines 45-48)
+ZERO_FROM_S = f"FROM {ZERO_MDR_FROM.upper()}"                 # "FROM 1 JAN 2020"
+assert ZERO_FROM_S == "FROM 1 JAN 2020"
+OLD_UPI_PLATE, OLD_DEBIT_PLATE = f"UPI  ≤ {OLD_MDR_S}", f"DEBIT CARDS  ≤ {DEBIT_MDR_S}"   # the caps before 2020
+assert "MDR has been made zero for RuPay Debit Card and BHIM-UPI transactions" in _DOC_WORDS   # [PIB25]
+LAW_S = "PAYMENT AND SETTLEMENT SYSTEMS ACT S.10A · INCOME-TAX ACT S.269SU"
+assert "Section 10A of the Payments and Settlement Systems Act, 2007 and Section 269SU of the Income-tax Act, 1961" in _DOC_WORDS
+assert 'debit-card MDR "capped up to 0.90%"' in _DOC_WORDS    # [NPCI-MDR] Q4 (2026): other debit cards keep the cap
+
 if __name__ == "__main__":
     print("L030_upi facts: every assert passed (model block + film block)")
     print(f"  hook {PER_SEC_S}/s ({per_sec_nov:,.0f}); share {SHARE_S}; QR {QR_S} vs PoS {POS_S} = {RATIO_S}")
