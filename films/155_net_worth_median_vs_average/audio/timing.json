@@ -1,0 +1,116 @@
+{
+  "total_duration": 39.807,
+  "lead_in": 0.3,
+  "tail_out": 0.8,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "The average family in America is worth $1.24 million.",
+      "vo": "The average family in America is worth one point two four million dollars.",
+      "start": 0.3,
+      "end": 3.778,
+      "duration": 3.478
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "The typical family? $215,900.",
+      "vo": "The typical family? Two hundred fifteen thousand, nine hundred.",
+      "start": 4.128,
+      "end": 7.151,
+      "duration": 3.024
+    },
+    {
+      "id": 3,
+      "scene": "T02_survey",
+      "caption": "Both numbers come from the same Federal Reserve survey.",
+      "vo": "Both numbers come from the same Federal Reserve survey.",
+      "start": 7.651,
+      "end": 10.056,
+      "duration": 2.405
+    },
+    {
+      "id": 4,
+      "scene": "T02_survey",
+      "caption": "Line up every family from poorest to richest.",
+      "vo": "Line up every family from poorest to richest.",
+      "start": 10.456,
+      "end": 13.097,
+      "duration": 2.641
+    },
+    {
+      "id": 5,
+      "scene": "T02_survey",
+      "caption": "The one in the middle is the median.",
+      "vo": "The one in the middle is the median.",
+      "start": 13.447,
+      "end": 14.836,
+      "duration": 1.389
+    },
+    {
+      "id": 6,
+      "scene": "T03_average",
+      "caption": "The average adds up all the wealth and splits it evenly.",
+      "vo": "The average adds up all the wealth and splits it evenly.",
+      "start": 15.236,
+      "end": 17.835,
+      "duration": 2.6
+    },
+    {
+      "id": 7,
+      "scene": "T03_average",
+      "caption": "But the richest tenth average almost $9 million each.",
+      "vo": "But the richest tenth average almost nine million dollars each.",
+      "start": 18.185,
+      "end": 21.276,
+      "duration": 3.09
+    },
+    {
+      "id": 8,
+      "scene": "T03_average",
+      "caption": "That drags the average above three in four families.",
+      "vo": "That drags the average above three in four families.",
+      "start": 21.626,
+      "end": 24.428,
+      "duration": 2.803
+    },
+    {
+      "id": 9,
+      "scene": "T04_age",
+      "caption": "By age: under 35, the median is $33,000.",
+      "vo": "By age: under thirty-five, the median is thirty-three thousand dollars.",
+      "start": 24.928,
+      "end": 28.869,
+      "duration": 3.941
+    },
+    {
+      "id": 10,
+      "scene": "T04_age",
+      "caption": "At 75 and older, it's $504,900.",
+      "vo": "At seventy-five and older, it's five hundred four thousand, nine hundred.",
+      "start": 29.069,
+      "end": 32.755,
+      "duration": 3.686
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "Net worth is what you own minus what you owe.",
+      "vo": "Net worth is what you own minus what you owe.",
+      "start": 33.255,
+      "end": 35.271,
+      "duration": 2.016
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "So compare yourself with the median for your age, not the average.",
+      "vo": "So compare yourself with the median for your age, not the average.",
+      "start": 35.621,
+      "end": 39.007,
+      "duration": 3.386
+    }
+  ]
+}

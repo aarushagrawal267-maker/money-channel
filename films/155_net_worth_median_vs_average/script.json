@@ -1,0 +1,140 @@
+{
+ "title": "Average US Net Worth Is $1.24M. The Median? $215,900",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The average family in America is worth $1.24 million.",
+     "spoken": "The average family in America is worth one point two four million dollars.",
+     "hero": "frame 0, THE CHECK-UP ROOM AFTER HOURS: the question IS THE TYPICAL / US FAMILY A / MILLIONAIRE? in white wall lettering; two clinic height posts drawn to true scale (1 px = $500): the AVERAGE post's black headpiece at $1.24M (red), the MEDIAN post's headpiece parked high with $???,??? on it; a family pictogram under each; the red average line across the wall",
+     "typed": "IS THE TYPICAL US FAMILY A MILLIONAIRE? · AVERAGE · 2025 · $1.24M · MEDIAN · 2025 · $???,???",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "The typical family? $215,900.",
+     "spoken": "The typical family? Two hundred fifteen thousand, nine hundred.",
+     "hero": "the MEDIAN headpiece slides down its post to its true height (5.75 times lower than the average's) and $215,900 lands on 'Two'",
+     "typed": "$215,900",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T02_survey",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Both numbers come from the same Federal Reserve survey.",
+     "spoken": "Both numbers come from the same Federal Reserve survey.",
+     "hero": "under the question, wall lettering ONE SOURCE: FEDERAL RESERVE with SURVEY OF CONSUMER FINANCES · 2025 SURVEY · PUBLISHED OCT 2026; two dashed leader lines run from it to the two numbers",
+     "typed": "ONE SOURCE: FEDERAL RESERVE · SURVEY OF CONSUMER FINANCES · 2025 SURVEY · PUBLISHED OCT 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Line up every family from poorest to richest.",
+     "spoken": "Line up every family from poorest to richest.",
+     "hero": "the camera runs along the skirting board: 100 family pictograms step into a row, lowest net worth at the left; heading 100 US FAMILIES IN A ROW / FROM LOWEST NET WORTH TO HIGHEST",
+     "typed": "100 US FAMILIES IN A ROW · FROM LOWEST NET WORTH TO HIGHEST · HEIGHT = NET WORTH, TO SCALE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 5,
+     "text": "The one in the middle is the median.",
+     "spoken": "The one in the middle is the median.",
+     "hero": "family no. 50 lights up blue; its height post rises to $215,900 (true scale) with a MEDIAN wristband; THE MIDDLE FAMILY",
+     "typed": "THE MIDDLE FAMILY · MEDIAN · $215,900",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_average",
+   "lines": [
+    {
+     "id": 6,
+     "text": "The average adds up all the wealth and splits it evenly.",
+     "spoken": "The average adds up all the wealth and splits it evenly.",
+     "hero": "a red marker line is drawn across the whole wall at $1.24M: AVERAGE $1.24M / ALL THE WEALTH ÷ ALL THE FAMILIES",
+     "typed": "AVERAGE $1.24M · ALL THE WEALTH ÷ ALL THE FAMILIES",
+     "gap_after": 0.35
+    },
+    {
+     "id": 7,
+     "text": "But the richest tenth average almost $9 million each.",
+     "spoken": "But the richest tenth average almost nine million dollars each.",
+     "hero": "the last ten families are bracketed; their post shoots up the wall to $8.98M (41.6 times the median post) and the camera rides up it, then pulls back to the whole wall",
+     "typed": "RICHEST 10% · $8.98M · AVERAGE, EACH",
+     "gap_after": 0.35
+    },
+    {
+     "id": 8,
+     "text": "That drags the average above three in four families.",
+     "spoken": "That drags the average above three in four families.",
+     "hero": "back down at the red line: family no. 75's post stops at $812,800, under the line; families 1-75 light up: 3 IN 4 FAMILIES / SIT UNDER THE AVERAGE",
+     "typed": "FAMILY NO. 75 · $812,800 · 3 IN 4 FAMILIES SIT UNDER THE AVERAGE · FED SCF 2025 · TABLES 2 + A.2 · 2025 DOLLARS",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T04_age",
+   "lines": [
+    {
+     "id": 9,
+     "text": "By age: under 35, the median is $33,000.",
+     "spoken": "By age: under thirty-five, the median is thirty-three thousand dollars.",
+     "hero": "a growth-chart poster pinned on the wall: NET-WORTH-FOR-AGE CHART, median US family by age of the head, 2025; UNDER 35 is ticked on 'thirty-five' and its dot $33,000 lands on 'thirty-three'",
+     "typed": "NET-WORTH-FOR-AGE CHART · MEDIAN US FAMILY · BY AGE OF THE HEAD · 2025 · UNDER 35 · $33,000 · FED SCF 2025 · TABLE 2 · 2025 DOLLARS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 10,
+     "text": "At 75 and older, it's $504,900.",
+     "spoken": "At seventy-five and older, it's five hundred four thousand, nine hundred.",
+     "hero": "the blue median curve draws through the age dots (35-44 $155,600 ... 65-74 $431,300) to 75+ · $504,900, which lands on 'five' (after 'seventy-five')",
+     "typed": "35–44 $155,600 · 45–54 $253,700 · 55–64 $411,900 · 65–74 $431,300 · 75+ · $504,900",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Net worth is what you own minus what you owe.",
+     "spoken": "Net worth is what you own minus what you owe.",
+     "hero": "a clipboard form NET WORTH CHECK-UP: ASSETS (home, savings, retirement, car) − DEBTS (mortgage, loans, cards) = NET WORTH, ticked in ballpoint as the words come",
+     "typed": "NET WORTH CHECK-UP · ASSETS · HOME, SAVINGS, RETIREMENT, CAR · − DEBTS · MORTGAGE, LOANS, CARDS · = NET WORTH",
+     "gap_after": 0.35
+    },
+    {
+     "id": 12,
+     "text": "So compare yourself with the median for your age, not the average.",
+     "spoken": "So compare yourself with the median for your age, not the average.",
+     "hero": "back on the growth chart a ballpoint dot 'you?' beside the median curve; then a whip back along the wall to the frame-0 hook (AVERAGE $1.24M, MEDIAN $???,???): the loop",
+     "typed": "you?",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "The average family in America is worth $1.24 million: real MEAN family net worth in 2025 = $1,241,500 (2025 dollars), up 7% from 2022. Federal Reserve Board press release, 'Federal Reserve Board releases results of the 2025 Survey of Consumer Finances', Oct 9, 2026, https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm: 'real mean net worth rose by 7 percent to $1.24 million'. Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances', Oct 2026, https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm (PDF https://www.federalreserve.gov/publications/files/scf26.pdf): Table 2, all families, mean 1,241.5 thousand (2025 dollars); text p.11 '$1,241,500'. Shown as $1.24M with the date label 2025 / inflation-adjusted.",
+  "The typical family? $215,900: real MEDIAN family net worth in 2025 = $215,900 (2025 dollars), up 2% from 2022. Federal Reserve Board press release, 'Federal Reserve Board releases results of the 2025 Survey of Consumer Finances', Oct 9, 2026, https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm: 'real median net worth rose by 2 percent to $215,900'. Report Table 2 (median 215.9 thousand) and Table A.2 (50th percentile of net worth, 2025: 215,900). 'Typical' = median (the family in the middle). Mean / median = 5.75 (asserted in facts.py); the two height posts on screen are drawn to that true ratio (1 world px = $500).",
+  "Both numbers come from the same Federal Reserve survey: the 2025 Survey of Consumer Finances, a triennial survey of US families by the Federal Reserve Board (results released Oct 9, 2026). Federal Reserve Board press release, 'Federal Reserve Board releases results of the 2025 Survey of Consumer Finances', Oct 9, 2026, https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm. All dollar figures adjusted to 2025 dollars with the CPI-U-RS (report footnote 4). On screen: ONE SOURCE: FEDERAL RESERVE / SURVEY OF CONSUMER FINANCES · 2025 SURVEY · PUBLISHED OCT 2026 (wall lettering).",
+  "Line up every family from poorest to richest / the one in the middle is the median: the definition of the median (the report: 'a percentile can be used to define a family's rank relative to other families'; the median is the 50th percentile, Table A.2). The 100 family pictograms are a schematic row (1 pictogram = 1% of families); only the posts drawn on them carry the Fed's figures.",
+  "The average adds up all the wealth and splits it evenly: the definition of the mean (total net worth of all families / number of families). The red line on screen sits at $1,241,500 (Table 2). Net worth = 'the difference between families' gross assets and their liabilities' (Table 2 note).",
+  "But the richest tenth average almost $9 million each: Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances', Oct 2026, https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm (PDF https://www.federalreserve.gov/publications/files/scf26.pdf): Table 2, 'Percentile of net worth' 90-100, MEAN net worth 2025 = 8,975.2 thousand 2025 dollars ($8,975,200; median of that group 4,935.2 thousand). Said 'almost nine million', shown $8.98M (asserted 8.9M < x < 9.0M). True scale on screen: the post is 17,950 px tall against the median's 432 (41.6 x). Arithmetic (not said): the top tenth alone contributes 10% x $8.98M = $0.90M of the $1.24M mean (72%).",
+  "That drags the average above three in four families: Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances', Oct 2026, https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm (PDF https://www.federalreserve.gov/publications/files/scf26.pdf): Table A.2, percentiles of net worth, 2025: 75th percentile = $812,800, which is below the mean $1,241,500 (asserted), so at least 75% of families have less than the average (the 90th percentile, $2,539,200, is above it, so it is fewer than 90%). Shown: FAMILY NO. 75 · $812,800 and 3 IN 4 FAMILIES SIT UNDER THE AVERAGE, label FED SCF 2025 · TABLES 2 + A.2 · 2025 DOLLARS.",
+  "By age: under 35, the median is $33,000: Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances', Oct 2026, https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm (PDF https://www.federalreserve.gov/publications/files/scf26.pdf): Table 2, age of reference person 'Less than 35', median 2025 = 33.0 thousand (down 23% from 42.7 in 2022); text p.13 'Families younger than 35 saw median net worth decrease 23 percent to $33,000'. Confirms the CBS News lead (Aimee Picchi, Oct 9, 2026, https://www.cbsnews.com/news/fed-data-americans-over-75-richest/: 'median net worth plunge 23%').",
+  "At 75 and older, it's $504,900: Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances', Oct 2026, https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm (PDF https://www.federalreserve.gov/publications/files/scf26.pdf): Table 2, age '75 or more', median 2025 = 504.9 thousand (up 37% from 367.3 in 2022), the highest of any age group (text p.13: 'families aged 75 or older had the largest net worth'). The CBS News lead said '$504,000'; the Fed's own table says 504.9 thousand, so the film uses $504,900 (lead CHANGED). Other age medians on the chart (Table 2, 2025): 35-44 $155,600; 45-54 $253,700; 55-64 $411,900; 65-74 $431,300. Age = age of the family's reference person (the head).",
+  "Net worth is what you own minus what you owe: Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances', Oct 2026, https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm (PDF https://www.federalreserve.gov/publications/files/scf26.pdf), Table 2 note: 'Net worth is the difference between families' gross assets and their liabilities.' The clipboard (ASSETS − DEBTS = NET WORTH, with everyday examples) is a generic form drawn for the film, not a recreation.",
+  "So compare yourself with the median for your age, not the average: the channel's lesson, drawn from the figures above (the mean is pulled up by the richest families; the median by age is the like-for-like yardstick). Not financial advice (on screen and in the description).",
+  "Not used: income figures in the press release (median income $82,200, mean $145,200), homeownership 66%, stock ownership 56%; the 2022 figures (only in asserts); the brief's billionaire-in-a-room analogy (the film shows the real pull instead: the richest tenth's $8.98M average)."
+ ]
+}

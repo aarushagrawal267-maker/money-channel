@@ -1,0 +1,8 @@
+num.ttf: Atkinson Hyperlegible Bold (Copyright 2020 Braille Institute of America, Inc.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Bold.ttf (wall lettering, hero figures, chart and form headings)
+fixed.ttf: Atkinson Hyperlegible Bold (same file and licence) (the fixed source / disclaimer lines)
+body.ttf: Atkinson Hyperlegible Regular (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Regular.ttf (small notes, chart axes, post scales)
+band.ttf: IBM Plex Mono SemiBold (Copyright 2017 IBM Corp.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-SemiBold.ttf (the printed patient wristbands)
+bandb.ttf: IBM Plex Mono Bold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Bold.ttf (not used on screen)
+pen.ttf: Patrick Hand (Copyright 2012 Patrick Wagesreiter), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/PatrickHand-Regular.ttf (ballpoint handwriting on the form and the chart)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
