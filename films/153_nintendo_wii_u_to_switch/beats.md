@@ -1,0 +1,20 @@
+# Why Did the Wii U Fail? Then the Switch Shipped 157 Million: beat table
+
+12 lines, 0:37.2 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 3.4s | 13.56 million. That's every Wii U Nintendo ever shipped. | frame 0, THE ARCADE SCREEN AFTER HOURS: pixel title WHY DID THE / WII U FAIL?; the pixel number 13.56M; the Wii U's pile of 13.56 blocks (1 block = 1 million consoles) | WHY DID THE WII U FAIL? · 13.56M · WII U · UNITS SHIPPED, EVER · NINTENDO IR · AS OF SEP 30, 2026 |
+| 2 | 0:04.1 | 2.9s | Its next console shipped over 157 million. | beside it, THEN: NINTENDO SWITCH: placeholder ???.??M until 'one hundred', then 157.20M lands; SHIPPED · AS OF SEP 30, 2026 | THEN: NINTENDO SWITCH · 157.20M · SHIPPED · AS OF SEP 30, 2026 |
+| 3 | 0:07.7 | 2.4s | The Wii U launched in 2012 with a touchscreen controller. | down the screen: pixel year 2012 lands on 'twenty'; a pixel TV and a generic tablet-style pad with a lit touchscreen (on 'touchscreen'); WII U LAUNCHES · NOV 18, 2012 | 2012 · WII U LAUNCHES · NOV 18, 2012 · TOUCHSCREEN PAD |
+| 4 | 0:10.5 | 3.2s | Nintendo's president admitted some people thought it was just a Wii with a pad. | an arcade dialogue box types out Satoru Iwata's own words (Apr 25, 2013): SOME HAVE THE MISUNDERSTANDING THAT WII U IS JUST WII WITH A PAD FOR GAMES.; the pad gets a blinking ? | SOME HAVE THE MISUNDERSTANDING THAT WII U IS JUST WII WITH A PAD FOR GAMES. · SATORU IWATA, NINTENDO PRESIDENT · NINTENDO RESULTS BRIEFING · APR 25, 2013 |
+| 5 | 0:14.1 | 3.4s | Nintendo posted operating losses in the Wii U's first two fiscal years. | two red bars of pixels drop below a zero line (true ratio): -¥36.4B YEAR TO MAR 2013 (on 'losses'), -¥46.4B YEAR TO MAR 2014 (on 'two'); GAME OVER? blinks after the line | OPERATING LOSS · -¥36.4B · YEAR TO MAR 2013 · -¥46.4B · YEAR TO MAR 2014 · NINTENDO RESULTS · APR 2013, MAY 2014 · GAME OVER? |
+| 6 | 0:18.2 | 1.7s | In 2017 came the Switch: | CONTINUE? flips to the next screen: pixel year 2017; a generic hybrid console (screen with two side pads) docked under a pixel TV; NINTENDO SWITCH · MAR 3, 2017 | CONTINUE? · 2017 · NINTENDO SWITCH · MAR 3, 2017 |
+| 7 | 0:20.2 | 2.9s | one machine you plug into a TV, or pick up and play. | the TV lights up ON THE TV ('TV'); the console lifts out of the dock into two pixel hands, IN YOUR HANDS ('pick'); NINTENDO NEWS RELEASE · JAN 13, 2017 | ON THE TV · IN YOUR HANDS · NINTENDO NEWS RELEASE · JAN 13, 2017 |
+| 8 | 0:23.5 | 3.1s | No Nintendo hardware has shipped more, not even the DS. | an arcade HIGH SCORES table, NINTENDO HARDWARE · UNITS SHIPPED: 1ST DS 154.02M, 2ND GAME BOY 118.69M; on 'more' they step down and SWITCH 157.20M slides into 1ST; NEW RECORD! | HIGH SCORES · NINTENDO HARDWARE · UNITS SHIPPED · 1ST SWITCH 157.20M · 2ND DS 154.02M · 3RD GAME BOY 118.69M · NEW RECORD! · NINTENDO IR · SWITCH: SEP 30, 2026 · DS: MAR 31, 2026 |
+| 9 | 0:27.0 | 1.7s | That's over 11 times the Wii U. | TO SCALE: the Switch's tower of 157.20 blocks beside the Wii U's 13.56 (1 block = 1 million consoles); x11.6 lands on 'eleven' | TO SCALE · SWITCH · 157.20M · WII U · 13.56M · x11.6 · 1 BLOCK = 1 MILLION CONSOLES |
+| 10 | 0:29.4 | 1.3s | A flop is information. | up to the lesson screen: pixel FLOP = / INFORMATION (on 'information') | FLOP = INFORMATION |
+| 11 | 0:31.0 | 3.4s | Find what customers didn't get, fix it, and keep what you're best at. | three menu items light with a pixel cursor: 1 FIND WHAT BUYERS DIDN'T GET ('Find'), 2 FIX THAT ('fix'), 3 KEEP YOUR STRENGTHS ('keep'); NOT FINANCIAL ADVICE | FIND WHAT BUYERS DIDN'T GET · FIX THAT · KEEP YOUR STRENGTHS · NOT FINANCIAL ADVICE |
+| 12 | 0:34.9 | 1.7s | It all started with a flop of just… | whip back to the frame-0 shot (the question, 13.56M): loops into line 1 | WHY DID THE WII U FAIL? · 13.56M |

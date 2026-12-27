@@ -1,0 +1,4 @@
+pixel.ttf: Press Start 2P Regular (Copyright 2012 The Press Start 2P Project Authors, CodeMan38), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/pressstart2p/PressStart2P-Regular.ttf (rasterised at its native 8 px grid into glowing pixel cells: every heading and figure)
+term.ttf: VT323 Regular (Copyright 2011 The VT323 Project Authors, Peter Hull), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/VT323-Regular.ttf (CRT terminal labels, sources, the quote, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (fetched by get_fonts.py, not used on screen)

@@ -1,0 +1,134 @@
+{
+ "title": "Why Did the Wii U Fail? Then the Switch Shipped 157 Million",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "13.56 million. That's every Wii U Nintendo ever shipped.",
+     "spoken": "Thirteen point five six million. That's every Wii U Nintendo ever shipped.",
+     "hero": "frame 0, THE ARCADE SCREEN AFTER HOURS: pixel title WHY DID THE / WII U FAIL?; the pixel number 13.56M; the Wii U's pile of 13.56 blocks (1 block = 1 million consoles)",
+     "typed": "WHY DID THE WII U FAIL? · 13.56M · WII U · UNITS SHIPPED, EVER · NINTENDO IR · AS OF SEP 30, 2026",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Its next console shipped over 157 million.",
+     "spoken": "Its next console shipped over one hundred fifty-seven million.",
+     "hero": "beside it, THEN: NINTENDO SWITCH: placeholder ???.??M until 'one hundred', then 157.20M lands; SHIPPED · AS OF SEP 30, 2026",
+     "typed": "THEN: NINTENDO SWITCH · 157.20M · SHIPPED · AS OF SEP 30, 2026",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T02_flop",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The Wii U launched in 2012 with a touchscreen controller.",
+     "spoken": "The Wii U launched in twenty twelve with a touchscreen controller.",
+     "hero": "down the screen: pixel year 2012 lands on 'twenty'; a pixel TV and a generic tablet-style pad with a lit touchscreen (on 'touchscreen'); WII U LAUNCHES · NOV 18, 2012",
+     "typed": "2012 · WII U LAUNCHES · NOV 18, 2012 · TOUCHSCREEN PAD",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Nintendo's president admitted some people thought it was just a Wii with a pad.",
+     "spoken": "Nintendo's president admitted some people thought it was just a Wii with a pad.",
+     "hero": "an arcade dialogue box types out Satoru Iwata's own words (Apr 25, 2013): SOME HAVE THE MISUNDERSTANDING THAT WII U IS JUST WII WITH A PAD FOR GAMES.; the pad gets a blinking ?",
+     "typed": "SOME HAVE THE MISUNDERSTANDING THAT WII U IS JUST WII WITH A PAD FOR GAMES. · SATORU IWATA, NINTENDO PRESIDENT · NINTENDO RESULTS BRIEFING · APR 25, 2013",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "Nintendo posted operating losses in the Wii U's first two fiscal years.",
+     "spoken": "Nintendo posted operating losses in the Wii U's first two fiscal years.",
+     "hero": "two red bars of pixels drop below a zero line (true ratio): -¥36.4B YEAR TO MAR 2013 (on 'losses'), -¥46.4B YEAR TO MAR 2014 (on 'two'); GAME OVER? blinks after the line",
+     "typed": "OPERATING LOSS · -¥36.4B · YEAR TO MAR 2013 · -¥46.4B · YEAR TO MAR 2014 · NINTENDO RESULTS · APR 2013, MAY 2014 · GAME OVER?",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T03_switch",
+   "lines": [
+    {
+     "id": 6,
+     "text": "In 2017 came the Switch:",
+     "spoken": "In twenty seventeen came the Switch:",
+     "hero": "CONTINUE? flips to the next screen: pixel year 2017; a generic hybrid console (screen with two side pads) docked under a pixel TV; NINTENDO SWITCH · MAR 3, 2017",
+     "typed": "CONTINUE? · 2017 · NINTENDO SWITCH · MAR 3, 2017",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "one machine you plug into a TV, or pick up and play.",
+     "spoken": "one machine you plug into a TV, or pick up and play.",
+     "hero": "the TV lights up ON THE TV ('TV'); the console lifts out of the dock into two pixel hands, IN YOUR HANDS ('pick'); NINTENDO NEWS RELEASE · JAN 13, 2017",
+     "typed": "ON THE TV · IN YOUR HANDS · NINTENDO NEWS RELEASE · JAN 13, 2017",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "No Nintendo hardware has shipped more, not even the DS.",
+     "spoken": "No Nintendo hardware has shipped more, not even the DS.",
+     "hero": "an arcade HIGH SCORES table, NINTENDO HARDWARE · UNITS SHIPPED: 1ST DS 154.02M, 2ND GAME BOY 118.69M; on 'more' they step down and SWITCH 157.20M slides into 1ST; NEW RECORD!",
+     "typed": "HIGH SCORES · NINTENDO HARDWARE · UNITS SHIPPED · 1ST SWITCH 157.20M · 2ND DS 154.02M · 3RD GAME BOY 118.69M · NEW RECORD! · NINTENDO IR · SWITCH: SEP 30, 2026 · DS: MAR 31, 2026",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "That's over 11 times the Wii U.",
+     "spoken": "That's over eleven times the Wii U.",
+     "hero": "TO SCALE: the Switch's tower of 157.20 blocks beside the Wii U's 13.56 (1 block = 1 million consoles); x11.6 lands on 'eleven'",
+     "typed": "TO SCALE · SWITCH · 157.20M · WII U · 13.56M · x11.6 · 1 BLOCK = 1 MILLION CONSOLES",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "A flop is information.",
+     "spoken": "A flop is information.",
+     "hero": "up to the lesson screen: pixel FLOP = / INFORMATION (on 'information')",
+     "typed": "FLOP = INFORMATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "Find what customers didn't get, fix it, and keep what you're best at.",
+     "spoken": "Find what customers didn't get, fix it, and keep what you're best at.",
+     "hero": "three menu items light with a pixel cursor: 1 FIND WHAT BUYERS DIDN'T GET ('Find'), 2 FIX THAT ('fix'), 3 KEEP YOUR STRENGTHS ('keep'); NOT FINANCIAL ADVICE",
+     "typed": "FIND WHAT BUYERS DIDN'T GET · FIX THAT · KEEP YOUR STRENGTHS · NOT FINANCIAL ADVICE",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "It all started with a flop of just…",
+     "spoken": "It all started with a flop of just",
+     "hero": "whip back to the frame-0 shot (the question, 13.56M): loops into line 1",
+     "typed": "WHY DID THE WII U FAIL? · 13.56M"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "13.56 million: Wii U hardware, worldwide consolidated sales units life-to-date, as of Sep 30, 2026: Nintendo IR, Dedicated Video Game Sales Units, https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html (opened 27 Dec 2026). Nintendo reports shipments (sell-in): the film says 'shipped'. Same figure (1356 ten-thousands) in Nintendo's historical data through Mar 31, 2026 (https://www.nintendo.co.jp/ir/en/finance/historical_data/index.html, consolidated_sales_e2603.xlsx): sales ended.",
+  "157.20 million: Nintendo Switch hardware, life-to-date, as of Sep 30, 2026: Nintendo IR, same page (https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html). Spoken 'over one hundred fifty-seven million'. Switch 2 (26.35 million, same page) is not counted in it and not shown.",
+  "'Its next console': Nintendo's next home console after the Wii U (Nov 2012) was the Switch (Mar 3, 2017): Nintendo historical data release dates (https://www.nintendo.co.jp/ir/en/finance/historical_data/index.html, consolidated_sales_e2603.xlsx).",
+  "Wii U launched in 2012: 'released on November 18, 2012 (The Americas)', Nintendo historical data (consolidated_sales_e2603.xlsx, https://www.nintendo.co.jp/ir/en/finance/historical_data/index.html). Touchscreen controller: 'its unique controller embedding a 6.2 inch touch screen' (Nintendo, Consolidated Financial Statements, Apr 26, 2012, https://www.nintendo.co.jp/ir/pdf/2012/120426e.pdf). The pad and TV on screen are generic pixel drawings, not the product.",
+  "Nintendo's president admitted some people thought it was just a Wii with a pad: Satoru Iwata, Financial Results Briefing for Fiscal Year Ended March 2013, Apr 25, 2013 (https://www.nintendo.co.jp/ir/en/events/130425/02.html): 'we have not been able to solidly communicate the product value of Wii U to our consumers yet ... Some have the misunderstanding that Wii U is just Wii with a pad for games, and others even consider Wii U GamePad as a peripheral device connectable to Wii. We feel deeply responsible for not having tried hard enough to have consumers understand the product.' The dialogue box quotes his words exactly (typed; no recreation of a document).",
+  "Operating losses in the Wii U's first two fiscal years: year to Mar 31, 2013: operating loss 36,410 million yen ('Owing to the fact that the Wii U hardware sales have a negative impact on Nintendo's profits, the operating loss was 36.4 billion yen'), Nintendo Consolidated Financial Statements, Apr 24, 2013, https://www.nintendo.co.jp/ir/pdf/2013/130424e.pdf; year to Mar 31, 2014: operating loss 46,425 million yen ('The Wii U hardware still has a negative impact on Nintendo's profits ... operating loss of 46.4 billion yen'), May 7, 2014, https://www.nintendo.co.jp/ir/pdf/2014/140507e.pdf. Shown as -¥36.4B and -¥46.4B (rounded to 0.1 billion, asserted in facts.py). Also in Nintendo's Consolidated Statements of Income Transition (consolidated_pl_e2603.xls).",
+  "Not tied to the Wii U and not shown: the year to Mar 31, 2012 was also an operating loss (37,320 million yen; Nintendo, Apr 26, 2012, https://www.nintendo.co.jp/ir/pdf/2012/120426e.pdf; Game Informer, Apr 26, 2012), caused by the 3DS price cut, before the Wii U launched. Nintendo's consolidated record (from FY8/1981) shows no operating loss before FY3/2012 (consolidated_pl_e2603.xls): the film does not say 'first in its history'.",
+  "In 2017 came the Switch: launched March 3, 2017 (Nintendo news release, Jan 13, 2017, https://www.nintendo.co.jp/corporate/release/en/2017/170113.html; historical data 'released on March 3, 2017'). One machine you plug into a TV or pick up and play: 'Nintendo Switch is a home video game system that can connect to your home television or other monitor, and is also a portable video game system that weighs about 300 g with a 6.2 inch LCD screen' (same release). The console on screen is a generic pixel drawing (no logo).",
+  "No Nintendo hardware has shipped more, not even the DS: Switch 157.20 million (as of Sep 30, 2026, Nintendo IR) vs Nintendo DS 154.02 million life to date (15402 ten-thousands, Nintendo historical data through Mar 31, 2026; sales ended), Game Boy 118.69, Wii 101.63, GBA 81.51, 3DS 75.94, NES 61.91, SNES 49.10, N64 32.93, Switch 2 26.35, GameCube 21.74, Wii U 13.56 (all Nintendo's own tables; max and runner-up asserted in facts.py). Only Nintendo's own hardware is compared (no other console makers).",
+  "Over eleven times the Wii U: 157.20 / 13.56 = 11.59 (shown x11.6; asserted in facts.py). True scale: 1 block = 1 million consoles shipped: 157 whole blocks + a 0.20 part-block vs 13 + a 0.56 part-block.",
+  "Lesson (the channel's own framing, not a claim about Nintendo's strategy): a flop is information; find what customers didn't get, fix it, keep what you're best at. Not financial advice (on screen and in the description).",
+  "No photos (Openverse answered 429 on 27 Dec 2026; Wikimedia refuses this machine). No logos: Nintendo, Wii U, Switch and DS are typed and spoken as names only; the TV, pad and hybrid console are generic pixel drawings. 'High scores', 'Game over?' and 'Continue?' are generic arcade phrases, not from any one game."
+ ]
+}

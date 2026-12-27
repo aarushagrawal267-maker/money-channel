@@ -1,0 +1,116 @@
+{
+  "total_duration": 37.185,
+  "lead_in": 0.3,
+  "tail_out": 0.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "13.56 million. That's every Wii U Nintendo ever shipped.",
+      "vo": "Thirteen point five six million. That's every Wii U Nintendo ever shipped.",
+      "start": 0.3,
+      "end": 3.679,
+      "duration": 3.379
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "Its next console shipped over 157 million.",
+      "vo": "Its next console shipped over one hundred fifty-seven million.",
+      "start": 4.129,
+      "end": 7.068,
+      "duration": 2.94
+    },
+    {
+      "id": 3,
+      "scene": "T02_flop",
+      "caption": "The Wii U launched in 2012 with a touchscreen controller.",
+      "vo": "The Wii U launched in twenty twelve with a touchscreen controller.",
+      "start": 7.668,
+      "end": 10.115,
+      "duration": 2.447
+    },
+    {
+      "id": 4,
+      "scene": "T02_flop",
+      "caption": "Nintendo's president admitted some people thought it was just a Wii with a pad.",
+      "vo": "Nintendo's president admitted some people thought it was just a Wii with a pad.",
+      "start": 10.515,
+      "end": 13.673,
+      "duration": 3.158
+    },
+    {
+      "id": 5,
+      "scene": "T02_flop",
+      "caption": "Nintendo posted operating losses in the Wii U's first two fiscal years.",
+      "vo": "Nintendo posted operating losses in the Wii U's first two fiscal years.",
+      "start": 14.123,
+      "end": 17.511,
+      "duration": 3.388
+    },
+    {
+      "id": 6,
+      "scene": "T03_switch",
+      "caption": "In 2017 came the Switch:",
+      "vo": "In twenty seventeen came the Switch:",
+      "start": 18.211,
+      "end": 19.916,
+      "duration": 1.705
+    },
+    {
+      "id": 7,
+      "scene": "T03_switch",
+      "caption": "one machine you plug into a TV, or pick up and play.",
+      "vo": "one machine you plug into a TV, or pick up and play.",
+      "start": 20.166,
+      "end": 23.046,
+      "duration": 2.88
+    },
+    {
+      "id": 8,
+      "scene": "T03_switch",
+      "caption": "No Nintendo hardware has shipped more, not even the DS.",
+      "vo": "No Nintendo hardware has shipped more, not even the DS.",
+      "start": 23.496,
+      "end": 26.59,
+      "duration": 3.094
+    },
+    {
+      "id": 9,
+      "scene": "T03_switch",
+      "caption": "That's over 11 times the Wii U.",
+      "vo": "That's over eleven times the Wii U.",
+      "start": 27.04,
+      "end": 28.75,
+      "duration": 1.709
+    },
+    {
+      "id": 10,
+      "scene": "T04_lesson",
+      "caption": "A flop is information.",
+      "vo": "A flop is information.",
+      "start": 29.35,
+      "end": 30.631,
+      "duration": 1.281
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "Find what customers didn't get, fix it, and keep what you're best at.",
+      "vo": "Find what customers didn't get, fix it, and keep what you're best at.",
+      "start": 31.031,
+      "end": 34.392,
+      "duration": 3.362
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "It all started with a flop of just\u2026",
+      "vo": "It all started with a flop of just",
+      "start": 34.892,
+      "end": 36.585,
+      "duration": 1.693
+    }
+  ]
+}
