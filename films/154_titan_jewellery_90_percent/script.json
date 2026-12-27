@@ -1,0 +1,148 @@
+{
+ "title": "How Titan Really Makes Money: 90% Isn't Watches",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Over 90% of Titan's revenue came from jewellery.",
+     "spoken": "Over ninety percent of Titan's revenue came from jewelry.",
+     "hero": "frame 0, THE JEWELLER'S SHOWCASE AT NIGHT: cast-gold question HOW DOES / TITAN REALLY / MAKE MONEY?; a giant steel watch dial whose face is a pie of FY2025-26 revenue: polished gold for jewellery (54.2 of its 60 minutes), brushed steel for watches; the big cast-gold 90.4% above it with a swing tag OF REVENUE: JEWELLERY; a WATCHES: 6.0% tag tied with red thread to the steel wedge",
+     "typed": "HOW DOES TITAN REALLY MAKE MONEY? · 90.4% · OF REVENUE: JEWELLERY · WATCHES: 6.0% · FY2025-26 · SEGMENT REVENUE · TITAN ANNUAL REPORT",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "Not the watches it started with.",
+     "spoken": "Not the watches it started with.",
+     "hero": "the steel watches wedge flashes; the WATCHES: 6.0% tag swings on its thread",
+     "typed": "(none new)",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T02_then",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Titan began in 1984 as a watch company, a Tata joint venture.",
+     "spoken": "Titan began in nineteen eighty-four as a watch company, a Tata joint venture.",
+     "hero": "up the showcase, a velvet tray: cast-gold 1984 lands on 'nineteen'; a generic steel wristwatch on a leather strap (no logo); swing tags STARTED WITH WATCHES, TATA GROUP + TIDCO; WATCH PRODUCTION FROM 1987",
+     "typed": "1984 · STARTED WITH WATCHES · TATA GROUP + TIDCO · WATCH PRODUCTION FROM 1987 · TITAN ANNUAL REPORT 2025-26",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "In the nineties came Tanishq jewellery.",
+     "spoken": "In the nineties came Tanishq jewelry.",
+     "hero": "the next tray: cast-gold 1990s on 'nineties'; three carved gold bangles (generic); TANISHQ in gold on 'Tanishq'; a swing tag JEWELLERY PLANT 1994 · TANISHQ LAUNCHED 1996 · TITAN ANNUAL REPORT 2025-26",
+     "typed": "1990s · TANISHQ · JEWELLERY PLANT 1994 · TANISHQ LAUNCHED 1996 · TITAN ANNUAL REPORT 2025-26",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T03_books",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Now open its latest annual report.",
+     "spoken": "Now open its latest annual report.",
+     "hero": "down to an ivory page on the velvet (a recreation of the annual report's consolidated segment table): TITAN COMPANY · ANNUAL REPORT 2025-26 · SEGMENT REVENUE · INCL. OTHER INCOME · YEAR TO 31 MAR 2026 · ₹ CRORE; the row names, the three big figures still blank (— — —)",
+     "typed": "TITAN COMPANY · ANNUAL REPORT 2025-26 · SEGMENT REVENUE · INCL. OTHER INCOME · YEAR TO 31 MAR 2026 · ₹ CRORE · JEWELLERY · WATCHES · EYECARE 916 · OTHERS 2,006 · CORPORATE 287 · TOTAL · RECREATION OF NOTE 27, CONSOLIDATED SEGMENT TABLE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 6,
+     "text": "Revenue: about ₹88,000 crore.",
+     "spoken": "Revenue, about eighty-eight thousand crore rupees.",
+     "hero": "TOTAL 88,136 lands on 'eighty-eight'",
+     "typed": "TOTAL · 88,136",
+     "gap_after": 0.35
+    },
+    {
+     "id": 7,
+     "text": "Jewellery brought in ₹79,660 crore.",
+     "spoken": "Jewelry brought in seventy-nine thousand six hundred sixty crore.",
+     "hero": "JEWELLERY 79,660 lands on 'seventy-nine' and a gold highlighter sweeps the row; 90.4% OF TOTAL",
+     "typed": "JEWELLERY · 79,660 · 90.4% OF TOTAL",
+     "gap_after": 0.35
+    },
+    {
+     "id": 8,
+     "text": "Watches? ₹5,267 crore. About 6%.",
+     "spoken": "Watches? Five thousand two hundred sixty-seven crore. About six percent.",
+     "hero": "WATCHES 5,267 lands on 'Five' (steel highlighter); 6.0% OF TOTAL on 'six'",
+     "typed": "WATCHES · 5,267 · 6.0% OF TOTAL",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T04_dial",
+   "lines": [
+    {
+     "id": 9,
+     "text": "On a watch face, jewellery fills over 54 minutes of the hour.",
+     "spoken": "On a watch face, jewelry fills over fifty-four minutes of the hour.",
+     "hero": "back to the frame-0 dial (the question steps aside): the ring drains, then gold sweeps round from twelve behind a bright edge with the minute hand and stops at 54.2 minutes on 'fifty'; the jewellery tag turns over to JEWELLERY: 54.2 MIN; the tag under the dial to 60 MIN = ALL OF FY2025-26 REVENUE",
+     "typed": "JEWELLERY: 54.2 MIN · 60 MIN = ALL OF FY2025-26 REVENUE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "And watches get less than four.",
+     "spoken": "And watches get less than four.",
+     "hero": "the steel wedge sweeps 3.6 more minutes from 'watches'; the watches tag turns over to WATCHES: 3.6 MIN on 'four'; then the dark ring (the rest) closes the hour",
+     "typed": "WATCHES: 3.6 MIN",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So gold prices and weddings move Titan more than wristwatches.",
+     "spoken": "So gold prices and weddings move Titan more than wristwatches.",
+     "hero": "down to the next tray: cast-gold GOLD PRICES ('gold') with two gold ingots standing as bars in true ratio, ABOUT 33% (Q1) and 78% (Q4), tag GOLD PRICE, YEAR ON YEAR · FY2025-26 · TITAN ANNUAL REPORT; + WEDDINGS ('weddings'); tag MATTER MORE THAN ('move'); steel WRISTWATCHES ('wristwatches')",
+     "typed": "GOLD PRICES · ABOUT 33% · 78% · Q1 · Q4 · GOLD PRICE, YEAR ON YEAR · FY2025-26 · TITAN ANNUAL REPORT · + WEDDINGS · MATTER MORE THAN · WRISTWATCHES",
+     "gap_after": 0.45
+    },
+    {
+     "id": 12,
+     "text": "A company's name is not its business.",
+     "spoken": "A company's name is not its business.",
+     "hero": "the last tray: cast-gold A NAME IS NOT / A BUSINESS; a swing tag FOLLOW THE MONEY, NOT THE NAME after 'business'; NOT FINANCIAL ADVICE",
+     "typed": "A NAME IS NOT A BUSINESS · FOLLOW THE MONEY, NOT THE NAME · NOT FINANCIAL ADVICE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "Read where the money comes from, because…",
+     "spoken": "Read where the money comes from, because",
+     "hero": "a jeweller's loupe slides along the FOLLOW THE MONEY tag on 'Read'; on 'comes' the camera glides back to the frame-0 dial (loops into line 1)",
+     "typed": "(none new)"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Over 90% of Titan's revenue came from jewellery (FY2025-26): consolidated segment table, note 27(b), 'Revenue (including other income)', year ended 31 Mar 2026, Rs crore: Jewellery 79,660 of a total 88,136 = 90.38% (shown 90.4%, asserted in facts.py). Titan Company Annual Report 2025-26 (published Jul 2026; financial statements dated 8 May 2026), https://www.titancompany.in/sites/default/files/2026-07/Titan%20AR%202026.pdf, printed page 431 (PDF page 433). This is the basis the brief asked for (the annual report's segment table). The same figures were reported by Goodreturns on 8 May 2026 (https://www.goodreturns.in/news/titan-fy26-revenue-rs-88136-crore-driven-by-gold-jewellery-demand-011-1507113.html).",
+  "Basis note: the jewellery segment includes sales of gold ingots to bullion dealers, Rs 10,568 crore in FY2025-26 (consolidated revenue note: 'Include sale of gold-ingots aggregating Rs 10,568 crore ... to various customers dealing in bullion', same annual report). Without them jewellery is still 89.1% of the rest (asserted). Said in the description. Business Today (8 May 2026) gives FY26 consolidated total income Rs 76,078 crore (a different base, without bullion): not used.",
+  "Not the watches it started with / Titan began in 1984 as a watch company, a Tata joint venture: annual report 2025-26 p.4 'Titan's story began in 1984, when the Tata Group and TIDCO came together' and 'What started as a watch company has since evolved into one of India's leading lifestyle companies'; journey timeline p.8 '1984 Incorporated the Company', '1987 Commenced the production of watches'. Titan's heritage page (https://www.titancompany.in/our-heritage, undated, opened 27 Dec 2026): '1984: Incorporation of Titan Company Limited'. TIDCO = Tamilnadu Industrial Development Corporation Limited, co-promoter (annual report). The watch on screen is a generic drawing (no logo).",
+  "In the nineties came Tanishq jewellery: annual report 2025-26 timeline p.8 '1994 Inaugurated the Jewellery facility', '1996 Launched Tanishq'; heritage page '1996: Tanishq jewellery launch'; Titan's jewellery-division page (https://www.titancompany.in/business-division/jewellery-division, undated) 'Titan's foray into jewellery began in 1994 with Tanishq'. The sources differ on the year, so the film says 'in the nineties' and shows JEWELLERY PLANT 1994 · TANISHQ LAUNCHED 1996 (the annual report's own words). The bangles are generic drawings, not Tanishq products; no logo.",
+  "Its latest annual report: the 42nd Annual Report 2025-26 (AGM 27 Jul 2026), the latest as of Jan 2027 (the next covers the year to Mar 2027). Titan Company Annual Report 2025-26 (published Jul 2026; financial statements dated 8 May 2026), https://www.titancompany.in/sites/default/files/2026-07/Titan%20AR%202026.pdf. The ivory page on screen is a RECREATION of its consolidated segment table (note 27(b)): only the table's own row names and figures (Watches 5,267; Jewellery 79,660; Eyecare 916; Others 2,006; Corporate (unallocated) 287; total 88,136; Rs crore; year ended 31st March 2026), labelled as a recreation; listed in photos.json recreations.",
+  "Revenue about Rs 88,000 crore: segment table total 88,136 (Rs crore, revenue including other income, FY2025-26). Spoken 'about eighty-eight thousand crore rupees', shown 88,136.",
+  "Jewellery brought in Rs 79,660 crore: segment table, Jewellery 79,660 (FY2025-26). 90.4% OF TOTAL = 79,660 / 88,136 (asserted).",
+  "Watches Rs 5,267 crore, about 6%: segment table, Watches 5,267 (FY2025-26); 5,267 / 88,136 = 5.98% (shown 6.0%, said 'about six percent'; asserted). Jewellery is 15.1 times watches (not said).",
+  "Watch face (TRUE SCALE): 60 minutes = 100% of FY2025-26 segment revenue. Jewellery 60 x 79,660 / 88,136 = 54.23 min (shown 54.2 MIN, said 'over fifty-four minutes'); watches 60 x 5,267 / 88,136 = 3.59 min (shown 3.6 MIN, said 'less than four'); eyecare + others + corporate 2.18 min (the dark wedge, not labelled). All asserted in facts.py.",
+  "So gold prices and weddings move Titan more than wristwatches: the channel's reading of the annual report 2025-26 (Management Discussion & Analysis, Jewellery Division): 'The Financial Year 2025-26 was a year that saw a continued rise in gold prices, from about 33% year on year in Quarter 1 to 78% year on year in Quarter 4'; 'The volatile gold prices impacted consumer sentiment'; jewellery growth 'driven by resilient consumer demand, continued premiumisation and strong traction across festive and wedding-led occasions'; the risk map lists 'Gold Price Fluctuation'. With jewellery at 90.4% of revenue and watches at 6.0%, what drives jewellery drives the company. On screen: two gold ingots in true ratio labelled ABOUT 33% (Q1) and 78% (Q4), tag GOLD PRICE, YEAR ON YEAR · FY2025-26 · TITAN ANNUAL REPORT (Titan's own words).",
+  "Lesson (the channel's own framing, not advice): a company's name is not its business; read where the money comes from (the segment table). No stock talk, no buy/sell view. Not financial advice (on screen and in the description).",
+  "Leads checked: Goodreturns 8 May 2026 (Rs 79,660 / Rs 5,267 / Rs 88,136 crore, over 90%, about 6%) CONFIRMED by the annual report. Titan FY26 results page (https://www.titancompany.in/news/titan-FY26-results, May 2026: crossed Rs 75,000 crore; Q4 jewellery +50% to Rs 18,195 crore excl. bullion and digi-gold; Q4 total income Rs 20,300 crore) CONFIRMED, not used. Business Today 8 May 2026 (FY26 total income Rs 76,078 crore; PAT Rs 5,073 crore) read, not used (other base; no profit talk).",
+  "No photos (Openverse did not answer on 27 Dec 2026; Wikimedia refuses this machine). Everything is drawn for this video: the velvet, the trays, the watches, dial, bangles, loupe and tags are generic drawings; no brand logo is drawn. Titan, Tanishq, Tata and TIDCO are only typed and spoken as names."
+ ]
+}

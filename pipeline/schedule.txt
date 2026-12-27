@@ -90,3 +90,4 @@ L029_debt_payoff            2027-01-11T23:30:00+05:30
 151_sensex_100_to_80000      2027-01-10T18:30:00+05:30
 152_negative_equity_car_loan 2027-01-11T18:30:00+05:30
 153_nintendo_wii_u_to_switch 2027-01-11T06:30:00+05:30
+154_titan_jewellery_90_percent 2027-01-11T22:30:00+05:30

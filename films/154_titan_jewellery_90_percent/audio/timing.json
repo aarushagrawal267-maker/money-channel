@@ -1,0 +1,125 @@
+{
+  "total_duration": 40.592,
+  "lead_in": 0.3,
+  "tail_out": 0.8,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Over 90% of Titan's revenue came from jewellery.",
+      "vo": "Over ninety percent of Titan's revenue came from jewelry.",
+      "start": 0.3,
+      "end": 3.118,
+      "duration": 2.818
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "Not the watches it started with.",
+      "vo": "Not the watches it started with.",
+      "start": 3.468,
+      "end": 4.975,
+      "duration": 1.506
+    },
+    {
+      "id": 3,
+      "scene": "T02_then",
+      "caption": "Titan began in 1984 as a watch company, a Tata joint venture.",
+      "vo": "Titan began in nineteen eighty-four as a watch company, a Tata joint venture.",
+      "start": 5.475,
+      "end": 9.6,
+      "duration": 4.125
+    },
+    {
+      "id": 4,
+      "scene": "T02_then",
+      "caption": "In the nineties came Tanishq jewellery.",
+      "vo": "In the nineties came Tanishq jewelry.",
+      "start": 10.0,
+      "end": 11.971,
+      "duration": 1.971
+    },
+    {
+      "id": 5,
+      "scene": "T03_books",
+      "caption": "Now open its latest annual report.",
+      "vo": "Now open its latest annual report.",
+      "start": 12.471,
+      "end": 14.374,
+      "duration": 1.903
+    },
+    {
+      "id": 6,
+      "scene": "T03_books",
+      "caption": "Revenue: about \u20b988,000 crore.",
+      "vo": "Revenue, about eighty-eight thousand crore rupees.",
+      "start": 14.724,
+      "end": 17.508,
+      "duration": 2.784
+    },
+    {
+      "id": 7,
+      "scene": "T03_books",
+      "caption": "Jewellery brought in \u20b979,660 crore.",
+      "vo": "Jewelry brought in seventy-nine thousand six hundred sixty crore.",
+      "start": 17.858,
+      "end": 21.029,
+      "duration": 3.17
+    },
+    {
+      "id": 8,
+      "scene": "T03_books",
+      "caption": "Watches? \u20b95,267 crore. About 6%.",
+      "vo": "Watches? Five thousand two hundred sixty-seven crore. About six percent.",
+      "start": 21.379,
+      "end": 25.611,
+      "duration": 4.233
+    },
+    {
+      "id": 9,
+      "scene": "T04_dial",
+      "caption": "On a watch face, jewellery fills over 54 minutes of the hour.",
+      "vo": "On a watch face, jewelry fills over fifty-four minutes of the hour.",
+      "start": 26.111,
+      "end": 29.248,
+      "duration": 3.137
+    },
+    {
+      "id": 10,
+      "scene": "T04_dial",
+      "caption": "And watches get less than four.",
+      "vo": "And watches get less than four.",
+      "start": 29.548,
+      "end": 31.062,
+      "duration": 1.514
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "So gold prices and weddings move Titan more than wristwatches.",
+      "vo": "So gold prices and weddings move Titan more than wristwatches.",
+      "start": 31.562,
+      "end": 34.967,
+      "duration": 3.405
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "A company's name is not its business.",
+      "vo": "A company's name is not its business.",
+      "start": 35.417,
+      "end": 37.186,
+      "duration": 1.768
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "Read where the money comes from, because\u2026",
+      "vo": "Read where the money comes from, because",
+      "start": 37.536,
+      "end": 39.792,
+      "duration": 2.257
+    }
+  ]
+}
