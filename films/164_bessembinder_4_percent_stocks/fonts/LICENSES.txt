@@ -1,0 +1,5 @@
+fig.ttf: Abril Fatface Regular (Copyright 2011 TypeTogether), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/abrilfatface/AbrilFatface-Regular.ttf (gold-leaf figures and headings)
+lab.ttf: Barlow Condensed Bold (Copyright 2017 The Barlow Project Authors, Jeremy Tribby), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (sign-painted labels)
+note.ttf: Barlow Semi Condensed SemiBold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowsemicondensed/BarlowSemiCondensed-SemiBold.ttf (source notes, dates, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

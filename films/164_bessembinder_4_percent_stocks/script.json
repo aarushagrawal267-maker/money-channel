@@ -1,0 +1,144 @@
+{
+ "title": "4% of Stocks Made All the Stock Market's Net Gain. Why?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "4%.",
+     "spoken": "Four percent.",
+     "hero": "frame 0, THE SLUICE AT FIRST LIGHT: on the riverbed at dawn, a weathered silver-pine sign board with 4% in gold leaf, OF US COMPANIES MADE THE MARKET'S WHOLE NET GAIN painted under it, WHY SO FEW? in gold; a steel gold pan on the gravel holds 25 wet pebbles, one of them a gold nugget (1 in 25 = 4%); the nugget glints on 'Four'",
+     "typed": "4% · OF US COMPANIES MADE · THE MARKET'S WHOLE NET GAIN · WHY SO FEW? · US STOCKS 1926–2016 · BESSEMBINDER, JFE 2018",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "That's the share of US companies behind the stock market's entire net gain since 1926.",
+     "spoken": "That's the share of US companies behind the stock market's entire net gain since nineteen twenty-six.",
+     "hero": "the same board; the camera drifts down the painted lines to the source line US STOCKS 1926-2016",
+     "typed": "",
+     "gap_after": 0.12
+    },
+    {
+     "id": 3,
+     "text": "Why so few?",
+     "spoken": "Why so few?",
+     "hero": "the gold WHY SO FEW? glints; the camera starts down the riverbed",
+     "typed": "",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_study",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Finance professor Hendrik Bessembinder tracked every US stock's whole life.",
+     "spoken": "Finance professor Hendrik Bessem-binder tracked every US stock's whole life.",
+     "hero": "the next board: FINANCE PROFESSOR / HENDRIK BESSEMBINDER / ARIZONA STATE UNIVERSITY painted on; a brass assay tag on wire stamped CRSP 1926-2016; EVERY US COMMON STOCK, BIRTH TO END",
+     "typed": "FINANCE PROFESSOR · HENDRIK BESSEMBINDER · ARIZONA STATE UNIVERSITY · EVERY US COMMON STOCK, BIRTH TO END · 1926 · 2016 · CRSP DATA, JUL 1926 – DEC 2016 · JOURNAL OF FINANCIAL ECONOMICS, 2018",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "More than 25,000 companies.",
+     "spoken": "More than twenty-five thousand companies.",
+     "hero": "the sluice: a long timber box with riffle bars, filled from the head with 25,332 wet pebbles (one per company, at true scale, best at top left); 25,332 COMPANIES lands on 'twenty-five'",
+     "typed": "25,332 · COMPANIES · 1 PEBBLE = 1 COMPANY · BEST FIRST, FROM THE TOP · BESSEMBINDER DATA FILE, AS OF 31 DEC 2016",
+     "gap_after": 0.15
+    },
+    {
+     "id": 6,
+     "text": "58% did worse, over their lifetimes, than one-month Treasury bills.",
+     "spoken": "Fifty-eight percent did worse, over their lifetimes, than one-month Treasury bills.",
+     "hero": "dark water rises through the sluice from the bottom: the bottom 14,663 pebbles (57.9%) sink dark; 58% lands on 'Fifty-eight' beside them",
+     "typed": "58% · DID WORSE THAN · 1-MONTH T-BILLS · OVER THEIR LIVES · ASU W. P. CAREY, 17 SEP 2018",
+     "gap_after": 0.2
+    },
+    {
+     "id": 7,
+     "text": "The best 4% created all of the net gain.",
+     "spoken": "The best four percent created all of the net gain.",
+     "hero": "push in on the head of the sluice: the first 13 riffle rows (84 x 13 = 1,092 pebbles) turn to gold nuggets on 'four'; TOP 1,092 COMPANIES = 4%",
+     "typed": "TOP 1,092 · COMPANIES = 4% · ALL $35 TRILLION · OF NET GAIN OVER T-BILLS · 1926–2016 · ASU W. P. CAREY, 17 SEP 2018",
+     "gap_after": 0.15
+    },
+    {
+     "id": 8,
+     "text": "The other 96%, all together, just matched Treasury bills.",
+     "spoken": "The other ninety-six percent, all together, just matched Treasury bills.",
+     "hero": "pull back: every other pebble settles to one flat wet grey; a bracket down the side 96% ALL TOGETHER = T-BILLS",
+     "typed": "96% · ALL TOGETHER · = T-BILLS · 1926–2016 · ASU W. P. CAREY, 17 SEP 2018",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_why",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Why? A stock can only fall 100%.",
+     "spoken": "Why? A stock can only fall one hundred percent.",
+     "hero": "right of the sluice: a gauge board; a grey pebble drops down it and stops dead on the bedrock line -100%: THE MOST IT CAN LOSE",
+     "typed": "A LOSER · 0% · −100% · THE MOST IT CAN LOSE",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "But a winner can rise many times over.",
+     "spoken": "But a winner can rise many times over.",
+     "hero": "beside it a gold nugget climbs a tall gauge board past +100%, +1,000%, +10,000% and out of the top: NO CEILING (illustration)",
+     "typed": "A WINNER · +100% · +1,000% · +10,000% · NO CEILING · ILLUSTRATION · OF THE MATHS, · NOT REAL STOCKS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 11,
+     "text": "Just 90 companies made more than half the gain.",
+     "spoken": "Just ninety companies made more than half the gain.",
+     "hero": "back to the head of the sluice: the first 90 nuggets flare white-gold; 90 COMPANIES, OVER HALF OF THE NET GAIN",
+     "typed": "90 · COMPANIES · OVER HALF · OF THE NET GAIN · 1926–2016 · ASU W. P. CAREY, 17 SEP 2018",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Pick just a few stocks, and the odds are you miss every winner.",
+     "spoken": "Pick just a few stocks, and the odds are you miss every winner.",
+     "hero": "a gold pan: five pebbles dropped in at random, all grey; PICK 5 AT RANDOM, 80% CHANCE NONE IS IN THE TOP 1,092 (illustration)",
+     "typed": "PICK 5 AT RANDOM · 80% · CHANCE NONE IS IN · THE TOP 1,092 · ILLUSTRATION: 5 RANDOM PICKS FROM · THE 25,332 COMPANIES, 1926–2016 DATA",
+     "gap_after": 0.2
+    },
+    {
+     "id": 13,
+     "text": "Broad diversification is how you make sure you own that...",
+     "spoken": "Broad diversification is how you make sure you own that",
+     "hero": "a plank OWN THE MANY AND YOU OWN THE FEW WINNERS over a pan of 25 pebbles with one nugget; then a whip left to the frame-0 board: the loop into line 1 ('Four percent.')",
+     "typed": "OWN THE MANY · AND YOU OWN · THE FEW WINNERS",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "4% (line 1): Hendrik Bessembinder, \"Do stocks outperform Treasury bills?\", Journal of Financial Economics 129(3):440-457, 2018, abstract read on EconPapers https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457: 'the best-performing 4% of listed companies explain the net gain for the entire US stock market since 1926, as other stocks collectively matched Treasury bills.' ASU W. P. Carey News, \"Do stocks outperform Treasury bills?\", 17 Sep 2018, https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills: 'Just over 4 percent of stocks are responsible ...'; '1,092 companies, or 4.3 percent'. The pan's 1 gold pebble in 25 is 4% exactly (illustration).",
+  "That's the share of US companies behind the stock market's entire net gain since 1926: same abstract ('since 1926', 'net gain for the entire US stock market'); ASU: 'between 1926 and 2016'. Shown US STOCKS 1926–2016 · BESSEMBINDER, JFE 2018.",
+  "Why so few?: the hook question (no figure).",
+  "Finance professor Hendrik Bessembinder tracked every US stock's whole life: ASU, 17 Sep 2018: 'Research by Hendrik Bessembinder, finance professor ... evaluated lifetime returns to every U.S. common stock traded on the New York and American stock exchanges and the Nasdaq since 1926.' Arizona State University, W. P. Carey School of Business (ASU research page https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills). CRSP data from Jul 1926 (data file note) to Dec 2016; JFE 2018.",
+  "More than 25,000 companies: Bessembinder, US public stock market wealth creation by company, measured as of Dec 31, 2016 (data file, ASU), https://wpcarey.asu.edu/sites/default/files/2021-10/wealthcreation16_0.xlsx (linked from https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills): 25,332 company rows (CRSP Permco), counted 27 Dec 2026. ASU 17 Sep 2018: 'nearly 26,000 stocks' (stocks = share classes, so more than companies). The paper's own text could not be opened (403). Sluice: 25,332 pebbles, 84 columns x 301 rows + 48, sorted by lifetime wealth creation as in the data file.",
+  "58% did worse, over their lifetimes, than one-month Treasury bills: ASU, 17 Sep 2018, https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills: '58 percent of the stocks failed to beat Treasury bill returns over their lives'; abstract: 'The majority of common stocks ... have lifetime buy-and-hold returns less than one-month Treasuries.' The sluice darkens the data file's 14,663 companies with negative lifetime wealth creation (worse than T-bills in dollars): 14,663 / 25,332 = 57.9% (asserted in facts.py to round to 58).",
+  "The best 4% created all of the net gain: ASU: 'all of the $35 trillion in wealth that stocks created over and above Treasury bills returns between 1926 and 2016 could be attributed to just 1,092 companies, or 4.3 percent'; data file: the top 1,092 reach 99.998% of the $34,823,942 million total ('Cumulative % of Total'). 1,092 / 25,332 = 4.31%; 84 x 13 = 1,092, so they fill the sluice's first 13 rows exactly.",
+  "The other 96%, all together, just matched Treasury bills: ASU: 'the remaining 96 percent of stocks collectively matched one-month Treasury bills'; abstract: 'other stocks collectively matched Treasury bills'. 100 - 4 = 96.",
+  "Why? A stock can only fall 100%: arithmetic (a price cannot go below zero); the abstract attributes the result to 'positive skewness in the distribution of individual stock returns, attributable to skewness in monthly returns and to the effects of compounding'. -100% is shown as the floor.",
+  "But a winner can rise many times over: arithmetic of compounding (no upper limit). The +100%, +1,000%, +10,000% marks are a scale, labelled 'ILLUSTRATION OF THE MATHS, NOT REAL STOCKS'; no stock is named.",
+  "Just 90 companies made more than half the gain: ASU, 17 Sep 2018: 'More than half of the $35 trillion came from just 90 companies'; data file: top 90 = 50.15% of the total. (ASU's 'less than one-third of 1 percent' does not hold for 90 / 25,332 = 0.36%: not used.) The first 90 pebbles of the sluice flare.",
+  "Pick just a few stocks, and the odds are you miss every winner: ASU takeaways: 'The odds are that picking just a few stocks will lead to underperformance.' On screen, an illustration computed in facts.py: 5 picks at random from the 25,332, chance that none is among the top 1,092 = C(24,240, 5) / C(25,332, 5) = 0.802 -> 80% (labelled ILLUSTRATION).",
+  "Broad diversification is how you make sure you own that...: ASU takeaways: 'The results reinforce the desirability of having a well-diversified portfolio, which increases the chances that some of your stocks will become big performers'. Loops into line 1 ('Four percent.'). No fund or stock is named. Not financial advice."
+ ]
+}

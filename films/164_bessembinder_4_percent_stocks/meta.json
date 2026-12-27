@@ -1,0 +1,69 @@
+{
+ "id": "164_bessembinder_4_percent_stocks",
+ "format": "short",
+ "pillar": "markets",
+ "speed": 1.0,
+ "currency": "usd",
+ "title": "4% of Stocks Made All the Stock Market's Net Gain. Why?",
+ "description": "Why did just 4% of stocks make all of the US stock market's net gain? Finance professor Hendrik Bessembinder (Arizona State University) followed every US common stock from 1926 to 2016, 25,332 companies, and found that 58% did worse over their lifetimes than one-month Treasury bills. The best 1,092 companies, about 4%, created all of the market's $35 trillion of net gain over T-bills; the other 96% together just matched T-bills.\n\nWhy: a stock can only fall 100%, but a winner can rise many times over, so a few giant winners carry thousands of losers (90 companies made over half of the gain). The lesson: pick just a handful of stocks and the odds are you miss every one of the few winners. Broad diversification is how you make sure you own them.\n\nThe numbers (US stocks, 1926 to 2016):\n- 1,092 / 25,332 = 4.3% (the \"4%\"); 100% - 4% = 96%.\n- 58% did worse than one-month T-bills over their lives (ASU W. P. Carey, 17 Sep 2018). The author's data file agrees: 14,663 of 25,332 companies (57.9%) created less wealth than T-bills would have.\n- $35 trillion: the market's net wealth creation over one-month T-bills, 1926-2016 ($34.824 trillion as of Dec 2016).\n- 90 companies = 50.15% of that total (data file).\n- 80% = C(24,240, 5) / C(25,332, 5): the chance that 5 companies picked at random from all 25,332 include none of the top 1,092. An illustration, not a forecast.\n- In the video the sluice holds 25,332 pebbles, one per company, in the data file's order (best first); the top 1,092 fill its first 13 rows (84 x 13). The -100%, +100%, +1,000% and +10,000% marks illustrate the maths; they are not real stocks.\n\nSources:\n- Hendrik Bessembinder, \"Do stocks outperform Treasury bills?\", Journal of Financial Economics 129(3):440-457, 2018: https://doi.org/10.1016/j.jfineco.2018.06.004 (abstract: https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457)\n- Bessembinder, US public stock market wealth creation by company, measured as of 31 Dec 2016 (data file, ASU W. P. Carey): https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills\n- ASU W. P. Carey News, \"Do stocks outperform Treasury bills?\", 17 Sep 2018: https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills\n- ASU W. P. Carey News, \"Research shows most stocks haven't outperformed Treasury bills\", 12 Dec 2018: https://news.wpcarey.asu.edu/20181212-research-shows-most-stocks-haven%E2%80%99t-outperformed-treasury-bills\n\nPast results are not a forecast; other periods and markets differ. No stock or fund is recommended. For education only. Not financial advice.\nVisuals: drawn for this video (no photos, no logos).\n\n#Investing #StockMarket #Diversification #Stocks #PersonalFinance",
+ "tags": [
+  "4% of stocks",
+  "bessembinder",
+  "hendrik bessembinder",
+  "do stocks outperform treasury bills",
+  "most stocks underperform",
+  "stock market returns",
+  "stock market facts",
+  "diversification",
+  "why diversify",
+  "stock picking",
+  "treasury bills",
+  "skewness",
+  "investing basics",
+  "long term investing",
+  "personal finance",
+  "money tips"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El 4% de las acciones hizo toda la ganancia neta. ¿Por qué?",
+   "summary": "El profesor de finanzas Hendrik Bessembinder estudió todas las acciones de EE. UU. de 1926 a 2016 (25,332 empresas): el 58% rindió menos en su vida que las letras del Tesoro a un mes. Las mejores 1.092 empresas, cerca del 4%, crearon toda la ganancia neta del mercado sobre las letras (35 billones de dólares); el otro 96%, en conjunto, solo las igualó. Una acción solo puede caer un 100%, pero una ganadora puede multiplicarse. Si eliges pocas acciones, lo probable es que te pierdas a las ganadoras: diversifica. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "4% das ações geraram todo o ganho líquido da bolsa. Por quê?",
+   "summary": "O professor de finanças Hendrik Bessembinder estudou todas as ações dos EUA de 1926 a 2016 (25,332 empresas): 58% renderam menos na vida do que títulos do Tesouro de um mês. As 1.092 melhores empresas, cerca de 4%, criaram todo o ganho líquido do mercado acima desses títulos (US$ 35 trilhões); os outros 96%, juntos, só empataram. Uma ação só pode cair 100%, mas uma vencedora pode se multiplicar. Quem escolhe poucas ações provavelmente perde as vencedoras: diversifique. Não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "सिर्फ 4% शेयरों ने बनाया बाज़ार का पूरा शुद्ध लाभ। क्यों?",
+   "summary": "फ़ाइनेंस प्रोफ़ेसर Hendrik Bessembinder ने 1926 से 2016 तक अमेरिका के हर शेयर (25,332 कंपनियाँ) को परखा: 58% शेयर अपनी पूरी उम्र में एक महीने के Treasury bills से भी पीछे रहे। सबसे अच्छी 1,092 कंपनियों, यानी करीब 4%, ने T-bills के ऊपर बाज़ार का पूरा शुद्ध मुनाफ़ा (35 ट्रिलियन डॉलर) बनाया; बाकी 96% मिलकर सिर्फ़ T-bills के बराबर रहे। शेयर ज़्यादा से ज़्यादा 100% गिर सकता है, पर विजेता कई गुना बढ़ सकता है। गिने-चुने शेयर चुनेंगे तो विजेता छूटने की संभावना ज़्यादा है: विविधीकरण करें। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "4% Saham Menghasilkan Seluruh Untung Bersih Pasar. Kenapa?",
+   "summary": "Profesor keuangan Hendrik Bessembinder meneliti semua saham AS dari 1926 hingga 2016 (25,332 perusahaan): 58% hasilnya sepanjang umurnya kalah dari surat utang Treasury satu bulan. 1.092 perusahaan terbaik, sekitar 4%, menciptakan seluruh untung bersih pasar di atas T-bills (US$35 triliun); 96% sisanya bersama-sama hanya menyamai T-bills. Saham paling banyak turun 100%, tetapi pemenang bisa naik berlipat-lipat. Pilih sedikit saham dan kemungkinan besar Anda melewatkan pemenangnya: diversifikasi. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "4 % der Aktien schufen den ganzen Nettogewinn. Warum?",
+   "summary": "Finanzprofessor Hendrik Bessembinder untersuchte alle US-Aktien von 1926 bis 2016 (25.332 Unternehmen): 58 % schnitten über ihre Lebensdauer schlechter ab als einmonatige Treasury Bills. Die besten 1.092 Unternehmen, rund 4 %, schufen den gesamten Nettogewinn des Marktes über T-Bills (35 Billionen Dollar); die übrigen 96 % zusammen kamen nur auf T-Bill-Niveau. Eine Aktie kann höchstens 100 % verlieren, ein Gewinner sich aber vervielfachen. Wer wenige Aktien wählt, verpasst wahrscheinlich die Gewinner: breit streuen. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "4 % des actions ont fait tout le gain net. Pourquoi ?",
+   "summary": "Le professeur de finance Hendrik Bessembinder a étudié toutes les actions américaines de 1926 à 2016 (25 332 entreprises) : 58 % ont fait moins bien sur leur vie que les bons du Trésor à un mois. Les 1 092 meilleures entreprises, environ 4 %, ont créé tout le gain net du marché au-dessus des T-bills (35 000 milliards de dollars) ; les 96 % restantes, ensemble, les ont seulement égalés. Une action peut perdre au plus 100 %, mais une gagnante peut se multiplier. Avec peu d'actions, vous risquez de rater les gagnantes : diversifiez. Ce n'est pas un conseil financier."
+  }
+ },
+ "sources": [
+  "Hendrik Bessembinder, \"Do stocks outperform Treasury bills?\", Journal of Financial Economics 129(3):440-457, 2018: https://doi.org/10.1016/j.jfineco.2018.06.004 (abstract read on EconPapers: https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457)",
+  "Bessembinder, US public stock market wealth creation by company, measured as of Dec 31, 2016 (data file, ASU): https://wpcarey.asu.edu/sites/default/files/2021-10/wealthcreation16_0.xlsx (from https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills)",
+  "ASU W. P. Carey News, \"Do stocks outperform Treasury bills?\", 17 Sep 2018: https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+  "ASU W. P. Carey News, \"Research shows most stocks haven't outperformed Treasury bills\", 12 Dec 2018: https://news.wpcarey.asu.edu/20181212-research-shows-most-stocks-haven%E2%80%99t-outperformed-treasury-bills"
+ ],
+ "thumbnail": {
+  "big": "4%",
+  "line": "of US companies made the market's whole net gain. Why so few?",
+  "color": "gold"
+ },
+ "music": "audio/score.wav (synthesised by make_score.py: a slow fingerpicked figure in D minor (Karplus-Strong strings), a sine drone and a muted pulse; a river trickle, pebbles pouring and clacking, a low swell and a small gold shimmer, all synthesised)",
+ "air": "Fri 15 Jan 2027 06:30 IST (Thu 14 Jan 2027, 8:00 pm ET)",
+ "photos": [],
+ "thumb_t": 0.0,
+ "thumb_cut": 0.67
+}

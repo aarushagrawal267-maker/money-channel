@@ -1,0 +1,125 @@
+{
+  "total_duration": 37.42,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "4%.",
+      "vo": "Four percent.",
+      "start": 0.3,
+      "end": 1.028,
+      "duration": 0.728
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's the share of US companies behind the stock market's entire net gain since 1926.",
+      "vo": "That's the share of US companies behind the stock market's entire net gain since nineteen twenty-six.",
+      "start": 1.148,
+      "end": 5.619,
+      "duration": 4.471
+    },
+    {
+      "id": 3,
+      "scene": "T01_hook",
+      "caption": "Why so few?",
+      "vo": "Why so few?",
+      "start": 5.739,
+      "end": 6.659,
+      "duration": 0.92
+    },
+    {
+      "id": 4,
+      "scene": "T02_study",
+      "caption": "Finance professor Hendrik Bessembinder tracked every US stock's whole life.",
+      "vo": "Finance professor Hendrik Bessem-binder tracked every US stock's whole life.",
+      "start": 7.009,
+      "end": 10.689,
+      "duration": 3.68
+    },
+    {
+      "id": 5,
+      "scene": "T02_study",
+      "caption": "More than 25,000 companies.",
+      "vo": "More than twenty-five thousand companies.",
+      "start": 10.889,
+      "end": 12.918,
+      "duration": 2.029
+    },
+    {
+      "id": 6,
+      "scene": "T02_study",
+      "caption": "58% did worse, over their lifetimes, than one-month Treasury bills.",
+      "vo": "Fifty-eight percent did worse, over their lifetimes, than one-month Treasury bills.",
+      "start": 13.068,
+      "end": 16.87,
+      "duration": 3.802
+    },
+    {
+      "id": 7,
+      "scene": "T02_study",
+      "caption": "The best 4% created all of the net gain.",
+      "vo": "The best four percent created all of the net gain.",
+      "start": 17.07,
+      "end": 19.185,
+      "duration": 2.115
+    },
+    {
+      "id": 8,
+      "scene": "T02_study",
+      "caption": "The other 96%, all together, just matched Treasury bills.",
+      "vo": "The other ninety-six percent, all together, just matched Treasury bills.",
+      "start": 19.335,
+      "end": 22.763,
+      "duration": 3.428
+    },
+    {
+      "id": 9,
+      "scene": "T03_why",
+      "caption": "Why? A stock can only fall 100%.",
+      "vo": "Why? A stock can only fall one hundred percent.",
+      "start": 23.113,
+      "end": 25.366,
+      "duration": 2.253
+    },
+    {
+      "id": 10,
+      "scene": "T03_why",
+      "caption": "But a winner can rise many times over.",
+      "vo": "But a winner can rise many times over.",
+      "start": 25.516,
+      "end": 27.257,
+      "duration": 1.741
+    },
+    {
+      "id": 11,
+      "scene": "T03_why",
+      "caption": "Just 90 companies made more than half the gain.",
+      "vo": "Just ninety companies made more than half the gain.",
+      "start": 27.457,
+      "end": 29.961,
+      "duration": 2.503
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Pick just a few stocks, and the odds are you miss every winner.",
+      "vo": "Pick just a few stocks, and the odds are you miss every winner.",
+      "start": 30.311,
+      "end": 33.531,
+      "duration": 3.22
+    },
+    {
+      "id": 13,
+      "scene": "T04_lesson",
+      "caption": "Broad diversification is how you make sure you own that...",
+      "vo": "Broad diversification is how you make sure you own that",
+      "start": 33.731,
+      "end": 36.22,
+      "duration": 2.489
+    }
+  ]
+}
