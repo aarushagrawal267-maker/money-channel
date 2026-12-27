@@ -254,3 +254,5 @@
   (each needs a fresh research step like L030's).
 - L030 UPI stage 1 committed (deaa069: the exchange switchboard, 102 lines, 7:50.2, ch1 a cash country). Short 153 Nintendo started 27 Dec; L030 stage 2 brief ready (scratchpad/briefL030_2.txt).
 - 27 Dec: Short 153 Wii U uploaded (GPgpo-UcpIo, public Mon 11 Jan 06:30 IST). L030 stage 2 committed (8d76642: ch2 one address, ch3 the shock). Short 154 Titan started; L030 stage 3 brief ready (scratchpad/briefL030_3.txt).
+
+- 27 Dec: Short 154 Titan approved (1646856) and uploaded: k04uHrTb99M, private, publishAt 2027-01-11T17:00Z (Mon 11 Jan 22:30 IST), PT41S, thumbnail set. L030 stage 3 (ch4-5) agent started with scratchpad/briefL030_3.txt. Brief 155 (net_worth_median_vs_average, Tue 12 Jan 06:30) generated; launch after stage 3 is reviewed.
