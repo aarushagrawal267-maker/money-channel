@@ -3143,5 +3143,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "162_toblerone_shrinkflation",
+    "video_id": "xtuC7aF70D4",
+    "url": "https://youtu.be/xtuC7aF70D4",
+    "title": "What Is Shrinkflation? Toblerone Cut 10% and Kept the Box",
+    "uploaded_at": "2026-12-27T21:35:44Z",
+    "publish_at": "2027-01-14T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
