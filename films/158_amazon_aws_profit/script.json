@@ -1,0 +1,159 @@
+{
+ "title": "How Amazon Really Makes Money: AWS Is 57% of Profit",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "18% of Amazon's sales. 57% of its operating profit.",
+     "spoken": "Eighteen percent of Amazon's sales. Fifty-seven percent of its operating profit.",
+     "hero": "frame 0, THE COLD AISLE: a data hall floor at night from above; white stencil HOW DOES AMAZON / REALLY MAKE MONEY?, an asset label AWS, ITS CLOUD ARM, IS, then 18% OF SALES beside a bigger cold-blue 57% OF OPERATING PROFIT; each pulses on its word",
+     "typed": "HOW DOES AMAZON · REALLY MAKE MONEY? · AWS, ITS CLOUD ARM, IS · 18% · OF SALES · 57% · OF OPERATING PROFIT · FY2025 · AMAZON 10-K + Q4 RESULTS, FEB 5, 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "And most people never see it.",
+     "spoken": "And most people never see it.",
+     "hero": "the camera drops to a floor tile lifted out of the floor: cold light and cables glow in the dark space under it; UNDER THE FLOOR",
+     "typed": "UNDER THE FLOOR",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_sales",
+   "lines": [
+    {
+     "id": 3,
+     "text": "They picture boxes on the doorstep.",
+     "spoken": "They picture boxes on the doorstep.",
+     "hero": "beside the hole, a cardboard parcel drops onto the floor on 'boxes' (generic shipping label, no logo); WHAT PEOPLE SEE",
+     "typed": "WHAT PEOPLE SEE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "In 2025, Amazon's sales hit $716.9 billion.",
+     "spoken": "In twenty twenty-five, Amazon's sales hit seven hundred sixteen point nine billion dollars.",
+     "hero": "TRUE SCALE: a field marked out in hazard tape; while the number is spoken 716.9 empty floor squares (27 to a row, 1 SQUARE = $1 BILLION) sweep in row by row; $716.9 BILLION lands on 'seven' ($???.? BILLION before)",
+     "typed": "$716.9 BILLION · AMAZON NET SALES · FY2025 · 1 SQUARE = $1 BILLION",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "Stores, ads and Prime brought in $588 billion of it.",
+     "spoken": "Stores, ads and Prime brought in five hundred eighty-eight billion of it.",
+     "hero": "parcels drop onto the first 588.2 squares, top row first; on a dark plate STORES, ADS & PRIME, and $588B lands on 'five'",
+     "typed": "STORES, ADS & PRIME · $588B · NORTH AMERICA + INTERNATIONAL SEGMENTS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "But Amazon Web Services rents computing power to other companies.",
+     "spoken": "But Amazon Web Services rents computing power to other companies.",
+     "hero": "the last 128.7 squares, at the bottom of the field, light up as cold-blue perforated floor tiles, glowing from below; the label AMAZON WEB SERVICES (AWS) under the field",
+     "typed": "AMAZON WEB SERVICES (AWS) · COMPUTING POWER, STORAGE, DATABASES",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "It made $128.7 billion. Just 18%.",
+     "spoken": "It made one hundred twenty-eight point seven billion. Just eighteen percent.",
+     "hero": "under the blue band $128.7B lands on 'one', and 18% OF SALES on 'eighteen'",
+     "typed": "$128.7B · 18% · OF SALES",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_profit",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Now follow the profit.",
+     "spoken": "Now follow the profit.",
+     "hero": "a yellow fibre run draws from the sales field across the floor; the camera follows it to a small empty marked-out patch at the same scale; tag → OPERATING PROFIT",
+     "typed": "→ OPERATING PROFIT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "Of $80 billion in operating profit,",
+     "spoken": "Of eighty billion dollars in operating profit,",
+     "hero": "80.0 squares (10 to a row) appear at the SAME scale, a ninth of the sales field; $80.0B lands on 'eighty'",
+     "typed": "$80.0B · OPERATING PROFIT · FY2025 · SAME SCALE: 1 SQUARE = $1 BILLION",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "AWS made $45.6 billion. 57%.",
+     "spoken": "AWS made forty-five point six billion. Fifty-seven percent.",
+     "hero": "parcels fill the first 34.4 squares on 'AWS' and the last 45.6 turn cold blue; AWS $45.6B lands on 'forty-five'; 57% OF OPERATING PROFIT lands on 'fifty-seven'",
+     "typed": "AWS $45.6B · 57% · OF OPERATING PROFIT · STORES, ADS & PRIME $34.4B",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_why",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Every $100 of cloud sales left about $35 of profit.",
+     "spoken": "Every hundred dollars of cloud sales left about thirty-five dollars of profit.",
+     "hero": "up the floor: two 10 x 10 grids of $1 squares (1 SQUARE = $1); in the AWS grid 35.4 squares light blue, ≈$35 lands on 'thirty'",
+     "typed": "OPERATING PROFIT · FROM EVERY $100 OF SALES · FY2025 · 1 SQUARE = $1 · AWS · ≈$35",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "The store side left about $6.",
+     "spoken": "The store side left about six dollars.",
+     "hero": "in the STORES, ADS & PRIME grid only 5.8 squares fill with parcels; ≈$6 lands on 'six'",
+     "typed": "STORES, ADS & PRIME · ≈$6 · OPERATING INCOME ÷ SALES, FROM AMAZON'S 10-K",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 13,
+     "text": "To understand any company, follow the profit, not the sales.",
+     "spoken": "To understand any company, follow the profit, not the sales.",
+     "hero": "the fibre runs on up the floor: an asset label THE LESSON and SALES in white; the fibre's arrow reaches PROFIT, which lights yellow on 'profit'; SALES is struck through in red on 'sales'",
+     "typed": "THE LESSON · PROFIT · SALES",
+     "gap_after": 0.25
+    },
+    {
+     "id": 14,
+     "text": "That's the part most people never see:",
+     "spoken": "That's the part most people never see:",
+     "hero": "a whip back across the floor to the hook, exactly as at frame 0: the loop",
+     "typed": "",
+     "gap_after": 0.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "18% of Amazon's sales. 57% of its operating profit. (AWS, FY2025): Amazon.com, Inc., 'Amazon.com Announces Fourth Quarter Results', Feb 5, 2026, https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx: 'Net sales increased 12% to $716.9 billion in 2025'; 'AWS segment sales increased 20% year-over-year to $128.7 billion'; 'Operating income increased to $80.0 billion in 2025'; 'AWS segment operating income was $45.6 billion'. Exact figures in the Form 10-K for 2025 (signed Feb 5, 2026; Amazon 2025 Annual Report, https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf; SEC https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm), Note 10 Segment Information, in millions: AWS net sales 128,725 of consolidated 716,924 = 17.96% -> 18%; AWS operating income 45,606 of consolidated 79,975 = 57.03% -> 57% (both asserted in facts.py). The 10-K's segment operating incomes (North America 29,619 + International 4,750 + AWS 45,606) add up exactly to the consolidated 79,975, so the 57% is AWS's share of the whole company's operating income. 'Operating profit' = operating income in Amazon's filings.",
+  "And most people never see it: the channel's framing. AWS sells to organisations, not shoppers: the 10-K: 'The AWS segment consists of amounts earned from global sales of compute, storage, database, and other services for start-ups, enterprises, government agencies, and academic institutions.' The lifted floor tile and cables are a drawn illustration (generic data hall, no logo, not a real Amazon site).",
+  "They picture boxes on the doorstep: the channel's framing. The parcel is a drawn illustration (generic shipping label, no logo).",
+  "In 2025, Amazon's sales hit $716.9 billion: news release, Feb 5, 2026: 'Net sales increased 12% to $716.9 billion in 2025, compared with $638.0 billion in 2024.' 10-K Note 10: consolidated net sales $716,924 million (year ended Dec 31, 2025). On screen: $716.9 BILLION · AMAZON NET SALES · FY2025. TRUE SCALE: 716.9 squares, one per $1 billion (27 to a row; the last square 0.9 filled).",
+  "Stores, ads and Prime brought in $588 billion of it: North America $426.3B + International $161.9B = $588.2B (news release, Feb 5, 2026: 'North America segment sales increased 10% year-over-year to $426.3 billion', 'International segment sales increased 13% year-over-year to $161.9 billion'; 10-K: 426,305 + 161,894 = 588,199 million). The 10-K: 'The North America segment primarily consists of amounts earned from retail sales of consumer products (including from sellers) and advertising and subscription services through North America-focused online and physical stores' (International: the same through internationally-focused online stores); subscription services include 'fees associated with Amazon Prime memberships'. Said '$588 billion' (588.2 rounded), shown $588B with NORTH AMERICA + INTERNATIONAL SEGMENTS; 588.2 parcel squares.",
+  "But Amazon Web Services rents computing power to other companies: 10-K, Feb 5, 2026: AWS 'offers a broad set of on-demand technology services, including compute, storage, database, analytics' and the AWS segment consists of 'global sales of compute, storage, database, and other services for start-ups, enterprises, government agencies, and academic institutions'. 'Rents' = sells on demand, pay as you go. On screen: AMAZON WEB SERVICES (AWS) · COMPUTING POWER, STORAGE, DATABASES.",
+  "It made $128.7 billion. Just 18%: news release, Feb 5, 2026: 'AWS segment sales increased 20% year-over-year to $128.7 billion.' 10-K: 128,725 / 716,924 = 17.96% -> 18% (asserted; the release's rounded figures give 128.7 / 716.9 = 17.95% too). 128.7 blue squares of 716.9.",
+  "Now follow the profit: the yellow fibre run on the floor (illustration) leads to the operating-profit patch at the same scale.",
+  "Of $80 billion in operating profit: news release, Feb 5, 2026: 'Operating income increased to $80.0 billion in 2025, compared with $68.6 billion in 2024.' 10-K: consolidated operating income $79,975 million. On screen: $80.0B · OPERATING PROFIT · FY2025 · SAME SCALE: 1 SQUARE = $1 BILLION; 80.0 squares (10 to a row), 716.9 / 80.0 = 9.0 times smaller than the sales field.",
+  "AWS made $45.6 billion. 57%: news release, Feb 5, 2026: 'AWS segment operating income was $45.6 billion, compared with operating income of $39.8 billion in 2024.' 10-K: 45,606 / 79,975 = 57.03% -> 57% (asserted; 45.6 / 80.0 = 57.0% too). The rest, $34.4B = 80.0 - 45.6 (10-K: North America 29,619 + International 4,750 = 34,369 million), shown as STORES, ADS & PRIME $34.4B; 45.6 blue squares + 34.4 parcel squares.",
+  "Every $100 of cloud sales left about $35 of profit: computed from the 10-K (Feb 5, 2026): AWS operating income 45,606 / AWS net sales 128,725 = 35.43% -> $35.43 per $100 of sales, said 'about $35', shown ≈$35 (35.4 of 100 $1 squares). 'Profit' here = operating income (labelled OPERATING PROFIT on screen).",
+  "The store side left about $6: computed from the 10-K (Feb 5, 2026): (North America 29,619 + International 4,750) / (426,305 + 161,894) = 34,369 / 588,199 = 5.84% -> $5.84 per $100, said 'about six dollars', shown ≈$6 (5.8 of 100 squares). On screen: OPERATING INCOME ÷ SALES, FROM AMAZON'S 10-K.",
+  "To understand any company, follow the profit, not the sales: the channel's lesson, drawn from the figures above (AWS: 18% of sales, 57% of operating profit). For education only, not financial advice (on screen and in the description). No stock tip, no buy or sell view.",
+  "That's the part most people never see: loops into line 1 ('... never see: 18% of Amazon's sales. 57% of its operating profit.').",
+  "Not used: net income ($77.7B, which includes $17.3B of total non-operating income), advertising sales ($68.6B), AWS growth rates by quarter, 2026 quarterly results (FY2025 is the latest full year on the air date, Jan 13, 2027; Amazon's 2026 results are due in early Feb 2027), capital spending, and any stock price or valuation."
+ ]
+}

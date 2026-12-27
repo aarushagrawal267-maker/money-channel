@@ -1,0 +1,10 @@
+hall.ttf: Oxanium, weight 800 static instance (made with fontTools instancer from Oxanium[wght].ttf; Copyright 2019 The Oxanium Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/oxanium/Oxanium%5Bwght%5D.ttf (floor stencil words and figures)
+hallm.ttf: Oxanium, weight 600 static instance (same source and licence) (smaller floor words)
+lab.ttf: Red Hat Mono, weight 600 static instance (made with fontTools instancer from RedHatMono[wght].ttf; Copyright 2024 The Red Hat Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/redhatmono/RedHatMono%5Bwght%5D.ttf (thermal asset labels)
+labb.ttf: Red Hat Mono, weight 700 static instance (same source and licence) (asset labels, bold)
+ui.ttf: Red Hat Text, weight 500 static instance (made with fontTools instancer from RedHatText[wght].ttf; Copyright 2024 The Red Hat Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/redhattext/RedHatText%5Bwght%5D.ttf (notes, sources, fixed lines)
+uib.ttf: Red Hat Text, weight 700 static instance (same source and licence) (notes, bold)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

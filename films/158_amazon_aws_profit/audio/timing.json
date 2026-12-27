@@ -1,0 +1,134 @@
+{
+  "total_duration": 45.013,
+  "lead_in": 0.3,
+  "tail_out": 0.9,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "18% of Amazon's sales. 57% of its operating profit.",
+      "vo": "Eighteen percent of Amazon's sales. Fifty-seven percent of its operating profit.",
+      "start": 0.3,
+      "end": 4.538,
+      "duration": 4.238
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "And most people never see it.",
+      "vo": "And most people never see it.",
+      "start": 4.838,
+      "end": 6.256,
+      "duration": 1.418
+    },
+    {
+      "id": 3,
+      "scene": "T02_sales",
+      "caption": "They picture boxes on the doorstep.",
+      "vo": "They picture boxes on the doorstep.",
+      "start": 6.606,
+      "end": 8.158,
+      "duration": 1.553
+    },
+    {
+      "id": 4,
+      "scene": "T02_sales",
+      "caption": "In 2025, Amazon's sales hit $716.9 billion.",
+      "vo": "In twenty twenty-five, Amazon's sales hit seven hundred sixteen point nine billion dollars.",
+      "start": 8.458,
+      "end": 13.09,
+      "duration": 4.631
+    },
+    {
+      "id": 5,
+      "scene": "T02_sales",
+      "caption": "Stores, ads and Prime brought in $588 billion of it.",
+      "vo": "Stores, ads and Prime brought in five hundred eighty-eight billion of it.",
+      "start": 13.39,
+      "end": 16.958,
+      "duration": 3.568
+    },
+    {
+      "id": 6,
+      "scene": "T02_sales",
+      "caption": "But Amazon Web Services rents computing power to other companies.",
+      "vo": "But Amazon Web Services rents computing power to other companies.",
+      "start": 17.258,
+      "end": 20.673,
+      "duration": 3.415
+    },
+    {
+      "id": 7,
+      "scene": "T02_sales",
+      "caption": "It made $128.7 billion. Just 18%.",
+      "vo": "It made one hundred twenty-eight point seven billion. Just eighteen percent.",
+      "start": 20.973,
+      "end": 24.32,
+      "duration": 3.347
+    },
+    {
+      "id": 8,
+      "scene": "T03_profit",
+      "caption": "Now follow the profit.",
+      "vo": "Now follow the profit.",
+      "start": 24.67,
+      "end": 25.838,
+      "duration": 1.168
+    },
+    {
+      "id": 9,
+      "scene": "T03_profit",
+      "caption": "Of $80 billion in operating profit,",
+      "vo": "Of eighty billion dollars in operating profit,",
+      "start": 26.088,
+      "end": 28.532,
+      "duration": 2.444
+    },
+    {
+      "id": 10,
+      "scene": "T03_profit",
+      "caption": "AWS made $45.6 billion. 57%.",
+      "vo": "AWS made forty-five point six billion. Fifty-seven percent.",
+      "start": 28.682,
+      "end": 32.65,
+      "duration": 3.968
+    },
+    {
+      "id": 11,
+      "scene": "T04_why",
+      "caption": "Every $100 of cloud sales left about $35 of profit.",
+      "vo": "Every hundred dollars of cloud sales left about thirty-five dollars of profit.",
+      "start": 33.05,
+      "end": 36.474,
+      "duration": 3.425
+    },
+    {
+      "id": 12,
+      "scene": "T04_why",
+      "caption": "The store side left about $6.",
+      "vo": "The store side left about six dollars.",
+      "start": 36.724,
+      "end": 38.557,
+      "duration": 1.833
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "To understand any company, follow the profit, not the sales.",
+      "vo": "To understand any company, follow the profit, not the sales.",
+      "start": 38.907,
+      "end": 42.062,
+      "duration": 3.155
+    },
+    {
+      "id": 14,
+      "scene": "T05_lesson",
+      "caption": "That's the part most people never see:",
+      "vo": "That's the part most people never see:",
+      "start": 42.312,
+      "end": 44.113,
+      "duration": 1.801
+    }
+  ]
+}

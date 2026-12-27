@@ -1,0 +1,142 @@
+{
+ "id": "158_amazon_aws_profit",
+ "film": true,
+ "format": "short",
+ "title": "How Amazon Really Makes Money: AWS Is 57% of Profit",
+ "description": "How does Amazon really make money? In 2025, Amazon Web Services (AWS), its cloud computing arm, made $128.7 billion of Amazon's $716.9 billion in sales (just 18%) but $45.6 billion of its $80.0 billion operating profit (57%). The stores, ads and Prime brought in most of the sales ($588.2 billion) but kept far less of each dollar.\n\nThe lesson: to understand any company, follow the profit, not the sales.\n\nThe numbers (fiscal year 2025, ended Dec 31, 2025; Amazon's own figures):\n- Net sales $716.9B = North America $426.3B + International $161.9B + AWS $128.7B. AWS share: 128.7 / 716.9 = 18%.\n- Operating income $80.0B; AWS $45.6B (2024: $39.8B). AWS share: 45.6 / 80.0 = 57%. The three segments add up to the whole ($79,975M in the 10-K).\n- Operating profit per $100 of sales: AWS about $35 (45.6 / 128.7); North America + International about $6 (34.4 / 588.2).\n- In the video, one floor square = $1 billion (716.9 squares of sales, 80.0 of operating profit, same scale); in the last grids one square = $1.\n- \"Operating profit\" here means operating income, as Amazon reports it. Amazon's 2026 results are due in early Feb 2027.\n\nSources:\n- Amazon.com, Inc., \"Amazon.com Announces Fourth Quarter Results\" (Feb 5, 2026): https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx\n- Amazon.com, Inc., Form 10-K for 2025, Note 10 Segment Information (Amazon 2025 Annual Report; signed Feb 5, 2026): https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf\n- Same 10-K on SEC EDGAR: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm\n\nNo photos: the data hall, floor tiles, racks, parcel and labels are drawn for this video (generic, no logos, not a real Amazon site). Voice: Chatterbox (open voice model). Music and sound effects: synthesised for this video. Not affiliated with or endorsed by Amazon.\n\nFor education only. Not financial advice. Not a recommendation to buy or sell any stock.\n\n#amazon #aws #cloudcomputing #business #moneyexplained",
+ "tags": [
+  "how amazon makes money",
+  "amazon",
+  "aws",
+  "amazon web services",
+  "aws profit",
+  "amazon operating income",
+  "amazon 2025 results",
+  "amazon revenue breakdown",
+  "amazon business model",
+  "cloud computing",
+  "follow the profit",
+  "operating margin",
+  "amazon segments",
+  "business explained",
+  "how companies make money"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cómo gana dinero Amazon de verdad: AWS, el 57% del beneficio",
+   "summary": "¿Cómo gana dinero Amazon de verdad? En 2025, Amazon Web Services (AWS), su negocio de computación en la nube, vendió $128.7 mil millones de los $716.9 mil millones de Amazon: solo el 18%. Pero aportó $45.6 mil millones de sus $80.0 mil millones de beneficio operativo: el 57%. Las tiendas, la publicidad y Prime vendieron más ($588.2 mil millones) pero se quedaron con mucho menos de cada dólar: unos $6 por cada $100 de ventas, frente a unos $35 de AWS. Lección: para entender una empresa, sigue el beneficio, no las ventas. Fuente: informe 10-K y resultados de Amazon (5 feb 2026). No es asesoría financiera."
+  },
+  "pt": {
+   "title": "Como a Amazon ganha dinheiro de verdade: AWS é 57% do lucro",
+   "summary": "Como a Amazon ganha dinheiro de verdade? Em 2025, a Amazon Web Services (AWS), seu negócio de computação em nuvem, vendeu $128.7 bilhões dos $716.9 bilhões da Amazon: só 18%. Mas gerou $45.6 bilhões dos $80.0 bilhões de lucro operacional: 57%. As lojas, os anúncios e o Prime venderam mais ($588.2 bilhões), mas ficaram com bem menos de cada dólar: cerca de $6 a cada $100 de vendas, contra cerca de $35 da AWS. Lição: para entender uma empresa, siga o lucro, não as vendas. Fonte: relatório 10-K e resultados da Amazon (5 fev 2026). Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "Amazon असल में पैसा कैसे कमाता है: AWS से 57% मुनाफ़ा",
+   "summary": "Amazon असल में पैसा कैसे कमाता है? 2025 में Amazon Web Services (AWS), यानी उसका क्लाउड कंप्यूटिंग बिज़नेस, Amazon की $716.9 बिलियन की बिक्री में से $128.7 बिलियन लाया: सिर्फ़ 18%. लेकिन $80.0 बिलियन के ऑपरेटिंग मुनाफ़े में से $45.6 बिलियन AWS से आया: 57%. स्टोर, विज्ञापन और Prime ने ज़्यादा बिक्री की ($588.2 बिलियन), पर हर $100 की बिक्री पर करीब $6 ही बचे, जबकि AWS में करीब $35. सबक: किसी कंपनी को समझना है तो बिक्री नहीं, मुनाफ़ा देखें. स्रोत: Amazon का 10-K और नतीजे (5 फ़रवरी 2026). यह वित्तीय सलाह नहीं है."
+  },
+  "id": {
+   "title": "Cara Amazon sebenarnya cari uang: AWS 57% dari laba",
+   "summary": "Bagaimana Amazon sebenarnya menghasilkan uang? Pada 2025, Amazon Web Services (AWS), bisnis komputasi awannya, menjual $128.7 miliar dari total penjualan Amazon $716.9 miliar: hanya 18%. Tetapi AWS menyumbang $45.6 miliar dari laba operasi $80.0 miliar: 57%. Toko, iklan, dan Prime menjual lebih banyak ($588.2 miliar), tetapi hanya menyisakan sekitar $6 dari setiap $100 penjualan, dibanding sekitar $35 di AWS. Pelajaran: untuk memahami sebuah perusahaan, ikuti labanya, bukan penjualannya. Sumber: laporan 10-K dan hasil kuartal Amazon (5 Feb 2026). Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Wie Amazon wirklich Geld verdient: AWS ist 57% des Gewinns",
+   "summary": "Wie verdient Amazon wirklich Geld? 2025 machte Amazon Web Services (AWS), das Cloud-Geschäft, $128.7 Milliarden von Amazons $716.9 Milliarden Umsatz: nur 18%. Aber AWS brachte $45.6 Milliarden der $80.0 Milliarden operativen Gewinns: 57%. Die Shops, die Werbung und Prime machten den größten Umsatz ($588.2 Milliarden), behielten aber nur etwa $6 von jeden $100 Umsatz, AWS etwa $35. Lektion: Wer ein Unternehmen verstehen will, folgt dem Gewinn, nicht dem Umsatz. Quelle: Amazons 10-K und Quartalszahlen (5. Feb. 2026). Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Comment Amazon gagne son argent : AWS fait 57% du profit",
+   "summary": "Comment Amazon gagne-t-il vraiment de l'argent ? En 2025, Amazon Web Services (AWS), son activité de cloud, a réalisé $128.7 milliards des $716.9 milliards de ventes d'Amazon : seulement 18 %. Mais AWS a apporté $45.6 milliards des $80.0 milliards de bénéfice d'exploitation : 57 %. Les boutiques, la publicité et Prime font l'essentiel des ventes ($588.2 milliards) mais ne gardent qu'environ $6 par tranche de $100 de ventes, contre environ $35 pour AWS. Leçon : pour comprendre une entreprise, suivez le profit, pas les ventes. Source : rapport 10-K et résultats d'Amazon (5 févr. 2026). Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "57%",
+  "line": "How does Amazon really make money?",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Eighteen percent of Amazon's sales. Fifty-seven percent of its operating profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And most people never see it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They picture boxes on the doorstep.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-five, Amazon's sales hit seven hundred sixteen point nine billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Stores, ads and Prime brought in five hundred eighty-eight billion of it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But Amazon Web Services rents computing power to other companies.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It made one hundred twenty-eight point seven billion. Just eighteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now follow the profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Of eighty billion dollars in operating profit,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "AWS made forty-five point six billion. Fifty-seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every hundred dollars of cloud sales left about thirty-five dollars of profit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The store side left about six dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To understand any company, follow the profit, not the sales.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the part most people never see:",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}
