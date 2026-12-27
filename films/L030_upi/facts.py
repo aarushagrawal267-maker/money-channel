@@ -1161,6 +1161,128 @@ ANNOUNCED_S, DEFERRED_S = "ANNOUNCED  ·  15 SEP 2026", "DEFERRED  ·  13 OCT 20
 UPTO_LINE1, UPTO_LINE2 = "OF PAYMENTS TO SHOPS", f"ARE ₹{IN(PPI_FLOOR)} OR LESS"
 SCOPE_S = f"ABOVE ₹{IN(NEW_MDR_FLOOR)}: THE PLAN'S SCOPE"
 
+# ======================================================================== STAGE 4 BLOCK (chapter VI, the finale, 27 Dec 2026)
+# Every new on-screen string and lamp count of chapter 6 and the finale (and the two chapter-4 fixes), computed from the
+# blocks above and asserted. Nothing above this line is changed (MODEL, FILM, STAGE 2, STAGE 3 blocks, STATUS constants).
+
+# 4A (fix): the axis has its own marks, keyed at the axis: a small triangle under a month whose figure is AS REPORTED
+# (press reports of NPCI data); the months without any figure are a dashed stretch of the axis, labelled in its break
+AXIS_KEY_S = "FIGURE AS REPORTED  ·  UNMARKED MONTHS: RBI"
+assert CURVE_REPORTED and all(MONTHLY[k]["hand"] == "SECOND" for k in CURVE_REPORTED)
+GAP_FROM, GAP_TO = "2017-01", "2019-09"                       # the big gap: no figure between these two months
+assert GAP_FROM in CURVE_KEYS and GAP_TO in CURVE_KEYS and CURVE_KEYS.index(GAP_TO) == CURVE_KEYS.index(GAP_FROM) + 1
+# 4E (fix): the screen claims only what the voice says ("The biggest sums still move through RTGS"): no RTGS figure
+REST_VALUE_LINE2 = f"THE OTHER {REST_VALUE_S}: OTHER SYSTEMS"  # "THE OTHER 90.3%: OTHER SYSTEMS" (not all RTGS)
+RTGS_SUB = "FOR LARGE TRANSFERS"
+assert REST_VALUE_LINE2 == "THE OTHER 90.3%: OTHER SYSTEMS"
+
+# 6A outages (lines 83-85): a calendar strip 26 Mar -> 12 Apr 2025, three fault days [OUT25]
+_d0 = _dt.date(2025, 3, 26)
+OUT_DATES = [_d0 + _dt.timedelta(days=k) for k in range(OUTAGE_DAYS + 1)]     # 18 tiles: 26 Mar ... 12 Apr 2025
+OUT_LABELS = [str(d.day) for d in OUT_DATES]
+OUT_FAULT_K = [k for k, d in enumerate(OUT_DATES) if f"{d.day} {d.strftime('%b')} {d.year}" in OUTAGES_2025]
+assert OUT_FAULT_K == [0, 7, 17] and len(OUT_LABELS) == 18 and OUT_LABELS[0] == "26" and OUT_LABELS[-1] == "12"
+OUT_MONTHS = [(0, "MAR 2025"), (OUT_LABELS.index("1"), "APR 2025")]
+OUT_DAYS_S = f"{OUTAGE_DAYS} DAYS"                             # "17 DAYS" ("in under three weeks")
+OUT_COUNT_S = f"{len(OUTAGES_2025)} DISRUPTIONS"              # "3 DISRUPTIONS"
+assert (OUT_DAYS_S, OUT_COUNT_S) == ("17 DAYS", "3 DISRUPTIONS")
+OUT_KEY_S = "A DARK LAMP: A DAY UPI WAS DISRUPTED"
+OUT_HEAD = "1 OF 3  ·  OUTAGES"
+NPCI_PLATE_S = "NPCI  ·  12 APR 2025"                         # its statement is SPOKEN (line 84): not typed
+SRC_OUT = "AS REPORTED: NEWS ON AIR · GREATER KASHMIR · 12 APR 2025"
+assert OUTAGES_2025[-1] == "12 Apr 2025"
+SHARE_LINE6 = "OF DIGITAL PAYMENTS, BY COUNT"                 # 1A's 87% returns (SHARE_S, RBI, Sep 2026)
+assert SHARE_LINE6 == SHARE_SUB and SHARE_LAMPS == 87
+
+# 6B fraud, in proportion (lines 86-90) [LS-FRAUD]: calm, no red; ONE LAMP = ₹1,000 (100 lamps = ₹1 lakh paid)
+FRAUD_HEAD = "2 OF 3  ·  FRAUD  ·  FY 2025-26"
+FRAUD_CASES_L = "CASES"
+FRAUD_RS_L = "AMOUNT INVOLVED"
+LAMP_FRAUD = 1_000                                           # ₹ per lamp on the rail
+RAIL_N = int(LAKH / LAMP_FRAUD)                               # 100 lamps = ₹1 lakh paid
+UNIT_FRAUD = "ONE LAMP = ₹1,000"
+RAIL_NOTE = f"{RAIL_N} LAMPS = ₹1 LAKH OF UPI PAYMENTS"
+FRAUD_SLIVER = fraud_rs_per_lakh_fy26 / LAMP_FRAUD            # the ₹4 as a share of ONE lamp: 0.0041 (0.4 %)
+SLIVER_S = f"THE ₹{fraud_rs_per_lakh_fy26:.0f}: {FRAUD_SLIVER * 100:.1f}% OF ONE LAMP"   # "THE ₹4: 0.4% OF ONE LAMP"
+assert RAIL_N == 100 and SLIVER_S == "THE ₹4: 0.4% OF ONE LAMP" and 0.003 < FRAUD_SLIVER < 0.005
+FRAUD_DERIV_S = f"= {FRAUD_RS_S} ÷ {FY26_VAL_S} PAID"   # "= ₹1,300 CRORE ÷ ₹314 LAKH CRORE PAID" (FY 2025-26 in the header)
+assert abs(FRAUD["FY26"][1] / ANNUAL["FY26"]["val"] * LAKH - fraud_rs_per_lakh_fy26) < 1e-9
+SRC_FRAUD_1, SRC_FRAUD_2 = "MINISTRY OF FINANCE · LOK SABHA WRITTEN REPLY", "21 DEC 2026 · AS REPORTED: FREE PRESS JOURNAL, INC42"
+assert SRC_FRAUD.startswith(SRC_FRAUD_1) and "21 DEC 2026" in SRC_FRAUD
+SAFEGUARDS = ["DEVICE BINDING", "PIN  ·  TWO FACTORS", "DAILY LIMITS", "NPCI  ·  FRAUD MONITORING"]   # [LS-FRAUD]
+assert "device binding, PIN-based two-factor authentication, daily limits" in _DOC_WORDS and "fraud monitoring" in _DOC_WORDS
+SRC_SAFE = "SAFEGUARDS: AS LISTED IN THE SAME REPLY"
+
+# 6C concentration (lines 91-94) [NPCI-APP] [NPCI-CAP]: plain type, no logo, no app colour; ONE LAMP = 1% of UPI payments
+CONC_HEAD = "3 OF 3  ·  CONCENTRATION"
+UNIT_APP = "ONE LAMP = 1% OF UPI PAYMENTS · NOV 2026"
+APP_NAMES = ["PhonePe", "Google Pay"]                         # plain type, as written
+APP_LAMPS = [round(APP_SHARE_NOV26[n] * 100) for n in APP_NAMES]       # 45, 32
+OTHER_LAMPS = 100 - sum(APP_LAMPS)                            # 23 (all the other apps)
+assert APP_LAMPS == [45, 32] and OTHER_LAMPS == 23 and round((1 - APP_SHARE_NOV26["PhonePe"] - APP_SHARE_NOV26["Google Pay"]) * 100) == 23
+APP_SHARE_S = [f"≈ {n}%" for n in APP_LAMPS] + [f"≈ {OTHER_LAMPS}%"]     # "≈ 45%", "≈ 32%", "≈ 23%"
+assert sum(APP_LAMPS) == round(top2_nov26 * 100) and TOP2_S == "77%"
+TOP2_LINE = f"{TOP2_S} TOGETHER"                              # "77% TOGETHER"
+OTHERS_L = "ALL OTHER APPS"
+CAP_LINE = f"{CAP:.0%} CAP PER APP"                            # "30% CAP PER APP" (not the voice's "on any one app")
+CAP_LAMPS = round(CAP * 100)                                 # 30 lamps
+assert CAP_LINE == "30% CAP PER APP" and CAP_LAMPS == 30 and APP_LAMPS[0] > CAP_LAMPS and APP_LAMPS[1] > CAP_LAMPS
+CAP_ANN_S = f"ANNOUNCED {CAP_ANNOUNCED.upper()}"               # "ANNOUNCED NOV 2020"
+CAP_DEADLINES_S = [d.upper() for d in CAP_DEADLINES]          # "31 DEC 2022", "31 DEC 2024", "31 DEC 2026"
+assert CAP_ANN_S == "ANNOUNCED NOV 2020" and CAP_DEADLINES_S[-1] == "31 DEC 2026"
+CAP_DL_HEAD = "THE COMPLIANCE DEADLINE"
+SRC_APP_1, SRC_APP_2 = "NPCI APP DATA FOR NOV 2026 · REPORTED", "INC42 · 15 DEC 2026 · PLAIN TYPE, NO LOGOS"
+SRC_CAP_1, SRC_CAP_2 = "CAP AND DEADLINES:", "BUSINESS TODAY, INC42 · 31 DEC 2024"
+
+
+def STATUS_ROWS(status_s):
+    """a STATUS string ('STATUS: ...  ·  AS OF ...') as plate rows: the status's own ' · ' parts on rows of their
+    own, the AS OF date last. Built from the constant, so a changed status needs no other edit."""
+    head, _, asof = status_s.rpartition("  ·  ")
+    return [r.strip() for r in head.split(" · ") if r.strip()] + [asof]
+
+
+CAP_STATUS_LINES = STATUS_ROWS(CAP_STATUS_S)  # ["STATUS: DEADLINE 31 DEC 2026", "A FURTHER EXTENSION BEING WEIGHED", "AS OF ..."]
+assert CAP_STATUS_LINES[0].startswith("STATUS: ") and CAP_STATUS_LINES[-1] == f"AS OF {STATUS_AS_OF}"
+assert " · ".join(CAP_STATUS_LINES[:-1]) == f"STATUS: {CAP_STATUS}"
+
+# 6D growth (line 95), on 4A's scale (ONE LAMP = 10 CRORE PAYMENTS IN A MONTH)
+YOY_A, YOY_B = "2025-11", "2026-11"
+YOY_LAMPS = [CURVE_LAMPS[YOY_A], CURVE_LAMPS[YOY_B]]          # 204.7 vs 247.2 lamps
+YOY_VOL_S = [f"{vol(YOY_A) / BN:.2f} BN", f"{vol(YOY_B) / BN:.2f} BN"]   # "20.47 BN", "24.72 BN"
+YOY_MON_S = [MON_S(YOY_A), MON_S(YOY_B)]                      # "NOV 2025", "NOV 2026"
+assert YOY_VOL_S == ["20.47 BN", "24.72 BN"] and YOY_S == f"+{(YOY_LAMPS[1] / YOY_LAMPS[0] - 1) * 100:.0f}%"
+YOY_EXTRA = YOY_LAMPS[1] - YOY_LAMPS[0]                       # 42.5 lamps more
+YOY_SPAN_S = "IN 12 MONTHS"
+YOY_HEAD = "GROWTH  ·  THE SAME MONTH, A YEAR APART"
+YOY_SRC = "NOV 2025 AND NOV 2026: NPCI DATA, AS REPORTED · INC42 · 1 DEC 2026"
+CURVE_MINI_S = "THE CURVE, AUG 2016 – NOV 2026"
+
+# 6E three lessons (lines 96-98): short labels, NOT the voice's words; general and usable; for education only
+LESSONS = ["WHO PAYS?", AVG_NOV_S.replace("≈ ", "") + " A TIME", "NAME FIRST"]     # "₹1,260 A TIME" (Nov 2026 average)
+assert LESSONS == ["WHO PAYS?", "₹1,260 A TIME", "NAME FIRST"]
+LESSON_SUBS = [("≈ " + COST_S + " A YEAR", "TO RUN · INDUSTRY ESTIMATE"),
+               ("AVERAGE PAYMENT · NOV 2026", PER_USER_S + " A MONTH, PER USER"),
+               ("FAST, AND HARD TO REVERSE", "HOW: ON THE PHONE, NEXT")]
+assert LESSON_SUBS[1][1] == "OVER 40 A MONTH, PER USER"                  # 4C's figure (June 2026)
+assert "fast and hard to reverse" in " ".join(STORY.split()) and PER_USER_STRIP == "OVER 40 PAYMENTS PER USER, PER MONTH"
+LESSON_HEAD = "THREE LESSONS"
+
+# 6F the phone (lines 99-100): a GENERIC phone (RECREATION: no app, no logo, no real name)
+PHONE_PAY, PHONE_GET = "PAYING", "RECEIVING"
+NAME_ROW = "TO: NAME?"
+NAME_TAG, PIN_TAG = "1  ·  NAME FIRST", "2  ·  THEN THE PIN"
+NOPIN_S = "RECEIVING: NO PIN"
+GET_ROW = "FROM: A NAME"
+PHONE_NOTE = RECREATION + " · A GENERIC PHONE · NO APP, NO REAL NAME"
+
+# the finale (lines 101-102) and the end screen
+METER_LABEL_END = "SINCE THIS FILM BEGAN, AT THAT RATE"     # 1A's call meter, labelled as on 1A
+END_METER = METER_RATE * 470.198                              # about 4.5 million at the last frame (a clock)
+assert 4.4e6 < END_METER < 4.6e6
+CLOSE_1, CLOSE_2 = NOT_ADVICE, NOT_AFFILIATED                 # F.DISCLAIMER on two rows under the board
+assert CLOSE_1 + " · " + CLOSE_2 == DISCLAIMER
+
 if __name__ == "__main__":
     print("L030_upi facts: every assert passed (model block + film block)")
     print(f"  hook {PER_SEC_S}/s ({per_sec_nov:,.0f}); share {SHARE_S}; QR {QR_S} vs PoS {POS_S} = {RATIO_S}")
@@ -1169,3 +1291,4 @@ if __name__ == "__main__":
           f"avg {AVG_FY17_S} -> {AVG_NOV_S}; users {USERS_S}")
     print(f"  V cost {COST_S} ({COST_DAY_S}); paid {PAID_S}; support {SUPPORT_S}; fee {MDR_S} cap {MDR_CAP_S}: {FEE_STATUS_S}")
     print(f"  VI top2 {TOP2_S}; cap {CAP:.0%}: {CAP_STATUS_S}; fraud {FRAUD_CASES_S} {FRAUD_RS_S} {FRAUD_PER_LAKH_S}; {YOY_S}")
+    print(f"  stage 4: 6A {OUT_COUNT_S} in {OUT_DAYS_S}; 6B {FRAUD_CASES_S} {FRAUD_RS_S} {SLIVER_S}; 6C {APP_SHARE_S} {TOP2_LINE} {CAP_LINE}; {CAP_STATUS_LINES}; 6D {YOY_VOL_S} {YOY_S}; meter at the end {END_METER:,.0f}")

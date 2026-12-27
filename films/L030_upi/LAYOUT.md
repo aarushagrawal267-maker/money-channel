@@ -179,7 +179,9 @@ politician, no photo of identifiable people framed as victims.
 - 5F (81-82): MORE THAN 95% OF SHOP PAYMENTS ARE UP TO ₹2,000 (Q2) as a 100-lamp square, 95 green; arrow out right.
 - U5: V · WHO PAYS FOR FREE / TO RUN: ≈ ₹20,000 CRORE A YEAR (INDUSTRY ESTIMATE) / SUPPORT: ₹2,000 CRORE, ABOUT A TENTH.
 
-**VI · WHERE IT CAN CRACK** (lines 83-100, row 6, LEFT) + the finale (101-102).
+**VI · WHERE IT CAN CRACK** (lines 83-100, row 6, LEFT) + the finale (101-102). BUILT in stage 4 (`chapters/ch06.py`,
+`chapters/finale.py`: read their docstrings and STATE.md "Done (stage 4)"; the plan below is kept for the record: 6E's
+keys are thrown on "One" / "Two" / "Three" (the third as line 99 starts), P04 was dropped, 6D adds 4A's curve small).
 - 6A (83-85): OUTAGES: a calendar strip 26 MAR · 2 APR · 12 APR 2025 (`F.OUTAGES_2025`, 17 DAYS); the board's lamps DIP to dark
   for half a second on "disrupted" (a glow key); source NEWS ON AIR / GREATER KASHMIR, 12 APR 2025 (NPCI's words are spoken:
   do not type them).
@@ -210,9 +212,10 @@ AFFILIATED WITH NPCI OR ANY APP OR BANK), left of 56 %. The placeholder finale i
 | id | file | shows | by | licence | used |
 |---|---|---|---|---|---|
 | P01 | card_payment_terminal | a card machine at a shop counter (real logos in a real photo) | JeepersMedia | CC BY 2.0 | 1B |
-| P02 | credit_card_tap_terminal_hand | a card held to a terminal (no person identifiable) | rawpixel.com | CC0 | spare (3B or 4D) |
-| P03 | grocery_shelves_produce_crates | an Indian grocery store's shelves and vegetable crates | djanimal | CC BY 2.0 | 4D (planned) |
-| P04 | online_shopping_phone_cart | shopping on a phone | Robbert Noordzij | CC BY 2.0 | 6E (planned) |
+| P02 | credit_card_tap_terminal_hand | a card held to a terminal (no person identifiable) | rawpixel.com | CC0 | 3B |
+| P03 | grocery_shelves_produce_crates | an Indian grocery store's shelves and vegetable crates | djanimal | CC BY 2.0 | 4D |
+| (P04) | online_shopping_phone_cart | shopping on a phone (a Dutch shop's app on screen) | Robbert Noordzij | CC BY 2.0 | dropped in stage 4 (not used; out of photos.json) |
+| P05 | india_vegetable_market | an Indian vegetable market under tin roofs | shankar s. | CC BY 2.0 | 1D, 4D |
 
 Photos sit in a chrome `Bezel` (four screws) with a `Glint`, a short PHOTO: ... note under each. New photos (a UPI QR
 sticker at an Indian shop, a street vendor with a QR code) could not be fetched in stage 1 (Openverse answered 429);

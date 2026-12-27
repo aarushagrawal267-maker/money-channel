@@ -108,10 +108,16 @@ def build(film, doc, ctx):
                 return fa + (fb - fa) * u
         return _k[-1][1]
     jan = [s for s in range(F.CURVE_NSLOT) if (s + 7) % 12 == 0]          # slot of each January (slot 0 = Aug 2016)
+    # (stage 4) the axis's own marks: a small triangle under each AS REPORTED month (keyed under the axis); the months
+    # without a figure (Feb 2017 - Aug 2019) are a break in the axis, NO MONTHLY FIGURE written in it
+    xg0, xg1 = x0 + s_of[F.GAP_FROM] * slot_w + 30, x0 + s_of[F.GAP_TO] * slot_w - 30
+    xgc = (xg0 + xg1) / 2
+    assert tw(F.GAP_S, 86, 0.06) < xg1 - xg0 - 60
     curve = add(CurveColumns(x0, base, slot_w, 11.0, 10.4, 4.0, t_lay, slots, lamps, front, w=F.CURVE_W, jan=jan,
-                             marks=[s_of[k] for k in F.CURVE_REPORTED], lag=2.5, nslot=F.CURVE_NSLOT))
+                             marks=[s_of[k] for k in F.CURVE_REPORTED], lag=2.5, nslot=F.CURVE_NSLOT, mark_shape="tri",
+                             mark_dy=36.0, axis_hole=(xg0, xg1)))
     for s in jan:
-        add(Txt(str(2017 + (s - 5) // 12), curve.slot_x(s), base + 150, 86, t_lay, rgb=MUTE, track=0.04))
+        add(Txt(str(2017 + (s - 5) // 12), curve.slot_x(s), base + 133, 86, t_lay, rgb=MUTE, track=0.04))
     # the board follows the curve: its lamps light up as the curve climbs
     ctx.glow_keys += [(t_first, 0.14), (t_march + 0.1, 0.20), (t_aug3 + 0.1, 0.28), (t_aug5 + 0.1, 0.40),
                       (E(54) + 0.4, 0.45)]
@@ -119,20 +125,25 @@ def build(film, doc, ctx):
     head("UPI PAYMENTS EACH MONTH", ax - 1730, ay - 650, t_lay, size=100, align="left")
     add(Txt(F.UNIT_MONTH_L1, ax - 1730, ay - 555, 92, t_lay, rgb=LAMP, align="left", track=0.05))
     add(Txt(F.UNIT_MONTH_L2, ax - 1730, ay - 465, 92, t_lay, rgb=LAMP, align="left", track=0.05))
-    pw, ph_ = 1120, 118
+    pw, ph_ = 1120, 112
     px_ = ax - 1730 + pw / 2
-    add(Plate(px_, ay - 250, pw, ph_, t_lay, t_46 - 0.05, F.ACI_PLATE2[2022], size=88,
+    add(Plate(px_, ay - 252, pw, ph_, t_lay, t_46 - 0.05, F.ACI_PLATE2[2022], size=88,
               pre=F.ACI_PLATE2[2022].replace(F.ACI_S[2022], "?%")))
-    add(Plate(px_, ay - 110, pw, ph_, t_lay, t_23, F.PAYNOW_S, size=88, pre="PAYNOW LINK  ·  ?"))
-    add(Plate(px_, ay + 30, pw, ph_, t_lay, t_49 - 0.05, F.ACI_PLATE2[2023], size=88,
+    add(Plate(px_, ay - 122, pw, ph_, t_lay, t_23, F.PAYNOW_S, size=88, pre="PAYNOW LINK  ·  ?"))
+    add(Plate(px_, ay + 8, pw, ph_, t_lay, t_49 - 0.05, F.ACI_PLATE2[2023], size=88,
               pre=F.ACI_PLATE2[2023].replace(F.ACI_S[2023], "?%")))
-    note(F.ACI_NOTE1, ax - 1730, ay + 150, t_lay, align="left")
-    note(F.ACI_NOTE2, ax - 1730, ay + 230, t_lay, align="left")
-    note(F.ACI_SRC_S, ax - 1730, ay + 310, t_lay, align="left")
-    add(LitTxt(F.SRC_PAYNOW_S, ax - 1730, ay + 390, 86, t_lay, t_sg, dim_rgb=MUTE, rgb=INK, align="left", track=0.06))
-    add(_Dot(ax - 1702, ay + 446, t_lay))
-    note(F.REPORTED_KEY_S, ax - 1665, ay + 470, t_lay, align="left")
-    add(Txt(F.GAP_S, curve.slot_x(21), ay + 540, 86, t_lay, rgb=GHOST, track=0.06))       # Feb 2017 - Aug 2019
+    # the plates' sources, clear of the plates (stage 4: the reported-months key moved to the axis)
+    note(F.ACI_NOTE1, ax - 1730, ay + 190, t_lay, align="left")
+    note(F.ACI_NOTE2, ax - 1730, ay + 270, t_lay, align="left")
+    note(F.ACI_SRC_S, ax - 1730, ay + 350, t_lay, align="left")
+    add(LitTxt(F.SRC_PAYNOW_S, ax - 1730, ay + 430, 86, t_lay, t_sg, dim_rgb=MUTE, rgb=INK, align="left", track=0.06))
+    # the axis: NO MONTHLY FIGURE in the dashed stretch's break; the key to the triangles under the years
+    axis_y = base + 4.0 + 16
+    add(Txt(F.GAP_S, xgc, axis_y + 0.636 * 86 / 2, 86, t_lay, rgb=MUTE, track=0.06))       # Feb 2017 - Aug 2019
+    kx = ax - 1080                                        # wholly inside the first push-in's frame (ends left of ax + 849)
+    assert kx + 40 + tw(F.AXIS_KEY_S, 86, 0.06) < ax + 820
+    add(I.MarkTri(kx, base + 225 - 26, t_lay))
+    note(F.AXIS_KEY_S, kx + 40, base + 225, t_lay, align="left")
     # milestone tags at their columns
     m1, m5, m10, m20 = F.MILE_TAGS
     c1 = curve.slot_x(s_of[m1[1]])
@@ -342,11 +353,12 @@ def build(film, doc, ctx):
     Land(s2x + 4.5 * q, sqy + 9 * q + 250, 200, F.share_value_fy26, t_tenth - 0.05, fmt=lambda v: F.VALUE_SHARE_S,
          rgb=LAMP, spin_from=t_lay)
     rx_ = ex + 420
-    add(Arrow((s2x + 9 * q + 90, sqy + 4.5 * q), (rx_ - 60, sqy + 4.5 * q), t_rtgs - 0.25, dur=0.35, width=12, head=46,
-              rgb=INK))
-    LandT(F.REST_VALUE_LINE, rx_, ey - 330, 104, t_tenth + 0.3, t_lay, align="left")
-    add(LitTxt("RTGS", rx_, ey + 0, 300, t_lay, t_rtgs, align="left", track=0.04))
-    add(LitTxt("CARRIES THE BIG MONEY", rx_, ey + 130, 104, t_lay, t_rtgs, align="left", track=0.05))
+    # (stage 4) the arrow runs from the value square's UNLIT lamps (the other 90.3%) to their label, never to RTGS
+    ya_ = ey - 330 - 0.636 * 104 / 2
+    add(Arrow((s2x + 9 * q + 90, ya_), (rx_ - 60, ya_), t_tenth + 0.35, dur=0.35, width=12, head=46, rgb=INK))
+    LandT(F.REST_VALUE_LINE2, rx_, ey - 330, 104, t_tenth + 0.3, t_lay, align="left")
+    add(LitTxt("RTGS", rx_, ey + 90, 300, t_lay, t_rtgs, align="left", track=0.04))
+    add(LitTxt(F.RTGS_SUB, rx_, ey + 220, 104, t_lay, t_rtgs, align="left", track=0.05))
     note("ONE LAMP = 1% · SAME YEAR", rx_, ey + 520, t_lay, align="left")
     note(F.SRC_RBI_FY26S, rx_, ey + 610, t_lay, align="left")
     frame(L(65) + 0.45, ex, ey, zoom=Z, strength=0.3, light=(ex - 900, ey - 50))
@@ -387,19 +399,3 @@ def build(film, doc, ctx):
     frame(t_so + 0.05, fx + 8, fy + 3, zoom=Z * 1.018, rot=0.02, strength=0.3, light=(fx + 760, fy + 300))
     frame(E(67) - 0.15, fx + 12, fy + 4, zoom=Z * 1.024, rot=0.05, strength=0.32, light=(fx + 760, fy + 420))
 
-
-class _Dot(I.Item):
-    """the small ivory dot of the curve's legend (the same dot as under the AS REPORTED months)"""
-    z = 30
-
-    def __init__(self, x, y, t_in):
-        super().__init__(t_in, None, None, False)
-        self.x, self.y = x, y
-
-    def bounds(self, res):
-        return I.skia.Rect.MakeXYWH(self.x - 60, self.y - 60, 120, 120)
-
-    def draw(self, c, res, t):
-        a = I.ramp(t, self.t_in, 0.3)
-        if a > 0:
-            c.drawCircle(self.x, self.y, 13, I.paint(IVORY_DK, 0.9 * a))

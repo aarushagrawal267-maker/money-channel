@@ -38,18 +38,6 @@
    "license_ok": true
   },
   {
-   "id": "P04",
-   "what": "Shopping on a phone (small payments add up)",
-   "kind": "photo",
-   "file": "P04_online_shopping_phone_cart.jpg",
-   "asset": "online_shopping_phone_cart",
-   "credit": "Robbert Noordzij",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/30760216@N08/22257890101",
-   "license_ok": true
-  },
-  {
    "id": "P05",
    "what": "An Indian vegetable market under tin roofs (stalls, a few shoppers far off, nobody framed): 1D, a country that ran on cash; 4D, everyday small payments (labelled VEGETABLE MARKET)",
    "kind": "photo",
@@ -112,6 +100,16 @@
    "id": "R4b",
    "what": "The explainers of chapters IV-V: the curve (one lamp column for every month that has a figure in the research, x by date, ONE LAMP = 10 crore payments in a month), the traffic board's lamp bars, the loupe over a field of 24,162 lamps (ONE LAMP = 1 crore payments a year), a panel of 741 small jacks (one per bank), the average-payment lamp rows (ONE LAMP = ₹100), the 100-lamp squares, the eleven country jacks (plain names, no flags), the lamp trays (ONE LAMP = ₹100 crore), the incentive columns and the scheme's ten lamps, a generic wallet diagram (no app named), the STATUS plate under glass (its text built from the research file's status constants) and a flickering lamp; all lit to the research's figures",
    "where": "4A-5F"
+  },
+  {
+   "id": "R6a",
+   "what": "Two generic phones (no brand, no app, no logo, no real name, no figures): PAYING with a payee row checked before the PIN dots fill, and RECEIVING with the PIN pad dimmed under a ring and slash (no PIN needed to receive), marked RECREATION; three exchange lever keys for the three lessons",
+   "where": "6E, 6F"
+  },
+  {
+   "id": "R6b",
+   "what": "The explainers of chapter VI and the finale: a calendar strip of day lamps (26 Mar - 12 Apr 2025, the three disruption days dark); a rail of 100 lamps (ONE LAMP = ₹1,000) with one lamp magnified and an ivory wedge of 0.4 % of it (≈ ₹4 of fraud per ₹1 lakh paid, to scale); lamp columns for app shares (ONE LAMP = 1% of UPI payments, Nov 2026) with the 30% cap line; the November 2025 and 2026 columns on the curve's scale; the STATUS plate built from the status as last checked; the call meter under the board in the end screen (payments since the film began at Nov 2026's average rate: a clock)",
+   "where": "6A-6D, the finale"
   }
  ]
 }

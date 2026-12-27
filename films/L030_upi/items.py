@@ -69,6 +69,20 @@ Added in stage 3 (chapters IV-V):
     StatusPlate   a black plate under glass that drops in at t_in; lines built from a constant (5E: facts.FEE_STATUS_S)
     PlanCard      5E: a typed designation card (RECREATION) in a holder; rows type on at their own times; footer=
     Flicker       a faulty lamp that flickers irregularly (5F: the next crack)
+Added in stage 4 (chapter VI, the finale):
+    MarkTri       4A's axis key: the small ivory triangle under a month whose figure is AS REPORTED
+    OutageStrip   6A: a DayTiles calendar strip whose day lamps run lit; faults=[(k, t)] put a day's lamp out and darken
+                  its tile; dip(t) dims every running lamp (the board going dark on "disrupted")
+    SliverLoupe   6B: a chrome magnifier over ONE lamp of a rail, drawn big, with an ivory wedge of `frac` of it (the ₹4 in
+                  every ₹1 lakh: 0.4 % of a ₹1,000 lamp, to scale); ring_t rings the wedge
+    LeverKey      6E: an exchange lever key face-on, thrown at throw_t (sound 'click'), its lamp and numeral turning green
+    PhoneRow      6F: a row on a generic phone's screen (RECREATION): a label, grey placeholder strokes, lit green when checked
+    NoMark        6F: a calm ivory ring-and-slash over a dimmed PIN pad (no PIN needed to receive)
+    Glow          the finale: green outlines glowing round some rects seen from far away (pulse_t, t_down/rest)
+    optional arguments (defaults unchanged): CurveColumns(mark_shape='tri', mark_dy=, axis_dash=, axis_hole=) (4A's axis),
+                  PhoneOutline(lamp=False), StatusPlate(stack=True, size3=) (6C's long status on three rows);
+    ExchangeBoard._field_lamps: far away (zoom under about 0.35: only the finale) a sampled lamp is drawn bigger with a soft
+                  bloom, so the board visibly blazes or goes dark in the end screen
 Copied from films/L029_debt_payoff/items.py (via L028 ... L025) and recoloured: Rule, Arrow, Bracket, LitTxt, Ring,
     Loop, Ping, Check; the texture, tiling and polyline helpers.
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -998,7 +1012,13 @@ class ExchangeBoard(Item):
             return
         pts = [skia.Point(float(a_), float(b_)) for a_, b_ in zip(X, Y)]
         if far:
-            p = paint(LAMP, 0.9, stroke=max(26.0, 1.6 / max(k, 1e-6))); p.setStrokeCap(skia.Paint.kRound_Cap)
+            # (stage 4) far away (only the finale's lift-off and end screen are this far) one sampled lamp stands for
+            # stride x stride lamps: drawn bigger, with a soft bloom, so the board visibly blazes or goes dark
+            sw = max(26.0, 1.6 / max(k, 1e-6)) * (1.0 + 0.45 * (stride - 1))
+            if g > 0.05:
+                gl = paint(LAMP, 0.22, stroke=sw * 2.6, blur=sw * 0.8); gl.setStrokeCap(skia.Paint.kRound_Cap)
+                c.drawPoints(skia.Canvas.kPoints_PointMode, pts, gl)
+            p = paint(LAMP, 0.95, stroke=sw); p.setStrokeCap(skia.Paint.kRound_Cap)
             c.drawPoints(skia.Canvas.kPoints_PointMode, pts, p)
             return
         gl = paint(LAMP, 0.30, stroke=110, blur=26); gl.setStrokeCap(skia.Paint.kRound_Cap)
@@ -2129,9 +2149,10 @@ class PhoneOutline(Item):
     PhoneOutline(x, y, w, h, t_in, lit_t=None)"""
     z = 30
 
-    def __init__(self, x, y, w, h, t_in, lit_t=None, t_out=None, z=None, sfx=False):
+    def __init__(self, x, y, w, h, t_in, lit_t=None, t_out=None, z=None, sfx=False, lamp=True):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.w, self.h, self.lit_t = x, y, w, h, lit_t
+        self.lamp = lamp                   # (stage 4, optional) False: no lamp in the screen (content drawn on top)
 
     def bounds(self, res):
         return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
@@ -2152,7 +2173,8 @@ class PhoneOutline(Item):
         if v > 0:
             c.drawRoundRect(S, w * 0.04, w * 0.04, paint(LAMP, 0.10 * v * a))
             c.drawRoundRect(S, w * 0.04, w * 0.04, paint(LAMP, 0.7 * v * a, stroke=max(3.0, w * 0.015)))
-        draw_lamp(c, x, y, w * 0.15, v, a, True)
+        if self.lamp:
+            draw_lamp(c, x, y, w * 0.15, v, a, True)
         c.drawRoundRect(skia.Rect.MakeXYWH(x - w * 0.14, R.top() + h * 0.045, w * 0.28, h * 0.018), 6, 6,
                         paint(_mix(GHOST, IVORY_DK, 0.5), a))
         c.drawRoundRect(skia.Rect.MakeXYWH(x - w * 0.18, R.bottom() - h * 0.06, w * 0.36, h * 0.014), 6, 6,
@@ -2564,8 +2586,13 @@ class CurveColumns(Item):
     z = 22
 
     def __init__(self, x0, base, slot_w, pitch_x, pitch_y, r, t_in, slots, lamps, front, w=2, jan=(), marks=(),
-                 lag=2.5, axis=True, nslot=None, t_out=None, z=None, sfx=False, glow=True):
+                 lag=2.5, axis=True, nslot=None, t_out=None, z=None, sfx=False, glow=True, mark_shape="dot", mark_dy=44.0,
+                 axis_dash=None, axis_hole=None):
         super().__init__(t_in, t_out, z, sfx)
+        # (stage 4, optional; defaults unchanged) mark_shape 'tri': the marks are small up-pointing triangles (a mark of
+        # their own, keyed at the axis); axis_dash=(xa, xb): the axis is dashed there (months without a figure);
+        # axis_hole=(xa, xb): the axis is not drawn there (a label sits in the break)
+        self.mark_shape, self.mark_dy, self.axis_dash, self.axis_hole = mark_shape, mark_dy, axis_dash, axis_hole
         self.x0, self.base, self.sw, self.px, self.py, self.r = x0, base, slot_w, pitch_x, pitch_y, r
         self.slots, self.lamps, self.front, self.w, self.jan, self.marks, self.lag = list(slots), list(lamps), front, w, list(jan), list(marks), lag
         self.axis, self.glow = axis, glow
@@ -2601,12 +2628,40 @@ class CurveColumns(Item):
         r = self.r
         if self.axis:
             y = self.base + self.r + 16
-            c.drawLine(self.x0 - self.sw, y, self.slot_x(self.nslot - 1) + self.sw, y, paint(CHROME_DK, a, stroke=6))
+            xa_, xb_ = self.x0 - self.sw, self.slot_x(self.nslot - 1) + self.sw
+            segs = [(xa_, xb_, False)]
+            for rng, dash in ((self.axis_dash, True), (self.axis_hole, None)):
+                if rng is None:
+                    continue
+                out_ = []
+                for (s0, s1, d0) in segs:
+                    if rng[1] <= s0 or rng[0] >= s1:
+                        out_.append((s0, s1, d0)); continue
+                    if rng[0] > s0:
+                        out_.append((s0, rng[0], d0))
+                    if dash:
+                        out_.append((max(s0, rng[0]), min(s1, rng[1]), True))
+                    if rng[1] < s1:
+                        out_.append((rng[1], s1, d0))
+                segs = out_
+            for (s0, s1, d0) in segs:
+                p_ = paint(CHROME_DK, a * (0.8 if d0 else 1.0), stroke=6)
+                if d0:
+                    p_.setPathEffect(skia.DashPathEffect.Make([22.0, 16.0], 0))
+                c.drawLine(s0, y, s1, y, p_)
             for s in self.jan:
+                if self.axis_hole is not None and self.axis_hole[0] < self.slot_x(s) < self.axis_hole[1]:
+                    continue                             # (no tick where the axis is broken)
                 c.drawLine(self.slot_x(s), y, self.slot_x(s), y + 36, paint(CHROME_DK, a, stroke=5))
-            if self.marks:
+            if self.marks and self.mark_shape == "tri":
+                tp = paint(IVORY_DK, 0.95 * a)
+                for s in self.marks:
+                    mx_, my_ = self.slot_x(s), y + self.mark_dy
+                    tri = skia.Path(); tri.moveTo(mx_, my_ - 9); tri.lineTo(mx_ + 9, my_ + 7); tri.lineTo(mx_ - 9, my_ + 7)
+                    tri.close(); c.drawPath(tri, tp)
+            elif self.marks:
                 c.drawPoints(skia.Canvas.kPoints_PointMode, _pts([self.slot_x(s) for s in self.marks],
-                                                                [y + 44] * len(self.marks)),
+                                                                [y + self.mark_dy] * len(self.marks)),
                              _round(paint(IVORY_DK, 0.9 * a, stroke=13)))
         lead = None
         for (s, n, pts) in self.cols:
@@ -2846,9 +2901,12 @@ class StatusPlate(Item):
     StatusPlate(x, y, w, h, t_in, lines, size=150, size2=90, drop=160)"""
     z = 36
 
-    def __init__(self, x, y, w, h, t_in, lines, size=150, size2=90, drop=160.0, t_out=None, z=None, sfx=True):
+    def __init__(self, x, y, w, h, t_in, lines, size=150, size2=90, drop=160.0, t_out=None, z=None, sfx=True, stack=False,
+                 size3=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.w, self.h, self.lines, self.size, self.size2, self.drop = x, y, w, h, list(lines), size, size2, drop
+        # (stage 4, optional) stack=True: lines[1:] each on its own row (lines[1] at size2 in ivory, the rest at size3 grey)
+        self.stack, self.size3 = stack, size3 or size2
 
     def bounds(self, res):
         return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h - self.drop, self.w * 2, self.h * 2 + self.drop)
@@ -2858,6 +2916,23 @@ class StatusPlate(Item):
 
     def shakes(self):
         return [(self.t_in + 0.3, 3, 0.18)]
+
+    def _rows(self, res):
+        """(stack=True) [(text, size, rgb, y)] for every line, centred on the plate"""
+        sz = [min(self.size, kit.fit(res, self.lines[0], self.w - 180, "cond", 0.06))]
+        for i, ln in enumerate(self.lines[1:]):
+            cap = self.size2 if i == 0 else self.size3
+            sz.append(min(cap, kit.fit(res, ln, self.w - 180, "cond", 0.07)))
+        gaps = [s_ * 0.62 for s_ in sz[1:]]
+        tot = sum(s_ * 0.64 for s_ in sz) + sum(gaps)
+        y = self.y - tot / 2
+        out = []
+        for i, (ln, s_) in enumerate(zip(self.lines, sz)):
+            if i:
+                y += gaps[i - 1]
+            y += s_ * 0.64
+            out.append((ln, s_, INK if i < 2 else MUTE, y))
+        return out
 
     def _sizes(self, res):
         s1 = min(self.size, kit.fit(res, self.lines[0], self.w - 180, "cond", 0.06))
@@ -2874,6 +2949,8 @@ class StatusPlate(Item):
         return [y1, y1 + gap + s2 * 0.64], s1, s2
 
     def texts_for_check(self, res):
+        if self.stack:
+            return [(ln, s_, "cond", (self.x, y)) for (ln, s_, _rgb, y) in self._rows(res)]
         ys, s1, s2 = self._ys(res)
         out = [(self.lines[0], s1, "cond", (self.x, ys[0]))]
         if len(self.lines) > 1:
@@ -2897,10 +2974,14 @@ class StatusPlate(Item):
         for (bx, by) in ((R.left() - 17, R.top() - 17), (R.right() + 17, R.top() - 17), (R.left() - 17, R.bottom() + 17),
                          (R.right() + 17, R.bottom() + 17)):
             draw_screw(c, bx, by, 13, a)
-        ys, s1, s2 = self._ys(res)
-        draw_text(c, res, self.lines[0], self.x, ys[0], s1, "cond", INK, a, 0.06, "center")
-        if len(self.lines) > 1:
-            draw_text(c, res, "  ".join(self.lines[1:]), self.x, ys[1], s2, "cond", MUTE, a, 0.08, "center")
+        if self.stack:
+            for (ln, s_, rgb_, y_) in self._rows(res):
+                draw_text(c, res, ln, self.x, y_, s_, "cond", rgb_, a, 0.06 if rgb_ is INK else 0.08, "center")
+        else:
+            ys, s1, s2 = self._ys(res)
+            draw_text(c, res, self.lines[0], self.x, ys[0], s1, "cond", INK, a, 0.06, "center")
+            if len(self.lines) > 1:
+                draw_text(c, res, "  ".join(self.lines[1:]), self.x, ys[1], s2, "cond", MUTE, a, 0.08, "center")
         g = skia.GradientShader.MakeLinear([skia.Point(R.left(), R.top()), skia.Point(R.right(), R.bottom())],
                                            [color((255, 255, 255), 0.0), color((255, 255, 255), 0.13 * a),
                                             color((255, 255, 255), 0.0), color((255, 255, 255), 0.0)], [0.0, 0.32, 0.46, 1.0])
@@ -3024,3 +3105,281 @@ class Flicker(Item):
         s = math.sin(t * 31.0) * math.sin(t * 7.7 + 1.3) + 0.35 * math.sin(t * 53.0)
         v = 0.95 if s > 0.15 else (0.12 if s > -0.4 else 0.0)
         draw_lamp(c, self.x, self.y, self.r, v * a, a, True)
+
+
+# ====================================================================== stage 4 (chapter VI and the finale, 27 Dec 2026)
+
+class MarkTri(Item):
+    """a small ivory up-pointing triangle (4A's axis key: the mark under the months whose figure is AS REPORTED)"""
+    z = 30
+
+    def __init__(self, x, y, t_in, s=9.0, rgb=IVORY_DK, t_out=None):
+        super().__init__(t_in, t_out, None, False)
+        self.x, self.y, self.s, self.rgb = x, y, s, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 60, self.y - 60, 120, 120)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        p = skia.Path(); p.moveTo(self.x, self.y - s); p.lineTo(self.x + s, self.y + s * 0.78); p.lineTo(self.x - s, self.y + s * 0.78)
+        p.close(); c.drawPath(p, paint(self.rgb, 0.95 * a))
+
+
+class OutageStrip(DayTiles):
+    """6A: a calendar strip whose day lamps are LIT (the system running) from t_in, except where it fails: faults=[(k, t)]
+    puts tile k's lamp out at t (a short flicker first) and turns the tile dark (ivory type on charcoal); dip(t) (0..1,
+    optional) dims every running lamp (the whole board going dark for a moment). Month names above their first tile.
+    OutageStrip(x, y, pitch, tw, th, t_in, labels, months=(), faults=(), dip=None, lamp_t=None)"""
+    z = 28
+
+    def __init__(self, x, y, pitch, tw, th, t_in, labels, months=(), faults=(), dip=None, lamp_t=None, msize=100,
+                 t_out=None, z=None, sfx=False):
+        super().__init__(x, y, pitch, tw, th, t_in, labels, months=months, msize=msize, t_out=t_out, z=z, sfx=sfx)
+        self.faults, self.dip = dict(faults), dip
+        self.lamp_t = t_in if lamp_t is None else lamp_t
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        d = clamp(self.dip(t)) if self.dip is not None else 1.0
+        run = ramp(t, self.lamp_t, 0.4)
+        for k, s in enumerate(self.labels):
+            cx = self.tile_x(k)
+            R = skia.Rect.MakeXYWH(cx - self.tw / 2, self.y - self.th / 2, self.tw, self.th)
+            fk = self.faults.get(k)
+            f = ramp(t, fk, 0.18) if fk is not None else 0.0
+            c.drawRect(R.makeOffset(8, 12), paint((0, 0, 0), 0.4 * a, blur=10))
+            c.drawRect(R, paint(_mix(IVORY_DK, (40, 37, 34), f), a))
+            c.drawRect(R, paint(_mix(CHROME_DK, IVORY_DK, f), 0.7 * a, stroke=4 + 4 * f))
+            draw_text(c, res, s, cx, self.y + self.th * 0.2, self.th * 0.52, "cond", _mix(PRINT, INK, f), a, 0.02, "center")
+            lv = run * d
+            if fk is not None and t >= fk - 0.25:
+                u = (t - (fk - 0.25)) / 0.25
+                lv *= 0.0 if u >= 1 else (1.0 if math.sin(u * 40.0) > 0 else 0.15)
+            draw_lamp(c, cx, self.lamp_y(), 24, lv, a, True)
+        for (k, s) in self.months:
+            draw_text(c, res, s, self.tile_x(k) - self.tw / 2, self.month_y(), self.msize, "cond", MUTE, a, 0.06, "left")
+
+
+class SliverLoupe(Item):
+    """6B: a chrome magnifier over ONE lamp of a rail (leader lines down to it): inside, that lamp drawn big, lit green
+    (₹1,000 of payments), with an ivory WEDGE of `frac` of its area drawn on at sl_t (the ₹4 of fraud in every ₹1 lakh,
+    0.4 % of one lamp: the true share, a hairline). ring_t: an ivory ring marks the wedge.
+    (x, y) = the loupe's centre, R its radius, (tx, ty) = the lamp it shows. SliverLoupe(x, y, R, t_in, (tx, ty), frac,
+    lit_t, sl_t, ring_t=None)"""
+    z = 46
+
+    def __init__(self, x, y, R, t_in, target, frac, lit_t, sl_t, ring_t=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.R, self.target, self.frac, self.lit_t, self.sl_t, self.ring_t = x, y, R, target, frac, lit_t, sl_t, ring_t
+
+    def bounds(self, res):
+        tx, ty = self.target
+        return skia.Rect.MakeLTRB(min(self.x - self.R, tx) - 200, min(self.y - self.R, ty) - 200,
+                                  max(self.x + self.R, tx) + 200, max(self.y + self.R, ty) + 200)
+
+    def wedge_xy(self):
+        """a point just outside the wedge's tip (for a label or a ring)"""
+        ang = math.radians(-90 + 180 * self.frac)
+        r = self.R * 0.62
+        return self.x + math.cos(ang) * r * 1.05, self.y + math.sin(ang) * r * 1.05
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, R = self.x, self.y, self.R
+        tx, ty = self.target
+        # leader lines from the lamp to the glass
+        for side in (-1, 1):
+            ang = math.atan2(ty - y, tx - x) + side * 1.25
+            c.drawLine(tx, ty, x + math.cos(ang) * R, y + math.sin(ang) * R, paint(CHROME_DK, 0.75 * a, stroke=5))
+        c.drawCircle(tx, ty, 26, paint(CHROME, 0.8 * a, stroke=5))
+        c.drawCircle(x + R * 0.06, y + R * 0.09, R * 1.06, paint((0, 0, 0), 0.5 * a, blur=R * 0.08))
+        c.drawCircle(x, y, R * 1.08, _chrome_grad(x - R, y - R, x + R, y + R, CHROME, a))
+        c.drawCircle(x, y, R, paint((8, 8, 7), a))
+        v = ramp(t, self.lit_t, 0.3)
+        r = R * 0.62
+        c.drawCircle(x, y, r, paint(LAMP_OFF, a))
+        if v > 0:
+            c.drawCircle(x, y, r * 1.3, paint(LAMP, 0.25 * v * a, blur=r * 0.25))
+            c.drawCircle(x, y, r, paint(LAMP, v * a))
+            c.drawCircle(x - r * 0.12, y - r * 0.12, r * 0.42, paint(LAMP_HI, 0.55 * v * a, blur=r * 0.1))
+        u = ease_out_cubic(ramp(t, self.sl_t, 0.5))
+        if u > 0:
+            sweep = 360.0 * self.frac * u
+            pth = skia.Path(); pth.moveTo(x, y)
+            pth.arcTo(skia.Rect.MakeXYWH(x - r, y - r, 2 * r, 2 * r), -90, max(sweep, 0.01), False); pth.close()
+            c.drawPath(pth, paint(IVORY, a))
+            c.drawLine(x, y, x, y - r, paint(IVORY, a, stroke=3.0))       # the wedge's edge (a hairline: the true share)
+        if self.ring_t is not None:
+            w_ = ease_out_cubic(ramp(t, self.ring_t, 0.4))
+            if w_ > 0:
+                c.drawCircle(x, y - r * 0.82, r * 0.34 * (0.6 + 0.4 * w_), paint(INK, a * w_, stroke=10))
+        g = skia.GradientShader.MakeLinear([skia.Point(x - R, y - R), skia.Point(x + R, y + R)],
+                                           [color((255, 255, 255), 0.16 * a), color((255, 255, 255), 0.0),
+                                            color((255, 255, 255), 0.0)], [0.0, 0.45, 1.0])
+        gp = skia.Paint(AntiAlias=True); gp.setShader(g); c.drawCircle(x, y, R, gp)
+
+
+class LeverKey(Item):
+    """6E: an exchange LEVER KEY face-on: a black Bakelite key plate in a chrome frame, a chrome lever with a round knob
+    standing upright; at throw_t it is thrown (it swings to `angle` degrees with a small overshoot: sound 'click'), the
+    lamp cap above it lights green and the numeral on its ivory badge turns green. (x, y) = the pivot.
+    LeverKey(x, y, s, t_in, throw_t, numeral='1', angle=38)"""
+    z = 32
+
+    def __init__(self, x, y, s, t_in, throw_t, numeral="1", angle=38.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.throw_t, self.numeral, self.angle = x, y, s, throw_t, numeral, angle
+
+    def bounds(self, res):
+        s = self.s
+        return skia.Rect.MakeXYWH(self.x - s * 1.4, self.y - s * 2.6, s * 2.8, s * 4.2)
+
+    def cues(self):
+        return [("click", self.throw_t, 0.5, {})] if self.sfx else []
+
+    def lamp_xy(self):
+        return self.x, self.y - self.s * 2.05
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, s = self.x, self.y, self.s
+        u = ramp(t, self.throw_t, 0.16)
+        ang = self.angle * ease_out_back(u) if u > 0 else 0.0
+        # the key plate (Bakelite in chrome), the badge, the lamp
+        P = skia.Rect.MakeXYWH(x - s * 0.62, y - s * 1.55, s * 1.24, s * 2.55)
+        c.drawRoundRect(P.makeOffset(s * 0.06, s * 0.09), s * 0.1, s * 0.1, paint((0, 0, 0), 0.5 * a, blur=s * 0.08))
+        c.drawRoundRect(P.makeOutset(14, 14), s * 0.12, s * 0.12, _chrome_grad(P.left(), P.top(), P.right(), P.bottom(), CHROME, a))
+        c.drawRoundRect(P, s * 0.1, s * 0.1, paint((14, 13, 12), a))
+        for (bx, by) in ((P.centerX(), P.top() + s * 0.14), (P.centerX(), P.bottom() - s * 0.14)):
+            draw_screw(c, bx, by, s * 0.06, a)
+        lx, ly = self.lamp_xy()
+        draw_lamp(c, lx, ly, s * 0.2, ramp(t, self.throw_t + 0.05, 0.15), a, True)
+        B = skia.Rect.MakeXYWH(x - s * 0.36, y + s * 0.42, s * 0.72, s * 0.42)
+        c.drawRoundRect(B, s * 0.05, s * 0.05, paint(IVORY, a))
+        draw_text(c, res, self.numeral, x, B.bottom() - s * 0.07, s * 0.36, "cond", _mix(PRINT, LAMP_DEEP, u), a, 0.0, "center")
+        # the slot and the lever
+        c.drawRoundRect(skia.Rect.MakeXYWH(x - s * 0.07, y - s * 0.95, s * 0.14, s * 0.95), s * 0.06, s * 0.06,
+                        paint((4, 4, 4), a))
+        c.save(); c.translate(x, y); c.rotate(ang)
+        L = s * 1.05
+        c.drawLine(s * 0.03, 0, s * 0.03, -L, paint((0, 0, 0), 0.4 * a, stroke=s * 0.13, blur=s * 0.03))
+        g = skia.GradientShader.MakeLinear([skia.Point(-s * 0.06, 0), skia.Point(s * 0.06, 0)],
+                                           [color(CHROME_DK, a), color((236, 238, 240), a), color(CHROME_DK, a)])
+        gp = skia.Paint(AntiAlias=True, StrokeWidth=s * 0.12, Style=skia.Paint.kStroke_Style); gp.setShader(g)
+        gp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(0, 0, 0, -L, gp)
+        c.drawCircle(0, -L, s * 0.19, _chrome_grad(-s * 0.19, -L - s * 0.19, s * 0.19, -L + s * 0.19, CHROME, a))
+        c.drawCircle(-s * 0.05, -L - s * 0.06, s * 0.06, paint((255, 255, 255), 0.5 * a))
+        c.restore()
+        c.drawCircle(x, y, s * 0.13, _chrome_grad(x - s * 0.13, y - s * 0.13, x + s * 0.13, y + s * 0.13, CHROME_DK, a))
+
+
+class PhoneRow(Item):
+    """6F: one row on a GENERIC phone's screen (RECREATION, no app): a rounded dark-ivory bar with a label in ivory and
+    grey placeholder strokes after it (no real name, no figures); at lit_t its outline lights green (checked); ring_t:
+    a green loop round it. (x, y) = centre. PhoneRow(x, y, w, h, t_in, label, lit_t=None, bars=2)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, label, lit_t=None, bars=2, size=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.label, self.lit_t, self.bars = x, y, w, h, label, lit_t, bars
+        self.size = size or h * 0.42
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h * 2, self.w * 2, self.h * 4)
+
+    def texts_for_check(self, res):
+        w = kit.text_width(res, self.label, self.size, "cond", 0.05)
+        return [(self.label, self.size, "cond", (self.x - self.w / 2 + self.h * 0.35 + w / 2, self.y - self.h * 0.06))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.25) if self.lit_t is not None else 0.0
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRoundRect(R, self.h * 0.18, self.h * 0.18, paint((30, 32, 30), a))
+        c.drawRoundRect(R, self.h * 0.18, self.h * 0.18, paint(_mix(GHOST, LAMP, v), a, stroke=5 + 4 * v))
+        L = R.left() + self.h * 0.35
+        draw_text(c, res, self.label, L, self.y - self.h * 0.06, self.size, "cond", _mix(MUTE, INK, max(v, 0.6)), a, 0.05, "left")
+        for i in range(self.bars):
+            yy = self.y + self.h * (0.14 + 0.16 * i)
+            c.drawRoundRect(skia.Rect.MakeLTRB(L, yy, L + (self.w - self.h * 0.7) * (0.62 - 0.22 * i), yy + self.h * 0.07),
+                            4, 4, paint((120, 116, 104), 0.7 * a))
+
+
+class NoMark(Item):
+    """6F: a calm 'not needed' mark over a PIN pad: the pad dims behind a translucent sheet and an ivory ring with a slash
+    draws on (no red). (x, y) = centre, r = the ring's radius. NoMark(x, y, r, t_in, dim_rect=None)"""
+    z = 40
+
+    def __init__(self, x, y, r, t_in, dim_rect=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.dim_rect = x, y, r, dim_rect
+
+    def bounds(self, res):
+        R = self.r * 1.6
+        if self.dim_rect is not None:
+            l, t_, r_, b = self.dim_rect
+            return skia.Rect.MakeLTRB(min(l, self.x - R), min(t_, self.y - R), max(r_, self.x + R), max(b, self.y + R))
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ease_out_cubic(ramp(t, self.t_in, 0.45))
+        if u <= 0 or a <= 0:
+            return
+        if self.dim_rect is not None:
+            l, t_, r_, b = self.dim_rect
+            c.drawRoundRect(skia.Rect.MakeLTRB(l, t_, r_, b), 30, 30, paint((8, 8, 8), 0.62 * u * a))
+        R = skia.Rect.MakeXYWH(self.x - self.r, self.y - self.r, 2 * self.r, 2 * self.r)
+        p = paint(INK, 0.92 * a, stroke=self.r * 0.11); p.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawArc(R, -90, 360 * u, False, p)
+        if u > 0.5:
+            k = (u - 0.5) / 0.5
+            d = self.r * 0.707
+            c.drawLine(self.x - d, self.y - d, self.x - d + 2 * d * k, self.y - d + 2 * d * k, p)
+
+
+class Glow(Item):
+    """(the finale) green outlines glowing round some rects (a position, the call meter), seen from far away: what a line
+    is about; an optional pulse at pulse_t; t_down: it settles to `rest` alpha. rects=[(x, y, w, h)] (centres).
+    Glow(rects, t_in, width=150, pulse_t=None, t_down=None, rest=0.35)"""
+    z = 96
+
+    def __init__(self, rects, t_in, t_out=None, width=150, dur=0.5, pulse_t=None, radius=120, t_down=None, rest=0.35,
+                 z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.rects, self.wd, self.dur, self.pulse_t, self.radius = list(rects), width, dur, pulse_t, radius
+        self.t_down, self.rest = t_down, rest
+
+    def bounds(self, res):
+        xs = [r[0] for r in self.rects]; ys = [r[1] for r in self.rects]
+        return skia.Rect.MakeLTRB(min(xs) - 4000, min(ys) - 3000, max(xs) + 4000, max(ys) + 3000)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ease_out_cubic(ramp(t, self.t_in, self.dur))
+        if self.t_down is not None:
+            a *= 1.0 - (1.0 - self.rest) * ease_in_out(ramp(t, self.t_down, 0.8))
+        if a <= 0:
+            return
+        p = 0.0
+        if self.pulse_t is not None and t >= self.pulse_t:
+            v = ramp(t, self.pulse_t, 1.0)
+            p = math.sin(math.pi * v) if v < 1 else 0.0
+        rr = self.radius
+        for (x, y, w, h) in self.rects:
+            R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+            c.drawRoundRect(R, rr, rr, paint(LAMP_HI, (0.08 + 0.12 * p) * a))
+            c.drawRoundRect(R, rr, rr, paint(LAMP, (0.5 + 0.3 * p) * a, stroke=self.wd * (2.2 + 1.5 * p), blur=self.wd * 1.2))
+            c.drawRoundRect(R, rr, rr, paint(LAMP_HI, a, stroke=self.wd))

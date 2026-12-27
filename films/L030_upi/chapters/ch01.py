@@ -93,6 +93,10 @@ def build(film, doc, ctx):
           light=(ax + 700, ay - 150))
     frame(t_free + 0.2, ax + 6, ay, 3600, 1500, zoom=0.88, rot=0.03, strength=0.24, radius=3300, light=(ax + 500, ay + 300))
     frame(E(3) - 0.15, ax + 8, ay - 2, 3600, 1500, zoom=0.885, rot=0.05, strength=0.24, radius=3300, light=(ax + 300, ay + 150))
+    # (stage 4) the hook holds still through line 3's pause (the thumbnail, meta.json thumb_t = E(3) + 0.3: everything lit,
+    # no motion blur), then glides to 1B (about 1.0 s, arriving at L(4) + 0.45 as before)
+    frame(E(3) + 0.15, ax + 8.5, ay - 2, 3600, 1500, zoom=0.8855, rot=0.052, strength=0.24, radius=3300, light=(ax + 300, ay + 150))
+    frame(E(3) + 0.42, ax + 9, ay - 2, 3600, 1500, zoom=0.886, rot=0.054, strength=0.24, radius=3300, light=(ax + 300, ay + 150))
 
     # ================================================================ B  card machines vs QR codes, one scale: lines 4-6
     bx, by = ctx.st(1, 1)

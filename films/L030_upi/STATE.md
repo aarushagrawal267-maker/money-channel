@@ -8,23 +8,41 @@ are NOT reused; the long film goes deeper and covers "who pays" only briefly): `
 Free. So Who Pays for It?"), `139_jio_100m_170_days` (Jio), `151_sensex_100_to_80000` (flower-market stall). Built in 4
 stages by separate agents.
 
-**STATE: STAGE 3 DONE (27 Dec 2026).** Stage 1: facts, script (lint clean), the voice (Chatterbox, built, checked with
-Whisper small.en and medium.en, **FINAL, frozen**), metadata, photos, LAYOUT.md, the scaffold (scene.py, items.py,
-probe_ch.py) and chapter 1. Stage 2: chapters 2 and 3. **Stage 3: chapters 4 and 5 built to the same standard**
-(`chapters/ch04.py`, `ch05.py`; see "What chapters 4 and 5 contain"), probed, stripped (incl. the turns 3->4, 4->5, 5->6),
-checked, 720p drafts. Chapter 6 and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed (stages 2-3 left git alone: their new and changed files are listed under
-"Done (stage 2)" / "Done (stage 3)").
+**STATE: FINISHED (stage 4, 27 Dec 2026).** All six chapters and the finale are built; the chapter-4 fixes are in (4A's
+plates, sources and axis marks; 4E's OTHER SYSTEMS / RTGS · FOR LARGE TRANSFERS); the sound is mixed (THE EXCHANGE's own
+synthesised effects: a drop shutter's Bakelite clack, relay clicks and bursts, a plug seated in a jack, lever keys, a
+teleprinter, the call meter's ticking, a faulty lamp's buzz, relays dropping out on "disrupted", the exchange's hum, a bell's
+single strike; guarded so no effect sits under a word; a quiet electric-piano / sine-bass / brush score in 6/8 at 63 in
+E-flat that darkens under the cracks, falls silent on "disrupted", opens at the lessons and resolves on the last word); the
+full 1080p film is rendered, captioned and reviewed; `rerender_status.sh` is written and tested; the pipeline files are
+written (`pipeline/specs/L030_upi.json`, `output/L030_upi.mp4`, `_thumb.png`, `_chapters.txt`). Read "Done (stage 4)" for
+chapter 6, the finale, the sound, the render and how to rebuild them. Nothing is uploaded, scheduled, committed or pushed
+(upload is the owner's pipeline's job; it airs Wed 13 Jan 2027, 23:30 IST).
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
-`audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines).
+`audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines), and the
+stage 2-4 files listed under "Done (stage N)".
+
+**BEFORE UPLOAD (the owner's coordinator), after 31 Dec 2026:**
+1. Re-check the two status facts (sources: [NPCI-MDR] status and [NPCI-CAP] status in `pipeline/specs/L030_upi_sources.md`;
+   the fee was announced 15 Sep 2026 and put on hold 13 Oct 2026; the cap's deadline is 31 Dec 2026, a further extension
+   reported as being weighed). If either changed, edit ONLY `FEE_STATUS` / `CAP_STATUS` / `STATUS_AS_OF` in `facts.py` (FILM
+   BLOCK, section 0) and run `bash films/L030_upi/rerender_status.sh` (about 33 minutes; it re-runs facts.py and
+   make_meta30.py, re-renders only 5E's and 6C's status chunks, splices them into out/final.mp4 with the same mix, re-burns the
+   captions and re-runs tools/film_spec.py; it stops with a message if the new text would be too small: keep a status short,
+   e.g. "IN FORCE FROM 1 FEB 2027" or "DEADLINE 31 DEC 2027"). If nothing changed, set `STATUS_AS_OF` to the day of the
+   re-check and run it too (the date is on screen and in the description), or upload as is with "as of 27 Dec 2026".
+2. Then look at `output/L030_upi_thumb.png`, `output/L030_upi_chapters.txt` and the description (see "Thumbnail and
+   pipeline"); December 2026's UPI data (about 1 Jan 2027) does NOT go in: the voice says November.
+3. Keep `out/final.mp4` and `out/final_chunks.json` until the upload (rerender_status.sh needs both); if out/ is lost,
+   re-render with `render_final.py` (about 90 minutes, see "Rebuild").
 
 **RE-CHECK BEFORE THE FINAL RENDER AND BEFORE UPLOAD (the owner's coordinator):** two facts can change before 13 Jan 2027.
 Their current status is ON SCREEN and in the description ONLY, from three constants in `facts.py` (FILM BLOCK, section 0):
 `FEE_STATUS = "ON HOLD"` (the 0.4% fee on shop payments above ₹2,000, announced 15 Sep 2026, put on hold 13 Oct 2026),
 `CAP_STATUS = "DEADLINE 31 DEC 2026 · A FURTHER EXTENSION BEING WEIGHED"` (the 30% cap on any one app) and
-`STATUS_AS_OF = "27 DEC 2026"`. If either changes: edit those constants only, re-run `python3 films/L030_upi/facts.py`, re-run
-`scratchpad/L030/tools/make_meta30.py` (or edit the description's "Status as of" line by hand) and re-render the positions
-that show `F.FEE_STATUS_S` (5E) / `F.CAP_STATUS_S` (6C). The voice never says what happens next ("In September 2026, NPCI
+`STATUS_AS_OF = "27 DEC 2026"`. If either changes: edit those constants only, run
+`bash films/L030_upi/rerender_status.sh` (stage 4: it re-runs facts.py and make_meta30.py, re-renders only the two
+status chunks (5E, 6C), splices them into out/final.mp4, re-burns the captions and re-runs tools/film_spec.py). The voice never says what happens next ("In September 2026, NPCI
 announced a small fee on bigger shop payments, paid by the shop ... Then, in October, it was put on hold." / "A 30% cap on
 any one app has been on the books for years. Its deadline has been pushed back more than once."), so it never needs re-voicing.
 Also time-sensitive (research TIME_SENSITIVE): November 2026 is the latest month (December data arrive about 1 Jan 2027: the
@@ -43,6 +61,317 @@ whole board's lamps flicker with the story (`ctx.glow_keys`: a blaze today, near
 curve); ivory type on black; ONE accent, GREEN (a lit lamp = a payment that went through; the key figure)**. The unit:
 **ONE LAMP = one stated unit**, said on every position that counts with lamps (lamps compared side by side share one pitch:
 one scale). Type: Teko SemiBold (has ₹) + IBM Plex Mono. See LAYOUT.md.
+
+## Done (stage 4, 27 Dec 2026): chapter 6, the finale, the chapter-4 fixes, sound, render, thumbnail, pipeline files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale
+holds `_sound`, the film's final cue list), `make_sfx.py`, `make_score.py`, `burn_captions_end.py`, `rerender_status.sh`,
+`make_meta30.py` (a copy of the scratch generator, notes updated, run by rerender_status.sh), `sfx_cues.json` /
+`sfx_cues_final.json` (new); `chapters/ch04.py` (the two fixes), `chapters/ch01.py` (1A holds still through line 3's pause:
+two camera keys, for the thumbnail), `facts.py` (a **STAGE 4 BLOCK** appended before `__main__`; the first 1,160 lines are
+byte-identical to stage 3's), `items.py` (a stage-4 section, listed in its docstring; optional arguments with unchanged
+defaults on CurveColumns, PhoneOutline, StatusPlate; the board's far-away lamps drawn bigger), `script.json` (hero / typed
+of lines 49, 65 and 83-102 only, by `scratchpad/L030/s4/heroes_s4.py`, which asserts id / text / spoken / gap_after /
+fact_notes and all other lines unchanged; `make_beats.py`: 0 warnings), `beats.md`, `photos.json` (P04 out; recreations
+R6a, R6b), `credits.md` (rewritten), `meta.json` (re-made by make_meta30.py: thumbnail and end-screen notes), `LAYOUT.md`
+(ch6 built, photo table), this file. The voice files are unchanged (md5 of `audio/takes/*.wav`, `narration.m4a`,
+`timing.json`, `words.json`, `overrides.json`, `segments.json`, `voice_check*.json` checked against
+`scratchpad/L030/s4/voice_md5_before.txt`).
+
+### The chapter-4 fixes (the coordinator's review)
+- **4A, the left block**: the three plates (ACI 2022 · PAYNOW LINK · ACI 2023) are a little slimmer (h 112) and the
+  source block now starts 77 px under them (ACI WORLDWIDE: INDIA'S SHARE / OF GLOBAL REAL-TIME VOLUME / ACI: MAR 2023 · APR
+  2024 / PAYNOW: SINGAPORE · MAS); the old "• AS REPORTED · THE REST: RBI" line left the source block. **Each mark has one
+  meaning now**: a month whose figure is AS REPORTED gets a small ivory TRIANGLE under the axis (`CurveColumns(mark_shape=
+  'tri')`), keyed under the axis: ▲ FIGURE AS REPORTED · UNMARKED MONTHS: RBI (`F.AXIS_KEY_S`, from ax − 1080 so it is wholly
+  inside the first push-in); the months with NO figure are a BREAK in the axis (Feb 2017 - Aug 2019, `axis_hole`, no
+  January ticks there) with NO MONTHLY FIGURE written in the break (MUTE, centred on the axis line), clear of every other
+  text. The years moved up 17 px. Everything else in 4A (the curve, the tags, the plates' timing, both push-ins, the
+  ride) is unchanged; `checks.py ... 211 308 0.2`: 0 findings (the push-ins included).
+- **4E**: the screen claims only what the voice says: THE OTHER 90.3%: OTHER SYSTEMS (`F.REST_VALUE_LINE2`, "?" until
+  "tenth"), with an arrow from the BY VALUE square's UNLIT lamps to that label (never to RTGS); RTGS (plain type, 300) /
+  FOR LARGE TRANSFERS (`F.RTGS_SUB`) separately below on "R-T-G-S"; no RTGS figure. rule4 and make_beats clean.
+
+### What chapter 6 contains (`chapters/ch06.py`, row 6, travelled LEFT: 6A at x = 27,000 ... 6F at x = 0; read its docstring)
+- A (83-85) OUTAGES, answering 5F's tease at once: the faulty lamp (`Flicker`) and VI · THE CRACKS (lit on "Crack"), 1 OF 3 ·
+  OUTAGES on "outages"; an `OutageStrip` of 18 day tiles 26 MAR -> 12 APR 2025 (`F.OUT_LABELS`), every day lamp lit (A DARK
+  LAMP: A DAY UPI WAS DISRUPTED); a bracket and 17 DAYS on "weeks"; **on "disrupted" the whole board's glow dips to 0 for
+  0.52 s (glow keys) and the strip's lamps with it**, the three fault days (26 MAR, 2 APR, 12 APR: `F.OUT_FAULT_K`) flicker out
+  for good and their tiles turn dark; 3 DISRUPTIONS on "times"; a few lamps flicker back (glow 0.10-0.12) during line 84 and
+  the board returns on line 85 (0.45 by L(85) + 0.9). Line 84: 1F's NPCI hub returns, its green ring flickering through the
+  line (intermittent), the plate NPCI · 12 APR 2025 on "N-P-C-I" (NPCI's statement is spoken, never typed), NEWS ON AIR ·
+  GREATER KASHMIR / 12 APR 2025 · AS REPORTED. Line 85: 1A's 10 x 10 square returns, 87 lamps lit and 87% on "most" (OF ALL
+  DIGITAL / PAYMENTS, BY COUNT · RBI · SEPTEMBER 2026 · ONE LAMP = 1%).
+- B (86-90) FRAUD, IN PROPORTION, calm (ivory figures, no red, nobody shown): 2 OF 3 · FRAUD · FY 2025-26 on "fraud", ONE LAMP =
+  ₹1,000; 17.25 LAKH / CASES · FY 2025-26 on "seventeen" / "cases"; ₹1,300 CRORE / AMOUNT INVOLVED on "thirteen" / "crore";
+  MINISTRY OF FINANCE · LOK SABHA WRITTEN REPLY / 21 DEC 2026 · AS REPORTED: FREE PRESS JOURNAL, INC42; a rail of 100 lamps
+  (two `LampTray`s of 50: 100 LAMPS = ₹1 LAKH OF UPI PAYMENTS on "lakh") sweeps on at "Worth"; a `SliverLoupe` shows its last
+  lamp big and on "four" an ivory wedge of **0.4 % of it** appears (`F.FRAUD_SLIVER`, to scale: a hairline), ≈ ₹4 PER ₹1 LAKH
+  PAID ("?" until "four"), = ₹1,300 CRORE ÷ ₹314 LAKH CRORE PAID, ONE LAMP, MAGNIFIED / THE ₹4: 0.4% OF ONE LAMP; the wedge
+  ringed on "Small", a pulse runs the rail on "flow", the two figures looped (ivory) on "Real"; line 90: SAFEGUARDS: AS LISTED
+  IN THE SAME REPLY and four strips lit on their words: DEVICE BINDING · PIN · TWO FACTORS · DAILY LIMITS · NPCI · FRAUD
+  MONITORING ([LS-FRAUD]).
+- C (91-94) CONCENTRATION (ONE LAMP = 1% OF UPI PAYMENTS · NOV 2026): three lamp columns 5 wide: OTHERS 23 ivory lamps on
+  "apps", PhonePe 45 green on "Phone-Pay", Google Pay 32 green on "Google" (names in plain type, mixed case, no logo or app
+  colour; ≈ 45% / ≈ 32% / ≈ 23%, "?" until their words); 77% TOGETHER over a green bracket on "seventy-seven"; a dashed ivory
+  line at 30 lamps across all three columns on "thirty" with 30% CAP / PER APP at its left end; right: ANNOUNCED NOV 2020 on
+  "books"; THE COMPLIANCE DEADLINE: 31 DEC 2022 on "years", struck and -> 31 DEC 2024 on "deadline", struck and -> 31 DEC 2026
+  on "pushed" (`F.CAP_DEADLINES_S`); **on "more" the `StatusPlate` drops in under glass with `F.CAP_STATUS_LINES`** =
+  `F.STATUS_ROWS(F.CAP_STATUS_S)`: STATUS: DEADLINE 31 DEC 2026 / A FURTHER EXTENSION BEING WEIGHED / AS OF 27 DEC 2026 (three
+  rows, `stack=True`; built from the constant, never typed); the camera holds 6C until L(95) − 0.15 (about 1.5 s of the plate
+  landed); notes NPCI APP DATA FOR NOV 2026 · REPORTED / INC42 · 15 DEC 2026 · PLAIN TYPE, NO LOGOS and CAP AND DEADLINES: /
+  BUSINESS TODAY, INC42 · 31 DEC 2024.
+- D (95) GROWTH on 4A's scale (ONE LAMP = 10 CRORE PAYMENTS IN A MONTH / THE CURVE'S SCALE, AS IN CHAPTER IV): THE SAME MONTH, A
+  YEAR APART on "growth"; two lamp columns 10 wide, NOV 2025 (204.7 lamps, 20.47 BN) and NOV 2026 (247.2 lamps, 24.72 BN),
+  sweeping on as the camera lands; a dashed level at Nov 2025's top, a green arrow up over the 42.5 lamps more, +21% on
+  "twenty-one", IN 12 MONTHS on "year", NPCI DATA, AS REPORTED / INC42 · 1 DEC 2026; **4A's whole curve small** (the callback:
+  it flattens at the top) with the two Novembers ringed on "November" (THE CURVE, AUG 2016 – NOV 2026).
+- E (96-98, and "Three:") THREE LESSONS on "lessons": three exchange `LeverKey`s; key 1 thrown on "One" (WHO PAYS? / ≈ ₹20,000
+  CRORE A YEAR / TO RUN · INDUSTRY ESTIMATE), key 2 on "Two" (₹1,260 A TIME / AVERAGE PAYMENT · NOV 2026 / OVER 40 A MONTH, PER
+  USER), key 3 on "Three" (NAME FIRST / FAST, AND HARD TO REVERSE / HOW: ON THE PHONE, NEXT): labels that are not the voice's
+  words; the camera holds 6E until "ways" − 0.2 so key 3 is read; FOR EDUCATION ONLY · NOT FINANCIAL ADVICE.
+- F (99-100) LESSON 3 · ON THE PHONE: two generic phones (RECREATION: no app, no logo, no real name, no figures; `PhoneOutline
+  (lamp=False)` + `PhoneRow` + `PinPad`): PAYING: the row TO: NAME? is checked (green outline, a tick) on "name" with 1 · NAME
+  FIRST, then the PIN dots fill on "PIN" with 2 · THEN THE PIN; RECEIVING: FROM: A NAME lights as money comes in (a green arrow)
+  on "receive", the PIN pad dims under a calm ivory ring-and-slash (`NoMark`), RECEIVING: NO PIN; RECREATION · A GENERIC PHONE ·
+  NO APP, NO REAL NAME / FOR EDUCATION ONLY · NOT FINANCIAL ADVICE; the green arrow out LEFT on "money". Last key E(100) − 0.15.
+
+### The finale (`chapters/finale.py`, from E(100) = 451.00 to the last frame at 470.20)
+- The turn onto U6 as every turn: the drop shutter falls at `ctx.t_final` = E(100) + 0.1 (VI · WHERE IT CAN CRACK / TWO APPS
+  77% · FRAUD ≈ ₹4 PER ₹1 LAKH / CHECK THE NAME BEFORE THE PIN), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63).
+- The lift-off 452.10 -> 454.15 (= L(101) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  switchboard at `ctx.Z_END`, its centre at 30.5 % / 37 % (6.5-54.5 % across). Every position's small type fades from t_go +
+  0.25 (Txt / Num / Tag get a t_out; every other item keeps its drawing and loses only its own type through `items.type_out`,
+  the U signs' payoffs included; the J numerals stay); **the two STATUS plates lose their type at t_go − 0.35, while they are
+  out of frame (asserted), so no lift-off frame shows a status**; the trunk line's last stretch lights during the lift-off
+  (a wrapper on `board.lit_s`), so the whole line is lit when the camera lands; 4A's curve is fully lit on row 4.
+- Line 101: on "Ten" the board's lamps go nearly dark (glow 0.03, as on line 10: "ten years ago"), on "Now" the whole board
+  blazes (0.80; far away the board's lamps are now drawn bigger with a bloom, so it reads); on "nine" **1A's call meter glows
+  on the board and so does its big twin under the board**: a `CallMeter` 13.5 % of the frame wide at 7 % across, 59 % down
+  (the same clock: payments since this film began at Nov 2026's average rate, 4.33 million at the landing, about 4.48 million
+  at the last frame), labelled as on 1A: SINCE THIS FILM BEGAN, AT THAT RATE (22 px caps). Line 102: on "run" the board settles
+  (0.50) and the glows rest (0.3). From L(101) + 0.1 the closing line, **F.DISCLAIMER on two rows** (FOR EDUCATION ONLY · NOT
+  FINANCIAL ADVICE / NOT AFFILIATED WITH NPCI OR ANY APP OR BANK), 28 px caps, baselines at 65.5 % and 70.5 %, 7-51 % across.
+  The hold: a 1.2 % push-in about the board's centre; fade-out 0.6 s. Asserted: the board, both glows, the meter, its label and
+  the closing rows stay left of 56-57 %; the meter clears the cabinet and the closing rows.
+
+### Continuity pass
+- `scratchpad/L030/tools/checks.py films/L030_upi 371 471 0.2`: **0 findings** (437 hold times: chapter 6, the turn, the
+  lift-off, the end screen); `... 211 308 0.2`: **0** (chapter 4 after the fixes, both 4A push-ins included); `... 0 20 0.2`: 0
+  (the hook after the hold); `... 0 471 0.25`: **0** (1,609 hold times, the whole film after stage 4's item changes).
+  Fixed on the way: 6A's 87% note ran off the right edge (two lines), its NPCI plate showed "?" while the date was in the
+  note under it (no pre); 6B's loop crossed the source line (moved), the derivation note ran off the edge (shortened:
+  = ₹1,300 CRORE ÷ ₹314 LAKH CRORE PAID); 6C's cap source ran off the edge (two lines), the column labels touched (columns
+  re-spaced, OTHERS); 6D's head and unit line collided (the unit's second half became a note); 6E's lesson lines were wider
+  than a key's room (shorter: `F.LESSON_SUBS`) and key 3 was thrown as the camera left (6E now holds to "ways" − 0.2); 6F's tags
+  touched the second phone and the phone rows were 14 px caps (rows bigger, phones re-spaced); the end screen's board did not
+  visibly blaze or go dark far away (far-away lamps drawn bigger with a bloom).
+- `rule4.py films/L030_upi 1 102`: nothing. `make_beats.py`: **0 warnings**. Rule-5 traps avoided: "Crack one: outages" (1 OF 3 ·
+  OUTAGES), "UPI was disrupted three times" (3 DISRUPTIONS; A DARK LAMP: A DAY UPI WAS DISRUPTED), "intermittent technical
+  issues" (never typed), "UPI fraud cases" (17.25 LAKH / CASES), "for every lakh paid" (≈ ₹4 PER ₹1 LAKH PAID: the research's
+  figure string), "fraud monitoring by NPCI" (NPCI · FRAUD MONITORING), "on any one app" (30% CAP / PER APP), "in a year" (IN 12
+  MONTHS), "free is never costless" / "ask who pays" (WHO PAYS?), "small payments add up" (₹1,260 A TIME), "check the name
+  before you enter your PIN" (1 · NAME FIRST / 2 · THEN THE PIN), "you never need your PIN to receive money" (RECEIVING: NO PIN).
+- Probed: `out/contact_ch06.jpg` (a still per line + in-between moments: the dip, the status hold, the key throws),
+  `out/contact_ch07.jpg` (the turn, the lift-off, the landing, the glows, the end screen), `out/strips_ch06.jpg` (the turn 5->6,
+  every glide of chapter 6, the turn onto U6 and the lift-off, and 1A's new hold into the glide to 1B): every glide shows the
+  jack field and hardware with the lead lamp; no empty frame. 1080p close-ups of every chapter-6 position and the end screen.
+
+### Sound pass
+- Effects (`finale._sound` builds the whole cue list from the items' own cues, re-voiced by the ITEM that makes them, plus
+  cues placed there; `render.py --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE EXCHANGE's sounds and writes
+  `audio/sfx.wav` + `sfx_cues_final.json`): **187 cues, 0.40 a second** (relays 46, hum 42, tap 25, lampk 18, slide 9, relay 7, shutter 6, marker 6, meter 3, plug 3, bell 3, pen 3, tele 3, lever 3, stamp 2, buzz 2, and one each of
+  cardslide, breaker, dropout, riser, dropall, cascade). The kinds: a U sign's drop shutter falling = a dry Bakelite **clack** and bounce
+  (DropMark; Flash silent); relay-click **bursts** while lamp fields, the curve, the trays, the jack grid or the columns light
+  (found from each item's own lit count, only while the camera is on it: 46 runs); a single **relay** for a J numeral or a call
+  put through; a soft lamp **tick** for a strip lighting, a Bakelite **tap** for a plate; a brass **plug** seated as each patch
+  cord goes in; the directory card's **slide** into its holder; 6E's three **lever keys**' clacks; 5E's rows as a teleprinter's
+  **clatter**; the call **meter**'s woody ticking at 1A (the first 2.6 s), at 4B ("eight hundred million a day") and in the
+  finale ("nine thousand"); a faulty lamp's faint **buzz** (5F as VI · THE CRACKS lights, 6A as the camera lands); on 6A's
+  "disrupted" a relay **drop-out** and then nothing at all for the half second the board is dark (every other cue there is
+  removed, the score is silent); the STATUS plates' soft glassy **stamp** (5E, 6C); 3A's **breaker**; a bell's single soft
+  **strike** at three turns only (J2, J4) and after the last word; glides along the trunk line = the exchange's low **hum**
+  (short, under 600 Hz); the finale: relays as the lead lamp runs the last stretch, a soft riser under the lift-off, relays
+  **dropping** as the board goes dark on "Ten", a **cascade** as it blazes on "Now". Restrained: never two of a kind within
+  0.25 s (taps / lamp ticks / relays 0.6 s, hum 1.0 s), never two hits within 0.12 s, textures at half gain while the narrator
+  speaks; no small tick (a lamp, a plate, a relay) on a line's first word (one on 6A's "Crack" made Whisper hear "Preq1":
+  removed); the hero sounds (bell, lever, plug, shutter, stamp, breaker) nudged into the nearest gap between words.
+- **The voice always wins (`make_sfx.py`'s guard, L025-L029's method)**: every spoken word vs the effects as mixed plus the
+  ducked score of the last mix, in the voice's 1-4 kHz band; cues under a word with less than 8 dB are turned down (6
+  turned down, 2 left out).
+- Score (`make_score.py`): a 1970s room after hours: a warm **electric piano** (a gentle FM tine: a small bark at the attack,
+  a round sustain, a slow suitcase tremolo and a tape-like wow), slow chords in **6/8 at 63 dotted quarters a minute in
+  E-flat** (rolled on beat one, the top two notes again on beat two), a **round sine bass** on the downbeats, a soft **brushed
+  swish** (a swish across beat one, a tap on beat two; band-passed about 250-2400 Hz, silent under words), a gentle tape
+  saturation. One progression per chapter (I Ebmaj9 Cm9 Abmaj9 Bb7sus4 · II Abmaj7 Bb6 Gm7 Cm9 · III Fm9 Bb7sus4 Ebmaj7 Abmaj7 ·
+  IV Ebmaj9 Bb/D Cm9 Abmaj9 Fm9 Gm7 Abmaj7 Bb7sus4 · V Abmaj7 Gm7 Fm9 Bb7sus4), swelling in after each chapter's first line and
+  dying away inside the turn (the shutter's clack heard alone). **Chapter VI darkens under the cracks** (6A-6D, 373.6-431.9 s:
+  C minor, Cm9 Abmaj7 Fm9 G7sus4, the piano an octave lower on beat one only, no brush), **drops to silence on "disrupted"**
+  (378.11-378.63 s, back over a second), **opens at the lessons** (431.9-451.6 s: Abmaj9 Eb/G Fm9 Bbsus4-Bb, the brush back, a
+  soft high figure between the lines) and the finale (Abmaj9 rolled under the lift-off | Fm9 | Bbsus4-Bb) **resolves on Ebmaj9
+  exactly on the last word "run" (461.64 s)**: a rolled chord, the bass Eb, held through the end screen, 5 dB lower once the
+  voice ends, a last quiet echo, fading over the last 2.2 s with the picture. Low-passed at 2.8 kHz (energy above 4 kHz:
+  3.4e-9 of the total); an 8 dB pre-duck from 0.35 s before every line; under every word the band above 900 Hz down a further
+  10 dB; no new piano onset in the 0.45 s before a line or on a spelled acronym (U-P-I, N-P-C-I ...), and under a spelled
+  acronym and the half second before it the whole bed is 15 dB lower still (after the Whisper check, see below).
+- Mix: `mix_soundtrack.py --project films/L030_upi --music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3
+  --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -1.5 dBTP (sample peak
+  -1.5 dBFS, flat factor 0: no clipping), LRA 2.7**; the ducked score stem about -34 LUFS (felt, not followed). Per word
+  (`scratchpad/L030/s4/word_mask.py`: voice vs effects + score in 1-4 kHz): **0 of 1,223 words under 8 dB**, 5 under 10 dB
+  (the lowest 8.4: lines 69 and 79).
+
+### Whisper on the final mix
+- Whisper **medium.en, beam 5** on the final mix, line by line (`scratchpad/L030/s4/mix_check.py`: `audio/mix.m4a` decoded to
+  16 kHz, read with soundfile, the numpy array passed to faster_whisper; each line cut from the mix AND from the bare voice
+  `audio/narration.m4a` the same way, scored as `audio/voice_check_medium.json` with medium30.py's acronym-aware norm): mean
+  match **mix 0.970, bare voice 0.971**. Four lines were more than 0.05 under their voice score; with the layers apart
+  (`s4/which.py`, `s4/chain_test.py`): 13 (N.E.F.T. vs N-E-F-T) and 82 ("SoFree" vs "So free") are spelling only; 83 ("Preq1,
+  outages" for "Crack one, outages") is heard so by the bare voice put through the mix's level change, limiter and AAC alone (no
+  effect, no score), so it is Whisper's reading of the voice at that level, not masking (the lamp tick that sat on "Crack" was
+  removed anyway, and no small tick now sits on any line's first word); **16 ("and PCI" for "N-P-C-I")** is heard right with the
+  voice + score, the voice + effects, and the voice + effects through the whole mix chain without the score, but not in the
+  full mix, even after the score was taken 15 dB lower under every spelled acronym and the half second before it (no effect
+  sounds within 2 s): a marginal spelled "N" after a colon's pause, the same ambiguity stage 1 found in line 84 ("And PC, I",
+  in the voice and the mix alike). The bare-voice lines under 0.95 are the stage-1 list (spellings, acronyms, "UPIQR", "you
+  pee, I", "rupee" for RuPay).
+
+### Render, review, the status re-render
+- Render: `render_final.py 3` (film folder; started detached with `nohup setsid`): **33 chunks** of about 450 frames, the two
+  STATUS spans as small chunks of their own (5E: frames 10830-10920 = 361.0-364.0 s; 6C: 12750-12870 = 425.0-429.0 s;
+  `status_spans.py` found the plates on screen at frames 10854-10894 and 12771-12838), 1920x1080, crf 16, 3 workers, video
+  only: **5,356 s (89 min)**, 0.9-1.1 frames/s a worker (the 4A push-ins, 4C's field and chapter 2 the slowest), joined
+  losslessly (concat) -> `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 14,106 frames, 470.20 s (7:50.2),
+  1920x1080, 30 fps, 1.74 GB, -15.0 LUFS, -1.5 dBTP**. The chunks and the joined video were deleted once out/final.mp4
+  existed (rerender_status.sh cuts the chunks back out of out/final.mp4 itself; it needs only `out/final_chunks.json`). The
+  mix was re-made twice after the render (the Whisper fixes); each time only the audio was re-muxed.
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames, 9.8 ... 460.4 s: every
+  position laid out, nothing cut, the finale composed), `review_turns.jpg` (the five turns and the turn onto U6: each payoff
+  revealed and readable, the trunk line round the corner, the numerals repainted), `review_doubts.jpg` (13.13 s the
+  thumbnail frame, still; 4A's push-in and whole curve after the fix; the doubling; 4E after the fix; 5E's status; 6A's dip
+  and its return; 6B's wedge; 6C's status hold; 6D; 6E with key 3 thrown; 6F; the end screen at 454.3 / 456.3 (dark) / 458.2
+  (ablaze, the meter's glow) / 462.5 / 469.8). Nothing needed a picture fix after the render.
+- **End screen, measured** (`scratchpad/L030/s4/endcheck.py`, the right 40 %, full height, every 0.5 s from 454.20 s to the
+  end, 33 frames): `out/final.mp4` max luminance 53, 99.9th percentile 42, mean 22, max channel spread 13 (the wall's own
+  grain: no element there). The board spans 6.5-54.5 % across, 17.5-56.5 % down; the meter 7-20.5 % across, 57-61.5 % down;
+  its label to 49 %; the closing rows 7-51 % across at 63-70.5 % down; the end captions centred under the board.
+- Audio on the render: sample peak -1.5 dBFS (stereo; no clipping, flat factor 0), -15.0 LUFS, LRA 2.7; the ending clean:
+  the voice ends at 462.04 s, the Eb chord about -24 dBFS (rms) to 463.5 s, -38 dBFS by 467 s, silence over the last 0.5 s;
+  the half second of "disrupted" holds only the voice (no effect, no score).
+- **`rerender_status.sh`, tested with the current constants** (27 Dec 2026, 14:10-14:43 UTC; a first attempt stopped in its
+  caption step, on line 101's end-screen caption being wider than the space under the board: `burn_captions_end.py` now draws
+  such a chunk a little smaller; an earlier one failed to start its render workers from a stdin script: fixed, see the
+  quirks): facts.py and make_meta30.py re-ran; the plates were found on screen only inside chunks c024 (5E) and c029 (6C);
+  both chunks re-rendered in **218 s** (2 workers) and came out the same size as the original chunks (the render is
+  deterministic); out/final.mp4 was cut into its 33 chunks by stream copy, the two swapped in, joined and re-muxed with the
+  same mix: **9 sampled frames outside the status chunks bit-identical** (0, 13.13, 120, 300, 360.9, 364.1, 424.9, 429.1,
+  469.0 s), **the two frames inside them identical too** (362.5, 426.6 s), **the audio stream unchanged**, and the new
+  out/final.mp4 has **the same md5 as the old one**; then the captions were re-burned (1,004 s) and film_spec re-ran (about
+  12 minutes: its crf-21 re-encode and the thumbnail). **The whole run took 1,987 s (33 minutes)**, about 5 of them for the
+  status chunks and the splice.
+
+### Thumbnail and pipeline
+- `meta.json` `thumb_t` = **13.13** (stage 1's proposal, E(3) + 0.3): in the first probes the camera was already gliding to 1B
+  there (motion blur); chapter 1 now holds 1A still to E(3) + 0.42 (two keys; the glide to 1B is about 1.0 s, arriving at
+  L(4) + 0.45 as before), so the frame is sharp with everything landed: 9,500 / PAYMENTS EVERY SECOND / ON AVERAGE · NOVEMBER
+  2026, the 87 green lamps and 87%, ₹0 / FEE FOR CONSUMERS, the call meter. At 540 px wide (`scratchpad/L030/s4/thumb_540.png`)
+  9,500 is about 42 px caps, 87% and ₹0 about 24 px, PAYMENTS EVERY SECOND about 12 px: it reads. A closer camera was not used:
+  1A's right-hand notes would cross the 5 % edge and its bottom row would go under the caption mask; `tools/film_thumb.py` has
+  no thumbnail-only framing for long films. Long films use no `thumb_cut`. `output/L030_upi_thumb.png`: 1324 x 745, 1.64 MB
+  (< 2 MB; film_thumb.py shrank it), looked at full size and at 540 px.
+- The description is meta.json's (unchanged in text; make_meta30.py re-ran): as `pipeline/upload.py`
+  `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at="2027-01-13T18:00:00Z")` builds it from the spec
+  film_spec.py wrote (the 14 chapters, the 4 photo credits with their licence links, the recreations line film_spec.py adds,
+  the AI line, the subscribe line, 4 hashtags): **3,834 bytes** (`scratchpad/L030/s4/measure_desc.py`; under the 4,700 asked;
+  P04's removal freed about 150 bytes); the localized descriptions 4,104-4,541 bytes (hi the longest; all keep the full English
+  text). It keeps the sources with their dates, "Status as of 27 Dec 2026: ..." and "For education only. Not financial advice."
+- `python3 tools/film_spec.py films/L030_upi` -> `pipeline/specs/L030_upi.json` (title 49 characters, 106 scenes = 102 lines +
+  4 photos), `output/L030_upi.mp4` (re-encoded crf 21 from the captioned master: 784 MB, 470.20 s, 1920x1080, 13.1 Mb/s, 14,106
+  frames), `output/L030_upi_thumb.png`, `output/L030_upi_chapters.txt`: **14 chapters, the first at 0:00, the shortest 14 s**:
+  0:00 9,500 payments a second · 0:39 A cash country: India before UPI · 0:53 NEFT, IMPS and NPCI · 1:21 The idea: one address
+  for every bank · 2:09 The 2016 launch · 2:36 8 November 2016 · 3:14 Zero fee for shops, from 2020 · 3:36 The curve: 1 to 25
+  billion a month · 4:35 Smaller payments, everywhere · 5:06 Who pays for free UPI? · 5:48 The 0.4% fee: announced, then on hold
+  · 6:14 Outages and fraud · 6:51 Two apps, 77% of payments · 7:12 Three lessons. The research files are untouched.
+- Disk: the render chunks, the joined video, the caption chunks (`out/burn`), the old draft chunks (`out/chunks`), the 720p
+  drafts `out/draft_ch0*.mp4` and the score stem `audio/mix_music.wav` deleted; kept `out/final.mp4` (the clean master: the
+  thumbnail's source and rerender_status.sh's input), `out/final_captions.mp4`, `out/captions.srt` (187 cues),
+  `out/final_chunks.json`, the contact sheets, strips, draft frame sheets and `out/review_*.jpg`; `audio/score.wav`,
+  `audio/sfx.wav`, `audio/mix.m4a`.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the effects and the score by measurement only (levels, the voice band per
+  word, Whisper on the mix and on the bare voice cut the same way). THE EXCHANGE's sounds (relays, the shutter's clack, the
+  lever keys, the teleprinter, the meter, the hum, the bell) and the electric-piano / sine-bass / brush score are new
+  syntheses, kept soft (effects 0.07-0.36 before the -8 dB bus; the ducked score about -34 LUFS).
+- Whisper medium.en hears line 16's "N-P-C-I" as "and PCI" in the final mix only (right with the voice + score, the voice +
+  effects, and the voice + effects through the whole mix chain; no effect within 2 s; the score already 15 dB lower under
+  the acronym): taken as Whisper's reading of a spelled "N" after a pause (stage 1 found the same in line 84, voice and mix
+  alike). Worth a listen by the owner at 1:10.
+- 6A: the outages were partial declines ("declined partially"); the board going fully dark for half a second on "disrupted"
+  is a picture (the brief's glow key), and the strip says A DARK LAMP: A DAY UPI WAS DISRUPTED, not "down". The 87% square is
+  1A's figure (UPI vs all digital payments by count, Sep 2026) shown for "one system carries most payments".
+- 6B: ≈ ₹4 PER ₹1 LAKH PAID is the research's FY 2025-26 figure (₹1,300.43 crore ÷ ₹314 lakh crore); the wedge is drawn to scale
+  (0.41 % of one ₹1,000 lamp), so it is a hairline even in the loupe; the "Real" loop is a plain ivory outline (no victim shown).
+  The safeguard strip "PIN · TWO FACTORS" condenses the reply's "PIN-based two-factor authentication".
+- 6C: OTHERS ≈ 23% = 100 − 45.30 − 31.68 (asserted, rounds to 23); the column heights are rounded shares (45, 32, 23 lamps). The
+  status plate's rows come from `F.STATUS_ROWS(F.CAP_STATUS_S)` (split at " · "): a new status with no " · " gives two rows;
+  rerender_status.sh fails loudly if a row would fall under 20 px caps.
+- 6D: "growth is cooling" is shown by the year-on-year +21% and 4A's curve flattening at the top; no earlier growth rate is put
+  on screen (the research has no Nov 2024 figure).
+- 6E: the lesson lines are ours (general, from the research's STORY: "fast and hard to reverse", the ₹20,000 crore estimate,
+  4C's OVER 40 A MONTH, PER USER of June 2026); FOR EDUCATION ONLY on 6E, 6F and the end screen.
+- P04 (a phone showing a Dutch shop's app with its logo) was dropped: a real app's UI next to the lessons would read as an
+  endorsement; 6F's phones are generic recreations.
+- The end screen: the U signs' payoffs and every position's type fade in the lift-off (specks from far away); the J signs keep
+  their titles (part of the board's cached image) and their green numerals. The big call meter under the board is 1A's meter
+  enlarged (the same clock and label), placed on the dark wall under the cabinet, left of 22 %.
+- The thumbnail frame (13.13 s) is 1A as it always was; 9,500 reads well at 540 px wide, PAYMENTS EVERY SECOND at about 12 px
+  caps there (readable, not big); a closer camera was not possible without pushing 1A's notes over the edge or under the
+  caption mask, so 1A only holds still longer (0.42 s past E(3)).
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (THE EXCHANGE's sounds and
+  the word guard), `make_score.py` (the electric-piano / sine-bass / brush score), `burn_captions_end.py`, `rerender_status.sh`,
+  `make_meta30.py` (film-folder copy), `render_final.py` (the
+  chunked, resumable final render), `sfx_cues.json` / `sfx_cues_final.json`, `credits.md` (rewritten), `out/final_chunks.json`
+  (the final render's chunk plan: rerender_status.sh needs it).
+- `items.py` (docstring): `MarkTri`, `OutageStrip`, `SliverLoupe`, `LeverKey`, `PhoneRow`, `NoMark`, `Glow`; optional
+  `CurveColumns(mark_shape=, mark_dy=, axis_dash=, axis_hole=)`, `PhoneOutline(lamp=)`, `StatusPlate(stack=, size3=)` (defaults
+  unchanged); `ExchangeBoard._field_lamps` far branch (only the finale is that far).
+- `facts.py` STAGE 4 BLOCK (all asserted; `python3 facts.py` passes; the first 1,160 lines identical to stage 3's): `AXIS_KEY_S`,
+  `GAP_FROM` / `GAP_TO`, `REST_VALUE_LINE2`, `RTGS_SUB` (the 4A / 4E fixes); `OUT_DATES` / `OUT_LABELS` / `OUT_FAULT_K` /
+  `OUT_MONTHS` / `OUT_DAYS_S` / `OUT_COUNT_S` / `OUT_KEY_S` / `OUT_HEAD` / `NPCI_PLATE_S` / `SRC_OUT` / `SHARE_LINE6` (6A);
+  `FRAUD_HEAD`, `LAMP_FRAUD`, `RAIL_N`, `UNIT_FRAUD`, `RAIL_NOTE`, `FRAUD_SLIVER`, `SLIVER_S`, `FRAUD_DERIV_S`, `SRC_FRAUD_1/2`,
+  `SAFEGUARDS`, `SRC_SAFE` (6B); `CONC_HEAD`, `UNIT_APP`, `APP_NAMES`, `APP_LAMPS`, `OTHER_LAMPS`, `APP_SHARE_S`, `TOP2_LINE`,
+  `CAP_LINE`, `CAP_LAMPS`, `CAP_ANN_S`, `CAP_DEADLINES_S`, `CAP_DL_HEAD`, `SRC_APP_1/2`, `SRC_CAP_1/2`, `STATUS_ROWS()`,
+  `CAP_STATUS_LINES` (6C); `YOY_*`, `CURVE_MINI_S` (6D); `LESSONS`, `LESSON_SUBS`, `LESSON_HEAD` (6E); `PHONE_*`, `NAME_ROW`,
+  `NAME_TAG`, `PIN_TAG`, `NOPIN_S`, `GET_ROW`, `PHONE_NOTE` (6F); `METER_LABEL_END`, `END_METER`, `CLOSE_1` / `CLOSE_2` (finale).
+  The STATUS constants and every earlier block untouched.
+- `chapters/ch01.py`: two camera keys (1A holds still to E(3) + 0.42, the thumbnail); `chapters/ch04.py`: the 4A / 4E fixes.
+- `script.json`: hero / typed of lines 49, 65, 83-102; `beats.md` re-made (0 warnings). `photos.json`: P04 removed (never used;
+  its file stays in `assets/photos/`), R6a (the phones and lever keys), R6b (chapter VI's explainers) added. `meta.json`: re-made
+  by `make_meta30.py` (`thumb_t` 13.13 kept; thumbnail and end-screen notes).
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L030_upi; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $S/mix_soundtrack.py --project $P $MIX --stems         # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $S/mix_soundtrack.py --project $P $MIX                 # audio/mix.m4a
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 33 chunks of out/final_chunks.json, resumable
+# (render.worker per chunk, 1920x1080, crf 16, video only, out/final_chunks/ -> out/final_video.mp4; it writes the manifest)
+ffmpeg -i $P/out/final_video.mp4 -i $P/audio/mix.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart $P/out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score and the end-screen caption placement.)
+After a STATUS change: `bash films/L030_upi/rerender_status.sh` (see "Before upload" at the top).
 
 ## Done (stage 1, 27 Dec 2026)
 
@@ -611,8 +940,8 @@ figure shows "?" for its digits until its word (kit `Num` with `fmt` + `spin_fro
 | 3 III The shock and the spark | `chapters/ch03.py` | 36-48 | 156.04 | 213.28 | 57.2 s | 160 | row 3 (y 5,400), right | BUILT (stage 2) |
 | 4 IV The curve | `chapters/ch04.py` | 49-67 | 216.08 | 303.42 | 87.3 s | 231 | row 4 (y 8,100), left | BUILT (stage 3) |
 | 5 V Who pays for free | `chapters/ch05.py` | 68-82 | 306.22 | 371.42 | 65.2 s | 191 | row 5 (y 10,800), right | BUILT (stage 3) |
-| 6 VI Where it can crack | `chapters/ch06.py` | 83-100 | 374.22 | 451.00 | 76.8 s | 201 | row 6 (y 13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 101-102 | 454.60 | 462.04 | 7.4 s + 8.16 s tail (end 470.20) | 23 | U6, then the lift-off to the whole board | placeholder (stage 4) |
+| 6 VI Where it can crack | `chapters/ch06.py` | 83-100 | 374.22 | 451.00 | 76.8 s | 201 | row 6 (y 13,500), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 101-102 | 454.60 | 462.04 | 7.4 s + 8.16 s tail (end 470.20) | 23 | U6, then the lift-off to the whole board | BUILT (stage 4) |
 
 Total 470.20 s (7:50.2), 1223 spoken words, 102 lines
 lines 18-48: 360 words, 131.4 s
@@ -722,6 +1051,18 @@ takes 2-6 (see "Voice").
 - (stage 3) Push-ins deeper than the position zoom crop the top or the sides: every text must be wholly in (5 % / 7 %
   margins, above 74 %) or wholly out or wholly under the 80 % caption mask (checks.py ignores what lies wholly under it).
   4A's two push-ins were framed that way: re-run checks.py after moving anything in 4A.
+- (stage 4) A render worker re-loads scene.py and the chapter modules for every chunk (items.py / facts.py are cached per
+  worker process): editing a chapter while a long render runs changes the chunks rendered after the edit. Sound-only edits
+  (cue gains, `sfx=`) do not change a frame.
+- (stage 4) A Python heredoc that uses multiprocessing "spawn" cannot run from stdin (the children re-import `__main__` by
+  path): rerender_status.sh writes its Python to `out/.rerender_status_run.py`, with the work under `if __name__ ==
+  "__main__"`.
+- (stage 4) burn_captions_end.py draws a long end-screen caption chunk a little smaller so it fits between 4 % and 58 %
+  across (line 101's "NOW, ABOUT 9,500 PAYMENTS A SECOND." is 1,080 px at the kit's size).
+- (stage 4) Whisper medium.en reads a spelled "N" after a pause as "and" (lines 16 and 84): check a doubtful line with the
+  layers apart (`scratchpad/L030/s4/which.py`, `chain_test.py`) before blaming an effect.
+- (stage 4) Far away (zoom under about 0.35: only the lift-off and the end screen) the board's jack-field lamps are a sampled
+  grid; `_field_lamps` draws each sampled lamp bigger with a bloom so glow changes read there.
 
 ## Remaining checklist
 
@@ -738,7 +1079,10 @@ takes 2-6 (see "Voice").
       on one ₹100-crore scale paying off 1C's open loop (5C), the fee STATUS plate from `F.FEE_STATUS_S` (5E); hero / typed of
       lines 49-82; photos.json recreations R4a, R4b; probed, stripped (turns 3->4, 4->5, 5->6), checked, 720p drafts;
       STATE.md updated (27 Dec 2026).
-- [ ] Stage 4: chapter 6 (`chapters/ch06.py`, the cap STATUS plate from `F.CAP_STATUS_S`), `chapters/finale.py`, continuity and
-      sound passes (effects with a word guard, an optional score), **re-check FEE_STATUS / CAP_STATUS / STATUS_AS_OF with the
-      coordinator**, full 1080p render and review, captions (end-screen captions under the board), `credits.md`, `meta.json`
-      (`thumb_t`, re-run make_meta30.py if a status changed), unused photos out of `photos.json`, `tools/film_spec.py`.
+- [x] Stage 4: chapter 6 (`chapters/ch06.py`, the cap STATUS plate from `F.CAP_STATUS_S`), `chapters/finale.py`, the
+      chapter-4 fixes (4A, 4E), continuity and sound passes (effects with a word guard, a score), the status constants
+      kept as the coordinator re-checked them on 27 Dec 2026, `rerender_status.sh` (tested), full 1080p render and review,
+      captions (end-screen captions under the board), `credits.md`, `meta.json`, P04 out of `photos.json`,
+      `tools/film_spec.py` (27 Dec 2026).
+- [ ] Before upload (the coordinator, after 31 Dec 2026): re-check FEE_STATUS / CAP_STATUS / STATUS_AS_OF and run
+      `rerender_status.sh` if anything changed (see the top of this file).
