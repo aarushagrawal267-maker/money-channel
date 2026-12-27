@@ -1,0 +1,158 @@
+{
+ "title": "Why Google Paid Apple $20 Billion in One Year",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$20 billion: what Google paid Apple in 2022,",
+     "spoken": "Twenty billion dollars: what Google paid Apple in twenty twenty-two,",
+     "hero": "frame 0, THE EXCHANGE: a black switchboard at night; WHY DID GOOGLE PAY APPLE on ivory strips, a row of neon nixie tubes spelling $20,000,000,000 in full, IN ONE YEAR?; the tubes flare on 'Twenty'",
+     "typed": "WHY DID GOOGLE · PAY APPLE · $20,000,000,000 · IN ONE YEAR? · 2022 · ESTIMATE, WORLDWIDE · US v. GOOGLE, US DISTRICT COURT, D.C.",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "just to be Safari's default search engine.",
+     "spoken": "just to be Safari's default search engine.",
+     "hero": "down the board: a red cord swings from the SAFARI SEARCH BAR jack and plugs into GOOGLE; a DEFAULT strip lights on 'default'; four rival jacks (BING, YAHOO, DUCKDUCKGO, ECOSIA) stay unplugged",
+     "typed": "SAFARI SEARCH BAR · GOOGLE · BING · YAHOO · DUCKDUCKGO · ECOSIA · DEFAULT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_deal",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Search on an iPhone: Safari sends it to Google.",
+     "spoken": "Search on an iPhone: Safari sends it to Google.",
+     "hero": "a spark of light runs along the red cord from SAFARI to GOOGLE; the GOOGLE lamp flashes amber",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Google pays Apple a share of the ad money.",
+     "spoken": "Google pays Apple a share of the ad money.",
+     "hero": "a tan cord carries amber sparks from GOOGLE to APPLE; REVENUE SHARE lights on 'share'; the court's own sentence on a paper slip, with the percentage blacked out",
+     "typed": "REVENUE SHARE · OF GOOGLE'S AD REVENUE ON SAFARI · In return for these default placements, Google pays Apple ██ % of its ad revenue on Safari and Chrome · THE RULING BLACKS OUT THE PERCENTAGE · AUG 2024",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "About $634 every second.",
+     "spoken": "About six hundred thirty-four dollars, every second.",
+     "hero": "$634 lands in nixie tubes on 'six' (unlit tubes before); a small tube meter then counts at $634 a second in real time (true scale in time); PER SECOND, 2022 AVERAGE; the division",
+     "typed": "$634 · PER SECOND · 2022 AVERAGE · AT THAT RATE, PAID WHILE YOU WATCH · $20 BILLION ÷ 365 DAYS ÷ 86,400 SECONDS ≈ $634",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_why",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Why so much? People rarely change a default.",
+     "spoken": "Why so much? People rarely change a default.",
+     "hero": "1,000 jewel lamps (1 lamp = 1 iPhone search, 2020) light up in a sweep, all amber",
+     "typed": "1,000 iPHONE SEARCHES · 1 LAMP = 1 SEARCH · 2020",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "Just 5.1% of iPhone searches went to rivals.",
+     "spoken": "Just five point one percent of iPhone searches went to rivals.",
+     "hero": "51 of the lamps turn white (true scale: 51 of 1,000); 5.1% lands on 'five'; 949 WENT TO GOOGLE",
+     "typed": "5.1% · WENT TO A RIVAL · SEARCHES ON iPHONES · 2020 · COURT FINDING · 949 WENT TO GOOGLE · 51 TO A RIVAL",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "And every search can show ads.",
+     "spoken": "And every search can show ads.",
+     "hero": "the amber lamps ripple; a strip: EVERY SEARCH: A CHANCE TO SHOW ADS",
+     "typed": "EVERY SEARCH: A CHANCE TO SHOW ADS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_court",
+   "lines": [
+    {
+     "id": 9,
+     "text": "A federal judge in Washington ruled these deals broke antitrust law.",
+     "spoken": "A federal judge in Washington ruled these deals broke antitrust law.",
+     "hero": "a docket card clipped to the board: US DISTRICT COURT, D.C., JUDGE AMIT P. MEHTA, AUG 5, 2024; THE EXCLUSIVE DEALS VIOLATED ANTITRUST LAW lands on 'antitrust'; a red lamp lights over the cord",
+     "typed": "US DISTRICT COURT, D.C. · JUDGE AMIT P. MEHTA · AUG 5, 2024 · THE EXCLUSIVE DEALS · VIOLATED ANTITRUST LAW · SHERMAN ACT, SECTION 2",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Google is appealing, saying it prevailed fair and square.",
+     "spoken": "Google is appealing, saying it prevailed fair and square.",
+     "hero": "a second card: GOOGLE HAS APPEALED, its brief's words “prevailed in the marketplace fair and square”, D.C. CIRCUIT, PENDING",
+     "typed": "GOOGLE HAS APPEALED · “PREVAILED IN THE MARKETPLACE · FAIR AND SQUARE” · GOOGLE'S BRIEF, MAY 2026 · D.C. CIRCUIT · PENDING, DEC 2026",
+     "gap_after": 0.3
+    },
+    {
+     "id": 11,
+     "text": "In 2025, the court let the payments go on, if the deals aren't exclusive.",
+     "spoken": "In twenty twenty-five, the court let the payments go on, if the deals aren't exclusive.",
+     "hero": "two toggle keys: PAYMENTS stays ON, EXCLUSIVE flips OFF on 'exclusive'; the rival jacks light; DEALS END AFTER 1 YEAR, APPLE MAY PROMOTE RIVALS; FINAL JUDGMENT, DEC 5, 2025",
+     "typed": "FINAL JUDGMENT · DEC 5, 2025 · PAYMENTS · EXCLUSIVE · ON · OFF · DEALS END AFTER 1 YEAR · APPLE MAY PROMOTE RIVALS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So one setting earned Apple billions.",
+     "spoken": "So one setting earned Apple billions.",
+     "hero": "back to the red cord: a manila tag swings from it: ONE SETTING, $20 BILLION IN 2022",
+     "typed": "ONE SETTING · $20 BILLION IN 2022",
+     "gap_after": 0.25
+    },
+    {
+     "id": 13,
+     "text": "Defaults are worth billions. Check yours,",
+     "spoken": "Defaults are worth billions. Check yours,",
+     "hero": "DEFAULTS: WORTH BILLIONS on a strip; CHECK YOURS in amber; YOUR SEARCH ENGINE, AUTO-RENEWALS, APP PERMISSIONS",
+     "typed": "DEFAULTS: WORTH BILLIONS · CHECK YOURS · YOUR SEARCH ENGINE · AUTO-RENEWALS · APP PERMISSIONS",
+     "gap_after": 0.12
+    },
+    {
+     "id": 14,
+     "text": "because one default can be worth...",
+     "spoken": "because one default can be worth",
+     "hero": "a whip back up the board to the hook, exactly as at frame 0: the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$20 billion: what Google paid Apple in 2022: Memorandum Opinion, United States v. Google LLC, No. 1:20-cv-03010 (APM), US District Court for the District of Columbia (Judge Amit P. Mehta), ECF No. 1033, 05 Aug 2024, https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0.pdf, finding of fact 299 (p. 107): 'In 2022, Google's revenue share payment to Apple was an estimated $20 billion (worldwide queries).' Also Bloomberg (Leah Nylen), Google Payments to Apple Reached $20 Billion in 2022, Cue Says (via Yahoo Finance), updated 02 May 2024, https://au.finance.yahoo.com/news/google-payments-apple-reached-20-220947331.html (newly unsealed court documents). On screen: $20,000,000,000 in full; 2022 · ESTIMATE, WORLDWIDE · US v. GOOGLE, US DISTRICT COURT, D.C.",
+  "just to be Safari's default search engine: the opinion (FOF 294-298) describes the Information Services Agreement under which Google is the default search engine in Safari; the payment is the revenue share for it. The other jack names (Bing, Yahoo, DuckDuckGo, Ecosia) are rival search engines a Safari user can pick in settings; no figure is attached to them.",
+  "Search on an iPhone: Safari sends it to Google: the default ('Default' search engine 'will automatically be used for responding to Search Queries initiated from the Web Browser software, unless the End User selects a different third-party search service', FOF 294, quoting the ISA).",
+  "Google pays Apple a share of the ad money: FOF 298 (p. 107): 'In return for these default placements, Google pays Apple [redacted] % of its ad revenue on Safari and Chrome' (the percentage is blacked out in the public opinion; the film shows the sentence with a black bar, as a recreation of the court's words). The 36% figure in the brief's leads (second-hand) was dropped: it appears only in the plaintiffs' proposed findings (ECF 839, Feb 2024).",
+  "About $634 every second: $20,000,000,000 / (365 x 86,400 s) = $634.20 a second, said 'about $634' (asserted in facts.py; 2022 had 365 days). The running meter is an illustration at that average rate (it shows what that rate pays while the viewer watches), labelled AT THE 2022 RATE.",
+  "Why so much? People rarely change a default: the opinion, p. 213: 'Users are free to navigate to Google's rivals through non-default search access points, but they rarely do.' FOF 65: 'default bias, or the power of defaults'.",
+  "Just 5.1% of iPhone searches went to rivals: the opinion, p. 213: 'In 2020 only 5.1% of all search queries on iOS devices went to a rival GSE through a non-default access point'; FOF 296 (p. 107): 'Only 5.1% of all searches on iPhones are conducted on a GSE other than Google.' On screen: 2020 · COURT FINDING. TRUE SCALE: 1,000 lamps, 51 white (5.1%) and 949 amber (asserted).",
+  "And every search can show ads: general (search ads appear on results pages; the court found Google holds monopoly power in general search text advertising). No figure.",
+  "A federal judge in Washington ruled these deals broke antitrust law: Memorandum Opinion, United States v. Google LLC, No. 1:20-cv-03010 (APM), US District Court for the District of Columbia (Judge Amit P. Mehta), ECF No. 1033, 05 Aug 2024: 'Google has violated Section 2 of the Sherman Act by maintaining its monopoly in two product markets in the United States ... through its exclusive distribution agreements' (p. 276); the Apple agreement is one of them. 9to5Mac (Chance Miller), Google's $20B default search deal with Apple violates antitrust law, judge rules, 05 Aug 2024, https://9to5mac.com/2024/08/05/googles-20b-default-search-deal-with-apple-violates-antitrust-law-judge-rules/.",
+  "Google is appealing, saying it prevailed fair and square: Google's statement on the day (9to5Mac (Chance Miller), Google's $20B default search deal with Apple violates antitrust law, judge rules): 'we plan to appeal.' Notice of appeal Jan 2026; Google's D.C. Circuit brief, MacRumors (Juli Clover), Google Appeals Antitrust Ruling, Says Apple Chose Its Search Engine 'Fair and Square', 22 May 2026, https://www.macrumors.com/2026/05/22/google-search-monopoly-appeal/: 'Google just prevailed in the marketplace fair and square.' Final Response Brief for the United States, D.C. Cir. Nos. 26-5023, 26-5047, 26-5049, 21 Oct 2026, https://www.justice.gov/atr/media/1470911/dl: cover 'ORAL ARGUMENT NOT YET SCHEDULED', quoting Google's brief ('fair and square', Br. 44). No decision found as of 27 Dec 2026: on screen PENDING, DEC 2026.",
+  "In 2025, the court let the payments go on, if the deals aren't exclusive: Final Judgment, United States v. Google LLC, No. 20-cv-3010 (APM), ECF No. 1462, 05 Dec 2025, https://www.justice.gov/atr/media/1421546/dl, section IV.M: an Apple default deal 'must expire after one year and must expressly permit Apple to promote any Third-Party General Search Service'; payments are not banned. Remedies ruling of 2 Sep 2025: 9to5Mac (Marcus Mendes), Apple's deals with Google largely unaffected in antitrust case ruling, https://9to5mac.com/2025/09/02/apples-deals-with-google-largely-unaffected-in-antitrust-case-ruling/: 'Google gets to keep paying Apple to be the default (albeit not exclusive) search engine on Safari.' The US government has cross-appealed, asking for a payment ban (brief of 21 Oct 2026; description only).",
+  "So one setting earned Apple billions: the default setting in Safari; $20 billion in 2022 (FOF 299).",
+  "Defaults are worth billions. Check yours: the lesson. The examples on screen (search engine, auto-renewals, app permissions) are general settings, no figures.",
+  "because one default can be worth...: the loop line back into line 1 ('Twenty billion dollars')."
+ ]
+}

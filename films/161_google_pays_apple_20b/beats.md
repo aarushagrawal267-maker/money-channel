@@ -1,0 +1,22 @@
+# Why Google Paid Apple $20 Billion in One Year: beat table
+
+14 lines, 0:40.3 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 3.3s | $20 billion: what Google paid Apple in 2022, | frame 0, THE EXCHANGE: a black switchboard at night; WHY DID GOOGLE PAY APPLE on ivory strips, a row of neon nixie tubes spelling $20,000,000,000 in full, IN ONE YEAR?; the tubes flare on 'Twenty' | WHY DID GOOGLE · PAY APPLE · $20,000,000,000 · IN ONE YEAR? · 2022 · ESTIMATE, WORLDWIDE · US v. GOOGLE, US DISTRICT COURT, D.C. |
+| 2 | 0:03.8 | 2.1s | just to be Safari's default search engine. | down the board: a red cord swings from the SAFARI SEARCH BAR jack and plugs into GOOGLE; a DEFAULT strip lights on 'default'; four rival jacks (BING, YAHOO, DUCKDUCKGO, ECOSIA) stay unplugged | SAFARI SEARCH BAR · GOOGLE · BING · YAHOO · DUCKDUCKGO · ECOSIA · DEFAULT |
+| 3 | 0:06.2 | 2.6s | Search on an iPhone: Safari sends it to Google. | a spark of light runs along the red cord from SAFARI to GOOGLE; the GOOGLE lamp flashes amber | -- |
+| 4 | 0:09.1 | 1.9s | Google pays Apple a share of the ad money. | a tan cord carries amber sparks from GOOGLE to APPLE; REVENUE SHARE lights on 'share'; the court's own sentence on a paper slip, with the percentage blacked out | REVENUE SHARE · OF GOOGLE'S AD REVENUE ON SAFARI · In return for these default placements, Google pays Apple ██ % of its ad revenue on Safari and Chrome · THE RULING BLACKS OUT THE PERCENTAGE · AUG 2024 |
+| 5 | 0:11.3 | 2.5s | About $634 every second. | $634 lands in nixie tubes on 'six' (unlit tubes before); a small tube meter then counts at $634 a second in real time (true scale in time); PER SECOND, 2022 AVERAGE; the division | $634 · PER SECOND · 2022 AVERAGE · AT THAT RATE, PAID WHILE YOU WATCH · $20 BILLION ÷ 365 DAYS ÷ 86,400 SECONDS ≈ $634 |
+| 6 | 0:14.2 | 2.5s | Why so much? People rarely change a default. | 1,000 jewel lamps (1 lamp = 1 iPhone search, 2020) light up in a sweep, all amber | 1,000 iPHONE SEARCHES · 1 LAMP = 1 SEARCH · 2020 |
+| 7 | 0:16.9 | 2.7s | Just 5.1% of iPhone searches went to rivals. | 51 of the lamps turn white (true scale: 51 of 1,000); 5.1% lands on 'five'; 949 WENT TO GOOGLE | 5.1% · WENT TO A RIVAL · SEARCHES ON iPHONES · 2020 · COURT FINDING · 949 WENT TO GOOGLE · 51 TO A RIVAL |
+| 8 | 0:19.9 | 1.6s | And every search can show ads. | the amber lamps ripple; a strip: EVERY SEARCH: A CHANCE TO SHOW ADS | EVERY SEARCH: A CHANCE TO SHOW ADS |
+| 9 | 0:21.9 | 3.4s | A federal judge in Washington ruled these deals broke antitrust law. | a docket card clipped to the board: US DISTRICT COURT, D.C., JUDGE AMIT P. MEHTA, AUG 5, 2024; THE EXCLUSIVE DEALS VIOLATED ANTITRUST LAW lands on 'antitrust'; a red lamp lights over the cord | US DISTRICT COURT, D.C. · JUDGE AMIT P. MEHTA · AUG 5, 2024 · THE EXCLUSIVE DEALS · VIOLATED ANTITRUST LAW · SHERMAN ACT, SECTION 2 |
+| 10 | 0:25.5 | 2.9s | Google is appealing, saying it prevailed fair and square. | a second card: GOOGLE HAS APPEALED, its brief's words “prevailed in the marketplace fair and square”, D.C. CIRCUIT, PENDING | GOOGLE HAS APPEALED · “PREVAILED IN THE MARKETPLACE · FAIR AND SQUARE” · GOOGLE'S BRIEF, MAY 2026 · D.C. CIRCUIT · PENDING, DEC 2026 |
+| 11 | 0:28.7 | 4.1s | In 2025, the court let the payments go on, if the deals aren't exclusive. | two toggle keys: PAYMENTS stays ON, EXCLUSIVE flips OFF on 'exclusive'; the rival jacks light; DEALS END AFTER 1 YEAR, APPLE MAY PROMOTE RIVALS; FINAL JUDGMENT, DEC 5, 2025 | FINAL JUDGMENT · DEC 5, 2025 · PAYMENTS · EXCLUSIVE · ON · OFF · DEALS END AFTER 1 YEAR · APPLE MAY PROMOTE RIVALS |
+| 12 | 0:33.2 | 2.1s | So one setting earned Apple billions. | back to the red cord: a manila tag swings from it: ONE SETTING, $20 BILLION IN 2022 | ONE SETTING · $20 BILLION IN 2022 |
+| 13 | 0:35.6 | 2.0s | Defaults are worth billions. Check yours, | DEFAULTS: WORTH BILLIONS on a strip; CHECK YOURS in amber; YOUR SEARCH ENGINE, AUTO-RENEWALS, APP PERMISSIONS | DEFAULTS: WORTH BILLIONS · CHECK YOURS · YOUR SEARCH ENGINE · AUTO-RENEWALS · APP PERMISSIONS |
+| 14 | 0:37.7 | 1.6s | because one default can be worth... | a whip back up the board to the hook, exactly as at frame 0: the loop into line 1 | -- |

@@ -1,0 +1,134 @@
+{
+  "total_duration": 40.295,
+  "lead_in": 0.3,
+  "tail_out": 1.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$20 billion: what Google paid Apple in 2022,",
+      "vo": "Twenty billion dollars: what Google paid Apple in twenty twenty-two,",
+      "start": 0.3,
+      "end": 3.641,
+      "duration": 3.341
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "just to be Safari's default search engine.",
+      "vo": "just to be Safari's default search engine.",
+      "start": 3.761,
+      "end": 5.871,
+      "duration": 2.109
+    },
+    {
+      "id": 3,
+      "scene": "T02_deal",
+      "caption": "Search on an iPhone: Safari sends it to Google.",
+      "vo": "Search on an iPhone: Safari sends it to Google.",
+      "start": 6.171,
+      "end": 8.762,
+      "duration": 2.592
+    },
+    {
+      "id": 4,
+      "scene": "T02_deal",
+      "caption": "Google pays Apple a share of the ad money.",
+      "vo": "Google pays Apple a share of the ad money.",
+      "start": 9.062,
+      "end": 11.004,
+      "duration": 1.942
+    },
+    {
+      "id": 5,
+      "scene": "T02_deal",
+      "caption": "About $634 every second.",
+      "vo": "About six hundred thirty-four dollars, every second.",
+      "start": 11.304,
+      "end": 13.848,
+      "duration": 2.544
+    },
+    {
+      "id": 6,
+      "scene": "T03_why",
+      "caption": "Why so much? People rarely change a default.",
+      "vo": "Why so much? People rarely change a default.",
+      "start": 14.198,
+      "end": 16.66,
+      "duration": 2.462
+    },
+    {
+      "id": 7,
+      "scene": "T03_why",
+      "caption": "Just 5.1% of iPhone searches went to rivals.",
+      "vo": "Just five point one percent of iPhone searches went to rivals.",
+      "start": 16.91,
+      "end": 19.646,
+      "duration": 2.735
+    },
+    {
+      "id": 8,
+      "scene": "T03_why",
+      "caption": "And every search can show ads.",
+      "vo": "And every search can show ads.",
+      "start": 19.896,
+      "end": 21.45,
+      "duration": 1.554
+    },
+    {
+      "id": 9,
+      "scene": "T04_court",
+      "caption": "A federal judge in Washington ruled these deals broke antitrust law.",
+      "vo": "A federal judge in Washington ruled these deals broke antitrust law.",
+      "start": 21.85,
+      "end": 25.268,
+      "duration": 3.418
+    },
+    {
+      "id": 10,
+      "scene": "T04_court",
+      "caption": "Google is appealing, saying it prevailed fair and square.",
+      "vo": "Google is appealing, saying it prevailed fair and square.",
+      "start": 25.518,
+      "end": 28.42,
+      "duration": 2.902
+    },
+    {
+      "id": 11,
+      "scene": "T04_court",
+      "caption": "In 2025, the court let the payments go on, if the deals aren't exclusive.",
+      "vo": "In twenty twenty-five, the court let the payments go on, if the deals aren't exclusive.",
+      "start": 28.72,
+      "end": 32.848,
+      "duration": 4.128
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "So one setting earned Apple billions.",
+      "vo": "So one setting earned Apple billions.",
+      "start": 33.248,
+      "end": 35.344,
+      "duration": 2.096
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "Defaults are worth billions. Check yours,",
+      "vo": "Defaults are worth billions. Check yours,",
+      "start": 35.594,
+      "end": 37.616,
+      "duration": 2.022
+    },
+    {
+      "id": 14,
+      "scene": "T05_lesson",
+      "caption": "because one default can be worth...",
+      "vo": "because one default can be worth",
+      "start": 37.736,
+      "end": 39.295,
+      "duration": 1.559
+    }
+  ]
+}

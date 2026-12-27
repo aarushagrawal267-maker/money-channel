@@ -96,3 +96,4 @@ L029_debt_payoff            2027-01-11T23:30:00+05:30
 157_quibi_1_75_billion       2027-01-12T22:30:00+05:30
 158_amazon_aws_profit        2027-01-13T06:30:00+05:30
 160_freelance_rate_30_percent 2027-01-13T22:30:00+05:30
+161_google_pays_apple_20b    2027-01-14T06:30:00+05:30

@@ -1,0 +1,8 @@
+plate.ttf: League Gothic, wdth=100 static instance (fontTools instancer; Copyright 2010 The League of Moveable Type / Caroline Hadilaksono, Micah Rich, Tyler Finck), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/leaguegothic/LeagueGothic%5Bwdth%5D.ttf (strips, tickets, labels, the question)
+nixie.ttf: Antonio, wght=200 static instance (fontTools instancer; Copyright 2013 The Antonio Project Authors, Vernon Adams), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/antonio/Antonio%5Bwght%5D.ttf (the nixie digits)
+head.ttf: Antonio, wght=700 static instance (same source and licence) (ticket headings, the ruling)
+note.ttf: IBM Plex Sans Condensed Medium (Copyright 2017 IBM Corp.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsanscondensed/IBMPlexSansCondensed-Medium.ttf (sources, notes, the quoted sentence, fixed lines)
+noteb.ttf: IBM Plex Sans Condensed Bold (same project and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsanscondensed/IBMPlexSansCondensed-Bold.ttf (the tag's second line)
+type.ttf: Cutive Mono Regular (Copyright 2012 The Cutive Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/cutivemono/CutiveMono-Regular.ttf (not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
