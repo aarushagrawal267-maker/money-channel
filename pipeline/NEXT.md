@@ -274,3 +274,4 @@
 - 2026-12-28: Short 167 zimbabwe_35_quadrillion uploaded Q9NKSAkbLeg, private, publishAt 2027-01-16T01:00Z (06:30 IST), PT41S, thumbnail set. Short 168 (penny_doubling_30_days) in production.
 - 2026-12-28: Short 168 penny_doubling_30_days uploaded qK-GEYgg6PI, private, publishAt 2027-01-16T13:00Z (18:30 IST), PT41S, thumbnail set. Short 169 (sebi_fno_0_5_percent) in production.
 - 2026-12-28: daily production task's stored prompt rewritten to the current continuous new-topic workflow. Long film L031_buffett (for Fri 15 Jan 23:30 IST) started: research stage running alongside Short 169.
+- 2026-12-28: disk housekeeping: deleted out/final_captions.mp4 masters for L028, L029 (uploaded; crf-21 copies kept in output/). Buffett died 1 Dec 2026 (Berkshire release via Business Wire; CNBC): L031 must treat it factually, past tense, not as a hook. Shorts 082/150 checked: historical wording, fine.
