@@ -36,6 +36,26 @@ BPM = 90.0
 C2 = 65.406                       # C2 (Hz)
 
 
+
+def read_wav(path):
+    """PCM wav of 16, 24 or 32 bits -> (float array [n, ch] in -1..1, channels, rate, sample width)."""
+    with wave.open(str(path), "rb") as w:
+        ch, sr_, sw, nfr = w.getnchannels(), w.getframerate(), w.getsampwidth(), w.getnframes()
+        raw = w.readframes(nfr)
+    if sw == 2:
+        x = np.frombuffer(raw, "<i2").astype(np.float64) / 32768
+    elif sw == 3:
+        a = np.frombuffer(raw, np.uint8).reshape(-1, 3).astype(np.int32)
+        v = a[:, 0] | (a[:, 1] << 8) | (a[:, 2] << 16)
+        v = np.where(v >= 2 ** 23, v - 2 ** 24, v)
+        x = v.astype(np.float64) / 2 ** 23
+    elif sw == 4:
+        x = np.frombuffer(raw, "<i4").astype(np.float64) / 2 ** 31
+    else:
+        raise ValueError(f"{path}: {sw}-byte samples")
+    return x.reshape(-1, ch), ch, sr_, sw
+
+
 def lp(x, fc):
     nfft = 1 << (len(x) - 1).bit_length()
     f = np.fft.rfftfreq(nfft, 1 / SR)
@@ -288,19 +308,21 @@ def main():
     if sfx.exists() and (not base.exists() or sfx.stat().st_mtime > base.stat().st_mtime + 1.0):
         base.write_bytes(sfx.read_bytes())
     if base.exists():
-        with wave.open(str(base), "rb") as w:
-            ch, sr_, nfr = w.getnchannels(), w.getframerate(), w.getnframes()
-            x = np.frombuffer(w.readframes(nfr), "<i2").astype(np.float64).reshape(-1, ch) / 32768
+        x, ch, sr_, sw = read_wav(base)                  # build_sfx.py writes 24-bit PCM: read it as such
         assert sr_ == SR, sr_
         flr = np.zeros((len(x), ch))
         k_ = min(len(x), len(fl))
         flr[:k_] = fl[:k_, None]
         y = np.clip(x + flr, -1, 1)
+        v = np.round(y * (2 ** 23 - 1)).astype("<i4").reshape(-1)
+        b3 = v.view(np.uint8).reshape(-1, 4)[:, :3]               # little-endian: the low three bytes
         with wave.open(str(sfx), "wb") as w:
             w.setnchannels(ch)
-            w.setsampwidth(2)
+            w.setsampwidth(3)
             w.setframerate(SR)
-            w.writeframes((y * 32767).astype("<i2").tobytes())
+            w.writeframes(np.ascontiguousarray(b3).tobytes())
+        x2, _, _, _ = read_wav(sfx)
+        assert x2.shape == x.shape and np.abs(x2 - y).max() < 1e-5, "sfx.wav round trip"
     print("score:", out, f"{dur:.2f} s, {nbars} bars of {bar:.3f} s, {len(hs['flaps'])} flap clicks -> sfx.wav")
 
 

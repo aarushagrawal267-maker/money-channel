@@ -12,7 +12,8 @@ Credentials come from env vars YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN;
 never printed. On success the upload is appended to pipeline/posted.json.
 
 Scheduled uploads (--publish-at) go public by themselves at that time (Google lifted the private lock
-for unverified projects on 2 Nov 2026). Our scopes can't edit or delete a video after upload.
+for unverified projects on 2 Nov 2026). The token includes youtube.force-ssl, so a scheduled copy can be
+replaced with tools/swap_upload.py; never delete a public video.
 """
 import argparse, datetime as dt, json, os, random, sys, time
 
