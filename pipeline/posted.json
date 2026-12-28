@@ -3301,5 +3301,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "174_deferred_interest_trap",
+    "video_id": "GRIXkf7QYM4",
+    "url": "https://youtu.be/GRIXkf7QYM4",
+    "title": "No Interest If Paid in Full? The Deferred Interest Trap",
+    "uploaded_at": "2026-12-28T20:58:52Z",
+    "publish_at": "2027-01-18T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
