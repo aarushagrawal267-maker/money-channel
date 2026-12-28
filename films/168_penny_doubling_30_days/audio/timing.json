@@ -1,0 +1,143 @@
+{
+  "total_duration": 40.044,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$5.37 million on day 30.",
+      "vo": "Five point three seven million dollars on day thirty.",
+      "start": 0.3,
+      "end": 2.885,
+      "duration": 2.585
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "But only $5,243 on day 20.",
+      "vo": "But only five thousand two hundred forty-three on day twenty.",
+      "start": 3.035,
+      "end": 5.714,
+      "duration": 2.679
+    },
+    {
+      "id": 3,
+      "scene": "T02_penny",
+      "caption": "It's one penny, doubled every day.",
+      "vo": "It's one penny, doubled every day.",
+      "start": 6.164,
+      "end": 7.873,
+      "duration": 1.709
+    },
+    {
+      "id": 4,
+      "scene": "T02_penny",
+      "caption": "Day 1: one cent. Day 10: about $5.",
+      "vo": "Day one: one cent. Day ten: about five dollars.",
+      "start": 7.993,
+      "end": 11.254,
+      "duration": 3.26
+    },
+    {
+      "id": 5,
+      "scene": "T03_floor",
+      "caption": "Make day 20's pile one domino.",
+      "vo": "Make day twenty's pile one domino.",
+      "start": 11.704,
+      "end": 13.541,
+      "duration": 1.838
+    },
+    {
+      "id": 6,
+      "scene": "T03_floor",
+      "caption": "Day 30 is 1,024 of them.",
+      "vo": "Day thirty is one thousand and twenty-four of them.",
+      "start": 13.661,
+      "end": 16.067,
+      "duration": 2.406
+    },
+    {
+      "id": 7,
+      "scene": "T03_floor",
+      "caption": "By day 25, just one row.",
+      "vo": "By day twenty-five, just one row.",
+      "start": 16.187,
+      "end": 18.336,
+      "duration": 2.149
+    },
+    {
+      "id": 8,
+      "scene": "T03_floor",
+      "caption": "Day 29: half the floor.",
+      "vo": "Day twenty-nine: half the floor.",
+      "start": 18.456,
+      "end": 20.133,
+      "duration": 1.677
+    },
+    {
+      "id": 9,
+      "scene": "T03_floor",
+      "caption": "The last day doubles it again.",
+      "vo": "The last day doubles it again.",
+      "start": 20.253,
+      "end": 21.851,
+      "duration": 1.598
+    },
+    {
+      "id": 10,
+      "scene": "T03_floor",
+      "caption": "Half arrives on the last day, about 97% in the last five.",
+      "vo": "Half arrives on the last day, about ninety-seven percent in the last five.",
+      "start": 21.971,
+      "end": 25.422,
+      "duration": 3.451
+    },
+    {
+      "id": 11,
+      "scene": "T04_real",
+      "caption": "Real money doesn't double daily.",
+      "vo": "Real money doesn't double daily.",
+      "start": 25.872,
+      "end": 27.377,
+      "duration": 1.506
+    },
+    {
+      "id": 12,
+      "scene": "T04_real",
+      "caption": "At 7% a year, it doubles about every 10 years.",
+      "vo": "At seven percent a year, it doubles about every ten years.",
+      "start": 27.497,
+      "end": 30.296,
+      "duration": 2.798
+    },
+    {
+      "id": 13,
+      "scene": "T04_real",
+      "caption": "So the biggest doublings come decades in.",
+      "vo": "So the biggest doublings come decades in.",
+      "start": 30.416,
+      "end": 32.5,
+      "duration": 2.084
+    },
+    {
+      "id": 14,
+      "scene": "T05_lesson",
+      "caption": "Compounding pays the most at the end, so stopping early costs the most.",
+      "vo": "Compounding pays the most at the end, so stopping early costs the most.",
+      "start": 32.95,
+      "end": 36.547,
+      "duration": 3.597
+    },
+    {
+      "id": 15,
+      "scene": "T05_lesson",
+      "caption": "Quit on day 20, and you miss",
+      "vo": "Quit on day twenty, and you miss",
+      "start": 36.747,
+      "end": 38.844,
+      "duration": 2.097
+    }
+  ]
+}

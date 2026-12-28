@@ -1,0 +1,8 @@
+Fonts used by 168_penny_doubling_30_days (all free to use in video):
+fig.ttf: Big Shoulders Display, weight 800 static instance (made with fontTools instancer from BigShouldersDisplay[wght].ttf; Copyright 2019 The Big Shoulders Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf (hero figures, the question, the plates, the bars' values)
+var.ttf: Graduate Regular (Copyright 2012 The Graduate Project Authors, Reserved Font Name "Graduate"), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/graduate/Graduate-Regular.ttf (varsity labels: DAY 30, DAY 20, REAL MONEY, RULE OF 72)
+lab.ttf: Barlow Condensed SemiBold (Copyright 2017 The Barlow Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (installed, not used on screen)
+labb.ttf: Barlow Condensed Bold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (labels, headings)
+note.ttf: Barlow Condensed Medium (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Medium.ttf (sources, notes, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

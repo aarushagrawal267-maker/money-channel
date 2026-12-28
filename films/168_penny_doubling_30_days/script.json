@@ -1,0 +1,167 @@
+{
+ "title": "A Penny Doubled for 30 Days: Only $5,243 on Day 20",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$5.37 million on day 30.",
+     "spoken": "Five point three seven million dollars on day thirty.",
+     "hero": "frame 0, THE COURT AFTER HOURS: a school sports hall's honey-maple floor at night from above, warm high-bay light, glossy varnish, painted court lines; WHY SO LITTLE / ON DAY 20? in white court paint; DAY 30 $5,368,709.12 in gold varsity paint (flares on 'Five'), DAY 20 $5,242.88 under it",
+     "typed": "WHY SO LITTLE · ON DAY 20? · 1¢, DOUBLED EVERY DAY · DAY 30 · $5,368,709.12 · DAY 20 · $5,242.88 · $0.01 × 2 EVERY DAY · OWN CALCULATION",
+     "gap_after": 0.15
+    },
+    {
+     "id": 2,
+     "text": "But only $5,243 on day 20.",
+     "spoken": "But only five thousand two hundred forty-three on day twenty.",
+     "hero": "the camera eases down to DAY 20 $5,242.88; a yellow court-paint ring closes round it on 'five thousand'",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_penny",
+   "lines": [
+    {
+     "id": 3,
+     "text": "It's one penny, doubled every day.",
+     "spoken": "It's one penny, doubled every day.",
+     "hero": "close on one copper penny on the maple; the camera pulls back as 2, 4, 8, 16 pennies land beside it (days 2-5, 1¢ 2¢ 4¢ 8¢ 16¢) on 'doubled every day'",
+     "typed": "ONE PENNY, ×2 EVERY DAY · DAY 1 1¢ · DAY 2 2¢ · DAY 3 4¢ · DAY 4 8¢ · DAY 5 16¢",
+     "gap_after": 0.12
+    },
+    {
+     "id": 4,
+     "text": "Day 1: one cent. Day 10: about $5.",
+     "spoken": "Day one: one cent. Day ten: about five dollars.",
+     "hero": "DAY 1: $0.01 on 'one'; DAY 10 $5.12 on 'ten': 512 pennies sweep in, 32 x 16, to scale",
+     "typed": "DAY 1: $0.01 · DAY 10 · $5.12 · = 512 PENNIES, TO SCALE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_floor",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Make day 20's pile one domino.",
+     "spoken": "Make day twenty's pile one domino.",
+     "hero": "whip right to the domino floor: one ivory domino stands in a pool of light and falls flat on 'domino'; 1 DOMINO = DAY 20 = $5,242.88",
+     "typed": "1 DOMINO · = $5,242.88 · DAY 20'S WHOLE PILE · = DAY 20 = $5,242.88",
+     "gap_after": 0.12
+    },
+    {
+     "id": 6,
+     "text": "Day 30 is 1,024 of them.",
+     "spoken": "Day thirty is one thousand and twenty-four of them.",
+     "hero": "TRUE SCALE: the camera pulls back as 1,024 dominoes stand up row by row, 32 x 32; 1,024 DOMINOES = DAY 30 lands on 'one thousand'",
+     "typed": "1,024 · DOMINOES = DAY 30 · 10 MORE DOUBLINGS: ×1,024 · 32 × 32, TO SCALE",
+     "gap_after": 0.12
+    },
+    {
+     "id": 7,
+     "text": "By day 25, just one row.",
+     "spoken": "By day twenty-five, just one row.",
+     "hero": "the top row falls in a doubling run (2, 4, 8, 16, 32); DAY 25 $167,772.16 3.1% OF DAY 30",
+     "typed": "DAY 25 · $167,772.16 · 3.1% OF DAY 30 · 32 DOWN",
+     "gap_after": 0.12
+    },
+    {
+     "id": 8,
+     "text": "Day 29: half the floor.",
+     "spoken": "Day twenty-nine: half the floor.",
+     "hero": "rows fall in waves (64, 128, 256, 512) to the halfway line; DAY 29 $2,684,354.56 50% OF DAY 30",
+     "typed": "DAY 29 · $2,684,354.56 · 50% OF DAY 30 · 512 DOWN",
+     "gap_after": 0.12
+    },
+    {
+     "id": 9,
+     "text": "The last day doubles it again.",
+     "spoken": "The last day doubles it again.",
+     "hero": "the whole lower half (512) goes down in one wave, gold, on 'doubles'; DAY 30 $5,368,709.12 100%",
+     "typed": "DAY 30 · $5,368,709.12 · 100% · 1,024 DOWN",
+     "gap_after": 0.12
+    },
+    {
+     "id": 10,
+     "text": "Half arrives on the last day, about 97% in the last five.",
+     "spoken": "Half arrives on the last day, about ninety-seven percent in the last five.",
+     "hero": "the gold half glows: DAY 30 ALONE: 50% on 'Half'; then everything below row 1 is boxed: DAYS 26-30: 96.9% on 'ninety-seven', DAYS 1-25: 3.1% beside the top row",
+     "typed": "DAY 30 ALONE: 50% · DAYS 26–30: 96.9% · DAYS 1–25: 3.1% · THE TOP ROW · OWN CALCULATION · $0.01 × 2^(DAY − 1)",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_real",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Real money doesn't double daily.",
+     "spoken": "Real money doesn't double daily.",
+     "hero": "up the court to REAL MONEY: x2 EVERY DAY, struck through in red court paint on 'doesn't'",
+     "typed": "REAL MONEY · ×2 EVERY DAY",
+     "gap_after": 0.12
+    },
+    {
+     "id": 12,
+     "text": "At 7% a year, it doubles about every 10 years.",
+     "spoken": "At seven percent a year, it doubles about every ten years.",
+     "hero": "RULE OF 72: 7% PER YEAR on 'seven percent', 72 / 7 = 10.3 YEARS on 'ten years'; EXACT 10.2, EXAMPLE RATE NOT A PROMISE; SEC INVESTOR.GOV",
+     "typed": "RULE OF 72 · 7% PER YEAR · 72 ÷ 7 ≈ 10.3 YEARS · EXACT: 10.2 YEARS · EXAMPLE RATE, NOT A PROMISE · SEC · INVESTOR.GOV · CHECKED DEC 2026",
+     "gap_after": 0.12
+    },
+    {
+     "id": 13,
+     "text": "So the biggest doublings come decades in.",
+     "spoken": "So the biggest doublings come decades in.",
+     "hero": "$10,000 AT 7% A YEAR (illustration): five painted bars to scale land in turn, $10,000 ... $149,745 at year 40",
+     "typed": "$10,000 AT 7% A YEAR · ILLUSTRATION · COMPOUNDED YEARLY · START $10,000 · YEAR 10 $19,672 · YEAR 20 $38,697 · YEAR 30 $76,123 · YEAR 40 $149,745",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Compounding pays the most at the end, so stopping early costs the most.",
+     "spoken": "Compounding pays the most at the end, so stopping early costs the most.",
+     "hero": "the last bar's top section lights gold: LAST 10 YEARS: +$73,622, ALMOST HALF (49.2%) on 'end'",
+     "typed": "LAST 10 YEARS: +$73,622 · ALMOST HALF (49.2%)",
+     "gap_after": 0.2
+    },
+    {
+     "id": 15,
+     "text": "Quit on day 20, and you miss",
+     "spoken": "Quit on day twenty, and you miss",
+     "hero": "the camera whips back across the court to the frame-0 hook: DAY 30 $5,368,709.12 (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$5.37 million on day 30: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 30 = $0.01 x 2^29 = $5,368,709.12. On screen in full; spoken rounded to 5.37 million (asserted). Also on screen at frame 0: DAY 20 $5,242.88 ($0.01 x 2^19).",
+  "But only $5,243 on day 20: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 20 = $5,242.88, spoken rounded to 5,243 (asserted).",
+  "It's one penny, doubled every day: the premise. Days 1-5: 1, 2, 4, 8, 16 cents = 1, 2, 4, 8, 16 pennies drawn (asserted).",
+  "Day 1: one cent. Day 10: about $5: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 1 = $0.01, day 10 = $0.01 x 2^9 = $5.12 = 512 pennies, drawn to scale as 32 x 16 (asserted).",
+  "Make day 20's pile one domino: scale device; one domino = day 20 = $5,242.88.",
+  "Day 30 is 1,024 of them: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 30 / day 20 = 2^10 = 1,024 (asserted), drawn as a 32 x 32 field of dominoes.",
+  "By day 25, just one row: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 25 = $167,772.16 = 32 dominoes = one row of 32; 3.125% of day 30, shown 3.1% (asserted).",
+  "Day 29: half the floor: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 29 = $2,684,354.56 = 512 dominoes = 50% of day 30 (asserted).",
+  "The last day doubles it again: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): day 30 = 2 x day 29 = $5,368,709.12 (asserted).",
+  "Half arrives on the last day, about 97% in the last five: Own calculation: day n = $0.01 x 2^(n-1) (the brief's lead; exact Decimal arithmetic, asserted in facts.py): (day 30 - day 29) / day 30 = 50%; (day 30 - day 25) / day 30 = 96.875%, shown 96.9%, said 'about ninety-seven percent'; days 1-25 = 3.125%, shown 3.1% (asserted).",
+  "Real money doesn't double daily: general fact (a doubling every day is 100% a day); the next line gives the example rate.",
+  "At 7% a year, it doubles about every 10 years: Rule of 72 from U.S. SEC, Investor.gov: What is compound interest? (Rule of 72), undated page read 28 Dec 2026 ('Simply divide the number 72 by your investment's expected rate of return (interest rate)'), https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest; also Nebraska Department of Banking and Finance: Doubling Your Money With the 'Rule of 72', undated, read 28 Dec 2026, https://ndbf.nebraska.gov/node/806. 72 / 7 = 10.29 -> 10.3; exact ln 2 / ln 1.07 = 10.24 -> 10.2 (asserted). 7% is an EXAMPLE RATE, labelled NOT A PROMISE on screen.",
+  "So the biggest doublings come decades in: ILLUSTRATION, $10,000 at 7% a year compounded yearly: year 0 $10,000, year 10 $19,672, year 20 $38,697, year 30 $76,123, year 40 $149,745 (= 10,000 x 1.07^years, asserted); each decade adds more than the one before (asserted).",
+  "Compounding pays the most at the end, so stopping early costs the most: the lesson. On screen: year 40 - year 30 = $73,622, 49.2% of the year-40 balance, shown ALMOST HALF (49.2%) (asserted).",
+  "Quit on day 20, and you miss: loops into line 1 ($5.37 million on day 30)."
+ ]
+}
