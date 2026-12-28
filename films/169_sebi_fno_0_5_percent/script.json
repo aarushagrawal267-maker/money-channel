@@ -1,0 +1,140 @@
+{
+ "title": "Do F&O Traders Make Money? Only 0.5% Profited 5 Years",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Only 0.5% of F&O traders profited five years running.",
+     "spoken": "Only zero point five percent of F and O traders profited five years running.",
+     "hero": "frame 0, THE CHESS HALL AFTER THE LAST ROUND: dark bottle-green felt under a warm pendant lamp; DO F&O TRADERS / MAKE MONEY? in cream serif; 0.5% in gold (flares on 'zero point five'), PROFITED IN ALL 5 YEARS; one gold queen standing among toppled boxwood pawns",
+     "typed": "DO F&O TRADERS · MAKE MONEY? · 0.5% · PROFITED IN ALL 5 YEARS · TRADERS ACTIVE FY22–FY26 · SEBI STUDY, AUG 2026",
+     "gap_after": 0.15
+    },
+    {
+     "id": 2,
+     "text": "That's SEBI's count of traders who stayed all five years.",
+     "spoken": "That's Seebee's count of traders who stayed all five years.",
+     "hero": "down to a tournament pairing card: 13.25 LAKH TRADERS / TRADED IN ALL 5 YEARS; five round plates ROUND 1 FY22 ... ROUND 5 FY26 light in turn on 'all five years'",
+     "typed": "13.25 LAKH TRADERS · TRADED IN ALL 5 YEARS · ROUND 1 FY22 · ROUND 2 FY23 · ROUND 3 FY24 · ROUND 4 FY25 · ROUND 5 FY26 · FY22 COHORT · SEBI, AUG 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_mat",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Picture them as 1,000 chess pawns.",
+     "spoken": "Picture them as a thousand chess pawns.",
+     "hero": "whip right to the mat: 25 x 40 green and buff squares; 1,000 boxwood pawns stand up row by row on 'thousand'; 1,000 PAWNS, 1 PAWN = 1,325 TRADERS",
+     "typed": "1,000 PAWNS · 1 PAWN = 1,325 TRADERS",
+     "gap_after": 0.12
+    },
+    {
+     "id": 4,
+     "text": "656 lost money every single year.",
+     "spoken": "Six hundred and fifty-six lost money every single year.",
+     "hero": "TRUE SCALE: 656 pawns topple in a wave and turn red on 'six hundred'; 656 LOST MONEY EVERY YEAR, 65.6% OF THEM",
+     "typed": "656 · LOST MONEY EVERY YEAR · 65.6% OF THEM · FY22–FY26",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "Just 5 won every year.",
+     "spoken": "Just five won every year.",
+     "hero": "five pawns turn into gold queens with a ring each on 'five'; the camera finds one; 5 PROFIT EVERY YEAR, 0.5%",
+     "typed": "5 · PROFIT EVERY YEAR · 0.5% · FY22–FY26",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_losses",
+   "lines": [
+    {
+     "id": 6,
+     "text": "From FY22 to FY24, traders lost over ₹1.8 lakh crore.",
+     "spoken": "From F Y twenty-two to twenty-four, traders lost over one point eight lakh crore rupees.",
+     "hero": "down to a results board: NET LOSS FY22-FY24, MORE THAN ₹1.8 LAKH CRORE lands on 'one point eight'; captured pawns pile in a box",
+     "typed": "NET LOSS · FY22–FY24 · MORE THAN · ₹1.8 · LAKH CRORE · INDIVIDUAL TRADERS · 93% OF THEM LOST · SEBI, SEP 2024",
+     "gap_after": 0.12
+    },
+    {
+     "id": 7,
+     "text": "In FY26, 87.7% still lost money.",
+     "spoken": "In F Y twenty-six, eighty-seven point seven percent still lost money.",
+     "hero": "a long vinyl strip fills red to 87.7% on 'eighty-seven'; 87.7% LOST MONEY IN FY26, NET LOSS ₹91,685 CRORE",
+     "typed": "LOST MONEY IN FY26 · 87.7% · OF INDIVIDUAL TRADERS · NET LOSS ₹91,685 CRORE · SEBI, AUG 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_twist",
+   "lines": [
+    {
+     "id": 8,
+     "text": "85% of trading quarters ended in a loss.",
+     "spoken": "Eighty-five percent of trading quarters ended in a loss.",
+     "hero": "a carbon scoresheet: 20 rows are filled in pencil, 17 of them 0-1 in red; 85% WERE LOSS-MAKING on 'Eighty-five'; 84.6% OF 4.02 CRORE, FY25-FY26",
+     "typed": "TRADER-QUARTERS · 85% · WERE LOSS-MAKING · 84.6% OF 4.02 CRORE · FY25–FY26 · 1 ROW = 5%",
+     "gap_after": 0.12
+    },
+    {
+     "id": 9,
+     "text": "Yet 88% of those down over ₹10 lakh kept trading.",
+     "spoken": "Yet eighty-eight percent of those down over ten lakh rupees kept trading.",
+     "hero": "25 red pawns (LOST OVER ₹10 LAKH, FY22-FY24); on 'kept trading' 22 slide on into the next board, 3 step off; 88% KEPT TRADING IN FY25-FY26 on 'eighty-eight'",
+     "typed": "LOST OVER ₹10 LAKH · FY22–FY24 · 1 PAWN = 4% · 88% · KEPT TRADING · IN FY25–FY26 · STOPPED",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Before costs, it's zero-sum: one trader's loss is another's gain.",
+     "spoken": "Before costs, it's zero sum: one trader's loss is another's gain.",
+     "hero": "two pawns across a board's centre line: a coin slides from the red one (-₹100) to the green one (+₹100); SUM ₹0 lands on 'zero sum'; EXAMPLE; SEBI's own sentence in small type",
+     "typed": "BEFORE COSTS · −₹100 · +₹100 · SUM ₹0 · EXAMPLE · SEBI: “LARGELY A ZERO-SUM ACTIVITY BEFORE TRANSACTION COSTS”",
+     "gap_after": 0.12
+    },
+    {
+     "id": 11,
+     "text": "Costs drag it below zero: around ₹25,000 crore a year.",
+     "spoken": "Costs drag it below zero: around twenty-five thousand crore rupees a year.",
+     "hero": "chips slide off both sides into a COSTS box; SUM BELOW ₹0 in red on 'below zero'; ₹25,000 CRORE IN COSTS A YEAR on 'twenty-five'",
+     "typed": "SUM BELOW ₹0 · ₹25,000 CRORE · IN COSTS A YEAR · BROKERAGE · STT · EXCHANGE FEES · GST · INDIVIDUAL TRADERS · FY25 AND FY26 EACH · SEBI, AUG 2026 · LOSS-MAKERS FY26: 82.1% BEFORE COSTS, 87.7% AFTER",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "So who won every year?",
+     "spoken": "So who won every year?",
+     "hero": "the camera whips back up the hall to the frame-0 hook (the loop into line 1: 'Only 0.5%')",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Only 0.5% of F&O traders profited five years running: SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p7 + Table 16 (FY22 cohort): among traders active throughout FY22-FY26, only 0.5% were profitable in all five years. https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+  "That's SEBI's count of traders who stayed all five years: SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), Table 16: 13.25 lakh traders of the FY22 cohort traded in all five years FY22-FY26 (data from the top 15 brokers, about 90% of individual traders). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+  "Picture them as 1,000 chess pawns: scale device, 13,25,000 / 1,000 = 1,325 traders per pawn (asserted).",
+  "656 lost money every single year: SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p7 + Table 16: 65.6% incurred losses in every year; 65.6% of 1,000 = 656 pawns (asserted). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+  "Just 5 won every year: SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026): 0.5% profitable in all five years; 0.5% of 1,000 = 5 pawns (asserted); 339 pawns (33.9%) had mixed years. https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+  "From FY22 to FY24, traders lost over Rs 1.8 lakh crore: SEBI press release PR No. 22/2024, 23 Sep 2024: 'The aggregate losses of individual traders exceeded Rs 1.8 lakh crores over the three-year period between FY22 and FY24'; 93% of them lost (inclusive of transaction costs). https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html Also quoted in SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p10.",
+  "In FY26, 87.7% still lost money: SEBI: Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p5 and p47 (net, after costs); SEBI press release, 20 Aug 2026, A3. On screen also the FY26 aggregate net loss Rs 91,685 crore (SEBI: Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026) p5; SEBI press release, 20 Aug 2026 A2). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf",
+  "85% of trading quarters ended in a loss: SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p6 (85%) and Table 21: of 4.02 crore PAN-quarter observations in FY25-FY26, 84.6% were loss-making (15.4% profitable); SEBI press release, 20 Aug 2026, B7 'Approximately 85%'. Scoresheet: 17 of 20 rows (1 row = 5%; 84.6% of 20 = 16.9, asserted). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+  "Yet 88% of those down over Rs 10 lakh kept trading: SEBI: Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p7 + sec 5.23: traders with cumulative losses over Rs 10 lakh during FY22-FY24 had a continuation rate of about 88% (continued trading in FY25-FY26); drawn as 22 of 25 pawns (asserted). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+  "Before costs, it's zero-sum: one trader's loss is another's gain: SEBI: Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), sec 6.15: 'Derivatives trading is largely a zero-sum activity before transaction costs, so one participant's loss broadly corresponds to another's gain.' The -Rs 100 / +Rs 100 is an EXAMPLE (labelled). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf",
+  "Costs drag it below zero: around Rs 25,000 crore a year: SEBI: Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p7: 'Individual traders incurred transaction costs of about Rs 25,000 crore in each of FY25 and FY26' (Chart 39: Rs 24,827 crore and Rs 24,859 crore); SEBI press release, 20 Aug 2026, A7. On screen also: FY26 loss-makers 82.1% before costs, 87.7% after (SEBI: Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26) (Aug 2026), p47). https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf",
+  "So who won every year?: loops into line 1 (only 0.5%)."
+ ]
+}

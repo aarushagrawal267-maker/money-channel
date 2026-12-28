@@ -1,0 +1,8 @@
+Fonts used by 169_sebi_fno_0_5_percent (all free to use in video):
+fig.ttf: Rozha One Regular (Copyright (c) 2014 Indian Type Foundry), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/rozhaone/RozhaOne-Regular.ttf (the question, hero figures, headings)
+labb.ttf: Asap Condensed Bold (Copyright 2018 The Asap Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-Bold.ttf (labels)
+lab.ttf: Asap Condensed SemiBold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-SemiBold.ttf (installed, not used on screen)
+note.ttf: Asap Condensed Medium (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/asapcondensed/AsapCondensed-Medium.ttf (sources, notes, the fixed lines)
+pen.ttf: Handlee Regular (Copyright (c) 2011 Admix Designs, Reserved Font Name Handlee), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/handlee/Handlee-Regular.ttf (the pencilled scoresheet results)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

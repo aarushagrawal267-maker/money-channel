@@ -1,0 +1,116 @@
+{
+  "total_duration": 39.479,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Only 0.5% of F&O traders profited five years running.",
+      "vo": "Only zero point five percent of F and O traders profited five years running.",
+      "start": 0.3,
+      "end": 3.766,
+      "duration": 3.466
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's SEBI's count of traders who stayed all five years.",
+      "vo": "That's Seebee's count of traders who stayed all five years.",
+      "start": 3.916,
+      "end": 6.654,
+      "duration": 2.739
+    },
+    {
+      "id": 3,
+      "scene": "T02_mat",
+      "caption": "Picture them as 1,000 chess pawns.",
+      "vo": "Picture them as a thousand chess pawns.",
+      "start": 7.054,
+      "end": 9.239,
+      "duration": 2.185
+    },
+    {
+      "id": 4,
+      "scene": "T02_mat",
+      "caption": "656 lost money every single year.",
+      "vo": "Six hundred and fifty-six lost money every single year.",
+      "start": 9.359,
+      "end": 12.349,
+      "duration": 2.99
+    },
+    {
+      "id": 5,
+      "scene": "T02_mat",
+      "caption": "Just 5 won every year.",
+      "vo": "Just five won every year.",
+      "start": 12.469,
+      "end": 13.97,
+      "duration": 1.501
+    },
+    {
+      "id": 6,
+      "scene": "T03_losses",
+      "caption": "From FY22 to FY24, traders lost over \u20b91.8 lakh crore.",
+      "vo": "From F Y twenty-two to twenty-four, traders lost over one point eight lakh crore rupees.",
+      "start": 14.37,
+      "end": 18.913,
+      "duration": 4.542
+    },
+    {
+      "id": 7,
+      "scene": "T03_losses",
+      "caption": "In FY26, 87.7% still lost money.",
+      "vo": "In F Y twenty-six, eighty-seven point seven percent still lost money.",
+      "start": 19.033,
+      "end": 22.638,
+      "duration": 3.605
+    },
+    {
+      "id": 8,
+      "scene": "T04_twist",
+      "caption": "85% of trading quarters ended in a loss.",
+      "vo": "Eighty-five percent of trading quarters ended in a loss.",
+      "start": 23.038,
+      "end": 25.449,
+      "duration": 2.411
+    },
+    {
+      "id": 9,
+      "scene": "T04_twist",
+      "caption": "Yet 88% of those down over \u20b910 lakh kept trading.",
+      "vo": "Yet eighty-eight percent of those down over ten lakh rupees kept trading.",
+      "start": 25.569,
+      "end": 28.806,
+      "duration": 3.237
+    },
+    {
+      "id": 10,
+      "scene": "T05_lesson",
+      "caption": "Before costs, it's zero-sum: one trader's loss is another's gain.",
+      "vo": "Before costs, it's zero sum: one trader's loss is another's gain.",
+      "start": 29.206,
+      "end": 32.798,
+      "duration": 3.592
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "Costs drag it below zero: around \u20b925,000 crore a year.",
+      "vo": "Costs drag it below zero: around twenty-five thousand crore rupees a year.",
+      "start": 32.918,
+      "end": 36.476,
+      "duration": 3.558
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "So who won every year?",
+      "vo": "So who won every year?",
+      "start": 36.676,
+      "end": 38.279,
+      "duration": 1.602
+    }
+  ]
+}

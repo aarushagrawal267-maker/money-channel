@@ -1,0 +1,20 @@
+# Do F&O Traders Make Money? Only 0.5% Profited 5 Years: beat table
+
+12 lines, 0:39.5 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 3.5s | Only 0.5% of F&O traders profited five years running. | frame 0, THE CHESS HALL AFTER THE LAST ROUND: dark bottle-green felt under a warm pendant lamp; DO F&O TRADERS / MAKE MONEY? in cream serif; 0.5% in gold (flares on 'zero point five'), PROFITED IN ALL 5 YEARS; one gold queen standing among toppled boxwood pawns | DO F&O TRADERS · MAKE MONEY? · 0.5% · PROFITED IN ALL 5 YEARS · TRADERS ACTIVE FY22–FY26 · SEBI STUDY, AUG 2026 |
+| 2 | 0:03.9 | 2.7s | That's SEBI's count of traders who stayed all five years. | down to a tournament pairing card: 13.25 LAKH TRADERS / TRADED IN ALL 5 YEARS; five round plates ROUND 1 FY22 ... ROUND 5 FY26 light in turn on 'all five years' | 13.25 LAKH TRADERS · TRADED IN ALL 5 YEARS · ROUND 1 FY22 · ROUND 2 FY23 · ROUND 3 FY24 · ROUND 4 FY25 · ROUND 5 FY26 · FY22 COHORT · SEBI, AUG 2026 |
+| 3 | 0:07.1 | 2.2s | Picture them as 1,000 chess pawns. | whip right to the mat: 25 x 40 green and buff squares; 1,000 boxwood pawns stand up row by row on 'thousand'; 1,000 PAWNS, 1 PAWN = 1,325 TRADERS | 1,000 PAWNS · 1 PAWN = 1,325 TRADERS |
+| 4 | 0:09.4 | 3.0s | 656 lost money every single year. | TRUE SCALE: 656 pawns topple in a wave and turn red on 'six hundred'; 656 LOST MONEY EVERY YEAR, 65.6% OF THEM | 656 · LOST MONEY EVERY YEAR · 65.6% OF THEM · FY22–FY26 |
+| 5 | 0:12.5 | 1.5s | Just 5 won every year. | five pawns turn into gold queens with a ring each on 'five'; the camera finds one; 5 PROFIT EVERY YEAR, 0.5% | 5 · PROFIT EVERY YEAR · 0.5% · FY22–FY26 |
+| 6 | 0:14.4 | 4.5s | From FY22 to FY24, traders lost over ₹1.8 lakh crore. | down to a results board: NET LOSS FY22-FY24, MORE THAN ₹1.8 LAKH CRORE lands on 'one point eight'; captured pawns pile in a box | NET LOSS · FY22–FY24 · MORE THAN · ₹1.8 · LAKH CRORE · INDIVIDUAL TRADERS · 93% OF THEM LOST · SEBI, SEP 2024 |
+| 7 | 0:19.0 | 3.6s | In FY26, 87.7% still lost money. | a long vinyl strip fills red to 87.7% on 'eighty-seven'; 87.7% LOST MONEY IN FY26, NET LOSS ₹91,685 CRORE | LOST MONEY IN FY26 · 87.7% · OF INDIVIDUAL TRADERS · NET LOSS ₹91,685 CRORE · SEBI, AUG 2026 |
+| 8 | 0:23.0 | 2.4s | 85% of trading quarters ended in a loss. | a carbon scoresheet: 20 rows are filled in pencil, 17 of them 0-1 in red; 85% WERE LOSS-MAKING on 'Eighty-five'; 84.6% OF 4.02 CRORE, FY25-FY26 | TRADER-QUARTERS · 85% · WERE LOSS-MAKING · 84.6% OF 4.02 CRORE · FY25–FY26 · 1 ROW = 5% |
+| 9 | 0:25.6 | 3.2s | Yet 88% of those down over ₹10 lakh kept trading. | 25 red pawns (LOST OVER ₹10 LAKH, FY22-FY24); on 'kept trading' 22 slide on into the next board, 3 step off; 88% KEPT TRADING IN FY25-FY26 on 'eighty-eight' | LOST OVER ₹10 LAKH · FY22–FY24 · 1 PAWN = 4% · 88% · KEPT TRADING · IN FY25–FY26 · STOPPED |
+| 10 | 0:29.2 | 3.6s | Before costs, it's zero-sum: one trader's loss is another's gain. | two pawns across a board's centre line: a coin slides from the red one (-₹100) to the green one (+₹100); SUM ₹0 lands on 'zero sum'; EXAMPLE; SEBI's own sentence in small type | BEFORE COSTS · −₹100 · +₹100 · SUM ₹0 · EXAMPLE · SEBI: “LARGELY A ZERO-SUM ACTIVITY BEFORE TRANSACTION COSTS” |
+| 11 | 0:32.9 | 3.6s | Costs drag it below zero: around ₹25,000 crore a year. | chips slide off both sides into a COSTS box; SUM BELOW ₹0 in red on 'below zero'; ₹25,000 CRORE IN COSTS A YEAR on 'twenty-five' | SUM BELOW ₹0 · ₹25,000 CRORE · IN COSTS A YEAR · BROKERAGE · STT · EXCHANGE FEES · GST · INDIVIDUAL TRADERS · FY25 AND FY26 EACH · SEBI, AUG 2026 · LOSS-MAKERS FY26: 82.1% BEFORE COSTS, 87.7% AFTER |
+| 12 | 0:36.7 | 1.6s | So who won every year? | the camera whips back up the hall to the frame-0 hook (the loop into line 1: 'Only 0.5%') | -- |
