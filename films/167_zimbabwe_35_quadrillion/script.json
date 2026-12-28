@@ -1,0 +1,149 @@
+{
+ "title": "Zimbabwe's $100 Trillion Note: Hyperinflation Explained",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "35 quadrillion Zimbabwe dollars for one US dollar.",
+     "spoken": "Thirty-five quadrillion Zimbabwe dollars for one US dollar.",
+     "hero": "frame 0, THE INSPECTION TABLE: a banknote works' steel inspection table at night under a cold tube light; a cream proof sheet in red numbering ink: Z$35 QUADRILLION, 35,000,000,000,000,000 in full, = US$1 in green; HOW DOES MONEY GET THIS WORTHLESS? in white above it; the figure flares on 'Thirty-five'",
+     "typed": "HOW DOES MONEY · GET THIS WORTHLESS? · EXCHANGE RATE · BANK BALANCES · Z$35 QUADRILLION · 35,000,000,000,000,000 · = US$1 · JUNE 2015 · RESERVE BANK OF ZIMBABWE · FORTUNE, 12 JUN 2015",
+     "gap_after": 0.15
+    },
+    {
+     "id": 2,
+     "text": "How does money lose that much value?",
+     "spoken": "How does money lose that much value?",
+     "hero": "the camera eases in on the digits; a red grease-pencil bracket runs under the zeros: 15 ZEROS on 'that much'",
+     "typed": "15 ZEROS",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_2008",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Zimbabwe's central bank kept printing money to fund spending.",
+     "spoken": "Zimbabwe's central bank kept printing money to fund spending.",
+     "hero": "down the table: uncut sheets of fresh notes slap down one on another (printing); 2008 in white; NEW MONEY TO FUND SPENDING, IMF, 6 MAY 2009",
+     "typed": "2008 · RBZ SPENDING, PAID WITH NEW MONEY · IMF, 6 MAY 2009",
+     "gap_after": 0.12
+    },
+    {
+     "id": 4,
+     "text": "By mid-November 2008, prices doubled about every 24.7 hours.",
+     "spoken": "By mid-November two thousand eight, prices doubled about every twenty-four point seven hours.",
+     "hero": "an inspection card: TIME FOR PRICES TO DOUBLE / 24.7 HOURS in red, landing on 'twenty-four'; PEAK MID-NOV 2008 dated on 'November'; HANKE & KRUS (2012), HANKE & BOSTROM (2017)",
+     "typed": "TIME FOR PRICES TO DOUBLE · 24.7 HOURS · PEAK · MID-NOV 2008 · HANKE & KRUS (2012) · HANKE & BOSTROM (2017)",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "100 on Monday, about 200 by Tuesday.",
+     "spoken": "One hundred on Monday, about two hundred by Tuesday.",
+     "hero": "a strip of numbered price tickets (illustration): MON 100 on 'Monday', TUE 200 on 'Tuesday', then WED 400, THU 800, FRI 1,600 punch out in a run, each ticket twice as tall",
+     "typed": "ONE PRICE · ILLUSTRATION · MON 100 · TUE 200 · WED 400 · THU 800 · FRI 1,600",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_note",
+   "lines": [
+    {
+     "id": 6,
+     "text": "In January 2009: a 100 trillion dollar note.",
+     "spoken": "In January two thousand nine: a one hundred trillion dollar note.",
+     "hero": "the note itself (a recreation in code that quotes only its real text): RESERVE BANK OF ZIMBABWE, 100 000 000 000 000, ONE HUNDRED TRILLION DOLLARS, HARARE 2008; ISSUED JAN 2009 on 'January'",
+     "typed": "RECREATION · Z$100 TRILLION NOTE · DATED 2008 · ISSUED JAN 2009 · SMITHSONIAN NMAH 2015.0071.1 · DAWN/AFP, 16 JAN 2009",
+     "gap_after": 0.12
+    },
+    {
+     "id": 7,
+     "text": "A one and 14 zeros.",
+     "spoken": "A one and fourteen zeros.",
+     "hero": "the loupe slides along the figure; 14 grease-pencil ticks count the zeros; 14 ZEROS on 'fourteen'",
+     "typed": "14 ZEROS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "The country switched to US dollars, and in 2015 retired its own.",
+     "spoken": "The country switched to US dollars, and in twenty fifteen retired its own.",
+     "hero": "a green 2009: US DOLLARS tag lands on 'US dollars'; a perforating punch cancels the note with a row of holes and a red RETIRED 2015 stamp on 'retired'; 15 JUN - 30 SEP 2015",
+     "typed": "2009: US DOLLARS · IMF, 6 MAY 2009 · RETIRED 2015 · 15 JUN – 30 SEP 2015 · RESERVE BANK OF ZIMBABWE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_rate",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Bank balances were converted at 35 quadrillion to one US dollar.",
+     "spoken": "Bank balances were converted at thirty-five quadrillion to one US dollar.",
+     "hero": "a bank conversion slip: BANK BALANCES, 2015; Z$35 QUADRILLION on 'thirty-five', an arrow, US$1 on 'one'; BALANCES UP TO Z$175 QUADRILLION: A FLAT US$5",
+     "typed": "BANK BALANCES, 2015 · Z$35 QUADRILLION · US$1 · BALANCES UP TO Z$175 QUADRILLION: A FLAT US$5 · RBZ STATEMENT VIA BUSINESSTECH, 12 JUN 2015",
+     "gap_after": 0.12
+    },
+    {
+     "id": 10,
+     "text": "On paper, that's 350 of those notes.",
+     "spoken": "On paper, that's three hundred and fifty of those notes.",
+     "hero": "TRUE SCALE: the camera pulls back over one uncut press sheet of 14 x 25 = 350 hundred-trillion notes, printing row by row; 350 NOTES x Z$100 TRILLION = Z$35 QUADRILLION lands on 'three hundred'",
+     "typed": "350 NOTES · × Z$100 TRILLION = Z$35 QUADRILLION · FACE VALUE · 14 × 25 NOTES, DRAWN TO SCALE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Printing money to pay the bills wipes out savings.",
+     "spoken": "Printing money to pay the bills wipes out savings.",
+     "hero": "SAVINGS OF 100: eight bars, each half the last (100% ... 0.8%), what they buy each time prices double (illustration); the last bars crushed to slivers on 'wipes out'",
+     "typed": "SAVINGS OF 100 · WHAT THEY BUY, EACH TIME PRICES DOUBLE · 100% · 50% · 25% · 12.5% · 6.3% · 3.1% · 1.6% · 0.8%",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "So central banks aim for low, steady inflation: about 2% a year.",
+     "spoken": "So central banks aim for low, steady inflation: about two percent a year.",
+     "hero": "an inspection card: THE TARGET 2% PER YEAR in green on 'two percent'; AT 2% PER YEAR: 100 -> 102 AFTER A YEAR against NOV 2008: 100 -> 200 IN ABOUT 24.7 HOURS; US FEDERAL RESERVE (PCE), 22 AUG 2025",
+     "typed": "THE TARGET · 2% PER YEAR · AT 2% PER YEAR: 100 → 102 · AFTER A YEAR · NOV 2008: 100 → 200 · IN ABOUT 24.7 HOURS · US FEDERAL RESERVE, LONGER-RUN GOAL (PCE) · 22 AUG 2025",
+     "gap_after": 0.2
+    },
+    {
+     "id": 13,
+     "text": "Lose that, and you get",
+     "spoken": "Lose that, and you get",
+     "hero": "the camera whips back up the table to the frame-0 proof sheet: Z$35 QUADRILLION = US$1 (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "35 quadrillion Zimbabwe dollars for one US dollar: Fortune (Chris Matthews): Zimbabwe is getting rid of its hyperinflated currency, 2015-06-12 ('at a rate of 35 quadrillion to $1'), https://fortune.com/2015/06/12/zimbabwe-hyperinflation/; BusinessTech: Zim scraps currency after hitting Z$35,000,000,000,000,000 against the dollar, 2015-06-12, quoting the RBZ statement of 2015-06-09 ('Accounts with balances above Z$175 quadrillion will be paid the equivalent value after applying the UN exchange rate of US$1/Z$35 quadrillion'), https://businesstech.co.za/news/wealth/90602/zim-scraps-currency-after-hitting-z35000000000000000-against-the-dollar/; The Conversation: Zimbabwe ditches its dollar, ending an economic era, 2015-06-15, https://theconversation.com/zimbabwe-ditches-its-dollar-ending-an-economic-era-43263. Shown in full: 35,000,000,000,000,000 (asserted = 35 x 10^15). On screen: JUNE 2015.",
+  "How does money lose that much value?: the question. On screen 15 ZEROS: 35,000,000,000,000,000 has 15 zeros (asserted).",
+  "Zimbabwe's central bank kept printing money to fund spending: IMF Public Information Notice No. 09/53 (2009 Article IV Consultation with Zimbabwe), 2009-05-06 ('Quasi-fiscal activities undertaken by the Reserve Bank of Zimbabwe (RBZ)' ... 'Financing for these activities included monetization'), https://www.imf.org/external/np/sec/pn/2009/pn0953.htm; Hanke & Kwok, On the Measurement of Zimbabwe's Hyperinflation, Cato Journal 29(2), 2009-03-22 ('the Reserve Bank of Zimbabwe produced an ever-increasing torrent of money, and with it ever more inflation'), https://law-journals-books.vlex.com/vid/measurement-zimbabwe-hyperinflation-67231380. On screen: 2008.",
+  "By mid-November 2008, prices doubled about every 24.7 hours: Hanke-Krus Hyperinflation Table (Hanke & Krus, World Hyperinflations, Cato Working Paper no. 8), 2012-08-15: Zimbabwe, highest monthly inflation Mid-Nov. 2008, 7.96 x 10^10 %, time required for prices to double 24.7 hours, https://www.bcci.bg/resources/files/hanke-krus-hyperinflation-table.pdf; Hanke & Bostrom, Zimbabwe Hyperinflates, Again, Studies in Applied Economics No. 90 (Johns Hopkins), Oct 2017 ('Prices were doubling every 24.7 hours'), https://ideas.repec.org/p/ris/jhisae/0090.html; Hanke & Kwok, On the Measurement of Zimbabwe's Hyperinflation, Cato Journal 29(2) ('peaking at an astounding monthly rate of 79.6 billion percent in mid-November 2008'). Hanke's estimate from implied exchange rates (official data stopped in 2008): said as 'about'.",
+  "100 on Monday, about 200 by Tuesday: ILLUSTRATION of one doubling (about 24.7 hours); the tickets continue 400, 800, 1,600 (each x2, asserted). Labelled ILLUSTRATION on screen; no real prices.",
+  "In January 2009: a 100 trillion dollar note: Dawn (AFP / Herald): Zimbabwe unveils 100 trillion dollar note!, 2009-01-16 ('Zimbabwe will introduce a 100 trillion dollar note ... state media said Friday'), https://www.dawn.com/news/amp/439293; Reserve Bank of Zimbabwe, Monetary Policy Statement, January 2009, p.102 ('The current $100 trillion note'), https://www.rbz.co.zw/documents/mps/mpsjan2009.pdf; the note itself: Smithsonian National Museum of American History: 100,000,000,000,000 Dollars, Zimbabwe, 2008 (ID 2015.0071.1) ('Obverse Text: 100 000 000 000 000 / RESERVE BANK OF ZIMBABWE / I PROMISE TO PAY THE BEARER ON DEMAND / ONE HUNDRED TRILLION DOLLARS / ... / HARARE / 2008'), https://www.si.edu/object/nmah_1694052 (read via the Open Access metadata, CC0, https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmah/87.txt). The museum says 'issued ... in 2008' (the date on the note); on screen DATED 2008, ISSUED JAN 2009. The note on screen is a RECREATION in code (proportions 14.7 x 7.4 cm) quoting only its real text; no portrait, signature or official's name.",
+  "A one and 14 zeros: 100,000,000,000,000 = 1 followed by 14 zeros (asserted in facts.py).",
+  "The country switched to US dollars, and in 2015 retired its own: IMF Public Information Notice No. 09/53 (2009 Article IV Consultation with Zimbabwe), 2009-05-06 ('De facto dollarization was recognized by the official transition to use of hard currencies', early 2009); The Conversation: Zimbabwe ditches its dollar, ending an economic era, 2015-06-15 ('In 2009 ... the government adopt the US dollar as its main currency'); Reserve Bank of Zimbabwe, Monetary Policy Statement, January 2016 (Demonetisation of the Zimbabwean Dollar), p.31 ('commenced on 15 June 2015 and ended on 30 September 2015 ... legally retiring the Z$. A Statutory Instrument was promulgated to that effect on 12 June 2015'), https://www.rbz.co.zw/documents/mps/mpsjan2016.pdf. On screen: 2009: US DOLLARS; RETIRED 2015; 15 JUN - 30 SEP 2015.",
+  "Bank balances were converted at 35 quadrillion to one US dollar: BusinessTech: Zim scraps currency after hitting Z$35,000,000,000,000,000 against the dollar, 2015-06-12 (RBZ statement: balances as at 31 Dec 2008; 'Zero to Z$175 quadrillion will be paid a flat US$5'; above that 'US$1/Z$35 quadrillion'), https://businesstech.co.za/news/wealth/90602/zim-scraps-currency-after-hitting-z35000000000000000-against-the-dollar/; Fortune (Chris Matthews): Zimbabwe is getting rid of its hyperinflated currency, 2015-06-12. 175 quadrillion / 35 quadrillion = US$5 (the flat payment is the same rate; asserted). Cash notes of the 2008 series were exchanged at Z$250 trillion = US$1 (same source; in the description).",
+  "On paper, that's 350 of those notes: 35,000,000,000,000,000 / 100,000,000,000,000 = 350 (asserted); drawn to scale as one sheet of 14 x 25 = 350 notes. Face value only (labelled FACE VALUE): the RBZ paid cash notes at a different rate (Z$250 trillion per US$1, in the description).",
+  "Printing money to pay the bills wipes out savings: the lesson (general economics; Zimbabwe: IMF 2009, Hanke & Kwok 2009 above). Savings bars: ILLUSTRATION, each half the last as prices double: 100, 50, 25, 12.5, 6.25, 3.125, 1.5625, 0.78125 -> 100%, 50%, 25%, 12.5%, 6.3%, 3.1%, 1.6%, 0.8% (asserted).",
+  "So central banks aim for low, steady inflation: about 2% a year: Federal Reserve Board FAQ: Why does the Federal Reserve aim for inflation of 2 percent over the longer run?, last update 2025-08-22 ('the Federal Open Market Committee (FOMC) judges that inflation of 2 percent over the longer run, as measured by the annual change in the price index for personal consumption expenditures, is most consistent with the Federal Reserve's mandate'), https://www.federalreserve.gov/faqs/economy_14400.htm. 100 x 1.02 = 102 (asserted); 100 -> 200 in about 24.7 hours = one doubling (Hanke & Krus above).",
+  "Lose that, and you get: loops into line 1 (35 quadrillion Zimbabwe dollars for one US dollar)."
+ ]
+}

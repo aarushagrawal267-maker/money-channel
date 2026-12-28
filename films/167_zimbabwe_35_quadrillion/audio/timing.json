@@ -1,0 +1,125 @@
+{
+  "total_duration": 40.626,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "35 quadrillion Zimbabwe dollars for one US dollar.",
+      "vo": "Thirty-five quadrillion Zimbabwe dollars for one US dollar.",
+      "start": 0.3,
+      "end": 3.871,
+      "duration": 3.571
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "How does money lose that much value?",
+      "vo": "How does money lose that much value?",
+      "start": 4.021,
+      "end": 5.616,
+      "duration": 1.595
+    },
+    {
+      "id": 3,
+      "scene": "T02_2008",
+      "caption": "Zimbabwe's central bank kept printing money to fund spending.",
+      "vo": "Zimbabwe's central bank kept printing money to fund spending.",
+      "start": 6.066,
+      "end": 8.847,
+      "duration": 2.781
+    },
+    {
+      "id": 4,
+      "scene": "T02_2008",
+      "caption": "By mid-November 2008, prices doubled about every 24.7 hours.",
+      "vo": "By mid-November two thousand eight, prices doubled about every twenty-four point seven hours.",
+      "start": 8.967,
+      "end": 13.37,
+      "duration": 4.403
+    },
+    {
+      "id": 5,
+      "scene": "T02_2008",
+      "caption": "100 on Monday, about 200 by Tuesday.",
+      "vo": "One hundred on Monday, about two hundred by Tuesday.",
+      "start": 13.49,
+      "end": 15.794,
+      "duration": 2.304
+    },
+    {
+      "id": 6,
+      "scene": "T03_note",
+      "caption": "In January 2009: a 100 trillion dollar note.",
+      "vo": "In January two thousand nine: a one hundred trillion dollar note.",
+      "start": 16.244,
+      "end": 19.105,
+      "duration": 2.861
+    },
+    {
+      "id": 7,
+      "scene": "T03_note",
+      "caption": "A one and 14 zeros.",
+      "vo": "A one and fourteen zeros.",
+      "start": 19.225,
+      "end": 20.683,
+      "duration": 1.458
+    },
+    {
+      "id": 8,
+      "scene": "T03_note",
+      "caption": "The country switched to US dollars, and in 2015 retired its own.",
+      "vo": "The country switched to US dollars, and in twenty fifteen retired its own.",
+      "start": 21.083,
+      "end": 24.698,
+      "duration": 3.615
+    },
+    {
+      "id": 9,
+      "scene": "T04_rate",
+      "caption": "Bank balances were converted at 35 quadrillion to one US dollar.",
+      "vo": "Bank balances were converted at thirty-five quadrillion to one US dollar.",
+      "start": 25.148,
+      "end": 28.797,
+      "duration": 3.648
+    },
+    {
+      "id": 10,
+      "scene": "T04_rate",
+      "caption": "On paper, that's 350 of those notes.",
+      "vo": "On paper, that's three hundred and fifty of those notes.",
+      "start": 28.917,
+      "end": 31.252,
+      "duration": 2.335
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "Printing money to pay the bills wipes out savings.",
+      "vo": "Printing money to pay the bills wipes out savings.",
+      "start": 31.702,
+      "end": 34.14,
+      "duration": 2.438
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "So central banks aim for low, steady inflation: about 2% a year.",
+      "vo": "So central banks aim for low, steady inflation: about two percent a year.",
+      "start": 34.34,
+      "end": 37.975,
+      "duration": 3.635
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "Lose that, and you get",
+      "vo": "Lose that, and you get",
+      "start": 38.175,
+      "end": 39.426,
+      "duration": 1.252
+    }
+  ]
+}
