@@ -1,0 +1,8 @@
+Fonts used by 172_us_64_percent_world_stocks (all free to use in video):
+flap.ttf: Sofia Sans Condensed, wght 700 static instance (Copyright 2019 The Sofia Sans Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasanscondensed/SofiaSansCondensed%5Bwght%5D.ttf (split-flap characters)
+flapb.ttf: Sofia Sans Condensed, wght 800 static instance of the same file and licence (big split-flap figures)
+signb.ttf: Public Sans, wght 800 static instance (Copyright 2015 The Public Sans Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans%5Bwght%5D.ttf (the question, headings, wayfinding signs, labels)
+sign.ttf: Public Sans, wght 600 static instance of the same file and licence (keys, small labels)
+note.ttf: Public Sans, wght 500 static instance of the same file and licence (sources, notes, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

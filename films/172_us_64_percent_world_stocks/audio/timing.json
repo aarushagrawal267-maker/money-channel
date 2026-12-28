@@ -1,0 +1,134 @@
+{
+  "total_duration": 41.843,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "64.66%.",
+      "vo": "Sixty-four point six six percent.",
+      "start": 0.3,
+      "end": 1.962,
+      "duration": 1.662
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's how much of MSCI's All Country World Index is American.",
+      "vo": "That's how much of MSCI's All Country World Index is American.",
+      "start": 2.082,
+      "end": 5.143,
+      "duration": 3.061
+    },
+    {
+      "id": 3,
+      "scene": "T01_hook",
+      "caption": "Yet America has about 4% of the world's people.",
+      "vo": "Yet America has about four percent of the world's people.",
+      "start": 5.263,
+      "end": 7.517,
+      "duration": 2.254
+    },
+    {
+      "id": 4,
+      "scene": "T02_board",
+      "caption": "Next comes Japan, at about 5%.",
+      "vo": "Next comes Japan, at about five percent.",
+      "start": 7.917,
+      "end": 10.148,
+      "duration": 2.231
+    },
+    {
+      "id": 5,
+      "scene": "T02_board",
+      "caption": "Then Britain, Taiwan and Canada, about 3% each.",
+      "vo": "Then Britain, Taiwan and Canada, about three percent each.",
+      "start": 10.268,
+      "end": 14.206,
+      "duration": 3.938
+    },
+    {
+      "id": 6,
+      "scene": "T02_board",
+      "caption": "And India, about 1.6%.",
+      "vo": "And India, about one point six percent.",
+      "start": 14.326,
+      "end": 16.8,
+      "duration": 2.474
+    },
+    {
+      "id": 7,
+      "scene": "T03_giants",
+      "caption": "Why? The index weights companies by their market value.",
+      "vo": "Why? The index weights companies by their market value.",
+      "start": 17.2,
+      "end": 19.978,
+      "duration": 2.779
+    },
+    {
+      "id": 8,
+      "scene": "T03_giants",
+      "caption": "And America has the giants.",
+      "vo": "And America has the giants.",
+      "start": 20.098,
+      "end": 21.504,
+      "duration": 1.406
+    },
+    {
+      "id": 9,
+      "scene": "T03_giants",
+      "caption": "Nine of the ten biggest holdings are American.",
+      "vo": "Nine of the ten biggest holdings are American.",
+      "start": 21.624,
+      "end": 24.018,
+      "duration": 2.393
+    },
+    {
+      "id": 10,
+      "scene": "T03_giants",
+      "caption": "Apple alone is 5.32%. More than all of Japan.",
+      "vo": "Apple alone is five point three two percent. More than all of Japan.",
+      "start": 24.138,
+      "end": 27.728,
+      "duration": 3.591
+    },
+    {
+      "id": 11,
+      "scene": "T04_shift",
+      "caption": "But the mix changes. In early 1989, Japan was about 40% of the world market.",
+      "vo": "But the mix changes. In early nineteen eighty-nine, Japan was about forty percent of the world market.",
+      "start": 28.128,
+      "end": 33.077,
+      "duration": 4.948
+    },
+    {
+      "id": 12,
+      "scene": "T04_shift",
+      "caption": "America, just 29%.",
+      "vo": "America, just twenty-nine.",
+      "start": 33.197,
+      "end": 34.578,
+      "duration": 1.381
+    },
+    {
+      "id": 13,
+      "scene": "T04_shift",
+      "caption": "So when headlines say \u201cthe market\u201d, they mostly mean American companies.",
+      "vo": "So when headlines say the market, they mostly mean American companies.",
+      "start": 34.728,
+      "end": 38.731,
+      "duration": 4.002
+    },
+    {
+      "id": 14,
+      "scene": "T04_shift",
+      "caption": "Today, America's share is...",
+      "vo": "Today, America's share is",
+      "start": 38.881,
+      "end": 40.643,
+      "duration": 1.763
+    }
+  ]
+}

@@ -108,3 +108,4 @@ L031_buffett                 2027-01-15T23:30:00+05:30
 170_meta_reality_labs_83b    2027-01-17T06:30:00+05:30
 L032_dhirubhai               2027-01-18T23:30:00+05:30
 171_investment_scams_8_6_billion 2027-01-17T18:30:00+05:30
+172_us_64_percent_world_stocks 2027-01-18T06:30:00+05:30

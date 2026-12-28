@@ -1,0 +1,76 @@
+{
+ "duration": 41.843,
+ "cues": [
+  {
+   "type": "impact",
+   "t": 0.28,
+   "gain": 0.07
+  },
+  {
+   "type": "whoosh",
+   "t": 1.402,
+   "gain": 0.12
+  },
+  {
+   "type": "impact",
+   "t": 6.075,
+   "gain": 0.05
+  },
+  {
+   "type": "whoosh",
+   "t": 7.537,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 10.253,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 16.82,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 19.418,
+   "gain": 0.12
+  },
+  {
+   "type": "impact",
+   "t": 22.165,
+   "gain": 0.05
+  },
+  {
+   "type": "whoosh",
+   "t": 23.458,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 27.748,
+   "gain": 0.12
+  },
+  {
+   "type": "impact",
+   "t": 31.42,
+   "gain": 0.06
+  },
+  {
+   "type": "whoosh",
+   "t": 34.048,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 38.201,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 40.02,
+   "gain": 0.16
+  }
+ ],
+ "room_tone": []
+}

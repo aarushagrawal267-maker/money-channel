@@ -1,0 +1,153 @@
+{
+ "title": "How Much of the World Stock Market Is American? 64.66%",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "64.66%.",
+     "spoken": "Sixty-four point six six percent.",
+     "hero": "frame 0, THE DEPARTURES HALL AT 3 A.M.: smoked-oak acoustic slat wall under cool wall-wash scallops; HOW MUCH OF THE / WORLD STOCK MARKET / IS AMERICAN? in white and signal yellow; 64.66% on six black split-flap modules in yellow (flare on 'Sixty'); the top of the 10,000-flap wall below, yellow",
+     "typed": "HOW MUCH OF THE · WORLD STOCK MARKET · IS AMERICAN? · 64.66% · UNITED STATES · SHARE OF MSCI'S ALL COUNTRY WORLD INDEX · NOV 30, 2026",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "That's how much of MSCI's All Country World Index is American.",
+     "spoken": "That's how much of MSCI's All Country World Index is American.",
+     "hero": "TRUE SCALE: down to the flap wall, 100 x 100 flaps, 1 flap = 0.01%; a refresh ripple clatters across it and lands: 6,466 yellow flaps = UNITED STATES 64.66% (black type on the yellow block)",
+     "typed": "MSCI ACWI: WEIGHT BY COUNTRY · NOV 30, 2026 · 2,414 STOCKS · 47 COUNTRIES · 1 FLAP = 0.01% · 10,000 FLAPS = 100% · UNITED STATES · 64.66% · MSCI ACWI INDEX FACTSHEET · NOV 30, 2026",
+     "gap_after": 0.12
+    },
+    {
+     "id": 3,
+     "text": "Yet America has about 4% of the world's people.",
+     "spoken": "Yet America has about four percent of the world's people.",
+     "hero": "the same wall flips to the world's people: 420 yellow flaps (4.2%) and 9,580 grey; a dashed ghost outline keeps the 64.66% block for comparison; 4.2% lands on 'four'",
+     "typed": "WORLD POPULATION · JULY 2026 · 8.2 BILLION PEOPLE · 4.2% · 342.6 MILLION AMERICANS · STOCKS: 64.66% · US CENSUS BUREAU · JUL 2, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_board",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Next comes Japan, at about 5%.",
+     "spoken": "Next comes Japan, at about five percent.",
+     "hero": "the wall flips back to the stock market; down to the departures list under it: 02 JAPAN 5.03% flips in on 'Japan' and its band on the wall lights",
+     "typed": "# · MARKET · WEIGHT · 01 UNITED STATES 64.66% · 02 JAPAN 5.03%",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "Then Britain, Taiwan and Canada, about 3% each.",
+     "spoken": "Then Britain, Taiwan and Canada, about three percent each.",
+     "hero": "03 UNITED KINGDOM 3.12%, 04 TAIWAN 3.06%, 05 CANADA 3.04% flip in on their names, their bands light",
+     "typed": "03 UNITED KINGDOM 3.12% · 04 TAIWAN 3.06% · 05 CANADA 3.04%",
+     "gap_after": 0.12
+    },
+    {
+     "id": 6,
+     "text": "And India, about 1.6%.",
+     "spoken": "And India, about one point six percent.",
+     "hero": "INDIA 1.56%* flips in; its 156 flaps light up at the end of the wall; the footnote gives the calculation",
+     "typed": "·· INDIA 1.56%* · *INDIA: 13.87% OF MSCI EM × EM'S 11.24% OF ACWI (MSCI FACTSHEETS) · NOV 30, 2026 · MSCI ACWI INDEX FACTSHEET · NOV 30, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_giants",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Why? The index weights companies by their market value.",
+     "spoken": "Why? The index weights companies by their market value.",
+     "hero": "whip right to a hanging wayfinding sign: WHY? / WEIGHTED BY MARKET VALUE; under it $97.7T on split flaps (all 2,414 stocks, free-float value)",
+     "typed": "WHY? · WEIGHTED BY · MARKET VALUE · $97.7T · ALL 2,414 STOCKS, FREE-FLOAT VALUE · MSCI ACWI FACTSHEET · NOV 30, 2026",
+     "gap_after": 0.12
+    },
+    {
+     "id": 8,
+     "text": "And America has the giants.",
+     "spoken": "And America has the giants.",
+     "hero": "up to a departures board: TOP 10 HOLDINGS; the ten names and weights cascade in",
+     "typed": "TOP 10 HOLDINGS · MSCI ACWI · NOV 30, 2026 · HOLDING · CTRY · WEIGHT · APPLE 5.32% · NVIDIA 3.59% · MICROSOFT 3.52% · AMAZON.COM 2.56% · ALPHABET A 1.77% · TAIWAN SEMICONDUCTOR 1.74% · BROADCOM 1.50% · META PLATFORMS A 1.42% · ALPHABET C 1.40% · TESLA 1.21%",
+     "gap_after": 0.12
+    },
+    {
+     "id": 9,
+     "text": "Nine of the ten biggest holdings are American.",
+     "spoken": "Nine of the ten biggest holdings are American.",
+     "hero": "the CTRY column flips: US in yellow nine times, TW once; 9 OF 10 ARE AMERICAN lands on 'ten'",
+     "typed": "US · US · US · US · US · TW · US · US · US · US · 9 OF 10 · ARE AMERICAN",
+     "gap_after": 0.12
+    },
+    {
+     "id": 10,
+     "text": "Apple alone is 5.32%. More than all of Japan.",
+     "spoken": "Apple alone is five point three two percent. More than all of Japan.",
+     "hero": "up to two blocks of flaps at one scale: APPLE 532 flaps (5.32%) vs ALL OF JAPAN 503 flaps (5.03%); Apple's block stands taller",
+     "typed": "ONE COMPANY VS ONE COUNTRY · APPLE · 5.32% · ALL OF · JAPAN · 5.03% · 1 FLAP = 0.01% OF THE INDEX · MSCI ACWI FACTSHEET · NOV 30, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_shift",
+   "lines": [
+    {
+     "id": 11,
+     "text": "But the mix changes. In early 1989, Japan was about 40% of the world market.",
+     "spoken": "But the mix changes. In early nineteen eighty-nine, Japan was about forty percent of the world market.",
+     "hero": "whip back to the flap wall: it clatters to START OF 1989: 4,000 white flaps JAPAN 40% (lands on 'forty')",
+     "typed": "START OF 1989: WORLD INDEX · DMS ALL-COUNTRY INDEX, BY MARKET VALUE · JAPAN · 40% · DIMSON, MARSH & STAUNTON: UBS YEARBOOK 2024 · FEB 2024",
+     "gap_after": 0.12
+    },
+    {
+     "id": 12,
+     "text": "America, just 29%.",
+     "spoken": "America, just twenty-nine.",
+     "hero": "2,900 yellow flaps: UNITED STATES 29% lands on 'twenty-nine'",
+     "typed": "UNITED STATES · 29%",
+     "gap_after": 0.15
+    },
+    {
+     "id": 13,
+     "text": "So when headlines say “the market”, they mostly mean American companies.",
+     "spoken": "So when headlines say the market, they mostly mean American companies.",
+     "hero": "down to a signal-yellow wayfinding sign in black type: IN THE HEADLINES / “THE MARKET” / = MOSTLY US COMPANIES; small: AND THE MIX SHIFTS OVER THE DECADES",
+     "typed": "IN THE HEADLINES · “THE MARKET” · = MOSTLY US COMPANIES · AND THE MIX SHIFTS OVER THE DECADES",
+     "gap_after": 0.15
+    },
+    {
+     "id": 14,
+     "text": "Today, America's share is...",
+     "spoken": "Today, America's share is",
+     "hero": "the wall flips back to Nov 2026; pull back over the whole hall and glide into the frame-0 hook (the loop into line 1: '64.66%')",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "64.66%: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026), p.2 country weights: United States 64.66%. https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "That's how much of MSCI's All Country World Index is American: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026): 'MSCI ACWI' = All Country World Index, 2,414 constituents across 23 developed and 24 emerging markets (47 countries); United States 64.66% (6,466 of 10,000 flaps, 1 flap = 0.01%). Same weights in the lead's CAD factsheet (https://www.msci.com/documents/10199/255599/msci-acwi-cad-gross.pdf). https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "Yet America has about 4% of the world's people: U.S. Census Bureau: World Population Day: July 11, 2026 (CB26-SFS.9), Jul 2, 2026: US 342,620,143 people on 1 Jul 2026; world population projected to reach 8.2 billion in July 2026; 342,620,143 / 8.2 billion = 4.18% -> 4.2% (420 flaps; asserted). Corroborated by USAFacts: How many people live in the US? (Sep 8, 2026): '4.2%' share of world population (2025). https://www.census.gov/newsroom/stories/world-population-day.html https://usafacts.org/answers/how-many-people-live-in-the-us/country/united-states/",
+  "Next comes Japan, at about 5%: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026), p.2: Japan 5.03%. https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "Then Britain, Taiwan and Canada, about 3% each: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026), p.2: United Kingdom 3.12%, Taiwan 3.06%, Canada 3.04%. https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "And India, about 1.6%: computed from same-date MSCI factsheets: India 13.87% of the MSCI Emerging Markets Index (MSCI Emerging Markets Index (USD) factsheet, Nov 30, 2026, https://www.msci.com/documents/10199/255599/msci-emerging-markets-index-usd-net.pdf); EM index market cap USD 10,980,767.02 million / ACWI USD 97,720,828.59 million = 11.24%; 13.87% x 11.24% = 1.56% (asserted; the same method gives Taiwan 3.06%, matching the ACWI sheet; World 86,740,061.57 + EM = ACWI, https://www.msci.com/documents/10199/255599/msci-world-index-usd-net.pdf). https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "Why? The index weights companies by their market value: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026): weights by float-adjusted market capitalisation ('Float Adj Mkt Cap'); index market cap USD 97,720,828.59 million = $97.7 trillion across 2,414 stocks. https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "And America has the giants: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026), p.2 top 10 constituents: Apple 5.32%, NVIDIA 3.59%, Microsoft 3.52%, Amazon.com 2.56%, Alphabet A 1.77%, Taiwan Semiconductor 1.74%, Broadcom 1.50%, Meta Platforms A 1.42%, Alphabet C 1.40%, Tesla 1.21%. https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "Nine of the ten biggest holdings are American: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026), p.2: 9 of the 10 largest constituents are US (Taiwan Semiconductor is TW; Alphabet's A and C shares are listed separately, so the screen says 'holdings'). https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "Apple alone is 5.32%. More than all of Japan.: MSCI ACWI Index (USD) factsheet, data as of Nov 30, 2026 (PDF Dec 2026), p.2: Apple 5.32% (largest constituent) vs Japan 5.03% (country weight); 532 vs 503 flaps (asserted). https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+  "But the mix changes. In early 1989, Japan was about 40% of the world market.: Dimson, Marsh & Staunton: UBS Global Investment Returns Yearbook 2024, Summary Edition (Feb 2024), ch.1: 'At its peak, at start-1989, Japan accounted for 40% of the world index, versus 29% for the US.' (DMS all-country world index, by market value; not MSCI ACWI, labelled on screen. The same PDF's Japan page says 45% 'by the start of the 1990s'; the film uses the start-1989 figure and says 'about'.) https://www.ubs.com/content/dam/assets/ib/global/in-focus/doc/ubs-global-investment-returns-yearbook-2024-summary-edition.pdf",
+  "America, just 29%.: Dimson, Marsh & Staunton: UBS Global Investment Returns Yearbook 2024, Summary Edition (Feb 2024): '... versus 29% for the US' (start-1989). https://www.ubs.com/content/dam/assets/ib/global/in-focus/doc/ubs-global-investment-returns-yearbook-2024-summary-edition.pdf",
+  "So when headlines say 'the market', they mostly mean American companies.: lesson drawn from the weights above (US 64.66% of MSCI ACWI, 30 Nov 2026); no figure; no stock or country tip.",
+  "Today, America's share is...: loops into line 1 (64.66%, MSCI ACWI, 30 Nov 2026)."
+ ]
+}
