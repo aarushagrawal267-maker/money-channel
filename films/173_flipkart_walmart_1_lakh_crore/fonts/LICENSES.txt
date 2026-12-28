@@ -1,0 +1,10 @@
+Fonts used by 173_flipkart_walmart_1_lakh_crore (all free to use in video):
+foilb.ttf: Fraunces, opsz 48 / wght 900 / SOFT 0 / WONK 0 static instance (made with fontTools instancer; Copyright 2018 The Fraunces Project Authors, Undercase Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf (gold-foil heroes: the question, figures, years)
+foil.ttf: Fraunces, opsz 48 / wght 700 static instance of the same file and licence (gold-foil names and smaller foil lines)
+labb.ttf: Alegreya Sans SC ExtraBold (Copyright 2013 The Alegreya Sans Project Authors, Huerta Tipografica), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/alegreyasanssc/AlegreyaSansSC-ExtraBold.ttf; digits remapped to the font's own lining figures (.lf) with fontTools (labels, slips)
+lab.ttf: Alegreya Sans SC Bold (same family and licence; lining figures), from https://raw.githubusercontent.com/google/fonts/main/ofl/alegreyasanssc/AlegreyaSansSC-Bold.ttf (smaller labels)
+note.ttf: Alegreya Sans SC Medium (same family and licence; lining figures), from https://raw.githubusercontent.com/google/fonts/main/ofl/alegreyasanssc/AlegreyaSansSC-Medium.ttf (sources, dates, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

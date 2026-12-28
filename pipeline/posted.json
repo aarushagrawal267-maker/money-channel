@@ -3274,6 +3274,21 @@
     "publish_at": "2027-01-18T01:00:00.000Z",
     "privacy": "private",
     "thumbnail": true,
-    "processing": "succeeded"
+    "processing": "succeeded",
+    "superseded": true,
+    "deleted": true,
+    "superseded_reason": "replaced: effects-track noise fix (24-bit sfx read as 16-bit)"
+  },
+  {
+    "id": "172_us_64_percent_world_stocks",
+    "video_id": "ejMXmOMqK0o",
+    "url": "https://youtu.be/ejMXmOMqK0o",
+    "title": "How Much of the World Stock Market Is American? 64.66%",
+    "uploaded_at": "2026-12-28T19:59:42Z",
+    "publish_at": "2027-01-18T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded",
+    "swapped_version": "sfx_fix"
   }
 ]

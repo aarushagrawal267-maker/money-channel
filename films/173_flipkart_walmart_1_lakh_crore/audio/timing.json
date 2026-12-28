@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.947,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b91.05 lakh crore.",
+      "vo": "One point zero five lakh crore rupees.",
+      "start": 0.3,
+      "end": 2.617,
+      "duration": 2.317
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's what Walmart paid in 2018 for 77% of Flipkart.",
+      "vo": "That's what Walmart paid in twenty eighteen for seventy-seven percent of Flipkart.",
+      "start": 2.737,
+      "end": 5.946,
+      "duration": 3.209
+    },
+    {
+      "id": 3,
+      "scene": "T01_hook",
+      "caption": "A company that started out selling books online.",
+      "vo": "A company that started out selling books online.",
+      "start": 6.066,
+      "end": 8.129,
+      "duration": 2.063
+    },
+    {
+      "id": 4,
+      "scene": "T02_start",
+      "caption": "Two former Amazon employees, Sachin and Binny Bansal, founded it in 2007.",
+      "vo": "Two former Amazon employees, Sachin and Binny Bansal, founded it in two thousand seven.",
+      "start": 8.529,
+      "end": 13.893,
+      "duration": 5.364
+    },
+    {
+      "id": 5,
+      "scene": "T02_start",
+      "caption": "In 2016, Flipkart bought a payments start-up called PhonePe.",
+      "vo": "In twenty sixteen, Flipkart bought a payments start-up called Phone Pay.",
+      "start": 14.013,
+      "end": 17.533,
+      "duration": 3.52
+    },
+    {
+      "id": 6,
+      "scene": "T02_start",
+      "caption": "By 2018, it listed over 80 million products.",
+      "vo": "By twenty eighteen, it listed over eighty million products.",
+      "start": 17.653,
+      "end": 20.297,
+      "duration": 2.644
+    },
+    {
+      "id": 7,
+      "scene": "T03_price",
+      "caption": "Walmart's deal valued all of Flipkart at $20.8 billion.",
+      "vo": "Walmart's deal valued all of Flipkart at twenty point eight billion dollars.",
+      "start": 20.647,
+      "end": 24.24,
+      "duration": 3.593
+    },
+    {
+      "id": 8,
+      "scene": "T03_price",
+      "caption": "In 2023, a stake sale valued it at $35 billion.",
+      "vo": "In twenty twenty-three, a stake sale valued it at thirty-five billion dollars.",
+      "start": 24.36,
+      "end": 28.127,
+      "duration": 3.767
+    },
+    {
+      "id": 9,
+      "scene": "T03_price",
+      "caption": "And that start-up? PhonePe now handles about 45% of India's UPI payments.",
+      "vo": "And that start-up? Phone Pay now handles about forty-five percent of India's UPI payments.",
+      "start": 28.377,
+      "end": 33.124,
+      "duration": 4.747
+    },
+    {
+      "id": 10,
+      "scene": "T04_lesson",
+      "caption": "The lesson: buyers pay for customers and habits,",
+      "vo": "The lesson: buyers pay for customers and habits,",
+      "start": 33.524,
+      "end": 36.527,
+      "duration": 3.004
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "not for what a company sells today.",
+      "vo": "not for what a company sells today.",
+      "start": 36.577,
+      "end": 38.147,
+      "duration": 1.57
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Remember that when a price sounds crazy, like...",
+      "vo": "Remember that when a price sounds crazy, like",
+      "start": 38.397,
+      "end": 40.747,
+      "duration": 2.35
+    }
+  ]
+}

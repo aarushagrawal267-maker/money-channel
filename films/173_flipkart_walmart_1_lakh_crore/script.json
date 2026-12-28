@@ -1,0 +1,135 @@
+{
+ "title": "Why Walmart Paid ₹1.05 Lakh Crore for Flipkart",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹1.05 lakh crore.",
+     "spoken": "One point zero five lakh crore rupees.",
+     "hero": "frame 0, THE BINDERY: a binder's bench at night, the ground one huge sheet of indigo marbled paper; a saffron book-cloth board with WHY DID WALMART PAY / ₹1.05 LAKH CRORE / FOR FLIPKART? stamped in gold foil (a foil flare on 'One'); a cream slip under it with the crore figure and PTI",
+     "typed": "WHY DID WALMART PAY · ₹1.05 · LAKH CRORE · FOR FLIPKART? · = ₹1,05,000 CRORE · ABOUT $16 BILLION · PTI, MAY 2018",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "That's what Walmart paid in 2018 for 77% of Flipkart.",
+     "spoken": "That's what Walmart paid in twenty eighteen for seventy-seven percent of Flipkart.",
+     "hero": "a brass die presses 77% into a teal cloth label beside the board (hot-foil stamp on 'seventy-seven'); OF THE COMPANY and the Walmart release date",
+     "typed": "77% · OF THE COMPANY · WALMART PRESS RELEASE · MAY 9, 2018",
+     "gap_after": 0.12
+    },
+    {
+     "id": 3,
+     "text": "A company that started out selling books online.",
+     "spoken": "A company that started out selling books online.",
+     "hero": "down the bench to one small worn cloth book: BOOKS in gold foil, ONLINE BOOKSTORE on its spine label",
+     "typed": "BOOKS · ONLINE BOOKSTORE",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_start",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Two former Amazon employees, Sachin and Binny Bansal, founded it in 2007.",
+     "spoken": "Two former Amazon employees, Sachin and Binny Bansal, founded it in two thousand seven.",
+     "hero": "two cream name slips tucked into the book: SACHIN BANSAL, BINNY BANSAL (EX-AMAZON, NOT RELATED); 2007 FLIPKART FOUNDED stamped in foil on 'two thousand seven'",
+     "typed": "SACHIN BANSAL · BINNY BANSAL · EX-AMAZON · NOT RELATED · 2007 · FLIPKART FOUNDED · AFP · MAY 9, 2018",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "In 2016, Flipkart bought a payments start-up called PhonePe.",
+     "spoken": "In twenty sixteen, Flipkart bought a payments start-up called Phone Pay.",
+     "hero": "a thin plum pamphlet slides in next to the book: PHONEPE in foil, PAYMENTS START-UP, BOUGHT APR 2016",
+     "typed": "PHONEPE · PAYMENTS START-UP · BOUGHT · APR 2016 · THE NEWS MINUTE · APR 1, 2016",
+     "gap_after": 0.12
+    },
+    {
+     "id": 6,
+     "text": "By 2018, it listed over 80 million products.",
+     "spoken": "By twenty eighteen, it listed over eighty million products.",
+     "hero": "a fat catalogue with tabbed category spines (MOBILES, ELECTRONICS, FASHION ...): 80 MILLION+ PRODUCTS in foil on 'eighty'",
+     "typed": "BY 2018 · 80 · MILLION+ · PRODUCTS · MOBILES · ELECTRONICS · FASHION · APPLIANCES · BOOKS · 80+ CATEGORIES · WALMART, MAY 9, 2018",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_price",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Walmart's deal valued all of Flipkart at $20.8 billion.",
+     "spoken": "Walmart's deal valued all of Flipkart at twenty point eight billion dollars.",
+     "hero": "TRUE SCALE: a stack of cloth books, 1 BOOK = $1 BILLION: 20.8 books (the top one a 0.8 sliver); the bottom 16 get gold-foil spines = WALMART'S 77% ≈ $16B; $20.8B lands on 'twenty'",
+     "typed": "1 BOOK = $1 BILLION · MAY 2018 · $20.8B · THE WHOLE COMPANY · WALMART'S 77% · ≈ $16B · PTI · MAY 9, 2018",
+     "gap_after": 0.12
+    },
+    {
+     "id": 8,
+     "text": "In 2023, a stake sale valued it at $35 billion.",
+     "spoken": "In twenty twenty-three, a stake sale valued it at thirty-five billion dollars.",
+     "hero": "a second stack beside it, at the same scale, drops book by book to 35: $35B lands on 'thirty-five'",
+     "typed": "JUL 2023 · $35B · TIGER GLOBAL DEAL · BLOOMBERG · JUL 2023 · WALMART BOUGHT TIGER GLOBAL'S STAKE FOR $1.4B",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "And that start-up? PhonePe now handles about 45% of India's UPI payments.",
+     "spoken": "And that start-up? Phone Pay now handles about forty-five percent of India's UPI payments.",
+     "hero": "back to the plum pamphlet, now opened on a binder's cloth swatch card, 10 x 10: 45 swatches turn saffron = ABOUT 45% OF ALL UPI TRANSACTIONS (Nov 2026)",
+     "typed": "PHONEPE · ABOUT · 45% · OF ALL UPI TRANSACTIONS · 1 SQUARE = 1% OF UPI TRANSACTIONS · NOV 2026 · NPCI DATA VIA INC42",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The lesson: buyers pay for customers and habits,",
+     "spoken": "The lesson: buyers pay for customers and habits,",
+     "hero": "a bottle-green cloth board: WHAT BUYERS PAY FOR / CUSTOMERS / & HABITS in gold foil",
+     "typed": "WHAT BUYERS PAY FOR · CUSTOMERS · & HABITS",
+     "gap_after": 0.05
+    },
+    {
+     "id": 11,
+     "text": "not for what a company sells today.",
+     "spoken": "not for what a company sells today.",
+     "hero": "under it TODAY'S PRODUCTS, blind-stamped, gets a red pencil strike on 'sells'",
+     "typed": "TODAY'S PRODUCTS · A LESSON, NOT A STOCK TIP",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "Remember that when a price sounds crazy, like...",
+     "spoken": "Remember that when a price sounds crazy, like",
+     "hero": "pull back over the whole bench, then glide back up into the frame-0 board (the loop into line 1: '₹1.05 lakh crore')",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "₹1.05 lakh crore: PTI: Walmart buys 77% stake in Flipkart for $16 bn (Millennium Post copy) (May 9, 2018): 'buying 77 per cent stake in Flipkart for about USD 16 billion (Rs 1.05 lakh crore)'. https://www.millenniumpost.in/big-stories/walmart-buys-77-stake-in-flipkart-for-16-bn-298736 (lead's copy: https://www.business-standard.com/article/pti-stories/correction-advisory-118051000559_1.html). 1.05 lakh crore = 1,05,000 crore (asserted). Other outlets converted at another rate (IANS Rs 1,07,662 crore; Scroll Rs 1.07 lakh crore): the screen says PTI.",
+  "That's what Walmart paid in 2018 for 77% of Flipkart: Walmart press release: Walmart to Invest in Flipkart Group (May 9, 2018): 'Walmart will pay approximately $16 billion for an initial stake of approximately 77 percent' (subject to approval; completed later in 2018). https://corporate.walmart.com/news/2018/05/09/walmart-to-invest-in-flipkart-group-indias-innovative-ecommerce-company",
+  "A company that started out selling books online: AFP via Phys.org: Walmart buys 77% of India's Flipkart for $16 bn (May 9, 2018): 'Like Amazon, it started as an online bookstore.' https://phys.org/news/2018-05-walmart-india-flipkart-e-commerce-mega.pdf",
+  "Two former Amazon employees, Sachin and Binny Bansal, founded it in 2007: AFP via Phys.org: Walmart buys 77% of India's Flipkart for $16 bn (May 9, 2018): 'Flipkart was founded in 2007 by former Amazon employees Sachin Bansal and Binny Bansal, who are not related.' Founding year also in Walmart press release: Walmart to Invest in Flipkart Group (May 9, 2018). https://phys.org/news/2018-05-walmart-india-flipkart-e-commerce-mega.pdf",
+  "In 2016, Flipkart bought a payments start-up called PhonePe: The News Minute: Flipkart acquires payment firm PhonePe (Apr 1, 2016): Flipkart acquired 'PhonePe, a Bangalore based mobile payments company', co-founded by Sameer Nigam and Rahul Chari. https://www.thenewsminute.com/news/flipkart-acquires-payment-firm-phonepe-41024. PTI's copy (Business Standard, 1 Apr 2016, 'payments start-up PhonePe'): https://www.business-standard.com/article/pti-stories/flipkart-acquires-payment-firm-phonepe-116040100419_1.html",
+  "By 2018, it listed over 80 million products: Walmart press release: Walmart to Invest in Flipkart Group (May 9, 2018): 'offering over 80 million products across 80+ categories'; 'a leader in electronics, large appliances, mobile and fashion and apparel'. https://corporate.walmart.com/news/2018/05/09/walmart-to-invest-in-flipkart-group-indias-innovative-ecommerce-company",
+  "Walmart's deal valued all of Flipkart at $20.8 billion: PTI: Walmart buys 77% stake in Flipkart for $16 bn (Millennium Post copy) (May 9, 2018): '... values Flipkart at USD 20.8 billion.' On screen 1 book = $1 billion: 20.8 books, the bottom 16 gold (Walmart's ~$16 billion; 16 / 20.8 = 76.9% ~ 77%, asserted). https://www.millenniumpost.in/big-stories/walmart-buys-77-stake-in-flipkart-for-16-bn-298736",
+  "In 2023, a stake sale valued it at $35 billion: Bloomberg: Walmart Buys Tiger Global's Flipkart Stake for $1.4 Billion (Jul 31, 2023; Yahoo copy dated 30 Jul 2023): 'Walmart Inc. paid $1.4 billion to buy Tiger Global Management's remaining stake in Flipkart'; 'The transaction ... valued the Indian e-commerce giant at $35 billion' (per a Tiger Global letter to investors). https://www.bloomberg.com/news/articles/2023-07-31/walmart-buys-tiger-global-s-flipkart-stake-for-1-4-billion https://au.finance.yahoo.com/news/walmart-buys-tiger-global-flipkart-021517559.html",
+  "And that start-up? PhonePe now handles about 45% of India's UPI payments: Inc42: Navi Gains UPI Market Share In November, Google Pay And Paytm Slip (NPCI data) (Dec 15, 2026): 'PhonePe's market share remained broadly unchanged at 45.30% in November' (NPCI data); 'PhonePe processed 11.1 Bn transactions'; 'UPI processed 24.72 Bn transactions in November' (11.1 / 24.72 = 44.9%; productgrowth.in's NPCI table: 44.93%): 'about 45%' (asserted), 45 of 100 swatches. https://inc42.com/buzz/navi-gains-upi-market-share-in-november-google-pay-and-paytm-slip/",
+  "The lesson: buyers pay for customers and habits,: the film's lesson drawn from the figures above (no figure; not Walmart's stated reason; no stock tip).",
+  "not for what a company sells today.: lesson (no figure).",
+  "Remember that when a price sounds crazy, like...: loops into line 1 (Rs 1.05 lakh crore, PTI, 9 May 2018)."
+ ]
+}
