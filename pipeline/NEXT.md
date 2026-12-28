@@ -294,3 +294,5 @@
 - 2026-12-28: Short 174_deferred_interest_trap reviewed (38.7 s, -15.0 LUFS / -1.5, loop 2.24, noise 1 = whoosh, FACTS_OK; CFPB 2017 example and Bankrate 2025 30.14% checked) and committed (a58fe23); uploaded GRIXkf7QYM4, private, publishAt 2027-01-18T17:00Z (22:30 IST), PT39S, thumbnail set, playlist added. Short 175 youtube_1_65_billion in production (Tue 19 Jan 06:30 IST).
 
 - Short 175 uploaded: 9ZMTtHpQG8M, private, publishAt 2027-01-19T01:00:00Z (Tue 19 Jan 06:30 IST), PT39S, processed, thumbnail set, playlist added. Title changed "Makes" -> "Brings In" (revenue).
+
+- Short 176 uploaded: dxjPt_3dSOI, private, publishAt 2027-01-19T13:00:00Z (Tue 19 Jan 18:30 IST), PT41S, processed, thumbnail set, playlist added.

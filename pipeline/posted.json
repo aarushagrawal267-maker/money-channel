@@ -3323,5 +3323,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "176_spotify_18_years_profit",
+    "video_id": "dxjPt_3dSOI",
+    "url": "https://youtu.be/dxjPt_3dSOI",
+    "title": "How Spotify Makes Money: First Yearly Profit After 18 Years",
+    "uploaded_at": "2026-12-28T23:12:25Z",
+    "publish_at": "2027-01-19T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
