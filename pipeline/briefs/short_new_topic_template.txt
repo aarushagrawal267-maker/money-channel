@@ -87,6 +87,7 @@ Make the story's key number something the viewer SEES at true scale.
 - One still per line, strips of the big camera moves, and at least 15 frames plus close crops from the FINAL captioned file.
 - Check for: text cut at frame edges; overlapping labels and crowded headings; faded "ghost" elements that still read as text; any stretch of 1.5 s or more where the frame is nearly empty; the top margin and the caption band; that the thumbnail frame reads well on a phone.
 - Re-read every number on screen against `facts.py` and its source.
+- Sound: run `python3 tools/noise_scan.py output/<id>.mp4`; it must print 0 to 4 (Short 172 shipped with noise bursts at 31). `build_sfx.py` writes 24-bit PCM: any script of yours that reads or rewrites `audio/sfx.wav` must handle 3-byte samples (see `read_wav` in `films/173_flipkart_walmart_1_lakh_crore/make_score.py`).
 - Fix what you find and re-render.
 
 ## Limits
