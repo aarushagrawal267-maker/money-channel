@@ -1,0 +1,125 @@
+{
+  "total_duration": 36.451,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$832 for a $300 TV.",
+      "vo": "Eight hundred thirty-two dollars for a three hundred dollar TV.",
+      "start": 0.3,
+      "end": 2.776,
+      "duration": 2.476
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "Is rent-to-own worth it?",
+      "vo": "Is rent to own worth it?",
+      "start": 2.976,
+      "end": 4.323,
+      "duration": 1.347
+    },
+    {
+      "id": 3,
+      "scene": "T02_deal",
+      "caption": "You take the TV home today. No credit check.",
+      "vo": "You take the TV home today. No credit check.",
+      "start": 4.823,
+      "end": 6.933,
+      "duration": 2.11
+    },
+    {
+      "id": 4,
+      "scene": "T02_deal",
+      "caption": "In a Congressional Research Service example, it's $16 a week,",
+      "vo": "In a Congressional Research Service example, it's sixteen dollars a week,",
+      "start": 7.083,
+      "end": 10.244,
+      "duration": 3.161
+    },
+    {
+      "id": 5,
+      "scene": "T02_deal",
+      "caption": "for 52 weeks.",
+      "vo": "for fifty-two weeks.",
+      "start": 10.364,
+      "end": 11.341,
+      "duration": 0.977
+    },
+    {
+      "id": 6,
+      "scene": "T02_deal",
+      "caption": "Add it up: $832.",
+      "vo": "Add it up: eight hundred thirty-two dollars.",
+      "start": 11.491,
+      "end": 13.325,
+      "duration": 1.834
+    },
+    {
+      "id": 7,
+      "scene": "T03_cost",
+      "caption": "Counted as interest, that's about 254% a year.",
+      "vo": "Counted as interest, that's about two hundred fifty-four percent a year.",
+      "start": 13.875,
+      "end": 17.077,
+      "duration": 3.202
+    },
+    {
+      "id": 8,
+      "scene": "T03_cost",
+      "caption": "The FTC told Congress rent-to-own prices can be two to three times retail.",
+      "vo": "The F T C told Congress rent to own prices can be two to three times retail.",
+      "start": 17.227,
+      "end": 21.025,
+      "duration": 3.797
+    },
+    {
+      "id": 9,
+      "scene": "T04_lesson",
+      "caption": "You can hand it back any week.",
+      "vo": "You can hand it back any week.",
+      "start": 21.525,
+      "end": 22.994,
+      "duration": 1.469
+    },
+    {
+      "id": 10,
+      "scene": "T04_lesson",
+      "caption": "But pay until it's yours, and that's $532 over the store price.",
+      "vo": "But pay until it's yours, and that's five hundred thirty-two dollars over the store price.",
+      "start": 23.144,
+      "end": 27.355,
+      "duration": 4.212
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "Instead, save the same $16 a week.",
+      "vo": "Instead, save the same sixteen dollars a week.",
+      "start": 27.705,
+      "end": 30.291,
+      "duration": 2.586
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "In 19 weeks, you can buy the TV outright.",
+      "vo": "In nineteen weeks, you can buy the TV outright.",
+      "start": 30.441,
+      "end": 32.932,
+      "duration": 2.491
+    },
+    {
+      "id": 13,
+      "scene": "T04_lesson",
+      "caption": "Or rent it for a year, and pay...",
+      "vo": "Or rent it for a year, and pay",
+      "start": 33.182,
+      "end": 35.251,
+      "duration": 2.07
+    }
+  ]
+}

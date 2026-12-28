@@ -100,3 +100,4 @@ L029_debt_payoff            2027-01-11T23:30:00+05:30
 162_toblerone_shrinkflation  2027-01-14T18:30:00+05:30
 163_nirma_vs_surf            2027-01-14T22:30:00+05:30
 164_bessembinder_4_percent_stocks 2027-01-15T06:30:00+05:30
+165_rent_to_own_tv           2027-01-15T18:30:00+05:30
