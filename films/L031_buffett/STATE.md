@@ -8,13 +8,14 @@ pillar `markets`, currency USD, global audience first. Facts ONLY from the verif
 52; not repeated here), `150_buffett_coke_dividend` (Short: Coca-Cola appears here only as a one-line callback, line 44),
 `L022_compounding` (snowfield look). Built in 4 stages by separate agents.
 
-**STATE: STAGE 2 DONE (28 Dec 2026).** Stage 1: facts, script, the voice (built, checked, FROZEN), meta.json, photos,
+**STATE: STAGE 3 DONE (28 Dec 2026).** Stage 1: facts, script, the voice (built, checked, FROZEN), meta.json, photos,
 LAYOUT.md, the scaffold and chapter 1. Stage 2: line 73 re-worded and re-voiced alone (see "Done (stage 2)"), chapters 2
-and 3 built, probed, checked, stripped and drafted. Chapters 4-6 and the finale are placeholders (the film builds and
-probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+and 3 built, probed, checked, stripped and drafted. Stage 3: chapters 4 and 5 built, probed, checked, stripped and drafted
+(see "Done (stage 3)"; the voice untouched). Chapter 6 and the finale are placeholders (the film builds and probes end to
+end). Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines), with the
-stage-1 and stage-2 files (T05 changed in stage 2: its line 73).
+stage-1, stage-2 and stage-3 files (T05 changed in stage 2: its line 73; stage 3 changed no audio file).
 
 ## CARE RULES: WARREN BUFFETT DIED ON 1 DEC 2026, AGED 96 (every stage, every frame)
 
@@ -408,6 +409,182 @@ with L025-L030.
 - The 720p drafts are silent apart from the voice (no effects yet: stage 4).
 
 
+## Done (stage 3, 28 Dec 2026)
+
+Chapters 4 and 5 (`chapters/ch04.py`, `ch05.py`; each module's docstring lists its looms). The voice was not touched:
+script.json `text` / `spoken` / `gap_after` / `id` identical (checked against the backup), `audio/` md5s unchanged; only
+`hero` / `typed` of lines 46-75 were rewritten to what is built (`scratchpad/L031/s3/tools/heroes_s3.py`, asserts the
+rest unchanged), then `make_beats.py` (0 warnings, 8:00.4).
+
+- `facts.py` STAGE 3 BLOCK (below stage 2's; the MODEL BLOCK and the stage 1-2 asserts untouched): every chapter-4/5
+  string and derived figure, asserted (phrases that live only in the research docstring are asserted against it with
+  whitespace normalised: "half of the company we didn't own", "wholly-owned subsidiary ... January 2, 1996", "largest
+  acquisition in Berkshire Hathaway history", "the first U.S. company outside of tech", "four payments to the IRS ...",
+  "about 5% of what all of corporate America paid", "Protege Partners picked five funds-of-funds (200+ hedge funds)").
+  New figures, all computed + asserted: FLOAT_JUMP ×17 (1990 -> 2000, COMPUTED), FLOAT_BOB_2000 27.9, FLOAT_BOB_2018 123,
+  APPLE_BOB 36, BNSF_BOB (34 + 10 debt = 44), BNSF_DIV_BOB 4.4, APPLE_MULT_S ≈ 4.8×, APPLE_SH_BOB 9.16 -> 3.00 (ONE BOBBIN
+  = 100 MILLION APPLE SHARES), APPLE_SOLD_S −67%, T1_CLOSE_S $696,502.02, GAUGE_LABELS ($0 ... $1.25T), CHECKS_SUM_S
+  $26.35 BILLION, CHECK_FRAC 0.983, TAX_GAP_S $448 MILLION SHORT · COMPUTED, OVERALL_ROUND_S ≈ 6,000,000% / ≈ 46,000%,
+  THOUSAND_DISP ≈ $61 MILLION / ≈ $462,000, THOUSAND_BOB 132, BEAT_S, WORST_S, LADDER_RUNGS ($1 ... $1M, short labels
+  $1K / $10K / $100K / $1M), PRICE_MULT_DISP ×115,098 · COMPUTED, DIED_PLATE_S ("1 DEC 2026", "AGED 96"); the bet's
+  unit for chapter VI: BET_UNIT $100,000 (UNIT_BET), BET_RACK (6, 4), BET_BOB (22.58, 13.63).
+- New items in `items.py` (listed in its docstring, "Added by stage 3"): `Swatches`, `Creel`, `DropGauge`, `Train`,
+  `Unwind`, `Gauge`, `TallyCounter`, `RosterBoard` / `NameSlat`, `ScoreCloth`, `LogLadder`, `DatePlate`, and
+  `MillBoard.spinup` / `spin_phase` / `spin_u` (a storey that spins up and keeps running; empty by default, so storeys 1-3,
+  5, 6 draw exactly as before). `photos.json` recreations R9-R12 (photos list unchanged).
+- P03 (4F) and P04 (4D) and P05 (5C) are now used, credited on screen. P04 is captioned "THE NYSE FLOOR · AN EARLIER
+  ARCHIVE PHOTO, NOT 2008" (Gotfryd's photo is decades older). P02 is still unused (free for VI or the finale).
+
+### What chapter 4 contains (IV · GOING BIG, lines 46-58; storey 4, travelled LEFT, 4A..4F at x = 27,000 ... 0)
+
+- A (46) 1995 · GEICO: two cloth swatches with pinked edges: ALREADY OWNED (ABOUT HALF, VIA GEICO'S BUYBACKS, BERKSHIRE'S
+  HALF, a cobalt edge) and THE OTHER HALF (pale, dashed until) **$2.3 BILLION** lands on "two point three"; on "half" a
+  cobalt zig-zag stitch sews the seam; the tag WHOLLY OWNED · 2 JAN 1996 on "Geico"; 1995 and 1996 letters.
+- B (47) THE FLOAT, ONE BOBBIN = $1 BILLION: the camera ARRIVES PUSHED IN (zoom 1.15) on 1990's 1.6 bobbins (the end of
+  3F's ladder) with the bare bobbins of a 7 x 4 grid at the frame's edge; on "twenty-seven" it pulls back to the loom as
+  27.9 bobbins wind and **$27.9** BILLION lands; a cobalt arrow 1990 -> 2000, 27.9 BOBBINS, ×17 IN TEN YEARS · COMPUTED.
+- C (48-50) THE BET · 19 DEC 2007 (on "December"): **two EMPTY bobbin creels** (open loop B) side by side: INDEX FUND
+  (S&P 500 · ONE FUND, HIS PICK) vs 5 FUNDS-OF-FUNDS (200+ HEDGE FUNDS INSIDE, PICKED BY PROTÉGÉ PARTNERS, lit on
+  "Protégé"); 2008-2017 on "ten years"; THE PRIZE **$1,000,000** lands on "million", TO CHARITY on "charity", the tag THE
+  RESULT: CHAPTER VI; 2017 letter.
+- D (51) 2008: P04 clipped to the cloth; two drop gauges on one scale (0 .. −50%): S&P 500 falls to **−37.0%** on
+  "thirty-seven", BERKSHIRE (cobalt) to **−31.8%** past a dashed 1/3 tick ("nearly a third") on "nearly"; the table's
+  row, 2025 letter, S&P 500 with dividends.
+- E (52-55) 2009 · A RAILROAD: BNSF lands on "BNSF", 3 NOV 2009, THE 77.4% NOT YET OWNED · $100 A SHARE; a plain train of
+  11 flatcars (ILLUSTRATION: no livery, no lettering, no locomotive) carrying 44 bare bobbins rolls in from the right on
+  "railroad" (the storey's direction); on "forty-four" they wind, 34 cobalt + 10 GREY (the debt), **≈ $44 BILLION**,
+  INCL. $10 BILLION OF BNSF DEBT, LARGEST IN BERKSHIRE'S HISTORY (on "biggest"); ONE BOBBIN = $1 BILLION · GREY = DEBT;
+  the release page (RECREATION: `Q_BNSF`) highlighted line by line as read; 2025 DIVIDEND TO BERKSHIRE **$4.4 BILLION**
+  on "four billion", 5-YEAR AVERAGE $4.1 BILLION · 2025 LETTER.
+- F (56-58) 2016-2018: APPLE on "Apple", FROM LATE 2016, P03 (APPLE'S FORMER HQ, PHOTO: CHATANI · CC BY 2.0; no logo
+  drawn); 1 BILLION+ SHARES on "billion shares" (BY JULY 2018 · SPLIT-ADJUSTED); 36 bobbins wind and **≈ $36 BILLION**
+  (COST AT END-2018 · 2018 LETTER) on "thirty-six"; FLOAT · 2018: a wall of 123 bobbins (14 x 9, the last 3 bare) winds
+  and **$123 BILLION** lands on "one hundred" (one scale with Apple's 36); on "old mill" the camera pulls back to the bay
+  (zoom 0.52, the floor above the 74 % line) and **storey 4 SPINS UP**: `ctx.board.spinup[row_y(4)] = (W(58, "old mill")
+  + 0.15, 0.75, 2.2)` = 289.49 s, full speed (2.2× the normal belt speed) by 290.24 s, just as "machine" is said
+  (290.22): the whole storey's shaft (ahead of the camera too), every belt and the floor machines (the gaps beside 4F set
+  to a loom and a spinning frame) run, and keep running for the rest of the film; the small notes fade as the camera
+  pulls back; the cobalt arrow out LEFT; then scene.py's turn (U4, J5).
+
+### What chapter 5 contains (V · THE SCOREBOARD, lines 59-75; storey 5, travelled RIGHT, 5A..5F at x = 0 ... 27,000)
+
+- A (59-60) APPLE · END-2023: **$174 BILLION** on "one hundred seventy" (MARKET VALUE, END-2023); two bars on one scale
+  (COST, END-2018 $36 BILLION grey; VALUE, END-2023 cobalt); **≈ 4.8×** THE COST · COMPUTED on "five times"; right,
+  SHARES HELD · SEC 13F FILINGS, ONE BOBBIN = 100 MILLION APPLE SHARES: 10 big bobbins, 9.16 wound (915.6 MILLION · 30 SEP
+  2023), **unwind to 3** on "sold" (loose cobalt thread spins off them and drifts away), 300 MILLION · 30 SEP 2024,
+  **−67%** OF THE SHARES on "two-thirds" (CHANGE COMPUTED).
+- B (61) MARKET VALUE: 28 AUG 2024 on "August"; FIRST US COMPANY OUTSIDE OF TECH (CNBC's own words) on "outside tech"; a
+  brass pressure gauge ($0 ... $1.25T, a cobalt mark at $1T) whose needle swings past the mark on "close"; **$1
+  TRILLION** on "one trillion", MARKET VALUE AT THE CLOSE, CLASS A CLOSE $696,502.02; a dashed mark at 1B's $1.2 TRILLION
+  lights on "market value" (DASHED LINE: $1.2 TRILLION · AS OF 18 DEC 2026); REUTERS AND CNBC · 28 AUG 2024.
+- C (62-65) **pays off 1C's open loop**: P05 (THE US TREASURY BUILDING, PHOTO: SUPERMAC1961 · CC BY 2.0); 1C's plate
+  INCOME TAX PAID returns (same rows, same type): 1965 **$0** and 2024 **$26.8 BILLION** landing on "twenty-six point
+  eight"; FOUR PAYMENTS TO THE IRS · ABOUT 5% OF ALL US CORPORATE TAX; the tag A US RECORD FOR ANY COMPANY on "ever"; the
+  mill's tally counter runs on "check" (ONE CHECK = $1 MILLION · EVERY 20 MINUTES, ALL OF 2024 (366 DAYS)) to
+  **26,352** while a cobalt bar fills toward THE 2024 BILL's tick and stops short: **= $26.35 BILLION**, **STILL SHORT**
+  on "short", $448 MILLION SHORT · COMPUTED; line 65: THE MILL, 1965 lights on "mill" beside a mill icon and the $0 is
+  ringed on "dime" (loop A closed: "the mill's $0").
+- D (66) THE HANDOVER (plain type): 3 MAY 2025 · THE ANNUAL MEETING, 4 MAY 2025 · THE BOARD VOTES, UNANIMOUSLY, 1 JAN
+  2026 · ABEL BECOMES CEO; the mill office's roster board BERKSHIRE HATHAWAY · CEO: the slat WARREN E. BUFFETT · CEO
+  UNTIL 31 DEC 2025 (greys back a little on "Abel took") and the slat GREG ABEL · CEO FROM 1 JAN 2026 slides in on "Greg
+  Abel"; no photo of Abel (none available); 5 May 2025 release, Reuters 2 Jan 2026.
+- E (67-72) **THE SCOREBOARD**, the chapter's hero: BERKSHIRE'S OWN TABLE · 1965-2025, the key (BERKSHIRE cobalt, S&P 500
+  ink), 2025 LETTER (GREG ABEL) · 28 FEB 2026; 61 pairs of warp threads (the real yearly rows of `TABLE`, one scale,
+  3.9 px per %) laid out pale on arrival and dyed left to right on "sixty-one"; **19.7%** A YEAR · BERKSHIRE on "nineteen
+  point seven", **10.5%** A YEAR · S&P 500 on "ten point five"; OVERALL GAIN · 1964-2025 **≈ 6,000,000%** / **≈
+  46,000%** on their words with TABLE: 6,099,294% / TABLE: 46,061% small; line 71 swaps that row for $1,000 IN THE TABLE,
+  1965-2025: ONE BOBBIN ≈ $462,000 (the index's result): 132 bobbins wind on "sixty-one million" (BERKSHIRE **≈ $61
+  MILLION**) vs the index's ONE bobbin on "four hundred" (S&P 500 **≈ $462,000**), ONE SCALE, 132 TO 1 · COMPUTED FROM
+  BERKSHIRE'S TABLE; line 72: a selvedge row of 61 cells lights cobalt for every year ahead from "beat", **40 OF 61
+  YEARS AHEAD** on "forty", rings on 1974 (**−48.7%**) and 2008 (**−31.8%**) on "almost half".
+- F (73-75) ONE CLASS A SHARE on a wooden ladder that is a LOG SCALE ($1 ... $1M, LOG SCALE · EACH RUNG = ×10): **$7.50**
+  (DEC 1962 · HIS FIRST BUY) on "seven dollars", a cobalt thread climbs the ladder to **$863,236.63** (CLOSE · AS OF 18
+  DEC 2026, 24/7 WALL ST AND STOCKANALYSIS.COM: the dated close; the 24 Dec close is never shown; PRICE_FLOOR_S is not
+  typed) on "eight hundred", ×115,098 · COMPUTED; right, 18 SEP 2026 · CHAIRMAN EMERITUS · HOWARD G. BUFFETT, CHAIRMAN
+  (plain type, on their words); **line 75 by the care rules**: at L(75) the rest of the loom sinks back softly (Veil 0.30,
+  the same device every loom ends with: it lightens, it never darkens), a plain painted plate (off-white, a thin ink line,
+  no colour, no flash, no sound, no movement) fades in with plain ink type: **1 DEC 2026** on "first of December",
+  **AGED 96** on "ninety-six", BERKSHIRE HATHAWAY RELEASE · 1 DEC 2026; the camera keeps the same slow drift and light
+  strength (no push, no slow motion); the sky keeps rising (no key added); no portrait, band or candle. After the line
+  (E(75) − 0.05) the cobalt arrow out RIGHT, then scene.py's normal 2.8 s turn (U5 painted, the climb to J6).
+
+### Checked (final code, final timing)
+
+- `out/contact_ch04.jpg`, `out/contact_ch05.jpg` (a still per line + extras: the 4B push-in, the 4F pull-back, the 5A
+  unwinding, the 5C counter, the 5E swap), `out/strips_ch04.jpg` / `out/strips_ch05.jpg` (every move: 3->4 turn, A->B ...
+  E->F, the 4B pull-back, the 4F pull-back -> U4 -> J5 -> 5A, the 5F -> U5 -> J6 turn), 720p close-ups of 4C, 4F, 5E and
+  line 75, the 720p drafts with voice `out/draft_ch04.mp4` (227.0-292.6 s) and `out/draft_ch05.mp4` (290.4-383.2 s) with
+  frames at the hit words (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`); consecutive draft frames in the U4
+  hold show storey 4's belts, shaft and flywheel moving. `tools/checks.py films/L031_buffett 228 383 0.2`: **0
+  findings**. `rule4.py ... 46 75`: line 54 (the release's words, read off their typed page: allowed, as in 1-3) and line
+  48 'PICKED BY PROTÉGÉ PARTNERS' (a tokenizer artefact: the checker splits "Protégé" at its accents into "prot g", so
+  the 2-word name counts as 3 tokens). `make_beats.py`: 0 warnings. `python3 films/L031_buffett/facts.py`: every assert
+  passes.
+- Fixed after the passes: 4C's unit note ran across the racks (removed; the unit for VI is in facts / this file), the
+  racks' subs touched the racks (moved), "HIS SIDE" / "HIS PICK" doubled (S&P 500 · ONE FUND); 4E's footer ran off its
+  page and the dividend note off the loom (shorter, max_w); 4F's photo credit ran into the cost note (shortened); 5A's
+  label ran off the loom (shortened); 5C was re-laid out (the counter collided with the photo credit, the source with the
+  tag, STILL SHORT with the gap note); 5E's two row-B headers collided (re-laid out: BERKSHIRE ≈ $61 MILLION on the
+  right), the chart arrived empty (the threads are now laid out pale and dyed on the word), the scale was raised (3.9 px
+  per %), 40 OF 61 no longer shows "??" for 26 s (it appears with line 72); the gauge's callback label read "DASHED: 18 DEC
+  2026: ..." (re-worded); CHAIRMAN EMERITUS touched the loom edge (smaller); 4C's tag THE RESULT: CHAPTER VI was still
+  wiping in as the camera left (now 0.55 s after "million"). Chapters 1-3 render pixel-identical to before stage 3's
+  items.py / facts.py changes (frames 12, 150, 201, 215 s compared at 960x540 against the backups: max difference 0).
+
+### For stage 4, from stage 3
+
+- **The bet's racks (open loop B, 4C -> 6D)**: 4C draws two EMPTY `items.Creel(x, y, 1150, 720, 6, 4, t_in, lit=0.0)` at
+  `ctx.st(4, 2)` ± (950, −25) with the names `F.BET_SIDES_S` (INDEX FUND / 5 FUNDS-OF-FUNDS) above (Zilla Slab 130) and the
+  subs under them, VS between, THE RESULT: CHAPTER VI tagged. Storey 4 is two floors below VI, so **re-create the same
+  pair on 6D** with the same item, size, labels and layout (`Creel` and `F.BET_SIDES_S` / `F.BET_RACK`), then fill them:
+  unit `F.UNIT_BET` (ONE BOBBIN = $100,000, `F.BET_UNIT`): optionally place 10 bare bobbins each first ($1M each way:
+  `placed=lambda t: 10`), then wind `lit=lambda t: F.BET_BOB[0] * clamp(...)` = 22.58 for the index fund (+125.8%,
+  $2.26M) on its word and `F.BET_BOB[1]` = 13.63 for the funds' average (+36.3%, COMPUTED) on its word; 6 x 4 = 24 pegs
+  hold 22.58. Empty pegs show faint dashed bobbin outlines (`ghost=True`); `peg_xy(i)` / `bob_size()` give positions.
+- **Storey 4 runs for good** from 289.49 s (2.2× belt speed; storey 3 is still since 202.31 s; storeys 1, 2, 5, 6 keep
+  stage 1's behaviour: belts stream behind the camera). The finale's whole-mill view will show storey 4 running and
+  storey 3 still: that is the story (textiles stopped, the machine runs). If the finale wants every storey running, add
+  `ctx.board.spinup[row_y(ch)] = (t, dur, k)` for the others at the lift-off (never storey 3).
+- **Sound** (stage 4): (a) line 41 (ch3, 3D): a mechanical wind-down: the working-floor clatter (looms, spindles) and a
+  belt slap slowing from 202.31 s (`W(41, "looms") − 0.05`) and gone by about 203.2 s, before "quiet" (the machines coast
+  over 0.9 s: `MillBoard.belt_phase`); only the shaft's hum through "quiet". (b) line 58 (4F): the reverse: a belt / shaft
+  whir and floor clatter rising from 289.49 s to full speed at 290.24 s (on "machine", 290.22), then a steady, louder
+  running hum under the U4 turn that thins as the camera climbs (keep it off the words: "machine" ends 290.68). (c) item
+  cues added by stage 3: Swatches "pencil" (the stitch, 233.74), Train "slide" (roll-in, 263.08), LetterPage "pencil"
+  (4E highlights), Unwind "slide" (5A, from 302.3), Gauge "ticks" (5B, 307.89), TallyCounter "ticks" (5C, 320.48; better
+  a run of counter clicks to 322.41), NameSlat "slide" (5D, 330.34), ScoreCloth "slide" (the weave, 337.83), LogLadder
+  "slide" (the climb, 366.93). **Nothing cues at line 75** (DatePlate, Txt, Veil and the arrow are silent by design): no
+  score change, no silence cue, no swell; the turn after it is the normal turn with its usual bell / brush sounds.
+- **Full render**: the 720p drafts ran 2.1-3.1 frames/s a worker (ch4: 1,968 frames in 317 s; ch5: 2,784 frames in
+  363 s; 3 workers each). Storey 4's spin-up and 5E's 132 + 61-pair cloth are the heaviest frames of IV-V. Budget as stage 1-2
+  said (about 1.5-2 h at 1080p in two parts).
+- **Thumbnail**: unchanged (the hook frame, `thumb_t` = E(3) + 0.3; never a mourning cue, never 5F).
+- **Spec / pipeline files**: stage 4 (meta.json needs no change from stage 3: no timing changed; the YouTube chapters at
+  46 / 59 / 67 still match what IV-V show).
+
+### Unsure (stage 3)
+
+- P04 (Gotfryd's NYSE floor) is decades older than 2008; it is captioned AN EARLIER ARCHIVE PHOTO, NOT 2008. If the owner
+  wants no non-2008 picture at a 2008 line, drop the photo and widen the gauges.
+- Wording forced by rule 4: 4E shows LARGEST IN BERKSHIRE'S HISTORY (the release's "largest acquisition in Berkshire
+  Hathaway history"), not "BIGGEST DEAL IN ITS HISTORY" (line 53's words); 5B shows FIRST US COMPANY OUTSIDE OF TECH
+  (CNBC's words) + $1 TRILLION · MARKET VALUE AT THE CLOSE, not "... OUTSIDE TECH TO CLOSE ABOVE $1 TRILLION" (line
+  61's words); 4C shows $1,000,000 · TO CHARITY (not "the winner's charity"); 5A −67% OF THE SHARES (not "ABOUT
+  TWO-THIRDS"); 5C THE MILL, 1965 (not "WHEN HE TOOK OVER", line 65's words).
+- 5A uses two units on one loom (value as bars in $; shares as bobbins, ONE BOBBIN = 100 MILLION APPLE SHARES), each
+  labelled, because "sold two-thirds" is about share counts (13F), not the dollar value.
+- 5C's counter rolls through the intermediate counts (a running tally of checks through 2024, as the brief asked); the
+  $26.35 BILLION figure itself lands at once when the counter stops. The 1.7 % shortfall is thin on the bar (a dashed
+  track end and THE 2024 BILL tick); STILL SHORT and $448 MILLION SHORT · COMPUTED carry it.
+- 4E's train is a generic flatcar train (no locomotive, no livery), labelled ILLUSTRATION (THE TRAIN).
+- Line 75 sits on 5F (after the share and the succession), not on a loom of its own: a dedicated loom would have to be
+  empty but for the date and read like a memorial panel. The plate's second line (AGED 96) stays empty until "ninety-six"
+  (about 2 s), by the rule that a figure appears on its word.
+- 5F's lower right (the plate's place) is empty cloth through lines 73-74 (about 9 s, a quarter of the loom): kept clear
+  on purpose so that line 75 needs no movement and no swap; if it reads as a gap, a quiet laid-out element could go
+  there, as long as it leaves before the plate.
+- 4B shows 1990 as $1.6 BILLION (3F showed the table's $1,632 MILLION); 2000 as $27.9 BILLION (the table: $27,871M).
+
 ## What stages 2-4 must know
 
 - Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15` (a loom whose hit is the line's LAST word may hold to
@@ -482,8 +659,8 @@ with L025-L030.
 | 1 I The cigar butt | `chapters/ch01.py` | 1-20 | 0.40 | 96.08 | 95.7 s | 291 | storey 1 (y 0), right | BUILT (stage 1) |
 | 2 II The engine | `chapters/ch02.py` | 21-33 | 98.88 | 158.08 | 59.2 s | 172 | storey 2 (y -2,700), left | BUILT (stage 2) |
 | 3 III The first buys | `chapters/ch03.py` | 34-45 | 160.88 | 227.51 | 66.6 s | 191 | storey 3 (y -5,400), right | BUILT (stage 2) |
-| 4 IV The big buys | `chapters/ch04.py` | 46-58 | 230.31 | 290.68 | 60.4 s | 186 | storey 4 (y -8,100), left | placeholder (stage 3) |
-| 5 V The scoreboard | `chapters/ch05.py` | 59-75 | 293.48 | 379.56 | 86.1 s | 253 | storey 5 (y -10,800), right | placeholder (stage 3) |
+| 4 IV Going big | `chapters/ch04.py` | 46-58 | 230.31 | 290.68 | 60.4 s | 186 | storey 4 (y -8,100), left | BUILT (stage 3) |
+| 5 V The scoreboard | `chapters/ch05.py` | 59-75 | 293.48 | 379.56 | 86.1 s | 253 | storey 5 (y -10,800), right | BUILT (stage 3) |
 | 6 VI What you can copy | `chapters/ch06.py` | 76-91 | 382.36 | 461.23 | 78.9 s | 231 | storey 6 (y -13,500), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 92-93 | 464.83 | 471.72 | 6.9 s + 8.71 s tail (end 480.43) | 25 | U6, then the lift-off to the whole mill | placeholder (stage 4) |
 words 1349 total 480.427 end screen 464.427 480.427
@@ -594,8 +771,10 @@ it: the voice is frozen).
 - [x] Stage 2 (28 Dec 2026): line 73 re-worded and re-voiced alone (both checks exact), timings / meta / tail updated;
       chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 21-45, the stage-2 facts block, new items,
       recreations R3-R8, turns 1->2, 2->3, 3->4 stripped, contact sheets, 720p drafts with frames, STATE.md.
-- [ ] Stage 3: chapters 4 and 5 (`ch04.py`, `ch05.py`): the bet racks (open loop B), BNSF and Apple in bobbins, 1C's tax
-      plate paying off (5C), the scoreboard from `TABLE`, the share-price ladder, line 75 by the care rules; STATE.md.
+- [x] Stage 3 (28 Dec 2026): chapters 4 and 5 (`ch04.py`, `ch05.py`): the bet racks (open loop B), BNSF and Apple in
+      bobbins, 1C's tax plate paying off (5C), the scoreboard from `TABLE`, the share-price ladder, line 75 by the care
+      rules; the stage-3 facts block, new items, recreations R9-R12, hero / typed of lines 46-75, turns 3->4, 4->5, 5->6
+      stripped, contact sheets, 720p drafts with frames, STATE.md.
 - [ ] Stage 4: chapter 6 (the bet's result paying off 4C; his will; the habits; the disclaimer), `chapters/finale.py`
       (end screen: the mill 6-54 % across, the right 40 % free), continuity, sound (no cue at line 75), full 1080p
       render and review, captions, thumbnail (the hook frame, never a mourning cue), `credits.md`, pipeline files.

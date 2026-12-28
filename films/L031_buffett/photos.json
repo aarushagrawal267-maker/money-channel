@@ -107,6 +107,26 @@
    "id": "R8",
    "what": "The engraved brass plates (NEXT BUY / ?, AJIT JAIN), the oak timeline beam with brass date plates, the what-if bars and the Coca-Cola cost / dividend bars are drawn for the film (the bars are to scale from the cited figures); company names appear in plain type only, no logo",
    "where": "2B, 2F, 3C, 3E, 3F"
+  },
+  {
+   "id": "R9",
+   "what": "Chapter 4's drawn symbols: two cloth swatches with pinked edges joined by a cobalt stitch (4A: the half of GEICO Berkshire already owned and the other half, bought for $2.3 billion), two EMPTY bobbin creels (4C: the bet, filled in chapter VI), two drop gauges (4D: 2008), a plain train of flatcars carrying bobbins on a track (4E, labelled ILLUSTRATION: no livery, no lettering, no locomotive, not a picture of BNSF's trains) and the bobbin wall of the float (4F); none is a picture of a real object",
+   "where": "4A, 4C, 4D, 4E, 4F"
+  },
+  {
+   "id": "R10",
+   "what": "The BNSF release page (Berkshire Hathaway / BNSF release of 3 Nov 2009) is a RECREATION showing only the published words \"it's an all-in wager on the economic future of the United States\" (QUOTES['bnsf']), the rest of the page grey rows; labelled RECREATION on screen",
+   "where": "4E"
+  },
+  {
+   "id": "R11",
+   "what": "THE SCOREBOARD: 61 pairs of 'threads' drawn from Berkshire's own table in the 2025 letter (the real yearly figures, one scale: Berkshire's per-share market value vs the S&P 500 with dividends, 1965-2025); the selvedge cells mark the 40 years Berkshire was ahead; the 132 bobbins vs 1 of the $1,000 comparison are COMPUTED FROM BERKSHIRE'S TABLE (labelled)",
+   "where": "5E"
+  },
+  {
+   "id": "R12",
+   "what": "Chapter 5's drawn symbols: bobbins that unwind (5A: Apple share counts from Berkshire's SEC 13F filings, ONE BOBBIN = 100 MILLION SHARES), a brass pressure gauge (5B: the $1 trillion close), a mechanical tally counter (5C: 26,352 checks of $1 million), a roster board with enamel name slats (5D: plain type; no photo of Greg Abel is used), a wooden ladder as a log scale of share prices (5F) and a plain painted plate with plain type (5F, line 75); none is a real object or document",
+   "where": "5A, 5B, 5C, 5D, 5F"
   }
  ]
 }

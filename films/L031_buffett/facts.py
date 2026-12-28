@@ -1034,6 +1034,182 @@ assert FLOAT_1990_EXACT_S == "$1,632 MILLION" and round(FLOAT[1990] / B, 1) == 1
 assert FLOAT[1990] > 1.6 * B
 
 
+
+# ======================================================================== STAGE 3 BLOCK (chapters IV-V, 28 Dec 2026)
+# Added by stage 3 below the stage-2 block (the MODEL BLOCK and the stage 1-2 asserts are untouched). Every figure is
+# computed from the blocks above or read from the research docstring (asserted against it, whitespace normalised).
+_DOCN = " ".join(_DOC.split())
+APPROX = "≈ "                                                   # Oswald has ≈
+
+# ---------------------------------------------------------------- IV GOING BIG (lines 46-58)
+# 4A GEICO's other half (1995) [BRK-1995] [BRK-1996]
+GEICO_OWNED_S = ("ALREADY OWNED", "ABOUT HALF, VIA GEICO'S BUYBACKS")      # "~50% by 1995 through GEICO's buybacks"
+assert 0.45 < GEICO_STAKE_1995 < 0.55 and "half of the company we didn't own" in _DOCN
+GEICO_OTHER_S = ("THE OTHER HALF", "AGREED IN 1995")
+assert GEICO_HALF_S == "$2.3 BILLION"
+GEICO_WHOLLY_S = "WHOLLY OWNED · " + GEICO_WHOLLY_OWNED.upper()           # "WHOLLY OWNED · 2 JAN 1996"
+assert GEICO_WHOLLY_S == "WHOLLY OWNED · 2 JAN 1996" and "wholly-owned subsidiary of Berkshire on January 2, 1996" in _DOCN
+SRC_GEICO95 = "BERKSHIRE HATHAWAY 1995 AND 1996 LETTERS"
+# 4B the float in 2000 on the $1 billion bobbin (UNIT_BILLION)
+FLOAT_BOB_2000 = FLOAT[2000] / B                                          # 27.871 bobbins (27.9)
+assert round(FLOAT_BOB_2000, 1) == 27.9 and FLOAT_2000_S == "$27.9 BILLION"
+FLOAT_JUMP = FLOAT[2000] / FLOAT[1990]                                    # 1990 -> 2000: 17.1x
+FLOAT_JUMP_S = f"×{FLOAT_JUMP:.0f} IN TEN YEARS · COMPUTED"               # "×17 IN TEN YEARS · COMPUTED"
+assert 17.0 < FLOAT_JUMP < 17.2 and FLOAT_JUMP_S == "×17 IN TEN YEARS · COMPUTED"
+FLOAT_BOB_2000_S = f"{FLOAT_BOB_2000:.1f} BOBBINS"                       # "27.9 BOBBINS"
+FLOAT_1990_BOB_S = f"{FLOAT_BOB[1990]:.1f} BOBBINS"                       # "1.6 BOBBINS"
+assert (FLOAT_BOB_2000_S, FLOAT_1990_BOB_S) == ("27.9 BOBBINS", "1.6 BOBBINS")
+SRC_FLOAT_2000 = "BERKSHIRE HATHAWAY 2014 LETTER (FLOAT TABLE)"
+# 4C THE BET (open loop B: chapter VI fills the racks) [BRK-2017]
+BET_MADE_S = BET["made"].upper()                                          # "19 DEC 2007"
+BET_YEARS_S = BET["years"]                                                # "2008-2017"
+assert (BET_MADE_S, BET_YEARS_S, BET_PRIZE_S) == ("19 DEC 2007", "2008-2017", "$1,000,000")
+PROTEGE_S = "PROTÉGÉ PARTNERS"                                            # the firm's name (the research writes Protege)
+assert "Protege Partners picked five funds-of-funds (200+ hedge funds)" in _DOCN
+BET_SIDES_S = (("INDEX FUND", "S&P 500 · ONE FUND"), ("5 FUNDS-OF-FUNDS", "200+ HEDGE FUNDS INSIDE"))
+BET_PICKED_S = "PICKED BY " + PROTEGE_S
+BET_CHARITY_S = "TO CHARITY"                                               # the prize went to the winning side's charity
+BET_LOOP_S = "THE RESULT: CHAPTER VI"
+# the racks' unit for chapter VI (stage 4 fills them): ONE BOBBIN = $100,000; $1M each way at the start
+BET_UNIT = 100_000
+UNIT_BET = "ONE BOBBIN = $100,000"
+BET_RACK = (6, 4)                                                         # pegs per rack: 6 across x 4 rows = 24
+BET_BOB = (bet_sp_end / BET_UNIT, bet_funds_end / BET_UNIT)               # 22.58 (index fund) vs 13.63 (funds' average)
+assert 22.5 < BET_BOB[0] < 22.6 and 13.6 < BET_BOB[1] < 13.7 and BET_RACK[0] * BET_RACK[1] >= BET_BOB[0]
+SRC_BET = "BERKSHIRE HATHAWAY 2017 LETTER · 24 FEB 2018"
+# 4D 2008 (the table's row) [BRK-2025]
+CRASH_SP_S, CRASH_BRK_S = f"−{-TABLE[2008][1]:.1f}%", f"−{-TABLE[2008][0]:.1f}%"   # "−37.0%", "−31.8%"
+assert (CRASH_SP_S, CRASH_BRK_S) == ("−37.0%", "−31.8%")
+CRASH_THIRD_S = "1/3"                                                     # the gauge's one-third tick ("nearly a third")
+assert -TABLE[2008][0] < 100 / 3 < -TABLE[2008][1]
+SRC_CRASH = "BERKSHIRE'S TABLE, 2025 LETTER · S&P 500 WITH DIVIDENDS"
+PHOTO_NYSE_S = ("THE NYSE FLOOR · AN EARLIER ARCHIVE PHOTO, NOT 2008", "PHOTO: BERNARD GOTFRYD · LIBRARY OF CONGRESS · CC0")
+# 4E BNSF [BRK-BNSF] [BRK-2025]
+BNSF_NAME = "BNSF"
+BNSF_DATE_S = BNSF["announced"].upper()                                   # "3 NOV 2009"
+BNSF_REST_S = f"THE {BNSF['pct_bought'] * 100:.1f}% NOT YET OWNED · ${BNSF['per_share']} A SHARE"   # "THE 77.4% ... $100 A SHARE"
+assert BNSF_REST_S == "THE 77.4% NOT YET OWNED · $100 A SHARE"
+BNSF_DEAL_S = APPROX + BNSF_S                                             # "≈ $44 BILLION"
+BNSF_DEBT_S = "INCL. " + usd_b(BNSF["debt"], 0) + " OF BNSF DEBT"         # "INCL. $10 BILLION OF BNSF DEBT"
+BNSF_BIGGEST_S = "LARGEST IN BERKSHIRE'S HISTORY"
+assert "largest acquisition in Berkshire Hathaway history" in _DOCN and BNSF_DEBT_S == "INCL. $10 BILLION OF BNSF DEBT"
+BNSF_BOB = (round(BNSF["investment"] / B), round(BNSF["debt"] / B))       # 34 cobalt + 10 grey = 44 bobbins
+assert BNSF_BOB == (34, 10) and sum(BNSF_BOB) == round(BNSF["deal_value"] / B) == 44
+BNSF_DIV_S = usd_b(BNSF["div_2025"])                                      # "$4.4 BILLION" (2025)
+BNSF_AVG_S = "5-YEAR AVERAGE " + usd_b(BNSF["div_avg5"])                  # "5-YEAR AVERAGE $4.1 BILLION"
+assert (BNSF_DIV_S, BNSF_AVG_S) == ("$4.4 BILLION", "5-YEAR AVERAGE $4.1 BILLION")
+BNSF_DIV_BOB = BNSF["div_2025"] / B                                       # 4.4 bobbins (the same scale)
+Q_BNSF = QUOTES["bnsf"][0]                                                # "it's an all-in wager on the economic future ..."
+SRC_BNSF = "BERKSHIRE HATHAWAY RELEASE · 3 NOV 2009"
+SRC_BNSF_DIV = "DIVIDENDS: BERKSHIRE HATHAWAY 2025 LETTER"
+# 4F Apple; the float in 2018 [BRK-2016] [BRK-2018] [BRK-2020] [SEC-13F] [BRK-AR23]
+APPLE_NAME = "APPLE"
+APPLE_START_S = APPLE["start"].upper()                                    # "LATE 2016"
+APPLE_BN_S = "1 BILLION+ SHARES BY JULY 2018"                             # "slightly more than one billion" (split-adjusted)
+APPLE_SPLIT_S = "SPLIT-ADJUSTED · 2020 LETTER"
+assert APPLE_13F["2018-06-30"] > 1 * B and "early July 2018" in APPLE["bn_shares_by"]
+APPLE_COST_DISP = APPROX + APPLE_COST_S                                   # "≈ $36 BILLION"
+APPLE_BOB = APPLE["ye2018"][1] / B                                        # 36.04 bobbins
+assert round(APPLE_BOB) == 36
+APPLE_COST_NOTE = "COST AT END-2018 · 2018 LETTER"
+FLOAT_BOB_2018 = FLOAT[2018] / B                                          # 123 bobbins
+assert round(FLOAT_BOB_2018) == 123 and FLOAT_2018_S == "$123 BILLION"
+SRC_FLOAT_2018 = "BERKSHIRE HATHAWAY 2023 ANNUAL REPORT"
+PHOTO_APPLE_S = ("APPLE'S FORMER HQ", "PHOTO: CHATANI · CC BY 2.0")
+
+# ---------------------------------------------------------------- V THE SCOREBOARD (lines 59-75)
+# 5A Apple at its peak, then sold [BRK-AR23] [SEC-13F]
+APPLE_2023_EXACT_S = usd_b(APPLE["value_ye2023"])                         # "$174.3 BILLION"
+APPLE_MULT_S = f"{APPROX}{apple_peak_mult:.1f}×"                          # "≈ 4.8×"
+assert APPLE_2023_EXACT_S == "$174.3 BILLION" and APPLE_MULT_S == "≈ 4.8×"
+APPLE_BARS = (APPLE["ye2018"][1] / B, APPLE["value_ye2023"] / B)          # 36.0 vs 174.3 on one scale
+APPLE_SH_UNIT = 100 * M
+UNIT_APPLE_SH = "ONE BOBBIN = 100 MILLION APPLE SHARES"
+APPLE_SH = (APPLE_13F["2023-09-30"], APPLE_13F["2024-09-30"])             # 915,560,382 -> 300,000,000
+APPLE_SH_BOB = tuple(v / APPLE_SH_UNIT for v in APPLE_SH)                 # 9.16 -> 3.00 bobbins
+APPLE_SH_S = (f"{APPLE_SH[0] / M:.1f} MILLION · 30 SEP 2023", f"{APPLE_SH[1] / M:.0f} MILLION · 30 SEP 2024")
+assert APPLE_SH_S == ("915.6 MILLION · 30 SEP 2023", "300 MILLION · 30 SEP 2024")
+APPLE_SOLD_S = f"−{apple_sold_2324 * 100:.0f}%"                           # "−67%"
+assert APPLE_SOLD_S == "−67%"
+SRC_13F = "SEC 13F FILINGS"
+# 5B the $1 trillion close [REU24] [CNBC26]
+T1_DATE_S = "28 AUG 2024"
+T1_S = "$1 TRILLION"
+T1_FIRST_S = "FIRST US COMPANY OUTSIDE OF TECH"                           # CNBC's words: "the first U.S. company outside of tech"
+assert "the first U.S. company outside of tech" in _DOCN and "closed above $1 trillion for the first time" in _DOCN
+T1_NOTE_S = "MARKET VALUE AT THE CLOSE"
+T1_CLOSE_S = "CLASS A CLOSE " + usd(PRICE["28 Aug 2024"][0], 2)           # "CLASS A CLOSE $696,502.02"
+assert T1_CLOSE_S == "CLASS A CLOSE $696,502.02" and 1.0 < mcap_aug2024 / T_ < 1.001
+T1_NOW_S = "18 DEC 2026: " + MCAP_S                                        # the 1B callback mark on the gauge
+SRC_T1 = "REUTERS AND CNBC · 28 AUG 2024"
+GAUGE_MAX_T = 1.25                                                        # the gauge's scale: $0 ... $1.25 trillion
+GAUGE_TICKS = [GAUGE_MAX_T * k / 5 for k in range(6)]                     # 0, 0.25, ... 1.25 ($ trillion)
+GAUGE_LABELS = [(v, f"${v:g}T" if v else "$0") for v in GAUGE_TICKS]      # "$0", "$0.25T" ... "$1.25T"
+assert [s_ for _, s_ in GAUGE_LABELS] == ["$0", "$0.25T", "$0.5T", "$0.75T", "$1T", "$1.25T"]
+T1_GHOST_S = "DASHED LINE: " + MCAP_S + " · " + MCAP_NOTE.split(" · ")[1]   # the 1B callback on the gauge
+assert T1_GHOST_S == "DASHED LINE: $1.2 TRILLION · AS OF 18 DEC 2026"
+assert mcap_aug2024 / T_ < MCAP / T_ < GAUGE_MAX_T
+# 5C the tax: 1C's plate returns [BRK-2024]
+TAX_PAYMENTS_S = "FOUR PAYMENTS TO THE IRS"
+assert "four payments to the IRS that totaled $26.8 billion" in _DOCN
+TAX_SHARE_S = f"ABOUT {TAX_2024_SHARE_OF_US:.0%} OF ALL US CORPORATE TAX"   # "ABOUT 5% OF ALL US CORPORATE TAX"
+assert TAX_SHARE_S == "ABOUT 5% OF ALL US CORPORATE TAX" and "about 5% of what all of corporate America paid" in _DOCN
+TAX_RECORD_S = "A US RECORD FOR ANY COMPANY"
+CHECKS_S = f"{CHECKS_2024:,}"                                             # "26,352"
+CHECKS_SUM_S = f"= ${checks_2024 / B:.2f} BILLION"                        # "= $26.35 BILLION"
+assert (CHECKS_S, CHECKS_SUM_S) == ("26,352", "= $26.35 BILLION")
+CHECK_RULE_S = (f"ONE CHECK = {usd_m(CHECK)} · EVERY {CHECK_EVERY_MIN} MINUTES", f"ALL OF 2024 ({DAYS_2024} DAYS)")
+assert CHECK_RULE_S == ("ONE CHECK = $1 MILLION · EVERY 20 MINUTES", "ALL OF 2024 (366 DAYS)")
+CHECK_FRAC = checks_2024 / TAX_2024                                       # 0.983 of the tax bill
+assert 0.98 < CHECK_FRAC < 0.99
+STILL_SHORT_S = "STILL SHORT"
+TAX_GAP_S = f"{usd_m(TAX_2024 - checks_2024)} SHORT · COMPUTED"           # "$448 MILLION SHORT · COMPUTED"
+assert TAX_GAP_S == "$448 MILLION SHORT · COMPUTED"
+PHOTO_TREASURY_S = ("THE US TREASURY BUILDING", "PHOTO: SUPERMAC1961 · CC BY 2.0")
+# 5D the handover [BRK-PR-0505-25] [REU26] [BRK-2025]
+HANDOVER_S = ("3 MAY 2025 · THE ANNUAL MEETING", "4 MAY 2025 · THE BOARD VOTES")
+assert [d for d, *_ in SUCCESSION[:2]] == ["3 May 2025", "4 May 2025"]
+ROSTER_OLD_S = ("WARREN E. BUFFETT", "CEO UNTIL 31 DEC 2025")
+ROSTER_NEW_S = ("GREG ABEL", "CEO FROM 1 JAN 2026")
+assert SUCCESSION[3][0] == "31 Dec 2025" and SUCCESSION[4][0] == "1 Jan 2026"
+SRC_PR0505 = "BERKSHIRE HATHAWAY RELEASE · 5 MAY 2025"
+# 5E THE SCOREBOARD: Berkshire's own table (61 rows) [BRK-2025]
+TABLE_YEARS_S = f"{min(TABLE)}-{max(TABLE)}"                              # "1965-2025"
+assert TABLE_YEARS_S == "1965-2025" and len(TABLE) == 61
+SCORE_HEAD_S = "BERKSHIRE'S OWN TABLE · " + TABLE_YEARS_S
+SCORE_KEY_S = ("BERKSHIRE · PER-SHARE MARKET VALUE", "S&P 500 · WITH DIVIDENDS")
+OVERALL_ROUND_S = (f"{APPROX}{OVERALL_BRK_PCT / 1e6:.0f},000,000%", f"{APPROX}{OVERALL_SP_PCT / 1e3:.0f},000%")
+assert OVERALL_ROUND_S == ("≈ 6,000,000%", "≈ 46,000%")                   # "about six million ... forty-six thousand"
+OVERALL_EXACT_S = f"THE TABLE: {OVERALL_S[0]} VS {OVERALL_S[1]} · 1964-2025"
+THOUSAND_DISP = (APPROX + "$61 MILLION", APPROX + "$462,000")
+assert round(thousand_brk / M) == 61 and round(thousand_sp, -3) == 462_000
+THOUSAND_UNIT_S = "ONE BOBBIN " + APPROX + "$462,000"                     # the index's result = one bobbin
+THOUSAND_BOB = round(thousand_ratio)                                      # 132 bobbins vs 1
+assert THOUSAND_BOB == 132
+THOUSAND_RATIO_S = f"ONE SCALE, {THOUSAND_BOB} TO 1 · " + COMPUTED_TABLE
+THOUSAND_HEAD_S = "$1,000 IN THE TABLE, 1965-2025"
+BEAT_S = f"{years_beat} OF {len(TABLE)} YEARS AHEAD"                       # "40 OF 61 YEARS AHEAD"
+assert BEAT_S == "40 OF 61 YEARS AHEAD"
+WORST_S = {y: f"{y}: −{-TABLE[y][0]:.1f}%" for y in (1974, 2008)}         # "1974: −48.7%", "2008: −31.8%"
+assert WORST_S == {1974: "1974: −48.7%", 2008: "2008: −31.8%"} and 0.45 < -TABLE[1974][0] / 100 < 0.5   # "almost half"
+CAGR_LABEL_S = ("A YEAR · BERKSHIRE", "A YEAR · S&P 500")
+# 5F the Class A share; the succession; line 75 (plain type only: DIED_S, SRC_PR1201)
+LADDER_POINTS = ((FIRST_BUY_PRICE, PRICE_1962_S, "DEC 1962 · HIS FIRST BUY"), (PRICE_NOW, PRICE_NOW_S, "CLOSE, 18 DEC 2026"))
+LADDER_RUNGS = [10 ** k for k in range(0, 7)]                             # $1 ... $1,000,000: each rung x10
+assert LADDER_RUNGS[0] < FIRST_BUY_PRICE < LADDER_RUNGS[1] and LADDER_RUNGS[5] < PRICE_NOW < LADDER_RUNGS[6]
+LADDER_RUNG_S = ["$1", "$10", "$100", "$1,000", "$10,000", "$100,000", "$1,000,000"]
+assert LADDER_RUNG_S == [usd(v) for v in LADDER_RUNGS]
+LADDER_RUNG_SHORT = ["$1", "$10", "$100", "$1K", "$10K", "$100K", "$1M"]  # the rung labels on screen (K = thousand)
+assert [float(r_[1:].replace("K", "e3").replace("M", "e6")) for r_ in LADDER_RUNG_SHORT] == LADDER_RUNGS
+LADDER_NOTE_S = "LOG SCALE · EACH RUNG = ×10"
+PRICE_MULT_DISP = "×" + f"{price_mult_1962:,.0f}" + " · COMPUTED"         # "×115,098 · COMPUTED"
+assert PRICE_MULT_DISP == "×115,098 · COMPUTED" and PRICE_MULT_S == "115,098×"
+EMERITUS_S = ("18 SEP 2026", "CHAIRMAN EMERITUS", "HOWARD G. BUFFETT, CHAIRMAN")
+assert SUCCESSION[6][0] == "18 Sep 2026" and "Howard G. Buffett Chairman" in SUCCESSION[6][1]
+SRC_PR0918 = "BERKSHIRE HATHAWAY RELEASE · 18 SEP 2026"
+DIED_PLATE_S = tuple(DIED_S.split(" · "))                                 # ("1 DEC 2026", "AGED 96"): plain type only
+assert DIED_PLATE_S == ("1 DEC 2026", "AGED 96") and SRC_PR1201 == "BERKSHIRE HATHAWAY RELEASE · 1 DEC 2026"
+
 if __name__ == "__main__":
     print("L031 facts OK.", MCAP_CALC)
     print("1A:", GAP_S, AGREED_S, OFFERED_S, MCAP_S, "| 1E:", BOB_1962, "| 1F:", STAKE_S, AGE_S)
@@ -1041,3 +1217,6 @@ if __name__ == "__main__":
           PRICE_MULT_S, "| died", DIED_S)
     print("stage 2: line 73", PRICE_FLOOR_S, "| II", STRUGGLE_S, MISTAKE_2010_S, NICO_S, NICO_MIN_S, CONTRACT_S, FLOAT_BOB,
           DOUBLED_S, "| III", UNIT_SEES, SEES_BOB_S, SEES_MULT_S, GEICO_1951_S, GEICO_1980_PCT_S, COKE_PCT_COST_S, PASSED_S)
+    print("stage 3: IV", GEICO_WHOLLY_S, FLOAT_JUMP_S, BET_MADE_S, BET_BOB, CRASH_SP_S, CRASH_BRK_S, BNSF_DEAL_S, BNSF_BOB,
+          BNSF_DIV_S, APPLE_COST_DISP, FLOAT_2018_S, "| V", APPLE_MULT_S, APPLE_SH_S, APPLE_SOLD_S, T1_CLOSE_S, CHECKS_S,
+          CHECKS_SUM_S, TAX_GAP_S, OVERALL_ROUND_S, THOUSAND_DISP, THOUSAND_BOB, BEAT_S, WORST_S, PRICE_MULT_DISP, DIED_PLATE_S)
