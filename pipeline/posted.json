@@ -3264,5 +3264,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "172_us_64_percent_world_stocks",
+    "video_id": "-4QHsGu1LJU",
+    "url": "https://youtu.be/-4QHsGu1LJU",
+    "title": "How Much of the World Stock Market Is American? 64.66%",
+    "uploaded_at": "2026-12-28T18:39:31Z",
+    "publish_at": "2027-01-18T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
