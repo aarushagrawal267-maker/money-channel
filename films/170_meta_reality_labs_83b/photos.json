@@ -1,0 +1,18 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Facebook HQ sign, 1 Hacker Way, Menlo Park (the old name, before the 2021 rename)",
+   "kind": "photo",
+   "file": "P01_facebook_hq_sign_menlo_park.jpg",
+   "asset": "facebook_hq_sign_menlo_park",
+   "credit": "Anthony Quintano",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/22882274@N04/34183499176",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

@@ -1,0 +1,8 @@
+Fonts used by 170_meta_reality_labs_83b (all free to use in video):
+fig.ttf: Space Grotesk, wght 700 static instance (Copyright 2020 The Space Grotesk Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf (the question, hero figures, headings)
+lab.ttf: Space Grotesk, wght 600 static instance of the same file and licence (labels)
+labm.ttf: Space Grotesk, wght 500 static instance of the same file and licence (sub-labels)
+monob.ttf: JetBrains Mono, wght 700 static instance (Copyright 2020 The JetBrains Mono Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf (viewport readouts, tower values)
+mono.ttf: JetBrains Mono, wght 500 static instance of the same file and licence (sources, notes, the fixed lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

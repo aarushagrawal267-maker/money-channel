@@ -1,0 +1,134 @@
+{
+  "total_duration": 42.838,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$83.6 billion: Meta's metaverse losses since 2020.",
+      "vo": "Eighty-three point six billion dollars: Meta's metaverse losses since twenty twenty.",
+      "start": 0.3,
+      "end": 4.785,
+      "duration": 4.485
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "$19.2 billion of it in 2025 alone.",
+      "vo": "Nineteen point two billion of it in twenty twenty-five alone.",
+      "start": 4.905,
+      "end": 7.547,
+      "duration": 2.642
+    },
+    {
+      "id": 3,
+      "scene": "T02_towers",
+      "caption": "In 2020, its Reality Labs unit lost $6.6 billion.",
+      "vo": "In twenty twenty, its Reality Labs unit lost six point six billion.",
+      "start": 7.947,
+      "end": 11.452,
+      "duration": 3.505
+    },
+    {
+      "id": 4,
+      "scene": "T02_towers",
+      "caption": "In 2021, Facebook renamed itself Meta, betting on virtual reality.",
+      "vo": "In twenty twenty-one, Facebook renamed itself Meta, betting on virtual reality.",
+      "start": 11.572,
+      "end": 16.138,
+      "duration": 4.565
+    },
+    {
+      "id": 5,
+      "scene": "T02_towers",
+      "caption": "The losses grew every year.",
+      "vo": "The losses grew every year.",
+      "start": 16.258,
+      "end": 17.816,
+      "duration": 1.559
+    },
+    {
+      "id": 6,
+      "scene": "T02_towers",
+      "caption": "One block per billion, they stack up to 83.6.",
+      "vo": "One block per billion, they stack up to eighty-three point six.",
+      "start": 17.936,
+      "end": 21.04,
+      "duration": 3.103
+    },
+    {
+      "id": 7,
+      "scene": "T03_twist",
+      "caption": "Its revenue in 2025? Just $2.2 billion.",
+      "vo": "Its revenue in twenty twenty-five? Just two point two billion.",
+      "start": 21.44,
+      "end": 24.687,
+      "duration": 3.247
+    },
+    {
+      "id": 8,
+      "scene": "T03_twist",
+      "caption": "So who pays for it?",
+      "vo": "So who pays for it?",
+      "start": 24.837,
+      "end": 26.016,
+      "duration": 1.179
+    },
+    {
+      "id": 9,
+      "scene": "T03_twist",
+      "caption": "Ads on Facebook, Instagram and WhatsApp.",
+      "vo": "Ads on Facebook, Instagram and WhatsApp.",
+      "start": 26.116,
+      "end": 28.371,
+      "duration": 2.255
+    },
+    {
+      "id": 10,
+      "scene": "T03_twist",
+      "caption": "Meta still made $60.5 billion of profit in 2025.",
+      "vo": "Meta still made sixty point five billion dollars of profit in twenty twenty-five.",
+      "start": 28.491,
+      "end": 32.354,
+      "duration": 3.863
+    },
+    {
+      "id": 11,
+      "scene": "T03_twist",
+      "caption": "And it expects similar losses in 2026.",
+      "vo": "And it expects similar losses in twenty twenty-six.",
+      "start": 32.474,
+      "end": 35.0,
+      "duration": 2.526
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Only a business with a cash machine can afford this.",
+      "vo": "Only a business with a cash machine can afford this.",
+      "start": 35.4,
+      "end": 37.633,
+      "duration": 2.233
+    },
+    {
+      "id": 13,
+      "scene": "T04_lesson",
+      "caption": "Everyone else should test small first.",
+      "vo": "Everyone else should test small first.",
+      "start": 37.753,
+      "end": 39.427,
+      "duration": 1.673
+    },
+    {
+      "id": 14,
+      "scene": "T04_lesson",
+      "caption": "So what has the metaverse cost Meta?",
+      "vo": "So what has the metaverse cost Meta?",
+      "start": 39.577,
+      "end": 41.638,
+      "duration": 2.061
+    }
+  ]
+}

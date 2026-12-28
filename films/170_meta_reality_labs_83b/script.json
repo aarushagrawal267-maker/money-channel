@@ -1,0 +1,153 @@
+{
+ "title": "How Much Has Meta Lost on the Metaverse? $83.6 Billion",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$83.6 billion: Meta's metaverse losses since 2020.",
+     "spoken": "Eighty-three point six billion dollars: Meta's metaverse losses since twenty twenty.",
+     "hero": "frame 0, THE VIEWPORT AFTER HOURS: a graphite 3D-modelling viewport, isometric grid floor; HOW MUCH HAS META / LOST ON THE / METAVERSE? in white grotesk; $83.6 BILLION in loss red (flares on 'Eighty-three'); a clay VR headset model selected in orange",
+     "typed": "HOW MUCH · HAS META · LOST ON THE · METAVERSE? · $83.6 · BILLION · REALITY LABS LOSSES · 2020–2025",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "$19.2 billion of it in 2025 alone.",
+     "spoken": "Nineteen point two billion of it in twenty twenty-five alone.",
+     "hero": "down to the tower field: the 2025 tower of 19.19 red blocks drops in block by block (1 block = $1 billion), the other five years still dashed wireframes; $19.2B IN 2025 ALONE on 'Nineteen'",
+     "typed": "$19.2B IN 2025 ALONE · $19.19B · 2025 · 1 BLOCK = $1 BILLION",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_towers",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In 2020, its Reality Labs unit lost $6.6 billion.",
+     "spoken": "In twenty twenty, its Reality Labs unit lost six point six billion.",
+     "hero": "whip left to 2020: REALITY LABS / OPERATING LOSS EACH YEAR; the 2020 tower builds 6.62 blocks on 'six point six'; $6.62B",
+     "typed": "REALITY LABS · OPERATING LOSS EACH YEAR · 2020 · $6.62B · META ANNUAL RESULTS, FY2020–FY2025",
+     "gap_after": 0.12
+    },
+    {
+     "id": 4,
+     "text": "In 2021, Facebook renamed itself Meta, betting on virtual reality.",
+     "spoken": "In twenty twenty-one, Facebook renamed itself Meta, betting on virtual reality.",
+     "hero": "the Facebook HQ sign photo pinned as a reference image above the towers; FACEBOOK → META, RENAMED OCT 28, 2021 on 'renamed'; the 2021 tower builds 10.19 blocks",
+     "typed": "FACEBOOK · → META · RENAMED OCT 28, 2021 · 2021 · $10.19B · FACEBOOK HQ SIGN, MENLO PARK · PHOTO: ANTHONY QUINTANO / CC BY 2.0",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "The losses grew every year.",
+     "spoken": "The losses grew every year.",
+     "hero": "the camera sweeps right as 2022, 2023, 2024 build (13.72, 16.12, 17.73) and 2025 flashes",
+     "typed": "2022 $13.72B · 2023 $16.12B · 2024 $17.73B",
+     "gap_after": 0.12
+    },
+    {
+     "id": 6,
+     "text": "One block per billion, they stack up to 83.6.",
+     "spoken": "One block per billion, they stack up to eighty-three point six.",
+     "hero": "pull back to all six towers (83.6 blocks at true scale); $83.6 BILLION, 6 YEARS · 83.6 BLOCKS · 2020-2025 on 'eighty-three'",
+     "typed": "1 BLOCK = $1 BILLION · $83.6 · BILLION · 6 YEARS · 83.6 BLOCKS · 2020–2025",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_twist",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Its revenue in 2025? Just $2.2 billion.",
+     "spoken": "Its revenue in twenty twenty-five? Just two point two billion.",
+     "hero": "push in on 2025: a cyan tower of 2.21 blocks rises in front of the 19.19 red ones on 'two point two'; REVENUE 2025 $2.2B vs LOSS 2025",
+     "typed": "$2.2B · REVENUE 2025 · LOSS 2025",
+     "gap_after": 0.15
+    },
+    {
+     "id": 8,
+     "text": "So who pays for it?",
+     "spoken": "So who pays for it?",
+     "hero": "whip right to a new field: WHO COVERS THE BILL? typed as a viewport label",
+     "typed": "WHO COVERS · THE BILL?",
+     "gap_after": 0.1
+    },
+    {
+     "id": 9,
+     "text": "Ads on Facebook, Instagram and WhatsApp.",
+     "spoken": "Ads on Facebook, Instagram and WhatsApp.",
+     "hero": "three graphite app slabs pop in on each name (FACEBOOK, INSTAGRAM, WHATSAPP typed, no logos); ADS, $196.2B, 97.6% OF META'S REVENUE, FY2025; green blocks stream down from them",
+     "typed": "FACEBOOK · INSTAGRAM · WHATSAPP · ADS · $196.2B · 97.6% OF META'S REVENUE · FY2025",
+     "gap_after": 0.12
+    },
+    {
+     "id": 10,
+     "text": "Meta still made $60.5 billion of profit in 2025.",
+     "spoken": "Meta still made sixty point five billion dollars of profit in twenty twenty-five.",
+     "hero": "TRUE SCALE: a green wall of 60.46 blocks (five wide) builds beside the red wall of 19.19; $60.5 BILLION on 'sixty'; NET INCOME $60.46B FY2025",
+     "typed": "$60.5 BILLION · META'S PROFIT, 2025 · NET INCOME $60.46B · FY2025 · $19.2B · REALITY LABS · LOSS, 2025 · 1 BLOCK = $1 BILLION",
+     "gap_after": 0.12
+    },
+    {
+     "id": 11,
+     "text": "And it expects similar losses in 2026.",
+     "spoken": "And it expects similar losses in twenty twenty-six.",
+     "hero": "a dashed wireframe wall the size of the red one appears beside it: 2026?, LOSSES 'SIMILAR TO 2025 LEVELS', META OUTLOOK JAN 28, 2026",
+     "typed": "2026? · “SIMILAR TO · 2025 LEVELS” · META, JAN 28, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Only a business with a cash machine can afford this.",
+     "spoken": "Only a business with a cash machine can afford this.",
+     "hero": "pull back over both walls: THE LESSON, BETS THIS BIG / NEED A / CASH MACHINE",
+     "typed": "THE LESSON · BETS THIS BIG · NEED A · CASH MACHINE",
+     "gap_after": 0.12
+    },
+    {
+     "id": 13,
+     "text": "Everyone else should test small first.",
+     "spoken": "Everyone else should test small first.",
+     "hero": "one small clay block, selected in orange with a move gizmo: EVERYONE ELSE: START WITH / A SMALL TEST",
+     "typed": "EVERYONE ELSE: · START WITH · A SMALL TEST",
+     "gap_after": 0.15
+    },
+    {
+     "id": 14,
+     "text": "So what has the metaverse cost Meta?",
+     "spoken": "So what has the metaverse cost Meta?",
+     "hero": "pull back over the whole viewport and glide back into the frame-0 hook (the loop into line 1: '$83.6 billion')",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$83.6 billion: Meta's metaverse losses since 2020: sum of Reality Labs income (loss) from operations 2020-2025, $6,623M + $10,193M + $13,717M + $16,120M + $17,729M + $19,193M = $83,575M = $83.6B (asserted in facts.py). Sources: Meta: Meta Reports Fourth Quarter and Full Year 2021 Results (2 Feb 2022) https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-Fourth-Quarter-and-Full-Year-2021-Results/default.aspx; Meta: Meta Reports Fourth Quarter and Full Year 2022 Results (1 Feb 2023) https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Fourth-Quarter-and-Full-Year-2022-Results/default.aspx; Meta: Meta Reports Fourth Quarter and Full Year 2023 Results; Initiates Quarterly Dividend (1 Feb 2024) https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx; Meta: Meta Reports Fourth Quarter and Full Year 2024 Results (29 Jan 2025) https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/default.aspx; Meta: Meta Reports Fourth Quarter and Full Year 2025 Results (28 Jan 2026) https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx.",
+  "$19.2 billion of it in 2025 alone: Meta: Meta Reports Fourth Quarter and Full Year 2025 Results (28 Jan 2026): Reality Labs loss from operations FY2025 $(19,193)M. https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "In 2020, its Reality Labs unit lost $6.6 billion: Meta: Meta Reports Fourth Quarter and Full Year 2021 Results (2 Feb 2022): Reality Labs loss from operations FY2020 $(6,623)M (segment reporting began with Q4 2021, with 2020 comparatives). https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-Fourth-Quarter-and-Full-Year-2021-Results/default.aspx",
+  "In 2021, Facebook renamed itself Meta, betting on virtual reality: Meta Newsroom: Introducing Meta: A Social Technology Company (28 Oct 2021): the company brand becomes Meta, to 'bring the metaverse to life'. 2021 tower: FY2021 loss $(10,193)M (Meta: Meta Reports Fourth Quarter and Full Year 2022 Results, 1 Feb 2023). https://about.fb.com/news/2021/10/facebook-company-is-now-meta/ Photo: Facebook HQ sign, 1 Hacker Way, Menlo Park, by Anthony Quintano, CC BY 2.0.",
+  "The losses grew every year: FY2022 $(13,717)M (Meta: Meta Reports Fourth Quarter and Full Year 2023 Results; Initiates Quarterly Dividend, 1 Feb 2024), FY2023 $(16,120)M and FY2024 $(17,729)M (Meta: Meta Reports Fourth Quarter and Full Year 2024 Results, 29 Jan 2025), FY2025 $(19,193)M (Meta: Meta Reports Fourth Quarter and Full Year 2025 Results); each larger than the year before (asserted).",
+  "One block per billion, they stack up to 83.6: scale device, 1 block = $1 billion; the six towers hold 83.575 blocks (exact heights); labels to two decimals add up to 83.57 = $83.6B (asserted).",
+  "Its revenue in 2025? Just $2.2 billion: Meta: Meta Reports Fourth Quarter and Full Year 2025 Results (28 Jan 2026): Reality Labs revenue FY2025 $2,207M (2024: $2,146M). https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "So who pays for it?: question, no figure.",
+  "Ads on Facebook, Instagram and WhatsApp: Meta: Meta Reports Fourth Quarter and Full Year 2025 Results (28 Jan 2026): advertising revenue FY2025 $196,175M of total revenue $200,966M = 97.6% (asserted); Family of Apps revenue $198,759M. https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "Meta still made $60.5 billion of profit in 2025: Meta: Meta Reports Fourth Quarter and Full Year 2025 Results (28 Jan 2026): net income FY2025 $60,458M (after the Reality Labs loss). Green wall 60.458 blocks vs red wall 19.193 blocks (asserted). https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "And it expects similar losses in 2026: Meta: Meta Reports Fourth Quarter and Full Year 2025 Results (28 Jan 2026), CFO outlook: 2026 total expenses $162-169 billion, 'with Reality Labs operating losses remaining similar to 2025 levels'. https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "Only a business with a cash machine can afford this: lesson (opinion), drawn from the figures above: Family of Apps income from operations FY2025 $102,469M (Meta: Meta Reports Fourth Quarter and Full Year 2025 Results) covered the $19,193M Reality Labs loss.",
+  "Everyone else should test small first: lesson (general advice, no figure).",
+  "So what has the metaverse cost Meta?: loops into line 1 ($83.6 billion)."
+ ]
+}
