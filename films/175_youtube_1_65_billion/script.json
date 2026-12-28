@@ -1,0 +1,144 @@
+{
+ "title": "Google Bought YouTube for $1.65B. Now It Makes $60B a Year",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$1.65 billion: what Google paid for YouTube in 2006.",
+     "spoken": "One point six five billion dollars: what Google paid for YouTube in two thousand six.",
+     "hero": "frame 0, THE BOX OFFICE AFTER THE LAST SHOW: a backlit cinema letterboard over a black terrazzo counter: GOOGLE PAID / $1.65B (red letters) / FOR YOUTUBE · OCT 2006 / 2025: $??B; below it, on a brass ticket tray, the price at true scale (1 ticket = $1 billion): one yellow admission ticket and 65% of a second, torn",
+     "typed": "GOOGLE PAID · $1.65B · FOR YOUTUBE · OCT 2006 · 2025: $??B · 1 TICKET = $1 BILLION · THE PRICE: 1.65 TICKETS · IN STOCK · OCT 2006",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "In 2025, YouTube brought in over $60 billion.",
+     "spoken": "In twenty twenty-five, YouTube brought in over sixty billion dollars.",
+     "hero": "the board's last row lands 2025: $60B+ on 'sixty'; a roll of red tickets unspools below the tray into 6 strips of 10 = 60 tickets beside the 1.65 yellow ones; the camera pulls back to show both",
+     "typed": "2025: $60B+ · REVENUE, ADS + SUBSCRIPTIONS · 2025: 60 TICKETS AND MORE · ALPHABET RESULTS · FEB 2026",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T02_bet",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Back then, it wasn't even two years old,",
+     "spoken": "Back then, it wasn't even two years old,",
+     "hero": "down the counter: two cream admission stubs, FOUNDED FEB 2005 and SOLD TO GOOGLE OCT 2006, a grease pencil bracket between them: UNDER 2 YEARS OLD",
+     "typed": "FOUNDED · FEB 2005 · SOLD TO GOOGLE · OCT 2006 · UNDER 2 YEARS OLD",
+     "gap_after": 0.2
+    },
+    {
+     "id": 4,
+     "text": "with over 100 million video views a day,",
+     "spoken": "with over a hundred million video views a day,",
+     "hero": "a programme card: 100 MILLION+ / VIDEO VIEWS EVERY DAY (Google's release, Oct 9, 2006)",
+     "typed": "100 MILLION+ · VIDEO VIEWS EVERY DAY · GOOGLE PRESS RELEASE · OCT 9, 2006",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "no profits, and plenty of copyright worries.",
+     "spoken": "no profits, and plenty of copyright worries.",
+     "hero": "two ticket-stock slips: NO PROFITS ('the never-profitable video site', Fortune) and COPYRIGHT WORRIES ('countless lawsuits', the doubters in CBC News), each struck with a red rubber stamp",
+     "typed": "NO PROFITS · “THE NEVER-PROFITABLE VIDEO SITE” · FORTUNE · OCT 9, 2006 · COPYRIGHT WORRIES · “COUNTLESS LAWSUITS” · THE DOUBTERS' FEAR · CBC NEWS · OCT 10, 2006",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "Google paid in stock. Its biggest deal yet.",
+     "spoken": "Google paid in stock. Its biggest deal yet.",
+     "hero": "whip right: a card $1.65B / IN GOOGLE STOCK, a red STOCK-FOR-STOCK stamp on 'stock'; GOOGLE'S LARGEST DEAL SO FAR / IN ITS 8-YEAR HISTORY on 'biggest' (Betanews)",
+     "typed": "$1.65B · IN GOOGLE STOCK · STOCK-FOR-STOCK · GOOGLE'S LARGEST DEAL SO FAR · IN ITS 8-YEAR HISTORY · BETANEWS · OCT 9, 2006",
+     "gap_after": 0.35
+    },
+    {
+     "id": 7,
+     "text": "Critics asked if Google had overpaid.",
+     "spoken": "Critics asked if Google had overpaid.",
+     "hero": "up to two quote cards (words really written, credited): Mark Cuban's 'Would Google be crazy to buy YouTube. No doubt about it.' and CBC's 'Is $1.65-billion too much for the company?'",
+     "typed": "OVERPAID? · “WOULD GOOGLE BE CRAZY · TO BUY YOUTUBE. · NO DOUBT ABOUT IT.” · MARK CUBAN, OCT 2006 · QUOTED BY CBC NEWS · “IS $1.65-BILLION · TOO MUCH FOR · THE COMPANY?” · CBC NEWS · OCT 10, 2006",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T03_now",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Now, YouTube brings in that much about every ten days.",
+     "spoken": "Now, YouTube brings in that much about every ten days.",
+     "hero": "whip back to the 60 red tickets (= the 365 days of 2025): a grease pencil bracket over the first 1.65 tickets: ≈ 10 DAYS on 'ten'",
+     "typed": "60 TICKETS = 365 DAYS OF 2025 · ≈ 10 DAYS · $60B+ ÷ 365 = $164M+ A DAY",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "That's over 36 times the price, in one year.",
+     "spoken": "That's over thirty-six times the price, in one year.",
+     "hero": "the strip is marked off in lots of 1.65 tickets: 36 alternating bands with a little left over; OVER 36× on 'thirty-six'",
+     "typed": "OVER 36× · THE PRICE, IN 2025 ALONE · $60B ÷ $1.65B = 36.4 · NOMINAL DOLLARS, NOT ADJUSTED FOR INFLATION",
+     "gap_after": 0.55
+    },
+    {
+     "id": 10,
+     "text": "And the Short you're watching is part of it.",
+     "spoken": "And the Short you're watching is part of it.",
+     "hero": "a cream admission ticket ADMIT ONE / THIS SHORT slides onto the red strip: YOU ARE PART OF IT",
+     "typed": "ADMIT ONE · THIS SHORT · YOU ARE PART OF IT",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Google wasn't buying profits. It was buying a habit.",
+     "spoken": "Google wasn't buying profits. It was buying a habit.",
+     "hero": "up to the second letterboard: GOOGLE BOUGHT / A ?????, (red question marks) / NOT A BUSINESS on 'profits'; the question marks become A HABIT, on 'habit'",
+     "typed": "GOOGLE BOUGHT · A HABIT, · NOT A BUSINESS · A ?????,",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "Count the habit, not just this year's profit.",
+     "spoken": "Count the habit, not just this year's profit.",
+     "hero": "a programme card under the board, YOUTUBE IN 2006: PROFIT / NONE (struck through on 'profit') beside HABIT / 100M+ VIEWS A DAY (circled on 'habit'); A WAY OF THINKING, NOT FINANCIAL ADVICE",
+     "typed": "YOUTUBE IN 2006 · PROFIT · NONE · HABIT · 100M+ VIEWS A DAY · A WAY OF THINKING, NOT FINANCIAL ADVICE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "Back then, that habit cost...",
+     "spoken": "Back then, that habit cost",
+     "hero": "the camera glides left along the counter back to the first letterboard and the 1.65 yellow tickets (the loop into line 1: '$1.65 billion')",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$1.65 billion: what Google paid for YouTube in 2006: Google press release: Google To Acquire YouTube for $1.65 Billion in Stock (SEC Form 8-K, Exhibit 99.1) (Oct 9, 2006): https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm: 'Google To Acquire YouTube for $1.65 Billion in Stock' ... 'for $1.65 billion in a stock-for-stock transaction' (announced Oct 9, 2006). On screen 1 ticket = $1 billion: 1 whole yellow ticket + 65% of a second.",
+  "In 2025, YouTube brought in over $60 billion: Alphabet press release: Alphabet Announces Fourth Quarter and Fiscal Year 2025 Results (SEC Form 8-K, Exhibit 99.1) (Feb 4, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/googexhibit991q42025.htm: 'YouTube revenue across ads and subscriptions exceeded $60 billion for the full year 2025.' Also Sundar Pichai: Q4 earnings call: Remarks from our CEO (blog.google) (Feb 4, 2026): https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/: 'YouTube's annual revenues surpassed $60 billion across ads and subscriptions.' Revenue, not profit (YouTube's profit is not disclosed). 60 red tickets (and more).",
+  "Back then, it wasn't even two years old: Google press release: Google To Acquire YouTube for $1.65 Billion in Stock (SEC Form 8-K, Exhibit 99.1) (Oct 9, 2006): https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm: 'Founded in February 2005'; deal announced Oct 9, 2006: at most 20 months (asserted < 24).",
+  "with over 100 million video views a day: Google press release: Google To Acquire YouTube for $1.65 Billion in Stock (SEC Form 8-K, Exhibit 99.1) (Oct 9, 2006): https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm: 'YouTube currently delivers more than 100 million video views every day with 65,000 new videos uploaded daily'.",
+  "no profits, and plenty of copyright worries: Fortune (Jon Fortt): Cost of failure for Google Video: $1.65 billion (Oct 9, 2006): https://fortune.com/2006/10/09/cost-of-failure-for-google-video-1-65-billion/: 'YouTube, the never-profitable video site'. CBC News: Google and YouTube (background) (Oct 10, 2006): https://www.cbc.ca/news2/background/internet/google-youtube.html: doubters 'say it has opened the door to countless lawsuits over materials owned by major entertainment companies.'",
+  "Google paid in stock. Its biggest deal yet: Google press release: Google To Acquire YouTube for $1.65 Billion in Stock (SEC Form 8-K, Exhibit 99.1) (Oct 9, 2006): https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm: 'stock-for-stock transaction'. Betanews (Nate Mook): Google Buys YouTube for $1.65 Billion (Oct 9, 2006): https://betanews.com/article/google-buys-youtube-for-1-65-billion/: 'The deal marks the largest acquisition for Google in the company's eight-year history.' (The lead's NPR transcript 6227759 says the same but npr.org refused this machine.)",
+  "Critics asked if Google had overpaid: CBC News: Google and YouTube (background) (Oct 10, 2006): https://www.cbc.ca/news2/background/internet/google-youtube.html: Mark Cuban 'Would Google be crazy to buy YouTube. No doubt about it.' (written the week before, as rumours circulated); CBC: 'So is $1.65-billion too much for the company?'. Fortune (Jon Fortt): Cost of failure for Google Video: $1.65 billion (Oct 9, 2006): https://fortune.com/2006/10/09/cost-of-failure-for-google-video-1-65-billion/: 'the question of whether YouTube ... is actually worth $1.65 billion'. Quotes shown word for word.",
+  "Now, YouTube brings in that much about every ten days: computed from Alphabet press release: Alphabet Announces Fourth Quarter and Fiscal Year 2025 Results (SEC Form 8-K, Exhibit 99.1) (Feb 4, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/googexhibit991q42025.htm: 365 x $1.65B / $60B = 10.04 days (revenue was more than $60B, so slightly fewer); $60B / 365 = $164.4M a day (shown $164M+). 'Now' = the latest full year, 2025, labelled on screen.",
+  "That's over 36 times the price, in one year: $60B / $1.65B = 36.36 (asserted; revenue exceeded $60B); nominal dollars, not adjusted for inflation (said on screen).",
+  "And the Short you're watching is part of it: YouTube Shorts run on YouTube, whose ads and subscriptions make up the revenue in (5). No figure.",
+  "Google wasn't buying profits. It was buying a habit: the lesson (opinion). Profits: Fortune (Jon Fortt): Cost of failure for Google Video: $1.65 billion (Oct 9, 2006): https://fortune.com/2006/10/09/cost-of-failure-for-google-video-1-65-billion/ 'never-profitable'. Habit: 100 million views a day (1). The narrator speaks for no one.",
+  "Count the habit, not just this year's profit: the lesson, a way of thinking; not financial advice (on screen).",
+  "Back then, that habit cost...: loops into line 1 ('$1.65 billion: what Google paid for YouTube in 2006')."
+ ]
+}

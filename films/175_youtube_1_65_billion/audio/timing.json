@@ -1,0 +1,125 @@
+{
+  "total_duration": 39.32,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$1.65 billion: what Google paid for YouTube in 2006.",
+      "vo": "One point six five billion dollars: what Google paid for YouTube in two thousand six.",
+      "start": 0.3,
+      "end": 4.489,
+      "duration": 4.189
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "In 2025, YouTube brought in over $60 billion.",
+      "vo": "In twenty twenty-five, YouTube brought in over sixty billion dollars.",
+      "start": 4.839,
+      "end": 8.279,
+      "duration": 3.44
+    },
+    {
+      "id": 3,
+      "scene": "T02_bet",
+      "caption": "Back then, it wasn't even two years old,",
+      "vo": "Back then, it wasn't even two years old,",
+      "start": 8.979,
+      "end": 11.01,
+      "duration": 2.031
+    },
+    {
+      "id": 4,
+      "scene": "T02_bet",
+      "caption": "with over 100 million video views a day,",
+      "vo": "with over a hundred million video views a day,",
+      "start": 11.21,
+      "end": 13.463,
+      "duration": 2.254
+    },
+    {
+      "id": 5,
+      "scene": "T02_bet",
+      "caption": "no profits, and plenty of copyright worries.",
+      "vo": "no profits, and plenty of copyright worries.",
+      "start": 13.713,
+      "end": 16.026,
+      "duration": 2.313
+    },
+    {
+      "id": 6,
+      "scene": "T02_bet",
+      "caption": "Google paid in stock. Its biggest deal yet.",
+      "vo": "Google paid in stock. Its biggest deal yet.",
+      "start": 16.476,
+      "end": 18.818,
+      "duration": 2.342
+    },
+    {
+      "id": 7,
+      "scene": "T02_bet",
+      "caption": "Critics asked if Google had overpaid.",
+      "vo": "Critics asked if Google had overpaid.",
+      "start": 19.168,
+      "end": 21.029,
+      "duration": 1.861
+    },
+    {
+      "id": 8,
+      "scene": "T03_now",
+      "caption": "Now, YouTube brings in that much about every ten days.",
+      "vo": "Now, YouTube brings in that much about every ten days.",
+      "start": 22.029,
+      "end": 25.025,
+      "duration": 2.996
+    },
+    {
+      "id": 9,
+      "scene": "T03_now",
+      "caption": "That's over 36 times the price, in one year.",
+      "vo": "That's over thirty-six times the price, in one year.",
+      "start": 25.375,
+      "end": 28.167,
+      "duration": 2.793
+    },
+    {
+      "id": 10,
+      "scene": "T03_now",
+      "caption": "And the Short you're watching is part of it.",
+      "vo": "And the Short you're watching is part of it.",
+      "start": 28.717,
+      "end": 30.499,
+      "duration": 1.782
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "Google wasn't buying profits. It was buying a habit.",
+      "vo": "Google wasn't buying profits. It was buying a habit.",
+      "start": 31.299,
+      "end": 34.031,
+      "duration": 2.732
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Count the habit, not just this year's profit.",
+      "vo": "Count the habit, not just this year's profit.",
+      "start": 34.431,
+      "end": 36.331,
+      "duration": 1.9
+    },
+    {
+      "id": 13,
+      "scene": "T04_lesson",
+      "caption": "Back then, that habit cost...",
+      "vo": "Back then, that habit cost",
+      "start": 36.681,
+      "end": 38.12,
+      "duration": 1.439
+    }
+  ]
+}

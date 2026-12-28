@@ -1,0 +1,9 @@
+Fonts used by 175_youtube_1_65_billion (all free to use in video):
+board.ttf: League Gothic, wdth 100 static instance (made with fontTools instancer; Copyright 2020 The League Gothic Project Authors, https://github.com/theleagueof/league-gothic), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/leaguegothic/LeagueGothic%5Bwdth%5D.ttf (the changeable letters on the letterboards)
+slab.ttf: Arvo Bold (Copyright (c) 2010 by Anton Koovit), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/arvo/Arvo-Bold.ttf (tickets, card headings and figures)
+slabr.ttf: Arvo Regular (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/arvo/Arvo-Regular.ttf (installed; not used on screen)
+note.ttf: Sofia Sans Condensed, wght 600 static instance (Copyright 2019 The Sofia Sans Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasanscondensed/SofiaSansCondensed%5Bwght%5D.ttf (sources, notes, the fixed lines)
+noteb.ttf: Sofia Sans Condensed, wght 800 static instance of the same file and licence (quotes, keys)
+pencil.ttf: Caveat Brush Regular (Copyright 2015 Google Inc.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/caveatbrush/CaveatBrush-Regular.ttf (the white china marker)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

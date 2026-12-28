@@ -1,0 +1,16 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [
+  {
+   "id": "quote_cards",
+   "what": "the cream quote cards for line 7: Mark Cuban's \"Would Google be crazy to buy YouTube. No doubt about it.\" and CBC's \"Is $1.65-billion too much for the company?\"; typed word for word from CBC News (Oct 10, 2006), credited on the cards; not facsimiles of any page",
+   "source": "https://www.cbc.ca/news2/background/internet/google-youtube.html"
+  },
+  {
+   "id": "doubt_slips",
+   "what": "the slips for line 5: \"the never-profitable video site\" (Fortune, Oct 9, 2006) and \"countless lawsuits\" (CBC News, Oct 10, 2006), typed word for word and credited; not facsimiles",
+   "source": "https://fortune.com/2006/10/09/cost-of-failure-for-google-video-1-65-billion/"
+  }
+ ]
+}
