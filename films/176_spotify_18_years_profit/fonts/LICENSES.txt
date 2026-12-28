@@ -1,0 +1,7 @@
+Fonts used by 176_spotify_18_years_profit (all free to use in video):
+silkb.ttf: Barlow Condensed Bold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (the console's silk-screen legends, the readouts' units, the fixed lines; copied from films/142_dyson_5127_prototypes/fonts/noteb.ttf)
+silk.ttf: Barlow Condensed SemiBold, Jeremy Tribby, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (the fixed source and disclaimer lines; copied from films/142_dyson_5127_prototypes/fonts/notes.ttf)
+mark.ttf: Permanent Marker Regular, Font Diner, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/permanentmarker/PermanentMarker-Regular.ttf (black and red marker on the masking tape; copied from films/142_dyson_5127_prototypes/fonts/mark.ttf)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+The 7-segment digits are drawn in code (scene.py), not a font.

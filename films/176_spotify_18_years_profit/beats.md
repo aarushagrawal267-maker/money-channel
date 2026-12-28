@@ -1,0 +1,21 @@
+# How Spotify Makes Money: First Yearly Profit After 18 Years: beat table
+
+13 lines, 0:40.3 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 5.2s | 18 years: that's how long Spotify, founded in 2006, waited for its first full-year profit. | frame 0, THE CONTROL ROOM AFTER THE SESSION: a recording console at night from above; a red 7-segment readout 18 YEARS, masking tape WHY SO LONG / FOR A PROFIT? in black marker, and below it 18 channel strips at true scale (2006 ... 2023, a red LED on each: NO FULL-YEAR PROFIT) and a 19th, 2024 ????; on 'profit' the 2024 meter climbs green: FIRST PROFITABLE YEAR | SPOTIFY · FOUNDED 2006 · 18 · YEARS · WHY SO LONG · FOR A PROFIT? · NO FULL-YEAR PROFIT · 2024 · FIRST PROFITABLE YEAR · SPOTIFY 20-F · Q4 2024 RESULTS · FEB 2025 |
+| 2 | 0:05.9 | 2.8s | Why? It pays most of what it earns to the music industry: | down the desk: a big SEND knob, SEND TO MUSIC RIGHTS HOLDERS, turns to 2/3 on 'most' (Spotify for Artists: roughly two-thirds of its revenue) | SEND TO MUSIC RIGHTS HOLDERS · ≈ 2/3 OF REVENUE · SPOTIFY FOR ARTISTS ROYALTIES GUIDE · AS OF DEC 2026 |
+| 3 | 0:08.9 | 3.2s | over $11 billion in 2025, by its own count. | a red readout under the knob lands $11B+ on 'eleven': PAID TO THE MUSIC INDUSTRY, FY2025 | $11B+ · PAID TO THE MUSIC INDUSTRY · FY2025 · SPOTIFY'S OWN COUNT · FEB + MAR 2026 |
+| 4 | 0:12.5 | 2.3s | So more listeners meant bigger bills, not profit. | two faders with a lit LINK button: LISTENERS (345M -> 602M monthly users, 2020 -> 2023) slides up and ROYALTY BILLS follows; the PROFIT meter stays red: -EUR532M, NET LOSS FY2023 | LINK · LISTENERS · 345M · 602M · MONTHLY USERS 2020 TO 2023 · ROYALTIES · PROFIT · −€532M · NET LOSS FY2023 · LINK = ILLUSTRATION; FIGURES: SPOTIFY RESULTS |
+| 5 | 0:15.3 | 2.9s | Then it raised prices and cut about a fifth of its staff. | whip right to two more faders: PRICE goes up on 'prices' ($9.99 -> $11.99, US Premium, Jul 2023 + Jul 2024); STAFF comes down on 'fifth' (9,248 -> 7,261, -21%) | PRICE · $9.99 · $11.99 · +20% · US PREMIUM / MONTH · RAISED JUL 2023 + JUL 2024 · STAFF · 9,248 · 7,261 · −21% · FULL-TIME STAFF, END 2023 TO END 2024 · TECHCRUNCH JUN 2024 · SPOTIFY Q4 RESULTS |
+| 6 | 0:18.7 | 4.0s | In 2024, it finally came: €1.14 billion, | down to the LED panel FY2024 (1 cell = EUR100M): the last 11.4 cells turn green on 'one point one four': NET PROFIT EUR1.14B (after FY2023: -EUR532M) | FY2024 · 1 CELL = €100M · €1.14B · NET PROFIT |
+| 7 | 0:22.9 | 2.4s | on €15.7 billion of revenue. | the camera pulls back over the whole panel: 156.7 cells = REVENUE EUR15.7B lands on 'fifteen' | €15.7B · REVENUE · SPOTIFY Q4 2024 RESULTS · FEB 2025 |
+| 8 | 0:25.6 | 1.9s | About 7 cents of every euro. | a 10 x 10 dot meter beside it (100 dots = EUR1): 7 dots green; ≈ 7¢ OF EVERY EUR1 | 100 DOTS = €1 · ≈ 7¢ · OF EVERY €1 |
+| 9 | 0:27.9 | 2.0s | In 2025, profit nearly doubled, | whip right to the second panel FY2025: 22.1 green cells, NET PROFIT EUR2.2B, NEARLY 2x on 'doubled' | FY2025 · €2.2B · NET PROFIT · NEARLY 2× |
+| 10 | 0:30.1 | 1.7s | while revenue grew about 10%. | pull back over both panels: REVENUE EUR17.2B, +10% on 'ten' (a row and a half more cells); NOW ≈ 13¢ OF EVERY EUR1 | €17.2B · REVENUE · +10% · NOW ≈ 13¢ OF EVERY €1 · GREEN CELLS = NET PROFIT · SPOTIFY Q4 2025 RESULTS · FEB 2026 |
+| 11 | 0:32.4 | 2.0s | When your biggest cost grows with every sale, | back up to the desk, the master section: tape COST TIED TO / EVERY SALE?; the GROWTH fader drags the COST fader with it (linked) | COST TIED TO · EVERY SALE? · GROWTH |
+| 12 | 0:34.5 | 2.5s | profit comes from price and cost, not just growth. | PRICE and COST faders light up on 'price' and 'cost', the master meter goes green; NOT JUST is written over GROWTH; A WAY OF THINKING, NOT FINANCIAL ADVICE | PRICE · COST · NOT JUST · A WAY OF THINKING, NOT FINANCIAL ADVICE |
+| 13 | 0:37.4 | 1.7s | For Spotify, that lesson took... | the camera glides up the console back to the 18 YEARS readout (frame 0): the loop into line 1, 'Eighteen years' | -- |

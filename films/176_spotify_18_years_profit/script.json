@@ -1,0 +1,144 @@
+{
+ "title": "How Spotify Makes Money: First Yearly Profit After 18 Years",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "18 years: that's how long Spotify, founded in 2006, waited for its first full-year profit.",
+     "spoken": "Eighteen years: that's how long Spotify, founded in two thousand six, waited for its first full-year profit.",
+     "hero": "frame 0, THE CONTROL ROOM AFTER THE SESSION: a recording console at night from above; a red 7-segment readout 18 YEARS, masking tape WHY SO LONG / FOR A PROFIT? in black marker, and below it 18 channel strips at true scale (2006 ... 2023, a red LED on each: NO FULL-YEAR PROFIT) and a 19th, 2024 ????; on 'profit' the 2024 meter climbs green: FIRST PROFITABLE YEAR",
+     "typed": "SPOTIFY · FOUNDED 2006 · 18 · YEARS · WHY SO LONG · FOR A PROFIT? · NO FULL-YEAR PROFIT · 2024 · FIRST PROFITABLE YEAR · SPOTIFY 20-F · Q4 2024 RESULTS · FEB 2025",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Why? It pays most of what it earns to the music industry:",
+     "spoken": "Why? It pays most of what it earns to the music industry:",
+     "hero": "down the desk: a big SEND knob, SEND TO MUSIC RIGHTS HOLDERS, turns to 2/3 on 'most' (Spotify for Artists: roughly two-thirds of its revenue)",
+     "typed": "SEND TO MUSIC RIGHTS HOLDERS · ≈ 2/3 OF REVENUE · SPOTIFY FOR ARTISTS ROYALTIES GUIDE · AS OF DEC 2026",
+     "gap_after": 0.2
+    },
+    {
+     "id": 3,
+     "text": "over $11 billion in 2025, by its own count.",
+     "spoken": "over eleven billion dollars in twenty twenty-five, by its own count.",
+     "hero": "a red readout under the knob lands $11B+ on 'eleven': PAID TO THE MUSIC INDUSTRY, FY2025",
+     "typed": "$11B+ · PAID TO THE MUSIC INDUSTRY · FY2025 · SPOTIFY'S OWN COUNT · FEB + MAR 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_bills",
+   "lines": [
+    {
+     "id": 4,
+     "text": "So more listeners meant bigger bills, not profit.",
+     "spoken": "So more listeners meant bigger bills, not profit.",
+     "hero": "two faders with a lit LINK button: LISTENERS (345M -> 602M monthly users, 2020 -> 2023) slides up and ROYALTY BILLS follows; the PROFIT meter stays red: -EUR532M, NET LOSS FY2023",
+     "typed": "LINK · LISTENERS · 345M · 602M · MONTHLY USERS 2020 TO 2023 · ROYALTIES · PROFIT · −€532M · NET LOSS FY2023 · LINK = ILLUSTRATION; FIGURES: SPOTIFY RESULTS",
+     "gap_after": 0.55
+    }
+   ]
+  },
+  {
+   "take": "T03_fix",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Then it raised prices and cut about a fifth of its staff.",
+     "spoken": "Then it raised prices and cut about a fifth of its staff.",
+     "hero": "whip right to two more faders: PRICE goes up on 'prices' ($9.99 -> $11.99, US Premium, Jul 2023 + Jul 2024); STAFF comes down on 'fifth' (9,248 -> 7,261, -21%)",
+     "typed": "PRICE · $9.99 · $11.99 · +20% · US PREMIUM / MONTH · RAISED JUL 2023 + JUL 2024 · STAFF · 9,248 · 7,261 · −21% · FULL-TIME STAFF, END 2023 TO END 2024 · TECHCRUNCH JUN 2024 · SPOTIFY Q4 RESULTS",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "In 2024, it finally came: €1.14 billion,",
+     "spoken": "In twenty twenty-four, it finally came: one point one four billion euros,",
+     "hero": "down to the LED panel FY2024 (1 cell = EUR100M): the last 11.4 cells turn green on 'one point one four': NET PROFIT EUR1.14B (after FY2023: -EUR532M)",
+     "typed": "FY2024 · 1 CELL = €100M · €1.14B · NET PROFIT",
+     "gap_after": 0.15
+    },
+    {
+     "id": 7,
+     "text": "on €15.7 billion of revenue.",
+     "spoken": "on fifteen point seven billion euros of revenue.",
+     "hero": "the camera pulls back over the whole panel: 156.7 cells = REVENUE EUR15.7B lands on 'fifteen'",
+     "typed": "€15.7B · REVENUE · SPOTIFY Q4 2024 RESULTS · FEB 2025",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "About 7 cents of every euro.",
+     "spoken": "About seven cents of every euro.",
+     "hero": "a 10 x 10 dot meter beside it (100 dots = EUR1): 7 dots green; ≈ 7¢ OF EVERY EUR1",
+     "typed": "100 DOTS = €1 · ≈ 7¢ · OF EVERY €1",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "In 2025, profit nearly doubled,",
+     "spoken": "In twenty twenty-five, profit nearly doubled,",
+     "hero": "whip right to the second panel FY2025: 22.1 green cells, NET PROFIT EUR2.2B, NEARLY 2x on 'doubled'",
+     "typed": "FY2025 · €2.2B · NET PROFIT · NEARLY 2×",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "while revenue grew about 10%.",
+     "spoken": "while revenue grew about ten percent.",
+     "hero": "pull back over both panels: REVENUE EUR17.2B, +10% on 'ten' (a row and a half more cells); NOW ≈ 13¢ OF EVERY EUR1",
+     "typed": "€17.2B · REVENUE · +10% · NOW ≈ 13¢ OF EVERY €1 · GREEN CELLS = NET PROFIT · SPOTIFY Q4 2025 RESULTS · FEB 2026",
+     "gap_after": 0.55
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "When your biggest cost grows with every sale,",
+     "spoken": "When your biggest cost grows with every sale,",
+     "hero": "back up to the desk, the master section: tape COST TIED TO / EVERY SALE?; the GROWTH fader drags the COST fader with it (linked)",
+     "typed": "COST TIED TO · EVERY SALE? · GROWTH",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "profit comes from price and cost, not just growth.",
+     "spoken": "profit comes from price and cost, not just growth.",
+     "hero": "PRICE and COST faders light up on 'price' and 'cost', the master meter goes green; NOT JUST is written over GROWTH; A WAY OF THINKING, NOT FINANCIAL ADVICE",
+     "typed": "PRICE · COST · NOT JUST · A WAY OF THINKING, NOT FINANCIAL ADVICE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "For Spotify, that lesson took...",
+     "spoken": "For Spotify, that lesson took",
+     "hero": "the camera glides up the console back to the 18 YEARS readout (frame 0): the loop into line 1, 'Eighteen years'",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "18 years ... founded in 2006 ... first full-year profit: Spotify Technology S.A. annual report 2024 (SEC Form 20-F) (Feb 5, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000163992025000003/ck0001639920-20241231.htm: 'Since our founding in 2006'. Spotify Q4 2024 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 4, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm: net income attributable to owners FY2024 EUR 1,138 million (FY2023: EUR (532) million). Spotify newsroom: Spotify Reports Fourth Quarter 2024 Earnings (Feb 4, 2025): https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/: 'our first full year of profitability'. The Irish Times (Bloomberg): Spotify records first-ever annual profit as subscriptions surge (Feb 4, 2025): https://www.irishtimes.com/business/2025/02/04/spotify-shares-surge-on-subscriber-gains-first-annual-profit: 'record its first-ever annual profit'. 2024 - 2006 = 18 (asserted); the 18 strips are 2006-2023, the years before the first full-year profit.",
+  "It pays most of what it earns to the music industry: Spotify for Artists: Royalties guide (page current Dec 2026): https://artists.spotify.com/royalties-guide: 'Spotify pays out roughly two-thirds of its revenue to recording and publishing rightsholders'. Shown as ≈ 2/3 OF REVENUE.",
+  "over $11 billion in 2025, by its own count: Spotify Q4 2025 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 10, 2026): https://www.sec.gov/Archives/edgar/data/1639920/000114036126004482/ef20065075_ex99-1.htm: 'Paid out over $11 billion to the music industry in 2025'. Spotify newsroom: Loud & Clear music economics highlights (Mar 11, 2026): https://newsroom.spotify.com/2026-03-11/loud-and-clear-music-economics-highlights/: 'paying the music industry more than $11 billion in 2025'. (Dollars, as Spotify reports it; the other figures are in euros, labelled.)",
+  "So more listeners meant bigger bills, not profit: Spotify Q4 2024 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 4, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm: Total MAUs 345M (2020) -> 602M (2023); net loss FY2023 EUR 532M. Royalties are paid as a share of revenue (Spotify for Artists: Royalties guide (page current Dec 2026): https://artists.spotify.com/royalties-guide), so they grow with it. The LINK between the faders is an illustration (said on screen).",
+  "Then it raised prices and cut about a fifth of its staff: TechCrunch: Spotify to increase Premium pricing in the US to $11.99 per month (Jun 3, 2024): https://techcrunch.com/2024/06/03/spotify-to-increase-premium-pricing-in-the-us-to-11-99-per-month/: US Premium Individual $9.99 -> $10.99 (July 2023) -> $11.99 (July 2024). The Irish Times (Bloomberg): Spotify records first-ever annual profit as subscriptions surge (Feb 4, 2025): https://www.irishtimes.com/business/2025/02/04/spotify-shares-surge-on-subscriber-gains-first-annual-profit: 'two rounds of price increases in a little more than a year'. Spotify Technology S.A. annual report 2024 (SEC Form 20-F) (Feb 5, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000163992025000003/ck0001639920-20241231.htm: Premium ARPU +7% in 2024 'primarily driven by price increases'. Staff: Spotify Q4 2023 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 6, 2024): https://www.sec.gov/Archives/edgar/data/1639920/000114036124005769/ef20020473_ex99-1.htm: 9,248 FTEs at the end of 2023; Spotify Q4 2024 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 4, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm: 7,261 full-time employees at the end of 2024: -21.5% (asserted; 'about a fifth'). Variety: Spotify Posts First Full-Year Profit for 2024, CEO Says Streamer Will 'Double Down' on Music in 2025 (Feb 4, 2025): https://variety.com/2025/digital/news/spotify-q4-2024-earnings-first-full-year-profit-double-down-music-1236296518/: 'cut headcount by 20.4%' (on a base of 9,123). Spotify Technology S.A. annual report 2024 (SEC Form 20-F) (Feb 5, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000163992025000003/ck0001639920-20241231.htm: reduction in force of about 17% announced Dec 4, 2023.",
+  "In 2024, it finally came: EUR 1.14 billion: Spotify Q4 2024 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 4, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm: net income FY2024 EUR 1,138 million; The Irish Times (Bloomberg): Spotify records first-ever annual profit as subscriptions surge (Feb 4, 2025): https://www.irishtimes.com/business/2025/02/04/spotify-shares-surge-on-subscriber-gains-first-annual-profit: 'net income of EUR 1.14 billion for all of 2024'. The lead's 'EUR 505 million loss a year earlier' is FY2023's loss before tax; the net loss was EUR 532 million (shown). On screen 1 cell = EUR 100 million: 11.38 green cells.",
+  "on EUR 15.7 billion of revenue: Spotify Q4 2024 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 4, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm: revenue FY2024 EUR 15,673 million = 156.73 cells.",
+  "About 7 cents of every euro: 1,138 / 15,673 = 7.26 cents per euro (asserted). 100 dots = EUR 1, 7 green.",
+  "In 2025, profit nearly doubled: Spotify Q4 2025 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 10, 2026): https://www.sec.gov/Archives/edgar/data/1639920/000114036126004482/ef20065075_ex99-1.htm: net income FY2025 EUR 2,212 million vs EUR 1,138 million = 1.94x (asserted); operating income EUR 2,198 million (also EUR 2.2 billion; Music Business Worldwide: Spotify subscriber base hits 290m in Q4 ... annual operating profit for 2025 (Feb 10, 2026): https://www.musicbusinessworldwide.com/spotify-subscriber-base-hits-290m-in-q4-as-streaming-giant-posts-2-5bn-annual-operating-profit-for-2025). 22.12 green cells.",
+  "while revenue grew about 10%: Spotify Q4 2025 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 10, 2026): https://www.sec.gov/Archives/edgar/data/1639920/000114036126004482/ef20065075_ex99-1.htm: revenue EUR 17,186 million vs EUR 15,673 million = +9.65% (the deck: 10% Y/Y); 171.86 cells. Net income per euro of revenue 12.87 cents (shown ≈ 13¢).",
+  "When your biggest cost grows with every sale: the lesson (opinion). Cost of revenue (mostly royalties) was EUR 10,949M of EUR 15,673M in 2024 and EUR 11,690M of EUR 17,186M in 2025 (Spotify Q4 2024 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 4, 2025): https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm, Spotify Q4 2025 shareholder deck (SEC Form 6-K, Exhibit 99.1) (Feb 10, 2026): https://www.sec.gov/Archives/edgar/data/1639920/000114036126004482/ef20065075_ex99-1.htm).",
+  "profit comes from price and cost, not just growth: the lesson, a way of thinking; not financial advice (on screen).",
+  "For Spotify, that lesson took...: loops into line 1 ('Eighteen years: ...'). No figure."
+ ]
+}
