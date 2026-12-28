@@ -269,3 +269,4 @@
 - 2026-12-27: Short 163 nirma_vs_surf uploaded 14unNjVAALQ, private, publishAt 2027-01-14T17:00Z (22:30 IST), PT39S, thumbnail set. Short 164 (bessembinder_4_percent_stocks) in production.
 - 2026-12-27: disk housekeeping: deleted out/final_captions.mp4 masters for L025, L026, L027 (all uploaded; crf-21 copies kept in output/).
 - 2026-12-27: Short 164 bessembinder_4_percent_stocks uploaded vxzuTXInx0M, private, publishAt 2027-01-15T01:00Z (06:30 IST), PT38S, thumbnail set. Short 165 (rent_to_own_tv) in production.
+- 2026-12-28: Short 165 rent_to_own_tv uploaded 6VgSGXx6Fwo, private, publishAt 2027-01-15T13:00Z (18:30 IST), PT37S, thumbnail set (true peak -1.0 dBTP, within YouTube's -1). Short 166 (gratuity_formula_india) in production, with an extra rules-check note in its brief.

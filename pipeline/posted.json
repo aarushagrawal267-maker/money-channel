@@ -3176,5 +3176,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "165_rent_to_own_tv",
+    "video_id": "6VgSGXx6Fwo",
+    "url": "https://youtu.be/6VgSGXx6Fwo",
+    "title": "Is Rent-to-Own Worth It? A $300 TV for $832",
+    "uploaded_at": "2026-12-28T00:19:40Z",
+    "publish_at": "2027-01-15T13:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
