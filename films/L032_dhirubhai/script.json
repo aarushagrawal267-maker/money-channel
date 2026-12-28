@@ -343,112 +343,112 @@
      "id": 41,
      "text": "In 1982, Reliance began making polyester filament yarn itself, at a new plant in Patalganga.",
      "spoken": "In nineteen eighty-two, Reliance began making polyester filament yarn itself, at a new plant in Patalganga.",
-     "hero": "PLAN 4A (polyester): 1982 · PATALGANGA · POLYESTER FILAMENT YARN; chain link 3 lit",
-     "typed": "(stage 1 plan)",
+     "hero": "4A (polyester filament): LINK 3 · YARN: MADE, NOT BOUGHT; 1982 lands on 'nineteen eighty-two', PATALGANGA / MAHARASHTRA on 'Patalganga'; a spool of shiny polyester filament, its strand drawing off on 'polyester'; POLYESTER / FILAMENT YARN (two strings) on their words; THE CHAIN strip: link 3 (1982 · POLYESTER YARN · PATALGANGA) revealed on '1982', lit on 'polyester'",
+     "typed": "LINK 3 · YARN: MADE, NOT BOUGHT · 1982 · PATALGANGA · MAHARASHTRA · RELIANCE: SET UP 1980-82 · POLYESTER · FILAMENT YARN · 1957 OR 1958 · YARN TRADING · MUMBAI · ACCOUNTS DIFFER · 1966 · CLOTH · NARODA · 1982 · POLYESTER YARN · PATALGANGA · ?",
      "gap_after": 0.6
     },
     {
      "id": 42,
      "text": "Polyester is made from petrochemicals, so the next link back was to make those.",
      "spoken": "Polyester is made from petrochemicals, so the next link back was to make those.",
-     "hero": "PLAN 4A: POLYESTER <- PETROCHEMICALS (the next link back)",
-     "typed": "(stage 1 plan)",
+     "hero": "4A: line 42 as a picture: POLYESTER <- MADE FROM <- PETROCHEMICALS lit word by word; link 4's '?' inked pink on 'next link', NEXT: MAKE THEM TOO with a pink arrow into it",
+     "typed": "POLYESTER · MADE FROM · PETROCHEMICALS · NEXT: MAKE THEM TOO",
      "gap_after": 0.7
     },
     {
      "id": 43,
      "text": "In 1991, the Hazira plant in Gujarat started up.",
      "spoken": "In nineteen ninety-one, the Hazira plant in Gujarat started up.",
-     "hero": "PLAN 4B (steel): 1991 · HAZIRA, GUJARAT · PETROCHEMICALS; chain link 4 lit",
-     "typed": "(stage 1 plan)",
+     "hero": "4B (brushed steel): a riveted steel nameplate stamped on the words: LINK 4 · 1991 ('????' before) · HAZIRA · GUJARAT · PETROCHEMICALS; RELIANCE: COMMISSIONED 1991",
+     "typed": "LINK 4 · 1991 · HAZIRA · GUJARAT · PETROCHEMICALS · RELIANCE: COMMISSIONED 1991",
      "gap_after": 0.5
     },
     {
      "id": 44,
      "text": "That same year, India began scrapping industrial licences. Until then, new factories needed a government licence.",
      "spoken": "That same year, India began scrapping industrial licences. Until then, new factories needed a government licence.",
-     "hero": "PLAN 4B: his 2001 page (RECREATION): 'the delicensing of industry, leading to the entry of new players' (the only politics: the 1991 fact)",
-     "typed": "(stage 1 plan)",
+     "hero": "4B: his statement of 15 Jun 2001 (RECREATION, his words only): 'the delicensing of industry, leading to the entry of new players' highlighted on 'scrapping industrial licences', 'delicensing of industry' chalk-underlined; ALSO 1991 on 'same year' (the only politics: the 1991 fact)",
+     "typed": "27TH AGM · 15 JUN 2001 · RECREATION · HIS WORDS ONLY · ALSO 1991",
      "gap_after": 0.7
     },
     {
      "id": 45,
      "text": "By 1997, Reliance says, Hazira had made it the world's largest producer of polyester.",
      "spoken": "By nineteen ninety-seven, Reliance says, Hazira had made it the world's largest producer of polyester.",
-     "hero": "PLAN 4B: 1996-97 · $2.5 BILLION HAZIRA COMPLEX · 'WORLD'S LARGEST PRODUCER OF POLYESTER' · RELIANCE'S CLAIM",
-     "typed": "(stage 1 plan)",
+     "hero": "4B: RELIANCE'S CLAIM (pink tag) on 'Reliance says'; 1996-97 lands on 'nineteen ninety-seven'; WORLD'S LARGEST / PRODUCER OF / POLYESTER (three strings) lit on their words; $2.5 BILLION HAZIRA COMPLEX · RELIANCE, DUBAI EXPO PAGE",
+     "typed": "RELIANCE'S CLAIM · 1996-97 · WORLD'S LARGEST · PRODUCER OF · POLYESTER · $2.5 BILLION HAZIRA COMPLEX · RELIANCE, DUBAI EXPO PAGE",
      "gap_after": 0.8
     },
     {
      "id": 46,
      "text": "Petrochemicals come from crude oil. One link was left.",
      "spoken": "Petrochemicals come from crude oil. One link was left.",
-     "hero": "PLAN 4C (pipeline): PETROCHEMICALS <- CRUDE OIL: one link left (chain link 5 dashed)",
-     "typed": "(stage 1 plan)",
+     "hero": "4C (the pipe begins): THE CHAIN at the top, links 1-4 lit, link 5 an empty dashed slot (1C's style); a chalk arrow MADE FROM from the slot back to link 4 on 'come from'; the slot's '?' inked pink on 'one link', ONE LINK LEFT (tag)",
+     "typed": "THE CHAIN · 1991 · PETROCHEMICALS · HAZIRA · ? · MADE FROM · ONE LINK LEFT",
      "gap_after": 0.8
     },
     {
      "id": 47,
      "text": "At Jamnagar, Reliance built a refinery to process twenty-seven million tonnes of crude a year.",
      "spoken": "At Jamnagar, Reliance built a refinery to process twenty-seven million tonnes of crude a year.",
-     "hero": "PLAN 4C: JAMNAGAR · 27 MILLION TONNES A YEAR",
-     "typed": "(stage 1 plan)",
+     "hero": "4C: a pressure gauge on the pipe (ILLUSTRATION, unnumbered): JAMNAGAR / GUJARAT on 'Jamnagar'; the needle swings and 27 lands on 'twenty-seven' with MILLION TONNES A YEAR; A REFINERY · RELIANCE PETROLEUM",
+     "typed": "JAMNAGAR · GUJARAT · 27 · MILLION TONNES A YEAR · A REFINERY · RELIANCE PETROLEUM · THE GAUGE: AN ILLUSTRATION · HIS STATEMENTS · JUN 1999, JUN 2000",
      "gap_after": 0.6
     },
     {
      "id": 48,
      "text": "On 24 June 1999, as it started up, he told shareholders: The Reliance group's sole major feedstock will be crude oil.",
      "spoken": "On the twenty-fourth of June, nineteen ninety-nine, as it started up, he told shareholders: the Reliance group's sole major feedstock will be crude oil.",
-     "hero": "PLAN 4D: his 24 Jun 1999 page (RECREATION) with 'The Reliance group's sole major feedstock will be crude oil.' highlighted",
-     "typed": "(stage 1 plan)",
+     "hero": "4D: his statement of 24 Jun 1999 (RECREATION): 'The Reliance group's sole major feedstock will be crude oil.' highlighted as he is quoted, 'crude oil' chalk-underlined; right, 1C's dashed slot returns (same size, same labels) with its pink '?'",
+     "typed": "25TH AGM · 24 JUN 1999 · RECREATION · HIS WORDS ONLY · THE QUESTION FROM THE START · OPEN QUESTION · THE ONE RAW MATERIAL · ANSWERED IN CHAPTER IV · ?",
      "gap_after": 0.8
     },
     {
      "id": 49,
      "text": "So that was the answer. The yarn trader's company now needed one major raw material: crude oil.",
      "spoken": "So that was the answer. The yarn trader's company now needed one major raw material: crude oil.",
-     "hero": "PLAN 4D: PAYS OFF 1C's open loop: the dashed slot returns, filled: CRUDE OIL",
-     "typed": "(stage 1 plan)",
+     "hero": "4D, THE PAYOFF: the camera pushes in on the slot on 'So that was the answer'; on 'crude oil' a drop of crude falls in and spreads into a glossy dark swatch, a pink chalk loop round it, ANSWERED (tag) replaces OPEN QUESTION, CRUDE OIL lands; the camera rests in the pause",
+     "typed": "ANSWERED · THE ONE RAW MATERIAL · CRUDE OIL · HIS STATEMENT · 24 JUN 1999",
      "gap_after": 0.9
     },
     {
      "id": 50,
      "text": "A year later, he reported Jamnagar complete: ₹25,000 crore, built in under three years.",
      "spoken": "A year later, he reported Jamnagar complete: twenty-five thousand crore rupees, built in under three years.",
-     "hero": "PLAN 4E: his 13 Jun 2000 page: ₹25,000 CRORE (US $6 BILLION) · LESS THAN 36 MONTHS",
-     "typed": "(stage 1 plan)",
+     "hero": "4E: his statement of 13 Jun 2000 (RECREATION): Q_JAMNAGAR highlighted as read ('Rs. 25,000 crore' and 'less than 36 months' underlined); JAMNAGAR · 2000: ₹25,000 CRORE lands on 'twenty-five thousand', LESS THAN 36 MONTHS (HIS WORDS) on 'under three years'",
+     "typed": "26TH AGM · 13 JUN 2000 · RECREATION · HIS WORDS ONLY · JAMNAGAR · 2000 · ₹25,000 · CRORE · LESS THAN 36 MONTHS · HIS WORDS",
      "gap_after": 0.6
     },
     {
      "id": 51,
      "text": "He said it held over a quarter of India's refining capacity.",
      "spoken": "He said it held over a quarter of India's refining capacity.",
-     "hero": "PLAN 4E: OVER 25% OF INDIA'S REFINING CAPACITY (his words)",
-     "typed": "(stage 1 plan)",
+     "hero": "4E: OVER 25% lands on 'quarter' with OF THE COUNTRY'S TOTAL / REFINING CAPACITY (his exact words) and HIS CLAIM · 13 JUN 2000 (tag)",
+     "typed": "OVER 25% · OF THE COUNTRY'S TOTAL REFINING CAPACITY · HIS CLAIM · 13 JUN 2000",
      "gap_after": 0.8
     },
     {
      "id": 52,
      "text": "Yarn, cloth, polyester, petrochemicals, crude: each new link made what the last one used to buy.",
      "spoken": "Yarn, cloth, polyester, petrochemicals, crude: each new link made what the last one used to buy.",
-     "hero": "PLAN 4E: THE CHAIN strip, all five links lit in turn on their words",
-     "typed": "(stage 1 plan)",
+     "hero": "4E: THE CHAIN complete along the bottom: each link lit on its word ('Yarn, cloth, polyester, petrochemicals, crude'); the pink arrow along it on 'used to buy'",
+     "typed": "1957 OR 1958 · YARN TRADING · MUMBAI · ACCOUNTS DIFFER · 1966 · CLOTH · NARODA · 1982 · POLYESTER YARN · PATALGANGA · 1991 · PETROCHEMICALS · HAZIRA · 1999-2000 · CRUDE OIL REFINING · JAMNAGAR",
      "gap_after": 0.9
     },
     {
      "id": 53,
      "text": "He credited what he called the twenty-two lakh strong family of Reliance shareholders.",
      "spoken": "He credited what he called the twenty-two lakh strong family of Reliance shareholders.",
-     "hero": "PLAN 4F: the shareholder ladder (ONE FIGURE = 58,000): 1977 = 1 · JUN 2000 = 37.9 (22 LAKH)",
-     "typed": "(stage 1 plan)",
+     "hero": "4F: the shareholder ladder, ONE FIGURE = 58,000 SHAREHOLDERS: 1977 = 1 figure; JUN 2000 = 37.9 figures filled to land with 22 LAKH on 'twenty-two lakh' (≈ 37.9 FIGURES = 22,00,000 ÷ 58,000 · COMPUTED); his 13 Jun 2000 page with his phrase '22 lakh strong family of Reliance shareholders' highlighted and underlined",
+     "typed": "ONE FIGURE = 58,000 SHAREHOLDERS · 1977 · 58,000 · JUN 2000 · 22 LAKH · ≈ 37.9 FIGURES · 22,00,000 ÷ 58,000 · COMPUTED · 26TH AGM · 13 JUN 2000 · RECREATION · HIS WORDS ONLY",
      "gap_after": 0.6
     },
     {
      "id": 54,
      "text": "In 2001, he claimed that one in every four investors in Indian shares was a Reliance shareholder.",
      "spoken": "In two thousand one, he claimed that one in every four investors in Indian shares was a Reliance shareholder.",
-     "hero": "PLAN 4F: his 2001 claim on a page: 'One out of every four investors ...' (HIS CLAIM); the arrow out left; turn U4 -> J5",
-     "typed": "(stage 1 plan)",
+     "hero": "4F: his 15 Jun 2001 page laid over it: 'One out of every four investors in the Indian equity markets is a Reliance shareholder.' highlighted, HIS CLAIM · 15 JUN 2001 (tag); four paper figures, the fourth inked pink, 1 IN 4 lands on 'one in every four' (ILLUSTRATION OF HIS CLAIM); the pink arrow out left; then the turn (U4: IV · THE CHAIN · FIVE LINKS: FROM YARN BACK TO CRUDE · ONE MAJOR RAW MATERIAL: CRUDE OIL), the fold down to J5",
+     "typed": "27TH AGM · 15 JUN 2001 · HIS CLAIM · 15 JUN 2001 · 1 IN 4 · ILLUSTRATION OF HIS CLAIM · (U4: IV · THE CHAIN · FIVE LINKS: FROM YARN BACK TO CRUDE · ONE MAJOR RAW MATERIAL: CRUDE OIL)",
      "gap_after": 2.8
     }
    ]
@@ -460,72 +460,72 @@
      "id": 55,
      "text": "In April 2002, at his last shareholders' meeting, he said sales had grown more than four hundred times.",
      "spoken": "In April two thousand two, at his last shareholders' meeting, he said sales had grown more than four hundred times.",
-     "hero": "PLAN 5A (pipeline): his 8 Apr 2002 page: 'Sales have grown by over 400 times from Rs. 67 crores to Rs. 28,008 crores'",
-     "typed": "(stage 1 plan)",
+     "hero": "5A (the pipe): APRIL 2002 · HIS LAST STATEMENT; his 8 Apr 2002 page (RECREATION): 'Sales have grown by over 400 times ...' highlighted, 'over 400 times' underlined; OVER 400× lands on 'four hundred' with ₹67 CRORE TO ₹28,008 CRORE (HIS WORDS · 8 APR 2002) and NOT ADJUSTED FOR INFLATION · RUPEES OF EACH YEAR",
+     "typed": "TO SHAREHOLDERS · 8 APR 2002 · RECREATION · HIS WORDS ONLY · APRIL 2002 · HIS LAST STATEMENT · OVER 400× · ₹67 CRORE TO ₹28,008 CRORE · HIS WORDS · 8 APR 2002 · NOT ADJUSTED FOR INFLATION · RUPEES OF EACH YEAR",
      "gap_after": 0.6
     },
     {
      "id": 56,
      "text": "The merged company would have over thirty-five lakh shareholders.",
      "spoken": "The merged company would have over thirty-five lakh shareholders.",
-     "hero": "PLAN 5A: the ladder: APR 2002 = 60.3 figures (OVER 35 LAKH, merged company)",
-     "typed": "(stage 1 plan)",
+     "hero": "5A: the ladder on 4F's scale (same figure size and pitch): APR 2002 = 60.3 figures filled from 'merged' to land with OVER 35 LAKH on 'thirty-five lakh'; AFTER THE MERGER WITH RELIANCE PETROLEUM",
+     "typed": "ONE FIGURE = 58,000 SHAREHOLDERS · 1977 · 58,000 · JUN 2000 · 22 LAKH · APR 2002 · OVER 35 LAKH · ≈ 60.3 FIGURES · COMPUTED · AFTER THE MERGER WITH RELIANCE PETROLEUM",
      "gap_after": 0.7
     },
     {
      "id": 57,
      "text": "He looked back to Aden: I had a dream of coming back to my country, and creating India's own global energy giant.",
      "spoken": "He looked back to Aden: I had a dream of coming back to my country, and creating India's own global energy giant.",
-     "hero": "PLAN 5B: the same page: the Aden dream sentence highlighted; 1D's ADEN callback",
-     "typed": "(stage 1 plan)",
+     "hero": "5B: 1D's schematic map returns small: ADEN · AT 17 lit and pinged on 'Aden', the route back to India on 'coming back'; the 8 Apr 2002 page: 'I had a dream of coming back to my country, and creating India's own global energy giant.' highlighted as he is quoted",
+     "typed": "SCHEMATIC MAP · AS IN CHAPTER I · ARABIAN SEA · ADEN · AT 17 · MUMBAI · TO SHAREHOLDERS · 8 APR 2002 · RECREATION · HIS WORDS ONLY",
      "gap_after": 0.9
     },
     {
      "id": 58,
      "text": "Three months later, on 6 July 2002, Dhirubhai Ambani died after a stroke, aged 69.",
      "spoken": "Three months later, on the sixth of July, two thousand two, Dhirubhai Ambani died after a stroke, aged sixty-nine.",
-     "hero": "PLAN 5C: DIED 6 JULY 2002 · AGED 69: plain type only, no movement, no sound (CARE)",
-     "typed": "(stage 1 plan)",
+     "hero": "5C (CARE): one plain printed card on a calm stretch of pipe, no movement on the station: 6 JULY 2002 printed (a plain fade) on 'sixth of July', DIED on 'died', AGED 69 on 'aged'; ink and grey only, no pink, no portrait, no candle, no dimming, no sound; the camera rests",
+     "typed": "DIED · 6 JULY 2002 · AGED 69 · RELIANCE · REUTERS · VOA, JULY 2002",
      "gap_after": 1.0
     },
     {
      "id": 59,
      "text": "Reuters' obituary reported accusations that his success owed as much to manipulation of government policy as to shrewd business decisions.",
      "spoken": "Reuters' obituary reported accusations that his success owed as much to manipulation of government policy as to shrewd business decisions.",
-     "hero": "PLAN 5D: the Reuters obituary sentence on a clipping (RECREATION, 8 Jul 2002), attributed; no names; nothing else",
-     "typed": "(stage 1 plan)",
+     "hero": "5D (CARE): a plain torn clipping, REUTERS · 8 JUL 2002, the one sentence exactly as Reuters printed it (RECREATION · REUTERS' WORDS ONLY); no highlight, no names, nothing else",
+     "typed": "REUTERS · 8 JUL 2002 · RECREATION · REUTERS' WORDS ONLY",
      "gap_after": 0.6
     },
     {
      "id": 60,
      "text": "He had dismissed the criticism: controversy, he said, is the price to be paid for success.",
      "spoken": "He had dismissed the criticism: controversy, he said, is the price to be paid for success.",
-     "hero": "PLAN 5D: HE DISMISSED THE CRITICISM: 'Controversy is the price to be paid for success.' · REUTERS / VOA, JUL 2002",
-     "typed": "(stage 1 plan)",
+     "hero": "5D (CARE): HIS REPLY lit on 'dismissed' over a second plain clipping, REUTERS / VOA · JUL 2002: 'Controversy is the price to be paid for success.' (RECREATION · HIS WORDS, AS QUOTED); the light moves to it",
+     "typed": "HIS REPLY · REUTERS / VOA · JUL 2002 · RECREATION · HIS WORDS, AS QUOTED",
      "gap_after": 1.0
     },
     {
      "id": 61,
      "text": "In June 2005, their mother, Kokilaben, announced a settlement between his sons.",
      "spoken": "In June two thousand five, their mother, Kokilaben, announced a settlement between his sons.",
-     "hero": "PLAN 5E: JUNE 2005 · THE SETTLEMENT, ANNOUNCED BY KOKILABEN AMBANI (plain type)",
-     "typed": "(stage 1 plan)",
+     "hero": "5E (CARE): THE SETTLEMENT; JUNE 2005 lands on 'June' (grey '????' before); ANNOUNCED BY THEIR MOTHER / KOKILABEN AMBANI on their words; REUTERS · UPI · 18 JUN 2005",
+     "typed": "THE SETTLEMENT · JUNE 2005 · ANNOUNCED BY THEIR MOTHER · KOKILABEN AMBANI · REUTERS · UPI · 18 JUN 2005",
      "gap_after": 0.6
     },
     {
      "id": 62,
      "text": "Mukesh kept Reliance Industries. Anil took the telecom, power and finance companies.",
      "spoken": "Mukesh kept Reliance Industries. Anil took the telecom, power and finance companies.",
-     "hero": "PLAN 5E: two plain columns: MUKESH: RELIANCE INDUSTRIES, IPCL / ANIL: RELIANCE INFOCOMM, RELIANCE ENERGY, RELIANCE CAPITAL",
-     "typed": "(stage 1 plan)",
+     "hero": "5E (CARE): two plain cards, the same size and style, no arrows, no pink: MUKESH · RELIANCE INDUSTRIES · IPCL and ANIL · RELIANCE INFOCOMM · RELIANCE ENERGY · RELIANCE CAPITAL, each row lit on its word",
+     "typed": "MUKESH · RELIANCE INDUSTRIES · IPCL · INDIAN PETROCHEMICALS CORP · ANIL · RELIANCE INFOCOMM · RELIANCE ENERGY · RELIANCE CAPITAL · TELECOM · POWER · FINANCE",
      "gap_after": 0.9
     },
     {
      "id": 63,
      "text": "So what did that table and chair turn into?",
      "spoken": "So what did that table and chair turn into?",
-     "hero": "PLAN 5F: 1A's desk card returns small (₹150 A MONTH); the arrow out right; turn U5 -> J6",
-     "typed": "(stage 1 plan)",
+     "hero": "5F: 1A's desk returns small on a plain card (THE DESK · MUMBAI, LATE 1950s, a table-and-chair pictogram ringed on 'table and chair', ₹150 A MONTH); a pink arrow to a plain card whose '?' is inked pink on 'turn into' (AFTER 2005); the pink arrow out right; then the turn (U5: V · THE OTHER SIDE · 58,000 TO OVER 35 LAKH SHAREHOLDERS · 1977-2002 · NEXT: WHAT IT TURNED INTO), the fold down to J6",
+     "typed": "THE DESK · MUMBAI, LATE 1950s · ₹150 · A MONTH · ? · AFTER 2005 · (U5: V · THE OTHER SIDE · 58,000 TO OVER 35 LAKH SHAREHOLDERS · 1977-2002 · NEXT: WHAT IT TURNED INTO)",
      "gap_after": 2.8
     }
    ]

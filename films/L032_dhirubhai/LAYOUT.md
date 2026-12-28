@@ -132,7 +132,8 @@ STATE.md "What chapter 3 contains" (the plan below, as stage 1 wrote it)
   (modern photo) beside it.
 - **3F** (40) THE CHAIN strip again, link 3 (yarn: bought from others) "?" -> the arrow out RIGHT.
 
-### IV THE CHAIN (row 4: A polyester, B steel, C-F pipeline; lines 41-54; LEFT) — plan
+### IV THE CHAIN (row 4: A polyester, B steel, C-F pipeline; lines 41-54; LEFT) — BUILT (stage 3), see chapters/ch04.py
+docstring and STATE.md "What chapter 4 contains" (the plan below, as stage 1 wrote it)
 - **4A** (41-42) 1982 · PATALGANGA · POLYESTER FILAMENT YARN (chain link 3 lit); POLYESTER <- PETROCHEMICALS.
 - **4B** (43-45) 1991 · HAZIRA · PETROCHEMICALS (link 4); his 2001 page: "the delicensing of industry, leading to the entry
   of new players" (`F.Q_DELICENSING`; the ONLY politics); 1996-97 $2.5 BILLION HAZIRA COMPLEX · WORLD'S LARGEST PRODUCER OF
@@ -147,7 +148,8 @@ STATE.md "What chapter 3 contains" (the plan below, as stage 1 wrote it)
 - **4F** (53-54) the shareholder ladder (ONE FIGURE = 58,000): 1977 1 -> JUN 2000 37.9 (22 LAKH); his 2001 claim on a
   page (`F.Q_ONE_IN_FOUR`, HIS CLAIM); the arrow out LEFT.
 
-### V THE OTHER SIDE (row 5, pipeline, lines 55-63; RIGHT) — plan (CARE rules in STATE.md)
+### V THE OTHER SIDE (row 5, pipeline, lines 55-63; RIGHT) — BUILT (stage 3), see chapters/ch05.py docstring and
+STATE.md "What chapter 5 contains" (CARE rules in STATE.md; the plan below, as stage 1 wrote it)
 - **5A** (55-56) his 8 Apr 2002 page: "Sales have grown by over 400 times from Rs. 67 crores to Rs. 28,008 crores"
   (`F.SALES_GROWTH_S`); the ladder: APR 2002 60.3 figures (OVER 35 LAKH, merged company).
 - **5B** (57) the same page: the Aden dream sentence (`F.Q_DREAM_PART`); 1D's ADEN dot echoed small.

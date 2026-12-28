@@ -33,6 +33,14 @@ recommendation to buy, sell or hold any security. All ₹ figures are nominal (n
 - R12: Props and diagrams (BOUGHT/MADE chits, tape measure, the brass "₹ ?" plate, the plain 1977 card, the chalked sum).
 - R13: The swatch pictures of III (1 vs 7 offered/asked; ≈ 6 vs ≈ 94 swatches at 10 lakh shares each; the folded slip).
 - R14: The cut-paper crowd of the open-ground meetings (3D): an illustration, numberless.
+- R15: His chairman's statements of IV-V (15 Jun 2001, 24 Jun 1999, 13 Jun 2000, 8 Apr 2002): his published words only.
+- R16: Two plain clippings (5D): Reuters' sentence of 8 Jul 2002 and his words as Reuters / VOA quoted them; no masthead.
+- R17: Industrial props (a polyester spool, a stamped steel nameplate, a pressure gauge with unnumbered ticks): illustrations.
+- R18: THE CHAIN strip of chapter IV (link 3 revealed, link 5 an empty dashed slot, all five lit in turn).
+- R19: The open question answered (4D): 1C's dashed slot filled by a drop of crude oil (an illustration of the answer).
+- R20: The shareholder ladder (ONE FIGURE = 58,000 shareholders: 1, 37.9, 60.3 figures, computed) and the 1-in-4 picture.
+- R21: The schematic map of chapter I returning small (5B): Aden at 17, the route back to Mumbai.
+- R22: Plain printed cards (5C 6 JULY 2002 · DIED · AGED 69; 5E the June 2005 settlement; 5F the ₹150 desk and '?').
 
 ## Type (fonts/LICENSES.txt)
 Teko, Rozha One, Kalam (Indian Type Foundry) and Martel (Dan Reynolds), all SIL Open Font License 1.1, from the Google

@@ -1,6 +1,6 @@
 # L032_dhirubhai: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (28 Dec 2026)
+STATE: STAGE 3 DONE (28 Dec 2026)
 
 Long cinematic film, 1920x1080, **7:26.3 (446.334 s)** since stage 2 (stage 1: 7:26.6, 446.579 s), 83 lines, 1,249 spoken words, 6 takes (= the 6 chapters; lines 82-83, the
 finale, are inside take 6). "How Dhirubhai Ambani Built Reliance From a Table and a Chair". Airs **Mon 18 Jan 2027,
@@ -469,6 +469,196 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   SECOND); the name is left off (CARE).
 - Photos: still only 3 (the one allowed retry answered 429 at both Openverse and Commons).
 
+## Done (stage 3, 28 Dec 2026): chapters IV-V
+
+- `chapters/ch04.py` (row 4, travelled LEFT, 4A..4F at x = 27,000 ... 0: 4A on the polyester filament, 4B on the brushed
+  steel, 4C-4F on the pipe) and `chapters/ch05.py` (row 5, the pipe, travelled RIGHT, 5A..5F at x = 0 ... 27,000); each
+  module's docstring lists its stations. Nothing was changed in ch01-ch03, scene.py, the kit, the voice or the timing
+  (md5 of `audio/narration.m4a`, `timing.json`, `words.json` and the takes checked equal before and after).
+- `facts.py` STAGE 3 BLOCK (above the "later stages" line; the MODEL BLOCK, stage 1's FILM BLOCK and the stage-2 block are
+  untouched): every chapter-4/5 string, asserted. Quotes that the research file gives only in its docstring were added as
+  constants and asserted word for word against the docstring copy: `Q_22LAKH` ("I attribute this success to the continued
+  support of our 22 lakh strong family of Reliance shareholders.", [DHA-AGM00]), `Q_SHARE_2000` ("accounting for over 25%
+  of the country's total refining capacity", [DHA-AGM00]), `Q_SALES_2002` ("Sales have grown by over 400 times from Rs. 67
+  crores to Rs. 28,008 crores", [DHA-EGM02]); `Q_CHAIN_LINES`, `Q_DREAM_LINES` split existing quotes (joined == the
+  original). New computed values: `FIG_2000` 37.93 and `FIG_2002` 60.34 figures (ONE FIGURE = 58,000), `RUNG_GEOM` (s 66,
+  pitch 72 x 78, 2 rows: one scale for every rung), `POLY97_NOTE_S` ($2.5 BILLION HAZIRA COMPLEX, `usd_b`). `PAYOFF[4]` and
+  `PAYOFF[5]` re-assigned (see below). `python3 films/L032_dhirubhai/facts.py`: every assert passes.
+- New items in `items.py` (docstring "Added in stage 3"): `FilamentSpool`, `SteelPlate` (rows stamped on their words,
+  "????" before), `GaugeDial` (unnumbered ticks; the needle is a picture), `CrudeDrop` (a drop that spreads into a pinked
+  swatch of crude), `FigureRung` (+ `draw_figure`, PaperCrowd's figure), `PlainCard` (rows printed by a plain fade or lit
+  from faint), `draw_table_chair` / `Pictogram`; `ChainStrip(dashed=[...])` (an unrevealed ticket as 1C's empty dashed
+  slot; old calls draw as before); `poly_tex` RE-MADE (round glossy filaments with pearly streaks: the polyester read as
+  white satin before) and a stronger specular band on the polyester row.
+- `script.json` hero / typed of lines 41-63 rewritten to what is built (`scratchpad/L032/s3/tools/heroes_s3.py`, asserts
+  text / spoken / gap / id unchanged; diffed against stage 2's copy: only lines 41-63's hero / typed changed);
+  `make_beats.py`: 1 warning, line 58 ("6 JULY 2002" is typed and in the caption text: it is the date `F.DIED_S` the brief
+  and the care rules ask for on the card; the voice says "the sixth of July, two thousand two", so `rule4.py`, which reads
+  the spoken words, passes). `photos.json` recreations R15-R22 (`scratchpad/L032/s3/tools/recreations_s3.py`).
+- Photos: none (none were planned; Openverse / Commons not tried again; nothing downloaded).
+
+### What chapter 4 contains (IV · THE CHAIN, lines 41-54)
+
+- A (41-42, the polyester filament) LINK 3 · YARN: MADE, NOT BOUGHT; **1982** (Rozha, pink, ???? before) on "nineteen
+  eighty-two", PATALGANGA / MAHARASHTRA on "Patalganga", RELIANCE: SET UP 1980-82; a spool of shiny polyester filament
+  lying on the filament bolt (its strand draws off on "polyester"), POLYESTER / FILAMENT YARN (two strings) on their words;
+  along the bottom THE CHAIN (3560 x 480): link 3 (1982 · POLYESTER YARN · PATALGANGA) revealed on "1982", lit on
+  "polyester"; line 42 as a picture: POLYESTER ↑ MADE FROM ↑ PETROCHEMICALS (an Arrow, lit word by word), then link 4's "?"
+  inked pink on "next link" with NEXT: MAKE THEM TOO and a short pink arrow into it.
+- B (43-45, brushed steel) a riveted steel NAMEPLATE stamped on the words: LINK 4 · **1991** ("????" engraved before) ·
+  HAZIRA · GUJARAT · PETROCHEMICALS; RELIANCE: COMMISSIONED 1991; his statement of 15 Jun 2001 (27TH AGM, RECREATION):
+  "the delicensing of industry, leading to the entry of new players" highlighted on "scrapping ... licences", "delicensing
+  of industry" chalk-underlined, ALSO 1991 (pink) on "same year" (the only politics); RELIANCE'S CLAIM (tag) on "Reliance
+  says", **1996-97** on "nineteen ninety-seven", WORLD'S LARGEST / PRODUCER OF / POLYESTER (three strings) lit on their
+  words, $2.5 BILLION HAZIRA COMPLEX · RELIANCE, DUBAI EXPO PAGE.
+- C (46-47, the pipe begins) THE CHAIN at the top: links 1-4 lit, link 5 an empty DASHED slot (1C's dash); a chalk arrow
+  MADE FROM from the slot back to link 4 on "come from"; the slot's "?" inked pink and breathing on "One link", ONE LINK LEFT
+  (tag); below, a pressure GAUGE fitted to the pipe (THE GAUGE: AN ILLUSTRATION; unnumbered ticks): JAMNAGAR / GUJARAT on
+  "Jamnagar", the needle swings and **27** lands on "twenty-seven" with MILLION TONNES A YEAR; A REFINERY · RELIANCE
+  PETROLEUM (plain type); HIS STATEMENTS · JUN 1999, JUN 2000.
+- D (48-49) **THE PAYOFF of 1C's open question.** Left, his statement of 24 Jun 1999 (25TH AGM, RECREATION): only "The
+  Reliance group's sole major feedstock will be crude oil." set (grey rows for the rest), highlighted as he is quoted,
+  "crude oil" chalk-underlined; right, THE QUESTION FROM THE START over 1C's dashed slot (same 380 x 380, dash 34/22, colour
+  and labels: OPEN QUESTION / THE ONE RAW MATERIAL / ANSWERED IN CHAPTER IV) with its pink "?". On "So that was the answer"
+  the camera pushes in on the slot (zoom 1.30, the page wholly out of frame); on "crude oil" (W(49) ≈ 246.24 s) a drop of
+  crude falls in and spreads into a glossy dark SWATCH (pinked edges, the film's unit shape), a pink chalk loop draws round
+  the slot, ANSWERED (pink tag) replaces OPEN QUESTION, **CRUDE OIL** (Rozha) lands, HIS STATEMENT · 24 JUN 1999; the camera
+  rests through the 0.9 s pause (held to E(49) + 0.3) before gliding on.
+- E (50-52) his statement of 13 Jun 2000 (26TH AGM, RECREATION): `F.Q_JAMNAGAR` highlighted as read, "Rs. 25,000 crore" and
+  "less than 36 months" chalk-underlined; JAMNAGAR · 2000: **₹25,000** CRORE on "twenty-five thousand", LESS THAN 36 MONTHS
+  ("LESS THAN ?? MONTHS" before; HIS WORDS) on "under", **OVER 25%** on "quarter" with OF THE COUNTRY'S TOTAL / REFINING
+  CAPACITY (his exact words, `Q_SHARE_2000`; rule 4 forbade "of India's refining capacity") and HIS CLAIM · 13 JUN 2000
+  (tag); along the bottom THE CHAIN complete, every link revealed pale on arrival, each lit on its word in line 52 (Yarn
+  257.39, cloth 257.68, polyester 258.51, petrochemicals 259.33, crude 259.86 s), then the pink arrow along it on "used to
+  buy".
+- F (53-54) THE SHAREHOLDER LADDER, ONE FIGURE = 58,000 SHAREHOLDERS (pink, said on screen; `F.RUNG_GEOM`): 1977 · 58,000 =
+  1 figure; a faint rule; JUN 2000 = 37.9 figures filled from "credited" to land with **22 LAKH** on "twenty-two lakh" (≈ 37.9
+  FIGURES = 22,00,000 ÷ 58,000 · COMPUTED); right, his 13 Jun 2000 page with his phrase (`Q_22LAKH`) highlighted, "22 lakh
+  strong family" underlined; at L(54) his 15 Jun 2001 page (27TH AGM) is laid over it (the first page's type, pins and
+  underline leave) with `F.Q_ONE_IN_FOUR` highlighted, HIS CLAIM · 15 JUN 2001 (tag); bottom left four large paper figures,
+  the fourth inked pink and **1 IN 4** landing on "one in every four" (ILLUSTRATION OF HIS CLAIM); the pink arrow out LEFT at
+  E(54) − 0.05, Veil 0.30; then scene.py's turn: U4 stamped (stage 3's `PAYOFF[4]`: IV · THE CHAIN / FIVE LINKS: FROM YARN
+  BACK TO CRUDE / ONE MAJOR RAW MATERIAL: CRUDE OIL), the fold down to J5, V re-inked.
+- The row's material joins show in the glides: the crimped ferrule (polyester -> steel) in the 4A -> 4B glide, the flange
+  (steel -> pipe) in the 4B -> 4C glide, flanges with bolts between every pipe station.
+
+### What chapter 5 contains (V · THE OTHER SIDE, lines 55-63; the CARE lines 58-62)
+
+- A (55-56) APRIL 2002 · HIS LAST STATEMENT (rule 4: never "his last shareholders' meeting"); his 8 Apr 2002 page (TO
+  SHAREHOLDERS · 8 APR 2002, as 3A; RECREATION) with `Q_SALES_2002` highlighted, "over 400 times" underlined; **OVER 400×**
+  (Rozha, pink) on "four hundred" with ₹67 CRORE TO ₹28,008 CRORE (HIS WORDS · 8 APR 2002) and NOT ADJUSTED FOR INFLATION ·
+  RUPEES OF EACH YEAR (pink); below, the ladder on 4F's scale (same figure size and pitch, faint rules between the rungs):
+  1977 = 1 (ONE FIGURE = 58,000 SHAREHOLDERS beside it), JUN 2000 = 37.9 (22 LAKH), APR 2002 = 60.3 figures filled from
+  "merged" to land with **OVER 35 LAKH** on "thirty-five"; ≈ 60.3 FIGURES · COMPUTED; AFTER THE MERGER WITH RELIANCE
+  PETROLEUM (rule 4: never "the merged company").
+- B (57) 1D's schematic chalk map returns small (SCHEMATIC MAP · AS IN CHAPTER I): ADEN · AT 17 lit and its pink dot pinged
+  on "Aden", the route back to MUMBAI drawn on "coming back"; the same statement's page: "At that time, far away from my
+  native shores in Gujarat," set (not highlighted) and "I had a dream ... global energy giant." (`Q_DREAM_PART`) highlighted
+  as he is quoted.
+- **C (58) his death, by the care rules**: ONE plain printed card (paper, one thin printed rule) on a calm stretch of pipe,
+  laid out before the camera arrives, its small source line printed (RELIANCE · REUTERS · VOA, JULY 2002); its rows printed
+  by a plain 0.5 s fade on their words: 6 JULY 2002 (Martel) on "sixth of July", DIED on "died", AGED 69 on "aged". Ink and
+  grey only: no pink, no portrait, no candle, no black band, no veil, dimming or change of light (strength 0.24 as its
+  neighbours), no movement on the station (no item moves; the camera arrives as the line starts, L(58) + 0.1, and RESTS on
+  two identical keys until E(58) + 0.3, then glides on normally), no sound cue (every item sfx=False).
+- **D (59-60) the criticism, by the care rules**: left, a plain torn clipping, REUTERS · 8 JUL 2002 (RECREATION · REUTERS'
+  WORDS ONLY) with exactly `F.Q_REUTERS_2002`; right, HIS REPLY (lit on "dismissed"; rule 4: never "HE DISMISSED THE
+  CRITICISM") over a second plain clipping, REUTERS / VOA · JUL 2002 (RECREATION · HIS WORDS, AS QUOTED) with exactly
+  `F.Q_CONTROVERSY`. Both laid out on arrival in the same type size; no highlighter, no underline, no stamp, no pink, no
+  names, no list, no headline or masthead; only the light moves from one to the other.
+- **E (61-62) the settlement, by the care rules**: THE SETTLEMENT; **JUNE 2005** (Rozha, ink; grey "????" before, no pop, no
+  pink) on "June"; ANNOUNCED BY THEIR MOTHER / KOKILABEN AMBANI (two strings: rule 4) on "mother" / "Kokilaben"; REUTERS ·
+  UPI · 18 JUN 2005; two plain cards side by side, the same size and style, no arrows between them, no portraits, no pink:
+  MUKESH · RELIANCE INDUSTRIES · IPCL (INDIAN PETROCHEMICALS CORP) and ANIL · RELIANCE INFOCOMM (TELECOM) · RELIANCE ENERGY
+  (POWER) · RELIANCE CAPITAL (FINANCE), each row lit from faint on its word. Nothing after 2005. (`F.Q_KOKILABEN` was not used.)
+- F (63) 1A's desk returns small on a plain card: THE DESK · MUMBAI, LATE 1950s, a line pictogram of a table and a chair
+  (ringed in pink chalk on "table"), ₹150 A MONTH (pink); a pink arrow to a plain card whose "?" is inked pink on "turn into"
+  (AFTER 2005, chapter VI's ticket sub); the pink arrow out RIGHT at E(63) − 0.05, Veil 0.30; then scene.py's turn: U5
+  stamped (stage 3's neutral `PAYOFF[5]`: V · THE OTHER SIDE / 58,000 TO OVER 35 LAKH SHAREHOLDERS / 1977-2002 · NEXT: WHAT
+  IT TURNED INTO: no death date stamped with a flash, no criticism, no split), the fold down to J6, VI re-inked, the ch6
+  placeholder.
+- Past tense for him throughout; no rival, official, politician or journalist is named in chapters IV-V.
+
+### Checked (stage 3, final code, final timing)
+
+- `out/contact_ch04.jpg` (a still per line + 199.1 the arrival, 242.8 the push-in, 246.6 / 247.05 the crude fill, 259.6 the
+  chain lighting) and `out/contact_ch05.jpg` (a still per line + 293.5 the arrival at 5C, 296.0 on the card, 325.4),
+  `out/strips_ch04.jpg` (the 3->4 turn and every glide of IV, the 4D push-in, the payoff, the 4->5 turn) and
+  `out/strips_ch05.jpg` (every glide of V, the arrival at 5C, its rest and the glide out, the 5->6 turn); 1080p / 720p
+  close-ups of 4A (the filament reads as round shiny strands, the spool as a spool), the 4D payoff before / after the fill,
+  4B, 4C, 4E, 4F, 5A-5F. The 720p drafts with voice `out/draft_ch04.mp4` (196.0-277.6 s: the 3->4 turn to the 4->5 turn) and
+  `out/draft_ch05.mp4` (275.0-330.0 s: the 4->5 turn to the 5->6 turn), with frames pulled at the hit words
+  (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`): every land on its word (1982, polyester, 1991, 1996-97, 27,
+  the crude drop at 246.4 s, ₹25,000, OVER 25%, each chain link, 22 LAKH, 1 IN 4, OVER 400×, OVER 35 LAKH, JUNE 2005, the
+  "?" on "turn into"); the turns 3->4, 4->5, 5->6 stamp U3 / U4 / U5 and re-ink J4 / J5 / J6 cleanly.
+- `checks.py films/L032_dhirubhai 196 330 0.2`: **0 findings** (and 0 over 0-330); with maxspeed 30 only stage 4's ch6
+  placeholder line. `rule4.py ... 41 63`: only the narrator reading words shown on their pages / clippings (48, 53, 54, 57,
+  59, 60: the quote is on its document, never typed as a caption). `make_beats.py`: the one line-58 warning above.
+- Fixed after the passes: pages too short for their quotes (a `page_h` helper now sizes every page to its lines); the 1999
+  page set only the sentence he is quoted on (both sentences needed 9 lines); the spool read as a white roller (dark flanges,
+  visible winding); 4C's notes ran into JAMNAGAR / GUJARAT and RELIANCE PETROLEUM; 4F's underline and pins stayed on top of
+  the 2001 page; ALSO 1991 sat on the claim block (now beside the page); the crude fill was a rounded black tile (now a
+  pinked swatch) and ANSWERED repeated ANSWERED IN CHAPTER IV (that label leaves at the fill); the ping rings crossed CRUDE
+  OIL (smaller); 5A's rungs ran together (rules between rungs, tighter rows); 5B's ADEN · AT 17 sat on the route; 5F's ring
+  hid under its card; U4's stage-1 line and the first U5 line were 17 px caps on the ticket (shorter lines).
+
+### For stage 4, from stage 3
+
+- **Chapter VI (lines 64-81, row 6, the pipe, travelled LEFT: 6A at x = 27,000 ... 6F at x = 0)**: Reliance Fresh (Nov 2006,
+  `F.FRESH_S`), Jio (2016; `F.JIO_S` over 542 million, 30 Sep 2026; one line), Jamnagar today (`F.JAMNAGAR_TODAY_S` 1.4
+  million barrels a day, RELIANCE CALLS IT ...: Reliance's superlative), the ₹1,000-in-1977 result (`F.IPO_1000_S`,
+  RELIANCE'S OWN CALCULATION · 31 MAR 2025 · INCL. JIO FINANCIAL SERVICES SHARES, with `F.PAST_RESULTS`), the shareholder
+  ladder completed (SEP 2026 = 87.5 figures, `F.HOLDER_UNITS["30 Sep 2026"]`, 50,72,457, ≈ 87×): **use `F.RUNG_GEOM`** (s 66,
+  pitch 72 x 78, 2 rows; 87.5 figures = 44 columns ≈ 3,170 px: it fits a station only without a label column, so put the
+  labels above the rungs or use 3 rows for ALL rungs shown in VI and say so), the Jio Platforms IPO (`F.JPL_GROSS_S`, ONE
+  SWATCH = THE WHOLE 1977 ISSUE, `F.SW_JPL`), the equity cult today (`F.Q_EQUITY_CULT_2026`, Reliance's release), the market
+  value (`F.MCAP_S`, `F.MCAP_NOTE`, `F.MCAP_MULT_S` with `F.NOMINAL`), what to copy (6E) and what not to (6F, `F.DEBT_S`,
+  `F.PROMOTER_S`, the licence era named only as a limit, no allegation repeated), `F.DISCLAIMER`. The chain strip (3560 x
+  480, `F.CHAIN_S2`) may return in 6E fully lit (4E lights all five).
+- The finale and the 16,799-swatch callback, the end screen (`meta.json` `end_screen`, right 40 % empty from 430.334 s),
+  as LAYOUT.md plans; 5F already echoes 1A's ₹150 desk card (THE DESK · MUMBAI, LATE 1950s, pictogram, ₹150 A MONTH) at
+  (27,000 − 820, 11,600 − 160): the finale may reuse `items.PlainCard` + `items.Pictogram` for line 82.
+- **Sound (CARE): NO sound effect at all on line 58 (293.27-299.22 s) and keep the score calm and level, with no swell or
+  dip, under lines 58-62 (293.3-322.6 s).** The 5C items are sfx=False; but the engine adds an automatic whoosh on fast
+  camera moves: REMOVE or make very soft the glide whooshes into and out of 5C (≈ 292.2-293.4 s and ≈ 299.5-300.8 s), and keep
+  the glides of 5D / 5E soft. The 5D clippings and 5E cards make no cue by themselves.
+- Good cues elsewhere: line 49's payoff (the crude drop lands ≈ W(49, "crude oil") + 0.17 ≈ 246.4 s: a soft low drop / thud
+  and a short shimmer as the pink loop draws, then silence for the 0.9 s pause); the push-in on "So that was the answer"
+  (242.1-242.9 s: a soft riser, no whoosh); line 52's chain: one soft pop per link as it lights (`ChainStrip` cues them at
+  257.36, 257.65, 258.48, 259.30, 259.83 s) and a slide as the arrow runs (262.35 s); the 4B plate stamps (`SteelPlate` cues
+  "stamp" at 1991 / HAZIRA / GUJARAT / PETROCHEMICALS: thin them to one or two); the 4C gauge "tick" as the needle swings;
+  `CrudeDrop` "pop"; the turns' stamps (U4 / U5) as before; a refinery hum far off from 4C on.
+- The full render, captions (the caption band is kept empty in IV-V), the thumbnail (still the hook frame), `credits.md`
+  (a draft: stage 3 added R15-R22 to it and to photos.json) and the pipeline files (`tools/film_spec.py`).
+- Stage 3's scratch: `scratchpad/L032/s3/` (`tools/heroes_s3.py` = hero / typed of lines 41-63, `tools/recreations_s3.py` =
+  R15-R22, `*_stage2.*` = stage 2's items / facts / script / STATE / photos, `voice_md5_before.txt`, `polytest.py`).
+
+### Unsure (stage 3)
+
+- Line 58: `make_beats.py` flags "6 JULY 2002" (typed and in the caption text); kept because the brief and the care rules
+  ask for `F.DIED_S` on the card and the voice says it differently ("the sixth of July, two thousand two"). The card's
+  rows appear by a plain fade on their words (the date on "sixth", DIED on "died", AGED 69 on "aged"); the brief's "no
+  movement" is read as: nothing moves and the camera rests (a plain fade of type is not motion). The owner may prefer all
+  rows printed at once on arrival.
+- Line 58's card says DIED · 6 JULY 2002 · AGED 69 and RELIANCE · REUTERS · VOA, JULY 2002 (the sources of the date and
+  age); the stroke is not typed (the voice says it).
+- 5D shows no highlight at all (the care rule allowed "a neutral grey underline at most"); the light alone leads from the
+  Reuters sentence to his reply. HIS REPLY replaces the brief's "HE DISMISSED THE CRITICISM" (rule 4: line 60 says
+  "dismissed the criticism").
+- 5E: `F.Q_KOKILABEN` was not used (optional, partial, and "the issues between my two sons" could read as a dispute).
+- The polyester row and the spool were re-made to read as filament (1080p checked: round shiny strands); the owner may
+  still find the polyester close to a silk / satin look from far away (in the glides).
+- 4B's claim is split WORLD'S LARGEST / PRODUCER OF / POLYESTER (rule 4), as stage 2 split the Vimal claim; the year shows
+  1996-97 (Reliance's "Between 1996 - 97") while the voice says "By 1997".
+- 4E's OVER 25% sits with his exact words OF THE COUNTRY'S TOTAL / REFINING CAPACITY (a typed quote of his, not read by the
+  narrator) because rule 4 forbade the planned "OVER 25% OF INDIA'S REFINING CAPACITY" while line 51 plays.
+- 4C's gauge is an illustration (unnumbered ticks, labelled); the needle's swing is a picture, the 27 lands at once.
+- The 1999 page sets only "The Reliance group's sole major feedstock will be crude oil." (both sentences of
+  `Q_CHAIN_PAYOFF` needed nine lines; `Q_CHAIN_LINES` is in facts.py if stage 4 wants the chain sentence in VI).
+- `PAYOFF[4]` / `PAYOFF[5]` were re-assigned in the stage-3 block (U4: FIVE LINKS: FROM YARN BACK TO CRUDE; U5: 58,000 TO
+  OVER 35 LAKH SHAREHOLDERS · 1977-2002 · NEXT: WHAT IT TURNED INTO) because stage 1's U4 line and a first U5 line read at 17
+  px caps, and U5 had to stay neutral (no death date stamped with a pink flash and a shake).
+
 ## What stages 2-4 must know
 
 - Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15`; arrive on a station about 0.45 s after its first line
@@ -548,8 +738,8 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
 | 1 I The desk | `chapters/ch01.py` | 1-18 | 0.40 | 86.03 | 85.6 s | 264 | row 1 (y 0), yarn, right | BUILT (stage 1) |
 | 2 II Trader becomes maker | `chapters/ch02.py` | 19-29 | 88.83 | 142.48 | 53.6 s | 156 | row 2 (y 2,900), suiting, left | BUILT (stage 2) |
 | 3 III The equity cult | `chapters/ch03.py` | 30-40 | 145.28 | 195.57 | 50.3 s | 155 | row 3 (y 5,800), shirting, right | BUILT (stage 2) |
-| 4 IV The chain | `chapters/ch04.py` | 41-54 | 198.37 | 274.55 | 76.2 s | 211 | row 4 (y 8,700), polyester/steel/pipe, left | placeholder (stage 3) |
-| 5 V The other side | `chapters/ch05.py` | 55-63 | 277.35 | 325.94 | 48.6 s | 141 | row 5 (y 11,600), pipe, right | placeholder (stage 3) |
+| 4 IV The chain | `chapters/ch04.py` | 41-54 | 198.37 | 274.55 | 76.2 s | 211 | row 4 (y 8,700), polyester/steel/pipe, left | BUILT (stage 3) |
+| 5 V The other side | `chapters/ch05.py` | 55-63 | 277.35 | 325.94 | 48.6 s | 141 | row 5 (y 11,600), pipe, right | BUILT (stage 3) |
 | 6 VI What to copy | `chapters/ch06.py` | 64-81 | 328.75 | 427.13 | 98.4 s | 291 | row 6 (y 14,500), pipe, left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 82-83 | 430.73 | 438.88 | 8.1 s + 7.45 s tail (end 446.33) | 31 | U6, then the lift-off to the whole counter | placeholder (stage 4) |
 
@@ -679,8 +869,9 @@ by hand).
 - [x] Stage 2 (28 Dec 2026): line 6 re-voiced alone ("company"; small.en and medium.en checks), timings / meta / tail /
       notes updated; chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 19-40, the stage-2 facts block,
       new items, recreations R6-R14, turns 1->2, 2->3, 3->4 stripped, contact sheets, 720p drafts, checks clean.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`): THE CHAIN payoff (1C's open loop: crude oil, line 49), the care lines
-      58-62, hero / typed of lines 41-63.
+- [x] Stage 3 (28 Dec 2026): chapters IV-V (`ch04.py`, `ch05.py`): THE CHAIN and its payoff (1C's open loop filled with
+      crude oil on line 49), the care lines 58-62, the stage-3 facts block, new items, hero / typed of lines 41-63,
+      recreations R15-R22, U4 / U5 payoffs, turns 3->4, 4->5, 5->6 stripped, contact sheets, 720p drafts, checks clean.
 - [ ] Stage 4: chapter VI, the finale and end screen (right 40 % empty for 16 s), continuity checks, sound (effects and a
       score made in code; nothing sentimental at line 58), the full render, captions, thumbnail (the hook frame),
       `credits.md`, pipeline files (`tools/film_spec.py`).

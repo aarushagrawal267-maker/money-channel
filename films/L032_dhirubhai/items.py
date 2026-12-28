@@ -61,6 +61,17 @@ Added in stage 2 (chapters II-III):
                   coloured one by one (3B 1 vs 7, 3C ≈ 6 vs ≈ 94 at ONE SWATCH = 10 LAKH SHARES)
     PaperCrowd    a chalked oval ground filling with cut-paper figures, back row to front (3D: numberless, ILLUSTRATION)
     TapeMeasure   a tailor's tape measure unrolling along a curve (2C, a prop: its numbers are decoration)
+Added in stage 3 (chapters IV-V):
+    poly_tex      (re-made) glossy polyester FILAMENT: round strands along x, pearly streaks (it read as cloth before)
+    ChainStrip    (extended) dashed=[...]: an unrevealed ticket drawn as an empty dashed slot (1C's slot style)
+    draw_figure   one cut-paper figure (PaperCrowd's drawing) for any item
+    FilamentSpool a spool of shiny polyester filament lying on its side, a strand drawing off it (4A)
+    SteelPlate    a riveted steel nameplate whose rows are STAMPED at their times ('????' before) (4B)
+    GaugeDial     a pressure gauge on the pipe: unnumbered ticks, the needle swings to a mark (a picture) (4C)
+    CrudeDrop     a drop of crude oil falls into the open-question slot and spreads into a glossy dark square (4D)
+    FigureRung    one rung of the shareholder ladder: n paper figures (fractional last), filled column by column (4F, 5A)
+    PlainCard     a plain printed card, rows printed by a plain fade (no movement) or lit from faint (5C, 5E, 5F)
+    draw_table_chair / Pictogram   a line pictogram of a table and a chair on a card (5F)
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -304,14 +315,35 @@ def shirting_tex():
 
 
 def poly_tex():
-    """512 px tile of glossy polyester filament: very fine bright strands along x with long specular streaks."""
+    """512 px tile of glossy POLYESTER FILAMENT (stage 3): a flat warp of continuous round filaments along x (bright
+    centres, fine dark separations, a slight periodic wave), long pearly specular streaks: shiny strands, not cloth."""
     if "poly" not in _TEX:
         n = 512
-        strands = _aniso_noise(n, 60.0, 0.7, 101)
-        sheen = _aniso_noise(n, 120.0, 18.0, 102)
-        v = 0.95 + 0.025 * strands + 0.05 * np.clip(sheen, -0.5, 2.0)
-        base = np.array(POLY, np.float32)
-        _TEX["poly"] = _img(base[None, None, :] * v[..., None])
+        rng = np.random.default_rng(101)
+        strands, y = [], 0.0
+        while y < n:
+            w = rng.uniform(3.5, 8.5)
+            strands.append((y, w, rng.uniform(-1, 1)))
+            y += w
+        sc = n / y
+        yy = np.arange(n)[:, None].astype(np.float32)
+        xx = np.arange(n)[None, :].astype(np.float32)
+        off = 1.6 * np.sin(2 * math.pi * xx / n * 2 + 0.7) + 0.9 * np.sin(2 * math.pi * xx / n * 5 + 2.1)
+        yv = (yy + off) % n
+        bright = np.zeros((n, n), np.float32)
+        edge = np.zeros((n, n), np.float32)
+        for (y0, w, b) in strands:
+            a0, w0 = y0 * sc, w * sc
+            d = (yv - a0) % n
+            inside = d < w0
+            u = np.where(inside, d / w0, 0)
+            bright += np.where(inside, np.sin(math.pi * u) ** 0.6, 0) * (0.92 + 0.08 * b)
+            edge += np.where(inside, (np.abs(u - 0.5) > 0.42).astype(np.float32), 0)
+        sheen = np.clip(_aniso_noise(n, 140.0, 10.0, 102) - 0.4, 0, None) ** 1.3
+        fine = _aniso_noise(n, 30.0, 0.6, 103)
+        v = 0.80 + 0.17 * bright - 0.08 * edge + 0.11 * sheen + 0.015 * fine
+        base = np.array((238, 240, 246), np.float32)
+        _TEX["poly"] = _img(np.clip(base[None, None, :] * v[..., None], 0, 255))
     return _TEX["poly"]
 
 
@@ -702,9 +734,11 @@ class CounterBoard(Item):
         else:
             off = (0.0, S.top())
             _tile(c, TEXF[mat](), S, TEX_TILE[mat], skia.Paint(), off=off)
-            if mat == "poly":
-                c.drawRect(S, _vgrad(0, S.top(), 0, S.bottom(), [color_t((255, 255, 255), 0.0), color_t((255, 255, 255), 0.18),
-                                                                 color_t((255, 255, 255), 0.0)], [0.2, 0.42, 0.7]))
+            if mat == "poly":     # (stage 3) a glossy sheet of filament: two specular bands, slightly darker edges
+                c.drawRect(S, _vgrad(0, S.top(), 0, S.bottom(),
+                                     [color_t((0, 0, 0), 0.10), color_t((255, 255, 255), 0.0), color_t((255, 255, 255), 0.30),
+                                      color_t((255, 255, 255), 0.0), color_t((255, 255, 255), 0.14), color_t((255, 255, 255), 0.0),
+                                      color_t((0, 0, 0), 0.12)], [0.0, 0.16, 0.30, 0.44, 0.62, 0.78, 1.0]))
 
     def _row(self, c, res, rect, ch, S, k):
         y = row_y(ch)
@@ -1685,13 +1719,14 @@ class ChainStrip(Item):
     z = 28
 
     def __init__(self, x, y, w, t_in, links, reveal=None, lit=None, h=360, gap=None, t_out=None, z=None, sfx=True,
-                 q_lit=None):
+                 q_lit=None, dashed=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.w, self.links, self.h = x, y, w, list(links), h
         n = len(self.links)
         self.reveal = list(reveal) if reveal else [None] * n
         self.lit = list(lit) if lit else [None] * n
         self.q_lit = list(q_lit) if q_lit else [None] * n
+        self.dashed = list(dashed) if dashed else [False] * n     # (stage 3) an unrevealed ticket drawn as a dashed slot
         self.gap = gap if gap is not None else w * 0.06
         self.tw = (w - self.gap * (n - 1)) / n
 
@@ -1742,6 +1777,21 @@ class ChainStrip(Item):
             shown = rv is not None and t >= rv
             v = ramp(t, self.lit[i], 0.3) if self.lit[i] is not None else 0.0
             R = skia.Rect.MakeXYWH(cx - self.tw / 2, self.y - self.h / 2, self.tw, self.h)
+            if self.dashed[i] and not shown:                       # (stage 3) an empty slot: no card, a dashed edge
+                dp = paint((150, 138, 120), 0.9 * a, stroke=10)
+                dp.setPathEffect(skia.DashPathEffect.Make([34, 22], 0))
+                c.drawRoundRect(R.makeInset(6, 6), 30, 30, paint((0, 0, 0), 0.06 * a))
+                c.drawRoundRect(R.makeInset(6, 6), 30, 30, dp)
+                q = self.q_lit[i]
+                qv = ramp(t, q, 0.3) if q is not None else 0.0
+                k = 1.0 + (0.06 * math.sin(max(0.0, t - q) * 5.0) if qv > 0 else 0.0)
+                if qv > 0:
+                    dq = paint(ACCENT, 0.9 * a * qv, stroke=10)
+                    dq.setPathEffect(skia.DashPathEffect.Make([34, 22], 0))
+                    c.drawRoundRect(R.makeInset(6, 6), 30, 30, dq)
+                draw_text(c, res, "?", cx, self.y + self.h * 0.16 * k, self.h * 0.5 * k, "display",
+                          _mix((160, 150, 134), ACCENT_DEEP, qv), a, 0.0, "center")
+                continue
             c.drawRect(R.makeOffset(10, 14), paint((0, 0, 0), 0.28 * a, blur=10))
             c.drawRect(R, paint(_mix((226, 218, 200), PAPER, max(v, 0.4 if shown else 0.0)), a))
             c.drawRect(R.makeInset(14, 14), paint(_mix((176, 164, 146), (92, 64, 50), v), 0.7 * a, stroke=4))
@@ -2150,3 +2200,403 @@ class TapeMeasure(Item):
                               "cond", (70, 60, 40), 0.8 * a, 0.0, "center")
             d += 14.0
             k += 1
+
+
+# ====================================================================== stage 3 (chapters IV-V, 28 Dec 2026)
+
+def draw_figure(c, x, y, s, rgb, a=1.0, shadow=True):
+    """one small CUT-PAPER FIGURE (head and shoulders, PaperCrowd's drawing): (x, y) = the figure's centre, s its size"""
+    if a <= 0:
+        return
+    c.save(); c.translate(x, y)
+    body = skia.Path()
+    body.moveTo(-s * 0.42, s * 0.42); body.cubicTo(-s * 0.42, s * 0.02, -s * 0.30, -s * 0.06, 0, -s * 0.06)
+    body.cubicTo(s * 0.30, -s * 0.06, s * 0.42, s * 0.02, s * 0.42, s * 0.42); body.close()
+    if shadow:
+        sh = skia.Path(body); sh.offset(s * 0.06, s * 0.08)
+        c.drawPath(sh, paint((0, 0, 0), 0.30 * a, blur=s * 0.05))
+        c.drawCircle(s * 0.06, -s * 0.26, s * 0.19, paint((0, 0, 0), 0.30 * a, blur=s * 0.05))
+    c.drawPath(body, paint(rgb, a))
+    c.drawCircle(0, -s * 0.33, s * 0.19, paint(_shade(rgb, 1.04), a))
+    c.drawPath(body, paint(_shade(rgb, 0.75), 0.5 * a, stroke=max(1.5, s * 0.035)))
+    c.restore()
+
+
+class FilamentSpool(Item):
+    """A spool of glossy POLYESTER FILAMENT lying on its side on the bolt (seen from above, axis along x): two end
+    flanges, the cross-wound body with a specular band, and one strand running off it in a gentle curve that draws on
+    from strand_t (to `strand_to`, a world point). (x, y) = centre of the body; s = scale (body 900 x 440 at s=1).
+    FilamentSpool(x, y, s, t_in, strand_t=None, strand_to=None, lit_t=None)  (lit_t: a rani-pink tag ring round it)"""
+    z = 24
+
+    def __init__(self, x, y, s, t_in, strand_t=None, strand_to=None, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.s, self.strand_t, self.strand_to = x, y, s, strand_t, strand_to
+
+    def bounds(self, res):
+        R = skia.Rect.MakeXYWH(self.x - 700 * self.s, self.y - 420 * self.s, 1400 * self.s, 840 * self.s)
+        if self.strand_to:
+            R.join(skia.Rect.MakeXYWH(self.strand_to[0] - 100, self.strand_to[1] - 100, 200, 200))
+        return R
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        bw, bh, fw, fh = 900 * s, 440 * s, 70 * s, 600 * s
+        x0, y0 = self.x - bw / 2, self.y - bh / 2
+        # the strand (under the spool): from the body's lower right, a gentle S along the bolt
+        if self.strand_to and self.strand_t is not None:
+            u = ease_in_out(ramp(t, self.strand_t, 0.9))
+            if u > 0:
+                p = skia.Path()
+                sx, sy = self.x + bw * 0.18, self.y + bh * 0.48
+                tx, ty = self.strand_to
+                p.moveTo(sx, sy)
+                p.cubicTo(sx + (tx - sx) * 0.15 + 120 * s, sy + (ty - sy) * 0.55 + 120 * s, tx - (tx - sx) * 0.3,
+                          ty - (ty - sy) * 0.45, tx, ty)
+                pp = partial_path(p, u)
+                c.drawPath(pp, paint((0, 0, 0), 0.30 * a, stroke=14 * s, blur=5))
+                c.drawPath(pp, paint((120, 126, 140), a, stroke=11 * s))
+                c.drawPath(pp, paint((255, 255, 255), 0.9 * a, stroke=4 * s))
+        body = skia.Rect.MakeXYWH(x0, y0, bw, bh)
+        c.drawRect(body.makeOffset(26 * s, 34 * s), paint((0, 0, 0), 0.40 * a, blur=22 * s))
+        c.save(); c.clipRect(body, skia.ClipOp.kIntersect, True)
+        c.drawRect(body, _vgrad(0, y0, 0, y0 + bh, [(96, 102, 118), (200, 204, 216), (255, 255, 255), (214, 218, 230),
+                                                     (120, 126, 142)], [0, 0.22, 0.36, 0.66, 1.0], a))
+        k = 0                                                       # the winding: fine circumferential filaments
+        xx = x0
+        while xx < x0 + bw:
+            c.drawLine(xx, y0, xx, y0 + bh, paint((110, 116, 132), 0.40 * a, stroke=2.4 * s))
+            xx += (6 + 3 * _hash(k * 1.3)) * s
+            k += 1
+        for j in range(-6, 16):                                     # the cross-wind (a faint diamond pattern)
+            xa = x0 + j * 70 * s
+            c.drawLine(xa, y0, xa + bh * 0.55, y0 + bh, paint((255, 255, 255), 0.35 * a, stroke=3 * s))
+            c.drawLine(xa + bh * 0.55, y0, xa, y0 + bh, paint((100, 106, 122), 0.22 * a, stroke=3 * s))
+        c.drawRect(skia.Rect.MakeXYWH(x0, y0 + bh * 0.28, bw, bh * 0.10), paint((255, 255, 255), 0.75 * a, blur=10 * s))
+        c.restore()
+        c.drawRect(body, paint((60, 64, 76), 0.6 * a, stroke=4 * s))
+        for fx in (x0 - fw, x0 + bw):                               # the two end flanges (dark plastic, seen edge-on)
+            F_ = skia.Rect.MakeXYWH(fx, self.y - fh / 2, fw, fh)
+            c.drawRoundRect(F_.makeOffset(18 * s, 26 * s), 18 * s, 18 * s, paint((0, 0, 0), 0.45 * a, blur=14 * s))
+            c.drawRoundRect(F_, 18 * s, 18 * s, _vgrad(fx, 0, fx + fw, 0, [(40, 44, 54), (110, 116, 130), (34, 38, 46)],
+                                                         None, a))
+
+
+class SteelPlate(Item):
+    """A riveted STEEL NAMEPLATE (darker brushed steel, bevelled edge, four screws) with STAMPED rows: each row is
+    pressed into the plate at its lit_t (engraved: dark type with a light lower edge, a brief bright flash); before
+    that it shows `pre` (e.g. '????') faintly engraved, or nothing. (x, y) = centre.
+    rows = [(text, size, font, dx, dy, lit_t, align, pre)]  (dx, dy: the text's anchor from the centre; dy = baseline)
+    SteelPlate(x, y, w, h, t_in, rows, rot=0)"""
+    z = 24
+
+    def __init__(self, x, y, w, h, t_in, rows, rot=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.rows, self.rot = x, y, w, h, list(rows), rot
+
+    def bounds(self, res):
+        m = max(self.w, self.h)
+        return skia.Rect.MakeXYWH(self.x - m, self.y - m, 2 * m, 2 * m)
+
+    def cues(self):
+        return [("stamp", r[5], 0.3, {}) for r in self.rows if r[5] is not None and r[7] is not None] if self.sfx else []
+
+    def texts_for_check(self, res):
+        out = []
+        for (txt, size, font, dx, dy, lit_t, align, pre) in self.rows:
+            w = kit.text_width(res, txt, size, font, 0.04)
+            cx = self.x + dx + (w / 2 if align == "left" else -w / 2 if align == "right" else 0)
+            out.append((txt, size, font, (cx, self.y + dy)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        c.drawRoundRect(R.makeOffset(26, 36), 26, 26, paint((0, 0, 0), 0.45 * a, blur=26))
+        c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, 26, 26), skia.ClipOp.kIntersect, True)
+        pp = skia.Paint(); pp.setAlphaf(a)
+        _tile(c, steel_tex(), R, 700.0, pp, off=(R.left(), R.top()))
+        c.drawRect(R, paint((60, 66, 74), 0.30 * a))                 # darker than the bolt's steel
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [color_t((255, 255, 255), 0.10), color_t((0, 0, 0), 0.0),
+                                                                       color_t((0, 0, 0), 0.14)], [0, 0.5, 1], a))
+        c.restore()
+        c.drawRoundRect(R, 26, 26, paint((236, 240, 244), 0.55 * a, stroke=8))
+        c.drawRoundRect(R.makeInset(18, 18), 18, 18, paint((40, 44, 50), 0.55 * a, stroke=5))
+        for (sx, sy) in ((R.left() + 70, R.top() + 70), (R.right() - 70, R.top() + 70), (R.left() + 70, R.bottom() - 70),
+                         (R.right() - 70, R.bottom() - 70)):
+            c.drawCircle(sx + 4, sy + 6, 26, paint((0, 0, 0), 0.4 * a, blur=4))
+            c.drawCircle(sx, sy, 24, _vgrad(sx - 24, sy - 24, sx + 24, sy + 24, [(230, 234, 238), (120, 126, 134)], None, a))
+            c.drawLine(sx - 15, sy - 6, sx + 15, sy + 6, paint((70, 76, 84), 0.9 * a, stroke=5))
+        for (txt, size, font, dx, dy, lit_t, align, pre) in self.rows:
+            v = 1.0 if lit_t is None else (1.0 if t >= lit_t else 0.0)
+            tr = 0.04 if font == "cond" else 0.0
+            if v <= 0:
+                if pre:
+                    draw_text(c, res, pre, dx, dy, size, font, (88, 94, 102), 0.45 * a, tr, align)
+                continue
+            fl = (1 - ramp(t, lit_t, 0.35)) if lit_t is not None else 0.0
+            draw_text(c, res, txt, dx + 3, dy + 4, size, font, (226, 230, 236), 0.55 * a, tr, align)   # the stamped edge
+            draw_text(c, res, txt, dx, dy, size, font, _mix((28, 30, 36), (255, 255, 255), 0.5 * fl), a, tr, align)
+        c.restore()
+
+
+class GaugeDial(Item):
+    """A round PRESSURE GAUGE fitted to the pipe (seen from above): chrome bezel, a white face with UNNUMBERED ticks on a
+    270-degree arc, a dark needle that rests at zero and swings at t_swing to `frac` of the arc (a picture: the figure is
+    set by the chapter, landing at once), a rani-pink mark at that point. (x, y) = centre; r = the bezel's radius.
+    GaugeDial(x, y, r, t_in, t_swing, frac=0.8)"""
+    z = 24
+
+    def __init__(self, x, y, r, t_in, t_swing, frac=0.8, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.t_swing, self.frac = x, y, r, t_swing, frac
+
+    def bounds(self, res):
+        R = self.r * 1.3
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R + self.r * 0.6)
+
+    def cues(self):
+        return [("tick", self.t_swing, 0.3, {})] if self.sfx else []
+
+    def _ang(self, u):
+        return math.radians(135 + 270 * u)                          # 0 at the lower left, 1 at the lower right
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        st = skia.Rect.MakeXYWH(x - r * 0.18, y + r * 0.85, r * 0.36, r * 0.55)   # the stem into the pipe
+        c.drawRect(st.makeOffset(16, 22), paint((0, 0, 0), 0.35 * a, blur=10))
+        c.drawRect(st, _vgrad(st.left(), 0, st.right(), 0, [(120, 104, 60), (214, 186, 110), (118, 98, 54)], None, a))
+        c.drawCircle(x + 22, y + 30, r * 1.02, paint((0, 0, 0), 0.45 * a, blur=22))
+        c.drawCircle(x, y, r, _vgrad(x - r, y - r, x + r, y + r, [(246, 248, 250), (150, 156, 164), (228, 232, 236),
+                                                                  (110, 116, 124)], [0, 0.35, 0.65, 1], a))
+        c.drawCircle(x, y, r * 0.88, paint((250, 248, 242), a))
+        c.drawCircle(x, y, r * 0.88, paint((60, 64, 70), 0.5 * a, stroke=4))
+        for k in range(41):
+            u = k / 40
+            th = self._ang(u)
+            major = k % 5 == 0
+            r0, r1 = r * (0.66 if major else 0.72), r * 0.80
+            c.drawLine(x + math.cos(th) * r0, y + math.sin(th) * r0, x + math.cos(th) * r1, y + math.sin(th) * r1,
+                       paint((60, 54, 50), 0.85 * a, stroke=(9 if major else 4)))
+        arc = skia.Path(); arc.addArc(skia.Rect.MakeXYWH(x - r * 0.80, y - r * 0.80, r * 1.6, r * 1.6), 135, 270)
+        c.drawPath(arc, paint((60, 54, 50), 0.6 * a, stroke=4))
+        u = clamp(ease_out_back(ramp(t, self.t_swing, 0.9), 1.1)) * self.frac if t >= self.t_swing else 0.0
+        if t >= self.t_swing + 0.5:
+            th = self._ang(self.frac)
+            v = ramp(t, self.t_swing + 0.5, 0.3)
+            c.drawCircle(x + math.cos(th) * r * 0.73, y + math.sin(th) * r * 0.73, r * 0.06, paint(ACCENT, a * v))
+        th = self._ang(u)
+        nx, ny = x + math.cos(th) * r * 0.70, y + math.sin(th) * r * 0.70
+        bx, by = x - math.cos(th) * r * 0.14, y - math.sin(th) * r * 0.14
+        c.drawLine(bx + 8, by + 12, nx + 8, ny + 12, paint((0, 0, 0), 0.3 * a, stroke=r * 0.05, blur=6))
+        c.drawLine(bx, by, nx, ny, paint((30, 28, 30), a, stroke=r * 0.045))
+        c.drawCircle(x, y, r * 0.09, _vgrad(x - r * 0.09, y - r * 0.09, x + r * 0.09, y + r * 0.09,
+                                            [(200, 204, 210), (60, 64, 70)], None, a))
+        g = skia.Path(); g.addArc(skia.Rect.MakeXYWH(x - r * 0.86, y - r * 0.86, r * 1.72, r * 1.72), 200, 70)
+        c.drawPath(g, paint((255, 255, 255), 0.5 * a, stroke=r * 0.05))   # the glass's reflection
+
+
+class CrudeDrop(Item):
+    """The open question answered: a drop of CRUDE OIL falls into the slot at t_in and spreads into a glossy dark square
+    the size of the slot (a 'swatch' of crude: black-brown, a specular streak), with a soft ripple. (x, y) = centre,
+    s = the square's side. CrudeDrop(x, y, s, t_in)"""
+    z = 46
+
+    def __init__(self, x, y, s, t_in, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s = x, y, s
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s * 1.5, self.y - self.s * 2.5, self.s * 3, self.s * 4)
+
+    def cues(self):
+        return [("pop", self.t_in + 0.22, 0.5, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t_in:
+            return
+        x, y, s = self.x, self.y, self.s
+        fall = ramp(t, self.t_in, 0.22)
+        if fall < 1:                                                 # the drop falling in
+            yy = y - s * 1.2 * (1 - ease_in_out(fall) ** 1.6)
+            d = s * 0.22
+            p = skia.Path(); p.moveTo(x, yy - d * 1.6)
+            p.cubicTo(x + d * 0.9, yy - d * 0.4, x + d, yy + d, x, yy + d); p.cubicTo(x - d, yy + d, x - d * 0.9, yy - d * 0.4, x, yy - d * 1.6)
+            c.drawPath(p, paint((22, 16, 12), a))
+            c.drawCircle(x - d * 0.3, yy, d * 0.2, paint((255, 255, 255), 0.6 * a))
+            return
+        u = ease_out_cubic(ramp(t, self.t_in + 0.22, 0.45))          # spreads into a SWATCH of crude (pinked edges)
+        h = s / 2 * (0.25 + 0.75 * u)
+        pk = u * u                                                   # the pinking appears as the pool settles
+        n = 9
+        pts = []
+        for side in range(4):
+            for k in range(n):
+                w_ = (k + 0.5) / n
+                o = h * (1.0 if k % 2 == 0 else 1.0 - 0.08 * pk)
+                c_ = -h + 2 * h * w_
+                pts.append({0: (c_, -o), 1: (o, c_), 2: (-c_, o), 3: (-o, -c_)}[side])
+        rnd = 1.0 - pk                                               # a round pool first, a square swatch last
+        path = skia.Path()
+        for j, (px, py) in enumerate(pts):
+            ang = math.atan2(py, px)
+            rr = h * 1.05
+            qx, qy = x + px * pk + math.cos(ang) * rr * rnd, y + py * pk + math.sin(ang) * rr * rnd
+            path.moveTo(qx, qy) if j == 0 else path.lineTo(qx, qy)
+        path.close()
+        sh = skia.Path(path); sh.offset(s * 0.04, s * 0.06)
+        c.drawPath(sh, paint((0, 0, 0), 0.35 * a, blur=s * 0.05))
+        c.drawPath(path, _vgrad(x - h, y - h, x + h, y + h, [(62, 46, 32), (18, 13, 10), (6, 5, 5)], [0, 0.5, 1], a))
+        c.save(); c.clipPath(path, skia.ClipOp.kIntersect, True)
+        hl = skia.Path(); hl.addOval(skia.Rect.MakeXYWH(x - h * 0.78, y - h * 0.82, h * 1.05, h * 0.34))
+        c.drawPath(hl, paint((255, 250, 240), 0.32 * a, blur=s * 0.03))
+        c.drawCircle(x + h * 0.42, y + h * 0.38, h * 0.12, paint((255, 250, 240), 0.20 * a, blur=s * 0.02))
+        for k in range(3):                                           # a faint oily sheen (no colour beyond warm greys)
+            c.drawArc(skia.Rect.MakeXYWH(x - h * (0.9 - 0.2 * k), y - h * (0.3 - 0.15 * k), h * (1.6 - 0.3 * k),
+                                         h * (1.2 - 0.2 * k)), 200, 70, False,
+                      paint((200, 190, 170), 0.10 * a, stroke=s * 0.012))
+        c.restore()
+        rp = ramp(t, self.t_in + 0.22, 0.8)                          # a ripple as it lands
+        if 0 < rp < 1:
+            c.drawCircle(x, y, s * (0.3 + 0.6 * rp), paint((40, 30, 24), 0.4 * (1 - rp) * a, stroke=s * 0.03))
+
+
+class FigureRung(Item):
+    """One rung of the SHAREHOLDER LADDER: n small cut-paper figures (ONE FIGURE = a stated number of shareholders; n may
+    be fractional: the last figure is cut to its fraction, straight edge) in `rows` rows, filled COLUMN by column so the
+    rung's length is the count. Every place is laid out pale from t_in; the figures take their paper colour one by one
+    from t0 to t1 (a picture: the count's label lands at once, set by the chapter). (x, y) = centre of the top-left
+    figure; s = size, px / py = the pitch (every rung on one scale shares s, px, py). rgb = one paper colour for all.
+    FigureRung(x, y, n, rows, s, px, py, t_in, t0, t1, seed=0, rgb=None)"""
+    z = 24
+    PAPERS = PaperCrowd.PAPERS
+
+    def __init__(self, x, y, n, rows, s, px, py, t_in, t0, t1, seed=0, rgb=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.rows, self.s, self.px, self.py = x, y, n, rows, s, px, py
+        self.t0, self.t1, self.seed, self.rgb = t0, t1, seed, rgb
+        self.cells = int(math.ceil(n - 1e-9))
+
+    def cols(self):
+        return int(math.ceil(self.cells / self.rows))
+
+    def xy(self, k):
+        return self.x + (k // self.rows) * self.px, self.y + (k % self.rows) * self.py
+
+    def right(self):
+        """world x of the rung's right end (the last figure's right edge)"""
+        return self.x + (self.cols() - 1) * self.px + self.s / 2
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.px, self.y - self.py, self.x + (self.cols() + 1) * self.px,
+                                  self.y + (self.rows + 1) * self.py)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        lit = self.cells * ramp(t, self.t0, max(0.01, self.t1 - self.t0)) if t >= self.t0 else 0.0
+        for k in range(self.cells):
+            x, y = self.xy(k)
+            frac = min(1.0, self.n - k)
+            rgb = self.rgb or self.PAPERS[int(_hash(k * 2.3 + self.seed) * len(self.PAPERS)) % len(self.PAPERS)]
+            v = clamp(lit - k)
+            if frac < 1.0:
+                c.save(); c.clipRect(skia.Rect.MakeLTRB(x - self.s, y - self.s, x - self.s / 2 + self.s * frac, y + self.s))
+            draw_figure(c, x, y, self.s, GHOST, a * 0.28 * (1 - v), shadow=False)
+            if v > 0:
+                k_ = 0.75 + 0.25 * ease_out_cubic(v)
+                draw_figure(c, x, y + self.s * 0.1 * (1 - v), self.s * k_, rgb, a * min(1.0, v * 2))
+            if frac < 1.0:
+                c.restore()
+
+
+class PlainCard(Item):
+    """A PLAIN PRINTED CARD lying on the bolt: off-white card, one thin printed rule inside its edge, no eyelet, no brass,
+    no ornament. rows = [(text, size, font, rgb, dx, dy, lit_t, align, mode)]: mode 'fade' = the row is printed (a plain
+    0.5 s fade, no movement) at lit_t; 'dim' = laid out faint until lit_t; None = there from t_in. (x, y) = centre.
+    PlainCard(x, y, w, h, t_in, rows, rot=0, rule=True)"""
+    z = 26
+
+    def __init__(self, x, y, w, h, t_in, rows, rot=0.0, rule=True, t_out=None, z=None, sfx=False, dim_rgb=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.rows, self.rot, self.rule = x, y, w, h, list(rows), rot, rule
+        self.dim_rgb = dim_rgb or (196, 186, 168)
+
+    def bounds(self, res):
+        m = max(self.w, self.h)
+        return skia.Rect.MakeXYWH(self.x - m, self.y - m, 2 * m, 2 * m)
+
+    def texts_for_check(self, res):
+        out = []
+        for (txt, size, font, rgb, dx, dy, lit_t, align, mode) in self.rows:
+            w = kit.text_width(res, txt, size, font, 0.04)
+            cx = self.x + dx + (w / 2 if align == "left" else -w / 2 if align == "right" else 0)
+            out.append((txt, size, font, (cx, self.y + dy)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        c.drawRect(R.makeOffset(20, 30), paint((0, 0, 0), 0.38 * a, blur=22))
+        pp = skia.Paint(); pp.setAlphaf(a)
+        _tile(c, paper_tex(), R, 800.0, pp, off=(R.left(), R.top()))
+        c.drawRect(R, paint((150, 140, 120), 0.5 * a, stroke=4))
+        if self.rule:
+            c.drawRect(R.makeInset(50, 50), paint((120, 108, 96), 0.55 * a, stroke=4))
+        for (txt, size, font, rgb, dx, dy, lit_t, align, mode) in self.rows:
+            tr = 0.05 if font == "cond" else 0.01
+            if mode == "fade" and lit_t is not None:
+                v = ramp(t, lit_t, 0.5)
+                if v > 0:
+                    draw_text(c, res, txt, dx, dy, size, font, rgb, a * v, tr, align)
+            elif mode == "dim" and lit_t is not None:
+                v = ramp(t, lit_t, 0.3)
+                draw_text(c, res, txt, dx, dy, size, font, _mix(self.dim_rgb, rgb, v), a, tr, align)
+            else:
+                draw_text(c, res, txt, dx, dy, size, font, rgb, a, tr, align)
+        c.restore()
+
+
+def draw_table_chair(c, x, y, s, rgb=INK, a=1.0):
+    """a plain line PICTOGRAM of a small table and a chair (side view, printed on a card): (x, y) = the floor line's
+    centre, s = scale (about 520 wide, 300 high at s=1)"""
+    p = paint(rgb, a, stroke=14 * s)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.drawLine(-260, 0, 260, 0, paint(rgb, 0.35 * a, stroke=6))                  # the floor
+    c.drawLine(-250, -200, 60, -200, p)                                         # the table top
+    c.drawLine(-220, -200, -220, 0, p); c.drawLine(30, -200, 30, 0, p)          # its legs
+    c.drawLine(130, -110, 230, -110, p)                                         # the chair's seat
+    c.drawLine(230, -110, 230, -300, p)                                         # its back
+    c.drawLine(140, -110, 140, 0, p); c.drawLine(225, -110, 225, 0, p)          # its legs
+    c.restore()
+
+
+class Pictogram(Item):
+    """draw_table_chair as an item (5F: 1A's desk returns small). Pictogram(x, y, s, t_in, rgb=INK)"""
+    z = 30
+
+    def __init__(self, x, y, s, t_in, rgb=INK, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.s, self.rgb = x, y, s, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300 * self.s, self.y - 340 * self.s, 600 * self.s, 380 * self.s)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a > 0:
+            draw_table_chair(c, self.x, self.y, self.s, self.rgb, a)

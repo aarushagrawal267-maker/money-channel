@@ -1073,6 +1073,157 @@ assert PAYOFF[2][1] == "1966: THE NARODA MILL · THE VIMAL BRAND" and PAYOFF[3][
 assert deb_shares > 9 * CRORE                                           # U3: "THEN DEBENTURES: 9 CRORE+ NEW SHARES"
 
 
+# ======================================================================== THE STAGE 3 BLOCK (28 Dec 2026): chapters IV-V
+# Every on-screen string of chapters 4 and 5, computed from the blocks above and asserted (the MODEL BLOCK, stage 1's FILM
+# BLOCK and the stage-2 block are untouched). No new research: the few quotes added here live in the research file's
+# docstring (copied verbatim into this file's docstring) and are asserted against it word for word. Rule 4 (never type 3+
+# consecutive words the narrator says while they show) forced the splits noted beside the strings.
+
+# ---------------------------------------------------------------- 1. chapter IV (lines 41-54)
+# 4A Patalganga, 1982: polyester filament yarn (THE CHAIN, link 3); polyester <- petrochemicals
+PAT_HEAD_S = "LINK 3 · YARN: MADE, NOT BOUGHT"                           # callback to 3F's BOUGHT FROM OTHERS
+PAT_YEAR_S, PAT_NAME_S, PAT_STATE_S = CHAIN[2][0], "PATALGANGA", "MAHARASHTRA"
+assert PAT_YEAR_S == "1982" == CHAIN_S2[2][0] and CHAIN[2][1] == "Patalganga, Maharashtra" and CHAIN_S2[2][2] == PAT_NAME_S
+PAT_SRC_S = "RELIANCE: SET UP 1980-82"                                 # [RIL-HIST] "1980-82 Reliance sets up ..."
+assert "1980-82 Reliance sets up its first petrochemicals and polyester filament yarn plant in Patalganga" in _DOC
+POLY_LABELS = ("POLYESTER", "FILAMENT YARN")                            # rule 4: line 41 says "polyester filament yarn"
+assert " ".join(POLY_LABELS).lower() == "polyester filament yarn" and "polyester filament yarn" in CHAIN[2][2]
+MADE_FROM_S = "MADE FROM"                                                # line 42 as a picture: POLYESTER <- PETROCHEMICALS
+PETCHEM_S = CHAIN_S2[3][1]
+assert PETCHEM_S == "PETROCHEMICALS"
+PAT_NEXT_S = "NEXT: MAKE THEM TOO"                                       # rule 4: never "THE NEXT LINK BACK"
+# 4B Hazira, 1991 (link 4) on a stamped steel plate; delicensing (his 2001 words: the ONLY politics); 1996-97 (Reliance's claim)
+HAZ_LINK_S, HAZ_YEAR_S, HAZ_NAME_S, HAZ_STATE_S = "LINK 4", CHAIN[3][0], "HAZIRA", "GUJARAT"
+assert HAZ_YEAR_S == "1991" == CHAIN_S2[3][0] and CHAIN[3][1] == "Hazira, Gujarat" and CHAIN_S2[3][2] == HAZ_NAME_S
+HAZ_PROD_S = PETCHEM_S                                                   # what Hazira made: the next link back
+HAZ_SRC_S = "RELIANCE: COMMISSIONED 1991"
+assert "1991 Reliance commissions the Hazira plant" in _DOC and "Commissioned in 1991" in _DOC
+AGM01_HEAD_S = "27TH AGM · 15 JUN 2001"                                  # SRC_AGM01, short (a page header)
+assert SRC_AGM01.endswith(AGM01_HEAD_S)
+assert Q_DELICENSING in _DOC                                             # [DHA-AGM01], word for word
+DELIC_TAG_S = "ALSO 1991"                                                # rule 4: line 44 says "That same year"
+POLY97_YEAR_S = "1996-97"                                                # the voice: "By 1997"; Reliance: "Between 1996 - 97"
+POLY97_CLAIM = ("WORLD'S LARGEST", "PRODUCER OF", "POLYESTER")           # rule 4: three strings, never one
+assert ("becoming the " + " ".join(POLY97_CLAIM).lower() + ".") in _DOC and "Between 1996 - 97, completed" in _DOC
+HAZ_COMPLEX_S = usd_b(HAZIRA_COMPLEX_USD) + " HAZIRA COMPLEX COMPLETED"  # "$2.5 BILLION HAZIRA COMPLEX COMPLETED"
+assert HAZ_COMPLEX_S == "$2.5 BILLION HAZIRA COMPLEX COMPLETED" and "completed the $2.5 billion Hazira Complex" in _DOC
+POLY97_SRC_S = "RELIANCE, DUBAI EXPO PAGE"
+assert SRC_EXPO.startswith(POLY97_SRC_S) and POLY_1997_SRC.endswith("(RELIANCE'S CLAIM)")
+POLY97_NOTE_S = usd_b(HAZIRA_COMPLEX_USD) + " HAZIRA COMPLEX · " + POLY97_SRC_S   # one note line (fits the station)
+assert POLY97_NOTE_S == "$2.5 BILLION HAZIRA COMPLEX · RELIANCE, DUBAI EXPO PAGE"
+# 4C one link left; Jamnagar, 27 million tonnes a year (a gauge on the pipe: the needle is a picture, 27 lands at once)
+ONE_LEFT_S = "ONE LINK LEFT"                                             # rule 4: line 46 says "One link was left"
+JAM_NAME_S, JAM_STATE_S = "JAMNAGAR", "GUJARAT"
+assert CHAIN[4][1] == "Jamnagar, Gujarat" and CHAIN_S2[4][2] == JAM_NAME_S
+JAM_27_S, JAM_UNIT_S = str(JAMNAGAR_2000["capacity_mtpa"]), "MILLION TONNES A YEAR"
+assert JAM_27_S + " " + JAM_UNIT_S == JAMNAGAR_CAP_S and JAM_27_S == "27"
+JAM_WHAT_S = ("A REFINERY", "RELIANCE PETROLEUM")                        # [DHA-AGM99] "Reliance Petroleum's (RPL) 27 million tonne
+assert "Reliance Petroleum's (RPL) 27 million tonne grassroots refinery" in _DOC     # grassroots refinery"; plain type
+JAM_SRC_S = "HIS STATEMENTS · JUN 1999, JUN 2000"                      # the capacity, in both
+assert "capacity of 27 million tonnes per annum" in _DOC
+GAUGE_NOTE_S = "THE GAUGE: AN ILLUSTRATION"
+# 4D his 24 Jun 1999 page; the OPEN QUESTION of 1C paid off: CRUDE OIL (line 49)
+AGM99_HEAD_S = "25TH AGM · 24 JUN 1999"
+assert SRC_AGM99.endswith(AGM99_HEAD_S) and Q_CHAIN_PAYOFF in _DOC
+Q_CHAIN_LINES = ("Commissioning of the refinery marks the completion of Reliance's presence across the entire vertical "
+                 "integration chain - from oil & gas to textiles.", Q_FEEDSTOCK)
+assert " ".join(Q_CHAIN_LINES) == Q_CHAIN_PAYOFF
+LOOP_LABELS_S = ("OPEN QUESTION", "THE ONE RAW MATERIAL", "ANSWERED IN CHAPTER IV")   # 1C's labels, the same strings
+assert LOOP_S[-1] == LOOP_LABELS_S[2]
+ANSWER_TAG_S = "ANSWERED"
+ANSWER_S = "CRUDE OIL"
+assert Q_FEEDSTOCK.endswith("crude oil.") and CHAIN_S2[4][1].startswith(ANSWER_S)
+ANSWER_SRC_S = "HIS STATEMENT · 24 JUN 1999"
+# 4E Jamnagar complete (his 13 Jun 2000 page): ₹25,000 crore, less than 36 months (his words), over 25% (his claim); the
+# chain complete, each link lit on its word (line 52)
+AGM00_HEAD_S = "26TH AGM · 13 JUN 2000"
+assert SRC_AGM00.endswith(AGM00_HEAD_S) and Q_JAMNAGAR in _DOC
+JAM_DONE_HEAD_S = "JAMNAGAR · 2000"
+JAM_COST_NUM_S, JAM_COST_UNIT_S = JAMNAGAR_COST_S.split(" ")              # "₹25,000", "CRORE"
+assert JAM_COST_NUM_S == "₹25,000" and "Rs. 25,000 crore" in Q_JAMNAGAR
+MONTHS_S = "LESS THAN 36 MONTHS"                                         # his words; the voice: "under three years"
+assert MONTHS_S.lower() in Q_JAMNAGAR.lower() and JAMNAGAR_2000["months"] == "less than 36" and 36 / 12 == 3
+MONTHS_NOTE_S = "HIS WORDS"
+Q_SHARE_2000 = "accounting for over 25% of the country's total refining capacity"        # [DHA-AGM00] 13 Jun 2000
+assert Q_SHARE_2000 in _DOC
+SHARE_BIG_S, SHARE_REST_S = "OVER 25%", "OF THE COUNTRY'S TOTAL REFINING CAPACITY"       # his exact words, in caps
+assert "accounting for " + (SHARE_BIG_S + " " + SHARE_REST_S).lower() == Q_SHARE_2000.lower()
+assert JAMNAGAR_2000["share_of_india"] == 0.25                           # the voice: "over a quarter"
+SHARE_TAG_S = "HIS CLAIM · 13 JUN 2000"
+# 4F the shareholder ladder: ONE FIGURE = 58,000 SHAREHOLDERS (the 1977 investors); his 2000 phrase; his 2001 claim
+Q_22LAKH = ("I attribute this success to the continued support of our 22 lakh strong family of Reliance shareholders.")
+assert Q_22LAKH in _DOC and "22 lakh strong family of Reliance shareholders" in SHAREHOLDERS["Jun 2000"][1]
+FIG_1977, FIG_2000, FIG_2002 = HOLDER_UNITS["1977"], HOLDER_UNITS["Jun 2000"], HOLDER_UNITS["Apr 2002"]
+assert FIG_1977 == 1.0 and abs(FIG_2000 - 37.93) < 0.01 and abs(FIG_2002 - 60.34) < 0.01
+RUNG_1977 = ("1977", IPO_INVESTORS_S)                                    # ("1977", "58,000")
+RUNG_2000 = ("JUN 2000", HOLDERS_2000_S)                                 # ("JUN 2000", "22 LAKH")
+RUNG_2002 = ("APR 2002", HOLDERS_2002_S)                                 # ("APR 2002", "OVER 35 LAKH")
+FIG_2000_S = f"≈ {FIG_2000:.1f} FIGURES · {ind(SHAREHOLDERS['Jun 2000'][0])} ÷ {IPO_INVESTORS_S} · {COMPUTED}"
+FIG_2002_S = f"≈ {FIG_2002:.1f} FIGURES · {ind(SHAREHOLDERS['Apr 2002'][0])} ÷ {IPO_INVESTORS_S} · {COMPUTED}"
+assert FIG_2000_S.startswith("≈ 37.9 FIGURES · 22,00,000 ÷ 58,000") and FIG_2002_S.startswith("≈ 60.3 FIGURES · 35,00,000")
+RUNG_GEOM = dict(s=66, px=72, py=78, rows=2)                             # one size and pitch for every rung (IV, V; VI may follow)
+ONE_IN_FOUR_S = "1 IN 4"
+ONE_IN_FOUR_TAG_S = "HIS CLAIM · 15 JUN 2001"
+ONE_IN_FOUR_NOTE_S = "ILLUSTRATION OF HIS CLAIM"
+assert Q_ONE_IN_FOUR.startswith("One out of every four investors") and Q_ONE_IN_FOUR in _DOC
+# U4 refined (stage 3): stage 1's line ("YARN · CLOTH · POLYESTER · PETROCHEMICALS · CRUDE") shrank to 17 px caps on the
+# ticket at the turn's zoom (0.62); a shorter line of the same meaning reads at 20 px+
+assert PAYOFF[4][2] == "ONE MAJOR RAW MATERIAL: CRUDE OIL" and len(CHAIN_S2) == 5
+PAYOFF[4] = ("IV · THE CHAIN", "FIVE LINKS: FROM YARN BACK TO CRUDE", "ONE MAJOR RAW MATERIAL: CRUDE OIL")
+
+# ---------------------------------------------------------------- 2. chapter V (lines 55-63): CARE lines 58-62
+# 5A April 2002, his last statement (the 8 Apr 2002 page, as 3A): over 400× (his words, nominal); the ladder to 60.3 figures
+LAST_HEAD_S = "APRIL 2002 · HIS LAST STATEMENT"                          # rule 4: never "HIS LAST SHAREHOLDERS' MEETING"
+assert SRC_EGM02.endswith("(HIS LAST)")
+Q_SALES_2002 = "Sales have grown by over 400 times from Rs. 67 crores to Rs. 28,008 crores"   # [DHA-EGM02] 8 Apr 2002
+assert Q_SALES_2002 in _DOC
+SALES_MULT_S, SALES_RANGE_S = SALES_GROWTH_S.split(": ")                 # "OVER 400×", "₹67 CRORE TO ₹28,008 CRORE"
+assert SALES_MULT_S == "OVER 400×" and SALES_RANGE_S == "₹67 CRORE TO ₹28,008 CRORE" and 28_008 / 67 > 400
+assert AT_1977["sales_dha"] == 67 * CRORE
+SALES_SRC_S = "HIS WORDS · 8 APR 2002"
+MERGER_NOTE_S = "AFTER THE MERGER WITH RELIANCE PETROLEUM"               # [DHA-EGM02] the RPL merger meeting
+assert "after the RPL merger" in SHAREHOLDERS["Apr 2002"][1] and 'merged company: "Over 35 lakh shareholders"' in _DOC
+# 5B the Aden dream (the same statement); 1D's map echoed small
+Q_DREAM_LINES = ("At that time, far away from my native shores in Gujarat,", Q_DREAM_PART)
+assert " ".join(Q_DREAM_LINES) == Q_DREAM_ENERGY
+MAP_NOTE_S = "SCHEMATIC MAP · AS IN CHAPTER I"
+# 5C his death (CARE: plain type only; no pink, no movement, no portrait, no candle, no dimming, no sound effect)
+DIED_CARD_S = ("DIED", DIED_S[0], DIED_S[1], "RELIANCE · REUTERS · VOA, JULY 2002")
+assert DIED_CARD_S[1:3] == ("6 JULY 2002", "AGED 69") and DIED == "6 Jul 2002" and AGE_AT_DEATH == 69
+# 5D the criticism: ONE attributed sentence (Reuters' obituary) and his reply (CARE: nothing else; no names; plain)
+REU_HEAD_S = "REUTERS · 8 JUL 2002"
+REU_FOOT_S = "RECREATION · REUTERS' WORDS ONLY"
+assert SRC_REU02.endswith("8 JUL 2002") and Q_REUTERS_2002 in _DOC
+REPLY_HEAD_S = "HIS REPLY"                                               # rule 4: line 60 says "dismissed the criticism"
+REPLY_DATE_S = "REUTERS / VOA · JUL 2002"
+REPLY_FOOT_S = "RECREATION · HIS WORDS, AS QUOTED"
+assert Q_CONTROVERSY in _DOC and "price to be paid for success" in Q_VOA_DISMISSED
+# 5E the June 2005 settlement (CARE: one dated fact; two plain columns; no arrows, no pink, nothing after 2005)
+SPLIT_YEAR_S = SPLIT_S[0]                                                # "JUNE 2005"
+SPLIT_HEAD_S = "THE SETTLEMENT"
+SPLIT_BY_S = ("ANNOUNCED BY THEIR MOTHER", "KOKILABEN AMBANI")           # rule 4: two strings (line 61's words)
+assert SPLIT_BY_S[1].title() in SPLIT["announced_by"] and SPLIT["date"].endswith("Jun 2005")
+SPLIT_COLS = (("MUKESH", ("RELIANCE INDUSTRIES", "IPCL")),
+              ("ANIL", ("RELIANCE INFOCOMM", "RELIANCE ENERGY", "RELIANCE CAPITAL")))
+assert SPLIT_COLS[0][0] + ": " + ", ".join(SPLIT_COLS[0][1]) == SPLIT_S[1]
+assert SPLIT_COLS[1][0] + ": " + ", ".join(SPLIT_COLS[1][1]) == SPLIT_S[2]
+assert [c_.upper() for c_ in SPLIT["anil"]] == list(SPLIT_COLS[1][1]) and SPLIT["mukesh"][0].upper() == SPLIT_COLS[0][1][0]
+SPLIT_NOTES = {"IPCL": "INDIAN PETROCHEMICALS CORP", "RELIANCE INFOCOMM": "TELECOM", "RELIANCE ENERGY": "POWER",
+               "RELIANCE CAPITAL": "FINANCE"}
+assert "(IPCL)" in SPLIT["mukesh"][1] and "telecom, power and finance companies" in CARE
+SPLIT_SRC_S = SRC_REU05                                                  # "REUTERS · UPI · 18 JUN 2005"
+# 5F 1A's desk returns small: what did it turn into? (a picture: a '?' ticket; the arrow out right)
+DESK_HEAD_S = "THE DESK · MUMBAI, LATE 1950s"                            # 1A's header, the same words
+DESK_MONTH_S = DESK_S + " A MONTH"                                       # "₹150 A MONTH"
+NEXT_TICKET_S = CHAPTERS[6][2].split(" · ")[0]                           # "AFTER 2005"
+assert DESK_MONTH_S == "₹150 A MONTH" and NEXT_TICKET_S == "AFTER 2005"
+# U5 refined (stage 3): neutral, the ladder's result (no death date stamped with a flash, no criticism, no split)
+PAYOFF[5] = ("V · THE OTHER SIDE", f"{IPO_INVESTORS_S} TO {HOLDERS_2002_S} SHAREHOLDERS",
+             "1977-2002 · NEXT: WHAT IT TURNED INTO")
+assert PAYOFF[5][1] == "58,000 TO OVER 35 LAKH SHAREHOLDERS"
+assert not any(w_ in " ".join(PAYOFF[5]).upper() for w_ in ("DIED", "SPLIT", "DIVIDED", "REUTERS", "CRITIC", "FEUD"))
+
+
 # ======================================================================== (later stages: add your blocks ABOVE this line)
 if __name__ == "__main__":
     print("L032_dhirubhai facts: every assert passed.")
