@@ -3312,5 +3312,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "175_youtube_1_65_billion",
+    "video_id": "9ZMTtHpQG8M",
+    "url": "https://youtu.be/9ZMTtHpQG8M",
+    "title": "Google Paid $1.65B for YouTube. Now It Brings In $60B a Year",
+    "uploaded_at": "2026-12-28T22:03:29Z",
+    "publish_at": "2027-01-19T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
