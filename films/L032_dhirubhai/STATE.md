@@ -1,8 +1,8 @@
 # L032_dhirubhai: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (28 Dec 2026)
+STATE: STAGE 2 DONE (28 Dec 2026)
 
-Long cinematic film, 1920x1080, **7:26.6 (446.579 s)**, 83 lines, 1,249 spoken words, 6 takes (= the 6 chapters; lines 82-83, the
+Long cinematic film, 1920x1080, **7:26.3 (446.334 s)** since stage 2 (stage 1: 7:26.6, 446.579 s), 83 lines, 1,249 spoken words, 6 takes (= the 6 chapters; lines 82-83, the
 finale, are inside take 6). "How Dhirubhai Ambani Built Reliance From a Table and a Chair". Airs **Mon 18 Jan 2027,
 23:30 IST** (= 2027-01-18T18:00:00Z). A NEW topic (planned as L013_dhirubhai, never made), pillar `founder`, currency INR
 (lakh / crore), India audience first. Facts ONLY from the verified research of 28 Dec 2026
@@ -32,7 +32,10 @@ pushed.
 - **His death** (line 58): "on 6 July 2002, Dhirubhai Ambani died after a stroke, aged 69." That is all: past tense
   throughout, no eulogy, no hospital, no sentimental cue (no music swell, no dimming, no candle or portrait cue). 5C is
   plain type only, no movement, no sound, no pink.
-- **Tone**: no hero worship. Reliance's superlatives are said AS RELIANCE'S (lines 6, 23, 45, 66 do so). The narrator
+- **Tone**: no hero worship. Reliance's superlatives are said AS RELIANCE'S (lines 6, 23, 45, 66 do so). Line 6 says "what
+  Reliance calls India's largest private sector company" (Reliance's own wording in its press-release boilerplate and
+  factsheet; its annual report says "enterprise"); stage 1's "conglomerate" had no dated Reliance page behind it and was
+  re-voiced out in stage 2. The narrator
   never says "the greatest". "India's largest company" is never asserted.
 
 ## Honesty rules (every chapter)
@@ -112,7 +115,7 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   Dhirubhai Ambani's table and chair at ₹150 a month and his address "care of a telephone number" (his words, 16 Dec
   2000); FY2025-26 revenue nearly ₹12 lakh crore (≈ $124 billion); true scale: 1977's sales (≈ ₹70 crore) = one swatch,
   the latest year more than 16,000 swatches; "How did a trader at one table build what Reliance calls India's largest
-  private sector conglomerate?"; the promise: the one idea, the small shareholders, what you can honestly copy, and
+  private sector company?" (stage 2: it said "conglomerate", re-voiced alone, see "Done (stage 2)"); the promise: the one idea, the small shareholders, what you can honestly copy, and
   what you can't; **OPEN LOOP**: by the end the yarn trader's company needed just one major raw material: which one? ->
   paid off at line 49) · I THE DESK (10-18: born 1932 in Chorwad, a school teacher's son; Aden at 17 (the Shell
   distributor); back in Mumbai, Bhuleshwar; Reliance Commercial Corporation, yarn and spices; Bhat Bazar and Tamba Kantha
@@ -140,10 +143,11 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   reads as self-praise at the close), the 1986 stroke (would step back in time), Campa (its Short is 24 Jan), the store
   count in the voice (screen only if wanted), the Q2 FY27 revenue in the voice.
 - **Voice: Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **7.453 s**
-  (`meta.json`; set by `tools/set_tail32.py` so the end screen is exactly the last 16.0 s from `L(82) − 0.4` = 430.579 s),
+  (`meta.json`; set by `tools/set_tail32.py` so the end screen is exactly the last 16.0 s from `L(82) − 0.4` = 430.334 s
+  since stage 2; stage 1: 430.579 s),
   one take per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses), chapter pauses
   **2.8 s** (`gap_after` of lines 18, 29, 40, 54, 63), line 81's `gap_after` **3.6 s** (the finale's lift-off), breathing
-  gaps 0.5-1.2 s. Total **446.58 s (7:26.6)**, 1,249 spoken words.
+  gaps 0.5-1.2 s. Total **446.33 s (7:26.3)** since stage 2 (stage 1: 446.58 s), 1,249 spoken words.
   How it was built (all logged): pronunciation test first (`scratchpad/L032/name_test.py`, `names.txt`, `name_test.log`:
   small.en + medium.en beam 5): "Dhirubhai Ambani" plain is heard right (084's "Dheeroo-bhai" respelling not needed),
   Reliance, Aden ("Aiden" = the English AY-den), Bhuleshwar ("Bulishwar"), Bhat Bazar ("Bhat Bazaar"), Tamba Kantha
@@ -171,10 +175,11 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   "Aiden", 15 "Butbazaar" (Bhat Bazar), 16 "Tambacantha", 19 "Nerota" (Naroda), 23 / 54 "Reliant" (s + s merge), 45
   "Azira" (Hazira, soft h; heard right at line 43), 53 "22-lack" (lakh), 61 "Kokolaben", 66 "Jaumnagar", 70 "GEO", 73 "10
   core" (crore), 78 "license-era".
+  (Stage 2 re-voiced line 6 alone with the same splice: "company" for "conglomerate"; see "Done (stage 2)".)
   **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice`
   (except with `KEEP_TAKES=1`, which only re-splits the same takes):** every time in every chapter would move.
   (`hero` / `typed` may be edited; then run only `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project
-  films/L032_dhirubhai`.) md5 of the frozen files: `scratchpad/L032/voice_hash.txt`.
+  films/L032_dhirubhai`.) md5 of the frozen files: `scratchpad/L032/voice_hash.txt` (stage 1), `scratchpad/L032/s2/voice_hash_s2.txt` (since stage 2: T01 changed).
 - `meta.json`: title **How Dhirubhai Ambani Built Reliance From a Table and a Chair** (60 characters: the researcher's,
   kept: the searchable "How Dhirubhai Ambani Built Reliance" first, "a table and a chair" is his own phrase (16 Dec 2000),
   a curiosity gap the film pays off in its first 10 s and again in the finale; no clearly better one), description
@@ -191,8 +196,9 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   · 1977 vs today, on one scale (4) · Aden, and a trading desk in Mumbai (10) · Trader becomes maker: Naroda and Vimal
   (19) · The 1977 IPO: 58,000 investors (30) · Debentures and the equity cult (35) · The chain: polyester to
   petrochemicals (41) · Jamnagar: crude oil (46) · 2002-2005: his death and the handover (55) · What came after: Jio and
-  50 lakh shareholders (64) · What you can copy, and what you can't (74) (0:00, 0:19, 0:50, 1:29, 2:25, 2:46, 3:18, 3:44,
-  4:37, 5:28, 6:27; the shortest 19 s); `end_screen` {start 430.579, end 446.579, after line 81}. Generator:
+  50 lakh shareholders (64) · What you can copy, and what you can't (74) (0:00, 0:19, 0:50, 1:28, 2:25, 2:46, 3:18, 3:44,
+  4:37, 5:28, 6:26 since stage 2 (stage 1: 1:29 and 6:27); the shortest 19 s); `end_screen` {start 430.334, end 446.334,
+  after line 81} since stage 2 (stage 1: 430.579-446.579). Generator:
   `scratchpad/L032/tools/make_meta32.py` (re-run after any timing change: it also measures the description).
 - `photos.json` + `assets/`: 3 credited images REUSED from `assets/photos/` (graded `natural`): **P01** the nail-art
   portrait of Dhirubhai Ambani by Wajid Khan (an ARTWORK, CC0; built into 1A, labelled NAIL ART: WAJID KHAN · CC0),
@@ -270,6 +276,199 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   (the wide shot is aimed higher: 1A falls under the caption mask); text under 20 px at frame 0 (zoom 0.83, bigger notes);
   the frame showed mostly empty teak before the swatch landed (a dashed slot and a lit label now).
 
+## Done (stage 2, 28 Dec 2026)
+
+### Line 6 re-voiced (job A, done first)
+
+- Why: line 6 said "what Reliance calls India's largest private sector conglomerate"; Reliance's own wording (press-release
+  boilerplate, factsheet) is "India's largest private sector company" (its annual report says "enterprise"); "conglomerate"
+  had no dated Reliance page behind it. New `text` = `spoken`: **"How did a trader at one table build what Reliance calls
+  India's largest private sector company?"** `gap_after` (0.8) and `id` unchanged; no other line's text / spoken / gap / id
+  was touched (checked against stage 1's script.json, backup `scratchpad/L032/s2/backup_v1/`).
+- Method: stage 1's single-line splice: `scratchpad/L032/tools/splice32.py 6` (same voice settings, seed 1000 x 6 + 10 +
+  attempt; log `scratchpad/L032/s2/splice6.log`): **attempt 0 accepted (4.95 s; was 5.17 s); small.en (beam 1) and
+  medium.en (beam 5) both heard the line exactly**; spliced into T01 between the 0.65 s pauses (29.84-35.01 s of the
+  take). After the re-split: **medium.en on `audio/lines/seg06.wav`: 1.00, exact** (`audio/voice_check_medium.json` row
+  6); small.en on that short clip hears "build **but** Reliance" (beam 1 and 5), but small.en is **exact** on the take
+  audio (29.4-35.3 s of T01) and on the narration in context (25-41 s: lines 5-7); judged a clip-edge artefact of the
+  small model, accepted (`audio/voice_check.json` row 6 = the splice's small.en check, exact).
+- Then `KEEP_TAKES=1 tools/film_build.sh films/L032_dhirubhai voice` (re-split; `split_takes` flags only line 18, as in
+  stage 1), `set_tail32.py` (tail stays **7.453 s**: L82 and E83 moved together), the voice step again, `word_times.py`
+  (it re-measured every take and nudged words by 0.01-0.2 s on the SAME audio: stage 1's word times were put back for
+  every line but 6, shifted with their line; line 6's words are the new measurement), `make_beats.py` (0 warnings).
+  T02-T06 are byte-identical (md5 as in `scratchpad/L032/voice_hash.txt`); new md5s in `scratchpad/L032/s2/voice_hash_s2.txt`.
+- New times: **line 6 30.306-35.121 s** (was -35.366); **lines 1-5 keep exactly their start / end and word times**;
+  **lines 7-83 moved 0.245 s earlier** (start and end, ±0.001 s rounding; their word times shifted by the same amount);
+  total **446.334 s (7:26.3)**; end screen **430.334-446.334** (exactly 16.0 s from `L(82) − 0.4`); YouTube chapters
+  "Trader becomes maker" 1:28 and "What you can copy" 6:26 (were 1:29 / 6:27; the shortest is still 19 s). `meta.json`
+  regenerated by `make_meta32.py` (its description template now says "company", as the owner's hand-fixed description
+  already did): only `end_screen` changed (diffed); `thumb_t` 18.79 unchanged (lines 1-5 did not move). Chapter 1
+  re-probed on the new timing: every land on its word (it reads `ctx.L` / `ctx.W`); the placeholders build end to end.
+- Notes that said "conglomerate": script.json fact_notes (TONE, line 6) rewritten; STATE.md (tone rule, story, unsure);
+  facts.py: the stage-2 block's first section (`LINE6_PHRASE`, `COMPANY_SRC`) supersedes the header's TONE line and
+  `CONGLOMERATE_SRC` (the MODEL BLOCK and stage 1's FILM BLOCK are untouched). `meta.json`'s description was left as the
+  owner fixed it.
+
+### Chapters 2 and 3 (job B)
+
+- `chapters/ch02.py` (row 2, suiting, travelled LEFT, 2A..2F at x = 27,000 ... 0) and `chapters/ch03.py` (row 3,
+  shirting, RIGHT, 3A..3F at x = 0 ... 27,000); each module's docstring lists its stations.
+- `facts.py` STAGE 2 BLOCK (below stage 1's FILM BLOCK; the MODEL BLOCK and stage 1's asserts untouched): every
+  chapter-2/3 string, asserted; phrases that live only in the research docstring (copied verbatim into facts.py's
+  docstring) asserted against it ("is also the first major retail chain in the country", "certified that the RIL
+  textile plant was", "In 1977, the company went public.", "The issue is oversubscribed seven times", "market
+  capitalisation of Rs. 10 crores in 1977", Q_FIRST_STEP, Q_WORLD_BANK, Q_VOA_FUNDING, Q_EQUITY_CULT_RIL). New figures,
+  computed + asserted: `IPO_RAISED_FULL_S` ₹2,82,00,000, `CHALK_SUM_S`, `AVG_EACH_S` ≈ ₹486 EACH, `SW_SH_1977` 5.95 and
+  `SW_SH_DEB` 94.41 swatches (ONE SWATCH = 10 LAKH SHARES), `DEB_MULT_BIG` ≈ 16×, `DEB_YEARS_S` 1980-88 (from the
+  ledger's series), `AGE_LABEL_S` HIS AGE · COMPUTED, `CHAIN_S2` (the strip's links with the first year "1957 OR 1958" +
+  ACCOUNTS DIFFER, asserted equal to `RETURN_S`), `AGM_S2` (both AGM accounts attributed with no journalist named: CARE;
+  stage 1's `AGM_S` named one).
+- New items in `items.py` (docstring "Added in stage 2"): `BoltTicket`, `BrassClip`, `MoneyPlate`, `Clipping` (+
+  `SpeechPage._paper`), `FoldSlip`, `SwatchPile`, `PaperCrowd`, `TapeMeasure`; `ChainStrip` extended (a 4th NOTE line
+  per link, `q_lit` for a pink breathing "?"; old calls draw as before). Chapter 1 is unchanged.
+- `script.json` hero / typed of lines 19-40 rewritten to what is built (`scratchpad/L032/s2/tools/heroes_s2.py`, asserts
+  text / spoken / gap unchanged); `make_beats.py` 0 warnings. `photos.json` recreations R6-R14
+  (`scratchpad/L032/s2/tools/recreations_s2.py`); `credits.md` draft lists them and where P02 / P03 now appear.
+- Photos: ONE more search attempt (Openverse and the Wikimedia Commons API, one request each, 28 Dec 2026 ~12:00 UTC):
+  **both answered 429** (Openverse: "expected available in 7819 seconds"); not retried. No new photos; P02 and P03 used
+  as planned.
+
+### What chapter 2 contains (II · TRADER BECOMES MAKER, lines 19-29)
+
+- A (19-21) HIS FIRST MILL: **1966** (Rozha, ???? before) lands on "nineteen sixty-six", NARODA / NEAR AHMEDABAD,
+  GUJARAT (two strings: rule 4) on their words; middle, BACKWARD INTEGRATION: chits BOUGHT -> MADE (1F's chit style, MADE
+  edged pink on "make", a short pink arrow); right, Reliance's biographical note (RECREATION · RELIANCE'S WORDS ONLY,
+  header RELIANCE'S BIOGRAPHICAL NOTE · 2000-01): `F.Q_FIRST_STEP` highlighted from "first step" to "backward
+  integration", "backward integration" chalk-underlined; along the bottom **THE CHAIN** (first appearance, `ChainStrip`
+  3560 x 480, gap 100, `F.CHAIN_S2`): link 1 (1957 OR 1958 · YARN TRADING · MUMBAI · ACCOUNTS DIFFER) lit on arrival,
+  link 2 (1966 · CLOTH · NARODA) revealed on "1966" and lit on "textile mill", links 3-5 pale "?"; on "raw material" a
+  pink arrow runs under the strip into the "?" links, BACKWARD (pink) at its tail on "Backward".
+- B (22-23) a printed BOLT TICKET (clipped corners, double rule, brass eyelet and cord; ILLUSTRATION · THE BRAND NAME IN
+  PLAIN TYPE, NO LOGO): **VIMAL** printed on "Vimal", ONLY VIMAL on "Only Vimal", NARODA · AHMEDABAD; right, the pink
+  tag RELIANCE'S CLAIM on "Reliance says", FIRST MAJOR / RETAIL CHAIN / IN THE COUNTRY (Teko 220, three strings) lit on
+  "first major", "retail chain", "country's", chalk-underlined; RELIANCE, TEXTILES PAGE · RIL.COM.
+- C (24) the pink tag RELIANCE'S ACCOUNT on "Reliance's account"; **1975** (Rozha 450) on "nineteen seventy-five", WORLD
+  BANK TECHNICAL TEAM on "World Bank", CERTIFIED THE RIL TEXTILE PLANT; a tailor's tape measure unrolls along the cloth
+  (a prop); right, a slip of the same note (RECREATION): "excellent by developed country standards." (book 104)
+  highlighted on "excellent", a pink chalk tick on "standards"; on "excellent" the camera pushes in on the slip (zoom 1.4,
+  every other text wholly out).
+- D (25-26) THE MONEY QUESTION: an engraved brass plate **₹ ?** (no figure) whose "?" is inked pink on "a lot of it",
+  HOW MUCH? (on "a lot of it") / FROM WHOM? (on "lenders"); right, Voice of America's clipping (`Clipping`, torn
+  newsprint, dateline VOA · 7 JUL 2002, footer RECREATION · VOICE OF AMERICA'S WORDS (SIC)): `F.Q_VOA_FUNDING` exactly
+  ("insitutions", sic) highlighted as read, "tiny clique" chalk-underlined on "tiny clique".
+- E (27-28) P02 (brass bulldog clip) THE BSE TOWER TODAY · PHOTO: NIYANTHA · CC BY 2.0; right, the Civic Address page
+  (CIVIC ADDRESS · 16 DEC 2000, RECREATION · HIS WORDS ONLY): `F.Q_BSE_LINES[0]` highlighted through line 27, "Bombay Stock
+  Exchange" underlined on its words; line 28: the photo labels leave and the camera pushes in on the page (zoom 1.2)
+  while `F.Q_BSE_LINES[1]` is highlighted from "generating" to "assets".
+- F (29) the brass "₹ ?" plate small, a pink arrow on "public" to a plain card (a `BoltTicket` with no brand: **1977**
+  lands on "nineteen seventy-seven", TO THE PUBLIC on "public", A PUBLIC ISSUE OF SHARES on "shares"); 1977: RELIANCE'S
+  BIOGRAPHICAL NOTE · A PLAIN CARD, NOT A CERTIFICATE OR PROSPECTUS; the pink arrow out LEFT at E(29) − 0.05, Veil 0.30;
+  then scene.py's turn: U2 stamped (stage 1's `PAYOFF[2]`, kept), the fold down to J3, III re-inked.
+
+### What chapter 3 contains (III · THE EQUITY CULT, lines 30-40)
+
+- A (30-31) his statement of 8 Apr 2002 (TO SHAREHOLDERS · 8 APR 2002, RECREATION · HIS WORDS ONLY; "his last" is NOT
+  said: that is chapter V): `F.Q_IPO` highlighted as read, the "Rs. 2.82 crores" line on "two point eight two", the
+  "58,000" line on "fifty-eight thousand"; right, THE FIRST ISSUE · 1977: **₹2.82** (Rozha, pink) CRORE lands on "two
+  point eight two", **58,000** INVESTORS on "fifty-eight thousand"; on "under" the sum is chalked on the shirting (Kalam,
+  dark tailor's chalk: ₹2,82,00,000 ÷ 58,000, underlined) and **≈ ₹486 EACH** (pink) lands on "five hundred", AN AVERAGE ·
+  COMPUTED (rule 4: never ", ON AVERAGE" with it).
+- B (32-34) **OVERSUBSCRIBED 7×** (?× before) lands on "seven": ONE SWATCH = ALL THE SHARES ON OFFER (pink), one pink
+  swatch OFFERED, seven swatches (one size and pitch) ASKED FOR: ≈ 7× laid on "seven"; ILLUSTRATION OF THE MULTIPLE · NO
+  BIDS FIGURE · RELIANCE, 'OUR HISTORY'; HIS AGE · COMPUTED **44** on "forty-four"; COMPANY VALUE · 1977 **₹10 CRORE** on
+  "ten crore" (HIS WORDS · 8 APR 2002); right, Reliance's history page (RELIANCE · 'OUR HISTORY' · RIL.COM, RECREATION ·
+  RELIANCE'S WORDS ONLY): "ushering the equity cult in India" (book 96) highlighted on "equity cult", chalk-underlined, the
+  pink tag RELIANCE'S HISTORY on "history".
+- C (35-37) CONVERTIBLE DEBENTURE on "convertible", = A LOAN THAT LATER TURNS INTO SHARES on "loans"; a plain folded slip
+  (`FoldSlip`, ILLUSTRATION · A PLAIN SLIP, NOT A REAL DEBENTURE): A LOAN edged pink on "loans", unfolds on "turn into"
+  to SHARES (pink, three small swatches); top right ONE SWATCH = 10 LAKH SHARES (pink, lit as line 36 starts), **≈ 16×**
+  (Rozha 420, pink, ??× before) on "sixteen", A SHARE COUNT, NOT RUPEES · COMPUTED, RELIANCE, BUILD-UP OF EQUITY SHARE
+  CAPITAL; bottom, one scale (swatch 80, pitch 96): MAY 1977 · 59,51,100 SHARES = ≈ 6 SWATCHES (5.95: the last one cut)
+  laid as line 36 starts; CONVERSIONS, 1980-88: 94.4 swatches (24 x 4) laid from "conversions" to land on "nine crore"
+  with 9,44,08,145 NEW SHARES and ≈ 94 SWATCHES; the May 1977 pile ringed on "May".
+- D (38) THE 1980s · MEETINGS ON OPEN GROUND (ILLUSTRATION · NOT A HEADCOUNT): a chalked oval ground with a few cut-paper
+  figures scattered on arrival fills with about 300 (back row to front) from "open grounds" to "thousands"; THE ACCOUNTS DIFFER ON THE YEAR AND THE CROWD lit on
+  "thousands"; both accounts in small type (`F.AGM_S2`); no number in the voice.
+- E (39) the Civic Address page (RECREATION · HIS WORDS ONLY): "Here, I developed the basic philosophy of my life." on
+  "philosophy", "To win people's trust and to share wealth." from "win" to "wealth", "trust" chalk-underlined on "trust";
+  right, P03 (brass clip) DALAL STREET TODAY · PHOTO: NIYANTHA · CC BY 2.0.
+- F (40) THE CHAIN again (same size): links 1-2 lit; HE MAKES THIS (pink tag) over CLOTH on "cloth maker"; link 3's "?"
+  inked pink and breathing on "whoever", BOUGHT FROM OTHERS (pink) and a hank of yarn over it on "yarn"; on "kept going"
+  the pink arrow under the strip into the "?" links, NEXT: MAKE THE YARN TOO; the pink arrow out RIGHT on "backwards";
+  Veil 0.30; then scene.py's turn: U3 stamped (stage 1's `PAYOFF[3]`, kept), the fold down to J4, IV re-inked, row 4's
+  polyester (the ch4 placeholder).
+
+### Checked (final code, final timing)
+
+- `out/contact_ch02.jpg` and `out/contact_ch03.jpg` (a still per line + extras at the arrivals, the push-in and the
+  piles), `out/strips_ch02.jpg` (the 1->2 turn, A->B ... E->F, the 2->3 turn) and `out/strips_ch03.jpg` (A->B ... E->F, the
+  3->4 turn; a strip of the 3D fill after its last change): every glide shows the cloth, its creases and the counter strips; the turns stamp U1 / U2 / U3 and re-ink J2 /
+  J3 / J4 cleanly (the pink triangle on the teak in the 3->4 turn is stage 1's tailor's-chalk prop). 1080p close-ups of
+  2A, 3D and 3F. The 720p drafts with voice `out/draft_ch02.mp4` (85.5-146.0 s) and `out/draft_ch03.mp4` (142.0-199.5 s)
+  with frames pulled at the hit words (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`). Stage 1's
+  `out/draft_ch01.mp4` (174 MB) was deleted for disk space (its frames sheet stays); render chunks and probe stills removed.
+- `tools/checks.py films/L032_dhirubhai 86.8 199.8 0.1`: **0 findings** in the holds (with maxspeed 30, i.e. counting slow
+  moves: only stage 1's U1 payoff in the turn and the ch4 placeholder line). `rule4.py ... 1 40`: only the narrator
+  reading words shown on their documents (stage 1's 1, 2, 15, 16; stage 2's 24, 26, 27, 28, 30, 34, 39: the quote is on
+  its page / slip / clipping, never typed as a caption). `make_beats.py`: 0 warnings. `python3 films/L032_dhirubhai/facts.py`:
+  every assert passes.
+- Fixed after the passes: 2A's BACKWARD label sat on the MADE chit (the arrow now runs under the strip); the underline
+  helper failed on phrases that wrap (now draws one stroke per line); 2C's left block was small and the wide view
+  half-empty (bigger 1975 / labels, a larger slip, the tape lower) and the push-in cut WORLD BANK TECHNICAL TEAM at the
+  frame edge (zoom 1.4, aimed so it is wholly out); 2E's push-in cut the page header (zoom 1.2, aimed lower) and slid the
+  photo labels out over the frame edge (they now leave as the push starts); 3A's chalk sum was laid out readable before
+  "two point eight two" (now chalked on "under"); 3B's history quote wrapped as "... in / India" (narrower page, bigger
+  type) and HIS AGE · COMPUTED ran into COMPANY VALUE (moved); 3B's 1 vs 7 swatches were small (bigger); 3C's ring of the
+  May 1977 pile touched its labels (smaller); 3F's HE MAKES THIS tag ran into BOUGHT FROM OTHERS and the lower half was
+  empty (re-spread, NEXT: MAKE THE YARN TOO under the arrow); rule 4: BY RELIANCE'S ACCOUNT (now RELIANCE'S ACCOUNT),
+  the clipping's VOICE OF AMERICA dateline (now VOA · 7 JUL 2002, the full name in the footer); a source / COMPUTED label
+  added to 1977 (2F) and to his age (3B).
+
+### For stage 3 (and 4), from stage 2
+
+- **Timing moved** (line 6): lines 7-83 are 0.245 s earlier than in stage 1's notes; ch4 starts at L(41) = 198.37 s.
+  Everything reads `ctx.L` / `ctx.W`, so nothing to change; quote times from `beats.md`.
+- **THE CHAIN**: always `ChainStrip(x, y, F.CHAIN_W, t_in, F.CHAIN_S2, reveal=[...], lit=[...], h=F.CHAIN_H,
+  gap=F.CHAIN_GAP)` (3560 x 480, gap 100; the first ticket's year is "1957 OR 1958" with ACCOUNTS DIFFER as its 4th line;
+  `q_lit=[...]` makes a "?" pink and breathing). In 2A and 3F links 1-2 are lit and 3-5 are "?"; 3F inked link 3's "?" pink
+  (BOUGHT FROM OTHERS, NEXT: MAKE THE YARN TOO). IV reveals 3 (1982 POLYESTER YARN PATALGANGA), 4, 5 on their words and
+  lights all five on line 52. At this size every product fits (CRUDE OIL REFINING shrinks to ≈ 75 Teko = 21 px caps at
+  zoom 0.9). The device "a pink arrow under the strip pointing along it = backward, towards the raw material" (2A, 3F) can
+  return.
+- `PAYOFF[2]` and `PAYOFF[3]` are stage 1's, kept (U3 says THEN DEBENTURES: 9 CRORE+ NEW SHARES).
+- Reusable: `MoneyPlate` ("₹ ?"), `SwatchPile` (one size and pitch, fractional last swatch), `PaperCrowd` (its figure
+  drawing suits the planned shareholder ladder, ONE FIGURE = 58,000), `Clipping` (the Reuters sentence in 5D: torn
+  newsprint, plain-type dateline), `BoltTicket` (any plain printed card), `BrassClip` (photos), `FoldSlip`.
+- Rule 4 forced these wordings (keep the habit): NARODA / NEAR AHMEDABAD, GUJARAT as two strings; FIRST MAJOR / RETAIL
+  CHAIN / IN THE COUNTRY as three; RELIANCE'S ACCOUNT (line 24 says "by Reliance's account"); ≈ ₹486 EACH + AN AVERAGE ·
+  COMPUTED (line 31 says "each, on average"); the VOA clipping's dateline VOA · 7 JUL 2002 (line 26 says "Voice of
+  America"). For 5D: the narrator says "Reuters' obituary reported": a dateline "REUTERS · 8 JUL 2002" is fine (one word).
+- CARE: `F.AGM_S` (stage 1) names a journalist: use `F.AGM_S2`. Chapters II-III show nothing of chapter V.
+- Sound (stage 4): item cues in place: `BoltTicket` pop (VIMAL), `MoneyPlate` pop ("?" inked), `FoldSlip` slide (the slip
+  opens), `ChainStrip` pop per lit link, `SpeechPage` / `Clipping` pencil per highlight, `Tag` slide. Good fits: a paper
+  rustle as the 3D crowd fills (soft, many small taps from "so big" to "thousands"), a tape measure's soft unroll (2C), a
+  rubber stamp for the U tickets.
+- Speed: the 720p drafts ran 2.2-3.0 frames/s a worker (1,815 frames in 275 s on 3 workers).
+
+### Unsure (stage 2)
+
+- Line 6: small.en hears "build **but** Reliance" on the short re-split clip only; on the take audio and in context
+  (lines 5-7) small.en is exact, and medium.en is exact on the clip. Judged right.
+- 2A is the densest station (the 1966 block, BOUGHT -> MADE, the bio page and the chain strip, for 11.8 s and three
+  lines); it reads at 1080p, but the owner may find it busy (the chits could go if so: line 21 would rest on the strip's
+  arrow alone).
+- The brief asked for the attribution "VOICE OF AMERICA · 7 JUL 2002" and "BY RELIANCE'S ACCOUNT"; both repeat 3 spoken
+  words while their lines play (rule 4), so the clipping's dateline is VOA · 7 JUL 2002 with "VOICE OF AMERICA'S WORDS
+  (SIC)" in its footer, and the tag is RELIANCE'S ACCOUNT.
+- 2C's CERTIFIED THE RIL TEXTILE PLANT paraphrases [RIL-BIO]'s "certified that the RIL textile plant was" (asserted).
+- 2B's ticket prints NARODA · AHMEDABAD under the brand ([RIL-TEXT]: "From its plant at Naroda"); everything on it is plain
+  type and it is labelled ILLUSTRATION.
+- 3B uses ONE SWATCH = ALL THE SHARES ON OFFER for the 7× picture and 3C ONE SWATCH = 10 LAKH SHARES: two units in two
+  stations, each stated on screen.
+- 3D's AGM accounts: "A BIOGRAPHER'S BOOK, AS REPORTED" stands for the 1985 Cooperage account (the research's [MCD],
+  SECOND); the name is left off (CARE).
+- Photos: still only 3 (the one allowed retry answered 429 at both Openverse and Commons).
+
 ## What stages 2-4 must know
 
 - Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15`; arrive on a station about 0.45 s after its first line
@@ -293,10 +492,11 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   57, his Aden dream); (f) **1E's Civic Address page** -> 2E (the BSE sentences) and 3E (trust and wealth) are on the
   SAME speech of 16 Dec 2000: re-use the page header `HIS SPEECH · CIVIC ADDRESS · 16 DEC 2000`; (g) **1F's MAKER /
   TRADER chits** -> 2A (the maker, 1966).
-- **THE CHAIN strip** (`items.ChainStrip`, tested in stage 1, not yet used): five linked tickets from `F.CHAIN_S`; plan:
-  2A shows links 1-2 (YARN TRADING 1957/58 · CLOTH 1966), 3-5 "?"; 3F link 3 "?" pulsing; IV reveals 3, 4, 5 on their
-  words (4A, 4B, 4C) and lights all five on line 52; VI's lesson (6E) may echo it. Keep its size the same everywhere
-  (3,400 x 360 suggested).
+- **THE CHAIN strip** (`items.ChainStrip`, built in stage 2: 2A and 3F): five linked tickets from `F.CHAIN_S2` (the first
+  ticket: 1957 OR 1958 · YARN TRADING · MUMBAI · ACCOUNTS DIFFER); 2A shows links 1-2 lit, 3-5 "?"; 3F inks link 3's "?"
+  pink; IV reveals 3, 4, 5 on their words (4A, 4B, 4C) and lights all five on line 52; VI's lesson (6E) may echo it. Its
+  size is the same everywhere: **3560 x 480, gap 100** (`F.CHAIN_W`, `F.CHAIN_H`, `F.CHAIN_GAP`; stage 1 had suggested
+  3,400 x 360, whose place line was under 20 px).
 - **The bolt's materials change at fixed places** (`items.material`): row 4 is polyester at station A (x > 24,300), steel
   at B (18,900-24,300), pipe from C (x < 18,900). On steel and pipe the `DIMTXT` laid-out colour is too faint: pass
   `dim_rgb=(150, 156, 152)`; MUTE notes still read. The pipe is shaded darker at its edges: keep type inside y ± 760.
@@ -326,7 +526,8 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
   frame 0 and the 1B pull-back.
 - Photos: only 3 (the brief asked for about 4-7): Openverse and the Wikimedia Commons API answered 429 all day; no new
   photo could be searched. P01 is an ARTWORK (nail art), labelled so; P02 / P03 are modern Mumbai photos (planned II, III).
-- Line 6 says "what Reliance calls India's largest private sector conglomerate": the phrase is Reliance's own (the
+- (SUPERSEDED in stage 2: line 6 now says "company", Reliance's own wording; see "Done (stage 2)".) Line 6 said "what
+  Reliance calls India's largest private sector conglomerate": the phrase is Reliance's own (the
   research's LEFT_OUT / STORY and the brief), but the research file gives no dated page for it; it is attributed in the
   voice and never typed.
 - 1B's "one swatch" = Reliance's ₹70 crore (its Expo page); he said ₹67 crore (2002): the screen notes both; the 16,799
@@ -344,18 +545,19 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, material, direction | State |
 |---|---|---|---|---|---|---|---|---|
-| 1 I The desk | `chapters/ch01.py` | 1-18 | 0.40 | 86.28 | 85.9 s | 264 | row 1 (y 0), yarn, right | BUILT (stage 1) |
-| 2 II Trader becomes maker | `chapters/ch02.py` | 19-29 | 89.08 | 142.72 | 53.6 s | 156 | row 2 (y 2,900), suiting, left | placeholder (stage 2) |
-| 3 III The equity cult | `chapters/ch03.py` | 30-40 | 145.52 | 195.81 | 50.3 s | 155 | row 3 (y 5,800), shirting, right | placeholder (stage 2) |
-| 4 IV The chain | `chapters/ch04.py` | 41-54 | 198.62 | 274.80 | 76.2 s | 211 | row 4 (y 8,700), polyester/steel/pipe, left | placeholder (stage 3) |
-| 5 V The other side | `chapters/ch05.py` | 55-63 | 277.60 | 326.19 | 48.6 s | 141 | row 5 (y 11,600), pipe, right | placeholder (stage 3) |
-| 6 VI What to copy | `chapters/ch06.py` | 64-81 | 328.99 | 427.38 | 98.4 s | 291 | row 6 (y 14,500), pipe, left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 82-83 | 430.98 | 439.13 | 8.1 s + 7.45 s tail (end 446.58) | 31 | U6, then the lift-off to the whole counter | placeholder (stage 4) |
+| 1 I The desk | `chapters/ch01.py` | 1-18 | 0.40 | 86.03 | 85.6 s | 264 | row 1 (y 0), yarn, right | BUILT (stage 1) |
+| 2 II Trader becomes maker | `chapters/ch02.py` | 19-29 | 88.83 | 142.48 | 53.6 s | 156 | row 2 (y 2,900), suiting, left | BUILT (stage 2) |
+| 3 III The equity cult | `chapters/ch03.py` | 30-40 | 145.28 | 195.57 | 50.3 s | 155 | row 3 (y 5,800), shirting, right | BUILT (stage 2) |
+| 4 IV The chain | `chapters/ch04.py` | 41-54 | 198.37 | 274.55 | 76.2 s | 211 | row 4 (y 8,700), polyester/steel/pipe, left | placeholder (stage 3) |
+| 5 V The other side | `chapters/ch05.py` | 55-63 | 277.35 | 325.94 | 48.6 s | 141 | row 5 (y 11,600), pipe, right | placeholder (stage 3) |
+| 6 VI What to copy | `chapters/ch06.py` | 64-81 | 328.75 | 427.13 | 98.4 s | 291 | row 6 (y 14,500), pipe, left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 82-83 | 430.73 | 438.88 | 8.1 s + 7.45 s tail (end 446.33) | 31 | U6, then the lift-off to the whole counter | placeholder (stage 4) |
 
-words 1249 total 446.579 end screen 430.579 446.579
+words 1249 total 446.334 end screen 430.334 446.334 (since stage 2)
 
 Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. **End screen**: the last 16 s
-are 430.579-446.579 (`meta.json` `end_screen`), from `L(82) − 0.4`; line 81 ends at 427.38 and its 3.6 s gap is the lift-off.
+are 430.334-446.334 (`meta.json` `end_screen`, since stage 2), from `L(82) − 0.4`; line 81 ends at 427.13 and its 3.6 s gap is the
+lift-off.
 Stage loads: stage 2 = chapters II-III (lines 19-40, 311 words, 103.9 s of lines), stage 3 = IV-V (lines 41-63, 352 words,
 124.8 s), stage 4 = VI (lines 64-81, 291 words, 98.4 s) + the finale (31 words) plus sound, render, thumbnail and pipeline files.
 
@@ -432,10 +634,13 @@ Scratch tools (stage 1; they may be gone with the machine): `/tmp/claude-0/s/304
 20 px caps at 1080p with L032's fonts: Teko 0.62, Martel 0.76, Rozha 0.56, Kalam 0.74; OVER overlaps), `rule4.py PROJECT
 first last`, `strips.py PROJECT OUT t0:t1[:n] ...`, `stills.py`, `view.py PROJECT OUT t:x:y:zoom ...` (a FORCED camera:
 look at the board anywhere), `frames.py VIDEO OUT t,t,...`, `medium_check.py PROJECT [ids]` (Whisper medium.en, beam 5),
-`make_meta32.py` (writes meta.json from facts.py and measures the description as `pipeline/upload.py` builds it),
+`make_meta32.py` (writes meta.json from facts.py and measures the description as `pipeline/upload.py` builds it; its
+description template says "company" since stage 2),
 `heroes32.py` (hero / typed), `notes32.py` (fact_notes), `chtable32.py` (the chapter table), `set_tail32.py` (the tail for
 an exact 16 s end screen), `make_est32.py` (a scratch copy with an estimated timing), `splice32.py ID` (re-voice one line
-and splice it into its take). `scratchpad/L032/make_script.py` wrote script.json's text / spoken / gap (do NOT re-run it:
+and splice it into its take). Stage 2's: `scratchpad/L032/s2/` (`splice6.log`, `backup_v1/` = stage 1's audio / script / meta / STATE, `measure.py
+"TEXT|size|font"` = text widths in the film's fonts, `tools/heroes_s2.py` = hero / typed of lines 19-40,
+`tools/recreations_s2.py` = R6-R14). `scratchpad/L032/make_script.py` wrote script.json's text / spoken / gap (do NOT re-run it:
 the voice is frozen). `scratchpad/L032/facts/assemble_facts.py` built facts.py (do NOT re-run: later blocks are appended
 by hand).
 
@@ -471,8 +676,9 @@ by hand).
       items.py, probe_ch.py), chapter 1 built, probed, checked, stripped, 720p draft with its contact sheet and strips.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`,
       `audio/voice_check*.json` and `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 19-40, a stage-2 facts block, turns
-      1->2, 2->3, 3->4 stripped, contact sheets, 720p drafts.
+- [x] Stage 2 (28 Dec 2026): line 6 re-voiced alone ("company"; small.en and medium.en checks), timings / meta / tail /
+      notes updated; chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 19-40, the stage-2 facts block,
+      new items, recreations R6-R14, turns 1->2, 2->3, 3->4 stripped, contact sheets, 720p drafts, checks clean.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`): THE CHAIN payoff (1C's open loop: crude oil, line 49), the care lines
       58-62, hero / typed of lines 41-63.
 - [ ] Stage 4: chapter VI, the finale and end screen (right 40 % empty for 16 s), continuity checks, sound (effects and a

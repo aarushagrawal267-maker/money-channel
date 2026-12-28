@@ -1,5 +1,5 @@
 {
-  "total_duration": 446.579,
+  "total_duration": 446.334,
   "lead_in": 0.4,
   "tail_out": 7.453,
   "tempo": 1.0,
@@ -52,19 +52,19 @@
     {
       "id": 6,
       "scene": "T01_desk",
-      "caption": "How did a trader at one table build what Reliance calls India's largest private sector conglomerate?",
-      "vo": "How did a trader at one table build what Reliance calls India's largest private sector conglomerate?",
+      "caption": "How did a trader at one table build what Reliance calls India's largest private sector company?",
+      "vo": "How did a trader at one table build what Reliance calls India's largest private sector company?",
       "start": 30.306,
-      "end": 35.366,
-      "duration": 5.06
+      "end": 35.121,
+      "duration": 4.815
     },
     {
       "id": 7,
       "scene": "T01_desk",
       "caption": "This is the one idea that powered it, the small shareholders who paid for it, and what you can honestly copy.",
       "vo": "This is the one idea that powered it, the small shareholders who paid for it, and what you can honestly copy.",
-      "start": 36.166,
-      "end": 40.988,
+      "start": 35.921,
+      "end": 40.744,
       "duration": 4.823
     },
     {
@@ -72,8 +72,8 @@
       "scene": "T01_desk",
       "caption": "And what you can't.",
       "vo": "And what you can't.",
-      "start": 41.488,
-      "end": 42.741,
+      "start": 41.244,
+      "end": 42.496,
       "duration": 1.252
     },
     {
@@ -81,8 +81,8 @@
       "scene": "T01_desk",
       "caption": "One question to keep in mind: by the end, this yarn trader's company needed just one major raw material. Which one?",
       "vo": "One question to keep in mind: by the end, this yarn trader's company needed just one major raw material. Which one?",
-      "start": 43.541,
-      "end": 49.182,
+      "start": 43.296,
+      "end": 48.937,
       "duration": 5.641
     },
     {
@@ -90,8 +90,8 @@
       "scene": "T01_desk",
       "caption": "He was born in 1932 in Chorwad, a village in Gujarat, the son of a school teacher.",
       "vo": "He was born in nineteen thirty-two in Chorwad, a village in Gujarat, the son of a school teacher.",
-      "start": 50.382,
-      "end": 55.265,
+      "start": 50.137,
+      "end": 55.02,
       "duration": 4.883
     },
     {
@@ -99,8 +99,8 @@
       "scene": "T01_desk",
       "caption": "At seventeen, he went to Aden, to work for the distributor of Shell products.",
       "vo": "At seventeen, he went to Aden, to work for the distributor of Shell products.",
-      "start": 55.865,
-      "end": 59.369,
+      "start": 55.62,
+      "end": 59.124,
       "duration": 3.504
     },
     {
@@ -108,8 +108,8 @@
       "scene": "T01_desk",
       "caption": "Back in Mumbai, he began, as he put it, a new life modestly, in Bhuleshwar.",
       "vo": "Back in Mumbai, he began, as he put it, a new life modestly, in Bhuleshwar.",
-      "start": 60.069,
-      "end": 64.885,
+      "start": 59.824,
+      "end": 64.64,
       "duration": 4.816
     },
     {
@@ -117,8 +117,8 @@
       "scene": "T01_desk",
       "caption": "He started a trading house: Reliance Commercial Corporation.",
       "vo": "He started a trading house: Reliance Commercial Corporation.",
-      "start": 65.485,
-      "end": 68.19,
+      "start": 65.24,
+      "end": 67.945,
       "duration": 2.705
     },
     {
@@ -126,8 +126,8 @@
       "scene": "T01_desk",
       "caption": "It traded yarn, and spices too.",
       "vo": "It traded yarn, and spices too.",
-      "start": 68.69,
-      "end": 70.805,
+      "start": 68.445,
+      "end": 70.56,
       "duration": 2.114
     },
     {
@@ -135,8 +135,8 @@
       "scene": "T01_desk",
       "caption": "He later said the commodity market at Bhat Bazar sharpened his business instincts.",
       "vo": "He later said the commodity market at Bhat Bazar sharpened his business instincts.",
-      "start": 71.505,
-      "end": 75.353,
+      "start": 71.26,
+      "end": 75.108,
       "duration": 3.849
     },
     {
@@ -144,8 +144,8 @@
       "scene": "T01_desk",
       "caption": "And of the yarn market at Tamba Kantha: there I learnt about the textile trade.",
       "vo": "And of the yarn market at Tamba Kantha: there I learnt about the textile trade.",
-      "start": 75.853,
-      "end": 79.765,
+      "start": 75.608,
+      "end": 79.52,
       "duration": 3.912
     },
     {
@@ -153,8 +153,8 @@
       "scene": "T01_desk",
       "caption": "But a trader buys from a maker, and earns only a cut.",
       "vo": "But a trader buys from a maker, and earns only a cut.",
-      "start": 80.665,
-      "end": 83.289,
+      "start": 80.42,
+      "end": 83.044,
       "duration": 2.624
     },
     {
@@ -162,8 +162,8 @@
       "scene": "T01_desk",
       "caption": "So he decided to become the maker.",
       "vo": "So he decided to become the maker.",
-      "start": 83.889,
-      "end": 86.278,
+      "start": 83.644,
+      "end": 86.033,
       "duration": 2.389
     },
     {
@@ -171,8 +171,8 @@
       "scene": "T02_maker",
       "caption": "In 1966, he opened a textile mill at Naroda, near Ahmedabad.",
       "vo": "In nineteen sixty-six, he opened a textile mill at Naroda, near Ahmedabad.",
-      "start": 89.078,
-      "end": 92.724,
+      "start": 88.833,
+      "end": 92.479,
       "duration": 3.646
     },
     {
@@ -180,8 +180,8 @@
       "scene": "T02_maker",
       "caption": "Reliance's own account calls it the first step of a strategy: backward integration.",
       "vo": "Reliance's own account calls it the first step of a strategy: backward integration.",
-      "start": 93.324,
-      "end": 96.799,
+      "start": 93.079,
+      "end": 96.554,
       "duration": 3.475
     },
     {
@@ -189,8 +189,8 @@
       "scene": "T02_maker",
       "caption": "Backward means towards the raw material: you make what you used to buy.",
       "vo": "Backward means towards the raw material: you make what you used to buy.",
-      "start": 97.399,
-      "end": 100.842,
+      "start": 97.154,
+      "end": 100.597,
       "duration": 3.443
     },
     {
@@ -198,8 +198,8 @@
       "scene": "T02_maker",
       "caption": "The mill's cloth was sold under one name, Vimal, marketed as Only Vimal.",
       "vo": "The mill's cloth was sold under one name, Vimal, marketed as Only Vimal.",
-      "start": 101.642,
-      "end": 105.921,
+      "start": 101.397,
+      "end": 105.676,
       "duration": 4.279
     },
     {
@@ -207,8 +207,8 @@
       "scene": "T02_maker",
       "caption": "Reliance says Vimal also became the country's first major retail chain.",
       "vo": "Reliance says Vimal also became the country's first major retail chain.",
-      "start": 106.521,
-      "end": 110.381,
+      "start": 106.276,
+      "end": 110.136,
       "duration": 3.86
     },
     {
@@ -216,8 +216,8 @@
       "scene": "T02_maker",
       "caption": "In 1975, by Reliance's account, a World Bank team called the plant excellent by developed country standards.",
       "vo": "In nineteen seventy-five, by Reliance's account, a World Bank team called the plant excellent by developed country standards.",
-      "start": 111.081,
-      "end": 116.901,
+      "start": 110.836,
+      "end": 116.656,
       "duration": 5.819
     },
     {
@@ -225,8 +225,8 @@
       "scene": "T02_maker",
       "caption": "But growing a mill takes money, and a lot of it.",
       "vo": "But growing a mill takes money, and a lot of it.",
-      "start": 117.701,
-      "end": 120.286,
+      "start": 117.456,
+      "end": 120.041,
       "duration": 2.586
     },
     {
@@ -234,8 +234,8 @@
       "scene": "T02_maker",
       "caption": "Voice of America later wrote that, until he came along, lenders served only a tiny clique of elite business families.",
       "vo": "Voice of America later wrote that, until he came along, lenders served only a tiny clique of elite business families.",
-      "start": 120.886,
-      "end": 127.061,
+      "start": 120.641,
+      "end": 126.816,
       "duration": 6.175
     },
     {
@@ -243,8 +243,8 @@
       "scene": "T02_maker",
       "caption": "He went another way. When I needed money for setting up an industry, he said, I went to Bombay Stock Exchange.",
       "vo": "He went another way. When I needed money for setting up an industry, he said, I went to Bombay Stock Exchange.",
-      "start": 127.761,
-      "end": 133.566,
+      "start": 127.516,
+      "end": 133.321,
       "duration": 5.805
     },
     {
@@ -252,8 +252,8 @@
       "scene": "T02_maker",
       "caption": "There, he said, he learnt the process of generating wealth and creating assets.",
       "vo": "There, he said, he learnt the process of generating wealth and creating assets.",
-      "start": 134.266,
-      "end": 138.421,
+      "start": 134.021,
+      "end": 138.177,
       "duration": 4.155
     },
     {
@@ -261,8 +261,8 @@
       "scene": "T02_maker",
       "caption": "So in 1977, he asked the public to buy shares.",
       "vo": "So in nineteen seventy-seven, he asked the public to buy shares.",
-      "start": 139.221,
-      "end": 142.722,
+      "start": 138.977,
+      "end": 142.478,
       "duration": 3.501
     },
     {
@@ -270,8 +270,8 @@
       "scene": "T03_cult",
       "caption": "Reliance Textile Industries' first public offering raised, in his words, a small \u20b92.82 crore, from 58,000 investors.",
       "vo": "Reliance Textile Industries' first public offering raised, in his words, a small two point eight two crore rupees, from fifty-eight thousand investors.",
-      "start": 145.522,
-      "end": 152.552,
+      "start": 145.278,
+      "end": 152.307,
       "duration": 7.03
     },
     {
@@ -279,8 +279,8 @@
       "scene": "T03_cult",
       "caption": "That's under \u20b9500 each, on average.",
       "vo": "That's under five hundred rupees each, on average.",
-      "start": 153.152,
-      "end": 155.481,
+      "start": 152.907,
+      "end": 155.236,
       "duration": 2.329
     },
     {
@@ -288,8 +288,8 @@
       "scene": "T03_cult",
       "caption": "The issue was oversubscribed seven times. He was forty-four.",
       "vo": "The issue was oversubscribed seven times. He was forty-four.",
-      "start": 156.081,
-      "end": 159.063,
+      "start": 155.836,
+      "end": 158.818,
       "duration": 2.982
     },
     {
@@ -297,8 +297,8 @@
       "scene": "T03_cult",
       "caption": "The whole company was valued at \u20b910 crore.",
       "vo": "The whole company was valued at ten crore rupees.",
-      "start": 159.663,
-      "end": 161.9,
+      "start": 159.418,
+      "end": 161.655,
       "duration": 2.236
     },
     {
@@ -306,8 +306,8 @@
       "scene": "T03_cult",
       "caption": "Reliance's history says the issue ushered in the equity cult in India.",
       "vo": "Reliance's history says the issue ushered in the equity cult in India.",
-      "start": 162.5,
-      "end": 165.842,
+      "start": 162.255,
+      "end": 165.597,
       "duration": 3.343
     },
     {
@@ -315,8 +315,8 @@
       "scene": "T03_cult",
       "caption": "And he kept coming back to small investors, with convertible debentures: loans that later turn into shares.",
       "vo": "And he kept coming back to small investors, with convertible debentures: loans that later turn into shares.",
-      "start": 166.642,
-      "end": 171.542,
+      "start": 166.397,
+      "end": 171.297,
       "duration": 4.9
     },
     {
@@ -324,8 +324,8 @@
       "scene": "T03_cult",
       "caption": "Reliance's own share records show those conversions created more than nine crore new shares in the 1980s.",
       "vo": "Reliance's own share records show those conversions created more than nine crore new shares in the nineteen eighties.",
-      "start": 172.142,
-      "end": 177.084,
+      "start": 171.897,
+      "end": 176.839,
       "duration": 4.942
     },
     {
@@ -333,8 +333,8 @@
       "scene": "T03_cult",
       "caption": "That's nearly sixteen times all the shares it had in May 1977.",
       "vo": "That's nearly sixteen times all the shares it had in May nineteen seventy-seven.",
-      "start": 177.584,
-      "end": 181.086,
+      "start": 177.339,
+      "end": 180.841,
       "duration": 3.502
     },
     {
@@ -342,8 +342,8 @@
       "scene": "T03_cult",
       "caption": "The shareholder meetings grew so big they moved to open grounds, with thousands of shareholders.",
       "vo": "The shareholder meetings grew so big they moved to open grounds, with thousands of shareholders.",
-      "start": 181.786,
-      "end": 186.21,
+      "start": 181.541,
+      "end": 185.965,
       "duration": 4.424
     },
     {
@@ -351,8 +351,8 @@
       "scene": "T03_cult",
       "caption": "He said the stock exchange taught him his philosophy: to win people's trust and to share wealth.",
       "vo": "He said the stock exchange taught him his philosophy: to win people's trust and to share wealth.",
-      "start": 186.91,
-      "end": 191.087,
+      "start": 186.665,
+      "end": 190.842,
       "duration": 4.177
     },
     {
@@ -360,8 +360,8 @@
       "scene": "T03_cult",
       "caption": "But a cloth maker depends on whoever sells it yarn. So he kept going: backwards.",
       "vo": "But a cloth maker depends on whoever sells it yarn. So he kept going: backwards.",
-      "start": 191.887,
-      "end": 195.815,
+      "start": 191.642,
+      "end": 195.57,
       "duration": 3.928
     },
     {
@@ -369,8 +369,8 @@
       "scene": "T04_chain",
       "caption": "In 1982, Reliance began making polyester filament yarn itself, at a new plant in Patalganga.",
       "vo": "In nineteen eighty-two, Reliance began making polyester filament yarn itself, at a new plant in Patalganga.",
-      "start": 198.615,
-      "end": 203.791,
+      "start": 198.37,
+      "end": 203.546,
       "duration": 5.176
     },
     {
@@ -378,8 +378,8 @@
       "scene": "T04_chain",
       "caption": "Polyester is made from petrochemicals, so the next link back was to make those.",
       "vo": "Polyester is made from petrochemicals, so the next link back was to make those.",
-      "start": 204.391,
-      "end": 208.354,
+      "start": 204.146,
+      "end": 208.109,
       "duration": 3.963
     },
     {
@@ -387,8 +387,8 @@
       "scene": "T04_chain",
       "caption": "In 1991, the Hazira plant in Gujarat started up.",
       "vo": "In nineteen ninety-one, the Hazira plant in Gujarat started up.",
-      "start": 209.054,
-      "end": 211.932,
+      "start": 208.809,
+      "end": 211.687,
       "duration": 2.878
     },
     {
@@ -396,8 +396,8 @@
       "scene": "T04_chain",
       "caption": "That same year, India began scrapping industrial licences. Until then, new factories needed a government licence.",
       "vo": "That same year, India began scrapping industrial licences. Until then, new factories needed a government licence.",
-      "start": 212.432,
-      "end": 218.649,
+      "start": 212.187,
+      "end": 218.404,
       "duration": 6.218
     },
     {
@@ -405,8 +405,8 @@
       "scene": "T04_chain",
       "caption": "By 1997, Reliance says, Hazira had made it the world's largest producer of polyester.",
       "vo": "By nineteen ninety-seven, Reliance says, Hazira had made it the world's largest producer of polyester.",
-      "start": 219.349,
-      "end": 224.129,
+      "start": 219.104,
+      "end": 223.884,
       "duration": 4.78
     },
     {
@@ -414,8 +414,8 @@
       "scene": "T04_chain",
       "caption": "Petrochemicals come from crude oil. One link was left.",
       "vo": "Petrochemicals come from crude oil. One link was left.",
-      "start": 224.929,
-      "end": 227.88,
+      "start": 224.684,
+      "end": 227.635,
       "duration": 2.951
     },
     {
@@ -423,8 +423,8 @@
       "scene": "T04_chain",
       "caption": "At Jamnagar, Reliance built a refinery to process twenty-seven million tonnes of crude a year.",
       "vo": "At Jamnagar, Reliance built a refinery to process twenty-seven million tonnes of crude a year.",
-      "start": 228.68,
-      "end": 233.848,
+      "start": 228.435,
+      "end": 233.603,
       "duration": 5.168
     },
     {
@@ -432,8 +432,8 @@
       "scene": "T04_chain",
       "caption": "On 24 June 1999, as it started up, he told shareholders: The Reliance group's sole major feedstock will be crude oil.",
       "vo": "On the twenty-fourth of June, nineteen ninety-nine, as it started up, he told shareholders: the Reliance group's sole major feedstock will be crude oil.",
-      "start": 234.448,
-      "end": 241.459,
+      "start": 234.203,
+      "end": 241.215,
       "duration": 7.011
     },
     {
@@ -441,8 +441,8 @@
       "scene": "T04_chain",
       "caption": "So that was the answer. The yarn trader's company now needed one major raw material: crude oil.",
       "vo": "So that was the answer. The yarn trader's company now needed one major raw material: crude oil.",
-      "start": 242.259,
-      "end": 247.021,
+      "start": 242.015,
+      "end": 246.776,
       "duration": 4.762
     },
     {
@@ -450,8 +450,8 @@
       "scene": "T04_chain",
       "caption": "A year later, he reported Jamnagar complete: \u20b925,000 crore, built in under three years.",
       "vo": "A year later, he reported Jamnagar complete: twenty-five thousand crore rupees, built in under three years.",
-      "start": 247.921,
-      "end": 253.229,
+      "start": 247.676,
+      "end": 252.984,
       "duration": 5.308
     },
     {
@@ -459,8 +459,8 @@
       "scene": "T04_chain",
       "caption": "He said it held over a quarter of India's refining capacity.",
       "vo": "He said it held over a quarter of India's refining capacity.",
-      "start": 253.829,
-      "end": 256.838,
+      "start": 253.584,
+      "end": 256.593,
       "duration": 3.009
     },
     {
@@ -468,8 +468,8 @@
       "scene": "T04_chain",
       "caption": "Yarn, cloth, polyester, petrochemicals, crude: each new link made what the last one used to buy.",
       "vo": "Yarn, cloth, polyester, petrochemicals, crude: each new link made what the last one used to buy.",
-      "start": 257.638,
-      "end": 263.496,
+      "start": 257.393,
+      "end": 263.251,
       "duration": 5.858
     },
     {
@@ -477,8 +477,8 @@
       "scene": "T04_chain",
       "caption": "He credited what he called the twenty-two lakh strong family of Reliance shareholders.",
       "vo": "He credited what he called the twenty-two lakh strong family of Reliance shareholders.",
-      "start": 264.396,
-      "end": 269.015,
+      "start": 264.151,
+      "end": 268.77,
       "duration": 4.619
     },
     {
@@ -486,8 +486,8 @@
       "scene": "T04_chain",
       "caption": "In 2001, he claimed that one in every four investors in Indian shares was a Reliance shareholder.",
       "vo": "In two thousand one, he claimed that one in every four investors in Indian shares was a Reliance shareholder.",
-      "start": 269.615,
-      "end": 274.795,
+      "start": 269.37,
+      "end": 274.55,
       "duration": 5.18
     },
     {
@@ -495,8 +495,8 @@
       "scene": "T05_other",
       "caption": "In April 2002, at his last shareholders' meeting, he said sales had grown more than four hundred times.",
       "vo": "In April two thousand two, at his last shareholders' meeting, he said sales had grown more than four hundred times.",
-      "start": 277.595,
-      "end": 283.249,
+      "start": 277.35,
+      "end": 283.004,
       "duration": 5.654
     },
     {
@@ -504,8 +504,8 @@
       "scene": "T05_other",
       "caption": "The merged company would have over thirty-five lakh shareholders.",
       "vo": "The merged company would have over thirty-five lakh shareholders.",
-      "start": 283.849,
-      "end": 286.629,
+      "start": 283.604,
+      "end": 286.384,
       "duration": 2.78
     },
     {
@@ -513,8 +513,8 @@
       "scene": "T05_other",
       "caption": "He looked back to Aden: I had a dream of coming back to my country, and creating India's own global energy giant.",
       "vo": "He looked back to Aden: I had a dream of coming back to my country, and creating India's own global energy giant.",
-      "start": 287.329,
-      "end": 292.613,
+      "start": 287.084,
+      "end": 292.368,
       "duration": 5.284
     },
     {
@@ -522,8 +522,8 @@
       "scene": "T05_other",
       "caption": "Three months later, on 6 July 2002, Dhirubhai Ambani died after a stroke, aged 69.",
       "vo": "Three months later, on the sixth of July, two thousand two, Dhirubhai Ambani died after a stroke, aged sixty-nine.",
-      "start": 293.513,
-      "end": 299.468,
+      "start": 293.268,
+      "end": 299.223,
       "duration": 5.955
     },
     {
@@ -531,8 +531,8 @@
       "scene": "T05_other",
       "caption": "Reuters' obituary reported accusations that his success owed as much to manipulation of government policy as to shrewd business decisions.",
       "vo": "Reuters' obituary reported accusations that his success owed as much to manipulation of government policy as to shrewd business decisions.",
-      "start": 300.468,
-      "end": 306.839,
+      "start": 300.223,
+      "end": 306.594,
       "duration": 6.371
     },
     {
@@ -540,8 +540,8 @@
       "scene": "T05_other",
       "caption": "He had dismissed the criticism: controversy, he said, is the price to be paid for success.",
       "vo": "He had dismissed the criticism: controversy, he said, is the price to be paid for success.",
-      "start": 307.439,
-      "end": 311.924,
+      "start": 307.194,
+      "end": 311.679,
       "duration": 4.484
     },
     {
@@ -549,8 +549,8 @@
       "scene": "T05_other",
       "caption": "In June 2005, their mother, Kokilaben, announced a settlement between his sons.",
       "vo": "In June two thousand five, their mother, Kokilaben, announced a settlement between his sons.",
-      "start": 312.924,
-      "end": 317.853,
+      "start": 312.679,
+      "end": 317.608,
       "duration": 4.929
     },
     {
@@ -558,8 +558,8 @@
       "scene": "T05_other",
       "caption": "Mukesh kept Reliance Industries. Anil took the telecom, power and finance companies.",
       "vo": "Mukesh kept Reliance Industries. Anil took the telecom, power and finance companies.",
-      "start": 318.453,
-      "end": 322.815,
+      "start": 318.208,
+      "end": 322.57,
       "duration": 4.363
     },
     {
@@ -567,8 +567,8 @@
       "scene": "T05_other",
       "caption": "So what did that table and chair turn into?",
       "vo": "So what did that table and chair turn into?",
-      "start": 323.715,
-      "end": 326.19,
+      "start": 323.47,
+      "end": 325.945,
       "duration": 2.475
     },
     {
@@ -576,8 +576,8 @@
       "scene": "T06_lesson",
       "caption": "Reliance Industries opened its first Reliance Fresh store in November 2006.",
       "vo": "Reliance Industries opened its first Reliance Fresh store in November two thousand six.",
-      "start": 328.99,
-      "end": 333.145,
+      "start": 328.745,
+      "end": 332.9,
       "duration": 4.155
     },
     {
@@ -585,8 +585,8 @@
       "scene": "T06_lesson",
       "caption": "In 2016 came Jio, which now has over 540 million subscribers.",
       "vo": "In twenty sixteen came Jio, which now has over five hundred and forty million subscribers.",
-      "start": 333.745,
-      "end": 338.52,
+      "start": 333.5,
+      "end": 338.275,
       "duration": 4.774
     },
     {
@@ -594,8 +594,8 @@
       "scene": "T06_lesson",
       "caption": "Reliance calls Jamnagar the largest single-site refinery in the world, at 1.4 million barrels a day.",
       "vo": "Reliance calls Jamnagar the largest single-site refinery in the world, at one point four million barrels a day.",
-      "start": 339.12,
-      "end": 344.655,
+      "start": 338.875,
+      "end": 344.41,
       "duration": 5.535
     },
     {
@@ -603,8 +603,8 @@
       "scene": "T06_lesson",
       "caption": "By Reliance's own maths, \u20b91,000 put into the first issue was worth about \u20b956.9 lakh by March 2025.",
       "vo": "By Reliance's own maths, one thousand rupees put into the first issue was worth about fifty-six point nine lakh rupees by March twenty twenty-five.",
-      "start": 345.455,
-      "end": 351.855,
+      "start": 345.21,
+      "end": 351.61,
       "duration": 6.4
     },
     {
@@ -612,8 +612,8 @@
       "scene": "T06_lesson",
       "caption": "Past results don't predict future returns, and nothing here is a recommendation to buy any share.",
       "vo": "Past results don't predict future returns, and nothing here is a recommendation to buy any share.",
-      "start": 352.455,
-      "end": 356.917,
+      "start": 352.21,
+      "end": 356.672,
       "duration": 4.463
     },
     {
@@ -621,8 +621,8 @@
       "scene": "T06_lesson",
       "caption": "By September 2026, Reliance had over fifty lakh shareholders: about 87 times the first issue's investors.",
       "vo": "By September twenty twenty-six, Reliance had over fifty lakh shareholders: about eighty-seven times the first issue's investors.",
-      "start": 357.717,
-      "end": 364.342,
+      "start": 357.472,
+      "end": 364.097,
       "duration": 6.625
     },
     {
@@ -630,8 +630,8 @@
       "scene": "T06_lesson",
       "caption": "In October 2026, Jio Platforms listed after raising about thirty thousand crore rupees.",
       "vo": "In October twenty twenty-six, Jio Platforms listed after raising about thirty thousand crore rupees.",
-      "start": 364.942,
-      "end": 370.226,
+      "start": 364.697,
+      "end": 369.981,
       "duration": 5.284
     },
     {
@@ -639,8 +639,8 @@
       "scene": "T06_lesson",
       "caption": "Mukesh Ambani called it the rejuvenation of the equity cult his father pioneered.",
       "vo": "Mukesh Ambani called it the rejuvenation of the equity cult his father pioneered.",
-      "start": 370.726,
-      "end": 374.16,
+      "start": 370.481,
+      "end": 373.915,
       "duration": 3.433
     },
     {
@@ -648,8 +648,8 @@
       "scene": "T06_lesson",
       "caption": "On 2 December 2026, Reliance was valued at about \u20b918 lakh crore.",
       "vo": "On the second of December, twenty twenty-six, Reliance was valued at about eighteen lakh crore rupees.",
-      "start": 374.96,
-      "end": 380.209,
+      "start": 374.715,
+      "end": 379.964,
       "duration": 5.249
     },
     {
@@ -657,8 +657,8 @@
       "scene": "T06_lesson",
       "caption": "In rupees of each year, that's about 1.8 lakh times the \u20b910 crore it was worth at the start.",
       "vo": "In rupees of each year, that's about one point eight lakh times the ten crore rupees it was worth at the start.",
-      "start": 380.709,
-      "end": 386.244,
+      "start": 380.464,
+      "end": 385.999,
       "duration": 5.536
     },
     {
@@ -666,8 +666,8 @@
       "scene": "T06_lesson",
       "caption": "So what can an ordinary person honestly take from this?",
       "vo": "So what can an ordinary person honestly take from this?",
-      "start": 387.244,
-      "end": 390.081,
+      "start": 386.999,
+      "end": 389.836,
       "duration": 2.837
     },
     {
@@ -675,8 +675,8 @@
       "scene": "T06_lesson",
       "caption": "First: know the whole chain your work sits in. He began in the middle, and kept moving toward the source.",
       "vo": "First: know the whole chain your work sits in. He began in the middle, and kept moving toward the source.",
-      "start": 390.681,
-      "end": 395.944,
+      "start": 390.436,
+      "end": 395.699,
       "duration": 5.262
     },
     {
@@ -684,8 +684,8 @@
       "scene": "T06_lesson",
       "caption": "Second: earn the trust of small backers, and share the upside with them.",
       "vo": "Second: earn the trust of small backers, and share the upside with them.",
-      "start": 396.544,
-      "end": 400.034,
+      "start": 396.299,
+      "end": 399.79,
       "duration": 3.491
     },
     {
@@ -693,8 +693,8 @@
       "scene": "T06_lesson",
       "caption": "Third: think in scale, then build it one link at a time.",
       "vo": "Third: think in scale, then build it one link at a time.",
-      "start": 400.634,
-      "end": 403.754,
+      "start": 400.39,
+      "end": 403.509,
       "duration": 3.119
     },
     {
@@ -702,8 +702,8 @@
       "scene": "T06_lesson",
       "caption": "What you can't copy is just as real: a licence-era economy, and the questions it raised.",
       "vo": "What you can't copy is just as real: a licence-era economy, and the questions it raised.",
-      "start": 404.654,
-      "end": 409.243,
+      "start": 404.409,
+      "end": 408.998,
       "duration": 4.59
     },
     {
@@ -711,8 +711,8 @@
       "scene": "T06_lesson",
       "caption": "Decades of borrowed money and new shares: in September 2026, Reliance owed about \u20b93.85 lakh crore.",
       "vo": "Decades of borrowed money and new shares: in September twenty twenty-six, Reliance owed about three point eight five lakh crore rupees.",
-      "start": 409.843,
-      "end": 416.687,
+      "start": 409.598,
+      "end": 416.442,
       "duration": 6.844
     },
     {
@@ -720,8 +720,8 @@
       "scene": "T06_lesson",
       "caption": "Family control: its promoter group still holds about half the shares.",
       "vo": "Family control: its promoter group still holds about half the shares.",
-      "start": 417.287,
-      "end": 420.749,
+      "start": 417.042,
+      "end": 420.504,
       "duration": 3.462
     },
     {
@@ -729,8 +729,8 @@
       "scene": "T06_lesson",
       "caption": "And survivorship bias: this story is told because it worked. Most traders of his day never built anything like it.",
       "vo": "And survivorship bias: this story is told because it worked. Most traders of his day never built anything like it.",
-      "start": 421.349,
-      "end": 427.379,
+      "start": 421.104,
+      "end": 427.134,
       "duration": 6.03
     },
     {
@@ -738,8 +738,8 @@
       "scene": "T06_lesson",
       "caption": "It began with a table and a chair, at \u20b9150 a month.",
       "vo": "It began with a table and a chair, at a hundred and fifty rupees a month.",
-      "start": 430.979,
-      "end": 434.179,
+      "start": 430.734,
+      "end": 433.934,
       "duration": 3.2
     },
     {
@@ -747,8 +747,8 @@
       "scene": "T06_lesson",
       "caption": "Anyone can start there. Knowing the chain, and earning trust, is the part worth copying.",
       "vo": "Anyone can start there. Knowing the chain, and earning trust, is the part worth copying.",
-      "start": 434.979,
-      "end": 439.126,
+      "start": 434.734,
+      "end": 438.881,
       "duration": 4.147
     }
   ]

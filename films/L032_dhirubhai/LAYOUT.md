@@ -101,10 +101,12 @@ The camera conventions, `ctx`, and the rules are in STATE.md ("How a chapter is 
   page: Bhat Bazar / Tamba Kantha highlighted and chalk-underlined.
 - **1F** (17-18) chits MAKER -> TRADER -> BUYER, A CUT; the trader slides onto the maker (NEXT: 1966); the pink arrow out.
 
-### II TRADER BECOMES MAKER (row 2, suiting, lines 19-29; travelled LEFT: 2A at x = 27,000) — plan
+### II TRADER BECOMES MAKER (row 2, suiting, lines 19-29; travelled LEFT: 2A at x = 27,000) — BUILT (stage 2), see
+chapters/ch02.py docstring and STATE.md "What chapter 2 contains" (the plan below, as stage 1 wrote it)
 - **2A** (19-21) 1966 · NARODA, AHMEDABAD. **THE CHAIN strip** appears here for the first time: five small linked tickets
   (YARN TRADING 1957/58 · CLOTH 1966 · POLYESTER YARN 1982 · PETROCHEMICALS 1991 · CRUDE OIL 1999-2000, `F.CHAIN_S`),
-  links 1-2 lit, 3-5 laid out pale (no years shown for links not yet reached: "?"). Reliance's bio page (RECREATION) with
+  links 1-2 lit, 3-5 laid out pale (no years shown for links not yet reached: "?"). (Built: `F.CHAIN_S2`, the first
+  ticket 1957 OR 1958 · ACCOUNTS DIFFER; 3560 x 480, gap 100, the same size in every chapter.) Reliance's bio page (RECREATION) with
   "as a first step in Reliance's highly successful strategy of backward integration" highlighted (`F.Q_FIRST_STEP`). A
   two-step card BOUGHT -> MADE for line 21.
 - **2B** (22-23) VIMAL / ONLY VIMAL in plain type on a printed bolt ticket (no logo); FIRST MAJOR RETAIL CHAIN IN THE
@@ -116,7 +118,8 @@ The camera conventions, `ctx`, and the rules are in STATE.md ("How a chapter is 
   page (`F.Q_BSE_LINES`) highlighted line by line.
 - **2F** (29) 1977 · TO THE PUBLIC (a plain card; no invented certificate); the arrow out LEFT.
 
-### III THE EQUITY CULT (row 3, shirting, lines 30-40; RIGHT) — plan
+### III THE EQUITY CULT (row 3, shirting, lines 30-40; RIGHT) — BUILT (stage 2), see chapters/ch03.py docstring and
+STATE.md "What chapter 3 contains" (the plan below, as stage 1 wrote it)
 - **3A** (30-31) his 8 Apr 2002 page (`F.Q_IPO`) highlighted; ₹2.82 CRORE / 58,000 INVESTORS land; ≈ ₹486 EACH · COMPUTED.
 - **3B** (32-34) OVERSUBSCRIBED 7× as swatches (one offered, seven asked: a picture of the multiple, no bids figure);
   AGED 44; COMPANY VALUE ₹10 CRORE (1977); Reliance's history line "ushering the equity cult in India".

@@ -928,6 +928,151 @@ PAYOFF = {     # n: (kicker, line, accent line) - brushed onto the U ticket as c
 LEGEND = "THE THAAN · ONE BOLT, FROM YARN TO CRUDE · ONE SWATCH = ONE STATED UNIT · " + DISCLAIMER
 
 
+# ======================================================================== THE STAGE 2 BLOCK (28 Dec 2026): chapters II-III
+# Every on-screen string of chapters 2 and 3, computed from the blocks above and asserted. No new research: phrases that
+# live only in the research file's docstring (copied verbatim into this file's docstring) are asserted against it.
+import re as _re
+_DOC = _re.sub(r"\s+", " ", __doc__)
+
+# ---------------------------------------------------------------- 0. the line 6 fix (stage 2, job A)
+# Line 6 now says "what Reliance calls India's largest private sector COMPANY": Reliance's own wording in its press-
+# release boilerplate and factsheet (its annual report says "enterprise"). "Conglomerate" (the research's LEFT_OUT /
+# STORY and stage 1's notes above: the header's TONE rule and CONGLOMERATE_SRC) had no dated Reliance page behind it, so
+# line 6 was re-voiced alone (stage 2). The voice still only attributes it; it is never typed. The stage-1 notes above
+# that say "conglomerate" are superseded by this one (the MODEL BLOCK and stage 1's asserts are left as they are).
+LINE6_PHRASE = "India's largest private sector company"
+COMPANY_SRC = "RELIANCE'S OWN DESCRIPTION OF ITSELF (PRESS RELEASES, FACTSHEET)"
+
+# ---------------------------------------------------------------- 1. chapter II (lines 19-29)
+# 2A the mill, the chain, backward integration
+NARODA_YEAR_S = str(NARODA_YEAR)                                        # "1966" (lands on "nineteen sixty-six")
+NARODA_NAME_S = "NARODA"
+NARODA_NEAR_S = "NEAR AHMEDABAD, GUJARAT"                               # rule 4: never "NARODA, NEAR AHMEDABAD" in one string
+assert NARODA_YEAR_S == "1966" and NARODA_S == NARODA_YEAR_S + " · " + NARODA_NAME_S + ", AHMEDABAD"
+assert "Naroda" in NARODA_PLACE and "Gujarat" in NARODA_PLACE and "Naroda mill near Ahmedabad" in STORY
+MILL_HEAD_S = "HIS FIRST MILL"
+# THE CHAIN strip (items.ChainStrip): the first ticket's year is the return year exactly as RETURN_S gives it (never one
+# year): "1957 OR 1958" with ACCOUNTS DIFFER as the ticket's fourth line. Size for every stage: 3560 x 480, gap 100.
+CHAIN_S2 = [("1957 OR 1958", "YARN TRADING", "MUMBAI", "ACCOUNTS DIFFER")] + [tuple(c) for c in CHAIN_S[1:]]
+assert CHAIN_S2[0][0] + " · " + CHAIN_S2[0][3] == RETURN_S and CHAIN_S2[1:] == [tuple(c) for c in CHAIN_S[1:]]
+assert [c[1] for c in CHAIN_S2] == [c[1] for c in CHAIN_S]
+CHAIN_HEAD_S = "THE CHAIN"
+CHAIN_W, CHAIN_H, CHAIN_GAP = 3560, 480, 100
+BIO_HEAD_S = "RELIANCE'S BIOGRAPHICAL NOTE · 2000-01"                  # SRC_BIO, short (printed with his speeches)
+BIO_FOOT_S = "RECREATION · RELIANCE'S WORDS ONLY"
+assert SRC_BIO.startswith("RELIANCE'S BIOGRAPHICAL NOTE") and SRC_BIO.endswith("2000-01")
+assert Q_FIRST_STEP in _DOC and Q_WORLD_BANK in _DOC                    # [RIL-BIO], word for word
+BACKWARD_HEAD_S = "BACKWARD INTEGRATION"
+TWO_STEP_S = ("BOUGHT", "MADE")                                         # line 21 as a picture (an explanation, no figure)
+# 2B the brand
+VIMAL_S, ONLY_VIMAL_S = "VIMAL", "ONLY VIMAL"
+assert "Vimal" in VIMAL and "'Only Vimal'" in VIMAL
+BOLT_TICKET_NOTE = "ILLUSTRATION · THE BRAND NAME IN PLAIN TYPE, NO LOGO"
+VIMAL_CLAIM_LINES = ("FIRST MAJOR", "RETAIL CHAIN", "IN THE COUNTRY")    # rule 4: three strings, never one
+assert ("is also the " + " ".join(VIMAL_CLAIM_LINES).lower()) in _DOC    # [RIL-TEXT], Reliance's own claim
+CLAIM_TAG_S = "RELIANCE'S CLAIM"
+assert VIMAL_CLAIM_SRC.endswith("(RELIANCE'S CLAIM)")
+# 2C the World Bank team
+WB_YEAR_S, WB_TEAM_S = str(WORLD_BANK_YEAR), "WORLD BANK TECHNICAL TEAM"
+assert WORLD_BANK_S == WB_YEAR_S + " · " + WB_TEAM_S and WB_YEAR_S == "1975"
+ACCOUNT_TAG_S = "RELIANCE'S ACCOUNT"                                     # rule 4: line 24 says "by Reliance's account"
+WB_CERT_S = "CERTIFIED THE RIL TEXTILE PLANT"                          # [RIL-BIO]: "certified that the RIL textile plant was"
+assert "certified that the RIL textile plant was" in _DOC
+# 2D the money question; VOA's sentence on lenders (VOA's spelling kept: "insitutions", sic)
+MONEY_HEAD_S = "THE MONEY QUESTION"
+MONEY_Q_S = ("HOW MUCH?", "FROM WHOM?")                                 # a picture: the plate shows "₹ ?" (no figure)
+MONEY_PLATE_S = "₹ ?"
+assert "insitutions" in Q_VOA_FUNDING and Q_VOA_FUNDING in _DOC
+VOA_LINES_HEAD = "VOA · 7 JUL 2002"                                     # the clipping's dateline (rule 4: line 26 says
+VOA_FOOT_S = "RECREATION · VOICE OF AMERICA'S WORDS (SIC)"              # "Voice of America"); the full name in its footer
+assert SRC_VOA02 == "VOICE OF AMERICA · " + VOA_LINES_HEAD.split(" · ")[1]
+# 2E the stock exchange: P02 + the Civic Address page (same speech as 1A / 1E)
+CIVIC_HEAD_S = "CIVIC ADDRESS · 16 DEC 2000"                            # 1A / 1E's page header
+BSE_PHOTO_S = "THE BSE TOWER TODAY"
+P02_CREDIT_S = "PHOTO: NIYANTHA · CC BY 2.0"
+# 2F to the public
+PUBLIC_YEAR_S = str(IPO_YEAR)                                           # "1977"
+PUBLIC_S = "TO THE PUBLIC"
+PUBLIC_SUB_S = "A PUBLIC ISSUE OF SHARES"
+PUBLIC_NOTE_S = "1977: RELIANCE'S BIOGRAPHICAL NOTE · A PLAIN CARD, NOT A CERTIFICATE OR PROSPECTUS"
+assert PUBLIC_YEAR_S == "1977" and "In 1977, the company went public." in _DOC
+
+# ---------------------------------------------------------------- 2. chapter III (lines 30-40)
+# 3A the first issue, in his words (8 Apr 2002)
+EGM_HEAD_S = "TO SHAREHOLDERS · 8 APR 2002"                             # SRC_EGM02 (not "his last": that is chapter V)
+INVESTORS_S = "INVESTORS"
+IPO_RAISED_FULL_S = rs(IPO_RAISED)                                      # "₹2,82,00,000"
+assert IPO_RAISED_FULL_S == "₹2,82,00,000" and IPO_RAISED_S == "₹2.82 CRORE" and IPO_INVESTORS_S == "58,000"
+AVG_EACH_S = f"≈ ₹{ipo_avg_per_investor:.0f} EACH"                      # "≈ ₹486 EACH" (rule 4: not ", ON AVERAGE" with it)
+AVG_NOTE_S = f"AN AVERAGE · {COMPUTED}"
+assert AVG_EACH_S == "≈ ₹486 EACH" and AVG_S.startswith(AVG_EACH_S) and ipo_avg_per_investor < 500   # "under ₹500"
+CHALK_SUM_S = (f"{IPO_RAISED_FULL_S} ÷ {IPO_INVESTORS_S}", f"≈ ₹{ipo_avg_per_investor:.0f}")   # tailor's chalk on the cloth
+assert abs(2_82_00_000 / 58_000 - 486.2) < 0.05
+# 3B oversubscribed 7×, aged 44, valued ₹10 crore; Reliance's "equity cult"
+OVERSUB_UNIT_S = "ONE SWATCH = ALL THE SHARES ON OFFER"
+OVERSUB_N = OVERSUBSCRIBED
+assert OVERSUB_N == 7 and OVERSUB_S == "OVERSUBSCRIBED 7×"
+OVERSUB_LABELS = ("OFFERED", "ASKED FOR: ≈ 7×")
+OVERSUB_NOTE_S = "ILLUSTRATION OF THE MULTIPLE · NO BIDS FIGURE"
+OVERSUB_SRC_S = "RELIANCE, 'OUR HISTORY'"
+assert "The issue is oversubscribed seven times" in _DOC
+AGE_IPO_S2 = ("AGED", str(ipo_age))
+AGE_LABEL_S = "HIS AGE · " + COMPUTED                                    # Nov 1977 - born 28 Dec 1932 (before his birthday)
+assert " ".join(AGE_IPO_S2) == AGE_IPO_S
+MCAP_1977_LABEL = "COMPANY VALUE · 1977"
+MCAP_1977_SRC = "HIS WORDS · 8 APR 2002"
+assert "market capitalisation of Rs. 10 crores in 1977" in _DOC
+HIST_HEAD_S = "RELIANCE · 'OUR HISTORY' · RIL.COM"
+HIST_FOOT_S = "RECREATION · RELIANCE'S WORDS ONLY"
+HIST_TAG_S = "RELIANCE'S HISTORY"
+assert Q_EQUITY_CULT_RIL in _DOC
+# 3C convertible debentures; the conversions on one scale: ONE SWATCH = 10 LAKH SHARES
+DEB_HEAD_S = "CONVERTIBLE DEBENTURE"
+DEB_DEF_S = "= A LOAN THAT LATER TURNS INTO SHARES"
+DEB_SLIP_S = ("A LOAN", "SHARES")                                       # the slip's two faces (ILLUSTRATION, plain card)
+DEB_SLIP_NOTE = "ILLUSTRATION · A PLAIN SLIP, NOT A REAL DEBENTURE"
+UNIT_SHARES = "ONE SWATCH = 10 LAKH SHARES"
+SHARE_UNIT = 10 * LAKH
+SW_SH_1977 = SHARES_MAY_1977 / SHARE_UNIT                               # 5.95 swatches
+SW_SH_DEB = deb_shares / SHARE_UNIT                                     # 94.41 swatches
+assert abs(SW_SH_1977 - 5.9511) < 1e-6 and abs(SW_SH_DEB - 94.408145) < 1e-6
+assert round(SW_SH_1977) == 6 and round(SW_SH_DEB) == 94
+SH_1977_LABEL, SH_1977_S, SH_1977_SW = "MAY 1977", f"{ind(SHARES_MAY_1977)} SHARES", f"≈ {round(SW_SH_1977)} SWATCHES"
+assert SH_1977_S == "59,51,100 SHARES"
+DEB_YEARS_S = "1980-88"
+_deb_years = sorted(int(_re.search(r"(19\d\d)", k).group(1)) for k in DEBENTURE_CONVERSIONS)
+assert (_deb_years[0], _deb_years[-1]) == (1980, 1988)
+SH_DEB_LABEL, SH_DEB_S, SH_DEB_SW = "CONVERSIONS, " + DEB_YEARS_S, DEB_SHARES_S, f"≈ {round(SW_SH_DEB)} SWATCHES"
+assert SH_DEB_S == "9,44,08,145 NEW SHARES"
+DEB_MULT_BIG = f"≈ {deb_vs_1977:.0f}×"                                  # "≈ 16×" (the voice: "nearly sixteen times")
+DEB_MULT_NOTE = f"A SHARE COUNT, NOT RUPEES · {COMPUTED}"
+assert DEB_MULT_BIG == "≈ 16×" and 15.5 < deb_vs_1977 < 16 and abs(SW_SH_DEB / SW_SH_1977 - deb_vs_1977) < 1e-9
+DEB_SRC_S = SRC_CAP                                                     # "RELIANCE, BUILD-UP OF EQUITY SHARE CAPITAL"
+# 3D the open-ground meetings: numberless picture; both accounts in small type, attributed (no journalist named: CARE)
+AGM_HEAD_S = "THE 1980s · MEETINGS ON OPEN GROUND"
+AGM_PIC_NOTE = "ILLUSTRATION · NOT A HEADCOUNT"
+AGM_S2 = ("20 MAY 1985, COOPERAGE GROUND: ABOUT 12,000 (A BIOGRAPHER'S BOOK, AS REPORTED)",
+          "1986, CROSS MAIDAN: 30,000 (DA-IICT, A RELIANCE-FOUNDED INSTITUTE)")
+AGM_DIFFER_S = "THE ACCOUNTS DIFFER ON THE YEAR AND THE CROWD"
+assert AGM_ACCOUNTS["20 May 1985, Cooperage football ground"][0] == 12_000 and "12,000" in AGM_S2[0]
+assert AGM_ACCOUNTS["1986, Cross Maidan"][0] == 30_000 and AGM_S2[1] == AGM_S[1]
+assert "MCDONALD" not in " ".join(AGM_S2)                               # CARE: no journalist named on screen
+# 3E trust and wealth: the Civic Address page; P03
+Q_TRUST_LINES = ("Here, I developed the basic philosophy of my life.", "To win people's trust and to share wealth.")
+assert " ".join(Q_TRUST_LINES) == Q_TRUST
+DALAL_PHOTO_S = "DALAL STREET TODAY"
+P03_CREDIT_S = "PHOTO: NIYANTHA · CC BY 2.0"
+# 3F the chain again: link 3 still bought in
+CHAIN_BOUGHT_S = "BOUGHT FROM OTHERS"
+CHAIN_HIM_S = "HE MAKES THIS"
+CHAIN_NEXT_S = "NEXT: MAKE THE YARN TOO"                                # IV, line 41: polyester filament yarn, 1982
+assert CHAIN_S2[2][1] == "POLYESTER YARN" and CHAIN_S2[2][0] == "1982"
+
+# ---------------------------------------------------------------- 3. payoffs (U2, U3): stage 1's, kept
+assert PAYOFF[2][1] == "1966: THE NARODA MILL · THE VIMAL BRAND" and PAYOFF[3][1] == IPO_RAISED_S + " FROM 58,000 INVESTORS"
+assert deb_shares > 9 * CRORE                                           # U3: "THEN DEBENTURES: 9 CRORE+ NEW SHARES"
+
+
 # ======================================================================== (later stages: add your blocks ABOVE this line)
 if __name__ == "__main__":
     print("L032_dhirubhai facts: every assert passed.")

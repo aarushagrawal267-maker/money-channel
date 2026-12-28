@@ -68,6 +68,51 @@
    "id": "R5",
    "what": "IN THIS FILM tickets (1C): small printed tickets with the chapter titles (the film's own), lit as named",
    "where": "chapter 1 (lines 6-9)"
+  },
+  {
+   "id": "R6",
+   "what": "Reliance's biographical note (2A, 2C): typeset RECREATIONS quoting ONLY Reliance's published words from the note printed with his speeches (2000-01, ril.com): 'as a first step in Reliance's highly successful strategy of backward integration' and 'excellent by developed country standards.'; the rest grey rows; labelled RECREATION · RELIANCE'S WORDS ONLY",
+   "where": "chapter 2 (lines 20, 24)"
+  },
+  {
+   "id": "R7",
+   "what": "Voice of America clipping (2D): a RECREATION quoting ONLY VOA's published sentence of 7 Jul 2002 ('Until he came on the scene, industry was funded largely by financial insitutions, who lent money only to a tiny clique of elite business families.', VOA's spelling kept, SIC), torn newsprint drawn in code, the outlet and date in plain type (no masthead, no logo), the rest grey rows; labelled RECREATION",
+   "where": "chapter 2 (lines 25-26)"
+  },
+  {
+   "id": "R8",
+   "what": "His speech pages of chapters 2-3 (2E, 3A, 3E): RECREATIONS quoting ONLY his published words: the Civic Address, 16 Dec 2000 ('When I needed money ... creating assets.'; 'Here, I developed the basic philosophy of my life. To win people's trust and to share wealth.') and his statement to shareholders of 8 Apr 2002 ('It was in the year 1977 ... from 58,000 investors.'); grey rows for the rest; labelled RECREATION",
+   "where": "chapters 2-3 (lines 27-28, 30, 39)"
+  },
+  {
+   "id": "R9",
+   "what": "Reliance's 'Our History' page (3B): a RECREATION quoting ONLY Reliance's words 'ushering the equity cult in India' (ril.com, read 28 Dec 2026), grey rows for the rest; labelled RECREATION · RELIANCE'S WORDS ONLY and tagged RELIANCE'S HISTORY",
+   "where": "chapter 3 (line 34)"
+  },
+  {
+   "id": "R10",
+   "what": "THE CHAIN strip (2A, 3F; returns in IV and VI): five linked paper tickets drawn in code: 1957 OR 1958 (ACCOUNTS DIFFER) · YARN TRADING · MUMBAI; 1966 · CLOTH · NARODA; 1982 · POLYESTER YARN · PATALGANGA; 1991 · PETROCHEMICALS · HAZIRA; 1999-2000 · CRUDE OIL REFINING · JAMNAGAR (each '?' until its chapter reaches it)",
+   "where": "chapters 2-3 (lines 19-21, 40)"
+  },
+  {
+   "id": "R11",
+   "what": "The Vimal bolt ticket (2B): an ILLUSTRATION of a mill's paper bolt ticket with the brand name in plain type only (VIMAL / ONLY VIMAL / NARODA · AHMEDABAD): not a real ticket, no logo or wordmark",
+   "where": "chapter 2 (lines 22-23)"
+  },
+  {
+   "id": "R12",
+   "what": "Explanatory props drawn in code (illustrations, no figures): the BOUGHT -> MADE chits (2A), a tailor's tape measure (2C), an engraved brass plate '₹ ?' (the money question, 2D and 2F), a plain card 1977 / TO THE PUBLIC / A PUBLIC ISSUE OF SHARES (2F: not a share certificate or prospectus), the sum chalked on the shirting (3A: ₹2,82,00,000 ÷ 58,000, computed), a hank of yarn (3F)",
+   "where": "chapters 2-3"
+  },
+  {
+   "id": "R13",
+   "what": "The swatch pictures of chapter III: ONE SWATCH = ALL THE SHARES ON OFFER, 1 offered vs 7 asked (3B: an ILLUSTRATION of the multiple, no bids figure); ONE SWATCH = 10 LAKH SHARES, May 1977's 59,51,100 shares (≈ 6 swatches) vs 9,44,08,145 shares from debenture conversions 1980-88 (≈ 94 swatches), one size and pitch (3C: computed from Reliance's Build-up of Equity Share Capital); a plain folded slip A LOAN -> SHARES (3C: an ILLUSTRATION, not a real debenture)",
+   "where": "chapter 3 (lines 32, 35-37)"
+  },
+  {
+   "id": "R14",
+   "what": "The open-ground meetings (3D): a chalked oval ground filling with cut-paper figures, an ILLUSTRATION, numberless (NOT A HEADCOUNT); the two conflicting accounts are shown only as attributed small type",
+   "where": "chapter 3 (line 38)"
   }
  ]
 }

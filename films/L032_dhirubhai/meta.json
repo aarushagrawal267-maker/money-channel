@@ -124,8 +124,8 @@
   }
  ],
  "end_screen": {
-  "start": 430.579,
-  "end": 446.579,
+  "start": 430.334,
+  "end": 446.334,
   "after_line": 81,
   "note": "the last 16.0 s, from L(82) - 0.4: line 81's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole counter; from the end screen's start the counter sits about 6-54 % across and nothing enters the right 40 % (the dark shop floor); lines 82-83 are spoken over it (stage 4: chapters/finale.py)"
  },

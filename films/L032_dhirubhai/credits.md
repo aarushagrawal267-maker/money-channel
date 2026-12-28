@@ -9,9 +9,9 @@ recommendation to buy, sell or hold any security. All ₹ figures are nominal (n
 ## Photos and artwork (graded natural; each credited on screen where it appears)
 - P01 (1A): a portrait of Dhirubhai Ambani made of iron nails, an ARTWORK by Wajid Khan (not a photograph). CC0
   (https://creativecommons.org/publicdomain/zero/1.0/), https://www.flickr.com/photos/137030147@N03/23781704982.
-- P02 (planned II): the Bombay Stock Exchange tower, Mumbai (a modern photo). Photo: Niyantha, CC BY 2.0
+- P02 (2E, lines 27-28, labelled THE BSE TOWER TODAY): the Bombay Stock Exchange tower, Mumbai (a modern photo). Photo: Niyantha, CC BY 2.0
   (https://creativecommons.org/licenses/by/2.0/), https://www.flickr.com/photos/10038095@N02/2134853158.
-- P03 (planned III): Dalal Street, Mumbai (a modern photo). Photo: Niyantha, CC BY 2.0
+- P03 (3E, line 39, labelled DALAL STREET TODAY): Dalal Street, Mumbai (a modern photo). Photo: Niyantha, CC BY 2.0
   (https://creativecommons.org/licenses/by/2.0/), https://www.flickr.com/photos/10038095@N02/2134072765.
 (Unused photos drop out at stage 4.)
 
@@ -24,6 +24,15 @@ recommendation to buy, sell or hold any security. All ₹ figures are nominal (n
 - R3: A schematic chalk map of the Arabian Sea (Chorwad, Aden, Mumbai), labelled SCHEMATIC MAP.
 - R4: The MAKER / TRADER / BUYER chits and the price bar (an illustration, no figures).
 - R5: The IN THIS FILM tickets (the film's own chapter titles).
+- R6: Reliance's biographical note (2A, 2C): only Reliance's published words (printed with his speeches, 2000-01).
+- R7: Voice of America clipping (2D): only VOA's sentence of 7 Jul 2002, VOA's spelling kept (sic); no masthead.
+- R8: His speech pages of chapters II-III: Civic Address (16 Dec 2000) and his statement of 8 Apr 2002, his words only.
+- R9: Reliance's 'Our History' page (3B): only Reliance's words "ushering the equity cult in India".
+- R10: THE CHAIN strip of linked tickets (years, products, places from the research; 1957 OR 1958, accounts differ).
+- R11: The Vimal bolt ticket (2B): the brand name in plain type on an illustrated ticket (no logo).
+- R12: Props and diagrams (BOUGHT/MADE chits, tape measure, the brass "₹ ?" plate, the plain 1977 card, the chalked sum).
+- R13: The swatch pictures of III (1 vs 7 offered/asked; ≈ 6 vs ≈ 94 swatches at 10 lakh shares each; the folded slip).
+- R14: The cut-paper crowd of the open-ground meetings (3D): an illustration, numberless.
 
 ## Type (fonts/LICENSES.txt)
 Teko, Rozha One, Kalam (Indian Type Foundry) and Martel (Dan Reynolds), all SIL Open Font License 1.1, from the Google
