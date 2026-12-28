@@ -1,0 +1,66 @@
+{
+ "id": "174_deferred_interest_trap",
+ "format": "short",
+ "pillar": "financing_traps",
+ "speed": 1.0,
+ "currency": "usd",
+ "title": "No Interest If Paid in Full? The Deferred Interest Trap",
+ "description": "No interest if paid in full? That \"if\" usually means deferred interest. In the CFPB's example, a $400 TV on a store card is paid down $25 a month for 12 months; $100 is still owed at the deadline, so all the interest recorded since the purchase date, $65 at a 25% rate, is added at once: you owe $165. Bankrate's 2025 study found retail credit cards charge 30.14% APR on average.\n\nThe lesson: look for the \"if\". Divide the price by one month less than the promotion (here $400 / 11 = about $36.37 a month) and pay that every month, or pick a true 0% intro APR offer, where interest starts only on what is left when the promotion ends.\n\nThe numbers (on screen, 1 bead = $1):\n- CFPB example (Jun 8, 2017): a $400 TV, \"No interest if paid in full in 12 months\", 25% during the promotion, $25 a month = $300 paid, $100 left, $65 of deferred interest, $165 owed. With a 0% promotion you would owe $100. The CFPB notes that an actual statement might be slightly different.\n- Bankrate (Sep 15, 2025; 110 retail cards surveyed Jul 21, 2025): average retail card APR 30.14%; store-only cards 31.64%; co-branded cards 28.65%.\n- The rule of thumb: $400 / 11 = $36.36..., rounded up to $36.37 a month, clears the balance in 11 months, one month before the deadline.\n\nSources:\n- CFPB (Gail Hillebrand), \"How to understand special promotional financing offers on credit cards\", Jun 8, 2017: https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/\n- Bankrate, \"Average Retail Credit Card APR Remains Above 30%, Near a Record High\", Sep 15, 2025: https://www.bankrate.com/press-releases/average-retail-credit-card-apr-remains-above-30-near-a-record-high/\n\nNot affiliated with or endorsed by the CFPB, Bankrate or any store. No logos are shown. Everything on screen is drawn for this video (no photos); the yellow promo card is a recreation that uses the CFPB example's wording.\n\nFor education only. Not financial advice.\n\n#DeferredInterest #CreditCards #StoreCard #PersonalFinance",
+ "tags": [
+  "deferred interest",
+  "no interest if paid in full",
+  "deferred interest explained",
+  "how deferred interest works",
+  "store credit card",
+  "store card trap",
+  "0% apr vs deferred interest",
+  "retail credit card apr",
+  "credit card interest",
+  "promotional financing",
+  "same as cash financing",
+  "cfpb",
+  "credit card tips",
+  "personal finance",
+  "money tips"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Sin intereses si pagas todo? La trampa del interés diferido",
+   "summary": "En el ejemplo de la CFPB, un televisor de $400 con tarjeta de tienda y «sin intereses si se paga todo en 12 meses», al 25%: pagas $25 al mes ($300) y al final del plazo quedan $100, así que se suman los $65 de interés acumulados desde el primer día: debes $165. Según Bankrate (2025), las tarjetas de tiendas cobran de media un 30,14%. Lección: busca el «si»; divide el precio entre un mes menos que la promoción o elige un 0% real. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Sem juros se pagar tudo? A armadilha dos juros diferidos",
+   "summary": "No exemplo do CFPB, uma TV de $400 num cartão de loja com “sem juros se pago integralmente em 12 meses”, a 25%: você paga $25 por mês ($300) e restam $100 no prazo final, então entram os $65 de juros acumulados desde o primeiro dia: você deve $165. Segundo o Bankrate (2025), cartões de lojas cobram em média 30,14%. Lição: procure o “se”; divida o preço por um mês a menos que a promoção ou escolha um 0% de verdade. Não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "पूरा चुकाओ तो ब्याज नहीं? स्थगित ब्याज का जाल",
+   "summary": "CFPB के उदाहरण में $400 का TV स्टोर कार्ड पर, ऑफ़र “12 महीने में पूरा चुकाओ तो ब्याज नहीं”, दर 25%। हर महीने $25 ($300) चुकाए, आखिरी तारीख पर $100 बाकी, तो पहले दिन से जुड़ा $65 ब्याज जुड़ गया: अब $165 देने हैं। Bankrate (2025) के अनुसार स्टोर कार्डों की औसत दर 30.14% है। सबक: “अगर” देखिए; कीमत को ऑफ़र से एक महीना कम से भाग देकर चुकाइए, या सच्चा 0% ऑफ़र चुनिए। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Tanpa Bunga Jika Lunas? Jebakan Bunga Tertunda",
+   "summary": "Dalam contoh CFPB, TV seharga $400 dengan kartu toko dan tawaran “tanpa bunga jika lunas dalam 12 bulan”, bunga 25%: Anda membayar $25 per bulan ($300) dan sisa $100 saat tenggat, jadi bunga $65 yang tercatat sejak hari pertama ditambahkan: utang Anda $165. Menurut Bankrate (2025), kartu toko rata-rata mengenakan 30,14%. Pelajaran: cari kata “jika”; bagi harga dengan satu bulan lebih sedikit dari masa promo, atau pilih 0% sungguhan. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Keine Zinsen bei voller Zahlung? Die Falle der Zinsstundung",
+   "summary": "Im Beispiel der US-Verbraucherbehörde CFPB: ein Fernseher für $400 auf einer Kundenkarte mit „keine Zinsen bei voller Zahlung in 12 Monaten“, 25 % Zins. Sie zahlen $25 im Monat ($300), zum Stichtag fehlen $100, also kommen die seit dem ersten Tag notierten $65 Zinsen dazu: Sie schulden $165. Laut Bankrate (2025) kosten Kundenkreditkarten im Schnitt 30,14 %. Lektion: Achten Sie auf das „wenn“; teilen Sie den Preis durch einen Monat weniger als die Aktion, oder wählen Sie echte 0 %. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Sans intérêts si tout est payé ? Le piège du différé",
+   "summary": "Dans l'exemple de la CFPB, un téléviseur à $400 sur une carte de magasin avec « sans intérêts si payé en totalité en 12 mois », à 25 % : vous payez $25 par mois ($300) et il reste $100 à l'échéance, donc les $65 d'intérêts notés depuis le premier jour s'ajoutent : vous devez $165. Selon Bankrate (2025), les cartes de magasin coûtent en moyenne 30,14 %. Leçon : repérez le « si » ; divisez le prix par un mois de moins que la promotion, ou choisissez un vrai 0 %. Ce n'est pas un conseil financier."
+  }
+ },
+ "sources": [
+  "CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+  "Bankrate press release: Average Retail Credit Card APR Remains Above 30%, Near a Record High (Sep 15, 2025): https://www.bankrate.com/press-releases/average-retail-credit-card-apr-remains-above-30-near-a-record-high/"
+ ],
+ "thumbnail": {
+  "big": "$65 OF INTEREST",
+  "line": "On a $100 balance?",
+  "color": "red"
+ },
+ "music": "audio/score.wav (synthesised by make_score.py: a felt piano, a soft pad, a glass bell, a low pulse, the room, glass beads; nothing sampled)",
+ "air": "Mon 18 Jan 2027 22:30 IST (12:00 pm ET)",
+ "photos": [],
+ "thumb_t": 1.6,
+ "thumb_cut": 1.0
+}

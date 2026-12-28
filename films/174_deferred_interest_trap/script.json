@@ -1,0 +1,135 @@
+{
+ "title": "No Interest If Paid in Full? The Deferred Interest Trap",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$65 of interest on a $100 balance.",
+     "spoken": "Sixty-five dollars of interest on a one hundred dollar balance.",
+     "hero": "frame 0, THE BEAD RUG: an oatmeal wool work rug in morning light, seen from above; a white number card with $65 (red) OF INTEREST / ON A $100 BALANCE?; under it, at true scale (1 bead = $1), one square of 100 gold glass beads and 65 red glass beads",
+     "typed": "$65 · OF INTEREST · ON A $100 BALANCE? · $100 LEFT · $65 INTEREST · 1 BEAD = $1 · CFPB EXAMPLE · 2017",
+     "gap_after": 0.25
+    },
+    {
+     "id": 2,
+     "text": "That's the catch behind “no interest if paid in full.”",
+     "spoken": "That's the catch behind \"no interest if paid in full.\"",
+     "hero": "down the rug to a yellow promo card (a recreation of the CFPB example's offer wording): big NO INTEREST, a small pale 'if', PAID IN FULL / IN 12 MONTHS*, grey fine-print rows; the camera leans in on the small 'if'",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_example",
+   "lines": [
+    {
+     "id": 3,
+     "text": "The CFPB's example: a $400 TV on a store card,",
+     "spoken": "The CFPB's example: a four hundred dollar TV on a store card,",
+     "hero": "a picture card of a TV labelled $400 TV and a plain store card; a birch tray fills with four squares of gold beads on 'four hundred' (400 beads = $400)",
+     "typed": "CFPB EXAMPLE · US CONSUMER FINANCIAL PROTECTION BUREAU · JUN 8, 2017 · $400 TV · STORE CARD",
+     "gap_after": 0.15
+    },
+    {
+     "id": 4,
+     "text": "“no interest if paid in full in 12 months,” at 25%.",
+     "spoken": "no interest if paid in full in twelve months, at twenty-five percent.",
+     "hero": "the promo card's IN 12 MONTHS* gets a pencil underline; a round red 25% APR sticker lands on the TV card on 'twenty-five'",
+     "typed": "25% · APR",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "You pay $25 a month: $300 total.",
+     "spoken": "You pay twenty-five dollars a month: three hundred total.",
+     "hero": "the tray: 25 gold beads lift away per month, 12 months ticked off on a month strip; $300 PAID over three empty squares on 'three hundred'; beside the tray a frosted lid over a small tray where faint red beads gather month by month",
+     "typed": "$25 EVERY MONTH · $300 PAID",
+     "gap_after": 0.35
+    },
+    {
+     "id": 6,
+     "text": "At the deadline, $100 is left,",
+     "spoken": "At the deadline, one hundred dollars is left,",
+     "hero": "the last square of 100 gold beads: $100 LEFT; THE DEADLINE stamped on month 12",
+     "typed": "$100 LEFT · THE DEADLINE",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T03_reveal",
+   "lines": [
+    {
+     "id": 7,
+     "text": "so the card adds all the interest it tracked since day one:",
+     "spoken": "so the card adds all the interest it tracked since day one:",
+     "hero": "the frosted lid lifts off: under it 65 red beads, gathered since month 1; INTEREST SINCE DAY ONE",
+     "typed": "INTEREST SINCE DAY ONE · 25% A YEAR, RECORDED, NOT CHARGED",
+     "gap_after": 0.15
+    },
+    {
+     "id": 8,
+     "text": "$65. Now you owe $165.",
+     "spoken": "sixty-five dollars. Now you owe one hundred sixty-five.",
+     "hero": "+$65 lands on 'sixty-five' beside the red beads (true scale next to the 100 gold); a bracket over gold and red: NOW YOU OWE $165 on 'one hundred sixty-five'",
+     "typed": "+$65 · DEFERRED INTEREST · YOU OWE · $165 · $100 + $65 · CFPB · JUN 8, 2017",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "Bankrate found retail cards averaged 30.14%.",
+     "spoken": "Bankrate found retail cards averaged thirty point one four percent.",
+     "hero": "whip right to a white card: AVERAGE RETAIL CARD APR / 30.14% on 'thirty'; bars to scale: the CFPB example 25% vs 30.14%; store-only cards 31.64%; BANKRATE, 110 CARDS, JUL 2025",
+     "typed": "AVERAGE RETAIL CARD APR · 30.14% · THE CFPB EXAMPLE: 25% · STORE-ONLY CARDS: 31.64% · BANKRATE · 110 CARDS · JUL 2025",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "The tell is the word “if.”",
+     "spoken": "The tell is the word \"if.\"",
+     "hero": "up to the lesson: THE TELL over a big 'if' cut from the promo card, circled in red pencil on 'if'",
+     "typed": "THE TELL · MEANS DEFERRED INTEREST",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "Divide the price by one month less than the promo, and pay that monthly,",
+     "spoken": "Divide the price by one month less than the promo, and pay that monthly,",
+     "hero": "a rule card: $400 ÷ 11 = $36.37 A MONTH; a strip of 11 month boxes, the tray of 400 beads emptying in 11 handfuls, PAID OFF IN 11 MONTHS",
+     "typed": "12 − 1 = 11 MONTHS · $400 ÷ 11 · $36.37 · A MONTH · PAID OFF IN 11 MONTHS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "or pick a true 0% offer, before the “if” costs you...",
+     "spoken": "or pick a true zero percent offer, before the \"if\" costs you",
+     "hero": "a green-edged card: 0% INTRO APR FOR 12 MONTHS / OWE $100, NOT $165; then the pull-back over the whole rug and back up into the frame-0 card (the loop into line 1: '$65 of interest')",
+     "typed": "TRUE 0% · 0% INTRO APR FOR 12 MONTHS · OWE $100, NOT $165 · A RULE OF THUMB, NOT FINANCIAL ADVICE",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$65 of interest on a $100 balance: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): table 'Remaining principal balance after promo ends $100'; 'Accrued interest during the first 12 months $65' (deferred-interest promotion). https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/. On screen 1 bead = $1: 100 gold beads and 65 red beads.",
+  "That's the catch behind 'no interest if paid in full': CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'Deferred interest offers use language like \"No interest if paid in full within 12 months.\" The \"if\" means you could end up paying more than you expected.' The promo card is a recreation of that example wording (no real store's card).",
+  "The CFPB's example: a $400 TV on a store card: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'Here's an example based on buying a $400 TV with a card that has one of these two promotions'; 'Many retailers offer special promotional financing for big purchases through deferred interest offers'. 400 gold beads = $400.",
+  "'no interest if paid in full in 12 months,' at 25%: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): table 'Promotional offer ... No interest if paid in full in 12 months'; 'Interest rate during the promotional period ... 25%'.",
+  "You pay $25 a month: $300 total: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'What you pay off during the promotional period (assume payment of $25 per month) $300'. 12 x $25 = $300 (asserted); 25 beads leave per month.",
+  "At the deadline, $100 is left: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'Remaining principal balance after promo ends $100'; '$400 - $300 = $100' (asserted).",
+  "so the card adds all the interest it tracked since day one: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'interest going back to the date of the purchase will be added on top of the remaining balance'; 'the credit card company will charge you the $65 interest that had been accruing during the promotional period'; each month the interest is recorded 'But, this interest is not charged yet.' The red beads gather under the lid month by month (illustrative pacing from a re-check: 25%/12 on the balance before each payment, 8.33 + 7.81 + ... = 65.63, floored per month).",
+  "$65. Now you owe $165: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'you will owe $165 after the promotional period ends - $100 on the TV itself and another $65 in interest charges.' $100 + $65 = $165 (asserted).",
+  "Bankrate found retail cards averaged 30.14% (survey of Jul 2025, shown on screen): Bankrate press release: Average Retail Credit Card APR Remains Above 30%, Near a Record High (Sep 15, 2025): 'Retail credit cards charge an average 30.14% APR this year, according to Bankrate's annual Retail Cards Study'; 'Among store-only cards ... the average APR is 31.64%'; 'Bankrate surveyed 110 retail credit cards on July 21, 2025'. https://www.bankrate.com/press-releases/average-retail-credit-card-apr-remains-above-30-near-a-record-high/. No newer retail study found (the study page, modified 26 Oct 2026, is still the 2025 study). The bars compare it with the CFPB example's 25% (1).",
+  "The tell is the word 'if': CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'How do you tell the difference between a zero interest and deferred, or \"no\" interest credit card offer? Look for the \"if.\"'",
+  "Divide the price by one month less than the promo, and pay that monthly: the film's rule of thumb (the CFPB says to 'figure out how much you will need to pay each month to pay off the promotional balance before the promotional period ends'). $400 / 11 = $36.36.., rounded up to $36.37; 11 x $36.37 = $400.07 (asserted).",
+  "or pick a true 0% offer: CFPB blog: How to understand special promotional financing offers on credit cards (Gail Hillebrand, Jun 8, 2017): 'Zero interest offers use language like \"0% intro APR on purchases for 12 months.\"'; with the zero-interest promotion 'you will owe $100 after the promotional period ends' (vs $165). Loops into line 1."
+ ]
+}

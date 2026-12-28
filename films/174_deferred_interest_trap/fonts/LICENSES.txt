@@ -1,0 +1,9 @@
+Fonts used by 174_deferred_interest_trap (all free to use in video):
+figx.ttf: Lexend, wght 900 static instance (made with fontTools instancer; Copyright 2019 The Lexend Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/lexend/Lexend%5Bwght%5D.ttf (hero figures: $65, $165, 30.14%, $36.37, +$65, NO INTEREST)
+fig.ttf: Lexend, wght 800 static instance of the same file and licence (headings, figures, labels)
+lab.ttf: Lexend, wght 600 static instance of the same file and licence (labels: LEFT, DEFERRED INTEREST, STORE CARD, APR)
+note.ttf: Andika Bold (Copyright 2004-2022 SIL International), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-Bold.ttf (notes, sources, month numbers, the fixed lines)
+noter.ttf: Andika Regular (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-Regular.ttf (the small 'if' on the promo card and the big 'if')
+pencil.ttf: Gochi Hand Regular (Copyright 2011 Huerta Tipografica), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/gochihand/GochiHand-Regular.ttf (the red pencil notes)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

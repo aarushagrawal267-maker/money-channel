@@ -1,0 +1,86 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Sixty-five dollars of interest on a one hundred dollar balance.",
+  " $65 of interest on a $100 balance."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "That's the catch behind \"no interest if paid in full.\"",
+  " That's the catch behind no interest if paid in full."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "The CFPB's example: a four hundred dollar TV on a store card,",
+  " the CFPB's example, a $400 TV on a store card."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "no interest if paid in full in twelve months, at twenty-five percent.",
+  " No interest if paid in full in 12 months at 25%."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "You pay twenty-five dollars a month: three hundred total.",
+  " You pay $25 a month, $300 total."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "At the deadline, one hundred dollars is left,",
+  " At the deadline, $100 is left."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "so the card adds all the interest it tracked since day one:",
+  " So the card adds all the interest it tracked since day one."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "sixty-five dollars. Now you owe one hundred sixty-five.",
+  " $65. Now you owe $165."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "Bankrate found retail cards averaged thirty point one four percent.",
+  " Bankrate found retail cards averaged 30.14%."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "The tell is the word \"if.\"",
+  " The tell is the word if."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "Divide the price by one month less than the promo, and pay that monthly,",
+  " divide the price by one month less than the promo  and pay that monthly."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "or pick a true zero percent offer, before the \"if\" costs you",
+  " or pick a true 0% offer before the if costs you."
+ ]
+]

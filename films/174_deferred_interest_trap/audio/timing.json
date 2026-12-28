@@ -1,0 +1,116 @@
+{
+  "total_duration": 38.73,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$65 of interest on a $100 balance.",
+      "vo": "Sixty-five dollars of interest on a one hundred dollar balance.",
+      "start": 0.3,
+      "end": 3.307,
+      "duration": 3.007
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's the catch behind \u201cno interest if paid in full.\u201d",
+      "vo": "That's the catch behind \"no interest if paid in full.\"",
+      "start": 3.557,
+      "end": 6.376,
+      "duration": 2.819
+    },
+    {
+      "id": 3,
+      "scene": "T02_example",
+      "caption": "The CFPB's example: a $400 TV on a store card,",
+      "vo": "The CFPB's example: a four hundred dollar TV on a store card,",
+      "start": 6.826,
+      "end": 10.139,
+      "duration": 3.313
+    },
+    {
+      "id": 4,
+      "scene": "T02_example",
+      "caption": "\u201cno interest if paid in full in 12 months,\u201d at 25%.",
+      "vo": "no interest if paid in full in twelve months, at twenty-five percent.",
+      "start": 10.289,
+      "end": 13.716,
+      "duration": 3.427
+    },
+    {
+      "id": 5,
+      "scene": "T02_example",
+      "caption": "You pay $25 a month: $300 total.",
+      "vo": "You pay twenty-five dollars a month: three hundred total.",
+      "start": 14.016,
+      "end": 16.408,
+      "duration": 2.392
+    },
+    {
+      "id": 6,
+      "scene": "T02_example",
+      "caption": "At the deadline, $100 is left,",
+      "vo": "At the deadline, one hundred dollars is left,",
+      "start": 16.758,
+      "end": 18.867,
+      "duration": 2.109
+    },
+    {
+      "id": 7,
+      "scene": "T03_reveal",
+      "caption": "so the card adds all the interest it tracked since day one:",
+      "vo": "so the card adds all the interest it tracked since day one:",
+      "start": 19.067,
+      "end": 21.701,
+      "duration": 2.634
+    },
+    {
+      "id": 8,
+      "scene": "T03_reveal",
+      "caption": "$65. Now you owe $165.",
+      "vo": "sixty-five dollars. Now you owe one hundred sixty-five.",
+      "start": 21.851,
+      "end": 24.896,
+      "duration": 3.045
+    },
+    {
+      "id": 9,
+      "scene": "T03_reveal",
+      "caption": "Bankrate found retail cards averaged 30.14%.",
+      "vo": "Bankrate found retail cards averaged thirty point one four percent.",
+      "start": 25.346,
+      "end": 28.613,
+      "duration": 3.267
+    },
+    {
+      "id": 10,
+      "scene": "T04_lesson",
+      "caption": "The tell is the word \u201cif.\u201d",
+      "vo": "The tell is the word \"if.\"",
+      "start": 29.113,
+      "end": 30.804,
+      "duration": 1.691
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "Divide the price by one month less than the promo, and pay that monthly,",
+      "vo": "Divide the price by one month less than the promo, and pay that monthly,",
+      "start": 31.054,
+      "end": 34.396,
+      "duration": 3.342
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "or pick a true 0% offer, before the \u201cif\u201d costs you...",
+      "vo": "or pick a true zero percent offer, before the \"if\" costs you",
+      "start": 34.596,
+      "end": 37.53,
+      "duration": 2.934
+    }
+  ]
+}
