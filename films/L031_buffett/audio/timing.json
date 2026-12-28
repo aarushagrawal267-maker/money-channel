@@ -1,0 +1,845 @@
+{
+  "total_duration": 481.181,
+  "lead_in": 0.4,
+  "tail_out": 8.705,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cigar_butt",
+      "caption": "In May 1964, a struggling textile mill offered to buy back its shares, including Warren Buffett's.",
+      "vo": "In May nineteen sixty-four, a struggling textile mill offered to buy back its shares, including Warren Buffett's.",
+      "start": 0.4,
+      "end": 5.9,
+      "duration": 5.5
+    },
+    {
+      "id": 2,
+      "scene": "T01_cigar_butt",
+      "caption": "He had agreed a price with its boss, Seabury Stanton: $11.50. The letter said $11.375.",
+      "vo": "He had agreed a price with its boss, Seabury Stanton: eleven and a half. The letter said eleven and three-eighths.",
+      "start": 6.6,
+      "end": 12.413,
+      "duration": 5.813
+    },
+    {
+      "id": 3,
+      "scene": "T01_cigar_butt",
+      "caption": "An eighth of a dollar less: 12.5 cents a share.",
+      "vo": "An eighth of a dollar less: twelve and a half cents a share.",
+      "start": 13.113,
+      "end": 15.88,
+      "duration": 2.767
+    },
+    {
+      "id": 4,
+      "scene": "T01_cigar_butt",
+      "caption": "So he didn't sell. He bought control of the company instead.",
+      "vo": "So he didn't sell. He bought control of the company instead.",
+      "start": 16.78,
+      "end": 19.76,
+      "duration": 2.98
+    },
+    {
+      "id": 5,
+      "scene": "T01_cigar_butt",
+      "caption": "He later called it the dumbest stock he ever bought: Berkshire Hathaway.",
+      "vo": "He later called it the dumbest stock he ever bought: Berkshire Hathaway.",
+      "start": 20.56,
+      "end": 23.986,
+      "duration": 3.425
+    },
+    {
+      "id": 6,
+      "scene": "T01_cigar_butt",
+      "caption": "That dying mill became a company worth about $1.2 trillion.",
+      "vo": "That dying mill became a company worth about one point two trillion dollars.",
+      "start": 24.886,
+      "end": 28.438,
+      "duration": 3.552
+    },
+    {
+      "id": 7,
+      "scene": "T01_cigar_butt",
+      "caption": "How did a failing mill turn into that?",
+      "vo": "How did a failing mill turn into that?",
+      "start": 29.338,
+      "end": 31.129,
+      "duration": 1.791
+    },
+    {
+      "id": 8,
+      "scene": "T01_cigar_butt",
+      "caption": "This is the engine inside it, the big buys, the record, and what you can honestly copy.",
+      "vo": "This is the engine inside it, the big buys, the record, and what you can honestly copy.",
+      "start": 31.829,
+      "end": 36.269,
+      "duration": 4.44
+    },
+    {
+      "id": 9,
+      "scene": "T01_cigar_butt",
+      "caption": "And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?",
+      "vo": "And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?",
+      "start": 37.069,
+      "end": 41.574,
+      "duration": 4.505
+    },
+    {
+      "id": 10,
+      "scene": "T01_cigar_butt",
+      "caption": "Go back to 1954. The company's own board minutes said New England textiles had been dying for forty years.",
+      "vo": "Go back to nineteen fifty-four. The company's own board minutes said New England textiles had been dying for forty years.",
+      "start": 42.674,
+      "end": 48.301,
+      "duration": 5.627
+    },
+    {
+      "id": 11,
+      "scene": "T01_cigar_butt",
+      "caption": "In 1955, a merger made Berkshire Hathaway: fourteen plants and 10,000 workers.",
+      "vo": "In nineteen fifty-five, a merger made Berkshire Hathaway: fourteen plants and ten thousand workers.",
+      "start": 49.101,
+      "end": 54.089,
+      "duration": 4.988
+    },
+    {
+      "id": 12,
+      "scene": "T01_cigar_butt",
+      "caption": "Seven years of losses followed. Nine of its mills closed, and its net worth shrank by more than a third.",
+      "vo": "Seven years of losses followed. Nine of its mills closed, and its net worth shrank by more than a third.",
+      "start": 54.889,
+      "end": 59.838,
+      "duration": 4.95
+    },
+    {
+      "id": 13,
+      "scene": "T01_cigar_butt",
+      "caption": "In December 1962, Buffett's partnership started buying at $7.50 a share, less than the working capital behind each one.",
+      "vo": "In December nineteen sixty-two, Buffett's partnership started buying at seven dollars fifty a share, less than the working capital behind each one.",
+      "start": 60.738,
+      "end": 67.537,
+      "duration": 6.798
+    },
+    {
+      "id": 14,
+      "scene": "T01_cigar_butt",
+      "caption": "He compared it to picking up a discarded cigar butt with one puff left in it.",
+      "vo": "He compared it to picking up a discarded cigar butt with one puff left in it.",
+      "start": 68.337,
+      "end": 71.774,
+      "duration": 3.437
+    },
+    {
+      "id": 15,
+      "scene": "T01_cigar_butt",
+      "caption": "Turning down that 1964 offer, he later wrote, was a monumentally stupid decision.",
+      "vo": "Turning down that nineteen sixty-four offer, he later wrote, was a monumentally stupid decision.",
+      "start": 72.774,
+      "end": 77.328,
+      "duration": 4.554
+    },
+    {
+      "id": 16,
+      "scene": "T01_cigar_butt",
+      "caption": "By April 1965, his partnership owned nearly 39% of the company.",
+      "vo": "By April nineteen sixty-five, his partnership owned nearly thirty-nine percent of the company.",
+      "start": 78.128,
+      "end": 82.153,
+      "duration": 4.025
+    },
+    {
+      "id": 17,
+      "scene": "T01_cigar_butt",
+      "caption": "In May, aged 34, he took control.",
+      "vo": "In May, aged thirty-four, he took control.",
+      "start": 82.853,
+      "end": 85.293,
+      "duration": 2.439
+    },
+    {
+      "id": 18,
+      "scene": "T01_cigar_butt",
+      "caption": "More than a quarter of his partnership's money was now in a terrible business.",
+      "vo": "More than a quarter of his partnership's money was now in a terrible business.",
+      "start": 86.093,
+      "end": 89.417,
+      "duration": 3.324
+    },
+    {
+      "id": 19,
+      "scene": "T01_cigar_butt",
+      "caption": "In his words: I became the dog who caught the car.",
+      "vo": "In his words: I became the dog who caught the car.",
+      "start": 90.217,
+      "end": 92.497,
+      "duration": 2.28
+    },
+    {
+      "id": 20,
+      "scene": "T01_cigar_butt",
+      "caption": "He had caught the car. Now he had to drive it.",
+      "vo": "He had caught the car. Now he had to drive it.",
+      "start": 93.397,
+      "end": 96.084,
+      "duration": 2.687
+    },
+    {
+      "id": 21,
+      "scene": "T02_the_engine",
+      "caption": "For eighteen years after 1966, he struggled with the textile business.",
+      "vo": "For eighteen years after nineteen sixty-six, he struggled with the textile business.",
+      "start": 98.884,
+      "end": 102.82,
+      "duration": 3.936
+    },
+    {
+      "id": 22,
+      "scene": "T02_the_engine",
+      "caption": "Sixty years on, he called taking control a mistake, his mistake, one that plagued Berkshire for two decades.",
+      "vo": "Sixty years on, he called taking control a mistake, his mistake, one that plagued Berkshire for two decades.",
+      "start": 103.62,
+      "end": 108.956,
+      "duration": 5.335
+    },
+    {
+      "id": 23,
+      "scene": "T02_the_engine",
+      "caption": "He even put a price on it: about $200 billion.",
+      "vo": "He even put a price on it: about two hundred billion dollars.",
+      "start": 109.756,
+      "end": 112.447,
+      "duration": 2.692
+    },
+    {
+      "id": 24,
+      "scene": "T02_the_engine",
+      "caption": "His reasoning: with that money in insurance from the start, Berkshire would be worth twice as much.",
+      "vo": "His reasoning: with that money in insurance from the start, Berkshire would be worth twice as much.",
+      "start": 113.147,
+      "end": 117.549,
+      "duration": 4.402
+    },
+    {
+      "id": 25,
+      "scene": "T02_the_engine",
+      "caption": "In 1967, Berkshire bought an insurer, National Indemnity, for $8.6 million.",
+      "vo": "In nineteen sixty-seven, Berkshire bought an insurer, National Indemnity, for eight point six million dollars.",
+      "start": 118.449,
+      "end": 123.911,
+      "duration": 5.462
+    },
+    {
+      "id": 26,
+      "scene": "T02_the_engine",
+      "caption": "The deal took fifteen minutes. The contract ran a page and a half. Neither side used a lawyer.",
+      "vo": "The deal took fifteen minutes. The contract ran a page and a half. Neither side used a lawyer.",
+      "start": 124.611,
+      "end": 128.985,
+      "duration": 4.374
+    },
+    {
+      "id": 27,
+      "scene": "T02_the_engine",
+      "caption": "Insurance came with something the mill never had: float.",
+      "vo": "Insurance came with something the mill never had: float.",
+      "start": 129.885,
+      "end": 132.324,
+      "duration": 2.439
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_engine",
+      "caption": "Customers pay premiums up front. Claims get paid later.",
+      "vo": "Customers pay premiums up front. Claims get paid later.",
+      "start": 133.224,
+      "end": 136.341,
+      "duration": 3.118
+    },
+    {
+      "id": 29,
+      "scene": "T02_the_engine",
+      "caption": "In between, the insurer holds the money, and invests it.",
+      "vo": "In between, the insurer holds the money, and invests it.",
+      "start": 136.941,
+      "end": 139.959,
+      "duration": 3.017
+    },
+    {
+      "id": 30,
+      "scene": "T02_the_engine",
+      "caption": "In his words: money we hold and can invest, but that does not belong to us.",
+      "vo": "In his words: money we hold and can invest, but that does not belong to us.",
+      "start": 140.659,
+      "end": 145.28,
+      "duration": 4.621
+    },
+    {
+      "id": 31,
+      "scene": "T02_the_engine",
+      "caption": "That first year, Berkshire's float was $19 million.",
+      "vo": "That first year, Berkshire's float was nineteen million dollars.",
+      "start": 146.18,
+      "end": 148.805,
+      "duration": 2.625
+    },
+    {
+      "id": 32,
+      "scene": "T02_the_engine",
+      "caption": "By 1970, it had doubled, to $39 million.",
+      "vo": "By nineteen seventy, it had doubled, to thirty-nine million dollars.",
+      "start": 149.505,
+      "end": 152.777,
+      "duration": 3.272
+    },
+    {
+      "id": 33,
+      "scene": "T02_the_engine",
+      "caption": "The mill kept struggling. But now he had other people's money to invest. What would he buy?",
+      "vo": "The mill kept struggling. But now he had other people's money to invest. What would he buy?",
+      "start": 153.677,
+      "end": 158.083,
+      "duration": 4.406
+    },
+    {
+      "id": 34,
+      "scene": "T03_first_buys",
+      "caption": "In 1972, Buffett and Charlie Munger bought See's Candies for $25 million.",
+      "vo": "In nineteen seventy-two, Buffett and Charlie Munger bought See's Candies for twenty-five million dollars.",
+      "start": 160.883,
+      "end": 166.018,
+      "duration": 5.135
+    },
+    {
+      "id": 35,
+      "scene": "T03_first_buys",
+      "caption": "Over the next four decades, it earned $1.9 billion before tax.",
+      "vo": "Over the next four decades, it earned one point nine billion dollars before tax.",
+      "start": 166.718,
+      "end": 170.642,
+      "duration": 3.924
+    },
+    {
+      "id": 36,
+      "scene": "T03_first_buys",
+      "caption": "Growth took just $40 million of new money. The earnings: seventy-six times the price.",
+      "vo": "Growth took just forty million dollars of new money. The earnings: seventy-six times the price.",
+      "start": 171.342,
+      "end": 176.421,
+      "duration": 5.079
+    },
+    {
+      "id": 37,
+      "scene": "T03_first_buys",
+      "caption": "Those profits helped buy other businesses. In his words: envision rabbits breeding.",
+      "vo": "Those profits helped buy other businesses. In his words: envision rabbits breeding.",
+      "start": 177.221,
+      "end": 181.332,
+      "duration": 4.111
+    },
+    {
+      "id": 38,
+      "scene": "T03_first_buys",
+      "caption": "Then GEICO, an insurance company he had once put most of his own net worth into.",
+      "vo": "Then Geico, an insurance company he had once put most of his own net worth into.",
+      "start": 182.232,
+      "end": 186.842,
+      "duration": 4.61
+    },
+    {
+      "id": 39,
+      "scene": "T03_first_buys",
+      "caption": "From 1976, Berkshire bought in. By 1980, it owned a third of GEICO, for $45.7 million.",
+      "vo": "From nineteen seventy-six, Berkshire bought in. By nineteen eighty, it owned a third of Geico, for forty-five point seven million dollars.",
+      "start": 187.542,
+      "end": 194.058,
+      "duration": 6.517
+    },
+    {
+      "id": 40,
+      "scene": "T03_first_buys",
+      "caption": "By then, the float had grown to $237 million.",
+      "vo": "By then, the float had grown to two hundred thirty-seven million dollars.",
+      "start": 194.758,
+      "end": 198.303,
+      "duration": 3.545
+    },
+    {
+      "id": 41,
+      "scene": "T03_first_buys",
+      "caption": "In 1985, he finally closed the textile business. The looms went quiet.",
+      "vo": "In nineteen eighty-five, he finally closed the textile business. The looms went quiet.",
+      "start": 199.103,
+      "end": 203.207,
+      "duration": 4.104
+    },
+    {
+      "id": 42,
+      "scene": "T03_first_buys",
+      "caption": "In 1986, a man with no insurance experience joined: Ajit Jain, born and raised in India.",
+      "vo": "In nineteen eighty-six, a man with no insurance experience joined: Ajit Jain, born and raised in India.",
+      "start": 204.207,
+      "end": 209.489,
+      "duration": 5.283
+    },
+    {
+      "id": 43,
+      "scene": "T03_first_buys",
+      "caption": "Buffett later wrote: if you could swap me for him, don't hesitate. Make the trade!",
+      "vo": "Buffett later wrote: if you could swap me for him, don't hesitate. Make the trade!",
+      "start": 210.189,
+      "end": 214.034,
+      "duration": 3.845
+    },
+    {
+      "id": 44,
+      "scene": "T03_first_buys",
+      "caption": "From 1988, Berkshire bought Coca-Cola for $1.3 billion. Its yearly dividend now repays about 63% of that.",
+      "vo": "From nineteen eighty-eight, Berkshire bought Coca-Cola for one point three billion dollars. Its yearly dividend now repays about sixty-three percent of that.",
+      "start": 214.934,
+      "end": 222.11,
+      "duration": 7.176
+    },
+    {
+      "id": 45,
+      "scene": "T03_first_buys",
+      "caption": "By 1990, the float passed $1.6 billion. And the buys were about to get much bigger.",
+      "vo": "By nineteen ninety, the float passed one point six billion dollars. And the buys were about to get much bigger.",
+      "start": 222.91,
+      "end": 227.508,
+      "duration": 4.598
+    },
+    {
+      "id": 46,
+      "scene": "T04_big_buys",
+      "caption": "In 1995, Berkshire agreed to pay $2.3 billion for the half of GEICO it didn't own.",
+      "vo": "In nineteen ninety-five, Berkshire agreed to pay two point three billion dollars for the half of Geico it didn't own.",
+      "start": 230.308,
+      "end": 235.07,
+      "duration": 4.762
+    },
+    {
+      "id": 47,
+      "scene": "T04_big_buys",
+      "caption": "By 2000, float had reached $27.9 billion.",
+      "vo": "By two thousand, float had reached twenty-seven point nine billion dollars.",
+      "start": 235.87,
+      "end": 240.343,
+      "duration": 4.473
+    },
+    {
+      "id": 48,
+      "scene": "T04_big_buys",
+      "caption": "In December 2007, he made a bet with a firm called Prot\u00e9g\u00e9 Partners.",
+      "vo": "In December two thousand seven, he made a bet with a firm called Prot\u00e9g\u00e9 Partners.",
+      "start": 241.143,
+      "end": 245.152,
+      "duration": 4.009
+    },
+    {
+      "id": 49,
+      "scene": "T04_big_buys",
+      "caption": "For ten years: a plain S&P 500 index fund, against five funds of hedge funds.",
+      "vo": "For ten years: a plain S and P five hundred index fund, against five funds of hedge funds.",
+      "start": 245.852,
+      "end": 250.379,
+      "duration": 4.528
+    },
+    {
+      "id": 50,
+      "scene": "T04_big_buys",
+      "caption": "The prize: a million dollars, for the winner's charity.",
+      "vo": "The prize: a million dollars, for the winner's charity.",
+      "start": 251.079,
+      "end": 254.089,
+      "duration": 3.009
+    },
+    {
+      "id": 51,
+      "scene": "T04_big_buys",
+      "caption": "In 2008, as the S&P 500 fell 37%, Berkshire's shares fell nearly a third.",
+      "vo": "In two thousand eight, as the S and P five hundred fell thirty-seven percent, Berkshire's shares fell nearly a third.",
+      "start": 254.989,
+      "end": 260.284,
+      "duration": 5.296
+    },
+    {
+      "id": 52,
+      "scene": "T04_big_buys",
+      "caption": "In 2009, Berkshire agreed to buy the rest of the railroad BNSF.",
+      "vo": "In two thousand nine, Berkshire agreed to buy the rest of the railroad BNSF.",
+      "start": 261.084,
+      "end": 264.69,
+      "duration": 3.606
+    },
+    {
+      "id": 53,
+      "scene": "T04_big_buys",
+      "caption": "About $44 billion, debt included: the biggest deal in its history.",
+      "vo": "About forty-four billion dollars, debt included: the biggest deal in its history.",
+      "start": 265.29,
+      "end": 268.95,
+      "duration": 3.66
+    },
+    {
+      "id": 54,
+      "scene": "T04_big_buys",
+      "caption": "He called it an all-in wager on the economic future of the United States.",
+      "vo": "He called it an all-in wager on the economic future of the United States.",
+      "start": 269.65,
+      "end": 273.057,
+      "duration": 3.407
+    },
+    {
+      "id": 55,
+      "scene": "T04_big_buys",
+      "caption": "Today the railroad pays Berkshire about $4 billion a year in dividends.",
+      "vo": "Today the railroad pays Berkshire about four billion dollars a year in dividends.",
+      "start": 273.857,
+      "end": 277.73,
+      "duration": 3.873
+    },
+    {
+      "id": 56,
+      "scene": "T04_big_buys",
+      "caption": "In late 2016, Berkshire started buying Apple.",
+      "vo": "In late twenty sixteen, Berkshire started buying Apple.",
+      "start": 278.53,
+      "end": 280.801,
+      "duration": 2.271
+    },
+    {
+      "id": 57,
+      "scene": "T04_big_buys",
+      "caption": "By 2018, it owned more than a billion shares, for about $36 billion.",
+      "vo": "By twenty eighteen, it owned more than a billion shares, for about thirty-six billion dollars.",
+      "start": 281.401,
+      "end": 285.513,
+      "duration": 4.112
+    },
+    {
+      "id": 58,
+      "scene": "T04_big_buys",
+      "caption": "That year, float stood at $123 billion. The old mill had become a machine.",
+      "vo": "That year, float stood at one hundred twenty-three billion dollars. The old mill had become a machine.",
+      "start": 286.313,
+      "end": 290.677,
+      "duration": 4.365
+    },
+    {
+      "id": 59,
+      "scene": "T05_scoreboard",
+      "caption": "By the end of 2023, the Apple shares were worth $174 billion: almost five times their cost.",
+      "vo": "By the end of twenty twenty-three, the Apple shares were worth one hundred seventy-four billion dollars: almost five times their cost.",
+      "start": 293.477,
+      "end": 300.0,
+      "duration": 6.523
+    },
+    {
+      "id": 60,
+      "scene": "T05_scoreboard",
+      "caption": "Then, within a year, Berkshire sold about two-thirds of them.",
+      "vo": "Then, within a year, Berkshire sold about two-thirds of them.",
+      "start": 300.8,
+      "end": 303.79,
+      "duration": 2.99
+    },
+    {
+      "id": 61,
+      "scene": "T05_scoreboard",
+      "caption": "In August 2024, it became the first US company outside tech to close above $1 trillion in market value.",
+      "vo": "In August twenty twenty-four, it became the first American company outside tech to close above one trillion dollars in market value.",
+      "start": 304.49,
+      "end": 310.59,
+      "duration": 6.1
+    },
+    {
+      "id": 62,
+      "scene": "T05_scoreboard",
+      "caption": "That year, it paid $26.8 billion in US income tax.",
+      "vo": "That year, it paid twenty-six point eight billion dollars in American income tax.",
+      "start": 311.39,
+      "end": 315.445,
+      "duration": 4.055
+    },
+    {
+      "id": 63,
+      "scene": "T05_scoreboard",
+      "caption": "More than the US government had ever received from any company.",
+      "vo": "More than the American government had ever received from any company.",
+      "start": 316.145,
+      "end": 319.13,
+      "duration": 2.985
+    },
+    {
+      "id": 64,
+      "scene": "T05_scoreboard",
+      "caption": "A million-dollar check every twenty minutes, all year, would still have fallen short.",
+      "vo": "A million-dollar check every twenty minutes, all year, would still have fallen short.",
+      "start": 319.83,
+      "end": 323.514,
+      "duration": 3.684
+    },
+    {
+      "id": 65,
+      "scene": "T05_scoreboard",
+      "caption": "When he took over, the mill hadn't paid a dime of income tax.",
+      "vo": "When he took over, the mill hadn't paid a dime of income tax.",
+      "start": 324.314,
+      "end": 327.365,
+      "duration": 3.051
+    },
+    {
+      "id": 66,
+      "scene": "T05_scoreboard",
+      "caption": "In May 2025, he said he would recommend Greg Abel to succeed him. Abel took over on 1 January 2026.",
+      "vo": "In May twenty twenty-five, he said he would recommend Greg Abel to succeed him. Abel took over on the first of January, twenty twenty-six.",
+      "start": 328.365,
+      "end": 334.998,
+      "duration": 6.633
+    },
+    {
+      "id": 67,
+      "scene": "T05_scoreboard",
+      "caption": "His first letter carried Berkshire's own scoreboard, sixty-one years long.",
+      "vo": "His first letter carried Berkshire's own scoreboard, sixty-one years long.",
+      "start": 335.798,
+      "end": 339.329,
+      "duration": 3.531
+    },
+    {
+      "id": 68,
+      "scene": "T05_scoreboard",
+      "caption": "Across those years, Berkshire's shares gained 19.7% a year.",
+      "vo": "Across those years, Berkshire's shares gained nineteen point seven percent a year.",
+      "start": 340.029,
+      "end": 343.787,
+      "duration": 3.759
+    },
+    {
+      "id": 69,
+      "scene": "T05_scoreboard",
+      "caption": "The S&P 500, with dividends: 10.5%.",
+      "vo": "The S and P five hundred, with dividends: ten point five percent.",
+      "start": 344.387,
+      "end": 347.568,
+      "duration": 3.181
+    },
+    {
+      "id": 70,
+      "scene": "T05_scoreboard",
+      "caption": "Overall: about six million percent, against forty-six thousand.",
+      "vo": "Overall: about six million percent, against forty-six thousand.",
+      "start": 348.368,
+      "end": 351.706,
+      "duration": 3.338
+    },
+    {
+      "id": 71,
+      "scene": "T05_scoreboard",
+      "caption": "On that table, $1,000 at the start became about $61 million. In the index, about $462,000.",
+      "vo": "On that table, a thousand dollars at the start became about sixty-one million. In the index, about four hundred sixty-two thousand.",
+      "start": 352.506,
+      "end": 359.771,
+      "duration": 7.265
+    },
+    {
+      "id": 72,
+      "scene": "T05_scoreboard",
+      "caption": "But not every year: it beat the index in forty of sixty-one, and once fell by almost half.",
+      "vo": "But not every year: it beat the index in forty of sixty-one, and once fell by almost half.",
+      "start": 360.671,
+      "end": 364.83,
+      "duration": 4.159
+    },
+    {
+      "id": 73,
+      "scene": "T05_scoreboard",
+      "caption": "The stock he first bought at $7.50 now trades above $860,000 a share.",
+      "vo": "The stock he first bought at seven dollars fifty now trades above eight hundred sixty thousand dollars a share.",
+      "start": 365.73,
+      "end": 370.872,
+      "duration": 5.142
+    },
+    {
+      "id": 74,
+      "scene": "T05_scoreboard",
+      "caption": "In September 2026, he became Chairman Emeritus. His son Howard became chairman.",
+      "vo": "In September twenty twenty-six, he became Chairman Emeritus. His son Howard became chairman.",
+      "start": 371.772,
+      "end": 375.882,
+      "duration": 4.11
+    },
+    {
+      "id": 75,
+      "scene": "T05_scoreboard",
+      "caption": "Warren Buffett died on 1 December 2026. He was 96.",
+      "vo": "Warren Buffett died on the first of December, twenty twenty-six. He was ninety-six.",
+      "start": 376.682,
+      "end": 380.317,
+      "duration": 3.635
+    },
+    {
+      "id": 76,
+      "scene": "T06_what_to_copy",
+      "caption": "So what can an ordinary investor honestly take from this?",
+      "vo": "So what can an ordinary investor honestly take from this?",
+      "start": 383.117,
+      "end": 386.063,
+      "duration": 2.946
+    },
+    {
+      "id": 77,
+      "scene": "T06_what_to_copy",
+      "caption": "Not the float. Not $44 billion deals. Not a sixty-year head start.",
+      "vo": "Not the float. Not forty-four billion dollar deals. Not a sixty-year head start.",
+      "start": 386.863,
+      "end": 391.175,
+      "duration": 4.313
+    },
+    {
+      "id": 78,
+      "scene": "T06_what_to_copy",
+      "caption": "Berkshire made about 28% a year in its first thirty years on the table. About 11% in the last thirty.",
+      "vo": "Berkshire made about twenty-eight percent a year in its first thirty years on the table. About eleven percent in the last thirty.",
+      "start": 391.975,
+      "end": 397.976,
+      "duration": 6.001
+    },
+    {
+      "id": 79,
+      "scene": "T06_what_to_copy",
+      "caption": "The index managed about 10% in both.",
+      "vo": "The index managed about ten percent in both.",
+      "start": 398.676,
+      "end": 400.855,
+      "duration": 2.178
+    },
+    {
+      "id": 80,
+      "scene": "T06_what_to_copy",
+      "caption": "Over the last ten years of the table, the index actually won: 14.8% a year against 14.3%.",
+      "vo": "Over the last ten years of the table, the index actually won: fourteen point eight percent a year against fourteen point three.",
+      "start": 401.555,
+      "end": 408.036,
+      "duration": 6.481
+    },
+    {
+      "id": 81,
+      "scene": "T06_what_to_copy",
+      "caption": "He said it himself: our size takes its toll.",
+      "vo": "He said it himself: our size takes its toll.",
+      "start": 408.836,
+      "end": 411.193,
+      "duration": 2.358
+    },
+    {
+      "id": 82,
+      "scene": "T06_what_to_copy",
+      "caption": "His own will said what he wanted for his wife's money.",
+      "vo": "His own will said what he wanted for his wife's money.",
+      "start": 412.093,
+      "end": 414.396,
+      "duration": 2.303
+    },
+    {
+      "id": 83,
+      "scene": "T06_what_to_copy",
+      "caption": "Ninety percent in a very low-cost S&P 500 index fund. Ten percent in short-term government bonds.",
+      "vo": "Ninety percent in a very low-cost S and P five hundred index fund. Ten percent in short-term government bonds.",
+      "start": 415.096,
+      "end": 420.782,
+      "duration": 5.686
+    },
+    {
+      "id": 84,
+      "scene": "T06_what_to_copy",
+      "caption": "And the bet? Over ten years, the index fund gained 125.8%.",
+      "vo": "And the bet? Over ten years, the index fund gained one hundred twenty-five point eight percent.",
+      "start": 421.682,
+      "end": 426.887,
+      "duration": 5.205
+    },
+    {
+      "id": 85,
+      "scene": "T06_what_to_copy",
+      "caption": "The five funds of hedge funds averaged 36.3%.",
+      "vo": "The five funds of hedge funds averaged thirty-six point three percent.",
+      "start": 427.587,
+      "end": 430.796,
+      "duration": 3.209
+    },
+    {
+      "id": 86,
+      "scene": "T06_what_to_copy",
+      "caption": "His verdict: performance comes, performance goes. Fees never falter.",
+      "vo": "His verdict: performance comes, performance goes. Fees never falter.",
+      "start": 431.496,
+      "end": 435.382,
+      "duration": 3.886
+    },
+    {
+      "id": 87,
+      "scene": "T06_what_to_copy",
+      "caption": "His charity, Girls Inc. of Omaha, received more than $2.2 million.",
+      "vo": "His charity, Girls Inc. of Omaha, received more than two point two million dollars.",
+      "start": 436.182,
+      "end": 440.577,
+      "duration": 4.395
+    },
+    {
+      "id": 88,
+      "scene": "T06_what_to_copy",
+      "caption": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
+      "vo": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
+      "start": 441.477,
+      "end": 446.247,
+      "duration": 4.77
+    },
+    {
+      "id": 89,
+      "scene": "T06_what_to_copy",
+      "caption": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+      "vo": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+      "start": 446.947,
+      "end": 451.251,
+      "duration": 4.304
+    },
+    {
+      "id": 90,
+      "scene": "T06_what_to_copy",
+      "caption": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
+      "vo": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
+      "start": 452.051,
+      "end": 456.211,
+      "duration": 4.16
+    },
+    {
+      "id": 91,
+      "scene": "T06_what_to_copy",
+      "caption": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
+      "vo": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
+      "start": 457.111,
+      "end": 461.981,
+      "duration": 4.87
+    },
+    {
+      "id": 92,
+      "scene": "T06_what_to_copy",
+      "caption": "It began with a quarrel over 12.5 cents.",
+      "vo": "It began with a quarrel over twelve and a half cents.",
+      "start": 465.581,
+      "end": 467.809,
+      "duration": 2.227
+    },
+    {
+      "id": 93,
+      "scene": "T06_what_to_copy",
+      "caption": "For most people, his own advice was simpler: a low-cost index fund, and time.",
+      "vo": "For most people, his own advice was simpler: a low-cost index fund, and time.",
+      "start": 468.509,
+      "end": 472.476,
+      "duration": 3.967
+    }
+  ]
+}

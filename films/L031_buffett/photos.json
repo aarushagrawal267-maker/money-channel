@@ -1,0 +1,82 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Warren Buffett, a tight portrait (a real photo cropped from Aaron Friedman's Flickr photo 'Warren Buffett with Fisher College of Business Student'; no year claimed): 1B, beside his words on CNBC, 18 Oct 2010",
+   "kind": "photo",
+   "file": "P01_warren_buffett_2010_cropped.jpg",
+   "asset": "warren_buffett_2010_cropped",
+   "credit": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/9887729@N03/4395161160",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "A roadside restaurant sign in the Omaha area reading WELCOME BERKSHIRE HATHAWAY SHAREHOLDERS (a real photo; the restaurant's own signage appears only in the photo, never drawn): planned for chapter V (the annual meeting town, the scoreboard)",
+   "kind": "photo",
+   "file": "P02_berkshire_shareholders_sign.jpg",
+   "asset": "berkshire_shareholders_sign",
+   "credit": "Neubie",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/45942104@N00/484589362",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Apple's former Infinite Loop headquarters, Cupertino (a real photo; no logo drawn): planned for chapter IV (Berkshire starts buying Apple, late 2016)",
+   "kind": "photo",
+   "file": "P03_apple_infinite_loop_hq.jpg",
+   "asset": "apple_infinite_loop_hq",
+   "credit": "chatani",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/95773614@N00/6525265121",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "The New York Stock Exchange trading floor, photographed by Bernard Gotfryd (Library of Congress, CC0): planned for chapter IV (2008, as markets crashed) or VI (the index)",
+   "kind": "photo",
+   "file": "P04_nyse_trading_floor_gotfryd.jpg",
+   "asset": "nyse_trading_floor_gotfryd",
+   "credit": "libraryofcongress",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6307824/ny-stock-exchange-bernard-gotfryd-1924-2016",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "The US Treasury Building, Washington (a real photo): planned for chapter V (the 6.8 billion income tax of 2024)",
+   "kind": "photo",
+   "file": "P05_us_treasury_building.jpg",
+   "asset": "us_treasury_building",
+   "credit": "Supermac1961",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/72752141@N00/6785076032",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE MILL AT FIRST LIGHT: the imaginary New England brick textile mill (brick walls, oak beams, maple floors, cast-iron columns, arched windows with the sky, the line shafts with pulleys and belts, the floor machines, the looms with their cloth panels, the painted chapter signs, the roof and bell cupola, the foundation and mill race, the legend plate) is drawn in code for this video: not a real mill, no name on it, no real company's building",
+   "where": "the whole film"
+  },
+  {
+   "id": "R1",
+   "what": "The typed pages in chapter 1 (Berkshire's tender letter of 6 May 1964, the board minutes of 29 Jul 1954, and the 2014 shareholder letter) are RECREATIONS: each shows only the published words quoted in Berkshire's 2014 letter (\"for $11.375 per share\"; \"The textile industry in New England started going out of business forty years ago.\"; the cigar-butt, monumentally-stupid and dog-who-caught-the-car sentences), the rest of each page grey rows; labelled RECREATION on screen",
+   "where": "1A, 1D, 1E, 1F"
+  },
+  {
+   "id": "R2",
+   "what": "The small mill-building icons (ONE MILL = ONE PLANT) and the bobbins (the unit) are drawn symbols, not pictures of the real plants",
+   "where": "1D, 1E, 1F and later chapters"
+  }
+ ]
+}

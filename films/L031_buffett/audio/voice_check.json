@@ -1,0 +1,653 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "In May nineteen sixty-four, a struggling textile mill offered to buy back its shares, including Warren Buffett's.",
+  " In May 1964, a struggling textile mill offered to buy back its shares, including Warren Buffett's."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "He had agreed a price with its boss, Seabury Stanton: eleven and a half. The letter said eleven and three-eighths.",
+  " He had agreed a price with its boss, Seabury Stanton, 11 and a half.  The letter said 11 and 3 eighths."
+ ],
+ [
+  3,
+  0.91,
+  true,
+  "An eighth of a dollar less: twelve and a half cents a share.",
+  " an eighth of a dollar less, 12.5 cents a share."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "So he didn't sell. He bought control of the company instead.",
+  " So he didn't sell. He bought control of the company instead."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "He later called it the dumbest stock he ever bought: Berkshire Hathaway.",
+  " He later called it the dumbest stock he ever bought, Berkshire Hathaway."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "That dying mill became a company worth about one point two trillion dollars.",
+  " That dying mill became a company worth about $1.2 trillion."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "How did a failing mill turn into that?",
+  " How did a failing mill turn into that?"
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "This is the engine inside it, the big buys, the record, and what you can honestly copy.",
+  " This is the engine inside it, the big buys, the record, and what you can honestly copy."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?",
+  " And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "Go back to nineteen fifty-four. The company's own board minutes said New England textiles had been dying for forty years.",
+  " Go back to 1954.  The company's own Board Minutes said New England textiles had been dying for 40 years."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "In nineteen fifty-five, a merger made Berkshire Hathaway: fourteen plants and ten thousand workers.",
+  " In 1955, a merger made Berkshire Hathaway, 14 plants and 10,000 workers."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "Seven years of losses followed. Nine of its mills closed, and its net worth shrank by more than a third.",
+  "Seven years of losses followed, nine of its mills closed and its net worth shrank by more than a third."
+ ],
+ [
+  13,
+  0.97,
+  true,
+  "In December nineteen sixty-two, Buffett's partnership started buying at seven dollars fifty a share, less than the working capital behind each one.",
+  " In December 1962, Buffett's partnership started buying $7.50 a share, less than the  working capital behind each one."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "He compared it to picking up a discarded cigar butt with one puff left in it.",
+  " He compared it to picking up a discarded cigar butt with one puff left in it."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "Turning down that nineteen sixty-four offer, he later wrote, was a monumentally stupid decision.",
+  " Turning down that 1964 offer, he later wrote, was a monumentally stupid decision."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "By April nineteen sixty-five, his partnership owned nearly thirty-nine percent of the company.",
+  " By April 1965, his partnership owned nearly 39% of the company."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "In May, aged thirty-four, he took control.",
+  " In May, aged 34, he took control."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "More than a quarter of his partnership's money was now in a terrible business.",
+  " More than a quarter of his partnership's money was now in a terrible business."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "In his words: I became the dog who caught the car.",
+  " In his words, I became the dog who caught the car."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "He had caught the car. Now he had to drive it.",
+  " He had caught the car. Now he had to drive it."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "For eighteen years after nineteen sixty-six, he struggled with the textile business.",
+  " For 18 years after 1966, he struggled with the textile business."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "Sixty years on, he called taking control a mistake, his mistake, one that plagued Berkshire for two decades.",
+  " Sixty years on, he called taking control a mistake. His mistake, one that plagued Berkshire  for two decades."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "He even put a price on it: about two hundred billion dollars.",
+  " He even put a price on it, about $200 billion."
+ ],
+ [
+  24,
+  0.97,
+  true,
+  "His reasoning: with that money in insurance from the start, Berkshire would be worth twice as much.",
+  " His reasoning, with that money and insurance from the start, Berkshire would be worth twice  as much."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "In nineteen sixty-seven, Berkshire bought an insurer, National Indemnity, for eight point six million dollars.",
+  " In 1967, Berkshire bought an insurer, National Indemnity, for $8.6 million."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "The deal took fifteen minutes. The contract ran a page and a half. Neither side used a lawyer.",
+  " The deal took 15 minutes. The contract ran a page and a half. Neither side used a lawyer."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Insurance came with something the mill never had: float.",
+  " Insurance came with something the mill never had, float."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "Customers pay premiums up front. Claims get paid later.",
+  " Customers pay premiums up front.  Claims get paid later."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "In between, the insurer holds the money, and invests it.",
+  " In between, the insurer holds the money and invests it."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "In his words: money we hold and can invest, but that does not belong to us.",
+  " In his words, money we hold and can invest,  but that does not belong to us."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "That first year, Berkshire's float was nineteen million dollars.",
+  " That first year, Berkshire's float was $19 million."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "By nineteen seventy, it had doubled, to thirty-nine million dollars.",
+  " By 1970, it had doubled to $39 million."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "The mill kept struggling. But now he had other people's money to invest. What would he buy?",
+  " The mill kept struggling, but now he had other people's money to invest.  What would he buy?"
+ ],
+ [
+  34,
+  0.89,
+  true,
+  "In nineteen seventy-two, Buffett and Charlie Munger bought See's Candies for twenty-five million dollars.",
+  " In 1972, Buffett and Charlie Munger bought C's candies for $25 million."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "Over the next four decades, it earned one point nine billion dollars before tax.",
+  " Over the next four decades, it earned $1.9 billion before tax."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Growth took just forty million dollars of new money. The earnings: seventy-six times the price.",
+  " Growth took just $40 million of new money. The earnings, 76 times the price."
+ ],
+ [
+  37,
+  0.92,
+  true,
+  "Those profits helped buy other businesses. In his words: envision rabbits breeding.",
+  " those profits helped by other businesses, in his words, envision rabbits breeding."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "Then Geico, an insurance company he had once put most of his own net worth into.",
+  "Then, GEICO, an insurance company he had once put most of his own net worth into,"
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "From nineteen seventy-six, Berkshire bought in. By nineteen eighty, it owned a third of Geico, for forty-five point seven million dollars.",
+  " from 1976 Berkshire bought in. By 1980, it owned a third of GEICO for $45.7 million."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "By then, the float had grown to two hundred thirty-seven million dollars.",
+  " By then, the float had grown to $237 million."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "In nineteen eighty-five, he finally closed the textile business. The looms went quiet.",
+  " In 1985, he finally closed the textile business.  The looms went quiet."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "In nineteen eighty-six, a man with no insurance experience joined: Ajit Jain, born and raised in India.",
+  " In 1986, a man with no insurance experience joined Ajit Jain, born and raised in India."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Buffett later wrote: if you could swap me for him, don't hesitate. Make the trade!",
+  " Buffett later wrote,  If you could swap me for him, don't hesitate.  Make the trade."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "From nineteen eighty-eight, Berkshire bought Coca-Cola for one point three billion dollars. Its yearly dividend now repays about sixty-three percent of that.",
+  " From 1988, Berkshire bought Coca-Cola for $1.3 billion.  Its yearly dividend now repays about 63% of that."
+ ],
+ [
+  45,
+  0.96,
+  true,
+  "By nineteen ninety, the float passed one point six billion dollars. And the buys were about to get much bigger.",
+  " By 1990, a float passed $1.6 billion, and the buys were about to get much bigger."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "In nineteen ninety-five, Berkshire agreed to pay two point three billion dollars for the half of Geico it didn't own.",
+  " In 1995, Berkshire agreed to pay $2.3 billion for the half of GEICO it didn't own."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "By two thousand, float had reached twenty-seven point nine billion dollars.",
+  " By 2000, float had reached $27.9 billion."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "In December two thousand seven, he made a bet with a firm called Prot\u00e9g\u00e9 Partners.",
+  " In December 2007, he made a bet with a firm called Prot\u00e9g\u00e9 Partners."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "For ten years: a plain S and P five hundred index fund, against five funds of hedge funds.",
+  " For 10 years, a plain S&P 500 index fund against five funds of hedge funds."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "The prize: a million dollars, for the winner's charity.",
+  " The prize? A million dollars for the winner's charity."
+ ],
+ [
+  51,
+  0.96,
+  true,
+  "In two thousand eight, as the S and P five hundred fell thirty-seven percent, Berkshire's shares fell nearly a third.",
+  "In 2008, as the S&P 500 fell 37%, Berkshire shares fell nearly a third."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "In two thousand nine, Berkshire agreed to buy the rest of the railroad BNSF.",
+  " In 2009, Berkshire agreed to buy the rest of the railroad BNSF."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "About forty-four billion dollars, debt included: the biggest deal in its history.",
+  " about $44 billion, debt included, the biggest deal in its history."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "He called it an all-in wager on the economic future of the United States.",
+  " He called it an all-in wager on the economic future of the United States."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "Today the railroad pays Berkshire about four billion dollars a year in dividends.",
+  " Today, the railroad pays Berkshire about $4 billion a year in dividends."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "In late twenty sixteen, Berkshire started buying Apple.",
+  " In late 2016, Berkshire started buying Apple."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "By twenty eighteen, it owned more than a billion shares, for about thirty-six billion dollars.",
+  " By 2018, it owned more than a billion shares for about $36 billion."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "That year, float stood at one hundred twenty-three billion dollars. The old mill had become a machine.",
+  " That year, float stood at $123 billion.  The old mill had become a machine."
+ ],
+ [
+  59,
+  0.96,
+  true,
+  "By the end of twenty twenty-three, the Apple shares were worth one hundred seventy-four billion dollars: almost five times their cost.",
+  " the end of 2023, the Apple shares were worth $174 billion, almost five times their cost."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Then, within a year, Berkshire sold about two-thirds of them.",
+  " Then, within a year, Berkshire sold about two-thirds of them."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "In August twenty twenty-four, it became the first American company outside tech to close above one trillion dollars in market value.",
+  " In August 2024, it became the first American company outside tech to close above $1 trillion  in market value."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "That year, it paid twenty-six point eight billion dollars in American income tax.",
+  " that year, it paid $26.8 billion in American income tax."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "More than the American government had ever received from any company.",
+  " more than the American government had ever received from any company."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "A million-dollar check every twenty minutes, all year, would still have fallen short.",
+  " A million dollar check every 20 minutes all year would still have fallen short."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "When he took over, the mill hadn't paid a dime of income tax.",
+  " When he took over, the mill hadn't paid a dime of income tax."
+ ],
+ [
+  66,
+  0.97,
+  true,
+  "In May twenty twenty-five, he said he would recommend Greg Abel to succeed him. Abel took over on the first of January, twenty twenty-six.",
+  " In May 2025, he said he would recommend Greg Abel to succeed him.  Abel took over on the 1st of January, 2026."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "His first letter carried Berkshire's own scoreboard, sixty-one years long.",
+  " His first letter carried Berkshire's own scoreboard, 61 years long."
+ ],
+ [
+  68,
+  0.93,
+  true,
+  "Across those years, Berkshire's shares gained nineteen point seven percent a year.",
+  " Across those years, Berkshire shares gained 19.7% a year."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "The S and P five hundred, with dividends: ten point five percent.",
+  " the S&P 500 with dividends 10.5%."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "Overall: about six million percent, against forty-six thousand.",
+  " Overall, about 6 million percent against 46,000."
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "On that table, a thousand dollars at the start became about sixty-one million. In the index, about four hundred sixty-two thousand.",
+  " On that table, $1,000 at the start became about $61 million,  in the index, about $462,000."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "But not every year: it beat the index in forty of sixty-one, and once fell by almost half.",
+  " But not every year, it beat the index in 40 of 61  and once fell by almost half."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "The stock he first bought at seven dollars fifty now trades above eight hundred sixty thousand dollars a share.",
+  " The stock he first bought at $7.50 now trades above $860,000 a share."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "In September twenty twenty-six, he became Chairman Emeritus. His son Howard became chairman.",
+  " In September 2026, he became Chairman Emeritus. His son Howard became Chairman."
+ ],
+ [
+  75,
+  0.95,
+  true,
+  "Warren Buffett died on the first of December, twenty twenty-six. He was ninety-six.",
+  " Warren Buffett died on the 1st of December, 2026. He was 96."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "So what can an ordinary investor honestly take from this?",
+  " So what can an ordinary investor honestly take from this?"
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "Not the float. Not forty-four billion dollar deals. Not a sixty-year head start.",
+  " Not the float.  Not $44 billion deals.  Not a 60-year head start."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "Berkshire made about twenty-eight percent a year in its first thirty years on the table. About eleven percent in the last thirty.",
+  " Berkshire made about 28% a year in its first 30 years on the table, about 11% in the last  30."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "The index managed about ten percent in both.",
+  " The index managed about 10% in both."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "Over the last ten years of the table, the index actually won: fourteen point eight percent a year against fourteen point three.",
+  " Over the last 10 years of the table, the index actually won 14.8% a year against 14.3%."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "He said it himself: our size takes its toll.",
+  " He said it himself. Our size takes its toll."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "His own will said what he wanted for his wife's money.",
+  " His own will said what he wanted for his wife's money."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "Ninety percent in a very low-cost S and P five hundred index fund. Ten percent in short-term government bonds.",
+  " 90% in a very low-cost S&P 500 index fund, 10% in short-term government bonds, and"
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "And the bet? Over ten years, the index fund gained one hundred twenty-five point eight percent.",
+  " And the bet? Over 10 years, the index fund gained 125.8%."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "The five funds of hedge funds averaged thirty-six point three percent.",
+  " The five funds of hedge funds averaged 36.3%."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "His verdict: performance comes, performance goes. Fees never falter.",
+  " His verdict, performance comes, performance goes.  Fees never falter."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "His charity, Girls Inc. of Omaha, received more than two point two million dollars.",
+  " His charity, Girls Inc. of Omaha, received more than $2.2 million."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
+  " The habits cost nothing.  Keep costs low, stay inside what you understand,  and be patient."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+  " If you aren't willing to own a stock for 10 years,  don't even think about owning it for 10 minutes."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "And try to be fearful when others are greedy, and greedy only when others are fearful.",
+  " and try to be fearful when others are greedy,  and greedy only when others are fearful."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
+  " Past results don't predict future returns, and nothing here is a recommendation to buy  any share."
+ ],
+ [
+  92,
+  0.91,
+  true,
+  "It began with a quarrel over twelve and a half cents.",
+  " It began with a quarrel over $0.12."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "For most people, his own advice was simpler: a low-cost index fund, and time.",
+  " For most people, his own advice was simpler, a low-cost index fund and time."
+ ]
+]

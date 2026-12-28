@@ -1,0 +1,806 @@
+{
+ "title": "Warren Buffett's 'Dumbest' Stock Is Now Worth $1.2 Trillion",
+ "takes": [
+  {
+   "take": "T01_cigar_butt",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In May 1964, a struggling textile mill offered to buy back its shares, including Warren Buffett's.",
+     "spoken": "In May nineteen sixty-four, a struggling textile mill offered to buy back its shares, including Warren Buffett's.",
+     "hero": "FRAME 0 (loom 1A): 12.5¢ huge in cobalt / THE GAP, A SHARE beside Berkshire's tender letter of 6 May 1964 (RECREATION: only 'for $11.375 per share'), AGREED / OFFERED laid out faint, WHAT IT BECAME: $1.2 TRILLION · AS OF 18 DEC 2026; the camera a little wide (the loom, two dark windows), easing in",
+     "typed": "MAY 1964 · ONE SHARE, TWO PRICES · AGREED · OFFERED · 12.5¢ · THE GAP, A SHARE · WHAT IT BECAME: $1.2 TRILLION · MARKET VALUE · AS OF 18 DEC 2026 · BERKSHIRE · 6 MAY 1964 · RECREATION · 2014 LETTER",
+     "gap_after": 0.7
+    },
+    {
+     "id": 2,
+     "text": "He had agreed a price with its boss, Seabury Stanton: $11.50. The letter said $11.375.",
+     "spoken": "He had agreed a price with its boss, Seabury Stanton: eleven and a half. The letter said eleven and three-eighths.",
+     "hero": "1A: AGREED $11.50 lights on 'eleven and a half', OFFERED $11.375 on 'three-eighths', the letter's line highlighted",
+     "typed": "$11.50 · $11.375",
+     "gap_after": 0.7
+    },
+    {
+     "id": 3,
+     "text": "An eighth of a dollar less: 12.5 cents a share.",
+     "spoken": "An eighth of a dollar less: twelve and a half cents a share.",
+     "hero": "1A: 12.5¢ ringed in cobalt on 'twelve'",
+     "typed": "(12.5¢ already on screen)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 4,
+     "text": "So he didn't sell. He bought control of the company instead.",
+     "spoken": "So he didn't sell. He bought control of the company instead.",
+     "hero": "1A: the letter's offer struck through on 'didn't sell'; the cobalt tag MAY 1965 · CONTROL lights on 'control'",
+     "typed": "MAY 1965 · CONTROL",
+     "gap_after": 0.8
+    },
+    {
+     "id": 5,
+     "text": "He later called it the dumbest stock he ever bought: Berkshire Hathaway.",
+     "spoken": "He later called it the dumbest stock he ever bought: Berkshire Hathaway.",
+     "hero": "loom 1B: P01 Warren Buffett clipped to the cloth; BERKSHIRE HATHAWAY lands on its name (his words are spoken, only the source is typed)",
+     "typed": "HIS VERDICT, DECADES LATER · BERKSHIRE HATHAWAY · CNBC, SQUAWK BOX · 18 OCT 2010 · WARREN BUFFETT · PHOTO: AARON FRIEDMAN · CC BY 2.0",
+     "gap_after": 0.9
+    },
+    {
+     "id": 6,
+     "text": "That dying mill became a company worth about $1.2 trillion.",
+     "spoken": "That dying mill became a company worth about one point two trillion dollars.",
+     "hero": "1B: $1.2 TRILLION lands in cobalt on 'one point two trillion' / MARKET VALUE · AS OF 18 DEC 2026 and the computation",
+     "typed": "$1.2 TRILLION · MARKET VALUE · AS OF 18 DEC 2026 · 1,418,900 CLASS A EQUIVALENTS (30 SEP 2026) × $863,236.63 · = $1.22 TRILLION · COMPUTED · CNBC: $1.2 TRILLION AT THE 1 DEC 2026 CLOSE",
+     "gap_after": 0.9
+    },
+    {
+     "id": 7,
+     "text": "How did a failing mill turn into that?",
+     "spoken": "How did a failing mill turn into that?",
+     "hero": "loom 1C: IN THIS FILM, six woven chapter tapes laid out pale; I THE CIGAR BUTT lights on 'failing mill'",
+     "typed": "IN THIS FILM · I THE CIGAR BUTT · II THE ENGINE · III THE FIRST BUYS · IV GOING BIG · V THE SCOREBOARD · VI WHAT TO COPY",
+     "gap_after": 0.7
+    },
+    {
+     "id": 8,
+     "text": "This is the engine inside it, the big buys, the record, and what you can honestly copy.",
+     "spoken": "This is the engine inside it, the big buys, the record, and what you can honestly copy.",
+     "hero": "1C: the tapes light as named: II on 'engine', III and IV on 'big buys', V on 'record', VI on 'copy'",
+     "typed": "(the tapes)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 9,
+     "text": "And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?",
+     "spoken": "And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?",
+     "hero": "1C: the open loop: INCOME TAX PAID · 1965 $0 lands on 'no income tax', 2024 $ ? BILLION on 'biggest', the tag ANSWERED IN CHAPTER V; the camera holds through the beat",
+     "typed": "INCOME TAX PAID · 1965 · $0 · WHEN HE TOOK OVER · 2024 · $ ? BILLION · A RECORD FOR ANY COMPANY? · ANSWERED IN CHAPTER V",
+     "gap_after": 1.1
+    },
+    {
+     "id": 10,
+     "text": "Go back to 1954. The company's own board minutes said New England textiles had been dying for forty years.",
+     "spoken": "Go back to nineteen fifty-four. The company's own board minutes said New England textiles had been dying for forty years.",
+     "hero": "loom 1D: the board minutes of 29 Jul 1954 (RECREATION) with the real sentence highlighted on 'dying'; 14 mill icons laid out",
+     "typed": "MINUTES · 29 JUL 1954 · RECREATION · 2014 LETTER · 1955 · THE MERGER · ONE MILL = ONE PLANT",
+     "gap_after": 0.8
+    },
+    {
+     "id": 11,
+     "text": "In 1955, a merger made Berkshire Hathaway: fourteen plants and 10,000 workers.",
+     "spoken": "In nineteen fifty-five, a merger made Berkshire Hathaway: fourteen plants and ten thousand workers.",
+     "hero": "1D: 14 PLANTS lands on 'fourteen plants', 10,000 WORKERS on 'ten thousand workers'",
+     "typed": "14 PLANTS · 10,000 WORKERS",
+     "gap_after": 0.8
+    },
+    {
+     "id": 12,
+     "text": "Seven years of losses followed. Nine of its mills closed, and its net worth shrank by more than a third.",
+     "spoken": "Seven years of losses followed. Nine of its mills closed, and its net worth shrank by more than a third.",
+     "hero": "1D: LOSSES FOR 7 YEARS; on 'Nine of its mills closed' nine icons go dark (9 OF 14 SHUT); NET WORTH −37% on 'more than a third'",
+     "typed": "LOSSES FOR 7 YEARS · 9 OF 14 SHUT · NET WORTH · −37% · 1955-1962 · BERKSHIRE HATHAWAY 2014 LETTER",
+     "gap_after": 0.9
+    },
+    {
+     "id": 13,
+     "text": "In December 1962, Buffett's partnership started buying at $7.50 a share, less than the working capital behind each one.",
+     "spoken": "In December nineteen sixty-two, Buffett's partnership started buying at seven dollars fifty a share, less than the working capital behind each one.",
+     "hero": "loom 1E: DECEMBER 1962 · PER SHARE, ONE BOBBIN = $1 A SHARE: PRICE PAID $7.50 (7.5 bobbins wound cobalt on 'seven dollars fifty') vs WORKING CAPITAL $10.25 (10.25 wound in ink on 'working capital'), one scale",
+     "typed": "DECEMBER 1962 · ONE BOBBIN = $1 A SHARE · PRICE PAID · $7.50 · WORKING CAPITAL · $10.25 · BOOK VALUE: $20.20 A SHARE · BERKSHIRE HATHAWAY 2014 LETTER",
+     "gap_after": 0.8
+    },
+    {
+     "id": 14,
+     "text": "He compared it to picking up a discarded cigar butt with one puff left in it.",
+     "spoken": "He compared it to picking up a discarded cigar butt with one puff left in it.",
+     "hero": "1E: push-in on the 2014 letter page (RECREATION): the cigar-butt sentence highlighted line by line",
+     "typed": "2014 LETTER · 27 FEB 2015 · RECREATION",
+     "gap_after": 1.0
+    },
+    {
+     "id": 15,
+     "text": "Turning down that 1964 offer, he later wrote, was a monumentally stupid decision.",
+     "spoken": "Turning down that nineteen sixty-four offer, he later wrote, was a monumentally stupid decision.",
+     "hero": "1E: a typed slip slides on, 'That was a monumentally stupid decision.' highlighted on 'monumentally'",
+     "typed": "(a typed slip: the published sentence)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 16,
+     "text": "By April 1965, his partnership owned nearly 39% of the company.",
+     "spoken": "By April nineteen sixty-five, his partnership owned nearly thirty-nine percent of the company.",
+     "hero": "loom 1F: APRIL 1965, ONE BOBBIN = 1% OF THE SHARES: 100 bobbins, 38.6 wound from the bottom on 'thirty-nine'; 38.6% lands",
+     "typed": "APRIL 1965 · ONE BOBBIN = 1% OF THE SHARES · 38.6% · OF THE SHARES · 392,633 OF 1,017,547 SHARES · HELD BY HIS PARTNERSHIP (BPL)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 17,
+     "text": "In May, aged 34, he took control.",
+     "spoken": "In May, aged thirty-four, he took control.",
+     "hero": "1F: MAY 1965 · CONTROL tag on 'control', AGED 34 on 'thirty-four'",
+     "typed": "MAY 1965 · CONTROL · AGED 34",
+     "gap_after": 0.8
+    },
+    {
+     "id": 18,
+     "text": "More than a quarter of his partnership's money was now in a terrible business.",
+     "spoken": "More than a quarter of his partnership's money was now in a terrible business.",
+     "hero": "1F: a quarter ring sweeps on 'quarter', 25%+ / OF BPL'S CAPITAL, IN BERKSHIRE",
+     "typed": "25%+ · OF BPL'S · CAPITAL, IN · BERKSHIRE",
+     "gap_after": 0.8
+    },
+    {
+     "id": 19,
+     "text": "In his words: I became the dog who caught the car.",
+     "spoken": "In his words: I became the dog who caught the car.",
+     "hero": "1F: a typed slip, 'I became the dog who caught the car.' highlighted on 'dog'",
+     "typed": "2014 LETTER · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 20,
+     "text": "He had caught the car. Now he had to drive it.",
+     "spoken": "He had caught the car. Now he had to drive it.",
+     "hero": "1F: the cobalt arrow out right along the storey on 'drive', the loom sinks back; then scene.py's turn: the payoff brushed onto U1, the climb to J2 (II THE ENGINE), its numeral repainted cobalt",
+     "typed": "(U1: I · THE CIGAR BUTT · MAY 1965: CONTROL OF A DYING MILL, AGED 34 · MORE THAN 25% OF HIS PARTNERSHIP'S MONEY IN IT)",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_engine",
+   "lines": [
+    {
+     "id": 21,
+     "text": "For eighteen years after 1966, he struggled with the textile business.",
+     "spoken": "For eighteen years after nineteen sixty-six, he struggled with the textile business.",
+     "hero": "PLAN 2A: the textile years after 1966: 18 YEARS of struggle (stage 2)",
+     "typed": "1966-1984 · 18 YEARS",
+     "gap_after": 0.8
+    },
+    {
+     "id": 22,
+     "text": "Sixty years on, he called taking control a mistake, his mistake, one that plagued Berkshire for two decades.",
+     "spoken": "Sixty years on, he called taking control a mistake, his mistake, one that plagued Berkshire for two decades.",
+     "hero": "PLAN 2B: the 2024 letter page, 'That move was a mistake – my mistake – ...' highlighted",
+     "typed": "BERKSHIRE HATHAWAY 2024 LETTER · RECREATION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 23,
+     "text": "He even put a price on it: about $200 billion.",
+     "spoken": "He even put a price on it: about two hundred billion dollars.",
+     "hero": "PLAN 2B: $200 BILLION lands, CNBC · 18 OCT 2010, HIS 2010 WHAT-IF",
+     "typed": "$200 BILLION · CNBC, SQUAWK BOX · 18 OCT 2010 · HIS WHAT-IF, NOT AN ACCOUNTING LOSS",
+     "gap_after": 0.7
+    },
+    {
+     "id": 24,
+     "text": "His reasoning: with that money in insurance from the start, Berkshire would be worth twice as much.",
+     "spoken": "His reasoning: with that money in insurance from the start, Berkshire would be worth twice as much.",
+     "hero": "PLAN 2B: TWICE AS MUCH: two bars (Berkshire then vs twice it), labelled what-if",
+     "typed": "WORTH TWICE AS MUCH? · HIS ESTIMATE",
+     "gap_after": 0.9
+    },
+    {
+     "id": 25,
+     "text": "In 1967, Berkshire bought an insurer, National Indemnity, for $8.6 million.",
+     "spoken": "In nineteen sixty-seven, Berkshire bought an insurer, National Indemnity, for eight point six million dollars.",
+     "hero": "PLAN 2C: NATIONAL INDEMNITY · $8.6 MILLION · 1967",
+     "typed": "NATIONAL INDEMNITY · 1967 · $8.6 MILLION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 26,
+     "text": "The deal took fifteen minutes. The contract ran a page and a half. Neither side used a lawyer.",
+     "spoken": "The deal took fifteen minutes. The contract ran a page and a half. Neither side used a lawyer.",
+     "hero": "PLAN 2C: 15 MINUTES dial; a 1½-page contract (grey rows only, RECREATION); NO LAWYERS",
+     "typed": "15 MINUTES · 1½ PAGES · NO LAWYERS",
+     "gap_after": 0.9
+    },
+    {
+     "id": 27,
+     "text": "Insurance came with something the mill never had: float.",
+     "spoken": "Insurance came with something the mill never had: float.",
+     "hero": "PLAN 2D: FLOAT (the sky's first grey on 'float')",
+     "typed": "FLOAT",
+     "gap_after": 0.9
+    },
+    {
+     "id": 28,
+     "text": "Customers pay premiums up front. Claims get paid later.",
+     "spoken": "Customers pay premiums up front. Claims get paid later.",
+     "hero": "PLAN 2D: PREMIUMS IN NOW -> CLAIMS PAID LATER (an illustration: a millpond filled at the top, drawn off later)",
+     "typed": "PREMIUMS · NOW · CLAIMS · LATER · ILLUSTRATION",
+     "gap_after": 0.6
+    },
+    {
+     "id": 29,
+     "text": "In between, the insurer holds the money, and invests it.",
+     "spoken": "In between, the insurer holds the money, and invests it.",
+     "hero": "PLAN 2D: the money held in between, INVESTED",
+     "typed": "HELD · INVESTED",
+     "gap_after": 0.7
+    },
+    {
+     "id": 30,
+     "text": "In his words: money we hold and can invest, but that does not belong to us.",
+     "spoken": "In his words: money we hold and can invest, but that does not belong to us.",
+     "hero": "PLAN 2D: the 2021 letter page, 'money we hold and can invest but that does not belong to us' highlighted",
+     "typed": "BERKSHIRE HATHAWAY 2021 LETTER · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 31,
+     "text": "That first year, Berkshire's float was $19 million.",
+     "spoken": "That first year, Berkshire's float was nineteen million dollars.",
+     "hero": "PLAN 2E: ONE BOBBIN = $1 BILLION: $19 MILLION (1967) = one wrap of thread, ringed, a loupe",
+     "typed": "ONE BOBBIN = $1 BILLION · 1967 · $19 MILLION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 32,
+     "text": "By 1970, it had doubled, to $39 million.",
+     "spoken": "By nineteen seventy, it had doubled, to thirty-nine million dollars.",
+     "hero": "PLAN 2E: $39 MILLION (1970), x2",
+     "typed": "1970 · $39 MILLION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 33,
+     "text": "The mill kept struggling. But now he had other people's money to invest. What would he buy?",
+     "spoken": "The mill kept struggling. But now he had other people's money to invest. What would he buy?",
+     "hero": "PLAN 2F: WHAT WOULD HE BUY? a ? plate; the cobalt arrow out left; the turn (U2, J3)",
+     "typed": "?",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_first_buys",
+   "lines": [
+    {
+     "id": 34,
+     "text": "In 1972, Buffett and Charlie Munger bought See's Candies for $25 million.",
+     "spoken": "In nineteen seventy-two, Buffett and Charlie Munger bought See's Candies for twenty-five million dollars.",
+     "hero": "PLAN 3A: SEE'S CANDIES · 1972 · $25 MILLION; BOUGHT THROUGH BLUE CHIP STAMPS",
+     "typed": "SEE'S CANDIES · 1972 · $25 MILLION · THROUGH BLUE CHIP STAMPS, LATER MERGED INTO BERKSHIRE",
+     "gap_after": 0.7
+    },
+    {
+     "id": 35,
+     "text": "Over the next four decades, it earned $1.9 billion before tax.",
+     "spoken": "Over the next four decades, it earned one point nine billion dollars before tax.",
+     "hero": "PLAN 3B: $1.9 BILLION PRE-TAX, 1972-2014, on one scale with the price",
+     "typed": "$1.9 BILLION · PRE-TAX · 1972-2014",
+     "gap_after": 0.7
+    },
+    {
+     "id": 36,
+     "text": "Growth took just $40 million of new money. The earnings: seventy-six times the price.",
+     "spoken": "Growth took just forty million dollars of new money. The earnings: seventy-six times the price.",
+     "hero": "PLAN 3B: $40 MILLION ADDED; 76×",
+     "typed": "$40 MILLION ADDED · 76×",
+     "gap_after": 0.8
+    },
+    {
+     "id": 37,
+     "text": "Those profits helped buy other businesses. In his words: envision rabbits breeding.",
+     "spoken": "Those profits helped buy other businesses. In his words: envision rabbits breeding.",
+     "hero": "PLAN 3B: the 2014 letter slip '(Envision rabbits breeding.)' highlighted",
+     "typed": "2014 LETTER · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 38,
+     "text": "Then GEICO, an insurance company he had once put most of his own net worth into.",
+     "spoken": "Then Geico, an insurance company he had once put most of his own net worth into.",
+     "hero": "PLAN 3C: GEICO · 1951: MORE THAN 65% OF HIS NET WORTH",
+     "typed": "GEICO · 1951 · MORE THAN 65% OF HIS NET WORTH",
+     "gap_after": 0.7
+    },
+    {
+     "id": 39,
+     "text": "From 1976, Berkshire bought in. By 1980, it owned a third of GEICO, for $45.7 million.",
+     "spoken": "From nineteen seventy-six, Berkshire bought in. By nineteen eighty, it owned a third of Geico, for forty-five point seven million dollars.",
+     "hero": "PLAN 3C: 1976 BERKSHIRE BUYS IN; 1980 33.3% FOR $45.7 MILLION",
+     "typed": "1976 · 1980 · 33.3% · $45.7 MILLION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 40,
+     "text": "By then, the float had grown to $237 million.",
+     "spoken": "By then, the float had grown to two hundred thirty-seven million dollars.",
+     "hero": "PLAN 3D: the float in bobbins, $237 MILLION (1980)",
+     "typed": "FLOAT · 1980 · $237 MILLION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 41,
+     "text": "In 1985, he finally closed the textile business. The looms went quiet.",
+     "spoken": "In nineteen eighty-five, he finally closed the textile business. The looms went quiet.",
+     "hero": "PLAN 3D: 1985 TEXTILES CLOSED: the storey's floor machines go still",
+     "typed": "1985 · TEXTILES CLOSED",
+     "gap_after": 1.0
+    },
+    {
+     "id": 42,
+     "text": "In 1986, a man with no insurance experience joined: Ajit Jain, born and raised in India.",
+     "spoken": "In nineteen eighty-six, a man with no insurance experience joined: Ajit Jain, born and raised in India.",
+     "hero": "PLAN 3E: 1986 AJIT JAIN · BORN AND RAISED IN INDIA · NO INSURANCE EXPERIENCE",
+     "typed": "1986 · AJIT JAIN · INDIA · NEW TO INSURANCE",
+     "gap_after": 0.7
+    },
+    {
+     "id": 43,
+     "text": "Buffett later wrote: if you could swap me for him, don't hesitate. Make the trade!",
+     "spoken": "Buffett later wrote: if you could swap me for him, don't hesitate. Make the trade!",
+     "hero": "PLAN 3E: the 2016 letter slip with 'Make the trade!' highlighted",
+     "typed": "2016 LETTER · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 44,
+     "text": "From 1988, Berkshire bought Coca-Cola for $1.3 billion. Its yearly dividend now repays about 63% of that.",
+     "spoken": "From nineteen eighty-eight, Berkshire bought Coca-Cola for one point three billion dollars. Its yearly dividend now repays about sixty-three percent of that.",
+     "hero": "PLAN 3F: COCA-COLA (callback): $1.3 BILLION (1988-1994), $816 MILLION IN 2025 = 63% OF THE COST",
+     "typed": "COCA-COLA · 1988-1994 · $1.3 BILLION · $816 MILLION IN 2025 · 63% OF THE COST",
+     "gap_after": 0.8
+    },
+    {
+     "id": 45,
+     "text": "By 1990, the float passed $1.6 billion. And the buys were about to get much bigger.",
+     "spoken": "By nineteen ninety, the float passed one point six billion dollars. And the buys were about to get much bigger.",
+     "hero": "PLAN 3F: float passes $1.6 BILLION (1990); arrow out right; the turn (U3, J4)",
+     "typed": "FLOAT · 1990 · $1.6 BILLION",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_big_buys",
+   "lines": [
+    {
+     "id": 46,
+     "text": "In 1995, Berkshire agreed to pay $2.3 billion for the half of GEICO it didn't own.",
+     "spoken": "In nineteen ninety-five, Berkshire agreed to pay two point three billion dollars for the half of Geico it didn't own.",
+     "hero": "PLAN 4A: GEICO: $2.3 BILLION FOR THE OTHER HALF; WHOLLY OWNED 2 JAN 1996",
+     "typed": "GEICO · 1995 · $2.3 BILLION · WHOLLY OWNED 2 JAN 1996",
+     "gap_after": 0.8
+    },
+    {
+     "id": 47,
+     "text": "By 2000, float had reached $27.9 billion.",
+     "spoken": "By two thousand, float had reached twenty-seven point nine billion dollars.",
+     "hero": "PLAN 4B: float $27.9 BILLION (2000) = 27.9 bobbins",
+     "typed": "FLOAT · 2000 · $27.9 BILLION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 48,
+     "text": "In December 2007, he made a bet with a firm called Protégé Partners.",
+     "spoken": "In December two thousand seven, he made a bet with a firm called Protégé Partners.",
+     "hero": "PLAN 4C: THE BET · 19 DEC 2007 · PROTÉGÉ PARTNERS",
+     "typed": "THE BET · 19 DEC 2007 · PROTÉGÉ PARTNERS",
+     "gap_after": 0.7
+    },
+    {
+     "id": 49,
+     "text": "For ten years: a plain S&P 500 index fund, against five funds of hedge funds.",
+     "spoken": "For ten years: a plain S and P five hundred index fund, against five funds of hedge funds.",
+     "hero": "PLAN 4C: two empty racks: S&P 500 INDEX FUND vs FIVE FUNDS OF HEDGE FUNDS, 2008-2017 (open loop B, paid off in VI)",
+     "typed": "2008-2017 · INDEX FUND (S&P 500) · 5 FUNDS-OF-FUNDS (200+ HEDGE FUNDS)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 50,
+     "text": "The prize: a million dollars, for the winner's charity.",
+     "spoken": "The prize: a million dollars, for the winner's charity.",
+     "hero": "PLAN 4C: $1,000,000 FOR CHARITY",
+     "typed": "$1,000,000 · FOR CHARITY",
+     "gap_after": 0.9
+    },
+    {
+     "id": 51,
+     "text": "In 2008, as the S&P 500 fell 37%, Berkshire's shares fell nearly a third.",
+     "spoken": "In two thousand eight, as the S and P five hundred fell thirty-seven percent, Berkshire's shares fell nearly a third.",
+     "hero": "PLAN 4D: 2008: −31.8% vs −37.0%; P04 the NYSE floor",
+     "typed": "2008 · −31.8% · S&P 500 −37.0%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 52,
+     "text": "In 2009, Berkshire agreed to buy the rest of the railroad BNSF.",
+     "spoken": "In two thousand nine, Berkshire agreed to buy the rest of the railroad BNSF.",
+     "hero": "PLAN 4E: BNSF · 3 NOV 2009 · THE REST OF THE RAILROAD (77.4%)",
+     "typed": "BNSF · 3 NOV 2009 · 77.4% · $100 A SHARE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 53,
+     "text": "About $44 billion, debt included: the biggest deal in its history.",
+     "spoken": "About forty-four billion dollars, debt included: the biggest deal in its history.",
+     "hero": "PLAN 4E: ABOUT $44 BILLION INCL. $10 BILLION OF DEBT = 44 bobbins",
+     "typed": "≈ $44 BILLION · INCL. $10 BILLION DEBT · ONE BOBBIN = $1 BILLION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 54,
+     "text": "He called it an all-in wager on the economic future of the United States.",
+     "spoken": "He called it an all-in wager on the economic future of the United States.",
+     "hero": "PLAN 4E: the release's words on a page (RECREATION), highlighted",
+     "typed": "BERKSHIRE HATHAWAY RELEASE · 3 NOV 2009 · RECREATION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 55,
+     "text": "Today the railroad pays Berkshire about $4 billion a year in dividends.",
+     "spoken": "Today the railroad pays Berkshire about four billion dollars a year in dividends.",
+     "hero": "PLAN 4E: $4.4 BILLION IN 2025 · 5-YEAR AVERAGE $4.1 BILLION",
+     "typed": "$4.4 BILLION IN 2025 · 5-YEAR AVERAGE $4.1 BILLION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 56,
+     "text": "In late 2016, Berkshire started buying Apple.",
+     "spoken": "In late twenty sixteen, Berkshire started buying Apple.",
+     "hero": "PLAN 4F: APPLE · LATE 2016; P03",
+     "typed": "APPLE · LATE 2016",
+     "gap_after": 0.6
+    },
+    {
+     "id": 57,
+     "text": "By 2018, it owned more than a billion shares, for about $36 billion.",
+     "spoken": "By twenty eighteen, it owned more than a billion shares, for about thirty-six billion dollars.",
+     "hero": "PLAN 4F: OVER 1 BILLION SHARES (SPLIT-ADJUSTED) · COST ≈ $36 BILLION (END-2018) = 36 bobbins",
+     "typed": "1 BILLION+ SHARES · ≈ $36 BILLION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 58,
+     "text": "That year, float stood at $123 billion. The old mill had become a machine.",
+     "spoken": "That year, float stood at one hundred twenty-three billion dollars. The old mill had become a machine.",
+     "hero": "PLAN 4F: float $123 BILLION (2018) = 123 bobbins; the shaft at full speed; arrow out left; the turn (U4, J5)",
+     "typed": "FLOAT · 2018 · $123 BILLION",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_scoreboard",
+   "lines": [
+    {
+     "id": 59,
+     "text": "By the end of 2023, the Apple shares were worth $174 billion: almost five times their cost.",
+     "spoken": "By the end of twenty twenty-three, the Apple shares were worth one hundred seventy-four billion dollars: almost five times their cost.",
+     "hero": "PLAN 5A: APPLE $174.3 BILLION (END-2023), ≈ 4.8×",
+     "typed": "APPLE · END-2023 · $174.3 BILLION · ≈ 4.8× THE END-2018 COST",
+     "gap_after": 0.8
+    },
+    {
+     "id": 60,
+     "text": "Then, within a year, Berkshire sold about two-thirds of them.",
+     "spoken": "Then, within a year, Berkshire sold about two-thirds of them.",
+     "hero": "PLAN 5A: 13F: 915.6M -> 300M SHARES (SEP 2023 -> SEP 2024): bobbins unwinding",
+     "typed": "SEC 13F · 915.6 MILLION · 300 MILLION · −67%",
+     "gap_after": 0.7
+    },
+    {
+     "id": 61,
+     "text": "In August 2024, it became the first US company outside tech to close above $1 trillion in market value.",
+     "spoken": "In August twenty twenty-four, it became the first American company outside tech to close above one trillion dollars in market value.",
+     "hero": "PLAN 5B: 28 AUG 2024 · $1 TRILLION · FIRST OUTSIDE TECH",
+     "typed": "28 AUG 2024 · $1 TRILLION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 62,
+     "text": "That year, it paid $26.8 billion in US income tax.",
+     "spoken": "That year, it paid twenty-six point eight billion dollars in American income tax.",
+     "hero": "PLAN 5C: 1C's tax plate returns: 2024 $26.8 BILLION (26.8 bobbins); P05",
+     "typed": "INCOME TAX · 2024 · $26.8 BILLION · ABOUT 5% OF ALL US CORPORATE TAX",
+     "gap_after": 0.7
+    },
+    {
+     "id": 63,
+     "text": "More than the US government had ever received from any company.",
+     "spoken": "More than the American government had ever received from any company.",
+     "hero": "PLAN 5C: A US RECORD FOR ANY COMPANY",
+     "typed": "A RECORD",
+     "gap_after": 0.7
+    },
+    {
+     "id": 64,
+     "text": "A million-dollar check every twenty minutes, all year, would still have fallen short.",
+     "spoken": "A million-dollar check every twenty minutes, all year, would still have fallen short.",
+     "hero": "PLAN 5C: 26,352 CHECKS OF $1 MILLION = $26.35 BILLION: STILL SHORT",
+     "typed": "26,352 × $1 MILLION · STILL SHORT",
+     "gap_after": 0.8
+    },
+    {
+     "id": 65,
+     "text": "When he took over, the mill hadn't paid a dime of income tax.",
+     "spoken": "When he took over, the mill hadn't paid a dime of income tax.",
+     "hero": "PLAN 5C: 1965 $0 (the loop closed)",
+     "typed": "1965 · $0",
+     "gap_after": 1.0
+    },
+    {
+     "id": 66,
+     "text": "In May 2025, he said he would recommend Greg Abel to succeed him. Abel took over on 1 January 2026.",
+     "spoken": "In May twenty twenty-five, he said he would recommend Greg Abel to succeed him. Abel took over on the first of January, twenty twenty-six.",
+     "hero": "PLAN 5D: 3-4 MAY 2025 -> 1 JAN 2026 GREG ABEL CEO",
+     "typed": "4 MAY 2025 · 1 JAN 2026 · GREG ABEL, CEO",
+     "gap_after": 0.8
+    },
+    {
+     "id": 67,
+     "text": "His first letter carried Berkshire's own scoreboard, sixty-one years long.",
+     "spoken": "His first letter carried Berkshire's own scoreboard, sixty-one years long.",
+     "hero": "PLAN 5E: THE SCOREBOARD: 61 yearly bars from Berkshire's table",
+     "typed": "BERKSHIRE'S OWN TABLE · 1965-2025 · BERKSHIRE HATHAWAY 2025 LETTER (GREG ABEL) · 28 FEB 2026",
+     "gap_after": 0.7
+    },
+    {
+     "id": 68,
+     "text": "Across those years, Berkshire's shares gained 19.7% a year.",
+     "spoken": "Across those years, Berkshire's shares gained nineteen point seven percent a year.",
+     "hero": "PLAN 5E: 19.7% lands on 'nineteen point seven'",
+     "typed": "19.7% · BERKSHIRE, PER SHARE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 69,
+     "text": "The S&P 500, with dividends: 10.5%.",
+     "spoken": "The S and P five hundred, with dividends: ten point five percent.",
+     "hero": "PLAN 5E: 10.5% (S&P 500 WITH DIVIDENDS)",
+     "typed": "10.5%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 70,
+     "text": "Overall: about six million percent, against forty-six thousand.",
+     "spoken": "Overall: about six million percent, against forty-six thousand.",
+     "hero": "PLAN 5E: 6,099,294% vs 46,061%",
+     "typed": "6,099,294% · 46,061%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 71,
+     "text": "On that table, $1,000 at the start became about $61 million. In the index, about $462,000.",
+     "spoken": "On that table, a thousand dollars at the start became about sixty-one million. In the index, about four hundred sixty-two thousand.",
+     "hero": "PLAN 5E: $1,000 -> ≈ $61 MILLION vs ≈ $462,000, one scale (COMPUTED FROM BERKSHIRE'S TABLE)",
+     "typed": "$1,000 · ≈ $61 MILLION · ≈ $462,000 · COMPUTED FROM BERKSHIRE'S TABLE",
+     "gap_after": 0.9
+    },
+    {
+     "id": 72,
+     "text": "But not every year: it beat the index in forty of sixty-one, and once fell by almost half.",
+     "spoken": "But not every year: it beat the index in forty of sixty-one, and once fell by almost half.",
+     "hero": "PLAN 5E: 40 OF 61 YEARS AHEAD; −48.7% (1974), −31.8% (2008) marked",
+     "typed": "40 OF 61 · −48.7% (1974) · −31.8% (2008)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 73,
+     "text": "The stock he first bought at $7.50 now trades above $860,000 a share.",
+     "spoken": "The stock he first bought at seven dollars fifty now trades above eight hundred sixty thousand dollars a share.",
+     "hero": "PLAN 5F: $7.50 (DEC 1962) vs $863,236.63 (CLOSE 18 DEC 2026), ×115,098, a log ladder or pull-back",
+     "typed": "$7.50 · DEC 1962 · $863,236.63 · CLASS A CLOSE, 18 DEC 2026 · ×115,098",
+     "gap_after": 0.9
+    },
+    {
+     "id": 74,
+     "text": "In September 2026, he became Chairman Emeritus. His son Howard became chairman.",
+     "spoken": "In September twenty twenty-six, he became Chairman Emeritus. His son Howard became chairman.",
+     "hero": "PLAN 5F: 18 SEP 2026 · CHAIRMAN EMERITUS · HOWARD G. BUFFETT, CHAIRMAN",
+     "typed": "18 SEP 2026 · CHAIRMAN EMERITUS · HOWARD G. BUFFETT",
+     "gap_after": 0.8
+    },
+    {
+     "id": 75,
+     "text": "Warren Buffett died on 1 December 2026. He was 96.",
+     "spoken": "Warren Buffett died on the first of December, twenty twenty-six. He was ninety-six.",
+     "hero": "PLAN 5F: plain type only: 1 DEC 2026 · AGED 96, the release as source; no portrait cue, no darkening; arrow out right; the turn (U5, J6)",
+     "typed": "1 DEC 2026 · AGED 96 · BERKSHIRE HATHAWAY RELEASE · 1 DEC 2026",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_what_to_copy",
+   "lines": [
+    {
+     "id": 76,
+     "text": "So what can an ordinary investor honestly take from this?",
+     "spoken": "So what can an ordinary investor honestly take from this?",
+     "hero": "PLAN 6A: the question; the top floor in full morning light",
+     "typed": "(VI · WHAT TO COPY)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 77,
+     "text": "Not the float. Not $44 billion deals. Not a sixty-year head start.",
+     "spoken": "Not the float. Not forty-four billion dollar deals. Not a sixty-year head start.",
+     "hero": "PLAN 6A: three tapes struck through: THE FLOAT · $44 BILLION DEALS · A 60-YEAR HEAD START",
+     "typed": "FLOAT · $44 BILLION · 60-YEAR HEAD START",
+     "gap_after": 0.8
+    },
+    {
+     "id": 78,
+     "text": "Berkshire made about 28% a year in its first thirty years on the table. About 11% in the last thirty.",
+     "spoken": "Berkshire made about twenty-eight percent a year in its first thirty years on the table. About eleven percent in the last thirty.",
+     "hero": "PLAN 6B: FIRST 30 TABLE YEARS ≈ 28% · LAST 30 ≈ 11%",
+     "typed": "1965-1994 · ≈ 28% · 1996-2025 · ≈ 11%",
+     "gap_after": 0.7
+    },
+    {
+     "id": 79,
+     "text": "The index managed about 10% in both.",
+     "spoken": "The index managed about ten percent in both.",
+     "hero": "PLAN 6B: S&P 500 ≈ 10% in both",
+     "typed": "≈ 10% · ≈ 10%",
+     "gap_after": 0.7
+    },
+    {
+     "id": 80,
+     "text": "Over the last ten years of the table, the index actually won: 14.8% a year against 14.3%.",
+     "spoken": "Over the last ten years of the table, the index actually won: fourteen point eight percent a year against fourteen point three.",
+     "hero": "PLAN 6B: 2016-2025: 14.8% vs 14.3%, THE INDEX WON",
+     "typed": "2016-2025 · 14.8% · 14.3%",
+     "gap_after": 0.8
+    },
+    {
+     "id": 81,
+     "text": "He said it himself: our size takes its toll.",
+     "spoken": "He said it himself: our size takes its toll.",
+     "hero": "PLAN 6B: the Nov 2025 letter slip 'our size takes its toll' highlighted",
+     "typed": "10 NOV 2025 · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 82,
+     "text": "His own will said what he wanted for his wife's money.",
+     "spoken": "His own will said what he wanted for his wife's money.",
+     "hero": "PLAN 6C: his will (2013 letter page, no fund brand)",
+     "typed": "BERKSHIRE HATHAWAY 2013 LETTER · RECREATION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 83,
+     "text": "Ninety percent in a very low-cost S&P 500 index fund. Ten percent in short-term government bonds.",
+     "spoken": "Ninety percent in a very low-cost S and P five hundred index fund. Ten percent in short-term government bonds.",
+     "hero": "PLAN 6C: the 90 / 10 split bar, highlighted on the page",
+     "typed": "90% · 10%",
+     "gap_after": 0.9
+    },
+    {
+     "id": 84,
+     "text": "And the bet? Over ten years, the index fund gained 125.8%.",
+     "spoken": "And the bet? Over ten years, the index fund gained one hundred twenty-five point eight percent.",
+     "hero": "PLAN 6D: the racks of 4C fill: INDEX FUND +125.8% ($1M -> $2.26M)",
+     "typed": "+125.8% · $2.26 MILLION",
+     "gap_after": 0.7
+    },
+    {
+     "id": 85,
+     "text": "The five funds of hedge funds averaged 36.3%.",
+     "spoken": "The five funds of hedge funds averaged thirty-six point three percent.",
+     "hero": "PLAN 6D: FUNDS-OF-FUNDS AVERAGE +36.3% (COMPUTED), one scale",
+     "typed": "+36.3% · AVERAGE OF FIVE · COMPUTED",
+     "gap_after": 0.7
+    },
+    {
+     "id": 86,
+     "text": "His verdict: performance comes, performance goes. Fees never falter.",
+     "spoken": "His verdict: performance comes, performance goes. Fees never falter.",
+     "hero": "PLAN 6D: FEES ≈ 2.5% A YEAR; the 2017 letter page highlighted",
+     "typed": "FEES ≈ 2.5% A YEAR · BERKSHIRE HATHAWAY 2017 LETTER · RECREATION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 87,
+     "text": "His charity, Girls Inc. of Omaha, received more than $2.2 million.",
+     "spoken": "His charity, Girls Inc. of Omaha, received more than two point two million dollars.",
+     "hero": "PLAN 6D: GIRLS INC. OF OMAHA: $2,222,279; P02",
+     "typed": "$2,222,279",
+     "gap_after": 0.9
+    },
+    {
+     "id": 88,
+     "text": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
+     "spoken": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
+     "hero": "PLAN 6E: LOW COSTS · WHAT YOU UNDERSTAND · PATIENCE",
+     "typed": "LOW COSTS · CIRCLE OF COMPETENCE · PATIENCE",
+     "gap_after": 0.7
+    },
+    {
+     "id": 89,
+     "text": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+     "spoken": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+     "hero": "PLAN 6E: the 1996 letter page (ten years / ten minutes) highlighted",
+     "typed": "BERKSHIRE HATHAWAY 1996 LETTER · RECREATION",
+     "gap_after": 0.8
+    },
+    {
+     "id": 90,
+     "text": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
+     "spoken": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
+     "hero": "PLAN 6E: the 1986 letter page (fearful / greedy) highlighted",
+     "typed": "BERKSHIRE HATHAWAY 1986 LETTER · RECREATION",
+     "gap_after": 0.9
+    },
+    {
+     "id": 91,
+     "text": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
+     "spoken": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
+     "hero": "PLAN 6F: PAST RESULTS ... / FOR EDUCATION ONLY ... on screen; line 91's 3.6 s gap: the lift-off",
+     "typed": "PAST RESULTS DO NOT PREDICT FUTURE RETURNS · NOT A RECOMMENDATION TO BUY ANY SHARE · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH BERKSHIRE HATHAWAY",
+     "gap_after": 3.6
+    },
+    {
+     "id": 92,
+     "text": "It began with a quarrel over 12.5 cents.",
+     "spoken": "It began with a quarrel over twelve and a half cents.",
+     "hero": "FINALE: the whole mill in the morning (6-54 % across; the right 40 % free for the end screen); 1A's 12.5¢ as a small cobalt plate",
+     "typed": "12.5¢",
+     "gap_after": 0.7
+    },
+    {
+     "id": 93,
+     "text": "For most people, his own advice was simpler: a low-cost index fund, and time.",
+     "spoken": "For most people, his own advice was simpler: a low-cost index fund, and time.",
+     "hero": "FINALE: the whole mill, every shaft running; ends on 'time'",
+     "typed": "(the legend plate)",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW TOPIC, NO NEW RESEARCH: every fact, figure, date and quote comes from pipeline/specs/L031_buffett_research.py and pipeline/specs/L031_buffett_sources.md (researched 28 Dec 2026; READ = opened that day, SECOND = seen second-hand, DERIVED = computed there). Its constants, derived values and asserts are copied verbatim into facts.py (the MODEL BLOCK, research lines 188-680); every spoken and on-screen figure is computed and asserted in facts.py's FILM BLOCK (python3 films/L031_buffett/facts.py).",
+  "CARE: Warren Buffett died on 1 Dec 2026, aged 96 (Berkshire release 1 Dec 2026, https://www.berkshirehathaway.com/news/dec0126.pdf; CNBC 1 Dec 2026, https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html). Past tense throughout; stated once, plainly, at line 75 (the succession); never in the hook, title or thumbnail; no cause (none disclosed), no eulogy, nothing on the estate or the stock.",
+  "HONESTY: quotes only as the research file gives them, with year and source on screen; 'Rule No. 1: never lose money' NOT used (no primary text); fear/greed in the 1986 letter's wording (line 90), not the 2008 op-ed's. The $12.375 / $18.50 1964-65 prices are DERIVED and not used. The record is Berkshire's own table. $1,000 -> $61M / $462K, the sub-period CAGRs and the funds' 36.3% average are COMPUTED from the letters' tables. Market value and price are dated closes (18 Dec 2026). '$200 billion' is his 2010 what-if.",
+  "Lines 1-4 [BRK-2014] 2014 letter, signed 27 Feb 2015, https://www.berkshirehathaway.com/letters/2014ltr.pdf (READ): Stanton's tender letter of 6 May 1964 offered to buy shares 'for $11.375 per share'; Buffett had answered '$11.50' to Stanton's question and Stanton said 'Fine, we have a deal'; 'offering an eighth of a point less'; 'I bristled at Stanton's behavior and didn't tender.' 11.50 - 11.375 = 0.125 = 12.5 cents (asserted). BPL owned about 7% of 1,583,680 shares. 'He bought control instead': BPL kept buying and took control in early May 1965 (lines 16-17).",
+  "Line 5 [CNBC10] CNBC Squawk Box transcript, 18 Oct 2010, https://www.cnbc.com/id/39724884 (READ): 'The dumbest stock I ever bought was, drum roll here, Berkshire Hathaway.' (stutters removed; the screen shows only the source).",
+  "Line 6 market value: 1,418,900 Class A equivalent shares at 30 Sep 2026 [BRK-Q3-26] x the 18 Dec 2026 Class A close $863,236.63 ([247W] 24/7 Wall St 21 Dec 2026 and stockanalysis.com, SECOND, two sources agree) = $1.2248 trillion -> 'about $1.2 trillion' (asserted 1.2T <= v < 1.25T); CNBC 1 Dec 2026 [CNBC26]: Berkshire 'closed Tuesday worth $1.2 trillion'. On screen AS OF 18 DEC 2026, COMPUTED.",
+  "Line 9 (open loop, paid off in chapter V): [BRK-2024] 2024 letter, 22 Feb 2025, https://www.berkshirehathaway.com/letters/2024ltr.pdf: 'In 1965, the company did not pay a dime of income tax'; in 2024 it paid $26.8B, 'far more in corporate income tax than the U.S. government had ever received from any company'; Abel's tribute (1 Dec 2026): 'the largest corporate tax bill in American history'.",
+  "Lines 10-12 [BRK-2014]: board minutes of July 29, 1954: 'The textile industry in New England started going out of business forty years ago.' (shown on a recreated page); 1955 merger: 'fourteen plants and 10,000 employees'; the next seven years an overall loss, net worth shrank 37% ('more than a third': 0.37 > 1/3, asserted), nine plants closed (14 - 9 = 5).",
+  "Lines 13-15 [BRK-2014]: 'I purchased BPL's first shares of Berkshire in December 1962'; 'The stock was then selling for $7.50, a wide discount from per-share working capital of $10.25 and book value of $20.20' (7.50 < 10.25 < 20.20 asserted); 'Buying the stock at that price was like picking up a discarded cigar butt that had one puff remaining in it.'; after not tendering: 'That was a monumentally stupid decision.' (the decision NOT to tender).",
+  "Lines 16-20 [BRK-2014]: 'By April 1965, BPL owned 392,633 shares (out of 1,017,547 then outstanding) and at an early-May board meeting we formally took control' (38.586% -> 38.6% on screen, 'nearly 39%' spoken: asserted < 39 and rounds to 39); aged 34 ([BRK-PR-0918-26] 'taking the reins at the age of 34'; born 30 Aug 1930); 'more than 25% of BPL's capital invested in a terrible business'; 'I became the dog who caught the car.'",
+  "Lines 21-24: [BRK-2014] 'During the 18 years following 1966, we struggled unremittingly with the textile business'; [BRK-2024] 'Sixty years ago, present management took control of Berkshire. That move was a mistake – my mistake – and one that plagued us for two decades.'; [CNBC10] 18 Oct 2010: 'This is $200 billion.', Berkshire 'would be worth twice as much' had the money gone into insurance (his what-if; not merged with the separate NICO-for-Berkshire '$100 billion or so').",
+  "Lines 25-33: [BRK-2014] NICO 'Early in 1967 ... $8.6 million', 'Fifteen minutes later, we had a deal', a '1 1/2-page' homemade contract, 'Neither side used a lawyer'; float: [BRK-2024] 'money-up-front, loss-payments-later', [BRK-2021] (26 Feb 2022, https://www.berkshirehathaway.com/letters/2021ltr.pdf) 'money we hold and can invest but that does not belong to us', float $19M 'when we entered the insurance business' (incl. a small life sum; P/C only $16M [BRK-2009]); [BRK-2014] float table 1970 $39M (39/19 = 2.05: 'doubled', asserted).",
+  "Lines 34-37: [BRK-2014] See's 1972: about $4M pre-tax on $8M net tangible assets, asked $30M, bought for $25M; 'To date, See's has earned $1.9 billion pre-tax, with its growth having required added investment of only $40 million.' (2014 - 1972 = 42 years: 'four decades'); 1.9B / 25M = 76 (asserted); '(Envision rabbits breeding.)' about See's cash helping Berkshire buy other businesses. Bought through Blue Chip Stamps (Buffett, Munger and Berkshire controlled it; later merged into Berkshire).",
+  "Lines 38-41: [BRK-1995] 1995 letter (1 Mar 1996, https://www.berkshirehathaway.com/letters/1995.html): 1951, more than 65% of his net worth in GEICO ('most of his own net worth'); Berkshire bought a large interest in the second half of 1976; 'By yearend 1980, we had put $45.7 million into GEICO and owned 33.3%' ('a third'); float 1980 $237M [BRK-2014]; 1985 'I finally threw in the towel and closed the operation.' [BRK-2014].",
+  "Lines 42-45: [BRK-2016] (25 Feb 2017) Ajit Jain joined 'on a Saturday in 1986' without 'a day's experience in the insurance business'; 'If there were ever to be another Ajit and you could swap me for him, don't hesitate. Make the trade!'; [BRK-PR-1110-25] 'born and raised in India'; Coca-Cola [BRK-2022] total cost $1.3B (purchase 1988-Aug 1994), [BRK-2025] 2025 dividends $816M on cost $1,299M = 62.8% -> 'about 63%' (asserted); float 1990 $1,632M ('passed $1.6 billion').",
+  "Lines 46-58: [BRK-1995] 1995 agreed to pay $2.3B for the half of GEICO not owned ([BRK-1996] wholly owned 2 Jan 1996); float 2000 $27,871M [BRK-2014]; [BRK-2017] (24 Feb 2018, https://www.berkshirehathaway.com/letters/2017ltr.pdf) the bet made 19 Dec 2007 with Protégé Partners, an S&P 500 index fund vs five funds-of-funds, 2008-2017, $1M to charity; table 2008 Berkshire −31.8%, S&P −37.0% ('nearly a third'); [BRK-BNSF] 3 Nov 2009 release, https://www.berkshirehathaway.com/news/nov0309.pdf: the 77.4% not owned, about $44B incl. $10B debt, 'the largest acquisition in Berkshire Hathaway history', 'an all-in wager on the economic future of the United States'; [BRK-2025] BNSF dividends $4.4B (2025), five-year average $4.1B ('about $4 billion a year'); [BRK-2020]/[BRK-2016] Apple from late 2016, more than one billion split-adjusted shares by early July 2018, cost $36,044M at end-2018 [BRK-2018]; float 2018 $123B [BRK-AR23].",
+  "Lines 59-66: Apple value $174.3B at end-2023 [BRK-AR23] = 4.84x the end-2018 cost ('almost five times', asserted 4.5-5); 13F (SEC EDGAR) 915,560,382 shares (30 Sep 2023) -> 300,000,000 (30 Sep 2024) = −67.2% ('about two-thirds'); [REU24] Reuters 28 Aug 2024 first close above $1 trillion, CNBC 28 Aug 2024 'the first U.S. company outside of tech'; [BRK-2024] $26.8B in 2024, about 5% of all US corporate tax, a $1M check every 20 minutes through 2024 = 26,352 checks = $26.35B, still short (asserted); 1965 no income tax; [BRK-PR-0505-25] 3 May 2025 he said he would recommend Greg Abel, 4 May board vote, Abel CEO from 1 Jan 2026.",
+  "Lines 67-73: [BRK-2025] 2025 letter by Greg Abel (28 Feb 2026, https://www.berkshirehathaway.com/letters/2025ltr.pdf): the table 1965-2025 (61 rows); 'Compounded Annual Gain - 1965-2025' 19.7% vs 10.5%; 'Overall Gain - 1964-2025' 6,099,294% vs 46,061% ('about six million', 'forty-six thousand', asserted); $1,000 x (1 + 60,992.94) = $60,993,940 vs $461,610 (COMPUTED, 'about $61 million' / 'about $462,000'); ahead in 40 of 61 years; worst −48.7% (1974); $7.50 (Dec 1962) -> $863,236.63 (18 Dec 2026 close; also the unresolved 24 Dec close is above $860,000): 'now trades above $860,000'.",
+  "Lines 74-75: [BRK-PR-0918-26] 18 Sep 2026: Chairman Emeritus, Howard G. Buffett Chairman (https://www.berkshirehathaway.com/news/sep1826.pdf); [BRK-PR-1201-26] 1 Dec 2026: 'passed away peacefully today at the age of 96' (plain statement only; no cause disclosed).",
+  "Lines 76-81: sub-periods computed from the table's yearly rows (research asserts): 1965-1994 28.0% vs 9.9%, 1996-2025 11.1% vs 10.4% ('about 28%', 'about 11%', 'about 10% in both'); 2016-2025 14.3% vs 14.8% (the index won; [REU26] Reuters 2 Jan 2026: the S&P 500 'outperformed ... over the last decade'); [BRK-PR-1110-25] 10 Nov 2025 (https://www.berkshirehathaway.com/news/nov1025.pdf): 'our size takes its toll'.",
+  "Lines 82-87: [BRK-2013] 2013 letter (28 Feb 2014, https://www.berkshirehathaway.com/letters/2013ltr.pdf), his will's instruction for his wife's trust: 'Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.' (the fund brand in the letter's parenthesis is left out); [BRK-2017] the bet: index fund +125.8% (8.5% a year) vs funds A-E +21.7 / +42.3 / +87.7 / +2.8 / +27.0% (average 36.3%, COMPUTED); fees 'averaging a staggering 2 1/2% of assets or so'; 'Performance comes, performance goes. Fees never falter.'; Girls Inc. of Omaha received $2,222,279.",
+  "Lines 88-91: circle of competence [BRK-1996] (28 Feb 1997, https://www.berkshirehathaway.com/letters/1996.html); 'If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.' [BRK-1996]; 'we simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.' [BRK-1986] (27 Feb 1987, https://www.berkshirehathaway.com/letters/1986.html; spoken as 'try to be fearful when others are greedy, and greedy only when others are fearful'). Line 91 is the film's own disclaimer.",
+  "Lines 92-93: the hook's 12.5 cents (line 3) and his index-fund advice (lines 82-83). Not used (LEFT_OUT and cuts): net worth at death, the estate, the cause, the 2008 op-ed wording, Rule No. 1, the NICO-for-Berkshire $100B, BPL returns, Kraft Heinz / Precision Castparts / OxyChem / Taylor Morrison, See's after 2014, Apple sale proceeds, the 1965 market value, the 99% pledge and giving (cut for length), the one 1967 dividend (cut for length), Waumbec 1975 (cut for length), the ₹ conversion.",
+  "CHRONOLOGY: the hook jumps (1964 -> Dec 2026); line 10 is the one bridge back ('Go back to 1954'); after it story time only moves forward, chapter by chapter (1954 ... 1965 | 1966 ... 1970 | 1972 ... 1990 | 1995 ... 2018 | 2023 ... 1 Dec 2026 | the lessons). Years that would step back are spoken without a year ('Sixty years on', 'Decades later', 'When he took over', 'now') and shown only on screen. make_beats.py: 0 warnings.",
+  "PRONUNCIATION TEST (Chatterbox + Whisper small.en / medium.en, beam 5, 28 Dec 2026, scratchpad/L031/name_test.py, names.txt, name_test.log): Buffett, Berkshire Hathaway, Seabury Stanton, Omaha, Charlie Munger, Greg Abel, float, See's Candies (medium right; small 'seized candies'), BNSF (plain and spelled both heard 'BNSF'), 'S and P five hundred' (heard S&P 500), Treasury bills, Protégé Partners: all right; 'GEICO' in capitals was spelled out ('GE Ico'), so spoken = 'Geico' (heard GEICO). Numbers are words in `spoken`; $11.50 / $11.375 are spoken in the eighths of the day ('eleven and a half', 'eleven and three-eighths')."
+ ]
+}
