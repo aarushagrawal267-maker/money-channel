@@ -1,0 +1,18 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "FBI IC3 2025 Annual Report, page 8, losses by crime type (Investment first)",
+   "kind": "doc",
+   "file": "P01_fbi_ic3_2025_report_p8_losses.jpg",
+   "asset": "fbi_ic3_2025_report_p8_losses",
+   "credit": "Federal Bureau of Investigation, Internet Crime Complaint Center (IC3)",
+   "license": "Public Domain",
+   "license_url": "https://www.usa.gov/government-works",
+   "source": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

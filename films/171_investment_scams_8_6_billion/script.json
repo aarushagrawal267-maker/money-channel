@@ -1,0 +1,153 @@
+{
+ "title": "Investment Scams: Americans Lost $8.6 Billion in 2025",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$8.6 billion.",
+     "spoken": "Eight point six billion dollars.",
+     "hero": "frame 0, THE WHARF AT NIGHT: wet grey dock planks under one sodium lamp, black water in the gaps; HOW DOES THE / TRAP WORK? in bone and rope yellow; $8.6 BILLION in buoy red (flares on 'Eight'); a green wire trap on the planks with gold coins piled inside, its funnel open",
+     "typed": "HOW DOES THE · TRAP WORK? · $8.6 · BILLION · LOST TO INVESTMENT SCAMS · REPORTED TO THE FBI · 2025",
+     "gap_after": 0.12
+    },
+    {
+     "id": 2,
+     "text": "That's what Americans reported losing to investment scams in 2025.",
+     "spoken": "That's what Americans reported losing to investment scams in twenty twenty-five.",
+     "hero": "down to the trap: coins slide down its funnel on 'losing' and land in the parlour; the trap tag reads 2025",
+     "typed": "",
+     "gap_after": 0.12
+    },
+    {
+     "id": 3,
+     "text": "No crime type in the FBI's report cost more.",
+     "spoken": "No crime type in the FBI's report cost more.",
+     "hero": "the yellow rope leads down to the real report page in a clear dry bag (FBI IC3 2025 annual report, p. 8, losses by crime type); a highlighter sweeps the first row, Investment $8,648,617,756, on 'cost more'; tag #1 CRIME TYPE BY LOSSES",
+     "typed": "THE FBI'S INTERNET CRIME REPORT · #1 CRIME TYPE BY LOSSES · FBI IC3 2025 ANNUAL REPORT, P. 8 · APR 2026 · U.S. GOVERNMENT WORK, PUBLIC DOMAIN",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_report",
+   "lines": [
+    {
+     "id": 4,
+     "text": "It logged over a million complaints and $20.9 billion in losses.",
+     "spoken": "It logged over a million complaints and twenty point nine billion dollars in losses.",
+     "hero": "TRUE SCALE: a panel of trap wire mesh, 1 square = $1 million, 20,877 squares (116 x 180) light up row by row; $20.9 BILLION on 'twenty'; 1,008,597 COMPLAINTS on 'million'",
+     "typed": "EVERY LOSS REPORTED TO THE FBI · 2025 · 1 SQUARE = $1 MILLION · $20.9 · BILLION · 1,008,597 COMPLAINTS · 20,877 SQUARES · FBI IC3 2025 ANNUAL REPORT, PP. 4, 8, 53 · APR 2026",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "Investment fraud alone was 41% of it.",
+     "spoken": "Investment fraud alone was forty-one percent of it.",
+     "hero": "8,649 of the squares are painted buoy red from the top on 'Investment'; 41% lands on 'forty-one'",
+     "typed": "41% · INVESTMENT FRAUD · 8,649 SQUARES",
+     "gap_after": 0.12
+    },
+    {
+     "id": 6,
+     "text": "Most of that, $7.2 billion, involved crypto.",
+     "spoken": "Most of that, seven point two billion, involved crypto.",
+     "hero": "7,228 of the red squares take a gold hatch; $7.2B INVOLVED CRYPTO on 'seven'",
+     "typed": "$7.2B · INVOLVED CRYPTO · 7,228 SQUARES",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_pattern",
+   "lines": [
+    {
+     "id": 7,
+     "text": "It usually starts with a friendly stranger online.",
+     "spoken": "It usually starts with a friendly stranger online.",
+     "hero": "whip right along the rope to a phone in a clear dry bag on a fish crate: chat bubbles arrive (grey rows, a smiling avatar); A FRIENDLY STRANGER, TEXT, SOCIAL MEDIA, DATING APP",
+     "typed": "A FRIENDLY · STRANGER · TEXT · SOCIAL MEDIA · DATING APP · THE PATTERN: FBI IC3 2025 REPORT, PP. 11–12 · FTC · ILLUSTRATION: NOT A REAL APP",
+     "gap_after": 0.12
+    },
+    {
+     "id": 8,
+     "text": "Then an app shows big profits.",
+     "spoken": "Then an app shows big profits.",
+     "hero": "the screen turns into a drawn trading app (no brand): a green line climbs, Profit bars rise; BIG 'PROFITS'; coins drop down the trap's funnel beside the phone",
+     "typed": "BIG “PROFITS” · Portfolio · Profit · Withdraw",
+     "gap_after": 0.12
+    },
+    {
+     "id": 9,
+     "text": "To withdraw, you're charged a fee. Then taxes.",
+     "spoken": "To withdraw, you're charged a fee. Then taxes.",
+     "hero": "Withdraw is tapped; a pop-up 'Pay withdrawal fee first', then 'Pay taxes first'; FEE and TAX tags clip onto the trap's door one after the other",
+     "typed": "A FEE. · THEN TAXES. · Pay withdrawal fee first · Pay taxes first · FEE · TAXES",
+     "gap_after": 0.12
+    },
+    {
+     "id": 10,
+     "text": "Then the money is gone.",
+     "spoken": "Then the money is gone.",
+     "hero": "the screen goes black, the coins in the trap fade away; THE MONEY IS GONE. in buoy red",
+     "typed": "THE MONEY · IS GONE.",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_flags",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Red flags: guaranteed high returns, pressure to act fast,",
+     "spoken": "Red flags: guaranteed high returns, pressure to act fast,",
+     "hero": "down the rope to three marker buoys with red flags on their poles, laid on the planks; each flag snaps up on its words: GUARANTEED HIGH RETURNS, PRESSURE TO ACT FAST",
+     "typed": "RED FLAGS · GUARANTEED · HIGH RETURNS · PRESSURE TO · ACT FAST · SEC INVESTOR.GOV CHECKLIST (2020) · FTC (MAY 2022)",
+     "gap_after": 0.12
+    },
+    {
+     "id": 12,
+     "text": "and payment in crypto or gift cards.",
+     "spoken": "and payment in crypto or gift cards.",
+     "hero": "the third flag: PAY IN CRYPTO OR BY GIFT CARD",
+     "typed": "PAY IN CRYPTO · OR BY GIFT CARD",
+     "gap_after": 0.15
+    },
+    {
+     "id": 13,
+     "text": "If you can't withdraw it, it was never yours.",
+     "spoken": "If you can't withdraw it, it was never yours.",
+     "hero": "the lesson painted on the planks in white deck paint: CAN'T / CASH OUT? / IT'S NOT / YOUR MONEY. (the spoken line is in the captions)",
+     "typed": "THE LESSON · CAN'T · CASH OUT? · IT'S NOT · YOUR MONEY.",
+     "gap_after": 0.15
+    },
+    {
+     "id": 14,
+     "text": "In one year, that trap took...",
+     "spoken": "In one year, that trap took",
+     "hero": "pull back over the whole wharf and glide back into the frame-0 hook (the loop into line 1: '$8.6 billion')",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$8.6 billion: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.8 (2025 Crime Types by Complaint Loss): Investment $8,648,617,756 = $8.6B (asserted). https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "That's what Americans reported losing to investment scams in 2025: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026): losses in complaints filed with IC3 in 2025, Investment $8,648,617,756. The FBI frames them as losses to Americans (p.11; FBI press release 'Cryptocurrency and AI Scams Bilk Americans of Billions', Apr 2026); p.24: complaints from outside the U.S. made up almost $1.6 billion of all 2025 losses (not split by crime type), so the screen says 'reported to the FBI'. https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "No crime type in the FBI's report cost more: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.8: Investment is the first row of the losses table (next: Business Email Compromise $3,046,598,558, Tech/Customer Support $2,134,675,818); p.3: 'Investment-related fraud was once again the largest component of these losses'. The page is shown as a real document (U.S. government work, public domain). https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "It logged over a million complaints and $20.9 billion in losses: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.4/p.6: 1,008,597 complaints; $20.877 billion in losses in 2025 = $20.9B. Mesh: 1 square = $1 million, 20,877 squares. https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "Investment fraud alone was 41% of it: $8,648,617,756 / $20,877,000,000 = 41.4% -> 41% (asserted); 8,649 of 20,877 squares. Source FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), pp.4, 8. https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "Most of that, $7.2 billion, involved crypto: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.11: 'Cryptocurrency investment fraud was the highest source of financial losses to Americans in 2025 with $7.2 billion reported in losses'; p.53: 61,559 complaints, $7.228 billion (7,228 squares); 7.228/8.649 = 84% (asserted > 4/5). https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "It usually starts with a friendly stranger online: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.11: scammers 'typically initiate contact through text messages, social media sites, advertisements, or dating applications'. https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "Then an app shows big profits: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.11: victims 'are enticed to send cryptocurrency to fake investment scam platforms or apps and are shown fake profits'. The phone and app are drawn (no real app, no brand), labelled illustration. https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "To withdraw, you're charged a fee. Then taxes.: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.11-12: 'when the victims try to withdraw their money, they will be charged taxes and fees'. U.S. FTC Consumer Advice: What To Know About Cryptocurrency and Scams (May 2022): 'you won't be able to withdraw your money at all, or only if you pay high fees.' https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams",
+  "Then the money is gone.: FBI Internet Crime Complaint Center (IC3): 2025 IC3 Annual Report (Apr 2026), p.12: '... before the scammers disappear with all the victim funds.' https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "Red flags: guaranteed high returns, pressure to act fast,: U.S. SEC, Investor.gov: Red Flags of Investment Fraud Checklist (2020): 'Promises of great wealth and guaranteed returns', 'Pressure to invest right now'. U.S. FTC Consumer Advice: What To Know About Cryptocurrency and Scams (May 2022): 'Only scammers will guarantee profits or big returns.' https://www.investor.gov/files/red-flags-investment-fraud-checklist-2020 https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams",
+  "and payment in crypto or gift cards.: U.S. FTC Consumer Advice: What To Know About Cryptocurrency and Scams (May 2022): 'Only scammers demand payment in cryptocurrency.' U.S. SEC, Investor.gov: Red Flags of Investment Fraud Checklist (2020): 'Asked to pay for investments by credit card, gift card, or wiring money abroad or to a personal account'. https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams https://www.investor.gov/files/red-flags-investment-fraud-checklist-2020",
+  "If you can't withdraw it, it was never yours.: lesson (general advice, no figure), drawn from the pattern above.",
+  "In one year, that trap took...: loops into line 1 ($8.6 billion, 2025)."
+ ]
+}

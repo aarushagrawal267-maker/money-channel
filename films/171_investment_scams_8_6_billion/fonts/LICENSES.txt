@@ -1,0 +1,10 @@
+Fonts used by 171_investment_scams_8_6_billion (all free to use in video):
+fig.ttf: Anybody, wdth 75 / wght 800 static instance (Copyright 2020 The Anybody Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anybody/Anybody%5Bwdth,wght%5D.ttf (hero figures, the question, big statements)
+labb.ttf: Mohave, wght 700 static instance (Copyright 2016 The Mohave Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/mohave/Mohave%5Bwght%5D.ttf (headings, labels)
+lab.ttf: Mohave, wght 600 static instance of the same file and licence (labels)
+note.ttf: Mohave, wght 500 static instance of the same file and licence (sources, notes, the fixed lines)
+sten.ttf: Stardos Stencil Bold (Copyright 2011 Vernon Adams), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/stardosstencil/StardosStencil-Bold.ttf (deck paint, trap tags, buoy lettering)
+uib.ttf: Figtree, wght 800 static instance (Copyright 2022 The Figtree Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/Figtree%5Bwght%5D.ttf (the drawn phone app)
+ui.ttf: Figtree, wght 600 static instance of the same file and licence (the drawn phone app)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

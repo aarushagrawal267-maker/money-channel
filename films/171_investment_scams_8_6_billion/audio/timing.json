@@ -1,0 +1,134 @@
+{
+  "total_duration": 37.103,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$8.6 billion.",
+      "vo": "Eight point six billion dollars.",
+      "start": 0.3,
+      "end": 1.863,
+      "duration": 1.563
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's what Americans reported losing to investment scams in 2025.",
+      "vo": "That's what Americans reported losing to investment scams in twenty twenty-five.",
+      "start": 1.983,
+      "end": 5.601,
+      "duration": 3.618
+    },
+    {
+      "id": 3,
+      "scene": "T01_hook",
+      "caption": "No crime type in the FBI's report cost more.",
+      "vo": "No crime type in the FBI's report cost more.",
+      "start": 5.721,
+      "end": 8.199,
+      "duration": 2.478
+    },
+    {
+      "id": 4,
+      "scene": "T02_report",
+      "caption": "It logged over a million complaints and $20.9 billion in losses.",
+      "vo": "It logged over a million complaints and twenty point nine billion dollars in losses.",
+      "start": 8.599,
+      "end": 12.276,
+      "duration": 3.677
+    },
+    {
+      "id": 5,
+      "scene": "T02_report",
+      "caption": "Investment fraud alone was 41% of it.",
+      "vo": "Investment fraud alone was forty-one percent of it.",
+      "start": 12.396,
+      "end": 14.76,
+      "duration": 2.364
+    },
+    {
+      "id": 6,
+      "scene": "T02_report",
+      "caption": "Most of that, $7.2 billion, involved crypto.",
+      "vo": "Most of that, seven point two billion, involved crypto.",
+      "start": 14.88,
+      "end": 17.596,
+      "duration": 2.716
+    },
+    {
+      "id": 7,
+      "scene": "T03_pattern",
+      "caption": "It usually starts with a friendly stranger online.",
+      "vo": "It usually starts with a friendly stranger online.",
+      "start": 17.996,
+      "end": 19.858,
+      "duration": 1.862
+    },
+    {
+      "id": 8,
+      "scene": "T03_pattern",
+      "caption": "Then an app shows big profits.",
+      "vo": "Then an app shows big profits.",
+      "start": 19.978,
+      "end": 22.056,
+      "duration": 2.078
+    },
+    {
+      "id": 9,
+      "scene": "T03_pattern",
+      "caption": "To withdraw, you're charged a fee. Then taxes.",
+      "vo": "To withdraw, you're charged a fee. Then taxes.",
+      "start": 22.176,
+      "end": 24.804,
+      "duration": 2.628
+    },
+    {
+      "id": 10,
+      "scene": "T03_pattern",
+      "caption": "Then the money is gone.",
+      "vo": "Then the money is gone.",
+      "start": 24.924,
+      "end": 26.155,
+      "duration": 1.231
+    },
+    {
+      "id": 11,
+      "scene": "T04_flags",
+      "caption": "Red flags: guaranteed high returns, pressure to act fast,",
+      "vo": "Red flags: guaranteed high returns, pressure to act fast,",
+      "start": 26.555,
+      "end": 29.368,
+      "duration": 2.814
+    },
+    {
+      "id": 12,
+      "scene": "T04_flags",
+      "caption": "and payment in crypto or gift cards.",
+      "vo": "and payment in crypto or gift cards.",
+      "start": 29.488,
+      "end": 31.79,
+      "duration": 2.301
+    },
+    {
+      "id": 13,
+      "scene": "T04_flags",
+      "caption": "If you can't withdraw it, it was never yours.",
+      "vo": "If you can't withdraw it, it was never yours.",
+      "start": 31.94,
+      "end": 34.162,
+      "duration": 2.223
+    },
+    {
+      "id": 14,
+      "scene": "T04_flags",
+      "caption": "In one year, that trap took...",
+      "vo": "In one year, that trap took",
+      "start": 34.312,
+      "end": 35.903,
+      "duration": 1.591
+    }
+  ]
+}
