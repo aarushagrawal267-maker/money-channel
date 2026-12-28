@@ -75,7 +75,7 @@
     0.42
    ]
   },
-  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: station 1A with the nail-art portrait (an artwork, credited), ₹150 A MONTH ringed and ₹11,75,919 CRORE ringed); stage 4 decides the moment and LOOKS at the png. Never the criticism."
+  "note": "the real thumbnail is the film's own hook frame at thumb_t = 18.1 s (tools/film_thumb.py; long films use no thumb_cut): station 1A held still near the end of line 3, the nail-art portrait (an artwork, labelled NAIL ART: WAJID KHAN · CC0), his Civic Address page, ₹150 A MONTH ringed and ₹11,75,919 CRORE ringed, ≈ $124.0 BILLION lit; everything landed, no '?', no motion blur (stage 1's 18.79 s fell in the glide to 1B). Chosen over a tighter crop of the same frame (stage 4, compared at 540 px): the content is wider than 16:9, so a 16:9 crop that keeps the portrait and both figures is only about 10 % bigger and cuts A MONTH; film_thumb.py takes the frame as is. Never the criticism, never chapter V."
  },
  "chapters": [
   {
@@ -111,7 +111,7 @@
    "line": 46
   },
   {
-   "title": "2002-2005: his death and the handover",
+   "title": "2002-2005: the handover",
    "line": 55
   },
   {
@@ -129,5 +129,5 @@
   "after_line": 81,
   "note": "the last 16.0 s, from L(82) - 0.4: line 81's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole counter; from the end screen's start the counter sits about 6-54 % across and nothing enters the right 40 % (the dark shop floor); lines 82-83 are spoken over it (stage 4: chapters/finale.py)"
  },
- "thumb_t": 18.79
+ "thumb_t": 18.1
 }

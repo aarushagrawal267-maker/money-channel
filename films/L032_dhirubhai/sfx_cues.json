@@ -1,0 +1,568 @@
+{
+ "duration": 446.334,
+ "cues": [
+  {
+   "type": "chalk",
+   "t": 5.115,
+   "gain": 0.06
+  },
+  {
+   "type": "chalk",
+   "t": 14.84,
+   "gain": 0.06
+  },
+  {
+   "type": "rustle",
+   "t": 18.533,
+   "gain": 0.13
+  },
+  {
+   "type": "chalk",
+   "t": 24.15,
+   "gain": 0.06
+  },
+  {
+   "type": "rustle",
+   "t": 25.133,
+   "gain": 0.08
+  },
+  {
+   "type": "patter",
+   "t": 25.75,
+   "gain": 0.072,
+   "dur": 1.9
+  },
+  {
+   "type": "chalk",
+   "t": 27.85,
+   "gain": 0.06
+  },
+  {
+   "type": "rustle",
+   "t": 29.8,
+   "gain": 0.08
+  },
+  {
+   "type": "tap",
+   "t": 37.786,
+   "gain": 0.11
+  },
+  {
+   "type": "tap",
+   "t": 39.906,
+   "gain": 0.11
+  },
+  {
+   "type": "tap",
+   "t": 42.056,
+   "gain": 0.11
+  },
+  {
+   "type": "rustle",
+   "t": 49.333,
+   "gain": 0.13
+  },
+  {
+   "type": "chalk",
+   "t": 56.615,
+   "gain": 0.066
+  },
+  {
+   "type": "rustle",
+   "t": 64.533,
+   "gain": 0.048
+  },
+  {
+   "type": "pencil",
+   "t": 72.275,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 79.5,
+   "gain": 0.08
+  },
+  {
+   "type": "snip",
+   "t": 83.055,
+   "gain": 0.14
+  },
+  {
+   "type": "chalk",
+   "t": 85.115,
+   "gain": 0.06
+  },
+  {
+   "type": "rustle",
+   "t": 85.833,
+   "gain": 0.048
+  },
+  {
+   "type": "stamp",
+   "t": 86.333,
+   "gain": 0.3
+  },
+  {
+   "type": "tap",
+   "t": 88.533,
+   "gain": 0.13
+  },
+  {
+   "type": "rustle",
+   "t": 88.667,
+   "gain": 0.048
+  },
+  {
+   "type": "pop",
+   "t": 89.333,
+   "gain": 0.084
+  },
+  {
+   "type": "pop",
+   "t": 90.305,
+   "gain": 0.084
+  },
+  {
+   "type": "pencil",
+   "t": 94.1,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 100.567,
+   "gain": 0.08
+  },
+  {
+   "type": "tap",
+   "t": 103.367,
+   "gain": 0.13
+  },
+  {
+   "type": "rustle",
+   "t": 110.067,
+   "gain": 0.08
+  },
+  {
+   "type": "pencil",
+   "t": 114.485,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 116.5,
+   "gain": 0.048
+  },
+  {
+   "type": "brass",
+   "t": 119.465,
+   "gain": 0.16
+  },
+  {
+   "type": "paper",
+   "t": 122.331,
+   "gain": 0.084
+  },
+  {
+   "type": "rustle",
+   "t": 126.767,
+   "gain": 0.08
+  },
+  {
+   "type": "pencil",
+   "t": 128.966,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 138.067,
+   "gain": 0.048
+  },
+  {
+   "type": "tap",
+   "t": 141.286,
+   "gain": 0.13
+  },
+  {
+   "type": "rustle",
+   "t": 142.267,
+   "gain": 0.048
+  },
+  {
+   "type": "stamp",
+   "t": 142.778,
+   "gain": 0.3
+  },
+  {
+   "type": "tap",
+   "t": 144.978,
+   "gain": 0.13
+  },
+  {
+   "type": "rustle",
+   "t": 145.133,
+   "gain": 0.048
+  },
+  {
+   "type": "pencil",
+   "t": 146.256,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 155.167,
+   "gain": 0.08
+  },
+  {
+   "type": "pencil",
+   "t": 164.07,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 165.567,
+   "gain": 0.08
+  },
+  {
+   "type": "paper",
+   "t": 170.24,
+   "gain": 0.09
+  },
+  {
+   "type": "chalk",
+   "t": 179.505,
+   "gain": 0.06
+  },
+  {
+   "type": "rustle",
+   "t": 180.8,
+   "gain": 0.08
+  },
+  {
+   "type": "patter",
+   "t": 183.545,
+   "gain": 0.066,
+   "dur": 1.65
+  },
+  {
+   "type": "rustle",
+   "t": 185.9,
+   "gain": 0.08
+  },
+  {
+   "type": "pencil",
+   "t": 187.685,
+   "gain": 0.078
+  },
+  {
+   "type": "rustle",
+   "t": 190.833,
+   "gain": 0.08
+  },
+  {
+   "type": "pop",
+   "t": 191.042,
+   "gain": 0.14
+  },
+  {
+   "type": "rustle",
+   "t": 195.367,
+   "gain": 0.048
+  },
+  {
+   "type": "stamp",
+   "t": 195.87,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "t": 197.77,
+   "gain": 0.14
+  },
+  {
+   "type": "tap",
+   "t": 198.07,
+   "gain": 0.13
+  },
+  {
+   "type": "rustle",
+   "t": 198.2,
+   "gain": 0.048
+  },
+  {
+   "type": "pop",
+   "t": 200.405,
+   "gain": 0.084
+  },
+  {
+   "type": "rustle",
+   "t": 208.067,
+   "gain": 0.08
+  },
+  {
+   "type": "punch",
+   "t": 208.829,
+   "gain": 0.15
+  },
+  {
+   "type": "punch",
+   "t": 210.89,
+   "gain": 0.15
+  },
+  {
+   "type": "pencil",
+   "t": 213.355,
+   "gain": 0.078
+  },
+  {
+   "type": "pipe",
+   "t": 223.867,
+   "gain": 0.08
+  },
+  {
+   "type": "pop",
+   "t": 224.084,
+   "gain": 0.14
+  },
+  {
+   "type": "refinery",
+   "t": 224.084,
+   "gain": 0.09,
+   "dur": 52.066
+  },
+  {
+   "type": "gauge",
+   "t": 230.65,
+   "gain": 0.18
+  },
+  {
+   "type": "pipe",
+   "t": 233.5,
+   "gain": 0.048
+  },
+  {
+   "type": "pencil",
+   "t": 238.298,
+   "gain": 0.078
+  },
+  {
+   "type": "riser",
+   "t": 242.265,
+   "gain": 0.16,
+   "dur": 0.8
+  },
+  {
+   "type": "drop",
+   "t": 246.405,
+   "gain": 0.34
+  },
+  {
+   "type": "pencil",
+   "t": 248.195,
+   "gain": 0.078
+  },
+  {
+   "type": "pop",
+   "t": 258.483,
+   "gain": 0.084
+  },
+  {
+   "type": "pop",
+   "t": 259.303,
+   "gain": 0.084
+  },
+  {
+   "type": "pop",
+   "t": 259.825,
+   "gain": 0.084
+  },
+  {
+   "type": "pipe",
+   "t": 263.267,
+   "gain": 0.13
+  },
+  {
+   "type": "pencil",
+   "t": 270.775,
+   "gain": 0.078
+  },
+  {
+   "type": "pipe",
+   "t": 274.333,
+   "gain": 0.048
+  },
+  {
+   "type": "stamp",
+   "t": 274.85,
+   "gain": 0.3
+  },
+  {
+   "type": "tap",
+   "t": 277.05,
+   "gain": 0.13
+  },
+  {
+   "type": "pipe",
+   "t": 277.2,
+   "gain": 0.048
+  },
+  {
+   "type": "pencil",
+   "t": 280.475,
+   "gain": 0.078
+  },
+  {
+   "type": "pipe",
+   "t": 286.333,
+   "gain": 0.08
+  },
+  {
+   "type": "pencil",
+   "t": 288.255,
+   "gain": 0.078
+  },
+  {
+   "type": "chalk",
+   "t": 288.875,
+   "gain": 0.066
+  },
+  {
+   "type": "pipe",
+   "t": 311.733,
+   "gain": 0.065
+  },
+  {
+   "type": "pipe",
+   "t": 322.567,
+   "gain": 0.04
+  },
+  {
+   "type": "chalk",
+   "t": 324.485,
+   "gain": 0.06
+  },
+  {
+   "type": "pipe",
+   "t": 325.733,
+   "gain": 0.048
+  },
+  {
+   "type": "stamp",
+   "t": 326.245,
+   "gain": 0.3
+  },
+  {
+   "type": "refinery",
+   "t": 328.345,
+   "gain": 0.09,
+   "dur": 99.789
+  },
+  {
+   "type": "tap",
+   "t": 328.445,
+   "gain": 0.13
+  },
+  {
+   "type": "pipe",
+   "t": 328.6,
+   "gain": 0.048
+  },
+  {
+   "type": "spray",
+   "t": 331.505,
+   "gain": 0.06
+  },
+  {
+   "type": "spray",
+   "t": 333.52,
+   "gain": 0.06
+  },
+  {
+   "type": "spray",
+   "t": 339.165,
+   "gain": 0.06
+  },
+  {
+   "type": "pipe",
+   "t": 344.4,
+   "gain": 0.08
+  },
+  {
+   "type": "pen",
+   "t": 345.861,
+   "gain": 0.078
+  },
+  {
+   "type": "pen",
+   "t": 348.375,
+   "gain": 0.078
+  },
+  {
+   "type": "pipe",
+   "t": 356.867,
+   "gain": 0.08
+  },
+  {
+   "type": "chalk",
+   "t": 362.785,
+   "gain": 0.06
+  },
+  {
+   "type": "rustle",
+   "t": 364.167,
+   "gain": 0.08
+  },
+  {
+   "type": "patter",
+   "t": 368.137,
+   "gain": 0.066,
+   "dur": 0.968
+  },
+  {
+   "type": "pipe",
+   "t": 373.9,
+   "gain": 0.08
+  },
+  {
+   "type": "chalk",
+   "t": 382.184,
+   "gain": 0.072
+  },
+  {
+   "type": "pipe",
+   "t": 386.067,
+   "gain": 0.13
+  },
+  {
+   "type": "chalk",
+   "t": 393.186,
+   "gain": 0.06
+  },
+  {
+   "type": "pipe",
+   "t": 403.533,
+   "gain": 0.13
+  },
+  {
+   "type": "pipe",
+   "t": 426.933,
+   "gain": 0.048
+  },
+  {
+   "type": "stamp",
+   "t": 427.234,
+   "gain": 0.3
+  },
+  {
+   "type": "air",
+   "t": 428.184,
+   "gain": 0.1,
+   "dur": 2.25
+  },
+  {
+   "type": "brass",
+   "t": 431.195,
+   "gain": 0.12
+  }
+ ],
+ "room_tone": []
+}

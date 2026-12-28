@@ -1,6 +1,13 @@
 # L032_dhirubhai: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (28 Dec 2026)
+STATE: FINISHED (stage 4, 28 Dec 2026)
+
+**All six chapters and the finale are built; sound (effects and a score made in code), the full 1080p render with captions,
+the review, the thumbnail and the upload files are done** (`out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt`;
+`pipeline/specs/L032_dhirubhai.json`, `output/L032_dhirubhai.mp4`, `_thumb.png`, `_chapters.txt`). Read "Done (stage 4)"
+first. Still to do by the owner: listen once (the sound was judged by measurement only: "Unsure (stage 4)"); commit the
+voice files and fonts with the stage 1-4 files (stage 4 changed no voice file); then upload / schedule for Mon 18 Jan 2027,
+23:30 IST (= 2027-01-18T18:00:00Z). Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:26.3 (446.334 s)** since stage 2 (stage 1: 7:26.6, 446.579 s), 83 lines, 1,249 spoken words, 6 takes (= the 6 chapters; lines 82-83, the
 finale, are inside take 6). "How Dhirubhai Ambani Built Reliance From a Table and a Chair". Airs **Mon 18 Jan 2027,
@@ -76,6 +83,246 @@ between the rows (telephone, shears, chalk, hank, chai, measuring rod; cones, a 
 TICKETS at the row ends (J printed, U blank until the payoff is stamped on); the hook's SWATCH FIELD above row 1. ONE
 accent **RANI PINK**; the unit **ONE SWATCH**; type Teko + Martel + Rozha One + Kalam (Indian Type Foundry fonts). New for
 the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
+
+## Done (stage 4, 28 Dec 2026): chapter 6, the finale, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale
+holds `_sound`, the film's whole cue list), `make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`,
+`render_final.py` (new), `sfx_cues.json` / `sfx_cues_final.json` (new), `audio/score.wav`, `audio/sfx.wav`,
+`audio/mix_music.wav`, `audio/duck_key.wav`, `audio/mix.m4a` (new; derived, rebuilt by the commands below), `facts.py` (a
+**STAGE 4 BLOCK** above the "later stages" line: the first 1,226 lines are byte-identical to stage 3's), `items.py` (a
+stage-4 section listed in its docstring: `Stencil`, `Ledger`, `HangTicket`, `IssueField`, `LogRod`, `TicketCrowd`,
+`EndPlate`, `Halo`; nothing earlier touched), `script.json` (hero / typed of lines 64-83 only, by
+`scratchpad/L032/s4/tools/heroes_s4.py`, which asserts id / text / spoken / gap_after / fact_notes and every other line
+unchanged), `beats.md` (only stage 3's accepted line-58 warning), `photos.json` (recreations R23-R30; the 3 photos all
+used, none removed), `credits.md` (rewritten from the film), `meta.json` (only `thumb_t` 18.1, the thumbnail note and chapter
+V's YouTube title "2002-2005: the handover"; the owner's description untouched), `LAYOUT.md` (VI and the finale as built),
+this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json`,
+`segments.json`, `voice_check*.json` checked equal to `scratchpad/L032/s4/voice_md5_before.txt`). scene.py untouched;
+chapters 1-5 untouched but for ONE line added to `chapters/ch02.py` (2E: P02's credit returns as line 28's push-in ends, so
+the photo never passes without it; found in the render review, see below). Chapter 6 was built in a scratch copy (`scratchpad/L032/s4/dev/L032_dhirubhai`, audio / assets / fonts
+symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · WHAT TO COPY, lines 64-81; row 6, the pipe, travelled LEFT)
+The module's docstring has every detail. Station types new to the film: stencils, an account book, a log-scale rod, hang
+tickets, a ticket field; the ladder leaves the bolt for the bare counter (as 1B's field did).
+- A (64-66) AFTER 2005 (5F's "?" answered): three markings STENCILLED on the pipe, sprayed on their words ("????" ghosts
+  before): NOV / 2006 · RELIANCE FRESH · ITS FIRST STORE · HYDERABAD (RELIANCE AGM · 19 JUN 2026); 2016 · JIO · OVER **542
+  MILLION** (on "five hundred") · SUBSCRIBERS · 30 SEP 2026 (Jio's one line; Campa not shown); TODAY · JAMNAGAR ·
+  RELIANCE'S CLAIM (tag) · WORLD'S LARGEST / SINGLE-SITE / REFINERY (three strings: rule 4) · **1.4** (pink, on "one point
+  four") MILLION BARRELS / PER DAY (Reliance's own words; the voice says "a day").
+- B (67-68) RELIANCE'S OWN CALCULATION in a merchant's ACCOUNT BOOK (a bahi-khata; ILLUSTRATION · AN ACCOUNT BOOK · THE
+  FIGURES ARE RELIANCE'S): 1977 · IN THE 1977 ISSUE · ₹1,000 written on "one thousand rupees"; 31 MAR 2025 · WORTH (INCL.
+  JFS) · **₹56,88,750** (pink, at once, double-ruled) on "fifty-six point nine lakh"; 31 MAR 2025 / INCL. JIO FINANCIAL /
+  SERVICES SHARES / RELIANCE, DUBAI EXPO PAGE, NOT ADJUSTED FOR INFLATION / RUPEES OF EACH YEAR; while line 68 plays a
+  plain slip is lit: PAST RESULTS ARE NO PROMISE / OF FUTURE ONES, NOT A RECOMMENDATION · FOR EDUCATION ONLY · NOT
+  FINANCIAL ADVICE (F.PAST_RESULTS re-worded: line 68 says its words).
+- L (69) THE SHAREHOLDER LADDER COMPLETED on the bare counter below row 6 (x 18,900, y 16,450, between 6B and 6C; cream and
+  pink on the teak): ONE FIGURE = 58,000 SHAREHOLDERS, 4F / 5A's figure size and pitch (`F.RUNG_GEOM`, 2 rows, the labels
+  ABOVE the rungs so the 44 columns fit): 1977 1 · JUN 2000 37.9 · APR 2002 60.3 · SEP 2026 87.5 figures filled from
+  "September" to land with **50,72,457** on "fifty"; **≈ 87×** (Rozha, pink) on "eighty-seven"; the 1977 figure ringed on
+  "first issue's"; ≈ 87.5 FIGURES · 50,72,457 ÷ 58,000 · COMPUTED, RELIANCE SHAREHOLDING FILING · 30 SEP 2026.
+- C (70-71) ISSUE VS ISSUE · ONE SCALE: ONE SWATCH = ₹2.82 CRORE (THE WHOLE 1977 ISSUE): the single 1977 swatch (pink,
+  ringed) beside 10,705 swatches of the same size and pitch (104 columns, laid out pale on arrival, laid from "thirty" to
+  "crore"); JIO PLATFORMS / LISTED 28 OCT 2026; **₹30,188** CRORE on "thirty"; ≈ 10,700 SWATCHES and = ₹30,188 CRORE ÷ ₹2.82
+  CRORE · COMPUTED ("?" until "crore"); RELIANCE · 30 OCT 2026; right, Reliance's release of 30 Oct 2026 (RECREATION · THE
+  RELEASE'S WORDS ONLY) with `F.Q_EQUITY_CULT_2026` highlighted as paraphrased, "the equity cult" underlined on "equity";
+  MUKESH AMBANI · AS QUOTED IN IT.
+- D (72-73) MARKET VALUE **₹18.25** LAKH CRORE (pink) on "eighteen", AS OF 2 DEC 2026 · BUSINESS TODAY, ≈ $196 BILLION AT
+  ₹93.01 PER $ · PTI, 24 DEC 2026; a brass measuring rod engraved as a LOG SCALE (A LOG SCALE · EACH MARK = ×10: ₹10 CR ...
+  ₹10 LAKH CR), 2 DEC 2026 lit at its far end on "valued"; on line 73 the spans are inked pink mark by mark to land with
+  **≈ 1.8 LAKH ×** on "one point eight"; THE ₹10 CRORE OF 1977 on "ten crore"; NOT ADJUSTED FOR INFLATION (the voice says
+  "in rupees of each year": rule 4, so `F.NOMINAL`'s second half is the voice's).
+- E (74-77) WHAT TO COPY: three printed hang tickets, laid out pale, each printed and edged pink on "First" / "Second" /
+  "Third": 1 KNOW YOUR CHAIN (CHAPTERS II AND IV), 2 EARN TRUST, SHARE GAINS (CHAPTER III), 3 SCALE, LINK BY LINK (CHAPTER
+  IV) (rule 4: no ticket repeats 3+ spoken words); THE CHAIN lit along the bottom: link 1 ringed and HE BEGAN HERE on
+  "began", the pink arrow to CRUDE OIL on "kept moving", THE SOURCE on "source"; the links ping one by one on "one link".
+- F (78-81) NOT COPYABLE: four plain cards lit on their words: THE LICENCE ERA (BEFORE 1991 · SEE CHAPTER IV: a plain
+  limit, no allegation, no names), BORROWED MONEY (**₹3.85** LAKH CRORE on "three point eight five", GROSS DEBT · 30 SEP
+  2026), FAMILY CONTROL (**50.44%** on "about half", PROMOTER GROUP · 30 SEP 2026), SURVIVORSHIP BIAS (a field of 18 blank
+  merchant's tickets, one lit pink on "told", the rest greyer on "Most": ONE TOLD / MANY UNTOLD / ILLUSTRATION); the
+  sources line; `F.DISCLAIMER` from arrival; the pink arrow out LEFT at E(81) − 0.05; last key E(81) − 0.15.
+- CARE: past tense for him; nothing of chapter V repeated beyond 6F's THE LICENCE ERA; no tribute, no portrait, no
+  "in memory"; Reliance's superlative tagged RELIANCE'S CLAIM; companies in plain type only.
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(81) + 0.1: `F.PAYOFF[6]` re-assigned in the stage-4 block (VI · WHAT TO COPY /
+  COPY: KNOW THE CHAIN, EARN TRUST / NOT: THE LICENCE ERA, DEBT, CONTROL: stage 1's lines would have read under 20 px),
+  held E + 0.55 .. E + 1.10 (zoom 0.62-0.63).
+- The lift-off 428.23 -> 430.28 (= L(82) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the
+  whole counter at `ctx.Z_END`, centred at `ctx.END_AT`; every station's small type fades from t_go + 0.25 (Txt / Num /
+  Tag / the U payoffs get a t_out; other items keep their drawing and lose their type through `items.type_out`; the J
+  numerals stay).
+- Line 82: on "table" (431.30) 1A's desk card returns as a small rani-pink plate over station 1A (`EndPlate`: the
+  table-and-chair pictogram and ₹150 at 30 px caps; "A MONTH" is the voice's: rule 4) with a soft halo. Line 83: a soft pink
+  halo at the pipe's end cap on "chain" (436.42) and round the shareholder ladder on the counter on "trust" (437.18): the
+  brief's suggested halo on the 16,799 field was replaced by the ladder (the small backers' trust is what line 83 names).
+- From L(82) + 0.1 the closing rows `F.CLOSE_ROWS` (= F.DISCLAIMER on two rows, 28 px caps) at 7.5 % across, 65.5 % /
+  70.5 % down. Measured on the render: the counter spans 6.2-53.5 % across; the right 40 % is plain floor from 430.334 s.
+
+### Continuity pass
+- `checks.py films/L032_dhirubhai 326 447 0.2`: **0 findings** (531 hold times: the 5->6 turn, chapter 6, the turn onto U6,
+  the lift-off, the end screen). `rule4.py films/L032_dhirubhai 1 83`: only the quotes read off their pages / clippings
+  (lines 1, 2, 15, 16, 24, 26, 27, 28, 30, 34, 39, 48, 53, 54, 57, 59, 60 as before; 71 new: Mukesh Ambani's sentence on the
+  release page). (The scratch `checks_lib.py` now skips an item whose type has faded (`type_out`), as checks.py does: the
+  1A page's sentence was flagged under line 82 while it is a faded speck in the end view.) `make_beats.py`: only stage 3's
+  accepted line-58 warning. `python3 facts.py`: every assert passes.
+- Fixed on the way (dev probes): the ledger's date ran into its particulars and the amount into the fold (date above the
+  particulars, smaller amount); 6C's field area was empty for 3 s before it filled (laid out pale now); figure-carrying
+  notes laid out readable before their words (≈ 10,700 SWATCHES, the ÷ line, ≈ 87.5 FIGURES, THE ₹10 CRORE OF 1977: now "?"
+  until their words); 6A's column 3 claim row overflowed (two rows); the 6F sources line ran past the right margin
+  (shorter); ledger head / foot and date under 20 px (bigger); "₹150 A MONTH" on the plate typed line 82 (now ₹150 and the
+  pictogram).
+
+### Sound
+- Effects (`finale._sound` builds the cue list from the items' own cues re-voiced by item, plus placed cues; `render.py
+  --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE THAAN's sounds and writes `audio/sfx.wav` and
+  `sfx_cues_final.json`): **110 cues, 0.25 a second**: rustle 24 (a short cloth rustle under glides over the cloth rows and
+  folds), pipe 16 (a faint hollow pipe ring under glides over steel / pipe), pencil 13 (a speech page's FIRST highlight
+  only), chalk 11 (drawn rings, the chalk map's routes, the log rod), tap 10 (tickets, J numerals), pop 9 (THE CHAIN's links;
+  line 52 thinned to 4 by a 0.45 s gap), stamp 6 (the U tickets: a rubber stamp; Flash silent), patter 3 (1B's field, 3D's
+  crowd, 6C's issue field), spray 3 (6A's stencils), brass 2 (2D's plate, the finale's ₹150 plate), paper 2, pen 2 (the
+  ledger), punch 2 (4B's stamps thinned from 4), refinery 2 (a far low hum under row 4 from 4C to the 4->5 turn and under row
+  6; not row 5), gauge 1 (4C), drop 1 (line 49's crude: 246.41 s), riser 1 (the push-in on "So that was the answer", no
+  whoosh), snip 1 (brass shears, once, on 1F's "cut"), air 1 (the lift-off). **Line 58: NOTHING**: no cue starts in [L(58)
+  − 0.6, E(58) + 0.25], no texture runs into it (asserted), and the glides into and out of 5C (292.27, 299.6) are silent:
+  `sfx.wav` is digital silence from 292.0 to 300.8 s; 5D / 5E glides at half gain. Line 49: after the drop nothing new
+  until the next line (its tail decays through the pause). The word guard (L025-L031's, copied; the low refinery hum
+  excluded from blame): 3 cues turned down, 1 left out.
+- Score (`make_score.py`, made in code): a Mumbai morning: a TANPURA-like drone (Pa, Sa, Sa, low Sa, one string every 1.5 s;
+  additive partials with a slow jawari-like shimmer) and a low sine bed on Sa / Pa all through; a SANTOOR-like line
+  (Karplus-Strong strikes, often double-struck) on the C major pentatonic (C D E G A), 80 bpm, eight-beat cycles; a soft
+  synthesised HAND DRUM (a low thump and a muted tap, keherwa-like) entering at Naroda (line 19) over two cycles; fuller in IV
+  (taps filling in, a second santoor voice an octave up between the words of lines 50-52); **from line 55 the drone and one
+  soft note a cycle, unchanged through 58-62** (pre-duck held down from L(55) − 0.35 to E(63) + 0.05, no soft-word dips
+  there, and `mix_final.py`'s steady sidechain key so the ducking cannot lift between lines: the ducked score measures
+  -44.5 to -52 dB rms per second over 285-325 s, ±3 dB from the tanpura's own plucks, no trend); warm again in VI (drum
+  light); the drum stops at the lift-off, a slow rising phrase, and **Sa on "copying" (438.25 s)**: a struck C chord and the
+  tanpura on Sa, 5 dB lower after the voice, faded over the last 2.2 s. Low-passed at 3 kHz (energy above 4 kHz: 8e-7 of
+  the total); 8 dB pre-duck from 0.35 s before each line; above 650 Hz a further 20 dB under every word; under a soft word
+  (7 dB under the median) the bed 12 dB lower; no strike in the 0.45 s before a line or near a soft word.
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, with the limiter at 0.76 and the steady duck key for
+  lines 55-63): `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07
+  --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -2.5 dBTP, sample peak -2.5 dBFS (no clipping), LRA 2.9**. Per
+  word (`scratchpad/L032/s4/word_mask.py`, voice vs score + effects at the bus gain, 1-4 kHz): **0 of 1,247 words under 8
+  dB**, 4 under 10 dB (lowest 8.9 dB, line 55 "he").
+- Whisper medium.en (beam 5) on the final mix, line by line (`scratchpad/L032/s4/mix_check.py`: mix.m4a decoded to a 16 kHz
+  wav, read with soundfile, the numpy array passed to faster_whisper; lines under 0.97 also on the bare voice): **mean 0.968;
+  every line under 0.97 hears the same in the bare voice** (stage 1's phonetic list: Aiden, Botbazaar, Tambacantha, Nerota,
+  Reliant, Azira, 22-lack, Kokoloban, Thirubhai, GEO, "10 core", license-era), except three Whisper spellings: 47 "tons"
+  (voice "tonnes"), 65 "GEO" (voice "Jio"; line 70 is "Geoplatforms" in both), 72 "rubies" (voice "rupees"; line 30 is
+  "rubies" in the bare voice too). No word masked (line 72's "rupees": the score is 30 dB under the voice there, no effect).
+
+### Render and review
+- `render_final.py` (film folder, started detached with `nohup setsid`): 30 chunks of 443-450 frames, a fixed cut at frame
+  9,840 (328.0 s), 1920x1080, crf 16. **Chapters 1-5 (22 chunks, 0-328.0 s) were rendered first, while chapter 6 was being
+  built** (`render_final.py 3 328.0`, 3,319 s): nothing of chapter 6 or the finale can change a frame before 328.3 s (the
+  J6 hold keys hold x / y still, so the monotone spline's tangent there is 0; chapter 6's items start at L(64) − 0.6 at
+  6A, outside the J6 view; the finale's fades start after E(81)). Then chapter 6 and the finale were copied in and the last 8
+  chunks rendered (`render_final.py 2 - 328.0`, 1,424 s). **4,743 s (79 min) for the two runs.** The chunks were joined
+  losslessly and `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 13,390 frames, 446.33 s (7:26.3), 1920x1080,
+  30 fps, 1.83 GB**; the chunks were deleted (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders a
+  missing chunk).
+- Reviewed on the render (sheets in `out/`): `review_sheet24.jpg` (24 frames 10.0 ... 436.0 s), `review_turns.jpg` (every
+  turn: the U payoffs stamping, every J numeral, the U6 hold and the lift-off), `review_doubts.jpg` (18.1 s the thumbnail
+  frame; 242.6 the push-in; 246.6 / 247.4 the crude payoff and the glide out; 259.95 / 262.6 line 52's chain; 293.6, 296.5,
+  299.1 line 58's card, plain; 303.5 / 311.0 the two clippings; 321.5 the settlement; frame 0; the end screen at 431.5,
+  437.6, 445.9). **Found and fixed after the render**: in 2E (stage 2) P02's credit left with the push-in on line 28, so the
+  BSE photo passed without its credit in the glide to 2F (138.3-138.8 s; during the push-in only a sliver of it shows at the
+  frame's left edge): a second credit note from E(28) − 0.35 (out of frame during the push-in) was added to ch02.py, chunk
+  c009 (frames 4,025-4,472) re-rendered alone (479 s) and spliced into out/final.mp4 with the concat demuxer (out/final.mp4's
+  first 4,025 frames cut exactly, the new chunk, then out/final.mp4 from its keyframe at 149.0667 s: 13,390 frames, no
+  duplicate timestamps, every frame outside 134.17-149.07 s identical to before; `scratchpad/L032/s4/splice3.txt`).
+  `checks.py ... 125 150 0.1`: 0 findings; rule4 27-29 unchanged. 5,222 s of rendering in all.
+- End screen, measured (`scratchpad/L032/s4/endcheck.py`, the right 40 %, full height, every 0.5 s from 430.334 s): only
+  the dark floor: the largest local edge 9.0 luminance levels (film grain), mean 9, max 33 (type would be 100+).
+- Audio on `out/final.mp4`: -15.0 LUFS, -2.5 dBTP, no clipping; the voice ends at 438.88 s, the Sa chord -24 to -29 dB rms
+  to 442 s, -34 dB by 443, -50 dB at 445, -86 dB over the last 0.3 s: a clean ending.
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; chunks that start in the end screen
+  are centred under the counter at 30 % and kept left of 58 %) -> **`out/final_captions.mp4`** (13,390 frames, 446.33 s, 1.41 GB; 824 s with 3 workers);
+  `out/captions.srt` (190 cues; the names and ₹ figures as script.json's text: Dhirubhai, Reliance, Naroda, Ahmedabad,
+  Vimal, Patalganga, Hazira, Jamnagar, Kokilaben, Mukesh, Anil, Jio, Chorwad, Aden, Bhat Bazar, Tamba Kantha, ₹11,75,919,
+  ₹56.9 lakh ...). Checked on `out/review_captions.jpg` (12 frames incl. 431.8 / 436.5 s: the end captions centred under the counter; measured: the right 40 % of
+  `final_captions.mp4` from 430.334 s holds no edge above 9.4 luminance levels, film grain).
+
+### Thumbnail and pipeline
+- Long films use no `thumb_cut`. Compared at 540 px wide (`scratchpad/L032/s4/thumb_cmp540.png`): (a) the hook frame on 1A
+  and (b) a tighter 16:9 crop of the same frame. **Stage 1's `thumb_t` 18.79 s fell in the glide to 1B (motion blur, the
+  portrait cut at the left edge)**, so the moment moved to **18.1 s**, inside 1A's last hold (sharp: every figure landed, no
+  "?", both rings drawn, ≈ $124.0 BILLION lit). (b): the content (portrait, page, both figures) is wider than 16:9, so the
+  tightest 16:9 crop that keeps all of it is only about 10 % bigger and cuts A MONTH; `tools/film_thumb.py` takes the frame as
+  is for a long film. **Chosen: (a) at 18.1 s** — his face (the nail-art portrait, labelled NAIL ART: WAJID KHAN · CC0) and
+  the two ringed figures, ₹150 A MONTH (pink) against ₹11,75,919 CRORE, read at phone size; the title's own words. Never
+  chapter V, never a mourning cue.
+- `python3 tools/film_spec.py films/L032_dhirubhai` -> `pipeline/specs/L032_dhirubhai.json`, `output/L032_dhirubhai.mp4`
+  (re-encoded crf 21 from the captioned master: 930 MB, 446.33 s, 1920x1080, 16.7 Mb/s, 13,390 frames), `output/L032_dhirubhai_thumb.png` (1218 x 685, 1.63 MB < 2 MB: film_thumb.py shrank it; looked at full size and at 540 px), `output/L032_dhirubhai_chapters.txt`: **11 chapters, the
+  first at 0:00, the shortest 19 s**: 0:00 Rs 150 a month vs Rs 11.76 lakh crore · 0:19 1977 vs today, on one scale · 0:50
+  Aden, and a trading desk in Mumbai · 1:28 Trader becomes maker: Naroda and Vimal · 2:25 The 1977 IPO: 58,000 investors ·
+  2:46 Debentures and the equity cult · 3:18 The chain: polyester to petrochemicals · 3:44 Jamnagar: crude oil · 4:37
+  2002-2005: the handover (stage 4: was "his death and the handover"; plain and neutral) · 5:28 What came after: Jio and 50
+  lakh shareholders · 6:26 What you can copy, and what you can't.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-18T18:00:00Z")` builds it (the 11 chapters, the 3 photo credits with their licence links, the AI line,
+  the subscribe line, 4 hashtags; `scratchpad/L032/s4/measure_desc.py`): **3,515 bytes** (under the 4,700 asked); the
+  localized descriptions 3,850-4,151 bytes (hi the longest). Its first line is unchanged ("India's largest private sector
+  company"); it keeps the sources with their dates, the past-results line and "For education only. Not financial advice.
+  Not affiliated with Reliance Industries." The research files are untouched.
+
+### Unsure (stage 4)
+- Judged without playback: the effects and the score by measurement only (levels, the voice band per word, Whisper on the
+  mix). The tanpura (additive partials with a moving formant), the santoor (Karplus-Strong) and the hand drum are new
+  syntheses kept soft; whether they sound like a tanpura and a santoor is the owner's ear.
+- True peak -2.5 dBTP (the brief asked about -1.5 to -2): the limiter is not reached at -15 LUFS with this voice, so the
+  peak is the material's own; lower is safe.
+- 6C's field: at the station zoom one swatch is about 5 px on a 1080p screen (the 1977 swatch is a ringed pink dot beside a
+  1,144 px square), the way 1B's wide view shows its 1977 swatch; no push-in on it.
+- The ladder sits on the bare counter below row 6 (not on the bolt) so the 44-column rung fits with its labels above;
+  between 6B and 6C the camera dips off the bolt and back (as 1B's field lies off the bolt above row 1).
+- Line 83's second halo goes round the shareholder ladder ("earning trust"), not the 16,799 field the brief suggested.
+- `F.PAST_RESULTS` and `F.NOMINAL`'s second half are not typed while lines 68 / 73 say their words (rule 4): the slip
+  re-words the first, and line 73 shows NOT ADJUSTED FOR INFLATION only.
+- The U payoffs (all six, stage 1's design) finish stamping about 0.1 s before the camera leaves each U ticket; U6's payoff
+  is readable for about half a second complete before the lift-off fades it.
+- Whisper hears line 72's "rupees" as "rubies" in the mix (0.88) and "rupees" in the bare cut; line 30's "rupees" is
+  "rubies" in the bare voice too: the voice's own p/b, not masking (no effect there; the score 30 dB under the voice).
+- The 6B ledger's cover is a dark madder-brown cloth (a bahi-khata's natural colour, muted), the only non-neutral prop colour
+  in chapter 6; its column rules are rani pink.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_sfx.py`, `make_score.py`, `mix_final.py`,
+  `burn_captions_end.py`, `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`,
+  `out/final_chunks.json`, `out/review_*.jpg`.
+- `items.py`: `Stencil`, `Ledger`, `HangTicket`, `IssueField`, `LogRod`, `TicketCrowd`, `EndPlate`, `Halo`.
+- `facts.py` STAGE 4 BLOCK (all asserted): 6A `AFTER_HEAD_S`, `FRESH_*`, `JIO_*`, `JAM_TODAY_*`, `JAM_CLAIM_*`; 6B
+  `LEDGER_*`, `IPO_NOTE_ROWS`, `NOMINAL_ROWS`, `PAST_ROWS`; the ladder `FIG_2026`, `RUNG_2026`, `FIG_2026_S`,
+  `HOLDERS_MULT_BIG` / `_SUB`, `LADDER_HEAD_S`; 6C `SW_JPL_N`, `JPL_GRID`, `ISSUE_HEAD_S`, `JPL_NAME_S`, `JPL_LISTED_S`,
+  `JPL_SRC_S`, `JPL_SW_S`, `JPL_CALC_S`, `ISSUE77_S`, `REL_*`; 6D `MCAP_HEAD_S`, `MCAP_DATE_S`, `MCAP_MULT_BIG` / `_SUB`,
+  `ROD_TICKS`, `ROD_END`, `ROD_HEAD_S`, `ROD_ENDS_S`; 6E `COPY_HEAD_S`, `LESSONS`, `BEGAN_S`, `SOURCE_S`; 6F `CANT_HEAD_S`,
+  `LIMITS`, `LICENCE_SUB_S`, `DEBT_SUB_S`, `PROM_NUM_S`, `PROM_SUB_S`, `CANT_SRC_S`, `SURV_NOTE_S`, `SURV_LBL_S`; `PAYOFF[6]`
+  (refined), `END_PLATE_S`, `CLOSE_ROWS`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L032_dhirubhai; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX                      # audio/mix.m4a
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 30 chunks of out/final_chunks.json, resumable
+ffmpeg -f concat -safe 0 -i $P/out/final_chunks/list.txt -i $P/audio/mix.m4a -map 0:v -map 1:a -c copy -shortest \
+    -movflags +faststart $P/out/final.mp4                      # (or render_final.py's own join -> out/final_video.mp4)
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key and the end-screen
+caption placement, and its `fetch_commons.py credits` would overwrite credits.md.)
+
 
 ## Done (stage 1, 28 Dec 2026)
 
@@ -740,8 +987,8 @@ the channel (see LAYOUT.md for how it differs from L026, L031 and Short 166).
 | 3 III The equity cult | `chapters/ch03.py` | 30-40 | 145.28 | 195.57 | 50.3 s | 155 | row 3 (y 5,800), shirting, right | BUILT (stage 2) |
 | 4 IV The chain | `chapters/ch04.py` | 41-54 | 198.37 | 274.55 | 76.2 s | 211 | row 4 (y 8,700), polyester/steel/pipe, left | BUILT (stage 3) |
 | 5 V The other side | `chapters/ch05.py` | 55-63 | 277.35 | 325.94 | 48.6 s | 141 | row 5 (y 11,600), pipe, right | BUILT (stage 3) |
-| 6 VI What to copy | `chapters/ch06.py` | 64-81 | 328.75 | 427.13 | 98.4 s | 291 | row 6 (y 14,500), pipe, left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 82-83 | 430.73 | 438.88 | 8.1 s + 7.45 s tail (end 446.33) | 31 | U6, then the lift-off to the whole counter | placeholder (stage 4) |
+| 6 VI What to copy | `chapters/ch06.py` | 64-81 | 328.75 | 427.13 | 98.4 s | 291 | row 6 (y 14,500), pipe, left (the ladder on the counter below) | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 82-83 | 430.73 | 438.88 | 8.1 s + 7.45 s tail (end 446.33) | 31 | U6, then the lift-off to the whole counter | BUILT (stage 4) |
 
 words 1249 total 446.334 end screen 430.334 446.334 (since stage 2)
 
@@ -858,6 +1105,16 @@ by hand).
 - A render worker re-loads scene.py, the chapters, items.py and facts.py for every chunk: never leave a half-written file
   in the film folder while a render runs (work in a scratch copy: `L032_PROJECT=<dir>` for probe_ch.py).
 
+- (stage 4) `np.convolve(x, ones(k)/k)` over a whole 48 kHz track is direct convolution (minutes for k = 7,200): the score
+  smooths its gain curves with cumulative sums (`make_score.smooth`).
+- (stage 4) The score's vocal gate must split near 650 Hz, not 900: a 900 Hz low-pass leaves 1-1.4 kHz (inside the 1-4 kHz
+  word check) ungated; line 50's "built" kept only 4 dB of margin until it moved.
+- (stage 4) The skill's `burn_captions.py --srt-only --out` with an ABSOLUTE path fails (`rel()` returns a str): give a
+  path relative to the project.
+- (stage 4) Check `thumb_t` on the render: stage 1's E(3) + 0.3 fell in the glide to 1B (blurred); 18.1 s is inside the hold.
+- (stage 4) A chunked render can start before the last chapter is built when the earlier chapters cannot change: cut the
+  plan just before the previous turn's J hold keys (their x / y are equal, so the spline's tangent there is 0).
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the
@@ -872,6 +1129,9 @@ by hand).
 - [x] Stage 3 (28 Dec 2026): chapters IV-V (`ch04.py`, `ch05.py`): THE CHAIN and its payoff (1C's open loop filled with
       crude oil on line 49), the care lines 58-62, the stage-3 facts block, new items, hero / typed of lines 41-63,
       recreations R15-R22, U4 / U5 payoffs, turns 3->4, 4->5, 5->6 stripped, contact sheets, 720p drafts, checks clean.
-- [ ] Stage 4: chapter VI, the finale and end screen (right 40 % empty for 16 s), continuity checks, sound (effects and a
-      score made in code; nothing sentimental at line 58), the full render, captions, thumbnail (the hook frame),
-      `credits.md`, pipeline files (`tools/film_spec.py`).
+- [x] Stage 4 (28 Dec 2026): chapter VI (`chapters/ch06.py`), the finale and end screen (`chapters/finale.py`; the right
+      40 % measured empty for the last 16 s), continuity checks (checks.py 0 findings 326-447, rule4 only quotes on their
+      pages, make_beats only the accepted line-58 warning), sound (110 synthesised effects, nothing at line 58; a score
+      made in code, level under 55-63, resolving on the last word), the mix (-15.0 LUFS, -2.5 dBTP), Whisper on the mix,
+      the full 1080p render (87 min: two runs and one re-rendered chunk) with captions and its review, the thumbnail (the hook frame at 18.1 s),
+      `credits.md`, the pipeline files (`tools/film_spec.py`; the description 3,515 bytes).

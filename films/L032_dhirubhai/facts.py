@@ -1224,6 +1224,129 @@ assert PAYOFF[5][1] == "58,000 TO OVER 35 LAKH SHAREHOLDERS"
 assert not any(w_ in " ".join(PAYOFF[5]).upper() for w_ in ("DIED", "SPLIT", "DIVIDED", "REUTERS", "CRITIC", "FEUD"))
 
 
+# ======================================================================== THE STAGE 4 BLOCK (28 Dec 2026): chapter VI, finale
+# Every on-screen string of chapter 6 and the finale, computed from the blocks above and asserted (the MODEL BLOCK, stage
+# 1's FILM BLOCK and the stage-2 / stage-3 blocks are untouched). No new research: phrases that live only in the research
+# file's docstring (copied verbatim into this file's docstring) are asserted against it. Rule 4 (never type 3+ consecutive
+# words the narrator says while they show) forced the splits and re-wordings noted beside the strings.
+
+# ---------------------------------------------------------------- 1. chapter VI (lines 64-81)
+# 6A after 2005 (5F's "?" ticket answered): three markings stencilled on the pipe, each sprayed on its word
+AFTER_HEAD_S = NEXT_TICKET_S                                             # "AFTER 2005" (5F's ticket, chapter VI's sub)
+assert AFTER_HEAD_S == "AFTER 2005"
+FRESH_YEAR_S = "NOV 2006"
+FRESH_NAME_S = "RELIANCE FRESH"                                          # rule 4: line 64 says "first Reliance Fresh store"
+FRESH_SUB_S = "ITS FIRST STORE · HYDERABAD"
+assert FRESH_S.startswith(FRESH_YEAR_S) and "FIRST RELIANCE FRESH STORE, HYDERABAD" in FRESH_S
+assert FIRST_RETAIL_STORE == "Nov 2006, Hyderabad (Reliance Fresh)" and 'first Reliance Fresh store "In November 2006"' in _DOC
+FRESH_SRC_S = "RELIANCE AGM · 19 JUN 2026"                               # [RIL-AGM49] (the 49th AGM)
+JIO_YEAR_S, JIO_NAME_S = JIO_LAUNCH[-4:], "JIO"                          # "2016", plain type (no logo)
+assert JIO_YEAR_S == "2016"
+JIO_NUM_S, JIO_OVER_S = f"{Q2FY27['jio_subs_m']} MILLION", "OVER"        # the voice: "over five hundred and forty million"
+JIO_NOTE_S = "SUBSCRIBERS · 30 SEP 2026"
+assert JIO_S == f"OVER {JIO_NUM_S} SUBSCRIBERS · 30 SEP 2026" and 'Jio "over 542 million"' in _DOC
+JIO_SRC_S = SRC_Q2FY27.replace(" RELEASE", "")                          # "RELIANCE RESULTS · 30 OCT 2026" (fits the column)
+assert JIO_SRC_S == "RELIANCE RESULTS · 30 OCT 2026"
+JAM_TODAY_HEAD_S = "JAMNAGAR TODAY"
+JAM_TODAY_NUM_S = f"{JAMNAGAR_TODAY['mbpd']}"                            # "1.4"
+JAM_TODAY_UNIT_S = "MILLION BARRELS PER DAY"                             # Reliance's own words; rule 4: line 66 says "a day"
+assert JAM_TODAY_NUM_S == "1.4" and "with 1.4 million barrels per day (MMBPD)" in _DOC
+JAM_CLAIM_TAG_S = "RELIANCE'S CLAIM"
+JAM_CLAIM_S = ("WORLD'S LARGEST", "SINGLE-SITE", "REFINERY")              # rule 4: three strings (line 66's words)
+assert "the largest and most complex single-site refinery in the world" in _DOC
+JAM_CLAIM_SRC_S = SRC_REFINE                                             # "RELIANCE, REFINING PAGE · RIL.COM"
+# 6B Reliance's own maths: ₹1,000 in the 1977 issue -> ₹56,88,750 (31 Mar 2025), in a merchant's account book (an
+# ILLUSTRATION: the figures are Reliance's); past results (re-worded: rule 4, line 68 says the stock sentence)
+LEDGER_HEAD_S = "RELIANCE'S OWN CALCULATION"                             # rule 4: line 67 says "Reliance's own maths"
+LEDGER_ROWS = (("1977", "IN THE 1977 ISSUE", IPO_1000_S[0]),
+               ("31 MAR 2025", "WORTH (INCL. JFS)", IPO_1000_S[1]))
+assert IPO_1000_S == ("₹1,000", "₹56,88,750") and IPO_1000_VALUE["as_of"] == "31 Mar 2025"
+LEDGER_FOOT_S = "ILLUSTRATION · AN ACCOUNT BOOK · THE FIGURES ARE RELIANCE'S"
+IPO_NOTE_ROWS = ("RELIANCE'S OWN CALCULATION", "31 MAR 2025", "INCL. JIO FINANCIAL SERVICES SHARES",
+                 "RELIANCE, DUBAI EXPO PAGE")
+assert " · ".join(IPO_NOTE_ROWS[:3]) == IPO_1000_NOTE and SRC_EXPO.startswith(IPO_NOTE_ROWS[3])
+assert "(including Jio Financial Services)" in _DOC and IPO_1000_VALUE["incl"] == "Jio Financial Services shares"
+NOMINAL_ROWS = tuple(NOMINAL.split(" · "))                               # ("NOT ADJUSTED FOR INFLATION", "RUPEES OF EACH YEAR")
+assert " · ".join(NOMINAL_ROWS) == NOMINAL and len(NOMINAL_ROWS) == 2
+PAST_ROWS = ("PAST RESULTS ARE NO PROMISE OF FUTURE ONES", "NOT A RECOMMENDATION · " + NOT_ADVICE)
+assert PAST_RESULTS.startswith("PAST RESULTS") and PAST_ROWS[1].endswith("FOR EDUCATION ONLY · NOT FINANCIAL ADVICE")
+# 6C the ladder completed (ONE FIGURE = 58,000; the same figure size and pitch as 4F / 5A, laid in RUNG_GEOM's 2 rows with
+# the labels above the rungs: 87.5 figures = 44 columns)
+FIG_2026 = HOLDER_UNITS["30 Sep 2026"]
+assert abs(FIG_2026 - 87.46) < 0.01 and FIG_2026 / FIG_1977 == shareholder_mult
+RUNG_2026 = ("SEP 2026", HOLDERS_NOW_S)                                  # ("SEP 2026", "50,72,457")
+FIG_2026_S = f"≈ {FIG_2026:.1f} FIGURES · {HOLDERS_NOW_S} ÷ {IPO_INVESTORS_S} · {COMPUTED}"
+assert FIG_2026_S.startswith("≈ 87.5 FIGURES · 50,72,457 ÷ 58,000")
+assert int(math.ceil(FIG_2026 / RUNG_GEOM["rows"])) == 44 and 44 * RUNG_GEOM["px"] < CHAIN_W
+HOLDERS_MULT_BIG = f"≈ {shareholder_mult:.0f}×"                          # "≈ 87×" (the voice: "about eighty-seven times")
+HOLDERS_MULT_SUB = f"THE {IPO_INVESTORS_S} OF 1977 · {COMPUTED}"
+assert HOLDERS_MULT_S == f"{HOLDERS_MULT_BIG} {HOLDERS_MULT_SUB}"
+LADDER_HEAD_S = "THE SHAREHOLDER LADDER"
+# 6C' ISSUE VS ISSUE on the bare counter below row 6 (as 1B's field lies above row 1): ONE SWATCH = THE WHOLE 1977 ISSUE
+SW_JPL_N = int(round(SW_JPL))                                            # 10,705 swatches
+JPL_GRID = (104, 103)                                                    # 104 columns; the top row is short (a notch)
+assert SW_JPL_N == 10_705 and JPL_GRID[0] * JPL_GRID[1] >= SW_JPL_N > JPL_GRID[0] * (JPL_GRID[1] - 1)
+ISSUE_HEAD_S = "ISSUE VS ISSUE · ONE SCALE"
+JPL_NAME_S, JPL_LISTED_S = "JIO PLATFORMS", "LISTED 28 OCT 2026"         # rule 4: line 70 says "Jio Platforms listed"
+assert JPL_IPO["listed"] == "28 Oct 2026"
+JPL_SRC_S = "RELIANCE · 30 OCT 2026"
+JPL_SW_S = f"≈ {ind(round(SW_JPL, -2))} SWATCHES"                        # "≈ 10,700 SWATCHES"
+JPL_CALC_S = f"= {JPL_GROSS_S} ÷ {IPO_RAISED_S} · {COMPUTED}"            # "= ₹30,188 CRORE ÷ ₹2.82 CRORE · COMPUTED"
+assert JPL_SW_S == "≈ 10,700 SWATCHES" and JPL_MULT_S.startswith("≈ 10,700×")
+ISSUE77_S = ("1977", "THE WHOLE ISSUE", "= ONE SWATCH")
+# 6C'' Reliance's release of 30 Oct 2026, Mukesh Ambani's words as it quotes them (a RECREATION: the release's words only)
+REL_HEAD_S = "RELIANCE RELEASE · 30 OCT 2026"
+REL_FOOT_S = "RECREATION · THE RELEASE'S WORDS ONLY"
+REL_WHO_S = "MUKESH AMBANI · AS QUOTED IN IT"
+assert Q_EQUITY_CULT_2026 == Q_MUKESH_2026 and "the equity cult" in Q_EQUITY_CULT_2026
+# 6D the market value on a log scale (a brass measuring rod: every mark x10; never a linear bar)
+MCAP_HEAD_S = "MARKET VALUE"
+MCAP_DATE_S = "AS OF 2 DEC 2026 · BUSINESS TODAY"
+assert MCAP_NOTE == "MARKET VALUE · " + MCAP_DATE_S.split(" · ")[0] + " · " + SRC_BT26
+MCAP_MULT_BIG = "≈ 1.8 LAKH ×"
+MCAP_MULT_SUB = "THE ₹10 CRORE OF 1977"
+assert MCAP_MULT_S.startswith(MCAP_MULT_BIG + " " + MCAP_MULT_SUB) and MCAP_1977_S == "₹10 CRORE"
+ROD_TICKS = []                                                           # ₹10 crore x 10^k, k = 0..5
+for k_ in range(6):
+    v_ = MCAP_1977 * 10 ** k_
+    lbl_ = f"₹{ind(v_ / CRORE)} CR" if v_ < LAKH_CRORE else f"₹{v_ / LAKH_CRORE:.0f} LAKH CR"
+    ROD_TICKS.append((k_, lbl_))
+assert [s_ for _, s_ in ROD_TICKS] == ["₹10 CR", "₹100 CR", "₹1,000 CR", "₹10,000 CR", "₹1 LAKH CR", "₹10 LAKH CR"]
+ROD_END = math.log10(mcap_mult)                                          # 5.26 marks of x10 from 1977 to 2 Dec 2026
+assert 5.26 < ROD_END < 5.27 and abs(10 ** ROD_END - 1_82_500) < 1e-6
+ROD_HEAD_S = "A LOG SCALE · EACH MARK = ×10"
+ROD_ENDS_S = ("1977", "2 DEC 2026")
+# 6E what to copy: three tickets (rule 4: no ticket repeats 3+ spoken words of lines 74-77)
+COPY_HEAD_S = CHAPTERS[6][1]                                             # "WHAT TO COPY"
+LESSONS = (("1", "KNOW YOUR CHAIN", "CHAPTERS II AND IV"),
+           ("2", "EARN TRUST, SHARE GAINS", "CHAPTER III"),
+           ("3", "SCALE, LINK BY LINK", "CHAPTER IV"))
+BEGAN_S, SOURCE_S = "HE BEGAN HERE", "THE SOURCE"                        # line 75: began in the middle -> toward the source
+assert CHAIN_S2[0][1] == "YARN TRADING" and CHAIN_S2[4][1].startswith("CRUDE OIL")
+# 6F what can't be copied (rule 4: never "WHAT YOU CAN'T COPY")
+CANT_HEAD_S = "NOT COPYABLE"
+LIMITS = ("THE LICENCE ERA", "BORROWED MONEY", "FAMILY CONTROL", "SURVIVORSHIP BIAS")
+LICENCE_SUB_S = ("BEFORE 1991", "SEE CHAPTER IV")                        # line 44: licences scrapped from 1991 (the only politics)
+DEBT_SUB_S = ("GROSS DEBT", "30 SEP 2026")
+assert 'outstanding debt ₹384,952 crore' in _DOC and DEBT_S == "₹3.85 LAKH CRORE"
+PROM_NUM_S = PROMOTER_S.split(" ")[2]                                    # "50.44%"
+PROM_SUB_S = ("PROMOTER GROUP", "30 SEP 2026")
+assert PROM_NUM_S == "50.44%" and "promoter group 50.44%" in _DOC
+CANT_SRC_S = ("SOURCES: " + SRC_Q2FY27.replace(" RELEASE · ", ", ") + " (DEBT) · " + SRC_SHP.replace("RELIANCE ", "")
+              .replace(" · ", ", "))
+assert CANT_SRC_S == "SOURCES: RELIANCE RESULTS, 30 OCT 2026 (DEBT) · SHAREHOLDING FILING, 30 SEP 2026"
+SURV_NOTE_S = "ILLUSTRATION"
+SURV_LBL_S = ("ONE TOLD", "MANY UNTOLD")                                 # rule 4: line 81 says "this story is told"
+# ---------------------------------------------------------------- 2. the finale (lines 82-83) and U6
+# U6 refined: stage 1's lines read under 20 px caps on the ticket at the turn's zoom (as U4's did); shorter, same meaning
+PAYOFF[6] = ("VI · WHAT TO COPY", "COPY: KNOW THE CHAIN, EARN TRUST", "NOT: THE LICENCE ERA, DEBT, CONTROL")
+assert all(len(s_) <= 36 for s_ in PAYOFF[6][1:])
+END_PLATE_S = DESK_S                                                     # "₹150" + the table-and-chair pictogram (1A's desk
+assert END_PLATE_S == "₹150"                                             # card, line 82; "A MONTH" is the voice's: rule 4)
+CLOSE_ROWS = (NOT_ADVICE, NOT_AFFILIATED)                                # the closing rows under the counter
+assert " · ".join(CLOSE_ROWS) == DISCLAIMER
+
+
 # ======================================================================== (later stages: add your blocks ABOVE this line)
 if __name__ == "__main__":
     print("L032_dhirubhai facts: every assert passed.")

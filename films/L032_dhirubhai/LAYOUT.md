@@ -160,20 +160,27 @@ STATE.md "What chapter 5 contains" (CARE rules in STATE.md; the plan below, as s
   no pink).
 - **5F** (63) 1A's desk card returns small (₹150 A MONTH: the question "what did it turn into?"); the arrow out RIGHT.
 
-### VI WHAT TO COPY (row 6, pipeline, lines 64-81; LEFT) — plan
-- **6A** (64-66) NOV 2006 RELIANCE FRESH · 2016 JIO, OVER 542 MILLION (30 SEP 2026) · JAMNAGAR TODAY 1.4 MILLION BARRELS A
-  DAY (RELIANCE CALLS IT THE LARGEST SINGLE-SITE REFINERY IN THE WORLD). Jio and Campa: one line each at most.
-- **6B** (67-68) ₹1,000 -> ₹56,88,750 · RELIANCE'S OWN CALCULATION · 31 MAR 2025 · INCL. JIO FINANCIAL SERVICES SHARES
-  (`F.IPO_1000_S`, `F.IPO_1000_NOTE`) with `F.PAST_RESULTS` on screen.
-- **6C** (69-71) the ladder complete: 50,72,457 (≈ 87×); ISSUE VS ISSUE on one scale: ONE SWATCH = THE WHOLE 1977 ISSUE
-  -> Jio Platforms ₹30,188 CRORE (≈ 10,700 swatches, 28 Oct 2026; the voice: "about thirty thousand crore"); the 30 Oct
-  2026 release page with Mukesh Ambani's equity-cult sentence (`F.Q_EQUITY_CULT_2026`).
-- **6D** (72-73) MARKET VALUE ₹18.25 LAKH CRORE · AS OF 2 DEC 2026 (`F.MCAP_S`, `F.MCAP_NOTE`, `F.MCAP_USD_S`); ≈ 1.8 LAKH ×
-  THE ₹10 CRORE OF 1977 · NOT ADJUSTED FOR INFLATION (`F.MCAP_MULT_S`).
-- **6E** (74-77) WHAT TO COPY: three tickets KNOW YOUR CHAIN · EARN TRUST, SHARE THE UPSIDE · THINK IN SCALE (re-word so no
-  ticket repeats 3+ spoken words: rule 4).
-- **6F** (78-81) WHAT NOT TO: THE LICENCE ERA · BORROWED MONEY (`F.DEBT_S` · 30 SEP 2026) · FAMILY CONTROL (`F.PROMOTER_S`) ·
-  SURVIVORSHIP BIAS; `F.DISCLAIMER`; last key E(81) - 0.15.
+### VI WHAT TO COPY (row 6, pipeline, lines 64-81; LEFT) — BUILT (stage 4), see chapters/ch06.py docstring and STATE.md
+"Done (stage 4)"
+- **6A** (64-66) AFTER 2005 (5F's "?" answered): three markings STENCILLED on the pipe, sprayed on their words ("????" ghosts
+  before): NOV / 2006 · RELIANCE FRESH · ITS FIRST STORE · HYDERABAD; 2016 · JIO · OVER 542 MILLION · SUBSCRIBERS · 30 SEP
+  2026 (Jio's one line); TODAY · JAMNAGAR · RELIANCE'S CLAIM (tag) · WORLD'S LARGEST / SINGLE-SITE / REFINERY · 1.4 MILLION
+  BARRELS PER DAY (Reliance's words).
+- **6B** (67-68) a merchant's ACCOUNT BOOK (bahi-khata, ILLUSTRATION): RELIANCE'S OWN CALCULATION, 1977 ₹1,000 -> 31 MAR 2025
+  ₹56,88,750 (pink, double-ruled), INCL. JIO FINANCIAL SERVICES SHARES, NOT ADJUSTED FOR INFLATION; the past-results slip lit
+  while line 68 plays (re-worded: rule 4) with FOR EDUCATION ONLY · NOT FINANCIAL ADVICE.
+- **L** (69) THE SHAREHOLDER LADDER completed ON THE BARE COUNTER below row 6, between 6B and 6C (x = 18,900, y = 16,450; the
+  camera steps off the bolt as 1B did above row 1): 1977 1 · JUN 2000 37.9 · APR 2002 60.3 · SEP 2026 87.5 figures
+  (RUNG_GEOM, 2 rows, labels above the rungs), 50,72,457, ≈ 87× (cream and pink on the teak).
+- **6C** (70-71) ISSUE VS ISSUE · ONE SCALE: the 1977 issue = ONE swatch (pink, ringed) beside 10,705 swatches (104 columns,
+  same size and pitch) laid on "thirty thousand crore"; JIO PLATFORMS / LISTED 28 OCT 2026, ₹30,188 CRORE, ≈ 10,700
+  SWATCHES; Reliance's 30 Oct 2026 release (RECREATION) with Mukesh Ambani's sentence, "the equity cult" underlined.
+- **6D** (72-73) MARKET VALUE ₹18.25 LAKH CRORE (2 DEC 2026 · BUSINESS TODAY); a brass measuring rod engraved as a LOG SCALE
+  (a mark per ×10), its spans inked pink to the far end, ≈ 1.8 LAKH × THE ₹10 CRORE OF 1977, NOT ADJUSTED FOR INFLATION.
+- **6E** (74-77) WHAT TO COPY: three printed hang tickets (1 KNOW YOUR CHAIN · 2 EARN TRUST, SHARE GAINS · 3 SCALE, LINK BY
+  LINK) lit on "First" / "Second" / "Third"; THE CHAIN lit, HE BEGAN HERE / THE SOURCE and the pink arrow along it.
+- **6F** (78-81) NOT COPYABLE: four plain cards (THE LICENCE ERA · BORROWED MONEY ₹3.85 LAKH CRORE · FAMILY CONTROL 50.44% ·
+  SURVIVORSHIP BIAS with a field of blank merchant's tickets, one lit); sources; F.DISCLAIMER; the pink arrow out left.
 
 ## The turns (scene.py owns them; 2.8 s pause after lines 18, 29, 40, 54, 63)
 
@@ -182,17 +189,18 @@ camera follows the fold DOWN 2,900 px to J(n+1) (at the same ticket column), hol
 the numeral re-inked rani pink at L - 0.30; the chapter's first key at L + 0.45 .. 0.55 on its station A (5,400 px away
 along the row). Payoffs: `F.PAYOFF` (stages refine 2-6 in their own facts blocks: re-assign `PAYOFF[n]`).
 
-## The finale and the end screen (stage 4: chapters/finale.py)
+## The finale and the end screen (stage 4: chapters/finale.py) — BUILT
 
-Line 81's 3.6 s gap is the turn onto U6 (at the LEFT ticket column, x = -5400, y = 14,500) and the **lift-off**: one zoom
-about a fixed point to the whole counter at `ctx.Z_END` (≈ 0.0368), its centre at `ctx.END_AT` = 30 % / 37 % of the frame:
-the counter spans **6-54 % across, 15-59 % down**; the **right 40 % is the dark shop floor** (nothing enters it from the
-end screen's start, `meta.json` `end_screen`: L(82) - 0.4 for 16.0 s; set the tail with set_tail32.py if the timing
-moves). In that view the whole chain reads in one picture: the swatch field top left, the yarn row, suiting, shirting,
-the polyester-steel-pipe row and the pipe rows down to the cap. Ideas for stage 4: 1A's ₹150 desk card as a small rani-pink
-plate over station 1A on line 82 ("It began with a table and a chair"), a soft pink halo on the swatch field (the 16,799)
-and on the pipe's end; type fades from the stations at the lift-off (`items.type_out`); `F.DISCLAIMER` as closing rows
-under the counter, left of 54 %.
+Line 81's 3.6 s gap is the turn onto U6 (x = -5400, y = 14,500: the payoff VI · WHAT TO COPY / COPY: KNOW THE CHAIN, EARN
+TRUST / NOT: THE LICENCE ERA, DEBT, CONTROL stamped at E(81) + 0.1, held E + 0.55 .. E + 1.10) and the **lift-off**: one
+zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole counter at `ctx.Z_END` (≈ 0.0368), its centre at
+`ctx.END_AT` = 30 % / 37 %: the counter spans **6-54 % across, 15-59 % down**; the **right 40 % is the dark shop floor**
+from the end screen's start (430.334 s, `meta.json` `end_screen`). Every station's small type fades as the lift-off begins
+(`items.type_out`; Txt / Num / Tag / the U payoffs get a t_out). Line 82: on "table" 1A's desk card returns as a small
+rani-pink plate over station 1A (₹150 and the table-and-chair pictogram, `items.EndPlate`, a soft `Halo`). Line 83: a soft
+pink halo at the pipe's end on "chain" and round the shareholder ladder on the counter on "trust". From L(82) + 0.1 the
+closing rows F.DISCLAIMER (two rows, 28 px caps) at 65.5 % / 70.5 % down, 7.5 % across, left of 54 %. A 1.2 % push-in to
+the end; fade-out 0.6 s.
 
 ## Photos (photos.json; graded natural)
 

@@ -229,6 +229,9 @@ def build(film, doc, ctx):
     t_push = t_there - 0.05                                             # the labels leave as the camera pushes in on the page
     add(LitTxt(F.BSE_PHOTO_S, ex - 1640, ey + 545, 120, t_lay, t_bse - 0.05, align="left", track=0.05, t_out=t_push))
     note(F.P02_CREDIT_S, ex - 1640, ey + 650, t_lay, size=84, align="left", t_out=t_push)
+    # (stage 4) the credit comes back as the push-in ends (out of frame during the push), so the photo never passes
+    # without it in the glide to 2F
+    note(F.P02_CREDIT_S, ex - 1640, ey + 650, E(28) - 0.35, size=84, align="left")
     pw, ph_ = 1500, 1260
     psize = 66
     plines, pst = page_lines(F.Q_BSE_LINES, psize, pw * 0.82)
