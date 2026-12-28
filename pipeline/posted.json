@@ -3220,5 +3220,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L031_buffett",
+    "video_id": "jF5C1fVtywY",
+    "url": "https://youtu.be/jF5C1fVtywY",
+    "title": "Warren Buffett's 'Dumbest' Stock Is Now Worth $1.2 Trillion",
+    "uploaded_at": "2026-12-28T09:34:21Z",
+    "publish_at": "2027-01-15T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
