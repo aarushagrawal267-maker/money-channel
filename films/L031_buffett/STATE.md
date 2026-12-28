@@ -1,6 +1,6 @@
 # L031_buffett: build state (read this first, then LAYOUT.md)
 
-Long cinematic film, 1920x1080, **8:01.2 (481.181 s)**, 93 lines, 1,348 spoken words, 6 takes. "Warren Buffett's 'Dumbest'
+Long cinematic film, 1920x1080, **8:00.4 (480.427 s)**, 93 lines, 1,349 spoken words, 6 takes. "Warren Buffett's 'Dumbest'
 Stock Is Now Worth $1.2 Trillion". Airs **Fri 15 Jan 2027, 23:30 IST**. A NEW topic (planned as L011_buffett, never made),
 pillar `markets`, currency USD, global audience first. Facts ONLY from the verified research of 28 Dec 2026
 (`pipeline/specs/L031_buffett_research.py`, `pipeline/specs/L031_buffett_sources.md`): no new research. Related films
@@ -8,12 +8,13 @@ pillar `markets`, currency USD, global audience first. Facts ONLY from the verif
 52; not repeated here), `150_buffett_coke_dividend` (Short: Coca-Cola appears here only as a one-line callback, line 44),
 `L022_compounding` (snowfield look). Built in 4 stages by separate agents.
 
-**STATE: STAGE 1 DONE (28 Dec 2026).** Facts, script, the voice (built, checked, FROZEN), meta.json, photos, LAYOUT.md,
-the scaffold and chapter 1 are done; chapters 2-6 and the finale are placeholders (the film builds and probes end to
-end). Nothing is uploaded, scheduled, committed or pushed.
+**STATE: STAGE 2 DONE (28 Dec 2026).** Stage 1: facts, script, the voice (built, checked, FROZEN), meta.json, photos,
+LAYOUT.md, the scaffold and chapter 1. Stage 2: line 73 re-worded and re-voiced alone (see "Done (stage 2)"), chapters 2
+and 3 built, probed, checked, stripped and drafted. Chapters 4-6 and the finale are placeholders (the film builds and
+probes end to end). Nothing is uploaded, scheduled, committed or pushed.
 Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
 `audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines), with the
-stage-1 files.
+stage-1 and stage-2 files (T05 changed in stage 2: its line 73).
 
 ## CARE RULES: WARREN BUFFETT DIED ON 1 DEC 2026, AGED 96 (every stage, every frame)
 
@@ -120,7 +121,7 @@ with L025-L030.
   close (Aug 2024); **the tax: $26.8B, a record, a $1M check every 20 minutes would fall short; when he took over, not a
   dime (loop A closed)**; May 2025 -> Abel CEO 1 Jan 2026; Abel's first letter, the table: 19.7% vs 10.5%, six million vs
   forty-six thousand percent, $1,000 -> $61M vs $462K, 40 of 61 years, once almost half lost; the stock at $7.50 now
-  above $860,000; Chairman Emeritus Sep 2026, Howard chairman; **"Warren Buffett died on 1 December 2026. He was 96."**)
+  for more than $800,000 (stage 2's wording); Chairman Emeritus Sep 2026, Howard chairman; **"Warren Buffett died on 1 December 2026. He was 96."**)
   · VI WHAT TO COPY (76-91: not the float, not $44B deals, not a 60-year head start; 28% -> 11% vs about 10%; the index
   won 2016-25; "our size takes its toll"; his will: 90% low-cost S&P 500 index fund, 10% short-term government bonds;
   the bet: +125.8% vs +36.3%, "Fees never falter", Girls Inc. $2.2M; the habits: low costs, what you understand,
@@ -132,11 +133,11 @@ with L025-L030.
   "Rule No. 1", the 2008 op-ed, the NICO-for-Berkshire $100B, the last Thanksgiving "kindness compounds" line (kept out
   of the close on purpose: the brief asked for a usable lesson there, and it would read as a eulogy after line 75).
 - Voice: **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail
-  **8.705 s** (`meta.json`; set by `tools/set_tail31.py` so the end screen is exactly the last 16.0 s from `L(92) − 0.4`
-  = 465.181 s), one take per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses,
-  `tools/chatterbox_film.py`), chapter pauses **2.8 s** (`gap_after` of lines 20, 33, 45, 58, 75), line 91's
-  `gap_after` **3.6 s** (the finale's lift-off), breathing gaps 0.6-1.1 s. Total **481.18 s (8:01.2)**, 1,348 spoken
-  words.
+  **8.706 s** since stage 2 (`meta.json`; set by `tools/set_tail31.py` so the end screen is exactly the last 16.0 s from
+  `L(92) − 0.4` = 464.427 s; stage 1: 8.705 s and 465.181 s), one take per chapter (each line voiced on its own,
+  seed 1000 x id + attempt, joined with 0.65 s pauses, `tools/chatterbox_film.py`), chapter pauses **2.8 s**
+  (`gap_after` of lines 20, 33, 45, 58, 75), line 91's `gap_after` **3.6 s** (the finale's lift-off), breathing gaps
+  0.6-1.1 s. Total **480.43 s (8:00.4)** since stage 2 (stage 1: 481.18 s), 1,349 spoken words.
   How it was built (all logged): `tools/film_build.sh films/L031_buffett voice` voiced all 93 lines in one run (04:25-05:00
   UTC, `audio/chatterbox.log`, build log `scratchpad/L031/voice_build.log`): small.en check 93 lines, 0 below 0.85.
   Pronunciation test first (`scratchpad/L031/name_test.py`, `names.txt`, `name_test.log`: small.en + medium.en): every
@@ -155,6 +156,8 @@ with L025-L030.
   Remaining medium.en differences are spelling / number forms only: 10 "board minute said" (the s merges into
   "said"), 34 "C's candies" (See's), 37 "helped by" (buy), 45 "a float" (the float), 51 / 68 "Berkshire shares"
   (Berkshire's), 66 "January 1, 2026", 75 "December 1, 2026. He was 96."
+  **Stage 2 changed line 73 only** (see "Done (stage 2)": re-voiced alone and spliced into T05, both models heard it
+  exactly; lines 1-72 keep their times to the millisecond, 74-93 moved 0.755 s earlier).
   **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice`
   (except with `KEEP_TAKES=1`, which only re-splits the same takes):** every time in every chapter would move.
   (`hero` / `typed` may be edited; then run only `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project
@@ -174,9 +177,9 @@ with L025-L030.
   $1.2 trillion (1) · A dying mill, 1954-1962 (10) · The cigar butt and the takeover (13) · His mistake, and the engine:
   float (21) · See's Candies and GEICO (34) · Ajit Jain and Coca-Cola (42) · GEICO, the $1M bet, BNSF and Apple (46) ·
   $1 trillion and a record tax bill (59) · The scoreboard: 19.7% vs 10.5% (67) · What you can copy (76) · The index fund
-  and the bet's result (82) (0:00, 0:42, 1:00, 1:38, 2:40, 3:24, 3:50, 4:53, 5:35, 6:23, 6:52; the shortest is 18 s);
-  `end_screen` {start 465.181, end 481.181, after line 91}. Generator: `tools/make_meta31.py` (re-run after any timing
-  change: it also measures the description).
+  and the bet's result (82) (0:00, 0:42, 1:00, 1:38, 2:40, 3:24, 3:50, 4:53, 5:35, 6:22, 6:51 since stage 2; the
+  shortest is 18 s); `end_screen` {start 464.427, end 480.427, after line 91} (stage 2; stage 1: 465.181-481.181).
+  Generator: `tools/make_meta31.py` (re-run after any timing change: it also measures the description).
 - `photos.json` + `assets/`: 5 credited photos REUSED from `assets/photos/` (graded `natural`): P01 Warren Buffett, a
   tight portrait (Aaron Friedman, CC BY 2.0; built into 1B; no year claimed for it), P02 the WELCOME BERKSHIRE HATHAWAY
   SHAREHOLDERS roadside sign (Neubie, CC BY 2.0; planned V/VI), P03 Apple's former Infinite Loop HQ (chatani, CC BY 2.0;
@@ -250,6 +253,161 @@ with L025-L030.
   (now 70-72); 1F's slip overlapped the bobbin field (smaller field, slip lower); the 1C tapes read as blank when laid
   out (stronger unlit tape and type); the legend plate showed at the bottom of frame 0 (moved to the far left).
 
+## Done (stage 2, 28 Dec 2026)
+
+### Line 73 re-worded and re-voiced (job A, done first)
+
+- Why: line 73 said "now trades above $860,000 a share"; the 18 Dec close ($863,236.63) was only 0.4% above that, the
+  film airs 15 Jan 2027 and a YouTube video cannot be edited after upload. New `text`: "The stock he first bought at
+  $7.50 now trades for more than $800,000 a share." / `spoken`: "... at seven dollars fifty now trades for more than
+  eight hundred thousand dollars a share." (the fact note of lines 67-73 says why). `gap_after` (0.9) and `id`
+  unchanged; no other line's text / spoken / gap / id was touched (checked against stage 1's script.json).
+- Method: stage 1's single-line splice. `scratchpad/L031/splice31.py 73` (same voice settings, seed 1000 x 73 + 10 +
+  attempt): attempt 0 accepted (4.50 s); **small.en and medium.en (beam 5) both heard "The stock he first bought at $7.50
+  now trades for more than $800,000 a share."** (ratio 1.0); spliced into T05 between the 0.65 s pauses (72.24-77.52 s of
+  the take). Log `scratchpad/L031/s2/splice73.log`. After the re-split, medium.en on `audio/lines/seg73.wav`: 1.00, the
+  same words (`audio/voice_check_medium.json` row 73; `audio/voice_check.json` row 73 updated by the splice).
+- Then `KEEP_TAKES=1 tools/film_build.sh films/L031_buffett voice` (re-split, `split_takes` flags nothing),
+  `tools/set_tail31.py` (tail 8.705 -> **8.706 s**), the same voice step again (narration with the new tail),
+  `films/_kit/word_times.py`, `make_beats.py` (0 warnings), `tools/make_meta31.py` (only `tail` and `end_screen`
+  changed). T01-T04 and T06 are byte-identical (md5 as in `scratchpad/L031/voice_hash.txt`); T05 md5 now
+  5e01b8b450aaf0644cf1d4741cb9ee2f.
+- New times: **line 73 365.73-370.117 s** (was -370.872); **lines 1-72 keep exactly their start / end** (timing.json
+  compared line by line) and their word times (word_times.py, re-run over the whole take, had nudged three words of
+  lines 70-72 by 0.02 s on the SAME audio; stage 1's word times of lines 1-72 were put back, so `W()` of 1-72 is
+  identical); **lines 74-93 moved 0.755 s earlier**; total **480.427 s (8:00.4)**, 1,349 words; end screen
+  **464.427-480.427** (exactly 16.0 s from `L(92) − 0.4`); YouTube chapters "What you can copy" 6:22 and "The index fund
+  and the bet's result" 6:51 (were 6:23 / 6:52; the shortest is still 18 s). `ctx.t_final`, the turns and the
+  placeholder finale follow `ctx.L` / `ctx.E` (nothing in scene.py is tied to the old length; `END_AT` / `Z_END` /
+  `CAM_END` are geometry). Chapter 1 renders pixel-identical to stage 1's code and audio (frames 0, 17, 45, 70, 92,
+  96.5, 98 compared: max difference 0); the whole film builds and probes (`probe_ch.py 7`: the finale placeholder).
+- `facts.py` stage-2 block: `PRICE_FLOOR = 800_000`, **`PRICE_FLOOR_S = "MORE THAN $800,000"`**, asserted below the 1 Dec,
+  18 Dec and 24 Dec closes (the 18 Dec close is 7.9% above it). Stage 1's assert `PRICE_NOW > 860_000` stays (true of
+  the dated close).
+
+### Chapters 2 and 3 (job B)
+
+- `chapters/ch02.py` (storey 2, travelled LEFT, looms 2A..2F at x = 27,000 ... 0) and `chapters/ch03.py` (storey 3,
+  RIGHT, 3A..3F at x = 0 ... 27,000); each module's docstring lists its looms.
+- New items in `items.py` (listed in its docstring): `wrap_words`, `Tally`, `Dial`, `InkStamp`, `FloatSpool`, `Loupe`,
+  `BrassPlate`, `CandyBox`, `Bar`, `DateBeam`, and `MillBoard.machines` / `set_gap_kind` / `belt_phase` (a storey that
+  is a WORKING textile floor until a time, then coasts to rest; empty by default, so storeys 1-2 draw as stage 1 built
+  them). `facts.py` stage-2 block: every chapter-2/3 string and derived figure, asserted (the float in bobbins
+  0.019 / 0.039 / 0.237 / 1.632, ×2.05 COMPUTED, See's 76 and 1.6 bobbins at ONE BOBBIN = $25 MILLION, GEICO 1951 /
+  1976 / 33.3%, Coca-Cola 63% OF THE COST, 1990 $1,632 MILLION, the tally's 1967-1984; phrases that live only in the
+  research docstring are asserted against `__doc__`). `photos.json` recreations R3-R8. `script.json` hero / typed of
+  lines 21-45 rewritten to what is built (`scratchpad/L031/s2/tools/heroes_s2.py`, asserts text / spoken / gap
+  unchanged); `make_beats.py` 0 warnings.
+
+### What chapter 2 contains (II · THE ENGINE, lines 21-33)
+
+- A (21) THE TEXTILE YEARS: **18** (Zilla Slab 820, cobalt) lands on "eighteen", YEARS / OF STRUGGLE; right, 1D's 14 mill
+  icons return (9 dark: 1955-1962: 9 OF 14 SHUT) over a TALLY of 18 strokes scratched on through the line (ONE STROKE =
+  ONE YEAR, 1967 ... 1984).
+- B (22-24) the 2024 letter page (RECREATION, HIS LAST ANNUAL LETTER; `Q_MISTAKE_2024` typed, each line highlighted as
+  read, the "mistake" line on "mistake"); **$200 BILLION** lands on "two hundred" with the tag HIS 2010 WHAT-IF, NOT AN
+  ACCOUNTING LOSS and CNBC, SQUAWK BOX · 18 OCT 2010; two bars: BERKSHIRE, OCT 2010 (solid, on "Berkshire") and ×2 · HIS
+  WHAT-IF (the same solid half + a hatched, dashed half growing on "twice"), the dashed half bracketed THE $200 BILLION.
+  The NICO "$100 billion" mistake is not shown.
+- C (25-26) 1967 · INSURANCE: NATIONAL / INDEMNITY (on "National"), WITH NATIONAL FIRE & MARINE, **$8.6 MILLION** (on
+  "eight"); a stopwatch whose cobalt quarter sweeps to 15, **15 MINUTES** on "fifteen"; the contract as a full page and a
+  half page of grey rows only (RECREATION), 1½ PAGES on "page"; NO LAWYERS stamped in ink on "lawyer".
+- D (27-30) FLOAT (ILLUSTRATION): the camera arrives wide (zoom 0.74, the windows either side; scene.py's first grey
+  key on "float") as FLOAT lands; a big spool: PREMIUMS IN · NOW (the top thread runs in on "up front", the winding
+  rises), CLAIMS OUT · LATER (the bottom thread runs out on "later"), HELD IN BETWEEN, and on "invests" the winding turns
+  COBALT and INVESTED lights; then a push-in (zoom 1.18) on the 2021 letter page (`Q_FLOAT_2021` highlighted).
+- E (31-32) **ONE BOBBIN = $1 BILLION** introduced (header in cobalt): one big bobbin; a brass loupe over its foot shows
+  ONE WRAP of cobalt thread on "nineteen" ($19 MILLION · 1967 = 0.019 OF A BOBBIN) and a second on "thirty-nine" ($39
+  MILLION · 1970 = 0.039); ×2.05 · COMPUTED on "doubled".
+- F (33) right to left (the storey's direction): THE MILL (TEXTILES, 1970), THE FLOAT (the bobbin, $39 MILLION · 1970),
+  a cobalt thread runs left on "money" into a brass plate NEXT BUY / ? polished and pinged on "buy"; the cobalt arrow
+  out LEFT, Veil; then scene.py's turn (U2 payoff, the climb to J3).
+
+### What chapter 3 contains (III · THE FIRST BUYS, lines 34-45)
+
+- Storey 3 is a WORKING TEXTILE FLOOR until line 41: `ctx.board.machines[row_y(3)] = (W(41, "looms") − 0.05, 0.9)`;
+  its belts stream and its floor machines move along the whole storey (the gaps beside 3D set to a loom and a spinning
+  frame); on "looms" everything coasts to rest and **stays still for the rest of the film** (the line shaft itself
+  keeps running behind the camera: the insurance engine).
+- A (34) 1972 · A CANDY COMPANY: a plain box of chocolates (ILLUSTRATION · PLAIN SHAPES, NO BRAND); SEE'S CANDIES (on
+  "See's"), WITH CHARLIE MUNGER (on "Charlie"), **$25 MILLION** THE PRICE (on "twenty-five"), THE SELLERS ASKED $30
+  MILLION; BOUGHT THROUGH BLUE CHIP STAMPS, LATER MERGED INTO BERKSHIRE; 2014 letter.
+- B (35-37) ONE SCALE, **ONE BOBBIN = $25 MILLION** (on screen): THE PRICE, 1972 = 1 bobbin; 76 bobbins wind cobalt and
+  **$1.9 BILLION** lands on "billion" (PRE-TAX EARNINGS 1972-2014, 76 BOBBINS); 1.6 bobbins and **$40 MILLION** on
+  "forty" (ADDED INVESTMENT TO 2014, 1.6 BOBBINS); **76×** on "seventy-six" (EARNINGS ÷ PRICE); the slip "(Envision
+  rabbits breeding.)" (2014 LETTER · RECREATION) highlighted on "envision".
+- C (38-39) GEICO (on "Geico"); an oak timeline beam with brass date plates: 1951 (screen only) on "most": HIS OWN
+  MONEY, a bar 65% cobalt, MORE THAN 65% OF HIS NET WORTH, 350 SHARES FOR $10,282; 1976 on "seventy-six": BERKSHIRE BUYS
+  IN (SECOND HALF OF 1976); 1980 on "eighty": a pie, **33.3%** OF GEICO on "third", **$45.7 MILLION** on "forty-five",
+  BY END-1980; 1995 letter.
+- D (40-41) ONE BOBBIN = $1 BILLION again: FLOAT · 1980, the bobbin winds from 0.039 to 0.237, **$237 MILLION** on "two
+  hundred"; 1D's mill icon (big): 1985 · TEXTILES on "eighty-five", its windows go dark and CLOSED lands on "closed";
+  the small notes fade and the camera pulls back (zoom 0.50) to the whole bay (dawn in the windows, the loom and the
+  spinning frame on the floor, their belts); **on "looms" every machine on the storey coasts to a stop**; the camera
+  holds still through "quiet" (to E(41) + 0.3).
+- E (42-43) 1986 · JOINED BERKSHIRE'S INSURANCE BUSINESS; an engraved brass name plate **AJIT JAIN**, dull until "Ajit",
+  then polished (a sweep, a cobalt rule, a ping); NEW TO INSURANCE (on "insurance"), FROM INDIA (cobalt, on "India"); no
+  flags; the 2016 letter page (RECREATION: `Q_AJIT` exactly) highlighted as read, "Make the trade!" underlined in cobalt
+  on "Make".
+- F (44-45) COCA-COLA (plain type, a callback: Short 150): 1988-1994, COST $1.3 BILLION (a bar, on "one point three"),
+  DIVIDEND · 2025 $816 MILLION (a cobalt bar on the same scale, on "dividend"), **63%** OF THE COST (on "sixty-three");
+  right, THE FLOAT SO FAR on one scale (ONE BOBBIN = $1 BILLION): 1967 $19M, 1970 $39M, 1980 $237M, then 1990 winds
+  1.63 bobbins and **$1,632 MILLION** (the 2014 letter's table; the voice says "passed $1.6 billion") lands on "one point
+  six"; on "bigger" the cobalt arrow out RIGHT, Veil; then scene.py's turn (U3, J4).
+
+### Checked (final code, final timing)
+
+- `out/contact_ch02.jpg` and `out/contact_ch03.jpg` (a still per line + extras in every glide, the push-in, the
+  pull-back, the turns), `out/strips_ch02.jpg` / `out/strips_ch03.jpg` (every move: 1->2 turn, A->B ... E->F, 2->3 turn,
+  the 3D pull-back, 3->4 turn), 1080p close-ups of the doubtful moments (the 3D bay; the machines cropped across the
+  stop: the shuttle and flywheel run, then rest), the 720p drafts with voice `out/draft_ch02.mp4` (95.5-160.6 s) and
+  `out/draft_ch03.mp4` (157.5-231.2 s) with frames at the hit words (`out/draft_ch02_frames.jpg`,
+  `out/draft_ch03_frames.jpg`). `tools/checks.py films/L031_buffett 96 231 0.2`: **0 findings**. `rule4.py ... 1 45`: only
+  the narrator reading quotes shown on their typed pages (14, 15, 19-20 from stage 1; 22, 30, 37, 43). `make_beats.py`:
+  0 warnings. `python3 films/L031_buffett/facts.py`: every assert passes.
+- Fixed after the passes: 2A and 2F left their lower thirds empty (re-spread, bigger); the loupe's rim was drawn filled
+  and hid the view; the float spool's winding stayed under the in-thread (raised); the 2D push-in cut the page header
+  (page shortened, aim lowered, zoom 1.18); 3B's labels ran into the bobbin grid (narrower pitch); 3F's 1990 figure
+  collided with the ladder labels (moved up) and repeated the caption word for word (now the table's $1,632 MILLION);
+  the 3D pull-back first left the floor machines under the caption band (re-aimed: the floor sits at 74 %) and its small
+  notes under 20 px (they fade as the camera pulls back); labels that carried a figure were laid out readable before
+  their word (×2, THE $200 BILLION, 1½ PAGES, 0.019 / 0.039 / 0.237 OF A BOBBIN, 76 / 1.6 BOBBINS, MORE THAN 65%: now
+  `Land` with "?" until the word); the 1951 bar had no visible 100 % (a pale full bar under the cobalt 65 %); THE $200
+  BILLION landed as the camera left (now 0.3 s after "twice").
+
+### For stage 3 (and 4), from stage 2
+
+- **Line 73 on screen (5F)**: keep the DATED close: `PRICE_NOW_S` ($863,236.63) with AS OF 18 DEC 2026 / `SRC_CLOSE`;
+  the voice now says "for more than $800,000": `PRICE_FLOOR_S` is there if a label wants the spoken floor (never show
+  the unresolved 24 Dec close). Rule 4: do not type "for more than $800,000 a share" while line 73 plays.
+- **ONE BOBBIN = $1 BILLION** is established (2E, 3D, 3F's ladder: 1967 0.019, 1970 0.039, 1980 0.237, 1990 1.632).
+  IV can continue the ladder: 2000 27.9 bobbins (`FLOAT_2000_S`), 2018 123 (`FLOAT_2018_S`), BNSF 44, Apple 36.
+- Storey 3's belts and floor machines are STILL from 202.31 s to the end (finale pull-backs included); the other
+  storeys keep stage 1's behaviour (belts stream behind the camera). Do not set `machines` for another storey unless it
+  also tells a story.
+- Rule 4 forced two wordings the brief had asked for literally: 2F shows NEXT BUY / ? (not "WHAT WOULD HE BUY?", which is
+  line 33's words) and 3E shows NEW TO INSURANCE / FROM INDIA (not "BORN AND RAISED IN INDIA, NO INSURANCE EXPERIENCE",
+  line 42's words); 3D shows 1985 · TEXTILES / CLOSED (not "THE TEXTILE BUSINESS CLOSED").
+- Sound (stage 4): storey 3 under 3A-3D wants a low working-floor clatter (looms, spindles) that winds down with the
+  machines from "looms" (202.3 s) and is gone by 203.2 s, leaving only the shaft's hum through "quiet" and the glide to
+  3E (the chapter's turning picture; it is NOT the death line). Item cues already in place: Dial "ticks" (2C), InkStamp
+  "stamp" (2C), BrassPlate "pop" (2F, 3E), DateBeam "pop" per plate (3C), LetterPage "pencil" highlights, Ping "pop".
+- Speed: the 720p drafts ran 2.3-2.9 frames/s a worker (1,953 frames in 287 s; 2,211 in 284 s, 3 workers).
+
+### Unsure (stage 2)
+
+- 2B's what-if bars: the dashed half is labelled THE $200 BILLION because his own words tie the two ("twice as much ...
+  This is $200 billion"); Berkshire's value in Oct 2010 ($205.6B) is SECOND and is not shown, so the bars are drawn as
+  "×2", not to a dollar scale.
+- 3C shows 1951 (screen only, as stage 1 planned) and "350 SHARES FOR $10,282" from the 1995 letter; the 2014 letter's
+  "$9,800 net worth" was left out (it does not square with the 1995 figures).
+- 3A's candy box is a generic ILLUSTRATION in plain shapes (labelled); if the owner prefers no candy picture at all,
+  the box can be dropped and the name block centred.
+- 3D's "felt" stop relies on motion and (later) sound: in a still the bay simply looks quiet. The machines are small at
+  zoom 0.50 (the floor must stay above the caption band).
+- The 720p drafts are silent apart from the voice (no effects yet: stage 4).
+
+
 ## What stages 2-4 must know
 
 - Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15` (a loom whose hit is the line's LAST word may hold to
@@ -291,7 +449,7 @@ with L025-L030.
   the slap of a leather belt under glides (rising through the film as the mill wakes), a loom's shuttle clack for hits,
   a brush stroke for the signs, a mill bell's single strike for a turn (NOT at line 75), the creak of a stair on the
   climbs; guard them off the words (L029's word guard). No sentimental cue anywhere near line 75.
-- The end screen: `meta.json` `end_screen` {start 465.181, end 481.181, after line 91}; the placeholder finale already
+- The end screen: `meta.json` `end_screen` {start 464.427, end 480.427, after line 91}; the placeholder finale already
   parks the whole mill 6-54 % across, above the captions (the right 40 % is the morning sky).
 - `meta.json` description: 3,588 bytes as `build_body` builds it with all 5 photos and 11 chapters (limit 5,000).
 - Render speed: the 720p draft of 0-100.5 s (3,015 frames) with 3 workers took 358 s (2.8-3.8 frames/s a worker; 1F's 100 bobbins are the slowest); at 1080p expect about 2.2x
@@ -313,7 +471,7 @@ with L025-L030.
 - Line 2 speaks the prices in the eighths of the day ("eleven and a half", "eleven and three-eighths") while the
   captions show $11.50 / $11.375: correct, but a viewer may notice the difference.
 - 1F says 25%+ (the letter: "more than 25%"): the ring shows exactly a quarter, labelled 25%+.
-- Word count 1,348 (the brief: about 1,250-1,450); length 8:01 (target 7-9 min).
+- Word count 1,349 (the brief: about 1,250-1,450); length 8:00.4 (target 7-9 min).
 - `pillar` "markets" (the brief allowed markets or business).
 - The three re-worded lines were spliced in (see Voice), not re-voiced as whole takes.
 
@@ -322,16 +480,16 @@ with L025-L030.
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The cigar butt | `chapters/ch01.py` | 1-20 | 0.40 | 96.08 | 95.7 s | 291 | storey 1 (y 0), right | BUILT (stage 1) |
-| 2 II The engine | `chapters/ch02.py` | 21-33 | 98.88 | 158.08 | 59.2 s | 172 | storey 2 (y -2,700), left | placeholder (stage 2) |
-| 3 III The first buys | `chapters/ch03.py` | 34-45 | 160.88 | 227.51 | 66.6 s | 191 | storey 3 (y -5,400), right | placeholder (stage 2) |
+| 2 II The engine | `chapters/ch02.py` | 21-33 | 98.88 | 158.08 | 59.2 s | 172 | storey 2 (y -2,700), left | BUILT (stage 2) |
+| 3 III The first buys | `chapters/ch03.py` | 34-45 | 160.88 | 227.51 | 66.6 s | 191 | storey 3 (y -5,400), right | BUILT (stage 2) |
 | 4 IV The big buys | `chapters/ch04.py` | 46-58 | 230.31 | 290.68 | 60.4 s | 186 | storey 4 (y -8,100), left | placeholder (stage 3) |
-| 5 V The scoreboard | `chapters/ch05.py` | 59-75 | 293.48 | 380.32 | 86.8 s | 252 | storey 5 (y -10,800), right | placeholder (stage 3) |
-| 6 VI What you can copy | `chapters/ch06.py` | 76-91 | 383.12 | 461.98 | 78.9 s | 231 | storey 6 (y -13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 92-93 | 465.58 | 472.48 | 6.9 s + 8.70 s tail (end 481.18) | 25 | U6, then the lift-off to the whole mill | placeholder (stage 4) |
+| 5 V The scoreboard | `chapters/ch05.py` | 59-75 | 293.48 | 379.56 | 86.1 s | 253 | storey 5 (y -10,800), right | placeholder (stage 3) |
+| 6 VI What you can copy | `chapters/ch06.py` | 76-91 | 382.36 | 461.23 | 78.9 s | 231 | storey 6 (y -13,500), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 92-93 | 464.83 | 471.72 | 6.9 s + 8.71 s tail (end 480.43) | 25 | U6, then the lift-off to the whole mill | placeholder (stage 4) |
+words 1349 total 480.427 end screen 464.427 480.427
 
-words 1348 total 481.181 end screen 465.181 481.181
 Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. **End screen**: the last 16 s
-are 465.181-481.181 (`meta.json` `end_screen`), from `L(92) − 0.4`; line 91 ends at 461.98 and its 3.6 s gap is the lift-off.
+are 464.427-480.427 (`meta.json` `end_screen`), from `L(92) − 0.4`; line 91 ends at 461.23 and its 3.6 s gap is the lift-off.
 Stage loads: stage 2 = chapters II-III (lines 21-45, 363 words, 125.8 s of lines), stage 3 = IV-V (lines 46-75, 438 words,
 147.2 s), stage 4 = VI (lines 76-91, 231 words, 78.9 s) + the finale (25 words) plus sound, render, thumbnail and pipeline files.
 
@@ -433,8 +591,9 @@ it: the voice is frozen).
       probed, checked, stripped, 720p draft with its contact sheet and strips (28 Dec 2026).
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`,
       `audio/voice_check*.json` and `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`); hero / typed of lines 21-45; recreations; turns 1->2,
-      2->3, 3->4 stripped; 720p drafts; STATE.md.
+- [x] Stage 2 (28 Dec 2026): line 73 re-worded and re-voiced alone (both checks exact), timings / meta / tail updated;
+      chapters 2 and 3 (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 21-45, the stage-2 facts block, new items,
+      recreations R3-R8, turns 1->2, 2->3, 3->4 stripped, contact sheets, 720p drafts with frames, STATE.md.
 - [ ] Stage 3: chapters 4 and 5 (`ch04.py`, `ch05.py`): the bet racks (open loop B), BNSF and Apple in bobbins, 1C's tax
       plate paying off (5C), the scoreboard from `TABLE`, the share-price ladder, line 75 by the care rules; STATE.md.
 - [ ] Stage 4: chapter 6 (the bet's result paying off 4C; his will; the habits; the disclaimer), `chapters/finale.py`

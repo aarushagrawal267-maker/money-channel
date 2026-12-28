@@ -933,8 +933,111 @@ assert all(len(p) == 3 for p in PAYOFF.values()) and set(PAYOFF) == set(CHAPTERS
 LEGEND = "THE MILL AT FIRST LIGHT · AN IMAGINARY NEW ENGLAND TEXTILE MILL, DRAWN FOR THIS FILM · " + DISCLAIMER
 
 
+# ======================================================================== STAGE 2 BLOCK (chapters II-III + line 73, 28 Dec 2026)
+# Added by stage 2 below stage 1's FILM BLOCK (the MODEL BLOCK and stage 1's asserts are untouched). Every figure is
+# computed from the blocks above or read from the research docstring (asserted against __doc__ where it is only there).
+_DOC = __doc__ or ""
+
+# ---------------------------------------------------------------- line 73 (re-worded and re-voiced by stage 2)
+# Line 73 now says "now trades for more than $800,000 a share" (was "above $860,000": the 18 Dec close was only 0.4%
+# above that, and a dip before the 15 Jan 2027 airing would have made it false; a YouTube video cannot be edited).
+# On screen (stage 3, 5F) keep the DATED close: PRICE_NOW_S ($863,236.63) with "AS OF 18 DEC 2026" / SRC_CLOSE.
+PRICE_FLOOR = 800_000
+PRICE_FLOOR_S = f"MORE THAN {usd(PRICE_FLOOR)}"                # "MORE THAN $800,000"
+assert PRICE_FLOOR_S == "MORE THAN $800,000"
+assert PRICE_NOW > PRICE_FLOOR and PRICE["1 Dec 2026"][0] > PRICE_FLOOR and PRICE["24 Dec 2026"][0] > PRICE_FLOOR
+assert PRICE_NOW / PRICE_FLOOR - 1 > 0.07                      # the 18 Dec close is 7.9% above the spoken floor
+
+# ---------------------------------------------------------------- II THE ENGINE (lines 21-33)
+# 2A the textile years: "During the 18 years following 1966, we struggled unremittingly with the textile business"
+STRUGGLE_S = f"{STRUGGLE_YEARS} YEARS"                         # "18 YEARS"
+STRUGGLE_AFTER = 1966
+assert STRUGGLE_S == "18 YEARS" and "During the 18" in _DOC and "years following 1966" in _DOC
+STRUGGLE_ENDS = (STRUGGLE_AFTER + 1, STRUGGLE_AFTER + STRUGGLE_YEARS)   # the tally runs 1967 ... 1984
+assert STRUGGLE_ENDS == (1967, 1984) and STRUGGLE_ENDS[1] == TEXTILE_CLOSED - 1    # closed in 1985
+UNIT_YEAR = "ONE STROKE = ONE YEAR"                            # the tally (a picture of the count)
+SHUT_1962_S = f"1955-1962: {PLANTS_CLOSED_BY_1962} OF {PLANTS_1955} SHUT"     # 1D's icons, recalled
+# 2B his verdicts: the 2024 letter (Q_MISTAKE_2024) and the 2010 what-if (CNBC)
+WHATIF_S = "HIS 2010 WHAT-IF"
+WHATIF_NOTE = "NOT AN ACCOUNTING LOSS"
+WHATIF_MULT = 2                                                # "Berkshire would be worth twice as much as it is now."
+assert "worth\n          twice as much" in _DOC or "twice as much" in _DOC
+WHATIF_X2_S = f"×{WHATIF_MULT} · HIS WHAT-IF"
+WHATIF_GAP_S = "THE " + MISTAKE_2010_S                         # the dashed half of the what-if bar: "THE $200 BILLION"
+# 2C National Indemnity, 1967
+NICO_ALSO_S = "WITH NATIONAL FIRE & MARINE"                    # [BRK-2014] [BRK-2021] (the research: NICO + NF&M)
+assert "National Fire & Marine" in open(__file__).read()
+NICO_MIN_S = f"{NICO_DEAL_MINUTES} MINUTES"                    # "15 MINUTES"
+CONTRACT_PAGES = 1.5                                           # a "1 1/2-page" homemade contract
+CONTRACT_S = "1½ PAGES"
+assert "1 1/2-page" in _DOC and abs(CONTRACT_PAGES - 1.5) < 1e-9
+NO_LAWYER_S = "NO LAWYERS"                                     # "Neither side used a lawyer"
+assert "Neither side used a lawyer" in _DOC
+# 2D float (an ILLUSTRATION of premiums in now, claims paid later, the money held in between)
+ILLUSTRATION = "ILLUSTRATION"
+assert "money-up-front, loss-payments-later" in _DOC
+# 2E the float in bobbins: ONE BOBBIN = $1 BILLION (UNIT_BILLION)
+FLOAT_BOB = {y: FLOAT[y] / B for y in (1967, 1970, 1980, 1990)}   # 0.019, 0.039, 0.237, 1.632 bobbins
+assert [round(FLOAT_BOB[y], 3) for y in (1967, 1970, 1980, 1990)] == [0.019, 0.039, 0.237, 1.632]
+FLOAT_BOB_S = {y: f"= {FLOAT_BOB[y]:.3f} OF A BOBBIN" for y in (1967, 1970, 1980)}   # "= 0.019 OF A BOBBIN" ...
+DOUBLED_S = f"×{FLOAT[1970] / FLOAT[1967]:.2f} · COMPUTED"     # "×2.05 · COMPUTED" ("it had doubled")
+assert DOUBLED_S == "×2.05 · COMPUTED"
+SRC_FLOAT_6770 = "1967: 2021 LETTER · 1970: 2014 LETTER"
+
+# ---------------------------------------------------------------- III THE FIRST BUYS (lines 34-45)
+# 3A/3B See's Candies (bought by Blue Chip Stamps, later merged into Berkshire), one scale: ONE BOBBIN = $25 MILLION
+SEES_NAME = "SEE'S CANDIES"
+SEES_WITH_S = "WITH CHARLIE MUNGER"
+SEES_VIA_S = ("BOUGHT THROUGH BLUE CHIP STAMPS,", "LATER MERGED INTO BERKSHIRE")
+SEES_ASK_S = "THE SELLERS ASKED " + usd_m(SEES["asking"])       # "THE SELLERS ASKED $30 MILLION"
+UNIT_SEES = "ONE BOBBIN = " + usd_m(SEES["price"])             # "ONE BOBBIN = $25 MILLION" (= the price)
+SEES_BOB_EARNED = SEES["cum_pretax_2014"] / SEES["price"]      # 76 bobbins
+SEES_BOB_ADDED = SEES["added_2014"] / SEES["price"]            # 1.6 bobbins
+assert round(SEES_BOB_EARNED, 9) == 76 and abs(SEES_BOB_ADDED - 1.6) < 1e-9
+SEES_BOB_S = (f"{SEES_BOB_EARNED:.0f} BOBBINS", f"{SEES_BOB_ADDED:.1f} BOBBINS")   # ("76 BOBBINS", "1.6 BOBBINS")
+SEES_YEARS_S = f"{SEES['year']}-2014"                          # "1972-2014"
+RABBITS_WORDS = QUOTES["sees_rabbits"][0]                      # "(Envision rabbits breeding.)"
+# 3C GEICO: 1951 (his own money; screen only), 1976 Berkshire buys in, 1980 a third for $45.7M
+GEICO_NAME = "GEICO"
+GEICO_1951_S = (f"{GEICO_1951['shares']} SHARES FOR {usd(GEICO_1951['cost'])}",
+                f"MORE THAN {GEICO_1951['share_of_net_worth']:.0%} OF HIS NET WORTH")   # [BRK-1995]
+assert GEICO_1951_S == ("350 SHARES FOR $10,282", "MORE THAN 65% OF HIS NET WORTH") and "350 shares for $10,282" in _DOC
+GEICO_BUY_YEAR = 1976                                          # [BRK-1995] "a large interest" in the second half of 1976
+assert "second half of 1976" in _DOC
+GEICO_1976_S = ("BERKSHIRE", "BUYS IN")
+GEICO_1980_PCT_S = pct(GEICO_STAKE_1980)                       # "33.3%"
+assert GEICO_1980_PCT_S == "33.3%" and GEICO_1980_S == "$45.7 MILLION"
+# 3D float 1980 on the $1 billion bobbin; 1985 the textile operation closed
+TEXTILE_S = (f"{TEXTILE_CLOSED} · TEXTILES", "CLOSED")         # "1985 · TEXTILES" / "CLOSED"
+assert TEXTILE_CLOSED == 1985
+# 3E Ajit Jain, 1986 ([BRK-2016]: joined "on a Saturday in 1986" without "a day's experience in the insurance
+# business"; [BRK-PR-1110-25]: "born and raised in India")
+AJIT_NAME = "AJIT JAIN"
+AJIT_S = ("FROM INDIA", "NEW TO INSURANCE")
+assert AJIT_JOINED == 1986 and "born and raised in" in _DOC and "a day's experience" in _DOC
+SRC_AJIT = "BERKSHIRE HATHAWAY 2016 LETTER · RELEASE OF 10 NOV 2025"
+SRC_2016 = "BERKSHIRE HATHAWAY 2016 LETTER · 25 FEB 2017"
+# 3F Coca-Cola (callback only, plain type) and the float in 1990
+COKE_NAME = "COCA-COLA"
+COKE_YEARS_S = "1988-" + COKE["completed"][-4:]                # "1988-1994"
+assert COKE_YEARS_S == "1988-1994"
+COKE_DIV_FRAC = coke_div_on_cost                               # 0.628: the 2025 dividend over the cost
+COKE_PCT_COST_S = COKE_PCT_S + " OF THE COST"                  # "63% OF THE COST"
+COKE_DIV_2025_S = COKE_DIV_S + " · 2025"                       # "$816 MILLION · 2025"
+SRC_COKE = "COST: 2022 LETTER · DIVIDEND: 2025 LETTER"
+FLOAT_LADDER = [(y, FLOAT_BOB[y]) for y in (1967, 1970, 1980, 1990)]   # the float so far, one scale ($1B bobbins)
+FLOAT_LADDER_S = {y: f"${FLOAT[y] / M:,.0f}M" for y in (1967, 1970, 1980)}   # "$19M", "$39M", "$237M"
+assert FLOAT_LADDER_S == {1967: "$19M", 1970: "$39M", 1980: "$237M"}
+PASSED_S = "PASSED " + FLOAT_1990_S
+FLOAT_1990_EXACT_S = usd_m(FLOAT[1990])                       # "$1,632 MILLION" (the 2014 letter's table)
+assert FLOAT_1990_EXACT_S == "$1,632 MILLION" and round(FLOAT[1990] / B, 1) == 1.6                            # "PASSED $1.6 BILLION"
+assert FLOAT[1990] > 1.6 * B
+
+
 if __name__ == "__main__":
     print("L031 facts OK.", MCAP_CALC)
     print("1A:", GAP_S, AGREED_S, OFFERED_S, MCAP_S, "| 1E:", BOB_1962, "| 1F:", STAKE_S, AGE_S)
     print("record:", CAGR_S, OVERALL_S, THOUSAND_S, "decade", DECADE_S, "| bet", BET_S, GIRLS_S, "| price", PRICE_NOW_S,
           PRICE_MULT_S, "| died", DIED_S)
+    print("stage 2: line 73", PRICE_FLOOR_S, "| II", STRUGGLE_S, MISTAKE_2010_S, NICO_S, NICO_MIN_S, CONTRACT_S, FLOAT_BOB,
+          DOUBLED_S, "| III", UNIT_SEES, SEES_BOB_S, SEES_MULT_S, GEICO_1951_S, GEICO_1980_PCT_S, COKE_PCT_COST_S, PASSED_S)

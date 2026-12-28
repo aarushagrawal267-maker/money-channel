@@ -40,6 +40,21 @@ Written for L031 (stage 1):
     ClothTag      a woven name-tape label laid out pale and lit at lit_t (cobalt edge, dark type)
     LitTxt        kit Txt drawn faint until lit_t (a position laid out on arrival, never half-empty)
     Rule, Arrow, Bracket, Ring, Loop, Ping, Check   marks (copied from L030 and recoloured)
+Added by stage 2 (chapters II-III):
+    wrap_words    split a quote into typed lines no wider than a width (' '.join(lines) == the quote)
+    Tally         tally strokes scratched on the cloth, one per time (gates of five): a count of years
+    Dial          a stopwatch whose cobalt sector and hand sweep to N minutes
+    InkStamp      a rubber stamp slammed on in ink (double-ruled box, slightly turned)
+    FloatSpool    THE FLOAT as one big spool (ILLUSTRATION): thread IN at the top (premiums, now), OUT at the bottom
+                  (claims, later), the winding in between turns cobalt (invested)
+    Loupe         a brass magnifying glass over a bobbin's foot showing wraps(t) turns of cobalt thread
+    BrassPlate    an engraved brass name plate, dull until lit_t (a polish sweep, a cobalt rule)
+    CandyBox      a plain box of chocolates from above (ILLUSTRATION: plain shapes, no brand, no lettering)
+    Bar           a horizontal bar (a laid-out track, the fill grows); dashed=True: a hatched WHAT-IF part
+    DateBeam      an oak timeline beam with brass date plates lit at their times
+    MillBoard.machines / set_gap_kind / belt_phase   a storey that is a WORKING textile floor (belts stream and its
+                  floor machines move along the whole storey) until t_stop, then everything coasts to rest (ch03: the
+                  looms go quiet in 1985); empty by default, so storeys 1-2 draw exactly as stage 1 built them
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -460,6 +475,9 @@ class MillBoard(Item):
                 self.gaps.append(((x0 + x1) / 2, zy, x1 - x0, FILLERS[(seed * 3) % len(FILLERS)], seed))
         # the route's arc length at each storey's shaft (for the running shaft): per storey, s along its shaft line
         self.legend_rect = skia.Rect.MakeXYWH(self.bld.left() + 150, self.bld.bottom() + 150, 5000, 420)
+        # stage 2: storeys whose textile machines run (where the shaft runs) and then STOP: {storey y: (t_stop, dur)}
+        # (empty = as stage 1 built it: belts stream behind the camera, floor machines static)
+        self.machines = {}
 
     # ---------------------------------------------------------------- the route
     def point(self, s):
@@ -545,6 +563,8 @@ class MillBoard(Item):
         if t is not None:
             self._windows(c, res, r2, s_, k)
             self._shaft_live(c, res, r2, t, k)
+            if self.machines:
+                self._machines_live(c, res, r2, t, k)
 
     # ---------------------------------------------------------------- outside: sky, ground, mill race
     def _exterior(self, c, rect, s):
@@ -862,6 +882,7 @@ class MillBoard(Item):
             if xb <= xa:
                 continue
             ph = (t * 5.0) % 1.0
+            phb = ph
             # the turning shaft: streaks run round it (seen as short highlights sliding along), a cobalt glint
             gp = paint(COBALT_LT, 0.55, stroke=10)
             c.drawLine(xa, y, xb, y, paint(COBALT_LT, 0.20, stroke=40, blur=18))
@@ -874,21 +895,84 @@ class MillBoard(Item):
                 xx += step
             # pulley faces and belts in the running part stream (lacing marks move down the belts)
             for (gx, gy, gw, kind, seed) in self.gaps:
-                if gy != zy:
+                if gy != zy or zy in self.machines:     # (stage 2: a machine storey's belts are drawn by _machines_live)
                     continue
                 bx = gx + 300
                 if not (xa <= bx <= xb):
                     continue
                 yb0, yb1 = gy + SHAFT_DY, gy + FLOOR_DY - 420
                 for q in range(4):
-                    yy = yb0 - 150 + ((ph + q / 4) % 1.0) * 300
+                    yy = yb0 - 150 + ((phb + q / 4) % 1.0) * 300
                     c.drawLine(bx - 66, yy, bx + 66, yy, paint((220, 226, 224), 0.45, stroke=10))
                 lace = 260.0
-                yy = yb0 + 170 + (ph * lace)
+                yy = yb0 + 170 + (phb * lace)
                 while yy < yb1 - 90:
                     c.drawLine(bx - 36, yy, bx + 36, yy, paint((60, 34, 16), 0.8, stroke=12))
                     yy += lace
 
+
+    # ---------------------------------------------------------------- stage 2: textile machines that run, then stop
+    def belt_phase(self, zy, t):
+        """Seconds of belt travel on storey zy at t: t itself while running; after the stop it eases to rest (the
+        velocity falls linearly to zero over dur), so belts and machines coast to a halt."""
+        t_stop, dur = self.machines[zy]
+        if t <= t_stop:
+            return t
+        u = clamp((t - t_stop) / dur)
+        return t_stop + dur * (u - u * u / 2)
+
+    def set_gap_kind(self, x, y, kind):
+        """stage 2: choose the floor machine of the gap nearest (x, y) (before the first frame is drawn)"""
+        i = min(range(len(self.gaps)), key=lambda j: (self.gaps[j][0] - x) ** 2 + (self.gaps[j][1] - y) ** 2)
+        gx, gy, gw, _, seed = self.gaps[i]
+        self.gaps[i] = (gx, gy, gw, kind, seed)
+
+    def _machines_live(self, c, res, rect, t, k):
+        """A storey in self.machines is a WORKING textile floor: along the whole storey its belts stream and its floor
+        machines move (the spindles of a spinning frame whirl: light streaks across the wound bobbins; a loom's flywheel
+        turns and its shuttle flies), whatever the camera does; at t_stop everything coasts to rest (belt_phase) and
+        stays still. (The line shaft itself is untouched: it keeps running behind the camera.)"""
+        for zy in self.machines:
+            if zy + RY / 2 < rect.top() or zy - RY / 2 > rect.bottom():
+                continue
+            ph = self.belt_phase(zy, t)
+            phb = (ph * 5.0) % 1.0
+            fy = zy + FLOOR_DY
+            for (gx, gy, gw, kind, seed) in self.gaps:
+                if gy != zy or gx + 800 < rect.left() or gx - 800 > rect.right():
+                    continue
+                # the belt and its pulleys
+                bx = gx + 300
+                yb0, yb1 = gy + SHAFT_DY, fy - 420
+                for q in range(4):
+                    yy = yb0 - 150 + ((phb + q / 4) % 1.0) * 300
+                    c.drawLine(bx - 66, yy, bx + 66, yy, paint((220, 226, 224), 0.45, stroke=10))
+                lace = 260.0
+                yy = yb0 + 170 + (phb * lace)
+                while yy < yb1 - 90:
+                    c.drawLine(bx - 36, yy, bx + 36, yy, paint((60, 34, 16), 0.8, stroke=12))
+                    yy += lace
+                if kind == "spinning":
+                    top = fy - 520
+                    for i in range(9):
+                        bxx = gx - 560 + 130 + i * 107
+                        cyb = top + 190
+                        tw = 78 * 0.86
+                        for q in range(2):
+                            u = (ph * 3.1 + q * 0.5 + i * 0.13) % 1.0
+                            xx = bxx - tw / 2 + u * tw
+                            c.drawLine(xx, cyb - 70, xx, cyb + 95, paint((255, 252, 240), 0.55 * math.sin(math.pi * u), stroke=7))
+                elif kind == "loom":
+                    top = fy - 600
+                    cxw, cyw = gx, top + 260
+                    ang = ph * 2 * math.pi * 1.4
+                    for q in range(4):
+                        a_ = ang + q * math.pi / 2
+                        c.drawLine(cxw, cyw, cxw + 140 * math.cos(a_), cyw + 140 * math.sin(a_), paint(IRON_DK, 1.0, stroke=20))
+                    c.drawCircle(cxw, cyw, 34, paint(IRON_HI, 1.0))
+                    sx = gx + 300 * math.sin(ph * 2 * math.pi * 1.1)
+                    R = skia.Rect.MakeLTRB(sx - 90, top + 66, sx + 90, top + 124)
+                    c.drawRoundRect(R, 26, 26, _vgrad(0, R.top(), 0, R.bottom(), [WOOD, _shade(WOOD, 0.7)]))
 
 def color_t(rgb, a):
     """a colour tuple with alpha for _vgrad (rgba)"""
@@ -1543,3 +1627,496 @@ class Strike(Item):
             return
         p = paint(self.rgb, a, stroke=self.wd)
         c.drawLine(self.x0, self.y + 6, self.x0 + (self.x1 - self.x0) * u, self.y - 6 * u, p)
+
+
+# ====================================================================== stage 2 (chapters II-III, 28 Dec 2026)
+
+def wrap_words(res, text, size, width, font="mono", track=0.0):
+    """Split text into lines no wider than width (greedy, at spaces). ' '.join(lines) == text."""
+    words, lines, cur = text.split(" "), [], ""
+    for w_ in words:
+        nxt = (cur + " " + w_) if cur else w_
+        if cur and kit.text_width(res, nxt, size, font, track) > width:
+            lines.append(cur); cur = w_
+        else:
+            cur = nxt
+    if cur:
+        lines.append(cur)
+    assert " ".join(lines) == text
+    return lines
+
+
+class Tally(Item):
+    """Tally strokes scratched on the cloth, one per time in `times` (gates of five: four uprights and a slash).
+    (x, y) = the top-left of the first stroke; h tall; pitch between uprights; gap between gates.
+    Tally(x, y, times, h=300, pitch=78, gap=130, width=16, rgb=INK)"""
+    z = 24
+
+    def __init__(self, x, y, times, h=300, pitch=78, gap=130, width=16, rgb=INK, t_in=None, t_out=None, z=None, sfx=False,
+                 dur=0.14):
+        super().__init__(min(times) if t_in is None else t_in, t_out, z, sfx)
+        self.x, self.y, self.times, self.h, self.pitch, self.gap, self.wd, self.rgb, self.dur = \
+            x, y, list(times), h, pitch, gap, width, rgb, dur
+
+    def stroke(self, i):
+        g, j = divmod(i, 5)
+        gx = self.x + g * (4 * self.pitch + self.gap)
+        if j < 4:
+            x = gx + j * self.pitch
+            return (x + 4, self.y), (x - 4, self.y + self.h)
+        return (gx - self.pitch * 0.45, self.y + self.h * 0.78), (gx + 3.45 * self.pitch, self.y + self.h * 0.22)
+
+    def right(self):
+        n = len(self.times)
+        g, j = divmod(n - 1, 5)
+        return self.x + g * (4 * self.pitch + self.gap) + (3.45 if j == 4 else j) * self.pitch
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, self.y - 100, self.right() + 200, self.y + self.h + 100)
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        for i, ti in enumerate(self.times):
+            u = ease_out_cubic(ramp(t, ti, self.dur))
+            if u <= 0:
+                continue
+            (x0, y0), (x1, y1) = self.stroke(i)
+            p = paint(self.rgb, a * 0.92, stroke=self.wd)
+            c.drawLine(x0, y0, x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, p)
+
+
+class Dial(Item):
+    """A stopwatch: chrome bezel, crown and button on top, a paper face with 60 minute ticks; at t_sweep a cobalt
+    sector and the hand sweep from 12 o'clock to `minutes` (of 60) over dur. (x, y) = centre, r = the face's radius.
+    Dial(x, y, r, t_in, t_sweep, minutes=15, dur=0.6)"""
+    z = 26
+
+    def __init__(self, x, y, r, t_in, t_sweep, minutes=15, dur=0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.t_sweep, self.minutes, self.dur = x, y, r, t_sweep, minutes, dur
+
+    def bounds(self, res):
+        R = self.r * 1.6
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R * 1.2, 2 * R, 2.4 * R)
+
+    def cues(self):
+        return [("ticks", self.t_sweep, 0.45, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        # crown and buttons
+        c.drawRoundRect(skia.Rect.MakeXYWH(x - 46, y - r * 1.34, 92, r * 0.28), 14, 14, paint(CHROME, a))
+        c.drawRoundRect(skia.Rect.MakeXYWH(x - 80, y - r * 1.42, 160, 56), 18, 18, paint(_shade(CHROME, 0.8), a))
+        for sgn in (-1, 1):
+            c.save(); c.translate(x, y); c.rotate(sgn * 42)
+            c.drawRoundRect(skia.Rect.MakeXYWH(-34, -r * 1.24, 68, r * 0.2), 12, 12, paint(_shade(CHROME, 0.85), a))
+            c.restore()
+        c.drawCircle(x + r * 0.05, y + r * 0.08, r * 1.14, paint((0, 0, 0), 0.35 * a, blur=r * 0.08))
+        c.drawCircle(x, y, r * 1.14, _vgrad(x - r, y - r, x + r, y + r, [(232, 234, 236), CHROME, (120, 124, 128)], None, a))
+        c.drawCircle(x, y, r * 1.02, paint((96, 100, 104), a))
+        c.drawCircle(x, y, r, paint(PAPER, a))
+        u = ease_in_out(ramp(t, self.t_sweep, self.dur))
+        sweep = 360.0 * self.minutes / 60.0 * u
+        if u > 0:
+            pth = skia.Path(); pth.moveTo(x, y)
+            pth.arcTo(skia.Rect.MakeXYWH(x - r * 0.92, y - r * 0.92, r * 1.84, r * 1.84), -90, sweep, False); pth.close()
+            c.drawPath(pth, paint(COBALT, 0.85 * a))
+        for i in range(60):
+            ang = math.radians(i * 6 - 90)
+            l0 = r * (0.80 if i % 5 == 0 else 0.88)
+            c.drawLine(x + math.cos(ang) * l0, y + math.sin(ang) * l0, x + math.cos(ang) * r * 0.95,
+                       y + math.sin(ang) * r * 0.95, paint(INK, a, stroke=10 if i % 5 == 0 else 4))
+        ang = math.radians(sweep - 90)
+        c.drawLine(x, y, x + math.cos(ang) * r * 0.86, y + math.sin(ang) * r * 0.86, paint(INK, a, stroke=14))
+        c.drawCircle(x, y, r * 0.07, paint(INK, a))
+
+
+class InkStamp(Item):
+    """A rubber stamp slammed on in ink: a double-ruled box with the text, slightly turned; it lands from 1.25x at
+    t_in (sound "stamp", a small shake). InkStamp(text, x, y, size, t_in, rot=-7, rgb=INK)"""
+    z = 66
+
+    def __init__(self, text, x, y, size, t_in, rot=-7.0, rgb=INK, t_out=None, z=None, sfx=True, shake=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.text, self.x, self.y, self.size, self.rot, self.rgb, self.shake = text, x, y, size, rot, rgb, shake
+
+    def bounds(self, res):
+        w = kit.text_width(res, self.text, self.size, "cond", 0.08) + self.size * 2
+        return skia.Rect.MakeXYWH(self.x - w, self.y - self.size * 2, 2 * w, self.size * 4)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.5, {})] if self.sfx else []
+
+    def shakes(self):
+        return [(self.t_in + 0.02, 4, 0.18)] if self.shake else []
+
+    def texts_for_check(self, res):
+        return [(self.text, self.size, "cond", (self.x, self.y + self.size * 0.4))]
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.16)
+        a = self.fade(t) * u
+        if a <= 0:
+            return
+        s = 1.25 - 0.25 * ease_out_cubic(u)
+        w = kit.text_width(res, self.text, self.size, "cond", 0.08)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(s, s)
+        R = skia.Rect.MakeLTRB(-w / 2 - self.size * 0.45, -self.size * 0.62, w / 2 + self.size * 0.45, self.size * 0.62)
+        c.drawRect(R, paint(self.rgb, 0.85 * a, stroke=self.size * 0.07))
+        c.drawRect(R.makeInset(self.size * 0.13, self.size * 0.13), paint(self.rgb, 0.85 * a, stroke=self.size * 0.03))
+        draw_text(c, res, self.text, 0, self.size * 0.40, self.size, "cond", self.rgb, 0.88 * a, 0.08, "center")
+        c.restore()
+
+
+class FloatSpool(Item):
+    """THE FLOAT as one big spool standing on the cloth (an ILLUSTRATION): thread comes IN at the top (premiums, paid
+    now) and goes OUT at the bottom (claims, paid later), both to the LEFT; what is wound on the spool in between is
+    the float. level(t) = 0..1 of the barrel wound; the thread runs (moving marks) from t_flow_in / t_flow_out; the
+    winding turns from plain thread to COBALT at t_invest (the money held is invested).
+    (x, y) = centre; w x h. in_y / out_y: the two threads' heights; x_end: where they leave the picture (left).
+    FloatSpool(x, y, w, h, t_in, level, t_flow_in, t_flow_out, t_invest, in_y, out_y, x_end)"""
+    z = 24
+
+    def __init__(self, x, y, w, h, t_in, level, t_flow_in, t_flow_out, t_invest, in_y, out_y, x_end, t_out=None, z=None,
+                 sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.level = x, y, w, h, level
+        self.t_fi, self.t_fo, self.t_inv, self.in_y, self.out_y, self.x_end = t_flow_in, t_flow_out, t_invest, in_y, out_y, x_end
+        self.fl = h * 0.10
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x_end - 200, self.y - self.h, self.x + self.w, self.y + self.h)
+
+    def barrel(self):
+        """(top, bottom) of the barrel between the flanges"""
+        return self.y - self.h / 2 + self.fl, self.y + self.h / 2 - self.fl
+
+    def wound_top(self, t):
+        b0, b1 = self.barrel()
+        return b1 - (b1 - b0) * clamp(self.level(t))
+
+    def _thread(self, c, y0, x_from, x_to, t0, t, a, rgb, toward):
+        """a thread from x_from to x_to at height y0, drawn on from t0 (0.35 s), then running (marks moving `toward`)"""
+        u = ease_out_cubic(ramp(t, t0, 0.35))
+        if u <= 0:
+            return
+        xe = x_from + (x_to - x_from) * u
+        c.drawLine(x_from, y0, xe, y0, paint(rgb, a, stroke=14))
+        if u >= 1:
+            step = 150.0
+            ph = ((t - t0) * 1.6) % 1.0
+            lo, hi = min(x_from, x_to), max(x_from, x_to)
+            xx = lo + (ph if toward > 0 else 1 - ph) * step
+            while xx < hi - 20:
+                c.drawLine(xx, y0 - 16, xx + 36, y0 - 16, paint(_shade(rgb, 1.35), 0.55 * a, stroke=6))
+                xx += step
+            # arrowhead at the end the thread runs to
+            ex = x_to
+            d = 1 if x_to > x_from else -1
+            p = skia.Path(); p.moveTo(ex + d * 30, y0); p.lineTo(ex - d * 50, y0 - 40); p.lineTo(ex - d * 50, y0 + 40); p.close()
+            c.drawPath(p, paint(rgb, a))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, w, h, fl = self.x, self.y, self.w, self.h, self.fl
+        b0, b1 = self.barrel()
+        c.drawRoundRect(skia.Rect.MakeXYWH(x - w / 2 + 30, y - h / 2 + 40, w, h), 30, 30, paint((0, 0, 0), 0.25 * a, blur=30))
+        core_w = w * 0.40
+        core = skia.Rect.MakeLTRB(x - core_w / 2, b0, x + core_w / 2, b1)
+        c.drawRect(core, _vgrad(core.left(), 0, core.right(), 0, [_shade(WOOD, 0.8), _shade(WOOD, 1.15), _shade(WOOD, 0.75)], None, a))
+        v = ease_in_out(ramp(t, self.t_inv, 0.6))
+        thread = _mix((150, 140, 124), COBALT, v)
+        top = self.wound_top(t)
+        tw = w * 0.86
+        if top < b1 - 1:
+            R = skia.Rect.MakeLTRB(x - tw / 2, top, x + tw / 2, b1)
+            c.drawRect(R, _vgrad(R.left(), 0, R.right(), 0, [_shade(thread, 0.62), _shade(thread, 1.12), _shade(thread, 0.9),
+                                                             _shade(thread, 0.55)], [0, 0.35, 0.7, 1], a))
+            yy = R.bottom() - 26
+            while yy > R.top() + 2:
+                c.drawLine(R.left(), yy, R.right(), yy, paint(_shade(thread, 0.55), 0.35 * a, stroke=5))
+                yy -= 26
+        for fy in (y - h / 2, y + h / 2 - fl):
+            Fr = skia.Rect.MakeXYWH(x - w / 2, fy, w, fl)
+            c.drawRoundRect(Fr, fl * 0.45, fl * 0.45, _vgrad(Fr.left(), 0, Fr.right(), 0,
+                                                             [_shade(WOOD, 0.7), _shade(WOOD, 1.12), _shade(WOOD, 0.72)], None, a))
+        # the threads: IN at the top (toward the spool), OUT at the bottom (away from it)
+        xl = x - tw / 2
+        self._thread(c, self.in_y, self.x_end, xl, self.t_fi, t, a, _mix(INK, COBALT, v * 0.0), +1)
+        self._thread(c, self.out_y, xl, self.x_end, self.t_fo, t, a, INK, -1)
+
+
+class Loupe(Item):
+    """A brass-rimmed magnifying glass over the foot of a bobbin: inside, the barrel seen large (pale wood, the lower
+    flange), wraps(t) turns of cobalt thread (a float: one wrap = one band). A leader line runs from the glass to the
+    point it magnifies. (x, y) = the glass's centre, r its radius; target = (tx, ty).
+    Loupe(x, y, r, t_in, wraps, target, band=46)"""
+    z = 40
+
+    def __init__(self, x, y, r, t_in, wraps, target, band=46, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.wraps, self.target, self.band = x, y, r, wraps, target, band
+
+    def bounds(self, res):
+        R = self.r * 2.2
+        tx, ty = self.target
+        return skia.Rect.MakeLTRB(min(self.x - R, tx - 100), min(self.y - R, ty - 100), max(self.x + R, tx + 100),
+                                  max(self.y + R, ty + 100))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        tx, ty = self.target
+        # leader: a fine line from the target to the rim, and a small circle at the target
+        ang = math.atan2(y - ty, x - tx)
+        c.drawLine(tx, ty, x - math.cos(ang) * r * 1.08, y - math.sin(ang) * r * 1.08, paint(INK, 0.55 * a, stroke=6))
+        c.drawCircle(tx, ty, 46, paint(INK, 0.6 * a, stroke=6))
+        # the handle (down-right)
+        c.save(); c.translate(x, y); c.rotate(40)
+        c.drawRoundRect(skia.Rect.MakeXYWH(-34, r * 1.05, 68, r * 0.95), 30, 30,
+                        _vgrad(-34, 0, 34, 0, [WOOD_DK, WOOD, WOOD_DK], None, a))
+        c.restore()
+        # the view inside the glass
+        c.save()
+        clip = skia.Path(); clip.addCircle(x, y, r); c.clipPath(clip, skia.ClipOp.kIntersect, True)
+        c.drawCircle(x, y, r, paint(CLOTH, a))
+        core_w = r * 0.9
+        flange_top = y + r * 0.40
+        core = skia.Rect.MakeLTRB(x - core_w / 2, y - r * 1.2, x + core_w / 2, flange_top)
+        c.drawRect(core, _vgrad(core.left(), 0, core.right(), 0, [_shade(WOOD, 0.8), _shade(WOOD, 1.18), _shade(WOOD, 0.75)], None, a))
+        n = self.wraps(t) if callable(self.wraps) else self.wraps
+        tw = core_w * 1.9
+        yb = flange_top
+        k = 0
+        while n - k > 0.001:
+            frac = clamp(n - k)
+            R = skia.Rect.MakeLTRB(x - tw / 2, yb - self.band * frac, x + tw / 2, yb)
+            c.drawRoundRect(R, 10, 10, _vgrad(R.left(), 0, R.right(), 0, [_shade(COBALT, 0.6), _shade(COBALT, 1.15),
+                                                                          _shade(COBALT, 0.85), _shade(COBALT, 0.55)],
+                                                [0, 0.35, 0.7, 1], a))
+            yb -= self.band + 4
+            k += 1
+        Fr = skia.Rect.MakeLTRB(x - r * 1.3, flange_top, x + r * 1.3, flange_top + r * 0.4)
+        c.drawRect(Fr, _vgrad(0, Fr.top(), 0, Fr.bottom(), [_shade(WOOD, 1.12), _shade(WOOD, 0.7)], None, a))
+        # glass sheen
+        c.drawCircle(x - r * 0.35, y - r * 0.4, r * 0.55, paint((255, 255, 255), 0.10 * a, blur=r * 0.25))
+        c.restore()
+        rim = _vgrad(x - r, y - r, x + r, y + r, [BRASS_HI, BRASS, BRASS_DK], None, a)
+        rim.setStyle(skia.Paint.kStroke_Style); rim.setStrokeWidth(r * 0.12)
+        c.drawCircle(x, y, r * 1.05, rim)
+        c.drawCircle(x, y, r * 1.11, paint(BRASS_DK, a, stroke=6))
+        c.drawCircle(x, y, r * 0.99, paint(BRASS_HI, 0.6 * a, stroke=6))
+
+
+class BrassPlate(Item):
+    """An engraved brass name plate screwed to the cloth: dull until lit_t, then a polish sweep crosses it and it
+    brightens (a cobalt rule under the first row). rows = [(text, size, font, dy), ...] (dy = baseline below centre).
+    BrassPlate(x, y, w, h, t_in, lit_t, rows)"""
+    z = 30
+
+    def __init__(self, x, y, w, h, t_in, lit_t, rows, t_out=None, z=None, sfx=True, rule=True, rgb=INK):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t, self.rows, self.rule, self.rgb = x, y, w, h, lit_t, rows, rule, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, 2 * self.w, 2 * self.h)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.45, {})] if self.sfx else []
+
+    def _sz(self, res, text, size, font):
+        return min(size, kit.fit(res, text, self.w * 0.84, font, 0.03))
+
+    def texts_for_check(self, res):
+        return [(tx, self._sz(res, tx, sz, f), f, (self.x, self.y + dy)) for (tx, sz, f, dy) in self.rows]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ease_in_out(ramp(t, self.lit_t, 0.5))
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRoundRect(R.makeOffset(18, 26), 30, 30, paint((0, 0, 0), 0.4 * a, blur=22))
+        dull = [_shade(BRASS_DK, 0.95), _shade(BRASS, 0.78), _shade(BRASS_DK, 0.9)]
+        bright = [BRASS_DK, BRASS_HI, BRASS, BRASS_DK]
+        c.drawRoundRect(R, 30, 30, _vgrad(R.left(), R.top(), R.right(), R.bottom(), dull, None, a))
+        if v > 0:
+            c.drawRoundRect(R, 30, 30, _vgrad(R.left(), R.top(), R.right(), R.bottom(), bright, [0, 0.35, 0.6, 1], a * v))
+        c.drawRoundRect(R.makeInset(36, 36), 18, 18, paint(_shade(BRASS_DK, 0.7), 0.9 * a, stroke=8))
+        for (sx, sy) in ((R.left() + 70, R.top() + 70), (R.right() - 70, R.top() + 70), (R.left() + 70, R.bottom() - 70),
+                         (R.right() - 70, R.bottom() - 70)):
+            c.drawCircle(sx, sy, 22, paint(_shade(BRASS_DK, 0.8), a))
+            c.drawLine(sx - 14, sy - 14, sx + 14, sy + 14, paint(_shade(BRASS_DK, 0.5), a, stroke=6))
+        # the polish sweep
+        u = ramp(t, self.lit_t, 0.7)
+        if 0 < u < 1:
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, 30, 30), skia.ClipOp.kIntersect, True)
+            sx = R.left() - 300 + (R.width() + 600) * u
+            p = skia.Path(); p.moveTo(sx, R.top()); p.lineTo(sx + 160, R.top()); p.lineTo(sx - 40, R.bottom()); p.lineTo(sx - 200, R.bottom())
+            p.close()
+            c.drawPath(p, paint((255, 250, 225), 0.45 * a, blur=30))
+            c.restore()
+        trgb = _mix((96, 74, 36), self.rgb, v)
+        for i, (tx, sz, f, dy) in enumerate(self.rows):
+            s_ = self._sz(res, tx, sz, f)
+            draw_text(c, res, tx, self.x + 3, self.y + dy + 4, s_, f, (255, 240, 200), 0.35 * a, 0.03, "center")   # engraving lip
+            draw_text(c, res, tx, self.x, self.y + dy, s_, f, trgb, a, 0.03, "center")
+            if i == 0 and self.rule and v > 0:
+                w_ = kit.text_width(res, tx, s_, f, 0.03)
+                c.drawLine(self.x - w_ / 2 * v, self.y + dy + s_ * 0.22, self.x + w_ / 2 * v, self.y + dy + s_ * 0.22,
+                           paint(COBALT, a, stroke=16))
+
+
+class CandyBox(Item):
+    """A plain box of chocolates seen from above (an ILLUSTRATION in plain shapes: no brand, no lettering): a dark card
+    tray, pleated paper cups, round chocolates. (x, y) = centre; cols x rows at pitch. Pieces settle into their cups
+    from t_in, one after another (stagger). CandyBox(x, y, cols, rows, pitch, t_in)"""
+    z = 22
+
+    def __init__(self, x, y, cols, rows, pitch, t_in, stagger=0.02, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cols, self.rows, self.pitch, self.stagger = x, y, cols, rows, pitch, stagger
+
+    def rect(self):
+        w, h = self.cols * self.pitch + self.pitch * 0.5, self.rows * self.pitch + self.pitch * 0.5
+        return skia.Rect.MakeXYWH(self.x - w / 2, self.y - h / 2, w, h)
+
+    def bounds(self, res):
+        return self.rect().makeOutset(200, 200)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = self.rect()
+        c.drawRoundRect(R.makeOffset(24, 34), 26, 26, paint((0, 0, 0), 0.4 * a, blur=26))
+        c.drawRoundRect(R.makeOutset(26, 26), 30, 30, paint((236, 228, 210), a))          # the box's white rim
+        c.drawRoundRect(R, 18, 18, paint((74, 44, 34), a))                                  # the dark tray
+        p = self.pitch
+        for j in range(self.rows):
+            for i in range(self.cols):
+                cx = R.left() + p * 0.75 + i * p
+                cy = R.top() + p * 0.75 + j * p
+                k = j * self.cols + i
+                # pleated cup
+                cup = paint((196, 168, 128), a)
+                c.drawCircle(cx, cy, p * 0.44, cup)
+                for q in range(16):
+                    ang = q * math.pi / 8
+                    c.drawLine(cx + math.cos(ang) * p * 0.30, cy + math.sin(ang) * p * 0.30, cx + math.cos(ang) * p * 0.44,
+                               cy + math.sin(ang) * p * 0.44, paint((150, 120, 84), 0.7 * a, stroke=4))
+                u = ease_out_cubic(ramp(t, self.t_in + 0.15 + k * self.stagger, 0.3))
+                if u <= 0:
+                    continue
+                s = 1.15 - 0.15 * u
+                rr = p * 0.33 * s
+                shade = (64 + (k * 37) % 30, 36 + (k * 17) % 14, 26)
+                c.drawCircle(cx + 6, cy + 10, rr, paint((0, 0, 0), 0.35 * a * u, blur=8))
+                c.drawCircle(cx, cy, rr, _vgrad(cx - rr, cy - rr, cx + rr, cy + rr, [_shade(shade, 1.5), shade, _shade(shade, 0.7)],
+                                                None, a * u))
+                if k % 3 == 0:     # a piped swirl on some
+                    sw = skia.Path(); sw.moveTo(cx - rr * 0.5, cy); sw.quadTo(cx, cy - rr * 0.6, cx + rr * 0.5, cy)
+                    c.drawPath(sw, paint(_shade(shade, 1.7), 0.8 * a * u, stroke=6))
+                c.drawCircle(cx - rr * 0.35, cy - rr * 0.35, rr * 0.22, paint((255, 240, 220), 0.25 * a * u))
+
+
+class Bar(Item):
+    """A horizontal bar on the cloth: a faint track laid out from t_in (full length), the fill growing left -> right
+    from t_grow (dur). dashed=True: a WHAT-IF part (hatched, dashed edge) drawn from frac0 to 1 of the length, the solid
+    part 0..frac0. Bar(x0, y, length, h, t_in, t_grow, rgb=INK, dashed=False, frac0=0.0)"""
+    z = 22
+
+    def __init__(self, x0, y, length, h, t_in, t_grow, rgb=INK, dashed=False, frac0=0.0, dur=0.6, t_solid=None, t_out=None,
+                 z=None, sfx=False, track=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.len, self.h, self.t_grow, self.rgb, self.dashed, self.frac0, self.dur = \
+            x0, y, length, h, t_grow, rgb, dashed, frac0, dur
+        self.t_solid = t_solid if t_solid is not None else t_grow
+        self.track = track
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.y - self.h, self.x0 + self.len + 100, self.y + self.h)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        top, bot = self.y - self.h / 2, self.y + self.h / 2
+        if self.track:
+            st = paint(GHOST, 0.8 * a, stroke=5); st.setPathEffect(skia.DashPathEffect.Make([18, 14], 0))
+            c.drawRect(skia.Rect.MakeLTRB(self.x0, top, self.x0 + self.len, bot), st)
+        if self.dashed:
+            us = ease_out_cubic(ramp(t, self.t_solid, self.dur))
+            xs = self.x0 + self.len * self.frac0 * us
+            if us > 0:
+                c.drawRect(skia.Rect.MakeLTRB(self.x0, top, xs, bot), paint(self.rgb, a))
+            u = ease_out_cubic(ramp(t, self.t_grow, self.dur))
+            if u > 0:
+                xa = self.x0 + self.len * self.frac0
+                xb = xa + self.len * (1 - self.frac0) * u
+                R = skia.Rect.MakeLTRB(xa, top, xb, bot)
+                c.save(); c.clipRect(R)
+                c.drawRect(R, paint(HILITE, 0.55 * a))
+                xx = xa - self.h
+                while xx < xb:
+                    c.drawLine(xx, bot, xx + self.h, top, paint(COBALT, 0.55 * a, stroke=8))
+                    xx += 46
+                c.restore()
+                dp = paint(COBALT, a, stroke=8); dp.setPathEffect(skia.DashPathEffect.Make([30, 18], 0))
+                c.drawRect(R, dp)
+        else:
+            u = ease_out_cubic(ramp(t, self.t_grow, self.dur))
+            if u > 0:
+                c.drawRect(skia.Rect.MakeLTRB(self.x0, top, self.x0 + self.len * u, bot),
+                           _vgrad(0, top, 0, bot, [_shade(self.rgb, 1.2), self.rgb, _shade(self.rgb, 0.8)], None, a))
+
+
+class DateBeam(Item):
+    """A short oak timeline beam with small brass date plates screwed onto it, each lit at its time (bright brass, a
+    cobalt rule). plates = [(x, year_text, lit_t), ...]. DateBeam(x0, x1, y, t_in, plates, h=90)"""
+    z = 26
+
+    def __init__(self, x0, x1, y, t_in, plates, h=90, size=96, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.plates, self.h, self.size = x0, x1, y, list(plates), h, size
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - 300, self.x1 + 200, self.y + 300)
+
+    def cues(self):
+        return [("pop", lt, 0.35, {}) for (_, _, lt) in self.plates] if self.sfx else []
+
+    def texts_for_check(self, res):
+        return [(txt, self.size, "slab", (x, self.y + self.size * 0.33)) for (x, txt, _) in self.plates]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0, self.y - self.h / 2, self.x1, self.y + self.h / 2)
+        c.drawRect(R.makeOffset(12, 20), paint((0, 0, 0), 0.35 * a, blur=16))
+        pp = skia.Paint(); pp.setAlphaf(a)
+        _tile(c, oak_tex(), R, 1024.0, pp, off=(R.left(), R.top()), tile_h=R.height())
+        c.drawRect(R, paint(OAK_DK, a, stroke=6))
+        for (x, txt, lt) in self.plates:
+            v = ease_in_out(ramp(t, lt, 0.4))
+            w = kit.text_width(res, txt, self.size, "slab", 0.02) + 120
+            P = skia.Rect.MakeXYWH(x - w / 2, self.y - self.size * 0.72, w, self.size * 1.44)
+            c.drawRoundRect(P.makeOffset(8, 12), 16, 16, paint((0, 0, 0), 0.35 * a, blur=10))
+            c.drawRoundRect(P, 16, 16, _vgrad(P.left(), P.top(), P.right(), P.bottom(),
+                                              [_mix(_shade(BRASS_DK, 0.9), BRASS_DK, v), _mix(_shade(BRASS, 0.75), BRASS_HI, v),
+                                               _mix(_shade(BRASS_DK, 0.9), BRASS, v)], None, a))
+            for sx in (P.left() + 28, P.right() - 28):
+                c.drawCircle(sx, self.y, 11, paint(_shade(BRASS_DK, 0.7), a))
+            draw_text(c, res, txt, x, self.y + self.size * 0.33, self.size, "slab", _mix((110, 86, 44), INK, v), a, 0.02, "center")
+            if v > 0:
+                c.drawLine(x - (w / 2 - 40) * v, P.bottom() + 26, x + (w / 2 - 40) * v, P.bottom() + 26, paint(COBALT, a, stroke=14))

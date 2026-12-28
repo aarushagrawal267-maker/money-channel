@@ -1,7 +1,7 @@
 {
-  "total_duration": 481.181,
+  "total_duration": 480.427,
   "lead_in": 0.4,
-  "tail_out": 8.705,
+  "tail_out": 8.706,
   "tempo": 1.0,
   "segments": [
     {
@@ -655,19 +655,19 @@
     {
       "id": 73,
       "scene": "T05_scoreboard",
-      "caption": "The stock he first bought at $7.50 now trades above $860,000 a share.",
-      "vo": "The stock he first bought at seven dollars fifty now trades above eight hundred sixty thousand dollars a share.",
+      "caption": "The stock he first bought at $7.50 now trades for more than $800,000 a share.",
+      "vo": "The stock he first bought at seven dollars fifty now trades for more than eight hundred thousand dollars a share.",
       "start": 365.73,
-      "end": 370.872,
-      "duration": 5.142
+      "end": 370.117,
+      "duration": 4.387
     },
     {
       "id": 74,
       "scene": "T05_scoreboard",
       "caption": "In September 2026, he became Chairman Emeritus. His son Howard became chairman.",
       "vo": "In September twenty twenty-six, he became Chairman Emeritus. His son Howard became chairman.",
-      "start": 371.772,
-      "end": 375.882,
+      "start": 371.017,
+      "end": 375.127,
       "duration": 4.11
     },
     {
@@ -675,8 +675,8 @@
       "scene": "T05_scoreboard",
       "caption": "Warren Buffett died on 1 December 2026. He was 96.",
       "vo": "Warren Buffett died on the first of December, twenty twenty-six. He was ninety-six.",
-      "start": 376.682,
-      "end": 380.317,
+      "start": 375.927,
+      "end": 379.563,
       "duration": 3.635
     },
     {
@@ -684,8 +684,8 @@
       "scene": "T06_what_to_copy",
       "caption": "So what can an ordinary investor honestly take from this?",
       "vo": "So what can an ordinary investor honestly take from this?",
-      "start": 383.117,
-      "end": 386.063,
+      "start": 382.363,
+      "end": 385.308,
       "duration": 2.946
     },
     {
@@ -693,8 +693,8 @@
       "scene": "T06_what_to_copy",
       "caption": "Not the float. Not $44 billion deals. Not a sixty-year head start.",
       "vo": "Not the float. Not forty-four billion dollar deals. Not a sixty-year head start.",
-      "start": 386.863,
-      "end": 391.175,
+      "start": 386.108,
+      "end": 390.421,
       "duration": 4.313
     },
     {
@@ -702,8 +702,8 @@
       "scene": "T06_what_to_copy",
       "caption": "Berkshire made about 28% a year in its first thirty years on the table. About 11% in the last thirty.",
       "vo": "Berkshire made about twenty-eight percent a year in its first thirty years on the table. About eleven percent in the last thirty.",
-      "start": 391.975,
-      "end": 397.976,
+      "start": 391.221,
+      "end": 397.222,
       "duration": 6.001
     },
     {
@@ -711,8 +711,8 @@
       "scene": "T06_what_to_copy",
       "caption": "The index managed about 10% in both.",
       "vo": "The index managed about ten percent in both.",
-      "start": 398.676,
-      "end": 400.855,
+      "start": 397.922,
+      "end": 400.1,
       "duration": 2.178
     },
     {
@@ -720,8 +720,8 @@
       "scene": "T06_what_to_copy",
       "caption": "Over the last ten years of the table, the index actually won: 14.8% a year against 14.3%.",
       "vo": "Over the last ten years of the table, the index actually won: fourteen point eight percent a year against fourteen point three.",
-      "start": 401.555,
-      "end": 408.036,
+      "start": 400.8,
+      "end": 407.282,
       "duration": 6.481
     },
     {
@@ -729,8 +729,8 @@
       "scene": "T06_what_to_copy",
       "caption": "He said it himself: our size takes its toll.",
       "vo": "He said it himself: our size takes its toll.",
-      "start": 408.836,
-      "end": 411.193,
+      "start": 408.082,
+      "end": 410.439,
       "duration": 2.358
     },
     {
@@ -738,8 +738,8 @@
       "scene": "T06_what_to_copy",
       "caption": "His own will said what he wanted for his wife's money.",
       "vo": "His own will said what he wanted for his wife's money.",
-      "start": 412.093,
-      "end": 414.396,
+      "start": 411.339,
+      "end": 413.642,
       "duration": 2.303
     },
     {
@@ -747,8 +747,8 @@
       "scene": "T06_what_to_copy",
       "caption": "Ninety percent in a very low-cost S&P 500 index fund. Ten percent in short-term government bonds.",
       "vo": "Ninety percent in a very low-cost S and P five hundred index fund. Ten percent in short-term government bonds.",
-      "start": 415.096,
-      "end": 420.782,
+      "start": 414.342,
+      "end": 420.028,
       "duration": 5.686
     },
     {
@@ -756,8 +756,8 @@
       "scene": "T06_what_to_copy",
       "caption": "And the bet? Over ten years, the index fund gained 125.8%.",
       "vo": "And the bet? Over ten years, the index fund gained one hundred twenty-five point eight percent.",
-      "start": 421.682,
-      "end": 426.887,
+      "start": 420.928,
+      "end": 426.133,
       "duration": 5.205
     },
     {
@@ -765,8 +765,8 @@
       "scene": "T06_what_to_copy",
       "caption": "The five funds of hedge funds averaged 36.3%.",
       "vo": "The five funds of hedge funds averaged thirty-six point three percent.",
-      "start": 427.587,
-      "end": 430.796,
+      "start": 426.833,
+      "end": 430.042,
       "duration": 3.209
     },
     {
@@ -774,8 +774,8 @@
       "scene": "T06_what_to_copy",
       "caption": "His verdict: performance comes, performance goes. Fees never falter.",
       "vo": "His verdict: performance comes, performance goes. Fees never falter.",
-      "start": 431.496,
-      "end": 435.382,
+      "start": 430.742,
+      "end": 434.627,
       "duration": 3.886
     },
     {
@@ -783,8 +783,8 @@
       "scene": "T06_what_to_copy",
       "caption": "His charity, Girls Inc. of Omaha, received more than $2.2 million.",
       "vo": "His charity, Girls Inc. of Omaha, received more than two point two million dollars.",
-      "start": 436.182,
-      "end": 440.577,
+      "start": 435.427,
+      "end": 439.823,
       "duration": 4.395
     },
     {
@@ -792,8 +792,8 @@
       "scene": "T06_what_to_copy",
       "caption": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
       "vo": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
-      "start": 441.477,
-      "end": 446.247,
+      "start": 440.723,
+      "end": 445.493,
       "duration": 4.77
     },
     {
@@ -801,8 +801,8 @@
       "scene": "T06_what_to_copy",
       "caption": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
       "vo": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
-      "start": 446.947,
-      "end": 451.251,
+      "start": 446.193,
+      "end": 450.497,
       "duration": 4.304
     },
     {
@@ -810,8 +810,8 @@
       "scene": "T06_what_to_copy",
       "caption": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
       "vo": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
-      "start": 452.051,
-      "end": 456.211,
+      "start": 451.297,
+      "end": 455.457,
       "duration": 4.16
     },
     {
@@ -819,8 +819,8 @@
       "scene": "T06_what_to_copy",
       "caption": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
       "vo": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
-      "start": 457.111,
-      "end": 461.981,
+      "start": 456.357,
+      "end": 461.227,
       "duration": 4.87
     },
     {
@@ -828,8 +828,8 @@
       "scene": "T06_what_to_copy",
       "caption": "It began with a quarrel over 12.5 cents.",
       "vo": "It began with a quarrel over twelve and a half cents.",
-      "start": 465.581,
-      "end": 467.809,
+      "start": 464.827,
+      "end": 467.054,
       "duration": 2.227
     },
     {
@@ -837,8 +837,8 @@
       "scene": "T06_what_to_copy",
       "caption": "For most people, his own advice was simpler: a low-cost index fund, and time.",
       "vo": "For most people, his own advice was simpler: a low-cost index fund, and time.",
-      "start": 468.509,
-      "end": 472.476,
+      "start": 467.754,
+      "end": 471.721,
       "duration": 3.967
     }
   ]

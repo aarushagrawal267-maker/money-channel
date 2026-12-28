@@ -4,7 +4,7 @@
  "pillar": "markets",
  "speed": 1.0,
  "lead": 0.4,
- "tail": 8.705,
+ "tail": 8.706,
  "currency": "USD",
  "airs": "Fri 15 Jan 2027, 23:30 IST",
  "title": "Warren Buffett's 'Dumbest' Stock Is Now Worth $1.2 Trillion",
@@ -124,8 +124,8 @@
   }
  ],
  "end_screen": {
-  "start": 465.181,
-  "end": 481.181,
+  "start": 464.427,
+  "end": 480.427,
   "after_line": 91,
   "note": "the last 16.0 s, from L(92) - 0.4: line 91's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole mill; from the end screen's start the mill sits about 6-54 % across and nothing enters the right 40 % (the morning sky); lines 92-93 are spoken over it (stage 4: chapters/finale.py)"
  },

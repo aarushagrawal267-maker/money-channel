@@ -17,6 +17,17 @@ For education only. Not financial advice.
 - R1: Typed pages (Berkshire's tender letter of 6 May 1964, the board minutes of 29 Jul 1954, the 2014 shareholder
   letter) showing only the published words quoted in Berkshire's 2014 letter; the rest of each page grey rows.
 - R2: Drawn symbols: mill icons (ONE MILL = ONE PLANT) and bobbins (the unit), lit to the research's figures.
+- R3 (stage 2): Typed pages from Berkshire's 2024 letter (22 Feb 2025) and 2021 letter (26 Feb 2022) showing only the
+  published words; the rest of each page grey rows.
+- R4 (stage 2): National Indemnity's 1967 contract as a page and a half of grey rows only (no words invented); the NO
+  LAWYERS stamp is a label drawn for the film.
+- R5 (stage 2): The float illustration (a spool: premiums in now, claims out later, the money held in between); the
+  stopwatch, the tally of years and the loupe are drawn symbols.
+- R6 (stage 2): A plain box of chocolates in plain shapes (no brand, no lettering), labelled ILLUSTRATION.
+- R7 (stage 2): The 2014 letter slip "(Envision rabbits breeding.)" and the 2016 letter page ("... Make the trade!"),
+  published words only.
+- R8 (stage 2): Brass plates, the timeline beam and the bars drawn for the film (bars to scale from the cited figures);
+  company names in plain type only, no logos.
 
 ## Fonts
 Oswald (OFL), Zilla Slab (OFL), Special Elite (Apache 2.0), Homemade Apple (Apache 2.0): fonts/LICENSES.txt.

@@ -84,8 +84,8 @@ December 1962 per share in bobbins ($7.50 vs $10.25), the cigar-butt letter, the
 1965: 38.6 of 100 bobbins, CONTROL, AGED 34, 25%+ of BPL's money, the dog-and-car slip, the arrow out. (Details in the
 docstring of chapters/ch01.py and in STATE.md.)
 
-### II · THE ENGINE (storey 2, y = -2700, LEFT from x = 27,000; lines 21-33; stage 2)
-Plan (stage 2 may refine; facts in `facts.py` section 5):
+### II · THE ENGINE (storey 2, y = -2700, LEFT from x = 27,000; lines 21-33; BUILT in stage 2: chapters/ch02.py, see STATE.md)
+Plan (stage 2 refined it; what was built is in STATE.md "What chapter 2 contains"):
 - 2A (21) the textile years after 1966: the looms of 1C-1D as icons, "18 YEARS" of struggle (a bobbin-less loom?).
 - 2B (22-24) his verdicts: the 2024 letter page ("That move was a mistake – my mistake – and one that plagued us for two
   decades.", `Q_MISTAKE_2024`, highlighted on "mistake"), then **$200 BILLION** with CNBC · 18 OCT 2010 and the what-if
@@ -101,7 +101,7 @@ Plan (stage 2 may refine; facts in `facts.py` section 5):
   (one wrap of thread, ringed, with a loupe), $39 MILLION (1970) = 0.039 ("doubled").
 - 2F (33) the turn: other people's money to invest; WHAT WOULD HE BUY? (a ? plate), the cobalt arrow out LEFT.
 
-### III · THE FIRST BUYS (storey 3, y = -5400, right; lines 34-45; stage 2)
+### III · THE FIRST BUYS (storey 3, y = -5400, right; lines 34-45; BUILT in stage 2: chapters/ch03.py, see STATE.md)
 - 3A (34) SEE'S CANDIES · 1972 · $25 MILLION, BOUGHT THROUGH BLUE CHIP STAMPS (later merged into Berkshire): plain type,
   no logo. 3B (35-37) See's on ONE scale: $25M price vs $1.9B pre-tax by 2014 vs $40M added investment (76×); bars or
   bobbins at ONE BOBBIN = $25 MILLION (76 bobbins vs 1.6) — say the unit; the 2014 letter slip "(Envision rabbits
