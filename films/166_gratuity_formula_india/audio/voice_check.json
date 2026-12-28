@@ -1,0 +1,86 @@
+[
+ [
+  1,
+  0.67,
+  true,
+  "Two lakh eighty-eight thousand, four hundred sixty-two rupees.",
+  " 2,88,462 rupees."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "That's gratuity on fifty thousand rupees a month, after ten years.",
+  " That's gratuity on 50,000 rupees a month after 10 years."
+ ],
+ [
+  3,
+  0.89,
+  true,
+  "Take your last monthly wages: basic pay plus D A.",
+  " Take your last monthly wages, basic pay plus DA."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Divide by twenty-six working days for one day's pay.",
+  " Divide by 26 working days for one day's pay."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Each year of service earns fifteen days.",
+  " Each year of service earns 15 days."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Ten years: a hundred and fifty days' pay, two point eight eight lakh.",
+  " 10 years, 150 days pay, 2.88 lakh."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "Permanent staff qualify after five years;",
+  " permanent staff qualify after five years."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "since November twenty twenty-five, fixed-term staff after one year, pro rata.",
+  " since November 2025, fixed-term staff after one year pro rata."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "If allowances are over half your pay, the excess counts as wages, raising gratuity.",
+  " If allowances are over half your pay, the excess counts as wages, raising gratuity."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "It's capped at twenty lakh rupees, and up to that can be tax-free.",
+  " It's capped at 20 lakh rupees, and up to that can be tax-free."
+ ],
+ [
+  11,
+  0.78,
+  true,
+  "So know your basic pay and D A: gratuity and P F depend on them.",
+  " So know your basic pay and DA, Gratuity and PF depend on them."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "Ten years at fifty thousand a month:",
+  " 10 years at $50,000 a month?"
+ ]
+]

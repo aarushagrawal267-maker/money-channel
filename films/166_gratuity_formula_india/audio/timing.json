@@ -1,0 +1,116 @@
+{
+  "total_duration": 40.958,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b92,88,462.",
+      "vo": "Two lakh eighty-eight thousand, four hundred sixty-two rupees.",
+      "start": 0.3,
+      "end": 3.265,
+      "duration": 2.965
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's gratuity on \u20b950,000 a month, after 10 years.",
+      "vo": "That's gratuity on fifty thousand rupees a month, after ten years.",
+      "start": 3.415,
+      "end": 6.588,
+      "duration": 3.173
+    },
+    {
+      "id": 3,
+      "scene": "T02_formula",
+      "caption": "Take your last monthly wages: basic pay plus DA.",
+      "vo": "Take your last monthly wages: basic pay plus D A.",
+      "start": 7.038,
+      "end": 10.045,
+      "duration": 3.007
+    },
+    {
+      "id": 4,
+      "scene": "T02_formula",
+      "caption": "Divide by 26 working days for one day's pay.",
+      "vo": "Divide by twenty-six working days for one day's pay.",
+      "start": 10.165,
+      "end": 12.53,
+      "duration": 2.366
+    },
+    {
+      "id": 5,
+      "scene": "T02_formula",
+      "caption": "Each year of service earns 15 days.",
+      "vo": "Each year of service earns fifteen days.",
+      "start": 12.65,
+      "end": 14.763,
+      "duration": 2.113
+    },
+    {
+      "id": 6,
+      "scene": "T02_formula",
+      "caption": "10 years: 150 days' pay, \u20b92.88 lakh.",
+      "vo": "Ten years: a hundred and fifty days' pay, two point eight eight lakh.",
+      "start": 14.883,
+      "end": 17.866,
+      "duration": 2.983
+    },
+    {
+      "id": 7,
+      "scene": "T03_rules",
+      "caption": "Permanent staff qualify after 5 years;",
+      "vo": "Permanent staff qualify after five years;",
+      "start": 18.316,
+      "end": 20.457,
+      "duration": 2.141
+    },
+    {
+      "id": 8,
+      "scene": "T03_rules",
+      "caption": "since November 2025, fixed-term staff after 1 year, pro rata.",
+      "vo": "since November twenty twenty-five, fixed-term staff after one year, pro rata.",
+      "start": 20.557,
+      "end": 24.757,
+      "duration": 4.2
+    },
+    {
+      "id": 9,
+      "scene": "T03_rules",
+      "caption": "If allowances are over half your pay, the excess counts as wages, raising gratuity.",
+      "vo": "If allowances are over half your pay, the excess counts as wages, raising gratuity.",
+      "start": 25.157,
+      "end": 29.92,
+      "duration": 4.763
+    },
+    {
+      "id": 10,
+      "scene": "T03_rules",
+      "caption": "It's capped at \u20b920 lakh, and up to that can be tax-free.",
+      "vo": "It's capped at twenty lakh rupees, and up to that can be tax-free.",
+      "start": 30.27,
+      "end": 33.831,
+      "duration": 3.561
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "So know your basic pay and DA: gratuity and PF depend on them.",
+      "vo": "So know your basic pay and D A: gratuity and P F depend on them.",
+      "start": 34.231,
+      "end": 37.698,
+      "duration": 3.467
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "10 years at \u20b950,000 a month:",
+      "vo": "Ten years at fifty thousand a month:",
+      "start": 37.898,
+      "end": 39.758,
+      "duration": 1.861
+    }
+  ]
+}

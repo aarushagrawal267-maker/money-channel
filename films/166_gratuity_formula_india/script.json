@@ -1,0 +1,135 @@
+{
+ "title": "Gratuity Calculation: ₹50,000 Salary, 10 Years = ₹2.88 Lakh",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹2,88,462.",
+     "spoken": "Two lakh eighty-eight thousand, four hundred sixty-two rupees.",
+     "hero": "frame 0, THE REGISTER IN GRILLE LIGHT: late sun through an iron window grille across a teak office table; an open cloth-bound register, its page headed GRATUITY; ₹2,88,462 in red ink, huge; GRATUITY ON ₹50,000 A MONTH, AFTER 10 YEARS and HOW IS IT WORKED OUT? on the page; the figure flares on 'Two lakh'",
+     "typed": "GRATUITY · ₹2,88,462 · GRATUITY ON ₹50,000 A MONTH · AFTER 10 YEARS · HOW IS IT WORKED OUT? · ILLUSTRATION · CODE ON SOCIAL SECURITY 2020, S.53 · IN FORCE 21 NOV 2025",
+     "gap_after": 0.15
+    },
+    {
+     "id": 2,
+     "text": "That's gratuity on ₹50,000 a month, after 10 years.",
+     "spoken": "That's gratuity on fifty thousand rupees a month, after ten years.",
+     "hero": "the camera eases in on the page; ₹50,000 and 10 YEARS are underlined in blue ballpoint on 'fifty' and 'ten'",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_formula",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Take your last monthly wages: basic pay plus DA.",
+     "spoken": "Take your last monthly wages: basic pay plus D A.",
+     "hero": "down the page to the grid: column YR 1 (26 squares tall) fills pale as ONE MONTH; the formula's first entry is written in ballpoint: LAST MONTHLY WAGES ₹50,000, BASIC PAY + DA",
+     "typed": "WAGES · ₹50,000 A MONTH · LAST DRAWN: BASIC PAY + DA",
+     "gap_after": 0.12
+    },
+    {
+     "id": 4,
+     "text": "Divide by 26 working days for one day's pay.",
+     "spoken": "Divide by twenty-six working days for one day's pay.",
+     "hero": "the column ticks into 26 squares on 'twenty-six'; one square is ringed: ÷ 26 WORKING DAYS = ₹1,923 A DAY",
+     "typed": "÷ 26 DAYS · = ₹1,923 A DAY · 1 SQUARE = 1 DAY'S WAGES (₹1,923) · 26 SQUARES = 1 MONTH · 1 COLUMN PER YEAR",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "Each year of service earns 15 days.",
+     "spoken": "Each year of service earns fifteen days.",
+     "hero": "15 of the 26 squares in YR 1 are inked blue from the bottom on 'fifteen': × 15 DAYS = ₹28,846 A YEAR",
+     "typed": "× 15 DAYS · = ₹28,846 A YEAR",
+     "gap_after": 0.12
+    },
+    {
+     "id": 6,
+     "text": "10 years: 150 days' pay, ₹2.88 lakh.",
+     "spoken": "Ten years: a hundred and fifty days' pay, two point eight eight lakh.",
+     "hero": "columns YR 2..YR 10 ink their 15 squares in a sweep (true scale: 150 squares, each one day's wages); the camera pulls back over the whole grid; ₹2,88,462 (₹2.88 LAKH) lands in red under it on 'two point'",
+     "typed": "× 10 YEARS · = 150 DAYS' PAY · ₹50,000 ÷ 26 × 15 × 10 = · ₹2,88,462 · (₹2.88 LAKH) · ₹2,88,461.54, ROUNDED · ILLUSTRATION · YEARS OF SERVICE · 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8 · 9 · 10",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_rules",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Permanent staff qualify after 5 years;",
+     "spoken": "Permanent staff qualify after five years;",
+     "hero": "the formula gives way to PERMANENT STAFF: 5 YEARS in red ink; columns 1-5 tint red and a red box is drawn round them",
+     "typed": "PERMANENT STAFF: 5 YEARS · FOR EMPLOYERS THE CODE COVERS (10+ STAFF, FACTORIES, MINES...)",
+     "gap_after": 0.1
+    },
+    {
+     "id": 8,
+     "text": "since November 2025, fixed-term staff after 1 year, pro rata.",
+     "spoken": "since November twenty twenty-five, fixed-term staff after one year, pro rata.",
+     "hero": "FIXED-TERM STAFF: 1 YEAR in blue, PRO RATA, FROM 21 NOV 2025 (dated on 'November'); column 1 tints blue and a blue box is drawn round it",
+     "typed": "SINCE 21 NOV 2025: · FIXED-TERM STAFF: 1 YEAR · PRO RATA · CODE ON SOCIAL SECURITY 2020, S.53 · PIB 21 NOV 2025 · RULES 8 MAY 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "If allowances are over half your pay, the excess counts as wages, raising gratuity.",
+     "spoken": "If allowances are over half your pay, the excess counts as wages, raising gratuity.",
+     "hero": "across the table: a payslip (illustration) in shares of pay: BASIC PAY + DA 40%, HRA AND OTHER ALLOWANCES 60%; a pay bar with a red HALF YOUR PAY mark; the 10% over half slides into the wages part on 'excess': +10% OVER HALF, ADDED BACK TO WAGES, WAGES FOR GRATUITY: 50%",
+     "typed": "PAYSLIP (ILLUSTRATION) · BASIC PAY + DA 40% · HRA AND OTHER ALLOWANCES 60% · TOTAL PAY 100% · HALF OF ALL PAY · +10% OVER HALF · ADDED BACK TO WAGES · WAGES FOR GRATUITY: 50% · CODE ON SOCIAL SECURITY 2020, S.2(88) · IN FORCE 21 NOV 2025",
+     "gap_after": 0.35
+    },
+    {
+     "id": 10,
+     "text": "It's capped at ₹20 lakh, and up to that can be tax-free.",
+     "spoken": "It's capped at twenty lakh rupees, and up to that can be tax-free.",
+     "hero": "a round red rubber stamp thumps down on 'twenty lakh': GRATUITY CAP ₹20 LAKH; under it a bar to scale with the ₹2.88 LAKH of the example at its start; TAX-FREE UP TO ₹20 LAKH, PRIVATE SECTOR on 'tax-free'",
+     "typed": "THE LIMITS (PRIVATE SECTOR) · GRATUITY CAP · ₹20 LAKH · S.O. 1420(E), 2018 · STILL IN FORCE, DEC 2026 · TAX-FREE UP TO ₹20 LAKH · PRIVATE SECTOR · INCOME-TAX ACT 2025, S.19 (FROM 1 APR 2026) · LIMITS SET 2018/2019 · THIS EXAMPLE: ₹2.88 LAKH · ₹20 LAKH",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So know your basic pay and DA: gratuity and PF depend on them.",
+     "spoken": "So know your basic pay and D A: gratuity and P F depend on them.",
+     "hero": "back on the payslip: the BASIC PAY + DA row is ringed in blue ballpoint; KNOW YOUR BASIC PAY + DA; GRATUITY AND PF ARE WORKED OUT FROM WAGES",
+     "typed": "KNOW YOUR · BASIC PAY + DA · GRATUITY AND PF ARE WORKED OUT FROM WAGES · CODE ON SOCIAL SECURITY 2020, S.16, S.53 · PIB 22 NOV 2025",
+     "gap_after": 0.2
+    },
+    {
+     "id": 12,
+     "text": "10 years at ₹50,000 a month:",
+     "spoken": "Ten years at fifty thousand a month:",
+     "hero": "the camera glides back up the register to the frame-0 page: ₹2,88,462 (the loop into line 1)",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "₹2,88,462: illustration. The Code on Social Security, 2020 (No. 36 of 2020), s.53(2) (fifteen days' wages per completed year, at the rate of wages last drawn) and Explanation 3 ('dividing the monthly rate of wages last drawn by him by twenty-six and multiplying the quotient by fifteen'), Gazette 29 Sep 2020, in force 21 Nov 2025 (PIB, 21 Nov 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2192463); https://prsindia.org/files/bills_acts/acts_parliament/2020/Code%20On%20Social%20Security,%202020.pdf. 50,000 / 26 x 15 x 10 = 2,88,461.54 -> ₹2,88,462 (asserted in facts.py). Lead: Business Today 10 Apr 2026 (formula 15/26 x last drawn salary x years), https://www.businesstoday.in/personal-finance/retirement-planning/story/new-gratuity-rules-explained-what-changes-mean-for-you-and-your-retirement-benefits-524961-2026-04-10.",
+  "That's gratuity on ₹50,000 a month, after 10 years: the illustration's inputs (wages ₹50,000 a month, 10 years of continuous service); labelled ILLUSTRATION on screen. Not a promise of any amount to anyone.",
+  "Take your last monthly wages: basic pay plus DA: Code s.53(2) 'rate of wages last drawn'; s.2(88) 'wages ... includes (a) basic pay; (b) dearness allowance; and (c) retaining allowance, if any'; PIB factsheet 22 Nov 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf.",
+  "Divide by 26 working days for one day's pay: Code s.53 Explanation 3 ('by twenty-six'); 50,000 / 26 = ₹1,923.08 shown as ₹1,923. ('working days' is the usual reading of the 26; the Code says only twenty-six.)",
+  "Each year of service earns 15 days: Code s.53(2) 'fifteen days' wages' for every completed year (or part over six months); 15 x 1,923.08 = ₹28,846.15 shown as ₹28,846.",
+  "10 years: 150 days' pay, ₹2.88 lakh: 15 x 10 = 150 days; 150 x 1,923.08 = ₹2,88,461.54 = ₹2.88 lakh (asserted). The grid is to scale: 10 columns of 26 squares (one month each), 15 inked per column.",
+  "Permanent staff qualify after 5 years: Code s.53(1) 'continuous service for not less than five years'. Small on screen: the Code's gratuity chapter applies to factories, mines, oilfields, plantations, ports, railway companies and shops or establishments with ten or more employees (First Schedule).",
+  "since November 2025, fixed-term staff after 1 year, pro rata: PIB 21 Nov 2025 ('Fixed-term employees will become eligible for gratuity after one year of continuous service'); PIB factsheet 22 Nov 2025 ('proportionate basis'); Code s.53(2) third proviso ('pro rata basis'); Social Security (Central) Rules, 2026, G.S.R. 344(E), 8 May 2026, rule 33(1)(a) ('at least one year'), https://prsindia.org/files/bills_acts/bills_parliament/2026/Social_Security_(Central)_Rules_2026.pdf. Lead: Business Today 22 Nov 2025, https://www.businesstoday.in/personal-finance/news/story/govt-scraps-5-year-gratuity-rule-for-fixed-term-workers-now-payable-just-after-1-year-details-here-503266-2025-11-22.",
+  "If allowances are over half your pay, the excess counts as wages, raising gratuity: Code s.2(88) first proviso (payments under the exclusions (a)-(i) beyond 'one-half ... of the all remuneration' are 'added in wages'); PIB factsheet 22 Nov 2025 ('exceed 50% of the total remuneration ... the excess amount will be added back to wages. This will increase the wage amount and, in turn, enhance the value of ... gratuity'). Payslip shares 40% / 60% are an illustration: 60 - 50 = 10 added back; 40 + 10 = 50% counted (asserted).",
+  "It's capped at ₹20 lakh, and up to that can be tax-free: cap: Code s.53(3) (amount notified by the Centre); Labour Ministry S.O. 1420(E), 29 Mar 2018 ('shall not exceed twenty lakh rupees'), https://labour.tn.gov.in/pdf/archives/Govt-increases-maximum-gratuity-limit.pdf, kept in force by Code s.164(2)(a); Ministry FAQs (2026): 'currently Rs 20 lakh'. Tax: Income-tax Act, 2025 (from 1 Apr 2026) s.19(1) Table Sl. 5 (gratuity restricted to the s.4(2)-(3) amount, i.e. at most ₹20 lakh) and Sl. 6 (notified limit: CBDT Notification No. 16/2019, S.O. 1213(E), 8 Mar 2019, ₹20 lakh, kept by s.536(2)(j)), https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_(No.2)_Bill.pdf. 'can be': the exempt amount is the lowest of the formula amount, the limit and the payout (Business Today 16 Apr 2026, https://www.businesstoday.in/personal-finance/tax/story/new-labour-code-could-boost-your-gratuity-but-raise-your-tax-bill-heres-how-525962-2026-04-16). Government employees: separate rules (on screen: PRIVATE SECTOR). Bar: 2,88,462 / 20,00,000 = 14.4% (drawn to scale).",
+  "So know your basic pay and DA: gratuity and PF depend on them: Code s.2(88) (wages = basic pay + DA + retaining allowance), s.53(2) (gratuity on wages), s.16(1)(a) (provident fund contributions are a share of wages); PIB factsheet 22 Nov 2025 (benefits 'linked to wages'). Not financial advice.",
+  "10 years at ₹50,000 a month: loops into line 1 (₹2,88,462). Illustration."
+ ]
+}

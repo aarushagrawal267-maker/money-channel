@@ -1,0 +1,75 @@
+{
+ "id": "166_gratuity_formula_india",
+ "format": "short",
+ "pillar": "money_math",
+ "speed": 1.0,
+ "currency": "inr",
+ "title": "Gratuity Calculation: ₹50,000 Salary, 10 Years = ₹2.88 Lakh",
+ "description": "Gratuity calculation, step by step: on ₹50,000 monthly wages (basic pay + DA), 10 years of service gives a gratuity of ₹2,88,462, about ₹2.88 lakh. Under India's Code on Social Security, 2020 (in force since 21 Nov 2025), the gratuity formula is last drawn wages × 15/26 × years of service: 15 days' wages for every year, with a day's wages = the monthly wages divided by 26.\n\nThe lesson: know your basic pay and DA. Gratuity and PF are worked out from your wages, and if allowances such as HRA are more than half your total pay, the excess is added back to wages, which can raise your gratuity.\n\nThe numbers (an illustration, not a promise of any amount):\n- ₹50,000 ÷ 26 = ₹1,923 a day; × 15 = ₹28,846 a year; × 10 years = 150 days' pay = ₹2,88,461.54, rounded to ₹2,88,462.\n- Permanent staff qualify after 5 years of continuous service; since 21 Nov 2025 fixed-term staff qualify after 1 year, pro rata. A part year of more than 6 months counts as a year.\n- The 15/26 formula applies where the Code covers the employer: factories, mines, plantations, ports and railway companies, and shops or establishments with 10 or more employees. A contract or award can give better terms.\n- Payslip in the video: basic + DA 40% of pay, allowances 60%, so 10% is added back and wages count as 50% of pay (illustration).\n- The gratuity cap is ₹20 lakh (Labour Ministry S.O. 1420(E), 29 Mar 2018, still in force as of Dec 2026). For private-sector employees up to ₹20 lakh can be tax-free (Income-tax Act, 2025, s.19, from 1 Apr 2026): the exempt amount is the lowest of the limit, the formula amount and the gratuity received, so part of a payout raised by the new wage rule may be taxable. Government employees have separate rules.\n\nSources:\n- The Code on Social Security, 2020 (No. 36 of 2020), Gazette of India, 29 Sep 2020 (s.2(88) wages, s.53 gratuity, First Schedule): https://prsindia.org/files/bills_acts/acts_parliament/2020/Code%20On%20Social%20Security,%202020.pdf\n- PIB, Ministry of Labour & Employment, \"Government Makes the Four Labour Codes effective\", 21 Nov 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2192463\n- PIB factsheet, \"Code on Social Security, 2020: Towards Universal and Inclusive Social Protection\", 22 Nov 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf\n- Social Security (Central) Rules, 2026, G.S.R. 344(E), 8 May 2026 (rule 33): https://prsindia.org/files/bills_acts/bills_parliament/2026/Social_Security_(Central)_Rules_2026.pdf\n- Ministry of Labour and Employment, S.O. 1420(E), 29 Mar 2018 (gratuity cap ₹20 lakh): https://labour.tn.gov.in/pdf/archives/Govt-increases-maximum-gratuity-limit.pdf\n- Income-tax Act, 2025, s.19(1) Table (text as passed, PRS): https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_(No.2)_Bill.pdf; CBDT Notification No. 16/2019, S.O. 1213(E), 8 Mar 2019 (₹20 lakh limit)\n- Business Today, 22 Nov 2025: https://www.businesstoday.in/personal-finance/news/story/govt-scraps-5-year-gratuity-rule-for-fixed-term-workers-now-payable-just-after-1-year-details-here-503266-2025-11-22\n- Business Today, 10 Apr 2026: https://www.businesstoday.in/personal-finance/retirement-planning/story/new-gratuity-rules-explained-what-changes-mean-for-you-and-your-retirement-benefits-524961-2026-04-10\n- Business Today, 16 Apr 2026: https://www.businesstoday.in/personal-finance/tax/story/new-labour-code-could-boost-your-gratuity-but-raise-your-tax-bill-heres-how-525962-2026-04-16\n\nRules checked on 28 Dec 2026; check your employer's terms and the current rules. For education only. Not financial advice.\nVisuals: drawn for this video (no photos, no logos; the register and payslip are generic illustrations).\n\n#Gratuity #GratuityCalculation #LabourCodes #PersonalFinance #SalaryIndia",
+ "tags": [
+  "gratuity calculation",
+  "gratuity formula",
+  "gratuity calculator",
+  "gratuity rules 2026",
+  "new labour codes",
+  "gratuity after 1 year",
+  "gratuity for fixed term employees",
+  "code on social security 2020",
+  "15/26 formula",
+  "gratuity tax exemption",
+  "basic salary",
+  "salary structure india",
+  "pf and gratuity",
+  "personal finance india",
+  "money math",
+  "salaried employees"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Cálculo de gratuity: sueldo de ₹50.000, 10 años = ₹2,88 lakh",
+   "summary": "Cómo se calcula la gratuity (indemnización por años de servicio) en India: con un salario de ₹50.000 al mes (sueldo base + DA) y 10 años de servicio, la gratuity es de ₹2,88 lakh (₹288.462). La fórmula del Código de Seguridad Social de 2020, vigente desde el 21 de noviembre de 2025: último salario × 15/26 × años de servicio. El personal fijo la cobra tras 5 años; el personal con contrato temporal, tras 1 año, a prorrata. El tope es de ₹20 lakh, y en el sector privado hasta ₹20 lakh pueden estar exentos de impuestos. Ilustración. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Cálculo da gratuity: salário ₹50.000, 10 anos = ₹2,88 lakh",
+   "summary": "Como se calcula a gratuity (gratificação por tempo de serviço) na Índia: com salário de ₹50.000 por mês (salário-base + DA) e 10 anos de serviço, a gratuity é de ₹2,88 lakh (₹288.462). A fórmula do Código de Seguridade Social de 2020, em vigor desde 21 de novembro de 2025: último salário × 15/26 × anos de serviço. Funcionários efetivos recebem após 5 anos; contratos por prazo determinado, após 1 ano, proporcionalmente. O teto é de ₹20 lakh, e no setor privado até ₹20 lakh podem ser isentos de imposto. Ilustração. Não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "ग्रेच्युटी कैलकुलेशन: ₹50,000 सैलरी, 10 साल = ₹2.88 लाख",
+   "summary": "ग्रेच्युटी कैसे निकलती है: ₹50,000 मासिक वेतन (बेसिक पे + DA) और 10 साल की सेवा पर ग्रेच्युटी ₹2,88,462 यानी लगभग ₹2.88 लाख बनती है। सामाजिक सुरक्षा संहिता 2020 (21 नवंबर 2025 से लागू) का फ़ॉर्मूला: आख़िरी वेतन × 15/26 × सेवा के साल। स्थायी कर्मचारियों को 5 साल बाद, फ़िक्स्ड-टर्म कर्मचारियों को 1 साल बाद अनुपात में ग्रेच्युटी मिलती है। अधिकतम सीमा ₹20 लाख है, और प्राइवेट सेक्टर में ₹20 लाख तक टैक्स-फ़्री हो सकती है। यह उदाहरण है, वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "Hitung Gratuity India: Gaji ₹50.000, 10 Tahun = ₹2,88 Lakh",
+   "summary": "Cara menghitung gratuity (pesangon masa kerja) di India: dengan upah ₹50.000 per bulan (gaji pokok + DA) dan masa kerja 10 tahun, gratuity-nya ₹2,88 lakh (₹288.462). Rumus Kode Jaminan Sosial 2020, berlaku sejak 21 November 2025: upah terakhir × 15/26 × tahun masa kerja. Karyawan tetap berhak setelah 5 tahun; karyawan kontrak waktu tertentu setelah 1 tahun, secara proporsional. Batasnya ₹20 lakh, dan di sektor swasta hingga ₹20 lakh bisa bebas pajak. Ilustrasi. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Gratuity berechnen: ₹50.000 Gehalt, 10 Jahre = ₹2,88 Lakh",
+   "summary": "So wird die Gratuity (Abfindung nach Dienstjahren) in Indien berechnet: Bei ₹50.000 Monatslohn (Grundgehalt + DA) und 10 Dienstjahren beträgt sie ₹2,88 Lakh (₹288.462). Die Formel des Sozialgesetzbuchs von 2020, in Kraft seit 21. November 2025: letzter Monatslohn × 15/26 × Dienstjahre. Festangestellte haben nach 5 Jahren Anspruch, befristet Beschäftigte nach 1 Jahr, anteilig. Die Obergrenze liegt bei ₹20 Lakh; im Privatsektor können bis zu ₹20 Lakh steuerfrei sein. Beispielrechnung. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Calcul gratuity : salaire 50 000 ₹, 10 ans = 2,88 lakh ₹",
+   "summary": "Comment se calcule la gratuity (indemnité d'ancienneté) en Inde : avec un salaire de 50 000 ₹ par mois (salaire de base + DA) et 10 ans de service, elle atteint 2,88 lakh ₹ (288 462 ₹). La formule du Code de sécurité sociale de 2020, en vigueur depuis le 21 novembre 2025 : dernier salaire × 15/26 × années de service. Les salariés permanents y ont droit après 5 ans, les contrats à durée déterminée après 1 an, au prorata. Le plafond est de 20 lakh ₹, et dans le privé jusqu'à 20 lakh ₹ peuvent être exonérés d'impôt. Illustration. Ce n'est pas un conseil financier."
+  }
+ },
+ "sources": [
+  "The Code on Social Security, 2020 (No. 36 of 2020), Gazette of India, 29 Sep 2020: https://prsindia.org/files/bills_acts/acts_parliament/2020/Code%20On%20Social%20Security,%202020.pdf",
+  "PIB, Ministry of Labour & Employment: Government Makes the Four Labour Codes effective, 21 Nov 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+  "PIB factsheet: Code on Social Security, 2020: Towards Universal and Inclusive Social Protection, 22 Nov 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+  "Social Security (Central) Rules, 2026, G.S.R. 344(E), 8 May 2026: https://prsindia.org/files/bills_acts/bills_parliament/2026/Social_Security_(Central)_Rules_2026.pdf",
+  "Ministry of Labour and Employment, S.O. 1420(E), 29 Mar 2018: https://labour.tn.gov.in/pdf/archives/Govt-increases-maximum-gratuity-limit.pdf",
+  "Income-tax Act, 2025, section 19(1) Table, Sl. No. 5-6 (in force 1 Apr 2026), as passed: https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_(No.2)_Bill.pdf",
+  "CBDT Notification No. 16/2019, S.O. 1213(E), 8 Mar 2019: https://www.staffnews.in/2019/03/gazzette-notification-exemption-us-10.html",
+  "Business Today, 22 Nov 2025: https://www.businesstoday.in/personal-finance/news/story/govt-scraps-5-year-gratuity-rule-for-fixed-term-workers-now-payable-just-after-1-year-details-here-503266-2025-11-22",
+  "Business Today, 10 Apr 2026: https://www.businesstoday.in/personal-finance/retirement-planning/story/new-gratuity-rules-explained-what-changes-mean-for-you-and-your-retirement-benefits-524961-2026-04-10",
+  "Business Today, 16 Apr 2026: https://www.businesstoday.in/personal-finance/tax/story/new-labour-code-could-boost-your-gratuity-but-raise-your-tax-bill-heres-how-525962-2026-04-16"
+ ],
+ "thumbnail": {
+  "big": "₹2,88,462",
+  "line": "gratuity on ₹50,000 a month after 10 years. How is it worked out?",
+  "color": "gold"
+ },
+ "music": "audio/score.wav (synthesised by make_score.py: a drone in the manner of a tanpura, a plucked hammered-string motif on a five-note scale, a muted hand-drum pulse, a ceiling fan's whir, ballpoint scratches and pen ticks; nothing sampled)",
+ "air": "Fri 15 Jan 2027 22:30 IST (Fri 15 Jan 2027, 12:00 pm ET)",
+ "photos": [],
+ "thumb_t": 1.4,
+ "thumb_cut": 0.66
+}
