@@ -1,0 +1,73 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "ARTWORK, not a photo: a portrait of Dhirubhai Ambani made of iron nails by the artist Wajid Khan (CC0; used in Short 084): 1A, frame 0, labelled NAIL ART: WAJID KHAN",
+   "kind": "photo",
+   "file": "P01_dhirubhai_ambani_nail_art.jpg",
+   "asset": "dhirubhai_ambani_nail_art",
+   "credit": "Wajid Khan Artist",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.flickr.com/photos/137030147@N03/23781704982",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "The Bombay Stock Exchange tower, Dalal Street, Mumbai (a MODERN photo; the BSE sign on the building is the exchange's own signage, credited photo): planned for II (line 27, 'I went to Bombay Stock Exchange'), labelled THE BSE TOWER TODAY",
+   "kind": "photo",
+   "file": "P02_bse_building_mumbai.jpg",
+   "asset": "bse_building_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134853158",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Dalal Street, Mumbai, the stock exchange's street (a MODERN photo): planned for III (the equity cult) or VI",
+   "kind": "photo",
+   "file": "P03_dalal_street_mumbai.jpg",
+   "asset": "dalal_street_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE THAAN: the teak counter, the bolt of cloth that turns from yarn into suiting, shirting, polyester, steel and a pipeline, the merchant's props (telephone, shears, chalk, hank, chai, spools, valve wheel, polyester chips, measuring rod), the thaan tickets and the legend plate are drawn in code for this video: not a real shop, no real company's mark, no logo",
+   "where": "the whole film"
+  },
+  {
+   "id": "R1",
+   "what": "Printed speech pages (1A, 1E): RECREATIONS typeset in code quoting ONLY his published words from his acceptance speech at the Civic Address, Brihanmumbai Mahanagarpalika, 16 Dec 2000 (ril.com PDF); the rest of each page is grey rows; each page is labelled RECREATION",
+   "where": "chapter 1 (lines 1-2, 15-16)"
+  },
+  {
+   "id": "R2",
+   "what": "The swatch field (1B): 16,799 cut swatches drawn in code, ONE SWATCH = ₹70 crore of sales (Reliance's 1977 figure); FY2025-26 revenue ₹11,75,919 crore / ₹70 crore = 16,799 swatches, computed; not adjusted for inflation",
+   "where": "chapter 1 (lines 4-5) and the finale"
+  },
+  {
+   "id": "R3",
+   "what": "The schematic map (1D): coasts of the Arabian Sea chalked from rough coordinates, labelled SCHEMATIC MAP; places Chorwad, Aden, Mumbai and the two journeys (no dates beyond the research file's)",
+   "where": "chapter 1 (lines 10-12)"
+  },
+  {
+   "id": "R4",
+   "what": "The trader / maker chits (1F): three paper chits (MAKER, TRADER, BUYER) and arrows: an explanatory diagram, no figures",
+   "where": "chapter 1 (lines 17-18)"
+  },
+  {
+   "id": "R5",
+   "what": "IN THIS FILM tickets (1C): small printed tickets with the chapter titles (the film's own), lit as named",
+   "where": "chapter 1 (lines 6-9)"
+  }
+ ]
+}

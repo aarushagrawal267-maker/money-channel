@@ -1,0 +1,728 @@
+{
+ "title": "How Dhirubhai Ambani Built Reliance From a Table and a Chair",
+ "takes": [
+  {
+   "take": "T01_desk",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In Mumbai in the late 1950s, Dhirubhai Ambani started out with a table and a chair, at ₹150 a month.",
+     "spoken": "In Mumbai in the late nineteen fifties, Dhirubhai Ambani started out with a table and a chair, at a hundred and fifty rupees a month.",
+     "hero": "FRAME 0 (station 1A on the yarn): the nail-art portrait (P01, ARTWORK) pinned; his Civic Address page (RECREATION, 16 Dec 2000) with 'a table and a chair. At Rs.150/- per month.' highlighted as read; THE DESK · ₹150 A MONTH (rani pink, chalk-ringed on 'hundred and fifty') against THE COMPANY, IN ONE YEAR · ₹11,75,919 CRORE, all on screen at t=0",
+     "typed": "NAIL ART: WAJID KHAN · CC0 · CIVIC ADDRESS · 16 DEC 2000 · RECREATION · HIS WORDS ONLY · THE DESK · MUMBAI, LATE 1950s · ₹150 · A MONTH · THE COMPANY, IN ONE YEAR · FY2025-26 · ₹11,75,919 · CRORE · GROSS REVENUE · RELIANCE RESULTS RELEASE · 24 APR 2026",
+     "gap_after": 0.7
+    },
+    {
+     "id": 2,
+     "text": "In his own words, his address was care of a telephone number.",
+     "spoken": "In his own words, his address was care of a telephone number.",
+     "hero": "1A: the page's 'My address was care of a telephone number.' highlighted (his words are on the page only)",
+     "typed": "--",
+     "gap_after": 0.9
+    },
+    {
+     "id": 3,
+     "text": "In the year to March 2026, the company he built reported revenue of nearly ₹12 lakh crore, about $124 billion.",
+     "spoken": "In the year to March twenty twenty-six, the company he built reported revenue of nearly twelve lakh crore rupees, about a hundred and twenty-four billion dollars.",
+     "hero": "1A: ₹11,75,919 CRORE chalk-ringed on 'twelve lakh'; ≈ $124.0 BILLION (RELIANCE'S CONVERSION) lights on 'hundred and twenty-four'",
+     "typed": "≈ $124.0 BILLION (RELIANCE'S CONVERSION)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 4,
+     "text": "Picture Reliance's sales for all of 1977, about ₹70 crore, as one small swatch of cloth.",
+     "spoken": "Picture Reliance's sales for all of nineteen seventy-seven, about seventy crore rupees, as one small swatch of cloth.",
+     "hero": "1B, the swatch field on the bare counter above the bolt: the camera close on ONE swatch; 1977 · ALL YEAR ≈ ₹70 CRORE lands on 'seventy crore', the rani-pink swatch on 'swatch'",
+     "typed": "1977 · ALL YEAR · ≈ ₹70 CRORE · ONE SWATCH = ₹70 CRORE OF SALES (ALL OF 1977) · RELIANCE'S FIGURE · HE SAID ₹67 CRORE (8 APR 2002)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 5,
+     "text": "On the same scale, that latest year needs more than sixteen thousand swatches.",
+     "spoken": "On the same scale, that latest year needs more than sixteen thousand swatches.",
+     "hero": "1B: the long pull-back while the field is laid row by row on the same scale: FY2025-26 · 16,799 SWATCHES lands on 'sixteen thousand'; the 1977 swatch ringed",
+     "typed": "FY2025-26 · 16,799 · SWATCHES · = ₹11,75,919 CRORE ÷ ₹70 CRORE · COMPUTED · NOT ADJUSTED FOR INFLATION · RUPEES OF EACH YEAR · 1977 · ONE SWATCH · = ₹70 CRORE",
+     "gap_after": 1.0
+    },
+    {
+     "id": 6,
+     "text": "How did a trader at one table build what Reliance calls India's largest private sector conglomerate?",
+     "spoken": "How did a trader at one table build what Reliance calls India's largest private sector conglomerate?",
+     "hero": "1C: IN THIS FILM, six small thaan tickets laid out pale, I THE DESK lit on 'trader'; HOW? lit on 'build'",
+     "typed": "IN THIS FILM · I THE DESK · II TRADER BECOMES MAKER · III THE EQUITY CULT · IV THE CHAIN · V THE OTHER SIDE · VI WHAT TO COPY · FROM A DESK AT ₹150 A MONTH · TO ₹11,75,919 CRORE IN A YEAR · HOW?",
+     "gap_after": 0.8
+    },
+    {
+     "id": 7,
+     "text": "This is the one idea that powered it, the small shareholders who paid for it, and what you can honestly copy.",
+     "spoken": "This is the one idea that powered it, the small shareholders who paid for it, and what you can honestly copy.",
+     "hero": "1C: the tickets light as named: II and IV on 'one idea', III on 'small shareholders', VI on 'honestly copy'",
+     "typed": "--",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "And what you can't.",
+     "spoken": "And what you can't.",
+     "hero": "1C: V THE OTHER SIDE lights on 'can't'",
+     "typed": "--",
+     "gap_after": 0.8
+    },
+    {
+     "id": 9,
+     "text": "One question to keep in mind: by the end, this yarn trader's company needed just one major raw material. Which one?",
+     "spoken": "One question to keep in mind: by the end, this yarn trader's company needed just one major raw material. Which one?",
+     "hero": "1C: the open loop: a dashed swatch slot pulses on 'raw material', '?' lands on 'Which one'; THE ONE RAW MATERIAL · ANSWERED IN CHAPTER IV (IV pays it off with crude oil, his words of 24 Jun 1999)",
+     "typed": "OPEN QUESTION · THE ONE RAW MATERIAL · ANSWERED IN CHAPTER IV · ?",
+     "gap_after": 1.2
+    },
+    {
+     "id": 10,
+     "text": "He was born in 1932 in Chorwad, a village in Gujarat, the son of a school teacher.",
+     "spoken": "He was born in nineteen thirty-two in Chorwad, a village in Gujarat, the son of a school teacher.",
+     "hero": "1D: a SCHEMATIC MAP chalked on the yarn; CHORWAD dot and BORN 28 DEC 1932 on 'Chorwad'; FATHER: A VILLAGE SCHOOL TEACHER on 'school teacher'",
+     "typed": "SCHEMATIC MAP · ARABIAN SEA · CHORWAD · BORN 28 DEC 1932 · CHORWAD, GUJARAT · FATHER: SCHOOL TEACHER",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "At seventeen, he went to Aden, to work for the distributor of Shell products.",
+     "spoken": "At seventeen, he went to Aden, to work for the distributor of Shell products.",
+     "hero": "1D: the pink route to ADEN draws on 'Aden'; ADEN · AT 17 · A. BESSE & CO. / SHELL'S SOLE DISTRIBUTOR",
+     "typed": "ADEN · ADEN · AT 17 · A. BESSE & CO. · SHELL'S SOLE DISTRIBUTOR",
+     "gap_after": 0.7
+    },
+    {
+     "id": 12,
+     "text": "Back in Mumbai, he began, as he put it, a new life modestly, in Bhuleshwar.",
+     "spoken": "Back in Mumbai, he began, as he put it, a new life modestly, in Bhuleshwar.",
+     "hero": "1D: the route back to MUMBAI on 'Mumbai'; BACK TO MUMBAI · 1957 OR 1958 · ACCOUNTS DIFFER; BHULESHWAR, JAIHIND ESTATE on 'Bhuleshwar'",
+     "typed": "MUMBAI · BACK TO MUMBAI · 1957 OR 1958 · ACCOUNTS DIFFER · BHULESHWAR, JAIHIND ESTATE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 13,
+     "text": "He started a trading house: Reliance Commercial Corporation.",
+     "spoken": "He started a trading house: Reliance Commercial Corporation.",
+     "hero": "1E: his first company on a paper slip in plain type, lit on its name (two lines)",
+     "typed": "HIS FIRST COMPANY · RELIANCE · COMMERCIAL CORPORATION",
+     "gap_after": 0.5
+    },
+    {
+     "id": 14,
+     "text": "It traded yarn, and spices too.",
+     "spoken": "It traded yarn, and spices too.",
+     "hero": "1E: TRADED: YARN (a hank) lights on 'yarn', SPICES (a jute sack) on 'spices'",
+     "typed": "TRADED · YARN · SPICES",
+     "gap_after": 0.7
+    },
+    {
+     "id": 15,
+     "text": "He later said the commodity market at Bhat Bazar sharpened his business instincts.",
+     "spoken": "He later said the commodity market at Bhat Bazar sharpened his business instincts.",
+     "hero": "1E: the Civic Address page (RECREATION): the Bhat Bazar sentences highlighted; 'Bhat Bazar' underlined in pink chalk",
+     "typed": "CIVIC ADDRESS · 16 DEC 2000 · RECREATION · HIS WORDS ONLY",
+     "gap_after": 0.5
+    },
+    {
+     "id": 16,
+     "text": "And of the yarn market at Tamba Kantha: there I learnt about the textile trade.",
+     "spoken": "And of the yarn market at Tamba Kantha: there I learnt about the textile trade.",
+     "hero": "1E: the Tamba Kantha sentences highlighted, 'Tamba Kantha' underlined; 'There I learnt about the textile trade.' on 'there I learnt'",
+     "typed": "--",
+     "gap_after": 0.9
+    },
+    {
+     "id": 17,
+     "text": "But a trader buys from a maker, and earns only a cut.",
+     "spoken": "But a trader buys from a maker, and earns only a cut.",
+     "hero": "1F: chits MAKER -> TRADER -> BUYER with the goods' arrows; TRADER lit on 'trader'; A CUT (a thin pink sliver of the price bar) on 'cut'",
+     "typed": "HOW A TRADER EARNS · MAKER · MAKES THE GOODS · TRADER · HIM, IN THE 1950s · BUYER · BUYS THE GOODS · GOODS · THE PRICE THE BUYER PAYS (ILLUSTRATION) · A CUT",
+     "gap_after": 0.6
+    },
+    {
+     "id": 18,
+     "text": "So he decided to become the maker.",
+     "spoken": "So he decided to become the maker.",
+     "hero": "1F: the TRADER chit slides onto MAKER on 'decided', ringed on 'become'; the tag NOW THE MAKER · NEXT: 1966; the pink arrow out right; then scene.py's turn: the payoff stamped onto U1, the fold down to J2 (II TRADER BECOMES MAKER), its numeral re-inked rani pink",
+     "typed": "NOW THE MAKER · NEXT: 1966 · (U1: I · THE DESK · A TABLE, A CHAIR, ₹150 A MONTH: A TRADER IN YARN · NEXT: MAKE WHAT HE USED TO BUY)",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_maker",
+   "lines": [
+    {
+     "id": 19,
+     "text": "In 1966, he opened a textile mill at Naroda, near Ahmedabad.",
+     "spoken": "In nineteen sixty-six, he opened a textile mill at Naroda, near Ahmedabad.",
+     "hero": "PLAN 2A (suiting): 1966 · NARODA, AHMEDABAD; THE CHAIN strip (five links, two lit: YARN TRADING 1957/58 -> CLOTH 1966)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 20,
+     "text": "Reliance's own account calls it the first step of a strategy: backward integration.",
+     "spoken": "Reliance's own account calls it the first step of a strategy: backward integration.",
+     "hero": "PLAN 2A: Reliance's biographical note (RECREATION) with 'as a first step in Reliance's highly successful strategy of backward integration' highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 21,
+     "text": "Backward means towards the raw material: you make what you used to buy.",
+     "spoken": "Backward means towards the raw material: you make what you used to buy.",
+     "hero": "PLAN 2A: a small diagram: BOUGHT -> MADE (the arrow turns back towards the raw material)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 22,
+     "text": "The mill's cloth was sold under one name, Vimal, marketed as Only Vimal.",
+     "spoken": "The mill's cloth was sold under one name, Vimal, marketed as Only Vimal.",
+     "hero": "PLAN 2B: VIMAL / ONLY VIMAL in plain type on a printed bolt ticket (no logo)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 23,
+     "text": "Reliance says Vimal also became the country's first major retail chain.",
+     "spoken": "Reliance says Vimal also became the country's first major retail chain.",
+     "hero": "PLAN 2B: FIRST MAJOR RETAIL CHAIN IN THE COUNTRY · RELIANCE'S CLAIM (textiles page), attributed",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 24,
+     "text": "In 1975, by Reliance's account, a World Bank team called the plant excellent by developed country standards.",
+     "spoken": "In nineteen seventy-five, by Reliance's account, a World Bank team called the plant excellent by developed country standards.",
+     "hero": "PLAN 2C: 1975 · WORLD BANK TECHNICAL TEAM: the bio page (RECREATION) with 'excellent by developed country standards.' highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 25,
+     "text": "But growing a mill takes money, and a lot of it.",
+     "spoken": "But growing a mill takes money, and a lot of it.",
+     "hero": "PLAN 2D: MONEY: a growing mill needs capital (a plain card, no figure)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 26,
+     "text": "Voice of America later wrote that, until he came along, lenders served only a tiny clique of elite business families.",
+     "spoken": "Voice of America later wrote that, until he came along, lenders served only a tiny clique of elite business families.",
+     "hero": "PLAN 2D: a VOA clipping (RECREATION, 7 Jul 2002) with its sentence on lenders highlighted, attributed",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 27,
+     "text": "He went another way. When I needed money for setting up an industry, he said, I went to Bombay Stock Exchange.",
+     "spoken": "He went another way. When I needed money for setting up an industry, he said, I went to Bombay Stock Exchange.",
+     "hero": "PLAN 2E: P02 THE BSE TOWER TODAY (modern photo) pinned; the Civic Address page with the BSE sentence highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 28,
+     "text": "There, he said, he learnt the process of generating wealth and creating assets.",
+     "spoken": "There, he said, he learnt the process of generating wealth and creating assets.",
+     "hero": "PLAN 2E: 'Here I learnt the process of generating wealth and creating assets.' highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 29,
+     "text": "So in 1977, he asked the public to buy shares.",
+     "spoken": "So in nineteen seventy-seven, he asked the public to buy shares.",
+     "hero": "PLAN 2F: 1977 · TO THE PUBLIC; the arrow out left; turn U2 -> J3",
+     "typed": "(stage 1 plan)",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_cult",
+   "lines": [
+    {
+     "id": 30,
+     "text": "Reliance Textile Industries' first public offering raised, in his words, a small ₹2.82 crore, from 58,000 investors.",
+     "spoken": "Reliance Textile Industries' first public offering raised, in his words, a small two point eight two crore rupees, from fifty-eight thousand investors.",
+     "hero": "PLAN 3A (shirting): his 8 Apr 2002 page (RECREATION): 'raising a small Rs. 2.82 crores, from 58,000 investors' highlighted; ₹2.82 CRORE / 58,000 INVESTORS land",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 31,
+     "text": "That's under ₹500 each, on average.",
+     "spoken": "That's under five hundred rupees each, on average.",
+     "hero": "PLAN 3A: ≈ ₹486 EACH, ON AVERAGE · COMPUTED (lands on 'five hundred')",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 32,
+     "text": "The issue was oversubscribed seven times. He was forty-four.",
+     "spoken": "The issue was oversubscribed seven times. He was forty-four.",
+     "hero": "PLAN 3B: OVERSUBSCRIBED 7× (one swatch offered, seven asked: a picture of the multiple, no ₹ bids figure); AGED 44",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 33,
+     "text": "The whole company was valued at ₹10 crore.",
+     "spoken": "The whole company was valued at ten crore rupees.",
+     "hero": "PLAN 3B: COMPANY VALUE ₹10 CRORE (1977, his 2002 words)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 34,
+     "text": "Reliance's history says the issue ushered in the equity cult in India.",
+     "spoken": "Reliance's history says the issue ushered in the equity cult in India.",
+     "hero": "PLAN 3B: Reliance's history page (RECREATION) with 'ushering the equity cult in India' highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 35,
+     "text": "And he kept coming back to small investors, with convertible debentures: loans that later turn into shares.",
+     "spoken": "And he kept coming back to small investors, with convertible debentures: loans that later turn into shares.",
+     "hero": "PLAN 3C: CONVERTIBLE DEBENTURE = A LOAN THAT LATER TURNS INTO SHARES (a two-step card)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 36,
+     "text": "Reliance's own share records show those conversions created more than nine crore new shares in the 1980s.",
+     "spoken": "Reliance's own share records show those conversions created more than nine crore new shares in the nineteen eighties.",
+     "hero": "PLAN 3C: Reliance's share ledger: conversions 1980-88 as swatches (ONE SWATCH = 10 LAKH SHARES): 9,44,08,145 NEW SHARES",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.5
+    },
+    {
+     "id": 37,
+     "text": "That's nearly sixteen times all the shares it had in May 1977.",
+     "spoken": "That's nearly sixteen times all the shares it had in May nineteen seventy-seven.",
+     "hero": "PLAN 3C: vs MAY 1977's 59,51,100 shares on the same scale: ≈ 16× · COMPUTED",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 38,
+     "text": "The shareholder meetings grew so big they moved to open grounds, with thousands of shareholders.",
+     "spoken": "The shareholder meetings grew so big they moved to open grounds, with thousands of shareholders.",
+     "hero": "PLAN 3D: the open-ground meetings: a crowd field (ILLUSTRATION, numberless); both accounts attributed in small type (1985 Cooperage ~12,000, McDonald, reported / 1986 Cross Maidan 30,000, DA-IICT)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 39,
+     "text": "He said the stock exchange taught him his philosophy: to win people's trust and to share wealth.",
+     "spoken": "He said the stock exchange taught him his philosophy: to win people's trust and to share wealth.",
+     "hero": "PLAN 3E: the Civic Address page: 'To win people's trust and to share wealth.' highlighted; P03 DALAL STREET TODAY (modern photo)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 40,
+     "text": "But a cloth maker depends on whoever sells it yarn. So he kept going: backwards.",
+     "spoken": "But a cloth maker depends on whoever sells it yarn. So he kept going: backwards.",
+     "hero": "PLAN 3F: THE CHAIN strip with link 3 as '?' (yarn: bought); the arrow out right; turn U3 -> J4",
+     "typed": "(stage 1 plan)",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_chain",
+   "lines": [
+    {
+     "id": 41,
+     "text": "In 1982, Reliance began making polyester filament yarn itself, at a new plant in Patalganga.",
+     "spoken": "In nineteen eighty-two, Reliance began making polyester filament yarn itself, at a new plant in Patalganga.",
+     "hero": "PLAN 4A (polyester): 1982 · PATALGANGA · POLYESTER FILAMENT YARN; chain link 3 lit",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 42,
+     "text": "Polyester is made from petrochemicals, so the next link back was to make those.",
+     "spoken": "Polyester is made from petrochemicals, so the next link back was to make those.",
+     "hero": "PLAN 4A: POLYESTER <- PETROCHEMICALS (the next link back)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 43,
+     "text": "In 1991, the Hazira plant in Gujarat started up.",
+     "spoken": "In nineteen ninety-one, the Hazira plant in Gujarat started up.",
+     "hero": "PLAN 4B (steel): 1991 · HAZIRA, GUJARAT · PETROCHEMICALS; chain link 4 lit",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.5
+    },
+    {
+     "id": 44,
+     "text": "That same year, India began scrapping industrial licences. Until then, new factories needed a government licence.",
+     "spoken": "That same year, India began scrapping industrial licences. Until then, new factories needed a government licence.",
+     "hero": "PLAN 4B: his 2001 page (RECREATION): 'the delicensing of industry, leading to the entry of new players' (the only politics: the 1991 fact)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 45,
+     "text": "By 1997, Reliance says, Hazira had made it the world's largest producer of polyester.",
+     "spoken": "By nineteen ninety-seven, Reliance says, Hazira had made it the world's largest producer of polyester.",
+     "hero": "PLAN 4B: 1996-97 · $2.5 BILLION HAZIRA COMPLEX · 'WORLD'S LARGEST PRODUCER OF POLYESTER' · RELIANCE'S CLAIM",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 46,
+     "text": "Petrochemicals come from crude oil. One link was left.",
+     "spoken": "Petrochemicals come from crude oil. One link was left.",
+     "hero": "PLAN 4C (pipeline): PETROCHEMICALS <- CRUDE OIL: one link left (chain link 5 dashed)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 47,
+     "text": "At Jamnagar, Reliance built a refinery to process twenty-seven million tonnes of crude a year.",
+     "spoken": "At Jamnagar, Reliance built a refinery to process twenty-seven million tonnes of crude a year.",
+     "hero": "PLAN 4C: JAMNAGAR · 27 MILLION TONNES A YEAR",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 48,
+     "text": "On 24 June 1999, as it started up, he told shareholders: The Reliance group's sole major feedstock will be crude oil.",
+     "spoken": "On the twenty-fourth of June, nineteen ninety-nine, as it started up, he told shareholders: the Reliance group's sole major feedstock will be crude oil.",
+     "hero": "PLAN 4D: his 24 Jun 1999 page (RECREATION) with 'The Reliance group's sole major feedstock will be crude oil.' highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 49,
+     "text": "So that was the answer. The yarn trader's company now needed one major raw material: crude oil.",
+     "spoken": "So that was the answer. The yarn trader's company now needed one major raw material: crude oil.",
+     "hero": "PLAN 4D: PAYS OFF 1C's open loop: the dashed slot returns, filled: CRUDE OIL",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 50,
+     "text": "A year later, he reported Jamnagar complete: ₹25,000 crore, built in under three years.",
+     "spoken": "A year later, he reported Jamnagar complete: twenty-five thousand crore rupees, built in under three years.",
+     "hero": "PLAN 4E: his 13 Jun 2000 page: ₹25,000 CRORE (US $6 BILLION) · LESS THAN 36 MONTHS",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 51,
+     "text": "He said it held over a quarter of India's refining capacity.",
+     "spoken": "He said it held over a quarter of India's refining capacity.",
+     "hero": "PLAN 4E: OVER 25% OF INDIA'S REFINING CAPACITY (his words)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 52,
+     "text": "Yarn, cloth, polyester, petrochemicals, crude: each new link made what the last one used to buy.",
+     "spoken": "Yarn, cloth, polyester, petrochemicals, crude: each new link made what the last one used to buy.",
+     "hero": "PLAN 4E: THE CHAIN strip, all five links lit in turn on their words",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 53,
+     "text": "He credited what he called the twenty-two lakh strong family of Reliance shareholders.",
+     "spoken": "He credited what he called the twenty-two lakh strong family of Reliance shareholders.",
+     "hero": "PLAN 4F: the shareholder ladder (ONE FIGURE = 58,000): 1977 = 1 · JUN 2000 = 37.9 (22 LAKH)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 54,
+     "text": "In 2001, he claimed that one in every four investors in Indian shares was a Reliance shareholder.",
+     "spoken": "In two thousand one, he claimed that one in every four investors in Indian shares was a Reliance shareholder.",
+     "hero": "PLAN 4F: his 2001 claim on a page: 'One out of every four investors ...' (HIS CLAIM); the arrow out left; turn U4 -> J5",
+     "typed": "(stage 1 plan)",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_other",
+   "lines": [
+    {
+     "id": 55,
+     "text": "In April 2002, at his last shareholders' meeting, he said sales had grown more than four hundred times.",
+     "spoken": "In April two thousand two, at his last shareholders' meeting, he said sales had grown more than four hundred times.",
+     "hero": "PLAN 5A (pipeline): his 8 Apr 2002 page: 'Sales have grown by over 400 times from Rs. 67 crores to Rs. 28,008 crores'",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 56,
+     "text": "The merged company would have over thirty-five lakh shareholders.",
+     "spoken": "The merged company would have over thirty-five lakh shareholders.",
+     "hero": "PLAN 5A: the ladder: APR 2002 = 60.3 figures (OVER 35 LAKH, merged company)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 57,
+     "text": "He looked back to Aden: I had a dream of coming back to my country, and creating India's own global energy giant.",
+     "spoken": "He looked back to Aden: I had a dream of coming back to my country, and creating India's own global energy giant.",
+     "hero": "PLAN 5B: the same page: the Aden dream sentence highlighted; 1D's ADEN callback",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 58,
+     "text": "Three months later, on 6 July 2002, Dhirubhai Ambani died after a stroke, aged 69.",
+     "spoken": "Three months later, on the sixth of July, two thousand two, Dhirubhai Ambani died after a stroke, aged sixty-nine.",
+     "hero": "PLAN 5C: DIED 6 JULY 2002 · AGED 69: plain type only, no movement, no sound (CARE)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 1.0
+    },
+    {
+     "id": 59,
+     "text": "Reuters' obituary reported accusations that his success owed as much to manipulation of government policy as to shrewd business decisions.",
+     "spoken": "Reuters' obituary reported accusations that his success owed as much to manipulation of government policy as to shrewd business decisions.",
+     "hero": "PLAN 5D: the Reuters obituary sentence on a clipping (RECREATION, 8 Jul 2002), attributed; no names; nothing else",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 60,
+     "text": "He had dismissed the criticism: controversy, he said, is the price to be paid for success.",
+     "spoken": "He had dismissed the criticism: controversy, he said, is the price to be paid for success.",
+     "hero": "PLAN 5D: HE DISMISSED THE CRITICISM: 'Controversy is the price to be paid for success.' · REUTERS / VOA, JUL 2002",
+     "typed": "(stage 1 plan)",
+     "gap_after": 1.0
+    },
+    {
+     "id": 61,
+     "text": "In June 2005, their mother, Kokilaben, announced a settlement between his sons.",
+     "spoken": "In June two thousand five, their mother, Kokilaben, announced a settlement between his sons.",
+     "hero": "PLAN 5E: JUNE 2005 · THE SETTLEMENT, ANNOUNCED BY KOKILABEN AMBANI (plain type)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 62,
+     "text": "Mukesh kept Reliance Industries. Anil took the telecom, power and finance companies.",
+     "spoken": "Mukesh kept Reliance Industries. Anil took the telecom, power and finance companies.",
+     "hero": "PLAN 5E: two plain columns: MUKESH: RELIANCE INDUSTRIES, IPCL / ANIL: RELIANCE INFOCOMM, RELIANCE ENERGY, RELIANCE CAPITAL",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 63,
+     "text": "So what did that table and chair turn into?",
+     "spoken": "So what did that table and chair turn into?",
+     "hero": "PLAN 5F: 1A's desk card returns small (₹150 A MONTH); the arrow out right; turn U5 -> J6",
+     "typed": "(stage 1 plan)",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 64,
+     "text": "Reliance Industries opened its first Reliance Fresh store in November 2006.",
+     "spoken": "Reliance Industries opened its first Reliance Fresh store in November two thousand six.",
+     "hero": "PLAN 6A (pipeline): NOV 2006 · FIRST RELIANCE FRESH STORE (plain type)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 65,
+     "text": "In 2016 came Jio, which now has over 540 million subscribers.",
+     "spoken": "In twenty sixteen came Jio, which now has over five hundred and forty million subscribers.",
+     "hero": "PLAN 6A: 2016 · JIO · OVER 542 MILLION SUBSCRIBERS · 30 SEP 2026 (one line; Jio named in plain type)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 66,
+     "text": "Reliance calls Jamnagar the largest single-site refinery in the world, at 1.4 million barrels a day.",
+     "spoken": "Reliance calls Jamnagar the largest single-site refinery in the world, at one point four million barrels a day.",
+     "hero": "PLAN 6A: JAMNAGAR TODAY · 1.4 MILLION BARRELS A DAY · RELIANCE CALLS IT THE LARGEST SINGLE-SITE REFINERY IN THE WORLD",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 67,
+     "text": "By Reliance's own maths, ₹1,000 put into the first issue was worth about ₹56.9 lakh by March 2025.",
+     "spoken": "By Reliance's own maths, one thousand rupees put into the first issue was worth about fifty-six point nine lakh rupees by March twenty twenty-five.",
+     "hero": "PLAN 6B: ₹1,000 -> ₹56,88,750 · RELIANCE'S OWN CALCULATION · 31 MAR 2025 · INCL. JIO FINANCIAL SERVICES SHARES",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 68,
+     "text": "Past results don't predict future returns, and nothing here is a recommendation to buy any share.",
+     "spoken": "Past results don't predict future returns, and nothing here is a recommendation to buy any share.",
+     "hero": "PLAN 6B: PAST RESULTS DO NOT PREDICT FUTURE RETURNS · NOTHING HERE IS A RECOMMENDATION (on screen while said)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 69,
+     "text": "By September 2026, Reliance had over fifty lakh shareholders: about 87 times the first issue's investors.",
+     "spoken": "By September twenty twenty-six, Reliance had over fifty lakh shareholders: about eighty-seven times the first issue's investors.",
+     "hero": "PLAN 6C: the ladder complete: SEP 2026 = 87.5 figures · 50,72,457 · ≈ 87× · COMPUTED",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 70,
+     "text": "In October 2026, Jio Platforms listed after raising about thirty thousand crore rupees.",
+     "spoken": "In October twenty twenty-six, Jio Platforms listed after raising about thirty thousand crore rupees.",
+     "hero": "PLAN 6C: ISSUE VS ISSUE: ONE SWATCH = THE WHOLE 1977 ISSUE (₹2.82 CRORE) vs JIO PLATFORMS ₹30,188 CRORE ≈ 10,700 SWATCHES (28 OCT 2026)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.5
+    },
+    {
+     "id": 71,
+     "text": "Mukesh Ambani called it the rejuvenation of the equity cult his father pioneered.",
+     "spoken": "Mukesh Ambani called it the rejuvenation of the equity cult his father pioneered.",
+     "hero": "PLAN 6C: the 30 Oct 2026 release page (RECREATION) with Mukesh Ambani's 'equity cult' sentence highlighted",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 72,
+     "text": "On 2 December 2026, Reliance was valued at about ₹18 lakh crore.",
+     "spoken": "On the second of December, twenty twenty-six, Reliance was valued at about eighteen lakh crore rupees.",
+     "hero": "PLAN 6D: MARKET VALUE ₹18.25 LAKH CRORE · AS OF 2 DEC 2026 · BUSINESS TODAY · ≈ $196 BILLION AT ₹93.01/$",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.5
+    },
+    {
+     "id": 73,
+     "text": "In rupees of each year, that's about 1.8 lakh times the ₹10 crore it was worth at the start.",
+     "spoken": "In rupees of each year, that's about one point eight lakh times the ten crore rupees it was worth at the start.",
+     "hero": "PLAN 6D: ≈ 1.8 LAKH × THE ₹10 CRORE OF 1977 · NOT ADJUSTED FOR INFLATION",
+     "typed": "(stage 1 plan)",
+     "gap_after": 1.0
+    },
+    {
+     "id": 74,
+     "text": "So what can an ordinary person honestly take from this?",
+     "spoken": "So what can an ordinary person honestly take from this?",
+     "hero": "PLAN 6E: WHAT TO COPY: three tickets laid out pale",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 75,
+     "text": "First: know the whole chain your work sits in. He began in the middle, and kept moving toward the source.",
+     "spoken": "First: know the whole chain your work sits in. He began in the middle, and kept moving toward the source.",
+     "hero": "PLAN 6E: ticket 1: KNOW YOUR CHAIN (the chain strip echoes)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 76,
+     "text": "Second: earn the trust of small backers, and share the upside with them.",
+     "spoken": "Second: earn the trust of small backers, and share the upside with them.",
+     "hero": "PLAN 6E: ticket 2: EARN TRUST, SHARE THE UPSIDE",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 77,
+     "text": "Third: think in scale, then build it one link at a time.",
+     "spoken": "Third: think in scale, then build it one link at a time.",
+     "hero": "PLAN 6E: ticket 3: THINK IN SCALE",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 78,
+     "text": "What you can't copy is just as real: a licence-era economy, and the questions it raised.",
+     "spoken": "What you can't copy is just as real: a licence-era economy, and the questions it raised.",
+     "hero": "PLAN 6F: WHAT NOT TO: THE LICENCE ERA",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 79,
+     "text": "Decades of borrowed money and new shares: in September 2026, Reliance owed about ₹3.85 lakh crore.",
+     "spoken": "Decades of borrowed money and new shares: in September twenty twenty-six, Reliance owed about three point eight five lakh crore rupees.",
+     "hero": "PLAN 6F: BORROWED MONEY: GROSS DEBT ₹3.85 LAKH CRORE · 30 SEP 2026",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 80,
+     "text": "Family control: its promoter group still holds about half the shares.",
+     "spoken": "Family control: its promoter group still holds about half the shares.",
+     "hero": "PLAN 6F: FAMILY CONTROL: PROMOTER GROUP 50.44% · 30 SEP 2026",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 81,
+     "text": "And survivorship bias: this story is told because it worked. Most traders of his day never built anything like it.",
+     "spoken": "And survivorship bias: this story is told because it worked. Most traders of his day never built anything like it.",
+     "hero": "PLAN 6F: SURVIVORSHIP BIAS; DISCLAIMER; the arrow out left (line 81's 3.6 s gap: the turn onto U6 and the lift-off)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 3.6
+    },
+    {
+     "id": 82,
+     "text": "It began with a table and a chair, at ₹150 a month.",
+     "spoken": "It began with a table and a chair, at a hundred and fifty rupees a month.",
+     "hero": "PLAN FINALE: the whole counter, the bolt from yarn to pipeline; 1A's desk ringed small at the top left; end screen (right 40 % empty)",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 83,
+     "text": "Anyone can start there. Knowing the chain, and earning trust, is the part worth copying.",
+     "spoken": "Anyone can start there. Knowing the chain, and earning trust, is the part worth copying.",
+     "hero": "PLAN FINALE: the closing rows (DISCLAIMER) under the counter; nothing in the right 40 %",
+     "typed": "(stage 1 plan)",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW TOPIC, NO NEW RESEARCH: every fact, figure, date and quote comes from pipeline/specs/L032_dhirubhai_research.py and pipeline/specs/L032_dhirubhai_sources.md (researched 28 Dec 2026; READ = opened that day, SECOND = seen second-hand, DERIVED = computed there). Its docstring, constants, derived values and asserts are copied verbatim into facts.py (the MODEL BLOCK, research lines 181-614); every spoken and on-screen number is computed in facts.py's FILM BLOCK with an assert for the rounding the narrator says.",
+  "CARE (research CARE section): the licence-era criticism is ONE attributed sentence (line 59: Reuters' obituary reported 'accusations' that his success owed as much to 'manipulation of government policy' as to shrewd business decisions [REU02], Dawn 8 Jul 2002, https://www.dawn.com/news/46596) and his own reply (line 60: 'Controversy is the price to be paid for success.', quoted by Reuters and VOA; VOA 7 Jul 2002: 'Mr Ambani dismissed the criticism'). The narrator never says 'Reliance denied', 'he admitted', 'corrupt', 'bribed' or 'manipulated'; no rival, journalist, official or politician is named; no specific allegation is listed; never in the title, thumbnail, hook or the description's first line. No politics beyond the 1991 delicensing fact (line 44).",
+  "CARE: the family split is one dated fact (lines 61-62): 18 Jun 2005, their mother Kokilaben announced the settlement; Mukesh: Reliance Industries (and IPCL); Anil: Reliance Infocomm, Reliance Energy, Reliance Capital [REU05] Reuters via Al Jazeera 18 Jun 2005, https://www.aljazeera.com/news/2005/6/18/indias-reliance-splits ; [UPI05] UPI 18 Jun 2005. No feud, no later disputes, no net worths, homes, health or private lives. His death (line 58): 6 Jul 2002, aged 69, after a stroke [RIL-FOUNDER] [REU02] [VOA02]; 2002 - 1932 - 1 = 69 (before his 28 Dec birthday; asserted). Past tense throughout; no eulogy.",
+  "TONE: no hero worship; Reliance's superlatives are attributed: 'what Reliance calls India's largest private sector conglomerate' (line 6; Reliance's own description, research LEFT_OUT: 'India's largest company' is NOT asserted), 'Reliance says Vimal also became the country's first major retail chain' (line 23, [RIL-TEXT]), 'Reliance says ... world's largest producer of polyester' (line 45, [RIL-EXPO]), 'Reliance calls Jamnagar the largest single-site refinery in the world' (line 66, [RIL-REFINE]). The narrator never says 'the greatest'.",
+  "HONESTY: quotes only as the research file's Q_ constants give them, shown on printed speech pages (RECREATIONS quoting only his published words, photos.json R1). The return year is '1957 or 1958' (Reliance's current pages 1957 [RIL-HIST] [RIL-EXPO]; his 'forty two years ago' on 16 Dec 2000, Reliance's 2000-01 bio, VOA and DA-IICT 1958): the voice says 'the late 1950s' (line 1) and no year at line 12; the screen shows 1957 OR 1958 · ACCOUNTS DIFFER. Left out (LEFT_OUT): the '₹15,000' starting capital, any office size, Masjid Bunder, any single AGM crowd number, the 43-44% a year claims and Reliance's 'IRR 25.74%'.",
+  "NOMINAL: all ₹ are rupees of their year; no inflation adjustment anywhere (none was sourced). NOT ADJUSTED FOR INFLATION · RUPEES OF EACH YEAR is on screen with every multiple (1B's 16,799 swatches; VI's 1.8 lakh times), and line 73 says 'in rupees of each year'.",
+  "NO ADVICE: no advice to buy, sell or hold Reliance, Jio or any security; Reliance, Vimal, Shell, Jio, Jio Platforms, Jio Financial Services, Reliance Fresh named in plain type only, no logo drawn (the BSE photo P02 shows the exchange's own signage, credited). Line 68 says past results don't predict future returns and nothing here is a recommendation; on screen PAST_RESULTS with the ₹1,000 figure, and DISCLAIMER ('FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH RELIANCE INDUSTRIES') in the description and the finale.",
+  "Lines 1-2 [DHA-CIVIC] his acceptance speech, Civic Address, Brihanmumbai Mahanagarpalika, 16 Dec 2000 (ril.com PDF, scanned; READ): 'I started my business career in Mumbai with a table and a chair. At Rs.150/- per month. My address was care of a telephone number.' https://www.ril.com/themes/custom/reliance/DownloadFiles/Awards/civic_address.pdf. 'Late 1950s' covers 1957/1958.",
+  "Line 3 [RIL-FY26] Reliance media release, results FY2025-26, 24 Apr 2026 (READ): gross revenue ₹1,175,919 crore ($124.0 billion, Reliance's own conversion, implied ≈ ₹94.8/$), https://rilstaticasset.akamaized.net/sites/default/files/2026-04/24042026_Media_Release_RIL_Q4_FY2025-26_Financial_and_Operational_Performance.pdf . 'Nearly twelve lakh crore': 11.5 < 11.76 < 12 lakh crore (asserted); the exact ₹11,75,919 CRORE is on screen.",
+  "Lines 4-5 [RIL-EXPO] Reliance, Dubai Expo page (read 28 Dec 2026, figures to 31 Mar 2025): 'From a turnover of ₹70 crores ... to ₹1,071,174 crores ... in FY2024-25, 15,201 times growth in 48 years' (implied exact base ≈ ₹70.47 crore); [DHA-EGM02] he said 'Rs. 67 crores' (8 Apr 2002). ONE SWATCH = ₹70 crore; FY2025-26 ₹11,75,919 crore / ₹70 crore = 16,798.8 -> 16,799 swatches (COMPUTED; 130 x 130 places, 129 full rows + 29); 'more than sixteen thousand' holds on every base (₹70 cr x16,799; ₹70.47 cr x16,687; ₹67 cr x17,551; research asserts > 16,000). Nominal.",
+  "Line 6: 'India's largest private sector conglomerate' is Reliance's own description of itself (research LEFT_OUT / STORY; the brief: 'the company Reliance itself calls ...'); attributed in the voice ('what Reliance calls'), never typed. Lines 7-9: the film's promise and its open loop (paid off at line 49 with his own words of 24 Jun 1999).",
+  "Line 10 [RIL-FOUNDER] '28 December 1932'; [RIL-BIO] 'born in Chorwad, a village in Saurashtra, Gujarat'; 'the son of a school teacher' = his own words: [DHA-WHARTON] June 1998 'the son of a school teacher from a remote Indian village', [DHA-ET01] Aug 2001 'the son of a village school teacher from Gujarat'.",
+  "Line 11 [RIL-BIO] 'When he was 17, he went to Aden (now part of Yemen) and worked for A. Besse & Co. Ltd., the sole selling distributor of Shell products.' (his own 2002 words: 'a sales attendant at the retail outlet of a multinational energy company in Aden' [DHA-EGM02]). One line only (Short 084 told it). DA-IICT's '1949' conflicts with his age, so no year is given.",
+  "Line 12 [DHA-CIVIC] 'I came here forty two years ago. I began a new life modestly from Bhuleshwar in Jaihind Estate.' https://www.ril.com/themes/custom/reliance/DownloadFiles/Awards/civic_address.pdf; [RIL-BIO] 'He returned to Mumbai in 1958' (Reliance's current pages: 1957): screen 1957 OR 1958 · ACCOUNTS DIFFER.",
+  "Lines 13-14 [RIL-BIO] 'started his first company, Reliance Commercial Corporation, a commodity trading and export house'; yarn [RIL-HIST] [DHA-CIVIC], spices [DAIICT] and Short 084's base (VOA / Reuters / Britannica).",
+  "Lines 15-16 [DHA-CIVIC] 'I can never forget my exciting days in the commodity market at Bhat Bazar. It sharpened my business instincts. I cannot forget my years in the yarn market at Tamba Kantha. There I learnt about the textile trade.' https://www.ril.com/themes/custom/reliance/DownloadFiles/Awards/civic_address.pdf. Line 15 paraphrases (attributed: 'He later said'); line 16 quotes the last sentence.",
+  "Lines 17-18: the film's framing of the turn (a trader earns a cut of someone else's product), leading to [RIL-BIO]'s 'In 1966, as a first step in Reliance's highly successful strategy of backward integration, he started the textile mill in Naroda, Ahmedabad.' The 1F price bar is an ILLUSTRATION with no figures.",
+  "Lines 19-29 (II): [RIL-BIO] Naroda 1966, 'first step ... backward integration', World Bank 1975 'excellent by developed country standards.'; [RIL-TEXT] [RIL-PETCHEM] 'Only Vimal', Reliance's claim 'the first major retail chain in the country'; [VOA02] 7 Jul 2002 'Until he came on the scene, industry was funded largely by financial insitutions, who lent money only to a tiny clique of elite business families.' (VOA's framing, attributed); [DHA-CIVIC] 'When I needed money for setting up an industry, I went to Bombay Stock Exchange. Here I learnt the process of generating wealth and creating assets.'",
+  "Lines 30-34 (III): [DHA-EGM02] 8 Apr 2002 'It was in the year 1977 that we made our first public offering, raising a small Rs. 2.82 crores, from 58,000 investors.'; average ₹2.82 crore / 58,000 = ₹486 ('under five hundred rupees', asserted); [RIL-HIST] [RIL-EXPO] 'oversubscribed seven times'; aged 44 (1977 before 28 Dec; asserted); market value 'Rs. 10 crores in 1977' [DHA-EGM02]; [RIL-HIST] 'ushering the equity cult in India'. The 2.8 million shares of ₹10 and the month (November) are SECOND (BS12 / IT24): screen only if used, attributed.",
+  "Lines 35-37 (III): [RIL-CAP] Reliance, Build-up of Equity Share Capital (READ): shares allotted on conversion of debenture series, Dec 1980 - Feb 1988: 9,44,08,145 in all ('more than nine crore', asserted > 9 crore); vs 59,51,100 shares in May 1977 (holders 9 May 1977 + 1975 subscribers): 15.86x ('nearly sixteen times', asserted 15.5-16). No ₹ amounts of debenture issues (all SECOND, LEFT_OUT).",
+  "Lines 38-40 (III): the open-ground meetings in the research's own wording ('meetings so big they moved to open grounds, with thousands of shareholders'): no single crowd number (1985 Cooperage ~12,000 per McDonald, SECOND; 1986 Cross Maidan 30,000 per DA-IICT, Reliance-affiliated: screen only, both attributed). [DHA-CIVIC] 'Here, I developed the basic philosophy of my life. To win people's trust and to share wealth.'",
+  "Lines 41-54 (IV): [RIL-HIST] Patalganga '1980-82 ... first petrochemicals and polyester filament yarn plant' (CHAIN 1982); Hazira commissioned 1991; [DHA-AGM01] 15 Jun 2001 'the delicensing of industry, leading to the entry of new players' (1991 reforms: the only politics); [RIL-EXPO] 'Between 1996 - 97, completed the $2.5 billion Hazira Complex, becoming the world's largest producer of polyester.' (Reliance's claim); [DHA-AGM99] 24 Jun 1999 'The Reliance group's sole major feedstock will be crude oil.' (THE payoff, line 48); [DHA-AGM00] 13 Jun 2000: 27 million tonnes a year, 'Rs. 25,000 crore (US $ 6 billion) ... less than 36 months' ('under three years'; Reliance's refining page says 30 months), 'over 25% of the country's total refining capacity', '22 lakh strong family of Reliance shareholders'; [DHA-AGM01] 'One out of every four investors in the Indian equity markets is a Reliance shareholder.' (his claim).",
+  "Lines 55-63 (V): [DHA-EGM02] 8 Apr 2002, his last shareholders' meeting: 'Sales have grown by over 400 times from Rs. 67 crores to Rs. 28,008 crores'; merged company 'Over 35 lakh shareholders'; 'At that time, far away from my native shores in Gujarat, I had a dream of coming back to my country, and creating India's own global energy giant.' (line 57 quotes the second half exactly); then the CARE lines (death, Reuters, his reply, the split).",
+  "Lines 64-73 (VI): [RIL-AGM49] first Reliance Fresh store 'In November 2006' (Hyderabad); [JIO-139] Jio from 5 Sep 2016; [RIL-Q2FY27] 30 Oct 2026: Jio 'over 542 million' ('over 540 million'), gross debt ₹384,952 crore (₹3.85 lakh crore, line 79), Jio Platforms listed 28 Oct 2026 after a fresh issue of ₹30,188 crore ('about thirty thousand crore'; some outlets ₹30,213 crore before the employee discount), Mukesh Ambani: 'the rejuvenation of \"the equity cult\" originally pioneered by our founder-chairman during the 1977 Reliance IPO'; ₹30,188 / ₹2.82 crore = 10,705 ('about 10,700 times', asserted); [RIL-REFINE] 'largest and most complex single-site refinery in the world with 1.4 million barrels per day'; [RIL-EXPO] ₹1,000 in the 1977 IPO = ₹56,88,750 at 31 Mar 2025 incl. Jio Financial Services ('about ₹56.9 lakh', Reliance's own calculation); [RIL-SHP] 50,72,457 shareholders at 30 Sep 2026 (/ 58,000 = 87.46: 'about 87 times'), promoter group 50.44% ('about half'); [BT26] Business Today 2 Dec 2026: market value ₹18.25 lakh crore ('about eighteen'; / ₹10 crore = 1,82,500: 'about 1.8 lakh times', nominal; ≈ $196 billion at ₹93.01/$, PTI 24 Dec 2026).",
+  "Lines 74-83 (VI + finale): the lesson in the research's terms (STORY: COPYABLE / NOT COPYABLE): know the whole chain your work sits in; earn small backers' trust and share the upside; think in scale; limits: a licence-era economy and the questions it raised, borrowed money and new shares (gross debt ₹3.85 lakh crore, 30 Sep 2026), family control (promoter group 50.44%), survivorship bias. Line 82 returns to line 1 (his words of 16 Dec 2000).",
+  "CHRONOLOGY (story time only moves forward after the hook, lines 1-9): 1932 -> at 17 (Aden) -> late 1950s -> 1966 -> 1975 -> 1977 -> the 1980s -> 1982 -> 1991 -> 1997 -> 1999 -> 2000 -> 2001 -> Apr 2002 -> Jul 2002 -> Jun 2005 -> Nov 2006 -> 2016 -> Mar 2025 -> Sep / Oct / Dec 2026. Years that would step back are not spoken in the text (VI says 'the first issue', 'at the start'; V says nothing of 1977). make_beats.py: 0 warnings.",
+  "PRONUNCIATION (Chatterbox, plain spellings; test 28 Dec 2026, scratchpad/L032/name_test.py, small.en + medium.en beam 5): 'Dhirubhai Ambani' plain is heard right (084's 'Dheeroo-bhai' respelling not needed); Aden heard 'Aiden' (the English AY-den: right); Bhuleshwar heard 'Bulishwar' / 'Boulashwar', Tamba Kantha 'Tomba Cantha', Naroda 'Narodha', Patalganga 'Petal Ganga' (phonetic matches: accepted); Vimal, Hazira, Jamnagar, Kokilaben, Mukesh, Anil, Jio, lakh, crore, debentures heard right."
+ ]
+}
