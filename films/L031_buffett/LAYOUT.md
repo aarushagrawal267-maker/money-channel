@@ -140,36 +140,44 @@ Plan (stage 2 refined it; what was built is in STATE.md "What chapter 2 contains
   type only**: 1 DEC 2026 · AGED 96 with BERKSHIRE HATHAWAY RELEASE · 1 DEC 2026 (`DIED_S`, `SRC_PR1201`). No portrait
   cue, no black band, no music cue; the sky keeps its morning. Arrow out right.
 
-### VI · WHAT TO COPY (storey 6, the top floor, y = -13,500, left; lines 76-91; stage 4)
-- 6A (76-77) what you can't copy: NOT THE FLOAT · NOT $44 BILLION DEALS · NOT A 60-YEAR HEAD START (struck tapes).
-- 6B (78-81) the edge shrank: first 30 table years ≈ 28% vs ≈ 10%; last 30 ≈ 11% vs ≈ 10%; 2016-2025 14.3% vs 14.8%
-  (THE INDEX WON); the Nov 2025 letter slip "our size takes its toll" (`QUOTES["size"]`).
-- 6C (82-83) his will (2013 letter page, `INDEX_WORDS`, no fund brand): 90% / 10% as a split bar.
-- 6D (84-87) **pays off 4C's open loop B**: the two racks fill: INDEX FUND +125.8% ($1M -> $2.26M) vs FUNDS-OF-FUNDS
-  AVERAGE +36.3% (COMPUTED) on one scale; FEES ABOUT 2.5% A YEAR; "Performance comes, performance goes. Fees never
-  falter." on a page; GIRLS INC. OF OMAHA RECEIVED $2,222,279; P02 (the Omaha shareholders' sign) fits here or in V.
-- 6E (88-90) the habits: LOW COSTS · WHAT YOU UNDERSTAND · PATIENCE; the 1996 letter page (ten years / ten minutes) and
-  the 1986 page (fearful / greedy, `QUOTES["fearful_1986"]`).
-- 6F (91) PAST RESULTS DO NOT PREDICT FUTURE RETURNS · NOT A RECOMMENDATION TO BUY ANY SHARE (`PAST_RESULTS`), and
-  FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH BERKSHIRE HATHAWAY (`DISCLAIMER`) on screen.
+### VI · WHAT TO COPY (storey 6, the top floor, y = -13,500, left; lines 76-91; BUILT in stage 4: chapters/ch06.py)
+Built (the docstring of chapters/ch06.py has the details; STATE.md "Done (stage 4)"). Stage 1's plan put lines 84-87 on one
+loom; 4C's racks (re-created exactly) fill a loom by themselves, so the bet's result is 6D and the verdict / charity 6E,
+and the habits share 6F with past results:
+- 6A (76-77) BERKSHIRE'S ADVANTAGES / NOT FOR COPYING: three name tapes (1C's device), INSURANCE FLOAT · DEALS OF $44
+  BILLION · A HEAD START FROM 1965, each with its chapter, lit on each "Not" and struck through in ink.
+- 6B (78-81) GAIN PER YEAR · COMPUTED FROM BERKSHIRE'S TABLE: a shuttle race on one scale (0-30%): 1965-1994 ≈ 28% vs
+  ≈ 10%, 1996-2025 ≈ 11% vs ≈ 10%, 2016-2025 14.3% vs 14.8% (THE INDEX WON); below, the Thanksgiving letter of
+  10 Nov 2025 (RECREATION), "our size takes its toll." highlighted.
+- 6C (82-83) HIS WILL · INSTRUCTIONS TO THE TRUSTEE: the 2013 letter page (INDEX_WORDS, no fund brand) and a woven band
+  split 90% (cobalt) / 10% (grey) on their words; FOR EDUCATION ONLY · NOT FINANCIAL ADVICE.
+- 6D (84-85) **pays off 4C's open loop B**: THE BET · THE RESULT, the same two creels (6 x 4 pegs, 1150 x 720, names and
+  subs as 4C), ONE BOBBIN = $100,000, 10 bare bobbins each at the start; INDEX FUND winds to 22.58 (+125.8%, $1M BECAME
+  $2.26 MILLION), 5 FUNDS-OF-FUNDS to 13.63 in grey (+36.3%, AVERAGE OF THE FIVE · COMPUTED).
+- 6E (86-87) HIS VERDICT: the 2017 letter page ("Performance comes, performance goes. Fees never falter."), THE FUNDS'
+  FEES ≈ 2.5% OF ASSETS, A YEAR; HIS CHARITY: GIRLS INC. / OF OMAHA, RECEIVED $2,222,279 (cobalt), INSTEAD OF THE
+  $1,000,000 PRIZE. P02 is not used (its restaurant branding beside the lessons).
+- 6F (88-91) THE HABITS: three tapes LOW COSTS · CIRCLE OF COMPETENCE · PATIENCE, lit and ticked; the 1996 and 1986
+  letter pages; along the foot F.PAST_RESULTS (lit on "Past") and F.DISCLAIMER; the arrow out LEFT.
 
-### Finale (lines 92-93; stage 4: chapters/finale.py)
-Line 91's 3.6 s gap is the lift-off from U6: the camera pulls back to the WHOLE MILL in the morning, every storey's
-shaft running, every window bright. **From the end screen's start (`meta.json end_screen.start` = L(92) - 0.4) the mill
-sits 6-54 % across (scene.Z_END, END_AT) and nothing enters the right 40 % of the frame (the plain morning sky): the
-YouTube end screen.** Line 92 ("It began with a quarrel over 12.5 cents.") can bring back 1A's 12.5¢ as a small cobalt
-plate on the ground floor; line 93 ends on "a low-cost index fund, and time". `scene._placeholder_finale` already parks
-the camera there (check with `python3 films/L031_buffett/probe_ch.py 7`).
+### Finale (lines 92-93; BUILT in stage 4: chapters/finale.py)
+Line 91's 3.6 s gap: the U6 payoff is brushed on (VI · WHAT TO COPY / HIS WILL: 90% IN A LOW-COST INDEX FUND / THE BET:
+INDEX FUND +125.8%, FUNDS-OF-FUNDS +36.3%), held, then ONE lift-off to the WHOLE MILL in the morning (scene.Z_END, centre
+at END_AT: 6-54 % across); every loom's small type and the payoffs fade; storeys 1, 2, 5, 6 spin up gently, storey 4 runs
+at full speed since line 58 and storey 3 stays still (the story). From the end screen's start (464.427 s) nothing enters
+the right 40 % (the morning sky over the mill pond). Line 92: on "twelve" 1A's 12.5¢ returns as a small cobalt enamel
+plate on the ground floor; line 93: on "index fund" a soft cobalt glow round 6D's filled rack; the closing line under the
+mill: F.DISCLAIMER on two rows (28 px caps, 7.5-45 % across, 65.5 % and 70.5 % down); the score resolves on "time".
 
 ## Photos (photos.json; all real, credited, graded natural)
 
 | id | file | what | licence | where |
 |---|---|---|---|---|
 | P01 | warren_buffett_2010_cropped | Warren Buffett, a tight portrait (Aaron Friedman) | CC BY 2.0 | 1B (built) |
-| P02 | berkshire_shareholders_sign | WELCOME BERKSHIRE HATHAWAY SHAREHOLDERS roadside sign (Neubie) | CC BY 2.0 | planned V or VI |
-| P03 | apple_infinite_loop_hq | Apple's former Infinite Loop HQ (chatani) | CC BY 2.0 | planned 4F |
-| P04 | nyse_trading_floor_gotfryd | NYSE trading floor, Bernard Gotfryd (Library of Congress) | CC0 | planned 4D |
-| P05 | us_treasury_building | US Treasury Building (Supermac1961) | CC BY 2.0 | planned 5C |
+| P02 | berkshire_shareholders_sign | WELCOME BERKSHIRE HATHAWAY SHAREHOLDERS roadside sign (Neubie) | CC BY 2.0 | NOT USED (stage 4: restaurant branding beside the lessons); removed from photos.json |
+| P03 | apple_infinite_loop_hq | Apple's former Infinite Loop HQ (chatani) | CC BY 2.0 | 4F (built) |
+| P04 | nyse_trading_floor_gotfryd | NYSE trading floor, Bernard Gotfryd (Library of Congress) | CC0 | 4D (built) |
+| P05 | us_treasury_building | US Treasury Building (Supermac1961) | CC BY 2.0 | 5C (built) |
 
-No new photos could be fetched on 28 Dec 2026 (Openverse and the Wikimedia Commons API answered 429). Unused photos drop
-out of the credits at stage 4.
+No new photos could be fetched on 28 Dec 2026 (Openverse and the Wikimedia Commons API answered 429). Stage 4 dropped the
+unused P02 from photos.json and credits.md.

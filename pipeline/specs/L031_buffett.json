@@ -1,0 +1,654 @@
+{
+ "id": "L031_buffett",
+ "film": true,
+ "format": "long",
+ "title": "Warren Buffett's 'Dumbest' Stock Is Now Worth $1.2 Trillion",
+ "description": "How Warren Buffett built Berkshire Hathaway from a dying New England textile mill into a company worth about $1.2 trillion, and what an ordinary investor can honestly take from it. In 1964 a 12.5-cent quarrel over a share price made him buy control of the mill; he later called Berkshire the dumbest stock he ever bought. Then came the insurance float that funded everything, See's Candies, GEICO, BNSF and Apple, the record against the S&P 500, a record tax bill, the handover to Greg Abel, and his own advice for ordinary investors: a low-cost index fund. Warren Buffett died on 1 December 2026, aged 96.\n\nNotes on the figures:\n- The record (19.7% a year vs 10.5% for the S&P 500 with dividends, 1965-2025; 6,099,294% vs 46,061%) is Berkshire's own table (2025 letter). The index won over 2016-2025 (14.8% vs 14.3% a year).\n- $1,000 at the start of the table becoming about $61 million (vs about $462,000) is computed from Berkshire's table, as are the 28% / 11% sub-periods and the five funds' 36.3% average in the bet.\n- Market value about $1.2 trillion as of 18 Dec 2026: 1,418,900 Class A equivalent shares (30 Sep 2026) x the $863,236.63 close (computed; CNBC reported $1.2 trillion at the 1 Dec 2026 close).\n- \"$200 billion\" is his own 2010 what-if (CNBC), not an accounting loss.\n- Documents shown are recreations quoting only the published words; the mill is drawn for this video.\n\nSources:\n- Berkshire Hathaway shareholder letters 1986-2025 (2025 letter by Greg Abel, 28 Feb 2026)\n- Berkshire Hathaway Q3 2026 10-Q (7 Nov 2026); releases of 3 Nov 2009, 5 May 2025, 18 Sep 2026, 1 Dec 2026\n- SEC 13F filings (Apple shares, 2018-2026)\n- CNBC (18 Oct 2010; 28 Aug 2024; 1 Dec 2026); Reuters (28 Aug 2024; 2 Jan 2026)\n- Class A close, 18 Dec 2026: 24/7 Wall St (21 Dec 2026), stockanalysis.com\n\nPast results do not predict future returns. Nothing here is a recommendation to buy any share.\nFor education only. Not financial advice. Not affiliated with Berkshire Hathaway.\n\n#WarrenBuffett #BerkshireHathaway #Investing #IndexFunds #Compounding",
+ "tags": [
+  "warren buffett",
+  "berkshire hathaway",
+  "warren buffett story",
+  "how warren buffett got rich",
+  "berkshire hathaway history",
+  "dumbest stock warren buffett",
+  "insurance float explained",
+  "see's candies",
+  "geico",
+  "bnsf",
+  "warren buffett apple",
+  "warren buffett index fund",
+  "buffett bet hedge funds",
+  "greg abel",
+  "value investing",
+  "investing for beginners"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Warren Buffett: su acción 'más tonta' vale 1,2 billones de $",
+   "summary": "Cómo Warren Buffett convirtió una fábrica textil moribunda en Berkshire Hathaway, una empresa de unos 1,2 billones de dólares, y qué puede copiar de verdad un inversor normal: el float de los seguros, las grandes compras, el historial frente al S&P 500 y su consejo, un fondo indexado de bajo coste. Solo con fines educativos; no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Warren Buffett: a ação 'mais burra' vale US$ 1,2 trilhão",
+   "summary": "Como Warren Buffett transformou uma tecelagem decadente na Berkshire Hathaway, avaliada em cerca de US$ 1,2 trilhão, e o que um investidor comum pode copiar de verdade: o float dos seguros, as grandes compras, o histórico contra o S&P 500 e o conselho dele, um fundo de índice de baixo custo. Apenas educativo; não é recomendação de investimento."
+  },
+  "hi": {
+   "title": "Warren Buffett का 'सबसे बेवकूफ़' शेयर: अब 1.2 ट्रिलियन $",
+   "summary": "Warren Buffett ने एक डूबती कपड़ा मिल को Berkshire Hathaway में कैसे बदला, जिसकी कीमत आज करीब 1.2 ट्रिलियन डॉलर है, और एक आम निवेशक इससे सच में क्या सीख सकता है: बीमा का float, बड़ी खरीदें, S&P 500 के मुकाबले रिकॉर्ड और उनकी सलाह, कम खर्च वाला index fund. सिर्फ़ शिक्षा के लिए; निवेश सलाह नहीं."
+  },
+  "id": {
+   "title": "Saham 'Terbodoh' Warren Buffett Kini Bernilai $1,2 Triliun",
+   "summary": "Bagaimana Warren Buffett mengubah pabrik tekstil yang sekarat menjadi Berkshire Hathaway, bernilai sekitar 1,2 triliun dolar AS, dan apa yang benar-benar bisa ditiru investor biasa: float asuransi, pembelian besar, rekor melawan S&P 500, dan sarannya, reksa dana indeks berbiaya rendah. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Warren Buffetts 'dümmste' Aktie: heute 1,2 Billionen $ wert",
+   "summary": "Wie Warren Buffett aus einer sterbenden Textilfabrik Berkshire Hathaway machte, heute rund 1,2 Billionen Dollar wert, und was ein normaler Anleger wirklich übernehmen kann: den Float der Versicherer, die großen Käufe, die Bilanz gegen den S&P 500 und seinen Rat, einen kostengünstigen Indexfonds. Nur zur Bildung; keine Anlageberatung."
+  },
+  "fr": {
+   "title": "L'action « la plus bête » de Buffett vaut 1 200 milliards $",
+   "summary": "Comment Warren Buffett a fait d'une filature mourante Berkshire Hathaway, valant environ 1 200 milliards de dollars, et ce qu'un investisseur ordinaire peut vraiment en retenir : le float de l'assurance, les grands achats, le bilan face au S&P 500 et son conseil, un fonds indiciel à bas coûts. À but éducatif uniquement ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "$1.2 TRILLION",
+  "line": "Buffett's dumbest stock",
+  "tag": "BERKSHIRE HATHAWAY",
+  "color": "cobalt",
+  "photo": {
+   "file": "assets/photos/warren_buffett_2010_cropped.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  "note": "the real thumbnail is the film's own frame (tools/film_thumb.py at thumb_t): stage 4 compared the 1A hook (16.18 s: 12.5¢ ringed, both prices, $1.2 TRILLION small) with 1B at the end of its hold (28.2 s: P01's portrait of Buffett beside BERKSHIRE HATHAWAY and the big cobalt $1.2 TRILLION, landed, the camera still) at 540 px wide and chose 1B: the face and the title's figure read at phone size; the frame is the film's own, all landed, no '?'. Never a mourning cue."
+ },
+ "currency": "USD",
+ "scenes": [
+  {
+   "say": "In May nineteen sixty-four, a struggling textile mill offered to buy back its shares, including Warren Buffett's.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He had agreed a price with its boss, Seabury Stanton: eleven and a half. The letter said eleven and three-eighths.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An eighth of a dollar less: twelve and a half cents a share.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So he didn't sell. He bought control of the company instead.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He later called it the dumbest stock he ever bought: Berkshire Hathaway.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That dying mill became a company worth about one point two trillion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How did a failing mill turn into that?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This is the engine inside it, the big buys, the record, and what you can honestly copy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And how did a mill that paid no income tax end up paying America's biggest corporate tax bill?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Go back to nineteen fifty-four. The company's own board minutes said New England textiles had been dying for forty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen fifty-five, a merger made Berkshire Hathaway: fourteen plants and ten thousand workers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Seven years of losses followed. Nine of its mills closed, and its net worth shrank by more than a third.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In December nineteen sixty-two, Buffett's partnership started buying at seven dollars fifty a share, less than the working capital behind each one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He compared it to picking up a discarded cigar butt with one puff left in it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Turning down that nineteen sixty-four offer, he later wrote, was a monumentally stupid decision.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By April nineteen sixty-five, his partnership owned nearly thirty-nine percent of the company.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May, aged thirty-four, he took control.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than a quarter of his partnership's money was now in a terrible business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In his words: I became the dog who caught the car.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He had caught the car. Now he had to drive it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For eighteen years after nineteen sixty-six, he struggled with the textile business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Sixty years on, he called taking control a mistake, his mistake, one that plagued Berkshire for two decades.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He even put a price on it: about two hundred billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His reasoning: with that money in insurance from the start, Berkshire would be worth twice as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen sixty-seven, Berkshire bought an insurer, National Indemnity, for eight point six million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The deal took fifteen minutes. The contract ran a page and a half. Neither side used a lawyer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Insurance came with something the mill never had: float.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Customers pay premiums up front. Claims get paid later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In between, the insurer holds the money, and invests it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In his words: money we hold and can invest, but that does not belong to us.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That first year, Berkshire's float was nineteen million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen seventy, it had doubled, to thirty-nine million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The mill kept struggling. But now he had other people's money to invest. What would he buy?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-two, Buffett and Charlie Munger bought See's Candies for twenty-five million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over the next four decades, it earned one point nine billion dollars before tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Growth took just forty million dollars of new money. The earnings: seventy-six times the price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Those profits helped buy other businesses. In his words: envision rabbits breeding.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then Geico, an insurance company he had once put most of his own net worth into.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From nineteen seventy-six, Berkshire bought in. By nineteen eighty, it owned a third of Geico, for forty-five point seven million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By then, the float had grown to two hundred thirty-seven million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen eighty-five, he finally closed the textile business. The looms went quiet.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen eighty-six, a man with no insurance experience joined: Ajit Jain, born and raised in India.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Buffett later wrote: if you could swap me for him, don't hesitate. Make the trade!",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From nineteen eighty-eight, Berkshire bought Coca-Cola for one point three billion dollars. Its yearly dividend now repays about sixty-three percent of that.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen ninety, the float passed one point six billion dollars. And the buys were about to get much bigger.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-five, Berkshire agreed to pay two point three billion dollars for the half of Geico it didn't own.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By two thousand, float had reached twenty-seven point nine billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In December two thousand seven, he made a bet with a firm called Protégé Partners.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For ten years: a plain S and P five hundred index fund, against five funds of hedge funds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The prize: a million dollars, for the winner's charity.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand eight, as the S and P five hundred fell thirty-seven percent, Berkshire's shares fell nearly a third.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand nine, Berkshire agreed to buy the rest of the railroad BNSF.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About forty-four billion dollars, debt included: the biggest deal in its history.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He called it an all-in wager on the economic future of the United States.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today the railroad pays Berkshire about four billion dollars a year in dividends.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In late twenty sixteen, Berkshire started buying Apple.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By twenty eighteen, it owned more than a billion shares, for about thirty-six billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, float stood at one hundred twenty-three billion dollars. The old mill had become a machine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the end of twenty twenty-three, the Apple shares were worth one hundred seventy-four billion dollars: almost five times their cost.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then, within a year, Berkshire sold about two-thirds of them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In August twenty twenty-four, it became the first American company outside tech to close above one trillion dollars in market value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, it paid twenty-six point eight billion dollars in American income tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than the American government had ever received from any company.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A million-dollar check every twenty minutes, all year, would still have fallen short.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When he took over, the mill hadn't paid a dime of income tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May twenty twenty-five, he said he would recommend Greg Abel to succeed him. Abel took over on the first of January, twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His first letter carried Berkshire's own scoreboard, sixty-one years long.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Across those years, Berkshire's shares gained nineteen point seven percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The S and P five hundred, with dividends: ten point five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Overall: about six million percent, against forty-six thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On that table, a thousand dollars at the start became about sixty-one million. In the index, about four hundred sixty-two thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But not every year: it beat the index in forty of sixty-one, and once fell by almost half.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The stock he first bought at seven dollars fifty now trades for more than eight hundred thousand dollars a share.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In September twenty twenty-six, he became Chairman Emeritus. His son Howard became chairman.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Warren Buffett died on the first of December, twenty twenty-six. He was ninety-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can an ordinary investor honestly take from this?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not the float. Not forty-four billion dollar deals. Not a sixty-year head start.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Berkshire made about twenty-eight percent a year in its first thirty years on the table. About eleven percent in the last thirty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The index managed about ten percent in both.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over the last ten years of the table, the index actually won: fourteen point eight percent a year against fourteen point three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He said it himself: our size takes its toll.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His own will said what he wanted for his wife's money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ninety percent in a very low-cost S and P five hundred index fund. Ten percent in short-term government bonds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the bet? Over ten years, the index fund gained one hundred twenty-five point eight percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The five funds of hedge funds averaged thirty-six point three percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His verdict: performance comes, performance goes. Fees never falter.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His charity, Girls Inc. of Omaha, received more than two point two million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The habits cost nothing: keep costs low, stay inside what you understand, and be patient.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And try to be fearful when others are greedy, and greedy only when others are fearful.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Past results don't predict future returns. And nothing here is a recommendation to buy any share.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It began with a quarrel over twelve and a half cents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For most people, his own advice was simpler: a low-cost index fund, and time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/warren_buffett_2010_cropped.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/apple_infinite_loop_hq.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_trading_floor_gotfryd.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/us_treasury_building.jpg"
+   }
+  }
+ ]
+}

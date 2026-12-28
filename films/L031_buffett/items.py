@@ -68,6 +68,12 @@ Added by stage 3 (chapters IV-V):
     ScoreCloth    THE SCOREBOARD woven as cloth: 61 pairs of warp threads (real data), a selvedge row of years ahead (5E)
     LogLadder     a wooden ladder as a log scale of share prices, a cobalt thread climbing it (5F)
     DatePlate     a plain painted plate (5F, line 75: plain type only, no colour, no movement, no sound)
+Added by stage 4 (chapter VI and the finale):
+    ShuttleRace   one row of a shuttle race on one scale (% a year): two lanes, a thread runs out to each value with a
+                  wooden loom shuttle at its head (6B: Berkshire vs the S&P 500 over three spans of the table)
+    SplitBand     a woven band split in parts woven in on their times (6C: his will, 90% / 10%)
+    EndPlate      a small cobalt enamel plate with one short text (the finale: 1A's 12.5¢ returns on the ground floor)
+    Halo          a soft cobalt glow round a world rect (the finale: 1A's plate, 6D's index-fund rack)
     MillBoard.spinup / spin_phase   a storey that SPINS UP at t0 to k times speed and keeps running: the whole shaft,
                   belts and floor machines (4F: "The old mill had become a machine.")
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
@@ -2899,3 +2905,210 @@ class DatePlate(Item):
         c.drawRect(R.makeOffset(8, 12), paint((0, 0, 0), 0.16 * a, blur=10))
         c.drawRect(R, paint((244, 240, 228), a))
         c.drawRect(R.makeInset(26, 26), paint(INK, 0.55 * a, stroke=4))
+
+
+# ====================================================================== stage 4 (chapter VI + the finale, 28 Dec 2026)
+
+def _shuttle(c, x, y, w, h, a=1.0):
+    """a loom shuttle seen from above (pointed both ends, oak, a dark slot with a pirn of thread, steel tips); (x, y) =
+    its centre"""
+    p = skia.Path()
+    p.moveTo(x - w / 2, y)
+    p.cubicTo(x - w * 0.30, y - h * 0.62, x + w * 0.30, y - h * 0.62, x + w / 2, y)
+    p.cubicTo(x + w * 0.30, y + h * 0.62, x - w * 0.30, y + h * 0.62, x - w / 2, y)
+    p.close()
+    c.save(); c.translate(6, 9); c.drawPath(p, paint((0, 0, 0), 0.28 * a, blur=6)); c.restore()
+    c.drawPath(p, _vgrad(0, y - h / 2, 0, y + h / 2, [_shade(WOOD, 1.18), WOOD, WOOD_DK], None, a))
+    c.drawPath(p, paint(WOOD_DK, 0.8 * a, stroke=3))
+    c.drawRoundRect(skia.Rect.MakeLTRB(x - w * 0.22, y - h * 0.20, x + w * 0.22, y + h * 0.20), h * 0.15, h * 0.15,
+                    paint((48, 34, 22), 0.9 * a))
+    for sx_ in (-1, 1):
+        c.drawCircle(x + sx_ * w * 0.47, y, h * 0.08, paint(CHROME, a))
+
+
+class ShuttleRace(Item):
+    """6B: one row of a SHUTTLE RACE on one scale (% a year): two lanes from x0, `length` px = vmax %; for each thread
+    (value, t, rgb, lane) a thread runs out from x0 to the value over dur and a small wooden loom shuttle flies at its
+    head and settles there (a picture: the figure itself lands as text on its word). Faint ticks every 10 %; labels=True
+    writes 0% 10% 20% 30% under the lanes. head_x(i) = the end of thread i. Sound: 'shuttle' as each one lands.
+    ShuttleRace(x0, y, length, vmax, t_in, threads=[(value, t, rgb, lane)], lane_dy=46, labels=False)"""
+    z = 22
+
+    def __init__(self, x0, y, length, vmax, t_in, threads, lane_dy=46, labels=False, dur=0.55, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.len, self.vmax, self.threads = x0, y, length, vmax, list(threads)
+        self.ld, self.labels, self.dur = lane_dy, labels, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - 300, self.x0 + self.len + 300, self.y + 300)
+
+    def cues(self):
+        return [("shuttle", t + self.dur * 0.85, 0.35, {}) for (_, t, _, _) in self.threads] if self.sfx else []
+
+    def lane_y(self, lane):
+        return self.y + (lane - 0.5) * 2 * self.ld
+
+    def head_x(self, i):
+        v = self.threads[i][0]
+        return self.x0 + self.len * v / self.vmax
+
+    def texts_for_check(self, res):
+        if not self.labels:
+            return []
+        out = []
+        for k in range(0, int(self.vmax) + 1, 10):
+            s = f"{k}%"
+            out.append((s, 72, "cond", (self.x0 + self.len * k / self.vmax, self.y + 2 * self.ld + 105)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x0, x1 = self.x0, self.x0 + self.len
+        # the race board under the lanes (a thin oak rail) and the lane tracks (dashed)
+        R = skia.Rect.MakeLTRB(x0 - 30, self.y + 2 * self.ld - 10, x1 + 30, self.y + 2 * self.ld + 16)
+        c.drawRoundRect(R, 10, 10, _vgrad(0, R.top(), 0, R.bottom(), [_shade(OAK, 1.25), OAK_DK], None, a))
+        for lane in (0, 1):
+            ly = self.lane_y(lane)
+            st = paint(GHOST, 0.8 * a, stroke=4); st.setPathEffect(skia.DashPathEffect.Make([16, 14], 0))
+            c.drawLine(x0, ly, x1, ly, st)
+        for k in range(0, int(self.vmax) + 1, 10):
+            xx = x0 + self.len * k / self.vmax
+            c.drawLine(xx, self.y - 2 * self.ld - 10, xx, self.y + 2 * self.ld - 10, paint(GHOST, 0.7 * a, stroke=4))
+            if self.labels:
+                draw_text(c, res, f"{k}%", xx, self.y + 2 * self.ld + 105, 72, "cond", MUTE, a, 0.04, "center")
+        c.drawLine(x0, self.y - 2 * self.ld - 20, x0, self.y + 2 * self.ld, paint(INK, 0.8 * a, stroke=8))
+        for (v, t1, rgb, lane) in self.threads:
+            u = ease_out_cubic(ramp(t, t1, self.dur))
+            if u <= 0:
+                continue
+            ly = self.lane_y(lane)
+            xe = x0 + self.len * v / self.vmax * u
+            c.drawRoundRect(skia.Rect.MakeLTRB(x0, ly - 15, xe, ly + 15), 12, 12,
+                            _vgrad(0, ly - 15, 0, ly + 15, [_shade(rgb, 1.25), rgb, _shade(rgb, 0.8)], None, a))
+            _shuttle(c, xe + 56, ly, 150, 50, a)
+
+
+class SplitBand(Item):
+    """6C: a WOVEN BAND (a strip of cloth with dark selvedges) split in parts that are woven in on their times: laid out
+    pale (a dashed outline, a faint weave) from t_in; part i (fracs[i] of the length, from the left) is woven in its
+    colour from times[i] over dur (left -> right); a gap of `gap` px between the parts. part_x(i) = the centre of part i,
+    part_r(i) its right end. SplitBand(x0, y, length, h, t_in, fracs, times, rgbs, gap=40)"""
+    z = 22
+
+    def __init__(self, x0, y, length, h, t_in, fracs, times, rgbs, gap=40, dur=0.7, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.len, self.h = x0, y, length, h
+        self.fracs, self.times, self.rgbs, self.gap, self.dur = list(fracs), list(times), list(rgbs), gap, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.y - self.h, self.x0 + self.len + 100, self.y + self.h)
+
+    def cues(self):
+        return [("weave", t, 0.3, {"dur": self.dur}) for t in self.times] if self.sfx else []
+
+    def _span(self, i):
+        avail = self.len - self.gap * (len(self.fracs) - 1)
+        a = self.x0 + sum(self.fracs[:i]) * avail + self.gap * i
+        return a, a + self.fracs[i] * avail
+
+    def part_x(self, i):
+        a, b = self._span(i)
+        return (a + b) / 2
+
+    def part_r(self, i):
+        return self._span(i)[1]
+
+    def part_l(self, i):
+        return self._span(i)[0]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        top, bot = self.y - self.h / 2, self.y + self.h / 2
+        for i in range(len(self.fracs)):
+            xa, xb = self._span(i)
+            R = skia.Rect.MakeLTRB(xa, top, xb, bot)
+            st = paint(GHOST, 0.85 * a, stroke=5); st.setPathEffect(skia.DashPathEffect.Make([18, 14], 0))
+            c.drawRect(R, st)
+            u = ease_in_out(ramp(t, self.times[i], self.dur))
+            if u <= 0:
+                continue
+            xe = xa + (xb - xa) * u
+            F_ = skia.Rect.MakeLTRB(xa, top, xe, bot)
+            rgb = self.rgbs[i]
+            c.drawRect(F_.makeOffset(8, 12), paint((0, 0, 0), 0.22 * a, blur=10))
+            c.drawRect(F_, _vgrad(0, top, 0, bot, [_shade(rgb, 1.15), rgb, _shade(rgb, 0.85)], None, a))
+            c.save(); c.clipRect(F_)
+            xx = xa
+            k = 0
+            while xx < xe:                                  # the weave: fine alternating picks
+                c.drawLine(xx, top + 18, xx, bot - 18, paint(_shade(rgb, 1.3 if k % 2 else 0.78), 0.35 * a, stroke=6))
+                xx += 22; k += 1
+            c.restore()
+            for yy in (top + 9, bot - 9):                   # the selvedges
+                c.drawLine(xa, yy, xe, yy, paint(_shade(rgb, 0.6), a, stroke=14))
+            if 0 < u < 1:                                   # the weaving edge
+                c.drawLine(xe, top - 14, xe, bot + 14, paint(INK, 0.6 * a, stroke=8))
+
+
+class EndPlate(Item):
+    """Finale: a small enamel plate (cobalt, a cream rim) with one short text in cream, fading in over dur from t_in
+    (line 92: 1A's 12.5¢ returns on the ground floor). (x, y) = centre; w x h; size = the text's size (Zilla Slab).
+    EndPlate(x, y, w, h, t_in, text, size)"""
+    z = 70
+
+    def __init__(self, x, y, w, h, t_in, text, size, dur=0.5, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.text, self.size, self.dur = x, y, w, h, text, size, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, 2 * self.w, 2 * self.h)
+
+    def cues(self):
+        return [("plate", self.t_in, 0.3, {})] if self.sfx else []
+
+    def texts_for_check(self, res):
+        return [(self.text, self.size, "slab", (self.x, self.y + self.size * 0.33))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ease_in_out(ramp(t, self.t_in, self.dur))
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        rr = self.h * 0.12
+        c.drawRoundRect(R.makeOffset(self.h * 0.05, self.h * 0.07), rr, rr, paint((0, 0, 0), 0.45 * a, blur=self.h * 0.06))
+        c.drawRoundRect(R, rr, rr, _vgrad(0, R.top(), 0, R.bottom(), [_shade(COBALT, 1.15), COBALT, COBALT_DEEP], None, a))
+        c.drawRoundRect(R.makeInset(self.h * 0.06, self.h * 0.06), rr * 0.7, rr * 0.7, paint(CREAM, 0.9 * a, stroke=self.h * 0.03))
+        draw_text(c, res, self.text, self.x, self.y + self.size * 0.33, self.size, "slab", CREAM, a, 0.01, "center")
+
+
+class Halo(Item):
+    """Finale: a soft cobalt glow round a world rect (x, y = centre; w x h), fading in from t_in over dur and easing to
+    `rest` of its strength after t_down (far away it reads as a lit window of the mill). Halo(x, y, w, h, t_in, width)"""
+    z = 8
+
+    def __init__(self, x, y, w, h, t_in, width=300, dur=0.6, t_down=None, rest=0.5, strength=0.55, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.w, self.h, self.wd, self.dur = x, y, w, h, width, dur
+        self.t_down, self.rest, self.k = t_down, rest, strength
+
+    def bounds(self, res):
+        m = self.wd * 3
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - m, self.y - self.h / 2 - m, self.w + 2 * m, self.h + 2 * m)
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur))
+        if self.t_down is not None:
+            u *= 1.0 - (1.0 - self.rest) * ease_in_out(ramp(t, self.t_down, 1.0))
+        a = self.fade(t) * u * self.k
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRoundRect(R.makeOutset(self.wd * 0.4, self.wd * 0.4), self.wd, self.wd,
+                        paint(COBALT_LT, a, stroke=self.wd, blur=self.wd * 0.9))
+        c.drawRoundRect(R.makeOutset(self.wd * 0.15, self.wd * 0.15), self.wd * 0.4, self.wd * 0.4,
+                        paint(COBALT_LT, min(1.0, a * 1.4), stroke=self.wd * 0.25))

@@ -14,18 +14,6 @@
    "license_ok": true
   },
   {
-   "id": "P02",
-   "what": "A roadside restaurant sign in the Omaha area reading WELCOME BERKSHIRE HATHAWAY SHAREHOLDERS (a real photo; the restaurant's own signage appears only in the photo, never drawn): planned for chapter V (the annual meeting town, the scoreboard)",
-   "kind": "photo",
-   "file": "P02_berkshire_shareholders_sign.jpg",
-   "asset": "berkshire_shareholders_sign",
-   "credit": "Neubie",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/45942104@N00/484589362",
-   "license_ok": true
-  },
-  {
    "id": "P03",
    "what": "Apple's former Infinite Loop headquarters, Cupertino (a real photo; no logo drawn): planned for chapter IV (Berkshire starts buying Apple, late 2016)",
    "kind": "photo",
@@ -127,6 +115,16 @@
    "id": "R12",
    "what": "Chapter 5's drawn symbols: bobbins that unwind (5A: Apple share counts from Berkshire's SEC 13F filings, ONE BOBBIN = 100 MILLION SHARES), a brass pressure gauge (5B: the $1 trillion close), a mechanical tally counter (5C: 26,352 checks of $1 million), a roster board with enamel name slats (5D: plain type; no photo of Greg Abel is used), a wooden ladder as a log scale of share prices (5F) and a plain painted plate with plain type (5F, line 75); none is a real object or document",
    "where": "5A, 5B, 5C, 5D, 5F"
+  },
+  {
+   "id": "R13",
+   "what": "The typed pages of chapter 6 are RECREATIONS showing only the published words, the rest of each page grey rows: Buffett's Thanksgiving letter released by Berkshire Hathaway on 10 Nov 2025 (\"a decade or two from now, there will be many companies that have done better than Berkshire; our size takes its toll.\"), the 2013 letter (28 Feb 2014: his will's instruction, quoted without the fund brand that follows it), the 2017 letter (24 Feb 2018: \"Performance comes, performance goes. Fees never falter.\"), the 1996 letter (28 Feb 1997: ten years / ten minutes) and the 1986 letter (27 Feb 1987: fearful / greedy, the letter's own wording)",
+   "where": "6B, 6C, 6E, 6F"
+  },
+  {
+   "id": "R14",
+   "what": "Chapter 6's and the finale's drawn symbols: woven name tapes struck through (6A) and ticked (6F); a shuttle race whose threads are drawn to scale from rates COMPUTED FROM BERKSHIRE'S TABLE (6B: 1965-1994, 1996-2025, 2016-2025); a woven band split 90 / 10 (6C); the bet's two bobbin creels re-created from 4C and filled to scale (6D: ONE BOBBIN = $100,000; the index fund's +125.8% from the 2017 letter, the funds-of-funds' +36.3% the average of the five funds' published results, COMPUTED); a small enamel plate with 12.5¢ and soft glows on the finale's whole-mill view; none is a real object or document; company and charity names in plain type only, no logos",
+   "where": "6A, 6B, 6C, 6D, 6F, finale"
   }
  ]
 }

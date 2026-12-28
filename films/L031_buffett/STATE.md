@@ -8,14 +8,18 @@ pillar `markets`, currency USD, global audience first. Facts ONLY from the verif
 52; not repeated here), `150_buffett_coke_dividend` (Short: Coca-Cola appears here only as a one-line callback, line 44),
 `L022_compounding` (snowfield look). Built in 4 stages by separate agents.
 
-**STATE: STAGE 3 DONE (28 Dec 2026).** Stage 1: facts, script, the voice (built, checked, FROZEN), meta.json, photos,
-LAYOUT.md, the scaffold and chapter 1. Stage 2: line 73 re-worded and re-voiced alone (see "Done (stage 2)"), chapters 2
-and 3 built, probed, checked, stripped and drafted. Stage 3: chapters 4 and 5 built, probed, checked, stripped and drafted
-(see "Done (stage 3)"; the voice untouched). Chapter 6 and the finale are placeholders (the film builds and probes end to
-end). Nothing is uploaded, scheduled, committed or pushed.
-Still to do by the owner: commit the voice (`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
-`audio/words.json`, `audio/voice_check*.json`) and `fonts/` (Chatterbox is not deterministic across machines), with the
-stage-1, stage-2 and stage-3 files (T05 changed in stage 2: its line 73; stage 3 changed no audio file).
+**STATE: FINISHED (stage 4, 28 Dec 2026).** All six chapters and the finale are built; sound (effects and a score made
+in code) mixed; the full 1080p render reviewed (`out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt`); thumbnail
+chosen (1B at 28.2 s); the upload files written (`pipeline/specs/L031_buffett.json`, `output/L031_buffett.mp4`,
+`_thumb.png`, `_chapters.txt`). Read "Done (stage 4)" first. Stage 1: facts, script, the voice (built, checked, FROZEN),
+meta.json, photos, LAYOUT.md, the scaffold and chapter 1. Stage 2: line 73 re-worded and re-voiced alone, chapters 2 and 3.
+Stage 3: chapters 4 and 5. Stage 4: chapter 6, the finale, sound, render, review, thumbnail, pipeline files (the voice
+untouched). Nothing is uploaded, scheduled, committed or pushed.
+Still to do by the owner: listen once (the sound was judged by measurement only: see "Unsure (stage 4)"); commit the voice
+(`audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`) and
+`fonts/` (Chatterbox is not deterministic across machines) with the stage 1-4 files (stage 4 changed no voice file; its
+new audio files `audio/score.wav`, `sfx.wav`, `mix.m4a`, `mix_music.wav` are rebuilt from code by the commands in "Rebuild
+(stage 4's commands)"); then upload / schedule for Fri 15 Jan 2027, 23:30 IST (= 2027-01-15T18:00:00Z).
 
 ## CARE RULES: WARREN BUFFETT DIED ON 1 DEC 2026, AGED 96 (every stage, every frame)
 
@@ -67,6 +71,272 @@ money at work); the unit ONE BOBBIN; type Oswald + Zilla Slab + Special Elite. N
 or colour of L018-L030 or the recent Shorts repeats (no water tanks or pipes (L029), no lamp fields (L030), no quilt or
 thread path (L026, L028)); structurally it shares the "rows of stations + a path + signs at the row ends" scaffold
 with L025-L030.
+
+## Done (stage 4, 28 Dec 2026): chapter 6, the finale, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale
+holds `_sound`, the film's whole cue list), `make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`,
+`render_final.py`, `make_meta31.py` (copied from the scratch generator; the thumbnail moment changed), `sfx_cues.json` /
+`sfx_cues_final.json` (new); `facts.py` (a **STAGE 4 BLOCK** appended before `__main__`; the first 1,212 lines are
+byte-identical to stage 3's), `items.py` (a stage-4 section listed in its docstring: `ShuttleRace`, `SplitBand`, `EndPlate`,
+`Halo`; nothing earlier touched), `script.json` (hero / typed of lines 76-93 only, by `scratchpad/L031/s4/heroes_s4.py`,
+which asserts id / text / spoken / gap_after / fact_notes and all other lines unchanged), `beats.md` (0 warnings),
+`photos.json` (P02 out; recreations R13, R14), `credits.md` (rewritten), `meta.json` (re-made: `thumb_t` 28.2 and the
+thumbnail note; nothing else changed), `LAYOUT.md` (VI and the finale as built, the photo table), this file. **The voice
+files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json`, `segments.json`,
+`voice_check*.json` checked against `scratchpad/L031/s4/voice_md5_before.txt`). Chapters 1-5, scene.py: untouched.
+Worked in a scratch copy first (`scratchpad/L031/s4/dev/`, audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · WHAT TO COPY, lines 76-91; storey 6, travelled LEFT, 6A..6F at x = 27,000 ... 0)
+Stage 1 planned the bet's result, the fees page and the charity on one loom (84-87). 4C's two racks, re-created exactly,
+fill a loom by themselves, so the bet's result is 6D (84-85), the verdict and the charity 6E (86-87), and the habits
+share 6F with past results (88-91). The module's docstring has every detail.
+- A (76-77) BERKSHIRE'S ADVANTAGES / NOT FOR COPYING: three woven name tapes like 1C's, laid out pale while the question
+  is asked: INSURANCE FLOAT (THE ENGINE · CHAPTER II), DEALS OF $44 BILLION (BNSF, 2009 · CHAPTER IV), A HEAD START FROM
+  1965 (CONTROL IN MAY 1965, AGED 34 · CHAPTER I); each lights on its "Not" and is struck through in ink as the thing is
+  named (rule 4: not line 77's words; "$44 BILLION DEALS" was make_beats' warning, so DEALS OF $44 BILLION).
+- B (78-81) GAIN PER YEAR · COMPUTED FROM BERKSHIRE'S TABLE: a SHUTTLE RACE, three rows on one scale (0-30%, ticks every
+  10%), Berkshire cobalt and the S&P 500 ink; a thread runs out and a wooden loom shuttle lands at its head as each figure
+  lands on its word: 1965-1994 (FIRST 30 YEARS) ≈ 28% on "twenty-eight", 1996-2025 (LAST 30 YEARS) ≈ 11% on "eleven",
+  the S&P 500's ≈ 10% in both on "ten"; 2016-2025 (LAST 10 YEARS): THE INDEX WON tagged on "won", 14.8% on "fourteen
+  point eight", Berkshire's 14.3% on "fourteen point three"; below, the Thanksgiving letter released on 10 Nov 2025
+  (RECREATION: `QUOTES["size"]` in three typed lines, the last, "our size takes its toll.", highlighted as read).
+- C (82-83) HIS WILL · INSTRUCTIONS TO THE TRUSTEE: the 2013 letter page (RECREATION: `INDEX_WORDS` exactly, no fund
+  brand) highlighted in the order the voice reads it (the 90% lines, then the 10% lines); a woven band split 90 / 10:
+  the cobalt 90% on "Ninety" (90% · AN S&P 500 INDEX FUND, LOW-COST), the grey 10% on "Ten" (10% · GOVERNMENT BONDS,
+  SHORT-TERM); FOR EDUCATION ONLY · NOT FINANCIAL ADVICE. (Not "for his wife's trust": rule 4 against line 82.)
+- D (84-85) **pays off 4C's open loop B**: THE BET · THE RESULT, ONE BOBBIN = $100,000; the two `Creel`s exactly as 4C
+  (st ± (950, -25), 1150 x 720, 6 x 4 pegs, INDEX FUND / 5 FUNDS-OF-FUNDS in Zilla Slab 130 above, S&P 500 · ONE FUND /
+  200+ HEDGE FUNDS INSIDE under, VS between), 10 bare bobbins on each at arrival (START: $1,000,000 EACH · 10 BOBBINS);
+  on "gained" the index fund's rack winds to 22.58 bobbins (cobalt) and **+125.8%** lands on "one hundred", $1M BECAME
+  $2.26 MILLION; on "averaged" the funds' rack winds to 13.63 in grey thread and **+36.3%** lands on "thirty-six",
+  AVERAGE OF THE FIVE · COMPUTED; 2008-2017 · the 2017 letter.
+- E (86-87) HIS VERDICT: the 2017 letter page (RECREATION: `QUOTES["fees"]`, one typed line per phrase, each highlighted
+  as read); THE FUNDS' FEES **≈ 2.5%** OF ASSETS, A YEAR · 2017 LETTER on "Fees"; right, HIS CHARITY in plain type: GIRLS
+  INC. / OF OMAHA (two lines) on their words, RECEIVED, **$2,222,279** (cobalt) on "two point two", INSTEAD OF THE
+  $1,000,000 PRIZE, the 2017 letter. **P02 is not used** (a Dairy Queen sign: restaurant branding, and red, beside the
+  lessons): removed from photos.json and the credits.
+- F (88-91) THE HABITS: three tapes, LOW COSTS · CIRCLE OF COMPETENCE · PATIENCE (not line 88's words), each lit on its
+  word and ticked in cobalt (6A's tapes were struck; these are kept); the 1996 letter page (`QUOTES["ten_years"]`)
+  highlighted on line 89 and the 1986 page (`QUOTES["fearful_1986"]`, the letter's own wording) on line 90; along the
+  foot **F.PAST_RESULTS** (laid out, lit on "Past") and **F.DISCLAIMER** (from arrival) while line 91 plays; the cobalt
+  arrow out LEFT at E(91) − 0.05; last key E(91) − 0.15.
+- Nothing about his death in chapter 6 or the finale; past tense for him; companies, the S&P 500 and Girls Inc. in plain
+  type only; FOR EDUCATION ONLY · NOT FINANCIAL ADVICE on 6C, 6F and the end screen.
+
+### The finale (`chapters/finale.py`, from E(91) = 461.23 s to the last frame at 480.43 s)
+- The turn onto U6 as every turn: the payoff is brushed on at `ctx.t_final` = E(91) + 0.1 (VI · WHAT TO COPY / HIS WILL:
+  90% IN A LOW-COST INDEX FUND / THE BET: INDEX FUND +125.8%, FUNDS-OF-FUNDS +36.3%: `F.PAYOFF[6]` re-assigned in the
+  stage-4 block), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63).
+- The lift-off 462.33 -> 464.38 (= L(92) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the
+  whole mill at `ctx.Z_END`, its centre at 30 % / 37 % (6-54 % across). Every loom's small type fades from t_go + 0.25
+  (Txt / Num / Tag and the U signs' payoffs get a t_out; every other item keeps its drawing and loses its own type through
+  `items.type_out`; the J numerals stay). Storeys 1, 2, 5 and 6 spin up gently (`board.spinup`, ×1.6 over 1.6 s, staggered);
+  storey 4 runs at ×2.2 since line 58; **storey 3 stays still** since line 41 (asserted).
+- Line 92: on "twelve" (465.90) 1A's **12.5¢** returns as a small cobalt enamel plate hung over loom 1A on the ground floor
+  (`EndPlate`, 4400 x 1900 world px, 12.5¢ at about 22 px caps) with a soft halo. Line 93: on "index fund" (470.34) a soft
+  cobalt halo round 6D's filled racks on the top floor. From L(92) + 0.1 the closing line under the mill: F.DISCLAIMER on two
+  rows (`F.CLOSE_ROWS`), 28 px caps, 7.5-45 % across, baselines at 65.5 % and 70.5 %. The hold: a 1.2 % push-in; fade-out
+  0.6 s (scene.py). Asserted: the mill, the plate, the halos and the closing rows stay left of 56 %; the mill above 64 %.
+
+### Continuity pass
+- `scratchpad/L031/tools/checks.py films/L031_buffett 379 481 0.2`: **0 findings** (446 hold times: the 5->6 turn, chapter 6,
+  the turn onto U6, the lift-off, the end screen). `... 0 481 0.25`: 3 findings, all at 290.50 s, stage 3's 4F pull-back
+  (4E's BNSF label a sliver at the right edge and 4F's ONE BOBBIN = $1 BILLION at 19.2 px caps for a third of a second
+  before the turn's glide): judged too small to re-render chapter 4 for (listed under Unsure).
+- `rule4.py films/L031_buffett 1 93`: only the quotes read off their typed pages (14, 15, 19-20, 22, 30, 37, 43, 54 as
+  before; 81, 83, 86, 89, 90 new), line 48's tokenizer artefact (PROTÉGÉ) and **line 91's F.PAST_RESULTS**, which the
+  brief requires on screen while line 91 says it (a disclaimer is shown and said on purpose). `make_beats.py`: **0
+  warnings**. `python3 films/L031_buffett/facts.py`: every assert passes.
+- Probed: `out/contact_ch06.jpg` (a still per line + in-between moments), `out/contact_ch07.jpg` (the turn, the lift-off,
+  the end screen), `out/strips_ch06.jpg` (the 5->6 turn, every glide of chapter 6, the turn onto U6 and the lift-off: every
+  glide shows windows, columns, belts and floor machines; no empty frame); 1080p close-ups of 6B, 6D, 6F and the end
+  screen. Fixed on the way: 6F's CIRCLE OF COMPETENCE ran into its tick (tapes' type 84, the tick moved); 6A's tapes left
+  the loom's foot empty (bigger, re-spread); the U6 payoff was still "visible" to rule 4 during line 93 (payoffs now get a
+  t_out at the fade); make_beats flagged "$44 BILLION DEALS" and "% A YEAR" (re-worded); 6D's header read THE BET THE
+  RESULT (a separator).
+
+### Sound pass
+- Effects (`finale._sound` builds the whole cue list from the items' own cues, re-voiced by the ITEM that makes them, plus
+  cues placed there; `render.py --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises THE MILL's sounds and writes
+  `audio/sfx.wav` + `sfx_cues_final.json`): **115 cues, 0.24 a second** (hum 44, wind 11, type 10, tap 8, brush 6,
+  brass 6, shuttle 5, numeral 3, weave 3, check 3, bell 2, strike 2, and one each of tick, stamp, floor, stitch, train,
+  spinup, unwind, gauge, counter, slide, air, millrun). The kinds: glides along the shaft = the line shaft's low **hum**
+  with a leather belt's slap (under 700 Hz, short); a U sign's payoff = a sign-writer's **brush** stroke (Flash silent);
+  a J numeral = a short brush **dab**; a lit name tape or ping = a soft wooden **tap**; a typed page = a typewriter's
+  few **keys** at its FIRST highlight only; 2C's stopwatch **ticking** and the NO LAWYERS **stamp**; brass **plates**
+  (2F, 3E, 3C's date plates, the finale's 12.5¢ plate); 4A's **stitch**; a bobbin **winding** while a big bobbin field or
+  a creel fills (found from each item's own wound count, only while the camera is on it: 11 runs); 4E's **train** on
+  rails; 5A's bobbins **unwinding**; 5B's **gauge** needle; 5C's tally **counter** clicking from 320.48 to 322.41 s; 5D's
+  enamel **slat**; 5E's and 6C's loom **picks**; 6B's **shuttles** landing; 6A's pen **strikes** and 6F's **ticks**; a
+  mill **bell**'s single soft strike at two turns only (into II at 98.52 s, into IV at 229.95 s; not at the 5->6 turn and
+  not at the end); the lift-off's soft outdoor **air** and the whole mill **running** far off under the end screen (under
+  500 Hz, fading with the picture).
+  **Line 41 (3D)**: storey 3's working **floor** (a low clatter of two looms out of step, a spinning frame's spindles, belt
+  slaps and the shaft's hum, under 900 Hz) from the climb onto storey 3 (159.18 s) through 3A-3D; on "looms" (202.31 s)
+  everything coasts to a stop over 0.9 s with the machines (the pick rate and spindle pitch fall), gone by 203.2 s; only
+  the shaft's hum stays through "quiet" (to 203.7 s). Measured on `sfx.wav`: -13.8 dB working, -16.6 coasting, -20.5 the
+  hum alone, -55 by 204.5 s. **Line 58 (4F)**: from 289.49 s the belt and shaft whir and the floor clatter rise to full
+  speed at 290.24 s ("machine" 290.22), a steady louder run under the U4 hold, thinning as the camera climbs to J5
+  (-180 dB before, -15.0 rising, -9.9 running in the pause after "machine", -19.3 on the climb).
+  **Line 75: nothing** (no cue starts in [L(75) − 0.6, E(75) + 0.25] and no texture runs into it: asserted in `_sound`;
+  `sfx.wav` is digital silence from 375.3 to 379.8 s); the turn after it has its usual brush (379.86 s) and no bell.
+  Restrained: never two of a kind within 0.25 s (taps 0.6 s, hum 1.0 s), never two hits within 0.12 s, textures at half
+  gain on words, no small tick on a line's first word, the hero sounds (bell, brush, stamp, brass, shuttle) nudged into
+  the nearest gap between words.
+- **The voice always wins** (`make_sfx.py`'s guard, L025-L030's method): every spoken word vs the effects as mixed plus the
+  ducked score of the last mix, in the voice's 1-4 kHz band; cues under a word with less than 8 dB are turned down (4
+  turned down, none left out).
+- Score (`make_score.py`, made in code, no outside music): a New England morning: a **fingerpicked steel-string guitar**
+  (Karplus-Strong plucks through a fractional all-pass and a gentle loop low-pass, tuned to within 1 cent; a soft thumb on
+  the basses, fingers on the trebles; a small wooden body: resonances at about 105, 220 and 420 Hz) in **D major, 4/4 at
+  70 bpm**; a slow **bowed-string pad** (a few filtered harmonics, a slow bow attack, a slow vibrato) that enters with the
+  first grey of the sky on "float" (131.93 s); a **low cello-like drone** on the roots. It grows with the sky: sparse in
+  I-II (the thumb on beats one and three, one treble note a beat), a travis-style pattern in eighths at dawn and sunrise
+  (III-IV), open and bright in V-VI (a register higher, added ninths, a soft high harmonic now and then). One progression
+  per chapter (I D Bm7 Gmaj7 Asus4-A · II G D/F# Em7 A7sus4 · III Bm G D Asus4 · IV D A/C# Bm G Em7 D/F# G Asus4-A ·
+  V Gmaj7 A F#m7 Bm7 Gmaj7 D/F# Em7 Asus4 · VI Dadd9 G/D Bm7 Asus4-A), swelling in after each chapter's first line and
+  dying away inside the turn; **at line 75 nothing changes**: V's dying-away starts only after the line has ended, and
+  the bed stays ducked for 1.8 s after it (no lift in the turn); the finale (Gmaj7 under the lift-off | Em7 | Asus4-A)
+  **resolves on D exactly on the last word "time" (471.26 s)**: a slow rolled D chord, the pad and the drone on D, held
+  through the end screen, 5 dB lower once the voice ends, a last quiet echo, fading over the last 2.2 s with the picture.
+  Low-passed at 3 kHz (energy above 4 kHz: 1.3e-6 of the total); an 8 dB pre-duck from 0.35 s before every line; under
+  every word the band above 900 Hz down a further 16 dB; under a soft word (its own 1-4 kHz energy 10 dB under the
+  median word's, e.g. "born" in line 42) the whole bed 12 dB lower still; no new pluck in the 0.45 s before a line.
+- Mix: `mix_final.py` = the skill's `mix_soundtrack.py` (imported, unedited) with its pre-loudnorm limiter at -3.3 dBFS
+  instead of -0.9 (the stock settings gave -1.3 dBTP for this voice): `--music audio/score.wav --music-db -5 --sfx-db -8
+  --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -1.8
+  dBTP, sample peak -1.79 dBFS (nothing at or above -0.1 dBFS: no clipping), LRA 3.1**. Per word
+  (`scratchpad/L031/s4/word_mask.py`: voice vs effects + score in 1-4 kHz): **0 of 1,348 words under 8 dB**, 4 under 10 dB
+  (the lowest 8.6 dB: line 43 "if", an effect).
+
+### Render and review
+- Render: `render_final.py` (film folder; started detached with `nohup setsid`): **32 chunks** of 430-456 frames with a
+  fixed cut at frame 11,400 (380.0 s), 1920x1080, crf 16, 3 workers, video only. **Chapters 1-5 (25 chunks, 0-380 s) were
+  rendered first, while chapter 6 was being built** in the scratch copy (`render_final.py 3 380`): no item, camera key or
+  sky key of chapter 6 or the finale can change a frame before 380.6 s (the monotone camera spline reaches back at most to
+  the U5 hold key at E(75) + 1.10; chapter 6's items start at L(76) − 0.6; sky keys are linear; the finale's type fade,
+  spin-ups and halos start after E(91)); 3,175 s. Then chapter 6 and the finale were copied in and the last 7 chunks
+  rendered (1,038 s) and joined losslessly. **4,213 s (70 min) of rendering in all**, 1.0-1.6 frames/s a worker (slower
+  while the sound was built alongside). `audio/mix.m4a` muxed in (stream copy) -> **`out/final.mp4`: 14,413 frames,
+  480.43 s (8:00.4), 1920x1080, 30 fps, 2.18 GB**. The chunks were deleted once out/final.mp4 existed (the plan is in
+  `out/final_chunks.json`; a chunk can be re-rendered from it with `render_final.py`, which skips chunks already there).
+- Reviewed on the render (sheets kept in `out/`): `review_sheet24.jpg` (24 evenly spaced frames, 10.0 ... 470.4 s: every
+  loom laid out, nothing cut, the end screen composed), `review_turns.jpg` (the five turns and the turn onto U6: each
+  payoff painted and readable, every numeral repainted, the landing), `review_doubts.jpg` (28.2 s the thumbnail frame,
+  still; line 41 before / stopping / still (201.9, 202.9, 203.5); line 58 rising / full (290.0, 290.4); line 75 (377.0,
+  379.2: the plain plate, nothing else changes); 6A's strike; 6D; the end screen at 466.6 (12.5¢), 471.5 (6D's halo),
+  476.0, 480.2 (fading); frame 0; the 1A hook). Nothing needed a picture fix after the render.
+- **End screen, measured** (`scratchpad/L031/s4/endcheck.py` and an edge measure, the right 40 %, full height, every 0.5 s
+  from 464.43 s to the end, 32 frames): only the plain sky over the mill pond and the horizon line (tilted a hair by the
+  handheld wobble); the largest local edge outside the horizon band 2.5 luminance levels a pixel (type would be 30+);
+  looked at full size at 476 s. The mill spans 6-54 % across, 16.5-57.5 % down; the closing rows 7.5-45 % across at
+  65.5 % / 70.5 %; the end captions are centred under the mill (`burn_captions_end.py`, CENTRE 0.30).
+- Audio on the render: as the mix above (-15.0 LUFS, -1.8 dBTP, sample peak -1.79 dBFS, no clipping); the voice ends at
+  471.72 s, the D chord about -24 dBFS (rms, mix) to 477 s, -35 dB by 479 s, -51 dB over the last 0.3 s: a clean ending.
+- Captions: `burn_captions_end.py` (the skill's highlighter style; chunks that start in the end screen centred under the
+  mill at 30 % and kept left of 58 %) -> **`out/final_captions.mp4`** (14,413 frames, 480.43 s, 1.65 GB, 916 s with 3
+  workers); `out/captions.srt` (197 cues: S&P 500, GEICO, See's, BNSF, Protégé, Girls Inc. spelled as script.json's text).
+  Checked on `out/review_captions.jpg` (12 frames incl. 465.6-470.6 s: the end captions under the mill) and measured: the
+  right 40 % of `final_captions.mp4` from 464.43 s holds no edge above 2.5 luminance levels a pixel (outside the horizon).
+
+### Whisper on the final mix
+- Whisper **medium.en, beam 5** on the final mix, line by line (`scratchpad/L031/s4/mix_check.py`: `audio/mix.m4a` decoded to
+  16 kHz, read with soundfile, the numpy array passed to faster_whisper; each line cut [start − 0.15, end + 0.25] s with
+  0.5 s of air, scored as `audio/voice_check_medium.json` is; the bare voice `audio/narration.m4a` cut the same way for
+  lines 1-29 and for every line where the mix scored under 0.97): **mean 0.993 on the mix, 0.993 on the bare voice; no
+  word masked**. The lines under 0.97 are spellings and number forms, the same in the bare voice and in stage 1's list:
+  10 "board minute said", 37 "helped by", 45 "a float", 51 / 68 "Berkshire shares", 66 "January 1, 2026", 71 "and the
+  index", 75 "the 1st of December, 2026" (0.95 in the mix, 0.82 in the bare cut). Line 34 heard "C's candies" in the mix
+  (0.89) and "See's Candies" in the bare cut: stage 1 heard "C's candies" on the line clip too (0.89), the voice's own
+  ambiguity; only storey 3's low floor bed (under 900 Hz) and the score sound under "See's" (its word mask: over 8.6 dB,
+the film's worst).
+
+### Thumbnail and pipeline
+- Long films use no `thumb_cut`. Compared at 540 px wide (`scratchpad/L031/s4/th_sheet540.jpg`): (a) the 1A hook at 16.18 s
+  (12.5¢ ringed, both prices; WHAT IT BECAME: $1.2 TRILLION only about 12 px high there) and (b) 1B at the end of its hold.
+  At 28.5-29.5 s the camera is already gliding to 1C (motion blur), so (b) is taken at **28.2 s**, inside the hold (the
+  drift is a few px a second: sharp): P01's portrait of Buffett, BERKSHIRE HATHAWAY and the big cobalt **$1.2 TRILLION**,
+  all landed, no "?". **Chosen: (b)** — a face and the title's own figure read at phone size (the figure about 28 px caps at
+  540 px wide, the face about 45 px tall: `scratchpad/L031/s4/thumb_540.png`), and it matches the title; (a)'s 12.5¢ is the stronger curiosity but its $1.2 trillion
+  is too small on a phone. No camera change was needed (chapter 1 untouched). Never a mourning cue: a smiling portrait in
+  the film's own frame, no date, no band. `meta.json` `thumb_t` = 28.2 (make_meta31.py: `seg[6]["end"] − 0.24`).
+- `python3 tools/film_spec.py films/L031_buffett` -> `pipeline/specs/L031_buffett.json` (title 59 characters, 97 scenes =
+  93 lines + 4 photos), `output/L031_buffett.mp4` (re-encoded crf 21 from the captioned master: 1.08 GB, 480.43 s,
+  1920x1080, 18.0 Mb/s, 14,413 frames), `output/L031_buffett_thumb.png` (1324 x 745, 1.74 MB < 2 MB: film_thumb.py shrank
+  it; looked at full size and at 540 px), `output/L031_buffett_chapters.txt`: **11 chapters, the first at 0:00, the
+  shortest 18 s**:
+  0:00 12.5 cents, and $1.2 trillion · 0:42 A dying mill, 1954-1962 · 1:00 The cigar butt and the takeover · 1:38 His
+  mistake, and the engine: float · 2:40 See's Candies and GEICO · 3:24 Ajit Jain and Coca-Cola · 3:50 GEICO, the $1M bet,
+  BNSF and Apple · 4:53 $1 trillion and a record tax bill · 5:35 The scoreboard: 19.7% vs 10.5% · 6:22 What you can copy
+  · 6:51 The index fund and the bet's result.
+- The description, as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-15T18:00:00Z")` builds it from that spec (the 11 chapters, the 4 photo credits with their licence
+  links, the AI line, the subscribe line, 4 hashtags; `scratchpad/L031/s4/measure_desc.py`): **3,424 bytes** (under the
+  4,700 asked; P02's removal freed about 160 bytes); the localized descriptions 3,756-4,068 bytes (hi the longest). It keeps
+  the sources with their dates, the past-results line and "For education only. Not financial advice. Not affiliated with
+  Berkshire Hathaway." The research files are untouched.
+
+### Unsure (stage 4)
+- Judged without playback (none possible here): the effects and the score by measurement only (levels, the voice band per
+  word, Whisper on the mix). THE MILL's sounds and the guitar / pad / drone score are new syntheses, kept soft (effects
+  0.10-0.32 before the -8 dB bus; the score's pre-duck, band gate and soft-word dip). The Karplus-Strong guitar is tuned
+  and decays plausibly by measurement; whether it sounds like a steel-string guitar is the owner's ear.
+- Rule 4 lists line 91: F.PAST_RESULTS is on screen while line 91 says nearly the same words, as the brief asks (a
+  disclaimer shown and said on purpose). If the owner wants it strict, show PAST_RESULTS only from E(90) and fade it at
+  L(91), keeping F.DISCLAIMER.
+- The loom plan moved: stage 1 put lines 84-87 on 6D; the racks re-created exactly as 4C fill a loom, so 6D = 84-85,
+  6E = 86-87 (verdict, fees, charity), 6F = 88-91 (habits, two letters, past results). 6F is the busiest loom of the film
+  (three tapes, two pages, two disclaimer rows), held 20 s with the light walking to each part.
+- 6A's tapes are 1C's device again, with a twist (struck through; 6F's are ticked). Wording forced by rule 4 / make_beats:
+  DEALS OF $44 BILLION (not "$44 BILLION DEALS"), A HEAD START FROM 1965 (not "60-YEAR HEAD START"), INSTRUCTIONS TO THE
+  TRUSTEE (not "for his wife's trust"), CIRCLE OF COMPETENCE (not "what you understand"), GIRLS INC. / OF OMAHA on two
+  lines (the name is four spoken words).
+- 6B's ≈ 28% / ≈ 11% / ≈ 10% are compound rates over 30 rows of Berkshire's table each (1965-1994: 1967's row covers 15
+  months, as the table has it; 1996-2025), computed in facts.py's MODEL BLOCK; 1995 is in neither span.
+- 6D: the stake ($1,000,000 each way, 10 bobbins) is shown bare at the start and the windings grow to the end values; the
+  funds' rack is wound in grey (the index fund, the key figure, in cobalt).
+- 6E: FEES ≈ 2.5% OF ASSETS, A YEAR (the 2017 letter's "about 2 1/2%") lands with the spoken "Fees" (the figure itself is
+  not spoken). INSTEAD OF THE $1,000,000 PRIZE explains why the charity got more than the prize (his stake grew); the
+  zero-coupon / Berkshire B shares detail is left out.
+- 3 findings of `checks.py ... 0 481 0.25`, all at 290.50 s in stage 3's 4F pull-back: 4E's BNSF label a sliver at the right
+  frame edge and 4F's ONE BOBBIN = $1 BILLION at 19.2 px caps, for about 0.3 s before the turn's glide (stage 3's checks at
+  0.2 s steps missed the instant). Left as rendered.
+- Whisper hears line 34's "See's" as "C's" in the mix (and stage 1 on the line clip): the voice's ambiguity, not masking.
+- The end screen's halo on 6D is subtle at end-screen size (a soft blue rim round one loom); the 12.5¢ plate reads.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`, the film's final cue list), `make_sfx.py` (THE MILL's sounds and the
+  word guard), `make_score.py` (the guitar / pad / drone score), `mix_final.py` (the stock mix with a lower pre-limiter),
+  `burn_captions_end.py`, `render_final.py` (the chunked, resumable final render; `upto_s` for a partial run),
+  `make_meta31.py` (film-folder copy), `sfx_cues.json` / `sfx_cues_final.json`, `out/final_chunks.json`, `credits.md`.
+- `items.py` (docstring): `ShuttleRace`, `SplitBand`, `EndPlate`, `Halo` (+ the helper `_shuttle`).
+- `facts.py` STAGE 4 BLOCK (all asserted; `python3 facts.py` passes): `CANT_COPY`, `CANT_HEAD` (6A); `EDGE_ROWS`, `EDGE_S`,
+  `EDGE_MAX`, `EDGE_HEAD`, `EDGE_WON_S`, `Q_SIZE`, `SRC_PR1110` (6B); `WILL_SPLIT`, `WILL_S`, `WILL_LABELS`, `WILL_HEAD`
+  (6C); `BET_PLUS_S`, `BET_END_S`, `BET_START_BOB`, `BET_FROM_S`, `BET_START_S`, `BET_RESULT_HEAD` (6D); `Q_FEES`, `FEES_S`,
+  `FEES_LINES`, `GIRLS_NAME`, `GIRLS_NOTE` (6E); `HABITS`, `Q_TEN`, `Q_FEAR`, `PAST_ROWS` (6F); `PAYOFF[6]` (refined),
+  `END_PLATE_S`, `CLOSE_ROWS` (finale).
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L031_buffett; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX                      # audio/mix.m4a
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 32 chunks of out/final_chunks.json, resumable
+ffmpeg -i $P/out/final_video.mp4 -i $P/audio/mix.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart $P/out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $S/burn_captions.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's limiter and the end-screen caption
+placement.)
 
 ## Done (stage 1, 28 Dec 2026)
 
@@ -632,7 +902,10 @@ rest unchanged), then `make_beats.py` (0 warnings, 8:00.4).
 - Render speed: the 720p draft of 0-100.5 s (3,015 frames) with 3 workers took 358 s (2.8-3.8 frames/s a worker; 1F's 100 bobbins are the slowest); at 1080p expect about 2.2x
   the pixels: budget roughly 1.5-2 h for the full render (14,400 frames) in two sequential parts. Probe sheets of 21
   stills take about 20-40 s.
-- Disk: about 12 GB free on 28 Dec 2026; keep at least 8 GB free before a render.
+- Disk: about 12 GB free on 28 Dec 2026; keep at least 8 GB free before a render. (Stage 4 ended with 11 GB free after
+  deleting the render chunks, the caption chunks, the old draft chunks, the 720p drafts and `audio/mix_music.wav`; kept
+  `out/final.mp4` (the clean master: the thumbnail's source), `out/final_captions.mp4`, `out/captions.srt`,
+  `out/final_chunks.json`, the contact sheets, strips and `out/review_*.jpg`, `audio/score.wav`, `sfx.wav`, `mix.m4a`.)
 
 ## Unsure (stage 1)
 
@@ -661,8 +934,8 @@ rest unchanged), then `make_beats.py` (0 warnings, 8:00.4).
 | 3 III The first buys | `chapters/ch03.py` | 34-45 | 160.88 | 227.51 | 66.6 s | 191 | storey 3 (y -5,400), right | BUILT (stage 2) |
 | 4 IV Going big | `chapters/ch04.py` | 46-58 | 230.31 | 290.68 | 60.4 s | 186 | storey 4 (y -8,100), left | BUILT (stage 3) |
 | 5 V The scoreboard | `chapters/ch05.py` | 59-75 | 293.48 | 379.56 | 86.1 s | 253 | storey 5 (y -10,800), right | BUILT (stage 3) |
-| 6 VI What you can copy | `chapters/ch06.py` | 76-91 | 382.36 | 461.23 | 78.9 s | 231 | storey 6 (y -13,500), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 92-93 | 464.83 | 471.72 | 6.9 s + 8.71 s tail (end 480.43) | 25 | U6, then the lift-off to the whole mill | placeholder (stage 4) |
+| 6 VI What to copy | `chapters/ch06.py` | 76-91 | 382.36 | 461.23 | 78.9 s | 231 | storey 6 (y -13,500), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 92-93 | 464.83 | 471.72 | 6.9 s + 8.71 s tail (end 480.43) | 25 | U6, then the lift-off to the whole mill | BUILT (stage 4) |
 words 1349 total 480.427 end screen 464.427 480.427
 
 Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. **End screen**: the last 16 s
@@ -759,6 +1032,15 @@ it: the voice is frozen).
   `tag()` helper places it by its top-left).
 - facts.py: later blocks never redefine a MODEL BLOCK name; formatters are `usd`, `usd_b`, `usd_m`, `pct`.
 - Openverse and the Wikimedia Commons API answered 429 all through stage 1: no new photos.
+- (stage 4) A render worker re-loads scene.py, the chapters, items.py and facts.py for every chunk: never leave a half-written
+  file in the film folder while a render runs (stage 4 built chapter 6 in a scratch copy, `scratchpad/L031/s4/dev/`, with
+  audio / assets / fonts symlinked; `L031_PROJECT=<dir> python3 films/L031_buffett/probe_ch.py ...` probes it).
+- (stage 4) make_beats.py flags any `typed` segment of 3+ words found in a line's `text` (with figures: "$44 billion
+  deals"), which rule4.py (spoken words, letters only) misses: check both.
+- (stage 4) checks.py and rule4.py read `texts_for_check` / Txt, not `items.type_out`: an item whose type only fades by
+  type_out still counts as visible (the finale gives the U signs' PaintMarks a t_out instead).
+- (stage 4) The skill's mix_soundtrack.py lands this voice at -1.3 dBTP; `mix_final.py` lowers its pre-limiter so the mix is
+  -1.8 dBTP at -15 LUFS.
 
 ## Remaining checklist
 
@@ -775,6 +1057,8 @@ it: the voice is frozen).
       bobbins, 1C's tax plate paying off (5C), the scoreboard from `TABLE`, the share-price ladder, line 75 by the care
       rules; the stage-3 facts block, new items, recreations R9-R12, hero / typed of lines 46-75, turns 3->4, 4->5, 5->6
       stripped, contact sheets, 720p drafts with frames, STATE.md.
-- [ ] Stage 4: chapter 6 (the bet's result paying off 4C; his will; the habits; the disclaimer), `chapters/finale.py`
-      (end screen: the mill 6-54 % across, the right 40 % free), continuity, sound (no cue at line 75), full 1080p
-      render and review, captions, thumbnail (the hook frame, never a mourning cue), `credits.md`, pipeline files.
+- [x] Stage 4 (28 Dec 2026): chapter 6 (`chapters/ch06.py`: the bet's result paying off 4C; his will; the habits; past
+      results and the disclaimer), `chapters/finale.py` (end screen: the mill 6-54 % across, the right 40 % plain sky),
+      continuity (checks 379-481: 0), sound (115 effects, nothing at line 75) and a score made in code, the mix (-15.0
+      LUFS, -1.8 dBTP), Whisper on the mix (0.993), full 1080p render and review, captions, thumbnail (1B, 28.2 s),
+      `credits.md`, photos.json (P02 out), LAYOUT.md, pipeline files, description measured (3,424 bytes).

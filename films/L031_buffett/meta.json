@@ -64,9 +64,9 @@
  "disclaimer": "FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH BERKSHIRE HATHAWAY",
  "care": "Warren Buffett died on 1 Dec 2026, aged 96: past tense; stated once (line 75, chapter V) and in the description's summary; never in the title or thumbnail; no cause, no eulogy, nothing on the estate or the stock.",
  "thumbnail": {
-  "big": "12.5¢",
+  "big": "$1.2 TRILLION",
   "line": "Buffett's dumbest stock",
-  "tag": "$1.2 TRILLION",
+  "tag": "BERKSHIRE HATHAWAY",
   "color": "cobalt",
   "photo": {
    "file": "assets/photos/warren_buffett_2010_cropped.jpg",
@@ -75,7 +75,7 @@
     0.4
    ]
   },
-  "note": "the real thumbnail is the film's own hook frame (tools/film_thumb.py at thumb_t: loom 1A with 12.5¢ ringed, AGREED $11.50 / OFFERED $11.375 lit, WHAT IT BECAME: $1.2 TRILLION; stage 4 decides the moment and LOOKS at the png). Never a mourning cue."
+  "note": "the real thumbnail is the film's own frame (tools/film_thumb.py at thumb_t): stage 4 compared the 1A hook (16.18 s: 12.5¢ ringed, both prices, $1.2 TRILLION small) with 1B at the end of its hold (28.2 s: P01's portrait of Buffett beside BERKSHIRE HATHAWAY and the big cobalt $1.2 TRILLION, landed, the camera still) at 540 px wide and chose 1B: the face and the title's figure read at phone size; the frame is the film's own, all landed, no '?'. Never a mourning cue."
  },
  "chapters": [
   {
@@ -129,5 +129,5 @@
   "after_line": 91,
   "note": "the last 16.0 s, from L(92) - 0.4: line 91's 3.6 s gap_after is the turn onto U6 and the lift-off to the whole mill; from the end screen's start the mill sits about 6-54 % across and nothing enters the right 40 % (the morning sky); lines 92-93 are spoken over it (stage 4: chapters/finale.py)"
  },
- "thumb_t": 16.18
+ "thumb_t": 28.2
 }

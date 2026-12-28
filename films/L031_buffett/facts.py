@@ -1210,6 +1210,77 @@ SRC_PR0918 = "BERKSHIRE HATHAWAY RELEASE · 18 SEP 2026"
 DIED_PLATE_S = tuple(DIED_S.split(" · "))                                 # ("1 DEC 2026", "AGED 96"): plain type only
 assert DIED_PLATE_S == ("1 DEC 2026", "AGED 96") and SRC_PR1201 == "BERKSHIRE HATHAWAY RELEASE · 1 DEC 2026"
 
+# ======================================================================== STAGE 4 BLOCK (chapter VI + the finale, 28 Dec 2026)
+# Added by stage 4 below the stage-3 block (the MODEL BLOCK and the stage 1-3 blocks and asserts are untouched). Every figure
+# is computed from the blocks above or read from the research docstring (asserted against it, whitespace normalised).
+
+# ---------------------------------------------------------------- VI WHAT TO COPY (lines 76-91)
+# 6A what you can't copy (struck tapes; labels that are not line 77's words) + a callback note per tape
+CANT_COPY = (("INSURANCE FLOAT", "THE ENGINE  ·  CHAPTER II"),
+             ("DEALS OF " + BNSF_S, BNSF_NAME + ", 2009  ·  CHAPTER IV"),
+             ("A HEAD START FROM 1965", "CONTROL IN MAY 1965, " + AGE_S + "  ·  CHAPTER I"))
+assert CANT_COPY[1][0] == "DEALS OF $44 BILLION" and BNSF["deal_value"] == 44 * B
+assert "Can't copy: free float, $44B deals, a 1960s" in " ".join(STORY.split()) and AGE_S == "AGED 34"
+CANT_HEAD = ("BERKSHIRE'S ADVANTAGES", "NOT FOR COPYING")
+# 6B the edge shrank: compound annual rates over sub-periods of Berkshire's own table (COMPUTED FROM BERKSHIRE'S TABLE)
+EDGE_ROWS = (("1965-1994", "FIRST 30 YEARS", first30_brk, first30_sp),
+             ("1996-2025", "LAST 30 YEARS", last30_brk, last30_sp),
+             ("2016-2025", "LAST 10 YEARS", decade_brk, decade_sp))
+EDGE_S = ((APPROX + f"{first30_brk * 100:.0f}%", APPROX + f"{first30_sp * 100:.0f}%"),
+          (APPROX + f"{last30_brk * 100:.0f}%", APPROX + f"{last30_sp * 100:.0f}%"),
+          DECADE_S)
+assert EDGE_S == (("≈ 28%", "≈ 10%"), ("≈ 11%", "≈ 10%"), ("14.3%", "14.8%"))     # "about 28% ... 11% ... 10% in both"
+assert len(range(1965, 1995)) == 30 and len(range(1996, 2026)) == 30 and len(range(2016, 2026)) == 10
+EDGE_MAX = 30                                             # one scale for all three rows: 0 .. 30% a year
+assert max(first30_brk, first30_sp, last30_brk, last30_sp, decade_brk, decade_sp) * 100 < EDGE_MAX
+EDGE_HEAD = "GAIN PER YEAR  ·  " + COMPUTED_TABLE
+EDGE_WON_S = "THE INDEX WON"
+assert decade_sp > decade_brk
+Q_SIZE = QUOTES["size"][0]                                # "a decade or two from now ... our size takes its toll."
+SRC_PR1110 = "BERKSHIRE HATHAWAY RELEASE (HIS THANKSGIVING LETTER) · 10 NOV 2025"
+assert "Release with Buffett's Thanksgiving letter, 10 Nov 2025" in _DOCN and Q_SIZE.endswith("our size takes its toll.")
+# 6C his will (the 2013 letter; no fund brand): 90% / 10% as a split band
+WILL_SPLIT = (0.90, 0.10)
+assert "10% of the cash in short-term government bonds" in INDEX_WORDS and "90% in a very low-cost S&P 500" in INDEX_WORDS
+assert abs(sum(WILL_SPLIT) - 1.0) < 1e-12 and "Vanguard" not in INDEX_WORDS
+WILL_S = ("90%", "10%")
+WILL_LABELS = (("AN S&P 500 INDEX FUND,", "LOW-COST"), ("GOVERNMENT BONDS,", "SHORT-TERM"))
+WILL_HEAD = ("HIS WILL", "INSTRUCTIONS TO THE TRUSTEE")
+# 6D the bet's result (pays off 4C's open loop B): the racks fill, ONE BOBBIN = $100,000 (UNIT_BET)
+BET_PLUS_S = tuple("+" + s_ for s_ in BET_S)              # ("+125.8%", "+36.3%")
+assert BET_PLUS_S == ("+125.8%", "+36.3%")
+BET_END_S = (usd_m(bet_sp_end, 2), usd_m(bet_funds_end, 2))      # ("$2.26 MILLION", "$1.36 MILLION")
+assert BET_END_S == ("$2.26 MILLION", "$1.36 MILLION")
+BET_START_BOB = BET["prize"] / BET_UNIT                   # $1,000,000 each way at the start = 10 bobbins on each rack
+assert BET_START_BOB == 10 and abs(bet_sp_end - 1_000_000 * (1 + BET["sp_final"])) < 1
+BET_FROM_S = ("$1M BECAME " + BET_END_S[0], "AVERAGE OF THE FIVE  ·  COMPUTED")
+BET_START_S = "START: $1,000,000 EACH  ·  10 BOBBINS"
+BET_RESULT_HEAD = "·  THE RESULT"
+# 6E his verdict (the 2017 letter page), the fees, the charity
+Q_FEES = QUOTES["fees"][0]                                # "Performance comes, performance goes. Fees never falter."
+FEES_S = APPROX + "2.5%"
+assert BET["fees"] == "about 2.5% of assets a year" and "averaging a staggering 2 1/2% of assets or so" in _DOCN
+FEES_LINES = ("THE FUNDS' FEES", "OF ASSETS, A YEAR")
+GIRLS_NAME = ("GIRLS INC.", "OF OMAHA")                   # plain type, on two lines
+assert "Girls Inc. of Omaha received $2,222,279 instead of $1 million" in _DOCN and GIRLS_S == "$2,222,279"
+GIRLS_NOTE = "INSTEAD OF THE " + BET_PRIZE_S + " PRIZE"
+# 6F the habits (labels that are not line 88's words), the two letter pages, past results and the disclaimer
+HABITS = ("LOW COSTS", "CIRCLE OF COMPETENCE", "PATIENCE")
+assert "circle of competence" in QUOTES["circle"][0] and "minimal fees" in QUOTES["index_1996"][0]
+Q_TEN = QUOTES["ten_years"][0]
+Q_FEAR = QUOTES["fearful_1986"][0]
+assert Q_FEAR.startswith("we simply attempt to be fearful") and Q_TEN.endswith("ten minutes.")
+PAST_ROWS = tuple(PAST_RESULTS.split(" · "))              # the two halves of PAST_RESULTS, on one baseline
+assert " · ".join(PAST_ROWS) == PAST_RESULTS and len(PAST_ROWS) == 2
+
+# ---------------------------------------------------------------- the U6 payoff (refined) and the finale
+PAYOFF[6] = ("VI · WHAT TO COPY", "HIS WILL: 90% IN A LOW-COST INDEX FUND",
+             "THE BET: INDEX FUND " + BET_PLUS_S[0] + ", FUNDS-OF-FUNDS " + BET_PLUS_S[1])
+assert all(len(p) == 3 for p in PAYOFF.values())
+END_PLATE_S = GAP_S                                       # line 92: 1A's 12.5¢ returns as a small cobalt plate
+CLOSE_ROWS = (NOT_ADVICE, NOT_AFFILIATED)                 # the closing line under the mill (F.DISCLAIMER on two rows)
+assert " · ".join(CLOSE_ROWS) == DISCLAIMER
+
 if __name__ == "__main__":
     print("L031 facts OK.", MCAP_CALC)
     print("1A:", GAP_S, AGREED_S, OFFERED_S, MCAP_S, "| 1E:", BOB_1962, "| 1F:", STAKE_S, AGE_S)
@@ -1220,3 +1291,5 @@ if __name__ == "__main__":
     print("stage 3: IV", GEICO_WHOLLY_S, FLOAT_JUMP_S, BET_MADE_S, BET_BOB, CRASH_SP_S, CRASH_BRK_S, BNSF_DEAL_S, BNSF_BOB,
           BNSF_DIV_S, APPLE_COST_DISP, FLOAT_2018_S, "| V", APPLE_MULT_S, APPLE_SH_S, APPLE_SOLD_S, T1_CLOSE_S, CHECKS_S,
           CHECKS_SUM_S, TAX_GAP_S, OVERALL_ROUND_S, THOUSAND_DISP, THOUSAND_BOB, BEAT_S, WORST_S, PRICE_MULT_DISP, DIED_PLATE_S)
+    print("stage 4: VI", CANT_COPY[1][0], EDGE_S, WILL_S, BET_PLUS_S, BET_END_S, FEES_S, GIRLS_S, HABITS, PAST_ROWS,
+          "| U6", PAYOFF[6], "| finale", END_PLATE_S, CLOSE_ROWS)
