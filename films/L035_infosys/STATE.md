@@ -1,6 +1,6 @@
 # L035_infosys: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (29 Dec 2026): chapters I-III built; IV-VI and the finale are placeholders (stages 3-4)
+STATE: STAGE 3 DONE (29 Dec 2026): chapters I-V built; VI and the finale are placeholders (stage 4)
 
 Long cinematic film, 1920x1080, **7:04.4 (424.383 s)**, 99 lines, **1,252 spoken words** (by `split()`; 1,290 counting
 hyphenated parts), 6 takes (= the 6 chapters; lines 98-99, the finale, are
@@ -481,6 +481,230 @@ felt on the way down (the camera now swings toward the fold).
   enough for a hand-off, not more.
 - `out/draft_ch01.mp4` is kept (stage 4 may delete it).
 
+## Done (stage 3, 29 Dec 2026): chapters IV-V
+
+- `chapters/ch04.py` (row 4, y 12,600, travelled LEFT: 4A..4F at x = 27,000 ... 0; the dock is each panel's TOP-LEFT corner)
+  and `chapters/ch05.py` (row 5, y 16,800, RIGHT: 5A..5F at x = 0 ... 27,000; dock TOP-RIGHT). All six panels of each row are
+  used (LAYOUT's 4C was split: 4D = what Y2K was, 4E = how big it was); every station is laid out on arrival (pale labels,
+  "?" figures, dashed outlines, ghost dots, a closed ledger, flaps shut) and calls `ctx.hop`. Each module's docstring lists
+  its stations. **Paper objects that move** (cards only for labels and sources): a project card cut by a scissors line whose
+  parts slide to two cards at once, discs whose wedges lift, bars that grow on one scale, true-scale dot blocks that print in,
+  a punched card punched hole by hole, a tear-off calendar, coral slips set down on 100% strips, a disc whose slices move
+  apart, an option certificate whose vesting tabs tear off, paper-doll founders outside a dashed border, a ledger that opens
+  with a stamp and index tabs, a ticket punched, a tipped-in photo, a price ruler with a range slip, a dot field whose coral
+  dots light, a flap that opens, a grid of squares that turns coral, year tabs pulled out.
+- **Camera moves that reveal**: **4C** pushes in on the small FY1994 bar (zoom 2.6: $9.5M and UNAUDITED, RESTATED fill the
+  frame beside the tall empty dashed outline of FY1998's bar) and pulls back on "Four years later" as FY1998's bar rises:
+  the scale revealed; **5D** pushes in among the 5,390 staff dots (zoom 1.9) as the ≈ 270 coral dots light on "two hundred"
+  and pulls back on line 72 to the letter and the opened flap C. Both framed so every text is wholly in or out (checks 0).
+  (A 4D push-in on the punched card was tried and dropped: too busy in a 4.5 s station.)
+- **THE CHAIN**: re-tagged 1994 (4C, on "ninety-four"), 1999 (5C, "ninety-nine"), 2000 (5D, "thousand"), 2001 (5E, "one"),
+  2004 (5F, "four"), each with a coral ping at the dock. It stays SEVEN figures (no `chain_counts`, no `chain_away`): the
+  chain is the founding team, and chapter V's point is that the founders stayed out of the plans (stage 4 may still grow it
+  in the finale for "shared itself with the people who built it"; mind the dock width: 9 figures ≈ 1,130 px).
+- **items.py** ("stage-3 items" at the end; listed in its docstring "Added in stage 3"): `SlotCard`, `ProjectCard`,
+  `PunchCard`, `PaperBars` (+ `top(i)`, `line=`, `line_t=`), `ShareStrip` (+ `slip_right()`), `SliceDisc`, `OptionCert`
+  (+ `box()`), `Ledger`, `Ticket`, `RangeScale` (+ `y_of(v)`, `slip_cx=`, `slip_w=`), `TileGrid` (+ `rect()`, `cell(i)`),
+  `PrintPage` (a PhrasePage whose lines wait as grey rows and print in: `show={line: t}`). One stage-1 item got an argument
+  (default unchanged, chapters 1-3 render the same): **`DotField(coral_idx=[...])`** (explicit coral dots scattered in the
+  field). Moving / covered texts report through `texts_for_check(res, t)` (Ledger: the cover until it opens, tabs once out;
+  Ticket: rows once lit; PrintPage: lines once printed). scene.py, ch01-ch03 and the kit are unchanged.
+- `facts.py` **STAGE-3 BLOCK** (after stage 2's block, above the "later stages" line; the MODEL BLOCK and the stage-1 and
+  stage-2 blocks untouched: the first 1,172 lines are byte-identical to stage 2's; a copy in
+  `tools/long_film/L035/facts/stage3_block.py`; a name scan finds no name bound twice): dated short sources `SRC_20F99`,
+  `SRC_20F00`, `SRC_AR01`, `SRC_20F04` (filing dates asserted in the docstring), the chain's `TAG_1994` ... `TAG_2004`; 4A
+  `GDM_*` (`GDM_HI` phrases asserted inside `GDM_IN_ITS_WORDS`), `PROJ_*` (8 parts: 2 at the client site, 6 in India: a
+  picture), `SITE_S`, `INDIA_S`; 4B `OFF_*` (≈ 68%, 68.1% asserted in the 20-F's words), `NA_*` (82%: $99,203,989 of
+  $120,955,226 asserted), `UNIT_DISC4`; 4C `REV_*` (`REV_BARS` from `REVENUE_USD_M`, `REV94_NOTE_S` UNAUDITED, RESTATED
+  asserted), `PPL_*` (480 and 2,200 asserted in the prospectus sentence; `PPL_PITCH` 14 = the staff-dot pitch of 4C and 5D;
+  `PPL_GRID` 24 x 20 and 50 x 44); 4D `Y2K_S`, `Y2K_TIMING_S`, `Y2K_FIX_S`, `Y2K_TERM_S` ('YEAR 2000 CONVERSION PROJECTS',
+  asserted), `Y2K_CAL`; 4E `Y2K_ROWS`, `UNIT_Y2K`, `QUARTER_MARK`, `FADE_S`; 4F `OWN_*`, `NEXT_4`; 5A `ESOP_SENT` (asserted
+  in the docstring; ends with `ESOP_1994["words"]`), `OPT_*` (`OPT_BELOW_S` SUBSTANTIALLY BELOW MARKET, `OPT_VEST_TABS`,
+  `OPT_VEST_S`), `FOUNDERS_NE_*`; 5B `GAAP_*` (`GAAP_SENT` asserted; FROM FY1995 / QUARTERLY AUDITS · FROM FY1998), `QTR_TABS`;
+  5C `NAS_*` (`NAS_LETTER` asserted, contains `FIRST_US_LISTING_WORDS`; $70.38M, 2.07M ADS), `RNG_*` (low $37.375, high
+  $50.00 asserted), `P02_*`; 5D `FLAP_C` (1D's card C: APRIL 2000 · THE STAFF / ≈ 270 DOLLAR MILLIONAIRES / OPEN QUESTION C ·
+  ANSWERED), `FLAP_C_UNDER_S` THE STOCK OFFER PLAN, `MIL_*` (5,390 = 98 x 55 dots, 270 coral, ≈ 5% COMPUTED), `LET_*` (the
+  letter's two parts asserted as one passage; `LET_A_EX` the excerpt), `ATT_*`; 5E `OPT5_*` (≈ 99.3% COMPUTED), `GRID5_LIT`
+  99, `BRD_*` (six figures = `FOUNDERS_STILL_THERE_1999`; 'VOLUNTARILY EXCLUDED THEMSELVES' and the three plans asserted in
+  `FOUNDERS_EXCLUDED_WORDS`); 5F `BIL_*` ($121.0M -> $1,062.6M, the 20-F 2004's own pair, asserted; the $1 BILLION line),
+  `YRS_*` (23 tabs '81-'03), `UNIT_TAB5`, `BON_*` (the 20-F's words asserted), `NEXT_5`. `python3 films/L035_infosys/facts.py`:
+  every assert passes.
+- `script.json`: hero / typed of lines 50-78 rewritten to what is built (`tools/long_film/L035/heroes35_s3.py`: asserts id /
+  text / spoken / gap_after of all 99 lines against the frozen copy and that nothing else changes). `make_beats.py`:
+  **0 warnings**, 7:04.4. The voice files are untouched (md5 of `audio/words.json`, `timing.json`, `narration.m4a` as in
+  `voice_hash.txt`).
+- `photos.json`: P02 marked USED in 5C; recreations **R4** (chapter IV) and **R5** (chapter V); `credits.md` (draft) the
+  same. No photo searched or downloaded.
+
+### What chapter 4 contains (IV · THE MODEL, lines 50-62)
+
+- A (50-52) Infosys's 2004 sentence on a RECREATION page (INFOSYS 20-F · FILED 7 MAY 2004; RECREATION · ONLY THE PUBLISHED
+  WORDS), 'Global Delivery Model' highlighted and the coral tag INFOSYS'S TERM on "Global" (the term is shown on the page,
+  not typed: rule 5); a PROJECT card (ILLUSTRATION · NOT TO SCALE): a coral scissors line runs along its cuts on "Split",
+  its 4 x 2 parts come apart on "parts" ('divide projects into components' lit); on "client's" ALL EIGHT slide AT ONCE, the
+  left two to the CLIENT SITE card (lit on "client's"), six to the INDIA card (lit on "India"); 'at the client site' and
+  'in India' lit on their words; on "same" both cards ping together and 'simultaneously' is lit.
+- B (53-54) EACH DISC = 100%: IN INDIA · FY2004, a paper disc whose coral wedge lifts on "two": ≈ 68% / OF BILLED
+  PERSON-MONTHS (on "charged") / 68.1% · INFOSYS 20-F · 7 MAY 2004; NORTH AMERICA · FY1999 (on "North"), the wedge and 82%
+  on "eighty-two" / OF REVENUE / INFOSYS 20-F · 17 MAY 1999.
+- C (55-58) REVENUE · US$ · ONE SCALE (FY1994, FY1998: PROSPECTUS · 11 MAR 1999 / FY1999: 20-F · 17 MAY 1999): the camera
+  pushes in on the FY1994 bar: $9.5M lands on "nine" (UNAUDITED, RESTATED above it); pull back on "Four years later": the
+  FY1998 bar rises, $68M on "sixty-eight"; IT PROFESSIONALS (on "professionals") · NOT ALL STAFF · ONE DOT = ONE PERSON: the
+  FY1994 block of 480 dots prints and ≈ 480 lands on "four hundred", the FY1998 block of 2,200 on "two thousand"
+  (INFOSYS PROSPECTUS · 11 MAR 1999); the coral FY1999 bar rises, $121M on "hundred". Chain re-tagged 1994 on "ninety-four".
+- D (59) PART OF IT: TIMING on "timing"; Y2K (coral, Eczar 300) on "Y two K"; FIXING OLD SYSTEMS / BEFORE 2000 on "fixing";
+  'YEAR 2000 CONVERSION PROJECTS' / AS INFOSYS'S FILINGS NAME THE WORK; a GENERIC punched card (no characters; A GENERIC
+  PUNCHED CARD · ILLUSTRATION) punched hole by hole from "fixing" (34 holes); a tear-off calendar flips 1999 -> 2000 on
+  "new century". (No claim about how the Y2K problem worked: not in the research.)
+- E (60-61) Y2K WORK · SHARE OF EACH YEAR'S REVENUE, the tag EACH BAR = THAT YEAR'S REVENUE; two paper strips (100% each):
+  FY1998's coral slip set down and 23.3% on "quarter" with a coral pencil tick at 25% and 'a quarter' pencilled (INFOSYS
+  PROSPECTUS (NASDAQ) · 11 MAR 1999); FY2000's slip and 6.3% on "six" (INFOSYS 20-F · FY2000 · FILED 3 MAY 2000), a dashed
+  coral line from the first slip's end to the second's; 'helped, then faded' pencilled on "helped".
+- F (62) a paper disc cut into twelve slices (THE COMPANY on "idea" / ALL ITS SHARES · A PICTURE) whose slices move apart
+  on "owned"; WHO OWNED IT? on "who"; NEXT: V · THE SHARE on "clients" (held about 2.4 s); the coral arrow out LEFT at
+  E(62) − 0.05; Veil 0.30; then scene.py's turn (U4 printed with `PAYOFF[4]`, the fold down to J5). 4F holds 3.2 s.
+
+### What chapter 5 contains (V · THE SHARE, lines 63-78)
+
+- A (63-65) 1994 (coral) on "ninety-four"; the 1999 prospectus's sentence on a RECREATION clipping (INFOSYS PROSPECTUS
+  (NASDAQ) · 11 MAR 1999 / RECREATION · EXCERPT) with 'one of the first employee stock option plans in India' lit on "one";
+  a GENERIC option certificate (STOCK OPTION / FOR EMPLOYEES · SEP 1994 / GENERIC · AN EXAMPLE / PRICE PER SHARE): ₹100 lands
+  in its box on "hundred", SUBSTANTIALLY / BELOW MARKET (the prospectus's "substantially below the market price", re-worded
+  for rule 5) on "below", its five tabs YEAR 1 ... YEAR 5 tear away one by one from "vesting" (turning coral), FIVE-YEAR
+  VESTING on "five"; seven paper-doll founders stand to its right, lit on "founders"; on "not" a coral dashed border is
+  drawn round the certificate (the plan) and FOUNDERS NOT ELIGIBLE · 1999 PROSPECTUS · 11 MAR 1999 lights.
+- B (66-67) HOW IT REPORTED; a LEDGER (A LEDGER · ILLUSTRATION: grey rows, no numbers) closed, opens on "also"; FROM FY1995 on
+  "ninety-five"; US GAAP stamped on its left page on "accounting"; the prospectus's excerpt on a RECREATION page (PROSPECTUS ·
+  11 MAR 1999 / RECREATION · EXCERPT): 'U.S. GAAP reporting in fiscal 1995' lit on "accounting", 'one of the first public
+  Indian companies' on "one", 'quarterly audited Indian financial statements in fiscal 1998' on "quarter"; QUARTERLY AUDITS ·
+  FROM FY1998 on "ninety-eight"; index tabs Q1-Q4 slide out of the ledger, coral, on "every".
+- C (68-70) P02 tipped in with two brass tacks: NASDAQ MARKETSITE, NEW YORK / A LATER PHOTO / PHOTO: BFISHADOW · CC BY 2.0; a
+  listing ticket punched on "ninety-nine": NASDAQ · LISTED / 11 MAR 1999 / $34 PER ADS / 2 ADS = 1 SHARE (THEN) (chain
+  re-tagged 1999); the FY1999 20-F letter's sentence on a RECREATION page (INFOSYS 20-F · 17 MAY 1999 / RECREATION · ITS
+  LETTER), "the first India-registered company to be listed on a stock exchange in the United States" lit from "first" as
+  the voice reads it; $70.38M on "seventy" / RAISED · 2.07M ADS / INFOSYS 20-F · 17 MAY 1999; MARCH 1999 · ADS PRICE: a paper
+  ruler $30-$50, the coral dashed OFFER $34 line (on "ninety-nine"), the range slip set down on "never": HIGH $50.00, LOW
+  $37.375 (on "below"), wholly above the line.
+- D (71-73) ONE DOT = ONE PERSON: ≈ 5,390 staff dots (98 x 55 at 4C's pitch; OF ≈ 5,390 STAFF · 31 MAR 2000) printed on
+  arrival; on "two hundred" ≈ 270 coral dots light, scattered among them (≈ 270 IN CORAL · 11 APR 2000), the camera pushes in
+  among the dots, and the letter's second sentence prints in on its RECREATION page (LETTER TO THE SHAREHOLDERS · 11 APR 2000
+  / RECREATION · EXCERPT · 20-F · 3 MAY 2000: "Our stock offer plan … was and continues to be a huge success – / we have
+  around 270 dollar-equivalent millionaires in our workforce today …", 'around 270 dollar-equivalent millionaires' lit); pull
+  back on line 72: 1D's flap C (APRIL 2000 · THE STAFF / ≈ 270 DOLLAR MILLIONAIRES / OPEN QUESTION C · ANSWERED) lit and
+  ringed at E(71) + 0.05 (after the line: its front would repeat "270 dollar millionaires"), 'a huge success' lit on "huge",
+  the flap opens on "plan" (`open_to` 0.62 pi, the title stays readable): THE STOCK OFFER PLAN; 9.2% on "nine" / ATTRITION ·
+  FY2000 / THE SAME LETTER · 11 APR 2000. Chain re-tagged 2000 on "thousand".
+- E (74-75) OPTIONS OFFERED · MAR 2001; 9,767 OF 9,831 on "ninety-nine" / EMPLOYEES · ≈ 99.3% · COMPUTED / ANNUAL REPORT
+  2000-01 · FILED 4 MAY 2001; a 10 x 10 grid of paper SQUARES (ONE SQUARE = 1% OF EMPLOYEES: squares, not dots, so the dot
+  stays one person), 99 turn coral on "ninety-nine", a coral dashed border (the plans) drawn round it on "offered" (chain
+  re-tagged 2001 on "one"); six paper-doll founders stand outside it, lit on "founders": FOUNDERS ON THE BOARD on "board";
+  'VOLUNTARILY EXCLUDED THEMSELVES' (their words) / FROM THE 1994, 1998 AND 1999 PLANS / ANNUAL REPORT 2001 on "by" (5E holds
+  to E(75) + 0.25 so the quote reads ~1.1 s).
+- F (76-78) REVENUE · US$ · ONE SCALE: FY1999 $121.0M (4C's bar) and the coral FY2004 bar rising past a printed dashed
+  $1 BILLION line on "passed": $1,062.6M and PAST $1 BILLION on "billion", the line turning coral (INFOSYS 20-F · FY2004 ·
+  FILED 7 MAY 2004); 23 YEARS (COMPUTED) on "twenty-three" as 23 year tabs pull out (1981–2004 · ONE TAB = ONE YEAR); the
+  20-F's words on a RECREATION page (INFOSYS 20-F · 7 MAY 2004 / RECREATION · ITS WORDS: "… a one-time incentive payment to
+  employees on the company achieving one billion dollars in revenues …", the first phrase lit on "one-time"); ≈ $23 MILLION
+  / PROVIDED FOR IT / IN FY2004 on "twenty-three"; NEXT: VI · TODAY on "More" (held about 2.6 s); chain re-tagged 2004 on
+  "four"; the coral arrow out RIGHT at E(78) − 0.05; Veil 0.30; then scene.py's turn (U5 printed with `PAYOFF[5]`, the fold
+  down to J6 and the ch6 placeholder's 6A).
+
+### Checked (stage 3; final code, final timing)
+
+- `out/contact_ch04.jpg` (26 stills: one per line + the cut, the slide, the discs, the push-in and pull-back, the dots
+  printing, the punch, the calendar, the strips, the slices) and `out/contact_ch05.jpg` (34: + the tabs tearing, the border,
+  the ledger opening, the tabs, the ticket, the range slip, the dot push-in, the flap opening, the grid, the bars, the year
+  tabs, NEXT); 1080p sheets of every station (`scratchpad/L035/s4a.jpg`, `s5a.jpg`, `s5b.jpg`); crops at every figure that
+  lands in IV-V (`scratchpad/L035/lands45.jpg`: "?" until the word, then the figure; never an in-between value; years never
+  change beside a figure); the 3->4, 4->5 and 5->6 turns (`out/strips_turns_s3.jpg`, 6 frames each: payoffs printed, numerals
+  re-inked, the chain round the folds); the 720p drafts with the voice **`out/draft_ch04.mp4`** (200.0-256.5 s) and
+  **`out/draft_ch05.mp4`** (252.5-328.0 s), with frames pulled from them (`out/draft_ch04_frames.jpg`,
+  `out/draft_ch05_frames.jpg`).
+- `checks35.py films/L035_infosys 0 330 0.1`: **0 findings** (chapters 1-5 and the turns). `rule435.py films/L035_infosys
+  1 78`: only the accepted exceptions (line 11's name tags; the RECREATION pages of lines 27, 28, 36, 37, 42 and, new, 50,
+  63, 66, 69, 76, 77). `make_beats.py`: 0 warnings. `python3 films/L035_infosys/facts.py`: every assert passes.
+- Fixed after the passes: 4A's 2004 page wrapped to four lines and covered the INDIA card's title (page widened to 2,560);
+  INDIA's sub DEVELOPMENT CENTERS overlapped the title (dropped: the page says it); 4B's headings sat right under the
+  chain (all moved 40 px down); 4B's source line ran past the panel (short forms); 4C's push-in showed the end of the dots'
+  source at the frame edge and its bar sources sat in the 74-80 % band (sources moved to the top, the bar scale lowered to
+  6.5 px per $M, the push re-aimed); 4C's unit tag crowded ≈ 480 (moved up); 4F's label sat under the chain (disc moved
+  right); 5A's clipping was 19.6 px caps (66 px Gelasio on a wider page, two lines asserted); 5B's page header ran past the
+  page (PROSPECTUS · 11 MAR 1999); 5C's HIGH / LOW labels covered the ruler (the slip moved right: `RangeScale(slip_cx=)`; the
+  page narrowed to 1,240); 5D's unit tag covered the staff line, its page footer ran past the page, the push-in caught the
+  page's first letters (tag to its own row, footer shortened, push re-aimed); 5F's COMPUTED touched 23 YEARS; make_beats
+  flagged FROM FISCAL 1995 / 1998 and BY APRIL 2000 (now FROM FY1995 / FY1998 and APRIL 2000 · THE STAFF).
+
+### For stage 4, from stage 3
+
+- **Timing unchanged** (the voice is final). Chapter 6 starts at L(79) = 327.04 s; the 5->6 turn lands on J6 at L(79) − 0.45
+  and chapter 6's first key is due at L(79) + 0.45 .. 0.55 on 6A (x 27,000, y 21,000: row 6 travels LEFT, the dock is the
+  panel's TOP-LEFT corner). 5F's last key is E(78) − 0.15 = 324.09; the arrow out RIGHT at E(78) − 0.05.
+- **THE CHAIN's tags so far**: 1981 (1E) -> 1983 (2A) -> 1990 (2E) -> 1991 (3A) -> 1993 (3B) -> 1994 (4C) -> 1999 (5C) ->
+  2000 (5D) -> 2001 (5E) -> **2004 (5F)**. Spoken years left for VI: 2021 (line 79), 2026 (lines 80-83 / 89). Still seven
+  figures, never grown or split in IV-V (see "Done (stage 3)"); `ctx.chain_counts` / `ctx.chain_away` are empty.
+- **Callbacks now on screen**: (a) **OPEN QUESTION C is ANSWERED** in 5D (1D's flap C again, ring C, THE STOCK OFFER PLAN under
+  the flap) and 5E (the founders outside the grid); rings A and C are answered, **ring B is left for 6C** (3D's bundle and
+  flap B: `Flap(..., open_t=, under=[...], open_to=0.62 * math.pi)` so the title stays readable; `ShareBundle(...,
+  F.CERT_S, F.CERT_SUB_S)` with `tie_t` before the station's t_in); (b) **4C / 5D's staff dots** (`F.PPL_PITCH` 14, one dot =
+  one person) can return in VI for 3,28,594 employees only as 1B's field (pitch 2.9): say the unit and do not mix the two
+  pitches in one station; (c) **5F's bars** (`items.PaperBars`, $1 BILLION line) and **4C's bars** suit VI's revenue
+  ($20,158M would need a new scale: one bar per scale, say so on screen); (d) `TileGrid` (a 100-square grid), `SliceDisc`,
+  `PrintPage` (lines printing in on their words), `Ticket`, `RangeScale`, `OptionCert`, `Ledger` are reusable; (e) 5F's 23
+  year tabs (`TabStrip(labels=[""] * 23)`) and the 12 years to the issue suit lesson 2 (PATIENCE: line 92 "12 / 23 years");
+  (f) the 2004 GDM page (4A), the ESOP clipping (5A) and the governance page (5B) suit lessons 1 and 3 (share ownership; open
+  books) as small callbacks.
+- **LESSONS / LIMITS drafts** (stage 1's FILM BLOCK): `LESSONS[0]`, `[2]`, `[3]` repeat lines 91, 93, 94 word for word,
+  `LESSONS[1]` shares "years to the" with line 92, and `PAST_RETURNS` is line 97's text: re-word them in a STAGE-4 BLOCK
+  (never edit the FILM BLOCK) or show the words only where the rule allows; check with rule435 and make_beats.
+- **Rule-5 habits** (stage 3): make_beats compares each typed piece with the line's TEXT (digits count there: "FROM FISCAL
+  1995" was flagged; "FROM FY1995" passes), rule435 compares screen strings with the SPOKEN words (digits stripped). A
+  card's front can repeat the voice even when it is a callback (1D's flap C front "≈ 270 DOLLAR MILLIONAIRES" vs line 71):
+  light it after the line. Quotes stay on RECREATION pages (the accepted exception); short quotes as labels carry their
+  source (5E's 'VOLUNTARILY EXCLUDED THEMSELVES' · ANNUAL REPORT 2001).
+- **Pages**: a page header / footer must fit 0.82 × w at 66 px (≈ 41 px a character): use the short sources (`SRC_20F99`
+  ... with "FY1999 · FILED " removed, "PROSPECTUS · 11 MAR 1999"); `PrintPage(show={line: t})` keeps a line as a grey row until
+  its word.
+- **New sound cues** (all existing kinds): ProjectCard 'pencil' (the scissors line, 205.7) + 'tear' (the parts, 207.2) +
+  'slide' (all eight parts at once, 208.5); PaperDisc 'slide' (213.3, 218.6); PaperBars 'slide' per bar (224.0, 226.8, 236.0,
+  313.65); DotField 'ticks' (231.5, 232.6, the 5D print); PunchCard 'tick' x 34 (240.65-241.8: a card-punch chatter);
+  TearCalendar 'slide' (242.3); ShareStrip 'drop' (244.4, 246.2); SliceDisc 'slide' (251.85); OptionCert 'tear' x 5
+  (264.5-265.1); Loop (no sound); Ledger 'slide' (269.35) + 'pop' x 4 (276.2-276.6); InkStamp 'stamp' (US GAAP, 270.6);
+  Ticket 'tick' (the punch, 278.3) + 'pop'; RangeScale 'drop' (287.3); Flap 'pop' + 'slide' (295.1, 296.9); TileGrid 'ticks'
+  (303.8, dur 0.6); TabStrip 'slide' (315.4); PrintPage 'pencil' (the lines printing, 292.3). Good fits: scissors on card, a
+  card punch, wooden blocks for the bars, a rubber stamp, a ticket punch, paper slips set down; no cash register.
+- **What is left for stage 4** (unchanged by stage 3): chapter VI (`chapters/ch06.py`, lines 79-97: OPEN QUESTION B answered
+  with every caveat in the same station; the COPY flaps opened; P01; `F.DISCLAIMER` and `F.PAST_RETURNS` on screen; the
+  dated "today" figures), the finale (`chapters/finale.py`, lines 98-99, the right 40 % empty from 408.382 s), continuity
+  across I-VI (ch1-5 are final code; re-probe the 5->6 turn once ch06 exists), sound (stages 1-3's cue kinds) and an
+  optional score, the mix, Whisper on the mix (listen to 11 and 87), the full 1080p render with captions and its review,
+  the thumbnail (`thumb_t`), `credits.md` (R4 / R5 and P02 already listed), and the pipeline files (`tools/film_spec.py`).
+  Timing is unchanged, so `meta.json` needs no re-run of `make_meta35.py` unless stage 4 changes a title.
+- Speed: a 26-33-still contact sheet takes about 6-8 s; checks35 over 0-330 s about 3 s; the 720p drafts ran on 3 workers at
+  2.1-2.7 frames/s a worker (`scratchpad/L035/draft_ch04.log`, `draft_ch05.log`).
+
+### Unsure (stage 3)
+
+- **5E's six figures** follow the research's TRUE_SCALE note ("the six founders shown OUTSIDE the grid") and
+  `FOUNDERS_STILL_THERE_1999` (six founders remained in 1999, prospectus). The Annual Report 2001 sentence names no count
+  ("the executive directors who are also founders"), and Murthy's "Adieu, NSR" note (11 Apr 2000) suggests N. S. Raghavan had
+  retired by then, so the count on the board in 2001 may have been five. The figures carry no number; the owner may prefer
+  five, or no figures (only the label) in 5E.
+- **5A's seven figures** stand for "the founders" as a class ("Founders of the Company are not eligible", 1999 prospectus),
+  the film's established symbol; Ashok Arora had left by 1989 (second-hand), so in 1994 six founders were at the company.
+- **4A's project card** (8 parts: 2 to the client site, 6 to India) is an ILLUSTRATION · NOT TO SCALE; the split is a
+  picture of "some ... most", not a figure (the measured share, 68%, is 4B's).
+- **5D's coral dots** are scattered at random positions (seed 35): the count is true (≈ 270 of ≈ 5,390), the positions are a
+  picture. The letter's two dates differ (≈ 270 "today" on 11 Apr 2000; ≈ 5,390 employees at 31 Mar 2000): both dated.
+- **5D's letter** is shown as an EXCERPT ("Our stock offer plan … was and continues to be a huge success – we have around 270
+  dollar-equivalent millionaires in our workforce today …"): the cut drops "driven by a desire to share wealth with our
+  highly driven workforce" and the sentence's end ("our attrition rate, at 9.2% ... is among the lowest in the industry",
+  a self-description); 9.2% is shown as ATTRITION · FY2000 · THE SAME LETTER.
+- **5E uses squares, not dots** (ONE SQUARE = 1% OF EMPLOYEES) where the brief said "a 100-dot grid", so a dot stays one
+  person throughout the film.
+- **4D shows no mechanism of the Y2K problem** (two-digit years etc. are not in the research): only Y2K, 'YEAR 2000
+  CONVERSION PROJECTS', a generic punched card and the calendar turning to 2000.
+- `out/draft_ch01.mp4` .. `draft_ch03.mp4` are kept (stage 4 may delete them).
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **10.091 s**
@@ -533,8 +757,8 @@ felt on the way down (the camera now swings toward the fold).
 | 1 I The start | `chapters/ch01.py` | 1-17 | 0.40 | 77.92 | 77.5 s | 243 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II The wait | `chapters/ch02.py` | 18-34 | 80.72 | 140.03 | 59.3 s | 177 | row 2 (y 4,200), left | BUILT (stage 2) |
 | 3 III The issue | `chapters/ch03.py` | 35-49 | 142.82 | 200.63 | 57.8 s | 180 | row 3 (y 8,400), right | BUILT (stage 2) |
-| 4 IV The model | `chapters/ch04.py` | 50-62 | 203.43 | 252.87 | 49.4 s | 173 | row 4 (y 12,600), left | placeholder (stage 3) |
-| 5 V The share | `chapters/ch05.py` | 63-78 | 255.67 | 324.24 | 68.6 s | 220 | row 5 (y 16,800), right | placeholder (stage 3) |
+| 4 IV The model | `chapters/ch04.py` | 50-62 | 203.43 | 252.87 | 49.4 s | 173 | row 4 (y 12,600), left | BUILT (stage 3) |
+| 5 V The share | `chapters/ch05.py` | 63-78 | 255.67 | 324.24 | 68.6 s | 220 | row 5 (y 16,800), right | BUILT (stage 3) |
 | 6 VI Today | `chapters/ch06.py` | 79-97 | 327.04 | 405.18 | 78.1 s | 238 | row 6 (y 21,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 98-99 | 408.78 | 414.29 | 5.5 s + 10.09 s tail (end 424.38) | 21 | U6, then the lift-off to the whole floor | placeholder (stage 4) |
 
@@ -670,6 +894,9 @@ Items (items.py docstring): `FoldBoard`, `felt_tex`, `paper_tex`, `dot_tile`, `d
 `OfferEnvelope`, `TearCalendar`, `Lifebuoy`, `AppForm`, `BlockStack` (+ `block_rect(i)`), `PaperDisc` (+ `wedge_xy()`),
 `ShareBundle` (+ `stamp_xy()`), `LandPlot`, `ReceiptPad`, `FlipCard`; `Chain(counts=, away=)` and `Flap(open_to=)`;
 ch02's local `_Card` (a plain backing card) and ch03's local `_Building` live in their chapters.
+**Stage 3 added** `SlotCard`, `ProjectCard`, `PunchCard`, `PaperBars` (+ `top(i)`), `ShareStrip` (+ `slip_right()`),
+`SliceDisc`, `OptionCert` (+ `box()`), `Ledger`, `Ticket`, `RangeScale` (+ `y_of(v)`), `TileGrid` (+ `rect()`, `cell(i)`),
+`PrintPage` (`show={line: t}`) and `DotField(coral_idx=)`.
 
 ## Probing one chapter
 
@@ -700,7 +927,8 @@ appended by hand), `assemble_items35.py` (built items.py from `scratchpad/L035/i
 re-run once a later stage edits items.py), `merge_vc.py`, `word_mask35.py` (from L033 / L034, for stage 4). **Stage 2 added** `heroes35_s2.py` (hero / typed of lines 18-49;
 asserts the voice fields unchanged and nothing else touched) and `landcheck35.py PROJECT OUT.jpg t:x0,y0,x1,y1 ...` (1080p
 crops at the moments figures land: look for in-between values); both in `scratchpad/L035/tools/` and
-`tools/long_film/L035/`.
+`tools/long_film/L035/`. **Stage 3 added** `heroes35_s3.py` (hero / typed of lines 50-78; same asserts) and
+`facts/stage3_block.py` (a copy of the STAGE-3 BLOCK); both in `scratchpad/L035/tools` (or `facts`) and `tools/long_film/L035/`.
 
 ## Known quirks and traps
 
@@ -740,7 +968,9 @@ crops at the moments figures land: look for in-between values); both in `scratch
       accounts kept apart (3C), the bundle of 100 shares planted with flap B shut (3D); hero / typed of 18-49 (make_beats 0
       warnings); the 1->2, 2->3, 3->4 turns probed; contact sheets; 720p drafts with frames; checks35 0 findings (0-203.5 s);
       rule435 clean but for the accepted exceptions; R2 / R3 in photos.json and credits.md.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 50-78): OPEN QUESTION C answered (5D-5E), P02 in 5C.
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 50-78): OPEN QUESTION C answered (5D-5E), P02 in 5C; hero / typed
+      of 50-78 (make_beats 0 warnings); the 3->4, 4->5, 5->6 turns probed; contact sheets; 720p drafts with frames; checks35 0
+      findings (0-330 s); rule435 clean but for the accepted exceptions; R4 / R5 in photos.json and credits.md.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 79-97: OPEN QUESTION B answered with every caveat; the COPY flaps opened; P01),
       the finale (`chapters/finale.py`, lines 98-99, the right 40 % empty from 408.382 s), continuity, sound and an optional
       score, the mix, Whisper on the mix (listen to 11 and 87), the full 1080p render with captions and its review, the

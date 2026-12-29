@@ -15,7 +15,7 @@
   },
   {
    "id": "P02",
-   "what": "The Nasdaq MarketSite video wall, Times Square, New York (a later photo, not 1999; signage visible, nothing implying endorsement): PLANNED for V (line 68, the 11 Mar 1999 listing), labelled NASDAQ, NEW YORK · A LATER PHOTO",
+   "what": "The Nasdaq MarketSite video wall, Times Square, New York (a later photo, not 1999; signage visible, nothing implying endorsement): USED in 5C (lines 68-70, the 11 Mar 1999 listing), tipped in with two brass tacks, labelled NASDAQ MARKETSITE, NEW YORK / A LATER PHOTO / PHOTO: BFISHADOW · CC BY 2.0",
    "kind": "photo",
    "file": "P02_nasdaq_marketsite_wall.jpg",
    "asset": "nasdaq_marketsite_wall",
@@ -76,6 +76,16 @@
    "id": "R3",
    "what": "Chapter III's paper objects: a paper lifebuoy (a picture for Murthy's word 'lifeboat', not a claim), his words (Wharton talk, 20 May 2001: excerpt) and the 2026 20-F's sentence on liberalisation (excerpt, no government named) on RECREATION pages, a GENERIC share-application form (an example: no real form design), paper blocks of Rs 10 + Rs 85 on one scale, Business Today's words (9 Jan 2011) on a RECREATION clipping, a paper disc with a 13% wedge (Morgan Stanley, Business Today's account), Forbes India's account (2 Feb 2015, Nemish Shah) on a separate card, a bundle of 100 GENERIC share certificates (no company's design) stamped LISTED · JUN 1993 and tied with string, 1D's flap card B (still shut), a plot cut out of the card (about five acres, 1999 prospectus; not a survey), a generic cut-paper building",
    "where": "3A-3F (lines 35-49)"
+  },
+  {
+   "id": "R4",
+   "what": "Chapter IV's paper objects: Infosys's 2004 20-F sentence on the Global Delivery Model on a RECREATION page (quoted exactly); a GENERIC project card cut into eight parts that slide to a CLIENT SITE card and an INDIA card (an ILLUSTRATION, not to scale: no real project); two paper discs (≈ 68% of billed person-months in India, FY2004; 82% of revenue from North America, FY1999); paper bars on one scale (FY1994 $9.5M unaudited, restated; FY1998 $68M; FY1999 $121M); true-scale dot blocks of IT professionals (≈ 480 and ≈ 2,200, one dot per person, the prospectus's 'approximately'); a GENERIC punched card (no characters) and a tear-off calendar 1999 -> 2000; two paper strips of 100% with coral slips (Y2K 23.3% of FY1998 revenue, 6.3% of FY2000); a paper disc cut into slices (a picture of a company's shares, no figure)",
+   "where": "4A-4F (lines 50-62)"
+  },
+  {
+   "id": "R5",
+   "what": "Chapter V's paper objects: the 1999 prospectus's words on the ESOP and on US GAAP / quarterly audits, the FY1999 20-F letter's sentence on the US listing, Infosys's letter of 11 Apr 2000 (an excerpt: 'a huge success', 'around 270 dollar-equivalent millionaires') and the FY2004 20-F's words on the one-time incentive, each on a RECREATION page quoting only published words; a GENERIC option certificate (no real design) with five vesting tabs; seven and six identical paper-doll founders (never portraits); a GENERIC ledger (grey rows, no real numbers) stamped US GAAP with Q1-Q4 tabs; a paper listing ticket punched 11 MAR 1999; a price ruler with the $34 offer line and the March 1999 range slip (low $37.375, high $50.00); a true-scale dot field (≈ 5,390 staff, ≈ 270 coral, scattered: their positions are a picture); a 10 x 10 grid of squares (99 lit = 9,767 of 9,831); paper bars on one scale with a printed $1 BILLION line (FY1999 $121.0M, FY2004 $1,062.6M) and 23 year tabs",
+   "where": "5A-5F (lines 63-78)"
   }
  ]
 }

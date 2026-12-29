@@ -37,3 +37,8 @@ Stage 2 (29 Dec 2026):
   landcheck35.py       python3 landcheck35.py PROJECT OUT.jpg t:x0,y0,x1,y1 ...  1080p crops (fractions of the frame) at the
                        moments figures land: look for in-between values
   facts/stage2_block.py  a copy of facts.py's STAGE-2 BLOCK (appended by hand above the "later stages" line)
+
+Stage 3 (29 Dec 2026):
+  heroes35_s3.py       hero / typed of lines 50-78 (chapters 4-5 as built); asserts text / spoken / gap of all 99 lines
+                       unchanged against script_voiced.json and nothing else touched; then run make_beats.py
+  facts/stage3_block.py  a copy of facts.py's STAGE-3 BLOCK (appended by hand above the "later stages" line)
