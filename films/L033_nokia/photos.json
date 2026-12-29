@@ -15,7 +15,7 @@
   },
   {
    "id": "P02",
-   "what": "Steve Jobs on stage talking about the iPhone (Tom Coates; date of the photo not claimed): planned for 3F (line 44, the iPhone announcement), labelled STEVE JOBS TALKS ABOUT THE IPHONE",
+   "what": "Steve Jobs on stage talking about the iPhone (Tom Coates; date of the photo not claimed): 3F (line 44, the iPhone announcement), labelled STEVE JOBS TALKS ABOUT THE IPHONE · PHOTO: TOM COATES · CC BY 2.0 (no number or mark over the face)",
    "kind": "photo",
    "file": "P02_steve_jobs_iphone_keynote.jpg",
    "asset": "steve_jobs_iphone_keynote",
@@ -76,6 +76,21 @@
    "id": "R3",
    "what": "The IN THIS FILM plank tags and the sketch of the river's six reaches (1C), the WOOD -> PULP picture (1D), the company and business planks (1E): illustrations drawn in code; every word on them is the film's own label or a name from Nokia's 20-F 2014",
    "where": "chapter 1 (lines 9-17)"
+  },
+  {
+   "id": "R4",
+   "what": "Chapter 2 drawings (illustrations made in code): the TELECOMS plank with a generic lattice mast and a generic candybar phone; a plain name plank (JORMA OLLILA, role and dates only, no portrait); the nine sold-business planks (the 20-F 2014's list) sprayed SOLD and pushed into the water; KEPT sprayed on TELECOMS; a stencil plate through which NO. 1 is sprayed; ten generic phones lit as a share (19% -> 32%, Nokia's own estimates); net sales as log booms (ONE LOG = EUR 1 BILLION); 100 log ends standing for Finland's GDP (ETLA's 1% -> 4%); a tally stick with one notch cut and one pencilled",
+   "where": "chapter 2 (lines 22-31)"
+  },
+  {
+   "id": "R5",
+   "what": "A printed page of Knowledge@Wharton's article of 23 Aug 2007 (3A): a RECREATION typeset in code quoting ONLY published words: the article's title as the research records it ('How Did Nokia Succeed in the Indian Mobile Market ...', shortened with an ellipsis) and the sentence 'The Nokia 1100, the first made-for-India phone'; the rest is grey rows; labelled RECREATION · PUBLISHED WORDS ONLY; no logo or masthead",
+   "where": "chapter 3 (lines 32-35)"
+  },
+  {
+   "id": "R6",
+   "what": "Chapter 3 drawings (illustrations made in code): a GENERIC candybar phone with a torch beam (not the real Nokia 1100: labelled A GENERIC DRAWING, NOT THE REAL PHONE); Guinness World Records' record title and figure set in plain type (attributed, no logo or certificate); 'THE PENNY' sprayed through a stencil plate; 23 week blocks (PTI's 23 weeks); ten generic phones lit 5.8 (Wharton's 58%); 25 wooden crates (ONE CRATE = 1 MILLION HANDSETS); ten generic smartphones lit 5 (Nokia's 'approximately 50%' of smartphones); a line of Nokia's share estimates 1997-2007 with the Q4 2007 point (40%), dashed where the research has no estimate; the 2007 sales as five rows of logs (ONE LOG = EUR 100 MILLION); a generic keypad phone beside a generic touch-screen slab (no real model, no screen content)",
+   "where": "chapter 3 (lines 32-44)"
   }
  ]
 }

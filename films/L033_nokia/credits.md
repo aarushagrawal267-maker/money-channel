@@ -8,7 +8,7 @@ advice. Not affiliated with Nokia, HMD, Microsoft or Apple.
 | Id | What | Author | Licence | Source | Where |
 |---|---|---|---|---|---|
 | P01 | "Old Nokia Phones": two old Nokia keypad phones held in a hand | Abdulla Al Muhairi | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) | https://www.flickr.com/photos/57866029@N00/26660354065 | 1B (lines 5-8) |
-| P02 | "Steve Jobs talks about the iPhone" | Tom Coates | CC BY 2.0 | https://www.flickr.com/photos/12037949715@N01/2197013436 | planned 3F (line 44) |
+| P02 | "Steve Jobs talks about the iPhone" | Tom Coates | CC BY 2.0 | https://www.flickr.com/photos/12037949715@N01/2197013436 | 3F (line 44) |
 | P03 | "Stephen Elop, executive vice president, Microsoft Devices Group, with his Lumia 640 XL" (2015; cropped) | pestoverde (Maurizio Pesce) | CC BY 2.0 | https://www.flickr.com/photos/30364433@N05/16950101379 | planned 4D (lines 51-53) |
 | P04 | "Nokia Phone": a Nokia Lumia on a Microsoft-branded desk | Matty Ring | CC BY 2.0 | https://www.flickr.com/photos/20711542@N02/13744797544 | planned 5B (lines 67-70) |
 
@@ -18,7 +18,12 @@ advice. Not affiliated with Nokia, HMD, Microsoft or Apple.
 - R1 the study page (1B): only published words (Vuori & Huy, Administrative Science Quarterly, 2016), labelled RECREATION.
 - R2 generic candybar phones and a generic network sketch (no real model, no real screen); the logs are the unit.
 - R3 the plank tags, the river sketch, the WOOD -> PULP picture, the company and business planks (1C-1E).
-- Later stages: the memo page (Engadget's text, 8 Feb 2011), the Knowledge@Wharton page, and their own drawings.
+- R4 chapter 2 drawings: the TELECOMS plank, mast and phone, a plain name plank (no portrait), the nine sold planks and
+  their SOLD sprays, the NO. 1 stencil, the share phones, the sales log booms, 100 log ends (Finland's GDP), the tally stick.
+- R5 the Knowledge@Wharton page (3A, 23 Aug 2007): only published words, labelled RECREATION.
+- R6 chapter 3 drawings: a generic phone with a torch beam, Guinness's record title in plain type, 'THE PENNY' stencil,
+  23 week blocks, 25 crates, generic smartphones, the share line, the sales log rows, a generic keypad phone and slab.
+- Later stages: the memo page (Engadget's text, 8 Feb 2011) and their own drawings.
 
 ## Fonts (fonts/LICENSES.txt)
 

@@ -87,7 +87,9 @@ The camera conventions, `ctx`, and the rules are in STATE.md ("How a chapter is 
 - **1F** (18-21) 1982 · CAR PHONE · NMT; 1 JULY 1991 · FIRST GSM CALL (a generic network sketch); REMEMBER THIS NETWORK ·
   CHAPTER VI; NEXT: THE GREAT SELL-OFF; the violet arrow out right.
 
-### II SELL THE PAST (reach 2, lines 22-31; travelled LEFT: 2A at x = 27,000) — PLAN (stage 2)
+### II SELL THE PAST (reach 2, lines 22-31; travelled LEFT: 2A at x = 27,000) — BUILT (stage 2): see chapters/ch02.py's
+docstring and STATE.md "What chapter 2 contains" (the plan below, kept for reference, was refined: 2B's planks sink within
+about 2 s; 2F is THE PAST -> PAID FOR -> THE FUTURE beside a tally stick, the plant for line 87)
 - **2A** (22-23) EARLY 1990s · TELECOMS AS THE CORE BUSINESS (20-F 2014's words, paraphrased); JORMA OLLILA · CEO FROM 1992
   (role and date only; no photo with a clean licence is available: plain type, a name plank).
 - **2B** (24-26) **THE SELL-OFF**: 1E's five-business idea returns as nine planks stencilled PAPER · PERSONAL COMPUTERS ·
@@ -102,7 +104,8 @@ The camera conventions, `ctx`, and the rules are in STATE.md ("How a chapter is 
 - **2F** (31) "sold its past to pay for its future": the planks of 2B far downstream / a ledger line PAST -> FUTURE; the
   violet arrow out LEFT. (Callback for line 87 and the finale: "Twice.")
 
-### III FOUR IN TEN (reach 3, lines 32-44; RIGHT) — PLAN (stage 2), INDIA FIRST
+### III FOUR IN TEN (reach 3, lines 32-44; RIGHT) — BUILT (stage 2), INDIA FIRST: see chapters/ch03.py's docstring and
+STATE.md "What chapter 3 contains" (refined: 3C's handsets are 25 crates; 3E shows the sales as five rows of 1A's logs)
 - **3A** (32-35) THE NOKIA 1100 · LAUNCHED 2003 (text on screen only: the voice never says "1100", see STATE.md "lint"): a
   GENERIC candybar drawing (no copy of the real model: no Nokia keypad layout or screen) or a credited photo if one can be
   fetched (Commons CC BY-SA 4.0 lead in the research PHOTOS; give it CC BY-SA credit); Knowledge@Wharton's page

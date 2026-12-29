@@ -181,80 +181,80 @@
      "id": 22,
      "text": "In the early 1990s, Nokia decided to make telecoms its core business.",
      "spoken": "In the early nineteen nineties, Nokia decided to make telecoms its core business.",
-     "hero": "PLAN: 2A: EARLY 1990s · TELECOMS: THE CORE BUSINESS",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2A: EARLY 1990s lands on 'nineteen nineties'; the TELECOMS plank lit on 'telecoms' (a generic mast and phone, violet link); a violet loop and THE CORE BUSINESS on 'core business'",
+     "typed": "EARLY 1990s · TELECOMS · THE CORE BUSINESS · 'A STRATEGIC DECISION' · NOKIA 20-F 2014",
      "gap_after": 0.45
     },
     {
      "id": 23,
      "text": "Jorma Ollila, who had run its mobile phone unit, became chief executive in 1992.",
      "spoken": "Jorma Ollila, who had run its mobile phone unit, became chief executive in nineteen ninety-two.",
-     "hero": "PLAN: 2A: JORMA OLLILA · CEO FROM 1992 (a name plank; role and date only)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2A: the plain name plank JORMA OLLILA lit on his name (role and date only, no portrait); CEO FROM 1992 (violet) lands on 'nineteen ninety-two'",
+     "typed": "JORMA OLLILA · PRESIDENT · NOKIA MOBILE PHONES · 1990-1992 · CEO FROM 1992 · NOKIA ANNUAL REPORT (20-F) 2001",
      "gap_after": 0.6
     },
     {
      "id": 24,
      "text": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
      "spoken": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
-     "hero": "PLAN: 2B: nine planks PAPER · PERSONAL COMPUTERS · RUBBER · FOOTWEAR ... sprayed SOLD on their words",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2B: THE SELL-OFF: nine planks laid out; PAPER, PERSONAL COMPUTERS, RUBBER, FOOTWEAR lit and SOLD sprayed violet on each word",
+     "typed": "THE SELL-OFF · DIVESTED ????-???? · PAPER · PERSONAL COMPUTERS · RUBBER · FOOTWEAR · SOLD · TELECOMS · NOKIA ANNUAL REPORT (20-F) 2014 · NINE BUSINESSES",
      "gap_after": 0.2
     },
     {
      "id": 25,
      "text": "chemicals, power plants, cables, aluminium and televisions.",
      "spoken": "chemicals, power plants, cables, aluminium and televisions.",
-     "hero": "PLAN: 2B: CHEMICALS · POWER PLANT · CABLE · ALUMINIUM · TELEVISION sprayed SOLD",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2B: CHEMICALS, POWER PLANT, CABLE, ALUMINIUM, TELEVISION lit and SOLD sprayed on each word",
+     "typed": "CHEMICALS · POWER PLANT · CABLE · ALUMINIUM · TELEVISION · SOLD",
      "gap_after": 0.5
     },
     {
      "id": 26,
      "text": "By 1996, almost all of it was gone. Even the rubber boots.",
      "spoken": "By nineteen ninety-six, almost all of it was gone. Even the rubber boots.",
-     "hero": "PLAN: 2B: the planks pushed off into the water, drifting away; DIVESTED 1989-1996; the RUBBER / FOOTWEAR plank last",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2B: DIVESTED 1989-1996 lands on 'nineteen ninety-six'; seven planks pushed off the raft's downstream end on 'almost all of it was gone' and drift away sinking; KEPT sprayed on TELECOMS; RUBBER and FOOTWEAR pushed off last on 'rubber boots'",
+     "typed": "DIVESTED 1989-1996 · KEPT",
      "gap_after": 0.8
     },
     {
      "id": 27,
      "text": "In 1997, Nokia sold 19% of the world's mobile phones, by its own estimate.",
      "spoken": "In nineteen ninety-seven, Nokia sold nineteen percent of the world's mobile phones, by its own estimate.",
-     "hero": "PLAN: 2C: 19% (1997) · NOKIA'S OWN ESTIMATE (ten phones, about two lit)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2C: 1997 lands; ten generic phones, 1.9 lit on 'nineteen percent'; 19% (violet)",
+     "typed": "1997 · 19% · OF ALL MOBILE PHONES SOLD · NOKIA'S OWN ESTIMATE · NOKIA ANNUAL REPORT (20-F) 2001",
      "gap_after": 0.45
     },
     {
      "id": 28,
      "text": "By 1998, it was the world leader in mobile phones.",
      "spoken": "By nineteen ninety-eight, it was the world leader in mobile phones.",
-     "hero": "PLAN: 2C: 1998 · WORLD LEADER IN MOBILE PHONES",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2C: 1998 lands; NO. 1 sprayed violet through a stencil plate on 'world leader'",
+     "typed": "1998 · NO. 1 · WORLD LEADER · MOBILE PHONES · 'A POSITION NOKIA HAS HELD SINCE 1998' · NOKIA ANNUAL REPORT (20-F) 2008",
      "gap_after": 0.6
     },
     {
      "id": 29,
      "text": "By 2000, its share was about 32%, and its yearly sales had more than tripled, to €30.4 billion.",
      "spoken": "By two thousand, its share was about thirty-two percent, and its yearly sales had more than tripled, to thirty point four billion euros.",
-     "hero": "PLAN: 2C/2D: ≈ 32% (2000); NET SALES €8.8B (1997) vs €30.4B (2000) in logs (ONE LOG = €1 BILLION)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2D: 2000 lands; the phone row lit to 1.9 lights on to 3.2 and ≈ 32% (violet) on 'thirty-two'; net sales on one scale (ONE LOG = €1 BILLION): 1997 8.8 logs, the 2000 boom grows from 'yearly sales'; MORE THAN 3× on 'tripled'; €30.4B (violet) on 'thirty point four'",
+     "typed": "SHARE OF ALL PHONES · 1997: 19% · ≈ 32% · 2000 · NOKIA'S OWN ESTIMATE · NET SALES · ONE LOG = €1 BILLION · €8.8B · €30.4B · MORE THAN 3× · COMPUTED · 30.4 ÷ 8.8 · EUROS OF EACH YEAR · NOT ADJUSTED FOR INFLATION · NOKIA ANNUAL REPORT (20-F) 2001",
      "gap_after": 0.6
     },
     {
      "id": 30,
      "text": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about 4%.",
      "spoken": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about four percent.",
-     "hero": "PLAN: 2E: FINLAND · NOKIA'S SHARE OF GDP 1% (1995) TO ≈ 4% (2000) · ETLA",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2E: FINLAND: a tally board of 100 log ends (Finland's GDP); one painted violet on 'Nokia's', three more on 'quadrupled'; ≈ 4% (violet) on 'four'",
+     "typed": "FINLAND · NOKIA'S PART OF GDP · 1995: 1% · ≈ 4% · 2000 · 4× THE 1995 SHARE · 100 LOG ENDS = FINLAND'S WHOLE GDP · ONE = 1% · ETLA (FINNISH ECONOMIC RESEARCH) · 2010",
      "gap_after": 0.4
     },
     {
      "id": 31,
      "text": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
      "spoken": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
-     "hero": "PLAN: 2F: PAST -> FUTURE; the violet arrow out left",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "2F: THE PAST (nine small sold planks) -> PAID FOR (violet arrow) -> THE FUTURE (TELECOMS, mast and phone); the tally stick's first notch cut violet on 'sold', the second only pencilled with '?' on 'again' (the plant for line 87); the arrow out left; then scene.py's turn: U2 stencilled, the bend down to J3",
+     "typed": "THE PAST · 9 BUSINESSES · 1989-1996 · PAID FOR · THE FUTURE · TELECOMS · THE SELL-OFFS · 1ST · ? · ONE DAY · (U2) II · SELL THE PAST · SOLD: PAPER, PCs, RUBBER, TVs · KEPT: TELECOMS · 1998: WORLD NO. 1 IN MOBILE PHONES",
      "gap_after": 2.8
     }
    ]
@@ -266,104 +266,104 @@
      "id": 32,
      "text": "In 2003, Nokia launched a simple phone with a torch built in.",
      "spoken": "In two thousand three, Nokia launched a simple phone with a torch built in.",
-     "hero": "PLAN: 3A: NOKIA 1100 · LAUNCHED 2003 (screen only); a generic candybar with a torch beam",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3A: 2003 lands; NOKIA 1100 (on screen only) on 'simple phone'; a generic candybar whose torch beam switches on on 'torch'",
+     "typed": "2003 · NOKIA 1100 · A GENERIC DRAWING · NOT THE REAL PHONE",
      "gap_after": 0.45
     },
     {
      "id": 33,
      "text": "Knowledge@Wharton called it “the first made-for-India phone.”",
      "spoken": "Knowledge at Wharton called it the first made-for-India phone.",
-     "hero": "PLAN: 3A: Knowledge@Wharton's page (RECREATION, 23 AUG 2007), the phrase highlighted",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3A: the Knowledge@Wharton page (RECREATION): 'The Nokia 1100, the first made-for-India phone' highlighted from 'first'",
+     "typed": "KNOWLEDGE@WHARTON · 23 AUG 2007 · RECREATION · PUBLISHED WORDS ONLY",
      "gap_after": 0.5
     },
     {
      "id": 34,
      "text": "Guinness World Records calls it the biggest-selling mobile phone: more than 250 million shipped.",
      "spoken": "Guinness World Records calls it the biggest-selling mobile phone: more than two hundred fifty million shipped.",
-     "hero": "PLAN: 3A: GUINNESS WORLD RECORDS · BIGGEST-SELLING MOBILE PHONE · MORE THAN 250 MILLION UNITS",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3A: THE GUINNESS RECORD (violet tag) on 'Guinness'; BIGGEST-SELLING / MOBILE PHONE lit; 250 (violet) lands on 'two hundred'",
+     "typed": "THE GUINNESS RECORD · BIGGEST-SELLING · MOBILE PHONE · MORE THAN · 250 · MILLION · UNITS SHIPPED · GUINNESS'S OWN FIGURE",
      "gap_after": 0.4
     },
     {
      "id": 35,
      "text": "Its developers had a nickname for it: The Penny.",
      "spoken": "Its developers had a nickname for it: The Penny.",
-     "hero": "PLAN: 3A: 'THE PENNY' stencilled violet",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3A: 'THE PENNY' sprayed violet through its stencil plate on 'The Penny'",
+     "typed": "'THE PENNY' · WHAT ITS DEVELOPERS CALLED IT",
      "gap_after": 0.8
     },
     {
      "id": 36,
      "text": "In January 2006, Nokia's new factory at Sriperumbudur, near Chennai, started production.",
      "spoken": "In January two thousand six, Nokia's new factory at Shree-perum-budur, near Chennai, started production.",
-     "hero": "PLAN: 3B: SRIPERUMBUDUR, NEAR CHENNAI · PRODUCTION FROM 2 JAN 2006 · NOKIA'S 10TH FACTORY · PTI",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3B: 2 JAN 2006 lands on 'two thousand six'; SRIPERUMBUDUR / NEAR CHENNAI · INDIA lit on their words; NOKIA'S 10TH FACTORY",
+     "typed": "PRODUCTION FROM · 2 JAN 2006 · PTI · 11 MAR 2006 · SRIPERUMBUDUR · NEAR CHENNAI · INDIA · NOKIA'S 10TH FACTORY WORLDWIDE",
      "gap_after": 0.4
     },
     {
      "id": 37,
      "text": "It had been built in 23 weeks.",
      "spoken": "It had been built in twenty-three weeks.",
-     "hero": "PLAN: 3B: BUILT IN 23 WEEKS (23 week-blocks fill)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3B: 23 week blocks fill one by one; 23 (violet) lands on 'twenty-three'",
+     "typed": "BUILT IN · 23 · WEEKS · 'A RECORD PERIOD OF 23 WEEKS' · ONE BLOCK = ONE WEEK OF BUILDING",
      "gap_after": 0.6
     },
     {
      "id": 38,
      "text": "By 2007, Nokia had 58% of India's mobile phone market, Wharton reported.",
      "spoken": "By two thousand seven, Nokia had fifty-eight percent of India's mobile phone market, Wharton reported.",
-     "hero": "PLAN: 3C: INDIA · 58% · KNOWLEDGE@WHARTON, AUG 2007 (ten phones, 5.8 lit)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3C: ten generic phones, 5.8 lit on 'fifty-eight'; 58% (violet)",
+     "typed": "INDIA · 2007 · 58% · SHARE OF INDIA'S · PHONE MARKET · KNOWLEDGE@WHARTON · AUG 2007 · BOTH FIGURES",
      "gap_after": 0.4
     },
     {
      "id": 39,
      "text": "And the Chennai plant had made more than 25 million handsets.",
      "spoken": "And the Chennai plant had made more than twenty-five million handsets.",
-     "hero": "PLAN: 3C: CHENNAI · 25 MILLION+ HANDSETS (BY AUG 2007)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3C: 25 crates stamped one by one to land on 'million'; 25 (violet) on 'twenty-five'",
+     "typed": "CHENNAI PLANT · 25 · MILLION+ · HANDSETS MADE · BY AUG 2007 · ONE CRATE = 1 MILLION HANDSETS",
      "gap_after": 0.7
     },
     {
      "id": 40,
      "text": "Worldwide that year, Nokia shipped 437 million phones, about 1.2 million a day.",
      "spoken": "Worldwide that year, Nokia shipped four hundred thirty-seven million phones, about one point two million a day.",
-     "hero": "PLAN: 3D: 2007 · 437 MILLION · ≈ 1.2 MILLION A DAY",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3D: 437 (violet) lands on 'four hundred'; ≈ 1.2 MILLION on 'one point two'; the share line with its Q4 2007 point (40%)",
+     "typed": "2007 · WORLDWIDE · 437 · MILLION PHONES SHIPPED · ≈ 1.2 MILLION · PHONES PER DAY · COMPUTED (÷ 365) · NOKIA ANNUAL REPORT (20-F) 2007 · SHARE OF ALL PHONES · NOKIA'S ESTIMATES · 40% · Q4 2007 · DASHED: NO ESTIMATE FOR 1998-99",
      "gap_after": 0.45
     },
     {
      "id": 41,
      "text": "It also sold about half of all the world's smartphones.",
      "spoken": "It also sold about half of all the world's smartphones.",
-     "hero": "PLAN: 3D: ≈ 50% OF SMARTPHONES · NOKIA'S OWN ESTIMATE; the share line to 40% in Q4 2007",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3D: ten generic smartphones, five lit on 'half'; ≈ 50% (violet) OF SMARTPHONES",
+     "typed": "≈ 50% · OF SMARTPHONES · 2007 · NOKIA'S OWN ESTIMATE · 20-F 2007",
      "gap_after": 0.6
     },
     {
      "id": 42,
      "text": "That €7.58 billion profit came from €37.7 billion of sales: about one euro in every five.",
      "spoken": "That seven point five eight billion euro profit came from thirty-seven point seven billion euros of sales: about one euro in every five.",
-     "hero": "PLAN: 3E: €7.58B FROM €37.7B · ABOUT 1 IN 5 (the 1A profit boom returns small)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3E: 1A's profit boom at the same unit; the 2007 sales as five rows of logs filling from 'came from'; €37.7B on 'thirty-seven point seven'; the profit row looped and painted violet, ≈ 1 EURO IN 5 on 'one euro'",
+     "typed": "2007 · THE PHONE UNIT · ONE LOG = €100 MILLION · €7.58B PROFIT · €37.7B · OF SALES · ALL FIVE ROWS · ≈ 1 EURO IN 5 · 20.1% · COMPUTED · THE TOP ROW · DEVICES & SERVICES · NOKIA 20-F 2008",
      "gap_after": 0.6
     },
     {
      "id": 43,
      "text": "At the end of 2007, all of Nokia's shares together were worth about €100 billion.",
      "spoken": "At the end of two thousand seven, all of Nokia's shares together were worth about a hundred billion euros.",
-     "hero": "PLAN: 3E: MARKET VALUE ≈ €102 BILLION · END 2007 · CALCULATED FROM NOKIA'S ANNUAL REPORTS",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3E: ≈ €102 BILLION (violet) lands on 'hundred billion'",
+     "typed": "MARKET VALUE · END 2007 · ≈ €102 BILLION · CALCULATED FROM NOKIA'S ANNUAL REPORTS (SHARES × PRICE)",
      "gap_after": 0.8
     },
     {
      "id": 44,
      "text": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
      "spoken": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
-     "hero": "PLAN: 3F: 9 JAN 2007 · SAN FRANCISCO · APPLE ANNOUNCES THE IPHONE; P02 (Tom Coates, CC BY 2.0); a generic touchscreen slab; the arrow out right",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "3F: 9 JAN 2007 lands on 'January'; P02 (Steve Jobs, Tom Coates, CC BY 2.0); a generic keypad phone and a generic touch-screen slab, the slab ringed violet on 'no keyboard'; the arrow out right; then scene.py's turn: U3, the bend down to J4",
+     "typed": "9 JAN 2007 · SAN FRANCISCO · APPLE ANNOUNCES THE IPHONE · APPLE NEWSROOM · STEVE JOBS TALKS ABOUT THE IPHONE · PHOTO: TOM COATES · CC BY 2.0 · KEYPAD · TOUCH SCREEN · GENERIC DRAWINGS · NO REAL MODEL · (U3) III · FOUR IN TEN · 437 MILLION PHONES · 58% OF INDIA'S MARKET · 2007 PHONE PROFIT: €7.58 BILLION",
      "gap_after": 2.8
     }
    ]
