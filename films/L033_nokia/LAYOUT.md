@@ -126,7 +126,9 @@ STATE.md "What chapter 3 contains" (refined: 3C's handsets are 25 crates; 3E sho
   iPhone, Tom Coates, CC BY 2.0; no date claimed on the photo); a GENERIC touchscreen slab drawing beside 1A's candybar
   (no copy of the iPhone's screen); the violet arrow out RIGHT.
 
-### IV THE FALL (reach 4, lines 45-65; LEFT) — PLAN (stage 3) — pays off OPEN QUESTION A
+### IV THE FALL (reach 4, lines 45-65; LEFT) — BUILT (stage 3): see chapters/ch04.py's docstring and STATE.md "What
+chapter 4 contains" (refined: 4A has a conveyor at the true 2008 rate and a month strip; 4C draws river gauge staffs; 4F
+shows six panels; the market-value comparison was left out; OPEN QUESTION A paid in 4E). The plan, kept for reference:
 - **4A** (45-46) 2008 · 468 MILLION · ≈ 15 EVERY SECOND (the fact lands at once; a decorative pulse of 15 dots a second is
   allowed); PHONES SHIPPED A YEAR 2001-2012 (`F.UNITS_SERIES`) as stacks of logs on one scale (ONE LOG = 10 MILLION PHONES:
   14 ... 46.8 ... 33.6 logs), 2008 the tallest, the years after it drawn as they come; 22 OCT 2008 · FIRST ANDROID PHONE ON
@@ -147,7 +149,9 @@ STATE.md "What chapter 3 contains" (refined: 3C's handsets are 25 crates; 3E sho
   (€28.60 Q4 2007 HIGH -> €1.33 Q3 2012 LOW) and MARKET VALUE ≈ €102B (END 2007) vs ≈ €10.9B (END 2012) on one scale
   (`F.MV_2007_S`, `F.MV_2012_S`, `F.CALC_MV`; screen only); line 65 the arrow out LEFT.
 
-### V THE SALE (reach 5, lines 66-76; RIGHT) — PLAN (stage 3)
+### V THE SALE (reach 5, lines 66-76; RIGHT) — BUILT (stage 3): see chapters/ch05.py's docstring and STATE.md "What
+chapter 5 contains" (refined: 5B = lines 67-69, 5C = line 70 with P04, 5D Chennai, 5E Microsoft's figures, 5F line 76).
+The plan, kept for reference:
 - **5A** (66) AUG 2013 · €1.7B · SIEMENS' HALF OF NOKIA SIEMENS NETWORKS (the networks raft is KEPT: a violet KEPT stencil).
 - **5B** (67-70) 3 SEP 2013 · MICROSOFT: 1A's price booms return (37.9 + 16.5 logs, the same unit) €3.79B BUSINESS + €1.65B
   10-YEAR PATENT LICENCE = €5.44B; ≈ 32,000 PEOPLE; **P04** (a Nokia Lumia on a Microsoft desk, Matty Ring, CC BY 2.0);
@@ -201,8 +205,8 @@ rows `F.DISCLAIMER` (two rows, about 28 px caps) bottom-left inside the left 54 
 |---|---|---|---|
 | P01 | nokia_classic_phones.jpg (two old Nokia keypad phones in a hand; Abdulla Al Muhairi, Flickr) | CC BY 2.0 | 1B (built): OLD NOKIA PHONES · PHOTO: ABDULLA AL MUHAIRI · CC BY 2.0 |
 | P02 | steve_jobs_iphone_keynote.jpg (Steve Jobs on stage talking about the iPhone; Tom Coates, Flickr) | CC BY 2.0 | planned 3F (line 44); no date claimed |
-| P03 | stephen_elop.jpg (Stephen Elop, 2015, Microsoft EVP, with a Lumia 640 XL; pestoverde / Maurizio Pesce, Flickr; cropped to the subject) | CC BY 2.0 | planned 4D (lines 51-53): STEPHEN ELOP · 2015, AS A MICROSOFT EXECUTIVE |
-| P04 | nokia_lumia_microsoft.jpg (a Nokia Lumia on a Microsoft-branded desk; Matty Ring, Flickr) | CC BY 2.0 | planned 5B (lines 67-70) |
+| P03 | stephen_elop.jpg (Stephen Elop, 2015, Microsoft EVP, with a Lumia 640 XL; pestoverde / Maurizio Pesce, Flickr; cropped to the subject) | CC BY 2.0 | 4D (built, lines 51-53): STEPHEN ELOP · NOKIA CEO FROM 21 SEP 2010 · PHOTO: 2015, AS A MICROSOFT EXECUTIVE |
+| P04 | nokia_lumia_microsoft.jpg (a Nokia Lumia on a Microsoft-branded desk; Matty Ring, Flickr) | CC BY 2.0 | 5C (built, line 70): A NOKIA LUMIA ON A MICROSOFT DESK |
 
 No new photos in stage 1: Openverse (429), the Commons API and upload.wikimedia.org (429) and Flickr's image host (403)
 refused this machine on 29 Dec 2026. Research PHOTOS leads for later stages, if a host answers: Nokia 1100 (CC BY-SA 4.0,

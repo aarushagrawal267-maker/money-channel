@@ -1,96 +1,116 @@
 {
- "grade": "natural",
- "photos": [
-  {
-   "id": "P01",
-   "what": "Two old Nokia keypad phones held in a hand (not claimed as any named model): 1B, the question (lines 5-8), labelled OLD NOKIA PHONES",
-   "kind": "photo",
-   "file": "P01_nokia_classic_phones.jpg",
-   "asset": "nokia_classic_phones",
-   "credit": "Abdulla Al Muhairi",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/57866029@N00/26660354065",
-   "license_ok": true
-  },
-  {
-   "id": "P02",
-   "what": "Steve Jobs on stage talking about the iPhone (Tom Coates; date of the photo not claimed): 3F (line 44, the iPhone announcement), labelled STEVE JOBS TALKS ABOUT THE IPHONE · PHOTO: TOM COATES · CC BY 2.0 (no number or mark over the face)",
-   "kind": "photo",
-   "file": "P02_steve_jobs_iphone_keynote.jpg",
-   "asset": "steve_jobs_iphone_keynote",
-   "credit": "Tom Coates",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/12037949715@N01/2197013436",
-   "license_ok": true
-  },
-  {
-   "id": "P03",
-   "what": "Stephen Elop in 2015, as executive vice president of Microsoft's Devices Group, holding a Lumia 640 XL (cropped to the subject; the person at the left is cut out): planned for 4D (lines 51-53, the memo), labelled STEPHEN ELOP · 2015, AS A MICROSOFT EXECUTIVE; never a number or a mark over the face",
-   "kind": "photo",
-   "file": "P03_stephen_elop.jpg",
-   "asset": "stephen_elop",
-   "credit": "pestoverde",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/30364433@N05/16950101379",
-   "license_ok": true,
-   "crop": [
-    0.2,
-    0.0,
-    1.0,
-    1.0
-   ]
-  },
-  {
-   "id": "P04",
-   "what": "A Nokia Lumia (Windows Phone) lying on a Microsoft-branded desk (Matty Ring): planned for 5A/5B (lines 67-70, the sale), labelled A NOKIA LUMIA ON A MICROSOFT DESK",
-   "kind": "photo",
-   "file": "P04_nokia_lumia_microsoft.jpg",
-   "asset": "nokia_lumia_microsoft",
-   "credit": "Matty Ring",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/20711542@N02/13744797544",
-   "license_ok": true
-  }
- ],
- "recreations": [
-  {
-   "id": "R0",
-   "what": "THE RIVER: the river, its banks, forest, rapids, the pine rafts, the J / U boards, the bank buildings (pulp mills, works) and the legend plate are drawn in code for this video: a stylised river, not a map of the real Tammerkoski or Nokianvirta; no real company's mark, no logo",
-   "where": "the whole film"
-  },
-  {
-   "id": "R1",
-   "what": "A printed page of the study (1B): a RECREATION typeset in code quoting ONLY published words: the subtitle of Vuori & Huy, Administrative Science Quarterly 61(1), 2016 ('How Nokia Lost the Smartphone Battle') and one anonymous manager's sentence as the study prints it ('We knew [the iPhone] was coming out about a year in advance.'); the rest is grey rows; labelled RECREATION · MANAGER ANONYMOUS",
-   "where": "chapter 1 (lines 6-8)"
-  },
-  {
-   "id": "R2",
-   "what": "Drawn phones and network (1A, 1F): GENERIC candybar phones (no real model, no real keypad or menu screen) and a generic network sketch (phone, three lattice masts, phone) illustrating the first GSM call of 1 Jul 1991; the logs are pictures of the unit (ONE LOG = EUR 100 MILLION)",
-   "where": "chapter 1 (lines 1-4, 18-20)"
-  },
-  {
-   "id": "R3",
-   "what": "The IN THIS FILM plank tags and the sketch of the river's six reaches (1C), the WOOD -> PULP picture (1D), the company and business planks (1E): illustrations drawn in code; every word on them is the film's own label or a name from Nokia's 20-F 2014",
-   "where": "chapter 1 (lines 9-17)"
-  },
-  {
-   "id": "R4",
-   "what": "Chapter 2 drawings (illustrations made in code): the TELECOMS plank with a generic lattice mast and a generic candybar phone; a plain name plank (JORMA OLLILA, role and dates only, no portrait); the nine sold-business planks (the 20-F 2014's list) sprayed SOLD and pushed into the water; KEPT sprayed on TELECOMS; a stencil plate through which NO. 1 is sprayed; ten generic phones lit as a share (19% -> 32%, Nokia's own estimates); net sales as log booms (ONE LOG = EUR 1 BILLION); 100 log ends standing for Finland's GDP (ETLA's 1% -> 4%); a tally stick with one notch cut and one pencilled",
-   "where": "chapter 2 (lines 22-31)"
-  },
-  {
-   "id": "R5",
-   "what": "A printed page of Knowledge@Wharton's article of 23 Aug 2007 (3A): a RECREATION typeset in code quoting ONLY published words: the article's title as the research records it ('How Did Nokia Succeed in the Indian Mobile Market ...', shortened with an ellipsis) and the sentence 'The Nokia 1100, the first made-for-India phone'; the rest is grey rows; labelled RECREATION · PUBLISHED WORDS ONLY; no logo or masthead",
-   "where": "chapter 3 (lines 32-35)"
-  },
-  {
-   "id": "R6",
-   "what": "Chapter 3 drawings (illustrations made in code): a GENERIC candybar phone with a torch beam (not the real Nokia 1100: labelled A GENERIC DRAWING, NOT THE REAL PHONE); Guinness World Records' record title and figure set in plain type (attributed, no logo or certificate); 'THE PENNY' sprayed through a stencil plate; 23 week blocks (PTI's 23 weeks); ten generic phones lit 5.8 (Wharton's 58%); 25 wooden crates (ONE CRATE = 1 MILLION HANDSETS); ten generic smartphones lit 5 (Nokia's 'approximately 50%' of smartphones); a line of Nokia's share estimates 1997-2007 with the Q4 2007 point (40%), dashed where the research has no estimate; the 2007 sales as five rows of logs (ONE LOG = EUR 100 MILLION); a generic keypad phone beside a generic touch-screen slab (no real model, no screen content)",
-   "where": "chapter 3 (lines 32-44)"
-  }
- ]
+    "grade": "natural",
+    "photos": [
+        {
+            "id": "P01",
+            "what": "Two old Nokia keypad phones held in a hand (not claimed as any named model): 1B, the question (lines 5-8), labelled OLD NOKIA PHONES",
+            "kind": "photo",
+            "file": "P01_nokia_classic_phones.jpg",
+            "asset": "nokia_classic_phones",
+            "credit": "Abdulla Al Muhairi",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "source": "https://www.flickr.com/photos/57866029@N00/26660354065",
+            "license_ok": true
+        },
+        {
+            "id": "P02",
+            "what": "Steve Jobs on stage talking about the iPhone (Tom Coates; date of the photo not claimed): 3F (line 44, the iPhone announcement), labelled STEVE JOBS TALKS ABOUT THE IPHONE · PHOTO: TOM COATES · CC BY 2.0 (no number or mark over the face)",
+            "kind": "photo",
+            "file": "P02_steve_jobs_iphone_keynote.jpg",
+            "asset": "steve_jobs_iphone_keynote",
+            "credit": "Tom Coates",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "source": "https://www.flickr.com/photos/12037949715@N01/2197013436",
+            "license_ok": true
+        },
+        {
+            "id": "P03",
+            "what": "Stephen Elop in 2015, as executive vice president of Microsoft's Devices Group, holding a Lumia 640 XL (cropped to the subject; the person at the left is cut out): 4D (lines 51-53, beside the memo), labelled STEPHEN ELOP · NOKIA CEO FROM 21 SEP 2010 (20-F 2010) · PHOTO: 2015, AS A MICROSOFT EXECUTIVE · PESTOVERDE (MAURIZIO PESCE) · CC BY 2.0; nothing violet and no number on or near the face",
+            "kind": "photo",
+            "file": "P03_stephen_elop.jpg",
+            "asset": "stephen_elop",
+            "credit": "pestoverde",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "source": "https://www.flickr.com/photos/30364433@N05/16950101379",
+            "license_ok": true,
+            "crop": [
+                0.2,
+                0.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "id": "P04",
+            "what": "A Nokia Lumia (Windows Phone) lying on a Microsoft-branded desk (Matty Ring): 5C (line 70, 'Microsoft bought the phones, not Nokia'), labelled A NOKIA LUMIA ON A MICROSOFT DESK · PHOTO: MATTY RING · CC BY 2.0",
+            "kind": "photo",
+            "file": "P04_nokia_lumia_microsoft.jpg",
+            "asset": "nokia_lumia_microsoft",
+            "credit": "Matty Ring",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "source": "https://www.flickr.com/photos/20711542@N02/13744797544",
+            "license_ok": true
+        }
+    ],
+    "recreations": [
+        {
+            "id": "R0",
+            "what": "THE RIVER: the river, its banks, forest, rapids, the pine rafts, the J / U boards, the bank buildings (pulp mills, works) and the legend plate are drawn in code for this video: a stylised river, not a map of the real Tammerkoski or Nokianvirta; no real company's mark, no logo",
+            "where": "the whole film"
+        },
+        {
+            "id": "R1",
+            "what": "A printed page of the study (1B): a RECREATION typeset in code quoting ONLY published words: the subtitle of Vuori & Huy, Administrative Science Quarterly 61(1), 2016 ('How Nokia Lost the Smartphone Battle') and one anonymous manager's sentence as the study prints it ('We knew [the iPhone] was coming out about a year in advance.'); the rest is grey rows; labelled RECREATION · MANAGER ANONYMOUS",
+            "where": "chapter 1 (lines 6-8)"
+        },
+        {
+            "id": "R2",
+            "what": "Drawn phones and network (1A, 1F): GENERIC candybar phones (no real model, no real keypad or menu screen) and a generic network sketch (phone, three lattice masts, phone) illustrating the first GSM call of 1 Jul 1991; the logs are pictures of the unit (ONE LOG = EUR 100 MILLION)",
+            "where": "chapter 1 (lines 1-4, 18-20)"
+        },
+        {
+            "id": "R3",
+            "what": "The IN THIS FILM plank tags and the sketch of the river's six reaches (1C), the WOOD -> PULP picture (1D), the company and business planks (1E): illustrations drawn in code; every word on them is the film's own label or a name from Nokia's 20-F 2014",
+            "where": "chapter 1 (lines 9-17)"
+        },
+        {
+            "id": "R4",
+            "what": "Chapter 2 drawings (illustrations made in code): the TELECOMS plank with a generic lattice mast and a generic candybar phone; a plain name plank (JORMA OLLILA, role and dates only, no portrait); the nine sold-business planks (the 20-F 2014's list) sprayed SOLD and pushed into the water; KEPT sprayed on TELECOMS; a stencil plate through which NO. 1 is sprayed; ten generic phones lit as a share (19% -> 32%, Nokia's own estimates); net sales as log booms (ONE LOG = EUR 1 BILLION); 100 log ends standing for Finland's GDP (ETLA's 1% -> 4%); a tally stick with one notch cut and one pencilled",
+            "where": "chapter 2 (lines 22-31)"
+        },
+        {
+            "id": "R5",
+            "what": "A printed page of Knowledge@Wharton's article of 23 Aug 2007 (3A): a RECREATION typeset in code quoting ONLY published words: the article's title as the research records it ('How Did Nokia Succeed in the Indian Mobile Market ...', shortened with an ellipsis) and the sentence 'The Nokia 1100, the first made-for-India phone'; the rest is grey rows; labelled RECREATION · PUBLISHED WORDS ONLY; no logo or masthead",
+            "where": "chapter 3 (lines 32-35)"
+        },
+        {
+            "id": "R6",
+            "what": "Chapter 3 drawings (illustrations made in code): a GENERIC candybar phone with a torch beam (not the real Nokia 1100: labelled A GENERIC DRAWING, NOT THE REAL PHONE); Guinness World Records' record title and figure set in plain type (attributed, no logo or certificate); 'THE PENNY' sprayed through a stencil plate; 23 week blocks (PTI's 23 weeks); ten generic phones lit 5.8 (Wharton's 58%); 25 wooden crates (ONE CRATE = 1 MILLION HANDSETS); ten generic smartphones lit 5 (Nokia's 'approximately 50%' of smartphones); a line of Nokia's share estimates 1997-2007 with the Q4 2007 point (40%), dashed where the research has no estimate; the 2007 sales as five rows of logs (ONE LOG = EUR 100 MILLION); a generic keypad phone beside a generic touch-screen slab (no real model, no screen content)",
+            "where": "chapter 3 (lines 32-44)"
+        },
+        {
+            "id": "R7",
+            "what": "A printed page of Stephen Elop's memo to Nokia staff (4D): a RECREATION typeset in code quoting ONLY the memo's words as Engadget printed them on 8 Feb 2011: 'The battle of devices has now become a war of ecosystems ...' (the sentence continues in the memo: shown with '...') and 'We fell behind, we missed big trends, and we lost time.'; the rest is grey rows; header NOKIA · CEO'S MEMO TO STAFF; labelled RECREATION · ONLY THE MEMO'S OWN WORDS · MEMO TEXT AS PUBLISHED BY ENGADGET · 8 FEB 2011; no logo or letterhead",
+            "where": "chapter 4 (lines 51-53)"
+        },
+        {
+            "id": "R8",
+            "what": "A printed page of the study (4E): a RECREATION typeset in code quoting ONLY published words: the subtitle of Vuori & Huy, Administrative Science Quarterly 61(1), 2016 ('... How Nokia Lost the Smartphone Battle') and one anonymous manager's sentence as the study prints it, with 'goddamn' cut and replaced by '...' ('[We sold] the classic smartphones with old-fashioned keyboards in such ... huge numbers that some people questioned why we should even make touch-screen phones'); the rest is grey rows; labelled VUORI & HUY · 2016 · ADMINISTRATIVE SCIENCE QUARTERLY · RECREATION · 76 INTERVIEWS · ANONYMOUS",
+            "where": "chapter 4 (lines 54-58)"
+        },
+        {
+            "id": "R9",
+            "what": "Chapter 4 drawings (illustrations made in code): a conveyor belt carrying GENERIC candybar phones into a crate at the true 2008 rate (468 million / 366 days / 86,400 s = 14.8 a second); a strip of the 24 months of 2007-2008; a plank with the claim 'NOKIA IGNORED TOUCH SCREENS' struck through and TOO SIMPLE sprayed; a GENERIC wide-screen device with a pen and a GENERIC touch slab (not the real Nokia 7710 or 5800: labelled GENERIC DRAWINGS, NOT THE REAL PHONES); a 2004-2009 timeline; three river gauge staffs showing Symbian's share of smartphones sold (Gartner: 52%, 47%, 38%); planks with the researchers' findings; 1B's ring A; small generic figures for job cuts (ONE FIGURE = 1,000 JOBS); ten generic phones lit 3.9 -> 2.1 (39% -> 21%); two planks for smartphones shipped (103.6M -> 35.1M); the phone unit's operating profit in logs (ONE LOG = EUR 100 MILLION: +75.84 in 2007, -11 in 2012); two bars for the share price (EUR 28.60 -> 1.33)",
+            "where": "chapter 4 (lines 45-65)"
+        },
+        {
+            "id": "R10",
+            "what": "Chapter 5 drawings (illustrations made in code): two half planks NOKIA · 50% / SIEMENS · 50% (BOUGHT sprayed) and a generic mast and phone with KEPT sprayed; 1A's price logs (37.9 + 16.5 logs, ONE LOG = EUR 100 MILLION); 32 small generic figures (ONE FIGURE = 1,000 PEOPLE, 'approximately 32,000 people are expected to transfer'); KEPT planks NETWORKS / PATENTS and a SOLD plank THE PHONES pushed into the river; a 2006-2015 timeline for the Chennai plant (no picture of the plant, no other factory shown as it); 12.5 and 7.8 small figures for Microsoft's announced job cuts (ONE FIGURE = 1,000 JOBS); a dashed empty place for the sold phones and three pale planks with the 20-F 2014's three businesses (NOKIA NETWORKS · HERE · NOKIA TECHNOLOGIES); no logo drawn",
+            "where": "chapter 5 (lines 66-76)"
+        }
+    ]
 }

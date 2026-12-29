@@ -57,6 +57,17 @@ Added in stage 2 (chapters II-III):
     MastPhone     a generic lattice mast and a generic phone, a violet link drawing on (2A, 2F)
     NamePlank     a plain name plank with a tarred edge: a living person by role and date only, no portrait (2A)
     LogBoom(faint=0.2)     unfilled logs drawn as faint logs (2D, 3E)
+Added in stage 3 (chapters IV-V):
+    SpeechPage / DocPage   a None in `lines` is a grey row inside the set block (4D: two memo sentences, the page between)
+    Conveyor      a conveyor belt seen from above carrying GENERIC phones at a true rate (phones a second) into a crate (4A)
+    MonthStrip    a strip of month cells (one row per year), marks filled at given times; cell_xy(year, month) (4A)
+    TimeAxis      a small year axis inked on the deck: ticks, year labels, dots at given times; px(year) (4B, 5D)
+    draw_penslab, Device   a GENERIC wide-screen device with a pen ('penslab') or a GENERIC touch slab ('slab'), lit (4B)
+    Gauge         a river GAUGE STAFF (0-100 %) standing on the deck, filled violet to a level at given times (4C)
+    FallRow       ShareRow whose steps may go DOWN as well as up (4F: 3.9 -> 2.1 phones of ten)
+    People        n small GENERIC figures (a count of people: one figure = a stated number), lit in steps, fractional last
+                  figure, move= walks them (4F job cuts, 5B the staff who transfer, 5E Microsoft's cuts)
+    VBars         plain vertical bars on one scale drawn up from a base line (4F share price)
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -949,6 +960,8 @@ class SpeechPage(Item):
             w = kit.text_width(res, self.header, self.hs, "cond", 0.06)
             out.append((self.header, self.hs, "cond", (self.x + L + w / 2, self.y - self.h / 2 + self.hs * 1.9)))
         for i, s in enumerate(self.lines):
+            if s is None:                                   # (stage 3) a grey row inside the set block
+                continue
             w = kit.text_width(res, s, self.size, self.font, 0.0)
             out.append((s, self.size, self.font, (self.x + L + w / 2, self.y + self.row_y(self.at + i))))
         if self.footer:
@@ -983,7 +996,7 @@ class SpeechPage(Item):
             yb = self.row_y(r)
             if yb > self.h / 2 - self.hs * 2.2:
                 break
-            if r in typed:
+            if r in typed and self.lines[r - self.at] is not None:
                 i = r - self.at
                 s = self.lines[i]
                 if i in his:
@@ -2343,3 +2356,440 @@ class NamePlank(Plank):
         R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
         c.drawRect(R.makeInset(22, 22), paint(TAR, (0.35 + 0.5 * v) * a, stroke=16))
         c.restore()
+
+
+# ====================================================================== stage-3 items of THE RIVER (chapters IV-V)
+
+class Conveyor(Item):
+    """4A: a conveyor belt seen from above (dark rubber, steel rollers at both ends) carrying GENERIC candybar phones (no real
+    model) lying along it in `lanes` rows, `rate` phones a second in all (a TRUE rate: 2008's ≈ 15 a second), dropping into a
+    wooden crate at the downstream end (dir -1: the belt runs to the left, with the river). Two lanes at half the rate each
+    keep the motion readable at 30 frames a second (one lane of 15 a second only flickers between two phases).
+    (x0, x1) = the belt's ends, y = its centre line. Conveyor(x0, x1, y, t_in, rate, pitch=190, belt_w=190, dir=-1, lanes=2)"""
+    z = 26
+
+    def __init__(self, x0, x1, y, t_in, rate, pitch=190.0, belt_w=190.0, dir=-1, run_from=None, lanes=2, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.lanes = lanes
+        self.x0, self.x1, self.y, self.rate, self.pitch, self.bw, self.dir = min(x0, x1), max(x0, x1), y, rate, pitch, belt_w, dir
+        self.run_from = t_in if run_from is None else run_from
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 600, self.y - 500, self.x1 + 600, self.y + 500)
+
+    def cues(self):
+        return [("tick", self.run_from, 0.2, {})] if self.sfx else []
+
+    def _crate(self, c, a):
+        cx = self.x0 - 230 if self.dir < 0 else self.x1 + 230
+        R = skia.Rect.MakeXYWH(cx - 220, self.y - 230, 440, 460)
+        c.drawRect(R.makeOffset(20, 28), paint((0, 0, 0), 0.30 * a, blur=16))
+        pp = skia.Paint(); pp.setAlphaf(a)
+        c.save(); c.clipRect(R)
+        _tile(c, pine_tex(), R, 700.0, pp, off=(R.left() + 37, R.top() + 11))
+        c.restore()
+        c.drawRect(R.makeInset(34, 34), paint((60, 44, 30), 0.85 * a))                  # the inside, in shadow
+        for k in range(9):                                                              # the heap of phones inside
+            hx = cx - 140 + 280 * _hash(k * 3.1 + 0.7)
+            hy = self.y - 150 + 300 * _hash(k * 5.3 + 0.2)
+            c.save(); c.translate(hx, hy); c.rotate(-60 + 120 * _hash(k * 1.7))
+            draw_candybar(c, 0, 0, 62, 132, a=a * 0.9)
+            c.restore()
+        c.drawRect(R, paint(_shade(PINE_DK, 0.6), 0.95 * a, stroke=14))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        L = self.x1 - self.x0
+        B = skia.Rect.MakeLTRB(self.x0, self.y - self.bw / 2, self.x1, self.y + self.bw / 2)
+        c.drawRect(B.makeOffset(16, 26), paint((0, 0, 0), 0.32 * a, blur=16))
+        for xx in (self.x0, self.x1):                                                   # rollers
+            c.drawRoundRect(skia.Rect.MakeXYWH(xx - 46, self.y - self.bw / 2 - 26, 92, self.bw + 52), 40, 40,
+                            _vgrad(xx - 46, 0, xx + 46, 0, [(120, 124, 126), (200, 204, 206), (96, 100, 102)], None, a))
+        c.drawRect(B, paint((44, 44, 46), a))
+        speed = self.rate / self.lanes * self.pitch                                       # each lane carries rate / lanes
+        s = max(0.0, t - self.run_from) * speed
+        cl = 215.0                                                                      # the cleats (ridges) move with the belt
+        off = s % cl                                                                    # (not a multiple of a frame's travel)
+        p = paint((70, 70, 72), a, stroke=6)
+        k = 0
+        while k * cl < L + cl:
+            u = k * cl + off
+            xx = (self.x1 - u) if self.dir < 0 else (self.x0 + u)
+            if self.x0 + 4 < xx < self.x1 - 4:
+                c.drawLine(xx, B.top() + 10, xx, B.bottom() - 10, p)
+            k += 1
+        c.drawRect(B, paint((24, 24, 26), a, stroke=8))
+        self._crate(c, a)
+        # the phones: phone k sits at belt mark k * pitch + a fixed jitter (irregular spacing, so the eye sees them travel:
+        # at 15 a second and 30 frames a second an evenly spaced row would only flicker between two phases). Exactly `rate`
+        # phones cross the end each second on average.
+        k_hi = int(math.floor(s / self.pitch)) + 2
+        k_lo = int(math.floor((s - L - 80) / self.pitch)) - 2
+        step = speed / 30.0                                                             # one frame's travel
+        for ln in range(self.lanes):
+            ly = self.y + (ln - (self.lanes - 1) / 2) * (self.bw * 0.50 / max(1, self.lanes - 1)) * (1 if self.lanes > 1 else 0)
+            for k in range(k_hi, k_lo - 1, -1):
+                u = s - (k * self.pitch + self.pitch * ln / self.lanes
+                         + (_hash(k * 1.731 + ln * 7.1 + 0.37) - 0.5) * 0.25 * self.pitch)   # distance from the upstream end
+                if u < -60 or u > L + 60:
+                    continue
+                fall = ramp(u, L - 20, 80)                                              # dropping off into the crate
+                xx = (self.x1 - u) if self.dir < 0 else (self.x0 + u)
+                aa = a * (1 - 0.85 * fall) * ramp(u, 0, 50)
+                if aa <= 0.01:
+                    continue
+                for g, ga in ((0.66, 0.15), (0.33, 0.28), (0.0, 1.0)):                  # motion blur over one frame's travel
+                    gx = xx - self.dir * g * step
+                    c.save(); c.translate(gx, ly + 30 * fall); c.rotate(90 * self.dir); c.scale(1 - 0.2 * fall, 1 - 0.2 * fall)
+                    draw_candybar(c, 0, 0, 52, 112, a=aa * ga)
+                    c.restore()
+
+
+class MonthStrip(Item):
+    """4A: a strip of month cells, one row per year (12 cells), the year at the row's left; marks=[(year, month, t, accent)]
+    fill a cell at t (accent True: violet, else a muted ink). (x, y) = the TOP-LEFT of the first cell.
+    MonthStrip(x, y, t_in, years=(2007, 2008), cell=96, gap=14, marks=())"""
+    z = 26
+
+    def __init__(self, x, y, t_in, years=(2007, 2008), cell=96.0, gap=14.0, marks=(), size=84, label_w=230.0,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.years, self.cell, self.gap, self.marks, self.size, self.lw = x, y, tuple(years), cell, gap, list(marks), size, label_w
+
+    def cell_xy(self, year, month):
+        """centre of the cell (month 1..12)"""
+        r = self.years.index(year)
+        return (self.x + self.lw + (month - 1) * (self.cell + self.gap) + self.cell / 2,
+                self.y + r * (self.cell + self.gap * 2.2) + self.cell / 2)
+
+    def width(self):
+        return self.lw + 12 * self.cell + 11 * self.gap
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - 300, self.width() + 400, 1000)
+
+    def cues(self):
+        return [("tick", m[2], 0.3, {}) for m in self.marks] if self.sfx else []
+
+    def texts_for_check(self, res):
+        out = []
+        for yr in self.years:
+            _, cy = self.cell_xy(yr, 1)
+            w = kit.text_width(res, str(yr), self.size, "cond", 0.04)
+            out.append((str(yr), self.size, "cond", (self.x + w / 2, cy + self.size * 0.34)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for yr in self.years:
+            _, cy = self.cell_xy(yr, 1)
+            draw_text(c, res, str(yr), self.x, cy + self.size * 0.34, self.size, "cond", INK, a, 0.04, "left")
+            for m in range(1, 13):
+                mx, my = self.cell_xy(yr, m)
+                R = skia.Rect.MakeXYWH(mx - self.cell / 2, my - self.cell / 2, self.cell, self.cell)
+                c.drawRect(R.makeOffset(5, 7), paint((0, 0, 0), 0.18 * a, blur=5))
+                c.drawRect(R, paint(PAPER, 0.92 * a))
+                c.drawRect(R, paint((150, 140, 120), 0.6 * a, stroke=3))
+        for (yr, m, tm, acc) in self.marks:
+            v = ramp(t, tm, 0.2)
+            if v <= 0:
+                continue
+            mx, my = self.cell_xy(yr, m)
+            R = skia.Rect.MakeXYWH(mx - self.cell / 2, my - self.cell / 2, self.cell, self.cell)
+            c.drawRect(R.makeInset(12, 12), paint(ACCENT if acc else MUTE, 0.92 * a * v))
+            if acc:
+                fl = (1 - ramp(t, tm, 0.6)) ** 2
+                if fl > 0:
+                    c.drawRect(R.makeOutset(20 + 40 * (1 - fl), 20 + 40 * (1 - fl)), paint(ACCENT, 0.6 * fl * a, stroke=8))
+
+
+class TimeAxis(Item):
+    """4B / 5D: a small year axis inked on the deck: a line from year0 to year1 (x0 .. x1 at y), a tick and a label under it
+    for each of `years`, dots=[(year_float, t, accent)] dropped on it at t. px(year_float) gives the x of a date.
+    TimeAxis(x0, x1, y, year0, year1, t_in, years=(), dots=(), size=80)"""
+    z = 26
+
+    def __init__(self, x0, x1, y, year0, year1, t_in, years=(), dots=(), size=80, draw_t=None, dur=0.6, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.y0, self.y1, self.years, self.dots, self.size = x0, x1, y, year0, year1, tuple(years), list(dots), size
+        self.draw_t = t_in if draw_t is None else draw_t
+        self.dur = dur
+
+    def px(self, yf):
+        return self.x0 + (self.x1 - self.x0) * (yf - self.y0) / (self.y1 - self.y0)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 300, self.y - 400, self.x1 + 300, self.y + 400)
+
+    def cues(self):
+        return [("pop", d[1], 0.35, {}) for d in self.dots] if self.sfx else []
+
+    def texts_for_check(self, res):
+        out = []
+        for yr in self.years:
+            out.append((str(yr), self.size, "cond", (self.px(yr), self.y + 40 + self.size)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        u = ease_out_cubic(ramp(t, self.draw_t, self.dur))
+        c.drawLine(self.x0, self.y, self.x0 + (self.x1 - self.x0) * u, self.y, paint(INK, 0.85 * a, stroke=8))
+        for yr in self.years:
+            xx = self.px(yr)
+            c.drawLine(xx, self.y - 18, xx, self.y + 18, paint(INK, 0.85 * a, stroke=6))
+            draw_text(c, res, str(yr), xx, self.y + 40 + self.size, self.size, "cond", MUTE, a, 0.04, "center")
+        for (yf, tm, acc) in self.dots:
+            v = ramp(t, tm, 0.2)
+            if v <= 0:
+                continue
+            xx = self.px(yf)
+            c.drawCircle(xx, self.y, 26 * ease_out_back(v), paint(ACCENT if acc else MUTE, a))
+            c.drawCircle(xx, self.y, 26 * ease_out_back(v), paint(PAPER, 0.8 * a, stroke=5))
+
+
+def draw_penslab(c, x, y, w, h, a=1.0, lit=0.0, pen=True):
+    """a GENERIC early touch-screen device (no real model): a wide body, a large blank screen, a small round key, and a
+    pen (stylus) lying below it"""
+    R = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+    c.drawRoundRect(R.makeOffset(w * 0.04, h * 0.07), h * 0.14, h * 0.14, paint((0, 0, 0), 0.30 * a, blur=w * 0.05))
+    c.drawRoundRect(R, h * 0.14, h * 0.14, paint(_mix((52, 52, 56), ACCENT, 0.25 * lit), a))
+    S = skia.Rect.MakeXYWH(x - w * 0.36, y - h * 0.38, w * 0.64, h * 0.76)
+    c.drawRoundRect(S, h * 0.03, h * 0.03, paint((150, 166, 160), a))
+    c.drawLine(S.left() + S.width() * 0.08, S.top() + S.height() * 0.15, S.left() + S.width() * 0.35, S.top() + S.height() * 0.15,
+               paint((255, 255, 255), 0.25 * a, stroke=max(2.0, h * 0.02)))
+    c.drawCircle(x + w * 0.38, y, h * 0.10, paint((140, 140, 144), a, stroke=max(2.0, h * 0.025)))
+    if pen:                                                                             # the stylus
+        py = y + h / 2 + h * 0.20
+        c.drawRoundRect(skia.Rect.MakeLTRB(x - w * 0.42, py - h * 0.035, x + w * 0.30, py + h * 0.035), h * 0.03, h * 0.03,
+                        paint((70, 70, 74), a))
+        p = skia.Path(); p.moveTo(x + w * 0.30, py - h * 0.035); p.lineTo(x + w * 0.38, py); p.lineTo(x + w * 0.30, py + h * 0.035)
+        p.close(); c.drawPath(p, paint((150, 150, 154), a))
+
+
+class Device(Item):
+    """4B: one GENERIC device drawing on the deck (no real model): kind 'penslab' (a wide touch screen and a pen) or 'slab'
+    (a touch-screen slab, draw_slab), pale until lit_t (then full ink and a violet chalk loop round it if ring=True).
+    (x, y) = centre. Device(x, y, w, h, t_in, kind='penslab', lit_t=None, ring=False)"""
+    z = 26
+
+    def __init__(self, x, y, w, h, t_in, kind="penslab", lit_t=None, ring=False, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.kind, self.lit_t, self.ring = x, y, w, h, kind, lit_t, ring
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2.6)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t is not None) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+        aa = a * (0.45 + 0.55 * v)
+        if self.kind == "penslab":
+            draw_penslab(c, self.x, self.y, self.w, self.h, aa)
+        else:
+            draw_slab(c, self.x, self.y, self.w, self.h, aa)
+        if self.ring and v > 0:
+            pad = 46
+            ext = self.h * 0.30 if self.kind == "penslab" else 0
+            R = skia.Rect.MakeLTRB(self.x - self.w / 2 - pad, self.y - self.h / 2 - pad, self.x + self.w / 2 + pad,
+                                   self.y + self.h / 2 + pad + ext)
+            pth = skia.Path(); pth.addRoundRect(R, 60, 60)
+            q = _chalky(paint(ACCENT, a, stroke=12), True)
+            c.drawPath(partial_path(pth, ease_out_cubic(v)), q)
+
+
+class Gauge(Item):
+    """4C: a river GAUGE STAFF standing on the deck (the white board with black E-marks that shows a river's level), read
+    as 0-100 % from its base up, filled violet to a level: steps=[(t, pct), ...] (it rises to each level over rise s).
+    Numbers 0 / 50 / 100 printed on its left. (x, y_base) = the base's centre; h = 100 %.
+    Gauge(x, y_base, h, t_in, steps, w=120, rise=0.4, size=80)"""
+    z = 26
+
+    def __init__(self, x, y_base, h, t_in, steps=(), w=120.0, rise=0.4, size=80, numbers=True, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.h, self.steps, self.w, self.rise, self.size, self.numbers = x, y_base, h, list(steps), w, rise, size, numbers
+
+    def py(self, pct):
+        return self.y - self.h * pct / 100.0
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 400, self.y - self.h - 200, self.x + 300, self.y + 200)
+
+    def cues(self):
+        return [("tick", ts, 0.3, {}) for (ts, _) in self.steps] if self.sfx else []
+
+    def level(self, t):
+        lv = 0.0
+        for (ts, pct) in self.steps:
+            lv = lv + (pct - lv) * ease_in_out(ramp(t, ts, self.rise))
+        return lv
+
+    def texts_for_check(self, res):
+        if not self.numbers:
+            return []
+        out = []
+        for v in (0, 50, 100):
+            w = kit.text_width(res, str(v), self.size, "cond", 0.02)
+            out.append((str(v), self.size, "cond", (self.x - self.w / 2 - 30 - w / 2, self.py(v) + self.size * 0.34)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x0, x1 = self.x - self.w / 2, self.x + self.w / 2
+        R = skia.Rect.MakeLTRB(x0, self.y - self.h - 30, x1, self.y + 30)
+        c.drawRect(R.makeOffset(16, 24), paint((0, 0, 0), 0.30 * a, blur=14))
+        c.drawRect(R, paint((244, 240, 230), a))
+        for k in range(50):                                                             # the E-marks, every 2 %
+            yy = self.py(k * 2)
+            big = k % 5 == 0
+            wl = self.w * (0.80 if big else 0.45)
+            xa = x0 if (k // 5) % 2 == 0 else x1 - wl
+            c.drawRect(skia.Rect.MakeLTRB(xa, yy - self.h * 0.010, xa + wl, yy), paint((30, 30, 32), 0.85 * a))
+        lv = self.level(t)
+        if lv > 0.05:
+            F = skia.Rect.MakeLTRB(x0 - 10, self.py(lv), x1 + 10, self.y + 30)
+            c.drawRect(F, paint(ACCENT, 0.42 * a))
+            c.drawLine(x0 - 40, self.py(lv), x1 + 40, self.py(lv), paint(ACCENT_DEEP, a, stroke=12))
+        c.drawRect(R, paint((120, 112, 100), 0.9 * a, stroke=5))
+        if self.numbers:
+            for v in (0, 50, 100):
+                draw_text(c, res, str(v), x0 - 30, self.py(v) + self.size * 0.34, self.size, "cond", MUTE, a, 0.02, "right")
+
+
+class FallRow(ShareRow):
+    """4F: ShareRow whose steps may go DOWN as well as up: steps=[(t, k), ...] with k fractional; each step moves every phone's
+    fill from the last step's value to the new one (phones change one after another, 0.08 s apart, from the moving end)."""
+
+    def fill(self, i, t):
+        f, prev = 0.0, 0.0
+        for (ts, ks) in self.steps:
+            target = clamp(ks - i)
+            if abs(target - f) > 1e-9:
+                if ks >= prev:
+                    j = max(0, i - int(prev))
+                else:
+                    j = max(0, math.ceil(prev) - 1 - i)
+                f = f + (target - f) * ramp(t, ts + 0.08 * j, 0.2)
+            prev = ks
+        return f
+
+
+def _draw_person(c, x, y, s, rgb, a):
+    """a small GENERIC standing figure (a pictogram): head and shoulders-to-feet body, (x, y) = the feet's centre, s = height"""
+    c.drawCircle(x, y - s * 0.86, s * 0.12, paint(rgb, a))
+    p = skia.Path()
+    p.moveTo(x - s * 0.20, y - s * 0.70); p.lineTo(x + s * 0.20, y - s * 0.70)
+    p.lineTo(x + s * 0.17, y - s * 0.30); p.lineTo(x + s * 0.09, y); p.lineTo(x - s * 0.09, y); p.lineTo(x - s * 0.17, y - s * 0.30)
+    p.close()
+    c.drawPath(p, paint(rgb, a))
+
+
+class People(Item):
+    """4F / 5B / 5E: a COUNT of people as n small GENERIC figures (one figure = a stated number) in a grid, laid out pale and
+    LIT (dark ink) in steps: steps=[(t, k), ...] (k may be fractional: the last figure drawn to its part from the feet up;
+    figures light one after another, `each` s apart). move=(t, dur, dx, dy) walks the whole group. (x, y) = the grid's TOP-LEFT.
+    People(x, y, n, cols, s, gap, t_in, steps, move=None, each=0.03, rgb=INK)"""
+    z = 27
+
+    def __init__(self, x, y, n, cols, s, gap, t_in, steps=(), move=None, each=0.03, rgb=None, pale=0.75, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.cols, self.s, self.gap, self.steps, self.move, self.each = x, y, n, cols, s, gap, list(steps), move, each
+        self.rgb = rgb if rgb is not None else INK
+        self.pale = pale
+
+    def pitch(self):
+        return self.s * 0.52 + self.gap
+
+    def size(self):
+        rows = math.ceil(self.n / self.cols)
+        return (self.cols - 1) * self.pitch() + self.s * 0.44, rows * self.s + (rows - 1) * self.gap * 1.6
+
+    def _off(self, t):
+        if not self.move:
+            return 0.0, 0.0
+        tm, dur, dx, dy = self.move
+        u = ease_in_out(ramp(t, tm, dur))
+        return dx * u, dy * u
+
+    def bounds(self, res):
+        W, H = self.size()
+        dx = abs(self.move[2]) if self.move else 0
+        return skia.Rect.MakeXYWH(self.x - 300 - dx, self.y - 300, W + 600 + 2 * dx, H + 600)
+
+    def cues(self):
+        return [("tick", ts, 0.3, {}) for (ts, _) in self.steps] if self.sfx else []
+
+    def lit(self, i, t):
+        f, prev = 0.0, 0.0
+        for (ts, ks) in self.steps:
+            target = clamp(ks - i)
+            if target > f:
+                j = max(0, i - int(prev))
+                f = f + (target - f) * ramp(t, ts + self.each * j, 0.15)
+            prev = ks
+        return f
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        ox, oy = self._off(t)
+        N = math.ceil(self.n - 1e-9)
+        for i in range(N):
+            r, cc = divmod(i, self.cols)
+            x = self.x + ox + self.s * 0.22 + cc * self.pitch()
+            y = self.y + oy + self.s + r * (self.s + self.gap * 1.6)
+            part = min(1.0, self.n - i)
+            f = self.lit(i, t)
+            c.save()
+            c.clipRect(skia.Rect.MakeLTRB(x - self.s, y - self.s * 1.1 * part - 2, x + self.s, y + 4))
+            _draw_person(c, x, y, self.s, (172, 152, 118), a * self.pale)              # laid out pale (unlit)
+            if f > 0.001:
+                c.clipRect(skia.Rect.MakeLTRB(x - self.s, y - self.s * 1.1 * min(part, f) - 2, x + self.s, y + 4))
+                _draw_person(c, x, y, self.s, self.rgb, a)
+            c.restore()
+
+
+class VBars(Item):
+    """4F: plain vertical bars on ONE scale drawn up from a base line: bars=[(x, h, t, rgb), ...] (each rises to h over
+    0.45 s from t); a base line from x0 to x1. VBars(x0, x1, y_base, bars, t_in, w=150)"""
+    z = 26
+
+    def __init__(self, x0, x1, y_base, bars, t_in, w=150.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.bars, self.w = x0, x1, y_base, list(bars), w
+
+    def bounds(self, res):
+        hmax = max(b[1] for b in self.bars) if self.bars else 0
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - hmax - 300, self.x1 + 200, self.y + 200)
+
+    def cues(self):
+        return [("tick", b[2], 0.3, {}) for b in self.bars] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for (bx, h, tb, rgb) in self.bars:
+            u = ease_out_cubic(ramp(t, tb, 0.45))
+            if u <= 0:
+                continue
+            R = skia.Rect.MakeLTRB(bx - self.w / 2, self.y - max(6.0, h * u), bx + self.w / 2, self.y)
+            c.drawRect(R.makeOffset(10, 14), paint((0, 0, 0), 0.25 * a, blur=10))
+            c.drawRect(R, paint(rgb, a))
+        c.drawLine(self.x0, self.y, self.x1, self.y, paint(INK, 0.85 * a, stroke=8))

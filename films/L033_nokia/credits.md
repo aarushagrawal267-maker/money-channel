@@ -9,8 +9,8 @@ advice. Not affiliated with Nokia, HMD, Microsoft or Apple.
 |---|---|---|---|---|---|
 | P01 | "Old Nokia Phones": two old Nokia keypad phones held in a hand | Abdulla Al Muhairi | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) | https://www.flickr.com/photos/57866029@N00/26660354065 | 1B (lines 5-8) |
 | P02 | "Steve Jobs talks about the iPhone" | Tom Coates | CC BY 2.0 | https://www.flickr.com/photos/12037949715@N01/2197013436 | 3F (line 44) |
-| P03 | "Stephen Elop, executive vice president, Microsoft Devices Group, with his Lumia 640 XL" (2015; cropped) | pestoverde (Maurizio Pesce) | CC BY 2.0 | https://www.flickr.com/photos/30364433@N05/16950101379 | planned 4D (lines 51-53) |
-| P04 | "Nokia Phone": a Nokia Lumia on a Microsoft-branded desk | Matty Ring | CC BY 2.0 | https://www.flickr.com/photos/20711542@N02/13744797544 | planned 5B (lines 67-70) |
+| P03 | "Stephen Elop, executive vice president, Microsoft Devices Group, with his Lumia 640 XL" (2015; cropped) | pestoverde (Maurizio Pesce) | CC BY 2.0 | https://www.flickr.com/photos/30364433@N05/16950101379 | 4D (lines 51-53) |
+| P04 | "Nokia Phone": a Nokia Lumia on a Microsoft-branded desk | Matty Ring | CC BY 2.0 | https://www.flickr.com/photos/20711542@N02/13744797544 | 5C (line 70) |
 
 ## Recreations and drawings (made in code for this video)
 
@@ -23,7 +23,14 @@ advice. Not affiliated with Nokia, HMD, Microsoft or Apple.
 - R5 the Knowledge@Wharton page (3A, 23 Aug 2007): only published words, labelled RECREATION.
 - R6 chapter 3 drawings: a generic phone with a torch beam, Guinness's record title in plain type, 'THE PENNY' stencil,
   23 week blocks, 25 crates, generic smartphones, the share line, the sales log rows, a generic keypad phone and slab.
-- Later stages: the memo page (Engadget's text, 8 Feb 2011) and their own drawings.
+- R7 the memo page (4D): only the memo's words as Engadget printed them (8 Feb 2011), labelled RECREATION.
+- R8 the study page (4E): only published words (Vuori & Huy, ASQ 2016; the anonymous manager's sentence, 'goddamn' cut).
+- R9 chapter 4 drawings: a conveyor of generic phones at the 2008 rate, a month strip, the struck myth plank, generic
+  touch devices, a timeline, river gauge staffs (Symbian), findings planks, ring A, job-cut figures, the share phones,
+  smartphone planks, profit logs, share-price bars.
+- R10 chapter 5 drawings: the half planks and KEPT spray, 1A's price logs, 32 figures, KEPT / SOLD planks, the Chennai
+  timeline, Microsoft's job-cut figures, the three pale planks of 2014.
+- Later stages: their own drawings.
 
 ## Fonts (fonts/LICENSES.txt)
 

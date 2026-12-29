@@ -1,6 +1,6 @@
 # L033_nokia: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (29 Dec 2026): chapters I-III built; IV-VI and the finale are placeholders
+STATE: STAGE 3 DONE (29 Dec 2026): chapters I-V built; VI and the finale are placeholders (stage 4)
 
 Long cinematic film, 1920x1080, **8:07.0 (486.968 s)**, 100 lines, **1,418 spoken words**, 6 takes (= the 6 chapters; lines
 99-100, the finale, are inside take 6). **"Why Nokia Lost: One Year of Phone Profit Beat the Sale Price"** (60 characters).
@@ -460,6 +460,177 @@ channel (no long film used a river, rafts or violet; nearest: Short 164's dawn r
   screen says ≈ 4%.
 - No new photos (Commons answered 429). 3A's phone is a generic drawing labelled so; 3B has no picture of the plant (none free).
 
+## Done (stage 3, 29 Dec 2026): chapters IV-V
+
+- `chapters/ch04.py` (reach 4, y 12,600, travelled LEFT: 4A..4F at x = 27,000 ... 0) and `chapters/ch05.py` (reach 5, y 16,800,
+  RIGHT: 5A..5F at x = 0 ... 27,000); each module's docstring lists its stations. All six rafts of each reach are used (5B = lines
+  67-69 and 5C = line 70: LAYOUT's 5B was split so 5E is not an empty raft). The river stays calm: no crash graphics, no red,
+  nothing mocking; the numbers carry the fall.
+- `facts.py` **STAGE-3 BLOCK** (after the stage-2 block, above the "later stages" line; the MODEL BLOCK, stage 1's FILM BLOCK and
+  the stage-2 block are untouched: the first 1,235 lines are byte-identical to stage 2's; its source is also
+  `scratchpad/L033/tools/facts/stage3_block_s3.py`, copied to `tools/long_film/L033/facts/`): every on-screen string of chapters
+  4-5, each asserted; quotes checked against the research docstring with `_in_doc()` (T-Mobile's "the First Phone Powered by
+  Android", RCR's "with pen input includes a wide touch screen", the study's "first touch-phone, 5800 (Oct.)", INSEAD's "one and a
+  half years late", "shared fear", "temporal myopia", "not meeting their quarterly targets", the three rejected explanations,
+  "We argue that it was none of the above.", the 6-K's "principal smartphone strategy", Strategy Analytics' 21%, "Siemens' 50%",
+  Microsoft's "approximately 32,000 people are expected to transfer", "about 12,500 professional and factory positions", "up to
+  7,800 positions, primarily in the phone", Chennai "not transferring", assets "frozen ... in a dispute over taxes", the 20-F 2014's
+  "three businesses - Nokia Networks, HERE and Nokia Technologies"). New computed values, asserted: `CONVEYOR_RATE` 14.8 phones a
+  second (468 M / 366 days / 86,400 s), `MONTHS_7710_S` 26 MONTHS EARLIER (2 Nov 2004 -> 9 Jan 2007), `SYM_DROP_S` ≈ 15 POINTS
+  LOWER (52.4 - 37.6), `LIT_2008` 3.9 / `LIT_2012` 2.1 (phones lit of ten), `SMART_FALL_PCT_S` −66%, `DSL_LOGS` (the phone unit's
+  operating profit in 1A's logs: 2007 75.84, 2008 58.16, 2010 35.4, 2011 8.84, 2012 −11; the research has no 2009 figure),
+  `STAFF_N` 32 / `MSF_N` (12.5, 7.8) / `JOBS_A_N`, `JOBS_B_N` (4, 10) figures. `MEMO_ECO_LINES`: the memo's "The battle of devices
+  has now become a war of ecosystems" is shown with " ..." (facts.py gives it without a full stop: the sentence goes on in the
+  memo). `Q_KEYS_PAGE`: the anonymous manager's sentence with "goddamn" replaced by "...". PAYOFF[4] / [5] are stage 1's (kept).
+- **New items** in `items.py` (docstring "Added in stage 3"): `Conveyor` (generic phones on a belt at a true rate, into a crate),
+  `MonthStrip` (month cells per year, marks at times; `cell_xy`), `TimeAxis` (a small year axis with dots; `px`), `draw_penslab` +
+  `Device` (a generic wide-screen device with a pen, or a generic slab, lit, optional violet loop), `Gauge` (a river gauge staff
+  0-100 %, filled violet to a level; `py`), `FallRow` (ShareRow whose steps can go DOWN), `People` (a count of small generic figures,
+  lit in steps, fractional last figure, `move=` walks them; laid out pale), `VBars` (plain vertical bars on one scale). `SpeechPage`
+  / `DocPage`: a `None` in `lines` is now a grey row inside the set block (used by 4D; chapters 1-3 unchanged). Nothing else in
+  items.py, scene.py or the kit changed.
+- `script.json` hero / typed of lines 45-76 rewritten to what is built (`scratchpad/L033/tools/heroes_s3_33.py`: asserts id / text /
+  spoken / gap_after unchanged against `scratchpad/L033/script_frozen.json`; checked by diff: only lines 45-76's hero / typed
+  changed); `make_beats.py`: **0 warnings**, 8:07.0. Voice files untouched (md5 of `audio/words.json`, `timing.json`,
+  `narration.m4a` equal to `scratchpad/L033/voice_hash.txt`).
+- `photos.json`: P03 (4D) and P04 (5C) notes; recreations **R7** (the memo page), **R8** (the study page), **R9** (chapter 4
+  drawings), **R10** (chapter 5 drawings). `credits.md` (draft) and LAYOUT.md (IV, V marked BUILT; P03 / P04 rows) updated. No new
+  photo searches (none needed).
+
+### What chapter 4 contains (IV · THE FALL, lines 45-65)
+
+- A (45-46) **2008** (lands on its year); **468** (violet, on "four hundred") MILLION PHONES SHIPPED · THE MOST IN ANY YEAR; **≈ 15
+  EVERY SECOND** (on "fifteen") · COMPUTED · ÷ 366 DAYS ÷ 86,400 SECONDS · 20-F 2008; a **conveyor belt** carrying generic phones
+  into a crate at the TRUE 2008 rate (14.8 a second in all, in two lanes of 7.4 with slightly irregular spacing, so the motion
+  reads at 30 frames a second; THE BELT RUNS AT THE 2008 RATE · GENERIC DRAWING); right, **22 OCT 2008** (on
+  "October") · 'THE FIRST PHONE / POWERED BY ANDROID' (T-Mobile's headline) · T-MOBILE G1 · IN US STORES · T-MOBILE NEWSROOM · SEP
+  2008; a strip of the 24 months of 2007-2008: JAN 2007 (iPhone announced, 3F) grey, OCT 2008 lit violet (ANDROID ARRIVES).
+- B (47-49) THE MYTH: a plank with the claim **'NOKIA IGNORED / TOUCH SCREENS'** (two lines) struck through violet on "too" and **TOO
+  SIMPLE** sprayed on "simple"; a timeline 2004-2009 with dots 7710 · IPHONE · 5800 and a violet bracket **26 MONTHS EARLIER** on
+  "two years"; right, a GENERIC wide-screen device with a pen: **NOKIA 7710** · ANNOUNCED 2 NOV 2004 (on "two years") · TOUCH SCREEN +
+  PEN · RCR WIRELESS · 2 NOV 2004; a GENERIC touch slab looped violet: **NOKIA 5800** · OCT 2008 (on "October") · 'FIRST TOUCH-PHONE'
+  · THE STUDY · **≈ 1½ YEARS LATE** (on "year and a half") · THE RESEARCHERS · INSEAD 2015; GENERIC DRAWINGS, NOT THE REAL PHONES.
+- C (50) **SYMBIAN** · SOFTWARE ON NOKIA'S SMARTPHONES · SHARE OF ALL SMARTPHONES SOLD: three **river gauge staffs** (0-100 %)
+  filled violet to **52%** (2008, on "fifty-two"), 47% (2009) and **38%** (2010, on "thirty-eight"); a dashed level from 52 to the
+  2010 post; ≈ 15 POINTS LOWER · COMPUTED; EACH POST: 0 TO 100% OF SMARTPHONES SOLD · GARTNER, VIA TECHCRUNCH (23 FEB 2010) AND
+  COMPUTERWORLD (9 FEB 2011).
+- D (51-53) **P03** pinned left: STEPHEN ELOP (lit on his name) · NOKIA CEO FROM 21 SEP 2010 (20-F 2010) · PHOTO: 2015, AS A
+  MICROSOFT EXECUTIVE · PESTOVERDE (MAURIZIO PESCE) · CC BY 2.0 (nothing violet and no number on or near the face); right, **FEB
+  2011** (on "February") over **the memo page** (header NOKIA · CEO'S MEMO TO STAFF; only the memo's words: "The battle of devices has
+  now become a / war of ecosystems ..." highlighted on its words with "war of ecosystems" looped violet; grey rows; "We fell behind,
+  we missed big trends, / and we lost time." highlighted on its words; RECREATION · ONLY THE MEMO'S OWN WORDS / MEMO TEXT AS
+  PUBLISHED BY ENGADGET · 8 FEB 2011). No push-in (the photo's labels stay wholly in frame).
+- E (54-58) **the study page** (VUORI & HUY · 2016 / ADMINISTRATIVE SCIENCE QUARTERLY / "… How Nokia Lost the Smartphone Battle" /
+  the anonymous manager's sentence, "goddamn" cut with "...", highlighted on line 57 / ONE MANAGER · ANONYMOUS / RECREATION · 76
+  INTERVIEWS · ANONYMOUS); right, THE RESEARCHERS' FINDINGS as four planks lit on their words: **SHARED FEAR** ("fear") · THE STUDY'S
+  WORDS, **QUARTERLY TARGETS** · FEAR OF MISSING THEM, **SHORT-TERM FOCUS** · 'TEMPORAL MYOPIA' · THE STUDY, **BAD NEWS STAYED
+  DOWN**; line 57: the camera eases toward the page (zoom 0.935, every text in frame); line 58: **1B's ring A returns** (Ring r 66 +
+  "A" in sten) · **OPEN QUESTION A · ANSWERED** · THE RESEARCHERS' ARGUMENT: **NOT BLINDNESS · NOT COMPLACENCY · NOT INFERIOR
+  TECHNOLOGY** (each lit on its word: "blindness", "complacency", "weaker") · VUORI & HUY, ASQ 2016 · HUY & VUORI, INSEAD 2015.
+- F (59-65) six panels laid out on arrival and lit on their words: **11 FEB 2011** (on "February") · WINDOWS PHONE · 'ITS PRINCIPAL /
+  SMARTPHONE STRATEGY' · NOKIA RELEASE · 11 FEB 2011; JOB CUTS ANNOUNCED: 4 figures + **≈ 4,000** (APR 2011) on "four thousand", 10
+  figures + UP TO **10,000** (JUN 2012) on "ten thousand" · ONE FIGURE = 1,000 JOBS; PHONES SOLD · NOKIA'S PART: 1A's ten phones lit
+  3.9 (2008: 39%) falling to 2.1 on "twenty-one": **21%** · 2012 · 2008: NOKIA'S ESTIMATE · 2012: STRATEGY ANALYTICS; SMARTPHONES
+  SHIPPED: two planks on one scale (2010 · 103.6 MILLION, 2012 · 35.1 MILLION), the missing two-thirds dashed: **−66%** · COMPUTED on
+  "two-thirds"; PHONE UNIT · OPERATING PROFIT · ONE LOG = €100 MILLION: 2007 75.84 logs (€7.58B), 2012 11 logs LEFT of a zero line,
+  their ends painted violet: **−€1.1B** on "one point one"; SHARE PRICE · HELSINKI: two bars on one scale (€28.60, €1.33), **−95%** on
+  "ninety-five" · Q4 2007 HIGH · Q3 2012 LOW · PAST PRICES · NOT A FORECAST; footer NOKIA 20-F 2008, 2011, 2012 · 2012 SHARE: STRATEGY
+  ANALYTICS (IN THE 20-F 2012) / EUROS OF EACH YEAR · NOT ADJUSTED FOR INFLATION · PHONE UNIT = DEVICES & SERVICES. Line 65: the
+  camera eases back (spotlight off), the violet arrow out LEFT at E(65) − 0.05 (y + 860, over the water), Veil 0.30; then scene.py's
+  turn: U4 stencilled (stage 1's PAYOFF[4]), the bend down to J5, V re-painted violet.
+
+### What chapter 5 contains (V · THE SALE, lines 66-76)
+
+- A (66) **AUG 2013** (on "August") · NOKIA SIEMENS NETWORKS: two half planks NOKIA · 50% | SIEMENS · 50%, the Siemens half lit on
+  "Siemens'" and **BOUGHT** sprayed on it on "half"; **€1.7 BILLION** (violet, on "one point seven") · FOR SIEMENS' 50% · CLOSED 7 AUG
+  2013 · NOKIA 20-F 2014 · ANNOUNCED 1 JUL 2013; right, a generic mast and phone (violet link on "networks") · NETWORKS · 100% NOKIA ·
+  **KEPT** stencil-sprayed violet 0.45 s after "networks" · SEE CHAPTER VI.
+- B (67-69) **3 SEP 2013** (on "September") · MICROSOFT AGREES TO BUY · THE PHONE BUSINESS + A PATENT LICENCE · MICROSOFT RELEASE · 3
+  SEP 2013; **1A's price booms return** at 1A's size and pitch (pitch 29, d 25, length 300, bundle gap 22; the licence starts a new
+  bundle, as 1A): 37.9 faint logs fill on "three point seven nine" (**€3.79B · BUSINESS**), 16.5 on "one point six five" (**€1.65B ·
+  PATENT LICENCE · 10 YEARS**), **= €5.44 BILLION** (violet) on "licence"; ONE LOG = €100 MILLION · THE SAME LOGS AS CHAPTER I; right,
+  32 small figures (ONE FIGURE = 1,000 PEOPLE) light on "thirty-two" and walk a step right on "move": **≈ 32,000** PEOPLE · EXPECTED
+  TO TRANSFER.
+- C (70) **P04** pinned left (A NOKIA LUMIA ON A MICROSOFT DESK · PHOTO: MATTY RING · CC BY 2.0); **KEPT**: NETWORKS and PATENTS planks
+  lit on their words; **SOLD** (downstream column): THE PHONES lit on "phones", SOLD sprayed on it, pushed off the raft's downstream
+  (right) end on "kept" and drifting away in the river (2B's SoldPlank, dir +1) · TO MICROSOFT · NOT THE COMPANY · NOKIA 20-F 2014 ·
+  MICROSOFT RELEASE · 3 SEP 2013.
+- D (71-73) CHENNAI PLANT · SRIPERUMBUDUR, plain and quiet: **25 APR 2014** (on "April") · MICROSOFT DEAL · CLOSED · **CHENNAI · NOT IN
+  THE DEAL** (on "Chennai") · NOKIA RELEASE · 25 APR 2014; **FROM 1 NOV 2014** (violet, on "first of November") · PHONE PRODUCTION
+  SUSPENDED · MICROSOFT'S ORDERS HAD ENDED · AFP · THE REGISTER · PCWORLD · 7 OCT 2014; a timeline 2006-2015 from 3B's 2 JAN 2006 ·
+  PRODUCTION STARTS to APR and NOV 2014; **TAX DISPUTE** · ASSETS FROZEN and **THOUSANDS OF JOBS** lit on their words. No amounts, no
+  headcount, no blame, no politics, no official or government named, no picture of the plant.
+- E (74-75) MICROSOFT'S FIGURES · US$, AS IT REPORTED THEM: **17 JUL 2014** · **≈ 12,500 JOBS** (on "twelve thousand") · TIED TO NOKIA
+  DEVICES & SERVICES · OF UP TO 18,000 CUTS · 12.5 figures · MICROSOFT RELEASE (8-K) · 17 JUL 2014; **8 JUL 2015** · **$7.6 BILLION**
+  (on "seven point six") · IMPAIRMENT ('WRITE-DOWN') · UP TO **7,800 MORE JOBS** (on "seven thousand") · 7.8 figures · 'PRIMARILY'
+  PHONES · NOT CONVERTED TO € · ONE FIGURE = 1,000 JOBS · MICROSOFT RELEASE (8-K) · 8 JUL 2015. The two counts are shown apart (never
+  as parts of the 32,000).
+- F (76) LEFT AFTER THE SALE · 2014: a dashed empty place THE PHONES · SOLD (lit on "sold"); three pale planks **NOKIA NETWORKS · HERE ·
+  NOKIA TECHNOLOGIES** (the 20-F 2014's three businesses; `lit_t=1e9`: they stay faint, waiting for VI); a violet **?** (sten 560) on
+  "left" · NOKIA 20-F 2014 · 'THREE BUSINESSES'; the violet arrow out RIGHT at E(76) − 0.05, Veil 0.30; then scene.py's turn: U5
+  stencilled (stage 1's PAYOFF[5]), the bend down to J6, VI re-painted violet, the ch6 placeholder's 6A.
+
+### Checked (stage 3, final code, final timing)
+
+- `out/contact_ch04.jpg` (30 stills: one per line + every station's arrival, the 4A->4B glide, the 4E push, the 4F pull-back) and
+  `out/contact_ch05.jpg` (19 stills: one per line + arrivals, a glide, the SOLD plank sprayed and pushed); 1080p sheets of every
+  station (the memo loop and the conveyor close up); strips of the 3->4, 4->5 and 5->6 turns (payoff stencilled on U3 / U4 / U5, the
+  bend, J4 / J5 / J6 re-painted, the glide onto 4A / 5A / the ch6 placeholder: clean): `out/strips_ch04_05.jpg` (the three turns
+  and the 4A->4B, 5A->5B glides).
+- 720p drafts with the voice: **`out/draft_ch04.mp4`** (205.5-307.5 s) and **`out/draft_ch05.mp4`** (305.8-370.0 s); frames pulled at
+  the hit words: `out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`.
+- `scratchpad/L033/tools/checks33.py films/L033_nokia 206.0 370.0 0.2`: **0 findings**. `rule433.py films/L033_nokia 45 76`: only the
+  memo's and the study's own words on their RECREATION pages (lines 52, 53, 57), as the brief allows. `make_beats.py`: 0 warnings.
+  `python3 films/L033_nokia/facts.py`: every assert passes.
+- Fixed after the passes: the source notes of 4B's 5800 ran off the raft (column moved, shorter attribution); 4C's percentages sat on
+  the gauge staffs (now beside them, on their levels; the dashed level starts after 52%); 4D pushed in and cut the photo's labels
+  at the frame edge (now no push-in) and its date touched the top 7 % (page shorter); the memo's violet loop was under the page
+  (z 40); 4E's study source collided with its header and the line-57 push cut the right column (gentler push, source under the
+  answer); 4F's panel headers ran into each other (shorter heads, re-spaced columns), the footer ran off the raft, the price note
+  touched the footer; 5A's BOUGHT spray covered SIEMENS · 50% (now in the plank's lower half, a SoldPlank without a push); 5B's / 5E's
+  pale figures were invisible before their word (darker pale); 5C's SOLD plank left too early (now pushed on "kept"); 5F's lower
+  half was empty (re-balanced); the conveyor only flickered in the first draft (15 a second at 30 frames a second = half a phone
+  pitch a frame: two phases), now two lanes at half the rate each with irregular spacing and a short motion trail (checked frame
+  by frame); 5A's KEPT came 0.6 s before the glide (now 0.45 s after "networks"); make_beats flagged "UP TO 10,000" / "UP TO 7,800" (its comma split): "UP TO" is now its own string.
+
+### For stage 4, from stage 3
+
+- **Timing unchanged.** Chapter 6 starts at L(77) = 369.18 s; the 5->6 turn lands on J6 at L(77) − 0.45 and chapter 6's first key is
+  due at L(77) + 0.45 .. 0.55 on 6A (x 27,000, y 21,000: reach 6 travels LEFT).
+- **Callbacks now on screen for VI and the finale**: (a) **5A's KEPT** spray on NETWORKS (· SEE CHAPTER VI) and **5C's KEPT: NETWORKS,
+  PATENTS** planks -> 6A (line 77 "That was what Nokia kept") and 6C (patents); (b) **5F's three pale planks** (NOKIA NETWORKS · HERE ·
+  NOKIA TECHNOLOGIES = `F.LEFT_PLANKS_S`, `items.Plank(..., lit_t=1e9)`) wait at 5F (27,000, 16,800): VI can draw them again and light
+  them (HERE sold Dec 2015: `F.HERE_SALE`), or the finale can light them; (c) **4D's memo page** -> 6F (lines 95-96, the hindsight
+  sentence `F.Q_HINDSIGHT`): draw `items.DocPage` again with `header=F.MEMO_HEAD_S`, the same two footer strings (`F.MEMO_FOOT_S`,
+  `F.MEMO_SRC_S`) and `None` rows for the rest; (d) **4E's ring A** (Ring r 66 + Land "A" in sten 96): 6C re-draws ring B the same way
+  (OPEN QUESTION B · ANSWERED); (e) **4F's share-price bars** (`items.VBars`, `F.PRICE_HI` / `F.PRICE_LO`, `F.PRICE_FALL4_S`,
+  `F.PRICE_NOTE_S`) suit line 94's picture ("did not protect its shareholders"); (f) **"Twice."**: 2B's sold planks and 5C's SOLD
+  plank (THE PHONES) are the two sell-offs; 2F's tally stick waits for its second notch; (g) 1A's two booms: 5B drew the price split
+  again at 1A's exact size and pitch.
+- New sound-cue kinds from stage-3 items: Conveyor / MonthStrip / Gauge / People / VBars "tick", TimeAxis / Device "pop" (plus the
+  existing "spray", "splash", "slide", "plank", "pencil", "logs", "blip"). Good fits: a soft belt rattle under 4A only (the conveyor
+  runs from 4A's arrival), gauge ticks, quiet wooden knocks for the people counts; still no music swell on IV, nothing mocking, and
+  5D (Chennai) and 5E (Microsoft's cuts) should stay quiet.
+- Speed: probes about 7 s a sheet; the drafts ran at about 2 frames/s a worker (see `scratchpad/L033/s3/draft_ch0*.log`).
+
+### Unsure (stage 3)
+
+- **The myth plank** (4B) shows the claim the voice reads ('NOKIA IGNORED / TOUCH SCREENS', struck through): the brief asked for it;
+  it is split over two strings, so rule 5's checker passes, but the viewer reads the claim while hearing it (it is the thing being
+  checked). Same habit as stage 2 (split strings): "UP TO" + "10,000", "UP TO" + "7,800 MORE JOBS".
+- **4F is dense**: six panels for 27.6 s and seven lines; it reads at 1080p (every text ≥ 20 px caps, checks clean) but it is the
+  busiest raft of the film. The market-value comparison (≈ €102B -> ≈ €10.9B, `F.MV_2012_S`) was left out for space.
+- **Figures for job cuts** (4F, 5E) are small generic pictograms lit in dark ink (no violet on people): calm, but stage 4 / the owner
+  may prefer bars. Microsoft's 12,500 and 7,800 are shown apart, never as part of the 32,000.
+- The memo sentence ends with "..." because facts.py gives "The battle of devices has now become a war of ecosystems" without a
+  full stop (the memo sentence continues); the voice reads it as a full sentence (line 52's `text`).
+- 4F's job-cut source is NOKIA 20-F 2012 (the research's source for both plans), not "Nokia releases" as the brief put it.
+- 4A's 26-month and 4C's ≈ 15-point figures and 4F's −66% are computed (asserted, labelled COMPUTED / EARLIER); "≈ 1½ YEARS LATE"
+  is INSEAD's "one and a half years late" re-worded (rule 5: line 49 says "a year and a half late").
+- The SOLD plank (5C) slides into the river on "kept" and is out of frame by the glide (the raft's right end is the frame edge).
+- Station keys follow stages 1-2 (arrival L + 0.45): where a line's first words carry the hit (4F's "February", 5A's "August"), the
+  figure lands while the camera is still finishing its glide.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Reach, direction | State |
@@ -467,8 +638,8 @@ channel (no long film used a river, rafts or violet; nearest: Short 164's dawn r
 | 1 I The mill on the rapids | `chapters/ch01.py` | 1-21 | 0.40 | 95.52 | 95.1 s | 293 | reach 1 (y 0), right | BUILT (stage 1) |
 | 2 II Sell the past | `chapters/ch02.py` | 22-31 | 98.32 | 147.07 | 48.8 s | 146 | reach 2 (y 4,200), left | BUILT (stage 2) |
 | 3 III Four in ten | `chapters/ch03.py` | 32-44 | 149.87 | 206.24 | 56.4 s | 178 | reach 3 (y 8,400), right | BUILT (stage 2) |
-| 4 IV The fall | `chapters/ch04.py` | 45-65 | 209.04 | 306.48 | 97.4 s | 296 | reach 4 (y 12,600), left | placeholder (stage 3) |
-| 5 V The sale | `chapters/ch05.py` | 66-76 | 309.28 | 366.38 | 57.1 s | 181 | reach 5 (y 16,800), right | placeholder (stage 3) |
+| 4 IV The fall | `chapters/ch04.py` | 45-65 | 209.04 | 306.48 | 97.4 s | 296 | reach 4 (y 12,600), left | BUILT (stage 3) |
+| 5 V The sale | `chapters/ch05.py` | 66-76 | 309.28 | 366.38 | 57.1 s | 181 | reach 5 (y 16,800), right | BUILT (stage 3) |
 | 6 VI What was left | `chapters/ch06.py` | 77-98 | 369.18 | 467.77 | 98.6 s | 297 | reach 6 (y 21,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 99-100 | 471.37 | 478.25 | 6.9 s + 8.72 s tail (end 486.97) | 27 | U6, then the lift-off to the whole river | placeholder (stage 4) |
 
@@ -581,7 +752,9 @@ t)]`), `Pins`, `Ticket`, `LitTxt`, `Rule`, `Arrow`, `Bracket`, `Ring`, `Loop`, `
 `wrap_words` (font "serif"), `type_out`, `draw_log`, `draw_raft`. Stage 2 added (docstring "Added in stage 2"): `Spray` (+
 `plate_from=`, `draw_local`), `SoldPlank` (+ `push_t`, `edge_x`, `dir`, `lane`), `ShareRow` (+ `steps=[(t, k)]` fractional,
 `smart=`), `draw_smartphone`, `TorchPhone`, `LogEnds`, `Tiles` (`style='week'|'crate'`, `.size()`), `ShareLine` (+ `px`, `py`),
-`draw_slab`, `TwoShapes` (+ `xs()`), `Tally` (+ `notch_x(k)`), `MastPhone`, `NamePlank`; `LogBoom(faint=)`.
+`draw_slab`, `TwoShapes` (+ `xs()`), `Tally` (+ `notch_x(k)`), `MastPhone`, `NamePlank`; `LogBoom(faint=)`. Stage 3 added
+(docstring "Added in stage 3"): `Conveyor`, `MonthStrip` (+ `cell_xy`), `TimeAxis` (+ `px`), `draw_penslab`, `Device`, `Gauge` (+
+`py`), `FallRow`, `People` (+ `move=`), `VBars`; `SpeechPage` / `DocPage` take `None` lines (grey rows inside the set block).
 
 ## Probing one chapter
 
@@ -610,7 +783,11 @@ the research file + `scratchpad/L033/facts/header.txt` + `film_block.py`: do NOT
 1080p still, optionally cropped), `sheet33.py PROJECT OUT t,t,... [cols]` (1080p frames on 960 x 540 tiles with the 74 % line),
 `frames_exact33.py VIDEO OUT T0 t,t,...` (draft frames picked by frame number: exact), `heroes_s2_33.py` (hero / typed of lines
 22-44; asserts text / spoken / gap unchanged), `drafts_s2.sh` (the two 720p drafts, run detached), `facts/stage2_block_s2.py`
-(the source of facts.py's stage-2 block: already appended, do NOT append again). All copied to `tools/long_film/L033/`.
+(the source of facts.py's stage-2 block: already appended, do NOT append again). Stage 3 added: `heroes_s3_33.py` (hero / typed
+of lines 45-76; asserts id / text / spoken / gap unchanged), `drafts_s3.sh` (the two 720p drafts, run detached), `measure33.py`
+(string widths in world px: `size|font|track|text` lines on stdin), `facts/stage3_block_s3.py` (the source of facts.py's stage-3
+block: already appended, do NOT append again); stage 3's scratch: `scratchpad/L033/s3/` (logs, stills, the pre-stage-3 copies of
+facts.py, items.py and script.json). All copied to `tools/long_film/L033/`.
 
 ## Known quirks and traps
 
@@ -637,6 +814,12 @@ the research file + `scratchpad/L033/facts/header.txt` + `film_block.py`: do NOT
   `Tiles.t_of(i)` gives each tile's fill time. `ShareLine` plots a year's point at yr + 0.5 (its ticks too); a quarter such as
   Q4 2007 is passed as 2007.85. facts.py's `_in_doc(phrase)` checks a quote against the research docstring with whitespace
   normalised. `frames.py`'s ffmpeg `-ss` seek is fine but the tiles are small: check doubtful moments with `still33.py`.
+- (stage 3) Marks (`Loop`, `Ring`) have z 20: on a page (`DocPage` z 30) pass `z=40` or they hide under it. `SoldPlank(...,
+  spray=None, push_t=None)` is a plank whose text sits in its upper half (5A pairs it with a sprayed one); `spray="BOUGHT"` works.
+  `People` figures are laid out pale (`pale=0.75`, a darker tan) and lit dark; counts may be fractional (12.5). make_beats' typed
+  lint splits phrases on commas, so "UP TO 10,000" reads as "UP TO 10" (spoken in the caption text): keep "UP TO" a separate
+  string. Fira Sans Condensed caps run about 0.6 em a character with tracking: measure (`measure33.py`) before setting a long note
+  in a narrow panel; 80 is the notes' floor, 66 the pages' floor (serif 68 for page text: its caps are 0.67 em).
 
 ## Remaining checklist
 
@@ -651,8 +834,11 @@ the research file + `scratchpad/L033/facts/header.txt` + `film_block.py`: do NOT
       warnings), the stage-2 facts block (all asserts pass), recreations R4-R6, new items, the 1->2, 2->3, 3->4 turns stripped
       (`out/strips_ch02_03.jpg`), `out/contact_ch02.jpg` / `contact_ch03.jpg`, 720p drafts `out/draft_ch02.mp4` /
       `draft_ch03.mp4` with frame sheets, checks33 0 findings, rule433 clean but for the documents. No new photos (429).
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`): OPEN QUESTION A answered (4E), the memo and the study pages, Chennai
-      (5C) with care, Microsoft's figures attributed; hero / typed of lines 45-76; turns 4->5, 5->6.
+- [x] Stage 3 (29 Dec 2026): chapters IV-V (`ch04.py`, `ch05.py`): OPEN QUESTION A answered (4E), the memo (4D) and the study
+      (4E) pages, Chennai (5D) with care, Microsoft's figures attributed (5E); hero / typed of lines 45-76 (make_beats 0 warnings);
+      the stage-3 facts block (all asserts pass); recreations R7-R10; new items; the 3->4, 4->5, 5->6 turns stripped;
+      `out/contact_ch04.jpg` / `contact_ch05.jpg`; 720p drafts `out/draft_ch04.mp4` / `draft_ch05.mp4` with frame sheets; checks33 0
+      findings; rule433 clean but for the documents.
 - [ ] Stage 4: chapter VI (`ch06.py`), OPEN QUESTION B and the network callback, the lessons and limits, the finale and end
       screen (`chapters/finale.py`; the right 40 % measured empty for the last 16 s), continuity checks, sound (effects and,
       if wanted, a score), the mix, the full 1080p render with captions and its review, the thumbnail, `credits.md`, the
