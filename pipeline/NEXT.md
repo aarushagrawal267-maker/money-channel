@@ -300,3 +300,5 @@
 - Short 177 uploaded: 2XorNMp8kCM, private, publishAt 2027-01-19T17:00:00Z (Tue 19 Jan 22:30 IST), processed, thumbnail set, playlist added.
 
 - Short 178 uploaded: dHXwJ_RobBs, private, publishAt 2027-01-20T01:00:00Z (Wed 20 Jan 06:30 IST), processed, thumbnail set. L033_nokia research started (long for Wed 20 Jan 23:30 IST); Short 179 big_mac_index_9_04 in production.
+
+- 29 Dec: L033_nokia research done and committed (b6f6f7e). Stage-1 brief ready at scratchpad/briefL033_1.txt; stage 1 starts after Short 179 (one film agent at a time). Scratch cleanup removed the L031/L032 helper-script folders by mistake; the L030 helpers are now kept in the repo at tools/long_film/ (d74f4af). Lesson: never delete scratchpad/L0xx folders; delete only Short review folders.
