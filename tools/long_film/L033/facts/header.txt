@@ -1,0 +1,69 @@
+L033_nokia: every number the film shows or says (stage 1, 29 Dec 2026). READ THIS BEFORE ANY CHAPTER.
+
+"Why Nokia Lost: One Year of Phone Profit Beat the Sale Price". Long film, 16:9, 6 chapters + a finale, airs Wed 20 Jan
+2027, 23:30 IST. A NEW topic (planned as L012_nokia, never made), pillar case_study, currency EUR (Nokia reports in
+euros). NO NEW RESEARCH: every fact, figure, date and quote comes from pipeline/specs/L033_nokia_research.py and
+pipeline/specs/L033_nokia_sources.md (built by the researcher on 29 Dec 2026).
+
+Layout of this file:
+  1. this docstring: the film's care rules and honesty notes, then the research file's docstring VERBATIM (its sources,
+     tag by tag)
+  2. THE MODEL BLOCK: lines 205-733 of pipeline/specs/L033_nokia_research.py copied VERBATIM (constants with their
+     source comments, NET_SALES, OP_PROFIT, DS, SHARE_NOKIA_EST, UNITS_M, MEMO, DEAL, MS, FY25, the derived values,
+     TRUE_SCALE, every assert, TITLE_IDEA / TITLE_60 / TITLE_ALTERNATES, LATEST, TIME_SENSITIVE, LEFT_OUT, CARE, STORY,
+     PHOTOS). Checked equal line by line by stage 1 (assemble_facts33.py). LATER STAGES NEVER EDIT IT.
+  3. THE FILM BLOCK (stage 1): formatters, dated source labels, the unit (ONE LOG), every on-screen string of chapter 1,
+     the voice's figures for chapters 2-6 (asserted now, so later stages only lay them out), CHAPTERS (the J boards),
+     PAYOFF (the U boards), DISCLAIMER, LEGEND.
+  4. Later stages ADD their own blocks at the END (above the `__main__` line; never inside 2 or 3).
+`python3 films/L033_nokia/facts.py` re-runs every assert and prints a summary.
+
+CARE RULES (the research file's CARE section and the stage-1 brief; every stage, every frame)
+- THE FALL HAS EXPLANATIONS, EACH WITH ITS OWNER: (a) the CEO's memo to staff (Feb 2011): exact words only, as published
+  by Engadget (8 Feb 2011), shown as a labelled RECREATION (MEMO below; "Never trim inside a sentence without '...'");
+  (b) the 2016 study (Vuori & Huy, Administrative Science Quarterly, 76 interviews): "a study of Nokia found ...",
+  informant quotes ANONYMOUS ("one Nokia manager told the researchers ..."), the researchers' rejection of "complacent /
+  didn't see it coming / technically inferior" is THEIR argument; (c) the numbers (20-F, Gartner) are facts. No single
+  cause is fact. Use the memo's own hindsight sentence (line 99-100).
+- LIVING PEOPLE (Ollila b. 1950, Kallasvuo b. 1953, Elop, Siilasmaa, Hotard, Nuovo): roles, dates and their own
+  published words only. No blame on a named person, no "Trojan horse", no pay, no private life, no mockery. The study's
+  anonymous characterisations of "the CEO" / "the chairman" are NOT used. Photos of living people NEVER carry a number
+  or a red / accent mark over the face (stephen_elop.jpg is 2015, as a Microsoft EVP: label it so).
+- INDIA: warm and factual, no nostalgia overclaims: Wharton (Aug 2007) "58%" with its date; the 1100 as Guinness puts it
+  ("biggest-selling mobile phone", "more than 250 million units", "The Penny"); the Chennai (Sriperumbudur) plant's
+  opening (production 2 Jan 2006) and the suspension of phone production (1 Nov 2014) after Microsoft ended its orders,
+  with assets frozen in a tax dispute: stated plainly, no blame, no politics, no amounts. Today: 18,300 employees in India
+  (2025 average) and a Nokia factory in Chennai making base stations (20-F 2025; the largest production site Nokia owns
+  by floor area). NEVER claim it is the same building as the phone plant.
+- MICROSOFT / APPLE: Microsoft bought the PHONE BUSINESS (Devices & Services, EUR 3.79B) plus a 10-year patent licence
+  (EUR 1.65B), NOT Nokia. Microsoft's $7.6B impairment (Jul 2015) and its job cuts are MICROSOFT'S OWN FIGURES
+  (attributed). No gloating. Apple: "among Nokia's patent licensees" (20-F 2025) and the 14 Jun 2011 settlement
+  (one-time payment + ongoing royalties, AMOUNTS CONFIDENTIAL). Never "Apple pays Nokia billions".
+- MONEY: no advice to buy, sell or hold Nokia, Microsoft, Apple or any security. Share-price falls are history, with
+  dates. On screen: PAST_RESULTS and NOT_ADVICE. Market value today only with "about" and its date (aggregator), or not
+  at all.
+- TONE: Nokia is not a joke: no laughing, no "dinosaur", no mockery of the fall. It built the GSM world and still runs
+  much of it.
+
+HONESTY NOTES (the brief, 29 Dec 2026; keep them in every chapter)
+- "FOUR IN TEN" / 40% is ALL phones in Q4 2007 (Nokia's own estimate, 6-K of 24 Jan 2008); "ABOUT HALF" is SMARTPHONES in
+  2007 (20-F 2007, Nokia's estimate). NEVER "one in two phones".
+- MARKET VALUES at the 2000 high and at the end of 2007 / 2012 are DERIVED (20-F share counts x prices): the voice says
+  "about", the screen says CALCULATED FROM NOKIA'S ANNUAL REPORTS (CALC_MV). Today's market value (EUR 43.76B, 28 Dec
+  2026) is an aggregator figure (SECOND): only with "about" and its date, or left out (stage 1 leaves it out).
+- THE COMPARISON 2007 PROFIT VS 2013 PRICE spans six years: always say / show both years.
+- MYTHS (LEFT_OUT): Nokia had touch screens (the 7710 with pen and touch screen, announced 2 Nov 2004) but its first
+  mass touch phone (5800, Oct 2008) came "one and a half years late" (INSEAD); the researchers argue Nokia DID see the
+  iPhone coming (attributed); Nokia began as a WOOD PULP MILL, not a rubber-boot maker; Nokia did not invent Snake (it
+  shipped its version on the 6110 in 1997); "We didn't do anything wrong, but somehow, we lost" has NO primary source:
+  never used, anywhere.
+- ALL EURO FIGURES ARE NOMINAL (euros of each year, no inflation adjustment anywhere; NOMINAL on screen wherever two years'
+  euros are compared). US$ or Rs only where the research gives a conversion (ECB, 28 Dec 2026, only for 2025-26
+  figures) or where the figure is Microsoft's own (in $). Historic euros are never converted at 2026 rates.
+- Quotes only exactly as MEMO / Q_ constants give them, attributed on screen with source and date. A quote the narrator
+  reads is shown on a printed RECREATION page (items.DocPage), never ALSO typed as a caption (show a phrase one way).
+- NO DRAWN COPIES: company names in plain type only; no company logo drawn as artwork; drawn phones are GENERIC shapes
+  ("candybar" / "touchscreen") never a real model's exact design or menu screens; real models appear only as credited
+  photos. No recreation of the Snake game. No politics.
+- DISCLAIMER on screen (legend plate, the lessons, the finale): FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT
+  AFFILIATED WITH NOKIA, HMD, MICROSOFT OR APPLE.
