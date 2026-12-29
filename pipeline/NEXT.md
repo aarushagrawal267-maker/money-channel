@@ -316,3 +316,5 @@
 - L035 Infosys stages 1-3 committed; stage 4 running. Reminder trig_01Krb7oV56eGMrZ3AMFCWADF (17 Jan 2027 10:00 IST) re-checks Infosys Q3 FY27 guidance vs line 82 before air (dated wording keeps the film true; add a dated description note if guidance changed).
 
 - L035 Infosys uploaded: uUUGxnLkKiA, private, publishAt 2027-01-25T18:00:00Z (Mon 25 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 181 pixar_10m_to_7_4b in production.
+
+- Short 181 uploaded: B-O-Hv3Ox-s, private, publishAt 2027-01-21T01:00:00Z (Thu 21 Jan 06:30 IST), processed, thumbnail set. L036 scam_1992 stage 1 started (long for Wed 27 Jan 23:30 IST).
