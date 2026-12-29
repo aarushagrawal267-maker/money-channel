@@ -1,0 +1,1711 @@
+{
+ "duration": 451.342,
+ "cues": [
+  {
+   "type": "room",
+   "t": 0.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 100
+  },
+  {
+   "type": "air",
+   "t": 9.333,
+   "gain": 0.06,
+   "dur": 0.9,
+   "seed": 101
+  },
+  {
+   "type": "room",
+   "t": 10.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 102
+  },
+  {
+   "type": "tap",
+   "t": 11.2,
+   "gain": 0.072,
+   "seed": 103
+  },
+  {
+   "type": "card",
+   "t": 16.616,
+   "gain": 0.048,
+   "seed": 104
+  },
+  {
+   "type": "card",
+   "t": 17.42,
+   "gain": 0.048,
+   "seed": 105
+  },
+  {
+   "type": "card",
+   "t": 18.56,
+   "gain": 0.048,
+   "seed": 106
+  },
+  {
+   "type": "room",
+   "t": 20.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 107
+  },
+  {
+   "type": "card",
+   "t": 21.2,
+   "gain": 0.048,
+   "seed": 108
+  },
+  {
+   "type": "jute",
+   "t": 23.456,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 109
+  },
+  {
+   "type": "clinklo",
+   "t": 24.556,
+   "gain": 0.06,
+   "seed": 110
+  },
+  {
+   "type": "card",
+   "t": 26.18,
+   "gain": 0.048,
+   "seed": 111
+  },
+  {
+   "type": "room",
+   "t": 30.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 112
+  },
+  {
+   "type": "card",
+   "t": 31.04,
+   "gain": 0.048,
+   "seed": 113
+  },
+  {
+   "type": "card",
+   "t": 39.6,
+   "gain": 0.048,
+   "seed": 114
+  },
+  {
+   "type": "room",
+   "t": 40.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 115
+  },
+  {
+   "type": "card",
+   "t": 44.538,
+   "gain": 0.048,
+   "seed": 116
+  },
+  {
+   "type": "card",
+   "t": 45.148,
+   "gain": 0.048,
+   "seed": 117
+  },
+  {
+   "type": "card",
+   "t": 46.08,
+   "gain": 0.048,
+   "seed": 118
+  },
+  {
+   "type": "card",
+   "t": 46.688,
+   "gain": 0.048,
+   "seed": 119
+  },
+  {
+   "type": "jute",
+   "t": 48.317,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 120
+  },
+  {
+   "type": "clinklo",
+   "t": 49.417,
+   "gain": 0.06,
+   "seed": 121
+  },
+  {
+   "type": "room",
+   "t": 50.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 122
+  },
+  {
+   "type": "card",
+   "t": 56.38,
+   "gain": 0.048,
+   "seed": 123
+  },
+  {
+   "type": "room",
+   "t": 60.0,
+   "gain": 0.0158,
+   "dur": 12.0,
+   "seed": 124
+  },
+  {
+   "type": "card",
+   "t": 62.44,
+   "gain": 0.048,
+   "seed": 125
+  },
+  {
+   "type": "jute",
+   "t": 62.707,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 126
+  },
+  {
+   "type": "clinklo",
+   "t": 63.807,
+   "gain": 0.0432,
+   "seed": 127
+  },
+  {
+   "type": "card",
+   "t": 64.782,
+   "gain": 0.048,
+   "seed": 128
+  },
+  {
+   "type": "room",
+   "t": 70.0,
+   "gain": 0.01,
+   "dur": 12.0,
+   "seed": 129
+  },
+  {
+   "type": "tick",
+   "t": 71.32,
+   "gain": 0.042,
+   "seed": 130
+  },
+  {
+   "type": "jute",
+   "t": 79.44,
+   "gain": 0.0202,
+   "dur": 1.2,
+   "seed": 131
+  },
+  {
+   "type": "room",
+   "t": 80.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 132
+  },
+  {
+   "type": "clinklo",
+   "t": 80.64,
+   "gain": 0.06,
+   "seed": 133
+  },
+  {
+   "type": "card",
+   "t": 81.597,
+   "gain": 0.048,
+   "seed": 134
+  },
+  {
+   "type": "air",
+   "t": 82.133,
+   "gain": 0.06,
+   "dur": 0.9,
+   "seed": 135
+  },
+  {
+   "type": "pencil",
+   "t": 88.8,
+   "gain": 0.066,
+   "seed": 136
+  },
+  {
+   "type": "room",
+   "t": 90.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 137
+  },
+  {
+   "type": "jute",
+   "t": 96.815,
+   "gain": 0.09,
+   "dur": 0.8,
+   "seed": 138
+  },
+  {
+   "type": "brush",
+   "t": 96.965,
+   "gain": 0.2,
+   "dur": 0.7,
+   "seed": 139
+  },
+  {
+   "type": "bird",
+   "t": 97.565,
+   "gain": 0.05,
+   "seed": 140
+  },
+  {
+   "type": "jute",
+   "t": 97.615,
+   "gain": 0.09,
+   "dur": 0.4,
+   "seed": 141
+  },
+  {
+   "type": "jute",
+   "t": 98.015,
+   "gain": 0.09,
+   "dur": 0.6,
+   "seed": 142
+  },
+  {
+   "type": "jute",
+   "t": 98.615,
+   "gain": 0.09,
+   "dur": 0.45,
+   "seed": 143
+  },
+  {
+   "type": "dab",
+   "t": 99.165,
+   "gain": 0.12,
+   "seed": 144
+  },
+  {
+   "type": "jute",
+   "t": 99.365,
+   "gain": 0.054,
+   "dur": 0.45,
+   "seed": 145
+  },
+  {
+   "type": "clinklo",
+   "t": 99.815,
+   "gain": 0.06,
+   "seed": 146
+  },
+  {
+   "type": "room",
+   "t": 100.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 147
+  },
+  {
+   "type": "stamp",
+   "t": 100.43,
+   "gain": 0.16,
+   "seed": 148
+  },
+  {
+   "type": "paper",
+   "t": 100.6,
+   "gain": 0.06,
+   "seed": 149
+  },
+  {
+   "type": "stamp",
+   "t": 101.13,
+   "gain": 0.16,
+   "seed": 150
+  },
+  {
+   "type": "paper",
+   "t": 101.3,
+   "gain": 0.06,
+   "seed": 151
+  },
+  {
+   "type": "stamp",
+   "t": 101.83,
+   "gain": 0.16,
+   "seed": 152
+  },
+  {
+   "type": "paper",
+   "t": 102.0,
+   "gain": 0.06,
+   "seed": 153
+  },
+  {
+   "type": "stamp",
+   "t": 102.53,
+   "gain": 0.16,
+   "seed": 154
+  },
+  {
+   "type": "paper",
+   "t": 102.7,
+   "gain": 0.06,
+   "seed": 155
+  },
+  {
+   "type": "stamp",
+   "t": 103.23,
+   "gain": 0.16,
+   "seed": 156
+  },
+  {
+   "type": "paper",
+   "t": 103.4,
+   "gain": 0.06,
+   "seed": 157
+  },
+  {
+   "type": "stamp",
+   "t": 103.93,
+   "gain": 0.16,
+   "seed": 158
+  },
+  {
+   "type": "paper",
+   "t": 104.877,
+   "gain": 0.06,
+   "seed": 159
+  },
+  {
+   "type": "paper",
+   "t": 106.12,
+   "gain": 0.06,
+   "seed": 160
+  },
+  {
+   "type": "jute",
+   "t": 107.197,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 161
+  },
+  {
+   "type": "clinklo",
+   "t": 108.297,
+   "gain": 0.06,
+   "seed": 162
+  },
+  {
+   "type": "card",
+   "t": 108.442,
+   "gain": 0.048,
+   "seed": 163
+  },
+  {
+   "type": "room",
+   "t": 110.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 164
+  },
+  {
+   "type": "card",
+   "t": 110.34,
+   "gain": 0.048,
+   "seed": 165
+  },
+  {
+   "type": "pencil",
+   "t": 113.12,
+   "gain": 0.054,
+   "seed": 166
+  },
+  {
+   "type": "jute",
+   "t": 114.44,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 167
+  },
+  {
+   "type": "paper",
+   "t": 115.0,
+   "gain": 0.06,
+   "seed": 168
+  },
+  {
+   "type": "clinklo",
+   "t": 115.54,
+   "gain": 0.06,
+   "seed": 169
+  },
+  {
+   "type": "paper",
+   "t": 117.6,
+   "gain": 0.06,
+   "seed": 170
+  },
+  {
+   "type": "brass",
+   "t": 118.55,
+   "gain": 0.16,
+   "seed": 171
+  },
+  {
+   "type": "room",
+   "t": 120.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 172
+  },
+  {
+   "type": "paper",
+   "t": 121.1,
+   "gain": 0.06,
+   "seed": 173
+  },
+  {
+   "type": "jute",
+   "t": 122.726,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 174
+  },
+  {
+   "type": "clinklo",
+   "t": 123.826,
+   "gain": 0.06,
+   "seed": 175
+  },
+  {
+   "type": "room",
+   "t": 130.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 176
+  },
+  {
+   "type": "patter",
+   "t": 131.42,
+   "gain": 0.048,
+   "dur": 1.0,
+   "seed": 177
+  },
+  {
+   "type": "jute",
+   "t": 137.832,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 178
+  },
+  {
+   "type": "clinklo",
+   "t": 138.932,
+   "gain": 0.06,
+   "seed": 179
+  },
+  {
+   "type": "room",
+   "t": 140.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 180
+  },
+  {
+   "type": "room",
+   "t": 150.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 181
+  },
+  {
+   "type": "jute",
+   "t": 151.526,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 182
+  },
+  {
+   "type": "pencil",
+   "t": 151.676,
+   "gain": 0.09,
+   "seed": 183
+  },
+  {
+   "type": "clinklo",
+   "t": 152.626,
+   "gain": 0.06,
+   "seed": 184
+  },
+  {
+   "type": "tick",
+   "t": 153.42,
+   "gain": 0.048,
+   "seed": 185
+  },
+  {
+   "type": "tick",
+   "t": 154.681,
+   "gain": 0.048,
+   "seed": 186
+  },
+  {
+   "type": "tick",
+   "t": 156.16,
+   "gain": 0.048,
+   "seed": 187
+  },
+  {
+   "type": "jute",
+   "t": 156.811,
+   "gain": 0.09,
+   "dur": 0.8,
+   "seed": 188
+  },
+  {
+   "type": "brush",
+   "t": 156.961,
+   "gain": 0.2,
+   "dur": 0.7,
+   "seed": 189
+  },
+  {
+   "type": "bird",
+   "t": 157.561,
+   "gain": 0.05,
+   "seed": 190
+  },
+  {
+   "type": "jute",
+   "t": 157.611,
+   "gain": 0.09,
+   "dur": 0.4,
+   "seed": 191
+  },
+  {
+   "type": "paper",
+   "t": 157.861,
+   "gain": 0.1,
+   "seed": 192
+  },
+  {
+   "type": "jute",
+   "t": 158.011,
+   "gain": 0.09,
+   "dur": 0.6,
+   "seed": 193
+  },
+  {
+   "type": "jute",
+   "t": 158.611,
+   "gain": 0.09,
+   "dur": 0.45,
+   "seed": 194
+  },
+  {
+   "type": "dab",
+   "t": 159.161,
+   "gain": 0.12,
+   "seed": 195
+  },
+  {
+   "type": "jute",
+   "t": 159.361,
+   "gain": 0.054,
+   "dur": 0.45,
+   "seed": 196
+  },
+  {
+   "type": "clinklo",
+   "t": 159.811,
+   "gain": 0.06,
+   "seed": 197
+  },
+  {
+   "type": "room",
+   "t": 160.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 198
+  },
+  {
+   "type": "card",
+   "t": 160.4,
+   "gain": 0.048,
+   "seed": 199
+  },
+  {
+   "type": "heavy",
+   "t": 163.35,
+   "gain": 0.18,
+   "seed": 200
+  },
+  {
+   "type": "pencil",
+   "t": 163.7,
+   "gain": 0.054,
+   "seed": 201
+  },
+  {
+   "type": "room",
+   "t": 170.0,
+   "gain": 0.01,
+   "dur": 12.0,
+   "seed": 202
+  },
+  {
+   "type": "jute",
+   "t": 170.633,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 203
+  },
+  {
+   "type": "pencil",
+   "t": 170.983,
+   "gain": 0.1,
+   "seed": 204
+  },
+  {
+   "type": "padlock",
+   "t": 172.08,
+   "gain": 0.0209,
+   "seed": 206
+  },
+  {
+   "type": "hinge",
+   "t": 172.52,
+   "gain": 0.1,
+   "seed": 207
+  },
+  {
+   "type": "room",
+   "t": 180.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 208
+  },
+  {
+   "type": "stamp",
+   "t": 182.22,
+   "gain": 0.16,
+   "seed": 209
+  },
+  {
+   "type": "jute",
+   "t": 183.234,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 210
+  },
+  {
+   "type": "clinklo",
+   "t": 184.334,
+   "gain": 0.06,
+   "seed": 211
+  },
+  {
+   "type": "clock",
+   "t": 184.38,
+   "gain": 0.0518,
+   "dur": 11.086,
+   "seed": 212
+  },
+  {
+   "type": "air",
+   "t": 187.667,
+   "gain": 0.036,
+   "dur": 0.9,
+   "seed": 213
+  },
+  {
+   "type": "room",
+   "t": 190.0,
+   "gain": 0.0114,
+   "dur": 12.0,
+   "seed": 214
+  },
+  {
+   "type": "air",
+   "t": 191.767,
+   "gain": 0.036,
+   "dur": 0.9,
+   "seed": 215
+  },
+  {
+   "type": "jute",
+   "t": 198.851,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 216
+  },
+  {
+   "type": "room",
+   "t": 200.0,
+   "gain": 0.0158,
+   "dur": 12.0,
+   "seed": 217
+  },
+  {
+   "type": "clink",
+   "t": 200.791,
+   "gain": 0.0648,
+   "seed": 218
+  },
+  {
+   "type": "tier",
+   "t": 201.286,
+   "gain": 0.1,
+   "seed": 219
+  },
+  {
+   "type": "tier",
+   "t": 202.4,
+   "gain": 0.1,
+   "seed": 220
+  },
+  {
+   "type": "jute",
+   "t": 203.233,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 221
+  },
+  {
+   "type": "clinklo",
+   "t": 204.333,
+   "gain": 0.06,
+   "seed": 222
+  },
+  {
+   "type": "tier",
+   "t": 205.3,
+   "gain": 0.08,
+   "seed": 223
+  },
+  {
+   "type": "tier",
+   "t": 206.94,
+   "gain": 0.0576,
+   "seed": 224
+  },
+  {
+   "type": "tier",
+   "t": 208.84,
+   "gain": 0.08,
+   "seed": 225
+  },
+  {
+   "type": "room",
+   "t": 210.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 226
+  },
+  {
+   "type": "pencil",
+   "t": 212.64,
+   "gain": 0.048,
+   "seed": 227
+  },
+  {
+   "type": "tier",
+   "t": 216.32,
+   "gain": 0.08,
+   "seed": 228
+  },
+  {
+   "type": "jute",
+   "t": 218.567,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 229
+  },
+  {
+   "type": "clinklo",
+   "t": 219.667,
+   "gain": 0.06,
+   "seed": 230
+  },
+  {
+   "type": "room",
+   "t": 220.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 231
+  },
+  {
+   "type": "pencil",
+   "t": 220.74,
+   "gain": 0.048,
+   "seed": 232
+  },
+  {
+   "type": "jute",
+   "t": 225.74,
+   "gain": 0.09,
+   "dur": 0.8,
+   "seed": 233
+  },
+  {
+   "type": "brush",
+   "t": 225.89,
+   "gain": 0.2,
+   "dur": 0.7,
+   "seed": 234
+  },
+  {
+   "type": "jute",
+   "t": 226.54,
+   "gain": 0.09,
+   "dur": 0.4,
+   "seed": 235
+  },
+  {
+   "type": "jute",
+   "t": 226.94,
+   "gain": 0.09,
+   "dur": 0.6,
+   "seed": 236
+  },
+  {
+   "type": "jute",
+   "t": 227.54,
+   "gain": 0.09,
+   "dur": 0.45,
+   "seed": 237
+  },
+  {
+   "type": "dab",
+   "t": 228.09,
+   "gain": 0.12,
+   "seed": 238
+  },
+  {
+   "type": "jute",
+   "t": 228.29,
+   "gain": 0.054,
+   "dur": 0.45,
+   "seed": 239
+  },
+  {
+   "type": "room",
+   "t": 230.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 240
+  },
+  {
+   "type": "card",
+   "t": 230.68,
+   "gain": 0.048,
+   "seed": 241
+  },
+  {
+   "type": "card",
+   "t": 232.72,
+   "gain": 0.048,
+   "seed": 242
+  },
+  {
+   "type": "jute",
+   "t": 236.431,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 243
+  },
+  {
+   "type": "clinklo",
+   "t": 237.531,
+   "gain": 0.06,
+   "seed": 244
+  },
+  {
+   "type": "room",
+   "t": 240.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 245
+  },
+  {
+   "type": "pencil",
+   "t": 241.775,
+   "gain": 0.048,
+   "seed": 246
+  },
+  {
+   "type": "stamp",
+   "t": 243.98,
+   "gain": 0.16,
+   "seed": 247
+  },
+  {
+   "type": "pencil",
+   "t": 246.456,
+   "gain": 0.066,
+   "seed": 248
+  },
+  {
+   "type": "tear",
+   "t": 247.4,
+   "gain": 0.12,
+   "seed": 249
+  },
+  {
+   "type": "room",
+   "t": 250.0,
+   "gain": 0.01,
+   "dur": 12.0,
+   "seed": 250
+  },
+  {
+   "type": "card",
+   "t": 252.485,
+   "gain": 0.048,
+   "seed": 251
+  },
+  {
+   "type": "jute",
+   "t": 253.616,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 252
+  },
+  {
+   "type": "clinklo",
+   "t": 254.716,
+   "gain": 0.06,
+   "seed": 253
+  },
+  {
+   "type": "latch",
+   "t": 258.514,
+   "gain": 0.0209,
+   "seed": 254
+  },
+  {
+   "type": "room",
+   "t": 260.0,
+   "gain": 0.0114,
+   "dur": 12.0,
+   "seed": 256
+  },
+  {
+   "type": "tap",
+   "t": 261.72,
+   "gain": 0.048,
+   "seed": 257
+  },
+  {
+   "type": "tick",
+   "t": 266.16,
+   "gain": 0.048,
+   "seed": 258
+  },
+  {
+   "type": "tick",
+   "t": 266.94,
+   "gain": 0.048,
+   "seed": 259
+  },
+  {
+   "type": "jute",
+   "t": 268.1,
+   "gain": 0.0467,
+   "dur": 0.9,
+   "seed": 260
+  },
+  {
+   "type": "clinklo",
+   "t": 269.0,
+   "gain": 0.06,
+   "seed": 261
+  },
+  {
+   "type": "room",
+   "t": 270.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 262
+  },
+  {
+   "type": "stamp",
+   "t": 273.59,
+   "gain": 0.16,
+   "seed": 263
+  },
+  {
+   "type": "paper",
+   "t": 275.225,
+   "gain": 0.06,
+   "seed": 264
+  },
+  {
+   "type": "jute",
+   "t": 275.865,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 265
+  },
+  {
+   "type": "clinklo",
+   "t": 276.965,
+   "gain": 0.06,
+   "seed": 266
+  },
+  {
+   "type": "room",
+   "t": 280.0,
+   "gain": 0.0158,
+   "dur": 12.0,
+   "seed": 267
+  },
+  {
+   "type": "pencil",
+   "t": 282.98,
+   "gain": 0.048,
+   "seed": 268
+  },
+  {
+   "type": "jute",
+   "t": 288.05,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 269
+  },
+  {
+   "type": "printer",
+   "t": 288.6,
+   "gain": 0.072,
+   "dur": 1.4,
+   "seed": 270
+  },
+  {
+   "type": "clinklo",
+   "t": 289.15,
+   "gain": 0.06,
+   "seed": 271
+  },
+  {
+   "type": "card",
+   "t": 289.72,
+   "gain": 0.048,
+   "seed": 272
+  },
+  {
+   "type": "room",
+   "t": 290.0,
+   "gain": 0.0158,
+   "dur": 12.0,
+   "seed": 273
+  },
+  {
+   "type": "jute",
+   "t": 290.204,
+   "gain": 0.09,
+   "dur": 0.8,
+   "seed": 274
+  },
+  {
+   "type": "brush",
+   "t": 290.354,
+   "gain": 0.2,
+   "dur": 0.7,
+   "seed": 275
+  },
+  {
+   "type": "bird",
+   "t": 290.954,
+   "gain": 0.05,
+   "seed": 276
+  },
+  {
+   "type": "jute",
+   "t": 291.004,
+   "gain": 0.09,
+   "dur": 0.4,
+   "seed": 277
+  },
+  {
+   "type": "jute",
+   "t": 291.404,
+   "gain": 0.09,
+   "dur": 0.6,
+   "seed": 278
+  },
+  {
+   "type": "jute",
+   "t": 292.004,
+   "gain": 0.09,
+   "dur": 0.45,
+   "seed": 279
+  },
+  {
+   "type": "dab",
+   "t": 292.554,
+   "gain": 0.12,
+   "seed": 280
+  },
+  {
+   "type": "jute",
+   "t": 292.754,
+   "gain": 0.0389,
+   "dur": 0.45,
+   "seed": 281
+  },
+  {
+   "type": "printer",
+   "t": 293.2,
+   "gain": 0.06,
+   "dur": 1.4,
+   "seed": 282
+  },
+  {
+   "type": "clinklo",
+   "t": 293.204,
+   "gain": 0.06,
+   "seed": 283
+  },
+  {
+   "type": "tick",
+   "t": 294.18,
+   "gain": 0.036,
+   "seed": 284
+  },
+  {
+   "type": "tick",
+   "t": 296.08,
+   "gain": 0.036,
+   "seed": 285
+  },
+  {
+   "type": "tick",
+   "t": 297.34,
+   "gain": 0.036,
+   "seed": 286
+  },
+  {
+   "type": "room",
+   "t": 300.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 287
+  },
+  {
+   "type": "tick",
+   "t": 300.415,
+   "gain": 0.036,
+   "seed": 288
+  },
+  {
+   "type": "tick",
+   "t": 301.6,
+   "gain": 0.036,
+   "seed": 289
+  },
+  {
+   "type": "tick",
+   "t": 307.19,
+   "gain": 0.036,
+   "seed": 290
+  },
+  {
+   "type": "tick",
+   "t": 308.829,
+   "gain": 0.036,
+   "seed": 291
+  },
+  {
+   "type": "room",
+   "t": 310.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 292
+  },
+  {
+   "type": "tick",
+   "t": 312.6,
+   "gain": 0.036,
+   "seed": 293
+  },
+  {
+   "type": "jute",
+   "t": 314.521,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 294
+  },
+  {
+   "type": "clinklo",
+   "t": 315.621,
+   "gain": 0.06,
+   "seed": 295
+  },
+  {
+   "type": "air",
+   "t": 318.167,
+   "gain": 0.036,
+   "dur": 0.9,
+   "seed": 296
+  },
+  {
+   "type": "brass",
+   "t": 318.45,
+   "gain": 0.12,
+   "seed": 297
+  },
+  {
+   "type": "room",
+   "t": 320.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 298
+  },
+  {
+   "type": "stamp",
+   "t": 322.099,
+   "gain": 0.16,
+   "seed": 299
+  },
+  {
+   "type": "jute",
+   "t": 322.819,
+   "gain": 0.09,
+   "dur": 1.1,
+   "seed": 300
+  },
+  {
+   "type": "clinklo",
+   "t": 323.919,
+   "gain": 0.06,
+   "seed": 301
+  },
+  {
+   "type": "tick",
+   "t": 326.324,
+   "gain": 0.042,
+   "seed": 302
+  },
+  {
+   "type": "room",
+   "t": 330.0,
+   "gain": 0.0114,
+   "dur": 12.0,
+   "seed": 303
+  },
+  {
+   "type": "jute",
+   "t": 332.606,
+   "gain": 0.0389,
+   "dur": 1.1,
+   "seed": 304
+  },
+  {
+   "type": "clinklo",
+   "t": 333.706,
+   "gain": 0.06,
+   "seed": 305
+  },
+  {
+   "type": "tick",
+   "t": 334.32,
+   "gain": 0.042,
+   "seed": 306
+  },
+  {
+   "type": "tick",
+   "t": 337.171,
+   "gain": 0.042,
+   "seed": 307
+  },
+  {
+   "type": "jute",
+   "t": 338.005,
+   "gain": 0.028,
+   "dur": 1.1,
+   "seed": 308
+  },
+  {
+   "type": "clinklo",
+   "t": 339.105,
+   "gain": 0.06,
+   "seed": 309
+  },
+  {
+   "type": "drops",
+   "t": 339.305,
+   "gain": 0.054,
+   "dur": 2.565,
+   "seed": 310
+  },
+  {
+   "type": "room",
+   "t": 340.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 311
+  },
+  {
+   "type": "jute",
+   "t": 343.694,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 312
+  },
+  {
+   "type": "clinklo",
+   "t": 344.794,
+   "gain": 0.06,
+   "seed": 313
+  },
+  {
+   "type": "pencil",
+   "t": 346.209,
+   "gain": 0.048,
+   "seed": 314
+  },
+  {
+   "type": "pencil",
+   "t": 347.994,
+   "gain": 0.048,
+   "seed": 315
+  },
+  {
+   "type": "room",
+   "t": 350.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 316
+  },
+  {
+   "type": "tick",
+   "t": 353.0,
+   "gain": 0.048,
+   "seed": 317
+  },
+  {
+   "type": "tick",
+   "t": 354.08,
+   "gain": 0.048,
+   "seed": 318
+  },
+  {
+   "type": "tick",
+   "t": 354.755,
+   "gain": 0.048,
+   "seed": 319
+  },
+  {
+   "type": "jute",
+   "t": 355.982,
+   "gain": 0.09,
+   "dur": 0.8,
+   "seed": 320
+  },
+  {
+   "type": "brush",
+   "t": 356.132,
+   "gain": 0.2,
+   "dur": 0.7,
+   "seed": 321
+  },
+  {
+   "type": "jute",
+   "t": 356.782,
+   "gain": 0.09,
+   "dur": 0.4,
+   "seed": 322
+  },
+  {
+   "type": "jute",
+   "t": 357.182,
+   "gain": 0.09,
+   "dur": 0.6,
+   "seed": 323
+  },
+  {
+   "type": "jute",
+   "t": 357.782,
+   "gain": 0.09,
+   "dur": 0.45,
+   "seed": 324
+  },
+  {
+   "type": "dab",
+   "t": 358.332,
+   "gain": 0.072,
+   "seed": 325
+  },
+  {
+   "type": "jute",
+   "t": 358.532,
+   "gain": 0.0324,
+   "dur": 0.45,
+   "seed": 326
+  },
+  {
+   "type": "room",
+   "t": 360.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 327
+  },
+  {
+   "type": "air",
+   "t": 361.9,
+   "gain": 0.0216,
+   "dur": 0.9,
+   "seed": 328
+  },
+  {
+   "type": "pencil",
+   "t": 364.02,
+   "gain": 0.0396,
+   "seed": 329
+  },
+  {
+   "type": "air",
+   "t": 366.167,
+   "gain": 0.0216,
+   "dur": 0.9,
+   "seed": 330
+  },
+  {
+   "type": "room",
+   "t": 370.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 331
+  },
+  {
+   "type": "jute",
+   "t": 376.185,
+   "gain": 0.0324,
+   "dur": 1.1,
+   "seed": 332
+  },
+  {
+   "type": "paper",
+   "t": 377.195,
+   "gain": 0.0324,
+   "seed": 333
+  },
+  {
+   "type": "room",
+   "t": 380.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 334
+  },
+  {
+   "type": "paper",
+   "t": 382.213,
+   "gain": 0.0324,
+   "seed": 335
+  },
+  {
+   "type": "jute",
+   "t": 388.923,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 336
+  },
+  {
+   "type": "room",
+   "t": 390.0,
+   "gain": 0.01,
+   "dur": 12.0,
+   "seed": 337
+  },
+  {
+   "type": "clinklo",
+   "t": 390.023,
+   "gain": 0.06,
+   "seed": 338
+  },
+  {
+   "type": "stamp",
+   "t": 390.24,
+   "gain": 0.16,
+   "seed": 339
+  },
+  {
+   "type": "rail",
+   "t": 392.3,
+   "gain": 0.1,
+   "seed": 340
+  },
+  {
+   "type": "rail",
+   "t": 396.62,
+   "gain": 0.0518,
+   "seed": 341
+  },
+  {
+   "type": "rail",
+   "t": 398.98,
+   "gain": 0.0269,
+   "seed": 342
+  },
+  {
+   "type": "room",
+   "t": 400.0,
+   "gain": 0.01,
+   "dur": 12.0,
+   "seed": 343
+  },
+  {
+   "type": "jute",
+   "t": 405.293,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 345
+  },
+  {
+   "type": "pencil",
+   "t": 405.643,
+   "gain": 0.1,
+   "seed": 346
+  },
+  {
+   "type": "clinklo",
+   "t": 406.393,
+   "gain": 0.06,
+   "seed": 347
+  },
+  {
+   "type": "net",
+   "t": 406.77,
+   "gain": 0.12,
+   "seed": 348
+  },
+  {
+   "type": "room",
+   "t": 410.0,
+   "gain": 0.0158,
+   "dur": 12.0,
+   "seed": 349
+  },
+  {
+   "type": "jute",
+   "t": 416.419,
+   "gain": 0.0648,
+   "dur": 1.1,
+   "seed": 350
+  },
+  {
+   "type": "clinklo",
+   "t": 417.519,
+   "gain": 0.0432,
+   "seed": 351
+  },
+  {
+   "type": "pencil",
+   "t": 417.96,
+   "gain": 0.066,
+   "seed": 352
+  },
+  {
+   "type": "room",
+   "t": 420.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 353
+  },
+  {
+   "type": "pencil",
+   "t": 423.61,
+   "gain": 0.066,
+   "seed": 354
+  },
+  {
+   "type": "jute",
+   "t": 424.925,
+   "gain": 0.054,
+   "dur": 1.1,
+   "seed": 355
+  },
+  {
+   "type": "clinklo",
+   "t": 426.025,
+   "gain": 0.06,
+   "seed": 356
+  },
+  {
+   "type": "card",
+   "t": 426.54,
+   "gain": 0.048,
+   "seed": 357
+  },
+  {
+   "type": "card",
+   "t": 427.36,
+   "gain": 0.048,
+   "seed": 358
+  },
+  {
+   "type": "room",
+   "t": 430.0,
+   "gain": 0.022,
+   "dur": 12.0,
+   "seed": 359
+  },
+  {
+   "type": "brush",
+   "t": 432.242,
+   "gain": 0.2,
+   "dur": 0.7,
+   "seed": 360
+  },
+  {
+   "type": "jute",
+   "t": 432.292,
+   "gain": 0.09,
+   "dur": 0.8,
+   "seed": 361
+  },
+  {
+   "type": "air",
+   "t": 433.192,
+   "gain": 0.09,
+   "dur": 2.25,
+   "seed": 362
+  },
+  {
+   "type": "room",
+   "t": 440.0,
+   "gain": 0.022,
+   "dur": 11.342,
+   "seed": 363
+  },
+  {
+   "type": "bird",
+   "t": 443.269,
+   "gain": 0.05,
+   "seed": 364
+  },
+  {
+   "type": "bird",
+   "t": 446.669,
+   "gain": 0.05,
+   "seed": 365
+  },
+  {
+   "type": "room",
+   "t": 450.0,
+   "gain": 0.022,
+   "dur": 1.342,
+   "seed": 366
+  }
+ ],
+ "guarded": 29,
+ "left_out": 3
+}

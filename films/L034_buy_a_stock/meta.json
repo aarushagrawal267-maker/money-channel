@@ -76,7 +76,7 @@
     0.4
    ]
   },
-  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py; long films use no thumb_cut): station 1A held still at the end of line 2, ABOUT 7–14 DAYS over seven steel tiers and seven pale ones, TODAY: one orange tier, T+1, PAID OUT TO YOUR DEMAT BY 3:30 PM lit; stage 4 checks it on the render (no motion blur) and LOOKS at the png"
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 9.11 s (tools/film_thumb.py; long films use no thumb_cut): station 1A held still at the end of line 2: ABOUT 7–14 DAYS over seven steel tiers and seven pale ones, TODAY: one orange tier, T+1, PAID OUT TO YOUR DEMAT BY 3:30 PM lit. Stage 4 compared it at 540 px wide with 4C's ownership frame (267.6 s: the locker, YOUR NAME, BENEFICIAL OWNER: YOU) and tighter crops of both: the hook frame reads best on a phone (two big figures, one scale, an honest then-vs-now); 4C's type is small at 540 px and the crops cut labels. Checked on the render: sharp, every figure landed, no '?'"
  },
  "thumb_t": 9.11,
  "chapters": [
@@ -133,11 +133,11 @@
    "line": 81
   },
   {
-   "title": "Karvy (2019) and what changed",
+   "title": "A 2019 SEBI order, and the guard rails since",
    "line": 86
   },
   {
-   "title": "Guard rails, their limits, five lessons",
+   "title": "What no fund covers; five lessons",
    "line": 97
   }
  ],

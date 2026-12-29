@@ -46,3 +46,20 @@ Stage 3 (29 Dec 2026, the 3E fix and chapters IV-V):
                        the wrong cycle
   facts/stage3_block_s3.py   a copy of facts.py's STAGE-3 BLOCK (facts.py is the source)
   items/stage3_items_s3.py   a copy of items.py's stage-3 items section (items.py is the source)
+
+Stage 4 (29 Dec 2026, chapter VI, the finale, sound, render, pipeline):
+  heroes34_s4.py       hero / typed of lines 86-106 (what chapter 6 and the finale build); asserts id / text / spoken /
+                       gap_after of all 106 lines against script_frozen.json and that nothing outside 86-106 changes; then
+                       run make_beats.py
+  cuekinds34.py        PROJECT: the items' own sound cues counted by (item class, cue kind), the engine's whooshes
+  stills_png34.py      PROJECT OUTDIR t1,t2,...: 1080p PNG stills with the film's own camera (thumbnail candidates)
+  mix_check34.py       Whisper medium.en (beam 5) on the FINAL MIX line by line (soundfile -> numpy -> faster_whisper);
+                       lines under 0.97 also on the bare voice (from L033's mix_check33.py)
+  endcheck34.py        VIDEO START END [step]: the right 40 % of the frame, the largest local edge per frame (end screen)
+  vsheet34.py          VIDEO OUT.jpg t1,t2,... [cols] [tile_w]: frames from a video on one sheet (the review sheets)
+  line_retest34.py     PROJECT LINE_ID [AUDIO]: Whisper medium.en on one line with four windows (chance or masking?)
+  measure_desc34.py    SPEC_JSON CHAPTERS_TXT PUBLISH_AT: the description as pipeline/upload.py build_body builds it
+  facts/stage4_block_s4.py, items/stage4_items_s4.py   copies of facts.py's STAGE-4 BLOCK and items.py's stage-4 items
+                       (facts.py / items.py are the sources)
+  (the film folder holds the stage-4 sound and render scripts: make_sfx.py, make_score.py, mix_final.py,
+  burn_captions_end.py, render_final.py; STATE.md "Rebuild (stage 4's commands)")

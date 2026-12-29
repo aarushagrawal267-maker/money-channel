@@ -1653,8 +1653,8 @@
       "pillar": "markets",
       "currency": "usd",
       "idea": "What Actually Happens When You Buy a Stock",
-      "spec": null,
-      "status": "idea",
+      "spec": "L034_buy_a_stock",
+      "status": "scheduled",
       "week": null
     },
     {

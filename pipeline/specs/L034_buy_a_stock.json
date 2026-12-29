@@ -1,0 +1,718 @@
+{
+ "id": "L034_buy_a_stock",
+ "film": true,
+ "format": "long",
+ "title": "What Happens When You Buy a Share in India? Who Holds It?",
+ "description": "What actually happens when you buy a share in India, and who holds it? One Rs 10,000 order, followed from the tap in a broker app to your demat account the next business day: the stockbroker, NSE's order book and price-time matching, the clearing corporation in the middle, the depository (NSDL / CDSL), T+1 settlement, every rupee on the contract note, what you own as the beneficial owner, and the guard rails since the Karvy case of 2019, with their limits. Then vs now: about 7 to 14 days to settle in 2000 (NSE's own review), T+1 today.\n\nNotes on the figures:\n- The Rs 10,000 trade and 'four round trips a month' are arithmetic illustrations, not strategies. The contract note is an example with rates as of 29 Dec 2026 (STT 0.1% each side, unchanged from 1 Apr 2026; NSE Rs 307 per crore each side from 1 Mar 2026; SEBI Rs 10 per crore; stamp duty 0.015% on the buy from 1 Jul 2020; GST 18%; the DP charge on a sell). The two brokerage scenarios (zero; Rs 20 or 0.1%, whichever is lower) are as published by large brokers; no broker is named. Totals, percentages, the trades a second and the multiples are computed.\n- The 2000 figure counts calendar days; T+n counts business days. All Rs figures are nominal. Demat accounts are accounts, not people. Capital-gains rates as announced on 23 Jul 2024 (unchanged in Budget 2026); not tax advice.\n- Karvy is described only as SEBI's orders found (interim order Nov 2019, final order Apr 2023, as reported).\n- Pages shown are recreations quoting only published words; the phone and app are generic drawings.\n\nSources:\n- NSE: Indian Securities Market Review (2000); trading system and pre-open pages; circulars (27 Feb and 31 Mar 2026); Market Pulse (Dec 2026)\n- NSE Clearing: clearing and settlement page (10 Mar 2026); Core SGF (Nov 2026)\n- SEBI: circulars (2001-2024) and the Karvy order (29 Nov 2019); NSDL (30 Nov 2026); SEC (21 May 2024)\n- Business Standard (2022-2026), Business Today (19 Dec 2026), PTI (2 Dec 2019), Union Budget (23 Jul 2024)\n\nPast returns do not predict future returns. Nothing here is a recommendation to buy or sell any security.\nFor education only. Not financial advice. Not affiliated with NSE, BSE, SEBI or any broker.\n\n#StockMarket #India #Investing #Demat #PersonalFinance",
+ "tags": [
+  "what happens when you buy a share",
+  "how stock market works in india",
+  "demat account",
+  "t+1 settlement",
+  "nse",
+  "bse",
+  "clearing corporation",
+  "nsdl cdsl",
+  "contract note charges",
+  "stt",
+  "beneficial owner",
+  "karvy case",
+  "share market for beginners",
+  "how to buy shares in india",
+  "stock market india",
+  "cas statement"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Qué pasa al comprar una acción en India? ¿Quién la guarda?",
+   "summary": "Qué ocurre cuando compras una acción en India: una orden de 10.000 rupias, del toque en la app del bróker a tu cuenta demat al día hábil siguiente (T+1). El libro de órdenes de NSE, la cámara de compensación, el depositario (NSDL / CDSL), cada rupia del contrato y las protecciones, con sus límites. Solo con fines educativos; no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "O que acontece ao comprar uma ação na Índia? Quem a guarda?",
+   "summary": "O que acontece quando você compra uma ação na Índia: uma ordem de 10.000 rúpias, do toque no app da corretora à conta demat no dia útil seguinte (T+1). O livro de ofertas da NSE, a câmara de compensação, o depositário (NSDL / CDSL), cada rúpia da nota de corretagem e as proteções, com seus limites. Apenas educativo; não é recomendação de investimento."
+  },
+  "hi": {
+   "title": "भारत में शेयर खरीदने पर क्या होता है? शेयर कौन रखता है?",
+   "summary": "भारत में शेयर खरीदने पर असल में क्या होता है: ₹10,000 का एक ऑर्डर, ब्रोकर ऐप पर एक टैप से अगले कारोबारी दिन (T+1) आपके डीमैट खाते तक। NSE की ऑर्डर बुक, क्लियरिंग कॉरपोरेशन, डिपॉज़िटरी (NSDL / CDSL), कॉन्ट्रैक्ट नोट का हर रुपया, और सुरक्षा के नियम व उनकी सीमाएँ। सिर्फ़ शिक्षा के लिए; निवेश सलाह नहीं।"
+  },
+  "id": {
+   "title": "Beli Saham di India: Apa yang Terjadi? Siapa Pemegangnya?",
+   "summary": "Apa yang terjadi saat Anda membeli saham di India: satu order Rs 10.000, dari ketukan di aplikasi broker ke rekening demat pada hari kerja berikutnya (T+1). Buku order NSE, lembaga kliring, kustodian (NSDL / CDSL), setiap rupee di nota transaksi, dan perlindungan beserta batasnya. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Was passiert beim Aktienkauf in Indien? Wer verwahrt sie?",
+   "summary": "Was beim Kauf einer Aktie in Indien wirklich passiert: eine Order über 10.000 Rupien, vom Tippen in der Broker-App bis ins Demat-Depot am nächsten Geschäftstag (T+1). Das Orderbuch der NSE, die Clearingstelle, die Verwahrstelle (NSDL / CDSL), jede Rupie der Abrechnung und die Schutzregeln samt ihrer Grenzen. Nur zur Bildung, keine Anlageberatung."
+  },
+  "fr": {
+   "title": "Action achetée en Inde : que se passe-t-il ? Qui la garde ?",
+   "summary": "Ce qui se passe quand on achète une action en Inde : un ordre de 10 000 roupies, du geste dans l'appli du courtier au compte demat le jour ouvré suivant (T+1). Le carnet d'ordres de la NSE, la chambre de compensation, le dépositaire (NSDL / CDSL), chaque roupie de l'avis d'opéré et les protections, avec leurs limites. À but éducatif ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "7–14 DAYS → T+1",
+  "line": "Who holds your share?",
+  "tag": "ONE ₹10,000 ORDER",
+  "color": "orange",
+  "photo": {
+   "file": "assets/photos/bse_building_mumbai.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 9.11 s (tools/film_thumb.py; long films use no thumb_cut): station 1A held still at the end of line 2: ABOUT 7–14 DAYS over seven steel tiers and seven pale ones, TODAY: one orange tier, T+1, PAID OUT TO YOUR DEMAT BY 3:30 PM lit. Stage 4 compared it at 540 px wide with 4C's ownership frame (267.6 s: the locker, YOUR NAME, BENEFICIAL OWNER: YOU) and tighter crops of both: the hook frame reads best on a phone (two big figures, one scale, an honest then-vs-now); 4C's type is small at 540 px and the crops cut labels. Checked on the render: sharp, every figure landed, no '?'"
+ },
+ "currency": "INR",
+ "scenes": [
+  {
+   "say": "In two thousand, a share trade in India could take about seven to fourteen days to settle.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today, the shares reach your demat account the next business day, by three thirty in the afternoon.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It all starts with one tap in an app.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But behind that tap, at least four institutions handle your trade:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "a broker, an exchange, a clearing corporation and a depository.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This film follows one ten-thousand-rupee order through all of them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your app shows the share. But is your app holding it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even with zero brokerage, buying and later selling it costs about thirty-eight rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than half of that is one tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And in twenty nineteen, a Sebi order said one broker had moved clients' shares into an undisclosed account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What stops that from happening now?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say it is a Monday, a little before nine in the morning.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You open your broker's app to buy shares worth ten thousand rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That app is your stockbroker: a firm registered with Sebi, the market regulator.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since shares went electronic, you can buy as few as one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then you pick an order type. A limit order lets you set your price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A market order takes the best price available at that moment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From nine to nine fifteen, a pre-open session collects orders and finds one opening price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the normal market runs from nine fifteen to three thirty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You tap buy, and your broker sends the order on to an exchange: here, N S E.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was not always a screen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before N S E began screen trading in nineteen ninety-four, India's exchanges traded by open outcry,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "with no computers to match or record the trades as they happened.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today, your order becomes one line in a very long book.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At N S E, a system called neat plus numbers and time-stamps every order as it arrives.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Buy orders line up on one side, sell orders on the other.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The best price goes first. At the same price, the earlier order goes first.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the best buy order is matched with the best sell order.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If your limit price is too low, your order simply waits in the book.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the book is anonymous: buyer and seller never learn each other's names.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Last November, N S E's cash market averaged about four crore trades a day,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "worth about one point two eight lakh crore rupees a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is about eighteen hundred trades every second, on average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Our ten thousand rupees is about a third of the average trade.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "As B S E tells its own story, it began with brokers meeting under a banyan tree in the mid eighteen hundreds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In eighteen seventy-five, they formed an association.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And in nineteen ninety-five, B S E launched its own on-line trading system.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That happens through a clearing corporation. For N S E trades, it is N S E Clearing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It becomes the buyer to every seller, and the seller to every buyer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If one side goes under, it steps in and completes the settlement.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Behind that promise sits a guarantee fund of over thirteen thousand seven hundred crore rupees, as of last November.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it protects the trade, not the price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If the share price falls, the fund does not cover your loss.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the clock runs overnight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nine that night, the brokers get their provisional obligations: who owes what.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nine on Tuesday morning, they are final.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By ten thirty, the seller's shares must be in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And by three thirty that afternoon, the shares are paid out, straight to your demat account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is T plus one: the trade day, plus one business day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "India moved to rolling T plus five in two thousand one, T plus three in two thousand two, and T plus two in two thousand three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It then stayed on T plus two for twenty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Step by step, it completed the move to T plus one on the twenty-seventh of January, twenty twenty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The United States made the same switch about sixteen months later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where, exactly, does your share go at three thirty?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To a depository. India has two: N S D L and C D S L.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "N S D L says it coined the word demat.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before depositories, shares were paper certificates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In N S E's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today, shares can be transferred only in demat form.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So who holds your share?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The depository holds it in your demat account, in your name.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You are the beneficial owner. Your app is a window onto that account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And you can check it yourself, in a statement from the depository called a C A S.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It comes from the depository directly, so it shows what you really hold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Just before the pandemic, India had about four crore demat accounts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By last November, it had twenty-four point six five crore: six times as many.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But accounts are not people: N S E counts about fourteen crore unique investors.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, the bill.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here is a contract note for our ten thousand rupees, bought and later sold at the same price, with zero brokerage.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Securities transaction tax: ten rupees on the buy, and ten on the sell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Stamp duty: one rupee fifty, on the buy only.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Exchange and Sebi charges: sixty-three paise. G S T: eleven paise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And when you sell, a D P charge of fifteen rupees thirty-four paise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In all, about thirty-eight rupees: under zero point four percent of the trade.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And twenty rupees of it, more than half, is one tax: S T T.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With brokerage of twenty rupees or zero point one percent per order, whichever is lower, the same round trip costs about sixty-nine rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On one trade, that is small.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the D P charge is flat: on a one-thousand-rupee sale, it would be one and a half percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Four round trips a month on the same ten thousand rupees would cost about eighteen hundred rupees a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Gains are taxed too: twenty percent within a year, and twelve and a half percent after that, on gains above one point two five lakh rupees a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the system is fast, and it is cheap. But is it safe?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Remember the broker from the start of this film?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In November that year, Sebi's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "about two thousand three hundred crore rupees of them, belonging to more than ninety-five thousand clients,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "by misusing their powers of attorney, according to N S E's interim report.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By early December, nearly eighty-three thousand of those clients had their securities back, P T I reported.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In April twenty twenty-three, Sebi's final order barred the broker and its promoter for seven years, and fined them twenty-one crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rules have changed since.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Shares you give as margin now stay in your own demat account, under a pledge.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Brokers may no longer keep client money overnight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You can keep your money blocked in your own bank account until settlement, through U P I.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the shares you buy are now paid out directly to your demat account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If a broker defaults, N S E's investor protection fund can pay up to thirty-five lakh rupees per claim.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But neither fund covers market losses.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The system guarantees that your trade settles, not that it makes money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So: read your contract note.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costs and taxes add up when you trade often.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Check your holdings in the depository's statement, not only in your app.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Know whether you placed a limit order or a market order.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And past returns don't predict future ones. Nothing here is a recommendation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Seven to fourteen days then. One business day now.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One tap, four institutions, and a share held in your name.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bse_building_mumbai.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nyse_trading_floor_gotfryd.jpg"
+   }
+  }
+ ]
+}

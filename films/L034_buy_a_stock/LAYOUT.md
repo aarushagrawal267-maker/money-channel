@@ -116,20 +116,30 @@ stacked bars, the STT block identical. 5D (81-82) the DP charge is flat: 1.5% OF
 month: ≈ ₹1,800 A YEAR (`F.FREQ_S`, ILLUSTRATION · NOT A STRATEGY). 5F (84-85) capital-gains tax in ONE dated line
 (`F.CGT_S`, `F.SRC_BUDGET`, NOT TAX ADVICE); FAST · CHEAP · SAFE? -> turn.
 
-**VI · THE GUARD RAILS** (lines 86-104, row 6, LEFT; stage 4). 6A (86-89) **pays OPEN QUESTION C**, as SEBI found: the
-SEBI order (29 NOV 2019, on the interim order of 22 NOV 2019) as a RECREATION page quoting only its words ("unauthorizedly
-transferred", "misusing the PoA", "per NSE's interim report"), ≈ ₹2,300 CRORE · 95,000+ CLIENTS (`F.KARVY_S`); no promoter
-name, no mockery. 6B (90-91) NEARLY 83,000 GOT THEIRS BACK BY 2 DEC 2019 (PTI); 28 APR 2023 final order: 7-YEAR BAN, ₹21
-CRORE PENALTY (Business Standard). 6C (92-96) what changed, four dated guard rails (`F.REFORMS_S`) drawn as steel rails lit
-one by one; ring C ANSWERED; CHECK YOUR CAS. 6D (97-99) NSE IPF UP TO ₹35 LAKH PER CLAIM (13 Aug 2024) for a DEFAULTING
-BROKER, NOT MARKET LOSSES; SETTLEMENT SAFETY ≠ INVESTMENT SAFETY. 6E (100-104) five lessons (`F.LESSONS`) as plates
-nailed down + `F.PAST_RETURNS` + `F.DISCLAIMER`. 6F spare (or the courier's last delivery). Never imply brokers in general
-misuse money.
+**VI · THE GUARD RAILS** (lines 86-104, row 6, LEFT) — BUILT in stage 4 (`chapters/ch06.py`; its docstring has every
+detail). 6A (86-89) 1C's card C again (lit on "broker"); SEBI · INTERIM ORDER · 22 NOV 2019; a RECREATION page of SEBI's
+order of 29 Nov 2019 quoting only its sentence on NSE's interim report, highlighted as the voice names each part; a
+push-in on the page during line 87 (the tag 'THIS ACCOUNT': UNDISCLOSED DEMAT ACCOUNT on "undisclosed"), pull back for ≈
+₹2,300 CRORE ("two thousand"), 95,000+ CLIENTS ("ninety-five"), MISUSE OF CLIENTS' POA ("powers") / PER NSE'S INTERIM
+REPORT / CITED IN THE ORDER. 6B (90-91) two desk-calendar leaves: 2 DEC 2019, NEARLY 83,000 GOT THEIRS BACK (a bar on the
+95,000+ clients' scale), PTI; 28 APR 2023, SEBI · FINAL ORDER, 7-YEAR BAN, ₹21 CRORE PENALTY, BUSINESS STANDARD. 6C (92-96)
+ring C answered on "changed"; four steel guard rails painted orange on their words with their dates (1 AUG 2020 MARGIN: A
+PLEDGE, NOT A TRANSFER; 1 JUL 2023 NO CLIENT MONEY WITH BROKERS OVERNIGHT; 1 JAN 2024 UPI BLOCK: MONEY STAYS IN YOUR BANK;
+11 NOV 2024 PAYOUT DIRECT TO THE CLIENT'S DEMAT). 6D (97-99) NSE · IPF, a cord safety net catching a claim slip, ₹35 LAKH
+LIMIT PER CLAIM (NSE · 13 AUG 2024); 3B's falling price card: NOT MARKET LOSSES; SETTLEMENT SAFETY ≠ INVESTMENT SAFETY on
+"settles". 6E (100-102) FIVE LESSONS 1-3 with their callback objects (the contract note, the year planner, the CAS page);
+6F (103-104) lessons 4-5 (1E's LIMIT / MARKET cards; PAST RETURNS ≠ FUTURE RETURNS with a price card whose futures fan out
+to '?', NOT A RECOMMENDATION) and F.DISCLAIMER on two rows; the arrow out left. (6F holds lessons 4-5 so no tray of the
+far view is left empty.) Never implies brokers in general misuse money.
 
-**Finale** (lines 105-106, stage 4): the lift-off from U6 to the whole floor (`ctx.Z_END`); 1A's two tier rows light again
-on "7 to 14 days then" / "one business day now" (a halo, as L033's finale did); the courier's route glints along the
-runner on "one tap, four institutions" and ends at the locker (4C) on "held in your name". End screen: the last 16 s from
-L(105) − 0.4 (`meta.json` `end_screen`): the world sits 6-54 % across, nothing enters the right 40 %.
+**Finale** (lines 105-106) — BUILT in stage 4 (`chapters/finale.py`, which also holds `_sound`, the film's cue list):
+the turn onto U6 (PAYOFF[6] painted at E(104) + 0.1, held E + 0.55 .. E + 1.10); the lift-off (one zoom about a fixed
+point) to the whole floor at `ctx.Z_END` by L(105) - 0.45, every station's small type fading; line 105: 1A's two tier rows
+glow (`items.Halo`) and two small rows above the floor name them (2000 · ABOUT 7–14 DAYS, TODAY · T+1) with a leader to 1A;
+line 106: an orange glint (`items.Glint` on `items.runner_path_pts`) runs the carrier's route from 1B's tap through rows
+I-IV into 4C's locker compartment ("tap" -> "in your name"), the compartment glows, BENEFICIAL OWNER: YOU under the floor;
+the closing rows F.DISCLAIMER (two rows, 24 / 21.5 px caps) under the floor. End screen: from L(105) - 0.4 the floor sits
+6-54 % across and nothing enters the right 40 % (measured on the render: STATE.md).
 
 ## The turns (scene.py owns them; chapters never key the camera in the pause)
 
@@ -144,7 +154,7 @@ first dock at that chapter's first hop.
 - **P03** A TRADING FLOOR, NEW YORK (Bernard Gotfryd / Library of Congress, CC0): 1F, labelled "A TRADING FLOOR, NEW
   YORK · NOT INDIA". BUILT.
 - **P01** the BSE tower, Dalal Street (Niyantha, CC BY 2.0): 2E (BSE's story).
-- **P02** Dalal Street, Mumbai (Niyantha, CC BY 2.0): 2E or 1F's then-vs-now (optional).
+- **P02** Dalal Street, Mumbai (Niyantha, CC BY 2.0): NOT USED (removed from photos.json in stage 4).
 - No new photos in stage 1 (see STATE.md). Recreations: R0 the world, R1 the NSE review page (1F); later stages add
   theirs to `photos.json` `recreations` (contract note, CAS page, SEBI order page, a generic certificate).
 

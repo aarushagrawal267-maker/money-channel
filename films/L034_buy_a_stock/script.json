@@ -713,168 +713,168 @@
      "id": 86,
      "text": "Remember the broker from the start of this film?",
      "spoken": "Remember the broker from the start of this film?",
-     "hero": "PLAN: 6A: back to 1C's question C",
-     "typed": "",
+     "hero": "6A: 1C's card C again (2019 · SEBI ORDER: A BROKER MOVED / CLIENTS' SHARES. WHAT STOPS IT NOW?) lit on 'broker'; SEBI's order page (RECREATION) laid out",
+     "typed": "2019 · SEBI ORDER: A BROKER MOVED · CLIENTS' SHARES. WHAT STOPS IT NOW? · ANSWERED AT STOP VI",
      "gap_after": 0.45
     },
     {
      "id": 87,
      "text": "In November that year, SEBI's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
      "spoken": "In November that year, Sebi's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
-     "hero": "PLAN: 6A: the SEBI order page (RECREATION, its words only)",
-     "typed": "",
+     "hero": "6A: push-in on SEBI's order page (29 NOV 2019, its own words only): 'unauthorizedly transferred into this account' highlighted on 'moved'; the tag 'THIS ACCOUNT': UNDISCLOSED DEMAT ACCOUNT on 'undisclosed'",
+     "typed": "SEBI · INTERIM ORDER · 22 NOV 2019 · SEBI · ORDER · 29 NOV 2019 · 'THIS ACCOUNT': UNDISCLOSED DEMAT ACCOUNT · RECREATION · ONLY THE ORDER'S OWN WORDS",
      "gap_after": 0.25
     },
     {
      "id": 88,
      "text": "about ₹2,300 crore of them, belonging to more than 95,000 clients,",
      "spoken": "about two thousand three hundred crore rupees of them, belonging to more than ninety-five thousand clients,",
-     "hero": "PLAN: 6A: ≈ ₹2,300 CRORE · 95,000+ CLIENTS",
-     "typed": "",
+     "hero": "6A: pull back; ≈ ₹2,300 CRORE on 'two thousand' (OF SECURITIES · APPROX.), 95,000+ CLIENTS on 'ninety-five', the page's lines highlighted",
+     "typed": "≈ ₹2,300 CRORE · OF SECURITIES · APPROX. · 95,000+ CLIENTS",
      "gap_after": 0.25
     },
     {
      "id": 89,
      "text": "by misusing their powers of attorney, according to NSE's interim report.",
      "spoken": "by misusing their powers of attorney, according to N S E's interim report.",
-     "hero": "PLAN: 6A: 'misusing the PoA' · per NSE's interim report",
-     "typed": "",
+     "hero": "6A: MISUSE OF CLIENTS' POA on 'powers' (PER NSE'S INTERIM REPORT / CITED IN THE ORDER); 'by misusing the PoA' highlighted on the page",
+     "typed": "MISUSE OF CLIENTS' POA · PER NSE'S INTERIM REPORT · CITED IN THE ORDER",
      "gap_after": 0.6
     },
     {
      "id": 90,
      "text": "By early December, nearly 83,000 of those clients had their securities back, PTI reported.",
      "spoken": "By early December, nearly eighty-three thousand of those clients had their securities back, P T I reported.",
-     "hero": "PLAN: 6B: NEARLY 83,000 GOT THEIRS BACK BY 2 DEC 2019 (PTI)",
-     "typed": "",
+     "hero": "6B: a desk-calendar leaf 2 DEC 2019 (day printed on 'December'); NEARLY 83,000 on 'eighty-three', GOT THEIRS BACK, a bar of 83,000 on the 95,000+ clients' scale; PTI · 2 DEC 2019",
+     "typed": "AFTER THE ORDERS · TWO DATES · DEC 2019 · NEARLY 83,000 · GOT THEIRS BACK · OF 95,000+ CLIENTS · PTI · 2 DEC 2019",
      "gap_after": 0.5
     },
     {
      "id": 91,
      "text": "In April 2023, SEBI's final order barred the broker and its promoter for seven years, and fined them ₹21 crore.",
      "spoken": "In April twenty twenty-three, Sebi's final order barred the broker and its promoter for seven years, and fined them twenty-one crore rupees.",
-     "hero": "PLAN: 6B: 28 APR 2023: 7-YEAR BAN · ₹21 CRORE PENALTY (Business Standard)",
-     "typed": "",
+     "hero": "6B: a leaf 28 APR 2023 on 'April'; SEBI · FINAL ORDER; 7-YEAR BAN on 'seven years' (FROM THE SECURITIES MARKET / BROKER AND PROMOTER); ₹21 CRORE PENALTY on 'twenty-one' (FOR MISUSE OF CLIENTS' POA); BUSINESS STANDARD · 28 APR 2023",
+     "typed": "APR 2023 · SEBI · FINAL ORDER · 7-YEAR BAN · FROM THE SECURITIES MARKET · BROKER AND PROMOTER · ₹21 CRORE PENALTY · FOR MISUSE OF CLIENTS' POA · BUSINESS STANDARD · 28 APR 2023",
      "gap_after": 0.8
     },
     {
      "id": 92,
      "text": "The rules have changed since.",
      "spoken": "The rules have changed since.",
-     "hero": "PLAN: 6C: what changed (ring C ANSWERED)",
-     "typed": "",
+     "hero": "6C: SINCE 2019 · FOUR DATED RULES; 1C's ring C with OPEN QUESTION C / WHAT STOPS IT NOW? stamped ANSWERED on 'changed'; four steel guard rails laid out",
+     "typed": "SINCE 2019 · FOUR DATED RULES · OPEN QUESTION C · WHAT STOPS IT NOW? · ANSWERED",
      "gap_after": 0.4
     },
     {
      "id": 93,
      "text": "Shares you give as margin now stay in your own demat account, under a pledge.",
      "spoken": "Shares you give as margin now stay in your own demat account, under a pledge.",
-     "hero": "PLAN: 6C: 1 AUG 2020 · MARGIN = A PLEDGE IN YOUR OWN DEMAT",
-     "typed": "",
+     "hero": "6C: rail 1 painted orange on 'margin': 1 AUG 2020 · MARGIN: A PLEDGE, NOT A TRANSFER",
+     "typed": "1 AUG 2020 · MARGIN: A PLEDGE, NOT A TRANSFER · COLLATERAL ONLY AS A 'MARGIN PLEDGE' · SEBI",
      "gap_after": 0.35
     },
     {
      "id": 94,
      "text": "Brokers may no longer keep client money overnight.",
      "spoken": "Brokers may no longer keep client money overnight.",
-     "hero": "PLAN: 6C: 1 JUL 2023 · NO CLIENT MONEY WITH BROKERS OVERNIGHT",
-     "typed": "",
+     "hero": "6C: rail 2 on 'client': 1 JUL 2023 · NO CLIENT MONEY WITH BROKERS OVERNIGHT",
+     "typed": "1 JUL 2023 · NO CLIENT MONEY WITH BROKERS OVERNIGHT · UPSTREAMED TO THE CLEARING CORPORATION · SEBI",
      "gap_after": 0.35
     },
     {
      "id": 95,
      "text": "You can keep your money blocked in your own bank account until settlement, through UPI.",
      "spoken": "You can keep your money blocked in your own bank account until settlement, through U P I.",
-     "hero": "PLAN: 6C: 1 JAN 2024 · UPI BLOCK",
-     "typed": "",
+     "hero": "6C: rail 3 on 'blocked': 1 JAN 2024 · UPI BLOCK: MONEY STAYS IN YOUR BANK",
+     "typed": "1 JAN 2024 · UPI BLOCK: MONEY STAYS IN YOUR BANK · OPTIONAL · BLOCKED UNTIL SETTLEMENT",
      "gap_after": 0.35
     },
     {
      "id": 96,
      "text": "And the shares you buy are now paid out directly to your demat account.",
      "spoken": "And the shares you buy are now paid out directly to your demat account.",
-     "hero": "PLAN: 6C: 11 NOV 2024 · SHARES PAID OUT TO YOUR DEMAT",
-     "typed": "",
+     "hero": "6C: rail 4 on 'paid': 11 NOV 2024 · PAYOUT DIRECT TO THE CLIENT'S DEMAT",
+     "typed": "11 NOV 2024 · PAYOUT DIRECT TO THE CLIENT'S DEMAT · NOT VIA THE BROKER'S POOL · NSE CLEARING",
      "gap_after": 0.6
     },
     {
      "id": 97,
      "text": "If a broker defaults, NSE's investor protection fund can pay up to ₹35 lakh per claim.",
      "spoken": "If a broker defaults, N S E's investor protection fund can pay up to thirty-five lakh rupees per claim.",
-     "hero": "PLAN: 6D: NSE IPF · UP TO ₹35 LAKH PER CLAIM (13 Aug 2024)",
-     "typed": "",
+     "hero": "6D: NSE · IPF / FOR CLAIMS AGAINST A DEFAULTED BROKER (NSE · 13 AUG 2024); a claim slip falls into a cord safety net on 'defaults'; ₹35 LAKH on 'thirty-five' · LIMIT PER CLAIM · PER INVESTOR · RAISED FROM ₹25 LAKH",
+     "typed": "NSE · IPF · FOR CLAIMS AGAINST A DEFAULTED BROKER · NSE · 13 AUG 2024 · A CLAIM · BROKER DECLARED A DEFAULTER · ₹35 LAKH · LIMIT PER CLAIM · PER INVESTOR · RAISED FROM ₹25 LAKH",
      "gap_after": 0.35
     },
     {
      "id": 98,
      "text": "But neither fund covers market losses.",
      "spoken": "But neither fund covers market losses.",
-     "hero": "PLAN: 6D: NOT MARKET LOSSES",
-     "typed": "",
+     "hero": "6D: 3B's falling price card, its fall drawn on 'market': NOT MARKET LOSSES / NOT THE IPF · NOT THE CORE SGF",
+     "typed": "NOT MARKET LOSSES · NOT THE IPF · NOT THE CORE SGF · ILLUSTRATION · NO REAL COMPANY",
      "gap_after": 0.35
     },
     {
      "id": 99,
      "text": "The system guarantees that your trade settles, not that it makes money.",
      "spoken": "The system guarantees that your trade settles, not that it makes money.",
-     "hero": "PLAN: 6D: SETTLEMENT SAFETY ≠ INVESTMENT SAFETY",
-     "typed": "",
+     "hero": "6D: 3B's SETTLEMENT SAFETY ≠ INVESTMENT SAFETY returns on 'settles'",
+     "typed": "SETTLEMENT SAFETY ≠ INVESTMENT SAFETY",
      "gap_after": 0.9
     },
     {
      "id": 100,
      "text": "So: read your contract note.",
      "spoken": "So: read your contract note.",
-     "hero": "PLAN: 6E: lesson 1 READ YOUR CONTRACT NOTE",
-     "typed": "",
+     "hero": "6E: FIVE LESSONS · 1–3 OF 5 (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE); 1 READ IT lit on 'contract' with 5A's contract note (its total row highlighted)",
+     "typed": "FIVE LESSONS · 1–3 OF 5 · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · READ IT · EVERY CHARGE AND ITS DATE · CONTRACT NOTE · TOTAL · ₹37.59 · CHAPTER V · AN EXAMPLE",
      "gap_after": 0.4
     },
     {
      "id": 101,
      "text": "Costs and taxes add up when you trade often.",
      "spoken": "Costs and taxes add up when you trade often.",
-     "hero": "PLAN: 6E: lesson 2 COSTS ADD UP",
-     "typed": "",
+     "hero": "6E: 2 COSTS ADD UP on 'add up' with 5E's year planner looped (TAXES TOO · ≈ ₹1,800 A YEAR)",
+     "typed": "COSTS ADD UP · TAXES TOO · ≈ ₹1,800 A YEAR · 48 ROUND TRIPS · ILLUSTRATION",
      "gap_after": 0.4
     },
     {
      "id": 102,
      "text": "Check your holdings in the depository's statement, not only in your app.",
      "spoken": "Check your holdings in the depository's statement, not only in your app.",
-     "hero": "PLAN: 6E: lesson 3 CHECK YOUR CAS",
-     "typed": "",
+     "hero": "6E: 3 CHECK YOUR CAS / NOT ONLY THE APP on 'statement' with 4D's CAS page (its holding row highlighted)",
+     "typed": "CHECK YOUR CAS · NOT ONLY THE APP · CAS · NSDL / CDSL · RECREATION · EXAMPLE",
      "gap_after": 0.4
     },
     {
      "id": 103,
      "text": "Know whether you placed a limit order or a market order.",
      "spoken": "Know whether you placed a limit order or a market order.",
-     "hero": "PLAN: 6E: lesson 4 LIMIT OR MARKET",
-     "typed": "",
+     "hero": "6F: FIVE LESSONS · 4–5 OF 5; 4 LIMIT OR MARKET? on 'limit' with 1E's two cards (LIMIT on 'limit', MARKET on 'market')",
+     "typed": "FIVE LESSONS · 4–5 OF 5 · LIMIT OR MARKET? · KNOW WHICH, BEFORE THE TAP · LIMIT · YOU NAME THE PRICE · MARKET · BEST PRICE ON OFFER, NOW",
      "gap_after": 0.4
     },
     {
      "id": 104,
      "text": "And past returns don't predict future ones. Nothing here is a recommendation.",
      "spoken": "And past returns don't predict future ones. Nothing here is a recommendation.",
-     "hero": "PLAN: 6E: lesson 5 + PAST RETURNS / DISCLAIMER; the lift-off",
-     "typed": "",
+     "hero": "6F: 5 PAST RETURNS ≠ FUTURE RETURNS on 'past' (a price card: the past drawn, the futures dashed to '?'); NOT A RECOMMENDATION on 'recommendation'; F.DISCLAIMER on two rows; the arrow out left; then the turn onto U6 and the lift-off to the whole floor",
+     "typed": "PAST RETURNS ≠ FUTURE RETURNS · NOT A RECOMMENDATION · TODAY · ILLUSTRATION · NO REAL DATA · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH NSE, BSE, SEBI OR ANY BROKER",
      "gap_after": 3.6
     },
     {
      "id": 105,
      "text": "7 to 14 days then. One business day now.",
      "spoken": "Seven to fourteen days then. One business day now.",
-     "hero": "PLAN: FINALE: the whole floor; 1A's two tier rows light again (7–14 DAYS vs T+1)",
-     "typed": "",
+     "hero": "FINALE: the whole floor (the end screen: the right 40 % dark); 1A's two tier rows glow again; 2000 · ABOUT 7–14 DAYS on 'Seven', TODAY · T+1 on 'One business'",
+     "typed": "2000 · ABOUT 7–14 DAYS · TODAY · T+1 · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH NSE, BSE, SEBI OR ANY BROKER",
      "gap_after": 0.5
     },
     {
      "id": 106,
      "text": "One tap, four institutions, and a share held in your name.",
      "spoken": "One tap, four institutions, and a share held in your name.",
-     "hero": "PLAN: FINALE: the courier's route glints; ends at the locker IN YOUR NAME; end screen",
-     "typed": "",
+     "hero": "FINALE: an orange glint runs the courier's route from 1B's tap through rows I-IV into 4C's locker, from 'tap' to 'in your name'; the compartment glows; BENEFICIAL OWNER: YOU under the floor; the end screen holds",
+     "typed": "BENEFICIAL OWNER: YOU",
      "gap_after": 0.0
     }
    ]

@@ -56,8 +56,8 @@ CHAPTERS = [("Settlement: about 7-14 days in 2000, T+1 today", 1), ("Three quest
             ("The middle: the clearing corporation", 40), ("Overnight: T+1, from 9 pm to 3:30 pm", 46),
             ("From T+5 (2001) to T+1 (2023)", 52), ("The vault: NSDL, CDSL and paper certificates", 57),
             ("Who holds your share? The beneficial owner", 63), ("The bill: a Rs 10,000 contract note", 73),
-            ("Costs that add up, and capital gains tax", 81), ("Karvy (2019) and what changed", 86),
-            ("Guard rails, their limits, five lessons", 97)]
+            ("Costs that add up, and capital gains tax", 81), ("A 2019 SEBI order, and the guard rails since", 86),
+            ("What no fund covers; five lessons", 97)]
 LOC = {
     "es": dict(title="¿Qué pasa al comprar una acción en India? ¿Quién la guarda?",
                summary="Qué ocurre cuando compras una acción en India: una orden de 10.000 rupias, del toque en la app del "

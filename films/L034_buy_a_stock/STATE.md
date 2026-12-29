@@ -1,12 +1,13 @@
 # L034_buy_a_stock: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (29 Dec 2026)
+STATE: FINISHED (stage 4 done, 29 Dec 2026)
 
-**Stages 1-3 are done: facts, script, the voice (FINAL, frozen), metadata, photos, the look and layout, the scaffold,
-chapter 1 (stage 1), chapters 2-3 (stage 2) and chapters 4-5 + the 3E year fix (stage 3: built, probed, checked,
-drafted).** Chapter VI and the finale are still placeholders (the camera visits their stations over a TO BUILD line, the
-courier hops with it), so the film builds and probes end to end. Nothing is uploaded, scheduled, committed or pushed.
-Stage 3's work is in "Done (stage 3)" and "For stage 4, from stage 3" below (read stage 2's sections too).
+**All four stages are done: the film is finished** (chapters I-VI, the finale and end screen, sound and score, the full 1080p
+render with burned captions, reviewed; the thumbnail chosen; the upload files written by `tools/film_spec.py`:
+`pipeline/specs/L034_buy_a_stock.json`, `output/L034_buy_a_stock.mp4`, `_thumb.png`, `_chapters.txt`). Read "Done (stage 4)"
+first. Still to do by the owner: listen once (the sound was judged by measurement only: "Unsure (stage 4)"); commit the voice
+files and fonts with the stage 1-4 files (stage 4 changed no voice file); then upload / schedule for Fri 22 Jan 2027, 23:30
+IST (= 2027-01-22T18:00:00Z). Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:31.3 (451.342 s)**, 106 lines, **1,370 spoken words**, 6 takes (= the 6
 chapters; lines 105-106, the finale, are inside take 6). **"What Happens When You Buy a Share in India? Who Holds It?"**
@@ -80,6 +81,282 @@ hand-off (BUY -> NSE so far). ONE accent **DABBA-CODE ORANGE**; the unit **ONE T
 + Rajdhani + Yatra One + Laila + Space Mono + Kalam (all OFL, all with ₹). New for the channel (no film used Kota stone,
 jute, steel trays, tiffins or this orange; nearest: Short 159's granite counter with steel bowls, Short 133's post-office
 lobby). Not a cut-away, not a wall, not a map, not L030's telephone exchange.
+
+## Done (stage 4, 29 Dec 2026): chapter 6, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale
+holds `_sound`, the film's whole cue list, built when `render.py --cues` asks for it, after scene.py has built the courier),
+`make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`, `render_final.py` (new), `sfx_cues.json` /
+`sfx_cues_final.json` (new), `audio/score.wav`, `audio/sfx.wav`, `audio/mix_music.wav`, `audio/mix.m4a` (new; derived,
+rebuilt by the commands below; `audio/duck_key.wav`, the steady sidechain key, is written by every `mix_final.py` run and
+was deleted afterwards to spare the disk), `facts.py` (a **STAGE-4 BLOCK** above the "later stages" line: the first 1,331
+lines are byte-identical to stage 3's; a copy in `tools/long_film/L034/facts/stage4_block_s4.py`; a name scan finds no name bound
+twice in the whole file), `items.py` (a stage-4 section listed in its docstring: `CalendarLeaf`, `GuardRail`, `SafetyNet`,
+`PathsCard`, `Halo` (L033's, orange, + `fill=`), `runner_path_pts`, `Glint`; nothing earlier touched; a copy in
+`tools/long_film/L034/items/stage4_items_s4.py`), `script.json` (hero / typed of lines 86-106 by
+`tools/long_film/L034/heroes34_s4.py`, which asserts id / text / spoken / gap_after of all 106 lines unchanged against the
+frozen copy and nothing outside 86-106 changed: a diff shows only those 42 fields), `beats.md` (0 warnings), `photos.json`
+(P02 removed: unused; recreations R8-R10), `credits.md` (rewritten from the film), `meta.json` (the two chapter-6 YouTube
+chapter titles made plain and neutral; `make_meta34.py` carries the same titles), `LAYOUT.md` (VI and the finale as built;
+P02 not used), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`,
+`words.json` equal to `voice_hash.txt`). scene.py and chapters 1-5 untouched. Chapter 6 and the finale were built in a
+scratch copy (`scratchpad/L034/s4/dev/L034_buy_a_stock`, audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · THE GUARD RAILS, lines 86-104; row 6, travelled LEFT)
+The module's docstring has every detail. Station types new to the film: a legal order page under a push-in, desk-calendar
+leaves, steel guard rails painted on their words, a cord safety net catching a claim slip, lessons each beside a small copy
+of the object that taught it, a price card whose futures fan out to '?'. All six trays are used (6F holds lessons 4-5, so
+no tray of the far view is empty). Facts land on their words with "?" until spoken; every one carries its source and date.
+- A (86-89) 1C's card C again (2019 · SEBI ORDER: A BROKER MOVED / CLIENTS' SHARES. WHAT STOPS IT NOW? / ANSWERED AT STOP
+  VI) lit on "broker"; SEBI · INTERIM ORDER · 22 NOV 2019; a RECREATION page of SEBI's order of 29 Nov 2019 (header SEBI ·
+  ORDER · 29 NOV 2019, footer RECREATION · ONLY THE ORDER'S OWN WORDS) setting only its sentence on NSE's interim report
+  ('the securities worth Rs. 2300 crore (approx.) of more than 95,000 clients, were unauthorizedly transferred into this
+  account by KSBL, by misusing the PoA given by its clients.'), each line highlighted as the voice names it ("moved",
+  "undisclosed", "two thousand", "ninety-five", "misusing"); the camera pushes in on the page (zoom 1.45) from "Sebi's"
+  through "undisclosed account" (a paper tag 'THIS ACCOUNT': UNDISCLOSED DEMAT ACCOUNT lights on "undisclosed") and pulls
+  back as ≈ ₹2,300 CRORE lands on "two thousand" (OF SECURITIES · APPROX.), 95,000+ CLIENTS on "ninety-five", MISUSE OF
+  CLIENTS' POA on "powers" (PER NSE'S INTERIM REPORT / CITED IN THE ORDER). The push-in is framed so every text is wholly in
+  or out (checks clean). The broker is named only by the voice (and as KSBL inside the quote); no promoter name.
+- B (90-91) AFTER THE ORDERS · TWO DATES; left, a desk-calendar leaf DEC 2019 whose day (2) is printed on "December":
+  NEARLY 83,000 (on "eighty-three") GOT THEIRS BACK, a bar of 83,000 on the 95,000+ clients' scale (OF 95,000+ CLIENTS, no
+  % typed), PTI · 2 DEC 2019; right, a leaf APR 2023 (28 on "April"): SEBI · FINAL ORDER, 7-YEAR BAN (on "seven years") /
+  FROM THE SECURITIES MARKET / BROKER AND PROMOTER, ₹21 CRORE (on "twenty-one") PENALTY / FOR MISUSE OF CLIENTS' POA,
+  BUSINESS STANDARD · 28 APR 2023. No stamp, no verdict word, no sound but a soft paper touch.
+- C (92-96) SINCE 2019 · FOUR DATED RULES; 1C's ring C (Ring r 62 + C in sten 92) with OPEN QUESTION C / WHAT STOPS IT NOW?,
+  stamped ANSWERED on "changed" (as rings A and B in 4C / 5B); four steel guard rails on bolted posts across the tray, each
+  painted orange along its length on its word with its date: 1 AUG 2020 · MARGIN: A PLEDGE, NOT A TRANSFER ("margin";
+  COLLATERAL ONLY AS A 'MARGIN PLEDGE' · SEBI), 1 JUL 2023 · NO CLIENT MONEY WITH BROKERS OVERNIGHT ("client"; UPSTREAMED TO
+  THE CLEARING CORPORATION · SEBI), 1 JAN 2024 · UPI BLOCK: MONEY STAYS IN YOUR BANK ("blocked"; OPTIONAL · BLOCKED UNTIL
+  SETTLEMENT), 11 NOV 2024 · PAYOUT DIRECT TO THE CLIENT'S DEMAT ("paid"; NOT VIA THE BROKER'S POOL · NSE CLEARING); SEBI
+  CIRCULARS 29 JUL 2020 & 8 JUN 2023 · BUSINESS STANDARD · 11 NOV 2024 · NSE CLEARING. Dated rules, not praise. (The
+  locker / window phone was not brought back: the four rails fill the tray; the payout's locker returns in the finale.)
+- D (97-99) NSE · IPF / FOR CLAIMS AGAINST A DEFAULTED BROKER (NSE · 13 AUG 2024; ILLUSTRATION · NO REAL COMPANY for the
+  card); a cord safety net between four steel posts (seen from above, sagging) into which a claim slip (A CLAIM / BROKER
+  DECLARED A DEFAULTER) falls on "defaults"; ₹35 LAKH (on "thirty-five") LIMIT PER CLAIM / PER INVESTOR / RAISED FROM ₹25
+  LAKH; 3B's falling-price card again, its fall drawn on "market": NOT MARKET LOSSES / NOT THE IPF · NOT THE CORE SGF; 3B's
+  SETTLEMENT SAFETY ≠ INVESTMENT SAFETY returns on "settles".
+- E (100-102) FIVE LESSONS · 1–3 OF 5, FOR EDUCATION ONLY · NOT FINANCIAL ADVICE; three columns, each a numbered roundel
+  lit on its word, a title, a sub and its callback object: 1 READ IT / EVERY CHARGE AND ITS DATE with 5A's contract note in
+  small (grey rows, TOTAL · ₹37.59 highlighted on "contract", CHAPTER V · AN EXAMPLE); 2 COSTS ADD UP / TAXES TOO · ≈ ₹1,800
+  A YEAR with 5E's year planner (all 48 receipts), looped on "add up" (48 ROUND TRIPS · ILLUSTRATION); 3 CHECK YOUR CAS / NOT
+  ONLY THE APP with 4D's CAS page in small (its EXAMPLE SHARE · QTY 100 row highlighted on "statement"; RECREATION · EXAMPLE).
+- F (103-104) FIVE LESSONS · 4–5 OF 5: 4 LIMIT OR MARKET? / KNOW WHICH, BEFORE THE TAP with 1E's two cards (LIMIT · YOU
+  NAME THE PRICE on "limit", MARKET · BEST PRICE ON OFFER, NOW on "market"); 5 PAST RETURNS ≠ FUTURE RETURNS (on "past") with
+  a price card (ILLUSTRATION · NO REAL DATA): the past drawn solid to a dashed TODAY mark, three pale futures fanning out to
+  '?' (on "future"), NOT A RECOMMENDATION on "recommendation"; F.DISCLAIMER on two rows (FOR EDUCATION ONLY · NOT FINANCIAL
+  ADVICE / NOT AFFILIATED WITH NSE, BSE, SEBI OR ANY BROKER) from arrival; the orange arrow out LEFT at E(104) − 0.05; Veil;
+  last key E(104) − 0.15. (Stage 1's PAST_RETURNS and LESSONS repeated 3+ spoken words: re-worded in the STAGE-4 BLOCK.)
+- The courier keeps YOURS through VI (its code since 4C); at the turn it slides past U6 to the runner's end, as in every
+  turn.
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(104) + 0.1 (stage 1's PAYOFF[6] kept: VI · THE GUARD RAILS / SAFER PLUMBING, STEP
+  BY STEP / NO GUARD RAIL FOR THE PRICE), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63).
+- The lift-off 433.24 -> 435.29 (= L(105) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the
+  whole floor at `ctx.Z_END`, centred at `ctx.END_AT`; every station's small type fades from t_go + 0.25 (Txt / Num / Tag /
+  the U payoffs get a t_out; other items keep their drawing and lose their type through `items.type_out`; the J numerals
+  stay). In the far view the six rows read as one route: the jute runner snaking down from the tap at the top left to the
+  lessons at the bottom.
+- Line 105: 1A's two tier rows glow (`Halo` with a wash: the 7 + 7 tiers on "Seven", today's tier and T+1 on "One
+  business"); above the floor two small rows name them (the voice has no year): **2000 · ABOUT 7–14 DAYS** (cream) and
+  **TODAY · T+1** (orange), 26 px caps, with a thin orange leader to 1A.
+- Line 106: an orange **glint** (`Glint` on `runner_path_pts`, 12 px wide) runs the courier's route from 1B's tap along rows
+  I-IV (broker, exchange, clearing corporation, depository) and into 4C's locker compartment (15,150, 12,570), from "tap"
+  (439.16) to "in your name" (441.44 + 0.15); the compartment and its name card glow (a `Halo` with a wash) and **BENEFICIAL
+  OWNER: YOU** (stage 1's OWNER_S, 4C's words; not words of line 106) is written under the floor in orange, 27 px caps.
+- From L(105) + 0.1 the closing rows `F.CLOSE_ROWS` (= F.DISCLAIMER on two rows: 24 px and 21.5 px caps) at 6.2 % across,
+  69 % / 73 % down. Everything is left of 54 %.
+
+### Continuity pass (chapters 1-5, in this stage)
+- Read on the render (`out/review_sheet24.jpg`, `review_stations.jpg`, `review_turns.jpg`, `review_3e.jpg`): the courier's
+  codes run BUY -> NSE -> MATCHED -> CLEAR -> T+1 -> YOURS and keep YOURS through VI; rings A (4C), B (5B) and C (6C) are
+  answered the same way (ring, letter, OPEN QUESTION, ANSWERED stamp); 1C's card C, 3B's falling price and SETTLEMENT SAFETY ≠
+  INVESTMENT SAFETY, 5A's contract note, 5E's year planner, 4D's CAS page and 1E's LIMIT / MARKET cards come back in VI as
+  the same drawings; 3E shows no wrong year beside any cycle (frames every second 204-220 s: T+5 ???? -> 2001, T+3 ???? ->
+  2002, T+2 2003, T+1 ???? -> 27 JAN 2023); the 5->6 turn (U5 painted, the fold, J6's numeral, 6A) is clean.
+- facts.py: a name scan finds no name bound twice in the whole file (the trap L033 hit); the earlier blocks are untouched.
+- Nothing in chapters 1-5 needed a change, so no chunk of 0-358 s was re-rendered.
+- Not changed, noted: in every turn the courier slides across the U board while its payoff is being painted (scene.py's
+  turn path), so the payoff's last words are covered for a moment (about E + 0.6 .. E + 0.95) and read whole for about
+  0.2 s before the fold; stages 1-3 built and approved it, and scene.py is not edited by film stages.
+
+### Sound
+- Effects (`finale._sound` builds the cue list from the items' own cues re-voiced by item, plus placed cues; it runs when
+  `render.py --cues` calls `film.all_cues()`, after scene.py has built the courier; `make_sfx.py` synthesises the relay's
+  sounds and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **264 cues** after the guard: room 46 (a quiet
+  morning room: a ceiling fan's slow swish over a low hum, under 600 Hz, 12 s segments every 10 s), jute 55 (the carrier
+  sliding along the runner: a soft fibrous shuffle, each as long as its slide), clinklo 29 + clink 1 (the carrier set down
+  on a tray: a soft steel clink in a word gap when there is one, else a duller one under 1.6 kHz that the guard checks), card
+  24 (paper cards laid / lit), tick 20, pencil 16 (a page's first highlight only, the string, drawn lines), paper 14 (slips,
+  flips, the calendar leaves), stamp 11 (the rubber stamp and the ink stamps), air 8 (glides with no slide under them; the
+  lift-off), brush 6 (the U payoffs hand-painted), tier 6 (steel tiers laid), dab 5 (the J numerals), bird 5 (one far bird
+  at the I->II, II->III and IV->V turns and twice in the end hold), rail 3 (6C's guard rails), brass 2 (the paperweight, the
+  magnifier), printer 2 (5A's note unrolling, 4F's till), heavy 1 (3A's block), padlock 1 (3B), latch 1 + hinge 1 (4C's
+  locker door), tear 1 (4B), clock 1 (3C's night, 11 s), drops 1 (5E's 48 receipts), patter 1 (2D's dots), tap 2 (1B's tap,
+  4C's window), net 1 (6D's claim slip). **No cash-register sound anywhere; 6A-6B (the Karvy lines 86-91) are sparse and
+  neutral** (gains x 0.6, at most one hit every 2 s, nothing struck: the order page's pencil, the two calendar leaves'
+  paper, the carrier's slides, two soft air movements under the push-in and pull-back). The word guard (L025-L033's, ONE fixed scale for the guard and the render): 29 cues turned down, 3 left out.
+- Score (`make_score.py`, made in code): a Mumbai morning commute: kalimba-like FM tines (a sine carrier with a 3:1
+  modulator whose index decays in 12 ms: the thumb's attack; a faint 5.93x overtone; low-passed) playing a light, steady
+  eighth-note figure over a warm pad (detuned saws through a 1.1 kHz low-pass) on Eb - Cm - Ab - Bb, a warm sub-bass on the
+  downbeats and a soft shaker-like roll (ticks under 3.4 kHz) only while the carrier slides along the runner, in **E-flat
+  major at 96 bpm**. Each chapter is its own section (the figure starts on Eb at the chapter's J numeral and stops at its last
+  word; the turns hold the pad on Bb with a three-note pickup into the next downbeat). The arc: I light (3-4 eighths a bar),
+  II-III fuller (every eighth, the sub on the downbeats), **3C's night: a clock motif** (two tines, tick ... tock, every beat,
+  while the clock sweeps, 184.4-195.5 s), IV warm, V moderate, **VI level and calm under lines 86-91 and 97-99** (the pad and
+  one soft tine every two bars; the pre-duck held steady and `mix_final.py`'s steady sidechain key: the ducked score
+  measures -49.7 to -42.8 dB rms per second over 86-91 (std 1.2 dB, trend +0.04 dB/s) and -49.2 to -45.8 over 97-99 (std 1.2
+  dB)), a gentle return under the dated rules (92-96), light under the lessons; in the finale the figure stops at the
+  lift-off, a rising tine phrase over Ab, Bb under line 106, and **a warm Eb major chord (with its third) on "in your name"
+  (441.44 s)**: tines, pad and sub, held, 4 dB lower after the voice, faded with the picture. Low-passed at 3 kHz (energy
+  above 4 kHz: 1.6e-8 of the total); 8 dB pre-duck from 0.35 s before each line; above 650 Hz a further 20 dB under every
+  word; soft words 12 dB lower; no tine in the 0.45 s before a line or near a soft word. The ducked score stem measures
+  **-35.3 LUFS** under the -15 LUFS mix (felt, not followed).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76 and the steady duck key over lines
+  86-91 and 97-99): `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07
+  --music-eq-dip 4` (L033's settings) -> **-15.0 LUFS integrated, true peak -2.4 dBTP, LRA 2.6**. Per word
+  (`word_mask34.py`, voice vs score + effects at the bus gain, 1-4 kHz): **0 of 1,369 words under 8 dB**, 13 under 10 dB.
+- Whisper medium.en (beam 5) on the final mix, line by line (`mix_check34.py`: mix.m4a decoded to a 16 kHz wav, read with
+  soundfile, the numpy array passed to faster_whisper; lines under 0.97 also on the bare voice; `scratchpad/L034/s4/
+  mix_check.json`): **mean 0.941; every line under 0.97 hears the same in the bare voice** (stage 1's phonetic list: the
+  spelled letters N S E / B S E / N S D L / C D S L written back, "DeMott / DIMAT / Demod" for demat (2, 50, 58, 62, 64, 69,
+  93, 96), "Carby" for Karvy (87), "SEPI" for Sebi and "pays" for paise (76, 77: the mix is better than the voice on 77), "14
+  core" for crore (71), "Neat Plus" (26), "pre-opened" (19), "guardrails" (12), number spellings), except line 47's "By
+  9-nut-night" (mix) vs "By 9 that night" (voice): re-tested with four windows (`line_retest34.py`), three hear "By 9 that
+  night" in the mix; the word "that" keeps 50 dB (1-4 kHz) and 33 dB (200-1000 Hz) of margin over score and effects: the
+  decoder's chance, not masking. **No word masked.** "paise" (76-77) and "demat" (58) sound as in the voice check.
+
+### Render and review
+- `render_final.py` (film folder, started detached with `nohup setsid`): 30 chunks of 447-466 frames, a fixed cut at frame
+  10,745 (358.17 s), 1920x1080, crf 16. **Chapters 1-5 (24 chunks, 0-358.17 s) were rendered first, while chapter 6 was
+  being built** (`render_final.py 3 358.17`, 3,333 s): nothing of chapter 6 or the finale can change a frame before
+  L(86) − 0.45 = 358.18 s (the J6 hold's first key has every tangent 0 in the Fritsch-Carlson spline: x and focus still, y
+  arriving, the zoom at a local minimum; the courier is piecewise between its own keys and waits at J6 until L(86) − 0.10;
+  chapter 6's items start at 6A, outside the J6 view; the finale's fades start after E(104)). Then chapter 6 and the finale
+  were copied in and the last 6 chunks rendered (`render_final.py 3`, 752 s), joined losslessly and muxed with
+  `audio/mix.m4a` in one step -> **`out/final.mp4`: 13,540 frames, 451.33 s (7:31.3), 1920x1080, 30 fps, 1.61 GB**.
+  **4,085 s (68 min) of rendering.** The chunks were deleted once the captioned file and the upload copy existed
+  (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders a missing chunk).
+- Reviewed on the render (sheets in `out/`): `review_sheet24.jpg` (24 frames 9.4 ... 441.9 s), `review_stations.jpg` (1A at
+  9.11 s = the thumbnail frame, 2B, 2D, 3B, 3C, 4C, 4E, 5A, 5B, 6A-6F, the end screen), `review_turns.jpg` (every U payoff and
+  J numeral, U6, the lift-off), `review_3e.jpg` (3E every second 204-220 s: no wrong year beside any cycle),
+  `review_captions.jpg` (the burned captions, incl. the end screen). Found: nothing that needed a re-render (6A's card,
+  header and ticket and the finale's glows were fixed in the dev copy before chapter 6 rendered).
+- End screen, measured (`endcheck34.py`, the right 40 %, full height, every 0.5 s from 435.342 s): only the dark beyond the
+  floor: the largest local edge 6.1 luminance levels (film grain; type gives 100+), mean luminance 12.8.
+- Audio on `out/final.mp4`: -15.0 LUFS, true peak -2.4 dBTP, sample peak -2.4 dBFS, flat factor 0 (no clipping); the voice
+  ends at 442.07 s, the Eb chord rings under -24 dB rms, -39 dB at 450 s, -48 dB in the last half second: a clean ending.
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; chunks that start in the end screen are
+  centred under the floor at 30 % and kept left of 58 %; a figure is never split from its unit (lakh, crore, paise, days ...);
+  "NEAT plus" in line 26's text is shown as NEAT+) -> **`out/final_captions.mp4`**; `out/captions.srt` (208 cues; the names
+  and ₹ figures as script.json's text: NSE, BSE, SEBI, NSDL, CDSL, NEAT+, demat, Karvy Stock Broking, CAS, STT, T+1, paise,
+  ₹1.28 lakh crore, ₹2,300 crore, ₹35 lakh). A first burn was stopped after 2 minutes to show NEAT+ (the stock chunk read
+  "NEAT plus numbers and"); its pieces were deleted and the burn re-run.
+
+### Unsure (stage 4)
+- Judged without playback: the effects and the score by measurement only (levels per section, the voice band per word,
+  Whisper on the mix). The tines are FM syntheses kept soft and low-passed; whether they read as a kalimba, and whether the
+  room tone (a fan and a hum under 600 Hz) reads as a morning room rather than hiss, is the owner's ear
+  (`finale._sound`: room gain 0.022; `make_score.py`: the instrument mix line).
+- True peak -2.4 dBTP with L033's mix settings (the brief: about -1.5 to -2); raising `mix_final.py`'s limiter from 0.76 to
+  about 0.80 would land near -2.0 (not done: L033's settings, as the brief asked, and the margin is on the safe side).
+- **6F holds lessons 4-5** (the brief put all five lessons on 6E): so no tray is left empty in the far view and each lesson
+  keeps room for its object; the header says FIVE LESSONS · 1–3 OF 5 / 4–5 OF 5. F.DISCLAIMER is on 6F's tray while line 104
+  plays, NOT_ADVICE on 6E's.
+- 6A's page is SEBI's order of **29 Nov 2019** (the research READ that order; it records NSE's interim report), headed SEBI ·
+  ORDER · 29 NOV 2019, under a station line SEBI · INTERIM ORDER · 22 NOV 2019 (the voice: "Sebi's interim order"). The tag
+  'THIS ACCOUNT': UNDISCLOSED DEMAT ACCOUNT is the research's own description of the account the quoted sentence calls "this
+  account" (outside the quotation marks in the research), on a separate tag, not as the order's words.
+- 6B shows NEARLY 83,000 GOT THEIRS BACK on a bar of the 95,000+ clients (no percentage typed: PTI's "nearly 90 per cent" is
+  not spoken).
+- The locker / window phone did not return for the 11 Nov 2024 payout rail (the four rails fill the tray); the locker's
+  glow at the end of line 106 carries it.
+- 6C's rail subs sit just under the rails' right-hand posts (a flange touches the last letters of COLLATERAL ONLY AS A
+  'MARGIN PLEDGE' · SEBI at the right end); readable, left as is (no chunk re-rendered for it).
+- The U payoffs (every turn, scene.py) are crossed by the sliding courier for a moment while they are painted; unchanged.
+- The chapter titles at 5:58 and 6:46 were renamed (A 2019 SEBI ORDER, AND THE GUARD RAILS SINCE / WHAT NO FUND COVERS;
+  FIVE LESSONS) so no chapter title names the firm; the description still says "the Karvy case of 2019" and "Karvy is
+  described only as SEBI's orders found".
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_sfx.py`, `make_score.py`, `mix_final.py`,
+  `burn_captions_end.py`, `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`,
+  `out/final_chunks.json`, `out/review_*.jpg`, `out/captions.srt`.
+- `items.py`: `CalendarLeaf`, `GuardRail`, `SafetyNet`, `PathsCard`, `Halo`, `runner_path_pts`, `Glint`.
+- `facts.py` STAGE-4 BLOCK (all asserted; quotes and claims checked against the research docstring): 6A `LOOP_C_CARD`,
+  `K_INTERIM_S` / `K_ORDER_S`, `K_HEAD_S`, `K_PAGE_HEAD_S`, `K_PAGE_FOOT_S`, `K_QUOTE` (verbatim), `K_ACCOUNT_S`,
+  `K_AMOUNT_S` / `_SUB`, `K_CLIENTS_S`, `K_POA_S` / `_SUB`; 6B `K_BACK_DAY` / `_MON`, `K_BACK_FIG_S`, `K_BACK_SUB_S`, `K_OF_S`,
+  `K_BAR`, `K_FIN_DAY` / `_MON`, `K_FINAL_HEAD_S`, `K_BAN_S` / `_SUB`, `K_PEN_S` / `_SUB`, `K_FIN_SRC_S`, `K6B_HEAD_S`; 6C
+  `C_HEAD_S`, `OPEN_C_HEAD_S`, `LOOP_C_Q_S`, `RAILS`, `C_SRC_S`; 6D `IPF_HEAD_S`, `IPF_FOR_S`, `IPF_FIG_S`, `IPF_PER_S`,
+  `IPF_SUB_S`, `IPF_SRC_S`, `IPF_CLAIM_S` / `_SUB`, `NOTML_S`, `NOTML_SUB_S`; 6E-6F `LESSON_HEAD_S`, `LESSON_PART_S`,
+  `LESSONS6`, `L1_NOTE_S`, `L1_TOTAL_S`, `L2_NOTE_S`, `L3_FOOT_S`, `L3_ROWS`, `L5_NOTE_S`, `L5_NOW_S`; the finale
+  `END_THEN_S`, `END_NOW_S`, `END_OWNER_S`, `CLOSE_ROWS`; the helper `_day()`.
+- Scratch helpers (copied to `tools/long_film/L034/`, README updated): `heroes34_s4.py`, `cuekinds34.py`, `stills_png34.py`,
+  `vsheet34.py` (frames from a video on a sheet), `mix_check34.py`, `line_retest34.py` (one line, four windows),
+  `endcheck34.py`, `measure_desc34.py`, `facts/stage4_block_s4.py`, `items/stage4_items_s4.py`; `make_meta34.py` carries the
+  renamed chapter titles (a re-run also resets `thumb_t` to E(2) − 0.2 = 9.11, the value chosen).
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L034_buy_a_stock; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav (reads sfx_cues.json: the carrier's slides, 3C's clock)
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX                      # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 30 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt     # (a path relative to the project)
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement, the figure / unit and NEAT+ caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
+
+### Thumbnail and pipeline
+- Long films use no `thumb_cut`; `tools/film_thumb.py` takes a long film's frame as is (it supports only the time, so the
+  tighter framings were compared as crops). Compared at 540 px wide (`scratchpad/L034/s4/thumb/thumb_cmp540.png`): (a) the
+  hook frame on 1A at `thumb_t` 9.11 s (E(2) − 0.2, inside 1A's hold: sharp on the render, every figure landed, no "?"),
+  (b) 4C's ownership moment at 267.6 s (the locker with the carrier inside, YOUR NAME, BENEFICIAL OWNER: YOU, ANSWERED), (c)
+  tighter crops (about 1.25-1.3x) of both. **Chosen: (a)**: ABOUT 7–14 DAYS and T+1 are the two biggest things on the tray,
+  the tiers compare them on one scale (ONE TIER = ONE DAY), PAID OUT TO YOUR DEMAT BY 3:30 PM reads, and the promise is
+  honest (calendar days, NSE REVIEW · 2000 on screen); (b)'s type is small at phone size and busy; the crops cut ONE TIER =
+  ONE DAY and the MON / TUE chips (4C's crop cuts BENEFICIAL OWNER: YOU). Nothing about Karvy, no broker or app brand.
+  `thumb_t` 9.11 kept; meta.json's thumbnail note records the comparison.
+- `python3 tools/film_spec.py films/L034_buy_a_stock` -> `pipeline/specs/L034_buy_a_stock.json`, `output/L034_buy_a_stock.mp4`
+  (re-encoded crf 21 from the captioned master: 716 MB, 451.33 s, 1920x1080), `output/L034_buy_a_stock_thumb.png` (1440 x 810,
+  1.87 MB < 2 MB: film_thumb.py shrank it; looked at full size and at 540 px), `output/L034_buy_a_stock_chapters.txt`: **15
+  chapters, the first at 0:00, the shortest 14 s** (stage 1's titles, the two in chapter 6 renamed plain and neutral): 0:00
+  Settlement: about 7-14 days in 2000, T+1 today · 0:24 Three questions: the holder, the bill, 2019 · 0:49 The tap: your app
+  is a stockbroker · 1:03 Limit vs market; the 9:00 pre-open; open outcry · 1:39 The book: best price first, then the
+  earliest · 2:03 4 crore trades a day; BSE's story · 2:39 The middle: the clearing corporation · 3:03 Overnight: T+1, from 9
+  pm to 3:30 pm · 3:23 From T+5 (2001) to T+1 (2023) · 3:48 The vault: NSDL, CDSL and paper certificates · 4:14 Who holds
+  your share? The beneficial owner · 4:52 The bill: a Rs 10,000 contract note · 5:31 Costs that add up, and capital gains
+  tax · 5:58 A 2019 SEBI order, and the guard rails since · 6:46 What no fund covers; five lessons.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-22T18:00:00Z")` builds it (the 15 chapters, the 2 photo credits with their licence links, the
+  recreations line, the AI line, the subscribe line, 4 hashtags; `measure_desc34.py`): **3,586 bytes** (under the 4,700
+  asked; meta.json's description unchanged); the localized descriptions 3,913-4,311 bytes (hi the longest). It keeps the
+  sources with their dates, the rates-as-of date, the computed-figures note, "All Rs figures are nominal", the past-returns
+  line and "For education only. Not financial advice. Not affiliated with NSE, BSE, SEBI or any broker." The research files
+  are untouched.
+- Disk: the 720p drafts `out/draft_ch0*.mp4` and the render chunks were deleted; `out/` keeps `final.mp4` (1.61 GB),
+  `final_captions.mp4` (1.19 GB), `captions.srt`, the contact sheets and the review sheets.
+
+### Checked (stage 4; final code, final timing)
+- `checks34.py films/L034_buy_a_stock 355 452 0.2`: **0 findings** (the 5->6 turn, chapter 6, the turn onto U6, the
+  lift-off, the end screen). `rule434.py films/L034_buy_a_stock 1 106`: only line 61's NSE sentence on its RECREATION page
+  (the allowed exception). `make_beats.py`: **0 warnings**. `python3 films/L034_buy_a_stock/facts.py`: every assert passes.
+  `python3 tools/noise_scan.py films/L034_buy_a_stock/out/final_captions.mp4`: **0 / 1805** windows flagged.
+- `out/contact_ch06.jpg` (31 stills) and `out/contact_ch07.jpg` (the finale, 10 stills) from the final code.
+- Fixed on the way (dev probes, before chapter 6 rendered): 6A's paper tag sat on the page's footer (moved up); card C's
+  third line ran into SEBI · INTERIM ORDER · 22 NOV 2019 and the carrier touched the card (the card taller and shifted right,
+  the station line moved to the left column, where it is wholly out of the push-in); the finale's glows on 1A and the locker
+  were too faint from far away (`Halo(fill=)`: a wash over the rect; the glint 12 px wide); the sound cue list was built
+  before scene.py made the courier (no jute, no clinks): `_sound` now runs when the cues are asked for.
 
 ## Done (stage 1, 29 Dec 2026)
 
@@ -726,8 +1003,8 @@ lobby). Not a cut-away, not a wall, not a map, not L030's telephone exchange.
 | 3 III The middle | `chapters/ch03.py` | 40-56 | 159.46 | 225.59 | 66.1 s | 219 | row 3 (y 8,400), right | BUILT (stage 2) |
 | 4 IV The vault | `chapters/ch04.py` | 57-72 | 228.39 | 290.05 | 61.7 s | 191 | row 4 (y 12,600), left | BUILT (stage 3) |
 | 5 V The bill | `chapters/ch05.py` | 73-85 | 292.85 | 355.83 | 63.0 s | 202 | row 5 (y 16,800), right | BUILT (stage 3) |
-| 6 VI The guard rails | `chapters/ch06.py` | 86-104 | 358.63 | 432.14 | 73.5 s | 241 | row 6 (y 21,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 105-106 | 435.74 | 442.07 | 6.3 s + 9.27 s tail (end 451.34) | 20 | U6, then the lift-off to the whole floor | placeholder (stage 4) |
+| 6 VI The guard rails | `chapters/ch06.py` | 86-104 | 358.63 | 432.14 | 73.5 s | 241 | row 6 (y 21,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 105-106 | 435.74 | 442.07 | 6.3 s + 9.27 s tail (end 451.34) | 20 | U6, then the lift-off to the whole floor | BUILT (stage 4) |
 
 Total 451.342 s (7:31.3), 1370 spoken words, 106 lines; end screen 435.342-451.342
 lines 1-25: 307 words, 96.3 s
@@ -921,6 +1198,13 @@ crop sheet; flags a year beside the wrong cycle); copies of the stage-3 facts bl
   the capital B as spoken. Lines 72 ("Now, the bill.", 0.93 s) and 85 end right before a turn: a hit on the line's LAST word
   is seen for only 0.2-0.4 s before the whip (light it on the phrase's first word).
 
+- (stage 4) scene.py builds the courier AFTER chapters/finale.py: a cue list that needs the courier's slides cannot be built
+  in finale.build. `finale.py` replaces `film.all_cues` on the instance so `_sound` runs when `render.py --cues` asks.
+- (stage 4) `make_score.py` reads `sfx_cues.json` (the carrier's slides for the shaker, 3C's clock span): run `render.py
+  --cues` first. Every script that reads `audio/sfx.wav` goes through ffmpeg (24-bit PCM safe).
+- (stage 4) Whisper medium.en can flip one word on a line between windows (line 47: "9-nut-night" in one window, "9 that
+  night" in three): re-test with `line_retest34.py` before calling it masking.
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the
@@ -937,8 +1221,9 @@ crop sheet; flags a year beside the wrong cycle); copies of the stage-3 facts bl
       rates, the CAS page, the demat tiers; the STAGE-3 facts block, 14 new items, hero / typed of 54 and 57-85 (make_beats 0
       warnings), recreations R5-R7, the 3->4, 4->5, 5->6 turns stripped, contact sheets, 720p drafts, checks34 0 findings
       (200-360 s), rule434 clean (40-85, the page quote excepted).
-- [ ] Stage 4: chapter VI (`ch06.py`: OPEN QUESTION C answered, Karvy as SEBI found, the reforms, the IPF's limit, the five
-      lessons), the finale and end screen (`chapters/finale.py`; the right 40 % empty for the last 16 s), continuity, sound
-      and score, the mix, Whisper on the mix, the full 1080p render with captions and its review, the thumbnail (hook frame),
-      `credits.md`, the pipeline files (`tools/film_spec.py`).
+- [x] Stage 4 (29 Dec 2026): chapter VI (`ch06.py`: OPEN QUESTION C answered, Karvy as SEBI found, the dated reforms, the
+      IPF's limit, the five lessons), the finale and end screen (`chapters/finale.py`; the right 40 % measured empty for the
+      last 16 s), continuity, sound and score, the mix, Whisper on the mix, the full 1080p render with captions and its
+      review, the thumbnail (the hook frame, 9.11 s), `credits.md`, the pipeline files (`tools/film_spec.py`).
+- [ ] The owner: listen once; commit; upload / schedule (Fri 22 Jan 2027, 23:30 IST).
 

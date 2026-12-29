@@ -14,18 +14,6 @@
    "license_ok": true
   },
   {
-   "id": "P02",
-   "what": "Dalal Street, Mumbai: the street outside the exchange today (pavement, lamps, old buildings): NOT USED in chapters I-III (stage 2 kept 2E to one photo); available to later stages, labelled DALAL STREET, MUMBAI",
-   "kind": "photo",
-   "file": "P02_dalal_street_mumbai.jpg",
-   "asset": "dalal_street_mumbai",
-   "credit": "Niyantha",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
-   "license_ok": true
-  },
-  {
    "id": "P03",
    "what": "A crowded trading floor with screens, New York Stock Exchange (Bernard Gotfryd, Library of Congress): 1F, ONLY as 'A TRADING FLOOR, NEW YORK' (never India) to show what a floor full of traders looked like (lines 23-24)",
    "kind": "photo",
@@ -78,6 +66,21 @@
    "id": "R7",
    "what": "Drawings of chapter V (stage 3): THE CONTRACT NOTE, a printed sheet typeset in code (AN EXAMPLE · RATES AS OF 29 DEC 2026 · NO BROKER NAMED · SCENARIO A · ZERO DELIVERY BROKERAGE; every rate with its effective date; no broker, no logo, no real contract note design), chapter II's example slip clipped to it, a true-scale bar with a magnifier, two stacked bars on one scale (scenarios A and B as published by large brokers, none named), two 10 x 10 grids (1 square = 1 % of the sale), a year planner with 48 receipts (ARITHMETIC ILLUSTRATION · NOT A STRATEGY), a months ruler at true scale, tick boxes",
    "where": "5A-5F (lines 73-85)"
+  },
+  {
+   "id": "R8",
+   "what": "A printed page of SEBI's order of 29 Nov 2019 on Karvy Stock Broking Ltd (on the ex parte ad interim order of 22 Nov 2019) (stage 4): a RECREATION typeset in code quoting ONLY one sentence of the order, which reports NSE's interim report ('the securities worth Rs. 2300 crore (approx.) of more than 95,000 clients, were unauthorizedly transferred into this account by KSBL, by misusing the PoA given by its clients.'), grey rows for the rest, header SEBI · ORDER · 29 NOV 2019, labelled RECREATION · ONLY THE ORDER'S OWN WORDS; a separate paper tag 'THIS ACCOUNT': UNDISCLOSED DEMAT ACCOUNT (the research's description of the account) lies on it",
+   "where": "6A (lines 86-89)"
+  },
+  {
+   "id": "R9",
+   "what": "Drawings of chapter VI (stage 4): chapter I's question card C again, two desk-calendar leaves (2 DEC 2019, 28 APR 2023: the dates of PTI's report and SEBI's final order), a bar of 83,000 on the 95,000+ clients' scale, four steel guard rails painted orange with their dates (the reforms as SEBI / NSE Clearing date them), a cord safety net with a claim slip (the IPF, for claims against a defaulted broker), chapter III's falling-price card (ILLUSTRATION · NO REAL COMPANY), small copies of chapter V's contract note, chapter V's year planner and chapter IV's CAS page (RECREATION · EXAMPLE), chapter I's LIMIT / MARKET cards, a price card whose futures fan out to '?' (ILLUSTRATION · NO REAL DATA); no broker, no app, no logo",
+   "where": "6A-6F (lines 86-104)"
+  },
+  {
+   "id": "R10",
+   "what": "The finale (stage 4): the whole floor from above, chapter I's two tier rows glowing again, an orange glint running the carrier's route from 1B to chapter IV's locker, the closing rows FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / NOT AFFILIATED WITH NSE, BSE, SEBI OR ANY BROKER",
+   "where": "the turn onto U6 and the end screen (lines 105-106)"
   }
  ]
 }
