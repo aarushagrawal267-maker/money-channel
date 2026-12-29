@@ -1,7 +1,7 @@
 # L035_infosys: LAYOUT (the world, the geometry, the stations, the turns, the finale)
 
 Read STATE.md first. This file is the design every stage builds into. Stage 1 built the world, the scaffold and chapter 1;
-chapters II-VI below are a PLAN (stages 2-4 refine it, keep its geometry and rules).
+chapters II-VI and the finale are as built by stages 2-4 (stage 4: VI, the finale, the 5E fix).
 
 ## The world: THE FOLD-OUT
 
@@ -127,24 +127,33 @@ that opens: US ACCOUNTING FROM FISCAL 1995 · QUARTERLY AUDITED RESULTS FROM FIS
 first'). 5C (68-70) 11 MAR 1999 · NASDAQ · $34 PER ADS (2 ADS = 1 SHARE THEN); P02 tipped in (A LATER PHOTO); the 20-F's
 words on a RECREATION page (the voice reads them); $70.38M; MARCH 1999 LOW $37.375 > $34. 5D (71-73) **OPEN QUESTION C
 answered**: about 270 coral dots among 5,390 (dots at 1B's scale) · DOLLAR-EQUIVALENT MILLIONAIRES · LETTER OF 11 APR 2000;
-'a huge success' on a RECREATION page; ATTRITION 9.2% · FY2000. 5E (74-75) 9,767 OF 9,831 · MAR 2001: a 100-dot grid, 99
-coral; the six founder figures outside the grid: VOLUNTARILY EXCLUDED THEMSELVES (AR 2001). 5F (76-78) FY2004 $1,062.6M: PAST
+'a huge success' on a RECREATION page; ATTRITION 9.2% · FY2000. 5E (74-75) 9,767 OF 9,831 · MAR 2001: a 100-square grid, 99
+coral; outside it (stage 4's fix) the Annual Report 2001's sentence on a short RECREATION slip, no headcount drawn. 5F (76-78) FY2004 $1,062.6M: PAST
 $1 BILLION · 23 YEARS (a paper bar crossing a printed $1B line); ≈ $23 MILLION ONE-TIME INCENTIVE FOR EMPLOYEES; NEXT: VI ·
 TODAY; the arrow out RIGHT.
 
-**VI · TODAY** (lines 79-97, row 6, LEFT; stage 4). 6A (79-81) the dated figures: $100 BILLION · 24 AUG 2021 · THE 4TH INDIAN
-FIRM; FY2025-26 · ₹1,78,650 CRORE · $20,158M; PROFIT ₹29,474 CRORE; P01 tipped in (INFOSYS, BENGALURU · 2013). 6B (82-84) GUIDANCE
-1%-2% · QUARTER TO SEP 2026; ≈ ₹4.43 LAKH CRORE · AS OF 28 DEC 2026 · COMPUTED FROM THE NSE CLOSE AND THE SHARE COUNT; $100B
-vs ≈ $47.4B as two paper squares on one scale. 6C (85-89) **OPEN QUESTION B answered**: 3D's bundle returns; the flap opens;
-a paper staircase 100 -> 1,02,400 (nine dated events; FY1994 SECOND-HAND), ≈ ₹11.2 CRORE · PRICE ONLY · COMPUTED · NOMINAL,
-in the same frame MOST COMPANIES THAT LISTED THAT YEAR DID NOT DO THIS, ≈ 35% FALL · 16 JAN -> 28 DEC 2026, PAST RETURNS DO
-NOT PREDICT FUTURE RETURNS. 6D (90-94) 1C's two COPY flaps OPEN: four lesson cards pulled out of the YOU CAN COPY flap (stage 4
-re-words `F.LESSONS` where they repeat 3+ spoken words). 6E (95-97) the YOU CAN'T COPY flap: the limits (timing: THE REFORMS ·
-Y2K · THE INTERNET BOOM; survivorship; nominal); FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH INFOSYS.
+**VI · TODAY** (lines 79-97, row 6, LEFT) — BUILT in stage 4 (see `chapters/ch06.py`'s docstring and STATE.md "Done (stage 4)").
+6A (79-81) P01 tipped in (INFOSYS, BENGALURU · 2013); $100 BILLION · 24 AUG 2021, four numbered pennants (the 4th coral: THE 4TH
+INDIAN COMPANY · BUSINESS TODAY); FY2025-26 · ₹1,78,650 CRORE · $20,158M, a revenue strip with a coral profit slip to scale,
+PROFIT ₹29,474 CRORE. 6B (82-84) a growth scale with a slot: FY2025-26 3.1% marked, a paper slider pulled to 1%–2% (GUIDANCE FOR
+FY2026-27 · FORECAST OF 23 OCT 2026); ≈ ₹4.43 LAKH CRORE · AS OF 28 DEC 2026 · COMPUTED FROM THE NSE CLOSE AND THE SHARE COUNT;
+$100B vs ≈ $47.4B as two paper squares on one scale (area). 6C (85-89) **OPEN QUESTION B answered** with every caveat in the
+same panel: PAST RETURNS ≠ FUTURE RETURNS (a tag), flap B ringed and opened (≈ ₹11.2 CRORE · PRICE ONLY · COMPUTED · NOMINAL ₹ ·
+AT THE 28 DEC 2026 CLOSE), 3D's bundle, a paper staircase of nine dated steps to 1,02,400 SHARES (FY94* second-hand), A
+SURVIVOR: ONE OF THE FEW / MOST 1993 ISSUES DID NOT, ≈ 35% FALL · 16 JAN → 28 DEC 2026, MARKET VALUE $100B → ≈ $47.4B. 6D (90-94)
+1C's YOU CAN COPY flap opens; four lesson cards pulled out of it (OWNERSHIP, SHARED / PATIENCE: 12 YEARS · 23 YEARS / OPEN BOOKS /
+A SKILL, SOLD ABROAD), each with a small copy of the object that taught it (5E's grid, year tabs, 5B's ledger, 4B's disc). 6E
+(95-96) 1C's YOU CAN'T COPY flap opens: TIMING (a lifebuoy: THE 1991 REFORMS, a punched card: Y2K, a paper globe: INTERNET
+BOOM); SURVIVORSHIP: fifty small cards turn face down, one left lit (FEW GET THIS FAR · ILLUSTRATION · NOT A COUNT). 6F (97) THE
+PAST IS NO FORECAST: a card printed with the fold-out beside a face-down card that turns over to '?'; NOT A RECOMMENDATION
+stamped; F.DISCLAIMER; the arrow out LEFT. (Line 97 has its own panel, 6F, so no panel of the far view is empty.)
 
-**FINALE** (lines 98-99; stage 4): line 97's 3.6 s gap is the turn onto U6 and the lift-off; over lines 98-99 the camera pulls
-back to the whole fold-out (`ctx.Z_END`, `ctx.CAM_END`): 1A's stopwatch and 1B's seven coral dots glint; the chain stands at
-the end of the strip.
+**FINALE** (lines 98-99) — BUILT in stage 4 (`chapters/finale.py`): line 97's 3.6 s gap is the turn onto U6 (stage 1's PAYOFF[6]
+printed) and ONE lift-off to the whole fold-out (`ctx.Z_END`, centred at `ctx.END_AT`, 6-54 % across); every station's small
+type fades as it lifts. Line 98: 1A's stopwatch and ₹10,000 glow coral ("Ten"), 1F's forty squares ("savings"); above the
+fold-out 1981 · ₹10,000 / HER SAVINGS · HER ACCOUNT, 2024. Line 99: 5D's staff dots and 5E's grid glow ("shared"), 1B's dots
+and THE CHAIN at the end of the strip ("people", where seven more identical figures join it); ≈ 270 STAFF DOLLAR MILLIONAIRES ·
+APR 2000 under it ("built"); F.DISCLAIMER on two rows under the fold-out (26 px caps, 69 % / 72.5 % down, left of 54 %).
 
 ## The turns (scene.py owns them; chapters never key the camera in the 2.8 s pause)
 

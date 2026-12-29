@@ -34,9 +34,12 @@ Stations (ctx.st(5, k), k = 0..5 in visiting order):
                         THE STOCK OFFER PLAN; ATTRITION · FY2000 9.2% on "nine"
     E k=4  lines 74-75  OPTIONS OFFERED · MAR 2001: 9,767 OF 9,831 on "ninety-nine" (EMPLOYEES · ≈ 99.3% · COMPUTED); a 10 x 10
                         grid of paper squares (ONE SQUARE = 1% OF EMPLOYEES), 99 turn coral on "ninety-nine", a coral dashed
-                        border (the plans) drawn round it on "offered" (the chain re-tagged 2001 on "one"); six paper-doll
-                        founders stand outside it, lit on "founders": FOUNDERS ON THE BOARD on "board", 'VOLUNTARILY EXCLUDED
-                        THEMSELVES' (their words) / FROM THE 1994, 1998 AND 1999 PLANS / ANNUAL REPORT 2001 on "by"
+                        border (the plans) drawn round it on "offered" (the chain re-tagged 2001 on "one"); outside it
+                        (stage 4's fix: no headcount drawn) FOUNDERS ON THE BOARD on "board" and the Annual Report 2001's
+                        sentence on a short RECREATION slip (ANNUAL REPORT 2001 / RECREATION · EXCERPT: "The executive
+                        directors who are also founders of the company have voluntarily excluded themselves …"), its lines
+                        printing in on "founders", 'voluntarily excluded themselves' lit on "their"; FROM THE 1994, 1998 AND
+                        1999 PLANS on "three"
     F k=5  lines 76-78  REVENUE · US$ · ONE SCALE: FY1999 $121.0M (4C's bar again) and the FY2004 coral bar rising past a
                         printed $1 BILLION line on "passed": $1,062.6M and PAST $1 BILLION on "billion" (the chain re-tagged
                         2004 on "four"); 23 YEARS (COMPUTED) on "twenty-three" as 23 year tabs pull out (1981–2004 · ONE TAB =
@@ -267,18 +270,23 @@ def build(film, doc, ctx):
     add(Loop(G.left() - 35, G.top() - 35, G.right() + 35, G.bottom() + 35, t_off - 0.05, radii=(40, 40, 40, 40), width=10,
              rgb=ACCENT, dur=0.5, dash=(30, 18)))
     tag(F.UNIT_SQ5, gx0, G.bottom() + 55, te + 0.2, size=70)
-    FXc = ex + 520
-    add(Dolls(FXc, ey + 40, F.BRD_N, 380, te + 0.2, lit=[t_fd] * F.BRD_N, pitch=205))
-    add(LitTxt(F.BRD_S, FXc, ey + 375, 88, te, t_brd, rgb=INK, dim_rgb=DIMTXT, align="center", track=0.05))
-    add(LitTxt(F.BRD_Q_S, FXc, ey + 475, 84, te, t_by, rgb=ACCENT_DEEP, dim_rgb=DIMTXT, align="center", track=0.03))
-    add(LitTxt(F.BRD_SRC_S, FXc, ey + 565, 76, te, t_by, rgb=MUTE, dim_rgb=DIMTXT, align="center", track=0.04))
-    add(LitTxt(F.BRD_SRC2_S, FXc, ey + 650, 76, te, t_by, rgb=MUTE, dim_rgb=DIMTXT, align="center", track=0.04))
+    # (stage 4) the founders who stayed out: the Annual Report 2001's own sentence on a short RECREATION slip outside the
+    # grid (it names no count, so no headcount is drawn); its lines print in on "founders", 'voluntarily excluded
+    # themselves' is lit on "their own choice"
+    t_three, t_their = W(75, "three"), W(75, "their")
+    SLW, SLX, SLT = 2150.0, ex + 650, ey - 165
+    sl = wrap_words(res, F.BRD_SLIP_TEXT, 68, SLW * 0.82 - 10, "serif")
+    assert len(sl) == 2, sl
+    page(SLX, SLT, SLW, sl, 68, F.BRD_SLIP_HEAD, F.BRD_SLIP_FOOT, spans(sl, F.BRD_SLIP_HI, t_their - 0.05), t_in=te + 0.1,
+         cls=PrintPage, show={k: t_fd - 0.05 + 0.2 * k for k in range(len(sl))})
+    add(LitTxt(F.BRD_S, SLX - SLW / 2, ey - 232, 88, te, t_brd, rgb=INK, dim_rgb=DIMTXT, align="left", track=0.05))
+    add(LitTxt(F.BRD_SRC_S, SLX - SLW / 2, ey + 590, 88, te, t_three, rgb=INK, dim_rgb=DIMTXT, align="left", track=0.05))
     ctx.tags.append((t_one1, F.TAG_2001))
     add(Ping(*ctx.dock(5, 4), t_one1 + 0.05, r=200))
     ctx.hop(5, 4, L(74) + 0.35)
     hold(L(74) + 0.45, E(74) - 0.05, ex, ey, light=(ex - 1100, ey - 100))
-    frame(L(75) + 0.2, ex + 15, ey + 6, zoom=0.90, strength=0.24, light=(FXc, ey + 150))
-    frame(E(75) + 0.25, ex + 25, ey + 10, zoom=0.905, strength=0.24, light=(FXc, ey + 350))
+    frame(L(75) + 0.2, ex + 15, ey + 6, zoom=0.90, strength=0.24, light=(SLX, ey - 50))
+    frame(E(75) + 0.25, ex + 25, ey + 10, zoom=0.905, strength=0.24, light=(SLX - 300, ey + 150))
 
     # ================================================================ F  FY2004: past $1 billion; 23 years; ≈ $23 million; next: 76-78
     fx, fy = ctx.st(5, 5)

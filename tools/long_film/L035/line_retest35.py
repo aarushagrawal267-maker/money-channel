@@ -1,4 +1,4 @@
-"""python3 line_retest34.py PROJECT LINE_ID [AUDIO=audio/mix.m4a]: Whisper medium.en (beam 5) on one line of a mix with three
+"""python3 line_retest35.py PROJECT LINE_ID [AUDIO=audio/mix.m4a]: Whisper medium.en (beam 5) on one line of a mix with three
 windows (is a mishearing stable or the decoder's chance?). soundfile -> numpy -> faster_whisper."""
 import json, os, subprocess, sys, tempfile
 import numpy as np, soundfile as sf

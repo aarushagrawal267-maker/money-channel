@@ -76,9 +76,9 @@
     0.45
    ]
   },
-  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py; long films use no thumb_cut): station 1A at the end of line 2: 1981 · ₹10,000 · FROM SUDHA MURTY'S SAVINGS vs FY2025-26 · EVERY 0.18 s, the paper stopwatch with its coral wedge between them; stage 4 checks it on the render (the dial's hand turns: pick a frame where it does not cross a label) and LOOKS at the png"
+  "note": "the real thumbnail is the film's own hook frame at thumb_t = 9.25 s (tools/film_thumb.py; long films use no thumb_cut): station 1A during line 2: 1981 · ₹10,000 · SUDHA MURTY · HER SAVINGS vs FY2025-26 · ₹10,000 OF REVENUE, ON AVERAGE, EVERY 0.18 s, the paper stopwatch with its coral wedge between them, the hand at three o'clock (crossing no label), no ping ring, the counter read as the counter (WHILE YOU WATCH · AT THE FY2025-26 AVERAGE). Stage 4 compared at 540 px: (a) this hook frame, (b) 5D's 270 coral dots (295.5 s pushed in, 298.0 s pulled back: type too small at phone size and the attrition figure still '?.?%'), (c) tighter crops of both (1A's crop cuts 0.18 s; film_thumb.py takes a long film's frame as is): (a) chosen"
  },
- "thumb_t": 10.34,
+ "thumb_t": 9.25,
  "chapters": [
   {
    "title": "Rs 10,000 in 1981 vs every 0.18 s (FY2026)",

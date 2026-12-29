@@ -42,3 +42,22 @@ Stage 3 (29 Dec 2026):
   heroes35_s3.py       hero / typed of lines 50-78 (chapters 4-5 as built); asserts text / spoken / gap of all 99 lines
                        unchanged against script_voiced.json and nothing else touched; then run make_beats.py
   facts/stage3_block.py  a copy of facts.py's STAGE-3 BLOCK (appended by hand above the "later stages" line)
+
+Stage 4 (29 Dec 2026):
+  heroes35_s4.py       hero / typed of line 75 (the 5E fix) and lines 79-99 (chapter 6, the finale); asserts id / text /
+                       spoken / gap of all 99 lines unchanged against script_voiced.json and nothing else touched;
+                       python3 heroes35_s4.py [PROJECT], then make_beats.py
+  times35.py           python3 times35.py PROJECT first last: line starts / ends and every word's heard time
+  camcmp35.py          python3 camcmp35.py PROJECT_A PROJECT_B CUT_FRAME [FROM]: camera, focus and the chain identical before
+                       a cut (each build in its own process): the proof that chapters 1-5 could be rendered before chapter 6
+  cuekinds35.py        the items' own sound cues counted by (item class, cue kind)
+  endcheck35.py        the right 40 % of a video from the end screen's start (largest local edge; grain ~7, type 100+)
+  mix_check35.py       Whisper medium.en (beam 5) on the final mix, line by line (soundfile -> numpy), the bare voice too
+                       where a line hears under 0.97
+  line_retest35.py     one line of a mix in four windows (a mishearing stable or the decoder's chance?)
+  vsheet35.py          frames from a video on one sheet (the 74 % and 60 % lines marked)
+  measure_desc35.py    the description as pipeline/upload.py build_body builds it (chapters, photo credits), in bytes
+  make_meta35.py       (updated) thumb_t = 9.25, the frame chosen on the render
+  facts/stage4_block.py  a copy of facts.py's STAGE-4 BLOCK; items/stage4_items_s4.py  a copy of items.py's stage-4 items
+The film folder holds the stage-4 sound and render scripts themselves: make_sfx.py, make_score.py, mix_final.py,
+burn_captions_end.py, render_final.py (STATE.md "Rebuild (stage 4's commands)").

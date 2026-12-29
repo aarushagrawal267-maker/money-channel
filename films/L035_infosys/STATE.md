@@ -1,6 +1,7 @@
 # L035_infosys: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (29 Dec 2026): chapters I-V built; VI and the finale are placeholders (stage 4)
+STATE: FINISHED (stage 4, 29 Dec 2026): chapters I-VI and the finale built, sound and score mixed, the full 1080p render
+reviewed, thumbnail chosen, upload files written. Nothing is uploaded, scheduled, committed or pushed (the owner's job).
 
 Long cinematic film, 1920x1080, **7:04.4 (424.383 s)**, 99 lines, **1,252 spoken words** (by `split()`; 1,290 counting
 hyphenated parts), 6 takes (= the 6 chapters; lines 98-99, the finale, are
@@ -92,6 +93,297 @@ the unit **ONE DOT = ONE PERSON** (1B: 3,28,594 dots in seven blocks of 46,942, 
 IBM Plex Sans Condensed + Eczar + Gelasio + IBM Plex Mono + Caveat (all OFL, all with ₹). New for the channel (no film used a
 concertina, paper engineering, felt, a dot field of people, paper-doll figures or this coral; not a desk (Short 107), not a
 green-bar printout (Short 140), not a wall, not a map, not a cut-away).
+
+## Done (stage 4, 29 Dec 2026): the 5E fix, chapter 6, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch05.py` (5E only), `chapters/ch06.py`,
+`chapters/finale.py` (new; it holds `_sound`, the film's whole cue list, built when `render.py --cues` asks for it, after
+scene.py has built the chain), `make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`, `render_final.py` (new;
+L034's methods, this film's sounds, score and settings), `sfx_cues.json` / `sfx_cues_final.json`, `audio/score.wav`,
+`audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a` (derived, rebuilt by the commands
+below; `audio/duck_key.wav` is written by every `mix_final.py` run and deleted afterwards), `facts.py` (a **STAGE-4 BLOCK**
+above the "later stages" line: the first 1,395 lines are byte-identical to stage 3's; a copy in
+`tools/long_film/L035/facts/stage4_block.py`; an AST scan finds no name bound twice in the whole file), `items.py` (a
+"stage-4 items" section listed in its docstring: `RankFlags`, `GrowthSlider`, `AreaSquares`, `Stairs`, `LessonCard`,
+`CardField`, `PaperGlobe`, `PastCard`, `Halo` (L033 / L034's, coral); one argument added to stage 3's `Ledger`:
+`cover_scale=1.0` (the default draws 5B exactly as before); a copy in `tools/long_film/L035/items/stage4_items_s4.py`),
+`script.json` (hero / typed of line 75 and lines 79-99 by `tools/long_film/L035/heroes35_s4.py`, which asserts id / text /
+spoken / gap_after of all 99 lines unchanged against the voiced copy and nothing else changed), `beats.md` (0 warnings),
+`photos.json` (P03 and P04 removed: unused; P01 USED in 6A; recreation R6 added, R5 updated for the 5E fix), `credits.md`
+(rewritten from the film), `meta.json` (`thumb_t` 9.25 and the thumbnail note; nothing else), `LAYOUT.md` (5E, VI and the
+finale as built), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`,
+`words.json`, `overrides.json` equal to `voice_hash.txt`). scene.py and chapters 1-4 untouched. Chapter 6 and the finale
+were built in a scratch copy (`scratchpad/L035/s4/dev/L035_infosys`, audio / assets / fonts symlinked) while chapters 1-5
+rendered. (The unused P03 / P04 image files are still in `assets/photos/`; they are not in photos.json and not shown.)
+
+### The 5E fix (lines 74-75)
+The six paper-doll figures (FOUNDERS ON THE BOARD) implied a headcount the Annual Report 2001 sentence does not give. They
+are gone; outside the 99-of-100 grid now stand FOUNDERS ON THE BOARD (on "board"), the report's own sentence on a short
+RECREATION slip (header ANNUAL REPORT 2001, footer RECREATION · EXCERPT: "The executive directors who are also founders of
+the company have voluntarily excluded themselves …", `F.BRD_SLIP_TEXT`, asserted to open `FOUNDERS_EXCLUDED_WORDS`), its two
+lines printing in on "founders" (`PrintPage`), 'voluntarily excluded themselves' lit on "their" (own choice), and FROM THE
+1994, 1998 AND 1999 PLANS on "three". Everything else in 5E is as stage 3 built it (the grid, its border, the figures 9,767
+OF 9,831, the chain's 2001 tag). Re-probed 5E and the 5E -> 5F move (`scratchpad/L035/s4/strip_5e5f.jpg`); checks35 0 over
+300-315 s; rule435 clean (the slip repeats no 3 spoken words); the 5A seven figures (THE CHAIN's motif) untouched.
+
+### What chapter 6 contains (VI · TODAY, lines 79-97; row 6, travelled LEFT; all six panels used)
+The module's docstring has every detail; every "today" figure carries its date; facts land on their words ("?" until
+spoken; `scratchpad/L035/s4/lands6.jpg`: no in-between value anywhere).
+- A (79-81) P01 tipped in with two tacks (INFOSYS, BENGALURU · 2013 / PHOTO: RAJEEV RAJAGOPALAN / CC BY 2.0); MARKET VALUE ·
+  24 AUG 2021: **$100 BILLION** on "hundred"; four paper pennants carrying only 1-4, the fourth turning coral on "fourth": THE
+  4TH INDIAN COMPANY / BUSINESS TODAY · 24 AUG 2021; FY2025-26 · YEAR TO 31 MAR 2026: **₹1,78,650 CRORE** on "one" (the voice:
+  "nearly 1.8 lakh crore"), **$20,158M** on "twenty point" (REVENUE); a paper strip (= revenue) on which a coral slip (=
+  profit, to scale: 16.5 %, no % typed) is set down on "Profit": PROFIT **₹29,474 CRORE** on "twenty-nine"; INFOSYS RESULTS FOR
+  FY2025-26 · 23 APR 2026. The chain re-tagged 2021 ("twenty-one") and 2026 ("twenty-six").
+- B (82-84) REVENUE GROWTH · CONSTANT CURRENCY: a printed scale 0-4 % with a slot (paper engineering): FY2025-26: 3.1 % (its
+  printed mark; INFOSYS · 23 APR 2026) on "slowed"; a paper slider pulled along the slot until it covers 1-2 %, coral as it
+  lands on "one": **1%–2%** GUIDANCE FOR FY2026-27 / FORECAST OF 23 OCT 2026 · INFOSYS (dated: a newer forecast may exist by
+  air); MARKET VALUE · AS OF 28 DEC 2026 (on "twenty-eighth"): **≈ ₹4.43 LAKH CRORE** on "four" / COMPUTED FROM THE NSE CLOSE AND
+  THE SHARE COUNT; IN US$ · ONE SCALE: AREA = VALUE: the 2021 square ($100B · 24 AUG 2021) printed on "dollars", the coral 2026
+  square (**≈ $47.4B** · 28 DEC 2026; side 0.688 of the other, `F.SQ_SIDE`, asserted < √0.5) dropped onto its corner on "less";
+  AT ₹93.50 PER $ / ECB · COMPUTED.
+- C (85-89) **OPEN QUESTION B answered, with every caveat in the same panel**: PAST RETURNS ≠ FUTURE RETURNS (a coral tag, from
+  arrival); 1D's / 3D's flap B (1993 · THE FIRST PUBLIC ISSUE / 100 SHARES: ₹ ? / OPEN QUESTION B · ANSWERED) lit and ringed on
+  "hundred" (ring B as rings A and C); 3D's bundle returns, its string already tied (100 SHARES / ₹9,500 · 1993); a paper
+  staircase, one step per bonus or the split (FY94*, '97, '99, '00, '04 (×4: two units), '06, '14, '15, '18; one unit = ×2;
+  NOT a share scale), built step by step from "bonus" to "became": **1,02,400 SHARES** on "one lakh" (EACH STEP: A BONUS OR THE
+  SPLIT · ×2 ('04: ×4) / *FY1994 BONUS: SECOND-HAND · INFOSYS FAQ); the flap opens on "eleven": **≈ ₹11.2 CRORE** with PRICE
+  ONLY · COMPUTED · NOMINAL ₹ / AT THE 28 DEC 2026 CLOSE: ₹1,093.30; A SURVIVOR: ONE OF THE FEW on "survivor's", MOST 1993 ISSUES
+  DID NOT on "most" (the research's CARE wording, re-worded so it does not type line 88); MARKET VALUE: $100B · AUG 2021 / → ≈
+  $47.4B · 28 DEC 2026 on "fell"; **≈ 35% FALL** on "thirty-five" / 16 JAN → 28 DEC 2026 · NSE CLOSES · COMPUTED.
+- D (90-94) 1C's YOU CAN COPY flap returns and opens on "what" (FOUR LESSONS under it); four lesson cards are pulled out from
+  under it to a 2 x 2 table whose four places are printed as dashed outlines from arrival, each card lit on its number with a
+  small copy of the object that taught it (stage 1's LESSONS repeat 3+ spoken words: re-worded in the STAGE-4 BLOCK): 1
+  OWNERSHIP, SHARED (STAFF OPTIONS FROM 1994 / OFFERED TO 99 OF 100 · 2001; 5E's grid, 99 squares turning coral on
+  "ownership"), 2 PATIENCE (12 YEARS on "Twelve" / TO THE 1993 ISSUE, 23 YEARS on "Twenty-three" / TO $1 BILLION · FY2004; year
+  tabs pulled out; ONE TAB = ONE YEAR), 3 OPEN BOOKS (US GAAP · FROM FY1995 / QUARTERLY AUDITS · FY1998; 5B's ledger in small,
+  opening on "open"), 4 A SKILL, SOLD ABROAD (82% OF REVENUE FROM / NORTH AMERICA · FY1999; 4B's disc, its wedge lifting on
+  "bigger"); FOR EDUCATION ONLY / NOT FINANCIAL ADVICE at the top right.
+- E (95-96) 1C's YOU CAN'T COPY flap opens on "copy" (THE LIMITS under it; ALL ₹ FIGURES NOMINAL); TIMING on "timing": 3A's
+  lifebuoy dropped on "reforms" (THE 1991 REFORMS), a GENERIC punched card punched on "Y" (Y2K), a cut-paper globe (no map) on
+  "internet" (INTERNET BOOM: 'the internet boom' is spoken, so two words); SURVIVORSHIP on "most": fifty small blank cards turn
+  face down one by one, one left lit on "this" (FEW GET THIS FAR; ILLUSTRATION · NOT A COUNT).
+- F (97) THE PAST IS NO FORECAST (lit on "Past"); a card printed with a thumbnail of the fold-out (1981–2026 · PRINTED) beside
+  the next card, face down (NEXT), which turns over on "future" to show only '?'; NOT A RECOMMENDATION stamped on "not";
+  F.DISCLAIMER (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH INFOSYS) and ALL ₹ FIGURES NOMINAL from arrival;
+  the coral arrow out LEFT at E(97) − 0.05; Veil 0.30; last key E(97) − 0.15. (The brief had lines 95-97 on 6E; line 97 got its
+  own panel so no panel of the far view is empty: the six rows all full.)
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(97) + 0.1 (stage 1's PAYOFF[6]: STOP VI · TODAY / SHARE IT · BE PATIENT · OPEN THE BOOKS
+  / THE TIMING CAN'T BE COPIED), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63); the chain walks off 6F's dock past U6 along the
+  card's top margin, as in every turn.
+- The lift-off 406.28 -> 408.33 (= L(98) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  fold-out at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across); every station's small type fades from t_go + 0.25 (Txt / Num
+  / Tag / PaintMark get a t_out, other items lose their type through `items.type_out`; the chain's year tag goes too; U6's own
+  payoff stays to t_go + 0.7 so it reads whole). In the far view the six rows read as one story: I-VI in their J numerals, 1981
+  at the top left (the stopwatch, the dots, Pune), the founders' figures, the issue, the model's bars, the shares, today at the
+  bottom.
+- Line 98: 1A's stopwatch and ₹10,000 glow coral on "Ten" (`Halo` with a wash), 1F's forty coral squares on "savings"; above the
+  fold-out **1981 · ₹10,000** (coral, 30 px caps) and **HER SAVINGS · HER ACCOUNT, 2024** (24 px caps; not "from her savings":
+  rule 5), a thin coral leader to 1A.
+- Line 99: 5D's staff dots and 5E's grid glow on "shared"; 1B's 3,28,594 dots on "people", where THE CHAIN, at the end of the
+  strip, is joined by seven more identical figures (`ctx.chain_counts` 7 -> 14) and glows; under the fold-out **≈ 270 STAFF
+  DOLLAR MILLIONAIRES · APR 2000** (coral, 26 px caps) on "built".
+- From L(98) + 0.1 the closing rows `F.CLOSE_ROWS` (= F.DISCLAIMER on two rows, 26 px caps) at 6.2 % across, 69 % / 72.5 % down.
+  Everything is left of 54 % (asserted). End captions centred under the fold-out at 30 % (`burn_captions_end.py`).
+- **End screen measured** (`endcheck35.py`, the right 40 %, full height, every 0.5 s from 408.382 s on `out/final.mp4`): only
+  the dark beyond the felt: the largest local edge 7.1 luminance levels (grain; type gives 100+), mean luminance 15.6.
+
+### Continuity pass
+- Read on the render (`out/review_sheet24.jpg`, `review_stations.jpg`, `review_turns.jpg`): THE CHAIN's tags run 1981 -> 1983
+  -> 1990 -> 1991 -> 1993 -> 1994 -> 1999 -> 2000 -> 2001 -> 2004 -> 2021 -> 2026; rings A (2E), C (5D) and B (6C) are answered
+  the same way (the flap card again, ring, OPEN QUESTION · ANSWERED, `open_to` 0.62 pi); 1C's two COPY flaps return in 6D / 6E
+  as the same drawing (letter '?', OPENED AT STOP VI); 3D's bundle, 5E's grid, 5B's ledger, 4B's disc, 3A's lifebuoy and 4D's
+  punched card return as the same drawings; every turn (payoff printed, numeral re-inked, the fold) is clean, the 5 -> 6 turn
+  and the J6 -> 6A glide included.
+- facts.py: no name bound twice; the earlier blocks untouched. Nothing in chapters 1-4 needed a change; ch05 changed in 5E only.
+
+### Sound
+- Effects (`finale._sound` builds the cue list from the items' own cues re-voiced by item class, plus placed cues;
+  `make_sfx.py` synthesises the paper world's sounds and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **240
+  cues** after the guard (18 turned down, 2 left out): room 43 (a quiet office: a far ceiling fan's slow swish, a low hum and a
+  little far-off typing now and then, all under 1.5 kHz, 12 s segments every 10 s), shuffle 52 (THE CHAIN's paper figures
+  walking), card 31, paper 22, pencil 13 (a page's first highlight only), air 12 (glides with no walk under them; the lift-off),
+  clocktick 9 (a soft wooden tick under 1A's stopwatch, one a second, as its hand turns), block 7 (wooden blocks: 3B's blocks,
+  the bars, 6C's staircase), punch 7 (a hole-punch clack: 2A's tag, 5C's ticket, the punched cards, thinned), fold 6 (flaps,
+  the map, the ledger), press 6 (the U payoffs printed), patter 6, dab 5 (the J numerals), tear 5 (1F, 2B, 5A's tabs), stamp 3
+  (rubber stamps), string 3 (3D's bundle, 3E's surveyor's string), leaf 2, thud 2 (the lifebuoys), dial 1 (1C's rotary
+  telephone, one whir in the pause after line 3), scissors 1 (4A's cut), seal 1 (2E's wax seal), slider 1 (6B), roll 1 (2A's
+  scooter), flips 1 (6E's cards). **No cash register, no coins anywhere** (nothing on the millionaires or the ₹11.2 crore: the
+  flap's soft fold is its only sound); lines 82-89 and 95-97 sparse and soft (gains × 0.6, at most one hit every 1.5 s). The
+  word guard (L033 / L034's, ONE fixed scale for the guard and the render) at 8 dB in 1-4 kHz.
+- Score (`make_score.py`, made in code): **a patient build in A minor at 78 bpm**: a soft muted piano (additive: 8 slightly
+  stretched partials, each damped faster the higher it is, a felt-hammer thud, low-passed at 2.4 kHz) plays a slow eighth-note
+  ostinato over a warm cello-like drone (band-limited bowed harmonics, a slow late vibrato, a little bow noise, a body
+  resonance, low-passed at 1 kHz) on A - F - C - G (i - VI - III - VII); from chapter III a soft low pizzicato pulse on the
+  downbeats. Each chapter its own section (from its J numeral to its last word); the turns hold an open fifth on E with a
+  pickup E - F# - G# into the next downbeat. The arc: I two notes a bar (the drone carries the hook), II three (the wait), III
+  four + pizzicato (the issue), IV six + pizzicato on 1 and 3 + a second cello a fifth up, V all eight (the shares), VI: 6A
+  four; **calm and level under lines 82-89 and 95-97** (the drone and one soft note every two bars; the pre-duck held steady
+  and `mix_final.py`'s steady sidechain key over both spans); four notes under the lessons; in the finale the pulse stops at
+  the lift-off, a slow rising piano phrase, F under line 98, G under the start of 99 and **a warm C major (piano C-E-G-C, both
+  cellos, a low C and a pizzicato) on "built" (413.80 s)**, held, 4 dB lower after the voice, faded with the picture.
+  Low-passed at 3 kHz (energy above 4 kHz 2.9e-8 of the total); 8 dB pre-duck from 0.35 s before each line; above 650 Hz a
+  further 20 dB under every word; soft words 12 dB lower; no note in the 0.45 s before a line. The ducked score stem measures
+  **-34.9 LUFS** under the -15 LUFS mix (felt, not followed). Not L025-L034's instruments, keys or tempi.
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76, the steady duck key over lines 82-89
+  and 95-97; L034's settings `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03
+  --music-level 0.07 --music-eq-dip 4`) -> **-15.0 LUFS integrated, true peak -1.7 dBTP, LRA 2.7, sample peak -1.75 dBFS, flat
+  factor 0** (no clipping). Per word (`word_mask35.py`, voice vs score + effects at the bus gain, 1-4 kHz): **0 of 1,252 words
+  under 8 dB**, 10 under 10 dB. `tools/noise_scan.py` on `audio/mix.m4a`: **0 / 1697**.
+- Whisper medium.en (beam 5) on the final mix, line by line (`mix_check35.py`: soundfile -> numpy -> faster_whisper; lines
+  under 0.97 also on the bare voice; `scratchpad/L035/s4/mix_check.json`): **mean 0.975**; every line under 0.97 hears the same
+  in the bare voice (stage 1's phonetic list: "Murti", "Nilakani", "Sibalal / Shibuulal", "Kay Dinesh", "Electronic City",
+  "license", "liberalization", "startups", number formats; **line 87 "11.2 Quora Rupees" in the mix and in the voice alike**:
+  the caption shows "₹11.2 crore" from script.json's text; line 11 hears every name), except two: 37 ("Infosys'" for
+  "Infosys's": the apostrophe) and 26 ("a word trip" for "a work trip", stable in four windows): the word "work" keeps 60 dB
+  (1-4 kHz) and 33 dB (200-1000 Hz) over score and effects, and **the voice alone through the same mix chain (limiter,
+  loudness, AAC) is heard "word trip" too** (`scratchpad/L035/s4/voice_chain.m4a`): the decoder on the processed voice, not
+  masking. No word masked.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 29 chunks of 422-445 frames, a fixed cut at frame 9,777 (325.90 s),
+  1920x1080, crf 16. **Chapters 1-5 (22 chunks, 0-325.90 s) were rendered first, while chapter 6 was being built** (2,815 s on 3
+  workers): nothing of chapter 6 or the finale can change a frame before the 5 -> 6 turn's mid-point (325.96 s; the reasoning is
+  in render_final.py's docstring) and it was checked: `camcmp35.py` (camera, focus and the chain identical for frames
+  8,800-9,776 with and without chapter 6) and two frames (320.0, 325.8 s) pixel-identical. Then chapter 6 and the finale were
+  copied in and the last 7 chunks rendered (614 s); two chunks were re-rendered after the review (c025: 6D's opening, 260 s;
+  c027: U6's payoff, 333 s), joined losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 12,731 frames, 424.37 s
+  (7:04.4), 1920x1080, 30 fps, 1.71 GB**. **4,022 s (67 min) of rendering.** The chunks were deleted once the captioned file and
+  the upload copy existed (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders a missing chunk).
+- Reviewed on the render: `out/review_sheet24.jpg` (24 frames 8.8 ... 415.5 s), `out/review_stations.jpg` (1A at 10.34 s, 1B's
+  push-in, 1E, 2E, 3B, 3C, 3D, 4A, 4C, 5A, 5C, 5D, 5E (the fix), 6A-6F, the end screen), `out/review_turns.jpg` (every U payoff
+  and J numeral, U6, the lift-off, the end screen), `out/review_captions.jpg` (the burned captions, incl. the end screen).
+  **Found and fixed**: (1) 6D looked nearly empty for about a second at the start of line 90 (the lesson cards waited under
+  the flap until "take"): the flap now opens on "what", the cards come out from "what" + 0.3 s, and their four places are
+  printed as darker dashed outlines from arrival (chunk c025 re-rendered); (2) U6's payoff faded with the other type 0.25 s
+  into the lift-off and read whole for only about 0.3 s: it now stays to t_go + 0.7 (chunk c027 re-rendered). The sound cues
+  near line 90 moved with (1): cues, effects (guard), mix rebuilt, Whisper and the word check run on that final mix.
+
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; chunks that start in the end screen are
+  centred under the fold-out at 30 % and kept left of 58 %; a figure is never split from its unit (lakh, crore, billion ...);
+  a founder's initials are joined to the name ("N. S. Raghavan" never splits into "N. S." / "Raghavan"); a chunk wider than 88 %
+  of the frame is split at the word boundary nearest its middle) -> **`out/final_captions.mp4`** (1.30 GB); `out/captions.srt`
+  (229 cues; names and ₹ figures as script.json's text: Infosys, Narayana Murthy, Nandan Nilekani, N. S. Raghavan, S.
+  Gopalakrishnan, K. Dinesh, S. D. Shibulal, Ashok Arora, Sudha Murty, Pune, Bengaluru, Bangalore, Nasdaq, Vespa, Y2K, ₹1.8
+  lakh crore, ₹29,500 crore, ₹4.4 lakh crore, 1,02,400, ₹11.2 crore; line 87 reads "crore", whatever Whisper hears). A first
+  burn showed line 11's names as one chunk wider than the frame ("…OPALAKRISHNAN, K. DINESH, S. D. SHIBULAL AND ASHOK ARO"):
+  the width split was added and the captions burned again (`out/review_captions.jpg` is the second burn).
+- Audio on `out/final_captions.mp4`: `tools/noise_scan.py` **0 / 1697** windows; -15.0 LUFS, true peak -1.7 dBTP, sample peak
+  -1.75 dBFS, flat factor 0 (no clipping); the voice ends at 414.29 s, the C major chord rings at -22 to -24 dB rms, -34 dB at
+  422.4 s, -50 dB in the last half second: a clean ending.
+
+### Unsure (stage 4)
+- Judged without playback: the effects and the score by measurement only (levels per section, the voice band per word,
+  Whisper on the mix). Whether the muted piano reads as a piano with the felt down, the cello-like drone as warm rather than
+  buzzy, and the office room tone (a fan, a hum, a little far-off typing, all under 1.5 kHz) as a quiet room rather than hiss,
+  is the owner's ear (`make_score.py` instrument mix line; `finale._sound` room gain 0.022).
+- **6F**: the brief put lines 95-97 on 6E; line 97 got its own panel (6F: THE PAST IS NO FORECAST, a printed card and a face-down
+  '?' card, NOT A RECOMMENDATION, F.DISCLAIMER) so no panel of the far view is empty. It holds about 1.9 s (line 97 is 2.5 s).
+- **6A's pennants** carry only the numbers 1-4 (the first three companies are not named, though Business Today names them:
+  TCS, Reliance Industries, HDFC Bank); the numbers are visible pale from arrival, the 4th turns coral on "fourth".
+- **6A's profit slip** is drawn to scale (29,474 / 1,78,650 = 16.5 % of the strip, `F.fy26_margin`), no percentage typed.
+- **6B** shows FY2025-26's growth (3.1 %, constant currency, INF-FY26) beside the 1-2 % forecast on one scale, to show "growth has
+  slowed"; the voice gives no FY2025-26 figure. The forecast is dated (FORECAST OF 23 OCT 2026); Infosys's Q3 FY2026-27 release
+  will probably be out before 25 Jan 2027 and may revise it.
+- **6B's areas**: the two squares compare market value by area (the brief's choice); the 2026 square's side is 69 % of the 2021
+  square's, which can look larger than "less than half" at a glance; the labels carry the figures.
+- **6C's staircase** is not a share scale (one unit = ×2; the 3:1 bonus is two units); its year labels FY94*, '97 ... mix a
+  fiscal year and calendar years (the note says FY1994 and second-hand).
+- **The finale's growing chain** (7 -> 14 identical figures on "people") is a picture of "shared itself with the people who built
+  it", not a count; it is a few screen pixels wide in the far view, carried by its glow.
+- **Line 26** "a work trip" is heard "a word trip" by medium.en in the mix: the voice alone through the same mix chain is heard the
+  same way (the decoder, not masking); the caption reads "work trip".
+- `output/L035_infosys.mp4` is 859 MB (crf 21 re-encode of the captioned master; L034's was 716 MB: the felt and card grain).
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_sfx.py`, `make_score.py`, `mix_final.py`,
+  `burn_captions_end.py`, `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`,
+  `out/final_chunks.json`, `out/review_*.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/captions.srt`.
+- `items.py`: `RankFlags`, `GrowthSlider`, `AreaSquares`, `Stairs`, `LessonCard`, `CardField`, `PaperGlobe`, `PastCard`, `Halo`;
+  `Ledger(cover_scale=)`.
+- `facts.py` STAGE-4 BLOCK (all asserted against the research docstring, the CARE text or the MODEL BLOCK's constants): 5E
+  `BRD_SLIP`, `BRD_SLIP_TEXT`, `BRD_SLIP_HI`, `BRD_SLIP_HEAD`, `BRD_SLIP_FOOT`; `TAG_2021`, `TAG_2026`; 6A `MV21_*`, `RANK_FLAGS`,
+  `FY26_HEAD_S`, `FY26_REV_*`, `FY26_USD_EXACT_S`, `FY26_PROFIT_*`, `FY26_SLIP_FRAC`, `FY26_STRIP_S`, `P01_*`; 6B `GROW_*`,
+  `GUIDE_LBL_S`, `GUIDE_SRC_S`, `MV26_*`, `SQ_*`; 6C `FLAP_B6`, `FLAP_B6_UNDER_S`, `STAIR_*`, `LOT_CAV_A/B/C`, `SURV_A/B`,
+  `DROP_FIG_S`, `DROP_SUB_S`, `DROP_SRC_S`, `FALL21_S`, `PAST6_S`; 6D `COPY_FOOT_S`, `LESSON_HEAD_S`, `LESSONS6`, `L1_SUB`,
+  `L2_ROWS`, `L2_UNIT_S`, `L3_SUB`, `L4_SUB`, `L4_FRAC`; 6E-6F `LIMIT_HEAD_S`, `TIMING_S`, `TIMING_ITEMS`, `SURV6_*`,
+  `PAST_NEW_S`, `NOT_REC_S`, `PAST_CARD_A/B`, `FUTURE_CARD_S`, `CLOSE_ROWS`; the finale `END_SEED_S`, `END_STAFF_S`.
+- Helpers (in `scratchpad/L035/tools/` and `tools/long_film/L035/`, README updated): `heroes35_s4.py`, `times35.py`,
+  `camcmp35.py`, `cuekinds35.py`, `endcheck35.py`, `mix_check35.py`, `line_retest35.py`, `vsheet35.py`, `measure_desc35.py`,
+  `make_meta35.py` (thumb_t 9.25), `facts/stage4_block.py`, `items/stage4_items_s4.py`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L035_infosys; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 29 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
+
+### Thumbnail and pipeline
+- Long films use no `thumb_cut`; `tools/film_thumb.py` takes a long film's frame as is (it supports only the time, so tighter
+  framings were compared as crops). Compared at 540 px wide (`scratchpad/L035/s4/thumb/thumb_cmp540.png`, `cmp2.png`): (a) the
+  hook frame on 1A (9.66, 10.15, 10.34 and 9.25 s), (b) 5D's ≈ 270 coral dots (295.5 s pushed in; 298.0 s pulled back), (c)
+  tighter crops (1A at 1.25x, 5D at 1.3x). **Chosen: (a) at `thumb_t` 9.25 s**: ₹10,000 (coral, 1981 · SUDHA MURTY · HER
+  SAVINGS) and 0.18 s (coral, FY2025-26 · ₹10,000 OF REVENUE, ON AVERAGE, EVERY) are the two biggest things in the frame with the
+  paper stopwatch between them: a clear subject and an honest promise (both figures dated and sourced on the frame); every
+  figure has been on screen since frame 0 (no "?"), nothing moves but the hand, which at 9.25 s points to three o'clock across
+  no label (at 10.34 s it crossed FY2025-26 AVERAGE, and the "fifth" ping's ring was still on the dial at 9.66-10.34 s); the
+  counter reads as the counter under its WHILE YOU WATCH · AT THE FY2025-26 AVERAGE label. (b) is unreadable at phone size and
+  its attrition figure is still "?.?%"; (c)'s 1A crop cuts 0.18 s. No photo of anyone. meta.json's thumbnail note records it.
+- `python3 tools/film_spec.py films/L035_infosys` -> `pipeline/specs/L035_infosys.json`, `output/L035_infosys.mp4` (re-encoded
+  crf 21 from the captioned master: 859 MB, 424.37 s, 1920x1080), `output/L035_infosys_thumb.png` (1440 x 810, 1.80 MB < 2 MB:
+  film_thumb.py shrank it; looked at full size and at 540 px), `output/L035_infosys_chapters.txt`: **17 chapters, the first at
+  0:00, the shortest 11 s** (stage 1's titles, plain and neutral, unchanged): 0:00 Rs 10,000 in 1981 vs every 0.18 s (FY2026) ·
+  0:11 7 founders vs 3,28,594 employees · 0:25 Three open questions · 0:42 1981: Pune, seven founders, Rs 10,000 · 1:20 1983:
+  Bengaluru, a rented scooter, the US · 1:47 A year for a phone, two for a licence · 2:04 1990: the $1 million offer · 2:22
+  1991 and the 1993 share sale · 2:45 It almost bombed: two accounts · 3:23 The Global Delivery Model · 3:41 Revenue, Y2K and
+  timing · 4:15 Stock options for nearly everyone · 4:37 1999 Nasdaq; 270 dollar millionaires · 5:11 $1 billion and a bonus for
+  staff · 5:27 2021 to 2026: the figures, dated · 5:56 What 100 issue shares became (computed) · 6:18 What you can copy, and what
+  you can't.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-25T18:00:00Z")` builds it (the 17 chapters, the 2 photo credits with their licence links, the
+  recreations line, the AI line, the subscribe line, 4 hashtags; `measure_desc35.py`, `scratchpad/L035/s4/description_final.txt`):
+  **3,787 bytes** (under the 4,700 asked; meta.json's description unchanged); the localized descriptions 4,211-4,669 bytes (hi the
+  longest). It keeps the sources with their dates, the as-of dates and the dated October 2026 forecast, the computed-figures
+  note, "All Rs figures are nominal", the past-returns line and "For education only. Not financial advice. Not affiliated with
+  Infosys." The research files are untouched.
+- Disk: the 720p drafts `out/draft_ch0*.mp4`, the render chunks and the caption burner's parts were deleted; `out/` keeps
+  `final.mp4` (1.71 GB), `final_captions.mp4` (1.30 GB), `captions.srt`, the contact sheets and the review sheets.
+
+### Checked (stage 4; final code, final timing)
+- `checks35.py films/L035_infosys 300 424.3 0.1`: **0 findings** (the 5E fix, the 5 -> 6 turn, chapter 6, the turn onto U6, the
+  lift-off, the end screen). `rule435.py films/L035_infosys 1 99`: only the accepted exceptions (line 11's name tags; the
+  RECREATION pages of lines 27, 28, 36, 37, 42, 50, 63, 66, 69, 76, 77); nothing from chapter 6 or the finale. `make_beats.py`:
+  **0 warnings**. `python3 films/L035_infosys/facts.py`: every assert passes. `tools/noise_scan.py
+  films/L035_infosys/out/final_captions.mp4`: **0 / 1697**.
+- `out/contact_ch06.jpg` (20 stills) and `out/contact_ch07.jpg` (the finale, 10 stills) from the final code;
+  `scratchpad/L035/s4/lands6.jpg` (every figure of chapter 6 before / after its word: "?" then the figure, never an in-between
+  value); `scratchpad/L035/s4/s6a.jpg`, `s6b.jpg` (1080p sheets of 6A-6F).
+- Fixed on the way (dev probes, before chapter 6 rendered): 5E's FOUNDERS ON THE BOARD overlapped 5E's source line (moved
+  down); 6A's pennants and their note collided with $100 BILLION and the FY header (the pennants moved beside THE 4TH INDIAN
+  COMPANY, the note dropped); 6A's photo credit ran into the source line (photo narrower, credit on two rows); 6B's source note
+  sat on FY2025-26: 3.1 % and the forecast's source ran into the 2026 square (both moved); 6C's bundle labels overlapped its
+  certificate and the 1,02,400 label (the bundle widened to fit its print, labels below it, the figure split into 1,02,400 /
+  SHARES), a step note ran to the frame edge (moved left), the year labels FY94* / '97 touched (steps 180 wide); 6D's card 3
+  sub ran under the small ledger (re-worded) and the ledger's cover label was wider than the small ledger (`cover_scale`);
+  the finale's 1981 · ₹10,000 row sat in the top 7 % (moved down) and the chain's year tag showed as a 1-px speck in the far
+  view (it goes with the type); labels carrying a figure (THE 4TH INDIAN COMPANY, the bundle's ₹9,500, 6C's $100B -> ≈ $47.4B)
+  are now invisible until their words.
 
 ## Done (stage 1, 29 Dec 2026)
 
@@ -684,7 +976,8 @@ felt on the way down (the camera now swings toward the fold).
 
 ### Unsure (stage 3)
 
-- **5E's six figures** follow the research's TRUE_SCALE note ("the six founders shown OUTSIDE the grid") and
+- (Stage 4: the six figures were replaced by the Annual Report 2001's sentence on a RECREATION slip; see "Done (stage 4)".)
+  **5E's six figures** followed the research's TRUE_SCALE note ("the six founders shown OUTSIDE the grid") and
   `FOUNDERS_STILL_THERE_1999` (six founders remained in 1999, prospectus). The Annual Report 2001 sentence names no count
   ("the executive directors who are also founders"), and Murthy's "Adieu, NSR" note (11 Apr 2000) suggests N. S. Raghavan had
   retired by then, so the count on the board in 2001 may have been five. The figures carry no number; the owner may prefer
@@ -758,9 +1051,9 @@ felt on the way down (the camera now swings toward the fold).
 | 2 II The wait | `chapters/ch02.py` | 18-34 | 80.72 | 140.03 | 59.3 s | 177 | row 2 (y 4,200), left | BUILT (stage 2) |
 | 3 III The issue | `chapters/ch03.py` | 35-49 | 142.82 | 200.63 | 57.8 s | 180 | row 3 (y 8,400), right | BUILT (stage 2) |
 | 4 IV The model | `chapters/ch04.py` | 50-62 | 203.43 | 252.87 | 49.4 s | 173 | row 4 (y 12,600), left | BUILT (stage 3) |
-| 5 V The share | `chapters/ch05.py` | 63-78 | 255.67 | 324.24 | 68.6 s | 220 | row 5 (y 16,800), right | BUILT (stage 3) |
-| 6 VI Today | `chapters/ch06.py` | 79-97 | 327.04 | 405.18 | 78.1 s | 238 | row 6 (y 21,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 98-99 | 408.78 | 414.29 | 5.5 s + 10.09 s tail (end 424.38) | 21 | U6, then the lift-off to the whole floor | placeholder (stage 4) |
+| 5 V The share | `chapters/ch05.py` | 63-78 | 255.67 | 324.24 | 68.6 s | 220 | row 5 (y 16,800), right | BUILT (stage 3; 5E fixed in stage 4) |
+| 6 VI Today | `chapters/ch06.py` | 79-97 | 327.04 | 405.18 | 78.1 s | 238 | row 6 (y 21,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 98-99 | 408.78 | 414.29 | 5.5 s + 10.09 s tail (end 424.38) | 21 | U6, then the lift-off to the whole floor | BUILT (stage 4) |
 
 Total 424.383 s (7:04.4), 1252 spoken words, 99 lines; end screen 408.382-424.382
 lines 1-17: 243 words, 77.5 s
@@ -954,6 +1247,16 @@ crops at the moments figures land: look for in-between values); both in `scratch
 - Chatterbox: the split can take a colon pause after a number word ("Three:") for the line boundary when the line starts
   with it: check medium.en on list lines ("One: ... Four: ...") and fix with `audio/overrides.json` `cut_before`.
 
+- (stage 4) Frames before a cut are unchanged by later chapters only if no camera key's tangent can feel them: the engine's
+  Fritsch-Carlson spline limits slopes (a tangent can depend on the NEXT key through the limiter), so cut where x and the zoom
+  have local extremes (the turn's mid-point) and prove it (`camcmp35.py`, a pixel compare of frames before the cut).
+- (stage 4) `Chain` tags: a tag of "" hides the year tag (the finale does it as the type fades). `ctx.chain_counts` grows the
+  chain about its centre: keep room on the card for the wider chain.
+- (stage 4) The stock highlighter caption never wraps or shrinks: a long run of names (line 11) overflowed the frame;
+  `burn_captions_end.py` splits any chunk wider than 88 % of the frame. Check a caption sheet after every burn.
+- (stage 4) A worker of `render_final.py` reloads the film per chunk: edit film files only between chunks, by writing a temp
+  file and renaming it (atomic), or in the scratch copy.
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice
@@ -971,8 +1274,10 @@ crops at the moments figures land: look for in-between values); both in `scratch
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 50-78): OPEN QUESTION C answered (5D-5E), P02 in 5C; hero / typed
       of 50-78 (make_beats 0 warnings); the 3->4, 4->5, 5->6 turns probed; contact sheets; 720p drafts with frames; checks35 0
       findings (0-330 s); rule435 clean but for the accepted exceptions; R4 / R5 in photos.json and credits.md.
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 79-97: OPEN QUESTION B answered with every caveat; the COPY flaps opened; P01),
-      the finale (`chapters/finale.py`, lines 98-99, the right 40 % empty from 408.382 s), continuity, sound and an optional
-      score, the mix, Whisper on the mix (listen to 11 and 87), the full 1080p render with captions and its review, the
-      thumbnail (`thumb_t`), `credits.md`, the pipeline files (`tools/film_spec.py`); then the owner uploads / schedules
-      (Mon 25 Jan 2027, 23:30 IST).
+- [x] Stage 4: the 5E fix; chapter VI (`ch06.py`, lines 79-97: OPEN QUESTION B answered with every caveat; the COPY flaps
+      opened; P01) and the finale (`chapters/finale.py`, lines 98-99, the right 40 % measured empty from 408.382 s); continuity;
+      effects and a code-made score; the mix (-15.0 LUFS, -1.7 dBTP); Whisper medium.en on the mix; the full 1080p render with
+      captions, reviewed (two chunks re-rendered); the thumbnail (`thumb_t` 9.25); `credits.md`; the pipeline files
+      (`tools/film_spec.py`). See "Done (stage 4)".
+- [ ] The owner: listen once (the effects and the score are judged by measurement only), commit, upload / schedule (Mon 25 Jan
+      2027, 23:30 IST = 2027-01-25T18:00:00Z); add THE FOLD-OUT to `pipeline/briefs/looks_used.txt`.

@@ -130,7 +130,7 @@ meta = {
                           "thumb_cut): station 1A at the end of line 2: 1981 · ₹10,000 · FROM SUDHA MURTY'S SAVINGS vs "
                           "FY2025-26 · EVERY 0.18 s, the paper stopwatch with its coral wedge between them; stage 4 checks it "
                           "on the render (the dial's hand turns: pick a frame where it does not cross a label) and LOOKS at the png"},
-    "thumb_t": round(seg[2]["end"] - 0.2, 2),
+    "thumb_t": 9.25,                                  # (stage 4) the hand at 3 o'clock, no ping: chosen on the render
     "chapters": [{"title": t, "line": l} for (t, l) in CHAPTERS],
     "end_screen": {"start": es0, "end": round(es0 + 16.0, 3), "after_line": 97,
                    "note": "the last 16.0 s, from L(98) - 0.4: line 97's 3.6 s gap_after is the turn onto U6 and the "

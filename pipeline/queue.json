@@ -1726,6 +1726,16 @@
       "spec": "L017_debt_payoff",
       "status": "rendered",
       "week": 4
+    },
+    {
+      "slug": "L035_infosys",
+      "kind": "long",
+      "pillar": "founder",
+      "currency": "inr",
+      "idea": "How Infosys Started With ₹10,000, and Who Got Rich",
+      "spec": "L035_infosys",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

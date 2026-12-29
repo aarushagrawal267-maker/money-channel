@@ -3,7 +3,7 @@
  "photos": [
   {
    "id": "P01",
-   "what": "A glass pyramid on an Infosys campus in Bengaluru (Flickr 'pyramid' by Rajeev Rajagopalan, tags 'bangalore, infosys', taken 10 Feb 2013; the page does not name Electronics City, so it is captioned only INFOSYS, BENGALURU · 2013): PLANNED for VI (the campus, line 79-81 area), pinned with two paper corners",
+   "what": "A glass pyramid on an Infosys campus in Bengaluru (Flickr 'pyramid' by Rajeev Rajagopalan, tags 'bangalore, infosys', taken 10 Feb 2013; the page does not name Electronics City, so it is captioned only INFOSYS, BENGALURU · 2013): USED in 6A (lines 79-81, the dated 'today' figures), tipped in with two brass tacks, labelled INFOSYS, BENGALURU · 2013 / PHOTO: RAJEEV RAJAGOPALAN / CC BY 2.0",
    "kind": "photo",
    "file": "P01_infosys_pyramid_bangalore.jpg",
    "asset": "infosys_pyramid_bangalore",
@@ -30,30 +30,6 @@
     1.0,
     0.75
    ]
-  },
-  {
-   "id": "P03",
-   "what": "The New York Stock Exchange facade on Wall Street (Infosys's ADSs have traded on the NYSE since 12 Dec 2012, 20-F): OPTIONAL for VI",
-   "kind": "photo",
-   "file": "P03_nyse_facade_wall_street.jpg",
-   "asset": "nyse_facade_wall_street",
-   "credit": "wwward0",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/15802578@N00/50341589118",
-   "license_ok": true
-  },
-  {
-   "id": "P04",
-   "what": "The BSE tower, Dalal Street, Mumbai (a later photo): OPTIONAL for III/IV, only with a true caption, e.g. BSE, MUMBAI · INFOSYS CLOSED AT ₹3,160 HERE ON 10 MAR 1999 (1999 PROSPECTUS); never as the place of the 1993 issue (the 1999 20-F names the Bangalore Stock Exchange)",
-   "kind": "photo",
-   "file": "P04_bse_building_mumbai.jpg",
-   "asset": "bse_building_mumbai",
-   "credit": "Niyantha",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "source": "https://www.flickr.com/photos/10038095@N02/2134853158",
-   "license_ok": true
   }
  ],
  "recreations": [
@@ -84,8 +60,13 @@
   },
   {
    "id": "R5",
-   "what": "Chapter V's paper objects: the 1999 prospectus's words on the ESOP and on US GAAP / quarterly audits, the FY1999 20-F letter's sentence on the US listing, Infosys's letter of 11 Apr 2000 (an excerpt: 'a huge success', 'around 270 dollar-equivalent millionaires') and the FY2004 20-F's words on the one-time incentive, each on a RECREATION page quoting only published words; a GENERIC option certificate (no real design) with five vesting tabs; seven and six identical paper-doll founders (never portraits); a GENERIC ledger (grey rows, no real numbers) stamped US GAAP with Q1-Q4 tabs; a paper listing ticket punched 11 MAR 1999; a price ruler with the $34 offer line and the March 1999 range slip (low $37.375, high $50.00); a true-scale dot field (≈ 5,390 staff, ≈ 270 coral, scattered: their positions are a picture); a 10 x 10 grid of squares (99 lit = 9,767 of 9,831); paper bars on one scale with a printed $1 BILLION line (FY1999 $121.0M, FY2004 $1,062.6M) and 23 year tabs",
+   "what": "Chapter V's paper objects: the 1999 prospectus's words on the ESOP and on US GAAP / quarterly audits, the FY1999 20-F letter's sentence on the US listing, Infosys's letter of 11 Apr 2000 (an excerpt: 'a huge success', 'around 270 dollar-equivalent millionaires') and the FY2004 20-F's words on the one-time incentive, each on a RECREATION page quoting only published words; a GENERIC option certificate (no real design) with five vesting tabs; seven identical paper-doll founders (5A; never portraits); a GENERIC ledger (grey rows, no real numbers) stamped US GAAP with Q1-Q4 tabs; a paper listing ticket punched 11 MAR 1999; a price ruler with the $34 offer line and the March 1999 range slip (low $37.375, high $50.00); a true-scale dot field (≈ 5,390 staff, ≈ 270 coral, scattered: their positions are a picture); a 10 x 10 grid of squares (99 lit = 9,767 of 9,831) and, beside it, the Annual Report 2001's sentence on the founder-directors' choice on a short RECREATION slip (an excerpt; no headcount drawn); paper bars on one scale with a printed $1 BILLION line (FY1999 $121.0M, FY2004 $1,062.6M) and 23 year tabs",
    "where": "5A-5F (lines 63-78)"
+  },
+  {
+   "id": "R6",
+   "what": "Chapter VI's and the finale's paper objects: four paper pennants carrying only the numbers 1-4 (the 4th coral: the 4th Indian company past $100 billion, Business Today 24 Aug 2021); a paper strip for FY2025-26 revenue with a coral slip for profit, to scale; a printed growth scale with a slot and a paper slider (FY2025-26 +3.1% and the FY2026-27 forecast 1%-2%, both in constant currency); two paper squares on one scale (area = market value in US$: $100B, 24 Aug 2021; ≈ $47.4B, 28 Dec 2026, COMPUTED); 1D's / 3D's flap card B opened (≈ ₹11.2 crore, COMPUTED, price only, nominal) and the bundle of GENERIC certificates again; a paper staircase with one step per bonus or split (dated, the FY1994 bonus second-hand; NOT TO SCALE in shares); 1C's two COPY flaps opened; four lesson cards with small copies of 5E's grid, year tabs, 5B's ledger and 4B's disc; 3A's lifebuoy, a GENERIC punched card and a cut-paper globe (no map) for the timing; fifty small blank cards turning face down (SURVIVORSHIP: an ILLUSTRATION, not a count); a card printed with a thumbnail of the fold-out and a blank card showing only '?'; a NOT A RECOMMENDATION stamp; in the finale, soft coral glows over 1A, 1F, 1B, 5D and 5E and THE CHAIN joined by seven more identical figures (a picture of 'shared with the people who built it')",
+   "where": "6A-6F (lines 79-97) and the finale (lines 98-99)"
   }
  ]
 }
