@@ -1,0 +1,143 @@
+{
+ "id": "179_big_mac_index_9_04",
+ "film": true,
+ "format": "short",
+ "title": "Big Mac Index: Same Burger, $9.04 vs $2.38. Why?",
+ "description": "The Big Mac index explained: in The Economist's July 2026 edition, the same Big Mac cost $9.04 in Switzerland and $2.38 in Indonesia, against $6.22 in the US. That made Switzerland's burger 45% dearer than America's and Indonesia's 62% cheaper, the lowest of 54 places; India's entry, a chicken Maharaja Mac, cost $2.45. Swap $9.04 into rupiah and it buys about 3.8 Indonesian Big Macs.\n\nBy the index's logic, a cheap burger means a currency looks undervalued. But wages and rents are lower there too, which keeps the burger cheap. The lesson: an exchange rate isn't the whole story; the same money buys very different amounts in different places.\n\nThe numbers (on screen, to scale: 1 patty = $1):\n- Big Mac prices in US dollars at market exchange rates, July 2026: Switzerland $9.04 (CHF 7.30), US $6.22, India $2.45 (Rs 236.25), Indonesia $2.38 (Rp 43,000), the cheapest; Taiwan ($2.42) was next.\n- The arithmetic: $9.04 / $6.22 - 1 = +45%; $2.38 / $6.22 - 1 = -62%; $9.04 / $2.38 = 3.8 (at the July 2026 market rate, $1 = Rp 18,065).\n\nSources:\n- The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition: https://github.com/TheEconomist/big-mac-data\n- DataHub, big-mac-index (mirror of The Economist's data, 'July 2026 update'), updated Dec 9, 2026: https://datahub.io/core/big-mac-index\n- Calcalist (CTech), 'Israel ranks second in The Economist's Big Mac Index', Aug 2, 2026: https://www.calcalistech.com/ctechnews/article/rj73az6rgx\n- CNBC Indonesia, 'Pesan tersembunyi di balik harga Big Mac Indonesia termurah di dunia', Aug 2, 2026: https://www.cnbcindonesia.com/research/20260802095711-128-755781/pesan-tersembunyi-di-balik-harga-big-mac-indonesia-termurah-di-dunia\n- The Week, 'What does the Big Mac Index really measure?', updated Jan 11, 2015: https://theweek.com/articles/451922/what-does-big-mac-index-really-measure\n\nThe burger photo is cropped; the other burgers and patties are drawn for this video. No logos are drawn. Not affiliated with or endorsed by McDonald's or The Economist.\n\nFor education only. Not financial advice.\n\n#BigMacIndex #PurchasingPower #ExchangeRates #Economics #Money",
+ "tags": [
+  "big mac index",
+  "big mac index 2026",
+  "big mac index explained",
+  "purchasing power parity",
+  "the economist big mac index",
+  "big mac price switzerland",
+  "big mac price indonesia",
+  "maharaja mac",
+  "why is a big mac cheaper in indonesia",
+  "exchange rates explained",
+  "undervalued currency",
+  "burgernomics",
+  "ppp explained",
+  "economics shorts",
+  "personal finance"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Índice Big Mac: misma hamburguesa, $9.04 vs $2.38. ¿Por qué?",
+   "summary": "En la edición de julio de 2026 del índice Big Mac de The Economist, la misma hamburguesa costaba $9.04 en Suiza, $2.38 en Indonesia (la más barata de 54) y $6.22 en EE. UU.; en India, el Maharaja Mac de pollo, $2.45. Con $9.04 cambiados a rupias se compran unos 3,8 Big Mac en Indonesia. Lección: el tipo de cambio no lo es todo; el mismo dinero compra cantidades muy distintas. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Índice Big Mac: mesmo hambúrguer, $9.04 vs $2.38. Por quê?",
+   "summary": "Na edição de julho de 2026 do índice Big Mac da The Economist, o mesmo hambúrguer custava $9.04 na Suíça, $2.38 na Indonésia (o mais barato de 54) e $6.22 nos EUA; na Índia, o Maharaja Mac de frango, $2.45. $9.04 trocados por rupias compram cerca de 3,8 Big Macs na Indonésia. Lição: o câmbio não é a história toda; o mesmo dinheiro compra quantidades muito diferentes. Não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "Big Mac इंडेक्स: वही बर्गर, $9.04 बनाम $2.38। क्यों?",
+   "summary": "The Economist के Big Mac इंडेक्स (जुलाई 2026) में वही बर्गर स्विट्ज़रलैंड में $9.04, इंडोनेशिया में $2.38 (54 में सबसे सस्ता) और अमेरिका में $6.22 का था; भारत में चिकन Maharaja Mac $2.45 का। $9.04 को रुपिया में बदलें तो इंडोनेशिया में लगभग 3.8 Big Mac आते हैं। सीख: सिर्फ़ एक्सचेंज रेट पूरी कहानी नहीं बताता। वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "Indeks Big Mac: Burger Sama, $9.04 vs $2.38. Kenapa?",
+   "summary": "Dalam indeks Big Mac The Economist edisi Juli 2026, burger yang sama berharga $9.04 di Swiss, $2.38 di Indonesia (termurah dari 54) dan $6.22 di AS; di India, Maharaja Mac ayam, $2.45. $9.04 yang ditukar ke rupiah bisa membeli sekitar 3,8 Big Mac di Indonesia. Pelajaran: kurs bukan seluruh cerita; uang yang sama membeli jumlah yang sangat berbeda. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Big-Mac-Index: Gleicher Burger, $9.04 vs. $2.38. Warum?",
+   "summary": "Im Big-Mac-Index des Economist (Juli 2026) kostete derselbe Burger in der Schweiz $9.04, in Indonesien $2.38 (der günstigste von 54) und in den USA $6.22; in Indien der Maharaja Mac mit Hähnchen $2.45. Für $9.04, in Rupiah getauscht, bekommt man in Indonesien etwa 3,8 Big Macs. Lehre: Der Wechselkurs ist nicht alles; dasselbe Geld kauft sehr unterschiedlich viel. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Indice Big Mac : même burger, $9.04 contre $2.38. Pourquoi ?",
+   "summary": "Dans l'indice Big Mac de The Economist (juillet 2026), le même burger coûtait $9.04 en Suisse, $2.38 en Indonésie (le moins cher sur 54) et $6.22 aux États-Unis ; en Inde, le Maharaja Mac au poulet, $2.45. Avec $9.04 changés en roupies, on achète environ 3,8 Big Mac en Indonésie. Leçon : le taux de change ne dit pas tout ; le même argent achète des quantités très différentes. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "$9.04 vs $2.38",
+  "line": "Same burger. Why?",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Nine dollars and four cents in Switzerland.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two dollars and thirty-eight cents in Indonesia. The same Big Mac.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since nineteen eighty-six, The Economist has priced it worldwide to test exchange rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In July twenty twenty-six, it cost six dollars twenty-two in the US.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Switzerland: forty-five percent more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Indonesia, the cheapest: sixty-two percent less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "India's entry, a chicken Maharaja Mac: two dollars forty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the index, a cheap burger means a currency looks undervalued.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But wages and rents are lower there too, which keeps the burger cheap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Swap nine dollars and four cents into rupiah, and it buys almost four Big Macs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So an exchange rate is not the whole story:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "the same money buys very different amounts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even the same burger costs...",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/mcdonalds_big_mac.jpg"
+   }
+  }
+ ]
+}

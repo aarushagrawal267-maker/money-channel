@@ -1,0 +1,125 @@
+{
+  "total_duration": 42.971,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$9.04 in Switzerland.",
+      "vo": "Nine dollars and four cents in Switzerland.",
+      "start": 0.3,
+      "end": 2.841,
+      "duration": 2.541
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "$2.38 in Indonesia. The same Big Mac.",
+      "vo": "Two dollars and thirty-eight cents in Indonesia. The same Big Mac.",
+      "start": 3.091,
+      "end": 6.537,
+      "duration": 3.446
+    },
+    {
+      "id": 3,
+      "scene": "T02_index",
+      "caption": "Since 1986, The Economist has priced it worldwide to test exchange rates.",
+      "vo": "Since nineteen eighty-six, The Economist has priced it worldwide to test exchange rates.",
+      "start": 6.987,
+      "end": 10.899,
+      "duration": 3.911
+    },
+    {
+      "id": 4,
+      "scene": "T02_index",
+      "caption": "In July 2026, it cost $6.22 in the US.",
+      "vo": "In July twenty twenty-six, it cost six dollars twenty-two in the US.",
+      "start": 11.249,
+      "end": 14.872,
+      "duration": 3.624
+    },
+    {
+      "id": 5,
+      "scene": "T03_gap",
+      "caption": "Switzerland: 45% more.",
+      "vo": "Switzerland: forty-five percent more.",
+      "start": 15.172,
+      "end": 17.02,
+      "duration": 1.848
+    },
+    {
+      "id": 6,
+      "scene": "T03_gap",
+      "caption": "Indonesia, the cheapest: 62% less.",
+      "vo": "Indonesia, the cheapest: sixty-two percent less.",
+      "start": 17.27,
+      "end": 20.149,
+      "duration": 2.878
+    },
+    {
+      "id": 7,
+      "scene": "T03_gap",
+      "caption": "India's entry, a chicken Maharaja Mac: $2.45.",
+      "vo": "India's entry, a chicken Maharaja Mac: two dollars forty-five.",
+      "start": 20.399,
+      "end": 23.932,
+      "duration": 3.533
+    },
+    {
+      "id": 8,
+      "scene": "T04_why",
+      "caption": "By the index, a cheap burger means a currency looks undervalued.",
+      "vo": "By the index, a cheap burger means a currency looks undervalued.",
+      "start": 24.382,
+      "end": 27.581,
+      "duration": 3.199
+    },
+    {
+      "id": 9,
+      "scene": "T04_why",
+      "caption": "But wages and rents are lower there too, which keeps the burger cheap.",
+      "vo": "But wages and rents are lower there too, which keeps the burger cheap.",
+      "start": 27.881,
+      "end": 30.91,
+      "duration": 3.029
+    },
+    {
+      "id": 10,
+      "scene": "T04_why",
+      "caption": "Swap $9.04 into rupiah, and it buys almost four Big Macs.",
+      "vo": "Swap nine dollars and four cents into rupiah, and it buys almost four Big Macs.",
+      "start": 31.31,
+      "end": 35.515,
+      "duration": 4.205
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "So an exchange rate is not the whole story:",
+      "vo": "So an exchange rate is not the whole story:",
+      "start": 35.965,
+      "end": 38.144,
+      "duration": 2.179
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "the same money buys very different amounts.",
+      "vo": "the same money buys very different amounts.",
+      "start": 38.294,
+      "end": 40.07,
+      "duration": 1.776
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "Even the same burger costs...",
+      "vo": "Even the same burger costs...",
+      "start": 40.42,
+      "end": 41.771,
+      "duration": 1.351
+    }
+  ]
+}

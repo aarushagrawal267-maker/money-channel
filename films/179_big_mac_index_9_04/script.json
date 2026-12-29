@@ -1,0 +1,149 @@
+{
+ "title": "Big Mac Index: Same Burger, $9.04 vs $2.38. Why?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$9.04 in Switzerland.",
+     "spoken": "Nine dollars and four cents in Switzerland.",
+     "hero": "frame 0, THE FLAT-TOP AFTER CLOSE: a long black-steel griddle under amber heat lamps; a real Big Mac photo clipped to the chrome order rail; two order tickets, SWITZERLAND $9.04 and INDONESIA $2.38, SAME BURGER. WHY? in white grease pencil; $9.04 catches the lamp on 'Nine'",
+     "typed": "THE BIG MAC INDEX · JUL 2026 · SWITZERLAND · $9.04 · INDONESIA · $2.38 · SAME BURGER. · WHY? · IN US DOLLARS · THE ECONOMIST · JUL 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 2,
+     "text": "$2.38 in Indonesia. The same Big Mac.",
+     "spoken": "Two dollars and thirty-eight cents in Indonesia. The same Big Mac.",
+     "hero": "the $2.38 ticket lights on 'Two'; a grease-pencil ring round SAME BURGER on 'same'",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_index",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Since 1986, The Economist has priced it worldwide to test exchange rates.",
+     "spoken": "Since nineteen eighty-six, The Economist has priced it worldwide to test exchange rates.",
+     "hero": "down the griddle: THE BIG MAC INDEX / THE ECONOMIST · SINCE 1986 (on 'nineteen'); two order tickets slide in: CHF 7.30 -> $9.04 and RP 43,000 -> $2.38 (on 'exchange'); 54 PLACES · JUL 2026",
+     "typed": "THE BIG MAC INDEX · THE ECONOMIST · SINCE 1986 · SWITZERLAND · CHF 7.30 · = $9.04 · INDONESIA · RP 43,000 · = $2.38 · LOCAL PRICE, AT THE MARKET EXCHANGE RATE · 54 PLACES · JUL 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "In July 2026, it cost $6.22 in the US.",
+     "spoken": "In July twenty twenty-six, it cost six dollars twenty-two in the US.",
+     "hero": "down to the patty rows, TRUE SCALE, 1 patty = $1: the US row, 6.22 patties sizzle down in a line; $6.22 lands on 'six'; THE BENCHMARK",
+     "typed": "ONE BIG MAC, IN US DOLLARS · 1 PATTY = $1 · US · $6.22 · THE BENCHMARK · THE ECONOMIST BIG MAC INDEX · JUL 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_gap",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Switzerland: 45% more.",
+     "spoken": "Switzerland: forty-five percent more.",
+     "hero": "the Swiss row above it, 9.04 patties; $9.04, then +45% VS US in red on 'forty-five'",
+     "typed": "SWITZERLAND · $9.04 · +45%",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Indonesia, the cheapest: 62% less.",
+     "spoken": "Indonesia, the cheapest: sixty-two percent less.",
+     "hero": "the bottom row, 2.38 patties; $2.38, CHEAPEST OF 54 on 'cheapest', -62% VS US in green on 'sixty-two'",
+     "typed": "INDONESIA · $2.38 · CHEAPEST OF 54 · −62%",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "India's entry, a chicken Maharaja Mac: $2.45.",
+     "spoken": "India's entry, a chicken Maharaja Mac: two dollars forty-five.",
+     "hero": "the India row, 2.45 golden chicken patties; MAHARAJA MAC: CHICKEN, NOT BEEF on 'Maharaja'; $2.45 on 'two'; then all four rows at once",
+     "typed": "INDIA · $2.45 · MAHARAJA MAC: CHICKEN, NOT BEEF",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_why",
+   "lines": [
+    {
+     "id": 8,
+     "text": "By the index, a cheap burger means a currency looks undervalued.",
+     "spoken": "By the index, a cheap burger means a currency looks undervalued.",
+     "hero": "right across the griddle: CHEAP BURGER = / CURRENCY LOOKS / UNDERVALUED? stamped in red on 'undervalued'",
+     "typed": "CHEAP BURGER = · CURRENCY LOOKS · UNDERVALUED?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "But wages and rents are lower there too, which keeps the burger cheap.",
+     "spoken": "But wages and rents are lower there too, which keeps the burger cheap.",
+     "hero": "a burger lifts apart into layers, each labelled with what the price pays for: RENT, WAGES, POWER, TRANSPORT; WAGES (on 'wages') and RENT (on 'rents') get down arrows, LOWER IN INDONESIA",
+     "typed": "RENT · POWER · WAGES · TRANSPORT · INGREDIENTS · LOWER IN INDONESIA · CNBC INDONESIA · AUG 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "Swap $9.04 into rupiah, and it buys almost four Big Macs.",
+     "spoken": "Swap nine dollars and four cents into rupiah, and it buys almost four Big Macs.",
+     "hero": "up to TRUE SCALE: one Swiss burger ($9.04) slides in; on 'rupiah' it turns into Rp; four burgers line up, the fourth cut at 80%: 3.8 BIG MACS IN INDONESIA lands on 'four'; RP 43,000 EACH",
+     "typed": "$9.04 · ONE SWISS BIG MAC · 3.8 · BIG MACS IN INDONESIA · RP 43,000 EACH · AT JUL 2026 EXCHANGE RATES · THE ECONOMIST",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So an exchange rate is not the whole story:",
+     "spoken": "So an exchange rate is not the whole story:",
+     "hero": "up to the lesson in grease pencil: the rate itself, $1 = RP 18,065 (on 'exchange'), then LOOK PAST THE RATE: (on 'not') / ASK WHAT IT BUYS (on 'story')",
+     "typed": "$1 = RP 18,065 · MARKET EXCHANGE RATE · JUL 2026 · LOOK PAST THE RATE: · ASK WHAT IT BUYS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 12,
+     "text": "the same money buys very different amounts.",
+     "spoken": "the same money buys very different amounts.",
+     "hero": "SAME MONEY, / DIFFERENT AMOUNTS; NOT FINANCIAL ADVICE",
+     "typed": "SAME MONEY, · DIFFERENT AMOUNTS · NOT FINANCIAL ADVICE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "Even the same burger costs...",
+     "spoken": "Even the same burger costs...",
+     "hero": "the camera glides left across the griddle back to the frame-0 rail (SAME BURGER. WHY?): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$9.04 in Switzerland: CHF 7.30 at CHF 0.80735 per dollar = $9.0419 (asserted), The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data, output-data/big-mac-raw-index.csv, row 2026-07-01 CHE; the most expensive of the 54 entries. Same figure in DataHub, big-mac-index (mirror of The Economist's data, 'July 2026 update') (updated Dec 9, 2026): https://datahub.io/core/big-mac-index and Calcalist (CTech), 'Israel ranks second in The Economist's Big Mac Index' (Aug 2, 2026): https://www.calcalistech.com/ctechnews/article/rj73az6rgx. Photo on the rail: Photo: pointnshoot / CC BY 2.0 (assets/photos/mcdonalds_big_mac.jpg).",
+  "$2.38 in Indonesia: IDR 43,000 at IDR 18,065 per dollar = $2.3803 (asserted), The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data, row IDN; the cheapest of the 54. Same figure in DataHub, big-mac-index (mirror of The Economist's data, 'July 2026 update') (updated Dec 9, 2026): https://datahub.io/core/big-mac-index, Calcalist (CTech), 'Israel ranks second in The Economist's Big Mac Index' (Aug 2, 2026): https://www.calcalistech.com/ctechnews/article/rj73az6rgx and CNBC Indonesia, 'Pesan tersembunyi di balik harga Big Mac Indonesia termurah di dunia' (Aug 2, 2026): https://www.cnbcindonesia.com/research/20260802095711-128-755781/pesan-tersembunyi-di-balik-harga-big-mac-indonesia-termurah-di-dunia. The lead's 'Taiwan $2.38' is wrong: Taiwan is $2.42 (TWD 78 / 32.1875).",
+  "Since 1986: Calcalist (CTech), 'Israel ranks second in The Economist's Big Mac Index' (Aug 2, 2026): https://www.calcalistech.com/ctechnews/article/rj73az6rgx ('celebrating its 40th anniversary', published since 1986); CNBC Indonesia, 'Pesan tersembunyi di balik harga Big Mac Indonesia termurah di dunia' (Aug 2, 2026): https://www.cnbcindonesia.com/research/20260802095711-128-755781/pesan-tersembunyi-di-balik-harga-big-mac-indonesia-termurah-di-dunia ('pertama kali diperkenalkan pada 1986'); The Week, 'What does the Big Mac Index really measure?' (updated Jan 11, 2015): https://theweek.com/articles/451922/what-does-big-mac-index-really-measure ('started as a joke in 1986'). To test exchange rates: local price at the market exchange rate (the README of https://github.com/TheEconomist/big-mac-data: exchange rates from Refinitiv Datastream). On screen: CHF 7.30 -> $9.04, RP 43,000 -> $2.38, 54 places (rows in the July 2026 edition; the euro area is one).",
+  "In July 2026, it cost $6.22 in the US: The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data, row USA (local_price 6.22); DataHub, big-mac-index (mirror of The Economist's data, 'July 2026 update') (updated Dec 9, 2026): https://datahub.io/core/big-mac-index; Calcalist (CTech), 'Israel ranks second in The Economist's Big Mac Index' (Aug 2, 2026): https://www.calcalistech.com/ctechnews/article/rj73az6rgx; also JNS, 'Israel ranked second in Big Mac Index 2026' (Aug 2, 2026). Shown as 6.22 patties (true scale, 1 patty = $1).",
+  "Switzerland: 45% more: 9.0419 / 6.22 - 1 = +45.37% (asserted; The Economist's raw index vs the dollar, USD column 0.45369). Shown as 9.04 patties.",
+  "Indonesia, the cheapest: 62% less: 2.3803 / 6.22 - 1 = -61.73% (asserted; USD column -0.61732); the lowest dollar price of the 54 (asserted in facts.py against Taiwan and India). Shown as 2.38 patties.",
+  "India's entry, a chicken Maharaja Mac: $2.45: INR 236.25 at INR 96.26375 per dollar = $2.4542 (The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data, row IND; Calcalist (CTech), 'Israel ranks second in The Economist's Big Mac Index' (Aug 2, 2026): https://www.calcalistech.com/ctechnews/article/rj73az6rgx: '$2.45'). The Maharaja Mac 'is made out of chicken, not beef': The Week, 'What does the Big Mac Index really measure?' (updated Jan 11, 2015): https://theweek.com/articles/451922/what-does-big-mac-index-really-measure. The lead's 'about $2.62' (World Population Review, second-hand, a 2025 table) is replaced by The Economist's July 2026 figure.",
+  "By the index, a cheap burger means a currency looks undervalued: the raw index (USD column) reads a dollar price below the US price as an undervalued currency (The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data: Indonesia -0.61732). No new figure on screen.",
+  "But wages and rents are lower there too: CNBC Indonesia, 'Pesan tersembunyi di balik harga Big Mac Indonesia termurah di dunia' (Aug 2, 2026): https://www.cnbcindonesia.com/research/20260802095711-128-755781/pesan-tersembunyi-di-balik-harga-big-mac-indonesia-termurah-di-dunia: burger prices reflect 'biaya tenaga kerja, sewa restoran, listrik, transportasi' (labour, restaurant rent, electricity, transport) and, for Indonesia, 'rendahnya upah, biaya sewa dan tingkat pendapatan' (low wages, rents and incomes) help explain the gap. The layers on screen are those four costs (words only, no figures).",
+  "Swap $9.04 into rupiah, and it buys almost four Big Macs: CHF 7.30 / 0.80735 x 18,065 = Rp 163,342; / Rp 43,000 = 3.7987 = 3.8 (asserted; 9.04 / 2.38 = 3.80 too), at the July 2026 exchange rates in The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data. Shown as 3.8 burgers (true scale).",
+  "So an exchange rate is not the whole story: the lesson. On screen the rate itself, $1 = Rp 18,065 (dollar_ex for Indonesia in The Economist, Big Mac index data (big-mac-data on GitHub), July 2026 edition (Jul 2026): https://github.com/TheEconomist/big-mac-data, July 2026).",
+  "the same money buys very different amounts: the lesson (no figure). Not financial advice (on screen).",
+  "Even the same burger costs...: loops into line 1 ('$9.04 in Switzerland'). No new figure."
+ ]
+}

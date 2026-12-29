@@ -1,0 +1,24 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Big Mac in its box, cropped to the burger",
+   "kind": "photo",
+   "file": "P01_mcdonalds_big_mac.jpg",
+   "asset": "mcdonalds_big_mac",
+   "credit": "pointnshoot",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/18244673@N00/432984523",
+   "license_ok": true,
+   "crop": [
+    0.19,
+    0.04,
+    0.9,
+    0.79
+   ]
+  }
+ ],
+ "recreations": []
+}
