@@ -1,0 +1,711 @@
+"""Research for long film L034_buy_a_stock (7-9 min, airs Fri 22 Jan 2027, 23:30 IST). Fact base only: no script.
+
+Planned as L008_stock_market ("What Actually Happens When You Buy a Stock", never written). The journey of ONE share
+purchase in India, from the tap in a broker app to the share in your demat account the next business day. The script
+and film agents must use these figures and must not go beyond them. Researched 2026-12-29 (UTC). For education only.
+
+Related films (this long film must go deeper, not repeat them): Short 100_buying_a_share (US, remake of 016: "your money
+almost never goes to the company", app = broker -> exchange or market maker, US T+1 since 28 May 2024, "a tiny slice"
+via Apple's share count) - DO NOT reuse its Apple slice or its US-centred path; Short 091_zerodha ("Rs 0 brokerage is not
+Rs 0 cost", DP charge, STT) - here the costs are a full, sourced contract note, no broker named; Short 151_sensex (index
+history), 097_market_cap, 113_stock_splits, 164_bessembinder (returns are concentrated), long L020_index_funds (costs
+compound). The long film's own ground: the PLUMBING in India (exchange order book, clearing corporation, depository),
+THEN vs NOW (paper, open outcry, 7-14 day settlement -> T+1), WHO HOLDS your share, the WHOLE bill, and the safety net
+and its limits (Karvy 2019 and the reforms that followed).
+
+Units: Rs; 1 lakh = 1e5, 1 crore = 1e7, 1 lakh crore = 1e12. "T+n" = n business days after the trade day (holidays and
+weekends excluded). Rates and rules change: each carries its effective date; all were checked 29 Dec 2026 (UTC).
+READ    = the page / PDF was opened today and the figure read there (SEBI, NSE, NSE Clearing, NSDL, SEC, ECB pages and
+          circular PDFs were downloaded and searched in full text).
+READ*   = read through a page-reading tool that returns short verbatim quotes (Wikimedia Commons file pages).
+SECOND  = seen only second-hand: a search-result snippet, an aggregator, or a summary of a document not opened.
+DERIVED = computed here from READ figures (arithmetic below, asserted).
+Refused automated reading today: cdslindia.com (403 / Cloudflare), nsdl.co.in and icclindia.com (no connection),
+bseindia.com (JavaScript shell only), reuters.com (401), api.openverse.org (429), eparlib.nic.in (no file).
+nseindia.com pages answered through a 301 redirect to www.nseindia.in (NSE's own redirect); NSE PDFs on
+nsearchives.nseindia.com were read directly.
+
+Sources (tag, date, what was taken):
+  [SEBI-T1-2021] SEBI circular SEBI/HO/MRD2/DCAP/P/CIR/2021/628, "Introduction of T+1 rolling settlement on an optional
+          basis", 7 Sep 2021. READ (PDF). Exchanges may offer T+1 "on any of the scrips, after giving an advance notice
+          of at least one month"; in force "with effect from January 01, 2022"; para 1: SEBI "shortened the settlement
+          cycle from T+3 rolling settlement to T+2 w.e.f. April 01, 2003" (circular of 6 Feb 2003).
+  [SEBI-T0-2024] SEBI circular SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/20, 21 Mar 2024, "Introduction of Beta version of T+0
+          rolling settlement cycle on optional basis...". READ (PDF). T+1 "fully implemented w.e.f. January 27, 2023";
+          beta "for a limited set of 25 scrips and with a limited number of brokers"; T+0 session "09:15 AM to 1:30 PM";
+          in force "with effect from March 28, 2024"; also "India's depository ecosystem has visibility of individual
+          client level holdings in digital form".
+  [SEBI-T0-2024b] SEBI circular SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/172, 10 Dec 2024. READ (PDF). Optional T+0 extended to
+          "top 500 scrips in terms of market capitalization as on December 31, 2024", bottom 100 first, "next bottom 100
+          companies every month"; "All stock brokers are allowed to participate"; applicable from 31 Jan 2025 (QSB,
+          custodian and block-window parts from 1 May 2025).
+  [NSE-T0] NSE page "T+0 Settlement Cycle" (updated 22 Dec 2026). READ. "Introduction of Beta version of T+0 rolling
+          settlement cycle on optional basis in addition to the existing T+1 settlement cycle in Equity Cash Markets
+          w.e.f. March 28, 2024."
+  [SEBI-RS-2001] SEBI letter IES/42365/2001, 20 Dec 2001, "Rolling Settlement w.e.f December 31, 2001". READ.
+          "Compulsory Rolling Settlement on T+5 basis has been introduced for 414 scrips since July 02, 2001 on all
+          exchanges"; remaining scrips moved "from the weekly settlement" ("account period settlement") to T+5 rolling
+          from "Monday, December 31, 2001".
+  [SEBI-T3-2002] SEBI circular, 30 Jan 2002. READ. "shorten the rolling settlement cycle from the present T+5 to T+3. The
+          compulsory rolling settlement on T+3 basis would commence from April 01, 2002."
+  [BS-T1-EXPL] Business Standard (BS Web Team), "Stock market settlement cycles: India's shift from T+2 to T+1
+          explained", 1 Aug 2023. READ. NSE, BSE and MSE announced (Nov 2021) phasing "beginning on February 25, 2022"
+          with "the bottom 100 stocks"; then "the next bottom 500 stocks" on the last Friday of each month "till January
+          2023"; "On January 27, 2023 India's domestic equity market shifted to the T+1 settlement cycle."
+  [BS-T1-2023] Bloomberg (Dhwani Pandya) via Business Standard, "India bluechips to shift to world's fastest settlement
+          cycle T+1 this week", 24 Jan 2023. READ. "making the South Asian nation the second market after China to
+          switch to the so-called T+1 system"; "Starting Jan. 27 ... together comprising 80% of the country's equity
+          market".
+  [SEC-2024] SEC press release 2024-62, 21 May 2024. READ. US conversion to T+1 "will take place on May 28, 2024"; T+3
+          adopted "in 1993", replacing settlement "within five business days"; T+2 in 2017. Gensler: "For everyday
+          investors who sell their stock on a Monday, shortening the settlement cycle will allow them to get their money
+          on Tuesday."
+  [NSE-TS] NSE page "Trading System" (Equities, updated 28 Feb 2024). READ. "NSE operates on the 'National Exchange for
+          Automated Trading' (NEAT+) system, a fully automated screen based trading system, which adopts the principle
+          of an order driven market."; "Orders are first numbered and time-stamped on receipt and then immediately
+          processed for potential match."; "Price priority means that if two orders are entered into the system, the
+          order having the best price gets the higher priority. Time priority means if two orders having the same price
+          are entered, the order that is entered first gets the higher priority."; "The best buy order is matched with
+          the best sell order."; "Limit Price/Order - An order that allows the price to be specified while entering the
+          order into the system. Market Price/Order - An order to buy or sell securities at the best price obtainable at
+          the time of entering the order."; "For shares that are traded in the compulsory dematerialised mode the market
+          lot of these shares is one."
+  [NSE-PREOPEN] NSE page "Pre-Open Session" (updated 4 Sep 2026). READ. "The pre-open session shall be for a period of
+          15 minutes i.e. from 9:00 am to 9:15 am": order entry 9:00-9:10 (market orders only to 9:05; random close in the
+          last 2 minutes), matching 9:10-9:12, buffer 9:12-9:15. [SEBI-CAS-2026] SEBI circular
+          HO/47/11/11(3)2025-MRD-POD2/I/2765/2026, 16 Jan 2026. READ (PDF). Closing Auction Session (CAS) in the cash
+          segment "from August 03, 2026"; the new pre-open framework "from September 07, 2026".
+  [NSE-CAS] NSE page "Closing Auction Session (CAS)". READ. Phase 1 only for stocks with derivatives; CAS "from 3:30 pm
+          to 3:40 pm"; "Continuous Trading for Non-CAS Securities: Session timings are 9:15 am to 3:30 pm."
+          [NSE-TIMINGS] NSE "Market Timings" page. READ. "Normal / Odd lot market Open 09:15 hrs", "Close 15:30 hrs".
+  [NSE-ABOUT] NSE page "About NSE" (updated 1 Sep 2026). READ. "NSE was the first exchange in India to implement
+          electronic or screen-based trading which began its operations in 1994".
+  [ISMR-2000] NSE, "Indian Securities Market - A Review" (ISMR) 2000, ch. 2 "National Stock Exchange" and ch. 6
+          "Secondary Market - Clearing and Settlement" (nsearchives PDFs). READ. Ch. 2: "Before NSE was set up, the trading
+          on stock exchanges in India used to take place through open outcry without use of information technology for
+          immediate matching or recording of trades."; "The trading system is an anonymous order driven system."; "operates
+          on a strict price time priority"; paper era: "the process of transfer took much longer than the two months
+          stipulated in the statutes, and a large proportion of transactions ended up as bad delivery due to faulty
+          compliance of paper work. Theft, forgery, mutilation of certificates and other irregularities were rampant.";
+          NSCCL "has adopted novation in clearing and settlement and stands as counter party for all trades. In case one of
+          the parties to trade goes under the water, NSCCL steps in to assume all its liabilities and completes the
+          settlement."; NSE set up NSDL in 1996. Ch. 6: account-period trades "are not settled immediately but only after a
+          period of about 7 to 14 days from the date of transaction"; NSE's 1999-2000 bad-delivery ratio "0.23%"
+          (Sept 2000: "0.02%"); demat "80.1% of total delivery based settlement in 1999-2000 and 99.1% in September 2000";
+          NSE's account-period table runs to "Day 22" for the pay-out of rectified bad deliveries.
+  [NSE-MP-DEC26] NSE Economic Policy & Research, "Market Pulse" Vol. 8 Issue 12, December 2026 (created 21 Dec 2026;
+          data to Nov 2026). READ (351-page PDF). NSE cash market (CM) average daily turnover Nov 2026 Rs 1,27,562 crore
+          ("Rs 1.3 lakh crore", "five-month high", +22% YoY); Nov 2026 monthly CM turnover "Rs 25.5 lakh crore";
+          "the number of trades executed in the CM segment declined 5.0% MoM to 81.43 crore during November" (trades =
+          (buy trades + sell trades)/2); average trade size Rs 31,330; ADT FY26 Rs 1,05,517 crore, FY27TD (Apr-Nov 2026)
+          Rs 1,25,354 crore; turnover shares Nov 2026: individuals 30.1%, proprietary 32.5%, foreign 15.8%, DIIs 14.0%.
+  [NCL-ABOUT] NSE Clearing Ltd, "About Us" (updated 21 Oct 2026). READ. "Established in 1996 as the first clearing
+          corporation in India to provide settlement guarantee."; "Core Settlement Guarantee Fund of over INR 12000 crores
+          (USD 1.4 billion)"; "clearing an average of 10 crores (100 million) transactions daily with peak reaching up to
+          30 crores (300 million) per day"; "was the first clearing corporation to accelerate cash equities settlement
+          under T+1 settlement cycle"; formerly National Securities Clearing Corporation Ltd (NSCCL); CIN U67120MH1995...
+          (incorporated 1995).
+  [NCL-SGF-NOV26] NSE Clearing, "Contribution to Core SGF" for November 2026 (PDF). READ. Total Rs 13,728.11 crore, of
+          which capital market segment Rs 601.76 crore.
+  [NCL-CM] NSE Clearing, "Equities - Clearing & Settlement" (updated 10 Mar 2026). READ. "A multilateral netting
+          procedure"; obligations "on provisional basis by 09:00 PM on T day and on Final basis by 09:00 AM on T + 1 day";
+          "Currently all settlements are conducted on T+1 basis"; sellers' securities due "on the pay-in day by 10.30
+          a.m."; "the payout is released by NCL directly to the demat accounts of clients by 3.30 p.m."; SEBI circular of
+          "June 5, 2024" mandated payout "credited directly to the client account. This is to protect clients' securities
+          and to ensure that the stock brokers segregate securities of the client or clients so that they are not
+          vulnerable to misuse."; go-live circular CMPT64925 (6 Nov 2024: "Go live 11-Nov-2024"); payout deadline moved to
+          3:30 pm "from existing 1:30 pm" (SEBI, 10 Oct 2024); UPI block: SEBI circular of "June 23, 2023" ("blocked funds
+          in investor's bank account, instead of transferring them upfront to the trading member"); "NSE Clearing Ltd has
+          introduced the said facility from January 1, 2024."; T+0 trades "executed on trading day till 1:30 pm".
+  [SEBI-CC] SEBI, "List of Clearing Corporations" (read 29 Dec 2026). READ. "BSE Clearing Limited. (Formerly known as
+          Indian Clearing Corporation Limited)"; "NSE Clearing Limited".
+  [NSDL-STORY] NSDL, "Our Story" (nsdl.com, last updated 29 Dec 2026). READ. "Established in August 1996"; "the
+          paper-based settlement of trades caused substantial problems like bad delivery and delayed transfer of title";
+          "The enactment of the Depositories Act in August 1996 paved the way"; "NSDL commenced its operations in November
+          1996 and became India's first and leading depository"; "NSDL coined the word 'demat'".
+  [NSDL-STATS] NSDL, "NSDL at a Glance (November 30, 2026)". READ. Client accounts active 4,80,93,972; added in the month
+          5,05,090; "Average number of accounts opened per day since November 1996" 6,274; demat holders in "99.40% of all
+          PIN codes"; demat custody value Rs 583.54 lakh crore (US$ 6,304 billion); Nov 2026 NSE equity settlement (single
+          side) Rs 9,45,532 crore.
+  [NSDL-CAS] NSDL, "Know Your CAS". READ. "NSDL CAS is a single statement of all your investments in the securities
+          market."; "Since it comes from the depository directly, CAS reflects true status of your investments."; monthly
+          if there was a transaction, half-yearly (Sept/March) otherwise.
+  [NSDL-CHARGES] NSDL, "Charges". READ. "While NSDL doesn't directly charge investors, it levies uniform charges on its
+          DPs, who then establish their own fee structures for their clients."
+  [SEBI-FAQ-DEP] SEBI, "Frequently Asked Questions on Depository System" (updated to 21 Dec 2012). READ (PDF). Registered
+          vs beneficial owner: "When physical shares are converted into electronic form, the depository becomes
+          'Registered owner' in the books of the company"; "the depository holds the securities in a fiduciary capacity on
+          behalf of the investors ... Hence, the actual investor is the 'Beneficial Owner' (BO)"; benefits: "Elimination of
+          risks associated with physical certificates such as bad delivery, fake securities, delays, thefts etc."; "No odd
+          lot problem, even one share can be traded".
+  [SEBI-DEMAT-2018] SEBI PR 49/2018, 3 Dec 2018, and PR of 27 Mar 2019 ("Transfer of securities held in physical mode -
+          clarification"). READ. Transfers "shall not be processed unless the securities are held in dematerialized form";
+          in force "from April 1, 2019"; "does not prohibit the investor from holding the shares in physical form".
+  [SEBI-RTA-CHARTER] SEBI circular SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2021/670, 26 Nov 2021, Investor Charter for RTAs.
+          READ (PDF). "Rights of investors: Receive all the benefits/ material information declared by the Company.
+          Actively participate in the AGM / EGM of the company & E-voting events so as to be a part of the decision
+          making of the Company's business resolutions."
+  [BS-DEMAT-NOV26] Business Standard (Kairavi Lukka), "Demat additions in Nov slowest in 6 months despite strong mkt
+          rally", 7 Dec 2026. READ. "The total number of demat accounts in India has now reached 246.52 million as of
+          November 30."; additions 2.57 million in Nov (3.36 million in Oct).
+  [BS-DEMAT-100M] Business Standard (Samie Modak), "New milestone: Demat accounts surpass 100 million for the first
+          time", 5 Sep 2022. READ. 100.5 million in Aug 2022; "India's demat account tally was 40.9 million in March 2020
+          just before the outbreak of Covid-19".
+  [BS-DEMAT-FY22] Business Standard (Sundar Sethuraman), 15 Apr 2022. READ. 89.7 million at FY22 end (CDSL 63M, NSDL
+          26.7M).
+  [BS-DEMAT-15CR] Business Standard (Sunainaa Chadha), 18 Apr 2024. READ. "151 million as of March 2024".
+  [BS-DEMAT-200M] Business Standard (Sundar Sethuraman), 13 Aug 2025. READ. "202.1 million at the end of" July 2025;
+          "this figure does not equate to unique investors ... The count of unique investors is estimated at 120 million."
+  [NSE-PR-FEB26] NSE press release, 12 Feb 2026, "Investor accounts at NSE cross 25 crore (250 million)". READ (PDF).
+          Unique registered investors 12.7 crore on 31 Jan 2026, "having crossed the 12-crore mark on September 22nd,
+          2025"; "NSE's Investor Protection Fund (IPF) has grown by 18.5% YoY to Rs 2,791 crore as of December 31st, 2025."
+  [BT-14CR] Business Today (Basudha Das), "From 4 crore to 14 crore investors...", 19 Dec 2026. READ. "The National Stock
+          Exchange (NSE) crossed 14 crore unique registered investors on December 17, 2026, compared with just four crore in
+          March 2021."; "it took NSE over 25 years to reach four crore investors".
+  [NSE-STT-2026] NSE circular NSE/FATAX/73524 (Circular Ref. 02/2026), 31 Mar 2026. READ (PDF). After the Finance Act
+          2026 (assent 30 Mar 2026), from 1 Apr 2026: delivery purchase of an equity share "0.1 per cent ... (No Change)"
+          payable by purchaser; delivery sale "0.1 per cent (No Change)" payable by seller; only option/futures rates rose.
+  [NSE-TXN-2026] NSE circular NSE/FA/73061, 27 Feb 2026, "Revision in Transaction Charges". READ (PDF). Cash market, from
+          1 Mar 2026: transaction charges "Rs. 306.99 each side" + NSE IPFT contribution "Rs. 0.01 each side" = "Rs. 307 each
+          side" per crore of traded value (before: Rs 297 + Rs 10 = Rs 307).
+  [NSE-LEVIES] NSE page "SEBI Turnover Fees, STT and Other levies" (updated 17 Apr 2026). READ. SEBI turnover fee "0.0001
+          per cent ... (Rs.10 per crore)"; stamp duty on "Transfer of Security other than debenture on delivery basis
+          0.015% Buyer"; "The Finance Act, 2019 (No. 7 of 2019) has introduced amendment in The Indian Stamp Act, 1899 ...
+          with effect from July 1, 2020, being the notified date, stamp duty is levied and collected by Clearing
+          Corporations"; GST on stock brokers' services "18.00%".
+  [BROKER-TARIFFS] Published tariff pages of three large Indian brokers, read 29 Dec 2026 (named only in the sources
+          file, NEVER on screen). READ. Delivery brokerage: Rs 0 at one; "Rs 20 or 0.1% per executed order whichever is
+          lower, minimum Rs 5" at two. DP charge per scrip sold: Rs 15.34 incl. GST (Rs 3.5 CDSL + Rs 9.5 broker + Rs 2.34
+          GST) at one; Rs 3.5 depository + Rs 16.5 broker + GST (= Rs 23.60) at two. CDSL fee Rs 3.5 (Rs 3.25 for women
+          first holders). NSE transaction charge shown as 0.00307% by all three; GST 18% on brokerage + transaction + SEBI
+          charges.
+  [BUDGET-2024] Union Budget 2024-25 speech, 23 Jul 2024 (indiabudget.gov.in PDF). READ. "Short term gains on certain
+          financial assets shall henceforth attract a tax rate of 20 per cent"; long-term gains "12.5 per cent";
+          exemption raised "from Rs 1 lakh to Rs 1.25 lakh per year"; listed assets held "more than a year" are long-term.
+  [BS-BUDGET26] Business Standard (Rahul Goreja), 1 Feb 2026. READ. Budget 2026 "saw no changes to long-term capital gains
+          (LTCG) tax rates"; listed equity "LTCG taxed at 12.5 per cent without indexation after 12 months; gains up to
+          Rs 1.25 lakh exempt".
+  [SEBI-KARVY-2019] SEBI order WTM/AB/SEBI/MIRSD/HO/36/2019 (Ananta Barua, WTM), 29 Nov 2019, on the ex parte ad interim
+          order of 22 Nov 2019 against Karvy Stock Broking Ltd (KSBL). READ (PDF). Interim directions: KSBL "prohibited from
+          taking new clients"; depositories "not to act upon any instruction given by KSBL in pursuance of power of
+          attorney"; per NSE's interim report, in an undisclosed demat account "the securities worth Rs. 2300 crore
+          (approx.) of more than 95,000 clients, were unauthorizedly transferred into this account by KSBL, by misusing the
+          PoA given by its clients. The securities of fully paid clients were also pledged by KSBL to generate funds for its
+          own/group entities use."; "Forensic audit ... is in progress"; SEBI circular of 20 Jun 2019 had required client
+          securities pledged by brokers to be unpledged by 30 Sep 2019.
+  [PTI-KARVY-2019] PTI via Deccan Herald, "Karvy: 90% investors get back securities on Sebi action", 2 Dec 2019. READ.
+          "Of these, 95,000 clients, nearly 83,000 of them have got back their securities"; "nearly 90 per cent".
+  [BS-KARVY-2023] Business Standard (Khushboo Tiwari), 28 Apr 2023. READ. SEBI's final order barred KSBL and its promoter
+          "from accessing the securities market for seven years for diverting client funds worth Rs 1,443 crore"; "penalty
+          of Rs 21 crore for misusing power of attorney (PoA) granted by the clients"; terminals suspended Dec 2019.
+  [SEBI-PLEDGE-2020] SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2020/28, 25 Feb 2020, and SEBI/HO/MIRSD/DOP/CIR/P/2020/143,
+          29 Jul 2020. READ (PDFs). Aim: "mitigates the risk of misappropriation or misuse of client's securities"; client
+          collateral "only by way of 'margin pledge', created in the Depository system"; "title transfer collateral
+          arrangements ... shall be prohibited"; implemented "with effect from August 01, 2020", title-transfer allowed
+          "only upto August 31, 2020".
+  [SEBI-UPSTREAM-2023] SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/84, 8 Jun 2023, and implementation circular
+          30 Jun 2023. READ (PDFs). "no clients' funds shall be retained by SBs/ CMs on End of Day (EoD) basis"; funds
+          upstreamed to clearing corporations as "cash, lien on FDR ... or pledge of units of Mutual Fund Overnight Schemes";
+          in force "from July 01, 2023" (some clauses from 1 Sep 2023).
+  [BS-QSB-2024] Business Standard (Khushboo Tiwari), 11 Nov 2024. READ. SEBI directed qualified stock brokers (QSBs) "to
+          offer either the facility of trading supported by block amount in the cash segment or the 3-in-1 trading account
+          facility"; "The block mechanism for the secondary market has been optional since January 2024"; "The new mandate
+          for QSBs will take effect from February 1, 2025."
+  [NSE-IPF-2024] NSE press release, 13 Aug 2024. READ (PDF). IPF limit raised "from the current amount of Rs. 25 Lakh to
+          Rs. 35 Lakh per investor per claim", for claims against members "declared defaulter or ... expelled".
+  [BS-BSE150] Business Standard (Sachin P Mampatta), "150 years from the Banyan Tree: The story of BSE...", updated 18 Jul
+          2025. READ. Informal beginnings "traced back to the 1850s. A group of around 20-22 stockbrokers began meeting and
+          trading under a banyan tree"; "In 1875, a little more than two dozen brokers formed an association by
+          contributing Rs 1 each" - The Native Share and Stock Brokers' Association; timeline "Jul 9, 1875"; "Mar 14, 1995:
+          Launches on-line trading (BOLT) system"; "Apr 1, 2003: Introduces T+2 settlement"; tower construction began 1973.
+          [BS-BSE140] Business Standard (Sachin P Mampatta), "140 years of BSE: Banyan Tree to BOLT", 9 Jul 2015. READ.
+          Same 1875 founding and "Mar 14, 1995: BSE on-line trading (BOLT) system introduced"; "Mar 22, 1999: CDSL set up";
+          its body text says "banyan tree in the 1840s" and BOLT "in 1997" (internal inconsistency: see LEFT_OUT).
+  [ECB] ECB euro reference rates, 28 Dec 2026. READ. EUR 1 = USD 1.0677 = INR 99.8255 (USD/INR cross DERIVED below).
+  [COMMONS] Wikimedia Commons file and category pages, read 29 Dec 2026. READ* (see PHOTOS).
+  [SECOND] CDSL: founded 1999 (CDSL's own overview, search snippet), incorporated 12 Dec 1997, depository business from
+          15 Jul 1999 (aggregators); NSE trading accounts "28 crore" (Dec 2026, news snippets); CAS timing revised to
+          3:30-3:40 pm from 7 Dec 2026 (broker explainers; NSE's page READ shows 3:30-3:40 now); BSDA demat accounts: no
+          AMC up to Rs 4 lakh holdings, Rs 100 for Rs 4-10 lakh (SEBI circular 28 Jun 2024, via taxguru/search snippets);
+          DDPI (SEBI circular 4 Apr 2022) replacing broad powers of attorney - implementation date unclear.
+"""
+
+from datetime import date
+
+LAKH, CRORE, LAKH_CRORE = 1e5, 1e7, 1e12
+M = 1e6
+
+# ================================================================ 1. the tap and the order book (today)
+SESSION = dict(pre_open=("9:00", "9:15"), pre_open_entry=("9:00", "9:10"), pre_open_match=("9:10", "9:12"),
+               normal=("9:15", "15:30"), closing_auction_fo_stocks=("15:30", "15:40"))   # IST [NSE-PREOPEN] [NSE-CAS]
+PRE_OPEN_NEW_FRAMEWORK_FROM = "7 Sep 2026"      # [SEBI-CAS-2026]
+CAS_FROM = "3 Aug 2026"                         # [SEBI-CAS-2026]; current 3:30-3:40 window [NSE-CAS]; revision date SECOND
+NSE_TRADING_SYSTEM = "NEAT+ (fully automated, screen based, order driven)"          # [NSE-TS]
+MATCHING_RULE = "price-time priority: best price first; at the same price, the earlier order first"  # [NSE-TS] [ISMR-2000]
+MARKET_LOT_DEMAT = 1                            # [NSE-TS] "the market lot of these shares is one"
+ORDER_TYPES = {"limit": "you set the price", "market": "best price obtainable at the time of entering the order"}  # [NSE-TS]
+NSE_SCREEN_TRADING_FROM = 1994                  # [NSE-ABOUT]
+CONTINUOUS_SECONDS = (15 * 60 + 30 - (9 * 60 + 15)) * 60   # 9:15 -> 15:30 = 22,500 s
+
+# NSE cash market, November 2026 [NSE-MP-DEC26]
+NSE_NOV26 = dict(adt_crore=1_27_562, month_turnover_lakh_crore=25.5, trades_crore=81.43, avg_trade_rs=31_330,
+                 adt_fy26_crore=1_05_517, adt_fy27td_crore=1_25_354, adt_nov25_crore=1_04_576,
+                 share_individuals=0.301, share_prop=0.325, share_foreign=0.158, share_dii=0.140)
+NSE_CLEARING_TXNS_PER_DAY = dict(average=10 * CRORE, peak=30 * CRORE)   # all segments [NCL-ABOUT]
+
+# ================================================================ 2. the clearing corporation and settlement
+CLEARING_CORPS = {"NSE": "NSE Clearing Ltd (formerly NSCCL; incorporated 1995, 'established in 1996')",
+                  "BSE": "BSE Clearing Ltd (formerly Indian Clearing Corporation Ltd)"}   # [NCL-ABOUT] [SEBI-CC]
+NOVATION = "the clearing corporation 'stands as counter party for all trades'"           # [ISMR-2000]
+CORE_SGF_NOV26_CRORE = 13_728.11              # NSE Clearing, all segments [NCL-SGF-NOV26]
+CORE_SGF_CM_NOV26_CRORE = 601.76              # capital market segment share [NCL-SGF-NOV26]
+T1_TIMELINE = [  # what happens to one delivery trade (NSE) [NCL-CM]; all times IST
+    ("T, during market hours", "order matched on the exchange (price-time priority)"),
+    ("T, by 9:00 pm", "provisional obligations sent to brokers"),
+    ("T+1, by 9:00 am", "final obligations"),
+    ("T+1, by 10:30 am", "sellers' shares must be in the settlement pool (securities pay-in)"),
+    ("T+1, by 3:30 pm", "shares paid out directly into the buyer's demat account (since Nov 2024)"),
+]
+DIRECT_PAYOUT = dict(sebi_circular="5 Jun 2024", nse_go_live="11 Nov 2024", payout_deadline="3:30 pm (was 1:30 pm)")
+
+# Settlement cycle in India, by date (business days after the trade unless noted)
+SETTLEMENT_INDIA = [  # (from, cycle, days_for_bar, source)
+    ("to 2001 (weekly 'account period')", "about 7 to 14 days from the date of transaction", 14, "[ISMR-2000] [SEBI-RS-2001]"),
+    ("2 Jul 2001 (414 scrips); 31 Dec 2001 (all)", "T+5", 5, "[SEBI-RS-2001]"),
+    ("1 Apr 2002", "T+3", 3, "[SEBI-T3-2002]"),
+    ("1 Apr 2003", "T+2", 2, "[SEBI-T1-2021] [BS-BSE150]"),
+    ("25 Feb 2022 -> 27 Jan 2023 (phased)", "T+1", 1, "[BS-T1-EXPL] [SEBI-T0-2024]"),
+]
+SETTLEMENT_DAYS_BY_YEAR = {2000: 14, 2002: 3, 2003: 2, 2023: 1}   # bar heights; 2000 = upper end of '7 to 14' CALENDAR days
+T1_OPTIONAL_ALLOWED = "1 Jan 2022"            # [SEBI-T1-2021] (circular 7 Sep 2021)
+T1_FIRST_PHASE = "25 Feb 2022"                # bottom 100 stocks [BS-T1-EXPL]
+T1_COMPLETE = date(2023, 1, 27)               # [SEBI-T0-2024] "fully implemented w.e.f. January 27, 2023"
+T1_LAST_BATCH_SHARE = 0.80                    # "80% of the country's equity market" moved on 27 Jan 2023 [BS-T1-2023]
+T0 = dict(beta_from="28 Mar 2024", beta_scrips=25, session="9:15 am - 1:30 pm",
+          top500_from="31 Jan 2025", top500_basis="market cap as on 31 Dec 2024")   # [SEBI-T0-2024] [SEBI-T0-2024b]
+PAPER_TRANSFER_STATUTE_MONTHS = 2             # transfers "took much longer than the two months stipulated" [ISMR-2000]
+BAD_DELIVERY_NSE = {"1999-2000": 0.0023, "Sep 2000": 0.0002}     # ratio to net deliveries [ISMR-2000]
+DEMAT_SHARE_OF_DELIVERY_NSE = {"1999-2000": 0.801, "Sep 2000": 0.991}   # [ISMR-2000]
+US_SETTLEMENT = {"before 1993": "within five business days", 1993: "T+3", 2017: "T+2", "28 May 2024": "T+1"}  # [SEC-2024]
+US_T1 = date(2024, 5, 28)
+CHINA_NOTE = "Bloomberg: India 'the second market after China' to switch to T+1 (Jan 2023)"   # [BS-T1-2023]
+
+# ================================================================ 3. the depository and what you own
+NSDL = dict(established="Aug 1996", operations_from="Nov 1996", depositories_act="Aug 1996",
+            accounts_30nov26=4_80_93_972, added_nov26=5_05_090, per_day_since_1996=6_274,
+            pin_code_coverage=0.994, custody_lakh_crore=583.54)    # [NSDL-STORY] [NSDL-STATS]
+CDSL_FOUNDED = 1999                           # [BS-BSE140] "Mar 22, 1999: CDSL set up"; CDSL's own "1999" SECOND
+DEMAT_ONLY_TRANSFERS_FROM = "1 Apr 2019"      # [SEBI-DEMAT-2018]; holding paper still allowed
+BENEFICIAL_OWNER = ("the depository is the registered owner in the company's books, holding 'in a fiduciary capacity'; "
+                    "you are the 'Beneficial Owner' with all the benefits")                    # [SEBI-FAQ-DEP]
+OWNER_RIGHTS = ("receive all the benefits declared by the company (dividends, bonus, splits)",
+                "take part and vote in the AGM / EGM and e-voting")                           # [SEBI-RTA-CHARTER]
+# Demat accounts in India (NSDL + CDSL), millions of ACCOUNTS (not people)
+DEMAT_ACCOUNTS_M = {"Mar 2020": 40.9, "Mar 2022": 89.7, "Aug 2022": 100.5, "Mar 2024": 151.0,
+                    "Jul 2025": 202.1, "Nov 2026": 246.52}
+DEMAT_SOURCES = {"Mar 2020": "[BS-DEMAT-100M]", "Mar 2022": "[BS-DEMAT-FY22]", "Aug 2022": "[BS-DEMAT-100M]",
+                 "Mar 2024": "[BS-DEMAT-15CR]", "Jul 2025": "[BS-DEMAT-200M]", "Nov 2026": "[BS-DEMAT-NOV26]"}
+DEMAT_ACCOUNTS_DEC_1996 = 0                   # NSDL began operations in Nov 1996 [NSDL-STORY]
+# Unique registered investors at NSE (PEOPLE by PAN), crore
+NSE_UNIQUE_INVESTORS_CRORE = {"Mar 2021": 4, "22 Sep 2025": 12, "31 Jan 2026": 12.7, "Apr 2026": 13, "17 Dec 2026": 14}
+NSE_YEARS_TO_4_CRORE = 25                     # "over 25 years" [BT-14CR]
+
+# ================================================================ 4. the contract note (one Rs 10,000 delivery buy, sold later at Rs 10,000)
+TRADE_VALUE = 10_000
+STT_DELIVERY = 0.001                          # 0.1% buy AND 0.1% sell, unchanged from 1 Apr 2026 [NSE-STT-2026]
+NSE_TXN_PER_CRORE = 306.99                    # each side, from 1 Mar 2026 [NSE-TXN-2026]
+NSE_IPFT_PER_CRORE = 0.01                     # each side [NSE-TXN-2026]
+SEBI_FEE_PER_CRORE = 10                       # [NSE-LEVIES]
+STAMP_DELIVERY_BUY = 0.00015                  # 0.015% buyer only, from 1 Jul 2020 [NSE-LEVIES]
+GST = 0.18                                    # on brokerage + exchange + SEBI charges (and on DP charges) [NSE-LEVIES] [BROKER-TARIFFS]
+STAMP_DUTY_FROM = "1 Jul 2020"
+DP_FEE_DEPOSITORY = 3.5                       # CDSL per debit (Rs 3.25 for women first holders) [BROKER-TARIFFS]
+SCENARIOS = {   # brokers NEVER named on screen; both observed on large brokers' tariffs, 29 Dec 2026 [BROKER-TARIFFS]
+    "A: zero delivery brokerage": dict(brokerage=lambda v: 0.0, dp_incl_gst=15.34),
+    "B: Rs 20 or 0.1% (min Rs 5) per order": dict(brokerage=lambda v: max(5.0, min(20.0, 0.001 * v)),
+                                                  dp_incl_gst=round((3.5 + 16.5) * 1.18, 2)),
+}
+
+
+def contract_note(value, brokerage_fn, dp_incl_gst):
+    """Line items for one delivery buy and one delivery sell of `value` rupees on NSE (no rounding)."""
+    out = {}
+    for side in ("buy", "sell"):
+        b = brokerage_fn(value)
+        txn = (NSE_TXN_PER_CRORE + NSE_IPFT_PER_CRORE) / CRORE * value
+        sebi = SEBI_FEE_PER_CRORE / CRORE * value
+        lines = dict(brokerage=b, stt=STT_DELIVERY * value, exchange=txn, sebi=sebi,
+                     stamp=STAMP_DELIVERY_BUY * value if side == "buy" else 0.0,
+                     gst=GST * (b + txn + sebi),
+                     dp=dp_incl_gst if side == "sell" else 0.0)
+        lines["total"] = sum(lines.values())
+        out[side] = lines
+    out["round_trip"] = out["buy"]["total"] + out["sell"]["total"]
+    return out
+
+
+NOTE = {k: contract_note(TRADE_VALUE, s["brokerage"], s["dp_incl_gst"]) for k, s in SCENARIOS.items()}
+NOTE_A, NOTE_B = NOTE["A: zero delivery brokerage"], NOTE["B: Rs 20 or 0.1% (min Rs 5) per order"]
+
+# Capital gains on listed equity (context only, one line) [BUDGET-2024] [BS-BUDGET26]
+CGT = dict(stcg=0.20, stcg_before=0.15, ltcg=0.125, ltcg_before=0.10, exemption=1.25 * LAKH, exemption_before=1 * LAKH,
+           long_term_after_months=12, announced="23 Jul 2024", unchanged_in="Budget 2026 (1 Feb 2026)")
+
+# ================================================================ 5. then: BSE, open outcry, paper
+BSE = dict(banyan_tree="1850s (BS 2025; BS 2015 body text says 1840s)", brokers_under_tree="around 20-22",
+           association="The Native Share and Stock Brokers' Association", founded=date(1875, 7, 9),
+           founders_fee_rs=1, bolt=date(1995, 3, 14), tower_construction_began=1973)   # [BS-BSE150] [BS-BSE140]
+OPEN_OUTCRY_QUOTE = ("Before NSE was set up, the trading on stock exchanges in India used to take place through open outcry "
+                     "without use of information technology for immediate matching or recording of trades.")  # [ISMR-2000]
+PAPER_QUOTE = ("Theft, forgery, mutilation of certificates and other irregularities were rampant.")            # [ISMR-2000]
+NSDL_PAPER_QUOTE = "the paper-based settlement of trades caused substantial problems like bad delivery and delayed transfer of title"  # [NSDL-STORY]
+
+# ================================================================ 6. protections and their limits
+KARVY = dict(interim_order=date(2019, 11, 22), order_on_representations=date(2019, 11, 29),
+             securities_crore=2_300, clients=95_000, got_back=83_000,        # [SEBI-KARVY-2019] [PTI-KARVY-2019]
+             final_order=date(2023, 4, 28), ban_years=7, penalty_crore=21, diverted_crore=1_443)   # [BS-KARVY-2023]
+REFORMS = [  # dated, as SEBI / NSE Clearing put them
+    ("20 Jun 2019", "brokers must unpledge client securities by 30 Sep 2019 (SEBI circular cited in the Karvy order)"),
+    ("1 Aug 2020 (title transfer ended 31 Aug 2020)", "collateral only as a 'margin pledge' inside your own demat account"),
+    ("1 Jul 2023", "no client money may stay with brokers overnight: upstreamed to clearing corporations"),
+    ("1 Jan 2024", "UPI block: money stays blocked in your bank account until settlement (optional)"),
+    ("11 Nov 2024", "bought shares paid out directly to the client's demat account, not via the broker's pool"),
+    ("1 Feb 2025", "large brokers (QSBs) must offer the UPI-block or 3-in-1 facility"),
+]
+NSE_IPF = dict(limit_per_claim=35 * LAKH, limit_before=25 * LAKH, from_date="13 Aug 2024",
+               corpus_crore=2_791, corpus_date="31 Dec 2025")             # [NSE-IPF-2024] [NSE-PR-FEB26]
+
+# ================================================================ dated conversion (only for 2026 figures)
+ECB = dict(date="28 Dec 2026", usd=1.0677, inr=99.8255)                    # [ECB]
+USD_INR = ECB["inr"] / ECB["usd"]                                          # cross rate ≈ 93.50
+
+# ================================================================ derived values (computed, then asserted)
+CRORE_ACCOUNTS = DEMAT_ACCOUNTS_M["Nov 2026"] * M / CRORE                  # 24.65 crore
+demat_mult_2020_2026 = DEMAT_ACCOUNTS_M["Nov 2026"] / DEMAT_ACCOUNTS_M["Mar 2020"]      # ≈ 6.0x
+cdsl_accounts_nov26 = DEMAT_ACCOUNTS_M["Nov 2026"] * M - NSDL["accounts_30nov26"]        # ≈ 198.4M (mixed sources)
+cdsl_share_nov26 = cdsl_accounts_nov26 / (DEMAT_ACCOUNTS_M["Nov 2026"] * M)              # ≈ 80%
+accounts_per_investor = (DEMAT_ACCOUNTS_M["Nov 2026"] * M / CRORE) / NSE_UNIQUE_INVESTORS_CRORE["17 Dec 2026"]  # ≈ 1.76
+investor_mult_2021_2026 = NSE_UNIQUE_INVESTORS_CRORE["17 Dec 2026"] / NSE_UNIQUE_INVESTORS_CRORE["Mar 2021"]   # 3.5x
+nov26_trading_days = NSE_NOV26["month_turnover_lakh_crore"] * LAKH_CRORE / (NSE_NOV26["adt_crore"] * CRORE)   # ≈ 20
+trades_per_day = NSE_NOV26["trades_crore"] * CRORE / round(nov26_trading_days)          # ≈ 4.07 crore
+trades_per_second = trades_per_day / CONTINUOUS_SECONDS                                  # ≈ 1,800 (average, 9:15-15:30)
+ats_check = NSE_NOV26["month_turnover_lakh_crore"] * LAKH_CRORE / (NSE_NOV26["trades_crore"] * CRORE)  # ≈ Rs 31,300
+adt_usd = NSE_NOV26["adt_crore"] * CRORE / USD_INR                         # ≈ $13.6B a day (ECB cross, 28 Dec 2026)
+adt_yoy = NSE_NOV26["adt_crore"] / NSE_NOV26["adt_nov25_crore"] - 1      # +22%
+order_vs_avg_trade = TRADE_VALUE / NSE_NOV26["avg_trade_rs"]               # our order ≈ a third of an average trade
+t1_ahead_of_us_days = (US_T1 - T1_COMPLETE).days                           # 487 days ≈ 16 months
+t1_years_since_t2 = 2023 - 2003                                            # 20 years on T+2
+settle_then_now = SETTLEMENT_INDIA[0][2] / SETTLEMENT_INDIA[-1][2]         # 14 -> 1 (calendar vs business: label!)
+years_bse = 2026 - BSE["founded"].year                                     # 151
+years_bolt_to_t1 = T1_COMPLETE.year - BSE["bolt"].year                     # 28
+a_buy, a_sell, a_rt = NOTE_A["buy"]["total"], NOTE_A["sell"]["total"], NOTE_A["round_trip"]
+b_buy, b_sell, b_rt = NOTE_B["buy"]["total"], NOTE_B["sell"]["total"], NOTE_B["round_trip"]
+a_rt_pct, b_rt_pct = a_rt / TRADE_VALUE, b_rt / TRADE_VALUE                # ≈ 0.38% / 0.69%
+stt_round_trip = NOTE_A["buy"]["stt"] + NOTE_A["sell"]["stt"]             # Rs 20
+stt_share_a = stt_round_trip / a_rt                                        # ≈ 53% of scenario A's bill
+dp_share_a = NOTE_A["sell"]["dp"] / a_rt                                   # ≈ 41%
+exchange_plus_sebi_rt = 2 * (NOTE_A["buy"]["exchange"] + NOTE_A["buy"]["sebi"])   # ≈ Rs 0.63 round trip
+breakeven_rise_a = a_rt_pct                                                # price must rise ≈ 0.38% just to cover costs
+dp_pct_on_1000_sale = NOTE_A["sell"]["dp"] / 1_000                         # flat DP fee on a Rs 1,000 sale ≈ 1.5%
+FREQ_ROUND_TRIPS_PER_YEAR = 48                                             # ASSUMPTION: 4 round trips a month (illustration)
+freq_cost_a = FREQ_ROUND_TRIPS_PER_YEAR * a_rt                             # ≈ Rs 1,804 a year on the same Rs 10,000
+freq_cost_share = freq_cost_a / TRADE_VALUE                                # ≈ 18%
+ltcg_example_gain = 2 * LAKH                                               # ILLUSTRATION ONLY: Rs 2 lakh long-term gain in a year
+ltcg_example_tax = (ltcg_example_gain - CGT["exemption"]) * CGT["ltcg"]    # Rs 9,375 (before any cess/surcharge)
+sgf_vs_cm = CORE_SGF_CM_NOV26_CRORE / CORE_SGF_NOV26_CRORE                 # CM segment ≈ 4.4% of Core SGF
+karvy_got_back_share = KARVY["got_back"] / KARVY["clients"]                # ≈ 87% ("nearly 90 per cent")
+ipf_raise = NSE_IPF["limit_per_claim"] / NSE_IPF["limit_before"] - 1      # +40%
+
+# true-scale pictures for the designer (exact values; ratio says whether one linear frame works)
+TRUE_SCALE = {
+    "HOOK: settlement then vs now (shrinking timeline)": dict(
+        points=[(s[0], s[1], s[2]) for s in SETTLEMENT_INDIA], linear_ok=True,
+        note="bars of 14 / 5 / 3 / 2 / 1; LABEL the first bar 'about 7-14 days (2000)' - calendar days, the rest business "
+             "days; optional ghost bar 'paper transfer: often more than 2 months' (no number on it)"),
+    "The order's path (one map, times)": dict(
+        steps=["app (your SEBI-registered broker)", "NSE order book (price-time priority)",
+               "NSE Clearing (counterparty to both sides)", "depository (NSDL / CDSL)", "your demat account"],
+        times=T1_TIMELINE, linear_ok=True, note="the matching step has NO published time: show it as 'matched', not ms"),
+    "Contract note: Rs 10,000 vs the round-trip bill (scenario A)": dict(
+        a=TRADE_VALUE, b=a_rt, ratio=a_rt / TRADE_VALUE, linear_ok=False,
+        note="0.38%: on a 1,000 px bar the bill is ~4 px - draw the full bar, then ZOOM into a 'magnified' strip where the "
+             "Rs 37.59 splits into STT 20.00, DP 15.34, stamp 1.50, exchange+SEBI 0.63, GST 0.11"),
+    "Same bill, line by line (scenario A vs B)": dict(a=NOTE_A, b=NOTE_B, linear_ok=True,
+        note="two stacked bars, Rs: A 37.59 vs B 69.45; the STT block (Rs 20) is identical in both"),
+    "Demat accounts, millions (accounts, not people)": dict(points=DEMAT_ACCOUNTS_M, start=("Nov 1996", 0),
+        linear_ok=True, note="40.9 (Mar 2020) -> 246.52 (Nov 2026) = 6x; add NSE's 14 crore unique investors as a second, "
+                             "lighter bar so viewers see accounts > people"),
+    "NSE investors: 4 crore took 25+ years; the next 10 crore took ~6": dict(points=NSE_UNIQUE_INVESTORS_CRORE,
+        linear_ok=True, note="Mar 2021 -> 17 Dec 2026"),
+    "One trading day at NSE (Nov 2026 average)": dict(trades_per_day=trades_per_day, adt_rs=NSE_NOV26["adt_crore"] * CRORE,
+        linear_ok=True, note="~4 crore trades and ~Rs 1.28 lakh crore a day; ~1,800 trades a second on average"),
+}
+
+# ================================================================ asserts: sources agree with each other
+assert abs(nov26_trading_days - 20) < 0.05                                 # 25.5 lakh crore / 1,27,562 crore = 20 days
+assert abs(ats_check / NSE_NOV26["avg_trade_rs"] - 1) < 0.01             # turnover / trades matches NSE's average trade size
+assert abs(sum(v for k, v in NOTE_A["buy"].items() if k != "total") - a_buy) < 1e-9
+assert NOTE_A["buy"]["stt"] == NOTE_A["sell"]["stt"] == 10.0 and NOTE_A["sell"]["stamp"] == 0
+assert NSE_TXN_PER_CRORE + NSE_IPFT_PER_CRORE == 307                      # [NSE-TXN-2026] total outflow unchanged
+assert abs((NSE_TXN_PER_CRORE + NSE_IPFT_PER_CRORE) / CRORE - 0.0000307) < 1e-12   # = 0.00307% shown by brokers
+assert SCENARIOS["B: Rs 20 or 0.1% (min Rs 5) per order"]["brokerage"](TRADE_VALUE) == 10.0   # 0.1% of 10,000 < Rs 20
+assert SCENARIOS["B: Rs 20 or 0.1% (min Rs 5) per order"]["dp_incl_gst"] == 23.60
+assert abs(15.34 - (3.5 + 9.5) * 1.18) < 0.001                            # broker A's DP fee incl. GST checks out
+assert T1_COMPLETE == date(2023, 1, 27) and US_T1 == date(2024, 5, 28)
+assert DEMAT_ACCOUNTS_M["Aug 2022"] > 100 > DEMAT_ACCOUNTS_M["Mar 2022"]
+assert list(DEMAT_ACCOUNTS_M.values()) == sorted(DEMAT_ACCOUNTS_M.values())
+assert 0.79 < cdsl_share_nov26 < 0.81                                     # consistent with CDSL ≈ 80% of accounts
+assert [s[2] for s in SETTLEMENT_INDIA] == [14, 5, 3, 2, 1]
+assert KARVY["got_back"] < KARVY["clients"] and KARVY["final_order"].year - KARVY["interim_order"].year == 4
+
+# ================================================================ asserts: what a narrator may say (fixes the rounding)
+assert SESSION["pre_open"] == ("9:00", "9:15") and SESSION["normal"] == ("9:15", "15:30")   # "nine fifteen to three thirty"
+assert CONTINUOUS_SECONDS == 22_500
+assert round(NSE_NOV26["adt_crore"] / 1e5, 2) == 1.28                    # "about 1.28 lakh crore rupees a day" (Nov 2026)
+assert 4.0e7 < trades_per_day < 4.1e7                                     # "about four crore trades a day"
+assert 1_790 < trades_per_second < 1_820                                  # "about 1,800 trades every second, on average"
+assert round(adt_usd / 1e9, 1) == 13.6                                    # "about $13.6 billion a day" (ECB cross 28 Dec 2026)
+assert round(adt_yoy * 100) == 22
+assert 0.31 < order_vs_avg_trade < 0.33                                   # "about a third of the average trade"
+assert round(CRORE_ACCOUNTS, 2) == 24.65                                  # "24.65 crore demat accounts" / "almost 25 crore"
+assert round(demat_mult_2020_2026) == 6 and demat_mult_2020_2026 > 6      # "six times since March 2020"
+assert investor_mult_2021_2026 == 3.5                                     # NSE investors 4 crore -> 14 crore
+assert 1.7 < accounts_per_investor < 1.8                                  # accounts outnumber investors (mixed sources: words only)
+assert t1_ahead_of_us_days == 487 and 15 < t1_ahead_of_us_days / 30.44 < 16.1   # "about 16 months before the US"
+assert t1_years_since_t2 == 20                                            # "twenty years on T+2"
+assert years_bse == 151 and BSE["founded"] == date(1875, 7, 9)            # "founded in 1875"
+assert years_bolt_to_t1 == 28
+assert round(a_buy, 2) == 11.87 and round(a_sell, 2) == 25.71 and round(a_rt, 2) == 37.59   # scenario A
+assert round(b_buy, 2) == 23.67 and round(b_sell, 2) == 45.77 and round(b_rt, 2) == 69.45   # scenario B
+assert 0.0037 < a_rt_pct < 0.0038 and 0.0069 < b_rt_pct < 0.0070          # "under 0.4%" / "about 0.7%"
+assert stt_round_trip == 20.0 and 0.53 < stt_share_a < 0.54               # "Rs 20 of it is one tax: STT" / "more than half"
+assert 0.40 < dp_share_a < 0.41
+assert round(exchange_plus_sebi_rt, 2) == 0.63                            # "the exchange and SEBI together: 63 paise"
+assert round(NOTE_A["buy"]["stamp"], 2) == 1.50                           # "Rs 1.50 stamp duty, on the buy only"
+assert round(NOTE_A["buy"]["gst"] + NOTE_A["sell"]["gst"], 2) == 0.11       # "GST: 11 paise" (zero-brokerage case)
+assert round(dp_pct_on_1000_sale * 100, 1) == 1.5                         # flat DP fee = 1.5% of a Rs 1,000 sale
+assert 1_800 < freq_cost_a < 1_810 and round(freq_cost_share * 100) == 18 # "four round trips a month: about Rs 1,800 a year"
+assert ltcg_example_tax == 9_375                                          # illustration only, never a recommendation
+assert round(CORE_SGF_NOV26_CRORE) == 13_728 and CORE_SGF_NOV26_CRORE > 12_000   # "over 13,700 crore" (Nov 2026)
+assert NSE_IPF["limit_per_claim"] == 35 * LAKH and round(ipf_raise * 100) == 40
+assert KARVY["securities_crore"] == 2_300 and KARVY["clients"] == 95_000  # "about 2,300 crore, more than 95,000 clients"
+assert 0.85 < karvy_got_back_share < 0.9                                  # "nearly 83,000 of them" / "nearly 90%" (PTI)
+assert CGT["stcg"] == 0.20 and CGT["ltcg"] == 0.125 and CGT["exemption"] == 125_000
+
+# ================================================================ title (owner brief: <= 60 chars, searchable phrase first)
+TITLE_IDEA = "What Happens When You Buy a Share in India? Who Holds It?"
+TITLE_ALTERNATES = ["What Happens When You Buy a Share in India: Tap to Demat",
+                    "Buying a Share in India: Who Holds It, and What It Costs",
+                    "What Happens When You Buy a Share in India? 14 Days to 1"]
+assert all(len(t) <= 60 for t in [TITLE_IDEA] + TITLE_ALTERNATES)
+assert all(("Buy a Share in India" in t) or t.startswith("Buying a Share in India") for t in [TITLE_IDEA] + TITLE_ALTERNATES)
+
+LATEST = dict(demat="246.52 million demat accounts on 30 Nov 2026 (Business Standard, 7 Dec 2026); NSDL alone 4,80,93,972",
+              investors="NSE: 14 crore unique registered investors on 17 Dec 2026 (Business Today, 19 Dec 2026)",
+              nse="NSE cash market Nov 2026: ADT Rs 1,27,562 crore; 81.43 crore trades in the month (Market Pulse, Dec 2026)",
+              sgf="NSE Clearing Core SGF Rs 13,728.11 crore (Nov 2026)",
+              charges="STT 0.1% each side (unchanged 1 Apr 2026); NSE Rs 307/crore each side (1 Mar 2026); stamp 0.015% buy")
+
+TIME_SENSITIVE = {
+    "charges": "NSE transaction charge Rs 306.99 + IPFT 0.01 per crore from 1 Mar 2026; BSE revises its cash charges from 1 "
+               "Jan 2027 (not used here). Re-check NSE's latest FA circular on the voice day.",
+    "demat": "Dec 2026 demat totals (due early Jan 2027) may be out before the voice day; if used, read the source and keep "
+             "the date on screen.",
+    "closing auction": "CAS times changed in 2026 (3:15-3:35 from 3 Aug; 3:30-3:40 now per NSE's page). The film needs only "
+                       "'9:15 to 3:30'; mention the auction in one line at most.",
+    "T+0": "Optional T+0 exists (top 500 scrips, phased from 31 Jan 2025) but its usage is not sourced here: say 'optional', "
+           "never 'popular' or 'widely used'.",
+    "rates": "USD/INR 93.50 is the ECB cross rate of 28 Dec 2026; convert only 2026 figures, with the date on screen.",
+}
+
+LEFT_OUT = """
+- Matching speed ("microseconds", "milliseconds") and NSE's daily ORDER count: no NSE-published figure found today (NSE's
+  live 'No. of Orders' widget is not a citable dated figure). BSE's 2015 claim ("half a million orders in a second", BS
+  2015) is old and second-hand. Show the match as instant-looking but say no number.
+- "India was the FIRST major market on T+1": NOT SAID. Bloomberg (Jan 2023): "the second market after China"; China's
+  regime is partly different (aggregator notes). Say "one of the first, ahead of the US by about 16 months", or quote
+  Bloomberg with its date.
+- Demat accounts in 2012 ("crossed 20 million", BS 30 May 2012): the article's own split (NSDL 10.21M + CDSL "nearly 8
+  million") does not add up to 20M. Dropped from the chart.
+- NSDL's "Number of certificates eliminated (Approx.) (in Crore) 13,233": unit/meaning unclear; not used.
+- Demat accounts vs investors: 24.65 crore ACCOUNTS (depositories) vs 14 crore unique investors (NSE, by PAN). Never call
+  accounts "investors" or "Indians who own shares".
+- CDSL's exact start dates (incorporated 12 Dec 1997; operations 15 Jul 1999): aggregators only. Say "1999".
+- BSE: banyan-tree decade differs (BS 2025: "1850s"; BS 2015 body: "1840s") - say "in the mid-1800s, under a banyan
+  tree, BSE says its brokers began" only with "as BSE tells it"; BOLT: both BS timelines say 14 Mar 1995, the 2015 body
+  text says 1997 - use 1995. The Rs 1 subscriptions, Petit's 25 shares and later chairmen: colourful, not needed.
+- 1992 securities scam, badla, named brokers or speculators of any era: out (people + allegations; not needed).
+- Karvy: the promoter's name, the group companies' business and the lenders' dispute (SAT) are left out; only SEBI's
+  interim findings (2019, prima facie, "per NSE's interim report") and the final order (2023, as reported by BS).
+- DDPI (SEBI circular 4 Apr 2022, replaced broad powers of attorney): implementation date not confirmed today. Optional
+  one-word mention at most.
+- Full-service brokers' percentage brokerage and SEBI's brokerage ceiling: not verified today. The film shows only the
+  two observed tariffs (Rs 0; Rs 20 or 0.1%) and says "brokerage varies; check yours".
+- Annual maintenance charges (AMC) and BSDA slabs: SECOND (SEBI circular 28 Jun 2024 via taxguru). Optional, words only.
+- T+0 usage statistics, closing-auction disputes, F&O (STT on futures/options rose 1 Apr 2026): out of scope.
+- NSE Clearing's SGF in 2000 ("over Rs. 2,339 crore", ISMR 2000) vs Core SGF 2026 (Rs 13,728 crore): different fund
+  rules - no then/now comparison.
+- The NSE press release's political sentence (credit to a political leader) and any government credit: out (no politics).
+- Any company used as "what one share is": none chosen. If the script needs a slice, it must use a shares-outstanding
+  figure from a filing read on build day, labelled with its date (100_buying_a_share already used Apple).
+- Holiday-specific examples (e.g. a trade before 26 Jan 2027): NSE's 2027 holiday list not read. Use "Monday -> Tuesday,
+  if neither is a holiday".
+"""
+
+CARE = """
+BROKERS AND APPS. None named, shown, or implied as better or worse (no logos, no app screenshots with brands). Tariffs are
+  "Scenario A / B, as published by large brokers on 29 Dec 2026". Never "cheapest", "best", "avoid". Zero brokerage is not
+  zero cost; a fee is not a scandal.
+REGULATORS' FINDINGS. Karvy only as SEBI found or ordered, attributed and dated: "In November 2019, SEBI's interim order
+  said Karvy Stock Broking had moved about Rs 2,300 crore of securities of more than 95,000 clients into an undisclosed
+  account, misusing powers of attorney (per NSE's interim report)." Then: "In April 2023, SEBI's final order barred the
+  broker and its promoter for seven years and fined them Rs 21 crore (Business Standard)." No promoter name, no mockery,
+  no new allegations, no "fraud" as a label beyond SEBI's words ("misuse", "unauthorisedly transferred").
+NO FEAR-MONGERING. The Karvy chapter ends on what changed (pledge system 2020, funds upstreamed 2023, direct payout 2024,
+  UPI block) and on what still matters (check your CAS). Do not imply that brokers in general misuse money.
+NO ADVICE. No security, broker or app recommended; no "buy now"; no return promised. On screen: "For education only. Not
+  investment advice." The Rs 10,000 trade and the "4 round trips a month" are arithmetic illustrations, not strategies.
+  Capital-gains tax: one dated line, no tax advice ("rates as announced 23 Jul 2024; check your own situation").
+SETTLEMENT SAFETY IS NOT INVESTMENT SAFETY. Say it plainly: the clearing corporation guarantees that the trade settles; it
+  does not protect the price. The IPF (Rs 35 lakh per claim) covers claims against a defaulting broker, not market losses.
+WORDING OF OWNERSHIP. "You are the beneficial owner; the depository holds the shares in your demat account, in your name"
+  (SEBI FAQ). Do not say "the company knows your name" or "the broker never touches your shares" (brokers' pool accounts
+  still exist for some cases, per NSE Clearing). Say "since November 2024, bought shares are paid out directly to your
+  demat account".
+NUMBERS WITH DATES. Every count (demat, investors, trades, SGF) carries its date on screen. Accounts are not people.
+POLITICS. None: no ministers, no parties, no credit to governments; budgets only as "Union Budget, 23 Jul 2024".
+"""
+
+STORY = """
+Hook + six chapters, ~1,300-1,600 words, facts only from this file. One Rs 10,000 order, followed from tap to demat.
+
+HOOK (<= 45 s). Frame 0, true scale: a long bar "ABOUT 7-14 DAYS (2000)" beside a stub "T+1 (TODAY)". In 2000, NSE's own
+review said a trade here settled "about 7 to 14 days" after it was made, and "in many cases" a paper transfer "took much
+longer than the two months stipulated in the statutes"; today the shares land in your demat account the next business day, by 3:30 pm. Then the
+second contrast: one tap - and at least four institutions touch the trade (broker, exchange, clearing corporation,
+depository). Promise: follow one Rs 10,000 order through all of them, see every rupee of the bill, and find out who
+actually holds your share. OPEN LOOP A: "Your app shows the share. But is it holding it?" (pays ch. 4). OPEN LOOP B:
+"There is a bill of about Rs 38 hidden in this trade - more than half of it is one tax." (pays ch. 5). OPEN LOOP C: "And
+in 2019, one broker moved its clients' shares into its own account. What stops that now?" (pays ch. 6).
+
+1. THE TAP (9:00-9:15 am). Your app = a SEBI-registered stockbroker. Two order types in plain words: limit (you set the
+   price) vs market (best price available now) - NSE's own definitions. Pre-open 9:00-9:15 (orders collected, one opening
+   price found), normal market 9:15 am-3:30 pm. Then (1994): NSE brings screen trading; before it, "open outcry" in a
+   trading hall (ISMR 2000 quote). Loop: "Your order is now one line in a very long book."
+
+2. THE BOOK (the exchange). NSE's NEAT+ book: every order "time-stamped on receipt"; best price first, then earliest
+   first; the buyer and seller never learn each other's names (anonymous). Scale, Nov 2026: about 4 crore trades a day,
+   about Rs 1.28 lakh crore changing hands a day (~$13.6B), ~1,800 trades a second on average; our Rs 10,000 is about a
+   third of an average trade. Then: BSE's story as BSE tells it - brokers under a banyan tree, an association in 1875,
+   screens (BOLT) on 14 Mar 1995. Loop: "Matched. But you have not paid, and the seller has not delivered."
+
+3. THE MIDDLE (the clearing corporation, T to T+1). NSE Clearing becomes the buyer to every seller and the seller to
+   every buyer ("stands as counter party for all trades", NSE 2000) - so a broker's failure does not break your trade. A
+   Core Settlement Guarantee Fund of Rs 13,728 crore (Nov 2026). The overnight clock: obligations by 9 pm, final by 9 am,
+   sellers' shares in by 10:30 am, payout to your demat by 3:30 pm. The shrinking timeline: account period (7-14 days) ->
+   T+5 (2001) -> T+3 (2002) -> T+2 (2003) -> T+1 (27 Jan 2023), about 16 months before the US (28 May 2024); optional
+   same-day T+0 since 28 Mar 2024. Loop: "So where, exactly, does the share go at 3:30?"
+
+4. THE VAULT (the depository) - pays LOOP A. NSDL (operations from Nov 1996; it "coined the word 'demat'") and CDSL
+   (1999). Paper's problems in the regulators' words: bad delivery, fake securities, theft, forgery; transfers only in
+   demat since 1 Apr 2019. The answer: the depository holds the share in a fiduciary capacity; YOU are the beneficial
+   owner; the app is a window. What one share gives you: a slice of the company, its declared benefits (dividends), a vote
+   at the AGM (SEBI's investor charter). Check it yourself: the depository's CAS "reflects true status of your
+   investments". Scale: 4.09 crore demat accounts (Mar 2020) -> 24.65 crore (30 Nov 2026), six times; NSE's unique
+   investors 4 crore (Mar 2021) -> 14 crore (17 Dec 2026) - accounts are not people. Loop: "Now the bill."
+
+5. THE BILL (the contract note) - pays LOOP B. Rs 10,000 bought, later sold at Rs 10,000, zero-brokerage scenario: STT
+   Rs 10 + Rs 10, stamp duty Rs 1.50 (buy only), exchange + SEBI 63 paise, GST 11 paise, DP charge Rs 15.34 on the sell:
+   about Rs 37.59, under 0.4%; STT alone is more than half. With Rs 20-or-0.1% brokerage: about Rs 69.45 (~0.7%). True-
+   scale bar: Rs 10,000 vs a 4-pixel sliver, then a magnifier. Why it matters: the DP fee is flat (1.5% of a Rs 1,000
+   sale); four round trips a month on the same Rs 10,000 would cost ~Rs 1,800 a year (illustration). Taxes, one line:
+   STCG 20%, LTCG 12.5% above Rs 1.25 lakh a year (as announced 23 Jul 2024, unchanged in Budget 2026). Loop: "The system
+   is cheap and fast. Is it safe?"
+
+6. THE NET, AND ITS HOLES - pays LOOP C. Karvy (as SEBI found, Nov 2019): about Rs 2,300 crore of securities of more than
+   95,000 clients moved to an undisclosed account by misusing powers of attorney; by 2 Dec 2019 nearly 83,000 of them had
+   their shares back (PTI); final order 2023: seven-year ban, Rs 21 crore penalty. What changed: margin pledges inside your
+   own account (Aug-Sep 2020), no client money with brokers overnight (Jul 2023), UPI block (Jan 2024), payout straight to
+   your demat (Nov 2024), NSE's IPF up to Rs 35 lakh per claim against a defaulting broker. THE LIMIT: none of this
+   protects the price - the system guarantees settlement, not your return.
+   LESSONS (usable, balanced): (1) read your contract note; (2) costs and taxes add up when you trade often; (3) check your
+   holdings at the depository (CAS), not only in the app; (4) limit vs market orders - know which you placed; (5)
+   settlement safety is not investment safety; past returns don't predict future ones. End: pull back to the whole map -
+   app, book, clearing, vault, your account - and the two timeline bars again: 7-14 days then, one business day now.
+"""
+
+PHOTOS = """
+Freely licensed leads only (CC BY, CC BY-SA, CC0, public domain). Nothing was downloaded (brief). tools/fetch_photo.py
+accepts only CC BY / CC0 / PDM: CC BY-SA files need the film agent's care (credit + same licence for the photo itself) or
+a non-SA alternative. Openverse answered 429 today: run tools/fetch_photo.py searches on build day.
+ALREADY IN THE REPO (credited, reusable):
+- assets/photos/bse_building_mumbai.jpg - "Bombay Stock Exchange", Niyantha, CC BY 2.0,
+  https://www.flickr.com/photos/10038095@N02/2134853158
+- assets/photos/dalal_street_mumbai.jpg - "Dalal Street", Niyantha, CC BY 2.0, https://www.flickr.com/photos/10038095@N02/2134072765
+- Generic (no brand visible? CHECK): social_apps_phone_screen.jpg (homegets.com, CC BY 2.0), stock_screens_tokyo_board.jpg
+  (Dick Thomas Johnson, CC BY 2.0 - Tokyo, label it so or skip), nyse_trading_floor_gotfryd.jpg (Library of Congress, CC0 -
+  a US floor: only as "a trading floor, New York", never as India), sec_headquarters_washington.jpg (PD; US comparison).
+COMMONS LEADS (file pages read 29 Dec 2026):
+- BSE tower: https://commons.wikimedia.org/wiki/File:Bombay_stock_exchange_market.jpg - Jishnu12684, CC0 1.0, 22 Jun 2025,
+  3072x4080 ("View of bombay stock exchange") - CC0: usable with fetch_photo's rules; check it is the exterior.
+- BSE tower: https://commons.wikimedia.org/wiki/File:Phiroze_Jeejeebhoy_Towers_(Bombay_Stock_Exchange).jpg - Appaiah
+  (Flickr 90025943@N00, https://www.flickr.com/photos/90025943@N00/1165797117), CC BY-SA 2.0, 14 Aug 2007, 1024x768.
+- BSE tower: https://commons.wikimedia.org/wiki/File:BSE_(13050422343).jpg - Ashwin Kumar (Flickr ashwinkumar), CC BY-SA
+  2.0, 15 Feb 2014, 3063x4625 (tall: good for a vertical cut).
+- BSE tower: https://commons.wikimedia.org/wiki/File:BSE_building_at_Dalal_Street.JPG - uploader "BSEINDIA", CC BY-SA 3.0,
+  10 Jan 2013, 4752x3168 (an exchange-made upload: fine as a building photo; nothing implying endorsement).
+- BSE tower: https://commons.wikimedia.org/wiki/File:Bombay_Stock_Exchange,_2015_1.jpg - Karthikndr, CC BY-SA 3.0, 2015
+  (date flagged as possibly wrong), 1836x3264.
+- More in https://commons.wikimedia.org/wiki/Category:Phiroze_Jeejeebhoy_Towers (29 files; NOT the 2016 India Post stamp:
+  GODL, outside our licences; NOT "NDTV Profit's Screen at BSE.jpg": a broadcaster's brand).
+- NSE, Exchange Plaza, BKC: https://commons.wikimedia.org/wiki/File:National_Stock_Exchange,_Mumbai.jpg - en:User:Hemalsid,
+  released into the PUBLIC DOMAIN, uploaded 28 Mar 2007, 800x600 (small). Alt:
+  https://commons.wikimedia.org/wiki/File:National_Stock_Exchange_of_India_1.jpg - zadeus (Flickr
+  https://www.flickr.com/photos/zadeus/42975845/), CC BY-SA 2.0, 2005, 1024x768. AVOID File:NSE_Building.jpg (author
+  "Indiatvnews", taken from a news site: licence doubtful). Category:National_Stock_Exchange_of_India has 25 files.
+- Old Indian share certificate: https://commons.wikimedia.org/wiki/File:Best_share_certificate.jpg - BOMBMAN (Flickr
+  https://www.flickr.com/photos/99622129@N00/303609258), CC BY 2.0, photo 22 Nov 2006, 640x472 (small) - "SHARE
+  CERTIFICATE of the Bombay Electric Supply and Tramways company" (certificate's own date unknown: label "an old share
+  certificate", no year). CC BY: usable with fetch_photo's rules.
+- Old Indian share certificate (rights NOT a CC licence): University of Idaho Library, "Hume Pipe and Concrete Construct
+  Co (India), Limited", 25 Nov 1919, https://www.lib.uidaho.edu/digital/stockcerts/items/stockcerts1348.html - rights
+  "NoC-US" ("Material has likely passed into public domain"; no copyright in the US): outside fetch_photo's list -
+  owner decision; otherwise draw a generic certificate as a labelled recreation with no real company name.
+- Trading floors before 1995 (BSE ring, open outcry): NO free photo found today (Commons search answered "too busy").
+  Search on build day: "Bombay Stock Exchange trading floor 1990", "BSE trading ring", "open outcry India". Do NOT put a
+  US/Tokyo floor in as India.
+DO NOT USE: logos of NSE, BSE, NSDL, CDSL, SEBI or any broker as artwork; app screenshots with brand names; press photos of
+exchanges (rights not free); any AI image of real places, people or events.
+"""
+
+if __name__ == "__main__":
+    print("L034_buy_a_stock research. Latest:", "; ".join(LATEST.values()))
+    print(f"Sessions: pre-open {SESSION['pre_open'][0]}-{SESSION['pre_open'][1]}, normal {SESSION['normal'][0]}-"
+          f"{SESSION['normal'][1]} IST; NSE screen trading since {NSE_SCREEN_TRADING_FROM}; matching: {MATCHING_RULE}")
+    print(f"NSE Nov 2026: ADT Rs {NSE_NOV26['adt_crore']:,} crore (~${adt_usd / 1e9:.1f}B at Rs {USD_INR:.2f}/$, ECB "
+          f"{ECB['date']}); {NSE_NOV26['trades_crore']} crore trades in {round(nov26_trading_days)} days = "
+          f"{trades_per_day / CRORE:.2f} crore/day ≈ {trades_per_second:,.0f}/s; avg trade Rs {NSE_NOV26['avg_trade_rs']:,}")
+    print("Settlement in India: " + " -> ".join(f"{s[1]} ({s[0]})" for s in SETTLEMENT_INDIA)
+          + f"; T+0 optional from {T0['beta_from']}; US T+1 {US_T1} ({t1_ahead_of_us_days} days after India)")
+    print(f"Clearing: Core SGF Rs {CORE_SGF_NOV26_CRORE:,} crore (Nov 2026); payout to client demat by 3:30 pm T+1 "
+          f"(direct since {DIRECT_PAYOUT['nse_go_live']})")
+    print("Demat accounts (M): " + ", ".join(f"{k} {v}" for k, v in DEMAT_ACCOUNTS_M.items())
+          + f" -> {CRORE_ACCOUNTS:.2f} crore, x{demat_mult_2020_2026:.1f} since Mar 2020; NSE unique investors (crore) "
+          + ", ".join(f"{k} {v}" for k, v in NSE_UNIQUE_INVESTORS_CRORE.items()))
+    for name, note in NOTE.items():
+        b, s = note["buy"], note["sell"]
+        print(f"Contract note {name}: BUY brokerage {b['brokerage']:.2f} STT {b['stt']:.2f} exch {b['exchange']:.3f} "
+              f"SEBI {b['sebi']:.3f} stamp {b['stamp']:.2f} GST {b['gst']:.3f} = Rs {b['total']:.2f} | SELL brokerage "
+              f"{s['brokerage']:.2f} STT {s['stt']:.2f} exch {s['exchange']:.3f} SEBI {s['sebi']:.3f} GST {s['gst']:.3f} "
+              f"DP {s['dp']:.2f} = Rs {s['total']:.2f} | ROUND TRIP Rs {note['round_trip']:.2f} "
+              f"({note['round_trip'] / TRADE_VALUE:.2%})")
+    print(f"STT = {stt_share_a:.0%} of scenario A; DP fee on a Rs 1,000 sale = {dp_pct_on_1000_sale:.1%}; 48 round trips/yr "
+          f"≈ Rs {freq_cost_a:,.0f} ({freq_cost_share:.0%} of Rs 10,000); CGT: STCG {CGT['stcg']:.0%}, LTCG "
+          f"{CGT['ltcg']:.1%} above Rs {CGT['exemption']:,.0f} ({CGT['announced']})")
+    print(f"Then: BSE association {BSE['founded']}, BOLT {BSE['bolt']}; paper transfers 'much longer than two months'; "
+          f"demat-only transfers from {DEMAT_ONLY_TRANSFERS_FROM}")
+    print(f"Protections: Karvy (SEBI, {KARVY['interim_order']}): ~Rs {KARVY['securities_crore']:,} crore, "
+          f"{KARVY['clients']:,}+ clients; final order {KARVY['final_order']}: {KARVY['ban_years']}-year ban, Rs "
+          f"{KARVY['penalty_crore']} crore penalty; NSE IPF Rs {NSE_IPF['limit_per_claim'] / LAKH:.0f} lakh per claim")
+    print(f"Title idea: {TITLE_IDEA!r} ({len(TITLE_IDEA)} chars); alternates "
+          + "; ".join(f"{t!r} ({len(t)})" for t in TITLE_ALTERNATES))
