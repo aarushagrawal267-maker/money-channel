@@ -140,7 +140,8 @@ def build(film, doc, ctx):
             rgb=MUTE, align="left", track=0.05))
     add(Txt(F.PRICE_S.replace(" BILLION", ""), rx, ay + 470, 330, -1.0, rgb=INK, align="left", track=0.0, font="fig"))
     add(Txt("BILLION", rx + 8, ay + 595, 112, -1.0, rgb=INK, align="left", track=0.10))
-    note(F.PRICE_SRC, rx + 6, ay + 678, -1.0, size=80, align="left", max_w=1060)
+    note(F.SRC_MS13, rx + 6, ay + 678, -1.0, size=80, align="left", max_w=1060)   # (stage 4: F.PRICE_SRC was re-bound by
+    #  stage 3's 4F block to "NOKIA 20-F 2008, 2012" (the share price), so 1A showed the wrong source under €5.44B)
     note(F.UNIT_LOG + " · " + F.NOMINAL, x0, ay + 752, -1.0, size=80, align="left")
     # line 4: the profit's logs beyond the whole price, marked; the price's end dropped onto the profit row
     k_from = 55                                                          # profit logs from here on lie beyond it

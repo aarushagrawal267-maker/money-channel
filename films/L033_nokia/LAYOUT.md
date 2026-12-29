@@ -164,22 +164,28 @@ The plan, kept for reference:
 - **5E-F** (76) "So what was left?": an almost empty raft with three things on it (NETWORKS · HERE · TECHNOLOGIES); the arrow
   out RIGHT.
 
-### VI WHAT WAS LEFT (reach 6, lines 77-98; LEFT) — PLAN (stage 4) — pays off OPEN QUESTION B and 1F's network
-- **6A** (77) 1F's NetSketch returns (the same drawing): REMEMBER THIS NETWORK -> KEPT.
-- **6B** (78-80) 2015-2016 · ALCATEL-LUCENT · €15.6B ALL SHARES (2.9× the phone sale, logs at ONE LOG = €1 BILLION: 15.6 vs
-  5.44); BELL LABS · THE TRANSISTOR · 1947 (year on screen only) · 10 NOBEL PRIZES, NOKIA SAYS; HMD · NOKIA-BRANDED PHONES
-  UNDER LICENCE FROM 2016 (exclusive licence ran to March 2026; feature phones to March 2029 in limited countries).
-- **6C** (81-83) 26,000+ PATENT FAMILIES · 250+ LICENSEES · INCLUDING APPLE (20-F 2025); SETTLEMENT 14 JUN 2011: ONE-TIME
-  PAYMENT + ONGOING ROYALTIES · AMOUNTS NOT PUBLIC; **OPEN QUESTION B ANSWERED** (1B's ring B returns).
-- **6D** (84-86) FY2025 €19.9 BILLION (+3%) · 4.4 BILLION+ SUBSCRIPTIONS ON NOKIA NETWORKS (Nokia says); ≈ 78,000 PEOPLE ·
-  18,300 IN INDIA (a 78-figure grid, 18 lit: nearly 1 in 4); CHENNAI · BASE STATIONS · LARGEST SITE NOKIA OWNS (15,500 m²),
-  never "the same building". Optionally ≈ $21.2 BILLION / ≈ ₹1.99 LAKH CRORE AT THE ECB RATE OF 28 DEC 2026.
-- **6E** (87-94) "Twice.": 2B's sell-off and 5B's sale side by side (PAST -> FUTURE, twice); the lessons as five planks lit
-  on "First" ... "And for investors" (wording must not repeat 3+ spoken words: see `F.LESSONS`); line 94 SELLING FOUR IN TEN
-  PHONES DID NOT PROTECT ITS SHAREHOLDERS -> on screen as a share-price picture (Q4 2007 high -> Q3 2012 low), not words.
-- **6F** (95-98) HINDSIGHT: the memo page returns with its own hindsight sentence highlighted (lines 95-96, `F.Q_HINDSIGHT`);
-  SURVIVORSHIP BIAS (one lit raft among many dark ones: an illustration); `F.PAST_RESULTS` re-worded on screen (line 98 says
-  it) and `F.DISCLAIMER`; the arrow out LEFT.
+### VI WHAT WAS LEFT (reach 6, lines 77-98; LEFT) — BUILT (stage 4): see chapters/ch06.py's docstring and STATE.md
+"Done (stage 4)". Station types new to the film: a transistor's circuit symbol, a phone with a paper name tag, share
+certificates, log ends hammered with timber marks (patents), a field of licence tags, masts whose arcs light, lesson planks
+nailed down, a patch of water with sinking rafts (survivorship bias). Callbacks: 1F's network sketch and 5F's three planks
+(6A), 1B's ring B (6C), 3E's 2007 phone-unit sales at ONE LOG = €1 BILLION (2D's unit) beside 2025 (6D), 2F's tally stick
+cut twice, 1A's phone row and 4F's price bars (6E), 4D's memo page (6F).
+- **6A** (77) 1F's NetSketch (same drawing, same scale) and 1 JUL 1991 · FIRST CALL ON GSM; 5F's three planks: NOKIA
+  NETWORKS lit and KEPT sprayed on "kept".
+- **6B** (78-80) 15 APR 2015 · ALCATEL-LUCENT · €15.6 BILLION · ALL-SHARE DEAL (certificates: ILLUSTRATION) · COMPLETED JAN
+  2016; BELL LABS · the transistor's symbol · 1947 · 10 NOBEL PRIZES · NOKIA SAYS; FROM 2016 · a generic phone with a NOKIA
+  name tag · HMD · NOKIA-BRANDED PHONES · UNDER LICENCE · EXCLUSIVE TO MAR 2026. (HERE's sale is not shown: no word for it.)
+- **6C** (81-83) NOKIA TECHNOLOGIES: 26,000+ PATENT FAMILIES (26 marked log ends); 250+ LICENSEES (250 tags), APPLE pulled
+  out; ring B: OPEN QUESTION B · ANSWERED, SETTLEMENT 14 JUN 2011 · ONE-TIME PAYMENT + ONGOING ROYALTIES · AMOUNTS NOT PUBLIC.
+- **6D** (84-86) NET SALES · ONE LOG = €1 BILLION: 2007 the phone unit alone €37.7B vs 2025 all of Nokia €19.9B (NOT
+  ADJUSTED FOR INFLATION); 4.4 BILLION+ MOBILE SUBSCRIPTIONS · NOKIA SAYS; 78 figures, 18.3 violet (18,300 IN INDIA, ≈ 1 IN
+  4 · COMPUTED); NOKIA FACTORY · 2025: CHENNAI · BASE STATIONS · 15,500 m² · LARGEST SITE NOKIA OWNS (never the old plant).
+- **6E** (87-94) THE SELL-OFFS (2F's tally stick, the second notch cut on "Twice": 2ND · 2013-2014 · THE PHONES); WHAT TO
+  TAKE FROM IT: five lesson planks (stage 4's wordings, `F.LESSONS6`: no plank repeats 3 spoken words); line 94: 1A's
+  phone row 4 IN 10 and 4F's bars €28.60 -> €1.33, −95%, PAST PRICES · NOT A FORECAST; FOR EDUCATION ONLY · NOT FINANCIAL
+  ADVICE.
+- **6F** (95-98) HINDSIGHT (the memo page's own sentence, highlighted); SURVIVORSHIP BIAS (24 small rafts, one kept:
+  ILLUSTRATION); PAST RESULTS · NO PREDICTION / NOT A RECOMMENDATION; F.DISCLAIMER on two rows; the arrow out LEFT.
 
 ## The turns (scene.py owns them; 2.8 s pause after lines 21, 31, 44, 65, 76)
 
@@ -188,16 +194,19 @@ camera follows the bend DOWN 4,200 px to J(n+1) (at the same board column), hold
 the numeral re-painted violet at L - 0.30; the chapter's first key at L + 0.45 .. 0.55 on its station A (5,400 px away
 along the reach). Payoffs: `F.PAYOFF` (stages refine 2-6 in their own facts blocks: re-assign `PAYOFF[n]`).
 
-## The finale and the end screen (stage 4: chapters/finale.py) — PLAN
+## The finale and the end screen (stage 4: chapters/finale.py) — BUILT
 
-Line 98's 3.6 s gap is the turn onto U6 (x = -5400, y = 21,000; `ctx.t_final` = E(98) + 0.1) and the **lift-off**: one zoom
-about a fixed point to the whole river at `ctx.Z_END`, its centre at `ctx.END_AT` = 30 % / 39 %: the world spans about
-**6-54 % across**; the **right 40 % is the dark forest edge** from the end screen's start (`meta.json` `end_screen`,
-L(99) − 0.4). Every station's small type fades as the lift-off begins (`items.type_out`). Line 99 ("One year of phone
-profit had been worth more than the whole sale."): 1A's two booms light again (a violet halo over 1A, top left). Line 100
-("But Nokia was never just its phones."): the river itself is the answer: a slow violet glint runs down the whole river
-from the rapids to the exit (the company that kept flowing), and 3A's 'THE PENNY' plate glows small at the edge. Closing
-rows `F.DISCLAIMER` (two rows, about 28 px caps) bottom-left inside the left 54 %. Fade-out 0.6 s.
+Line 98's 3.6 s gap: the turn onto U6 (x = -5400, y = 21,000; the payoff, stage 1's PAYOFF[6], stencilled at
+`ctx.t_final` = E(98) + 0.1, held E + 0.55 .. E + 1.10) and the **lift-off** from E + 1.10 to L(99) − 0.45: one zoom about a
+fixed point to the whole river at `ctx.Z_END`, centred at `ctx.END_AT` (the world 6-54 % across, 18-60 % down); every
+station's small type fades from the lift-off + 0.25 s (`items.type_out`, Txt / Num / Tag / PaintMark t_out; the J numerals
+stay). Line 99: 1A's two booms glow (`items.Halo`) and two small rows above the world name them with their years: 2007
+PROFIT · €7.58B (violet, on "phone profit") and 2013 PRICE · €5.44B (on "whole price"), a thin violet leader to 1A. Line
+100: a violet glint (`items.Glint`) runs down the whole river from the rapids (x 13,400) through the five bends and out at
+the bottom left, from "But" to "here"; 3A's 'THE PENNY' glows and is sprayed again small (21.5 px caps) on the bank above
+station 3A. From L(99) + 0.1 the closing rows (`F.CLOSE_ROWS`: 28 px and 24 px caps) at 6.2 % across, 65.5 % / 70 % down.
+The right 40 % is the plain dark forest edge from `end_screen.start` (470.968 s): measured on the render (STATE.md).
+Fade-out 0.6 s (scene.py).
 
 ## Photos (photos.json; graded natural)
 

@@ -354,11 +354,11 @@ def build(film, doc, ctx):
     head(F.SMART_HEAD_S, ax1, fy + 65, t_lay, size=88, align="left")
     k_s = 900 / F.SMART_DEVICES_M[2010]
     w10, w12 = F.SMART_DEVICES_M[2010] * k_s, F.SMART_DEVICES_M[2012] * k_s
-    add(Plank(ax1 + w10 / 2, fy + 195, w10, 130, t_lay, F.SMART_2010_S, lit_t=t_lay + 0.2, size=84, sfx=False))
+    add(Plank(ax1 + w10 / 2, fy + 195, w10, 130, t_lay, F.SMART_2010_SH, lit_t=t_lay + 0.2, size=96, sfx=False))   # (stage 4)
     add(Plank(ax1 + w12 / 2, fy + 365, w12, 130, t_lay, "", lit_t=t_ship, size=60))
     add(Loop(ax1 + w12 + 10, fy + 300, ax1 + w10, fy + 430, t_23 - 0.05, radii=(10, 10, 10, 10), width=8, rgb=ACCENT,
              dash=(26, 18), dur=0.35))
-    add(LitTxt(F.SMART_2012_S, ax1 + w12 + 50, fy + 395, 80, t_lay, t_ship, align="left", track=0.04))
+    add(LitTxt(F.SMART_2012_SH, ax1 + w12 + 45, fy + 398, 92, t_lay, t_ship, align="left", track=0.04))   # (stage 4: inside its loop)
     Land(ax1, fy + 590, 180, 66, t_23 - 0.05, fmt=lambda v: F.SMART_FALL_PCT_S, rgb=ACCENT_DEEP, font="fig", align="left",
          spin_from=t_lay, **SPIN)
     add(Txt(F.SMART_NOTE_S, ax1 + tw("−66%", 180, "fig", 0.03) + 40, fy + 585, 80, t_23 + 0.1, rgb=MUTE, align="left",
@@ -387,9 +387,9 @@ def build(film, doc, ctx):
     kp = 340 / F.PRICE_HI
     add(VBars(fx + 1350, fx + 1760, fy + 515, [(fx + 1460, F.PRICE_HI * kp, t_lay + 0.2, INK),
                                                (fx + 1660, F.PRICE_LO * kp, t_price, ACCENT)], t_lay, w=120))
-    add(Txt(F.PRICE_HI_S.split(" · ")[0], fx + 1460, fy + 515 - F.PRICE_HI * kp - 30, 80, t_lay, rgb=INK, align="center",
+    add(Txt(F.PRICE_HI_S.split(" · ")[0], fx + 1460, fy + 515 - F.PRICE_HI * kp - 30, 88, t_lay, rgb=INK, align="center",
             track=0.03))
-    add(LitTxt(F.PRICE_LO_S.split(" · ")[0], fx + 1660, fy + 515 - F.PRICE_LO * kp - 40, 80, t_lay, t_price,
+    add(LitTxt(F.PRICE_LO_S.split(" · ")[0], fx + 1655, fy + 515 - F.PRICE_LO * kp - 40, 88, t_lay, t_price,
                align="center", track=0.03))
     Land(cx1, fy + 330, 220, 95, t_95 - 0.05, fmt=lambda v: F.PRICE_FALL4_S, rgb=ACCENT_DEEP, font="fig", align="left",
          spin_from=t_lay, **SPIN)
@@ -397,7 +397,7 @@ def build(film, doc, ctx):
     add(LitTxt(F.PRICE_LO_S.split(" · ")[1], cx1, fy + 515, 80, t_lay, t_price, align="left", track=0.04))
     add(Txt(F.PRICE_NOTE_S, fx + 1780 - tw(F.PRICE_NOTE_S, 80, "cond", 0.05), fy + 598, 80, t_lay, rgb=MUTE, align="left",
             track=0.05))
-    foot1 = "NOKIA 20-F 2008, 2011, 2012 · 2012 SHARE: STRATEGY ANALYTICS (IN THE 20-F 2012)"
+    foot1 = F.FOOT4F_S                                                   # (stage 4: the 2012 share's source is in its panel)
     foot2 = F.NOMINAL + " · PHONE UNIT = DEVICES & SERVICES"
     fits(foot1, 80, 3560)
     note(foot1, fx - 1780, fy + 680, t_lay, size=80, align="left")

@@ -1,0 +1,863 @@
+{
+ "title": "Why Nokia Lost: One Year of Phone Profit Beat the Sale Price",
+ "takes": [
+  {
+   "take": "T01_mill",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2007, Nokia's phone business made €7.58 billion of operating profit, in one year.",
+     "spoken": "In two thousand seven, Nokia's phone business made seven point five eight billion euros of operating profit, in one year.",
+     "hero": "FRAME 0 (1A raft, true scale): 2007 · ONE YEAR · THE PHONE UNIT · OPERATING PROFIT, a boom of 75.84 logs (ONE LOG = €100 MILLION) and €7.58 BILLION in violet, all on screen at t = 0",
+     "typed": "2007 · ONE YEAR · THE PHONE UNIT · OPERATING PROFIT · €7.58 · BILLION · DEVICES & SERVICES · NOKIA ANNUAL REPORT (20-F) 2008 · ONE LOG = €100 MILLION · EUROS OF EACH YEAR · NOT ADJUSTED FOR INFLATION",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "By the end of that year, four in every ten phones sold in the world were Nokias.",
+     "spoken": "By the end of that year, four in every ten phones sold in the world were Nokias.",
+     "hero": "1A: ten generic candybar phones between the rows, four lit violet on 'four'; 4 IN 10 PHONES SOLD lights",
+     "typed": "4 IN 10 PHONES SOLD · Q4 2007 · NOKIA'S OWN ESTIMATE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 3,
+     "text": "In 2013, Microsoft agreed to buy that phone business, with a patent licence, for €5.44 billion.",
+     "spoken": "In twenty thirteen, Microsoft agreed to buy that phone business, with a patent licence, for five point four four billion euros.",
+     "hero": "1A: 2013 · THE SALE PRICE, the same logs: 37.9 (€3.79B · BUSINESS) + 16.5 (€1.65B · LICENCE), €5.44 BILLION",
+     "typed": "2013 · THE SALE PRICE · MICROSOFT · PHONE BUSINESS + PATENT LICENCE · €3.79B · BUSINESS · €1.65B · LICENCE · €5.44 · BILLION · MICROSOFT RELEASE · 3 SEP 2013",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "So one year of profit, in 2007, was more than the whole price, six years later.",
+     "spoken": "So one year of profit, in two thousand seven, was more than the whole price, six years later.",
+     "hero": "1A: the profit logs beyond the price's length painted violet, a bracket, ≈ 1.4× lands",
+     "typed": "≈ 1.4×",
+     "gap_after": 1.0
+    },
+    {
+     "id": 5,
+     "text": "How did the world's biggest phone maker lose the smartphone era that fast?",
+     "spoken": "How did the world's biggest phone maker lose the smartphone era that fast?",
+     "hero": "1B raft: THE QUESTION; P01 old Nokia phones (credited photo) pinned",
+     "typed": "THE QUESTION · OLD NOKIA PHONES · PHOTO: ABDULLA AL MUHAIRI · CC BY 2.0",
+     "gap_after": 0.7
+    },
+    {
+     "id": 6,
+     "text": "One Nokia manager told researchers they knew the iPhone was coming about a year in advance.",
+     "spoken": "One Nokia manager told researchers they knew the iPhone was coming about a year in advance.",
+     "hero": "1B: the study's page (RECREATION) with the anonymous manager's sentence highlighted as the voice paraphrases it",
+     "typed": "ADMIN. SCIENCE QUARTERLY · 2016 · RECREATION · MANAGER ANONYMOUS · VUORI & HUY · 76 INTERVIEWS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 7,
+     "text": "So why couldn't Nokia stop it?",
+     "spoken": "So why couldn't Nokia stop it?",
+     "hero": "1B: OPEN QUESTION A lit (ring A)",
+     "typed": "OPEN QUESTION A · IF THEY SAW IT COMING · WHY COULDN'T THEY STOP IT? · ANSWERED IN CHAPTER IV",
+     "gap_after": 0.7
+    },
+    {
+     "id": 8,
+     "text": "And why, today, does the company behind the iPhone pay Nokia?",
+     "spoken": "And why, today, does the company behind the iPhone pay Nokia?",
+     "hero": "1B: OPEN QUESTION B lit (ring B)",
+     "typed": "OPEN QUESTION B · WHY DOES APPLE · PAY NOKIA TODAY? · ANSWERED IN CHAPTER VI",
+     "gap_after": 0.9
+    },
+    {
+     "id": 9,
+     "text": "This is how a pulp mill on a Finnish river became a phone giant,",
+     "spoken": "This is how a pulp mill on a Finnish river became a phone giant,",
+     "hero": "1C raft: IN THIS FILM, plank tags I-III lit on 'pulp mill' / 'phone giant'; the river sketch's reaches I-III lit",
+     "typed": "IN THIS FILM · I THE MILL ON THE RAPIDS · II SELL THE PAST · III FOUR IN TEN · ONE RIVER · SIX REACHES",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "how it fell, why the company survived, and what you can honestly take from it.",
+     "spoken": "how it fell, why the company survived, and what you can honestly take from it.",
+     "hero": "1C: tags IV-VI lit on 'fell' / 'survived' / 'honestly'; the whole river sketch violet",
+     "typed": "IV THE FALL · V THE SALE · VI WHAT WAS LEFT · DOWNSTREAM = FORWARD IN TIME",
+     "gap_after": 1.2
+    },
+    {
+     "id": 11,
+     "text": "It started in 1865, at the Tammerkoski rapids in Finland.",
+     "spoken": "It started in eighteen sixty-five, at the Tammerkoski rapids in Finland.",
+     "hero": "1D raft at the foot of the rapids: 1865 lands on 'eighteen sixty-five' ('????' before); TAMMERKOSKI RAPIDS · FINLAND",
+     "typed": "1865 · TAMMERKOSKI RAPIDS · FINLAND",
+     "gap_after": 0.45
+    },
+    {
+     "id": 12,
+     "text": "A mining engineer, Fredrik Idestam, set up a wood pulp mill there.",
+     "spoken": "A mining engineer, Fredrik Idestam, set up a wood pulp mill there.",
+     "hero": "1D: WOOD -> PULP (a log, an arrow, pulp sheets) lights on 'pulp mill'; FREDRIK IDESTAM · MINING ENGINEER",
+     "typed": "WOOD · PULP · FREDRIK IDESTAM · MINING ENGINEER",
+     "gap_after": 0.5
+    },
+    {
+     "id": 13,
+     "text": "A few years later, he opened a second mill, on the Nokianvirta river.",
+     "spoken": "A few years later, he opened a second mill, on the Nokianvirta river.",
+     "hero": "1D: NOKIANVIRTA · MILL NO. 2 lights",
+     "typed": "NOKIANVIRTA · MILL NO. 2",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "In 1871, the company took that river's name: Nokia.",
+     "spoken": "In eighteen seventy-one, the company took that river's name: Nokia.",
+     "hero": "1D: 1871 lands; NOKIA (violet) AB on 'Nokia', ringed",
+     "typed": "1871 · NOKIA · AB · THE COMPANY'S NAME FROM 1871 · NOKIA ANNUAL REPORT (20-F) 2014 · '150 YEARS OF REINVENTION'",
+     "gap_after": 0.8
+    },
+    {
+     "id": 15,
+     "text": "In 1967, Nokia merged with Finnish Rubber Works, makers of rubber boots and tyres,",
+     "spoken": "In nineteen sixty-seven, Nokia merged with Finnish Rubber Works, makers of rubber boots and tyres,",
+     "hero": "1E raft: 1967 lands; planks NOKIA AB and RUBBER WORKS lit (their FINNISH · FOUNDED subs appear)",
+     "typed": "1967 · THREE COMPANIES · NOKIA AB · FINNISH · FOUNDED 1865 · PULP, FORESTRY · RUBBER WORKS · FINNISH · FOUNDED 1898 · BOOTS, TYRES",
+     "gap_after": 0.3
+    },
+    {
+     "id": 16,
+     "text": "and with Finnish Cable Works, makers of telephone and power cables.",
+     "spoken": "and with Finnish Cable Works, makers of telephone and power cables.",
+     "hero": "1E: CABLE WORKS plank lit",
+     "typed": "CABLE WORKS · FINNISH · FOUNDED 1912 · CABLES",
+     "gap_after": 0.5
+    },
+    {
+     "id": 17,
+     "text": "The new Nokia had five businesses: rubber, cable, forestry, electronics and power generation.",
+     "spoken": "The new Nokia had five businesses: rubber, cable, forestry, electronics and power generation.",
+     "hero": "1E: a violet bracket gathers the three: 1967 · ONE COMPANY · 5 BUSINESSES; five planks lit one by one on their words",
+     "typed": "1967 · ONE COMPANY · 5 BUSINESSES · RUBBER · CABLE · FORESTRY · ELECTRONICS · POWER GENERATION · ELECTRONICS DEPT · CABLE WORKS · 1960 · NOKIA ANNUAL REPORT (20-F) 2014",
+     "gap_after": 0.7
+    },
+    {
+     "id": 18,
+     "text": "In 1982, it made the world's first car phone for the Nordic NMT standard.",
+     "spoken": "In nineteen eighty-two, it made the world's first car phone for the Nordic N M T standard.",
+     "hero": "1F raft: 1982 lands; CAR PHONE · NMT · NORDIC ANALOG / STANDARD · A WORLD FIRST",
+     "typed": "1982 · CAR PHONE · NMT · NORDIC ANALOG · STANDARD · A WORLD FIRST",
+     "gap_after": 0.6
+    },
+    {
+     "id": 19,
+     "text": "On 1 July 1991, the first GSM call was made on a Nokia phone,",
+     "spoken": "On the first of July, nineteen ninety-one, the first G S M call was made on a Nokia phone,",
+     "hero": "1F: 1 JUL 1991 lands; FIRST CALL ON GSM (violet); the generic network sketch's links draw on (phone, three masts, phone)",
+     "typed": "1 JUL 1991 · FIRST CALL ON GSM",
+     "gap_after": 0.3
+    },
+    {
+     "id": 20,
+     "text": "over a network that Nokia had built. Remember that network.",
+     "spoken": "over a network that Nokia had built. Remember that network.",
+     "hero": "1F: NOKIA PHONE · NOKIA-BUILT NETWORK lights; the violet tag REMEMBER THIS NETWORK · CHAPTER VI on 'Remember'",
+     "typed": "NOKIA PHONE · NOKIA-BUILT NETWORK · OPERATOR: RADIOLINJA, FINLAND · NOKIA ANNUAL REPORT (20-F) 2014 · REMEMBER THIS NETWORK · CHAPTER VI",
+     "gap_after": 0.9
+    },
+    {
+     "id": 21,
+     "text": "Then it made its boldest choice: to sell almost everything else.",
+     "spoken": "Then it made its boldest choice: to sell almost everything else.",
+     "hero": "1F: the tag NEXT: THE GREAT SELL-OFF on 'boldest'; the violet arrow out right over the water; the raft sinks back; then scene.py's turn: U1 stencilled, the bend down to J2",
+     "typed": "NEXT: THE GREAT SELL-OFF · (U1) I · THE MILL ON THE RAPIDS · PULP · RUBBER · CABLE · ELECTRONICS · POWER · 1991: THE FIRST GSM CALL, ON NOKIA KIT",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_selloff",
+   "lines": [
+    {
+     "id": 22,
+     "text": "In the early 1990s, Nokia decided to make telecoms its core business.",
+     "spoken": "In the early nineteen nineties, Nokia decided to make telecoms its core business.",
+     "hero": "PLAN: 2A: EARLY 1990s · TELECOMS: THE CORE BUSINESS",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.45
+    },
+    {
+     "id": 23,
+     "text": "Jorma Ollila, who had run its mobile phone unit, became chief executive in 1992.",
+     "spoken": "Jorma Ollila, who had run its mobile phone unit, became chief executive in nineteen ninety-two.",
+     "hero": "PLAN: 2A: JORMA OLLILA · CEO FROM 1992 (a name plank; role and date only)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 24,
+     "text": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
+     "spoken": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
+     "hero": "PLAN: 2B: nine planks PAPER · PERSONAL COMPUTERS · RUBBER · FOOTWEAR ... sprayed SOLD on their words",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.2
+    },
+    {
+     "id": 25,
+     "text": "chemicals, power plants, cables, aluminium and televisions.",
+     "spoken": "chemicals, power plants, cables, aluminium and televisions.",
+     "hero": "PLAN: 2B: CHEMICALS · POWER PLANT · CABLE · ALUMINIUM · TELEVISION sprayed SOLD",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 26,
+     "text": "By 1996, almost all of it was gone. Even the rubber boots.",
+     "spoken": "By nineteen ninety-six, almost all of it was gone. Even the rubber boots.",
+     "hero": "PLAN: 2B: the planks pushed off into the water, drifting away; DIVESTED 1989-1996; the RUBBER / FOOTWEAR plank last",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 27,
+     "text": "In 1997, Nokia sold 19% of the world's mobile phones, by its own estimate.",
+     "spoken": "In nineteen ninety-seven, Nokia sold nineteen percent of the world's mobile phones, by its own estimate.",
+     "hero": "PLAN: 2C: 19% (1997) · NOKIA'S OWN ESTIMATE (ten phones, about two lit)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.45
+    },
+    {
+     "id": 28,
+     "text": "By 1998, it was the world leader in mobile phones.",
+     "spoken": "By nineteen ninety-eight, it was the world leader in mobile phones.",
+     "hero": "PLAN: 2C: 1998 · WORLD LEADER IN MOBILE PHONES",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 29,
+     "text": "By 2000, its share was about 32%, and its yearly sales had more than tripled, to €30.4 billion.",
+     "spoken": "By two thousand, its share was about thirty-two percent, and its yearly sales had more than tripled, to thirty point four billion euros.",
+     "hero": "PLAN: 2C/2D: ≈ 32% (2000); NET SALES €8.8B (1997) vs €30.4B (2000) in logs (ONE LOG = €1 BILLION)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 30,
+     "text": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about 4%.",
+     "spoken": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about four percent.",
+     "hero": "PLAN: 2E: FINLAND · NOKIA'S SHARE OF GDP 1% (1995) TO ≈ 4% (2000) · ETLA",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 31,
+     "text": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
+     "spoken": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
+     "hero": "PLAN: 2F: PAST -> FUTURE; the violet arrow out left",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_four",
+   "lines": [
+    {
+     "id": 32,
+     "text": "In 2003, Nokia launched a simple phone with a torch built in.",
+     "spoken": "In two thousand three, Nokia launched a simple phone with a torch built in.",
+     "hero": "PLAN: 3A: NOKIA 1100 · LAUNCHED 2003 (screen only); a generic candybar with a torch beam",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "Knowledge@Wharton called it “the first made-for-India phone.”",
+     "spoken": "Knowledge at Wharton called it the first made-for-India phone.",
+     "hero": "PLAN: 3A: Knowledge@Wharton's page (RECREATION, 23 AUG 2007), the phrase highlighted",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 34,
+     "text": "Guinness World Records calls it the biggest-selling mobile phone: more than 250 million shipped.",
+     "spoken": "Guinness World Records calls it the biggest-selling mobile phone: more than two hundred fifty million shipped.",
+     "hero": "PLAN: 3A: GUINNESS WORLD RECORDS · BIGGEST-SELLING MOBILE PHONE · MORE THAN 250 MILLION UNITS",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 35,
+     "text": "Its developers had a nickname for it: The Penny.",
+     "spoken": "Its developers had a nickname for it: The Penny.",
+     "hero": "PLAN: 3A: 'THE PENNY' stencilled violet",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 36,
+     "text": "In January 2006, Nokia's new factory at Sriperumbudur, near Chennai, started production.",
+     "spoken": "In January two thousand six, Nokia's new factory at Shree-perum-budur, near Chennai, started production.",
+     "hero": "PLAN: 3B: SRIPERUMBUDUR, NEAR CHENNAI · PRODUCTION FROM 2 JAN 2006 · NOKIA'S 10TH FACTORY · PTI",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 37,
+     "text": "It had been built in 23 weeks.",
+     "spoken": "It had been built in twenty-three weeks.",
+     "hero": "PLAN: 3B: BUILT IN 23 WEEKS (23 week-blocks fill)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 38,
+     "text": "By 2007, Nokia had 58% of India's mobile phone market, Wharton reported.",
+     "spoken": "By two thousand seven, Nokia had fifty-eight percent of India's mobile phone market, Wharton reported.",
+     "hero": "PLAN: 3C: INDIA · 58% · KNOWLEDGE@WHARTON, AUG 2007 (ten phones, 5.8 lit)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 39,
+     "text": "And the Chennai plant had made more than 25 million handsets.",
+     "spoken": "And the Chennai plant had made more than twenty-five million handsets.",
+     "hero": "PLAN: 3C: CHENNAI · 25 MILLION+ HANDSETS (BY AUG 2007)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.7
+    },
+    {
+     "id": 40,
+     "text": "Worldwide that year, Nokia shipped 437 million phones, about 1.2 million a day.",
+     "spoken": "Worldwide that year, Nokia shipped four hundred thirty-seven million phones, about one point two million a day.",
+     "hero": "PLAN: 3D: 2007 · 437 MILLION · ≈ 1.2 MILLION A DAY",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.45
+    },
+    {
+     "id": 41,
+     "text": "It also sold about half of all the world's smartphones.",
+     "spoken": "It also sold about half of all the world's smartphones.",
+     "hero": "PLAN: 3D: ≈ 50% OF SMARTPHONES · NOKIA'S OWN ESTIMATE; the share line to 40% in Q4 2007",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 42,
+     "text": "That €7.58 billion profit came from €37.7 billion of sales: about one euro in every five.",
+     "spoken": "That seven point five eight billion euro profit came from thirty-seven point seven billion euros of sales: about one euro in every five.",
+     "hero": "PLAN: 3E: €7.58B FROM €37.7B · ABOUT 1 IN 5 (the 1A profit boom returns small)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 43,
+     "text": "At the end of 2007, all of Nokia's shares together were worth about €100 billion.",
+     "spoken": "At the end of two thousand seven, all of Nokia's shares together were worth about a hundred billion euros.",
+     "hero": "PLAN: 3E: MARKET VALUE ≈ €102 BILLION · END 2007 · CALCULATED FROM NOKIA'S ANNUAL REPORTS",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 44,
+     "text": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
+     "spoken": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
+     "hero": "PLAN: 3F: 9 JAN 2007 · SAN FRANCISCO · APPLE ANNOUNCES THE IPHONE; P02 (Tom Coates, CC BY 2.0); a generic touchscreen slab; the arrow out right",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_fall",
+   "lines": [
+    {
+     "id": 45,
+     "text": "In 2008, Nokia shipped more phones than ever: 468 million, about 15 every second.",
+     "spoken": "In two thousand eight, Nokia shipped more phones than ever: four hundred sixty-eight million, about fifteen every second.",
+     "hero": "PLAN: 4A: 2008 · 468 MILLION · ≈ 15 EVERY SECOND",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 46,
+     "text": "That October, the first Android phone went on sale in the US.",
+     "spoken": "That October, the first Android phone went on sale in the US.",
+     "hero": "PLAN: 4A: 22 OCT 2008 · FIRST ANDROID PHONE ON SALE IN THE US",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.7
+    },
+    {
+     "id": 47,
+     "text": "It is often said that Nokia ignored touch screens. That is too simple.",
+     "spoken": "It is often said that Nokia ignored touch screens. That is too simple.",
+     "hero": "PLAN: 4B: the myth struck through: TOO SIMPLE",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 48,
+     "text": "It had announced a touch-screen phone, with a pen, more than two years before the iPhone.",
+     "spoken": "It had announced a touch-screen phone, with a pen, more than two years before the iPhone.",
+     "hero": "PLAN: 4B: NOKIA 7710 · ANNOUNCED 2 NOV 2004 · TOUCH SCREEN + PEN",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 49,
+     "text": "But its first mass-market touch phone came in October 2008: about a year and a half late, researchers say.",
+     "spoken": "But its first mass-market touch phone came in October two thousand eight: about a year and a half late, researchers say.",
+     "hero": "PLAN: 4B: NOKIA 5800 · OCT 2008 · 'ONE AND A HALF YEARS LATE' · INSEAD",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 50,
+     "text": "Its smartphone software, Symbian, ran 52% of the smartphones sold in 2008, and 38% in 2010.",
+     "spoken": "Its smartphone software, Symbian, ran fifty-two percent of the smartphones sold in two thousand eight, and thirty-eight percent in twenty ten.",
+     "hero": "PLAN: 4C: SYMBIAN 52% (2008) TO 38% (2010) · GARTNER",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 51,
+     "text": "Why? In February 2011, its chief executive, Stephen Elop, wrote to staff.",
+     "spoken": "Why? In February twenty eleven, its chief executive, Stephen Elop, wrote to staff.",
+     "hero": "PLAN: 4D: the memo page (RECREATION, MEMO TEXT AS PUBLISHED BY ENGADGET · 8 FEB 2011); P03 STEPHEN ELOP · 2015, AS A MICROSOFT EXECUTIVE",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 52,
+     "text": "\"The battle of devices has now become a war of ecosystems.\"",
+     "spoken": "The battle of devices has now become a war of ecosystems.",
+     "hero": "PLAN: 4D: the memo's 'war of ecosystems' sentence highlighted",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 53,
+     "text": "And: \"We fell behind, we missed big trends, and we lost time.\"",
+     "spoken": "And: We fell behind, we missed big trends, and we lost time.",
+     "hero": "PLAN: 4D: 'We fell behind ...' highlighted",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 54,
+     "text": "A study of Nokia, built on 76 interviews, found another explanation: fear.",
+     "spoken": "A study of Nokia, built on seventy-six interviews, found another explanation: fear.",
+     "hero": "PLAN: 4E: the study (RECREATION, VUORI & HUY · ASQ 2016 · 76 INTERVIEWS): SHARED FEAR",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 55,
+     "text": "Top managers were afraid of the world outside and of missing quarterly targets, the researchers wrote.",
+     "spoken": "Top managers were afraid of the world outside and of missing quarterly targets, the researchers wrote.",
+     "hero": "PLAN: 4E: the INSEAD sentence on its page (quarterly targets)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 56,
+     "text": "Short-term products won out, and bad news did not travel up.",
+     "spoken": "Short-term products won out, and bad news did not travel up.",
+     "hero": "PLAN: 4E: SHORT-TERM TARGETS · BAD NEWS STAYED DOWN",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 57,
+     "text": "Keyboard phones still sold in such huge numbers, one manager said, that some questioned making touch phones at all.",
+     "spoken": "Keyboard phones still sold in such huge numbers, one manager said, that some questioned making touch phones at all.",
+     "hero": "PLAN: 4E: the keyboard-phones quote on the study page (with '...')",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 58,
+     "text": "So the researchers argue it was not blindness, not complacency, and not weaker technology.",
+     "spoken": "So the researchers argue it was not blindness, not complacency, and not weaker technology.",
+     "hero": "PLAN: 4E: OPEN QUESTION A ANSWERED (ring A returns): THE RESEARCHERS' ARGUMENT",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 59,
+     "text": "In February 2011, Nokia chose Microsoft's Windows Phone for its smartphones.",
+     "spoken": "In February twenty eleven, Nokia chose Microsoft's Windows Phone for its smartphones.",
+     "hero": "PLAN: 4F: 11 FEB 2011 · WINDOWS PHONE",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 60,
+     "text": "It announced about 4,000 job cuts that year; in 2012, plans for up to 10,000.",
+     "spoken": "It announced about four thousand job cuts that year; in twenty twelve, plans for up to ten thousand.",
+     "hero": "PLAN: 4F: JOBS ≈ 4,000 (APR 2011) · UP TO 10,000 (JUN 2012)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 61,
+     "text": "By 2012, Nokia's share of all phones was down to 21%.",
+     "spoken": "By twenty twelve, Nokia's share of all phones was down to twenty-one percent.",
+     "hero": "PLAN: 4F: ALL PHONES 39% TO 21% (STRATEGY ANALYTICS, IN NOKIA'S 20-F)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "Its smartphone shipments had fallen by two-thirds in two years.",
+     "spoken": "Its smartphone shipments had fallen by two-thirds in two years.",
+     "hero": "PLAN: 4F: SMARTPHONES 103.6M TO 35.1M",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 63,
+     "text": "The phone business lost €1.1 billion that year.",
+     "spoken": "The phone business lost one point one billion euros that year.",
+     "hero": "PLAN: 4F: PHONE BUSINESS 2012: −€1.1 BILLION",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 64,
+     "text": "And Nokia's share price had fallen 95% in under five years.",
+     "spoken": "And Nokia's share price had fallen ninety-five percent in under five years.",
+     "hero": "PLAN: 4F: SHARE PRICE −95% (€28.60 Q4 2007 HIGH TO €1.33 Q3 2012 LOW)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 65,
+     "text": "By 2013, the question was who would buy the phones.",
+     "spoken": "By twenty thirteen, the question was who would buy the phones.",
+     "hero": "PLAN: 4F: the arrow out left",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_sale",
+   "lines": [
+    {
+     "id": 66,
+     "text": "First, in August 2013, Nokia bought Siemens' half of their networks business, for €1.7 billion.",
+     "spoken": "First, in August twenty thirteen, Nokia bought Siemens' half of their networks business, for one point seven billion euros.",
+     "hero": "PLAN: 5A: AUG 2013 · €1.7B · SIEMENS' HALF OF NOKIA SIEMENS NETWORKS · KEPT",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 67,
+     "text": "Then, in September, it agreed to sell its phone business to Microsoft:",
+     "spoken": "Then, in September, it agreed to sell its phone business to Microsoft:",
+     "hero": "PLAN: 5B: 3 SEP 2013 · MICROSOFT; P04 (a Lumia on a Microsoft desk)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.3
+    },
+    {
+     "id": 68,
+     "text": "€3.79 billion for the business, and €1.65 billion for a ten-year patent licence.",
+     "spoken": "three point seven nine billion euros for the business, and one point six five billion euros for a ten-year patent licence.",
+     "hero": "PLAN: 5B: 1A's price booms return: €3.79B + €1.65B = €5.44B",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 69,
+     "text": "About 32,000 people were expected to move to Microsoft.",
+     "spoken": "About thirty-two thousand people were expected to move to Microsoft.",
+     "hero": "PLAN: 5B: ≈ 32,000 PEOPLE",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 70,
+     "text": "Microsoft bought the phones, not Nokia. Nokia kept its networks and its patents.",
+     "spoken": "Microsoft bought the phones, not Nokia. Nokia kept its networks and its patents.",
+     "hero": "PLAN: 5B: SOLD: THE PHONES · KEPT: NETWORKS, PATENTS",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.7
+    },
+    {
+     "id": 71,
+     "text": "The deal closed in April 2014. The Chennai factory was not part of it.",
+     "spoken": "The deal closed in April twenty fourteen. The Chennai factory was not part of it.",
+     "hero": "PLAN: 5C: CLOSED 25 APR 2014 · CHENNAI NOT IN THE DEAL",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 72,
+     "text": "From 1 November 2014, Nokia suspended phone production there, after Microsoft ended its orders.",
+     "spoken": "From the first of November twenty fourteen, Nokia suspended phone production there, after Microsoft ended its orders.",
+     "hero": "PLAN: 5C: PHONE PRODUCTION SUSPENDED FROM 1 NOV 2014",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 73,
+     "text": "Its assets had been frozen in a tax dispute. Thousands of people had worked there.",
+     "spoken": "Its assets had been frozen in a tax dispute. Thousands of people had worked there.",
+     "hero": "PLAN: 5C: TAX DISPUTE · THOUSANDS OF JOBS (plain, no amounts)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 74,
+     "text": "In 2014, Microsoft announced it would cut about 12,500 jobs from the former Nokia business.",
+     "spoken": "In twenty fourteen, Microsoft announced it would cut about twelve thousand five hundred jobs from the former Nokia business.",
+     "hero": "PLAN: 5D: MICROSOFT 8-K · ≈ 12,500 JOBS · JUL 2014",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 75,
+     "text": "In 2015, it took a $7.6 billion write-down on the phone business, and announced up to 7,800 more job cuts.",
+     "spoken": "In twenty fifteen, it took a seven point six billion dollar write-down on the phone business, and announced up to seven thousand eight hundred more job cuts.",
+     "hero": "PLAN: 5D: $7.6 BILLION IMPAIRMENT · UP TO 7,800 JOBS · JUL 2015 (Microsoft's figures)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 76,
+     "text": "Nokia had sold the thing it was famous for. So what was left?",
+     "spoken": "Nokia had sold the thing it was famous for. So what was left?",
+     "hero": "PLAN: 5F: what was left: NETWORKS · HERE · TECHNOLOGIES; the arrow out right",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_left",
+   "lines": [
+    {
+     "id": 77,
+     "text": "Remember the network behind that first GSM call? That was what Nokia kept.",
+     "spoken": "Remember the network behind that first G S M call? That was what Nokia kept.",
+     "hero": "PLAN: 6A: 1F's network sketch returns: KEPT",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 78,
+     "text": "In 2015, it agreed to buy Alcatel-Lucent, for €15.6 billion in shares.",
+     "spoken": "In twenty fifteen, it agreed to buy Alcatel-Lucent, for fifteen point six billion euros in shares.",
+     "hero": "PLAN: 6B: ALCATEL-LUCENT · €15.6B · ALL SHARES",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 79,
+     "text": "With it came Bell Labs, where the transistor was invented.",
+     "spoken": "With it came Bell Labs, where the transistor was invented.",
+     "hero": "PLAN: 6B: BELL LABS · THE TRANSISTOR · 1947 · 10 NOBEL PRIZES, NOKIA SAYS",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 80,
+     "text": "From 2016, phones with the Nokia name were made by another company, HMD, under licence.",
+     "spoken": "From twenty sixteen, phones with the Nokia name were made by another company, HMD, under licence.",
+     "hero": "PLAN: 6B: HMD · NOKIA-BRANDED PHONES UNDER LICENCE FROM 2016",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 81,
+     "text": "Nokia kept its patents: more than 26,000 patent families today.",
+     "spoken": "Nokia kept its patents: more than twenty-six thousand patent families today.",
+     "hero": "PLAN: 6C: 26,000+ PATENT FAMILIES · 20-F 2025",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "More than 250 companies license them, including Apple.",
+     "spoken": "More than two hundred fifty companies license them, including Apple.",
+     "hero": "PLAN: 6C: 250+ LICENSEES · INCLUDING APPLE",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 83,
+     "text": "So the company behind the iPhone pays Nokia to use its inventions.",
+     "spoken": "So the company behind the iPhone pays Nokia to use its inventions.",
+     "hero": "PLAN: 6C: OPEN QUESTION B ANSWERED (ring B returns); SETTLEMENT 14 JUN 2011 · AMOUNTS NOT PUBLIC",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.9
+    },
+    {
+     "id": 84,
+     "text": "In 2025, Nokia's sales were €19.9 billion, and its networks support over 4.4 billion mobile subscriptions.",
+     "spoken": "In twenty twenty-five, Nokia's sales were nineteen point nine billion euros, and its networks support over four point four billion mobile subscriptions.",
+     "hero": "PLAN: 6D: FY2025 €19.9 BILLION · 4.4 BILLION+ SUBSCRIPTIONS (NOKIA SAYS)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 85,
+     "text": "It employs about 78,000 people. 18,300 of them are in India: nearly one in four.",
+     "spoken": "It employs about seventy-eight thousand people. Eighteen thousand three hundred of them are in India: nearly one in four.",
+     "hero": "PLAN: 6D: ≈ 78,000 PEOPLE · 18,300 IN INDIA (78 figures, 18 lit)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "And its largest factory is in Chennai, making base stations for mobile networks.",
+     "spoken": "And its largest factory is in Chennai, making base stations for mobile networks.",
+     "hero": "PLAN: 6D: CHENNAI · BASE STATIONS · LARGEST SITE NOKIA OWNS (never the phone plant)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 87,
+     "text": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
+     "spoken": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
+     "hero": "PLAN: 6E: PAST -> FUTURE, twice (2B and 5B echoed)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 1.0
+    },
+    {
+     "id": 88,
+     "text": "So what can an ordinary person honestly take from this?",
+     "spoken": "So what can an ordinary person honestly take from this?",
+     "hero": "PLAN: 6E: WHAT TO TAKE FROM IT",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 89,
+     "text": "First: a leader's numbers can hide a shift in what customers value.",
+     "spoken": "First: a leader's numbers can hide a shift in what customers value.",
+     "hero": "PLAN: 6E: lesson plank 1",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.3
+    },
+    {
+     "id": 90,
+     "text": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
+     "spoken": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
+     "hero": "PLAN: 6E: lesson plank 2",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 91,
+     "text": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
+     "spoken": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
+     "hero": "PLAN: 6E: lesson plank 3",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 92,
+     "text": "Fourth: a company is not its most famous product.",
+     "spoken": "Fourth: a company is not its most famous product.",
+     "hero": "PLAN: 6E: lesson plank 4",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 93,
+     "text": "And for investors: market share is not a moat.",
+     "spoken": "And for investors: market share is not a moat.",
+     "hero": "PLAN: 6E: lesson plank 5",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.3
+    },
+    {
+     "id": 94,
+     "text": "Selling four in ten phones did not protect its shareholders.",
+     "spoken": "Selling four in ten phones did not protect its shareholders.",
+     "hero": "PLAN: 6E: the share price picture: Q4 2007 high vs Q3 2012 low",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.8
+    },
+    {
+     "id": 95,
+     "text": "But be careful with hindsight. The memo itself said: \"At that time, we thought we were making the right decisions;",
+     "spoken": "But be careful with hindsight. The memo itself said: At that time, we thought we were making the right decisions;",
+     "hero": "PLAN: 6F: the memo page returns: the hindsight sentence highlighted",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.2
+    },
+    {
+     "id": 96,
+     "text": "but, with the benefit of hindsight, we now find ourselves years behind.\"",
+     "spoken": "but, with the benefit of hindsight, we now find ourselves years behind.",
+     "hero": "PLAN: 6F: (continued)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.6
+    },
+    {
+     "id": 97,
+     "text": "And one famous story can't prove a rule. That is survivorship bias.",
+     "spoken": "And one famous story can't prove a rule. That is survivorship bias.",
+     "hero": "PLAN: 6F: SURVIVORSHIP BIAS (one lit raft among many dark: an illustration)",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 98,
+     "text": "Past results don't predict future returns, and nothing here is a recommendation.",
+     "spoken": "Past results don't predict future returns, and nothing here is a recommendation.",
+     "hero": "PLAN: 6F: PAST RESULTS / NOT A RECOMMENDATION re-worded on screen; DISCLAIMER; the arrow out left, then the turn onto U6 and the lift-off",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 3.6
+    },
+    {
+     "id": 99,
+     "text": "One year of phone profit had been worth more than the whole price.",
+     "spoken": "One year of phone profit had been worth more than the whole price.",
+     "hero": "PLAN: FINALE: the whole river; 1A's booms glow again",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    },
+    {
+     "id": 100,
+     "text": "But Nokia was never just its phones. That is why it is still here.",
+     "spoken": "But Nokia was never just its phones. That is why it is still here.",
+     "hero": "PLAN: FINALE: a violet glint runs down the whole river; 'THE PENNY' small; the end screen",
+     "typed": "PLAN (stage 1): see hero",
+     "gap_after": 0.5
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW TOPIC, NO NEW RESEARCH: every fact, figure, date and quote comes from pipeline/specs/L033_nokia_research.py and pipeline/specs/L033_nokia_sources.md (researched 29 Dec 2026; READ = opened that day, READ* = short verbatim quotes via a page tool, SECOND = second-hand, DERIVED = computed there). Its docstring, constants, derived values and asserts are copied verbatim into facts.py (the MODEL BLOCK, research lines 205-733); every spoken and on-screen number is computed in facts.py's FILM BLOCK with an assert for the rounding the narrator says.",
+  "CARE (research CARE section): the fall has EXPLANATIONS, each with its owner: the CEO's memo to staff, exact words as published by Engadget, 8 Feb 2011 (lines 51-53, 95-96; shown as a labelled RECREATION); the 2016 study (Vuori & Huy, Administrative Science Quarterly 61(1): 9-51, 76 interviews; lines 6, 54-58: 'a study found', 'the researchers wrote / argue', informants anonymous: 'one manager'); the numbers (20-F, Gartner). No single cause stated as fact. Living people (Ollila, Elop) by role, date and their own published words only; no blame, no mockery; no number or mark over a face.",
+  "HOOK (lines 1-4): Devices & Services 2007 operating profit EUR 7,584M [NOK-20F08] 20-F 2008 filed 5 Mar 2009, https://www.sec.gov/Archives/edgar/data/924613/000115697309000127/u06062e20vf.htm -> 'seven point five eight billion euros' (round(7.584, 2) = 7.58, asserted). Microsoft deal 3 Sep 2013: EUR 3.79B business + EUR 1.65B patent licence = EUR 5.44B [MS-2013] https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/ ; [NOK-20F14] 'total purchase price is EUR 5 440 million'. 7,584 / 5,440 = 1.39 ('≈ 1.4×' on screen); 2013 - 2007 = 6 ('six years later'). Both years always said. ONE LOG = EUR 100M: 75.84 vs 37.9 + 16.5 logs (computed). Nominal euros.",
+  "LINE 2: 'four in every ten phones' = Nokia's estimated device market share of 40% in Q4 2007 [NOK-6K-Q407] Form 6-K, 24 Jan 2008, https://www.sec.gov/Archives/edgar/data/924613/000110465908004275/a08-3602_16k.htm (all phones; full-year 2007 was 38%). Never 'one in two phones' (half = SMARTPHONES, line 41).",
+  "LINES 5-8: 'world's biggest phone maker' = [NOK-20F14] 'By 1998, Nokia was the world leader in mobile phones, a position it held for more than a decade.' Line 6 paraphrases one anonymous informant in [VH-ASQ16]: 'We knew [the iPhone] was coming out about a year in advance.' (shown on the study page, RECREATION). Loop A is paid in chapter IV (lines 54-58); loop B ('the company behind the iPhone pays Nokia') in chapter VI (lines 82-83): [NOK-20F25] 'more than 250 licensees ... including companies like Apple'; [NOK-20F11] 14 Jun 2011 settlement: a one-time payment and ongoing royalties (amounts confidential; never 'billions').",
+  "LINES 11-14: [NOK-20F14] 'Nokia's history dates back to 1865, when mining engineer Fredrik Idestam set up his first wood pulp mill at the Tammerkoski Rapids in Southwestern Finland. A few years later he opened a second mill on the banks of the Nokianvirta river, inspiring him to name the company Nokia Ab in 1871.' (20-F 2014 filed 19 Mar 2015, https://www.sec.gov/Archives/edgar/data/924613/000119312515098475/d861743d20f.htm). Myth avoided: Nokia began as a pulp mill, not a rubber-boot maker. Founding day (12 May) not used (Wikipedia only).",
+  "LINES 15-18: [NOK-20F14] 1967 merger of Nokia AB, Finnish Rubber Works ('rubber boots, tires and other rubber products founded in 1898') and Finnish Cable Works ('telephone and power cables founded in 1912'); 'The new Nokia Corporation had five businesses: rubber, cable, forestry, electronics and power generation.'; electronics department at the Cable Works in 1960 (screen only); 1982 'the world's first car phone for the Nordic Mobile Telephone analog standard'.",
+  "LINES 19-21: [NOK-20F14] 'On July 1, 1991 the first GSM call was made with a Nokia phone over the Nokia-built network of a Finnish operator called Radiolinja'. Who made the call (a politician) is left out (not read; no politics). The network is the thread paid off in chapter VI (line 77). Line 21 leads into the divestments (chapter II).",
+  "LINES 22-31: [NOK-20F14] 'In the early 1990s, Nokia made a strategic decision to focus on telecommunications as its core business'; 'paper, personal computers, rubber, footwear, chemicals, power plant, cable, aluminum and television businesses—were divested between 1989 and 1996' (the voice says 'by 1996': 1989 is not spoken, it would step back past 1991); [NOK-20F01] Ollila President of Nokia Mobile Phones 1990-1992, President and CEO from 1992; share 19% (1997), 'around 32%' (2000), Nokia's estimates; net sales EUR 8,849M (1997) -> 30,376M (2000): x3.43 'more than tripled' (asserted); [ETLA-10] 1% of Finnish GDP (1995) -> 4% (2000): 'quadrupled in five years'. 'Even the rubber boots': the rubber and footwear businesses are in the 20-F's list.",
+  "LINES 32-35 (the 1100; the voice never says the number: '1100' would read as a year to make_beats' chronology lint, so the model name is on screen only): [GWR] Guinness World Records, 'Biggest-selling mobile phone': the Nokia 1100, 'launched in 2003 and known by its developers simply as 'The Penny', has shipped more than 250 million units' (read 29 Dec 2026), https://www.guinnessworldrecords.com/world-records/106742-biggest-selling-mobile-phone ; [KW-07] Knowledge@Wharton 23 Aug 2007: 'The Nokia 1100, the first made-for-India phone', a torch in the phone. The 1100's 'radio' and the 'billionth phone in Nigeria' are not used (LEFT_OUT).",
+  "LINES 36-39: [PTI-06] PTI via Business Standard 11 Mar 2006: the Sriperumbudur (near Chennai) plant, production from 2 Jan 2006, 'completed in a record period of 23 weeks', Nokia's 10th factory; [KW-07] Nokia 'commands a 58% market share for mobile phones' in India and the Chennai plant 'has crossed 25 million handsets' (Aug 2007). Only Wharton's 58% is used (other India shares differ by measure: LEFT_OUT).",
+  "LINES 40-44: [NOK-20F07] 2007 volume 437 million, smartphone share 'approximately 50%'; 437M / 365 = 1.20M a day (asserted 'about 1.2 million a day'); [NOK-20F08] D&S 2007 net sales EUR 37,705M, operating profit 7,584M, margin 20.1% ('about one euro in every five'); market value end-2007 ≈ EUR 102B DERIVED: close 28 Dec 2007 EUR 26.52 x 3,845,949,952 shares (issued minus held by the Group) [NOK-20F07] -> 'about a hundred billion euros', on screen CALCULATED FROM NOKIA'S ANNUAL REPORTS. [APPLE-07] iPhone announced 9 Jan 2007 (San Francisco), on sale in the US June 2007; line 44 says 'that January ... had announced' (the year is not stepped back in the text).",
+  "LINES 45-50: [NOK-20F08] 468 million phones in 2008 (the most in UNITS_M); 468M / 366 days / 86,400 s = 14.8 a second ('about fifteen', asserted); [TMO-08] T-Mobile G1 in US stores from 22 Oct 2008; MYTH CHECK (LEFT_OUT): the Nokia 7710 with touch screen and pen announced 2 Nov 2004 [RCR-04] (more than two years before 9 Jan 2007, asserted with dates; the year is on screen only), the 5800 (Oct 2008) 'one and a half years late' [INSEAD-15], 'first touch-phone' [VH-ASQ16]; Gartner Symbian share of smartphones sold 52.4% (2008) [TC-10] -> 37.6% (2010) [CW-11] -> '52%' / '38%'.",
+  "LINES 51-53, 95-96 (the memo): exact sentences from Engadget's full text, 8 Feb 2011 [ENG-MEMO] https://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/ : 'The battle of devices has now become a war of ecosystems' / 'We fell behind, we missed big trends, and we lost time.' / 'At that time, we thought we were making the right decisions; but, with the benefit of hindsight, we now find ourselves years behind.' Stephen Elop, CEO from 21 Sep 2010 [NOK-20F10]. Line 54 'In other words, ...' was cut (the narrator does not interpret the memo).",
+  "LINES 54-58 (the study): [VH-ASQ16] 76 interviews, Nov 2012 - Feb 2014; shared fear, temporal myopia; [INSEAD-15] 22 Sep 2015: 'top managers were afraid of the external environment and not meeting their quarterly targets' (line 55 paraphrases, attributed); 'We argue that it was none of the above.' (complacency, not seeing the iPhone coming, technical inferiority: line 58 = THEIR argument); the keyboard-phones informant quote (line 57 paraphrases; on screen only with '...' for 'goddamn'). The study's characterisations of named or identifiable people are NOT used (CARE).",
+  "LINES 59-65: [NOK-6K-2011] 11 Feb 2011 Windows Phone as 'principal smartphone strategy'; [NOK-20F12] April 2011 plan to cut about 4,000 jobs; June 2012 actions 'up to 10 000 positions globally by the end of 2013' ('plans for up to ten thousand'; not claimed as additional); Strategy Analytics 21% share in 2012 (quoted in the 20-F); Smart Devices 103.6M (2010) -> 35.1M (2012): -66% 'by two-thirds in two years'; D&S 2012 operating loss EUR 1,100M; share price Q4 2007 high EUR 28.60 -> Q3 2012 low EUR 1.33: -95.3%, under five years (asserted with dates; the 2000 high of EUR 64.88 is NOT 'the peak' meant here, so line 64 says 'in under five years', not 'from its peak').",
+  "LINES 66-70: [NOK-20F14] Siemens' 50% of NSN for EUR 1.7B, announced 1 Jul 2013, closed 7 Aug 2013; Microsoft 3 Sep 2013: EUR 3.79B for Devices & Services + EUR 1.65B for a 10-year patent licence (and option) [MS-2013]; 'approximately 32,000 people are expected to transfer'. MYTH avoided: Microsoft bought the phone business, not Nokia (line 70); Nokia emerged with Networks, HERE and Technologies.",
+  "LINES 71-73 (CARE: India plainly): [NOK-SALE14] 25 Apr 2014 completion; 'Nokia's manufacturing facilities in Chennai in India and Masan in the Republic of Korea not transferring to Microsoft'; [REG-14] Nokia statement 7 Oct 2014: 'suspend handset production at the Sriperumbudur facility from 1st November'; [AFP-14] Microsoft ending its contract; [PCW-14] assets frozen in a tax dispute; workforce 6,600 [REG-14] / 7,000 [AFP-14] -> 'thousands'. No blame, no politics, no amounts; The Register's '13 million devices a month' is not used.",
+  "LINES 74-75 (Microsoft's own figures, no gloating): [MS-2014] 17 Jul 2014: up to 18,000 positions, 'about 12,500 professional and factory positions' related to the Nokia Devices and Services business; [MS-2015] 8 Jul 2015: 'impairment charge of approximately $7.6 billion related to assets associated with the acquisition of the Nokia Devices and Services (NDS) business' and 'reduction of up to 7,800 positions, primarily in the phone business' (US$ = Microsoft's own figure, no conversion).",
+  "LINES 77-83: Nokia kept networks [NOK-20F14]; [NOK-20F15] Alcatel Lucent all-share offer valued at EUR 15.6B, announced 15 Apr 2015, settled 7 Jan 2016; Bell Labs [NOK-WEB] '1947 Transistor: We invent the transistor' and '10 Nobel Prizes' (year and prizes on screen only: 1947 would step back in the text); HMD's exclusive 10-year licence for Nokia-branded phones from 2016 [NOK-20F25] (amended to expire by March 2026; feature phones to March 2029 in limited countries: TIME_SENSITIVE); '26 000+ patent families', 'more than 250 licensees across all our programs, including companies like Apple' [NOK-20F25]. HERE's EUR 2.8B sale was cut from the voice (screen optional).",
+  "LINES 84-86: [NOK-Q4-2025] FY2025 net sales EUR 19,889M (+3%), 29 Jan 2026 -> 'nineteen point nine billion euros'; [NOK-WEB] '4.4bn+ mobile subscriptions supported by Nokia networks' (read 29 Dec 2026); [NOK-20F25] ~78,000 average employees in 2025, 18,300 in India (23.5%: 'nearly one in four', asserted); own factory 'Chennai: Base Stations, Radio Controllers and Transmission Systems, Fixed Networks' 15,500 m2, the largest owned production site listed ('its largest factory'). NOT claimed to be the same building as the 2006 phone plant (CARE).",
+  "LINES 87-98 (lessons, balanced; from the research STORY): copyable: a leader's numbers can hide a shift in what customers value; hardware vs software and ecosystems ('a war of ecosystems'); fear and short-term targets stop bad news travelling up; a company is not its most famous product; market share is not a moat (line 94: four in ten phones in Q4 2007 did not protect shareholders: the share price fell 95% by Q3 2012). Limits: hindsight (the memo's own sentence, lines 95-96), survivorship bias (line 97), many choices looked reasonable then. Line 98: 'Past results don't predict future returns, and nothing here is a recommendation.' On screen: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH NOKIA, HMD, MICROSOFT OR APPLE. No advice to buy, sell or hold any security.",
+  "FINALE (lines 99-100): line 99 repeats the hook's comparison without years (2007 < 2025 would step back in the text; the screen shows both years on 1A's booms, which light again); line 100 is the lesson 'a company is not its most famous product' in the film's own words (Nokia's FY2025 sales of EUR 19.9B without phones, line 84).",
+  "LEFT OUT (research LEFT_OUT): 'We didn't do anything wrong, but somehow, we lost' (no primary source: never used); 'Nokia ignored touch screens' / 'didn't see the iPhone coming' / 'complacent' as plain facts; 'one in two phones'; 'Microsoft bought Nokia'; 'Nokia began as a rubber-boot company'; 'Nokia invented Snake' (Snake is not mentioned at all); 'Android killed Nokia overnight'; Trojan-horse / Osborne-effect claims; the study's anonymous characterisations of 'the CEO' / 'the chairman'; the 2000 market value (≈ EUR 303B derived: not used in stage 1); today's market value (aggregator); the WSJ drop-test anecdote; inflation adjustment of any kind.",
+  "CHRONOLOGY (rule 4 and make_beats' lint): after take 1 every year in the text is >= the last one; years that would step back (1989, 1947, 2004, 2007 in chapters VI and the finale, 1995) are on screen only. Take 1 is the cold open + chapter I (1865-1991, forward after line 10's bridge 'It started in 1865').",
+  "VOICE (Chatterbox, films/_kit/voice.json): pronunciation test first (scratchpad/L033/names/, small.en + medium.en beam 5, 29 Dec 2026): Nokia, Nokianvirta ('Nokian-Virta'), Symbian, MeeGo, Lumia, Espoo, Alcatel-Lucent, HMD, GSM / 'G S M', NMT / 'N M T', twenty-F ('20F'), euros: heard right; Idestam ('E. DeStam': the Finnish EE-des-tam), Tammerkoski ('Temerkoski'), Ollila ('Alila'), Kallasvuo ('Kalasvua'), Elop ('Ellup'), Siilasmaa ('Silasmaya'): phonetic matches of an English reading, accepted (Kallasvuo and Siilasmaa are not in the script); Sriperumbudur plain was heard 'Sripur-Umbudur', respelled in `spoken` as 'Shree-perum-budur' (heard 'Sri Perambudur'). Spelled-out 'G S M' / 'N M T' are used in `spoken`."
+ ]
+}

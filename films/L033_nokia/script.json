@@ -488,7 +488,7 @@
      "text": "In February 2011, Nokia chose Microsoft's Windows Phone for its smartphones.",
      "spoken": "In February twenty eleven, Nokia chose Microsoft's Windows Phone for its smartphones.",
      "hero": "4F: six panels laid out; 11 FEB 2011 lands on 'February'; WINDOWS PHONE lit; 'its principal smartphone strategy'",
-     "typed": "11 FEB 2011 · WINDOWS PHONE · 'ITS PRINCIPAL · SMARTPHONE STRATEGY' · NOKIA RELEASE · 11 FEB 2011 · NOKIA 20-F 2008, 2011, 2012 · 2012 SHARE: STRATEGY ANALYTICS (IN THE 20-F 2012) · EUROS OF EACH YEAR · NOT ADJUSTED FOR INFLATION · PHONE UNIT = DEVICES & SERVICES",
+     "typed": "11 FEB 2011 · WINDOWS PHONE · 'ITS PRINCIPAL · SMARTPHONE STRATEGY' · NOKIA RELEASE · 11 FEB 2011 · NOKIA 20-F 2008, 2011, 2012 · EUROS OF EACH YEAR · NOT ADJUSTED FOR INFLATION · PHONE UNIT = DEVICES & SERVICES",
      "gap_after": 0.5
     },
     {
@@ -512,7 +512,7 @@
      "text": "Its smartphone shipments had fallen by two-thirds in two years.",
      "spoken": "Its smartphone shipments had fallen by two-thirds in two years.",
      "hero": "4F: SMARTPHONES SHIPPED as two planks on one scale (103.6M in 2010, 35.1M in 2012); the missing two-thirds dashed and −66% (violet, COMPUTED) on 'two-thirds'",
-     "typed": "SMARTPHONES SHIPPED · 2010 · 103.6 MILLION · 2012 · 35.1 MILLION · −66% · COMPUTED · 2010 TO 2012",
+     "typed": "SMARTPHONES SHIPPED · 2010 · 103.6M · 2012 · 35.1M · −66% · COMPUTED · 2010 TO 2012",
      "gap_after": 0.4
     },
     {
@@ -641,192 +641,192 @@
      "id": 77,
      "text": "Remember the network behind that first GSM call? That was what Nokia kept.",
      "spoken": "Remember the network behind that first G S M call? That was what Nokia kept.",
-     "hero": "PLAN: 6A: 1F's network sketch returns: KEPT",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6A: 1F's generic network sketch returns (same drawing, links draw on on 'call'); 1 JUL 1991 lands on 'first' · FIRST CALL ON GSM; 5F's three planks: NOKIA NETWORKS lit and KEPT sprayed violet through a stencil plate on 'kept'",
+     "typed": "1 JUL 1991 · FIRST CALL ON GSM · NOKIA PHONE · NOKIA-BUILT NETWORK · THE NETWORK OF CHAPTER I · 20-F 2014 · LEFT AFTER THE SALE · 2014 · NOKIA NETWORKS · HERE · NOKIA TECHNOLOGIES · KEPT",
      "gap_after": 0.5
     },
     {
      "id": 78,
      "text": "In 2015, it agreed to buy Alcatel-Lucent, for €15.6 billion in shares.",
      "spoken": "In twenty fifteen, it agreed to buy Alcatel-Lucent, for fifteen point six billion euros in shares.",
-     "hero": "PLAN: 6B: ALCATEL-LUCENT · €15.6B · ALL SHARES",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6B: 15 APR 2015 lands on 'twenty fifteen'; ALCATEL-LUCENT lit; €15.6 BILLION (violet) on 'fifteen point six'; ALL-SHARE DEAL lit and a violet seal pressed on a fan of generic share certificates (ILLUSTRATION) on 'shares'",
+     "typed": "15 APR 2015 · ALCATEL-LUCENT · €15.6 BILLION · ALL-SHARE DEAL · ILLUSTRATION · COMPLETED JAN 2016 · 20-F 2015",
      "gap_after": 0.4
     },
     {
      "id": 79,
      "text": "With it came Bell Labs, where the transistor was invented.",
      "spoken": "With it came Bell Labs, where the transistor was invented.",
-     "hero": "PLAN: 6B: BELL LABS · THE TRANSISTOR · 1947 · 10 NOBEL PRIZES, NOKIA SAYS",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6B: BELL LABS lit; a transistor's circuit symbol inked violet and 1947 (violet) on 'transistor'; 10 NOBEL PRIZES · NOKIA SAYS appears after 'invented'",
+     "typed": "BELL LABS · VIA ALCATEL-LUCENT, 2016 · 1947 · ITS SYMBOL · THE TRANSISTOR · 10 NOBEL PRIZES · NOKIA SAYS · NOKIA.COM",
      "gap_after": 0.5
     },
     {
      "id": 80,
      "text": "From 2016, phones with the Nokia name were made by another company, HMD, under licence.",
      "spoken": "From twenty sixteen, phones with the Nokia name were made by another company, HMD, under licence.",
-     "hero": "PLAN: 6B: HMD · NOKIA-BRANDED PHONES UNDER LICENCE FROM 2016",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6B: FROM 2016 lands on 'twenty sixteen'; a generic phone lights and its paper name tag NOKIA is printed on 'Nokia name'; HMD (plain) on 'HMD'; UNDER LICENCE (violet) on 'licence'",
+     "typed": "FROM 2016 · NOKIA · GENERIC DRAWING · HMD · NOKIA-BRANDED PHONES · UNDER LICENCE · EXCLUSIVE TO MAR 2026 · NOKIA 20-F 2025",
      "gap_after": 0.6
     },
     {
      "id": 81,
      "text": "Nokia kept its patents: more than 26,000 patent families today.",
      "spoken": "Nokia kept its patents: more than twenty-six thousand patent families today.",
-     "hero": "PLAN: 6C: 26,000+ PATENT FAMILIES · 20-F 2025",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6C: NOKIA TECHNOLOGIES: 26 log ends hammered one by one with a violet timber mark from 'more than'; 26,000+ (violet) on 'twenty-six' · PATENT FAMILIES",
+     "typed": "NOKIA TECHNOLOGIES · 26,000+ · PATENT FAMILIES · ONE MARKED LOG = 1,000 FAMILIES · NOKIA 20-F 2025 · BOTH FIGURES",
      "gap_after": 0.4
     },
     {
      "id": 82,
      "text": "More than 250 companies license them, including Apple.",
      "spoken": "More than two hundred fifty companies license them, including Apple.",
-     "hero": "PLAN: 6C: 250+ LICENSEES · INCLUDING APPLE",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6C: 250 paper licence tags inked from 'two hundred' to 'companies'; 250+ (violet) · LICENSEES; one tag pulled out: APPLE (plain type) lit on 'Apple'",
+     "typed": "250+ · LICENSEES · ONE TAG = ONE LICENSEE · APPLE",
      "gap_after": 0.4
     },
     {
      "id": 83,
      "text": "So the company behind the iPhone pays Nokia to use its inventions.",
      "spoken": "So the company behind the iPhone pays Nokia to use its inventions.",
-     "hero": "PLAN: 6C: OPEN QUESTION B ANSWERED (ring B returns); SETTLEMENT 14 JUN 2011 · AMOUNTS NOT PUBLIC",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6C: 1B's ring B returns and closes: OPEN QUESTION B · ANSWERED; the question lit; SETTLEMENT 14 JUN 2011 · ONE-TIME PAYMENT + ONGOING ROYALTIES · AMOUNTS NOT PUBLIC (small)",
+     "typed": "B · OPEN QUESTION B · ANSWERED · WHY DOES APPLE PAY NOKIA TODAY? · SETTLEMENT 14 JUN 2011 · ONE-TIME PAYMENT + ONGOING ROYALTIES · AMOUNTS NOT PUBLIC · NOKIA 20-F 2011",
      "gap_after": 0.9
     },
     {
      "id": 84,
      "text": "In 2025, Nokia's sales were €19.9 billion, and its networks support over 4.4 billion mobile subscriptions.",
      "spoken": "In twenty twenty-five, Nokia's sales were nineteen point nine billion euros, and its networks support over four point four billion mobile subscriptions.",
-     "hero": "PLAN: 6D: FY2025 €19.9 BILLION · 4.4 BILLION+ SUBSCRIPTIONS (NOKIA SAYS)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6D: NET SALES on one scale (ONE LOG = €1 BILLION): 2007 THE PHONE UNIT ALONE €37.7B; 2025 · ALL OF NOKIA lands; 19.9 logs fill and €19.9 BILLION (violet) on 'nineteen point nine'; three masts light; 4.4 BILLION+ (violet) on 'four point four'",
+     "typed": "NET SALES · ONE LOG = €1 BILLION · 2007 · THE PHONE UNIT ALONE · €37.7B · 2025 · ALL OF NOKIA · €19.9 BILLION · EUROS OF EACH YEAR · NOT ADJUSTED FOR INFLATION · 4.4 BILLION+ · MOBILE SUBSCRIPTIONS · ON NOKIA NETWORKS · NOKIA SAYS",
      "gap_after": 0.5
     },
     {
      "id": 85,
      "text": "It employs about 78,000 people. 18,300 of them are in India: nearly one in four.",
      "spoken": "It employs about seventy-eight thousand people. Eighteen thousand three hundred of them are in India: nearly one in four.",
-     "hero": "PLAN: 6D: ≈ 78,000 PEOPLE · 18,300 IN INDIA (78 figures, 18 lit)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6D: 78 figures (ONE FIGURE = 1,000 PEOPLE) lit on 'seventy-eight' (≈ 78,000); 18.3 of them violet and 18,300 on 'Eighteen' · IN INDIA; ≈ 1 IN 4 · COMPUTED on 'one in four'",
+     "typed": "PEOPLE · 2025 AVERAGE · ≈ 78,000 · 18,300 · IN INDIA · ≈ 1 IN 4 · COMPUTED · ONE FIGURE = 1,000 PEOPLE · 20-F 2025",
      "gap_after": 0.4
     },
     {
      "id": 86,
      "text": "And its largest factory is in Chennai, making base stations for mobile networks.",
      "spoken": "And its largest factory is in Chennai, making base stations for mobile networks.",
-     "hero": "PLAN: 6D: CHENNAI · BASE STATIONS · LARGEST SITE NOKIA OWNS (never the phone plant)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6D: NOKIA FACTORY · 2025: CHENNAI lit on 'Chennai'; BASE STATIONS on 'base stations'; 15,500 m² · LARGEST SITE NOKIA OWNS (20-F 2025, by floor area); a generic mast; never claimed to be the old phone plant",
+     "typed": "NOKIA FACTORY · 2025 · CHENNAI · BASE STATIONS · RADIO CONTROLLERS, TRANSMISSION · 15,500 m² · LARGEST SITE NOKIA OWNS · NOKIA 20-F 2025 · BY FLOOR AREA",
      "gap_after": 0.8
     },
     {
      "id": 87,
      "text": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
      "spoken": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
-     "hero": "PLAN: 6E: PAST -> FUTURE, twice (2B and 5B echoed)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: THE SELL-OFFS: 2F's tally stick (1ST · 1989-1996 · 9 BUSINESSES cut); its pencilled second notch cut violet on 'Twice': 2ND · 2013-2014 · THE PHONES",
+     "typed": "THE SELL-OFFS · 1ST · 1989-1996 · 9 BUSINESSES · 2ND · 2013-2014 · THE PHONES",
      "gap_after": 1.0
     },
     {
      "id": 88,
      "text": "So what can an ordinary person honestly take from this?",
      "spoken": "So what can an ordinary person honestly take from this?",
-     "hero": "PLAN: 6E: WHAT TO TAKE FROM IT",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: WHAT TO TAKE FROM IT lit on 'take'; five lesson planks laid out pale",
+     "typed": "WHAT TO TAKE FROM IT · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE",
      "gap_after": 0.6
     },
     {
      "id": 89,
      "text": "First: a leader's numbers can hide a shift in what customers value.",
      "spoken": "First: a leader's numbers can hide a shift in what customers value.",
-     "hero": "PLAN: 6E: lesson plank 1",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: lesson plank 1 nailed down on 'First'",
+     "typed": "1 · STRONG NUMBERS CAN MASK CHANGE · CHAPTER III: €7.58B PROFIT IN 2007",
      "gap_after": 0.3
     },
     {
      "id": 90,
      "text": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
      "spoken": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
-     "hero": "PLAN: 6E: lesson plank 2",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: lesson plank 2 nailed down on 'Second'",
+     "typed": "2 · PLATFORMS OUTLAST DEVICES · CHAPTER IV: SYMBIAN 52% TO 38%",
      "gap_after": 0.6
     },
     {
      "id": 91,
      "text": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
      "spoken": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
-     "hero": "PLAN: 6E: lesson plank 3",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: lesson plank 3 nailed down on 'Third'",
+     "typed": "3 · FEAR KEEPS BAD NEWS DOWN · CHAPTER IV: THE STUDY'S FINDING",
      "gap_after": 0.6
     },
     {
      "id": 92,
      "text": "Fourth: a company is not its most famous product.",
      "spoken": "Fourth: a company is not its most famous product.",
-     "hero": "PLAN: 6E: lesson plank 4",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: lesson plank 4 nailed down on 'Fourth'",
+     "typed": "4 · A FIRM IS MORE THAN ITS HIT · CHAPTER VI: NETWORKS, PATENTS, BELL LABS",
      "gap_after": 0.6
     },
     {
      "id": 93,
      "text": "And for investors: market share is not a moat.",
      "spoken": "And for investors: market share is not a moat.",
-     "hero": "PLAN: 6E: lesson plank 5",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: lesson plank 5 nailed down on 'investors'",
+     "typed": "5 · A BIG SHARE IS NO SHIELD · FOR INVESTORS · SEE CHAPTERS III-IV",
      "gap_after": 0.3
     },
     {
      "id": 94,
      "text": "Selling four in ten phones did not protect its shareholders.",
      "spoken": "Selling four in ten phones did not protect its shareholders.",
-     "hero": "PLAN: 6E: the share price picture: Q4 2007 high vs Q3 2012 low",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6E: 1A's ten phones, four lit on 'four' (4 IN 10 · Q4 2007); 4F's share-price bars, small: €1.33 on 'did not', −95% (violet) on 'protect'",
+     "typed": "SHARE PRICE · HELSINKI · 4 IN 10 · PHONES · Q4 2007 · €28.60 · €1.33 · −95% · Q4 2007 HIGH → Q3 2012 LOW · PAST PRICES · NOT A FORECAST",
      "gap_after": 0.8
     },
     {
      "id": 95,
      "text": "But be careful with hindsight. The memo itself said: \"At that time, we thought we were making the right decisions;",
      "spoken": "But be careful with hindsight. The memo itself said: At that time, we thought we were making the right decisions;",
-     "hero": "PLAN: 6F: the memo page returns: the hindsight sentence highlighted",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6F: HINDSIGHT lit; 4D's memo page returns (NOKIA · CEO'S MEMO TO STAFF · RECREATION · MEMO TEXT AS PUBLISHED BY ENGADGET · 8 FEB 2011); its hindsight sentence highlighted on its words",
+     "typed": "HINDSIGHT · MANY CHOICES LOOKED REASONABLE THEN · NOKIA · CEO'S MEMO TO STAFF · RECREATION · ONLY THE MEMO'S OWN WORDS · MEMO TEXT AS PUBLISHED BY ENGADGET · 8 FEB 2011 · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH NOKIA, HMD, MICROSOFT OR APPLE",
      "gap_after": 0.2
     },
     {
      "id": 96,
      "text": "but, with the benefit of hindsight, we now find ourselves years behind.\"",
      "spoken": "but, with the benefit of hindsight, we now find ourselves years behind.",
-     "hero": "PLAN: 6F: (continued)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6F: the memo page's sentence highlighted to 'years behind'",
+     "typed": "(the memo page)",
      "gap_after": 0.6
     },
     {
      "id": 97,
      "text": "And one famous story can't prove a rule. That is survivorship bias.",
      "spoken": "And one famous story can't prove a rule. That is survivorship bias.",
-     "hero": "PLAN: 6F: SURVIVORSHIP BIAS (one lit raft among many dark: an illustration)",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6F: SURVIVORSHIP BIAS: 24 small rafts on a patch of water, all but one sinking dark on 'one famous story'; the one left ringed violet on 'survivorship bias': ONE STORY TOLD · MANY NEVER TOLD · ILLUSTRATION",
+     "typed": "SURVIVORSHIP BIAS · ONE STORY TOLD · MANY NEVER TOLD · ILLUSTRATION",
      "gap_after": 0.5
     },
     {
      "id": 98,
      "text": "Past results don't predict future returns, and nothing here is a recommendation.",
      "spoken": "Past results don't predict future returns, and nothing here is a recommendation.",
-     "hero": "PLAN: 6F: PAST RESULTS / NOT A RECOMMENDATION re-worded on screen; DISCLAIMER; the arrow out left, then the turn onto U6 and the lift-off",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "6F: PAST RESULTS · NO PREDICTION and NOT A RECOMMENDATION lit on their words; F.DISCLAIMER on two rows; the violet arrow out left; then the finale's turn onto U6 and the lift-off to the whole river",
+     "typed": "PAST RESULTS · NO PREDICTION · NOT A RECOMMENDATION · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH NOKIA, HMD, MICROSOFT OR APPLE · (U6) VI · WHAT WAS LEFT · NETWORKS · BELL LABS · 26,000+ PATENT FAMILIES · A COMPANY IS NOT ITS MOST FAMOUS PRODUCT",
      "gap_after": 3.6
     },
     {
      "id": 99,
      "text": "One year of phone profit had been worth more than the whole price.",
      "spoken": "One year of phone profit had been worth more than the whole price.",
-     "hero": "PLAN: FINALE: the whole river; 1A's booms glow again",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "FINALE: the whole river; 1A's two booms glow violet again; 2007 PROFIT · €7.58B on 'phone profit' and 2013 PRICE · €5.44B on 'whole price' above the world (the years the voice leaves out); the closing rows",
+     "typed": "2007 PROFIT · €7.58B · 2013 PRICE · €5.44B · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH NOKIA, HMD, MICROSOFT OR APPLE",
      "gap_after": 0.5
     },
     {
      "id": 100,
      "text": "But Nokia was never just its phones. That is why it is still here.",
      "spoken": "But Nokia was never just its phones. That is why it is still here.",
-     "hero": "PLAN: FINALE: a violet glint runs down the whole river; 'THE PENNY' small; the end screen",
-     "typed": "PLAN (stage 1): see hero",
+     "hero": "FINALE: a violet glint runs down the whole river from the rapids to the exit; 3A's 'THE PENNY' glows and is sprayed again, small; the end screen (the right 40 % plain forest edge)",
+     "typed": "'THE PENNY'",
      "gap_after": 0.5
     }
    ]

@@ -68,6 +68,17 @@ Added in stage 3 (chapters IV-V):
     People        n small GENERIC figures (a count of people: one figure = a stated number), lit in steps, fractional last
                   figure, move= walks them (4F job cuts, 5B the staff who transfer, 5E Microsoft's cuts)
     VBars         plain vertical bars on one scale drawn up from a base line (4F share price)
+Added in stage 4 (chapter VI and the finale):
+    Transistor    a transistor drawn as its GENERIC circuit symbol, pale until lit violet (6B, Bell Labs)
+    TagPhone      a GENERIC phone with a paper NAME TAG on a string (the name lent under licence: 6B, HMD)
+    ShareCerts    an ILLUSTRATION of a deal paid in shares: three generic certificates fanned, a violet seal pressed (6B)
+    MarkedLogs    n log ends stamped one by one with a violet TIMBER MARK (the owner's mark: 6C, patent families)
+    TagField      n small paper licence tags inked one by one, one slot left for the tag pulled out (6C, licensees)
+    LessonPlank   a lesson on a plank nailed down: violet numeral roundel, dark type, a small sub, two nails (6E)
+    RaftField     SURVIVORSHIP BIAS as a picture: small rafts on drawn water, all but one sinking dark (6F)
+    MastRow       n GENERIC lattice masts whose radio arcs light violet with a soft pulse (6D)
+    Halo          a soft violet glow round a world rect, for the far end view (finale: 1A's booms, 3A's 'THE PENNY')
+    river_path_pts, Glint   the river's centre line downstream; a violet glint running down the whole river (finale)
 All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
 docstring), not in a chapter module.
 """
@@ -2793,3 +2804,511 @@ class VBars(Item):
             c.drawRect(R.makeOffset(10, 14), paint((0, 0, 0), 0.25 * a, blur=10))
             c.drawRect(R, paint(rgb, a))
         c.drawLine(self.x0, self.y, self.x1, self.y, paint(INK, 0.85 * a, stroke=8))
+
+
+# ====================================================================== Added in stage 4 (chapter VI and the finale)
+
+class Transistor(Item):
+    """6B: a GENERIC transistor drawn as its circuit symbol in ink on the deck (a circle; the base bar with its lead; the
+    collector and the emitter leads, the emitter's arrow), lit violet at lit_t (the symbol's lines draw on from t_in over
+    0.4 s, pale). (x, y) = centre, s = the circle's radius. Transistor(x, y, s, t_in, lit_t)"""
+    z = 26
+
+    def __init__(self, x, y, s, t_in, lit_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.lit_t = x, y, s, lit_t
+
+    def bounds(self, res):
+        R = self.s * 2.6
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("pencil", self.lit_t, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.35)
+        s, x, y = self.s, self.x, self.y
+        rgb = _mix(GHOST, INK, v)
+        p = paint(rgb, a, stroke=s * 0.07); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawCircle(x, y, s, p)
+        bx = x - s * 0.32
+        c.drawLine(bx, y - s * 0.55, bx, y + s * 0.55, paint(rgb, a, stroke=s * 0.13))      # the base bar
+        c.drawLine(x - s * 1.9, y, bx, y, p)                                                 # the base lead
+        c.drawLine(bx, y - s * 0.25, x + s * 0.42, y - s * 0.72, p)                          # collector
+        c.drawLine(x + s * 0.42, y - s * 0.72, x + s * 0.42, y - s * 1.9, p)
+        c.drawLine(bx, y + s * 0.25, x + s * 0.42, y + s * 0.72, p)                          # emitter
+        c.drawLine(x + s * 0.42, y + s * 0.72, x + s * 0.42, y + s * 1.9, p)
+        ang = math.atan2(0.47, 0.74)                                                         # the emitter's arrow
+        hx, hy = x + s * 0.30, y + s * 0.645
+        ar = skia.Path()
+        L_ = s * 0.32
+        ar.moveTo(hx, hy)
+        ar.lineTo(hx - L_ * math.cos(ang - 0.45), hy - L_ * math.sin(ang - 0.45))
+        ar.lineTo(hx - L_ * math.cos(ang + 0.45), hy - L_ * math.sin(ang + 0.45))
+        ar.close()
+        c.drawPath(ar, paint(_mix(GHOST, ACCENT, v), a))
+        if v > 0:
+            c.drawCircle(x, y, s * (1.0 + 0.10 * v), paint(ACCENT, 0.9 * a * v, stroke=s * 0.06))
+
+
+class TagPhone(Item):
+    """6B: a GENERIC touch-screen phone lying on the deck (draw_smartphone: no real model) with a small paper NAME TAG tied
+    to it by a string; the tag's word (plain type, e.g. NOKIA: the name lent under licence) is printed at lit_t; the
+    phone lights at phone_t. (x, y) = the phone's centre. TagPhone(x, y, h, t_in, phone_t, lit_t, text, size)"""
+    z = 26
+
+    def __init__(self, x, y, h, t_in, phone_t, lit_t, text, size=86, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.h, self.phone_t, self.lit_t, self.text, self.size = x, y, h, phone_t, lit_t, text, size
+
+    def _tag(self, res):
+        tw_ = kit.text_width(res, self.text, self.size, "cond", 0.06)
+        w, h = tw_ + self.size * 1.3, self.size * 1.7
+        cx, cy = self.x + self.h * 0.95 + w / 2, self.y - self.h * 0.18
+        return cx, cy, w, h
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.h, self.y - self.h, self.h * 4.5, self.h * 2)
+
+    def texts_for_check(self, res):
+        cx, cy, w, h = self._tag(res)
+        return [(self.text, self.size, "cond", (cx + self.size * 0.15, cy + self.size * 0.34))]
+
+    def cues(self):
+        return [("slide", self.lit_t, 0.25, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w = self.h * 0.5
+        draw_smartphone(c, self.x, self.y, w, self.h, a=a, lit=ramp(t, self.phone_t, 0.3))
+        cx, cy, tw_, th = self._tag(res)
+        v = ramp(t, self.lit_t, 0.3)
+        sp = paint(_shade(ROPE, 0.8), a, stroke=7); sp.setStrokeCap(skia.Paint.kRound_Cap)
+        pth = skia.Path(); pth.moveTo(self.x + w * 0.38, self.y - self.h * 0.40)
+        pth.cubicTo(self.x + w * 0.9, self.y - self.h * 0.55, cx - tw_ / 2 - 80, cy - 60, cx - tw_ / 2 + 20, cy)
+        c.drawPath(pth, sp)
+        R = skia.Rect.MakeXYWH(cx - tw_ / 2, cy - th / 2, tw_, th)
+        tag = skia.Path(); tag.moveTo(R.left() + th * 0.35, R.top()); tag.lineTo(R.right(), R.top())
+        tag.lineTo(R.right(), R.bottom()); tag.lineTo(R.left() + th * 0.35, R.bottom()); tag.lineTo(R.left(), cy); tag.close()
+        sh_ = skia.Path(tag); sh_.offset(10, 14)
+        c.drawPath(sh_, paint((0, 0, 0), 0.25 * a, blur=10))
+        c.drawPath(tag, paint(_mix((226, 218, 200), PAPER, v), a))
+        c.drawPath(tag, paint((150, 138, 118), 0.7 * a, stroke=4))
+        c.drawCircle(R.left() + th * 0.30, cy, th * 0.09, paint((150, 138, 118), a, stroke=4))
+        draw_text(c, res, self.text, cx + self.size * 0.15, cy + self.size * 0.34, self.size, "cond",
+                  _mix((176, 164, 146), INK, v), a, 0.06, "center")
+
+
+class ShareCerts(Item):
+    """6B: an ILLUSTRATION of a deal paid IN SHARES: three generic share certificates fanned on the deck (paper, a double
+    border, grey rows, no company name, no figures), a violet seal pressed on the top one at seal_t.
+    (x, y) = centre, w = one certificate's width. ShareCerts(x, y, w, t_in, seal_t)"""
+    z = 27
+
+    def __init__(self, x, y, w, t_in, seal_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.seal_t = x, y, w, seal_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.w, self.w * 2, self.w * 2)
+
+    def cues(self):
+        return [("stamp", self.seal_t, 0.25, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w, h = self.w, self.w * 0.64
+        for k, (dx, dy, rot) in enumerate(((-w * 0.16, h * 0.10, -7.0), (w * 0.08, -h * 0.04, 4.0), (0.0, h * 0.02, -1.0))):
+            c.save(); c.translate(self.x + dx, self.y + dy); c.rotate(rot)
+            R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+            c.drawRect(R.makeOffset(12, 18), paint((0, 0, 0), 0.28 * a, blur=12))
+            pp = skia.Paint(); pp.setAlphaf(a)
+            _tile(c, paper_tex(), R, 900.0, pp, off=(R.left() + 31 * k, R.top()))
+            c.drawRect(R.makeInset(w * 0.035, w * 0.035), paint((150, 128, 104), 0.9 * a, stroke=6))
+            c.drawRect(R.makeInset(w * 0.06, w * 0.06), paint((150, 128, 104), 0.7 * a, stroke=3))
+            if k == 2:
+                for r_ in range(4):
+                    yy = -h * 0.22 + r_ * h * 0.15
+                    ln = w * (0.62 if r_ else 0.40)
+                    c.drawRoundRect(skia.Rect.MakeXYWH(-w * 0.36, yy, ln, h * 0.05), 6, 6, paint((192, 184, 170), 0.9 * a))
+                v = ease_out_back(ramp(t, self.seal_t, 0.25)) if t >= self.seal_t else 0.0
+                if v > 0:
+                    sx, sy, sr = w * 0.30, h * 0.20, h * 0.17 * v
+                    c.drawCircle(sx, sy, sr, paint(ACCENT, 0.92 * a))
+                    c.drawCircle(sx, sy, sr * 0.74, paint((236, 224, 255), 0.6 * a, stroke=4))
+            c.restore()
+
+
+class MarkedLogs(Item):
+    """6C: a stack of n LOG ENDS (end grain) in rows, each STAMPED in turn with a violet timber mark (the owner's mark a
+    log floater hammers into a log's end: here a picture of a patent, ONE MARKED LOG = a stated number of patent
+    families). Laid out unmarked from t_in; the marks go on one after another from mark_t0 to mark_t1.
+    (x, y) = the TOP-LEFT log's centre. MarkedLogs(x, y, n, cols, d, pitch, t_in, mark_t0, mark_t1)"""
+    z = 26
+
+    def __init__(self, x, y, n, cols, d, pitch, t_in, mark_t0, mark_t1, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.cols, self.d, self.pitch = x, y, n, cols, d, pitch
+        self.t0, self.t1 = mark_t0, mark_t1
+
+    def _pos(self, i):
+        r, cc = divmod(i, self.cols)
+        return self.x + cc * self.pitch + (self.pitch * 0.5 if r % 2 else 0.0), self.y + r * self.pitch * 0.88
+
+    def t_of(self, i):
+        return self.t0 + (self.t1 - self.t0) * i / max(1, self.n - 1)
+
+    def bounds(self, res):
+        rows = math.ceil(self.n / self.cols)
+        return skia.Rect.MakeXYWH(self.x - self.d * 2, self.y - self.d * 2, self.cols * self.pitch + self.d * 4,
+                                  rows * self.pitch + self.d * 4)
+
+    def cues(self):
+        return [("knock", self.t0, 0.3, {}), ("knock", self.t1, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        d = self.d
+        for i in range(self.n):
+            x, y = self._pos(i)
+            c.drawCircle(x + d * 0.06, y + d * 0.09, d * 0.5, paint((0, 0, 0), 0.26 * a, blur=d * 0.08))
+            c.drawCircle(x, y, d * 0.5, paint(_shade(BARK, 1.0 + 0.15 * (_hash(i * 1.7) - 0.5)), a))
+            c.drawCircle(x, y, d * 0.42, paint(_shade(LOGEND, 0.96 + 0.08 * _hash(i * 2.3)), a))
+            for k_ in (0.30, 0.19):
+                c.drawCircle(x + d * 0.02, y - d * 0.01, d * k_, paint(_shade(LOGEND, 0.80), 0.5 * a, stroke=max(1.0, d * 0.022)))
+            v = ramp(t, self.t_of(i), 0.12)
+            if v > 0:                                                  # the timber mark: a chevron over a bar, hammered in
+                m = d * 0.24 * (1.25 - 0.25 * v)
+                p = paint(ACCENT, 0.95 * a * v, stroke=d * 0.075); p.setStrokeCap(skia.Paint.kRound_Cap)
+                p.setStrokeJoin(skia.Paint.kRound_Join)
+                pth = skia.Path(); pth.moveTo(x - m, y + m * 0.25); pth.lineTo(x, y - m * 0.75); pth.lineTo(x + m, y + m * 0.25)
+                c.drawPath(pth, p)
+                c.drawLine(x - m, y + m * 0.85, x + m, y + m * 0.85, p)
+
+
+class TagField(Item):
+    """6C: n small paper LICENCE TAGS in a grid (one tag = one licensee), laid out pale and inked one after another from
+    fill_t0 to fill_t1; tag `pick` (an index) is left blank in the grid (it is shown pulled out, by the caller).
+    (x, y) = TOP-LEFT. TagField(x, y, n, cols, w, h, gap, t_in, fill_t0, fill_t1, pick=None)"""
+    z = 26
+
+    def __init__(self, x, y, n, cols, w, h, gap, t_in, fill_t0, fill_t1, pick=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.cols, self.w, self.h, self.gap = x, y, n, cols, w, h, gap
+        self.t0, self.t1, self.pick = fill_t0, fill_t1, pick
+
+    def pos(self, i):
+        r, cc = divmod(i, self.cols)
+        return self.x + cc * (self.w + self.gap) + self.w / 2, self.y + r * (self.h + self.gap) + self.h / 2
+
+    def size(self):
+        rows = math.ceil(self.n / self.cols)
+        return self.cols * (self.w + self.gap) - self.gap, rows * (self.h + self.gap) - self.gap
+
+    def bounds(self, res):
+        W, H = self.size()
+        return skia.Rect.MakeXYWH(self.x - 100, self.y - 100, W + 200, H + 200)
+
+    def cues(self):
+        return [("patter", self.t0, 0.25, {"dur": max(0.3, self.t1 - self.t0)})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for i in range(self.n):
+            x, y = self.pos(i)
+            R = skia.Rect.MakeXYWH(x - self.w / 2, y - self.h / 2, self.w, self.h)
+            if i == self.pick:
+                c.drawRect(R, paint(MUTE, 0.6 * a, stroke=3))
+                continue
+            v = ramp(t, self.t0 + (self.t1 - self.t0) * i / max(1, self.n - 1), 0.1)
+            c.drawRect(R, paint(_mix((214, 198, 166), PAPER, v), a))
+            c.drawRect(skia.Rect.MakeXYWH(R.left(), R.top(), self.w * 0.18, self.h), paint(_mix((196, 178, 144), ACCENT, v), a))
+            if v > 0:
+                c.drawRect(skia.Rect.MakeXYWH(R.left() + self.w * 0.30, y - self.h * 0.10, self.w * 0.55, self.h * 0.2),
+                           paint((150, 140, 124), 0.8 * a * v))
+
+
+class LessonPlank(Item):
+    """6E: a lesson on a long plank NAILED to the deck: a numeral in a violet roundel, the lesson in dark stencil type, a
+    small sub (hidden until lit); laid out pale (the plank and a faint numeral), lit at lit_t: the type darkens, the roundel
+    fills violet and two nail heads go in. (x, y) = centre. LessonPlank(x, y, w, h, t_in, lit_t, num, text, sub='')"""
+    z = 26
+
+    def __init__(self, x, y, w, h, t_in, lit_t, num, text, sub="", size=100, sub_size=72, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t, self.num, self.text, self.sub = x, y, w, h, lit_t, num, text, sub
+        self.size, self.sub_size = size, sub_size
+
+    def _tx(self):
+        return -self.w / 2 + self.h * 1.15
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h * 2, self.w * 2, self.h * 4)
+
+    def cues(self):
+        return [("knock", self.lit_t, 0.35, {})] if self.sfx else []
+
+    def _ys(self):
+        return (-self.h * 0.02, self.h * 0.32) if self.sub else (self.size * 0.34, None)
+
+    def texts_for_check(self, res):
+        y1, y2 = self._ys()
+        tx = self.x + self._tx()
+        w1 = kit.text_width(res, self.text, self.size, "cond", 0.03)
+        out = [(self.text, self.size, "cond", (tx + w1 / 2, self.y + y1)),
+               (self.num, self.h * 0.50, "sten", (self.x - self.w / 2 + self.h * 0.58, self.y + self.h * 0.18))]
+        if self.sub:
+            w2 = kit.text_width(res, self.sub, self.sub_size, "cond", 0.05)
+            out.append((self.sub, self.sub_size, "cond", (tx + w2 / 2, self.y + y2)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3)
+        c.save(); c.translate(self.x, self.y)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        c.drawRect(R.makeOffset(18, 26), paint((0, 0, 0), 0.30 * a, blur=16))
+        pp = skia.Paint(); pp.setAlphaf(a)
+        c.save(); c.clipRect(R)
+        _tile(c, pine_tex(), R, 900.0, pp, off=(R.left() + 37 + self.y * 0.1, R.top() + 11))
+        c.drawRect(R, paint((255, 248, 230), 0.20 * a))
+        c.restore()
+        c.drawRect(R, paint(_shade(PINE_DK, 0.75), 0.8 * a, stroke=6))
+        rx, rr = -self.w / 2 + self.h * 0.58, self.h * 0.36
+        c.drawCircle(rx, 0, rr, paint(_mix((206, 188, 152), ACCENT, v), a))
+        draw_text(c, res, self.num, rx, self.h * 0.18, self.h * 0.50, "sten", _mix((178, 160, 126), (250, 246, 255), v), a,
+                  0.0, "center")
+        y1, y2 = self._ys()
+        draw_text(c, res, self.text, self._tx(), y1, self.size, "cond", _mix(DIMTXT, INK, v), a, 0.03, "left")
+        if self.sub and v > 0:
+            draw_text(c, res, self.sub, self._tx(), y2, self.sub_size, "cond", MUTE, a * v, 0.05, "left")
+        if v > 0:                                                      # two nail heads go in
+            for nx in (self.w / 2 - 60, self.w / 2 - 150):
+                u = ease_out_back(ramp(t, self.lit_t + (0.0 if nx > self.w / 2 - 100 else 0.08), 0.18))
+                c.drawCircle(nx, 0, 17 * u, paint((70, 64, 60), a))
+                c.drawCircle(nx - 4, -4, 7 * u, paint((150, 144, 138), a))
+        c.restore()
+
+
+class RaftField(Item):
+    """6F: SURVIVORSHIP BIAS as a picture (an ILLUSTRATION): a field of small rafts on a patch of drawn water, all pale at
+    first; at dark_t all but one sink to dark shapes (the untold stories), at lit_t the one left gets a violet ring (the
+    story everyone tells). (x, y) = TOP-LEFT of the water patch, w x h; cols x rows rafts; `keep` = the index kept.
+    RaftField(x, y, w, h, cols, rows, t_in, dark_t, lit_t, keep=0)"""
+    z = 26
+
+    def __init__(self, x, y, w, h, cols, rows, t_in, dark_t, lit_t, keep=0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.cols, self.rows = x, y, w, h, cols, rows
+        self.dark_t, self.lit_t, self.keep = dark_t, lit_t, keep
+
+    def pos(self, i):
+        r, cc = divmod(i, self.cols)
+        px, py = self.w / self.cols, self.h / self.rows
+        return (self.x + px * (cc + 0.5) + px * 0.12 * (_hash(i * 3.1) - 0.5),
+                self.y + py * (r + 0.5) + py * 0.14 * (_hash(i * 5.7) - 0.5))
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - 200, self.w + 400, self.h + 400)
+
+    def cues(self):
+        return [("splash", self.dark_t, 0.25, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x, self.y, self.w, self.h)
+        c.drawRoundRect(R, 30, 30, paint(WATER, 0.92 * a))
+        c.drawRoundRect(R, 30, 30, paint(WATER_SH, 0.8 * a, stroke=8))
+        for k in range(9):                                            # a few flow streaks
+            yy = self.y + self.h * (0.08 + 0.84 * _hash(k * 2.3))
+            x0 = self.x + self.w * 0.9 * _hash(k * 4.1)
+            ln = self.w * (0.08 + 0.12 * _hash(k * 6.7))
+            x0 = (x0 + t * 60) % (self.w * 0.95) + self.x
+            c.drawLine(x0, yy, min(self.x + self.w - 20, x0 + ln), yy, paint(WATER_HI, 0.16 * a, stroke=5))
+        n = self.cols * self.rows
+        rw, rh = self.w / self.cols * 0.62, self.h / self.rows * 0.50
+        for i in range(n):
+            x, y = self.pos(i)
+            rot = 8 * (_hash(i * 7.3) - 0.5)
+            dark = 0.0 if i == self.keep else ramp(t, self.dark_t + 0.03 * (i % 7), 0.4)
+            c.save(); c.translate(x, y); c.rotate(rot)
+            Rr = skia.Rect.MakeXYWH(-rw / 2, -rh / 2, rw, rh)
+            c.drawRect(Rr.makeOffset(6, 9), paint((0, 0, 0), 0.30 * a * (1 - dark), blur=6))
+            col = _mix(PINE, (82, 76, 66), dark)                       # sunk: a dark, wet raft (still a shape)
+            c.drawRect(Rr, paint(col, a * (1 - 0.25 * dark)))
+            for s_ in range(1, 4):
+                yy = -rh / 2 + rh * s_ / 4
+                c.drawLine(-rw / 2, yy, rw / 2, yy, paint(_shade(col, 0.82), 0.6 * a * (1 - 0.6 * dark), stroke=2))
+            c.restore()
+            if i == self.keep:
+                v = ramp(t, self.lit_t, 0.35)
+                if v > 0:
+                    c.drawCircle(x, y, max(rw, rh) * (0.72 + 0.05 * v), paint(ACCENT_LT, 0.95 * a * v, stroke=10))
+
+
+class MastRow(Item):
+    """6D: n GENERIC lattice masts (draw_mast) in a row on the deck, laid out in ink; at lit_t their radio arcs light violet
+    and a soft violet pulse spreads from each (networks in use). (x, y) = the row's centre at the masts' feet.
+    MastRow(x, y, n, pitch, s, t_in, lit_t)"""
+    z = 26
+
+    def __init__(self, x, y, n, pitch, s, t_in, lit_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.pitch, self.s, self.lit_t = x, y, n, pitch, s, lit_t
+
+    def bounds(self, res):
+        W = self.n * self.pitch + 800 * self.s
+        return skia.Rect.MakeXYWH(self.x - W / 2, self.y - 700 * self.s, W, 900 * self.s)
+
+    def cues(self):
+        return [("blip", self.lit_t, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3)
+        s = self.s
+        for k in range(self.n):
+            mx = self.x + (k - (self.n - 1) / 2) * self.pitch
+            draw_mast(c, mx, self.y, s, INK, a)
+            if v > 0:
+                for j in (1, 2, 3):
+                    R = skia.Rect.MakeXYWH(mx - 40 * s * j, self.y - 300 * s - 40 * s * j, 80 * s * j, 80 * s * j)
+                    for st in (-60, 120):
+                        pth = skia.Path(); pth.addArc(R, st, 120)
+                        c.drawPath(pth, paint(ACCENT, 0.9 * a * v * (1.0 - 0.18 * j), stroke=6 * s))
+                u = ramp(t, self.lit_t + 0.12 * k, 1.1)
+                if 0 < u < 1:
+                    c.drawCircle(mx, self.y - 300 * s, 80 * s + 420 * s * ease_out_cubic(u),
+                                 paint(ACCENT, 0.5 * a * (1 - u), stroke=6 * s))
+
+
+class Halo(Item):
+    """Finale: a soft violet glow round a world rect (seen from far away: a few screen px of light), rising over dur from
+    t_in, held, settling to `rest` from t_down. (x, y) = centre, w x h, width = the glow's reach (world px).
+    Halo(x, y, w, h, t_in, width=500, dur=0.6, t_down=None, rest=0.45, strength=0.6)"""
+    z = 70
+
+    def __init__(self, x, y, w, h, t_in, width=500.0, dur=0.6, t_down=None, rest=0.45, strength=0.6, t_out=None, z=None,
+                 sfx=False, rgb=ACCENT_LT):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.width, self.dur = x, y, w, h, width, dur
+        self.t_down, self.rest, self.strength, self.rgb = t_down, rest, strength, rgb
+
+    def bounds(self, res):
+        m = self.width * 3
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - m, self.y - self.h / 2 - m, self.w + 2 * m, self.h + 2 * m)
+
+    def level(self, t):
+        u = ease_in_out(ramp(t, self.t_in, self.dur))
+        if self.t_down is not None:
+            u = u * (1 - (1 - self.rest) * ease_in_out(ramp(t, self.t_down, 1.2)))
+        return u * self.fade(t)
+
+    def draw(self, c, res, t):
+        u = self.level(t)
+        if u <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRoundRect(R, self.width * 0.5, self.width * 0.5,
+                        paint(self.rgb, 0.55 * self.strength * u, stroke=self.width * 0.9, blur=self.width * 0.6))
+        c.drawRoundRect(R, self.width * 0.3, self.width * 0.3, paint(self.rgb, 0.9 * self.strength * u, stroke=self.width * 0.22))
+
+
+def river_path_pts(x_start=None, step=400.0):
+    """the river's centre line, downstream, as a list of world points (row 1 from x_start, the five bends, row 6 to the
+    world's left edge): for the finale's glint."""
+    pts = []
+    for ch in range(1, NROW + 1):
+        y = row_y(ch)
+        xl, xr = reach_x(ch)
+        if ch == 1 and x_start is not None:
+            xl = x_start
+        xs = (xl, xr) if ch % 2 == 1 else (xr, xl)
+        n = max(2, int(abs(xs[1] - xs[0]) // step))
+        pts += [(xs[0] + (xs[1] - xs[0]) * i / n, y) for i in range(n + 1)]
+        if ch < NROW:
+            side = 1 if ch % 2 == 1 else -1
+            xc = XB_R if side > 0 else XB_L
+            yc = (row_y(ch) + row_y(ch + 1)) / 2
+            r = (BEND_R0 + BEND_R1) / 2
+            m = int(math.pi * r // step)
+            for i in range(1, m):
+                ang = -math.pi / 2 + math.pi * i / m
+                pts.append((xc + side * r * math.cos(ang), yc + r * math.sin(ang)))
+    return pts
+
+
+class Glint(Item):
+    """Finale: a soft violet GLINT running down the whole river (from x_start on row 1, through the five bends, out at the
+    bottom left) from t_in to t_end: a bright head and a fading tail of `tail` world px, light only (screen-blended),
+    leaving a faint sheen that fades. Glint(t_in, t_end, x_start=None, width=900, tail=40000)"""
+    z = 72
+
+    def __init__(self, t_in, t_end, x_start=None, width=900.0, tail=40000.0, t_out=None, z=None, sfx=False, rgb=ACCENT_LT):
+        super().__init__(t_in, t_out, z, sfx)
+        self.t_end, self.width, self.tail, self.rgb = t_end, width, tail, rgb
+        self.pts = river_path_pts(x_start)
+        self.cum = [0.0]
+        for (x0, y0), (x1, y1) in zip(self.pts, self.pts[1:]):
+            self.cum.append(self.cum[-1] + math.hypot(x1 - x0, y1 - y0))
+        self.total = self.cum[-1]
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_end + 2.5
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 2000, min(ys) - 2000, max(xs) + 2000, max(ys) + 2000)
+
+    def _sub(self, s0, s1):
+        p = skia.Path()
+        first = True
+        for (x, y), cs in zip(self.pts, self.cum):
+            if cs < s0 or cs > s1:
+                continue
+            (p.moveTo if first else p.lineTo)(x, y)
+            first = False
+        return p
+
+    def draw(self, c, res, t):
+        if t < self.t_in:
+            return
+        u = ease_in_out(ramp(t, self.t_in, self.t_end - self.t_in))
+        head = u * (self.total + self.tail)
+        fade_all = 1.0 - ramp(t, self.t_end, 2.0)
+        c.saveLayer(None, skia.Paint(BlendMode=skia.BlendMode.kScreen))
+        nseg = 10
+        for k in range(nseg):                                        # the tail, brighter toward the head
+            s1 = head - self.tail * k / nseg
+            s0 = head - self.tail * (k + 1) / nseg
+            if s1 <= 0 or s0 >= self.total:
+                continue
+            al = (1.0 - k / nseg) ** 1.6
+            pth = self._sub(max(0.0, s0), min(self.total, s1))
+            c.drawPath(pth, paint(self.rgb, 0.55 * al * fade_all, stroke=self.width * (0.6 + 0.4 * al), blur=self.width * 0.5))
+        if 0 < head < self.total:
+            hx, hy = self.pts[min(len(self.pts) - 1, max(0, next((i for i, cs in enumerate(self.cum) if cs >= head), len(self.pts) - 1)))]
+            c.drawCircle(hx, hy, self.width * 1.6, paint(self.rgb, 0.85 * fade_all, blur=self.width * 0.9))
+            c.drawCircle(hx, hy, self.width * 0.6, paint((248, 242, 255), 0.9 * fade_all, blur=self.width * 0.3))
+        sheen = ramp(t, self.t_in, 0.6) * (1 - ramp(t, self.t_end + 0.3, 2.2))   # a faint sheen on the water it passed
+        if sheen > 0:
+            pth = self._sub(0.0, min(self.total, head))
+            c.drawPath(pth, paint(self.rgb, 0.10 * sheen, stroke=self.width * 1.4, blur=self.width * 0.8))
+        c.restore()

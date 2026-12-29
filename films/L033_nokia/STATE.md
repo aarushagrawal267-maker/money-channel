@@ -1,6 +1,13 @@
 # L033_nokia: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (29 Dec 2026): chapters I-V built; VI and the finale are placeholders (stage 4)
+STATE: FINISHED (stage 4, 29 Dec 2026)
+
+**All six chapters and the finale are built; sound (effects and a score made in code), the full 1080p render with captions,
+the review, the thumbnail and the upload files are done** (`out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt`;
+`pipeline/specs/L033_nokia.json`, `output/L033_nokia.mp4`, `_thumb.png`, `_chapters.txt`). Read "Done (stage 4)" first.
+Still to do by the owner: listen once (the sound was judged by measurement only: "Unsure (stage 4)"); commit the voice
+files and fonts with the stage 1-4 files (stage 4 changed no voice file); then upload / schedule for Wed 20 Jan 2027,
+23:30 IST (= 2027-01-20T18:00:00Z). Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **8:07.0 (486.968 s)**, 100 lines, **1,418 spoken words**, 6 takes (= the 6 chapters; lines
 99-100, the finale, are inside take 6). **"Why Nokia Lost: One Year of Phone Profit Beat the Sale Price"** (60 characters).
@@ -78,6 +85,256 @@ stencil-sprayed). Bank buildings (decoration): the pulp mills by the rapids, the
 tributaries (1E). ONE accent **TIMBER-MARKING VIOLET**; the unit **ONE LOG** (bundles of ten; 1A: ONE LOG = €100
 MILLION); type Fira Sans Condensed + Fira Sans Extra Condensed + Big Shoulders Stencil + Source Serif 4. New for the
 channel (no long film used a river, rafts or violet; nearest: Short 164's dawn riverbed sluice, L032's top-down counter).
+
+## Done (stage 4, 29 Dec 2026): chapter 6, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale
+holds `_sound`, the film's whole cue list), `make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`,
+`render_final.py` (new), `sfx_cues.json` / `sfx_cues_final.json` (new), `audio/score.wav`, `audio/sfx.wav`,
+`audio/mix_music.wav`, `audio/mix.m4a` (new; derived, rebuilt by the commands below; `audio/duck_key.wav`, the
+steady sidechain key, is written by every `mix_final.py` run and was deleted afterwards to spare the disk), `facts.py` (a
+**STAGE-4 BLOCK** above the "later stages" line: the first 1,463 lines are byte-identical to stage 3's), `items.py` (a
+stage-4 section listed in its docstring: `Transistor`, `TagPhone`, `ShareCerts`, `MarkedLogs`, `TagField`, `LessonPlank`,
+`RaftField`, `MastRow`, `Halo`, `river_path_pts`, `Glint`; nothing earlier touched), `script.json` (hero / typed of lines
+77-100, and lines 59 and 62's typed for the 4F change, by `scratchpad/L033/tools/heroes_s4_33.py`, which asserts id / text
+/ spoken / gap_after of every line unchanged against `scratchpad/L033/script_frozen.json`), `beats.md` (0 warnings),
+`photos.json` (recreations R11-R14; the 4 photos all used, none removed), `credits.md` (rewritten from the film),
+`meta.json` (the description's log-unit note: "Logs on screen are a unit stated on each picture (EUR 100 million or EUR 1
+billion)", and the thumbnail note; thumb_t 22.75 kept), `LAYOUT.md` (VI and the finale as built), this file, and TWO
+continuity fixes in earlier chapters: `chapters/ch01.py` (1A's price source: see below) and `chapters/ch04.py` (4F at 540 px:
+see below). **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json` equal
+to `scratchpad/L033/voice_hash.txt`). scene.py untouched. Chapter 6 and the finale were built in a scratch copy
+(`scratchpad/L033/s4/dev/L033_nokia`, audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · WHAT WAS LEFT, lines 77-98; reach 6, travelled LEFT)
+The module's docstring has every detail. Station types new to the film: a transistor's circuit symbol, a phone with a paper
+name tag, fanned share certificates, log ends hammered with violet timber marks (patents as owners' marks), a field of 250
+licence tags, masts whose arcs light, lesson planks nailed down, a patch of water with sinking rafts.
+- A (77) 1F's GENERIC network sketch returns, the same drawing at the same scale, links drawing on on "call"; 1 JUL 1991 (on
+  "first") · FIRST CALL ON GSM · NOKIA PHONE · NOKIA-BUILT NETWORK · THE NETWORK OF CHAPTER I · 20-F 2014; right, 5F's three
+  planks (LEFT AFTER THE SALE · 2014): NOKIA NETWORKS lit and **KEPT** sprayed on "kept" (5A's KEPT again). No plate: the
+  word appears on its word.
+- B (78-80) 15 APR 2015 (on "twenty fifteen") · ALCATEL-LUCENT · **€15.6 BILLION** (on "fifteen point six") · ALL-SHARE DEAL
+  (lit on "shares", a violet seal pressed on three generic certificates: ILLUSTRATION) · COMPLETED JAN 2016 · 20-F 2015; BELL
+  LABS · VIA ALCATEL-LUCENT, 2016 · a transistor's circuit symbol inked violet and **1947** on "transistor" (ITS SYMBOL) · 10
+  NOBEL PRIZES / NOKIA SAYS · NOKIA.COM (appear after "invented", never laid out early); FROM 2016 (on "twenty sixteen") · a
+  GENERIC phone lit on "phones" whose paper name tag NOKIA is printed on "Nokia name" (GENERIC DRAWING) · **HMD** (plain, on
+  "HMD") · NOKIA-BRANDED PHONES · UNDER LICENCE (on "licence") · EXCLUSIVE TO MAR 2026 · NOKIA 20-F 2025. HERE's sale (Dec
+  2015) is not shown (no word for it; 5F's HERE plank stays pale).
+- C (81-83) NOKIA TECHNOLOGIES: **26,000+** (on "twenty-six") PATENT FAMILIES; 26 log ends hammered one by one from "more
+  than" (ONE MARKED LOG = 1,000 FAMILIES · NOKIA 20-F 2025 · BOTH FIGURES); right, **250+** (on "two hundred") LICENSEES: 250
+  tags inked from "two hundred" to "companies" (ONE TAG = ONE LICENSEE), one pulled out on a string: **APPLE** (plain type, lit
+  on "Apple"); line 83: 1B's ring B returns and closes as 4E's ring A did: OPEN QUESTION B · ANSWERED · WHY DOES APPLE PAY
+  NOKIA TODAY? · SETTLEMENT 14 JUN 2011 · ONE-TIME PAYMENT + ONGOING ROYALTIES · AMOUNTS NOT PUBLIC · NOKIA 20-F 2011 (none
+  of them types line 83).
+- D (84-86) NET SALES · ONE LOG = €1 BILLION (2D's unit): 2007 · THE PHONE UNIT ALONE 37.7 logs €37.7B (3E's figure) and
+  ???? · ALL OF NOKIA landing on "twenty twenty-five", 19.9 logs filling on "nineteen point nine": **€19.9 BILLION**; EUROS OF
+  EACH YEAR · NOT ADJUSTED FOR INFLATION; right, three generic masts lit on "support": **4.4 BILLION+** (on "four point four")
+  MOBILE SUBSCRIPTIONS · ON NOKIA NETWORKS · NOKIA SAYS; bottom left, PEOPLE · 2025 AVERAGE: 78 figures in 13 x 6 lit on
+  "seventy-eight" (**≈ 78,000**), 18.3 violet on "Eighteen" (**18,300** IN INDIA), **≈ 1 IN 4** · COMPUTED on "one in four",
+  ONE FIGURE = 1,000 PEOPLE · 20-F 2025; bottom right, NOKIA FACTORY · 2025: **CHENNAI** (on "Chennai") · BASE STATIONS (on
+  "base stations") · RADIO CONTROLLERS, TRANSMISSION · 15,500 m² · LARGEST SITE NOKIA OWNS · NOKIA 20-F 2025 · BY FLOOR AREA,
+  a generic mast. Nothing says or shows which building it is.
+- E (87-94) THE SELL-OFFS: 2F's tally stick (1ST · 1989-1996 · 9 BUSINESSES cut on arrival), its pencilled second notch cut
+  violet on "Twice" (2ND · 2013-2014 landing · THE PHONES); WHAT TO TAKE FROM IT (on "take"): five lesson planks nailed down on
+  "First" / "Second" / "Third" / "Fourth" / "investors" (`F.LESSONS6`: 1 STRONG NUMBERS CAN MASK CHANGE · CHAPTER III: €7.58B
+  PROFIT IN 2007; 2 PLATFORMS OUTLAST DEVICES · CHAPTER IV: SYMBIAN 52% TO 38%; 3 FEAR KEEPS BAD NEWS DOWN · CHAPTER IV: THE
+  STUDY'S FINDING; 4 A FIRM IS MORE THAN ITS HIT · CHAPTER VI: NETWORKS, PATENTS, BELL LABS; 5 A BIG SHARE IS NO SHIELD · FOR
+  INVESTORS · SEE CHAPTERS III-IV: stage 1's LESSONS strings repeated 3+ spoken words, so stage 4 re-worded them); line 94,
+  bottom left: SHARE PRICE · HELSINKI, 1A's ten phones with four lit on "four" (4 IN 10 · PHONES · Q4 2007), 4F's bars small
+  (€28.60, €1.33 on "did not"), **−95%** on "protect", Q4 2007 HIGH → Q3 2012 LOW, PAST PRICES · NOT A FORECAST; FOR EDUCATION
+  ONLY · NOT FINANCIAL ADVICE under the lessons.
+- F (95-98) HINDSIGHT · MANY CHOICES LOOKED REASONABLE THEN; 4D's memo page again (NOKIA · CEO'S MEMO TO STAFF / RECREATION ·
+  ONLY THE MEMO'S OWN WORDS / MEMO TEXT AS PUBLISHED BY ENGADGET · 8 FEB 2011) with `F.Q_HINDSIGHT` highlighted line by line
+  as the voice reaches each line's first word (lines 95-96); SURVIVORSHIP BIAS (on "survivorship"): 24 small rafts on a patch
+  of drawn water, all but one sinking dark on "famous story", the one left ringed violet: ONE STORY TOLD · MANY NEVER TOLD ·
+  ILLUSTRATION; line 98: PAST RESULTS · NO PREDICTION (on "Past results") and NOT A RECOMMENDATION (on "recommendation"):
+  `F.PAST_RESULTS` re-worded; `F.DISCLAIMER` on two rows from arrival; the violet arrow out LEFT at E(98) − 0.05; Veil; last
+  key E(98) − 0.15.
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(98) + 0.1 (stage 1's PAYOFF[6] kept: VI · WHAT WAS LEFT / NETWORKS · BELL LABS ·
+  26,000+ PATENT FAMILIES / A COMPANY IS NOT ITS MOST FAMOUS PRODUCT), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63).
+- The lift-off 468.87 -> 470.92 (= L(99) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  river at `ctx.Z_END`, centred at `ctx.END_AT`; every station's small type fades from t_go + 0.25 (Txt / Num / Tag / the U
+  payoffs get a t_out; other items keep their drawing and lose their type through `items.type_out`; the J numerals stay).
+- Line 99: 1A's two booms glow (`Halo`: the profit in violet on "phone profit", the price in cream on "whole price"); above the
+  world two small rows name them with their years (the voice has none): **2007 PROFIT · €7.58B** (violet) and **2013 PRICE ·
+  €5.44B**, 26 px caps, with a thin violet leader to 1A.
+- Line 100: a violet **glint** (`Glint`) runs down the whole river from the rapids (x 13,400, the 1865 mill) through the five
+  bends and out at the bottom left, from "But" (474.69) to "here" (477.84), leaving a faint sheen that fades; on "still" 3A's
+  'THE PENNY' glows and is sprayed again, small (21.5 px caps), on the bank above station 3A, at the world's left column.
+- From L(99) + 0.1 the closing rows `F.CLOSE_ROWS` (= F.DISCLAIMER on two rows: 28 px and 24 px caps, the second row being
+  longer) at 6.2 % across, 65.5 % / 70 % down.
+
+### Continuity pass (chapters 1-5, found in this stage)
+- **1A's price source was wrong since stage 3**: stage 3's 4F block re-bound `F.PRICE_SRC` (stage 1: `SRC_MS13`,
+  "MICROSOFT RELEASE · 3 SEP 2013") to "NOKIA 20-F 2008, 2012" (4F's share-price source), so frame 0-24 s showed the 20-F
+  under €5.44 BILLION. `chapters/ch01.py` now uses `F.SRC_MS13` directly (the earlier blocks stay untouched); chunks c000-c001
+  re-rendered. A scan of facts.py finds no other name bound twice.
+- **4F at 540 px** (stage 3's densest raft), looked at in a 1080p still scaled to 540 px wide before the render: every figure
+  and head read; the 2012 smartphone label ran through its dashed loop at 1080p. Now (stage-4 facts `SMART_2010_SH` /
+  `SMART_2012_SH`): "2010 · 103.6M" (96) and "2012 · 35.1M" (92, inside its loop), the price labels €28.60 / €1.33 at 88
+  (were 80), and the footer's duplicate source dropped ("NOKIA 20-F 2008, 2011, 2012"; the 2012 share's source is in its own
+  panel). Lines 59 / 62's typed follow. `checks33.py ... 295 310 0.1`: 0 findings.
+- `checks33.py films/L033_nokia 0 370 0.25`: 0 findings; `366 487 0.2`: **0 findings** (542 hold times: the 5->6 turn,
+  chapter 6, the turn onto U6, the lift-off, the end screen). `rule433.py films/L033_nokia 1 100`: only the quotes read off
+  their pages (lines 6, 33, 52-53, 57 as before; 95-96 the memo's hindsight sentence). `make_beats.py`: **0 warnings**
+  (it caught "ONE MARKED LOG = 1,000 PATENT FAMILIES": now "... = 1,000 FAMILIES"). `python3 facts.py`: every assert passes.
+- Fixed on the way (dev probes): 6A's KEPT plate showed the word 3 s early (no plate now) and overlapped the sketch's phone;
+  6B's notes ran into the next column ("ITS SYMBOL", "ILLUSTRATION", two rows for HMD's terms); 6C's APPLE tag sat on the
+  unit note, its lower left was empty (bigger marked logs); 6D's row labels touched the logs, the people note touched the
+  grid, the Chennai mast touched its text, two notes ran off the right edge; 6E's two notch labels ran together (a longer
+  stick); 6F's limit line ran into SURVIVORSHIP BIAS, the memo header / footer were 19.7 px caps (now 66), the sunk rafts
+  vanished on the water (now dark wet shapes); the end view's closing rows were too long at 28 px (row 2 at 24 px); the glint
+  was too faint (8 px wide now); 'THE PENNY' 18.8 px caps (now 21.5).
+
+### Sound
+- Effects (`finale._sound` builds the cue list from the items' own cues re-voiced by item, plus placed cues; `render.py
+  --cues` writes `sfx_cues.json`; `make_sfx.py` synthesises the river's sounds and writes `audio/sfx.wav` and
+  `sfx_cues_final.json`): **219 cues**: water 49 (the running-water bed, 12 s segments every 10 s with equal-power fades,
+  80-750 Hz, very low: the effects track measures -26.7 LUFS before the -8 dB bus), glide 46 (a soft water swish under the
+  camera glides, no whoosh), knock 28 (planks, 2F's tally, tags), tap 20 (figures, phones, bars, quiet), spray 20 (stencils,
+  SOLD / KEPT, the U payoffs), splash 8 (planks into the river, the sinking rafts), blip 7 (network sketches: first and last
+  link; masts), dab 6 (J numerals), pencil 5 (a page's first highlight only), logs 5, nail 5 (6E's lessons), paper 4, tick 4,
+  wind 3 (far, at the I->II, II->III and V->VI turns), gauge 2 (4C), rapids 1 (white water round 1D: the bed there about 5 dB
+  louder, kept under 700 Hz), belt 1 (a soft conveyor rattle under 4A only), hammer 1 (6C's 26 timber marks), patter 1 (6C's
+  tags), stamp 1 (6B's seal), click 1 (3A's torch), air 1 (the lift-off). **Chapter IV is thinned** (gains x 0.6, at most
+  one hit every 1.5 s: 25 cues in 98 s, no swell, no crash); **5D (Chennai) and 5E (Microsoft's cuts)**: x 0.5 and one hit
+  every 3 s: only a glide and one quiet tap there. The word guard (L025-L032's) with one change: the guard and the final
+  render share ONE fixed scale (Bed.render's peak normalisation would undo every turn-down once a bed lies under every word);
+  34 cues turned down, 2 left out.
+- Score (`make_score.py`, made in code): a Nordic river: a KANTELE-like plucked zither (Karplus-Strong, bright but short,
+  low-passed), a REED-ORGAN pad (additive reeds, odd partials stronger, a slow bellows swell each chord) on Dm - C - G - Dm,
+  and a low BOWED drone on D, in **D Dorian at 66 bpm**; light and hopeful in I, fuller in II-III (an answer voice, a soft
+  low-string pulse on beats 1 and 3), thinning in IV, **level under lines 51-58 and 71-75** (pad, drone and one pluck every two
+  bars; the pre-duck held steady and `mix_final.py`'s steady sidechain key: the ducked score measures -43.5 to -39.5 dB rms
+  per second over 51-58 (std 1.0 dB) and -45.3 to -39.5 over 71-75 (std 1.5 dB), no trend), level and quiet in V, the pulse
+  again in VI (lighter under the lessons), stopping at the lift-off; a slow rising phrase, then **an open D chord (D A D E A,
+  no third) on "here" (477.84 s)**, held by the pad, 5 dB lower after the voice, faded with the picture. Low-passed at 3 kHz
+  (energy above 4 kHz: 2.1e-7 of the total); 8 dB pre-duck from 0.35 s before each line; above 650 Hz a further 20 dB under
+  every word; soft words 12 dB lower; no pluck in the 0.45 s before a line or near a soft word. The ducked score stem
+  measures **-34.5 LUFS** under the -15 LUFS mix (felt, not followed).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76 and the steady duck key over lines
+  51-58 and 71-75): `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07
+  --music-eq-dip 4` -> **-15.0 LUFS integrated, true peak -1.5 dBTP, LRA 2.5**. Per word (`scratchpad/L033/tools/
+  word_mask33.py`, voice vs score + effects at the bus gain, 1-4 kHz): **0 of 1,418 words under 8 dB**, 13 under 10 dB.
+- Whisper medium.en (beam 5) on the final mix, line by line (`scratchpad/L033/tools/mix_check33.py`: mix.m4a decoded to a
+  16 kHz wav, read with soundfile, the numpy array passed to faster_whisper; lines under 0.97 also on the bare voice):
+  **mean 0.976; every line under 0.97 hears the same in the bare voice** (stage 1's phonetic list: Tamarkovsky, Nokian-Virta,
+  Finish, Cableworks, NMT / GSM letters, Alila, Sri Purumbudur, touchscreen / touchphone, Ellup, US "license", "a question
+  was"), except line 72's "1st" (mix) vs "first" (voice): a numeral spelling, not masking. **No word masked.** Line 99 (the
+  spliced line) is heard exactly in the mix ("... worth more than the whole price.").
+
+### Render and review
+- `render_final.py` (film folder, started detached with `nohup setsid`): 33 chunks of 442-450 frames, a fixed cut at frame
+  11,053 (368.43 s), 1920x1080, crf 16. **Chapters 1-5 (25 chunks, 0-368.43 s) were rendered first, while chapter 6 was being
+  built** (`render_final.py 3 368.43`, 3,662 s): nothing of chapter 6 or the finale can change a frame before L(77) − 0.45 =
+  368.73 s (the J6 hold keys hold x / y / roll / focus still and the log zoom's tangent there is 0; the engine's Spline is
+  Fritsch-Carlson, so the segments before the J6 hold do not see later keys; chapter 6's items start at L(77) − 0.6 at 6A,
+  outside the J6 view; the finale's fades start after E(98)). Then chapter 6 and the finale were copied in, c000-c001
+  deleted (1A's source fix) and the last 8 chunks + those two rendered (`render_final.py 3`, 1,259 s), joined losslessly and
+  muxed with `audio/mix.m4a` in one step -> **`out/final.mp4`: 14,609 frames, 486.97 s (8:07.0), 1920x1080, 30 fps, 1.96
+  GB**. **4,921 s (82 min) of rendering.** The chunks were deleted (`out/final_chunks.json` keeps the plan;
+  `render_final.py` re-renders a missing chunk).
+- Reviewed on the render (sheets in `out/`): `review_sheet24.jpg` (24 frames 10.0 ... 479.2 s), `review_turns.jpg` (every
+  U payoff and J numeral, U6, the lift-off), `review_doubts.jpg` (frame 0; 22.75 s the thumbnail frame; 2B's sell-off; 3E;
+  4D: P03 with nothing near the face; 4E; 4F; 5B; 5D; 6A; 6C; 6E; 6F; the end screen at 472.5 / 477.3 / 486.5),
+  `review_4f_540.png` (4F at 540 px wide: every panel's heads, figures and labels read). Found: nothing to re-render (the
+  1A source and 4F's labels were fixed before their chunks rendered or re-rendered).
+- End screen, measured (`scratchpad/L033/tools/endcheck33.py`, the right 40 %, full height, every 0.5 s from 470.968 s):
+  only the dark forest edge: the largest local edge 7.4 luminance levels (film grain; a content frame measures 61.6), mean
+  luminance 8.9.
+- Audio on `out/final.mp4`: -15.0 LUFS, -1.5 dBTP, no clipping; the voice ends at 478.25 s, the D chord rings to the end,
+  the score's last 0.3 s at -75 dB: a clean ending.
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; chunks that start in the end screen
+  are centred under the river at 30 % and kept left of 58 %; and a figure is never split from its unit: the stock chunker
+  left "€19.9" / "billion, and ..." and "$7.6" / "billion write-down" in two highlighter chunks and "€100" / "billion." in the
+  SRT) -> **`out/final_captions.mp4`** (14,609 frames, 486.97 s, 1.49 GB; 1,474 s with 3 workers: a first burn was
+  stopped for the figure / unit fix and its orphaned workers ran on beside the second); `out/captions.srt` (219 cues; the names and € figures as script.json's text: Nokia,
+  Idestam, Tammerkoski, Ollila, Elop, Symbian, Sriperumbudur, Chennai, Alcatel-Lucent, Bell Labs, HMD, Knowledge@Wharton,
+  Guinness, €7.58 billion ... €19.9 billion). Checked on `out/review_captions.jpg` (12 frames incl. 472.6 / 476.4 / 477.9 s:
+  the end captions centred under the river; measured: the right 40 % of `final_captions.mp4` from 470.968 s holds no edge
+  above 7.0 luminance levels, film grain). `python3 tools/noise_scan.py films/L033_nokia/out/final_captions.mp4`: **0 /
+  1947** windows flagged.
+
+### Thumbnail and pipeline
+- Long films use no `thumb_cut`. Compared at 540 px wide (`out/thumb_cmp540.png`): (a) the hook frame on 1A
+  at `thumb_t` 22.75 s (E(4) − 0.2, inside 1A's last hold: sharp, every figure landed, no "?", the ≈ 1.4× bracket drawn, the
+  four phones lit) and (b) the tightest 16:9 crop of the same frame that keeps both booms (about 1.35x): it cuts €7.58 and
+  €5.44 at the frame's edge, because the figures sit at the raft's right end and the booms at its left; `tools/film_thumb.py`
+  takes a long film's frame as is. **Chosen: (a)**: €7.58 BILLION (violet) over €5.44 BILLION, both years in big type (2007 ·
+  ONE YEAR / 2013 · THE SALE PRICE), the two log booms on one scale and 4 IN 10 PHONES SOLD read at phone size; the
+  comparison is honest (both years, the unit and NOT ADJUSTED FOR INFLATION on screen); no photo of a person, no "crash"
+  imagery. (Found on the way: stage 3's re-binding of `F.PRICE_SRC` had put the wrong source under €5.44 in this very
+  frame; fixed and re-rendered before the thumbnail was taken.)
+- `python3 tools/film_spec.py films/L033_nokia` -> `pipeline/specs/L033_nokia.json`, `output/L033_nokia.mp4` (re-encoded crf 21
+  from the captioned master: 963 MB, 486.97 s, 1920x1080), `output/L033_nokia_thumb.png` (1324 x 745, 1.79 MB < 2 MB: film_thumb.py shrank it; looked at full size and at 540 px), `output/L033_nokia_chapters.txt`:
+  **14 chapters, the first at 0:00, the shortest 19 s** (stage 1's titles, kept: plain and neutral): 0:00 EUR 7.58B profit in 2007, sold for EUR 5.44B · 0:23 Two open questions · 0:46 1865: a pulp mill on the rapids · 1:19 1991: the first GSM call · 1:38 Selling the past: telecoms only · 2:29 The Nokia 1100, Chennai and India · 3:01 2007: four in ten phones · 3:29 2008: the peak, and the touch screen myth · 4:00 The memo and the study: why Nokia fell · 4:38 2011-2012: Windows Phone, cuts, losses · 5:09 2013: the sale to Microsoft · 6:09 What was left: networks, Bell Labs, patents · 6:39 Nokia today: India, Chennai, EUR 19.9B · 7:02 Lessons, and their limits.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-20T18:00:00Z")` builds it (the 14 chapters, the 4 photo credits with their licence links, the AI line,
+  the subscribe line, 4 hashtags; `scratchpad/L033/tools/measure_desc33.py`): **3,526 bytes** (under the 4,700 asked); the
+  localized descriptions 3,883-4,433 bytes (hi the longest). It keeps the sources with their dates, the computed-figures note, "All euro figures are
+  nominal", the past-results line and "For education only. Not financial advice. Not affiliated with Nokia, HMD, Microsoft
+  or Apple." The research files are untouched.
+
+### Unsure (stage 4)
+- Judged without playback: the effects and the score by measurement only (levels per section, the voice band per word,
+  Whisper on the mix). The kantele (Karplus-Strong), the reed organ (additive) and the bowed drone are new syntheses kept
+  soft; whether they sound like a kantele and a harmonium is the owner's ear. The water bed is noise shaped under 750 Hz:
+  it should read as a distant river, not hiss; the owner may want it lower still (`finale._sound`: water gain 0.025).
+- 6B shows three facts at once (Alcatel-Lucent, Bell Labs, HMD) in three columns for three lines; HERE's sale (Dec 2015) is
+  not shown (no word for it), so 5F's HERE plank stays pale in 6A.
+- 6D compares 2025 group sales (€19.9B) with the 2007 PHONE UNIT's sales (€37.7B, chapter III) on one scale, as the brief
+  suggested; labelled THE PHONE UNIT ALONE / ALL OF NOKIA and NOT ADJUSTED FOR INFLATION; no ratio is typed.
+- The lessons are stage 4's wordings (`F.LESSONS6`): stage 1's `F.LESSONS` repeated 3+ spoken words; each plank points to
+  the chapter that showed it. "A FIRM IS MORE THAN ITS HIT" and "A BIG SHARE IS NO SHIELD" are re-wordings of lines 92-93.
+- The U6 payoff (stage 1's) repeats line 92's words ("A COMPANY IS NOT ITS MOST FAMOUS PRODUCT"); it is stencilled 25 s after
+  line 92, while no line plays, and fades in the lift-off (readable for about 1 s complete, as every U payoff).
+- 'THE PENNY' in the end view is 21.5 px caps on the bank above station 3A (LAYOUT's "at the edge" read as the world's left
+  column, where 3A sits); the glint is a soft light, not a hard line.
+- True peak -1.5 dBTP (the brief: about -1.5 to -2).
+- The 10 NOBEL PRIZES figure is Nokia's own claim, shown as NOKIA SAYS · NOKIA.COM and only after "invented".
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_sfx.py`, `make_score.py`, `mix_final.py`,
+  `burn_captions_end.py`, `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`,
+  `out/final_chunks.json`, `out/review_*.jpg`, `out/review_4f_540.png`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`,
+  `out/strips_ch06.jpg` (the 5->6 turn, two glides, the turn onto U6 and the lift-off), `out/thumb_cmp540.png`.
+- `items.py`: `Transistor`, `TagPhone`, `ShareCerts`, `MarkedLogs`, `TagField`, `LessonPlank`, `RaftField`, `MastRow`, `Halo`,
+  `river_path_pts`, `Glint`.
+- `facts.py` STAGE-4 BLOCK (all asserted; its source also `scratchpad/L033/tools/facts/stage4_block_s4.py`): 4F `SMART_2010_SH`,
+  `SMART_2012_SH`, `FOOT4F_S`; 6A `NET6_*`, `KEPT6_S`, `LEFT6_HEAD_S`, `HERE6_*` (unused: HERE not shown); 6B `ALU_*`, `BELL_*`,
+  `HMD_*`; 6C `PAT_*`, `LIC_*`, `LOOP_B_ANS_S`, `APPLE_ANS_S` (unused), `SETTLE_S`; 6D `FY_*`, `LOGS_DS07_SALES`, `LOGS_FY25`,
+  `FY07_*`, `FY25_*`, `SUBS_*`, `STAFF6_*`, `INDIA6_*`, `ONE_IN_4_S`, `CHN6_*`; 6E `TWICE_*`, `LESSON_HEAD_S`, `LESSONS6`,
+  `INVEST_S`, `LESSON_NOTE_S`, `PRICE6_HEAD_S`, `FOUR6_S`, `PRICE6_SPAN_S`; 6F `HIND_*`, `SURV_*`, `PAST6_S`; the finale
+  `END_PROFIT_S`, `END_PRICE_S`, `CLOSE_ROWS`. Quotes and claims checked against the research docstring with `_in_doc()`.
+- Scratch helpers (copied to `tools/long_film/L033/`): `heroes_s4_33.py` (hero / typed of lines 77-100 and 59 / 62; asserts
+  id / text / spoken / gap unchanged), `word_mask33.py` (per-word masking: voice vs score / effects in 1-4 kHz),
+  `mix_check33.py` (Whisper medium.en on the mix, line by line, the bare voice for lines under 0.97), `endcheck33.py` (the
+  end screen's right 40 %), `measure_desc33.py` (the description as upload.py builds it), `facts/stage4_block_s4.py`; also
+  `script_frozen.json` (the frozen script, for the heroes scripts if the scratchpad is gone).
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L033_nokia; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX                      # audio/mix.m4a
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 33 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt     # (a path relative to the project)
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the figure / unit caption fix, and its `fetch_commons.py credits` would overwrite credits.md.)
+
 
 ## Done (stage 1, 29 Dec 2026)
 
@@ -640,8 +897,8 @@ channel (no long film used a river, rafts or violet; nearest: Short 164's dawn r
 | 3 III Four in ten | `chapters/ch03.py` | 32-44 | 149.87 | 206.24 | 56.4 s | 178 | reach 3 (y 8,400), right | BUILT (stage 2) |
 | 4 IV The fall | `chapters/ch04.py` | 45-65 | 209.04 | 306.48 | 97.4 s | 296 | reach 4 (y 12,600), left | BUILT (stage 3) |
 | 5 V The sale | `chapters/ch05.py` | 66-76 | 309.28 | 366.38 | 57.1 s | 181 | reach 5 (y 16,800), right | BUILT (stage 3) |
-| 6 VI What was left | `chapters/ch06.py` | 77-98 | 369.18 | 467.77 | 98.6 s | 297 | reach 6 (y 21,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 99-100 | 471.37 | 478.25 | 6.9 s + 8.72 s tail (end 486.97) | 27 | U6, then the lift-off to the whole river | placeholder (stage 4) |
+| 6 VI What was left | `chapters/ch06.py` | 77-98 | 369.18 | 467.77 | 98.6 s | 297 | reach 6 (y 21,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 99-100 | 471.37 | 478.25 | 6.9 s + 8.72 s tail (end 486.97) | 27 | U6, then the lift-off to the whole river | BUILT (stage 4) |
 
 Total 486.968 s (8:07.0), 1418 spoken words, 100 lines; end screen 470.968-486.968
 lines 22-44: 324 words, 107.9 s
@@ -821,6 +1078,16 @@ facts.py, items.py and script.json). All copied to `tools/long_film/L033/`.
   string. Fira Sans Condensed caps run about 0.6 em a character with tracking: measure (`measure33.py`) before setting a long note
   in a narrow panel; 80 is the notes' floor, 66 the pages' floor (serif 68 for page text: its caps are 0.67 em).
 
+- (stage 4) facts.py: a later block can silently RE-BIND an earlier name: stage 3's 4F `PRICE_SRC` replaced stage 1's
+  (1A's price source) and 1A showed the share-price source for two stages. Scan for names bound twice before adding a block
+  (stage 4 found no other).
+- (stage 4) A long sound bed (the water) under every word defeats the stock `Bed.render` peak normalisation in the word guard
+  (turning cues down and re-normalising gives the same levels back): `make_sfx.py` fixes ONE scale for the guard and the
+  render, lays the bed in 12 s segments (so one segment can be turned down) and floors the beds (a hole would be heard).
+- (stage 4) The skill's caption chunker can split a figure from its unit ("€19.9" / "billion, ..."): `burn_captions_end.py`
+  patches `captions.chunks_for`; make the SRT through it too (`--srt-only`).
+- (stage 4) `kit.Num` with `spin_from` keeps letters: "2ND" would show "?ND"; ordinals use LitTxt, figures Land.
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the
@@ -839,8 +1106,11 @@ facts.py, items.py and script.json). All copied to `tools/long_film/L033/`.
       the stage-3 facts block (all asserts pass); recreations R7-R10; new items; the 3->4, 4->5, 5->6 turns stripped;
       `out/contact_ch04.jpg` / `contact_ch05.jpg`; 720p drafts `out/draft_ch04.mp4` / `draft_ch05.mp4` with frame sheets; checks33 0
       findings; rule433 clean but for the documents.
-- [ ] Stage 4: chapter VI (`ch06.py`), OPEN QUESTION B and the network callback, the lessons and limits, the finale and end
-      screen (`chapters/finale.py`; the right 40 % measured empty for the last 16 s), continuity checks, sound (effects and,
-      if wanted, a score), the mix, the full 1080p render with captions and its review, the thumbnail, `credits.md`, the
-      pipeline files (`tools/film_spec.py`).
+- [x] Stage 4 (29 Dec 2026): chapter VI (`ch06.py`: OPEN QUESTION B answered, 1F's network kept, the lessons and their
+      limits), the finale and end screen (`chapters/finale.py`; the right 40 % measured empty for the last 16 s), continuity
+      (1A's price source and 4F's labels fixed; checks33 0 findings, rule433 only the quotes on their pages, make_beats 0
+      warnings), sound (219 synthesised effects, IV / 5D / 5E thinned; a score made in code, level under 51-58 and 71-75,
+      resolving on the last word), the mix (-15.0 LUFS, -1.5 dBTP; 0 words under 8 dB), Whisper on the mix (no word masked),
+      the full 1080p render (82 min, two runs) with captions and its review, the thumbnail (the hook frame at 22.75 s),
+      `credits.md`, the pipeline files (`tools/film_spec.py`).
 

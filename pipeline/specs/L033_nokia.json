@@ -1,0 +1,696 @@
+{
+ "id": "L033_nokia",
+ "film": true,
+ "format": "long",
+ "title": "Why Nokia Lost: One Year of Phone Profit Beat the Sale Price",
+ "description": "Why Nokia lost the smartphone era, and why the company never died. In 2007 Nokia's phone business made EUR 7.58 billion of operating profit in one year; in 2013 Microsoft agreed to buy that business, with a patent licence, for EUR 5.44 billion. How a wood pulp mill on a Finnish river (1865) became the world's biggest phone maker (four in ten phones sold at the end of 2007; 58% of India's market, Knowledge@Wharton, Aug 2007; the Nokia 1100), how it fell, and how it survived on networks and patents (Apple is among its licensees).\n\nNotes on the figures:\n- All euro figures are nominal (euros of each year, not adjusted for inflation); Microsoft's own figures are in US$.\n- 'Four in ten' is all phones in Q4 2007 and 'about half' is smartphones in 2007, both Nokia's own estimates.\n- Market values (about EUR 100 billion at the end of 2007) are calculated from Nokia's annual reports (shares x price).\n- Logs on screen are a unit stated on each picture (EUR 100 million or EUR 1 billion). The memo, study and article pages are recreations quoting only published words; the river, rafts and phones are drawn for this video (generic, no real model or logo).\n- Microsoft bought the phone business plus a patent licence, not Nokia. Apple's settlement terms are not public.\n- Latest figures as of Nokia's FY2025 report (29 Jan 2026) and 2025 annual report (filed 5 Mar 2026); nokia.com read 29 Dec 2026.\n\nSources:\n- Nokia annual reports (Form 20-F, 2001-2025) and results (24 Jan 2008; 29 Jan 2026)\n- Microsoft (3 Sep 2013; 17 Jul 2014; 8 Jul 2015)\n- Engadget (8 Feb 2011): the CEO's memo; Vuori & Huy, Administrative Science Quarterly (2016)\n- Knowledge@Wharton (23 Aug 2007); Guinness World Records; PTI (11 Mar 2006); Gartner; ETLA\n\nPast results do not predict future returns. Nothing here is a recommendation to buy, sell or hold any security.\nFor education only. Not financial advice. Not affiliated with Nokia, HMD, Microsoft or Apple.\n\n#Nokia #BusinessHistory #CaseStudy #Smartphones #India",
+ "tags": [
+  "why nokia failed",
+  "why nokia lost",
+  "nokia",
+  "nokia history",
+  "nokia smartphone",
+  "nokia microsoft deal",
+  "nokia 1100",
+  "nokia india",
+  "symbian",
+  "burning platform memo",
+  "business case study",
+  "nokia story",
+  "what happened to nokia",
+  "nokia networks",
+  "nokia chennai",
+  "tech history"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Por qué perdió Nokia: un año de ganancias superó su venta",
+   "summary": "Por qué Nokia perdió la era del smartphone y por qué la empresa no murió. En 2007 su negocio de teléfonos ganó 7.580 millones de euros de beneficio operativo; en 2013 Microsoft acordó comprarlo, con una licencia de patentes, por 5.440 millones. Del molino de pasta de 1865 a cuatro de cada diez móviles, la caída y la supervivencia con redes y patentes. Solo con fines educativos."
+  },
+  "pt": {
+   "title": "Por que a Nokia perdeu: um ano de lucro superou a venda",
+   "summary": "Por que a Nokia perdeu a era do smartphone e por que a empresa não morreu. Em 2007 o negócio de celulares teve 7,58 bilhões de euros de lucro operacional; em 2013 a Microsoft aceitou comprá-lo, com uma licença de patentes, por 5,44 bilhões. Do moinho de celulose de 1865 a quatro em cada dez celulares, a queda e a sobrevivência com redes e patentes. Apenas educativo."
+  },
+  "hi": {
+   "title": "Nokia क्यों हारी: एक साल का मुनाफ़ा बिक्री कीमत से ज़्यादा",
+   "summary": "Nokia स्मार्टफोन का दौर क्यों हारी और कंपनी ख़त्म क्यों नहीं हुई। 2007 में Nokia के फोन बिज़नेस का ऑपरेटिंग मुनाफ़ा €7.58 अरब था; 2013 में Microsoft ने वही बिज़नेस, पेटेंट लाइसेंस के साथ, €5.44 अरब में खरीदने का सौदा किया। 1865 की लुगदी मिल से दुनिया के हर दस में चार फोन तक, भारत में 58% हिस्सा (2007), Nokia 1100, गिरावट और नेटवर्क-पेटेंट के सहारे बचाव। सिर्फ़ शिक्षा के लिए; निवेश सलाह नहीं।"
+  },
+  "id": {
+   "title": "Kenapa Nokia Kalah: Laba Setahun Melebihi Harga Jualnya",
+   "summary": "Mengapa Nokia kalah di era smartphone dan mengapa perusahaannya tidak mati. Pada 2007 bisnis ponselnya meraup laba operasi 7,58 miliar euro; pada 2013 Microsoft sepakat membelinya, bersama lisensi paten, seharga 5,44 miliar euro. Dari pabrik pulp 1865 hingga empat dari sepuluh ponsel, kejatuhan, dan bertahan lewat jaringan dan paten. Hanya untuk edukasi."
+  },
+  "de": {
+   "title": "Warum Nokia verlor: Ein Jahresgewinn über dem Kaufpreis",
+   "summary": "Warum Nokia das Smartphone-Zeitalter verlor und warum das Unternehmen nicht starb. 2007 machte Nokias Handysparte 7,58 Milliarden Euro operativen Gewinn; 2013 einigte sich Microsoft, sie samt Patentlizenz für 5,44 Milliarden zu kaufen. Von der Holzschleiferei 1865 zu vier von zehn Handys, der Absturz und das Überleben mit Netzen und Patenten. Nur zur Bildung."
+  },
+  "fr": {
+   "title": "Pourquoi Nokia a perdu : un an de profit, plus que sa vente",
+   "summary": "Pourquoi Nokia a perdu l'ère du smartphone et pourquoi l'entreprise n'est pas morte. En 2007, sa branche téléphones a dégagé 7,58 milliards d'euros de résultat opérationnel ; en 2013, Microsoft a accepté de la racheter, avec une licence de brevets, pour 5,44 milliards. Du moulin à pâte de 1865 à quatre téléphones sur dix, la chute et la survie par les réseaux. À but éducatif."
+  }
+ },
+ "thumbnail": {
+  "big": "€7.58B > €5.44B",
+  "line": "Why Nokia lost",
+  "tag": "ONE YEAR'S PROFIT vs THE SALE",
+  "color": "violet",
+  "photo": {
+   "file": "assets/photos/nokia_classic_phones.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  "note": "the thumbnail is the film's own hook frame at thumb_t 22.75 s (tools/film_thumb.py; long films use no thumb_cut): station 1A held still at the end of line 4, both log booms on one scale, €7.58 (violet) over €5.44 with their years (2007 · ONE YEAR / 2013 · THE SALE PRICE), the 4 IN 10 phones lit, ≈ 1.4× landed, no '?' left; stage 4 compared it at 540 px with a tighter crop of the same frame (the crop cut the figures at the edge) and kept the full frame"
+ },
+ "currency": "EUR",
+ "scenes": [
+  {
+   "say": "In two thousand seven, Nokia's phone business made seven point five eight billion euros of operating profit, in one year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the end of that year, four in every ten phones sold in the world were Nokias.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty thirteen, Microsoft agreed to buy that phone business, with a patent licence, for five point four four billion euros.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So one year of profit, in two thousand seven, was more than the whole price, six years later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How did the world's biggest phone maker lose the smartphone era that fast?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One Nokia manager told researchers they knew the iPhone was coming about a year in advance.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why couldn't Nokia stop it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And why, today, does the company behind the iPhone pay Nokia?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This is how a pulp mill on a Finnish river became a phone giant,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "how it fell, why the company survived, and what you can honestly take from it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It started in eighteen sixty-five, at the Tammerkoski rapids in Finland.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A mining engineer, Fredrik Idestam, set up a wood pulp mill there.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A few years later, he opened a second mill, on the Nokianvirta river.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In eighteen seventy-one, the company took that river's name: Nokia.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen sixty-seven, Nokia merged with Finnish Rubber Works, makers of rubber boots and tyres,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "and with Finnish Cable Works, makers of telephone and power cables.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The new Nokia had five businesses: rubber, cable, forestry, electronics and power generation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen eighty-two, it made the world's first car phone for the Nordic N M T standard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the first of July, nineteen ninety-one, the first G S M call was made on a Nokia phone,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "over a network that Nokia had built. Remember that network.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then it made its boldest choice: to sell almost everything else.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the early nineteen nineties, Nokia decided to make telecoms its core business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Jorma Ollila, who had run its mobile phone unit, became chief executive in nineteen ninety-two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "chemicals, power plants, cables, aluminium and televisions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen ninety-six, almost all of it was gone. Even the rubber boots.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-seven, Nokia sold nineteen percent of the world's mobile phones, by its own estimate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen ninety-eight, it was the world leader in mobile phones.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By two thousand, its share was about thirty-two percent, and its yearly sales had more than tripled, to thirty point four billion euros.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand three, Nokia launched a simple phone with a torch built in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Knowledge at Wharton called it the first made-for-India phone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Guinness World Records calls it the biggest-selling mobile phone: more than two hundred fifty million shipped.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its developers had a nickname for it: The Penny.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In January two thousand six, Nokia's new factory at Shree-perum-budur, near Chennai, started production.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It had been built in twenty-three weeks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By two thousand seven, Nokia had fifty-eight percent of India's mobile phone market, Wharton reported.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the Chennai plant had made more than twenty-five million handsets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Worldwide that year, Nokia shipped four hundred thirty-seven million phones, about one point two million a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It also sold about half of all the world's smartphones.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That seven point five eight billion euro profit came from thirty-seven point seven billion euros of sales: about one euro in every five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the end of two thousand seven, all of Nokia's shares together were worth about a hundred billion euros.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand eight, Nokia shipped more phones than ever: four hundred sixty-eight million, about fifteen every second.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That October, the first Android phone went on sale in the US.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It is often said that Nokia ignored touch screens. That is too simple.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It had announced a touch-screen phone, with a pen, more than two years before the iPhone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But its first mass-market touch phone came in October two thousand eight: about a year and a half late, researchers say.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its smartphone software, Symbian, ran fifty-two percent of the smartphones sold in two thousand eight, and thirty-eight percent in twenty ten.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why? In February twenty eleven, its chief executive, Stephen Elop, wrote to staff.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The battle of devices has now become a war of ecosystems.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And: We fell behind, we missed big trends, and we lost time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A study of Nokia, built on seventy-six interviews, found another explanation: fear.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Top managers were afraid of the world outside and of missing quarterly targets, the researchers wrote.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Short-term products won out, and bad news did not travel up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keyboard phones still sold in such huge numbers, one manager said, that some questioned making touch phones at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the researchers argue it was not blindness, not complacency, and not weaker technology.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In February twenty eleven, Nokia chose Microsoft's Windows Phone for its smartphones.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It announced about four thousand job cuts that year; in twenty twelve, plans for up to ten thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By twenty twelve, Nokia's share of all phones was down to twenty-one percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its smartphone shipments had fallen by two-thirds in two years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The phone business lost one point one billion euros that year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Nokia's share price had fallen ninety-five percent in under five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By twenty thirteen, the question was who would buy the phones.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, in August twenty thirteen, Nokia bought Siemens' half of their networks business, for one point seven billion euros.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then, in September, it agreed to sell its phone business to Microsoft:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "three point seven nine billion euros for the business, and one point six five billion euros for a ten-year patent licence.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About thirty-two thousand people were expected to move to Microsoft.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Microsoft bought the phones, not Nokia. Nokia kept its networks and its patents.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The deal closed in April twenty fourteen. The Chennai factory was not part of it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From the first of November twenty fourteen, Nokia suspended phone production there, after Microsoft ended its orders.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its assets had been frozen in a tax dispute. Thousands of people had worked there.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty fourteen, Microsoft announced it would cut about twelve thousand five hundred jobs from the former Nokia business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty fifteen, it took a seven point six billion dollar write-down on the phone business, and announced up to seven thousand eight hundred more job cuts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nokia had sold the thing it was famous for. So what was left?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Remember the network behind that first G S M call? That was what Nokia kept.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty fifteen, it agreed to buy Alcatel-Lucent, for fifteen point six billion euros in shares.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With it came Bell Labs, where the transistor was invented.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From twenty sixteen, phones with the Nokia name were made by another company, HMD, under licence.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nokia kept its patents: more than twenty-six thousand patent families today.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than two hundred fifty companies license them, including Apple.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the company behind the iPhone pays Nokia to use its inventions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-five, Nokia's sales were nineteen point nine billion euros, and its networks support over four point four billion mobile subscriptions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It employs about seventy-eight thousand people. Eighteen thousand three hundred of them are in India: nearly one in four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And its largest factory is in Chennai, making base stations for mobile networks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can an ordinary person honestly take from this?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First: a leader's numbers can hide a shift in what customers value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fourth: a company is not its most famous product.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And for investors: market share is not a moat.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Selling four in ten phones did not protect its shareholders.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But be careful with hindsight. The memo itself said: At that time, we thought we were making the right decisions;",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "but, with the benefit of hindsight, we now find ourselves years behind.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And one famous story can't prove a rule. That is survivorship bias.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Past results don't predict future returns, and nothing here is a recommendation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One year of phone profit had been worth more than the whole price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But Nokia was never just its phones. That is why it is still here.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nokia_classic_phones.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/steve_jobs_iphone_keynote.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/stephen_elop.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/nokia_lumia_microsoft.jpg"
+   }
+  }
+ ]
+}

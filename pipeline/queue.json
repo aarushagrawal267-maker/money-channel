@@ -1643,8 +1643,8 @@
       "pillar": "case_study",
       "currency": "usd",
       "idea": "The Rise and Fall of Nokia",
-      "spec": null,
-      "status": "idea",
+      "spec": "L033_nokia",
+      "status": "scheduled",
       "week": null
     },
     {

@@ -1,0 +1,1173 @@
+{
+ "duration": 486.968,
+ "cues": [
+  {
+   "type": "water",
+   "t": 0.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "tap",
+   "t": 8.012,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 10.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "water",
+   "t": 20.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 23.3,
+   "gain": 0.06
+  },
+  {
+   "type": "pencil",
+   "t": 29.3,
+   "gain": 0.072
+  },
+  {
+   "type": "water",
+   "t": 30.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 38.167,
+   "gain": 0.06
+  },
+  {
+   "type": "tap",
+   "t": 39.32,
+   "gain": 0.042
+  },
+  {
+   "type": "water",
+   "t": 40.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 40.96,
+   "gain": 0.1
+  },
+  {
+   "type": "tap",
+   "t": 41.21,
+   "gain": 0.042
+  },
+  {
+   "type": "knock",
+   "t": 43.425,
+   "gain": 0.1
+  },
+  {
+   "type": "knock",
+   "t": 44.787,
+   "gain": 0.1
+  },
+  {
+   "type": "rapids",
+   "t": 45.599,
+   "gain": 0.04,
+   "dur": 17.774
+  },
+  {
+   "type": "glide",
+   "t": 46.267,
+   "gain": 0.1
+  },
+  {
+   "type": "water",
+   "t": 50.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "water",
+   "t": 60.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 62.133,
+   "gain": 0.06
+  },
+  {
+   "type": "knock",
+   "t": 65.48,
+   "gain": 0.13
+  },
+  {
+   "type": "knock",
+   "t": 69.06,
+   "gain": 0.13
+  },
+  {
+   "type": "water",
+   "t": 70.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 75.091,
+   "gain": 0.13
+  },
+  {
+   "type": "knock",
+   "t": 75.66,
+   "gain": 0.13
+  },
+  {
+   "type": "knock",
+   "t": 76.22,
+   "gain": 0.13
+  },
+  {
+   "type": "knock",
+   "t": 77.48,
+   "gain": 0.13
+  },
+  {
+   "type": "glide",
+   "t": 78.433,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 80.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "blip",
+   "t": 86.7,
+   "gain": 0.06
+  },
+  {
+   "type": "blip",
+   "t": 87.45,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 90.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "paper",
+   "t": 90.874,
+   "gain": 0.054
+  },
+  {
+   "type": "paper",
+   "t": 93.14,
+   "gain": 0.054
+  },
+  {
+   "type": "glide",
+   "t": 95.3,
+   "gain": 0.036
+  },
+  {
+   "type": "spray",
+   "t": 95.823,
+   "gain": 0.2,
+   "dur": 0.7
+  },
+  {
+   "type": "wind",
+   "t": 95.873,
+   "gain": 0.07,
+   "dur": 2.4
+  },
+  {
+   "type": "glide",
+   "t": 96.867,
+   "gain": 0.1
+  },
+  {
+   "type": "dab",
+   "t": 98.023,
+   "gain": 0.12
+  },
+  {
+   "type": "glide",
+   "t": 98.3,
+   "gain": 0.036
+  },
+  {
+   "type": "water",
+   "t": 100.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 100.42,
+   "gain": 0.13
+  },
+  {
+   "type": "glide",
+   "t": 106.667,
+   "gain": 0.036
+  },
+  {
+   "type": "knock",
+   "t": 106.78,
+   "gain": 0.13
+  },
+  {
+   "type": "knock",
+   "t": 109.52,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 109.65,
+   "gain": 0.078
+  },
+  {
+   "type": "water",
+   "t": 110.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 110.17,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 110.3,
+   "gain": 0.078
+  },
+  {
+   "type": "knock",
+   "t": 110.73,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 110.86,
+   "gain": 0.078
+  },
+  {
+   "type": "spray",
+   "t": 111.807,
+   "gain": 0.078
+  },
+  {
+   "type": "spray",
+   "t": 112.122,
+   "gain": 0.078
+  },
+  {
+   "type": "knock",
+   "t": 112.73,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 112.86,
+   "gain": 0.078
+  },
+  {
+   "type": "spray",
+   "t": 113.24,
+   "gain": 0.078
+  },
+  {
+   "type": "knock",
+   "t": 114.19,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 114.32,
+   "gain": 0.078
+  },
+  {
+   "type": "splash",
+   "t": 116.809,
+   "gain": 0.15
+  },
+  {
+   "type": "splash",
+   "t": 117.122,
+   "gain": 0.15
+  },
+  {
+   "type": "splash",
+   "t": 117.532,
+   "gain": 0.15
+  },
+  {
+   "type": "spray",
+   "t": 118.03,
+   "gain": 0.084
+  },
+  {
+   "type": "splash",
+   "t": 118.03,
+   "gain": 0.15
+  },
+  {
+   "type": "splash",
+   "t": 118.219,
+   "gain": 0.15
+  },
+  {
+   "type": "glide",
+   "t": 119.267,
+   "gain": 0.06
+  },
+  {
+   "type": "splash",
+   "t": 119.377,
+   "gain": 0.15
+  },
+  {
+   "type": "water",
+   "t": 120.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "tap",
+   "t": 121.96,
+   "gain": 0.054
+  },
+  {
+   "type": "spray",
+   "t": 127.16,
+   "gain": 0.084
+  },
+  {
+   "type": "glide",
+   "t": 128.533,
+   "gain": 0.06
+  },
+  {
+   "type": "tap",
+   "t": 128.823,
+   "gain": 0.09
+  },
+  {
+   "type": "water",
+   "t": 130.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "tap",
+   "t": 130.98,
+   "gain": 0.054
+  },
+  {
+   "type": "logs",
+   "t": 132.543,
+   "gain": 0.16
+  },
+  {
+   "type": "glide",
+   "t": 136.433,
+   "gain": 0.06
+  },
+  {
+   "type": "dab",
+   "t": 137.958,
+   "gain": 0.08
+  },
+  {
+   "type": "dab",
+   "t": 139.75,
+   "gain": 0.08
+  },
+  {
+   "type": "water",
+   "t": 140.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 142.3,
+   "gain": 0.036
+  },
+  {
+   "type": "knock",
+   "t": 143.32,
+   "gain": 0.15
+  },
+  {
+   "type": "blip",
+   "t": 144.77,
+   "gain": 0.06
+  },
+  {
+   "type": "glide",
+   "t": 146.867,
+   "gain": 0.036
+  },
+  {
+   "type": "spray",
+   "t": 147.374,
+   "gain": 0.2,
+   "dur": 0.7
+  },
+  {
+   "type": "wind",
+   "t": 147.424,
+   "gain": 0.07,
+   "dur": 2.4
+  },
+  {
+   "type": "glide",
+   "t": 148.433,
+   "gain": 0.1
+  },
+  {
+   "type": "dab",
+   "t": 149.574,
+   "gain": 0.12
+  },
+  {
+   "type": "glide",
+   "t": 149.833,
+   "gain": 0.036
+  },
+  {
+   "type": "water",
+   "t": 150.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "click",
+   "t": 152.38,
+   "gain": 0.1
+  },
+  {
+   "type": "pencil",
+   "t": 154.455,
+   "gain": 0.072
+  },
+  {
+   "type": "paper",
+   "t": 156.59,
+   "gain": 0.054
+  },
+  {
+   "type": "water",
+   "t": 160.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "spray",
+   "t": 163.198,
+   "gain": 0.084
+  },
+  {
+   "type": "glide",
+   "t": 164.1,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 170.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 172.1,
+   "gain": 0.06
+  },
+  {
+   "type": "tap",
+   "t": 174.36,
+   "gain": 0.054
+  },
+  {
+   "type": "tap",
+   "t": 179.07,
+   "gain": 0.036
+  },
+  {
+   "type": "water",
+   "t": 180.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 180.833,
+   "gain": 0.06
+  },
+  {
+   "type": "tap",
+   "t": 182.492,
+   "gain": 0.048
+  },
+  {
+   "type": "tap",
+   "t": 187.74,
+   "gain": 0.054
+  },
+  {
+   "type": "glide",
+   "t": 189.367,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 190.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "logs",
+   "t": 191.74,
+   "gain": 0.16
+  },
+  {
+   "type": "water",
+   "t": 200.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 200.867,
+   "gain": 0.06
+  },
+  {
+   "type": "tap",
+   "t": 205.48,
+   "gain": 0.048
+  },
+  {
+   "type": "glide",
+   "t": 206.033,
+   "gain": 0.036
+  },
+  {
+   "type": "spray",
+   "t": 206.544,
+   "gain": 0.2,
+   "dur": 0.7
+  },
+  {
+   "type": "glide",
+   "t": 207.6,
+   "gain": 0.1
+  },
+  {
+   "type": "tick",
+   "t": 208.694,
+   "gain": 0.07
+  },
+  {
+   "type": "glide",
+   "t": 209.0,
+   "gain": 0.018
+  },
+  {
+   "type": "belt",
+   "t": 209.244,
+   "gain": 0.06,
+   "dur": 9.727
+  },
+  {
+   "type": "water",
+   "t": 210.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 218.4,
+   "gain": 0.03
+  },
+  {
+   "type": "tick",
+   "t": 218.871,
+   "gain": 0.042
+  },
+  {
+   "type": "water",
+   "t": 220.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "spray",
+   "t": 222.18,
+   "gain": 0.0504
+  },
+  {
+   "type": "tick",
+   "t": 225.5,
+   "gain": 0.0252
+  },
+  {
+   "type": "tick",
+   "t": 229.16,
+   "gain": 0.0252
+  },
+  {
+   "type": "water",
+   "t": 230.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 232.667,
+   "gain": 0.018
+  },
+  {
+   "type": "gauge",
+   "t": 235.392,
+   "gain": 0.072
+  },
+  {
+   "type": "gauge",
+   "t": 237.425,
+   "gain": 0.072
+  },
+  {
+   "type": "glide",
+   "t": 239.8,
+   "gain": 0.03
+  },
+  {
+   "type": "water",
+   "t": 240.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "water",
+   "t": 250.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 252.867,
+   "gain": 0.03
+  },
+  {
+   "type": "knock",
+   "t": 257.753,
+   "gain": 0.078
+  },
+  {
+   "type": "water",
+   "t": 260.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 261.105,
+   "gain": 0.078
+  },
+  {
+   "type": "knock",
+   "t": 265.108,
+   "gain": 0.078
+  },
+  {
+   "type": "pencil",
+   "t": 266.943,
+   "gain": 0.0432
+  },
+  {
+   "type": "water",
+   "t": 270.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 278.033,
+   "gain": 0.03
+  },
+  {
+   "type": "tap",
+   "t": 278.457,
+   "gain": 0.054
+  },
+  {
+   "type": "water",
+   "t": 280.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "tap",
+   "t": 283.797,
+   "gain": 0.0324
+  },
+  {
+   "type": "tap",
+   "t": 287.0,
+   "gain": 0.0324
+  },
+  {
+   "type": "water",
+   "t": 290.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 292.815,
+   "gain": 0.078
+  },
+  {
+   "type": "logs",
+   "t": 296.191,
+   "gain": 0.096
+  },
+  {
+   "type": "tap",
+   "t": 299.86,
+   "gain": 0.0288
+  },
+  {
+   "type": "water",
+   "t": 300.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 306.267,
+   "gain": 0.018
+  },
+  {
+   "type": "spray",
+   "t": 306.781,
+   "gain": 0.12,
+   "dur": 0.7
+  },
+  {
+   "type": "glide",
+   "t": 307.833,
+   "gain": 0.1
+  },
+  {
+   "type": "dab",
+   "t": 308.981,
+   "gain": 0.12
+  },
+  {
+   "type": "glide",
+   "t": 309.267,
+   "gain": 0.036
+  },
+  {
+   "type": "water",
+   "t": 310.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 311.9,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 312.28,
+   "gain": 0.078
+  },
+  {
+   "type": "blip",
+   "t": 312.775,
+   "gain": 0.06
+  },
+  {
+   "type": "spray",
+   "t": 313.225,
+   "gain": 0.084
+  },
+  {
+   "type": "glide",
+   "t": 315.3,
+   "gain": 0.036
+  },
+  {
+   "type": "logs",
+   "t": 319.693,
+   "gain": 0.16
+  },
+  {
+   "type": "water",
+   "t": 320.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 329.067,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 330.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 330.51,
+   "gain": 0.12
+  },
+  {
+   "type": "spray",
+   "t": 330.71,
+   "gain": 0.078
+  },
+  {
+   "type": "splash",
+   "t": 332.896,
+   "gain": 0.15
+  },
+  {
+   "type": "knock",
+   "t": 333.74,
+   "gain": 0.13
+  },
+  {
+   "type": "glide",
+   "t": 334.233,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 340.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 348.733,
+   "gain": 0.03
+  },
+  {
+   "type": "water",
+   "t": 350.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "tap",
+   "t": 351.97,
+   "gain": 0.027
+  },
+  {
+   "type": "water",
+   "t": 360.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "tap",
+   "t": 360.31,
+   "gain": 0.027
+  },
+  {
+   "type": "glide",
+   "t": 362.567,
+   "gain": 0.03
+  },
+  {
+   "type": "glide",
+   "t": 366.167,
+   "gain": 0.036
+  },
+  {
+   "type": "spray",
+   "t": 366.683,
+   "gain": 0.2,
+   "dur": 0.7
+  },
+  {
+   "type": "wind",
+   "t": 366.733,
+   "gain": 0.07,
+   "dur": 2.4
+  },
+  {
+   "type": "glide",
+   "t": 367.733,
+   "gain": 0.1
+  },
+  {
+   "type": "dab",
+   "t": 368.883,
+   "gain": 0.12
+  },
+  {
+   "type": "glide",
+   "t": 369.133,
+   "gain": 0.036
+  },
+  {
+   "type": "water",
+   "t": 370.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "blip",
+   "t": 370.68,
+   "gain": 0.06
+  },
+  {
+   "type": "blip",
+   "t": 371.43,
+   "gain": 0.06
+  },
+  {
+   "type": "knock",
+   "t": 372.325,
+   "gain": 0.13
+  },
+  {
+   "type": "glide",
+   "t": 372.833,
+   "gain": 0.036
+  },
+  {
+   "type": "stamp",
+   "t": 378.22,
+   "gain": 0.12
+  },
+  {
+   "type": "water",
+   "t": 380.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "pencil",
+   "t": 380.312,
+   "gain": 0.066
+  },
+  {
+   "type": "paper",
+   "t": 383.525,
+   "gain": 0.066
+  },
+  {
+   "type": "glide",
+   "t": 386.8,
+   "gain": 0.036
+  },
+  {
+   "type": "hammer",
+   "t": 388.445,
+   "gain": 0.066,
+   "dur": 0.585
+  },
+  {
+   "type": "water",
+   "t": 390.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "patter",
+   "t": 391.722,
+   "gain": 0.06
+  },
+  {
+   "type": "knock",
+   "t": 393.997,
+   "gain": 0.1
+  },
+  {
+   "type": "glide",
+   "t": 398.233,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 400.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "logs",
+   "t": 401.04,
+   "gain": 0.16
+  },
+  {
+   "type": "blip",
+   "t": 403.56,
+   "gain": 0.06
+  },
+  {
+   "type": "tap",
+   "t": 407.49,
+   "gain": 0.054
+  },
+  {
+   "type": "water",
+   "t": 410.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 416.5,
+   "gain": 0.06
+  },
+  {
+   "type": "knock",
+   "t": 416.756,
+   "gain": 0.15
+  },
+  {
+   "type": "tap",
+   "t": 416.956,
+   "gain": 0.08
+  },
+  {
+   "type": "water",
+   "t": 420.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "knock",
+   "t": 421.196,
+   "gain": 0.15
+  },
+  {
+   "type": "nail",
+   "t": 425.998,
+   "gain": 0.13
+  },
+  {
+   "type": "nail",
+   "t": 429.288,
+   "gain": 0.13
+  },
+  {
+   "type": "water",
+   "t": 430.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "nail",
+   "t": 434.761,
+   "gain": 0.13
+  },
+  {
+   "type": "water",
+   "t": 440.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "nail",
+   "t": 440.505,
+   "gain": 0.13
+  },
+  {
+   "type": "nail",
+   "t": 444.31,
+   "gain": 0.13
+  },
+  {
+   "type": "tap",
+   "t": 447.9,
+   "gain": 0.048
+  },
+  {
+   "type": "glide",
+   "t": 449.3,
+   "gain": 0.06
+  },
+  {
+   "type": "water",
+   "t": 450.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "pencil",
+   "t": 452.48,
+   "gain": 0.072
+  },
+  {
+   "type": "splash",
+   "t": 459.66,
+   "gain": 0.11
+  },
+  {
+   "type": "water",
+   "t": 460.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "glide",
+   "t": 467.567,
+   "gain": 0.036
+  },
+  {
+   "type": "spray",
+   "t": 467.868,
+   "gain": 0.2,
+   "dur": 0.7
+  },
+  {
+   "type": "air",
+   "t": 468.818,
+   "gain": 0.1,
+   "dur": 2.25
+  },
+  {
+   "type": "water",
+   "t": 470.0,
+   "gain": 0.025,
+   "dur": 12.0
+  },
+  {
+   "type": "spray",
+   "t": 477.6,
+   "gain": 0.084
+  },
+  {
+   "type": "water",
+   "t": 480.0,
+   "gain": 0.025,
+   "dur": 6.968
+  }
+ ],
+ "room_tone": []
+}
