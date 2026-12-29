@@ -114,3 +114,4 @@ L032_dhirubhai               2027-01-18T23:30:00+05:30
 175_youtube_1_65_billion     2027-01-19T06:30:00+05:30
 176_spotify_18_years_profit  2027-01-19T18:30:00+05:30
 177_step_up_sip_10_percent   2027-01-19T22:30:00+05:30
+178_card_vs_cash_spending    2027-01-20T06:30:00+05:30

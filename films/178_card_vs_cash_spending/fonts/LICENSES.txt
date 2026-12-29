@@ -1,0 +1,9 @@
+Fonts used by 178_card_vs_cash_spending (all free to use in video):
+fig.ttf: DM Serif Display Regular (Copyright 2014-2017 Adobe Systems Incorporated, with Reserved Font Name 'Source'; Copyright 2019 Google LLC), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf (silver-foil figures: 2x, $29, $61, 2.1x)
+lab.ttf: Encode Sans Condensed Bold (Copyright 2012 The Encode Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/encodesanscondensed/EncodeSansCondensed-Bold.ttf (labels, foil titles, envelope stamps)
+labs.ttf: Encode Sans Condensed SemiBold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/encodesanscondensed/EncodeSansCondensed-SemiBold.ttf (quieter labels, the fixed source and disclaimer lines)
+note.ttf: Encode Sans Condensed Medium (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/encodesanscondensed/EncodeSansCondensed-Medium.ttf (installed, not used on screen)
+rcpt.ttf: DM Mono Medium (Copyright 2020 The DM Mono Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/dmmono/DMMono-Medium.ttf (thermal-receipt print, the card's dotted digits)
+pen.ttf: Nanum Pen Script Regular (Copyright 2010 NHN Corporation; designed by Sandoll Communications), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/nanumpenscript/NanumPenScript-Regular.ttf (the handwritten 'My limit: $')
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)

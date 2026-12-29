@@ -1,0 +1,134 @@
+{
+  "total_duration": 38.678,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "About twice as much, for the same Celtics tickets.",
+      "vo": "About twice as much, for the same Celtics tickets.",
+      "start": 0.3,
+      "end": 2.87,
+      "duration": 2.57
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "The only difference was how the winner would pay.",
+      "vo": "The only difference was how the winner would pay.",
+      "start": 3.17,
+      "end": 4.935,
+      "duration": 1.765
+    },
+    {
+      "id": 3,
+      "scene": "T02_test",
+      "caption": "In one MIT experiment, students made sealed bids for sold-out Celtics tickets.",
+      "vo": "In one M.I.T. experiment, students made sealed bids for sold-out Celtics tickets.",
+      "start": 5.385,
+      "end": 9.422,
+      "duration": 4.038
+    },
+    {
+      "id": 4,
+      "scene": "T02_test",
+      "caption": "Half were told the winner would pay in cash.",
+      "vo": "Half were told the winner would pay in cash.",
+      "start": 9.772,
+      "end": 11.565,
+      "duration": 1.793
+    },
+    {
+      "id": 5,
+      "scene": "T02_test",
+      "caption": "The other half, by credit card.",
+      "vo": "The other half, by credit card.",
+      "start": 11.715,
+      "end": 13.227,
+      "duration": 1.512
+    },
+    {
+      "id": 6,
+      "scene": "T03_result",
+      "caption": "Cash bids averaged about $29.",
+      "vo": "Cash bids averaged about twenty-nine dollars.",
+      "start": 13.677,
+      "end": 15.796,
+      "duration": 2.119
+    },
+    {
+      "id": 7,
+      "scene": "T03_result",
+      "caption": "Card bids: about $61.",
+      "vo": "Card bids? About sixty-one dollars.",
+      "start": 16.046,
+      "end": 18.17,
+      "duration": 2.124
+    },
+    {
+      "id": 8,
+      "scene": "T03_result",
+      "caption": "More than double, for the exact same seats.",
+      "vo": "More than double, for the exact same seats.",
+      "start": 18.42,
+      "end": 20.632,
+      "duration": 2.212
+    },
+    {
+      "id": 9,
+      "scene": "T04_why",
+      "caption": "Researchers call it the pain of paying.",
+      "vo": "Researchers call it the pain of paying.",
+      "start": 21.082,
+      "end": 23.781,
+      "duration": 2.698
+    },
+    {
+      "id": 10,
+      "scene": "T04_why",
+      "caption": "Cash stings as it leaves your hand. Tapping a card stings less.",
+      "vo": "Cash stings as it leaves your hand. Tapping a card stings less.",
+      "start": 24.081,
+      "end": 27.573,
+      "duration": 3.492
+    },
+    {
+      "id": 11,
+      "scene": "T04_why",
+      "caption": "It's one small study, and the gap isn't always that big.",
+      "vo": "It's one small study, and the gap isn't always that big.",
+      "start": 27.973,
+      "end": 30.626,
+      "duration": 2.653
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "So set your limit before you tap,",
+      "vo": "So set your limit before you tap,",
+      "start": 31.076,
+      "end": 33.069,
+      "duration": 1.993
+    },
+    {
+      "id": 13,
+      "scene": "T05_lesson",
+      "caption": "and check your spending every week.",
+      "vo": "and check your spending every week.",
+      "start": 33.169,
+      "end": 34.62,
+      "duration": 1.451
+    },
+    {
+      "id": 14,
+      "scene": "T05_lesson",
+      "caption": "Remember: in that auction, card bidders offered...",
+      "vo": "Remember: in that auction, card bidders offered...",
+      "start": 34.97,
+      "end": 37.478,
+      "duration": 2.508
+    }
+  ]
+}

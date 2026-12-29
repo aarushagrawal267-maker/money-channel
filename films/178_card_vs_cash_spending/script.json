@@ -1,0 +1,158 @@
+{
+ "title": "Do You Spend More With a Credit Card? About 2x, MIT Found",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "About twice as much, for the same Celtics tickets.",
+     "spoken": "About twice as much, for the same Celtics tickets.",
+     "hero": "frame 0, THE OPEN WALLET: a giant cognac leather wallet opened flat under a warm lamp; on its top pocket, heat-stamped in silver foil and cream: SAME TICKETS, SAME SEATS / ONE GROUP BID ABOUT / 2x / CASH OR CARD?, a pair of paper tickets tucked in the pocket, a $1 note on the left, a black card on the right; the 2x catches the lamp on 'twice'",
+     "typed": "SAME TICKETS · SAME SEATS · ONE GROUP BID ABOUT · 2× · CASH OR CARD? · ONE MIT EXPERIMENT · PRELEC & SIMESTER, 2001",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "The only difference was how the winner would pay.",
+     "spoken": "The only difference was how the winner would pay.",
+     "hero": "CASH and CARD stamp under the note and the card on 'difference'; a red saddle stitch runs under CASH OR CARD? on 'pay'",
+     "typed": "CASH · CARD",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_test",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In one MIT experiment, students made sealed bids for sold-out Celtics tickets.",
+     "spoken": "In one M.I.T. experiment, students made sealed bids for sold-out Celtics tickets.",
+     "hero": "down the wallet to a long thermal receipt clipped in a stitched pocket, printing line by line: THE MIT AUCTION / BIDDERS: SLOAN STUDENTS (on 'students') / SEALED BIDS (on 'sealed') / PRIZE: 2 TICKETS / SOLD-OUT CELTICS GAME (on 'sold-out') / PRELEC & SIMESTER, MARKETING LETTERS, 2001",
+     "typed": "THE MIT AUCTION · BIDDERS: SLOAN STUDENTS · SEALED BIDS · PRIZE: 2 TICKETS · SOLD-OUT CELTICS GAME · PRELEC & SIMESTER · MARKETING LETTERS · 2001",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "Half were told the winner would pay in cash.",
+     "spoken": "Half were told the winner would pay in cash.",
+     "hero": "a kraft envelope with a red SEALED BID wax seal slides in: HALF / WINNER PAYS / IN CASH (red, on 'cash') / WITHIN 24 HRS",
+     "typed": "SEALED BID · HALF · WINNER PAYS · IN CASH · WITHIN 24 HRS",
+     "gap_after": 0.15
+    },
+    {
+     "id": 5,
+     "text": "The other half, by credit card.",
+     "spoken": "The other half, by credit card.",
+     "hero": "beside it the second envelope: HALF / WINNER PAYS / BY CARD (red, on 'credit')",
+     "typed": "HALF · WINNER PAYS · BY CARD",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_result",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Cash bids averaged about $29.",
+     "spoken": "Cash bids averaged about twenty-nine dollars.",
+     "hero": "whip down to the bill compartment: TRUE SCALE, 1 note = $1: 29 crisp $1 notes deal into a shingled column under CASH; $29 stamps in silver on 'twenty-nine'",
+     "typed": "AVERAGE BID · 1 NOTE = $1 · CASH · $29",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "Card bids: about $61.",
+     "spoken": "Card bids? About sixty-one dollars.",
+     "hero": "beside it, the card column: 61 notes deal in, twice as tall; $61 stamps on 'sixty-one'; the camera rides up the column",
+     "typed": "CARD · $61",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "More than double, for the exact same seats.",
+     "spoken": "More than double, for the exact same seats.",
+     "hero": "both columns: red stitches outline two 'cash stacks' of 29 notes inside the card column (1x, 2x), 2.1x / THE CASH BID lands on 'double'; the source line under the columns",
+     "typed": "2.1× · THE CASH BID · AVERAGES, ROUNDED · PRELEC, MIT OCW SLIDES (FALL 2002)",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_why",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Researchers call it the pain of paying.",
+     "spoken": "Researchers call it the pain of paying.",
+     "hero": "whip right across the wallet's fold to the card side: WHY? in silver foil; a receipt quoting the 1998 paper, '...the pleasure of consumption and the pain of paying.', a red stitch under PAIN OF PAYING on 'pain'; PRELEC & LOEWENSTEIN, 1998",
+     "typed": "WHY? · “...THE PLEASURE OF · CONSUMPTION AND · THE PAIN OF PAYING.” · PRELEC & LOEWENSTEIN · 1998",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "Cash stings as it leaves your hand. Tapping a card stings less.",
+     "spoken": "Cash stings as it leaves your hand. Tapping a card stings less.",
+     "hero": "down to a $1 note and the black card side by side: the note slides out ('leaves') and red sting stitches burst round it on 'stings'; the card taps with contactless rings on 'Tapping', one small stitch on 'less'; CASH / CARD under them",
+     "typed": "CASH · CARD",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "It's one small study, and the gap isn't always that big.",
+     "spoken": "It's one small study, and the gap isn't always that big.",
+     "hero": "up to a receipt: THE FINE PRINT / TICKETS: CARD +110% (on 'study') / 2ND TEST, A DINNER: CARD +36% (on 'gap') / OR NO CLEAR GAP (on 'always') / (DINNER FOR 4, UP TO $160); PRELEC, MIT OCW SLIDES, FALL 2002",
+     "typed": "THE FINE PRINT · TICKETS: CARD +110% · 2ND TEST, A DINNER: · CARD +36% · OR NO CLEAR GAP · (DINNER FOR 4, UP TO $160) · PRELEC, MIT OCW SLIDES · FALL 2002",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "So set your limit before you tap,",
+     "spoken": "So set your limit before you tap,",
+     "hero": "up to the card slot: the black card with a cream sticky label, MY LIMIT: $____ written in blue pen on 'limit'; LIMIT FIRST, (on 'limit') / THEN TAP (on 'tap') in silver foil",
+     "typed": "LIMIT FIRST · THEN TAP · MY LIMIT: $",
+     "gap_after": 0.1
+    },
+    {
+     "id": 13,
+     "text": "and check your spending every week.",
+     "spoken": "and check your spending every week.",
+     "hero": "a receipt strip, M T W T F S S, a red stitch ticks the last S on 'week'; WEEKLY SPENDING CHECK on 'check'; NOT FINANCIAL ADVICE",
+     "typed": "WEEKLY · SPENDING CHECK · M · T · W · T · F · S · S · NOT FINANCIAL ADVICE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 14,
+     "text": "Remember: in that auction, card bidders offered...",
+     "spoken": "Remember: in that auction, card bidders offered...",
+     "hero": "the camera glides left across the fold to the frame-0 pocket (ONE GROUP BID ABOUT 2x, CASH OR CARD?): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "About twice as much: average bids $61 (card) vs $29 (cash), Drazen Prelec, lecture slides 'The Pains and Pleasures of Pricing', MIT OpenCourseWare 15.821 Listening to the Customer (Fall 2002) (Fall 2002): https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf: 'Average bid = $29 for cash, $61 for Credit Card (p<.01)'; 61 / 29 = 2.103 (asserted in facts.py). Prelec in MIT Spectrum, Eve Downing, 'The Psychology of Spending' (Winter 1999): https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending: 'On average, we found that the credit card buyers bid more than twice as much as the cash buyers bid.' Same Celtics tickets: 'Prize = one pair of Celtics tickets' (slides). The study: Prelec & Simester, 'Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay', Marketing Letters 12(1), 5-12 (Feb 2001): https://doi.org/10.1023/A:1008196717017.",
+  "The only difference was how the winner would pay: the slides, '1/2 think payment is in cash (within 24hrs)', '1/2 think payment is by credit card'.",
+  "In one MIT experiment, students made sealed bids for sold-out Celtics tickets: the slides, 'Second price sealed-bid auction', 'Sloan School Masters' Students'; MIT Spectrum, Eve Downing, 'The Psychology of Spending' (Winter 1999): https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending: 'We organized a silent auction for tickets to sold-out Celtics basketball games'. Published as Prelec & Simester, 'Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay', Marketing Letters 12(1), 5-12 (Feb 2001): https://doi.org/10.1023/A:1008196717017 (bibliographic data from Crossref; the article is closed access, so its own tables were not read).",
+  "Half were told the winner would pay in cash: the slides, '1/2 think payment is in cash (within 24hrs)'.",
+  "The other half, by credit card: the slides, '1/2 think payment is by credit card'.",
+  "Cash bids averaged about $29: Drazen Prelec, lecture slides 'The Pains and Pleasures of Pricing', MIT OpenCourseWare 15.821 Listening to the Customer (Fall 2002) (Fall 2002): https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf. Shown as 29 $1 notes (true scale, 1 note = $1). The lead's secondary figure (MSU Extension, 'about $28') could not be opened and is replaced by the first author's own $29.",
+  "Card bids: about $61: Drazen Prelec, lecture slides 'The Pains and Pleasures of Pricing', MIT OpenCourseWare 15.821 Listening to the Customer (Fall 2002) (Fall 2002): https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf. Shown as 61 $1 notes. The lead's '$60-65' (MSU Extension, secondary) is replaced by the slide's $61.",
+  "More than double, for the exact same seats: 61 / 29 = 2.10, shown as 2.1x (asserted); (61 - 29) / 29 = +110%, consistent with MIT News, In the Media: Bloomberg, 'Buy now, think later' (Jan 15, 2024): https://news.mit.edu/news-clip/bloomberg-196: 'credit card buyers were willing to pay over 100% more for tickets'.",
+  "Researchers call it the pain of paying: Prelec & Loewenstein, 'The Red and the Black: Mental Accounting of Savings and Debt', Marketing Science 17(1), 4-28 (1998): https://ideas.repec.org/a/inm/ormksc/v17y1998i1p4-28.html: 'the pleasure of consumption and the pain of paying' (quoted on screen on a receipt, with 'PRELEC & LOEWENSTEIN · 1998'); MIT Spectrum, Eve Downing, 'The Psychology of Spending' (Winter 1999): https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending: credit cards 'disconnect the pleasure of buying from the pain of paying.'",
+  "Cash stings as it leaves your hand. Tapping a card stings less: the theory as researchers describe it (MIT Spectrum, Eve Downing, 'The Psychology of Spending' (Winter 1999): https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending: credit cards 'disconnect the consumption transaction, which is pleasant, from the payment transaction, which is painful'); Prelec's own estimate there: 'the psychological cost of spending a dollar on a credit card is only fifty cents' (not on screen). On screen: CASH / CARD labels only, no figure.",
+  "It's one small study, and the gap isn't always that big: the second test on the same slides (Drazen Prelec, lecture slides 'The Pains and Pleasures of Pricing', MIT OpenCourseWare 15.821 Listening to the Customer (Fall 2002) (Fall 2002): https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf): 'Prize = dinner for 4 at Legal's (up to $160)': credit card premium '+ 36%' (p<.05) in one condition and '- 13%' ('ns', not significant) in the other, shown as '+36% OR NO CLEAR GAP'; vs +110% for the tickets (asserted).",
+  "So set your limit before you tap: the lesson (a habit, not advice).",
+  "and check your spending every week: the lesson (a habit, not advice). Not financial advice (on screen).",
+  "Remember: in that auction, card bidders offered...: loops into line 1 ('About twice as much, for the same Celtics tickets'). No new figure."
+ ]
+}
