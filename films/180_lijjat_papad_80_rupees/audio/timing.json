@@ -1,0 +1,116 @@
+{
+  "total_duration": 42.352,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b980. That's all seven women borrowed in 1959 to start Lijjat Papad.",
+      "vo": "Eighty rupees. That's all seven women borrowed in nineteen fifty-nine to start Lijjat Pah-pud.",
+      "start": 0.3,
+      "end": 4.919,
+      "duration": 4.619
+    },
+    {
+      "id": 2,
+      "scene": "T02_start",
+      "caption": "On March 15, they met on their building's terrace in Mumbai.",
+      "vo": "On March fifteenth, they met on their building's terrace in Mumbai.",
+      "start": 5.219,
+      "end": 8.168,
+      "duration": 2.95
+    },
+    {
+      "id": 3,
+      "scene": "T02_start",
+      "caption": "First batch: 4 packets of papad.",
+      "vo": "First batch: four packets of pah-pud.",
+      "start": 8.418,
+      "end": 11.313,
+      "duration": 2.895
+    },
+    {
+      "id": 4,
+      "scene": "T02_start",
+      "caption": "First-year sales: just over \u20b96,000.",
+      "vo": "First-year sales: just over six thousand rupees.",
+      "start": 11.563,
+      "end": 14.604,
+      "duration": 3.041
+    },
+    {
+      "id": 5,
+      "scene": "T03_rules",
+      "caption": "They took no donations. Every woman who joined became a co-owner.",
+      "vo": "They took no donations. Every woman who joined became a co-owner.",
+      "start": 15.004,
+      "end": 18.231,
+      "duration": 3.227
+    },
+    {
+      "id": 6,
+      "scene": "T03_rules",
+      "caption": "Only someone who can roll papads can become its president.",
+      "vo": "Only someone who can roll pah-puds can become its president.",
+      "start": 18.481,
+      "end": 21.112,
+      "duration": 2.631
+    },
+    {
+      "id": 7,
+      "scene": "T03_rules",
+      "caption": "If the salt is off, the whole batch is destroyed.",
+      "vo": "If the salt is off, the whole batch is destroyed.",
+      "start": 21.362,
+      "end": 23.513,
+      "duration": 2.151
+    },
+    {
+      "id": 8,
+      "scene": "T04_scale",
+      "caption": "Yearly sales were reported at over \u20b91,600 crore.",
+      "vo": "Yearly sales were reported at over sixteen hundred crore rupees.",
+      "start": 23.913,
+      "end": 26.967,
+      "duration": 3.054
+    },
+    {
+      "id": 9,
+      "scene": "T04_scale",
+      "caption": "By 2021, the seven had grown to 45,000 women.",
+      "vo": "By twenty twenty-one, the seven had grown to forty-five thousand women.",
+      "start": 27.267,
+      "end": 30.97,
+      "duration": 3.703
+    },
+    {
+      "id": 10,
+      "scene": "T04_scale",
+      "caption": "That year, co-founder Jaswantiben Popat received the Padma Shri.",
+      "vo": "That year, co-founder Jaswantiben Popat received the Padma Shri.",
+      "start": 31.27,
+      "end": 34.995,
+      "duration": 3.725
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "The lesson: tiny capital can scale, with strict quality and shared ownership.",
+      "vo": "The lesson: tiny capital can scale, with strict quality and shared ownership.",
+      "start": 35.395,
+      "end": 39.778,
+      "duration": 4.383
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "And it all began with just...",
+      "vo": "And it all began with just...",
+      "start": 40.028,
+      "end": 41.152,
+      "duration": 1.124
+    }
+  ]
+}

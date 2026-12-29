@@ -1,0 +1,8 @@
+Fonts used by 180_lijjat_papad_80_rupees (all free to use in video):
+fig.ttf: Baloo 2, static instance wght 800 (ExtraBold; made with fontTools varLib.instancer from Baloo2[wght].ttf), Copyright 2019 The Baloo 2 Project Authors (Ek Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/baloo2/Baloo2%5Bwght%5D.ttf (poured figures: ₹80, 15 MARCH 1959, 4, ₹6,000, ₹1,600 CRORE+, 45,000, 2021, PADMA SHRI, DESTROYED)
+lab.ttf: Baloo 2, static instance wght 700 (Bold), same source and licence (poured words and headings)
+labs.ttf: Baloo 2, static instance wght 600 (SemiBold), same source and licence (quieter lines, sources, the fixed lines)
+hand2.ttf: Kalam Bold (Copyright (c) 2014 Indian Type Foundry), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Bold.ttf (indigo laundry-mark ink on the muslin: 1 PAPAD = 1 WOMAN, THE 7 OF 1959)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+Every file used on screen for figures has the rupee sign (U+20B9).

@@ -1,0 +1,140 @@
+{
+ "title": "Lijjat Papad Started With ₹80. Seven Women Built It",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹80. That's all seven women borrowed in 1959 to start Lijjat Papad.",
+     "spoken": "Eighty rupees. That's all seven women borrowed in nineteen fifty-nine to start Lijjat Pah-pud.",
+     "hero": "frame 0, THE DRYING COTS: a polished red-oxide floor in late sun; ₹80 poured in turmeric powder, ringed by seven sun-dried papads (one per founder); BORROWED BY 7 WOMEN · 1959 and the question HOW DID IT GROW TO ₹1,600 CRORE A YEAR? in white rice-flour lettering",
+     "typed": "LIJJAT PAPAD · MUMBAI · ₹80 · BORROWED BY 7 WOMEN · 1959 · HOW DID IT GROW TO · ₹1,600 CRORE A YEAR? · YEARLY SALES AS REPORTED FOR 2019",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_start",
+   "lines": [
+    {
+     "id": 2,
+     "text": "On March 15, they met on their building's terrace in Mumbai.",
+     "spoken": "On March fifteenth, they met on their building's terrace in Mumbai.",
+     "hero": "down the floor: 15 MARCH 1959 lands on 'fifteenth'; a rolling board and pin, flour dust; THE TERRACE OF THEIR BUILDING / GIRGAUM, MUMBAI",
+     "typed": "15 MARCH 1959 · THE TERRACE OF THEIR BUILDING · GIRGAUM, MUMBAI",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "First batch: 4 packets of papad.",
+     "spoken": "First batch: four packets of pah-pud.",
+     "hero": "four paper packets of papad, tied with cotton string, set down one by one; 4 lands on 'four'",
+     "typed": "THE FIRST BATCH · 4 · PACKETS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "First-year sales: just over ₹6,000.",
+     "spoken": "First-year sales: just over six thousand rupees.",
+     "hero": "JUST OVER ₹6,000 lands on 'six'; SALES IN THE FIRST YEAR · 1959",
+     "typed": "JUST OVER · ₹6,000 · SALES IN THE FIRST YEAR · 1959 · AFP · 2021",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_rules",
+   "lines": [
+    {
+     "id": 5,
+     "text": "They took no donations. Every woman who joined became a co-owner.",
+     "spoken": "They took no donations. Every woman who joined became a co-owner.",
+     "hero": "NO DONATIONS poured in flour; then EVERY MEMBER / A CO-OWNER with a ring of papads closing round it",
+     "typed": "NO DONATIONS · EVERY MEMBER · A CO-OWNER · WIPO · 2013  /  AFP · 2021",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Only someone who can roll papads can become its president.",
+     "spoken": "Only someone who can roll pah-puds can become its president.",
+     "hero": "a rolling pin rolls a papad out on its board; the president's own words to AFP in flour",
+     "typed": "“ONLY SOMEONE WHO CAN ROLL OUT PAPADS CAN BECOME PRESIDENT” · LIJJAT PRESIDENT SWATI PARADKAR TO AFP · 2021",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "If the salt is off, the whole batch is destroyed.",
+     "spoken": "If the salt is off, the whole batch is destroyed.",
+     "hero": "a lot of papads on a muslin sheet: SALT OFF? then a turmeric cross, the lot crumbles: THE WHOLE LOT: DESTROYED",
+     "typed": "TESTED EVERY DAY · SALT OFF? · THE WHOLE LOT: · DESTROYED · LIJJAT VICE PRESIDENT TO AL JAZEERA · 2013",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_scale",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Yearly sales were reported at over ₹1,600 crore.",
+     "spoken": "Yearly sales were reported at over sixteen hundred crore rupees.",
+     "hero": "₹1,600 CRORE+ lands on 'sixteen' (a dashed blank before it); YEARLY SALES · REPORTED FOR 2019",
+     "typed": "YEARLY SALES · ₹1,600 CRORE+ · REPORTED FOR 2019 · FINANCIAL EXPRESS (CITING LIVEMINT) · 2023 · FROM ₹80 IN 1959",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "By 2021, the seven had grown to 45,000 women.",
+     "spoken": "By twenty twenty-one, the seven had grown to forty-five thousand women.",
+     "hero": "TRUE SCALE, 1 papad = 1 woman: close on seven papads on a muslin sheet (THE 7 OF 1959), the camera rises over fifteen charpais of drying papads, 45,000 of them; 45,000 WOMEN IN 2021 on 'forty-five'",
+     "typed": "THE 7 OF 1959 · 1 PAPAD = 1 WOMAN · 45,000 · WOMEN · IN 2021 · AFP · APR 2021",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "That year, co-founder Jaswantiben Popat received the Padma Shri.",
+     "spoken": "That year, co-founder Jaswantiben Popat received the Padma Shri.",
+     "hero": "PADMA SHRI · 2021, JASWANTIBEN JAMNADAS POPAT, CO-FOUNDER · TRADE AND INDUSTRY, in flour",
+     "typed": "PADMA SHRI · 2021 · JASWANTIBEN JAMNADAS POPAT · CO-FOUNDER · TRADE AND INDUSTRY · PIB · 25 JAN 2021",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: tiny capital can scale, with strict quality and shared ownership.",
+     "spoken": "The lesson: tiny capital can scale, with strict quality and shared ownership.",
+     "hero": "THE LESSON: TINY CAPITAL / CAN SCALE / + STRICT QUALITY / + SHARED OWNERSHIP, poured in flour; NOT FINANCIAL ADVICE",
+     "typed": "THE LESSON · TINY CAPITAL · CAN SCALE · + STRICT QUALITY · + SHARED OWNERSHIP · NOT FINANCIAL ADVICE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "And it all began with just...",
+     "spoken": "And it all began with just...",
+     "hero": "the camera glides back across the floor to the frame-0 ring (₹80): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Rs 80 borrowed by seven women in 1959 to start what became Lijjat Papad: WIPO, IP Advantage: 'Pappadums and the Path to Empowerment' (updated Jul 24, 2013): https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment ('created in 1959 by seven ... women neighbors'; they borrowed '80 rupees'); Al Jazeera: 'From $1 to $200m: An Indian success story' (Oct 1, 2013): https://www.aljazeera.com/features/2013/10/1/from-1-to-200m-an-indian-success-story ('came together in 1959 with a borrowed capital of Rs 80'); AFP via Gulf News: 'Crunch time: Indian snack spins feminist success story' (Apr 15, 2021): https://gulfnews.com/world/asia/india/crunch-time-indian-snack-spins-feminist-success-story-1.1618458913746 ('founded by seven women ... in 1959 with seed capital of 80 rupees'). The hook question's Rs 1,600 crore is the REPORTED 2019 figure of line 8 (labelled on screen). lijjat.com (the lead) answered 509 Bandwidth Limit Exceeded on 29 Dec 2026 and was not opened.",
+  "On 15 March 1959 they met on their building's terrace in Mumbai: Financial Express: 'Lijjat Papad: How seven women came together to create an iconic brand ... with just Rs 80 initial capital' (Sep 8, 2023): https://www.financialexpress.com/lifestyle/lijjat-papad-how-seven-women-came-together-to-create-an-iconic-brand-of-taste-trust-and-quality-with-just-rs-80-initial-capital/3235271/ ('They convened on the terrace of their building on March 15, 1959'). Girgaum, Mumbai: Al Jazeera: 'From $1 to $200m: An Indian success story' (Oct 1, 2013): https://www.aljazeera.com/features/2013/10/1/from-1-to-200m-an-indian-success-story ('Lohana Niwas, an old residential building in Mumbai's Girgaum area'). AFP: 'gathered on a Mumbai rooftop'.",
+  "First batch: four packets of papad: WIPO, IP Advantage: 'Pappadums and the Path to Empowerment' (updated Jul 24, 2013): https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment ('Their initial output was four packets of papad'); AFP via Gulf News: 'Crunch time: Indian snack spins feminist success story' (Apr 15, 2021): https://gulfnews.com/world/asia/india/crunch-time-indian-snack-spins-feminist-success-story-1.1618458913746 ('to prepare four packets of papads'); Financial Express: 'Lijjat Papad: How seven women came together to create an iconic brand ... with just Rs 80 initial capital' (Sep 8, 2023): https://www.financialexpress.com/lifestyle/lijjat-papad-how-seven-women-came-together-to-create-an-iconic-brand-of-taste-trust-and-quality-with-just-rs-80-initial-capital/3235271/ ('four packs of papads').",
+  "First-year sales just over Rs 6,000: AFP via Gulf News: 'Crunch time: Indian snack spins feminist success story' (Apr 15, 2021): https://gulfnews.com/world/asia/india/crunch-time-indian-snack-spins-feminist-success-story-1.1618458913746 ('annual sales in 1959 amounting to just over 6,000 rupees'); The Better India: 'Rs 80 Loan to Rs 1,600 Crore Icon: The 7 Women Behind India's Favourite Lijjat Papad' (Jul 14, 2020): https://thebetterindia.com/232694/make-in-india-manufacturing-favourite-brands-90s-lijjat-papad-women-empowerment-history-inspiring-gop94/ ('The annual sales came up to Rs 6,000 ... back in 1959'). Shown as JUST OVER Rs 6,000 (1959).",
+  "They took no donations: Financial Express: 'Lijjat Papad: How seven women came together to create an iconic brand ... with just Rs 80 initial capital' (Sep 8, 2023): https://www.financialexpress.com/lifestyle/lijjat-papad-how-seven-women-came-together-to-create-an-iconic-brand-of-taste-trust-and-quality-with-just-rs-80-initial-capital/3235271/ ('resolved from the start that they would not ask anyone for money or assistance, even if the group suffered losses'); Al Jazeera: 'From $1 to $200m: An Indian success story' (Oct 1, 2013): https://www.aljazeera.com/features/2013/10/1/from-1-to-200m-an-indian-success-story ('Lijjat also does not accept donations'). Every woman who joined became a co-owner: WIPO, IP Advantage: 'Pappadums and the Path to Empowerment' (updated Jul 24, 2013): https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment (each member 'considered an equal and a co-owner of the cooperative'); AFP via Gulf News: 'Crunch time: Indian snack spins feminist success story' (Apr 15, 2021): https://gulfnews.com/world/asia/india/crunch-time-indian-snack-spins-feminist-success-story-1.1618458913746 ('a job for life as \"co-owners\"').",
+  "Only someone who can roll papads can become its president: AFP via Gulf News: 'Crunch time: Indian snack spins feminist success story' (Apr 15, 2021): https://gulfnews.com/world/asia/india/crunch-time-indian-snack-spins-feminist-success-story-1.1618458913746, Lijjat president Swati Ravindra Paradkar: 'We believe that only someone who can roll out papads can become president.' Quoted on screen with her name, AFP, 2021.",
+  "If the salt is off, the whole batch is destroyed: Al Jazeera: 'From $1 to $200m: An Indian success story' (Oct 1, 2013): https://www.aljazeera.com/features/2013/10/1/from-1-to-200m-an-indian-success-story, vice president Pratibha Sawant: 'We get papads for testing from all centres everyday and if we find any deviation from our quality, for example, if the salt is less or more we immediately intimate that particular centre to destroy the entire lot'. Also WIPO, IP Advantage: 'Pappadums and the Path to Empowerment' (updated Jul 24, 2013): https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment: samples and batches that fail standards are destroyed. On screen: AL JAZEERA, 2013.",
+  "Yearly sales reported at over Rs 1,600 crore (2019): Financial Express: 'Lijjat Papad: How seven women came together to create an iconic brand ... with just Rs 80 initial capital' (Sep 8, 2023): https://www.financialexpress.com/lifestyle/lijjat-papad-how-seven-women-came-together-to-create-an-iconic-brand-of-taste-trust-and-quality-with-just-rs-80-initial-capital/3235271/ ('According to a report by Livemint ... an annual revenue of more than Rs. 1600 crore in 2019'); The Better India: 'Rs 80 Loan to Rs 1,600 Crore Icon: The 7 Women Behind India's Favourite Lijjat Papad' (Jul 14, 2020): https://thebetterindia.com/232694/make-in-india-manufacturing-favourite-brands-90s-lijjat-papad-women-empowerment-history-inspiring-gop94/ ('As per a report by Femina, it grew ... to a business worth Rs 1,600 crores'). SECOND-HAND (no filing or company figure could be opened): labelled REPORTED FOR 2019 on screen and spoken as 'reported'. Rs 1,600 crore = Rs 16 billion (asserted). For scale: WIPO put 2013 turnover at about Rs 650 crore (not shown).",
+  "By 2021, the seven had grown to 45,000 women: AFP via Gulf News: 'Crunch time: Indian snack spins feminist success story' (Apr 15, 2021): https://gulfnews.com/world/asia/india/crunch-time-indian-snack-spins-feminist-success-story-1.1618458913746 ('The cooperative employs 45,000 women across India, offering them a job for life as \"co-owners\"'). WIPO 2013: 'more than 40,000 members'. Shown TRUE SCALE: 45,000 papads, 1 papad = 1 woman, on 15 charpais of 75 x 40 (3 x 5 x 75 x 40 = 45,000, asserted). The lead's '45,000 (2019, second-hand)' is replaced by AFP's own 2021 report.",
+  "That year (2021), co-founder Jaswantiben Popat received the Padma Shri: Press Information Bureau (Ministry of Home Affairs): 'Padma Awards 2021 announced' (Jan 25, 2021): https://www.pib.gov.in/PressReleasePage.aspx?PRID=1692337, Padma Shri list: 'Ms. Jaswantiben Jamnadas Popat, Trade and Industry, Maharashtra'. Co-founder (one of the seven): Financial Express: 'Lijjat Papad: How seven women came together to create an iconic brand ... with just Rs 80 initial capital' (Sep 8, 2023): https://www.financialexpress.com/lifestyle/lijjat-papad-how-seven-women-came-together-to-create-an-iconic-brand-of-taste-trust-and-quality-with-just-rs-80-initial-capital/3235271/. Her death in 2023 is not used.",
+  "The lesson: tiny capital can scale, with strict quality and shared ownership: drawn from lines 1-9 (no new figure). Not financial advice (on screen).",
+  "And it all began with just...: loops into line 1 ('Eighty rupees'). No new figure."
+ ]
+}

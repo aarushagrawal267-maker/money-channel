@@ -1,0 +1,91 @@
+{
+ "duration": 42.352,
+ "cues": [
+  {
+   "type": "impact",
+   "t": 0.32,
+   "gain": 0.08
+  },
+  {
+   "type": "whoosh",
+   "t": 4.939,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 7.738,
+   "gain": 0.12
+  },
+  {
+   "type": "stamp",
+   "t": 9.418,
+   "gain": 0.18
+  },
+  {
+   "type": "stamp",
+   "t": 13.22,
+   "gain": 0.2
+  },
+  {
+   "type": "whoosh",
+   "t": 14.624,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 17.801,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 20.682,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 23.533,
+   "gain": 0.12
+  },
+  {
+   "type": "stamp",
+   "t": 25.34,
+   "gain": 0.24
+  },
+  {
+   "type": "whoosh",
+   "t": 26.987,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 28.253,
+   "gain": 0.16
+  },
+  {
+   "type": "impact",
+   "t": 29.46,
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "t": 30.99,
+   "gain": 0.12
+  },
+  {
+   "type": "stamp",
+   "t": 34.26,
+   "gain": 0.2
+  },
+  {
+   "type": "whoosh",
+   "t": 35.015,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "t": 39.92,
+   "gain": 0.12
+  }
+ ],
+ "room_tone": []
+}
