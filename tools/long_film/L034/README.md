@@ -1,0 +1,28 @@
+Durable copy of the L034_buy_a_stock stage helper scripts (from scratchpad/L034/tools, scratchpad/L034/facts and
+scratchpad/L034/items). Paths inside point at /tmp/claude-0/s/304593061043/scratchpad/L034/; if the scratchpad is gone,
+copy this folder back there (tools/ -> scratchpad/L034/tools, facts/ -> scratchpad/L034/facts, items/ ->
+scratchpad/L034/items) and make the symlink scratchpad/L034/_kit -> films/_kit before use.
+
+Stage 1 (29 Dec 2026):
+  make_script34.py     wrote script.json's text / spoken / gap_after (do NOT re-run: the voice is frozen)
+  heroes34.py          hero / typed of every line (1-25 built, 26-106 PLAN); asserts text / spoken / gap unchanged
+                       against script_voiced.json (copy it to scratchpad/L034/ first)
+  notes34.py           fact_notes (same assert)
+  assemble_facts34.py  built facts.py = header + research docstring + MODEL BLOCK (research lines 233-679, verbatim) +
+                       facts/film_block.py (do NOT re-run; later stages append their blocks to facts.py by hand)
+  assemble_items34.py  built items.py from items/*.py + L033's generic items (stage 1 only; later stages edit items.py)
+  make_est34.py        a scratch copy with an ESTIMATED timing (probe it with L034_PROJECT=scratchpad/L034/est)
+  name_test34.py       the pronunciation test (names.txt; NT=threads)
+  make_meta34.py       writes meta.json from facts.py + timing and measures the description as pipeline/upload.py
+                       builds it (re-run after any timing change)
+  set_tail34.py        sets meta.json tail so the end screen is exactly the last 16 s from L(105) - 0.4
+  chtable34.py         the chapter table for STATE.md
+  checks34.py + checks_lib.py   layout checks at every hold (EDGE 5 % / 7 %, LOW under 74 %, SMALL under 20 px caps at
+                       1080p with L034's cap heights, OVER overlaps): python3 checks34.py PROJECT T0 T1 [step]
+  rule434.py           show a phrase one way: texts on screen repeating 3+ consecutive spoken words of the line
+  strips.py, sheet34.py, still34.py, view34.py, frames.py, frames_exact34.py   stills, strips, 1080p sheets, a forced
+                       camera, frames from a video
+  medium_check.py      Whisper medium.en, beam 5, on every line clip (audio/voice_check_medium.json)
+  splice34.py          re-voice ONE line and splice it into its take (tts-venv python), then KEEP_TAKES=1 voice
+  merge_vc.py, word_mask34.py, measure34.py   (copied from L033 for later stages: voice-check merge, word masking
+                       against music / sfx, string widths)

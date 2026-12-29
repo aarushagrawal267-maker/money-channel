@@ -1,0 +1,62 @@
+L034_buy_a_stock: every number the film shows or says (stage 1, 29 Dec 2026). READ THIS BEFORE ANY CHAPTER.
+
+"What Happens When You Buy a Share in India? Who Holds It?". Long film, 16:9, 6 chapters + a finale, airs Fri 22 Jan
+2027, 23:30 IST. A NEW topic (planned as L008_stock_market, "What Actually Happens When You Buy a Stock", never made),
+pillar markets, currency INR (lakh / crore). NO NEW RESEARCH: every fact, figure, date and quote comes from
+pipeline/specs/L034_buy_a_stock_research.py and pipeline/specs/L034_buy_a_stock_sources.md (built 29 Dec 2026).
+
+Layout of this file:
+  1. this docstring: the film's care rules and honesty notes, then the research file's docstring VERBATIM (its sources,
+     tag by tag)
+  2. THE MODEL BLOCK: lines 233-679 of pipeline/specs/L034_buy_a_stock_research.py copied VERBATIM (constants with their
+     source comments, SESSION, NSE_NOV26, T1_TIMELINE, SETTLEMENT_INDIA, NSDL, DEMAT_ACCOUNTS_M, the contract-note
+     function and NOTE_A / NOTE_B, CGT, BSE, the quotes, KARVY, REFORMS, NSE_IPF, ECB, the derived values, TRUE_SCALE,
+     every assert, TITLE_IDEA / TITLE_ALTERNATES, LATEST, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS). Checked equal
+     line by line by stage 1 (assemble_facts34.py). LATER STAGES NEVER EDIT IT.
+  3. THE FILM BLOCK (stage 1): formatters, dated source labels, the unit (ONE TIER), every on-screen string of chapter 1,
+     the voice's figures for chapters 2-6 (asserted now, so later stages only lay them out), CHAPTERS (the J boards),
+     PAYOFF (the U boards), DISCLAIMER, LEGEND.
+  4. Later stages ADD their own blocks at the END (above the `__main__` line; never inside 2 or 3). Before adding one,
+     scan for names already bound (L033's stage 3 silently re-bound a stage-1 name).
+`python3 films/L034_buy_a_stock/facts.py` re-runs every assert and prints a summary.
+
+CARE RULES (the research file's CARE section and the stage-1 brief; every stage, every frame)
+- BROKERS AND APPS: none named, shown or implied better or worse; no logos, no branded app screens (drawn phones and apps
+  are GENERIC, no real app's design); never "cheapest", "best", "avoid". Zero brokerage is not zero cost; a fee is not a
+  scandal. The two tariffs are SCENARIO A (zero delivery brokerage) and SCENARIO B (Rs 20 or 0.1% per order, whichever is
+  lower, min Rs 5), "AS PUBLISHED BY LARGE BROKERS" (read 29 Dec 2026); the brokers are named only in the sources file.
+- NSE, BSE, NSE Clearing, ICCL / BSE Clearing, NSDL, CDSL and SEBI in PLAIN TYPE only: no logo drawn as artwork. Credited
+  photos that show signage (the BSE tower) are fine. A share is drawn as a GENERIC entry / block / tier, never a real
+  company's certificate or ticker.
+- KARVY only as SEBI found and ordered, attributed and dated, in SEBI's words ("misuse", "unauthorisedly transferred",
+  "undisclosed account"; "per NSE's interim report"); no promoter name; no mockery; no "fraud" as a label. Then what
+  changed (margin pledge Aug 2020, funds upstreamed Jul 2023, UPI block Jan 2024, direct payout to your demat 11 Nov
+  2024, as REFORMS dates them) and what still matters (check your CAS). Never imply brokers in general misuse money.
+- NO ADVICE: no security, broker or app recommended; no "buy now"; no return promised. The Rs 10,000 trade and the "four
+  round trips a month" are ARITHMETIC ILLUSTRATIONS. Capital-gains tax in ONE dated line (as announced 23 Jul 2024,
+  unchanged in Budget 2026), no tax advice. On screen: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE.
+- SETTLEMENT SAFETY IS NOT INVESTMENT SAFETY: said plainly where the clearing corporation / guarantee fund (lines 43-45)
+  and the IPF (lines 97-98) appear. The IPF covers claims against a defaulting broker, not market losses.
+- OWNERSHIP WORDING exactly: "you are the beneficial owner; the depository holds the shares in your demat account, in
+  your name" (SEBI FAQ). Never "the company knows your name" or "the broker never touches your shares". "Since November
+  2024, bought shares are paid out directly to your demat account."
+- NUMBERS WITH DATES: every count (demat accounts, investors, trades, SGF) carries its date on screen. ACCOUNTS ARE NOT
+  PEOPLE (24.65 crore demat accounts vs 14 crore unique NSE investors).
+- No politics: no ministers, parties or credit to governments; budgets only as "UNION BUDGET, 23 JUL 2024".
+
+HONESTY NOTES
+- Every rate and rule carries its effective date: STT 0.1% each side on delivery (unchanged from 1 Apr 2026); NSE
+  transaction charge Rs 306.99 + 0.01 IPFT = Rs 307 per crore each side (from 1 Mar 2026); SEBI Rs 10 per crore; stamp
+  duty 0.015% on the BUY only (from 1 Jul 2020); GST 18% on brokerage + exchange + SEBI charges; the DP charge on a SELL.
+  The contract note is labelled AN EXAMPLE · RATES AS OF 29 DEC 2026.
+- "India among the first" on T+1: NEVER "first". Bloomberg (24 Jan 2023): "the second market after China". The US moved
+  to T+1 on 28 May 2024, about 16 months after India (27 Jan 2023).
+- The 2000 figure is "ABOUT 7-14 DAYS" in CALENDAR days (account-period settlement, NSE's ISMR 2000); T+n counts business
+  days: label the first bar so. Paper transfers took "much longer than the two months stipulated in the statutes".
+- The matching step has NO published speed: never "microseconds"; the order count per day is not used (trades only).
+- All Rs multiples are NOMINAL. US$ only at the ECB cross of 28 Dec 2026 and only for 2026 figures (not used in stage 1).
+- BSE's banyan tree "in the mid-1800s" only "as BSE tells it"; BOLT 14 Mar 1995. Open outcry (before NSE's 1994 screens)
+  in NSE's own words (ISMR 2000). A New York floor photo only as "A TRADING FLOOR, NEW YORK", never as India.
+- Chronology lint: make_beats reads any 4-digit 1000-2099 number in a line's `text` as a year and warns when a later take
+  steps back. Years that would step back are on screen only (e.g. NSDL 1996, CDSL 1999, demat-only 2019, Karvy 2019,
+  the reforms 2020-2024); the voice says "just before the pandemic", "last November", "that year".

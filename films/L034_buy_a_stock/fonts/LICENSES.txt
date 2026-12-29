@@ -1,0 +1,17 @@
+Fonts of L034_buy_a_stock (all from the Google Fonts repository, https://github.com/google/fonts, downloaded 29 Dec 2026;
+all SIL Open Font License 1.1). Every file has the rupee sign (U+20B9); none has an arrow glyph (use items.Arrow).
+cond.ttf:   Khand SemiBold, Copyright (c) 2014 Indian Type Foundry, OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/khand/Khand-SemiBold.ttf (labels, notes; caps 0.688 em)
+fig.ttf:    Rajdhani Bold, Copyright (c) 2014 Indian Type Foundry, OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/rajdhani/Rajdhani-Bold.ttf (hero figures; caps 0.656 em)
+sten.ttf:   Yatra One Regular, Copyright (c) 2015 Catherine Leigh Schmidt, OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/yatraone/YatraOne-Regular.ttf (the hand-painted boards,
+            numerals, codes; caps 0.672 em)
+serif.ttf:  Laila Medium, Copyright (c) 2014 Indian Type Foundry, OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/laila/Laila-Medium.ttf (printed pages; caps 0.734 em)
+serifb.ttf: Laila SemiBold, Copyright (c) 2014 Indian Type Foundry, OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/laila/Laila-SemiBold.ttf
+mono.ttf:   Space Mono Bold, Copyright 2016 Google Inc. (Colophon Foundry), OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/SpaceMono-Bold.ttf (slips, time stamps)
+hand.ttf:   Kalam Regular, Copyright (c) 2014 Indian Type Foundry, OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Regular.ttf (chalk codes on the stone)

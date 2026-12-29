@@ -1,0 +1,744 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "In two thousand, a share trade in India could take about seven to fourteen days to settle.",
+  " In 2000, a share trade in India could take about 7 to 14 days to settle."
+ ],
+ [
+  2,
+  0.93,
+  true,
+  "Today, the shares reach your demat account the next business day, by three thirty in the afternoon.",
+  " Today, the shares reach your Demott account the next business day by 3.30 in the afternoon."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "It all starts with one tap in an app.",
+  " It all starts with one tap in an app."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "But behind that tap, at least four institutions handle your trade:",
+  " But behind that tap, at least four institutions handle your trade."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "a broker, an exchange, a clearing corporation and a depository.",
+  " a broker, an exchange, a clearing corporation, and a depository."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "This film follows one ten-thousand-rupee order through all of them.",
+  " This film follows one 10,000 rupee order through all of them."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "Your app shows the share. But is your app holding it?",
+  " Your app shows the share, but is your app holding it?"
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "Even with zero brokerage, buying and later selling it costs about thirty-eight rupees.",
+  " even with zero brokerage, buying and later selling it costs about 38 rupees."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "More than half of that is one tax.",
+  " More than half of that is one tax."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "And in twenty nineteen, a Sebi order said one broker had moved clients' shares into an undisclosed account.",
+  " And in 2019, a SEBI order said one broker had moved clients' shares into an undisclosed  account."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "What stops that from happening now?",
+  " What stops that from happening now?"
+ ],
+ [
+  12,
+  0.89,
+  true,
+  "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+  " Six stops, the tap, the book, the middle, the vault, the bill, and the guardrails."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "Say it is a Monday, a little before nine in the morning.",
+  " Say it is a Monday, a little before 9 in the morning."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "You open your broker's app to buy shares worth ten thousand rupees.",
+  " You open your broker's app to buy shares worth 10,000 rupees."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "That app is your stockbroker: a firm registered with Sebi, the market regulator.",
+  " That app is your stockbroker, a firm registered with Sebi, the market regulator."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "Since shares went electronic, you can buy as few as one.",
+  " Since shares went electronic, you can buy as few as one."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "Then you pick an order type. A limit order lets you set your price.",
+  " Then you pick an order type.  A limit order lets you set your price."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "A market order takes the best price available at that moment.",
+  " A market order takes the best price available at that moment."
+ ],
+ [
+  19,
+  0.9,
+  true,
+  "From nine to nine fifteen, a pre-open session collects orders and finds one opening price.",
+  " From 9 to 9.15, a pre-opened session collects orders and finds one opening price."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "Then the normal market runs from nine fifteen to three thirty.",
+  " Then the normal market runs from 9.15 to 3.30."
+ ],
+ [
+  21,
+  0.76,
+  true,
+  "You tap buy, and your broker sends the order on to an exchange: here, N S E.",
+  " You tap Buy and your broker sends the order onto an exchange, here NSE."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "It was not always a screen.",
+  " It was not always a screen."
+ ],
+ [
+  23,
+  0.86,
+  true,
+  "Before N S E began screen trading in nineteen ninety-four, India's exchanges traded by open outcry,",
+  " Before NSE began screen trading in 1994, India's exchanges traded by open outcry."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "with no computers to match or record the trades as they happened.",
+  " with no computers to match or record the trades as they happened."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "Today, your order becomes one line in a very long book.",
+  " Today, your order becomes one line in a very long book."
+ ],
+ [
+  26,
+  0.87,
+  true,
+  "At N S E, a system called neat plus numbers and time-stamps every order as it arrives.",
+  " At NSE, a system called Neat Plus Numbers and Time Stamps every order as it arrives."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Buy orders line up on one side, sell orders on the other.",
+  " Buy orders line up on one side, sell orders on the other."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "The best price goes first. At the same price, the earlier order goes first.",
+  " The best price goes first.  At the same price, the earlier order goes first."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "Then the best buy order is matched with the best sell order.",
+  " Then the Best Buy order is matched with the Best Sell order."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "If your limit price is too low, your order simply waits in the book.",
+  " If your limit price is too low,  your order simply waits in the book."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "And the book is anonymous: buyer and seller never learn each other's names.",
+  " and the book is anonymous, buyer and seller never learn each other's names."
+ ],
+ [
+  32,
+  0.83,
+  true,
+  "Last November, N S E's cash market averaged about four crore trades a day,",
+  " Last November, NSE's cash market averaged about 4 crore trades a day."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "worth about one point two eight lakh crore rupees a day.",
+  "worth about 1.28 lakh crore rupees a day."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "That is about eighteen hundred trades every second, on average.",
+  " That is about 1800 trades every second on average."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "Our ten thousand rupees is about a third of the average trade.",
+  " Our 10,000 rupees is about a third of the average trade."
+ ],
+ [
+  36,
+  0.86,
+  true,
+  "As B S E tells its own story, it began with brokers meeting under a banyan tree in the mid eighteen hundreds.",
+  " As BSE tells its own story, it began with brokers meeting under a banyan tree in the  mid-1800s."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "In eighteen seventy-five, they formed an association.",
+  " In 1875, they formed an association."
+ ],
+ [
+  38,
+  0.63,
+  true,
+  "And in nineteen ninety-five, B S E launched its own on-line trading system.",
+  " and in 1995, BSE launched its own online trading system."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+  " Back to your order, it is matched, but you have not paid yet and the seller has not delivered."
+ ],
+ [
+  40,
+  0.71,
+  true,
+  "That happens through a clearing corporation. For N S E trades, it is N S E Clearing.",
+  " That happens through a clearing corporation.  For NSE trades, it is NSE Clearing."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "It becomes the buyer to every seller, and the seller to every buyer.",
+  " It becomes the buyer to every seller and the seller to every buyer."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "If one side goes under, it steps in and completes the settlement.",
+  " If one side goes under, it steps in and completes the settlement."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Behind that promise sits a guarantee fund of over thirteen thousand seven hundred crore rupees, as of last November.",
+  " Behind that promise sits a guarantee fund of over 13,700 crore rupees as of last November."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "But it protects the trade, not the price.",
+  " But it protects the trade, not the price."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "If the share price falls, the fund does not cover your loss.",
+  " If the share price falls, the fund does not cover your loss."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Now the clock runs overnight.",
+  " Now the clock runs overnight."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "By nine that night, the brokers get their provisional obligations: who owes what.",
+  " By 9 that night, the brokers get their provisional obligations.  Who owes what?"
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "By nine on Tuesday morning, they are final.",
+  " By 9 on Tuesday morning, they are final."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "By ten thirty, the seller's shares must be in.",
+  " By 10.30, the seller's shares must be in."
+ ],
+ [
+  50,
+  0.92,
+  true,
+  "And by three thirty that afternoon, the shares are paid out, straight to your demat account.",
+  " And by 3.30 that afternoon,  the shares are paid out straight to your Demott account."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "That is T plus one: the trade day, plus one business day.",
+  " That is T plus one, the trade day plus one business day."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "India moved to rolling T plus five in two thousand one, T plus three in two thousand two, and T plus two in two thousand three.",
+  " India moved to rolling T plus 5 in 2001, T plus 3 in 2002, and T plus 2 in 2003."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "It then stayed on T plus two for twenty years.",
+  " It then stayed on T plus two for 20 years."
+ ],
+ [
+  54,
+  0.97,
+  true,
+  "Step by step, it completed the move to T plus one on the twenty-seventh of January, twenty twenty-three.",
+  " Step by step, it completed the move to T plus 1 on the 27th of January, 2023."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "The United States made the same switch about sixteen months later.",
+  " The United States made the same switch about 16 months later."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "So where, exactly, does your share go at three thirty?",
+  " So where, exactly, does your share go at 330?"
+ ],
+ [
+  57,
+  0.44,
+  true,
+  "To a depository. India has two: N S D L and C D S L.",
+  " to a depository. India has two, NSDL and CDSL."
+ ],
+ [
+  58,
+  0.59,
+  true,
+  "N S D L says it coined the word demat.",
+  " NSDL says it coined the word DIMAT."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "Before depositories, shares were paper certificates.",
+  " Before depositories, shares were paper certificates."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+  " Transfers took much longer than the two months the rules allowed, and many ended in bad delivery."
+ ],
+ [
+  61,
+  0.86,
+  true,
+  "In N S E's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+  " In NSE's words, theft, forgery,  mutilation of certificates,  and other irregularities were rampant."
+ ],
+ [
+  62,
+  0.89,
+  true,
+  "Today, shares can be transferred only in demat form.",
+  " Today, shares can be transferred only in DeMott form."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "So who holds your share?",
+  " So who holds your share?"
+ ],
+ [
+  64,
+  0.91,
+  true,
+  "The depository holds it in your demat account, in your name.",
+  " The depository holds it in your Demetra account, in your name."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "You are the beneficial owner. Your app is a window onto that account.",
+  " You are the beneficial owner.  Your app is a window onto that account."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+  " As the owner, you get the company's declared benefits, such as dividends and a vote at  its meetings."
+ ],
+ [
+  67,
+  0.88,
+  true,
+  "And you can check it yourself, in a statement from the depository called a C A S.",
+  " And you can check it yourself in a statement from the depository called a CAS."
+ ],
+ [
+  68,
+  1.0,
+  true,
+  "It comes from the depository directly, so it shows what you really hold.",
+  " It comes from the depository directly, so it shows what you really hold."
+ ],
+ [
+  69,
+  0.9,
+  true,
+  "Just before the pandemic, India had about four crore demat accounts.",
+  " Just before the pandemic, India had about four crore demand accounts."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "By last November, it had twenty-four point six five crore: six times as many.",
+  " By last November, it had 24.65 crore, six times as many."
+ ],
+ [
+  71,
+  0.75,
+  true,
+  "But accounts are not people: N S E counts about fourteen crore unique investors.",
+  " But accounts are not people, NSE counts about 14 core unique investors."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Now, the bill.",
+  " Now, the bill."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "Here is a contract note for our ten thousand rupees, bought and later sold at the same price, with zero brokerage.",
+  " Here is a contract note for our 10,000 rupees, bought and later sold at the same price with  zero brokerage."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "Securities transaction tax: ten rupees on the buy, and ten on the sell.",
+  " securities transaction tax, 10 rupees on the buy,  and 10 on the sell."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "Stamp duty: one rupee fifty, on the buy only.",
+  " Stamp Duty, 1 rupee 50 on the buy only."
+ ],
+ [
+  76,
+  0.43,
+  true,
+  "Exchange and Sebi charges: sixty-three paise. G S T: eleven paise.",
+  " Exchange and SEBI charges 63 pays.  GST 11 pays."
+ ],
+ [
+  77,
+  0.71,
+  true,
+  "And when you sell, a D P charge of fifteen rupees thirty-four paise.",
+  " And when you sell, a DP charge of 15 rupees 34 pais."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "In all, about thirty-eight rupees: under zero point four percent of the trade.",
+  " in all, about 38 rupees, under 0.4% of the trade."
+ ],
+ [
+  79,
+  0.8,
+  true,
+  "And twenty rupees of it, more than half, is one tax: S T T.",
+  " and 20 rupees of it, more than half, is one tax, STT."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "With brokerage of twenty rupees or zero point one percent per order, whichever is lower, the same round trip costs about sixty-nine rupees.",
+  " With brokerage of 20 rupees or 0.1% per order, whichever is lower, the same round trip costs  about 69 rupees."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "On one trade, that is small.",
+  " On one trade, that is small."
+ ],
+ [
+  82,
+  0.85,
+  true,
+  "But the D P charge is flat: on a one-thousand-rupee sale, it would be one and a half percent.",
+  " but the DP charge is flat.  On a 1000 rupee sale, it would be 1.5%."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "Four round trips a month on the same ten thousand rupees would cost about eighteen hundred rupees a year.",
+  " Four round trips a month on the same 10,000 rupees would cost about 1,800 rupees a year."
+ ],
+ [
+  84,
+  0.97,
+  true,
+  "Gains are taxed too: twenty percent within a year, and twelve and a half percent after that, on gains above one point two five lakh rupees a year.",
+  " Gains are taxed too, 20% within a year, and 12.5% after that on gains above 1.25 lakh rupees  a year."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "So the system is fast, and it is cheap. But is it safe?",
+  " So the system is fast and it is cheap.  But is it safe?"
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "Remember the broker from the start of this film?",
+  " Remember the broker from the start of this film?"
+ ],
+ [
+  87,
+  0.82,
+  true,
+  "In November that year, Sebi's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+  " In November that year, Sebi's interim order said Carby stockbroking had moved client  securities into an undisclosed account."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "about two thousand three hundred crore rupees of them, belonging to more than ninety-five thousand clients,",
+  " about 2,300 crore rupees of them, belonging to more than 95,000 clients."
+ ],
+ [
+  89,
+  0.85,
+  true,
+  "by misusing their powers of attorney, according to N S E's interim report.",
+  " by misusing their powers of attorney, according to NSE's interim report,"
+ ],
+ [
+  90,
+  0.86,
+  true,
+  "By early December, nearly eighty-three thousand of those clients had their securities back, P T I reported.",
+  " By early December, nearly 83,000 of those clients had their securities back, PTI reported."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "In April twenty twenty-three, Sebi's final order barred the broker and its promoter for seven years, and fined them twenty-one crore rupees.",
+  " In April 2023, Sebi's final order barred the broker and its promoter for seven years  and fined them 21 crore rupees."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "The rules have changed since.",
+  " The rules have changed since."
+ ],
+ [
+  93,
+  0.93,
+  true,
+  "Shares you give as margin now stay in your own demat account, under a pledge.",
+  " Shares you give as margin, now stay in your own Demott account, under a pledge."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "Brokers may no longer keep client money overnight.",
+  " Brokers may no longer keep client money overnight."
+ ],
+ [
+  95,
+  0.88,
+  true,
+  "You can keep your money blocked in your own bank account until settlement, through U P I.",
+  " You can keep your money blocked in your own bank account until settlement through UPI."
+ ],
+ [
+  96,
+  0.92,
+  true,
+  "And the shares you buy are now paid out directly to your demat account.",
+  " and the shares you buy are now paid out directly  to your Dmod account."
+ ],
+ [
+  97,
+  0.88,
+  true,
+  "If a broker defaults, N S E's investor protection fund can pay up to thirty-five lakh rupees per claim.",
+  " If a broker defaults, NSE's Investor Protection Fund can pay up to 35 Lakh rupees per claim."
+ ],
+ [
+  98,
+  1.0,
+  true,
+  "But neither fund covers market losses.",
+  " but neither fund covers market losses."
+ ],
+ [
+  99,
+  1.0,
+  true,
+  "The system guarantees that your trade settles, not that it makes money.",
+  " The system guarantees that your trade settles, not that it makes money."
+ ],
+ [
+  100,
+  1.0,
+  true,
+  "So: read your contract note.",
+  " So, read your contract note."
+ ],
+ [
+  101,
+  1.0,
+  true,
+  "Costs and taxes add up when you trade often.",
+  " Costs and taxes add up when you trade often."
+ ],
+ [
+  102,
+  0.96,
+  true,
+  "Check your holdings in the depository's statement, not only in your app.",
+  " Check your holdings in the depository statement, not only in your app."
+ ],
+ [
+  103,
+  1.0,
+  true,
+  "Know whether you placed a limit order or a market order.",
+  " Know whether you placed a limit order or a market order."
+ ],
+ [
+  104,
+  1.0,
+  true,
+  "And past returns don't predict future ones. Nothing here is a recommendation.",
+  " And past returns don't predict future ones.  Nothing here is a recommendation."
+ ],
+ [
+  105,
+  1.0,
+  true,
+  "Seven to fourteen days then. One business day now.",
+  " 7 to 14 days then.  One business day now."
+ ],
+ [
+  106,
+  1.0,
+  true,
+  "One tap, four institutions, and a share held in your name.",
+  " One tap, four institutions, and a share held in your name."
+ ]
+]

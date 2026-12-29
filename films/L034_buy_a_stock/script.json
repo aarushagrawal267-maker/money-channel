@@ -1,0 +1,910 @@
+{
+ "title": "What Happens When You Buy a Share in India",
+ "takes": [
+  {
+   "take": "T01_tap",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2000, a share trade in India could take about 7 to 14 days to settle.",
+     "spoken": "In two thousand, a share trade in India could take about seven to fourteen days to settle.",
+     "hero": "FRAME 0 (1A tray, true scale): 2000 · SETTLEMENT, ABOUT 7–14 DAYS over 7 steel tiers + 7 pale dashed ones (ONE TIER = ONE DAY), all on screen at t = 0; the scale's 7 and 14 light on their words",
+     "typed": "2000 · SETTLEMENT · ABOUT 7–14 DAYS · 7 · 14 · CALENDAR DAYS · ACCOUNT-PERIOD · SETTLEMENT · NSE REVIEW · 2000 · ONE TIER = ONE DAY",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "Today, the shares reach your demat account the next business day, by 3:30 in the afternoon.",
+     "spoken": "Today, the shares reach your demat account the next business day, by three thirty in the afternoon.",
+     "hero": "1A: TODAY, the single tier lights orange on 'Today', T+1 (orange), ONE BUSINESS DAY; PAID OUT TO YOUR DEMAT BY 3:30 PM lights on 'three thirty'; MON (YOU BUY) -> TUE (BY 3:30 PM)",
+     "typed": "TODAY · T+1 · ONE BUSINESS DAY · PAID OUT TO YOUR DEMAT BY 3:30 PM · NSE CLEARING · DIRECT TO CLIENTS SINCE 11 NOV 2024 · MON · YOU BUY · TUE · BY 3:30 PM · IF NEITHER IS A HOLIDAY",
+     "gap_after": 0.9
+    },
+    {
+     "id": 3,
+     "text": "It all starts with one tap in an app.",
+     "spoken": "It all starts with one tap in an app.",
+     "hero": "1B: a GENERIC phone with an order ticket (BUY ₹10,000); a tap ripples on its orange BUY button on 'tap'",
+     "typed": "BUY · ₹10,000 · LIMIT · MARKET · A GENERIC APP · NO REAL BROKER",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "But behind that tap, at least four institutions handle your trade:",
+     "spoken": "But behind that tap, at least four institutions handle your trade:",
+     "hero": "1B: ONE TRADE · FOUR HANDS: four numbered cards laid out pale on 'four'",
+     "typed": "ONE TRADE · FOUR HANDS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "a broker, an exchange, a clearing corporation and a depository.",
+     "spoken": "a broker, an exchange, a clearing corporation and a depository.",
+     "hero": "1B: the cards light one by one on their words, linked by orange arrows: BROKER (YOUR APP), EXCHANGE (NSE), CLEARING CORPORATION (NSE CLEARING), DEPOSITORY (NSDL / CDSL)",
+     "typed": "BROKER · YOUR APP · EXCHANGE · NSE · CLEARING CORPORATION · NSE CLEARING · DEPOSITORY · NSDL / CDSL",
+     "gap_after": 0.8
+    },
+    {
+     "id": 6,
+     "text": "This film follows one ₹10,000 order through all of them.",
+     "spoken": "This film follows one ten-thousand-rupee order through all of them.",
+     "hero": "1B: ONE ORDER · ₹10,000 · BUY lights; THE ORDER (a steel tiffin carrier coded BUY) lands on the tray's dock on 'order'",
+     "typed": "ONE ORDER · ₹10,000 · BUY · FOLLOWED TO THE END · BUY (the carrier's code)",
+     "gap_after": 0.8
+    },
+    {
+     "id": 7,
+     "text": "Your app shows the share. But is your app holding it?",
+     "spoken": "Your app shows the share. But is your app holding it?",
+     "hero": "1C: OPEN QUESTION A lights on 'holding': THE APP SHOWS IT. / DOES THE APP HOLD IT? / ANSWERED AT STOP IV",
+     "typed": "A · THE APP SHOWS IT. · DOES THE APP HOLD IT? · ANSWERED AT STOP IV",
+     "gap_after": 0.8
+    },
+    {
+     "id": 8,
+     "text": "Even with zero brokerage, buying and later selling it costs about ₹38.",
+     "spoken": "Even with zero brokerage, buying and later selling it costs about thirty-eight rupees.",
+     "hero": "1C: OPEN QUESTION B lights on 'thirty-eight': ZERO BROKERAGE, YET ≈ ₹38",
+     "typed": "B · ZERO BROKERAGE · YET ≈ ₹38 · ANSWERED AT STOP V",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "More than half of that is one tax.",
+     "spoken": "More than half of that is one tax.",
+     "hero": "1C: question B's second line holds: OVER HALF IS A SINGLE TAX",
+     "typed": "OVER HALF IS A SINGLE TAX",
+     "gap_after": 0.8
+    },
+    {
+     "id": 10,
+     "text": "And in 2019, a SEBI order said one broker had moved clients' shares into an undisclosed account.",
+     "spoken": "And in twenty nineteen, a Sebi order said one broker had moved clients' shares into an undisclosed account.",
+     "hero": "1C: OPEN QUESTION C lights on 'undisclosed': 2019 · SEBI ORDER: A BROKER MOVED / CLIENTS' SHARES. WHAT STOPS IT NOW?",
+     "typed": "C · 2019 · SEBI ORDER: A BROKER MOVED · CLIENTS' SHARES. WHAT STOPS IT NOW? · ANSWERED AT STOP VI",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "What stops that from happening now?",
+     "spoken": "What stops that from happening now?",
+     "hero": "1C: the three questions held",
+     "typed": "(as above)",
+     "gap_after": 0.9
+    },
+    {
+     "id": 12,
+     "text": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+     "spoken": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+     "hero": "1C: THE ROUTE · SIX STOPS: the stop cards I-VI light on their words; rings A, B, C appear beside IV, V, VI",
+     "typed": "THE ROUTE · SIX STOPS · I TAP · II BOOK · III MIDDLE · IV VAULT · V BILL · VI GUARD RAILS · A · B · C",
+     "gap_after": 1.2
+    },
+    {
+     "id": 13,
+     "text": "Say it is a Monday, a little before 9 in the morning.",
+     "spoken": "Say it is a Monday, a little before nine in the morning.",
+     "hero": "1D: a steel clock at 8:55 (the minute hand turns orange on 'nine'), MONDAY, BEFORE 9:00 AM",
+     "typed": "MONDAY · BEFORE 9:00 AM",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "You open your broker's app to buy shares worth ₹10,000.",
+     "spoken": "You open your broker's app to buy shares worth ten thousand rupees.",
+     "hero": "1D: the generic app again (₹10,000)",
+     "typed": "BUY · ₹10,000 · A GENERIC APP · NO REAL BROKER",
+     "gap_after": 0.45
+    },
+    {
+     "id": 15,
+     "text": "That app is your stockbroker: a firm registered with SEBI, the market regulator.",
+     "spoken": "That app is your stockbroker: a firm registered with Sebi, the market regulator.",
+     "hero": "1D: YOUR STOCKBROKER · SEBI-REGISTERED FIRM lights on 'stockbroker'",
+     "typed": "YOUR STOCKBROKER · SEBI-REGISTERED FIRM",
+     "gap_after": 0.6
+    },
+    {
+     "id": 16,
+     "text": "Since shares went electronic, you can buy as few as one.",
+     "spoken": "Since shares went electronic, you can buy as few as one.",
+     "hero": "1D: 1 SHARE · MARKET LOT IN DEMAT lights on 'one'",
+     "typed": "1 SHARE · MARKET LOT IN DEMAT · NSE TRADING SYSTEM PAGE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 17,
+     "text": "Then you pick an order type. A limit order lets you set your price.",
+     "spoken": "Then you pick an order type. A limit order lets you set your price.",
+     "hero": "1E: LIMIT · YOU NAME THE PRICE lights on 'limit'",
+     "typed": "LIMIT · YOU NAME THE PRICE · NSE'S DEFINITIONS · TRADING SYSTEM PAGE",
+     "gap_after": 0.35
+    },
+    {
+     "id": 18,
+     "text": "A market order takes the best price available at that moment.",
+     "spoken": "A market order takes the best price available at that moment.",
+     "hero": "1E: MARKET · BEST PRICE ON OFFER, NOW lights on 'market'",
+     "typed": "MARKET · BEST PRICE ON OFFER · NOW",
+     "gap_after": 0.6
+    },
+    {
+     "id": 19,
+     "text": "From 9 to 9:15, a pre-open session collects orders and finds one opening price.",
+     "spoken": "From nine to nine fifteen, a pre-open session collects orders and finds one opening price.",
+     "hero": "1E: the trading day on one scale (9:00 AM -> 3:30 PM): the pre-open sliver lights orange on 'pre-open' and is magnified: PRE-OPEN 9:00–9:15, ORDERS IN · 9:00–9:10, MATCH · BUFFER · TO 9:15",
+     "typed": "PRE-OPEN 9:00–9:15 · ORDERS IN · 9:00–9:10 · MATCH · BUFFER · TO 9:15 · 9:00 AM · 3:30 PM · NSE · PRE-OPEN WEB PAGE · UPDATED 4 SEP 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 20,
+     "text": "Then the normal market runs from 9:15 to 3:30.",
+     "spoken": "Then the normal market runs from nine fifteen to three thirty.",
+     "hero": "1E: the normal market fills the strip on 'normal': NORMAL MARKET 9:15–3:30",
+     "typed": "NORMAL MARKET 9:15–3:30",
+     "gap_after": 0.6
+    },
+    {
+     "id": 21,
+     "text": "You tap buy, and your broker sends the order on to an exchange: here, NSE.",
+     "spoken": "You tap buy, and your broker sends the order on to an exchange: here, N S E.",
+     "hero": "1E: TO THE EXCHANGE · NSE lights on 'N S E'; the carrier slides off on 'sends', re-coded NSE, and waits on 1F's dock",
+     "typed": "TO THE EXCHANGE · NSE · NSE (the carrier's code)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 22,
+     "text": "It was not always a screen.",
+     "spoken": "It was not always a screen.",
+     "hero": "1F: THEN: 1994 (big); P03 A TRADING FLOOR, NEW YORK · NOT INDIA pinned; the NSE review page (RECREATION)",
+     "typed": "1994 · NSE · ABOUT NSE · UPDATED 1 SEP 2026 · A TRADING FLOOR, NEW YORK · NOT INDIA · BERNARD GOTFRYD / LIBRARY OF CONGRESS · CC0",
+     "gap_after": 0.35
+    },
+    {
+     "id": 23,
+     "text": "Before NSE began screen trading in 1994, India's exchanges traded by open outcry,",
+     "spoken": "Before N S E began screen trading in nineteen ninety-four, India's exchanges traded by open outcry,",
+     "hero": "1F: NSE BEGINS SCREEN TRADING lights on 'nineteen'; the page's 'open outcry' line highlighted on 'outcry'",
+     "typed": "NSE BEGINS SCREEN TRADING · NSE'S MARKET REVIEW · 2000 · RECREATION · ONLY THE PUBLISHED WORDS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 24,
+     "text": "with no computers to match or record the trades as they happened.",
+     "spoken": "with no computers to match or record the trades as they happened.",
+     "hero": "1F: the page's 'matching or recording of trades' highlighted on 'match'",
+     "typed": "(the page)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 25,
+     "text": "Today, your order becomes one line in a very long book.",
+     "spoken": "Today, your order becomes one line in a very long book.",
+     "hero": "1F: NEXT STOP: THE BOOK lights on 'book'; the orange arrow out right along the runner; the turn (U1 painted, J2)",
+     "typed": "NEXT STOP: THE BOOK",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_book",
+   "lines": [
+    {
+     "id": 26,
+     "text": "At NSE, a system called NEAT plus numbers and time-stamps every order as it arrives.",
+     "spoken": "At N S E, a system called neat plus numbers and time-stamps every order as it arrives.",
+     "hero": "PLAN: 2A: the order book: two columns of GENERIC order slips (EXAMPLE ORDERS), each stamped TIME-STAMPED ON RECEIPT; NEAT+",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 27,
+     "text": "Buy orders line up on one side, sell orders on the other.",
+     "spoken": "Buy orders line up on one side, sell orders on the other.",
+     "hero": "PLAN: 2A/2B: buy slips on one side, sell slips on the other",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "The best price goes first. At the same price, the earlier order goes first.",
+     "spoken": "The best price goes first. At the same price, the earlier order goes first.",
+     "hero": "PLAN: 2B: price first, then time (two slips at the same price, the earlier first)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 29,
+     "text": "Then the best buy order is matched with the best sell order.",
+     "spoken": "Then the best buy order is matched with the best sell order.",
+     "hero": "PLAN: 2B: the best buy meets the best sell: tied with orange string, MATCHED (the carrier re-coded)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 30,
+     "text": "If your limit price is too low, your order simply waits in the book.",
+     "spoken": "If your limit price is too low, your order simply waits in the book.",
+     "hero": "PLAN: 2C: a limit too low waits in the book (a slip set aside)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 31,
+     "text": "And the book is anonymous: buyer and seller never learn each other's names.",
+     "spoken": "And the book is anonymous: buyer and seller never learn each other's names.",
+     "hero": "PLAN: 2C: ANONYMOUS: both names hidden",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 32,
+     "text": "Last November, NSE's cash market averaged about 4 crore trades a day,",
+     "spoken": "Last November, N S E's cash market averaged about four crore trades a day,",
+     "hero": "PLAN: 2D: ONE DAY AT NSE · NOV 2026: ≈ 4 CRORE TRADES",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 33,
+     "text": "worth about ₹1.28 lakh crore a day.",
+     "spoken": "worth about one point two eight lakh crore rupees a day.",
+     "hero": "PLAN: 2D: ≈ ₹1.28 LAKH CRORE",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 34,
+     "text": "That is about 1,800 trades every second, on average.",
+     "spoken": "That is about eighteen hundred trades every second, on average.",
+     "hero": "PLAN: 2D: ≈ 1,800 A SECOND (9:15-3:30 average)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 35,
+     "text": "Our ₹10,000 is about a third of the average trade.",
+     "spoken": "Our ten thousand rupees is about a third of the average trade.",
+     "hero": "PLAN: 2D: our ₹10,000 vs the average trade ₹31,330: two bars to scale (≈ 1/3)",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 36,
+     "text": "As BSE tells its own story, it began with brokers meeting under a banyan tree in the mid-1800s.",
+     "spoken": "As B S E tells its own story, it began with brokers meeting under a banyan tree in the mid eighteen hundreds.",
+     "hero": "PLAN: 2E: P01 the BSE tower pinned; AS BSE TELLS IT: MID-1800s · BANYAN TREE",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 37,
+     "text": "In 1875, they formed an association.",
+     "spoken": "In eighteen seventy-five, they formed an association.",
+     "hero": "PLAN: 2E: 9 JUL 1875 · BROKERS' ASSOCIATION",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 38,
+     "text": "And in 1995, BSE launched its own on-line trading system.",
+     "spoken": "And in nineteen ninety-five, B S E launched its own on-line trading system.",
+     "hero": "PLAN: 2E: 14 MAR 1995 · BOLT",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 39,
+     "text": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+     "spoken": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+     "hero": "PLAN: 2F: MATCHED with two empty boxes PAID? / DELIVERED? -> turn",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_middle",
+   "lines": [
+    {
+     "id": 40,
+     "text": "That happens through a clearing corporation. For NSE trades, it is NSE Clearing.",
+     "spoken": "That happens through a clearing corporation. For N S E trades, it is N S E Clearing.",
+     "hero": "PLAN: 3A: novation: buyer -> NSE CLEARING <- seller",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 41,
+     "text": "It becomes the buyer to every seller, and the seller to every buyer.",
+     "spoken": "It becomes the buyer to every seller, and the seller to every buyer.",
+     "hero": "PLAN: 3A: the clearing corporation is the counterparty to both",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 42,
+     "text": "If one side goes under, it steps in and completes the settlement.",
+     "spoken": "If one side goes under, it steps in and completes the settlement.",
+     "hero": "PLAN: 3A: IF ONE SIDE GOES UNDER: IT COMPLETES THE SETTLEMENT",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 43,
+     "text": "Behind that promise sits a guarantee fund of over ₹13,700 crore, as of last November.",
+     "spoken": "Behind that promise sits a guarantee fund of over thirteen thousand seven hundred crore rupees, as of last November.",
+     "hero": "PLAN: 3B: CORE SGF · OVER ₹13,700 CRORE · NOV 2026",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 44,
+     "text": "But it protects the trade, not the price.",
+     "spoken": "But it protects the trade, not the price.",
+     "hero": "PLAN: 3B: SETTLEMENT SAFETY ≠ INVESTMENT SAFETY",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 45,
+     "text": "If the share price falls, the fund does not cover your loss.",
+     "spoken": "If the share price falls, the fund does not cover your loss.",
+     "hero": "PLAN: 3B: a price line falling, NOT COVERED (illustration)",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 46,
+     "text": "Now the clock runs overnight.",
+     "spoken": "Now the clock runs overnight.",
+     "hero": "PLAN: 3C: the overnight clock: the tray darkens",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 47,
+     "text": "By 9 that night, the brokers get their provisional obligations: who owes what.",
+     "spoken": "By nine that night, the brokers get their provisional obligations: who owes what.",
+     "hero": "PLAN: 3C: MON 9:00 PM · PROVISIONAL OBLIGATIONS",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 48,
+     "text": "By 9 on Tuesday morning, they are final.",
+     "spoken": "By nine on Tuesday morning, they are final.",
+     "hero": "PLAN: 3C: TUE 9:00 AM · FINAL",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 49,
+     "text": "By 10:30, the seller's shares must be in.",
+     "spoken": "By ten thirty, the seller's shares must be in.",
+     "hero": "PLAN: 3C: TUE 10:30 AM · SELLER'S SHARES IN",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 50,
+     "text": "And by 3:30 that afternoon, the shares are paid out, straight to your demat account.",
+     "spoken": "And by three thirty that afternoon, the shares are paid out, straight to your demat account.",
+     "hero": "PLAN: 3C: TUE 3:30 PM · PAID OUT TO YOUR DEMAT (since 11 Nov 2024); the carrier re-coded T+1",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 51,
+     "text": "That is T+1: the trade day, plus one business day.",
+     "spoken": "That is T plus one: the trade day, plus one business day.",
+     "hero": "PLAN: 3D: T+1 = MON + ONE BUSINESS DAY",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 52,
+     "text": "India moved to rolling T+5 in 2001, T+3 in 2002 and T+2 in 2003.",
+     "spoken": "India moved to rolling T plus five in two thousand one, T plus three in two thousand two, and T plus two in two thousand three.",
+     "hero": "PLAN: 3E: the shrinking cycle on 1A's scale: 14 / 5 / 3 / 2 tiers (2000-2003)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 53,
+     "text": "It then stayed on T+2 for twenty years.",
+     "spoken": "It then stayed on T plus two for twenty years.",
+     "hero": "PLAN: 3E: 20 YEARS ON T+2",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 54,
+     "text": "Step by step, it completed the move to T+1 on 27 January 2023.",
+     "spoken": "Step by step, it completed the move to T plus one on the twenty-seventh of January, twenty twenty-three.",
+     "hero": "PLAN: 3E: 27 JAN 2023 · T+1 (one tier, orange)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 55,
+     "text": "The United States made the same switch about sixteen months later.",
+     "spoken": "The United States made the same switch about sixteen months later.",
+     "hero": "PLAN: 3F: US: T+1 ON 28 MAY 2024 · ≈ 16 MONTHS LATER (SEC); Bloomberg's 'second after China' and OPTIONAL T+0 on screen only",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 56,
+     "text": "So where, exactly, does your share go at 3:30?",
+     "spoken": "So where, exactly, does your share go at three thirty?",
+     "hero": "PLAN: 3F: WHERE AT 3:30? -> turn",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_vault",
+   "lines": [
+    {
+     "id": 57,
+     "text": "To a depository. India has two: NSDL and CDSL.",
+     "spoken": "To a depository. India has two: N S D L and C D S L.",
+     "hero": "PLAN: 4A: two depositories in plain type: NSDL · NOV 1996 and CDSL · 1999; a generic locker cabinet",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "NSDL says it coined the word demat.",
+     "spoken": "N S D L says it coined the word demat.",
+     "hero": "PLAN: 4A: 'demat' (NSDL coined the word)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 59,
+     "text": "Before depositories, shares were paper certificates.",
+     "spoken": "Before depositories, shares were paper certificates.",
+     "hero": "PLAN: 4B: a GENERIC old-style certificate (ILLUSTRATION)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 60,
+     "text": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+     "spoken": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+     "hero": "PLAN: 4B: BAD DELIVERY; much longer than two months",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "In NSE's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+     "spoken": "In N S E's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+     "hero": "PLAN: 4B: the NSE review's sentence on a RECREATION page (the voice reads it)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 62,
+     "text": "Today, shares can be transferred only in demat form.",
+     "spoken": "Today, shares can be transferred only in demat form.",
+     "hero": "PLAN: 4B: TRANSFERS ONLY IN DEMAT · SINCE 1 APR 2019",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 63,
+     "text": "So who holds your share?",
+     "spoken": "So who holds your share?",
+     "hero": "PLAN: 4C: who holds it? (pays OPEN QUESTION A)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 64,
+     "text": "The depository holds it in your demat account, in your name.",
+     "spoken": "The depository holds it in your demat account, in your name.",
+     "hero": "PLAN: 4C: the locker IN YOUR NAME; the carrier delivers into it",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "You are the beneficial owner. Your app is a window onto that account.",
+     "spoken": "You are the beneficial owner. Your app is a window onto that account.",
+     "hero": "PLAN: 4C: BENEFICIAL OWNER: YOU · REGISTERED OWNER: THE DEPOSITORY (FIDUCIARY); the app as a window; ring A ANSWERED",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 66,
+     "text": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+     "spoken": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+     "hero": "PLAN: 4C: declared benefits (dividends), a vote (SEBI investor charter)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 67,
+     "text": "And you can check it yourself, in a statement from the depository called a CAS.",
+     "spoken": "And you can check it yourself, in a statement from the depository called a C A S.",
+     "hero": "PLAN: 4D: the CAS (generic statement page, RECREATION)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 68,
+     "text": "It comes from the depository directly, so it shows what you really hold.",
+     "spoken": "It comes from the depository directly, so it shows what you really hold.",
+     "hero": "PLAN: 4D: from the depository directly (NSDL)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 69,
+     "text": "Just before the pandemic, India had about 4 crore demat accounts.",
+     "spoken": "Just before the pandemic, India had about four crore demat accounts.",
+     "hero": "PLAN: 4E: ONE TIER = 1 CRORE ACCOUNTS: 4.09 (MAR 2020)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 70,
+     "text": "By last November, it had 24.65 crore: six times as many.",
+     "spoken": "By last November, it had twenty-four point six five crore: six times as many.",
+     "hero": "PLAN: 4E: 24.65 (30 NOV 2026), ≈ 6×",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "But accounts are not people: NSE counts about 14 crore unique investors.",
+     "spoken": "But accounts are not people: N S E counts about fourteen crore unique investors.",
+     "hero": "PLAN: 4E: 14 CRORE UNIQUE NSE INVESTORS (17 DEC 2026): ACCOUNTS ≠ PEOPLE",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 72,
+     "text": "Now, the bill.",
+     "spoken": "Now, the bill.",
+     "hero": "PLAN: 4F: NOW, THE BILL -> turn",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_bill",
+   "lines": [
+    {
+     "id": 73,
+     "text": "Here is a contract note for our ₹10,000, bought and later sold at the same price, with zero brokerage.",
+     "spoken": "Here is a contract note for our ten thousand rupees, bought and later sold at the same price, with zero brokerage.",
+     "hero": "PLAN: 5A: the CONTRACT NOTE · AN EXAMPLE · RATES AS OF 29 DEC 2026 · SCENARIO A",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "Securities transaction tax: ₹10 on the buy, and ₹10 on the sell.",
+     "spoken": "Securities transaction tax: ten rupees on the buy, and ten on the sell.",
+     "hero": "PLAN: 5A: STT ₹10 + ₹10 (0.1% each side)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 75,
+     "text": "Stamp duty: ₹1.50, on the buy only.",
+     "spoken": "Stamp duty: one rupee fifty, on the buy only.",
+     "hero": "PLAN: 5A: STAMP DUTY ₹1.50 (buy only, from 1 Jul 2020)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 76,
+     "text": "Exchange and SEBI charges: 63 paise. GST: 11 paise.",
+     "spoken": "Exchange and Sebi charges: sixty-three paise. G S T: eleven paise.",
+     "hero": "PLAN: 5A: EXCHANGE + SEBI ₹0.63 · GST ₹0.11",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 77,
+     "text": "And when you sell, a DP charge of ₹15.34.",
+     "spoken": "And when you sell, a D P charge of fifteen rupees thirty-four paise.",
+     "hero": "PLAN: 5A: DP CHARGE ₹15.34 (sell)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 78,
+     "text": "In all, about ₹38: under 0.4% of the trade.",
+     "spoken": "In all, about thirty-eight rupees: under zero point four percent of the trade.",
+     "hero": "PLAN: 5B: ₹37.59, UNDER 0.4%: the true-scale bar and its magnifier",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 79,
+     "text": "And ₹20 of it, more than half, is one tax: STT.",
+     "spoken": "And twenty rupees of it, more than half, is one tax: S T T.",
+     "hero": "PLAN: 5B: ₹20 = STT (more than half; ring B ANSWERED)",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 80,
+     "text": "With brokerage of ₹20 or 0.1% per order, whichever is lower, the same round trip costs about ₹69.",
+     "spoken": "With brokerage of twenty rupees or zero point one percent per order, whichever is lower, the same round trip costs about sixty-nine rupees.",
+     "hero": "PLAN: 5C: SCENARIO B: ₹69.45 vs ₹37.59 (the STT block identical)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 81,
+     "text": "On one trade, that is small.",
+     "spoken": "On one trade, that is small.",
+     "hero": "PLAN: 5C: small on one trade",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 82,
+     "text": "But the DP charge is flat: on a ₹1,000 sale, it would be 1.5%.",
+     "spoken": "But the D P charge is flat: on a one-thousand-rupee sale, it would be one and a half percent.",
+     "hero": "PLAN: 5D: the DP charge is flat: 1.5% OF A ₹1,000 SALE",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 83,
+     "text": "Four round trips a month on the same ₹10,000 would cost about ₹1,800 a year.",
+     "spoken": "Four round trips a month on the same ten thousand rupees would cost about eighteen hundred rupees a year.",
+     "hero": "PLAN: 5E: ≈ ₹1,800 A YEAR (four round trips a month; ILLUSTRATION)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 84,
+     "text": "Gains are taxed too: 20% within a year, and 12.5% after that, on gains above ₹1.25 lakh a year.",
+     "spoken": "Gains are taxed too: twenty percent within a year, and twelve and a half percent after that, on gains above one point two five lakh rupees a year.",
+     "hero": "PLAN: 5F: capital-gains tax, one dated line (NOT TAX ADVICE)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 85,
+     "text": "So the system is fast, and it is cheap. But is it safe?",
+     "spoken": "So the system is fast, and it is cheap. But is it safe?",
+     "hero": "PLAN: 5F: FAST · CHEAP · SAFE? -> turn",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_guard",
+   "lines": [
+    {
+     "id": 86,
+     "text": "Remember the broker from the start of this film?",
+     "spoken": "Remember the broker from the start of this film?",
+     "hero": "PLAN: 6A: back to 1C's question C",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 87,
+     "text": "In November that year, SEBI's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+     "spoken": "In November that year, Sebi's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+     "hero": "PLAN: 6A: the SEBI order page (RECREATION, its words only)",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 88,
+     "text": "about ₹2,300 crore of them, belonging to more than 95,000 clients,",
+     "spoken": "about two thousand three hundred crore rupees of them, belonging to more than ninety-five thousand clients,",
+     "hero": "PLAN: 6A: ≈ ₹2,300 CRORE · 95,000+ CLIENTS",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 89,
+     "text": "by misusing their powers of attorney, according to NSE's interim report.",
+     "spoken": "by misusing their powers of attorney, according to N S E's interim report.",
+     "hero": "PLAN: 6A: 'misusing the PoA' · per NSE's interim report",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 90,
+     "text": "By early December, nearly 83,000 of those clients had their securities back, PTI reported.",
+     "spoken": "By early December, nearly eighty-three thousand of those clients had their securities back, P T I reported.",
+     "hero": "PLAN: 6B: NEARLY 83,000 GOT THEIRS BACK BY 2 DEC 2019 (PTI)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 91,
+     "text": "In April 2023, SEBI's final order barred the broker and its promoter for seven years, and fined them ₹21 crore.",
+     "spoken": "In April twenty twenty-three, Sebi's final order barred the broker and its promoter for seven years, and fined them twenty-one crore rupees.",
+     "hero": "PLAN: 6B: 28 APR 2023: 7-YEAR BAN · ₹21 CRORE PENALTY (Business Standard)",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 92,
+     "text": "The rules have changed since.",
+     "spoken": "The rules have changed since.",
+     "hero": "PLAN: 6C: what changed (ring C ANSWERED)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 93,
+     "text": "Shares you give as margin now stay in your own demat account, under a pledge.",
+     "spoken": "Shares you give as margin now stay in your own demat account, under a pledge.",
+     "hero": "PLAN: 6C: 1 AUG 2020 · MARGIN = A PLEDGE IN YOUR OWN DEMAT",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 94,
+     "text": "Brokers may no longer keep client money overnight.",
+     "spoken": "Brokers may no longer keep client money overnight.",
+     "hero": "PLAN: 6C: 1 JUL 2023 · NO CLIENT MONEY WITH BROKERS OVERNIGHT",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 95,
+     "text": "You can keep your money blocked in your own bank account until settlement, through UPI.",
+     "spoken": "You can keep your money blocked in your own bank account until settlement, through U P I.",
+     "hero": "PLAN: 6C: 1 JAN 2024 · UPI BLOCK",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 96,
+     "text": "And the shares you buy are now paid out directly to your demat account.",
+     "spoken": "And the shares you buy are now paid out directly to your demat account.",
+     "hero": "PLAN: 6C: 11 NOV 2024 · SHARES PAID OUT TO YOUR DEMAT",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 97,
+     "text": "If a broker defaults, NSE's investor protection fund can pay up to ₹35 lakh per claim.",
+     "spoken": "If a broker defaults, N S E's investor protection fund can pay up to thirty-five lakh rupees per claim.",
+     "hero": "PLAN: 6D: NSE IPF · UP TO ₹35 LAKH PER CLAIM (13 Aug 2024)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 98,
+     "text": "But neither fund covers market losses.",
+     "spoken": "But neither fund covers market losses.",
+     "hero": "PLAN: 6D: NOT MARKET LOSSES",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 99,
+     "text": "The system guarantees that your trade settles, not that it makes money.",
+     "spoken": "The system guarantees that your trade settles, not that it makes money.",
+     "hero": "PLAN: 6D: SETTLEMENT SAFETY ≠ INVESTMENT SAFETY",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 100,
+     "text": "So: read your contract note.",
+     "spoken": "So: read your contract note.",
+     "hero": "PLAN: 6E: lesson 1 READ YOUR CONTRACT NOTE",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 101,
+     "text": "Costs and taxes add up when you trade often.",
+     "spoken": "Costs and taxes add up when you trade often.",
+     "hero": "PLAN: 6E: lesson 2 COSTS ADD UP",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 102,
+     "text": "Check your holdings in the depository's statement, not only in your app.",
+     "spoken": "Check your holdings in the depository's statement, not only in your app.",
+     "hero": "PLAN: 6E: lesson 3 CHECK YOUR CAS",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 103,
+     "text": "Know whether you placed a limit order or a market order.",
+     "spoken": "Know whether you placed a limit order or a market order.",
+     "hero": "PLAN: 6E: lesson 4 LIMIT OR MARKET",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 104,
+     "text": "And past returns don't predict future ones. Nothing here is a recommendation.",
+     "spoken": "And past returns don't predict future ones. Nothing here is a recommendation.",
+     "hero": "PLAN: 6E: lesson 5 + PAST RETURNS / DISCLAIMER; the lift-off",
+     "typed": "",
+     "gap_after": 3.6
+    },
+    {
+     "id": 105,
+     "text": "7 to 14 days then. One business day now.",
+     "spoken": "Seven to fourteen days then. One business day now.",
+     "hero": "PLAN: FINALE: the whole floor; 1A's two tier rows light again (7–14 DAYS vs T+1)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 106,
+     "text": "One tap, four institutions, and a share held in your name.",
+     "spoken": "One tap, four institutions, and a share held in your name.",
+     "hero": "PLAN: FINALE: the courier's route glints; ends at the locker IN YOUR NAME; end screen",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW TOPIC, NO NEW RESEARCH: every fact, figure, date and quote comes from pipeline/specs/L034_buy_a_stock_research.py and pipeline/specs/L034_buy_a_stock_sources.md (researched 29 Dec 2026; READ = opened that day, READ* = short verbatim quotes via a page tool, SECOND = second-hand, DERIVED = computed there). Its docstring, constants, derived values and asserts are copied verbatim into facts.py (the MODEL BLOCK, research lines 233-679); every spoken and on-screen number is computed in facts.py's FILM BLOCK with an assert for the rounding the narrator says.",
+  "CARE (research CARE section + brief): no broker or app named, shown or ranked (the phone and app are GENERIC drawings: A GENERIC APP · NO REAL BROKER); zero brokerage is not zero cost; scenarios A / B 'as published by large brokers' (29 Dec 2026; named only in the sources file). Karvy only as SEBI found and ordered, attributed and dated, in its words, no promoter name, then what changed (line 92-96) and what still matters (CAS). No advice: the Rs 10,000 trade and the four round trips a month are arithmetic illustrations; tax in one dated line. Settlement safety is not investment safety (lines 44-45, 98-99). Ownership exactly as SEBI's FAQ (lines 64-65). NSE, BSE, SEBI, NSDL, CDSL in plain type only. Never 'first' on T+1. No politics.",
+  "Lines 1-2 (hook): [ISMR-2000] NSE, Indian Securities Market - A Review 2000, ch. 6: account-period trades settled 'after a period of about 7 to 14 days from the date of transaction' (CALENDAR days; screen says so; the research's SETTLEMENT_INDIA bar = 14); https://nsearchives.nseindia.com/web/sites/default/files/inline-files/ismr2000ch6.pdf. T+1 'fully implemented w.e.f. January 27, 2023' [SEBI-T0-2024]; payout 'released by NCL directly to the demat accounts of clients by 3.30 p.m.' on T+1, go-live 11 Nov 2024 [NCL-CM] https://www.nseclearing.in/clearing-settlement/capital-market. MON -> TUE 'if neither is a holiday' (LEFT_OUT).",
+  "Lines 3-6: four institutions (broker, exchange, clearing corporation, depository) = TRUE_SCALE['The order's path'] steps ('at least four': the app is the SEBI-registered broker). Rs 10,000 = TRADE_VALUE (illustration).",
+  "Lines 7-12 (open loops): A -> IV (SEBI FAQ: the depository holds in a fiduciary capacity; you are the beneficial owner) [SEBI-FAQ-DEP] https://www.sebi.gov.in/sebi_data/faqfiles/jan-2017/1485859328096.pdf. B -> V: scenario A round trip Rs 37.59 ('about Rs 38', asserted round 38), STT Rs 20 = 53% ('more than half', asserted 0.53 < share < 0.54). C -> VI: SEBI order WTM/AB/SEBI/MIRSD/HO/36/2019 (29 Nov 2019, on the ex parte interim order of 22 Nov 2019): securities of >95,000 clients 'unauthorizedly transferred' into an undisclosed demat account by KSBL, per NSE's interim report [SEBI-KARVY-2019] https://www.sebi.gov.in/sebi_data/attachdocs/nov-2019/1575044648236.pdf.",
+  "Lines 13-16: Monday -> Tuesday illustration (LEFT_OUT); your app = a SEBI-registered stockbroker (research STORY ch.1); 'the market lot of these shares is one' (demat) [NSE-TS] https://www.nseindia.com/static/products-services/equity-market-trading-system; SEBI FAQ 'even one share can be traded'.",
+  "Lines 17-21: NSE's definitions: limit = 'allows the price to be specified'; market = 'best price obtainable at the time of entering the order' [NSE-TS]. Pre-open 9:00-9:15 (entry 9:00-9:10, matching 9:10-9:12, buffer 9:12-9:15) [NSE-PREOPEN] (updated 4 Sep 2026; new framework from 7 Sep 2026 [SEBI-CAS-2026]); normal market 9:15-15:30 [NSE-CAS] [NSE-TIMINGS]; asserted SESSION. The closing auction is not mentioned (TIME_SENSITIVE).",
+  "Lines 22-24: 'NSE was the first exchange in India to implement electronic or screen-based trading which began its operations in 1994' [NSE-ABOUT]; ISMR 2000 ch. 2: 'Before NSE was set up, the trading on stock exchanges in India used to take place through open outcry without use of information technology for immediate matching or recording of trades.' (shown verbatim on a RECREATION page; the voice paraphrases). P03 is a New York floor (Bernard Gotfryd / Library of Congress, CC0), labelled so, never India.",
+  "Lines 26-31 (plan): NEAT+ 'fully automated screen based trading system ... order driven'; 'Orders are first numbered and time-stamped on receipt'; price-time priority; 'The best buy order is matched with the best sell order.' [NSE-TS]; anonymous order-driven system [ISMR-2000]. No matching speed (LEFT_OUT).",
+  "Lines 32-35 (plan): NSE cash market Nov 2026 [NSE-MP-DEC26]: 81.43 crore trades in the month / 20 trading days (DERIVED: 25.5 lakh crore / 1,27,562 crore) = 4.07 crore a day ('about four crore', asserted); ADT Rs 1,27,562 crore ('Rs 1.28 lakh crore', asserted); 4.07 crore / 22,500 s (9:15-15:30) = ~1,808 a second on average ('about 1,800', asserted 1,790-1,820); Rs 10,000 / Rs 31,330 average trade = 0.32 ('about a third', asserted). 'Last November' = Nov 2026 (the film airs 22 Jan 2027); the screen shows NOV 2026.",
+  "Lines 36-38 (plan): BSE as BSE tells it [BS-BSE150] Business Standard 2025: brokers under a banyan tree, traced to the 1850s ('mid-1800s', LEFT_OUT); association 9 Jul 1875; on-line trading (BOLT) 14 Mar 1995 (BS timelines; the 2015 body text's 1997 not used).",
+  "Lines 40-45 (plan): NSCCL (now NSE Clearing) 'stands as counter party for all trades. In case one of the parties to trade goes under the water, NSCCL steps in to assume all its liabilities and completes the settlement.' [ISMR-2000]; Core SGF Rs 13,728.11 crore, Nov 2026 [NCL-SGF-NOV26] ('over Rs 13,700 crore', asserted); CARE: it protects settlement, not the price.",
+  "Lines 46-51 (plan): obligations provisional by 9 pm T, final by 9 am T+1; sellers' securities 'on the pay-in day by 10.30 a.m.'; payout to clients' demat by 3:30 pm (from 1:30 pm, SEBI 10 Oct 2024; direct since 11 Nov 2024) [NCL-CM]. T+n = n business days after the trade day (research units).",
+  "Lines 52-55 (plan): T+5 rolling from 2 Jul 2001 (414 scrips) / 31 Dec 2001 (all) [SEBI-RS-2001]; T+3 from 1 Apr 2002 [SEBI-T3-2002]; T+2 from 1 Apr 2003 [SEBI-T1-2021]; T+1 phased 25 Feb 2022 -> 27 Jan 2023 [BS-T1-EXPL] [SEBI-T0-2024]; 2023 - 2003 = 20 years on T+2 (asserted); US T+1 on 28 May 2024 [SEC-2024] https://www.sec.gov/newsroom/press-releases/2024-62: 487 days after India = about 16 months (asserted). Bloomberg (24 Jan 2023): 'the second market after China' [BS-T1-2023]: screen only; never 'first'. Optional T+0 since 28 Mar 2024: screen only, 'optional'.",
+  "Lines 57-62 (plan): NSDL operations from Nov 1996, 'NSDL coined the word demat' [NSDL-STORY] https://nsdl.com/about-us/our-story; CDSL '1999' only [BS-BSE140]; paper transfers 'took much longer than the two months stipulated in the statutes, and a large proportion of transactions ended up as bad delivery'; 'Theft, forgery, mutilation of certificates and other irregularities were rampant.' (line 61 reads it exactly) [ISMR-2000]; transfers only in demat from 1 Apr 2019, holding paper still allowed [SEBI-DEMAT-2018].",
+  "Lines 63-68 (plan): beneficial owner / registered owner, fiduciary capacity [SEBI-FAQ-DEP] (CARE wording); rights: declared benefits, AGM / EGM and e-voting [SEBI-RTA-CHARTER] https://investor.sebi.gov.in/pdf/investor-charter/rta.pdf; CAS: 'Since it comes from the depository directly, CAS reflects true status of your investments.' [NSDL-CAS] https://nsdl.com/investor/know-your-cas.",
+  "Lines 69-71 (plan): demat accounts 40.9 million in Mar 2020 'just before the outbreak of Covid-19' [BS-DEMAT-100M] (= 4.09 crore, 'about four crore'); 246.52 million on 30 Nov 2026 [BS-DEMAT-NOV26] (= 24.65 crore, asserted); x6.03 ('six times as many', asserted round 6 and > 6); NSE 14 crore unique registered investors on 17 Dec 2026 [BT-14CR] https://www.businesstoday.in/markets/story/from-4-crore-to-14-crore-investors-how-indias-equity-investment-revolution-unfolded-in-five-years-574530-2026-12-19. Accounts are not people.",
+  "Lines 73-80 (plan): contract_note(10,000) in the research (asserted): scenario A buy Rs 11.87 (STT 10, NSE 307/crore = 0.307, SEBI 0.01, stamp 0.015% = 1.50, GST 18% of 0.317 = 0.057) + sell Rs 25.71 (STT 10, 0.307, 0.01, GST 0.057, DP 15.34) = Rs 37.59 (0.376%, 'under 0.4%'); exchange + SEBI both sides Rs 0.63, GST both sides Rs 0.11; scenario B (Rs 20 or 0.1% whichever lower, min Rs 5: Rs 10 an order; DP Rs 23.60) = Rs 69.45 (~0.7%). Rates: [NSE-STT-2026] (31 Mar 2026), [NSE-TXN-2026] (27 Feb 2026), [NSE-LEVIES] (17 Apr 2026), [BROKER-TARIFFS] (29 Dec 2026). Screen: AN EXAMPLE · RATES AS OF 29 DEC 2026.",
+  "Lines 81-84 (plan): DP Rs 15.34 / Rs 1,000 = 1.53% ('one and a half percent', asserted round 1.5); 48 round trips x Rs 37.59 = Rs 1,804 ('about Rs 1,800 a year', asserted; ASSUMPTION four a month, illustration); STCG 20%, LTCG 12.5% above Rs 1.25 lakh a year after 12 months (Union Budget speech 23 Jul 2024 [BUDGET-2024]; unchanged in Budget 2026 [BS-BUDGET26]); no tax advice.",
+  "Lines 86-91 (plan): SEBI order of 29 Nov 2019 (interim order 22 Nov 2019): ~Rs 2,300 crore of securities of >95,000 clients, misusing the PoA, per NSE's interim report [SEBI-KARVY-2019]; 'nearly 83,000' got their securities back (PTI via Deccan Herald, 2 Dec 2019) [PTI-KARVY-2019]; final order: KSBL and its promoter barred for seven years, Rs 21 crore penalty (Business Standard, 28 Apr 2023) [BS-KARVY-2023]. 'In November that year' refers back to the hook's 2019 (the year is on screen; chronology lint).",
+  "Lines 92-99 (plan): margin pledge in the depository system, implemented 1 Aug 2020 (title transfer to 31 Aug 2020) [SEBI-PLEDGE-2020]; no client funds retained by brokers at end of day from 1 Jul 2023 [SEBI-UPSTREAM-2023]; UPI block at NSE Clearing from 1 Jan 2024 (optional) [NCL-CM]; direct payout to clients' demat from 11 Nov 2024 [NCL-CM]; NSE IPF up to Rs 35 lakh per investor per claim against defaulter / expelled members (13 Aug 2024) [NSE-IPF-2024]; neither fund covers market losses (CARE).",
+  "Lines 100-106: the lessons are the research STORY's five (read the contract note; costs and taxes add up; check the CAS; limit vs market; settlement safety is not investment safety; past returns don't predict future ones). Line 105 echoes line 1 (7 to 14 days then, one business day now).",
+  "CHRONOLOGY (make_beats lint: 0 warnings): take 1 (the hook + chapter I) is free; after it, years in `text` only go forward: 1875, 1995 (II), 2001, 2002, 2003, 2023 (III), 2023 (VI, line 91). Years that would step back are on screen only (NSDL 1996, CDSL 1999, demat-only 2019, Mar 2020, the reforms 2020-2024, Karvy 2019); the voice says 'just before the pandemic', 'last November', 'in November that year'.",
+  "LEFT OUT (research LEFT_OUT and stage 1 cuts): any matching speed or order count; 'first' on T+1; the 2012 demat count; NSDL's certificates eliminated; CDSL's exact dates; the banyan-tree decade beyond 'mid-1800s'; the 1992 scam, badla, named brokers; Karvy's promoter, group companies, lenders; DDPI; full-service brokerage percentages; AMC / BSDA slabs; T+0 usage; F&O; the SGF then/now; the NSE press release's political sentence; any company as 'one share'; holiday-specific dates; the closing auction; US$ conversions (not needed).",
+  "VOICE: Chatterbox (films/_kit/voice.json). Pronunciation test first (scratchpad/L034/tools/name_test34.py, scratchpad/L034/names.txt, scratchpad/L034/names/name_test.log; small.en + medium.en, beam 5): 'N S E' and 'NSE' both heard as NSE; 'Sebi' heard as SEBI / Cebi (the Indian 'SEH-bee', accepted); 'Karvy' heard as Carbi / CARB (v -> b by an English model; accepted by sound); 'N S D L', 'C D S L', 'S T T', 'D P', 'G S T', 'C A S' heard as the letters; 'demat' heard as demat / DMAT; 'lakh crore' exact; 'T plus one' exact; 'Dalal Street' exact; 'pledge', 'clearing corporation' exact; 'paise' heard as 'pays' (an English model's spelling of PIE-say; see STATE.md for the check on the film's lines)."
+ ]
+}

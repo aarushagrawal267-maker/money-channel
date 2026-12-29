@@ -1,0 +1,10 @@
+32de20a888d6f3b9bf30667ef0a11be4  audio/takes/T01_tap.wav
+148c38d5587c1f203c5eba87e6c23a4d  audio/takes/T02_book.wav
+f3bf9bb0c070485242be61a31456eb8a  audio/takes/T03_middle.wav
+de86de512f71311c65abe63dd615a199  audio/takes/T04_vault.wav
+b87d81c3e0c4a8ff85b747cbbb221021  audio/takes/T05_bill.wav
+f1330708c35ab7c31405f4ead442713e  audio/takes/T06_guard.wav
+e09bae496d47896e488fa6d9baddc84d  audio/narration.m4a
+c66e3fde1496b988ad36bd965e62a1a3  audio/timing.json
+78224765aa9d70ab8f61f63ecd93cba5  audio/words.json
+21b5433e5d5cb8dd8215d465d907ab31  audio/overrides.json

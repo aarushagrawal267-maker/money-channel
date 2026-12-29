@@ -1,0 +1,49 @@
+L034_buy_a_stock: items this film adds to the kit (films/_kit/kit.py is not edited by film stages).
+
+The world: THE RELAY. One ₹10,000 order travels like a Mumbai tiffin carrier handed from relay to relay: a polished
+KOTA-STONE floor (blue-green-grey limestone slabs, thin grout) seen from straight above in warm morning sun from the top
+left (shadows fall right and down; soft leaf shade drifts over the floor). Across it runs ONE woven JUTE RUNNER, laid in
+six long rows (one per chapter; rows go DOWN; odd rows run left -> right, even rows right -> left), folded down at the
+row ends with mitred folds. The STATIONS are BRUSHED-STEEL TRAYS lying on the runner (3900 x 1800, rolled rims; content
+box 3600 x 1600), each with its relay code chalked on the stone at its top-left corner (1A, 1B ...). At the row ends lie
+PLYWOOD BOARDS: J = the chapter's numeral, title and sub hand-painted in black (the numeral re-painted orange as the
+chapter starts: NumeralLit); U = a blank board on which the chapter's payoff is hand-painted as the chapter ends
+(PaintMark). THE ORDER is one three-tier steel tiffin carrier (draw_tiffin / Courier) carried along the runner from tray
+to tray, its middle tier re-coded in orange at every hand-off. Empty carriers and small crates stand on the stone at the
+floor's edges (decoration only). ONE accent: DABBA-CODE ORANGE (the paint the relay codes its carriers with): ACCENT
+fills / rings / painted marks, ACCENT_DEEP as type on steel and paper, ACCENT_LT on the stone. Dark ink on the steel;
+cream on the stone. The unit: ONE TIER (one steel tiffin tier lying flat) = one stated unit, said on every station that
+counts with tiers (hook: ONE TIER = ONE DAY); tiers compared side by side share one size and pitch (TierRow).
+
+Fonts (fonts/<role>.ttf, all OFL, see fonts/LICENSES.txt): cond = Khand SemiBold (labels), fig = Rajdhani Bold (hero
+figures), sten = Yatra One (the hand-painted boards, numerals, codes), serif / serifb = Laila Medium / SemiBold (printed
+pages), mono = Space Mono Bold (slips, time stamps), hand = Kalam (chalk codes). None of them has an arrow glyph: use Arrow.
+
+Written for L034 (stage 1):
+    kota_tex / jute_tex / steel_tex / ply_tex / paper_tex   tileable textures (numpy, deterministic, built once a process;
+                  tiled with drawImageRect, no shaders)
+    draw_tray, draw_ply, draw_tier, draw_tiffin, draw_phone   the world's things, drawn at any (x, y)
+    RelayBoard    the whole world: the Kota floor (per-slab tone, the morning light), the runner and its folds, the trays,
+                  the J / U boards, the chalked codes, the props, the legend plate; live leaf shade close up. Far away one
+                  cached image. base(c, res, rect, t) redraws the plain board (t=None: no shade).
+    BoardBand     the caption mask: the plain board over the bottom of the frame
+    Veil          lets an old cluster sink back (the plain board drawn over a world rect)
+    Flash         a board is struck: a soft flash, an accent ring, a small shake (sound "stamp")
+    PaintMark     the chapter's payoff hand-painted onto its U board: kicker, line, the accent line in orange
+    NumeralLit    a J board's numeral re-painted orange (the next chapter starts)
+    SpeechPage / DocPage   a printed page (a RECREATION quoting only published words): grey rows for the rest, the real
+                  sentences set in lines and highlighted (hi=)
+    Pins          two brass tacks holding a print or a page
+    Ticket        a small paper tag laid out pale and lit at lit_t (orange edge, dark type)
+    LitTxt        kit Txt drawn faint until lit_t (a position laid out on arrival, never half-empty)
+    Rule, Arrow, Bracket, Ring, Loop, Ping, Check, Strike, wrap_words   marks (from L032 / L033)
+    TierRow       THE UNIT: n tiffin tiers on one scale (fractional last tier; ghost = pale dashed 'up to' tiers; lit
+                  ranges painted orange); .x_at(k), .width()
+    Courier       THE ORDER travelling: one tiffin carrier moving between keys (t, x, y), re-coded at tags (t, text)
+    Plate         a printed card laid out pale and lit (orange edge): a title and sub lines (subs hidden until lit), an
+                  optional numeral roundel
+    Phone         a GENERIC phone with an order ticket (BUY, amount, LIMIT | MARKET switch, an orange BUY button, a tap)
+    Clock         a round steel clock lying on the tray; hands that can turn between two times
+    DayStrip      the trading day 9:00-15:30 on one scale, the pre-open sliver magnified in a callout
+All in world px, all with t_in / t_out and bounds(). Later stages: add new reusable items HERE (with a line in this
+docstring), not in a chapter module.

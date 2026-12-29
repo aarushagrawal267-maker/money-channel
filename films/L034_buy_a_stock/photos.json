@@ -1,0 +1,58 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The BSE tower (Phiroze Jeejeebhoy Towers), Dalal Street, Mumbai, seen from the street (signage visible; a building photo, nothing implying endorsement): planned for II (BSE's story, lines 36-38)",
+   "kind": "photo",
+   "file": "P01_bse_building_mumbai.jpg",
+   "asset": "bse_building_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134853158",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Dalal Street, Mumbai: the street outside the exchange today (pavement, lamps, old buildings): 1F, the then-vs-now beside the open-outcry page (lines 22-24), labelled DALAL STREET, MUMBAI",
+   "kind": "photo",
+   "file": "P02_dalal_street_mumbai.jpg",
+   "asset": "dalal_street_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "A crowded trading floor with screens, New York Stock Exchange (Bernard Gotfryd, Library of Congress): 1F, ONLY as 'A TRADING FLOOR, NEW YORK' (never India) to show what a floor full of traders looked like (lines 23-24)",
+   "kind": "photo",
+   "file": "P03_nyse_trading_floor_gotfryd.jpg",
+   "asset": "nyse_trading_floor_gotfryd",
+   "credit": "Bernard Gotfryd / Library of Congress",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://www.rawpixel.com/image/6307824/ny-stock-exchange-bernard-gotfryd-1924-2016",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE RELAY: the Kota-stone floor, the jute runner and its folds, the steel trays, the plywood J / U boards, the chalked station codes, the props (empty steel tiffin carriers, crates), the legend plate and the travelling tiffin carrier (THE ORDER) are drawn in code for this video: a stylised world, no real place, organisation or brand",
+   "where": "the whole film"
+  },
+  {
+   "id": "R1",
+   "what": "A printed page of NSE's 'Indian Securities Market - A Review' 2000 (ch. 2): a RECREATION typeset in code quoting ONLY its published sentence on open outcry ('Before NSE was set up, the trading on stock exchanges in India used to take place through open outcry without use of information technology for immediate matching or recording of trades.'), grey rows for the rest, labelled RECREATION · ONLY THE PUBLISHED WORDS",
+   "where": "1F (lines 22-25)"
+  },
+  {
+   "id": "R2",
+   "what": "Drawings of chapter I: a GENERIC phone with a generic order ticket (BUY, the amount, LIMIT | MARKET, a BUY button; no real app or broker, labelled A GENERIC APP · NO REAL BROKER), steel tiffin tiers as the unit (ONE TIER = ONE DAY), paper cards, a steel clock at 8:55, the trading day 9:00-3:30 on one scale with the pre-open magnified",
+   "where": "1A-1E"
+  }
+ ]
+}

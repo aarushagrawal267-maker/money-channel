@@ -1,0 +1,884 @@
+{
+ "title": "What Happens When You Buy a Share in India",
+ "takes": [
+  {
+   "take": "T01_tap",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2000, a share trade in India could take about 7 to 14 days to settle.",
+     "spoken": "In two thousand, a share trade in India could take about seven to fourteen days to settle.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "Today, the shares reach your demat account the next business day, by 3:30 in the afternoon.",
+     "spoken": "Today, the shares reach your demat account the next business day, by three thirty in the afternoon.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 3,
+     "text": "It all starts with one tap in an app.",
+     "spoken": "It all starts with one tap in an app.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "But behind that tap, at least four institutions handle your trade:",
+     "spoken": "But behind that tap, at least four institutions handle your trade:",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "a broker, an exchange, a clearing corporation and a depository.",
+     "spoken": "a broker, an exchange, a clearing corporation and a depository.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 6,
+     "text": "This film follows one ₹10,000 order through all of them.",
+     "spoken": "This film follows one ten-thousand-rupee order through all of them.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 7,
+     "text": "Your app shows the share. But is your app holding it?",
+     "spoken": "Your app shows the share. But is your app holding it?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 8,
+     "text": "Even with zero brokerage, buying and later selling it costs about ₹38.",
+     "spoken": "Even with zero brokerage, buying and later selling it costs about thirty-eight rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "More than half of that is one tax.",
+     "spoken": "More than half of that is one tax.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 10,
+     "text": "And in 2019, a SEBI order said one broker had moved clients' shares into an undisclosed account.",
+     "spoken": "And in twenty nineteen, a Sebi order said one broker had moved clients' shares into an undisclosed account.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "What stops that from happening now?",
+     "spoken": "What stops that from happening now?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 12,
+     "text": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+     "spoken": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 1.2
+    },
+    {
+     "id": 13,
+     "text": "Say it is a Monday, a little before 9 in the morning.",
+     "spoken": "Say it is a Monday, a little before nine in the morning.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "You open your broker's app to buy shares worth ₹10,000.",
+     "spoken": "You open your broker's app to buy shares worth ten thousand rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 15,
+     "text": "That app is your stockbroker: a firm registered with SEBI, the market regulator.",
+     "spoken": "That app is your stockbroker: a firm registered with Sebi, the market regulator.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 16,
+     "text": "Since shares went electronic, you can buy as few as one.",
+     "spoken": "Since shares went electronic, you can buy as few as one.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 17,
+     "text": "Then you pick an order type. A limit order lets you set your price.",
+     "spoken": "Then you pick an order type. A limit order lets you set your price.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 18,
+     "text": "A market order takes the best price available at that moment.",
+     "spoken": "A market order takes the best price available at that moment.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 19,
+     "text": "From 9 to 9:15, a pre-open session collects orders and finds one opening price.",
+     "spoken": "From nine to nine fifteen, a pre-open session collects orders and finds one opening price.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 20,
+     "text": "Then the normal market runs from 9:15 to 3:30.",
+     "spoken": "Then the normal market runs from nine fifteen to three thirty.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 21,
+     "text": "You tap buy, and your broker sends the order on to an exchange: here, NSE.",
+     "spoken": "You tap buy, and your broker sends the order on to an exchange: here, N S E.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 22,
+     "text": "It was not always a screen.",
+     "spoken": "It was not always a screen.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 23,
+     "text": "Before NSE began screen trading in 1994, India's exchanges traded by open outcry,",
+     "spoken": "Before N S E began screen trading in nineteen ninety-four, India's exchanges traded by open outcry,",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 24,
+     "text": "with no computers to match or record the trades as they happened.",
+     "spoken": "with no computers to match or record the trades as they happened.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 25,
+     "text": "Today, your order becomes one line in a very long book.",
+     "spoken": "Today, your order becomes one line in a very long book.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_book",
+   "lines": [
+    {
+     "id": 26,
+     "text": "At NSE, a system called NEAT plus numbers and time-stamps every order as it arrives.",
+     "spoken": "At N S E, a system called neat plus numbers and time-stamps every order as it arrives.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 27,
+     "text": "Buy orders line up on one side, sell orders on the other.",
+     "spoken": "Buy orders line up on one side, sell orders on the other.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "The best price goes first. At the same price, the earlier order goes first.",
+     "spoken": "The best price goes first. At the same price, the earlier order goes first.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 29,
+     "text": "Then the best buy order is matched with the best sell order.",
+     "spoken": "Then the best buy order is matched with the best sell order.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 30,
+     "text": "If your limit price is too low, your order simply waits in the book.",
+     "spoken": "If your limit price is too low, your order simply waits in the book.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 31,
+     "text": "And the book is anonymous: buyer and seller never learn each other's names.",
+     "spoken": "And the book is anonymous: buyer and seller never learn each other's names.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 32,
+     "text": "Last November, NSE's cash market averaged about 4 crore trades a day,",
+     "spoken": "Last November, N S E's cash market averaged about four crore trades a day,",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 33,
+     "text": "worth about ₹1.28 lakh crore a day.",
+     "spoken": "worth about one point two eight lakh crore rupees a day.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 34,
+     "text": "That is about 1,800 trades every second, on average.",
+     "spoken": "That is about eighteen hundred trades every second, on average.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 35,
+     "text": "Our ₹10,000 is about a third of the average trade.",
+     "spoken": "Our ten thousand rupees is about a third of the average trade.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 36,
+     "text": "As BSE tells its own story, it began with brokers meeting under a banyan tree in the mid-1800s.",
+     "spoken": "As B S E tells its own story, it began with brokers meeting under a banyan tree in the mid eighteen hundreds.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 37,
+     "text": "In 1875, they formed an association.",
+     "spoken": "In eighteen seventy-five, they formed an association.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 38,
+     "text": "And in 1995, BSE launched its own on-line trading system.",
+     "spoken": "And in nineteen ninety-five, B S E launched its own on-line trading system.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 39,
+     "text": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+     "spoken": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_middle",
+   "lines": [
+    {
+     "id": 40,
+     "text": "That happens through a clearing corporation. For NSE trades, it is NSE Clearing.",
+     "spoken": "That happens through a clearing corporation. For N S E trades, it is N S E Clearing.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 41,
+     "text": "It becomes the buyer to every seller, and the seller to every buyer.",
+     "spoken": "It becomes the buyer to every seller, and the seller to every buyer.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 42,
+     "text": "If one side goes under, it steps in and completes the settlement.",
+     "spoken": "If one side goes under, it steps in and completes the settlement.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 43,
+     "text": "Behind that promise sits a guarantee fund of over ₹13,700 crore, as of last November.",
+     "spoken": "Behind that promise sits a guarantee fund of over thirteen thousand seven hundred crore rupees, as of last November.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 44,
+     "text": "But it protects the trade, not the price.",
+     "spoken": "But it protects the trade, not the price.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 45,
+     "text": "If the share price falls, the fund does not cover your loss.",
+     "spoken": "If the share price falls, the fund does not cover your loss.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 46,
+     "text": "Now the clock runs overnight.",
+     "spoken": "Now the clock runs overnight.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 47,
+     "text": "By 9 that night, the brokers get their provisional obligations: who owes what.",
+     "spoken": "By nine that night, the brokers get their provisional obligations: who owes what.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 48,
+     "text": "By 9 on Tuesday morning, they are final.",
+     "spoken": "By nine on Tuesday morning, they are final.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 49,
+     "text": "By 10:30, the seller's shares must be in.",
+     "spoken": "By ten thirty, the seller's shares must be in.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 50,
+     "text": "And by 3:30 that afternoon, the shares are paid out, straight to your demat account.",
+     "spoken": "And by three thirty that afternoon, the shares are paid out, straight to your demat account.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 51,
+     "text": "That is T+1: the trade day, plus one business day.",
+     "spoken": "That is T plus one: the trade day, plus one business day.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 52,
+     "text": "India moved to rolling T+5 in 2001, T+3 in 2002 and T+2 in 2003.",
+     "spoken": "India moved to rolling T plus five in two thousand one, T plus three in two thousand two, and T plus two in two thousand three.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 53,
+     "text": "It then stayed on T+2 for twenty years.",
+     "spoken": "It then stayed on T plus two for twenty years.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 54,
+     "text": "Step by step, it completed the move to T+1 on 27 January 2023.",
+     "spoken": "Step by step, it completed the move to T plus one on the twenty-seventh of January, twenty twenty-three.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 55,
+     "text": "The United States made the same switch about sixteen months later.",
+     "spoken": "The United States made the same switch about sixteen months later.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 56,
+     "text": "So where, exactly, does your share go at 3:30?",
+     "spoken": "So where, exactly, does your share go at three thirty?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_vault",
+   "lines": [
+    {
+     "id": 57,
+     "text": "To a depository. India has two: NSDL and CDSL.",
+     "spoken": "To a depository. India has two: N S D L and C D S L.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "NSDL says it coined the word demat.",
+     "spoken": "N S D L says it coined the word demat.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 59,
+     "text": "Before depositories, shares were paper certificates.",
+     "spoken": "Before depositories, shares were paper certificates.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 60,
+     "text": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+     "spoken": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "In NSE's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+     "spoken": "In N S E's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 62,
+     "text": "Today, shares can be transferred only in demat form.",
+     "spoken": "Today, shares can be transferred only in demat form.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 63,
+     "text": "So who holds your share?",
+     "spoken": "So who holds your share?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 64,
+     "text": "The depository holds it in your demat account, in your name.",
+     "spoken": "The depository holds it in your demat account, in your name.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "You are the beneficial owner. Your app is a window onto that account.",
+     "spoken": "You are the beneficial owner. Your app is a window onto that account.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 66,
+     "text": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+     "spoken": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 67,
+     "text": "And you can check it yourself, in a statement from the depository called a CAS.",
+     "spoken": "And you can check it yourself, in a statement from the depository called a C A S.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 68,
+     "text": "It comes from the depository directly, so it shows what you really hold.",
+     "spoken": "It comes from the depository directly, so it shows what you really hold.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 69,
+     "text": "Just before the pandemic, India had about 4 crore demat accounts.",
+     "spoken": "Just before the pandemic, India had about four crore demat accounts.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 70,
+     "text": "By last November, it had 24.65 crore: six times as many.",
+     "spoken": "By last November, it had twenty-four point six five crore: six times as many.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "But accounts are not people: NSE counts about 14 crore unique investors.",
+     "spoken": "But accounts are not people: N S E counts about fourteen crore unique investors.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 72,
+     "text": "Now, the bill.",
+     "spoken": "Now, the bill.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_bill",
+   "lines": [
+    {
+     "id": 73,
+     "text": "Here is a contract note for our ₹10,000, bought and later sold at the same price, with zero brokerage.",
+     "spoken": "Here is a contract note for our ten thousand rupees, bought and later sold at the same price, with zero brokerage.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "Securities transaction tax: ₹10 on the buy, and ₹10 on the sell.",
+     "spoken": "Securities transaction tax: ten rupees on the buy, and ten on the sell.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 75,
+     "text": "Stamp duty: ₹1.50, on the buy only.",
+     "spoken": "Stamp duty: one rupee fifty, on the buy only.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 76,
+     "text": "Exchange and SEBI charges: 63 paise. GST: 11 paise.",
+     "spoken": "Exchange and Sebi charges: sixty-three paise. G S T: eleven paise.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 77,
+     "text": "And when you sell, a DP charge of ₹15.34.",
+     "spoken": "And when you sell, a D P charge of fifteen rupees thirty-four paise.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 78,
+     "text": "In all, about ₹38: under 0.4% of the trade.",
+     "spoken": "In all, about thirty-eight rupees: under zero point four percent of the trade.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 79,
+     "text": "And ₹20 of it, more than half, is one tax: STT.",
+     "spoken": "And twenty rupees of it, more than half, is one tax: S T T.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 80,
+     "text": "With brokerage of ₹20 or 0.1% per order, whichever is lower, the same round trip costs about ₹69.",
+     "spoken": "With brokerage of twenty rupees or zero point one percent per order, whichever is lower, the same round trip costs about sixty-nine rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 81,
+     "text": "On one trade, that is small.",
+     "spoken": "On one trade, that is small.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 82,
+     "text": "But the DP charge is flat: on a ₹1,000 sale, it would be 1.5%.",
+     "spoken": "But the D P charge is flat: on a one-thousand-rupee sale, it would be one and a half percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 83,
+     "text": "Four round trips a month on the same ₹10,000 would cost about ₹1,800 a year.",
+     "spoken": "Four round trips a month on the same ten thousand rupees would cost about eighteen hundred rupees a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 84,
+     "text": "Gains are taxed too: 20% within a year, and 12.5% after that, on gains above ₹1.25 lakh a year.",
+     "spoken": "Gains are taxed too: twenty percent within a year, and twelve and a half percent after that, on gains above one point two five lakh rupees a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 85,
+     "text": "So the system is fast, and it is cheap. But is it safe?",
+     "spoken": "So the system is fast, and it is cheap. But is it safe?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_guard",
+   "lines": [
+    {
+     "id": 86,
+     "text": "Remember the broker from the start of this film?",
+     "spoken": "Remember the broker from the start of this film?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 87,
+     "text": "In November that year, SEBI's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+     "spoken": "In November that year, Sebi's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 88,
+     "text": "about ₹2,300 crore of them, belonging to more than 95,000 clients,",
+     "spoken": "about two thousand three hundred crore rupees of them, belonging to more than ninety-five thousand clients,",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 89,
+     "text": "by misusing their powers of attorney, according to NSE's interim report.",
+     "spoken": "by misusing their powers of attorney, according to N S E's interim report.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 90,
+     "text": "By early December, nearly 83,000 of those clients had their securities back, PTI reported.",
+     "spoken": "By early December, nearly eighty-three thousand of those clients had their securities back, P T I reported.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 91,
+     "text": "In April 2023, SEBI's final order barred the broker and its promoter for seven years, and fined them ₹21 crore.",
+     "spoken": "In April twenty twenty-three, Sebi's final order barred the broker and its promoter for seven years, and fined them twenty-one crore rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 92,
+     "text": "The rules have changed since.",
+     "spoken": "The rules have changed since.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 93,
+     "text": "Shares you give as margin now stay in your own demat account, under a pledge.",
+     "spoken": "Shares you give as margin now stay in your own demat account, under a pledge.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 94,
+     "text": "Brokers may no longer keep client money overnight.",
+     "spoken": "Brokers may no longer keep client money overnight.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 95,
+     "text": "You can keep your money blocked in your own bank account until settlement, through UPI.",
+     "spoken": "You can keep your money blocked in your own bank account until settlement, through U P I.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 96,
+     "text": "And the shares you buy are now paid out directly to your demat account.",
+     "spoken": "And the shares you buy are now paid out directly to your demat account.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 97,
+     "text": "If a broker defaults, NSE's investor protection fund can pay up to ₹35 lakh per claim.",
+     "spoken": "If a broker defaults, N S E's investor protection fund can pay up to thirty-five lakh rupees per claim.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 98,
+     "text": "But neither fund covers market losses.",
+     "spoken": "But neither fund covers market losses.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 99,
+     "text": "The system guarantees that your trade settles, not that it makes money.",
+     "spoken": "The system guarantees that your trade settles, not that it makes money.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 100,
+     "text": "So: read your contract note.",
+     "spoken": "So: read your contract note.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 101,
+     "text": "Costs and taxes add up when you trade often.",
+     "spoken": "Costs and taxes add up when you trade often.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 102,
+     "text": "Check your holdings in the depository's statement, not only in your app.",
+     "spoken": "Check your holdings in the depository's statement, not only in your app.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 103,
+     "text": "Know whether you placed a limit order or a market order.",
+     "spoken": "Know whether you placed a limit order or a market order.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 104,
+     "text": "And past returns don't predict future ones. Nothing here is a recommendation.",
+     "spoken": "And past returns don't predict future ones. Nothing here is a recommendation.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 3.6
+    },
+    {
+     "id": 105,
+     "text": "7 to 14 days then. One business day now.",
+     "spoken": "Seven to fourteen days then. One business day now.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 106,
+     "text": "One tap, four institutions, and a share held in your name.",
+     "spoken": "One tap, four institutions, and a share held in your name.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": []
+}

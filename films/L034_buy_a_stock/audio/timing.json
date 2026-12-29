@@ -1,0 +1,962 @@
+{
+  "total_duration": 451.342,
+  "lead_in": 0.4,
+  "tail_out": 9.273,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_tap",
+      "caption": "In 2000, a share trade in India could take about 7 to 14 days to settle.",
+      "vo": "In two thousand, a share trade in India could take about seven to fourteen days to settle.",
+      "start": 0.4,
+      "end": 4.392,
+      "duration": 3.992
+    },
+    {
+      "id": 2,
+      "scene": "T01_tap",
+      "caption": "Today, the shares reach your demat account the next business day, by 3:30 in the afternoon.",
+      "vo": "Today, the shares reach your demat account the next business day, by three thirty in the afternoon.",
+      "start": 4.992,
+      "end": 9.308,
+      "duration": 4.316
+    },
+    {
+      "id": 3,
+      "scene": "T01_tap",
+      "caption": "It all starts with one tap in an app.",
+      "vo": "It all starts with one tap in an app.",
+      "start": 10.208,
+      "end": 12.231,
+      "duration": 2.023
+    },
+    {
+      "id": 4,
+      "scene": "T01_tap",
+      "caption": "But behind that tap, at least four institutions handle your trade:",
+      "vo": "But behind that tap, at least four institutions handle your trade:",
+      "start": 12.631,
+      "end": 15.686,
+      "duration": 3.055
+    },
+    {
+      "id": 5,
+      "scene": "T01_tap",
+      "caption": "a broker, an exchange, a clearing corporation and a depository.",
+      "vo": "a broker, an exchange, a clearing corporation and a depository.",
+      "start": 15.936,
+      "end": 19.317,
+      "duration": 3.381
+    },
+    {
+      "id": 6,
+      "scene": "T01_tap",
+      "caption": "This film follows one \u20b910,000 order through all of them.",
+      "vo": "This film follows one ten-thousand-rupee order through all of them.",
+      "start": 20.117,
+      "end": 23.406,
+      "duration": 3.289
+    },
+    {
+      "id": 7,
+      "scene": "T01_tap",
+      "caption": "Your app shows the share. But is your app holding it?",
+      "vo": "Your app shows the share. But is your app holding it?",
+      "start": 24.206,
+      "end": 26.941,
+      "duration": 2.734
+    },
+    {
+      "id": 8,
+      "scene": "T01_tap",
+      "caption": "Even with zero brokerage, buying and later selling it costs about \u20b938.",
+      "vo": "Even with zero brokerage, buying and later selling it costs about thirty-eight rupees.",
+      "start": 27.741,
+      "end": 32.068,
+      "duration": 4.327
+    },
+    {
+      "id": 9,
+      "scene": "T01_tap",
+      "caption": "More than half of that is one tax.",
+      "vo": "More than half of that is one tax.",
+      "start": 32.418,
+      "end": 34.407,
+      "duration": 1.989
+    },
+    {
+      "id": 10,
+      "scene": "T01_tap",
+      "caption": "And in 2019, a SEBI order said one broker had moved clients' shares into an undisclosed account.",
+      "vo": "And in twenty nineteen, a Sebi order said one broker had moved clients' shares into an undisclosed account.",
+      "start": 35.207,
+      "end": 40.711,
+      "duration": 5.504
+    },
+    {
+      "id": 11,
+      "scene": "T01_tap",
+      "caption": "What stops that from happening now?",
+      "vo": "What stops that from happening now?",
+      "start": 41.061,
+      "end": 42.593,
+      "duration": 1.532
+    },
+    {
+      "id": 12,
+      "scene": "T01_tap",
+      "caption": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+      "vo": "Six stops: the tap, the book, the middle, the vault, the bill and the guard rails.",
+      "start": 43.493,
+      "end": 47.867,
+      "duration": 4.374
+    },
+    {
+      "id": 13,
+      "scene": "T01_tap",
+      "caption": "Say it is a Monday, a little before 9 in the morning.",
+      "vo": "Say it is a Monday, a little before nine in the morning.",
+      "start": 49.067,
+      "end": 51.919,
+      "duration": 2.852
+    },
+    {
+      "id": 14,
+      "scene": "T01_tap",
+      "caption": "You open your broker's app to buy shares worth \u20b910,000.",
+      "vo": "You open your broker's app to buy shares worth ten thousand rupees.",
+      "start": 52.319,
+      "end": 55.188,
+      "duration": 2.869
+    },
+    {
+      "id": 15,
+      "scene": "T01_tap",
+      "caption": "That app is your stockbroker: a firm registered with SEBI, the market regulator.",
+      "vo": "That app is your stockbroker: a firm registered with Sebi, the market regulator.",
+      "start": 55.638,
+      "end": 59.557,
+      "duration": 3.918
+    },
+    {
+      "id": 16,
+      "scene": "T01_tap",
+      "caption": "Since shares went electronic, you can buy as few as one.",
+      "vo": "Since shares went electronic, you can buy as few as one.",
+      "start": 60.157,
+      "end": 62.857,
+      "duration": 2.7
+    },
+    {
+      "id": 17,
+      "scene": "T01_tap",
+      "caption": "Then you pick an order type. A limit order lets you set your price.",
+      "vo": "Then you pick an order type. A limit order lets you set your price.",
+      "start": 63.457,
+      "end": 66.406,
+      "duration": 2.949
+    },
+    {
+      "id": 18,
+      "scene": "T01_tap",
+      "caption": "A market order takes the best price available at that moment.",
+      "vo": "A market order takes the best price available at that moment.",
+      "start": 66.756,
+      "end": 69.403,
+      "duration": 2.648
+    },
+    {
+      "id": 19,
+      "scene": "T01_tap",
+      "caption": "From 9 to 9:15, a pre-open session collects orders and finds one opening price.",
+      "vo": "From nine to nine fifteen, a pre-open session collects orders and finds one opening price.",
+      "start": 70.003,
+      "end": 74.328,
+      "duration": 4.325
+    },
+    {
+      "id": 20,
+      "scene": "T01_tap",
+      "caption": "Then the normal market runs from 9:15 to 3:30.",
+      "vo": "Then the normal market runs from nine fifteen to three thirty.",
+      "start": 74.728,
+      "end": 77.567,
+      "duration": 2.839
+    },
+    {
+      "id": 21,
+      "scene": "T01_tap",
+      "caption": "You tap buy, and your broker sends the order on to an exchange: here, NSE.",
+      "vo": "You tap buy, and your broker sends the order on to an exchange: here, N S E.",
+      "start": 78.167,
+      "end": 82.133,
+      "duration": 3.966
+    },
+    {
+      "id": 22,
+      "scene": "T01_tap",
+      "caption": "It was not always a screen.",
+      "vo": "It was not always a screen.",
+      "start": 82.833,
+      "end": 84.073,
+      "duration": 1.239
+    },
+    {
+      "id": 23,
+      "scene": "T01_tap",
+      "caption": "Before NSE began screen trading in 1994, India's exchanges traded by open outcry,",
+      "vo": "Before N S E began screen trading in nineteen ninety-four, India's exchanges traded by open outcry,",
+      "start": 84.423,
+      "end": 89.591,
+      "duration": 5.168
+    },
+    {
+      "id": 24,
+      "scene": "T01_tap",
+      "caption": "with no computers to match or record the trades as they happened.",
+      "vo": "with no computers to match or record the trades as they happened.",
+      "start": 89.841,
+      "end": 92.694,
+      "duration": 2.853
+    },
+    {
+      "id": 25,
+      "scene": "T01_tap",
+      "caption": "Today, your order becomes one line in a very long book.",
+      "vo": "Today, your order becomes one line in a very long book.",
+      "start": 93.394,
+      "end": 96.665,
+      "duration": 3.271
+    },
+    {
+      "id": 26,
+      "scene": "T02_book",
+      "caption": "At NSE, a system called NEAT plus numbers and time-stamps every order as it arrives.",
+      "vo": "At N S E, a system called neat plus numbers and time-stamps every order as it arrives.",
+      "start": 99.465,
+      "end": 104.427,
+      "duration": 4.962
+    },
+    {
+      "id": 27,
+      "scene": "T02_book",
+      "caption": "Buy orders line up on one side, sell orders on the other.",
+      "vo": "Buy orders line up on one side, sell orders on the other.",
+      "start": 104.877,
+      "end": 107.547,
+      "duration": 2.669
+    },
+    {
+      "id": 28,
+      "scene": "T02_book",
+      "caption": "The best price goes first. At the same price, the earlier order goes first.",
+      "vo": "The best price goes first. At the same price, the earlier order goes first.",
+      "start": 107.947,
+      "end": 111.579,
+      "duration": 3.632
+    },
+    {
+      "id": 29,
+      "scene": "T02_book",
+      "caption": "Then the best buy order is matched with the best sell order.",
+      "vo": "Then the best buy order is matched with the best sell order.",
+      "start": 111.979,
+      "end": 114.74,
+      "duration": 2.761
+    },
+    {
+      "id": 30,
+      "scene": "T02_book",
+      "caption": "If your limit price is too low, your order simply waits in the book.",
+      "vo": "If your limit price is too low, your order simply waits in the book.",
+      "start": 115.19,
+      "end": 118.55,
+      "duration": 3.36
+    },
+    {
+      "id": 31,
+      "scene": "T02_book",
+      "caption": "And the book is anonymous: buyer and seller never learn each other's names.",
+      "vo": "And the book is anonymous: buyer and seller never learn each other's names.",
+      "start": 119.0,
+      "end": 122.676,
+      "duration": 3.676
+    },
+    {
+      "id": 32,
+      "scene": "T02_book",
+      "caption": "Last November, NSE's cash market averaged about 4 crore trades a day,",
+      "vo": "Last November, N S E's cash market averaged about four crore trades a day,",
+      "start": 123.476,
+      "end": 127.517,
+      "duration": 4.041
+    },
+    {
+      "id": 33,
+      "scene": "T02_book",
+      "caption": "worth about \u20b91.28 lakh crore a day.",
+      "vo": "worth about one point two eight lakh crore rupees a day.",
+      "start": 127.767,
+      "end": 130.418,
+      "duration": 2.65
+    },
+    {
+      "id": 34,
+      "scene": "T02_book",
+      "caption": "That is about 1,800 trades every second, on average.",
+      "vo": "That is about eighteen hundred trades every second, on average.",
+      "start": 130.868,
+      "end": 134.086,
+      "duration": 3.218
+    },
+    {
+      "id": 35,
+      "scene": "T02_book",
+      "caption": "Our \u20b910,000 is about a third of the average trade.",
+      "vo": "Our ten thousand rupees is about a third of the average trade.",
+      "start": 134.536,
+      "end": 137.782,
+      "duration": 3.246
+    },
+    {
+      "id": 36,
+      "scene": "T02_book",
+      "caption": "As BSE tells its own story, it began with brokers meeting under a banyan tree in the mid-1800s.",
+      "vo": "As B S E tells its own story, it began with brokers meeting under a banyan tree in the mid eighteen hundreds.",
+      "start": 138.582,
+      "end": 144.156,
+      "duration": 5.575
+    },
+    {
+      "id": 37,
+      "scene": "T02_book",
+      "caption": "In 1875, they formed an association.",
+      "vo": "In eighteen seventy-five, they formed an association.",
+      "start": 144.556,
+      "end": 146.968,
+      "duration": 2.411
+    },
+    {
+      "id": 38,
+      "scene": "T02_book",
+      "caption": "And in 1995, BSE launched its own on-line trading system.",
+      "vo": "And in nineteen ninety-five, B S E launched its own on-line trading system.",
+      "start": 147.368,
+      "end": 151.476,
+      "duration": 4.108
+    },
+    {
+      "id": 39,
+      "scene": "T02_book",
+      "caption": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+      "vo": "Back to your order: it is matched. But you have not paid yet, and the seller has not delivered.",
+      "start": 152.276,
+      "end": 156.661,
+      "duration": 4.385
+    },
+    {
+      "id": 40,
+      "scene": "T03_middle",
+      "caption": "That happens through a clearing corporation. For NSE trades, it is NSE Clearing.",
+      "vo": "That happens through a clearing corporation. For N S E trades, it is N S E Clearing.",
+      "start": 159.461,
+      "end": 164.292,
+      "duration": 4.831
+    },
+    {
+      "id": 41,
+      "scene": "T03_middle",
+      "caption": "It becomes the buyer to every seller, and the seller to every buyer.",
+      "vo": "It becomes the buyer to every seller, and the seller to every buyer.",
+      "start": 164.742,
+      "end": 167.601,
+      "duration": 2.859
+    },
+    {
+      "id": 42,
+      "scene": "T03_middle",
+      "caption": "If one side goes under, it steps in and completes the settlement.",
+      "vo": "If one side goes under, it steps in and completes the settlement.",
+      "start": 168.051,
+      "end": 170.883,
+      "duration": 2.832
+    },
+    {
+      "id": 43,
+      "scene": "T03_middle",
+      "caption": "Behind that promise sits a guarantee fund of over \u20b913,700 crore, as of last November.",
+      "vo": "Behind that promise sits a guarantee fund of over thirteen thousand seven hundred crore rupees, as of last November.",
+      "start": 171.383,
+      "end": 177.104,
+      "duration": 5.721
+    },
+    {
+      "id": 44,
+      "scene": "T03_middle",
+      "caption": "But it protects the trade, not the price.",
+      "vo": "But it protects the trade, not the price.",
+      "start": 177.604,
+      "end": 179.81,
+      "duration": 2.205
+    },
+    {
+      "id": 45,
+      "scene": "T03_middle",
+      "caption": "If the share price falls, the fund does not cover your loss.",
+      "vo": "If the share price falls, the fund does not cover your loss.",
+      "start": 180.16,
+      "end": 183.184,
+      "duration": 3.024
+    },
+    {
+      "id": 46,
+      "scene": "T03_middle",
+      "caption": "Now the clock runs overnight.",
+      "vo": "Now the clock runs overnight.",
+      "start": 183.984,
+      "end": 185.469,
+      "duration": 1.485
+    },
+    {
+      "id": 47,
+      "scene": "T03_middle",
+      "caption": "By 9 that night, the brokers get their provisional obligations: who owes what.",
+      "vo": "By nine that night, the brokers get their provisional obligations: who owes what.",
+      "start": 185.869,
+      "end": 189.79,
+      "duration": 3.921
+    },
+    {
+      "id": 48,
+      "scene": "T03_middle",
+      "caption": "By 9 on Tuesday morning, they are final.",
+      "vo": "By nine on Tuesday morning, they are final.",
+      "start": 190.19,
+      "end": 192.341,
+      "duration": 2.151
+    },
+    {
+      "id": 49,
+      "scene": "T03_middle",
+      "caption": "By 10:30, the seller's shares must be in.",
+      "vo": "By ten thirty, the seller's shares must be in.",
+      "start": 192.691,
+      "end": 194.941,
+      "duration": 2.251
+    },
+    {
+      "id": 50,
+      "scene": "T03_middle",
+      "caption": "And by 3:30 that afternoon, the shares are paid out, straight to your demat account.",
+      "vo": "And by three thirty that afternoon, the shares are paid out, straight to your demat account.",
+      "start": 195.291,
+      "end": 199.001,
+      "duration": 3.71
+    },
+    {
+      "id": 51,
+      "scene": "T03_middle",
+      "caption": "That is T+1: the trade day, plus one business day.",
+      "vo": "That is T plus one: the trade day, plus one business day.",
+      "start": 199.601,
+      "end": 203.183,
+      "duration": 3.582
+    },
+    {
+      "id": 52,
+      "scene": "T03_middle",
+      "caption": "India moved to rolling T+5 in 2001, T+3 in 2002 and T+2 in 2003.",
+      "vo": "India moved to rolling T plus five in two thousand one, T plus three in two thousand two, and T plus two in two thousand three.",
+      "start": 203.983,
+      "end": 210.45,
+      "duration": 6.467
+    },
+    {
+      "id": 53,
+      "scene": "T03_middle",
+      "caption": "It then stayed on T+2 for twenty years.",
+      "vo": "It then stayed on T plus two for twenty years.",
+      "start": 210.85,
+      "end": 213.558,
+      "duration": 2.708
+    },
+    {
+      "id": 54,
+      "scene": "T03_middle",
+      "caption": "Step by step, it completed the move to T+1 on 27 January 2023.",
+      "vo": "Step by step, it completed the move to T plus one on the twenty-seventh of January, twenty twenty-three.",
+      "start": 213.958,
+      "end": 218.867,
+      "duration": 4.909
+    },
+    {
+      "id": 55,
+      "scene": "T03_middle",
+      "caption": "The United States made the same switch about sixteen months later.",
+      "vo": "The United States made the same switch about sixteen months later.",
+      "start": 219.317,
+      "end": 222.109,
+      "duration": 2.792
+    },
+    {
+      "id": 56,
+      "scene": "T03_middle",
+      "caption": "So where, exactly, does your share go at 3:30?",
+      "vo": "So where, exactly, does your share go at three thirty?",
+      "start": 222.909,
+      "end": 225.59,
+      "duration": 2.68
+    },
+    {
+      "id": 57,
+      "scene": "T04_vault",
+      "caption": "To a depository. India has two: NSDL and CDSL.",
+      "vo": "To a depository. India has two: N S D L and C D S L.",
+      "start": 228.39,
+      "end": 233.889,
+      "duration": 5.499
+    },
+    {
+      "id": 58,
+      "scene": "T04_vault",
+      "caption": "NSDL says it coined the word demat.",
+      "vo": "N S D L says it coined the word demat.",
+      "start": 234.339,
+      "end": 236.581,
+      "duration": 2.242
+    },
+    {
+      "id": 59,
+      "scene": "T04_vault",
+      "caption": "Before depositories, shares were paper certificates.",
+      "vo": "Before depositories, shares were paper certificates.",
+      "start": 237.181,
+      "end": 239.886,
+      "duration": 2.705
+    },
+    {
+      "id": 60,
+      "scene": "T04_vault",
+      "caption": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+      "vo": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
+      "start": 240.286,
+      "end": 244.816,
+      "duration": 4.531
+    },
+    {
+      "id": 61,
+      "scene": "T04_vault",
+      "caption": "In NSE's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+      "vo": "In N S E's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
+      "start": 245.216,
+      "end": 250.593,
+      "duration": 5.377
+    },
+    {
+      "id": 62,
+      "scene": "T04_vault",
+      "caption": "Today, shares can be transferred only in demat form.",
+      "vo": "Today, shares can be transferred only in demat form.",
+      "start": 251.293,
+      "end": 253.766,
+      "duration": 2.473
+    },
+    {
+      "id": 63,
+      "scene": "T04_vault",
+      "caption": "So who holds your share?",
+      "vo": "So who holds your share?",
+      "start": 254.366,
+      "end": 255.664,
+      "duration": 1.298
+    },
+    {
+      "id": 64,
+      "scene": "T04_vault",
+      "caption": "The depository holds it in your demat account, in your name.",
+      "vo": "The depository holds it in your demat account, in your name.",
+      "start": 256.164,
+      "end": 259.057,
+      "duration": 2.893
+    },
+    {
+      "id": 65,
+      "scene": "T04_vault",
+      "caption": "You are the beneficial owner. Your app is a window onto that account.",
+      "vo": "You are the beneficial owner. Your app is a window onto that account.",
+      "start": 259.457,
+      "end": 263.033,
+      "duration": 3.576
+    },
+    {
+      "id": 66,
+      "scene": "T04_vault",
+      "caption": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+      "vo": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
+      "start": 263.533,
+      "end": 267.922,
+      "duration": 4.389
+    },
+    {
+      "id": 67,
+      "scene": "T04_vault",
+      "caption": "And you can check it yourself, in a statement from the depository called a CAS.",
+      "vo": "And you can check it yourself, in a statement from the depository called a C A S.",
+      "start": 268.422,
+      "end": 272.334,
+      "duration": 3.912
+    },
+    {
+      "id": 68,
+      "scene": "T04_vault",
+      "caption": "It comes from the depository directly, so it shows what you really hold.",
+      "vo": "It comes from the depository directly, so it shows what you really hold.",
+      "start": 272.684,
+      "end": 275.915,
+      "duration": 3.23
+    },
+    {
+      "id": 69,
+      "scene": "T04_vault",
+      "caption": "Just before the pandemic, India had about 4 crore demat accounts.",
+      "vo": "Just before the pandemic, India had about four crore demat accounts.",
+      "start": 276.615,
+      "end": 279.974,
+      "duration": 3.359
+    },
+    {
+      "id": 70,
+      "scene": "T04_vault",
+      "caption": "By last November, it had 24.65 crore: six times as many.",
+      "vo": "By last November, it had twenty-four point six five crore: six times as many.",
+      "start": 280.324,
+      "end": 284.339,
+      "duration": 4.015
+    },
+    {
+      "id": 71,
+      "scene": "T04_vault",
+      "caption": "But accounts are not people: NSE counts about 14 crore unique investors.",
+      "vo": "But accounts are not people: N S E counts about fourteen crore unique investors.",
+      "start": 284.739,
+      "end": 288.422,
+      "duration": 3.682
+    },
+    {
+      "id": 72,
+      "scene": "T04_vault",
+      "caption": "Now, the bill.",
+      "vo": "Now, the bill.",
+      "start": 289.122,
+      "end": 290.054,
+      "duration": 0.932
+    },
+    {
+      "id": 73,
+      "scene": "T05_bill",
+      "caption": "Here is a contract note for our \u20b910,000, bought and later sold at the same price, with zero brokerage.",
+      "vo": "Here is a contract note for our ten thousand rupees, bought and later sold at the same price, with zero brokerage.",
+      "start": 292.854,
+      "end": 298.325,
+      "duration": 5.471
+    },
+    {
+      "id": 74,
+      "scene": "T05_bill",
+      "caption": "Securities transaction tax: \u20b910 on the buy, and \u20b910 on the sell.",
+      "vo": "Securities transaction tax: ten rupees on the buy, and ten on the sell.",
+      "start": 298.825,
+      "end": 302.439,
+      "duration": 3.614
+    },
+    {
+      "id": 75,
+      "scene": "T05_bill",
+      "caption": "Stamp duty: \u20b91.50, on the buy only.",
+      "vo": "Stamp duty: one rupee fifty, on the buy only.",
+      "start": 302.839,
+      "end": 305.33,
+      "duration": 2.491
+    },
+    {
+      "id": 76,
+      "scene": "T05_bill",
+      "caption": "Exchange and SEBI charges: 63 paise. GST: 11 paise.",
+      "vo": "Exchange and Sebi charges: sixty-three paise. G S T: eleven paise.",
+      "start": 305.68,
+      "end": 310.048,
+      "duration": 4.368
+    },
+    {
+      "id": 77,
+      "scene": "T05_bill",
+      "caption": "And when you sell, a DP charge of \u20b915.34.",
+      "vo": "And when you sell, a D P charge of fifteen rupees thirty-four paise.",
+      "start": 310.448,
+      "end": 314.671,
+      "duration": 4.223
+    },
+    {
+      "id": 78,
+      "scene": "T05_bill",
+      "caption": "In all, about \u20b938: under 0.4% of the trade.",
+      "vo": "In all, about thirty-eight rupees: under zero point four percent of the trade.",
+      "start": 315.271,
+      "end": 319.089,
+      "duration": 3.818
+    },
+    {
+      "id": 79,
+      "scene": "T05_bill",
+      "caption": "And \u20b920 of it, more than half, is one tax: STT.",
+      "vo": "And twenty rupees of it, more than half, is one tax: S T T.",
+      "start": 319.489,
+      "end": 322.769,
+      "duration": 3.28
+    },
+    {
+      "id": 80,
+      "scene": "T05_bill",
+      "caption": "With brokerage of \u20b920 or 0.1% per order, whichever is lower, the same round trip costs about \u20b969.",
+      "vo": "With brokerage of twenty rupees or zero point one percent per order, whichever is lower, the same round trip costs about sixty-nine rupees.",
+      "start": 323.569,
+      "end": 330.569,
+      "duration": 7.0
+    },
+    {
+      "id": 81,
+      "scene": "T05_bill",
+      "caption": "On one trade, that is small.",
+      "vo": "On one trade, that is small.",
+      "start": 331.169,
+      "end": 333.006,
+      "duration": 1.837
+    },
+    {
+      "id": 82,
+      "scene": "T05_bill",
+      "caption": "But the DP charge is flat: on a \u20b91,000 sale, it would be 1.5%.",
+      "vo": "But the D P charge is flat: on a one-thousand-rupee sale, it would be one and a half percent.",
+      "start": 333.356,
+      "end": 338.255,
+      "duration": 4.899
+    },
+    {
+      "id": 83,
+      "scene": "T05_bill",
+      "caption": "Four round trips a month on the same \u20b910,000 would cost about \u20b91,800 a year.",
+      "vo": "Four round trips a month on the same ten thousand rupees would cost about eighteen hundred rupees a year.",
+      "start": 338.755,
+      "end": 343.944,
+      "duration": 5.189
+    },
+    {
+      "id": 84,
+      "scene": "T05_bill",
+      "caption": "Gains are taxed too: 20% within a year, and 12.5% after that, on gains above \u20b91.25 lakh a year.",
+      "vo": "Gains are taxed too: twenty percent within a year, and twelve and a half percent after that, on gains above one point two five lakh rupees a year.",
+      "start": 344.444,
+      "end": 351.495,
+      "duration": 7.051
+    },
+    {
+      "id": 85,
+      "scene": "T05_bill",
+      "caption": "So the system is fast, and it is cheap. But is it safe?",
+      "vo": "So the system is fast, and it is cheap. But is it safe?",
+      "start": 352.195,
+      "end": 355.832,
+      "duration": 3.637
+    },
+    {
+      "id": 86,
+      "scene": "T06_guard",
+      "caption": "Remember the broker from the start of this film?",
+      "vo": "Remember the broker from the start of this film?",
+      "start": 358.632,
+      "end": 360.469,
+      "duration": 1.837
+    },
+    {
+      "id": 87,
+      "scene": "T06_guard",
+      "caption": "In November that year, SEBI's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+      "vo": "In November that year, Sebi's interim order said Karvy Stock Broking had moved clients' securities into an undisclosed account:",
+      "start": 360.919,
+      "end": 366.483,
+      "duration": 5.564
+    },
+    {
+      "id": 88,
+      "scene": "T06_guard",
+      "caption": "about \u20b92,300 crore of them, belonging to more than 95,000 clients,",
+      "vo": "about two thousand three hundred crore rupees of them, belonging to more than ninety-five thousand clients,",
+      "start": 366.733,
+      "end": 372.153,
+      "duration": 5.42
+    },
+    {
+      "id": 89,
+      "scene": "T06_guard",
+      "caption": "by misusing their powers of attorney, according to NSE's interim report.",
+      "vo": "by misusing their powers of attorney, according to N S E's interim report.",
+      "start": 372.403,
+      "end": 376.335,
+      "duration": 3.932
+    },
+    {
+      "id": 90,
+      "scene": "T06_guard",
+      "caption": "By early December, nearly 83,000 of those clients had their securities back, PTI reported.",
+      "vo": "By early December, nearly eighty-three thousand of those clients had their securities back, P T I reported.",
+      "start": 376.935,
+      "end": 381.643,
+      "duration": 4.707
+    },
+    {
+      "id": 91,
+      "scene": "T06_guard",
+      "caption": "In April 2023, SEBI's final order barred the broker and its promoter for seven years, and fined them \u20b921 crore.",
+      "vo": "In April twenty twenty-three, Sebi's final order barred the broker and its promoter for seven years, and fined them twenty-one crore rupees.",
+      "start": 382.143,
+      "end": 388.873,
+      "duration": 6.731
+    },
+    {
+      "id": 92,
+      "scene": "T06_guard",
+      "caption": "The rules have changed since.",
+      "vo": "The rules have changed since.",
+      "start": 389.673,
+      "end": 391.299,
+      "duration": 1.626
+    },
+    {
+      "id": 93,
+      "scene": "T06_guard",
+      "caption": "Shares you give as margin now stay in your own demat account, under a pledge.",
+      "vo": "Shares you give as margin now stay in your own demat account, under a pledge.",
+      "start": 391.699,
+      "end": 395.223,
+      "duration": 3.524
+    },
+    {
+      "id": 94,
+      "scene": "T06_guard",
+      "caption": "Brokers may no longer keep client money overnight.",
+      "vo": "Brokers may no longer keep client money overnight.",
+      "start": 395.573,
+      "end": 397.937,
+      "duration": 2.363
+    },
+    {
+      "id": 95,
+      "scene": "T06_guard",
+      "caption": "You can keep your money blocked in your own bank account until settlement, through UPI.",
+      "vo": "You can keep your money blocked in your own bank account until settlement, through U P I.",
+      "start": 398.287,
+      "end": 402.066,
+      "duration": 3.779
+    },
+    {
+      "id": 96,
+      "scene": "T06_guard",
+      "caption": "And the shares you buy are now paid out directly to your demat account.",
+      "vo": "And the shares you buy are now paid out directly to your demat account.",
+      "start": 402.416,
+      "end": 405.443,
+      "duration": 3.027
+    },
+    {
+      "id": 97,
+      "scene": "T06_guard",
+      "caption": "If a broker defaults, NSE's investor protection fund can pay up to \u20b935 lakh per claim.",
+      "vo": "If a broker defaults, N S E's investor protection fund can pay up to thirty-five lakh rupees per claim.",
+      "start": 406.043,
+      "end": 410.894,
+      "duration": 4.852
+    },
+    {
+      "id": 98,
+      "scene": "T06_guard",
+      "caption": "But neither fund covers market losses.",
+      "vo": "But neither fund covers market losses.",
+      "start": 411.244,
+      "end": 412.953,
+      "duration": 1.709
+    },
+    {
+      "id": 99,
+      "scene": "T06_guard",
+      "caption": "The system guarantees that your trade settles, not that it makes money.",
+      "vo": "The system guarantees that your trade settles, not that it makes money.",
+      "start": 413.303,
+      "end": 416.269,
+      "duration": 2.966
+    },
+    {
+      "id": 100,
+      "scene": "T06_guard",
+      "caption": "So: read your contract note.",
+      "vo": "So: read your contract note.",
+      "start": 417.169,
+      "end": 418.668,
+      "duration": 1.499
+    },
+    {
+      "id": 101,
+      "scene": "T06_guard",
+      "caption": "Costs and taxes add up when you trade often.",
+      "vo": "Costs and taxes add up when you trade often.",
+      "start": 419.068,
+      "end": 421.782,
+      "duration": 2.714
+    },
+    {
+      "id": 102,
+      "scene": "T06_guard",
+      "caption": "Check your holdings in the depository's statement, not only in your app.",
+      "vo": "Check your holdings in the depository's statement, not only in your app.",
+      "start": 422.182,
+      "end": 425.275,
+      "duration": 3.094
+    },
+    {
+      "id": 103,
+      "scene": "T06_guard",
+      "caption": "Know whether you placed a limit order or a market order.",
+      "vo": "Know whether you placed a limit order or a market order.",
+      "start": 425.675,
+      "end": 428.03,
+      "duration": 2.355
+    },
+    {
+      "id": 104,
+      "scene": "T06_guard",
+      "caption": "And past returns don't predict future ones. Nothing here is a recommendation.",
+      "vo": "And past returns don't predict future ones. Nothing here is a recommendation.",
+      "start": 428.43,
+      "end": 432.142,
+      "duration": 3.712
+    },
+    {
+      "id": 105,
+      "scene": "T06_guard",
+      "caption": "7 to 14 days then. One business day now.",
+      "vo": "Seven to fourteen days then. One business day now.",
+      "start": 435.742,
+      "end": 438.557,
+      "duration": 2.815
+    },
+    {
+      "id": 106,
+      "scene": "T06_guard",
+      "caption": "One tap, four institutions, and a share held in your name.",
+      "vo": "One tap, four institutions, and a share held in your name.",
+      "start": 439.057,
+      "end": 442.069,
+      "duration": 3.012
+    }
+  ]
+}

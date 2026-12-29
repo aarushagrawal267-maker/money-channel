@@ -1,0 +1,485 @@
+# L034_buy_a_stock: build state (read this first, then LAYOUT.md)
+
+STATE: STAGE 1 DONE (29 Dec 2026)
+
+**Stage 1 is done: facts, script, the voice (FINAL, frozen), metadata, photos, the look and layout, the scaffold and
+chapter 1 (built, probed, checked, drafted).** Chapters II-VI and the finale are placeholders (the camera visits their
+stations over a TO BUILD line, the courier hops with it), so the film builds and probes end to end. Nothing is uploaded,
+scheduled, committed or pushed.
+
+Long cinematic film, 1920x1080, **7:31.3 (451.342 s)**, 106 lines, **1,370 spoken words**, 6 takes (= the 6
+chapters; lines 105-106, the finale, are inside take 6). **"What Happens When You Buy a Share in India? Who Holds It?"**
+(57 characters: the researcher's TITLE_IDEA, kept). Airs **Fri 22 Jan 2027, 23:30 IST** (= 2027-01-22T18:00:00Z). A NEW
+topic (planned as L008_stock_market, "What Actually Happens When You Buy a Stock", never made), pillar **markets**,
+currency INR (lakh / crore), India audience first. Facts ONLY from the verified research of 29 Dec 2026
+(`pipeline/specs/L034_buy_a_stock_research.py`, `pipeline/specs/L034_buy_a_stock_sources.md`): no new research. Related
+films (looks NOT reused; this one goes deeper into the plumbing): Shorts 151 (Sensex), 097 (market cap), 113 (splits),
+164 (Bessembinder), 169 (SEBI F&O), 100 (buying a share, US: its Apple slice and US path are NOT reused), 091 (zero
+brokerage), long L020 (index funds). Built in 4 stages by separate agents: stage 1 (this) facts, script, voice, metadata,
+photos, the look, layout, scaffold and chapter 1; stage 2 chapters II-III; stage 3 chapters IV-V; stage 4 chapter VI,
+the finale, continuity, sound, the full render, thumbnail and pipeline files.
+
+## CARE RULES (every stage, every frame; from the research file's CARE section and the brief)
+
+- **Brokers and apps**: none named, shown or implied better or worse; no logos, no branded app screens. Drawn phones and
+  apps are GENERIC (`items.Phone`: a plain order ticket; labelled A GENERIC APP · NO REAL BROKER). Never "cheapest",
+  "best", "avoid". Zero brokerage is not zero cost; a fee is not a scandal. The tariffs are SCENARIO A (zero delivery
+  brokerage) and SCENARIO B (₹20 or 0.1% per order, whichever is lower, min ₹5), AS PUBLISHED BY LARGE BROKERS (29 Dec
+  2026); the brokers are named only in the sources file.
+- **NSE, BSE, NSE Clearing, BSE Clearing (ICCL), NSDL, CDSL and SEBI in plain type only**: no logo drawn as artwork.
+  Credited photos showing signage (the BSE tower, P01) are fine. A share is drawn as a GENERIC entry / block / tier, never
+  a real company's certificate or ticker.
+- **Karvy** only as SEBI found and ordered, attributed and dated, in SEBI's words ("misuse", "unauthorisedly transferred",
+  "undisclosed account", "per NSE's interim report"); no promoter name; no mockery; no "fraud". Then what changed (margin
+  pledge 1 Aug 2020, no client money with brokers overnight 1 Jul 2023, UPI block 1 Jan 2024, direct payout to your demat
+  11 Nov 2024: `F.REFORMS_S`) and what still matters (check your CAS). Never imply brokers in general misuse money.
+- **No advice**: no security, broker or app recommended; the ₹10,000 trade and the "four round trips a month" are
+  ARITHMETIC ILLUSTRATIONS (`F.ILLUSTRATION`); capital-gains tax in ONE dated line (`F.SRC_BUDGET`), no tax advice. On
+  screen: `F.NOT_ADVICE` / `F.DISCLAIMER` (the legend plate already carries it; VI and the finale must show it).
+- **Settlement safety is not investment safety**: said plainly where the clearing corporation and the guarantee fund
+  appear (lines 43-45) and with the IPF (lines 97-99: a defaulting broker, not market losses).
+- **Ownership wording exactly** (SEBI FAQ): "you are the beneficial owner; the depository holds the shares in your demat
+  account, in your name" (lines 64-65). Never "the company knows your name" or "the broker never touches your shares".
+  "Since November 2024, bought shares are paid out directly to your demat account" (line 96).
+- **Numbers with dates**: every count (demat accounts, investors, trades, SGF) carries its date on screen. Accounts are
+  not people (24.65 crore accounts vs 14 crore unique NSE investors: line 71).
+- **No politics**: no ministers, parties or credit to governments; budgets only as UNION BUDGET · 23 JUL 2024.
+
+## Honesty rules (every chapter)
+
+- Every rate and rule carries its effective date (STT 0.1% each side on delivery, unchanged from 1 Apr 2026; NSE ₹306.99
+  + 0.01 = ₹307 per crore each side from 1 Mar 2026; SEBI ₹10 per crore; stamp 0.015% on the BUY only from 1 Jul 2020;
+  GST 18% on brokerage + exchange + SEBI charges; the DP charge on a SELL). The contract note is labelled AN EXAMPLE ·
+  RATES AS OF 29 DEC 2026 (`F.SRC_RATES`).
+- **Never "first" on T+1**: Bloomberg (24 Jan 2023) "the second market after China" (`F.BBG_S`, screen only). The US
+  moved on 28 May 2024, about 16 months after India (line 55).
+- The 2000 figure is ABOUT 7–14 DAYS in **CALENDAR** days (account period, NSE's ISMR 2000); T+n counts business days:
+  1A says so; 3E must too. Paper transfers took "much longer than the two months stipulated in the statutes".
+- **No matching speed** (no "microseconds"), no order count per day (trades only). Optional T+0: "optional" only.
+- All ₹ multiples are NOMINAL (`F.NOMINAL`). No US$ conversions in the film (not needed).
+- BSE's banyan tree "in the mid-1800s" only "as BSE tells it" (line 36); BOLT 14 Mar 1995. P03 (a New York floor) only as
+  A TRADING FLOOR, NEW YORK · NOT INDIA.
+- Quotes only exactly as facts.py gives them (`F.OUTCRY_QUOTE` = `OPEN_OUTCRY_QUOTE`, `F.PAPER_QUOTE`,
+  `NSDL_PAPER_QUOTE`), on a printed RECREATION page; a phrase the voice reads is not also typed as a label.
+- **Chronology lint** (make_beats reads any 4-digit 1000-2099 number in a line's `text` as a year): after take 1 the
+  years in `text` are 1875, 1995, 2001, 2002, 2003, 2023, 2023 (line 91). Years that would step back are ON SCREEN ONLY
+  (NSDL 1996, CDSL 1999, demat-only 2019, Mar 2020, Karvy 2019, the reforms 2020-2024); the voice says "just before the
+  pandemic", "last November", "in November that year". A typed label never puts a year in `text`.
+
+## The look (details in LAYOUT.md)
+
+**THE RELAY.** One ₹10,000 order handed on like a Mumbai tiffin carrier: a polished KOTA-STONE floor (blue-green-grey
+limestone slabs) seen from straight above in warm morning sun (shadows right and down, slow leaf shade drifting); ONE
+woven JUTE RUNNER laid in six rows (one per chapter; rows go DOWN; odd rows run right, even rows left), folded down at
+the row ends with mitred folds; the stations are BRUSHED-STEEL TRAYS on the runner (3900 x 1800, rolled rims) with
+their codes chalked on the stone; PLYWOOD BOARDS at the row ends (J: numeral, title, sub hand-painted; U: the payoff
+hand-painted as the chapter ends). **THE ORDER** is one three-tier steel TIFFIN CARRIER with an orange lid (`items.Courier`)
+that waits on each tray's dock, slides along the runner with every glide and round every fold, re-coded at each
+hand-off (BUY -> NSE so far). ONE accent **DABBA-CODE ORANGE**; the unit **ONE TIER** (1A: ONE TIER = ONE DAY); type Khand
++ Rajdhani + Yatra One + Laila + Space Mono + Kalam (all OFL, all with ₹). New for the channel (no film used Kota stone,
+jute, steel trays, tiffins or this orange; nearest: Short 159's granite counter with steel bowls, Short 133's post-office
+lobby). Not a cut-away, not a wall, not a map, not L030's telephone exchange.
+
+## Done (stage 1, 29 Dec 2026)
+
+- `facts.py`: a header (the care rules, the honesty notes), the research file's docstring VERBATIM (every source tag
+  [SEBI-T1-2021] [SEBI-T0-2024] [SEBI-T0-2024b] [NSE-T0] [SEBI-RS-2001] [SEBI-T3-2002] [BS-T1-EXPL] [BS-T1-2023]
+  [SEC-2024] [NSE-TS] [NSE-PREOPEN] [SEBI-CAS-2026] [NSE-CAS] [NSE-TIMINGS] [NSE-ABOUT] [ISMR-2000] [NSE-MP-DEC26]
+  [NCL-ABOUT] [NCL-SGF-NOV26] [NCL-CM] [SEBI-CC] [NSDL-STORY] [NSDL-STATS] [NSDL-CAS] [NSDL-CHARGES] [SEBI-FAQ-DEP]
+  [SEBI-DEMAT-2018] [SEBI-RTA-CHARTER] [BS-DEMAT-NOV26] [BS-DEMAT-100M] [BS-DEMAT-FY22] [BS-DEMAT-15CR] [BS-DEMAT-200M]
+  [NSE-PR-FEB26] [BT-14CR] [NSE-STT-2026] [NSE-TXN-2026] [NSE-LEVIES] [BROKER-TARIFFS] [BUDGET-2024] [BS-BUDGET26]
+  [SEBI-KARVY-2019] [PTI-KARVY-2019] [BS-KARVY-2023] [SEBI-PLEDGE-2020] [SEBI-UPSTREAM-2023] [BS-QSB-2024] [NSE-IPF-2024]
+  [BS-BSE150] [BS-BSE140] [ECB] [COMMONS] [SECOND]), then **lines 233-679 of `pipeline/specs/L034_buy_a_stock_research.py`
+  copied VERBATIM between the ==== markers: THE MODEL BLOCK** (SESSION, NSE_NOV26, T1_TIMELINE, SETTLEMENT_INDIA,
+  NSDL, DEMAT_ACCOUNTS_M, NSE_UNIQUE_INVESTORS_CRORE, the contract-note function and NOTE_A / NOTE_B, CGT, BSE, the
+  quotes, KARVY, REFORMS, NSE_IPF, ECB, the derived values, TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES,
+  LATEST, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS; checked equal line by line by `assemble_facts34.py`). Below it
+  the stage-1 FILM BLOCK (all asserted): formatters `inr()` (Indian grouping: ₹1,27,562) and `grp()`; dated source
+  labels (`SRC_*`, `RECREATION`, `EXAMPLE`, `ILLUSTRATION`, `COMPUTED`, `NOMINAL`, `NOT_ADVICE`, `NOT_AFFILIATED`,
+  `DISCLAIMER`, `PAST_RETURNS`, `GENERIC_APP`); the unit (`UNIT_DAY`, `UNIT_CRORE`, `THEN_LO` 7 / `THEN_HI` 14 /
+  `NOW_DAYS` 1, `TIERS_DEMAT` 4.09 / 24.65); every on-screen string of chapter 1; the voice's figures for chapters II-VI,
+  asserted now so later stages only lay them out (II `TRADES_DAY_S` ≈ 4 CRORE, `ADT_S` ≈ ₹1.28 LAKH CRORE, `PER_SEC_S`
+  ≈ 1,800, `AVG_TRADE_S` ₹31,330, `THIRD_S`, `BSE_1875_S/_SUB`, `BOLT_S`; III `SGF_S` OVER ₹13,700 CRORE, `CLOCK` (the four
+  T / T+1 times), `CYCLES` (14 / 5 / 3 / 2 / 1 with years), `T2_YEARS_S`, `US_T1_S`, `US_LAG_S`, `BBG_S`, `T0_S`; IV
+  `NSDL_S`, `CDSL_S`, `DEMAT_ONLY_S`, `DEMAT_2020_S/_SUB`, `DEMAT_2026_S/_SUB`, `MULT_S`, `INVESTORS_S/_SUB`, `OWNER_S`;
+  V `NOTE_ROWS` / `NOTE_ROWS_S` (the six rows of scenario A: 10.00, 10.00, 1.50, 0.63, 0.11, 15.34 = ₹37.59), `BILL_A_S`,
+  `BILL_A_PCT`, `BILL_B_S` ₹69.45, `BILL_B_PCT`, `STT_S`, `DP_FLAT_S`, `FREQ_S`, `CGT_S`; VI `KARVY_S`, `FINAL_S`,
+  `REFORMS_S`, `IPF_S`, `LESSONS`); `CHAPTERS` (the J boards and 1C's stops), `PAYOFF` (the U boards), `LEGEND`.
+  `python3 films/L034_buy_a_stock/facts.py` re-runs every assert. (The FILM BLOCK's source is
+  `scratchpad/L034/facts/film_block.py`; later stages add their blocks directly at the END of facts.py, above the
+  "later stages" line, and never re-run the assembler. Scan for names already bound before adding one.)
+- `script.json`: 106 lines in 6 takes (= the 6 chapters; lines 105-106 are the finale, inside take 6), `text` / `spoken`
+  / `hero` / `typed` / `gap_after`, and 25 `fact_notes` (no new research, care, a source note per line group with tag,
+  date and URL, the arithmetic, the chronology, left out, the pronunciation test). Lint: **0 warnings**; `beats.md` timed
+  (7:31.3). Written by `tools/make_script34.py` (text / spoken / gap; do NOT re-run), hero / typed by `tools/heroes34.py`
+  (lines 1-25 = what chapter 1 builds, 26-106 = stage 1's PLAN marked "PLAN": refine them), fact_notes by `tools/notes34.py`.
+  **Story** (one ₹10,000 order is the thread; the order's clock only moves forward: Monday before 9 -> 9:15 -> matched ->
+  9 pm -> 9 am -> 10:30 -> 3:30 pm Tuesday; history is "then vs now" asides with their years on screen when they would step
+  back): THE HOOK (1-12: about 7 to 14 days to settle in 2000 (NSE's own review) vs the next business day by 3:30 today;
+  one tap, at least four institutions: broker, exchange, clearing corporation, depository; one ₹10,000 order through all
+  of them; **OPEN LOOP A**: "Your app shows the share. But is your app holding it?" -> IV (63-65); **OPEN LOOP B**: "Even
+  with zero brokerage, buying and later selling it costs about ₹38. More than half of that is one tax." -> V (78-79);
+  **OPEN LOOP C**: "in 2019, a SEBI order said one broker had moved clients' shares into an undisclosed account. What stops
+  that from happening now?" -> VI (86-96); six stops) · I THE TAP (13-25: Monday before 9; the app is your stockbroker,
+  SEBI-registered; as few as one share; limit vs market (NSE's definitions); pre-open 9-9:15 finds one opening price;
+  normal market 9:15-3:30; the order sent to NSE; before NSE's screens (1994) open outcry, no computers to match or record;
+  "Today, your order becomes one line in a very long book.") · II THE BOOK (26-39: NEAT+ numbers and time-stamps every
+  order; buy vs sell; best price first, then earliest; the best buy meets the best sell; a low limit waits; anonymous;
+  last November ≈ 4 crore trades a day, ≈ ₹1.28 lakh crore, ≈ 1,800 a second, our ₹10,000 ≈ a third of an average trade;
+  BSE as it tells its story: banyan tree, 1875, on-line trading 1995; "matched, but not paid or delivered") · III THE
+  MIDDLE (40-56: NSE Clearing becomes buyer to every seller and seller to every buyer; completes the settlement if one side
+  goes under; guarantee fund over ₹13,700 crore; protects the trade, not the price; the overnight clock 9 pm / 9 am /
+  10:30 / 3:30 straight to your demat; T+1 = trade day + one business day; T+5 2001, T+3 2002, T+2 2003, twenty years on
+  T+2, T+1 27 Jan 2023; the US about sixteen months later; "where does your share go at 3:30?") · IV THE VAULT (57-72:
+  NSDL and CDSL; NSDL coined "demat"; paper certificates, transfers far beyond two months, bad delivery; NSE's words:
+  "theft, forgery, mutilation of certificates and other irregularities were rampant"; transfers only in demat today; the
+  depository holds it in your demat account, in your name; you are the beneficial owner; the app is a window; benefits and
+  a vote; the CAS from the depository; about 4 crore demat accounts just before the pandemic, 24.65 crore last November,
+  six times; accounts are not people: about 14 crore unique NSE investors; "Now, the bill.") · V THE BILL (73-85: the
+  contract note, zero brokerage, bought and sold at the same price: STT 10 + 10, stamp 1.50 on the buy, exchange + SEBI
+  63 paise, GST 11 paise, DP 15.34 on the sell, about ₹38, under 0.4%; ₹20 of it STT; ₹20-or-0.1% brokerage: about ₹69;
+  the DP charge is flat (1.5% of a ₹1,000 sale); four round trips a month ≈ ₹1,800 a year; tax on gains, one line;
+  "fast and cheap, but is it safe?") · VI THE GUARD RAILS (86-104: SEBI's interim order on Karvy Stock Broking (Nov
+  2019): ≈ ₹2,300 crore of securities of 95,000+ clients moved to an undisclosed account, misusing powers of attorney, per
+  NSE's interim report; nearly 83,000 had them back by early December (PTI); final order April 2023: seven-year ban, ₹21
+  crore fine; then the rules changed: margin pledges in your own demat, no client money with brokers overnight, UPI block,
+  direct payout; NSE's IPF up to ₹35 lakh per claim; neither fund covers market losses; settles, not makes money; the five
+  lessons; past returns; nothing here is a recommendation) · FINALE (105-106: "Seven to fourteen days then. One business day
+  now. One tap, four institutions, and a share held in your name.").
+  Cut from the researcher's STORY: the closing auction, optional T+0 in the voice (screen only), the Gensler quote, the
+  SGF 2000 figure, NSDL's PIN-code and custody figures, the IPF corpus, the Bloomberg line in the voice (screen only), any
+  company as "one share".
+- **Voice: Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **9.273 s**
+  (`meta.json`; set by `tools/set_tail34.py` so the end screen is exactly the last 16.0 s from `L(105) − 0.4` = 435.342 s),
+  one take per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses), chapter pauses
+  **2.8 s** (`gap_after` of lines 25, 39, 56, 72, 85), line 104's `gap_after` **3.6 s** (the finale's lift-off), breathing
+  gaps 0.25-1.2 s. Total **451.342 s (7:31.3)**, 1,370 spoken words.
+  How it was built (all logged): pronunciation test first (`tools/name_test34.py`, `scratchpad/L034/names.txt`,
+  `scratchpad/L034/names/name_test.log`, small.en + medium.en beam 5): acronyms spelled with spaces in `spoken` ("N S E",
+  "B S E", "N S D L", "C D S L", "S T T", "D P", "G S T", "C A S", "U P I", "P T I"; Whisper writes them back as NSE etc.);
+  "Sebi" as a word (heard SEBI / Cebi); "Karvy" plain (heard Carbi / CARB: v -> b, accepted by sound); "demat", "lakh",
+  "crore", "rupees", "T plus one", "Dalal Street", "pledge", "clearing corporation", "depository", "contract note" plain.
+  Then `tools/film_build.sh films/L034_buy_a_stock voice` voiced all 106 lines in one run (07:41-08:38 UTC,
+  `audio/chatterbox.log`, build log `scratchpad/L034/voice_build.log`): small.en, 11 lines below 0.85, every one an
+  acronym written back as letters or an Indian word heard by an English model (21, 32, 38, 40, 57, 71 "NSE / BSE /
+  NSDL / CDSL" for the spelled letters; 58 "DIMAT" for demat; 71 "14 core" for crore; 76 / 77 "pays" / "pais" for
+  paise; 79 "STT"; 87 "Carby stockbroking" for Karvy Stock Broking). split_takes flags only line 72 ("Now, the bill.",
+  9.6 letters a second: a short line with a comma pause, not a bad cut). Then `set_tail34.py` and `KEEP_TAKES=1
+  tools/film_build.sh ... voice` (the same takes re-split, the narration rebuilt with the tail), then `word_times.py`
+  wrote `audio/words.json`. **medium.en, beam 5, on ALL 106 lines**
+  (`audio/voice_check_medium.json`, `scratchpad/L034/medium.log`): every number and every word of content heard; the remaining differences are acronyms written back as words (NSE, BSE, NSDL, CDSL, STT, GST, DP, UPI, PTI, CAS), 'Neat Plus' for NEAT plus, 'DeMott / Demod / DMAAT' for demat, 'Carby stockbroking' for Karvy Stock Broking (87), 'SEPI' for Sebi (76), '14 core' for crore (71), '63 Pays / 34 pays' for paise (76-77), 'BAT is' for 'That is' (34; the clip starts in the pause, nothing cut), 'guardrails' (12), 'pre-opened' (19): judged by sound and ACCEPTED. **Fixed after this check**: (1) the split had put two boundaries inside a line's own pause (the colon in 51 'That is T plus one: ...' and in 57 'India has two: ...'), so lines 51 and 58-60 were cut a phrase off: `audio/overrides.json` {"cut_before": {"51": 43.55, "58": 6.20, "59": 9.20, "60": 12.70}} (found from the take's silences and the medium transcripts), re-split with `KEEP_TAKES=1`; (2) line 33's 'lakh crore' was heard 'lakh, 4' (small.en) and 'lakh rupees' (medium.en): re-voiced ALONE (`tools/splice34.py 33`, seed 1000 x 33 + 10 + 3, attempt 3: small.en and medium.en both exact 'worth about 1.28 lakh crore rupees a day.') and spliced into T02 between its pauses (the first T02 is in `scratchpad/L034/takes_v1/`); then `KEEP_TAKES=1 ... voice`, `set_tail34.py` (tail unchanged 9.273), `word_times.py` (1,370 words, 82 pauses inside lines) and medium.en again on 33, 50, 51, 57-61: all content exact (33 1.00, 51 1.00, 59 1.00, 60 1.00). `audio/voice_check.json` (small.en, all 106) has line 33's splice result merged.
+  **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice`
+  (except with `KEEP_TAKES=1`, which only re-splits the same takes):** every time in every chapter would move.
+  (`hero` / `typed` may be edited; then run only `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project
+  films/L034_buy_a_stock`.) md5 of the frozen files: `scratchpad/L034/voice_hash.txt` (and `tools/long_film/L034/`); a
+  copy of the frozen script.json: `scratchpad/L034/script_frozen.json` (also `tools/long_film/L034/script_frozen.json`).
+- `meta.json`: title **What Happens When You Buy a Share in India? Who Holds It?** (57 characters: the researcher's
+  TITLE_IDEA, kept: the searchable phrase first, the curiosity gap "Who holds it?" paid at line 64-65 (the depository, in
+  your name), true, no clickbait; the alternates were weaker: "Tap to Demat" is jargon, "14 Days to 1" mixes calendar and
+  business days, "Who Holds It, and What It Costs" spends the gap), description **2,256 bytes before photo credits and
+  chapters** (summary with search phrases; notes: illustrations, the example's rates as of 29 Dec 2026 with their dates,
+  scenarios as published by large brokers, computed figures, calendar vs business days, all Rs figures nominal, accounts
+  are not people, tax as announced 23 Jul 2024, Karvy as SEBI found, recreations; 4 short sources with dates; "Past returns
+  do not predict future returns ..." and "For education only. Not financial advice. Not affiliated with NSE, BSE, SEBI or
+  any broker."; 5 hashtags); as `pipeline/upload.py` `build_body` builds it with the 3 photos and the 15 chapters: **3,717
+  bytes** (limit 5,000). Tags (16), localizations es / pt / hi / id / de / fr (titles 55-59 characters; Hindi in Devanagari
+  with NSE / NSDL / CDSL / T+1 in Latin script), `sources` (7, with URLs), `disclaimer`, `care`, a thumbnail block (the real
+  thumbnail is the hook frame: `thumb_t` = E(2) − 0.2 = 9.11 s, 1A complete; stage 4 decides and LOOKS at the png),
+  `pillar` **markets**, `currency` INR, `airs`, YouTube chapters as `{"title", "line"}` (15, the first at line 1, the
+  shortest 14 s: 0:00 Settlement: about 7-14 days in 2000, T+1 today (1) · 0:24 Three questions: the holder, the bill, 2019 (7) · 0:49 The tap: your app is a stockbroker (13) · 1:03 Limit vs market; the 9:00 pre-open; open outcry (17) · 1:39 The book: best price first, then the earliest (26) · 2:03 4 crore trades a day; BSE's story (32) · 2:39 The middle: the clearing corporation (40) · 3:03 Overnight: T+1, from 9 pm to 3:30 pm (46) · 3:23 From T+5 (2001) to T+1 (2023) (52) · 3:48 The vault: NSDL, CDSL and paper certificates (57) · 4:14 Who holds your share? The beneficial owner (63) · 4:52 The bill: a Rs 10,000 contract note (73) · 5:31 Costs that add up, and capital gains tax (81) · 5:58 Karvy (2019) and what changed (86) · 6:46 Guard rails, their limits, five lessons (97)), `end_screen` {start 435.342, end 451.342, after line 104}. Generator:
+  `tools/make_meta34.py` (re-run after any timing change: it also measures the description).
+- `photos.json` + `assets/`: 3 credited photos REUSED from `assets/photos/` (graded `natural`): **P03** a trading floor,
+  New York (Bernard Gotfryd / Library of Congress, CC0; BUILT into 1F as A TRADING FLOOR, NEW YORK · NOT INDIA), **P01** the
+  BSE tower (Niyantha, CC BY 2.0; planned 2E), **P02** Dalal Street (Niyantha, CC BY 2.0; planned 2E or optional). **No
+  new photos**: one Openverse search (`tools/fetch_photo.py search "Bombay stock exchange building"`) hung on the API (429
+  retries) and was stopped after 60 s, 29 Dec 2026 ~08:00 UTC; nothing was downloaded into the repo; the Commons leads in
+  the research's PHOTOS (the CC0 BSE tower, the CC BY share certificate) remain for a later stage. Recreations R0 (the
+  world), R1 (NSE's review page, 1F), R2 (chapter I's drawings). `credits.md` is a draft.
+- `LAYOUT.md`: the world, the accent, the unit, the type, the geometry (the dock!), the stations per chapter (a plan for
+  II-VI with the open loops, the callbacks and where each photo goes), the turns, the finale and the end screen.
+- `scene.py` (the scaffold: the look, the board (`items.RelayBoard`), the caption mask (`BoardBand`, top 0.80), the U-board
+  payoffs (`PaintMark` + `Flash`), the J numerals (`NumeralLit`), the turns, the courier (`items.Courier`, built LAST from
+  every chapter's `ctx.hop()` and the turns' runner path), placeholders, the placeholder finale with the end-screen
+  composition; `ctx.frame` puts a block's centre at 42 % down), `items.py` (this film's items; the docstring lists them;
+  the generic marks copied from L033 and recoloured), `probe_ch.py` (contact sheet per chapter; `L034_PROJECT=<dir>`
+  probes a scratch copy), `fonts/` (Khand SemiBold `cond`, Rajdhani Bold `fig`, Yatra One `sten`, Laila Medium / SemiBold
+  `serif` / `serifb`, Space Mono Bold `mono`, Kalam `hand`; LICENSES.txt), `credits.md` (draft).
+- **Chapter 1 complete**: `chapters/ch01.py`, lines 1-25. See below.
+
+### What chapter 1 contains (`chapters/ch01.py`, row 1, running RIGHT, stations 1A..1F at x = 0 ... 27,000)
+
+- A (lines 1-2), **frame 0** (zoom 0.86 easing to 0.90): 2000 · SETTLEMENT, **ABOUT 7–14 DAYS** (Rajdhani 250), a row of
+  7 steel tiers + 7 pale dashed tiers (ONE TIER = ONE DAY, orange tag top right), the scale's **7** and **14** turn orange
+  on "seven" and "fourteen"; CALENDAR DAYS · ACCOUNT-PERIOD SETTLEMENT · NSE REVIEW · 2000; below, TODAY: ONE tier (lit
+  orange on "Today"), **T+1** (orange, 300), ONE BUSINESS DAY, PAID OUT TO YOUR DEMAT BY 3:30 PM (lit on "three thirty"),
+  NSE CLEARING · DIRECT TO CLIENTS SINCE 11 NOV 2024; MON (YOU BUY) -> TUE (SHARES IN) chips, IF NEITHER IS A HOLIDAY.
+  Everything but the lights is on screen at t = 0. `meta.json` `thumb_t` = 9.11 s proposed.
+- B (3-6) ONE TAP: a GENERIC phone (order ticket: BUY · ₹10,000 · LIMIT | MARKET · an orange BUY button) tapped on "tap"
+  (ripple); A GENERIC APP · NO REAL BROKER; ONE TRADE · FOUR HANDS (lit on "four") over four numbered cards BROKER / YOUR
+  APP, EXCHANGE / NSE, CLEARING CORPORATION / NSE CLEARING, DEPOSITORY / NSDL / CDSL, laid out pale on arrival and lit on
+  their words in line 5, linked by small orange arrows; ONE ORDER · ₹10,000 · BUY lights on "ten-thousand", FOLLOWED TO
+  THE END; **the courier (the tiffin carrier, coded BUY) appears on the dock on "order"**.
+- C (7-12) three OPEN QUESTION cards with letter roundels: A THE APP SHOWS IT. / DOES THE APP HOLD IT? / ANSWERED AT STOP
+  IV (lit on "holding"); B ZERO BROKERAGE, YET ≈ ₹38 / OVER HALF IS A SINGLE TAX / ANSWERED AT STOP V (on "thirty-eight");
+  C 2019 · SEBI ORDER: A BROKER MOVED / CLIENTS' SHARES. WHAT STOPS IT NOW? / ANSWERED AT STOP VI (on "undisclosed");
+  right, THE ROUTE · SIX STOPS: I TAP ... VI GUARD RAILS lit on their words in line 12, with rings A, B, C beside IV, V, VI.
+  **Stages 3-4 re-draw rings A / B / C when they answer** (`items.Ring` r 62, width 10, + the letter in `sten` 92).
+- D (13-16) a steel clock at 8:55 (minute hand orange on "nine"), MONDAY (Yatra One) · BEFORE 9:00 AM; the generic app
+  again; YOUR STOCKBROKER · SEBI-REGISTERED FIRM (on "stockbroker"); 1 SHARE · MARKET LOT IN DEMAT · NSE TRADING SYSTEM
+  PAGE (on "one").
+- E (17-21) LIMIT · YOU NAME THE PRICE (on "limit"), MARKET · BEST PRICE ON OFFER, NOW (on "market"), NSE'S DEFINITIONS;
+  the trading day on ONE scale (`items.DayStrip`, 9:00 AM -> 3:30 PM): the pre-open sliver lights orange on "pre-open" and
+  is magnified above (PRE-OPEN 9:00–9:15, ORDERS IN · 9:00–9:10, MATCH · BUFFER · TO 9:15), the normal market fills on
+  "normal" (NORMAL MARKET 9:15–3:30), the source line; TO THE EXCHANGE · NSE (on "N S E"); the courier slides off on
+  "sends", re-coded NSE, and waits on 1F's dock.
+- F (22-25) 1994 (Rajdhani 300) · NSE BEGINS SCREEN TRADING (on "nineteen") · NSE · ABOUT NSE · UPDATED 1 SEP 2026; P03
+  pinned (brass tacks) with A TRADING FLOOR, NEW YORK · NOT INDIA and its credit; NSE'S MARKET REVIEW · 2000: the open-outcry
+  sentence on a RECREATION page, highlighted on "outcry" and "match"; NEXT STOP: THE BOOK (on "book"); the orange arrow
+  out right along the runner at E(25) − 0.05; the tray sinks back (Veil 0.30). Last key E(25) − 0.15.
+- Then scene.py's turn: the payoff is painted onto U1 at E(25) + 0.30 (I · THE TAP / YOUR APP = A SEBI-REGISTERED BROKER /
+  ORDER SENT TO THE EXCHANGE, the last line in orange Yatra One), held, the camera and the courier follow the runner's fold
+  down to J2 (II · THE BOOK · THE EXCHANGE MATCHES), whose numeral is re-painted orange at L(26) − 0.30; chapter 2 lands
+  on 2A (a placeholder until stage 2).
+- Checked (final code, final timing, words.json): `out/contact_ch01.jpg` (frame 0 and a still per line), `out/strips_ch01.jpg`
+  (A->B, B->C, C->D, D->E, E->F: 8 frames each; F->U1->J2->2A: 12 frames: every glide shows the runner, the next tray and
+  the courier sliding; the turn shows the payoff painted, the fold, J2 and 2A), 1080p sheets of every station
+  (`scratchpad/L034/s_*.jpg`), the 720p draft with voice **`out/draft_ch01.mp4`** (0-100.5 s) and frames pulled from it at
+  the hit words (`out/draft_ch01_frames.jpg`). `tools/checks34.py films/L034_buy_a_stock 0 97 0.2` finds **nothing** (no
+  text closer than 5 % to a side or 7 % to the top in a hold, nothing readable under the 74 % line, no text under 20 px
+  caps at 1080p, no overlaps); `make_beats.py` 0 warnings; `rule434.py ... 1 25` finds nothing.
+  Fixed after the passes: the ghost tiers were invisible on the steel (now a darker dashed outline with a faint fill); the
+  tiers were small (now 170 x 270); 1A's right half was empty under row 1 (the MON -> TUE chips); the chips' subs were under
+  20 px (now notes under the chips); the phone's LIMIT / MARKET under 20 px (bigger); 1B's cards appeared only on "four"
+  (half-empty arrival: now laid out pale on arrival, the header lights on "four"); 1F's photo ran into 1994 and its note,
+  the page's last line ("or recording of trades.") was cut, its header ran off the page, NEXT STOP collided with the 1994
+  line (all re-laid: photo lower and smaller, page taller with set leading, short header NSE'S MARKET REVIEW · 2000, NEXT
+  STOP as a lit line under the page); the photo credit touched the 5 % edge (shorter); 1B's app note sat under the 74 %
+  line; rule 5: the six stop cards drop "THE" (the narrator names them), the pre-open source no longer repeats "pre-open
+  session"; the caption mask drew Kota stone beyond the floor in the far view (RelayBoard.base now draws the dark and clips
+  to the floor).
+
+## Unsure (stage 1)
+
+- **The look**: THE RELAY (Kota stone, a jute runner, steel trays, a tiffin carrier) is new for the channel and carries the
+  film's idea (one order handed on and delivered to one named place by the next day). The narrator never says "tiffin":
+  the picture carries it. Close up every station is a steel tray with paper cards, so the holds are calm and similar:
+  later stages should vary what lies ON the trays (photos, pages, the generic locker, the contract note, tier stacks,
+  clocks, a magnifier) and let the courier do something at the key moments (deliver into the locker at 4C; the bill
+  opened tier by tier at 5A could use the carrier's three tiers). The owner may want to look at frame 0 and a turn.
+- **Orange** as the one accent ("dabba-code orange") reads well on the steel and the stone; it is never used as a loss /
+  gain colour.
+- **Photos**: only 3 reused ones (the brief asked for about 3-6); Openverse hung on one search. No photo of the BSE ring,
+  NSDL, a certificate or a demat statement (the PHOTOS leads remain: the CC0 BSE tower on Commons, the CC BY "Best share
+  certificate" (a real company's certificate: if used, only as "an old share certificate", no year, credited)).
+- **P03** is a New York floor used to show what open outcry looked like; it is labelled A TRADING FLOOR, NEW YORK · NOT
+  INDIA right under it while the voice speaks of India's exchanges (lines 23-24). If the owner prefers no foreign photo
+  there, 1F can lose it (the page carries the fact).
+- Line 16 ("Since shares went electronic, you can buy as few as one.") rests on NSE's "the market lot of these shares is
+  one" (demat) and SEBI's FAQ ("even one share can be traded"); line 17-18's order types are NSE's definitions in plain
+  words. Line 24 paraphrases the ISMR sentence shown on the page.
+- **paise** (lines 76-77) was heard "pays" / "pais" by both Whisper models: an English model's spelling; see the voice
+  notes above. Stage 4 should listen once in the mix.
+- Word count 1,370 spoken words (the brief: about 1,250-1,450); length 7:31.3 (target 7-9 min). Stage loads: stage 2
+  (II-III) 409 words / 126 s; stage 3 (IV-V) 393 words / 127 s; stage 4 (VI + finale) 261 words / 83 s + the sound,
+  render and pipeline work. Stage 1 (I) 307 words / 96 s.
+- `thumb_t` 9.11 s is proposed (1A complete, inside its last hold); stage 4 decides on the render.
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Reach, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I The tap | `chapters/ch01.py` | 1-25 | 0.40 | 96.67 | 96.3 s | 307 | row 1 (y 0), right | BUILT (stage 1) |
+| 2 II The book | `chapters/ch02.py` | 26-39 | 99.47 | 156.66 | 57.2 s | 190 | row 2 (y 4,200), left | placeholder (stage 2) |
+| 3 III The middle | `chapters/ch03.py` | 40-56 | 159.46 | 225.59 | 66.1 s | 219 | row 3 (y 8,400), right | placeholder (stage 2) |
+| 4 IV The vault | `chapters/ch04.py` | 57-72 | 228.39 | 290.05 | 61.7 s | 191 | row 4 (y 12,600), left | placeholder (stage 3) |
+| 5 V The bill | `chapters/ch05.py` | 73-85 | 292.85 | 355.83 | 63.0 s | 202 | row 5 (y 16,800), right | placeholder (stage 3) |
+| 6 VI The guard rails | `chapters/ch06.py` | 86-104 | 358.63 | 432.14 | 73.5 s | 241 | row 6 (y 21,000), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 105-106 | 435.74 | 442.07 | 6.3 s + 9.27 s tail (end 451.34) | 20 | U6, then the lift-off to the whole floor | placeholder (stage 4) |
+
+Total 451.342 s (7:31.3), 1370 spoken words, 106 lines; end screen 435.342-451.342
+lines 1-25: 307 words, 96.3 s
+lines 26-56: 409 words, 126.1 s
+lines 57-85: 393 words, 127.4 s
+lines 86-106: 261 words, 83.4 s
+
+Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. **End screen**: the last
+16 s are 435.342-451.342 (`meta.json` `end_screen`), from `L(105) − 0.4`; line 104 ends at 432.14 and its 3.6 s gap is
+the lift-off.
+
+## What stages 2-4 must know
+
+- **The voice is final** (see Done). Chapter 2 starts at L(26) = 99.465 s; the 1->2 turn lands on J2 at L(26) − 0.45 and
+  the chapter's first key is due at L(26) + 0.45 .. 0.55 on 2A (x 27,000, y 4,200: row 2 travels LEFT).
+- Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15`; arrive on a station about 0.45 s after its first line
+  starts; the glide between two stations is 5,400 px along the runner (about 1.0-1.4 s); holds drift zoom 0.885 -> 0.90 and
+  a few px, the light (`light=`) walking to each line's hero, `strength` 0.24. Push-ins on a page: zoom 1.2-1.4, aimed so
+  every text is wholly in or out. (ch01's `hold(t_a, t_b, x, y)` helper does the arrive-and-drift pair.)
+- **Rows go DOWN** (y = (ch − 1) × 4200). **Even chapters travel LEFT** (station A at x = 27,000; the arrow out points
+  left; the DOCK is the tray's LEFT top corner). The J board sits 5,400 px from station A: station A is not in the J hold,
+  so it may be laid out at `L(first) − 0.6`.
+- **THE COURIER (the order)**: call `ctx.hop(ch, k, t_arrive)` for EVERY station you use (t_arrive = about your arrival
+  key − 0.1; default slide 1.1 s; `dur=` for another), in order; `ctx.tags.append((t, "CODE"))` re-codes the carrier at a
+  hand-off (short codes, 3-6 letters: it is painted on one tier at 120 world px: MATCHED is about the longest). **Keep the
+  dock free**: x ∈ [x ± 950 .. x ± 1800] (downstream side), y ∈ [y − 800 .. y − 430] on every tray from the courier's
+  arrival. scene.py adds the turns' runner path itself. `ctx.extra_keys` (list of (t, x, y)) lets a chapter move the
+  carrier elsewhere (e.g. INTO the locker at 4C, or off the dock and back); keys are sorted with the rest, so keep them
+  inside your own time.
+- **No station may arrive half-empty**: ch1 lays every station out on arrival (pale `Plate`s, `LitTxt` in DIMTXT, pale
+  tiers) and lights things on their words. **A label that carries a figure is never laid out readable before its word**
+  (`Land` with `spin_from`, or a `Plate` sub, which stays hidden until lit).
+- Lines are quick (Chatterbox reads about 3 words a second): most stations have 8-20 s.
+- **One scale per comparison; the tier is the unit; say the unit on every station that counts with tiers**
+  (`items.TierRow`; 1A's tier is 170 x 270 with a 14 px gap: 3E should reuse exactly that so 14 / 5 / 3 / 2 / 1 compare
+  with 1A). Facts land at once (`add(ctx.Land(...))`), never roll. **Orange = the key figure / the mark; nothing else is
+  coloured.**
+- **Callbacks set up in ch1**: (a) **1C's OPEN QUESTION A** ("THE APP SHOWS IT. / DOES THE APP HOLD IT? / ANSWERED AT
+  STOP IV", ring A) -> **4C pays it off** (lines 63-66: the depository holds it in your demat account, in your name; you are
+  the beneficial owner; the app is a window): re-draw ring A (`Ring` r 62, orange, the letter in `sten`) with ANSWERED;
+  (b) **OPEN QUESTION B** (≈ ₹38, over half a single tax) -> **5B** (lines 78-79: ₹20 = STT, ring B); (c) **OPEN QUESTION C**
+  (2019, a broker moved clients' shares) -> **6A-6C** (lines 86-96, ring C); (d) **1A's two tier rows** (7 + 7 pale vs 1,
+  ONE TIER = ONE DAY) -> 3E (the cycles by year on the same scale), the finale (line 105: they light again); (e) **1B's
+  four cards** (BROKER / EXCHANGE / CLEARING CORPORATION / DEPOSITORY) -> each chapter can show its card again small as
+  the stop it is (II exchange, III clearing, IV depository); the finale can light all four on "four institutions"; (f) the
+  **generic phone** (`items.Phone`) -> 4C (the app as a window onto the depository account), 5A (the order's confirmation);
+  (g) **1E's LIMIT / MARKET** -> 2C (a limit that waits) and lesson 4 (line 103); (h) **1D's clock** (`items.Clock`) -> 3C's
+  overnight clock (four clocks, the same drawing); (i) the payout line PAID OUT TO YOUR DEMAT BY 3:30 PM -> 3C (line 50).
+- **Care rules** (top of this file) for lines 40-45 (the guarantee: not the price), 63-66 (ownership wording), 73-85 (no
+  broker, scenarios, dated rates, one tax line), 86-99 (Karvy as SEBI found; the reforms; the IPF's limits).
+- **Sizes** that read in 16:9 (world px at the station zoom 0.90; Khand caps 0.688 em, Rajdhani 0.656, Yatra One 0.672,
+  Laila 0.734): heads 100-110; card titles 92-124; hero figures `fig` 250-300; notes 80-90 (80 is the floor: 21-22 px caps
+  at 1080p); page text `serif` 64-66, page headers / footers 66-68 (cond); `Plate` subs 84-96. Khand is condensed (about
+  0.46 em a character): measure long lines (`tools/measure34.py`).
+- **Photos**: `engine.Print(border=0.035, pin=False, sfx=False)` + `items.Pins` (two brass tacks), the label and the credit
+  as notes under it (88 / 80). No logo drawn; companies in plain type. P01 (the BSE tower) is planned for 2E.
+- The RelayBoard is drawn LIVE close up and from one cached image far away (screen scale under 0.11: the finale); the leaf
+  shade is live only close up. Props (empty carriers, crates) lie between the rows, never in a station frame.
+- Sound (stage 4): items cue their own sounds (`PaintMark` / `Flash` "stamp" = the payoff painted, `NumeralLit` "pop",
+  `Plate` "pop" when lit, `TierRow` "tick" per lit range, `Phone` "click" (the tap), `Clock` "tick", `DayStrip` "tick",
+  `Courier` "slide" per hop, `DocPage` "pencil" for highlights, `Arrow` / `Ring` silent, kit `Tag` "slide"). Good fits for
+  this world: a quiet morning room tone (birds far off, a ceiling fan), soft steel clinks when the carrier lands on a tray,
+  a jute shuffle as it slides, a brush stroke for the painted payoffs, the clock's tick under III's overnight clock, a cash
+  register's "ding" NOT used (no gloating); nothing mocking under Karvy.
+- **The end screen**: `meta.json` `end_screen` {start, end, after line 104}; the placeholder finale already parks the whole
+  floor 6-54 % across, above the captions (the right 40 % is the dark beyond the floor).
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
+chapter is a placeholder (the camera visits its six trays over a TO BUILD line; the courier hops with it), so the film
+always builds. Copy the shape of `chapters/ch01.py` (one block per station, A ... F, each ending with its camera keys and
+its `ctx.hop`). `ctx.Land(...)` RETURNS a Num; wrap it in `add(...)`.
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) − 0.3, E(last) + 0.4]`. Items may appear up to
+   0.8 s before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there** (the payoff
+   painted onto the U board at `E + 0.30`, held `E + 0.55 .. E + 1.10`, the fold down to the next J board, held
+   `L − 0.45 .. L − 0.10`, its numeral re-painted orange at `L − 0.30`). First key at `L(first) + 0.45 .. 0.55`, last key
+   at `E(last) − 0.15`. Chapter 6 ends on its last station at `E(104) − 0.15`; the finale owns everything after.
+2. **Own stations only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1780`, `y ± 800`
+   of a tray's centre (type at least 7 % below the frame top, everything else 5 % inside, nothing readable below
+   `y + 760`), and the DOCK free. Do not draw on the J / U boards (scene.py owns them). End the chapter with an orange
+   `Arrow` out of station F along `ctx.along(n)` at the dock's height (over the runner). Trays are upright: never rotate a
+   whole station.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived
+   arithmetic is fine when `facts.py` asserts it: add the assert in a NEW block at the END of facts.py, never inside the
+   verbatim MODEL BLOCK or stage 1's FILM BLOCK). **A fact lands at once: `add(ctx.Land(x, y, size, value, t, fmt=lambda
+   v: F.SOME_S, spin_from=...))`** or is static / `LitTxt` / a `Plate`; never a rolling number.
+4. **Honesty labels and care rules** above. Recreations go in `photos.json` `recreations` (add R3, R4 ... for yours).
+5. **Show a phrase one way**: never type on screen, word for word, 3+ consecutive words the narrator says. Check with
+   `tools/rule434.py PROJECT first last` and `make_beats.py` (typed vs text). The quotes on RECREATION pages are the
+   allowed exception (the page is the document).
+6. **One accent: ORANGE** (`ACCENT` fills / rings / marks / tags; `ACCENT_DEEP` as type on steel and paper; `ACCENT_LT` on
+   stone and jute) = the key figure / the mark. `INK` for type on steel, `MUTE` for notes, `DIMTXT` for unlit labels,
+   `GHOST` for unlit things; `CREAM` on the stone. No other colour for meaning.
+7. **No station may arrive half-empty**; no empty slot that reads as a missing image. Lay a station out on arrival and light
+   things on their words.
+8. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New
+   reusable items go in `items.py` (add a line to its docstring).
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the SPOKEN text: "nineteen", "N S E", "Sebi", "ten" for "ten-thousand-rupee") |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once (returns the Num: add it). Num takes `font=` ("fig" for hero figures, "sten" for the painted look), `spin_rgb=` |
+| `ctx.st(ch, k)` | centre of station k (0..5) in visiting order; `ctx.ulabel(ch)` its U board, `ctx.jlabel(ch)` its J board, `ctx.along(ch)` the direction ((1, 0) odd, (-1, 0) even), `ctx.row_y(ch)`, `ctx.fold_x(ch)` (the fold's x) |
+| `ctx.dock(ch, k)`, `ctx.hop(ch, k, t_arrive, dur=1.1)`, `ctx.tags`, `ctx.extra_keys`, `ctx.courier` | the courier: its dock on a tray, its arrival there, its codes, extra keys; `ctx.courier` (the `items.Courier`) exists only after all chapters ran (scene.py builds it last) |
+| `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + light key that frames a block (its centre at 42 % down); returns the zoom; `ctx.fit(w, h)` = 0.90 for a station |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down (push-ins) |
+| `ctx.head(text, x, y, t, size=120)`, `ctx.note(text, x, y, t, size=90)` | station header (MUTE, tracked) and source line (pass size 80-90) |
+| `ctx.S`, `ctx.INK`, `ctx.MUTE`, `ctx.ACCENT`, `ctx.ACCENT_DEEP`, `ctx.ACCENT_LT`, `ctx.GHOST`, `ctx.DIMTXT`, `ctx.CREAM` | colours (more in items.py) |
+| `ctx.F` | `facts.py` |
+| `ctx.board`, `ctx.band`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.RelayBoard`; `Veil(ctx.board, x0, y0, x1, y1, t, strength=)` sinks an old tray back), the caption mask, the payoffs (`items.PaintMark`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(104) + 0.1`) |
+
+Items (items.py docstring): `RelayBoard`, `draw_tray`, `draw_ply`, `draw_tier`, `draw_tiffin`, `draw_phone`, `BoardBand`,
+`Veil`, `Flash`, `PaintMark`, `NumeralLit`, `SpeechPage` / `DocPage` (+ `line_xy`, `row_y`; `hi=[(line, t)]`; `None` lines
+are grey rows), `Pins`, `Ticket`, `LitTxt`, `Rule`, `Arrow`, `Bracket`, `Ring`, `Loop`, `Ping`, `Check`, `Strike`,
+`wrap_words` (font "serif"), `type_out`, `TierRow` (+ `x_at`, `width`; `ghost=`, `lit=[(k0, k1, t)]`), `Courier`, `Plate`
+(+ `num=`, `subs=`, `title_font=`, `edge=`, `subs_early=`), `Phone` (+ `tap_t`, `sent_t`, `mode_t`, `button_xy()`), `Clock`
+(+ `hm0`, `hm1`, `t0`, `t1`, `lit_t`), `DayStrip` (+ `px(h, m)`, `callout()`).
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L034_buy_a_stock/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L034_buy_a_stock/probe_ch.py 2 --extra 101.5,104    # add in-between moments
+python3 films/L034_buy_a_stock/probe_ch.py 0 --times 96.5,98.0 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L034_buy_a_stock/probe_ch.py 7                      # the finale (lines 105-106 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L034_buy_a_stock --t0 96 --t1 228 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+```
+Helper scripts (stage 1): `/tmp/claude-0/s/304593061043/scratchpad/L034/tools/` (durable copy with a README:
+`tools/long_film/L034/`): `checks34.py PROJECT T0 T1 [step] [maxspeed]` (every text at the camera's holds: EDGE 5 % / 7 %,
+LOW under 74 %, SMALL under 20 px caps at 1080p with L034's cap heights, OVER overlaps), `rule434.py PROJECT first last`
+(show a phrase one way), `strips.py PROJECT OUT t0:t1[:n] ...`, `sheet34.py PROJECT OUT t,t,... [cols]` (1080p tiles),
+`still34.py PROJECT OUT t [crop]`, `view34.py PROJECT OUT t:x:y:zoom ...` (a FORCED camera), `frames.py VIDEO OUT t,t,...`,
+`frames_exact34.py`, `medium_check.py PROJECT [ids]` (Whisper medium.en, beam 5), `make_meta34.py` (writes meta.json from
+facts.py and the timing and measures the description as `pipeline/upload.py` builds it), `heroes34.py` (hero / typed;
+asserts text / spoken / gap unchanged against `scratchpad/L034/script_voiced.json`), `notes34.py` (fact_notes),
+`chtable34.py` (the chapter table), `set_tail34.py` (the tail for an exact 16 s end screen), `make_est34.py` (a scratch copy
+with an estimated timing; probe it with `L034_PROJECT=...`), `splice34.py ID [offset]` (re-voice one line and splice it into
+its take; tts-venv python; then `KEEP_TAKES=1 ... voice` + `word_times.py`), `name_test34.py` + `scratchpad/L034/names.txt`
+(the pronunciation test), `make_script34.py` (wrote script.json's text / spoken / gap: do NOT re-run, the voice is frozen),
+`assemble_facts34.py` (built facts.py: do NOT re-run; later blocks are appended by hand), `assemble_items34.py` (built
+items.py from `scratchpad/L034/items/*.py` + L033's generic items: do NOT re-run once a later stage edits items.py),
+`measure34.py`, `word_mask34.py`, `merge_vc.py` (from L033, for later stages).
+
+## Known quirks and traps
+
+- `cond` = Khand SemiBold (caps 0.688 em, condensed); `fig` = Rajdhani Bold (0.656); `sten` = Yatra One (0.672; a wide
+  painted face: keep painted words short); `serif` = Laila Medium (0.734); `mono` = Space Mono Bold; `hand` = Kalam. All
+  have ₹ ≈ · × − –; **none has →** (use `items.Arrow`). The engine resolves custom roles from `fonts/<role>.ttf`.
+- make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year; after take 1 the years must not step
+  back (see Honesty rules); "mid-1800s" does not match (no word boundary).
+- `kit.Num` with `spin_from` shows "?" per digit and keeps letters ("? JUL ????"): good for dates; ordinals use LitTxt.
+- `Plate` subs stay hidden until the plate is lit (`subs_early=True` shows them pale from the start).
+- `Courier` keys are built by scene.py AFTER every chapter: a chapter cannot read `ctx.courier` (it does not exist yet);
+  use `ctx.hop` / `ctx.tags` / `ctx.extra_keys`. Two hops to the same station: the later one wins.
+- `RelayBoard.base()` is what `Veil` and `BoardBand` draw: it fills the dark beyond the floor and uses the cached image far
+  away. The tray's sheen and the per-slab tone are in the static drawing (cheap).
+- A render worker re-loads scene.py, the chapters, items.py and facts.py for every chunk: never leave a half-written file
+  in the film folder while a render runs (work in a scratch copy: `L034_PROJECT=<dir>` for probe_ch.py; the copy needs
+  `scratchpad/L034/_kit` -> `films/_kit` (a symlink), as `make_est34.py`'s copy has).
+- Openverse hung (429 retries) on 29 Dec 2026: no new photos in stage 1 (one try; nothing downloaded into the repo).
+- Chatterbox: lines with spelled acronyms ("N S E", "D P", "G S T") score low on the small.en check (Whisper writes the
+  letters back as a word) and burn all four attempts: the voice build took 57 min for 106 lines. That is expected; the
+  medium.en check is the judge.
+
+## Remaining checklist
+
+- [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the
+      voice (built, checked with small.en and medium.en on all 106 lines, FROZEN), meta.json (description measured: 2,256
+      / 3,717 bytes), photos.json + assets (3 reused: P01-P03), credits.md (draft), LAYOUT.md, the scaffold (scene.py,
+      items.py, probe_ch.py), chapter 1 built, probed, checked, stripped, 720p draft with its frames sheet.
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`
+      and `fonts/` with the film (the owner's job: this stage does not commit or push).
+- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 26-56, a stage-2 facts block if needed,
+      recreations, the 1->2, 2->3, 3->4 turns stripped, contact sheets, 720p drafts, checks34 0 findings, rule434 clean.
+- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`): OPEN QUESTION A answered (4C), B answered (5B), the contract note with
+      dated rates, the CAS page, the demat tiers.
+- [ ] Stage 4: chapter VI (`ch06.py`: OPEN QUESTION C answered, Karvy as SEBI found, the reforms, the IPF's limit, the five
+      lessons), the finale and end screen (`chapters/finale.py`; the right 40 % empty for the last 16 s), continuity, sound
+      and score, the mix, Whisper on the mix, the full 1080p render with captions and its review, the thumbnail (hook frame),
+      `credits.md`, the pipeline files (`tools/film_spec.py`).
+
