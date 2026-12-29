@@ -36,3 +36,13 @@ Stage 2 (29 Dec 2026, chapters II-III):
   facts/stage2_block_s2.py   a copy of facts.py's STAGE-2 BLOCK (the block lives in facts.py; this is a copy, not a source
                        to re-assemble from)
   items/stage2_items_s2.py   a copy of items.py's stage-2 items section (same: items.py is the source)
+
+Stage 3 (29 Dec 2026, the 3E fix and chapters IV-V):
+  heroes34_s3.py       hero / typed of lines 57-85 (what chapters 4-5 build) and line 54's hero (3E's "????" year);
+                       asserts id / text / spoken / gap_after of all 106 lines against script_frozen.json and that nothing
+                       outside 54 and 57-85 changes; then run make_beats.py
+  probe3e34.py         python3 probe3e34.py PROJECT OUT.jpg [t0 t1 step]: 3E's lower row, the cycle label and its year at
+                       every step (default 204-220 s every 0.25 s) with a 720p crop sheet; prints WRONG for a year beside
+                       the wrong cycle
+  facts/stage3_block_s3.py   a copy of facts.py's STAGE-3 BLOCK (facts.py is the source)
+  items/stage3_items_s3.py   a copy of items.py's stage-3 items section (items.py is the source)

@@ -191,9 +191,9 @@ def build(film, doc, ctx):
     note(F.CYCLE_2000_SUB, ex + 880, ey - 75, te, size=80, align="left")
     add(TierSteps(ex - 1750, ey + 150, 5, [(t5, 5), (t3, 3), (t2, 2), (t1, 1)], te, w=TW, h=TH, gap=TG, lit=(t1, 0, 1)))
     add(StepLabel(ex - 700, ey + 250, 230, [(t5, "T+5"), (t3, "T+3"), (t2, "T+2"), (t1, "T+1")], te, rgb=ACCENT_DEEP, spin="T+?"))
-    q = "".join("?" if ch_.isdigit() else ch_ for ch_ in F.IN_T1_DATE)          # "?? JAN ????"
+    # the year waits as a dim "????" from each step until its own year is spoken (stage 3: T+1 too, never "T+1 2003")
     add(StepLabel(ex - 290, ey + 250, 120, [(y01, "2001"), (t3, "????", DIMTXT), (y02, "2002"), (t2, "????", DIMTXT), (y03, "2003"),
-                                            (t1, q, DIMTXT), (t_jan, F.IN_T1_DATE)], te, rgb=INK, spin="????"))
+                                            (t1, "????", DIMTXT), (t_jan, F.IN_T1_DATE)], te, rgb=INK, spin="????"))
     add(Txt(F.CYCLE_UNIT_SUB, ex - 700, ey + 345, 80, t5, rgb=MUTE, align="left", track=0.05))
     add(Txt(F.PHASED_S, ex + 380, ey + 250, 80, t_step, rgb=MUTE, align="left", track=0.05))
     yx = lambda yr: ex - 1700 + (yr - 2000) * 3400.0 / 23.0      # noqa: E731  (the year axis, true scale)

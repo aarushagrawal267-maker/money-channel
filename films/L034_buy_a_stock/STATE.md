@@ -1,12 +1,12 @@
 # L034_buy_a_stock: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (29 Dec 2026)
+STATE: STAGE 3 DONE (29 Dec 2026)
 
-**Stages 1 and 2 are done: facts, script, the voice (FINAL, frozen), metadata, photos, the look and layout, the scaffold,
-chapter 1 (stage 1) and chapters 2-3 (stage 2: built, probed, checked, drafted).** Chapters IV-VI and the finale are still
-placeholders (the camera visits their stations over a TO BUILD line, the courier hops with it), so the film builds and
-probes end to end. Nothing is uploaded, scheduled, committed or pushed. Stage 2's work is in "Done (stage 2)" and "For
-stage 3 (and 4), from stage 2" below.
+**Stages 1-3 are done: facts, script, the voice (FINAL, frozen), metadata, photos, the look and layout, the scaffold,
+chapter 1 (stage 1), chapters 2-3 (stage 2) and chapters 4-5 + the 3E year fix (stage 3: built, probed, checked,
+drafted).** Chapter VI and the finale are still placeholders (the camera visits their stations over a TO BUILD line, the
+courier hops with it), so the film builds and probes end to end. Nothing is uploaded, scheduled, committed or pushed.
+Stage 3's work is in "Done (stage 3)" and "For stage 4, from stage 3" below (read stage 2's sections too).
 
 Long cinematic film, 1920x1080, **7:31.3 (451.342 s)**, 106 lines, **1,370 spoken words**, 6 takes (= the 6
 chapters; lines 105-106, the finale, are inside take 6). **"What Happens When You Buy a Share in India? Who Holds It?"**
@@ -472,6 +472,251 @@ lobby). Not a cut-away, not a wall, not a map, not L030's telephone exchange.
 - **Optional T+0** (`F.T0_S`) is not shown in 3F (the tray was full; it is optional in the brief). P02 is not used.
 - The **strongbox** lid opens to 100° (its lining shows as a dark strip above the box): a stylised top view.
 
+## Done (stage 3, 29 Dec 2026): the 3E fix, chapters IV-V
+
+- **The 3E fix (job A, first)**: `out/contact_ch03.jpg` (made at 09:38:00, before stage 2's last ch03.py write at 09:38:27)
+  showed "T+1 2003" at 216.5 s; the final stage-2 code and `out/draft_ch03.mp4` already showed a dim "?? JAN ????" there.
+  To match the brief exactly the year label now waits as a dim **"????"** from every step until its own year is spoken
+  (`chapters/ch03.py` 3E: steps 2001 on "two thousand one", "????" from T+3, 2002, "????" from T+2, 2003, "????" from T+1
+  (216.32), **27 JAN 2023 on "January" (217.59)**). Re-probed every 0.25 s from 204 s to 220 s with
+  `tools/probe3e34.py` (prints the cycle and year label at each step + a crop sheet `scratchpad/L034/p3e.jpg`): **no wrong
+  year at any step**; `checks34.py ... 203 222 0.2`: 0 findings; `out/contact_ch03.jpg` re-made from the final code. The
+  ch03 draft was not re-rendered (the change only swaps a placeholder string; the 720p draft already had no wrong year).
+- `chapters/ch04.py` (row 4, y 12,600, travelled LEFT: 4A..4F at x = 27,000 ... 0) and `chapters/ch05.py` (row 5, y 16,800,
+  RIGHT: 5A..5F at x = 0 ... 27,000); each module's docstring lists its stations. All six trays of each row are used, every
+  station is laid out on arrival (pale labels, "?" figures, dashed outlines), each calls `ctx.hop`. Real objects again (locker
+  cabinets whose door opens, a certificate stamped and torn, an envelope a page slides out of, tiers, a contract note that
+  unrolls and inks in row by row, a magnifier, a year planner that receipts fly into, a steel ruler, tick boxes); cards only
+  for labels and sources. **Camera moves that reveal**: 4D pushes in on the CAS page as it lands (zoom 1.30) and pulls back
+  on "shows" to reveal NSDL's quote lit; 5B pushes in on the bill's 12-px sliver at the end of the true-scale ₹10,000 bar
+  (zoom 1.80) while "about ₹38: under 0.4%" is spoken and pulls back as the magnifier is set down and the bill is drawn
+  magnified. Both are framed so every text is wholly in or out (checks clean).
+- **The courier**: arrives T+1 at 4A; at 4C it slides off the dock INTO the opened locker compartment on "in your name"
+  (`ctx.extra_keys`: dock 258.56 -> inside 259.16, inside until 267.85) and is **re-coded YOURS** (258.98, orange ping);
+  it leaves the locker at 267.85 as the camera starts to glide and reaches 4D's dock at 269.0 (`ctx.hop(4, 3, 269.0,
+  dur=0.9)`: scene.py's key "(t − dur, previous dock)" = 268.10, so locker -> 4C dock in 0.25 s, then along the runner).
+  4F's hop is 289.15 (the 4E -> 4F glide starts at 288.05 so 4F holds ~0.7 s before the turn). YOURS stays through V.
+- `facts.py` **STAGE-3 BLOCK** (after stage 2's block, above the "later stages" line; the MODEL BLOCK and the stage-1 and
+  stage-2 blocks untouched: facts.py's first 1,115 lines are byte-identical to stage 2's; a copy of the block in
+  `tools/long_film/L034/facts/stage3_block_s3.py`). A name scan found no earlier name re-bound. Every on-screen string of
+  IV-V not already in the earlier blocks, computed and asserted (quotes asserted against the research docstring): 4A
+  `DEP_CARD_S`, `NSDL_NAME/_DATE`, `CDSL_NAME/_DATE`, `NSDL_OPS_S` SINCE NOV 1996, `CDSL_SET_S`, `DEMAT_WORD_S`, `COINED_S`
+  COINED BY NSDL, `COINED_TAG_S` AS TOLD BY NSDL, `DEMATZ_S` SHARES IN ELECTRONIC FORM (SEBI FAQ), the sources; 4B
+  `CERT_*`, `STATUTE_S` 2 MONTHS, `STATUTE_LBL_S`, `BAD_DELIVERY_S`, `PAGE4_HEAD_S` / `PAGE4_QUOTE` (= `PAPER_QUOTE`),
+  `DEMAT_ONLY_T_S` TRANSFERS: DEMAT ONLY, `DEMAT_ONLY_D_S` SINCE 1 APR 2019 · SEBI, `HOLD_PAPER_S` (not shown: no room);
+  4C `WHO_S`, `LOOP_A_HEAD_S`, `LOOP_A_Q_S`, `ANSWERED_S`, `DEP_CAB_S`, `NAME_CARD_S` YOUR NAME, `REG_OWNER_S`,
+  `REG_SUB1_S/2_S`, `APP_SHOWS_S` / `DEP_HOLDS_S` (not shown), `APP_SCREEN_S` HOLDINGS, `DIV_*`, `VOTE_*`; 4D `CAS_*`
+  (`CAS_ROWS`: HOLDER · YOUR NAME, PAN · XXXXXXXXXX, DEMAT A/C · XXXX XXXX XXXX XXXX, HOLDINGS, EXAMPLE SHARE · QTY 100;
+  `CAS_SENT_S` SENT BY NSDL / CDSL; `CAS_QUOTE_S` 'REFLECTS TRUE STATUS OF YOUR INVESTMENTS'); 4E `DEMAT_HEAD_S`,
+  `TIERS_PEOPLE` 14, `UNIT_PEOPLE_S` PALE TIER = 1 CRORE PEOPLE, `NEQ_S` ACCOUNTS ≠ PEOPLE, `MULT_NOTE_S` COMPUTED · 24.65 ÷
+  4.09; 4F `NEXT_BILL_S`, `LOOP_B_CARD` (1C's card B as ch01 shows it); 5A `NOTE_HEAD_S`, `EXAMPLE_TAG_S`, `NOTE_META1/2_S`,
+  the rates (`STT_RATE_S` 0.1%, `STAMP_RATE_S` 0.015%, `GST_RATE_S` 18%, `NSE_TXN_S` ₹307, `SEBI_FEE_S` ₹10, all from the
+  MODEL BLOCK's constants) and **`NOTE_TABLE`** (9 rows: label, rate · effective date, amount; the six charge rows are stage
+  1's `NOTE_ROWS_S`); 5B `TOTAL_*`, `SLIVER_FRAC`, `MAG_BLOCKS` / `MAG_*_S`, `OVER_HALF_S` OVER HALF · ≈ 53% · COMPUTED; 5C
+  `TARIFF_HEAD_S`, `SCEN_A/B_LBL_S`, `B_TOTAL_S` ≈ ₹69, `B_EXACT_S` (₹69.45 · ≈ 0.7%), `A_EXACT_S`, `BAR_A` / `BAR_B` (blocks
+  summing to a_rt / b_rt), `BAR_LBL`, `STT_BOTH_S`, `SMALL_S`, `ONE_SCALE_S`; 5D `DP_HEAD_S`, `SALE_*`, `DP_10K_PCT_S` ≈
+  0.15%, `DP_1K_PCT_S` ≈ 1.5%, `DP_*_NOTE_S`, `GRID_UNIT_S`, `DP_CELLS`; 5E `CAL_*`, `PER_MONTH`, `TRIPS_YEAR_S`,
+  `FREQ_NOTE_S` COMPUTED · 48 × ₹37.59 = ₹1,804, `FREQ_FIG_S` / `FREQ_UNIT_S`; 5F `CGT_HEAD_S`, `ST_/LT_LBL_S`,
+  `ST_/LT_RATE_S`, `EXEMPT1/2_S`, `CGT_DATE_S` RATES AS ANNOUNCED 23 JUL 2024 · NOT TAX ADVICE, `CGT_SRC_S`, `FAST_S` /
+  `CHEAP_S` / `SAFE_S`. `python3 films/L034_buy_a_stock/facts.py`: every assert passes.
+- **New items** in `items.py` ("stage-3 items" at the end; listed in its docstring "Added in stage 3"): `Locker`,
+  `Certificate`, `WindowPhone`, `Envelope`, `SlidePage`, `NoteSheet` (+ `foot=`), `Till`, `SplitBar`, `Magnifier`,
+  `PctGrid`, `CalendarSlips`, `PaleTierRow`, `PaperClip`, `MonthRuler`. Moving / covered texts report through
+  `texts_for_check(res, t)` (SlidePage reports nothing while it moves or before it lands; NoteSheet only the unrolled rows,
+  placeholders before lit; SplitBar its labels after the fill). Stage 1-2 items, `scene.py`, ch01-ch02 and the kit are
+  unchanged; ch03 changed only in 3E's year placeholder.
+- `script.json`: hero / typed of lines 57-85 rewritten to what is built, and line 54's hero (the "????" year)
+  (`tools/long_film/L034/heroes34_s3.py`: asserts id / text / spoken / gap_after of all 106 lines against the frozen copy
+  and that nothing outside 54 and 57-85 changes; a diff confirms only hero / typed of those lines differ). `make_beats.py`:
+  **0 warnings**, 7:31.3. Voice files untouched (md5 of `audio/words.json`, `timing.json`, `narration.m4a` as in
+  `voice_hash.txt`).
+- `photos.json`: recreations **R5** (NSE's review page, 4B), **R6** (chapter IV's drawings), **R7** (chapter V's drawings);
+  no photo added or searched. `credits.md` (draft) lists R5-R7.
+
+### What chapter 4 contains (IV · THE VAULT, lines 57-72)
+
+- A (57-58) 1B's card 4 (4 · DEPOSITORY · NSDL / CDSL) lit on "depository"; two GENERIC steel locker cabinets (3 x 3 doors,
+  blank brass plates), one per depository, each with a paper plate: NSDL (SINCE NOV 1996, hidden until lit) on "N S D L",
+  CDSL (SET UP 1999) on "C D S L", each cabinet's outline lit with its plate; right: AS TOLD BY NSDL (orange tag), DEMAT
+  painted in Yatra One and COINED BY NSDL lit on "coined", SHARES IN ELECTRONIC FORM on "demat"; NSDL · OUR STORY · UPDATED
+  29 DEC 2026 / CDSL · BUSINESS STANDARD · 9 JUL 2015.
+- B (59-62) a GENERIC paper share certificate (engraved border, title SHARE CERTIFICATE, blank ruled lines, an empty seal,
+  scribbles; ILLUSTRATION · NO REAL COMPANY OR DESIGN); top right A PAPER TRANSFER: an orange line from "much" that reaches
+  the statutes' limit as 2 MONTHS lands on "two months" (bracket; LIMIT IN THE STATUTES) and runs on past it as an arrow with
+  an open dashed end (no end date: none is published); BAD DELIVERY stamped on the certificate on "bad"; NSE's sentence on
+  a RECREATION page (NSE MARKET REVIEW · 2000 / RECREATION · ONLY THE PUBLISHED WORDS), line 1 highlighted on "theft",
+  line 2 on "other"; the certificate's corner tears off on "mutilation"; TRANSFERS: DEMAT ONLY / SINCE 1 APR 2019 · SEBI
+  lit on "only".
+- C (63-66) WHO HOLDS IT? on "holds"; 1C's ring A (Ring r 62, "A" in sten 92) with OPEN QUESTION A / DOES THE APP HOLD
+  IT?; a GENERIC locker cabinet with a printed band THE DEPOSITORY · NSDL / CDSL, one wide compartment and three small
+  doors; on "in your name" its brass card holder's name card YOUR NAME lights, the door swings open (to 96 deg: a thin
+  steel edge at the hinge) and the carrier slides inside, re-coded YOURS; on "beneficial" BENEFICIAL OWNER: YOU (orange),
+  on "owner" REGISTERED OWNER: THE DEPOSITORY / IN THE COMPANY'S BOOKS / 'IN A FIDUCIARY CAPACITY' / SEBI · FAQ ON THE
+  DEPOSITORY SYSTEM; the generic phone (HOLDINGS; A GENERIC APP · NO REAL BROKER) whose screen is a window frame onto the
+  compartment (the carrier inside): on "window" the frame lights orange, two dashed sight lines run to the compartment and
+  ANSWERED is stamped under question A; DIVIDENDS · WHEN DECLARED ticked on "dividends", A VOTE · AGM / EGM · E-VOTING on
+  "vote"; SEBI · INVESTOR CHARTER (RTAs) · 26 NOV 2021. (The ownership words are as facts.py has them; never "the company
+  knows your name", never "the broker never touches your shares"; the U board then paints stage 1's PAYOFF[4].)
+- D (67-68) a paper window envelope (no address text) with a big CAS printed on it (lit on "C A S"); on "statement" a
+  GENERIC CAS page slides out of it and lands on "C A S" (CAS · NSDL / CDSL; HOLDER · YOUR NAME; PAN · XXXXXXXXXX; DEMAT A/C
+  · XXXX XXXX XXXX XXXX; HOLDINGS; EXAMPLE SHARE · QTY 100; RECREATION / EXAMPLE · NO REAL PERSON); push-in on the page;
+  SENT BY NSDL / CDSL stamped on it on "directly"; pull back on "shows": 'REFLECTS TRUE STATUS OF YOUR INVESTMENTS' · NSDL ·
+  KNOW YOUR CAS lights; the holding row highlighted on "really".
+- E (69-71) DEMAT ACCOUNTS · NSDL + CDSL (BUSINESS STANDARD · 5 SEP 2022; 7 DEC 2026) on **ONE TIER = 1 CRORE ACCOUNTS** (a
+  DARK tag, and a smaller tier, 124 x 196, than 1A's orange-tagged ONE TIER = ONE DAY tier, 170 x 270: no one reads days):
+  4.09 CRORE · ACCOUNTS · MAR 2020 on "four" (4 tiers and a 0.09 sliver set down); 24.65 CRORE · ACCOUNTS · 30 NOV 2026 on
+  "twenty-four" (its row fills, the last tier cut to .65); six orange brackets, each the first row's length, under the
+  second row and ≈ 6× (COMPUTED · 24.65 ÷ 4.09) on "six times"; ACCOUNTS ≠ PEOPLE on "not"; 14 PALE tiers (cream with an
+  orange-deep outline): 14 CRORE / UNIQUE NSE INVESTORS · 17 DEC 2026 / PALE TIER = 1 CRORE PEOPLE on "fourteen"; BUSINESS
+  TODAY · 19 DEC 2026. (The "14 crore" and "unique investors" strings are kept apart: "crore unique investors" is spoken.)
+- F (72) a GENERIC receipt printer prints a CONTRACT NOTE strip during the glide in; NEXT STOP: THE BILL (as 1F's NEXT STOP:
+  THE BOOK) lights on "Now" (the line is 0.93 s long: on its first word, so it is seen before the turn) and 1C's card B (ZERO
+  BROKERAGE, YET ≈ ₹38 / OVER HALF IS A SINGLE TAX / ANSWERED AT STOP V, laid out from the start) gets its orange edge on
+  "bill"; the
+  orange arrow out LEFT at E(72) − 0.05; Veil 0.30; scene.py's turn (U4 painted with PAYOFF[4], the fold down to J5).
+
+### What chapter 5 contains (V · THE BILL, lines 73-85)
+
+- A (73-77) CONTRACT NOTE + AN EXAMPLE tag; RATES AS OF 29 DEC 2026 · NO BROKER NAMED / SCENARIO A · ZERO DELIVERY
+  BROKERAGE; 2A's slip BUY · YOURS ₹100.00 #0417 09:16 clipped (brass clip) to the note, lit on "ten"; the note (3,460 x
+  1,120, three columns: charge | rate · effective date | ₹) unrolls from its paper roll on "contract" with every row laid out
+  pale ("₹?.??"); each row inks in on its word (an orange mark, the amount lands at once, its rate line appears): BUY · 100 ×
+  ₹100.00 · TRADE VALUE · ₹10,000.00 ("ten"), SELL · 100 × ₹100.00 · SAME PRICE · ₹10,000.00 ("sold"), BROKERAGE · SCENARIO A
+  · AS PUBLISHED BY LARGE BROKERS · ₹0.00 ("zero"), STT · BUY · 0.1% ON DELIVERY · UNCHANGED FROM 1 APR 2026 · ₹10.00 ("ten"),
+  STT · SELL · 0.1% ON DELIVERY · EACH SIDE · ₹10.00 (second "ten"), STAMP DUTY · BUY ONLY · 0.015% · FROM 1 JUL 2020 · ₹1.50
+  ("one"), EXCHANGE + SEBI · NSE ₹307/CR FROM 1 MAR 2026 + SEBI ₹10/CR · EACH SIDE · ₹0.63 ("sixty-three"), GST · 18% ON
+  EXCHANGE + SEBI CHARGES · ₹0.11 ("eleven"), DP CHARGE · SELL · PER SCRIP SOLD · INCL. GST · SCENARIO A · ₹15.34
+  ("fifteen"); footer NSE CIRCULARS 27 FEB & 31 MAR 2026 · NSE LEVIES PAGE. Every line reads at 1080p (rates at 80 =
+  22 px caps): no push-in or split was needed. (GST 0.11 is on exchange + SEBI only; the DP charge already includes its GST.)
+- B (78-79) 1C's ring B + OPEN QUESTION B / OVER HALF IS A SINGLE TAX; TOTAL · SCENARIO A ₹37.59 (fig 220) on
+  "thirty-eight", UNDER 0.4% on "under", COMPUTED · ₹37.59 ÷ ₹10,000; THE TRADE · ₹10,000 · TRUE SCALE: a 3,300-px bar whose
+  last 12.4 px (the bill) turn orange on "thirty-eight", labelled UNDER 0.4% ₹37.59 below; push-in (zoom 1.80) on the sliver
+  316.4-318.1; pull back as a brass magnifier is set on it (318.45) with a dashed call-out to the bill drawn MAGNIFIED (STT
+  ₹20.00 | DP ₹15.34 | a pale sliver; STAMP 1.50 · EXCH. + SEBI 0.63 · GST 0.11); ₹20 = STT + OVER HALF · ≈ 53% · COMPUTED
+  on "twenty", the STT block lit orange; ANSWERED stamped beside question B on "S T T".
+- C (80-81) ONE ROUND TRIP · TWO TARIFFS / SCENARIOS AS PUBLISHED BY LARGE BROKERS · 29 DEC 2026 / BOTH BARS ON ONE SCALE
+  (₹1 = 40 px): SCENARIO A · ZERO DELIVERY BROKERAGE: STT ₹20 | pale | DP ₹15.34 → ₹37.59 · UNDER 0.4%; SCENARIO B ·
+  BROKERAGE ₹20 OR 0.1% PER ORDER, THE LOWER · MIN ₹5 (lit on "brokerage"): STT ₹20 | BROKERAGE ₹20 | pale | DP ₹23.60, drawn on "whichever", ≈ ₹69
+  on "sixty-nine" + (₹69.45 · ≈ 0.7%); on "same" both STT blocks light orange and are looped: THE SAME ₹20 OF STT IN BOTH;
+  PALE: STAMP, EXCHANGE + SEBI, GST; SMALL · FOR ONE ROUND TRIP on "small".
+- D (82) DP CHARGE: FLAT · ₹15.34 PER SCRIP SOLD on "flat"; tag 1 SQUARE = 1% OF THE SALE; two 10 x 10 paper grids: SALE ·
+  ₹10,000 (0.15 of one square fills on "flat": ≈ 0.15% · COMPUTED · ₹15.34 ÷ ₹10,000) and SALE · ₹1,000 (lit on
+  "one-thousand"; 1.53 squares fill on "one and a half": ≈ 1.5% · COMPUTED · ₹15.34 ÷ ₹1,000).
+- E (83) A YEAR OF ROUND TRIPS · ILLUSTRATION / ARITHMETIC ILLUSTRATION · NOT A STRATEGY; a paper year planner (JAN-DEC)
+  that 48 small receipts fly into, four to a month (339.4-341.9, the newest flash orange); 4 A MONTH on "month", × 12 = 48
+  ROUND TRIPS as the planner fills, SAME ₹10,000 EACH TIME · SCENARIO A on "ten thousand"; ≈ ₹1,800 / A YEAR on "eighteen"
+  + COMPUTED · 48 × ₹37.59 = ₹1,804.
+- F (84-85) CAPITAL-GAINS TAX · LISTED SHARES; the one dated line RATES AS ANNOUNCED 23 JUL 2024 · NOT TAX ADVICE; UNION
+  BUDGET · UNCHANGED IN BUDGET 2026; a steel ruler at true scale, 0-24 MONTHS (12-month mark orange on "after"), brackets
+  over 0-12 ("within") and 12-24 ("after"); SHORT-TERM · HELD UP TO 12 MONTHS / 20% on "twenty"; LONG-TERM · HELD OVER 12
+  MONTHS / 12.5% on "twelve"; FIRST ₹1.25 LAKH A YEAR / OF LONG-TERM GAINS: EXEMPT on "one point two five"; three tick boxes:
+  FAST (tick, "fast"), CHEAP (tick, "cheap"), SAFE? ('?', orange) from "But" (0.57 s before "safe", the line's last word,
+  so it holds about 0.9 s before the turn); the orange arrow out RIGHT; Veil; scene.py's
+  turn (U5 painted with PAYOFF[5], the fold down to J6, the ch6 placeholder's 6A).
+
+### Checked (stage 3; final code, final timing)
+
+- `out/contact_ch04.jpg` (25 stills: one per line + the transfer arrow, the stamp, the tear, the carrier going in, the
+  window, the CAS push-in, the tiers, 4E complete, 4F) and `out/contact_ch05.jpg` (31 stills: + the unroll, the rows, the
+  push-in on the sliver, the magnifier, the bars, the grids, the planner, the ruler, SAFE?); `out/contact_ch03.jpg`
+  re-made (28 stills, the stage-2 extras; 216.5 s now shows T+1 ????); 1080p stills and sheets of every station and of
+  every frame with the contract note, the CAS page and the ownership wording (looked at, then deleted); the 3->4, 4->5
+  and 5->6 turns stripped (kept: `scratchpad/L034/s3/turns.jpg`: U3 / J4 / 4A, 4F / U4 / J5 / 5A with the note unrolling,
+  5F / U5 / J6 / 6A placeholder; the courier slides the runner each time).
+- 720p drafts with the voice: **`out/draft_ch04.mp4`** (225.4-292.9 s, 2,025 frames in 321 s on 3 workers) and
+  **`out/draft_ch05.mp4`** (289.5-359.0 s, 2,085 frames in 372 s), and frames pulled from them 0.4 s after the hit words
+  (`out/draft_ch04_frames.jpg`, 27; `out/draft_ch05_frames.jpg`, 30): every hit lands on its word. The first drafts showed
+  4F's NEXT STOP (on "bill") and 5F's SAFE? (on "safe") lighting only 0.2-0.36 s before the turn's whip: both now light on
+  their line's first word of the phrase ("Now", "But"); both drafts were re-rendered with the final code.
+- `checks34.py films/L034_buy_a_stock 200 360 0.2`: **0 findings** (662 hold times: 3E, chapters IV-V and the turns).
+  `rule434.py films/L034_buy_a_stock 40 85`: only line 61's NSE sentence on its RECREATION page (the allowed exception).
+  `make_beats.py`: 0 warnings. `python3 films/L034_buy_a_stock/facts.py`: every assert passes.
+- Fixed after the passes: two texts under 20 px (NSDL's plate sub shrunk by the plate's fit: now SINCE NOV 1996; the YOUR
+  NAME card: taller); the note's first row sat under the paper roll (rows moved down); the paper clip hid the slip's B; 5C's
+  single loop round both STT blocks cut through scenario B's label (two loops); BOTH BARS ON ONE SCALE touched the docked
+  carrier (moved to the A row); the torn corner turned about the certificate's centre and fell onto its note (now turns
+  about its own centre); DIVIDENDS / WHEN DECLARED ran together; the ANSWERED stamp touched question A; the ruler's 24
+  MONTHS label reached the tray edge (ruler shortened); 4C's bottom notes nearly touched (phone moved left, source up); 4F
+  was sparse (1C's card B added as the hook to V); the CAS page's CAS was small (a big CAS on the envelope, lit on "C A S").
+- **Rule 5: the brief's suggested wordings that type the voice were re-worded** (rule434 / make_beats would flag them):
+  NSDL SAYS IT COINED THE WORD -> AS TOLD BY NSDL + COINED BY NSDL; MUCH LONGER THAN THE 2 MONTHS ALLOWED -> 2 MONTHS /
+  LIMIT IN THE STATUTES + the arrow running past it; TRANSFERS ONLY IN DEMAT -> TRANSFERS: DEMAT ONLY; IN YOUR NAME (door) ->
+  the name card YOUR NAME; FROM THE DEPOSITORY DIRECTLY -> SENT BY NSDL / CDSL; 14 CRORE UNIQUE INVESTORS kept as two strings;
+  MORE THAN HALF -> OVER HALF · ≈ 53%; ₹20 OR 0.1% PER ORDER, WHICHEVER IS LOWER -> SCENARIO B · BROKERAGE ₹20 OR 0.1%
+  PER ORDER, THE LOWER · MIN ₹5; SMALL ON ONE TRADE -> SMALL · FOR ONE ROUND TRIP; THE DP CHARGE IS FLAT -> DP CHARGE: FLAT · ₹15.34 PER
+  SCRIP SOLD; FOUR ROUND TRIPS A MONTH -> 4 A MONTH / × 12 = 48 ROUND TRIPS; 20% WITHIN A YEAR / 12.5% AFTER, ON GAINS ABOVE
+  -> SHORT-TERM · HELD UP TO 12 MONTHS / LONG-TERM · HELD OVER 12 MONTHS / FIRST ₹1.25 LAKH A YEAR / OF LONG-TERM GAINS:
+  EXEMPT; NOW, THE BILL -> NEXT STOP: THE BILL.
+
+### For stage 4, from stage 3
+
+- **Timing unchanged** (the voice is final). Chapter 6 starts at L(86) = 358.63 s; the 5->6 turn lands on J6 at L(86) −
+  0.45 and chapter 6's first key is due at L(86) + 0.45 .. 0.55 on 6A (x 27,000, y 21,000: row 6 travels LEFT; the dock
+  is each tray's TOP-LEFT corner).
+- **The courier's codes so far**: BUY (1B) -> NSE (1E) -> MATCHED (2B) -> CLEAR (3A) -> T+1 (3C) -> **YOURS (4C, inside
+  the locker)**. It is YOURS through V. VI decides its last code (or keeps YOURS); the finale (line 106 "a share held in
+  your name") can glint the route and end at 4C's locker (x 16,200 − 1,050, y 12,600 − 30: the compartment's centre).
+- **Callbacks now on screen**: (a) **rings A and B are answered** (4C: ring A + OPEN QUESTION A / DOES THE APP HOLD IT? +
+  an InkStamp ANSWERED; 5B: ring B + OPEN QUESTION B / OVER HALF IS A SINGLE TAX + ANSWERED): VI re-draws **ring C** the same
+  way (Ring r 62 width 10 + the letter in sten 92 + an 80-size OPEN QUESTION C + the question at 96 + `InkStamp(F.ANSWERED_S,
+  ..., 80)`), on lines 92-96; (b) **4D's CAS page** (`items.SlidePage` / `DocPage` with `F.CAS_ROWS`, header
+  `F.CAS_PAGE_HEAD_S`, footer `F.CAS_FOOT_S`) suits lesson 3 (CHECK YOUR CAS, NOT ONLY THE APP: line 102) and "what still
+  matters (check your CAS)" after the reforms; (c) **5A's contract note** (`items.NoteSheet` + `F.NOTE_TABLE`) suits lesson
+  1 (READ YOUR CONTRACT NOTE, line 100); **5E's year planner** (`items.CalendarSlips`) and ≈ ₹1,800 suit lesson 2 (COSTS
+  ADD UP WHEN YOU TRADE OFTEN, line 101); (d) **5F's SAFE? box** (`items.TickBox(mark="?")`) is VI's opening question (line
+  85 -> 86): 6A could show it again and tick or leave it (VI answers "safer plumbing", not market safety); (e) **3B's
+  SETTLEMENT SAFETY ≠ INVESTMENT SAFETY** returns with the IPF (lines 97-99) and as lesson 5; (f) the locker (`items.Locker`,
+  `open_k` / `card`) and the generic window phone (`items.WindowPhone`) can return for the reforms (direct payout to your
+  demat, 11 Nov 2024: `F.REFORMS_S[3]`) or the finale; (g) `items.PaleTierRow` (a second unit), `PctGrid`, `SplitBar`,
+  `MonthRuler`, `Magnifier`, `Envelope`, `Certificate` are reusable.
+- New sound-cue kinds from stage-3 items for stage 4: Locker 'click' + 'slide' (the door, 258.5), Certificate 'slide' (the
+  tear, 247.4), WindowPhone 'pop' (261.7), NoteSheet 'slide' (the unroll, 293.2) + 'stamp' per row printed (9 rows, 294.2 ->
+  312.6: a soft printer / stamp tick, not a cash register), Till 'ticks' (288.6), SplitBar / PctGrid 'tick', Magnifier
+  'drop' (318.45), CalendarSlips 'ticks' with dur (339.4 for 2.5 s: a light paper flutter), InkStamp 'stamp' (BAD DELIVERY
+  244.0, ANSWERED 261.8 and 322.1, SENT BY NSDL / CDSL 273.6), TickBox 'pop'. Good fits: a steel locker latch and hinge, a
+  paper tear, an envelope slide, a receipt-printer chatter under 5A's unroll, quiet paper drops for the 48 receipts. Still no
+  cash-register "ding", nothing that gloats over the fees (a fee is not a scandal).
+- **Rule 5 habits**: see "Checked (stage 3)": split or re-word any phrase of 3+ spoken words; numbers in a typed string are
+  stripped by rule434 (so "₹20 OR 0.1% PER ORDER" tokenises to "or per order"), and make_beats compares each comma / · piece
+  of `typed` with the line's `text`. The page quote is the one exception.
+- Speed: a 24-30-still contact sheet takes about 8 s; checks over 160 s about 4 min; the 720p drafts ran on 3 workers at
+  about 2.9 frames/s a worker (`scratchpad/L034/s3/draft_ch04.log`, `draft_ch05.log`).
+- **What is left for stage 4** (unchanged by stage 3): chapter VI (`chapters/ch06.py`, lines 86-104: ring C answered, Karvy
+  only as SEBI found it, the dated reforms, the IPF and its limit, the five lessons, `F.PAST_RETURNS` + `F.DISCLAIMER` on
+  screen), the finale (`chapters/finale.py`, lines 105-106: 1A's two tier rows lit again; the route glinting to 4C's locker
+  for "held in your name": the compartment centre is (15,150, 12,570), its name card (15,150, 12,855); the right 40 % empty
+  from the end screen's start 435.342 s), continuity across I-VI (ch1-5 are final code; re-probe the 5->6 turn once ch06
+  exists), sound (the cue kinds above plus stages 1-2's) and an optional score, the mix and Whisper on the mix (listen to
+  "paise" in 76-77 and "demat" in 58), the full 1080p render with captions and its review, the thumbnail (stage 1 proposed
+  `thumb_t` 9.11 s, 1A complete: decide and LOOK at the png), `credits.md` (R5-R7 already listed), and the pipeline files
+  (`tools/film_spec.py`). Timing is unchanged, so `meta.json` (chapters, end screen, description) needs no re-run of
+  `make_meta34.py` unless stage 4 changes a title.
+
+### Unsure (stage 3)
+
+- **4C's ownership picture**: the depository is drawn as a locker cabinet with your compartment named YOUR NAME and the
+  carrier (the order) placed inside; registered owner = THE DEPOSITORY (in the company's books, 'in a fiduciary capacity')
+  and beneficial owner = YOU are typed as facts.py words them (SEBI FAQ). The picture is a metaphor (a demat account is an
+  electronic record, not a box); the voice and the type carry the facts. The phone's screen shows a window onto the
+  compartment (the app is a window), never an app design.
+- **The CAS page** is a GENERIC recreation (YOUR NAME, XXXX for PAN and account, EXAMPLE SHARE · QTY 100 = stage 2's 100 ×
+  ₹100.00 example); "CAS" is not expanded on screen (the research file never spells it out). NSDL's 'reflects true status of
+  your investments' is shown as a quote with its source; the stamp SENT BY NSDL / CDSL stands for "from the depository
+  directly".
+- **The paper transfer arrow** runs past the 2-month limit with an open dashed end: its length is a picture, not a duration
+  (the research has no figure; the label says only 2 MONTHS / LIMIT IN THE STATUTES).
+- **5B's push-in** shows a thin strip (the bar, its 12-px orange end and UNDER 0.4% ₹37.59) with plain steel around it for
+  about 1.7 s: deliberate (the bill is tiny on the trade's scale), but the frame is mostly empty steel.
+- **The bill's rows**: EXCHANGE + SEBI and GST are round-trip totals (63 and 11 paise, as the voice says); per-side values
+  are not shown (₹0.32 + ₹0.32 would not add to ₹0.63). The SCENARIO B bar's GST (₹3.71) and the small charges are a pale,
+  unlabelled block (rounded block values would not add to ₹69.45); only STT, brokerage and DP carry figures there.
+- **4F holds for about 0.7 s** (line 72 is 0.93 s long): it is read mostly during the glide in; its till starts printing at
+  288.6 so the motion is seen.
+- **5F's dated line** is exactly RATES AS ANNOUNCED 23 JUL 2024 · NOT TAX ADVICE, with UNION BUDGET · UNCHANGED IN BUDGET
+  2026 under it as the source (the research's Budget 2026 note); stage 4 may drop the second line if "one dated line" is
+  read strictly.
+- The brief's alternative 4A re-code (DEMAT) was not used: the carrier keeps T+1 until it is placed in the locker (YOURS).
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Reach, direction | State |
@@ -479,8 +724,8 @@ lobby). Not a cut-away, not a wall, not a map, not L030's telephone exchange.
 | 1 I The tap | `chapters/ch01.py` | 1-25 | 0.40 | 96.67 | 96.3 s | 307 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II The book | `chapters/ch02.py` | 26-39 | 99.47 | 156.66 | 57.2 s | 190 | row 2 (y 4,200), left | BUILT (stage 2) |
 | 3 III The middle | `chapters/ch03.py` | 40-56 | 159.46 | 225.59 | 66.1 s | 219 | row 3 (y 8,400), right | BUILT (stage 2) |
-| 4 IV The vault | `chapters/ch04.py` | 57-72 | 228.39 | 290.05 | 61.7 s | 191 | row 4 (y 12,600), left | placeholder (stage 3) |
-| 5 V The bill | `chapters/ch05.py` | 73-85 | 292.85 | 355.83 | 63.0 s | 202 | row 5 (y 16,800), right | placeholder (stage 3) |
+| 4 IV The vault | `chapters/ch04.py` | 57-72 | 228.39 | 290.05 | 61.7 s | 191 | row 4 (y 12,600), left | BUILT (stage 3) |
+| 5 V The bill | `chapters/ch05.py` | 73-85 | 292.85 | 355.83 | 63.0 s | 202 | row 5 (y 16,800), right | BUILT (stage 3) |
 | 6 VI The guard rails | `chapters/ch06.py` | 86-104 | 358.63 | 432.14 | 73.5 s | 241 | row 6 (y 21,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 105-106 | 435.74 | 442.07 | 6.3 s + 9.27 s tail (end 451.34) | 20 | U6, then the lift-off to the whole floor | placeholder (stage 4) |
 
@@ -639,6 +884,10 @@ items.py from `scratchpad/L034/items/*.py` + L033's generic items: do NOT re-run
 `texts_for_check(res, t)` gets the time when it takes it: moving and covered texts are checked where they are; `rule434.py`
 follows); copies of the stage-2 facts block and items section in `tools/long_film/L034/facts/` and `items/` (copies only:
 facts.py and items.py are the sources). All in both places (scratchpad and `tools/long_film/L034/`, README updated).
+**Stage 3 added** `heroes34_s3.py` (hero / typed of lines 57-85 and line 54's hero; asserts the voice fields of all 106
+lines; then make_beats) and `probe3e34.py PROJECT OUT.jpg [t0 t1 step]` (3E's cycle label and year at every step, with a
+crop sheet; flags a year beside the wrong cycle); copies of the stage-3 facts block and items section in
+`tools/long_film/L034/facts/stage3_block_s3.py` and `items/stage3_items_s3.py` (copies only).
 
 ## Known quirks and traps
 
@@ -661,6 +910,17 @@ facts.py and items.py are the sources). All in both places (scratchpad and `tool
   letters back as a word) and burn all four attempts: the voice build took 57 min for 106 lines. That is expected; the
   medium.en check is the judge.
 
+- (stage 3) `scene.py` builds the courier's keys as "(t_arrive − dur, previous dock), (t_arrive, dock)" per hop and adds
+  `ctx.extra_keys` afterwards (sorted together): to keep the carrier somewhere off its dock (4C's locker) add a key at the
+  place until the moment it should leave, and give the NEXT hop a `dur` so that "t_arrive − dur" falls just after it
+  (`ctx.hop(4, 3, 269.0, dur=0.9)` with the locker key at 267.85). A key left earlier makes it drift slowly back.
+- (stage 3) Marks (`Loop`, `Ring`) are z 20: on paper (`DocPage` / `NoteSheet` z 30) pass `z=40`. `InkStamp` (z 66) checks
+  as text: keep its box clear of other type (OVER). `Plate` subs shrink to fit (`kit.fit`): a long sub can fall under 20 px
+  (NSDL's OPERATING SINCE NOV 1996 did): shorten it. `Certificate`'s torn corner turns about its own centre.
+- (stage 3) `W(i, "two months")`, `W(i, "in your name")`, `W(i, "one and a half")` (several words) work; `W(85, "But")` is
+  the capital B as spoken. Lines 72 ("Now, the bill.", 0.93 s) and 85 end right before a turn: a hit on the line's LAST word
+  is seen for only 0.2-0.4 s before the whip (light it on the phrase's first word).
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the
@@ -672,8 +932,11 @@ facts.py and items.py are the sources). All in both places (scratchpad and `tool
 - [x] Stage 2 (29 Dec 2026): chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 26-56 (make_beats 0
       warnings), the STAGE-2 facts block, 18 new items, recreations R3 / R4, the 1->2, 2->3, 3->4 turns stripped, contact
       sheets, 720p drafts, checks34 0 findings (0-229 s), rule434 clean (1-56).
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`): OPEN QUESTION A answered (4C), B answered (5B), the contract note with
-      dated rates, the CAS page, the demat tiers.
+- [x] Stage 3 (29 Dec 2026): the 3E year placeholder ("????" until each year is spoken; re-probed every 0.25 s 204-220 s),
+      chapters IV-V (`ch04.py`, `ch05.py`): OPEN QUESTION A answered (4C), B answered (5B), the contract note with dated
+      rates, the CAS page, the demat tiers; the STAGE-3 facts block, 14 new items, hero / typed of 54 and 57-85 (make_beats 0
+      warnings), recreations R5-R7, the 3->4, 4->5, 5->6 turns stripped, contact sheets, 720p drafts, checks34 0 findings
+      (200-360 s), rule434 clean (40-85, the page quote excepted).
 - [ ] Stage 4: chapter VI (`ch06.py`: OPEN QUESTION C answered, Karvy as SEBI found, the reforms, the IPF's limit, the five
       lessons), the finale and end screen (`chapters/finale.py`; the right 40 % empty for the last 16 s), continuity, sound
       and score, the mix, Whisper on the mix, the full 1080p render with captions and its review, the thumbnail (hook frame),

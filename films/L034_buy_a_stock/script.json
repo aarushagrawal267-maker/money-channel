@@ -442,7 +442,7 @@
      "id": 54,
      "text": "Step by step, it completed the move to T+1 on 27 January 2023.",
      "spoken": "Step by step, it completed the move to T plus one on the twenty-seventh of January, twenty twenty-three.",
-     "hero": "3E: PHASED IN FROM 25 FEB 2022 on 'Step'; the row shrinks to ONE tier, lit orange, on 'one': T+1; 27 JAN 2023 lands on 'January'",
+     "hero": "3E: PHASED IN FROM 25 FEB 2022 on 'Step'; the row shrinks to ONE tier, lit orange, on 'one': T+1 (its year waits as a dim ????); 27 JAN 2023 lands on 'January'",
      "typed": "PHASED IN FROM 25 FEB 2022 · T+1 · 27 JAN 2023",
      "gap_after": 0.45
     },
@@ -471,128 +471,128 @@
      "id": 57,
      "text": "To a depository. India has two: NSDL and CDSL.",
      "spoken": "To a depository. India has two: N S D L and C D S L.",
-     "hero": "PLAN: 4A: two depositories in plain type: NSDL · NOV 1996 and CDSL · 1999; a generic locker cabinet",
-     "typed": "",
+     "hero": "4A: 1B's card 4 (DEPOSITORY · NSDL / CDSL) lit on 'depository'; two generic steel locker cabinets: NSDL (SINCE NOV 1996) and CDSL (SET UP 1999), each plate and cabinet lit on its spoken letters",
+     "typed": "4 · DEPOSITORY · NSDL / CDSL · NSDL · SINCE NOV 1996 · CDSL · SET UP 1999 · NSDL · OUR STORY · UPDATED 29 DEC 2026 · CDSL · BUSINESS STANDARD · 9 JUL 2015 · T+1 (the carrier's code)",
      "gap_after": 0.45
     },
     {
      "id": 58,
      "text": "NSDL says it coined the word demat.",
      "spoken": "N S D L says it coined the word demat.",
-     "hero": "PLAN: 4A: 'demat' (NSDL coined the word)",
-     "typed": "",
+     "hero": "4A: AS TOLD BY NSDL; the painted word DEMAT and COINED BY NSDL light on 'coined'; SHARES IN ELECTRONIC FORM (SEBI FAQ) on 'demat'",
+     "typed": "AS TOLD BY NSDL · DEMAT · COINED BY NSDL · SHARES IN ELECTRONIC FORM",
      "gap_after": 0.6
     },
     {
      "id": 59,
      "text": "Before depositories, shares were paper certificates.",
      "spoken": "Before depositories, shares were paper certificates.",
-     "hero": "PLAN: 4B: a GENERIC old-style certificate (ILLUSTRATION)",
-     "typed": "",
+     "hero": "4B: a generic paper share certificate (ILLUSTRATION · NO REAL COMPANY OR DESIGN) on the tray",
+     "typed": "SHARE CERTIFICATE · ILLUSTRATION · NO REAL COMPANY OR DESIGN · A PAPER TRANSFER · ? MONTHS · LIMIT IN THE STATUTES",
      "gap_after": 0.4
     },
     {
      "id": 60,
      "text": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
      "spoken": "Transfers took much longer than the two months the rules allowed, and many ended in bad delivery.",
-     "hero": "PLAN: 4B: BAD DELIVERY; much longer than two months",
-     "typed": "",
+     "hero": "4B: a paper transfer as an orange arrow from 'much' running on past the statutes' limit: 2 MONTHS lands on 'two months'; BAD DELIVERY stamped on the certificate on 'bad'",
+     "typed": "2 MONTHS · LIMIT IN THE STATUTES · BAD DELIVERY",
      "gap_after": 0.4
     },
     {
      "id": 61,
      "text": "In NSE's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
      "spoken": "In N S E's words: theft, forgery, mutilation of certificates and other irregularities were rampant.",
-     "hero": "PLAN: 4B: the NSE review's sentence on a RECREATION page (the voice reads it)",
-     "typed": "",
+     "hero": "4B: NSE's sentence on a RECREATION page (NSE MARKET REVIEW · 2000), each line highlighted as the voice reads it; the certificate's corner tears off on 'mutilation'",
+     "typed": "NSE MARKET REVIEW · 2000 · RECREATION · ONLY THE PUBLISHED WORDS · (the page)",
      "gap_after": 0.7
     },
     {
      "id": 62,
      "text": "Today, shares can be transferred only in demat form.",
      "spoken": "Today, shares can be transferred only in demat form.",
-     "hero": "PLAN: 4B: TRANSFERS ONLY IN DEMAT · SINCE 1 APR 2019",
-     "typed": "",
+     "hero": "4B: TRANSFERS: DEMAT ONLY · SINCE 1 APR 2019 · SEBI lights on 'only'",
+     "typed": "TRANSFERS: DEMAT ONLY · SINCE 1 APR 2019 · SEBI",
      "gap_after": 0.6
     },
     {
      "id": 63,
      "text": "So who holds your share?",
      "spoken": "So who holds your share?",
-     "hero": "PLAN: 4C: who holds it? (pays OPEN QUESTION A)",
-     "typed": "",
+     "hero": "4C: WHO HOLDS IT? lights on 'holds'; 1C's ring A and OPEN QUESTION A: DOES THE APP HOLD IT?; the depository's locker cabinet",
+     "typed": "WHO HOLDS IT? · A · OPEN QUESTION A · DOES THE APP HOLD IT? · THE DEPOSITORY · NSDL / CDSL · YOUR NAME · HOLDINGS · A GENERIC APP · NO REAL BROKER",
      "gap_after": 0.5
     },
     {
      "id": 64,
      "text": "The depository holds it in your demat account, in your name.",
      "spoken": "The depository holds it in your demat account, in your name.",
-     "hero": "PLAN: 4C: the locker IN YOUR NAME; the carrier delivers into it",
-     "typed": "",
+     "hero": "4C: on 'in your name' the compartment's name card (YOUR NAME) lights, its door swings open and the carrier slides inside, re-coded YOURS",
+     "typed": "YOUR NAME · YOURS (the carrier's code)",
      "gap_after": 0.4
     },
     {
      "id": 65,
      "text": "You are the beneficial owner. Your app is a window onto that account.",
      "spoken": "You are the beneficial owner. Your app is a window onto that account.",
-     "hero": "PLAN: 4C: BENEFICIAL OWNER: YOU · REGISTERED OWNER: THE DEPOSITORY (FIDUCIARY); the app as a window; ring A ANSWERED",
-     "typed": "",
+     "hero": "4C: BENEFICIAL OWNER: YOU on 'beneficial'; REGISTERED OWNER: THE DEPOSITORY / IN THE COMPANY'S BOOKS / 'IN A FIDUCIARY CAPACITY' (SEBI FAQ) on 'owner'; on 'window' the phone's window frame lights, sight lines run to the locker and OPEN QUESTION A is stamped ANSWERED",
+     "typed": "BENEFICIAL OWNER: YOU · REGISTERED OWNER: THE DEPOSITORY · IN THE COMPANY'S BOOKS · 'IN A FIDUCIARY CAPACITY' · SEBI · FAQ ON THE DEPOSITORY SYSTEM · ANSWERED",
      "gap_after": 0.5
     },
     {
      "id": 66,
      "text": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
      "spoken": "As the owner, you get the company's declared benefits, such as dividends, and a vote at its meetings.",
-     "hero": "PLAN: 4C: declared benefits (dividends), a vote (SEBI investor charter)",
-     "typed": "",
+     "hero": "4C: DIVIDENDS · WHEN DECLARED ticked on 'dividends', A VOTE · AGM / EGM · E-VOTING on 'vote' (SEBI investor charter)",
+     "typed": "DIVIDENDS · WHEN DECLARED · A VOTE · AGM / EGM · E-VOTING · SEBI · INVESTOR CHARTER (RTAs) · 26 NOV 2021",
      "gap_after": 0.5
     },
     {
      "id": 67,
      "text": "And you can check it yourself, in a statement from the depository called a CAS.",
      "spoken": "And you can check it yourself, in a statement from the depository called a C A S.",
-     "hero": "PLAN: 4D: the CAS (generic statement page, RECREATION)",
-     "typed": "",
+     "hero": "4D: a paper window envelope; on 'statement' a generic CAS page (RECREATION / EXAMPLE, XXXX for numbers) slides out and lands on 'C A S'; the camera pushes in on the page",
+     "typed": "CAS · NSDL / CDSL · HOLDER · YOUR NAME · PAN · XXXXXXXXXX · DEMAT A/C · XXXX XXXX XXXX XXXX · HOLDINGS · EXAMPLE SHARE · QTY 100 · RECREATION / EXAMPLE · NO REAL PERSON · 'REFLECTS TRUE STATUS OF YOUR INVESTMENTS' · NSDL · KNOW YOUR CAS",
      "gap_after": 0.35
     },
     {
      "id": 68,
      "text": "It comes from the depository directly, so it shows what you really hold.",
      "spoken": "It comes from the depository directly, so it shows what you really hold.",
-     "hero": "PLAN: 4D: from the depository directly (NSDL)",
-     "typed": "",
+     "hero": "4D: SENT BY NSDL / CDSL stamped on the page on 'directly'; pull back: NSDL's 'REFLECTS TRUE STATUS OF YOUR INVESTMENTS' lights on 'shows'; the holding row highlighted on 'really'",
+     "typed": "SENT BY NSDL / CDSL · 'REFLECTS TRUE STATUS OF YOUR INVESTMENTS'",
      "gap_after": 0.7
     },
     {
      "id": 69,
      "text": "Just before the pandemic, India had about 4 crore demat accounts.",
      "spoken": "Just before the pandemic, India had about four crore demat accounts.",
-     "hero": "PLAN: 4E: ONE TIER = 1 CRORE ACCOUNTS: 4.09 (MAR 2020)",
-     "typed": "",
+     "hero": "4E: DEMAT ACCOUNTS · NSDL + CDSL on ONE TIER = 1 CRORE ACCOUNTS (a dark tag, a smaller tier than ONE TIER = ONE DAY); 4.09 CRORE (MAR 2020) lands on 'four', its tiers set down",
+     "typed": "DEMAT ACCOUNTS · NSDL + CDSL · BUSINESS STANDARD · 5 SEP 2022; 7 DEC 2026 · ONE TIER = 1 CRORE ACCOUNTS · 4.09 CRORE · ACCOUNTS · MAR 2020",
      "gap_after": 0.35
     },
     {
      "id": 70,
      "text": "By last November, it had 24.65 crore: six times as many.",
      "spoken": "By last November, it had twenty-four point six five crore: six times as many.",
-     "hero": "PLAN: 4E: 24.65 (30 NOV 2026), ≈ 6×",
-     "typed": "",
+     "hero": "4E: 24.65 CRORE (30 NOV 2026) on 'twenty-four', its row of tiers filling (the last cut to .65); six brackets of the first row under it and ≈ 6× (COMPUTED · 24.65 ÷ 4.09) on 'six times'",
+     "typed": "24.65 CRORE · ACCOUNTS · 30 NOV 2026 · ≈ 6× · COMPUTED · 24.65 ÷ 4.09",
      "gap_after": 0.4
     },
     {
      "id": 71,
      "text": "But accounts are not people: NSE counts about 14 crore unique investors.",
      "spoken": "But accounts are not people: N S E counts about fourteen crore unique investors.",
-     "hero": "PLAN: 4E: 14 CRORE UNIQUE NSE INVESTORS (17 DEC 2026): ACCOUNTS ≠ PEOPLE",
-     "typed": "",
+     "hero": "4E: ACCOUNTS ≠ PEOPLE on 'not'; 14 pale tiers: 14 CRORE · UNIQUE NSE INVESTORS · 17 DEC 2026 on 'fourteen' (PALE TIER = 1 CRORE PEOPLE)",
+     "typed": "ACCOUNTS ≠ PEOPLE · BUSINESS TODAY · 19 DEC 2026 · 14 CRORE · UNIQUE NSE INVESTORS · 17 DEC 2026 · PALE TIER = 1 CRORE PEOPLE",
      "gap_after": 0.7
     },
     {
      "id": 72,
      "text": "Now, the bill.",
      "spoken": "Now, the bill.",
-     "hero": "PLAN: 4F: NOW, THE BILL -> turn",
-     "typed": "",
+     "hero": "4F: a generic receipt printer prints a CONTRACT NOTE strip; NEXT STOP: THE BILL lights on 'Now', 1C's card B on 'bill'; the orange arrow out left; the turn (U4 painted, J5)",
+     "typed": "CONTRACT NOTE · NEXT STOP: THE BILL · B · ZERO BROKERAGE · YET ≈ ₹38 · OVER HALF IS A SINGLE TAX · ANSWERED AT STOP V",
      "gap_after": 2.8
     }
    ]
@@ -604,104 +604,104 @@
      "id": 73,
      "text": "Here is a contract note for our ₹10,000, bought and later sold at the same price, with zero brokerage.",
      "spoken": "Here is a contract note for our ten thousand rupees, bought and later sold at the same price, with zero brokerage.",
-     "hero": "PLAN: 5A: the CONTRACT NOTE · AN EXAMPLE · RATES AS OF 29 DEC 2026 · SCENARIO A",
-     "typed": "",
+     "hero": "5A: CONTRACT NOTE · AN EXAMPLE (rates as of 29 Dec 2026, no broker named, scenario A) unrolls on 'contract'; 2A's slip BUY · YOURS clipped to it; BUY / SELL 100 × ₹100.00 = ₹10,000.00 ink in on 'ten' / 'sold' (SAME PRICE), BROKERAGE ₹0.00 on 'zero'",
+     "typed": "CONTRACT NOTE · AN EXAMPLE · RATES AS OF 29 DEC 2026 · NO BROKER NAMED · SCENARIO A · ZERO DELIVERY BROKERAGE · BUY · YOURS · ₹100.00 · #0417 · 09:16 · BUY · 100 × ₹100.00 · TRADE VALUE · ₹10,000.00 · SELL · 100 × ₹100.00 · SAME PRICE · BROKERAGE · SCENARIO A · AS PUBLISHED BY LARGE BROKERS · ₹0.00 · NSE CIRCULARS 27 FEB & 31 MAR 2026 · NSE LEVIES PAGE",
      "gap_after": 0.5
     },
     {
      "id": 74,
      "text": "Securities transaction tax: ₹10 on the buy, and ₹10 on the sell.",
      "spoken": "Securities transaction tax: ten rupees on the buy, and ten on the sell.",
-     "hero": "PLAN: 5A: STT ₹10 + ₹10 (0.1% each side)",
-     "typed": "",
+     "hero": "5A: STT · BUY ₹10.00 on 'ten' and STT · SELL ₹10.00 on the second 'ten', each with its rate (0.1% ON DELIVERY · UNCHANGED FROM 1 APR 2026)",
+     "typed": "STT · BUY · 0.1% ON DELIVERY · UNCHANGED FROM 1 APR 2026 · ₹10.00 · STT · SELL · 0.1% ON DELIVERY · EACH SIDE · ₹10.00",
      "gap_after": 0.4
     },
     {
      "id": 75,
      "text": "Stamp duty: ₹1.50, on the buy only.",
      "spoken": "Stamp duty: one rupee fifty, on the buy only.",
-     "hero": "PLAN: 5A: STAMP DUTY ₹1.50 (buy only, from 1 Jul 2020)",
-     "typed": "",
+     "hero": "5A: STAMP DUTY · BUY ONLY ₹1.50 (0.015% · FROM 1 JUL 2020) on 'one'",
+     "typed": "STAMP DUTY · BUY ONLY · 0.015% · FROM 1 JUL 2020 · ₹1.50",
      "gap_after": 0.35
     },
     {
      "id": 76,
      "text": "Exchange and SEBI charges: 63 paise. GST: 11 paise.",
      "spoken": "Exchange and Sebi charges: sixty-three paise. G S T: eleven paise.",
-     "hero": "PLAN: 5A: EXCHANGE + SEBI ₹0.63 · GST ₹0.11",
-     "typed": "",
+     "hero": "5A: EXCHANGE + SEBI ₹0.63 (NSE ₹307/CR FROM 1 MAR 2026 + SEBI ₹10/CR · EACH SIDE) on 'sixty-three'; GST ₹0.11 (18% ON EXCHANGE + SEBI CHARGES) on 'eleven'",
+     "typed": "EXCHANGE + SEBI · NSE ₹307/CR FROM 1 MAR 2026 + SEBI ₹10/CR · EACH SIDE · ₹0.63 · GST · 18% ON EXCHANGE + SEBI CHARGES · ₹0.11",
      "gap_after": 0.4
     },
     {
      "id": 77,
      "text": "And when you sell, a DP charge of ₹15.34.",
      "spoken": "And when you sell, a D P charge of fifteen rupees thirty-four paise.",
-     "hero": "PLAN: 5A: DP CHARGE ₹15.34 (sell)",
-     "typed": "",
+     "hero": "5A: DP CHARGE · SELL ₹15.34 (PER SCRIP SOLD · INCL. GST · SCENARIO A) on 'fifteen'",
+     "typed": "DP CHARGE · SELL · PER SCRIP SOLD · INCL. GST · SCENARIO A · ₹15.34",
      "gap_after": 0.6
     },
     {
      "id": 78,
      "text": "In all, about ₹38: under 0.4% of the trade.",
      "spoken": "In all, about thirty-eight rupees: under zero point four percent of the trade.",
-     "hero": "PLAN: 5B: ₹37.59, UNDER 0.4%: the true-scale bar and its magnifier",
-     "typed": "",
+     "hero": "5B: TOTAL · SCENARIO A ₹37.59 on 'thirty-eight', UNDER 0.4% (COMPUTED) on 'under'; the ₹10,000 trade at TRUE SCALE with the bill a sliver at its end: push-in on the sliver, pull back as a magnifier is set on it and the bill is drawn MAGNIFIED",
+     "typed": "OPEN QUESTION B · OVER HALF IS A SINGLE TAX · TOTAL · SCENARIO A · ₹37.59 · UNDER 0.4% · COMPUTED · ₹37.59 ÷ ₹10,000 · THE TRADE · ₹10,000 · TRUE SCALE · MAGNIFIED · STT ₹20.00 · DP ₹15.34 · STAMP 1.50 · EXCH. + SEBI 0.63 · GST 0.11",
      "gap_after": 0.4
     },
     {
      "id": 79,
      "text": "And ₹20 of it, more than half, is one tax: STT.",
      "spoken": "And twenty rupees of it, more than half, is one tax: S T T.",
-     "hero": "PLAN: 5B: ₹20 = STT (more than half; ring B ANSWERED)",
-     "typed": "",
+     "hero": "5B: ₹20 = STT on 'twenty' (OVER HALF · ≈ 53% · COMPUTED), the STT block lit; 1C's open question B stamped ANSWERED on 'S T T'",
+     "typed": "₹20 = STT · OVER HALF · ≈ 53% · COMPUTED · ANSWERED",
      "gap_after": 0.8
     },
     {
      "id": 80,
      "text": "With brokerage of ₹20 or 0.1% per order, whichever is lower, the same round trip costs about ₹69.",
      "spoken": "With brokerage of twenty rupees or zero point one percent per order, whichever is lower, the same round trip costs about sixty-nine rupees.",
-     "hero": "PLAN: 5C: SCENARIO B: ₹69.45 vs ₹37.59 (the STT block identical)",
-     "typed": "",
+     "hero": "5C: SCENARIO A · ZERO DELIVERY BROKERAGE (₹37.59) and SCENARIO B · BROKERAGE ₹20 OR 0.1% PER ORDER, THE LOWER · MIN ₹5 as stacked bars on one scale, B drawn on 'whichever', ≈ ₹69 on 'sixty-nine'; the two identical STT blocks lit and looped on 'same'",
+     "typed": "ONE ROUND TRIP · TWO TARIFFS · SCENARIOS AS PUBLISHED BY LARGE BROKERS · 29 DEC 2026 · BOTH BARS ON ONE SCALE · SCENARIO A · ZERO DELIVERY BROKERAGE · STT ₹20 · DP ₹15.34 · ₹37.59 · UNDER 0.4% · SCENARIO B · BROKERAGE ₹20 OR 0.1% PER ORDER · THE LOWER · MIN ₹5 · BROKERAGE ₹20 · DP ₹23.60 · ≈ ₹69 · (₹69.45 · ≈ 0.7%) · THE SAME ₹20 OF STT IN BOTH · PALE: STAMP · EXCHANGE + SEBI · GST",
      "gap_after": 0.6
     },
     {
      "id": 81,
      "text": "On one trade, that is small.",
      "spoken": "On one trade, that is small.",
-     "hero": "PLAN: 5C: small on one trade",
-     "typed": "",
+     "hero": "5C: SMALL · FOR ONE ROUND TRIP lights on 'small'",
+     "typed": "SMALL · FOR ONE ROUND TRIP",
      "gap_after": 0.35
     },
     {
      "id": 82,
      "text": "But the DP charge is flat: on a ₹1,000 sale, it would be 1.5%.",
      "spoken": "But the D P charge is flat: on a one-thousand-rupee sale, it would be one and a half percent.",
-     "hero": "PLAN: 5D: the DP charge is flat: 1.5% OF A ₹1,000 SALE",
-     "typed": "",
+     "hero": "5D: DP CHARGE: FLAT · ₹15.34 PER SCRIP SOLD on 'flat'; 1 SQUARE = 1% OF THE SALE: a ₹10,000 sale (≈ 0.15%, a sliver of a square, on 'flat') beside a ₹1,000 sale (≈ 1.5%: one and a half squares, on 'one and a half'), both COMPUTED",
+     "typed": "DP CHARGE: FLAT · ₹15.34 PER SCRIP SOLD · 1 SQUARE = 1% OF THE SALE · SALE · ₹10,000 · ≈ 0.15% · COMPUTED · ₹15.34 ÷ ₹10,000 · SALE · ₹1,000 · ≈ 1.5% · COMPUTED · ₹15.34 ÷ ₹1,000",
      "gap_after": 0.5
     },
     {
      "id": 83,
      "text": "Four round trips a month on the same ₹10,000 would cost about ₹1,800 a year.",
      "spoken": "Four round trips a month on the same ten thousand rupees would cost about eighteen hundred rupees a year.",
-     "hero": "PLAN: 5E: ≈ ₹1,800 A YEAR (four round trips a month; ILLUSTRATION)",
-     "typed": "",
+     "hero": "5E: a year planner that 48 small receipts fly into (4 A MONTH, × 12 = 48 ROUND TRIPS); ≈ ₹1,800 A YEAR on 'eighteen' (COMPUTED · 48 × ₹37.59 = ₹1,804; ARITHMETIC ILLUSTRATION · NOT A STRATEGY)",
+     "typed": "A YEAR OF ROUND TRIPS · ILLUSTRATION · ARITHMETIC ILLUSTRATION · NOT A STRATEGY · JAN ... DEC · 4 A MONTH · × 12 = 48 ROUND TRIPS · SAME ₹10,000 EACH TIME · SCENARIO A · ≈ ₹1,800 · A YEAR · COMPUTED · 48 × ₹37.59 = ₹1,804",
      "gap_after": 0.5
     },
     {
      "id": 84,
      "text": "Gains are taxed too: 20% within a year, and 12.5% after that, on gains above ₹1.25 lakh a year.",
      "spoken": "Gains are taxed too: twenty percent within a year, and twelve and a half percent after that, on gains above one point two five lakh rupees a year.",
-     "hero": "PLAN: 5F: capital-gains tax, one dated line (NOT TAX ADVICE)",
-     "typed": "",
+     "hero": "5F: CAPITAL-GAINS TAX, one dated line (RATES AS ANNOUNCED 23 JUL 2024 · NOT TAX ADVICE); a holding-period ruler (0-24 months): SHORT-TERM 20% on 'twenty', LONG-TERM 12.5% on 'twelve', FIRST ₹1.25 LAKH A YEAR OF LONG-TERM GAINS: EXEMPT on 'one point two five'",
+     "typed": "CAPITAL-GAINS TAX · LISTED SHARES · RATES AS ANNOUNCED 23 JUL 2024 · NOT TAX ADVICE · UNION BUDGET · UNCHANGED IN BUDGET 2026 · 0 · 6 · 12 · 18 · 24 MONTHS · SHORT-TERM · HELD UP TO 12 MONTHS · 20% · LONG-TERM · HELD OVER 12 MONTHS · 12.5% · FIRST ₹1.25 LAKH A YEAR · OF LONG-TERM GAINS: EXEMPT",
      "gap_after": 0.7
     },
     {
      "id": 85,
      "text": "So the system is fast, and it is cheap. But is it safe?",
      "spoken": "So the system is fast, and it is cheap. But is it safe?",
-     "hero": "PLAN: 5F: FAST · CHEAP · SAFE? -> turn",
-     "typed": "",
+     "hero": "5F: FAST ticked on 'fast', CHEAP ticked on 'cheap', SAFE? ('?') from 'But is it safe?'; the orange arrow out right; the turn (U5 painted, J6)",
+     "typed": "FAST · CHEAP · SAFE?",
      "gap_after": 2.8
     }
    ]

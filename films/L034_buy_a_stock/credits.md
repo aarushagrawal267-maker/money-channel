@@ -24,6 +24,17 @@ No logo is drawn anywhere; NSE, BSE, NSE Clearing, NSDL, CDSL and SEBI are named
   orange string, a paperweight, BUYER / SELLER cards (never a person), a 1,800-dot tally, bars, a banyan leaf, a docket.
 - R4 chapter III's drawings (stage 2): the NSE CLEARING block, a strongbox (CORE SGF), a falling price (ILLUSTRATION · NO
   REAL COMPANY), chapter I's clock with a day window, tiffin tiers (ONE TIER = ONE DAY), a year axis, a tape at true scale.
+- R5 NSE's review page (4B, stage 3): only its published sentence on the paper era ("Theft, forgery, mutilation of
+  certificates and other irregularities were rampant."), labelled RECREATION, header NSE MARKET REVIEW · 2000.
+- R6 chapter IV's drawings (stage 3): GENERIC steel locker cabinets (NSDL / CDSL in plain type, no logo), a GENERIC paper
+  share certificate (ILLUSTRATION · NO REAL COMPANY OR DESIGN) stamped BAD DELIVERY and torn, a paper transfer drawn past
+  the statutes' 2 months, the generic phone as a window, a window envelope and a GENERIC CAS page (RECREATION / EXAMPLE: YOUR
+  NAME, PAN and account as XXXX, an example holding), tiffin tiers (ONE TIER = 1 CRORE ACCOUNTS; pale tiers = 1 crore
+  people), a generic receipt printer.
+- R7 chapter V's drawings (stage 3): THE CONTRACT NOTE (AN EXAMPLE · RATES AS OF 29 DEC 2026 · SCENARIO A · NO BROKER
+  NAMED; every rate with its effective date), 2A's example slip clipped to it, a true-scale bar with a magnifier, two
+  stacked bars (scenarios A and B as published by large brokers, none named), two 10 x 10 grids (1 square = 1 % of the
+  sale), a year planner with 48 receipts (ARITHMETIC ILLUSTRATION · NOT A STRATEGY), a months ruler, tick boxes.
 
 ## Sound, voice, fonts
 
