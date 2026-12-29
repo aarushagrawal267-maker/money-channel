@@ -1,0 +1,9 @@
+cd3ed1196b2e9bc166a34eb628f5354f  audio/takes/T01_two_markets.wav
+4efc14518a3240714a5012a11149f405  audio/takes/T02_the_paper.wav
+2547fb21b8334b6c919db594790cac56  audio/takes/T03_the_boom.wav
+779b4402b3736bbe73e3524e70ada68f  audio/takes/T04_the_break.wav
+f503c01f01671817181c90319503da26  audio/takes/T05_what_was_found.wav
+27a548055abf77299e4ee9ca05f8a66f  audio/takes/T06_what_changed.wav
+87ae76c2db7c56f218c11ba9b31b62c7  audio/narration.m4a
+cba5fff87605cbad7cc8d385e3e78394  audio/timing.json
+6b549bc134f1597056e2e4cf63926896  audio/words.json

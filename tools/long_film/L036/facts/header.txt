@@ -1,0 +1,50 @@
+L036_scam_1992: every number the film shows or says (stage 1, 29 Dec 2026). READ THIS BEFORE ANY CHAPTER.
+
+"1992 Scam Explained: How ₹3,500 Crore Slipped Out of Banks". Long film, 16:9, 6 chapters + a finale, airs Wed 27 Jan
+2027, 23:30 IST. A NEW topic, pillar markets, currency INR (lakh / crore), India audience first. NO NEW RESEARCH: every
+fact, figure, date and quote comes from pipeline/specs/L036_scam_1992_research.py and
+pipeline/specs/L036_scam_1992_sources.md (built 29 Dec 2026). The JPC report was NOT read: none of its findings is used.
+
+Layout of this file:
+  1. this docstring: the film's care rules, then the research file's docstring VERBATIM (its sources, tag by tag)
+  2. THE MODEL BLOCK: lines 237-740 of pipeline/specs/L036_scam_1992_research.py copied VERBATIM (conversions, the two
+     markets, the mechanism, the amounts, the Sensex, the dated timeline, the changes, the derived values, TRUE_SCALE,
+     every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS). Checked equal line by
+     line by stage 1 (assemble_facts36.py). LATER STAGES NEVER EDIT IT.
+  3. THE FILM BLOCK (stage 1): formatters (grp / inr / cr: Indian grouping), dated source labels, the unit (ONE BUCKET =
+     ₹100 CRORE), every on-screen string of chapter 1, the voice's figures for chapters 2-6 (asserted now, so later
+     stages only lay them out), CHAPTERS (the chapter plates), PAYOFF (the payoff plates), LEGEND.
+  4. Later stages ADD their own blocks at the END (above the `__main__` line; never inside 2 or 3). Before adding one,
+     scan for names already bound.
+`python3 films/L036_scam_1992/facts.py` re-runs every assert and prints a summary.
+
+CARE RULES (the research file's CARE section and the stage-1 brief; every stage, every frame)
+- OFFICIAL FINDINGS IN THEIR OWN WORDS, attributed and dated ("the RBI's Janakiraman Committee found, in 1992-93, ...").
+  The committee's numbers are "PROBLEM EXPOSURE" (money paid out with nothing, or worthless paper, held in return):
+  NEVER "losses", "loot", "stolen", "profit". Quotes only exactly as this file gives them.
+- COURT OUTCOMES ONLY. Harshad Mehta (died 31 Dec 2001) is named ONCE in the voice (line 84) with documented facts only:
+  the Special Court convicted him in Sept 1999 in the Maruti Udyog funds case (about ₹39 crore); he died while his appeal
+  was pending; on 14 Jan 2003 the Supreme Court, 2-1, confirmed that conviction. No adjectives ("mastermind", "Big Bull",
+  "kingpin", "genius"), no motives, lifestyle, wealth, health or family; never in the title, thumbnail or the
+  description's first line; no photo of him or anyone. The committee's "one broker" (line 54) stays unnamed.
+- NO LIVING INDIVIDUAL NAMED: brokers, bankers, officials, journalists, committee members, relatives, the IIM Ahmedabad
+  researchers ("two researchers at IIM Ahmedabad"). Institutions only, as the reports named them, with the date: SBI,
+  the National Housing Bank; the small issuing bank is "one small co-operative bank" (the report names it; the film
+  need not); "four foreign banks" as the report's aggregate. Never imply anything about any bank today.
+- NO DRAMATISATION: nothing from the 2020 series, any film or book. Recreated pages quote only the committee's / RBI's
+  real sentences (this file) and are labelled RECREATION; the bank receipt is a GENERIC form labelled ILLUSTRATION (no
+  bank name, number or signature); the 23 Apr 1992 report is a dated plain card "A TIMES OF INDIA REPORT · 23 APR 1992"
+  (no headline, no masthead).
+- NO POLITICS beyond the dates of laws, committees and reports. No party, minister or politician.
+- NO MOCKERY. Ordinary investors who lost money did nothing wrong (line 71 says it).
+- THE CRASH, HONESTLY: never "the scam money caused the fall". The index fell about 47% (monthly averages, Apr 1992 ->
+  Jul 1993) and BSE market value about 42% (end-Mar 1992 -> end-Mar 1993); the exposure was about 1% of market value;
+  IIM Ahmedabad's 1992 view (panic over 'tainted' shares under the Special Court ordinance) is attributed, not settled.
+- WHAT CHANGED: only the RBI's June 1992 rules ("following the initial recommendations of the Janakiraman Committee"),
+  the Special Court Act (Aug 1992) and the committee's recommendations (central depository) follow from the scam; NSE
+  screens, DvP (Jul 1995), clearing (1996), depositories (1996), the end of carry-forward (2 Jul 2001) and T+1 (2023)
+  are "in the years after". SEBI's statutory powers (30 Jan / 4 Apr 1992) came BEFORE the 23 Apr 1992 report.
+- NO ADVICE: on screen FOR EDUCATION ONLY · NOT FINANCIAL ADVICE; PAST RESULTS DO NOT PREDICT FUTURE RETURNS. RBI, SEBI,
+  BSE, NSE, SBI, NHB in plain type only; no logo drawn; building photos captioned TODAY or with their year, never 1992.
+- UNITS: ₹ with crore / lakh crore first; "about $1.2 billion at the time" second. All ₹ figures NOMINAL. The Sensex
+  CLOSES are the committee's (956.11, 4,467.32); the LINE is RBI's MONTHLY AVERAGES: label which is which.

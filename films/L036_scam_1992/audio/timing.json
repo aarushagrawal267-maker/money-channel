@@ -1,0 +1,989 @@
+{
+  "total_duration": 477.577,
+  "lead_in": 0.4,
+  "tail_out": 8.094,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_two_markets",
+      "caption": "On 25 January 1991, the Sensex closed at 956.",
+      "vo": "On the twenty-fifth of January, nineteen ninety-one, the Sensex closed at nine hundred fifty-six.",
+      "start": 0.4,
+      "end": 4.566,
+      "duration": 4.166
+    },
+    {
+      "id": 2,
+      "scene": "T01_two_markets",
+      "caption": "On 22 April 1992, it closed at 4,467.",
+      "vo": "On the twenty-second of April, nineteen ninety-two, it closed at four thousand four hundred sixty-seven.",
+      "start": 5.016,
+      "end": 10.177,
+      "duration": 5.161
+    },
+    {
+      "id": 3,
+      "scene": "T01_two_markets",
+      "caption": "Almost five times higher, in about fifteen months.",
+      "vo": "Almost five times higher, in about fifteen months.",
+      "start": 10.527,
+      "end": 13.156,
+      "duration": 2.629
+    },
+    {
+      "id": 4,
+      "scene": "T01_two_markets",
+      "caption": "The next day, the Times of India reported a shortfall in government securities held by the State Bank of India.",
+      "vo": "The next day, the Times of India reported a shortfall in government securities held by the State Bank of India.",
+      "start": 13.856,
+      "end": 18.908,
+      "duration": 5.052
+    },
+    {
+      "id": 5,
+      "scene": "T01_two_markets",
+      "caption": "By March 1993, the market had lost about 42% of its value.",
+      "vo": "By March nineteen ninety-three, the market had lost about forty-two percent of its value.",
+      "start": 19.408,
+      "end": 23.375,
+      "duration": 3.968
+    },
+    {
+      "id": 6,
+      "scene": "T01_two_markets",
+      "caption": "Part of the money behind that rise came from a market most people never see.",
+      "vo": "Part of the money behind that rise came from a market most people never see.",
+      "start": 24.175,
+      "end": 27.178,
+      "duration": 3.003
+    },
+    {
+      "id": 7,
+      "scene": "T01_two_markets",
+      "caption": "Every day, it moved fifteen to eighty times as much money as the stock market.",
+      "vo": "Every day, it moved fifteen to eighty times as much money as the stock market.",
+      "start": 27.528,
+      "end": 30.821,
+      "duration": 3.293
+    },
+    {
+      "id": 8,
+      "scene": "T01_two_markets",
+      "caption": "An RBI committee later said one kind of paper had become \"a kind of paper money\".",
+      "vo": "An R B I committee later said one kind of paper had become a kind of paper money.",
+      "start": 31.421,
+      "end": 35.671,
+      "duration": 4.25
+    },
+    {
+      "id": 9,
+      "scene": "T01_two_markets",
+      "caption": "What was it?",
+      "vo": "What was it?",
+      "start": 35.971,
+      "end": 36.456,
+      "duration": 0.485
+    },
+    {
+      "id": 10,
+      "scene": "T01_two_markets",
+      "caption": "And the surprise: India's market regulator already had its legal powers before any of this came out.",
+      "vo": "And the surprise: India's market regulator already had its legal powers before any of this came out.",
+      "start": 37.056,
+      "end": 41.994,
+      "duration": 4.938
+    },
+    {
+      "id": 11,
+      "scene": "T01_two_markets",
+      "caption": "So what actually fixed it?",
+      "vo": "So what actually fixed it?",
+      "start": 42.344,
+      "end": 43.914,
+      "duration": 1.57
+    },
+    {
+      "id": 12,
+      "scene": "T01_two_markets",
+      "caption": "Start inside the banks, in 1991.",
+      "vo": "Start inside the banks, in nineteen ninety-one.",
+      "start": 44.914,
+      "end": 47.084,
+      "duration": 2.17
+    },
+    {
+      "id": 13,
+      "scene": "T01_two_markets",
+      "caption": "They had to keep 38.5% of their deposits in government securities.",
+      "vo": "They had to keep thirty-eight point five percent of their deposits in government securities.",
+      "start": 47.434,
+      "end": 51.488,
+      "duration": 4.054
+    },
+    {
+      "id": 14,
+      "scene": "T01_two_markets",
+      "caption": "And a quarter of every new deposit as cash with the Reserve Bank.",
+      "vo": "And a quarter of every new deposit as cash with the Reserve Bank.",
+      "start": 51.788,
+      "end": 55.259,
+      "duration": 3.471
+    },
+    {
+      "id": 15,
+      "scene": "T01_two_markets",
+      "caption": "By the committee's count, 63.5% of deposits earned no interest, or far below market rates.",
+      "vo": "By the committee's count, sixty-three and a half percent of deposits earned no interest, or far below market rates.",
+      "start": 55.609,
+      "end": 61.597,
+      "duration": 5.988
+    },
+    {
+      "id": 16,
+      "scene": "T01_two_markets",
+      "caption": "Banks, and public-sector companies with spare cash, wanted higher returns.",
+      "vo": "Banks, and public-sector companies with spare cash, wanted higher returns.",
+      "start": 62.097,
+      "end": 66.283,
+      "duration": 4.186
+    },
+    {
+      "id": 17,
+      "scene": "T01_two_markets",
+      "caption": "Government securities traded in a market of their own: \u20b93,000 to \u20b94,000 crore a day.",
+      "vo": "Government securities traded in a market of their own: three thousand to four thousand crore rupees a day.",
+      "start": 66.883,
+      "end": 71.813,
+      "duration": 4.93
+    },
+    {
+      "id": 18,
+      "scene": "T01_two_markets",
+      "caption": "Shares traded in another: \u20b950 to \u20b9200 crore a day.",
+      "vo": "Shares traded in another: fifty to two hundred crore rupees a day.",
+      "start": 72.113,
+      "end": 75.583,
+      "duration": 3.47
+    },
+    {
+      "id": 19,
+      "scene": "T01_two_markets",
+      "caption": "In the first, money cost about 18 to 20% a year.",
+      "vo": "In the first, money cost about eighteen to twenty percent a year.",
+      "start": 76.083,
+      "end": 78.955,
+      "duration": 2.872
+    },
+    {
+      "id": 20,
+      "scene": "T01_two_markets",
+      "caption": "In the second, brokers borrowing through badla paid 35 to 40%.",
+      "vo": "In the second, brokers borrowing through badla paid thirty-five to forty percent.",
+      "start": 79.255,
+      "end": 83.096,
+      "duration": 3.842
+    },
+    {
+      "id": 21,
+      "scene": "T01_two_markets",
+      "caption": "About double the price, for the same money.",
+      "vo": "About double the price, for the same money.",
+      "start": 83.496,
+      "end": 85.571,
+      "duration": 2.074
+    },
+    {
+      "id": 22,
+      "scene": "T01_two_markets",
+      "caption": "Banks lent in their market through ready forwards, also called repos.",
+      "vo": "Banks lent in their market through ready forwards, also called repos.",
+      "start": 86.171,
+      "end": 89.265,
+      "duration": 3.095
+    },
+    {
+      "id": 23,
+      "scene": "T01_two_markets",
+      "caption": "Two researchers at IIM Ahmedabad explained it in 1992.",
+      "vo": "Two researchers at I I M Ahmedabad explained it in nineteen ninety-two.",
+      "start": 89.565,
+      "end": 93.504,
+      "duration": 3.938
+    },
+    {
+      "id": 24,
+      "scene": "T01_two_markets",
+      "caption": "The bank lends against government securities, just as a pawnbroker lends against jewellery.",
+      "vo": "The bank lends against government securities, just as a pawnbroker lends against jewellery.",
+      "start": 93.804,
+      "end": 98.007,
+      "duration": 4.204
+    },
+    {
+      "id": 25,
+      "scene": "T01_two_markets",
+      "caption": "A short loan, usually for a fortnight, with the securities as the bank's safety.",
+      "vo": "A short loan, usually for a fortnight, with the securities as the bank's safety.",
+      "start": 98.407,
+      "end": 102.082,
+      "duration": 3.674
+    },
+    {
+      "id": 26,
+      "scene": "T01_two_markets",
+      "caption": "In the committee's words, the stage was set",
+      "vo": "In the committee's words, the stage was set",
+      "start": 102.682,
+      "end": 104.8,
+      "duration": 2.119
+    },
+    {
+      "id": 27,
+      "scene": "T01_two_markets",
+      "caption": "for an era of irregular dealings in money disguised as securities transactions.",
+      "vo": "for an era of irregular dealings in money disguised as securities transactions.",
+      "start": 104.95,
+      "end": 108.75,
+      "duration": 3.8
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_paper",
+      "caption": "To cross from one market to the other, the loan had to change shape.",
+      "vo": "To cross from one market to the other, the loan had to change shape.",
+      "start": 111.55,
+      "end": 114.622,
+      "duration": 3.072
+    },
+    {
+      "id": 29,
+      "scene": "T02_the_paper",
+      "caption": "The IIM Ahmedabad paper traced three steps.",
+      "vo": "The I I M Ahmedabad paper traced three steps.",
+      "start": 115.122,
+      "end": 118.317,
+      "duration": 3.195
+    },
+    {
+      "id": 30,
+      "scene": "T02_the_paper",
+      "caption": "First, deals were settled through a broker, instead of directly between the two banks.",
+      "vo": "First, deals were settled through a broker, instead of directly between the two banks.",
+      "start": 118.667,
+      "end": 122.315,
+      "duration": 3.647
+    },
+    {
+      "id": 31,
+      "scene": "T02_the_paper",
+      "caption": "Second, a cheque made out to a bank was credited to the broker's own account.",
+      "vo": "Second, a cheque made out to a bank was credited to the broker's own account.",
+      "start": 122.665,
+      "end": 126.011,
+      "duration": 3.346
+    },
+    {
+      "id": 32,
+      "scene": "T02_the_paper",
+      "caption": "Third, the security itself was dropped.",
+      "vo": "Third, the security itself was dropped.",
+      "start": 126.361,
+      "end": 128.624,
+      "duration": 2.263
+    },
+    {
+      "id": 33,
+      "scene": "T02_the_paper",
+      "caption": "Often, the lender got only a bank receipt, or BR: a promise that the securities were held for it.",
+      "vo": "Often, the lender got only a bank receipt, or B R: a promise that the securities were held for it.",
+      "start": 129.124,
+      "end": 134.061,
+      "duration": 4.937
+    },
+    {
+      "id": 34,
+      "scene": "T02_the_paper",
+      "caption": "The researchers called it something like an IOU: \"I owe you securities\".",
+      "vo": "The researchers called it something like an I O U: I owe you securities.",
+      "start": 134.561,
+      "end": 138.211,
+      "duration": 3.651
+    },
+    {
+      "id": 35,
+      "scene": "T02_the_paper",
+      "caption": "By their estimate, fake receipts made up a little more than half of the total.",
+      "vo": "By their estimate, fake receipts made up a little more than half of the total.",
+      "start": 138.711,
+      "end": 142.344,
+      "duration": 3.632
+    },
+    {
+      "id": 36,
+      "scene": "T02_the_paper",
+      "caption": "The RBI's Janakiraman Committee described what the receipts became.",
+      "vo": "The R B I's Janakiraman Committee described what the receipts became.",
+      "start": 142.944,
+      "end": 146.535,
+      "duration": 3.591
+    },
+    {
+      "id": 37,
+      "scene": "T02_the_paper",
+      "caption": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
+      "vo": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
+      "start": 146.835,
+      "end": 151.224,
+      "duration": 4.388
+    },
+    {
+      "id": 38,
+      "scene": "T02_the_paper",
+      "caption": "It circulated from bank to bank, like a stage army of soldiers.",
+      "vo": "It circulated from bank to bank, like a stage army of soldiers.",
+      "start": 151.574,
+      "end": 154.776,
+      "duration": 3.203
+    },
+    {
+      "id": 39,
+      "scene": "T02_the_paper",
+      "caption": "The same few soldiers, marching past again and again, to look like many.",
+      "vo": "The same few soldiers, marching past again and again, to look like many.",
+      "start": 155.176,
+      "end": 158.443,
+      "duration": 3.267
+    },
+    {
+      "id": 40,
+      "scene": "T02_the_paper",
+      "caption": "One small co-operative bank had less than \u20b910 crore of assets.",
+      "vo": "One small co-operative bank had less than ten crore rupees of assets.",
+      "start": 159.043,
+      "end": 162.463,
+      "duration": 3.42
+    },
+    {
+      "id": 41,
+      "scene": "T02_the_paper",
+      "caption": "One large bank held its receipts and transfer forms for \u20b9576 crore.",
+      "vo": "One large bank held its receipts and transfer forms for five hundred seventy-six crore rupees.",
+      "start": 162.813,
+      "end": 166.953,
+      "duration": 4.141
+    },
+    {
+      "id": 42,
+      "scene": "T02_the_paper",
+      "caption": "More than fifty-seven times the small bank's total assets.",
+      "vo": "More than fifty-seven times the small bank's total assets.",
+      "start": 167.303,
+      "end": 170.069,
+      "duration": 2.766
+    },
+    {
+      "id": 43,
+      "scene": "T02_the_paper",
+      "caption": "Four foreign banks, with about 3% of deposits, were party to about two-thirds of the deals.",
+      "vo": "Four foreign banks, with about three percent of deposits, were party to about two-thirds of the deals.",
+      "start": 170.669,
+      "end": 174.982,
+      "duration": 4.313
+    },
+    {
+      "id": 44,
+      "scene": "T02_the_paper",
+      "caption": "And that bank money was looking for somewhere to go.",
+      "vo": "And that bank money was looking for somewhere to go.",
+      "start": 175.482,
+      "end": 177.503,
+      "duration": 2.021
+    },
+    {
+      "id": 45,
+      "scene": "T03_the_boom",
+      "caption": "In March 1991, shares on the Bombay Stock Exchange were worth \u20b990,836 crore in all.",
+      "vo": "In March nineteen ninety-one, shares on the Bombay Stock Exchange were worth ninety thousand eight hundred thirty-six crore rupees in all.",
+      "start": 180.303,
+      "end": 186.173,
+      "duration": 5.87
+    },
+    {
+      "id": 46,
+      "scene": "T03_the_boom",
+      "caption": "Over the next year, the Sensex kept climbing.",
+      "vo": "Over the next year, the Sensex kept climbing.",
+      "start": 186.573,
+      "end": 188.436,
+      "duration": 1.862
+    },
+    {
+      "id": 47,
+      "scene": "T03_the_boom",
+      "caption": "By January 1992, its monthly average was above 2,000.",
+      "vo": "By January nineteen ninety-two, its monthly average was above two thousand.",
+      "start": 188.736,
+      "end": 192.699,
+      "duration": 3.963
+    },
+    {
+      "id": 48,
+      "scene": "T03_the_boom",
+      "caption": "In March, it averaged 3,487. In April, 4,131.",
+      "vo": "In March, it averaged three thousand four hundred eighty-seven. In April, four thousand one hundred thirty-one.",
+      "start": 192.999,
+      "end": 199.051,
+      "duration": 6.052
+    },
+    {
+      "id": 49,
+      "scene": "T03_the_boom",
+      "caption": "By March 1992, the market was worth \u20b93,23,363 crore: about three and a half times as much.",
+      "vo": "By March nineteen ninety-two, the market was worth three lakh twenty-three thousand three hundred sixty-three crore rupees: about three and a half times as much.",
+      "start": 199.551,
+      "end": 206.924,
+      "duration": 7.373
+    },
+    {
+      "id": 50,
+      "scene": "T03_the_boom",
+      "caption": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
+      "vo": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
+      "start": 207.524,
+      "end": 211.71,
+      "duration": 4.186
+    },
+    {
+      "id": 51,
+      "scene": "T03_the_boom",
+      "caption": "The committee later traced part of the money.",
+      "vo": "The committee later traced part of the money.",
+      "start": 212.31,
+      "end": 213.969,
+      "duration": 1.659
+    },
+    {
+      "id": 52,
+      "scene": "T03_the_boom",
+      "caption": "In brokers' accounts at six banks, over \u20b9433 crore had gone into shares, debentures and mutual-fund units.",
+      "vo": "In brokers' accounts at six banks, over four hundred thirty-three crore rupees had gone into shares, debentures and mutual fund units.",
+      "start": 214.269,
+      "end": 220.445,
+      "duration": 6.176
+    },
+    {
+      "id": 53,
+      "scene": "T03_the_boom",
+      "caption": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
+      "vo": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
+      "start": 220.945,
+      "end": 224.902,
+      "duration": 3.956
+    },
+    {
+      "id": 54,
+      "scene": "T03_the_boom",
+      "caption": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
+      "vo": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
+      "start": 225.252,
+      "end": 230.071,
+      "duration": 4.819
+    },
+    {
+      "id": 55,
+      "scene": "T03_the_boom",
+      "caption": "Then the Reserve Bank asked it for a list of what it held.",
+      "vo": "Then the Reserve Bank asked it for a list of what it held.",
+      "start": 230.671,
+      "end": 233.046,
+      "duration": 2.375
+    },
+    {
+      "id": 56,
+      "scene": "T04_the_break",
+      "caption": "The RBI had been looking into some banks' securities deals since January 1992.",
+      "vo": "The R B I had been looking into some banks' securities deals since January nineteen ninety-two.",
+      "start": 235.846,
+      "end": 240.533,
+      "duration": 4.687
+    },
+    {
+      "id": 57,
+      "scene": "T04_the_break",
+      "caption": "On 2 April, it asked the State Bank of India for its investment statement.",
+      "vo": "On the second of April, it asked the State Bank of India for its investment statement.",
+      "start": 240.883,
+      "end": 244.607,
+      "duration": 3.724
+    },
+    {
+      "id": 58,
+      "scene": "T04_the_break",
+      "caption": "SBI could give only January's.",
+      "vo": "S B I could give only January's.",
+      "start": 244.907,
+      "end": 246.592,
+      "duration": 1.685
+    },
+    {
+      "id": 59,
+      "scene": "T04_the_break",
+      "caption": "The inquiry found a shortfall of \u20b9649 crore in its investments.",
+      "vo": "The inquiry found a shortfall of six hundred forty-nine crore rupees in its investments.",
+      "start": 247.092,
+      "end": 251.371,
+      "duration": 4.279
+    },
+    {
+      "id": 60,
+      "scene": "T04_the_break",
+      "caption": "Within two weeks, about \u20b9623 crore was paid back.",
+      "vo": "Within two weeks, about six hundred twenty-three crore rupees was paid back.",
+      "start": 251.871,
+      "end": 255.357,
+      "duration": 3.486
+    },
+    {
+      "id": 61,
+      "scene": "T04_the_break",
+      "caption": "But nearly \u20b9490 crore of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
+      "vo": "But nearly four hundred ninety crore rupees of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
+      "start": 255.707,
+      "end": 262.417,
+      "duration": 6.71
+    },
+    {
+      "id": 62,
+      "scene": "T04_the_break",
+      "caption": "One hole had been filled by opening another.",
+      "vo": "One hole had been filled by opening another.",
+      "start": 262.917,
+      "end": 264.903,
+      "duration": 1.986
+    },
+    {
+      "id": 63,
+      "scene": "T04_the_break",
+      "caption": "The committee compared it to a game of musical chairs.",
+      "vo": "The committee compared it to a game of musical chairs.",
+      "start": 265.403,
+      "end": 267.761,
+      "duration": 2.358
+    },
+    {
+      "id": 64,
+      "scene": "T04_the_break",
+      "caption": "The hole moved from bank to bank, and was detected only when the music stopped.",
+      "vo": "The hole moved from bank to bank, and was detected only when the music stopped.",
+      "start": 268.061,
+      "end": 271.489,
+      "duration": 3.428
+    },
+    {
+      "id": 65,
+      "scene": "T04_the_break",
+      "caption": "On 23 April 1992, the newspaper report appeared. A week later, the RBI set up the committee.",
+      "vo": "On the twenty-third of April, nineteen ninety-two, the newspaper report appeared. A week later, the R B I set up the committee.",
+      "start": 272.089,
+      "end": 277.85,
+      "duration": 5.761
+    },
+    {
+      "id": 66,
+      "scene": "T04_the_break",
+      "caption": "Then the market fell.",
+      "vo": "Then the market fell.",
+      "start": 278.35,
+      "end": 279.335,
+      "duration": 0.985
+    },
+    {
+      "id": 67,
+      "scene": "T04_the_break",
+      "caption": "Over the next fifteen months, the Sensex's monthly average fell about 47%.",
+      "vo": "Over the next fifteen months, the Sensex's monthly average fell about forty-seven percent.",
+      "start": 279.835,
+      "end": 283.736,
+      "duration": 3.901
+    },
+    {
+      "id": 68,
+      "scene": "T04_the_break",
+      "caption": "The committee later put the banks' problem exposure at over \u20b93,500 crore: about 1% of the market's value.",
+      "vo": "The committee later put the banks' problem exposure at over three thousand five hundred crore rupees: about one percent of the market's value.",
+      "start": 284.086,
+      "end": 289.953,
+      "duration": 5.867
+    },
+    {
+      "id": 69,
+      "scene": "T04_the_break",
+      "caption": "In 1992, the IIM Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
+      "vo": "In nineteen ninety-two, the I I M Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
+      "start": 290.453,
+      "end": 296.434,
+      "duration": 5.981
+    },
+    {
+      "id": 70,
+      "scene": "T04_the_break",
+      "caption": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
+      "vo": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
+      "start": 296.734,
+      "end": 301.88,
+      "duration": 5.146
+    },
+    {
+      "id": 71,
+      "scene": "T04_the_break",
+      "caption": "And ordinary investors who lost money had done nothing wrong.",
+      "vo": "And ordinary investors who lost money had done nothing wrong.",
+      "start": 302.38,
+      "end": 305.167,
+      "duration": 2.788
+    },
+    {
+      "id": 72,
+      "scene": "T04_the_break",
+      "caption": "So what exactly did the inquiries find?",
+      "vo": "So what exactly did the inquiries find?",
+      "start": 305.767,
+      "end": 307.858,
+      "duration": 2.091
+    },
+    {
+      "id": 73,
+      "scene": "T05_what_was_found",
+      "caption": "In May 1992, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
+      "vo": "In May nineteen ninety-two, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
+      "start": 310.658,
+      "end": 317.11,
+      "duration": 6.451
+    },
+    {
+      "id": 74,
+      "scene": "T05_what_was_found",
+      "caption": "In July 1992, it put the total problem exposure at \u20b93,542.79 crore.",
+      "vo": "In July nineteen ninety-two, it put the total problem exposure at about three thousand five hundred forty-three crore rupees.",
+      "start": 317.61,
+      "end": 323.044,
+      "duration": 5.434
+    },
+    {
+      "id": 75,
+      "scene": "T05_what_was_found",
+      "caption": "That is bank money paid out with nothing real held in return.",
+      "vo": "That is bank money paid out with nothing real held in return.",
+      "start": 323.394,
+      "end": 325.886,
+      "duration": 2.492
+    },
+    {
+      "id": 76,
+      "scene": "T05_what_was_found",
+      "caption": "Not anyone's profit, and not the drop in share prices.",
+      "vo": "Not anyone's profit, and not the drop in share prices.",
+      "start": 326.186,
+      "end": 328.996,
+      "duration": 2.81
+    },
+    {
+      "id": 77,
+      "scene": "T05_what_was_found",
+      "caption": "About $1.2 billion at the time.",
+      "vo": "About one point two billion dollars at the time.",
+      "start": 329.346,
+      "end": 331.645,
+      "duration": 2.299
+    },
+    {
+      "id": 78,
+      "scene": "T05_what_was_found",
+      "caption": "In August 1992, a Special Court law followed, for offences in these securities deals.",
+      "vo": "In August nineteen ninety-two, a Special Court law followed, for offences in these securities deals.",
+      "start": 332.245,
+      "end": 336.393,
+      "duration": 4.148
+    },
+    {
+      "id": 79,
+      "scene": "T05_what_was_found",
+      "caption": "The CBI filed 32 cases under it.",
+      "vo": "The C B I filed thirty-two cases under it.",
+      "start": 336.743,
+      "end": 338.999,
+      "duration": 2.256
+    },
+    {
+      "id": 80,
+      "scene": "T05_what_was_found",
+      "caption": "Why did nobody catch it sooner? The RBI's ledger of these securities was kept by hand.",
+      "vo": "Why did nobody catch it sooner? The R B I's ledger of these securities was kept by hand.",
+      "start": 339.349,
+      "end": 343.484,
+      "duration": 4.136
+    },
+    {
+      "id": 81,
+      "scene": "T05_what_was_found",
+      "caption": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
+      "vo": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
+      "start": 343.834,
+      "end": 347.93,
+      "duration": 4.095
+    },
+    {
+      "id": 82,
+      "scene": "T05_what_was_found",
+      "caption": "It was easier to park in a no-parking zone and pay the fine.",
+      "vo": "It was easier to park in a no-parking zone and pay the fine.",
+      "start": 348.23,
+      "end": 350.814,
+      "duration": 2.585
+    },
+    {
+      "id": 83,
+      "scene": "T05_what_was_found",
+      "caption": "And the RBI, it said, had no inkling that bank money was going into the stock market.",
+      "vo": "And the R B I, it said, had no inkling that bank money was going into the stock market.",
+      "start": 351.314,
+      "end": 355.212,
+      "duration": 3.898
+    },
+    {
+      "id": 84,
+      "scene": "T05_what_was_found",
+      "caption": "In September 1999, in a case about \u20b939 crore of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
+      "vo": "In September nineteen ninety-nine, in a case about thirty-nine crore rupees of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
+      "start": 355.812,
+      "end": 362.444,
+      "duration": 6.631
+    },
+    {
+      "id": 85,
+      "scene": "T05_what_was_found",
+      "caption": "He died on 31 December 2001, while his appeal was still pending.",
+      "vo": "He died on the thirty-first of December, two thousand one, while his appeal was still pending.",
+      "start": 362.794,
+      "end": 366.851,
+      "duration": 4.057
+    },
+    {
+      "id": 86,
+      "scene": "T05_what_was_found",
+      "caption": "In January 2003, the Supreme Court, by two judges to one, confirmed that conviction.",
+      "vo": "In January two thousand three, the Supreme Court, by two judges to one, confirmed that conviction.",
+      "start": 367.201,
+      "end": 371.825,
+      "duration": 4.624
+    },
+    {
+      "id": 87,
+      "scene": "T05_what_was_found",
+      "caption": "Punishment came slowly. The plumbing changed faster.",
+      "vo": "Punishment came slowly. The plumbing changed faster.",
+      "start": 372.425,
+      "end": 375.256,
+      "duration": 2.831
+    },
+    {
+      "id": 88,
+      "scene": "T06_what_changed",
+      "caption": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
+      "vo": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
+      "start": 378.056,
+      "end": 382.51,
+      "duration": 4.454
+    },
+    {
+      "id": 89,
+      "scene": "T06_what_changed",
+      "caption": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
+      "vo": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
+      "start": 382.81,
+      "end": 387.934,
+      "duration": 5.124
+    },
+    {
+      "id": 90,
+      "scene": "T06_what_changed",
+      "caption": "The first fixes came on the banking side.",
+      "vo": "The first fixes came on the banking side.",
+      "start": 388.434,
+      "end": 390.292,
+      "duration": 1.859
+    },
+    {
+      "id": 91,
+      "scene": "T06_what_changed",
+      "caption": "Within two months of the report, following the committee's first recommendations, the RBI barred ready forwards between banks in dated securities.",
+      "vo": "Within two months of the report, following the committee's first recommendations, the R B I barred ready forwards between banks in dated securities.",
+      "start": 390.592,
+      "end": 396.756,
+      "duration": 6.164
+    },
+    {
+      "id": 92,
+      "scene": "T06_what_changed",
+      "caption": "Government-securities deals had to go through the RBI's own ledger.",
+      "vo": "Government securities deals had to go through the R B I's own ledger.",
+      "start": 397.106,
+      "end": 400.156,
+      "duration": 3.05
+    },
+    {
+      "id": 93,
+      "scene": "T06_what_changed",
+      "caption": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
+      "vo": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
+      "start": 400.456,
+      "end": 404.697,
+      "duration": 4.242
+    },
+    {
+      "id": 94,
+      "scene": "T06_what_changed",
+      "caption": "The RBI began computerising that ledger.",
+      "vo": "The R B I began computerising that ledger.",
+      "start": 405.047,
+      "end": 407.314,
+      "duration": 2.267
+    },
+    {
+      "id": 95,
+      "scene": "T06_what_changed",
+      "caption": "And the committee called for a central depository for all the securities banks dealt in.",
+      "vo": "And the committee called for a central depository for all the securities banks dealt in.",
+      "start": 407.614,
+      "end": 411.427,
+      "duration": 3.813
+    },
+    {
+      "id": 96,
+      "scene": "T06_what_changed",
+      "caption": "In the years after, the new National Stock Exchange brought screen trading.",
+      "vo": "In the years after, the new National Stock Exchange brought screen trading.",
+      "start": 412.027,
+      "end": 415.301,
+      "duration": 3.274
+    },
+    {
+      "id": 97,
+      "scene": "T06_what_changed",
+      "caption": "The RBI's delivery-versus-payment system began moving securities and money together.",
+      "vo": "The R B I's delivery versus payment system began moving securities and money together.",
+      "start": 415.651,
+      "end": 420.087,
+      "duration": 4.436
+    },
+    {
+      "id": 98,
+      "scene": "T06_what_changed",
+      "caption": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
+      "vo": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
+      "start": 420.437,
+      "end": 425.13,
+      "duration": 4.693
+    },
+    {
+      "id": 99,
+      "scene": "T06_what_changed",
+      "caption": "How buying a share works today is the subject of another film on this channel.",
+      "vo": "How buying a share works today is the subject of another film on this channel.",
+      "start": 425.63,
+      "end": 428.907,
+      "duration": 3.277
+    },
+    {
+      "id": 100,
+      "scene": "T06_what_changed",
+      "caption": "So what can an ordinary person take from all this?",
+      "vo": "So what can an ordinary person take from all this?",
+      "start": 429.707,
+      "end": 432.198,
+      "duration": 2.491
+    },
+    {
+      "id": 101,
+      "scene": "T06_what_changed",
+      "caption": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
+      "vo": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
+      "start": 432.698,
+      "end": 438.769,
+      "duration": 6.071
+    },
+    {
+      "id": 102,
+      "scene": "T06_what_changed",
+      "caption": "Two: paper is only as good as what stands behind it.",
+      "vo": "Two: paper is only as good as what stands behind it.",
+      "start": 439.169,
+      "end": 441.619,
+      "duration": 2.449
+    },
+    {
+      "id": 103,
+      "scene": "T06_what_changed",
+      "caption": "Settlement, custody and records matter more than tips.",
+      "vo": "Settlement, custody and records matter more than tips.",
+      "start": 441.919,
+      "end": 444.909,
+      "duration": 2.99
+    },
+    {
+      "id": 104,
+      "scene": "T06_what_changed",
+      "caption": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
+      "vo": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
+      "start": 445.309,
+      "end": 449.715,
+      "duration": 4.406
+    },
+    {
+      "id": 105,
+      "scene": "T06_what_changed",
+      "caption": "And honestly: hindsight makes it look obvious.",
+      "vo": "And honestly: hindsight makes it look obvious.",
+      "start": 450.215,
+      "end": 452.443,
+      "duration": 2.228
+    },
+    {
+      "id": 106,
+      "scene": "T06_what_changed",
+      "caption": "The reforms reduced the risk. They did not remove it.",
+      "vo": "The reforms reduced the risk. They did not remove it.",
+      "start": 452.743,
+      "end": 455.31,
+      "duration": 2.567
+    },
+    {
+      "id": 107,
+      "scene": "T06_what_changed",
+      "caption": "And past results do not predict future returns.",
+      "vo": "And past results do not predict future returns.",
+      "start": 455.61,
+      "end": 458.377,
+      "duration": 2.767
+    },
+    {
+      "id": 108,
+      "scene": "T06_what_changed",
+      "caption": "956, to 4,467, and down again.",
+      "vo": "Nine hundred fifty-six, to four thousand four hundred sixty-seven, and down again.",
+      "start": 461.977,
+      "end": 465.869,
+      "duration": 3.892
+    },
+    {
+      "id": 109,
+      "scene": "T06_what_changed",
+      "caption": "And under the line, paper that promised securities nobody held.",
+      "vo": "And under the line, paper that promised securities nobody held.",
+      "start": 466.269,
+      "end": 469.483,
+      "duration": 3.214
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Fonts of L036_scam_1992 (from the Google Fonts repository, https://github.com/google/fonts, downloaded 29 Dec 2026).
+cond.ttf:  Anek Latin, static instance wdth 75 / wght 600 (Condensed SemiBold; made with fontTools varLib.instancer from
+           AnekLatin[wdth,wght].ttf), Copyright 2022 The Anek Project Authors (Ek Type), SIL Open Font License 1.1,
+           https://raw.githubusercontent.com/google/fonts/main/ofl/aneklatin/AnekLatin%5Bwdth,wght%5D.ttf
+           (labels, notes, tags; has ₹ ≈ − – × ·, NO →: use items.Arrow)
+fig.ttf:   Anek Latin, static instance wdth 75 / wght 800 (Condensed ExtraBold), same source and licence (hero figures)
+label.ttf: Anek Latin, static instance wdth 87.5 / wght 500, same source and licence (spare: small print)
+sten.ttf:  Allerta Stencil Regular, Copyright (c) 2011 Matt McInerney, SIL Open Font License 1.1,
+           https://raw.githubusercontent.com/google/fonts/main/ofl/allertastencil/AllertaStencil-Regular.ttf
+           (paint-stencilled words and numerals on the concrete: chapter plates; NO ₹, NO ·, NO −: plain words only)
+mono.ttf:  Courier Prime Regular, Copyright 2015 The Courier Prime Project Authors, SIL Open Font License 1.1,
+           https://raw.githubusercontent.com/google/fonts/main/ofl/courierprime/CourierPrime-Regular.ttf
+           (typed RECREATION pages quoting the committee and the RBI; they wrote "Rs.", so no ₹ needed; NO ₹)
+monob.ttf: Courier Prime Bold, same source and licence (page headers)
+hand.ttf:  Caveat, static instance wght 600 (SemiBold), Copyright 2014 The Caveat Project Authors, SIL Open Font License
+           1.1, copied from films/L035_infosys/fonts (source there) (not used on screen)

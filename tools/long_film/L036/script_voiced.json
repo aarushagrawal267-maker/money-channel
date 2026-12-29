@@ -1,0 +1,934 @@
+{
+ "title": "1992 Scam Explained",
+ "takes": [
+  {
+   "take": "T01_two_markets",
+   "lines": [
+    {
+     "id": 1,
+     "text": "On 25 January 1991, the Sensex closed at 956.",
+     "spoken": "On the twenty-fifth of January, nineteen ninety-one, the Sensex closed at nine hundred fifty-six.",
+     "hero": "1A, frame 0: the clear tube on painted axes, full of blue water from Jan 1991 to the Apr 1992 peak; the 956 tag pinged on 'fifty-six'",
+     "typed": "WHERE DID THE MONEY COME FROM? · THE SENSEX, 1991–93 · 956 · CLOSE · 25 JAN 1991 · 4,467 · CLOSE · 22 APR 1992 · × 4.67 · IN 453 DAYS · LINE: MONTHLY AVERAGES (RBI) · TAGS: DAILY CLOSES (RBI COMMITTEE)",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "On 22 April 1992, it closed at 4,467.",
+     "spoken": "On the twenty-second of April, nineteen ninety-two, it closed at four thousand four hundred sixty-seven.",
+     "hero": "1A: the 4,467 tag at the peak, pinged on 'four thousand'",
+     "typed": "(1A holds)",
+     "gap_after": 0.35
+    },
+    {
+     "id": 3,
+     "text": "Almost five times higher, in about fifteen months.",
+     "spoken": "Almost five times higher, in about fifteen months.",
+     "hero": "1A: × 4.67 IN 453 DAYS, pinged on 'five'",
+     "typed": "(1A holds)",
+     "gap_after": 0.7
+    },
+    {
+     "id": 4,
+     "text": "The next day, the Times of India reported a shortfall in government securities held by the State Bank of India.",
+     "spoken": "The next day, the Times of India reported a shortfall in government securities held by the State Bank of India.",
+     "hero": "1A: the dated plain card tied to the tube at the peak, lit on 'Times'",
+     "typed": "A TIMES OF INDIA REPORT · 23 APR 1992 · ON SBI'S BOOKS OF GOVERNMENT PAPER",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "By March 1993, the market had lost about 42% of its value.",
+     "spoken": "By March nineteen ninety-three, the market had lost about forty-two percent of its value.",
+     "hero": "1A: the water runs down the tube to Mar 1993; −42% lands on 'forty'",
+     "typed": "−42% · BSE MARKET VALUE · END-MAR 1992 TO END-MAR 1993",
+     "gap_after": 0.8
+    },
+    {
+     "id": 6,
+     "text": "Part of the money behind that rise came from a market most people never see.",
+     "spoken": "Part of the money behind that rise came from a market most people never see.",
+     "hero": "1B: three capped pipe stubs A / B / C with tags; A lit on 'never'",
+     "typed": "THREE OPEN QUESTIONS · A · THE OTHER MARKET",
+     "gap_after": 0.35
+    },
+    {
+     "id": 7,
+     "text": "Every day, it moved fifteen to eighty times as much money as the stock market.",
+     "spoken": "Every day, it moved fifteen to eighty times as much money as the stock market.",
+     "hero": "1B: tag A's lines lit on 'fifteen'",
+     "typed": "EACH DAY: 15–80× THE SHARE TRADE · ANSWERED AT STOP 1D",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "An RBI committee later said one kind of paper had become \"a kind of paper money\".",
+     "spoken": "An R B I committee later said one kind of paper had become a kind of paper money.",
+     "hero": "1B: stub B lit on 'paper'",
+     "typed": "B · WHICH DOCUMENT?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "What was it?",
+     "spoken": "What was it?",
+     "hero": "1B: tag B's lines lit on 'What'",
+     "typed": "THE COMMITTEE'S OWN PHRASE · ANSWERED AT STOP II",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "And the surprise: India's market regulator already had its legal powers before any of this came out.",
+     "spoken": "And the surprise: India's market regulator already had its legal powers before any of this came out.",
+     "hero": "1B: stub C lit on 'powers'",
+     "typed": "C · SEBI'S LEGAL POWERS",
+     "gap_after": 0.35
+    },
+    {
+     "id": 11,
+     "text": "So what actually fixed it?",
+     "spoken": "So what actually fixed it?",
+     "hero": "1B: tag C's lines lit and stub C ringed on 'fixed'",
+     "typed": "DATED BEFORE THE NEWS · 30 JAN 1992 · SO WHAT FIXED IT? · STOP VI",
+     "gap_after": 1.0
+    },
+    {
+     "id": 12,
+     "text": "Start inside the banks, in 1991.",
+     "spoken": "Start inside the banks, in nineteen ninety-one.",
+     "hero": "1C: an open concrete cistern in three empty compartments",
+     "typed": "A BANK'S DEPOSITS · 1991 · THE REST · SOURCE: RBI COMMITTEE · FINAL REPORT · 29 APR 1993",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "They had to keep 38.5% of their deposits in government securities.",
+     "spoken": "They had to keep thirty-eight point five percent of their deposits in government securities.",
+     "hero": "1C: the 38.5% compartment fills on 'thirty-eight'",
+     "typed": "38.5% · GOVERNMENT SECURITIES · SLR · OF DEPOSITS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 14,
+     "text": "And a quarter of every new deposit as cash with the Reserve Bank.",
+     "spoken": "And a quarter of every new deposit as cash with the Reserve Bank.",
+     "hero": "1C: the 25% compartment fills on 'quarter'",
+     "typed": "25% · CASH WITH THE RBI · CRR · OF NEW DEPOSITS",
+     "gap_after": 0.35
+    },
+    {
+     "id": 15,
+     "text": "By the committee's count, 63.5% of deposits earned no interest, or far below market rates.",
+     "spoken": "By the committee's count, sixty-three and a half percent of deposits earned no interest, or far below market rates.",
+     "hero": "1C: both hatched; the 63.5% bracket on 'sixty-three'",
+     "typed": "63.5% · LITTLE OR NO RETURN · THE COMMITTEE'S SUM",
+     "gap_after": 0.5
+    },
+    {
+     "id": 16,
+     "text": "Banks, and public-sector companies with spare cash, wanted higher returns.",
+     "spoken": "Banks, and public-sector companies with spare cash, wanted higher returns.",
+     "hero": "1C: an arrow out of THE REST on 'higher'; the PSU tag on 'public'",
+     "typed": "WANTED: A HIGHER RETURN · ₹20,700 CRORE · PSU BONDS ISSUED, APR 1986 – MAR 1992",
+     "gap_after": 0.6
+    },
+    {
+     "id": 17,
+     "text": "Government securities traded in a market of their own: ₹3,000 to ₹4,000 crore a day.",
+     "spoken": "Government securities traded in a market of their own: three thousand to four thousand crore rupees a day.",
+     "hero": "1D: the wide channel of government securities pours into 30 buckets on 'three thousand' (+10 pale on 'four thousand')",
+     "typed": "GOVERNMENT SECURITIES · ₹3,000–4,000 CRORE · A DAY · ≈ 12 RBI-APPROVED BROKERS · ONE BUCKET = ₹100 CRORE · WIDTH = MONEY TRADED A DAY · ONE SCALE · IIM AHMEDABAD WORKING PAPER · 1 SEP 1992",
+     "gap_after": 0.3
+    },
+    {
+     "id": 18,
+     "text": "Shares traded in another: ₹50 to ₹200 crore a day.",
+     "spoken": "Shares traded in another: fifty to two hundred crore rupees a day.",
+     "hero": "1D: the hair-thin channel of shares into half a bucket on 'fifty' (+ a pale one on 'two hundred')",
+     "typed": "SHARES · ₹50–200 CRORE · A DAY · ≈ 500 BSE BROKERS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 19,
+     "text": "In the first, money cost about 18 to 20% a year.",
+     "spoken": "In the first, money cost about eighteen to twenty percent a year.",
+     "hero": "1D: the tag 18–20% lit on 'eighteen'",
+     "typed": "18–20% · MONEY · A YEAR",
+     "gap_after": 0.3
+    },
+    {
+     "id": 20,
+     "text": "In the second, brokers borrowing through badla paid 35 to 40%.",
+     "spoken": "In the second, brokers borrowing through badla paid thirty-five to forty percent.",
+     "hero": "1D: the tag 35–40% lit on 'thirty-five'",
+     "typed": "35–40% · BADLA",
+     "gap_after": 0.4
+    },
+    {
+     "id": 21,
+     "text": "About double the price, for the same money.",
+     "spoken": "About double the price, for the same money.",
+     "hero": "1D: ≈ 2× on 'double'",
+     "typed": "≈ 2×",
+     "gap_after": 0.6
+    },
+    {
+     "id": 22,
+     "text": "Banks lent in their market through ready forwards, also called repos.",
+     "spoken": "Banks lent in their market through ready forwards, also called repos.",
+     "hero": "1E: two painted bays BANK A / BANK B, a strongbox and five buckets of cash",
+     "typed": "READY FORWARD (REPO) · BANK A · BANK B · GOVT SECURITIES · CASH",
+     "gap_after": 0.3
+    },
+    {
+     "id": 23,
+     "text": "Two researchers at IIM Ahmedabad explained it in 1992.",
+     "spoken": "Two researchers at I I M Ahmedabad explained it in nineteen ninety-two.",
+     "hero": "1E: the tag lit on 'Ahmedabad'",
+     "typed": "A PAWNBROKER'S LOAN · IIM AHMEDABAD WORKING PAPER · 1 SEP 1992",
+     "gap_after": 0.3
+    },
+    {
+     "id": 24,
+     "text": "The bank lends against government securities, just as a pawnbroker lends against jewellery.",
+     "spoken": "The bank lends against government securities, just as a pawnbroker lends against jewellery.",
+     "hero": "1E: the cash slides to bank A on 'lends', the strongbox to bank B on 'securities'",
+     "typed": "(1E holds)",
+     "gap_after": 0.4
+    },
+    {
+     "id": 25,
+     "text": "A short loan, usually for a fortnight, with the securities as the bank's safety.",
+     "spoken": "A short loan, usually for a fortnight, with the securities as the bank's safety.",
+     "hero": "1E: 14 day ticks fill on 'fortnight'; the padlock ringed on 'safety'",
+     "typed": "≈ 14 DAYS, THEN BOUGHT BACK · AT A FIXED, AGREED PRICE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 26,
+     "text": "In the committee's words, the stage was set",
+     "spoken": "In the committee's words, the stage was set",
+     "hero": "1F: the typed RECREATION page (final report), its first line highlighted on 'stage'",
+     "typed": "JANAKIRAMAN COMMITTEE · FINAL REPORT · RECREATION · FINAL REPORT · 29 APR 1993",
+     "gap_after": 0.15
+    },
+    {
+     "id": 27,
+     "text": "for an era of irregular dealings in money disguised as securities transactions.",
+     "spoken": "for an era of irregular dealings in money disguised as securities transactions.",
+     "hero": "1F: the rest of the sentence highlighted on 'irregular' / 'disguised'; NEXT: II · THE PAPER; the arrow out right into the turn",
+     "typed": "NEXT: II · THE PAPER",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_paper",
+   "lines": [
+    {
+     "id": 28,
+     "text": "To cross from one market to the other, the loan had to change shape.",
+     "spoken": "To cross from one market to the other, the loan had to change shape.",
+     "hero": "PLAN 2A: 1E's strongbox and cash again: the pawn loan's arrow starts to bend toward a broker's bucket",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 29,
+     "text": "The IIM Ahmedabad paper traced three steps.",
+     "spoken": "The I I M Ahmedabad paper traced three steps.",
+     "hero": "PLAN 2A: three numbered pipe joints (1 2 3) laid out pale; IIM AHMEDABAD · 1 SEP 1992",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 30,
+     "text": "First, deals were settled through a broker, instead of directly between the two banks.",
+     "spoken": "First, deals were settled through a broker, instead of directly between the two banks.",
+     "hero": "PLAN 2A: joint 1 lit: the bank-to-bank pipe re-routed through a BROKER box (settlement through a broker)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 31,
+     "text": "Second, a cheque made out to a bank was credited to the broker's own account.",
+     "spoken": "Second, a cheque made out to a bank was credited to the broker's own account.",
+     "hero": "PLAN 2A: joint 2 lit: a cheque made out to BANK B drops into the BROKER's own bucket",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 32,
+     "text": "Third, the security itself was dropped.",
+     "spoken": "Third, the security itself was dropped.",
+     "hero": "PLAN 2A: joint 3 lit: the strongbox lifts away, the bay left empty",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 33,
+     "text": "Often, the lender got only a bank receipt, or BR: a promise that the securities were held for it.",
+     "spoken": "Often, the lender got only a bank receipt, or B R: a promise that the securities were held for it.",
+     "hero": "PLAN 2B: a GENERIC bank-receipt form (ILLUSTRATION, no bank name) laid in the empty bay: the BR",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 34,
+     "text": "The researchers called it something like an IOU: \"I owe you securities\".",
+     "spoken": "The researchers called it something like an I O U: I owe you securities.",
+     "hero": "PLAN 2B: the form's line 'I OWE YOU SECURITIES' style note as IIMA's words on a tag (attributed)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 35,
+     "text": "By their estimate, fake receipts made up a little more than half of the total.",
+     "spoken": "By their estimate, fake receipts made up a little more than half of the total.",
+     "hero": "PLAN 2B: buckets of receipts: a little more than half of them marked EMPTY BEHIND (IIMA's estimate)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 36,
+     "text": "The RBI's Janakiraman Committee described what the receipts became.",
+     "spoken": "The R B I's Janakiraman Committee described what the receipts became.",
+     "hero": "PLAN 2C: a typed RECREATION page of the final report (29 Apr 1993); stub B uncapped (open question B answered)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 37,
+     "text": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
+     "spoken": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
+     "hero": "PLAN 2C: 'a kind of paper money' highlighted on the page",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 38,
+     "text": "It circulated from bank to bank, like a stage army of soldiers.",
+     "spoken": "It circulated from bank to bank, like a stage army of soldiers.",
+     "hero": "PLAN 2C: receipts circulate in a loop of pipe bank to bank (a stage army): the same few slips go round",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 39,
+     "text": "The same few soldiers, marching past again and again, to look like many.",
+     "spoken": "The same few soldiers, marching past again and again, to look like many.",
+     "hero": "PLAN 2C: the same receipts counted again and again on a tally (no number)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 40,
+     "text": "One small co-operative bank had less than ₹10 crore of assets.",
+     "spoken": "One small co-operative bank had less than ten crore rupees of assets.",
+     "hero": "PLAN 2D: a tiny co-operative bank's tank: < ₹10 CRORE OF ASSETS (one tenth of a bucket)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 41,
+     "text": "One large bank held its receipts and transfer forms for ₹576 crore.",
+     "spoken": "One large bank held its receipts and transfer forms for five hundred seventy-six crore rupees.",
+     "hero": "PLAN 2D: beside it 5.76 buckets of its receipts held by one large bank (₹576 CRORE), one scale",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 42,
+     "text": "More than fifty-seven times the small bank's total assets.",
+     "spoken": "More than fifty-seven times the small bank's total assets.",
+     "hero": "PLAN 2D: > 57× painted between them",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 43,
+     "text": "Four foreign banks, with about 3% of deposits, were party to about two-thirds of the deals.",
+     "spoken": "Four foreign banks, with about three percent of deposits, were party to about two-thirds of the deals.",
+     "hero": "PLAN 2E: two 100-square grids: 3 lit (deposits) vs 68 lit (deals) · FOUR FOREIGN BANKS · JC-2 · JUL 1992",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 44,
+     "text": "And that bank money was looking for somewhere to go.",
+     "spoken": "And that bank money was looking for somewhere to go.",
+     "hero": "PLAN 2F: the water in the gutter speeds toward the next roof (the money looking for somewhere to go)",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_the_boom",
+   "lines": [
+    {
+     "id": 45,
+     "text": "In March 1991, shares on the Bombay Stock Exchange were worth ₹90,836 crore in all.",
+     "spoken": "In March nineteen ninety-one, shares on the Bombay Stock Exchange were worth ninety thousand eight hundred thirty-six crore rupees in all.",
+     "hero": "PLAN 3A: a cistern of market value: ₹90,836 CRORE (end-Mar 1991) in buckets (≈ 908 buckets as a field)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 46,
+     "text": "Over the next year, the Sensex kept climbing.",
+     "spoken": "Over the next year, the Sensex kept climbing.",
+     "hero": "PLAN 3B: 1A's tube again (callback), the water climbing month by month",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 47,
+     "text": "By January 1992, its monthly average was above 2,000.",
+     "spoken": "By January nineteen ninety-two, its monthly average was above two thousand.",
+     "hero": "PLAN 3B: the Jan 1992 average 2,074 tagged",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 48,
+     "text": "In March, it averaged 3,487. In April, 4,131.",
+     "spoken": "In March, it averaged three thousand four hundred eighty-seven. In April, four thousand one hundred thirty-one.",
+     "hero": "PLAN 3B: Mar 1992 3,487 and Apr 1992 4,131 tagged (monthly averages, no roll)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 49,
+     "text": "By March 1992, the market was worth ₹3,23,363 crore: about three and a half times as much.",
+     "spoken": "By March nineteen ninety-two, the market was worth three lakh twenty-three thousand three hundred sixty-three crore rupees: about three and a half times as much.",
+     "hero": "PLAN 3C: market value end-Mar 1992 ₹3,23,363 CRORE beside 1991's, one scale: × 3.56; P01 BSE TOWER (A LATER PHOTO)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 50,
+     "text": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
+     "spoken": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
+     "hero": "PLAN 3C: every bucket in the field glints (everyone holding shares felt richer)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 51,
+     "text": "The committee later traced part of the money.",
+     "spoken": "The committee later traced part of the money.",
+     "hero": "PLAN 3D: a RECREATION page / tag of the committee's tracing (final report)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 52,
+     "text": "In brokers' accounts at six banks, over ₹433 crore had gone into shares, debentures and mutual-fund units.",
+     "spoken": "In brokers' accounts at six banks, over four hundred thirty-three crore rupees had gone into shares, debentures and mutual fund units.",
+     "hero": "PLAN 3D: OVER ₹433 CRORE · INTO SHARES, DEBENTURES, UNITS · BROKERS' ACCOUNTS AT SIX BANKS",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 53,
+     "text": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
+     "spoken": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
+     "hero": "PLAN 3E: SBI's monthly securities deals: a thin pipe Apr 1991 vs a pipe ≈ 8.7× wider Mar 1992",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 54,
+     "text": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
+     "spoken": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
+     "hero": "PLAN 3E: 35.6% of SBI's 1991-92 G-sec deals through ONE BROKER (unnamed): a slice of a disc",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 55,
+     "text": "Then the Reserve Bank asked it for a list of what it held.",
+     "spoken": "Then the Reserve Bank asked it for a list of what it held.",
+     "hero": "PLAN 3F: a letter / tag from the RBI to SBI: INVESTMENT STATEMENT? (the question)",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_the_break",
+   "lines": [
+    {
+     "id": 56,
+     "text": "The RBI had been looking into some banks' securities deals since January 1992.",
+     "spoken": "The R B I had been looking into some banks' securities deals since January nineteen ninety-two.",
+     "hero": "PLAN 4A: RBI ENQUIRIES SINCE JAN 1992 (a dated tag)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 57,
+     "text": "On 2 April, it asked the State Bank of India for its investment statement.",
+     "spoken": "On the second of April, it asked the State Bank of India for its investment statement.",
+     "hero": "PLAN 4A: 2 APR 1992: the request for SBI's investment statement",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 58,
+     "text": "SBI could give only January's.",
+     "spoken": "S B I could give only January's.",
+     "hero": "PLAN 4A: only January's statement given",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 59,
+     "text": "The inquiry found a shortfall of ₹649 crore in its investments.",
+     "spoken": "The inquiry found a shortfall of six hundred forty-nine crore rupees in its investments.",
+     "hero": "PLAN 4B: SBI's tank with a hole: ₹649 CRORE SHORT (6.49 buckets missing)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 60,
+     "text": "Within two weeks, about ₹623 crore was paid back.",
+     "spoken": "Within two weeks, about six hundred twenty-three crore rupees was paid back.",
+     "hero": "PLAN 4B: ₹622.72 CRORE poured back 13-24 APR 1992",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 61,
+     "text": "But nearly ₹490 crore of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
+     "spoken": "But nearly four hundred ninety crore rupees of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
+     "hero": "PLAN 4B: of it ₹489.75 CRORE traced to SEVEN NHB CHEQUES: a pipe from the NATIONAL HOUSING BANK's tank",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 62,
+     "text": "One hole had been filled by opening another.",
+     "spoken": "One hole had been filled by opening another.",
+     "hero": "PLAN 4C: NHB's tank now has the hole (one hole filled by opening another)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 63,
+     "text": "The committee compared it to a game of musical chairs.",
+     "spoken": "The committee compared it to a game of musical chairs.",
+     "hero": "PLAN 4C: musical chairs: tanks in a ring, the hole moving round",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 64,
+     "text": "The hole moved from bank to bank, and was detected only when the music stopped.",
+     "spoken": "The hole moved from bank to bank, and was detected only when the music stopped.",
+     "hero": "PLAN 4C: the music stops: the hole caught at one tank",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 65,
+     "text": "On 23 April 1992, the newspaper report appeared. A week later, the RBI set up the committee.",
+     "spoken": "On the twenty-third of April, nineteen ninety-two, the newspaper report appeared. A week later, the R B I set up the committee.",
+     "hero": "PLAN 4D: the dated plain card A TIMES OF INDIA REPORT · 23 APR 1992 again; COMMITTEE SET UP · 30 APR 1992",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 66,
+     "text": "Then the market fell.",
+     "spoken": "Then the market fell.",
+     "hero": "PLAN 4E: 1A's tube (callback): the water drains",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 67,
+     "text": "Over the next fifteen months, the Sensex's monthly average fell about 47%.",
+     "spoken": "Over the next fifteen months, the Sensex's monthly average fell about forty-seven percent.",
+     "hero": "PLAN 4E: the tube fills its last months to Jul 1993: −47% (monthly averages)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 68,
+     "text": "The committee later put the banks' problem exposure at over ₹3,500 crore: about 1% of the market's value.",
+     "spoken": "The committee later put the banks' problem exposure at over three thousand five hundred crore rupees: about one percent of the market's value.",
+     "hero": "PLAN 4F: AREA / BUCKETS: the exposure (≈ 35 buckets) beside market value (≈ 3,234 buckets): ≈ 1%",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 69,
+     "text": "In 1992, the IIM Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
+     "spoken": "In nineteen ninety-two, the I I M Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
+     "hero": "PLAN 4F: IIM AHMEDABAD · 1 SEP 1992: their view, attributed",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 70,
+     "text": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
+     "spoken": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
+     "hero": "PLAN 4F: 'TAINTED' SHARES · SPECIAL COURT ORDINANCE (6 JUN 1992)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 71,
+     "text": "And ordinary investors who lost money had done nothing wrong.",
+     "spoken": "And ordinary investors who lost money had done nothing wrong.",
+     "hero": "PLAN 4F: ordinary investors did nothing wrong (no figure; a plain painted line)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 72,
+     "text": "So what exactly did the inquiries find?",
+     "spoken": "So what exactly did the inquiries find?",
+     "hero": "PLAN 4F: NEXT: V · WHAT WAS FOUND",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_what_was_found",
+   "lines": [
+    {
+     "id": 73,
+     "text": "In May 1992, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
+     "spoken": "In May nineteen ninety-two, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
+     "hero": "PLAN 5A: a RECREATION page of the first report (31 May 1992) with the sentence highlighted",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "In July 1992, it put the total problem exposure at ₹3,542.79 crore.",
+     "spoken": "In July nineteen ninety-two, it put the total problem exposure at about three thousand five hundred forty-three crore rupees.",
+     "hero": "PLAN 5B: PROBLEM EXPOSURE ₹3,542.79 CRORE · JUL 1992: a ledger of its three parts (₹1,967.84 + ₹1,470.12 + ₹104.83)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 75,
+     "text": "That is bank money paid out with nothing real held in return.",
+     "spoken": "That is bank money paid out with nothing real held in return.",
+     "hero": "PLAN 5B: buckets paid out, an EMPTY strongbox in return",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 76,
+     "text": "Not anyone's profit, and not the drop in share prices.",
+     "spoken": "Not anyone's profit, and not the drop in share prices.",
+     "hero": "PLAN 5B: NOT A PROFIT · NOT THE FALL IN PRICES (struck-through words)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 77,
+     "text": "About $1.2 billion at the time.",
+     "spoken": "About one point two billion dollars at the time.",
+     "hero": "PLAN 5B: ≈ $1.2 BILLION · AT ₹28.56 PER $ · JUL 1992 · COMPUTED",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 78,
+     "text": "In August 1992, a Special Court law followed, for offences in these securities deals.",
+     "spoken": "In August nineteen ninety-two, a Special Court law followed, for offences in these securities deals.",
+     "hero": "PLAN 5C: SPECIAL COURT ACT · 18 AUG 1992 (deemed 6 Jun 1992) · OFFENCES 1 APR 1991 – 6 JUN 1992",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 79,
+     "text": "The CBI filed 32 cases under it.",
+     "spoken": "The C B I filed thirty-two cases under it.",
+     "hero": "PLAN 5C: 32 CBI CASES",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 80,
+     "text": "Why did nobody catch it sooner? The RBI's ledger of these securities was kept by hand.",
+     "spoken": "Why did nobody catch it sooner? The R B I's ledger of these securities was kept by hand.",
+     "hero": "PLAN 5D: the RBI's ledger kept by hand (a ledger, a pen); gross ₹4,024.45 CRORE (29 APR 1993) on a tag",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 81,
+     "text": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
+     "spoken": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
+     "hero": "PLAN 5D: a painted NO PARKING bay on the roof (the committee's picture), labelled as its words",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 82,
+     "text": "It was easier to park in a no-parking zone and pay the fine.",
+     "spoken": "It was easier to park in a no-parking zone and pay the fine.",
+     "hero": "PLAN 5D: a fine slip on the bay",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 83,
+     "text": "And the RBI, it said, had no inkling that bank money was going into the stock market.",
+     "spoken": "And the R B I, it said, had no inkling that bank money was going into the stock market.",
+     "hero": "PLAN 5D: 'had no inkling' (the committee's words) on a tag",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 84,
+     "text": "In September 1999, in a case about ₹39 crore of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
+     "spoken": "In September nineteen ninety-nine, in a case about thirty-nine crore rupees of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
+     "hero": "PLAN 5E: COURT OUTCOMES ONLY: SEP 1999 · SPECIAL COURT: CONVICTED (MARUTI UDYOG FUNDS, ≈ ₹39 CRORE)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 85,
+     "text": "He died on 31 December 2001, while his appeal was still pending.",
+     "spoken": "He died on the thirty-first of December, two thousand one, while his appeal was still pending.",
+     "hero": "PLAN 5E: 31 DEC 2001 · DIED, APPEAL PENDING",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 86,
+     "text": "In January 2003, the Supreme Court, by two judges to one, confirmed that conviction.",
+     "spoken": "In January two thousand three, the Supreme Court, by two judges to one, confirmed that conviction.",
+     "hero": "PLAN 5E: 14 JAN 2003 · SUPREME COURT, 2–1: CONVICTION CONFIRMED (no photo, no adjectives)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 87,
+     "text": "Punishment came slowly. The plumbing changed faster.",
+     "spoken": "Punishment came slowly. The plumbing changed faster.",
+     "hero": "PLAN 5F: a slow calendar vs a fast valve (punishment slow, plumbing fast)",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_what_changed",
+   "lines": [
+    {
+     "id": 88,
+     "text": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
+     "spoken": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
+     "hero": "PLAN 6A: stub C uncapped: SEBI ACT · 4 APR 1992 · IN FORCE FROM 30 JAN 1992",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 89,
+     "text": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
+     "spoken": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
+     "hero": "PLAN 6A: 19 DAYS BEFORE the 23 Apr 1992 report, on a day strip",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 90,
+     "text": "The first fixes came on the banking side.",
+     "spoken": "The first fixes came on the banking side.",
+     "hero": "PLAN 6B: valves fitted to the bank pipes",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 91,
+     "text": "Within two months of the report, following the committee's first recommendations, the RBI barred ready forwards between banks in dated securities.",
+     "spoken": "Within two months of the report, following the committee's first recommendations, the R B I barred ready forwards between banks in dated securities.",
+     "hero": "PLAN 6B: a valve closed: NO BANK-TO-BANK READY FORWARDS IN DATED SECURITIES · FROM 22 JUN 1992 · RBI",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 92,
+     "text": "Government-securities deals had to go through the RBI's own ledger.",
+     "spoken": "Government securities deals had to go through the R B I's own ledger.",
+     "hero": "PLAN 6B: every deal through the RBI's SGL ledger",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 93,
+     "text": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
+     "spoken": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
+     "hero": "PLAN 6B: PAY ONLY AFTER THE TRANSFER FORM · BROKER ONLY BRINGS THE PARTIES TOGETHER",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 94,
+     "text": "The RBI began computerising that ledger.",
+     "spoken": "The R B I began computerising that ledger.",
+     "hero": "PLAN 6B: the ledger becomes a meter (computerised SGL, Bombay PDO, 1992)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 95,
+     "text": "And the committee called for a central depository for all the securities banks dealt in.",
+     "spoken": "And the committee called for a central depository for all the securities banks dealt in.",
+     "hero": "PLAN 6B: A CENTRAL DEPOSITORY (the committee's recommendation, 29 Apr 1993)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 96,
+     "text": "In the years after, the new National Stock Exchange brought screen trading.",
+     "spoken": "In the years after, the new National Stock Exchange brought screen trading.",
+     "hero": "PLAN 6C: IN THE YEARS AFTER: NSE SCREEN TRADING · NOV 1994",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 97,
+     "text": "The RBI's delivery-versus-payment system began moving securities and money together.",
+     "spoken": "The R B I's delivery versus payment system began moving securities and money together.",
+     "hero": "PLAN 6C: DELIVERY VERSUS PAYMENT · JUL 1995: a coupled valve where box and water move together",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 98,
+     "text": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
+     "spoken": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
+     "hero": "PLAN 6C: CLEARING CORPORATION · DEPOSITORIES · DEMAT (1996) · NO NEW CARRY-FORWARD POSITIONS (2 JUL 2001)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 99,
+     "text": "How buying a share works today is the subject of another film on this channel.",
+     "spoken": "How buying a share works today is the subject of another film on this channel.",
+     "hero": "PLAN 6C: a tag pointing to the share-buying film (L034)",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 100,
+     "text": "So what can an ordinary person take from all this?",
+     "spoken": "So what can an ordinary person take from all this?",
+     "hero": "PLAN 6D: three lesson tags laid out pale",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 101,
+     "text": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
+     "spoken": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
+     "hero": "PLAN 6D: lesson 1 lit (ASK WHERE THE MONEY COMES FROM: re-word if it repeats the voice)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 102,
+     "text": "Two: paper is only as good as what stands behind it.",
+     "spoken": "Two: paper is only as good as what stands behind it.",
+     "hero": "PLAN 6D: lesson 2 lit",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 103,
+     "text": "Settlement, custody and records matter more than tips.",
+     "spoken": "Settlement, custody and records matter more than tips.",
+     "hero": "PLAN 6D: lesson 2's sub lit",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 104,
+     "text": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
+     "spoken": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
+     "hero": "PLAN 6D: lesson 3 lit (CAS)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 105,
+     "text": "And honestly: hindsight makes it look obvious.",
+     "spoken": "And honestly: hindsight makes it look obvious.",
+     "hero": "PLAN 6E: limits: hindsight",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 106,
+     "text": "The reforms reduced the risk. They did not remove it.",
+     "spoken": "The reforms reduced the risk. They did not remove it.",
+     "hero": "PLAN 6E: reforms reduce risk",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 107,
+     "text": "And past results do not predict future returns.",
+     "spoken": "And past results do not predict future returns.",
+     "hero": "PLAN 6E: PAST RESULTS DO NOT PREDICT FUTURE RETURNS · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE",
+     "typed": "",
+     "gap_after": 3.6
+    },
+    {
+     "id": 108,
+     "text": "956, to 4,467, and down again.",
+     "spoken": "Nine hundred fifty-six, to four thousand four hundred sixty-seven, and down again.",
+     "hero": "PLAN finale: the lift-off to the whole world; 1A's tube glints",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 109,
+     "text": "And under the line, paper that promised securities nobody held.",
+     "spoken": "And under the line, paper that promised securities nobody held.",
+     "hero": "PLAN finale: the whole roofscape, the stream in every gutter",
+     "typed": "",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NO NEW RESEARCH: every fact, figure, date and quote is from pipeline/specs/L036_scam_1992_research.py and pipeline/specs/L036_scam_1992_sources.md (built 29 Dec 2026); facts.py holds it verbatim (MODEL BLOCK) plus the film's computed strings (FILM BLOCK, asserted). The JPC report was not read: none of its findings is used.",
+  "CARE: the committee's figures are 'problem exposure' (never losses / loot / stolen); Harshad Mehta named once (line 84) with court outcomes only; no living individual named (the IIM Ahmedabad researchers are 'two researchers'); institutions as the reports named them, dated; no politics, no dramatisation, no mockery; line 71: investors did nothing wrong.",
+  "Lines 1-3: Sensex closes 956.11 (25 Jan 1991) and 4,467.32 (22 Apr 1992) [JC-6] RBI Janakiraman Committee final report, 29 Apr 1993, https://the1991project.com/sites/default/files/2023-07/1992-93%20Janakiraman%20Committee%20Reports.PDF. Computed: 4,467.32 / 956.11 = 4.67 ('almost five times'); 453 days = 14.9 months ('about fifteen months'). The tube is RBI's monthly averages [RBI-HBS-2005] Handbook of Statistics 2005, Table 189, 13 Sep 2005, https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=7751 (line joins only the months given).",
+  "Line 4: 'On 23 April 1992, a news item in the Times of India made mention of a shortfall in Government securities held by the SBI.' [JC-1] first report, 31 May 1992, https://the1991project.com/sites/default/files/2023-07/1992-93%20Janakiraman%20Committee%20Reports.PDF. Shown only as a dated plain card (no headline, no masthead).",
+  "Line 5: BSE market value end-March 1992 Rs 3,23,363 crore -> end-March 1993 Rs 1,88,146 crore = -41.8% ('about 42%') [RBI-HBS-2004] Handbook 2004, Table 100, 31 Aug 2004, https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=6664 (computed).",
+  "Lines 6-7, 17-21: G-sec market Rs 3,000-4,000 crore a day vs stock market Rs 50-200 crore a day (15x-80x, computed); about a dozen RBI-approved brokers vs about 500 BSE brokers; money 18-20% vs badla 35-40% ('about double': 1.75x-2.2x, computed) [IIMA-1992] IIM Ahmedabad working paper 'Securities Scam: Genesis, Mechanics and Impact', 1 Sep 1992, https://iima.ac.in/sites/default/files/rnpfiles/1992-09-01jrvarma.pdf. Badla range 7.8%-59.1% (25 Jan 1991 - 22 Apr 1992) [JC-6]. Buckets: one = Rs 100 crore (30-40 vs 0.5-2).",
+  "Line 8 / 37-38: 'The indiscriminate use of BRs without security backing created a kind of paper money which circulated from bank to bank like a stage army of soldiers ...' [JC-6] 29 Apr 1993.",
+  "Lines 10, 88-89: SEBI Act, 1992 (No. 15 of 1992) dated 4 Apr 1992, deemed in force from 30 Jan 1992 [SEBI-ACT-1992] https://www.sebi.gov.in/acts/act15ac.html ; [SEBI-ABOUT]. 23 Apr - 4 Apr = 19 days (computed): BEFORE the report.",
+  "Lines 13-16: SLR 38.5% of deposits, CRR 25% of incremental deposits, '63.5 per cent of the deposits earned either no interest or interest which was considerably lower than the market rates'; PSUs raised Rs 20,700 crore of bonds 1 Apr 1986 - 31 Mar 1992; the 'triple coincidence of wants' (PSUs wanting returns, bankers needing high yields) [JC-6].",
+  "Lines 22-25: ready forward = repo [IIMA-1992]; 'the bank lends against government securities just as a pawnbroker lends against jewellery' [IIMA-1992]; 'normally a fortnight and rolled over' [JC-1] annexure, 31 May 1992.",
+  "Lines 26-27: 'Thus the stage was set for an era of irregular dealings in money disguised as securities transactions.' [JC-6] 29 Apr 1993 (quoted exactly; on a RECREATION page in 1F).",
+  "Lines 29-35 (PLAN): the three steps (broker-routed settlement; a cheque to a bank credited to the broker's account; the security dropped) [IIMA-1992]; BR definition [JC-6]; 'something like an IOU (I owe you securities!)' and fake BRs 'a little more than half of the total amount' [IIMA-1992]. Line 33 says 'Often' (IIMA: no delivery, or a BR, or rarely forged paper).",
+  "Lines 40-43 (PLAN): Metropolitan Co-operative Bank 'less than Rs.10 crores of assets' [JC-1]; its BRs/SGL forms held by one bank Rs 575.90 crore (Rs 576 crore; > 57x, computed) [JC-2] Jul 1992; four foreign banks 67.68% of deals vs 3% of deposits (1990/91) [JC-2] ('about two-thirds'). Named on screen only as 'one small co-operative bank' / 'one large bank' / 'four foreign banks' unless a later stage needs the report's own names (CARE).",
+  "Lines 45-50 (PLAN): BSE market value Rs 90,836 crore (end-Mar 1991) -> Rs 3,23,363 crore (end-Mar 1992) = 3.56x ('about three and a half times') [RBI-HBS-2004]; monthly averages Jan 1992 2,073.60 ('above 2,000': Nov-Dec 1991 not in the file, so never 'passed 2,000 in January'), Mar 1992 3,487.19, Apr 1992 4,131.01 [RBI-HBS-2005].",
+  "Lines 51-54 (PLAN): over Rs 433 crore of brokers' accounts at six banks into shares, debentures, units [JC-6]; SBI's securities deals about Rs 1,000 crore (Apr 1991) -> about Rs 8,700 crore (Mar 1992) = 8.7x ('nearly ninefold') [JC-1]; Rs 17,300 of Rs 48,562 crore (35.6%, 'more than a third') of SBI's 1991-92 G-sec deals through one broker [JC-6] (unnamed).",
+  "Lines 56-65 (PLAN): RBI enquiries since Jan 1992; SBI asked 2 Apr 1992, gave only January's statement [JC-1]; shortfall Rs 649 crore; repaid 13-24 Apr 1992 Rs 622.72 crore ('within two weeks', 'about Rs 623 crore'); Rs 489.75 crore of it from seven NHB cheques ('nearly Rs 490 crore'); 'like a game of musical chairs ... detected only when the music stopped' [JC-6]; committee set up 30 Apr 1992 ('a week later') [JC-1].",
+  "Lines 66-71 (PLAN): monthly average Apr 1992 4,131.01 -> Jul 1993 2,190.34 = -47% over 15 months [RBI-HBS-2005] (computed); exposure Rs 3,542.79 crore / Rs 3,23,363 crore = 1.1% ('about 1%') (computed); IIM Ahmedabad's 1992 view: Rs 3,500 crore 'could not have had such a drastic impact'; panic over 'tainted' shares under the Special Court ordinance [IIMA-1992] (attributed).",
+  "Lines 73-77 (PLAN): 'There has been a systematic diversion of funds from the banking system to the individual accounts of certain brokers' [JC-1] 31 May 1992; total problem exposure Rs 3,542.79 crore = 1,967.84 + 1,470.12 + 104.83 [JC-2] Jul 1992; what it measures (AMOUNT_MEANS); about $1.24 billion at Rs 28.5639 per $ (FRED EXINUS, Jul 1992; dual-rate year; computed).",
+  "Lines 78-79, 84-86 (PLAN): Special Court Act, 1992 (Act 27), 18 Aug 1992, deemed from 6 Jun 1992, offences 1 Apr 1991 - 6 Jun 1992 [SPC-ACT-1992] https://indiankanoon.org/doc/104507346/ ; 32 CBI cases; Special Court judgment 27/28 Sep 1999 convicting Harshad Mehta in the Maruti Udyog funds case (Rs 38,97,20,000 = 'about Rs 39 crore'); died 31 Dec 2001 with the appeal pending; Supreme Court 14 Jan 2003, 2-1, conviction confirmed [SC-POPLI-2003] https://indiankanoon.org/doc/1611623/ .",
+  "Lines 80-83 (PLAN): PDO records 'manually maintained' / 'not computerised'; compliance like 'a motorist's compliance with parking regulations. It was easier to park in a 'no parking' zone and pay the fine ...'; RBI 'had no inkling that banks' funds were being diverted by brokers for their stock market operations' [JC-6]; gross Rs 4,024.45 crore (screen only) [JC-6].",
+  "Lines 90-95 (PLAN): from 22 Jun 1992 'following the initial recommendations of the Janakiraman Committee' no inter-bank RF in dated securities; G-sec deals through SGL; pay after the SGL form; brokers only bring parties together [RBI-REPO-1999] https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=43 ; 60 days after the report ('within two months'); SGL computerised at the Bombay PDO [JC-3] Aug 1992; 'There must be a central depository ...' [JC-6].",
+  "Lines 96-99 (PLAN, 'in the years after', never 'because of'): NSE screen trading Nov 1994 [ISMR-2000]; RBI DvP since Jul 1995 [RBI-DVP-2000]; clearing (NSCCL Apr 1996), NSDL / demat 1996 [ISMR-2000] [NSDL-STORY]; no new deferred positions from 2 Jul 2001 [SEBI-2001]; today's system: link to L034 (not re-explained).",
+  "Lines 100-107: lessons and limits are the film's own reasoning from the facts (no figure); no advice; 'Past results do not predict future returns'. CAS = the depository's consolidated statement (L034's research).",
+  "Chronology lint: after take 1 the years in `text` run 1991, 1992 | 1992 | 1992, 1993, 1999, 2001, 2003; take 6 says no year in `text` (its dates are on screen only). Take 2 has no year in text.",
+  "Pronunciation test (29 Dec 2026, scratchpad/L036/names/): Sensex, ready forward, repo, SLR, bank receipt / BR, Harshad Mehta, National Housing Bank, lakh, crore, rupees, RBI, SEBI, NSE heard right by small.en and medium.en; Janakiraman heard 'John Akiraman' (the sound is right: Jaa-na-ki-raman; accepted), Maruti Udyog 'Maruti Ujog' (accepted), badla 'Bodla' (accepted)."
+ ]
+}

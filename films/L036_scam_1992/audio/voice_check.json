@@ -1,0 +1,765 @@
+[
+ [
+  1,
+  0.94,
+  true,
+  "On the twenty-fifth of January, nineteen ninety-one, the Sensex closed at nine hundred fifty-six.",
+  " On the 25th of January 1991, the SENSEX closed at 956."
+ ],
+ [
+  2,
+  0.93,
+  true,
+  "On the twenty-second of April, nineteen ninety-two, it closed at four thousand four hundred sixty-seven.",
+  " On the 22nd of April, 1992, it closed at 4,467."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "Almost five times higher, in about fifteen months.",
+  " almost five times higher in about 15 months."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "The next day, the Times of India reported a shortfall in government securities held by the State Bank of India.",
+  " The next day, the Times of India reported a shortfall in government securities held by  the State Bank of India."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "By March nineteen ninety-three, the market had lost about forty-two percent of its value.",
+  " By March 1993, the market had lost about 42% of its value."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Part of the money behind that rise came from a market most people never see.",
+  " part of the money behind that rise  came from a market most people never see."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "Every day, it moved fifteen to eighty times as much money as the stock market.",
+  " Every day, it moved 15 to 80 times as much money as the stock market."
+ ],
+ [
+  8,
+  0.87,
+  true,
+  "An R B I committee later said one kind of paper had become a kind of paper money.",
+  " An RBI committee later said one kind of paper had become a kind of paper money."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "What was it?",
+  " What was it?"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "And the surprise: India's market regulator already had its legal powers before any of this came out.",
+  " and the surprise, India's market regulator  already had its legal powers before any of this came out."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "So what actually fixed it?",
+  " So what actually fixed it?"
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "Start inside the banks, in nineteen ninety-one.",
+  " Start inside the banks in 1991."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "They had to keep thirty-eight point five percent of their deposits in government securities.",
+  " they had to keep 38.5% of their deposits in government securities."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "And a quarter of every new deposit as cash with the Reserve Bank.",
+  " and a quarter of every new deposit as cash with the Reserve Bank."
+ ],
+ [
+  15,
+  0.97,
+  true,
+  "By the committee's count, sixty-three and a half percent of deposits earned no interest, or far below market rates.",
+  " By the committee's count, 63.5% of deposits earned no interest or far below market rates."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "Banks, and public-sector companies with spare cash, wanted higher returns.",
+  " Banks and public sector companies with spare cash wanted higher returns."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "Government securities traded in a market of their own: three thousand to four thousand crore rupees a day.",
+  " Government securities traded in a market of their own, 3,000 to 4,000 crore rupees a day."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "Shares traded in another: fifty to two hundred crore rupees a day.",
+  " Shares traded in another 50 to 200 crore rupees a day."
+ ],
+ [
+  19,
+  0.93,
+  true,
+  "In the first, money cost about eighteen to twenty percent a year.",
+  " and the first, money cost about 18 to 20% a year."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "In the second, brokers borrowing through badla paid thirty-five to forty percent.",
+  " In the second, brokers borrowing through badla paid 35 to 40 percent."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "About double the price, for the same money.",
+  " about double the price for the same money."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "Banks lent in their market through ready forwards, also called repos.",
+  " Banks lent in their market through Ready Forwards, also called Repos."
+ ],
+ [
+  23,
+  0.75,
+  true,
+  "Two researchers at I I M Ahmedabad explained it in nineteen ninety-two.",
+  " Two researchers at IIM Ahmedabad explained it in 1992."
+ ],
+ [
+  24,
+  0.92,
+  true,
+  "The bank lends against government securities, just as a pawnbroker lends against jewellery.",
+  " The bank lends against government securities, just as a pawnbroker lends against jewelry."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "A short loan, usually for a fortnight, with the securities as the bank's safety.",
+  " A short loan, usually for a fortnight, with the securities as the bank's safety."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "In the committee's words, the stage was set",
+  " In the committee's words, the stage was set."
+ ],
+ [
+  27,
+  0.96,
+  true,
+  "for an era of irregular dealings in money disguised as securities transactions.",
+  " for an era of irregular dealings and money disguised as securities transactions."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "To cross from one market to the other, the loan had to change shape.",
+  " To cross from one market to the other, the loan had to change shape."
+ ],
+ [
+  29,
+  0.71,
+  true,
+  "The I I M Ahmedabad paper traced three steps.",
+  " The IIM Ahmedabad paper traced three steps."
+ ],
+ [
+  30,
+  0.92,
+  true,
+  "First, deals were settled through a broker, instead of directly between the two banks.",
+  " First, deals were settled to a broker, instead of directly between the two banks."
+ ],
+ [
+  31,
+  0.93,
+  true,
+  "Second, a cheque made out to a bank was credited to the broker's own account.",
+  " Second, a check made out to a bank was credited to the broker's own account."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "Third, the security itself was dropped.",
+  " Third, the security itself was dropped."
+ ],
+ [
+  33,
+  0.91,
+  true,
+  "Often, the lender got only a bank receipt, or B R: a promise that the securities were held for it.",
+  " Often, the lender got only a bank receipt, or BR, a promise that the securities were  held for it."
+ ],
+ [
+  34,
+  0.67,
+  true,
+  "The researchers called it something like an I O U: I owe you securities.",
+  " The researchers called it something like an IOU, IOU Securities."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "By their estimate, fake receipts made up a little more than half of the total.",
+  " By their estimate, fake receipts made up a little more than half of the total."
+ ],
+ [
+  36,
+  0.7,
+  true,
+  "The R B I's Janakiraman Committee described what the receipts became.",
+  " The RBI's Jana Kierman committee described what the receipts became."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "Receipts with no securities behind them, it wrote, created a kind of paper money.",
+  " Receipts with no securities behind them, it wrote,  created a kind of paper money."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "It circulated from bank to bank, like a stage army of soldiers.",
+  " It circulated from bank to bank, like a stage army of soldiers."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "The same few soldiers, marching past again and again, to look like many.",
+  " the same few soldiers marching past again and again to look like many."
+ ],
+ [
+  40,
+  0.86,
+  true,
+  "One small co-operative bank had less than ten crore rupees of assets.",
+  " One small cooperative bank had less than 10 crore rupees of assets."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "One large bank held its receipts and transfer forms for five hundred seventy-six crore rupees.",
+  " One large bank held its receipts and transfer forms for 576 crore rupees."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "More than fifty-seven times the small bank's total assets.",
+  " more than 57 times the small bank's total assets."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Four foreign banks, with about three percent of deposits, were party to about two-thirds of the deals.",
+  " Four foreign banks with about 3% of deposits were party to about two-thirds of the deals."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "And that bank money was looking for somewhere to go.",
+  " and that bank money was looking for somewhere to go."
+ ],
+ [
+  45,
+  0.93,
+  true,
+  "In March nineteen ninety-one, shares on the Bombay Stock Exchange were worth ninety thousand eight hundred thirty-six crore rupees in all.",
+  " In March 1991, shares on the Bombay Stock Exchange were worth Rs. 90,836 crore in all."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Over the next year, the Sensex kept climbing.",
+  " Over the next year, the Sensex kept climbing."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "By January nineteen ninety-two, its monthly average was above two thousand.",
+  " By January 1992, its monthly average was above 2,000."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "In March, it averaged three thousand four hundred eighty-seven. In April, four thousand one hundred thirty-one.",
+  " In March, it averaged 3,487.  In April, 4,131."
+ ],
+ [
+  49,
+  0.96,
+  true,
+  "By March nineteen ninety-two, the market was worth three lakh twenty-three thousand three hundred sixty-three crore rupees: about three and a half times as much.",
+  " By March 1992, the market was worth 3 lakh, 23,363 crore rupees, about 3.5 times as much."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "Everyone who held shares felt richer, including people who knew nothing about receipts.",
+  " Everyone who held shares felt richer, including people who knew nothing about receipts."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "The committee later traced part of the money.",
+  " The committee later traced part of the money."
+ ],
+ [
+  52,
+  0.91,
+  true,
+  "In brokers' accounts at six banks, over four hundred thirty-three crore rupees had gone into shares, debentures and mutual fund units.",
+  " In broker's accounts at six banks, over 433 crore rupees had gone into shares, debentures,  and mutual fund units."
+ ],
+ [
+  53,
+  0.93,
+  true,
+  "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
+  " At the State Bank of India, monthly securities deals grew nearly nine-fold in under a year."
+ ],
+ [
+  54,
+  0.94,
+  true,
+  "More than a third of its government-securities deals that year, by value, were booked through one broker.",
+  " More than a third of its government security deals that year, by value, were booked through  one broker."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "Then the Reserve Bank asked it for a list of what it held.",
+  " Then the Reserve Bank asked it for a list of what it held."
+ ],
+ [
+  56,
+  0.85,
+  true,
+  "The R B I had been looking into some banks' securities deals since January nineteen ninety-two.",
+  " The RBI had been looking into some banks' securities deals since January 1992."
+ ],
+ [
+  57,
+  0.97,
+  true,
+  "On the second of April, it asked the State Bank of India for its investment statement.",
+  " On the 2nd of April, it asked the State Bank of India for its investment statement."
+ ],
+ [
+  58,
+  0.46,
+  true,
+  "S B I could give only January's.",
+  " SBI could give only Januarys."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "The inquiry found a shortfall of six hundred forty-nine crore rupees in its investments.",
+  " The inquiry found a shortfall of 649 crore rupees in its investments."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Within two weeks, about six hundred twenty-three crore rupees was paid back.",
+  " Within two weeks, about 623 crore rupees was paid back."
+ ],
+ [
+  61,
+  0.95,
+  true,
+  "But nearly four hundred ninety crore rupees of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
+  " but nearly 490 crore rupees of it, the committee found, traced back to seven checks drawn by another bank, the National Housing Bank."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "One hole had been filled by opening another.",
+  " One hole had been filled by opening another."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "The committee compared it to a game of musical chairs.",
+  " The committee compared it to a game of musical chairs."
+ ],
+ [
+  64,
+  0.93,
+  true,
+  "The hole moved from bank to bank, and was detected only when the music stopped.",
+  " The whole moved from bank to bank and was detected only when the music stopped."
+ ],
+ [
+  65,
+  0.86,
+  true,
+  "On the twenty-third of April, nineteen ninety-two, the newspaper report appeared. A week later, the R B I set up the committee.",
+  " On the 23rd of April 1992, the newspaper report appeared.  A week later, the RBI set up the committee."
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "Then the market fell.",
+  " Then the market fell."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "Over the next fifteen months, the Sensex's monthly average fell about forty-seven percent.",
+  " Over the next 15 months, the Sensex's monthly average fell about 47%."
+ ],
+ [
+  68,
+  0.92,
+  true,
+  "The committee later put the banks' problem exposure at over three thousand five hundred crore rupees: about one percent of the market's value.",
+  " The Committee later put the bank's problem exposure at over 3,500 crore rupees, about  1% of the market's value."
+ ],
+ [
+  69,
+  0.89,
+  true,
+  "In nineteen ninety-two, the I I M Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
+  " In 1992, the IIM Ahmedabad researchers argued that this money alone could not have caused  so big a fall."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
+  " They pointed instead to panic over so-called tainted shares under the new special court ordinance."
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "And ordinary investors who lost money had done nothing wrong.",
+  " And ordinary investors who lost money had done nothing wrong."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "So what exactly did the inquiries find?",
+  " So what exactly did the inquiries find?"
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "In May nineteen ninety-two, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
+  " In May 1992, the committee found a systematic diversion of funds from the banking system  to the individual accounts of certain brokers."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "In July nineteen ninety-two, it put the total problem exposure at about three thousand five hundred forty-three crore rupees.",
+  " In July 1992, it put the total problem exposure at about 3,543 crore rupees."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "That is bank money paid out with nothing real held in return.",
+  " That is bank money paid out with nothing real held in return."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "Not anyone's profit, and not the drop in share prices.",
+  " Not anyone's profit, and not the drop in share prices."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "About one point two billion dollars at the time.",
+  " about $1.2 billion at the time."
+ ],
+ [
+  78,
+  0.92,
+  true,
+  "In August nineteen ninety-two, a Special Court law followed, for offences in these securities deals.",
+  " In August 1992, a special court law followed for offenses in these securities deals."
+ ],
+ [
+  79,
+  0.71,
+  true,
+  "The C B I filed thirty-two cases under it.",
+  " The CBI filed 32 cases under it."
+ ],
+ [
+  80,
+  0.89,
+  true,
+  "Why did nobody catch it sooner? The R B I's ledger of these securities was kept by hand.",
+  " Why did nobody catch it sooner?  The RBI's ledger of these securities was kept by hand."
+ ],
+ [
+  81,
+  0.96,
+  true,
+  "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
+  " Compliance with the rules, the committee wrote, was like a motorist with parking regulations."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "It was easier to park in a no-parking zone and pay the fine.",
+  " it was easier to park in a no parking zone and pay the fine."
+ ],
+ [
+  83,
+  0.88,
+  true,
+  "And the R B I, it said, had no inkling that bank money was going into the stock market.",
+  " And the RBI, it said, had no inkling that bank money was going into the stock market."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "In September nineteen ninety-nine, in a case about thirty-nine crore rupees of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
+  " In September 1999, in a case about 39 crore rupees of Maruti Udyog's funds, the special  court convicted Harshad Mehta."
+ ],
+ [
+  85,
+  0.96,
+  true,
+  "He died on the thirty-first of December, two thousand one, while his appeal was still pending.",
+  " He died on the 31st of December, 2001, while his appeal was still pending."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "In January two thousand three, the Supreme Court, by two judges to one, confirmed that conviction.",
+  " In January 2003, the Supreme Court, by two judges to one, confirmed that conviction."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "Punishment came slowly. The plumbing changed faster.",
+  " Punishment came slowly. The plumbing changed faster."
+ ],
+ [
+  88,
+  0.92,
+  true,
+  "First, the surprise: SEBI, the market regulator, already had its legal powers.",
+  " First, the surprise, CB, the market regulator, already had its legal powers."
+ ],
+ [
+  89,
+  0.97,
+  true,
+  "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
+  " Its act is dated 19 days before that newspaper report,  and took effect from the 30th of January."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "The first fixes came on the banking side.",
+  " The first fixes came on the banking side."
+ ],
+ [
+  91,
+  0.88,
+  true,
+  "Within two months of the report, following the committee's first recommendations, the R B I barred ready forwards between banks in dated securities.",
+  " Within two months of the report, following the committee's first recommendations, the  RBI barred ready forwards between banks and dated securities."
+ ],
+ [
+  92,
+  0.85,
+  true,
+  "Government securities deals had to go through the R B I's own ledger.",
+  " Government securities deals had to go through the RBI's own ledger."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
+  " A bank paid only after the transfer form arrived, and a broker could only bring the two sides  together."
+ ],
+ [
+  94,
+  0.57,
+  true,
+  "The R B I began computerising that ledger.",
+  " The RBI began computerizing that ledger."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "And the committee called for a central depository for all the securities banks dealt in.",
+  " and the committee called for a central depository for all the securities banks dealt in."
+ ],
+ [
+  96,
+  1.0,
+  true,
+  "In the years after, the new National Stock Exchange brought screen trading.",
+  " In the years after, the new National Stock Exchange brought screen trading."
+ ],
+ [
+  97,
+  0.85,
+  true,
+  "The R B I's delivery versus payment system began moving securities and money together.",
+  " The RBI's delivery versus payment system began moving securities and money together."
+ ],
+ [
+  98,
+  0.92,
+  true,
+  "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
+  " Then came a clearing corporation, depositories and demand shares, and an end to carry forward  trading."
+ ],
+ [
+  99,
+  1.0,
+  true,
+  "How buying a share works today is the subject of another film on this channel.",
+  " How buying a share works today is the subject of another film on this channel."
+ ],
+ [
+  100,
+  1.0,
+  true,
+  "So what can an ordinary person take from all this?",
+  " So what can an ordinary person take from all this?"
+ ],
+ [
+  101,
+  1.0,
+  true,
+  "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
+  " 1. A market rising on borrowed or diverted money can fall fast. Ask where the money comes from."
+ ],
+ [
+  102,
+  0.9,
+  true,
+  "Two: paper is only as good as what stands behind it.",
+  " Two, Haper is only as good as what stands behind it."
+ ],
+ [
+  103,
+  1.0,
+  true,
+  "Settlement, custody and records matter more than tips.",
+  " Settlement, custody, and records matter more than tips."
+ ],
+ [
+  104,
+  0.97,
+  true,
+  "Three: check that what you own is really held in your name. Your depository's statement shows it.",
+  " Three, check that what you own is really held in your name.  Your depository statement shows it."
+ ],
+ [
+  105,
+  1.0,
+  true,
+  "And honestly: hindsight makes it look obvious.",
+  " And honestly, hindsight makes it look obvious."
+ ],
+ [
+  106,
+  1.0,
+  true,
+  "The reforms reduced the risk. They did not remove it.",
+  " The reforms reduced the risk.  They did not remove it."
+ ],
+ [
+  107,
+  1.0,
+  true,
+  "And past results do not predict future returns.",
+  " and past results do not predict future returns."
+ ],
+ [
+  108,
+  1.0,
+  true,
+  "Nine hundred fifty-six, to four thousand four hundred sixty-seven, and down again.",
+  " 956 to 4,467 and down again."
+ ],
+ [
+  109,
+  1.0,
+  true,
+  "And under the line, paper that promised securities nobody held.",
+  " and, under the line, paper that promised securities nobody held."
+ ]
+]
