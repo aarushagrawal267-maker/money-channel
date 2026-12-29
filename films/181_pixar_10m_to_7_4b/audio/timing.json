@@ -1,0 +1,116 @@
+{
+  "total_duration": 42.339,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$7.4 billion: what Disney paid for Pixar in 2006.",
+      "vo": "Seven point four billion dollars: what Disney paid for Pixar in two thousand six.",
+      "start": 0.3,
+      "end": 4.613,
+      "duration": 4.313
+    },
+    {
+      "id": 2,
+      "scene": "T02_origin",
+      "caption": "Twenty years earlier, Steve Jobs paid about $10 million for it.",
+      "vo": "Twenty years earlier, Steve Jobs paid about ten million for it.",
+      "start": 4.913,
+      "end": 7.735,
+      "duration": 2.822
+    },
+    {
+      "id": 3,
+      "scene": "T02_origin",
+      "caption": "In 1986, it was Lucasfilm's computer division.",
+      "vo": "In nineteen eighty-six, it was Lucasfilm's computer division.",
+      "start": 7.985,
+      "end": 10.911,
+      "duration": 2.926
+    },
+    {
+      "id": 4,
+      "scene": "T02_origin",
+      "caption": "Half went to Lucasfilm, half into the company.",
+      "vo": "Half went to Lucasfilm, half into the company.",
+      "start": 11.161,
+      "end": 13.86,
+      "duration": 2.699
+    },
+    {
+      "id": 5,
+      "scene": "T03_pivot",
+      "caption": "The plan: sell graphics computers.",
+      "vo": "The plan: sell graphics computers.",
+      "start": 14.26,
+      "end": 16.01,
+      "duration": 1.75
+    },
+    {
+      "id": 6,
+      "scene": "T03_pivot",
+      "caption": "The hardware struggled, but its short Tin Toy won an Oscar.",
+      "vo": "The hardware struggled, but its short Tin Toy won an Oscar.",
+      "start": 16.26,
+      "end": 19.162,
+      "duration": 2.902
+    },
+    {
+      "id": 7,
+      "scene": "T03_pivot",
+      "caption": "In 1995 came Toy Story, the first fully computer-animated feature.",
+      "vo": "In nineteen ninety-five came Toy Story, the first fully computer-animated feature.",
+      "start": 19.412,
+      "end": 23.801,
+      "duration": 4.389
+    },
+    {
+      "id": 8,
+      "scene": "T04_deal",
+      "caption": "Disney paid in stock, and Jobs owned about half of Pixar.",
+      "vo": "Disney paid in stock, and Jobs owned about half of Pixar.",
+      "start": 24.201,
+      "end": 27.239,
+      "duration": 3.038
+    },
+    {
+      "id": 9,
+      "scene": "T04_deal",
+      "caption": "So he got 138 million Disney shares, more than anyone.",
+      "vo": "So he got a hundred thirty-eight million Disney shares, more than anyone.",
+      "start": 27.489,
+      "end": 30.586,
+      "duration": 3.097
+    },
+    {
+      "id": 10,
+      "scene": "T04_deal",
+      "caption": "Disney's price: about 740 times what he paid.",
+      "vo": "Disney's price: about seven hundred forty times what he paid.",
+      "start": 30.836,
+      "end": 34.107,
+      "duration": 3.271
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "The lesson: the real asset was the team and its technology, aimed at the right market.",
+      "vo": "The lesson: the real asset was the team and its technology, aimed at the right market.",
+      "start": 34.507,
+      "end": 38.951,
+      "duration": 4.444
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "From about $10 million, to...",
+      "vo": "From about ten million dollars, to...",
+      "start": 39.201,
+      "end": 41.139,
+      "duration": 1.938
+    }
+  ]
+}

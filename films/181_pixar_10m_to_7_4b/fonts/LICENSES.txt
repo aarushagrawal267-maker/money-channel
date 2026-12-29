@@ -1,0 +1,6 @@
+Fonts used by 181_pixar_10m_to_7_4b (all free to use in video):
+fig.ttf: Fredoka, wght 700 / wdth 100 static instance (made with fontTools instancer from Fredoka[wdth,wght].ttf; Copyright 2016 The Fredoka Project Authors, https://github.com/hafontia/Fredoka-One; designer Ben Nathan), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/fredoka/Fredoka%5Bwdth,wght%5D.ttf (crayon hero figures, the question, big words)
+lab.ttf: Fredoka, wght 600 / wdth 100 static instance (same source and licence) (crayon labels)
+labs.ttf: Fredoka, wght 500 / wdth 100 static instance (same source and licence) (small notes, the fixed source / disclaimer lines)
+cond.ttf: Bebas Neue (Dharma Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0 (fetched by get_fonts.py; not used on screen)

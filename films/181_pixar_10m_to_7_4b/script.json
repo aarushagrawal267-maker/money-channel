@@ -1,0 +1,140 @@
+{
+ "title": "Steve Jobs Bought Pixar for $10M. Disney Paid $7.4 Billion",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$7.4 billion: what Disney paid for Pixar in 2006.",
+     "spoken": "Seven point four billion dollars: what Disney paid for Pixar in two thousand six.",
+     "hero": "frame 0, THE BLOCK CORNER AT BEDTIME: a moonlit pine playroom floor, a braided rag rug; $7.4 BILLION in red crayon, ALL-STOCK DEAL · JAN 24, 2006, and the question FOR A STUDIO STEVE JOBS BOUGHT FOR ABOUT $10M? beside one maple block (1 BLOCK = $10M)",
+     "typed": "DISNEY'S PRICE FOR PIXAR · $7.4 BILLION · ALL-STOCK DEAL · JAN 24, 2006 · FOR A STUDIO STEVE JOBS · BOUGHT FOR ABOUT $10M? · IN 1986 · 1 BLOCK = $10M",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_origin",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Twenty years earlier, Steve Jobs paid about $10 million for it.",
+     "spoken": "Twenty years earlier, Steve Jobs paid about ten million for it.",
+     "hero": "down the floor: one maple block set down; ABOUT $10M lands on 'ten'; STEVE JOBS · 1986; 1 BLOCK = $10 MILLION",
+     "typed": "ABOUT $10M · STEVE JOBS · 1986 · 1 BLOCK = $10 MILLION",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "In 1986, it was Lucasfilm's computer division.",
+     "spoken": "In nineteen eighty-six, it was Lucasfilm's computer division.",
+     "hero": "1986 lands on 'nineteen'; LUCASFILM'S COMPUTER DIVISION in white crayon; ABOUT 40 PEOPLE",
+     "typed": "1986 · LUCASFILM'S · COMPUTER DIVISION · ABOUT 40 PEOPLE · PIXAR",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "Half went to Lucasfilm, half into the company.",
+     "spoken": "Half went to Lucasfilm, half into the company.",
+     "hero": "the block splits in two: $5M TO LUCASFILM slides left on the first 'Half', $5M INTO THE COMPANY right on the second",
+     "typed": "WHERE THE $10M WENT · $5M · TO LUCASFILM · $5M · INVESTED IN THE COMPANY · THE REGISTER (CITING THE WSJ) · 2011",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_pivot",
+   "lines": [
+    {
+     "id": 5,
+     "text": "The plan: sell graphics computers.",
+     "spoken": "The plan: sell graphics computers.",
+     "hero": "a crayon drawing of a boxy graphics computer draws itself on the floor; THE BUSINESS PLAN: BUILD AND SELL GRAPHICS HARDWARE",
+     "typed": "THE BUSINESS PLAN: · BUILD AND SELL GRAPHICS HARDWARE · THE PIXAR IMAGE COMPUTER · IEEE SPECTRUM · 2021",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "The hardware struggled, but its short Tin Toy won an Oscar.",
+     "spoken": "The hardware struggled, but its short Tin Toy won an Oscar.",
+     "hero": "the computer is scribbled out (HARDWARE: STRUGGLED); a crayon star: TIN TOY, PIXAR SHORT FILM · 1988, OSCAR WINNER",
+     "typed": "HARDWARE: STRUGGLED · TIN TOY · PIXAR SHORT FILM · 1988 · OSCAR WINNER · BEST ANIMATED SHORT · 1989",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "In 1995 came Toy Story, the first fully computer-animated feature.",
+     "spoken": "In nineteen ninety-five came Toy Story, the first fully computer-animated feature.",
+     "hero": "1995 lands on 'nineteen'; TOY STORY; THE FIRST FULLY COMPUTER-ANIMATED FEATURE FILM",
+     "typed": "1995 · TOY STORY · THE FIRST FULLY COMPUTER-ANIMATED FEATURE FILM · RELEASED NOV 22, 1995 · PIXAR 10-K",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_deal",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Disney paid in stock, and Jobs owned about half of Pixar.",
+     "spoken": "Disney paid in stock, and Jobs owned about half of Pixar.",
+     "hero": "ALL-STOCK DEAL, 2.3 DISNEY SHARES FOR EACH PIXAR SHARE; a crayon pie half filled: 50.6% OF PIXAR",
+     "typed": "ALL-STOCK DEAL · PIXAR · DISNEY · 2.3 DISNEY SHARES FOR EACH PIXAR SHARE · 50.6% · OF PIXAR: JOBS · DISNEY PRESS RELEASE · JAN 24, 2006",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "So he got 138 million Disney shares, more than anyone.",
+     "spoken": "So he got a hundred thirty-eight million Disney shares, more than anyone.",
+     "hero": "138 MILLION DISNEY SHARES lands on 'hundred'; DISNEY'S LARGEST SHAREHOLDER, 6.7% AS OF JAN 2007",
+     "typed": "138 MILLION · DISNEY SHARES · MAY 5, 2006 · DISNEY'S LARGEST SHAREHOLDER · 6.7% OF DISNEY · AS OF JAN 2007 · DISNEY PROXY STATEMENT (SEC) · JAN 2007",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Disney's price: about 740 times what he paid.",
+     "spoken": "Disney's price: about seven hundred forty times what he paid.",
+     "hero": "TRUE SCALE, 1 block = $10 million: close on the one block of 1986, the camera rises as 739 more spread out from it: 740 blocks (37 x 20) = $7.4 billion; 740× on 'seven'",
+     "typed": "1 BLOCK · 1986: ABOUT $10M · 740× · 2006: $7.4 BILLION · 740 BLOCKS = $7.4 BILLION · 2006 · 1 BLOCK = $10 MILLION · NOT COUNTING THE MILLIONS JOBS PUT IN LATER (AFP)",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The lesson: the real asset was the team and its technology, aimed at the right market.",
+     "spoken": "The lesson: the real asset was the team and its technology, aimed at the right market.",
+     "hero": "THE LESSON: THE ASSET: / TEAM + TECHNOLOGY / a crayon arrow / RIGHT MARKET in crayon; NOT FINANCIAL ADVICE",
+     "typed": "THE LESSON · THE ASSET: · TEAM + TECHNOLOGY · RIGHT MARKET · NOT FINANCIAL ADVICE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "From about $10 million, to...",
+     "spoken": "From about ten million dollars, to...",
+     "hero": "the camera glides back across the floor from the block to the frame-0 hook ($7.4 BILLION): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$7.4 billion, what Disney paid for Pixar, announced 24 Jan 2006, all-stock: The Walt Disney Company: 'Disney to Acquire Pixar' (press release; Form 8-K Exhibit 99.1) (Jan 24, 2006): https://thewaltdisneycompany.com/disney-to-acquire-pixar/ ('Disney has agreed to acquire computer animation leader Pixar ... in an all-stock transaction'; 'the transaction value is $7.4 billion ($6.3 billion net of Pixar's cash of just over $1 billion)'); CBS News / AP: 'Disney Seals Pixar Deal' (Jan 24, 2006): https://www.cbsnews.com/news/disney-seals-pixar-deal ('buying longtime partner Pixar Animation Studios Inc. for $7.4 billion'). The hook question's 'about $10M' and 1986 are line 2/3's figures. The lead (CNN Money, 24 Jan 2006) answered 503 / 404 on 29 Dec 2026 and was replaced by these.",
+  "Twenty years earlier (1986; 2006 - 1986 = 20, asserted), Steve Jobs paid about $10 million for it: AFP via Phys.org: 'Steve Jobs helped build Pixar with vision, cash' (Oct 7, 2011): https://phys.org/news/2011-10-steve-jobs-pixar-vision-cash.html ('When he bought it for $10 million, Pixar was more of a computer company than a creative studio'); The Register: 'The life and times of Steven Paul Jobs, Part One' (citing The Wall Street Journal) (Oct 6, 2011): https://www.theregister.com/2011/10/06/steve_jobs_bio_1?page=6 ('a $10m deal'); IEEE Spectrum (Alvy Ray Smith): 'The Real Story of Pixar' (Aug 3, 2021): https://spectrum.ieee.org/the-real-story-of-pixar ('Steve capitalized the company with $10 million'). Said as 'about', and Jobs is not called a founder. 1 block = $10 million (the board's unit).",
+  "In 1986 it was Lucasfilm's computer division: Pixar: 'Our Story' (company timeline) (no date shown, read Dec 29, 2026): https://www.pixar.com/our-story ('Steve Jobs purchases the Computer Division from George Lucas and establishes the group as an independent company'; 'At this time about 40 people are employed.'); AFP via Phys.org: 'Steve Jobs helped build Pixar with vision, cash' (Oct 7, 2011): https://phys.org/news/2011-10-steve-jobs-pixar-vision-cash.html ('Jobs bought Pixar from \"Star Wars\" creator George Lucas in 1986'). The NYT reprint lead (1986, 43 employees) answered 410 Gone and is not used.",
+  "Half went to Lucasfilm, half into the company ($5M + $5M = $10M, asserted): The Register: 'The life and times of Steven Paul Jobs, Part One' (citing The Wall Street Journal) (Oct 6, 2011): https://www.theregister.com/2011/10/06/steve_jobs_bio_1?page=6 ('$5m to Lucas and $5m to be invested in the company', according to The Wall Street Journal); IEEE Spectrum (Alvy Ray Smith): 'The Real Story of Pixar' (Aug 3, 2021): https://spectrum.ieee.org/the-real-story-of-pixar ('We took the first check from him at the signing for $5 million, and Ed immediately endorsed it over to Lucasfilm'). On screen: THE REGISTER (CITING THE WSJ), 2011.",
+  "The plan: sell graphics computers: IEEE Spectrum (Alvy Ray Smith): 'The Real Story of Pixar' (Aug 3, 2021): https://spectrum.ieee.org/the-real-story-of-pixar ('a business plan to build and sell Pixar Image Computers'); AFP via Phys.org: 'Steve Jobs helped build Pixar with vision, cash' (Oct 7, 2011): https://phys.org/news/2011-10-steve-jobs-pixar-vision-cash.html ('more of a computer company than a creative studio').",
+  "The hardware struggled: IEEE Spectrum (Alvy Ray Smith): 'The Real Story of Pixar' (Aug 3, 2021): https://spectrum.ieee.org/the-real-story-of-pixar ('selling off bits and pieces of the failing hardware part of the company'). Its short Tin Toy (1988) won an Oscar: Academy of Motion Picture Arts and Sciences: 'The 61st Academy Awards | 1989' (honoring 1988 films): https://www.oscars.org/oscars/ceremonies/1989 (Short Film (Animated): 'Tin Toy', John Lasseter, William Reeves); Pixar: Annual Report for 1996 (SEC Form 10-K405) (Mar 31, 1997): https://www.sec.gov/Archives/edgar/data/1002114/0000891618-97-001519.txt ('In 1988, another of Pixar's short films, Tin Toy, became the first computer animated film to win the Academy Award for Best Short Film (Animated)'). On screen: PIXAR SHORT FILM, 1988; BEST ANIMATED SHORT, 1989.",
+  "In 1995 came Toy Story, the first fully computer-animated feature: Pixar: Annual Report for 1996 (SEC Form 10-K405) (Mar 31, 1997): https://www.sec.gov/Archives/edgar/data/1002114/0000891618-97-001519.txt ('Toy Story, was released on November 22, 1995'; 'the first feature-length computer animated film -- Toy Story'); Pixar: 'Our Story' (company timeline) (no date shown, read Dec 29, 2026): https://www.pixar.com/our-story ('Toy Story, the world's first computer animated feature film, is released in theaters on November 22'); CBS News / AP: 'Disney Seals Pixar Deal' (Jan 24, 2006): https://www.cbsnews.com/news/disney-seals-pixar-deal ('the world's first fully computer animated feature film').",
+  "Disney paid in stock (2.3 Disney shares for each Pixar share) and Jobs owned about half of Pixar (50.6%): The Walt Disney Company: 'Disney to Acquire Pixar' (press release; Form 8-K Exhibit 99.1) (Jan 24, 2006): https://thewaltdisneycompany.com/disney-to-acquire-pixar/ ('2.3 Disney shares will be issued for each Pixar share'; 'Jobs, who owns approximately 50.6% of the outstanding Pixar shares'); The Walt Disney Company: 2007 Proxy Statement (SEC Form DEF 14A) (Jan 12, 2007): https://www.sec.gov/Archives/edgar/data/1001039/000119312507006127/ddef14a.htm ('a holder of 50.6% of the outstanding shares').",
+  "So he got 138 million Disney shares, more than anyone: The Walt Disney Company: 2007 Proxy Statement (SEC Form DEF 14A) (Jan 12, 2007): https://www.sec.gov/Archives/edgar/data/1001039/000119312507006127/ddef14a.htm ('As a shareholder of Pixar, Mr. Jobs received 138,000,004 shares of Company common stock' at the close on May 5, 2006; ownership table as of January 8, 2007: 'Steven P. Jobs 138,000,007 ... 6.7%'; 'unaware of any holders of more than 5% ... other than Steven P. Jobs'); CBS News / AP: 'Disney Seals Pixar Deal' (Jan 24, 2006): https://www.cbsnews.com/news/disney-seals-pixar-deal ('an all-stock transaction that makes Jobs Disney's largest shareholder'). The lead (HISTORY.com, about 7%) gives no percentage on the page and is replaced by the proxy's 6.7% (as of Jan 2007). 138,000,004 / 2.3 = about 60 million Pixar shares (asserted, not shown).",
+  "Disney's price, about 740 times what he paid: $7.4 billion / $10 million = 740 (asserted in facts.py). Shown TRUE SCALE: 1 block = $10 million; 740 blocks in 37 x 20 (asserted) beside the one block of 1986. On screen also: NOT COUNTING THE MILLIONS JOBS PUT IN LATER (AFP): AFP via Phys.org: 'Steve Jobs helped build Pixar with vision, cash' (Oct 7, 2011): https://phys.org/news/2011-10-steve-jobs-pixar-vision-cash.html ('at first spent millions of dollars of his own money to keep the graphics firm going').",
+  "The lesson: the real asset was the team and its technology, aimed at the right market: drawn from lines 2-10 (no new figure). Not financial advice (on screen).",
+  "From about $10 million, to...: loops into line 1 ('Seven point four billion dollars'). No new figure."
+ ]
+}

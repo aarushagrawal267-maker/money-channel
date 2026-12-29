@@ -1,0 +1,20 @@
+# Steve Jobs Bought Pixar for $10M. Disney Paid $7.4 Billion: beat table
+
+12 lines, 0:42.3 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 4.3s | $7.4 billion: what Disney paid for Pixar in 2006. | frame 0, THE BLOCK CORNER AT BEDTIME: a moonlit pine playroom floor, a braided rag rug; $7.4 BILLION in red crayon, ALL-STOCK DEAL · JAN 24, 2006, and the question FOR A STUDIO STEVE JOBS BOUGHT FOR ABOUT $10M? beside one maple block (1 BLOCK = $10M) | DISNEY'S PRICE FOR PIXAR · $7.4 BILLION · ALL-STOCK DEAL · JAN 24, 2006 · FOR A STUDIO STEVE JOBS · BOUGHT FOR ABOUT $10M? · IN 1986 · 1 BLOCK = $10M |
+| 2 | 0:04.9 | 2.8s | Twenty years earlier, Steve Jobs paid about $10 million for it. | down the floor: one maple block set down; ABOUT $10M lands on 'ten'; STEVE JOBS · 1986; 1 BLOCK = $10 MILLION | ABOUT $10M · STEVE JOBS · 1986 · 1 BLOCK = $10 MILLION |
+| 3 | 0:08.0 | 2.9s | In 1986, it was Lucasfilm's computer division. | 1986 lands on 'nineteen'; LUCASFILM'S COMPUTER DIVISION in white crayon; ABOUT 40 PEOPLE | 1986 · LUCASFILM'S · COMPUTER DIVISION · ABOUT 40 PEOPLE · PIXAR |
+| 4 | 0:11.2 | 2.7s | Half went to Lucasfilm, half into the company. | the block splits in two: $5M TO LUCASFILM slides left on the first 'Half', $5M INTO THE COMPANY right on the second | WHERE THE $10M WENT · $5M · TO LUCASFILM · $5M · INVESTED IN THE COMPANY · THE REGISTER (CITING THE WSJ) · 2011 |
+| 5 | 0:14.3 | 1.8s | The plan: sell graphics computers. | a crayon drawing of a boxy graphics computer draws itself on the floor; THE BUSINESS PLAN: BUILD AND SELL GRAPHICS HARDWARE | THE BUSINESS PLAN: · BUILD AND SELL GRAPHICS HARDWARE · THE PIXAR IMAGE COMPUTER · IEEE SPECTRUM · 2021 |
+| 6 | 0:16.3 | 2.9s | The hardware struggled, but its short Tin Toy won an Oscar. | the computer is scribbled out (HARDWARE: STRUGGLED); a crayon star: TIN TOY, PIXAR SHORT FILM · 1988, OSCAR WINNER | HARDWARE: STRUGGLED · TIN TOY · PIXAR SHORT FILM · 1988 · OSCAR WINNER · BEST ANIMATED SHORT · 1989 |
+| 7 | 0:19.4 | 4.4s | In 1995 came Toy Story, the first fully computer-animated feature. | 1995 lands on 'nineteen'; TOY STORY; THE FIRST FULLY COMPUTER-ANIMATED FEATURE FILM | 1995 · TOY STORY · THE FIRST FULLY COMPUTER-ANIMATED FEATURE FILM · RELEASED NOV 22, 1995 · PIXAR 10-K |
+| 8 | 0:24.2 | 3.0s | Disney paid in stock, and Jobs owned about half of Pixar. | ALL-STOCK DEAL, 2.3 DISNEY SHARES FOR EACH PIXAR SHARE; a crayon pie half filled: 50.6% OF PIXAR | ALL-STOCK DEAL · PIXAR · DISNEY · 2.3 DISNEY SHARES FOR EACH PIXAR SHARE · 50.6% · OF PIXAR: JOBS · DISNEY PRESS RELEASE · JAN 24, 2006 |
+| 9 | 0:27.5 | 3.1s | So he got 138 million Disney shares, more than anyone. | 138 MILLION DISNEY SHARES lands on 'hundred'; DISNEY'S LARGEST SHAREHOLDER, 6.7% AS OF JAN 2007 | 138 MILLION · DISNEY SHARES · MAY 5, 2006 · DISNEY'S LARGEST SHAREHOLDER · 6.7% OF DISNEY · AS OF JAN 2007 · DISNEY PROXY STATEMENT (SEC) · JAN 2007 |
+| 10 | 0:30.8 | 3.3s | Disney's price: about 740 times what he paid. | TRUE SCALE, 1 block = $10 million: close on the one block of 1986, the camera rises as 739 more spread out from it: 740 blocks (37 x 20) = $7.4 billion; 740× on 'seven' | 1 BLOCK · 1986: ABOUT $10M · 740× · 2006: $7.4 BILLION · 740 BLOCKS = $7.4 BILLION · 2006 · 1 BLOCK = $10 MILLION · NOT COUNTING THE MILLIONS JOBS PUT IN LATER (AFP) |
+| 11 | 0:34.5 | 4.4s | The lesson: the real asset was the team and its technology, aimed at the right market. | THE LESSON: THE ASSET: / TEAM + TECHNOLOGY / a crayon arrow / RIGHT MARKET in crayon; NOT FINANCIAL ADVICE | THE LESSON · THE ASSET: · TEAM + TECHNOLOGY · RIGHT MARKET · NOT FINANCIAL ADVICE |
+| 12 | 0:39.2 | 1.9s | From about $10 million, to... | the camera glides back across the floor from the block to the frame-0 hook ($7.4 BILLION): the loop into line 1 | -- |
