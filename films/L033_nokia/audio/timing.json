@@ -1,0 +1,908 @@
+{
+  "total_duration": 486.968,
+  "lead_in": 0.4,
+  "tail_out": 8.715,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_mill",
+      "caption": "In 2007, Nokia's phone business made \u20ac7.58 billion of operating profit, in one year.",
+      "vo": "In two thousand seven, Nokia's phone business made seven point five eight billion euros of operating profit, in one year.",
+      "start": 0.4,
+      "end": 6.392,
+      "duration": 5.992
+    },
+    {
+      "id": 2,
+      "scene": "T01_mill",
+      "caption": "By the end of that year, four in every ten phones sold in the world were Nokias.",
+      "vo": "By the end of that year, four in every ten phones sold in the world were Nokias.",
+      "start": 6.992,
+      "end": 10.878,
+      "duration": 3.886
+    },
+    {
+      "id": 3,
+      "scene": "T01_mill",
+      "caption": "In 2013, Microsoft agreed to buy that phone business, with a patent licence, for \u20ac5.44 billion.",
+      "vo": "In twenty thirteen, Microsoft agreed to buy that phone business, with a patent licence, for five point four four billion euros.",
+      "start": 11.478,
+      "end": 17.42,
+      "duration": 5.942
+    },
+    {
+      "id": 4,
+      "scene": "T01_mill",
+      "caption": "So one year of profit, in 2007, was more than the whole price, six years later.",
+      "vo": "So one year of profit, in two thousand seven, was more than the whole price, six years later.",
+      "start": 18.02,
+      "end": 22.946,
+      "duration": 4.926
+    },
+    {
+      "id": 5,
+      "scene": "T01_mill",
+      "caption": "How did the world's biggest phone maker lose the smartphone era that fast?",
+      "vo": "How did the world's biggest phone maker lose the smartphone era that fast?",
+      "start": 23.946,
+      "end": 27.171,
+      "duration": 3.225
+    },
+    {
+      "id": 6,
+      "scene": "T01_mill",
+      "caption": "One Nokia manager told researchers they knew the iPhone was coming about a year in advance.",
+      "vo": "One Nokia manager told researchers they knew the iPhone was coming about a year in advance.",
+      "start": 27.871,
+      "end": 31.854,
+      "duration": 3.983
+    },
+    {
+      "id": 7,
+      "scene": "T01_mill",
+      "caption": "So why couldn't Nokia stop it?",
+      "vo": "So why couldn't Nokia stop it?",
+      "start": 32.354,
+      "end": 34.135,
+      "duration": 1.781
+    },
+    {
+      "id": 8,
+      "scene": "T01_mill",
+      "caption": "And why, today, does the company behind the iPhone pay Nokia?",
+      "vo": "And why, today, does the company behind the iPhone pay Nokia?",
+      "start": 34.835,
+      "end": 37.851,
+      "duration": 3.015
+    },
+    {
+      "id": 9,
+      "scene": "T01_mill",
+      "caption": "This is how a pulp mill on a Finnish river became a phone giant,",
+      "vo": "This is how a pulp mill on a Finnish river became a phone giant,",
+      "start": 38.751,
+      "end": 41.742,
+      "duration": 2.991
+    },
+    {
+      "id": 10,
+      "scene": "T01_mill",
+      "caption": "how it fell, why the company survived, and what you can honestly take from it.",
+      "vo": "how it fell, why the company survived, and what you can honestly take from it.",
+      "start": 42.042,
+      "end": 45.799,
+      "duration": 3.757
+    },
+    {
+      "id": 11,
+      "scene": "T01_mill",
+      "caption": "It started in 1865, at the Tammerkoski rapids in Finland.",
+      "vo": "It started in eighteen sixty-five, at the Tammerkoski rapids in Finland.",
+      "start": 46.999,
+      "end": 50.507,
+      "duration": 3.508
+    },
+    {
+      "id": 12,
+      "scene": "T01_mill",
+      "caption": "A mining engineer, Fredrik Idestam, set up a wood pulp mill there.",
+      "vo": "A mining engineer, Fredrik Idestam, set up a wood pulp mill there.",
+      "start": 50.957,
+      "end": 54.282,
+      "duration": 3.325
+    },
+    {
+      "id": 13,
+      "scene": "T01_mill",
+      "caption": "A few years later, he opened a second mill, on the Nokianvirta river.",
+      "vo": "A few years later, he opened a second mill, on the Nokianvirta river.",
+      "start": 54.782,
+      "end": 58.237,
+      "duration": 3.455
+    },
+    {
+      "id": 14,
+      "scene": "T01_mill",
+      "caption": "In 1871, the company took that river's name: Nokia.",
+      "vo": "In eighteen seventy-one, the company took that river's name: Nokia.",
+      "start": 58.637,
+      "end": 62.173,
+      "duration": 3.536
+    },
+    {
+      "id": 15,
+      "scene": "T01_mill",
+      "caption": "In 1967, Nokia merged with Finnish Rubber Works, makers of rubber boots and tyres,",
+      "vo": "In nineteen sixty-seven, Nokia merged with Finnish Rubber Works, makers of rubber boots and tyres,",
+      "start": 62.973,
+      "end": 68.11,
+      "duration": 5.137
+    },
+    {
+      "id": 16,
+      "scene": "T01_mill",
+      "caption": "and with Finnish Cable Works, makers of telephone and power cables.",
+      "vo": "and with Finnish Cable Works, makers of telephone and power cables.",
+      "start": 68.41,
+      "end": 72.411,
+      "duration": 4.002
+    },
+    {
+      "id": 17,
+      "scene": "T01_mill",
+      "caption": "The new Nokia had five businesses: rubber, cable, forestry, electronics and power generation.",
+      "vo": "The new Nokia had five businesses: rubber, cable, forestry, electronics and power generation.",
+      "start": 72.911,
+      "end": 78.512,
+      "duration": 5.6
+    },
+    {
+      "id": 18,
+      "scene": "T01_mill",
+      "caption": "In 1982, it made the world's first car phone for the Nordic NMT standard.",
+      "vo": "In nineteen eighty-two, it made the world's first car phone for the Nordic N M T standard.",
+      "start": 79.212,
+      "end": 83.372,
+      "duration": 4.16
+    },
+    {
+      "id": 19,
+      "scene": "T01_mill",
+      "caption": "On 1 July 1991, the first GSM call was made on a Nokia phone,",
+      "vo": "On the first of July, nineteen ninety-one, the first G S M call was made on a Nokia phone,",
+      "start": 83.972,
+      "end": 88.714,
+      "duration": 4.741
+    },
+    {
+      "id": 20,
+      "scene": "T01_mill",
+      "caption": "over a network that Nokia had built. Remember that network.",
+      "vo": "over a network that Nokia had built. Remember that network.",
+      "start": 89.014,
+      "end": 91.728,
+      "duration": 2.714
+    },
+    {
+      "id": 21,
+      "scene": "T01_mill",
+      "caption": "Then it made its boldest choice: to sell almost everything else.",
+      "vo": "Then it made its boldest choice: to sell almost everything else.",
+      "start": 92.628,
+      "end": 95.523,
+      "duration": 2.895
+    },
+    {
+      "id": 22,
+      "scene": "T02_selloff",
+      "caption": "In the early 1990s, Nokia decided to make telecoms its core business.",
+      "vo": "In the early nineteen nineties, Nokia decided to make telecoms its core business.",
+      "start": 98.323,
+      "end": 101.957,
+      "duration": 3.634
+    },
+    {
+      "id": 23,
+      "scene": "T02_selloff",
+      "caption": "Jorma Ollila, who had run its mobile phone unit, became chief executive in 1992.",
+      "vo": "Jorma Ollila, who had run its mobile phone unit, became chief executive in nineteen ninety-two.",
+      "start": 102.407,
+      "end": 106.78,
+      "duration": 4.373
+    },
+    {
+      "id": 24,
+      "scene": "T02_selloff",
+      "caption": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
+      "vo": "One by one, the other businesses were sold: paper, computers, rubber, footwear,",
+      "start": 107.38,
+      "end": 111.527,
+      "duration": 4.148
+    },
+    {
+      "id": 25,
+      "scene": "T02_selloff",
+      "caption": "chemicals, power plants, cables, aluminium and televisions.",
+      "vo": "chemicals, power plants, cables, aluminium and televisions.",
+      "start": 111.727,
+      "end": 114.976,
+      "duration": 3.249
+    },
+    {
+      "id": 26,
+      "scene": "T02_selloff",
+      "caption": "By 1996, almost all of it was gone. Even the rubber boots.",
+      "vo": "By nineteen ninety-six, almost all of it was gone. Even the rubber boots.",
+      "start": 115.476,
+      "end": 119.28,
+      "duration": 3.804
+    },
+    {
+      "id": 27,
+      "scene": "T02_selloff",
+      "caption": "In 1997, Nokia sold 19% of the world's mobile phones, by its own estimate.",
+      "vo": "In nineteen ninety-seven, Nokia sold nineteen percent of the world's mobile phones, by its own estimate.",
+      "start": 120.08,
+      "end": 125.569,
+      "duration": 5.489
+    },
+    {
+      "id": 28,
+      "scene": "T02_selloff",
+      "caption": "By 1998, it was the world leader in mobile phones.",
+      "vo": "By nineteen ninety-eight, it was the world leader in mobile phones.",
+      "start": 126.019,
+      "end": 128.623,
+      "duration": 2.604
+    },
+    {
+      "id": 29,
+      "scene": "T02_selloff",
+      "caption": "By 2000, its share was about 32%, and its yearly sales had more than tripled, to \u20ac30.4 billion.",
+      "vo": "By two thousand, its share was about thirty-two percent, and its yearly sales had more than tripled, to thirty point four billion euros.",
+      "start": 129.223,
+      "end": 136.528,
+      "duration": 7.305
+    },
+    {
+      "id": 30,
+      "scene": "T02_selloff",
+      "caption": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about 4%.",
+      "vo": "In Finland, Nokia's share of the whole economy had quadrupled in five years, to about four percent.",
+      "start": 137.128,
+      "end": 142.446,
+      "duration": 5.318
+    },
+    {
+      "id": 31,
+      "scene": "T02_selloff",
+      "caption": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
+      "vo": "Nokia had sold its past to pay for its future. One day, it would have to do that again.",
+      "start": 142.846,
+      "end": 147.074,
+      "duration": 4.228
+    },
+    {
+      "id": 32,
+      "scene": "T03_four",
+      "caption": "In 2003, Nokia launched a simple phone with a torch built in.",
+      "vo": "In two thousand three, Nokia launched a simple phone with a torch built in.",
+      "start": 149.874,
+      "end": 153.113,
+      "duration": 3.238
+    },
+    {
+      "id": 33,
+      "scene": "T03_four",
+      "caption": "Knowledge@Wharton called it \u201cthe first made-for-India phone.\u201d",
+      "vo": "Knowledge at Wharton called it the first made-for-India phone.",
+      "start": 153.563,
+      "end": 156.14,
+      "duration": 2.577
+    },
+    {
+      "id": 34,
+      "scene": "T03_four",
+      "caption": "Guinness World Records calls it the biggest-selling mobile phone: more than 250 million shipped.",
+      "vo": "Guinness World Records calls it the biggest-selling mobile phone: more than two hundred fifty million shipped.",
+      "start": 156.64,
+      "end": 161.028,
+      "duration": 4.388
+    },
+    {
+      "id": 35,
+      "scene": "T03_four",
+      "caption": "Its developers had a nickname for it: The Penny.",
+      "vo": "Its developers had a nickname for it: The Penny.",
+      "start": 161.428,
+      "end": 163.852,
+      "duration": 2.424
+    },
+    {
+      "id": 36,
+      "scene": "T03_four",
+      "caption": "In January 2006, Nokia's new factory at Sriperumbudur, near Chennai, started production.",
+      "vo": "In January two thousand six, Nokia's new factory at Shree-perum-budur, near Chennai, started production.",
+      "start": 164.652,
+      "end": 170.23,
+      "duration": 5.578
+    },
+    {
+      "id": 37,
+      "scene": "T03_four",
+      "caption": "It had been built in 23 weeks.",
+      "vo": "It had been built in twenty-three weeks.",
+      "start": 170.63,
+      "end": 172.187,
+      "duration": 1.556
+    },
+    {
+      "id": 38,
+      "scene": "T03_four",
+      "caption": "By 2007, Nokia had 58% of India's mobile phone market, Wharton reported.",
+      "vo": "By two thousand seven, Nokia had fifty-eight percent of India's mobile phone market, Wharton reported.",
+      "start": 172.787,
+      "end": 177.543,
+      "duration": 4.756
+    },
+    {
+      "id": 39,
+      "scene": "T03_four",
+      "caption": "And the Chennai plant had made more than 25 million handsets.",
+      "vo": "And the Chennai plant had made more than twenty-five million handsets.",
+      "start": 177.943,
+      "end": 180.892,
+      "duration": 2.949
+    },
+    {
+      "id": 40,
+      "scene": "T03_four",
+      "caption": "Worldwide that year, Nokia shipped 437 million phones, about 1.2 million a day.",
+      "vo": "Worldwide that year, Nokia shipped four hundred thirty-seven million phones, about one point two million a day.",
+      "start": 181.592,
+      "end": 186.575,
+      "duration": 4.983
+    },
+    {
+      "id": 41,
+      "scene": "T03_four",
+      "caption": "It also sold about half of all the world's smartphones.",
+      "vo": "It also sold about half of all the world's smartphones.",
+      "start": 187.025,
+      "end": 189.463,
+      "duration": 2.437
+    },
+    {
+      "id": 42,
+      "scene": "T03_four",
+      "caption": "That \u20ac7.58 billion profit came from \u20ac37.7 billion of sales: about one euro in every five.",
+      "vo": "That seven point five eight billion euro profit came from thirty-seven point seven billion euros of sales: about one euro in every five.",
+      "start": 190.063,
+      "end": 195.575,
+      "duration": 5.512
+    },
+    {
+      "id": 43,
+      "scene": "T03_four",
+      "caption": "At the end of 2007, all of Nokia's shares together were worth about \u20ac100 billion.",
+      "vo": "At the end of two thousand seven, all of Nokia's shares together were worth about a hundred billion euros.",
+      "start": 196.175,
+      "end": 200.907,
+      "duration": 4.732
+    },
+    {
+      "id": 44,
+      "scene": "T03_four",
+      "caption": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
+      "vo": "But that January, in San Francisco, Apple had announced a phone with no keyboard.",
+      "start": 201.707,
+      "end": 206.244,
+      "duration": 4.536
+    },
+    {
+      "id": 45,
+      "scene": "T04_fall",
+      "caption": "In 2008, Nokia shipped more phones than ever: 468 million, about 15 every second.",
+      "vo": "In two thousand eight, Nokia shipped more phones than ever: four hundred sixty-eight million, about fifteen every second.",
+      "start": 209.044,
+      "end": 214.744,
+      "duration": 5.701
+    },
+    {
+      "id": 46,
+      "scene": "T04_fall",
+      "caption": "That October, the first Android phone went on sale in the US.",
+      "vo": "That October, the first Android phone went on sale in the US.",
+      "start": 215.244,
+      "end": 218.471,
+      "duration": 3.227
+    },
+    {
+      "id": 47,
+      "scene": "T04_fall",
+      "caption": "It is often said that Nokia ignored touch screens. That is too simple.",
+      "vo": "It is often said that Nokia ignored touch screens. That is too simple.",
+      "start": 219.171,
+      "end": 222.732,
+      "duration": 3.561
+    },
+    {
+      "id": 48,
+      "scene": "T04_fall",
+      "caption": "It had announced a touch-screen phone, with a pen, more than two years before the iPhone.",
+      "vo": "It had announced a touch-screen phone, with a pen, more than two years before the iPhone.",
+      "start": 223.132,
+      "end": 226.908,
+      "duration": 3.776
+    },
+    {
+      "id": 49,
+      "scene": "T04_fall",
+      "caption": "But its first mass-market touch phone came in October 2008: about a year and a half late, researchers say.",
+      "vo": "But its first mass-market touch phone came in October two thousand eight: about a year and a half late, researchers say.",
+      "start": 227.308,
+      "end": 232.777,
+      "duration": 5.469
+    },
+    {
+      "id": 50,
+      "scene": "T04_fall",
+      "caption": "Its smartphone software, Symbian, ran 52% of the smartphones sold in 2008, and 38% in 2010.",
+      "vo": "Its smartphone software, Symbian, ran fifty-two percent of the smartphones sold in two thousand eight, and thirty-eight percent in twenty ten.",
+      "start": 233.377,
+      "end": 239.826,
+      "duration": 6.448
+    },
+    {
+      "id": 51,
+      "scene": "T04_fall",
+      "caption": "Why? In February 2011, its chief executive, Stephen Elop, wrote to staff.",
+      "vo": "Why? In February twenty eleven, its chief executive, Stephen Elop, wrote to staff.",
+      "start": 240.626,
+      "end": 245.419,
+      "duration": 4.793
+    },
+    {
+      "id": 52,
+      "scene": "T04_fall",
+      "caption": "\"The battle of devices has now become a war of ecosystems.\"",
+      "vo": "The battle of devices has now become a war of ecosystems.",
+      "start": 245.819,
+      "end": 248.468,
+      "duration": 2.649
+    },
+    {
+      "id": 53,
+      "scene": "T04_fall",
+      "caption": "And: \"We fell behind, we missed big trends, and we lost time.\"",
+      "vo": "And: We fell behind, we missed big trends, and we lost time.",
+      "start": 248.968,
+      "end": 252.893,
+      "duration": 3.926
+    },
+    {
+      "id": 54,
+      "scene": "T04_fall",
+      "caption": "A study of Nokia, built on 76 interviews, found another explanation: fear.",
+      "vo": "A study of Nokia, built on seventy-six interviews, found another explanation: fear.",
+      "start": 253.693,
+      "end": 258.085,
+      "duration": 4.392
+    },
+    {
+      "id": 55,
+      "scene": "T04_fall",
+      "caption": "Top managers were afraid of the world outside and of missing quarterly targets, the researchers wrote.",
+      "vo": "Top managers were afraid of the world outside and of missing quarterly targets, the researchers wrote.",
+      "start": 258.585,
+      "end": 263.043,
+      "duration": 4.457
+    },
+    {
+      "id": 56,
+      "scene": "T04_fall",
+      "caption": "Short-term products won out, and bad news did not travel up.",
+      "vo": "Short-term products won out, and bad news did not travel up.",
+      "start": 263.443,
+      "end": 266.593,
+      "duration": 3.15
+    },
+    {
+      "id": 57,
+      "scene": "T04_fall",
+      "caption": "Keyboard phones still sold in such huge numbers, one manager said, that some questioned making touch phones at all.",
+      "vo": "Keyboard phones still sold in such huge numbers, one manager said, that some questioned making touch phones at all.",
+      "start": 267.093,
+      "end": 272.458,
+      "duration": 5.365
+    },
+    {
+      "id": 58,
+      "scene": "T04_fall",
+      "caption": "So the researchers argue it was not blindness, not complacency, and not weaker technology.",
+      "vo": "So the researchers argue it was not blindness, not complacency, and not weaker technology.",
+      "start": 273.058,
+      "end": 278.057,
+      "duration": 4.999
+    },
+    {
+      "id": 59,
+      "scene": "T04_fall",
+      "caption": "In February 2011, Nokia chose Microsoft's Windows Phone for its smartphones.",
+      "vo": "In February twenty eleven, Nokia chose Microsoft's Windows Phone for its smartphones.",
+      "start": 278.857,
+      "end": 282.737,
+      "duration": 3.88
+    },
+    {
+      "id": 60,
+      "scene": "T04_fall",
+      "caption": "It announced about 4,000 job cuts that year; in 2012, plans for up to 10,000.",
+      "vo": "It announced about four thousand job cuts that year; in twenty twelve, plans for up to ten thousand.",
+      "start": 283.237,
+      "end": 287.707,
+      "duration": 4.47
+    },
+    {
+      "id": 61,
+      "scene": "T04_fall",
+      "caption": "By 2012, Nokia's share of all phones was down to 21%.",
+      "vo": "By twenty twelve, Nokia's share of all phones was down to twenty-one percent.",
+      "start": 288.207,
+      "end": 291.96,
+      "duration": 3.753
+    },
+    {
+      "id": 62,
+      "scene": "T04_fall",
+      "caption": "Its smartphone shipments had fallen by two-thirds in two years.",
+      "vo": "Its smartphone shipments had fallen by two-thirds in two years.",
+      "start": 292.36,
+      "end": 295.231,
+      "duration": 2.871
+    },
+    {
+      "id": 63,
+      "scene": "T04_fall",
+      "caption": "The phone business lost \u20ac1.1 billion that year.",
+      "vo": "The phone business lost one point one billion euros that year.",
+      "start": 295.631,
+      "end": 298.658,
+      "duration": 3.027
+    },
+    {
+      "id": 64,
+      "scene": "T04_fall",
+      "caption": "And Nokia's share price had fallen 95% in under five years.",
+      "vo": "And Nokia's share price had fallen ninety-five percent in under five years.",
+      "start": 299.058,
+      "end": 303.214,
+      "duration": 4.156
+    },
+    {
+      "id": 65,
+      "scene": "T04_fall",
+      "caption": "By 2013, the question was who would buy the phones.",
+      "vo": "By twenty thirteen, the question was who would buy the phones.",
+      "start": 304.014,
+      "end": 306.481,
+      "duration": 2.468
+    },
+    {
+      "id": 66,
+      "scene": "T05_sale",
+      "caption": "First, in August 2013, Nokia bought Siemens' half of their networks business, for \u20ac1.7 billion.",
+      "vo": "First, in August twenty thirteen, Nokia bought Siemens' half of their networks business, for one point seven billion euros.",
+      "start": 309.281,
+      "end": 315.404,
+      "duration": 6.122
+    },
+    {
+      "id": 67,
+      "scene": "T05_sale",
+      "caption": "Then, in September, it agreed to sell its phone business to Microsoft:",
+      "vo": "Then, in September, it agreed to sell its phone business to Microsoft:",
+      "start": 316.004,
+      "end": 319.443,
+      "duration": 3.439
+    },
+    {
+      "id": 68,
+      "scene": "T05_sale",
+      "caption": "\u20ac3.79 billion for the business, and \u20ac1.65 billion for a ten-year patent licence.",
+      "vo": "three point seven nine billion euros for the business, and one point six five billion euros for a ten-year patent licence.",
+      "start": 319.743,
+      "end": 325.851,
+      "duration": 6.108
+    },
+    {
+      "id": 69,
+      "scene": "T05_sale",
+      "caption": "About 32,000 people were expected to move to Microsoft.",
+      "vo": "About thirty-two thousand people were expected to move to Microsoft.",
+      "start": 326.351,
+      "end": 329.165,
+      "duration": 2.815
+    },
+    {
+      "id": 70,
+      "scene": "T05_sale",
+      "caption": "Microsoft bought the phones, not Nokia. Nokia kept its networks and its patents.",
+      "vo": "Microsoft bought the phones, not Nokia. Nokia kept its networks and its patents.",
+      "start": 329.765,
+      "end": 334.295,
+      "duration": 4.53
+    },
+    {
+      "id": 71,
+      "scene": "T05_sale",
+      "caption": "The deal closed in April 2014. The Chennai factory was not part of it.",
+      "vo": "The deal closed in April twenty fourteen. The Chennai factory was not part of it.",
+      "start": 334.995,
+      "end": 338.661,
+      "duration": 3.666
+    },
+    {
+      "id": 72,
+      "scene": "T05_sale",
+      "caption": "From 1 November 2014, Nokia suspended phone production there, after Microsoft ended its orders.",
+      "vo": "From the first of November twenty fourteen, Nokia suspended phone production there, after Microsoft ended its orders.",
+      "start": 339.161,
+      "end": 344.376,
+      "duration": 5.214
+    },
+    {
+      "id": 73,
+      "scene": "T05_sale",
+      "caption": "Its assets had been frozen in a tax dispute. Thousands of people had worked there.",
+      "vo": "Its assets had been frozen in a tax dispute. Thousands of people had worked there.",
+      "start": 344.776,
+      "end": 348.757,
+      "duration": 3.981
+    },
+    {
+      "id": 74,
+      "scene": "T05_sale",
+      "caption": "In 2014, Microsoft announced it would cut about 12,500 jobs from the former Nokia business.",
+      "vo": "In twenty fourteen, Microsoft announced it would cut about twelve thousand five hundred jobs from the former Nokia business.",
+      "start": 349.557,
+      "end": 355.086,
+      "duration": 5.529
+    },
+    {
+      "id": 75,
+      "scene": "T05_sale",
+      "caption": "In 2015, it took a $7.6 billion write-down on the phone business, and announced up to 7,800 more job cuts.",
+      "vo": "In twenty fifteen, it took a seven point six billion dollar write-down on the phone business, and announced up to seven thousand eight hundred more job cuts.",
+      "start": 355.486,
+      "end": 362.591,
+      "duration": 7.105
+    },
+    {
+      "id": 76,
+      "scene": "T05_sale",
+      "caption": "Nokia had sold the thing it was famous for. So what was left?",
+      "vo": "Nokia had sold the thing it was famous for. So what was left?",
+      "start": 363.391,
+      "end": 366.383,
+      "duration": 2.992
+    },
+    {
+      "id": 77,
+      "scene": "T06_left",
+      "caption": "Remember the network behind that first GSM call? That was what Nokia kept.",
+      "vo": "Remember the network behind that first G S M call? That was what Nokia kept.",
+      "start": 369.183,
+      "end": 372.954,
+      "duration": 3.771
+    },
+    {
+      "id": 78,
+      "scene": "T06_left",
+      "caption": "In 2015, it agreed to buy Alcatel-Lucent, for \u20ac15.6 billion in shares.",
+      "vo": "In twenty fifteen, it agreed to buy Alcatel-Lucent, for fifteen point six billion euros in shares.",
+      "start": 373.454,
+      "end": 378.202,
+      "duration": 4.749
+    },
+    {
+      "id": 79,
+      "scene": "T06_left",
+      "caption": "With it came Bell Labs, where the transistor was invented.",
+      "vo": "With it came Bell Labs, where the transistor was invented.",
+      "start": 378.602,
+      "end": 381.454,
+      "duration": 2.851
+    },
+    {
+      "id": 80,
+      "scene": "T06_left",
+      "caption": "From 2016, phones with the Nokia name were made by another company, HMD, under licence.",
+      "vo": "From twenty sixteen, phones with the Nokia name were made by another company, HMD, under licence.",
+      "start": 381.954,
+      "end": 386.907,
+      "duration": 4.953
+    },
+    {
+      "id": 81,
+      "scene": "T06_left",
+      "caption": "Nokia kept its patents: more than 26,000 patent families today.",
+      "vo": "Nokia kept its patents: more than twenty-six thousand patent families today.",
+      "start": 387.507,
+      "end": 391.092,
+      "duration": 3.585
+    },
+    {
+      "id": 82,
+      "scene": "T06_left",
+      "caption": "More than 250 companies license them, including Apple.",
+      "vo": "More than two hundred fifty companies license them, including Apple.",
+      "start": 391.492,
+      "end": 394.578,
+      "duration": 3.087
+    },
+    {
+      "id": 83,
+      "scene": "T06_left",
+      "caption": "So the company behind the iPhone pays Nokia to use its inventions.",
+      "vo": "So the company behind the iPhone pays Nokia to use its inventions.",
+      "start": 394.978,
+      "end": 398.233,
+      "duration": 3.255
+    },
+    {
+      "id": 84,
+      "scene": "T06_left",
+      "caption": "In 2025, Nokia's sales were \u20ac19.9 billion, and its networks support over 4.4 billion mobile subscriptions.",
+      "vo": "In twenty twenty-five, Nokia's sales were nineteen point nine billion euros, and its networks support over four point four billion mobile subscriptions.",
+      "start": 399.133,
+      "end": 406.464,
+      "duration": 7.331
+    },
+    {
+      "id": 85,
+      "scene": "T06_left",
+      "caption": "It employs about 78,000 people. 18,300 of them are in India: nearly one in four.",
+      "vo": "It employs about seventy-eight thousand people. Eighteen thousand three hundred of them are in India: nearly one in four.",
+      "start": 406.964,
+      "end": 412.337,
+      "duration": 5.373
+    },
+    {
+      "id": 86,
+      "scene": "T06_left",
+      "caption": "And its largest factory is in Chennai, making base stations for mobile networks.",
+      "vo": "And its largest factory is in Chennai, making base stations for mobile networks.",
+      "start": 412.737,
+      "end": 416.556,
+      "duration": 3.819
+    },
+    {
+      "id": 87,
+      "scene": "T06_left",
+      "caption": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
+      "vo": "Nokia survived the way it had grown: by selling its past to pay for its future. Twice.",
+      "start": 417.356,
+      "end": 421.743,
+      "duration": 4.387
+    },
+    {
+      "id": 88,
+      "scene": "T06_left",
+      "caption": "So what can an ordinary person honestly take from this?",
+      "vo": "So what can an ordinary person honestly take from this?",
+      "start": 422.743,
+      "end": 425.448,
+      "duration": 2.705
+    },
+    {
+      "id": 89,
+      "scene": "T06_left",
+      "caption": "First: a leader's numbers can hide a shift in what customers value.",
+      "vo": "First: a leader's numbers can hide a shift in what customers value.",
+      "start": 426.048,
+      "end": 429.038,
+      "duration": 2.99
+    },
+    {
+      "id": 90,
+      "scene": "T06_left",
+      "caption": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
+      "vo": "Second: hardware wins a product cycle. Software and ecosystems win a decade.",
+      "start": 429.338,
+      "end": 433.851,
+      "duration": 4.512
+    },
+    {
+      "id": 91,
+      "scene": "T06_left",
+      "caption": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
+      "vo": "Third: fear and short-term targets can stop bad news travelling up, in any company, or any family business.",
+      "start": 434.451,
+      "end": 439.955,
+      "duration": 5.504
+    },
+    {
+      "id": 92,
+      "scene": "T06_left",
+      "caption": "Fourth: a company is not its most famous product.",
+      "vo": "Fourth: a company is not its most famous product.",
+      "start": 440.555,
+      "end": 443.4,
+      "duration": 2.845
+    },
+    {
+      "id": 93,
+      "scene": "T06_left",
+      "caption": "And for investors: market share is not a moat.",
+      "vo": "And for investors: market share is not a moat.",
+      "start": 444.0,
+      "end": 446.601,
+      "duration": 2.601
+    },
+    {
+      "id": 94,
+      "scene": "T06_left",
+      "caption": "Selling four in ten phones did not protect its shareholders.",
+      "vo": "Selling four in ten phones did not protect its shareholders.",
+      "start": 446.901,
+      "end": 449.327,
+      "duration": 2.426
+    },
+    {
+      "id": 95,
+      "scene": "T06_left",
+      "caption": "But be careful with hindsight. The memo itself said: \"At that time, we thought we were making the right decisions;",
+      "vo": "But be careful with hindsight. The memo itself said: At that time, we thought we were making the right decisions;",
+      "start": 450.127,
+      "end": 455.362,
+      "duration": 5.235
+    },
+    {
+      "id": 96,
+      "scene": "T06_left",
+      "caption": "but, with the benefit of hindsight, we now find ourselves years behind.\"",
+      "vo": "but, with the benefit of hindsight, we now find ourselves years behind.",
+      "start": 455.562,
+      "end": 458.785,
+      "duration": 3.224
+    },
+    {
+      "id": 97,
+      "scene": "T06_left",
+      "caption": "And one famous story can't prove a rule. That is survivorship bias.",
+      "vo": "And one famous story can't prove a rule. That is survivorship bias.",
+      "start": 459.385,
+      "end": 463.406,
+      "duration": 4.021
+    },
+    {
+      "id": 98,
+      "scene": "T06_left",
+      "caption": "Past results don't predict future returns, and nothing here is a recommendation.",
+      "vo": "Past results don't predict future returns, and nothing here is a recommendation.",
+      "start": 463.906,
+      "end": 467.768,
+      "duration": 3.863
+    },
+    {
+      "id": 99,
+      "scene": "T06_left",
+      "caption": "One year of phone profit had been worth more than the whole price.",
+      "vo": "One year of phone profit had been worth more than the whole price.",
+      "start": 471.368,
+      "end": 474.195,
+      "duration": 2.827
+    },
+    {
+      "id": 100,
+      "scene": "T06_left",
+      "caption": "But Nokia was never just its phones. That is why it is still here.",
+      "vo": "But Nokia was never just its phones. That is why it is still here.",
+      "start": 474.695,
+      "end": 478.253,
+      "duration": 3.557
+    }
+  ]
+}

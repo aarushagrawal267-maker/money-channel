@@ -1,0 +1,81 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Two old Nokia keypad phones held in a hand (not claimed as any named model): 1B, the question (lines 5-8), labelled OLD NOKIA PHONES",
+   "kind": "photo",
+   "file": "P01_nokia_classic_phones.jpg",
+   "asset": "nokia_classic_phones",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/57866029@N00/26660354065",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Steve Jobs on stage talking about the iPhone (Tom Coates; date of the photo not claimed): planned for 3F (line 44, the iPhone announcement), labelled STEVE JOBS TALKS ABOUT THE IPHONE",
+   "kind": "photo",
+   "file": "P02_steve_jobs_iphone_keynote.jpg",
+   "asset": "steve_jobs_iphone_keynote",
+   "credit": "Tom Coates",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/12037949715@N01/2197013436",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Stephen Elop in 2015, as executive vice president of Microsoft's Devices Group, holding a Lumia 640 XL (cropped to the subject; the person at the left is cut out): planned for 4D (lines 51-53, the memo), labelled STEPHEN ELOP · 2015, AS A MICROSOFT EXECUTIVE; never a number or a mark over the face",
+   "kind": "photo",
+   "file": "P03_stephen_elop.jpg",
+   "asset": "stephen_elop",
+   "credit": "pestoverde",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/30364433@N05/16950101379",
+   "license_ok": true,
+   "crop": [
+    0.2,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P04",
+   "what": "A Nokia Lumia (Windows Phone) lying on a Microsoft-branded desk (Matty Ring): planned for 5A/5B (lines 67-70, the sale), labelled A NOKIA LUMIA ON A MICROSOFT DESK",
+   "kind": "photo",
+   "file": "P04_nokia_lumia_microsoft.jpg",
+   "asset": "nokia_lumia_microsoft",
+   "credit": "Matty Ring",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/20711542@N02/13744797544",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE RIVER: the river, its banks, forest, rapids, the pine rafts, the J / U boards, the bank buildings (pulp mills, works) and the legend plate are drawn in code for this video: a stylised river, not a map of the real Tammerkoski or Nokianvirta; no real company's mark, no logo",
+   "where": "the whole film"
+  },
+  {
+   "id": "R1",
+   "what": "A printed page of the study (1B): a RECREATION typeset in code quoting ONLY published words: the subtitle of Vuori & Huy, Administrative Science Quarterly 61(1), 2016 ('How Nokia Lost the Smartphone Battle') and one anonymous manager's sentence as the study prints it ('We knew [the iPhone] was coming out about a year in advance.'); the rest is grey rows; labelled RECREATION · MANAGER ANONYMOUS",
+   "where": "chapter 1 (lines 6-8)"
+  },
+  {
+   "id": "R2",
+   "what": "Drawn phones and network (1A, 1F): GENERIC candybar phones (no real model, no real keypad or menu screen) and a generic network sketch (phone, three lattice masts, phone) illustrating the first GSM call of 1 Jul 1991; the logs are pictures of the unit (ONE LOG = EUR 100 MILLION)",
+   "where": "chapter 1 (lines 1-4, 18-20)"
+  },
+  {
+   "id": "R3",
+   "what": "The IN THIS FILM plank tags and the sketch of the river's six reaches (1C), the WOOD -> PULP picture (1D), the company and business planks (1E): illustrations drawn in code; every word on them is the film's own label or a name from Nokia's 20-F 2014",
+   "where": "chapter 1 (lines 9-17)"
+  }
+ ]
+}
