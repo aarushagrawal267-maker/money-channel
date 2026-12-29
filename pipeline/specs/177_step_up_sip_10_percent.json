@@ -1,0 +1,136 @@
+{
+ "id": "177_step_up_sip_10_percent",
+ "film": true,
+ "format": "short",
+ "title": "Step-Up SIP: ₹10,000 a Month, ₹99 Lakh vs ₹1.97 Crore",
+ "description": "Step-up SIP vs regular SIP: the same ₹10,000 monthly SIP for 20 years, at an assumed 12% a year, grows to about ₹98.9 lakh if it is never raised, but to about ₹1.97 crore if you raise it by 10% every year (a step-up or top-up SIP). The step-up does put in more money, about ₹68.7 lakh instead of ₹24 lakh, yet a flat SIP would need about 17% a year to reach the same ₹1.97 crore.\n\nThe lesson: tie your SIP to your salary. Each time your pay rises, raise your SIP too: how much you put in can move the result as much as chasing a higher return.\n\nThe numbers (an illustration, not a forecast):\n- 12% a year taken as 1% a month, each payment at the end of the month, for 240 months.\n- Flat: ₹10,000 x 240 = ₹24,00,000 put in; value ₹98,92,554 (about ₹98.9 lakh; ₹99 lakh rounded).\n- Step-up of 10% a year: ₹10,000 a month in year 1, ₹11,000 in year 2, ₹12,100 in year 3 ... ₹61,159 in year 20; ₹68,73,000 put in; value ₹1,96,91,798 (about ₹1.97 crore).\n- To reach ₹1.97 crore, a flat ₹10,000 SIP would need 1.41% a month, about 16.9% a year in the same convention.\n- If each payment is made at the start of the month instead (as many online calculators assume, AMFI's included), the results are about ₹99.9 lakh and ₹1.99 crore: the same story.\n- Real returns change from year to year and can be negative; mutual funds have no fixed rate of return.\n\nOn screen, to scale: a step's height = that year's monthly SIP; 1 block = ₹1 lakh.\n\nSources:\n- Own calculation with the formulas above (checked 28 Dec 2026; also checked month by month).\n- AMFI, Mutual Funds Sahi Hai, Step-Up SIP Calculator (2025): https://www.mutualfundssahihai.com/calculators/step-up-sip-calculator (method check: its worked example is reproduced with the same monthly maths)\n\nVisuals: drawn for this video (no photos, no logos).\nFor education only. Not financial advice.\n\n#StepUpSIP #SIP #MutualFunds #PersonalFinance #Investing",
+ "tags": [
+  "step up sip",
+  "step-up sip calculator",
+  "top up sip",
+  "sip calculator",
+  "step up sip vs normal sip",
+  "sip 10000 per month for 20 years",
+  "10 percent step up sip",
+  "increase sip every year",
+  "sip with salary hike",
+  "mutual fund sip",
+  "sip returns",
+  "compounding",
+  "personal finance india",
+  "money math",
+  "investing for beginners india"
+ ],
+ "localizations": {
+  "es": {
+   "title": "SIP escalonado: ₹10.000 al mes, ₹99 lakh vs ₹1,97 crore",
+   "summary": "El mismo SIP de ₹10.000 al mes durante 20 años, con un 12% anual supuesto: sin subirlo llega a unos ₹98,9 lakh; subiéndolo un 10% cada año (SIP escalonado) llega a unos ₹1,97 crore. Se aporta más (₹68,7 lakh frente a ₹24 lakh), pero un SIP fijo necesitaría cerca de un 17% anual para igualarlo. Lección: ata tu SIP a tu sueldo. Ilustración; rentabilidad no garantizada. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "SIP progressivo: ₹10.000 por mês, ₹99 lakh vs ₹1,97 crore",
+   "summary": "O mesmo SIP de ₹10.000 por mês durante 20 anos, com 12% ao ano (suposição): sem aumento chega a cerca de ₹98,9 lakh; com aumento de 10% a cada ano (SIP progressivo) chega a cerca de ₹1,97 crore. Investe-se mais (₹68,7 lakh contra ₹24 lakh), mas um SIP fixo precisaria de cerca de 17% ao ano para chegar lá. Lição: ligue o seu SIP ao seu salário. Ilustração; retornos não garantidos. Não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "स्टेप-अप SIP: ₹10,000 महीना, ₹99 लाख बनाम ₹1.97 करोड़",
+   "summary": "वही ₹10,000 महीने की SIP, 20 साल, 12% सालाना (मानकर): बिना बढ़ाए लगभग ₹98.9 लाख; हर साल 10% बढ़ाने पर (स्टेप-अप SIP) लगभग ₹1.97 करोड़। निवेश ज़्यादा होता है (₹68.7 लाख बनाम ₹24 लाख), पर फ़्लैट SIP को इतना बनने के लिए लगभग 17% सालाना चाहिए। सीख: अपनी SIP को अपनी सैलरी से जोड़िए। यह उदाहरण है; रिटर्न की गारंटी नहीं, वित्तीय सलाह नहीं।"
+  },
+  "id": {
+   "title": "SIP Step-Up: ₹10.000 per Bulan, ₹99 Lakh vs ₹1,97 Crore",
+   "summary": "SIP yang sama, ₹10.000 per bulan selama 20 tahun dengan asumsi 12% per tahun: tanpa dinaikkan menjadi sekitar ₹98,9 lakh; dinaikkan 10% setiap tahun (SIP step-up) menjadi sekitar ₹1,97 crore. Setorannya lebih besar (₹68,7 lakh vs ₹24 lakh), tetapi SIP tetap butuh sekitar 17% per tahun untuk menyamainya. Pelajaran: kaitkan SIP dengan gaji Anda. Ilustrasi; imbal hasil tidak dijamin. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Step-up-SIP: ₹10.000 im Monat, ₹99 Lakh vs. ₹1,97 Crore",
+   "summary": "Derselbe Sparplan (SIP) mit ₹10.000 im Monat über 20 Jahre, bei angenommenen 12% im Jahr: unverändert wächst er auf etwa ₹98,9 Lakh, jährlich um 10% erhöht (Step-up-SIP) auf etwa ₹1,97 Crore. Man zahlt mehr ein (₹68,7 Lakh statt ₹24 Lakh), doch ein fester Plan bräuchte rund 17% im Jahr, um gleichzuziehen. Lehre: Koppeln Sie den Sparplan an Ihr Gehalt. Beispielrechnung; Renditen nicht garantiert. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "SIP progressif : 10 000 ₹/mois, 99 lakh ₹ vs 1,97 crore ₹",
+   "summary": "Le même SIP de 10 000 ₹ par mois pendant 20 ans, à 12 % par an (hypothèse) : sans hausse, il atteint environ 98,9 lakh ₹ ; augmenté de 10 % chaque année (SIP progressif), environ 1,97 crore ₹. On verse davantage (68,7 lakh ₹ contre 24 lakh ₹), mais un SIP fixe devrait rapporter environ 17 % par an pour l'égaler. Leçon : liez votre SIP à votre salaire. Illustration ; rendements non garantis. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "₹1.97 CRORE",
+  "line": "vs ₹99 lakh, same ₹10,000 SIP",
+  "color": "gold"
+ },
+ "currency": "inr",
+ "scenes": [
+  {
+   "say": "One point nine seven crore, or ninety-nine lakh. Same ten thousand rupee SIP.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One just raises it ten percent every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty years, at an assumed twelve percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Flat: ten thousand a month puts in twenty-four lakh rupees,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "and grows to about ninety-eight point nine lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Step up: eleven thousand in year two, then twelve thousand one hundred,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "and by year twenty, about sixty-one thousand a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "You put in more, about sixty-eight point seven lakh,",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "but it grows to about one point nine seven crore.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A flat SIP would need about seventeen percent a year to match.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So tie your SIP to your salary: each pay rise, raise it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Illustrative maths: returns are not guaranteed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Raise it, or don't:",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

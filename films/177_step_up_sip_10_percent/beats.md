@@ -1,0 +1,21 @@
+# Step-Up SIP: ₹10,000 a Month, ₹99 Lakh vs ₹1.97 Crore: beat table
+
+13 lines, 0:41.7 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 4.7s | ₹1.97 crore, or ₹99 lakh. Same ₹10,000 SIP. | frame 0, THE STEPWELL AT SUNRISE: a sandstone stepwell wall seen straight on, a black granite plaque set in it with gold-leaf letters: SAME SIP: ₹10,000 A MONTH, 20 YEARS / WHAT CHANGED? / ₹1.97 CRORE / OR / ₹99 LAKH; the two figures catch the sun on 'one point' and 'ninety' | SAME SIP: ₹10,000 A MONTH, 20 YEARS · WHAT CHANGED? · ₹1.97 CRORE · OR · ₹99 LAKH · ILLUSTRATION · 12% A YEAR ASSUMED |
+| 2 | 0:05.3 | 1.8s | One just raises it 10% every year. | under ₹1.97 CRORE the words +10% EACH YEAR are cut in gold on 'raises'; under ₹99 LAKH, NEVER RAISED in ivory on 'every' | +10% EACH YEAR · NEVER RAISED |
+| 3 | 0:07.6 | 2.5s | 20 years, at an assumed 12% a year. | down the wall to a second plaque: THE MATHS, 20 YEARS (on 'twenty'), 12% YEARLY RETURN (on 'twelve') with a red-ochre ASSUMED; small: 1% A MONTH, PAID AT MONTH-END, NOT GUARANTEED | THE MATHS · 20 YEARS · 12% YEARLY RETURN · ASSUMED · TAKEN AS 1% A MONTH · PAID AT MONTH-END · REAL RETURNS VARY · NOT GUARANTEED |
+| 4 | 0:10.5 | 3.2s | Flat: ₹10,000 a month puts in ₹24 lakh, | down to the stepwell floor: 20 sandstone steps, one per year, all at the same height (TRUE SCALE: a step's height = that year's monthly SIP): FLAT: ₹10,000 EVERY MONTH in lime white; ₹10,000 × 240 MONTHS = ₹24 LAKH PUT IN lands on 'twenty-four' | MONTHLY SIP, YEAR BY YEAR · STEP HEIGHT = THAT YEAR'S MONTHLY SIP · FLAT: ₹10,000 EVERY MONTH · ₹10,000 × 240 MONTHS · = ₹24 LAKH PUT IN · YR 1 · YR 20 |
+| 5 | 0:13.8 | 2.4s | and grows to about ₹98.9 lakh. | whip right to a deep niche: the FLAT SIP pillar (TRUE SCALE, 1 block = ₹1 lakh, 5 a course): 24 plain blocks PUT IN ₹24 LAKH, then 74.9 gilded blocks stack up on 'grows': ₹98.9 LAKH lands on 'ninety-eight' | 1 BLOCK = ₹1 LAKH · FLAT SIP · PUT IN · ₹24 LAKH · GROWTH · ₹98.9 LAKH · AT 12% A YEAR |
+| 6 | 0:16.6 | 3.6s | Step-up: ₹11,000 in year 2, then ₹12,100, | back to the stair: STEP-UP: +10% EACH YEAR; step 2 rises 10% on 'eleven' (YR 2 ₹11,000), step 3 on 'twelve' (YR 3 ₹12,100), then the rest begin to climb | STEP-UP: +10% EACH YEAR · YR 2 · ₹11,000 · YR 3 · ₹12,100 |
+| 7 | 0:20.4 | 2.5s | and by year 20, about ₹61,000 a month. | the camera rides up the stair as the steps climb to year 20, six times the first step: ₹61,159 A MONTH IN YEAR 20 lands on 'sixty-one'; the flat line stays at ₹10,000 | YR 20 · ₹61,159 · A MONTH IN YEAR 20 |
+| 8 | 0:23.3 | 2.8s | You put in more: about ₹68.7 lakh, | whip right to the second pillar, STEP-UP SIP: 68.7 plain blocks stack up, PUT IN ₹68.7 LAKH lands on 'sixty-eight' (beside the flat pillar's ₹24 LAKH) | STEP-UP SIP · PUT IN · ₹68.7 LAKH |
+| 9 | 0:26.3 | 2.2s | but it grows to about ₹1.97 crore. | 128 gilded blocks climb on 'grows' and the camera rides up with them: ₹1.97 CRORE lands on 'one point nine seven', twice the flat pillar's height | GROWTH · ₹1.97 CRORE |
+| 10 | 0:28.9 | 3.0s | A flat SIP would need about 17% a year to match. | pull back over both pillars: a red-ochre dashed outline climbs the flat pillar to the step-up pillar's height: A FLAT SIP NEEDS ≈17% A YEAR (on 'seventeen'), vs AT 12% A YEAR | A FLAT SIP NEEDS · ≈17% A YEAR · TO REACH ₹1.97 CRORE · SAME METHOD |
+| 11 | 0:32.4 | 3.5s | So tie your SIP to your salary: each pay rise, raise it. | up to the top of the wall in full sun, a plaque: PAY RISE (gold, on 'salary') → SIP RISE (on 'raise'), EVERY YEAR, LIFT THE SIP WITH YOUR PAY; a red-ochre arrow | PAY RISE · SIP RISE · EVERY YEAR, LIFT THE SIP WITH YOUR PAY |
+| 12 | 0:36.2 | 2.8s | Illustrative maths: returns are not guaranteed. | under it, cut in ivory: ILLUSTRATION · RETURNS NOT GUARANTEED / NOT FINANCIAL ADVICE lands on 'returns' | ILLUSTRATION · RETURNS NOT GUARANTEED · NOT FINANCIAL ADVICE |
+| 13 | 0:39.3 | 1.1s | Raise it, or don't: | the camera glides left along the top of the wall back to the frame-0 plaque (₹1.97 CRORE OR ₹99 LAKH): the loop into line 1 | -- |

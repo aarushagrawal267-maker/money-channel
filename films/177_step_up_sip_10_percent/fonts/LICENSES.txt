@@ -1,0 +1,9 @@
+Fonts used by 177_step_up_sip_10_percent (all free to use in video):
+fig.ttf: Halant Bold (Copyright (c) 2014 Indian Type Foundry; Hitesh Malaviya, Satya Rajpurohit), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/halant/Halant-Bold.ttf (the gold-leaf and ivory incised figures on the granite plaques)
+figs.ttf: Halant SemiBold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/halant/Halant-SemiBold.ttf (installed, not used on screen)
+lab.ttf: Martel Sans Bold (Copyright (c) 2014 Dan Reynolds, Mathieu Reguer), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/martelsans/MartelSans-Bold.ttf (labels: incised ivory, red-ochre and lime paint, carved floor words, the 17% figure)
+labs.ttf: Martel Sans SemiBold (same family and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/martelsans/MartelSans-SemiBold.ttf (quieter notes, the fixed source and disclaimer lines)
+paint.ttf: Amita Bold (Copyright (c) 2014 Eduardo Rodriguez Tunni; Modular Infotech; Brian J. Bonislawsky), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/amita/Amita-Bold.ttf (installed, not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (burned captions; get_fonts.py)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (get_fonts.py; not used on screen)
+Every file used on screen has the rupee sign (U+20B9).

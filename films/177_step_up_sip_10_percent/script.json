@@ -1,0 +1,144 @@
+{
+ "title": "Step-Up SIP: ₹10,000 a Month, ₹99 Lakh vs ₹1.97 Crore",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹1.97 crore, or ₹99 lakh. Same ₹10,000 SIP.",
+     "spoken": "One point nine seven crore, or ninety-nine lakh. Same ten thousand rupee SIP.",
+     "hero": "frame 0, THE STEPWELL AT SUNRISE: a sandstone stepwell wall seen straight on, a black granite plaque set in it with gold-leaf letters: SAME SIP: ₹10,000 A MONTH, 20 YEARS / WHAT CHANGED? / ₹1.97 CRORE / OR / ₹99 LAKH; the two figures catch the sun on 'one point' and 'ninety'",
+     "typed": "SAME SIP: ₹10,000 A MONTH, 20 YEARS · WHAT CHANGED? · ₹1.97 CRORE · OR · ₹99 LAKH · ILLUSTRATION · 12% A YEAR ASSUMED",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "One just raises it 10% every year.",
+     "spoken": "One just raises it ten percent every year.",
+     "hero": "under ₹1.97 CRORE the words +10% EACH YEAR are cut in gold on 'raises'; under ₹99 LAKH, NEVER RAISED in ivory on 'every'",
+     "typed": "+10% EACH YEAR · NEVER RAISED",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T02_flat",
+   "lines": [
+    {
+     "id": 3,
+     "text": "20 years, at an assumed 12% a year.",
+     "spoken": "Twenty years, at an assumed twelve percent a year.",
+     "hero": "down the wall to a second plaque: THE MATHS, 20 YEARS (on 'twenty'), 12% YEARLY RETURN (on 'twelve') with a red-ochre ASSUMED; small: 1% A MONTH, PAID AT MONTH-END, NOT GUARANTEED",
+     "typed": "THE MATHS · 20 YEARS · 12% YEARLY RETURN · ASSUMED · TAKEN AS 1% A MONTH · PAID AT MONTH-END · REAL RETURNS VARY · NOT GUARANTEED",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "Flat: ₹10,000 a month puts in ₹24 lakh,",
+     "spoken": "Flat: ten thousand a month puts in twenty-four lakh rupees,",
+     "hero": "down to the stepwell floor: 20 sandstone steps, one per year, all at the same height (TRUE SCALE: a step's height = that year's monthly SIP), FLAT ₹10,000 carved in the base; the treads catch the sun one by one; ₹10,000 × 240 MONTHS = ₹24 LAKH PUT IN lands on 'twenty-four'",
+     "typed": "MONTHLY SIP, YEAR BY YEAR · STEP HEIGHT = THAT YEAR'S MONTHLY SIP · FLAT ₹10,000 · ₹10,000 × 240 MONTHS · = ₹24 LAKH PUT IN · YR 1 · YR 10 · YR 20",
+     "gap_after": 0.12
+    },
+    {
+     "id": 5,
+     "text": "and grows to about ₹98.9 lakh.",
+     "spoken": "and grows to about ninety-eight point nine lakh.",
+     "hero": "whip right to a deep niche: the FLAT SIP pillar (TRUE SCALE, 1 block = ₹1 lakh, 6 a course): 24 plain blocks PUT IN ₹24 LAKH, then 74.9 gilded blocks stack up on 'grows': ₹98.9 LAKH lands on 'ninety-eight'",
+     "typed": "1 BLOCK = ₹1 LAKH · FLAT SIP · PUT IN · ₹24 LAKH · GROWTH · ₹98.9 LAKH · AT 12% A YEAR",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T03_step",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Step-up: ₹11,000 in year 2, then ₹12,100,",
+     "spoken": "Step up: eleven thousand in year two, then twelve thousand one hundred,",
+     "hero": "back to the stair: STEP-UP: +10% EACH YEAR; step 2 rises 10% on 'eleven' (YR 2 ₹11,000), step 3 on 'twelve' (YR 3 ₹12,100), then the rest begin to climb",
+     "typed": "STEP-UP: +10% EACH YEAR · YR 2 · ₹11,000 · YR 3 · ₹12,100",
+     "gap_after": 0.1
+    },
+    {
+     "id": 7,
+     "text": "and by year 20, about ₹61,000 a month.",
+     "spoken": "and by year twenty, about sixty-one thousand a month.",
+     "hero": "the camera rides up the stair as the steps climb to year 20, six times the first step: ₹61,159 A MONTH IN YEAR 20 lands on 'sixty-one'; the flat line stays at ₹10,000",
+     "typed": "YR 20 · ₹61,159 · A MONTH IN YEAR 20",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "You put in more: about ₹68.7 lakh,",
+     "spoken": "You put in more, about sixty-eight point seven lakh,",
+     "hero": "whip right to the second pillar, STEP-UP SIP: 68.7 plain blocks stack up, PUT IN ₹68.7 LAKH lands on 'sixty-eight' (beside the flat pillar's ₹24 LAKH)",
+     "typed": "STEP-UP SIP · PUT IN · ₹68.7 LAKH",
+     "gap_after": 0.12
+    },
+    {
+     "id": 9,
+     "text": "but it grows to about ₹1.97 crore.",
+     "spoken": "but it grows to about one point nine seven crore.",
+     "hero": "128 gilded blocks climb on 'grows' and the camera rides up with them: ₹1.97 CRORE lands on 'one point nine seven', twice the flat pillar's height",
+     "typed": "GROWTH · ₹1.97 CRORE",
+     "gap_after": 0.45
+    }
+   ]
+  },
+  {
+   "take": "T04_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "A flat SIP would need about 17% a year to match.",
+     "spoken": "A flat SIP would need about seventeen percent a year to match.",
+     "hero": "pull back over both pillars: a red-ochre dashed outline climbs the flat pillar to the step-up pillar's height: A FLAT SIP NEEDS ≈17% A YEAR (on 'seventeen'), vs AT 12% A YEAR",
+     "typed": "A FLAT SIP NEEDS · ≈17% A YEAR · TO REACH ₹1.97 CRORE · SAME METHOD",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "So tie your SIP to your salary: each pay rise, raise it.",
+     "spoken": "So tie your SIP to your salary: each pay rise, raise it.",
+     "hero": "up to the top of the wall in full sun, a plaque: PAY RISE (gold, on 'salary') → SIP RISE (on 'raise'), EVERY YEAR, LIFT THE SIP WITH YOUR PAY; a red-ochre arrow",
+     "typed": "PAY RISE · SIP RISE · EVERY YEAR, LIFT THE SIP WITH YOUR PAY",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "Illustrative maths: returns are not guaranteed.",
+     "spoken": "Illustrative maths: returns are not guaranteed.",
+     "hero": "under it, cut in ivory: ILLUSTRATION · RETURNS NOT GUARANTEED / NOT FINANCIAL ADVICE lands on 'returns'",
+     "typed": "ILLUSTRATION · RETURNS NOT GUARANTEED · NOT FINANCIAL ADVICE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 13,
+     "text": "Raise it, or don't:",
+     "spoken": "Raise it, or don't:",
+     "hero": "the camera glides left along the top of the wall back to the frame-0 plaque (₹1.97 CRORE OR ₹99 LAKH): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "₹1.97 crore or ₹99 lakh, same ₹10,000 SIP: Own calculation (monthly compounding, 1% a month, payments at month-end) (28 Dec 2026). Step-up FV = sum over years k=0..19 of 10,000 x 1.1^k x 12.6825 x 1.126825^(19-k) = ₹1,96,91,798 = ₹1.97 crore; flat FV = 10,000 x ((1.01^240 - 1) / 0.01) = ₹98,92,554 = ₹98.9 lakh, said as 'ninety-nine lakh' (rounded; asserted in facts.py). Illustration at an assumed 12% a year (1% a month), payments at the end of each month, 20 years.",
+  "One just raises it 10% every year: the illustration's only difference (step-up of 10% a year on the monthly amount, as in AMFI, Mutual Funds Sahi Hai: Step-Up SIP Calculator (2025): https://www.mutualfundssahihai.com/calculators/step-up-sip-calculator: 'A Step-Up SIP involves gradually increasing mutual fund investments over time').",
+  "20 years, at an assumed 12% a year: assumptions, not a forecast; taken as 1% a month (12%/12, the same conversion AMFI's calculator uses: its worked example Rs 5,000, 10%, 10 years, 12% -> invested Rs 9,56,245 and total Rs 16,87,163 is reproduced exactly with 1% a month and start-of-month payments; asserted). AMFI: 'Mutual Funds do not have a fixed rate of return and it is not possible to predict the rate of return.'",
+  "Flat: ₹10,000 a month puts in ₹24 lakh: 10,000 x 240 months = ₹24,00,000 (asserted). The stair is to scale: each step's height = that year's monthly SIP.",
+  "and grows to about ₹98.9 lakh: ₹98,92,554 (Own calculation (monthly compounding, 1% a month, payments at month-end) (28 Dec 2026)); checked month by month as well (asserted). Pillar to scale: 1 block = ₹1 lakh, 24 plain (put in) + 74.93 gilded (growth) = 98.93 blocks.",
+  "Step-up: ₹11,000 in year 2, then ₹12,100: 10,000 x 1.1 = 11,000; x 1.1 = 12,100 (asserted).",
+  "and by year 20, about ₹61,000 a month: 10,000 x 1.1^19 = ₹61,159 (shown ₹61,159; asserted). The top step is 6.12 times the first.",
+  "You put in more: about ₹68.7 lakh: 1,20,000 x (1 + 1.1 + ... + 1.1^19) = 1,20,000 x 57.275 = ₹68,73,000 (asserted). Pillar: 68.73 plain blocks.",
+  "but it grows to about ₹1.97 crore: ₹1,96,91,798 (Own calculation (monthly compounding, 1% a month, payments at month-end) (28 Dec 2026); month-by-month check asserted). Pillar: 68.73 plain + 128.19 gilded = 196.92 blocks, 1.99 times the flat pillar. If payments were made at the start of each month (as in AMFI's calculator) the results would be ₹99.9 lakh and ₹1.99 crore.",
+  "A flat SIP would need about 17% a year to match: solving 10,000 x ((1+i)^240 - 1) / i = ₹1,96,91,798 gives i = 1.409% a month = 16.9% a year in the same convention (12% = 1% a month); shown ≈17% (asserted). Note: the step-up also puts in more money (₹68.7 lakh vs ₹24 lakh), shown on the pillars.",
+  "So tie your SIP to your salary: each pay rise, raise it: the lesson (a way of thinking, not advice).",
+  "Illustrative maths: returns are not guaranteed: AMFI (https://www.mutualfundssahihai.com/calculators/step-up-sip-calculator): 'Past performance may or may not be sustained in future and is not a guarantee of any future returns.' Not financial advice (on screen).",
+  "Raise it, or don't: loops into line 1 ('One point nine seven crore, or ninety-nine lakh'). No figure."
+ ]
+}

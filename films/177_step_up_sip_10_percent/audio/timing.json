@@ -1,0 +1,125 @@
+{
+  "total_duration": 41.684,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b91.97 crore, or \u20b999 lakh. Same \u20b910,000 SIP.",
+      "vo": "One point nine seven crore, or ninety-nine lakh. Same ten thousand rupee SIP.",
+      "start": 0.3,
+      "end": 5.005,
+      "duration": 4.705
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "One just raises it 10% every year.",
+      "vo": "One just raises it ten percent every year.",
+      "start": 5.305,
+      "end": 7.14,
+      "duration": 1.835
+    },
+    {
+      "id": 3,
+      "scene": "T02_flat",
+      "caption": "20 years, at an assumed 12% a year.",
+      "vo": "Twenty years, at an assumed twelve percent a year.",
+      "start": 7.59,
+      "end": 10.106,
+      "duration": 2.516
+    },
+    {
+      "id": 4,
+      "scene": "T02_flat",
+      "caption": "Flat: \u20b910,000 a month puts in \u20b924 lakh,",
+      "vo": "Flat: ten thousand a month puts in twenty-four lakh rupees,",
+      "start": 10.456,
+      "end": 13.63,
+      "duration": 3.175
+    },
+    {
+      "id": 5,
+      "scene": "T02_flat",
+      "caption": "and grows to about \u20b998.9 lakh.",
+      "vo": "and grows to about ninety-eight point nine lakh.",
+      "start": 13.75,
+      "end": 16.191,
+      "duration": 2.44
+    },
+    {
+      "id": 6,
+      "scene": "T03_step",
+      "caption": "Step-up: \u20b911,000 in year 2, then \u20b912,100,",
+      "vo": "Step up: eleven thousand in year two, then twelve thousand one hundred,",
+      "start": 16.641,
+      "end": 20.258,
+      "duration": 3.617
+    },
+    {
+      "id": 7,
+      "scene": "T03_step",
+      "caption": "and by year 20, about \u20b961,000 a month.",
+      "vo": "and by year twenty, about sixty-one thousand a month.",
+      "start": 20.358,
+      "end": 22.905,
+      "duration": 2.547
+    },
+    {
+      "id": 8,
+      "scene": "T03_step",
+      "caption": "You put in more: about \u20b968.7 lakh,",
+      "vo": "You put in more, about sixty-eight point seven lakh,",
+      "start": 23.305,
+      "end": 26.143,
+      "duration": 2.838
+    },
+    {
+      "id": 9,
+      "scene": "T03_step",
+      "caption": "but it grows to about \u20b91.97 crore.",
+      "vo": "but it grows to about one point nine seven crore.",
+      "start": 26.263,
+      "end": 28.455,
+      "duration": 2.192
+    },
+    {
+      "id": 10,
+      "scene": "T04_lesson",
+      "caption": "A flat SIP would need about 17% a year to match.",
+      "vo": "A flat SIP would need about seventeen percent a year to match.",
+      "start": 28.905,
+      "end": 31.939,
+      "duration": 3.035
+    },
+    {
+      "id": 11,
+      "scene": "T04_lesson",
+      "caption": "So tie your SIP to your salary: each pay rise, raise it.",
+      "vo": "So tie your SIP to your salary: each pay rise, raise it.",
+      "start": 32.389,
+      "end": 35.922,
+      "duration": 3.533
+    },
+    {
+      "id": 12,
+      "scene": "T04_lesson",
+      "caption": "Illustrative maths: returns are not guaranteed.",
+      "vo": "Illustrative maths: returns are not guaranteed.",
+      "start": 36.222,
+      "end": 39.034,
+      "duration": 2.812
+    },
+    {
+      "id": 13,
+      "scene": "T04_lesson",
+      "caption": "Raise it, or don't:",
+      "vo": "Raise it, or don't:",
+      "start": 39.334,
+      "end": 40.484,
+      "duration": 1.15
+    }
+  ]
+}
