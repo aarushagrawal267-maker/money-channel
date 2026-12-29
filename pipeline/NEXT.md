@@ -310,3 +310,4 @@
 - L033 Nokia uploaded: 1AQjAvyCN9Q, private, publishAt 2027-01-20T18:00:00Z (Wed 20 Jan 23:30 IST), PT8M7S, processed, thumbnail set, playlist added, description 3,525 bytes. Masters out/final*.mp4 deleted (output/L033_nokia.mp4 kept). Uploaded Shorts 120-179 uncaptioned out/final.mp4 deleted for disk (output/ copies kept; 159/166 held, untouched). L034_buy_a_stock stage 1 started (long for Fri 22 Jan 23:30 IST).
 
 - L034 buy-a-stock uploaded: sHq0Yd7Cd1Y, private, publishAt 2027-01-22T18:00:00Z (Fri 22 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 180 lijjat_papad_80_rupees in production (Wed 20 Jan 22:30 IST).
+- Next longs: L035_infosys (Mon 25 Jan 23:30 IST) research started; L036 for Wed 27 Jan still to pick (idea: the 1992 securities scam as documented by the RBI Janakiraman committee, markets pillar, follows L034).
