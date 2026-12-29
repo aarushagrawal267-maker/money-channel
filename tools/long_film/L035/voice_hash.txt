@@ -1,0 +1,10 @@
+b1048f09a538b841eef795686727967d  audio/narration.m4a
+6e0f3e41d6ad79fdbaff0f1ef5618b5a  audio/timing.json
+17d5e5bd7fecf553054335ced6f07dd9  audio/words.json
+d4ebcf12e06b90de4c918305087406ff  audio/overrides.json
+07cb769a908d5be4e307f2cbb8cab6eb  audio/takes/T01_start.wav
+c46d28af78769de4e7e1ec6d098c42ec  audio/takes/T02_wait.wav
+50e3d3ed74110ba14fd165e99a2d898e  audio/takes/T03_issue.wav
+c39d251d304df6da200bbd44b85edabd  audio/takes/T04_model.wav
+d1354f2373365f46868e35dbbb6fe72a  audio/takes/T05_share.wav
+db22c27b71655f08e28c56e306fe7953  audio/takes/T06_today.wav

@@ -1,0 +1,71 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A glass pyramid on an Infosys campus in Bengaluru (Flickr 'pyramid' by Rajeev Rajagopalan, tags 'bangalore, infosys', taken 10 Feb 2013; the page does not name Electronics City, so it is captioned only INFOSYS, BENGALURU · 2013): PLANNED for VI (the campus, line 79-81 area), pinned with two paper corners",
+   "kind": "photo",
+   "file": "P01_infosys_pyramid_bangalore.jpg",
+   "asset": "infosys_pyramid_bangalore",
+   "credit": "rajagopal_rajeev",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/25185529@N00/8497356502",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "The Nasdaq MarketSite video wall, Times Square, New York (a later photo, not 1999; signage visible, nothing implying endorsement): PLANNED for V (line 68, the 11 Mar 1999 listing), labelled NASDAQ, NEW YORK · A LATER PHOTO",
+   "kind": "photo",
+   "file": "P02_nasdaq_marketsite_wall.jpg",
+   "asset": "nasdaq_marketsite_wall",
+   "credit": "bfishadow",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/61368956@N00/3099537747",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.75
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "The New York Stock Exchange facade on Wall Street (Infosys's ADSs have traded on the NYSE since 12 Dec 2012, 20-F): OPTIONAL for VI",
+   "kind": "photo",
+   "file": "P03_nyse_facade_wall_street.jpg",
+   "asset": "nyse_facade_wall_street",
+   "credit": "wwward0",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/15802578@N00/50341589118",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "The BSE tower, Dalal Street, Mumbai (a later photo): OPTIONAL for III/IV, only with a true caption, e.g. BSE, MUMBAI · INFOSYS CLOSED AT ₹3,160 HERE ON 10 MAR 1999 (1999 PROSPECTUS); never as the place of the 1993 issue (the 1999 20-F names the Bangalore Stock Exchange)",
+   "kind": "photo",
+   "file": "P04_bse_building_mumbai.jpg",
+   "asset": "bse_building_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134853158",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE FOLD-OUT: the concertina of cream card, its creases, folds, printed frames and codes, the J / U title panels, the felt, the pencils, offcuts and bone folder, the legend card, and THE CHAIN (seven identical paper-doll figures standing for the founding team, never portraits) are drawn in code for this video: a stylised world, no real place, organisation or brand",
+   "where": "the whole film"
+  },
+  {
+   "id": "R1",
+   "what": "Chapter I's paper objects: a stopwatch dial (one second round the face) with the FY2025-26 average 0.18 s as a coral wedge (COMPUTED), a WHILE YOU WATCH counter stepping Rs 10,000 at that average, a true-scale dot field (3,28,594 dots, one per employee at 31 Mar 2026), a cut-paper rotary telephone with a pull-out strip of 12 months (the year's wait, in Murthy's words), lift-the-flap cards (closed open questions), seven paper-doll figures with name tags (the founders' names), a perforated sheet of 41 squares of Rs 250 (her Rs 10,250; 40 torn off = Rs 10,000): ILLUSTRATIONS of sourced figures, no real document",
+   "where": "1A-1F (lines 1-17)"
+  }
+ ]
+}

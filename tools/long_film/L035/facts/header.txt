@@ -1,0 +1,73 @@
+L035_infosys: every number the film shows or says (stage 1, 29 Dec 2026). READ THIS BEFORE ANY CHAPTER.
+
+"How Infosys Started With ₹10,000, and Who Got Rich". Long film, 16:9, 6 chapters + a finale, airs Mon 25 Jan 2027,
+23:30 IST. A NEW topic, pillar founder, currency INR (lakh / crore), India audience first. NO NEW RESEARCH: every fact,
+figure, date and quote comes from pipeline/specs/L035_infosys_research.py and pipeline/specs/L035_infosys_sources.md
+(built 29 Dec 2026).
+
+Layout of this file:
+  1. this docstring: the film's care rules and honesty notes, then the research file's docstring VERBATIM (its sources,
+     tag by tag)
+  2. THE MODEL BLOCK: lines 181-677 of pipeline/specs/L035_infosys_research.py copied VERBATIM (the dated conversions,
+     the start, the IPO and the share events with ipo_lot_today(), the model, sharing and disclosure, the hard moments,
+     today, the derived values, TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, LATEST, TIME_SENSITIVE,
+     LEFT_OUT, CARE, STORY, PHOTOS). Checked equal line by line by stage 1 (assemble_facts35.py). LATER STAGES NEVER
+     EDIT IT.
+  3. THE FILM BLOCK (stage 1): formatters (grp / inr: Indian grouping), dated source labels, the unit (ONE DOT = ONE
+     PERSON), every on-screen string of chapter 1, the voice's figures for chapters 2-6 (asserted now, so later stages
+     only lay them out), LESSONS / LIMITS (drafts), CHAPTERS (the J boards), PAYOFF (the U boards), LEGEND.
+  4. Later stages ADD their own blocks at the END (above the `__main__` line; never inside 2 or 3). Before adding one,
+     scan for names already bound (L033's stage 3 silently re-bound a stage-1 name).
+`python3 films/L035_infosys/facts.py` re-runs every assert and prints a summary.
+
+CARE RULES (the research file's CARE section and the stage-1 brief; every stage, every frame)
+- LIVING PEOPLE (the seven founders, Sudha Murty, every executive): Infosys roles, dates and their OWN published words
+  only, attributed and dated. No praise adjectives ("visionary", "legend", "father of Indian IT"); nothing about
+  character, wealth or family beyond the record (Sudha Murty appears only through her own 2024 account of the Rs 10,000;
+  "her husband" is in that account). No portraits needed: the founders are seven identical paper figures and their
+  names; if a later stage uses a credited photo of a living person, never with a number or a mark over the face.
+- POLITICS: NONE. Later public roles of anyone named are not mentioned (only their Infosys roles). 1991 is "the 1991
+  economic reforms" / "the liberalisation that began then": no ministers, parties or governments credited. No
+  government photos.
+- THE Rs 10,000: "Sudha Murty gave Rs 10,000 from the Rs 10,250 she had (her account, 2024)", from her savings; never "a
+  loan", never "a gift", never that the Rs 10,000 itself became the company (it paid for a start: line 16). Infosys's
+  own page's "US$250" conflicts and is dropped (LEFT_OUT). The $1,100 is COMPUTED at FRED's July 1981 rate.
+- THE 1993 IPO: Business Today (9 Jan 2011) says it "almost bombed" and "scraped through after ... Morgan Stanley picked
+  up 13 per cent"; Forbes India (2 Feb 2015, Nemish Shah's account) says it was undersubscribed and Enam had to convince
+  investors. Each account is attributed to its source on screen and in the voice; never merged into one claim. The
+  issue size is Infosys's own "$4.4 million" (1999 prospectus); the Rs figure (≈ Rs 13.2 crore) is COMPUTED at FRED's
+  Feb 1993 rate and labelled so. The Rs 145 opening price is second-hand: not used.
+- THE 100 IPO SHARES -> ≈ Rs 11.2 CRORE line is COMPUTED, price only (no dividends, taxes or costs), uses a second-hand
+  1994 bonus (Infosys FAQ, corroborated by BT 2011), and is SURVIVORSHIP: pair it, in the same station, with the fall
+  from $100 billion (24 Aug 2021) to ≈ $47 billion (28 Dec 2026) and the ≈ 35% fall of 2026, with "MOST COMPANIES THAT
+  LISTED THAT YEAR DID NOT DO THIS" and PAST RETURNS DO NOT PREDICT FUTURE RETURNS on screen.
+- NO ADVICE, NO ENDORSEMENT: no advice to buy, sell or hold Infosys or any security; never "should have bought", no
+  price target, no view on the shares today. FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH INFOSYS on
+  screen (the legend plate carries it; chapter VI and the finale must show it). Infosys, Nasdaq, NYSE, Morgan Stanley,
+  Business Today, Forbes India in PLAIN TYPE only; no logo drawn as artwork; credited photos showing signage are fine.
+- THE 2017 DISPUTE: LEFT OUT (the film never claims Infosys was flawless; the 2021 -> 2026 fall carries "big companies
+  stumble too"). If a later stage adds it: one plain dated sentence from Infosys's notices (18 and 24 Aug 2017), no names
+  of who blamed whom, no pay figures, no commentary.
+- GOVERNANCE WORDING: "one of the first Indian companies to report under US accounting rules (from fiscal 1995)",
+  "quarterly audited results from fiscal 1998": never "the first", "the most ethical", "clean".
+- NASDAQ WORDING exactly as the 20-F: "the first India-registered company to be listed on a stock exchange in the United
+  States" (line 69 speaks it; never "the first Indian company on Nasdaq").
+- NO HERO WORSHIP: many hands (seven founders, the employees, bankers, clients, the reforms, timing). The founders'
+  choice to stay out of the stock plans is told as a fact from the annual report, not as sainthood.
+- UNITS: Rs with lakh / crore first; US$ only where the research gives the figure or a conversion (with its rate and
+  date). "Employees" (3,28,594) vs "IT professionals" (about 480 in FY1994) are different measures: label them. Offers
+  are not hires.
+
+HONESTY NOTES (dates that will not go stale before air, 25 Jan 2027)
+- "TODAY" figures are always dated: the main ones are the full year to March 2026 (FY2025-26: revenue Rs 1,78,650 crore
+  / $20,158M, profit Rs 29,474 crore, 3,28,594 employees); the quarter to Sep 2026 only with QUARTER TO SEP 2026; the
+  market value only with AS OF 28 DEC 2026 · COMPUTED FROM THE NSE CLOSE AND THE SHARE COUNT. Never "latest", "now worth"
+  or "today's market value" without the date, in the voice or on screen. Q3 FY2026-27 will probably be out before air:
+  the film still dates every figure, so nothing goes stale.
+- All Rs multiples are NOMINAL: label NOT ADJUSTED FOR INFLATION where a multiple or a then/now pair is shown.
+- 1A's counter (WHILE YOU WATCH) steps in whole Rs 10,000 at the FY2025-26 average rate (watch_rs): never an
+  in-between value, labelled AT THE FY2025-26 AVERAGE.
+- Chronology lint: make_beats reads any 4-digit 1000-2099 number in a line's `text` as a year and warns when a later take
+  steps back. After take 1 the years in `text` are 1983, 1987, 1990, 1991 | 1993, 1993 | 1994 | 1994, 1995, 1998, 1999,
+  2000, 2001, 2004 | 2021, 2026, 2026. Years that would step back are ON SCREEN ONLY (FY1998 / FY1999 / FY2004 in IV;
+  the 1993 IPO and 1999 campus in VI); a typed label never puts a year in `text`.

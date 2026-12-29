@@ -1,0 +1,853 @@
+{
+ "title": "How Infosys Started With ₹10,000, and Who Got Rich",
+ "takes": [
+  {
+   "take": "T01_start",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1981, Infosys started with ₹10,000 from Sudha Murty's savings.",
+     "spoken": "In nineteen eighty-one, Infosys started with ten thousand rupees from Sudha Murty's savings.",
+     "hero": "FRAME 0 (1A, a true-scale contrast in TIME): 1981 · ₹10,000 (coral) · SUDHA MURTY · HER SAVINGS on the left; the paper stopwatch dial between (ONE SECOND round the face, the FY2025-26 average 0.18 s as a coral wedge, a split-pin hand turning once a second); WHILE YOU WATCH: a counter stepping ₹10,000 at a time at that average; all on screen at t = 0",
+     "typed": "1981 · ₹10,000 · SUDHA MURTY · HER SAVINGS · HER OWN ACCOUNT, 2024 · BUSINESS TODAY · 15 MAR 2024 · ONE SECOND · FY2025-26 AVERAGE · WHILE YOU WATCH · AT THE FY2025-26 AVERAGE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "In the year to March 2026, it took in that much revenue, on average, in under a fifth of a second.",
+     "spoken": "In the year to March twenty twenty-six, it took in that much revenue, on average, in under a fifth of a second.",
+     "hero": "1A: the right block FY2025-26 · ₹10,000 OF REVENUE, ON AVERAGE, EVERY · 0.18 s (coral); the wedge pings on 'fifth'; ₹1,78,650 CRORE A YEAR = ₹56,650 A SECOND · NOMINAL ₹ · INFOSYS · 23 APR 2026",
+     "typed": "FY2025-26 · ₹10,000 OF REVENUE, ON AVERAGE, EVERY · 0.18 s · ₹1,78,650 CRORE A YEAR · = ₹56,650 A SECOND · NOMINAL ₹ · INFOSYS · 23 APR 2026",
+     "gap_after": 0.8
+    },
+    {
+     "id": 3,
+     "text": "Seven founders then. 3,28,594 employees by March 2026.",
+     "spoken": "Seven founders then. Three lakh, twenty-eight thousand, five hundred and ninety-four employees by March twenty twenty-six.",
+     "hero": "1B (TRUE SCALE, ONE DOT = ONE PERSON): a printed field of 3,28,594 dots (640 x 514, the last row cut short), the first 7 coral (the founders) with a ring and a magnifier callout; 7 FOUNDERS · 1981 on 'Seven'; 3,28,594 lands on 'Three'; ≈ 46,942 FOR EVERY FOUNDER on 'March'; the camera pushes in until the grey resolves into dots, then pulls back",
+     "typed": "7 · FOUNDERS · 1981 · 3,28,594 · EMPLOYEES · 31 MAR 2026 · ≈ 46,942 FOR EVERY FOUNDER · INFOSYS 20-F · FILED 15 JUN 2026 · ONE DOT = ONE PERSON",
+     "gap_after": 0.8
+    },
+    {
+     "id": 4,
+     "text": "How did a company that waited a year for a telephone line get this big?",
+     "spoken": "How did a company that waited a year for a telephone line get this big?",
+     "hero": "1C: a cut-paper rotary telephone (silent); a strip of 12 months pulled out from under it on 'year', bracketed ≈ 1 YEAR (coral); the source in Murthy's words",
+     "typed": "A TELEPHONE CONNECTION · J F M A M J J A S O N D · ≈ 1 YEAR · IN N. R. NARAYANA MURTHY'S WORDS · N. R. NARAYANA MURTHY · WHARTON TALK · 20 MAY 2001",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "And what can an ordinary person honestly copy from it?",
+     "spoken": "And what can an ordinary person honestly copy from it?",
+     "hero": "1C: two lift-the-flaps light on 'copy', both closed until chapter VI",
+     "typed": "YOU CAN COPY · YOU CAN'T COPY · OPENS AT STOP VI",
+     "gap_after": 0.9
+    },
+    {
+     "id": 6,
+     "text": "Nine years in, the founders nearly sold the whole thing. For how much?",
+     "spoken": "Nine years in, the founders nearly sold the whole thing. For how much?",
+     "hero": "1D: THREE OPEN QUESTIONS as lift-the-flaps (laid out pale, fronts hidden until lit): A lights on 'how' (1990 · AN OFFER TO SELL THE COMPANY / PRICE: $ ? / OPENS AT STOP II); right, THE ROUTE · SIX STOPS (I-VI), a coral ring A beside II",
+     "typed": "A · 1990 · AN OFFER TO SELL THE COMPANY · PRICE: $ ? · OPENS AT STOP II · THE ROUTE · SIX STOPS · I THE START · II THE WAIT · III THE ISSUE · IV THE MODEL · V THE SHARE · VI TODAY",
+     "gap_after": 0.6
+    },
+    {
+     "id": 7,
+     "text": "Its first share sale almost bombed. So what happened to someone who bought a hundred shares?",
+     "spoken": "Its first share sale almost bombed. So what happened to someone who bought a hundred shares?",
+     "hero": "1D: B lights on 'hundred' (1993 · THE FIRST PUBLIC ISSUE / 100 SHARES: ₹ ? / OPENS AT STOP VI), ring B beside VI",
+     "typed": "B · 1993 · THE FIRST PUBLIC ISSUE · 100 SHARES: ₹ ? · OPENS AT STOP VI",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "And by 2000, about 270 of its employees were dollar millionaires.",
+     "spoken": "And by two thousand, about two hundred and seventy of its employees were dollar millionaires.",
+     "hero": "1D: C lights on 'seventy' (BY APRIL 2000 · THE STAFF / ≈ 270 DOLLAR MILLIONAIRES / OPENS AT STOP V), ring C beside V",
+     "typed": "C · BY APRIL 2000 · THE STAFF · ≈ 270 DOLLAR MILLIONAIRES · OPENS AT STOP V",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "The founders had kept themselves out of the plan that did it.",
+     "spoken": "The founders had kept themselves out of the plan that did it.",
+     "hero": "1D: FOUNDERS: OUTSIDE THE PLAN lights (coral) under card C on 'out'; III and IV light",
+     "typed": "FOUNDERS: OUTSIDE THE PLAN",
+     "gap_after": 1.3
+    },
+    {
+     "id": 10,
+     "text": "It was registered in Pune on July 2nd, 1981, as Infosys Consultants Private Limited.",
+     "spoken": "It was registered in Pune on July the second, nineteen eighty-one, as Infosys Consultants Private Limited.",
+     "hero": "1E: a printed card INCORPORATED · 20-F: 2 JUL (on 'registered'), 1981 (coral, on 'nineteen'), PUNE (on 'Pune'), INFOSYS CONSULTANTS / PVT. LTD. (on 'Consultants'); seven paper-doll figures holding hands, laid out pale",
+     "typed": "INCORPORATED · 20-F · 2 JUL · 1981 · PUNE · INFOSYS CONSULTANTS · PVT. LTD.",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "Its seven founders were Narayana Murthy, Nandan Nilekani, N. S. Raghavan, S. Gopalakrishnan, K. Dinesh, S. D. Shibulal and Ashok Arora.",
+     "spoken": "Its seven founders were Narayana Murthy, Nandan Nilekani, N. S. Raghavan, S. Gopalakrishnan, K. Dinesh, S. D. Shibulal and Ashok Arora.",
+     "hero": "1E: each of the seven figures lit (a coral dot) with its name tag on its name; then THE CHAIN (the courier: the same seven, small) appears on the dock with a coral 1981 tag",
+     "typed": "THE SEVEN NAMES ON TAGS (name bars) · SIX NAMES AS IN THE 1999 PROSPECTUS · ASHOK ARORA AS IN LATER LISTS · 1981",
+     "gap_after": 0.7
+    },
+    {
+     "id": 12,
+     "text": "In her own account, Sudha Murty had ₹10,250.",
+     "spoken": "In her own account, Sudha Murty had ten thousand two hundred and fifty rupees.",
+     "hero": "1F: SHE HAD ₹10,250 lands on 'two hundred'; a perforated sheet of 41 squares of card in rows of 8 (ONE SQUARE = ₹250)",
+     "typed": "SHE HAD · ₹10,250 · SUDHA MURTY'S OWN ACCOUNT · BUSINESS TODAY · 15 MAR 2024 · ONE SQUARE = ₹250",
+     "gap_after": 0.4
+    },
+    {
+     "id": 13,
+     "text": "She gave ₹10,000 of it to her husband, Narayana Murthy, to start the company.",
+     "spoken": "She gave ten thousand of it to her husband, Narayana Murthy, to start the company.",
+     "hero": "1F: 40 squares turn coral on 'ten' and come away as one piece on 'start' (₹10,000 lands; 97.6% OF IT, GIVEN); one square stays: ₹250 LEFT",
+     "typed": "₹10,000 · 97.6% OF IT · GIVEN · ₹250 LEFT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 14,
+     "text": "\"I took a little bit of risk,\" she said in 2024.",
+     "spoken": "I took a little bit of risk, she said, in twenty twenty-four.",
+     "hero": "1F: her words are spoken, not typed: a coral quotation mark and its source",
+     "typed": "SUDHA MURTY · INDIA TODAY CONCLAVE · 15 MAR 2024 · VIA BUSINESS TODAY",
+     "gap_after": 0.4
+    },
+    {
+     "id": 15,
+     "text": "She assumed she would write it off, whether he succeeded or not.",
+     "spoken": "She assumed she would write it off, whether he succeeded or not.",
+     "hero": "1F: write-off? pencilled in coral beside the torn block",
+     "typed": "write-off? · HER WORDS · 2024",
+     "gap_after": 0.6
+    },
+    {
+     "id": 16,
+     "text": "That was about $1,100 at the time: a start, not a fortune.",
+     "spoken": "That was about eleven hundred dollars at the time: a start, not a fortune.",
+     "hero": "1F: ≈ $1,100 lands on 'eleven'",
+     "typed": "≈ $1,100 · AT ₹8.91 PER $ · JUL 1981 AVERAGE · FRED · COMPUTED",
+     "gap_after": 0.6
+    },
+    {
+     "id": 17,
+     "text": "What came next was years of waiting.",
+     "spoken": "What came next was years of waiting.",
+     "hero": "1F: NEXT: II · THE WAIT lit on 'waiting'; the coral arrow out right along the card; the turn: the payoff printed on U1, the fold down to J2 (II · THE WAIT)",
+     "typed": "NEXT: II · THE WAIT",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_wait",
+   "lines": [
+    {
+     "id": 18,
+     "text": "By 1983, the company was based in Bengaluru, then Bangalore.",
+     "spoken": "By nineteen eighty-three, the company was based in Bengaluru, then Bangalore.",
+     "hero": "PLAN 2A: a paper map strip PUNE -> BENGALURU (then Bangalore), 1983, dated; the chain re-tagged 1983",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 19,
+     "text": "N. S. Raghavan, Murthy wrote, was employee Number One.",
+     "spoken": "N. S. Raghavan, Murthy wrote, was employee Number One.",
+     "hero": "PLAN 2A: N. S. RAGHAVAN · EMPLOYEE NO. 1 (Murthy's note, AR 2000) as a paper ID tag",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 20,
+     "text": "And the first ever chauffeur of an Infosys vehicle: a rented Vespa scooter.",
+     "spoken": "And the first ever chauffeur of an Infosys vehicle: a rented Vespa scooter.",
+     "hero": "PLAN 2A: a cut-paper scooter (generic, no brand drawn) with A RENTED VESPA · 1983 in plain type, Murthy's words as source",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 21,
+     "text": "Three founders spent years in the United States.",
+     "spoken": "Three founders spent years in the United States.",
+     "hero": "PLAN 2B: three of the seven paper figures slide across to a US panel strip",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 22,
+     "text": "Nandan Nilekani on marketing, until 1987. K. Dinesh and S. D. Shibulal on projects, for about a decade.",
+     "spoken": "Nandan Nilekani on marketing, until nineteen eighty-seven. K. Dinesh and S. D. Shibulal on projects, for about a decade.",
+     "hero": "PLAN 2B: NILEKANI · MARKETING, US, TO 1987; DINESH · SHIBULAL · PROJECTS, ABOUT A DECADE (1999 prospectus roles)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 23,
+     "text": "They paid their way, Murthy said, by collecting advances from customers.",
+     "spoken": "They paid their way, Murthy said, by collecting advances from customers.",
+     "hero": "PLAN 2B: ADVANCES FROM CUSTOMERS (Murthy, Computerworld 2006) as a paper receipt slip",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 24,
+     "text": "At home, everything took time. In Murthy's words, a telephone connection took a year.",
+     "spoken": "At home, everything took time. In Murthy's words, a telephone connection took a year.",
+     "hero": "PLAN 2C: 1C's rotary phone again; a 12-month strip pulled out: 1 YEAR",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 25,
+     "text": "A licence to import a computer took two years.",
+     "spoken": "A licence to import a computer took two years.",
+     "hero": "PLAN 2C: a crate / import form, 24 months: 2 YEARS (a computer licence)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 26,
+     "text": "Even foreign currency for a work trip took about fifteen days.",
+     "spoken": "Even foreign currency for a work trip took about fifteen days.",
+     "hero": "PLAN 2C: ≈ 15 DAYS (foreign currency, PARAPHRASE)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 27,
+     "text": "He later called those first ten years interminable and frustrating.",
+     "spoken": "He later called those first ten years interminable and frustrating.",
+     "hero": "PLAN 2D: Murthy's 2001 sentence on a RECREATION page, highlighted on 'interminable'",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 28,
+     "text": "They kept their heads above water, he said, but they were floundering.",
+     "spoken": "They kept their heads above water, he said, but they were floundering.",
+     "hero": "PLAN 2D: 'floundering' highlighted; a paper boat? (no: his words only)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 29,
+     "text": "Then, in 1990, an outside investor was ready to buy the company.",
+     "spoken": "Then, in nineteen ninety, an outside investor was ready to buy the company.",
+     "hero": "PLAN 2E: 1990 · AN OUTSIDE INVESTOR (a sealed offer card)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 30,
+     "text": "For $1 million.",
+     "spoken": "For one million dollars.",
+     "hero": "PLAN 2E: OPEN QUESTION A answered: the flap opens: $1 MILLION (Forbes India's account, 2009)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 31,
+     "text": "According to Forbes India, the other founders wanted to sell.",
+     "spoken": "According to Forbes India, the other founders wanted to sell.",
+     "hero": "PLAN 2E: FORBES INDIA'S ACCOUNT · 5 JUN 2009",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 32,
+     "text": "Murthy offered to buy them out, even though he didn't have the money.",
+     "spoken": "Murthy offered to buy them out, even though he didn't have the money.",
+     "hero": "PLAN 2E: the chain holds together; BUY-OUT OFFER, NO MONEY IN HAND (their account)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 33,
+     "text": "They did not sell.",
+     "spoken": "They did not sell.",
+     "hero": "PLAN 2E: NOT SOLD stamped on the offer card",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 34,
+     "text": "A year later, the rules changed.",
+     "spoken": "A year later, the rules changed.",
+     "hero": "PLAN 2F: NEXT: III · THE ISSUE; the arrow out left into the turn",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_issue",
+   "lines": [
+    {
+     "id": 35,
+     "text": "In 1991 came India's economic reforms.",
+     "spoken": "In nineteen ninety-one came India's economic reforms.",
+     "hero": "PLAN 3A: 1991 · THE ECONOMIC REFORMS (no politics)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 36,
+     "text": "Murthy called them the lifeboat that rescued Infosys.",
+     "spoken": "Murthy called them the lifeboat that rescued Infosys.",
+     "hero": "PLAN 3A: 'lifeboat' in Murthy's 2001 words on a RECREATION page",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 37,
+     "text": "Infosys's own filings still say it benefited from the liberalisation that began then.",
+     "spoken": "Infosys's own filings still say it benefited from the liberalisation that began then.",
+     "hero": "PLAN 3A: the 2026 20-F's sentence on liberalisation (words only, no governments credited)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 38,
+     "text": "In February 1993, Infosys offered its shares to the public, at ₹95 each.",
+     "spoken": "In February nineteen ninety-three, Infosys offered its shares to the public, at ninety-five rupees each.",
+     "hero": "PLAN 3B: FEB 1993 · ₹95 A SHARE: a share application form (RECREATION / EXAMPLE, published words only)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 39,
+     "text": "That was ₹10 of face value, plus a premium of ₹85.",
+     "spoken": "That was ten rupees of face value, plus a premium of eighty-five.",
+     "hero": "PLAN 3B: ₹95 = ₹10 FACE VALUE + ₹85 PREMIUM as stacked paper blocks (9.5x face value)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 40,
+     "text": "About $3 a share, at the exchange rate of the time.",
+     "spoken": "About three dollars a share, at the exchange rate of the time.",
+     "hero": "PLAN 3B: ≈ $3.16 A SHARE · AT ₹30.04 PER $ · FEB 1993 · FRED · COMPUTED",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 41,
+     "text": "Business Today later wrote that the issue almost bombed.",
+     "spoken": "Business Today later wrote that the issue almost bombed.",
+     "hero": "PLAN 3C: BUSINESS TODAY · 9 JAN 2011: 'ALMOST BOMBED' as the magazine's words on a clipping RECREATION",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 42,
+     "text": "Investors thought the premium too high for an obscure company.",
+     "spoken": "Investors thought the premium too high for an obscure company.",
+     "hero": "PLAN 3C: the premium 'too high for an obscure company' (BT's words)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 43,
+     "text": "It scraped through, the magazine said, after Morgan Stanley picked up 13% of the company.",
+     "spoken": "It scraped through, the magazine said, after Morgan Stanley picked up thirteen percent of the company.",
+     "hero": "PLAN 3C: 13% of a paper disc lifted out: MORGAN STANLEY · 13% (BUSINESS TODAY'S ACCOUNT)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 44,
+     "text": "In Forbes India's account, the issue was undersubscribed, and the bank that ran it had to convince investors.",
+     "spoken": "In Forbes India's account, the issue was undersubscribed, and the bank that ran it had to convince investors.",
+     "hero": "PLAN 3C: FORBES INDIA (NEMISH SHAH'S ACCOUNT) · 2 FEB 2015: UNDERSUBSCRIBED; ENAM HAD TO CONVINCE INVESTORS (separate card)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 45,
+     "text": "It raised about $4.4 million, around ₹13 crore at the time.",
+     "spoken": "It raised about four point four million dollars, around thirteen crore rupees at the time.",
+     "hero": "PLAN 3D: $4.4 MILLION (INFOSYS, 1999 PROSPECTUS) ≈ ₹13.2 CRORE (COMPUTED, FRED FEB 1993)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 46,
+     "text": "The shares began trading in June 1993.",
+     "spoken": "The shares began trading in June nineteen ninety-three.",
+     "hero": "PLAN 3D: LISTED · JUN 1993 (20-F)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 47,
+     "text": "A hundred of them had cost ₹9,500. Keep them in mind.",
+     "spoken": "A hundred of them had cost nine thousand five hundred rupees. Keep them in mind.",
+     "hero": "PLAN 3D: 100 SHARES = ₹9,500 as a paper bundle (keeps OPEN QUESTION B for VI)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 48,
+     "text": "The same year, Infosys acquired land in Electronics City, Bengaluru: about five acres.",
+     "spoken": "The same year, Infosys acquired land in Electronics City, Bengaluru: about five acres.",
+     "hero": "PLAN 3E: ELECTRONICS CITY · ≈ 5 ACRES · 1993 (a land plot cut-out; 1999 prospectus)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 49,
+     "text": "What it built there was a way of working.",
+     "spoken": "What it built there was a way of working.",
+     "hero": "PLAN 3F: NEXT: IV · THE MODEL; the arrow out right",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_model",
+   "lines": [
+    {
+     "id": 50,
+     "text": "Infosys called it the Global Delivery Model.",
+     "spoken": "Infosys called it the Global Delivery Model.",
+     "hero": "PLAN 4A: GLOBAL DELIVERY MODEL (Infosys's term) in plain type",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 51,
+     "text": "Split each project into parts.",
+     "spoken": "Split each project into parts.",
+     "hero": "PLAN 4A: a project card cut into pieces (illustration)",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 52,
+     "text": "Do some of the work at the client's own site, and most of it in India, at the same time.",
+     "spoken": "Do some of the work at the client's own site, and most of it in India, at the same time.",
+     "hero": "PLAN 4A: pieces sent to a CLIENT SITE card and an INDIA card at once; Infosys's 2004 sentence on a RECREATION page",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 53,
+     "text": "By its own count, about two thirds of the work it charged clients for was done in India.",
+     "spoken": "By its own count, about two thirds of the work it charged clients for was done in India.",
+     "hero": "PLAN 4B: 68% OF BILLED PERSON-MONTHS IN INDIA · FY2004 (20-F)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 54,
+     "text": "And most clients were abroad: about 82% of revenue came from North America.",
+     "spoken": "And most clients were abroad: about eighty-two percent of revenue came from North America.",
+     "hero": "PLAN 4B: 82% OF REVENUE FROM NORTH AMERICA · FY1999 (20-F 1999)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 55,
+     "text": "In the year to March 1994, revenue was about $9.5 million.",
+     "spoken": "In the year to March nineteen ninety-four, revenue was about nine and a half million dollars.",
+     "hero": "PLAN 4C: revenue bars on one scale: FY1994 $9.5M (unaudited, restated)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 56,
+     "text": "Four years later, about $68 million.",
+     "spoken": "Four years later, about sixty-eight million dollars.",
+     "hero": "PLAN 4C: FY1998 $68M",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 57,
+     "text": "Over those four years, its IT professionals went from about 480 to about 2,200.",
+     "spoken": "Over those four years, its I T professionals went from about four hundred and eighty to about two thousand two hundred.",
+     "hero": "PLAN 4C: ABOUT 480 -> ABOUT 2,200 IT PROFESSIONALS (FY1994 -> FY1998) as dots (ONE DOT = ONE PERSON)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 58,
+     "text": "The year after, revenue reached about $121 million.",
+     "spoken": "The year after, revenue reached about a hundred and twenty-one million dollars.",
+     "hero": "PLAN 4C: FY1999 $121M",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 59,
+     "text": "Some of it was timing: Y2K work, fixing old computer systems before the new century.",
+     "spoken": "Some of it was timing: Y two K work, fixing old computer systems before the new century.",
+     "hero": "PLAN 4D: Y2K (YEAR 2000 CONVERSION WORK)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 60,
+     "text": "At one point, that was nearly a quarter of revenue.",
+     "spoken": "At one point, that was nearly a quarter of revenue.",
+     "hero": "PLAN 4D: 23.3% OF REVENUE · FY1998",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 61,
+     "text": "Two years later, about 6%. It helped, then it faded.",
+     "spoken": "Two years later, about six percent. It helped, then it faded.",
+     "hero": "PLAN 4D: 6.3% · FY2000: helped, then faded",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 62,
+     "text": "But the boldest idea was not about clients. It was about who owned the company.",
+     "spoken": "But the boldest idea was not about clients. It was about who owned the company.",
+     "hero": "PLAN 4F: NEXT: V · THE SHARE; the arrow out left",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_share",
+   "lines": [
+    {
+     "id": 63,
+     "text": "In 1994, Infosys started one of the first employee stock option plans in India.",
+     "spoken": "In nineteen ninety-four, Infosys started one of the first employee stock option plans in India.",
+     "hero": "PLAN 5A: 1994 · ONE OF THE FIRST EMPLOYEE STOCK OPTION PLANS IN INDIA (prospectus words)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 64,
+     "text": "Employees could buy shares at ₹100 each, well below the market price, vesting over five years.",
+     "spoken": "Employees could buy shares at a hundred rupees each, well below the market price, vesting over five years.",
+     "hero": "PLAN 5A: ₹100 A SHARE · FIVE-YEAR VESTING · BELOW THE MARKET PRICE",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 65,
+     "text": "The founders could not join it.",
+     "spoken": "The founders could not join it.",
+     "hero": "PLAN 5A: the seven paper figures outside the plan card: FOUNDERS NOT ELIGIBLE (1999 prospectus)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 66,
+     "text": "From fiscal 1995, it also reported under US accounting rules, one of the first Indian companies to do so.",
+     "spoken": "From fiscal nineteen ninety-five, it also reported under American accounting rules, one of the first Indian companies to do so.",
+     "hero": "PLAN 5B: US ACCOUNTING (US GAAP) FROM FISCAL 1995 · ONE OF THE FIRST (prospectus)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 67,
+     "text": "And from fiscal 1998, audited results every quarter.",
+     "spoken": "And from fiscal nineteen ninety-eight, audited results every quarter.",
+     "hero": "PLAN 5B: QUARTERLY AUDITED RESULTS FROM FISCAL 1998",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 68,
+     "text": "In March 1999, it listed on Nasdaq.",
+     "spoken": "In March nineteen ninety-nine, it listed on Nasdaq.",
+     "hero": "PLAN 5C: 11 MAR 1999 · NASDAQ · $34 PER ADS; P02 (a later photo)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 69,
+     "text": "The first India-registered company to be listed on a stock exchange in the United States.",
+     "spoken": "The first India-registered company to be listed on a stock exchange in the United States.",
+     "hero": "PLAN 5C: the 20-F's words on a RECREATION page (the voice reads them)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 70,
+     "text": "It raised about $70 million, and that month it never traded below its $34 offer price.",
+     "spoken": "It raised about seventy million dollars, and that month it never traded below its thirty-four dollar offer price.",
+     "hero": "PLAN 5C: $70.38M RAISED · MARCH 1999 LOW $37.375 > $34",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 71,
+     "text": "By April 2000, Infosys said it had around 270 dollar millionaires in its workforce.",
+     "spoken": "By April two thousand, Infosys said it had around two hundred and seventy dollar millionaires in its workforce.",
+     "hero": "PLAN 5D: OPEN QUESTION C answered: ≈ 270 DOLLAR-EQUIVALENT MILLIONAIRES · LETTER OF 11 APR 2000 (270 coral dots among 5,390)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 72,
+     "text": "Its letter to shareholders called the plan a huge success.",
+     "spoken": "Its letter to shareholders called the plan a huge success.",
+     "hero": "PLAN 5D: their letter's words 'a huge success' (RECREATION page, quote)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 73,
+     "text": "And people stayed: staff turnover that year was 9.2%.",
+     "spoken": "And people stayed: staff turnover that year was nine point two percent.",
+     "hero": "PLAN 5D: ATTRITION 9.2% · FY2000",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "By March 2001, 99 of every 100 employees had been offered stock options.",
+     "spoken": "By March two thousand one, ninety-nine of every hundred employees had been offered stock options.",
+     "hero": "PLAN 5E: 9,767 OF 9,831 EMPLOYEES OFFERED OPTIONS · MAR 2001: a 100-dot grid, 99 coral",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 75,
+     "text": "The founders on its board stayed out of all three plans, by their own choice.",
+     "spoken": "The founders on its board stayed out of all three plans, by their own choice.",
+     "hero": "PLAN 5E: the six founders outside the grid: VOLUNTARILY EXCLUDED THEMSELVES (AR 2001)",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 76,
+     "text": "In the year to March 2004, revenue passed $1 billion, 23 years after the start.",
+     "spoken": "In the year to March two thousand four, revenue passed one billion dollars, twenty-three years after the start.",
+     "hero": "PLAN 5F: FY2004 · $1,062.6M: PAST $1 BILLION · 23 YEARS",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 77,
+     "text": "Employees got a one-time incentive for it: about $23 million in all.",
+     "spoken": "Employees got a one-time incentive for it: about twenty-three million dollars in all.",
+     "hero": "PLAN 5F: A ONE-TIME INCENTIVE ≈ $23 MILLION FOR EMPLOYEES (20-F 2004)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 78,
+     "text": "More than twenty years on, here is where it stands.",
+     "spoken": "More than twenty years on, here is where it stands.",
+     "hero": "PLAN 5F: NEXT: VI · TODAY; the arrow out right",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_today",
+   "lines": [
+    {
+     "id": 79,
+     "text": "In August 2021, its market value passed $100 billion, the fourth Indian company to get there.",
+     "spoken": "In August twenty twenty-one, its market value passed one hundred billion dollars, the fourth Indian company to get there.",
+     "hero": "PLAN 6A: $100 BILLION · 24 AUG 2021 · THE 4TH INDIAN FIRM (BT)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 80,
+     "text": "In the year to March 2026, revenue was nearly ₹1.8 lakh crore, about $20.2 billion.",
+     "spoken": "In the year to March twenty twenty-six, revenue was nearly one point eight lakh crore rupees, about twenty point two billion dollars.",
+     "hero": "PLAN 6A: FY2025-26 · ₹1,78,650 CRORE · $20,158M (dated)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 81,
+     "text": "Profit was about ₹29,500 crore.",
+     "spoken": "Profit was about twenty-nine thousand five hundred crore rupees.",
+     "hero": "PLAN 6A: PROFIT ₹29,474 CRORE · FY2025-26",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "But growth has slowed: in October, it forecast just 1% to 2% for this financial year.",
+     "spoken": "But growth has slowed: in October, it forecast just one to two percent for this financial year.",
+     "hero": "PLAN 6B: GUIDANCE 1%-2% FOR FY2026-27 · QUARTER TO SEP 2026 · 23 OCT 2026",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 83,
+     "text": "By the close on 28 December 2026, its market value was about ₹4.4 lakh crore.",
+     "spoken": "By the close on December twenty-eighth, twenty twenty-six, its market value was about four point four lakh crore rupees.",
+     "hero": "PLAN 6B: ≈ ₹4.43 LAKH CRORE · AS OF 28 DEC 2026 · COMPUTED FROM THE NSE CLOSE AND THE SHARE COUNT",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 84,
+     "text": "In dollars, less than half that peak.",
+     "spoken": "In dollars, less than half that peak.",
+     "hero": "PLAN 6B: $100B (2021) vs ≈ $47.4B (28 DEC 2026) as two squares on one scale",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 85,
+     "text": "And those hundred shares from the first share sale?",
+     "spoken": "And those hundred shares from the first share sale?",
+     "hero": "PLAN 6C: OPEN QUESTION B: the flap opens",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "Through bonus shares and a split, they became 1,02,400 shares.",
+     "spoken": "Through bonus shares and a split, they became one lakh two thousand four hundred shares.",
+     "hero": "PLAN 6C: the share staircase 100 -> 1,02,400 (9 events, dated; FY1994 bonus SECOND-HAND)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 87,
+     "text": "At that close, about ₹11.2 crore, counting price alone.",
+     "spoken": "At that close, about eleven point two crore rupees, counting price alone.",
+     "hero": "PLAN 6C: ≈ ₹11.2 CRORE · PRICE ONLY · COMPUTED · NOMINAL",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 88,
+     "text": "But that is a survivor's story: most companies that listed that year did not do this.",
+     "spoken": "But that is a survivor's story: most companies that listed that year did not do this.",
+     "hero": "PLAN 6C: MOST COMPANIES THAT LISTED THAT YEAR DID NOT DO THIS",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 89,
+     "text": "And even this share fell about 35% between mid-January and late December 2026.",
+     "spoken": "And even this share fell about thirty-five percent between mid-January and late December twenty twenty-six.",
+     "hero": "PLAN 6C: ≈ 35% FALL · 16 JAN -> 28 DEC 2026; PAST RETURNS DO NOT PREDICT FUTURE RETURNS",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 90,
+     "text": "So what can anyone actually take from this?",
+     "spoken": "So what can anyone actually take from this?",
+     "hero": "PLAN 6D: 1C's two flaps open",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 91,
+     "text": "One: share ownership with the people who build the value.",
+     "spoken": "One: share ownership with the people who build the value.",
+     "hero": "PLAN 6D: lesson 1 card",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 92,
+     "text": "Two: patience. Twelve years to the share sale. Twenty-three to a billion dollars.",
+     "spoken": "Two: patience. Twelve years to the share sale. Twenty-three to a billion dollars.",
+     "hero": "PLAN 6D: lesson 2 card (12 YEARS · 23 YEARS)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 93,
+     "text": "Three: open books build trust.",
+     "spoken": "Three: open books build trust.",
+     "hero": "PLAN 6D: lesson 3 card",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 94,
+     "text": "Four: sell a skill to a bigger market.",
+     "spoken": "Four: sell a skill to a bigger market.",
+     "hero": "PLAN 6D: lesson 4 card",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 95,
+     "text": "What no one can copy is the timing: the reforms, Y2K, the internet boom.",
+     "spoken": "What no one can copy is the timing: the reforms, Y two K, the internet boom.",
+     "hero": "PLAN 6E: the limits: timing (THE REFORMS · Y2K · THE INTERNET BOOM)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 96,
+     "text": "And most start-ups from those years never became anything like this.",
+     "spoken": "And most start-ups from those years never became anything like this.",
+     "hero": "PLAN 6E: survivorship",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 97,
+     "text": "Past returns do not predict future returns.",
+     "spoken": "Past returns do not predict future returns.",
+     "hero": "PLAN 6E: PAST RETURNS... on screen; FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH INFOSYS; the turn onto U6",
+     "typed": "",
+     "gap_after": 3.6
+    },
+    {
+     "id": 98,
+     "text": "Ten thousand rupees from her savings, at the start.",
+     "spoken": "Ten thousand rupees from her savings, at the start.",
+     "hero": "PLAN FINALE: the lift-off to the whole fold-out; 1A's stopwatch and 1B's seven coral dots glint",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 99,
+     "text": "And a company that shared itself with the people who built it.",
+     "spoken": "And a company that shared itself with the people who built it.",
+     "hero": "PLAN FINALE: the chain at the end of the strip; the world 6-54 % across, the right 40 % empty (end screen)",
+     "typed": "",
+     "gap_after": 1.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NEW TOPIC, NO NEW RESEARCH: every fact, figure, date and quote comes from pipeline/specs/L035_infosys_research.py and pipeline/specs/L035_infosys_sources.md (researched 29 Dec 2026; READ = opened that day, READ* = short verbatim quotes via a page tool, SECOND = second-hand, COMPUTED = arithmetic there). Its docstring, constants, derived values and asserts are copied verbatim into facts.py (the MODEL BLOCK, research lines 181-677); every spoken and on-screen number is computed in facts.py's FILM BLOCK with an assert for the rounding the narrator says.",
+  "CARE (research CARE + brief): living people only through Infosys roles, dates and their own published words; no praise adjectives; no portraits (seven identical paper figures + names). No politics ('the 1991 economic reforms', 'the liberalisation that began then'). The Rs 10,000: from Sudha Murty's savings, her 2024 account; never a loan; never that it became the company (line 16: 'a start, not a fortune'). 1993 rescue: Business Today (2011) and Forbes India (2015) attributed separately (lines 41-44). The 100-share line (85-89) is computed, price only, survivorship, paired with the 2021->2026 fall. Every 'today' figure dated (FY2025-26; quarter to Sep 2026; 28 Dec 2026). Nasdaq wording as the 20-F (line 69). No advice; not affiliated with Infosys; no logos. The 2017 dispute is left out (the film never claims Infosys was flawless).",
+  "Lines 1-3 (hook): [BT-SUDHA-2024] Business Today, 15 Mar 2024: 'Murty gave Rs 10,000 to her husband from the Rs 10,250 she had'; https://www.businesstoday.in/latest/corporate/story/only-investment-i-have-done-is-rs-10000-sudha-murty-says-took-a-little-bit-of-risk-on-narayana-murthy-421600-2024-03-15 . [INF-FY26] Infosys results, 23 Apr 2026: FY2025-26 revenue Rs 1,78,650 crore (Ind-AS), $20,158M (IFRS). COMPUTED: 1,78,650 crore / (365 x 24 x 3600) = Rs 56,650 a second; Rs 10,000 / 56,650 = 0.1765 s -> 'under a fifth of a second', 0.18 s on screen (facts.seconds_per_seed, asserted 0.17-0.18). WHILE YOU WATCH = whole Rs 10,000 steps at that average (facts.watch_rs). [INF-20F] 20-F FY2026 (15 Jun 2026): 328,594 employees at 31 Mar 2026; 7 founders [INF-F1-1999]; 328,594 / 7 = 46,942 (asserted). The dot field: 640 x 514 cells, 366 left empty = 328,594 dots (TRUE_SCALE).",
+  "Line 4: [KW-2001] Knowledge at Wharton, 23 May 2001 (Murthy's talk of 20 May 2001): 'It took us a year to obtain a telephone connection, two years to get a license to import a computer'; https://knowledge.wharton.upenn.edu/article/infosys-murthy-sharing-a-simple-yet-powerful-vision/",
+  "Lines 6-9 (open loops): 1990 - 1981 = 9 ('nine years in'); the 1993 issue 'almost bombed' [BT-IPO-2011]; 'around 270 dollar-equivalent millionaires in our workforce' (letter to shareholders, 11 Apr 2000) [INF-AR2000]; founders 'not eligible' (1999 prospectus) and 'voluntarily excluded themselves from the 1994 Stock Offer Plan, the 1998 ... and the 1999 ... Plan' (AR 2000-01) [INF-AR2001].",
+  "Lines 10-11: [INF-20F] 'We were incorporated on July 2, 1981, in Pune, Maharashtra, India, as Infosys Consultants Private Limited'; founders as named in the 1999 prospectus [INF-F1-1999] (N. R. Narayana Murthy, Nandan M. Nilekani, N. S. Raghavan, S. Gopalakrishnan, K. Dinesh, S. D. Shibulal); Ashok Arora from later lists (SECOND; name only, 'seventh co-founder', no other claim). 2 Jul 1981 was a Thursday (not shown).",
+  "Lines 12-16: [BT-SUDHA-2024] her account: Rs 10,250 had, Rs 10,000 given; 'I took a little bit of risk.' and 'I assumed I will write off whether he succeeds or not' (line 15 paraphrases the second in the third person; screen: write-off? · HER WORDS, 2024). 10,000 / 10,250 = 97.6% (asserted); 41 squares of Rs 250 (40 = Rs 10,000; 1 = Rs 250 left, arithmetic). COMPUTED: 10,000 / 8.9065 (FRED EXINUS, Jul 1981 average) = $1,123 -> 'about eleven hundred dollars at the time' (LEFT_OUT: never Infosys's 'US$250', never 'loan').",
+  "Lines 18-23 (planned II): [INF-AR2000] Murthy's note 'Adieu, NSR' (11 Apr 2000): N. S. Raghavan 'was employee Number One'; 'the first ever chauffeur of an Infosys vehicle - a rented Vespa scooter - ferrying me ... across the streets of Bangalore during 1983!' (so 'by 1983 ... Bengaluru'); roles in the 1999 prospectus [INF-F1-1999]: Nilekani in the US 1981-87 on marketing; Dinesh US projects 1981-90; Shibulal US projects 1981-91 ('about a decade'). [CW-2006] Computerworld, 1 Aug 2006: 'We collected advances from our customers, and that is how we managed'.",
+  "Lines 24-28: [KW-2001] a year for a telephone connection, two years for a computer import licence, about 15 days for foreign currency (PARAPHRASE of the same sentence); 'Thus, the first ten years of our marathon seemed interminable and frustrating.'; 'Although we managed to keep our heads above water, we were floundering.'",
+  "Lines 29-33: [FI-1990-2009] Forbes India (Mitu Jayashankar), 5 Jun 2009: 'in 1990, when all the other founders wanted to sell out to an external investor for $1 million,' Murthy 'offered to buy them out even though he didn't have the money in his hand' (Forbes India's account, attributed in the voice); Business Standard 2011 agrees (SECOND). https://www.forbesindia.com/article/boardroom/what-will-infy-do-after-they-are-gone/1032/1",
+  "Lines 35-37: [KW-2001] 'The lifeboat that rescued Infosys arrived in 1991 with the advent of Indian economic reforms' (excerpt); [INF-20F] 'We have also benefited from the liberalization and deregulation of the Indian economy ... since 1991' (the voice names no government).",
+  "Lines 38-47: [INF-20F] IPO 'in February 1993', listed 'in June 1993'; [BT-IPO-2011] Business Today, 9 Jan 2011: 'The Rs 95 per share issue (Rs 10 plus a premium of Rs 85) almost bombed.'; 'Investors clearly perceived the premium too high for an obscure company.'; 'scraped through after investment banker Morgan Stanley picked up 13 per cent of the company's equity'; https://www.businesstoday.in/magazine/focus/story/year-1993-round-up-20966-2011-01-03 . [FI-ENAM-2015] Forbes India, 2 Feb 2015 (Nemish Shah's account): 'it was Enam that took Infosys public in 1993'; 'the issue was undersubscribed and his team and he had to convince a lot of people to invest'. COMPUTED: 95 / 30.0421 (FRED, Feb 1993) = $3.16 ('about three dollars'). [INF-F1-1999] 'approximately $4.4 million in gross aggregate proceeds' x 30.0421 = Rs 13.2 crore (COMPUTED; 'around thirteen crore'). 100 x 95 = Rs 9,500.",
+  "Line 48: [INF-F1-1999] HQ 'a 160,000 square foot building located on approximately five acres ... in Electronics City. The Company acquired the land from the State of Karnataka in 1993' (the voice: 'acquired land ... about five acres').",
+  "Lines 50-61: [INF-AR2000] 'Global Delivery Model'; [INF-20F-2004] 'we divide projects into components that we execute simultaneously at the client site and at our development centers in India and around the world'; 68.1% of billed person months in Indian centres in FY2004 ('about two thirds', FY2004 on screen); [INF-20F-1999] 82.0% of FY1999 revenue from North America; [INF-F1-1999] revenue FY1994 $9.534M (unaudited, restated) -> FY1998 $68.33M; IT professionals 'approximately 480 to approximately 2,200'; FY1999 $120.955M; Y2K 23.3% of FY1998 revenue -> 6.3% in FY2000 [INF-AR2000]. Years that would step back (FY1998, FY1999, FY2004) are on screen only.",
+  "Lines 63-67: [INF-F1-1999] 'In 1994, the Company established the ESOP, one of the first employee stock option plans in India'; purchase price 'Rs.100' per share, 'substantially below the market price', 'five-year vesting'; 'Founders of the Company are not eligible'; 'one of the first public Indian companies to adopt U.S. GAAP reporting in fiscal 1995 and quarterly audited Indian financial statements in fiscal 1998' (never 'the first').",
+  "Lines 68-70: [INF-20F] ADSs began trading on Nasdaq on 11 Mar 1999; [INF-20F-1999] 'the first India-registered company to be listed on a stock exchange in the United States' (spoken exactly); 2.07M ADSs, $70.38M ('about seventy million'); $34 per ADS [INF-F1-1999]; March 1999 low $37.375 > $34 ('never traded below its offer price that month').",
+  "Lines 71-75: [INF-AR2000] letter of 11 Apr 2000 (Nilekani and Murthy): 'Our stock offer plan, driven by a desire to share wealth with our highly driven workforce, was and continues to be a huge success - we have around 270 dollar-equivalent millionaires in our workforce today and our attrition rate, at 9.2% for fiscal 2000, ...'. [INF-AR2001] 9,767 of 9,831 employees offered options (99.3% -> '99 of every 100'); founders 'voluntarily excluded themselves' from the 1994, 1998 and 1999 plans ('all three plans'; 'the founders on its board' = 'the executive directors who are also founders').",
+  "Lines 76-78: [INF-20F-2004] revenue $1,062.6M in FY2004 (past $1 billion); 2004 - 1981 = 23 years (asserted); 'a one-time incentive payment to employees on the company achieving one billion dollars in revenues', provision of about $23.0M. 2026 - 2004 = 22 ('more than twenty years on').",
+  "Lines 79-84: [BT-100B-2021] Business Today, 24 Aug 2021: market cap $100 billion, the fourth Indian firm. [INF-FY26] FY2025-26 revenue Rs 1,78,650 crore = 1.79 lakh crore ('nearly one point eight'), $20,158M ('$20.2 billion'); profit Rs 29,474 crore ('about Rs 29,500 crore'). [INF-Q2FY27] 23 Oct 2026: FY27 guidance cut to 1%-2% (constant currency; 'this financial year' = FY2026-27, current at air). COMPUTED: 4,055,591,723 shares x Rs 1,093.30 (NSE close 28 Dec 2026) = Rs 4.43 lakh crore; / Rs 93.50 per $ (ECB cross, 28 Dec 2026) = $47.4B < half of $100B.",
+  "Lines 85-89: COMPUTED (facts.ipo_lot_today): 100 shares x 2 (FY1994 bonus, SECOND-HAND via Infosys FAQ, corroborated by BT 2011) x 2 (Oct 1997) x 2 (Mar 1999) x 2 (split, Feb 2000) x 4 (Jul 2004) x 2 (Jul 2006) x 2 (Dec 2014) x 2 (Jun 2015) x 2 (Sep 2018) = 1,02,400; x Rs 1,093.30 = Rs 11.2 crore, price only (no dividends, buybacks, taxes or costs), nominal. Survivorship: 'most 1993 IPOs did not do this' (CARE). Rs 1,689.80 (16 Jan 2026, BT 13 Feb 2026) -> Rs 1,093.30 (28 Dec 2026) = -35%.",
+  "Lines 90-99 (lessons and limits): the research STORY's lessons (share ownership; patience: 1993 - 1981 = 12, 2004 - 1981 = 23; open books; sell a skill to a bigger market) and limits (timing: the 1991 reforms, Y2K, the internet boom; survivorship; nominal; past returns). On screen in VI: PAST RETURNS DO NOT PREDICT FUTURE RETURNS · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH INFOSYS.",
+  "Chronology lint: after take 1 the years in `text` are 1983, 1987, 1990, 1991 | 1991, 1993, 1993 | 1994 | 1994, 1995, 1998, 1999, 2000, 2001, 2004 | 2021, 2026, 2026; years that would step back are on screen only.",
+  "Pronunciation test (scratchpad/L035/names/name_test.log, small.en + medium.en, beam 5): Infosys, Pune, Narayana Murthy, Nandan Nilekani, N. S. Raghavan, Gopalakrishnan, Dinesh, Ashok Arora, Bengaluru, Nasdaq, lakh, crore, rupees, ESOP all heard right; 'Murty' written 'Murti', 'Nilekani' 'Nilakani', 'Shibulal' 'Sibhulal / Sivulal', 'Electronics City' 'Electronic City' (accepted by sound). 'one lakh seventy-eight thousand six hundred and fifty crore rupees' voiced cleanly, but line 80 says 'nearly one point eight lakh crore rupees' (shorter) with the exact figure on screen. 'ESOP' is not spoken (the voice says 'employee stock option plans').",
+  "LEFT OUT (research LEFT_OUT and brief): 'US$250'; 'loan'; the tin / gold folklore; the Matunga / Jayanagar houses; head-counts at the 1990 meeting; 'Morgan Stanley Asset Management', 'bailed out'; the Rs 145 opening price; FY1993 revenue; aggregator IPO-lot values; India Today's crorepati counts; 'first Indian company on Nasdaq'; the 70-hour remark; the 2017 dispute; any market-cap rank after 13 Feb 2026; inflation-adjusted Rs."
+ ]
+}

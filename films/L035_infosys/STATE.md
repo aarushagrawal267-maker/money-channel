@@ -1,0 +1,544 @@
+# L035_infosys: build state (read this first, then LAYOUT.md)
+
+STATE: STAGE 1 DONE (29 Dec 2026)
+
+Long cinematic film, 1920x1080, **7:04.4 (424.383 s)**, 99 lines, **1,252 spoken words** (by `split()`; 1,290 counting
+hyphenated parts), 6 takes (= the 6 chapters; lines 98-99, the finale, are
+inside take 6). **"How Infosys Started With ₹10,000, and Who Got Rich"** (50 characters). Airs **Mon 25 Jan 2027, 23:30
+IST** (= 2027-01-25T18:00:00Z). A NEW topic, pillar **founder**, currency INR (lakh / crore), India audience first. Facts
+ONLY from the verified research of 29 Dec 2026 (`pipeline/specs/L035_infosys_research.py`,
+`pipeline/specs/L035_infosys_sources.md`): no new research. Related films (looks NOT reused; nothing re-explained): L032
+(Dhirubhai: its CARE habits, not its look), L034 (how shares, IPOs and demat work: not re-explained), 151 (Sensex), 098
+(Amul), 088 (Tata Nano), Shorts 054 / 107 (Murthy: their desk look and the 70-hour / "wrongly idealistic" lines NOT used).
+Built in 4 stages by separate agents: stage 1 (this) facts, script, voice, metadata, photos, the look, layout, scaffold
+and chapter 1; stage 2 chapters II-III; stage 3 chapters IV-V; stage 4 chapter VI, the finale, continuity, sound, the full
+render, thumbnail and pipeline files. Nothing is uploaded, scheduled, committed or pushed.
+
+## CARE RULES (every stage, every frame; from the research file's CARE section and the brief)
+
+- **Living people** (the seven founders, Sudha Murty, every executive): Infosys roles, dates and their OWN published words
+  only, attributed and dated. No praise adjectives ("visionary", "legend", "father of Indian IT"); nothing about
+  character, wealth or family beyond the record (Sudha Murty appears only through her own 2024 account of the ₹10,000;
+  "her husband" is in that account). **No portraits**: the founders are seven identical paper-doll figures (`items.Dolls`,
+  `items.Chain`) and their names. If a later stage uses a credited photo of a living person: never with a number or a mark
+  over the face.
+- **No politics**: later public roles of anyone named are not mentioned (only Infosys roles). 1991 is "the 1991 economic
+  reforms" / "the liberalisation that began then": no ministers, parties or governments credited; no government photos.
+- **The ₹10,000**: "Sudha Murty gave ₹10,000 from the ₹10,250 she had (her account, 2024)", from her savings; never "a
+  loan", never "a gift", never that the ₹10,000 itself became the company (line 16 says "a start, not a fortune"). The
+  "US$250" of Infosys's own page conflicts and is dropped (LEFT_OUT). "≈ $1,100 at the time" is COMPUTED (FRED, Jul 1981).
+- **The 1993 IPO**: two accounts, each attributed, NEVER merged: Business Today (9 Jan 2011): "almost bombed", "too high
+  for an obscure company", "scraped through after ... Morgan Stanley picked up 13 per cent" (lines 41-43); Forbes India (2
+  Feb 2015, Nemish Shah's account): undersubscribed, Enam (the bank that took it public) had to convince investors (line
+  44). The issue size is Infosys's own "$4.4 million" (1999 prospectus); ≈ ₹13.2 crore is COMPUTED (FRED, Feb 1993). The
+  ₹145 opening price is second-hand: not used.
+- **The 100 IPO shares -> ≈ ₹11.2 crore** (lines 85-89) is COMPUTED, price only (no dividends, buybacks, taxes or costs),
+  uses a second-hand 1994 bonus (Infosys FAQ, corroborated by BT 2011) and is SURVIVORSHIP: in the SAME station show the
+  fall from $100 billion (24 Aug 2021) to ≈ $47.4 billion (28 Dec 2026), the ≈ 35% fall of 2026, MOST COMPANIES THAT LISTED
+  THAT YEAR DID NOT DO THIS and PAST RETURNS DO NOT PREDICT FUTURE RETURNS. All ₹ multiples are NOMINAL (label NOT ADJUSTED
+  FOR INFLATION where a multiple is shown).
+- **No advice, no endorsement**: no advice to buy, sell or hold Infosys or any security; never "should have bought", no
+  price target, no view on the shares today. On screen: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · NOT AFFILIATED WITH
+  INFOSYS (`F.DISCLAIMER`; the legend card carries it; chapter VI and the finale must show it). Infosys, Nasdaq, NYSE,
+  Morgan Stanley, Business Today, Forbes India in PLAIN TYPE only; no logo drawn as artwork; credited photos showing
+  signage are fine.
+- **Nasdaq wording** exactly as the 20-F: "the first India-registered company to be listed on a stock exchange in the
+  United States" (line 69 speaks it; never "the first Indian company on Nasdaq"). **Governance wording**: "one of the
+  first" for US accounting (fiscal 1995) and quarterly audited results (fiscal 1998); never "the first", "the most
+  ethical", "clean".
+- **The 2017 dispute is LEFT OUT** (the film never claims Infosys was flawless; the 2021 -> 2026 fall carries "big
+  companies stumble too"). If a later stage adds it: one plain dated sentence from Infosys's notices (18 and 24 Aug 2017),
+  no names of who blamed whom, no pay figures, no commentary (it would need a re-voice: do not).
+- **No hero worship**: many hands (the founders, the employees, bankers, clients, the reforms, timing). The founders'
+  choice to stay out of the stock plans is a fact from the annual report, not sainthood.
+- **Units**: ₹ with lakh / crore first; US$ only where the research gives the figure or a conversion (with its rate and
+  date). "Employees" (3,28,594) vs "IT professionals" (about 480 in FY1994): label them. Offers are not hires.
+
+## Honesty rules (dates that will not go stale before air)
+
+- **"Today" figures are always dated**: the main ones are the FULL YEAR TO MARCH 2026 (FY2025-26: revenue ₹1,78,650 crore
+  / $20,158M, profit ₹29,474 crore, 3,28,594 employees: `F.FY26_LABEL`); the quarter to Sep 2026 only with QUARTER TO SEP
+  2026 (`F.SRC_Q2`); the market value only with AS OF 28 DEC 2026 · COMPUTED FROM THE NSE CLOSE AND THE SHARE COUNT
+  (`F.SRC_MCAP`). Never "latest", "now worth" or "today's market value" without the date, in the voice or on screen.
+  Infosys's Q3 FY2026-27 will probably be out before 25 Jan: every figure stays dated, so nothing goes stale. Line 82 says
+  "this financial year" (= FY2026-27, current at air).
+- 1A's WHILE YOU WATCH counter steps in whole ₹10,000 at the FY2025-26 average (`F.watch_rs`): every value it shows is n
+  x ₹10,000, never an in-between value; labelled AT THE FY2025-26 AVERAGE.
+- **Facts land at once** (`ctx.Land` with `spin_from` = "?" until the word; or `LitTxt` laid out pale / hidden): no
+  rolling fact number; a label that carries a figure is never readable before its word (`Flap` fronts stay hidden until
+  lit; `LitTxt(dim_rgb=PAPER)` is invisible until lit).
+- **Chronology lint** (make_beats reads any 4-digit 1000-2099 number in a line's `text` as a year): after take 1 the years
+  in `text` are 1983, 1987, 1990, 1991 | 1991, 1993, 1993 | 1994 | 1994, 1995, 1998, 1999, 2000, 2001, 2004 | 2021, 2026,
+  2026. Years that would step back are ON SCREEN ONLY (FY1998 / FY1999 / FY2004 in IV; the 1993 issue and the 1999 campus
+  in VI); never put such a year in `text`.
+- Quotes only exactly as facts.py gives them (`SUDHA_QUOTES`, `MURTHY_TEN_YEARS`, `MURTHY_LIFEBOAT_EXCERPT`,
+  `MURTHY_ADVANCES`, `SHARE_WEALTH_QUOTE`, `FIRST_US_LISTING_WORDS`, `GDM_IN_ITS_WORDS`, `FOUNDERS_EXCLUDED_WORDS`); a
+  phrase the voice reads is not also typed as a label (rule 5), except on a printed RECREATION page (the page is the
+  document) and name bars (1E's name tags).
+
+## The look (details in LAYOUT.md)
+
+**THE FOLD-OUT.** The story printed and paper-engineered on ONE long CONCERTINA of warm cream cotton card lying unfolded on
+graphite-blue WOOL FELT under a warm lamp, seen from straight above: six long rows (one per chapter; rows go DOWN; odd rows
+run right, even rows left) turned down at the row ends by diagonal folds; a mountain / valley crease every 5400 px, each
+panel tilting a little in the light; each STATION is one PANEL (a hairline printed frame, its code printed small at the top
+left); J / U title panels at the row ends (a printed double rule: J = numeral, title, sub, the numeral re-inked coral as
+the chapter starts; U = the payoff printed as the chapter ends). Stations are built from **PAPER OBJECTS THAT MOVE AND
+CHANGE** (a stopwatch dial with a split-pin hand, a true-scale dot field, a cut-paper telephone with a pull-out month strip,
+lift-the-flaps, paper-doll figures, a perforated sheet that tears): cards only for labels and sources. **THE CHAIN** (the
+courier, `items.Chain`) is seven paper-doll figures holding hands (the founding team; identical, never portraits) that walks
+from panel to panel and round the folds with a coral YEAR tag (1981 so far). ONE accent **CORAL** (a gulmohar flame red);
+the unit **ONE DOT = ONE PERSON** (1B: 3,28,594 dots in seven blocks of 46,942, a coral founder dot over each block); type
+IBM Plex Sans Condensed + Eczar + Gelasio + IBM Plex Mono + Caveat (all OFL, all with ₹). New for the channel (no film used a
+concertina, paper engineering, felt, a dot field of people, paper-doll figures or this coral; not a desk (Short 107), not a
+green-bar printout (Short 140), not a wall, not a map, not a cut-away).
+
+## Done (stage 1, 29 Dec 2026)
+
+- `facts.py`: a header (the care rules, the honesty notes, the chronology), the research file's docstring VERBATIM (every
+  source tag [INF-F1-1999] [INF-20F-1999] [INF-AR2000] [INF-AR2001] [INF-20F-2004] [INF-20F-2007/2016/2019] [INF-20F]
+  [INF-FY26] [INF-Q2FY27] [INF-2017] [CNBC-2017] [BT-SUDHA-2024] [BS-SUDHA-2024] [CW-2006] [KW-2001] [FI-1990-2009]
+  [BT-IPO-2011] [FI-ENAM-2015] [BT-ESOP-2024] [BT-100B-2021] [BT-TOP10-2026] [NSE-BHAV] [BS-QUOTE-DEC26] [ECB] [FRED]
+  [INF-FAQ] [INF-HIST] [COMMONS] [SECOND-OTHER]), then **lines 181-677 of `pipeline/specs/L035_infosys_research.py` copied
+  VERBATIM between the ==== markers: THE MODEL BLOCK** (the dated conversions, the start, the IPO and SHARE_EVENTS with
+  `ipo_lot_today()`, the model, sharing and disclosure, the hard moments, today, the derived values, TRUE_SCALE, every
+  assert, TITLE_IDEA / TITLE_ALTERNATES, LATEST, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS; checked equal line by line by
+  `assemble_facts35.py`). Below it the stage-1 **FILM BLOCK** (all asserted): formatters `grp()` / `inr()` (Indian grouping:
+  ₹3,28,594) and `usd()`; dated source labels (`SRC_*`, `NOMINAL`, `COMPUTED`, `RECREATION`, `ILLUSTRATION`, `NOT_ADVICE`,
+  `NOT_AFFILIATED`, `DISCLAIMER`, `PAST_RETURNS`, `FY26_LABEL`); the unit (`UNIT_DOT`, `DOT_GROUPS` 7, `DOT_G_N` 46,942,
+  `DOT_G_COLS` 91 x `DOT_G_ROWS` 516, 14 empty per block); every on-screen string of chapter 1 (`SEED_S`, `HOOK_*`, `SECS_S`
+  0.18 s, `PER_SEC_S` ₹56,650, `FY26_REV_CR_S`, `watch_rs()`, `EMP26_S`, `PER_FOUNDER_S`, `PHONE_*`, `COPY_CARDS`,
+  `LOOP_A/B/C`, `MILLIONAIRES_S`, `FOUNDERS_OUT_S`, `ROUTE`, `REG_*`, `NAMES`, `NAMES_NOTE`, `HAD_S`, `GAVE_S`, `SQ_N` 41 /
+  `SQ_GAVE` 40 / `SQUARE_RS` 250, `LEFT_S`, `SHARE_S` 97.6%, `UNIT_SQ`, `USD81_S` ≈ $1,100, `NEXT_I`); the voice's figures
+  for chapters II-VI asserted now, so later stages only lay them out (`ISSUE_S` ₹95, `PAR_S` / `PREM_S`, `ISSUE_USD` 3,
+  `MS_PCT_S` 13%, `IPO_USD_S` / `IPO_RS_S` ≈ ₹13.2 CRORE, `LOT_COST_S` ₹9,500, `LAND_ACRES` 5, `OFFSHORE_S` 68%, `NA99_S`
+  82%, `REV94_S` / `REV98_S` / `REV99_S`, `Y2K_PEAK_S` 23.3% / `Y2K_FY00_S` 6.3%, `ESOP_PRICE_S` ₹100, `NASDAQ_PRICE_S` $34
+  / `NASDAQ_RAISED_S`, `ATTRITION_S` 9.2%, `OPTIONS_S` 9,767 OF 9,831, `BONUS_S` ≈ $23 MILLION, `MCAP21_S`, `FY26_REV_LK_S`
+  ≈ ₹1.79 LAKH CRORE, `FY26_USD_S`, `PROFIT_S`, `GUIDE_S`, `MCAP26_S` ≈ ₹4.43 LAKH CRORE / `MCAP26_USD_S` ≈ $47.4 BILLION,
+  `LOT_SHARES_S` 1,02,400 / `LOT_VALUE_S` ≈ ₹11.2 CRORE, `DROP26_S` ≈ 35%, `LESSONS`, `LIMITS` (drafts: stage 4 re-words any
+  that repeat 3+ spoken words)); `CHAPTERS` (the J panels), `PAYOFF` (the U panels), `LEGEND`.
+  `python3 films/L035_infosys/facts.py` re-runs every assert. (The FILM BLOCK's source is
+  `scratchpad/L035/facts/film_block.py`; later stages add their blocks directly at the END of facts.py, above the
+  "later stages" line, and never re-run the assembler. Scan for names already bound before adding one.)
+- `script.json`: 99 lines in 6 takes (= the 6 chapters; lines 98-99 are the finale, inside take 6), `text` / `spoken` /
+  `hero` / `typed` / `gap_after`, and 24 `fact_notes` (no new research, care, a source note per line group with tag, date
+  and URL, the arithmetic, the chronology, left out, the pronunciation test). Lint: **0 warnings**; `beats.md` timed.
+  Written by `make_script35.py` (text / spoken / gap; do NOT re-run), hero / typed by `heroes35.py` (lines 1-17 = what
+  chapter 1 builds, 18-99 = stage 1's PLAN marked "PLAN": refine them), fact_notes by `notes35.py`.
+  **Story** (time only moves forward after the hook; each chapter ends on a hand-off): THE HOOK (1-9: ₹10,000 from Sudha
+  Murty's savings in 1981 vs ₹10,000 of revenue in under a fifth of a second in the year to March 2026; seven founders vs
+  3,28,594 employees; "How did a company that waited a year for a telephone line get this big?"; "what can an ordinary
+  person honestly copy?"; **OPEN LOOP A**: "Nine years in, the founders nearly sold the whole thing. For how much?" -> II
+  (29-33); **OPEN LOOP B**: "Its first share sale almost bombed. So what happened to someone who bought a hundred shares?"
+  -> VI (85-89); **OPEN LOOP C**: "by 2000, about 270 of its employees were dollar millionaires. The founders had kept
+  themselves out of the plan that did it." -> V (71-75)) · I THE START (10-17: registered in Pune on 2 July 1981 as Infosys
+  Consultants Private Limited; the seven founders named; her ₹10,250, ₹10,000 given to her husband to start the company; "I
+  took a little bit of risk" (2024); she assumed she would write it off; about $1,100 at the time: a start, not a fortune;
+  "What came next was years of waiting.") · II THE WAIT (18-34: by 1983 in Bengaluru; N. S. Raghavan employee Number One and
+  the first chauffeur of an Infosys vehicle, a rented Vespa scooter (Murthy's words); three founders in the US (Nilekani
+  marketing to 1987; Dinesh, Shibulal projects about a decade); advances from customers; a year for a telephone, two years
+  for a computer licence, about fifteen days for foreign currency; "interminable and frustrating"; "floundering"; 1990, an
+  outside investor, $1 million; Forbes India: the others wanted to sell, Murthy offered to buy them out without the money;
+  they did not sell; "A year later, the rules changed.") · III THE ISSUE (35-49: the 1991 reforms, "the lifeboat"; Infosys's
+  filings still say it benefited from liberalisation; Feb 1993 at ₹95 (₹10 + ₹85), about $3 a share; BT: almost bombed,
+  premium too high for an obscure company, scraped through after Morgan Stanley picked up 13%; Forbes India: undersubscribed,
+  the bank had to convince investors; about $4.4 million, around ₹13 crore; trading from June 1993; 100 shares cost ₹9,500
+  ("Keep them in mind"); about five acres in Electronics City; "What it built there was a way of working.") · IV THE MODEL
+  (50-62: the Global Delivery Model; split the project, some at the client's site, most in India at the same time; about
+  two thirds of the work it charged clients for done in India; 82% from North America; $9.5M (FY1994) -> $68M -> $121M; about
+  480 -> 2,200 IT professionals; Y2K timing: nearly a quarter of revenue, then about 6%: it helped, then faded; "the boldest
+  idea ... was about who owned the company") · V THE SHARE (63-78: 1994, one of the first employee stock option plans in
+  India; ₹100, below the market, five-year vesting; founders could not join; US accounting from fiscal 1995 and quarterly
+  audits from fiscal 1998, one of the first; Nasdaq, March 1999, the 20-F's words; about $70M, never below the $34 offer that
+  month; around 270 dollar millionaires by April 2000, "a huge success", turnover 9.2%; 99 of every 100 offered options by
+  March 2001; the founders on the board stayed out of all three plans; $1 billion in the year to March 2004, 23 years after
+  the start; a one-time incentive of about $23 million for employees; "here is where it stands") · VI TODAY (79-97: $100
+  billion in Aug 2021, the fourth Indian company; FY2025-26 nearly ₹1.8 lakh crore / $20.2 billion; profit about ₹29,500
+  crore; growth slowed: 1-2% forecast for this financial year (Oct); 28 Dec 2026 market value about ₹4.4 lakh crore, less than
+  half that peak in dollars; the hundred shares -> 1,02,400 shares, about ₹11.2 crore, price alone; a survivor's story; this
+  share fell about 35% in 2026; four lessons (share ownership; patience 12 / 23 years; open books build trust; sell a skill
+  to a bigger market); the limits (timing: the reforms, Y2K, the internet boom; most start-ups never became anything like
+  this); "Past returns do not predict future returns.") · FINALE (98-99: "Ten thousand rupees from her savings, at the start.
+  And a company that shared itself with the people who built it.").
+  Cut from the researcher's STORY: the 2017 dispute, the campus 1999 -> 2026 multiple and the applicants in the voice (screen
+  only if wanted), the IPO money vs market value multiple, the Data Basics client, the Matunga / Jayanagar houses, India
+  Today's crorepati counts.
+- **Voice: Chatterbox** (see "The voice" below: built, checked, the doubtful lines re-voiced, FROZEN).
+- `meta.json`: title **How Infosys Started With ₹10,000, and Who Got Rich** (50 characters; chosen over the researcher's
+  "How Infosys Was Built From ₹10,000, and Who Got Rich" because "built from ₹10,000" reads as if the ₹10,000 became the
+  company (the brief's warning); "started with" is true (her account), keeps the searchable phrase first ("how infosys
+  started"), and "Who Got Rich" is paid off by the stock options (≈ 270 staff dollar millionaires by Apr 2000, founders
+  outside the plans) and the computed 100-share line, both with their care labels), description **2,448 bytes before photo
+  credits and chapters** (summary with search phrases; notes: every today figure dated, computed figures and their rates,
+  the 100-share caveats, nominal ₹, the two IPO accounts, quotes and drawings; 4 short sources with dates; "Past returns do
+  not predict future returns ..."; "For education only. Not financial advice. Not affiliated with Infosys."; 5 hashtags); as
+  `pipeline/upload.py` `build_body` builds it with the 4 photos and the 17 chapters: **3,995 bytes** (limit 5,000). Tags (16),
+  localizations es / pt / hi / id / de / fr (titles 49-59 characters; Hindi in Devanagari with Infosys / Sudha Murty / Nasdaq
+  / IPO in Latin script), `sources` (7, with URLs), `disclaimer`, `care`, a thumbnail block (the real thumbnail is the hook
+  frame: `thumb_t` = E(2) − 0.2; stage 4 decides and LOOKS at the png: the dial's hand turns, pick a frame where it does not
+  cross a label), `pillar` **founder**, `currency` INR, `airs`, YouTube chapters as `{"title", "line"}` (17, the first at
+  line 1, the shortest 11 s), `end_screen` {start L(98) − 0.4, end + 16.0, after line 97}. Generator: `make_meta35.py`
+  (re-run after any timing change: it also measures the description).
+- `photos.json` + `assets/`: 4 credited photos REUSED from `assets/photos/` (graded `natural`; none used in chapter 1):
+  **P01** a glass pyramid on an Infosys campus, Bengaluru (Rajeev Rajagopalan, CC BY 2.0; the Flickr page's tags are
+  "bangalore, infosys", taken 10 Feb 2013; it does NOT name Electronics City, so caption it only INFOSYS, BENGALURU · 2013;
+  planned VI), **P02** the Nasdaq MarketSite wall, New York (bfishadow, CC BY 2.0; a later photo, not 1999; planned V),
+  **P03** the NYSE facade, Wall Street (wwward0, CC BY 2.0; optional VI: NYSE since 12 Dec 2012), **P04** the BSE tower,
+  Mumbai (Niyantha, CC BY 2.0; optional, true caption only: never as the place of the 1993 issue). **No new photos**: one
+  Commons API request worked (the metadata of "Infosys Mysore Campus.jpg": L'Astorina, CC BY 4.0, 25 Jul 2016, "Library
+  Building at Infosys campus in Mysore"), then the API and upload.wikimedia.org answered 429 (29 Dec 2026 ~14:50 UTC);
+  nothing downloaded into the repo. Leads for a later stage (one try, no loops): that Mysore library photo (label
+  MYSURU), Infosys HQ entrance 2005 (CC BY-SA 3.0), an IBM PC 5150 (CC BY-SA 3.0, "a personal computer of 1981", never
+  Infosys's). Recreations R0 (the world, the chain), R1 (chapter I's paper objects). `credits.md` is a draft.
+- `LAYOUT.md`: the world, the accent, the unit, the type, the geometry (the dock!), the stations per chapter (a plan for
+  II-VI with the open loops, the callbacks and where each photo goes), the turns, the finale and the end screen.
+- `scene.py` (the scaffold: the look, the board (`items.FoldBoard`), the caption mask (`BoardBand`, top 0.80), the U-panel
+  payoffs (`PaintMark` + `Flash`), the J numerals (`NumeralLit`), the turns (the camera swings toward the fold on the way
+  down, so no frame is empty felt), the chain (`items.Chain`, built LAST from every chapter's `ctx.hop()` and the turns'
+  path along the card's top margin), placeholders, the placeholder finale with the end-screen composition), `items.py`
+  (this film's items; the docstring lists them; the generic marks copied from L034 and recoloured), `probe_ch.py` (contact
+  sheet per chapter; `L035_PROJECT=<dir>` probes a scratch copy), `fonts/` (LICENSES.txt), `credits.md` (draft).
+- **Chapter 1 complete**: `chapters/ch01.py`, lines 1-17. See below.
+
+### What chapter 1 contains (`chapters/ch01.py`, row 1, running RIGHT, stations 1A..1F at x = 0 ... 27,000)
+
+- **A (lines 1-2), frame 0** (zoom 0.885 easing to 0.905): left 1981 · **₹10,000** (coral, Eczar 330) · SUDHA MURTY · HER
+  SAVINGS · HER OWN ACCOUNT, 2024 · BUSINESS TODAY · 15 MAR 2024; centre a paper STOPWATCH DIAL (r 560: ONE SECOND round the
+  face, tenths, the FY2025-26 average 0.1765 s as a coral wedge, a card hand on a brass split pin turning once a second);
+  right FY2025-26 · ₹10,000 OF REVENUE, / ON AVERAGE, EVERY · **0.18 s** (coral) · ₹1,78,650 CRORE A YEAR · = ₹56,650 A
+  SECOND · NOMINAL ₹ · INFOSYS · 23 APR 2026; under the dial WHILE YOU WATCH · AT THE FY2025-26 AVERAGE and the counter
+  (₹0 at t = 0, stepping ₹10,000 every 0.1765 s). Everything is on screen at t = 0; the wedge pings on "fifth".
+- **B (line 3)** ONE DOT = ONE PERSON at TRUE SCALE: seven printed blocks of 46,942 dots (91 x 516, the last row cut short;
+  3,28,594 in all), a coral founder dot over each block, ringed (on "Seven"), a magnifier callout on the first; left **7**
+  FOUNDERS · 1981 (on "Seven"), **3,28,594** (lands on "Three"), EMPLOYEES · 31 MAR 2026, ≈ 46,942 FOR EVERY FOUNDER (on
+  "March"), INFOSYS 20-F · FILED 15 JUN 2026, the coral tag ONE DOT = ONE PERSON. The camera pushes in to zoom 6 on the first
+  two blocks' tops after "Three" (the grey resolves into dots, the founder dots in their rings) and pulls back on "March".
+- **C (lines 4-5)** A TELEPHONE CONNECTION: a cut-paper rotary telephone (silent), a strip of 12 month tabs (J F M ... D)
+  pulled out from under it on "year", bracketed **≈ 1 YEAR** (coral), IN N. R. NARAYANA MURTHY'S WORDS · WHARTON TALK · 20
+  MAY 2001; right two lift-the-flaps YOU CAN COPY / YOU CAN'T COPY (lit on "copy"; closed: OPENS AT STOP VI).
+- **D (lines 6-9)** THREE OPEN QUESTIONS (lift-the-flaps laid out pale, fronts hidden until lit, flaps closed): A 1990 · AN
+  OFFER TO SELL THE COMPANY / PRICE: $ ? / OPENS AT STOP II (on "how"); B 1993 · THE FIRST PUBLIC ISSUE / 100 SHARES: ₹ ? /
+  OPENS AT STOP VI (on "hundred"); C BY APRIL 2000 · THE STAFF / ≈ 270 DOLLAR MILLIONAIRES / OPENS AT STOP V (on
+  "seventy"); FOUNDERS: OUTSIDE THE PLAN (coral, on "out"); right THE ROUTE · SIX STOPS (I THE START ... VI TODAY) with coral
+  rings A, B, C beside II, VI, V. **Stages 2-4 open these flaps when they answer** (draw the same `Flap` small in the answering
+  station with `open_t=` and `under=[(text, size, font, rgb)]`; ring the letter as 1D does).
+- **E (lines 10-11)** a printed card INCORPORATED · 20-F: **2 JUL** (on "registered"), **1981** (coral, on "nineteen"),
+  PUNE (on "Pune"), INFOSYS CONSULTANTS / PVT. LTD. (on "Consultants"); seven identical paper-doll figures holding hands
+  (H 540), each lit (a coral dot) with its name tag on its name (NARAYANA MURTHY · NANDAN NILEKANI · N. S. RAGHAVAN · S.
+  GOPALAKRISHNAN · K. DINESH · S. D. SHIBULAL · ASHOK ARORA), SIX NAMES AS IN THE 1999 PROSPECTUS · ASHOK ARORA AS IN LATER
+  LISTS; **THE CHAIN** (the courier) appears on the dock at E(11) + 0.05 with a coral 1981 tag (a ping).
+- **F (lines 12-17)** SHE HAD **₹10,250** (lands on "two hundred") · SUDHA MURTY'S OWN ACCOUNT · BUSINESS TODAY · 15 MAR
+  2024; the coral tag ONE SQUARE = ₹250; a perforated sheet of 41 squares of card (rows of 8, the last row cut short); on
+  "ten" 40 squares turn coral, on "start" they come away as ONE piece and slide right (**₹10,000** lands; 97.6% OF IT,
+  GIVEN), one square stays (₹250 LEFT); her quote is spoken, not typed: a coral quotation mark and SUDHA MURTY · INDIA TODAY
+  CONCLAVE · 15 MAR 2024 · VIA BUSINESS TODAY (on "risk"); write-off? pencilled in coral · HER WORDS, 2024 (on "write");
+  **≈ $1,100** (on "eleven") · AT ₹8.91 PER $ · JUL 1981 AVERAGE · FRED · COMPUTED; NEXT: II · THE WAIT (on "waiting"); the
+  coral arrow out RIGHT along the card at E(17) − 0.05; the panel sinks back (Veil 0.30). Last key E(17) − 0.15.
+- Then scene.py's turn: the payoff is printed onto U1 at E(17) + 0.30 (STOP I · THE START / SEVEN FOUNDERS · ₹10,000 OF HER
+  ₹10,250 / THEN, THE WAITING, the last line in coral Eczar), held, the camera swings toward the fold and down to J2 (II ·
+  THE WAIT · 1981–1990 · A YEAR FOR A PHONE), whose numeral is re-inked coral at L(18) − 0.30; the chain walks the same way;
+  chapter 2 lands on 2A (a placeholder until stage 2).
+
+### Checked (stage 1; final code, final timing, words.json)
+
+See "Checked" at the end of the voice section below for the files; in short: `out/contact_ch01.jpg` (frame 0, a still per
+line and the push-in), `out/strips_ch01.jpg` (A->B, B's push-in, B->C, C->D, D->E, E->F, F->U1->J2->2A: 8 frames each),
+1080p sheets of every station (`scratchpad/L035/s_*.jpg`), the 720p draft with voice **`out/draft_ch01.mp4`** and frames
+pulled from it (`out/draft_ch01_frames.jpg`). `checks35.py films/L035_infosys 0 81.5 0.2`: **0 findings** (no text closer
+than 5 % to a side or 7 % to the top in a hold, nothing readable under the 74 % line, no text under 20 px caps at 1080p, no
+overlaps); `make_beats.py` 0 warnings; `rule435.py films/L035_infosys 1 17`: only the name tags of line 11 (N. S. RAGHAVAN,
+S. D. SHIBULAL: name bars, accepted). Fixed after the passes: the dot field's moire (now a flat printed tone until the dots
+resolve) and its tile seams (`_tile_periodic`, one layer); one big grey field became seven founder blocks (the 46,942 people per
+founder made visible, a coral dot over each); the callout disc was cut by the frame top; "→" printed as "¤" in Eczar
+(colons now); FROM SUDHA MURTY'S SAVINGS repeated the voice (now SUDHA MURTY · HER SAVINGS); ₹1,78,650 CRORE IN THE YEAR
+repeated "in the year" (now A YEAR); 1C's copy flaps ran off the frame (narrower, shorter titles YOU CAN COPY / YOU CAN'T
+COPY); the month tabs ran together (single letters); 1D's FOUNDERS line sat under the 74 % line; the flap footers (mono) and
+1E's name tags were under 20 px caps; 1E's source note overlapped a name tag; 1F was rebuilt (a 41-square strip became an
+8-wide sheet whose 40 squares slide away as one piece; its quote source overlapped the ₹10,000 line); the turn showed bare
+felt on the way down (the camera now swings toward the fold).
+
+## Unsure (stage 1)
+
+- **The look**: THE FOLD-OUT (a paper concertina on felt) is new for the channel and carries the film's idea (a blank strip
+  with seven figures, opened out panel by panel; "open books"). It is light (cream) where L032-L034 were darker; the lamp
+  pool and the felt keep the turns and the far views dark. The owner may want to look at frame 0, 1B's push-in and a turn.
+- **Coral** as the one accent reads well on cream and on felt; it is close to L029's vermilion in hue (a different world).
+  It is never used as a loss / gain colour.
+- **1B's seven blocks** split the 3,28,594 employees into 7 x 46,942 (the research's TRUE_SCALE suggestion, "46,942 dots
+  behind each founder"): it is arithmetic, labelled ≈ 46,942 FOR EVERY FOUNDER, not a claim that each founder manages them.
+  At the station zoom the blocks are a flat printed tone (one dot is 1.3 px at 1080p); the push-in shows the dots for about
+  1.5 s (line 3 is 5.5 s long).
+- **1F's tear** (40 squares come away "to start the company") is an illustration of 40 x ₹250 = ₹10,000; ₹250 LEFT is
+  arithmetic, not a claim from her account.
+- **Ashok Arora** is named (voice and a tag) as the research allows ("seventh co-founder", SECOND, name only), with SIX NAMES
+  AS IN THE 1999 PROSPECTUS · ASHOK ARORA AS IN LATER LISTS on screen.
+- **WHILE YOU WATCH**: a counter of FY2025-26 average revenue since the video began is a vivid hook but a running number;
+  it never shows an in-between value (whole ₹10,000 steps) and is labelled AT THE FY2025-26 AVERAGE. Stage 4 may echo it in
+  the finale (e.g. "≈ ₹2.4 crore while you watched", computed from the film's length) or leave it.
+- Photos: none in chapter 1 (the brief allows 3-6 in the film); 4 reused credited photos are planned for III-VI; no new
+  photo (Commons 429).
+- Length 7:04 (target 7-9 min) and about 1,250 spoken words (target about 1,250-1,450): at the low end of both.
+- `thumb_t` (E(2) − 0.2) is proposed; stage 4 decides on the render.
+- 1B's dots need resolution: in the 640-px strips the zoom-6 push shows a grey tone; in the 720p draft and at 1080p the dots
+  are clear (`out/draft_ch01_frames.jpg` at 14.4 s, `scratchpad/L035/s_1b2.jpg`). Judge dot frames at 720p or more.
+- `pipeline/briefs/looks_used.txt` was NOT edited (pipeline is read-only for film stages): add "THE FOLD-OUT: a cream
+  cotton-card concertina on graphite felt from above, paper engineering, paper-doll founders, coral, one dot = one person
+  (L035)" when the film ships.
+
+## The voice (Chatterbox; built, checked, FROZEN)
+
+- **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **10.091 s**
+  (`meta.json`; set by `set_tail35.py` so the end screen is exactly the last 16.0 s from L(98) − 0.4 = 408.382 s), one take
+  per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses), chapter pauses **2.8 s**
+  (`gap_after` of lines 17, 34, 49, 62, 78), line 97's `gap_after` **3.6 s** (the finale's lift-off), breathing gaps
+  0.25-1.3 s. Total **424.383 s (7:04.4)**.
+- How it was built (all logged): the pronunciation test first (`name_test35.py`, `scratchpad/L035/names.txt`,
+  `scratchpad/L035/names/name_test.log`, small.en + medium.en, beam 5): Infosys, Pune, Narayana Murthy, Nandan Nilekani,
+  N. S. Raghavan, Gopalakrishnan, K. Dinesh, Ashok Arora, Bengaluru, Nasdaq, lakh, crore, rupees and ESOP all heard right;
+  Murty -> "Murti", Nilekani -> "Nilakani", Shibulal -> "Sibhulal / Sivulal", Electronics City -> "Electronic City"
+  (accepted by sound); "one lakh seventy-eight thousand six hundred and fifty crore rupees" voiced cleanly, but line 80
+  says "nearly one point eight lakh crore rupees" (shorter; the exact figure on screen); "ESOP" is never spoken. Then
+  `tools/film_build.sh films/L035_infosys voice` voiced all 99 lines in one run (14:46-15:28 UTC, `audio/chatterbox.log`,
+  build log `scratchpad/L035/voice_build.log`): small.en, 8 lines below 0.9, each a name or a spelling (1 "Murti Savings",
+  10 "Puna", 11 "Nanda Nilakani", 12 "Sudha Mirdi", 22 "Nila Khani", 25 "license", 57 "IT", 96 "startups"); split_takes
+  flagged **0** lines. Then `set_tail35.py`, `KEEP_TAKES=1 ... voice`, `word_times.py`, and **medium.en, beam 5, on ALL 99
+  lines** (`audio/voice_check_medium.json`, `scratchpad/L035/medium.log`).
+- **Fixed after the medium check** (`splice35.py`, L034's single-line method: the line re-voiced alone with the same
+  settings, checked by small.en and medium.en, spliced into its take between its pauses; the first takes are in
+  `scratchpad/L035/takes_v1/`; log `scratchpad/L035/splices.log`): **44** "Forbes India's" was heard "Ford's India's" by
+  BOTH models (re-voiced: both exact); **53** "the work it billed" was heard "built" by both (RE-WORDED to "the work it
+  charged clients for" and re-voiced: both exact; `make_script35.py` holds the new text); **69** the 20-F's
+  "India-registered" was heard "India-register" by both (re-voiced: both exact); **11** "Nandan" was heard "Nanda" by both
+  (re-voiced with `REQUIRE=nandan`, attempt 1 kept: medium.en "Narayana Murthy, Nandan Nilakani, N. S. Raghavan, S.
+  Gopalakrishnan, K. Dinesh, S. D. Sibalal, and Ashok Arora", 0.89; `scratchpad/L035/splice11.log`); and the split had put
+  line 93's "Three:" at the end of line 92 (the colon pause after "Three" taken for the boundary): `audio/overrides.json`
+  {"cut_before": {"93": 67.30}} (found from T06's silences), re-split with `KEEP_TAKES=1`, medium.en then exact on 92 and 93.
+  After every fix: `KEEP_TAKES=1 ... voice`, `set_tail35.py`, `word_times.py` (1,252 words, 67 pauses inside lines).
+- **Accepted by sound** (the remaining medium.en differences): names written back by an English model (1 / 12 "Murti", 11
+  / 22 "Nilakani", 11 / 22 "Sibalal / Shibuulal", 22 "Kay Dinesh" for "K. Dinesh", 48 "Electronic City"), spellings (25
+  "license", 37 "liberalization", 57 "IT", 96 "startups", 53 "two-thirds"), number formats (3, 12, 55, 83: digits; 80-83 lakh
+  / crore heard right), and 87 "11.2 Quora Rupees" (medium, four windows, stable) where small.en hears "11.2 Crore rupees":
+  an English model's spelling of crore (L034 accepted "14 core" the same way). Stage 4 should listen once to 87 and 11 in the
+  mix.
+- **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice`
+  (except with `KEEP_TAKES=1`, which only re-splits the same takes with `audio/overrides.json`):** every time in every
+  chapter would move. (`hero` / `typed` may be edited; then run only `python3 .claude/skills/cinematic-film/scripts/
+  make_beats.py --project films/L035_infosys`.) md5 of the frozen files: `scratchpad/L035/voice_hash.txt` (and
+  `tools/long_film/L035/voice_hash.txt`); a copy of the frozen script.json: `tools/long_film/L035/script_frozen.json`.
+- `audio/voice_check.json` (small.en, all 99, with the splices' results merged by `splice35.py`) and
+  `audio/voice_check_medium.json` (medium.en, all 99, the re-voiced lines and 92-93 re-checked and merged) are complete;
+  `audio/words.json` is written. **Commit** `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`,
+  `audio/words.json`, `audio/voice_check*.json`, `audio/overrides.json` and `fonts/` with the film (the owner's job).
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Reach, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I The start | `chapters/ch01.py` | 1-17 | 0.40 | 77.92 | 77.5 s | 243 | row 1 (y 0), right | BUILT (stage 1) |
+| 2 II The wait | `chapters/ch02.py` | 18-34 | 80.72 | 140.03 | 59.3 s | 177 | row 2 (y 4,200), left | placeholder (stage 2) |
+| 3 III The issue | `chapters/ch03.py` | 35-49 | 142.82 | 200.63 | 57.8 s | 180 | row 3 (y 8,400), right | placeholder (stage 2) |
+| 4 IV The model | `chapters/ch04.py` | 50-62 | 203.43 | 252.87 | 49.4 s | 173 | row 4 (y 12,600), left | placeholder (stage 3) |
+| 5 V The share | `chapters/ch05.py` | 63-78 | 255.67 | 324.24 | 68.6 s | 220 | row 5 (y 16,800), right | placeholder (stage 3) |
+| 6 VI Today | `chapters/ch06.py` | 79-97 | 327.04 | 405.18 | 78.1 s | 238 | row 6 (y 21,000), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 98-99 | 408.78 | 414.29 | 5.5 s + 10.09 s tail (end 424.38) | 21 | U6, then the lift-off to the whole floor | placeholder (stage 4) |
+
+Total 424.383 s (7:04.4), 1252 spoken words, 99 lines; end screen 408.382-424.382
+lines 1-17: 243 words, 77.5 s
+lines 18-49: 357 words, 119.9 s
+lines 50-78: 393 words, 120.8 s
+lines 79-99: 259 words, 87.3 s
+
+Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`. **End screen**: the last
+16 s are 408.382-424.382 (`meta.json` `end_screen`), from `L(98) − 0.4`; line 97 ends at 405.18 and its 3.6 s gap is the
+lift-off.
+
+## What stages 2-4 must know
+
+- **The voice is final** (see above). Chapter 2 starts at L(18) = 80.72 s; the 1->2 turn lands on J2 at L(18) − 0.45 and
+  the chapter's first key is due at L(18) + 0.45 .. 0.55 on 2A (x 27,000, y 4,200: row 2 travels LEFT).
+- Keys: first `L(first) + 0.45 .. 0.55`, last `E(last) − 0.15`; arrive on a station about 0.45 s after its first line starts;
+  the glide between two stations is 5,400 px along the card (about 1.0-1.4 s); holds drift zoom 0.885 -> 0.90 and a few px,
+  the light (`light=`) walking to each line's hero, `strength` 0.24. Push-ins: frame them so every text is wholly in or
+  wholly out (1B pushes to zoom 6 on dots only). (ch01's `hold(t_a, t_b, x, y)` helper does the arrive-and-drift pair.)
+- **Rows go DOWN** (y = (ch − 1) × 4200). **Even chapters travel LEFT** (station A at x = 27,000; the arrow out points
+  left; the DOCK is the panel's LEFT top corner). The J panel sits 5,400 px from station A: station A is not in the J hold,
+  so it may be laid out at `L(first) − 0.6`.
+- **THE CHAIN (the founding team, the courier)**: call `ctx.hop(ch, k, t_arrive)` for EVERY station you use (t_arrive =
+  about your arrival key − 0.1; default walk 1.1 s; `dur=` for another), in order; `ctx.tags.append((t, "1983"))` re-tags
+  the year (short text; Plex 104 world px). **Keep the dock free**: x ∈ [x ± 800 .. x ± 1800] (downstream side), y ∈
+  [y − 800 .. y − 430] on every panel from the chain's arrival. scene.py adds the turns' path itself (along the card's top
+  margin, y − 760). `ctx.extra_keys` (list of (t, x, y) or (t, x, y, s)) moves the chain elsewhere (e.g. three figures'
+  worth "to the US" in 2B: today the chain is always 7 figures; to split or grow it, add an argument to `items.Chain` (a
+  `counts=[(t, n)]` list) in items.py, not a second chain). Keys are sorted with the rest: keep them inside your own time.
+- **No station may arrive half-empty**: lay every station out on arrival (pale `Plate`s, `LitTxt` in DIMTXT, `Flap`s with
+  hidden fronts, ghost dots) and light things on their words. **A label that carries a figure is never readable before its
+  word** (`Land` with `spin_from`, `LitTxt(dim_rgb=PAPER)`, or a `Flap` front).
+- Lines are quick (Chatterbox reads about 3 words a second): most stations have 8-20 s.
+- **One scale per comparison; ONE DOT = ONE PERSON for people** (`items.DotField`, pitch 2.9-3, `groups` / `gutter` /
+  `heads` for blocks; say the unit on every station that counts with dots: `F.UNIT_DOT`); money as paper strips / squares
+  / bars on one scale per station. Facts land at once (`add(ctx.Land(...))`), never roll. **Coral = the key figure / the
+  mark; nothing else is coloured.**
+- **Callbacks set up in ch1**: (a) **1D's OPEN QUESTION A** (1990 · AN OFFER TO SELL THE COMPANY / PRICE: $ ? / OPENS AT
+  STOP II) -> **2E answers it** (lines 29-33: $1 MILLION, Forbes India's account): draw the same `Flap` (letter A) and open it
+  (`open_t`, `under=[("$1 MILLION", 120, "fig", ACCENT_DEEP)]`), ring A again (`Ring` r 58 width 10 + the letter in `sten`);
+  (b) **OPEN QUESTION B** (1993 · THE FIRST PUBLIC ISSUE / 100 SHARES: ₹ ?) -> **3D plants the bundle** (100 SHARES =
+  ₹9,500, line 47 "Keep them in mind") and **6C answers** (lines 85-89, with every caveat); (c) **OPEN QUESTION C** (BY
+  APRIL 2000 · THE STAFF / ≈ 270 DOLLAR MILLIONAIRES; FOUNDERS: OUTSIDE THE PLAN) -> **5D-5E** (lines 71-75); (d) **1C's two
+  flaps** YOU CAN COPY / YOU CAN'T COPY -> **6D / 6E** open them (lessons / limits); (e) **1C's rotary phone and month strip**
+  (`RotaryPhone`, `MonthPull`) -> 2C (a year for a phone, two for a licence: the strips on one month scale); (f) **1E's seven
+  paper-doll founders** (`Dolls`) and THE CHAIN -> 2B (three of them in the US), 5A / 5E (the founders outside the option
+  plan / the grid); (g) **1B's dot field** (7 x 46,942, the coral founder dots) -> 4C (480 -> 2,200 IT professionals at the
+  same pitch), 5D (≈ 270 coral among 5,390), 5E (99 of 100), the finale; (h) **1A's stopwatch** (`Volvelle`) and WHILE YOU
+  WATCH (`WatchCounter`, `F.watch_rs`) -> the finale (lines 98-99) may return to them; (i) **1F's coral block of ₹10,000**
+  -> the finale (line 98 "Ten thousand rupees from her savings, at the start").
+- **Care rules** (top of this file) for lines 18-22 (living people: roles and their words only), 29-33 (Forbes India's
+  account, attributed), 35-37 (no politics), 41-45 (two IPO accounts, never merged), 63-77 (governance wording, Nasdaq
+  wording, founders outside the plans as a fact), 79-97 (dated figures, the 100-share caveats, past returns, no advice, not
+  affiliated).
+- **Sizes** that read in 16:9 (world px at the station zoom 0.90; one world px = 0.45 px at 1080p; caps: Plex 0.698, Eczar
+  0.662, Gelasio 0.693, Plex Mono 0.698, Caveat 0.61): heads 96-110; card titles 76-104; hero figures `fig` 170-330; notes
+  76-84 (76 is the floor: 21 px caps); `Flap` footers 66 (mono); page text `serif` ≥ 68. **Plex Condensed is WIDE** (about
+  0.59 em a character with tracking): measure long lines (`measure35.py`, `L035_PROJECT=` a scratch copy works too).
+- **Photos**: `engine.Print(border=0.035, pin=False, sfx=False)` + `items.Pins` (two brass tacks) or drawn paper corners, the
+  label and the credit as notes under it (84 / 76). No logo drawn; companies in plain type. P02 is planned for 5C, P01 for
+  6A; P03 / P04 optional (photos.json says how to caption them).
+- The FoldBoard is drawn LIVE close up and from one cached image far away (screen scale under 0.11: the finale). Props
+  (pencils, offcuts, a bone folder) lie on the felt between the rows, never in a station frame.
+- Sound (stage 4): items cue their own sounds (`PaintMark` / `Flash` "stamp" = the payoff printed, `NumeralLit` "pop",
+  `Plate` / `Flap` "pop" when lit, `Flap` "slide" when it opens, `Dolls` "pop" per figure lit, `DotField` "ticks" (the print
+  run, with dur), `Callout` "pop", `MonthPull` "slide", `PerfStrip` "tick" (lit) + "tear" (a NEW kind: the 40 squares coming
+  away, 63.9 s), `Chain` "slide" per walk, `Ping` "pop", `Bracket` "pencil"; `Volvelle` and `WatchCounter` are silent (a
+  soft stopwatch tick under 1A would suit). Good fits for this world: a quiet room tone with a far-off ceiling fan, paper
+  slides and folds, a card being creased, a perforation tearing, a pencil, soft felt thumps when cards land, a printing-press
+  thunk for the payoffs; no cash-register "ding" (nothing gloats).
+- **The end screen**: `meta.json` `end_screen` {start, end, after line 97}; the placeholder finale already parks the whole
+  world 6-54 % across, above the captions (the right 40 % is the dark beyond the felt).
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
+chapter is a placeholder (the camera visits its six panels over a TO BUILD line; the chain hops with it), so the film
+always builds. Copy the shape of `chapters/ch01.py` (one block per station, A ... F, each ending with its camera keys and
+its `ctx.hop`). `ctx.Land(...)` RETURNS a Num; wrap it in `add(...)`.
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) − 0.3, E(last) + 0.4]`. Items may appear up to
+   0.8 s before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there** (the payoff
+   printed on the U panel at `E + 0.30`, held `E + 0.55 .. E + 1.10`, a swing toward the fold and down to the next J panel,
+   held `L − 0.45 .. L − 0.10`, its numeral re-inked coral at `L − 0.30`). First key at `L(first) + 0.45 .. 0.55`, last key
+   at `E(last) − 0.15`. Chapter 6 ends on its last station at `E(97) − 0.15`; the finale owns everything after.
+2. **Own stations only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1800`, `y ± 800` of
+   a panel's centre (type caps not above y − 840, everything 5 % inside, nothing readable below `y + 760`), and the DOCK
+   free. Do not draw on the J / U panels (scene.py owns them). End the chapter with a coral `Arrow` out of station F along
+   `ctx.along(n)` at the dock's height (y − 560) and a `Veil(ctx.board, ..., strength=0.30)`.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived
+   arithmetic is fine when `facts.py` asserts it: add the assert in a NEW block at the END of facts.py, never inside the
+   verbatim MODEL BLOCK or stage 1's FILM BLOCK). **A fact lands at once: `add(ctx.Land(x, y, size, value, t, fmt=lambda
+   v: F.SOME_S, spin_from=...))`** or is static / `LitTxt` / a `Plate` / a `Flap` front; never a rolling number.
+4. **Honesty labels and care rules** above. Recreations go in `photos.json` `recreations` (add R2, R3 ... for yours).
+5. **Show a phrase one way**: never type on screen, word for word, 3+ consecutive words the narrator says. Check with
+   `rule435.py PROJECT first last` and `make_beats.py` (typed vs text). Quotes on RECREATION pages and name tags are the
+   allowed exceptions.
+6. **One accent: CORAL** (`ACCENT` fills / rings / marks / tags; `ACCENT_DEEP` as type on the card; `ACCENT_LT` on the felt)
+   = the key figure / the mark. `INK` for type, `MUTE` for notes, `DIMTXT` for unlit labels, `GHOST` for unlit things. No
+   other colour for meaning.
+7. **No station may arrive half-empty**; no empty slot that reads as a missing image. Lay a station out on arrival and
+   light things on their words. Build stations from **paper objects that move and change** (pop-ups, flaps, pull-tabs,
+   volvelles, figures, perforations, folds); printed cards only for labels and sources.
+8. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New
+   reusable items go in `items.py` (add a line to its docstring).
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the SPOKEN text: "nineteen", "Forbes", "lakh", "two hundred") |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once (returns the Num: add it). Num takes `font=` ("fig" for hero figures), `spin_rgb=` |
+| `ctx.st(ch, k)` | centre of station k (0..5) in visiting order; `ctx.ulabel(ch)` its U panel, `ctx.jlabel(ch)` its J panel, `ctx.along(ch)` the direction ((1, 0) odd, (-1, 0) even), `ctx.row_y(ch)`, `ctx.fold_x(ch)` (the fold's x) |
+| `ctx.dock(ch, k)`, `ctx.hop(ch, k, t_arrive, dur=1.1)`, `ctx.tags`, `ctx.extra_keys`, `ctx.courier` | the chain: its dock on a panel, its arrival there, its year tags, extra keys; `ctx.courier` (the `items.Chain`) exists only after all chapters ran (scene.py builds it last) |
+| `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + light key that frames a block (its centre at 42 % down); returns the zoom; `ctx.fit(w, h)` = 0.90 for a station |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down (push-ins) |
+| `ctx.head(text, x, y, t, size=110)`, `ctx.note(text, x, y, t, size=84)` | station header (MUTE, tracked) and source line (76-84) |
+| `ctx.S`, `ctx.INK`, `ctx.MUTE`, `ctx.ACCENT`, `ctx.ACCENT_DEEP`, `ctx.ACCENT_LT`, `ctx.GHOST`, `ctx.DIMTXT`, `ctx.CREAM`, `ctx.PAPER` | colours (more in items.py) |
+| `ctx.F` | `facts.py` |
+| `ctx.board`, `ctx.band`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.FoldBoard`; `Veil(ctx.board, x0, y0, x1, y1, t, strength=)` sinks an old panel back), the caption mask, the payoffs (`items.PaintMark`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(97) + 0.1`) |
+
+Items (items.py docstring): `FoldBoard`, `felt_tex`, `paper_tex`, `dot_tile`, `draw_card`, `BoardBand`, `Veil`, `Flash`,
+`PaintMark`, `NumeralLit`, `SpeechPage` / `DocPage` (RECREATION pages; `hi=[(line, t)]`; `None` lines are grey rows),
+`Pins`, `LitTxt`, `Rule`, `Arrow`, `Bracket`, `Ring`, `Loop`, `Ping`, `Check`, `Strike`, `wrap_words` (font "serif"),
+`type_out`, `Plate` (+ `num=`, `subs=`, `title_font=`, `edge=`, `subs_early=`), `figure_path` / `draw_figure`, `Chain`
+(+ `pos(t)`, `width()`), `Dolls` (+ `fx(i)`), `Volvelle`, `WatchCounter`, `DotField` (+ `dot_xy(i, g)`, `head_xy(g)`,
+`width()`, `rect()`; `groups`, `gutter`, `heads`), `Callout`, `Flap` (+ `open_t`, `under`), `PerfStrip` (+ `sq_xy(k)`,
+`cols`, `tear`), `RotaryPhone`, `MonthPull`, `QuoteMark`; chapter 1's local `CardBack` and `Thread` live in ch01.py.
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L035_infosys/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L035_infosys/probe_ch.py 2 --extra 82.5,85      # add in-between moments
+python3 films/L035_infosys/probe_ch.py 0 --times 78,79.5 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L035_infosys/probe_ch.py 7                      # the finale (lines 98-99 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L035_infosys --t0 78 --t1 203 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+```
+Helper scripts (stage 1): `/tmp/claude-0/s/304593061043/scratchpad/L035/tools/` (durable copy with a README:
+`tools/long_film/L035/`): `checks35.py PROJECT T0 T1 [step] [maxspeed]` (every text at the camera's holds: EDGE 5 % / 7 %,
+LOW under 74 %, SMALL under 20 px caps at 1080p with L035's cap heights, OVER overlaps; items' `texts_for_check(res, t)`
+get the time), `rule435.py PROJECT first last` (show a phrase one way), `strips.py PROJECT OUT t0:t1[:n] ...`,
+`sheet35.py PROJECT OUT t,t,... [cols]` (1080p tiles), `still35.py`, `view35.py` (a FORCED camera), `frames.py VIDEO OUT
+t,t,...`, `frames_exact35.py`, `stills_png35.py`, `measure35.py` (string widths), `medium_check.py PROJECT [ids]` (Whisper
+medium.en, beam 5), `line_retest35.py PROJECT ID [AUDIO]` (one line, four windows), `make_meta35.py` (writes meta.json
+from facts.py and the timing and measures the description as `pipeline/upload.py` builds it), `heroes35.py` (hero /
+typed; asserts text / spoken / gap unchanged against `script_voiced.json`), `notes35.py` (fact_notes), `chtable35.py`
+(the chapter table), `set_tail35.py` (the tail for an exact 16 s end screen), `make_est35.py` (a scratch copy with an
+estimated timing; probe it with `L035_PROJECT=...`), `splice35.py ID [offset]` (re-voice one line and splice it into its
+take; tts-venv python; `REQUIRE=word` keeps only an attempt both models hear the word in; then `KEEP_TAKES=1 ... voice` +
+`word_times.py`), `name_test35.py` + `names.txt` (the pronunciation test), `make_script35.py` (wrote script.json's text /
+spoken / gap: do NOT re-run, the voice is frozen), `assemble_facts35.py` (built facts.py: do NOT re-run; later blocks are
+appended by hand), `assemble_items35.py` (built items.py from `scratchpad/L035/items/*.py` + L034's generic items: do NOT
+re-run once a later stage edits items.py), `merge_vc.py`, `word_mask35.py` (from L033 / L034, for stage 4).
+
+## Known quirks and traps
+
+- `cond` = IBM Plex Sans Condensed SemiBold (caps 0.698 em; WIDE: about 0.59 em a character with tracking); `fig` = Eczar
+  Bold (0.662); `sten` = Eczar ExtraBold (0.666); `serif` / `serifb` = Gelasio (0.693); `mono` = IBM Plex Mono Medium
+  (0.698); `hand` = Caveat SemiBold (0.61; it needs ≥ 73 world px for 20 px caps). All have ₹ ≈ · − –; **`fig`, `sten`
+  and `hand` have NO →** (it prints "¤"): use `items.Arrow` or a colon. The engine resolves custom roles from
+  `fonts/<role>.ttf`.
+- skia-python has no `Path.makeTransform`: use `items._xf(path, matrix)`.
+- **DotField**: at the station zoom a dot is ~1.3 px at 1080p: the field draws a flat printed tone below 1.6 screen px a
+  dot and the dot tile from 2.6 px (a crossfade between); the tile is periodic and drawn with `_tile_periodic` inside one
+  layer (no seams). Moire can flicker briefly during a fast zoom; holds are clean. Pushing in to see dots needs zoom ≥ 4.
+- `Flap` fronts are hidden until `lit_t` (the "?" or the figure appears on the word); its footer is mono at ≥ 66.
+- `LitTxt(dim_rgb=PAPER)` is invisible on the card until lit (checks still see it as visible: keep its box clear).
+- make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year; "1980s" does not match.
+- `kit.Num` with `spin_from` shows "?" per digit and keeps symbols ("₹??,???", "≈ $?,???").
+- facts.py: later blocks never redefine a MODEL BLOCK or FILM BLOCK name (scan before adding; L033 lost a label that way).
+- A render worker re-loads scene.py, the chapters, items.py and facts.py for every chunk: never leave a half-written file
+  in the film folder while a render runs (work in a scratch copy: `L035_PROJECT=<dir>` for probe_ch.py; `make_est35.py`'s
+  copy needs `scratchpad/L035/_kit` -> `films/_kit`, a symlink).
+- Wikimedia (API and upload.wikimedia.org) answered 429 after one request on 29 Dec 2026; Openverse was not tried (it hung
+  for L034). One try, no loops.
+- Chatterbox: the split can take a colon pause after a number word ("Three:") for the line boundary when the line starts
+  with it: check medium.en on list lines ("One: ... Four: ...") and fix with `audio/overrides.json` `cut_before`.
+
+## Remaining checklist
+
+- [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice
+      (built, checked with small.en and medium.en on all 99 lines, 4 lines re-voiced, 1 boundary fixed, FROZEN), meta.json
+      (description measured: 2,448 / 3,995 bytes), photos.json + assets (4 reused: P01-P04), credits.md (draft), LAYOUT.md,
+      the scaffold (scene.py, items.py, probe_ch.py), chapter 1 built, probed, checked, stripped, 720p draft with its frames
+      sheet (`out/draft_ch01.mp4`, 0-82.5 s, 1280x720 with the narration, rendered in 315 s on 3 workers; log
+      `scratchpad/L035/draft_ch01.log`); helper scripts in `tools/long_film/L035/`.
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`,
+      `audio/overrides.json` and `fonts/` with the film (the owner's job: this stage does not commit or push).
+- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 18-49): OPEN QUESTION A answered (2E), the IPO's two
+      accounts, the bundle of 100 shares planted (3D); hero / typed of 18-49; the 1->2 (already built by scene.py), 2->3,
+      3->4 turns stripped; contact sheets; 720p drafts; checks35 0 findings; rule435 clean.
+- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 50-78): OPEN QUESTION C answered (5D-5E), P02 in 5C.
+- [ ] Stage 4: chapter VI (`ch06.py`, lines 79-97: OPEN QUESTION B answered with every caveat; the COPY flaps opened; P01),
+      the finale (`chapters/finale.py`, lines 98-99, the right 40 % empty from 408.382 s), continuity, sound and an optional
+      score, the mix, Whisper on the mix (listen to 11 and 87), the full 1080p render with captions and its review, the
+      thumbnail (`thumb_t`), `credits.md`, the pipeline files (`tools/film_spec.py`); then the owner uploads / schedules
+      (Mon 25 Jan 2027, 23:30 IST).

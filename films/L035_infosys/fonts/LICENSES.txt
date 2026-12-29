@@ -1,0 +1,17 @@
+Fonts of L035_infosys (all from the Google Fonts repository, https://github.com/google/fonts, downloaded 29 Dec 2026; all
+SIL Open Font License 1.1). Every file has the rupee sign (U+20B9). cond.ttf, serif.ttf / serifb.ttf and mono.ttf have an
+arrow glyph (U+2192); fig.ttf, sten.ttf and hand.ttf do not (use items.Arrow or a colon).
+cond.ttf:   IBM Plex Sans Condensed SemiBold, Copyright 2017 IBM Corp., OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsanscondensed/IBMPlexSansCondensed-SemiBold.ttf
+            (labels, notes; caps 0.698 em)
+fig.ttf:    Eczar, static instance wght 700 (Bold; made with fontTools varLib.instancer from Eczar[wght].ttf), Copyright 2015
+            The Eczar Project Authors (Rosetta Type), OFL 1.1, https://raw.githubusercontent.com/google/fonts/main/ofl/eczar/Eczar%5Bwght%5D.ttf
+            (hero figures, titles; caps 0.662)
+sten.ttf:   Eczar, static instance wght 800 (ExtraBold), same source (numerals, printed payoffs, roundel letters)
+serif.ttf:  Gelasio, static instance wght 400 (Regular; from Gelasio[wght].ttf), Copyright 2019 The Gelasio Project Authors,
+            OFL 1.1, https://raw.githubusercontent.com/google/fonts/main/ofl/gelasio/Gelasio%5Bwght%5D.ttf (printed pages)
+serifb.ttf: Gelasio, static instance wght 600 (SemiBold), same source
+mono.ttf:   IBM Plex Mono Medium, Copyright 2017 IBM Corp., OFL 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf (codes, footers)
+hand.ttf:   Caveat, static instance wght 600 (SemiBold; from Caveat[wght].ttf), Copyright 2014 The Caveat Project Authors,
+            OFL 1.1, https://raw.githubusercontent.com/google/fonts/main/ofl/caveat/Caveat%5Bwght%5D.ttf (pencil notes)

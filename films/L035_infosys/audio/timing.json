@@ -1,0 +1,899 @@
+{
+  "total_duration": 424.383,
+  "lead_in": 0.4,
+  "tail_out": 10.092,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_start",
+      "caption": "In 1981, Infosys started with \u20b910,000 from Sudha Murty's savings.",
+      "vo": "In nineteen eighty-one, Infosys started with ten thousand rupees from Sudha Murty's savings.",
+      "start": 0.4,
+      "end": 5.03,
+      "duration": 4.63
+    },
+    {
+      "id": 2,
+      "scene": "T01_start",
+      "caption": "In the year to March 2026, it took in that much revenue, on average, in under a fifth of a second.",
+      "vo": "In the year to March twenty twenty-six, it took in that much revenue, on average, in under a fifth of a second.",
+      "start": 5.63,
+      "end": 10.539,
+      "duration": 4.909
+    },
+    {
+      "id": 3,
+      "scene": "T01_start",
+      "caption": "Seven founders then. 3,28,594 employees by March 2026.",
+      "vo": "Seven founders then. Three lakh, twenty-eight thousand, five hundred and ninety-four employees by March twenty twenty-six.",
+      "start": 11.339,
+      "end": 16.854,
+      "duration": 5.514
+    },
+    {
+      "id": 4,
+      "scene": "T01_start",
+      "caption": "How did a company that waited a year for a telephone line get this big?",
+      "vo": "How did a company that waited a year for a telephone line get this big?",
+      "start": 17.654,
+      "end": 20.82,
+      "duration": 3.166
+    },
+    {
+      "id": 5,
+      "scene": "T01_start",
+      "caption": "And what can an ordinary person honestly copy from it?",
+      "vo": "And what can an ordinary person honestly copy from it?",
+      "start": 21.32,
+      "end": 24.126,
+      "duration": 2.806
+    },
+    {
+      "id": 6,
+      "scene": "T01_start",
+      "caption": "Nine years in, the founders nearly sold the whole thing. For how much?",
+      "vo": "Nine years in, the founders nearly sold the whole thing. For how much?",
+      "start": 25.026,
+      "end": 28.586,
+      "duration": 3.56
+    },
+    {
+      "id": 7,
+      "scene": "T01_start",
+      "caption": "Its first share sale almost bombed. So what happened to someone who bought a hundred shares?",
+      "vo": "Its first share sale almost bombed. So what happened to someone who bought a hundred shares?",
+      "start": 29.186,
+      "end": 33.414,
+      "duration": 4.228
+    },
+    {
+      "id": 8,
+      "scene": "T01_start",
+      "caption": "And by 2000, about 270 of its employees were dollar millionaires.",
+      "vo": "And by two thousand, about two hundred and seventy of its employees were dollar millionaires.",
+      "start": 34.014,
+      "end": 38.022,
+      "duration": 4.008
+    },
+    {
+      "id": 9,
+      "scene": "T01_start",
+      "caption": "The founders had kept themselves out of the plan that did it.",
+      "vo": "The founders had kept themselves out of the plan that did it.",
+      "start": 38.372,
+      "end": 40.85,
+      "duration": 2.479
+    },
+    {
+      "id": 10,
+      "scene": "T01_start",
+      "caption": "It was registered in Pune on July 2nd, 1981, as Infosys Consultants Private Limited.",
+      "vo": "It was registered in Pune on July the second, nineteen eighty-one, as Infosys Consultants Private Limited.",
+      "start": 42.15,
+      "end": 47.6,
+      "duration": 5.45
+    },
+    {
+      "id": 11,
+      "scene": "T01_start",
+      "caption": "Its seven founders were Narayana Murthy, Nandan Nilekani, N. S. Raghavan, S. Gopalakrishnan, K. Dinesh, S. D. Shibulal and Ashok Arora.",
+      "vo": "Its seven founders were Narayana Murthy, Nandan Nilekani, N. S. Raghavan, S. Gopalakrishnan, K. Dinesh, S. D. Shibulal and Ashok Arora.",
+      "start": 48.1,
+      "end": 56.885,
+      "duration": 8.785
+    },
+    {
+      "id": 12,
+      "scene": "T01_start",
+      "caption": "In her own account, Sudha Murty had \u20b910,250.",
+      "vo": "In her own account, Sudha Murty had ten thousand two hundred and fifty rupees.",
+      "start": 57.585,
+      "end": 61.268,
+      "duration": 3.683
+    },
+    {
+      "id": 13,
+      "scene": "T01_start",
+      "caption": "She gave \u20b910,000 of it to her husband, Narayana Murthy, to start the company.",
+      "vo": "She gave ten thousand of it to her husband, Narayana Murthy, to start the company.",
+      "start": 61.668,
+      "end": 65.436,
+      "duration": 3.768
+    },
+    {
+      "id": 14,
+      "scene": "T01_start",
+      "caption": "\"I took a little bit of risk,\" she said in 2024.",
+      "vo": "I took a little bit of risk, she said, in twenty twenty-four.",
+      "start": 65.936,
+      "end": 68.578,
+      "duration": 2.642
+    },
+    {
+      "id": 15,
+      "scene": "T01_start",
+      "caption": "She assumed she would write it off, whether he succeeded or not.",
+      "vo": "She assumed she would write it off, whether he succeeded or not.",
+      "start": 68.978,
+      "end": 71.433,
+      "duration": 2.455
+    },
+    {
+      "id": 16,
+      "scene": "T01_start",
+      "caption": "That was about $1,100 at the time: a start, not a fortune.",
+      "vo": "That was about eleven hundred dollars at the time: a start, not a fortune.",
+      "start": 72.033,
+      "end": 75.552,
+      "duration": 3.518
+    },
+    {
+      "id": 17,
+      "scene": "T01_start",
+      "caption": "What came next was years of waiting.",
+      "vo": "What came next was years of waiting.",
+      "start": 76.152,
+      "end": 77.925,
+      "duration": 1.774
+    },
+    {
+      "id": 18,
+      "scene": "T02_wait",
+      "caption": "By 1983, the company was based in Bengaluru, then Bangalore.",
+      "vo": "By nineteen eighty-three, the company was based in Bengaluru, then Bangalore.",
+      "start": 80.725,
+      "end": 84.307,
+      "duration": 3.581
+    },
+    {
+      "id": 19,
+      "scene": "T02_wait",
+      "caption": "N. S. Raghavan, Murthy wrote, was employee Number One.",
+      "vo": "N. S. Raghavan, Murthy wrote, was employee Number One.",
+      "start": 84.757,
+      "end": 87.948,
+      "duration": 3.191
+    },
+    {
+      "id": 20,
+      "scene": "T02_wait",
+      "caption": "And the first ever chauffeur of an Infosys vehicle: a rented Vespa scooter.",
+      "vo": "And the first ever chauffeur of an Infosys vehicle: a rented Vespa scooter.",
+      "start": 88.298,
+      "end": 92.76,
+      "duration": 4.462
+    },
+    {
+      "id": 21,
+      "scene": "T02_wait",
+      "caption": "Three founders spent years in the United States.",
+      "vo": "Three founders spent years in the United States.",
+      "start": 93.36,
+      "end": 95.659,
+      "duration": 2.3
+    },
+    {
+      "id": 22,
+      "scene": "T02_wait",
+      "caption": "Nandan Nilekani on marketing, until 1987. K. Dinesh and S. D. Shibulal on projects, for about a decade.",
+      "vo": "Nandan Nilekani on marketing, until nineteen eighty-seven. K. Dinesh and S. D. Shibulal on projects, for about a decade.",
+      "start": 95.959,
+      "end": 102.8,
+      "duration": 6.84
+    },
+    {
+      "id": 23,
+      "scene": "T02_wait",
+      "caption": "They paid their way, Murthy said, by collecting advances from customers.",
+      "vo": "They paid their way, Murthy said, by collecting advances from customers.",
+      "start": 103.3,
+      "end": 106.416,
+      "duration": 3.116
+    },
+    {
+      "id": 24,
+      "scene": "T02_wait",
+      "caption": "At home, everything took time. In Murthy's words, a telephone connection took a year.",
+      "vo": "At home, everything took time. In Murthy's words, a telephone connection took a year.",
+      "start": 107.016,
+      "end": 111.207,
+      "duration": 4.192
+    },
+    {
+      "id": 25,
+      "scene": "T02_wait",
+      "caption": "A licence to import a computer took two years.",
+      "vo": "A licence to import a computer took two years.",
+      "start": 111.557,
+      "end": 113.798,
+      "duration": 2.241
+    },
+    {
+      "id": 26,
+      "scene": "T02_wait",
+      "caption": "Even foreign currency for a work trip took about fifteen days.",
+      "vo": "Even foreign currency for a work trip took about fifteen days.",
+      "start": 114.148,
+      "end": 117.052,
+      "duration": 2.904
+    },
+    {
+      "id": 27,
+      "scene": "T02_wait",
+      "caption": "He later called those first ten years interminable and frustrating.",
+      "vo": "He later called those first ten years interminable and frustrating.",
+      "start": 117.552,
+      "end": 120.858,
+      "duration": 3.305
+    },
+    {
+      "id": 28,
+      "scene": "T02_wait",
+      "caption": "They kept their heads above water, he said, but they were floundering.",
+      "vo": "They kept their heads above water, he said, but they were floundering.",
+      "start": 121.208,
+      "end": 123.931,
+      "duration": 2.723
+    },
+    {
+      "id": 29,
+      "scene": "T02_wait",
+      "caption": "Then, in 1990, an outside investor was ready to buy the company.",
+      "vo": "Then, in nineteen ninety, an outside investor was ready to buy the company.",
+      "start": 124.631,
+      "end": 128.311,
+      "duration": 3.681
+    },
+    {
+      "id": 30,
+      "scene": "T02_wait",
+      "caption": "For $1 million.",
+      "vo": "For one million dollars.",
+      "start": 128.661,
+      "end": 129.865,
+      "duration": 1.203
+    },
+    {
+      "id": 31,
+      "scene": "T02_wait",
+      "caption": "According to Forbes India, the other founders wanted to sell.",
+      "vo": "According to Forbes India, the other founders wanted to sell.",
+      "start": 130.565,
+      "end": 133.531,
+      "duration": 2.966
+    },
+    {
+      "id": 32,
+      "scene": "T02_wait",
+      "caption": "Murthy offered to buy them out, even though he didn't have the money.",
+      "vo": "Murthy offered to buy them out, even though he didn't have the money.",
+      "start": 133.881,
+      "end": 136.432,
+      "duration": 2.551
+    },
+    {
+      "id": 33,
+      "scene": "T02_wait",
+      "caption": "They did not sell.",
+      "vo": "They did not sell.",
+      "start": 136.932,
+      "end": 137.804,
+      "duration": 0.873
+    },
+    {
+      "id": 34,
+      "scene": "T02_wait",
+      "caption": "A year later, the rules changed.",
+      "vo": "A year later, the rules changed.",
+      "start": 138.404,
+      "end": 140.025,
+      "duration": 1.621
+    },
+    {
+      "id": 35,
+      "scene": "T03_issue",
+      "caption": "In 1991 came India's economic reforms.",
+      "vo": "In nineteen ninety-one came India's economic reforms.",
+      "start": 142.825,
+      "end": 145.765,
+      "duration": 2.94
+    },
+    {
+      "id": 36,
+      "scene": "T03_issue",
+      "caption": "Murthy called them the lifeboat that rescued Infosys.",
+      "vo": "Murthy called them the lifeboat that rescued Infosys.",
+      "start": 146.115,
+      "end": 148.497,
+      "duration": 2.382
+    },
+    {
+      "id": 37,
+      "scene": "T03_issue",
+      "caption": "Infosys's own filings still say it benefited from the liberalisation that began then.",
+      "vo": "Infosys's own filings still say it benefited from the liberalisation that began then.",
+      "start": 148.847,
+      "end": 152.879,
+      "duration": 4.032
+    },
+    {
+      "id": 38,
+      "scene": "T03_issue",
+      "caption": "In February 1993, Infosys offered its shares to the public, at \u20b995 each.",
+      "vo": "In February nineteen ninety-three, Infosys offered its shares to the public, at ninety-five rupees each.",
+      "start": 153.479,
+      "end": 158.456,
+      "duration": 4.977
+    },
+    {
+      "id": 39,
+      "scene": "T03_issue",
+      "caption": "That was \u20b910 of face value, plus a premium of \u20b985.",
+      "vo": "That was ten rupees of face value, plus a premium of eighty-five.",
+      "start": 158.806,
+      "end": 161.982,
+      "duration": 3.176
+    },
+    {
+      "id": 40,
+      "scene": "T03_issue",
+      "caption": "About $3 a share, at the exchange rate of the time.",
+      "vo": "About three dollars a share, at the exchange rate of the time.",
+      "start": 162.332,
+      "end": 164.977,
+      "duration": 2.645
+    },
+    {
+      "id": 41,
+      "scene": "T03_issue",
+      "caption": "Business Today later wrote that the issue almost bombed.",
+      "vo": "Business Today later wrote that the issue almost bombed.",
+      "start": 165.477,
+      "end": 168.196,
+      "duration": 2.718
+    },
+    {
+      "id": 42,
+      "scene": "T03_issue",
+      "caption": "Investors thought the premium too high for an obscure company.",
+      "vo": "Investors thought the premium too high for an obscure company.",
+      "start": 168.496,
+      "end": 171.438,
+      "duration": 2.943
+    },
+    {
+      "id": 43,
+      "scene": "T03_issue",
+      "caption": "It scraped through, the magazine said, after Morgan Stanley picked up 13% of the company.",
+      "vo": "It scraped through, the magazine said, after Morgan Stanley picked up thirteen percent of the company.",
+      "start": 171.838,
+      "end": 176.35,
+      "duration": 4.512
+    },
+    {
+      "id": 44,
+      "scene": "T03_issue",
+      "caption": "In Forbes India's account, the issue was undersubscribed, and the bank that ran it had to convince investors.",
+      "vo": "In Forbes India's account, the issue was undersubscribed, and the bank that ran it had to convince investors.",
+      "start": 176.85,
+      "end": 181.429,
+      "duration": 4.579
+    },
+    {
+      "id": 45,
+      "scene": "T03_issue",
+      "caption": "It raised about $4.4 million, around \u20b913 crore at the time.",
+      "vo": "It raised about four point four million dollars, around thirteen crore rupees at the time.",
+      "start": 181.929,
+      "end": 186.03,
+      "duration": 4.101
+    },
+    {
+      "id": 46,
+      "scene": "T03_issue",
+      "caption": "The shares began trading in June 1993.",
+      "vo": "The shares began trading in June nineteen ninety-three.",
+      "start": 186.53,
+      "end": 188.953,
+      "duration": 2.424
+    },
+    {
+      "id": 47,
+      "scene": "T03_issue",
+      "caption": "A hundred of them had cost \u20b99,500. Keep them in mind.",
+      "vo": "A hundred of them had cost nine thousand five hundred rupees. Keep them in mind.",
+      "start": 189.303,
+      "end": 193.132,
+      "duration": 3.829
+    },
+    {
+      "id": 48,
+      "scene": "T03_issue",
+      "caption": "The same year, Infosys acquired land in Electronics City, Bengaluru: about five acres.",
+      "vo": "The same year, Infosys acquired land in Electronics City, Bengaluru: about five acres.",
+      "start": 193.732,
+      "end": 198.428,
+      "duration": 4.696
+    },
+    {
+      "id": 49,
+      "scene": "T03_issue",
+      "caption": "What it built there was a way of working.",
+      "vo": "What it built there was a way of working.",
+      "start": 198.928,
+      "end": 200.63,
+      "duration": 1.702
+    },
+    {
+      "id": 50,
+      "scene": "T04_model",
+      "caption": "Infosys called it the Global Delivery Model.",
+      "vo": "Infosys called it the Global Delivery Model.",
+      "start": 203.43,
+      "end": 205.358,
+      "duration": 1.928
+    },
+    {
+      "id": 51,
+      "scene": "T04_model",
+      "caption": "Split each project into parts.",
+      "vo": "Split each project into parts.",
+      "start": 205.708,
+      "end": 207.427,
+      "duration": 1.719
+    },
+    {
+      "id": 52,
+      "scene": "T04_model",
+      "caption": "Do some of the work at the client's own site, and most of it in India, at the same time.",
+      "vo": "Do some of the work at the client's own site, and most of it in India, at the same time.",
+      "start": 207.677,
+      "end": 211.788,
+      "duration": 4.111
+    },
+    {
+      "id": 53,
+      "scene": "T04_model",
+      "caption": "By its own count, about two thirds of the work it charged clients for was done in India.",
+      "vo": "By its own count, about two thirds of the work it charged clients for was done in India.",
+      "start": 212.288,
+      "end": 216.288,
+      "duration": 4.001
+    },
+    {
+      "id": 54,
+      "scene": "T04_model",
+      "caption": "And most clients were abroad: about 82% of revenue came from North America.",
+      "vo": "And most clients were abroad: about eighty-two percent of revenue came from North America.",
+      "start": 216.788,
+      "end": 221.06,
+      "duration": 4.272
+    },
+    {
+      "id": 55,
+      "scene": "T04_model",
+      "caption": "In the year to March 1994, revenue was about $9.5 million.",
+      "vo": "In the year to March nineteen ninety-four, revenue was about nine and a half million dollars.",
+      "start": 221.66,
+      "end": 225.497,
+      "duration": 3.837
+    },
+    {
+      "id": 56,
+      "scene": "T04_model",
+      "caption": "Four years later, about $68 million.",
+      "vo": "Four years later, about sixty-eight million dollars.",
+      "start": 225.847,
+      "end": 228.513,
+      "duration": 2.666
+    },
+    {
+      "id": 57,
+      "scene": "T04_model",
+      "caption": "Over those four years, its IT professionals went from about 480 to about 2,200.",
+      "vo": "Over those four years, its I T professionals went from about four hundred and eighty to about two thousand two hundred.",
+      "start": 228.863,
+      "end": 234.0,
+      "duration": 5.137
+    },
+    {
+      "id": 58,
+      "scene": "T04_model",
+      "caption": "The year after, revenue reached about $121 million.",
+      "vo": "The year after, revenue reached about a hundred and twenty-one million dollars.",
+      "start": 234.4,
+      "end": 237.97,
+      "duration": 3.57
+    },
+    {
+      "id": 59,
+      "scene": "T04_model",
+      "caption": "Some of it was timing: Y2K work, fixing old computer systems before the new century.",
+      "vo": "Some of it was timing: Y two K work, fixing old computer systems before the new century.",
+      "start": 238.57,
+      "end": 243.026,
+      "duration": 4.456
+    },
+    {
+      "id": 60,
+      "scene": "T04_model",
+      "caption": "At one point, that was nearly a quarter of revenue.",
+      "vo": "At one point, that was nearly a quarter of revenue.",
+      "start": 243.376,
+      "end": 245.312,
+      "duration": 1.936
+    },
+    {
+      "id": 61,
+      "scene": "T04_model",
+      "caption": "Two years later, about 6%. It helped, then it faded.",
+      "vo": "Two years later, about six percent. It helped, then it faded.",
+      "start": 245.662,
+      "end": 248.335,
+      "duration": 2.673
+    },
+    {
+      "id": 62,
+      "scene": "T04_model",
+      "caption": "But the boldest idea was not about clients. It was about who owned the company.",
+      "vo": "But the boldest idea was not about clients. It was about who owned the company.",
+      "start": 249.035,
+      "end": 252.874,
+      "duration": 3.839
+    },
+    {
+      "id": 63,
+      "scene": "T05_share",
+      "caption": "In 1994, Infosys started one of the first employee stock option plans in India.",
+      "vo": "In nineteen ninety-four, Infosys started one of the first employee stock option plans in India.",
+      "start": 255.674,
+      "end": 260.566,
+      "duration": 4.892
+    },
+    {
+      "id": 64,
+      "scene": "T05_share",
+      "caption": "Employees could buy shares at \u20b9100 each, well below the market price, vesting over five years.",
+      "vo": "Employees could buy shares at a hundred rupees each, well below the market price, vesting over five years.",
+      "start": 260.916,
+      "end": 265.787,
+      "duration": 4.871
+    },
+    {
+      "id": 65,
+      "scene": "T05_share",
+      "caption": "The founders could not join it.",
+      "vo": "The founders could not join it.",
+      "start": 266.137,
+      "end": 267.442,
+      "duration": 1.305
+    },
+    {
+      "id": 66,
+      "scene": "T05_share",
+      "caption": "From fiscal 1995, it also reported under US accounting rules, one of the first Indian companies to do so.",
+      "vo": "From fiscal nineteen ninety-five, it also reported under American accounting rules, one of the first Indian companies to do so.",
+      "start": 268.042,
+      "end": 273.541,
+      "duration": 5.499
+    },
+    {
+      "id": 67,
+      "scene": "T05_share",
+      "caption": "And from fiscal 1998, audited results every quarter.",
+      "vo": "And from fiscal nineteen ninety-eight, audited results every quarter.",
+      "start": 273.841,
+      "end": 277.199,
+      "duration": 3.358
+    },
+    {
+      "id": 68,
+      "scene": "T05_share",
+      "caption": "In March 1999, it listed on Nasdaq.",
+      "vo": "In March nineteen ninety-nine, it listed on Nasdaq.",
+      "start": 277.799,
+      "end": 280.234,
+      "duration": 2.436
+    },
+    {
+      "id": 69,
+      "scene": "T05_share",
+      "caption": "The first India-registered company to be listed on a stock exchange in the United States.",
+      "vo": "The first India-registered company to be listed on a stock exchange in the United States.",
+      "start": 280.534,
+      "end": 284.75,
+      "duration": 4.215
+    },
+    {
+      "id": 70,
+      "scene": "T05_share",
+      "caption": "It raised about $70 million, and that month it never traded below its $34 offer price.",
+      "vo": "It raised about seventy million dollars, and that month it never traded below its thirty-four dollar offer price.",
+      "start": 285.15,
+      "end": 289.43,
+      "duration": 4.281
+    },
+    {
+      "id": 71,
+      "scene": "T05_share",
+      "caption": "By April 2000, Infosys said it had around 270 dollar millionaires in its workforce.",
+      "vo": "By April two thousand, Infosys said it had around two hundred and seventy dollar millionaires in its workforce.",
+      "start": 290.03,
+      "end": 295.051,
+      "duration": 5.021
+    },
+    {
+      "id": 72,
+      "scene": "T05_share",
+      "caption": "Its letter to shareholders called the plan a huge success.",
+      "vo": "Its letter to shareholders called the plan a huge success.",
+      "start": 295.401,
+      "end": 298.434,
+      "duration": 3.033
+    },
+    {
+      "id": 73,
+      "scene": "T05_share",
+      "caption": "And people stayed: staff turnover that year was 9.2%.",
+      "vo": "And people stayed: staff turnover that year was nine point two percent.",
+      "start": 298.784,
+      "end": 301.902,
+      "duration": 3.118
+    },
+    {
+      "id": 74,
+      "scene": "T05_share",
+      "caption": "By March 2001, 99 of every 100 employees had been offered stock options.",
+      "vo": "By March two thousand one, ninety-nine of every hundred employees had been offered stock options.",
+      "start": 302.402,
+      "end": 307.088,
+      "duration": 4.686
+    },
+    {
+      "id": 75,
+      "scene": "T05_share",
+      "caption": "The founders on its board stayed out of all three plans, by their own choice.",
+      "vo": "The founders on its board stayed out of all three plans, by their own choice.",
+      "start": 307.438,
+      "end": 310.768,
+      "duration": 3.33
+    },
+    {
+      "id": 76,
+      "scene": "T05_share",
+      "caption": "In the year to March 2004, revenue passed $1 billion, 23 years after the start.",
+      "vo": "In the year to March two thousand four, revenue passed one billion dollars, twenty-three years after the start.",
+      "start": 311.468,
+      "end": 316.976,
+      "duration": 5.508
+    },
+    {
+      "id": 77,
+      "scene": "T05_share",
+      "caption": "Employees got a one-time incentive for it: about $23 million in all.",
+      "vo": "Employees got a one-time incentive for it: about twenty-three million dollars in all.",
+      "start": 317.326,
+      "end": 321.07,
+      "duration": 3.744
+    },
+    {
+      "id": 78,
+      "scene": "T05_share",
+      "caption": "More than twenty years on, here is where it stands.",
+      "vo": "More than twenty years on, here is where it stands.",
+      "start": 321.67,
+      "end": 324.238,
+      "duration": 2.568
+    },
+    {
+      "id": 79,
+      "scene": "T06_today",
+      "caption": "In August 2021, its market value passed $100 billion, the fourth Indian company to get there.",
+      "vo": "In August twenty twenty-one, its market value passed one hundred billion dollars, the fourth Indian company to get there.",
+      "start": 327.038,
+      "end": 332.586,
+      "duration": 5.548
+    },
+    {
+      "id": 80,
+      "scene": "T06_today",
+      "caption": "In the year to March 2026, revenue was nearly \u20b91.8 lakh crore, about $20.2 billion.",
+      "vo": "In the year to March twenty twenty-six, revenue was nearly one point eight lakh crore rupees, about twenty point two billion dollars.",
+      "start": 332.986,
+      "end": 339.199,
+      "duration": 6.213
+    },
+    {
+      "id": 81,
+      "scene": "T06_today",
+      "caption": "Profit was about \u20b929,500 crore.",
+      "vo": "Profit was about twenty-nine thousand five hundred crore rupees.",
+      "start": 339.499,
+      "end": 342.4,
+      "duration": 2.901
+    },
+    {
+      "id": 82,
+      "scene": "T06_today",
+      "caption": "But growth has slowed: in October, it forecast just 1% to 2% for this financial year.",
+      "vo": "But growth has slowed: in October, it forecast just one to two percent for this financial year.",
+      "start": 342.8,
+      "end": 347.581,
+      "duration": 4.781
+    },
+    {
+      "id": 83,
+      "scene": "T06_today",
+      "caption": "By the close on 28 December 2026, its market value was about \u20b94.4 lakh crore.",
+      "vo": "By the close on December twenty-eighth, twenty twenty-six, its market value was about four point four lakh crore rupees.",
+      "start": 348.081,
+      "end": 354.24,
+      "duration": 6.159
+    },
+    {
+      "id": 84,
+      "scene": "T06_today",
+      "caption": "In dollars, less than half that peak.",
+      "vo": "In dollars, less than half that peak.",
+      "start": 354.54,
+      "end": 356.29,
+      "duration": 1.75
+    },
+    {
+      "id": 85,
+      "scene": "T06_today",
+      "caption": "And those hundred shares from the first share sale?",
+      "vo": "And those hundred shares from the first share sale?",
+      "start": 356.99,
+      "end": 359.122,
+      "duration": 2.132
+    },
+    {
+      "id": 86,
+      "scene": "T06_today",
+      "caption": "Through bonus shares and a split, they became 1,02,400 shares.",
+      "vo": "Through bonus shares and a split, they became one lakh two thousand four hundred shares.",
+      "start": 359.522,
+      "end": 363.558,
+      "duration": 4.037
+    },
+    {
+      "id": 87,
+      "scene": "T06_today",
+      "caption": "At that close, about \u20b911.2 crore, counting price alone.",
+      "vo": "At that close, about eleven point two crore rupees, counting price alone.",
+      "start": 363.908,
+      "end": 367.582,
+      "duration": 3.674
+    },
+    {
+      "id": 88,
+      "scene": "T06_today",
+      "caption": "But that is a survivor's story: most companies that listed that year did not do this.",
+      "vo": "But that is a survivor's story: most companies that listed that year did not do this.",
+      "start": 368.082,
+      "end": 372.318,
+      "duration": 4.237
+    },
+    {
+      "id": 89,
+      "scene": "T06_today",
+      "caption": "And even this share fell about 35% between mid-January and late December 2026.",
+      "vo": "And even this share fell about thirty-five percent between mid-January and late December twenty twenty-six.",
+      "start": 372.668,
+      "end": 377.749,
+      "duration": 5.081
+    },
+    {
+      "id": 90,
+      "scene": "T06_today",
+      "caption": "So what can anyone actually take from this?",
+      "vo": "So what can anyone actually take from this?",
+      "start": 378.549,
+      "end": 380.865,
+      "duration": 2.316
+    },
+    {
+      "id": 91,
+      "scene": "T06_today",
+      "caption": "One: share ownership with the people who build the value.",
+      "vo": "One: share ownership with the people who build the value.",
+      "start": 381.365,
+      "end": 383.956,
+      "duration": 2.591
+    },
+    {
+      "id": 92,
+      "scene": "T06_today",
+      "caption": "Two: patience. Twelve years to the share sale. Twenty-three to a billion dollars.",
+      "vo": "Two: patience. Twelve years to the share sale. Twenty-three to a billion dollars.",
+      "start": 384.306,
+      "end": 389.223,
+      "duration": 4.917
+    },
+    {
+      "id": 93,
+      "scene": "T06_today",
+      "caption": "Three: open books build trust.",
+      "vo": "Three: open books build trust.",
+      "start": 389.573,
+      "end": 391.571,
+      "duration": 1.998
+    },
+    {
+      "id": 94,
+      "scene": "T06_today",
+      "caption": "Four: sell a skill to a bigger market.",
+      "vo": "Four: sell a skill to a bigger market.",
+      "start": 391.921,
+      "end": 394.034,
+      "duration": 2.113
+    },
+    {
+      "id": 95,
+      "scene": "T06_today",
+      "caption": "What no one can copy is the timing: the reforms, Y2K, the internet boom.",
+      "vo": "What no one can copy is the timing: the reforms, Y two K, the internet boom.",
+      "start": 394.634,
+      "end": 398.939,
+      "duration": 4.305
+    },
+    {
+      "id": 96,
+      "scene": "T06_today",
+      "caption": "And most start-ups from those years never became anything like this.",
+      "vo": "And most start-ups from those years never became anything like this.",
+      "start": 399.289,
+      "end": 402.37,
+      "duration": 3.081
+    },
+    {
+      "id": 97,
+      "scene": "T06_today",
+      "caption": "Past returns do not predict future returns.",
+      "vo": "Past returns do not predict future returns.",
+      "start": 402.72,
+      "end": 405.182,
+      "duration": 2.462
+    },
+    {
+      "id": 98,
+      "scene": "T06_today",
+      "caption": "Ten thousand rupees from her savings, at the start.",
+      "vo": "Ten thousand rupees from her savings, at the start.",
+      "start": 408.782,
+      "end": 411.466,
+      "duration": 2.683
+    },
+    {
+      "id": 99,
+      "scene": "T06_today",
+      "caption": "And a company that shared itself with the people who built it.",
+      "vo": "And a company that shared itself with the people who built it.",
+      "start": 411.966,
+      "end": 414.291,
+      "duration": 2.325
+    }
+  ]
+}
