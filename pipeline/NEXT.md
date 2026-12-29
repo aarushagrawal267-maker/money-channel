@@ -314,3 +314,5 @@
 
 - Short 180 uploaded: G4lMxr4NJ4E, private, publishAt 2027-01-20T17:00:00Z (Wed 20 Jan 22:30 IST), processed, thumbnail set. L035 Infosys stage 1 started.
 - L035 Infosys stages 1-3 committed; stage 4 running. Reminder trig_01Krb7oV56eGMrZ3AMFCWADF (17 Jan 2027 10:00 IST) re-checks Infosys Q3 FY27 guidance vs line 82 before air (dated wording keeps the film true; add a dated description note if guidance changed).
+
+- L035 Infosys uploaded: uUUGxnLkKiA, private, publishAt 2027-01-25T18:00:00Z (Mon 25 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 181 pixar_10m_to_7_4b in production.
