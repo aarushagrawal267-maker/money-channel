@@ -17,6 +17,12 @@ See fonts/LICENSES.txt.
 - R0 THE FOLD-OUT world and THE CHAIN (seven identical paper figures for the founding team; no portraits).
 - R1 Chapter I's paper objects (stopwatch dial, counter, dot field, telephone, month strip, flaps, figures, perforated sheet):
   illustrations of sourced figures, no real document.
+- R2 Chapter II's paper objects (strip map, staff tag, a GENERIC scooter, US year slips, receipt pad, month strips, crate,
+  currency note, envelope and flap card A, NOT SOLD stamp, calendar) and RECREATION pages quoting only Murthy's published
+  words (Computerworld 2006; Wharton 2001).
+- R3 Chapter III's paper objects (lifebuoy, GENERIC application form, Rs 10 + Rs 85 blocks, 13% disc, Forbes India card,
+  GENERIC share certificates, flap card B, land plot, building) and RECREATION pages quoting only published words (Murthy,
+  Wharton 2001; Infosys 20-F 2026; Business Today 2011).
 
 ## Voice
 Chatterbox (Resemble AI, open model), films/_kit/voice.json settings.

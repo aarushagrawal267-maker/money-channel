@@ -149,136 +149,136 @@
      "id": 18,
      "text": "By 1983, the company was based in Bengaluru, then Bangalore.",
      "spoken": "By nineteen eighty-three, the company was based in Bengaluru, then Bangalore.",
-     "hero": "PLAN 2A: a paper map strip PUNE -> BENGALURU (then Bangalore), 1983, dated; the chain re-tagged 1983",
-     "typed": "",
+     "hero": "2A: a paper strip map folded in three unfolds; a coral route PUNE -> BENGALURU (BANGALORE); BY 1983 lit on 'Bengaluru'; the chain re-tagged 1983",
+     "typed": "PUNE · 1981 · REGISTERED · BENGALURU (BANGALORE) · BY 1983 · ALL FROM MURTHY'S NOTE · ANNUAL REPORT · 11 APR 2000",
      "gap_after": 0.45
     },
     {
      "id": 19,
      "text": "N. S. Raghavan, Murthy wrote, was employee Number One.",
      "spoken": "N. S. Raghavan, Murthy wrote, was employee Number One.",
-     "hero": "PLAN 2A: N. S. RAGHAVAN · EMPLOYEE NO. 1 (Murthy's note, AR 2000) as a paper ID tag",
-     "typed": "",
+     "hero": "2A: a paper staff tag (illustration): the numeral 1 punched through it hole by hole on 'Number'; RAGHAVAN, N. S. on 'One'",
+     "typed": "ILLUSTRATION · EMPLOYEE · NO. · RAGHAVAN, N. S.",
      "gap_after": 0.35
     },
     {
      "id": 20,
      "text": "And the first ever chauffeur of an Infosys vehicle: a rented Vespa scooter.",
      "spoken": "And the first ever chauffeur of an Infosys vehicle: a rented Vespa scooter.",
-     "hero": "PLAN 2A: a cut-paper scooter (generic, no brand drawn) with A RENTED VESPA · 1983 in plain type, Murthy's words as source",
-     "typed": "",
+     "hero": "2A: a generic cut-paper scooter rolls a short way on 'chauffeur'; a pencil link from the tag to its seat on 'vehicle'; its hire tag 'rented'; A VESPA SCOOTER, RENTED on 'Vespa'",
+     "typed": "its chauffeur · rented · A VESPA SCOOTER, RENTED · THE FIRST INFOSYS VEHICLE · 1983",
      "gap_after": 0.6
     },
     {
      "id": 21,
      "text": "Three founders spent years in the United States.",
      "spoken": "Three founders spent years in the United States.",
-     "hero": "PLAN 2B: three of the seven paper figures slide across to a US panel strip",
-     "typed": "",
+     "hero": "2B: UNITED STATES card with a year ruler '81-'91; three figures of THE CHAIN walk off it onto the card's three rows on 'United States'",
+     "typed": "UNITED STATES · '81 ... '91 · ONE TICK = ONE YEAR · INFOSYS PROSPECTUS (NASDAQ) · 11 MAR 1999",
      "gap_after": 0.3
     },
     {
      "id": 22,
      "text": "Nandan Nilekani on marketing, until 1987. K. Dinesh and S. D. Shibulal on projects, for about a decade.",
      "spoken": "Nandan Nilekani on marketing, until nineteen eighty-seven. K. Dinesh and S. D. Shibulal on projects, for about a decade.",
-     "hero": "PLAN 2B: NILEKANI · MARKETING, US, TO 1987; DINESH · SHIBULAL · PROJECTS, ABOUT A DECADE (1999 prospectus roles)",
-     "typed": "",
+     "hero": "2B: a year slip pulls out from under each figure on its name: NILEKANI, NANDAN · MARKETING to 1987, DINESH, K. · PROJECTS to 1990, SHIBULAL, S. D. · PROJECTS to 1991 (1999 prospectus); ≈ A DECADE on 'decade'",
+     "typed": "NILEKANI, NANDAN · MARKETING · TO 1987 · DINESH, K. · PROJECTS · TO 1990 · SHIBULAL, S. D. · PROJECTS · TO 1991 · ≈ A DECADE",
      "gap_after": 0.5
     },
     {
      "id": 23,
      "text": "They paid their way, Murthy said, by collecting advances from customers.",
      "spoken": "They paid their way, Murthy said, by collecting advances from customers.",
-     "hero": "PLAN 2B: ADVANCES FROM CUSTOMERS (Murthy, Computerworld 2006) as a paper receipt slip",
-     "typed": "",
+     "hero": "2B: the ADVANCE slip tears off a receipt pad on 'advances'; his words on a small RECREATION clipping lit (Computerworld, 1 Aug 2006); the three figures walk back into the chain",
+     "typed": "RECEIPT · ADVANCE · PAID BEFORE THE WORK · COMPUTERWORLD · 1 AUG 2006 · (his words, RECREATION) · RECREATION",
      "gap_after": 0.6
     },
     {
      "id": 24,
      "text": "At home, everything took time. In Murthy's words, a telephone connection took a year.",
      "spoken": "At home, everything took time. In Murthy's words, a telephone connection took a year.",
-     "hero": "PLAN 2C: 1C's rotary phone again; a 12-month strip pulled out: 1 YEAR",
-     "typed": "",
+     "hero": "2C: ONE TAB = ONE MONTH: 1C's rotary phone again, 12 month tabs pulled out on 'telephone', ≈ 1 YEAR on 'year'",
+     "typed": "AT HOME, THE 1980s · ONE TAB = ONE MONTH · PHONE LINE · J F M ... D · ≈ 1 YEAR · N. R. NARAYANA MURTHY · WHARTON TALK · 20 MAY 2001 · A YEAR, TWO YEARS: HIS WORDS",
      "gap_after": 0.35
     },
     {
      "id": 25,
      "text": "A licence to import a computer took two years.",
      "spoken": "A licence to import a computer took two years.",
-     "hero": "PLAN 2C: a crate / import form, 24 months: 2 YEARS (a computer licence)",
-     "typed": "",
+     "hero": "2C: an import crate; 24 month tabs on the same scale; ≈ 2 YEARS on 'two'",
+     "typed": "COMPUTER IMPORT LICENCE · IMPORT · ≈ 2 YEARS",
      "gap_after": 0.35
     },
     {
      "id": 26,
      "text": "Even foreign currency for a work trip took about fifteen days.",
      "spoken": "Even foreign currency for a work trip took about fifteen days.",
-     "hero": "PLAN 2C: ≈ 15 DAYS (foreign currency, PARAPHRASE)",
-     "typed": "",
+     "hero": "2C: a generic currency note; a sliver of half a tab; ≈ 15 DAYS · PARAPHRASE on 'fifteen'",
+     "typed": "FOREX FOR A TRIP · ≈ 15 DAYS · PARAPHRASE",
      "gap_after": 0.5
     },
     {
      "id": 27,
      "text": "He later called those first ten years interminable and frustrating.",
      "spoken": "He later called those first ten years interminable and frustrating.",
-     "hero": "PLAN 2D: Murthy's 2001 sentence on a RECREATION page, highlighted on 'interminable'",
-     "typed": "",
+     "hero": "2D: his 2001 sentences on a RECREATION page, 'interminable and frustrating' highlighted on its words; ten year tabs '81-'90 lit on 'ten'; the camera pushes in on the page",
+     "typed": "1981–1990 · TEN YEARS · '81 ... '90 · REFLECTIONS OF AN ENTREPRENEUR · WHARTON · 20 MAY 2001 · (his words, RECREATION) · RECREATION · ONLY HIS PUBLISHED WORDS (KNOWLEDGE AT WHARTON)",
      "gap_after": 0.35
     },
     {
      "id": 28,
      "text": "They kept their heads above water, he said, but they were floundering.",
      "spoken": "They kept their heads above water, he said, but they were floundering.",
-     "hero": "PLAN 2D: 'floundering' highlighted; a paper boat? (no: his words only)",
-     "typed": "",
+     "hero": "2D: 'floundering' highlighted on its word (still pushed in on the page)",
+     "typed": "(his words, RECREATION)",
      "gap_after": 0.7
     },
     {
      "id": 29,
      "text": "Then, in 1990, an outside investor was ready to buy the company.",
      "spoken": "Then, in nineteen ninety, an outside investor was ready to buy the company.",
-     "hero": "PLAN 2E: 1990 · AN OUTSIDE INVESTOR (a sealed offer card)",
-     "typed": "",
+     "hero": "2E: a sealed offer envelope, 1990 · FROM AN EXTERNAL INVESTOR lit on 'nineteen' (the chain re-tagged 1990); it opens on 'ready' (the wax seal splits) and 1D's flap card A slides out",
+     "typed": "1990 · FROM AN EXTERNAL INVESTOR · A · 1990 · AN OFFER TO SELL THE COMPANY · PRICE: $ ? · OPEN QUESTION A · ANSWERED",
      "gap_after": 0.35
     },
     {
      "id": 30,
      "text": "For $1 million.",
      "spoken": "For one million dollars.",
-     "hero": "PLAN 2E: OPEN QUESTION A answered: the flap opens: $1 MILLION (Forbes India's account, 2009)",
-     "typed": "",
+     "hero": "2E: the camera pushes in as flap A opens on 'million': $1 MILLION; ring A (OPEN QUESTION A answered)",
+     "typed": "$1 MILLION",
      "gap_after": 0.7
     },
     {
      "id": 31,
      "text": "According to Forbes India, the other founders wanted to sell.",
      "spoken": "According to Forbes India, the other founders wanted to sell.",
-     "hero": "PLAN 2E: FORBES INDIA'S ACCOUNT · 5 JUN 2009",
-     "typed": "",
+     "hero": "2E: pull back: FORBES INDIA'S ACCOUNT · 5 JUN 2009 on 'Forbes'; OTHER FOUNDERS: SELL on 'sell'",
+     "typed": "FORBES INDIA'S ACCOUNT · 5 JUN 2009 · OTHER FOUNDERS: SELL · THE MAGAZINE'S ACCOUNT, NOT A QUOTE",
      "gap_after": 0.35
     },
     {
      "id": 32,
      "text": "Murthy offered to buy them out, even though he didn't have the money.",
      "spoken": "Murthy offered to buy them out, even though he didn't have the money.",
-     "hero": "PLAN 2E: the chain holds together; BUY-OUT OFFER, NO MONEY IN HAND (their account)",
-     "typed": "",
+     "hero": "2E: MURTHY: A BUY-OUT OFFER on 'buy', NO MONEY IN HAND on 'money'",
+     "typed": "MURTHY: A BUY-OUT OFFER · NO MONEY IN HAND",
      "gap_after": 0.5
     },
     {
      "id": 33,
      "text": "They did not sell.",
      "spoken": "They did not sell.",
-     "hero": "PLAN 2E: NOT SOLD stamped on the offer card",
-     "typed": "",
+     "hero": "2E: NOT SOLD stamped into the empty envelope on 'not'; the chain at the dock pinged, still together",
+     "typed": "NOT SOLD",
      "gap_after": 0.6
     },
     {
      "id": 34,
      "text": "A year later, the rules changed.",
      "spoken": "A year later, the rules changed.",
-     "hero": "PLAN 2F: NEXT: III · THE ISSUE; the arrow out left into the turn",
-     "typed": "",
+     "hero": "2F: a tear-off desk calendar flips 1990 -> 1991 on 'later'; ONE YEAR ON; NEXT: III · THE ISSUE on 'changed'; the coral arrow out left; the turn (U2, J3)",
+     "typed": "1990 · 1991 · ONE YEAR ON · NEXT: III · THE ISSUE",
      "gap_after": 2.8
     }
    ]
@@ -290,120 +290,120 @@
      "id": 35,
      "text": "In 1991 came India's economic reforms.",
      "spoken": "In nineteen ninety-one came India's economic reforms.",
-     "hero": "PLAN 3A: 1991 · THE ECONOMIC REFORMS (no politics)",
-     "typed": "",
+     "hero": "3A: 1991 (coral) on 'nineteen'; THE ECONOMIC REFORMS on 'economic' (no politics); the chain re-tagged 1991",
+     "typed": "1991 · THE ECONOMIC REFORMS · A PICTURE FOR HIS WORD · WHARTON TALK · 20 MAY 2001 · RECREATION · EXCERPT · INFOSYS 20-F · FILED 15 JUN 2026",
      "gap_after": 0.35
     },
     {
      "id": 36,
      "text": "Murthy called them the lifeboat that rescued Infosys.",
      "spoken": "Murthy called them the lifeboat that rescued Infosys.",
-     "hero": "PLAN 3A: 'lifeboat' in Murthy's 2001 words on a RECREATION page",
-     "typed": "",
+     "hero": "3A: a paper lifebuoy dropped on 'lifeboat'; his words on a RECREATION page (excerpt), 'lifeboat that rescued Infosys' highlighted",
+     "typed": "(his words, RECREATION · EXCERPT)",
      "gap_after": 0.35
     },
     {
      "id": 37,
      "text": "Infosys's own filings still say it benefited from the liberalisation that began then.",
      "spoken": "Infosys's own filings still say it benefited from the liberalisation that began then.",
-     "hero": "PLAN 3A: the 2026 20-F's sentence on liberalisation (words only, no governments credited)",
-     "typed": "",
+     "hero": "3A: the 2026 20-F's sentence on a RECREATION page (excerpt, no government named), 'liberalization' highlighted on 'liberalisation'",
+     "typed": "(the filing's words, RECREATION · EXCERPT)",
      "gap_after": 0.6
     },
     {
      "id": 38,
      "text": "In February 1993, Infosys offered its shares to the public, at ₹95 each.",
      "spoken": "In February nineteen ninety-three, Infosys offered its shares to the public, at ninety-five rupees each.",
-     "hero": "PLAN 3B: FEB 1993 · ₹95 A SHARE: a share application form (RECREATION / EXAMPLE, published words only)",
-     "typed": "",
+     "hero": "3B: a generic share-application form (RECREATION · AN EXAMPLE): DATE filled on 'February' (the chain re-tagged 1993), PRICE PER SHARE 95 on 'ninety-five'; ₹95 A SHARE lands",
+     "typed": "₹95 · A SHARE · FEB 1993 ISSUE · INFOSYS 20-F · SHARE APPLICATION FORM · PUBLIC ISSUE · DATE · NO. OF EQUITY SHARES · PRICE PER SHARE (₹) · SIGNATURE · Feb 1993 · 95 · GENERIC RECREATION · AN EXAMPLE",
      "gap_after": 0.35
     },
     {
      "id": 39,
      "text": "That was ₹10 of face value, plus a premium of ₹85.",
      "spoken": "That was ten rupees of face value, plus a premium of eighty-five.",
-     "hero": "PLAN 3B: ₹95 = ₹10 FACE VALUE + ₹85 PREMIUM as stacked paper blocks (9.5x face value)",
-     "typed": "",
+     "hero": "3B: two paper blocks on ONE scale in ₹10 bands: ₹10 FACE VALUE drops in on 'ten', the coral ₹85 PREMIUM (8.5 bands) on 'eighty-five'",
+     "typed": "₹10 FACE VALUE · ₹85 PREMIUM · BUSINESS TODAY · 9 JAN 2011 · ONE BAND = ₹10",
      "gap_after": 0.35
     },
     {
      "id": 40,
      "text": "About $3 a share, at the exchange rate of the time.",
      "spoken": "About three dollars a share, at the exchange rate of the time.",
-     "hero": "PLAN 3B: ≈ $3.16 A SHARE · AT ₹30.04 PER $ · FEB 1993 · FRED · COMPUTED",
-     "typed": "",
+     "hero": "3B: ≈ $3.16 A SHARE lands on 'three'",
+     "typed": "≈ $3.16 A SHARE · AT ₹30.04 PER $ · FEB 1993 · AVERAGE · FRED · COMPUTED",
      "gap_after": 0.5
     },
     {
      "id": 41,
      "text": "Business Today later wrote that the issue almost bombed.",
      "spoken": "Business Today later wrote that the issue almost bombed.",
-     "hero": "PLAN 3C: BUSINESS TODAY · 9 JAN 2011: 'ALMOST BOMBED' as the magazine's words on a clipping RECREATION",
-     "typed": "",
+     "hero": "3C: two accounts kept apart by a dashed fold; left, a Business Today clipping (RECREATION, 9 JAN 2011), 'almost bombed' lit on 'almost'; right, a card lying face down (ACCOUNT 2)",
+     "typed": "BUSINESS TODAY · 9 JAN 2011 · (the magazine's words, RECREATION) · RECREATION · ACCOUNT 2",
      "gap_after": 0.3
     },
     {
      "id": 42,
      "text": "Investors thought the premium too high for an obscure company.",
      "spoken": "Investors thought the premium too high for an obscure company.",
-     "hero": "PLAN 3C: the premium 'too high for an obscure company' (BT's words)",
-     "typed": "",
+     "hero": "3C: 'too high for an obscure company' lit on its words",
+     "typed": "(the magazine's words, RECREATION)",
      "gap_after": 0.4
     },
     {
      "id": 43,
      "text": "It scraped through, the magazine said, after Morgan Stanley picked up 13% of the company.",
      "spoken": "It scraped through, the magazine said, after Morgan Stanley picked up thirteen percent of the company.",
-     "hero": "PLAN 3C: 13% of a paper disc lifted out: MORGAN STANLEY · 13% (BUSINESS TODAY'S ACCOUNT)",
-     "typed": "",
+     "hero": "3C: 'scraped through' and '13 per cent' lit; a paper disc's 13% wedge lifted out on 'thirteen': MORGAN STANLEY · 13% · OF THE EQUITY",
+     "typed": "MORGAN STANLEY · 13% · OF THE EQUITY",
      "gap_after": 0.5
     },
     {
      "id": 44,
      "text": "In Forbes India's account, the issue was undersubscribed, and the bank that ran it had to convince investors.",
      "spoken": "In Forbes India's account, the issue was undersubscribed, and the bank that ran it had to convince investors.",
-     "hero": "PLAN 3C: FORBES INDIA (NEMISH SHAH'S ACCOUNT) · 2 FEB 2015: UNDERSUBSCRIBED; ENAM HAD TO CONVINCE INVESTORS (separate card)",
-     "typed": "",
+     "hero": "3C: the right card turns over on 'Forbes': FORBES INDIA · 2 FEB 2015 · NEMISH SHAH'S ACCOUNT, UNDERSUBSCRIBED, INVESTORS HAD TO BE CONVINCED, THE BANK: ENAM, each on its word",
+     "typed": "FORBES INDIA · 2 FEB 2015 · NEMISH SHAH'S ACCOUNT · UNDERSUBSCRIBED · INVESTORS HAD TO · BE CONVINCED · THE BANK: ENAM",
      "gap_after": 0.5
     },
     {
      "id": 45,
      "text": "It raised about $4.4 million, around ₹13 crore at the time.",
      "spoken": "It raised about four point four million dollars, around thirteen crore rupees at the time.",
-     "hero": "PLAN 3D: $4.4 MILLION (INFOSYS, 1999 PROSPECTUS) ≈ ₹13.2 CRORE (COMPUTED, FRED FEB 1993)",
-     "typed": "",
+     "hero": "3D: RAISED IN THE ISSUE: $4.4 MILLION on 'four', ≈ ₹13.2 CRORE on 'thirteen' (FRED, COMPUTED); a bundle of generic share certificates; 1D's flap B laid out, shut",
+     "typed": "RAISED IN THE ISSUE · $4.4 MILLION · INFOSYS PROSPECTUS (NASDAQ) · 11 MAR 1999 · ≈ ₹13.2 CRORE · AT ₹30.04 PER $ · FEB 1993 · AVERAGE · FRED · COMPUTED · SHARE CERTIFICATE · EXAMPLE · ₹10 SHARES · B · 1993 · THE FIRST PUBLIC ISSUE · OPENS AT STOP VI",
      "gap_after": 0.5
     },
     {
      "id": 46,
      "text": "The shares began trading in June 1993.",
      "spoken": "The shares began trading in June nineteen ninety-three.",
-     "hero": "PLAN 3D: LISTED · JUN 1993 (20-F)",
-     "typed": "",
+     "hero": "3D: LISTED · JUN 1993 stamped on the top certificate on 'June'",
+     "typed": "LISTED · JUN 1993",
      "gap_after": 0.35
     },
     {
      "id": 47,
      "text": "A hundred of them had cost ₹9,500. Keep them in mind.",
      "spoken": "A hundred of them had cost nine thousand five hundred rupees. Keep them in mind.",
-     "hero": "PLAN 3D: 100 SHARES = ₹9,500 as a paper bundle (keeps OPEN QUESTION B for VI)",
-     "typed": "",
+     "hero": "3D: a coral string tied round the bundle on 'hundred'; 100 SHARES = ₹9,500 on 'nine'; flap B lit, still shut, ringed, THIS BUNDLE RETURNS AT STOP VI on 'Keep'",
+     "typed": "100 SHARES = · ₹9,500 · 100 SHARES: ₹ ? · THIS BUNDLE RETURNS AT STOP VI",
      "gap_after": 0.6
     },
     {
      "id": 48,
      "text": "The same year, Infosys acquired land in Electronics City, Bengaluru: about five acres.",
      "spoken": "The same year, Infosys acquired land in Electronics City, Bengaluru: about five acres.",
-     "hero": "PLAN 3E: ELECTRONICS CITY · ≈ 5 ACRES · 1993 (a land plot cut-out; 1999 prospectus)",
-     "typed": "",
+     "hero": "3E: a plot printed on the card is cut out on 'land', lifts, pegs and a coral string go round it; the camera pushes in and pulls back: ELECTRONICS CITY, BENGALURU · ACQUIRED 1993, ≈ 5 ACRES on 'five'",
+     "typed": "ELECTRONICS CITY · BENGALURU · ACQUIRED 1993 · ≈ 5 ACRES · INFOSYS PROSPECTUS (NASDAQ) · 11 MAR 1999",
      "gap_after": 0.5
     },
     {
      "id": 49,
      "text": "What it built there was a way of working.",
      "spoken": "What it built there was a way of working.",
-     "hero": "PLAN 3F: NEXT: IV · THE MODEL; the arrow out right",
-     "typed": "",
+     "hero": "3F: a cut-paper building, its outline cut; NEXT: IV · THE MODEL on 'working'; the coral arrow out right; the turn (U3, J4)",
+     "typed": "NEXT: IV · THE MODEL",
      "gap_after": 2.8
     }
    ]

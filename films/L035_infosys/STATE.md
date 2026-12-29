@@ -1,6 +1,6 @@
 # L035_infosys: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (29 Dec 2026)
+STATE: STAGE 2 DONE (29 Dec 2026): chapters I-III built; IV-VI and the finale are placeholders (stages 3-4)
 
 Long cinematic film, 1920x1080, **7:04.4 (424.383 s)**, 99 lines, **1,252 spoken words** (by `split()`; 1,290 counting
 hyphenated parts), 6 takes (= the 6 chapters; lines 98-99, the finale, are
@@ -285,6 +285,202 @@ felt on the way down (the camera now swings toward the fold).
   cotton-card concertina on graphite felt from above, paper engineering, paper-doll founders, coral, one dot = one person
   (L035)" when the film ships.
 
+## Done (stage 2, 29 Dec 2026): chapters II-III
+
+- `chapters/ch02.py` (row 2, y 4,200, travelled LEFT: 2A..2F at x = 27,000 ... 0; the dock is each panel's TOP-LEFT
+  corner) and `chapters/ch03.py` (row 3, y 8,400, RIGHT: 3A..3F at x = 0 ... 27,000; dock TOP-RIGHT). All six panels of each
+  row are used; every station is laid out on arrival (pale labels, "?" figures, dashed outlines where a block or the
+  lifebuoy will land, a card lying face down, flaps shut) and calls `ctx.hop`. Each module's docstring lists its stations.
+  **Paper objects that move** (cards only for labels and sources): a strip map that unfolds panel by panel, a staff tag
+  punched hole by hole, a generic scooter that rolls, three of THE CHAIN's figures walking off to a US card and back, year
+  slips and month strips pulled out on one scale, a receipt slip torn off its pad, a crate, a note, ten year tabs lit in
+  turn, an envelope whose wax seal splits and whose card (1D's flap A) slides out and opens, a rubber stamp, a tear-off
+  calendar, a lifebuoy dropped, a form filled in by hand, blocks dropped onto a scale, a disc whose wedge lifts out, a card
+  that turns over, a bundle of certificates stamped and tied with string, a plot cut out of the card with pegs and a
+  string, a building cut out.
+- **Camera moves that reveal**: 2D pushes in on Murthy's page (zoom 1.24-1.27) from "interminable" to the end of line 28
+  (the year tabs and the dock wholly out of frame); 2E pushes in on flap card A as it opens on "million" (zoom 1.28-1.30;
+  the envelope's printed lines sit wholly under the caption mask) and pulls back on "Forbes"; 3E pushes in on the plot as it
+  is cut (zoom 1.6, every label wholly out) and pulls back on "Bengaluru" to reveal ELECTRONICS CITY / BENGALURU / ≈ 5
+  ACRES. (Push-ins elsewhere were rejected: at zoom > 0.92 the chain's year tag at the dock, or a neighbouring text block,
+  ends up cut by the frame.)
+- **THE CHAIN**: re-tagged 1983 (2A, on "Bengaluru"), 1990 (2E, on "nineteen"), 1991 (3A, on "economic"), 1993 (3B, on
+  "ninety-three"), each with a coral ping at the dock. In 2B its figures 4, 5, 6 walk off to the US card's three rows on
+  "United States" and walk back from E(23) − 0.55 (`ctx.chain_away`, see below); in 2E it is pinged on "not" (NOT SOLD:
+  the seven still together). `ctx.tags` now ends with 1993.
+- **items.py** ("stage-2 items" at the end; listed in its docstring): `FoldMap`, `IdTag`, `Scooter`, `TabStrip`, `Crate`,
+  `Banknote`, `PhrasePage` (a SpeechPage that highlights a PHRASE: hi = [(line, phrase, t)]), `InkStamp` (L034's, coral),
+  `SlideFlap` (a moving Flap; `skeys` folds it while inside an envelope), `OfferEnvelope`, `TearCalendar`, `Lifebuoy`, `AppForm`, `BlockStack`, `PaperDisc`,
+  `ShareBundle`, `LandPlot`, `ReceiptPad`, `FlipCard`. Two stage-1 items got an argument (defaults unchanged, chapter 1
+  renders the same): **`Chain(counts=[(t, n)], away=[(t_go, t_back, [i...], [(x, y, s)...], dur)])`** (figures walk off
+  to their own points and back; counts lets the chain shrink or grow, e.g. stage 3's "shared with the people who built it")
+  and **`Flap(open_to=)`** (pi = the stage-1 behaviour: the flap turns flat over the title; 0.62 pi = it stands up and the
+  title stays readable: use it whenever a flap opens).
+- **scene.py**: ONE small edit, not geometry: `ctx.chain_counts` / `ctx.chain_away` (lists, empty by default) are passed
+  to `Chain(...)`; append to them from a chapter.
+- `facts.py` **STAGE-2 BLOCK** (after stage 1's FILM BLOCK, above the "later stages" line; the MODEL BLOCK and the FILM
+  BLOCK untouched: facts.py's first 996 lines are byte-identical to stage 1's; a copy of the block is in
+  `tools/long_film/L035/facts/stage2_block.py`): every on-screen string of chapters 2-3 not already in stage 1's block,
+  computed and asserted; quotes asserted against the research docstring (`_in_doc`, whitespace-normalised): `BLR_YEAR` /
+  map strings, `SRC_NSR_S` (= `SRC_AR2000`), `NSR_*` (EMPLOYEE NO. 1, RAGHAVAN, N. S.: surname first on a staff tag),
+  `SCOOTER_*`, `US_ROWS` (1981-87 / 1981-90 / 1981-91 asserted inside the 1999 prospectus roles in `FOUNDERS`), `US_AXIS`,
+  `US_END_S`, `US_DECADE_S`, `ADV_*` (`MURTHY_ADVANCES`), `WAITS` (12, 24 and 15 / 30.44 = 0.493 months on one scale),
+  `UNIT_TAB`, `TEN_*` (`MURTHY_TEN_YEARS`, '81-'90), `OFFER_*` ($1 MILLION, AN EXTERNAL INVESTOR = Forbes India's word),
+  `FLAP_A`, `FI09_ROWS` (each asserted inside `NEAR_SALE["account"]`), `CAL_FROM/TO`, `YEAR_ON_S`, `NEXT_2`, `REFORM_*`,
+  `LIB_FULL` / `LIB_EXCERPT` (the 2026 20-F's sentence; the excerpt drops "by the successive Indian governments": no
+  government named), `ISSUE_MONTH_S`, `ISSUE_USD_S` (≈ $3.16), `BAND_RS`, `BANDS_PAR/PREM` (1 and 8.5), `FORM_*`,
+  `ISSUE_SRC_A/B`, `FRED93_A/B`, `BT_WORDS` (BT's three sentences, asserted), `MS_*`, `FI15_*` (re-worded for rule 5),
+  `ACCOUNT_TAGS`, `LISTED_S`, `LOT_HEAD_S`, `CERT_*`, `FLAP_B`, `BUNDLE_NOTE_S`, `LAND_*`, `NEXT_3`.
+  `python3 films/L035_infosys/facts.py`: every assert passes.
+- `script.json`: hero / typed of lines 18-49 rewritten to what is built (`tools/long_film/L035/heroes35_s2.py`: asserts id /
+  text / spoken / gap_after of all 99 lines against the frozen copy and that nothing else changes). `make_beats.py`:
+  **0 warnings**, 7:04.4. The voice files are untouched (md5 of `audio/words.json`, `timing.json`, `narration.m4a` as in
+  `voice_hash.txt`).
+- `photos.json`: recreations **R2** (chapter II's drawings) and **R3** (chapter III's); `credits.md` (draft) the same. No
+  photo used or searched (P04, the BSE tower, was NOT put in 3D: our facts do not say the 1993 listing was on the BSE, and
+  the issue itself was on the Bangalore Stock Exchange; a BSE photo beside LISTED · JUN 1993 would mislead).
+
+### What chapter 2 contains (II · THE WAIT, lines 18-34)
+
+- A (18-20) a paper STRIP MAP folded in three unfolds (on "company"); a coral route PUNE (1981 · REGISTERED) -> BENGALURU
+  (BANGALORE), BY 1983 lit as the route arrives on "Bengaluru" (the chain re-tagged 1983); ALL FROM MURTHY'S NOTE · ANNUAL
+  REPORT · 11 APR 2000. A paper STAFF TAG (ILLUSTRATION, an eyelet and string): EMPLOYEE NO., the numeral 1 PUNCHED through
+  it hole by hole on "Number", RAGHAVAN, N. S. on "One". A GENERIC cut-paper scooter (no maker's design) rolls 330 px on
+  "chauffeur" (wheels turning), a coral pencil link 'its chauffeur' from the tag to its seat on "vehicle", its hire tag
+  'rented' on "rented", A VESPA SCOOTER, RENTED on "Vespa" and THE FIRST INFOSYS VEHICLE · 1983 on "vehicle".
+- B (21-23) UNITED STATES: a card with a year ruler '81-'91 (ONE TICK = ONE YEAR); on "United States" three of THE CHAIN's
+  figures walk off it to the card's three rows; on each name a year slip pulls out from under its figure: NILEKANI, NANDAN
+  · MARKETING to 1987 (TO 1987 on "nineteen"), DINESH, K. · PROJECTS to 1990, SHIBULAL, S. D. · PROJECTS to 1991 (TO 1990
+  / TO 1991 and ≈ A DECADE on "decade"); INFOSYS PROSPECTUS (NASDAQ) · 11 MAR 1999. Left: a receipt pad (RECEIPT /
+  ADVANCE / PAID BEFORE THE WORK: an illustration) whose slip tears off on "advances", and his words on a small RECREATION
+  clipping (COMPUTERWORLD · 1 AUG 2006, "advances from / our customers" lit); the three walk back as the line ends.
+- C (24-26) AT HOME, THE 1980s · ONE TAB = ONE MONTH: 1C's rotary phone again with 12 month tabs pulled out on
+  "telephone" (≈ 1 YEAR on "year"), an import crate with 24 tabs (≈ 2 YEARS on "two"), a generic currency note with a sliver
+  of 0.49 of a tab (≈ 15 DAYS · PARAPHRASE on "fifteen"): three strips on ONE month scale; N. R. NARAYANA MURTHY · WHARTON
+  TALK / 20 MAY 2001 · A YEAR, TWO YEARS: HIS WORDS.
+- D (27-28) his sentences on a RECREATION page (REFLECTIONS OF AN ENTREPRENEUR · WHARTON · 20 MAY 2001; RECREATION · ONLY HIS
+  PUBLISHED WORDS (KNOWLEDGE AT WHARTON)), 'interminable and frustrating' highlighted on its words, 'floundering' on its
+  word; ten year tabs '81-'90 (1981–1990 · TEN YEARS) lit one by one on "ten"; the camera pushes in on the page.
+- E (29-33) a sealed envelope: 1990 · FROM AN EXTERNAL INVESTOR (lit on "nineteen"; the chain re-tagged 1990); on "ready"
+  its coral wax seal splits, the flap opens and 1D's flap card A (1990 · AN OFFER TO SELL THE COMPANY / PRICE: $ ? / OPEN
+  QUESTION A · ANSWERED) slides out folded and opens out; the camera pushes in and the flap opens on "million": $1 MILLION
+  (the flap stands up: the title stays readable); ring A on "dollars";
+  pull back: FORBES INDIA'S ACCOUNT · 5 JUN 2009 on "Forbes", OTHER FOUNDERS: SELL on "sell", MURTHY: A BUY-OUT OFFER on
+  "buy", NO MONEY IN HAND on "money", THE MAGAZINE'S ACCOUNT, NOT A QUOTE; NOT SOLD stamped into the empty envelope on
+  "not", the chain at the dock pinged.
+- F (34) a tear-off desk calendar flips 1990 -> 1991 on "later"; ONE YEAR ON; NEXT: III · THE ISSUE (lit 0.35 s after
+  "later", so it is read before the whip); the coral
+  arrow out LEFT at E(34) − 0.05; Veil 0.30; then scene.py's turn (U2 printed with stage 1's `PAYOFF[2]`, the fold down to
+  J3).
+
+### What chapter 3 contains (III · THE ISSUE, lines 35-49)
+
+- A (35-37) 1991 (coral, on "nineteen") · THE ECONOMIC REFORMS (on "economic"; no politics); a paper lifebuoy (A PICTURE FOR
+  HIS WORD; a dashed ring shows where it lands) dropped on "lifeboat" beside his words on a RECREATION page (WHARTON TALK ·
+  20 MAY 2001 · RECREATION · EXCERPT, "lifeboat that rescued Infosys" lit); the 2026 20-F's sentence (EXCERPT: "We have also
+  benefited from the liberalization and deregulation of the Indian economy ... since 1991.", INFOSYS 20-F · FILED 15 JUN
+  2026) on a second page, "liberalization" lit on "liberalisation"; the chain re-tagged 1991.
+- B (38-40) ₹95 A SHARE (lands on "ninety-five") · FEB 1993 ISSUE · INFOSYS 20-F; a GENERIC share-application form
+  (GENERIC RECREATION · AN EXAMPLE): DATE "Feb 1993" written by hand on "February" (the chain re-tagged 1993), PRICE PER
+  SHARE "95" on "ninety-five"; two paper blocks on ONE scale cut in ₹10 bands (ONE BAND = ₹10): ₹10 FACE VALUE drops in on
+  "ten", the coral ₹85 PREMIUM (8.5 bands) on "eighty-five" (BUSINESS TODAY · 9 JAN 2011); ≈ $3.16 A SHARE on "three" (AT
+  ₹30.04 PER $ · FEB 1993 / AVERAGE · FRED · COMPUTED).
+- C (41-44) two accounts kept apart by a dashed fold: left, a Business Today clipping (BUSINESS TODAY · 9 JAN 2011, its three
+  sentences, RECREATION) with 'almost bombed' lit on "almost", 'too high for an obscure company' on "too", 'scraped through'
+  on "scraped", '13 per cent' on "thirteen"; a paper disc whose 13% wedge lifts out on "thirteen": MORGAN STANLEY · 13% ·
+  OF THE EQUITY. Right, a card lying face down (ACCOUNT 2) turns over on "Forbes": FORBES INDIA · 2 FEB 2015 · NEMISH SHAH'S
+  ACCOUNT, UNDERSUBSCRIBED on its word, INVESTORS HAD TO / BE CONVINCED on "convince", THE BANK: ENAM on "bank".
+- D (45-47) RAISED IN THE ISSUE: $4.4 MILLION on "four" (INFOSYS PROSPECTUS (NASDAQ) / 11 MAR 1999), ≈ ₹13.2 CRORE on
+  "thirteen" (FRED, COMPUTED); a bundle of 100 GENERIC certificates (SHARE CERTIFICATE / EXAMPLE · ₹10 SHARES) stamped
+  LISTED · JUN 1993 on "June", tied with a coral string on "hundred"; 100 SHARES = ₹9,500 (on "nine"); 1D's flap B (1993 ·
+  THE FIRST PUBLIC ISSUE / 100 SHARES: ₹ ? / OPENS AT STOP VI) lit on "Keep", still SHUT, ringed; THIS BUNDLE RETURNS AT
+  STOP VI on "Keep".
+- E (48) a plot printed faintly on the card is CUT OUT on "land", lifts, four pegs and a coral surveyor's string go round
+  it; the camera pushes in on it and pulls back on "Bengaluru": ELECTRONICS CITY (on "Electronics"), BENGALURU / ACQUIRED
+  1993, ≈ 5 ACRES (on "five"); INFOSYS PROSPECTUS (NASDAQ) · 11 MAR 1999.
+- F (49) a cut-paper building (its outline cut on "built"); NEXT: IV · THE MODEL on "built"; the coral arrow out RIGHT at
+  E(49) − 0.05; Veil 0.30; then scene.py's turn (U3 printed with `PAYOFF[3]`, the fold down to J4 and the ch4 placeholder).
+
+### Checked (stage 2; final code, final timing)
+
+- `out/contact_ch02.jpg` (30 stills: one per line + the map unfolding, the punch, the roll, the walk, the tear, the strips,
+  the year tabs, the push-in, the card sliding, the flap opening, the stamp, the calendar) and `out/contact_ch03.jpg` (30:
+  + the lifebuoy, the form, both blocks, the wedge, the card turning, the stamp, the string, flap B, the cut, the push-in,
+  the pull-back); 1080p sheets of every station (`scratchpad/L035/s2a.jpg`, `s2_sheet.jpg`, `s3_sheet.jpg`); crops at every
+  figure that lands in III (`scratchpad/L035/lands.jpg`: "?" until the word, then the figure; never an in-between value);
+  the three turns (`out/strips_turns_s2.jpg`: 1->2, 2->3, 3->4, 6 frames each: payoffs printed, numerals re-inked, the chain
+  round the folds); the 720p drafts with the voice **`out/draft_ch02.mp4`** (77.8-142.5 s) and **`out/draft_ch03.mp4`**
+  (140.0-204.0 s), with frames pulled from them (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`).
+- `checks35.py films/L035_infosys 0 203.5 0.1`: **0 findings** (chapters 1-3 and the turns). `rule435.py films/L035_infosys
+  1 49`: only the accepted exceptions (line 11's name tags; the RECREATION pages of lines 27, 28, 36, 37, 42).
+  `make_beats.py`: 0 warnings. `python3 films/L035_infosys/facts.py`: every assert passes.
+- Fixed after the passes: the strip map's PUNE sub was clipped by the strip's end; the US year slips ran off the card (year
+  pitch 170 -> 140); the unit tag sat on the source line; the receipt slip's text ran below the slip and the Computerworld
+  page lost its third line; the scooter was a box on sticks (redrawn: cowl, leg shield, mudguard, saddle); the punched
+  numeral was too faint (holes now show the card below in shadow) and touched EMPLOYEE; the 2D push-in cut the year tabs at
+  the frame top (re-aimed: wholly out); flap card A's title ran off the card (2250 wide, as 1D) and the opened flap covered
+  the title (`Flap(open_to=0.62 pi)`); ring A was drawn under the card (z 40); the envelope's printed lines sat between the
+  74 % line and the caption mask during the push-in (re-aimed: wholly under it) and the first Forbes plate touched the 74 %
+  line (plates moved); 2C's month letters and the page headers were under 20 px caps (66); 2C's source overlapped ≈ 15
+  DAYS · PARAPHRASE; 3B was re-laid (the date note ran into ≈ $3.16; the heading row moved top left, the form shortened to 4
+  fields); 3D's ₹9,500 overlapped the prospectus note (note split), the string ran through the certificate's sub line and
+  the stamp (text moved into the quadrants the string leaves free), flap B slid under the bundle; the 20-F page's footer
+  fell under the caption band (page widened to 2 lines); the lifebuoy's corner was empty until it dropped (a dashed landing
+  ring now); in the first 720p draft flap card A stuck out of both sides of its envelope before it opened (2250 wide in a
+  1400-wide envelope): it now lies FOLDED inside and opens out as it slides (`SlideFlap(skeys=[(t, 0.55), (t2, 1.0)])`);
+  2F's and 3F's NEXT labels lit on the line's last word were readable for only 0.3-0.4 s before the turn's whip (now lit on
+  "later" + 0.35 and on "built").
+
+### For stage 3 (and 4), from stage 2
+
+- **Timing unchanged** (the voice is final). Chapter 4 starts at L(50) = 203.43 s; the 3->4 turn lands on J4 at L(50) −
+  0.45 and the chapter's first key is due at L(50) + 0.45 .. 0.55 on 4A (x 27,000, y 12,600: row 4 travels LEFT, the dock
+  is the panel's TOP-LEFT corner).
+- **THE CHAIN's tags so far**: 1981 (1E) -> 1983 (2A) -> 1990 (2E) -> 1991 (3A) -> 1993 (3B). Stage 3 can re-tag it in IV /
+  V (1994, 1999, 2004 ...) and can let it GROW with `ctx.chain_counts.append((t, n))` (n figures from t, centred on the
+  chain; drawn as identical figures) or send figures off with `ctx.chain_away` (2B is the model). A walk across a station
+  passes over its top band (the turn path and the hop are straight lines): keep the hop short or accept the overlap.
+- **Callbacks now on screen**: (a) 1D's flap A is ANSWERED (2E); flap B is still SHUT in 3D with its ring and THIS BUNDLE
+  RETURNS AT STOP VI: **6C** opens it (`Flap(..., open_t=, under=[...], open_to=0.62 * math.pi)` so the title stays
+  readable) and should show 3D's bundle again (`items.ShareBundle(..., F.CERT_S, F.CERT_SUB_S)`, its string already tied:
+  pass `tie_t` before the station's t_in); (b) 3B's `BlockStack` (₹10 bands) can return for the ESOP's ₹100 (5A: ten
+  bands) on the same unit; (c) 2C's `TabStrip` (one tab = one month) and 2D's year tabs suit IV / V time spans (12 / 23
+  years in VI: `TabStrip(labels=..., lit_seq=)`); (d) `InkStamp`, `FlipCard`, `PaperDisc` (shares of a whole: 68 % in 4B,
+  82 % NA), `PhrasePage` (phrase highlights for the 2004 GDM sentence, the Nasdaq words, "a huge success") are reusable.
+- Rule 5 habits from stage 2: rule435 strips digits, so "EMPLOYEE NO. 1" passes but a name like "N. S. RAGHAVAN" does not
+  (write it "RAGHAVAN, N. S." on a card); never type "a telephone connection", "the United States", "an outside investor",
+  "about a decade", "at the time", "keep them in mind", "a way of working", "Bengaluru, then Bangalore": re-word (PHONE
+  LINE, UNITED STATES, AN EXTERNAL INVESTOR, ≈ A DECADE, THIS BUNDLE RETURNS AT STOP VI ...). A quote on a RECREATION page
+  is the only accepted repeat.
+- Pages: `PhrasePage` rows need height: h = hs × 3.6 + n_lines × 1.62 × size + hs × 2.2 + 30 (ch03's `page()` helper
+  computes it); its footer must fit inside the page's text width (0.82 × w) or it overruns the page.
+- New sound-cue kinds from stage-2 items for stage 4: 'tick' (the punch, 0.18 each: 2A), 'tear' (the receipt slip: 2B),
+  'slide' (map, strips, envelope flap, card turning, calendar, disc wedge, plot lift, building), 'pencil' (route, string,
+  highlights, form fills, the bundle's string, the plot's string), 'pop' (plates, tag name, card rows), 'stamp' (NOT SOLD,
+  LISTED), 'drop' (the lifebuoy, the two blocks). Good fits: a hole-punch clack, a paper tear, a wax seal cracking, a
+  rubber-stamp thump, wooden blocks set down, string pulled tight.
+- Speed: a 30-still contact sheet takes about 10 s; checks35 over 0-203.5 s takes a few seconds; the 720p drafts ran on 3
+  workers (logs `scratchpad/L035/draft_ch02.log`, `draft_ch03.log`).
+
+### Unsure (stage 2)
+
+- **2B's three figures** are THE CHAIN's own (identical, unnamed); each walks to one founder's row (Nilekani, Dinesh,
+  Shibulal): the names are on the rows, never on the figures. The years are the 1999 prospectus's (1981-87, 1981-90,
+  1981-91); the voice says "about a decade" for the last two (9 and 10 years): ≈ A DECADE.
+- **The receipt pad** (RECEIPT / ADVANCE / PAID BEFORE THE WORK) is an illustration of what an advance is, not a document;
+  Murthy's own words sit beside it on a small RECREATION clipping (Computerworld, 1 Aug 2006), not read verbatim by the voice.
+- **The 20-F excerpt** leaves out "by the successive Indian governments" (marked "..." and EXCERPT) to keep the no-politics
+  rule; the owner may prefer the full sentence (it names no government).
+- **The lifebuoy** is a picture for "lifeboat" (labelled A PICTURE FOR HIS WORD), not a lifeboat; his word is on the page.
+- **2E**: NOT SOLD is stamped into the opened envelope (the offer), the chain pinged; no figure, tear or arrow suggests
+  conflict between the founders (Forbes India's account only, as plates).
+- **3C**: Business Today's "13 per cent of the company's equity" is shown as a 13% wedge of a disc labelled OF THE EQUITY;
+  the disc is the whole equity, the wedge what Morgan Stanley picked up (BT's account). The Forbes India card says THE
+  BANK: ENAM (their account: "it was Enam that took Infosys public in 1993").
+- **2F and 3F** hold for about one second each (lines 34 and 49 are 1.6-1.7 s): a calendar and a building, with NEXT: ...;
+  enough for a hand-off, not more.
+- `out/draft_ch01.mp4` is kept (stage 4 may delete it).
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **10.091 s**
@@ -335,8 +531,8 @@ felt on the way down (the camera now swings toward the fold).
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Reach, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The start | `chapters/ch01.py` | 1-17 | 0.40 | 77.92 | 77.5 s | 243 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The wait | `chapters/ch02.py` | 18-34 | 80.72 | 140.03 | 59.3 s | 177 | row 2 (y 4,200), left | placeholder (stage 2) |
-| 3 III The issue | `chapters/ch03.py` | 35-49 | 142.82 | 200.63 | 57.8 s | 180 | row 3 (y 8,400), right | placeholder (stage 2) |
+| 2 II The wait | `chapters/ch02.py` | 18-34 | 80.72 | 140.03 | 59.3 s | 177 | row 2 (y 4,200), left | BUILT (stage 2) |
+| 3 III The issue | `chapters/ch03.py` | 35-49 | 142.82 | 200.63 | 57.8 s | 180 | row 3 (y 8,400), right | BUILT (stage 2) |
 | 4 IV The model | `chapters/ch04.py` | 50-62 | 203.43 | 252.87 | 49.4 s | 173 | row 4 (y 12,600), left | placeholder (stage 3) |
 | 5 V The share | `chapters/ch05.py` | 63-78 | 255.67 | 324.24 | 68.6 s | 220 | row 5 (y 16,800), right | placeholder (stage 3) |
 | 6 VI Today | `chapters/ch06.py` | 79-97 | 327.04 | 405.18 | 78.1 s | 238 | row 6 (y 21,000), left | placeholder (stage 4) |
@@ -455,7 +651,7 @@ Rules:
 | `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`; a case-insensitive SUBSTRING of the SPOKEN text: "nineteen", "Forbes", "lakh", "two hundred") |
 | `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once (returns the Num: add it). Num takes `font=` ("fig" for hero figures), `spin_rgb=` |
 | `ctx.st(ch, k)` | centre of station k (0..5) in visiting order; `ctx.ulabel(ch)` its U panel, `ctx.jlabel(ch)` its J panel, `ctx.along(ch)` the direction ((1, 0) odd, (-1, 0) even), `ctx.row_y(ch)`, `ctx.fold_x(ch)` (the fold's x) |
-| `ctx.dock(ch, k)`, `ctx.hop(ch, k, t_arrive, dur=1.1)`, `ctx.tags`, `ctx.extra_keys`, `ctx.courier` | the chain: its dock on a panel, its arrival there, its year tags, extra keys; `ctx.courier` (the `items.Chain`) exists only after all chapters ran (scene.py builds it last) |
+| `ctx.dock(ch, k)`, `ctx.hop(ch, k, t_arrive, dur=1.1)`, `ctx.tags`, `ctx.extra_keys`, `ctx.chain_counts`, `ctx.chain_away`, `ctx.courier` | the chain: its dock on a panel, its arrival there, its year tags, extra keys, (stage 2) its size over time and figures sent off and back (`items.Chain` counts / away); `ctx.courier` (the `items.Chain`) exists only after all chapters ran (scene.py builds it last) |
 | `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + light key that frames a block (its centre at 42 % down); returns the zoom; `ctx.fit(w, h)` = 0.90 for a station |
 | `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down (push-ins) |
 | `ctx.head(text, x, y, t, size=110)`, `ctx.note(text, x, y, t, size=84)` | station header (MUTE, tracked) and source line (76-84) |
@@ -470,6 +666,10 @@ Items (items.py docstring): `FoldBoard`, `felt_tex`, `paper_tex`, `dot_tile`, `d
 (+ `pos(t)`, `width()`), `Dolls` (+ `fx(i)`), `Volvelle`, `WatchCounter`, `DotField` (+ `dot_xy(i, g)`, `head_xy(g)`,
 `width()`, `rect()`; `groups`, `gutter`, `heads`), `Callout`, `Flap` (+ `open_t`, `under`), `PerfStrip` (+ `sq_xy(k)`,
 `cols`, `tear`), `RotaryPhone`, `MonthPull`, `QuoteMark`; chapter 1's local `CardBack` and `Thread` live in ch01.py.
+**Stage 2 added** `FoldMap`, `IdTag`, `Scooter`, `TabStrip`, `Crate`, `Banknote`, `PhrasePage`, `InkStamp`, `SlideFlap`,
+`OfferEnvelope`, `TearCalendar`, `Lifebuoy`, `AppForm`, `BlockStack` (+ `block_rect(i)`), `PaperDisc` (+ `wedge_xy()`),
+`ShareBundle` (+ `stamp_xy()`), `LandPlot`, `ReceiptPad`, `FlipCard`; `Chain(counts=, away=)` and `Flap(open_to=)`;
+ch02's local `_Card` (a plain backing card) and ch03's local `_Building` live in their chapters.
 
 ## Probing one chapter
 
@@ -497,7 +697,10 @@ take; tts-venv python; `REQUIRE=word` keeps only an attempt both models hear the
 `word_times.py`), `name_test35.py` + `names.txt` (the pronunciation test), `make_script35.py` (wrote script.json's text /
 spoken / gap: do NOT re-run, the voice is frozen), `assemble_facts35.py` (built facts.py: do NOT re-run; later blocks are
 appended by hand), `assemble_items35.py` (built items.py from `scratchpad/L035/items/*.py` + L034's generic items: do NOT
-re-run once a later stage edits items.py), `merge_vc.py`, `word_mask35.py` (from L033 / L034, for stage 4).
+re-run once a later stage edits items.py), `merge_vc.py`, `word_mask35.py` (from L033 / L034, for stage 4). **Stage 2 added** `heroes35_s2.py` (hero / typed of lines 18-49;
+asserts the voice fields unchanged and nothing else touched) and `landcheck35.py PROJECT OUT.jpg t:x0,y0,x1,y1 ...` (1080p
+crops at the moments figures land: look for in-between values); both in `scratchpad/L035/tools/` and
+`tools/long_film/L035/`.
 
 ## Known quirks and traps
 
@@ -533,9 +736,10 @@ re-run once a later stage edits items.py), `merge_vc.py`, `word_mask35.py` (from
       `scratchpad/L035/draft_ch01.log`); helper scripts in `tools/long_film/L035/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`,
       `audio/overrides.json` and `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 18-49): OPEN QUESTION A answered (2E), the IPO's two
-      accounts, the bundle of 100 shares planted (3D); hero / typed of 18-49; the 1->2 (already built by scene.py), 2->3,
-      3->4 turns stripped; contact sheets; 720p drafts; checks35 0 findings; rule435 clean.
+- [x] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 18-49): OPEN QUESTION A answered (2E), the IPO's two
+      accounts kept apart (3C), the bundle of 100 shares planted with flap B shut (3D); hero / typed of 18-49 (make_beats 0
+      warnings); the 1->2, 2->3, 3->4 turns probed; contact sheets; 720p drafts with frames; checks35 0 findings (0-203.5 s);
+      rule435 clean but for the accepted exceptions; R2 / R3 in photos.json and credits.md.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 50-78): OPEN QUESTION C answered (5D-5E), P02 in 5C.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 79-97: OPEN QUESTION B answered with every caveat; the COPY flaps opened; P01),
       the finale (`chapters/finale.py`, lines 98-99, the right 40 % empty from 408.382 s), continuity, sound and an optional

@@ -167,7 +167,8 @@ def build_film(doc):
         add=film.add, INK=INK, MUTE=MUTE, ACCENT=ACCENT, ACCENT_DEEP=ACCENT_DEEP, ACCENT_LT=ACCENT_LT, GHOST=GHOST,
         DIMTXT=DIMTXT, CREAM=CREAM, PAPER=PAPER, SW=SW, SH=SH, NST=NST, SAFE=SAFE, LINES=LINES, FINALE=FINALE,
         BOARD=BOARD, B_CX=B_CX, B_CY=B_CY, P_END=P_END, Z_END=Z_END, CAM_END=CAM_END, END_AT=END_AT, board=board,
-        t_final=E(LINES[6][1]) + 0.1, marks={}, built=[], missing=[], extra_keys=[])
+        t_final=E(LINES[6][1]) + 0.1, marks={}, built=[], missing=[], extra_keys=[],
+        chain_counts=[], chain_away=[])        # (stage 2) items.Chain(counts=, away=): the chain splits / grows
 
     # ---------------------------------------------------------------- the caption mask: the plain board over the bottom 20 %
     ctx.band = film.add(BoardBand(film, board, top=0.80, soft=0.03))
@@ -258,7 +259,8 @@ def build_film(doc):
                 prev = (ch, k)
         keys.extend(ctx.extra_keys)
         keys = sorted(keys)
-        ctx.courier = film.add(Chain(keys, ctx.tags, n=7, H=230.0, t_in=t_start))
+        ctx.courier = film.add(Chain(keys, ctx.tags, n=7, H=230.0, t_in=t_start, counts=ctx.chain_counts,
+                                     away=ctx.chain_away))
     film.fade_in = 0.0                                     # frame 0 is the hook
     film.fade_out = 0.6
     film.ctx = ctx
