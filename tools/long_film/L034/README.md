@@ -26,3 +26,13 @@ Stage 1 (29 Dec 2026):
   splice34.py          re-voice ONE line and splice it into its take (tts-venv python), then KEEP_TAKES=1 voice
   merge_vc.py, word_mask34.py, measure34.py   (copied from L033 for later stages: voice-check merge, word masking
                        against music / sfx, string widths)
+
+Stage 2 (29 Dec 2026, chapters II-III):
+  heroes34_s2.py       hero / typed of lines 26-56 (what chapters 2-3 build); asserts id / text / spoken / gap_after of all
+                       106 lines against script_frozen.json and that nothing outside 26-56 changes; then run make_beats.py
+  checks34.py, checks_lib.py   PATCHED: an item's texts_for_check(res, t) gets the time when it takes it (_tfc), so moving
+                       or covered texts (items.Slip in a pile or sliding, StepLabel, FaceCard, ClockKeys) are checked where
+                       they are; items without the t argument work as before. rule434.py uses checks_lib, so it follows.
+  facts/stage2_block_s2.py   a copy of facts.py's STAGE-2 BLOCK (the block lives in facts.py; this is a copy, not a source
+                       to re-assemble from)
+  items/stage2_items_s2.py   a copy of items.py's stage-2 items section (same: items.py is the source)

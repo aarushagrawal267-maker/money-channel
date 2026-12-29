@@ -1,11 +1,12 @@
 # L034_buy_a_stock: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (29 Dec 2026)
+STATE: STAGE 2 DONE (29 Dec 2026)
 
-**Stage 1 is done: facts, script, the voice (FINAL, frozen), metadata, photos, the look and layout, the scaffold and
-chapter 1 (built, probed, checked, drafted).** Chapters II-VI and the finale are placeholders (the camera visits their
-stations over a TO BUILD line, the courier hops with it), so the film builds and probes end to end. Nothing is uploaded,
-scheduled, committed or pushed.
+**Stages 1 and 2 are done: facts, script, the voice (FINAL, frozen), metadata, photos, the look and layout, the scaffold,
+chapter 1 (stage 1) and chapters 2-3 (stage 2: built, probed, checked, drafted).** Chapters IV-VI and the finale are still
+placeholders (the camera visits their stations over a TO BUILD line, the courier hops with it), so the film builds and
+probes end to end. Nothing is uploaded, scheduled, committed or pushed. Stage 2's work is in "Done (stage 2)" and "For
+stage 3 (and 4), from stage 2" below.
 
 Long cinematic film, 1920x1080, **7:31.3 (451.342 s)**, 106 lines, **1,370 spoken words**, 6 takes (= the 6
 chapters; lines 105-106, the finale, are inside take 6). **"What Happens When You Buy a Share in India? Who Holds It?"**
@@ -284,13 +285,200 @@ lobby). Not a cut-away, not a wall, not a map, not L030's telephone exchange.
   render and pipeline work. Stage 1 (I) 307 words / 96 s.
 - `thumb_t` 9.11 s is proposed (1A complete, inside its last hold); stage 4 decides on the render.
 
+## Done (stage 2, 29 Dec 2026): chapters II-III
+
+- `chapters/ch02.py` (row 2, y 4,200, travelled LEFT: 2A..2F at x = 27,000 ... 0) and `chapters/ch03.py` (row 3, y 8,400,
+  RIGHT: 3A..3F at x = 0 ... 27,000); each module's docstring lists its stations. All six trays of each row are used, every
+  station is laid out on arrival (pale labels, "?" figures, ghost tiers, dotted tally), and each calls `ctx.hop`. **The
+  stage-1 review's note (too many "cards on a steel tray") drove the design: the holds are real objects on the trays**
+  (paper order slips that fly in, pile up and are stamped by a rubber stamp from its ink pad; the orange string tying the
+  best buy to the best sell; a slip held down by a brass paperweight; BUYER / SELLER cards flipped face down; a 1,800-dot
+  tally filling at the true average rate; a dried banyan leaf; a heavy NSE CLEARING block set down between the parties; a
+  padlocked strongbox that opens; a falling price stamped NOT COVERED; 1D's clock swept overnight while the tray darkens
+  and relights; tiers shrinking on 1A's scale; a cloth tape at true scale); cards are kept for labels and sources.
+  **Camera moves that reveal**: 2A pushes in on the stamp (zoom 1.35) while "numbers and time-stamps" is spoken and pulls
+  back as the slips split into the two sides; 3C pushes in on the clock (zoom 1.70) while its hands spin through the night
+  and pulls back on "final" to reveal TUE 9:00 AM · FINAL OBLIGATIONS lit. Both push-ins are framed so every text is
+  wholly in or wholly out (checks clean).
+- **The courier** is re-coded MATCHED at 2B (on "matched"), CLEAR at 3A (as the NSE CLEARING block lands) and T+1 at 3C
+  (on "paid"), each with an orange ping at the dock. `ctx.tags` now ends with T+1 (stage 3: DEMAT / YOUR NAME in IV).
+- `facts.py` **STAGE-2 BLOCK** (after stage 1's FILM BLOCK, above the "later stages" line; the MODEL BLOCK and stage 1's
+  block and asserts untouched: facts.py's first 949 lines are byte-identical to stage 1's; a copy of the block is in
+  `tools/long_film/L034/facts/stage2_block_s2.py`): every on-screen string of chapters 2-3 not already in stage 1's block,
+  each computed and asserted: `NEAT_S`, `STAMP_RULE_S` (asserted against the research docstring: "numbered and time-stamped
+  on receipt"), the GENERIC EXAMPLE book `SLIPS` (side, price, number, time; our ₹10,000 = 100 × ₹100.00 asserted; numbers
+  and times in order of receipt; `BUYS_SORTED` / `SELLS_SORTED` by price-time priority, the best buy = ours, the match at
+  ₹100.00), `RULE1_S` / `RULE2_S` + subs (RULE2_SUB quotes NSE "the order that is entered first", asserted), `LOW_LIMIT`
+  ₹98.50 < `NEXT_SELL` ₹100.10, `ANON_*` ("an anonymous order driven system", ISMR 2000, asserted), 2D's labels, `GRID_N`
+  = round(trades_per_second, -2) = 1,800 = 60 × 30, `THIRD_FRAC` = 10,000 / 31,330 and `THIRD_NOTE_S` (COMPUTED), BSE's
+  strings (`BSE_HEAD_S` AS TOLD BY BSE, `BSE_MID_S`, `BSE_1875_DAY` / `_ASSOC` split from stage 1's sub, `BOLT_DAY_S`,
+  `BOLT_SUB_S`, `BSE_SRC_S`, P01's label and credit), 2F's, 3A's (`NOV_QUOTE_S` asserted inside `NOVATION`, `NOV_SRC_S`),
+  3B's (`SGF_OVER_S` / `SGF_FIG_S` split from `SGF_S`, `SGF_NOTE_S` ALL SEGMENTS, `SAFETY_S` = `LESSONS[4]`, `PRICE_PTS` a
+  shape only), 3C's (`CLOCK_START_MIN` 3:30 PM, `CLOCK_MIN` asserted against `T1_TIMELINE`, `CLOCK_ROWS`, `NCL_SRC_S`), 3D's,
+  3E's (`CYCLE_*`, `PHASED_S` from `T1_FIRST_PHASE`, `T2_YEARS_NOTE`, `AXIS_YEARS`), 3F's (`TAPE_DAYS` 487, `TAPE_TICKS`
+  computed month by month, `US_LAG_NOTE`, `BBG_Q_S` / `BBG_SRC_S` split from `BBG_S`, `WHERE_S`, `US_HEAD_S`).
+  `python3 films/L034_buy_a_stock/facts.py`: every assert passes.
+- **New items** in `items.py` ("stage-2 items" at the end; listed in its docstring): `Slip`, `Stamper`, `Twine`,
+  `Paperweight`, `FaceCard`, `DotGrid`, `Bar`, `BanyanLeaf`, `StrongBox`, `PriceSketch`, `InkStamp`, `ClockKeys`,
+  `NightVeil`, `ClearBlock`, `MonthTape`, `TickBox`, `StepLabel`, `TierSteps`. Moving items give `texts_for_check(res, t)`
+  (see the patched checks below). Stage 1's items, `scene.py`, `ch01.py` and the kit are unchanged.
+- `script.json`: hero / typed of lines 26-56 rewritten to what is built (`tools/long_film/L034/heroes34_s2.py`: asserts id
+  / text / spoken / gap_after of all 106 lines against the frozen copy and that nothing outside 26-56 changes; checked by a
+  diff: only hero / typed of 26-56 differ). `make_beats.py`: **0 warnings**, 7:31.3. The voice files are untouched (md5 of
+  `audio/words.json`, `timing.json`, `narration.m4a` as in `voice_hash.txt`).
+- `photos.json`: P01 marked USED in 2E; P02 noted as not used in I-III (still available); recreations **R3** (chapter II's
+  drawings) and **R4** (chapter III's drawings). `credits.md` (draft) updated the same way. No photo searches.
+
+### What chapter 2 contains (II · THE BOOK, lines 26-39)
+
+- A (26-27) NSE · NEAT+ (source NSE · TRADING SYSTEM PAGE · UPDATED 28 FEB 2024 top right): GENERIC EXAMPLE slips fly in
+  from upstream and pile up in the middle; a rubber stamp flies from its ink pad, presses each slip's receipt stamp (#0411 ...
+  #0426, 09:15-09:17) and goes back to the pad; the camera pushes in on the stamp from "numbers" and pulls back for line 27;
+  EVERY ORDER TIME-STAMPED ON RECEIPT lights on "time-stamps"; EXAMPLE ORDERS · NO REAL COMPANY; on "Buy orders" the four BUY
+  slips slide into the left column (in arrival order: "line up"), on "sell orders" the SELL slips into the right; orange
+  chalk loops round each column. Our order is the slip BUY · YOURS ₹100.00 #0417.
+- B (28-29) NSE · PRICE-TIME PRIORITY: the same book; on "price" both columns re-sort best price first (buys highest,
+  sells lowest; rule card 1 BEST PRICE FIRST · BUY: HIGHEST · SELL: LOWEST lights), the two ₹100.00 buys still the wrong way
+  round; on "same" both light, their stamps are ringed and on "earlier" the earlier (#0417, YOURS) moves ahead (rule card 2
+  SAME PRICE? EARLIEST STAMP FIRST · 'THE ORDER THAT IS ENTERED FIRST' · NSE); BEST BUY / BEST SELL on their words; on
+  "matched" the orange string ties the two top slips (knot; MATCHED tag); the courier re-coded MATCHED.
+- C (30-31) LOWEST SELL NOW (SELL ₹100.10); a BUY · LIMIT slip at ₹98.50 slides in under it (1E's LIMIT, again); BELOW THE
+  LOWEST SELL lights on "low"; on "waits" the slip is set aside and a brass paperweight comes down on its left end; IT
+  WAITS. Right: ANONYMOUS ('AN ANONYMOUS ORDER DRIVEN SYSTEM' · NSE, 2000) lights on "anonymous"; BUYER and SELLER cards (a
+  title and a blank NAME line: never a person) light on their words and flip face down on "never" ('?' HIDDEN); NEITHER
+  SIDE SEES THE OTHER'S NAME.
+- D (32-35) ONE DAY AT NSE · NOV 2026 · CASH MARKET · DAILY AVERAGES (NSE MARKET PULSE · DEC 2026 (NOV 2026 DATA)): a paper
+  day sheet, TRADES ≈ 4 CRORE on "four", TURNOVER ≈ ₹1.28 LAKH CRORE on "one" ("?" until then); right, a TRUE-SCALE tally of
+  60 × 30 = 1,800 dots filling in exactly one second from "eighteen" (the newest dots flash orange): ≈ 1,800 A SECOND ·
+  AVERAGE, 9:15–3:30 · COMPUTED · 1 DOT = 1 TRADE; bottom left, AVERAGE TRADE · ₹31,330 and OUR ORDER · ₹10,000 as two bars on
+  one scale, ≈ 1/3 on "third", COMPUTED · ₹10,000 ÷ ₹31,330 appearing with it.
+- E (36-38) AS TOLD BY BSE (orange tag); P01 pinned with brass tacks (BSE TOWER, DALAL STREET, MUMBAI · PHOTO: NIYANTHA · CC
+  BY 2.0); a timeline on a jute string with three brass tacks: MID-1800s (lands on "mid") · BANYAN TREE · WHERE BROKERS MET
+  (lit on "banyan", a dried banyan leaf set down), 1875 · 9 JUL 1875 (on "eighteen seventy-five") · BROKERS' ASSOCIATION (on
+  "association"), 1995 · 14 MAR 1995 (on "nineteen ninety-five") · BOLT · BSE'S ON-LINE SYSTEM (on "launched"); BUSINESS
+  STANDARD · 9 JUL 2015 & 18 JUL 2025.
+- F (39) YOUR ORDER · ₹10,000: the matched pair (BUY · YOURS #0417 over SELL #0419, tied, MATCHED tag); a paper docket of
+  three tick boxes: MATCHED (ticked on "matched"), PAID? (on "paid"), DELIVERED? (on "delivered"); the orange arrow out LEFT
+  at E(39) − 0.05; Veil 0.30; then scene.py's turn (U2 painted with stage 1's `PAYOFF[2]`, the fold down to J3).
+
+### What chapter 3 contains (III · THE MIDDLE, lines 40-56)
+
+- A (40-42) 1B's card 3 again (3 · CLEARING CORPORATION · NSE CLEARING, lit on "clearing"); BUYER · YOU and SELLER cards
+  face down, tied by the orange string; on "N S E Clearing" a heavy steel block NSE CLEARING · THE CLEARING CORPORATION is set
+  down between them (a small shake), the direct string falls away and two strings tie each party to the block; the courier
+  re-coded CLEAR; BUYS FROM ALL SELLERS (on "buyer to every seller") and SELLS TO ALL BUYERS (on "seller to every buyer")
+  light under the strings, the block's edge lit; on "goes under" the seller's card fades out of a dashed outline and its
+  string with it; IF A SIDE FAILS: THE TRADE STILL SETTLES on "steps"; a tick on the buyer's string on "completes";
+  'STANDS AS COUNTER PARTY FOR ALL TRADES' · NSE REVIEW 2000 · ON NSCCL, NOW NSE CLEARING.
+- B (43-45) CORE SETTLEMENT GUARANTEE FUND · NSE CLEARING · ALL SEGMENTS · NOV 2026: a steel strongbox (lid CORE SGF) with a
+  brass padlock; the lock opens on "sits" and drops away, the lid swings up on "guarantee"; inside, a paper slip OVER ·
+  ₹13,700 CRORE (lands on "thirteen"; its orange edge lights on "trade"); SETTLEMENT SAFETY ≠ INVESTMENT SAFETY across the
+  tray on "not"; right, a share price on a paper card (ILLUSTRATION · NO REAL COMPANY: a shape, no axis values) whose fall is
+  drawn on "falls" and bracketed in orange; NOT COVERED stamped on "cover".
+- C (46-50) MONDAY (TUESDAY from "Tuesday") · NSE CLEARING · SETTLEMENT PAGE · 10 MAR 2026; 1D's clock drawing, big (r 450),
+  with a MON / TUE day window (between 4 and 5 o'clock, clear of the hands at 9:00, 10:30 and 3:30); its hands sweep from MON
+  3:30 PM (the close) to 9:00 PM on "nine that night" while the tray darkens (`NightVeil`, under the type); MON 9:00 PM ·
+  PROVISIONAL OBLIGATIONS lands; the camera pushes in on the clock while its hands spin through the night (the window turns
+  TUE at midnight) to 9:00 AM on "Tuesday" as the tray relights; pull back on "final" to TUE 9:00 AM · FINAL OBLIGATIONS;
+  TUE 10:30 AM · SELLER'S SHARES IN on "ten"; TUE 3:30 PM · PAID INTO YOUR DEMAT · DIRECT FROM NSE CLEARING · SINCE 11 NOV
+  2024 on "three" (the times are "?" until spoken); the courier re-coded T+1 on "paid".
+- D (51) ONE TIER = ONE DAY; T+1 (lands on "one") = two of 1A's tiers drawn at twice the size, MON · TRADE DAY lit orange on
+  "trade" + TUE · +1 BUSINESS DAY on "business"; an arrow to 1D's clock at 3:30 (window TUE): TUE 3:30 PM · SHARES IN YOUR
+  DEMAT · IF NEITHER IS A HOLIDAY.
+- E (52-54) INDIA'S SETTLEMENT CYCLE · ONE TIER = ONE DAY · NSE REVIEW 2000 · SEBI · BUSINESS STANDARD; 1A's EXACT tiers
+  (170 x 270, 14 px gap): 2000 · ABOUT 7–14 DAYS · CALENDAR DAYS (7 tiers + 7 pale) as the reference; below, one row of 5
+  ghost tiers that fills and shrinks on its words: T+5 on "five" (2001 on "two thousand one"), T+3 (2002), T+2 (2003), T+1
+  on "one" (the one tier orange; 27 JAN 2023 on "January"; PHASED IN FROM 25 FEB 2022 from "Step"); dropped tiers turn back
+  into ghosts; the year (a dim "????") waits for its own word; BUSINESS DAYS AFTER THE TRADE; a year axis 2000-2023 at true
+  scale (dots lit per step), its 2003-2023 span bracketed on "twenty": 20 YEARS ON T+2 · COMPUTED · 2003–2023.
+- F (55-56) T+1 · INDIA, THEN THE US: a cloth tape at TRUE SCALE in days from 27 JAN 2023 (INDIA · T+1) to 28 MAY 2024 (US ·
+  T+1; the date "?" until "United"), month ticks, 1 JAN 2024 marked, brass tacks at both ends; bracketed above: ≈ 16 MONTHS
+  LATER on "sixteen", COMPUTED · 487 DAYS · SEC · 21 MAY 2024 appearing with it; 'THE SECOND MARKET AFTER CHINA' · BLOOMBERG VIA
+  BUSINESS STANDARD · 24 JAN 2023 as an attributed note (never "first"; optional T+0 left out: no room without clutter);
+  1D's clock at 3:30 (minute hand orange on "three") and WHERE DOES IT GO AT 3:30? on "where"; the orange arrow out RIGHT;
+  Veil 0.30; then scene.py's turn (U3 painted with `PAYOFF[3]`, the fold down to J4, the ch4 placeholder's 4A).
+
+### Checked (stage 2; final code, final timing)
+
+- `out/contact_ch02.jpg` (24 stills: one per line + the stamp push-in, the split, the sort, the tie, the paperweight, the
+  flip, the dots, the leaf) and `out/contact_ch03.jpg` (28 stills: + the block landing, the seller going under, the lid,
+  the fall, the night, the push-in on the clock, the cycle steps, the tape); 1080p sheets of every station and close-ups
+  (the clock window, the bars, the cycle labels); strips `out/strips_ch02.jpg` (the 1->2 turn, every glide of II, the 2->3
+  turn) and `out/strips_ch03.jpg` (the block, the strongbox, the night and the push-in, every glide of III, the 3->4 turn
+  into the ch4 placeholder): every glide shows the runner, the next tray and the courier sliding; the turns paint U1 / U2 /
+  U3 and re-paint J2 / J3 / J4 cleanly.
+- 720p drafts with the voice: **`out/draft_ch02.mp4`** (96.5-158.6 s, 1,863 frames in 304 s on 3 workers) and
+  **`out/draft_ch03.mp4`** (156.5-229.2 s, 2,181 frames in 375 s), and frames pulled from them 0.4 s after every hit word
+  (`out/draft_ch02_frames.jpg`, 18; `out/draft_ch03_frames.jpg`, 28): every hit lands on its word. One tight moment: 2F's
+  DELIVERED? lights on "delivered" (156.16 s), 0.35 s before the camera starts the turn (the word comes at the line's end).
+- `tools/long_film/L034/checks34.py films/L034_buy_a_stock 0 229 0.2`: **0 findings** (EDGE / LOW / SMALL / OVER, chapters
+  1-3 and the turns). `rule434.py films/L034_buy_a_stock 1 56`: **nothing**. `make_beats.py`: 0 warnings.
+  `python3 films/L034_buy_a_stock/facts.py`: every assert passes.
+- Fixed after the passes: the stamp was hidden under the stamper between hits (it now flies back to its pad each time);
+  the YOURS / LIMIT corner tags overlapped the slip above (now an orange word after the side: BUY · YOURS); the paperweight
+  hid LIMIT (now on the slip's left end); 2C's source ran off the tray (re-worded and moved); 2D's ≈ 1/3 sat on the bar's
+  outline and the bottom notes collided (re-laid; the OUR ORDER bar is its own length on the same scale); the strongbox's
+  open lid covered the fund's note (opens to 100°); the clock's day window sat under the minute hand at 3:30 (moved between
+  4 and 5 o'clock) and its type was under 20 px on the small clocks (bigger window); 3E showed T+3 beside 2001 for a moment
+  (the year now waits as a dim "????"); mono type on the slips was 19.9 px (now 66); rule 5: RULE2 ("SAME PRICE: THE EARLIER
+  ONE" typed "same price, the earlier") re-worded; make_beats flagged AS BSE TELLS IT against the caption "As BSE tells its
+  own story" (now AS TOLD BY BSE); figures that are not spoken but derived (487 DAYS, ₹10,000 ÷ ₹31,330) appear with their
+  word instead of being laid out early.
+
+### For stage 3 (and 4), from stage 2
+
+- **Timing unchanged** (the voice is final). Chapter 4 starts at L(57) = 228.39 s; the 3->4 turn lands on J4 at L(57) − 0.45
+  and the chapter's first key is due at L(57) + 0.45 .. 0.55 on 4A (x 27,000, y 12,600: row 4 travels LEFT, the dock is the
+  tray's TOP-LEFT corner).
+- **The courier's codes so far**: BUY (1B) -> NSE (1E) -> MATCHED (2B) -> CLEAR (3A) -> T+1 (3C). IV can re-code it on
+  delivery (e.g. DEMAT or YOURS at 4C) and could open it there (no item does that yet: `items.draw_tiffin` draws it shut).
+- **Callbacks now on screen**: (a) 2A-2F's slip **BUY · YOURS ₹100.00 #0417** (`items.Slip`) is our order's paper: 4C or 5A
+  can show it again (e.g. clipped to the contract note); (b) **1D's clock with a day window** (`items.ClockKeys`, keys in
+  minutes from Monday 0:00; days=("MON", "TUE")): 4C can open on TUE 3:30 PM (= `F.CLOCK_MIN[3]`), the payout moment; (c) the
+  **orange string** (`items.Twine`) and the **NSE CLEARING block** (`items.ClearBlock`); (d) **SETTLEMENT SAFETY ≠ INVESTMENT
+  SAFETY** (3B) returns in VI with the IPF (lines 97-99) and as lesson 5 (`F.LESSONS[4]` = `F.SAFETY_S`); (e) 3E's
+  **TierSteps** on 1A's exact tier (the finale's "7 to 14 days then, one business day now" can light 1A and 3E); (f) the
+  1,800-dot **DotGrid** and the **Bar** pair (one scale) suit IV's accounts vs people and V's ₹10,000 vs ₹37.59 (a sliver
+  on one scale, then a magnifier); (g) **StrongBox** / **TickBox** / **InkStamp** / **MonthTape** / **StepLabel** are reusable
+  (a locker, a CAS check, a RECREATION stamp, dated rates).
+- Rule 5 habits from stage 2: never type "to your demat" / "the trade day" / "on-line trading" / "if one side" /
+  "completes the settlement" while the voice says them; split a phrase or re-word it (PAID INTO YOUR DEMAT, +1 BUSINESS DAY,
+  BOLT · BSE'S ON-LINE SYSTEM, IF A SIDE FAILS: THE TRADE STILL SETTLES). make_beats also compares typed strings with the
+  CAPTION text (not only the spoken words): AS BSE TELLS IT was caught that way.
+- Checks: `checks34.py` / `checks_lib.py` (and so `rule434.py`) were PATCHED to pass the time to `texts_for_check(res, t)`
+  when an item takes it; write moving items that way (a slip in a pile reports nothing while covered: `Slip(hide=[...])`).
+- New sound-cue kinds from stage-2 items for stage 4: 'stamp' (the rubber stamp, 0.22 per hit; InkStamp), 'slide' (slips,
+  card flips, the strongbox lid), 'drop' (paperweight, the NSE CLEARING block), 'click' (padlock), 'pencil' (string, price
+  line), 'ticks' (the dot tally), 'tick' (bars, cycle steps), 'pop' (tick boxes), 'clock' (3C's overnight sweep:
+  `ClockKeys(cue=(t, dur))`, 184.4 s for about 11 s). Good fits: a soft rubber-stamp thump, paper slides, a brass clunk for
+  the paperweight, a heavy steel set-down for the block, a padlock click, a clock tick under 3C's night.
+- Speed: a 16-28-still contact sheet takes about 5-8 s; the 720p drafts ran on 3 workers (see the logs in
+  `scratchpad/L034/draft_ch02.log`, `draft_ch03.log`).
+
+### Unsure (stage 2)
+
+- **2A shows the book filling in arrival order and 2B sorts it** (price first, then the earlier stamp). NSE's real book
+  is always in price-time order and matches on arrival; the picture follows the narration's order (line up, then price,
+  then time, then match). The slips are labelled EXAMPLE ORDERS · NO REAL COMPANY. The owner may prefer 2A's columns sorted
+  from the start.
+- **The example's times** (09:15-09:18) put our order at 9:16 on Monday, although 1D says the tap was before 9:00 (an
+  order can wait in the app and enter after the open): an illustration, not a claim; the slips carry EXAMPLE ORDERS.
+- **AS TOLD BY BSE** replaces the brief's AS BSE TELLS IT (make_beats flagged the latter against the caption "As BSE tells
+  its own story"); same attribution, the dates as facts.py gives them, P01 credited.
+- **3A shows the SELLER failing** ("if one side goes under"): the seller's card fades and the trade still settles for the
+  buyer; either side could be the one; the card is anonymous.
+- The **NightVeil** darkens the tray to 42 % at night: the labels stay bright (they are above it); on a dim screen the night
+  may read a little grey rather than dark.
+- **Optional T+0** (`F.T0_S`) is not shown in 3F (the tray was full; it is optional in the brief). P02 is not used.
+- The **strongbox** lid opens to 100° (its lining shows as a dark strip above the box): a stylised top view.
+
 ## Chapters: lines and times
 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Reach, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The tap | `chapters/ch01.py` | 1-25 | 0.40 | 96.67 | 96.3 s | 307 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The book | `chapters/ch02.py` | 26-39 | 99.47 | 156.66 | 57.2 s | 190 | row 2 (y 4,200), left | placeholder (stage 2) |
-| 3 III The middle | `chapters/ch03.py` | 40-56 | 159.46 | 225.59 | 66.1 s | 219 | row 3 (y 8,400), right | placeholder (stage 2) |
+| 2 II The book | `chapters/ch02.py` | 26-39 | 99.47 | 156.66 | 57.2 s | 190 | row 2 (y 4,200), left | BUILT (stage 2) |
+| 3 III The middle | `chapters/ch03.py` | 40-56 | 159.46 | 225.59 | 66.1 s | 219 | row 3 (y 8,400), right | BUILT (stage 2) |
 | 4 IV The vault | `chapters/ch04.py` | 57-72 | 228.39 | 290.05 | 61.7 s | 191 | row 4 (y 12,600), left | placeholder (stage 3) |
 | 5 V The bill | `chapters/ch05.py` | 73-85 | 292.85 | 355.83 | 63.0 s | 202 | row 5 (y 16,800), right | placeholder (stage 3) |
 | 6 VI The guard rails | `chapters/ch06.py` | 86-104 | 358.63 | 432.14 | 73.5 s | 241 | row 6 (y 21,000), left | placeholder (stage 4) |
@@ -416,7 +604,10 @@ Items (items.py docstring): `RelayBoard`, `draw_tray`, `draw_ply`, `draw_tier`, 
 are grey rows), `Pins`, `Ticket`, `LitTxt`, `Rule`, `Arrow`, `Bracket`, `Ring`, `Loop`, `Ping`, `Check`, `Strike`,
 `wrap_words` (font "serif"), `type_out`, `TierRow` (+ `x_at`, `width`; `ghost=`, `lit=[(k0, k1, t)]`), `Courier`, `Plate`
 (+ `num=`, `subs=`, `title_font=`, `edge=`, `subs_early=`), `Phone` (+ `tap_t`, `sent_t`, `mode_t`, `button_xy()`), `Clock`
-(+ `hm0`, `hm1`, `t0`, `t1`, `lit_t`), `DayStrip` (+ `px(h, m)`, `callout()`).
+(+ `hm0`, `hm1`, `t0`, `t1`, `lit_t`), `DayStrip` (+ `px(h, m)`, `callout()`). Stage 2 added (items.py docstring "Added in stage 2"): `Slip`, `Stamper`,
+`Twine`, `Paperweight`, `FaceCard`, `DotGrid`, `Bar` (+ `frac`), `BanyanLeaf`, `StrongBox` (+ `.inner`), `PriceSketch` (+
+`fall_draw`), `InkStamp`, `ClockKeys` (keys in minutes from Monday 0:00, a day window), `NightVeil`, `ClearBlock`,
+`MonthTape` (+ `px(day)`), `TickBox`, `StepLabel` (steps may carry a dim colour), `TierSteps`.
 
 ## Probing one chapter
 
@@ -443,7 +634,11 @@ its take; tts-venv python; then `KEEP_TAKES=1 ... voice` + `word_times.py`), `na
 (the pronunciation test), `make_script34.py` (wrote script.json's text / spoken / gap: do NOT re-run, the voice is frozen),
 `assemble_facts34.py` (built facts.py: do NOT re-run; later blocks are appended by hand), `assemble_items34.py` (built
 items.py from `scratchpad/L034/items/*.py` + L033's generic items: do NOT re-run once a later stage edits items.py),
-`measure34.py`, `word_mask34.py`, `merge_vc.py` (from L033, for later stages).
+`measure34.py`, `word_mask34.py`, `merge_vc.py` (from L033, for later stages). **Stage 2 added** `heroes34_s2.py` (hero / typed of lines
+26-56; asserts the voice fields of all 106 lines; then make_beats) and PATCHED `checks34.py` / `checks_lib.py` (an item's
+`texts_for_check(res, t)` gets the time when it takes it: moving and covered texts are checked where they are; `rule434.py`
+follows); copies of the stage-2 facts block and items section in `tools/long_film/L034/facts/` and `items/` (copies only:
+facts.py and items.py are the sources). All in both places (scratchpad and `tools/long_film/L034/`, README updated).
 
 ## Known quirks and traps
 
@@ -474,8 +669,9 @@ items.py from `scratchpad/L034/items/*.py` + L033's generic items: do NOT re-run
       items.py, probe_ch.py), chapter 1 built, probed, checked, stripped, 720p draft with its frames sheet.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json`
       and `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 26-56, a stage-2 facts block if needed,
-      recreations, the 1->2, 2->3, 3->4 turns stripped, contact sheets, 720p drafts, checks34 0 findings, rule434 clean.
+- [x] Stage 2 (29 Dec 2026): chapters II-III (`chapters/ch02.py`, `ch03.py`), hero / typed of lines 26-56 (make_beats 0
+      warnings), the STAGE-2 facts block, 18 new items, recreations R3 / R4, the 1->2, 2->3, 3->4 turns stripped, contact
+      sheets, 720p drafts, checks34 0 findings (0-229 s), rule434 clean (1-56).
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`): OPEN QUESTION A answered (4C), B answered (5B), the contract note with
       dated rates, the CAS page, the demat tiers.
 - [ ] Stage 4: chapter VI (`ch06.py`: OPEN QUESTION C answered, Karvy as SEBI found, the reforms, the IPF's limit, the five

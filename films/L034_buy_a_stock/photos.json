@@ -3,7 +3,7 @@
  "photos": [
   {
    "id": "P01",
-   "what": "The BSE tower (Phiroze Jeejeebhoy Towers), Dalal Street, Mumbai, seen from the street (signage visible; a building photo, nothing implying endorsement): planned for II (BSE's story, lines 36-38)",
+   "what": "The BSE tower (Phiroze Jeejeebhoy Towers), Dalal Street, Mumbai, seen from the street (signage visible; a building photo, nothing implying endorsement): USED in 2E (lines 36-38), pinned with brass tacks, labelled BSE TOWER, DALAL STREET, MUMBAI · PHOTO: NIYANTHA · CC BY 2.0, beside AS TOLD BY BSE",
    "kind": "photo",
    "file": "P01_bse_building_mumbai.jpg",
    "asset": "bse_building_mumbai",
@@ -15,7 +15,7 @@
   },
   {
    "id": "P02",
-   "what": "Dalal Street, Mumbai: the street outside the exchange today (pavement, lamps, old buildings): 1F, the then-vs-now beside the open-outcry page (lines 22-24), labelled DALAL STREET, MUMBAI",
+   "what": "Dalal Street, Mumbai: the street outside the exchange today (pavement, lamps, old buildings): NOT USED in chapters I-III (stage 2 kept 2E to one photo); available to later stages, labelled DALAL STREET, MUMBAI",
    "kind": "photo",
    "file": "P02_dalal_street_mumbai.jpg",
    "asset": "dalal_street_mumbai",
@@ -53,6 +53,16 @@
    "id": "R2",
    "what": "Drawings of chapter I: a GENERIC phone with a generic order ticket (BUY, the amount, LIMIT | MARKET, a BUY button; no real app or broker, labelled A GENERIC APP · NO REAL BROKER), steel tiffin tiers as the unit (ONE TIER = ONE DAY), paper cards, a steel clock at 8:55, the trading day 9:00-3:30 on one scale with the pre-open magnified",
    "where": "1A-1E"
+  },
+  {
+   "id": "R3",
+   "what": "Drawings of chapter II (stage 2): GENERIC EXAMPLE paper order slips (BUY / SELL, generic prices ₹98.50-₹100.30, receipt stamps with example numbers #0411-#0431 and times 09:15-09:18; no company, no ticker, no real price; labelled EXAMPLE ORDERS · NO REAL COMPANY), a rubber stamp and ink pad, the orange tying string, a brass paperweight, BUYER / SELLER cards (a blank NAME line, never a person), a true-scale tally of 1,800 dots (one second at the average pace), two bars on one scale, a dried banyan leaf (a prop beside 'as told by BSE'), a docket with tick boxes",
+   "where": "2A-2F (lines 26-39)"
+  },
+  {
+   "id": "R4",
+   "what": "Drawings of chapter III (stage 2): face-down BUYER / SELLER cards and a steel block labelled NSE CLEARING (plain type, no logo), a padlocked steel strongbox (CORE SGF) holding a paper slip with the fund's figure, a falling share price on a paper card (ILLUSTRATION · NO REAL COMPANY: a shape, no data), a NOT COVERED stamp, chapter I's steel clock with a MON / TUE day window and the tray darkened for the night, tiffin tiers as the unit (ONE TIER = ONE DAY, 1A's exact size), a year axis and a cloth tape at true scale (487 days)",
+   "where": "3A-3F (lines 40-56)"
   }
  ]
 }

@@ -9,8 +9,8 @@ rates as of 29 Dec 2026.
 | Id | What | Author | Licence | Source | Where |
 |---|---|---|---|---|---|
 | P03 | "N.Y. Stock Exchange": a crowded trading floor with screens | Bernard Gotfryd / Library of Congress | CC0 (https://creativecommons.org/publicdomain/zero/1.0/) | https://www.rawpixel.com/image/6307824/ny-stock-exchange-bernard-gotfryd-1924-2016 | 1F (lines 22-25): A TRADING FLOOR, NEW YORK · NOT INDIA · PHOTO: BERNARD GOTFRYD / LIBRARY OF CONGRESS · CC0 |
-| P01 | "Bombay Stock Exchange": the BSE tower, Dalal Street, Mumbai | Niyantha | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) | https://www.flickr.com/photos/10038095@N02/2134853158 | planned 2E (BSE's story) |
-| P02 | "Dalal Street", Mumbai | Niyantha | CC BY 2.0 | https://www.flickr.com/photos/10038095@N02/2134072765 | planned 2E / optional |
+| P01 | "Bombay Stock Exchange": the BSE tower, Dalal Street, Mumbai | Niyantha | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) | https://www.flickr.com/photos/10038095@N02/2134853158 | 2E (lines 36-38): BSE TOWER, DALAL STREET, MUMBAI · PHOTO: NIYANTHA · CC BY 2.0 |
+| P02 | "Dalal Street", Mumbai | Niyantha | CC BY 2.0 | https://www.flickr.com/photos/10038095@N02/2134072765 | not used in I-III (available) |
 
 No logo is drawn anywhere; NSE, BSE, NSE Clearing, NSDL, CDSL and SEBI are named in plain type. No AI image.
 
@@ -20,6 +20,10 @@ No logo is drawn anywhere; NSE, BSE, NSE Clearing, NSDL, CDSL and SEBI are named
 - R1 NSE's review page (1F): only its published sentence on open outcry, labelled RECREATION.
 - R2 chapter I's drawings: a generic phone and app (A GENERIC APP · NO REAL BROKER), tiffin tiers as the unit, cards, a
   clock, the trading day on one scale.
+- R3 chapter II's drawings (stage 2): GENERIC EXAMPLE order slips (EXAMPLE ORDERS · NO REAL COMPANY), a rubber stamp, the
+  orange string, a paperweight, BUYER / SELLER cards (never a person), a 1,800-dot tally, bars, a banyan leaf, a docket.
+- R4 chapter III's drawings (stage 2): the NSE CLEARING block, a strongbox (CORE SGF), a falling price (ILLUSTRATION · NO
+  REAL COMPANY), chapter I's clock with a day window, tiffin tiers (ONE TIER = ONE DAY), a year axis, a tape at true scale.
 
 ## Sound, voice, fonts
 

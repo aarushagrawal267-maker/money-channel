@@ -24,6 +24,14 @@ CAPS = {"cond": 0.688, "fig": 0.656, "sten": 0.672, "serif": 0.734, "mono": 0.70
 CAP = 0.688
 
 
+def _tfc(it, res, t):
+    """(stage 2) items whose texts move (Slip, StepLabel, FaceCard ...) take the time: texts_for_check(res, t)"""
+    try:
+        return it.texts_for_check(res, t=t)
+    except TypeError:
+        return it.texts_for_check(res)
+
+
 def texts(t):
     out = []
     for it in film.items:
@@ -48,7 +56,7 @@ def texts(t):
             out.append((it, it.text, x0, it.y - CAPS.get(it.font, CAP) * size, x0 + w, it.y, size * CAPS.get(it.font, CAP) / CAP))
         elif hasattr(it, "texts_for_check") and t >= it.t_in + 0.6 and not (getattr(it, "type_out", None) is not None
                                                                          and t >= it.type_out):   # (stage 4) its type faded
-            for (s, size, font, (x, y)) in it.texts_for_check(res):
+            for (s, size, font, (x, y)) in _tfc(it, res, t):
                 if not s:
                     continue
                 w = kit.text_width(res, s, size, font, 0.04)
