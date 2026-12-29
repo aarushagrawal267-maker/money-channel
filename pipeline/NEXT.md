@@ -304,3 +304,5 @@
 - 29 Dec: L033_nokia research done and committed (b6f6f7e). Stage-1 brief ready at scratchpad/briefL033_1.txt; stage 1 starts after Short 179 (one film agent at a time). Scratch cleanup removed the L031/L032 helper-script folders by mistake; the L030 helpers are now kept in the repo at tools/long_film/ (d74f4af). Lesson: never delete scratchpad/L0xx folders; delete only Short review folders.
 
 - Short 179 uploaded: kKLqzb5F_uU, private, publishAt 2027-01-20T13:00:00Z (Wed 20 Jan 18:30 IST), processed, thumbnail set. Figures checked against The Economist big-mac-data CSV (2026-07-01, 54 places). L033 stage 1 started.
+
+- 29 Dec 03:45 UTC daily check: L033 stage 2 running (one film agent). Next long slot Fri 22 Jan 23:30 IST: L034_buy_a_stock (from L008 "What Actually Happens When You Buy a Stock", India-first) research started alongside. Disk 13 GB free.
