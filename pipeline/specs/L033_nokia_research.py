@@ -1,0 +1,761 @@
+"""Research for long film L033_nokia (7-9 min, airs Wed 20 Jan 2027, 23:30 IST). Fact base only: no script.
+
+Planned as L012_nokia ("The Rise and Fall of Nokia", pillar case_study, never written). The script and film agents must
+use these figures and must not go beyond them. Researched 2026-12-29 (UTC).
+
+Related films (this long film must go deeper, not repeat them): Short 035_nokia_fall (40% of phones end-2007 -> Gartner
+14% mid-2013 -> EUR 5.44B sale -> Microsoft's $7.6B write-off; lesson "ask what could replace your best product"),
+Short 147_nokia_still_19_billion (EUR 19.9B sales in 2025 without phones, pulp -> rubber boots -> cables -> phones ->
+networks, "3.7 times the deal", lesson "judge the business, not the logo"), Short 095_kodak ("invented it, then lost to
+it": DO NOT reuse that framing), long L021_apple_1997 (Apple's side). The long film's own ground: HOW the fall happened
+inside (software, ecosystem, fear and short-term targets, as attributed below), INDIA (the 1100, Chennai), and WHY the
+company survived (it had sold its past once before, kept networks + patents, bought Bell Labs, and is now paid by Apple).
+
+Units: EUR million unless noted; Nokia's year ends 31 Dec. B = 1e9. Euros are NOMINAL euros of their year: no inflation
+adjustment anywhere. Conversions to $ / Rs use ONE dated rate (ECB, 28 Dec 2026) and only for 2025-26 figures; never
+convert 2000s euros at 2026 rates on screen.
+READ    = the page / filing was opened today (29 Dec 2026 UTC) and the figure read there. Nokia 20-F annual reports
+          (SEC EDGAR, HTML) were downloaded and searched in full text; the passages quoted below were read in context.
+READ*   = read through a page-reading tool that returns short verbatim quotes (sites that refuse curl): treat the quoted
+          words as exact, everything else as a summary.
+SECOND  = seen only second-hand: a search-result snippet, a repost of a Gartner table, an aggregator.
+DERIVED = computed here from READ figures (arithmetic below, asserted).
+Refused automated reading today: gartner.com (403), news.microsoft.com (403 to curl; READ* via the tool), globenewswire
+(403), telecoms.com (403), api.openverse.org (429), the Commons API (429; Commons file pages READ* via the tool).
+
+Sources (tag, date, what was taken):
+  [NOK-20F14] Nokia Annual Report on Form 20-F 2014, filed 19 Mar 2015 (sec.gov .../000119312515098475/d861743d20f.htm).
+          READ. "Nokia's history dates back to 1865, when mining engineer Fredrik Idestam set up his first wood pulp mill
+          at the Tammerkoski Rapids in Southwestern Finland. A few years later he opened a second mill on the banks of the
+          Nokianvirta river, inspiring him to name the company Nokia Ab in 1871."; 1967 merger of Nokia AB, Finnish Rubber
+          Works ("rubber boots, tires and other rubber products founded in 1898") and Finnish Cable Works ("telephone and
+          power cables founded in 1912"); "The new Nokia Corporation had five businesses: rubber, cable, forestry,
+          electronics and power generation."; electronics department at the Cable Works in 1960; 1982 "the world's first
+          car phone for the Nordic Mobile Telephone analog standard"; "On July 1, 1991 the first GSM call was made with a
+          Nokia phone over the Nokia-built network of a Finnish operator called Radiolinja"; "In the early 1990s, Nokia
+          made a strategic decision to focus on telecommunications as its core business"; "paper, personal computers,
+          rubber, footwear, chemicals, power plant, cable, aluminum and television businesses—were divested between 1989
+          and 1996. By 1998, Nokia was the world leader in mobile phones, a position it held for more than a decade.";
+          NSN formed 2007; Gate5 2006, NAVTEQ 2008; 2011 Windows Phone; NSN buyout: Siemens' 50% for "EUR 1.7 billion",
+          announced 1 Jul 2013, closed 7 Aug 2013; Microsoft deal announced 3 Sep 2013, completed 25 Apr 2014, "total
+          purchase price is EUR 5 440 million" = EUR 3 790M (D&S business) + EUR 1 650M (10-year patent licence and
+          option); "Nokia emerged with three businesses - Nokia Networks, HERE and Nokia Technologies"; section title
+          "150 years of reinvention".
+  [NOK-20F01] 20-F 2001, filed 21 May 2002. READ. Jorma Ollila, b. 1950: "President and CEO ... 1992-1999, President of
+          Nokia Mobile Phones 1990-1992", Chairman and CEO from 1999; market share "from the level of 19% in 1997",
+          "around 32% in 2000 to an estimated share of about 37% in 2001"; Motorola "approximately 15% in 2001"; "Nokia sold
+          140 million mobile phones" (2001); share splits 2:1 Apr 1998, 2:1 Apr 1999, 4:1 Apr 2000; Helsinki price high
+          2000 EUR 64.88 (Q2 2000), split-adjusted 1997 high 5.47; average basic shares 2000: 4,673 million; net sales
+          1997-2001 EUR 8,849 / 13,326 / 19,772 / 30,376 / 31,191M; operating profit 1,422 / 2,489 / 3,908 / 5,776 / 3,362M.
+  [NOK-20F03] 20-F 2003, filed 6 Feb 2004. READ. 2002: 152 million phones, 38%; 2003: 179.3 million, "slightly above
+          38%", market about 471 million.
+  [NOK-20F04] 20-F 2004, filed 8 Mar 2005. READ. 2004: 207.7 million, 32% of 643 million (vs 38% in 2003); "products such
+          as the Nokia 7710 which has full Internet browsing capability and smartphone functionality".
+  [NOK-20F05] 20-F 2005, filed 2 Mar 2006. READ. 2005: 265 million, 33% of 795 million.
+  [NOK-20F06] 20-F 2006, filed 12 Mar 2007. READ. 2006: 347 million, 36% of 978 million; leadership "a position the
+          company has held since 1998"; Olli-Pekka Kallasvuo (b. 1953) President and CEO from 1 Jun 2006.
+  [NOK-20F07] 20-F 2007, filed 20 Mar 2008. READ. "Our total mobile device volume for 2007 was 437 million units";
+          market 1.14 billion; "our estimated full-year global market share was 38%"; "converged devices (smartphones), our
+          estimated market share was approximately 50% in 2007"; entry-level (<EUR 50) share "over 50%"; top-five makers
+          82% of the market; "In 2007, we announced plans to expand the S60 user interface to support touch screen
+          functionality"; close 28 Dec 2007 EUR 26.52; 3,982,811,957 shares issued incl. 136,862,005 held by the Group.
+  [NOK-6K-Q407] Nokia Q4/FY2007 results, Form 6-K, 24 Jan 2008. READ. "estimated device market share of 40%, up from 39%
+          in Q3 2007 and up from 36% in" Q4 2006.
+  [NOK-20F08] 20-F 2008, filed 5 Mar 2009. READ. "We shipped a total of 468 million mobile devices in 2008"; market 1.21
+          billion; share 39% "a position Nokia has held since 1998"; net sales 2004-2008 EUR 29,371 / 34,191 / 41,121 /
+          51,058 / 50,710M, operating profit 4,326 / 4,639 / 5,488 / 7,985 / 4,966M (group, incl. Nokia Siemens Networks
+          from 1 Apr 2007); Devices & Services 2007 net sales EUR 37,705M, operating profit EUR 7,584M (20.1% margin); 2008
+          EUR 35,099M / 5,816M; Helsinki price: 2007 high EUR 28.60 (Q4); 2008 low 9.95; 125,829 employees end-2008.
+  [NOK-20F09] 20-F 2009. READ. 2009 volumes 432 million; share 38% (2009 definition) or 34% (revised 2010 definition, not
+          comparable with 2008); converged devices 67.8 million (2009) vs 60.6 million (2008).
+  [NOK-20F10] 20-F 2010, filed 11 Mar 2011. READ. Industry 1.43 billion units; Nokia share 32% (2010) vs 34% (2009,
+          revised definition); Kallasvuo CEO "until September 20, 2010", Stephen Elop "as from September 21, 2010".
+  [NOK-20F11] 20-F 2011, filed 8 Mar 2012. READ. Share 26% (2011, Nokia estimate) vs 32% (2010), "decline primarily
+          driven by market share losses in the smartphones segment"; volumes 417.1 million (2011), 452.9 million (2010);
+          Smart Devices 103.6M (2010) -> 77.3M (2011), Mobile Phones 349.2M -> 339.8M; 130,050 employees end-2011; Apple:
+          14 Jun 2011 settlement of all patent litigation, "a one-time payment payable by Apple and on-going royalties to
+          be paid by Apple to Nokia for the term of the agreement".
+  [NOK-20F12] 20-F 2012, filed 7 Mar 2013. READ. "According to Strategy Analytics, Nokia's mobile device volume market
+          share was 21% in 2012, compared to 27% in 2011"; volumes 335.6 million; Smart Devices 35.1M (-55%), Mobile Phones
+          300M; net sales 2008-2012 EUR 50,710 / 40,984 / 42,446 / 38,659 / 30,176M; operating profit 4,966 / 1,197 / 2,070
+          / (1,073) / (2,303)M; D&S operating profit EUR 3,540M (2010), 884M (2011), loss 1,100M (2012); April 2011 plan to
+          cut about 4,000 jobs by end-2012; June 2012 actions "expected to lead to a total reduction of up to 10 000
+          positions globally by the end of 2013", incl. closing the Salo factory; "approximately EUR 50 billion in research
+          and development" over two decades, ~10,000 patent families; Helsinki price 2012: high 4.46, low 1.33 (Q3); close
+          28 Dec 2012 EUR 2.93; 3,744,956,052 shares incl. 33,971,118 held by the Group; Ollila Chairman until 3 May 2012,
+          Risto Siilasmaa Chairman from 3 May 2012.
+  [NOK-20F13] 20-F 2013, filed 30 Apr 2014. READ. Mobile Phones "shipped more than 200 million mobile devices" in 2013;
+          Elop resigned from the Board 3 Sep 2013, Siilasmaa interim CEO from 3 Sep 2013 (to 30 Apr 2014).
+  [NOK-20F15] 20-F 2015, filed 1 Apr 2016. READ. Alcatel Lucent: announced 15 Apr 2015, "all-share transaction valued at
+          EUR 15.6 billion on a fully diluted basis", EUR 0.55 new Nokia share per ALU share, control 4-5 Jan 2016, settled
+          7 Jan 2016; "more than 40 000 research scientists and engineers"; Bell Labs; HERE sold to Audi, BMW and Daimler
+          "valued at EUR 2.8 billion", announced 3 Aug 2015, closed 4 Dec 2015.
+  [NOK-20F25] 20-F 2025, filed 5 Mar 2026. READ. Net sales EUR 19,889M (2024: 19,220); by customer: telecom providers
+          15,313, AI & Cloud + Mission Critical Enterprise & Defense 3,085, licensees 1,501, other (10); "Average number of
+          employees in 2025 ~78 000" (78,005), regional split incl. India 18 300, Europe 33 000, North America 10 000;
+          India net sales EUR 1,534M (2024: 1,373; 2023: 2,842); own factory "Chennai: Base Stations, Radio Controllers and
+          Transmission Systems, Fixed Networks" 15 500 m2, the largest owned production site listed (Oulu 11 500, Allentown
+          2 400, Sunnyvale 2 300 m2); "26 000+ patent families"; "8 000+ patent
+          families declared as essential to 5G standards"; "more than 250 licensees across all our programs, including
+          companies like Apple, Samsung, Lenovo, and Mercedes-Benz"; HMD: 2016 exclusive 10-year licence for Nokia-branded
+          phones and tablets; Aug 2023 amended to expire by March 2026; Oct 2025 "extend the license period for the
+          Nokia-branded feature phones until March 2029 for limited countries"; Nokia holds a stake in HMD since 2020;
+          NVIDIA: 166,389,351 new shares at USD 6.01 (USD 1,000M) in 2025; 5,742,239,696 shares issued, 159,705,525 held
+          by the Group (31 Dec 2025).
+  [NOK-Q4-2025] "Nokia Corporation Financial Report for Q4 2025 and full year 2025", 29 Jan 2026 (nokia.com newsroom).
+          READ. Reported net sales FY2025 EUR 19,889M (+3%), Q4 6,125M; reported operating profit FY 885M; comparable
+          operating profit FY 2,024M; President and CEO Justin Hotard.
+  [NOK-Q3-2026] "Nokia Corporation Interim Report for Q3 2026", 22 Oct 2026 08:00 EEST (nokia.com newsroom). READ. Net
+          sales EUR 5,154M (Q3'25: 4,700) +10% reported, +9% constant currency; Q1-Q3 14,402M (+7%); comparable operating
+          profit 605M (+35%), margin 11.7%; reported operating profit 196M; AI & Cloud net sales +123%, "EUR 1.5 billion in
+          new orders"; full-year 2026 comparable operating profit outlook EUR 2.1-2.6 billion unchanged; dividend EUR 0.03.
+  [NOK-WEB] nokia.com/we-are-nokia (read 29 Dec 2026). READ. "160 years in business"; "150+ countries served"; "4.4bn+
+          mobile subscriptions supported by Nokia networks"; "26,000+ patent families"; "10 Nobel Prizes"; timeline: "1991
+          GSM call: The world's first Global System for Mobile Communications (GSM) call is made using Nokia equipment.";
+          "1947 Transistor: We invent the transistor" (Bell Labs, now Nokia Bell Labs).
+  [NOK-SALE14] Nokia release, 25 Apr 2014. READ. Completed the sale; "Nokia's manufacturing facilities in Chennai in India
+          and Masan in the Republic of Korea not transferring to Microsoft"; expected final price "slightly higher than the
+          earlier-announced transaction price of EUR 5.44 billion".
+  [NOK-6K-2011] Nokia stock exchange release, 11 Feb 2011 9.30 CET (Form 6-K). READ. "Nokia would adopt Windows Phone as its
+          principal smartphone strategy"; Elop at the London news conference: "It's now a three-horse race."; "non-binding
+          term sheet".
+  [NOK-SNAKE] Nokia Conversations blog (archived on blogs.windows.com/devices): 20 Jan 2009 and 2 Feb 2012. READ. "Snake
+          first appeared on a Nokia device in 1997 on the Nokia 6110"; adapted by Taneli Armanto; "on over 400 million
+          mobile phones" (2012; "an estimated 350 million devices" in 2009); its history "dates back to early-day computers".
+  [MS-2013] Microsoft release, 3 Sep 2013 (news.microsoft.com). READ*. "Microsoft will pay EUR 3.79 billion to purchase
+          substantially all of Nokia's Devices & Services business"; "EUR 1.65 billion to license Nokia's patents"; "for a
+          total transaction price of EUR 5.44 billion in cash"; "approximately 32,000 people are expected to transfer".
+  [MS-10K14] Microsoft Form 10-K FY2014, filed 31 Jul 2014. READ. "total purchase price of $9.5 billion, including cash
+          acquired of $1.5 billion"; cash $7.1B + Nokia's repurchase of convertible notes $2.1B; "greater than the $7.2
+          billion disclosed previously".
+  [MS-2014] Microsoft release, 17 Jul 2014 (8-K ex. 99.1). READ. "elimination of up to 18,000 positions over the next year.
+          Of the total, about 12,500 professional and factory positions" relate to the Nokia Devices and Services business.
+  [MS-2015] Microsoft release, 8 Jul 2015 (8-K ex. 99.1). READ. "reduction of up to 7,800 positions, primarily in the phone
+          business"; "impairment charge of approximately $7.6 billion related to assets associated with the acquisition of
+          the Nokia Devices and Services (NDS) business"; restructuring charge "$750 million to $850 million".
+  [APPLE-07] Apple newsroom, "Apple Reinvents the Phone with iPhone", 9 Jan 2007. READ. US availability "June 2007".
+  [TMO-08] T-Mobile newsroom, "T-Mobile Unveils the T-Mobile G1 - the First Phone Powered by Android", 22/23 Sep 2008.
+          READ. In US stores "beginning Oct. 22".
+  [ENG-MEMO] Engadget (Chris Ziegler), 8 Feb 2011, "Nokia CEO Stephen Elop rallies troops in brutally honest 'burning
+          platform' memo? (update: it's real!)". READ (full memo printed). Update: "We've now heard from multiple trusted
+          sources that this memo is indeed real, and was posted to an internal Nokia employee system." Quotes in MEMO below.
+  [VH-ASQ16] Timo O. Vuori (Aalto) & Quy N. Huy (INSEAD), "Distributed Attention and Shared Emotions in the Innovation
+          Process: How Nokia Lost the Smartphone Battle", Administrative Science Quarterly 61(1): 9-51, 2016 (online 2015),
+          DOI 10.1177/0001839215606951. READ (full PDF). 76 interviews, Nov 2012 - Feb 2014; abstract on shared fear and
+          "temporal myopia"; "cognitive inertia ... cannot be seen as a plausible or sufficient explanation for Nokia's
+          failure"; informant: "We knew [the iPhone] was coming out about a year in advance."; informant: "[We sold] the
+          classic smartphones with old-fashioned keyboards in such goddamn huge numbers that some people questioned why we
+          should even make touch-screen phones"; Table 1 shares, all phones (smartphones): 2007 38% (49%), 2008 36% (41%),
+          2009 36% (39%), 2010 29% (34%); "By the end of 2007, half of all smartphones sold in the world were Nokias, while
+          Apple's iPhone had a mere 5 percent" (Gartner, 2009); Nokia's "first touch-phone, 5800 (Oct.)" 2008; N8 (2010)
+          "first high-end, touch-only phone to match iPhone".
+  [INSEAD-15] INSEAD Knowledge, Huy & Vuori, "Who Killed Nokia? Nokia Did", 22 Sep 2015. READ*. Rejects "that Nokia was
+          technically inferior to Apple", "that the company was complacent" and "that its leaders didn't see the disruptive
+          iPhone coming": "We argue that it was none of the above."; "top managers were afraid of the external environment
+          and not meeting their quarterly targets"; "afraid to publicly acknowledge the inferiority of Symbian"; 5800 about
+          "one and a half years late".
+  [GWR] Guinness World Records, "Biggest-selling mobile phone" (read 29 Dec 2026). READ. Nokia 1100, "launched in 2003 and
+          known by its developers simply as 'The Penny', has shipped more than 250 million units"; "particularly in India".
+  [KW-07] Knowledge@Wharton, 23 Aug 2007, "How Did Nokia Succeed in the Indian Mobile Market...". READ. India "has some 170
+          million subscribers"; Nokia "commands a 58% market share for mobile phones"; GSM "as high as 70%"; started in India
+          after the 1994 opening (Nokia India's head on "the landscape in 1995"); Chennai plant total production "has crossed
+          25 million handsets"; "The Nokia 1100, the first made-for-India phone"; a torch in the phone.
+  [PTI-06] PTI via Business Standard, 11 Mar 2006. READ. Sriperumbudur plant inaugurated by Finland's Prime Minister; "the
+          10th globally"; production "on January 2, 2006"; "completed in a record period of 23 weeks"; Nokia "started its
+          mobile operations in India in 1995". [CD-06] Converge Digest, 9 Mar 2006. READ. "currently employs 1100 people".
+  [AFP-14] AFP via phys.org, 7 Oct 2014. READ. Halting production; "employs 7,000 workers"; tax dispute; Microsoft ending the
+          contract on 1 Nov. [REG-14] The Register, 7 Oct 2014. READ. Nokia statement: "suspend handset production at the
+          Sriperumbudur facility from 1st November"; "estimated 6,600 workers" (April 2014); "around 13 million devices per
+          month" (The Register's figure, unsourced: not for screen). [PCW-14] PCWorld/IDG, 7 Oct 2014. READ. Assets "frozen
+          by Indian federal authorities in a dispute over taxes".
+  [RCR-04] RCR Wireless, 2 Nov 2004. READ. Nokia 7710 "with pen input includes a wide touch screen with 65,536 colors".
+  [CJR-12] Columbia Journalism Review (The Audit), 20 Jul 2012, on the WSJ page-one story of 19 Jul 2012. READ. WSJ quoted:
+          "More than seven years before Apple Inc. rolled out the iPhone, the Nokia team showed a phone with a color touch
+          screen set above a single button."; late-1990s secret tablet "with a wireless connection and touch screen"; Frank
+          Nuovo: "We had it completely nailed."; CJR: Nokia "valued at more than $300 billion in 2000 has shed 98 percent of
+          its value and is worth just $7 billion today". The WSJ original is paywalled: SECOND for anything beyond CJR.
+  [CW-11] Computerworld, 9 Feb 2011 (Gartner 2010). READ. Symbian 37.6% of smartphones (2010) vs 46.9% (2009); Nokia 461
+          million phones, 28.9% of all phones (2010). [ENG-11] Engadget, 10 Feb 2011 (Gartner). READ. Symbian 32.6% in Q4
+          2010; "Android to overtake Nokia's Symbian unit sales during the fourth quarter of 2010".
+  [TC-10] TechCrunch, 23 Feb 2010 (Gartner table). READ. Smartphone OS 2009 (2008): Symbian 46.9% (52.4%), RIM 19.9%
+          (16.6%), iPhone OS 14.4% (8.2%), Android 3.9%.
+  [CW-09] Computerworld / eWeek, Mar 2009 (Gartner). READ. Nokia's smartphone share 40.8% in Q4 2008 vs 50.9% in Q4 2007;
+          Symbian 47.1% vs 62.3%.
+  [GART-SECOND] Gartner tables seen only in reposts/snippets: Nokia smartphones 2007 49.4%, 2008 43.7% (Mar 2009);
+          Symbian 11.7% Q4 2011 (Feb 2012), 1.2% Q4 2012 (Feb 2013); all phones 2012 19.1% (333.9M), 2013 13.9% (250.8M)
+          (Feb 2014); Q2 2013 14.0% (Aug 2013, via 035). SECOND.
+  [ETLA-02] ETLA Discussion Paper 811, Ali-Yrkko & Hermans, "Nokia in the Finnish Innovation System", 19 Jun 2002. READ.
+          Nokia's share of Finnish exports "close to one fourth"; 2001 share of GDP 2.8%; 2000 "contribution ... to GDP
+          growth, was 1.7 percentage points, when the total GDP growth was 5.6 percent"; "almost one third of the total GDP
+          growth in 2000"; ~one third of all Finnish R&D (2001); ~24,000 employees in Finland.
+  [ETLA-10] ETLA B244, Ali-Yrkko (ed.), "Nokia and Finland in a Sea of Change", 2010. READ. "In 1995, Nokia's share of the
+          Finnish GDP was only 1 percent, but five years later, in 2000, the share had quadrupled to as much as 4 percent";
+          2008: 36.9% of all Finnish R&D, 9% of corporate taxes. (Method differs from ETLA-02: 2.8% vs 2.9-3.8% for 2001.)
+  [ECB] ECB euro reference rates, 28 Dec 2026. READ. EUR 1 = USD 1.0677 = INR 99.8255.
+  [SA-MCAP] stockanalysis.com (data: S&P Global Market Intelligence), read 29 Dec 2026. SECOND. Nokia market cap EUR 43.76B
+          on 28 Dec 2026 (Helsinki close EUR 7.728); EUR 31.17B on 30 Dec 2025.
+  [BT-12] BusinessTech (South Africa), Jul 2012. SECOND. Share price "peaked at EUR 65 in June 2000", market value then over
+          EUR 300 billion; about EUR 5.7 billion in early July 2012.
+  [AA-23] Android Authority, Sep 2023: HMD to sell phones under its own name alongside Nokia. SECOND. [HEISE-25] heise, 2025:
+          Nokia not seeking a new smartphone licensee. SECOND.
+  [WIKI] Pointer only, never on screen: founding day 12 May 1865; billionth Nokia phone = a 1100 sold in Nigeria, 2005
+          (AFP via Developing Telecoms, SECOND). [COMMONS] Wikimedia Commons file pages (see PHOTOS).
+"""
+
+B, M = 1e9, 1e6
+
+# ================================================================ 1. paper, rubber, cables (1865-1991)
+FOUNDED = 1865                       # [NOK-20F14] Idestam's first wood pulp mill, Tammerkoski Rapids (Tampere)
+FOUNDER = "Fredrik Idestam, mining engineer"
+NAMED_NOKIA_AB = 1871                # [NOK-20F14] after a second mill on the Nokianvirta river
+MERGER = 1967                        # [NOK-20F14] Nokia AB + Finnish Rubber Works + Finnish Cable Works
+RUBBER_WORKS_FOUNDED, CABLE_WORKS_FOUNDED = 1898, 1912
+BUSINESSES_1967 = ("rubber", "cable", "forestry", "electronics", "power generation")      # [NOK-20F14] "five businesses"
+ELECTRONICS_DEPT = 1960              # [NOK-20F14] at the Cable Works (radio transmission equipment)
+NMT_CAR_PHONE = 1982                 # [NOK-20F14] "world's first car phone for the Nordic Mobile Telephone analog standard"
+FIRST_GSM_CALL = "1 Jul 1991"        # [NOK-20F14] Nokia phone, Nokia-built network, operator Radiolinja; [NOK-WEB] "1991"
+DIVESTED_1989_1996 = ("paper", "personal computers", "rubber", "footwear", "chemicals", "power plant", "cable",
+                      "aluminum", "television")                          # [NOK-20F14]
+YEARS_IN_BUSINESS_NOKIA_SAYS = 160   # [NOK-WEB] "160 years in business" (2025 = 160th year)
+
+# ================================================================ 2. the bet (1992-2000)
+OLLILA_CEO = (1992, 2006)            # [NOK-20F01] President & CEO from 1992; [NOK-20F06] CEO until 1 Jun 2006
+OLLILA_CHAIR = (1999, "3 May 2012")  # [NOK-20F01] Chairman since 1999; [NOK-20F12] until 3 May 2012
+KALLASVUO_CEO = ("1 Jun 2006", "20 Sep 2010")       # [NOK-20F06] [NOK-20F10]
+ELOP_CEO = ("21 Sep 2010", "3 Sep 2013")            # [NOK-20F10]; left for Microsoft at the deal [NOK-20F13] [NOK-SALE14]
+SIILASMAA = dict(chair_from="3 May 2012", interim_ceo=("3 Sep 2013", "30 Apr 2014"))     # [NOK-20F12] [NOK-20F13]
+WORLD_NO1_FROM = 1998                # [NOK-20F06] [NOK-20F07] [NOK-20F08] "a position Nokia has held since 1998"
+INDIA_ENTRY = 1995                   # [PTI-06] "started its mobile operations in India in 1995"; [KW-07]
+
+# Group net sales and operating profit, EUR million (incl. networks; NSN consolidated from 1 Apr 2007)
+NET_SALES = {1997: 8_849, 1998: 13_326, 1999: 19_772, 2000: 30_376, 2001: 31_191,           # [NOK-20F01]
+             2004: 29_371, 2005: 34_191, 2006: 41_121, 2007: 51_058, 2008: 50_710,           # [NOK-20F08]
+             2009: 40_984, 2010: 42_446, 2011: 38_659, 2012: 30_176,                         # [NOK-20F12]
+             2024: 19_220, 2025: 19_889}                                                     # [NOK-20F25] [NOK-Q4-2025]
+OP_PROFIT = {1997: 1_422, 1998: 2_489, 1999: 3_908, 2000: 5_776, 2001: 3_362,
+             2004: 4_326, 2005: 4_639, 2006: 5_488, 2007: 7_985, 2008: 4_966,
+             2009: 1_197, 2010: 2_070, 2011: -1_073, 2012: -2_303, 2025: 885}               # 2025 = reported
+# Devices & Services (the phone business alone), EUR million
+DS = {2006: dict(op=4_865), 2007: dict(sales=37_705, op=7_584, margin=0.201), 2008: dict(sales=35_099, op=5_816),
+      2010: dict(op=3_540), 2011: dict(op=884), 2012: dict(op=-1_100)}                      # [NOK-20F08] [NOK-20F12]
+
+# Finland (ETLA; Nokia's own data + Statistics Finland)
+FINLAND = dict(gdp_share_1995=0.01, gdp_share_2000=0.04,                 # [ETLA-10]
+               gdp_growth_2000=0.056, nokia_contrib_2000_pp=1.7,         # [ETLA-02] -> "almost one third" of 2000 growth
+               exports_share_2002="close to one fourth",                 # [ETLA-02] (direct exports)
+               rd_share_2001="close to one third", rd_share_2008=0.369,  # [ETLA-02] [ETLA-10]
+               finnish_staff_2002=24_000)                                # [ETLA-02] ~1.1% of the Finnish workforce
+
+# ================================================================ 3. the peak (2003-2008)
+# Nokia's OWN estimate of its share of ALL mobile phones (definitions changed; 2011-12 per Strategy Analytics)
+SHARE_NOKIA_EST = {1997: 19, 2000: 32, 2001: 37, 2002: 38, 2003: 38, 2004: 32, 2005: 33, 2006: 36, 2007: 38,
+                   2008: 39, 2009: 34, 2010: 32, 2011: 26, 2012: 21}
+SHARE_NOTES = {2000: "'around 32%'", 2001: "'about 37%'", 2003: "'slightly above 38%'",
+               2009: "34% on the 2010 definition (38% on the old one, comparable with 2008's 39%)",
+               2010: "revised definition", 2011: "Nokia estimate (Strategy Analytics: 27%)",
+               2012: "Strategy Analytics, quoted in Nokia's 20-F"}
+SHARE_Q4_2007 = 40                   # [NOK-6K-Q407] the peak quarter (Nokia estimate)
+MOTOROLA_SHARE_2001 = 15             # [NOK-20F01] "approximately 15% in 2001" (Nokia ~37%): No. 2 had well under half
+SHARE_2011_SA = 27                   # [NOK-20F12]
+SHARE_GARTNER = {2010: 28.9, 2012: 19.1, 2013: 13.9}   # 2010 [CW-11] READ; 2012-13 [GART-SECOND] SECOND
+SHARE_GARTNER_Q2_2013 = 14.0         # 035 / [GART-SECOND]
+# Smartphones
+SMART_SHARE_NOKIA_EST_2007 = 50      # [NOK-20F07] "approximately 50%"; [VH-ASQ16] "half of all smartphones"
+SMART_SHARE_GARTNER_Q4 = {"Q4 2007": 50.9, "Q4 2008": 40.8}             # [CW-09]
+SMART_SHARE_VH = {2007: 49, 2008: 41, 2009: 39, 2010: 34}                # [VH-ASQ16] Table 1 (mixed sources, Gartner et al.)
+IPHONE_SMART_SHARE_END_2007 = 5      # [VH-ASQ16] citing Gartner 2009
+SYMBIAN_SHARE = {2008: 52.4, 2009: 46.9, 2010: 37.6}                     # [TC-10] [CW-11] Gartner, smartphones sold
+SYMBIAN_Q4 = {"Q4 2010": 32.6, "Q4 2011": 11.7, "Q4 2012": 1.2}          # [ENG-11] READ; 2011-12 SECOND
+IPHONE_OS_SHARE = {2008: 8.2, 2009: 14.4}                                # [TC-10]
+# Units (millions of phones shipped by Nokia)
+UNITS_M = {2001: 140, 2002: 152, 2003: 179.3, 2004: 207.7, 2005: 265, 2006: 347, 2007: 437, 2008: 468,
+           2009: 432, 2010: 452.9, 2011: 417.1, 2012: 335.6}            # 20-Fs 2001-2012
+INDUSTRY_UNITS_B = {2003: 0.471, 2004: 0.643, 2005: 0.795, 2006: 0.978, 2007: 1.14, 2008: 1.21, 2010: 1.43}
+UNITS_2013_GARTNER_M = 250.8         # [GART-SECOND] sales to end users (different measure)
+SMART_DEVICES_M = {2008: 60.6, 2009: 67.8, 2010: 103.6, 2011: 77.3, 2012: 35.1}   # [NOK-20F09] [NOK-20F11] [NOK-20F12]
+EMPLOYEES_END = {2008: 125_829, 2011: 130_050}   # incl. Nokia Siemens Networks (73,686 of 2011's)
+
+# The 1100 and India
+N1100 = dict(launched=2003, units_m=250, nickname="The Penny")           # [GWR] "more than 250 million units"
+INDIA_2007 = dict(subscribers_m=170, nokia_share=0.58, gsm_share=0.70, chennai_units_m=25)   # [KW-07] Aug 2007
+CHENNAI = dict(production_start="2 Jan 2006", inaugurated="11 Mar 2006", nth_factory=10, build_weeks=23,
+               staff_at_opening=1_100, staff_2013_14=(6_600, 7_000), not_sold_to_ms="25 Apr 2014",
+               suspended="1 Nov 2014")                                   # [PTI-06] [CD-06] [NOK-SALE14] [REG-14] [AFP-14]
+SNAKE = dict(first_phone="Nokia 6110", year=1997, phones_m_2012=400)     # [NOK-SNAKE] "over 400 million" (2012)
+
+# Share price (Helsinki, EUR, split-adjusted as reported) and shares
+PRICE = {"2000 high (Q2)": 64.88, "2007 high (Q4)": 28.60, "28 Dec 2007 close": 26.52,
+         "2012 low (Q3)": 1.33, "28 Dec 2012 close": 2.93, "31 Dec 2013 close": 5.82,
+         "28 Dec 2026 close": 7.728}         # 20-F 2001/2008/2007/2012/2013; last: [SA-MCAP] SECOND
+SHARES_AVG_2000 = 4_673e6                    # [NOK-20F01] average basic shares, 2000
+SHARES_2007 = 3_982_811_957 - 136_862_005    # [NOK-20F07] issued minus held by the Group (31 Dec 2007)
+SHARES_2012 = 3_744_956_052 - 33_971_118     # [NOK-20F12]
+SHARES_2025 = 5_742_239_696 - 159_705_525    # [NOK-20F25]
+MCAP_LATEST = (43.76 * B, "28 Dec 2026", "[SA-MCAP] SECOND (S&P Global data)")
+MCAP_CJR_2000_USD, MCAP_CJR_JUL2012_USD = 300 * B, 7 * B   # [CJR-12] "more than $300 billion" / "just $7 billion"
+
+# ================================================================ 4. the fall (2007-2012)
+IPHONE_ANNOUNCED, IPHONE_US_SALE = "9 Jan 2007", "June 2007"            # [APPLE-07]
+ANDROID_G1 = dict(unveiled="23 Sep 2008", on_sale_us="22 Oct 2008")     # [TMO-08]
+NOKIA_7710_ANNOUNCED = "2 Nov 2004"  # [RCR-04] touch screen + pen; [NOK-20F04] names the 7710
+NOKIA_5800 = "Oct 2008"              # [VH-ASQ16] "first touch-phone"; [INSEAD-15] "one and a half years late"
+NOKIA_N8 = "2010"                    # [VH-ASQ16] first high-end touch-only phone to match the iPhone
+S60_TOUCH_PLAN = 2007                # [NOK-20F07] touch support for S60 announced in 2007 (the iPhone's year)
+MEMO_PUBLISHED = "8 Feb 2011"        # [ENG-MEMO]
+MS_PARTNERSHIP = "11 Feb 2011"       # [NOK-6K-2011]
+MEMO = {   # exact words, Engadget's full text (8 Feb 2011). Narrator attributes: "Nokia's CEO, in a memo to staff, Feb 2011"
+    "platform": "Nokia, our platform is burning.",
+    "standing": 'We too, are standing on a "burning platform," and we must decide how we are going to change our '
+                'behaviour.',
+    "iphone": "The first iPhone shipped in 2007, and we still don't have a product that is close to their experience.",
+    "android": "Android came on the scene just over 2 years ago, and this week they took our leadership position in "
+               "smartphone volumes. Unbelievable.",
+    "fell_behind": "We fell behind, we missed big trends, and we lost time.",
+    "hindsight": "At that time, we thought we were making the right decisions; but, with the benefit of hindsight, we now "
+                 "find ourselves years behind.",
+    "ecosystems": "The battle of devices has now become a war of ecosystems",
+    "gasoline": "We poured gasoline on our own burning platform.",
+    "symbian": "At the midrange, we have Symbian. It has proven to be non-competitive in leading markets like North "
+               "America.",
+    "meego": "We thought MeeGo would be a platform for winning high-end smartphones. However, at this rate, by the end of "
+             "2011, we might have only one MeeGo product in the market.",
+    "shenzhen": "In 2008, MediaTek supplied complete reference designs for phone chipsets, which enabled manufacturers in "
+                "the Shenzhen region of China to produce phones at an unbelievable pace.",
+}
+Q_THREE_HORSE = "It's now a three-horse race."                          # Elop, London, 11 Feb 2011 [NOK-6K-2011]
+Q_VH_KNEW = "We knew [the iPhone] was coming out about a year in advance."   # anonymous manager [VH-ASQ16]
+Q_VH_KEYBOARDS = ("[We sold] the classic smartphones with old-fashioned keyboards in such goddamn huge numbers that some "
+                  "people questioned why we should even make touch-screen phones")   # anonymous manager [VH-ASQ16]
+Q_INSEAD_NONE = "We argue that it was none of the above."               # Huy & Vuori [INSEAD-15]
+Q_INSEAD_TARGETS = "top managers were afraid of the external environment and not meeting their quarterly targets"
+Q_WSJ_NAILED = "We had it completely nailed."                           # Frank Nuovo, ex-chief designer, WSJ via [CJR-12]
+JOB_CUTS_NOKIA = {"Apr 2011": 4_000, "Jun 2012": 10_000}                # [NOK-20F12] ("about", "up to")
+SALO_CLOSED = 2012                   # [NOK-20F12] Finnish phone factory
+
+# ================================================================ 5. the sale (2013-2015)
+NSN_BUYOUT = dict(price=1_700, announced="1 Jul 2013", closed="7 Aug 2013")          # [NOK-20F14]
+DEAL = dict(announced="3 Sep 2013", closed="25 Apr 2014", business=3_790, licence=1_650, total=5_440,
+            staff_to_ms=32_000)      # [MS-2013] [NOK-20F14] [NOK-SALE14]
+MS = dict(total_purchase_usd=9.5 * B, cash_acquired_usd=1.5 * B, cash_paid_usd=7.1 * B, notes_usd=2.1 * B,
+          announced_usd=7.2 * B,                                                         # [MS-10K14]
+          cuts_2014=18_000, cuts_2014_nokia=12_500,                                       # [MS-2014] 17 Jul 2014
+          impairment_usd=7.6 * B, cuts_2015=7_800)                                        # [MS-2015] 8 Jul 2015
+
+# ================================================================ 6. the survival (2014-2026)
+ALU = dict(announced="15 Apr 2015", value=15_600, ratio=0.55, settled="7 Jan 2016", researchers=40_000)   # [NOK-20F15]
+HERE_SALE = dict(value=2_800, announced="3 Aug 2015", closed="4 Dec 2015", buyers=("Audi", "BMW", "Daimler"))
+BELL_LABS = dict(transistor=1947, nobel_prizes=10)                     # [NOK-WEB] (via Alcatel-Lucent, 2016)
+APPLE_SETTLEMENT = "14 Jun 2011"     # [NOK-20F11] one-time payment + ongoing royalties (amounts confidential)
+LICENSEES = dict(count_min=250, named=("Apple", "Samsung", "Lenovo", "Mercedes-Benz"))   # [NOK-20F25]
+PATENT_FAMILIES = dict(y2012=10_000, y2025=26_000, five_g_essential=8_000)            # [NOK-20F12] [NOK-20F25]
+GSM_TODAY_SUBS = 4.4 * B             # [NOK-WEB] "4.4bn+ mobile subscriptions supported by Nokia networks"
+FY25 = dict(released="29 Jan 2026", net_sales=19_889, prev=19_220, op_reported=885, op_comparable=2_024,
+            telecom=15_313, ai_enterprise=3_085, licensees=1_501, other=-10,
+            employees_avg=78_005, employees_india=18_300, india_sales=1_534,
+            chennai_m2=15_500, oulu_m2=11_500, allentown_m2=2_400, sunnyvale_m2=2_300)    # [NOK-Q4-2025] [NOK-20F25]
+Q3_26 = dict(released="22 Oct 2026", net_sales=5_154, prev=4_700, growth_cc=0.09, ytd=14_402, ytd_prev=13_443,
+             op_comparable=605, op_comparable_prev=448, op_reported=196, margin_comparable=0.117,
+             ai_cloud_growth=1.23, outlook=(2_100, 2_600), ceo="Justin Hotard")         # [NOK-Q3-2026]
+HMD = dict(licence_from=2016, exclusive_to="March 2026", feature_phones_to="March 2029 (limited countries)",
+           nokia_stake_since=2020)   # [NOK-20F25]
+NVIDIA = dict(shares=166_389_351, price_usd=6.01, total_usd=1.0 * B)    # [NOK-20F25] (2025)
+ECB = dict(date="28 Dec 2026", usd=1.0677, inr=99.8255)                 # [ECB]
+CRORE, LAKH_CRORE = 1e7, 1e12
+
+# ================================================================ derived values (computed, then asserted)
+years_founded_to_merger = MERGER - FOUNDED                                 # 102
+years_merger_to_no1 = WORLD_NO1_FROM - MERGER                              # 31
+share_mult_1997_2007 = SHARE_NOKIA_EST[2007] / SHARE_NOKIA_EST[1997]        # 19% -> 38% = 2x
+sales_mult_1997_2007 = NET_SALES[2007] / NET_SALES[1997]                    # x5.8
+phones_per_day_2008 = UNITS_M[2008] * M / 366                               # 2008 was a leap year
+phones_per_sec_2008 = phones_per_day_2008 / 86_400
+phones_per_day_2007 = UNITS_M[2007] * M / 365
+units_share_check_2007 = UNITS_M[2007] / (INDUSTRY_UNITS_B[2007] * 1000)    # 437 / 1,140 = 38.3%
+units_share_check_2008 = UNITS_M[2008] / (INDUSTRY_UNITS_B[2008] * 1000)    # 468 / 1,210 = 38.7%
+n1100_vs_india_subs = N1100["units_m"] / INDIA_2007["subscribers_m"]        # 250M 1100s vs 170M Indian subscribers (2007)
+n1100_vs_2008_units = N1100["units_m"] / UNITS_M[2008]                      # = 53% of Nokia's best year
+ds_profit_vs_deal = DS[2007]["op"] / DEAL["total"]                          # one year's phone profit vs whole deal
+ds_profit_vs_business = DS[2007]["op"] / DEAL["business"]
+ds_sales_2007_vs_group_2025 = DS[2007]["sales"] / NET_SALES[2025]          # phone unit 2007 vs all of Nokia 2025
+group_2025_vs_2007 = NET_SALES[2025] / NET_SALES[2007]
+mcap_2000_high = PRICE["2000 high (Q2)"] * SHARES_AVG_2000                  # ≈ EUR 303B (intraday high x avg shares)
+mcap_2007 = PRICE["28 Dec 2007 close"] * SHARES_2007                       # ≈ EUR 102B
+mcap_2012 = PRICE["28 Dec 2012 close"] * SHARES_2012                       # ≈ EUR 10.9B
+mcap_2012_low = PRICE["2012 low (Q3)"] * SHARES_2012                       # ≈ EUR 4.9B (at the lowest quote)
+mcap_fall_2007_2012 = 1 - mcap_2012 / mcap_2007                            # ≈ 89%
+price_fall_peak2007_low2012 = 1 - PRICE["2012 low (Q3)"] / PRICE["2007 high (Q4)"]   # ≈ 95%
+price_fall_2000_low2012 = 1 - PRICE["2012 low (Q3)"] / PRICE["2000 high (Q2)"]       # ≈ 98% (CJR: "98 percent")
+deal_vs_mcap_2007 = DEAL["total"] * M / mcap_2007                          # ≈ 5.3%
+deal_vs_mcap_2000 = DEAL["total"] * M / mcap_2000_high                     # ≈ 1.8%
+mcap_2007_vs_deal = mcap_2007 / (DEAL["total"] * M)                        # ≈ 19x
+mcap_latest_vs_2007 = MCAP_LATEST[0] / mcap_2007                           # ≈ 43%
+mcap_latest_check = PRICE["28 Dec 2026 close"] * SHARES_2025              # vs aggregator's 43.76B (shares changed in 2026)
+smart_fall_2010_2012 = 1 - SMART_DEVICES_M[2012] / SMART_DEVICES_M[2010]   # ≈ 66%
+symbian_drop_2008_2010 = SYMBIAN_SHARE[2008] - SYMBIAN_SHARE[2010]         # 14.8 points in two years
+years_iphone_to_memo = 2011 - 2007
+years_iphone_to_sale = 2013 - 2007                                         # the "6 years" (Sep 2013 announcement)
+impairment_vs_purchase = MS["impairment_usd"] / MS["total_purchase_usd"]   # ≈ 80% of Microsoft's own total
+impairment_vs_announced = MS["impairment_usd"] / MS["announced_usd"]       # > 100% of the announced $7.2B
+ms_jobs_total = MS["cuts_2014_nokia"] + MS["cuts_2015"]                    # 20,300 (2015 cuts "primarily" phones)
+nokia_jobs_total = JOB_CUTS_NOKIA["Apr 2011"] + JOB_CUTS_NOKIA["Jun 2012"] # 14,000 announced (about / up to)
+alu_vs_deal = ALU["value"] / DEAL["total"]                                 # Nokia bought ALU for ~2.9x the phone deal
+fy25_growth = NET_SALES[2025] / NET_SALES[2024] - 1                        # +3.5% ("3%")
+q3_growth = Q3_26["net_sales"] / Q3_26["prev"] - 1                         # +9.7% reported ("10%")
+q3_op_growth = Q3_26["op_comparable"] / Q3_26["op_comparable_prev"] - 1    # +35%
+india_staff_share = FY25["employees_india"] / 78_000                       # ≈ 23.5%: "nearly 1 in 4"
+india_sales_share = FY25["india_sales"] / NET_SALES[2025]                  # ≈ 7.7%
+licensee_share = FY25["licensees"] / NET_SALES[2025]                       # ≈ 7.5%
+network_share = (FY25["telecom"] + FY25["ai_enterprise"]) / NET_SALES[2025]   # ≈ 92.5%
+fy25_usd = NET_SALES[2025] * M * ECB["usd"]                                # ≈ $21.2B (ECB 28 Dec 2026)
+fy25_inr = NET_SALES[2025] * M * ECB["inr"]                                # ≈ Rs 1.99 lakh crore
+q3_inr = Q3_26["net_sales"] * M * ECB["inr"]
+mcap_latest_usd = MCAP_LATEST[0] * ECB["usd"]
+mcap_latest_inr = MCAP_LATEST[0] * ECB["inr"]
+deal_inr_today_rate = DEAL["total"] * M * ECB["inr"]                       # NOT for screen (2013 euros at a 2026 rate)
+nvidia_per_share_check = NVIDIA["total_usd"] / NVIDIA["shares"]
+years_since_founding_2026 = 2026 - FOUNDED                                 # 161
+
+# true-scale pictures for the designer (exact values; ratio says whether one linear frame works)
+TRUE_SCALE = {
+    "HOOK: phone unit's operating profit in ONE year (2007) vs Microsoft's whole price (2013)": dict(
+        a=("D&S operating profit 2007", DS[2007]["op"]), b=("Microsoft deal total 2013", DEAL["total"]),
+        b_split=(("business", DEAL["business"]), ("patent licence", DEAL["licence"])), ratio=ds_profit_vs_deal,
+        linear_ok=True, note="two bars, EUR million, same axis; the deal bar split 3,790 + 1,650"),
+    "Market share, all phones, Nokia's own estimates 1997-2012 (line)": dict(points=SHARE_NOKIA_EST, notes=SHARE_NOTES,
+        peak_quarter=("Q4 2007", SHARE_Q4_2007), linear_ok=True,
+        note="mark the definition change at 2009/2010 with a dashed join; 2013 only as Gartner 13.9% (other method)"),
+    "Smartphone OS share, Symbian (Gartner)": dict(points=SYMBIAN_SHARE, quarters=SYMBIAN_Q4, linear_ok=True),
+    "Nokia smartphones shipped (millions)": dict(points=SMART_DEVICES_M, linear_ok=True),
+    "Phones shipped per year (millions) 2001-2012": dict(points=UNITS_M, linear_ok=True,
+        note="2008 peak 468M = ~1.28M a day = ~15 a second"),
+    "Market value: year-end 2007 (~EUR 102B) vs year-end 2012 (~EUR 10.9B) vs the deal (EUR 5.44B)": dict(
+        a=mcap_2007, b=mcap_2012, c=DEAL["total"] * M, ratio=mcap_2007_vs_deal, linear_ok=True,
+        note="DERIVED from Nokia's 20-F close prices x shares; label 'about'"),
+    "Market value at the 2000 high (~EUR 300B, derived) vs the deal": dict(a=mcap_2000_high, b=DEAL["total"] * M,
+        ratio=1 / deal_vs_mcap_2000, linear_ok=False, note="56x: use a square-area or grid, or skip"),
+    "The 1100: 250M phones vs India's 170M mobile subscribers (Aug 2007)": dict(a=INDIA_2007["subscribers_m"],
+        b=N1100["units_m"], ratio=n1100_vs_india_subs, linear_ok=True, note="worldwide 1100s vs Indian subscribers"),
+    "Nokia 2025 sales by customer (EUR million)": dict(parts=dict(telecom=FY25["telecom"],
+        ai_enterprise=FY25["ai_enterprise"], licensees=FY25["licensees"]), linear_ok=True,
+        note="147 already drew this as cables: use a different picture or skip"),
+    "People: ~78,000 employees (2025), 18,300 in India": dict(a=78_000, b=FY25["employees_india"],
+        ratio=india_staff_share, linear_ok=True, note="a 78-dot grid, 18 lit (each dot = 1,000)"),
+}
+
+# ================================================================ asserts: sources agree with each other
+assert sum((FY25["telecom"], FY25["ai_enterprise"], FY25["licensees"], FY25["other"])) == NET_SALES[2025]
+assert DEAL["business"] + DEAL["licence"] == DEAL["total"]
+assert 0 < MS["total_purchase_usd"] - (MS["cash_paid_usd"] + MS["notes_usd"]) < 0.35 * B   # "consisted primarily of" 7.1 + 2.1
+assert 0.38 < units_share_check_2007 < 0.39 and 0.38 < units_share_check_2008 < 0.39       # 20-F shares match their units
+assert SHARE_NOKIA_EST[2008] == max(SHARE_NOKIA_EST.values()) and SHARE_Q4_2007 == 40
+assert abs(DS[2007]["op"] / DS[2007]["sales"] - DS[2007]["margin"]) < 0.001
+assert DS[2007]["op"] / DS[2006]["op"] - 1 > 0.55                                          # "+56%" in 2007
+assert 4_660e6 < SHARES_AVG_2000 < 4_710e6
+assert abs(nvidia_per_share_check - NVIDIA["price_usd"]) < 0.01
+assert price_fall_2000_low2012 > 0.97                                     # matches CJR's "98 percent" (2000 -> Jul 2012)
+assert abs(mcap_latest_check / MCAP_LATEST[0] - 1) < 0.03                 # 7.728 x end-2025 shares ≈ 43.1B vs 43.76B
+assert FINLAND["nokia_contrib_2000_pp"] / (FINLAND["gdp_growth_2000"] * 100) > 0.30        # "almost one third"
+assert SYMBIAN_SHARE[2008] > SYMBIAN_SHARE[2009] > SYMBIAN_SHARE[2010] > SYMBIAN_Q4["Q4 2010"]
+assert SMART_SHARE_GARTNER_Q4["Q4 2007"] > 50 > SMART_SHARE_GARTNER_Q4["Q4 2008"]
+assert FIRST_GSM_CALL.endswith("1991") and OLLILA_CEO[0] == 1992 and WORLD_NO1_FROM == 1998
+
+# ================================================================ asserts: what a narrator may say (fixes the rounding)
+assert years_founded_to_merger == 102 and years_since_founding_2026 == 161      # "over a century of pulp, rubber, cables"
+assert share_mult_1997_2007 == 2.0                                        # "from 19% to 38%: doubled in ten years"
+assert SHARE_Q4_2007 / 100 == 4 / 10                                      # "four in every ten phones" (end of 2007)
+assert SHARE_NOKIA_EST[1997] == 19 and SHARE_NOKIA_EST[2000] == 32 and SHARE_NOKIA_EST[2008] == 39 and SHARE_NOKIA_EST[2012] == 21
+assert round(NET_SALES[1997] / 1000, 1) == 8.8 and round(NET_SALES[2000] / 1000, 1) == 30.4   # "8.8 -> 30.4 billion euros"
+assert SHARE_NOKIA_EST[2001] / MOTOROLA_SHARE_2001 > 2.4                 # 2001: Nokia ~37% vs Motorola ~15%
+assert SMART_SHARE_NOKIA_EST_2007 == 50                                   # "about half of all smartphones" (2007)
+assert UNITS_M[2007] == 437 and UNITS_M[2008] == 468                      # "437 million" / "468 million phones"
+assert 1.27e6 < phones_per_day_2008 < 1.29e6 and 14.5 < phones_per_sec_2008 < 15.0   # "about 15 phones every second"
+assert 1.19e6 < phones_per_day_2007 < 1.21e6                              # 2007: "about 1.2 million a day"
+assert N1100["units_m"] == 250 and 1.4 < n1100_vs_india_subs < 1.5        # "more than 250 million"; ~1.5x India's subs
+assert round(DS[2007]["op"] / 1000, 1) == 7.6                             # "7.6 billion euros of operating profit"
+assert round(DEAL["total"] / 1000, 2) == 5.44 and round(DEAL["business"] / 1000, 2) == 3.79
+assert 1.39 < ds_profit_vs_deal < 1.40 and 2.0 < ds_profit_vs_business < 2.01   # one year's profit > the whole price
+assert round(DS[2007]["sales"] / 1000, 1) == 37.7 and 1.89 < ds_sales_2007_vs_group_2025 < 1.90
+assert 300e9 < mcap_2000_high < 305e9                                     # "about 300 billion euros" (derived)
+assert 101.5e9 < mcap_2007 < 102.5e9                                      # "about 100 billion euros" (end of 2007)
+assert 10.8e9 < mcap_2012 < 10.9e9                                        # "under 11 billion euros" (end of 2012)
+assert 4.9e9 < mcap_2012_low < 5.0e9 < DEAL["total"] * M                  # at its lowest, < the later deal (derived)
+assert 0.89 < mcap_fall_2007_2012 < 0.90                                  # "about 90 percent"
+assert 0.95 < price_fall_peak2007_low2012 < 0.96                          # share price "down 95%" (high 2007 -> low 2012)
+assert 0.05 < deal_vs_mcap_2007 < 0.055 and 18 < mcap_2007_vs_deal < 19   # deal ≈ 1/19 of end-2007 value
+assert 0.017 < deal_vs_mcap_2000 < 0.019
+assert 0.65 < smart_fall_2010_2012 < 0.67                                 # smartphones shipped "down two-thirds"
+assert round(symbian_drop_2008_2010, 1) == 14.8
+assert years_iphone_to_memo == 4 and years_iphone_to_sale == 6           # "four years" / "six years"
+assert round(MS["impairment_usd"] / B, 1) == 7.6 and 0.79 < impairment_vs_purchase < 0.81
+assert impairment_vs_announced > 1                                        # bigger than the $7.2B announced price
+assert MS["cuts_2014_nokia"] == 12_500 and MS["cuts_2015"] == 7_800 and DEAL["staff_to_ms"] == 32_000
+assert nokia_jobs_total == 14_000                                         # "about 4,000, then up to 10,000"
+assert round(ALU["value"] / 1000, 1) == 15.6 and 2.8 < alu_vs_deal < 2.9
+assert round(NET_SALES[2025] / 1000, 1) == 19.9 and round(fy25_growth * 100) == 3
+assert round(Q3_26["net_sales"] / 1000, 2) == 5.15 and round(q3_growth * 100) == 10 and round(q3_op_growth * 100) == 35
+assert 0.23 < india_staff_share < 0.24                                    # "nearly one in four Nokia employees"
+assert round(india_sales_share * 100, 1) == 7.7 and round(licensee_share * 100, 1) == 7.5
+assert 21.2e9 < fy25_usd < 21.3e9 and 1.98 * LAKH_CRORE < fy25_inr < 1.99 * LAKH_CRORE   # "$21.2B ≈ Rs 1.99 lakh crore"
+assert 46.7e9 < mcap_latest_usd < 46.8e9 and 4.36 * LAKH_CRORE < mcap_latest_inr < 4.37 * LAKH_CRORE
+assert 0.42 < mcap_latest_vs_2007 < 0.44                                  # today ≈ 43% of end-2007 value (nominal)
+assert LICENSEES["count_min"] == 250 and "Apple" in LICENSEES["named"]
+assert FY25["chennai_m2"] > max(FY25["oulu_m2"], FY25["allentown_m2"], FY25["sunnyvale_m2"])   # Chennai: biggest own site
+
+# ================================================================ title (owner brief: < 70 chars, searchable phrase first)
+TITLE_IDEA = "Why Nokia Lost: Its Phones Made More in a Year Than They Sold For"   # 2007 D&S profit > 2013 price
+TITLE_60 = "Why Nokia Lost: One Year of Phone Profit Beat the Sale Price"       # if FILM_BRIEF's 60-char cap rules
+TITLE_ALTERNATES = ["Why Nokia Lost the Smartphone War, and Why It Never Died",
+                    "Why Nokia Lost: The Phone Giant That Saw the iPhone Coming",
+                    "Nokia: From 4 in 10 Phones to Selling Out in 6 Years"]
+assert all(len(t) < 70 for t in [TITLE_IDEA, TITLE_60] + TITLE_ALTERNATES) and len(TITLE_60) <= 60
+assert all(t.startswith(("Why Nokia", "Nokia")) for t in [TITLE_IDEA, TITLE_60] + TITLE_ALTERNATES)
+for _t in [TITLE_IDEA, TITLE_60] + TITLE_ALTERNATES:
+    assert "rise and fall" not in _t.lower() and "is nokia dead" not in _t.lower() and "19.9" not in _t
+
+LATEST = dict(year="FY2025 (release 29 Jan 2026): net sales EUR 19,889M (+3%); comparable op. profit EUR 2,024M",
+              quarter="Q3 2026 (release 22 Oct 2026): net sales EUR 5,154M (+10% reported, +9% cc); comparable op. "
+                      "profit EUR 605M (+35%)",
+              people="~78,000 average employees in 2025, 18,300 of them in India (20-F 2025)",
+              market_value="~EUR 43.8B on 28 Dec 2026 (aggregator, S&P Global data) ≈ $46.7B at the ECB rate of that day")
+
+TIME_SENSITIVE = {
+    "market value": "EUR 43.76B on 28 Dec 2026 is an aggregator figure (SECOND). Re-check on the voice day and show the "
+                    "date, or drop it: the film's payoff does not need it.",
+    "Q4 2026": "Nokia's Q4/FY2026 report is expected late January 2027 (FY2025's came 29 Jan 2026), probably AFTER the 20 "
+               "Jan airing. If it is out on the voice day, use it only after reading the release; else say 'Q3 2026'.",
+    "HMD": "HMD's exclusive licence ran to March 2026; feature phones extended to March 2029 for limited countries (20-F "
+           "2025, filed Mar 2026). Say only that; anything newer must be re-checked.",
+    "rates": "ECB 28 Dec 2026: EUR 1 = $1.0677 = Rs 99.8255. Convert only 2025-26 figures, with the date on screen.",
+}
+
+LEFT_OUT = """
+- "We didn't do anything wrong, but somehow, we lost" (attributed online to Elop or Ollila, '2013'): no transcript,
+  video or reputable outlet found; only blogs. UNVERIFIED: dropped. Do not use it anywhere, not even as "reportedly".
+- MYTH "Nokia ignored touchscreens": REJECTED as too simple. Nokia announced the 7710 with a touch screen and pen on
+  2 Nov 2004 [RCR-04]; WSJ (via CJR) reported touch-screen phone and tablet prototypes years before the iPhone; the
+  ASQ study's informants say the CEO pushed touch screens a year before the iPhone launched [VH-ASQ16]. What holds:
+  its first mass touch phone (5800, Oct 2008) came "one and a half years late" [INSEAD-15] and its first high-end
+  touch-only phone to match the iPhone came in 2010 (N8) [VH-ASQ16]. Say: "Nokia had touch screens. It was late with a
+  touch phone people preferred."
+- MYTH "Nokia didn't see the iPhone coming / was complacent": NOT SUPPORTED as the main cause by the ASQ study (76
+  interviews): "We argue that it was none of the above" [INSEAD-15]; an informant: "We knew [the iPhone] was coming out
+  about a year in advance" [VH-ASQ16]. Attribute the counter-view to the study; never state either side as plain fact.
+- MYTH "Nokia sold 1 in 2 phones": PARTLY. Half of SMARTPHONES (2007: ~50% Nokia's estimate; Gartner Q4 2007 50.9%).
+  Of ALL phones: 38% (2007), 40% (Q4 2007), 39% (2008). Say "four in ten phones, and half of all smartphones".
+- MYTH "Microsoft bought Nokia": NO. It bought the Devices & Services business (EUR 3.79B) and a 10-year patent licence
+  (EUR 1.65B); Nokia kept the company, its networks and its patents. Microsoft's own accounts: $9.5B total incl. $1.5B
+  cash acquired [MS-10K14]. 035 already used the $7.6B write-off as its hero: here it is one line.
+- MYTH "Nokia began as a rubber-boot company": NO. Wood pulp mill (1865); rubber boots came from Finnish Rubber Works,
+  merged in 1967.
+- MYTH "Nokia is dead / went bankrupt": NO. FY2025 net sales EUR 19.9B; Q3 2026 +10%.
+- MYTH "Nokia invented Snake": NO. Nokia's own blog says the game's history "dates back to early-day computers"; Nokia's
+  version (Taneli Armanto) shipped on the 6110 in 1997.
+- MYTH "Android killed Nokia overnight": NO. Symbian still led smartphones in 2010 (37.6%, Gartner); Android passed
+  Symbian in Q4 2010; the memo (Feb 2011) says Android "this week ... took our leadership position in smartphone volumes".
+- "Elop was a Microsoft Trojan horse", "the memo caused an Osborne effect", "the Windows Phone choice was the single
+  cause": opinions and conspiracy claims with no court, regulator or company finding. LEFT OUT (see CARE).
+- The ASQ study's descriptions of "the chairman" as temperamental / shouting, and "the CEO" downplaying Apple and Google
+  in public: anonymous-informant characterisations or second-hand press quotes about identifiable living people. LEFT
+  OUT (see CARE); the study's FINDINGS (shared fear, short-term targets, temporal myopia) are used, attributed.
+- Nokia 1100 "best-selling phone ever": kept, but as Guinness words ("biggest-selling mobile phone", "more than 250
+  million units"). Some sites say the 1110 sold ~248-250M: SECOND, not used. The 1100's "radio" (KW-07 lists one):
+  doubtful, not used; the torch is fine. The "billionth Nokia phone was a 1100 sold in Nigeria (2005)": SECOND (AFP via
+  Developing Telecoms, Wikipedia) - optional only as "Nokia said...", better left out.
+- Founding day 12 May 1865: Wikipedia only (147 also dropped it). Show the year only.
+- Who made the first GSM call (Finland's then Prime Minister): not in a source READ today; and keep politicians out.
+  Say "the first GSM call, 1 July 1991, on a Nokia phone and a Nokia-built network" [NOK-20F14].
+- Nokia's market value at the 2000 peak: no primary figure. EUR ~303B is DERIVED (quarter-high quote x average 2000
+  shares); BusinessTech (SECOND) says ">EUR 300 billion"; CJR says "more than $300 billion" (the derived $ figure is ~$289B
+  from the ADS high). Use "about 300 billion euros" with "at its 2000 high", or prefer the cleaner end-2007 figure.
+- India market share: sources disagree (58% Wharton Aug 2007; 62.5%, 70%, 75% elsewhere, different measures). Only
+  Wharton's "58% ... as high as 70% in GSM" (2007) is usable, attributed and dated.
+- Chennai: "13 million devices a month" (The Register, no source given) and lifetime-output claims: not used. The
+  tax dispute's amounts and rights and wrongs: left out entirely (a tax case, not a finding about wrongdoing; no
+  politics). Workforce at closure: 6,600 (Register) vs 7,000 (AFP, PCWorld): say "thousands" or show both.
+- The 2004 share dip (38% -> 32%): real in Nokia's own figures, but no cause was sourced (clamshell stories are folklore
+  here). Show the point; say nothing about why.
+- Gartner tables for 2011-2013 (Symbian Q4 2011 11.7%, 2012 19.1%, 2013 13.9%): reposts only (SECOND). The film's line
+  uses Nokia's own 20-F estimates to 2012; Gartner only as a dated end point if needed.
+- WSJ's "drop test" anecdote (iPhone failing Nokia's drop test) and "teardown reports": WSJ via CJR (SECOND); colourful
+  but mocking in tone. Left out.
+- Group figures before 2007 exclude Nokia Siemens Networks; from Apr 2007 they include it. Use Devices & Services figures
+  (2007: EUR 37.7B sales, EUR 7.6B operating profit) when talking about phones.
+- HMD details beyond the 20-F (own-brand phones from 2023-24 [AA-23]; "no new smartphone licensee" [HEISE-25]): SECOND.
+- Inflation: euros are nominal; no "in today's money" anywhere. Historic euros are never converted at 2026 rates.
+- Elop's later career, pay or severance; Microsoft's Lumia story after 2015; Nokia's 2026 restructuring headcount;
+  NVIDIA's stake as a 'buy signal': out of scope or advice-like. Left out.
+- Photos: none downloaded (brief). Openverse and the Commons API answered 429; Commons file pages were read one by one.
+"""
+
+CARE = """
+ATTRIBUTING THE FALL. No single cause is fact. Say "explanations", each with its owner:
+- Nokia's own CEO, in writing (Feb 2011): software and ecosystems ("a war of ecosystems"), Symbian "non-competitive",
+  MeeGo late, speed ("We fell behind, we missed big trends, and we lost time.") [ENG-MEMO]. Quote exactly, with "memo to
+  Nokia staff, February 2011 (published by Engadget)". Never trim inside a sentence without "...".
+- A 2016 academic study (Vuori & Huy, Administrative Science Quarterly; 76 interviews): shared fear between top and middle
+  managers, pressure for short-term products, bad news not travelling up - "temporal myopia". Say "a study of Nokia
+  found...", never "Nokia's managers were cowards". Informant quotes are anonymous: "one Nokia manager told the
+  researchers...".
+- The numbers themselves (Nokia 20-F, Gartner): smartphone volumes and Symbian share falling. These are facts.
+- The researchers' own rejection of "complacent / didn't see it coming / technically inferior" is THEIR argument: "the
+  researchers argue it was none of these".
+- The memo also contains its own hindsight warning - use it: "At that time, we thought we were making the right
+  decisions; but, with the benefit of hindsight, we now find ourselves years behind."
+LIVING PEOPLE (Ollila b. 1950, Kallasvuo b. 1953, Elop, Siilasmaa, Hotard, Nuovo): roles and dates only, plus their own
+  published words (Elop's memo and "It's now a three-horse race."; Nuovo's "We had it completely nailed." via WSJ/CJR).
+  No blame on a named person, no "Trojan horse", no pay, no private life, no mockery. Kallasvuo is named only as CEO
+  2006-2010 if at all; the study's anonymous characterisations of "the CEO" / "the chairman" are NOT used. Photos of
+  living people: never with a number or a red mark over the face.
+MEMO. It was an internal memo, leaked and confirmed real by Engadget's sources. Show it as a recreation (PaperDoc) with
+  only the exact words above, labelled "memo text as published by Engadget, 8 Feb 2011" and listed in recreations.
+INDIA. Warm, factual, no nostalgia overclaims: Wharton (2007) "58%" with its date; the 1100 as Guinness puts it; the
+  Chennai plant's opening (2006) and the suspension of phone production (1 Nov 2014) after Microsoft ended its orders,
+  with assets frozen in a tax dispute - stated plainly, no blame, no politics. Today's facts: 18,300 employees in India
+  and a Nokia factory in Chennai making base stations (20-F 2025). Do NOT claim it is the same building as the phone plant.
+MICROSOFT / APPLE. No gloating at Microsoft ("got burned" was 035's line; here just the numbers). Apple: "Apple is among
+  Nokia's patent licensees" (20-F 2025) and the 2011 settlement (one-time payment + royalties, amounts confidential).
+  Never "Apple pays Nokia billions": the amounts are not public.
+MONEY. No advice to buy, sell or hold Nokia, Microsoft, Apple or any security. Share-price falls are history, with dates;
+  on screen: "Past results don't predict future returns. For education only." Market value today only with its date.
+TONE. Nokia is not a joke: no laughing-emoji energy, no "dinosaur". It built the GSM world and still runs much of it.
+"""
+
+STORY = """
+Hook + six chapters, ~1,300-1,600 words, facts only from this file. Past tense for the phone years.
+
+HOOK (<= 45 s). Frame 0, true scale: two bars on one axis. LEFT, tall: "EUR 7.6 BILLION - operating profit of Nokia's
+phone business in ONE year (2007)". RIGHT, shorter: "EUR 5.44 BILLION - what Microsoft paid for the whole phone business
++ a patent licence (2013)". The phone unit once earned more in a single year than it was later sold for. Then the human
+scale: the Nokia 1100, "known by its developers simply as 'The Penny'" (Guinness) - more than 250 million sold. Promise:
+how a paper mill became the world's biggest phone maker, how it lost the smartphone era in about six years, and why the
+company didn't die. OPEN LOOP A: "Its managers saw the iPhone coming. So why couldn't they stop it?" (pays off ch. 4).
+OPEN LOOP B: "And today, the company that beat Nokia's phones pays Nokia." (pays off ch. 6: Apple is a licensee).
+
+1. PULP, BOOTS AND CABLES (1865-1991). 1865: Fredrik Idestam's wood pulp mill at the Tammerkoski Rapids; a second mill
+   on the Nokianvirta river gives the name, Nokia Ab, 1871. 1967: merger with Finnish Rubber Works (boots, tyres) and
+   Finnish Cable Works (telephone and power cables): five businesses - rubber, cable, forestry, electronics, power.
+   1960 an electronics department; 1982 the first NMT car phone; then 1 July 1991: the first GSM call, on a Nokia phone
+   over a Nokia-built network. PLANT the GSM call: it is the thread that saves Nokia in ch. 6. Loop: "Then Nokia did
+   something most giants never dare: it sold almost everything it was."
+
+2. THE FIRST REINVENTION (1992-2000). Jorma Ollila, CEO from 1992. Between 1989 and 1996 Nokia sold paper, PCs, rubber,
+   footwear, chemicals, cables, aluminium, TVs (list them as stamps falling off a board). Share of phones: 19% (1997) ->
+   about 32% (2000); world No. 1 from 1998. Sales EUR 8.8B (1997) -> EUR 30.4B (2000). Finland (ETLA): 1% of GDP in 1995
+   -> about 4% in 2000; almost a third of Finland's 2000 growth; "close to one fourth" of exports (ETLA, 2002). India:
+   Nokia arrives in
+   1995. Re-hook: "This was the move it would have to make again - fifteen years later, with far less choice."
+
+3. FOUR IN TEN (2003-2008) - the peak, India first. The 1100 (2003): Guinness - more than 250 million, "particularly in
+   India"; Wharton (2007) called it the first made-for-India phone, with a torch; Snake (6110, 1997). In Aug 2007
+   Nokia had 58% of India's phone market (Wharton). 2 Jan 2006: the Sriperumbudur plant near Chennai starts production,
+   built in 23 weeks; 25 million handsets by Aug 2007. World: 437M phones in 2007, 40% of all phones in Q4 2007, about
+   half of all smartphones; 468M in 2008 - about 15 every second (draw a counter). Phone unit 2007: EUR 37.7B sales, EUR
+   7.6B operating profit (20.1% margin). Market value at end-2007 about EUR 100B (derived). Re-hook: "On 9 January 2007,
+   in San Francisco, a phone with no keyboard was announced." (dates only, no gushing).
+
+4. THE FALL (2007-2012) - pays off loop A. Dates: iPhone announced 9 Jan 2007; first Android phone in US stores 22 Oct
+   2008. Myth check on screen: "Nokia had no touch screen" - false: the 7710 (2004), prototypes years earlier; but the
+   5800 came about a year and a half late. The numbers: Symbian 52.4% of smartphones (2008) -> 37.6% (2010); Nokia's
+   smartphones shipped 103.6M (2010) -> 35.1M (2012); share of all phones 39% -> 21%. Why, in their words: the CEO's memo
+   (Feb 2011) - "The battle of devices has now become a war of ecosystems"; "We fell behind, we missed big trends, and we
+   lost time." The study (2016): managers "knew [the iPhone] was coming out about a year in advance", yet fear and
+   quarterly targets pushed short-term phones over a new operating system; old keyboard phones still sold "in such
+   goddamn huge numbers" (bleep or cut "goddamn" - keep "..." if cut). 11 Feb 2011: Windows Phone. Cost: about 4,000 jobs
+   (2011), up to 10,000 more (2012), the Salo factory closed; the phone unit went from EUR 7.6B profit (2007) to a EUR 1.1B
+   loss (2012); share price down 95% from its 2007 high to its 2012 low. Loop: "By 2013, the only question was who would
+   buy it."
+
+5. THE SALE (2013-2015). First, a quiet move: Aug 2013, Nokia buys out Siemens' half of the networks business for EUR
+   1.7B. Then 3 Sep 2013: Microsoft - EUR 3.79B for the phone business + EUR 1.65B for a patent licence; about 32,000
+   people move over; closed 25 Apr 2014. Chennai was left out of the deal; phone production there stopped from 1 Nov 2014
+   when Microsoft ended its orders. Microsoft then cut about 12,500 of the ex-Nokia jobs (2014) and in July 2015 took a
+   $7.6B impairment and cut up to 7,800 more - one line each, no gloating (035 told this). Re-hook: "Nokia had sold
+   the thing it was famous for. What was left?"
+
+6. WHAT WAS LEFT - AND WHAT YOU CAN LEARN. Pay off the GSM thread: the networks business that made the first GSM call.
+   Nokia doubled down: Alcatel-Lucent for EUR 15.6B (2016), bringing Bell Labs - where the transistor was invented in
+   1947 (Nokia today counts 10 Nobel Prizes). Sold HERE maps for EUR 2.8B. Kept 26,000+ patent families; more than 250
+   licensees, "including companies like Apple" - LOOP B PAID (settlement 14 Jun 2011: a one-time payment + royalties).
+   Today, briefly (147 did the big number): FY2025 EUR 19.9B; Q3 2026 +10% to EUR 5.15B; networks supporting 4.4 billion+
+   mobile subscriptions; about 78,000 people - 18,300 in India, nearly 1 in 4 - and a Nokia factory in Chennai that now
+   makes base stations (the biggest production site Nokia owns, by floor area, per its 2025 20-F). Phones with the Nokia name: HMD's licence since 2016. The twist lands: Nokia survived because it
+   had done this before - in the 1990s it sold its past to buy its future; in 2013 it did it again.
+   LESSONS (usable, balanced): (1) a leader's numbers can hide a shift in what customers value - keyboards still sold
+   "in huge numbers" while the market moved; (2) hardware wins a product cycle, software and ecosystems win a decade
+   (his words: "a war of ecosystems"); (3) fear and quarterly targets can stop bad news travelling up - in any company,
+   or any family business; (4) a company is not its most famous product; (5) for investors: market share is not a moat -
+   Nokia's share price peaked in late 2007, the quarter it sold 4 in 10 phones, and fell 95% by its 2012 low. HONEST LIMITS: hindsight (the memo's
+   own line: "At that time, we thought we were making the right decisions"), survivorship bias (we tell the stories that
+   fail loudly), many of Nokia's choices were reasonable then. On screen: past results don't predict future returns;
+   for education only; no security is recommended. End on the two hook bars again, then the 1100 - "The Penny" - small at
+   the edge of a board that now holds networks, patents and Bell Labs.
+"""
+
+PHOTOS = """
+Freely licensed leads only (CC BY, CC BY-SA, CC0, public domain). Nothing was downloaded (brief). Note: the channel's
+tools/fetch_photo.py accepts only CC BY / CC0 / PDM; CC BY-SA files need the film agent's care (credit + same licence for
+the photo itself) or a non-SA alternative. Openverse answered 429 today: run tools/fetch_photo.py searches on build day.
+ALREADY IN THE REPO (credited, CC BY 2.0, reusable):
+- assets/photos/nokia_classic_phones.jpg - "Old Nokia Phones", Abdulla Al Muhairi, https://www.flickr.com/photos/57866029@N00/26660354065
+- assets/photos/nokia_lumia_microsoft.jpg - "Nokia Phone" (Lumia), Matty Ring, https://www.flickr.com/photos/20711542@N02/13744797544
+- assets/photos/stephen_elop.jpg - Elop with a Lumia 640 XL (2015, as Microsoft EVP), Maurizio Pesce (pestoverde),
+  https://www.flickr.com/photos/30364433@N05/16950101379
+- assets/photos/steve_jobs_iphone_keynote.jpg - Tom Coates, CC BY 2.0, https://www.flickr.com/photos/12037949715@N01/2197013436
+- assets/photos/iphone_5_back.jpg - Sean MacEntee, CC BY 2.0
+COMMONS LEADS (file pages read 29 Dec 2026):
+- Nokia 1100: https://commons.wikimedia.org/wiki/File:Nokia_1100_20140624.jpg - Namlong618, CC BY-SA 4.0, 24 Jun 2014
+  (1500x3000). Also File:Nokia1100.jpg - MacUsr, CC BY-SA 3.0 / GFDL (small, 375x765).
+- Nokia N95: https://commons.wikimedia.org/wiki/File:Nokia_N95.jpg - Luca Conti, CC BY 2.0, 20 Mar 2007 (Flickr
+  https://www.flickr.com/photos/48889088479@N01/428383600/) - CC BY: usable with fetch_photo's rules.
+- Snake on a Nokia 3310: https://commons.wikimedia.org/wiki/File:Matopeli.jpg - Toteemipaalu (Wikidata says Zuissii:
+  attribution inconsistent - credit both or skip), CC BY-SA 4.0, 5 Jul 2017 ("Nokia 3310 playing Snake II").
+- Nokia 3310: File:Nokia_3310_Blue_R7309170_(retouch).jpg - Rainer Knaepper (smial), Free Art License / GFDL: NOT in our
+  licence list - do not use; look for a CC BY 3310 on Openverse instead.
+- Stephen Elop as Nokia CEO: https://commons.wikimedia.org/wiki/File:Stephen_Elop,_CEO_of_Nokia_(15059663688).jpg -
+  Maurizio Pesce, CC BY 2.0, 24 Feb 2014 (Flickr https://www.flickr.com/photos/pestoverde/15059663688/).
+- Jorma Ollila: https://commons.wikimedia.org/wiki/File:Jorma_Ollila_2013.jpg - Soppakanuuna, CC BY-SA 3.0 / GFDL, 25 Oct
+  2013 (Helsinki Book Fair). Alt: File:MSC_2013_seco49_fromJohnnyM_20130201_0453_small_Kopie.jpg - Michael Kuhlmann /
+  Munich Security Conference, CC BY 3.0 DE, 1 Feb 2013 (a panel; Ollila as Shell chairman - crop carefully, others are
+  politicians: avoid showing them).
+- Former Nokia House HQ, Keilaniemi, Espoo (now another company's campus): File:Nokia_headquarters_(1).jpg - Sektori, CC BY-SA
+  3.0, 31 Aug 2013 (lobby). Category:Microsoft_Talo has more exteriors. Label as "Nokia's head office until 2014" only
+  if re-checked; safer "Nokia headquarters, Espoo, 2013".
+- Nokia town: File:Nokianvirta_1.jpg - kallerna, CC BY-SA 4.0, 2 Oct 2021 ("River Nokianvirta and Tehdassaari island").
+  File:Nokiaa_1930-luvun_lopulla.jpg - V.O. (Veikko) Kanninen / Tampere-seura, PD-Finland50, late 1930s: Nokia Oy and
+  Finnish Rubber Works factories (a true period photo for ch. 1).
+- Tammerkoski 1865 site: File:MECHELIN(1894)_p057_Tammerfors_Rapids.jpg - illustration from "Finland in the Nineteenth
+  Century" (1894), British Library, Public Domain Mark.
+- Chennai / Sriperumbudur factory: no free photo found. Do not substitute another factory as if it were Chennai.
+SEARCH ON BUILD DAY (Openverse): "Nokia 1100", "Nokia 3310", "Nokia 6110 snake", "Nokia 5800", "Nokia N8", "Nokia 7710",
+"Nokia Espoo", "Nokia Bell Labs Murray Hill", "Tampere Tammerkoski", "Chennai Sriperumbudur".
+DO NOT USE: logos as artwork; Nokia/Microsoft/Apple press photos (rights not free); any AI image of real people or
+events; the Free Art License 3310 file.
+"""
+
+if __name__ == "__main__":
+    print("L033_nokia research. Latest:", "; ".join(LATEST.values()))
+    print(f"Start: {FOUNDED} pulp mill ({FOUNDER}); Nokia Ab {NAMED_NOKIA_AB}; {MERGER} merger; GSM call {FIRST_GSM_CALL}; "
+          f"Ollila CEO {OLLILA_CEO[0]}; No.1 from {WORLD_NO1_FROM}")
+    print("Share of all phones (Nokia est.): " + ", ".join(f"{y} {s}%" for y, s in SHARE_NOKIA_EST.items())
+          + f"; peak quarter Q4 2007 {SHARE_Q4_2007}%; Gartner 2013 {SHARE_GARTNER[2013]}%")
+    print("Units (M): " + ", ".join(f"{y} {u:g}" for y, u in UNITS_M.items())
+          + f"; 2008 ≈ {phones_per_day_2008 / M:.2f}M/day ≈ {phones_per_sec_2008:.1f}/s")
+    print(f"Symbian share {SYMBIAN_SHARE}; Nokia smartphones (M) {SMART_DEVICES_M} (-{smart_fall_2010_2012:.0%} 2010-12)")
+    print(f"Phone unit 2007: sales EUR {DS[2007]['sales']:,}M, op. profit EUR {DS[2007]['op']:,}M -> 2012 loss EUR "
+          f"{-DS[2012]['op']:,}M; deal EUR {DEAL['total']:,}M (= {DEAL['business']:,} + {DEAL['licence']:,}); "
+          f"2007 profit / deal = {ds_profit_vs_deal:.2f}x")
+    print(f"Market value (derived): 2000 high ≈ EUR {mcap_2000_high / B:.0f}B; end-2007 ≈ EUR {mcap_2007 / B:.1f}B; "
+          f"end-2012 ≈ EUR {mcap_2012 / B:.1f}B (-{mcap_fall_2007_2012:.0%}); 2012 low ≈ EUR {mcap_2012_low / B:.1f}B; "
+          f"price -{price_fall_peak2007_low2012:.0%} (2007 high -> 2012 low)")
+    print(f"Microsoft: total ${MS['total_purchase_usd'] / B}B incl. ${MS['cash_acquired_usd'] / B}B cash; impairment "
+          f"${MS['impairment_usd'] / B}B ({impairment_vs_purchase:.0%} of total); cuts {MS['cuts_2014_nokia']:,} + "
+          f"{MS['cuts_2015']:,}")
+    print(f"India: 1100 {N1100['units_m']}M+ ('{N1100['nickname']}'); Nokia 58% of India's market (Aug 2007); Chennai "
+          f"{CHENNAI['production_start']} -> {CHENNAI['suspended']}; today {FY25['employees_india']:,} of ~78,000 staff "
+          f"({india_staff_share:.1%}) and a Chennai base-station factory")
+    print(f"Survival: ALU EUR {ALU['value']:,}M ({ALU['settled']}); HERE EUR {HERE_SALE['value']:,}M; licensees "
+          f"{LICENSEES['count_min']}+ incl. Apple; FY2025 EUR {NET_SALES[2025]:,}M (${fy25_usd / B:.1f}B, Rs "
+          f"{fy25_inr / LAKH_CRORE:.2f} lakh crore at ECB {ECB['date']}); Q3 2026 EUR {Q3_26['net_sales']:,}M "
+          f"(+{q3_growth:.1%}); market value EUR {MCAP_LATEST[0] / B}B ({MCAP_LATEST[1]}, SECOND)")
+    print(f"Title idea: {TITLE_IDEA!r} ({len(TITLE_IDEA)} chars); <=60 variant {TITLE_60!r} ({len(TITLE_60)}); alternates "
+          + "; ".join(f"{t!r} ({len(t)})" for t in TITLE_ALTERNATES))
