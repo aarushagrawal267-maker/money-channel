@@ -311,3 +311,5 @@
 
 - L034 buy-a-stock uploaded: sHq0Yd7Cd1Y, private, publishAt 2027-01-22T18:00:00Z (Fri 22 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 180 lijjat_papad_80_rupees in production (Wed 20 Jan 22:30 IST).
 - Next longs: L035_infosys (Mon 25 Jan 23:30 IST) research started; L036 for Wed 27 Jan still to pick (idea: the 1992 securities scam as documented by the RBI Janakiraman committee, markets pillar, follows L034).
+
+- Short 180 uploaded: G4lMxr4NJ4E, private, publishAt 2027-01-20T17:00:00Z (Wed 20 Jan 22:30 IST), processed, thumbnail set. L035 Infosys stage 1 started.
