@@ -3345,5 +3345,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "178_card_vs_cash_spending",
+    "video_id": "dHXwJ_RobBs",
+    "url": "https://youtu.be/dHXwJ_RobBs",
+    "title": "Do You Spend More With a Credit Card? About 2x, MIT Found",
+    "uploaded_at": "2026-12-29T00:55:07Z",
+    "publish_at": "2027-01-20T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
