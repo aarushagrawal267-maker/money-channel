@@ -3,12 +3,65 @@
  "photos": [],
  "note": "No photos (stage 1 decision): the whole film is drawn on THE HOURGLASS SHELVES; a photo would break the one world and none of the research file's leads (benches, an hourglass, coins, couples, price signs) earns a place. Later stages may add 0-4 credited photos from assets/photos/ only if one truly serves a station (each with its .json credit via tools/film_photo.py), never an identifiable private person, never a product, bank or insurer.",
  "recreations": [
-  {"id": "R0", "what": "THE HOURGLASS SHELVES: one wall of honey-oak shelving seen straight on, bottle-green painted plank backs, brass label rails, uprights, ladders, small props (old books with no titles, a brass scoop, a linen sand bag), the chapter frames (J) and payoff frames (U), the legend card, window light: a stylised world drawn in code, no real place", "where": "the whole film"},
-  {"id": "R1", "what": "THE UNIT: hourglasses (one glass = one year of spending) and graduated measuring tubes of gold sand: drawn objects standing for amounts on one scale; every amount labelled, ₹ and $ examples are ILLUSTRATIONS (separate example households)", "where": "the whole film"},
-  {"id": "R2", "what": "1C: a typeset title page standing for W. P. Bengen's paper (Journal of Financial Planning, October 1994): only the real title 'Determining Withdrawal Rates Using Historical Data', the author's name and the journal / date; grey rows for the rest; labelled RECREATION; no journal logo or page scan", "where": "chapter 1, station 1C (lines 11-14)"},
-  {"id": "R3", "what": "1D: a typeset page with Bengen's own sentence, exact: 'After the first year, the withdrawal rate is no longer used for computing the amount withdrawn; that will be computed instead from last year's withdrawal, plus an inflation factor.' (Oct 1994); labelled RECREATION", "where": "chapter 1, station 1D (lines 15-17)"},
-  {"id": "R4", "what": "1E: a typeset slip with Bengen's words, exact: 'an \"absolutely safe\" (to the extent history is a guide) initial withdrawal level is 3 percent' (Oct 1994); labelled RECREATION", "where": "chapter 1, station 1E (line 21)"},
-  {"id": "R5", "what": "1E: 51 tubes standing for Bengen's 51 start years at 4%, SORTED BY RESULT (not by year): 40 at the chart's 50-year top and the shortest at 33 years (1966) are from his text; the other 10 are drawn as a pale band between 33 and 50 (their exact heights are not in the text) and say so on screen", "where": "chapter 1, station 1E (lines 18-21)"},
-  {"id": "R6", "what": "1F: a rack of 25 tubes filled to the shares in Cooley, Hubbard & Walz's 1999 table (inflation-adjusted monthly withdrawals, 1926-1997, 43 periods of 30 years); the 1998 study's 95% for 50/50 at 4% shown beside it, dated", "where": "chapter 1, station 1F (lines 22-25)"}
+  {
+   "id": "R0",
+   "what": "THE HOURGLASS SHELVES: one wall of honey-oak shelving seen straight on, bottle-green painted plank backs, brass label rails, uprights, ladders, small props (old books with no titles, a brass scoop, a linen sand bag), the chapter frames (J) and payoff frames (U), the legend card, window light: a stylised world drawn in code, no real place",
+   "where": "the whole film"
+  },
+  {
+   "id": "R1",
+   "what": "THE UNIT: hourglasses (one glass = one year of spending) and graduated measuring tubes of gold sand: drawn objects standing for amounts on one scale; every amount labelled, ₹ and $ examples are ILLUSTRATIONS (separate example households)",
+   "where": "the whole film"
+  },
+  {
+   "id": "R2",
+   "what": "1C: a typeset title page standing for W. P. Bengen's paper (Journal of Financial Planning, October 1994): only the real title 'Determining Withdrawal Rates Using Historical Data', the author's name and the journal / date; grey rows for the rest; labelled RECREATION; no journal logo or page scan",
+   "where": "chapter 1, station 1C (lines 11-14)"
+  },
+  {
+   "id": "R3",
+   "what": "1D: a typeset page with Bengen's own sentence, exact: 'After the first year, the withdrawal rate is no longer used for computing the amount withdrawn; that will be computed instead from last year's withdrawal, plus an inflation factor.' (Oct 1994); labelled RECREATION",
+   "where": "chapter 1, station 1D (lines 15-17)"
+  },
+  {
+   "id": "R4",
+   "what": "1E: a typeset slip with Bengen's words, exact: 'an \"absolutely safe\" (to the extent history is a guide) initial withdrawal level is 3 percent' (Oct 1994); labelled RECREATION",
+   "where": "chapter 1, station 1E (line 21)"
+  },
+  {
+   "id": "R5",
+   "what": "1E: 51 tubes standing for Bengen's 51 start years at 4%, SORTED BY RESULT (not by year): 40 at the chart's 50-year top and the shortest at 33 years (1966) are from his text; the other 10 are drawn as a pale band between 33 and 50 (their exact heights are not in the text) and say so on screen",
+   "where": "chapter 1, station 1E (lines 18-21)"
+  },
+  {
+   "id": "R6",
+   "what": "1F: a rack of 25 tubes filled to the shares in Cooley, Hubbard & Walz's 1999 table (inflation-adjusted monthly withdrawals, 1926-1997, 43 periods of 30 years); the 1998 study's 95% for 50/50 at 4% shown beside it, dated",
+   "where": "chapter 1, station 1F (lines 22-25)"
+  },
+  {
+   "id": "R7",
+   "what": "2A-2F: drawn ILLUSTRATIONS of the 25x arithmetic: a brass block engraved 4/100 turned over to 100/4; racks of 25 / 28.6 / 33⅓ glasses on one scale (1 ÷ rate, COMPUTED); 25 glasses running out at returns = inflation with five dashed empty slots for years 26-30; growth sand filling them (+1.3% a year above inflation, steady-return arithmetic); $1M tubes of 28.5 / 33.6 years (steady returns 1 / 2 points above an assumed 3% inflation); 3% = 33⅓ glasses lasting 30 years at -0.7% real (COMPUTED). Return cards in 2E-2F are a SHAPE only (no figures), labelled ILLUSTRATION · NOT DATA",
+   "where": "chapter 2 (lines 26-40)"
+  },
+  {
+   "id": "R8",
+   "what": "3A-3C: two example retirees drawn as two labelled shelves (RETIREE A / B: no people, faces, ages or genders), the research file's same 30 yearly returns (-20%, -10%, -6%, then +8% x 27; average 6%) in opposite order, $1M, $40,000 + 3% a year; their pots drawn year by year as racks of $40,000 glasses in step with the year cards (A empty in year 23, B about $1.83M = about 46 glasses: COMPUTED); labelled ILLUSTRATION · SAME 30 RETURNS IN OPPOSITE ORDER · NOT REAL DATA. 3D: six glasses losing a fifth of their value and 1¼ glasses sold for one year's spending (ILLUSTRATION, COMPUTED 1 / 0.8)",
+   "where": "chapter 3, stations 3A-3D (lines 41-50)"
+  },
+  {
+   "id": "R9",
+   "what": "3D: a typeset page with Bengen's own sentence, exact: 'The logical fallacy that got our hypothetical planner into trouble was assuming that average returns and average inflation rates are a sound basis for computing how much a client can safely withdraw from a retirement fund over a long time.' (Journal of Financial Planning, Oct 1994); labelled RECREATION · HIS WORDS",
+   "where": "chapter 3, station 3D (line 51)"
+  },
+  {
+   "id": "R10",
+   "what": "3E: 1,000 thin tubes standing for Morningstar's 1,000 simulated trials (its method: pass = at least 900 end with money left, 3 Dec 2025), 100 drawn running dry at scattered places (a schematic of the 90% threshold, not the report's own figure); two share tubes filled to 'nearly 70%' and 'about 4%' as the report words them (pictures, the figures typed as given)",
+   "where": "chapter 3, station 3E (lines 52-54)"
+  },
+  {
+   "id": "R11",
+   "what": "3F: a drawn thermometer of prices rising to just over +25% for the 1966 start (Morningstar, Dec 2025: 'more than 25%' in the first five years; the column is a picture, its scale not data) beside 1E's tube at Bengen's 33 years; a NEW lying hourglass A stood up (OPEN QUESTION A answered)",
+   "where": "chapter 3, station 3F (lines 55-58)"
+  }
  ]
 }

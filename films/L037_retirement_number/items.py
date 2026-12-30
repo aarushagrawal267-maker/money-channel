@@ -42,6 +42,22 @@ Written for L037 (stage 1):
     Disclaimer    the honesty line fixed in the FRAME, top right (NOT_ADVICE / PAST_RESULTS), for the money sections
 Copied from L036 (recoloured / refonted): BoardBand, Veil, Flash, PayoffPlate, NumeralLit, Rule, Arrow, Bracket, Ring,
     Ping, wrap_words, type_fade.
+Added in stage 2 (chapters II-III, at the END of this file):
+    BrassWeight   a brass block engraved with a fraction; turn_t turns it upside down (the figures stay upright and swap)
+    FlipCard      a Card lying face down (linen back, brass '?') that turns over at flip_t
+    DashSlots     dashed outlines of EMPTY hourglasses (years with nothing in them)
+    YearRuler     NotchRuler whose notches light at their own times (kept in step with glasses being emptied)
+    HTube         a graduated tube LYING on its side (chocks, or brass wall clips: chocks="clips"), filled from the left
+    ReturnStrip   a strip of yearly RETURN cards: gold bars up / pale bars down, figures lit per card, backs until face_t,
+                  order_keys (cards slide to a new order, e.g. end for end), cursor (the current year), dim, a run label,
+                  values2 (bars change), steady (a dashed reference line); texts_for_check(res, t)
+    PotRack       THE POT as a rack of hourglasses whose level (in glasses) follows a stepped path: full / part / SPENT /
+                  ghost slots
+    KeyGlasses    hourglasses whose top sand follows keys per glass (a fall in price, a sale); sold = dashed outline
+    Thermometer   a glass thermometer on an oak board (pale column, not the gold of money), labels and a gold mark
+    TrialGrid     1,000 thin tubes in an oak tray (one per simulated trial); the failed ones drain and turn pale
+    SandRail      a brass rail with nozzles over a row of glasses (growth sand falls from it via Pour)
+    (FracTxt.texts_for_check also reports a lone fraction, whole="", in the serif face.)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -627,6 +643,10 @@ class FracTxt(Item):
         return skia.Rect.MakeXYWH(self.x - self.size * 4, self.y - self.size * 1.5, self.size * 8, self.size * 2.5)
 
     def texts_for_check(self, res, t=None):
+        if not self.whole:                                  # (stage 2) a lone fraction after a separate figure: serif
+            w2 = kit.text_width(res, self.frac, self.size * 0.92, "serif", 0.0)
+            cx = self.x + w2 / 2 if self.align == "left" else self.x - w2 / 2 if self.align == "right" else self.x
+            return [(self.frac, self.size * 0.92, "serif", (cx, self.y))]
         w = kit.text_width(res, self.whole + "0", self.size, self.font, 0.01)
         cx = self.x + w / 2 if self.align == "left" else self.x - w / 2 if self.align == "right" else self.x
         return [(self.whole + self.frac, self.size, self.font, (cx, self.y))]
@@ -1770,3 +1790,698 @@ class Disclaimer(Item):
         draw_text(c, res, self.text, W * self.rf + 2, y + 2, fs, "cond", (0, 0, 0), 0.45 * a, 0.05, "right")
         draw_text(c, res, self.text, W * self.rf, y, fs, "cond", CREAM, 0.82 * a, 0.05, "right")
         c.restore()
+
+
+# ===================================================================== stage-2 items (chapters II-III, 30 Dec 2026)
+
+def _keyed(keys, t, ease=True):
+    """value of piecewise keys [(t, v)] at t (eased between keys, held outside)"""
+    if not keys:
+        return 0.0
+    if t <= keys[0][0]:
+        return keys[0][1]
+    for (t0, v0), (t1, v1) in zip(keys, keys[1:]):
+        if t < t1:
+            u = (t - t0) / max(1e-6, t1 - t0)
+            return v0 + (v1 - v0) * (ease_in_out(u) if ease else clamp(u))
+    return keys[-1][1]
+
+
+def _engraved(c, res, text, x, y, size, a, font="fig", align="center"):
+    """type cut into brass: a dark fill with a light lower lip"""
+    draw_text(c, res, text, x + 2, y + 3, size, font, (255, 232, 170), 0.45 * a, 0.0, align)
+    draw_text(c, res, text, x, y, size, font, (84, 58, 18), 0.95 * a, 0.0, align)
+
+
+class BrassWeight(Item):
+    """A heavy brass block standing on a surface with a fraction engraved on its face (top over bottom). turn_t turns it
+    UPSIDE DOWN (it lifts, rolls over 180° and sets down again over dur): the engraved figures stay upright and ride with
+    the block, so top and bottom swap places (4 over 100 becomes 100 over 4). glow_t: a gold halo as the result lands.
+    BrassWeight(x, yb, w, h, t_in, top, bot, turn_t=None, dur=0.75, size=None, glow_t=None)"""
+    z = 36
+
+    def __init__(self, x, yb, w, h, t_in, top, bot, turn_t=None, dur=0.75, size=None, glow_t=None, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.w, self.h, self.top, self.bot = x, yb, w, h, top, bot
+        self.turn_t, self.dur, self.size, self.glow_t = turn_t, dur, size or h * 0.30, glow_t
+
+    def bounds(self, res):
+        R = math.hypot(self.w, self.h)
+        return skia.Rect.MakeLTRB(self.x - R, self.yb - R * 1.4, self.x + R, self.yb + 200)
+
+    def cues(self):
+        return [("slide", self.turn_t, 0.35, {"dur": self.dur})] if (self.sfx and self.turn_t) else []
+
+    def texts_for_check(self, res, t=None):
+        u = ease_in_out(ramp(t if t is not None else 0.0, self.turn_t, self.dur)) if self.turn_t is not None else 0.0
+        if 0.02 < u < 0.98:
+            return []
+        a, b = (self.top, self.bot) if u < 0.5 else (self.bot, self.top)
+        cy = self.yb - self.h / 2
+        d = 0.22 * self.h
+        return [(a, self.size, "fig", (self.x, cy - d + self.size * 0.35)), (b, self.size, "fig", (self.x, cy + d + self.size * 0.35))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, yb, w, h = self.x, self.yb, self.w, self.h
+        u = ease_in_out(ramp(t, self.turn_t, self.dur)) if self.turn_t is not None else 0.0
+        ang = 180.0 * u
+        lift = math.sin(math.pi * u) * (math.hypot(w, h) / 2 - h / 2 + 30)
+        cx, cy = x, yb - h / 2 - lift
+        # its shadow on the ledge (smaller while it is lifted)
+        k = 1 - 0.35 * math.sin(math.pi * u)
+        c.drawOval(skia.Rect.MakeLTRB(x - w * 0.62 * k - 30, yb - 22, x + w * 0.45 * k - 30, yb + 16), paint(SH, 0.45 * a, blur=18))
+        if self.glow_t is not None:
+            g = max(0.0, 1 - abs(t - self.glow_t - 0.35) / 0.7)
+            if g > 0:
+                c.drawCircle(cx, cy, w * 0.75, paint(SAND, 0.28 * g * a, blur=w * 0.35))
+        c.save(); c.translate(cx, cy); c.rotate(ang)
+        R = skia.Rect.MakeLTRB(-w / 2, -h / 2, w / 2, h / 2)
+        rr = skia.RRect.MakeRectXY(R, 34, 34)
+        path = skia.Path(); path.addRRect(rr)
+        c.restore()
+        m = skia.Matrix(); m.setTranslate(cx, cy); m.preRotate(ang)
+        P = skia.Path(path); P.transform(m)
+        # the body: brass, lit from above in SCREEN space whichever way up it is
+        bb = P.computeTightBounds()
+        c.drawPath(P, _vgrad(0, bb.top(), 0, bb.bottom(), [(242, 206, 120), BRASS, (150, 108, 44)], [0, 0.45, 1], a))
+        c.save(); c.clipPath(P, skia.ClipOp.kIntersect, True)
+        c.drawRect(bb, _vgrad(bb.left(), 0, bb.right(), 0, [(255, 240, 200, 0.18), (0, 0, 0, 0.0), (40, 20, 0, 0.22)], [0, 0.5, 1], a))
+        c.restore()
+        c.drawPath(P, paint(BRASS_DK, 0.9 * a, stroke=6))
+        # a bevelled face inset and the engraved fraction bar (both ride with the block)
+        c.save(); c.translate(cx, cy); c.rotate(ang)
+        F_ = skia.Rect.MakeLTRB(-w / 2 + 34, -h / 2 + 34, w / 2 - 34, h / 2 - 34)
+        c.drawRRect(skia.RRect.MakeRectXY(F_, 20, 20), paint((120, 84, 30), 0.55 * a, stroke=4))
+        c.drawRRect(skia.RRect.MakeRectXY(F_.makeOffset(2, 3), 20, 20), paint((255, 232, 170), 0.30 * a, stroke=3))
+        bp = paint((84, 58, 18), 0.95 * a, stroke=12)
+        c.drawLine(-w * 0.30, 0, w * 0.30, 0, bp)
+        c.drawLine(-w * 0.30 + 2, 4, w * 0.30 + 2, 4, paint((255, 232, 170), 0.35 * a, stroke=4))
+        c.restore()
+        # the figures stay upright and ride with the block: top <-> bottom swap places as it rolls over
+        d = 0.22 * h
+        ra = math.radians(ang)
+        for txt, sy in ((self.top, -1), (self.bot, 1)):
+            px, py = cx - math.sin(ra) * sy * d, cy + math.cos(ra) * sy * d
+            _engraved(c, res, txt, px, py + self.size * 0.35, self.size, a)
+
+
+class FlipCard(Item):
+    """A cream card in a brass holder lying FACE DOWN (its back: a fine linen weave and a brass '?') until flip_t, when
+    it turns over (over 0.5 s) to show its face: a Card (title; subs lit at lit_t). (x, y) = the card's LEFT-CENTRE.
+    FlipCard(x, y, w, h, t_in, flip_t, title, subs=(), lit_t=None, **Card kwargs)"""
+    z = 40
+
+    def __init__(self, x, y, w, h, t_in, flip_t, title, subs=(), lit_t=None, t_out=None, z=None, sfx=True, **k):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.flip_t = x, y, w, h, flip_t
+        self.card = Card(x, y, w, h, t_in, lit_t if lit_t is not None else flip_t, title, subs, sfx=False, **k)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - self.h, self.w + 600, self.h * 2)
+
+    def cues(self):
+        out = [("slide", self.flip_t, 0.35, {})] if self.sfx else []
+        if self.sfx and self.card.lit_t is not None and self.card.lit_t > self.flip_t + 0.3:
+            out.append(("pop", self.card.lit_t, 0.3, {}))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        if t is not None and t < self.flip_t + 0.25:
+            return [("?", self.h * 0.6, "fig", (self.x + self.w / 2, self.y + self.h * 0.2))]
+        return self.card.texts_for_check(res, t)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        u = ramp(t, self.flip_t, 0.5)
+        sx = abs(math.cos(math.pi * u))
+        cx = self.x + self.w / 2
+        c.save(); c.translate(cx, self.y); c.scale(max(sx, 0.02), 1.0 + 0.04 * math.sin(math.pi * u)); c.translate(-cx, -self.y)
+        if u < 0.5:
+            R = skia.Rect.MakeXYWH(self.x, self.y - self.h / 2, self.w, self.h)
+            draw_card(c, R, a, 0.85)
+            pp = skia.Paint(); pp.setAlphaf(0.55 * a)
+            _tile(c, linen_tex(), R.makeInset(30, 30), 300.0, pp)
+            c.drawRect(R.makeInset(30, 30), paint(BRASS_DK, 0.5 * a, stroke=4))
+            c.drawCircle(cx, self.y, self.h * 0.30, paint(BRASS, 0.9 * a))
+            c.drawCircle(cx, self.y, self.h * 0.30, paint(BRASS_DK, 0.9 * a, stroke=5))
+            _engraved(c, res, "?", cx, self.y + self.h * 0.13, self.h * 0.36, a)
+        else:
+            self.card.draw(c, res, t)
+        c.restore()
+
+
+class DashSlots(Item):
+    """Dashed outlines of EMPTY hourglasses (places where a year of spending would be, with nothing in them), drawn on
+    one after another from t_in (stagger s). DashSlots(xs, yb, w, h, t_in, stagger=0.08, rgb=SAND_LT)"""
+    z = 31
+
+    def __init__(self, xs, yb, w, h, t_in, stagger=0.08, rgb=SAND_LT, t_out=None, z=None, sfx=True, alpha=0.9):
+        super().__init__(t_in, t_out, z, sfx)
+        self.xs, self.yb, self.w, self.h, self.stagger, self.rgb, self.alpha = list(xs), yb, w, h, stagger, rgb, alpha
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.xs) - self.w - 100, self.yb - self.h - 100, max(self.xs) + self.w + 100, self.yb + 100)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t) * self.alpha
+        if a0 <= 0:
+            return
+        cap = 0.08 * self.h
+        for k, x in enumerate(self.xs):
+            u = ease_out_cubic(ramp(t, self.t_in + self.stagger * k, 0.35))
+            if u <= 0:
+                continue
+            a = a0 * u
+            p = paint(self.rgb, a, stroke=max(3.0, 0.035 * self.w)); p.setPathEffect(skia.DashPathEffect.Make([16, 11], 0))
+            tp, bp, yn = _bulb_paths(x, self.yb - self.h + cap, self.yb - cap, self.w)
+            c.drawPath(tp, p); c.drawPath(bp, p)
+            for (y0, y1) in ((self.yb - self.h, self.yb - self.h + cap), (self.yb - cap, self.yb)):
+                c.drawRect(skia.Rect.MakeLTRB(x - self.w / 2, y0, x + self.w / 2, y1), p)
+
+
+class YearRuler(NotchRuler):
+    """NotchRuler whose notches light at their own times (lit_times[i], None = never): a year strip kept in step with the
+    glasses being emptied above or below it."""
+
+    def __init__(self, x0, x1, y, n, t_in, lit_times, labels=None, label_size=84, t_out=None, z=None, sfx=False):
+        super().__init__(x0, x1, y, n, t_in, 0.0, 1.0, labels, label_size, t_out, z, sfx)
+        self.lit_times = list(lit_times) + [None] * (n - len(lit_times))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0 - 120, self.y, self.x1 + 120, self.y + 100)
+        drop(c, R, 0.4 * a, 30, 14)
+        draw_oak(c, R, a=a, tile=1800.0)
+        c.drawRect(R, paint(OAK_DK, 0.8 * a, stroke=5))
+        for i in range(self.n):
+            x = self.xi(i)
+            tl = self.lit_times[i]
+            lit = ramp(t, tl, 0.15) if tl is not None else 0.0
+            L = 64 if (i % 5 == 4 or i == 0) else 40
+            c.drawLine(x, self.y, x, self.y + L, paint(_mix((80, 56, 30), SAND, lit), a, stroke=10 if lit > 0 else 7))
+            if lit > 0:
+                c.drawCircle(x, self.y - 34, 13, paint(SAND, a * lit))
+        for i, s in self.labels.items():
+            draw_text(c, res, s, self.xi(i), self.y + 110 + self.ls, self.ls, "cond", CREAM, a, 0.04, "center")
+
+    def texts_for_check(self, res, t=None):
+        return [(s, self.ls, "cond", (self.xi(i), self.y + 110 + self.ls)) for i, s in self.labels.items()]
+
+
+class HTube(Item):
+    """A graduated measuring tube LYING on its side in two oak chocks, closed at the LEFT: its sand runs in from the
+    left to a value (keys [(t, value)], in units, ppu px per unit). Ticks every `minor` units along the top (major every
+    `major`). (x0, yc) = the inside of the closed end and the tube's centre line; cap = its length in units.
+    HTube(x0, yc, h, cap, ppu, t_in, keys, minor=1, major=5, goal=None, sand=SAND)"""
+    z = 30
+
+    def __init__(self, x0, yc, h, cap, ppu, t_in, keys=((0.0, 0.0),), minor=1, major=5, goal=None, sand=SAND, t_out=None,
+                 z=None, sfx=True, chocks=True, glow_t=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.yc, self.h, self.cap, self.ppu, self.keys = x0, yc, h, cap, ppu, sorted(keys)
+        self.minor, self.major, self.goal, self.sand, self.chocks, self.glow_t = minor, major, goal, sand, chocks, glow_t
+
+    def xv(self, v):
+        return self.x0 + v * self.ppu
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.yc - self.h - 200, self.xv(self.cap) + 200, self.yc + self.h + 200)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for (t0, v0), (t1, v1) in zip(self.keys, self.keys[1:]):
+                if abs(v1 - v0) > 0.01 and t0 > 0.1:
+                    out.append(("sand", t0, 0.2, {"dur": t1 - t0}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x0, yc, h = self.x0, self.yc, self.h
+        x1 = self.xv(self.cap) + 30
+        T = skia.Rect.MakeLTRB(x0 - 24, yc - h / 2, x1, yc + h / 2)
+        c.drawRRect(skia.RRect.MakeRectXY(T.makeOffset(-18, 26), h / 2, h / 2), paint(SH, 0.30 * a, blur=16))
+        if self.chocks == "clips":                       # two brass clips holding it to the wall
+            for cxk in (x0 + 0.10 * (x1 - x0), x0 + 0.90 * (x1 - x0)):
+                Rk = skia.Rect.MakeLTRB(cxk - 26, yc - h / 2 - 22, cxk + 26, yc + h / 2 + 22)
+                c.drawRect(Rk.makeOffset(-10, 14), paint(SH, 0.35 * a, blur=8))
+        elif self.chocks:
+            for cxk in (x0 + 0.12 * (x1 - x0), x0 + 0.88 * (x1 - x0)):
+                Rk = skia.Rect.MakeLTRB(cxk - 70, yc + h * 0.18, cxk + 70, yc + h / 2 + 34)
+                c.drawRRect(skia.RRect.MakeRectXY(Rk, 10, 10), paint(OAK, a))
+                c.drawRect(skia.Rect.MakeLTRB(Rk.left(), Rk.bottom() - 10, Rk.right(), Rk.bottom()), paint(OAK_DK, 0.7 * a))
+        c.drawRRect(skia.RRect.MakeRectXY(T, h / 2, h / 2), paint(GLASS, 0.10 * a))
+        v = _keyed(self.keys, t)
+        if v > 0.001:
+            xe = self.xv(min(v, self.cap))
+            S = skia.Rect.MakeLTRB(x0 - 18, yc - h / 2 + 5, xe, yc + h / 2 - 5)
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(T.makeInset(4, 4), h / 2 - 4, h / 2 - 4), skia.ClipOp.kIntersect, True)
+            c.drawRect(S, _vgrad(0, S.top(), 0, S.bottom(), [_mix(self.sand, (255, 240, 200), 0.18), self.sand, _mix(self.sand, (90, 60, 20), 0.25)], None, a))
+            c.drawLine(xe, S.top(), xe, S.bottom(), paint(_mix(self.sand, (255, 240, 200), 0.45), a, stroke=5))
+            c.restore()
+            if self.glow_t is not None:
+                g = max(0.0, 1 - abs(t - self.glow_t - 0.3) / 0.6)
+                if g > 0:
+                    c.drawRect(S.makeOutset(20, 20), paint(SAND, 0.22 * g * a, blur=30))
+        # graduations along the top
+        k = 0
+        while k * self.minor <= self.cap + 1e-9:
+            val = k * self.minor
+            xx = self.xv(val)
+            big = abs(val / self.major - round(val / self.major)) < 1e-6
+            L = 0.34 * h if big else 0.18 * h
+            c.drawLine(xx, yc - h / 2, xx, yc - h / 2 + L, paint((255, 255, 255), 0.55 * a, stroke=4 if big else 3))
+            k += 1
+        if self.goal is not None:
+            xg = self.xv(self.goal)
+            p = paint(SAND_LT, 0.85 * a, stroke=6); p.setPathEffect(skia.DashPathEffect.Make([16, 10], 0))
+            c.drawLine(xg, yc - h / 2 - 30, xg, yc + h / 2 + 30, p)
+        c.drawRRect(skia.RRect.MakeRectXY(T, h / 2, h / 2), paint(GLASS, 0.5 * a, stroke=4))
+        c.drawLine(x0, yc - h * 0.30, x1 - h * 0.4, yc - h * 0.30, paint((255, 255, 255), 0.22 * a, stroke=max(3, 0.07 * h)))
+        Rc = skia.Rect.MakeLTRB(x0 - 50, yc - h / 2 - 8, x0 - 6, yc + h / 2 + 8)       # the oak stopper at the closed end
+        c.drawRRect(skia.RRect.MakeRectXY(Rc, 10, 10), paint(OAK, a))
+        if self.chocks == "clips":
+            for cxk in (x0 + 0.10 * (x1 - x0), x0 + 0.90 * (x1 - x0)):
+                Rk = skia.Rect.MakeLTRB(cxk - 26, yc - h / 2 - 22, cxk + 26, yc + h / 2 + 22)
+                c.drawRoundRect(Rk, 8, 8, paint(BRASS, a, stroke=10))
+                c.drawCircle(cxk, yc - h / 2 - 22, 9, paint(BRASS_DK, a))
+
+
+class ReturnStrip(Item):
+    """A strip of yearly RETURN cards standing in a row on a ledge (one card per year, in a given order): a gold bar UP
+    for a gain, a pale bar DOWN for a loss (length ∝ the return); wide cards carry their figure (labels[i]), readable from
+    lab_t[i]. Before face_t the cards show their backs, then turn face-up in a wave. order_keys [(t, order)]: from t the
+    cards slide (arcing) to the slots of `order` (a list of card ids, left to right). cursor [(t, card)] lights a card (the
+    current year) from t; dim [(t, card)] dims a card from t (a year never reached). run = (text, lit_t, ids): a label
+    over a run of cards (it rides with them). values2 = (t, values): the bars change to new values at t.
+    ReturnStrip(x0, ybase, values, widths, h, t_in, ...): x0 = the left end, ybase = the cards' bottom edge."""
+    z = 38
+
+    def __init__(self, x0, ybase, values, widths, h, t_in, gap=10.0, labels=None, lab_t=None, face_t=None, order=None,
+                 order_keys=(), cursor=(), dim=(), run=None, bar_k=None, label_size=84, run_size=84, values2=None,
+                 lift=110.0, swap_dur=0.9, t_out=None, z=None, sfx=True, mid=0.55, steady=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.yb, self.vals, self.wd, self.h, self.gap = x0, ybase, list(values), list(widths), h, gap
+        n = len(values)
+        self.labels = labels or [""] * n
+        self.lab_t = lab_t if lab_t is not None else [t_in] * n
+        self.face_t = face_t
+        self.order0 = list(order) if order is not None else list(range(n))
+        self.order_keys = list(order_keys)
+        self.cursor, self.dim, self.run = list(cursor), list(dim), run
+        self.bar_k = bar_k or (0.40 * h / max(abs(v) for v in values))
+        self.ls, self.rs, self.values2, self.lift, self.swap_dur, self.mid = label_size, run_size, values2, lift, swap_dur, mid
+        self.steady = steady
+
+    def _slots(self, order):
+        xs, x = {}, self.x0
+        for cid in order:
+            xs[cid] = x + self.wd[cid] / 2
+            x += self.wd[cid] + self.gap
+        return xs
+
+    def width(self):
+        return sum(self.wd) + self.gap * (len(self.wd) - 1)
+
+    def pos(self, cid, t):
+        """card centre x and lift (y offset) at t"""
+        xs = self._slots(self.order0)
+        x, dy = xs[cid], 0.0
+        for (tk, order) in self.order_keys:
+            nx = self._slots(order)[cid]
+            u = ramp(t, tk, self.swap_dur)
+            if u <= 0:
+                break
+            e = ease_in_out(u)
+            dist = abs(nx - x)
+            dy = -math.sin(math.pi * u) * min(self.lift * 1.6, self.lift * (0.4 + dist / 1500.0)) * (1 if (cid % 2 == 0) else 0.7)
+            x = x + (nx - x) * e
+            if u >= 1:
+                dy = 0.0
+        return x, dy
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 300, self.yb - self.h - self.lift * 2 - 300, self.x0 + self.width() + 300, self.yb + 200)
+
+    def cues(self):
+        out = []
+        if self.sfx and self.face_t is not None and self.face_t > 0.1:
+            out.append(("slide", self.face_t, 0.25, {"dur": 0.6}))
+        if self.sfx:
+            for (tk, _) in self.order_keys:
+                out.append(("slide", tk, 0.3, {"dur": self.swap_dur}))
+            for (tk, _) in self.cursor:
+                out.append(("tick", tk, 0.12, {}))
+        return out
+
+    def _val(self, cid, t):
+        v = self.vals[cid]
+        if self.values2 is not None:
+            t2, v2 = self.values2
+            v = v + (v2[cid] - v) * ease_out_cubic(ramp(t, t2 + 0.03 * cid, 0.45))
+        return v
+
+    def _run_xy(self, t):
+        text, lt, ids = self.run
+        xs = [self.pos(i, t)[0] for i in ids]
+        l = min(x - self.wd[i] / 2 for x, i in zip(xs, ids)); r = max(x + self.wd[i] / 2 for x, i in zip(xs, ids))
+        return text, (l + r) / 2, l, r
+
+    def texts_for_check(self, res, t=None):
+        t = 1e9 if t is None else t
+        out = []
+        moving = any(0 < ramp(t, tk, self.swap_dur) < 1 for (tk, _) in self.order_keys)
+        if moving:
+            return out
+        for cid, s in enumerate(self.labels):
+            if s and t >= self.lab_t[cid] and (self.face_t is None or t >= self.face_t + 0.3):
+                x, _ = self.pos(cid, t)
+                out.append((s, self.ls, "condb", (x, self.yb - self.h * 0.78 + self.ls * 0.35)))
+        if self.run and t >= self.run[1]:
+            text, cx, l, r = self._run_xy(t)
+            out.append((text, self.rs, "condb", (cx, self.yb - self.h - 40)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        n = len(self.vals)
+        cur = {}
+        for (tk, cid) in self.cursor:
+            if t >= tk:
+                cur[cid] = tk
+        last_cur = max(cur.items(), key=lambda kv: kv[1])[0] if cur else None
+        dims = {cid for (tk, cid) in self.dim if t >= tk}
+        dim_u = {cid: ramp(t, tk, 0.4) for (tk, cid) in self.dim}
+        for cid in range(n):
+            x, dy = self.pos(cid, t)
+            w, h = self.wd[cid], self.h
+            fu = 1.0 if self.face_t is None else ramp(t, self.face_t + 0.035 * cid, 0.4)
+            sx = abs(math.cos(math.pi * fu)) if 0 < fu < 1 else 1.0
+            face = fu >= 0.5
+            aa = a * (1 - 0.55 * dim_u.get(cid, 0.0))
+            R = skia.Rect.MakeLTRB(x - w / 2, self.yb - h + dy, x + w / 2, self.yb + dy)
+            c.save(); c.translate(x, 0); c.scale(max(sx, 0.03), 1.0); c.translate(-x, 0)
+            drop(c, R, 0.38 * aa, 22, 12)
+            lit = cid in cur
+            c.drawRect(R, paint(CARD if face else (206, 196, 172), aa))
+            c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 252, 240, 0.10), (60, 50, 30, 0.10)], None, aa))
+            if not face:
+                pp = skia.Paint(); pp.setAlphaf(0.5 * aa)
+                _tile(c, linen_tex(), R.makeInset(10, 10), 300.0, pp)
+                c.drawRect(R.makeInset(10, 10), paint(BRASS_DK, 0.45 * aa, stroke=3))
+            else:
+                v = self._val(cid, t)
+                ym = R.top() + h * self.mid
+                bl = abs(v) * self.bar_k
+                bw = min(w * 0.42, 60)
+                c.drawLine(R.left() + 10, ym, R.right() - 10, ym, paint(MUTE, 0.6 * aa, stroke=3))
+                if v >= 0:
+                    B = skia.Rect.MakeLTRB(x - bw / 2, ym - bl, x + bw / 2, ym)
+                    c.drawRect(B, _vgrad(B.left(), 0, B.right(), 0, [_mix(SAND, (90, 60, 20), 0.2), _mix(SAND, (255, 240, 200), 0.15), SAND], None, aa))
+                else:
+                    B = skia.Rect.MakeLTRB(x - bw / 2, ym, x + bw / 2, ym + bl)
+                    c.drawRect(B, paint(SAND_SPENT, aa))
+                    c.drawRect(B, paint(_mix(SAND_SPENT, INK, 0.4), 0.7 * aa, stroke=3))
+                s = self.labels[cid]
+                if s:
+                    la = aa * ramp(t, self.lab_t[cid], 0.25)
+                    if la > 0:
+                        draw_text(c, res, s, x, R.top() + h * 0.22 + self.ls * 0.35, self.ls, "condb", INK, la, 0.02, "center")
+            if lit:
+                g = 1.0 if cid == last_cur else 0.55
+                c.drawRect(R.makeOutset(8, 8), paint(SAND_LT, 0.95 * aa * g, stroke=9))
+            else:
+                c.drawRect(R, paint(CARD_SH, 0.8 * aa, stroke=3))
+            c.restore()
+        if self.steady is not None:
+            sv, st_ = self.steady
+            sa = a * ramp(t, st_, 0.3)
+            if sa > 0:
+                ym = self.yb - self.h + self.h * self.mid - sv * self.bar_k
+                p = paint(CREAM, 0.85 * sa, stroke=6); p.setPathEffect(skia.DashPathEffect.Make([18, 12], 0))
+                c.drawLine(self.x0 - 40, ym, self.x0 + self.width() + 40, ym, p)
+        if self.run:
+            text, lt, ids = self.run
+            ra = a * ramp(t, lt, 0.3)
+            if ra > 0:
+                _, cx, l, r = self._run_xy(t)
+                yy = self.yb - self.h - 40
+                pb = paint(SAND_LT, ra, stroke=7)
+                c.drawLine(l + 6, yy + 22, l + 6, yy + 8, pb); c.drawLine(r - 6, yy + 22, r - 6, yy + 8, pb)
+                tw_ = kit.text_width(res, text, self.rs, "condb", 0.02)
+                c.drawLine(l + 6, yy + 8, cx - tw_ / 2 - 30, yy + 8, pb); c.drawLine(cx + tw_ / 2 + 30, yy + 8, r - 6, yy + 8, pb)
+                draw_text(c, res, text, cx, yy + self.rs * 0.35 - 0, self.rs, "condb", SAND_LT, ra, 0.02, "center")
+
+
+class PotRack(Item):
+    """THE POT as a rack of hourglasses (one glass = a fixed sum, e.g. $40,000): its level in glasses follows
+    path [(t, level)] step by step (each change eased over `step` s). Slot i is full while i < level, part-full at the
+    edge, SPENT (its sand run down to the bottom bulb, pale) once the level has fallen below it after it was full, else a
+    GHOST (a place never filled). Slots fill left to right, bottom row first (rows stack upward by row_pitch).
+    PotRack(x0, yb, n, cols, t_in, path, w, h, pitch, row_pitch, step=0.3, lit_t=None)"""
+    z = 30
+
+    def __init__(self, x0, yb, n, cols, t_in, path, w=90, h=180, pitch=104, row_pitch=None, step=0.3, lit_t=None,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.yb, self.n, self.cols, self.path = x0, yb, n, cols, sorted(path)
+        self.w, self.h, self.pitch, self.row_pitch, self.step = w, h, pitch, row_pitch or h * 1.2, step
+        self.lit_t = lit_t
+
+    def pos(self, i):
+        r, k = divmod(i, self.cols)
+        return self.x0 + k * self.pitch, self.yb - r * self.row_pitch
+
+    def bounds(self, res):
+        nr = (self.n + self.cols - 1) // self.cols
+        return skia.Rect.MakeLTRB(self.x0 - 300, self.yb - (nr - 1) * self.row_pitch - self.h - 300,
+                                  self.x0 + self.cols * self.pitch + 300, self.yb + 300)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for (t0, v0), (t1, v1) in zip(self.path, self.path[1:]):
+                if v1 < v0 - 0.05:
+                    out.append(("sand", t1, 0.18, {"dur": self.step}))
+        return out
+
+    def level(self, t):
+        ps = self.path
+        if t <= ps[0][0]:
+            return ps[0][1], ps[0][1]
+        lv, mx = ps[0][1], ps[0][1]
+        prev = ps[0][1]
+        for (tk, vk) in ps[1:]:
+            if t < tk:
+                break
+            u = ease_in_out(ramp(t, tk, self.step))
+            lv = prev + (vk - prev) * u
+            mx = max(mx, lv)
+            prev = vk
+        return lv, mx
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        lv, mx = self.level(t)
+        lu = 1.0 if self.lit_t is None else ease_out_cubic(ramp(t, self.lit_t, 0.5))
+        for i in range(self.n):
+            x, y = self.pos(i)
+            full = clamp(lv - i)                       # share of glass i still full of money
+            was = clamp(mx - i)                        # share it ever held
+            if was <= 0.001:
+                draw_glass(c, x, y, self.w, self.h, 0, 0, a * 0.9, ghost=1.0)
+                continue
+            draw_glass(c, x, y, self.w, self.h, full, max(0.0, was - full), a, ghost=1 - lu)
+
+
+class KeyGlasses(Item):
+    """Hourglasses whose top-bulb sand (what the money is worth) follows keys per glass [(t, level)]: a fall in price
+    lowers every level at once; a sale empties a glass (or part of one). sold = [(t, i)]: glass i shows a dashed outline
+    from t (sold at the low). KeyGlasses(xs, yb, w, h, t_in, keys=[[(t, level)], ...], sold=())"""
+    z = 31
+
+    def __init__(self, xs, yb, w, h, t_in, keys, sold=(), t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.xs, self.yb, self.w, self.h, self.keys, self.sold = list(xs), yb, w, h, [sorted(k) for k in keys], list(sold)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.xs) - self.w - 100, self.yb - self.h - 200, max(self.xs) + self.w + 100, self.yb + 100)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for i, x in enumerate(self.xs):
+            lv = _keyed(self.keys[i], t)
+            draw_glass(c, x, self.yb, self.w, self.h, lv, 0.0, a)
+            for (ts, j) in self.sold:
+                if j == i and t >= ts:
+                    u = ease_out_cubic(ramp(t, ts, 0.4))
+                    p = paint(SAND_LT, 0.9 * a * u, stroke=5); p.setPathEffect(skia.DashPathEffect.Make([14, 10], 0))
+                    c.drawRect(skia.Rect.MakeLTRB(x - self.w * 0.62, self.yb - self.h - 18, x + self.w * 0.62, self.yb + 14), p)
+
+
+class Thermometer(Item):
+    """A glass thermometer on an oak back-board: a bulb at the foot and a column that rises with keys [(t, v)] (v in
+    scale units 0..cap); ticks every `minor`, labels {v: text} beside the major ticks. The column is a pale cream (not
+    the gold of money); mark = (v, t): a gold tick at v from t. Thermometer(x, yb, h, cap, t_in, keys, labels={})"""
+    z = 32
+
+    def __init__(self, x, yb, h, cap, t_in, keys, labels=None, minor=5, label_size=80, mark=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.h, self.cap, self.keys = x, yb, h, cap, sorted(keys)
+        self.labels, self.minor, self.ls, self.mark = labels or {}, minor, label_size, mark
+
+    def y_of(self, v):
+        return self.yb - 210 - (self.h - 300) * v / self.cap
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 500, self.yb - self.h - 200, self.x + 600, self.yb + 200)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for (t0, v0), (t1, v1) in zip(self.keys, self.keys[1:]):
+                if abs(v1 - v0) > 0.01 and t0 > 0.1:
+                    out.append(("tick", t0, 0.15, {"dur": t1 - t0}))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        return [(s, self.ls, "cond", (self.x + 90 + kit.text_width(res, s, self.ls, "cond", 0.03) / 2, self.y_of(v) + self.ls * 0.32))
+                for v, s in self.labels.items()]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, yb, h = self.x, self.yb, self.h
+        B = skia.Rect.MakeLTRB(x - 120, yb - h, x + 330, yb)
+        drop(c, B, 0.45 * a, 40, 20)
+        draw_oak(c, B, vertical=True, a=a)
+        c.drawRect(B, paint(OAK_DK, 0.8 * a, stroke=5))
+        tw = 46
+        T = skia.Rect.MakeLTRB(x - tw / 2, yb - h + 60, x + tw / 2, yb - 150)
+        c.drawRRect(skia.RRect.MakeRectXY(T, tw / 2, tw / 2), paint(GLASS, 0.25 * a))
+        col = (236, 226, 204)
+        c.drawCircle(x, yb - 110, 62, paint(col, a))
+        c.drawCircle(x, yb - 110, 62, paint(GLASS, 0.6 * a, stroke=4))
+        v = _keyed(self.keys, t)
+        ytop = self.y_of(clamp(v, 0, self.cap))
+        c.drawRect(skia.Rect.MakeLTRB(x - tw / 2 + 9, ytop, x + tw / 2 - 9, yb - 140), paint(col, a))
+        c.drawRRect(skia.RRect.MakeRectXY(T, tw / 2, tw / 2), paint(GLASS, 0.55 * a, stroke=4))
+        k = 0
+        while k * self.minor <= self.cap + 1e-9:
+            vv = k * self.minor
+            yy = self.y_of(vv)
+            big = vv in self.labels or vv == 0
+            c.drawLine(x + tw / 2 + 6, yy, x + tw / 2 + (44 if big else 26), yy, paint(CREAM, 0.8 * a, stroke=5 if big else 3))
+            k += 1
+        for vv, s in self.labels.items():
+            draw_text(c, res, s, x + 90, self.y_of(vv) + self.ls * 0.32, self.ls, "cond", CREAM, a, 0.03, "left")
+        if self.mark is not None:
+            mv, mt = self.mark
+            ma = a * ramp(t, mt, 0.3)
+            if ma > 0:
+                yy = self.y_of(mv)
+                c.drawLine(x - tw / 2 - 40, yy, x + tw / 2 + 60, yy, paint(SAND_LT, ma, stroke=10))
+
+
+class TrialGrid(Item):
+    """A Monte Carlo run as 1,000 thin tubes in an oak tray (one tube per simulated trial): they fill in a wave from
+    fill_t, each to its own level (a shape only); from fail_t the tubes in `failed` drain to empty and turn pale.
+    TrialGrid(x0, y0, cols, rows, cell_w, cell_h, t_in, fill_t, failed=(), fail_t=None, tray=(l, t, r, b))"""
+    z = 30
+
+    def __init__(self, x0, y0, cols, rows, cell_w, cell_h, t_in, fill_t, failed=(), fail_t=None, tray=None, dim_t=None,
+                 t_out=None, z=None, sfx=True, wave=1.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.cols, self.rows, self.cw, self.ch = x0, y0, cols, rows, cell_w, cell_h
+        self.fill_t, self.failed, self.fail_t, self.tray, self.dim_t, self.wave = fill_t, set(failed), fail_t, tray, dim_t, wave
+
+    def bounds(self, res):
+        if self.tray:
+            l, t_, r, b = self.tray
+            return skia.Rect.MakeLTRB(l - 100, t_ - 100, r + 100, b + 100)
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y0 - 200, self.x0 + self.cols * self.cw + 200, self.y0 + self.rows * self.ch + 200)
+
+    def cues(self):
+        out = [("tick", self.fill_t, 0.2, {"dur": self.wave})] if self.sfx else []
+        if self.sfx and self.fail_t is not None:
+            out.append(("sand", self.fail_t, 0.15, {"dur": 0.6}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        if self.tray:
+            l_, t_, r_, b_ = self.tray
+            Rt = skia.Rect.MakeLTRB(l_, t_, r_, b_)
+            drop(c, Rt, 0.45 * a, 50, 26)
+            draw_oak(c, Rt, a=a, tile=2000.0)
+            c.drawRect(Rt.makeInset(44, 44), paint(PANEL_DK, 0.94 * a))
+            c.drawRect(Rt.makeInset(44, 44), paint(OAK_DK, 0.8 * a, stroke=5))
+        tw, th = self.cw * 0.42, self.ch * 0.80
+        fu_fail = ramp(t, self.fail_t, 0.6) if self.fail_t is not None else 0.0
+        dim = ramp(t, self.dim_t, 0.4) if self.dim_t is not None else 0.0
+        gl = paint(GLASS, 0.30 * a, stroke=2)
+        for r in range(self.rows):
+            for k in range(self.cols):
+                i = r * self.cols + k
+                x = self.x0 + k * self.cw
+                y = self.y0 + r * self.ch
+                T = skia.Rect.MakeLTRB(x - tw / 2, y - th / 2, x + tw / 2, y + th / 2)
+                u = ease_out_cubic(ramp(t, self.fill_t + self.wave * (k + r * 0.6) / (self.cols + self.rows * 0.6), 0.35))
+                lvl = 0.45 + 0.5 * _hash(i * 1.37 + 3.1)
+                fail = i in self.failed
+                if fail:
+                    lvl = lvl * (1 - fu_fail)
+                if u * lvl > 0.01:
+                    S = skia.Rect.MakeLTRB(T.left() + 2, T.bottom() - (th - 4) * lvl * u, T.right() - 2, T.bottom() - 2)
+                    c.drawRect(S, paint(SAND, a * (1 - 0.5 * dim) * (1 - 0.0)))
+                if fail and fu_fail > 0:
+                    c.drawRect(T, paint(CREAM, 0.85 * a * fu_fail, stroke=3))
+                else:
+                    c.drawRect(T, gl)
+
+
+class SandRail(Item):
+    """A brass rail with small nozzles, fixed above a row of glasses: growth sand falls from it (Pour items)."""
+    z = 34
+
+    def __init__(self, x0, x1, y, t_in, nozzles=(), t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x0, self.x1, self.y, self.nozzles = x0, x1, y, list(nozzles)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.y - 100, self.x1 + 100, self.y + 100)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0, self.y - 16, self.x1, self.y + 16)
+        c.drawRect(R.makeOffset(-12, 18), paint(SH, 0.35 * a, blur=10))
+        c.drawRRect(skia.RRect.MakeRectXY(R, 16, 16), _vgrad(0, R.top(), 0, R.bottom(), [(250, 222, 150), BRASS, BRASS_DK], None, a))
+        for nx in self.nozzles:
+            Rn = skia.Rect.MakeLTRB(nx - 9, self.y + 12, nx + 9, self.y + 30)
+            c.drawRect(Rn, paint(BRASS_DK, a))
+        for ex in (self.x0, self.x1):
+            c.drawCircle(ex, self.y, 24, paint(BRASS, a)); c.drawCircle(ex, self.y, 24, paint(BRASS_DK, a, stroke=4))

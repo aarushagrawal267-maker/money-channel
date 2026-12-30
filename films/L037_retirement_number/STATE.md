@@ -1,9 +1,10 @@
 # L037_retirement_number: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (30 Dec 2026 UTC): facts, script, the voice (Chatterbox, built, checked, FROZEN), metadata, photos
-decision (none), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter 1, built, probed,
-checked and drafted. Chapters 2-6 and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed.
+STATE: STAGE 2 DONE (30 Dec 2026 UTC): chapters II and III (lines 26-58) built, probed, checked (checks37 0 findings over
+0-226 s, rule437 only stage 1's accepted exceptions, make_beats 0 warnings, every facts.py assert passes), stripped and drafted
+at 720p with the voice; facts.py has a STAGE-2 BLOCK; hero / typed of 26-58 rewritten; photos.json R7-R11. Chapters 4-6 and the
+finale are still placeholders (the film builds and probes end to end). Stage 1 (below) did the facts, script, the FROZEN voice,
+metadata, the look, the scaffold and chapter 1. Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:31.6 (451.561 s)**, 110 lines, **1,351 spoken words** (by `split()` of `spoken`;
 1,244 written), 6 takes (= the 6 chapters; lines 108-110, the finale, are inside take 6). **"How Much Money Do You Need
@@ -255,6 +256,189 @@ New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 
   seen straight on in late window light, bottle-green plank backs, brass label rails, hourglasses of gold sand (1 glass = 1
   year of spending), measuring tubes, a ladder turn (L037)" when the film ships.
 
+## Done (stage 2, 30 Dec 2026): chapters II-III
+
+- `chapters/ch02.py` (shelf 2, y 3,000, travelled LEFT: 2A..2F at x = 27,000 ... 0) and `chapters/ch03.py` (shelf 3, y 6,000,
+  RIGHT: 3A..3F at x = 0 ... 27,000); each module's docstring lists its stations. All six bays of each shelf are used; every
+  station is laid out on arrival (ghost glasses and racks, face-down cards, empty tubes, "?" figures) and lit on the words.
+  Stations are glass-and-sand objects that move: a brass block that turns upside down, racks that fill, glasses that run
+  down one a year over a year ruler, dashed empty slots, growth sand falling from a brass rail, $ tubes lying in chocks,
+  return cards that turn face up and slide end for end, pots drawn as racks that drain or grow in step with a year cursor,
+  glasses losing a fifth of their sand and being sold, 1,000 trial tubes, a thermometer, 1E's tube, a lying glass stood up.
+  Cards only for labels (THE HIDDEN ASSUMPTION, RETURNS: SAME ...) and the RECREATION page.
+- **Camera moves that reveal**: 2B ARRIVES pushed in (zoom 1.22) on a card lying face down; it turns over on "assumption"
+  (THE HIDDEN ASSUMPTION) and the pull-back on "twenty-fifth" reveals the 25 glasses, the year ruler and "?? YEARS". 3D holds
+  the selling picture for line 50, then pushes in (zoom 1.15) on Bengen's sentence for line 51 (the station's head / note
+  fade out first so nothing is cut at the top). Every other station holds at 0.885-0.890 with the spotlight following the
+  hero (camera centres within ±20 of the station).
+- `facts.py` **STAGE-2 BLOCK** (lines 1054-1230 between `# >>> STAGE-2 BLOCK BEGIN` / `# <<< STAGE-2 BLOCK END`, above the "later
+  stages" line; written by `tools/long_film/L037/insert_block37_s2.py` from `tools/long_film/L037/facts/stage2_block.py`, which
+  asserts that everything outside the block is byte-identical to stage 1's facts.py, md5 2e45f704...; re-running it replaces
+  the block in place). Names start `S2_` / `S3_` (+ `NEXT_III`, `NEXT_IV`, `MSTAR_TRIALS`, `MSTAR_SUCCESS_MIN`). Every figure is
+  computed and asserted: 4 ÷ 100 = BENGEN_RATE, 1 ÷ 0.04 = 25; the racks 25 / ≈ 28.6 / 33⅓ (MULT); 1/25 = 4%; ZERO_REAL_YEARS 25;
+  annuity_due_factor(+1.31%, 30) = 25 and (−0.71%, 30) = 33⅓ (so the pictures are true); growth glasses 5 = 30 − 25; lost
+  glasses 3⅓ = 33⅓ − 30; US_1PT / US_2PT ≈ 28.5 / 33.6 YEARS with 4% / 5% steady returns vs 3% inflation; the withdrawals
+  $40,000 / $41,200 / $42,436; the pots in $40,000 glasses year by year from SEQ_A / SEQ_B (A 19.2 after year 1 ... 0 in year 23;
+  B 75.1 after year 27, 45.8 = ≈ 46 after year 30); 1¼ glasses sold = 1 / 0.8; Morningstar's 1,000 trials / at least 900 pass
+  (the research file's [MSTAR-2025] method line, asserted = 90%); "NEARLY 70%" and "ABOUT 4%" derived from SEQ_FAIL_S /
+  SEQ_GOOD5_S as facts.py words them; "MORE THAN +25%" from SEQ_1966_S. The MODEL BLOCK, stage 1's FILM BLOCK and its
+  asserts are untouched. `python3 films/L037_retirement_number/facts.py`: every assert passes.
+- `items.py`: new items at the END ("stage-2 items", listed in the docstring): `BrassWeight`, `FlipCard`, `DashSlots`,
+  `YearRuler`, `HTube` (chocks or brass clips), `ReturnStrip`, `PotRack`, `KeyGlasses`, `Thermometer`, `TrialGrid`, `SandRail`
+  (+ helpers `_keyed`, `_engraved`); `FracTxt.texts_for_check` also reports a lone fraction (whole="") in the serif face.
+  Nothing existing was changed otherwise (chapter 1 renders identically).
+- `script.json`: hero / typed of lines 26-58 rewritten to what the chapters build (`tools/long_film/L037/heroes37_s2.py`,
+  which asserts id / text / spoken / gap_after of all 110 lines against the voiced copy), then `make_beats.py`: 0 warnings.
+  The voice files are untouched (md5s equal `tools/long_film/L037/voice_hash.txt` for the takes, narration, timing, words).
+- `photos.json` recreations **R7** (chapter II's drawn illustrations), **R8** (the two example retirees as labelled shelves, the
+  same 30 returns, the pots; 3D's selling picture), **R9** (3D's Bengen sentence, exact, RECREATION), **R10** (3E's 1,000 trial
+  tubes: the 100 that run dry are a schematic of the 90% threshold), **R11** (3F's thermometer and the stood-up glass A).
+
+### What chapter 2 contains (`chapters/ch02.py`, shelf 2, running LEFT)
+
+- **2A (26-28)** FROM A RATE TO A MULTIPLE · COMPUTED · MULTIPLE = 1 ÷ STARTING RATE · 1 GLASS = 1 YEAR'S SPENDING (F.UNIT_S
+  re-worded: line 27 says "year of spending"). A heavy brass block engraved 4 over 100 stands on row 1's ledge; on "upside
+  down" it lifts, rolls over 180° and sets down: the figures ride upright and swap (100 over 4); 4% = 4 ÷ 100 (static) and
+  1 ÷ 0.04 = ?? -> 25 on "twenty-five" (gold, pinged, the block glows). Three racks of glasses on ONE scale (84 px pitch),
+  laid out as ghosts with "?" labels: 4% · 25× fills on "shortcut"; ?.?% -> 3.5% on "Three", ≈ 28.6× and its rack on
+  "twenty-nine"; 3% and 33⅓× (Land "33" + a serif ⅓×) and its rack on "thirty-three"; a dashed gold line at the end of
+  glass 25 through all three racks.
+- **2B (29-32)** HOW LONG 25 GLASSES LAST · ILLUSTRATION · ONE GLASS = ONE YEAR OF SPENDING. Arrives pushed in on a face-down
+  card (linen back, brass "?"); on "assumption" it turns over: THE HIDDEN ASSUMPTION (subs RETURNS = INFLATION / NO REAL GROWTH ·
+  NO TAX OR FEES lit on "keeps"). Pull-back: 25 full glasses on the shelf over an oak year ruler (notches 1-30, YEAR 1 · 5 ...
+  30), "?? YEARS" top right. Glass 1 runs on "twenty-fifth" (ONE GLASS = 1/25 OF THE POT AT THE START; VALUED AT TODAY'S
+  PRICES on "today's"), glasses 2-25 run one a year from "keeps" to "twenty-five" with the ruler's notches lighting in step;
+  on "Not" five dashed EMPTY slots for years 26-30, NOT 30 and YEARS 26–30: NOTHING LEFT; 25 lands on "Twenty-five".
+- **2C (33-36)** WHAT GROWTH ADDS · ILLUSTRATION · STEADY RETURNS, COMPUTED · ONE GLASS = ONE YEAR OF SPENDING. ONE year scale
+  (80 px a year) for the glasses AND the tubes: the 25 glasses + 5 dashed slots on a ledge under a brass sand rail; on
+  "keeps earning" + GROWTH ON THE MONEY STILL IN THE POT and growth sand trickles into every glass, then the five slots fill
+  one by one; ≈ +1.3% A YEAR ABOVE INFLATION on "one point three". Axis 0-35 under the row, a dashed gold line at 30. $ EXAMPLE ·
+  $1M · $40,000 + 3% A YEAR (3% INFLATION ASSUMED): two tubes lying in chocks on the same scale fill: 1 POINT ABOVE (on "one")
+  ≈ 28.5 YEARS (on "twenty-eight"); 2 POINTS ABOVE (on "Two") ≈ 33.6 YEARS (on "thirty-three").
+- **2D (37-38)** CAPITAL, NOT JUST GROWTH. THE 4% RULE: 30 glasses on a ledge all run down on "capital" (EMPTIED TO ZERO);
+  · 25 + 5 FROM GROWTH and a bracket FROM GROWTH under glasses 26-30 on "growth". Below, 33⅓ ghost glasses light on "three"
+  (3% START · 33⅓ GLASSES), a dashed 30-year line draws on "thirty" (30 YEARS), and on "trail" the last 3⅓ dim under a
+  bracket: ≈ −0.7% REAL A YEAR · STILL 30 YEARS (COMPUTED: 33⅓ glasses pay 30 years at −0.71% real).
+- **2E (39)** REAL YEARS ARE UNEVEN · YEARLY RETURNS · ILLUSTRATION · NOT DATA: twelve tall return cards at the steady height
+  (a dashed THE STEADY ASSUMPTION line); on "not" their bars jump to uneven heights (`F.S2_UNEVEN`, a shape: no figures).
+- **2F (40)** SAME CARDS, ANOTHER ORDER: the uneven cards twice (ONE ORDER / REVERSED), the lower strip slides end for end
+  just after arrival; ORDER > AVERAGE on "matter", AVERAGE: UNCHANGED on "average"; NEXT: III · ORDER OF RETURNS (top LEFT; not
+  "the order of": line 40 says it) and the gold arrow out LEFT; Veil 0.30 at E(40) + 0.1. Last key E(40) − 0.15.
+- Then scene.py's turn: U2 (STOP II · THE 25× SHORTCUT / AT RETURNS = INFLATION, 25× LASTS 25 YEARS / GROWTH STRETCHES IT),
+  down the ladder to J3.
+
+### What chapter 3 contains (`chapters/ch03.py`, shelf 3, running RIGHT)
+
+- The 30 return cards (`items.ReturnStrip`): 3 wide loss cards (ids 0-2: −20% −10% −6%) and 27 narrow gain cards (+8%), gold
+  bars up for gains, pale bars down for losses; A's order = ids 0..29, B's = reversed. Every ch3 illustration station carries
+  ILLUSTRATION · SAME 30 RETURNS IN OPPOSITE ORDER · NOT REAL DATA. The retirees are two labelled shelves (RETIREE / A, B): no
+  people, faces, ages or genders.
+- **3A (41-44)** TWO RETIREES: two ledges with face-down strips; on "million" 25 glasses fill ($1M EACH = 25 GLASSES OF
+  $40,000); on "forty" the first withdrawal glass ($40,000 IN YEAR 1), on "three" two slightly taller ones ($41,200 / $42,436,
+  +3% arrows; THEN +3% A YEAR); on "thirty" both strips turn face up in a wave (bars only: the figures are not spoken yet);
+  AVERAGE: 6% A YEAR on "averaging"; on "order" B's cards slide end for end (0.75 s, arcing). The camera holds to E(44) + 0.15.
+- **3B (45-47)** RETIREE A: THE LOSSES COME FIRST · WITHDRAWALS: $40,000, THEN +3% A YEAR · 1 GLASS = $40,000. A's strip over
+  A's pot (`items.PotRack`, 25 glasses of $40,000). The loss cards get their figures and the year cursor on "twenty" / "ten" /
+  "six" while the pot drains (25 -> 19.2 -> 16.35 -> 14.37 glasses; emptied glasses show their sand run down); +8% × 27 (a
+  bracket over the gain cards) on "eight"; the cursor runs on card by card, the pot draining in step, from "twenty-seven" to
+  card 23 on "twenty-three": YEAR ?? -> YEAR 23 · THE POT IS EMPTY; cards 24-30 dim (never reached).
+- **3C (48-49)** RETIREE B: THE LOSSES COME LAST. B's strip (figures visible: spoken in 3B) over B's pot (a rack of 78 = 3 x 26):
+  the cursor runs the 27 gain years in step with the pot rising to 75 glasses, then the three losses on "bad" / "years" /
+  "last" (-> 45.8); ≈ $?.? MILLION -> ≈ $1.8 MILLION, ≈ 46 GLASSES OF $40,000 · COMPUTED on "one point eight"; A: EMPTY IN YEAR
+  23 beside it; three cards RETURNS: SAME · AVERAGE: SAME · ORDER: REVERSED, laid out pale and lit on "returns" / "average" /
+  "order" (three strings: one would type line 49).
+- **3D (50-51)** WHY THE ORDER MATTERS · ILLUSTRATION · A 20% FALL IN YEAR 1, THEN A RECOVERY. Right: six glasses lose a fifth
+  of their sand on "hurt" (PRICES −20%); on "sell" glass 1 empties and glass 2 gives a quarter of its sand into a one-year
+  measure (1¼ GLASSES SOLD / FOR ONE YEAR'S SPENDING; an arrow; 1 YEAR); on "never" the rest recover (PRICES RECOVER / THE SOLD
+  SAND MISSES IT) while glass 1 stays a dashed outline. Left: Bengen's sentence (`F.BENGEN_Q["fallacy"]`, exact) on a RECREATION
+  page (W. BENGEN · OCT 1994 / RECREATION · HIS WORDS), highlighted on "averages" (the average-returns line) and "logical" (the
+  first line); the camera pushes in on it for line 51.
+- **3E (52-54)** MORNINGSTAR · DEC 2025 · SIMULATIONS / PUBLISHED 3 DEC 2025 ("FOR 2026") · A RESEARCH SOURCE. 1,000 thin tubes
+  in an oak tray fill on "simulations" (1,000 SIMULATED TRIALS / PASS = AT LEAST 900 END WITH MONEY LEFT); 100 scattered ones run
+  dry and turn pale on "same". Two share tubes on brass clips (0-100%): THE TRIALS THAT RAN OUT: (lit at L(53)) NEARLY ??% ->
+  NEARLY 70% on "seventy" (filled to 68%), INVESTMENTS DOWN BY YEAR 5 on "lost"; GAINS IN THE FIRST 5 YEARS: (on "After")
+  ABOUT ?% -> ABOUT 4% on "four" (filled to 4%), LATER RAN OUT on "later".
+- **3F (55-58)** WHEN PRICES JUMP EARLY: a thermometer of PRICES (pale column, not gold; +10/+20/+30% scale) rises from
+  "Inflation" to just above 25, a gold mark at 25 on "twenty-five"; BENGEN'S HARDEST START / 1966 on "worst"; MORE THAN +??% ->
+  MORE THAN +25% on "twenty-five", IN THE FIRST 5 YEARS on "first", MORNINGSTAR · DEC 2025. 1E's tube (22 px a year) fills to 33
+  over a dashed 30 YRS line; EVEN SO: 4% LASTED on "Even", ?? YEARS -> 33 YEARS and "33" on "thirty-three", BENGEN · OCT 1994.
+  **OPEN QUESTION A answered**: a NEW `LyingGlass(x + 1080, y + 800, 400, 860, ..., "A", stand_t=W(58, "almost") − 0.05)` stands
+  up, glows, its sand runs; a gold Ring + Ping round it; the card QUESTION A / WHICH START YEARS NEARLY FAILED? / ANSWERED:
+  STARTS LIKE 1966 (pale from arrival, lit as it stands). NEXT: IV · ESTIMATES, DATED (not "what researchers say": line 58
+  asks it) and the gold arrow out RIGHT on "today"; Veil 0.30 at E(58) + 0.1. Last key E(58) − 0.15.
+- Then scene.py's turn: U3 (STOP III · THE ORDER OF RETURNS / SAME 30 RETURNS: EMPTY IN YEAR 23, OR ≈ $1.8M / EARLY YEARS
+  MATTER MOST), down the ladder to J4 (the ch4 placeholder).
+
+### Checked (stage 2; final code, final timing)
+
+- `out/contact_ch02.jpg` (24 stills: one per line + the turning block, the face-down card, the flip, the slots, the trickle,
+  the run-down, the jump, the swap) and `out/contact_ch03.jpg` (34 stills: one per line + every landing and move); 1080p
+  sheets of every station (`scratchpad/L037/hd_ch2a.jpg`, `hd_ch2b.jpg`, `hd_ch3a.jpg`); strips `out/strips_ch02.jpg` (the 1->2
+  turn, every glide of II, the push-in pull-back, the 2->3 turn) and `out/strips_ch03.jpg` (the swap, every glide of III, the
+  3D push-in, the 3->4 turn into the ch4 placeholder): every glide shows uprights, props and the next bay; the turns paint U1
+  / U2 / U3 and re-paint J2 / J3 / J4 cleanly; no empty frame.
+- 720p drafts with the voice: **`out/draft_ch02.mp4`** (100.8-157.4 s, 1,698 frames in 247 s on 3 workers) and
+  **`out/draft_ch03.mp4`** (154.4-226.0 s, 2,148 frames in 245 s), and frames pulled from them 0.4 s after every hit word
+  (`out/draft_ch02_frames.jpg`, 22; `out/draft_ch03_frames.jpg`, 32): every hit lands on its word. `out/draft_ch01.mp4` kept.
+- `checks37.py films/L037_retirement_number 0 226 0.25`: **0 findings** (chapters 1-3 and the turns). `rule437.py ... 1 58`: only
+  stage 1's accepted exceptions (line 1's title question; line 21's RECREATION quote). `make_beats.py`: 0 warnings.
+  `python3 films/L037_retirement_number/facts.py`: every assert passes.
+- Fixed after the passes: a hold shorter than 0.6 s dropped its end key so the camera left 2A during line 28 (holds now keep
+  any end key 0.15 s after the start); 2C's growth glasses were staggered 0.52 s each (glasses 15-25 showed empty: two racks
+  now); figure labels shown as readable ghosts before their words (3.5% / 28.6× / 33⅓× in 2A, 1 / 2 POINTS ABOVE, 3% START,
+  $1M EACH, $40,000 IN YEAR 1, GAINS IN THE FIRST 5 YEARS, the 1,000 TRIALS lines, 25 + 5 FROM GROWTH) now show "?" or appear
+  on their word; the loss-card figures overlapped (wider loss cards); a card sub under 20 px (re-worded); 2A's bottom row
+  labels under the 74 % line; 2D's 30-year line crossed STILL 30 YEARS (labels moved left of it); 3D's 1 YEAR label hit THE SOLD
+  SAND MISSES IT (shorter measure); 3D's push-in cut the head at the frame top (head / note fade before it); 3F's goal label
+  crowded the tube (the tube moved right, 30 YRS as in 1E); rule 5: BENGEN'S WORST START YEAR (line 56 says "worst start year")
+  -> BENGEN'S HARDEST START; 2C's note "... STEADY RETURNS · ONE GLASS ..." typed "steady returns one" (line 35) -> re-ordered.
+
+### For stage 3 (and 4), from stage 2
+
+- **Timing unchanged** (the voice is final). Chapter 4 starts at L(59) = 225.52 s; the 3->4 turn lands on J4 at L(59) − 0.45; the
+  first key is due at L(59) + 0.45 .. 0.55 on 4A (x 27,000, y 9,000: shelf 4 travels LEFT, arrows out point left).
+- **Loop A is answered in 3F** with a NEW `LyingGlass` (400 x 860, not 1B's 460 x 1000, so a card fits above it): stand_t on the
+  word, `Ring(x, y + 800 − 430, 330, stand_t + 0.75, width=12, ry=520)`, `Ping(..., stand_t + 0.8, r=260)`, and a Card QUESTION
+  X (pale from arrival, subs lit as it stands). Do the same for B (5C) and C (6A); 1B's glasses stay lying.
+- **Callbacks now on screen**: (a) 2A's three racks (25 / 28.6 / 33⅓, 84 px pitch) and 2D's 33⅓ row for 5C's 3-3.5% band;
+  (b) the **year ruler** (`items.YearRuler`, notches lit at their own times) and **PotRack** (a pot drawn year by year in
+  step with a cursor) suit 5B's ₹ drawdown (year 29 / age 88; ₹3.2 crore at 90): keep the year labels in step with the glass
+  being emptied; (c) **HTube** (lying tubes on one scale, chocks or brass clips) suits IV's six dated Morningstar estimates on a
+  0-5% scale (never start at 3%) or 4C's 3.9 -> 3.4% fees; (d) **TrialGrid** (1,000 tubes) is Morningstar's 1,000 trials: 4C's
+  "9 in 10" can re-use it (900 lit); (e) **Thermometer** suits 5A's inflation (6.1% vs 2.6%; pale column, no red); (f)
+  **ReturnStrip** cards, **KeyGlasses**, **DashSlots**, **FlipCard** (a hidden assumption turned over: IV's "what it assumes"),
+  **BrassWeight** (any fraction turned over: 4.1% -> 24.4×) are reusable.
+- **Ghosts and figures**: a label that carries a figure must not be a readable ghost before its word: use `ctx.Land(...,
+  fmt=lambda v: TEXT, spin_from=tin)` (the chapters' `land()` helper: "?" in place of digits until the word) or a Paint that
+  appears on its word (no ghost). Ghost Paints only for words without figures.
+- Rule 5 habits from stage 2: F.UNIT_S types "year of spending" (line 27 says it: 2A shows `S2_UNIT_ALT`); watch notes that
+  end in a spoken word followed by UNIT_S ("steady returns · ONE GLASS" read as "steady returns one"); "the order of", "worst
+  start year", "had lost money", "chance of running out", "what researchers say" are all spoken: re-word or split
+  (three cards in 3C). rule437 strips digits, so "1 POINT ABOVE" passes while "POINT ABOVE INFLATION" would not.
+- `hold()` in ch02 / ch03 keeps an end key whenever the hold lasts more than 0.15 s (ch01's needs 0.6 s): copy that version.
+- New sound-cue kinds from stage-2 items for stage 4: "slide" (BrassWeight turning over, FlipCard, ReturnStrip turning face up
+  and sliding end for end, LyingGlass standing), "sand" (GlassRow runs, PotRack draining, HTube / SandTube filling, Pour,
+  TrialGrid's failures), "tick" (ReturnStrip cursor 0.12 per year: 23 + 30 quick ticks in 3B / 3C; Thermometer rising; TrialGrid
+  filling), "pencil" (DashSlots), "pop" (cards). The 3B / 3C cursor ticks may want thinning in the mix.
+- Speed: a 24-34-still contact sheet takes 6-8 s; checks37 over 0-226 s about 1 s; the 720p drafts ran on 3 workers at about
+  2.5-3.8 fps per worker (logs `scratchpad/L037/draft_ch02.log`, `draft_ch03.log`).
+
+## Unsure (stage 2)
+
+- **2E / 2F are short holds** (line 39 is 1.8 s, line 40 2.9 s): 2E shows the bars jump on "not" and holds about 0.8 s more;
+  2F's NEXT and arrow land about 0.6 s before the turn starts (as 1F's do).
+- **3A's swap** (B's cards sliding end for end) bunches the cards in the middle for a moment while they cross (0.75 s, lift
+  70): it reads as a reshuffle; an owner may prefer the strip turning as one piece.
+- **3B / 3C's pots are fast**: B's 27 gain years pass in 0.6 s (the voice gives "Retiree B gets the same" for them); the
+  figures land at once and the year cursor stays in step with the pot at every frame.
+- **3E's 100 pale tubes** are a schematic of Morningstar's 90% threshold (at least 900 of 1,000 pass), scattered at fixed
+  places; the report does not give their places, and "nearly 70%" is shown as a share of the failures without a count
+  (R10 says so). The share tubes are filled to 68% and 4% as pictures; the figures are typed as facts.py words them.
+- **3D's selling picture** (six glasses, 1¼ sold, a recovery) is a generic illustration of line 50 (1 / 0.8 = 1.25 is
+  arithmetic on A's −20% year); "PRICES RECOVER" carries no figure on purpose.
+- **3F's thermometer** rises smoothly to just above +25% (a picture of "more than 25%"); its +10 / +20 / +30% marks are a scale.
+- **Glass A** stands at 400 x 860 (1B's lying glasses are 460 x 1000): the card above it needed the room.
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **6.586 s**
@@ -294,8 +478,8 @@ New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Shelf, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I Where 4% came from | `chapters/ch01.py` | 1-25 | 0.40 | 100.79 | 100.4 s | 309 | shelf 1 (y 0), right | BUILT (stage 1) |
-| 2 II The 25× shortcut | `chapters/ch02.py` | 26-40 | 103.59 | 154.41 | 50.8 s | 166 | shelf 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The order of returns | `chapters/ch03.py` | 41-58 | 157.21 | 222.72 | 65.5 s | 208 | shelf 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II The 25× shortcut | `chapters/ch02.py` | 26-40 | 103.59 | 154.41 | 50.8 s | 166 | shelf 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The order of returns | `chapters/ch03.py` | 41-58 | 157.21 | 222.72 | 65.5 s | 208 | shelf 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV What researchers say now | `chapters/ch04.py` | 59-71 | 225.52 | 281.58 | 56.1 s | 176 | shelf 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V India | `chapters/ch05.py` | 72-86 | 284.38 | 349.88 | 65.5 s | 220 | shelf 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI The levers and the lesson | `chapters/ch06.py` | 87-107 | 352.68 | 432.36 | 79.7 s | 246 | shelf 6 (y 15,000), left | placeholder (stage 4) |
@@ -400,7 +584,8 @@ Items (items.py docstring): `ShelfBoard`, `WindowLight`, `plank_tex`, `oak_tex`,
 `frac_text` (33⅓), `LyingGlass` (+ `stand_t`), `SandTube` (keys (t, level); `ticks`, `major`, `ghost`), `TubeRow` (styles
 full / range / short / alt; `x(i)`, `y_of(years)`), `NotchRuler`, `Pour`, `PctGrid` (+ `tray`, `hi_col`, `show_vals`,
 `dim_t`), `RecPage` (serif; `hi`, `hsize`, `lead`), `OakLedge`, `Disclaimer`; from L036: `Rule`, `Arrow`, `Bracket`,
-`Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`, `type_fade`.
+`Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`, `type_fade`. Stage 2 added: `BrassWeight`, `FlipCard`, `DashSlots`,
+`YearRuler`, `HTube`, `ReturnStrip`, `PotRack`, `KeyGlasses`, `Thermometer`, `TrialGrid`, `SandRail` (see items.py's docstring).
 
 ## Probing one chapter
 
@@ -430,7 +615,10 @@ re-run), `heroes37.py` (hero / typed; asserts the voice fields against `script_v
 measured as upload.py builds it), `set_tail37.py`, `chtable37.py`, `make_est37.py`, `name_test37.py` (+ `names.txt`),
 `checks37.py` + `checks_lib.py` (L037 cap heights), `rule437.py`, `splice37.py` (re-voice ONE line and splice it in; ALWAYS
 pass `REQUIRE=<word>`), `medium_check.py`, `sheet37.py`, `still37.py`, `strips.py`, `frames.py`; generic copies from L035 /
-L036: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`.
+L036: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`. Stage 2 wrote: `insert_block37_s2.py` (puts
+`facts/stage2_block.py` into facts.py between markers; asserts the rest is stage 1's byte for byte; re-runnable), `heroes37_s2.py`
+(hero / typed of lines 26-58; asserts the voice fields of all 110 lines), `facts/stage2_block.py` (the STAGE-2 BLOCK's source).
+Later stages: copy the pattern (`insert_block37_s3.py` with stage 2's block treated as part of the protected base).
 
 ## Known quirks and traps
 
@@ -457,9 +645,10 @@ L036: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `ti
       chapter 1 built, probed, checked, stripped, 720p draft with its frames sheet; helper scripts in `tools/long_film/L037/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 26-58): the 25× shortcut and its hidden assumption; the
-      two retirees; OPEN QUESTION A answered (3F: stand up a LyingGlass "A"); hero / typed of 26-58 (`heroes37_s2.py`, then
-      make_beats); contact sheets, strips, 720p drafts; checks37 0 findings; rule437.
+- [x] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 26-58): the 25× shortcut and its hidden assumption; the
+      two retirees; OPEN QUESTION A answered (3F: a NEW LyingGlass "A" stood up); hero / typed of 26-58 (`heroes37_s2.py`, then
+      make_beats: 0 warnings); facts STAGE-2 BLOCK; photos.json R7-R11; contact sheets, strips, 720p drafts with frame sheets;
+      checks37 0 findings (0-226 s); rule437 only stage 1's exceptions.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 59-86): Morningstar's dated estimates; India; OPEN QUESTION B (5C).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 87-107; OPEN QUESTION C (6A); the lessons and limits; NOT_ADVICE + PAST_RESULTS in the
       world on 6F), the finale (`chapters/finale.py`, lines 108-110, the right 40 % empty from 435.561 s), continuity, sound

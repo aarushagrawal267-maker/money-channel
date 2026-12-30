@@ -213,120 +213,120 @@
      "id": 26,
      "text": "Turn 4% upside down and you get twenty-five.",
      "spoken": "Turn four percent upside down and you get twenty-five.",
-     "hero": "PLAN 2A: a 4% brass weight turned upside down becomes 25×; 1 ÷ 0.04 = 25 sign-written",
-     "typed": "",
+     "hero": "2A: a brass block engraved 4 over 100 turns upside down on 'upside down' (100 over 4); 1 ÷ 0.04 = 25 lands on 'twenty-five'",
+     "typed": "FROM A RATE TO A MULTIPLE · COMPUTED · MULTIPLE = 1 ÷ STARTING RATE · 1 GLASS = 1 YEAR'S SPENDING · 4% = 4 ÷ 100 · 1 ÷ 0.04 = 25",
      "gap_after": 0.4
     },
     {
      "id": 27,
      "text": "That's the shortcut: a pot of twenty-five times one year of spending.",
      "spoken": "That's the shortcut: a pot of twenty-five times one year of spending.",
-     "hero": "PLAN 2A: a rack of 25 glasses: the shortcut",
-     "typed": "",
+     "hero": "2A: the rack of 25 glasses fills on 'shortcut' (three racks laid out as ghosts on one scale)",
+     "typed": "4% · 25×",
      "gap_after": 0.45
     },
     {
      "id": 28,
      "text": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
      "spoken": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
-     "hero": "PLAN 2A: three rows on one scale: 25, 28.6 (3.5%) and 33.3 (3%) glasses",
-     "typed": "",
+     "hero": "2A: the 28.6 rack fills on 'twenty-nine', the 33⅓ rack on 'thirty-three'; a dashed line at glass 25",
+     "typed": "3.5% · ≈ 28.6× · 3% · 33⅓×",
      "gap_after": 0.6
     },
     {
      "id": 29,
      "text": "But the shortcut hides an assumption.",
      "spoken": "But the shortcut hides an assumption.",
-     "hero": "PLAN 2B: the hidden assumption: a card turned over",
-     "typed": "",
+     "hero": "2B, pushed in: a card lying face down turns over on 'assumption'",
+     "typed": "HOW LONG 25 GLASSES LAST · ILLUSTRATION · ONE GLASS = ONE YEAR OF SPENDING · ? · THE HIDDEN ASSUMPTION",
      "gap_after": 0.5
     },
     {
      "id": 30,
      "text": "Each year takes one twenty-fifth of the starting pot, in today's money.",
      "spoken": "Each year takes one twenty-fifth of the starting pot, in today's money.",
-     "hero": "PLAN 2B: one glass of 25 runs down: 1/25 of the starting pot, in today's money",
-     "typed": "",
+     "hero": "2B, the pull-back: 25 full glasses over a year ruler 1-30; glass 1 runs on 'twenty-fifth'",
+     "typed": "?? YEARS · YEAR 1 5 10 15 20 25 30 · ONE GLASS = 1/25 OF THE POT AT THE START · VALUED AT TODAY'S PRICES",
      "gap_after": 0.35
     },
     {
      "id": 31,
      "text": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
      "spoken": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
-     "hero": "PLAN 2B: returns = inflation (ILLUSTRATION): the 25 glasses run out one a year",
-     "typed": "",
+     "hero": "2B: the card's face lit on 'keeps'; glasses 2-25 run one a year, the ruler's notches lighting with them",
+     "typed": "RETURNS = INFLATION · NO REAL GROWTH · NO TAX OR FEES",
      "gap_after": 0.4
     },
     {
      "id": 32,
      "text": "Not thirty. Twenty-five.",
      "spoken": "Not thirty. Twenty-five.",
-     "hero": "PLAN 2B: years 26-30 stand as five empty dashed slots",
-     "typed": "",
+     "hero": "2B: five dashed empty slots for years 26-30 on 'Not thirty'; 25 lands on 'Twenty-five'",
+     "typed": "NOT 30 · YEARS 26–30: NOTHING LEFT · 25 YEARS",
      "gap_after": 0.6
     },
     {
      "id": 33,
      "text": "Meanwhile, the money not yet spent keeps earning.",
      "spoken": "Meanwhile, the money not yet spent keeps earning.",
-     "hero": "PLAN 2C: the pot keeps earning: sand added to the glasses not yet spent",
-     "typed": "",
+     "hero": "2C: the same row under a brass sand rail; growth sand trickles into the glasses on 'keeps earning'",
+     "typed": "WHAT GROWTH ADDS · ILLUSTRATION · STEADY RETURNS, NO TAX OR FEES · THE 25 GLASSES · + GROWTH ON THE MONEY STILL IN THE POT · YEARS 0-35",
      "gap_after": 0.35
     },
     {
      "id": 34,
      "text": "To last thirty years, the pot must beat inflation by about 1.3% every year.",
      "spoken": "To last thirty years, the pot must beat inflation by about one point three percent, every year.",
-     "hero": "PLAN 2C: +1.3% A YEAR ABOVE INFLATION fills the five slots to 30 (steady-return arithmetic)",
-     "typed": "",
+     "hero": "2C: the five slots fill one by one; ≈ +1.3% lands on 'one point three'",
+     "typed": "≈ +1.3% A YEAR ABOVE INFLATION",
      "gap_after": 0.45
     },
     {
      "id": 35,
      "text": "With steady returns one point above inflation, $1 million lasts about twenty-eight and a half years.",
      "spoken": "With steady returns one point above inflation, a million dollars lasts about twenty-eight and a half years.",
-     "hero": "PLAN 2C: $ twin: 1 point above, about 28.5 years (tubes on one scale)",
-     "typed": "",
+     "hero": "2C: on the same year scale a $1M tube lying in chocks fills: ≈ 28.5 years on 'twenty-eight'",
+     "typed": "$ EXAMPLE · $1M · $40,000 + 3% A YEAR (3% INFLATION ASSUMED) · 1 POINT ABOVE · ≈ 28.5 YEARS",
      "gap_after": 0.3
     },
     {
      "id": 36,
      "text": "Two points above, about thirty-three and a half.",
      "spoken": "Two points above, about thirty-three and a half.",
-     "hero": "PLAN 2C: 2 points above, about 33.6 years",
-     "typed": "",
+     "hero": "2C: the second tube fills: ≈ 33.6 years on 'thirty-three'",
+     "typed": "2 POINTS ABOVE · ≈ 33.6 YEARS",
      "gap_after": 0.5
     },
     {
      "id": 37,
      "text": "So the rule spends your capital, and counts on growth to stretch it.",
      "spoken": "So the rule spends your capital, and counts on growth to stretch it.",
-     "hero": "PLAN 2D: the rule spends capital: glasses emptied, not just their growth",
-     "typed": "",
+     "hero": "2D: the 4% rule's 30 glasses all run down on 'capital'; the five growth glasses bracketed on 'growth'",
+     "typed": "CAPITAL, NOT JUST GROWTH · ILLUSTRATION · COMPUTED · THE 4% RULE · 25 + 5 FROM GROWTH · EMPTIED TO ZERO · FROM GROWTH",
      "gap_after": 0.5
     },
     {
      "id": 38,
      "text": "At 3%, the pot lasts thirty years even if returns trail inflation slightly.",
      "spoken": "At three percent, the pot lasts thirty years even if returns trail inflation slightly.",
-     "hero": "PLAN 2D: 3% (33⅓ glasses) lasts 30 years even at −0.7% real",
-     "typed": "",
+     "hero": "2D: 33⅓ glasses (3%) lit on 'three', the 30-year line on 'thirty'; the last 3⅓ dim on 'trail'",
+     "typed": "3% START · 33⅓ GLASSES · 30 YEARS · ≈ −0.7% REAL A YEAR · STILL",
      "gap_after": 0.6
     },
     {
      "id": 39,
      "text": "But real markets don't move steadily.",
      "spoken": "But real markets do not move steadily.",
-     "hero": "PLAN 2E: a strip of uneven yearly return cards (no data, an illustration)",
-     "typed": "",
+     "hero": "2E: twelve tall return cards at the steady height; their bars jump to uneven heights on 'not'",
+     "typed": "REAL YEARS ARE UNEVEN · YEARLY RETURNS · ILLUSTRATION · NOT DATA · THE STEADY ASSUMPTION",
      "gap_after": 0.35
     },
     {
      "id": 40,
      "text": "And the order of good and bad years can matter more than their average.",
      "spoken": "And the order of good and bad years can matter more than their average.",
-     "hero": "PLAN 2F: NEXT: III · THE ORDER OF RETURNS; the arrow out LEFT",
-     "typed": "",
+     "hero": "2F: the uneven cards twice, the lower strip turned end for end; ORDER > AVERAGE on 'matter'; NEXT and the gold arrow out LEFT",
+     "typed": "SAME CARDS, ANOTHER ORDER · ONE ORDER · REVERSED · ORDER > AVERAGE · AVERAGE: UNCHANGED · NEXT: III · ORDER OF RETURNS",
      "gap_after": 2.8
     }
    ]
@@ -338,144 +338,144 @@
      "id": 41,
      "text": "Meet two retirees with $1 million each.",
      "spoken": "Meet two retirees with one million dollars each.",
-     "hero": "PLAN 3A: two retirees: two shelves of 25 glasses each ($1M of $40,000 years)",
-     "typed": "",
+     "hero": "3A: two oak ledges, RETIREE A and B, each a strip of 30 return cards face down; 25 glasses fill on 'million'",
+     "typed": "TWO RETIREES · ILLUSTRATION · SAME 30 RETURNS IN OPPOSITE ORDER · NOT REAL DATA · RETIREE A · RETIREE B · $1M EACH = 25 GLASSES OF $40,000",
      "gap_after": 0.35
     },
     {
      "id": 42,
      "text": "Each takes $40,000 in year one, then 3% more every year.",
      "spoken": "Each takes forty thousand dollars in year one, then three percent more every year.",
-     "hero": "PLAN 3A: $40,000 + 3% a year (the glasses' sizes grow)",
-     "typed": "",
+     "hero": "3A: the first withdrawal glass on 'forty', two growing glasses on 'three'",
+     "typed": "$40,000 IN YEAR 1 · THEN +3% A YEAR · $40,000 · $41,200 · $42,436 · +3%",
      "gap_after": 0.35
     },
     {
      "id": 43,
      "text": "Both get the same thirty yearly returns, averaging 6%.",
      "spoken": "Both get the same thirty yearly returns, averaging six percent.",
-     "hero": "PLAN 3A: the same 30 return cards, average 6%",
-     "typed": "",
+     "hero": "3A: both strips turn face up on 'thirty' (bars only: gains up in gold, losses down, pale); AVERAGE on 'averaging'",
+     "typed": "AVERAGE: 6% A YEAR",
      "gap_after": 0.4
     },
     {
      "id": 44,
      "text": "Only the order differs.",
      "spoken": "Only the order differs.",
-     "hero": "PLAN 3A: the cards swapped end for end",
-     "typed": "",
+     "hero": "3A: B's cards slide end for end on 'order'",
+     "typed": "(3A holds)",
      "gap_after": 0.6
     },
     {
      "id": 45,
      "text": "Retiree A gets the three bad years first: minus 20%, minus 10%, then minus 6%.",
      "spoken": "Retiree A gets the three bad years first: minus twenty, minus ten, then minus six percent.",
-     "hero": "PLAN 3B: retiree A: −20%, −10%, −6% first",
-     "typed": "",
+     "hero": "3B: A's three loss cards light and get their figures on 'twenty' / 'ten' / 'six'; A's pot drains a year at a time",
+     "typed": "RETIREE A: THE LOSSES COME FIRST · −20% · −10% · −6% · WITHDRAWALS: $40,000, THEN +3% A YEAR · 1 GLASS = $40,000 · YEAR ??",
      "gap_after": 0.3
     },
     {
      "id": 46,
      "text": "Then twenty-seven years of plus 8%.",
      "spoken": "Then twenty-seven years of plus eight percent.",
-     "hero": "PLAN 3B: then +8% × 27",
-     "typed": "",
+     "hero": "3B: +8% × 27 on 'eight'; the year cursor runs on along the cards, the pot draining in step",
+     "typed": "+8% × 27",
      "gap_after": 0.45
     },
     {
      "id": 47,
      "text": "Retiree A's money runs out in year twenty-three.",
      "spoken": "Retiree A's money runs out in year twenty-three.",
-     "hero": "PLAN 3B: A's glasses run out in year 23",
-     "typed": "",
+     "hero": "3B: the cursor reaches card 23 and the pot is empty: YEAR 23 on 'twenty-three' (cards 24-30 dim)",
+     "typed": "YEAR 23 · THE POT IS EMPTY",
      "gap_after": 0.6
     },
     {
      "id": 48,
      "text": "Retiree B gets the same bad years last, and ends with about $1.8 million.",
      "spoken": "Retiree B gets the same bad years last, and ends with about one point eight million dollars.",
-     "hero": "PLAN 3C: retiree B ends with about $1.8M (≈ 46 glasses)",
-     "typed": "",
+     "hero": "3C: B's strip (losses last) over B's pot (a rack of 78): it rises, then three losses on 'bad years last'; ≈ $1.8 MILLION on 'one point eight'",
+     "typed": "RETIREE B: THE LOSSES COME LAST · ≈ $1.8 MILLION · ≈ 46 GLASSES OF $40,000 · COMPUTED · A: EMPTY IN YEAR 23",
      "gap_after": 0.5
     },
     {
      "id": 49,
      "text": "Same returns. Same average. Opposite order.",
      "spoken": "Same returns. Same average. Opposite order.",
-     "hero": "PLAN 3C: same returns, same average, opposite order",
-     "typed": "",
+     "hero": "3C: three cards lit on their words",
+     "typed": "RETURNS: SAME · AVERAGE: SAME · ORDER: REVERSED",
      "gap_after": 0.7
     },
     {
      "id": 50,
      "text": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
      "spoken": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
-     "hero": "PLAN 3D: selling while prices are down: glasses sold from a low level",
-     "typed": "",
+     "hero": "3D: six glasses lose a fifth (PRICES −20%); on 'sell' glass 1 and a quarter of glass 2 fill the one-year measure; on 'never' the rest recover",
+     "typed": "WHY THE ORDER MATTERS · ILLUSTRATION · A 20% FALL IN YEAR 1, THEN A RECOVERY · PRICES −20% · 1¼ GLASSES SOLD · FOR ONE YEAR'S SPENDING · 1 YEAR · PRICES RECOVER · THE SOLD SAND MISSES IT",
      "gap_after": 0.6
     },
     {
      "id": 51,
      "text": "Bengen called planning on averages a logical fallacy.",
      "spoken": "Bengen called planning on averages a logical fallacy.",
-     "hero": "PLAN 3D: Bengen's 'logical fallacy' sentence on a RECREATION page",
-     "typed": "",
+     "hero": "3D, pushed in: Bengen's sentence on a RECREATION page, highlighted on 'averages' and 'logical'",
+     "typed": "W. BENGEN · OCT 1994 · RECREATION · HIS WORDS (page: The logical fallacy that got our hypothetical planner into trouble ...)",
      "gap_after": 0.5
     },
     {
      "id": 52,
      "text": "Morningstar's simulations show the same pattern.",
      "spoken": "Morningstar's simulations show the same pattern.",
-     "hero": "PLAN 3E: Morningstar (Dec 2025) simulations: 1,000 tubes / failures",
-     "typed": "",
+     "hero": "3E: 1,000 thin tubes fill on 'simulations'; 100 run dry on 'same'",
+     "typed": "MORNINGSTAR · DEC 2025 · SIMULATIONS · PUBLISHED 3 DEC 2025 (\"FOR 2026\") · A RESEARCH SOURCE · 1,000 SIMULATED TRIALS · PASS = AT LEAST 900 END WITH MONEY LEFT",
      "gap_after": 0.3
     },
     {
      "id": 53,
      "text": "Nearly 70% of its failed cases had lost money by the end of year five.",
      "spoken": "Nearly seventy percent of its failed cases had lost money by the end of year five.",
-     "hero": "PLAN 3E: nearly 70% of failures had lost money by year 5",
-     "typed": "",
+     "hero": "3E: the first share tube fills; NEARLY 70% lands on 'seventy'",
+     "typed": "THE TRIALS THAT RAN OUT: · NEARLY 70% · INVESTMENTS DOWN BY YEAR 5",
      "gap_after": 0.35
     },
     {
      "id": 54,
      "text": "After five good years, the chance of running out later was only about 4%.",
      "spoken": "After five good years, the chance of running out later was only about four percent.",
-     "hero": "PLAN 3E: after five good years, only about a 4% chance",
-     "typed": "",
+     "hero": "3E: the second share tube; ABOUT 4% on 'four'",
+     "typed": "GAINS IN THE FIRST 5 YEARS: · ABOUT 4% · LATER RAN OUT",
      "gap_after": 0.6
     },
     {
      "id": 55,
      "text": "Inflation can do the same damage early.",
      "spoken": "Inflation can do the same damage early.",
-     "hero": "PLAN 3F: inflation early",
-     "typed": "",
+     "hero": "3F: a thermometer of prices rises from 'Inflation'",
+     "typed": "WHEN PRICES JUMP EARLY · PRICES · +10% +20% +30% · 30 YRS · QUESTION A",
      "gap_after": 0.35
     },
     {
      "id": 56,
      "text": "The worst start year that Bengen found saw prices rise more than 25% in its first five years.",
      "spoken": "The worst start year that Bengen found saw prices rise more than twenty-five percent in its first five years.",
-     "hero": "PLAN 3F: the worst start year: prices up more than 25% in five years (Morningstar)",
-     "typed": "",
+     "hero": "3F: 1966 on 'worst'; MORE THAN +25% on 'twenty-five' (the gold mark)",
+     "typed": "BENGEN'S HARDEST START · 1966 · MORE THAN +25% · IN THE FIRST 5 YEARS · MORNINGSTAR · DEC 2025",
      "gap_after": 0.4
     },
     {
      "id": 57,
      "text": "Even so, a 4% start from that year lasted thirty-three years in his test.",
      "spoken": "Even so, a four percent start from that year lasted thirty-three years in his test.",
-     "hero": "PLAN 3F: even so, 4% from that year lasted 33 years (Bengen)",
-     "typed": "",
+     "hero": "3F: 1E's tube fills to 33 years over the 30-year goal on 'thirty-three'",
+     "typed": "EVEN SO: 4% LASTED · 33 YEARS · 33 · BENGEN · OCT 1994",
      "gap_after": 0.6
     },
     {
      "id": 58,
      "text": "Those were the years that almost broke the rule. So what do researchers say today?",
      "spoken": "Those were the years that almost broke the rule. So what do researchers say today?",
-     "hero": "PLAN 3F: lying glass A stood up (loop A answered); NEXT: IV",
-     "typed": "",
+     "hero": "3F: a NEW lying glass A stands up on 'almost' and is ringed (OPEN QUESTION A answered); NEXT and the gold arrow out RIGHT; then the turn: U3, down the ladder to J4",
+     "typed": "QUESTION A · WHICH START YEARS NEARLY FAILED? · ANSWERED: STARTS LIKE 1966 · NEXT: IV · ESTIMATES, DATED",
      "gap_after": 2.8
     }
    ]

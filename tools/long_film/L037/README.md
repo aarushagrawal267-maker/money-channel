@@ -29,3 +29,11 @@ Stage 1 (30 Dec 2026):
   facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
   script_voiced.json, script_frozen.json   the voiced / frozen script (the reference for the asserts)
   voice_hash.txt       md5 of the frozen voice files
+
+Stage 2 (30 Dec 2026, chapters II-III):
+  insert_block37_s2.py facts/stage2_block.py -> facts.py between "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2 BLOCK END",
+                       above the "later stages" line; asserts everything outside the block is stage 1's facts.py byte for
+                       byte (md5); re-running replaces the block in place
+  heroes37_s2.py       hero / typed of lines 26-58 (asserts id / text / spoken / gap_after of all 110 lines against
+                       script_voiced.json); then run make_beats.py
+  facts/stage2_block.py  the source of the STAGE-2 BLOCK
