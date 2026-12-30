@@ -3444,5 +3444,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "183_loss_recovery_math",
+    "video_id": "jbIjv5niMWs",
+    "url": "https://youtu.be/jbIjv5niMWs",
+    "title": "Lose 50%, Need 100%: The Stock Market Recovery Math",
+    "uploaded_at": "2026-12-30T04:54:58Z",
+    "publish_at": "2027-01-21T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
