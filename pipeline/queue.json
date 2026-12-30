@@ -1736,6 +1736,16 @@
       "spec": "L035_infosys",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L036_scam_1992",
+      "kind": "long",
+      "pillar": "markets",
+      "currency": "inr",
+      "idea": "1992 Scam Explained: How ₹3,500 Crore Slipped Out of Banks",
+      "spec": "L036_scam_1992",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

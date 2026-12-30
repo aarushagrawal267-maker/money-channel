@@ -1,0 +1,736 @@
+{
+ "id": "L036_scam_1992",
+ "film": true,
+ "format": "long",
+ "title": "1992 Scam Explained: How ₹3,500 Crore Slipped Out of Banks",
+ "description": "The 1992 securities scam explained as a money mechanism, not a crime drama. Between January 1991 and April 1992 the Sensex went from 956 to 4,467. Part of the money behind the rise came from banks' government-securities market, through ready-forward (repo) deals routed via brokers and bank receipts with no securities behind them - what the RBI's Janakiraman Committee called \"a kind of paper money\". How it worked, how a shortfall at SBI came to light in April 1992, what the inquiries and courts found, what changed afterwards, and what an ordinary investor can take from it.\n\nNotes on the figures:\n- Rs 3,542.79 crore (Jul 1992) and Rs 4,024.45 crore gross (Apr 1993) are the committee's \"problem exposure\": bank money paid out with nothing real held in return. Not anyone's profit, and not the fall in share prices.\n- The Sensex closes (956.11 on 25 Jan 1991, 4,467.32 on 22 Apr 1992) are the committee's; the line is RBI's monthly averages. Computed: x4.67 in 453 days; the monthly average about 47% lower by Jul 1993; BSE market value about 42% lower (end-Mar 1992 to end-Mar 1993); the exposure about 1% of market value; about $1.2 billion at Rs 28.56 per $ (Jul 1992, a dual-rate year). All ₹ figures are nominal (no inflation adjustment).\n- Court outcomes only, as documented: Special Court conviction (Sep 1999, Maruti Udyog funds case), confirmed 2-1 by the Supreme Court on 14 Jan 2003. IIM Ahmedabad's 1992 view of the fall is attributed. Only the RBI's June 1992 rules, the Special Court Act and the committee's recommendations are tied to the scam; the rest came in the years after. SEBI's statutory powers date from 30 Jan 1992, before the report. Drawings are illustrations; pages marked RECREATION quote only the reports' words.\n\nSources:\n- RBI Janakiraman Committee reports (31 May 1992 - 29 Apr 1993)\n- IIM Ahmedabad working paper (1 Sep 1992)\n- RBI Handbook of Statistics (2004, 2005); RBI repo summary (6 Aug 1999); RBI circulars (2000, 2002)\n- SEBI Act, 1992; Special Court Act, 1992; Supreme Court of India (14 Jan 2003); NSE review (2000); FRED\n\nOrdinary investors who lost money in 1992 did nothing wrong. Past results do not predict future returns. Nothing here is a recommendation about any security, bank or broker.\nFor education only. Not financial advice.\n\n#1992Scam #Sensex #StockMarket #India #Finance",
+ "tags": [
+  "1992 scam explained",
+  "1992 securities scam",
+  "harshad mehta case",
+  "sensex 1992",
+  "janakiraman committee",
+  "bank receipts scam",
+  "ready forward repo",
+  "stock market crash 1992",
+  "indian stock market history",
+  "sbi 1992 shortfall",
+  "bse sensex history",
+  "sebi history",
+  "how stock market scams work",
+  "finance explained india",
+  "money mechanism",
+  "national housing bank 1992"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Escándalo de 1992: cómo salieron ₹3.500 crore de los bancos",
+   "summary": "El escándalo bursátil de India de 1992 explicado como un mecanismo de dinero: el Sensex pasó de 956 a 4.467 entre enero de 1991 y abril de 1992; parte del dinero salió del mercado de deuda pública de los bancos mediante operaciones con pacto de recompra y recibos bancarios sin valores detrás. Qué encontraron el comité del RBI y los tribunales, qué cambió después y qué puede aprender un inversor. Solo con fines educativos; no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Escândalo de 1992: como ₹3.500 crore saíram dos bancos",
+   "summary": "O escândalo do mercado indiano de 1992 explicado como um mecanismo de dinheiro: o Sensex foi de 956 a 4.467 entre janeiro de 1991 e abril de 1992; parte do dinheiro saiu do mercado de títulos públicos dos bancos por meio de operações compromissadas e recibos bancários sem títulos por trás. O que o comitê do RBI e os tribunais encontraram, o que mudou depois e o que um investidor pode aprender. Apenas educativo; não é recomendação de investimento."
+  },
+  "hi": {
+   "title": "1992 घोटाला समझिए: बैंकों से ₹3,500 करोड़ कैसे निकले",
+   "summary": "1992 का प्रतिभूति घोटाला, पैसे की एक व्यवस्था के रूप में: जनवरी 1991 से अप्रैल 1992 के बीच Sensex 956 से 4,467 पर पहुंचा; इसका कुछ पैसा बैंकों के सरकारी प्रतिभूति बाज़ार से ready forward (repo) सौदों और ऐसी bank receipts के ज़रिए आया जिनके पीछे कोई प्रतिभूति नहीं थी। RBI की Janakiraman Committee और अदालतों ने क्या पाया, बाद में क्या बदला, और एक आम निवेशक क्या सीख सकता है। सिर्फ़ शिक्षा के लिए; निवेश सलाह नहीं।"
+  },
+  "id": {
+   "title": "Skandal 1992 Dijelaskan: Cara ₹3.500 Crore Keluar dari Bank",
+   "summary": "Skandal sekuritas India 1992 dijelaskan sebagai mekanisme uang: Sensex naik dari 956 ke 4.467 antara Januari 1991 dan April 1992; sebagian uangnya berasal dari pasar surat utang negara milik bank lewat transaksi repo melalui broker dan tanda terima bank tanpa efek di baliknya. Temuan komite RBI dan pengadilan, apa yang berubah, dan pelajaran bagi investor biasa. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Der Skandal von 1992: Wie ₹3.500 Crore aus Banken flossen",
+   "summary": "Indiens Wertpapierskandal von 1992 als Geldmechanismus erklärt: Der Sensex stieg zwischen Januar 1991 und April 1992 von 956 auf 4.467; ein Teil des Geldes kam aus dem Staatsanleihenmarkt der Banken, über Repo-Geschäfte via Makler und Bankquittungen ohne Wertpapiere dahinter. Was der RBI-Ausschuss und die Gerichte fanden, was sich danach änderte und was Anleger daraus lernen können. Nur zur Bildung, keine Anlageberatung."
+  },
+  "fr": {
+   "title": "Scandale de 1992 : comment ₹3 500 crore ont fui les banques",
+   "summary": "Le scandale boursier indien de 1992 expliqué comme un mécanisme monétaire : le Sensex est passé de 956 à 4 467 entre janvier 1991 et avril 1992 ; une partie de l'argent venait du marché des titres d'État des banques, via des pensions livrées passant par des courtiers et des reçus bancaires sans titres derrière. Ce qu'ont trouvé le comité de la RBI et les tribunaux, ce qui a changé ensuite, et ce qu'un investisseur peut en retenir. À but éducatif ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "956 → 4,467",
+  "line": "Where did the money come from?",
+  "tag": "1992 SCAM EXPLAINED",
+  "color": "water blue",
+  "photo": {
+   "file": "assets/photos/bse_building_mumbai.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  "note": "stage 4 (30 Dec 2026), compared at 540 px wide on the render: (a) the hook frame on 1A at thumb_t 2.0 s (WHERE DID THE MONEY COME FROM?, the Sensex tube full to the Apr 1992 peak, the committee's closes 956 and 4,467 on their tags, x 4.67 IN 453 DAYS: everything on screen since frame 0, no '?', no ping ring, no motion, the Times of India card not yet arrived), (b) 2C's 'kind of paper money' page and receipts loop (150.9 / 157.5 s: the page's type and the loop are too small at phone size), (c) a 1.19x tighter crop of (a) (reads a little bigger, but tools/film_thumb.py takes a long film's frame as is: time only). CHOSEN: (a) at 2.0 s. No person, no name, no newspaper, no crime imagery."
+ },
+ "currency": "INR",
+ "scenes": [
+  {
+   "say": "On the twenty-fifth of January, nineteen ninety-one, the Sensex closed at nine hundred fifty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the twenty-second of April, nineteen ninety-two, it closed at four thousand four hundred sixty-seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Almost five times higher, in about fifteen months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The next day, the Times of India reported a shortfall in government securities held by the State Bank of India.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By March nineteen ninety-three, the market had lost about forty-two percent of its value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Part of the money behind that rise came from a market most people never see.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every day, it moved fifteen to eighty times as much money as the stock market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An R B I committee later said one kind of paper had become a kind of paper money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What was it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the surprise: India's market regulator already had its legal powers before any of this came out.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what actually fixed it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start inside the banks, in nineteen ninety-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They had to keep thirty-eight point five percent of their deposits in government securities.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a quarter of every new deposit as cash with the Reserve Bank.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the committee's count, sixty-three and a half percent of deposits earned no interest, or far below market rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Banks, and public-sector companies with spare cash, wanted higher returns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Government securities traded in a market of their own: three thousand to four thousand crore rupees a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Shares traded in another: fifty to two hundred crore rupees a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the first, money cost about eighteen to twenty percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the second, brokers borrowing through badla paid thirty-five to forty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About double the price, for the same money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Banks lent in their market through ready forwards, also called repos.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two researchers at I I M Ahmedabad explained it in nineteen ninety-two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The bank lends against government securities, just as a pawnbroker lends against jewellery.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A short loan, usually for a fortnight, with the securities as the bank's safety.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the committee's words, the stage was set",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "for an era of irregular dealings in money disguised as securities transactions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To cross from one market to the other, the loan had to change shape.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The I I M Ahmedabad paper traced three steps.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, deals were settled through a broker, instead of directly between the two banks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, a cheque made out to a bank was credited to the broker's own account.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third, the security itself was dropped.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Often, the lender got only a bank receipt, or B R: a promise that the securities were held for it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The researchers called it something like an I O U: I owe you securities.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By their estimate, fake receipts made up a little more than half of the total.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The R B I's Janakiraman Committee described what the receipts became.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It circulated from bank to bank, like a stage army of soldiers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same few soldiers, marching past again and again, to look like many.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One small co-operative bank had less than ten crore rupees of assets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One large bank held its receipts and transfer forms for five hundred seventy-six crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than fifty-seven times the small bank's total assets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Four foreign banks, with about three percent of deposits, were party to about two-thirds of the deals.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And that bank money was looking for somewhere to go.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In March nineteen ninety-one, shares on the Bombay Stock Exchange were worth ninety thousand eight hundred thirty-six crore rupees in all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over the next year, the Sensex kept climbing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By January nineteen ninety-two, its monthly average was above two thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In March, it averaged three thousand four hundred eighty-seven. In April, four thousand one hundred thirty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By March nineteen ninety-two, the market was worth three lakh twenty-three thousand three hundred sixty-three crore rupees: about three and a half times as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The committee later traced part of the money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In brokers' accounts at six banks, over four hundred thirty-three crore rupees had gone into shares, debentures and mutual fund units.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the Reserve Bank asked it for a list of what it held.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The R B I had been looking into some banks' securities deals since January nineteen ninety-two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the second of April, it asked the State Bank of India for its investment statement.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "S B I could give only January's.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The inquiry found a shortfall of six hundred forty-nine crore rupees in its investments.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Within two weeks, about six hundred twenty-three crore rupees was paid back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But nearly four hundred ninety crore rupees of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One hole had been filled by opening another.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The committee compared it to a game of musical chairs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The hole moved from bank to bank, and was detected only when the music stopped.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the twenty-third of April, nineteen ninety-two, the newspaper report appeared. A week later, the R B I set up the committee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the market fell.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over the next fifteen months, the Sensex's monthly average fell about forty-seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The committee later put the banks' problem exposure at over three thousand five hundred crore rupees: about one percent of the market's value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-two, the I I M Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And ordinary investors who lost money had done nothing wrong.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what exactly did the inquiries find?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May nineteen ninety-two, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In July nineteen ninety-two, it put the total problem exposure at about three thousand five hundred forty-three crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is bank money paid out with nothing real held in return.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not anyone's profit, and not the drop in share prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About one point two billion dollars at the time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In August nineteen ninety-two, a Special Court law followed, for offences in these securities deals.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The C B I filed thirty-two cases under it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why did nobody catch it sooner? The R B I's ledger of these securities was kept by hand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was easier to park in a no-parking zone and pay the fine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the R B I, it said, had no inkling that bank money was going into the stock market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In September nineteen ninety-nine, in a case about thirty-nine crore rupees of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He died on the thirty-first of December, two thousand one, while his appeal was still pending.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In January two thousand three, the Supreme Court, by two judges to one, confirmed that conviction.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Punishment came slowly. The plumbing changed faster.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The first fixes came on the banking side.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Within two months of the report, following the committee's first recommendations, the R B I barred ready forwards between banks in dated securities.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Government securities deals had to go through the R B I's own ledger.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The R B I began computerising that ledger.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the committee called for a central depository for all the securities banks dealt in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the years after, the new National Stock Exchange brought screen trading.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The R B I's delivery versus payment system began moving securities and money together.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How buying a share works today is the subject of another film on this channel.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can an ordinary person take from all this?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: paper is only as good as what stands behind it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Settlement, custody and records matter more than tips.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And honestly: hindsight makes it look obvious.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The reforms reduced the risk. They did not remove it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And past results do not predict future returns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nine hundred fifty-six, to four thousand four hundred sixty-seven, and down again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And under the line, paper that promised securities nobody held.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/bse_building_mumbai.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/dalal_street_mumbai.jpg"
+   }
+  }
+ ]
+}
