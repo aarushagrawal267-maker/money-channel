@@ -1,0 +1,772 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "How much money do you need to retire?",
+  " How much money do you need to retire?"
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "Count it in years of spending. Take a household that spends fifty thousand rupees a month: six lakh rupees a year.",
+  " Count it in years of spending.  Take a household that spends 50,000 rupees a month,  6 lakh rupees a year."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "The famous answer is twenty-five years' worth: one point five crore rupees.",
+  " The famous answer is 25 years worth 1.5 crore rupees."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "For forty thousand dollars a year, that is one million dollars.",
+  " For $40,000 a year, that is $1 million."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Studies of India suggest as much as thirty-three years' worth: two crore rupees.",
+  " Studies of India suggest as much as 33 years' worth, 2 crore rupees."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "That gap is fifty lakh rupees.",
+  " That gap is 50 lakh rupees."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "Which is right? It depends on things the famous rule quietly assumes.",
+  " Which is right, it depends on things the famous rule quietly assumes."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "It was built from one country's history. Which years almost broke it?",
+  " It was built from one country's history. Which years almost broke it?"
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "One researcher's number for India is lower than four percent. Why?",
+  " One researcher's number for India is lower than 4%.  Why?"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "And three things matter more than the number itself.",
+  " And three things matter more than the number itself."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "The famous number goes back to one paper, published in October nineteen ninety-four.",
+  " The famous number goes back to one paper, published in October 1994."
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "Its author, William Bengen, was a financial planner in the United States.",
+  " Its author, William Bengen, was a financial planner in the United States."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "He tested a retirement starting in every year from nineteen twenty-six: fifty-one start years in all.",
+  " He tested a retirement starting in every year from 1926, 51 start years in all."
+ ],
+ [
+  14,
+  1.0,
+  true,
+  "Each used real US returns and inflation, with half in stocks and half in Treasury notes.",
+  " Each used real US returns and inflation, with half in stocks and half in Treasury notes."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "In year one, the retiree withdraws four percent of the starting pot.",
+  " In year one, the retiree withdraws 4% of the starting pot."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "After that, the rate is set aside. Each year takes last year's amount, plus inflation.",
+  " After that, the rate is set aside.  Each year takes last year's amount, plus inflation."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "Not four percent of whatever is left.",
+  " not 4% of whatever is left."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "His result: in no past case did the money run out in less than thirty-three years.",
+  " His result, in no past case, did the money run out in less than 33 years."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "The worst start year was nineteen sixty-six.",
+  " The worst start year was 1966."
+ ],
+ [
+  20,
+  0.95,
+  true,
+  "Start at four and a quarter percent instead, and it could run out in twenty-eight years.",
+  " start at 4.25% instead, and it could run out in 28 years."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "Three percent, he wrote, was absolutely safe, to the extent history is a guide.",
+  " 3% he wrote was absolutely safe, to the extent history is a guide."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "In nineteen ninety-eight, three professors at Trinity University ran a similar test.",
+  " In 1998, three professors at Trinity University ran a similar test."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "With half in stocks, a four percent start survived ninety-five percent of past thirty-year periods.",
+  " With half in stocks, a 4% start survived 95% of past 30-year periods."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "That is a count of the past, not a ninety-five percent promise for the future.",
+  " That is a count of the past, not a 95% promise for the future."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "So where does the famous twenty-five come from?",
+  " So where does the famous 25 come from?"
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "Turn four percent upside down and you get twenty-five.",
+  " Turn 4% upside down and you get 25."
+ ],
+ [
+  27,
+  0.9,
+  true,
+  "That's the shortcut: a pot of twenty-five times one year of spending.",
+  " That's the shortcut, a pod of 25 times one year of spending."
+ ],
+ [
+  28,
+  0.89,
+  true,
+  "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
+  " 3.5% means about 29 times.  3% about 33."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "But the shortcut hides an assumption.",
+  " but the shortcut hides an assumption."
+ ],
+ [
+  30,
+  0.96,
+  true,
+  "Each year takes one twenty-fifth of the starting pot, in today's money.",
+  " Each year takes 1 25th of the starting pot in today's money."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
+  "If the pot only keeps up with inflation, that lasts exactly 25 years."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "Not thirty. Twenty-five.",
+  " Not 30, 25."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "Meanwhile, the money not yet spent keeps earning.",
+  " Meanwhile, the money not yet spent keeps earning."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "To last thirty years, the pot must beat inflation by about one point three percent, every year.",
+  " To last 30 years, the pot must beat inflation by about 1.3% every year."
+ ],
+ [
+  35,
+  0.94,
+  true,
+  "With steady returns one point above inflation, a million dollars lasts about twenty-eight and a half years.",
+  " With steady returns 1. above inflation, a million dollars lasts about 28.5 years."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Two points above, about thirty-three and a half.",
+  " 2 points above, about 33 and a half."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "So the rule spends your capital, and counts on growth to stretch it.",
+  " So the rule spends your capital and counts on growth to stretch it."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "At three percent, the pot lasts thirty years even if returns trail inflation slightly.",
+  " At 3%, the pot lasts 30 years even if returns trail inflation slightly."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "But real markets do not move steadily.",
+  " But real markets do not move steadily."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "And the order of good and bad years can matter more than their average.",
+  " and the order of good and bad years can matter more than their average."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "Meet two retirees with one million dollars each.",
+  " Meet two retirees with $1 million each."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "Each takes forty thousand dollars in year one, then three percent more every year.",
+  " Each takes $40,000 in year one, then 3% more every year."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Both get the same thirty yearly returns, averaging six percent.",
+  " Both get the same 30 yearly returns, averaging 6%."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "Only the order differs.",
+  " Only the order differs."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "Retiree A gets the three bad years first: minus twenty, minus ten, then minus six percent.",
+  " Retiree A gets the 3 bad years first, minus 20, minus 10, then minus 6%."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Then twenty-seven years of plus eight percent.",
+  " then 27 years of plus 8%."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "Retiree A's money runs out in year twenty-three.",
+  " Retiree A's money runs out in year 23."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "Retiree B gets the same bad years last, and ends with about one point eight million dollars.",
+  " Retiree B gets the same bad years last and ends with about $1.8 million."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "Same returns. Same average. Opposite order.",
+  " Same returns, same average, opposite order."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
+  " Early losses hurt most.  Withdrawals sell while prices are down, and that money never gets to recover."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "Bengen called planning on averages a logical fallacy.",
+  " Bengen called planning on averages a logical fallacy."
+ ],
+ [
+  52,
+  0.92,
+  true,
+  "Morningstar's simulations show the same pattern.",
+  " Morningstar simulations show the same pattern."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "Nearly seventy percent of its failed cases had lost money by the end of year five.",
+  " Nearly 70% of its failed cases had lost money by the end of year five."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "After five good years, the chance of running out later was only about four percent.",
+  " After five good years, the chance of running out later was only about 4%."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "Inflation can do the same damage early.",
+  " Inflation can do the same damage early."
+ ],
+ [
+  56,
+  0.94,
+  true,
+  "The worst start year that Bengen found saw prices rise more than twenty-five percent in its first five years.",
+  " The worst start year that Bingen found saw prices rise more than 25% in its first five  years."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "Even so, a four percent start from that year lasted thirty-three years in his test.",
+  " Even so, a 4% start from that year lasted 33 years in his test."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "Those were the years that almost broke the rule. So what do researchers say today?",
+  " Those were the years that almost broke the rule.  So what do researchers say today?"
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "Since twenty twenty-one, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
+  " Since 2021, the research firm Morningstar has estimated a safe starting rate for new  US retirees every year."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Its estimates: three point three percent, then three point eight, four, three point seven and three point nine.",
+  " Its estimates, 3.3%, then 3.8%, 4%, 3.7%, and 3.9%."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "In December twenty twenty-six: four point one percent, a record for its annual report.",
+  " in December 2026, 4.1%, a record for its annual report."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "Why does it move? When bond yields rise, the estimate tends to rise.",
+  " Why does it move?  When bond yields rise, the estimate tends to rise."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "When shares look expensive, it tends to fall.",
+  " When shares look expensive, it tends to fall."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about forty percent in stocks.",
+  " It also assumes a lot, 30 years, a 9 in 10 chance of money left, about 40% in stocks."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "And no taxes or fees.",
+  " and no taxes or fees."
+ ],
+ [
+  66,
+  0.95,
+  true,
+  "In its previous report, one percent a year in fees cut three point nine percent to three point four.",
+  " In its previous report, 1% of year-in fees cut 3.9% to 3.4%."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "A longer retirement needs a lower start: for thirty-five years, three point five percent.",
+  " A longer retirement needs a lower start.  For 35 years, 3.5%."
+ ],
+ [
+  68,
+  0.92,
+  true,
+  "Bengen himself has since raised his figure to four point seven percent, using more kinds of investments.",
+  " Bangin himself has since raised his figure to 4.7 percent, using more kinds of investments."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "But America had an unusually good century for investors.",
+  " But America had an unusually good century for investors."
+ ],
+ [
+  70,
+  0.95,
+  true,
+  "Across seventeen countries' histories, one study found four percent would have been safe in only four.",
+  " Across 17 countries' histories, one study found 4% would have been safe and only 4%."
+ ],
+ [
+  71,
+  1.0,
+  true,
+  "Now take the rule to India.",
+  " Now take the rule to India."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Over twenty-five recent years, prices in India rose about six point one percent a year.",
+  " Over 25 recent years, prices in India rose about 6.1% a year."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "In the US, about two point six.",
+  " in the US about 2.6."
+ ],
+ [
+  74,
+  1.0,
+  true,
+  "At six percent a year, fifty thousand rupees a month becomes about two point seven lakh a month by year thirty.",
+  " At 6% a year, 50,000 Rupees a month becomes about 2.7 Lakh a month by year 30."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "At three percent, forty thousand dollars a year becomes about ninety-four thousand.",
+  " At 3%, $40,000 a year becomes about $94,000."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "With steady seven percent returns, one point five crore at four percent runs out in year twenty-nine, at age eighty-eight.",
+  " With steady 7% returns, 1.5 crore at 4% runs out in year 29 at age 88."
+ ],
+ [
+  77,
+  0.85,
+  true,
+  "At three percent, two crore still holds about three point two crore at ninety: about fifty-six lakh in today's money.",
+  " At 3%, 2-core still holds about 3.2-core at 90, about 56 Lakh in today's money."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "That's why researchers test lower rates for India.",
+  " That's why researchers test lower rates for India."
+ ],
+ [
+  79,
+  0.93,
+  true,
+  "Ravi Saraogi found that four percent ran out early in nearly a third of his simulated cases.",
+  " Ravi Saroghi found that 4% ran out early in nearly a third of his simulated cases."
+ ],
+ [
+  80,
+  0.95,
+  true,
+  "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
+  " A later paper with Rajan Raju suggested a safer range, 3 to 3.5%."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "That's twenty-nine to thirty-three times a year of spending.",
+  " That's 29 to 33 times a year of spending."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
+  " Time matters too, an Indian who reaches 60 lives about 18 more years on average."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "But an average is not a plan: about one in four live past eighty-five.",
+  " But an average is not a plan. About 1 in 4 live past 85."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "For a couple, it's close to a coin flip that at least one of them does.",
+  " For a couple, it's close to a coin flip  that at least one of them does."
+ ],
+ [
+  85,
+  0.9,
+  true,
+  "And under the E P S ninety-five pension scheme, more than half of pensioners got under fifteen hundred rupees a month.",
+  " And under the EPS95 pension scheme, more than half of pensioners got under 1500 rupees  a month."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "So is the only answer to save more?",
+  " So is the only answer to save more?"
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "No. Three things matter more than the number itself.",
+  " No, three things matter more than the number itself."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "One: flexibility.",
+  " One, flexibility."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "Bengen also showed that a retiree who cut spending by just five percent early on had twenty percent more wealth twenty years later.",
+  " Bengen also showed that a retiree who cut spending by just 5% early on had 20% more wealth 20  years later."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "Morningstar found flexible spending methods allowed starting rates as high as five point seven percent.",
+  " Morningstar found flexible spending methods allowed starting rates as high as 5.7 percent."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "The trade-off: spending that rises and falls with the markets.",
+  " The trade-off, spending that rises and falls with the markets."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "And unlike markets, Bengen noted, spending is something a retiree controls.",
+  " and, unlike markets, Bengen noted, spending is something a retiree controls."
+ ],
+ [
+  93,
+  0.8,
+  true,
+  "Two: other income.",
+  " to other income."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "At four percent, every lakh rupees a year from work, rent or a pension cuts the pot you need by twenty-five lakh.",
+  " At 4%, every lakh rupees a year from work, rent, or a pension cuts the pot you need by  25 lakh."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "Every ten thousand dollars a year cuts it by a quarter of a million.",
+  " Every $10,000 a year cuts it by a quarter of a million."
+ ],
+ [
+  96,
+  1.0,
+  true,
+  "Three: income that is guaranteed, like a pension or an annuity.",
+  " 3. Income that is guaranteed, like a pension or an annuity."
+ ],
+ [
+  97,
+  0.89,
+  true,
+  "US Social Security even rises with prices every year.",
+  " U.S. Social Security even rises with prices every year."
+ ],
+ [
+  98,
+  1.0,
+  true,
+  "Each of these lowers the number you need, or makes it safer.",
+  " Each of these lowers the number you need or makes it safer."
+ ],
+ [
+  99,
+  1.0,
+  true,
+  "So what can you honestly take from all this?",
+  " So what can you honestly take from all this?"
+ ],
+ [
+  100,
+  1.0,
+  true,
+  "Know your yearly spending. The number is a multiple of it.",
+  " Know your yearly spending.  The number is a multiple of it."
+ ],
+ [
+  101,
+  1.0,
+  true,
+  "Treat twenty-five times as a starting estimate from US history, not a promise.",
+  " Treat 25 times as a starting estimate from US history, not a promise."
+ ],
+ [
+  102,
+  1.0,
+  true,
+  "Check what any estimate assumes: how many years, what inflation, what fees.",
+  " Check what any estimate assumes, how many years, what inflation, what fees."
+ ],
+ [
+  103,
+  1.0,
+  true,
+  "In India, plan for higher inflation and a long life: a lower start, or more flexibility.",
+  " In India, plan for higher inflation and a long life, a lower start, or more flexibility."
+ ],
+ [
+  104,
+  1.0,
+  true,
+  "Starting early makes every part of this easier.",
+  " Starting early makes every part of this easier."
+ ],
+ [
+  105,
+  1.0,
+  true,
+  "And look at it again every year.",
+  " and look at it again every year."
+ ],
+ [
+  106,
+  0.97,
+  true,
+  "The limits: this is past data, the future is unknown, and taxes, fees and health costs vary.",
+  " limits, this is past data, the future is unknown and taxes, fees, and health costs vary."
+ ],
+ [
+  107,
+  1.0,
+  true,
+  "It's a rule of thumb to start from, not advice for anyone.",
+  " It's a rule of thumb to start from, not advice for anyone."
+ ],
+ [
+  108,
+  1.0,
+  true,
+  "Twenty-five years of spending, or thirty-three.",
+  " 25 years of spending, or 33."
+ ],
+ [
+  109,
+  1.0,
+  true,
+  "The difference is inflation, time and flexibility.",
+  " The difference is inflation, time, and flexibility."
+ ],
+ [
+  110,
+  1.0,
+  true,
+  "And it all starts from one figure: what you spend in a year.",
+  " And it all starts from one figure, what you spend in a year."
+ ]
+]

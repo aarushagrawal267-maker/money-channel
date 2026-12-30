@@ -1,0 +1,469 @@
+# L037_retirement_number: build state (read this first, then LAYOUT.md)
+
+STATE: STAGE 1 DONE (30 Dec 2026 UTC): facts, script, the voice (Chatterbox, built, checked, FROZEN), metadata, photos
+decision (none), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter 1, built, probed,
+checked and drafted. Chapters 2-6 and the finale are placeholders (the film builds and probes end to end). Nothing is
+uploaded, scheduled, committed or pushed.
+
+Long cinematic film, 1920x1080, **7:31.6 (451.561 s)**, 110 lines, **1,351 spoken words** (by `split()` of `spoken`;
+1,244 written), 6 takes (= the 6 chapters; lines 108-110, the finale, are inside take 6). **"How Much Money Do You Need
+to Retire? 25x or 33x?"** (49 characters: the researcher's TITLE_IDEA, kept: the searched question first; the curiosity
+gap "25x or 33x?" is true and is paid off: 4% -> 25× (I-II), Indian studies' 3% -> 33× (V), and why the multiple moves
+(III-VI); no clickbait. The alternates are weaker: "The 4% Rule, Tested" is vaguer, "4% Rule in $ and ₹" is a
+description, "Is 25x Enough?" leans to a yes/no scare). Airs **Fri 29 Jan 2027, 23:30 IST** (= 2027-01-29T18:00:00Z). A NEW
+topic, pillar **money_math**, currency INR with $ twins (separate example households, never converted), India and global.
+Facts ONLY from the verified research of 30 Dec 2026 (`pipeline/specs/L037_retirement_number_research.py`,
+`pipeline/specs/L037_retirement_number_sources.md`): no new research. Related films (looks NOT reused; nothing
+re-explained): 099 (the 4% rule Short: this is its big brother), 106 / 123 (saving: link, don't recompute), 133 (Social
+Security: a concept here), 166 (gratuity: not used), L022 (compounding), L024 (inflation: its US CPI numbers not repeated).
+Built in 4 stages by separate agents: stage 1 (this) facts, script, voice, metadata, photos, layout, scaffold and chapter
+1; stage 2 chapters II-III; stage 3 chapters IV-V; stage 4 chapter VI, the finale, continuity, sound, the full render,
+thumbnail and pipeline files.
+
+## CARE RULES (every stage, every frame; from the research file's CARE section and the brief)
+
+- **No advice for any person.** The film explains a rule of thumb and what research found; it never tells a viewer what
+  rate to use, what to buy or when to retire ("researchers estimated", "in this example"). **On screen throughout the
+  money sections: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS** — done by
+  `items.Disclaimer`, fixed in the FRAME at the top right (3.3-5.3 % from the top, 20 px caps at 1080p), added by
+  scene.py from E(1) + 0.3 (so frame 0 / the thumbnail stay clean) to L(108) − 1.2 (`ctx.disclaimer`; stage 4 may move
+  its t_out). World content therefore stays below 7 % from the top (checks37 enforces it).
+- **No product, fund, annuity, insurer, broker or advisory firm named as a recommendation.** Morningstar is named as a
+  research source only. Ravi Saraogi only as the author of the Indian studies (never his firm). Social Security,
+  pensions, annuities and EPS-95 are concepts or dated facts.
+- **ILLUSTRATIONS labelled with their assumptions** on screen: "steady 7% return, 6% inflation, no tax or fees"; "same 30
+  returns in opposite order, not real data"; the 6% / 3% inflation rates are assumptions close to the sourced averages
+  (India 6.1%, US 2.6%, 2000-2024; Bengen's US 3%), never forecasts. $ and ₹ are SEPARATE example households
+  (`F.SEPARATE`): never convert one into the other.
+- **Attribute and date every research number** (Bengen, 1994; Cooley, Hubbard & Walz, 1998 / their 1999 update;
+  Morningstar with its PUBLICATION month, `F.SRC_MSTAR` — its reports are named a year ahead: Dec 2025 = "for 2026",
+  Dec 2026 = "2027"; Saraogi 2022, Raju & Saraogi 2024, working papers; Pfau 2010; World Bank 2000-2024; SRS 2016-20;
+  EPS-95 31 Mar 2025). Things READ* or SECOND in the research file are labelled (e.g. 4.1% "as reported by Bloomberg",
+  `F.SRC_MSTAR26_VIA`) or left out (Morningstar 2021-22 dates/mixes, the Dec 2026 report's 40-year / guardrail figures,
+  Saraogi's 3% / 2.6%).
+- **Quotes exact** (`F.BENGEN_Q`, `F.SAFE_QUOTE`, `F.HOW_QUOTE`) on typeset RECREATION pages, or paraphrased in the voice.
+  Bengen's rule quote may drop only "[Figure 1(B)]" (as "...").
+- **No fear-mongering**: never "you can never retire" or "4% is dead"; US estimates moved 3.3%-4.1% in six reports and the
+  latest is above 4%; India: "plan for higher inflation and a long tail; a lower start or more flexibility buys safety".
+  No red, no sirens.
+- **India's "longer retirement" is NOT true on averages** (life at 60: India 18.8 vs US 23.3 years, WHO 2023): use the
+  long tail (about 26 in 100 Indians who reach 60 live past 85, SRS 2016-20; a couple 45 in 100, independent lives
+  ASSUMED and labelled).
+- Don't cherry-pick inflation (one recent month only with its date, if at all). Honest limits on screen (past US data;
+  future unknown; taxes, fees and health costs vary: 1% fees cut Morningstar's 3.9% to 3.4%). No politics. No photo of
+  Bengen or the Trinity authors (none free).
+
+## Honesty rules (screen)
+
+- **Facts land at once**: a figure is static from its station's arrival (laid out pale on a card / a ghost) and lit on its
+  word, or lands with `ctx.Land` (no roll). Sand levels, pours and glass runs MOVE, but no typed number ever passes
+  through a wrong value; a year is never shown next to the wrong figure.
+- **Rule 5 (show a phrase one way)**: never type 3+ consecutive words the narrator says in that line (`rule437.py`).
+  Accepted exceptions (chapter 1): the frame-0 title question HOW MUCH DO YOU NEED / TO RETIRE? (line 1 says it: the
+  hook), and the RECREATION pages' exact quotes (1D line 16, 1E line 21).
+- **Chronology lint** (make_beats reads any 4-digit 1000-2099 number in `text` as a year): take 1 (exempt) 1994, 1926,
+  1966, 1998; take 4: 2021, 2026; every other take has NO year in `text` (their dates are on screen only). Never put a
+  year in `text` (the voice is frozen anyway).
+- Every honesty label: `F.RECREATION`, `F.ILLUSTRATION`, `F.COMPUTED`, `F.NOT_ADVICE`, `F.PAST_RESULTS`, `F.DISCLAIMER`,
+  `F.SEPARATE`.
+
+## The look (details in LAYOUT.md)
+
+**THE HOURGLASS SHELVES.** One tall wall of honey-oak shelving seen STRAIGHT ON in late-afternoon window light: six long
+shelves (one per chapter; rows go DOWN; odd rows run right, even rows left), bottle-green painted plank backs, oak
+uprights, a brass label rail on every shelf edge (station codes on brass plaques), a library ladder at each row's end
+(the turn slides down beside it), small props (old books, a brass scoop, a linen sand bag) beside the uprights, warm
+window-light patches drifting slowly left (the afternoon passing). **THE UNIT: ONE GLASS = ONE YEAR OF SPENDING** (₹6
+lakh / ₹50,000 a month, or a separate US $40,000): hourglasses; gold sand in the TOP bulb = money still in the pot, sand
+run down = spent (pale beige). Measuring tubes carry continuous levels; lying hourglasses in cradles are open questions;
+cream cards in brass holders for labels and sources; cream sign-writing on the green for headings; typeset RECREATION
+pages for quotes. ONE accent **SAND GOLD**. Type: Mukta (cond / condb), Fraunces soft (fig), Libre Caslon Text (serif).
+New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 106 used jars and taps, 177 a stepwell).
+
+## Done (stage 1, 30 Dec 2026)
+
+- `facts.py`: a header (the care rules, the layout of the file), the research file's docstring VERBATIM (every source tag
+  [BENGEN-1994] [TRINITY-1998] [TRINITY-1999] [TRINITY-2011] [AAII-2008] [PFAU-2015] [PFAU-2010] [MONEY-2025]
+  [MSTAR-2021..2026] [BLOOMBERG-2026] [THINKADVISOR-2026] [WB-CPI] [FRED-CPI] [PIB-CPI-2025] [MOSPI-CPI-NOV2026] [RBI-FIT]
+  [SRS-2016-20] [WHO-GHE] [BT-SWR-2025] [SARAOGI-2022] [RAJU-SARAOGI-2024] [BT-EPS-2025] [PLFS-2024] [COMMONS]), then
+  **lines 197-754 of the research file copied VERBATIM between the ==== markers: THE MODEL BLOCK** (BENGEN*, TRINITY*,
+  MSTAR*, CPI_*, SRS, WHO_E60, INDIA_SWR_*, EPS95, LEVERS, the worked examples and functions, every derived value,
+  TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS; checked equal
+  line by line by `assemble_facts37.py`). Below it the stage-1 **FILM BLOCK** (all asserted): formatters `grp()` / `inr()`
+  / `usd()` / `lakh_s()` / `crore_s()`; dated source labels (`SRC_*`); honesty labels; THE UNIT (`UNIT_S`, `UNIT_IN`,
+  `UNIT_US`, `GLASSES_A` 25, `GLASSES_B` 33⅓, `GLASSES_B_TOP` 28.6, `GLASSES_GAP` 8⅓); every on-screen string of chapter 1
+  (`HOOK_Q`, `ROW_A_*`, `ROW_B_*`, `GAP_*`, `LOOPS`, `PAPER_*`, `TEST_*`, `RULE_*` (₹6.00 / 6.36 / 6.74 lakh), `HOW_QUOTE`,
+  `RES_*` (40 / 10 / 33, 1966, 4¼%: 28), `SAFE_QUOTE`, `TRIN_*` (the 5 x 5 table, 95%), `NEXT_II`); the voice's figures for
+  chapters II-VI asserted now (`MULT_S`, `ZERO_REAL_YEARS`, `REAL_NEEDED_S` +1.3%, `REAL_3_S` −0.7%, `US_1PT` 28.5 /
+  `US_2PT` 33.6; `SEQ_*` (year 23, ≈ $1.8 MILLION, nearly 70%, about 4%, more than 25%); `MSTAR_RATES`, `MSTAR_GLASSES`,
+  `FEES_S`, `H35_S`, `BENGEN_NOW` 4.7, `PFAU_S` 4 of 17; `INFL_IN_S` 6.1% / `INFL_US_S` 2.6%, `BILL_IN_Y30_S` ≈ ₹2.7 LAKH /
+  MONTH, `BILL_US_Y30_S` ≈ $94,000, `WORKED_4` (29, 88), `WORKED_3` (3.2, 56), `SWR_X_S` ≈ 29–33×, `E60_S` 18.3, `TAIL_S` 26,
+  `COUPLE_S` 45, `EPS_SHARE_S` 60; `CUT_S` (5, 20), `FLEX_MAX_S` 5.7, `OTHER_INCOME_S`, `LESSONS` / `LIMITS` (drafts: stage 4
+  re-words any that repeat 3+ spoken words)); `CHAPTERS` (the J plates), `PAYOFF` (the U plates: drafts; a later stage
+  may override one with `PAYOFF_OVERRIDE` in its own block), `LEGEND`. `python3 films/L037_retirement_number/facts.py`
+  re-runs every assert. (The FILM BLOCK's source is `tools/long_film/L037/facts/film_block.py`; later stages add their
+  blocks directly at the END of facts.py, above the "later stages" line, and never re-run the assembler.)
+- `script.json`: 110 lines in 6 takes, `text` / `spoken` / `hero` / `typed` / `gap_after`, and 14 `fact_notes` (no new
+  research, care, a source note per line group with tag, date and URL, the arithmetic, chronology, rule 5, the
+  pronunciation test). Lint: **0 warnings**; `beats.md` timed (7:31.6). Written by `make_script37.py` (text / spoken /
+  gap; do NOT re-run), hero / typed by `heroes37.py` (lines 1-25 = what chapter 1 builds, 26-110 = stage 1's PLAN marked
+  "PLAN": refine them with your own heroes37_sN.py), fact_notes by `notes37.py`.
+  **Story** (time only moves forward after the hook in chapter I; II-VI are an explainer whose years only go forward in
+  `text`): THE HOOK (1-10: how much money do you need to retire?; count it in years of spending, ₹50,000 a month = ₹6
+  lakh a year; the famous answer 25 years' worth = ₹1.5 crore ($40,000 a year -> $1 million, a separate US example);
+  studies of India as much as 33 years' worth = ₹2 crore; the gap ₹50 lakh; **OPEN LOOP A** "built from one country's
+  history: which years almost broke it?" (-> III); **B** "one researcher's number for India is lower than 4%: why?"
+  (-> V); **C** "three things matter more than the number" (-> VI)) · I WHERE 4% CAME FROM (11-25: Bengen's paper, Oct 1994;
+  51 start years from 1926, half stocks / half Treasury notes, real US returns and inflation; year one 4% of the starting
+  pot, then last year's amount plus inflation, not 4% of what's left; never under 33 years; worst start 1966; 4¼% could
+  run out in 28; 3% "absolutely safe, to the extent history is a guide"; Trinity, 1998: 95% of past 30-year periods with
+  half in stocks; a count of the past, not a promise; "so where does 25 come from?") · II THE 25× SHORTCUT (26-40: 1 ÷ 4% =
+  25; 29× at 3.5%, 33× at 3%; the hidden assumption: returns = inflation -> exactly 25 years, not 30; needs +1.3% a year
+  above inflation; $ twin 28.5 / 33.5 years; the rule spends capital; 3% lasts 30 even slightly below inflation; markets
+  aren't steady) · III THE ORDER OF RETURNS (41-58: two retirees, $1M, $40,000 + 3%, the same 30 returns in opposite order:
+  empty in year 23 vs ≈ $1.8M; early losses hurt most; Bengen's "logical fallacy"; Morningstar: nearly 70% of failures had
+  lost money by year 5, after five good years only about 4%; the worst start year: prices +25% in five years, yet 33 years;
+  pays A) · IV WHAT RESEARCHERS SAY NOW (59-71: Morningstar 3.3 / 3.8 / 4.0 / 3.7 / 3.9, Dec 2026 4.1% a record; yields up ->
+  up, valuations high -> down; 30 years, 9 in 10, 40% stocks, no taxes or fees, 1% fees 3.9 -> 3.4; 35 years 3.5%; Bengen now
+  4.7%; 4 of 17 countries) · V INDIA (72-86: 6.1% vs 2.6%; ₹50,000 -> ≈ ₹2.7 lakh a month by year 30, $40,000 -> ≈ $94,000;
+  ₹1.5 crore at 4% runs out in year 29 / age 88, ₹2 crore at 3% holds ≈ ₹3.2 crore at 90 (≈ ₹56 lakh today); Saraogi: nearly
+  a third ran out early; Raju & Saraogi 3-3.5% = 29-33×; 18 more years on average but one in four past 85, a couple close to
+  a coin flip; EPS-95: more than half under ₹1,500 a month; pays B) · VI THE LEVERS AND THE LESSON (87-107: flexibility
+  (Bengen's 5% cut -> 20% more; Morningstar up to 5.7%; the trade-off; spending is what a retiree controls), other income
+  (₹1 lakh a year = ₹25 lakh less pot; $10,000 = $250,000), guaranteed income (pension, annuity; Social Security's yearly
+  raise); know your spending; 25× is a starting estimate; check the assumptions; in India higher inflation and a long life:
+  a lower start or more flexibility; start early; review yearly; the limits; "a rule of thumb, not advice for anyone"; pays
+  C) · FINALE (108-110: "Twenty-five years of spending, or thirty-three. The difference is inflation, time and
+  flexibility. And it all starts from one figure: what you spend in a year."). Cut from the researcher's STORY: the Trinity
+  2011 update, Bengen's 6% odds and 1929 portfolio fall, the 10-year yield figures in the voice (screen only, stage 3),
+  the 40-year horizon, actual-spending 4.8-5%, historical 4.4 / 4.7%, the long-term-care shock, the Nov 2026 CPI months,
+  the RBI / Fed targets (screen only if wanted), Bengen's 2006 4.15 -> 4.58.
+- **Voice: Chatterbox** (see "The voice": built, checked, line 31 re-voiced, FROZEN).
+- `meta.json`: title (49 characters), `title_alternates`, description **2,355 bytes before photo credits and chapters**
+  (summary with search phrases; notes: how the rule works, illustrations with their assumptions and the separate $ / ₹
+  households, every computed figure, dated research and the year-ahead report names, RECREATION pages; short sources
+  with dates; no product named; taxes / fees / health costs vary; `F.DISCLAIMER` verbatim: "For education only. Not
+  financial advice. Past results don't guarantee future returns."; 5 hashtags); as `pipeline/upload.py` `build_body`
+  builds it with 0 photos and the 19 chapters: **3,308 bytes** (limit 5,000). Tags (16), localizations es / pt / hi /
+  id / de / fr (titles 48-59 characters; Hindi in Devanagari with 4% rule / Bengen / Trinity study / Morningstar in Latin
+  script), `sources` (10, with URLs), `disclaimer`, `care`, `photos` (none), a thumbnail block (the real thumbnail is the
+  hook frame: `thumb_t` 1.6 s, before the honesty line appears at E(1) + 0.3 = 2.16 s; stage 4 decides on the render and
+  LOOKS at the png), `pillar` **money_math**, `currency`, `airs`, YouTube chapters as `{"title", "line"}` (19, the first at
+  line 1, the shortest 11 s), `end_screen` {start 435.561, end 451.561, after line 107}, `lead` 0.4, `tail` 6.586 (set by
+  `set_tail37.py`). Generator: `make_meta37.py` (re-run after any timing change: it measures the description).
+- `photos.json` + `assets/`: **no photos** (the world is drawn; none of the research file's leads earns a place); 7
+  recreations listed (R0 the world, R1 the unit, R2 the title page, R3 / R4 Bengen's two sentences, R5 the sorted 51 results,
+  R6 the Trinity grid). `credits.md` is a draft. Later stages may add 0-4 credited photos only if one truly serves a station.
+- `LAYOUT.md`: the world, the accent, the unit, the type, the geometry, the stations per chapter (a plan for II-VI with the
+  open loops, the callbacks), the turns, the finale and the end screen.
+- `scene.py` (the scaffold: the look, the board (`items.ShelfBoard`), the window light, the caption mask (`BoardBand`,
+  top 0.80), the honesty line (`items.Disclaimer`), the U-plate payoffs (`PayoffPlate` + `Flash`; `F.PAYOFF_OVERRIDE`
+  honoured), the J numerals (`NumeralLit`), the turns (down beside the ladder at zoom 0.50), placeholders, the placeholder
+  finale with the end-screen composition), `items.py` (this film's items; the docstring lists them), `probe_ch.py`
+  (contact sheet per chapter; `L037_PROJECT=<dir>` probes a scratch copy), `fonts/` (LICENSES.txt), `credits.md` (draft).
+- **Chapter 1 complete**: `chapters/ch01.py`, lines 1-25. See below.
+
+### What chapter 1 contains (`chapters/ch01.py`, shelf 1, running RIGHT, stations 1A..1F at x = 0 ... 27,000)
+
+- **A (lines 1-6), frame 0** (zoom 0.872 easing to 0.884): HOW MUCH DO YOU NEED / TO RETIRE? (Fraunces 155, the second line
+  gold); ILLUSTRATION · $ AND ₹ ARE SEPARATE EXAMPLES; the unit card ONE GLASS = ONE YEAR OF SPENDING (title lit from frame
+  0; ₹50,000 / MONTH = ₹6 LAKH / YEAR and OR A US EXAMPLE: $40,000 / YEAR lit on "fifty"); TRUE SCALE, one glass size: row A
+  on an oak ledge = 25 hourglasses (THE 4% RULE · 25× · ₹1.5 CRORE, pinged on "twenty" / "point", the row glows), row B on
+  the shelf = 33⅓ hourglasses (the last a third full; INDIA STUDIES: 3% · 33⅓× · ₹2 CRORE, pinged, the row glows); · $1,000,000
+  lands on "million"; on "Studies" the note RAJU & SARAOGI · 2024 / WORKING PAPER: 3–3.5% / TICK: 3.5% = 28.6× and a tick on
+  row B at 28.6 glasses; on "gap" 8⅓ GHOST glasses appear at row A's end with a gold bracket, THE GAP, and ₹50 LAKH lands on
+  "fifty". Everything but the lit things is on screen at t = 0 (the honesty line arrives at 2.16 s).
+- **B (lines 7-10)** THREE OPEN QUESTIONS · TESTED ON US HISTORY (the second lit on "history"): three hourglasses LYING ON
+  THEIR SIDES in oak cradles (`items.LyingGlass`, sand resting along both bulbs), brass discs A B C; three cream cards
+  QUESTION A / B / C laid out pale on arrival, each lit on its word with its question (A "broke": WHICH START YEARS / NEARLY
+  FAILED? / ANSWERED IN III; B "lower": WHY DOES ONE INDIAN / STUDY LAND BELOW 4%? / ANSWERED IN V; C "matter": THREE LEVERS
+  THAT COUNT / FOR MORE THAN 25× OR 33× / ANSWERED IN VI). **Stages 2-4 answer them by standing up a NEW
+  `LyingGlass(x, y + SHELF_Y, 460, 1000, t_in, "A", lit_t=..., stand_t=...)` at 3F / 5C / 6A (it turns upright, glows and
+  its gold sand starts to run) and ringing it; 1B's glasses stay lying (`ctx.loops`).**
+- **C (lines 11-14)** pushed in (zoom 1.28) on the RECREATION title page (OCTOBER 1994 / Journal of Financial Planning /
+  Determining Withdrawal Rates Using Historical Data / WILLIAM P. BENGEN; RECREATION · AS PUBLISHED), the title
+  highlighted on "paper", the name on "Bengen"; the pull-back reveals HOW HE TESTED IT and the oak ruler; 51 lands on
+  "fifty-one" (START YEARS / ONE RETIREMENT EACH) while the ruler's 51 notches light from 1926 to 1976; the card HALF US
+  STOCKS · HALF US TREASURY NOTES / REBALANCED / DATA: IBBOTSON 1992 YEARBOOK (US) on "half".
+- **D (lines 15-17)** THE RULE, YEAR BY YEAR · ILLUSTRATION · 6% INFLATION ASSUMED (INDIA 2000–2024: 6.1%): the pot (a tube
+  graduated in 25 years of spending; THE POT · 25 YEARS OF SPENDING / ₹1.5 CRORE AT THE START); on "four" sand pours into
+  YEAR 1 (₹6.00 LAKH lands), on "last" into YEAR 2 (₹6.36 LAKH, +6% arrow), on "inflation" into YEAR 3 (₹6.74 LAKH); the three
+  measures share one scale; the pot's level drops by each withdrawal; Bengen's sentence on a RECREATION page, its first and
+  last lines highlighted on "After" and "plus"; on "Not" the card 4% OF WHAT'S LEFT / A DIFFERENT METHOD, struck through on
+  "whatever" (the one red pen line: a correction).
+- **E (lines 18-21)** AT 4%: HOW LONG THE MONEY LASTED · 51 START YEARS, SORTED BY RESULT (NOT BY YEAR): 51 tubes fill in a
+  wave on "result" (`items.TubeRow`, 22 px per year): 40 to the chart's 50-year top (40 REACHED THE CHART'S 50-YEAR TOP), 10
+  with a pale dashed 33-50 band (10 MORE: 33 TO 50 YEARS / (HEIGHTS NOT GIVEN) — honest: the text gives only the count at
+  the cap and the shortest), the shortest at 33 ("33" on "thirty"); the dashed 30-YEAR goal line (30 YRS / 50+); the
+  shortest ringed on "sixty": 1966 / THE SHORTEST · 33 YEARS; a pale dashed tube at 28 on "twenty": 4¼%: 28 YEARS / IF THE
+  PAST REPEATED; Bengen's "absolutely safe" sentence on a RECREATION slip (BENGEN · 1994 / RECREATION) highlighted on
+  "absolutely" / "guide".
+- **F (lines 22-25)** TRINITY UNIVERSITY / SHARE OF PAST 30-YEAR PERIODS THAT LASTED: an oak tray of 25 small tubes
+  (`items.PctGrid`, the 1999 update's Table 2: rows 100% STOCKS / 75 / 25 / 50 / 50 / 25 / 75 / 100% BONDS, columns 3-7%,
+  WITHDRAWAL: / STOCKS / BONDS) fills on line 22; on "four" the 4% column is framed gold and the rest dims; its values 98% /
+  100% / 95% / 74% / 19% appear on "survived"; on "ninety" the 50/50 cell is ringed and 95% lands (4% START · HALF STOCKS /
+  THE 1998 STUDY); the card COOLEY, HUBBARD & WALZ / AAII JOURNAL · FEB 1998 / GRID: THEIR 1999 UPDATE, / US DATA 1926–1997;
+  on "count" 43 PAST PERIODS COUNTED / NOT A FORECAST; on "come" NEXT: II · THE 25× SHORTCUT (top right) and the gold arrow
+  out RIGHT; the station sinks back (Veil 0.30) at E(25) + 0.1. Last key E(25) − 0.15.
+- Then scene.py's turn: the payoff is sign-written into U1 at E(25) + 0.30 (STOP I · WHERE 4% CAME FROM / BENGEN: NO PAST
+  START RAN OUT BEFORE 33 YEARS / A RULE FROM US HISTORY, the last line gold), held, the camera slides down beside the
+  ladder to J2 (II · THE 25× SHORTCUT · AND ITS HIDDEN ASSUMPTION), whose numeral is re-painted gold at L(26) − 0.30;
+  chapter 2 lands on 2A (a placeholder until stage 2).
+
+### Checked (stage 1; final code, final timing, words.json)
+
+- `out/contact_ch01.jpg` (frame 0 and a still per line at its landed moment); `out/strips_ch01.jpg` (every move: 1A->1B,
+  1B->1C, the 1C push-in pull-back, 1C->1D, 1D->1E, 1E->1F (6 frames each) and 1F->U1->J2->2A (8 frames): no empty frame —
+  uprights, props and shelves pass by; the turn shows the payoff written, the ladder, J2); 1080p stills looked at full size
+  (`scratchpad/L037/f_21.9.jpg`, the hook at its gap moment; `s_1a.jpg` 1B); the 720p draft with the voice
+  **`out/draft_ch01.mp4`** (0-104.5 s, 3 workers, about 280 s) and frames pulled from it at the hit words
+  (`out/draft_ch01_frames.jpg`).
+- `checks37.py films/L037_retirement_number 0 100.8 0.25`: **0 findings** (no text closer than 5 % to a side or 7 % to the
+  top in a hold, nothing readable under the 74 % line, no text under 20 px caps at 1080p, no overlaps). `make_beats.py`:
+  0 warnings. `rule437.py films/L037_retirement_number 1 25`: only the accepted exceptions (line 1's title question; the
+  RECREATION quotes of line 21). `python3 films/L037_retirement_number/facts.py`: every assert passes.
+- Fixed after the passes: the first open-question objects (linen drapes over glasses) read as GRAVESTONES — replaced by
+  hourglasses lying in cradles; the honesty line (two lines, top right) collided with top-right content — now one line at
+  3.3-5.3 % and all content below 7 %; the hook question sat in the top margin (smaller, lower); the unit card's title was
+  unreadably pale at frame 0 (`Card(title_lit=True)`); 1B's cards were blank on arrival (now QUESTION A/B/C laid out pale);
+  1C's empty right half while the page was discussed (now a push-in on the page, the pull-back reveals the test); RecPage
+  headers / footers ran off their pages and were under 20 px (shorter, 72-76); 1D's three measure labels overlapped (wider
+  spacing, 88); camera centres that wandered ±400 pushed 5 %-edge type out (centres now within ±40 of each station, the
+  spotlight follows the hero instead); several notes under 20 px (re-worded into 2-3 short lines); rule 5: STUDIES OF
+  INDIA, WHICH YEARS ALMOST, WHAT MATTERS MORE, BUILT FROM ONE COUNTRY'S, YEAR 1: 4% OF THE STARTING POT, US RETURNS AND
+  INFLATION, THE WORST START re-worded; the ledge's brackets looked like pennants (now brass L-brackets).
+
+## Unsure (stage 1)
+
+- **The look**: THE HOURGLASS SHELVES is new for the channel. An hourglass stands for money here (a year of spending), not
+  for a life; the narration never says "hourglass" and nothing runs out "dramatically". The owner may want to look at frame
+  0 (`out/contact_ch01.jpg`), 1B and the turn.
+- **The honesty line fixed in the frame** (top right, whole film) is my reading of "on screen throughout the money
+  sections"; it is small (20 px caps) and leaves frame 0 clean. Stage 4 may end it earlier or restyle it.
+- **The hook's "Studies of India suggest as much as thirty-three"**: 33× is the far end of Raju & Saraogi's 3-3.5% (28.6-33.3×),
+  and the note on screen gives the range and the 3.5% tick.
+- **1E** shows Bengen's results SORTED (40 at the cap / 10 between / the shortest) because only the count at the cap and the
+  1966 height are in the text; the 10 are a pale band labelled HEIGHTS NOT GIVEN.
+- **1D** shows only withdrawals leaving the pot (no growth drawn in 1D; chapter II adds the growth).
+- **Photos: none.** The brief allowed 0-4; nothing in the leads (benches, an hourglass photo, coins, couples, price signs)
+  earned a place in a drawn world.
+- **Voice, accepted by sound** (see "The voice"): Bengen heard "Bengan / Bingen / Bangin" (51, 56, 89: the vowel; the
+  possessive "Bengen's" was avoided in the script after the name test), Saraogi "Sarogi / Saruhogi" (79), Rajan Raju "Raj on
+  Raju" (80), crore "core" (77), "Two:" heard "to" (93, a homophone). Stage 4 should listen once to lines 51, 80 and 89 in
+  the mix.
+- `pipeline/briefs/looks_used.txt` was NOT edited (pipeline is read-only): add "THE HOURGLASS SHELVES: an oak shelving wall
+  seen straight on in late window light, bottle-green plank backs, brass label rails, hourglasses of gold sand (1 glass = 1
+  year of spending), measuring tubes, a ladder turn (L037)" when the film ships.
+
+## The voice (Chatterbox; built, checked, FROZEN)
+
+- **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **6.586 s**
+  (`meta.json`; set by `set_tail37.py` so the end screen is exactly the last 16.0 s from L(108) − 0.4 = 435.561 s), one take
+  per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses), chapter pauses **2.8 s**
+  (`gap_after` of lines 25, 40, 58, 71, 86), line 107's `gap_after` **3.6 s** (the finale's lift-off), breathing gaps
+  0.3-1.0 s. Total **451.561 s (7:31.6)**.
+- How it was built (all logged): the pronunciation test first (`name_test37.py`, `scratchpad/L037/names.txt`, log
+  `scratchpad/L037/names/name_test.log`; small.en + medium.en, beam 5): Bengen, Trinity, Morningstar, lakh, crore, rupees,
+  annuity, sequence of returns, guardrails, Treasury notes, "E P S ninety-five", Rajan Raju heard right; Saraogi heard
+  "Sarahouhi / Saruhogi" (the sound is right: accepted); "Bengen's" heard "Bangan's", so the script uses no possessive.
+  Then `tools/film_build.sh films/L037_retirement_number voice` voiced all 110 lines in one run (05:09-05:49 UTC,
+  `audio/chatterbox.log`, build log `scratchpad/L037/voice_build.log`; split_takes flags only line 65 "And no taxes or
+  fees." — a short line, the cut is right). Then **medium.en, beam 5, on ALL 110 lines** (`audio/voice_check_medium.json`,
+  `scratchpad/L037/medium.log`).
+- **Fixed after the checks**: **31** "If the pot only keeps up with inflation" was heard "heats up" by BOTH models: re-voiced
+  alone with `REQUIRE=keeps` (`splice37.py 31`, attempt 0: small.en and medium.en both exact) and spliced into T02 (the first
+  T02 is in `scratchpad/L037/takes_v1/`); then `KEEP_TAKES=1 ... voice`, `set_tail37.py`, `KEEP_TAKES=1 ... voice`,
+  `word_times.py` (1,351 words); medium.en again on 29-33: all ≥ 0.96. Chapter 1's times are unchanged by the splice.
+- **Accepted** (the remaining differences): number formats (5, 28, 35, 64, 85: "Rs. 2 crore", "3.5%", "1. above",
+  "a 9 in 10 chance that money left" (medium only; small.en exact)), spellings / abbreviations (14, 59, 97, 101: "U.S."),
+  18 "As a result" (medium only; small.en "His result"), 27 "a pod of" (small only), 52 "Morningstar simulations" (the
+  possessive s), names (51 / 56 / 89 Bengen, 79 Saraogi, 80 Rajan), 77 crore -> "core" (as L034-L036 accepted), 93 "Two:" ->
+  "to".
+- **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice` (except
+  with `KEEP_TAKES=1`, which only re-splits the same takes):** every time in every chapter would move. (`hero` / `typed` may
+  be edited; then run only `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project
+  films/L037_retirement_number`.) md5 of the frozen files: `tools/long_film/L037/voice_hash.txt`; a copy of the frozen
+  script.json: `tools/long_film/L037/script_frozen.json`.
+- `audio/voice_check.json` (small.en, all 110, the re-voiced line merged) and `audio/voice_check_medium.json` (medium.en,
+  all 110, 29-33 re-checked and merged) are complete; `audio/words.json` is written. **Commit** `audio/takes/*.wav`,
+  `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and `fonts/` with the film
+  (the owner's job).
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Shelf, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I Where 4% came from | `chapters/ch01.py` | 1-25 | 0.40 | 100.79 | 100.4 s | 309 | shelf 1 (y 0), right | BUILT (stage 1) |
+| 2 II The 25× shortcut | `chapters/ch02.py` | 26-40 | 103.59 | 154.41 | 50.8 s | 166 | shelf 2 (y 3,000), left | placeholder (stage 2) |
+| 3 III The order of returns | `chapters/ch03.py` | 41-58 | 157.21 | 222.72 | 65.5 s | 208 | shelf 3 (y 6,000), right | placeholder (stage 2) |
+| 4 IV What researchers say now | `chapters/ch04.py` | 59-71 | 225.52 | 281.58 | 56.1 s | 176 | shelf 4 (y 9,000), left | placeholder (stage 3) |
+| 5 V India | `chapters/ch05.py` | 72-86 | 284.38 | 349.88 | 65.5 s | 220 | shelf 5 (y 12,000), right | placeholder (stage 3) |
+| 6 VI The levers and the lesson | `chapters/ch06.py` | 87-107 | 352.68 | 432.36 | 79.7 s | 246 | shelf 6 (y 15,000), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 108-110 | 435.96 | 444.98 | 9.0 s + 6.59 s tail (end 451.56) | 26 | U6, then the lift-off to the whole wall | placeholder (stage 4) |
+
+Total 451.561 s (7:31.6), 1351 spoken words, 110 lines; end screen 435.561-451.561.
+Word balance per stage: stage 1 (lines 1-25) 309 words / 100.4 s; stage 2 (26-58) 374 / 119.1 s; stage 3 (59-86) 396 / 124.4 s;
+stage 4 (87-110) 272 / 92.3 s + the sound, render and pipeline work.
+
+Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+
+## What stages 2-4 must know
+
+- **The voice is final** (see above). Timing: `ctx.L(i)` / `ctx.E(i)` / `ctx.W(i, word)` (words.json; a case-insensitive
+  SUBSTRING of the SPOKEN text: "twenty", "thirty", "Morningstar"). The turn lands on chapter n's J plate at L(first) − 0.45;
+  the chapter's first key is due at L(first) + 0.45 .. 0.55 on station A (even chapters: x = 27,000, travelling LEFT).
+- **Rows go DOWN** (y = (ch − 1) × 3000). Even chapters travel LEFT (station A at x = 27,000; arrows out point left).
+- **Things STAND ON THE SHELF at y + 800 (`ctx.SHELF_Y`), which sits on the 74 % line at the hold zoom**: nothing readable
+  below y + 780; content x ± 1830, y − 800 .. y + 780 (top 7 %); keep camera centres within about ± 40 of the station's x
+  (move the spotlight with `light=` instead), hold zoom 0.872-0.892; push in (to 1.2-1.3) only on a page or a detail.
+  A second level inside a bay: `items.OakLedge(x0, x1, y_top, t_in)` (1A's row A stands on one at y + 60).
+- **No station may arrive half-empty**: lay every station out on arrival (pale cards with a title, ghost glasses, empty tubes)
+  and light things on their words. **A label that carries a figure is never readable before its word** (`Card(...,
+  lit_t=)` subs, `Paint(..., lit_t=)`, `ctx.Land(...)`). No blank cards: a card shows a title (pale) from its arrival.
+- **One unit, one scale**: ONE GLASS = ONE YEAR OF SPENDING (`items.GlassRow`; say `F.UNIT_S` on every station that counts in
+  glasses; the same glass size for amounts compared side by side); tubes on one scale per comparison (`items.TubeRow`
+  22 px / year in 1E). **Gold = money still there / the key figure; spent sand is pale beige; nothing else is coloured.**
+- **Callbacks set up in ch1**: (a) **1B's lying glasses** (`ctx.loops`): answer A in 3F, B in 5C, C in 6A by standing up a
+  NEW `LyingGlass(..., stand_t=)` there and ringing it; (b) **1A's rows** (25 / 33⅓ glasses): 2A's three rows (25 / 28.6 /
+  33.3), 5C's 3-3.5% band, the finale's glow; (c) **1D's pot tube graduated in 25 years** -> 2B (the 25 glasses run out at
+  returns = inflation) and 5B's drawdown; (d) **1E's TubeRow** scale -> 2C (28.5 / 33.6 years), 5B (ages); (e) **1F's
+  PctGrid** style -> 4F (17 countries, 4 lit), 5D (100 markers: never people drawn as individuals); (f) **RecPage** for 3D
+  (`F.BENGEN_Q["fallacy"]`) and 6A (`F.BENGEN_Q["spending"]`).
+- **CARE** (top of this file) for II (steady-return arithmetic = ILLUSTRATION), III (ILLUSTRATION · NOT REAL DATA; Morningstar
+  dated 3 Dec 2025), IV (each estimate with its publication month; 4.1% via Bloomberg; never start the axis at 3%; Pfau: India
+  not in the sample), V (the illustration rates are assumptions; one recent month only, dated; the long tail, not "longer
+  retirements"; EPS-95 dated; no red), VI (no product, insurer or rate for annuities; lessons general; NOT_ADVICE and
+  PAST_RESULTS also in the world on 6F).
+- **Sizes** that read (world px at the hold zoom; one world px ≈ 0.44 px at 1080p): heads 112; hero figures 150-340 (fig);
+  labels 84-110; notes 80 (the floor: Mukta caps 0.63); RecPage text ≥ 64 (serif caps 0.76) with headers / footers ≥ 72;
+  card subs ≥ 80 (a card shrinks a long line to fit: make it wider or split the line; `checks37.py` flags under 20 px).
+- **Photos**: none planned. If one is added: `engine.Print(..., pin=False, sfx=False)` standing on the shelf or on an
+  `OakLedge`, a cream caption card with the credit, a .json credit file via `tools/film_photo.py`, never a person.
+- **Sound** (stage 4): items cue their own sounds (`GlassRow` "tick" (fills) and "sand" (runs); `SandTube` "sand"; `Pour`
+  "sand"; `TubeRow` / `PctGrid` / `NotchRuler` "tick"; `Card` "pop"; `LyingGlass` "pop" lit / "slide" + "sand" on standing;
+  `Ping` "pop"; `Bracket` / `Rule(sfx=True)` "pencil"; `RecPage` "pencil" per highlight; `PayoffPlate` / `Flash` "stamp";
+  `NumeralLit` "pop"). "sand" is a NEW cue kind (build_sfx.py may not know it: map it to a soft hiss / shaker or synthesise a
+  sand trickle). Good fits for this world: a quiet room tone (a clock far off is NOT wanted; birds outside a window, a
+  fan), sand trickling, glass set down on wood, a card sliding into a brass holder, a ladder creak at the turns, a pencil;
+  no cash-register ding, nothing that gloats or alarms.
+- **The end screen**: `meta.json` `end_screen` {start = L(108) − 0.4, end = start + 16.0}; the placeholder finale already
+  parks the whole wall 6-54 % across, above the captions (the right 40 % is the dark room beyond the shelving).
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
+chapter is a placeholder (the camera visits its six stations over a TO BUILD line), so the film always builds. Copy the
+shape of `chapters/ch01.py` (one block per station, A ... F, each ending with its camera keys (`hold()`)). `ctx.Land(...)`
+RETURNS a Num; wrap it in `add(...)`.
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) − 0.3, E(last) + 0.4]`. Items may appear up to 0.8 s
+   before `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there** (payoff sign-written
+   on the U plate at `E + 0.30`, held `E + 0.55 .. E + 1.10`, down beside the ladder to the next J plate, held
+   `L − 0.45 .. L − 0.10`, its numeral re-painted gold at `L − 0.30`). First key at `L(first) + 0.45 .. 0.55`, last key at
+   `E(last) − 0.15`. Chapter 6 ends on its last station at `E(107) − 0.15`; the finale owns everything after.
+2. **Own stations only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1830`,
+   `y − 800 .. y + 780` of a station centre. Do not draw on the J / U plates (scene.py owns them). End the chapter with a
+   gold `Arrow` out of station F in `ctx.along(n)` and a `Veil(ctx.board, ..., strength=0.30)`.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived
+   arithmetic is fine when `facts.py` asserts it: add the assert in a NEW block at the END of facts.py, above the "later
+   stages" line, never inside the verbatim MODEL BLOCK or stage 1's FILM BLOCK; scan for names already bound first).
+   **A fact lands at once** (`add(ctx.Land(...))`, a lit `Card`, a lit `Paint`, or static); never a rolling number.
+4. **Honesty labels and CARE rules** above. Recreations go in `photos.json` `recreations` (add R7, R8 ... for yours).
+5. **Show a phrase one way** (`rule437.py PROJECT first last`; `make_beats.py`).
+6. **One accent: SAND GOLD** (`SAND` fills; `SAND_LT` type on the green; `SAND_DEEP` type on cards / paper). `CREAM` type,
+   `CMUTE` notes, `GHOSTP` unlit sign-writing, `INK` / `MUTE` on cards. No other colour for meaning.
+7. **No station may arrive half-empty**; build stations from **glass-and-sand objects that move and change** (glasses that
+   run, tubes that fill or drain, pours, lying glasses that stand up); cards only for labels and sources.
+8. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New
+   reusable items go at the END of `items.py` (add a line to its docstring).
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`) |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once (returns the Num: add it) |
+| `ctx.st(ch, k)` | centre of station k (0..5) in visiting order; `ctx.ulabel(ch)` its U plate, `ctx.jlabel(ch)` its J plate, `ctx.along(ch)` the direction ((1, 0) odd, (-1, 0) even), `ctx.row_y(ch)`, `ctx.ladder_x(ch)` |
+| `ctx.frame(t, x, y, w=3600, h=1600, zoom=None, rot=0, strength=0.3, radius=None, light=None)` | camera + light key that frames a block (its centre at 42 % down); returns the zoom |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down |
+| `ctx.head(text, x, y, t, size=110)`, `ctx.note(text, x, y, t, size=84)` | station heading and source line (sign-writing) |
+| `ctx.loops` | 1B's three `LyingGlass`es (A, B, C): to answer one, draw a NEW `LyingGlass` at your station with `stand_t=` (and ring it) |
+| `ctx.SHELF_Y` | 800: the shelf's top surface relative to a station's y (things stand on it) |
+| `ctx.S`, `ctx.CREAM`, `ctx.CMUTE`, `ctx.INK`, `ctx.MUTE`, `ctx.SAND`, `ctx.SAND_DEEP`, `ctx.SAND_LT`, `ctx.GHOSTP`, `ctx.CARD`, `ctx.BRASS` | colours (more in items.py) |
+| `ctx.F` | `facts.py` |
+| `ctx.board`, `ctx.band`, `ctx.disclaimer`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.ShelfBoard`; `Veil(ctx.board, x0, y0, x1, y1, t, strength=)` sinks an old station back), the caption mask, the honesty line, the payoffs (`items.PayoffPlate`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(107) + 0.1`) |
+
+Items (items.py docstring): `ShelfBoard`, `WindowLight`, `plank_tex`, `oak_tex`, `linen_tex`, `draw_oak`, `draw_glass`,
+`GlassRow` (n fractional; ghosts until lit; `ghost_after` / `ghost_lit_t`; `runs` [(i, t, dur)]; `keys` to move; `glow_t`;
+`spent_from`; `dim_after`; `pos(i)`, `span()`), `draw_card`, `Card` (+ `title_lit`), `Paint`, `LitTxt`, `FracTxt` /
+`frac_text` (33⅓), `LyingGlass` (+ `stand_t`), `SandTube` (keys (t, level); `ticks`, `major`, `ghost`), `TubeRow` (styles
+full / range / short / alt; `x(i)`, `y_of(years)`), `NotchRuler`, `Pour`, `PctGrid` (+ `tray`, `hi_col`, `show_vals`,
+`dim_t`), `RecPage` (serif; `hi`, `hsize`, `lead`), `OakLedge`, `Disclaimer`; from L036: `Rule`, `Arrow`, `Bracket`,
+`Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`, `type_fade`.
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L037_retirement_number/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L037_retirement_number/probe_ch.py 2 --extra 120.5,130    # add in-between moments
+python3 films/L037_retirement_number/probe_ch.py 0 --times 101,102.5 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L037_retirement_number/probe_ch.py 7                      # the finale (lines 108-110 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L037_retirement_number --t0 T0 --t1 T1 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+python3 /tmp/claude-0/s/304593061043/scratchpad/L037/tools/checks37.py films/L037_retirement_number T0 T1 0.25   # layout checks
+python3 /tmp/claude-0/s/304593061043/scratchpad/L037/tools/rule437.py films/L037_retirement_number FIRST LAST   # rule 5
+python3 /tmp/claude-0/s/304593061043/scratchpad/L037/tools/strips.py films/L037_retirement_number OUT.jpg t0:t1:6 ...
+python3 /tmp/claude-0/s/304593061043/scratchpad/L037/tools/still37.py films/L037_retirement_number OUT.jpg t [x0,y0,x1,y1]
+```
+A probe sheet takes about 10 s; checks37 over a 100 s chapter about 1 min; the 720p draft of 104 s about 280 s on 3 workers.
+`L037_PROJECT=<dir>` makes probe_ch.py probe a scratch copy (`make_est37.py` builds one with symlinks to the film's code).
+
+## Helper scripts
+
+Scratch: `/tmp/claude-0/s/304593061043/scratchpad/L037/tools/`; durable copy with a README: `tools/long_film/L037/` (copy it
+back to the scratchpad if the scratchpad is gone: `tools/` -> `scratchpad/L037/tools`, `facts/` -> `scratchpad/L037/facts`,
+`script_voiced.json` -> `scratchpad/L037/script_voiced.json`). Stage 1 wrote: `make_script37.py` (text / spoken / gap: do NOT
+re-run), `heroes37.py` (hero / typed; asserts the voice fields against `script_voiced.json`), `notes37.py` (fact_notes),
+`assemble_facts37.py` (built facts.py: do NOT re-run once a later block exists), `make_meta37.py` (meta.json + the description
+measured as upload.py builds it), `set_tail37.py`, `chtable37.py`, `make_est37.py`, `name_test37.py` (+ `names.txt`),
+`checks37.py` + `checks_lib.py` (L037 cap heights), `rule437.py`, `splice37.py` (re-voice ONE line and splice it in; ALWAYS
+pass `REQUIRE=<word>`), `medium_check.py`, `sheet37.py`, `still37.py`, `strips.py`, `frames.py`; generic copies from L035 /
+L036: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`.
+
+## Known quirks and traps
+
+- Fonts: `cond` / `condb` / `label` Mukta (caps 0.63 em; ₹ ≈ − × · – ¼ present; NO ⅓ or →), `fig` / `head` Fraunces (caps 0.70;
+  ₹ present; NO ⅓ or →), `serif` / `serifb` Libre Caslon Text (caps 0.76; ⅓ ¼ → present; NO ₹: pages say "$" or "Rs."),
+  `hand` Caveat (₹, ⅓). Thirds: `items.FracTxt` / `frac_text` (the fraction in serif). Arrows: `items.Arrow`.
+- The 74 % line is the shelf's top surface at the hold zoom: things stand ON it, their labels go above.
+- `Card(x, y, ...)`: (x, y) is the card's LEFT-CENTRE; a card with `title=""` shows nothing before `lit_t` (avoid: give it a
+  title); `title_lit=True` keeps the title fully dark before the subs light.
+- `LyingGlass` draws the glass rotated by canvas transform; its resting sand is clipped in world space (skia-python's Path
+  has `transform()` but no `makeOffset` / `makeTransform`).
+- `Disclaimer` draws in device space (resetMatrix): it is not in the layout checks (on purpose, in the top margin).
+- A render worker re-loads scene.py, the chapters, items.py and facts.py for every chunk: never leave a half-written file in
+  the film folder while a render runs (work in a scratch copy).
+- make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year.
+- `nohup setsid CMD &` prints "Done" at once (setsid forks): check with `pgrep -fa`.
+- The window light is faint on purpose (`WindowLight(strength=0.10)`); it drifts 0.55 world px a second.
+
+## Remaining checklist
+
+- [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice
+      (built, checked with small.en and medium.en on all 110 lines, line 31 re-voiced, FROZEN), meta.json (description 2,355 /
+      3,308 bytes), photos.json (none) + credits.md (draft), LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py),
+      chapter 1 built, probed, checked, stripped, 720p draft with its frames sheet; helper scripts in `tools/long_film/L037/`.
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
+      `fonts/` with the film (the owner's job: this stage does not commit or push).
+- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 26-58): the 25× shortcut and its hidden assumption; the
+      two retirees; OPEN QUESTION A answered (3F: stand up a LyingGlass "A"); hero / typed of 26-58 (`heroes37_s2.py`, then
+      make_beats); contact sheets, strips, 720p drafts; checks37 0 findings; rule437.
+- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 59-86): Morningstar's dated estimates; India; OPEN QUESTION B (5C).
+- [ ] Stage 4: chapter VI (`ch06.py`, lines 87-107; OPEN QUESTION C (6A); the lessons and limits; NOT_ADVICE + PAST_RESULTS in the
+      world on 6F), the finale (`chapters/finale.py`, lines 108-110, the right 40 % empty from 435.561 s), continuity, sound
+      (a "sand" cue kind), the full render with captions, the thumbnail (`thumb_t`), `credits.md`, the pipeline files
+      (`tools/film_spec.py`).
+- [ ] The owner: listen once, commit, upload / schedule (Fri 29 Jan 2027, 23:30 IST = 2027-01-29T18:00:00Z); add THE
+      HOURGLASS SHELVES to `pipeline/briefs/looks_used.txt`.

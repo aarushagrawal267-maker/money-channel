@@ -1,0 +1,14 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "note": "No photos (stage 1 decision): the whole film is drawn on THE HOURGLASS SHELVES; a photo would break the one world and none of the research file's leads (benches, an hourglass, coins, couples, price signs) earns a place. Later stages may add 0-4 credited photos from assets/photos/ only if one truly serves a station (each with its .json credit via tools/film_photo.py), never an identifiable private person, never a product, bank or insurer.",
+ "recreations": [
+  {"id": "R0", "what": "THE HOURGLASS SHELVES: one wall of honey-oak shelving seen straight on, bottle-green painted plank backs, brass label rails, uprights, ladders, small props (old books with no titles, a brass scoop, a linen sand bag), the chapter frames (J) and payoff frames (U), the legend card, window light: a stylised world drawn in code, no real place", "where": "the whole film"},
+  {"id": "R1", "what": "THE UNIT: hourglasses (one glass = one year of spending) and graduated measuring tubes of gold sand: drawn objects standing for amounts on one scale; every amount labelled, ₹ and $ examples are ILLUSTRATIONS (separate example households)", "where": "the whole film"},
+  {"id": "R2", "what": "1C: a typeset title page standing for W. P. Bengen's paper (Journal of Financial Planning, October 1994): only the real title 'Determining Withdrawal Rates Using Historical Data', the author's name and the journal / date; grey rows for the rest; labelled RECREATION; no journal logo or page scan", "where": "chapter 1, station 1C (lines 11-14)"},
+  {"id": "R3", "what": "1D: a typeset page with Bengen's own sentence, exact: 'After the first year, the withdrawal rate is no longer used for computing the amount withdrawn; that will be computed instead from last year's withdrawal, plus an inflation factor.' (Oct 1994); labelled RECREATION", "where": "chapter 1, station 1D (lines 15-17)"},
+  {"id": "R4", "what": "1E: a typeset slip with Bengen's words, exact: 'an \"absolutely safe\" (to the extent history is a guide) initial withdrawal level is 3 percent' (Oct 1994); labelled RECREATION", "where": "chapter 1, station 1E (line 21)"},
+  {"id": "R5", "what": "1E: 51 tubes standing for Bengen's 51 start years at 4%, SORTED BY RESULT (not by year): 40 at the chart's 50-year top and the shortest at 33 years (1966) are from his text; the other 10 are drawn as a pale band between 33 and 50 (their exact heights are not in the text) and say so on screen", "where": "chapter 1, station 1E (lines 18-21)"},
+  {"id": "R6", "what": "1F: a rack of 25 tubes filled to the shares in Cooley, Hubbard & Walz's 1999 table (inflation-adjusted monthly withdrawals, 1926-1997, 43 periods of 30 years); the 1998 study's 95% for 50/50 at 4% shown beside it, dated", "where": "chapter 1, station 1F (lines 22-25)"}
+ ]
+}

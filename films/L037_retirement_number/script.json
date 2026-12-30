@@ -1,0 +1,931 @@
+{
+ "title": "How Much Money Do You Need to Retire?",
+ "takes": [
+  {
+   "take": "T01_where_four_percent_came_from",
+   "lines": [
+    {
+     "id": 1,
+     "text": "How much money do you need to retire?",
+     "spoken": "How much money do you need to retire?",
+     "hero": "1A, frame 0: the title question sign-written big; two rows of hourglasses on one scale (25 on a ledge, 33⅓ on the shelf)",
+     "typed": "HOW MUCH DO YOU NEED / TO RETIRE? · THE 4% RULE · 25× · ₹1.5 CRORE · INDIA STUDIES: 3% · 33⅓× · ₹2 CRORE · ILLUSTRATION · $ AND ₹ ARE SEPARATE EXAMPLES",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "Count it in years of spending. Take a household that spends ₹50,000 a month: ₹6 lakh a year.",
+     "spoken": "Count it in years of spending. Take a household that spends fifty thousand rupees a month: six lakh rupees a year.",
+     "hero": "1A: the unit card's lines lit on 'fifty' (one glass = one year of spending)",
+     "typed": "ONE GLASS = ONE YEAR OF SPENDING · ₹50,000 / MONTH = ₹6 LAKH / YEAR · OR A US EXAMPLE: $40,000 / YEAR",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "The famous answer is twenty-five years' worth: ₹1.5 crore.",
+     "spoken": "The famous answer is twenty-five years' worth: one point five crore rupees.",
+     "hero": "1A: row A glows; 25× and ₹1.5 CRORE pinged on 'twenty' and 'point'",
+     "typed": "(1A holds)",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "For $40,000 a year, that's $1 million.",
+     "spoken": "For forty thousand dollars a year, that is one million dollars.",
+     "hero": "1A: $1,000,000 lands beside ₹1.5 CRORE on 'million'",
+     "typed": "· $1,000,000",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "Studies of India suggest as much as thirty-three years' worth: ₹2 crore.",
+     "spoken": "Studies of India suggest as much as thirty-three years' worth: two crore rupees.",
+     "hero": "1A: row B glows; 33⅓× and ₹2 CRORE pinged; the study's note and the 3.5% tick on 'Studies'",
+     "typed": "RAJU & SARAOGI · 2024 WORKING PAPER: · A SAFER RANGE OF 3–3.5% · TICK = 3.5% (28.6×)",
+     "gap_after": 0.35
+    },
+    {
+     "id": 6,
+     "text": "That gap is ₹50 lakh.",
+     "spoken": "That gap is fifty lakh rupees.",
+     "hero": "1A: 8⅓ ghost glasses at row A's end, a bracket over them, ₹50 LAKH on 'fifty'",
+     "typed": "THE GAP · ₹50 LAKH",
+     "gap_after": 0.7
+    },
+    {
+     "id": 7,
+     "text": "Which is right? It depends on things the famous rule quietly assumes.",
+     "spoken": "Which is right? It depends on things the famous rule quietly assumes.",
+     "hero": "1B: three hourglasses lying on their sides in oak cradles, brass discs A B C",
+     "typed": "THREE OPEN QUESTIONS · TESTED ON US HISTORY",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "It was built from one country's history. Which years almost broke it?",
+     "spoken": "It was built from one country's history. Which years almost broke it?",
+     "hero": "1B: glass A's disc lit and its question card on 'broke'",
+     "typed": "A · WHICH START YEARS / NEARLY FAILED? · ANSWERED IN III",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "One researcher's number for India is lower than 4%. Why?",
+     "spoken": "One researcher's number for India is lower than four percent. Why?",
+     "hero": "1B: glass B's disc lit and its card on 'lower'",
+     "typed": "B · WHY DOES ONE INDIAN / STUDY LAND BELOW 4%? · ANSWERED IN V",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "And three things matter more than the number itself.",
+     "spoken": "And three things matter more than the number itself.",
+     "hero": "1B: glass C's disc lit and its card on 'matter'",
+     "typed": "C · THREE LEVERS THAT COUNT / FOR MORE THAN 25× OR 33× · ANSWERED IN VI",
+     "gap_after": 1.0
+    },
+    {
+     "id": 11,
+     "text": "The famous number goes back to one paper, published in October 1994.",
+     "spoken": "The famous number goes back to one paper, published in October nineteen ninety-four.",
+     "hero": "1C, pushed in: the RECREATION title page of the paper, its title highlighted on 'paper'",
+     "typed": "J. OF FINANCIAL PLANNING · OCT 1994 · (page: Determining Withdrawal Rates Using Historical Data) · RECREATION · TITLE AND AUTHOR AS PUBLISHED",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "Its author, William Bengen, was a financial planner in the United States.",
+     "spoken": "Its author, William Bengen, was a financial planner in the United States.",
+     "hero": "1C: the author's name on the page highlighted on 'Bengen'",
+     "typed": "(page: WILLIAM P. BENGEN)",
+     "gap_after": 0.45
+    },
+    {
+     "id": 13,
+     "text": "He tested a retirement starting in every year from 1926: fifty-one start years in all.",
+     "spoken": "He tested a retirement starting in every year from nineteen twenty-six: fifty-one start years in all.",
+     "hero": "1C: 51 lands on 'fifty-one'; the oak ruler's 51 notches light from 1926 to 1976",
+     "typed": "HOW HE TESTED IT · 51 · START YEARS / ONE RETIREMENT EACH · 1926 · 1976",
+     "gap_after": 0.35
+    },
+    {
+     "id": 14,
+     "text": "Each used real US returns and inflation, with half in stocks and half in Treasury notes.",
+     "spoken": "Each used real US returns and inflation, with half in stocks and half in Treasury notes.",
+     "hero": "1C: the test card on 'half'",
+     "typed": "HALF US STOCKS · HALF US TREASURY NOTES · REBALANCED · DATA: IBBOTSON 1992 YEARBOOK (US)",
+     "gap_after": 0.55
+    },
+    {
+     "id": 15,
+     "text": "In year one, the retiree withdraws 4% of the starting pot.",
+     "spoken": "In year one, the retiree withdraws four percent of the starting pot.",
+     "hero": "1D: the pot (25 years of spending) pours YEAR 1 on 'four'",
+     "typed": "THE RULE, YEAR BY YEAR · ILLUSTRATION · 6% INFLATION ASSUMED (INDIA 2000–2024: 6.1%) · THE POT · 25 YEARS OF SPENDING · ₹1.5 CRORE AT THE START · YEAR 1 · ₹6.00 LAKH",
+     "gap_after": 0.4
+    },
+    {
+     "id": 16,
+     "text": "After that, the rate is set aside. Each year takes last year's amount, plus inflation.",
+     "spoken": "After that, the rate is set aside. Each year takes last year's amount, plus inflation.",
+     "hero": "1D: YEAR 2 (+6%) pours on 'last', YEAR 3 on 'inflation'; Bengen's sentence highlighted on its RECREATION page",
+     "typed": "YEAR 2 · ₹6.36 LAKH · YEAR 3 · ₹6.74 LAKH · +6% · W. BENGEN · OCTOBER 1994 · RECREATION · HIS SENTENCE, AS PUBLISHED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 17,
+     "text": "Not 4% of whatever is left.",
+     "spoken": "Not four percent of whatever is left.",
+     "hero": "1D: the card 4% OF WHAT'S LEFT struck through on 'whatever'",
+     "typed": "4% OF WHAT'S LEFT · A DIFFERENT METHOD",
+     "gap_after": 0.7
+    },
+    {
+     "id": 18,
+     "text": "His result: in no past case did the money run out in less than thirty-three years.",
+     "spoken": "His result: in no past case did the money run out in less than thirty-three years.",
+     "hero": "1E: 51 tubes fill, sorted by result: 40 to the 50-year top, 10 a pale 33-50 band, the shortest at 33",
+     "typed": "AT 4%: HOW LONG THE MONEY LASTED · 51 START YEARS, SORTED BY RESULT (NOT BY YEAR) · 40 REACHED THE CHART'S 50-YEAR TOP · 10 MORE: 33 TO 50 YEARS / (EXACT HEIGHTS NOT GIVEN) · 30 YRS · 50+ · 33",
+     "gap_after": 0.35
+    },
+    {
+     "id": 19,
+     "text": "The worst start year was 1966.",
+     "spoken": "The worst start year was nineteen sixty-six.",
+     "hero": "1E: the shortest tube ringed on 'sixty'",
+     "typed": "1966 · THE SHORTEST · 33 YEARS",
+     "gap_after": 0.55
+    },
+    {
+     "id": 20,
+     "text": "Start at four and a quarter percent instead, and it could run out in twenty-eight years.",
+     "spoken": "Start at four and a quarter percent instead, and it could run out in twenty-eight years.",
+     "hero": "1E: a pale dashed tube at 28 years on 'twenty'",
+     "typed": "4¼%: AS LITTLE AS 28 · YEARS, IF THE PAST REPEATED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 21,
+     "text": "Three percent, he wrote, was absolutely safe, to the extent history is a guide.",
+     "spoken": "Three percent, he wrote, was absolutely safe, to the extent history is a guide.",
+     "hero": "1E: Bengen's 'absolutely safe' sentence on a RECREATION slip, highlighted",
+     "typed": "W. BENGEN · OCT 1994 · RECREATION · HIS WORDS",
+     "gap_after": 0.7
+    },
+    {
+     "id": 22,
+     "text": "In 1998, three professors at Trinity University ran a similar test.",
+     "spoken": "In nineteen ninety-eight, three professors at Trinity University ran a similar test.",
+     "hero": "1F: a rack of 25 small tubes fills to the share of past 30-year periods that lasted (the 1999 update)",
+     "typed": "TRINITY UNIVERSITY · SHARE OF PAST 30-YEAR PERIODS THAT LASTED · WITHDRAWAL: 3% 4% 5% 6% 7% · STOCKS / BONDS · COOLEY, HUBBARD & WALZ · AAII JOURNAL · FEB 1998 · GRID: THEIR 1999 UPDATE (1926–1997)",
+     "gap_after": 0.35
+    },
+    {
+     "id": 23,
+     "text": "With half in stocks, a 4% start survived 95% of past thirty-year periods.",
+     "spoken": "With half in stocks, a four percent start survived ninety-five percent of past thirty-year periods.",
+     "hero": "1F: the 4% column lit on 'four'; 95% lands and the 50/50 cell is ringed on 'ninety'",
+     "typed": "98% 100% 95% 74% 19% · 95% · 4% START · HALF STOCKS · 1998 STUDY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 24,
+     "text": "That is a count of the past, not a 95% promise for the future.",
+     "spoken": "That is a count of the past, not a ninety-five percent promise for the future.",
+     "hero": "1F: the count-not-forecast line lit on 'count'",
+     "typed": "43 PAST PERIODS COUNTED · NOT A FORECAST",
+     "gap_after": 0.6
+    },
+    {
+     "id": 25,
+     "text": "So where does the famous twenty-five come from?",
+     "spoken": "So where does the famous twenty-five come from?",
+     "hero": "1F: NEXT and the gold arrow out right on 'come'; then the turn: U1, down the ladder to J2",
+     "typed": "NEXT: II · THE 25× SHORTCUT",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_25x_shortcut",
+   "lines": [
+    {
+     "id": 26,
+     "text": "Turn 4% upside down and you get twenty-five.",
+     "spoken": "Turn four percent upside down and you get twenty-five.",
+     "hero": "PLAN 2A: a 4% brass weight turned upside down becomes 25×; 1 ÷ 0.04 = 25 sign-written",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 27,
+     "text": "That's the shortcut: a pot of twenty-five times one year of spending.",
+     "spoken": "That's the shortcut: a pot of twenty-five times one year of spending.",
+     "hero": "PLAN 2A: a rack of 25 glasses: the shortcut",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 28,
+     "text": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
+     "spoken": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
+     "hero": "PLAN 2A: three rows on one scale: 25, 28.6 (3.5%) and 33.3 (3%) glasses",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 29,
+     "text": "But the shortcut hides an assumption.",
+     "spoken": "But the shortcut hides an assumption.",
+     "hero": "PLAN 2B: the hidden assumption: a card turned over",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 30,
+     "text": "Each year takes one twenty-fifth of the starting pot, in today's money.",
+     "spoken": "Each year takes one twenty-fifth of the starting pot, in today's money.",
+     "hero": "PLAN 2B: one glass of 25 runs down: 1/25 of the starting pot, in today's money",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 31,
+     "text": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
+     "spoken": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
+     "hero": "PLAN 2B: returns = inflation (ILLUSTRATION): the 25 glasses run out one a year",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 32,
+     "text": "Not thirty. Twenty-five.",
+     "spoken": "Not thirty. Twenty-five.",
+     "hero": "PLAN 2B: years 26-30 stand as five empty dashed slots",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 33,
+     "text": "Meanwhile, the money not yet spent keeps earning.",
+     "spoken": "Meanwhile, the money not yet spent keeps earning.",
+     "hero": "PLAN 2C: the pot keeps earning: sand added to the glasses not yet spent",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 34,
+     "text": "To last thirty years, the pot must beat inflation by about 1.3% every year.",
+     "spoken": "To last thirty years, the pot must beat inflation by about one point three percent, every year.",
+     "hero": "PLAN 2C: +1.3% A YEAR ABOVE INFLATION fills the five slots to 30 (steady-return arithmetic)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 35,
+     "text": "With steady returns one point above inflation, $1 million lasts about twenty-eight and a half years.",
+     "spoken": "With steady returns one point above inflation, a million dollars lasts about twenty-eight and a half years.",
+     "hero": "PLAN 2C: $ twin: 1 point above, about 28.5 years (tubes on one scale)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 36,
+     "text": "Two points above, about thirty-three and a half.",
+     "spoken": "Two points above, about thirty-three and a half.",
+     "hero": "PLAN 2C: 2 points above, about 33.6 years",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 37,
+     "text": "So the rule spends your capital, and counts on growth to stretch it.",
+     "spoken": "So the rule spends your capital, and counts on growth to stretch it.",
+     "hero": "PLAN 2D: the rule spends capital: glasses emptied, not just their growth",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 38,
+     "text": "At 3%, the pot lasts thirty years even if returns trail inflation slightly.",
+     "spoken": "At three percent, the pot lasts thirty years even if returns trail inflation slightly.",
+     "hero": "PLAN 2D: 3% (33⅓ glasses) lasts 30 years even at −0.7% real",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 39,
+     "text": "But real markets don't move steadily.",
+     "spoken": "But real markets do not move steadily.",
+     "hero": "PLAN 2E: a strip of uneven yearly return cards (no data, an illustration)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 40,
+     "text": "And the order of good and bad years can matter more than their average.",
+     "spoken": "And the order of good and bad years can matter more than their average.",
+     "hero": "PLAN 2F: NEXT: III · THE ORDER OF RETURNS; the arrow out LEFT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_the_order_of_returns",
+   "lines": [
+    {
+     "id": 41,
+     "text": "Meet two retirees with $1 million each.",
+     "spoken": "Meet two retirees with one million dollars each.",
+     "hero": "PLAN 3A: two retirees: two shelves of 25 glasses each ($1M of $40,000 years)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 42,
+     "text": "Each takes $40,000 in year one, then 3% more every year.",
+     "spoken": "Each takes forty thousand dollars in year one, then three percent more every year.",
+     "hero": "PLAN 3A: $40,000 + 3% a year (the glasses' sizes grow)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 43,
+     "text": "Both get the same thirty yearly returns, averaging 6%.",
+     "spoken": "Both get the same thirty yearly returns, averaging six percent.",
+     "hero": "PLAN 3A: the same 30 return cards, average 6%",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 44,
+     "text": "Only the order differs.",
+     "spoken": "Only the order differs.",
+     "hero": "PLAN 3A: the cards swapped end for end",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 45,
+     "text": "Retiree A gets the three bad years first: minus 20%, minus 10%, then minus 6%.",
+     "spoken": "Retiree A gets the three bad years first: minus twenty, minus ten, then minus six percent.",
+     "hero": "PLAN 3B: retiree A: −20%, −10%, −6% first",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 46,
+     "text": "Then twenty-seven years of plus 8%.",
+     "spoken": "Then twenty-seven years of plus eight percent.",
+     "hero": "PLAN 3B: then +8% × 27",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 47,
+     "text": "Retiree A's money runs out in year twenty-three.",
+     "spoken": "Retiree A's money runs out in year twenty-three.",
+     "hero": "PLAN 3B: A's glasses run out in year 23",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 48,
+     "text": "Retiree B gets the same bad years last, and ends with about $1.8 million.",
+     "spoken": "Retiree B gets the same bad years last, and ends with about one point eight million dollars.",
+     "hero": "PLAN 3C: retiree B ends with about $1.8M (≈ 46 glasses)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 49,
+     "text": "Same returns. Same average. Opposite order.",
+     "spoken": "Same returns. Same average. Opposite order.",
+     "hero": "PLAN 3C: same returns, same average, opposite order",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 50,
+     "text": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
+     "spoken": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
+     "hero": "PLAN 3D: selling while prices are down: glasses sold from a low level",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 51,
+     "text": "Bengen called planning on averages a logical fallacy.",
+     "spoken": "Bengen called planning on averages a logical fallacy.",
+     "hero": "PLAN 3D: Bengen's 'logical fallacy' sentence on a RECREATION page",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 52,
+     "text": "Morningstar's simulations show the same pattern.",
+     "spoken": "Morningstar's simulations show the same pattern.",
+     "hero": "PLAN 3E: Morningstar (Dec 2025) simulations: 1,000 tubes / failures",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 53,
+     "text": "Nearly 70% of its failed cases had lost money by the end of year five.",
+     "spoken": "Nearly seventy percent of its failed cases had lost money by the end of year five.",
+     "hero": "PLAN 3E: nearly 70% of failures had lost money by year 5",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 54,
+     "text": "After five good years, the chance of running out later was only about 4%.",
+     "spoken": "After five good years, the chance of running out later was only about four percent.",
+     "hero": "PLAN 3E: after five good years, only about a 4% chance",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 55,
+     "text": "Inflation can do the same damage early.",
+     "spoken": "Inflation can do the same damage early.",
+     "hero": "PLAN 3F: inflation early",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 56,
+     "text": "The worst start year that Bengen found saw prices rise more than 25% in its first five years.",
+     "spoken": "The worst start year that Bengen found saw prices rise more than twenty-five percent in its first five years.",
+     "hero": "PLAN 3F: the worst start year: prices up more than 25% in five years (Morningstar)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 57,
+     "text": "Even so, a 4% start from that year lasted thirty-three years in his test.",
+     "spoken": "Even so, a four percent start from that year lasted thirty-three years in his test.",
+     "hero": "PLAN 3F: even so, 4% from that year lasted 33 years (Bengen)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 58,
+     "text": "Those were the years that almost broke the rule. So what do researchers say today?",
+     "spoken": "Those were the years that almost broke the rule. So what do researchers say today?",
+     "hero": "PLAN 3F: lying glass A stood up (loop A answered); NEXT: IV",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_what_researchers_say_now",
+   "lines": [
+    {
+     "id": 59,
+     "text": "Since 2021, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
+     "spoken": "Since twenty twenty-one, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
+     "hero": "PLAN 4A: Morningstar's yearly estimate: six dated tubes",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 60,
+     "text": "Its estimates: 3.3%, then 3.8, 4.0, 3.7 and 3.9.",
+     "spoken": "Its estimates: three point three percent, then three point eight, four, three point seven and three point nine.",
+     "hero": "PLAN 4A: 3.3 / 3.8 / 4.0 / 3.7 / 3.9 land on their words",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "In December 2026: 4.1%, a record for its annual report.",
+     "spoken": "In December twenty twenty-six: four point one percent, a record for its annual report.",
+     "hero": "PLAN 4A: 4.1% (published 8 Dec 2026): a record",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 62,
+     "text": "Why does it move? When bond yields rise, the estimate tends to rise.",
+     "spoken": "Why does it move? When bond yields rise, the estimate tends to rise.",
+     "hero": "PLAN 4B: bond yields up (10-year 4.15% to 5.01% in 2026): the estimate rises",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 63,
+     "text": "When shares look expensive, it tends to fall.",
+     "spoken": "When shares look expensive, it tends to fall.",
+     "hero": "PLAN 4B: high share valuations: it falls",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 64,
+     "text": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about 40% in stocks.",
+     "spoken": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about forty percent in stocks.",
+     "hero": "PLAN 4C: what it assumes: 30 years, 90%, 40% stocks",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 65,
+     "text": "And no taxes or fees.",
+     "spoken": "And no taxes or fees.",
+     "hero": "PLAN 4C: no taxes or fees",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 66,
+     "text": "In its previous report, 1% a year in fees cut 3.9% to 3.4%.",
+     "spoken": "In its previous report, one percent a year in fees cut three point nine percent to three point four.",
+     "hero": "PLAN 4C: 1% fees: 3.9% to 3.4% (Dec 2025)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 67,
+     "text": "A longer retirement needs a lower start: for thirty-five years, 3.5%.",
+     "spoken": "A longer retirement needs a lower start: for thirty-five years, three point five percent.",
+     "hero": "PLAN 4D: 35 years: 3.5% (Dec 2025)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 68,
+     "text": "Bengen himself has since raised his figure to 4.7%, using more kinds of investments.",
+     "spoken": "Bengen himself has since raised his figure to four point seven percent, using more kinds of investments.",
+     "hero": "PLAN 4E: Bengen now: 4.7% (Money.com, Aug 2025)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 69,
+     "text": "But America had an unusually good century for investors.",
+     "spoken": "But America had an unusually good century for investors.",
+     "hero": "PLAN 4F: the US had a good century",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 70,
+     "text": "Across seventeen countries' histories, one study found 4% would have been safe in only four.",
+     "spoken": "Across seventeen countries' histories, one study found four percent would have been safe in only four.",
+     "hero": "PLAN 4F: 17 countries, 4 safe at 4% (Pfau, Dec 2010)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 71,
+     "text": "Now take the rule to India.",
+     "spoken": "Now take the rule to India.",
+     "hero": "PLAN 4F: NEXT: V · INDIA; the arrow out LEFT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_india",
+   "lines": [
+    {
+     "id": 72,
+     "text": "Over twenty-five recent years, prices in India rose about 6.1% a year.",
+     "spoken": "Over twenty-five recent years, prices in India rose about six point one percent a year.",
+     "hero": "PLAN 5A: two rows of 30 tubes: India's prices at 6.1% a year (World Bank, 2000-2024)",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 73,
+     "text": "In the US, about 2.6%.",
+     "spoken": "In the US, about two point six.",
+     "hero": "PLAN 5A: the US at 2.6%",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "At 6% a year, ₹50,000 a month becomes about ₹2.7 lakh a month by year thirty.",
+     "spoken": "At six percent a year, fifty thousand rupees a month becomes about two point seven lakh a month by year thirty.",
+     "hero": "PLAN 5A: ₹50,000 a month grows to ≈ ₹2.7 lakh by year 30 (ILLUSTRATION, 6%)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 75,
+     "text": "At 3%, $40,000 a year becomes about $94,000.",
+     "spoken": "At three percent, forty thousand dollars a year becomes about ninety-four thousand.",
+     "hero": "PLAN 5A: $40,000 a year to ≈ $94,000 (3%)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 76,
+     "text": "With steady 7% returns, ₹1.5 crore at 4% runs out in year twenty-nine, at age eighty-eight.",
+     "spoken": "With steady seven percent returns, one point five crore at four percent runs out in year twenty-nine, at age eighty-eight.",
+     "hero": "PLAN 5B: ₹1.5 crore at 4% drawn down year by year: empty in year 29, age 88 (ILLUSTRATION: steady 7%, 6%)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 77,
+     "text": "At 3%, ₹2 crore still holds about ₹3.2 crore at ninety: about ₹56 lakh in today's money.",
+     "spoken": "At three percent, two crore still holds about three point two crore at ninety: about fifty-six lakh in today's money.",
+     "hero": "PLAN 5B: ₹2 crore at 3%: ≈ ₹3.2 crore at 90 (≈ ₹56 lakh today)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 78,
+     "text": "That's why researchers test lower rates for India.",
+     "spoken": "That's why researchers test lower rates for India.",
+     "hero": "PLAN 5C: researchers test lower rates",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 79,
+     "text": "Ravi Saraogi found that 4% ran out early in nearly a third of his simulated cases.",
+     "spoken": "Ravi Saraogi found that four percent ran out early in nearly a third of his simulated cases.",
+     "hero": "PLAN 5C: Saraogi (2022, working paper): nearly a third ran out early",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 80,
+     "text": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
+     "spoken": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
+     "hero": "PLAN 5C: Raju & Saraogi (2024): 3-3.5%",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 81,
+     "text": "That's twenty-nine to thirty-three times a year of spending.",
+     "spoken": "That's twenty-nine to thirty-three times a year of spending.",
+     "hero": "PLAN 5C: ≈ 29-33×; lying glass B stood up (loop B answered)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 82,
+     "text": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
+     "spoken": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
+     "hero": "PLAN 5D: life at 60: 18.3 years (SRS 2016-20) - an average",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 83,
+     "text": "But an average is not a plan: about one in four live past eighty-five.",
+     "spoken": "But an average is not a plan: about one in four live past eighty-five.",
+     "hero": "PLAN 5D: 100 small markers: 26 past 85",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 84,
+     "text": "For a couple, it's close to a coin flip that at least one of them does.",
+     "spoken": "For a couple, it's close to a coin flip that at least one of them does.",
+     "hero": "PLAN 5D: a couple: 45 in 100 (independent lives assumed)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 85,
+     "text": "And under the EPS-95 pension scheme, more than half of pensioners got under ₹1,500 a month.",
+     "spoken": "And under the E P S ninety-five pension scheme, more than half of pensioners got under fifteen hundred rupees a month.",
+     "hero": "PLAN 5E: EPS-95: 60% under ₹1,500 a month (31 Mar 2025)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 86,
+     "text": "So is the only answer to save more?",
+     "spoken": "So is the only answer to save more?",
+     "hero": "PLAN 5F: NEXT: VI; the arrow out RIGHT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_the_levers_and_the_lesson",
+   "lines": [
+    {
+     "id": 87,
+     "text": "No. Three things matter more than the number itself.",
+     "spoken": "No. Three things matter more than the number itself.",
+     "hero": "PLAN 6A: three levers; lying glass C stood up (loop C answered)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 88,
+     "text": "One: flexibility.",
+     "spoken": "One: flexibility.",
+     "hero": "PLAN 6A: lever 1: flexibility",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 89,
+     "text": "Bengen also showed that a retiree who cut spending by just 5% early on had 20% more wealth twenty years later.",
+     "spoken": "Bengen also showed that a retiree who cut spending by just five percent early on had twenty percent more wealth twenty years later.",
+     "hero": "PLAN 6A: Bengen: a 5% cut, 20% more wealth twenty years on",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 90,
+     "text": "Morningstar found flexible spending methods allowed starting rates as high as 5.7%.",
+     "spoken": "Morningstar found flexible spending methods allowed starting rates as high as five point seven percent.",
+     "hero": "PLAN 6A: Morningstar (Dec 2025): flexible methods up to 5.7%",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 91,
+     "text": "The trade-off: spending that rises and falls with the markets.",
+     "spoken": "The trade-off: spending that rises and falls with the markets.",
+     "hero": "PLAN 6A: the trade-off: spending that moves",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 92,
+     "text": "And unlike markets, Bengen noted, spending is something a retiree controls.",
+     "spoken": "And unlike markets, Bengen noted, spending is something a retiree controls.",
+     "hero": "PLAN 6A: Bengen: spending is what the retiree controls (RECREATION)",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 93,
+     "text": "Two: other income.",
+     "spoken": "Two: other income.",
+     "hero": "PLAN 6B: lever 2: other income",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 94,
+     "text": "At 4%, every lakh a year from work, rent or a pension cuts the pot you need by ₹25 lakh.",
+     "spoken": "At four percent, every lakh rupees a year from work, rent or a pension cuts the pot you need by twenty-five lakh.",
+     "hero": "PLAN 6B: ₹1 lakh a year = ₹25 lakh less pot (at 4%, COMPUTED)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 95,
+     "text": "Every $10,000 a year cuts it by a quarter of a million.",
+     "spoken": "Every ten thousand dollars a year cuts it by a quarter of a million.",
+     "hero": "PLAN 6B: $10,000 a year = $250,000",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 96,
+     "text": "Three: income that is guaranteed, like a pension or an annuity.",
+     "spoken": "Three: income that is guaranteed, like a pension or an annuity.",
+     "hero": "PLAN 6C: lever 3: guaranteed income (concepts only)",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 97,
+     "text": "US Social Security even rises with prices every year.",
+     "spoken": "US Social Security even rises with prices every year.",
+     "hero": "PLAN 6C: Social Security's yearly cost-of-living raise",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 98,
+     "text": "Each of these lowers the number you need, or makes it safer.",
+     "spoken": "Each of these lowers the number you need, or makes it safer.",
+     "hero": "PLAN 6C: each lever lowers the number or makes it safer",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 99,
+     "text": "So what can you honestly take from all this?",
+     "spoken": "So what can you honestly take from all this?",
+     "hero": "PLAN 6D: what to take from it",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 100,
+     "text": "Know your yearly spending. The number is a multiple of it.",
+     "spoken": "Know your yearly spending. The number is a multiple of it.",
+     "hero": "PLAN 6D: lesson: know your yearly spending",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 101,
+     "text": "Treat twenty-five times as a starting estimate from US history, not a promise.",
+     "spoken": "Treat twenty-five times as a starting estimate from US history, not a promise.",
+     "hero": "PLAN 6D: lesson: 25× is a starting estimate",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 102,
+     "text": "Check what any estimate assumes: how many years, what inflation, what fees.",
+     "spoken": "Check what any estimate assumes: how many years, what inflation, what fees.",
+     "hero": "PLAN 6D: lesson: check the assumptions",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 103,
+     "text": "In India, plan for higher inflation and a long life: a lower start, or more flexibility.",
+     "spoken": "In India, plan for higher inflation and a long life: a lower start, or more flexibility.",
+     "hero": "PLAN 6D: lesson: India: higher inflation, a long tail",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 104,
+     "text": "Starting early makes every part of this easier.",
+     "spoken": "Starting early makes every part of this easier.",
+     "hero": "PLAN 6E: lesson: start early",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 105,
+     "text": "And look at it again every year.",
+     "spoken": "And look at it again every year.",
+     "hero": "PLAN 6E: lesson: review every year",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 106,
+     "text": "The limits: this is past data, the future is unknown, and taxes, fees and health costs vary.",
+     "spoken": "The limits: this is past data, the future is unknown, and taxes, fees and health costs vary.",
+     "hero": "PLAN 6E: the limits",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 107,
+     "text": "It's a rule of thumb to start from, not advice for anyone.",
+     "spoken": "It's a rule of thumb to start from, not advice for anyone.",
+     "hero": "PLAN 6F: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS",
+     "typed": "",
+     "gap_after": 3.6
+    },
+    {
+     "id": 108,
+     "text": "Twenty-five years of spending, or thirty-three.",
+     "spoken": "Twenty-five years of spending, or thirty-three.",
+     "hero": "PLAN finale: the lift-off to the whole wall; 1A's two rows glow",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 109,
+     "text": "The difference is inflation, time and flexibility.",
+     "spoken": "The difference is inflation, time and flexibility.",
+     "hero": "PLAN finale: the whole wall of shelves",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 110,
+     "text": "And it all starts from one figure: what you spend in a year.",
+     "spoken": "And it all starts from one figure: what you spend in a year.",
+     "hero": "PLAN finale: the whole wall (end screen: the right 40 % free)",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NO NEW RESEARCH: every figure, date and quote comes from pipeline/specs/L037_retirement_number_research.py and L037_retirement_number_sources.md (researched 30 Dec 2026); facts.py holds its MODEL BLOCK verbatim and asserts every rounding the narrator says (FILM BLOCK).",
+  "CARE (research file): no advice for any person; no product / fund / annuity / insurer / broker / advisory firm named as a recommendation; Morningstar a research source only; Ravi Saraogi only as the studies' author (never his firm); every Rs / $ projection labelled ILLUSTRATION with its assumptions; research numbers attributed and dated (Morningstar's publication month on screen); quotes exact or paraphrased; no fear-mongering; India's 'long tail', not 'longer retirements'; $ and Rs are separate example households (never converted). NOT_ADVICE + PAST_RESULTS on screen throughout (items.Disclaimer).",
+  "Lines 1-6 (hook) [TRUE_SCALE 'HOOK: 25x vs 33x (Rs)']: Rs 50,000 a month = Rs 6 lakh a year (SPEND_IN, ILLUSTRATION); 25 x Rs 6 lakh = Rs 1.5 crore (POT_IN[0.04]); $40,000 x 25 = $1,000,000 (POT_US[0.04], the 099 Short's example household); 33.33 x Rs 6 lakh = Rs 2 crore (POT_IN[0.03]: 3% = the low end of Raju & Saraogi's 2024 range 3-3.5%, READ* via Business Today 21 Jul 2025 [BT-SWR-2025]); 3.5% = 28.6x (tick); gap Rs 50 lakh (GAP_IN_25_33). 'Studies of India suggest as much as thirty-three' = the range's far end, not a single answer.",
+  "Lines 8-10 (open loops): A 'which years almost broke it' -> III (the late-1960s starts: Bengen's 1966, 33 years; Morningstar's 1966 inflation >25% in 5 years); B 'one researcher's number for India is lower than 4%' -> V (Saraogi 2022, Raju & Saraogi 2024); C 'three things matter more than the number' -> VI (flexibility, other income, guaranteed income: concepts, LEVERS).",
+  "Lines 11-21 [BENGEN-1994] William P. Bengen, 'Determining Withdrawal Rates Using Historical Data', Journal of Financial Planning, Oct 1994 (Vol. 7, No. 4, p. 171), READ in the Journal's reprint (Mar 2004): https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf . 51 start years from 1 Jan 1926 (1926-1976); 50% common stocks / 50% intermediate-term Treasury notes, rebalanced; Ibbotson 1992 Yearbook data (US returns and inflation); year 1 = 4% of the starting pot, then last year's withdrawal plus inflation (quote 'how', shown on a RECREATION page); 'In no past case ... exhausted before 33 years' (50/50); worst start 1966 (33 years); 4.25% 'could exhaust a portfolio in as little as 28 years'; 3% 'absolutely safe' (to the extent history is a guide) (quote on a RECREATION slip). 40 of 51 start years reached the 50-year chart cap at 50/50; the other 10 heights are NOT in the text (1E draws them as a pale 33-50 band, SORTED BY RESULT, and says so). Do not reuse the 099 Short's 'pp. 14-24' (that is Bierwirth's article).",
+  "Lines 22-24 [TRINITY-1998] Cooley, Hubbard, Walz (Trinity University), AAII Journal, Feb 1998: 4%, 50/50, 30 years 'survived 95% of the 30-year periods' (1926-1995) - READ* via [AAII-2008] (Reichenstein, AAII Journal, Jul 2008) and [PFAU-2015] (Pfau, JFP Aug 2015: a count of past periods, not a 95% chance for today; line 24). The aaii.com article itself was NOT opened (403). The grid in 1F is their 1999 update [TRINITY-1999] (Financial Counseling and Planning 10(1), READ: https://everywhereonce.com/wp-content/uploads/2011/10/trinity-study1.pdf): Table 2, inflation-adjusted monthly withdrawals, 1926-1997, 43 overlapping 30-year periods; 4% column 98 / 100 / 95 / 74 / 19. 'In 1998' is the Feb 1998 issue.",
+  "Lines 26-40 (II, COMPUTED, steady-return arithmetic, ILLUSTRATION): 1 / 0.04 = 25; 1 / 0.035 = 28.6 ('about twenty-nine'); 1 / 0.03 = 33.3; returns = inflation -> 25x lasts exactly 25.0 years (LASTS_ZERO_REAL_4); to last 30 years a steady real return of +1.31% ('about 1.3%', REAL_NEEDED[0.04]); $1M, $40,000 + 3% a year: steady 4% return (1 point above) 28.5 years, 5% (2 points) 33.6 years ('about thirty-three and a half', LASTS_US); 3% lasts 30 years down to a real return of -0.71% (REAL_NEEDED[0.03]).",
+  "Lines 41-58 (III): [TRUE_SCALE 'Two retirees'] ILLUSTRATION, not real data: $1M each, $40,000 then +3% a year, the same 30 returns (-20%, -10%, -6%, then +8% x 27; average 6.0%; x5.41 either way without withdrawals) in opposite order: bad first -> runs out in year 23 ($62,445 left vs $76,644 needed); bad last -> $1,832,733 after 30 years ('about one point eight million'). [BENGEN-1994] 'The logical fallacy ... assuming that average returns and average inflation rates are a sound basis ...'. [MSTAR-2025] Morningstar, The State of Retirement Income: 2025 (3 Dec 2025), READ: 'nearly 70% of these failures involved trials in which the retiree's investments had lost value by the end of year 5'; after gains in the first five years 'only about a 4% chance' of later depletion; a retiree from the start of 1966 had 'a cumulative inflation rate of more than 25% in the first five years'. Bengen's worst start year = 1966 (33 years at 4%, 50/50).",
+  "Lines 59-71 (IV) [MSTAR-2023/2024/2025] READ (PDFs): 3.3% (2021), 3.8% (2022), 4.0% (13 Nov 2023), 3.7% (11 Dec 2024), 3.9% (3 Dec 2025, 'for 2026'); [MSTAR-2026] 4.1% (8 Dec 2026, '2027' report) READ* via Bloomberg / WealthManagement.com 8 Dec 2026 ('a record for the annual report', 40% stocks, 30 years); base case: 90% chance (900 of 1,000 paths), 30 years, no taxes or fees. Why: higher bond yields up (2023, 2026: 10-year 4.15% -> 5.01% during 2026), higher equity valuations down (2024). Dec 2025 report: 1% fees on 60/40 -> 3.4% (vs the 3.9% base: the research file's CARE wording); 35 years -> 3.5%. [MONEY-2025] Bengen 4.7% with more asset classes (Money.com, 15 Aug 2025). [PFAU-2010] Pfau, JFP Dec 2010: 17 countries, 109 years; 4% 'safe' in only 4 of 17; 'the United States enjoyed a particularly favorable climate'. India was not in Pfau's sample. Morningstar 2021-22 dates / mixes are SECOND (not on screen as fact).",
+  "Lines 72-86 (V): [WB-CPI] World Bank FP.CPI.TOTL.ZG (16 Dec 2026), READ: India 2000-2024 geometric average 6.06% ('about 6.1%'), US 2.56% ('about 2.6%'); 'twenty-five recent years' = 2000-2024 (on screen). ILLUSTRATION rates 6% (India) and 3% (US): Rs 50,000 a month -> Rs 2,70,919 by year 30 ('about 2.7 lakh'); $40,000 -> $94,263 ('about ninety-four thousand'). Worked example (steady 7%, 6% inflation, no tax or fees): Rs 1.5 crore at 4%: 28 full years, runs out in year 29 (age 88); Rs 2 crore at 3%: Rs 3.23 crore at 90 (rupees of then) = Rs 56 lakh deflated at 6%. [BT-SWR-2025] Business Today, 21 Jul 2025 (READ*) on Ravi Saraogi's 2022 study ('in nearly one-third of cases, a 4% withdrawal led to premature portfolio depletion', Monte Carlo) and the 2024 follow-up with Rajan Raju ('a safer withdrawal range of 3% to 3.5%'); SSRN working papers NOT opened; Saraogi's 2022 '3% / 2.6%' is SECOND (not used). [SRS-2016-20] life expectancy at 60: 18.3 years; l85 / l60 = 20,364 / 79,348 = 25.7% ('about one in four'); couple (a man and a woman, both 60): 1 - (1 - 17,528/76,784)(1 - 23,592/82,091) = 45% ('close to a coin flip'; ASSUMES independent lives: labelled). [WHO-GHE] 2023: India 18.8, US 23.3 at 60 (so NOT 'longer retirements' in India). [BT-EPS-2025] Business Today / PTI, 23 Aug 2025: 8.15 million EPS-95 pensioners (31 Mar 2025), 4.915 million under Rs 1,500 a month = 60% ('more than half'; the article's own 'nearly half' is wrong).",
+  "Lines 87-107 (VI): [BENGEN-1994] the 1929 retiree who cut the 1930 withdrawal 'by only 5 percent' had 20% more wealth by 1949 ('twenty years later' from the 1929 start); 'it does not depend on the fickle performance of markets, but on factors the client controls completely: his spending' (line 92 paraphrases). [MSTAR-2025] flexible methods: 'two of which lifted the starting safe withdrawal rate to 5.7%' (with more year-to-year swings); Social Security 'paychecks include an annual cost-of-living adjustment'. COMPUTED: Rs 1 lakh a year x 25 = Rs 25 lakh; $10,000 x 25 = $250,000. Guaranteed income (pensions, annuities) = concepts only: no product, insurer or rate. Lessons = the research file's STORY 'USABLE' list; limits = its CARE 'HONEST LIMITS'.",
+  "Chronology lint (make_beats reads any 4-digit 1000-2099 number in `text` as a year): take 1 (exempt) 1994, 1926, 1966, 1998; take 4: 2021, 2026; every other take has NO year in `text` (their dates are on screen only: Saraogi 2022, Raju & Saraogi 2024, 1929 / 1949, 2000-2024, Mar 2025). Never put a year in `text` (the voice is frozen anyway).",
+  "Rule 5 (show a phrase one way): typed labels never repeat 3+ consecutive spoken words (rule437.py). Accepted exceptions (chapter 1): the title question HOW MUCH DO YOU NEED / TO RETIRE? at frame 0 (line 1 says it: the hook), and the RECREATION pages' exact quotes (1D line 16, 1E line 21).",
+  "Pronunciation test (30 Dec 2026, tools/long_film/L037/name_test37.py, scratchpad/L037/names/name_test.log; Chatterbox, Whisper small.en + medium.en beam 5): Bengen, Trinity, Morningstar, lakh, crore, rupees, annuity, sequence of returns, guardrails, 'E P S ninety-five', Treasury notes, Rajan Raju heard right; Saraogi heard 'Sarahouhi / Saruhogi' (Sa-ra-o-gi: the sound is right, accepted); the possessive 'Bengen's' was heard 'Bangan's', so the script avoids it."
+ ]
+}

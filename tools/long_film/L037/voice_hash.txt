@@ -1,0 +1,10 @@
+54b14d923d1f03aad7ef59ae53a60254  audio/takes/T01_where_four_percent_came_from.wav
+4c80d8085b7c65362d0f616d08477b12  audio/takes/T02_the_25x_shortcut.wav
+5159d1559e9a1559390142c76f7cce7a  audio/takes/T03_the_order_of_returns.wav
+898b679831e40feb0fc865720b439095  audio/takes/T04_what_researchers_say_now.wav
+408493a1892f5c8c5ae63dea5c00ee4a  audio/takes/T05_india.wav
+c741d44761cf8d0be16825af8202b46d  audio/takes/T06_the_levers_and_the_lesson.wav
+05335ec343e88828669a52a84e4282b9  audio/narration.m4a
+3ecc78f87ee128a74c491df46e46e720  audio/timing.json
+9fc31fa35ee2513a286d2c67f332eaed  audio/words.json
+fce8b1755bfd82064c7c578270830ef0  script.json

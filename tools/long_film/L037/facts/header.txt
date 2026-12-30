@@ -1,0 +1,28 @@
+L037_retirement_number: THE FACT BASE of the film (read STATE.md first). Every figure, date and quote on screen or in the
+voice comes from here. Built in stage 1 (30 Dec 2026) by tools/long_film/L037/assemble_facts37.py:
+
+  1. this header (the care rules in short),
+  2. the research file's docstring, VERBATIM (every source tag, what was READ / READ* / SECOND),
+  3. THE MODEL BLOCK: pipeline/specs/L037_retirement_number_research.py lines 197-754 copied VERBATIM (constants, source
+     comments, derived values, every assert, TRUE_SCALE, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE,
+     STORY, PHOTOS). LATER STAGES NEVER EDIT IT.
+  4. the stage-1 FILM BLOCK: formatters, dated source labels, the unit, every on-screen string of chapter 1, the voice's
+     figures for chapters II-VI (asserted now, so later stages only lay them out), the J plates, the U plates, the legend.
+  5. later stages append their own blocks at the END (above the "later stages" line), never inside 3 or 4, and never
+     re-run the assembler. Scan for names already bound before adding one.
+
+CARE (from the research file's CARE section; follow it exactly):
+  - NO ADVICE for any person: the film explains a rule of thumb and what research found; never what rate to use, what
+    to buy or when to retire. NOT_ADVICE + PAST_RESULTS on screen throughout the money sections.
+  - No product, fund, annuity, insurer, broker or advisory firm named as a recommendation. Morningstar = a research
+    source only. Ravi Saraogi = only the author of the Indian studies (never his firm).
+  - Every Rs / $ projection says ILLUSTRATION with its assumptions (steady 7% return, 6% inflation, no tax or fees; same
+    30 returns in opposite order, not real data). The 6% / 3% inflation rates are assumptions close to the sourced
+    averages, never forecasts.
+  - Attribute and date every research number; Morningstar's report names run a year ahead: the PUBLICATION month is on
+    screen (SRC_MSTAR).
+  - Quotes exact (BENGEN_Q), or paraphrased and marked. Bengen's rule quote may drop only "[Figure 1(B)]" (as "...").
+  - No fear-mongering: not "you can never retire", not "4% is dead".
+  - India: the "longer retirement" claim is NOT true on averages (life at 60: India 18.8 vs US 23.3 years, WHO 2023);
+    use the long tail: about 26 in 100 Indians who reach 60 live past 85 (SRS 2016-20).
+  - $ and Rs examples are SEPARATE example households: never convert one into the other.

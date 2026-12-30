@@ -1,0 +1,998 @@
+{
+  "total_duration": 451.561,
+  "lead_in": 0.4,
+  "tail_out": 6.586,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "How much money do you need to retire?",
+      "vo": "How much money do you need to retire?",
+      "start": 0.4,
+      "end": 1.856,
+      "duration": 1.456
+    },
+    {
+      "id": 2,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Count it in years of spending. Take a household that spends \u20b950,000 a month: \u20b96 lakh a year.",
+      "vo": "Count it in years of spending. Take a household that spends fifty thousand rupees a month: six lakh rupees a year.",
+      "start": 2.406,
+      "end": 7.846,
+      "duration": 5.44
+    },
+    {
+      "id": 3,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "The famous answer is twenty-five years' worth: \u20b91.5 crore.",
+      "vo": "The famous answer is twenty-five years' worth: one point five crore rupees.",
+      "start": 8.296,
+      "end": 12.214,
+      "duration": 3.918
+    },
+    {
+      "id": 4,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "For $40,000 a year, that's $1 million.",
+      "vo": "For forty thousand dollars a year, that is one million dollars.",
+      "start": 12.564,
+      "end": 15.402,
+      "duration": 2.838
+    },
+    {
+      "id": 5,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Studies of India suggest as much as thirty-three years' worth: \u20b92 crore.",
+      "vo": "Studies of India suggest as much as thirty-three years' worth: two crore rupees.",
+      "start": 15.902,
+      "end": 20.288,
+      "duration": 4.386
+    },
+    {
+      "id": 6,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "That gap is \u20b950 lakh.",
+      "vo": "That gap is fifty lakh rupees.",
+      "start": 20.638,
+      "end": 22.521,
+      "duration": 1.883
+    },
+    {
+      "id": 7,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Which is right? It depends on things the famous rule quietly assumes.",
+      "vo": "Which is right? It depends on things the famous rule quietly assumes.",
+      "start": 23.221,
+      "end": 26.475,
+      "duration": 3.254
+    },
+    {
+      "id": 8,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "It was built from one country's history. Which years almost broke it?",
+      "vo": "It was built from one country's history. Which years almost broke it?",
+      "start": 26.975,
+      "end": 30.447,
+      "duration": 3.472
+    },
+    {
+      "id": 9,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "One researcher's number for India is lower than 4%. Why?",
+      "vo": "One researcher's number for India is lower than four percent. Why?",
+      "start": 30.947,
+      "end": 34.312,
+      "duration": 3.364
+    },
+    {
+      "id": 10,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "And three things matter more than the number itself.",
+      "vo": "And three things matter more than the number itself.",
+      "start": 34.762,
+      "end": 37.457,
+      "duration": 2.695
+    },
+    {
+      "id": 11,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "The famous number goes back to one paper, published in October 1994.",
+      "vo": "The famous number goes back to one paper, published in October nineteen ninety-four.",
+      "start": 38.457,
+      "end": 42.28,
+      "duration": 3.823
+    },
+    {
+      "id": 12,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Its author, William Bengen, was a financial planner in the United States.",
+      "vo": "Its author, William Bengen, was a financial planner in the United States.",
+      "start": 42.58,
+      "end": 46.353,
+      "duration": 3.773
+    },
+    {
+      "id": 13,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "He tested a retirement starting in every year from 1926: fifty-one start years in all.",
+      "vo": "He tested a retirement starting in every year from nineteen twenty-six: fifty-one start years in all.",
+      "start": 46.803,
+      "end": 51.478,
+      "duration": 4.675
+    },
+    {
+      "id": 14,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Each used real US returns and inflation, with half in stocks and half in Treasury notes.",
+      "vo": "Each used real US returns and inflation, with half in stocks and half in Treasury notes.",
+      "start": 51.828,
+      "end": 56.482,
+      "duration": 4.655
+    },
+    {
+      "id": 15,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "In year one, the retiree withdraws 4% of the starting pot.",
+      "vo": "In year one, the retiree withdraws four percent of the starting pot.",
+      "start": 57.032,
+      "end": 60.286,
+      "duration": 3.254
+    },
+    {
+      "id": 16,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "After that, the rate is set aside. Each year takes last year's amount, plus inflation.",
+      "vo": "After that, the rate is set aside. Each year takes last year's amount, plus inflation.",
+      "start": 60.686,
+      "end": 65.626,
+      "duration": 4.939
+    },
+    {
+      "id": 17,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Not 4% of whatever is left.",
+      "vo": "Not four percent of whatever is left.",
+      "start": 66.026,
+      "end": 67.98,
+      "duration": 1.955
+    },
+    {
+      "id": 18,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "His result: in no past case did the money run out in less than thirty-three years.",
+      "vo": "His result: in no past case did the money run out in less than thirty-three years.",
+      "start": 68.68,
+      "end": 72.907,
+      "duration": 4.226
+    },
+    {
+      "id": 19,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "The worst start year was 1966.",
+      "vo": "The worst start year was nineteen sixty-six.",
+      "start": 73.257,
+      "end": 75.145,
+      "duration": 1.889
+    },
+    {
+      "id": 20,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Start at four and a quarter percent instead, and it could run out in twenty-eight years.",
+      "vo": "Start at four and a quarter percent instead, and it could run out in twenty-eight years.",
+      "start": 75.695,
+      "end": 79.842,
+      "duration": 4.147
+    },
+    {
+      "id": 21,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "Three percent, he wrote, was absolutely safe, to the extent history is a guide.",
+      "vo": "Three percent, he wrote, was absolutely safe, to the extent history is a guide.",
+      "start": 80.242,
+      "end": 84.445,
+      "duration": 4.203
+    },
+    {
+      "id": 22,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "In 1998, three professors at Trinity University ran a similar test.",
+      "vo": "In nineteen ninety-eight, three professors at Trinity University ran a similar test.",
+      "start": 85.145,
+      "end": 89.038,
+      "duration": 3.893
+    },
+    {
+      "id": 23,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "With half in stocks, a 4% start survived 95% of past thirty-year periods.",
+      "vo": "With half in stocks, a four percent start survived ninety-five percent of past thirty-year periods.",
+      "start": 89.388,
+      "end": 94.342,
+      "duration": 4.954
+    },
+    {
+      "id": 24,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "That is a count of the past, not a 95% promise for the future.",
+      "vo": "That is a count of the past, not a ninety-five percent promise for the future.",
+      "start": 94.792,
+      "end": 98.148,
+      "duration": 3.356
+    },
+    {
+      "id": 25,
+      "scene": "T01_where_four_percent_came_from",
+      "caption": "So where does the famous twenty-five come from?",
+      "vo": "So where does the famous twenty-five come from?",
+      "start": 98.748,
+      "end": 100.786,
+      "duration": 2.039
+    },
+    {
+      "id": 26,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "Turn 4% upside down and you get twenty-five.",
+      "vo": "Turn four percent upside down and you get twenty-five.",
+      "start": 103.586,
+      "end": 105.527,
+      "duration": 1.94
+    },
+    {
+      "id": 27,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "That's the shortcut: a pot of twenty-five times one year of spending.",
+      "vo": "That's the shortcut: a pot of twenty-five times one year of spending.",
+      "start": 105.927,
+      "end": 109.179,
+      "duration": 3.252
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
+      "vo": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
+      "start": 109.629,
+      "end": 113.726,
+      "duration": 4.097
+    },
+    {
+      "id": 29,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "But the shortcut hides an assumption.",
+      "vo": "But the shortcut hides an assumption.",
+      "start": 114.326,
+      "end": 115.869,
+      "duration": 1.543
+    },
+    {
+      "id": 30,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "Each year takes one twenty-fifth of the starting pot, in today's money.",
+      "vo": "Each year takes one twenty-fifth of the starting pot, in today's money.",
+      "start": 116.369,
+      "end": 119.622,
+      "duration": 3.253
+    },
+    {
+      "id": 31,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
+      "vo": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
+      "start": 119.972,
+      "end": 123.504,
+      "duration": 3.532
+    },
+    {
+      "id": 32,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "Not thirty. Twenty-five.",
+      "vo": "Not thirty. Twenty-five.",
+      "start": 123.904,
+      "end": 125.499,
+      "duration": 1.595
+    },
+    {
+      "id": 33,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "Meanwhile, the money not yet spent keeps earning.",
+      "vo": "Meanwhile, the money not yet spent keeps earning.",
+      "start": 126.099,
+      "end": 128.26,
+      "duration": 2.162
+    },
+    {
+      "id": 34,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "To last thirty years, the pot must beat inflation by about 1.3% every year.",
+      "vo": "To last thirty years, the pot must beat inflation by about one point three percent, every year.",
+      "start": 128.61,
+      "end": 132.75,
+      "duration": 4.139
+    },
+    {
+      "id": 35,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "With steady returns one point above inflation, $1 million lasts about twenty-eight and a half years.",
+      "vo": "With steady returns one point above inflation, a million dollars lasts about twenty-eight and a half years.",
+      "start": 133.2,
+      "end": 138.122,
+      "duration": 4.922
+    },
+    {
+      "id": 36,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "Two points above, about thirty-three and a half.",
+      "vo": "Two points above, about thirty-three and a half.",
+      "start": 138.422,
+      "end": 140.587,
+      "duration": 2.165
+    },
+    {
+      "id": 37,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "So the rule spends your capital, and counts on growth to stretch it.",
+      "vo": "So the rule spends your capital, and counts on growth to stretch it.",
+      "start": 141.087,
+      "end": 144.244,
+      "duration": 3.157
+    },
+    {
+      "id": 38,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "At 3%, the pot lasts thirty years even if returns trail inflation slightly.",
+      "vo": "At three percent, the pot lasts thirty years even if returns trail inflation slightly.",
+      "start": 144.744,
+      "end": 148.787,
+      "duration": 4.044
+    },
+    {
+      "id": 39,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "But real markets don't move steadily.",
+      "vo": "But real markets do not move steadily.",
+      "start": 149.387,
+      "end": 151.172,
+      "duration": 1.785
+    },
+    {
+      "id": 40,
+      "scene": "T02_the_25x_shortcut",
+      "caption": "And the order of good and bad years can matter more than their average.",
+      "vo": "And the order of good and bad years can matter more than their average.",
+      "start": 151.522,
+      "end": 154.408,
+      "duration": 2.886
+    },
+    {
+      "id": 41,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Meet two retirees with $1 million each.",
+      "vo": "Meet two retirees with one million dollars each.",
+      "start": 157.208,
+      "end": 159.31,
+      "duration": 2.102
+    },
+    {
+      "id": 42,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Each takes $40,000 in year one, then 3% more every year.",
+      "vo": "Each takes forty thousand dollars in year one, then three percent more every year.",
+      "start": 159.66,
+      "end": 163.183,
+      "duration": 3.523
+    },
+    {
+      "id": 43,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Both get the same thirty yearly returns, averaging 6%.",
+      "vo": "Both get the same thirty yearly returns, averaging six percent.",
+      "start": 163.533,
+      "end": 166.594,
+      "duration": 3.061
+    },
+    {
+      "id": 44,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Only the order differs.",
+      "vo": "Only the order differs.",
+      "start": 166.994,
+      "end": 168.1,
+      "duration": 1.106
+    },
+    {
+      "id": 45,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Retiree A gets the three bad years first: minus 20%, minus 10%, then minus 6%.",
+      "vo": "Retiree A gets the three bad years first: minus twenty, minus ten, then minus six percent.",
+      "start": 168.7,
+      "end": 173.632,
+      "duration": 4.932
+    },
+    {
+      "id": 46,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Then twenty-seven years of plus 8%.",
+      "vo": "Then twenty-seven years of plus eight percent.",
+      "start": 173.932,
+      "end": 176.417,
+      "duration": 2.484
+    },
+    {
+      "id": 47,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Retiree A's money runs out in year twenty-three.",
+      "vo": "Retiree A's money runs out in year twenty-three.",
+      "start": 176.867,
+      "end": 179.371,
+      "duration": 2.505
+    },
+    {
+      "id": 48,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Retiree B gets the same bad years last, and ends with about $1.8 million.",
+      "vo": "Retiree B gets the same bad years last, and ends with about one point eight million dollars.",
+      "start": 179.971,
+      "end": 184.403,
+      "duration": 4.432
+    },
+    {
+      "id": 49,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Same returns. Same average. Opposite order.",
+      "vo": "Same returns. Same average. Opposite order.",
+      "start": 184.903,
+      "end": 187.433,
+      "duration": 2.529
+    },
+    {
+      "id": 50,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
+      "vo": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
+      "start": 188.133,
+      "end": 192.582,
+      "duration": 4.449
+    },
+    {
+      "id": 51,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Bengen called planning on averages a logical fallacy.",
+      "vo": "Bengen called planning on averages a logical fallacy.",
+      "start": 193.182,
+      "end": 195.794,
+      "duration": 2.612
+    },
+    {
+      "id": 52,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Morningstar's simulations show the same pattern.",
+      "vo": "Morningstar's simulations show the same pattern.",
+      "start": 196.294,
+      "end": 198.54,
+      "duration": 2.246
+    },
+    {
+      "id": 53,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Nearly 70% of its failed cases had lost money by the end of year five.",
+      "vo": "Nearly seventy percent of its failed cases had lost money by the end of year five.",
+      "start": 198.84,
+      "end": 202.311,
+      "duration": 3.471
+    },
+    {
+      "id": 54,
+      "scene": "T03_the_order_of_returns",
+      "caption": "After five good years, the chance of running out later was only about 4%.",
+      "vo": "After five good years, the chance of running out later was only about four percent.",
+      "start": 202.661,
+      "end": 206.838,
+      "duration": 4.176
+    },
+    {
+      "id": 55,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Inflation can do the same damage early.",
+      "vo": "Inflation can do the same damage early.",
+      "start": 207.438,
+      "end": 209.201,
+      "duration": 1.763
+    },
+    {
+      "id": 56,
+      "scene": "T03_the_order_of_returns",
+      "caption": "The worst start year that Bengen found saw prices rise more than 25% in its first five years.",
+      "vo": "The worst start year that Bengen found saw prices rise more than twenty-five percent in its first five years.",
+      "start": 209.551,
+      "end": 213.559,
+      "duration": 4.008
+    },
+    {
+      "id": 57,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Even so, a 4% start from that year lasted thirty-three years in his test.",
+      "vo": "Even so, a four percent start from that year lasted thirty-three years in his test.",
+      "start": 213.959,
+      "end": 217.722,
+      "duration": 3.763
+    },
+    {
+      "id": 58,
+      "scene": "T03_the_order_of_returns",
+      "caption": "Those were the years that almost broke the rule. So what do researchers say today?",
+      "vo": "Those were the years that almost broke the rule. So what do researchers say today?",
+      "start": 218.322,
+      "end": 222.721,
+      "duration": 4.399
+    },
+    {
+      "id": 59,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "Since 2021, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
+      "vo": "Since twenty twenty-one, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
+      "start": 225.521,
+      "end": 231.426,
+      "duration": 5.905
+    },
+    {
+      "id": 60,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "Its estimates: 3.3%, then 3.8, 4.0, 3.7 and 3.9.",
+      "vo": "Its estimates: three point three percent, then three point eight, four, three point seven and three point nine.",
+      "start": 231.826,
+      "end": 237.579,
+      "duration": 5.753
+    },
+    {
+      "id": 61,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "In December 2026: 4.1%, a record for its annual report.",
+      "vo": "In December twenty twenty-six: four point one percent, a record for its annual report.",
+      "start": 237.979,
+      "end": 242.223,
+      "duration": 4.244
+    },
+    {
+      "id": 62,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "Why does it move? When bond yields rise, the estimate tends to rise.",
+      "vo": "Why does it move? When bond yields rise, the estimate tends to rise.",
+      "start": 242.823,
+      "end": 246.423,
+      "duration": 3.6
+    },
+    {
+      "id": 63,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "When shares look expensive, it tends to fall.",
+      "vo": "When shares look expensive, it tends to fall.",
+      "start": 246.723,
+      "end": 248.408,
+      "duration": 1.685
+    },
+    {
+      "id": 64,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about 40% in stocks.",
+      "vo": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about forty percent in stocks.",
+      "start": 248.958,
+      "end": 254.497,
+      "duration": 5.539
+    },
+    {
+      "id": 65,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "And no taxes or fees.",
+      "vo": "And no taxes or fees.",
+      "start": 254.847,
+      "end": 256.292,
+      "duration": 1.446
+    },
+    {
+      "id": 66,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "In its previous report, 1% a year in fees cut 3.9% to 3.4%.",
+      "vo": "In its previous report, one percent a year in fees cut three point nine percent to three point four.",
+      "start": 256.592,
+      "end": 261.038,
+      "duration": 4.446
+    },
+    {
+      "id": 67,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "A longer retirement needs a lower start: for thirty-five years, 3.5%.",
+      "vo": "A longer retirement needs a lower start: for thirty-five years, three point five percent.",
+      "start": 261.488,
+      "end": 265.477,
+      "duration": 3.989
+    },
+    {
+      "id": 68,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "Bengen himself has since raised his figure to 4.7%, using more kinds of investments.",
+      "vo": "Bengen himself has since raised his figure to four point seven percent, using more kinds of investments.",
+      "start": 266.077,
+      "end": 271.247,
+      "duration": 5.17
+    },
+    {
+      "id": 69,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "But America had an unusually good century for investors.",
+      "vo": "But America had an unusually good century for investors.",
+      "start": 271.847,
+      "end": 274.632,
+      "duration": 2.785
+    },
+    {
+      "id": 70,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "Across seventeen countries' histories, one study found 4% would have been safe in only four.",
+      "vo": "Across seventeen countries' histories, one study found four percent would have been safe in only four.",
+      "start": 274.982,
+      "end": 279.656,
+      "duration": 4.674
+    },
+    {
+      "id": 71,
+      "scene": "T04_what_researchers_say_now",
+      "caption": "Now take the rule to India.",
+      "vo": "Now take the rule to India.",
+      "start": 280.256,
+      "end": 281.577,
+      "duration": 1.321
+    },
+    {
+      "id": 72,
+      "scene": "T05_india",
+      "caption": "Over twenty-five recent years, prices in India rose about 6.1% a year.",
+      "vo": "Over twenty-five recent years, prices in India rose about six point one percent a year.",
+      "start": 284.377,
+      "end": 288.632,
+      "duration": 4.255
+    },
+    {
+      "id": 73,
+      "scene": "T05_india",
+      "caption": "In the US, about 2.6%.",
+      "vo": "In the US, about two point six.",
+      "start": 288.932,
+      "end": 290.877,
+      "duration": 1.945
+    },
+    {
+      "id": 74,
+      "scene": "T05_india",
+      "caption": "At 6% a year, \u20b950,000 a month becomes about \u20b92.7 lakh a month by year thirty.",
+      "vo": "At six percent a year, fifty thousand rupees a month becomes about two point seven lakh a month by year thirty.",
+      "start": 291.377,
+      "end": 296.602,
+      "duration": 5.225
+    },
+    {
+      "id": 75,
+      "scene": "T05_india",
+      "caption": "At 3%, $40,000 a year becomes about $94,000.",
+      "vo": "At three percent, forty thousand dollars a year becomes about ninety-four thousand.",
+      "start": 296.952,
+      "end": 300.402,
+      "duration": 3.449
+    },
+    {
+      "id": 76,
+      "scene": "T05_india",
+      "caption": "With steady 7% returns, \u20b91.5 crore at 4% runs out in year twenty-nine, at age eighty-eight.",
+      "vo": "With steady seven percent returns, one point five crore at four percent runs out in year twenty-nine, at age eighty-eight.",
+      "start": 301.002,
+      "end": 306.582,
+      "duration": 5.581
+    },
+    {
+      "id": 77,
+      "scene": "T05_india",
+      "caption": "At 3%, \u20b92 crore still holds about \u20b93.2 crore at ninety: about \u20b956 lakh in today's money.",
+      "vo": "At three percent, two crore still holds about three point two crore at ninety: about fifty-six lakh in today's money.",
+      "start": 307.032,
+      "end": 312.616,
+      "duration": 5.583
+    },
+    {
+      "id": 78,
+      "scene": "T05_india",
+      "caption": "That's why researchers test lower rates for India.",
+      "vo": "That's why researchers test lower rates for India.",
+      "start": 313.216,
+      "end": 315.583,
+      "duration": 2.367
+    },
+    {
+      "id": 79,
+      "scene": "T05_india",
+      "caption": "Ravi Saraogi found that 4% ran out early in nearly a third of his simulated cases.",
+      "vo": "Ravi Saraogi found that four percent ran out early in nearly a third of his simulated cases.",
+      "start": 315.933,
+      "end": 320.403,
+      "duration": 4.47
+    },
+    {
+      "id": 80,
+      "scene": "T05_india",
+      "caption": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
+      "vo": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
+      "start": 320.753,
+      "end": 325.287,
+      "duration": 4.534
+    },
+    {
+      "id": 81,
+      "scene": "T05_india",
+      "caption": "That's twenty-nine to thirty-three times a year of spending.",
+      "vo": "That's twenty-nine to thirty-three times a year of spending.",
+      "start": 325.637,
+      "end": 328.178,
+      "duration": 2.541
+    },
+    {
+      "id": 82,
+      "scene": "T05_india",
+      "caption": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
+      "vo": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
+      "start": 328.778,
+      "end": 333.773,
+      "duration": 4.995
+    },
+    {
+      "id": 83,
+      "scene": "T05_india",
+      "caption": "But an average is not a plan: about one in four live past eighty-five.",
+      "vo": "But an average is not a plan: about one in four live past eighty-five.",
+      "start": 334.123,
+      "end": 337.705,
+      "duration": 3.583
+    },
+    {
+      "id": 84,
+      "scene": "T05_india",
+      "caption": "For a couple, it's close to a coin flip that at least one of them does.",
+      "vo": "For a couple, it's close to a coin flip that at least one of them does.",
+      "start": 338.155,
+      "end": 341.148,
+      "duration": 2.992
+    },
+    {
+      "id": 85,
+      "scene": "T05_india",
+      "caption": "And under the EPS-95 pension scheme, more than half of pensioners got under \u20b91,500 a month.",
+      "vo": "And under the E P S ninety-five pension scheme, more than half of pensioners got under fifteen hundred rupees a month.",
+      "start": 341.748,
+      "end": 347.401,
+      "duration": 5.653
+    },
+    {
+      "id": 86,
+      "scene": "T05_india",
+      "caption": "So is the only answer to save more?",
+      "vo": "So is the only answer to save more?",
+      "start": 348.001,
+      "end": 349.88,
+      "duration": 1.879
+    },
+    {
+      "id": 87,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "No. Three things matter more than the number itself.",
+      "vo": "No. Three things matter more than the number itself.",
+      "start": 352.68,
+      "end": 355.136,
+      "duration": 2.456
+    },
+    {
+      "id": 88,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "One: flexibility.",
+      "vo": "One: flexibility.",
+      "start": 355.736,
+      "end": 356.852,
+      "duration": 1.116
+    },
+    {
+      "id": 89,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Bengen also showed that a retiree who cut spending by just 5% early on had 20% more wealth twenty years later.",
+      "vo": "Bengen also showed that a retiree who cut spending by just five percent early on had twenty percent more wealth twenty years later.",
+      "start": 357.152,
+      "end": 362.889,
+      "duration": 5.737
+    },
+    {
+      "id": 90,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Morningstar found flexible spending methods allowed starting rates as high as 5.7%.",
+      "vo": "Morningstar found flexible spending methods allowed starting rates as high as five point seven percent.",
+      "start": 363.289,
+      "end": 368.159,
+      "duration": 4.87
+    },
+    {
+      "id": 91,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "The trade-off: spending that rises and falls with the markets.",
+      "vo": "The trade-off: spending that rises and falls with the markets.",
+      "start": 368.459,
+      "end": 371.145,
+      "duration": 2.686
+    },
+    {
+      "id": 92,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "And unlike markets, Bengen noted, spending is something a retiree controls.",
+      "vo": "And unlike markets, Bengen noted, spending is something a retiree controls.",
+      "start": 371.595,
+      "end": 377.077,
+      "duration": 5.482
+    },
+    {
+      "id": 93,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Two: other income.",
+      "vo": "Two: other income.",
+      "start": 377.677,
+      "end": 378.461,
+      "duration": 0.784
+    },
+    {
+      "id": 94,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "At 4%, every lakh a year from work, rent or a pension cuts the pot you need by \u20b925 lakh.",
+      "vo": "At four percent, every lakh rupees a year from work, rent or a pension cuts the pot you need by twenty-five lakh.",
+      "start": 378.761,
+      "end": 384.385,
+      "duration": 5.624
+    },
+    {
+      "id": 95,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Every $10,000 a year cuts it by a quarter of a million.",
+      "vo": "Every ten thousand dollars a year cuts it by a quarter of a million.",
+      "start": 384.735,
+      "end": 387.571,
+      "duration": 2.836
+    },
+    {
+      "id": 96,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Three: income that is guaranteed, like a pension or an annuity.",
+      "vo": "Three: income that is guaranteed, like a pension or an annuity.",
+      "start": 388.171,
+      "end": 391.701,
+      "duration": 3.53
+    },
+    {
+      "id": 97,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "US Social Security even rises with prices every year.",
+      "vo": "US Social Security even rises with prices every year.",
+      "start": 392.051,
+      "end": 394.918,
+      "duration": 2.868
+    },
+    {
+      "id": 98,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Each of these lowers the number you need, or makes it safer.",
+      "vo": "Each of these lowers the number you need, or makes it safer.",
+      "start": 395.318,
+      "end": 398.562,
+      "duration": 3.244
+    },
+    {
+      "id": 99,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "So what can you honestly take from all this?",
+      "vo": "So what can you honestly take from all this?",
+      "start": 399.262,
+      "end": 401.575,
+      "duration": 2.313
+    },
+    {
+      "id": 100,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Know your yearly spending. The number is a multiple of it.",
+      "vo": "Know your yearly spending. The number is a multiple of it.",
+      "start": 402.075,
+      "end": 404.918,
+      "duration": 2.843
+    },
+    {
+      "id": 101,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Treat twenty-five times as a starting estimate from US history, not a promise.",
+      "vo": "Treat twenty-five times as a starting estimate from US history, not a promise.",
+      "start": 405.368,
+      "end": 409.052,
+      "duration": 3.684
+    },
+    {
+      "id": 102,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Check what any estimate assumes: how many years, what inflation, what fees.",
+      "vo": "Check what any estimate assumes: how many years, what inflation, what fees.",
+      "start": 409.502,
+      "end": 413.627,
+      "duration": 4.125
+    },
+    {
+      "id": 103,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "In India, plan for higher inflation and a long life: a lower start, or more flexibility.",
+      "vo": "In India, plan for higher inflation and a long life: a lower start, or more flexibility.",
+      "start": 414.077,
+      "end": 418.747,
+      "duration": 4.67
+    },
+    {
+      "id": 104,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Starting early makes every part of this easier.",
+      "vo": "Starting early makes every part of this easier.",
+      "start": 419.197,
+      "end": 421.241,
+      "duration": 2.044
+    },
+    {
+      "id": 105,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "And look at it again every year.",
+      "vo": "And look at it again every year.",
+      "start": 421.591,
+      "end": 423.427,
+      "duration": 1.836
+    },
+    {
+      "id": 106,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "The limits: this is past data, the future is unknown, and taxes, fees and health costs vary.",
+      "vo": "The limits: this is past data, the future is unknown, and taxes, fees and health costs vary.",
+      "start": 424.027,
+      "end": 429.291,
+      "duration": 5.264
+    },
+    {
+      "id": 107,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "It's a rule of thumb to start from, not advice for anyone.",
+      "vo": "It's a rule of thumb to start from, not advice for anyone.",
+      "start": 429.691,
+      "end": 432.361,
+      "duration": 2.67
+    },
+    {
+      "id": 108,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "Twenty-five years of spending, or thirty-three.",
+      "vo": "Twenty-five years of spending, or thirty-three.",
+      "start": 435.961,
+      "end": 438.489,
+      "duration": 2.528
+    },
+    {
+      "id": 109,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "The difference is inflation, time and flexibility.",
+      "vo": "The difference is inflation, time and flexibility.",
+      "start": 438.989,
+      "end": 441.631,
+      "duration": 2.643
+    },
+    {
+      "id": 110,
+      "scene": "T06_the_levers_and_the_lesson",
+      "caption": "And it all starts from one figure: what you spend in a year.",
+      "vo": "And it all starts from one figure: what you spend in a year.",
+      "start": 442.131,
+      "end": 444.975,
+      "duration": 2.843
+    }
+  ]
+}

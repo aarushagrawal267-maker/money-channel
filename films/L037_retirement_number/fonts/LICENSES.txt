@@ -1,0 +1,17 @@
+L037_retirement_number fonts (all from the google/fonts repository, fetched 30 Dec 2026; static instances made with
+fontTools varLib.instancer where the source is a variable font). Every face but serif has the rupee sign (U+20B9).
+cond.ttf:   Mukta SemiBold, Copyright 2017 Ek Type, SIL Open Font License 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/mukta/Mukta-SemiBold.ttf (labels, notes, cards; caps 0.63 em)
+condb.ttf:  Mukta ExtraBold, same family and licence, .../ofl/mukta/Mukta-ExtraBold.ttf (station plaques, tube values)
+label.ttf:  Mukta Medium, same family and licence, .../ofl/mukta/Mukta-Medium.ttf (spare)
+fig.ttf:    Fraunces, static instance SOFT 100 / WONK 0 / opsz 72 / wght 640, Copyright 2018 The Fraunces Project Authors
+            (Undercase Type), SIL Open Font License 1.1, https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf
+            (hero figures, the title question, J numerals; caps 0.70 em; no ⅓: items.frac_text)
+head.ttf:   Fraunces, static instance SOFT 100 / opsz 48 / wght 500, same source and licence (spare: headings)
+serif.ttf:  Libre Caslon Text, static instance wght 400, Copyright 2012 Pablo Impallari, SIL Open Font License 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslontext/LibreCaslonText%5Bwght%5D.ttf
+            (typeset RECREATION pages; caps 0.76 em; NO ₹; has ⅓ ¼ →)
+serifb.ttf: Libre Caslon Text, static instance wght 700, same source and licence
+hand.ttf:   Caveat, static instance wght 550, Copyright 2014 The Caveat Project Authors, SIL Open Font License 1.1,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/caveat/Caveat%5Bwght%5D.ttf (spare: pencil notes; has ₹ ⅓)
+No face but serif has → : use items.Arrow.

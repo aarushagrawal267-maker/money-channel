@@ -1,0 +1,1772 @@
+"""L037_retirement_number: items this film adds to the kit (films/_kit/kit.py is not edited by film stages).
+
+The world: THE HOURGLASS SHELVES. One tall wall of honey-oak shelving seen STRAIGHT ON, in a quiet room in late-afternoon
+window light: six long shelves, one per chapter (rows go DOWN; odd rows run left -> right, even rows right -> left), the
+back of every bay a deep BOTTLE-GREEN painted plank wall, oak uprights between the bays, a brass label rail along every
+shelf's front edge, a library ladder at each row's end (the turn slides down it to the next shelf). Soft window light
+lies on the wall in warm patches that drift slowly left as the film goes on (the afternoon passing).
+THE UNIT: ONE GLASS = ONE YEAR OF SPENDING (an hourglass with oak caps and turned pillars; gold sand in the TOP bulb is
+money still in the pot; sand that has run down to the BOTTOM bulb is spent, a paler beige). Measuring tubes (graduated
+glass cylinders on oak feet) carry continuous levels; cream cards in brass holders carry labels and sources only;
+cream sign-writing on the green panels carries headings; typeset RECREATION pages (Libre Caslon) quote only real sentences.
+ONE accent: SAND GOLD (SAND fills; SAND_LT as type on the green; SAND_DEEP as type on cream cards / paper).
+
+Fonts (fonts/<role>.ttf, see fonts/LICENSES.txt): cond = Mukta SemiBold (labels, notes, cards; ₹ ≈ − × · –),
+condb = Mukta ExtraBold, label = Mukta Medium, fig = Fraunces (SOFT 100, opsz 72, wght 640: hero figures, J numerals),
+head = Fraunces (opsz 48, wght 500: headings), serif / serifb = Libre Caslon Text 400 / 700 (RECREATION pages: NO ₹),
+hand = Caveat 550 (pencil notes; ₹ and ⅓). No font but serif has ⅓ or →: use the Arrow item; write thirds as words or
+with frac_text().
+
+Written for L037 (stage 1):
+    plank_tex / oak_tex   tileable textures (numpy, deterministic, built once a process; tiled with drawImageRect)
+    ShelfBoard    the whole world: the room's dark, the green plank wall, the shelves (oak front, brass label rail),
+                  uprights, the crown, the J plates (chapter titles in brass-cornered frames) and U frames, the ladders
+                  at the turns, small props beside the uprights (books, a brass scoop, a linen sand bag), the station
+                  codes on brass plaques, the legend card; far away one cached image. base(c, res, rect, t) redraws it.
+    WindowLight   warm window-light patches on the wall (world-fixed, drifting slowly left with time), screen-blended
+    draw_glass    one hourglass (oak caps, pillars, two bulbs, top / bottom sand, a running stream, ghost state)
+    GlassRow      THE UNIT: a row (or rack) of hourglasses; n may be fractional; ghosts until lit; glasses can RUN
+                  (their sand falls top -> bottom: a year spent) at keyed times
+    Card          a cream card in a brass holder: title + sub lines, laid out pale and lit on its word
+    Paint         cream sign-writing on the green panel; lit_t brings it up from a faint ghost (or hidden)
+    LitTxt        kit Txt drawn dim until lit_t
+    LyingGlass    an hourglass lying on its side in an oak cradle (an open question); stand_t stands it up, sand runs
+    SandTube      a graduated measuring tube on an oak foot; its sand level follows keys (t, level 0..1)
+    TubeRow       n thin tubes in a rack: levels in years on one scale, a cap, a goal line; styles full / range / short
+    NotchRuler    an oak ruler with n notches that light one by one (start years)
+    Pour          a stream of sand falling from a to b (a year's withdrawal measured out)
+    PctGrid       a grid of small tubes, each filled to a share (the Trinity table); one column highlighted
+    RecPage       a typeset RECREATION page (Libre Caslon) quoting only real sentences; lines highlighted on their words
+    frac_text     draws "33⅓"-style text: the whole part in one font, the ⅓ in the serif face
+    OakLedge      a narrow oak ledge on brass brackets (a second level inside a bay)
+    Disclaimer    the honesty line fixed in the FRAME, top right (NOT_ADVICE / PAST_RESULTS), for the money sections
+Copied from L036 (recoloured / refonted): BoardBand, Veil, Flash, PayoffPlate, NumeralLit, Rule, Arrow, Bracket, Ring,
+    Ping, wrap_words, type_fade.
+All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
+"""
+import math
+import pathlib
+
+import numpy as np
+import skia
+from engine import SAMPLING, Item, clamp, color, ease_in_out, ease_out_back, ease_out_cubic, paint, partial_path, ramp
+from engine import draw_text as _engine_draw_text
+
+import kit
+
+HERE = pathlib.Path(__file__).resolve().parent
+_TYPE_A = [1.0]                   # the finale's type fade (type_fade): 1.0 = unchanged
+
+
+def draw_text(c, res, text, x, y, size, font="cond", rgb=(40, 36, 40), a=1.0, track=0.0, align="left"):
+    if _TYPE_A[0] != 1.0:
+        a = a * _TYPE_A[0]
+    if res is None or a <= 0.001:
+        return 0
+    return _engine_draw_text(c, res, text, x, y, size, font, rgb, a, track, align)
+
+
+# ====================================================================== palette (a green-panelled oak shelving wall, window light)
+BG = (16, 15, 13)                 # the room beyond the shelving
+PANEL = (38, 60, 50)              # bottle-green painted planks (the back of every bay)
+PANEL_DK = (24, 40, 33)
+OAK = (190, 144, 90)              # honey oak: shelves, uprights, caps
+OAK_DK = (118, 82, 48)
+OAK_LT = (230, 192, 136)
+BRASS = (208, 168, 88)
+BRASS_DK = (128, 96, 42)
+CARD = (240, 231, 208)            # cream cards in brass holders
+CARD_SH = (198, 184, 152)
+PAPER = (243, 238, 224)           # typeset pages
+LINEN = (224, 214, 192)
+INK = (40, 34, 28)                # type on cards / paper
+MUTE = (110, 94, 72)              # notes on cards
+CREAM = (243, 236, 216)           # sign-writing on the green panel
+CMUTE = (206, 204, 186)           # notes on the panel (a little dimmer)
+GHOSTP = (96, 122, 108)           # unlit sign-writing (a faint ghost on the green)
+SAND = (238, 178, 62)             # THE accent: SAND GOLD (money still in the pot)
+SAND_LT = (255, 210, 110)         # gold as type on the green
+SAND_DEEP = (146, 92, 16)         # gold as type on cream cards / paper
+SAND_SPENT = (170, 152, 122)      # sand that has run down (spent): pale, not the accent
+GLASS = (226, 238, 234)
+HILITE = (255, 224, 146)          # a pale gold marker band on paper (dark type on top)
+SH = (8, 10, 8)                   # shadow colour
+SH_DX, SH_DY = -0.45, 0.80        # shadows fall down and to the LEFT (the window is on the right)
+
+# ====================================================================== geometry (world px; a 16:9 frame at zoom z = 3840/z x 2160/z)
+NROW, NCOL = 6, 6                  # six shelves (chapters), six bays (stations) per shelf
+RY = 3000.0                        # row pitch (rows go DOWN)
+CX = 5400.0                        # station pitch along a shelf
+SHELF_Y = 800.0                    # a shelf's top surface, relative to its row's y (objects stand on it)
+SHELF_T = 210.0                    # the shelf board's front face (oak) below the surface
+RAIL_Y = 870.0                     # the brass label rail on the shelf front (top edge)
+RAIL_H = 64.0
+UP_W = 200.0                       # an upright's width (between bays)
+SW_W, SW_H = 3600.0, 1600.0        # a station's content box (centre = the station; y - 800 .. y + 800)
+PLATE_W, PLATE_H = 3600.0, 1500.0  # the J / U frames
+X_LEFT, X_RIGHT = -CX, NCOL * CX   # the J / U plate bays: -5400 and 32,400
+X_END_L, X_END_R = X_LEFT - 2700.0, X_RIGHT + 2700.0     # the shelving's outer sides: -8100 and 35,100
+TOP_Y = -RY + SHELF_Y + SHELF_T    # the underside of the crown above row 1 (= -1990)
+EXTENT = (X_END_L - 1700.0, TOP_Y - 900.0, X_END_R + 1700.0, (NROW - 1) * RY + SHELF_Y + SHELF_T + 1100.0)   # the world rect
+LADDER_DX = 650.0                  # a ladder stands this far inside the shelving's end, at each turn
+_TEX = {}
+
+
+def row_y(ch):
+    return (ch - 1) * RY
+
+
+def ladder_x(ch):
+    """x of the ladder from row ch down to row ch + 1 (at the row's far end)"""
+    return (X_END_R - LADDER_DX) if ch % 2 == 1 else (X_END_L + LADDER_DX)
+
+
+# ====================================================================== helpers
+
+def _rgba_img(arr):
+    return skia.Image.fromarray(np.ascontiguousarray(arr), colorType=skia.ColorType.kRGBA_8888_ColorType).withDefaultMipmaps()
+
+
+def _periodic_noise(n, sigma, seed, m=None):
+    m = m or n
+    rng = np.random.default_rng(seed)
+    f = np.fft.fft2(rng.standard_normal((m, n)))
+    kx, ky = np.meshgrid(np.fft.fftfreq(n), np.fft.fftfreq(m))
+    f *= np.exp(-(kx ** 2 + ky ** 2) * (2 * math.pi * sigma) ** 2 / 2)
+    out = np.real(np.fft.ifft2(f))
+    return (out - out.mean()) / (out.std() + 1e-9)
+
+
+def _aniso_noise(n, m, sx, sy, seed):
+    """periodic noise stretched: sx, sy are the blur widths (px) along x and y (grain)"""
+    rng = np.random.default_rng(seed)
+    f = np.fft.fft2(rng.standard_normal((m, n)))
+    kx, ky = np.meshgrid(np.fft.fftfreq(n), np.fft.fftfreq(m))
+    f *= np.exp(-((kx * sx) ** 2 + (ky * sy) ** 2) * (2 * math.pi) ** 2 / 2)
+    out = np.real(np.fft.ifft2(f))
+    return (out - out.mean()) / (out.std() + 1e-9)
+
+
+def _tile(c, img, rect, tile, p, off=(0.0, 0.0), tile_h=None):
+    """Tile an image over a world rect with drawImageRect (no shader: fast at every zoom; mipmapped; clipped)."""
+    nw, nh = img.width(), img.height()
+    th = tile_h or tile * nh / nw
+    src = skia.Rect.MakeLTRB(0, 0, nw, nh)
+    ox, oy = off
+    x0 = math.floor((rect.left() - ox) / tile) * tile + ox
+    y0 = math.floor((rect.top() - oy) / th) * th + oy
+    c.save(); c.clipRect(rect, skia.ClipOp.kIntersect, True)
+    y = y0
+    while y < rect.bottom():
+        x = x0
+        while x < rect.right():
+            c.drawImageRect(img, src, skia.Rect.MakeXYWH(x, y, tile + 0.6, th + 0.6), SAMPLING, p,
+                            skia.Canvas.kStrict_SrcRectConstraint)
+            x += tile
+        y += th
+    c.restore()
+
+
+def _hash(i):
+    return (math.sin(i * 12.9898 + 78.233) * 43758.5453) % 1.0
+
+
+def _mix(a, b, u):
+    u = clamp(u)
+    return tuple(int(a[i] + (b[i] - a[i]) * u) for i in range(3))
+
+
+def _rect_hit(a, b):
+    return a.left() < b.right() and b.left() < a.right() and a.top() < b.bottom() and b.top() < a.bottom()
+
+
+def _vgrad(x0, y0, x1, y1, stops, pos=None, a=1.0):
+    cols = [color(s[:3], s[3] * a) if len(s) == 4 else color(s, a) for s in stops]
+    g = skia.GradientShader.MakeLinear([skia.Point(x0, y0), skia.Point(x1, y1)], cols, pos)
+    p = skia.Paint(AntiAlias=True); p.setShader(g)
+    return p
+
+
+def _img(arr):
+    arr = np.clip(arr, 0, 255).astype(np.uint8)
+    h, w = arr.shape[:2]
+    return _rgba_img(np.dstack([arr, np.full((h, w), 255, np.uint8)]))
+
+
+def drop(c, R, a=0.45, d=46, blur=26, rr=None):
+    """a soft shadow of a rect (or round rect radius rr) thrown down-left (the window is on the right)"""
+    Q = R.makeOffset(d * SH_DX, d * SH_DY)
+    if rr:
+        c.drawRRect(skia.RRect.MakeRectXY(Q, rr, rr), paint(SH, a, blur=blur))
+    else:
+        c.drawRect(Q, paint(SH, a, blur=blur))
+
+
+def frac_text(c, res, whole, frac, x, y, size, font="fig", rgb=CREAM, a=1.0, track=0.01, align="left"):
+    """'33' in `font` followed by '⅓' (frac) in the serif face (the only face with the vulgar fractions). Returns width."""
+    w1 = kit.text_width(res, whole, size, font, track)
+    w2 = kit.text_width(res, frac, size * 0.92, "serif", 0.0) if frac else 0.0
+    tot = w1 + (w2 + size * 0.02 if frac else 0.0)
+    x0 = x - tot / 2 if align == "center" else x - tot if align == "right" else x
+    draw_text(c, res, whole, x0, y, size, font, rgb, a, track, "left")
+    if frac:
+        draw_text(c, res, frac, x0 + w1 + size * 0.02, y, size * 0.92, "serif", rgb, a, 0.0, "left")
+    return tot
+
+
+# ====================================================================== textures
+
+def plank_tex():
+    """512 px tile = two vertical painted planks (tongue-and-groove): matte bottle green, brush streaks, soft wear;
+    tiled at 1200 world px (a plank 600 wide)."""
+    if "plank" not in _TEX:
+        n = 512
+        v = 1 + _aniso_noise(n, n, 1.2, 60.0, 401) * 0.035 + _periodic_noise(n, 18.0, 402) * 0.030
+        v = v + _aniso_noise(n, n, 0.6, 14.0, 403) * 0.012
+        xx = np.arange(n)[None, :].repeat(n, 0)
+        for g in (0, n // 2):                       # the grooves between planks: a dark line with a lit edge
+            d = np.minimum(np.abs(xx - g), n - np.abs(xx - g))
+            v = v - 0.30 * np.exp(-(d / 2.2) ** 2) + 0.06 * np.exp(-((xx - g - 5) / 2.5) ** 2)
+        rng = np.random.default_rng(404)
+        r_ = rng.random((n, n))
+        v = v + (r_ > 0.9975) * 0.18 - (r_ < 0.002) * 0.10          # a few chips / specks in the paint
+        base = np.array(PANEL, np.float32)
+        _TEX["plank"] = _img(base[None, None, :] * v[..., None])
+    return _TEX["plank"]
+
+
+def oak_tex():
+    """1024 x 256 px tile of honey oak, grain running along x (tiled at 2400 world px)."""
+    if "oak" not in _TEX:
+        n, m = 1024, 256
+        g = _aniso_noise(n, m, 90.0, 1.4, 411)
+        rings = np.sin(g * 5.0 + _aniso_noise(n, m, 200.0, 6.0, 412) * 2.0)
+        v = 1 + 0.06 * rings + 0.04 * _aniso_noise(n, m, 30.0, 0.8, 413) + 0.03 * _periodic_noise(n, 20.0, 414, m)
+        rng = np.random.default_rng(415)
+        flecks = (rng.random((m, n)) > 0.9985) * -0.12
+        v = v + flecks
+        base = np.array(OAK, np.float32)
+        _TEX["oak"] = _img(base[None, None, :] * v[..., None])
+    return _TEX["oak"]
+
+
+def oak_tex_v():
+    """the oak tile turned on end (grain running along y) for the uprights"""
+    if "oak_v" not in _TEX:
+        img = oak_tex()
+        arr = img.toarray()[..., :3]
+        _TEX["oak_v"] = _img(np.ascontiguousarray(np.transpose(arr, (1, 0, 2))))
+    return _TEX["oak_v"]
+
+
+def linen_tex():
+    """256 px tile of linen (a fine weave) for the drape cloths (tiled at 300 world px)."""
+    if "linen" not in _TEX:
+        n = 256
+        yy, xx = np.mgrid[0:n, 0:n]
+        weave = 0.04 * np.sin(xx * math.pi * 2 / 4.0) * np.sin(yy * math.pi * 2 / 4.0)
+        v = 1 + weave + _aniso_noise(n, n, 0.5, 8.0, 421) * 0.03 + _aniso_noise(n, n, 8.0, 0.5, 422) * 0.03
+        base = np.array(LINEN, np.float32)
+        _TEX["linen"] = _img(base[None, None, :] * v[..., None])
+    return _TEX["linen"]
+
+
+def draw_oak(c, R, vertical=False, a=1.0, tile=2400.0):
+    """an oak board filling rect R (grain along its length), with a soft top light and a darker lower edge"""
+    if a <= 0:
+        return
+    pp = skia.Paint(); pp.setAlphaf(a)
+    if vertical:
+        _tile(c, oak_tex_v(), R, tile * 0.25, pp, off=(R.left(), R.top()), tile_h=tile)
+        c.drawRect(R, _vgrad(R.left(), 0, R.right(), 0, [(255, 236, 200, 0.10), (0, 0, 0, 0.0), (20, 10, 0, 0.22)], [0, 0.45, 1], a))
+    else:
+        _tile(c, oak_tex(), R, tile, pp, off=(R.left(), R.top()))
+        c.drawRect(R, _vgrad(0, R.top(), 0, R.bottom(), [(255, 236, 200, 0.16), (0, 0, 0, 0.0), (20, 10, 0, 0.26)], [0, 0.35, 1], a))
+
+
+# ====================================================================== the hourglass
+
+def _bulb_paths(x, yt, yb, w):
+    """the two glass bulbs of an hourglass between yt (top of glass) and yb (bottom of glass), width w (cap width)"""
+    H = yb - yt
+    yn = (yt + yb) / 2
+    bw = 0.36 * w
+    nw = max(0.035 * w, 1.5)
+    top = skia.Path()
+    top.moveTo(x - 0.60 * bw, yt)
+    top.cubicTo(x - 1.12 * bw, yt + 0.16 * H, x - 0.58 * bw, yn - 0.08 * H, x - nw, yn)
+    top.lineTo(x + nw, yn)
+    top.cubicTo(x + 0.58 * bw, yn - 0.08 * H, x + 1.12 * bw, yt + 0.16 * H, x + 0.60 * bw, yt)
+    top.close()
+    bot = skia.Path()
+    bot.moveTo(x - 0.60 * bw, yb)
+    bot.cubicTo(x - 1.12 * bw, yb - 0.16 * H, x - 0.58 * bw, yn + 0.08 * H, x - nw, yn)
+    bot.lineTo(x + nw, yn)
+    bot.cubicTo(x + 0.58 * bw, yn + 0.08 * H, x + 1.12 * bw, yb - 0.16 * H, x + 0.60 * bw, yb)
+    bot.close()
+    return top, bot, yn
+
+
+def draw_glass(c, x, yb, w, h, top=1.0, bot=0.0, a=1.0, sand=SAND, spent=SAND_SPENT, run=False, ghost=0.0,
+               shadow=True, glow=0.0):
+    """One hourglass standing on yb, centre x, cap width w, height h. top = share of a year's sand still in the TOP bulb
+    (money in the pot), bot = share fallen into the BOTTOM bulb (spent). run draws the falling stream. ghost (0..1)
+    fades the sand and dims the glass (a place laid out, not yet lit). glow adds a soft gold halo (a lit moment)."""
+    if a <= 0.003:
+        return
+    cap = 0.08 * h
+    yt_g, yb_g = yb - h + cap, yb - cap
+    if shadow:
+        c.drawRect(skia.Rect.MakeLTRB(x - w * 0.55, yb - 0.10 * h, x + w * 0.45, yb + 0.03 * h).makeOffset(-0.10 * w, 0),
+                   paint(SH, 0.40 * a, blur=max(4.0, 0.08 * w)))
+        p_ = skia.Path(); p_.addRect(skia.Rect.MakeLTRB(x - w * 0.5, yb - h, x + w * 0.5, yb))
+        c.drawRect(skia.Rect.MakeLTRB(x - w * 0.55, yb - h * 0.95, x + w * 0.35, yb).makeOffset(-0.22 * w, 0.06 * h),
+                   paint(SH, 0.16 * a, blur=max(6.0, 0.20 * w)))
+    if glow > 0:
+        c.drawCircle(x, yb - h * 0.62, w * 0.9, paint(SAND, 0.20 * glow * a, blur=w * 0.6))
+    ga = a * (1 - 0.55 * ghost)
+    # turned oak pillars behind the glass
+    for sx in (-0.42, 0.42):
+        px = x + sx * w
+        R = skia.Rect.MakeLTRB(px - 0.035 * w, yb - h + cap * 0.6, px + 0.035 * w, yb - cap * 0.6)
+        c.drawRect(R, _vgrad(R.left(), 0, R.right(), 0, [OAK_DK, OAK_LT, OAK_DK], None, ga))
+        for fy in (0.30, 0.70):
+            yy = yb - h + cap + (h - 2 * cap) * fy
+            c.drawOval(skia.Rect.MakeLTRB(px - 0.06 * w, yy - 0.035 * w, px + 0.06 * w, yy + 0.035 * w), paint(OAK, ga))
+    tp, bp, yn = _bulb_paths(x, yt_g, yb_g, w)
+    # glass body (a faint fill and the room reflected)
+    for P in (tp, bp):
+        c.drawPath(P, paint(GLASS, 0.10 * ga))
+    sa = a * (1 - ghost)
+    if sa > 0.003:
+        # sand still to fall: the bottom of the top bulb, from the neck up
+        if top > 0.002:
+            lvl = yn - (yn - yt_g) * 0.86 * clamp(top) ** 0.85
+            c.save(); c.clipPath(tp, skia.ClipOp.kIntersect, True)
+            R = skia.Rect.MakeLTRB(x - w, lvl, x + w, yn + 2)
+            c.drawRect(R, _vgrad(0, lvl, 0, yn, [_mix(sand, (255, 236, 180), 0.25), sand, _mix(sand, (120, 70, 10), 0.25)], None, sa))
+            if run:
+                dip = skia.Path(); dip.moveTo(x - 0.20 * w, lvl - 1); dip.quadTo(x, lvl + 0.05 * h, x + 0.20 * w, lvl - 1); dip.close()
+                c.drawPath(dip, paint(_mix(sand, (90, 60, 20), 0.35), 0.6 * sa))
+            c.restore()
+        if bot > 0.002:
+            hgt = (yb_g - yn) * 0.84 * clamp(bot) ** 0.85
+            lvl = yb_g - hgt
+            c.save(); c.clipPath(bp, skia.ClipOp.kIntersect, True)
+            m = skia.Path()
+            m.moveTo(x - w, yb_g + 2); m.lineTo(x - w, lvl + 0.10 * hgt)
+            m.quadTo(x, lvl - 0.28 * hgt, x + w, lvl + 0.10 * hgt); m.lineTo(x + w, yb_g + 2); m.close()
+            c.drawPath(m, paint(spent, sa))
+            c.drawPath(m, _vgrad(0, lvl, 0, yb_g, [(255, 250, 230, 0.10), (0, 0, 0, 0.0), (0, 0, 0, 0.18)], None, sa))
+            c.restore()
+        if run and top > 0.002:
+            yend = yb_g - (yb_g - yn) * 0.84 * clamp(bot) ** 0.85 + 0.02 * h
+            c.drawLine(x, yn, x, max(yn, yend), paint(sand, sa, stroke=max(1.5, 0.022 * w)))
+    # glass outline and highlights
+    for P in (tp, bp):
+        c.drawPath(P, paint(GLASS, 0.46 * ga, stroke=max(1.6, 0.016 * w)))
+    hl = paint((255, 255, 255), 0.30 * ga, stroke=max(1.4, 0.022 * w)); hl.setStrokeCap(skia.Paint.kRound_Cap)
+    H = yb_g - yt_g
+    c.drawLine(x - 0.22 * w, yt_g + 0.10 * H, x - 0.27 * w, yt_g + 0.30 * H, hl)
+    c.drawLine(x - 0.27 * w, yb_g - 0.30 * H, x - 0.22 * w, yb_g - 0.12 * H, hl)
+    # the oak caps (in front)
+    for (y0, y1) in ((yb - h, yb - h + cap), (yb - cap, yb)):
+        R = skia.Rect.MakeLTRB(x - w / 2, y0, x + w / 2, y1)
+        c.drawRRect(skia.RRect.MakeRectXY(R, cap * 0.35, cap * 0.35), paint(OAK, ga))
+        c.drawRect(skia.Rect.MakeLTRB(R.left(), y0, R.right(), y0 + cap * 0.30), paint(OAK_LT, 0.6 * ga))
+        c.drawRect(skia.Rect.MakeLTRB(R.left(), y1 - cap * 0.25, R.right(), y1), paint(OAK_DK, 0.7 * ga))
+
+
+class GlassRow(Item):
+    """THE UNIT: a row (or a rack of rows) of hourglasses, ONE GLASS = ONE YEAR OF SPENDING.
+    GlassRow(x0, yb, n, t_in, lit_t=None, w=90, h=190, pitch=104, cols=None, row_pitch=None, stagger=0.025,
+             runs=(), ghost_after=None, ghost_lit_t=None, keys=None, glow_t=None, spent_from=None)
+    x0 = the first glass's centre, yb = the base line of the first row (rows stack UPWARD by row_pitch when cols is set).
+    n may be fractional (the last glass part-filled). Before lit_t every glass is a ghost (laid out, no sand); at lit_t
+    they fill left to right (stagger s each). ghost_after = k: glasses from index k stay ghosts until ghost_lit_t.
+    runs = [(i, t, dur)]: glass i's sand runs down (a year spent) from t over dur. keys = [(t, dx, dy)] moves the row.
+    spent_from = (t, k): from t, glasses with index >= k show as spent (sand at the bottom) at once."""
+    z = 30
+
+    def __init__(self, x0, yb, n, t_in, lit_t=None, w=90, h=190, pitch=104, cols=None, row_pitch=None, stagger=0.025,
+                 runs=(), ghost_after=None, ghost_lit_t=None, keys=None, glow_t=None, t_out=None, z=None, sfx=True,
+                 spent_from=None, fill_dur=0.35, dim_after=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.yb, self.n, self.w, self.h, self.pitch = x0, yb, float(n), w, h, pitch
+        self.cols = cols or int(math.ceil(self.n))
+        self.row_pitch = row_pitch or h * 1.25
+        self.lit_t = t_in if lit_t is None else lit_t
+        self.stagger, self.runs = stagger, {i: (t, d) for (i, t, d) in runs}
+        self.ghost_after, self.ghost_lit_t = ghost_after, ghost_lit_t
+        self.keys, self.glow_t, self.spent_from, self.fill_dur = keys, glow_t, spent_from, fill_dur
+        self.dim_after = dim_after                     # (t, k): from t, glasses >= k dim (they leave the comparison)
+
+    def count(self):
+        return int(math.ceil(self.n - 1e-9))
+
+    def pos(self, i):
+        r, k = divmod(i, self.cols)
+        return self.x0 + k * self.pitch, self.yb - r * self.row_pitch
+
+    def span(self):
+        """(left, top, right, bottom) of the whole row / rack"""
+        nr = (self.count() + self.cols - 1) // self.cols
+        ncol = min(self.cols, self.count())
+        return (self.x0 - self.w / 2, self.yb - (nr - 1) * self.row_pitch - self.h,
+                self.x0 + (ncol - 1) * self.pitch + self.w / 2, self.yb)
+
+    def _off(self, t):
+        if not self.keys:
+            return 0.0, 0.0
+        ks = self.keys
+        if t <= ks[0][0]:
+            return 0.0, 0.0
+        px, py, pt = 0.0, 0.0, ks[0][0]
+        for (tk, dx, dy) in ks:
+            if t < tk:
+                u = ease_in_out((t - pt) / max(1e-6, tk - pt))
+                return px + (dx - px) * u, py + (dy - py) * u
+            px, py, pt = dx, dy, tk
+        return px, py
+
+    def bounds(self, res):
+        l, t_, r, b = self.span()
+        dx = max([abs(k[1]) for k in self.keys] + [0]) if self.keys else 0
+        dy = max([abs(k[2]) for k in self.keys] + [0]) if self.keys else 0
+        return skia.Rect.MakeLTRB(l - 300 - dx, t_ - 300 - dy, r + 300 + dx, b + 300 + dy)
+
+    def cues(self):
+        out = []
+        if self.sfx and self.lit_t > 0.1:
+            out.append(("tick", self.lit_t, 0.25, {"dur": min(1.5, self.stagger * self.count() + 0.2)}))
+        if self.sfx:
+            for i, (t, d) in self.runs.items():
+                out.append(("sand", t, 0.25, {"dur": d}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        ox, oy = self._off(t)
+        n = self.count()
+        for i in range(n):
+            x, y = self.pos(i)
+            x += ox; y += oy
+            frac = 1.0 if i < n - 1 or abs(self.n - round(self.n)) < 1e-9 else self.n - math.floor(self.n)
+            tl = self.lit_t + self.stagger * i
+            if self.ghost_after is not None and i >= self.ghost_after:
+                tl = (self.ghost_lit_t if self.ghost_lit_t is not None else 1e9) + self.stagger * (i - self.ghost_after)
+            u = ease_out_cubic(ramp(t, tl, self.fill_dur))
+            ghost = 1 - u
+            top, bot, run = frac, 0.0, False
+            if i in self.runs:
+                tr, dr = self.runs[i]
+                v = ramp(t, tr, dr)
+                top, bot = frac * (1 - v), frac * v
+                run = 0 < v < 1
+            if self.spent_from and t >= self.spent_from[0] and i >= self.spent_from[1]:
+                top, bot, run = 0.0, frac, False
+            aa = a
+            if self.dim_after and t >= self.dim_after[0] and i >= self.dim_after[1]:
+                aa = a * (1 - 0.6 * ramp(t, self.dim_after[0], 0.4))
+            gl = 0.0
+            if self.glow_t is not None:
+                gl = max(0.0, 1 - abs(t - self.glow_t - 0.3) / 0.6)
+            draw_glass(c, x, y, self.w, self.h, top, bot, aa, run=run, ghost=ghost, glow=gl)
+
+
+# ====================================================================== labels and type
+
+def draw_card(c, R, a=1.0, lit=1.0, holder=True):
+    """a cream card in a brass holder (rect R is the card face)"""
+    drop(c, R.makeOutset(14, 14), 0.42 * a, 30, 16)
+    if holder:
+        H = R.makeOutset(16, 16)
+        c.drawRRect(skia.RRect.MakeRectXY(H, 10, 10), _vgrad(0, H.top(), 0, H.bottom(), [BRASS, _mix(BRASS, BRASS_DK, 0.6)], None, a))
+        c.drawRRect(skia.RRect.MakeRectXY(H, 10, 10), paint(BRASS_DK, 0.8 * a, stroke=4))
+    c.drawRect(R, paint(_mix((196, 190, 172), CARD, lit), a))
+    c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 252, 240, 0.10), (60, 50, 30, 0.08)], None, a))
+    if holder:
+        for sx in (R.left() - 2, R.right() + 2):
+            for sy in (R.top() + 26, R.bottom() - 26):
+                if R.height() > 140:
+                    c.drawCircle(sx, sy, 9, paint(BRASS_DK, a))
+                    c.drawCircle(sx - 2, sy - 2, 4, paint((250, 226, 160), 0.8 * a))
+
+
+class Card(Item):
+    """A cream card in a brass holder, laid out pale from t_in and lit at lit_t: a title (cond, or fig for a figure)
+    and sub lines (subs hidden until lit unless subs_early). (x, y) = the card's LEFT-CENTRE.
+    Card(x, y, w, h, t_in, lit_t, title, subs=(), size=None, sub_size=None, title_font='cond', title_rgb=INK, rot=0)"""
+    z = 40
+
+    def __init__(self, x, y, w, h, t_in, lit_t, title, subs=(), size=None, sub_size=None, title_font="cond",
+                 title_rgb=INK, rot=0.0, t_out=None, z=None, sfx=True, subs_early=False, title_early=True, align="left",
+                 sub_rgb=MUTE, holder=True, title_lit=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.title_lit = title_lit
+        self.x, self.y, self.w, self.h, self.lit_t, self.title = x, y, w, h, lit_t, title
+        self.subs, self.rot = list(subs), rot
+        self.size = size or h * 0.36
+        self.sub_size = sub_size or max(80, self.size * 0.6)
+        self.title_font, self.title_rgb, self.subs_early, self.title_early = title_font, title_rgb, subs_early, title_early
+        self.align, self.sub_rgb, self.holder = align, sub_rgb, holder
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - self.h * 2, self.w + 600, self.h * 4)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t is not None and self.lit_t > 0.1) else []
+
+    def _layout(self, res):
+        pad = 50.0
+        wmax = self.w - 2 * pad
+        s0 = min(self.size, kit.fit(res, self.title, wmax, self.title_font, 0.03)) if self.title else 0
+        ss = [min(self.sub_size, kit.fit(res, s, wmax, "cond", 0.04)) for s in self.subs]
+        tot = (s0 * 0.72 if self.title else 0) + sum(s * 1.30 for s in ss) - (ss[0] * 0.58 if (ss and not self.title) else 0)
+        y0 = -tot / 2 + (s0 * 0.72 if self.title else ss[0] * 0.72 if ss else 0)
+        ys, yy = [y0], y0
+        for k, s in enumerate(ss):
+            if k == 0 and not self.title:
+                ys.append(yy)
+                continue
+            yy += s * 1.30
+            ys.append(yy)
+        return pad, s0, ss, ys
+
+    def _tx(self, res, s, size, font, track, pad):
+        if self.align == "center":
+            return self.w / 2
+        return pad
+
+    def texts_for_check(self, res, t=None):
+        pad, s0, ss, ys = self._layout(res)
+        out = []
+        if self.title:
+            w = kit.text_width(res, self.title, s0, self.title_font, 0.03)
+            cx = self.x + (self.w / 2 if self.align == "center" else pad + w / 2)
+            out.append((self.title, s0, self.title_font, (cx, self.y + ys[0])))
+        for s, sz, yb in zip(self.subs, ss, ys[1:]):
+            w = kit.text_width(res, s, sz, "cond", 0.04)
+            cx = self.x + (self.w / 2 if self.align == "center" else pad + w / 2)
+            out.append((s, sz, "cond", (cx, self.y + yb)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(0, -self.h / 2, self.w, self.h)
+        draw_card(c, R, a, 0.6 + 0.4 * v, self.holder)
+        pad, s0, ss, ys = self._layout(res)
+        al = "center" if self.align == "center" else "left"
+        tx = self.w / 2 if self.align == "center" else pad
+        ta = a * (1.0 if self.title_early else v)
+        if self.title:
+            vt = 1.0 if self.title_lit else v
+            draw_text(c, res, self.title, tx, ys[0], s0, self.title_font, _mix((150, 142, 124), self.title_rgb, vt), ta, 0.03, al)
+        for s, sz, yb in zip(self.subs, ss, ys[1:]):
+            sv = 1.0 if self.subs_early else v
+            if sv > 0:
+                draw_text(c, res, s, tx, yb, sz, "cond", self.sub_rgb, a * sv, 0.04, al)
+        c.restore()
+
+
+class Paint(kit.Txt):
+    """Cream sign-writing on the green panel. Before lit_t it shows as a faint ghost (laid out, not readable) when
+    ghost=True, else hidden. Paint(text, x, y, size, t_in, lit_t=None, rgb=CREAM, font='cond', ghost=False, **Txt_kwargs).
+    y is the baseline."""
+
+    def __init__(self, text, x, y, size, t_in, lit_t=None, rgb=CREAM, font="cond", ghost=False, **k):
+        k.setdefault("track", 0.04)
+        super().__init__(text, x, y, size, t_in, rgb=rgb, font=font, **k)
+        self.lit_t, self.lit_rgb, self.ghost = lit_t, rgb, ghost
+
+    def draw(self, c, res, t):
+        if self.lit_t is not None:
+            v = ramp(t, self.lit_t, 0.25)
+            if v <= 0 and not self.ghost:
+                return
+            self.rgb = _mix(GHOSTP, self.lit_rgb, v) if self.ghost else self.lit_rgb
+            if not self.ghost:
+                a0 = self.alpha
+                self.alpha = a0 * v
+                super().draw(c, res, t)
+                self.alpha = a0
+                return
+        super().draw(c, res, t)
+
+
+class LitTxt(kit.Txt):
+    """kit Txt drawn in dim_rgb from t_in until lit_t, then lit to rgb over 0.3 s."""
+
+    def __init__(self, text, x, y, size, t_in, lit_t, rgb=CREAM, dim_rgb=GHOSTP, **k):
+        super().__init__(text, x, y, size, t_in, rgb=rgb, **k)
+        self.lit_t, self.lit_rgb, self.dim_rgb = lit_t, rgb, dim_rgb
+
+    def draw(self, c, res, t):
+        v = ramp(t, self.lit_t, 0.3)
+        self.rgb = _mix(self.dim_rgb, self.lit_rgb, v)
+        super().draw(c, res, t)
+
+
+class FracTxt(Item):
+    """'33⅓'-style figure on the panel: whole in `font`, the fraction in the serif face. (x, y) = baseline anchor."""
+    z = 70
+
+    def __init__(self, whole, frac, x, y, size, t_in, rgb=SAND_LT, font="fig", align="left", t_out=None, z=None,
+                 lit_t=None, dim_rgb=GHOSTP):
+        super().__init__(t_in, t_out, z, False)
+        self.whole, self.frac, self.x, self.y, self.size, self.rgb, self.font, self.align = whole, frac, x, y, size, rgb, font, align
+        self.lit_t, self.dim_rgb = lit_t, dim_rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.size * 4, self.y - self.size * 1.5, self.size * 8, self.size * 2.5)
+
+    def texts_for_check(self, res, t=None):
+        w = kit.text_width(res, self.whole + "0", self.size, self.font, 0.01)
+        cx = self.x + w / 2 if self.align == "left" else self.x - w / 2 if self.align == "right" else self.x
+        return [(self.whole + self.frac, self.size, self.font, (cx, self.y))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        rgb = self.rgb if self.lit_t is None else _mix(self.dim_rgb, self.rgb, ramp(t, self.lit_t, 0.3))
+        c.drawCircle(self.x, self.y, 0.1, paint(rgb, 0))
+        frac_text(c, res, self.whole, self.frac, self.x + 4, self.y + 5, self.size, self.font, (0, 0, 0), 0.35 * a, 0.01, self.align)
+        frac_text(c, res, self.whole, self.frac, self.x, self.y, self.size, self.font, rgb, a, 0.01, self.align)
+
+
+# ===================================================================== the world
+
+class ShelfBoard(Item):
+    """THE HOURGLASS SHELVES, the whole world (see the module docstring).
+    ShelfBoard(stations=[(x, y, label)], ulabels=[(x, y, label)], jlabels=[(x, y, numeral, title, sub, label)],
+               extent=EXTENT, legend=(...)). base(c, res, rect, t) draws the plain board inside rect."""
+    z = -90
+
+    def __init__(self, stations, ulabels, jlabels, extent=EXTENT, legend=()):
+        super().__init__(-1.0, None, None, False)
+        self.stations, self.ulabels, self.jlabels, self.legend = stations, ulabels, jlabels, legend
+        l, t, r, b = extent
+        self.rect = skia.Rect.MakeLTRB(l, t, r, b)
+        self.wall = skia.Rect.MakeLTRB(X_END_L, TOP_Y - 260, X_END_R, row_y(NROW) + SHELF_Y + SHELF_T + 180)
+        self.legend_rect = skia.Rect.MakeXYWH(X_END_L + 300, self.wall.bottom() + 150, 8800, 760)
+        self.codes = [(x - SW_W / 2 + 60, y + RAIL_Y, lab) for (x, y, lab) in stations]
+        self.props = []                                    # small things on the shelves beside the uprights
+        for ch in range(1, NROW + 1):
+            for p in range(-1, NCOL + 1):
+                for side in (-1, 1):
+                    xx = p * CX + side * 2260
+                    h = _hash(ch * 13.1 + p * 3.7 + side)
+                    if X_END_L + 600 < xx < X_END_R - 600 and h < 0.62:
+                        self.props.append((xx, row_y(ch) + SHELF_Y, h, _hash(p * 9.3 + ch * 1.7 + side)))
+        self.boards = [(x, y) for (x, y, _l) in ulabels] + [(j[0], j[1]) for j in jlabels]
+
+    def bounds(self, res):
+        return self.rect
+
+    def base(self, c, res, rect, t, shadow=True):
+        c.drawRect(rect, paint(BG, 1.0))
+        self._paint(c, res, rect, None)
+
+    def draw(self, c, res, t):
+        self._paint(c, res, res.view.makeOutset(400, 400), t)
+
+    def _paint(self, c, res, rect0, t):
+        rect = skia.Rect.MakeLTRB(max(rect0.left(), self.rect.left()), max(rect0.top(), self.rect.top()),
+                                  min(rect0.right(), self.rect.right()), min(rect0.bottom(), self.rect.bottom()))
+        if rect.width() <= 0 or rect.height() <= 0:
+            return
+        sc = abs(c.getTotalMatrix().getScaleX()) + abs(c.getTotalMatrix().getSkewX())
+        if sc > 0.11:
+            self._static(c, res, rect, sc)
+        else:
+            cs = 0.10
+            key = ("shelfboard", id(self), cs)
+            if key not in res.cache:
+                R = self.rect
+                w, h = int(R.width() * cs) + 2, int(R.height() * cs) + 2
+                surf = skia.Surface.MakeRaster(skia.ImageInfo.Make(w, h, skia.ColorType.kRGBA_8888_ColorType,
+                                                                   skia.AlphaType.kPremul_AlphaType))
+                with surf as cc:
+                    cc.clear(skia.Color(0, 0, 0, 0)); cc.scale(cs, cs); cc.translate(-R.left(), -R.top())
+                    cc.drawRect(R, paint(BG, 1.0))
+                    self._static(cc, res, R, cs)
+                res.cache[key] = surf.makeImageSnapshot().withDefaultMipmaps()
+            img = res.cache[key]
+            R = self.rect
+            src = skia.Rect.MakeLTRB((rect.left() - R.left()) * cs, (rect.top() - R.top()) * cs,
+                                     (rect.right() - R.left()) * cs, (rect.bottom() - R.top()) * cs)
+            c.drawImageRect(img, src, rect, SAMPLING, skia.Paint(AntiAlias=True), skia.Canvas.kStrict_SrcRectConstraint)
+
+    def _static(self, c, res, rect, k):
+        c.drawRect(rect, paint(BG, 1.0))
+        W = self.wall
+        # the room's floor glow below the shelving and a soft shadow of the whole unit
+        if _rect_hit(rect, W.makeOutset(800, 800)):
+            c.drawRect(W.makeOffset(-160, 220), paint((0, 0, 0), 0.6, blur=160))
+        inner = skia.Rect.MakeLTRB(W.left() + 300, TOP_Y, W.right() - 300, W.bottom() - 180)
+        Ri = skia.Rect.MakeLTRB(max(rect.left(), inner.left()), max(rect.top(), inner.top()),
+                                min(rect.right(), inner.right()), min(rect.bottom(), inner.bottom()))
+        if Ri.width() > 0 and Ri.height() > 0:
+            _tile(c, plank_tex(), Ri, 1200.0, skia.Paint(), off=(0.0, 0.0), tile_h=1200.0)
+        # each bay: darker at the top (under the shelf above), warmer lower down; the shelf's shadow on the panel
+        for ch in range(1, NROW + 1):
+            y = row_y(ch)
+            bay = skia.Rect.MakeLTRB(inner.left(), y - RY + SHELF_Y + SHELF_T, inner.right(), y + SHELF_Y)
+            if not _rect_hit(rect, bay.makeOutset(0, 300)):
+                continue
+            c.drawRect(bay, _vgrad(0, bay.top(), 0, bay.bottom(), [(0, 0, 0, 0.55), (0, 0, 0, 0.18), (0, 0, 0, 0.0), (255, 220, 160, 0.05)],
+                                   [0.0, 0.12, 0.45, 1.0]))
+        # the shelves (oak boards with a brass label rail) and the crown
+        for ch in range(0, NROW + 1):
+            y = row_y(ch) if ch > 0 else row_y(1) - RY
+            top = y + SHELF_Y
+            B = skia.Rect.MakeLTRB(W.left(), top, W.right(), top + SHELF_T)
+            if not _rect_hit(rect, B.makeOutset(200, 400)):
+                continue
+            c.drawRect(skia.Rect.MakeLTRB(W.left(), top + SHELF_T, W.right(), top + SHELF_T + 260),
+                       _vgrad(0, top + SHELF_T, 0, top + SHELF_T + 260, [(0, 0, 0, 0.62), (0, 0, 0, 0.0)]))
+            draw_oak(c, B)
+            c.drawRect(skia.Rect.MakeLTRB(W.left(), top - 16, W.right(), top + 6), paint(OAK_LT, 0.85))
+            c.drawLine(W.left(), top + SHELF_T, W.right(), top + SHELF_T, paint(OAK_DK, 0.9, stroke=6))
+            if ch > 0:
+                rail = skia.Rect.MakeLTRB(W.left() + 320, y + RAIL_Y, W.right() - 320, y + RAIL_Y + RAIL_H)
+                if _rect_hit(rect, rail):
+                    c.drawRect(rail, _vgrad(0, rail.top(), 0, rail.bottom(), [(240, 206, 130), BRASS, BRASS_DK]))
+                    c.drawLine(rail.left(), rail.top() + 8, rail.right(), rail.top() + 8, paint((255, 238, 190), 0.5, stroke=4))
+                    x_ = math.floor((max(rect.left(), rail.left())) / 900.0) * 900.0
+                    while x_ < min(rect.right(), rail.right()):
+                        c.drawCircle(x_ + 450, rail.centerY(), 9, paint(BRASS_DK, 0.9))
+                        x_ += 900.0
+        # uprights between bays and the two sides
+        xs = [(p + 0.5) * CX for p in range(-1, NCOL)]
+        for x in xs + [W.left() + 150, W.right() - 150]:
+            wd = UP_W if x in xs else 300.0
+            U = skia.Rect.MakeLTRB(x - wd / 2, TOP_Y - 260, x + wd / 2, W.bottom())
+            if not _rect_hit(rect, U.makeOutset(400, 0)):
+                continue
+            c.drawRect(skia.Rect.MakeLTRB(U.left() - 220, U.top(), U.left(), U.bottom()),
+                       _vgrad(U.left() - 220, 0, U.left(), 0, [(0, 0, 0, 0.0), (0, 0, 0, 0.42)]))
+            draw_oak(c, U, vertical=True)
+            c.drawLine(U.right() - 4, U.top(), U.right() - 4, U.bottom(), paint((255, 236, 196), 0.30, stroke=6))
+        # the shelves run in front of the uprights: redraw their fronts over them
+        for ch in range(0, NROW + 1):
+            y = row_y(ch) if ch > 0 else row_y(1) - RY
+            top = y + SHELF_Y
+            for x in xs:
+                F = skia.Rect.MakeLTRB(x - UP_W / 2 - 4, top - 16, x + UP_W / 2 + 4, top + SHELF_T)
+                if _rect_hit(rect, F):
+                    draw_oak(c, F)
+                    c.drawRect(skia.Rect.MakeLTRB(F.left(), top - 16, F.right(), top + 6), paint(OAK_LT, 0.85))
+                    if ch > 0:
+                        c.drawRect(skia.Rect.MakeLTRB(F.left(), y + RAIL_Y, F.right(), y + RAIL_Y + RAIL_H),
+                                   _vgrad(0, y + RAIL_Y, 0, y + RAIL_Y + RAIL_H, [(240, 206, 130), BRASS, BRASS_DK]))
+        # ladders at the turns (row ch -> row ch + 1), leaning on the brass rod at the top of row ch's bay
+        for ch in range(1, NROW):
+            lx = ladder_x(ch)
+            y0, y1 = row_y(ch) - 1500, row_y(ch + 1) + SHELF_Y
+            if not _rect_hit(rect, skia.Rect.MakeLTRB(lx - 700, y0 - 200, lx + 700, y1 + 200)):
+                continue
+            self._ladder(c, lx, y0, y1)
+        # props beside the uprights
+        for (px, py, h1, h2) in self.props:
+            if _rect_hit(rect, skia.Rect.MakeXYWH(px - 600, py - 700, 1200, 900)):
+                self._prop(c, px, py, h1, h2)
+        # station codes on small brass plaques on the rail
+        if k > 0.05:
+            for (xx, yy, lab) in self.codes:
+                R = skia.Rect.MakeXYWH(xx, yy - 6, 170, RAIL_H + 12)
+                if _rect_hit(rect, R.makeOutset(100, 100)):
+                    c.drawRect(R, paint((232, 200, 130), 1.0)); c.drawRect(R, paint(BRASS_DK, 0.9, stroke=4))
+                    draw_text(c, res, lab, R.centerX(), R.bottom() - 18, 54, "condb", (70, 52, 20), 0.95, 0.04, "center")
+        # the J / U frames
+        for (x, y) in self.boards:
+            Rb = skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2 - 80, PLATE_W, PLATE_H)
+            if _rect_hit(rect, Rb.makeOutset(300, 300)):
+                self._frame(c, Rb)
+        for (x, y, num, title, sub, _l) in self.jlabels:
+            if _rect_hit(rect, skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2, PLATE_W, PLATE_H)):
+                self._jplate(c, res, x, y, num, title, sub)
+        if self.legend and _rect_hit(rect, self.legend_rect.makeOutset(200, 200)):
+            L = self.legend_rect
+            draw_card(c, L)
+            for i, s in enumerate(self.legend):
+                sz = 170 if i == 0 else 104
+                sz = min(sz, kit.fit(res, s, L.width() - 300, "cond", 0.05))
+                draw_text(c, res, s, L.left() + 150, L.top() + 210 + i * 190 - (20 if i == 0 else 0), sz, "cond",
+                          INK if i == 0 else MUTE, 0.95, 0.05, "left")
+
+    def _frame(self, c, R):
+        drop(c, R.makeOutset(30, 30), 0.5, 60, 30)
+        O = R.makeOutset(60, 60)
+        pth = skia.Path(); pth.addRect(O); pth.addRect(R); pth.setFillType(skia.PathFillType.kEvenOdd)
+        c.save(); c.clipPath(pth, skia.ClipOp.kIntersect, True)
+        draw_oak(c, O, tile=1800.0)
+        c.restore()
+        c.drawRect(R, paint(PANEL_DK, 0.35))
+        c.drawRect(R, paint(OAK_DK, 0.9, stroke=8))
+        c.drawRect(O, paint(OAK_DK, 0.7, stroke=6))
+        for (cx_, cy_) in ((O.left(), O.top()), (O.right(), O.top()), (O.left(), O.bottom()), (O.right(), O.bottom())):
+            q = skia.Rect.MakeXYWH(cx_ - 70, cy_ - 70, 140, 140)
+            c.drawRect(q, paint(BRASS, 1.0)); c.drawRect(q, paint(BRASS_DK, 0.9, stroke=5))
+
+    def _ladder(self, c, lx, y0, y1):
+        """a library ladder: two oak rails, rungs, brass hooks at the top"""
+        lean = 160.0
+        for sx in (-230, 230):
+            p = skia.Path(); p.moveTo(lx + sx + lean, y0); p.lineTo(lx + sx, y1)
+            c.drawPath(p, paint(SH, 0.45, stroke=70, blur=26) if False else paint(SH, 0.0))
+        for sx in (-230, 230):
+            a_ = skia.Point(lx + sx + lean, y0); b_ = skia.Point(lx + sx, y1)
+            sh = skia.Path(); sh.moveTo(a_.x() - 90, a_.y() + 60); sh.lineTo(b_.x() - 90, b_.y() + 40)
+            c.drawPath(sh, paint(SH, 0.35, stroke=60, blur=22))
+        n = int((y1 - y0) / 330)
+        for i in range(1, n + 1):
+            yy = y0 + (y1 - y0) * i / (n + 1)
+            u = (yy - y0) / (y1 - y0)
+            xa, xb = lx - 230 + lean * (1 - u), lx + 230 + lean * (1 - u)
+            c.drawLine(xa - 80, yy + 50, xb - 80, yy + 50, paint(SH, 0.30, stroke=40, blur=14))
+            c.drawRect(skia.Rect.MakeLTRB(xa, yy - 22, xb, yy + 22), paint(OAK, 1.0))
+            c.drawRect(skia.Rect.MakeLTRB(xa, yy - 22, xb, yy - 10), paint(OAK_LT, 0.8))
+        for sx in (-230, 230):
+            p = skia.Path(); p.moveTo(lx + sx + lean, y0); p.lineTo(lx + sx, y1)
+            c.drawPath(p, paint(OAK_DK, 1.0, stroke=74))
+            c.drawPath(p, paint(OAK, 1.0, stroke=56))
+            hk = skia.Rect.MakeXYWH(lx + sx + lean - 40, y0 - 90, 80, 120)
+            c.drawRect(hk, paint(BRASS, 1.0))
+
+    def _prop(self, c, x, y, h1, h2):
+        """small things standing on the shelf beside the uprights: books, a brass scoop, a linen sand bag"""
+        if h1 < 0.26:                                         # three old books standing, one leaning
+            cols = [(118, 54, 40), (52, 70, 86), (150, 120, 70), (70, 84, 56)]
+            xx = x - 260
+            for j in range(3):
+                bw, bh = 90 + 30 * _hash(h2 * 10 + j), 520 + 140 * _hash(h2 * 7 + j)
+                R = skia.Rect.MakeLTRB(xx, y - bh, xx + bw, y)
+                drop(c, R, 0.35, 30, 14)
+                c.drawRect(R, paint(cols[(j + int(h2 * 4)) % 4], 1.0))
+                c.drawRect(skia.Rect.MakeLTRB(R.left(), R.top() + 70, R.right(), R.top() + 92), paint(BRASS, 0.7))
+                c.drawRect(skia.Rect.MakeLTRB(R.left(), R.bottom() - 92, R.right(), R.bottom() - 70), paint(BRASS, 0.7))
+                c.drawRect(R, paint((0, 0, 0), 0.35, stroke=4))
+                xx += bw + 6
+        elif h1 < 0.44:                                       # a brass scoop lying on the shelf
+            p = skia.Path(); p.addRoundRect(skia.Rect.MakeLTRB(x - 230, y - 120, x + 110, y), 50, 50)
+            drop(c, p.getBounds(), 0.35, 26, 14)
+            c.drawPath(p, _vgrad(0, y - 120, 0, y, [(244, 214, 140), BRASS, BRASS_DK]))
+            c.drawRect(skia.Rect.MakeLTRB(x + 100, y - 70, x + 330, y - 34), paint(OAK_DK, 1.0))
+            c.drawOval(skia.Rect.MakeLTRB(x - 230, y - 120, x - 150, y), paint(BRASS_DK, 0.8))
+        else:                                                 # a small linen bag of sand, tied with string
+            p = skia.Path(); p.moveTo(x - 200, y); p.cubicTo(x - 260, y - 160, x - 170, y - 300, x - 60, y - 330)
+            p.lineTo(x + 60, y - 330); p.cubicTo(x + 170, y - 300, x + 260, y - 160, x + 200, y); p.close()
+            drop(c, p.getBounds(), 0.35, 30, 16)
+            c.save(); c.clipPath(p, skia.ClipOp.kIntersect, True)
+            _tile(c, linen_tex(), p.getBounds(), 300.0, skia.Paint())
+            c.drawRect(p.getBounds(), _vgrad(x - 260, 0, x + 260, 0, [(255, 250, 230, 0.12), (0, 0, 0, 0.0), (40, 30, 10, 0.25)]))
+            c.restore()
+            c.drawLine(x - 70, y - 300, x + 70, y - 300, paint((120, 96, 60), 1.0, stroke=14))
+            q = skia.Path(); q.moveTo(x - 50, y - 330); q.lineTo(x - 90, y - 400); q.lineTo(x + 90, y - 400); q.lineTo(x + 50, y - 330)
+            c.drawPath(q, paint(LINEN, 1.0))
+
+    def _jplate(self, c, res, x, y, num, title, sub):
+        R = skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2 - 80, PLATE_W, PLATE_H)
+        draw_text(c, res, num, R.left() + 260, y + 260, 620, "fig", CREAM, 0.92, 0.0, "left")
+        tx = R.left() + 260 + kit.text_width(res, num, 620, "fig", 0.0) + 170
+        wmax = R.right() - 200 - tx
+        s1 = min(250, kit.fit(res, title, wmax, "fig", 0.01))
+        draw_text(c, res, title, tx, y + 10, s1, "fig", CREAM, 0.96, 0.01, "left")
+        s2 = min(118, kit.fit(res, sub, wmax, "cond", 0.06))
+        draw_text(c, res, sub, tx, y + 230, s2, "cond", CMUTE, 0.95, 0.06, "left")
+
+
+class WindowLight(Item):
+    """Warm window light lying on the wall: one soft patch (with two mullion shadows) per bay, world-fixed, drifting
+    slowly LEFT as the film goes on (the afternoon passing). Screen-blended, faint; drawn over everything."""
+    z = 96
+
+    def __init__(self, stations, strength=0.10, drift=0.55, t_in=-1.0):
+        super().__init__(t_in, None, None, False)
+        self.pts = [(x, y) for (x, y, _l) in stations]
+        self.strength, self.drift = strength, drift
+
+    def draw(self, c, res, t):
+        v = res.view
+        dx = -self.drift * (t or 0.0)
+        for (x, y) in self.pts:
+            cx = x + 900 + dx
+            if cx - 2600 > v.right() or cx + 2600 < v.left() or y - 1800 > v.bottom() or y + 1500 < v.top():
+                continue
+            p = skia.Path()
+            p.moveTo(cx - 600, y - 1650); p.lineTo(cx + 900, y - 1650); p.lineTo(cx + 300, y + 780); p.lineTo(cx - 1200, y + 780)
+            p.close()
+            lp = paint((255, 214, 150), self.strength, blur=160)
+            lp.setBlendMode(skia.BlendMode.kScreen)
+            c.drawPath(p, lp)
+            for mx in (0.36, 0.66):
+                q = skia.Path()
+                a0 = cx - 600 + 1500 * mx
+                q.moveTo(a0 - 30, y - 1650); q.lineTo(a0 + 30, y - 1650); q.lineTo(a0 - 570, y + 780); q.lineTo(a0 - 630, y + 780)
+                q.close()
+                c.drawPath(q, paint((0, 0, 0), self.strength * 0.5, blur=40))
+
+
+# ===================================================================== generic marks (from L036, recoloured)
+
+class Rule(Item):
+    """A straight line that draws on from a to b. Rule((x0, y0), (x1, y1), t_in, dur=0.5, width=12, rgb=CREAM, dash=None)"""
+    z = 60
+
+    def __init__(self, a, b, t_in, dur=0.5, width=12, rgb=None, dash=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.dur, self.wd, self.dash = a, b, dur, width, dash
+        self.rgb = rgb if rgb is not None else CREAM
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 200, min(y0, y1) - 200, max(x0, x1) + 200, max(y0, y1) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        p = paint(self.rgb, a, stroke=self.wd)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawLine(x0, y0, x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, p)
+
+
+class Arrow(Rule):
+    """A Rule with an arrowhead at b.  Arrow((x0, y0), (x1, y1), t_in, dur=0.5, width=14, head=70)"""
+
+    def __init__(self, a, b, t_in, dur=0.5, width=14, head=70, **k):
+        super().__init__(a, b, t_in, dur, width, **k)
+        self.head = head
+
+    def draw(self, c, res, t):
+        super().draw(c, res, t)
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0.05 or a <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        ex, ey = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+        th = math.atan2(y1 - y0, x1 - x0); h = self.head * clamp(u * 3)
+        p = skia.Path()
+        p.moveTo(ex + math.cos(th) * h * 0.5, ey + math.sin(th) * h * 0.5)
+        p.lineTo(ex + math.cos(th + 2.5) * h, ey + math.sin(th + 2.5) * h)
+        p.lineTo(ex + math.cos(th - 2.5) * h, ey + math.sin(th - 2.5) * h)
+        p.close()
+        c.drawPath(p, paint(self.rgb, a))
+
+
+class Bracket(Item):
+    """A bracket drawn on: a line from x0 to x1 at y with end ticks `tick` long (positive = down)."""
+    z = 55
+
+    def __init__(self, x0, x1, y, t_in, tick=60, dur=0.45, width=12, rgb=SAND_LT, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.tick, self.dur, self.wd, self.rgb = x0, x1, y, tick, dur, width, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.x0, self.x1) - 200, self.y - abs(self.tick) - 200, max(self.x0, self.x1) + 200,
+                                  self.y + abs(self.tick) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        xe = self.x0 + (self.x1 - self.x0) * u
+        c.drawLine(self.x0, self.y + self.tick, self.x0, self.y, p)
+        c.drawLine(self.x0, self.y, xe, self.y, p)
+        if u > 0.98:
+            c.drawLine(self.x1, self.y, self.x1, self.y + self.tick, p)
+
+
+class Ring(Item):
+    """A painted ring (stroke) drawn on clockwise from 12 o'clock. Ring(x, y, r, t_in, width=10, rgb=SAND_LT)"""
+    z = 45
+
+    def __init__(self, x, y, r, t_in, width=12, rgb=SAND_LT, dur=0.35, dash=None, ry=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.wd, self.rgb, self.dur, self.dash = x, y, r, width, rgb, dur, dash
+        self.ry = ry or r
+
+    def bounds(self, res):
+        R = max(self.r, self.ry) + self.wd + 100
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        R = skia.Rect.MakeLTRB(self.x - self.r, self.y - self.ry, self.x + self.r, self.y + self.ry)
+        path = skia.Path(); path.addArc(R, -90, 359.9 * u)
+        c.drawPath(path, p)
+
+
+class Ping(Item):
+    """A gold pulse from a point (something lands): two expanding rings. Ping(x, y, t_in, r=260, rings=2)"""
+    z = 48
+
+    def __init__(self, x, y, t_in, r=260, rings=2, t_out=None, z=None, sfx=True, rgb=SAND_LT):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.rings, self.rgb = x, y, r, rings, rgb
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_in + 1.4
+
+    def bounds(self, res):
+        R = self.r * 3
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.45, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        for k in range(self.rings):
+            u = ramp(t, self.t_in + 0.16 * k, 0.9)
+            if 0 < u < 1:
+                rr = self.r * (0.4 + 2.0 * ease_out_cubic(u))
+                c.drawCircle(self.x, self.y, rr, paint(self.rgb, 0.8 * (1 - u), stroke=max(6.0, self.r * 0.07)))
+
+
+def wrap_words(res, text, size, width, font="serif", track=0.0):
+    """Split text into lines no wider than width (greedy, at spaces). ' '.join(lines) == text."""
+    words, lines, cur = text.split(" "), [], ""
+    for w_ in words:
+        nxt = (cur + " " + w_) if cur else w_
+        if cur and kit.text_width(res, nxt, size, font, track) > width:
+            lines.append(cur); cur = w_
+        else:
+            cur = nxt
+    if cur:
+        lines.append(cur)
+    assert " ".join(lines) == text
+    return lines
+
+
+class BoardBand(Item):
+    """The caption mask: the plain board over everything below `top` (a fraction of the frame height), soft edge."""
+    z = 95
+
+    def __init__(self, film, board, top=0.80, soft=0.03, t_in=-1.0, t_out=None):
+        super().__init__(t_in, t_out, None, False)
+        self.board, self.top, self.soft = board, top, soft
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        size = c.getBaseLayerSize()
+        W, H = size.width(), size.height()
+        y0, y1 = H * (self.top - self.soft), H * self.top
+        m = c.getTotalMatrix()
+        c.save(); c.resetMatrix()
+        band = skia.Rect.MakeLTRB(0, y0, W, H)
+        lp = skia.Paint(); lp.setAlphaf(a)
+        c.saveLayer(band, lp)
+        c.setMatrix(m)
+        inv = skia.Matrix()
+        if m.invert(inv):
+            pts = [inv.mapXY(x_, y_) for x_, y_ in ((0, y0), (W, y0), (0, H), (W, H))]
+            xs_, ys_ = [p_.x() for p_ in pts], [p_.y() for p_ in pts]
+            r_ = skia.Rect.MakeLTRB(min(xs_) - 40, min(ys_) - 40, max(xs_) + 40, max(ys_) + 40)
+        else:
+            r_ = res.view
+        self.board.base(c, res, r_, t)
+        c.resetMatrix()
+        g = skia.GradientShader.MakeLinear([skia.Point(0, y0), skia.Point(0, y1)], [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, 255)])
+        mp = skia.Paint(); mp.setShader(g); mp.setBlendMode(skia.BlendMode.kDstIn)
+        c.drawRect(band, mp)
+        c.restore(); c.restore()
+
+
+class Veil(Item):
+    """Lets an old station sink back into the wall: the plain board drawn over a world rect at `strength`."""
+    z = 90
+
+    def __init__(self, board, x0, y0, x1, y1, t_in, t_out=None, strength=0.8, dur=0.5, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.board, self.strength, self.dur = board, strength, dur
+        self.rect = skia.Rect.MakeLTRB(min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+
+    def bounds(self, res):
+        return self.rect
+
+    def draw(self, c, res, t):
+        a = ease_in_out(ramp(t, self.t_in, self.dur)) * self.fade(t) * self.strength
+        v = res.view
+        r = skia.Rect.MakeLTRB(max(self.rect.left(), v.left()), max(self.rect.top(), v.top()),
+                               min(self.rect.right(), v.right()), min(self.rect.bottom(), v.bottom()))
+        if a <= 0 or r.width() <= 0 or r.height() <= 0:
+            return
+        c.saveLayerAlpha(r, int(255 * clamp(a)))
+        c.clipRect(r)
+        self.board.base(c, res, r, None, shadow=False)
+        c.restore()
+
+
+class Flash(Item):
+    """A plate is struck: a soft flash over it, a gold frame that grows and fades, a small shake (sound "stamp")."""
+    z = 74
+
+    def __init__(self, x, y, w, h, t_in, t_out=None, sfx=True, shake=True, flash=0.20):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.w, self.h, self.shake, self.flash = x, y, w, h, shake, flash
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_in + 0.8
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.55, {})] if self.sfx else []
+
+    def shakes(self):
+        return [(self.t_in + 0.03, 4, 0.2)] if self.shake else []
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.6)
+        if u <= 0 or u >= 1:
+            return
+        fl = (1 - u) ** 2
+        r = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        p = paint((255, 246, 230), self.flash * fl); p.setBlendMode(skia.BlendMode.kScreen)
+        c.drawRect(r, p)
+        s = 1 + 0.12 * ease_out_cubic(u)
+        rr = skia.Rect.MakeXYWH(self.x - self.w * s / 2, self.y - self.h * s / 2, self.w * s, self.h * s)
+        c.drawRect(rr, paint(SAND_LT, 0.7 * fl, stroke=22))
+
+
+class PayoffPlate(Item):
+    """The chapter's payoff SIGN-WRITTEN into its U frame at t_in (left -> right, line by line): a kicker, the line,
+    and the accent line in gold. PayoffPlate(x, y, t_in, kicker, line, accent)"""
+    z = 64
+
+    def __init__(self, x, y, t_in, kicker="", line="", accent="", t_out=None, sfx=True, dur=0.55):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.kicker, self.line, self.accent, self.dur = x, y - 80, kicker, line, accent, dur
+        self.w = PLATE_W - 500
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - PLATE_W, self.y - PLATE_H, PLATE_W * 2, PLATE_H * 2)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.5, {})] if self.sfx else []
+
+    def _sizes(self, res):
+        return (124, min(170, kit.fit(res, self.line, self.w, "cond", 0.02)),
+                min(230, kit.fit(res, self.accent or " ", self.w, "fig", 0.01)))
+
+    def texts_for_check(self, res, t=None):
+        s0, s1, s2 = self._sizes(res)
+        return [(self.kicker, s0, "cond", (self.x, self.y - 360)), (self.line, s1, "cond", (self.x, self.y + 20)),
+                (self.accent, s2, "fig", (self.x, self.y + 390))]
+
+    def draw(self, c, res, t):
+        f = self.fade(t)
+        if f <= 0 or t < self.t_in:
+            return
+        s0, s1, s2 = self._sizes(res)
+        rows = [(self.kicker, s0, "cond", CMUTE, self.y - 360, 0.12, 0.0),
+                (self.line, s1, "cond", CREAM, self.y + 20, 0.02, 0.12),
+                (self.accent, s2, "fig", SAND_LT, self.y + 390, 0.01, 0.30)]
+        for (txt, sz, font, rgb, yb, tr, dly) in rows:
+            u = ease_in_out(ramp(t, self.t_in + dly, self.dur))
+            if u <= 0 or not txt:
+                continue
+            w = kit.text_width(res, txt, sz, font, tr)
+            x0 = self.x - w / 2
+            c.save(); c.clipRect(skia.Rect.MakeLTRB(x0 - 40, yb - sz * 1.2, x0 - 40 + (w + 80) * u, yb + sz * 0.4))
+            draw_text(c, res, txt, self.x, yb, sz, font, rgb, f, tr, "center")
+            c.restore()
+
+
+class NumeralLit(Item):
+    """A J plate's numeral is re-painted GOLD as its chapter starts (a small flash, a ring). (x, y) = the plate's centre."""
+    z = 64
+
+    def __init__(self, x, y, t_in, numeral, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.numeral = x, y, numeral
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - PLATE_W, self.y - PLATE_H, PLATE_W * 2, PLATE_H * 2)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.45, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.15)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - PLATE_W / 2, self.y - PLATE_H / 2 - 80, PLATE_W, PLATE_H)
+        draw_text(c, res, self.numeral, R.left() + 260, self.y + 260, 620, "fig", SAND_LT, a, 0.0, "left")
+        fl = (1 - ramp(t, self.t_in, 0.5)) ** 2
+        if fl > 0:
+            c.drawRect(R.makeOutset(60 + 160 * (1 - fl), 60 + 160 * (1 - fl)), paint(SAND_LT, 0.55 * fl, stroke=22))
+
+
+def type_fade(it, t_fade, dur=0.5):
+    """(for the finale) make the type an item draws itself fade from t_fade (the drawing stays)"""
+    it.type_out = t_fade
+    d0 = it.draw
+
+    def draw(c, res, t, _d0=d0):
+        k = 1 - ramp(t, t_fade, dur)
+        old = _TYPE_A[0]
+        _TYPE_A[0] = old * k
+        try:
+            _d0(c, res, t)
+        finally:
+            _TYPE_A[0] = old
+    it.draw = draw
+    return it
+
+
+# ===================================================================== chapter-1 objects (reusable)
+
+class LyingGlass(Item):
+    """An hourglass LYING ON ITS SIDE in an oak cradle (an open question: time not yet started), a brass disc with a
+    letter on the cradle. stand_t stands it up (it turns upright and its gold sand starts to run): later stages draw a
+    NEW LyingGlass(..., stand_t=) where each question is answered. (x, yb) = the cradle's centre and base (the shelf);
+    w, h = the glass's cap width and height when upright. LyingGlass(x, yb, w, h, t_in, letter, lit_t=None, stand_t=None)"""
+    z = 34
+
+    def __init__(self, x, yb, w, h, t_in, letter, lit_t=None, stand_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.w, self.h, self.letter, self.lit_t, self.stand_t = x, yb, w, h, letter, lit_t, stand_t
+
+    def bounds(self, res):
+        R = max(self.w, self.h)
+        return skia.Rect.MakeLTRB(self.x - R, self.yb - R * 1.3, self.x + R, self.yb + 200)
+
+    def cues(self):
+        out = []
+        if self.sfx and self.lit_t is not None and self.lit_t > 0.1:
+            out.append(("pop", self.lit_t, 0.3, {}))
+        if self.sfx and self.stand_t is not None:
+            out.append(("slide", self.stand_t, 0.4, {}))
+            out.append(("sand", self.stand_t + 0.8, 0.2, {"dur": 2.0}))
+        return out
+
+    def disc_xy(self):
+        return self.x, self.yb - 0.25 * self.w
+
+    def texts_for_check(self, res, t=None):
+        dx, dy = self.disc_xy()
+        return [(self.letter, 0.30 * self.w, "fig", (dx, dy + 0.11 * self.w))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, yb, w, h = self.x, self.yb, self.w, self.h
+        u = ease_in_out(ramp(t, self.stand_t, 0.8)) if self.stand_t is not None else 0.0
+        cy = yb - 0.68 * w - (0.5 * h - 0.68 * w) * u          # the glass's centre rises as it stands
+        ang = 90.0 * (1 - u)
+        # the cradle: two oak chocks
+        for sx in (-0.32, 0.32):
+            R = skia.Rect.MakeLTRB(x + sx * h - 0.16 * w, yb - 0.20 * w, x + sx * h + 0.16 * w, yb)
+            drop(c, R, 0.4 * a, 20, 10)
+            c.drawRRect(skia.RRect.MakeRectXY(R, 10, 10), paint(OAK, a))
+            c.drawRect(skia.Rect.MakeLTRB(R.left(), R.top(), R.right(), R.top() + 12), paint(OAK_LT, 0.7 * a))
+        c.save()
+        c.translate(x, cy); c.rotate(ang); c.translate(-x, -cy)
+        if u < 1:
+            draw_glass(c, x, cy + h / 2, w, h, 0.0, 0.0, a, shadow=False)
+        else:
+            run = ramp(t, self.stand_t + 0.8, 6.0)
+            draw_glass(c, x, cy + h / 2, w, h, 1.0 - 0.25 * run, 0.25 * run, a, run=0 < run < 1, glow=max(0.0, 1 - abs(t - self.stand_t - 1.0) / 0.6))
+        c.restore()
+        if u < 1:                                               # sand resting along the lower side of both bulbs
+            cap = 0.08 * h
+            tp, bp, yn = _bulb_paths(0.0, -h / 2 + cap, h / 2 - cap, w)
+            m = skia.Matrix(); m.setTranslate(x, cy); m.preRotate(ang)
+            for P in (tp, bp):
+                q = skia.Path(P); q.transform(m)
+                c.save(); c.clipPath(q, skia.ClipOp.kIntersect, True)
+                c.drawRect(skia.Rect.MakeLTRB(x - h, cy + 0.12 * w, x + h, cy + w), paint(SAND, a * (1 - u)))
+                c.restore()
+        # the brass disc with the letter (on the cradle front)
+        dx, dy = self.disc_xy()
+        v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+        da = a * (1 - u)
+        if da > 0:
+            c.drawCircle(dx, dy + 0.02 * w, 0.24 * w, paint(SH, 0.35 * da, blur=10))
+            c.drawCircle(dx, dy, 0.22 * w, paint(_mix((150, 132, 96), BRASS, v), da))
+            c.drawCircle(dx, dy, 0.22 * w, paint(BRASS_DK, 0.9 * da, stroke=5))
+            draw_text(c, res, self.letter, dx, dy + 0.11 * w, 0.30 * w, "fig", _mix((90, 80, 60), (60, 40, 10), v), da, 0.0, "center")
+
+
+class SandTube(Item):
+    """A graduated measuring tube on an oak foot; its gold sand level follows keys [(t, level)] (level = share of the
+    tube's scale, 0..1). ticks = number of graduation steps (a tick every 1/ticks), major every `major`.
+    ghost = a dashed target line at a level. SandTube(x, yb, w, h, t_in, keys, ticks=10, major=5, ghost=None)"""
+    z = 30
+
+    def __init__(self, x, yb, w, h, t_in, keys=((0.0, 0.0),), ticks=10, major=5, ghost=None, t_out=None, z=None,
+                 sfx=True, sand=SAND, ghost_t=None, glow_t=None, dim=0.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.w, self.h, self.keys = x, yb, w, h, sorted(keys)
+        self.ticks, self.major, self.ghost, self.sand, self.ghost_t, self.glow_t, self.dim = ticks, major, ghost, sand, ghost_t, glow_t, dim
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w - 200, self.yb - self.h - 300, self.x + self.w + 200, self.yb + 200)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for (t0, l0), (t1, l1) in zip(self.keys, self.keys[1:]):
+                if abs(l1 - l0) > 0.01 and t0 > 0.1:
+                    out.append(("sand", t0, 0.2, {"dur": t1 - t0}))
+        return out
+
+    def level(self, t):
+        ks = self.keys
+        if t <= ks[0][0]:
+            return ks[0][1]
+        for (t0, l0), (t1, l1) in zip(ks, ks[1:]):
+            if t < t1:
+                return l0 + (l1 - l0) * ease_in_out((t - t0) / max(1e-6, t1 - t0))
+        return ks[-1][1]
+
+    def top_y(self, level):
+        foot = 0.06 * self.h
+        return self.yb - foot - (self.h - foot - 0.04 * self.h) * level
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, yb, w, h = self.x, self.yb, self.w, self.h
+        foot = 0.06 * h
+        c.drawRect(skia.Rect.MakeLTRB(x - w * 0.9, yb - h * 0.9, x + w * 0.3, yb).makeOffset(-0.15 * w, 0.02 * h),
+                   paint(SH, 0.18 * a, blur=0.4 * w))
+        F = skia.Rect.MakeLTRB(x - w * 0.75, yb - foot, x + w * 0.75, yb)
+        c.drawRRect(skia.RRect.MakeRectXY(F, foot * 0.3, foot * 0.3), paint(OAK, a))
+        c.drawRect(skia.Rect.MakeLTRB(F.left(), F.top(), F.right(), F.top() + foot * 0.3), paint(OAK_LT, 0.6 * a))
+        T = skia.Rect.MakeLTRB(x - w / 2, yb - h, x + w / 2, yb - foot)
+        c.drawRect(T, paint(GLASS, 0.10 * a))
+        lv = self.level(t)
+        if lv > 0.001:
+            ty = self.top_y(lv)
+            S = skia.Rect.MakeLTRB(T.left() + 3, ty, T.right() - 3, T.bottom())
+            col = _mix(self.sand, (120, 128, 120), self.dim)
+            c.drawRect(S, _vgrad(S.left(), 0, S.right(), 0, [_mix(col, (90, 60, 20), 0.25), _mix(col, (255, 240, 200), 0.15), col], None, a))
+            c.drawLine(S.left(), ty, S.right(), ty, paint(_mix(col, (255, 240, 200), 0.45), a, stroke=max(2, 0.04 * w)))
+            if self.glow_t is not None:
+                g = max(0.0, 1 - abs(t - self.glow_t - 0.3) / 0.6)
+                if g > 0:
+                    c.drawRect(S.makeOutset(w * 0.4, w * 0.2), paint(SAND, 0.25 * g * a, blur=w * 0.5))
+        # graduation ticks (left side)
+        if self.ticks:
+            for i in range(1, self.ticks + 1):
+                ty = self.top_y(i / self.ticks)
+                L = 0.38 * w if i % self.major == 0 else 0.20 * w
+                c.drawLine(T.left(), ty, T.left() + L, ty, paint((255, 255, 255), 0.55 * a, stroke=max(2, 0.03 * w)))
+        if self.ghost is not None:
+            ga = a * (ramp(t, self.ghost_t, 0.3) if self.ghost_t is not None else 1.0)
+            if ga > 0:
+                ty = self.top_y(self.ghost)
+                p = paint(SAND_LT, 0.85 * ga, stroke=max(3, 0.05 * w)); p.setPathEffect(skia.DashPathEffect.Make([18, 12], 0))
+                c.drawLine(T.left() - 0.2 * w, ty, T.right() + 0.2 * w, ty, p)
+        c.drawRect(T, paint(GLASS, 0.5 * a, stroke=max(2, 0.03 * w)))
+        c.drawLine(T.left() + 0.18 * w, T.top() + 0.05 * h, T.left() + 0.18 * w, T.bottom() - 0.05 * h,
+                   paint((255, 255, 255), 0.25 * a, stroke=max(2, 0.06 * w)))
+        c.drawOval(skia.Rect.MakeLTRB(T.left() - 0.08 * w, T.top() - 0.05 * w, T.right() + 0.08 * w, T.top() + 0.08 * w),
+                   paint(GLASS, 0.55 * a, stroke=max(2, 0.03 * w)))
+
+
+class TubeRow(Item):
+    """n thin measuring tubes standing in an oak rack: levels in YEARS on one scale (px_per_year), a cap (the chart's
+    top), filled left to right from fill_t (stagger each). styles per tube: 'full' (gold), 'range' (a pale band between
+    lo and hi with no exact top: heights not known), 'short' (gold, ringed by the scene). goal = a dashed line at a level.
+    TubeRow(x0, yb, items=[(style, value or (lo, hi))], t_in, fill_t, w=46, pitch=64, px_per_year=18, cap=50)"""
+    z = 30
+
+    def __init__(self, x0, yb, items, t_in, fill_t, w=46, pitch=64, px_per_year=18.0, cap=50, stagger=0.03,
+                 fill_dur=0.6, t_out=None, z=None, sfx=True, range_t=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.yb, self.items, self.w, self.pitch, self.k, self.cap = x0, yb, list(items), w, pitch, px_per_year, cap
+        self.fill_t, self.stagger, self.fill_dur, self.range_t = fill_t, stagger, fill_dur, range_t
+
+    def x(self, i):
+        return self.x0 + i * self.pitch
+
+    def y_of(self, years):
+        return self.yb - 30 - years * self.k
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 300, self.y_of(self.cap) - 300, self.x(len(self.items)) + 300, self.yb + 300)
+
+    def cues(self):
+        return [("tick", self.fill_t, 0.22, {"dur": self.stagger * len(self.items) + self.fill_dur})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        top = self.y_of(self.cap) - 40
+        rack = skia.Rect.MakeLTRB(self.x0 - self.pitch, self.yb - 60, self.x(len(self.items) - 1) + self.pitch, self.yb)
+        drop(c, rack, 0.35 * a, 30, 16)
+        draw_oak(c, rack, a=a, tile=1600.0)
+        for i, (style, val) in enumerate(self.items):
+            x = self.x(i)
+            T = skia.Rect.MakeLTRB(x - self.w / 2, top, x + self.w / 2, self.yb - 40)
+            c.drawRect(T, paint(GLASS, 0.08 * a))
+            u = ease_out_cubic(ramp(t, self.fill_t + self.stagger * i, self.fill_dur))
+            if style == "range":
+                lo, hi = val
+                ur = ease_out_cubic(ramp(t, self.range_t if self.range_t is not None else self.fill_t, 0.6))
+                if u > 0:
+                    S = skia.Rect.MakeLTRB(T.left() + 3, self.y_of(lo * u), T.right() - 3, T.bottom())
+                    c.drawRect(S, paint(SAND, 0.92 * a))
+                if ur > 0:
+                    B = skia.Rect.MakeLTRB(T.left() + 3, self.y_of(hi), T.right() - 3, self.y_of(lo))
+                    c.drawRect(B, paint(SAND, 0.28 * a * ur))
+                    p = paint(SAND_LT, 0.6 * a * ur, stroke=3); p.setPathEffect(skia.DashPathEffect.Make([10, 8], 0))
+                    c.drawRect(B, p)
+            else:
+                v = min(val, self.cap) * u
+                if v > 0:
+                    S = skia.Rect.MakeLTRB(T.left() + 3, self.y_of(v), T.right() - 3, T.bottom())
+                    if style == "alt":
+                        c.drawRect(S, paint(SAND_SPENT, 0.95 * a))
+                    else:
+                        c.drawRect(S, _vgrad(S.left(), 0, S.right(), 0, [_mix(SAND, (90, 60, 20), 0.2), _mix(SAND, (255, 240, 200), 0.15), SAND], None, a))
+                    if val >= self.cap and u >= 1:
+                        c.drawLine(S.left(), S.top(), S.right(), S.top(), paint((255, 240, 200), 0.8 * a, stroke=4))
+            if style == "alt":
+                p = paint(GLASS, 0.6 * a, stroke=4); p.setPathEffect(skia.DashPathEffect.Make([14, 10], 0))
+                c.drawRect(T, p)
+            else:
+                c.drawRect(T, paint(GLASS, 0.42 * a, stroke=3))
+
+
+class NotchRuler(Item):
+    """An oak ruler with n notches; the notches light gold one by one between t0 and t1 (counting). labels = {index:
+    text} written under their notches. (x0, x1) the first and last notch, y = the ruler's top edge."""
+    z = 32
+
+    def __init__(self, x0, x1, y, n, t_in, t0, t1, labels=None, label_size=84, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.n, self.t0, self.t1 = x0, x1, y, n, t0, t1
+        self.labels, self.ls = labels or {}, label_size
+
+    def xi(self, i):
+        return self.x0 + (self.x1 - self.x0) * i / max(1, self.n - 1)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 400, self.y - 300, self.x1 + 400, self.y + 400)
+
+    def cues(self):
+        return [("tick", self.t0, 0.22, {"dur": self.t1 - self.t0})] if self.sfx else []
+
+    def texts_for_check(self, res, t=None):
+        return [(s, self.ls, "cond", (self.xi(i), self.y + 140 + self.ls)) for i, s in self.labels.items()]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0 - 160, self.y, self.x1 + 160, self.y + 130)
+        drop(c, R, 0.4 * a, 34, 16)
+        draw_oak(c, R, a=a, tile=1800.0)
+        c.drawRect(R, paint(OAK_DK, 0.8 * a, stroke=5))
+        k = (t - self.t0) / max(1e-6, self.t1 - self.t0) * self.n
+        for i in range(self.n):
+            x = self.xi(i)
+            lit = clamp(k - i)
+            L = 80 if (i % 5 == 0 or i == self.n - 1) else 48
+            c.drawLine(x, self.y, x, self.y + L, paint(_mix((80, 56, 30), SAND, lit), a, stroke=10 if lit > 0 else 7))
+            if lit > 0:
+                c.drawCircle(x, self.y - 40, 14, paint(SAND, a * lit))
+        for i, s in self.labels.items():
+            draw_text(c, res, s, self.xi(i), self.y + 140 + self.ls, self.ls, "cond", CREAM, a, 0.04, "center")
+
+
+class Pour(Item):
+    """A stream of sand falling from a to b over dur (a year's withdrawal measured out): a falling line with grains."""
+    z = 33
+
+    def __init__(self, a, b, t_in, dur=0.9, width=10, t_out=None, z=None, sfx=True, rgb=SAND):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.dur, self.wd, self.rgb = a, b, dur, width, rgb
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_in + self.dur + 0.5
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 300, min(y0, y1) - 300, max(x0, x1) + 300, max(y0, y1) + 300)
+
+    def cues(self):
+        return [("sand", self.t_in, 0.3, {"dur": self.dur})] if self.sfx else []
+
+    def _pt(self, u):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return x0 + (x1 - x0) * u, y0 + (y1 - y0) * u * u
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0 or u >= 1:
+            return
+        head = min(1.0, u * 3)
+        tail = max(0.0, (u - 0.66) * 3)
+        p = skia.Path()
+        N = 24
+        for j in range(N + 1):
+            s = tail + (head - tail) * j / N
+            x, y = self._pt(s)
+            p.moveTo(x, y) if j == 0 else p.lineTo(x, y)
+        c.drawPath(p, paint(self.rgb, 0.95, stroke=self.wd))
+        for j in range(12):
+            s = tail + (head - tail) * _hash(j * 3.1 + int(t * 30) * 0.17)
+            x, y = self._pt(s)
+            c.drawCircle(x + (self.wd * 1.6) * (_hash(j * 7.7 + t) - 0.5), y, self.wd * 0.32, paint(self.rgb, 0.8))
+
+
+class PctGrid(Item):
+    """A grid of small measuring tubes, each filled to a share 0..100 (the Trinity table): rows = mixes, cols = rates.
+    PctGrid(x0, y0, values=[[...]], t_in, fill_t, cell_w=300, cell_h=230, tube_w=64, hi_col=None, hi_t=None,
+            show_vals=(col,...) values written beside those columns' tubes, val_t)
+    (x0, y0) = the top-left cell's centre."""
+    z = 30
+
+    def __init__(self, x0, y0, values, t_in, fill_t, cell_w=300, cell_h=230, tube_w=64, tube_h=None, hi_col=None,
+                 hi_t=None, show_vals=(), val_t=None, val_size=84, stagger=0.02, t_out=None, z=None, sfx=True, dim_t=None,
+                 tray=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.tray = tray
+        self.x0, self.y0, self.values, self.cw, self.ch = x0, y0, values, cell_w, cell_h
+        self.tw, self.th = tube_w, tube_h or cell_h * 0.80
+        self.fill_t, self.hi_col, self.hi_t, self.show_vals, self.val_t, self.vs = fill_t, hi_col, hi_t, set(show_vals), val_t, val_size
+        self.stagger, self.dim_t = stagger, dim_t
+
+    def cell(self, r, k):
+        return self.x0 + k * self.cw, self.y0 + r * self.ch
+
+    def bounds(self, res):
+        nr, nc = len(self.values), len(self.values[0])
+        R = skia.Rect.MakeLTRB(self.x0 - self.cw, self.y0 - self.ch, self.x0 + nc * self.cw, self.y0 + nr * self.ch)
+        if self.tray:
+            R = skia.Rect.MakeLTRB(min(R.left(), self.tray[0]) - 100, min(R.top(), self.tray[1]) - 100,
+                                   max(R.right(), self.tray[2]) + 100, max(R.bottom(), self.tray[3]) + 100)
+        return R
+
+    def cues(self):
+        return [("tick", self.fill_t, 0.22, {"dur": 0.8})] if self.sfx else []
+
+    def _vx(self, x):
+        return x + self.tw / 2 + 24
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        if self.val_t is None or (t is not None and t < self.val_t):
+            return out
+        for r, row in enumerate(self.values):
+            for k, v in enumerate(row):
+                if k in self.show_vals:
+                    x, y = self.cell(r, k)
+                    s = f"{v}%"
+                    w = kit.text_width(res, s, self.vs, "condb", 0.02)
+                    out.append((s, self.vs, "condb", (self._vx(x) + w / 2, y + self.vs * 0.35)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        if self.tray:
+            l_, t_, r_, b_ = self.tray
+            Rt = skia.Rect.MakeLTRB(l_, t_, r_, b_)
+            drop(c, Rt, 0.45 * a, 50, 26)
+            draw_oak(c, Rt, a=a, tile=2000.0)
+            c.drawRect(Rt.makeInset(50, 50), paint(PANEL_DK, 0.92 * a))
+            c.drawRect(Rt.makeInset(50, 50), paint(OAK_DK, 0.8 * a, stroke=6))
+        hv = ease_out_cubic(ramp(t, self.hi_t, 0.4)) if self.hi_t is not None else 0.0
+        if self.hi_col is not None and hv > 0:
+            x, _ = self.cell(0, self.hi_col)
+            R = skia.Rect.MakeLTRB(x - self.cw * 0.48, self.y0 - self.ch * 0.56, x + self.cw * 0.48,
+                                   self.y0 + (len(self.values) - 0.44) * self.ch)
+            c.drawRRect(skia.RRect.MakeRectXY(R, 30, 30), paint(SAND, 0.10 * hv * a))
+            c.drawRRect(skia.RRect.MakeRectXY(R, 30, 30), paint(SAND_LT, 0.85 * hv * a, stroke=8))
+        dim = ramp(t, self.dim_t, 0.4) if self.dim_t is not None else 0.0
+        for r, row in enumerate(self.values):
+            for k, v in enumerate(row):
+                x, y = self.cell(r, k)
+                aa = a * (1 - 0.55 * dim * (0 if k == self.hi_col else 1))
+                T = skia.Rect.MakeLTRB(x - self.tw / 2, y - self.th / 2, x + self.tw / 2, y + self.th / 2)
+                c.drawRect(T, paint(GLASS, 0.08 * aa))
+                u = ease_out_cubic(ramp(t, self.fill_t + self.stagger * (r * len(row) + k), 0.5))
+                lv = v / 100.0 * u
+                if lv > 0:
+                    S = skia.Rect.MakeLTRB(T.left() + 3, T.bottom() - (T.height() - 6) * lv - 3, T.right() - 3, T.bottom() - 3)
+                    c.drawRect(S, paint(_mix(SAND, (130, 120, 100), 0.0 if v >= 90 else 0.15), aa))
+                c.drawRect(T, paint(GLASS, 0.45 * aa, stroke=3))
+                if k in self.show_vals and self.val_t is not None:
+                    va = aa * ramp(t, self.val_t + 0.04 * r, 0.3)
+                    if va > 0:
+                        draw_text(c, res, f"{v}%", self._vx(x), y + self.vs * 0.35, self.vs, "condb", SAND_LT, va, 0.02, "left")
+
+
+class RecPage(Item):
+    """A typeset RECREATION page (Libre Caslon on off-white paper): a header (the journal and date), a title, grey rows
+    standing in for the rest of the page (never filler words), the real sentences in `lines` (wrapped by the caller)
+    from row `at`, each highlighted in pale gold at its time (hi = [(line_index, t)]). footer = RECREATION + source.
+    (x, y) = centre. RecPage(x, y, w, h, t_in, lines, size=74, header='', title='', footer='', hi=(), at=2, rows=12)"""
+    z = 30
+
+    def __init__(self, x, y, w, h, t_in, lines, size=74, header="", title="", footer="", hi=(), at=2, rows=12, rot=0.0,
+                 lead=1.5, hsize=62, tsize=None, t_out=None, z=None, sfx=True, hi_dur=0.45, italic_lines=()):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lines, self.size = x, y, w, h, list(lines), size
+        self.header, self.title, self.footer, self.hi, self.at, self.rows, self.rot = header, title, footer, list(hi), at, rows, rot
+        self.lead, self.hs, self.hi_dur = lead, hsize, hi_dur
+        self.ts = tsize or size * 1.25
+
+    def bounds(self, res):
+        m = max(self.w, self.h)
+        return skia.Rect.MakeXYWH(self.x - m, self.y - m, 2 * m, 2 * m)
+
+    def cues(self):
+        return [("pencil", t, 0.3, {}) for (_, t) in self.hi] if self.sfx else []
+
+    def _L(self):
+        return -self.w / 2 + self.w * 0.08
+
+    def _top(self):
+        return -self.h / 2 + self.hs * 2.6 + (self.ts * 1.5 if self.title else 0)
+
+    def row_y(self, i):
+        return self._top() + self.size * 1.2 + i * self.lead * self.size
+
+    def texts_for_check(self, res, t=None):
+        out, L = [], self._L()
+        if self.header:
+            w = kit.text_width(res, self.header, self.hs, "cond", 0.06)
+            out.append((self.header, self.hs, "cond", (self.x + L + w / 2, self.y - self.h / 2 + self.hs * 1.7)))
+        if self.title:
+            w = kit.text_width(res, self.title, self.ts, "serifb", 0.0)
+            out.append((self.title, self.ts, "serifb", (self.x + L + w / 2, self.y - self.h / 2 + self.hs * 2.6 + self.ts)))
+        for i, s in enumerate(self.lines):
+            w = kit.text_width(res, s, self.size, "serif", 0.0)
+            out.append((s, self.size, "serif", (self.x + L + w / 2, self.y + self.row_y(self.at + i))))
+        if self.footer:
+            w = kit.text_width(res, self.footer, self.hs, "cond", 0.04)
+            out.append((self.footer, self.hs, "cond", (self.x + L + w / 2, self.y + self.h / 2 - self.hs * 0.9)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        drop(c, R, 0.45 * a, 50, 26)
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 250, 236, 0.10), (60, 50, 30, 0.08)], None, a))
+        c.drawRect(R, paint((160, 150, 130), 0.5 * a, stroke=4))
+        L = self._L()
+        Rr = self.w / 2 - self.w * 0.08
+        if self.header:
+            draw_text(c, res, self.header, L, -self.h / 2 + self.hs * 1.7, self.hs, "cond", MUTE, a, 0.06, "left")
+            c.drawLine(L, -self.h / 2 + self.hs * 2.2, Rr, -self.h / 2 + self.hs * 2.2, paint(MUTE, 0.5 * a, stroke=4))
+        if self.title:
+            draw_text(c, res, self.title, L, -self.h / 2 + self.hs * 2.6 + self.ts, self.ts, "serifb", INK, a, 0.0, "left")
+        his = {}
+        for (i, th) in self.hi:
+            his.setdefault(i, th)
+        typed = set(range(self.at, self.at + len(self.lines)))
+        for r in range(self.rows):
+            yb = self.row_y(r)
+            if yb > self.h / 2 - self.hs * 2.0:
+                break
+            if r in typed:
+                i = r - self.at
+                s = self.lines[i]
+                if i in his:
+                    u = ease_in_out(ramp(t, his[i], self.hi_dur))
+                    if u > 0:
+                        wl = kit.text_width(res, s.rstrip(), self.size, "serif", 0.0)
+                        c.drawRect(skia.Rect.MakeLTRB(L - 12, yb - self.size * 0.80, L - 12 + (wl + 24) * u, yb + self.size * 0.26),
+                                   paint(HILITE, 0.95 * a))
+                draw_text(c, res, s, L, yb, self.size, "serif", INK, a, 0.0, "left")
+            else:
+                ln = (Rr - L) * (0.55 + 0.4 * _hash(r * 7.3 + self.w))
+                c.drawRect(skia.Rect.MakeLTRB(L, yb - self.size * 0.44, L + ln, yb - self.size * 0.16), paint((196, 190, 176), 0.85 * a))
+        if self.footer:
+            draw_text(c, res, self.footer, L, self.h / 2 - self.hs * 0.9, self.hs, "cond", MUTE, a, 0.04, "left")
+        c.restore()
+
+
+class OakLedge(Item):
+    """A narrow oak ledge fixed to the green panel on two brass brackets (a second level inside a bay).
+    OakLedge(x0, x1, y, t_in, depth=46): y = its top surface (things stand on it)."""
+    z = 20
+
+    def __init__(self, x0, x1, y, t_in, depth=46.0, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x0, self.x1, self.y, self.d = x0, x1, y, depth
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - 200, self.x1 + 200, self.y + 400)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0, self.y, self.x1, self.y + self.d)
+        c.drawRect(skia.Rect.MakeLTRB(self.x0, self.y + self.d, self.x1, self.y + self.d + 120),
+                   _vgrad(0, self.y + self.d, 0, self.y + self.d + 120, [(0, 0, 0, 0.45 * a), (0, 0, 0, 0.0)]))
+        for bx in (self.x0 + 160, self.x1 - 160):
+            # a small brass shelf bracket: a plate screwed to the wall and a strut up to the ledge
+            Rp = skia.Rect.MakeLTRB(bx - 14, self.y + self.d, bx + 14, self.y + self.d + 100)
+            c.drawRect(Rp.makeOffset(-10, 12), paint(SH, 0.35 * a, blur=8))
+            c.drawRect(Rp, paint(BRASS, a)); c.drawRect(Rp, paint(BRASS_DK, 0.8 * a, stroke=3))
+            sp = paint(BRASS, a, stroke=12); sp.setStrokeCap(skia.Paint.kRound_Cap)
+            c.drawLine(bx, self.y + self.d + 90, bx + (60 if bx < (self.x0 + self.x1) / 2 else -60), self.y + self.d + 4, sp)
+            c.drawCircle(bx, self.y + self.d + 30, 5, paint(BRASS_DK, a)); c.drawCircle(bx, self.y + self.d + 75, 5, paint(BRASS_DK, a))
+        draw_oak(c, R, a=a, tile=1800.0)
+        c.drawRect(skia.Rect.MakeLTRB(self.x0, self.y - 10, self.x1, self.y + 4), paint(OAK_LT, 0.8 * a))
+
+
+class Disclaimer(Item):
+    """The money sections' honesty line, fixed in the FRAME (not the world): one line at the top right, 3.3-5.3 % from the
+    top (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · PAST RESULTS DON'T GUARANTEE FUTURE RETURNS), 20 px caps at 1080p,
+    cream at 80 %. World content stays below 7 % from the top, so they never meet. Not in the layout checks."""
+    z = 97
+
+    def __init__(self, text, t_in, t_out=None, size_frac=0.0300, base_frac=0.052, right_frac=0.965):
+        super().__init__(t_in, t_out, None, False)
+        self.text, self.sf, self.bf, self.rf = text, size_frac, base_frac, right_frac
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.6)
+        if a <= 0:
+            return
+        size = c.getBaseLayerSize()
+        W, H = size.width(), size.height()
+        c.save(); c.resetMatrix()
+        fs = H * self.sf
+        y = H * self.bf
+        draw_text(c, res, self.text, W * self.rf + 2, y + 2, fs, "cond", (0, 0, 0), 0.45 * a, 0.05, "right")
+        draw_text(c, res, self.text, W * self.rf, y, fs, "cond", CREAM, 0.82 * a, 0.05, "right")
+        c.restore()
