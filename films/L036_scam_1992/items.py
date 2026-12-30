@@ -37,6 +37,20 @@ Written for L036 (stage 1):
     RecPage       a typed RECREATION page (Courier Prime) quoting only real sentences; a line highlighted on its word
 Copied from L035 / L034 (recoloured): BoardBand, Veil, Flash, PayoffPlate (the payoff painted on a U plate), NumeralLit,
     LitTxt, Rule, Arrow, Bracket, Ring, Ping, wrap_words, Pins.
+Added in stage 2 (chapters II-III; at the end of this file):
+    PipeRun       a run of open steel pipe along a polyline (draws on, water flows in by length, can turn to a ghost)
+    Joint         a numbered pipe joint (collar + painted numeral disc: pale, then lit blue)
+    LiftBox       a StrongBox that lifts away (rises toward the camera and fades), leaving its spot empty
+    Cheque        a generic cheque slip (ILLUSTRATION) that moves along keys and drops into a bucket
+    ReceiptForm   a GENERIC bank-receipt form (ILLUSTRATION: field labels only) laid into place
+    SlipRow       a row of receipt slips; the first k go hollow (nothing behind them)
+    ArmyLoop      the stage army: an oval pipe loop through bank tanks, numbered slips going round, a tally (no number)
+    Grid100       a 10 x 10 grid of cells; n fill with water
+    BucketField   THE UNIT as a field of hundreds / thousands of buckets (cached images; fills bottom-up; glints)
+    FlowChannel   a Channel running right -> left (or left -> right) that can speed up (streaks)
+    SliceTank     a round tank of water with a wedge that slides out (a share of a whole)
+    SquareTank    a small square tank seen from above (true scale for tiny amounts)
+    Pins          two brass tacks for a print (from L035)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items HERE (a line in this docstring).
 """
 import math
@@ -1219,8 +1233,9 @@ class Buckets(Item):
     z = 32
 
     def __init__(self, x, y, n, t_in, t0, t1, r=90, cols=10, gap=40, ghost=0, ghost_t=None, t_out=None, z=None, sfx=True,
-                 keys=()):
+                 keys=(), empty_rgb=(60, 64, 66)):
         super().__init__(t_in, t_out, z, sfx)
+        self.empty_rgb = empty_rgb                   # (stage 2) the dry bottom of an empty bucket: pass a paler steel
         self.x, self.y, self.n, self.t0, self.t1, self.r, self.cols, self.gap = x, y, n, t0, t1, r, cols, gap
         self.ghost, self.ghost_t = ghost, ghost_t
         self.keys = sorted(keys)                     # [(t, dx, dy)]: the whole group slides (eased) to these offsets
@@ -1260,7 +1275,7 @@ class Buckets(Item):
             return
         c.drawCircle(x + 22 * SH_DX, y + 22 * SH_DY, r * 1.04, paint(SH, 0.45 * a, blur=10))
         c.drawCircle(x, y, r, _vgrad(x - r, y - r, x + r, y + r, [(226, 230, 230), (140, 146, 148)], None, a))
-        c.drawCircle(x, y, r * 0.84, paint((60, 64, 66), a))
+        c.drawCircle(x, y, r * 0.84, paint(self.empty_rgb, a))
         if fill > 0:
             pth = skia.Path()
             if fill >= 0.999:
@@ -1459,4 +1474,750 @@ class RecPage(Item):
                 c.drawRect(skia.Rect.MakeLTRB(L, yb - self.size * 0.44, L + ln, yb - self.size * 0.16), paint((196, 190, 176), 0.85 * a))
         if self.footer:
             draw_text(c, res, self.footer, L, self.h / 2 - self.hs * 0.9, self.hs, "cond", MUTE, a, 0.04, "left")
+        c.restore()
+
+
+# ===================================================================== stage-2 items (chapters II-III, 29 Dec 2026)
+
+class PipeRun(Item):
+    """A run of open steel pipe (a channel seen from above) along a polyline pts, rounded elbows, inner width `width`.
+    Laid out DRY from t_in (dark inside). draw_t: the run itself draws on from pts[0] over draw_dur (a new route).
+    t_flow: water runs in from pts[0] (its front moves along the run by length over dur) and keeps moving. ghost_t: the
+    run sinks to a pale dashed outline (a route given up). PipeRun(pts, t_in, width=70, t_flow=None, dur=0.8, ...)"""
+    z = 27
+
+    def __init__(self, pts, t_in, width=70, t_flow=None, dur=0.8, ghost_t=None, draw_t=None, draw_dur=0.6, rim=18,
+                 speed=260.0, t_out=None, z=None, sfx=True, fast_t=None, fast=1.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.wd, self.t_flow, self.dur, self.ghost_t = pts, width, t_flow, dur, ghost_t
+        self.draw_t, self.draw_dur, self.rim, self.speed, self.fast_t, self.fast = draw_t, draw_dur, rim, speed, fast_t, fast
+        p = skia.Path(); p.moveTo(*pts[0])
+        for q in pts[1:]:
+            p.lineTo(*q)
+        self.path = p
+        xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+        self.R = skia.Rect.MakeLTRB(min(xs) - 300, min(ys) - 300, max(xs) + 300, max(ys) + 300)
+
+    def bounds(self, res):
+        return self.R
+
+    def cues(self):
+        out = []
+        if self.sfx and self.t_flow is not None:
+            out.append(("slide", self.t_flow, 0.3, {}))
+        if self.sfx and self.draw_t is not None:
+            out.append(("pencil", self.draw_t, 0.3, {}))
+        return out
+
+    def _off(self, t):
+        if self.fast_t is None or t <= self.fast_t:
+            return self.speed * t
+        u = ramp(t, self.fast_t, 0.6)
+        return self.speed * self.fast_t + self.speed * (1 + (self.fast - 1) * u) * (t - self.fast_t)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        g = ease_in_out(ramp(t, self.ghost_t, 0.6)) if self.ghost_t is not None else 0.0
+        v = ease_out_cubic(ramp(t, self.draw_t, self.draw_dur)) if self.draw_t is not None else 1.0
+        if v <= 0:
+            return
+        path = partial_path(self.path, v)
+        if g > 0:
+            dp = paint(CREAM, 0.45 * a * g, stroke=8); dp.setPathEffect(skia.DashPathEffect.Make([40, 30], 0))
+            o = skia.Path(); sp = paint((0, 0, 0), 1.0, stroke=self.wd + 2 * self.rim); sp.getFillPath(path, o)
+            c.drawPath(o, dp)
+        aa = a * (1 - g)
+        if aa <= 0.01:
+            return
+        sh = skia.Path(path); sh.offset(26 * SH_DX, 26 * SH_DY)
+        c.drawPath(sh, paint(SH, 0.40 * aa, stroke=self.wd + 2 * self.rim, blur=12))
+        c.drawPath(path, paint((150, 156, 158), aa, stroke=self.wd + 2 * self.rim))
+        c.drawPath(path, paint((206, 210, 210), 0.55 * aa, stroke=self.wd + self.rim * 0.9))
+        c.drawPath(path, paint((44, 46, 48), aa, stroke=self.wd))
+        if self.t_flow is not None:
+            u = ease_in_out(ramp(t, self.t_flow, self.dur))
+            if u > 0:
+                wp = partial_path(path, u)
+                stroke = skia.Path()
+                p = paint((0, 0, 0), 1.0, stroke=self.wd * 0.92); p.setStrokeCap(skia.Paint.kButt_Cap)
+                p.getFillPath(wp, stroke)
+                c.save(); c.clipPath(stroke, skia.ClipOp.kIntersect, True)
+                pp = skia.Paint(); pp.setAlphaf(aa)
+                R = stroke.getBounds().makeOutset(420, 420)
+                _tile(c, water_tex(), R, 420.0, pp, off=(self._off(t) % 420.0, (self._off(t) * 0.3) % 420.0))
+                c.restore()
+                c.drawPath(wp, paint((210, 246, 255), 0.30 * aa, stroke=self.wd * 0.16))
+
+
+class Joint(Item):
+    """A numbered pipe joint: a steel collar round the pipe at (x, y) (vertical=True: across a vertical pipe) and a
+    painted numeral disc at (nx, ny). The collar is grey from t_in; the numeral appears pale at num_t and is lit blue
+    at lit_t (collar and disc turn blue). Joint(x, y, nx, ny, numeral, t_in, num_t, lit_t, w=70, vertical=False)"""
+    z = 38
+
+    def __init__(self, x, y, nx, ny, numeral, t_in, num_t, lit_t, w=70, vertical=False, r=95, collar=True, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.nx, self.ny, self.num, self.num_t, self.lit_t = x, y, nx, ny, numeral, num_t, lit_t
+        self.wd, self.vertical, self.r, self.collar = w, vertical, r, collar
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.x, self.nx) - 400, min(self.y, self.ny) - 400, max(self.x, self.nx) + 400,
+                                  max(self.y, self.ny) + 400)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.35, {})] if self.sfx else []
+
+    def texts_for_check(self, res, t=None):
+        if t is not None and t < self.num_t:
+            return []
+        return [(self.num, self.r * 1.05, "sten", (self.nx, self.ny + self.r * 0.38))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3)
+        if not self.vertical:
+            R = skia.Rect.MakeLTRB(self.x - 44, self.y - self.wd / 2 - 46, self.x + 44, self.y + self.wd / 2 + 46)
+        else:
+            R = skia.Rect.MakeLTRB(self.x - self.wd / 2 - 46, self.y - 44, self.x + self.wd / 2 + 46, self.y + 44)
+        if self.collar:
+            drop(c, R, 0.4 * a, 22, 10, rr=14)
+            c.drawRoundRect(R, 14, 14, paint(_mix((170, 174, 174), ACCENT, v), a))
+            c.drawRoundRect(R, 14, 14, paint(_mix((96, 100, 102), (20, 120, 150), v), a, stroke=7))
+            for (bx, by) in ((R.left() + 18, R.top() + 18), (R.right() - 18, R.top() + 18), (R.left() + 18, R.bottom() - 18),
+                             (R.right() - 18, R.bottom() - 18)):
+                c.drawCircle(bx, by, 9, paint((80, 84, 86), a))
+        n = ramp(t, self.num_t, 0.3)
+        if n > 0:
+            c.drawCircle(self.nx + 14, self.ny + 18, self.r, paint(SH, 0.3 * a * n, blur=10))
+            c.drawCircle(self.nx, self.ny, self.r, paint((60, 58, 54), 0.55 * a * n))
+            c.drawCircle(self.nx, self.ny, self.r, paint(_mix(GHOSTP, ACCENT_LT, v), a * n, stroke=10))
+            draw_text(c, res, self.num, self.nx, self.ny + self.r * 0.38, self.r * 1.05, "sten", _mix(GHOSTP, ACCENT_LT, v),
+                      a * n, 0.0, "center")
+
+
+class LiftBox(StrongBox):
+    """A StrongBox that LIFTS AWAY at lift_t (rises toward the camera: it grows, drifts up, its shadow softens, it
+    fades), leaving its spot empty. LiftBox(keys, t_in, lift_t, w=900, h=600, label='')"""
+
+    def __init__(self, keys, t_in, lift_t, **k):
+        super().__init__(keys, t_in, **k)
+        self.lift_t = lift_t
+
+    def cues(self):
+        return ([("slide", self.lift_t, 0.35, {})] if self.sfx else []) + super().cues()
+
+    def texts_for_check(self, res, t=0.0):
+        return [] if (t or 0.0) >= self.lift_t else super().texts_for_check(res, t)
+
+    def draw(self, c, res, t):
+        u = ease_in_out(ramp(t, self.lift_t, 0.75))
+        if u >= 0.999:
+            return
+        x, y = self.at(t)
+        s = 1 + 0.30 * u
+        c.save()
+        c.saveLayerAlpha(None, int(255 * (1 - u) ** 1.3))
+        c.translate(x + 140 * u, y - 260 * u); c.scale(s, s); c.translate(-x, -y)
+        super().draw(c, res, t)
+        c.restore(); c.restore()
+
+
+class Cheque(Item):
+    """A cheque slip (an ILLUSTRATION: printed guide lines and PAY: ..., no bank name, no amount, no signature) that
+    moves along keys [(t, x, y)] (eased) and DROPS into a bucket at drop_t (it turns, shrinks and fades as it falls).
+    Cheque(keys, t_in, drop_t, pay='PAY: BANK A', w=720, h=320, rot=-4)"""
+    z = 44
+
+    def __init__(self, keys, t_in, drop_t, pay="PAY: BANK A", w=720, h=320, rot=-4.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.keys, self.drop_t, self.pay, self.w, self.h, self.rot = sorted(keys), drop_t, pay, w, h, rot
+
+    def at(self, t):
+        k = self.keys
+        if t <= k[0][0]:
+            return k[0][1:]
+        for (t0, x0, y0), (t1, x1, y1) in zip(k, k[1:]):
+            if t <= t1:
+                u = ease_in_out((t - t0) / max(1e-6, t1 - t0))
+                return x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+        return k[-1][1:]
+
+    def bounds(self, res):
+        xs = [k[1] for k in self.keys]; ys = [k[2] for k in self.keys]
+        return skia.Rect.MakeLTRB(min(xs) - self.w, min(ys) - self.h * 2, max(xs) + self.w, max(ys) + self.h * 2)
+
+    def cues(self):
+        return [("slide", self.keys[1][0] if len(self.keys) > 1 else self.t_in, 0.3, {}), ("drop", self.drop_t, 0.35, {})] \
+            if self.sfx else []
+
+    def texts_for_check(self, res, t=0.0):
+        if (t or 0.0) >= self.drop_t:
+            return []
+        x, y = self.at(t or 0.0)
+        return [(self.pay, 84, "mono", (x - self.w / 2 + 50 + kit.text_width(res, self.pay, 84, "mono", 0.0) / 2, y + 40))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        d = ease_in_out(ramp(t, self.drop_t, 0.55))
+        if a <= 0 or d >= 0.999:
+            return
+        x, y = self.at(t)
+        c.save(); c.translate(x, y + 60 * d); c.rotate(self.rot + 70 * d); c.scale(1 - 0.75 * d, 1 - 0.75 * d)
+        aa = a * (1 - d)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        drop(c, R, 0.45 * aa, 30 * (1 - d) + 10, 16)
+        c.drawRect(R, paint((236, 238, 228), aa))
+        c.drawRect(R.makeInset(16, 16), paint((150, 170, 176), 0.8 * aa, stroke=5))
+        draw_text(c, res, "CHEQUE", -self.w / 2 + 50, -self.h / 2 + 92, 64, "sten", (110, 120, 124), aa, 0.06, "left")
+        draw_text(c, res, self.pay, -self.w / 2 + 50, 40, 84, "mono", INK, aa, 0.0, "left")
+        c.drawLine(-self.w / 2 + 50, 70, self.w / 2 - 60, 70, paint(MUTE, 0.6 * aa, stroke=4))
+        c.drawLine(-self.w / 2 + 50, 128, self.w / 2 - 260, 128, paint(MUTE, 0.5 * aa, stroke=4))
+        c.drawRect(skia.Rect.MakeLTRB(self.w / 2 - 210, 90, self.w / 2 - 50, 150), paint(MUTE, 0.5 * aa, stroke=4))
+        c.restore()
+
+
+class ReceiptForm(Item):
+    """A GENERIC bank-receipt (BR) form, an ILLUSTRATION: off-white paper, a header, blank ruled fields (labels only,
+    nothing filled in: no bank name, number, amount or signature) and a footer naming it an illustration. Laid into
+    place at t_land (drops in from above the roof: 1.18 -> 1 scale, the shadow tightening).
+    ReceiptForm(x, y, w, h, t_in, t_land, header, fields, footer, rot=0, size=80)"""
+    z = 46
+
+    def __init__(self, x, y, w, h, t_in, t_land, header, fields, footer, rot=0.0, size=80, hsize=92, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.t_land, self.header, self.fields = x, y, w, h, t_land, header, list(fields)
+        self.footer, self.rot, self.size, self.hs = footer, rot, size, hsize
+
+    def bounds(self, res):
+        m = max(self.w, self.h) * 0.8
+        return skia.Rect.MakeXYWH(self.x - m, self.y - m, 2 * m, 2 * m)
+
+    def cues(self):
+        return [("drop", self.t_land + 0.45, 0.3, {})] if self.sfx else []
+
+    def _rows(self):
+        L = -self.w / 2 + 70
+        out = [(self.header, self.hs, "monob", L, -self.h / 2 + 130)]
+        for i, f in enumerate(self.fields):
+            out.append((f, self.size, "mono", L, -self.h / 2 + 300 + i * 150))
+        out.append((self.footer, 80, "cond", L, self.h / 2 - 50))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        if t is not None and t < self.t_land + 0.5:
+            return []
+        out = []
+        for (s, sz, font, L, yb) in self._rows():
+            w = kit.text_width(res, s, sz, font, 0.0)
+            out.append((s, sz, font, (self.x + L + w / 2, self.y + yb)))
+        return out
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_land, 0.55))
+        a = self.fade(t) * ramp(t, self.t_land, 0.25)
+        if a <= 0:
+            return
+        s = 1.18 - 0.18 * u
+        c.save(); c.translate(self.x, self.y - 120 * (1 - u)); c.rotate(self.rot + 3 * (1 - u)); c.scale(s, s)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        drop(c, R, 0.45 * a, 30 + 90 * (1 - u), 18 + 30 * (1 - u))
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R.makeInset(22, 22), paint((170, 160, 140), 0.7 * a, stroke=5))
+        rows = self._rows()
+        for k, (s_, sz, font, L, yb) in enumerate(rows):
+            rgb = MUTE if font == "cond" else INK
+            draw_text(c, res, s_, L, yb, sz, font, rgb, a, 0.0 if font != "cond" else 0.04, "left")
+            if 0 < k < len(rows) - 1:                      # the blank ruled line after each field label
+                x0 = L + kit.text_width(res, s_, sz, font, 0.0) + 30
+                if x0 < self.w / 2 - 120:
+                    c.drawLine(x0, yb + 8, self.w / 2 - 70, yb + 8, paint(MUTE, 0.7 * a, stroke=4))
+        c.drawLine(-self.w / 2 + 70, -self.h / 2 + 170, self.w / 2 - 70, -self.h / 2 + 170, paint(MUTE, 0.6 * a, stroke=5))
+        c.restore()
+
+
+class SlipRow(Item):
+    """A row of n small receipt slips (paper, 'BR' stencilled, two grey rows) laid edge to edge from x0 to x1 at y (two
+    rows when rows=2), from t_in. At t_empty the first k slips go HOLLOW (their paper fades to a dashed outline: nothing
+    behind them). SlipRow(x0, x1, y, n, t_in, k, t_empty, rows=2, h=200)"""
+    z = 33
+
+    def __init__(self, x0, x1, y, n, t_in, k, t_empty, rows=2, h=200, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.n, self.k, self.t_empty, self.rows, self.h = x0, x1, y, n, k, t_empty, rows, h
+
+    def cells(self):
+        per = math.ceil(self.n / self.rows)
+        w = (self.x1 - self.x0) / per
+        out = []
+        for i in range(self.n):
+            col, row = i % per, i // per
+            out.append(skia.Rect.MakeXYWH(self.x0 + col * w + 10, self.y + row * (self.h + 30), w - 20, self.h))
+        return out
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - 200, self.x1 + 200, self.y + self.rows * (self.h + 30) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_empty, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        cs = self.cells()
+        per = math.ceil(self.n / self.rows)
+        for i, R in enumerate(cs):
+            col = i % per
+            hollow = self._hollow(i, per)
+            e = ease_in_out(ramp(t, self.t_empty + 0.03 * col, 0.45)) if hollow else 0.0
+            drop(c, R, 0.35 * a * (1 - e), 22, 10)
+            c.drawRect(R, paint(PAPER, a * (1 - 0.85 * e)))
+            c.drawRect(R, paint((160, 150, 130), 0.6 * a * (1 - e), stroke=4))
+            draw_text(c, res, "BR", R.left() + 22, R.top() + 70, 58, "sten", (110, 104, 92), a * (1 - 0.7 * e), 0.06, "left")
+            for j in range(2):
+                yy = R.top() + 110 + j * 40
+                c.drawRect(skia.Rect.MakeLTRB(R.left() + 22, yy, R.right() - 22 - 30 * j, yy + 14), paint((196, 190, 176), a * (1 - e)))
+            if e > 0:
+                dp = paint(CREAM, 0.85 * a * e, stroke=7); dp.setPathEffect(skia.DashPathEffect.Make([26, 18], 0))
+                c.drawRect(R, dp)
+
+    def _hollow(self, i, per):
+        """slips are emptied column by column from the left (both rows), so the hollow part is a left block"""
+        col, row = i % per, i // per
+        order = col * self.rows + row
+        return order < self.k
+
+
+class ArmyLoop(Item):
+    """THE STAGE ARMY (the committee's image): an oval loop of open pipe (centre x, y; radii rx, ry) through n_tanks small
+    round bank tanks; from t_go n receipt slips (numbered 1..n) travel round it (one lap every `period` s); a tally board
+    in the middle adds one mark each time a slip passes the counting gate (12 o'clock) after t_tally, in groups of five
+    (no number). ArmyLoop(x, y, rx, ry, t_in, t_go, t_tally, n=4, period=2.0, n_tanks=3)"""
+    z = 34
+
+    def __init__(self, x, y, rx, ry, t_in, t_go, t_tally, n=4, period=2.0, n_tanks=3, tank_label="BANK", tally_label="",
+                 t_out=None, z=None, sfx=True, max_marks=30, tank_r=175, slip=(230, 150)):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.rx, self.ry, self.t_go, self.t_tally = x, y, rx, ry, t_go, t_tally
+        self.n, self.period, self.n_tanks, self.tank_label, self.tally_label, self.max_marks = n, period, n_tanks, tank_label, tally_label, max_marks
+        self.slip_w, self.slip_h = slip
+        self.tank_r = tank_r
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.rx - 500, self.y - self.ry - 500, 2 * self.rx + 1000, 2 * self.ry + 1000)
+
+    def cues(self):
+        return [("tick", self.t_tally, 0.25, {"dur": 3.0})] if self.sfx else []
+
+    def _theta(self, i, t):
+        th0 = -math.pi / 2 - 0.35 - i * 2 * math.pi / self.n
+        if t <= self.t_go:
+            return th0
+        dt = t - self.t_go
+        w = 2 * math.pi / self.period
+        ease = min(dt, 0.6)                                   # a soft start (0.6 s to full speed)
+        return th0 + w * (dt - ease + ease * ease / 1.2) if dt < 0.6 else th0 + w * (dt - 0.3)
+
+    def pt(self, th):
+        return self.x + self.rx * math.cos(th), self.y + self.ry * math.sin(th)
+
+    def marks(self, t):
+        if t <= self.t_tally:
+            return 0
+        g = -math.pi / 2
+        tot = 0
+        for i in range(self.n):
+            a0 = self._theta(i, self.t_tally) - g
+            a1 = self._theta(i, t) - g
+            tot += max(0, math.floor(a1 / (2 * math.pi)) - math.floor(a0 / (2 * math.pi)))
+        return min(tot, self.max_marks)
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        for k in range(self.n_tanks if self.tank_label else 0):
+            th = math.pi / 2 + k * 2 * math.pi / self.n_tanks + (math.pi / self.n_tanks if self.n_tanks % 2 == 0 else 0)
+            tx, ty = self.pt(th)
+            out.append((self.tank_label, 62, "sten", (tx, ty + 22)))
+        if self.tally_label:
+            out.append((self.tally_label, 80, "cond", (self.x, self.y - 70)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        O = skia.Rect.MakeXYWH(self.x - self.rx, self.y - self.ry, 2 * self.rx, 2 * self.ry)
+        loop = skia.Path(); loop.addOval(O)
+        sh = skia.Path(loop); sh.offset(26 * SH_DX, 26 * SH_DY)
+        c.drawPath(sh, paint(SH, 0.4 * a, stroke=120, blur=12))
+        c.drawPath(loop, paint((150, 156, 158), a, stroke=120))
+        c.drawPath(loop, paint((206, 210, 210), 0.55 * a, stroke=96))
+        c.drawPath(loop, paint((44, 46, 48), a, stroke=80))
+        st = skia.Path(); paint((0, 0, 0), 1.0, stroke=72).getFillPath(loop, st)
+        c.save(); c.clipPath(st, skia.ClipOp.kIntersect, True)
+        pp = skia.Paint(); pp.setAlphaf(a * 0.9)
+        _tile(c, water_tex(), O.makeOutset(500, 500), 420.0, pp, off=((150 * t) % 420.0, (60 * t) % 420.0))
+        c.restore()
+        # the bank tanks on the loop (round, open, full of water)
+        for k in range(self.n_tanks):
+            th = math.pi / 2 + k * 2 * math.pi / self.n_tanks + (math.pi / self.n_tanks if self.n_tanks % 2 == 0 else 0)
+            tx, ty = self.pt(th)
+            tr = self.tank_r
+            c.drawCircle(tx + 30 * SH_DX, ty + 30 * SH_DY, tr, paint(SH, 0.45 * a, blur=16))
+            c.drawCircle(tx, ty, tr, paint((168, 162, 150), a))
+            c.drawCircle(tx, ty, tr, paint((255, 246, 226), 0.35 * a, stroke=8))
+            pth = skia.Path(); pth.addCircle(tx, ty, tr * 0.77)
+            draw_water(c, pth, t, a, 300.0, (25.0, 15.0))
+            if self.tank_label:
+                c.drawCircle(tx, ty, tr * 0.6, paint((40, 40, 40), 0.40 * a))
+                draw_text(c, res, self.tank_label, tx, ty + 22, 62, "sten", CREAM, a, 0.06, "center")
+        # the counting gate at 12 o'clock
+        gx, gy = self.pt(-math.pi / 2)
+        c.drawRect(skia.Rect.MakeLTRB(gx - 16, gy - 110, gx + 16, gy + 110), paint(ACCENT_LT, 0.85 * a))
+        # the slips going round
+        for i in range(self.n):
+            th = self._theta(i, t)
+            sx, sy = self.pt(th)
+            ang = math.degrees(math.atan2(self.ry * math.cos(th), -self.rx * math.sin(th)))
+            c.save(); c.translate(sx, sy); c.rotate(ang)
+            R = skia.Rect.MakeXYWH(-self.slip_w / 2, -self.slip_h / 2, self.slip_w, self.slip_h)
+            drop(c, R, 0.45 * a, 22, 10)
+            c.drawRect(R, paint(PAPER, a))
+            c.drawRect(R, paint((160, 150, 130), 0.7 * a, stroke=4))
+            draw_text(c, res, "BR", R.left() + 16, R.top() + 56, 48, "sten", (110, 104, 92), a, 0.04, "left")
+            draw_text(c, res, str(i + 1), R.right() - 18, R.bottom() - 20, self.slip_h * 0.56, "sten", ACCENT_DEEP, a, 0.0, "right")
+            c.restore()
+        # the tally board (inside the loop): one stroke a pass, groups of five
+        m = self.marks(t)
+        if self.tally_label:
+            draw_text(c, res, self.tally_label, self.x, self.y - 70, 80, "cond", CMUTE, a, 0.06, "center")
+        x0 = self.x - 5 * 70
+        for j in range(m):
+            grp_, k = divmod(j, 5)
+            row, gcol = divmod(grp_, 3)
+            bx = x0 + gcol * 260
+            by = self.y + 10 + row * 150
+            if k < 4:
+                c.drawLine(bx + k * 40, by, bx + k * 40 + 6, by + 110, paint(CREAM, 0.95 * a, stroke=12))
+            else:
+                c.drawLine(bx - 20, by + 90, bx + 150, by + 20, paint(CREAM, 0.95 * a, stroke=12))
+
+
+class Grid100(Item):
+    """A 10 x 10 grid of small open cells (top-left corner x, y; cell c, gap g) laid out dark from t_in; n cells fill
+    with water in reading order between t0 and t1 (a picture: the figure lands separately)."""
+    z = 30
+
+    def __init__(self, x, y, n, t_in, t0, t1, c=80, g=14, t_out=None, z=None, sfx=True, empty_rgb=(96, 92, 86)):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.t0, self.t1, self.c, self.g = x, y, n, t0, t1, c, g
+        self.empty_rgb = empty_rgb
+
+    def size(self):
+        return 10 * self.c + 9 * self.g
+
+    def bounds(self, res):
+        s = self.size()
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - 200, s + 400, s + 400)
+
+    def cues(self):
+        return [("tick", self.t0, 0.25, {"dur": max(0.2, self.t1 - self.t0)})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.size()
+        O = skia.Rect.MakeXYWH(self.x - 30, self.y - 30, s + 60, s + 60)
+        drop(c, O, 0.45 * a, 40, 20)
+        c.drawRect(O, paint((150, 145, 136), a))
+        c.drawRect(O, paint((255, 246, 226), 0.35 * a, stroke=6))
+        k = 0
+        if t >= self.t0:
+            k = self.n if self.t1 <= self.t0 else int(round(self.n * ease_out_cubic(ramp(t, self.t0, self.t1 - self.t0))))
+        water = skia.Path()
+        for i in range(100):
+            R = skia.Rect.MakeXYWH(self.x + (i % 10) * (self.c + self.g), self.y + (i // 10) * (self.c + self.g), self.c, self.c)
+            c.drawRect(R, paint(self.empty_rgb, a))
+            if i < k:
+                water.addRect(R.makeInset(4, 4))
+        if k > 0:
+            draw_water(c, water, t, a, 400.0, (20.0, 10.0))
+
+
+class BucketField(Item):
+    """THE UNIT as a FIELD (hundreds or thousands of buckets): n buckets in `cols` columns at pitch p, from the bottom-left
+    corner (x, y_bot) up, filled from the BOTTOM row up. Two cached images (empty rims / full) clipped per row, so a field
+    of 3,234 costs one image draw. Laid out as pale empty rims from t_in, fills row by row between t0 and t1 (a picture:
+    the figure lands separately), the last bucket part-filled (a pie slice). glints = [t, ...]: a wave of glints sweeps
+    across every bucket from each t. BucketField(x, y_bot, n, cols, p, t_in, t0, t1, glints=())"""
+    z = 31
+
+    def __init__(self, x, y_bot, n, cols, p, t_in, t0, t1, glints=(), t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.n, self.cols, self.p, self.t0, self.t1, self.glints = x, y_bot, n, cols, p, t0, t1, list(glints)
+        self.nb = math.ceil(n - 1e-9)
+        self.rows = math.ceil(self.nb / cols)
+
+    def rect(self):
+        return skia.Rect.MakeLTRB(self.x, self.yb - self.rows * self.p, self.x + self.cols * self.p, self.yb)
+
+    def bounds(self, res):
+        return self.rect().makeOutset(200, 200)
+
+    def cues(self):
+        return [("tick", self.t0, 0.25, {"dur": max(0.2, self.t1 - self.t0)})] if self.sfx else []
+
+    def _ctr(self, i):
+        return self.x + (i % self.cols + 0.5) * self.p, self.yb - (i // self.cols + 0.5) * self.p
+
+    def _img(self, res, kind):
+        sc = min(1.2, max(0.3, res.scale * 1.7))
+        key = ("bucketfield", id(self), kind, round(sc, 3))
+        if key in res.cache:
+            return res.cache[key]
+        R = self.rect().makeOutset(self.p, self.p)
+        w, h = int(R.width() * sc) + 2, int(R.height() * sc) + 2
+        surf = skia.Surface.MakeRaster(skia.ImageInfo.Make(w, h, skia.ColorType.kRGBA_8888_ColorType, skia.AlphaType.kPremul_AlphaType))
+        r = self.p * 0.42
+        with surf as cc:
+            cc.clear(skia.Color(0, 0, 0, 0)); cc.scale(sc, sc); cc.translate(-R.left(), -R.top())
+            if kind == "empty":
+                for i in range(self.nb):
+                    x, y = self._ctr(i)
+                    cc.drawCircle(x, y, r, paint((128, 132, 134), 0.85))
+                    cc.drawCircle(x, y, r, paint((214, 218, 218), 0.70, stroke=max(1.5, r * 0.22)))
+            elif kind == "full":
+                water = skia.Path()
+                full = int(math.floor(self.n + 1e-9)); frac = self.n - full
+                for i in range(self.nb):
+                    x, y = self._ctr(i)
+                    cc.drawCircle(x + r * 0.25, y + r * 0.3, r * 1.04, paint(SH, 0.45, blur=max(1.0, r * 0.25)))
+                    cc.drawCircle(x, y, r, _vgrad(x - r, y - r, x + r, y + r, [(226, 230, 230), (140, 146, 148)]))
+                    cc.drawCircle(x, y, r * 0.80, paint((60, 64, 66), 1.0))
+                    if i < full:
+                        water.addCircle(x, y, r * 0.78)
+                    elif frac > 1e-6:
+                        water.moveTo(x, y)
+                        water.arcTo(skia.Rect.MakeXYWH(x - r * 0.78, y - r * 0.78, r * 1.56, r * 1.56), -90, 360 * frac, False)
+                        water.close()
+                draw_water(cc, water, 0.0, 1.0, 260.0)
+            else:                                             # glint: each bucket's water flashes bright
+                for i in range(self.nb):
+                    x, y = self._ctr(i)
+                    cc.drawCircle(x, y, r * 0.80, paint((235, 250, 255), 0.85))
+                    cc.drawCircle(x - r * 0.3, y - r * 0.3, r * 0.45, paint((255, 255, 255), 1.0, blur=max(1.0, r * 0.2)))
+        img = surf.makeImageSnapshot().withDefaultMipmaps()
+        res.cache[key] = (img, R)
+        return res.cache[key]
+
+    def _blit(self, c, res, kind, clip, a):
+        img, R = self._img(res, kind)
+        c.save(); c.clipRect(clip, skia.ClipOp.kIntersect, True)
+        p = skia.Paint(AntiAlias=True); p.setAlphaf(a)
+        c.drawImageRect(img, skia.Rect.MakeWH(img.width(), img.height()), R, SAMPLING, p, skia.Canvas.kStrict_SrcRectConstraint)
+        c.restore()
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        Rf = self.rect().makeOutset(self.p, self.p)
+        rows_full = 0.0
+        if t >= self.t0:
+            rows_full = self.rows if self.t1 <= self.t0 else self.rows * ease_in_out(ramp(t, self.t0, self.t1 - self.t0))
+        ycut = self.yb - rows_full * self.p
+        if rows_full < self.rows:
+            self._blit(c, res, "empty", skia.Rect.MakeLTRB(Rf.left(), Rf.top(), Rf.right(), ycut + 0.5), a)
+        if rows_full > 0:
+            self._blit(c, res, "full", skia.Rect.MakeLTRB(Rf.left(), ycut, Rf.right(), Rf.bottom()), a)
+        for tg in self.glints:
+            u = ramp(t, tg, 1.3)
+            if 0 < u < 1:
+                img, R = self._img(res, "glint")
+                lp = skia.Paint(); lp.setBlendMode(skia.BlendMode.kScreen); lp.setAlphaf(0.9)
+                c.saveLayer(Rf, lp)
+                p = skia.Paint(AntiAlias=True)
+                c.drawImageRect(img, skia.Rect.MakeWH(img.width(), img.height()), R, SAMPLING, p, skia.Canvas.kStrict_SrcRectConstraint)
+                band = max(Rf.width(), Rf.height()) * 0.35
+                cx = Rf.left() - band + (Rf.width() + 2 * band) * u
+                cy = Rf.bottom() + band - (Rf.height() + 2 * band) * u
+                g = skia.GradientShader.MakeLinear([skia.Point(cx - band * 0.7, cy + band * 0.7), skia.Point(cx + band * 0.7, cy - band * 0.7)],
+                                                   [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, int(255 * a)), skia.Color(0, 0, 0, 0)])
+                mp = skia.Paint(); mp.setShader(g); mp.setBlendMode(skia.BlendMode.kDstIn)
+                c.drawRect(Rf, mp)
+                c.restore()
+
+
+class FlowChannel(Channel):
+    """A Channel whose water runs RIGHT -> LEFT (dir=-1) or left -> right, and can SPEED UP at fast_t (the texture runs
+    `fast` times quicker and bright streaks race along it). FlowChannel(x0, x1, y, width, t_in, t_flow, dur=0.8, dir=-1,
+    fast_t=None, fast=4.0, rim=26, speed=320)"""
+
+    def __init__(self, x0, x1, y, width, t_in, t_flow, dur=0.8, dir=-1, fast_t=None, fast=4.0, floaters=0,
+                 dry_rgb=(44, 46, 48), **k):
+        super().__init__(x0, x1, y, width, t_in, t_flow, dur, **k)
+        self.dir, self.fast_t, self.fast, self.floaters, self.dry_rgb = dir, fast_t, fast, floaters, dry_rgb
+
+    def _off(self, t):
+        if self.fast_t is None or t <= self.fast_t:
+            return self.speed * t
+        u = ramp(t, self.fast_t, 0.5)
+        return self.speed * self.fast_t + self.speed * (1 + (self.fast - 1) * u) * (t - self.fast_t)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        hw = self.wd / 2
+        O = skia.Rect.MakeLTRB(self.x0, self.y - hw - self.rim, self.x1, self.y + hw + self.rim)
+        drop(c, O, 0.45 * a, 40, 18)
+        c.drawRect(O, _vgrad(0, O.top(), 0, O.bottom(), [(196, 200, 200), (150, 156, 158), (110, 114, 116)], None, a))
+        I = skia.Rect.MakeLTRB(self.x0 + self.rim, self.y - hw, self.x1 - self.rim, self.y + hw)
+        c.drawRect(I, paint(self.dry_rgb, a))
+        if self.dry_rgb[0] > 90:                                   # a dry channel: a cement floor, its wall's shadow
+            _tile(c, concrete_tex(), I, 1100.0, (lambda p_: (p_.setAlphaf(0.55 * a), p_)[1])(skia.Paint()), off=(I.left(), I.top()))
+            c.drawRect(skia.Rect.MakeLTRB(I.left(), I.top(), I.right(), I.top() + min(60, I.height() * 0.2)), paint(SH, 0.35 * a, blur=14))
+            c.drawRect(skia.Rect.MakeLTRB(I.left(), I.top(), I.left() + 40, I.bottom()), paint(SH, 0.25 * a, blur=12))
+        u = ease_in_out(ramp(t, self.t_flow, self.dur))
+        if u > 0:
+            if self.dir < 0:
+                W_ = skia.Rect.MakeLTRB(I.right() - I.width() * u, I.top(), I.right(), I.bottom())
+            else:
+                W_ = skia.Rect.MakeLTRB(I.left(), I.top(), I.left() + I.width() * u, I.bottom())
+            off = (self.dir * self._off(t)) % 420.0
+            c.save(); c.clipRect(W_, skia.ClipOp.kIntersect, True)
+            pp = skia.Paint(); pp.setAlphaf(a)
+            _tile(c, water_tex(), W_.makeOutset(420, 420), 420.0, pp, off=(off, 0.0))
+            if self.fast_t is not None and t > self.fast_t:      # streaks racing along
+                v = ramp(t, self.fast_t, 0.4)
+                for j in range(9):
+                    ph = (_hash(j * 3.7) + (t - self.fast_t) * (1.4 + 0.5 * _hash(j))) % 1.0
+                    sx = I.right() - ph * (I.width() + 600) if self.dir < 0 else I.left() + ph * (I.width() + 600)
+                    sy = I.top() + I.height() * (0.15 + 0.7 * _hash(j * 1.3))
+                    c.drawLine(sx, sy, sx - self.dir * 320, sy, paint((235, 252, 255), 0.55 * a * v, stroke=10))
+            for j in range(self.floaters):                         # paper slips riding the water (they move with it)
+                span = I.width() + 400
+                ph = (_hash(j * 7.1 + 2) * span + self._off(t) * 0.9) % span
+                fx = I.right() + 200 - ph if self.dir < 0 else I.left() - 200 + ph
+                fy = I.top() + I.height() * (0.25 + 0.5 * _hash(j * 2.9))
+                c.save(); c.translate(fx, fy); c.rotate(-12 + 24 * _hash(j * 5.3) + 8 * math.sin(t * 1.7 + j))
+                R = skia.Rect.MakeXYWH(-95, -60, 190, 120)
+                c.drawRect(R.makeOffset(14, 18), paint(SH, 0.35 * a, blur=8))
+                c.drawRect(R, paint(PAPER, 0.95 * a))
+                c.drawRect(R, paint((160, 150, 130), 0.7 * a, stroke=4))
+                draw_text(c, res, "BR", -78, -10, 46, "sten", (110, 104, 92), 0.9 * a, 0.04, "left")
+                c.drawRect(skia.Rect.MakeLTRB(-78, 18, 70, 30), paint((196, 190, 176), a))
+                c.restore()
+            c.restore()
+        c.drawLine(O.left(), O.top() + 3, O.right(), O.top() + 3, paint((255, 250, 236), 0.5 * a, stroke=5))
+
+
+class SliceTank(Item):
+    """A round steel tank of water seen from above (centre x, y, radius r). At t_slice a wedge of frac (from 12 o'clock,
+    COUNTER-clockwise when ccw=True) is marked: two painted divider lines draw on, the wedge slides out along its
+    bisector by `gap`, the rest dims a little. SliceTank(x, y, r, frac, t_in, t_slice, gap=70, ccw=True)"""
+    z = 30
+
+    def __init__(self, x, y, r, frac, t_in, t_slice, gap=70, ccw=True, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.frac, self.t_slice, self.gap, self.ccw = x, y, r, frac, t_slice, gap, ccw
+
+    def bounds(self, res):
+        R = self.r + self.gap + 300
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("slide", self.t_slice, 0.35, {})] if self.sfx else []
+
+    def wedge_dir(self):
+        sweep = 360 * self.frac * (-1 if self.ccw else 1)
+        mid = math.radians(-90 + sweep / 2)
+        return math.cos(mid), math.sin(mid)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        u = ease_out_cubic(ramp(t, self.t_slice, 0.6))
+        sweep = 360 * self.frac * (-1 if self.ccw else 1)
+        dx, dy = self.wedge_dir()
+        ox, oy = dx * self.gap * u, dy * self.gap * u
+        c.drawCircle(x + 40 * SH_DX, y + 40 * SH_DY, r + 40, paint(SH, 0.45 * a, blur=26))
+        c.drawCircle(x, y, r + 40, _vgrad(x - r, y - r, x + r, y + r, [(216, 220, 220), (130, 136, 138)], None, a))
+        c.drawCircle(x, y, r, paint((52, 54, 56), a))
+        box = skia.Rect.MakeXYWH(x - r * 0.95, y - r * 0.95, r * 1.9, r * 1.9)
+        rest = skia.Path(); rest.moveTo(x, y)
+        rest.arcTo(box, -90 if self.ccw else -90 + sweep, 360 - abs(sweep), False); rest.close()
+        draw_water(c, rest, t, a * (1 - 0.55 * u), 360.0, (20.0, 12.0))
+        wedge = skia.Path(); wedge.moveTo(x, y); wedge.arcTo(box, -90, sweep, False); wedge.close()
+        wedge.offset(ox, oy)
+        if u > 0:
+            c.drawPath(wedge, paint(SH, 0.5 * a * u, blur=14))
+        draw_water(c, wedge, t, a, 360.0, (20.0, 12.0))
+        if u > 0:
+            c.drawPath(wedge, paint((230, 250, 255), 0.18 * a * u))
+            c.drawPath(wedge, paint(ACCENT_LT, a * u, stroke=16))
+
+
+class SquareTank(Item):
+    """A small square concrete tank seen from above (centre x, y; outer side s, wall w), its floor dark; filled with
+    water at t_fill (a sheen settles). SquareTank(x, y, s, t_in, t_fill, wall=None)"""
+    z = 30
+
+    def __init__(self, x, y, s, t_in, t_fill, wall=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.t_fill = x, y, s, t_fill
+        self.wall = wall if wall is not None else max(8.0, s * 0.14)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s - 200, self.y - self.s - 200, 2 * self.s + 400, 2 * self.s + 400)
+
+    def cues(self):
+        return [("tick", self.t_fill, 0.25, {})] if (self.sfx and self.t_fill is not None) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        O = skia.Rect.MakeXYWH(self.x - self.s / 2, self.y - self.s / 2, self.s, self.s)
+        drop(c, O, 0.5 * a, max(8, self.s * 0.12), max(4, self.s * 0.08))
+        c.drawRect(O, paint((176, 170, 158), a))
+        c.drawRect(O, paint((255, 246, 226), 0.4 * a, stroke=max(2, self.s * 0.03)))
+        I = O.makeInset(self.wall, self.wall)
+        c.drawRect(I, paint((48, 46, 42), a))
+        if self.t_fill is not None:
+            u = ease_out_cubic(ramp(t, self.t_fill, 0.6))
+            if u > 0:
+                draw_water(c, I, t, a * (0.35 + 0.65 * u), 200.0, (10.0, 6.0))
+                c.drawRect(I, paint((230, 250, 255), 0.35 * (1 - u) * a))
+
+
+class Pins(Item):
+    """Two brass tacks holding a print or a page to the roof, at its top edge x ± w * 0.40 (from L035). Pins(x, y_top, w, t_in)"""
+    z = 34
+
+    def __init__(self, x, y_top, w, t_in, t_out=None, z=None, rot=0.0):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.w, self.rot = x, y_top, w, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - 300, self.w * 2, 600)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        for dx in (-self.w * 0.40, self.w * 0.40):
+            c.drawCircle(dx + 10, 40, 34, paint((0, 0, 0), 0.4 * a, blur=10))
+            c.drawCircle(dx, 30, 30, _vgrad(dx - 30, 0, dx + 30, 60, [(250, 226, 150), (198, 156, 70), (120, 86, 30)], None, a))
+            c.drawCircle(dx - 9, 21, 9, paint((255, 250, 220), 0.6 * a))
         c.restore()

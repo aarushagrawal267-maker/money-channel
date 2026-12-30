@@ -229,136 +229,136 @@
      "id": 28,
      "text": "To cross from one market to the other, the loan had to change shape.",
      "spoken": "To cross from one market to the other, the loan had to change shape.",
-     "hero": "PLAN 2A: 1E's strongbox and cash again: the pawn loan's arrow starts to bend toward a broker's bucket",
-     "typed": "",
+     "hero": "2A: 1E's bays again (BANK A with the strongbox, BANK B with the cash) and the DIRECT pipe; on 'change' it sinks to a ghost and a new route draws on down through a BROKER box",
+     "typed": "A READY FORWARD, RE-ROUTED · ILLUSTRATION · NO REAL BANK · BANK A · BANK B · GOVT SECURITIES · DIRECT · BROKER",
      "gap_after": 0.5
     },
     {
      "id": 29,
      "text": "The IIM Ahmedabad paper traced three steps.",
      "spoken": "The I I M Ahmedabad paper traced three steps.",
-     "hero": "PLAN 2A: three numbered pipe joints (1 2 3) laid out pale; IIM AHMEDABAD · 1 SEP 1992",
-     "typed": "",
+     "hero": "2A: three numbered joints appear pale on 'three'; the IIMA tag lit on 'Ahmedabad'",
+     "typed": "THREE STEPS · IIM AHMEDABAD WORKING PAPER · 1 SEP 1992 · 1 · 2 · 3",
      "gap_after": 0.35
     },
     {
      "id": 30,
      "text": "First, deals were settled through a broker, instead of directly between the two banks.",
      "spoken": "First, deals were settled through a broker, instead of directly between the two banks.",
-     "hero": "PLAN 2A: joint 1 lit: the bank-to-bank pipe re-routed through a BROKER box (settlement through a broker)",
-     "typed": "",
+     "hero": "2A: joint 1 lit on 'through': water runs from bank B down the new route to the broker",
+     "typed": "VIA A BROKER",
      "gap_after": 0.35
     },
     {
      "id": 31,
      "text": "Second, a cheque made out to a bank was credited to the broker's own account.",
      "spoken": "Second, a cheque made out to a bank was credited to the broker's own account.",
-     "hero": "PLAN 2A: joint 2 lit: a cheque made out to BANK B drops into the BROKER's own bucket",
-     "typed": "",
+     "hero": "2A: a generic cheque PAY: BANK A slides in on 'cheque' and drops into the broker's own bucket on 'broker's' (joint 2 lit; the bucket fills; the pipe on to bank A stays dry)",
+     "typed": "CHEQUE · PAY: BANK A · CHEQUE TO THE BROKER",
      "gap_after": 0.35
     },
     {
      "id": 32,
      "text": "Third, the security itself was dropped.",
      "spoken": "Third, the security itself was dropped.",
-     "hero": "PLAN 2A: joint 3 lit: the strongbox lifts away, the bay left empty",
-     "typed": "",
+     "hero": "2A: joint 3 lit on 'dropped': the strongbox lifts away, bank A's bay left empty",
+     "typed": "NO SECURITY DELIVERED",
      "gap_after": 0.5
     },
     {
      "id": 33,
      "text": "Often, the lender got only a bank receipt, or BR: a promise that the securities were held for it.",
      "spoken": "Often, the lender got only a bank receipt, or B R: a promise that the securities were held for it.",
-     "hero": "PLAN 2B: a GENERIC bank-receipt form (ILLUSTRATION, no bank name) laid in the empty bay: the BR",
-     "typed": "",
+     "hero": "2B: the lender's bay (BANK B) with a dashed outline where the securities were due; a GENERIC receipt form laid in on 'bank' (ILLUSTRATION)",
+     "typed": "THE BANK RECEIPT (BR) · BANK B · THE LENDER · SECURITIES DUE · BANK RECEIPT (BR) · RECEIVED: RS. · SECURITIES: · HELD FOR THE BUYER · ILLUSTRATION · NO REAL BANK",
      "gap_after": 0.5
     },
     {
      "id": 34,
      "text": "The researchers called it something like an IOU: \"I owe you securities\".",
      "spoken": "The researchers called it something like an I O U: I owe you securities.",
-     "hero": "PLAN 2B: the form's line 'I OWE YOU SECURITIES' style note as IIMA's words on a tag (attributed)",
-     "typed": "",
+     "hero": "2B: IIM Ahmedabad's own words on a manila tag, lit on 'I O U' (an attributed quote)",
+     "typed": "(IIMA's quote on the tag) · THE BR, IN THEIR WORDS · IIM AHMEDABAD · 1 SEP 1992",
      "gap_after": 0.5
     },
     {
      "id": 35,
      "text": "By their estimate, fake receipts made up a little more than half of the total.",
      "spoken": "By their estimate, fake receipts made up a little more than half of the total.",
-     "hero": "PLAN 2B: buckets of receipts: a little more than half of them marked EMPTY BEHIND (IIMA's estimate)",
-     "typed": "",
+     "hero": "2B: 16 receipt slips, 9 go hollow on 'more'; > ½ and the bracket on 'half' (no number)",
+     "typed": "THE TOTAL AMOUNT · HALF · > ½ · FAKE RECEIPTS: NOTHING BEHIND THEM · IIM AHMEDABAD'S ESTIMATE · 1 SEP 1992",
      "gap_after": 0.6
     },
     {
      "id": 36,
      "text": "The RBI's Janakiraman Committee described what the receipts became.",
      "spoken": "The R B I's Janakiraman Committee described what the receipts became.",
-     "hero": "PLAN 2C: a typed RECREATION page of the final report (29 Apr 1993); stub B uncapped (open question B answered)",
-     "typed": "",
+     "hero": "2C: the committee's sentence on a RECREATION page; a new stub B unscrews on 'became', ringed (open question B answered)",
+     "typed": "JANAKIRAMAN COMMITTEE REPORT · RECREATION · FINAL REPORT · 29 APR 1993 · B · ANSWERED · THE BANK RECEIPT · EACH TANK = A BANK",
      "gap_after": 0.3
     },
     {
      "id": 37,
      "text": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
      "spoken": "Receipts with no securities behind them, it wrote, created a kind of paper money.",
-     "hero": "PLAN 2C: 'a kind of paper money' highlighted on the page",
-     "typed": "",
+     "hero": "2C: 'a kind of paper money' highlighted on the page on 'kind'",
+     "typed": "(the committee's words on the RECREATION page)",
      "gap_after": 0.35
     },
     {
      "id": 38,
      "text": "It circulated from bank to bank, like a stage army of soldiers.",
      "spoken": "It circulated from bank to bank, like a stage army of soldiers.",
-     "hero": "PLAN 2C: receipts circulate in a loop of pipe bank to bank (a stage army): the same few slips go round",
-     "typed": "",
+     "hero": "2C: the stage army: numbered receipt slips go round an oval pipe through four bank tanks from 'circulated'; 'stage army of soldiers' highlighted on 'stage'",
+     "typed": "STAGE ARMY: THE COMMITTEE'S IMAGE · TIMES COUNTED",
      "gap_after": 0.4
     },
     {
      "id": 39,
      "text": "The same few soldiers, marching past again and again, to look like many.",
      "spoken": "The same few soldiers, marching past again and again, to look like many.",
-     "hero": "PLAN 2C: the same receipts counted again and again on a tally (no number)",
-     "typed": "",
+     "hero": "2C: the same five slips pass the gate again and again; a tally adds a mark at every pass from 'same' (no number)",
+     "typed": "(2C holds)",
      "gap_after": 0.6
     },
     {
      "id": 40,
      "text": "One small co-operative bank had less than ₹10 crore of assets.",
      "spoken": "One small co-operative bank had less than ten crore rupees of assets.",
-     "hero": "PLAN 2D: a tiny co-operative bank's tank: < ₹10 CRORE OF ASSETS (one tenth of a bucket)",
-     "typed": "",
+     "hero": "2D: pushed in on a tiny square tank in a CO-OP BANK bay (a tenth of a bucket's water, true scale); < ₹10 CRORE lands on 'ten'",
+     "typed": "ONE SMALL BANK'S PAPER · CO-OP BANK · < ₹10 CRORE · ALL ITS ASSETS · RBI COMMITTEE · ASSETS: 31 MAY 1992 · ₹575.90 CRORE: JUL 1992",
      "gap_after": 0.35
     },
     {
      "id": 41,
      "text": "One large bank held its receipts and transfer forms for ₹576 crore.",
      "spoken": "One large bank held its receipts and transfer forms for five hundred seventy-six crore rupees.",
-     "hero": "PLAN 2D: beside it 5.76 buckets of its receipts held by one large bank (₹576 CRORE), one scale",
-     "typed": "",
+     "hero": "2D: the camera pulls back on 'large' to a LARGE BANK bay; 5.76 buckets fill and ₹576 CRORE lands on 'five'",
+     "typed": "LARGE BANK · ₹576 CRORE · THE CO-OP'S RECEIPTS AND SGL FORMS · ONE BUCKET = ₹100 CRORE · ONE SCALE",
      "gap_after": 0.35
     },
     {
      "id": 42,
      "text": "More than fifty-seven times the small bank's total assets.",
      "spoken": "More than fifty-seven times the small bank's total assets.",
-     "hero": "PLAN 2D: > 57× painted between them",
-     "typed": "",
+     "hero": "2D: > 57× on 'fifty'; the tiny tank ringed again on 'small'",
+     "typed": "> 57× · COMPUTED",
      "gap_after": 0.6
     },
     {
      "id": 43,
      "text": "Four foreign banks, with about 3% of deposits, were party to about two-thirds of the deals.",
      "spoken": "Four foreign banks, with about three percent of deposits, were party to about two-thirds of the deals.",
-     "hero": "PLAN 2E: two 100-square grids: 3 lit (deposits) vs 68 lit (deals) · FOUR FOREIGN BANKS · JC-2 · JUL 1992",
-     "typed": "",
+     "hero": "2E: two 100-cell grids: 3 cells fill on 'three', 68 on 'two-thirds' (the report's aggregate, no bank named)",
+     "typed": "4 BANKS, ALL FOREIGN · THE REPORT'S GROUPING · RBI JANAKIRAMAN COMMITTEE · SECOND REPORT · JUL 1992 · ≈ 3% · OF BANK DEPOSITS · 1990–91 · ≈ 68% · OF DEALS EXAMINED · 1 APR 1991 – 23 MAY 1992 · 100 SQUARES = ALL",
      "gap_after": 0.5
     },
     {
      "id": 44,
      "text": "And that bank money was looking for somewhere to go.",
      "spoken": "And that bank money was looking for somewhere to go.",
-     "hero": "PLAN 2F: the water in the gutter speeds toward the next roof (the money looking for somewhere to go)",
-     "typed": "",
+     "hero": "2F: a wide channel fed by three pipes carries the water (and floating receipts) LEFT, speeding up on 'somewhere'; the arrow out LEFT into the turn",
+     "typed": "NEXT: III · THE BOOM · 1991 – APR 1992",
      "gap_after": 2.8
     }
    ]
@@ -370,88 +370,88 @@
      "id": 45,
      "text": "In March 1991, shares on the Bombay Stock Exchange were worth ₹90,836 crore in all.",
      "spoken": "In March nineteen ninety-one, shares on the Bombay Stock Exchange were worth ninety thousand eight hundred thirty-six crore rupees in all.",
-     "hero": "PLAN 3A: a cistern of market value: ₹90,836 CRORE (end-Mar 1991) in buckets (≈ 908 buckets as a field)",
-     "typed": "",
+     "hero": "3A: a field of ≈ 908 buckets laid out empty, filling bottom-up as ₹90,836 CRORE lands on 'ninety thousand'",
+     "typed": "BSE MARKET VALUE · END-MAR 1991 · ₹90,836 CRORE · ≈ 908 BUCKETS · ONE BUCKET = ₹100 CRORE · ALL SHARES LISTED ON THE BSE · BSE MARKET VALUE, END-MARCH · RBI HANDBOOK 2004",
      "gap_after": 0.4
     },
     {
      "id": 46,
      "text": "Over the next year, the Sensex kept climbing.",
      "spoken": "Over the next year, the Sensex kept climbing.",
-     "hero": "PLAN 3B: 1A's tube again (callback), the water climbing month by month",
-     "typed": "",
+     "hero": "3B: 1A's tube again (same axes, RBI monthly averages): the water climbs month by month from 'kept'",
+     "typed": "THE SENSEX, MONTHLY AVERAGES · RBI HANDBOOK OF STATISTICS 2005 · JAN 1991 · APR 1992 · MAR 1993 · LINE AND TAGS: MONTHLY AVERAGES OF DAILY CLOSES",
      "gap_after": 0.3
     },
     {
      "id": 47,
      "text": "By January 1992, its monthly average was above 2,000.",
      "spoken": "By January nineteen ninety-two, its monthly average was above two thousand.",
-     "hero": "PLAN 3B: the Jan 1992 average 2,074 tagged",
-     "typed": "",
+     "hero": "3B: the JAN 1992 tag 2,074 lands on 'above'",
+     "typed": "2,074 · JAN 1992 · MONTHLY AVG",
      "gap_after": 0.3
     },
     {
      "id": 48,
      "text": "In March, it averaged 3,487. In April, 4,131.",
      "spoken": "In March, it averaged three thousand four hundred eighty-seven. In April, four thousand one hundred thirty-one.",
-     "hero": "PLAN 3B: Mar 1992 3,487 and Apr 1992 4,131 tagged (monthly averages, no roll)",
-     "typed": "",
+     "hero": "3B: the water climbs on; 3,487 (MAR 1992) lands on 'three', 4,131 (APR 1992) on 'four thousand'",
+     "typed": "3,487 · MAR 1992 · MONTHLY AVG · 4,131 · APR 1992 · MONTHLY AVG",
      "gap_after": 0.5
     },
     {
      "id": 49,
      "text": "By March 1992, the market was worth ₹3,23,363 crore: about three and a half times as much.",
      "spoken": "By March nineteen ninety-two, the market was worth three lakh twenty-three thousand three hundred sixty-three crore rupees: about three and a half times as much.",
-     "hero": "PLAN 3C: market value end-Mar 1992 ₹3,23,363 CRORE beside 1991's, one scale: × 3.56; P01 BSE TOWER (A LATER PHOTO)",
-     "typed": "",
+     "hero": "3C: pushed in on the 1991 field; the camera pulls back on 'market' as the 1992 field rises beside it (one scale); ₹3,23,363 CRORE on 'three lakh', × 3.56 on 'three and'; P01 pinned",
+     "typed": "₹90,836 CRORE · END-MAR 1991 · END-MAR 1992 · ₹3,23,363 CRORE · ≈ 3,234 BUCKETS · × 3.56 · COMPUTED · IN ONE YEAR · ONE BUCKET = ₹100 CRORE · ONE SCALE · A LATER PHOTO (NOT 1992) · BSE TOWER, MUMBAI · PHOTO: NIYANTHA · CC BY 2.0",
      "gap_after": 0.6
     },
     {
      "id": 50,
      "text": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
      "spoken": "Everyone who held shares felt richer, including people who knew nothing about receipts.",
-     "hero": "PLAN 3C: every bucket in the field glints (everyone holding shares felt richer)",
-     "typed": "",
+     "hero": "3C: on 'felt' a glint runs over every bucket in both fields",
+     "typed": "(3C holds)",
      "gap_after": 0.6
     },
     {
      "id": 51,
      "text": "The committee later traced part of the money.",
      "spoken": "The committee later traced part of the money.",
-     "hero": "PLAN 3D: a RECREATION page / tag of the committee's tracing (final report)",
-     "typed": "",
+     "hero": "3D: the committee's words on a RECREATION page (an excerpt); six broker-account tanks drain into one pipe on 'traced'",
+     "typed": "JANAKIRAMAN COMMITTEE REPORT · RECREATION · EXCERPT · 29 APR 1993 · BROKER ACCOUNTS · 6 BANKS · TRACED",
      "gap_after": 0.3
     },
     {
      "id": 52,
      "text": "In brokers' accounts at six banks, over ₹433 crore had gone into shares, debentures and mutual-fund units.",
      "spoken": "In brokers' accounts at six banks, over four hundred thirty-three crore rupees had gone into shares, debentures and mutual fund units.",
-     "hero": "PLAN 3D: OVER ₹433 CRORE · INTO SHARES, DEBENTURES, UNITS · BROKERS' ACCOUNTS AT SIX BANKS",
-     "typed": "",
+     "hero": "3D: 4.33 buckets fill and > ₹433 CRORE lands on 'four hundred'; the page's lines highlighted",
+     "typed": "> ₹433 CRORE · USED TO BUY SHARES · DEBENTURES · MF UNITS · ONE BUCKET = ₹100 CRORE",
      "gap_after": 0.5
     },
     {
      "id": 53,
      "text": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
      "spoken": "At the State Bank of India, monthly securities deals grew nearly ninefold in under a year.",
-     "hero": "PLAN 3E: SBI's monthly securities deals: a thin pipe Apr 1991 vs a pipe ≈ 8.7× wider Mar 1992",
-     "typed": "",
+     "hero": "3E: a thin channel (Apr 1991) and one ≈ 8.7× wider (Mar 1992) on one width scale, flowing on 'grew'; ≈ 8.7× on 'ninefold'",
+     "typed": "SBI · SECURITIES DEALS A MONTH · APR 1991 · ≈ ₹1,000 CRORE · MAR 1992 · ≈ ₹8,700 CRORE · ≈ 8.7× · COMPUTED · WIDTH = DEALS A MONTH · RBI COMMITTEE · FIRST REPORT · 31 MAY 1992",
      "gap_after": 0.35
     },
     {
      "id": 54,
      "text": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
      "spoken": "More than a third of its government-securities deals that year, by value, were booked through one broker.",
-     "hero": "PLAN 3E: 35.6% of SBI's 1991-92 G-sec deals through ONE BROKER (unnamed): a slice of a disc",
-     "typed": "",
+     "hero": "3E: a round tank's 35.6% wedge slides out on 'third' (the broker unnamed)",
+     "typed": "35.6% · OF SBI'S G-SEC DEALS, 1991–92 · VIA A SINGLE BROKER · ₹17,300 OF ₹48,562 CRORE · 29 APR 1993",
      "gap_after": 0.6
     },
     {
      "id": 55,
      "text": "Then the Reserve Bank asked it for a list of what it held.",
      "spoken": "Then the Reserve Bank asked it for a list of what it held.",
-     "hero": "PLAN 3F: a letter / tag from the RBI to SBI: INVESTMENT STATEMENT? (the question)",
-     "typed": "",
+     "hero": "3F: SBI's strongbox with a big tag lit on 'asked'; NEXT: IV · THE BREAK and the arrow out RIGHT into the turn",
+     "typed": "SBI · INVESTMENT STATEMENT? · THE RBI ASKS SBI · 2 APR 1992 · RBI COMMITTEE · 31 MAY 1992 · NEXT: IV · THE BREAK",
      "gap_after": 2.8
     }
    ]

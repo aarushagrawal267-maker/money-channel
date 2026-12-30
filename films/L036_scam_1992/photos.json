@@ -24,7 +24,12 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
    "license_ok": true,
-   "crop": [0.36, 0.0, 1.0, 1.0]
+   "crop": [
+    0.36,
+    0.0,
+    1.0,
+    1.0
+   ]
   }
  ],
  "recreations": [
@@ -37,6 +42,16 @@
    "id": "R1",
    "what": "Chapter I's objects: a clear tube on painted axes along RBI's monthly averages of the Sensex (Jan 1991 - Jul 1993; the line joins only the months the source gives) with the committee's two daily closes on manila tags; a dated plain card A TIMES OF INDIA REPORT · 23 APR 1992 (no headline, no masthead, no text of the report); three capped pipe stubs with tags (open questions); an open cistern in compartments (38.5% SLR, 25% CRR on new deposits, the committee's 63.5% sum); open channels whose WIDTH is money traded a day and steel buckets of Rs 100 crore each (IIM Ahmedabad's Rs 3,000-4,000 vs Rs 50-200 crore a day); manila tags 18-20% / 35-40%; two painted bays BANK A / BANK B, a GENERIC steel strongbox GOVT SECURITIES and buckets of cash (an ILLUSTRATION of a ready forward as a pawnbroker's loan, no real bank), 14 day ticks; a typed RECREATION page quoting only the committee's sentence 'Thus the stage was set for an era of irregular dealings in money disguised as securities transactions.' (final report, 29 Apr 1993)",
    "where": "1A-1F (lines 1-27)"
+  },
+  {
+   "id": "R2",
+   "what": "Chapter II's objects: the two painted bays BANK A / BANK B again with a GENERIC strongbox GOVT SECURITIES and buckets of cash, a direct pipe that turns to a ghost and a new pipe route through a painted BROKER box with the broker's own bucket, three numbered pipe joints (IIM Ahmedabad's three steps, 1 Sep 1992), a GENERIC cheque slip 'PAY: BANK A' (no bank, amount or signature) and the strongbox lifting away (all an ILLUSTRATION, labelled ILLUSTRATION · NO REAL BANK); a GENERIC bank-receipt form BANK RECEIPT (BR) with field labels only (RECEIVED: Rs. / SECURITIES: / HELD FOR THE BUYER; no bank name, number, amount or signature; labelled ILLUSTRATION · NO REAL BANK) in a bay BANK B · THE LENDER; IIM Ahmedabad's own words 'I owe you securities!' on a manila tag, attributed; a row of 16 receipt slips of which 9 go hollow (IIMA's 'a little more than half', no number); a new capped stub B that unscrews (open question B answered); a typed RECREATION page quoting only the committee's sentence 'The indiscriminate use of BRs without security backing created a kind of paper money which circulated from bank to bank like a stage army of soldiers and provided an opportunity to brokers to avail of funds of increasingly larger amounts.' (final report, 29 Apr 1993); the committee's image of a stage army drawn as numbered receipt slips going round an oval pipe through four unnamed bank tanks with a tally (no number); a tiny square tank in a bay CO-OP BANK (true scale: a tenth of one bucket's water for < Rs 10 crore of assets) beside 5.76 buckets in a bay LARGE BANK (both unnamed, as 'one small co-operative bank' and 'one large bank'); two 100-cell grids (3 and 68 cells: the report's aggregate of four foreign banks, unnamed); a wide channel carrying water and floating receipt slips to the left",
+   "where": "2A-2F (lines 28-44)"
+  },
+  {
+   "id": "R3",
+   "what": "Chapter III's objects: fields of steel buckets (one bucket = Rs 100 crore: about 908 for BSE market value end-Mar 1991 and about 3,234 for end-Mar 1992, on one scale; RBI Handbook 2004) that fill and glint; chapter I's clear tube again on painted axes along RBI's monthly averages of the Sensex with three manila tags (Jan 1992 2,074; Mar 1992 3,487; Apr 1992 4,131); a typed RECREATION page quoting only an EXCERPT of the committee's words '... over Rs.433 crores has been used for the purchase of shares, debentures, Units of Mutual Funds ...' (final report, 29 Apr 1993), six square tanks for brokers' accounts at six banks (unnamed) draining into one pipe and 4.33 buckets; two open channels whose WIDTH is SBI's monthly securities deals (about Rs 1,000 crore in Apr 1991 vs about Rs 8,700 crore in Mar 1992, first report 31 May 1992) and a round tank whose 35.6% wedge slides out (Rs 17,300 of Rs 48,562 crore through one broker, unnamed; final report); a GENERIC steel strongbox stencilled SBI (plain type, no logo) with a manila tag INVESTMENT STATEMENT? / THE RBI ASKS SBI · 2 APR 1992 (no invented document text). P01 (the BSE tower, a later photo) is pinned in 3C with its credit.",
+   "where": "3A-3F (lines 45-55)"
   }
  ]
 }

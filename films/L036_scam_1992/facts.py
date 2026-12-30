@@ -1023,6 +1023,85 @@ LEGEND = ("1992 SCAM EXPLAINED", UNIT_S + " · " + NOMINAL_ALL, "SOURCES: RBI CO
           NOT_ADVICE)
 
 
+# =====================================================================================================================
+# ============ THE STAGE-2 BLOCK (29 Dec 2026): chapters II-III (lines 28-55); every new on-screen figure, asserted ======
+# ============ (the MODEL BLOCK and stage 1's FILM BLOCK above are untouched; stages 3-4 add theirs below this one) =====
+# =====================================================================================================================
+import math as _math                                             # (stage 2)
+_DOC1 = " ".join(__doc__.split())                                # the research docstring, whitespace-normalised
+
+# ---------------------------------------------------------------- 2A: the loan changes shape (IIMA's three steps)
+assert len(METAMORPHOSIS_STEPS) == 3                             # "three steps" (line 29)
+S2_STEPS = ("VIA A BROKER", "CHEQUE TO THE BROKER", "NO SECURITY DELIVERED")   # rule 5: not the voice's words
+S2_STEP_HEAD = "A READY FORWARD, RE-ROUTED"
+S2_CHEQUE_PAY = "PAY: BANK A"                                    # an ILLUSTRATION (no bank, no amount, no signature)
+# ---------------------------------------------------------------- 2B: the bank receipt (BR)
+assert BR_IOU.endswith("(I owe you securities!)")
+S2_IOU_Q = "“I OWE YOU SECURITIES!”"                             # IIMA's own words (BR_IOU), attributed on the tag
+S2_IOU_SUB = ("THE BR, IN IIM AHMEDABAD'S WORDS", SRC_IIMA)
+assert "a little more than half" in FAKE_BR_SHARE_WORDS
+S2_HALF_S = "> ½"                                                # IIMA's "a little more than half": no number
+S2_HALF_LAB = ("FAKE RECEIPTS: NOTHING BEHIND THEM", "IIM AHMEDABAD'S ESTIMATE · 1 SEP 1992")
+S2_TOTAL_LAB = "THE TOTAL AMOUNT"                               # IIMA: "a little more than half of the total amount" 
+S2_BR_SLIPS, S2_BR_EMPTY = 16, 9                                 # a picture of "a little more than half": 9 of 16 slips
+assert 0.5 < S2_BR_EMPTY / S2_BR_SLIPS < 0.6
+# ---------------------------------------------------------------- 2C: "a kind of paper money", the stage army
+assert "a kind of paper money" in PAPER_MONEY and "stage army of soldiers" in PAPER_MONEY
+S2_B_TAG = ("OPEN QUESTION B · ANSWERED", "THE BANK RECEIPT")
+# ---------------------------------------------------------------- 2D: one small bank's paper, one scale (ONE BUCKET = ₹100 CRORE)
+S2_MCB_B = buckets(MCB_ASSETS_BELOW_CRORE)                       # 0.1 bucket: the co-op bank's whole balance sheet (under)
+S2_MCB_BR_B = buckets(MCB_BR_HELD_BY_ONE_BANK_CRORE)              # 5.759 buckets
+assert S2_MCB_B == 0.1 and round(S2_MCB_BR_B, 2) == 5.76
+S2_MCB_X_S = f"> {int(mcb_br_vs_assets)}×"                       # "> 57×" (575.90 / 10 = 57.59, assets UNDER ₹10 crore)
+assert S2_MCB_X_S == "> 57×" and mcb_br_vs_assets > 57
+S2_MCB_EXACT_S = f"₹{MCB_BR_HELD_BY_ONE_BANK_CRORE:.2f} CRORE"   # "₹575.90 CRORE" (the second report's figure)
+assert S2_MCB_EXACT_S == "₹575.90 CRORE" and MCB_BR_S == "₹576 CRORE"
+S2_MCB_SRC = "RBI COMMITTEE · ASSETS: 31 MAY 1992 · ₹575.90 CRORE: JUL 1992"
+# ---------------------------------------------------------------- 2E: four foreign banks (the report's aggregate), 100-square grids
+S2_DEP_CELLS = round(FOUR_FOREIGN_BANKS["deposit_share_1990_91"] * 100)       # 3
+S2_DEAL_CELLS = round(FOUR_FOREIGN_BANKS["share_of_deals"] * 100)            # 68
+assert (S2_DEP_CELLS, S2_DEAL_CELLS) == (3, 68)
+S2_DEP_S, S2_DEAL_S = "≈ " + FOREIGN_DEP_S, "≈ " + FOREIGN_DEALS_S             # "≈ 3%", "≈ 68%" (the voice: "about")
+S2_DEALS_NOTE = "67.68% OF THE DEALS EXAMINED · 1 APR 1991 – 23 MAY 1992"      # (JC-2: "such transactions", incomplete data)
+assert f"{FOUR_FOREIGN_BANKS['share_of_deals'] * 100:.2f}" == "67.68"
+NEXT_III = "NEXT: III · THE BOOM"
+# ---------------------------------------------------------------- 3A / 3C: BSE market value as bucket fields (one scale)
+S3_MCAP91_B, S3_MCAP92_B = buckets(mcap[1991]), buckets(mcap[1992])          # 908.36, 3,233.63
+S3_MCAP91_B_S = f"≈ {grp(S3_MCAP91_B)} BUCKETS"                  # "≈ 908 BUCKETS"
+S3_MCAP92_B_S = f"≈ {grp(S3_MCAP92_B)} BUCKETS"                  # "≈ 3,234 BUCKETS"
+assert (S3_MCAP91_B_S, S3_MCAP92_B_S) == ("≈ 908 BUCKETS", "≈ 3,234 BUCKETS")
+S3_MCAP_X_S = f"× {mcap_rise:.2f}"                               # "× 3.56" (the voice: "about three and a half times")
+assert S3_MCAP_X_S == "× 3.56" and 3.5 <= mcap_rise < 3.6
+S3_FIELD_COLS = 42                                               # 3C's fields: 42 columns, one scale (3,234 = 42 x 77)
+assert _math.ceil(S3_MCAP92_B / S3_FIELD_COLS) == 77 and _math.ceil(S3_MCAP91_B / S3_FIELD_COLS) == 22
+# ---------------------------------------------------------------- 3B: 1A's tube again (RBI monthly averages), tags on their words
+S3_MAR91_I, S3_JAN92_I, S3_MAR92_I = month_index("Mar 1991"), month_index("Jan 1992"), month_index("Mar 1992")
+assert (S3_MAR91_I, S3_JAN92_I, S3_MAR92_I, TUBE_PEAK_I) == (2, 12, 14, 15)
+S3_AVG_TAGS = ((S3_JAN92_I, mavg["Jan 1992"], AVG_JAN92_S, "JAN 1992 · MONTHLY AVG"),
+               (S3_MAR92_I, mavg["Mar 1992"], AVG_MAR92_S, "MAR 1992 · MONTHLY AVG"),
+               (TUBE_PEAK_I, mavg["Apr 1992"], AVG_APR92_S, "APR 1992 · MONTHLY AVG"))
+assert all((i, v) in TUBE_PTS for (i, v, _s, _d) in S3_AVG_TAGS)
+# ---------------------------------------------------------------- 3D: what the committee traced (brokers' accounts at six banks)
+S3_TRACED_B = buckets(FUNDS_TRACED["shares_units_crore"])        # 4.33 buckets ("over")
+assert S3_TRACED_B == 4.33 and TRACED_S == "OVER ₹433 CRORE"
+S3_TRACED_S = "> " + cr(FUNDS_TRACED["shares_units_crore"])     # "> ₹433 CRORE" (rule 5: the voice says "over ₹433 crore")
+assert S3_TRACED_S == "> ₹433 CRORE"
+S3_TRACED_WORDS = "over Rs.433 crores has been used for the purchase of shares, debentures, Units of Mutual Funds"   # [JC-6]
+assert S3_TRACED_WORDS in _DOC1                                  # verbatim in the research docstring (an EXCERPT on screen)
+S3_ACCOUNTS = 6                                                  # "analysis of brokers' accounts at six banks only"
+assert "six banks" in FUNDS_TRACED["note"]
+# ---------------------------------------------------------------- 3E: SBI's monthly deals (JC-1, "about") and one broker's share (JC-6)
+S3_SBI_APR91_S = "≈ " + cr(SBI_VOLUME_CRORE["Apr 1991"])          # "≈ ₹1,000 CRORE"
+S3_SBI_MAR92_S = "≈ " + cr(SBI_VOLUME_CRORE["Mar 1992"])          # "≈ ₹8,700 CRORE"
+assert (S3_SBI_APR91_S, S3_SBI_MAR92_S) == ("≈ ₹1,000 CRORE", "≈ ₹8,700 CRORE")
+S3_SBI_PART_S = f"₹{grp(SBI_VIA_ONE_BROKER_CRORE)} OF ₹{grp(SBI_GSEC_FY92_CRORE)} CRORE"   # "₹17,300 OF ₹48,562 CRORE"
+assert S3_SBI_PART_S == "₹17,300 OF ₹48,562 CRORE" and ONE_BROKER_S == "35.6%"
+# ---------------------------------------------------------------- 3F: the RBI's question (2 Apr 1992, JC-1)
+S3_ASK_D = "2 APR 1992"
+assert any(d == date(1992, 4, 2) and "investment statement" in e for (d, e, _s) in TIMELINE)
+NEXT_IV = "NEXT: IV · THE BREAK"
+
+
 # ======================================================================== (later stages: add your blocks ABOVE this line)
 if __name__ == "__main__":
     print("L036_scam_1992 facts: every assert passed.")

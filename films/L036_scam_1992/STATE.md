@@ -1,8 +1,9 @@
 # L036_scam_1992: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (29 Dec 2026): facts, script, the voice (built, checked, FROZEN), metadata, photos, the look and layout,
-the scaffold and chapter 1 built and self-reviewed. Chapters 2-6 and the finale are placeholders (the film builds and probes
-end to end). Nothing is uploaded, scheduled, committed or pushed (the owner's job).
+STATE: STAGE 2 DONE (29-30 Dec 2026 UTC): stage 1 (facts, script, the voice (FROZEN), metadata, photos, the look and layout,
+the scaffold, chapter 1) and stage 2 (chapters II-III, lines 28-55: built, probed, checked, 720p drafts) are done. Chapters
+4-6 and the finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
+pushed (the owner's job). NEXT: stage 3 (chapters IV-V, lines 56-87): read "For stage 3 (and 4), from stage 2" below.
 
 Long cinematic film, 1920x1080, **7:57.6 (477.577 s)**, 109 lines, **1,471 spoken words** (by `split()` of `spoken`), 6 takes (=
 the 6 chapters; lines 108-109, the finale, are inside take 6). **"1992 Scam Explained: How ₹3,500 Crore Slipped Out of
@@ -64,8 +65,9 @@ the full render, thumbnail and pipeline files.
   ever passes through a wrong value; a date is never shown next to the wrong figure (the tube's x labels are fixed; its tags
   are the committee's closes, fixed).
 - **Rule 5 (show a phrase one way)**: never type 3+ consecutive words the narrator says in that line (`rule436.py`). Accepted
-  exceptions: quotes on RECREATION pages (1F) and the source name on the dated card "A TIMES OF INDIA REPORT" (line 4: the
-  brief's own wording for the card).
+  exceptions: quotes on RECREATION pages (1F; 2C lines 37-38; 3D), the source name on the dated card "A TIMES OF INDIA REPORT"
+  (line 4: the brief's own wording for the card) and IIM Ahmedabad's own words “I OWE YOU SECURITIES!” on their attributed tag
+  (line 34, stage 2).
 - **Chronology lint** (make_beats reads any 4-digit 1000-2099 number in `text` as a year): after take 1 the years in `text`
   are: take 2 none | take 3 1991, 1992 | take 4 1992, 1992 | take 5 1992, 1992, 1999, 2001, 2003 | take 6 NONE (its dates are
   on screen only). Never put a year in `text` (the voice is frozen anyway).
@@ -269,6 +271,172 @@ water-as-money, buckets or gutter courier before; L029's pump-room control wall 
   Bombay roofs from above in late sun, money as blue water in the gutters, buckets (1 bucket = ₹100 crore), manila tags, cream
   sign-painting (L036)" when the film ships.
 
+## Done (stage 2, 29-30 Dec 2026): chapters II-III
+
+- `chapters/ch02.py` (roof 2, y 4,800, travelled LEFT: 2A..2F at x = 27,000 ... 0) and `chapters/ch03.py` (roof 3, y 9,600,
+  RIGHT: 3A..3F at x = 0 ... 27,000); each module's docstring lists its stations. All six stations of each roof are used; each
+  is laid out on arrival (bays, pipes, pages, PALE empty buckets / fields / channels, "?" figures) and things light on their
+  words; tags ARRIVE on their word (no blank tag stands waiting); every station calls `ctx.hop`; each chapter ends with the
+  blue arrow out (2F LEFT, 3F RIGHT) and a `Veil` 0.30 at E + 0.1. First keys L(28) + 0.5 / L(45) + 0.5, last keys E(44) − 0.15
+  / E(55) − 0.15; 2A holds to E(32) + 0.2 so the lifted strongbox is seen before the move to 2B.
+- **Objects that move and change** (tags only for labels and sources): a direct pipe that turns to a ghost while a new route
+  draws on through a BROKER box, three numbered joints, a cheque dropping into the broker's bucket, a strongbox lifting away, a
+  receipt form laid into an empty bay, receipt slips going hollow, a stub unscrewing, slips going round a pipe loop past a
+  counting gate with a tally, a tiny tank beside 5.76 buckets, two 100-cell grids filling, a channel speeding up with floating
+  receipts; a bucket field filling, 1A's tube refilling month by month, a second field rising 3.56× beside the first, a glint over
+  every bucket, six account tanks draining into one pipe and 4.33 buckets, a channel 8.7× wider filling, a wedge sliding out of a
+  round tank. **Camera moves that reveal**: **2D** arrives pushed in (zoom 1.6) on the tiny co-op tank and pulls back on
+  "large" to the 5.76 buckets on one scale; **3C** arrives pushed in (1.45) on the 1991 field and pulls back on "market" as the
+  1992 field rises beside it. (A push-in on 2C's page was tried and dropped: any frame tight enough cut stub B or the loop at
+  its edge.)
+- `facts.py` **STAGE-2 BLOCK** at the end (above the "later stages" line; the MODEL BLOCK and stage 1's FILM BLOCK untouched:
+  the first 1,025 lines are byte-identical to stage 1's; `scratchpad/L036/facts/facts_stage1_backup.py`): `S2_STEPS`,
+  `S2_STEP_HEAD`, `S2_CHEQUE_PAY`, `S2_IOU_Q` / `S2_IOU_SUB`, `S2_HALF_S` (> ½) / `S2_HALF_LAB` / `S2_TOTAL_LAB`, `S2_BR_SLIPS`
+  16 / `S2_BR_EMPTY` 9, `S2_B_TAG`, `S2_MCB_B` 0.1 / `S2_MCB_BR_B` 5.76 / `S2_MCB_X_S` > 57× / `S2_MCB_EXACT_S` / `S2_MCB_SRC`,
+  `S2_DEP_CELLS` 3 / `S2_DEAL_CELLS` 68 / `S2_DEP_S` / `S2_DEAL_S` / `S2_DEALS_NOTE`, `NEXT_III`, `S3_MCAP91_B` / `S3_MCAP92_B` /
+  `_S` (≈ 908 / ≈ 3,234 BUCKETS), `S3_MCAP_X_S` × 3.56, `S3_FIELD_COLS` 42, `S3_MAR91_I` / `S3_JAN92_I` / `S3_MAR92_I`,
+  `S3_AVG_TAGS`, `S3_TRACED_B` 4.33 / `S3_TRACED_S` > ₹433 CRORE / `S3_TRACED_WORDS` (asserted verbatim in the research docstring)
+  / `S3_ACCOUNTS` 6, `S3_SBI_APR91_S` / `S3_SBI_MAR92_S` / `S3_SBI_PART_S`, `S3_ASK_D` 2 APR 1992 (asserted in TIMELINE),
+  `NEXT_IV`. `python3 films/L036_scam_1992/facts.py`: every assert passes.
+- `items.py`: the stage-2 items (see "ctx" below) and one optional argument on stage 1's `Buckets` (`empty_rgb`, default
+  unchanged: chapter 1 renders exactly as before). `script.json`: hero / typed of 28-55 (`heroes36_s2.py`; the voice fields of
+  all 109 lines asserted unchanged); `make_beats.py`: 0 warnings. `photos.json`: R2, R3. `credits.md`: R2, R3, P01 used in 3C.
+
+### What chapter 2 contains (`chapters/ch02.py`)
+
+- **A (28-32) A READY FORWARD, RE-ROUTED** (ILLUSTRATION · NO REAL BANK): 1E's bays BANK A (the strongbox GOVT SECURITIES) and
+  BANK B (six buckets of cash) with a DIRECT pipe between them; on "change" it sinks to a dashed ghost and a new route draws on
+  from B's bay down into a BROKER box (the broker's own bucket in it) and on to A's bay; on "three" three numbered joints appear
+  pale (the tag THREE STEPS · IIM AHMEDABAD WORKING PAPER · 1 SEP 1992 arrives on "Ahmedabad"); joint 1 lit on "through"
+  (water runs from B down to the broker: VIA A BROKER); a generic cheque PAY: BANK A slides in on "cheque" and drops into the
+  broker's bucket on "broker's" (joint 2, the bucket fills: CHEQUE TO THE BROKER; the pipe on to A stays DRY); joint 3 on
+  "dropped": the strongbox lifts away (NO SECURITY DELIVERED).
+- **B (33-35) THE BANK RECEIPT (BR)**: the lender's bay BANK B · THE LENDER with a dashed outline SECURITIES DUE; on "bank" a
+  GENERIC form is laid in (BANK RECEIPT (BR) · RECEIVED: Rs. · SECURITIES: · HELD FOR THE BUYER · ILLUSTRATION · NO REAL BANK:
+  labels only); IIMA's own words on a tag on "I O U" (“I OWE YOU SECURITIES!” · THE BR, IN THEIR WORDS · IIM AHMEDABAD · 1 SEP
+  1992); 16 slips of THE TOTAL AMOUNT with a HALF mark: 9 go hollow on "more", > ½ · FAKE RECEIPTS: NOTHING BEHIND THEM · IIM
+  AHMEDABAD'S ESTIMATE on "half".
+- **C (36-39) OPEN QUESTION B ANSWERED**: the committee's sentence (`F.PAPER_MONEY`, whole) on a RECREATION page (JANAKIRAMAN
+  COMMITTEE REPORT / RECREATION · FINAL REPORT · 29 APR 1993); a new stub B unscrews on "became", ringed, tag B · ANSWERED /
+  THE BANK RECEIPT; "kind of paper money" highlighted on "kind", "a stage army of soldiers" on "stage"; THE STAGE ARMY (STAGE
+  ARMY: THE COMMITTEE'S IMAGE · EACH TANK = A BANK): five numbered receipt slips go round an oval pipe through four unnamed bank
+  tanks from "circulated"; from "same" a tally board (TIMES COUNTED) adds a mark at every pass of the gate (no number).
+- **D (40-42) ONE SMALL BANK'S PAPER**: arrives pushed in on a CO-OP BANK bay with a tiny square tank (true scale: a tenth of
+  one bucket's water); < ₹10 CRORE · ALL ITS ASSETS lands on "ten" (ringed); pulls back on "large": a LARGE BANK bay, 5.76
+  buckets fill and ₹576 CRORE · THE CO-OP'S RECEIPTS AND SGL FORMS lands on "five"; ONE BUCKET = ₹100 CRORE · ONE SCALE; > 57× ·
+  COMPUTED on "fifty"; the tank ringed again on "small"; source RBI COMMITTEE · ASSETS: 31 MAY 1992 · ₹575.90 CRORE: JUL 1992.
+  Both banks unnamed.
+- **E (43) 4 BANKS, ALL FOREIGN · THE REPORT'S GROUPING** (RBI JANAKIRAMAN COMMITTEE · SECOND REPORT · JUL 1992): two 100-cell
+  grids; 3 cells fill and ≈ 3% (OF BANK DEPOSITS · 1990–91) lands on "three"; 68 fill and ≈ 68% (OF DEALS EXAMINED · 1 APR 1991
+  – 23 MAY 1992) on "two-thirds". No bank named.
+- **F (44)** a wide channel fed by three pipes carries the water and floating receipt slips LEFT and speeds up (streaks) on
+  "somewhere"; NEXT: III · THE BOOM / 1991 – APR 1992; the arrow out LEFT. Then scene.py's turn (U2: STOP II · THE PAPER /
+  RECEIPTS FOR SECURITIES NOBODY HELD / A KIND OF PAPER MONEY), the downpipe, J3.
+
+### What chapter 3 contains (`chapters/ch03.py`)
+
+- **A (45) BSE MARKET VALUE**: a field of ≈ 908 buckets (38 columns, pitch 40) laid out as pale empty rims, filling bottom-up
+  as ₹90,836 CRORE (END-MAR 1991) and ≈ 908 BUCKETS land on "ninety thousand"; ONE BUCKET = ₹100 CRORE; ALL SHARES LISTED ON
+  THE BSE; BSE MARKET VALUE, END-MARCH · RBI HANDBOOK 2004.
+- **B (46-48) 1A's TUBE AGAIN** (THE SENSEX, MONTHLY AVERAGES · RBI HANDBOOK OF STATISTICS 2005): `SensexTube` with
+  `F.TUBE_PTS` on the same axes (JAN 1991 · APR 1992 · MAR 1993; 0-5,000) at x − 1600 .. x + 1500, y − 480 .. y + 520; water to
+  Mar 1991 on arrival, climbing month by month from "kept" to Jan 1992, then to Mar 1992 on "March"-"three", Apr 1992 on
+  "April"-"four thousand"; the tags 2,074 · JAN 1992 · MONTHLY AVG ("above"), 3,487 · MAR 1992 ("three"), 4,131 · APR 1992 (blue;
+  "four thousand") each arrive with their own month, pinged; LINE AND TAGS: MONTHLY AVERAGES OF DAILY CLOSES. The empty tube
+  after Apr 1992 stays (pale).
+- **C (49-50) ONE YEAR LATER, ONE SCALE**: two `BucketField`s (42 columns, pitch 16): 1991 (≈ 908, ₹90,836 CRORE) and 1992 (≈
+  3,234); arrives pushed in on the 1991 field, pulls back on "market" as the 1992 field fills upward; ₹3,23,363 CRORE (Indian
+  grouping) lands on "three lakh", ≈ 3,234 BUCKETS, × 3.56 · COMPUTED · IN ONE YEAR on "three and"; P01 pinned (two tacks), tag A
+  LATER PHOTO (NOT 1992) / BSE TOWER, MUMBAI / PHOTO: NIYANTHA · CC BY 2.0; a glint sweeps every bucket on "felt" (twice).
+- **D (51-52) WHAT THE COMMITTEE TRACED**: a RECREATION page with an EXCERPT of the committee's words (`F.S3_TRACED_WORDS`,
+  "..." both ends; RECREATION · EXCERPT · 29 APR 1993); six square tanks BROKER ACCOUNTS · 6 BANKS drain into one pipe on
+  "traced" (TRACED); 4.33 buckets fill and > ₹433 CRORE lands on "four hundred" (the page line highlighted); USED TO BUY SHARES ·
+  DEBENTURES · MF UNITS on "shares".
+- **E (53-54) SBI · SECURITIES DEALS A MONTH**: two channels on one width scale (0.06 px per ₹ crore a month): APR 1991 ≈ ₹1,000
+  CRORE (lit on "monthly") and MAR 1992 (a dry cement channel 8.7× wider, filling on "grew"; ≈ ₹8,700 CRORE and ≈ 8.7× · COMPUTED ·
+  WIDTH = DEALS A MONTH on "ninefold"; RBI COMMITTEE · FIRST REPORT · 31 MAY 1992); a round tank whose 35.6% wedge slides out on
+  "third": 35.6% · OF SBI'S G-SEC DEALS, 1991–92 · VIA A SINGLE BROKER · ₹17,300 OF ₹48,562 CRORE · 29 APR 1993. The broker is
+  not named.
+- **F (55)** a generic strongbox stencilled SBI with a tag INVESTMENT STATEMENT? / THE RBI ASKS SBI · 2 APR 1992 / RBI COMMITTEE
+  · 31 MAY 1992, arriving on "asked" (the padlock ringed); NEXT: IV · THE BREAK and the arrow out RIGHT on "list". Then the turn
+  (U3: STOP III · THE BOOM / MARKET VALUE ₹90,836 TO ₹3,23,363 CRORE / × 3.56 IN A YEAR), J4.
+
+### Checked (stage 2; final code, final timing)
+
+- `out/contact_ch02.jpg` and `out/contact_ch03.jpg` (a still per line + extras at every move and landing); `out/strips_ch02.jpg`
+  (1F -> U1 -> J2 -> 2A, every move 2A -> 2F, 2F -> U2 -> J3 -> 3A) and `out/strips_ch03.jpg` (every move 3A -> 3F, the 3C
+  pull-back, 3F -> U3 -> J4 -> 4A): no empty frame, the turns clean; 1080p sheets of every station and of every moment a figure
+  lands (scratch, looked at: "?" until the word, then the figure, never an in-between value; each month tag lands with its own
+  month); the 720p drafts with the voice **`out/draft_ch02.mp4`** (109.0-180.0 s) and **`out/draft_ch03.mp4`** (177.5-236.5 s)
+  with frames pulled from them (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`). Every W() of both chapters was
+  checked against the heard word (words.json).
+- `checks36.py films/L036_scam_1992 0 237 0.1`: **0 findings**. `rule436.py films/L036_scam_1992 1 57`: only the accepted
+  exceptions (line 4's card name; 1F's page; line 34's attributed IIMA quote; 2C's page in lines 37-38). `make_beats.py`: 0
+  warnings. `facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`.
+- Fixed after the passes: the 2A joints floated over the empty roof before the new route was drawn (they now arrive on
+  "three"); the IIMA tag covered the ILLUSTRATION note; the broker's bucket sat off the pipe and under the BROKER label, and the
+  cheque crossed the label (box re-laid: bucket on the pipe, label under it); GOVT SECURITIES and the 3B tag subs were under 20 px
+  caps (box 800 wide; tags 960); the lifted strongbox was seen for 0.5 s before the whip (2A now holds to E(32) + 0.2, the lift
+  takes 0.75 s); blank tags stood before their words (now arrive on them); 2B's lender label touched the bay label; the "SECURITIES
+  DUE" ghost showed through the landing form; the 2C page header overran the page and its last line ("larger amounts.") was cut
+  (lead 1.45, shorter header); the stage-army loop was crowded (bigger loop, smaller tanks and slips, 5 slips, faster laps so the
+  tally visibly counts again and again); 3B's MAR tag sat on the source line; 3C's right column was cut at the frame edge during
+  the push-in (it now arrives with the pull-back); empty buckets, fields, grid cells and the dry channel read as dark holes (all
+  pale dry steel / cement now); 3E's wedge was hard to see (rest dimmed, wedge outlined, 110 px gap); the glint was invisible
+  (screen-blended sheen); "OVER ₹433 CRORE" was flagged by make_beats as typed and spoken (now > ₹433 CRORE); "INTO SHARES ·
+  DEBENTURES" repeated the voice (USED TO BUY ...); W(48, "four") matched "three thousand FOUR hundred" (now "four thousand");
+  2B's slips were relabelled as THE TOTAL AMOUNT (IIMA's share is of the scam's total, not of all receipts) and 2E's grid labels
+  say OF BANK DEPOSITS / OF DEALS EXAMINED (the report's statistics).
+
+### For stage 3 (and 4), from stage 2
+
+- **Timing unchanged** (the voice is final). Chapter 4 starts at L(56) = 235.85; the 3 -> 4 turn lands on J4 at L(56) − 0.45;
+  the first key is due at L(56) + 0.45 .. 0.55 on 4A (x 27,000, y 14,400; row 4 travels LEFT; arrows out point LEFT).
+- **Callbacks now on screen / ready**: (a) stub B is unscrewed (2C); stub C stays for 6A (`Stub(x, y, r, t_in, "C",
+  cap_off_t=, lit_t=t_in)` + `Ring`; the cap slides r × 2.6 to the RIGHT: keep that space free); (b) **1A's tube** was drawn
+  again in 3B (water to Apr 1992): 4E can draw it once more with the same arguments (rect x − 1600 .. x + 1500, y − 480 .. y + 520,
+  vmax 5,000, `F.TUBE_PTS`, `m1=F.TUBE_END_I`, x labels JAN 1991 / APR 1992 / MAR 1993) with `fills` from index 15 down and on to
+  Jul 1993 (−47%); (c) the market-value **field** of 3C (`BucketField(x0, y_bot, F.buckets(F.mcap[1992]), 42, 16, ...)`: 672 ×
+  1232 world px) is the honest scale for 4F: the exposure's 35.43 buckets beside it on the same pitch (≈ 1%); (d) `SquareTank`
+  draws tiny true-scale amounts, `SliceTank` a share of a whole (NHB's 85% of the repayment if wanted), `Grid100` percentages,
+  `PipeRun` + `Joint` a route (NHB's tank -> SBI's hole in 4B), `ArmyLoop` a ring of tanks with things moving round (musical
+  chairs, 4C: the "hole" could travel round as a slip; never imply anything about any bank today), `Cheque` (NHB's seven cheques:
+  keep the slip generic, e.g. pay=F-sourced text only), `LiftBox`, `ReceiptForm`.
+- **3F ends on SBI's strongbox and INVESTMENT STATEMENT? · 2 APR 1992**; line 57 says "for its investment statement": 4A must not
+  type that phrase (rule 5) and can reuse the dated request as a tag (the strongbox can return in 4B with its hole).
+- **Rule 5 habits**: rule436 strips digits, but make_beats checks typed phrases (3+ words, split at · , ; +) against the line's
+  text literally ("OVER ₹433 CRORE" was flagged). Phrases that tripped or would trip here: "four foreign banks", "one large bank",
+  "one small co-operative bank", "of the deals", "bank to bank", "a stage army", "into shares, debentures", "brokers' accounts at
+  six banks", "through one broker", "monthly securities deals", "the lender got". Stage 3 has the most words (460, lines 56-87,
+  including line 84's court facts): check every label against its own line.
+- **Sizes**: a Tag sub at 84 needs a tag about 270 + 0.38 × 84 × characters wide (else it shrinks under 20 px caps); a stencil
+  label in a StrongBox needs w ≥ 770 for 15 characters; mono page text 80 with `lead=1.45` fits 8 lines in a 1300-tall page.
+- **Pale, not dark**: empty buckets `Buckets(..., empty_rgb=(126, 130, 132))`, `BucketField` empties, `Grid100` cells,
+  `FlowChannel(..., dry_rgb=(126, 130, 132))` (a cement floor). Dark only where "empty" is the point (2A's dry pipe to A).
+- **Sound cues from stage-2 items** (for stage 4): 'drop' (Cheque, ReceiptForm), 'pencil' (PipeRun draw-on, SlipRow, RecPage),
+  'slide' (PipeRun flow, LiftBox, SliceTank, FlowChannel), 'pop' (Joint, Tag), 'tick' (ArmyLoop tally, Grid100, BucketField,
+  SquareTank, Buckets). Good fits: water filling a pipe, a slip dropping into a steel bucket, a strongbox lifted off concrete, a
+  cap unscrewing, paper slips fluttering round a loop.
+- **Speed**: a contact sheet of a chapter ~5 s; checks36 over 0-237 s a few seconds; the drafts: ch02 ~280 s, ch03 196 s on 3
+  workers at 720p (logs `scratchpad/L036/draft_ch02.log`, `draft_ch03.log`). `out/draft_ch01.mp4` is kept (stage 4 may delete it).
+
+### Unsure (stage 2)
+
+- **2A's cheque** reads PAY: BANK A. With stage 1's 1E roles (B lends the cash, A pawns its securities) the cheque made out to a
+  bank is the lender's payment to A, credited to the broker; the brief's sketch said "a cheque to BANK B". 2A is labelled
+  ILLUSTRATION · NO REAL BANK, and the loan ends in the broker's bucket with the pipe to A dry (IIMA: the RF "had to become an
+  unsecured loan to a broker").
+- **2B**: "a little more than half" is drawn as 9 of 16 slips of THE TOTAL AMOUNT (≈ 56%) and labelled > ½ (no number). The
+  form's HELD FOR THE BUYER paraphrases the committee's BR definition on a generic illustration.
+- **Line 34** shows IIMA's own words “I OWE YOU SECURITIES!” on their tag while the voice says them (an attributed quote,
+  accepted like the RECREATION pages; the owner may prefer the tag to read THE BR, IN THEIR WORDS only).
+- **2D**: the tank is a tenth of a bucket's water for "less than ₹10 crore" (an upper bound); ₹576 CRORE is the report's
+  ₹575.90 crore (both on screen). **2E**: whether the committee's 67.68% is by number or value is not in the research: the screen
+  says OF DEALS EXAMINED only.
+- **3C**: 3,234 buckets at pitch 16 read as a fine texture (one station cannot hold them larger); the glint is a sheen.
+- **3D**: the page EXCERPT stops before the committee's clause about ₹408 crore used "to fund losses of banks" (not in the voice).
+- 2F is mostly a channel (a 2-s hand-off) and 3F holds about 1.9 s before the turn.
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **8.094 s**
@@ -317,8 +485,8 @@ water-as-money, buckets or gutter courier before; L029's pump-room control wall 
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Roof, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I Two markets | `chapters/ch01.py` | 1-27 | 0.40 | 108.75 | 108.3 s | 339 | roof 1 (y 0), right | BUILT (stage 1) |
-| 2 II The paper | `chapters/ch02.py` | 28-44 | 111.55 | 177.50 | 66.0 s | 220 | roof 2 (y 4,800), left | placeholder (stage 2) |
-| 3 III The boom | `chapters/ch03.py` | 45-55 | 180.30 | 233.05 | 52.7 s | 169 | roof 3 (y 9,600), right | placeholder (stage 2) |
+| 2 II The paper | `chapters/ch02.py` | 28-44 | 111.55 | 177.50 | 66.0 s | 220 | roof 2 (y 4,800), left | BUILT (stage 2) |
+| 3 III The boom | `chapters/ch03.py` | 45-55 | 180.30 | 233.05 | 52.7 s | 169 | roof 3 (y 9,600), right | BUILT (stage 2) |
 | 4 IV The break | `chapters/ch04.py` | 56-72 | 235.85 | 307.86 | 72.0 s | 239 | roof 4 (y 14,400), left | placeholder (stage 3) |
 | 5 V What was found | `chapters/ch05.py` | 73-87 | 310.66 | 375.26 | 64.6 s | 221 | roof 5 (y 19,200), right | placeholder (stage 3) |
 | 6 VI What changed | `chapters/ch06.py` | 88-107 | 378.06 | 458.38 | 80.3 s | 261 | roof 6 (y 24,000), left | placeholder (stage 4) |
@@ -429,7 +597,14 @@ Items (items.py docstring): `RoofBoard`, `concrete_tex`, `para_tex`, `water_tex`
 `Stream`, `Tag` (+ `string=False` when a drawn string ties it), `Paint`, `LitTxt`, `Rule`, `Arrow`, `Bracket`, `Ring`, `Ping`,
 `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`, `SensexTube` (+ `xy(m, v)`, `fills`, `ghost_to`),
 `Stub` (+ `cap_off_t`), `Cistern` (+ `comp_rect(i)`, `hatch`), `Channel` (+ `band`), `Buckets` (+ `cell(i)`, `size()`,
-fractional `n` and `ghost`, `keys` to slide), `StrongBox` (+ keys, `at(t)`), `DayStrip`, `RecPage` (+ `hi`, `hsize`).
+fractional `n` and `ghost`, `keys` to slide, (stage 2) `empty_rgb`), `StrongBox` (+ keys, `at(t)`), `DayStrip`, `RecPage` (+ `hi`,
+`hsize`, `lead`). **Stage 2 added** (end of items.py): `PipeRun` (polyline pipe: `draw_t` draws it on, `t_flow` water by length,
+`ghost_t`, `fast_t`), `Joint` (numbered collar + numeral disc: `num_t` pale, `lit_t` blue; `collar=False`), `LiftBox` (a
+StrongBox that lifts away at `lift_t`), `Cheque` (generic slip along keys, drops at `drop_t`), `ReceiptForm` (generic BR form,
+field labels only), `SlipRow` (receipt slips, the first k go hollow), `ArmyLoop` (pipe loop, numbered slips going round, a tally
+with no number), `Grid100`, `BucketField` (hundreds / thousands of buckets from cached images: fills bottom-up, `glints`),
+`FlowChannel` (a Channel running either way, `fast_t` speed-up, `floaters`, `dry_rgb`), `SliceTank` (round tank, a wedge slides
+out), `SquareTank` (tiny true-scale tank), `Pins` (two brass tacks).
 
 ## Probing one chapter
 
@@ -455,7 +630,8 @@ re-run once a later block exists), `make_meta36.py` (meta.json + the description
 `set_tail36.py`, `chtable36.py`, `make_est36.py`, `name_test36.py` (+ `names.txt`, `names2.txt`), `checks36.py` +
 `checks_lib.py`, `rule436.py`, `splice36.py` (re-voice ONE line and splice it in), `medium_check.py`, `sheet36.py`; generic
 copies from L035: `strips.py`, `still35.py`, `frames.py`, `line_retest35.py`, `merge_vc.py`, `word_mask35.py`,
-`landcheck35.py`, `times35.py`. Later stages: put yours there too (heroes36_s2.py etc.) and list them here.
+`landcheck35.py`, `times35.py`. **Stage 2 added** `heroes36_s2.py` (hero / typed of lines 28-55; asserts the voice fields of
+all 109 lines; then run make_beats.py). Later stages: put yours there too (heroes36_s3.py etc.) and list them here.
 
 ## Known quirks and traps
 
@@ -480,10 +656,11 @@ copies from L035: `strips.py`, `still35.py`, `frames.py`, `line_retest35.py`, `m
       helper scripts in `tools/long_film/L036/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 28-55): OPEN QUESTION B answered (2C: unscrew a stub B),
+- [x] Stage 2: chapters II-III (`chapters/ch02.py`, `ch03.py`; lines 28-55): OPEN QUESTION B answered (2C: stub B unscrewed),
       the bank receipt as a GENERIC ILLUSTRATION, the stage army, the true-scale small bank vs its receipts, 1A's tube again in
       III, P01 in 3C; hero / typed of 28-55 (make_beats 0 warnings); the 1->2, 2->3, 3->4 turns probed; contact sheets; 720p
-      drafts with frames; checks36 0 findings; rule436 clean but for accepted exceptions; R2 / R3 in photos.json and credits.md.
+      drafts with frames; checks36 0 findings (0-237 s); rule436 clean but for accepted exceptions; R2 / R3 in photos.json and
+      credits.md; facts.py STAGE-2 BLOCK (all asserts pass).
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 56-87): the SBI hole and NHB's cheques in buckets, musical chairs,
       the tube's last months (−47%), the honest scale (≈ 1%), IIMA's view attributed, line 71; problem exposure and what it is
       not; the Special Court law and 32 cases; the parking picture; COURT OUTCOMES ONLY (one name, `F.COURT_ROWS`); P02 if used.

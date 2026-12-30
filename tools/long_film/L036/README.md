@@ -27,3 +27,7 @@ Stage 1 (29 Dec 2026):
                        windows, voice-check merge, word masking, crops where figures land, word times)
   facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
   script_voiced.json   the voiced script (the reference for the asserts)
+
+Stage 2 (29-30 Dec 2026, chapters II-III):
+  heroes36_s2.py       hero / typed of lines 28-55 (what ch02 / ch03 build); asserts id / text / spoken / gap_after of all 109
+                       lines against script_voiced.json; then run make_beats.py
