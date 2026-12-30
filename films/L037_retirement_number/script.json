@@ -487,104 +487,104 @@
      "id": 59,
      "text": "Since 2021, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
      "spoken": "Since twenty twenty-one, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
-     "hero": "PLAN 4A: Morningstar's yearly estimate: six dated tubes",
-     "typed": "",
+     "hero": "4A: six empty measuring tubes on one 0-5% scale with a dashed 4% line (Bengen 1994); the publication labels appear on 'every year'",
+     "typed": "MORNINGSTAR'S YEARLY ESTIMATE · SINCE 2021 · A RESEARCH SOURCE · US RETIREES · DATES = WHEN PUBLISHED · 4.1% AS REPORTED BY BLOOMBERG · PUBLISHED · ESTIMATE · 2021 · 2022 · NOV 2023 · DEC 2024 · DEC 2025 · DASHED: 4%, BENGEN 1994 · 2021–22 RATES: AS CITED IN THE 2023–25 REPORTS",
      "gap_after": 0.4
     },
     {
      "id": 60,
      "text": "Its estimates: 3.3%, then 3.8, 4.0, 3.7 and 3.9.",
      "spoken": "Its estimates: three point three percent, then three point eight, four, three point seven and three point nine.",
-     "hero": "PLAN 4A: 3.3 / 3.8 / 4.0 / 3.7 / 3.9 land on their words",
-     "typed": "",
+     "hero": "4A: each tube fills and its figure lands on its word: 3.3 / 3.8 / 4.0 / 3.7 / 3.9",
+     "typed": "3.3% · 3.8% · 4.0% · 3.7% · 3.9%",
      "gap_after": 0.4
     },
     {
      "id": 61,
      "text": "In December 2026: 4.1%, a record for its annual report.",
      "spoken": "In December twenty twenty-six: four point one percent, a record for its annual report.",
-     "hero": "PLAN 4A: 4.1% (published 8 Dec 2026): a record",
-     "typed": "",
+     "hero": "4A: DEC 2026 on 'December', 4.1% on 'one'; A RECORD on 'record' (the tube ringed)",
+     "typed": "DEC 2026 · 4.1% · A RECORD",
      "gap_after": 0.6
     },
     {
      "id": 62,
      "text": "Why does it move? When bond yields rise, the estimate tends to rise.",
      "spoken": "Why does it move? When bond yields rise, the estimate tends to rise.",
-     "hero": "PLAN 4B: bond yields up (10-year 4.15% to 5.01% in 2026): the estimate rises",
-     "typed": "",
+     "hero": "4B: a seesaw with the estimate's tube at its right end; a brass weight YIELDS drops on the left end on 'yields' and the tube rises; UP on 'rise'",
+     "typed": "WHY THE ESTIMATE MOVES · TWO PULLS NAMED IN MORNINGSTAR'S REPORTS · A PICTURE, NOT A MODEL · BOND YIELDS UP · 4.15% TO 5.01% · US 10-YEAR TREASURY YIELD · START OF 2026 TO 4 DEC 2026 · VIA BLOOMBERG · THE ESTIMATE: UP · NOV 2023: UP TO 4.0% · ON HIGHER BOND YIELDS",
      "gap_after": 0.3
     },
     {
      "id": 63,
      "text": "When shares look expensive, it tends to fall.",
      "spoken": "When shares look expensive, it tends to fall.",
-     "hero": "PLAN 4B: high share valuations: it falls",
-     "typed": "",
+     "hero": "4B: a weight SHARES drops beside the tube on 'shares' and it sinks; SHARES EXPENSIVE on 'expensive', DOWN on 'fall'",
+     "typed": "SHARES EXPENSIVE · DOWN · DEC 2024: DOWN TO 3.7% · ON PRICIER SHARES, LOWER YIELDS",
      "gap_after": 0.55
     },
     {
      "id": 64,
      "text": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about 40% in stocks.",
      "spoken": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about forty percent in stocks.",
-     "hero": "PLAN 4C: what it assumes: 30 years, 90%, 40% stocks",
-     "typed": "",
+     "hero": "4C: four brass tags on hooks ('?' until their word): 30 YEARS on 'thirty', 9 IN 10 on 'nine-in-ten', ≈ 40% on 'forty'",
+     "typed": "WHAT THE ESTIMATE ASSUMES · MORNINGSTAR'S BASE CASE FOR A NEW US RETIREE · 30 YEARS · 9 IN 10 TRIALS PASS · ≈ 40% IN SHARES · PASS = MONEY LEFT AFTER 30 YEARS · 40% SHARES: THE DEC 2026 BASE CASE, VIA BLOOMBERG",
      "gap_after": 0.35
     },
     {
      "id": 65,
      "text": "And no taxes or fees.",
      "spoken": "And no taxes or fees.",
-     "hero": "PLAN 4C: no taxes or fees",
-     "typed": "",
+     "hero": "4C: the fourth tag TAXES & FEES lit on 'taxes' and struck through on 'fees'",
+     "typed": "TAXES & FEES · NOT INCLUDED",
      "gap_after": 0.3
     },
     {
      "id": 66,
      "text": "In its previous report, 1% a year in fees cut 3.9% to 3.4%.",
      "spoken": "In its previous report, one percent a year in fees cut three point nine percent to three point four.",
-     "hero": "PLAN 4C: 1% fees: 3.9% to 3.4% (Dec 2025)",
-     "typed": "",
+     "hero": "4C: Dec 2025's tube at 3.9% drains through a brass siphon into a FEES beaker on 'cut'; 3.4% lands on 'three point four'",
+     "typed": "PUBLISHED DEC 2025 · NO FEES: 3.9% · WITH 1% FEES: 3.4% · FEES",
      "gap_after": 0.45
     },
     {
      "id": 67,
      "text": "A longer retirement needs a lower start: for thirty-five years, 3.5%.",
      "spoken": "A longer retirement needs a lower start: for thirty-five years, three point five percent.",
-     "hero": "PLAN 4D: 35 years: 3.5% (Dec 2025)",
-     "typed": "",
+     "hero": "4D: 35 glasses under 30 (the last five light on 'thirty-five': +5 YEARS); the 35-year tube fills to 3.5% under a dashed 3.9% line",
+     "typed": "LONGER RETIREMENT, LOWER START · MORNINGSTAR · PUBLISHED DEC 2025 · SAME 90% TEST · ONE GLASS = ONE YEAR OF SPENDING · 30 YEARS · 35 YEARS · +5 YEARS · 3.9% · 3.5%",
      "gap_after": 0.6
     },
     {
      "id": 68,
      "text": "Bengen himself has since raised his figure to 4.7%, using more kinds of investments.",
      "spoken": "Bengen himself has since raised his figure to four point seven percent, using more kinds of investments.",
-     "hero": "PLAN 4E: Bengen now: 4.7% (Money.com, Aug 2025)",
-     "typed": "",
+     "hero": "4E: the 2025 tube fills to 4.7% beside 1994's 4% on 'seven'; HIS 2025 UPDATE ADDS lit on 'more kinds'",
+     "typed": "BENGEN, THEN AND NOW · BENGEN, AS REPORTED BY MONEY.COM · 15 AUG 2025 · 1994 · 4% · AUG 2025 · 4.7% · HIS 1994 TEST · HALF US STOCKS · HALF US TREASURY NOTES · HIS 2025 UPDATE ADDS · INTERNATIONAL STOCKS · SMALL & MID-SIZE COMPANY STOCKS · = $47,000 IN YEAR 1 ON $1M",
      "gap_after": 0.6
     },
     {
      "id": 69,
      "text": "But America had an unusually good century for investors.",
      "spoken": "But America had an unusually good century for investors.",
-     "hero": "PLAN 4F: the US had a good century",
-     "typed": "",
+     "hero": "4F, pushed in: one big glowing glass, THE US; A FAVORABLE CENTURY FOR RETURNS lit on 'good'",
+     "typed": "BEYOND THE US · PFAU · JOURNAL OF FINANCIAL PLANNING · DEC 2010 · THE US · THE DATA BEHIND 4% · A FAVORABLE CENTURY FOR RETURNS",
      "gap_after": 0.35
     },
     {
      "id": 70,
      "text": "Across seventeen countries' histories, one study found 4% would have been safe in only four.",
      "spoken": "Across seventeen countries' histories, one study found four percent would have been safe in only four.",
-     "hero": "PLAN 4F: 17 countries, 4 safe at 4% (Pfau, Dec 2010)",
-     "typed": "",
+     "hero": "4F, the pull-back on 'seventeen': 17 glasses fill; on 'only' 13 dim and 4 glow (bracketed); 4% SAFE IN 4 OF 17 lands on 'four'",
+     "typed": "17 DEVELOPED MARKETS · 109 YEARS OF DATA · 4% SAFE IN 4 OF 17 · SAFE = LASTED 30 YEARS FROM EVERY START YEAR, EVEN WITH OPTIMISTIC ASSUMPTIONS · SCHEMATIC, SORTED · WHICH FOUR: NOT SHOWN · INDIA WAS NOT ONE OF THE 17",
      "gap_after": 0.6
     },
     {
      "id": 71,
      "text": "Now take the rule to India.",
      "spoken": "Now take the rule to India.",
-     "hero": "PLAN 4F: NEXT: V · INDIA; the arrow out LEFT",
-     "typed": "",
+     "hero": "4F: NEXT and the gold arrow out LEFT; then the turn: U4, down the ladder to J5",
+     "typed": "NEXT: V · INDIA",
      "gap_after": 2.8
     }
    ]
@@ -596,120 +596,120 @@
      "id": 72,
      "text": "Over twenty-five recent years, prices in India rose about 6.1% a year.",
      "spoken": "Over twenty-five recent years, prices in India rose about six point one percent a year.",
-     "hero": "PLAN 5A: two rows of 30 tubes: India's prices at 6.1% a year (World Bank, 2000-2024)",
-     "typed": "",
+     "hero": "5A: two thermometers (pale columns); INDIA ≈ 6.1% lands on 'six point one'; two rows of 30 empty tubes on one scale",
+     "typed": "PRICES: INDIA AND THE US · ILLUSTRATION · BILLS RISING A STEADY 6% (₹) AND 3% ($) · NOT A FORECAST · INDIA · US · ≈ 6.1% · A YEAR, AVERAGE · WORLD BANK · 2000–2024 · $ AND ₹ ARE SEPARATE EXAMPLES · NOT A CONVERSION",
      "gap_after": 0.3
     },
     {
      "id": 73,
      "text": "In the US, about 2.6%.",
      "spoken": "In the US, about two point six.",
-     "hero": "PLAN 5A: the US at 2.6%",
-     "typed": "",
+     "hero": "5A: the US thermometer rises; ≈ 2.6% lands on 'two point six'",
+     "typed": "≈ 2.6%",
      "gap_after": 0.5
     },
     {
      "id": 74,
      "text": "At 6% a year, ₹50,000 a month becomes about ₹2.7 lakh a month by year thirty.",
      "spoken": "At six percent a year, fifty thousand rupees a month becomes about two point seven lakh a month by year thirty.",
-     "hero": "PLAN 5A: ₹50,000 a month grows to ≈ ₹2.7 lakh by year 30 (ILLUSTRATION, 6%)",
-     "typed": "",
+     "hero": "5A: the ₹ bill's 30 tubes fill in a wave from 'fifty'; ≈ ₹2.7 LAKH / MONTH lands on 'two point seven'",
+     "typed": "YEAR 1: ₹50,000 / MONTH · YEAR 30: ≈ ₹2.7 LAKH / MONTH",
      "gap_after": 0.35
     },
     {
      "id": 75,
      "text": "At 3%, $40,000 a year becomes about $94,000.",
      "spoken": "At three percent, forty thousand dollars a year becomes about ninety-four thousand.",
-     "hero": "PLAN 5A: $40,000 a year to ≈ $94,000 (3%)",
-     "typed": "",
+     "hero": "5A: the $ bill's 30 tubes fill from 'forty'; ≈ $94,000 / YEAR lands on 'ninety-four'",
+     "typed": "YEAR 1: $40,000 / YEAR · YEAR 30: ≈ $94,000 / YEAR",
      "gap_after": 0.6
     },
     {
      "id": 76,
      "text": "With steady 7% returns, ₹1.5 crore at 4% runs out in year twenty-nine, at age eighty-eight.",
      "spoken": "With steady seven percent returns, one point five crore at four percent runs out in year twenty-nine, at age eighty-eight.",
-     "hero": "PLAN 5B: ₹1.5 crore at 4% drawn down year by year: empty in year 29, age 88 (ILLUSTRATION: steady 7%, 6%)",
-     "typed": "",
+     "hero": "5B: the ₹1.5 crore pot (25 glasses) drains year by year with its AGE ruler; EMPTY IN YEAR 29 on 'twenty-nine', AGE 88 on 'eighty-eight'",
+     "typed": "THE ₹ POT, YEAR BY YEAR · ILLUSTRATION · RETURNS: A STEADY 7% · INFLATION: 6% · NO TAX OR FEES · RETIRE AT 60 · 1 GLASS = 1 YEAR'S SPENDING, AT THAT YEAR'S PRICES · AGE 60 … 90 · ₹1.5 CRORE · 4% · 25 GLASSES · EMPTY IN YEAR 29 · AGE 88",
      "gap_after": 0.45
     },
     {
      "id": 77,
      "text": "At 3%, ₹2 crore still holds about ₹3.2 crore at ninety: about ₹56 lakh in today's money.",
      "spoken": "At three percent, two crore still holds about three point two crore at ninety: about fifty-six lakh in today's money.",
-     "hero": "PLAN 5B: ₹2 crore at 3%: ≈ ₹3.2 crore at 90 (≈ ₹56 lakh today)",
-     "typed": "",
+     "hero": "5B: the ₹2 crore pot (33⅓) drains to ≈ 9.4 glasses at 90; ≈ ₹3.2 CRORE on 'three point two', AT 90 on 'ninety', ≈ ₹56 LAKH on 'fifty-six'",
+     "typed": "₹2 CRORE · 3% · 33⅓ GLASSES · ≈ ₹3.2 CRORE AT 90 · ≈ ₹56 LAKH AT TODAY'S PRICES · ≈ 9.4 GLASSES LEFT · COMPUTED",
      "gap_after": 0.6
     },
     {
      "id": 78,
      "text": "That's why researchers test lower rates for India.",
      "spoken": "That's why researchers test lower rates for India.",
-     "hero": "PLAN 5C: researchers test lower rates",
-     "typed": "",
+     "hero": "5C: the head lit on 'lower'; a row of 33⅓ glasses (25 lit, a dashed 4% line); question B's glass lying in its cradle",
+     "typed": "BELOW 4%: TWO STUDIES FOR INDIA · BOTH WORKING PAPERS · FINDINGS AS SUMMARISED BY BUSINESS TODAY · 21 JUL 2025 · 1 GLASS = 1 YEAR'S SPENDING · 4%: 25× · QUESTION B",
      "gap_after": 0.35
     },
     {
      "id": 79,
      "text": "Ravi Saraogi found that 4% ran out early in nearly a third of his simulated cases.",
      "spoken": "Ravi Saraogi found that four percent ran out early in nearly a third of his simulated cases.",
-     "hero": "PLAN 5C: Saraogi (2022, working paper): nearly a third ran out early",
-     "typed": "",
+     "hero": "5C: a schematic tray of 30 simulated cases fills on 'found'; 9 drain on 'nearly'; NEARLY 1 IN 3 lands on 'third'",
+     "typed": "RAVI SARAOGI · WORKING PAPER, 2022 · SIMULATIONS AT A 4% START · SCHEMATIC · NEARLY 1 IN 3 · EMPTIED TOO SOON",
      "gap_after": 0.35
     },
     {
      "id": 80,
      "text": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
      "spoken": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
-     "hero": "PLAN 5C: Raju & Saraogi (2024): 3-3.5%",
-     "typed": "",
+     "hero": "5C: RAJAN RAJU & RAVI SARAOGI lit on 'Rajan'; 3–3.5% lands on 'three'",
+     "typed": "RAJAN RAJU & RAVI SARAOGI · WORKING PAPER, 2024 · 3–3.5%",
      "gap_after": 0.35
     },
     {
      "id": 81,
      "text": "That's twenty-nine to thirty-three times a year of spending.",
      "spoken": "That's twenty-nine to thirty-three times a year of spending.",
-     "hero": "PLAN 5C: ≈ 29-33×; lying glass B stood up (loop B answered)",
-     "typed": "",
+     "hero": "5C: glasses 26-33⅓ fill under a bracket and ≈ 29–33× lands on 'twenty-nine'; a NEW lying glass B stands up on 'thirty-three' and is ringed (OPEN QUESTION B answered)",
+     "typed": "≈ 29–33× · QUESTION B · WHY DOES ONE INDIAN STUDY LAND BELOW 4%? · ANSWERED: HIGHER INFLATION",
      "gap_after": 0.6
     },
     {
      "id": 82,
      "text": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
      "spoken": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
-     "hero": "PLAN 5D: life at 60: 18.3 years (SRS 2016-20) - an average",
-     "typed": "",
+     "hero": "5D: 100 brass tokens appear on 'reaches'; on an AGE ruler a gold bar of 18.3 years draws on 'eighteen'",
+     "typed": "TIME: THE AVERAGE AND THE TAIL · SRS ABRIDGED LIFE TABLES 2016–20 · REGISTRAR GENERAL OF INDIA · AGE 60 70 80 90 100 · ≈ 18 MORE YEARS · AN AVERAGE · 18.3 AT 60 · 100 WHO REACH 60",
      "gap_after": 0.35
     },
     {
      "id": 83,
      "text": "But an average is not a plan: about one in four live past eighty-five.",
      "spoken": "But an average is not a plan: about one in four live past eighty-five.",
-     "hero": "PLAN 5D: 100 small markers: 26 past 85",
-     "typed": "",
+     "hero": "5D: on 'one in four' 74 tokens fade and 26 glow; 26 IN 100 lands on 'four'; the 85 mark and PASS 85 on 'eighty-five'",
+     "typed": "26 IN 100 · PASS 85 · 85",
      "gap_after": 0.45
     },
     {
      "id": 84,
      "text": "For a couple, it's close to a coin flip that at least one of them does.",
      "spoken": "For a couple, it's close to a coin flip that at least one of them does.",
-     "hero": "PLAN 5D: a couple: 45 in 100 (independent lives assumed)",
-     "typed": "",
+     "hero": "5D: a brass coin is tossed on 'coin'; a share tube fills to 45 beside a dashed 50; ≈ 45 IN 100 on 'flip'",
+     "typed": "A MAN AND A WOMAN, BOTH 60: · COMPUTED · INDEPENDENT LIVES ASSUMED · COIN FLIP: 50 · ≈ 45 IN 100 · ONE OR BOTH PASS 85",
      "gap_after": 0.6
     },
     {
      "id": 85,
      "text": "And under the EPS-95 pension scheme, more than half of pensioners got under ₹1,500 a month.",
      "spoken": "And under the E P S ninety-five pension scheme, more than half of pensioners got under fifteen hundred rupees a month.",
-     "hero": "PLAN 5E: EPS-95: 60% under ₹1,500 a month (31 Mar 2025)",
-     "typed": "",
+     "hero": "5E: a share tube of 8.15 million pensioners fills past a dashed HALF; 60% on 'half', UNDER ₹1,500 / MONTH on 'fifteen'",
+     "typed": "EPS-95 PENSIONS · EPS-95 · LABOUR MINISTRY DATA (VIA PTI) · 31 MAR 2025 · 8.15 MILLION PENSIONERS · HALF · 60% · UNDER ₹1,500 / MONTH · ≈ 4.9 MILLION OF 8.15 MILLION",
      "gap_after": 0.6
     },
     {
      "id": 86,
      "text": "So is the only answer to save more?",
      "spoken": "So is the only answer to save more?",
-     "hero": "PLAN 5F: NEXT: VI; the arrow out RIGHT",
-     "typed": "",
+     "hero": "5F: SAVE MORE? lit; 8⅓ dashed empty slots after 25 glasses on 'save'; NEXT and the gold arrow out RIGHT; then the turn: U5, down the ladder to J6",
+     "typed": "SAVE MORE? · THE ONLY LEVER? · ONE GLASS = ONE YEAR OF SPENDING · THE GAP: ₹50 LAKH · NEXT: VI · THE LEVERS",
      "gap_after": 2.8
     }
    ]

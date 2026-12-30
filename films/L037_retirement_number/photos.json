@@ -62,6 +62,46 @@
    "id": "R11",
    "what": "3F: a drawn thermometer of prices rising to just over +25% for the 1966 start (Morningstar, Dec 2025: 'more than 25%' in the first five years; the column is a picture, its scale not data) beside 1E's tube at Bengen's 33 years; a NEW lying hourglass A stood up (OPEN QUESTION A answered)",
    "where": "chapter 3, station 3F (lines 55-58)"
+  },
+  {
+   "id": "R12",
+   "what": "4A: six drawn measuring tubes on one 0-5% scale (never from 3%) filled to Morningstar's published estimates 3.3 / 3.8 / 4.0 / 3.7 / 3.9 / 4.1%, each labelled with its PUBLICATION month (2021-22: the year only, rates as cited in the 2023-25 reports; 4.1% as reported by Bloomberg, 8 Dec 2026); a dashed 4% line (Bengen 1994). The tube heights are the figures to scale; nothing else is data.",
+   "where": "chapter 4, station 4A (lines 59-61)"
+  },
+  {
+   "id": "R13",
+   "what": "4B: a drawn seesaw (brass weights YIELDS and SHARES, the estimate's tube at one end) picturing the two pulls Morningstar's reports name (higher bond yields -> higher estimate, Nov 2023; pricier shares and lower yields -> lower, Dec 2024), with the 10-year US Treasury yield 4.15% -> 5.01% in 2026 as reported by Bloomberg. A picture, not a model: the tilt angles are not data.",
+   "where": "chapter 4, station 4B (lines 62-63)"
+  },
+  {
+   "id": "R14",
+   "what": "4C-4E: brass tags naming Morningstar's base-case assumptions (30 years, 9 in 10 trials pass, about 40% in shares, taxes and fees not included); a drawn tube at 3.9% draining through a siphon to 3.4% with 1% fees (Dec 2025); 30 vs 35 glasses and tubes at 3.9% / 3.5% (Dec 2025); tubes at Bengen's 4% (1994) and 4.7% (Money.com, Aug 2025) with cards naming his test mixes. Tube heights are the figures to scale.",
+   "where": "chapter 4, stations 4C-4E (lines 64-68)"
+  },
+  {
+   "id": "R15",
+   "what": "4F: one big hourglass for THE US and 17 small ones for Pfau's 17 developed markets (Dec 2010), SORTED with the 4 where 4% was 'safe' first; which four countries is NOT shown (schematic); India was not in the sample.",
+   "where": "chapter 4, station 4F (lines 69-71)"
+  },
+  {
+   "id": "R16",
+   "what": "5A: two drawn thermometers (pale columns) at the World Bank's 2000-2024 average inflation (India 6.1%, US 2.6% a year); two rows of 30 tubes on one scale showing a bill rising a steady 6% (₹50,000 -> ≈ ₹2.7 lakh a month by year 30) and 3% ($40,000 -> ≈ $94,000 a year): ILLUSTRATION rates, separate example households, not a forecast.",
+   "where": "chapter 5, station 5A (lines 72-75)"
+  },
+  {
+   "id": "R17",
+   "what": "5B: two pots drawn as racks of hourglasses (1 glass = 1 year's spending at that year's prices) drained year by year in step with age rulers 60-90: ₹1.5 crore at 4% empty in year 29 (age 88); ₹2 crore at 3% ≈ ₹3.2 crore at 90 (≈ ₹56 lakh at today's prices, ≈ 9.4 glasses). ILLUSTRATION: steady 7% return, 6% inflation, no tax or fees; computed in facts.py.",
+   "where": "chapter 5, station 5B (lines 76-77)"
+  },
+  {
+   "id": "R18",
+   "what": "5C: a schematic tray of 30 simulated cases at a 4% start, 9 drawn running dry (a picture of Saraogi's 'nearly one-third', working paper 2022, as summarised by Business Today; his own case count is not shown); a row of 33⅓ glasses with glasses 28.6-33.3 bracketed for Raju & Saraogi's 3-3.5% (working paper 2024) = ≈ 29-33×; a NEW lying hourglass B stood up (OPEN QUESTION B answered).",
+   "where": "chapter 5, station 5C (lines 78-81)"
+  },
+  {
+   "id": "R19",
+   "what": "5D-5E: an age ruler with a gold bar of 18.3 years (life at 60, SRS 2016-20); 100 brass tokens (never people drawn), 26 lit for those who pass 85; a tossed brass coin and a share tube at 45 beside a dashed 50 (a couple, computed, independent lives assumed); a share tube for EPS-95's 8.15 million pensioners filled to 60% (under ₹1,500 a month, 31 Mar 2025, Labour Ministry data via PTI).",
+   "where": "chapter 5, stations 5D-5E (lines 82-85)"
   }
  ]
 }

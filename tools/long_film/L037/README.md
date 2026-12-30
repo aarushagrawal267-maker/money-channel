@@ -37,3 +37,12 @@ Stage 2 (30 Dec 2026, chapters II-III):
   heroes37_s2.py       hero / typed of lines 26-58 (asserts id / text / spoken / gap_after of all 110 lines against
                        script_voiced.json); then run make_beats.py
   facts/stage2_block.py  the source of the STAGE-2 BLOCK
+
+Stage 3 (30 Dec 2026, chapters IV-V):
+  insert_block37_s3.py facts/stage3_block.py -> facts.py between "# >>> STAGE-3 BLOCK BEGIN" / "# <<< STAGE-3 BLOCK END",
+                       above the "later stages" line; asserts everything outside the block is stage 2's facts.py byte for
+                       byte (md5 539c9d2e...); re-running replaces the block in place (stage 4: copy it as
+                       insert_block37_s4.py with this file's result as the protected base)
+  heroes37_s3.py       hero / typed of lines 59-86 (asserts id / text / spoken / gap_after of all 110 lines against
+                       script_voiced.json); then run make_beats.py
+  facts/stage3_block.py  the source of the STAGE-3 BLOCK

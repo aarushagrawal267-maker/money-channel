@@ -58,6 +58,14 @@ Added in stage 2 (chapters II-III, at the END of this file):
     TrialGrid     1,000 thin tubes in an oak tray (one per simulated trial); the failed ones drain and turn pale
     SandRail      a brass rail with nozzles over a row of glasses (growth sand falls from it via Pour)
     (FracTxt.texts_for_check also reports a lone fraction, whole="", in the serif face.)
+Added in stage 3 (chapters IV-V, at the END of this file):
+    BrassTag      a brass luggage tag on a cord from a hook: an engraved '?' until lit_t, then its words and a gentle
+                  swing; cross_t strikes it through (an assumption NOT included)
+    Seesaw        an oak plank on a brass fulcrum, the estimate's tube at its right end, brass weights that drop onto it
+                  (weights = [(dx, drop_t, label)]); tilt keys [(t, deg)]
+    TokenGrid     cols x rows brass tokens in an oak tray (people as tokens, never drawn); `lit` ones glow gold at dim_t
+    CoinFlip      a brass coin on an oak stand, tossed at flip_t (rises, spins, lands)
+    Siphon        a brass pipe with a tap: at open_t the handle turns and sand runs along it until close_t
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -2485,3 +2493,345 @@ class SandRail(Item):
             c.drawRect(Rn, paint(BRASS_DK, a))
         for ex in (self.x0, self.x1):
             c.drawCircle(ex, self.y, 24, paint(BRASS, a)); c.drawCircle(ex, self.y, 24, paint(BRASS_DK, a, stroke=4))
+
+
+# ===================================================================== stage-3 items (chapters IV-V, 30 Dec 2026)
+
+def _brass_path(c, P, a, lit=1.0, stroke=5):
+    """fill a path with brass (dull when lit = 0, polished when lit = 1), lit from above in screen space"""
+    bb = P.computeTightBounds()
+    hi = _mix((150, 136, 104), (246, 214, 132), lit)
+    mid = _mix((128, 112, 82), BRASS, lit)
+    lo = _mix((86, 74, 52), (150, 108, 44), lit)
+    c.drawPath(P, _vgrad(0, bb.top(), 0, bb.bottom(), [hi, mid, lo], [0, 0.42, 1], a))
+    c.drawPath(P, paint(BRASS_DK, 0.9 * a, stroke=stroke))
+
+
+class BrassTag(Item):
+    """A brass luggage tag hanging on a short cord from a brass hook at (x, y_hook): `big` engraved (fig) over `sub`
+    (cond). Dull, showing only an engraved '?', from t_in; at lit_t it is polished, its words appear and it swings gently
+    on its cord. cross_t: a dark ink bar strikes it through and it dims (an assumption NOT included).
+    BrassTag(x, y_hook, w, h, t_in, lit_t, big, sub='', big_size=None, sub_size=84, cross_t=None, cord=110)"""
+    z = 38
+
+    def __init__(self, x, y_hook, w, h, t_in, lit_t, big, sub="", big_size=None, sub_size=84, cross_t=None, cord=110,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yh, self.w, self.h, self.lit_t, self.big, self.sub = x, y_hook, w, h, lit_t, big, sub
+        self.bs, self.ss, self.cross_t, self.cord = big_size or h * 0.30, sub_size, cross_t, cord
+
+    def _top(self):
+        return self.yh + self.cord
+
+    def _ys(self):
+        top = self._top()
+        return top + 0.56 * self.h, top + 0.82 * self.h
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.yh - 100, self.x + self.w, self._top() + self.h + 200)
+
+    def cues(self):
+        out = [("pop", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t is not None and self.lit_t > 0.1) else []
+        if self.sfx and self.cross_t is not None:
+            out.append(("pencil", self.cross_t, 0.35, {}))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        yb, ys = self._ys()
+        if t is not None and (self.lit_t is None or t < self.lit_t + 0.1):
+            return [("?", self.bs, "fig", (self.x, yb))]
+        out = [(self.big, self.bs, "fig", (self.x, yb))]
+        if self.sub:
+            out.append((self.sub, self.ss, "cond", (self.x, ys)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, w, h, top = self.x, self.w, self.h, self._top()
+        lit = ramp(t, self.lit_t, 0.35) if self.lit_t is not None else 0.0
+        ang = 0.0
+        if self.lit_t is not None and t > self.lit_t:
+            dt = t - self.lit_t
+            ang = 7.0 * math.exp(-2.4 * dt) * math.sin(2 * math.pi * 1.15 * dt)
+        cr = ramp(t, self.cross_t, 0.35) if self.cross_t is not None else 0.0
+        aa = a * (1 - 0.30 * cr)
+        # the hook on the green panel
+        c.drawCircle(x - 6, self.yh + 8, 22, paint(SH, 0.4 * a, blur=8))
+        c.drawCircle(x, self.yh, 20, paint(BRASS, a)); c.drawCircle(x, self.yh, 20, paint(BRASS_DK, a, stroke=4))
+        c.save(); c.translate(x, self.yh); c.rotate(ang); c.translate(-x, -self.yh)
+        # the cord (two strands to the eyelet)
+        hy = top + 0.13 * h
+        cp = paint(LINEN, 0.95 * a, stroke=6)
+        c.drawLine(x, self.yh + 10, x - 22, hy, cp); c.drawLine(x, self.yh + 10, x + 22, hy, cp)
+        # the tag: a rectangle with chamfered top corners
+        ch = 0.18 * w
+        P = skia.Path()
+        P.moveTo(x - w / 2 + ch, top); P.lineTo(x + w / 2 - ch, top); P.lineTo(x + w / 2, top + ch)
+        P.lineTo(x + w / 2, top + h); P.lineTo(x - w / 2, top + h); P.lineTo(x - w / 2, top + ch); P.close()
+        Q = skia.Path(P); Q.offset(-16, 22)
+        c.drawPath(Q, paint(SH, 0.40 * aa, blur=16))
+        _brass_path(c, P, aa, 0.35 + 0.65 * lit)
+        c.drawCircle(x, hy, 0.055 * w + 10, paint(_mix((120, 104, 70), (250, 226, 160), lit), aa))
+        c.drawCircle(x, hy, 0.055 * w, paint(PANEL_DK, aa))
+        yb, ys = self._ys()
+        if lit < 1:
+            _engraved(c, res, "?", x, yb, self.bs, aa * 0.55 * (1 - lit))
+        if lit > 0:
+            _engraved(c, res, self.big, x, yb, self.bs, aa * lit)
+            if self.sub:
+                _engraved(c, res, self.sub, x, ys, self.ss, aa * lit, font="cond")
+        c.restore()
+        if cr > 0:
+            p = paint(INK, 0.92 * a, stroke=22); p.setStrokeCap(skia.Paint.kRound_Cap)
+            x0, y0, x1, y1 = x - w * 0.55, top + h * 0.78, x + w * 0.55, top + h * 0.22
+            c.drawLine(x0, y0, x0 + (x1 - x0) * ease_out_cubic(cr), y0 + (y1 - y0) * ease_out_cubic(cr), p)
+
+
+class Seesaw(Item):
+    """An oak plank on a brass fulcrum standing on the shelf at (x, yb); the pivot sits pivot_h above it. The plank tilts
+    with keys [(t, deg)] (deg > 0: the RIGHT end rises). At its right end stands a measuring tube of gold sand (the
+    estimate: `tube_level` is a picture). weights = [(dx, drop_t, label)]: brass weights that fall from above onto the plank
+    at dx (from the pivot) at drop_t (0.32 s) and then ride with it; each label engraved on its weight.
+    Seesaw(x, yb, length, t_in, keys, weights, pivot_h=300, tube_level=0.62)"""
+    z = 34
+
+    def __init__(self, x, yb, length, t_in, keys=((0.0, 0.0),), weights=(), pivot_h=300.0, tube_level=0.62, fall=600.0,
+                 t_out=None, z=None, sfx=True, label_size=84, ww=380.0, wh=230.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.L, self.keys, self.weights = x, yb, length, sorted(keys), list(weights)
+        self.ph, self.tube_level, self.fall, self.ls, self.ww, self.wh = pivot_h, tube_level, fall, label_size, ww, wh
+        self.T = 60.0
+
+    def pivot(self):
+        return self.x, self.yb - self.ph
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.L / 2 - 300, self.yb - self.ph - self.fall - 800, self.x + self.L / 2 + 300,
+                                  self.yb + 200)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for (t0, v0), (t1, v1) in zip(self.keys, self.keys[1:]):
+                if abs(v1 - v0) > 0.5 and t0 > 0.1:
+                    out.append(("slide", t0, 0.25, {"dur": t1 - t0}))
+            for (_dx, td, _lab) in self.weights:
+                out.append(("drop", td + 0.32, 0.4, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        px, py = self.pivot()
+        L, T = self.L, self.T
+        deg = _keyed(self.keys, t)
+        # the fulcrum: a brass triangle on an oak foot
+        F_ = skia.Rect.MakeLTRB(px - 220, self.yb - 50, px + 220, self.yb)
+        drop(c, F_, 0.4 * a, 24, 12)
+        draw_oak(c, F_, a=a, tile=1400.0)
+        P = skia.Path(); P.moveTo(px, py + 8); P.lineTo(px + 150, self.yb - 50); P.lineTo(px - 150, self.yb - 50); P.close()
+        _brass_path(c, P, a)
+        c.save(); c.translate(px, py); c.rotate(-deg)
+        R = skia.Rect.MakeLTRB(-L / 2, -T / 2, L / 2, T / 2)
+        c.drawRect(R.makeOffset(-18, 26), paint(SH, 0.35 * a, blur=18))
+        draw_oak(c, R, a=a, tile=1800.0)
+        c.drawRect(R, paint(OAK_DK, 0.8 * a, stroke=4))
+        c.drawRect(skia.Rect.MakeLTRB(-L / 2, -T / 2, L / 2, -T / 2 + 10), paint(OAK_LT, 0.7 * a))
+        c.drawCircle(0, 0, 16, paint(BRASS_DK, a))
+        yt = -T / 2
+        # the estimate's tube at the right end
+        tw_, th_ = 150.0, 460.0
+        tx = L / 2 - 150
+        foot = 40.0
+        Fo = skia.Rect.MakeLTRB(tx - 110, yt - foot, tx + 110, yt)
+        draw_oak(c, Fo, a=a, tile=1200.0)
+        Tb = skia.Rect.MakeLTRB(tx - tw_ / 2, yt - th_, tx + tw_ / 2, yt - foot)
+        c.drawRect(Tb, paint(GLASS, 0.10 * a))
+        ys = yt - foot - (th_ - foot - 20) * self.tube_level
+        S = skia.Rect.MakeLTRB(Tb.left() + 4, ys, Tb.right() - 4, Tb.bottom())
+        c.drawRect(S, _vgrad(S.left(), 0, S.right(), 0, [_mix(SAND, (90, 60, 20), 0.25), _mix(SAND, (255, 240, 200), 0.15), SAND], None, a))
+        c.drawLine(S.left(), ys, S.right(), ys, paint((255, 240, 200), 0.7 * a, stroke=5))
+        for i in range(1, 10):
+            yy = yt - foot - (th_ - foot - 20) * i / 10
+            c.drawLine(Tb.left(), yy, Tb.left() + (40 if i % 5 == 0 else 22), yy, paint((255, 255, 255), 0.5 * a, stroke=3))
+        c.drawRect(Tb, paint(GLASS, 0.5 * a, stroke=4))
+        # weights that have landed ride with the plank (a small bounce as they land)
+        for (dx, td, lab) in self.weights:
+            if t >= td + 0.32:
+                tt = t - td - 0.32
+                bounce = 16 * math.exp(-8 * tt) * abs(math.sin(14 * tt))
+                self._weight(c, res, dx, yt - bounce, a, lab)
+        c.restore()
+        th = math.radians(deg)
+        for (dx, td, lab) in self.weights:
+            u = ramp(t, td, 0.32)
+            if 0 < u < 1:
+                wx = px + dx * math.cos(th)
+                y_land = py - T / 2 - dx * math.sin(th)
+                yy = y_land - self.fall * (1 - u * u)
+                self._weight(c, res, wx, yy, a * clamp(u * 4), lab)
+
+    def _weight(self, c, res, wx, yb, a, lab):
+        ww, wh = self.ww, self.wh
+        R = skia.Rect.MakeLTRB(wx - ww / 2, yb - wh, wx + ww / 2, yb)
+        Q = skia.Path(); Q.addRRect(skia.RRect.MakeRectXY(R.makeOffset(-14, 18), 26, 26))
+        c.drawPath(Q, paint(SH, 0.35 * a, blur=14))
+        P = skia.Path(); P.addRRect(skia.RRect.MakeRectXY(R, 26, 26))
+        _brass_path(c, P, a)
+        c.drawCircle(wx, yb - wh - 4, 22, paint(BRASS_DK, a, stroke=7))
+        if lab:
+            _engraved(c, res, lab, wx, yb - wh / 2 + self.ls * 0.35, self.ls, a, font="cond")
+
+
+class TokenGrid(Item):
+    """cols x rows small brass tokens in an oak tray (e.g. 100 people as tokens: never drawn as individuals). Ghost
+    rings until fill_t, then they appear in a wave; from dim_t every token not in `lit` fades to a pale disc while the
+    `lit` ones turn gold and glow. (x0, y0) = the first token's centre; pitch apart; tray=(l, t, r, b) or None."""
+    z = 32
+
+    def __init__(self, x0, y0, cols, rows, pitch, t_in, fill_t, lit=(), dim_t=None, r=None, tray=None, t_out=None, z=None,
+                 sfx=True, wave=0.6):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.cols, self.rows, self.p, self.fill_t = x0, y0, cols, rows, pitch, fill_t
+        self.lit, self.dim_t, self.r, self.tray, self.wave = set(lit), dim_t, r or pitch * 0.36, tray, wave
+
+    def pos(self, i):
+        rr, k = divmod(i, self.cols)
+        return self.x0 + k * self.p, self.y0 + rr * self.p
+
+    def bounds(self, res):
+        if self.tray:
+            l, t_, r_, b = self.tray
+            return skia.Rect.MakeLTRB(l - 100, t_ - 100, r_ + 100, b + 100)
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y0 - 200, self.x0 + self.cols * self.p + 200, self.y0 + self.rows * self.p + 200)
+
+    def cues(self):
+        out = [("tick", self.fill_t, 0.2, {"dur": self.wave})] if self.sfx else []
+        if self.sfx and self.dim_t is not None:
+            out.append(("pop", self.dim_t, 0.25, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        if self.tray:
+            l_, t_, r_, b_ = self.tray
+            Rt = skia.Rect.MakeLTRB(l_, t_, r_, b_)
+            drop(c, Rt, 0.45 * a, 44, 22)
+            draw_oak(c, Rt, a=a, tile=2000.0)
+            c.drawRect(Rt.makeInset(36, 36), paint(PANEL_DK, 0.94 * a))
+            c.drawRect(Rt.makeInset(36, 36), paint(OAK_DK, 0.8 * a, stroke=5))
+        dv = ramp(t, self.dim_t, 0.5) if self.dim_t is not None else 0.0
+        n = self.cols * self.rows
+        for i in range(n):
+            x, y = self.pos(i)
+            rr, k = divmod(i, self.cols)
+            u = ease_out_cubic(ramp(t, self.fill_t + self.wave * (k + rr) / (self.cols + self.rows), 0.3))
+            if u < 1:
+                c.drawCircle(x, y, self.r, paint(GHOSTP, 0.6 * a * (1 - u), stroke=3))
+            if u <= 0:
+                continue
+            on = i in self.lit
+            if on:
+                if dv > 0:
+                    c.drawCircle(x, y, self.r * 1.5, paint(SAND, 0.22 * dv * a, blur=self.r * 0.7))
+                col = _mix(BRASS, SAND_LT, dv)
+                aa = a * u
+            else:
+                col = _mix(BRASS, (120, 132, 118), dv)
+                aa = a * u * (1 - 0.55 * dv)
+            c.drawCircle(x - 4, y + 6, self.r, paint(SH, 0.35 * aa, blur=6))
+            c.drawCircle(x, y, self.r, paint(col, aa))
+            c.drawCircle(x, y, self.r, paint(_mix(BRASS_DK, (80, 90, 80), dv * (0 if on else 1)), aa, stroke=3))
+            c.drawCircle(x - self.r * 0.25, y - self.r * 0.25, self.r * 0.35, paint((255, 240, 200), 0.25 * aa))
+
+
+class CoinFlip(Item):
+    """A brass coin standing on a small oak stand; at flip_t it is tossed: it rises, spins (its face narrows and widens)
+    and lands back on the stand over dur. (x, yb) = the stand's base; r = the coin's radius."""
+    z = 36
+
+    def __init__(self, x, yb, r, t_in, flip_t, dur=1.0, height=520.0, turns=3.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.yb, self.r, self.flip_t, self.dur, self.hgt, self.turns = x, yb, r, flip_t, dur, height, turns
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.r - 300, self.yb - self.hgt - 3 * self.r - 300, self.x + self.r + 300, self.yb + 200)
+
+    def cues(self):
+        return [("slide", self.flip_t, 0.3, {}), ("drop", self.flip_t + self.dur, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, yb, r = self.x, self.yb, self.r
+        S = skia.Rect.MakeLTRB(x - r * 0.9, yb - 50, x + r * 0.9, yb)
+        drop(c, S, 0.4 * a, 20, 10)
+        draw_oak(c, S, a=a, tile=1200.0)
+        c.drawRect(skia.Rect.MakeLTRB(x - r * 0.35, yb - 90, x + r * 0.35, yb - 50), paint(OAK_DK, a))
+        u = ramp(t, self.flip_t, self.dur)
+        lift = 4 * self.hgt * u * (1 - u)
+        ph = 2 * math.pi * self.turns * ease_in_out(u)
+        sx = max(0.07, abs(math.cos(ph)))
+        cy = yb - 90 - r - lift
+        c.drawOval(skia.Rect.MakeLTRB(x - r * 0.8, yb - 66, x + r * 0.8, yb - 44), paint(SH, 0.35 * a * (1 - 0.6 * min(1.0, lift / 200)), blur=10))
+        c.save(); c.translate(x, cy); c.scale(sx, 1.0)
+        R = skia.Rect.MakeLTRB(-r, -r, r, r)
+        P = skia.Path(); P.addOval(R)
+        _brass_path(c, P, a, stroke=6)
+        c.drawCircle(0, 0, r * 0.78, paint(BRASS_DK, 0.8 * a, stroke=6))
+        c.drawCircle(2, 3, r * 0.78, paint((255, 232, 170), 0.3 * a, stroke=3))
+        for k in range(12):
+            th = 2 * math.pi * k / 12
+            c.drawCircle(r * 0.62 * math.cos(th), r * 0.62 * math.sin(th), r * 0.035, paint(BRASS_DK, 0.8 * a))
+        _engraved(c, res, "₹", 0, r * 0.22, r * 0.62, a)
+        c.restore()
+
+
+class Siphon(Item):
+    """A brass pipe along the polyline pts (rounded joins) with a small tap at pts[tap]; at open_t the tap's handle turns
+    and gold sand runs along the pipe (moving grains) until close_t. Siphon(pts, t_in, open_t, close_t, width=34)"""
+    z = 33
+
+    def __init__(self, pts, t_in, open_t, close_t, width=34.0, tap=1, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.open_t, self.close_t, self.wd, self.tap = list(pts), open_t, close_t, width, tap
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def cues(self):
+        return [("slide", self.open_t, 0.25, {}), ("sand", self.open_t + 0.1, 0.2, {"dur": self.close_t - self.open_t})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        P = skia.Path(); P.moveTo(*self.pts[0])
+        for q in self.pts[1:]:
+            P.lineTo(*q)
+        sh = paint(SH, 0.35 * a, stroke=self.wd, blur=10)
+        c.save(); c.translate(-12, 18); c.drawPath(P, sh); c.restore()
+        c.drawPath(P, paint(BRASS_DK, a, stroke=self.wd + 8))
+        c.drawPath(P, paint(BRASS, a, stroke=self.wd))
+        c.drawPath(P, paint((250, 226, 160), 0.45 * a, stroke=self.wd * 0.25))
+        flow = ramp(t, self.open_t, 0.2) * (1 - ramp(t, self.close_t, 0.25))
+        if flow > 0:
+            p = paint(SAND, 0.95 * a * flow, stroke=self.wd * 0.42)
+            p.setPathEffect(skia.DashPathEffect.Make([26, 18], -(t * 260.0) % 44))
+            c.drawPath(P, p)
+        # the tap: a disc on the pipe with a handle that turns a quarter at open_t
+        tx, ty = self.pts[self.tap]
+        c.drawCircle(tx, ty, self.wd * 0.95, paint(BRASS_DK, a)); c.drawCircle(tx, ty, self.wd * 0.8, paint(BRASS, a))
+        ang = 90.0 * ease_in_out(ramp(t, self.open_t - 0.25, 0.3))
+        c.save(); c.translate(tx, ty); c.rotate(ang)
+        hp = paint(BRASS_DK, a, stroke=16); hp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(-self.wd * 2.2, 0, self.wd * 2.2, 0, hp)
+        c.drawLine(-self.wd * 2.2, 0, self.wd * 2.2, 0, paint(BRASS, a, stroke=9))
+        c.restore()

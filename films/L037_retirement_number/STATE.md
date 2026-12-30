@@ -1,10 +1,11 @@
 # L037_retirement_number: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (30 Dec 2026 UTC): chapters II and III (lines 26-58) built, probed, checked (checks37 0 findings over
-0-226 s, rule437 only stage 1's accepted exceptions, make_beats 0 warnings, every facts.py assert passes), stripped and drafted
-at 720p with the voice; facts.py has a STAGE-2 BLOCK; hero / typed of 26-58 rewritten; photos.json R7-R11. Chapters 4-6 and the
-finale are still placeholders (the film builds and probes end to end). Stage 1 (below) did the facts, script, the FROZEN voice,
-metadata, the look, the scaffold and chapter 1. Nothing is uploaded, scheduled, committed or pushed.
+STATE: STAGE 3 DONE (30 Dec 2026 UTC): chapters IV and V (lines 59-86) built, probed, checked (checks37 0 findings over
+0-352 s, rule437 only stage 1's accepted exceptions, make_beats 0 warnings, every facts.py assert passes), stripped and drafted
+at 720p with the voice; facts.py has a STAGE-3 BLOCK; hero / typed of 59-86 rewritten; photos.json R12-R19; items.py's
+stage-3 items. Stage 2 built chapters II-III; stage 1 the facts, script, the FROZEN voice, metadata, the look, the scaffold and
+chapter 1. Chapter 6 and the finale are still placeholders (the film builds and probes end to end). Nothing is uploaded,
+scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:31.6 (451.561 s)**, 110 lines, **1,351 spoken words** (by `split()` of `spoken`;
 1,244 written), 6 takes (= the 6 chapters; lines 108-110, the finale, are inside take 6). **"How Much Money Do You Need
@@ -439,6 +440,196 @@ New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 
 - **3F's thermometer** rises smoothly to just above +25% (a picture of "more than 25%"); its +10 / +20 / +30% marks are a scale.
 - **Glass A** stands at 400 x 860 (1B's lying glasses are 460 x 1000): the card above it needed the room.
 
+## Done (stage 3, 30 Dec 2026): chapters IV-V
+
+- `chapters/ch04.py` (shelf 4, y 9,000, travelled LEFT: 4A..4F at x = 27,000 ... 0) and `chapters/ch05.py` (shelf 5, y 12,000,
+  RIGHT: 5A..5F at x = 0 ... 27,000); each module's docstring lists its stations. All six bays of each shelf are used; every
+  station is laid out on arrival (empty tubes, '?' tags, ghost glasses, a lying glass, "?" figures) and things land on their
+  words. First keys L(59) + 0.5 / L(72) + 0.5; last keys E(71) − 0.15 / E(86) − 0.15; 4F ends with the arrow out LEFT, 5F
+  RIGHT, each with a `Veil` 0.30 at E + 0.1. ONE 0-5% scale (840 px tall, 151 px per point, never from 3%) for every rate
+  tube in chapter 4 (4A, 4C, 4D, 4E): the estimates compare across stations.
+- **Camera moves that reveal**: **4F** arrives pushed in (zoom 1.22) on one big glowing glass, THE US, and pulls back on
+  "seventeen" (275.1 -> 276.1) to the 17 markets' glasses; **5D** pushes in (zoom 1.15) on the 100 tokens for "one in four"
+  (334.1 -> 335.2: the head / note fade out first and come back) and pulls back on "couple" (338.3 -> 339.0) to reveal the
+  couple's coin and tube (their labels wait off-frame until then). Every other station holds at 0.885-0.889 with the
+  spotlight following the hero (camera centres within ±15 of the station).
+- `facts.py` **STAGE-3 BLOCK** (between `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END`, above the "later stages"
+  line; written by `tools/long_film/L037/insert_block37_s3.py` from `tools/long_film/L037/facts/stage3_block.py`, which
+  asserts that everything outside the block is byte-identical to stage 2's facts.py, md5 539c9d2e...; re-running replaces
+  the block in place; backup `scratchpad/L037/s3/facts_stage2_backup.py`). Names `S4_*`, `S5_*`, `NEXT_V`, `NEXT_VI`. All
+  computed and asserted: the six rates and their PUBLICATION labels from `MSTAR` (2021-22: the year only, since their months
+  are SECOND; NOV 2023 / DEC 2024 / DEC 2025 / DEC 2026), the 0-5% scale, A RECORD (= max, `MSTAR_RECORD_2026`), the yields
+  4.15% TO 5.01% (`UST10_2026`), NOV 2023 UP TO 4.0% / DEC 2024 DOWN TO 3.7% (their `why` fields asserted), the tags (30 years,
+  900 of 1,000 = 9 in 10, `MSTAR[2026]["equity"]` 40%), 3.9 -> 3.4 (`FEES_S`), 35 YEARS 3.5% (`H35_S`), 1994 4% / AUG 2025 4.7%
+  (`BENGEN_LATER`) and = $47,000 IN YEAR 1 ON $1M (4.7% × $1M), Pfau's 4 OF 17 and 109 YEARS; the WB averages ≈ 6.1% / ≈ 2.6%
+  and the bills as tube heights (1.06^k, 1.03^k: year 30 = 5.42 / 2.36), ≈ ₹2.7 LAKH / ≈ $94,000; the pots in glasses of that
+  year's spending year by year (`S5_LV_A` 25 -> 0.34 at the start of year 29, `S5_LV_B` 33⅓ -> 9.37 after year 30, asserted =
+  ₹56 lakh / ₹6 lakh), the ages 60-90, EMPTY IN YEAR 29 · AGE 88, ≈ ₹3.2 CRORE AT 90, ≈ ₹56 LAKH AT TODAY'S PRICES, ≈ 9.4 GLASSES;
+  the schematic 9 of 30 trials (asserted between 1/4 and 1/3: "nearly a third"), 3–3.5% = ≈ 29–33×; ≈ 18 MORE YEARS (18.3),
+  26 IN 100, men 23 / women 29 in 100 and the couple ≈ 45 IN 100; EPS-95 60% of 8.15 MILLION, ≈ 4.9 MILLION, UNDER ₹1,500.
+  `python3 films/L037_retirement_number/facts.py`: every assert passes. MODEL BLOCK, FILM BLOCK, STAGE-2 BLOCK untouched.
+- `items.py`: new items at the END ("stage-3 items", listed in the docstring): `BrassTag`, `Seesaw`, `TokenGrid`, `CoinFlip`,
+  `Siphon` (+ helper `_brass_path`). Nothing existing was changed (chapters 1-3 render as before).
+- `script.json`: hero / typed of lines 59-86 rewritten to what the chapters build (`tools/long_film/L037/heroes37_s3.py`,
+  which asserts id / text / spoken / gap_after of all 110 lines against the voiced copy), then `make_beats.py`: **0
+  warnings**. The voice files are untouched (md5s equal `tools/long_film/L037/voice_hash.txt`).
+- `photos.json` recreations **R12** (4A's dated tubes), **R13** (4B's seesaw: a picture, not a model), **R14** (4C-4E: tags,
+  siphon, 30 vs 35, Bengen's tubes), **R15** (4F: 17 glasses, sorted, which four not shown), **R16** (5A: thermometers and the
+  bill rows), **R17** (5B: the two pots), **R18** (5C: the schematic trials, the 29-33× band, glass B), **R19** (5D-5E: the age
+  bar, 100 tokens, the coin and couple tube, the EPS-95 share tube). No photos.
+
+### What chapter 4 contains (`chapters/ch04.py`, shelf 4, running LEFT)
+
+- **4A (59-61)** MORNINGSTAR'S YEARLY ESTIMATE · SINCE 2021 (ghost, lit on "Since") / A RESEARCH SOURCE · US RETIREES · DATES =
+  WHEN PUBLISHED · 4.1% AS REPORTED BY BLOOMBERG. Six empty tubes on the 0-5% scale (0 / 1% ... 5% beside them, the 4% gold),
+  a dashed gold line at 4% (DASHED: 4%, / BENGEN 1994), row heads PUBLISHED / ESTIMATE; the labels 2021 (on "Since"), 2022 /
+  NOV 2023 / DEC 2024 / DEC 2025 (a wave on "every year"); each tube fills in 0.45 s and its figure lands ("?.?%" until then):
+  3.3% ("point three"), 3.8% ("eight"), 4.0% ("four"), 3.7% ("seven"), 3.9% ("nine"); DEC 2026 (gold) on "December", 4.1% on
+  "one", A RECORD on "record" (the tube glows, a ring at its level, a ping). 2021–22 RATES: / AS CITED IN THE / 2023–25 REPORTS.
+- **4B (62-63)** WHY THE ESTIMATE MOVES / TWO PULLS NAMED IN MORNINGSTAR'S REPORTS · A PICTURE, NOT A MODEL. A seesaw (oak plank,
+  brass fulcrum) with the estimate's tube at its right end. On "yields" a brass weight YIELDS drops onto the left end and the
+  plank tilts the tube UP by "rise": BOND YIELDS UP (ghost, lit on "bond") · 4.15% TO 5.01% · US 10-YEAR TREASURY YIELD · START OF
+  2026 TO 4 DEC 2026 · VIA BLOOMBERG (on "yields") · NOV 2023: UP TO 4.0% / ON HIGHER BOND YIELDS and THE ESTIMATE: ↑ UP (on
+  "rise"); on "shares" a weight SHARES drops beside the tube and it sinks: SHARES EXPENSIVE (on "expensive"), ↓ DOWN and DEC 2024:
+  DOWN TO 3.7% / ON PRICIER SHARES, LOWER YIELDS (on "fall"). The camera holds to E(63) + 0.2.
+- **4C (64-66)** WHAT THE ESTIMATE ASSUMES / MORNINGSTAR'S BASE CASE FOR A NEW US RETIREE. Four brass tags on a rail, each a
+  dull '?' until polished and swinging on its word: 30 / YEARS ("thirty"), 9 IN 10 / TRIALS PASS ("nine-in-ten"), ≈ 40% / IN
+  SHARES ("forty"), TAXES / & FEES ("taxes"), struck through in ink on "fees" (NOT INCLUDED); PASS = MONEY LEFT AFTER 30 YEARS ·
+  40% SHARES: THE DEC 2026 BASE CASE, VIA BLOOMBERG. Right: PUBLISHED DEC 2025 · NO FEES: 3.9% ("nine"); WITH 1% FEES: (on
+  "one"); the tube at 3.9% drains through a brass siphon (its tap turns on "cut") into a FEES beaker, a dashed ghost line stays
+  at 3.9, and 3.4% lands on "three point four".
+- **4D (67)** LONGER RETIREMENT, LOWER START / MORNINGSTAR · PUBLISHED DEC 2025 · SAME 90% TEST · ONE GLASS = ONE YEAR OF
+  SPENDING. 30 glasses on a ledge (30 YEARS), 35 on the shelf (the last five ghosts light on "thirty-five" under a bracket +5
+  YEARS); tubes 30 YEARS 3.9% and 35 YEARS filling to 3.5% on "five" under a dashed 3.9% line.
+- **4E (68)** BENGEN, THEN AND NOW / BENGEN, AS REPORTED BY MONEY.COM · 15 AUG 2025. Tubes 1994 4% and AUG 2025 filling to 4.7% on
+  "seven" (dashed 4% line); cards HIS 1994 TEST / HALF US STOCKS / HALF US TREASURY NOTES and HIS 2025 UPDATE ADDS /
+  INTERNATIONAL STOCKS / SMALL & MID-SIZE COMPANY STOCKS (lit on "more kinds"); = $47,000 IN YEAR 1 ON $1M.
+- **4F (69-71)** BEYOND THE US / PFAU · JOURNAL OF FINANCIAL PLANNING · DEC 2010 (top right). Pushed in on THE US / THE DATA
+  BEHIND 4% / A FAVORABLE CENTURY FOR RETURNS (lit on "good"; the glass glows on "unusually"); the pull-back on "seventeen":
+  17 DEVELOPED MARKETS · 109 YEARS OF DATA and 17 glasses fill; on "only" 13 dim and the first 4 glow under a bracket;
+  ?% SAFE IN ? OF ?? -> 4% SAFE IN 4 OF 17 on "four"; SAFE = LASTED 30 YEARS FROM EVERY START YEAR, / EVEN WITH OPTIMISTIC
+  ASSUMPTIONS ("safe"); SCHEMATIC, SORTED · WHICH FOUR: NOT SHOWN; INDIA WAS NOT ONE OF THE 17. NEXT: V · INDIA (top LEFT) and the
+  gold arrow out LEFT at L(71). Then scene.py's turn: U4 (stage 1's PAYOFF[4]), down the ladder to J5.
+
+### What chapter 5 contains (`chapters/ch05.py`, shelf 5, running RIGHT)
+
+- **5A (72-75)** PRICES: INDIA AND THE US / ILLUSTRATION · BILLS RISING A STEADY 6% (₹) AND 3% ($) · NOT A FORECAST. Two
+  thermometers (pale columns, 0-8%, gold marks): INDIA ≈ 6.1% (rises from "prices", lands on "point one"), US ≈ 2.6% (on "six");
+  A YEAR, AVERAGE / WORLD BANK · 2000–2024. Two rows of 30 tubes on ONE scale (year 1 = the same height): the ₹ row on a ledge
+  fills in a wave from "fifty" (YEAR 1: ₹50,000 / MONTH) and YEAR 30: ≈ ₹2.7 LAKH / MONTH lands on "two point seven"; the $ row
+  from "forty" (YEAR 1: $40,000 / YEAR), YEAR 30: ≈ $94,000 / YEAR on "ninety-four"; $ AND ₹ ARE SEPARATE EXAMPLES · NOT A
+  CONVERSION.
+- **5B (76-77)** THE ₹ POT, YEAR BY YEAR / ILLUSTRATION · RETURNS: A STEADY 7% · INFLATION: 6% · NO TAX OR FEES · RETIRE AT 60 /
+  1 GLASS = 1 YEAR'S SPENDING, AT THAT YEAR'S PRICES. Row A: an AGE ruler 60-90 over a rack of 25 glasses (₹1.5 CRORE · 4% / 25
+  GLASSES): from "one point five" the pot drains year by year, each ruler notch lighting with its year, to 0.34 glasses at age
+  88 and empty on "twenty-nine": EMPTY IN YEAR ?? -> 29, AGE ?? -> 88 ("eighty-eight"). Row B: a ruler over 33⅓ glasses (₹2 CRORE ·
+  3% / 33⅓ GLASSES) drains from "At three percent" to 9.4 glasses at 90 (notches in step): ≈ ₹3.2 CRORE on "point two", AT 90 on
+  "ninety", ≈ ₹56 LAKH AT TODAY'S PRICES on "fifty-six", ≈ 9.4 GLASSES LEFT · COMPUTED.
+- **5C (78-81)** BELOW 4%: TWO STUDIES FOR INDIA (ghost, lit on "lower") / BOTH WORKING PAPERS · FINDINGS AS SUMMARISED BY BUSINESS
+  TODAY · 21 JUL 2025. RAVI SARAOGI · WORKING PAPER, 2022 / SIMULATIONS AT A 4% START · SCHEMATIC (on "Ravi"): a tray of 30
+  trial tubes fills on "found", 9 drain on "nearly", NEARLY 1 IN 3 / EMPTIED TOO SOON on "third". RAJAN RAJU & RAVI SARAOGI ·
+  WORKING PAPER, 2024 (on "Rajan"): 3–3.5% on "three"; a row of 33⅓ glasses on the shelf (1 GLASS = 1 YEAR'S SPENDING; 25 lit, a
+  dashed 4%: 25× line) whose glasses 26-33⅓ fill on "twenty-nine" under a bracket over 28.6-33.3, ≈ 29–33× lands. **OPEN
+  QUESTION B answered**: a NEW `LyingGlass(x + 1300, y + 800, 380, 800, ..., "B", stand_t=W(81, "thirty") − 0.05)` stands up,
+  `Ring(.., 290, ry=420)` + `Ping`; the card QUESTION B / WHY DOES ONE INDIAN / STUDY LAND BELOW 4%? / ANSWERED: HIGHER INFLATION
+  (pale from arrival, lit as it stands).
+- **5D (82-84)** TIME: THE AVERAGE AND THE TAIL / SRS ABRIDGED LIFE TABLES 2016–20 · REGISTRAR GENERAL OF INDIA. An AGE ruler 60-100;
+  a gold bar 60 -> 78.3 drawn on "eighteen" (≈ 18 MORE YEARS; AN AVERAGE · 18.3 AT 60 on "average"); 100 brass tokens in a tray
+  appear on "reaches" (100 WHO REACH 60); pushed in, on "one in four" 74 fade and 26 glow (26 IN 100 on "four"; PASS 85 and the 85
+  mark on the ruler on "eighty-five"); pulled back on "couple": A MAN AND A WOMAN, BOTH 60: / COMPUTED · INDEPENDENT LIVES ASSUMED,
+  a brass coin tossed on "coin", a share tube filling to 45 beside a dashed 50 (COIN FLIP: 50), ≈ 45 IN 100 on "flip", ONE OR BOTH
+  PASS 85 on "least".
+- **5E (85)** EPS-95 PENSIONS / EPS-95 · LABOUR MINISTRY DATA (VIA PTI) · 31 MAR 2025. 8.15 MILLION PENSIONERS over a share tube
+  (brass clips) with a dashed HALF at 50: it fills to 60.3 from "more" to "half"; 60% on "half", UNDER ₹1,500 / MONTH on
+  "fifteen", ≈ 4.9 MILLION OF 8.15 MILLION. A dated fact only.
+- **5F (86)** SAVE MORE? (ghost, lit on "answer") / THE ONLY LEVER? (on "only"); 1A's 25 glasses on the shelf with 8⅓ dashed empty
+  slots drawn on "save" (THE GAP: ₹50 LAKH on "more"); NEXT: VI · THE LEVERS (top RIGHT) and the gold arrow out RIGHT. Then the turn:
+  U5 (stage 1's PAYOFF[5]), down the ladder to J6 (the ch6 placeholder).
+
+### Checked (stage 3; final code, final timing)
+
+- `out/contact_ch04.jpg` (30 stills: one per line + every landing, the seesaw, tags, siphon, push-in and pull-back) and
+  `out/contact_ch05.jpg` (37 stills); 1080p sheets of every station (`scratchpad/L037/s3/hd4a.jpg`, `hd4c.jpg`, `hd5a.jpg`,
+  `hd5c.jpg`, `hd5d.jpg`); `out/strips_ch04.jpg` (3F -> U3 -> J4 -> 4A, every glide 4A -> 4F, the 4F pull-back, 4F -> U4 -> J5
+  -> 5A) and `out/strips_ch05.jpg` (every glide 5A -> 5F, 5F -> U5 -> J6 -> 6A placeholder): no empty frame (uprights, props, the
+  next bay pass by; the turns paint U4 / U5 and re-paint J5 / J6 cleanly).
+- 720p drafts with the voice: **`out/draft_ch04.mp4`** (222.7-285.0 s, 1,869 frames, about 300 s on 3 workers) and
+  **`out/draft_ch05.mp4`** (281.6-353.0 s, 2,142 frames, 327 s), with frames pulled 0.4 s after every hit word
+  (`out/draft_ch04_frames.jpg`, 32; `out/draft_ch05_frames.jpg`, 38): every hit lands on its word; every figure shows "?" until
+  its word and never an in-between value (all facts are `Land`s with fixed strings); the ILLUSTRATION labels are on screen
+  whenever a projection is (5A, 5B).
+- `checks37.py films/L037_retirement_number 0 352 0.1`: **0 findings** (chapters 1-5 and the turns). `rule437.py ... 1 86`: only
+  stage 1's accepted exceptions (line 1's title question; line 21's RECREATION quote). `make_beats.py`: 0 warnings.
+  `python3 films/L037_retirement_number/facts.py`: every assert passes. Voice md5s unchanged.
+- Fixed after the passes: 4A's note ran to the 5 % edge (shortened) and its "0" scale label sat under the 74 % line; 4B's DOWN
+  arrow touched the word (arrows now placed by the words' widths) and DOWN was seen only 0.3 s before the glide (the hold now
+  runs to E(63) + 0.2); 4C's 3.4% landed 0.1 s before the camera left (now on "three point four"); 4D's / 4F's glasses were too
+  small for their bays (taller); 5A's US "YEAR 30:" sat beside the separate-examples line (now inline before its figure) and
+  its "?" figures stood 7 s (now from their rows' first words); 5B's AGE labels and 33⅓ GLASSES crossed the 5 % edges, AT 90:
+  read oddly after its figure (re-laid); 5C's unit label touched glass B's cradle (moved left), the ring met the card;
+  5D's 85 label sat in the note, ONE OR BOTH PASS 85 ran off the frame, the push-in first cut the head and put the ruler
+  under the honesty line (head / note fade out, the frame lowered); 5F's glasses left the middle empty (bigger). make_beats
+  flagged STEADY 7% RETURN, ₹1.5 CRORE AT 4% and GOT UNDER ₹1,500 (typed word for word from `text`): now RETURNS: A STEADY 7%,
+  ₹1.5 CRORE · 4%, UNDER ₹1,500 / MONTH.
+
+### For stage 4, from stage 3
+
+- **Timing unchanged** (the voice is final). Chapter 6 starts at L(87) = 352.68; the 5 -> 6 turn lands on J6 at L(87) − 0.45; the
+  first key is due at L(87) + 0.45 .. 0.55 on 6A (x 27,000, y 15,000: shelf 6 travels LEFT, arrows out point left). 5F's last
+  key is E(86) − 0.15 = 349.73.
+- **Loop C**: stand up a NEW `LyingGlass` "C" at 6A exactly as 5C did B (380 x 800 so a 1580 x 430 card fits above it at
+  (x + 250, y − 300)); `Ring(gx, y + 800 − 410, 290, stand_t + 0.75, width=12, ry=420)`, `Ping(gx, y + 800 − 470, stand_t + 0.8,
+  r=250)`; the card QUESTION C / LOOPS[2] lines / ANSWERED: ... 1B's glasses stay lying.
+- **Callbacks ready for VI / the finale**: 4A's six dated tubes and the shared 0-5% scale (`lvl()` / `tube_y()` in ch04: 840 px,
+  151 px a point) for 6A's flexible 5.7% (Dec 2025) beside 3.9%; 4C's `BrassTag` (assumptions as tags: CHECK THE ASSUMPTIONS);
+  4B's `Seesaw` (a trade-off); 5B's pots + age rulers (`PotRack` + `YearRuler`) for 6B's other income (glasses removed from the
+  row: ₹1 lakh a year = ₹25 lakh); 5C's glass row with the 29-33× band and 5F's 25 glasses + 8⅓ dashed slots (THE GAP: ₹50
+  LAKH) for the finale's 25 vs 33⅓; `TokenGrid` (people as tokens), `CoinFlip`, `Siphon` (fees leaking) are reusable. Glass B
+  stands at (x 10,800 + 1,300, y 12,800); glass A at (27,000 + 1,080, 6,800): the finale glows them.
+- **The fixed top disclaimer strip (`ctx.disclaimer`, top right) must be hidden or moved left of 54 % from the end-screen start
+  (435.561 s)** so the right 40 % stays empty. As scene.py has it now it starts fading at L(108) − 1.2 = 434.76 and is gone by
+  435.36; if stage 4 keeps the honesty line on screen during the finale (lines 108-110 are still a money section), it must
+  move left of 54 % (a left-aligned copy in finale.py from 435.561, `ctx.disclaimer.t_out` set before it); check the end-screen
+  frames.
+- **Sound (stage 4)**: new cue kinds/places from stage-3 items: `BrassTag` 'pop' (lit) + 'pencil' (the ink strike, 255.8);
+  `Seesaw` 'slide' (tilts, 244.4-245.9, 247.1-248.0) + 'drop' (each weight landing, 244.4, 247.1); `Siphon` 'slide' (the tap) +
+  'sand' (the drain, 258.8-260.1); `TokenGrid` 'tick' (the 100 appear, 330.6) + 'pop' (the 26 glow, 335.9); `CoinFlip` 'slide'
+  (toss, 339.3) + 'drop' (landing, 340.2); `SandTube` / `TubeRow` / `Thermometer` / `PotRack` / `TrialGrid` / `GlassRow` /
+  `LyingGlass` / `DashSlots` as before. 'drop' is a NEW kind for this film (L036 used it): map it to a brass weight set down on
+  oak. The 5B pots' sand steps (28 + 30 quick 'sand' cues in 302.7-309.0) may want thinning. Keep 5D-5E (328-347) calm: soft
+  tokens and coin, no music swell on the EPS-95 line.
+- **Still stage 4's**: chapter VI (`ch06.py`, lines 87-107; F.NOT_ADVICE and F.PAST_RESULTS also in the world on 6F; stage 1's
+  LESSONS / LIMITS drafts re-worded where they repeat 3+ spoken words: run rule437 and make_beats), the finale
+  (`chapters/finale.py`, lines 108-110: the whole wall 6-54 % across, 1A's two rows and glasses A B C glowing; the right 40 %
+  empty from 435.561 s), continuity (re-probe the 5 -> 6 turn once ch06 exists), sound and the mix, the full 1080p render with
+  captions and its review, the thumbnail (`meta.json` `thumb_t` 1.6 s: LOOK at the png), `credits.md` (R12-R19 to add) and
+  the pipeline files (`tools/film_spec.py`). Timing is unchanged, so `make_meta37.py` needs no re-run unless a title changes.
+- Facts for VI already asserted in the FILM BLOCK: `CUT_S` (5, 20), `FLEX_MAX_S` 5.7, `OTHER_INCOME_S`, `LESSONS`, `LIMITS`;
+  add a STAGE-4 BLOCK with `insert_block37_s4.py` (copy `insert_block37_s3.py`; protected base = this stage's facts.py: take
+  its md5 first).
+- Speed: a contact sheet 3-10 s; checks37 over 0-352 s about 3 s; the drafts about 300-330 s each on 3 workers at 720p (logs
+  `scratchpad/L037/draft_ch04.log`, `draft_ch05.log`). Drafts 1-5 are kept (stage 4 may delete them).
+
+## Unsure (stage 3)
+
+- **2021 / 2022 labels**: the research file has those two reports' months only second-hand, so the tubes say 2021 / 2022 (the
+  report years) with "2021–22 RATES: AS CITED IN THE 2023–25 REPORTS"; the other four show their publication months.
+- **4B's seesaw is a picture** of the two pulls the reports name (yields up -> up; pricier shares -> down), labelled A PICTURE,
+  NOT A MODEL; the tilt angles mean nothing. The 10-year yields (4.15% -> 5.01%) are READ* via Bloomberg.
+- **4C's tags**: "9 IN 10 / TRIALS PASS" stands for the 90% target (900 of 1,000 trials, as 3E showed); "≈ 40% IN SHARES" is
+  the Dec 2026 base case as reported by Bloomberg (earlier reports used 20-50% ranges: not shown).
+- **4F** shows the 17 markets SORTED (the 4 safe first) and does not say which four: the research file does not list them.
+  The US glass stands apart as "the data behind 4%"; it is one of the 17, unlabelled in the row.
+- **5B's pots** count glasses of THAT year's spending (the pot ÷ that year's need), so a falling level is spending outpacing
+  growth; at 90 the 9.4 glasses = ₹56 lakh at today's prices exactly (asserted).
+- **5C's tray** (9 of 30 drain) is a schematic of "nearly a third" (labelled SCHEMATIC); Saraogi's own counts are not in the
+  research file. QUESTION B's answer (HIGHER INFLATION) follows the voice ("That's why researchers test lower rates for
+  India" after 5A-5B); the studies' own summary also cites India's declining asset returns (BT), not shown.
+- **5D's push-in is modest** (0.885 -> 1.15): deeper would cut the ruler or the couple's labels; the head / note fade for it.
+- **5E is spare** (one share tube and its figures): a dated fact said once, kept calm on purpose.
+- PAYOFF[5]'s line (stage 1's draft) reads "HIGHER INFLATION · A LONG TAIL · SMALL PENSIONS": "small" summarises the EPS-95
+  figure, not the scheme's policy; stage 4 may override it (`PAYOFF_OVERRIDE[5]`) if the owner prefers a neutral wording.
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **6.586 s**
@@ -480,8 +671,8 @@ New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 
 | 1 I Where 4% came from | `chapters/ch01.py` | 1-25 | 0.40 | 100.79 | 100.4 s | 309 | shelf 1 (y 0), right | BUILT (stage 1) |
 | 2 II The 25× shortcut | `chapters/ch02.py` | 26-40 | 103.59 | 154.41 | 50.8 s | 166 | shelf 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III The order of returns | `chapters/ch03.py` | 41-58 | 157.21 | 222.72 | 65.5 s | 208 | shelf 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV What researchers say now | `chapters/ch04.py` | 59-71 | 225.52 | 281.58 | 56.1 s | 176 | shelf 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V India | `chapters/ch05.py` | 72-86 | 284.38 | 349.88 | 65.5 s | 220 | shelf 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV What researchers say now | `chapters/ch04.py` | 59-71 | 225.52 | 281.58 | 56.1 s | 176 | shelf 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V India | `chapters/ch05.py` | 72-86 | 284.38 | 349.88 | 65.5 s | 220 | shelf 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI The levers and the lesson | `chapters/ch06.py` | 87-107 | 352.68 | 432.36 | 79.7 s | 246 | shelf 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 108-110 | 435.96 | 444.98 | 9.0 s + 6.59 s tail (end 451.56) | 26 | U6, then the lift-off to the whole wall | placeholder (stage 4) |
 
@@ -585,7 +776,8 @@ Items (items.py docstring): `ShelfBoard`, `WindowLight`, `plank_tex`, `oak_tex`,
 full / range / short / alt; `x(i)`, `y_of(years)`), `NotchRuler`, `Pour`, `PctGrid` (+ `tray`, `hi_col`, `show_vals`,
 `dim_t`), `RecPage` (serif; `hi`, `hsize`, `lead`), `OakLedge`, `Disclaimer`; from L036: `Rule`, `Arrow`, `Bracket`,
 `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`, `type_fade`. Stage 2 added: `BrassWeight`, `FlipCard`, `DashSlots`,
-`YearRuler`, `HTube`, `ReturnStrip`, `PotRack`, `KeyGlasses`, `Thermometer`, `TrialGrid`, `SandRail` (see items.py's docstring).
+`YearRuler`, `HTube`, `ReturnStrip`, `PotRack`, `KeyGlasses`, `Thermometer`, `TrialGrid`, `SandRail` (see items.py's docstring). Stage 3 added: `BrassTag`,
+`Seesaw`, `TokenGrid`, `CoinFlip`, `Siphon`.
 
 ## Probing one chapter
 
@@ -618,7 +810,10 @@ pass `REQUIRE=<word>`), `medium_check.py`, `sheet37.py`, `still37.py`, `strips.p
 L036: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`. Stage 2 wrote: `insert_block37_s2.py` (puts
 `facts/stage2_block.py` into facts.py between markers; asserts the rest is stage 1's byte for byte; re-runnable), `heroes37_s2.py`
 (hero / typed of lines 26-58; asserts the voice fields of all 110 lines), `facts/stage2_block.py` (the STAGE-2 BLOCK's source).
-Later stages: copy the pattern (`insert_block37_s3.py` with stage 2's block treated as part of the protected base).
+Stage 3 wrote: `insert_block37_s3.py` (puts `facts/stage3_block.py` into facts.py between markers;
+asserts the rest is stage 2's byte for byte, md5 539c9d2e...; re-runnable), `heroes37_s3.py` (hero / typed of lines 59-86; asserts
+the voice fields of all 110 lines), `facts/stage3_block.py` (the STAGE-3 BLOCK's source); all in both places. Stage 4: copy the
+pattern (`insert_block37_s4.py` with this facts.py, stage 3's block included, as the protected base).
 
 ## Known quirks and traps
 
@@ -649,7 +844,11 @@ Later stages: copy the pattern (`insert_block37_s3.py` with stage 2's block trea
       two retirees; OPEN QUESTION A answered (3F: a NEW LyingGlass "A" stood up); hero / typed of 26-58 (`heroes37_s2.py`, then
       make_beats: 0 warnings); facts STAGE-2 BLOCK; photos.json R7-R11; contact sheets, strips, 720p drafts with frame sheets;
       checks37 0 findings (0-226 s); rule437 only stage 1's exceptions.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 59-86): Morningstar's dated estimates; India; OPEN QUESTION B (5C).
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 59-86): Morningstar's six dated estimates, why they move, what they
+      assume, 35 years, Bengen now, Pfau's 4 of 17; India's prices and bills, the ₹ pots drawn down, the Indian studies and
+      OPEN QUESTION B (5C: a NEW LyingGlass "B" stood up), the average and the tail, EPS-95, save more?; hero / typed of 59-86
+      (`heroes37_s3.py`, then make_beats: 0 warnings); facts STAGE-3 BLOCK; photos.json R12-R19; contact sheets, strips, 720p
+      drafts with frame sheets; checks37 0 findings (0-352 s); rule437 only stage 1's exceptions.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 87-107; OPEN QUESTION C (6A); the lessons and limits; NOT_ADVICE + PAST_RESULTS in the
       world on 6F), the finale (`chapters/finale.py`, lines 108-110, the right 40 % empty from 435.561 s), continuity, sound
       (a "sand" cue kind), the full render with captions, the thumbnail (`thumb_t`), `credits.md`, the pipeline files
