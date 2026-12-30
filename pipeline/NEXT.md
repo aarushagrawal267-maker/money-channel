@@ -325,3 +325,4 @@
 - Short 182 uploaded: O2xkG9nhAJY, private, publishAt 2027-01-21T13:00:00Z (Thu 21 Jan 18:30 IST), processed, thumbnail set. Short 183 loss_recovery_math in production; L037 retirement research running.
 
 - Short 183 uploaded: jbIjv5niMWs, private, publishAt 2027-01-21T17:00:00Z (Thu 21 Jan 22:30 IST), processed, thumbnail set. L037 retirement stage 1 started; L038 Maruti research committed.
+- L037 retirement: stage 1 committed (098f750), stage 2 running. Stage-4 note: the fixed top disclaimer strip spans the top right: hide or move it left of 54% during the end screen (right 40% must be empty).
