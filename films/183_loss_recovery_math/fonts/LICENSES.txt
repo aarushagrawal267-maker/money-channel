@@ -1,0 +1,7 @@
+Fonts used by 183_loss_recovery_math (all free to use in video):
+fig.ttf: Bricolage Grotesque, opsz 96 / wdth 75 / wght 800 static instance (made with fontTools instancer from BricolageGrotesque[opsz,wdth,wght].ttf; Copyright 2022 The Bricolage Grotesque Project Authors, https://github.com/ateliertriay/bricolage), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/BricolageGrotesque%5Bopsz,wdth,wght%5D.ttf (white / green / red / orange vinyl: the question, hero figures, headings)
+lab.ttf: Bricolage Grotesque, opsz 48 / wdth 75 / wght 700 static instance (same source and licence) (labels, notes)
+labs.ttf: Bricolage Grotesque, opsz 24 / wdth 75 / wght 600 static instance (same source and licence) (the fixed source and disclaimer lines, small notes)
+mark.ttf: Shantell Sans, wght 700 / INFM 60 / BNCE 0 / SPAC 0 static instance (made with fontTools instancer from ShantellSans[BNCE,INFM,SPAC,wght].ttf; Arrow Type / Shantell Martin), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/shantellsans/ShantellSans%5BBNCE,INFM,SPAC,wght%5D.ttf (marker writing on the route tape: dates, tags)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (installed by get_fonts.py; the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)

@@ -1,0 +1,116 @@
+{
+  "total_duration": 38.874,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "131%: what the S&P 500 needed to get back to even.",
+      "vo": "A hundred thirty-one percent: what the S and P five hundred needed to get back to even.",
+      "start": 0.3,
+      "end": 3.987,
+      "duration": 3.687
+    },
+    {
+      "id": 2,
+      "scene": "T02_rule",
+      "caption": "Lose 50%: $100 becomes $50.",
+      "vo": "Lose fifty percent: a hundred dollars becomes fifty.",
+      "start": 4.287,
+      "end": 7.19,
+      "duration": 2.903
+    },
+    {
+      "id": 3,
+      "scene": "T02_rule",
+      "caption": "Getting back needs 100%: doubling what's left.",
+      "vo": "Getting back needs a hundred percent: doubling what's left.",
+      "start": 7.44,
+      "end": 9.879,
+      "duration": 2.439
+    },
+    {
+      "id": 4,
+      "scene": "T03_crash",
+      "caption": "In 2007, the S&P closed at a record: 1,565.",
+      "vo": "In two thousand seven, the S and P closed at a record: fifteen sixty-five.",
+      "start": 10.279,
+      "end": 14.224,
+      "duration": 3.946
+    },
+    {
+      "id": 5,
+      "scene": "T03_crash",
+      "caption": "By March 2009, it was down about 57%.",
+      "vo": "By March two thousand nine, it was down about fifty-seven percent.",
+      "start": 14.474,
+      "end": 17.626,
+      "duration": 3.152
+    },
+    {
+      "id": 6,
+      "scene": "T03_crash",
+      "caption": "Getting even needed 131%.",
+      "vo": "Getting even needed a hundred thirty-one percent.",
+      "start": 17.876,
+      "end": 20.169,
+      "duration": 2.293
+    },
+    {
+      "id": 7,
+      "scene": "T03_crash",
+      "caption": "Its next record came in March 2013: five and a half years later.",
+      "vo": "Its next record came in March twenty thirteen: five and a half years later.",
+      "start": 20.419,
+      "end": 23.58,
+      "duration": 3.161
+    },
+    {
+      "id": 8,
+      "scene": "T04_ladder",
+      "caption": "Small losses need small gains: lose 10%, need 11%.",
+      "vo": "Small losses need small gains: lose ten percent, need eleven.",
+      "start": 23.98,
+      "end": 26.984,
+      "duration": 3.004
+    },
+    {
+      "id": 9,
+      "scene": "T04_ladder",
+      "caption": "Lose 20%, need 25%.",
+      "vo": "Lose twenty, need twenty-five.",
+      "start": 27.234,
+      "end": 29.016,
+      "duration": 1.782
+    },
+    {
+      "id": 10,
+      "scene": "T05_lesson",
+      "caption": "So the big loss is the one to avoid.",
+      "vo": "So the big loss is the one to avoid.",
+      "start": 29.316,
+      "end": 30.903,
+      "duration": 1.588
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "Spread your money. Never invest borrowed money or cash you'll need soon.",
+      "vo": "Spread your money. Never invest borrowed money or cash you'll need soon.",
+      "start": 31.153,
+      "end": 34.745,
+      "duration": 3.591
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "After a 57% fall, the way back is...",
+      "vo": "After a fifty-seven percent fall, the way back is...",
+      "start": 34.995,
+      "end": 37.674,
+      "duration": 2.68
+    }
+  ]
+}

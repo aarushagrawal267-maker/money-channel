@@ -1,0 +1,129 @@
+{
+ "id": "183_loss_recovery_math",
+ "film": true,
+ "format": "short",
+ "title": "Lose 50%, Need 100%: The Stock Market Recovery Math",
+ "description": "Why does a 50% loss need a 100% gain to recover? Lose half and $100 becomes $50, so getting back to $100 means doubling what's left. The S&P 500 shows it: from a record close of 1,565.15 on Oct 9, 2007, it fell 56.8% to 676.53 on Mar 9, 2009, so it needed +131% just to get back to even, and it only closed at a new record (1,569.19) on Mar 28, 2013, about 5½ years after the old high.\n\nThe lesson: the deeper the fall, the steeper the climb back (-10% needs +11%, -20% needs +25%, -50% needs +100%), so the big loss is the one to avoid: spread your money, never invest borrowed money, and keep cash you'll need soon out of stocks. No stock tips here.\n\nThe numbers (on screen, to scale: height on the wall = money):\n- S&P 500 price index, daily closes (no dividends): 1,565.15 on Oct 9, 2007 (record close); 676.53 on Mar 9, 2009 (low close); 1,569.19 on Mar 28, 2013 (the first close above the old record). The route of holds uses the month-end closes in between.\n- Fall: (1,565.15 - 676.53) / 1,565.15 = 56.8%. Gain needed: 1,565.15 / 676.53 = 2.31x = +131.3%. Oct 9, 2007 to Mar 28, 2013 = 1,997 days, about 5½ years.\n- The rule: after a loss of L%, getting back needs 1 / (1 - L) - 1: 10% -> 11.1%, 20% -> 25%, 50% -> 100%.\n\nSources:\n- S&P Dow Jones Indices: S&P 500 daily closes (via Yahoo Finance, ^GSPC history), closes of Oct 9, 2007, Mar 9, 2009 and Mar 28, 2013; read Dec 30, 2026: https://finance.yahoo.com/quote/%5EGSPC/history/\n- NPR (Eyder Peralta): '1,569: S&P 500 Closes At All-Time High, Rising Above Oct. 2007 Mark', Mar 28, 2013: https://www.npr.org/sections/thetwo-way/2013/03/28/175610809/1-569-s-p-closes-at-all-time-high-rising-above-oct-2007-mark\n- NBC News / Reuters (Ryan Vlastelica): 'Pullback possible after stocks reach milestone', Mar 31, 2013: https://www.nbcnews.com/business/business-news/pullback-possible-after-stocks-reach-milestone-flna1C9133634\n- Stacker (Matthew Adams for Plus500): 'Every major stock market correction since 1950 and how long recovery took', Aug 11, 2026: https://stacker.com/stories/business-economy/every-major-stock-market-correction-1950-and-how-long-recovery-took\n- U.S. SEC: 'Beginners' Guide to Asset Allocation, Diversification, and Rebalancing', Aug 27, 2009: https://www.sec.gov/investor/pubs/assetallocation.htm\n- Investor.gov (SEC): 'Investor Resilience - World Investor Week 2022: Investor Bulletin', Oct 3, 2022: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-resilience-world-investor-week-2022-investor-bulletin\n\nNo photos: the climbing wall, the holds, the tape and the lettering are drawn for this video. Not affiliated with or endorsed by S&P Dow Jones Indices.\n\nFor education only. Not financial advice.\n\n#StockMarket #Investing #SP500 #PersonalFinance #MoneyLessons",
+ "tags": [
+  "stock market recovery math",
+  "lose 50% need 100%",
+  "how long to recover from a stock market crash",
+  "S&P 500 2008 crash recovery",
+  "131% to break even",
+  "loss recovery formula",
+  "percentage loss vs gain",
+  "S&P 500 record 2013",
+  "stock market crash 2008",
+  "diversification",
+  "investing basics",
+  "personal finance",
+  "financial literacy",
+  "money lessons"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Pierde 50 %, necesitas 100 %: la matemática de la bolsa",
+   "summary": "Si pierdes la mitad, $100 se vuelven $50 y para volver a $100 hay que duplicar lo que queda: +100 %. El S&P 500 lo muestra: de su cierre récord de 1.565,15 (9 oct 2007) cayó un 56,8 % hasta 676,53 (9 mar 2009), así que necesitó +131 % solo para volver a empatar, y no marcó un nuevo récord hasta el 28 de marzo de 2013, unos 5 años y medio después. Lección: la gran pérdida es la que hay que evitar. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Perdeu 50%, precisa de 100%: a matemática da bolsa",
+   "summary": "Se você perde metade, US$100 viram US$50, e voltar a US$100 exige dobrar o que sobrou: +100%. O S&P 500 mostra isso: do fechamento recorde de 1.565,15 (9 out 2007) caiu 56,8% até 676,53 (9 mar 2009), então precisou de +131% só para empatar, e só fechou em novo recorde em 28 de março de 2013, cerca de 5 anos e meio depois. Lição: a grande perda é a que deve ser evitada. Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "50% घाटा, 100% चाहिए: शेयर बाज़ार रिकवरी का गणित",
+   "summary": "आधा गंवाने पर $100 के $50 रह जाते हैं, और वापस $100 तक पहुँचने के लिए बचे हुए पैसे को दोगुना करना पड़ता है: +100%। S&P 500 इसका उदाहरण है: 9 अक्टूबर 2007 के रिकॉर्ड क्लोज़ 1,565.15 से यह 56.8% गिरकर 9 मार्च 2009 को 676.53 पर आ गया, इसलिए बराबरी पर लौटने के लिए +131% चाहिए था, और नया रिकॉर्ड 28 मार्च 2013 को ही बना, लगभग साढ़े 5 साल बाद। सबक: बड़े घाटे से बचें। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Rugi 50%, Butuh 100%: Matematika Pemulihan Pasar Saham",
+   "summary": "Rugi separuh, $100 jadi $50, dan untuk kembali ke $100 sisanya harus berlipat dua: +100%. S&P 500 menunjukkannya: dari penutupan rekor 1.565,15 (9 Okt 2007) indeks turun 56,8% ke 676,53 (9 Mar 2009), jadi butuh +131% hanya untuk balik modal, dan baru ditutup di rekor baru pada 28 Maret 2013, sekitar 5,5 tahun kemudian. Pelajaran: kerugian besar itulah yang harus dihindari. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "50 % Verlust, 100 % nötig: die Mathe der Börsenerholung",
+   "summary": "Wer die Hälfte verliert, hat aus 100 $ nur noch 50 $, und zurück auf 100 $ heißt: den Rest verdoppeln, +100 %. Der S&P 500 zeigt es: vom Rekordschluss 1.565,15 (9. Okt. 2007) fiel er um 56,8 % auf 676,53 (9. März 2009), brauchte also +131 %, nur um wieder auf null zu kommen, und schloss erst am 28. März 2013 auf einem neuen Rekord, rund 5,5 Jahre später. Lektion: Den großen Verlust gilt es zu vermeiden. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Perdre 50 %, devoir gagner 100 % : les maths de la Bourse",
+   "summary": "Perdre la moitié, c'est passer de 100 $ à 50 $, et revenir à 100 $ demande de doubler ce qui reste : +100 %. Le S&P 500 le montre : de sa clôture record de 1 565,15 (9 oct. 2007), il a chuté de 56,8 % jusqu'à 676,53 (9 mars 2009), il lui fallait donc +131 % rien que pour revenir à l'équilibre, et il n'a clôturé à un nouveau record que le 28 mars 2013, environ 5 ans et demi plus tard. Leçon : c'est la grosse perte qu'il faut éviter. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "+131%",
+  "line": "just to get back to even?",
+  "color": "green"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "A hundred thirty-one percent: what the S and P five hundred needed to get back to even.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lose fifty percent: a hundred dollars becomes fifty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Getting back needs a hundred percent: doubling what's left.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand seven, the S and P closed at a record: fifteen sixty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By March two thousand nine, it was down about fifty-seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Getting even needed a hundred thirty-one percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its next record came in March twenty thirteen: five and a half years later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Small losses need small gains: lose ten percent, need eleven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Lose twenty, need twenty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the big loss is the one to avoid.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Spread your money. Never invest borrowed money or cash you'll need soon.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After a fifty-seven percent fall, the way back is...",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

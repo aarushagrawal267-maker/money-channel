@@ -1,0 +1,140 @@
+{
+ "title": "Lose 50%, Need 100%: The Stock Market Recovery Math",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "131%: what the S&P 500 needed to get back to even.",
+     "spoken": "A hundred thirty-one percent: what the S and P five hundred needed to get back to even.",
+     "hero": "frame 0, THE CLIMBING WALL AFTER CLOSING: a tall indoor climbing wall seen straight on at night; +131% JUST TO GET BACK TO EVEN? in white vinyl letters at the top; below, a route of orange holds set to the S&P 500's real month-end closes falls from the 2007 record to the 2009 low and climbs back; a red tape bracket −57% beside the fall",
+     "typed": "+131% · JUST TO GET BACK TO EVEN? · S&P 500 AFTER A 56.8% FALL · 2007–09 · −56.8% · 43.2% · LEFT",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_rule",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Lose 50%: $100 becomes $50.",
+     "spoken": "Lose fifty percent: a hundred dollars becomes fifty.",
+     "hero": "whip left to a bare wall: TRUE SCALE, wall height = money: a green tape band $100 tall; on 'fifty' its top half turns red and peels off to the mat (−50%): $50 LEFT",
+     "typed": "THE RULE · WALL HEIGHT = MONEY · $0 · $50 · $100 · $100 · −50% · $50 · LEFT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Getting back needs 100%: doubling what's left.",
+     "spoken": "Getting back needs a hundred percent: doubling what's left.",
+     "hero": "a copy of the $50 band rises and stacks on top of it to the $100 line: +100%, DOUBLE WHAT'S LEFT",
+     "typed": "+100% · $50 × 2 · = $100",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_crash",
+   "lines": [
+    {
+     "id": 4,
+     "text": "In 2007, the S&P closed at a record: 1,565.",
+     "spoken": "In two thousand seven, the S and P closed at a record: fifteen sixty-five.",
+     "hero": "back to the tall wall, at its top: the route's start hold, tape tag 1,565.15, OCT 9, 2007, RECORD CLOSE; S&P 500 DAILY CLOSES, PRICE INDEX",
+     "typed": "S&P 500 · MONTH-END CLOSES · PRICE INDEX · DATA: S&P DOW JONES INDICES · 1,565.15 · OCT 9, 2007 · RECORD CLOSE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "By March 2009, it was down about 57%.",
+     "spoken": "By March two thousand nine, it was down about fifty-seven percent.",
+     "hero": "the route of orange holds bolts on down the wall, month by month, to the low hold: 676.53, MAR 9, 2009; a red tape bracket −56.8% lands on 'fifty-seven'; DOWN IN 17 MONTHS",
+     "typed": "676.53 · MAR 9, 2009 · LOW CLOSE · −56.8% · 43.2% · LEFT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Getting even needed 131%.",
+     "spoken": "Getting even needed a hundred thirty-one percent.",
+     "hero": "TRUE SCALE: a green band from the floor to the low hold (43% LEFT); a copy rises on top (+100%), then a 0.31 piece (+31%), up to the old record: +131% lands on 'hundred'",
+     "typed": "+100% · +31% · +131% · 1,565.15 ÷ 676.53 = 2.31x",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "Its next record came in March 2013: five and a half years later.",
+     "spoken": "Its next record came in March twenty thirteen: five and a half years later.",
+     "hero": "the route climbs on to the right for four years to the top hold: 1,569.19, MAR 28, 2013, NEW RECORD; a tape time line along the foot of the wall: ABOUT 5½ YEARS, HIGH TO HIGH",
+     "typed": "1,569.19 · MAR 28, 2013 · NEW RECORD · ABOUT 5½ YEARS, HIGH TO HIGH",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_ladder",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Small losses need small gains: lose 10%, need 11%.",
+     "spoken": "Small losses need small gains: lose ten percent, need eleven.",
+     "hero": "right to the grade board: THE DEEPER THE FALL / THE STEEPER THE CLIMB; row one: a red tape bar −10% and a green tape bar +11%",
+     "typed": "THE DEEPER THE FALL · THE STEEPER THE CLIMB · −10% · +11%",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "Lose 20%, need 25%.",
+     "spoken": "Lose twenty, need twenty-five.",
+     "hero": "row two: −20% and +25%",
+     "typed": "−20% · +25%",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "So the big loss is the one to avoid.",
+     "spoken": "So the big loss is the one to avoid.",
+     "hero": "rows three and four land: −50% / +100%, −57% / +131% (S&P 500, 2007-09): the green bar runs far past the red; AVOID THE BIG LOSS",
+     "typed": "−50% · +100% · −57% · +131% · S&P 500, 2007–09 · AVOID THE BIG LOSS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "Spread your money. Never invest borrowed money or cash you'll need soon.",
+     "spoken": "Spread your money. Never invest borrowed money or cash you'll need soon.",
+     "hero": "three route tags taped under the heading: DIVERSIFY, NO BORROWED MONEY, NOT CASH FOR SOON (SEC, Investor.gov); NOT A STOCK TIP, NOT FINANCIAL ADVICE",
+     "typed": "DIVERSIFY · NO BORROWED MONEY · NOT CASH FOR SOON · MANY INVESTMENTS, NOT ONE · MARGIN CAN LOSE MORE THAN YOU PUT IN · STOCKS ARE RISKY SHORT-TERM · SEC · INVESTOR.GOV · NOT A STOCK TIP · NOT FINANCIAL ADVICE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "After a 57% fall, the way back is...",
+     "spoken": "After a fifty-seven percent fall, the way back is...",
+     "hero": "the camera glides back along the wall and up to the top of the tall wall: the frame-0 hook (+131%): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "131% to get back to even: 1,565.15 / 676.53 = 2.3135 -> +131.35% (asserted in facts.py). Closes: S&P Dow Jones Indices: S&P 500 daily closes (via Yahoo Finance, ^GSPC history) (closes of Oct 9, 2007, Mar 9, 2009 and Mar 28, 2013; read Dec 30, 2026): https://finance.yahoo.com/quote/%5EGSPC/history/. The 57% fall: (1,565.15 - 676.53) / 1,565.15 = 56.78% (asserted); Stacker (Matthew Adams for Plus500): 'Every major stock market correction since 1950 and how long recovery took' (Aug 11, 2026): https://stacker.com/stories/business-economy/every-major-stock-market-correction-1950-and-how-long-recovery-took ('fall 56.8% over 517 calendar days', 9 Oct 2007 to 9 Mar 2009). S&P 500 price index (no dividends), as the leads use it.",
+  "Lose 50%: $100 becomes $50: arithmetic (100 x 0.5 = 50), an example, not a market figure.",
+  "Getting back needs 100%, doubling what's left: 50 x 2 = 100 -> +100% (asserted: need(50) = 100).",
+  "In 2007 the S&P closed at a record 1,565 (1,565.15 on 9 Oct 2007): S&P Dow Jones Indices: S&P 500 daily closes (via Yahoo Finance, ^GSPC history) (closes of Oct 9, 2007, Mar 9, 2009 and Mar 28, 2013; read Dec 30, 2026): https://finance.yahoo.com/quote/%5EGSPC/history/; NPR (Eyder Peralta): '1,569: S&P 500 Closes At All-Time High, Rising Above Oct. 2007 Mark' (Mar 28, 2013): https://www.npr.org/sections/thetwo-way/2013/03/28/175610809/1-569-s-p-closes-at-all-time-high-rising-above-oct-2007-mark (via NPR's KUNC copy: 'the record set on Oct. 9, 2007'); NBC News / Reuters (Ryan Vlastelica): 'Pullback possible after stocks reach milestone' (Mar 31, 2013): https://www.nbcnews.com/business/business-news/pullback-possible-after-stocks-reach-milestone-flna1C9133634 ('the previous record set on October 9, 2007'). Checked: no higher close before 2008 in the series (asserted). S&P DJI's own site answers 403 to this machine (the brief asked to confirm with S&P DJI).",
+  "By March 2009 it was down about 57%: 676.53 on 9 Mar 2009, the lowest close of the series (S&P Dow Jones Indices: S&P 500 daily closes (via Yahoo Finance, ^GSPC history) (closes of Oct 9, 2007, Mar 9, 2009 and Mar 28, 2013; read Dec 30, 2026): https://finance.yahoo.com/quote/%5EGSPC/history/); Stacker (Matthew Adams for Plus500): 'Every major stock market correction since 1950 and how long recovery took' (Aug 11, 2026): https://stacker.com/stories/business-economy/every-major-stock-market-correction-1950-and-how-long-recovery-took (56.8%, 9 Mar 2009 trough). 56.78% -> 'about fifty-seven', on screen -56.8%. 517 days = 17 months (asserted).",
+  "Getting even needed 131%: 1,565.15 / 676.53 = 2.3135 -> +131.35% (asserted); shown to true scale: what was left (43.2% of the old high) stacked 2.31 times reaches the old high (43.22 x 2.3135 = 100).",
+  "Its next record came in March 2013, five and a half years later: 1,569.19 on 28 Mar 2013, the first close above 1,565.15 (S&P Dow Jones Indices: S&P 500 daily closes (via Yahoo Finance, ^GSPC history) (closes of Oct 9, 2007, Mar 9, 2009 and Mar 28, 2013; read Dec 30, 2026): https://finance.yahoo.com/quote/%5EGSPC/history/); NBC News / Reuters (Ryan Vlastelica): 'Pullback possible after stocks reach milestone' (Mar 31, 2013): https://www.nbcnews.com/business/business-news/pullback-possible-after-stocks-reach-milestone-flna1C9133634 ('record close of 1,569.19 on Thursday'); NPR (Eyder Peralta): '1,569: S&P 500 Closes At All-Time High, Rising Above Oct. 2007 Mark' (Mar 28, 2013): https://www.npr.org/sections/thetwo-way/2013/03/28/175610809/1-569-s-p-closes-at-all-time-high-rising-above-oct-2007-mark ('closing at 1,569, an all-time high that erased the record set on Oct. 9, 2007'). 9 Oct 2007 -> 28 Mar 2013 = 1997 days = 5.47 years (asserted, 'about 5 1/2'); from the low 1480 days = about 4 years (Stacker: 'about four years after the bottom').",
+  "Small losses need small gains: lose 10% -> need 1/0.9 - 1 = 11.1%; arithmetic (asserted).",
+  "Lose 20% -> need 1/0.8 - 1 = 25%; arithmetic (asserted).",
+  "So the big loss is the one to avoid: the ladder: -50% -> +100%, -57% -> +131% (S&P 500, 2007-09); arithmetic. The lesson is arithmetic, not a forecast or a stock tip.",
+  "Spread your money; never invest borrowed money or cash you'll need soon: U.S. SEC: 'Beginners' Guide to Asset Allocation, Diversification, and Rebalancing' (Aug 27, 2009): https://www.sec.gov/investor/pubs/assetallocation.htm ('spreading money among different investments to reduce risk is known as diversification ... you may be able to limit your losses'; a stock-heavy portfolio 'would be inappropriate for a short-term goal'; 'The volatility of stocks makes them a very risky investment in the short term'); Investor.gov (SEC): 'Investor Resilience - World Investor Week 2022: Investor Bulletin' (Oct 3, 2022): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-resilience-world-investor-week-2022-investor-bulletin ('Using margin (borrowed money from your investment firm) to buy stocks or other securities can be very risky ... you can lose more money than you have invested').",
+  "After a 57% fall, the way back is...: loops into line 1 ('A hundred thirty-one percent'). No new figure."
+ ]
+}
