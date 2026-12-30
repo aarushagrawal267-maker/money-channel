@@ -1,0 +1,116 @@
+{
+  "total_duration": 38.779,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$10.16 of every $100 bet: what American sportsbooks kept in 2025.",
+      "vo": "Ten dollars and sixteen cents of every hundred bet: what American sportsbooks kept in twenty twenty-five.",
+      "start": 0.3,
+      "end": 5.375,
+      "duration": 5.075
+    },
+    {
+      "id": 2,
+      "scene": "T02_field",
+      "caption": "Americans legally bet about $167 billion on sports.",
+      "vo": "Americans legally bet about a hundred sixty-seven billion on sports.",
+      "start": 5.675,
+      "end": 9.135,
+      "duration": 3.459
+    },
+    {
+      "id": 3,
+      "scene": "T02_field",
+      "caption": "They kept a record $16.96 billion.",
+      "vo": "They kept a record sixteen point nine six billion.",
+      "start": 9.385,
+      "end": 12.025,
+      "duration": 2.64
+    },
+    {
+      "id": 4,
+      "scene": "T02_field",
+      "caption": "That cut, the hold, was 9.2% a year earlier.",
+      "vo": "That cut, the hold, was nine point two percent a year earlier.",
+      "start": 12.275,
+      "end": 15.372,
+      "duration": 3.098
+    },
+    {
+      "id": 5,
+      "scene": "T03_price",
+      "caption": "The trick is the price: on a typical spread, you risk $110 to win $100.",
+      "vo": "The trick is the price: on a typical spread, you risk a hundred ten to win a hundred.",
+      "start": 15.772,
+      "end": 20.074,
+      "duration": 4.302
+    },
+    {
+      "id": 6,
+      "scene": "T03_price",
+      "caption": "Two bettors, opposite sides: $220 in.",
+      "vo": "Two bettors, opposite sides: two hundred twenty dollars in.",
+      "start": 20.324,
+      "end": 23.485,
+      "duration": 3.161
+    },
+    {
+      "id": 7,
+      "scene": "T03_price",
+      "caption": "The winner gets $210 back.",
+      "vo": "The winner gets two hundred ten back.",
+      "start": 23.735,
+      "end": 25.137,
+      "duration": 1.401
+    },
+    {
+      "id": 8,
+      "scene": "T03_price",
+      "caption": "The house keeps $10, whichever side wins.",
+      "vo": "The house keeps ten, whichever side wins.",
+      "start": 25.337,
+      "end": 27.354,
+      "duration": 2.018
+    },
+    {
+      "id": 9,
+      "scene": "T04_twist",
+      "caption": "So you can win half your bets and still lose.",
+      "vo": "So you can win half your bets and still lose.",
+      "start": 27.754,
+      "end": 29.662,
+      "duration": 1.908
+    },
+    {
+      "id": 10,
+      "scene": "T04_twist",
+      "caption": "100 bets, 50 wins: down $500.",
+      "vo": "A hundred bets, fifty wins: down five hundred dollars.",
+      "start": 29.912,
+      "end": 32.746,
+      "duration": 2.834
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "The more you bet, the closer you drift toward the house's edge.",
+      "vo": "The more you bet, the closer you drift toward the house's edge.",
+      "start": 33.146,
+      "end": 35.824,
+      "duration": 2.677
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "All told, the house kept...",
+      "vo": "All told, the house kept...",
+      "start": 36.074,
+      "end": 37.579,
+      "duration": 1.505
+    }
+  ]
+}

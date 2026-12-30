@@ -1,0 +1,8 @@
+Fonts used by 182_sports_betting_10_percent (all free to use in video):
+fig.ttf: Big Shoulders Display, wght 900 static instance (made with fontTools instancer from BigShouldersDisplay[wght].ttf; Copyright 2019 The Big Shoulders Project Authors, https://github.com/xotypeco/big_shoulders), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf (hero figures, the question, big painted words)
+lab.ttf: Big Shoulders Display, wght 800 static instance (same source and licence) (labels, tags)
+labs.ttf: Barlow Condensed SemiBold (Copyright 2017 The Barlow Project Authors, https://github.com/jpt/barlow), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (small notes, the fixed source / disclaimer lines)
+labb.ttf: Barlow Condensed Bold (same project and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (chip and slip small print)
+yard.ttf: Graduate (Copyright 2011 Eduardo Tunni), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/graduate/Graduate-Regular.ttf (the field's yard numbers, in make_board.py)
+cond.ttf: Bebas Neue (Dharma Type), SIL Open Font License 1.1 (fetched by get_fonts.py) (burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0 (fetched by get_fonts.py; not used on screen)

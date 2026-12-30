@@ -1,0 +1,140 @@
+{
+ "title": "How Do Sportsbooks Make Money? $10.16 of Every $100",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$10.16 of every $100 bet: what American sportsbooks kept in 2025.",
+     "spoken": "Ten dollars and sixteen cents of every hundred bet: what American sportsbooks kept in twenty twenty-five.",
+     "hero": "frame 0, THE FIELD UNDER THE LIGHTS: a floodlit American-football field at night from straight above; the end zone painted oxblood carries the question HOW DO SPORTSBOOKS MAKE MONEY?; from the goal line a glowing broadcast-yellow band runs 10.16 yards (1 YARD = $1); $10.16 KEPT PER $100 BET painted in white field paint",
+     "typed": "HOW DO SPORTSBOOKS · MAKE MONEY? · THE HOUSE · 10.16 YD · $10.16 · KEPT PER $100 BET · US SPORTSBOOKS · 2025 · AGA · 1 YARD = $1",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_field",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Americans legally bet about $167 billion on sports.",
+     "spoken": "Americans legally bet about a hundred sixty-seven billion on sports.",
+     "hero": "TRUE SCALE: the camera rises until the whole 100-yard field is in frame; $166.94 BILLION BET lands on 'hundred' at midfield (the whole field = all of it)",
+     "typed": "$166.94 BILLION BET · LEGAL US SPORTS BETS · 2025 · AGA, FEB 2026 · THE WHOLE FIELD = ALL OF IT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "They kept a record $16.96 billion.",
+     "spoken": "They kept a record sixteen point nine six billion.",
+     "hero": "the house's 10.16 yards light up broadcast yellow at the top of the field; $16.96 BILLION KEPT lands on 'sixteen'; A RECORD tag; +22.8% VS 2024",
+     "typed": "$16.96 BILLION KEPT · A RECORD · +22.8% VS 2024 · AGA, FEB 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "That cut, the hold, was 9.2% a year earlier.",
+     "spoken": "That cut, the hold, was nine point two percent a year earlier.",
+     "hero": "close on the yellow line: THE HOLD 10.16% (2025); on 'nine' a ghost line appears a yard higher, 2024: 9.18%; the gap between the two lines is the growth (up 98 basis points)",
+     "typed": "THE HOLD · 2025 10.16% · 2024 9.18% · UP 98 BASIS POINTS · AGA",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_price",
+   "lines": [
+    {
+     "id": 5,
+     "text": "The trick is the price: on a typical spread, you risk $110 to win $100.",
+     "spoken": "The trick is the price: on a typical spread, you risk a hundred ten to win a hundred.",
+     "hero": "down to midfield: THE PRICE; −110 painted huge; RISK $110 lands on 'hundred ten', PROFIT $100 on the last 'hundred'",
+     "typed": "THE PRICE · −110 · STANDARD POINT-SPREAD ODDS · FOX SPORTS, 2026 · BET $110 · PROFIT $100",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Two bettors, opposite sides: $220 in.",
+     "spoken": "Two bettors, opposite sides: two hundred twenty dollars in.",
+     "hero": "two paper bet slips land on either side of the 50 (SIDE A $110, SIDE B $110); 22 clay chips of $10 slide from both to a pile on the 50: $220 IN",
+     "typed": "SIDE A · $110 · SIDE B · $110 · $220 IN",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "The winner gets $210 back.",
+     "spoken": "The winner gets two hundred ten back.",
+     "hero": "a coin spins on the 50; 21 chips slide back to the winning side: TO THE WINNER: $210",
+     "typed": "TO THE WINNER: $210",
+     "gap_after": 0.2
+    },
+    {
+     "id": 8,
+     "text": "The house keeps $10, whichever side wins.",
+     "spoken": "The house keeps ten, whichever side wins.",
+     "hero": "the last chip slides up the field toward the house: THE HOUSE: $10, IF A WINS OR IF B WINS; = 4.5% OF THE $220",
+     "typed": "THE HOUSE: $10 · IF A WINS OR IF B WINS · = 4.5% OF THE $220 · LSR, 2026",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_twist",
+   "lines": [
+    {
+     "id": 9,
+     "text": "So you can win half your bets and still lose.",
+     "spoken": "So you can win half your bets and still lose.",
+     "hero": "50% WINS / STILL A LOSS painted in white and orange",
+     "typed": "50% WINS · STILL A LOSS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "100 bets, 50 wins: down $500.",
+     "spoken": "A hundred bets, fifty wins: down five hundred dollars.",
+     "hero": "a 10 x 10 grid of painted results fills (50 W, 50 L); 50 WINS +$5,000, 50 LOSSES −$5,500; −$500 lands on 'five'; BREAK-EVEN: 52.38% WINS",
+     "typed": "100 BETS OF $110 AT −110 · 50 WINS  +$5,000 · 50 LOSSES  −$5,500 · −$500 · AFTER 100 BETS · BREAK-EVEN: 52.38% WINS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "The more you bet, the closer you drift toward the house's edge.",
+     "spoken": "The more you bet, the closer you drift toward the house's edge.",
+     "hero": "a painted chart: 40 simulated bettors' results (1 to 10,000 bets) narrow onto the dashed yellow line −4.5% PER $ BET AT −110; THE EDGE WORKS ON VOLUME; the hold is an industry average; helpline",
+     "typed": "THE EDGE WORKS ON VOLUME · MORE BETS: · RESULTS NARROW · ONTO THE EDGE · −4.5% PER $ BET AT −110 · ILLUSTRATION: 40 SIMULATED BETTORS, 50/50 BETS AT −110 · THE 10.16% HOLD IS AN INDUSTRY AVERAGE, NOT A PER-BETTOR RULE · GAMBLING PROBLEM? CALL OR TEXT 1-800-MY-RESET (US, NCPG)",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "All told, the house kept...",
+     "spoken": "All told, the house kept...",
+     "hero": "the camera flies back up the whole field to the house's end zone: the frame-0 hook ($10.16): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$10.16 of every $100 bet, kept by US (commercial, state-regulated) sportsbooks in 2025: American Gaming Association: Commercial Gaming Revenue Tracker, CY 2025 (Feb 26, 2026): https://www.americangaming.org/wp-content/uploads/2026/03/CY-2025_CGRT.pdf ('Nationally, hold increased 98 basis points to 10.16% in 2025'). Check: $16.96B / $166.94B = 10.159% (asserted in facts.py). The lead's '$10.20' rounds 10.16% up and is not used. On screen: 1 YARD = $1, the house's band 10.16 yards long.",
+  "Americans legally bet about $167 billion on sports ($166.94 billion, 2025, +11.0%): American Gaming Association: Commercial Gaming Revenue Tracker, CY 2025 (Feb 26, 2026): https://www.americangaming.org/wp-content/uploads/2026/03/CY-2025_CGRT.pdf ('Americans legally wagered $166.94 billion on sports in 2025, up 11.0% from the previous year'); American Gaming Association: 'Commercial Gaming Revenue Hits $78.7 Billion in 2025' (press release) (Feb 26, 2026): https://www.americangaming.org/commercial-gaming-revenue-hits-78-7-billion-in-2025-driving-record-18-1-billion/ ('on a total handle of $166.94 billion'). The ESPN lead (Feb 2026) gives nothing to this machine; its headline matches.",
+  "They kept a record $16.96 billion: American Gaming Association: Commercial Gaming Revenue Tracker, CY 2025 (Feb 26, 2026): https://www.americangaming.org/wp-content/uploads/2026/03/CY-2025_CGRT.pdf ('Sports betting revenue rose 22.8% year-over-year to $16.96 billion'); American Gaming Association: 'Commercial Gaming Revenue Hits $78.7 Billion in 2025' (press release) (Feb 26, 2026): https://www.americangaming.org/commercial-gaming-revenue-hits-78-7-billion-in-2025-driving-record-18-1-billion/. Record: American Gaming Association: '2024 Commercial Gaming Revenue Reaches $71.9B' (press release) (Feb 19, 2025): https://www.americangaming.org/2024-commercial-gaming-revenue-reaches-71-9b-marking-fourth-straight-year-of-record-revenue/ (2024 $13.71 billion, '2023's record of 11.04 billion'); 16.96 > 13.71 > 11.04 (asserted). AGA's later State of the States 2026 (May 2026) gives $16.89 billion for commercial sportsbooks only (no tribal, no Florida); the film uses the tracker, as the leads do.",
+  "That cut, the hold, was 9.2% a year earlier: American Gaming Association: Commercial Gaming Revenue Tracker, CY 2025 (Feb 26, 2026): https://www.americangaming.org/wp-content/uploads/2026/03/CY-2025_CGRT.pdf ('hold increased 98 basis points to 10.16% in 2025') -> 2024 = 10.16 - 0.98 = 9.18% (asserted; spoken 'nine point two percent', on screen 9.18%). The Covers lead (AGA research VP, 10.2%) has no hold figure on its page; Legal Sports Report 263300 (14 May 2026) says 'roughly 10.2% in 2025, up from 9.2% in 2024' (agrees).",
+  "The trick is the price: on a typical spread you risk $110 to win $100: FOX Sports: 'What Is Vig in Sports Betting and How Does It Work' (updated Apr 27, 2026): https://www.foxsports.com/stories/betting/what-is-the-vig ('the standard -110 pricing on point spreads and totals'; 'you must risk $110 to win $100 on either side').",
+  "Two bettors, opposite sides: $220 in: Legal Sports Report (Brad Szalach): 'What Is Vig In Sports Betting?' (updated Dec 14, 2026): https://www.legalsportsreport.com/sports-betting/vigorish/ ('One bettor wagers $110 on Team A, and another wagers $110 on Team B'); 2 x $110 = $220 (asserted). Shown as 22 chips of $10.",
+  "The winner gets $210 back: $110 stake + $100 win = $210 (asserted); FOX Sports: 'What Is Vig in Sports Betting and How Does It Work' (updated Apr 27, 2026): https://www.foxsports.com/stories/betting/what-is-the-vig.",
+  "The house keeps $10, whichever side wins: Legal Sports Report (Brad Szalach): 'What Is Vig In Sports Betting?' (updated Dec 14, 2026): https://www.legalsportsreport.com/sports-betting/vigorish/ ('The sportsbook's cut, then, is $10'; the vig 'helps to make sure that the book makes money regardless of how a game goes'); $220 - $210 = $10 = 4.5% of $220 (asserted).",
+  "So you can win half your bets and still lose: follows from the -110 price (FOX Sports: 'What Is Vig in Sports Betting and How Does It Work' (updated Apr 27, 2026): https://www.foxsports.com/stories/betting/what-is-the-vig: 'you need to win approximately 52.38% of your bets just to break even'); 110 / 210 = 52.38% (asserted).",
+  "100 bets, 50 wins: down $500: 100 bets of $110 at -110; 50 wins x $100 = +$5,000; 50 losses x $110 = -$5,500; net -$500 (asserted) = -4.5% of the $11,000 staked. An arithmetic example, not a real bettor. BREAK-EVEN: 52.38% WINS (FOX Sports: 'What Is Vig in Sports Betting and How Does It Work' (updated Apr 27, 2026): https://www.foxsports.com/stories/betting/what-is-the-vig).",
+  "The more you bet, the closer you drift toward the house's edge: the law of large numbers on a negative-expectation bet: at -110 a 50/50 bettor's expected result is -4.5% of each dollar staked (-5 / 110). The chart is an ILLUSTRATION (labelled): 40 simulated bettors, seeded (facts.sim_paths), 1 to 10,000 bets. On screen: the 10.16% hold is an industry average, not a per-bettor rule (brief's fairness note). Help line: National Council on Problem Gambling: National Problem Gambling Helpline (read Dec 30, 2026): https://ncpgambling.org/help-treatment/national-helpline-1-800-522-4700/ ('Call. 1-800-MY-RESET').",
+  "All told, the house kept...: loops into line 1 ('Ten dollars and sixteen cents of every hundred bet'). No new figure."
+ ]
+}
