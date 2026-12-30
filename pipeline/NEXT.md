@@ -321,3 +321,5 @@
 
 - L036 1992 scam uploaded: hGK7MjwSd2o, private, publishAt 2027-01-27T18:00:00Z (Wed 27 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 182 sports_betting_10_percent in production. Longs now scheduled to Wed 27 Jan; next long slot Fri 29 Jan.
 - 30 Dec daily check + Wednesday analytics review (docs/analytics/2026-12-30.md): 357 views/7d, 59.2% watched, search up to 35%; next long L037 = retirement number / 4% rule (Fri 29 Jan), research started; Short 182 in production.
+
+- Short 182 uploaded: O2xkG9nhAJY, private, publishAt 2027-01-21T13:00:00Z (Thu 21 Jan 18:30 IST), processed, thumbnail set. Short 183 loss_recovery_math in production; L037 retirement research running.
