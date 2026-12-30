@@ -28,7 +28,8 @@ def visible_texts(film, res, t):
             s = it.text(it.value); size = it.size
         elif isinstance(it, kit.Txt):
             s = it.text; size = it._size(res)
-        elif hasattr(it, "texts_for_check") and t >= it.t_in + 0.6:
+        elif hasattr(it, "texts_for_check") and t >= it.t_in + 0.6 and not (
+                getattr(it, "type_out", None) is not None and t >= it.type_out + 0.5):    # (stage 4) its type faded
             for (s2, size2, font, (x, y)) in _tfc(it, res, t):
                 dx, dy = x - cx, y - cy
                 if abs(dx * k) < W / 2 and abs(dy * k) < H / 2:

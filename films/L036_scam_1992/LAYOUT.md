@@ -115,16 +115,16 @@ channels and buckets, one scale · 1E READY FORWARD: bays BANK A / BANK B, stron
   inkling' on a tag; 5E (84-86) COURT OUTCOMES ONLY: three dated plain rows (`F.COURT_ROWS`), no photo, no adjectives; 5F (87)
   a slow calendar vs a fast valve: NEXT: VI.
 
-**VI · WHAT CHANGED** (lines 88-107; roof 6, running LEFT; stage 4):
-- 6A (88-89) **OPEN QUESTION C ANSWERED**: unscrew stub C; SEBI ACT · 4 APR 1992 · IN FORCE FROM 30 JAN 1992; 19 DAYS BEFORE the
-  report on a day strip; 6B (90-95) VALVES fitted to 1E's bays: closed valve NO BANK-TO-BANK READY FORWARDS IN DATED SECURITIES
-  · FROM 22 JUN 1992 (RBI, following the committee); every deal through the RBI's ledger; PAY ONLY AFTER THE TRANSFER FORM;
-  BROKER ONLY BRINGS THE PARTIES TOGETHER; the ledger becomes a meter (computerised, Aug 1992); A CENTRAL DEPOSITORY (the
-  committee's recommendation, Apr 1993); 6C (96-99) IN THE YEARS AFTER (a painted heading; never "because of"): NSE screens
-  NOV 1994 · RBI DELIVERY VERSUS PAYMENT JUL 1995 (a coupled valve: the box and the water pass together) · CLEARING,
-  DEPOSITORIES, DEMAT 1996 · NO NEW CARRY-FORWARD POSITIONS 2 JUL 2001 (`F.CHANGES_AFTER`); a tag pointing to the share-buying
-  film; 6D (100-104) three lesson tags (`F.LESSONS`, re-word any that repeat 3+ spoken words); 6E (105-107) the limits
-  (`F.LIMITS`), F.NOT_ADVICE and F.PAST_RESULTS on screen.
+**VI · WHAT CHANGED** (lines 88-107; roof 6, running LEFT; stage 4: BUILT, see STATE.md "What chapter 6 contains"):
+6A (88-89) OPEN QUESTION C answered: stub C unscrewed, the SEBI Act's dates, the 19 days enlarged on a painted strip · 6B
+(90-95) NEW VALVES: 1E's bays with two pipes, valves fitted, the ready-forward pipe shut (22 Jun 1992), the RBI's ledger on
+the other pipe (SGL), the SGL FORM before the payment valve opens, 2A's BROKER box tied by dashed lines only, the ledger
+turned into a terminal (computerised), a dashed CENTRAL DEPOSITORY (recommended) · 6C (96-99) IN THE YEARS AFTER (painted
+after line 96 says it): NSE's screen, DvP as a coupled valve, a clearing hub, demat (certificates dissolving), a cap on the
+carry-forward branch, the tag to the share-buying film · 6D (100-104) THREE LESSONS with 2A's numbered discs · 6E (105-106)
+THE LIMITS: hindsight (1A's tube with its line after Apr 1992 hidden, then shown), risk reduced not removed (a narrowed
+flow) · 6F (107) PAST RESULTS ≠ FUTURE RETURNS (a channel dry ahead with a '?'), FOR EDUCATION ONLY · NOT FINANCIAL ADVICE,
+the arrow out LEFT. (Line 107 got its own station so no station of the far view is empty.)
 
 ## The turns (scene.py owns them; nothing to do for a chapter)
 
@@ -138,8 +138,10 @@ chapter's first key is at L(first) + 0.45 .. 0.55 on its station A; its last key
 ## The finale and the end screen (stage 4)
 
 Lines 108-109 ("956, to 4,467, and down again. And under the line, paper that promised securities nobody held.") are the
-finale (`chapters/finale.py`; a placeholder lifts off U6 now). Line 107's 3.6 s gap_after is the lift-off: the camera rises
+finale (`chapters/finale.py`, BUILT in stage 4: the turn onto U6, one lift-off, I-VI beside the roofs, 1A's tube glowing with
+956 / 4,467 labelled as closes above the world, a light along every gutter, 2B's receipts glinting, the closing rows under
+the world; the sound list `_sound` lives in it too). Line 107's 3.6 s gap_after is the lift-off: the camera rises
 off U6 to the whole roofscape (all six roofs, the stream in every gutter, 1A's tube glinting) and parks it with the world's
 centre at END_AT = (0.30, 0.39) of the frame, so the world spans about 6-54 % across and nothing enters the RIGHT 40 % (the
 dark lanes beyond the roofs) for the LAST 16 s (YouTube end screen: `meta.json` `end_screen`, from L(108) − 0.4 to the end;
-stage 1 set `tail` so the end screen is exactly the last 16.0 s). Keep the right 40 % empty: measure it on the render.
+stage 1 set `tail` so the end screen is exactly the last 16.0 s). Keep the right 40 % empty: measure it on the render (stage 4: measured empty, see STATE.md).

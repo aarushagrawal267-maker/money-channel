@@ -729,176 +729,176 @@
      "id": 88,
      "text": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
      "spoken": "First, the surprise: SEBI, the market regulator, already had its legal powers.",
-     "hero": "PLAN 6A: stub C uncapped: SEBI ACT · 4 APR 1992 · IN FORCE FROM 30 JAN 1992",
-     "typed": "",
+     "hero": "6A: OPEN QUESTION C: a new stub C unscrews on 'legal' (ringed; C · ANSWERED); the Act's dates on 'legal powers'",
+     "typed": "OPEN QUESTION C · SEBI'S POWERS · SEBI ACT, 1992 (NO. 15) · SEBI.GOV.IN · C · ANSWERED · IN FORCE BEFORE THE NEWS · DATED 4 APR 1992 · IN FORCE FROM 30 JAN 1992 · JAN – APR 1992 · 4 APR · 23 APR",
      "gap_after": 0.3
     },
     {
      "id": 89,
      "text": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
      "spoken": "Its Act is dated nineteen days before that newspaper report, and took effect from the thirtieth of January.",
-     "hero": "PLAN 6A: 19 DAYS BEFORE the 23 Apr 1992 report, on a day strip",
-     "typed": "",
+     "hero": "6A: the 19 days from the Act to the report, enlarged under a painted strip, fill on 'nineteen'; 30 JAN lights on 'thirtieth'",
+     "typed": "19 DAYS BEFORE THE 23 APR REPORT · 4 APR TO 23 APR 1992 · COMPUTED · 23 APR · THE REPORT · 30 JAN · IN FORCE",
      "gap_after": 0.5
     },
     {
      "id": 90,
      "text": "The first fixes came on the banking side.",
      "spoken": "The first fixes came on the banking side.",
-     "hero": "PLAN 6B: valves fitted to the bank pipes",
-     "typed": "",
+     "hero": "6B: 1E's bays BANK A / BANK B, two pipes between them; a valve is fitted on each on 'banking'",
+     "typed": "NEW VALVES · FROM JUN 1992 · BANK A · BANK B · RBI SUMMARY OF REPO INSTRUCTIONS · 6 AUG 1999",
      "gap_after": 0.3
     },
     {
      "id": 91,
      "text": "Within two months of the report, following the committee's first recommendations, the RBI barred ready forwards between banks in dated securities.",
      "spoken": "Within two months of the report, following the committee's first recommendations, the R B I barred ready forwards between banks in dated securities.",
-     "hero": "PLAN 6B: a valve closed: NO BANK-TO-BANK READY FORWARDS IN DATED SECURITIES · FROM 22 JUN 1992 · RBI",
-     "typed": "",
+     "hero": "6B: the upper valve turns shut on 'barred' and the bank-to-bank ready-forward route sinks to a ghost; the dated tag lands",
+     "typed": "NO BANK-TO-BANK READY FORWARDS · IN DATED GOVT SECURITIES · FROM 22 JUN 1992 · RBI · PER THE COMMITTEE'S ADVICE",
      "gap_after": 0.35
     },
     {
      "id": 92,
      "text": "Government-securities deals had to go through the RBI's own ledger.",
      "spoken": "Government securities deals had to go through the R B I's own ledger.",
-     "hero": "PLAN 6B: every deal through the RBI's SGL ledger",
-     "typed": "",
+     "hero": "6B: the RBI's ledger (5D's hand-kept book) lands on the lower pipe and the money runs into it on 'ledger'",
+     "typed": "EVERY G-SEC DEAL VIA SGL · SUBSIDIARY GENERAL LEDGER · RBI",
      "gap_after": 0.3
     },
     {
      "id": 93,
      "text": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
      "spoken": "A bank paid only after the transfer form arrived, and a broker could only bring the two sides together.",
-     "hero": "PLAN 6B: PAY ONLY AFTER THE TRANSFER FORM · BROKER ONLY BRINGS THE PARTIES TOGETHER",
-     "typed": "",
+     "hero": "6B: a generic SGL FORM slides from A to B on 'transfer'; only on 'arrived' does the lower valve open; a BROKER box tied to both banks by dashed lines only on 'broker'",
+     "typed": "SGL FORM · PAYMENT ONLY ON RECEIPT OF THE SGL FORM · BROKER · BROKER'S ROLE: BRINGING THE PARTIES TOGETHER",
      "gap_after": 0.35
     },
     {
      "id": 94,
      "text": "The RBI began computerising that ledger.",
      "spoken": "The R B I began computerising that ledger.",
-     "hero": "PLAN 6B: the ledger becomes a meter (computerised SGL, Bombay PDO, 1992)",
-     "typed": "",
+     "hero": "6B: the book turns into a small terminal on 'computerising'",
+     "typed": "SGL PROCESSING COMPUTERISED · RBI COMMITTEE · THIRD REPORT · AUG 1992",
      "gap_after": 0.3
     },
     {
      "id": 95,
      "text": "And the committee called for a central depository for all the securities banks dealt in.",
      "spoken": "And the committee called for a central depository for all the securities banks dealt in.",
-     "hero": "PLAN 6B: A CENTRAL DEPOSITORY (the committee's recommendation, 29 Apr 1993)",
-     "typed": "",
+     "hero": "6B: a dashed tank drawn on the roof with a dashed pipe from the banks on 'central' (a recommendation)",
+     "typed": "CENTRAL · DEPOSITORY · RECOMMENDED · RBI COMMITTEE · 29 APR 1993",
      "gap_after": 0.6
     },
     {
      "id": 96,
      "text": "In the years after, the new National Stock Exchange brought screen trading.",
      "spoken": "In the years after, the new National Stock Exchange brought screen trading.",
-     "hero": "PLAN 6C: IN THE YEARS AFTER: NSE SCREEN TRADING · NOV 1994",
-     "typed": "",
+     "hero": "6C: a terminal's screen lights on 'screen'; the station's label is painted once the line has said it",
+     "typed": "THE SOURCES DO NOT TIE THESE TO THE SCAM · NOV 1994 · NSE · SCREEN TRADING",
      "gap_after": 0.35
     },
     {
      "id": 97,
      "text": "The RBI's delivery-versus-payment system began moving securities and money together.",
      "spoken": "The R B I's delivery versus payment system began moving securities and money together.",
-     "hero": "PLAN 6C: DELIVERY VERSUS PAYMENT · JUL 1995: a coupled valve where box and water move together",
-     "typed": "",
+     "hero": "6C: DvP as a coupled valve: one wheel lifts both gates and a box of securities and the water pass together on 'payment'",
+     "typed": "IN THE YEARS AFTER · DvP · RBI, MUMBAI · JUL 1995 · SECURITIES FOR MONEY, AT ONCE",
      "gap_after": 0.35
     },
     {
      "id": 98,
      "text": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
      "spoken": "Then came a clearing corporation, depositories and demat shares, and an end to carry-forward trading.",
-     "hero": "PLAN 6C: CLEARING CORPORATION · DEPOSITORIES · DEMAT (1996) · NO NEW CARRY-FORWARD POSITIONS (2 JUL 2001)",
-     "typed": "",
+     "hero": "6C: a clearing hub fills on 'clearing', paper certificates dissolve into a depository tank on 'demat', a cap is screwed onto the carry-forward branch on 'end'",
+     "typed": "APR 1996 · CLEARING CORPORATION (NSCCL) · NOV 1996 · DEPOSITORY: NSDL · DEC 1996 · DEMAT TRADING BEGINS · 2 JUL 2001 · NO NEW CARRY-FORWARD POSITIONS",
      "gap_after": 0.5
     },
     {
      "id": 99,
      "text": "How buying a share works today is the subject of another film on this channel.",
      "spoken": "How buying a share works today is the subject of another film on this channel.",
-     "hero": "PLAN 6C: a tag pointing to the share-buying film (L034)",
-     "typed": "",
+     "hero": "6C: a tag points to the channel's share-buying film on 'another'",
+     "typed": "SEE ALSO · WHAT HAPPENS WHEN YOU BUY A SHARE IN INDIA?",
      "gap_after": 0.8
     },
     {
      "id": 100,
      "text": "So what can an ordinary person take from all this?",
      "spoken": "So what can an ordinary person take from all this?",
-     "hero": "PLAN 6D: three lesson tags laid out pale",
-     "typed": "",
+     "hero": "6D: three lessons laid out: 2A's numbered discs 1 2 3 pale, a bucket fed from two tanks, two receipts, a statement's place",
+     "typed": "THREE LESSONS · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · 1 · 2 · 3 · RECEIPT · CAS",
      "gap_after": 0.5
     },
     {
      "id": 101,
      "text": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
      "spoken": "One: a market rising on borrowed or diverted money can fall fast. Ask where the money comes from.",
-     "hero": "PLAN 6D: lesson 1 lit (ASK WHERE THE MONEY COMES FROM: re-word if it repeats the voice)",
-     "typed": "",
+     "hero": "6D: 1 lit on 'One'; the bucket fills on 'rising'; a blue trace runs back up the pipe to its two tanks on 'Ask'",
+     "typed": "TRACE THE MONEY · A BORROWED BOOM CAN REVERSE · BORROWED? · DIVERTED?",
      "gap_after": 0.4
     },
     {
      "id": 102,
      "text": "Two: paper is only as good as what stands behind it.",
      "spoken": "Two: paper is only as good as what stands behind it.",
-     "hero": "PLAN 6D: lesson 2 lit",
-     "typed": "",
+     "hero": "6D: 2 lit on 'Two'; the receipts slide aside on 'behind': a steel box under one, nothing under the other",
+     "typed": "CHECK THE BACKING · BACKED · NOTHING BEHIND",
      "gap_after": 0.3
     },
     {
      "id": 103,
      "text": "Settlement, custody and records matter more than tips.",
      "spoken": "Settlement, custody and records matter more than tips.",
-     "hero": "PLAN 6D: lesson 2's sub lit",
-     "typed": "",
+     "hero": "6D: lesson 2's second line on 'records'",
+     "typed": "RECORDS > TIPS",
      "gap_after": 0.4
     },
     {
      "id": 104,
      "text": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
      "spoken": "Three: check that what you own is really held in your name. Your depository's statement shows it.",
-     "hero": "PLAN 6D: lesson 3 lit (CAS)",
-     "typed": "",
+     "hero": "6D: 3 lit on 'Three'; a generic depository statement lands, its NAME row ringed on 'name'",
+     "typed": "CHECK YOUR CAS · STATEMENT (CAS) · NAME: · HOLDINGS: · AS OF: · ILLUSTRATION · IT LISTS WHAT YOU HOLD",
      "gap_after": 0.5
     },
     {
      "id": 105,
      "text": "And honestly: hindsight makes it look obvious.",
      "spoken": "And honestly: hindsight makes it look obvious.",
-     "hero": "PLAN 6E: limits: hindsight",
-     "typed": "",
+     "hero": "6E: 1A's tube again with its line after Apr 1992 hidden; the rest shows on 'hindsight'",
+     "typed": "THE LIMITS · SEEN IN APR 1992: TO HERE · JAN 1991 · APR 1992 · JUL 1993 · MONTHLY AVERAGES · RBI HANDBOOK OF STATISTICS 2005 · HINDSIGHT · THE REST: KNOWN ONLY LATER",
      "gap_after": 0.3
     },
     {
      "id": 106,
      "text": "The reforms reduced the risk. They did not remove it.",
      "spoken": "The reforms reduced the risk. They did not remove it.",
-     "hero": "PLAN 6E: reforms reduce risk",
-     "typed": "",
+     "hero": "6E: a valve narrows a flow on 'reduced' but the water keeps running, ringed on 'remove'",
+     "typed": "RISK REDUCED, · NOT REMOVED",
      "gap_after": 0.3
     },
     {
      "id": 107,
      "text": "And past results do not predict future returns.",
      "spoken": "And past results do not predict future returns.",
-     "hero": "PLAN 6E: PAST RESULTS DO NOT PREDICT FUTURE RETURNS · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE",
-     "typed": "",
+     "hero": "6F: a channel with water to its middle and dry ahead with a '?'; the no-advice rows; the arrow out LEFT",
+     "typed": "PAST RESULTS ≠ FUTURE RETURNS · SO FAR · AHEAD: NOT KNOWN · ? · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · ALL ₹ FIGURES NOMINAL",
      "gap_after": 3.6
     },
     {
      "id": 108,
      "text": "956, to 4,467, and down again.",
      "spoken": "Nine hundred fifty-six, to four thousand four hundred sixty-seven, and down again.",
-     "hero": "PLAN finale: the lift-off to the whole world; 1A's tube glints",
-     "typed": "",
+     "hero": "finale: after the turn onto U6 and the lift-off to the whole roofscape (I-VI beside the roofs), 1A's tube lights water-blue again: up on 'sixty-seven', down on 'down'",
+     "typed": "956 · 4,467 · SENSEX CLOSES · 25 JAN 1991 · 22 APR 1992 · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · ALL ₹ FIGURES NOMINAL",
      "gap_after": 0.4
     },
     {
      "id": 109,
      "text": "And under the line, paper that promised securities nobody held.",
      "spoken": "And under the line, paper that promised securities nobody held.",
-     "hero": "PLAN finale: the whole roofscape, the stream in every gutter",
-     "typed": "",
+     "hero": "finale: a bright pulse runs along the stream in every gutter; 2B's receipts glint once on 'nobody'; the right 40 % stays dark (end screen)",
+     "typed": "FOR EDUCATION ONLY · NOT FINANCIAL ADVICE · ALL ₹ FIGURES NOMINAL",
      "gap_after": 1.0
     }
    ]

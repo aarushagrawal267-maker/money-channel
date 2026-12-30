@@ -1,10 +1,9 @@
 # L036_scam_1992: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (30 Dec 2026 UTC): stage 1 (facts, script, the voice (FROZEN), metadata, photos, the look and layout,
-the scaffold, chapter 1), stage 2 (chapters II-III, lines 28-55) and stage 3 (chapters IV-V, lines 56-87: built, probed,
-checked, 720p drafts) are done. Chapter 6 and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed (the owner's job). NEXT: stage 4 (chapter VI, the finale, continuity, sound, the full
-render, thumbnail, pipeline files): read "For stage 4, from stage 3" below.
+STATE: FINISHED (stage 4, 30 Dec 2026 UTC): chapters I-VI and the finale built, sound and score mixed, the full 1080p render
+reviewed, thumbnail chosen, upload files written (`tools/film_spec.py`). Nothing is uploaded, scheduled, committed or pushed
+(the owner's job: listen once, commit, upload / schedule Wed 27 Jan 2027, 23:30 IST = 2027-01-27T18:00:00Z). See "Done (stage
+4)" below.
 
 Long cinematic film, 1920x1080, **7:57.6 (477.577 s)**, 109 lines, **1,471 spoken words** (by `split()` of `spoken`), 6 takes (=
 the 6 chapters; lines 108-109, the finale, are inside take 6). **"1992 Scam Explained: How ₹3,500 Crore Slipped Out of
@@ -85,6 +84,257 @@ day, steel buckets, a strongbox, valves for VI); manila tags on string for label
 the concrete; typed RECREATION pages (Courier Prime). ONE accent **WATER BLUE**. The unit **ONE BUCKET = ₹100 CRORE**. Type:
 Anek Latin Condensed (cond / fig), Allerta Stencil (sten), Courier Prime (mono). New for the channel (no roof, concrete,
 water-as-money, buckets or gutter courier before; L029's pump-room control wall with glass tanks is a different world).
+
+## Done (stage 4, 30 Dec 2026): chapter 6, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; it holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `make_score.py`, `make_sfx.py`,
+`mix_final.py`, `burn_captions_end.py`, `render_final.py` (new; L035's methods, this film's sounds, score and settings),
+`sfx_cues.json` / `sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score
+stem), `audio/mix.m4a` (all derived; rebuilt by the commands below), `facts.py` (a **STAGE-4 BLOCK** above the "later stages"
+line: the first 1,250 lines are byte-identical to stage 3's; a copy in `tools/long_film/L036/facts/stage4_block.py`; no name
+bound twice), `items.py` (a "stage-4" section listed in its docstring: `type_fade`, `TurnValve`, `Terminal`, `SlideSlip`,
+`CoupledValve`, `DematTank`, `EndCap`, `TracePath`, `LiftSlip`, `NarrowFlow`, `Halo`, `TubeGlow`, `PathGlint`; and ONE change
+above it: `draw_text` multiplies its alpha by a module factor that is exactly 1.0 except inside the finale's type fade, so
+every earlier frame draws as before (pixel-checked)), `script.json` (hero / typed of lines 88-109 by `heroes36_s4.py`; id /
+text / spoken / gap_after of all 109 lines asserted unchanged), `beats.md` (0 warnings), `photos.json` (R6 added; P01's
+note now says USED in 3C; both photos used, none removed), `credits.md` (rewritten from the film), `meta.json` (`thumb_t` 2.0
+and the thumbnail note only), `LAYOUT.md` (VI and the finale as built), this file. **The voice files are unchanged** (md5 of
+`audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json` equal to `voice_hash.txt`). scene.py and chapters 1-5
+untouched. Chapter 6 and the finale were built in a scratch copy (`scratchpad/L036/s4/dev/L036_scam_1992`; audio / assets /
+fonts symlinked, chapters 1-5 symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · WHAT CHANGED, lines 88-107; roof 6, travelled LEFT; all six stations used)
+The module's docstring has every detail. Every figure / date lands on its word; tags arrive on their words.
+- **6A (88-89) OPEN QUESTION C · SEBI'S POWERS**: a new stub C (r 195) unscrews on "legal" and is ringed; the tag C ·
+  ANSWERED / IN FORCE BEFORE THE NEWS (as stub B in 2C); SEBI ACT, 1992 (NO. 15) / DATED 4 APR 1992 (blue) / IN FORCE FROM 30
+  JAN 1992 on "legal"; a painted strip JAN – APR 1992 with posts at 4 APR and 23 APR; 30 JAN · IN FORCE lights (ring, ping) on
+  "thirtieth"; under it the 19 days enlarged (leaders from the two posts) as 19 cells that fill on "nineteen": 19 DAYS
+  BEFORE THE 23 APR REPORT / 4 APR TO 23 APR 1992 · COMPUTED / 23 APR · THE REPORT. Source SEBI ACT, 1992 (NO. 15) ·
+  SEBI.GOV.IN.
+- **6B (90-95) NEW VALVES · FROM JUN 1992** (1E's bays BANK A with its box, BANK B with its cash): two pipes between the bays;
+  on "banking" a valve is fitted on each (drops in); on "barred" the upper valve turns shut and the bank-to-bank route sinks
+  to a dashed ghost: NO BANK-TO-BANK READY FORWARDS / IN DATED GOVT SECURITIES / FROM 22 JUN 1992 · RBI / PER THE COMMITTEE'S
+  ADVICE; on "ledger" 5D's hand-kept book lands on the lower pipe and the water runs into it (EVERY G-SEC DEAL VIA SGL /
+  SUBSIDIARY GENERAL LEDGER · RBI); on "transfer" a generic SGL FORM slides from A to B along the bays' tops, and only on
+  "arrived" does the lower valve open and the water run on to A (PAYMENT ONLY ON RECEIPT OF THE SGL FORM); on "broker" 2A's
+  painted BROKER box is drawn above the pipes, tied to both banks by dashed lines only (BROKER'S ROLE: BRINGING THE PARTIES
+  TOGETHER); on "computerising" the book turns into a small terminal whose screen rows light (SGL PROCESSING COMPUTERISED / RBI
+  COMMITTEE · THIRD REPORT · AUG 1992); on "central" a dashed tank CENTRAL DEPOSITORY is drawn with a dashed pipe from the
+  banks (RECOMMENDED / RBI COMMITTEE · 29 APR 1993). Source RBI SUMMARY OF REPO INSTRUCTIONS · 6 AUG 1999. The camera frames the
+  upper half for 90-91 and moves down as the rows land (92-95).
+- **6C (96-99) IN THE YEARS AFTER** (the label painted at E(96) + 0.05, after the voice says it; THE SOURCES DO NOT TIE THESE TO
+  THE SCAM from arrival): a terminal's screen lights on "screen" (NOV 1994 · NSE · SCREEN TRADING); DvP as a coupled valve:
+  one wheel lifts two gates and a box of securities (right -> left) and the water (left -> right) pass at the same moment on
+  "payment" (DvP lit on "delivery" / RBI, MUMBAI · JUL 1995 / SECURITIES FOR MONEY, AT ONCE); a clearing hub fills on
+  "clearing" (APR 1996 · CLEARING CORPORATION (NSCCL)), NOV 1996 · DEPOSITORY: NSDL on "depositories", paper certificates drop
+  into a depository tank and dissolve on "demat" (DEC 1996 · DEMAT TRADING BEGINS), a cap is screwed onto the carry-forward
+  branch on "end" (2 JUL 2001 · NO NEW CARRY-FORWARD POSITIONS); a tag SEE ALSO / WHAT HAPPENS WHEN YOU BUY A SHARE IN INDIA?
+  (L034's title) on "another".
+- **6D (100-104) THREE LESSONS** (2A's numbered discs 1 2 3, pale from arrival, lit on "One" / "Two" / "Three"; FOR EDUCATION
+  ONLY · NOT FINANCIAL ADVICE top right): 1 a bucket fills from a pipe fed by two tanks (BORROWED? on "borrowed", DIVERTED? on
+  "diverted"); a dashed blue trace runs back up the pipe to both tanks on "Ask": TRACE THE MONEY / A BORROWED BOOM CAN REVERSE;
+  2 two generic receipts slide aside on "behind": a steel box under one (BACKED), nothing under the other (NOTHING BEHIND):
+  CHECK THE BACKING / RECORDS > TIPS on "records"; 3 a dashed place CAS '?' from arrival; a generic depository statement
+  (STATEMENT (CAS) · NAME: · HOLDINGS: · AS OF: · ILLUSTRATION: labels only) lands on "Three", its NAME row ringed on "name",
+  pinged on "depository's": CHECK YOUR CAS / IT LISTS WHAT YOU HOLD.
+- **6E (105-106) THE LIMITS**: 1A's tube again (RBI monthly averages, Jan 1991 - Jul 1993) with its line after Apr 1992 hidden
+  under the roof (SEEN IN APR 1992: TO HERE, a dashed post); the rest shows on "hindsight" (HINDSIGHT, THE REST: KNOWN ONLY
+  LATER); a valve narrows a flow on "reduced" but the water keeps running (RISK REDUCED,), ringed on "remove" (NOT REMOVED).
+- **6F (107)**: PAST RESULTS ≠ FUTURE RETURNS (on "past"); a channel with water to its middle (SO FAR) and dry ahead (AHEAD: NOT
+  KNOWN) where a '?' is painted on "future"; FOR EDUCATION ONLY · NOT FINANCIAL ADVICE and ALL ₹ FIGURES NOMINAL from arrival;
+  the blue arrow out LEFT at E(107) − 0.6; Veil 0.30; last key E(107) − 0.15. (The brief had 105-107 on 6E: line 107 got its
+  own station so no station of the far view is empty and the turn onto U6 is a 5,400-px move like every other turn.)
+- `PAYOFF_OVERRIDE[6]` (U6): STOP VI · WHAT CHANGED / BANK-TO-BANK READY FORWARDS BARRED · JUN 1992 / RISK REDUCED, NOT REMOVED.
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(107) + 0.1 (the payoff painted), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63); THE STREAM
+  runs on from 6F's dock to the far end of roof 6's gutter (`ctx.extra_keys`), so every gutter carries water.
+- The lift-off 459.48 -> 461.53 (= L(108) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  roofscape at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across). Every station's small type fades from t_go + 0.25 (Txt /
+  Num get a t_out; every other item's own type through `items.type_fade`; U6's payoff stays to t_go + 0.7); the six chapter
+  veils lift at t_go (the roofs read evenly); I .. VI painted small (22 px caps) in the dark left of the roofs.
+- Line 108: 1A's tube glows water-blue (`TubeGlow`): from Jan 1991 on "fifty-six", up to the Apr 1992 peak on "sixty-seven",
+  down to Mar 1993 on "down" (as far as 1A's water ran), then a soft rest glow; above the world, small: **956** and **4,467**
+  (blue, 26 px caps; thin leaders to the committee's closes on the tube) and SENSEX CLOSES · 25 JAN 1991 · 22 APR 1992 (21 px).
+- Line 109: a bright pulse runs along THE STREAM in every gutter and down every downpipe from "under" to "held" (`PathGlint`,
+  which reads `ctx.stream` when drawn: scene.py builds the stream after the finale); 2B's receipt slips glint once on "nobody"
+  (`Halo`).
+- From L(108) + 0.1 the closing rows under the world: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE (28 px caps) and ALL ₹ FIGURES
+  NOMINAL (22 px) at 6.2 % across, 68 % / 71.6 % down (not words of line 109). Everything left of 54 % (asserted). End
+  captions centred under the world at 30 % and kept left of 58 % (`burn_captions_end.py`).
+- **End screen measured** (`endcheck35.py`, the right 40 %, full height, every 0.5 s from 461.577 s on `out/final.mp4`): only the
+  dark beyond the roofs: the largest local edge 7.1 luminance levels (grain; type gives 100+), mean luminance 10.6.
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_turns.jpg`, `out/review_captions.jpg`): the
+  three open questions are answered the same way (a new stub unscrewed and ringed: A by 1D's channels, B in 2C, C in 6A, each
+  with its ANSWERED tag); 1E's bays return in 2A, 2B and 6B; 2A's painted BROKER box and numbered discs return in 6B and 6D;
+  5D's hand-kept ledger returns in 6B and becomes a terminal; 1A's tube returns in 3B, 4E, 6E and glows in the finale; 1A's
+  TOI date returns in 4D and 6A; the stream runs gutter to gutter through all six turns and to the end of roof 6. Every
+  U payoff and J numeral reads (the 5 -> 6 turn and J6 -> 6A included). Nothing in chapters 1-5 needed a change.
+- `camcmp36.py`: camera, focus and the stream front identical for frames 10,500-11,309 with the placeholder chapter 6 and the
+  real one; `pixcmp36.py`: frames 300, 9,000, 11,000, 11,300 pixel-identical (max difference 0) with and without stage 4.
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class and adds placed cues; `make_sfx.py` synthesises the
+  rooftop world and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **228 cues** after the word guard (51
+  turned down, 7 left out): room 48 (a quiet city roof at dusk: very far traffic, under 1 kHz; 12 s segments every 10 s, from
+  the end of line 1), air 46 (camera glides, the lift-off), pour 23 (buckets, tanks, the cistern), tag 19 (manila tags, very
+  soft), trickle 14 (pipes and channels filling), pen 10 (a page's first highlight, the ledger), tap 10 (joints, stubs, pipes
+  laid), brush 8 (J numerals, brackets, the hatched bay), clunk 8 (strongboxes, valves fitted), tick 7, stamp 6 (the U payoffs),
+  gurgle 5 (the stream down the downpipe at every turn), valve 5 (6B's two valves, 5F's wheel, DvP, 6E), drip 2 and capon 1
+  (6C), capoff 2 (stubs B and C), relay 2 (the terminals), crow 1 (a far crow in the turn after chapter I). **Lines 84-86 (from
+  the whip into 5E to the whip out, 354.9-372.8 s): no effect at all**, only the room tone at 60 %; **lines 66-71**: sparse and
+  soft (gains × 0.6, at most one hit every 1.5 s: three tags, one pour, two airs). No sting, no "crime" sound. The first line
+  (the hook) is the voice alone: the room fades in as it ends and the score enters after it (with a bed under it Whisper heard
+  "Sensex" as "Send 6" in some windows).
+- Score (`make_score.py`, made in code): **a sober clarinet-like tone (additive odd partials, a slow 0.45 s attack, a breath,
+  a late vibrato) over a gentle walking pulse of muted plucked bass in E minor at 72 bpm (Em - Cmaj7 - Am7 - B), a high sparse
+  vibraphone-like ping (low-passed) only on the six payoffs and the resolve**; I bass on 1 and 3, II walking, III a slight lift
+  (G - D - Em - C, a second clarinet a third below), IV thinning, V near-still; VI a steady, hopeful turn to G major (G - D -
+  Em - C); turns: an open fifth on B (into VI on D); the finale: the pulse stops at the lift-off, a rising clarinet phrase on a
+  D pedal, Em under "956, to 4,467", C under "and down again", D under the start of line 109, **G major on "nobody" (468.36 s)**,
+  held, 4 dB lower after the voice, faded with the picture. **Calm and level under 66-71** (a held low clarinet and one bass
+  note every two bars, the pre-duck held, `mix_final.py`'s steady sidechain key: the score's 2-s windows within 3.3 dB, −46.3
+  to −43.0 dB); **under 84-86 a very soft held drone only, 6 dB lower still and level** (−55.5 dB rms, no new attack but the
+  drone's slow re-entries). Low-passed at 3 kHz (energy above 4 kHz 2e-8 of the total); 8 dB pre-duck, −20 dB above 650 Hz
+  under every word, soft words −12 dB, no note in the 0.45 s before a line. The ducked score stem measures **−35.4 LUFS** under
+  the −15 LUFS mix. Not L025-L035's instruments, keys or tempi.
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76, the steady duck key over lines 66-71
+  and 84-86; `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07
+  --music-eq-dip 4`) -> **−15.0 LUFS integrated, true peak −2.0 dBTP, LRA 2.5, flat factor 0** (no clipping). Per word
+  (`word_mask35.py`, voice vs score + effects, 1-4 kHz): **1 of 1,470 words under 8 dB** (line 19's "to", 70 ms, 6.1 dB; heard
+  right), 23 under 10 dB. `tools/noise_scan.py out/final_captions.mp4`: **0 / 1910**. The ending: −22 dB rms under the G major
+  chord after the voice, −30 dB at 476 s, −46 dB in the last half second: clean.
+- Whisper medium.en (beam 5) on the final mix, line by line (`mix_check35.py`; `scratchpad/L036/s4/mix_check2.json`):
+  **mean 0.950** (the first mix 0.950 too); every line under 0.97 hears the same in the bare voice (stage 1's list: number
+  formats; "IOU" / "RBI" / "IIM" / "CB I" as tokens; 36 "Jana Kirman"; 46 "senseiks"; 45, 52, 59 "core" / "Quarry" for crore;
+  58 "Januarys"; 88 "CB" for SEBI; 94 "computerizing"; 98 now heard right, "demat"), except 22, where the MIX is the better one:
+  it hears "lent" right while the bare voice is heard "lint" (the score is lower only because of "ReadyForwards" written as
+  one token). Line 1 (the hook) hears "SENSEX" in the standard window after the opening fix (0.94: number formats). Lines 22,
+  36, 46, 98 sound as stage 1 accepted them. No word masked.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 32 chunks of ~452 frames, a fixed cut at frame 11,309 (376.97 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 16. **Chapters 1-5 (25 chunks, 0-376.97 s) rendered first, while chapter 6 was built**
+  (2,479 s on 3 workers); then chapter 6 and the finale (7 chunks, 752 s); joined losslessly and muxed with `audio/mix.m4a` ->
+  **`out/final.mp4`: 14,327 frames, 477.57 s (7:57.6), 1920x1080, 30 fps, 2.06 GB**. **3,231 s (54 min) of rendering.** The
+  chunks were deleted once `out/final.mp4` existed (disk; `out/final_chunks.json` keeps the plan; `render_final.py` re-renders
+  missing chunks, but needs all 32 to join again). After the opening's sound fix the new mix was muxed into both finals (video
+  copied, not re-encoded).
+- Reviewed on the render: `out/review_sheet24.jpg` (24 frames 8.0 ... 475.6 s), `out/review_stations.jpg` (1A, 1E, 2B, 2C, 2D, 3B,
+  3C, 4B, 4C, 4E, 4F, 5A, 5B, 5D, 5E (sober: the name once, in the header), 6A-6F), `out/review_turns.jpg` (every U payoff and J
+  numeral, U6, the lift-off, the end screen at 461.6 / 465.6 / 469.2 / 477.0 s), `out/review_captions.jpg` (the burned
+  captions, incl. the end screen's, centred under the world). Found and fixed: (1) a caption split a range ("... BADLA PAID 35"
+  / "TO 40%."): `burn_captions_end.py` now keeps a number with a following "to" (captions burned after the fix); (2) Whisper
+  heard line 1's "Sensex" as "Send 6" in the first mix: the opening is now the voice alone (score and room enter after line 1),
+  the mix rebuilt and re-muxed. Nothing visual needed a re-render (the dev probes had already fixed: 6B's lower half empty during
+  90-91 (camera framed higher), the RF tag's subs and the SGL FORM under 20 px caps, 6D's statement column empty before line
+  104 (a dashed CAS place from arrival), 6D's pans cutting the frame edge (no pans), the CAS form's footer over its last field,
+  6C's note at the edge, a source line under the 74 % line, 6B's labels overlapping).
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the world
+  at 30 % and kept left of 58 %; a figure never split from its unit or the rest of its range; a chunk wider than 88 % split)
+  -> **`out/final_captions.mp4`** (1.63 GB); `out/captions.srt` (216 cues; names and figures as script.json's text: Sensex,
+  Janakiraman, RBI, SEBI, SBI, NSE, BSE, IIM Ahmedabad, National Housing Bank, Maruti Udyog, CBI, SGL, demat, badla, ₹3,000 to
+  ₹4,000 crore, ₹3,23,363 crore, ₹3,542.79 crore: "crore" everywhere, whatever Whisper hears).
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L036/s4/thumb/cmp540.png`, `cmp_crop540.png`): (a) the hook frame on 1A (2.0, 4.8, 10.4,
+  13.3 s), (b) 2C's "kind of paper money" page and receipts loop (150.9, 157.5 s), (c) a 1.19x tighter crop of (a).
+  **Chosen: (a) at `thumb_t` 2.0 s**: WHERE DID THE MONEY COME FROM?, the Sensex tube full to the Apr 1992 peak, 956 and 4,467 on
+  the committee's dated tags and × 4.67 IN 453 DAYS are the biggest things in the frame: a clear subject and an honest promise;
+  everything has been on screen since frame 0 (no '?'), no ping ring (4.8 s has one at 956), no motion, the Times of India card
+  not yet there (no newspaper), no person. (b) is unreadable at phone size; (c) reads a little bigger but `tools/film_thumb.py`
+  takes a long film's frame as is (time only).
+- `python3 tools/film_spec.py films/L036_scam_1992` -> `pipeline/specs/L036_scam_1992.json`, `output/L036_scam_1992.mp4` (re-encoded
+  crf 21 from the captioned master: 1.10 GB, 477.57 s, 1920x1080, 14,327 frames), `output/L036_scam_1992_thumb.png` (1440 x 810,
+  1.89 MB < 2 MB: film_thumb.py shrank it; looked at), `output/L036_scam_1992_chapters.txt`: **18 chapters, the first at 0:00,
+  the shortest 16 s** (stage 1's titles, plain and neutral, no name; the court chapter is "The courts"): 0:00 956 to 4,467 in
+  15 months, then the fall · 0:24 Three open questions · 0:44 1991: where bank deposits had to sit · 1:06 Two markets, one
+  scale · 1:26 Ready forwards: a pawnbroker's loan · 1:51 How the loan changed shape · 2:09 The bank receipt: a kind of paper
+  money · 2:39 Small bank, big receipts · 3:00 The boom: market value x3.56 · 3:32 What the committee traced · 3:55 April
+  1992: Rs 649 crore short · 4:22 Musical chairs · 4:38 The fall, on an honest scale · 5:10 What the inquiries found · 5:39 Why
+  nobody caught it · 5:55 The courts · 6:18 What changed afterwards · 7:09 What an ordinary investor can take from it.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-27T18:00:00Z")` builds it (the 18 chapters, the 2 photo credits with their licence links, the AI line,
+  the subscribe line, 4 hashtags; `measure_desc36.py`, `scratchpad/L036/s4/description_final.txt`): **3,531 bytes** (under the
+  4,700 asked; meta.json's description unchanged); the localized ones 3,941-4,447 bytes (hi the longest). It keeps the sources
+  with their dates, "problem exposure" and what it is not, the computed-figures note, "All ₹ figures are nominal", the
+  past-results line and "For education only. Not financial advice."; its first line names no person. The research files are
+  untouched.
+- Disk: the 720p drafts `out/draft_ch0*.mp4`, the render chunks and the caption burner's parts were deleted; `out/` keeps
+  `final.mp4` (2.06 GB), `final_captions.mp4` (1.63 GB), `captions.srt`, the contact sheets and the review sheets.
+
+### Unsure (stage 4)
+- **Judged without playback**: the effects and the score by measurement only (levels per section, the voice band per word,
+  Whisper on the mix). Whether the clarinet-like tone reads as a soft clarinet / bowed glass rather than an organ, the muted bass
+  as a plucked string, and the room tone (far traffic) as a quiet roof rather than rumble, is the owner's ear (`make_score.py`'s
+  mix line `C * 0.80 + B * 0.62 + V * 0.42`; `finale._sound` room gain 0.022). The score follows the brief's own example closely
+  (E minor, 72 bpm, clarinet-like tone, muted plucked bass, a vibraphone-like ping, G major in VI).
+- **6F**: the brief put lines 105-107 on 6E; line 107 got its own station (6F) so the far view has no empty station and the
+  turn onto U6 is the usual 5,400 px. 6F holds about 2.2 s.
+- **6C's label** IN THE YEARS AFTER repeats line 96's first four words, so (rule 5) it is painted at E(96) + 0.05, after the voice
+  says them; during line 96 the station shows THE SOURCES DO NOT TIE THESE TO THE SCAM instead.
+- **Rule-5 re-wordings** (the brief's examples repeated the voice): "following the committee's first recommendations" -> PER
+  THE COMMITTEE'S ADVICE (the RBI's words are "following the initial recommendations of the Janakiraman Committee"); "in dated
+  securities" -> IN DATED GOVT SECURITIES; "delivery-versus-payment" -> DvP; "a central depository" -> CENTRAL DEPOSITORY;
+  "paper = what stands behind it" -> CHECK THE BACKING; "your name, your statement" -> CHECK YOUR CAS / IT LISTS WHAT YOU HOLD.
+- **6E's hidden line** (SEEN IN APR 1992: TO HERE) is a picture of hindsight: in April 1992 the month's own average was not yet
+  complete; the post sits at the Apr 1992 point.
+- **6B** shows the June 1992 rules as one picture (two banks, two pipes); the SGL form goes from the seller (A, the bank with the
+  securities, as in 1E) to the buyer (B) before B's money moves, as the RBI's instruction reads. The terminal and the NSE
+  screen are displays of light dashes, not data.
+- **The far view** is small by design (the end screen keeps the world in 6-54 %): the roofs read as I-VI, the glowing tube, the
+  lit gutters and the glint; the stations' drawings are specks.
+- **Line 1** (the hook): medium.en hears "Sensex" as "Censics / Sun Six" in some windows of the mix while the audio in that
+  window equals the voice alone through the same chain to −41 dB (decoder chance, as stage 1 found for line 46); the caption
+  reads "Sensex".
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_score.py`, `make_sfx.py`, `mix_final.py`, `burn_captions_end.py`,
+  `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`, `out/final_chunks.json`,
+  `out/review_*.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/captions.srt`.
+- `items.py`: `type_fade`, `TurnValve`, `Terminal`, `SlideSlip`, `CoupledValve`, `DematTank`, `EndCap`, `TracePath`, `LiftSlip`,
+  `NarrowFlow`, `Halo`, `TubeGlow`, `PathGlint`; `draw_text`'s factor (1.0 outside the finale's fade).
+- `facts.py` STAGE-4 BLOCK (asserted against the research docstring, STORY, TIMELINE and CHANGES): `S6_HEAD_A`, `S6_C_TAG`,
+  `S6_ACT_S`, `S6_ACT_D`, `S6_ACT_FORCE`, `S6_DAYS`, `S6_DAYS_S`, `S6_DAYS_SUB`, `S6_STRIP_M`, `S6_MARK_FORCE`, `S6_MARK_ACT`,
+  `S6_MARK_TOI`, `S6_SRC_A`; `S6_HEAD_B`, `S6_RF_PIPE`, `S6_RF_TAG`, `S6_SHUT`, `S6_SGL`, `S6_FORM`, `S6_PAY`, `S6_BROKER`,
+  `S6_BROKER_BOX`, `S6_COMP`, `S6_DEPO`, `S6_SRC_B`; `S6_HEAD_C`, `S6_NOT_TIED`, `S6_NSE`, `S6_DVP`, `S6_CLEAR`, `S6_DEMAT`,
+  `S6_CF`, `S6_FILM`; `S6_HEAD_D`, `S6_LESSONS`, `S6_SRC_Q`, `S6_BACKED`, `S6_CAS_FORM`; `S6_HEAD_E`, `S6_HIND`, `S6_RISK`,
+  `S6_PAST`, `S6_SOFAR`, `S6_NOT_ADVICE`; `PAYOFF_OVERRIDE[6]`; `END_FIGS`, `END_FIG_SUB`, `END_ROWS`, `END_NUMERALS`.
+- Helpers (in `scratchpad/L036/tools/` and `tools/long_film/L036/`, README updated): `heroes36_s4.py`, `still36.py`, `measure_desc36.py`,
+  `camcmp36.py`, `pixcmp36.py`, `checks_lib.py` (skips type faded by `type_fade`), `facts/stage4_block.py`,
+  `items/stage4_items.py`; from L035 (already there): `endcheck35.py`, `mix_check35.py`, `word_mask35.py`, `measure_desc35.py`,
+  `cuekinds35.py`, `vsheet35.py`, `line_retest35.py`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L036_scam_1992; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (+ the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 32 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
+
+### Checked (stage 4; final code, final timing)
+- `checks36.py films/L036_scam_1992 375 478 0.1`: **0 findings** (the 5 -> 6 turn, chapter 6, the turn onto U6, the lift-off, the
+  end screen). `rule436.py films/L036_scam_1992 1 109`: only the accepted exceptions (line 4's card name; the RECREATION pages of
+  lines 26-27, 37-38, 63-64, 73; line 34's attributed IIMA quote); nothing from chapter 6 or the finale. `make_beats.py`: **0
+  warnings**. `python3 films/L036_scam_1992/facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`.
+- `out/contact_ch06.jpg` (31 stills) and `out/contact_ch07.jpg` (the finale, 10 stills) from the final code; 1080p stills of 6A-6C
+  and the far view (`scratchpad/L036/s4/st/`).
 
 ## Done (stage 1, 29 Dec 2026)
 
@@ -670,8 +920,8 @@ water-as-money, buckets or gutter courier before; L029's pump-room control wall 
 | 3 III The boom | `chapters/ch03.py` | 45-55 | 180.30 | 233.05 | 52.7 s | 169 | roof 3 (y 9,600), right | BUILT (stage 2) |
 | 4 IV The break | `chapters/ch04.py` | 56-72 | 235.85 | 307.86 | 72.0 s | 239 | roof 4 (y 14,400), left | BUILT (stage 3) |
 | 5 V What was found | `chapters/ch05.py` | 73-87 | 310.66 | 375.26 | 64.6 s | 221 | roof 5 (y 19,200), right | BUILT (stage 3) |
-| 6 VI What changed | `chapters/ch06.py` | 88-107 | 378.06 | 458.38 | 80.3 s | 261 | roof 6 (y 24,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 108-109 | 461.98 | 469.48 | 7.5 s + 8.09 s tail (end 477.58) | 22 | U6, then the lift-off to the whole roofscape | placeholder (stage 4) |
+| 6 VI What changed | `chapters/ch06.py` | 88-107 | 378.06 | 458.38 | 80.3 s | 261 | roof 6 (y 24,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 108-109 | 461.98 | 469.48 | 7.5 s + 8.09 s tail (end 477.58) | 22 | U6, then the lift-off to the whole roofscape | BUILT (stage 4) |
 
 Total 477.577 s (7:57.6), 1471 spoken words, 109 lines; end screen 461.577-477.577
 lines 1-27: 339 words, 108.3 s
@@ -818,7 +1068,8 @@ re-run once a later block exists), `make_meta36.py` (meta.json + the description
 copies from L035: `strips.py`, `still35.py`, `frames.py`, `line_retest35.py`, `merge_vc.py`, `word_mask35.py`,
 `landcheck35.py`, `times35.py`. **Stage 2 added** `heroes36_s2.py` (hero / typed of lines 28-55; asserts the voice fields of
 all 109 lines; then run make_beats.py). **Stage 3 added** `heroes36_s3.py` (hero / typed of lines 56-87; same asserts; then
-run make_beats.py) and `facts/stage3_block.py` (a copy of facts.py's STAGE-3 BLOCK). Stage 4: put yours there too and list them here.
+run make_beats.py) and `facts/stage3_block.py` (a copy of facts.py's STAGE-3 BLOCK). **Stage 4 added** `heroes36_s4.py`, `still36.py`, `camcmp36.py`, `pixcmp36.py`, `checks_lib.py` (updated: type faded by
+`items.type_fade` is skipped), `facts/stage4_block.py`, `items/stage4_items.py` (see "Done (stage 4)", "Added in stage 4").
 
 ## Known quirks and traps
 
@@ -833,6 +1084,16 @@ run make_beats.py) and `facts/stage3_block.py` (a copy of facts.py's STAGE-3 BLO
   in the film folder while a render runs (work in a scratch copy).
 - Wikimedia answered 429 to the one request made on 29 Dec 2026 (the RBI building photo): one try, no loops.
 - make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year.
+- (stage 4) Frames before a cut are unchanged by later chapters only if no camera key's tangent can feel them (Fritsch-Carlson):
+  `render_final.py` cuts at the 5 -> 6 turn's mid-point; prove it with `camcmp36.py` / `pixcmp36.py` before reusing chunks.
+- (stage 4) `items.type_fade(it, t)` fades the type an item draws itself (the finale's lift-off); `checks36.py` / `rule436.py`
+  skip it after its fade. `items.PathGlint` takes the film's ctx and reads `ctx.stream` when drawn (the stream is built after
+  the finale).
+- (stage 4) A worker of `render_final.py` reloads the film per chunk: edit film files only between chunks (write a temp file
+  and rename it), or in the scratch copy (`scratchpad/L036/s4/dev/L036_scam_1992`, scene.py / items.py / facts.py copied, the
+  rest symlinked; probe it with `L036_PROJECT=<dir> python3 films/L036_scam_1992/probe_ch.py N`).
+- (stage 4) The first line of the film is the voice alone (score and room enter after it): with a bed under it medium.en
+  heard "Sensex" as "Send 6" in the mix.
 
 ## Remaining checklist
 
@@ -854,10 +1115,10 @@ run make_beats.py) and `facts/stage3_block.py` (a copy of facts.py's STAGE-3 BLO
       plain cards, no sound); P02 in 4E; hero / typed of 56-87 (make_beats 0 warnings); the 3->4, 4->5, 5->6 turns probed;
       contact sheets, strips, 720p drafts with frames; checks36 0 findings (0-380 s); rule436 clean but for accepted exceptions;
       R4 / R5 in photos.json and credits.md; facts.py STAGE-3 BLOCK (all asserts pass).
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 88-107: OPEN QUESTION C answered (6A); the June 1992 valves; "in the years after";
-      lessons and limits; F.NOT_ADVICE and F.PAST_RESULTS on screen), the finale (`chapters/finale.py`, lines 108-109, the right
-      40 % empty from 461.577 s), continuity, sound (the items' cues + a rooftop room tone and running water), the mix, Whisper
-      on the mix (listen to 22, 36, 46, 98), the full 1080p render with captions and its review, the thumbnail (`thumb_t`),
-      `credits.md`, the pipeline files.
-- [ ] The owner: listen once, commit, upload / schedule (Wed 27 Jan 2027, 23:30 IST = 2027-01-27T18:00:00Z); add THE ROOFTOPS to
-      `pipeline/briefs/looks_used.txt`.
+- [x] Stage 4: chapter VI (`ch06.py`, lines 88-107: OPEN QUESTION C answered (6A); the June 1992 valves; IN THE YEARS AFTER;
+      three lessons and the limits; NOT_ADVICE and PAST RESULTS ≠ FUTURE RETURNS on screen) and the finale (`chapters/finale.py`,
+      lines 108-109, the right 40 % measured empty from 461.577 s); continuity; effects and a code-made score; the mix (−15.0
+      LUFS, −2.0 dBTP); Whisper medium.en on the mix; the full 1080p render with captions, reviewed; the thumbnail (`thumb_t`
+      2.0); `credits.md`; the pipeline files (`tools/film_spec.py`). See "Done (stage 4)".
+- [ ] The owner: listen once (the effects and the score are judged by measurement only), commit, upload / schedule (Wed 27 Jan
+      2027, 23:30 IST = 2027-01-27T18:00:00Z); add THE ROOFTOPS to `pipeline/briefs/looks_used.txt`.

@@ -31,3 +31,20 @@ Stage 1 (29 Dec 2026):
 Stage 2 (29-30 Dec 2026, chapters II-III):
   heroes36_s2.py       hero / typed of lines 28-55 (what ch02 / ch03 build); asserts id / text / spoken / gap_after of all 109
                        lines against script_voiced.json; then run make_beats.py
+
+Stage 3 (30 Dec 2026, chapters IV-V):
+  heroes36_s3.py       hero / typed of lines 56-87; facts/stage3_block.py (a copy of facts.py's STAGE-3 BLOCK)
+
+Stage 4 (30 Dec 2026, chapter VI, the finale, sound, render, upload files):
+  heroes36_s4.py       hero / typed of lines 88-109 (what ch06 / finale build); same asserts; then run make_beats.py
+  still36.py           1080p stills of a project at given times (optionally a crop)
+  camcmp36.py          camera / focus / stream front of two builds compared frame by frame before a cut (render_final.py)
+  pixcmp36.py          two builds pixel-compared at given frames (1920x1080)
+  measure_desc36.py    the description as pipeline/upload.py builds it (L035's, this film's output path)
+  checks_lib.py        (updated) visible_texts skips an item whose type faded (type_fade, the finale's lift-off)
+  facts/stage4_block.py, items/stage4_items.py   copies of facts.py's STAGE-4 BLOCK and items.py's stage-4 section
+  From L035 (already here): camcmp35.py, endcheck35.py (the end screen's right 40 %), mix_check35.py (Whisper medium.en on
+  the final mix), word_mask35.py (per-word masking), measure_desc35.py (the description as upload.py builds it),
+  cuekinds35.py (the items' own cue kinds), vsheet35.py (frames from a video on a sheet).
+  The film's own stage-4 scripts live in the film folder: render_final.py, make_score.py, make_sfx.py, mix_final.py,
+  burn_captions_end.py (and chapters/finale.py's _sound builds the cue list).
