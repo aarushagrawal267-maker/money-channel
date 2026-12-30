@@ -15,7 +15,7 @@
   },
   {
    "id": "P02",
-   "what": "Dalal Street, Mumbai: a pavement and old stone office buildings (Flickr 'Dalal Street' by Niyantha, CC BY 2.0; a LATER photo, not 1992). Two pedestrians are visible small and far off on the left pavement: the crop below (left 0.36) keeps them OUT (no person shown). PLANNED for chapter IV (the break, line 66-67) or III, labelled DALAL STREET, MUMBAI · A LATER PHOTO (NOT 1992) / PHOTO: NIYANTHA · CC BY 2.0.",
+   "what": "Dalal Street, Mumbai: a pavement and old stone office buildings (Flickr 'Dalal Street' by Niyantha, CC BY 2.0; a LATER photo, not 1992). Pedestrians are visible small and far off on the left pavement and near the far building entrance: the crop below (left 0.55, top 0.30, bottom 0.80; stage 3) keeps every one of them OUT (no person shown). USED in 4E (stage 3: the fall, lines 66-67), labelled DALAL STREET, MUMBAI · A LATER PHOTO (NOT 1992) / PHOTO: NIYANTHA · CC BY 2.0.",
    "kind": "photo",
    "file": "P02_dalal_street_mumbai.jpg",
    "asset": "dalal_street_mumbai",
@@ -25,10 +25,10 @@
    "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
    "license_ok": true,
    "crop": [
-    0.36,
-    0.0,
+    0.55,
+    0.3,
     1.0,
-    1.0
+    0.8
    ]
   }
  ],
@@ -52,6 +52,16 @@
    "id": "R3",
    "what": "Chapter III's objects: fields of steel buckets (one bucket = Rs 100 crore: about 908 for BSE market value end-Mar 1991 and about 3,234 for end-Mar 1992, on one scale; RBI Handbook 2004) that fill and glint; chapter I's clear tube again on painted axes along RBI's monthly averages of the Sensex with three manila tags (Jan 1992 2,074; Mar 1992 3,487; Apr 1992 4,131); a typed RECREATION page quoting only an EXCERPT of the committee's words '... over Rs.433 crores has been used for the purchase of shares, debentures, Units of Mutual Funds ...' (final report, 29 Apr 1993), six square tanks for brokers' accounts at six banks (unnamed) draining into one pipe and 4.33 buckets; two open channels whose WIDTH is SBI's monthly securities deals (about Rs 1,000 crore in Apr 1991 vs about Rs 8,700 crore in Mar 1992, first report 31 May 1992) and a round tank whose 35.6% wedge slides out (Rs 17,300 of Rs 48,562 crore through one broker, unnamed; final report); a GENERIC steel strongbox stencilled SBI (plain type, no logo) with a manila tag INVESTMENT STATEMENT? / THE RBI ASKS SBI · 2 APR 1992 (no invented document text). P01 (the BSE tower, a later photo) is pinned in 3C with its credit.",
    "where": "3A-3F (lines 45-55)"
+  },
+  {
+   "id": "R4",
+   "what": "Chapter IV's objects: a painted month strip JAN-APR 1992 with a blue arrow (the RBI's enquiries since January 1992, first report 31 May 1992), a pin and a manila tag 2 APR 1992 / THE REQUEST TO SBI; a GENERIC steel strongbox stencilled SBI (plain type, no logo) and three dashed statement slots JAN / FEB / MAR 1992 of which only January's receives a sheet (grey rows, no words); two painted bays SBI and NHB (plain type, as the committee named them): 6.49 dashed bucket slots in SBI's bay (Rs 649 crore short), 6.23 buckets poured back (Rs 622.72 crore, 13-24 Apr 1992), 4.90 of them ringed and a pipe drawn on from NHB's bay with seven small numbered GENERIC cheque slips (no bank, amount or signature: ILLUSTRATION), NHB's 4.90 buckets draining (the committee's finding, final report 29 Apr 1993); a typed RECREATION page quoting only the committee's words '... like a game of musical chairs, this 'hole' in the overall investment portfolio of banks was transferred from bank to bank and was detected only when the music stopped.' (an excerpt, final report 29 Apr 1993) beside a ring of six unnamed tanks on a pipe loop (EACH TANK = A BANK · NO REAL BANK) with one empty tank hopping round and stopping; painted day cells 23-30 APR 1992 with the dated plain card A TIMES OF INDIA REPORT · 23 APR 1992 · A SHORTFALL AT SBI (no headline, masthead or text of the report) and a tag RBI COMMITTEE SET UP · 30 APR 1992; chapter I's clear tube again on painted axes along RBI's monthly averages of the Sensex (Apr 1992 4,131 -> Jul 1993 2,190, about -47%) with a drop arrow; a field of about 3,234 buckets (BSE market value, end-Mar 1992) beside a framed cluster of 35.43 buckets (the committee's problem exposure, Jul 1992) on one scale (about 1%, computed); manila tags with IIM Ahmedabad's 1992 view, attributed ('tainted' in quotes as their word; the ordinance dated 6 Jun 1992); a painted line ORDINARY INVESTORS: NOT AT FAULT. P02 (Dalal Street, a later photo, cropped so no person shows) is pinned in 4E with its credit.",
+   "where": "4A-4F (lines 56-72)"
+  },
+  {
+   "id": "R5",
+   "what": "Chapter V's objects: a typed RECREATION page quoting only the committee's words 'There has been a systematic diversion of funds from the banking system to the individual accounts of certain brokers ...' (an excerpt, first report 31 May 1992) beside a tank of bank money whose branch pipe runs into three small tanks (BROKERS' ACCOUNTS, unnamed); a painted ledger of the second report's three parts (Rs 1,967.84 + 1,470.12 + 104.83 = Rs 3,542.79 crore problem exposure, Jul 1992; the two small banks and the bank subsidiary unnamed) and the final report's gross Rs 4,024.45 crore (29 Apr 1993) as a dated note; 35.43 buckets sliding out of a bay THE BANKS and a GENERIC strongbox sliding in and opening EMPTY; the words A PROFIT and THE FALL IN PRICES struck through; a painted time axis 1991-1992 with the window of offences covered by the Special Court Act (1 Apr 1991 - 6 Jun 1992) as a channel and the Act's date (18 Aug 1992) marked; 32 generic manila case files (no case named); an open ledger book written by a pen (ink strokes as texture, no words: the RBI's Public Debt Office ledger, 'manually maintained' in the committee's words); a hatched NO PARKING bay painted on the roof (the committee's parking image, labelled as such, final report 29 Apr 1993) with a bucket of water parked in it and a GENERIC FINE slip (ILLUSTRATION); a manila tag 'NO INKLING' (the committee's words about the RBI); three plain dated cards of court outcomes only (SEP 1999 Special Court, Bombay: convicted, about Rs 39 crore, Maruti Udyog funds; 31 DEC 2001 died, appeal pending; 14 JAN 2003 Supreme Court, 2-1: conviction confirmed; as recorded in the Supreme Court's judgment of 14 Jan 2003) on a timeline strip 1999-2003, ink and grey only, no photo, silhouette or portrait; a desk calendar (1992, 1999, 2003) and a valve wheel on a pipe (slow and fast).",
+   "where": "5A-5F (lines 73-87)"
   }
  ]
 }

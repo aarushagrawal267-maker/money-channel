@@ -1,9 +1,10 @@
 # L036_scam_1992: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (29-30 Dec 2026 UTC): stage 1 (facts, script, the voice (FROZEN), metadata, photos, the look and layout,
-the scaffold, chapter 1) and stage 2 (chapters II-III, lines 28-55: built, probed, checked, 720p drafts) are done. Chapters
-4-6 and the finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or
-pushed (the owner's job). NEXT: stage 3 (chapters IV-V, lines 56-87): read "For stage 3 (and 4), from stage 2" below.
+STATE: STAGE 3 DONE (30 Dec 2026 UTC): stage 1 (facts, script, the voice (FROZEN), metadata, photos, the look and layout,
+the scaffold, chapter 1), stage 2 (chapters II-III, lines 28-55) and stage 3 (chapters IV-V, lines 56-87: built, probed,
+checked, 720p drafts) are done. Chapter 6 and the finale are placeholders (the film builds and probes end to end). Nothing is
+uploaded, scheduled, committed or pushed (the owner's job). NEXT: stage 4 (chapter VI, the finale, continuity, sound, the full
+render, thumbnail, pipeline files): read "For stage 4, from stage 3" below.
 
 Long cinematic film, 1920x1080, **7:57.6 (477.577 s)**, 109 lines, **1,471 spoken words** (by `split()` of `spoken`), 6 takes (=
 the 6 chapters; lines 108-109, the finale, are inside take 6). **"1992 Scam Explained: How ₹3,500 Crore Slipped Out of
@@ -437,6 +438,186 @@ water-as-money, buckets or gutter courier before; L029's pump-room control wall 
 - **3D**: the page EXCERPT stops before the committee's clause about ₹408 crore used "to fund losses of banks" (not in the voice).
 - 2F is mostly a channel (a 2-s hand-off) and 3F holds about 1.9 s before the turn.
 
+## Done (stage 3, 30 Dec 2026): chapters IV-V
+
+- `chapters/ch04.py` (roof 4, y 14,400, travelled LEFT: 4A..4F at x = 27,000 ... 0) and `chapters/ch05.py` (roof 5, y 19,200,
+  RIGHT: 5A..5F at x = 0 ... 27,000); each module's docstring lists its stations and the CARE rules it applies. All six
+  stations of each roof are used; each is laid out on arrival (bays, dashed slots, pale rims, dashed card places, "?" figures)
+  and things light on their words; tags ARRIVE on their word; every station calls `ctx.hop`; 4F ends with the arrow out LEFT,
+  5F RIGHT, and a `Veil` 0.30 at E + 0.1. First keys L(56) + 0.5 / L(73) + 0.5; last keys E(72) − 0.15 / E(87) − 0.15.
+  **Line 62 moved from 4C to 4B** (the hole visibly moves from SBI's bay to NHB's in the same picture); 4C is lines 63-64.
+- **Camera moves that reveal**: **4F** arrives pushed in (zoom 2.0) on a framed cluster of 35.43 buckets beside 3C's field and
+  pulls back on "rupees" (287.45 -> 288.35) so ≈ 1% lands on "one" with the whole field in view; 4B and 5D shift the light /
+  frame from one side to the other as the story moves; 5E rests (identical keys).
+- `facts.py` **STAGE-3 BLOCK** at the end (above the "later stages" line; everything above it byte-identical to stage 2's,
+  backup `scratchpad/L036/s3/facts_stage2_backup.py`; a copy of the block in `tools/long_film/L036/facts/stage3_block.py`):
+  `_f2()`, 4A `S4_HEAD_A`, `S4_ENQ_S`, `S4_ASK_S`, `S4_ONLY_S`, `S4_MONTHS`, `S4_MONTH_STRIP`, `S4_SRC_A`; 4B `S4_SHORT_B` 6.49 /
+  `S4_REPAID_B` 6.23 / `S4_NHB_B` 4.90, `S4_SHORT_S`, `S4_REPAID_S` ≈ ₹623 CRORE PAID BACK, `S4_REPAID_SUB`, `S4_NHB_S`,
+  `S4_CHEQUES` 7, `S4_NHB_SUB`, `S4_HEAD_B`; 4C `S4_CHAIRS_QUOTE` (MUSICAL_CHAIRS verbatim), `S4_CHAIRS_TAG`, `S4_CHAIRS_NOTE`,
+  `S4_CAUGHT_S`; 4D `S4_DAYS`, `S4_WEEK_S` 7 DAYS, `S4_COMMITTEE_S`, `S4_TOI` (1A's card); 4E `S4_FALL_S` ≈ −47%, `S4_FALL_SUB`,
+  `S4_AVG_JUL93_S` 2,190, `S4_AVG_TAGS`; 4F `S4_EXPO_B` 35.43, `S4_EXPO_B_S`, `S4_EXPO_GT_S` > ₹3,500 CRORE, `S4_PCT_NOTE`,
+  `S4_EXPO_LAB`, `S4_MCAP_LAB`, `S4_PCT_LAB`, `S4_IIMA_TAG`, `S4_TAINTED_S` / `S4_TAINTED_SUB`, `S4_KIND_S`, `NEXT_V`; 5A
+  `S5_DIV_QUOTE` (DIVERSION verbatim), `S5_DIV_FOOT`, `S5_DIV_LABS`; 5B `S5_PARTS` (JC2_PARTS), `S5_EXPO_LAB`, `S5_GROSS_NOTE`,
+  `S5_BAY`, `S5_OUT_S` / `S5_BACK_S`, `S5_NOT_HEAD` / `S5_NOT`, `S5_USD_S` / `S5_USD_SUB`; 5C `S5_ACT_HEAD`, `S5_ACT_D`,
+  `S5_ACT_FORCE`, `S5_WINDOW`, `S5_WIN_M`, `S5_CASES` 32, `S5_CASES_LAB`, `S5_CASES_SRC`; 5D `S5_HEAD_D`, `S5_LEDGER_HEAD`,
+  `S5_MANUAL`, `S5_PARKING_WORDS` (asserted verbatim in the research docstring), `S5_NOPARK`, `S5_IMAGE_LAB`, `S5_FINE`,
+  `S5_INKLING` / `S5_INKLING_SUB`; 5E `S5_COURT_HEAD`, `S5_COURT_CARDS` (asserted against F.COURT_ROWS), `S5_COURT_DATES`,
+  `S5_COURT_YEARS`, `S5_COURT_SRC`; 5F `S5_SLOW` / `S5_FAST`, `S5_CAL_YEARS`, `S5_SLOW_NOTE`, `S5_FAST_NOTE`, `NEXT_VI`;
+  **`PAYOFF_OVERRIDE` {4, 5}** (IV: STOP IV · THE BREAK / ₹649 CRORE SHORT AT SBI · APR 1992 / SENSEX MONTHLY AVG ≈ −47%; V: STOP V
+  · WHAT WAS FOUND / PROBLEM EXPOSURE ₹3,542.79 CRORE · JUL 1992 / THE PLUMBING CHANGED FASTER). `python3 facts.py`: every
+  assert passes.
+- `items.py`: the stage-3 items at the end, listed in its docstring ("Added in stage 3"): `SlotBuckets`, `SlipTrain`,
+  `ChairsRing`, `PaperSlot`, `EmptyBox`, `HandLedger`, `HatchBay`, `TicketSlip`, `CourtCard`, `FileGrid`, `FlipCalendar`,
+  `ValveWheel` (stage 1-2 items untouched: chapters 1-3 render as before). `script.json`: hero / typed of 56-87
+  (`heroes36_s3.py`; the voice fields of all 109 lines asserted unchanged); `make_beats.py`: 0 warnings. `photos.json`: R4, R5;
+  **P02's crop changed** to [0.55, 0.30, 1.0, 0.80] (stage 1's crop still showed a small pedestrian near the far entrance; no
+  person now) and `assets/prep/photos/` re-made (`prep_assets.prep_photos` only; P01 unchanged). `credits.md`: P02 used in 4E,
+  R4, R5.
+
+### What chapter 4 contains (`chapters/ch04.py`)
+
+- **A (56-58) SBI'S BOOKS · APRIL 1992**: a painted month strip JAN 1992 · FEB · MAR · APR; the blue arrow RBI ENQUIRIES SINCE JAN
+  1992 draws along it on "January"; a pin at 2 APR and the tag 2 APR 1992 / THE REQUEST TO SBI on "second"; 3F's strongbox SBI
+  and three dashed statement slots (JAN / FEB / MAR 1992, "?"): only the JAN sheet is laid in on "January's" (ringed; ONLY
+  JANUARY'S STATEMENT). Source RBI COMMITTEE · FIRST REPORT · 31 MAY 1992.
+- **B (59-62) SBI'S HOLE · APRIL 1992**: bays SBI and NHB (plain stencils; NHB lights on "National"); 6.49 dashed bucket slots in
+  SBI's bay, ₹649 CRORE SHORT on "six"; 6.23 buckets pour in on "six hundred twenty-three" (≈ ₹623 CRORE PAID BACK · ₹622.72 CRORE ·
+  13–24 APR 1992; 0.26 stays dashed); on "four hundred ninety" 4.90 of them are ringed and ₹489.75 CRORE lands; on "traced" a
+  pipe draws on from NHB's bay and seven small numbered generic cheque slips ride it (TRACED TO SEVEN NHB CHEQUES); NATIONAL HOUSING
+  BANK (NHB) is painted under its bay at E(61) + 0.1 (after the voice says the name: rule 5); on "opening" NHB's 4.90 buckets
+  drain (pinged): the hole has moved. Source RBI COMMITTEE · FINAL REPORT · 29 APR 1993.
+- **C (63-64) MUSICAL CHAIRS · THE COMMITTEE'S IMAGE**: its sentence on a RECREATION page (an excerpt, 29 Apr 1993; highlighted on
+  "musical", "moved", "detected"); a ring of six unnamed tanks on a pipe loop (EACH TANK = A BANK · NO REAL BANK), one empty: the
+  hole hops round faster and faster from "musical" and stops on "stopped" on the bottom tank (ringed, CAUGHT HERE).
+- **D (65) APRIL 1992**: day cells 23-30; cell 23 and the plain dated card A TIMES OF INDIA REPORT / 23 APR 1992 / A SHORTFALL AT
+  SBI (1A's card) on "April"; on "week" the cells fill to 30 with the bracket 7 DAYS; RBI COMMITTEE SET UP / 30 APR 1992 / THE
+  JANAKIRAMAN COMMITTEE on "later".
+- **E (66-67) THE SENSEX, MONTHLY AVERAGES** (RBI Handbook 2005): 1A's tube (x labels JAN 1991 · APR 1992 · JUL 1993) full to the
+  peak (4,131 · APR 1992 · MONTHLY AVG, static: a callback); from "fell" the water runs on down the tube and reaches Jul 1993 on
+  "forty-seven" (2,190 · JUL 1993); a dashed line carries the peak's level across and a drop arrow falls to Jul 1993; ≈ −47% /
+  SENSEX MONTHLY AVERAGE / APR 1992 TO JUL 1993 · RBI; **P02** pinned top right (A LATER PHOTO (NOT 1992) · DALAL STREET, MUMBAI ·
+  PHOTO: NIYANTHA · CC BY 2.0).
+- **F (68-72) ONE SCALE · ONE BUCKET = ₹100 CRORE**: pushed in on a blue-framed cluster of 35.43 buckets (> ₹3,500 CRORE on "three"
+  · PROBLEM EXPOSURE · JUL 1992 · ≈ 35 BUCKETS) beside 3C's field of ≈ 3,234 (the same pitch 16), pulled back on "rupees"; ≈ 1% on
+  "one" (OF BSE MARKET VALUE, END-MAR 1992 · ₹3,542.79 ÷ ₹3,23,363 CRORE · COMPUTED); BSE MARKET VALUE · END-MAR 1992 · ≈ 3,234
+  BUCKETS lit on "market"; THEIR VIEW / IIM AHMEDABAD WORKING PAPER / 1 SEP 1992 on "Ahmedabad", the cluster ringed on "alone";
+  “TAINTED” SHARES / PANIC, IN THEIR VIEW / ORDINANCE OF 6 JUN 1992 on "tainted"; ORDINARY INVESTORS: NOT AT FAULT on "done";
+  NEXT: V · WHAT WAS FOUND and the arrow out LEFT. Then the turn (U4), J5.
+
+### What chapter 5 contains (`chapters/ch05.py`)
+
+- **A (73)** the first report's sentence (`F.DIVERSION`) on a RECREATION page (RECREATION · EXCERPT · FIRST REPORT · 31 MAY 1992),
+  highlighted line by line on the spoken words; a tank BANK MONEY with a pipe running on; on "diversion" a branch draws on down
+  into three small tanks (BROKERS' ACCOUNTS, unnamed) that fill on "accounts" (DIVERTED).
+- **B (74-77) THE COMMITTEE'S COUNT**: the three parts' labels from arrival (NO SECURITIES, SGL FORMS OR BRs HELD · AGAINST PAPER OF
+  TWO SMALL BANKS · A SHORTFALL AT ONE BANK SUBSIDIARY), their figures ₹1,967.84 / ₹1,470.12 / ₹104.83 from "total", the sum
+  ₹3,542.79 CRORE on "three" (PROBLEM EXPOSURE · JUL 1992 · RBI COMMITTEE · SECOND REPORT · GROSS, FINAL REPORT · 29 APR 1993:
+  ₹4,024.45 CRORE); 35.43 buckets fill in THE BANKS' bay, slide out on "paid" (PAID OUT), a generic strongbox slides in and opens
+  EMPTY on "real" (IN RETURN: EMPTY); IT IS NOT: A PROFIT and THE FALL IN PRICES struck through on "profit" and "drop"; ≈ $1.2
+  BILLION on "one" (AT ₹28.56 PER $ · JUL 1992 AVERAGE · FRED · COMPUTED · DUAL-RATE YEAR).
+- **C (78-79) SPECIAL COURT ACT, 1992 (ACT 27)**: a time axis 1991-1992; DATED 18 AUG 1992 / IN FORCE FROM 6 JUN 1992 marked on
+  "ninety-two"; the window OFFENCES COVERED: 1 APR 1991 – 6 JUN 1992 fills as a channel on "offences"; 32 generic case files turn
+  manila and 32 lands on "thirty-two" (CBI CASES UNDER THE ACT · SOURCE: SUPREME COURT OF INDIA · 14 JAN 2003). No case named.
+- **D (80-83) THE FINAL REPORT · 29 APR 1993**: THE LEDGER · RBI PUBLIC DEBT OFFICE, an open ledger book written by a pen from
+  "ledger" (ink strokes, no words; “MANUALLY MAINTAINED” · THE COMMITTEE'S WORDS on "hand"); a plain painted bay from arrival,
+  hatched NO PARKING on "parking" (THE COMMITTEE'S IMAGE · 29 APR 1993); a bucket of water slides into it on "park", a generic
+  FINE slip drops on it on "fine"; “NO INKLING” / THE RBI, IN THE COMMITTEE'S WORDS / FINAL REPORT · 29 APR 1993 on "no inkling".
+- **E (84-86) COURT OUTCOMES ONLY**: header THE COURTS · HARSHAD MEHTA (the name's only appearance on screen: plain CMUTE type,
+  static from the station's arrival); three plain cards (ink and grey on paper, no colour, no tag, no stamp) over faint dashed
+  outlines, printed by a plain fade: SEP 1999 / SPECIAL COURT, BOMBAY: CONVICTED / ≈ ₹39 CRORE · MARUTI UDYOG FUNDS on
+  "nineteen"; 31 DEC 2001 / DIED, APPEAL PENDING on "thirty-first"; 14 JAN 2003 / SUPREME COURT, 2–1: / CONVICTION CONFIRMED on
+  "January"; a timeline strip 1999-2003 to scale with a thin leader from each card to its date; AS RECORDED IN THE SUPREME
+  COURT'S JUDGMENT · 14 JAN 2003. The camera rests (identical keys); NO item in 5E makes a sound (CourtCard sfx False; no Ping).
+- **F (87)** a desk calendar turns slowly 1992 -> 1999 -> 2003 from "slowly" (SLOW · THE COURTS · 1992 TO 2003) beside a valve
+  wheel that spins fast on a pipe whose water speeds up on "faster" (FAST · THE PLUMBING · FROM JUN 1992); NEXT: VI · WHAT CHANGED
+  and the arrow out RIGHT. Then the turn (U5), J6 (chapter 6 is still the placeholder).
+
+### Checked (stage 3; final code, final timing)
+
+- `out/contact_ch04.jpg` (35 stills) and `out/contact_ch05.jpg` (31): a still per line + extras at every landing, fill, drain,
+  hop and move; `out/strips_ch04.jpg` (3F -> U3 -> J4 -> 4A, every move 4A -> 4F, the 4F pull-back, 4F -> U4 -> J5 -> 5A) and
+  `out/strips_ch05.jpg` (every move 5A -> 5F, 5F -> U5 -> J6 -> 6A): no empty frame (props between stations; the turns show
+  the plates, the lane, the downpipe and the stream); 1080p sheets of every station and every institution / RECREATION / 5E
+  frame (`scratchpad/L036/s3/s4a.jpg`, `s4b.jpg`, `s5a.jpg`, `s5b.jpg`, `fix1.jpg`, `fix2.jpg`); crops at every figure that
+  lands (`scratchpad/L036/s3/lands.jpg`: "?" until the word, then the figure; never an in-between value); the 720p drafts with
+  the voice **`out/draft_ch04.mp4`** (233.0-310.6 s, 231 s on 3 workers) and **`out/draft_ch05.mp4`** (307.8-378.6 s, 226 s), with
+  frames pulled from them (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`). Every W() checked against words.json.
+- `checks36.py films/L036_scam_1992 0 380 0.1`: **0 findings**. `rule436.py films/L036_scam_1992 1 87`: only the accepted
+  exceptions (stages 1-2's, plus the RECREATION pages of lines 63-64 (musical chairs) and 73 (the diversion)). `make_beats.py`:
+  0 warnings. `facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`.
+- Fixed after the passes: 4A's lower right stood empty for 5 s (row re-laid: the request tag hangs under the strip, the slots
+  centred); 4B's ₹489.75 placeholder hung over an empty middle for 9 s (now "?" only 0.35 s before its word), a dashed ring at NHB
+  cluttered the drained slots (removed), its source touched the 5 % edge (moved in); 4C's hole started and ended on the same
+  tank (11 hops); 4D's committee string crossed the tag's title (now to the tag's top edge), the cells filled after the tag
+  (faster fill); 4F's cluster read as a grey speck (push-in 1.75 -> 2.0, a blue frame round it), its ring touched ≈ 35 BUCKETS,
+  the IIMA tags' last rows touched their edge (taller tags); 5B's ledger column was empty for 1.4 s (part labels now laid out on
+  arrival), the open lid covered THE BANKS (box lower), ≈ $?.? BILLION stood 9 s (now 0.9 s); 5D's right half was empty for 7 s
+  (a plain painted bay from arrival, hatched on "parking"), the FINE slip hid the bucket, the NO INKLING tag's last row ran out
+  of the tag; 5F's calendar had flipped before the camera arrived (two slow flips from "slowly"); 5F's pipe cued a 'slide' while
+  line 86 was still spoken (sfx off); make_beats flagged THE RBI'S LEDGER (now THE LEDGER · RBI PUBLIC DEBT OFFICE).
+
+### For stage 4, from stage 3
+
+- **Timing unchanged** (the voice is final). Chapter 6 starts at L(88) = 378.06; the 5 -> 6 turn lands on J6 at L(88) − 0.45;
+  the first key is due at L(88) + 0.45 .. 0.55 on 6A (x 27,000, y 24,000; row 6 travels LEFT; arrows out point LEFT). 5F's last
+  key is E(87) − 0.15 = 375.11; its arrow out RIGHT draws at W(87, "faster") + 0.1.
+- **What changed (VI), tied to the scam or not** (facts.py CHANGES, CARE): TIED: the RBI's June 1992 instructions ("following
+  the initial recommendations of the Janakiraman Committee": no bank-to-bank ready forwards in dated securities from 22 Jun 1992;
+  every G-sec deal through SGL accounts; pay only after the SGL form; a record of every BR; the broker only brings the parties
+  together), the Special Court Act (Aug 1992: already shown in 5C, call back only), the RBI's computerised SGL processing (JC-3,
+  Aug 1992: line 94; 5D's `HandLedger` is ready to turn into a meter / screen) and the committee's recommendation of "a central
+  depository" (Apr 1993). IN THE YEARS AFTER (never "because of"): repo back only through SGL (1 Jun 1994), NSE screens (Nov
+  1994), RBI DvP (Jul 1995), NSCCL clearing, NSDL and demat (1996), no new carry-forward positions (2 Jul 2001), T+1 (2023: link
+  to L034). SEBI's statutory powers came BEFORE the report (30 Jan / 4 Apr 1992: stub C, 19 DAYS BEFORE).
+- **Callbacks ready**: 5F's `ValveWheel` and pipe (VI's valves: a closed valve = the ban; DvP = a coupled valve); 4A's month
+  strip / 4D's day cells (`DayStrip` + painted numbers) for 6A's 19 DAYS BEFORE; 5D's `HandLedger` (line 94); `EmptyBox` (the
+  box with nothing in it) against DvP; `SlotBuckets`, `PaperSlot`, `FileGrid`, `FlipCalendar` are reusable. 4F's cluster /
+  field (35.43 vs ≈ 3,234, pitch 16) is the honest scale if the finale wants it.
+- **PAYOFF_OVERRIDE** is a dict in the STAGE-3 BLOCK with keys 4 and 5: stage 4 adds key 6 in its own block with
+  `PAYOFF_OVERRIDE[6] = (...)` (do not rebind the name, or IV / V fall back to stage 1's drafts).
+- **Sound (stage 4)**: **lines 84-86 (355.81-371.82): silence or a very soft room tone only** — no item there cues a sound, but
+  the camera whip into 5E (355.1-356.0, ~2 screen widths/s) and out of it (371.8-372.7) will get the engine's automatic whoosh:
+  make the first one very soft or remove it (it overlaps "In September ..."), and keep the music / score (if any) out from about
+  355 to 372. **Calm under 66-71 (278.35-305.17)**: the only cues there are Tag 'pop' (282.61, 291.91, 298.75), Ping 'pop'
+  (282.66) and BucketField 'tick' (283.49, 286.43): keep them soft; nothing that gloats or dramatises the fall. New cue kinds are
+  all existing ones: SlotBuckets 'tick' (the 623 pour 252.9, NHB's drain 264.1), SlipTrain 'slide' (the cheques, 258.8),
+  ChairsRing 'tick' with dur (the hops, 266.7-270.9: a soft clicking that stops dead on "stopped" — no music), PaperSlot 'drop'
+  (246.0), EmptyBox 'slide' (in and open: 324.75, 324.85), HandLedger 'pencil' x 2 (a pen scratch, 341.3), HatchBay 'pencil'
+  (a brush, 346.7), TicketSlip 'drop' (350.8), FileGrid 'tick' (337.6), FlipCalendar 'slide' (372.95, 373.9), ValveWheel
+  'slide' (374.5), the struck words' Rule 'pencil' (326.6, 327.85). Good fits: water poured into steel buckets, paper slips,
+  a steel lid, a pen nib on paper, a brush on concrete, a valve wheel spun.
+- **The stream** was not made to run dry in IV (the brief's optional idea); it flows as before.
+- **Still stage 4's, as planned** (see the checklist): chapter VI (`ch06.py`, lines 88-107; F.NOT_ADVICE and F.PAST_RESULTS on
+  screen; stage 1's LESSONS / LIMITS drafts re-worded where they repeat 3+ spoken words), the finale (`finale.py`, lines
+  108-109, the right 40 % empty from 461.577 s), continuity (chapters 1-5 are final code; re-probe the 5 -> 6 turn once ch06
+  exists), sound and the mix (above), Whisper on the mix (lines 22, 36, 46, 98), the full 1080p render with captions and its
+  review, the thumbnail (`meta.json` `thumb_t`, a hook frame with no ping ring over a tag), `credits.md` (R4 / R5 and P02 are
+  listed) and the pipeline files. Timing is unchanged, so `make_meta36.py` needs no re-run unless a title changes.
+- **Speed**: a contact sheet ~4 s; checks36 over 0-380 s a few seconds; the drafts ~230 s each on 3 workers at 720p (logs
+  `scratchpad/L036/draft_ch04.log`, `draft_ch05.log`). Drafts 1-3 are kept (stage 4 may delete them).
+
+### Unsure (stage 3)
+
+- **5E's card wording** differs slightly from the brief's (SEP 1999 · SPECIAL COURT: CONVICTED (A CASE ABOUT ≈ ₹39 CRORE OF MARUTI
+  UDYOG'S FUNDS)): that wording repeats "a case about", "of Maruti Udyog's" and "Special Court convicted" of line 84 (rule 5), so
+  the card reads SPECIAL COURT, BOMBAY: CONVICTED / ≈ ₹39 CRORE · MARUTI UDYOG FUNDS ("Special Court, Bombay" is the Supreme
+  Court judgment's own wording). The other two cards match F.COURT_ROWS exactly.
+- **The name on screen**: once, in 5E's header (THE COURTS · HARSHAD MEHTA), from the station's arrival (about 5.7 s before the
+  voice says it). The owner may prefer the header THE COURTS alone (the captions carry the name).
+- **4B**: the full name NATIONAL HOUSING BANK (NHB) is painted just after line 61 ends (during line 61 only the stencil NHB) so the
+  screen does not type the spoken name; the "hole at NHB" (its 4.90 buckets draining) is the voice's picture of "one hole filled
+  by opening another", from the committee's finding that seven NHB cheques funded the repayment (NHB's own exposure in the final
+  report, ₹1,271.20 crore, is not shown).
+- **4A's slots** JAN / FEB / MAR 1992 picture "could give only January's" (the report does not list the missing months).
+- **4C's** ring is generic (no bank named); the hole stops on an unnamed tank (CAUGHT HERE), not on SBI.
+- **4F**: 35.43 buckets at the field's pitch are tiny by design (one scale); the push-in makes them legible.
+- **5B**: the parts' labels paraphrase the second report (the two small banks and the bank subsidiary are named there; unnamed
+  here); the final report's gross ₹4,024.45 crore is a small dated note under the July 1992 sum (screen only).
+- **5D** quotes two of the committee's words on each label (“MANUALLY MAINTAINED”, “NO INKLING”, attributed and dated); the full
+  parking sentence is not on screen (the voice says it; the bay is labelled THE COMMITTEE'S IMAGE).
+- **5F's** calendar shows 1992 -> 1999 -> 2003 (the scam, the conviction, the Supreme Court's ruling).
+- **P02's crop** was tightened (no pedestrian); the photo is small in 4E (620 world px wide).
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **8.094 s**
@@ -487,8 +668,8 @@ water-as-money, buckets or gutter courier before; L029's pump-room control wall 
 | 1 I Two markets | `chapters/ch01.py` | 1-27 | 0.40 | 108.75 | 108.3 s | 339 | roof 1 (y 0), right | BUILT (stage 1) |
 | 2 II The paper | `chapters/ch02.py` | 28-44 | 111.55 | 177.50 | 66.0 s | 220 | roof 2 (y 4,800), left | BUILT (stage 2) |
 | 3 III The boom | `chapters/ch03.py` | 45-55 | 180.30 | 233.05 | 52.7 s | 169 | roof 3 (y 9,600), right | BUILT (stage 2) |
-| 4 IV The break | `chapters/ch04.py` | 56-72 | 235.85 | 307.86 | 72.0 s | 239 | roof 4 (y 14,400), left | placeholder (stage 3) |
-| 5 V What was found | `chapters/ch05.py` | 73-87 | 310.66 | 375.26 | 64.6 s | 221 | roof 5 (y 19,200), right | placeholder (stage 3) |
+| 4 IV The break | `chapters/ch04.py` | 56-72 | 235.85 | 307.86 | 72.0 s | 239 | roof 4 (y 14,400), left | BUILT (stage 3) |
+| 5 V What was found | `chapters/ch05.py` | 73-87 | 310.66 | 375.26 | 64.6 s | 221 | roof 5 (y 19,200), right | BUILT (stage 3) |
 | 6 VI What changed | `chapters/ch06.py` | 88-107 | 378.06 | 458.38 | 80.3 s | 261 | roof 6 (y 24,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 108-109 | 461.98 | 469.48 | 7.5 s + 8.09 s tail (end 477.58) | 22 | U6, then the lift-off to the whole roofscape | placeholder (stage 4) |
 
@@ -604,7 +785,12 @@ StrongBox that lifts away at `lift_t`), `Cheque` (generic slip along keys, drops
 field labels only), `SlipRow` (receipt slips, the first k go hollow), `ArmyLoop` (pipe loop, numbered slips going round, a tally
 with no number), `Grid100`, `BucketField` (hundreds / thousands of buckets from cached images: fills bottom-up, `glints`),
 `FlowChannel` (a Channel running either way, `fast_t` speed-up, `floaters`, `dry_rgb`), `SliceTank` (round tank, a wedge slides
-out), `SquareTank` (tiny true-scale tank), `Pins` (two brass tacks).
+out), `SquareTank` (tiny true-scale tank), `Pins` (two brass tacks). **Stage 3 added**: `SlotBuckets` (bucket slots with a hole: a keyed `level`
+fills / drains them, `marks` rings the traced ones), `SlipTrain` (numbered slips travelling to a row), `ChairsRing` (musical
+chairs: one empty tank hopping round, stopping on `stop_k`), `PaperSlot` (a dashed place a sheet is laid into), `EmptyBox` (a
+StrongBox that opens EMPTY), `HandLedger` (a ledger written by a pen), `HatchBay` (a hatched bay with a stencilled word),
+`TicketSlip` (a small generic slip that drops), `CourtCard` (a plain dated card, no sound), `FileGrid` (case files), `FlipCalendar`
+(year pages), `ValveWheel` (a spinning valve wheel).
 
 ## Probing one chapter
 
@@ -631,7 +817,8 @@ re-run once a later block exists), `make_meta36.py` (meta.json + the description
 `checks_lib.py`, `rule436.py`, `splice36.py` (re-voice ONE line and splice it in), `medium_check.py`, `sheet36.py`; generic
 copies from L035: `strips.py`, `still35.py`, `frames.py`, `line_retest35.py`, `merge_vc.py`, `word_mask35.py`,
 `landcheck35.py`, `times35.py`. **Stage 2 added** `heroes36_s2.py` (hero / typed of lines 28-55; asserts the voice fields of
-all 109 lines; then run make_beats.py). Later stages: put yours there too (heroes36_s3.py etc.) and list them here.
+all 109 lines; then run make_beats.py). **Stage 3 added** `heroes36_s3.py` (hero / typed of lines 56-87; same asserts; then
+run make_beats.py) and `facts/stage3_block.py` (a copy of facts.py's STAGE-3 BLOCK). Stage 4: put yours there too and list them here.
 
 ## Known quirks and traps
 
@@ -661,9 +848,12 @@ all 109 lines; then run make_beats.py). Later stages: put yours there too (heroe
       III, P01 in 3C; hero / typed of 28-55 (make_beats 0 warnings); the 1->2, 2->3, 3->4 turns probed; contact sheets; 720p
       drafts with frames; checks36 0 findings (0-237 s); rule436 clean but for accepted exceptions; R2 / R3 in photos.json and
       credits.md; facts.py STAGE-2 BLOCK (all asserts pass).
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 56-87): the SBI hole and NHB's cheques in buckets, musical chairs,
-      the tube's last months (−47%), the honest scale (≈ 1%), IIMA's view attributed, line 71; problem exposure and what it is
-      not; the Special Court law and 32 cases; the parking picture; COURT OUTCOMES ONLY (one name, `F.COURT_ROWS`); P02 if used.
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 56-87): the SBI hole and NHB's cheques in buckets, musical chairs,
+      the tube's last months (−47%), the honest scale (≈ 1%, push-in / pull-back), IIMA's view attributed, line 71; problem
+      exposure and what it is not; the Special Court law and 32 cases; the parking picture; COURT OUTCOMES ONLY (one name, three
+      plain cards, no sound); P02 in 4E; hero / typed of 56-87 (make_beats 0 warnings); the 3->4, 4->5, 5->6 turns probed;
+      contact sheets, strips, 720p drafts with frames; checks36 0 findings (0-380 s); rule436 clean but for accepted exceptions;
+      R4 / R5 in photos.json and credits.md; facts.py STAGE-3 BLOCK (all asserts pass).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 88-107: OPEN QUESTION C answered (6A); the June 1992 valves; "in the years after";
       lessons and limits; F.NOT_ADVICE and F.PAST_RESULTS on screen), the finale (`chapters/finale.py`, lines 108-109, the right
       40 % empty from 461.577 s), continuity, sound (the items' cues + a rooftop room tone and running water), the mix, Whisper

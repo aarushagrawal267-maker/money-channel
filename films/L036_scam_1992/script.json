@@ -463,136 +463,136 @@
      "id": 56,
      "text": "The RBI had been looking into some banks' securities deals since January 1992.",
      "spoken": "The R B I had been looking into some banks' securities deals since January nineteen ninety-two.",
-     "hero": "PLAN 4A: RBI ENQUIRIES SINCE JAN 1992 (a dated tag)",
-     "typed": "",
+     "hero": "4A: a painted month strip JAN-APR 1992; the blue RBI ENQUIRIES arrow draws along it on 'January'; SBI's strongbox and three dashed statement slots",
+     "typed": "SBI'S BOOKS · APRIL 1992 · RBI COMMITTEE · FIRST REPORT · 31 MAY 1992 · JAN 1992 · FEB · MAR · APR · RBI ENQUIRIES SINCE JAN 1992 · SBI",
      "gap_after": 0.35
     },
     {
      "id": 57,
      "text": "On 2 April, it asked the State Bank of India for its investment statement.",
      "spoken": "On the second of April, it asked the State Bank of India for its investment statement.",
-     "hero": "PLAN 4A: 2 APR 1992: the request for SBI's investment statement",
-     "typed": "",
+     "hero": "4A: a pin at 2 APR on the strip and the dated tag on 'second'",
+     "typed": "2 APR 1992 · THE REQUEST TO SBI",
      "gap_after": 0.3
     },
     {
      "id": 58,
      "text": "SBI could give only January's.",
      "spoken": "S B I could give only January's.",
-     "hero": "PLAN 4A: only January's statement given",
-     "typed": "",
+     "hero": "4A: only the JAN 1992 sheet is laid into its slot on 'January's' (ringed); FEB and MAR stay dashed with '?'",
+     "typed": "ONLY JANUARY'S STATEMENT · JAN 1992 · FEB 1992 · MAR 1992",
      "gap_after": 0.5
     },
     {
      "id": 59,
      "text": "The inquiry found a shortfall of ₹649 crore in its investments.",
      "spoken": "The inquiry found a shortfall of six hundred forty-nine crore rupees in its investments.",
-     "hero": "PLAN 4B: SBI's tank with a hole: ₹649 CRORE SHORT (6.49 buckets missing)",
-     "typed": "",
+     "hero": "4B: SBI's bay with 6.49 dashed bucket slots (the hole); ₹649 CRORE SHORT lands on 'six'",
+     "typed": "SBI'S HOLE · APRIL 1992 · RBI COMMITTEE · FINAL REPORT · 29 APR 1993 · SBI · ₹649 CRORE SHORT",
      "gap_after": 0.5
     },
     {
      "id": 60,
      "text": "Within two weeks, about ₹623 crore was paid back.",
      "spoken": "Within two weeks, about six hundred twenty-three crore rupees was paid back.",
-     "hero": "PLAN 4B: ₹622.72 CRORE poured back 13-24 APR 1992",
-     "typed": "",
+     "hero": "4B: 6.23 buckets pour into the slots on 'six hundred twenty-three' (0.26 of a bucket stays dashed)",
+     "typed": "≈ ₹623 CRORE PAID BACK · ₹622.72 CRORE · 13–24 APR 1992",
      "gap_after": 0.35
     },
     {
      "id": 61,
      "text": "But nearly ₹490 crore of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
      "spoken": "But nearly four hundred ninety crore rupees of it, the committee found, traced back to seven cheques drawn by another bank: the National Housing Bank.",
-     "hero": "PLAN 4B: of it ₹489.75 CRORE traced to SEVEN NHB CHEQUES: a pipe from the NATIONAL HOUSING BANK's tank",
-     "typed": "",
+     "hero": "4B: 4.90 of the poured buckets ringed and ₹489.75 CRORE lands on 'four'; a pipe draws on from the other bay on 'traced' with seven numbered cheque slips; its stencil NHB lights on 'National'",
+     "typed": "₹489.75 CRORE · TRACED TO SEVEN NHB CHEQUES · 1-7 · NHB",
      "gap_after": 0.5
     },
     {
      "id": 62,
      "text": "One hole had been filled by opening another.",
      "spoken": "One hole had been filled by opening another.",
-     "hero": "PLAN 4C: NHB's tank now has the hole (one hole filled by opening another)",
-     "typed": "",
+     "hero": "4B: NHB's 4.90 buckets drain on 'opening' (pinged): the hole has moved",
+     "typed": "NATIONAL HOUSING BANK (NHB)",
      "gap_after": 0.5
     },
     {
      "id": 63,
      "text": "The committee compared it to a game of musical chairs.",
      "spoken": "The committee compared it to a game of musical chairs.",
-     "hero": "PLAN 4C: musical chairs: tanks in a ring, the hole moving round",
-     "typed": "",
+     "hero": "4C: the committee's sentence on a RECREATION page ('musical chairs' highlighted on 'musical'); a ring of six tanks, one empty, the hole starts hopping",
+     "typed": "(the committee's words on the RECREATION page) · JANAKIRAMAN COMMITTEE REPORT · RECREATION · EXCERPT · 29 APR 1993 · MUSICAL CHAIRS · THE COMMITTEE'S IMAGE · EACH TANK = A BANK · NO REAL BANK",
      "gap_after": 0.3
     },
     {
      "id": 64,
      "text": "The hole moved from bank to bank, and was detected only when the music stopped.",
      "spoken": "The hole moved from bank to bank, and was detected only when the music stopped.",
-     "hero": "PLAN 4C: the music stops: the hole caught at one tank",
-     "typed": "",
+     "hero": "4C: the hole hops from tank to tank faster and faster and stops on 'stopped' (ringed); the page highlighted on 'moved' and 'detected'",
+     "typed": "(the committee's words on the RECREATION page) · CAUGHT HERE",
      "gap_after": 0.6
     },
     {
      "id": 65,
      "text": "On 23 April 1992, the newspaper report appeared. A week later, the RBI set up the committee.",
      "spoken": "On the twenty-third of April, nineteen ninety-two, the newspaper report appeared. A week later, the R B I set up the committee.",
-     "hero": "PLAN 4D: the dated plain card A TIMES OF INDIA REPORT · 23 APR 1992 again; COMMITTEE SET UP · 30 APR 1992",
-     "typed": "",
+     "hero": "4D: day cells 23-30 APR 1992; cell 23 and the plain dated card on 'April'; on 'week' the cells fill to 30 (7 DAYS), the committee tag on 'later'",
+     "typed": "APRIL 1992 · 23 · 30 · A TIMES OF INDIA REPORT · 23 APR 1992 · A SHORTFALL AT SBI · 7 DAYS · RBI COMMITTEE SET UP · 30 APR 1992 · THE JANAKIRAMAN COMMITTEE",
      "gap_after": 0.5
     },
     {
      "id": 66,
      "text": "Then the market fell.",
      "spoken": "Then the market fell.",
-     "hero": "PLAN 4E: 1A's tube (callback): the water drains",
-     "typed": "",
+     "hero": "4E: 1A's tube (RBI monthly averages) full to the Apr 1992 peak (4,131); the water runs on down the tube from 'fell'; P02 Dalal Street pinned",
+     "typed": "THE SENSEX, MONTHLY AVERAGES · RBI HANDBOOK OF STATISTICS 2005 · 4,131 · APR 1992 · MONTHLY AVG · JAN 1991 · JUL 1993 · A LATER PHOTO (NOT 1992) · DALAL STREET, MUMBAI · PHOTO: NIYANTHA · CC BY 2.0",
      "gap_after": 0.5
     },
     {
      "id": 67,
      "text": "Over the next fifteen months, the Sensex's monthly average fell about 47%.",
      "spoken": "Over the next fifteen months, the Sensex's monthly average fell about forty-seven percent.",
-     "hero": "PLAN 4E: the tube fills its last months to Jul 1993: −47% (monthly averages)",
-     "typed": "",
+     "hero": "4E: the water reaches Jul 1993 on 'forty-seven' (2,190); a drop arrow from the peak's level; ≈ −47% lands",
+     "typed": "2,190 · JUL 1993 · MONTHLY AVG · ≈ −47% · SENSEX MONTHLY AVERAGE · APR 1992 TO JUL 1993 · RBI",
      "gap_after": 0.35
     },
     {
      "id": 68,
      "text": "The committee later put the banks' problem exposure at over ₹3,500 crore: about 1% of the market's value.",
      "spoken": "The committee later put the banks' problem exposure at over three thousand five hundred crore rupees: about one percent of the market's value.",
-     "hero": "PLAN 4F: AREA / BUCKETS: the exposure (≈ 35 buckets) beside market value (≈ 3,234 buckets): ≈ 1%",
-     "typed": "",
+     "hero": "4F: arrives PUSHED IN on a tiny framed cluster of 35.43 buckets beside 3C's field of ≈ 3,234 (one scale); > ₹3,500 CRORE on 'three'; pulls back on 'rupees'; ≈ 1% on 'one'",
+     "typed": "> ₹3,500 CRORE · PROBLEM EXPOSURE · JUL 1992 · ≈ 35 BUCKETS · ONE SCALE · ONE BUCKET = ₹100 CRORE · ≈ 1% · OF BSE MARKET VALUE, END-MAR 1992 · ₹3,542.79 ÷ ₹3,23,363 CRORE · COMPUTED · BSE MARKET VALUE · END-MAR 1992 · ≈ 3,234 BUCKETS",
      "gap_after": 0.5
     },
     {
      "id": 69,
      "text": "In 1992, the IIM Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
      "spoken": "In nineteen ninety-two, the I I M Ahmedabad researchers argued that this money alone could not have caused so big a fall.",
-     "hero": "PLAN 4F: IIM AHMEDABAD · 1 SEP 1992: their view, attributed",
-     "typed": "",
+     "hero": "4F: IIM Ahmedabad's view, attributed, on a tag lit on 'Ahmedabad'; the small cluster ringed on 'alone'",
+     "typed": "THEIR VIEW · IIM AHMEDABAD WORKING PAPER · 1 SEP 1992",
      "gap_after": 0.3
     },
     {
      "id": 70,
      "text": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
      "spoken": "They pointed instead to panic over so-called tainted shares, under the new Special Court ordinance.",
-     "hero": "PLAN 4F: 'TAINTED' SHARES · SPECIAL COURT ORDINANCE (6 JUN 1992)",
-     "typed": "",
+     "hero": "4F: the 'tainted' tag lit on 'tainted' (their word in quotes, the ordinance dated)",
+     "typed": "“TAINTED” SHARES · PANIC, IN THEIR VIEW · ORDINANCE OF 6 JUN 1992",
      "gap_after": 0.5
     },
     {
      "id": 71,
      "text": "And ordinary investors who lost money had done nothing wrong.",
      "spoken": "And ordinary investors who lost money had done nothing wrong.",
-     "hero": "PLAN 4F: ordinary investors did nothing wrong (no figure; a plain painted line)",
-     "typed": "",
+     "hero": "4F: the plain painted line on 'done'",
+     "typed": "ORDINARY INVESTORS: NOT AT FAULT",
      "gap_after": 0.6
     },
     {
      "id": 72,
      "text": "So what exactly did the inquiries find?",
      "spoken": "So what exactly did the inquiries find?",
-     "hero": "PLAN 4F: NEXT: V · WHAT WAS FOUND",
-     "typed": "",
+     "hero": "4F: NEXT and the blue arrow out LEFT into the turn",
+     "typed": "NEXT: V · WHAT WAS FOUND",
      "gap_after": 2.8
     }
    ]
@@ -604,120 +604,120 @@
      "id": 73,
      "text": "In May 1992, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
      "spoken": "In May nineteen ninety-two, the committee found a systematic diversion of funds from the banking system to the individual accounts of certain brokers.",
-     "hero": "PLAN 5A: a RECREATION page of the first report (31 May 1992) with the sentence highlighted",
-     "typed": "",
+     "hero": "5A: the first report's sentence on a RECREATION page, highlighted line by line; a branch pipe draws on from BANK MONEY on 'diversion' into three small tanks that fill on 'accounts'",
+     "typed": "(the committee's words on the RECREATION page) · JANAKIRAMAN COMMITTEE REPORT · RECREATION · EXCERPT · FIRST REPORT · 31 MAY 1992 · BANK MONEY · DIVERTED · BROKERS' ACCOUNTS",
      "gap_after": 0.5
     },
     {
      "id": 74,
      "text": "In July 1992, it put the total problem exposure at ₹3,542.79 crore.",
      "spoken": "In July nineteen ninety-two, it put the total problem exposure at about three thousand five hundred forty-three crore rupees.",
-     "hero": "PLAN 5B: PROBLEM EXPOSURE ₹3,542.79 CRORE · JUL 1992: a ledger of its three parts (₹1,967.84 + ₹1,470.12 + ₹104.83)",
-     "typed": "",
+     "hero": "5B: a ledger of the three parts lands from 'total'; the sum ₹3,542.79 CRORE on 'three'; 35.43 buckets fill in THE BANKS' bay",
+     "typed": "THE COMMITTEE'S COUNT · ₹1,967.84 · NO SECURITIES, SGL FORMS OR BRS HELD · ₹1,470.12 · AGAINST PAPER OF TWO SMALL BANKS · ₹104.83 · A SHORTFALL AT ONE BANK SUBSIDIARY · ₹3,542.79 CRORE · PROBLEM EXPOSURE · JUL 1992 · RBI COMMITTEE · SECOND REPORT · GROSS, FINAL REPORT · 29 APR 1993: ₹4,024.45 CRORE · ONE BUCKET = ₹100 CRORE · THE BANKS",
      "gap_after": 0.35
     },
     {
      "id": 75,
      "text": "That is bank money paid out with nothing real held in return.",
      "spoken": "That is bank money paid out with nothing real held in return.",
-     "hero": "PLAN 5B: buckets paid out, an EMPTY strongbox in return",
-     "typed": "",
+     "hero": "5B: the buckets slide out on 'paid'; a strongbox slides in and opens EMPTY on 'real'",
+     "typed": "PAID OUT · IN RETURN: EMPTY",
      "gap_after": 0.3
     },
     {
      "id": 76,
      "text": "Not anyone's profit, and not the drop in share prices.",
      "spoken": "Not anyone's profit, and not the drop in share prices.",
-     "hero": "PLAN 5B: NOT A PROFIT · NOT THE FALL IN PRICES (struck-through words)",
-     "typed": "",
+     "hero": "5B: A PROFIT and THE FALL IN PRICES struck through on 'profit' and 'drop'",
+     "typed": "IT IS NOT · A PROFIT · THE FALL IN PRICES",
      "gap_after": 0.35
     },
     {
      "id": 77,
      "text": "About $1.2 billion at the time.",
      "spoken": "About one point two billion dollars at the time.",
-     "hero": "PLAN 5B: ≈ $1.2 BILLION · AT ₹28.56 PER $ · JUL 1992 · COMPUTED",
-     "typed": "",
+     "hero": "5B: ≈ $1.2 BILLION lands on 'one' (computed at the July 1992 rate)",
+     "typed": "≈ $1.2 BILLION · AT ₹28.56 PER $ · JUL 1992 AVERAGE · FRED · COMPUTED · DUAL-RATE YEAR",
      "gap_after": 0.6
     },
     {
      "id": 78,
      "text": "In August 1992, a Special Court law followed, for offences in these securities deals.",
      "spoken": "In August nineteen ninety-two, a Special Court law followed, for offences in these securities deals.",
-     "hero": "PLAN 5C: SPECIAL COURT ACT · 18 AUG 1992 (deemed 6 Jun 1992) · OFFENCES 1 APR 1991 – 6 JUN 1992",
-     "typed": "",
+     "hero": "5C: a time axis 1991-1992; the act's date marked on 'ninety-two'; the window of offences covered fills as a channel on 'offences'",
+     "typed": "SPECIAL COURT ACT, 1992 (ACT 27) · DATED 18 AUG 1992 · IN FORCE FROM 6 JUN 1992 · OFFENCES COVERED: 1 APR 1991 – 6 JUN 1992 · 1991 · 1992",
      "gap_after": 0.35
     },
     {
      "id": 79,
      "text": "The CBI filed 32 cases under it.",
      "spoken": "The C B I filed thirty-two cases under it.",
-     "hero": "PLAN 5C: 32 CBI CASES",
-     "typed": "",
+     "hero": "5C: 32 case files turn manila and 32 lands on 'thirty-two' (no case named)",
+     "typed": "32 · CBI CASES UNDER THE ACT · SOURCE: SUPREME COURT OF INDIA · 14 JAN 2003",
      "gap_after": 0.35
     },
     {
      "id": 80,
      "text": "Why did nobody catch it sooner? The RBI's ledger of these securities was kept by hand.",
      "spoken": "Why did nobody catch it sooner? The R B I's ledger of these securities was kept by hand.",
-     "hero": "PLAN 5D: the RBI's ledger kept by hand (a ledger, a pen); gross ₹4,024.45 CRORE (29 APR 1993) on a tag",
-     "typed": "",
+     "hero": "5D: an open ledger book written by a pen from 'ledger'; the committee's two words lit on 'hand'",
+     "typed": "THE FINAL REPORT · 29 APR 1993 · THE LEDGER · RBI PUBLIC DEBT OFFICE · “MANUALLY MAINTAINED” · THE COMMITTEE'S WORDS",
      "gap_after": 0.35
     },
     {
      "id": 81,
      "text": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
      "spoken": "Compliance with the rules, the committee wrote, was like a motorist's with parking regulations.",
-     "hero": "PLAN 5D: a painted NO PARKING bay on the roof (the committee's picture), labelled as its words",
-     "typed": "",
+     "hero": "5D: a plain bay on the roof is painted hatched NO PARKING on 'parking'",
+     "typed": "NO PARKING · THE COMMITTEE'S IMAGE · 29 APR 1993",
      "gap_after": 0.3
     },
     {
      "id": 82,
      "text": "It was easier to park in a no-parking zone and pay the fine.",
      "spoken": "It was easier to park in a no-parking zone and pay the fine.",
-     "hero": "PLAN 5D: a fine slip on the bay",
-     "typed": "",
+     "hero": "5D: a bucket of water slides into the bay on 'park'; a FINE slip drops on it on 'fine'",
+     "typed": "FINE",
      "gap_after": 0.5
     },
     {
      "id": 83,
      "text": "And the RBI, it said, had no inkling that bank money was going into the stock market.",
      "spoken": "And the R B I, it said, had no inkling that bank money was going into the stock market.",
-     "hero": "PLAN 5D: 'had no inkling' (the committee's words) on a tag",
-     "typed": "",
+     "hero": "5D: the committee's two words on a tag on 'no inkling'",
+     "typed": "“NO INKLING” · THE RBI, IN THE COMMITTEE'S WORDS · FINAL REPORT · 29 APR 1993",
      "gap_after": 0.6
     },
     {
      "id": 84,
      "text": "In September 1999, in a case about ₹39 crore of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
      "spoken": "In September nineteen ninety-nine, in a case about thirty-nine crore rupees of Maruti Udyog's funds, the Special Court convicted Harshad Mehta.",
-     "hero": "PLAN 5E: COURT OUTCOMES ONLY: SEP 1999 · SPECIAL COURT: CONVICTED (MARUTI UDYOG FUNDS, ≈ ₹39 CRORE)",
-     "typed": "",
+     "hero": "5E: COURT OUTCOMES ONLY: a plain header (the name's one appearance), three dashed card places and a timeline 1999-2003; card 1 prints on 'nineteen' (no colour, no sound)",
+     "typed": "THE COURTS · HARSHAD MEHTA · SEP 1999 · SPECIAL COURT, BOMBAY: CONVICTED · ≈ ₹39 CRORE · MARUTI UDYOG FUNDS · 1999 · 2000 · 2001 · 2002 · 2003 · AS RECORDED IN THE SUPREME COURT'S JUDGMENT · 14 JAN 2003",
      "gap_after": 0.35
     },
     {
      "id": 85,
      "text": "He died on 31 December 2001, while his appeal was still pending.",
      "spoken": "He died on the thirty-first of December, two thousand one, while his appeal was still pending.",
-     "hero": "PLAN 5E: 31 DEC 2001 · DIED, APPEAL PENDING",
-     "typed": "",
+     "hero": "5E: card 2 prints on 'thirty-first' (a plain fade)",
+     "typed": "31 DEC 2001 · DIED, APPEAL PENDING",
      "gap_after": 0.35
     },
     {
      "id": 86,
      "text": "In January 2003, the Supreme Court, by two judges to one, confirmed that conviction.",
      "spoken": "In January two thousand three, the Supreme Court, by two judges to one, confirmed that conviction.",
-     "hero": "PLAN 5E: 14 JAN 2003 · SUPREME COURT, 2–1: CONVICTION CONFIRMED (no photo, no adjectives)",
-     "typed": "",
+     "hero": "5E: card 3 prints on 'January' (a plain fade); the camera rests",
+     "typed": "14 JAN 2003 · SUPREME COURT, 2–1: · CONVICTION CONFIRMED",
      "gap_after": 0.6
     },
     {
      "id": 87,
      "text": "Punishment came slowly. The plumbing changed faster.",
      "spoken": "Punishment came slowly. The plumbing changed faster.",
-     "hero": "PLAN 5F: a slow calendar vs a fast valve (punishment slow, plumbing fast)",
-     "typed": "",
+     "hero": "5F: a desk calendar turns slowly (1992, 1999, 2003) on 'slowly'; a valve wheel spins fast and the water speeds up on 'faster'; NEXT and the arrow out RIGHT",
+     "typed": "SLOW · THE COURTS · 1992 TO 2003 · FAST · THE PLUMBING · FROM JUN 1992 · NEXT: VI · WHAT CHANGED",
      "gap_after": 2.8
     }
    ]
