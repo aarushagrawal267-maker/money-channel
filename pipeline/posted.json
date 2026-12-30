@@ -3422,5 +3422,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L036_scam_1992",
+    "video_id": "hGK7MjwSd2o",
+    "url": "https://youtu.be/hGK7MjwSd2o",
+    "title": "1992 Scam Explained: How ₹3,500 Crore Slipped Out of Banks",
+    "uploaded_at": "2026-12-30T03:01:03Z",
+    "publish_at": "2027-01-27T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

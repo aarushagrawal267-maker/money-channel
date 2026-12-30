@@ -318,3 +318,5 @@
 - L035 Infosys uploaded: uUUGxnLkKiA, private, publishAt 2027-01-25T18:00:00Z (Mon 25 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 181 pixar_10m_to_7_4b in production.
 
 - Short 181 uploaded: B-O-Hv3Ox-s, private, publishAt 2027-01-21T01:00:00Z (Thu 21 Jan 06:30 IST), processed, thumbnail set. L036 scam_1992 stage 1 started (long for Wed 27 Jan 23:30 IST).
+
+- L036 1992 scam uploaded: hGK7MjwSd2o, private, publishAt 2027-01-27T18:00:00Z (Wed 27 Jan 23:30 IST), processed, thumbnail set. Masters out/final*.mp4 deleted (output copy kept). Short 182 sports_betting_10_percent in production. Longs now scheduled to Wed 27 Jan; next long slot Fri 29 Jan.
