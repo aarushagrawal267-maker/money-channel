@@ -1,11 +1,9 @@
 # L037_retirement_number: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (30 Dec 2026 UTC): chapters IV and V (lines 59-86) built, probed, checked (checks37 0 findings over
-0-352 s, rule437 only stage 1's accepted exceptions, make_beats 0 warnings, every facts.py assert passes), stripped and drafted
-at 720p with the voice; facts.py has a STAGE-3 BLOCK; hero / typed of 59-86 rewritten; photos.json R12-R19; items.py's
-stage-3 items. Stage 2 built chapters II-III; stage 1 the facts, script, the FROZEN voice, metadata, the look, the scaffold and
-chapter 1. Chapter 6 and the finale are still placeholders (the film builds and probes end to end). Nothing is uploaded,
-scheduled, committed or pushed.
+STATE: FINISHED (stage 4, 31 Dec 2026 UTC): chapters I-VI and the finale built, sound and score mixed, the full 1080p render
+reviewed, thumbnail chosen, upload files written (`tools/film_spec.py`). Nothing is uploaded, scheduled, committed or pushed
+(the owner's job: listen once, commit, upload / schedule Fri 29 Jan 2027, 23:30 IST = 2027-01-29T18:00:00Z). See "Done (stage
+4)" below; stages 1-3's notes follow it unchanged.
 
 Long cinematic film, 1920x1080, **7:31.6 (451.561 s)**, 110 lines, **1,351 spoken words** (by `split()` of `spoken`;
 1,244 written), 6 takes (= the 6 chapters; lines 108-110, the finale, are inside take 6). **"How Much Money Do You Need
@@ -81,6 +79,269 @@ run down = spent (pale beige). Measuring tubes carry continuous levels; lying ho
 cream cards in brass holders for labels and sources; cream sign-writing on the green for headings; typeset RECREATION
 pages for quotes. ONE accent **SAND GOLD**. Type: Mukta (cond / condb), Fraunces soft (fig), Libre Caslon Text (serif).
 New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 106 used jars and taps, 177 a stepwell).
+
+## Done (stage 4, 30-31 Dec 2026): chapter 6, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; it holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `make_score.py`, `make_sfx.py`,
+`mix_final.py`, `burn_captions_end.py`, `render_final.py` (new; L036's methods, this film's sounds, score and settings),
+`sfx_cues.json` / `sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score
+stem), `audio/mix.m4a` (all derived; rebuilt by the commands below), `facts.py` (a **STAGE-4 BLOCK** above the "later stages"
+line, written by `insert_block37_s4.py`: everything outside it is byte-identical to stage 3's facts.py, md5 aea9f12c...; a
+copy in `tools/long_film/L037/facts/stage4_block.py`), `items.py` (a "stage-4" section at the END, listed in its docstring:
+`Lever`, `TrimRow`, `ShareTubes`, `DashTubes`, `Glint`, `GlowBox`; nothing above it changed), `script.json` (hero / typed of
+lines 87-110 by `heroes37_s4.py`; id / text / spoken / gap_after of all 110 lines asserted unchanged), `beats.md` (0
+warnings), `photos.json` (R20-R23 added; still no photos), `credits.md` (rewritten from the film), `meta.json` (`thumb_t` 1.6
+kept, the thumbnail note, the 19 chapter titles made plain and searchable; description unchanged), `LAYOUT.md` (VI and the
+finale as built), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`,
+`words.json` equal to `voice_hash.txt`). scene.py and chapters 1-5 untouched. Chapter 6 and the finale were built in a
+scratch copy (`scratchpad/L037/s4/dev/L037_retirement_number`; audio / assets / fonts and chapters 1-5 symlinked) while
+chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · THE LEVERS AND THE LESSON, lines 87-107; shelf 6, travelled LEFT; all six stations used)
+The module's docstring has every detail. Every figure / date lands on its word ("?" until then); labels arrive on their
+words. The chapter's motif: a brass SIGNAL-BOX LEVER per lever (`items.Lever`, numbered 1-3 on its block, pulled over on its
+word, the brass polishing and the knob glowing once).
+- **6A (87-92) THREE LEVERS** (lit on "Three"; under it 1 FLEXIBILITY · 2 OTHER INCOME · 3 GUARANTEED INCOME). **OPEN QUESTION
+  C answered**: a NEW `LyingGlass(x + 1450, y + 800, 340, 680, ..., "C", stand_t=W(87, "matter") − 0.05)` stands up, ringed
+  (the ring until L(89)) and pinged; the card QUESTION C / THREE LEVERS THAT COUNT / FOR MORE THAN 25× OR 33× / ANSWERED:
+  LEVERS 1, 2 AND 3 (pale from arrival, lit as it stands). LEVER 1 pulled on "flexibility" (LEVER 1 / FLEXIBILITY). BENGEN ·
+  OCT 1994 · 1929 RETIREE (on "Bengen"): A 5% CUT IN 1930 lands on "five"; two lying tubes (brass clips) on one scale fill to
+  100 on "early", the 5% CUT one (its label on "five") on to 120 on "twenty": 20% MORE WEALTH BY 1949 and WEALTH IN 1949 · NO
+  CUT = 100 (a picture of the ratio; `CUT_S`, `BENGEN_CUT`). MORNINGSTAR · PUBLISHED DEC 2025: STEADY, INFLATION-ADJUSTED: 3.9%
+  (on "Morningstar") and FLEXIBLE METHODS: UP TO 5.7% (lands on "seven") on one 0-6% scale. TRADE-OFF: / YEARLY SPENDING
+  MOVES (on "trade-off"; ILLUSTRATION · NOT DATA): eight glasses whose sand rises on "rises" and falls on "falls". For line 92
+  the card gives its place to Bengen's sentence on a RECREATION page (W. BENGEN · OCT 1994 / RECREATION · HIS WORDS;
+  `BENGEN_Q["spending"]`, exact, from "...it does not depend"), its "markets" line highlighted on "markets", its "controls
+  completely: his spending" line on "controls".
+- **6B (93-95) LEVER 2 · OTHER INCOME** (lever and head on "other"; COMPUTED AT A 4% START · 1 GLASS = 1 YEAR'S SPENDING · $
+  AND ₹ ARE SEPARATE EXAMPLES): ₹ EXAMPLE · 25 GLASSES OF ₹6 LAKH = ₹1.5 CRORE on an oak ledge; + ₹1 LAKH / YEAR on "lakh",
+  WORK · RENT · PENSION on "work"; on "twenty-five" the last ≈ 4.2 glasses lift away to dashed outlines (`items.TrimRow`,
+  keep 20.83): ₹25 LAKH LESS POT / ≈ 4.2 GLASSES FEWER · COMPUTED. $ EXAMPLE · 25 GLASSES OF $40,000 = $1,000,000 on the
+  shelf; + $10,000 / YEAR on "ten"; on "quarter" 6¼ glasses go (keep 18.75): $250,000 LESS / 6¼ GLASSES FEWER · COMPUTED.
+- **6C (96-98) LEVER 3 · GUARANTEED INCOME** (on "guaranteed"; CONCEPTS ONLY · NO PRODUCT, INSURER OR SCHEME SHOWN): PENSION
+  · ANNUITY lit on their words; twelve tubes, one per year of spending, taller each year with prices (ILLUSTRATION · PRICES +3%
+  A YEAR (AS IN V) · NO FIGURES); a brass rail pours a gold share into each on "guaranteed" (GOLD: THE GUARANTEED SHARE); the
+  shares stay at year 1's height until "rises", then rise in step with the tubes (`items.ShareTubes`): SOCIAL SECURITY (US) /
+  A YEARLY COST-OF-LIVING RAISE / MORNINGSTAR · 3 DEC 2025; EACH LEVER: A LOWER NUMBER OR A SAFER ONE lands on "lowers".
+- **6D (99-103) WHAT TO TAKE AWAY** (on "take"; GENERAL LESSONS FROM THIS FILM · NOT PERSONAL ADVICE): a 2 x 2 of numbered
+  brass discs and lessons, each beside an object from earlier in the film, lit on its line: 1 ONE YEAR'S SPENDING / × A
+  MULTIPLE (one big glass on "spending", 25 small ones on "multiple"); 2 25×: A FIRST ESTIMATE / BUILT ON US HISTORY (1C's
+  notched ruler of the 51 start years 1926-1976 lights on "history": BENGEN · 51 START YEARS); 3 CHECK: three brass tags
+  (4C's) YEARS / INFLATION / FEES polished on their words; 4 INDIA: HIGHER INFLATION, / A LONG TAIL (5A's thermometer rises to
+  ≈ 6.1% on "inflation") / SAFER: START LOWER OR FLEX on "lower" (RESEARCHERS: 3–3.5%).
+- **6E (104-106)**: START EARLY (on "early": two schematic rows of glasses fill, the earlier start fills more; SCHEMATIC · NO
+  FIGURES) · REVIEW YEARLY (on "again": SPENDING / POT / ASSUMPTIONS; five glasses ringed one a year on "every year" over a
+  YEAR 1-5 ruler) · THE LIMITS (on "limits"): PAST DATA · US HISTORY beside past tubes up to a dashed TODAY line (on "past"),
+  UNKNOWN FUTURE beside dashed empty tubes whose '?' appear on "future", TAXES · FEES · HEALTH COSTS beside a tube drained by a
+  siphon into a beaker (1% FEES: 3.9% TO 3.4% / MORNINGSTAR · DEC 2025) on "taxes".
+- **6F (107)**: A STARTING POINT, (on "rule") / NOT PERSONAL ADVICE (on "advice"), FOR EDUCATION ONLY · NOT FINANCIAL ADVICE /
+  PAST RESULTS DON'T GUARANTEE FUTURE RETURNS painted in the world, 1A's two rows again (25× / 33⅓×); the gold arrow out LEFT
+  at E(107) − 0.75; Veil 0.30 at E(107) + 0.1; last key E(107) − 0.15.
+- U6 keeps stage 1's PAYOFF[6] (STOP VI · THE LEVERS / FLEXIBILITY · OTHER INCOME · GUARANTEED INCOME / KNOW YOUR SPENDING);
+  **U5 softened** (`PAYOFF_OVERRIDE[5]`): HIGHER INFLATION · A LONG TAIL · EPS-95: MOST UNDER ₹1,500 (was "... · SMALL
+  PENSIONS"; the line had to stay at a readable size, so "a month" is left to 5E, which shows UNDER ₹1,500 / MONTH 3 s earlier).
+- Rule-5 re-wordings of the brief's drafts (they repeated 3+ spoken words): THE TRADE-OFF: SPENDING THAT MOVES -> TRADE-OFF: /
+  YEARLY SPENDING MOVES; US SOCIAL SECURITY -> SOCIAL SECURITY (US); YOUR YEARLY SPENDING × A MULTIPLE -> ONE YEAR'S SPENDING ×
+  A MULTIPLE; 25× = A STARTING ESTIMATE (US HISTORY) -> 25×: A FIRST ESTIMATE / BUILT ON US HISTORY; ... A LOWER START OR MORE
+  FLEX -> SAFER: START LOWER OR FLEX; ... HEALTH COSTS VARY -> TAXES · FEES · HEALTH COSTS; A RULE OF THUMB · NOT ADVICE FOR
+  ANYONE -> A STARTING POINT, / NOT PERSONAL ADVICE; FROM WORK · RENT · PENSION -> WORK · RENT · PENSION; + $10,000 A YEAR -> +
+  $10,000 / YEAR (make_beats).
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(107) + 0.1 (the payoff sign-written), held E + 0.55 .. E + 1.10 (zoom 0.62-0.63).
+- The lift-off 433.46 -> 435.51 (= L(108) − 0.45): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  wall at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across). Every station's small type fades from t_go + 0.25 (Txt / Num
+  get a t_out; every other item's own type through `items.type_fade`; U6's payoff stays to t_go + 0.7); the six chapter veils
+  lift at t_go (the shelves read evenly, one story top to bottom, the J numerals I-VI gold at the rows' starts); the board's
+  legend card (under the bottom shelf, seen only from 6F on) is left out (`ctx.board.legend = ()`).
+- Line 108: 1A's two rows glow gold (`items.GlowBox`), row A (25) on "Twenty-five", row B (33⅓) on "thirty-three", each with a
+  small glint; they glow on to E(110) + 1.2. Line 109: three glints (`items.Glint`, about 22 px): 5A's thermometers on
+  "inflation", 5D's 100 tokens on "time", 6A's lever on "flexibility". Line 110: 6D's one big glass (ONE YEAR'S SPENDING) glints
+  and glows on "spend".
+- From L(108) + 0.1 the closing rows under the wall: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE and PAST RESULTS DON'T GUARANTEE
+  FUTURE RETURNS (cap heights 25.5 / 25 px: 28 px would cross 54 %) at 6.2 % across, 65.5 % / 69.5 % down (not words of line
+  110); everything left of 53.5 % (asserted for both the landing and the end zoom). The fixed top-right honesty line (stage 1's
+  `ctx.disclaimer`, t_out L(108) − 1.2) has faded by 435.36 s, before the end screen's 435.561 (asserted). End captions centred
+  under the wall at 30 % and kept left of 58 % (`burn_captions_end.py`).
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py`
+  synthesises the shelf world and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **264 cues** after the word
+  guard (44 turned down, 2 left out): sand 55 (glasses running, tubes filling, pours, pots draining, the TrimRows), air 47
+  (camera glides; the lift-off), room 45 (a quiet room, a far wash through an open window, under 1 kHz; 12 s segments every
+  10 s from the end of line 1), glass 24 (a glass set down on oak: rows laid out, a lying glass stood up), tick 20 (tube
+  racks, rulers, tokens, the 3B / 3C cursor thinned to one), card 14, pencil 11 (a page's first highlight, brackets, slots),
+  brush 11 (the U payoffs sign-written, the J numerals re-painted), creak 7 (the library ladder at each of the five turns;
+  4B's plank), clock 7 (a soft clock far off under chapter III, 10 s segments, 1.8 kHz low-pass), tag 6 (4C's / 6D's brass
+  tags), page 5 (each RECREATION page laid down), brass 5 (2A's block, 4B's weights, taps), birds 3 (far birds in the turns
+  after I, III and V), lever 3 (chapter VI's levers), coin 1 (5D). **5D-5E (lines 82-85)**: gains × 0.6, at most one hit every
+  1.5 s (the tokens, the coin, a little sand): calm, no swell. Restraint rules as L036 (one of a kind per gap, hits nudged into
+  the gaps between words, no small tick on a line's first word); the hook (line 1) is the voice alone. No sting, no register.
+- Score (`make_score.py`, made in code): **an evening of calm: a slow celesta / music-box-like melody (soft FM bells:
+  modulator 3.5 x, index 2.2 -> 0.2, low-passed at 2.6 kHz) over a string-like pad (detuned additive saws, 1.4 s swells,
+  1.5 kHz) and a soft heartbeat-like low pulse (lub-dub, 58 / 50 Hz), in F major at 64 bpm**: I-III contemplative (F - Dm7 -
+  Bbmaj7 - C, the pulse once a bar, a bell or two a bar), IV a little more motion (Dm - Bb - F - C, slow bell arpeggios, the
+  pulse on 1 and 3), V calm (Bbmaj7 - F/A - Gm7 - C, sparse), **level under 5D-5E** (the pad alone, the pre-duck held,
+  `mix_final.py`'s steady duck key over lines 82-85: the stem's 2-s windows within 2.8 dB, −49.5 to −46.7 dB), VI warm and
+  settled (F - Bb - F/A - C, a gentle rising melody); turns: an open fifth under one high bell on each payoff; the finale: the
+  pulse stops at the lift-off, C -> F on "Twenty-five" -> Dm on "thirty-three" -> Bb on "inflation" -> C on "flexibility" ->
+  **F major on "in a year" (444.19 s)**: a bell arpeggio F - A - C - F and one soft pulse, held, 4 dB lower after the voice,
+  faded with the picture. Low-passed at 3 kHz (energy above 4 kHz 4.8e-7 of the total); 8 dB pre-duck, −20 dB above 650 Hz
+  under every word, soft words −12 dB, no new bell in the 0.45 s before a line. The ducked score stem measures **−36.6 LUFS**
+  under the −15 LUFS mix (felt, not followed). Not L025-L036's instruments, keys or tempi.
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76, the steady duck key over lines
+  82-85; `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07
+  --music-eq-dip 4`) -> **−15.0 LUFS integrated, true peak −1.8 dBTP, LRA 2.7, flat factor 0** (no clipping). Per word
+  (`word_mask35.py`, voice vs score + effects in 1-4 kHz, files read through ffmpeg so the 24-bit sfx.wav is read right):
+  **0 of 1,350 words under 8 dB**, 18 under 10 dB. The ending: −26.5 dB rms under the F major chord after the voice, −48.7 dB
+  in the last half second: clean.
+- Whisper medium.en (beam 5; the audio read with soundfile and passed as a numpy array) on the final mix, line by line
+  (`mix_check35.py`; `scratchpad/L037/s4/mix_check2.json`): **mean 0.984**; every line under 0.97 hears the same in the bare
+  voice (stage 1's accepted list: number formats 20, 28, 30, 64, 85; "U.S." 14, 59, 97, 101; "Morningstar simulations" 52;
+  Bengen as "Bengan / Bingen / Bangin" 51, 56, 68, 89; Saraogi 79; "Raj on Raju" 80; crore as "core" 77), except **92**, where
+  one window of the mix hears "Thengen" for "Bengen": re-tested in four windows (`line_retest37.py`), the mix hears "Bengen"
+  in two and the bare voice hears "Thengen" in one: decoder chance, not masking (only the room tone and a pencil stroke that
+  ends 0.5 s before the word are near). The voice's own "Chew?" breath after line 92 is stage 1's (voice_check_medium).
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_turns.jpg`, `out/review_end.jpg`): the three
+  open questions are answered the same way (a NEW lying glass stood up, ringed, pinged, its QUESTION card lit: A in 3F, B in
+  5C, C in 6A; 1B's three glasses stay lying); 1A's two rows return in 2A, 5C, 5F, 6F and glow in the finale; 1C's notched
+  ruler returns in 6D; 4C's brass tags in 6D; 5A's thermometer in 6D and the finale; 4C's siphon in 6E; 1E's sorted tubes in
+  6E's PAST DATA; Bengen's RECREATION pages keep one style (1C, 1D, 1E, 3D, 6A). Every U payoff and J numeral reads (U5's
+  softened line included; the 5 -> 6 turn and J6 -> 6A). Nothing in chapters 1-5 needed a change.
+- The cut: `camcmp37.py` (camera and focus identical for frames 0-10,547 with the placeholder chapter 6 and the real one) and
+  `pixcmp37.py` (frames 300, 9,000, 10,500, 10,547 pixel-identical, max difference 0), so chapters 1-5 were rendered while
+  chapter 6 was built and the two parts join without a seam.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 30 chunks of ~458 frames, a fixed cut at frame 10,548 (351.6 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18 (the disk is tight). Chapters 1-5's first 16 chunks rendered on 30 Dec while chapter 6
+  was built (about 38 min on 3 workers); the machine was then replaced (the render died at chunk 16, as STATE warns: files
+  survived); on 31 Dec the remaining 14 chunks (6,210 frames, chapter 6 and the finale included) rendered in 1,558 s;
+  joined losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 13,547 frames, 451.57 s (7:31.6), 1920x1080, 30
+  fps, 1.30 GB**. The chunks were deleted once `out/final.mp4` existed and was reviewed (`out/final_chunks.json` keeps the
+  plan; `render_final.py` re-renders missing chunks, but needs all 30 to join again).
+- Reviewed on the render: `out/review_sheet24.jpg` (24 frames 9.4 ... 442.2 s), `out/review_stations.jpg` (1A, 1E, 1F, 2B, 2C,
+  3B, 3C, 3E, 4A, 4C, 4F, 5A, 5B, 5C, 5D, 6A at lines 87 / 90 / 92, 6B-6F), `out/review_turns.jpg` (U1-U5 and J2-J6, U6, the
+  lift-off), `out/review_end.jpg` (12 frames 435.6-451.2 s). **End screen measured** (`endcheck35.py`, the right 40 %, full
+  height, every 0.5 s from 435.561 s on `out/final.mp4`): only the dark beyond the shelving: the largest local edge 6.6
+  luminance levels (grain; a content frame gives 65.8), mean luminance 11.7; the top-right honesty strip is gone from
+  435.36 s. Found and fixed during the build (dev probes, before the render): 6A's 5% CUT tube label and WEALTH IN 1949 · NO
+  CUT = 100 were readable before "five" / "twenty" (now on their words); 6A's crowding (the card and page moved right,
+  glass C shorter and further right, the trade-off lower, the note shortened to the three lever names); the card -> page
+  cross-fade overlapped (card out 0.25 s before the page); 6D's mini tube row read as a grey block (1C's notched ruler
+  instead); 6D's disc numbers under 20 px (bigger); 6E's columns touching and TODAY meeting the '?' (re-spaced); the closing
+  rows crossing 54 % at 28 px (fitted); the legend card under U6 (left out); rule-5 and make_beats re-wordings (above). Nothing
+  visual needed a re-render after the review.
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the wall
+  at 30 % and kept left of 58 %; a figure never split from its unit or the rest of its range; two-word names never split: Rajan
+  Raju, Ravi Saraogi, William Bengen, Trinity University, Social Security; a chunk wider than 88 % split) -> **`out/final_captions.mp4`**
+  (1.17 GB, 13,547 frames, 734 s on 3 workers); `out/captions.srt` (245 cues; names and figures as script.json's text: Bengen,
+  Trinity, Morningstar, Saraogi, Rajan Raju, EPS-95, ₹ with lakh / crore, $ figures, percentages: "crore" everywhere, whatever
+  Whisper hears). `out/review_captions.jpg` (8 frames, incl. three in the end screen). `tools/noise_scan.py
+  out/final_captions.mp4`: **0 / 1806**.
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L037/s4/thumb/cmp540.png`, `cmp_crop540.png`): (a) the hook frame on 1A at 1.6 s (also
+  10.5 and 20.5 s), (b) a 1.2x tighter crop of (a) (what a thumbnail-only framing would give: `tools/film_thumb.py` takes a long
+  film's frame as is, time only), (c) the gap moment at 22.2 s. **Chosen: (a) at `thumb_t` 1.6 s**: HOW MUCH DO YOU NEED TO
+  RETIRE? big, the two rows of hourglasses with THE 4% RULE 25× ₹1.5 CRORE and INDIA STUDIES: 3% 33⅓× ₹2 CRORE: a clear
+  contrast and an honest promise; everything there has been on screen since frame 0 (no '?', nothing mid-move: the camera's
+  0.872 -> 0.884 ease is imperceptible), before the honesty strip appears at 2.16 s, no person. (b) reads a little bigger but
+  cuts the unit card and the right ends of the 33⅓ row; (c) is busier (the $1,000,000, the Raju note, a ping ring, the strip).
+- `python3 tools/film_spec.py films/L037_retirement_number` -> `pipeline/specs/L037_retirement_number.json`,
+  `output/L037_retirement_number.mp4` (re-encoded crf 21 from the captioned master: 738 MB, 451.57 s, 1920x1080, 13,547 frames;
+  noise_scan 0 / 1806), `output/L037_retirement_number_thumb.png` (1440 x 810, 1.83 MB < 2 MB: film_thumb.py shrank it;
+  looked at), `output/L037_retirement_number_chapters.txt`: **19 chapters, the first at 0:00, the shortest 11 s**, titles
+  made plain and searchable: 0:00 How much money do you need to retire? 25x or 33x · 0:23 Three open questions · 0:38 The 4%
+  rule: where it came from (Bengen, 1994) · 0:57 How the 4% rule works, year by year · 1:08 What Bengen found: 33 years, and
+  1966 · 1:25 The Trinity study, 1998 · 1:43 The 25x rule: 1 divided by 4% · 1:54 25x: the hidden assumption · 2:37 Sequence of
+  returns: two retirees, opposite order · 3:08 Why early losses hurt most · 3:45 Safe withdrawal rate today: Morningstar, 2021
+  to 2026 · 4:08 What the estimates assume · 4:31 Beyond the US: 17 countries · 4:44 India: inflation and the yearly bill · 5:01
+  A rupee example: Rs 1.5 crore vs Rs 2 crore · 5:13 Safe withdrawal rate in India: 3 to 3.5% · 5:28 Life after 60 in India, and
+  EPS-95 pensions · 5:52 Three levers: flexibility, other income, guaranteed income · 6:39 What to take away, and the limits.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-01-29T18:00:00Z")` builds it (the 19 chapters, no photo credits, the AI line, the subscribe line, 4
+  hashtags; `measure_desc37.py`, `scratchpad/L037/s4/description_final.txt`): **3,543 bytes** (under the 4,700 asked); the
+  localized ones 3,874-4,215 bytes (hi the longest). meta.json's description gained one computed note (at 4%, every Rs 1 lakh
+  (or $10,000) a year of other income cuts the pot needed by Rs 25 lakh ($250,000)); it keeps the sources with their dates,
+  the illustration assumptions, the computed-figures note, "Nothing here names a product, fund, annuity or firm as a
+  recommendation. Taxes, fees and health costs vary." and "For education only. Not financial advice. Past results don't
+  guarantee future returns." The research files are untouched.
+- Disk: the 720p drafts `out/draft_ch0*.mp4`, stage 3's leftover draft chunks, the render chunks and the caption burner's
+  parts were deleted; `out/` keeps `final.mp4` (1.30 GB), `final_captions.mp4` (1.17 GB), `captions.srt`, the contact sheets
+  and the review sheets; 8.4 GB free at the end.
+
+### Checked (stage 4; final code, final timing)
+- `checks37.py films/L037_retirement_number 0 452 0.1`: **0 findings** (all six chapters, the turns, the lift-off, the end
+  screen). `rule437.py films/L037_retirement_number 1 110`: only stage 1's accepted exceptions (line 1's title question; line
+  21's RECREATION quote); nothing from chapter 6 or the finale. `make_beats.py`: **0 warnings**. `python3
+  films/L037_retirement_number/facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`.
+- `out/contact_ch06.jpg` (33 stills) and `out/contact_ch07.jpg` (the finale, 12 stills) from the final code; the review sheets
+  from the render (above).
+
+### Unsure (stage 4)
+- **Judged without playback**: the effects and the score by measurement only (levels per section, the voice band per word,
+  Whisper on the mix). Whether the FM bells read as a soft celesta / music box rather than a toy, the pad as strings rather
+  than an organ, the low pulse as a heartbeat rather than a thud, and the room tone (a far wash through an open window, far
+  birds in three turns) as a quiet room rather than rumble, is the owner's ear (`make_score.py`'s mix line `B * 0.70 + P *
+  0.62 + H * 0.55 + FIN * 0.78`; `finale._sound` room gain 0.02). The score follows the brief's own example closely (F major,
+  64 bpm, celesta-like bells over a string-like pad and a soft low pulse, resolving on "in a year").
+- **The clock under chapter III**: the brief asked for "a soft clock tick under the order-of-returns chapter"; stage 1's notes
+  said a clock far off was not wanted. It is there, very soft (gain 0.03 at the -8 dB bus, low-passed at 1.8 kHz, the guard
+  turns it down under words), from L(41) − 0.5 to E(58). Easy to drop: delete the clock loop in `finale._sound`.
+- **6A is dense** (six lines, five things: the loop, the lever, Bengen, Morningstar, the trade-off, then the page). Each part
+  arrives on its own line with the spotlight; checks37 finds no overlap, but it is the busiest station of the film.
+- **Bengen's tubes (6A)** show the ratio only (no cut = 100, a 5% cut = 120 by 1949): his paper's dollar figures for the 1929
+  retiree are in the research file but were not needed. "20% more wealth" is his; the 100 / 120 picture is labelled
+  (WEALTH IN 1949 · NO CUT = 100).
+- **6C's tubes** are an illustration of a guaranteed income that keeps pace with prices (3% a year as in V, no figures); the
+  45 % share is a picture, not a fact; no product, insurer, scheme or payout rate appears.
+- **6E's START EARLY rows** are a schematic (more years to fill the glasses), labelled SCHEMATIC · NO FIGURES; the saving
+  arithmetic is the subject of films 106 / 123, not repeated here.
+- **The U5 wording** (stage 1's SMALL PENSIONS) is now HIGHER INFLATION · A LONG TAIL · EPS-95: MOST UNDER ₹1,500: "most" =
+  60 % of 8.15 million (31 Mar 2025, shown dated in 5E); "a month" was dropped so the line stays readable (21 px caps).
+- **The board's legend card** (stage 1: under the bottom shelf, left) is left out from 6F on (`finale.build`): it showed as a
+  big pale blur under the U6 plate and a pale strip under the far wall. Nothing before 6F could see it (asserted by the pixel
+  comparison of the cut).
+- **The closing rows** are at 25.5 / 25 px caps (the brief: about 28 px): at 28 px the rows would cross 54 % of the width.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_score.py`, `make_sfx.py`, `mix_final.py`, `burn_captions_end.py`
+  (+ PAIRS: Rajan Raju, Ravi Saraogi, William Bengen, Trinity University, Social Security never split across chunks),
+  `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`, `out/final_chunks.json`,
+  `out/review_*.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/captions.srt`.
+- `items.py`: `Lever`, `TrimRow`, `ShareTubes`, `DashTubes`, `Glint`, `GlowBox` (at the END; nothing above changed).
+- `facts.py` STAGE-4 BLOCK (asserted from the blocks above): `PAYOFF_OVERRIDE` (5 softened, 6 = stage 1's), `S6_HEAD_A`,
+  `S6_NOTE_A`, `S6_LOOP_C`, `S6_LEVER`, `S6_BEN_*`, `S6_CUT`, `S6_MORE`, `S6_MS_*`, `S6_TRADE*`, `S6_SPEND_*`; `S6_NOTE_B`,
+  `S6_ROW_IN/US`, `S6_INC_IN/US`, `S6_LESS_IN/US`, `S6_KEEP_IN/US` (20.83 / 18.75 glasses), `S6_FEWER_IN/US`; `S6_KINDS`,
+  `S6_CONCEPT`, `S6_TUBES_*`, `S6_SS`, `S6_EACH`; `S6_HEAD_D`, `S6_NOTE_D`, `S6_LES`, `S6_LES_TAGS`, `S6_LES2_SUB`, `S6_LES4_*`;
+  `S6_EARLY*`, `S6_REVIEW`, `S6_LIMITS`, `S6_PAST_SUB`, `S6_TODAY`, `S6_FEES_*`; `S6_START`, `S6_ROWS_F`, `S6_HONEST`; `END_ROWS`.
+- Helpers (in `scratchpad/L037/tools/` and `tools/long_film/L037/`, README updated): `insert_block37_s4.py`, `heroes37_s4.py`,
+  `facts/stage4_block.py`, `items/stage4_items.py`, `cuekinds37.py`, `camcmp37.py`, `pixcmp37.py`, `mix_check35.py` (WT= threads),
+  `measure_desc37.py`, `review37.py`, `endcheck35.py`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L037_retirement_number; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (24-bit; + the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 30 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
 
 ## Done (stage 1, 30 Dec 2026)
 
@@ -673,8 +934,8 @@ New for the channel (no shelving wall, hourglasses, sand or ladder turn before; 
 | 3 III The order of returns | `chapters/ch03.py` | 41-58 | 157.21 | 222.72 | 65.5 s | 208 | shelf 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV What researchers say now | `chapters/ch04.py` | 59-71 | 225.52 | 281.58 | 56.1 s | 176 | shelf 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V India | `chapters/ch05.py` | 72-86 | 284.38 | 349.88 | 65.5 s | 220 | shelf 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI The levers and the lesson | `chapters/ch06.py` | 87-107 | 352.68 | 432.36 | 79.7 s | 246 | shelf 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 108-110 | 435.96 | 444.98 | 9.0 s + 6.59 s tail (end 451.56) | 26 | U6, then the lift-off to the whole wall | placeholder (stage 4) |
+| 6 VI The levers and the lesson | `chapters/ch06.py` | 87-107 | 352.68 | 432.36 | 79.7 s | 246 | shelf 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 108-110 | 435.96 | 444.98 | 9.0 s + 6.59 s tail (end 451.56) | 26 | U6, then the lift-off to the whole wall | BUILT (stage 4) |
 
 Total 451.561 s (7:31.6), 1351 spoken words, 110 lines; end screen 435.561-451.561.
 Word balance per stage: stage 1 (lines 1-25) 309 words / 100.4 s; stage 2 (26-58) 374 / 119.1 s; stage 3 (59-86) 396 / 124.4 s;
@@ -813,7 +1074,9 @@ L036: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `ti
 Stage 3 wrote: `insert_block37_s3.py` (puts `facts/stage3_block.py` into facts.py between markers;
 asserts the rest is stage 2's byte for byte, md5 539c9d2e...; re-runnable), `heroes37_s3.py` (hero / typed of lines 59-86; asserts
 the voice fields of all 110 lines), `facts/stage3_block.py` (the STAGE-3 BLOCK's source); all in both places. Stage 4: copy the
-pattern (`insert_block37_s4.py` with this facts.py, stage 3's block included, as the protected base).
+pattern (`insert_block37_s4.py` with this facts.py, stage 3's block included, as the protected base). Stage 4 wrote: `insert_block37_s4.py`,
+`heroes37_s4.py`, `facts/stage4_block.py`, `items/stage4_items.py`, `cuekinds37.py`, `camcmp37.py`, `pixcmp37.py`, `mix_check35.py`
+(WT= threads), `line_retest37.py`, `measure_desc37.py`, `review37.py`, `endcheck35.py` (all in both places).
 
 ## Known quirks and traps
 
@@ -849,9 +1112,10 @@ pattern (`insert_block37_s4.py` with this facts.py, stage 3's block included, as
       OPEN QUESTION B (5C: a NEW LyingGlass "B" stood up), the average and the tail, EPS-95, save more?; hero / typed of 59-86
       (`heroes37_s3.py`, then make_beats: 0 warnings); facts STAGE-3 BLOCK; photos.json R12-R19; contact sheets, strips, 720p
       drafts with frame sheets; checks37 0 findings (0-352 s); rule437 only stage 1's exceptions.
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 87-107; OPEN QUESTION C (6A); the lessons and limits; NOT_ADVICE + PAST_RESULTS in the
-      world on 6F), the finale (`chapters/finale.py`, lines 108-110, the right 40 % empty from 435.561 s), continuity, sound
-      (a "sand" cue kind), the full render with captions, the thumbnail (`thumb_t`), `credits.md`, the pipeline files
-      (`tools/film_spec.py`).
+- [x] Stage 4: chapter VI (`ch06.py`, lines 87-107; OPEN QUESTION C answered in 6A; the levers, lessons and limits;
+      NOT_ADVICE + PAST_RESULTS in the world on 6F), the finale (`chapters/finale.py`: the right 40 % dark from 435.561 s,
+      measured), continuity (nothing in I-V changed; U5 softened), sound (effects + a code-made score, mixed -15.0 LUFS /
+      -1.8 dBTP), the full 1080p render with captions and its review, the thumbnail (`thumb_t` 1.6), `credits.md`, the
+      pipeline files (`tools/film_spec.py`). checks37 0 findings (0-452 s), rule437 only stage 1's exceptions, make_beats 0.
 - [ ] The owner: listen once, commit, upload / schedule (Fri 29 Jan 2027, 23:30 IST = 2027-01-29T18:00:00Z); add THE
       HOURGLASS SHELVES to `pipeline/briefs/looks_used.txt`.

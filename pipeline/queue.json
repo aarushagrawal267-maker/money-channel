@@ -1746,6 +1746,16 @@
       "spec": "L036_scam_1992",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L037_retirement_number",
+      "kind": "long",
+      "pillar": "money_math",
+      "currency": "inr",
+      "idea": "How Much Money Do You Need to Retire? 25x or 33x?",
+      "spec": "L037_retirement_number",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

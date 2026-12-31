@@ -1,0 +1,722 @@
+{
+ "id": "L037_retirement_number",
+ "film": true,
+ "format": "long",
+ "title": "How Much Money Do You Need to Retire? 25x or 33x?",
+ "description": "How much money do you need to retire? The famous answer is 25 times your yearly spending: the 4% rule. This film shows where that number came from (William Bengen, 1994; the Trinity study, 1998), how the rule really works, the hidden assumption behind 25x, why the order of good and bad years matters, how researchers' estimates have moved, what changes in India, where some studies point nearer 29-33x, and the levers that matter more than the number.\n\nNotes on the figures:\n- The 4% rule: 4% of the STARTING pot in year one, then last year's amount plus inflation (not 4% of what is left).\n- Examples are ILLUSTRATIONS, not forecasts: a household spending Rs 50,000 a month (Rs 6 lakh a year) and a separate US household spending $40,000 a year (never a currency conversion). Rs 1.5 crore = 25 x Rs 6 lakh; Rs 2 crore = 33.3x.\n- Computed here: 25x lasts exactly 25 years if returns only match inflation, and needs about 1.3% a year above inflation to last 30 (steady returns); the Rs example (steady 7% return, 6% inflation, no tax or fees): Rs 1.5 crore at 4% runs out in year 29, Rs 2 crore at 3% holds about Rs 3.2 crore at 90 (about Rs 56 lakh in today's money); the two-retiree example uses the same 30 returns in opposite order (not real data); the bill at 6% vs 3% inflation; inflation averages 2000-2024 (India 6.1%, US 2.6%); 26 in 100 Indians who reach 60 live past 85 (SRS 2016-20); at 4%, every Rs 1 lakh (or $10,000) a year of other income cuts the pot needed by Rs 25 lakh ($250,000).\n- Research numbers are dated: Morningstar's reports are named a year ahead (the Dec 2025 report is 'for 2026'); the Indian studies are working papers. Pages marked RECREATION quote only the authors' published words.\n\nSources (short):\n- Bengen, Journal of Financial Planning (Oct 1994); Bengen via Money.com (15 Aug 2025)\n- Cooley, Hubbard & Walz, AAII Journal (Feb 1998) and their 1999 update\n- Morningstar, State of Retirement Income (Nov 2023, Dec 2024, Dec 2025); 4.1% via Bloomberg (8 Dec 2026)\n- Pfau, Journal of Financial Planning (Dec 2010); World Bank CPI (2000-2024)\n- Saraogi (2022), Raju & Saraogi (2024), via Business Today (21 Jul 2025); SRS life tables 2016-20; EPS-95 data (31 Mar 2025)\n\nNothing here names a product, fund, annuity or firm as a recommendation. Taxes, fees and health costs vary.\nFor education only. Not financial advice. Past results don't guarantee future returns.\n\n#Retirement #4PercentRule #PersonalFinance #India #Investing",
+ "tags": [
+  "how much money do you need to retire",
+  "4% rule",
+  "4 percent rule explained",
+  "retirement planning",
+  "safe withdrawal rate",
+  "25x rule",
+  "retirement corpus india",
+  "trinity study",
+  "bengen 4% rule",
+  "sequence of returns risk",
+  "morningstar safe withdrawal rate",
+  "how much to retire in india",
+  "inflation and retirement",
+  "retirement number",
+  "financial independence",
+  "personal finance explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cuánto dinero necesitas para jubilarte? ¿25x o 33x?",
+   "summary": "La regla del 4% explicada con honestidad: de dónde viene (Bengen, 1994; el estudio Trinity, 1998), cómo funciona de verdad, el supuesto oculto del atajo de 25 veces, por qué importa el orden de los rendimientos, cómo han cambiado las estimaciones y qué cambia en India. Ejemplos ilustrativos; solo con fines educativos, no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Quanto dinheiro você precisa para se aposentar? 25x ou 33x?",
+   "summary": "A regra dos 4% explicada com honestidade: de onde veio (Bengen, 1994; o estudo Trinity, 1998), como funciona de fato, a suposição escondida no atalho de 25 vezes, por que a ordem dos retornos importa, como as estimativas mudaram e o que muda na Índia. Exemplos ilustrativos; apenas educativo, não é recomendação financeira."
+  },
+  "hi": {
+   "title": "रिटायर होने के लिए कितना पैसा चाहिए? 25x या 33x?",
+   "summary": "4% rule की ईमानदार व्याख्या: यह कहां से आया (Bengen, 1994; Trinity study, 1998), असल में कैसे काम करता है, 25 गुना वाले शॉर्टकट की छिपी धारणा, रिटर्न का क्रम क्यों मायने रखता है, Morningstar के अनुमान कैसे बदले, और भारत में क्या अलग है। उदाहरण केवल चित्रण हैं; सिर्फ़ शिक्षा के लिए, निवेश सलाह नहीं।"
+  },
+  "id": {
+   "title": "Berapa Uang yang Dibutuhkan untuk Pensiun? 25x atau 33x?",
+   "summary": "Aturan 4% dijelaskan dengan jujur: asal-usulnya (Bengen, 1994; studi Trinity, 1998), cara kerjanya yang sebenarnya, asumsi tersembunyi di balik jalan pintas 25 kali, mengapa urutan imbal hasil penting, bagaimana perkiraan para peneliti berubah, dan apa bedanya di India. Contoh hanya ilustrasi; untuk edukasi, bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Wie viel Geld brauchst du für den Ruhestand? 25x oder 33x?",
+   "summary": "Die 4-Prozent-Regel ehrlich erklärt: woher sie stammt (Bengen, 1994; die Trinity-Studie, 1998), wie sie wirklich funktioniert, die versteckte Annahme hinter dem 25-fachen, warum die Reihenfolge der Renditen zählt, wie sich die Schätzungen verändert haben und was in Indien anders ist. Beispiele sind Illustrationen; nur zur Bildung, keine Anlageberatung."
+  },
+  "fr": {
+   "title": "Combien d'argent faut-il pour la retraite ? 25x ou 33x ?",
+   "summary": "La règle des 4 % expliquée honnêtement : d'où elle vient (Bengen, 1994 ; l'étude Trinity, 1998), comment elle fonctionne vraiment, l'hypothèse cachée derrière le raccourci de 25 fois, pourquoi l'ordre des rendements compte, comment les estimations ont évolué et ce qui change en Inde. Exemples illustratifs ; à but éducatif, pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "25× OR 33×?",
+  "line": "How much do you need to retire?",
+  "tag": "THE 4% RULE, HONESTLY",
+  "color": "sand gold",
+  "photo": null,
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 1.6 s (tools/film_thumb.py): station 1A, HOW MUCH DO YOU NEED TO RETIRE? big, the two rows of hourglasses (25 vs 33⅓) with 25× ₹1.5 CRORE and 33⅓× ₹2 CRORE; before the honesty line appears (E(1) + 0.3), nothing mid-move, no '?' placeholders. Chosen by stage 4 at 540 px against a 1.2x tighter crop (cut the unit card and the rows) and the 22.2 s gap moment (busier, a ping ring, the strip)"
+ },
+ "currency": "INR (with $ twins)",
+ "scenes": [
+  {
+   "say": "How much money do you need to retire?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Count it in years of spending. Take a household that spends fifty thousand rupees a month: six lakh rupees a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The famous answer is twenty-five years' worth: one point five crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For forty thousand dollars a year, that is one million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Studies of India suggest as much as thirty-three years' worth: two crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That gap is fifty lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Which is right? It depends on things the famous rule quietly assumes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was built from one country's history. Which years almost broke it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One researcher's number for India is lower than four percent. Why?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And three things matter more than the number itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The famous number goes back to one paper, published in October nineteen ninety-four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its author, William Bengen, was a financial planner in the United States.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He tested a retirement starting in every year from nineteen twenty-six: fifty-one start years in all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each used real US returns and inflation, with half in stocks and half in Treasury notes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In year one, the retiree withdraws four percent of the starting pot.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After that, the rate is set aside. Each year takes last year's amount, plus inflation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not four percent of whatever is left.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His result: in no past case did the money run out in less than thirty-three years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The worst start year was nineteen sixty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start at four and a quarter percent instead, and it could run out in twenty-eight years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three percent, he wrote, was absolutely safe, to the extent history is a guide.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-eight, three professors at Trinity University ran a similar test.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With half in stocks, a four percent start survived ninety-five percent of past thirty-year periods.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is a count of the past, not a ninety-five percent promise for the future.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where does the famous twenty-five come from?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Turn four percent upside down and you get twenty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the shortcut: a pot of twenty-five times one year of spending.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three and a half percent means about twenty-nine times. Three percent, about thirty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the shortcut hides an assumption.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each year takes one twenty-fifth of the starting pot, in today's money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If the pot only keeps up with inflation, that lasts exactly twenty-five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not thirty. Twenty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Meanwhile, the money not yet spent keeps earning.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "To last thirty years, the pot must beat inflation by about one point three percent, every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With steady returns one point above inflation, a million dollars lasts about twenty-eight and a half years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two points above, about thirty-three and a half.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the rule spends your capital, and counts on growth to stretch it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At three percent, the pot lasts thirty years even if returns trail inflation slightly.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But real markets do not move steadily.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the order of good and bad years can matter more than their average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Meet two retirees with one million dollars each.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each takes forty thousand dollars in year one, then three percent more every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Both get the same thirty yearly returns, averaging six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Only the order differs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Retiree A gets the three bad years first: minus twenty, minus ten, then minus six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then twenty-seven years of plus eight percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Retiree A's money runs out in year twenty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Retiree B gets the same bad years last, and ends with about one point eight million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same returns. Same average. Opposite order.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Early losses hurt most: withdrawals sell while prices are down, and that money never gets to recover.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bengen called planning on averages a logical fallacy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Morningstar's simulations show the same pattern.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nearly seventy percent of its failed cases had lost money by the end of year five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After five good years, the chance of running out later was only about four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Inflation can do the same damage early.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The worst start year that Bengen found saw prices rise more than twenty-five percent in its first five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even so, a four percent start from that year lasted thirty-three years in his test.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Those were the years that almost broke the rule. So what do researchers say today?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since twenty twenty-one, the research firm Morningstar has estimated a safe starting rate for new US retirees every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its estimates: three point three percent, then three point eight, four, three point seven and three point nine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In December twenty twenty-six: four point one percent, a record for its annual report.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why does it move? When bond yields rise, the estimate tends to rise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When shares look expensive, it tends to fall.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It also assumes a lot: thirty years, a nine-in-ten chance of money left, about forty percent in stocks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And no taxes or fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In its previous report, one percent a year in fees cut three point nine percent to three point four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A longer retirement needs a lower start: for thirty-five years, three point five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bengen himself has since raised his figure to four point seven percent, using more kinds of investments.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But America had an unusually good century for investors.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Across seventeen countries' histories, one study found four percent would have been safe in only four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now take the rule to India.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over twenty-five recent years, prices in India rose about six point one percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the US, about two point six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At six percent a year, fifty thousand rupees a month becomes about two point seven lakh a month by year thirty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At three percent, forty thousand dollars a year becomes about ninety-four thousand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With steady seven percent returns, one point five crore at four percent runs out in year twenty-nine, at age eighty-eight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At three percent, two crore still holds about three point two crore at ninety: about fifty-six lakh in today's money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's why researchers test lower rates for India.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ravi Saraogi found that four percent ran out early in nearly a third of his simulated cases.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A later paper with Rajan Raju suggested a safer range: three to three and a half percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's twenty-nine to thirty-three times a year of spending.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Time matters too. An Indian who reaches sixty lives about eighteen more years, on average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But an average is not a plan: about one in four live past eighty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For a couple, it's close to a coin flip that at least one of them does.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And under the E P S ninety-five pension scheme, more than half of pensioners got under fifteen hundred rupees a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So is the only answer to save more?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No. Three things matter more than the number itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One: flexibility.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bengen also showed that a retiree who cut spending by just five percent early on had twenty percent more wealth twenty years later.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Morningstar found flexible spending methods allowed starting rates as high as five point seven percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The trade-off: spending that rises and falls with the markets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And unlike markets, Bengen noted, spending is something a retiree controls.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: other income.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At four percent, every lakh rupees a year from work, rent or a pension cuts the pot you need by twenty-five lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every ten thousand dollars a year cuts it by a quarter of a million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: income that is guaranteed, like a pension or an annuity.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "US Social Security even rises with prices every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each of these lowers the number you need, or makes it safer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can you honestly take from all this?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Know your yearly spending. The number is a multiple of it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Treat twenty-five times as a starting estimate from US history, not a promise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Check what any estimate assumes: how many years, what inflation, what fees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In India, plan for higher inflation and a long life: a lower start, or more flexibility.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Starting early makes every part of this easier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And look at it again every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The limits: this is past data, the future is unknown, and taxes, fees and health costs vary.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It's a rule of thumb to start from, not advice for anyone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty-five years of spending, or thirty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The difference is inflation, time and flexibility.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And it all starts from one figure: what you spend in a year.",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

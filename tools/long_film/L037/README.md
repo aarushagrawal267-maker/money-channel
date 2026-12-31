@@ -46,3 +46,20 @@ Stage 3 (30 Dec 2026, chapters IV-V):
   heroes37_s3.py       hero / typed of lines 59-86 (asserts id / text / spoken / gap_after of all 110 lines against
                        script_voiced.json); then run make_beats.py
   facts/stage3_block.py  the source of the STAGE-3 BLOCK
+
+Stage 4 (30-31 Dec 2026, chapter VI, the finale, sound, render, pipeline):
+  insert_block37_s4.py facts/stage4_block.py -> facts.py between "# >>> STAGE-4 BLOCK BEGIN" / "# <<< STAGE-4 BLOCK END";
+                       asserts everything outside the block is stage 3's facts.py byte for byte (md5 aea9f12c...);
+                       re-runnable; writes atomically (temp + rename); optional argument: a dev copy's facts.py
+  heroes37_s4.py       hero / typed of lines 87-110 (asserts id / text / spoken / gap_after of all 110 lines); then make_beats
+  facts/stage4_block.py  the source of the STAGE-4 BLOCK;  items/stage4_items.py  the items appended to items.py
+                       (Lever, TrimRow, ShareTubes, DashTubes, Glint, GlowBox)
+  cuekinds37.py        the items' own sound cues counted by item class and kind (for finale.py's VOICE table)
+  camcmp37.py, pixcmp37.py   two builds compared before the render's cut (camera / focus per frame; pixels at 1080p)
+  mix_check35.py       Whisper medium.en (beam 5) on the final mix line by line (L036's; WT=<threads> env added)
+  measure_desc37.py    the description as pipeline/upload.py build_body builds it (with the chapters), in bytes
+The film folder holds the rest: chapters/ch06.py, chapters/finale.py (+ _sound), make_sfx.py, make_score.py, mix_final.py,
+burn_captions_end.py, render_final.py.
+  line_retest37.py     Whisper medium.en on ONE line of the mix and of the bare voice in four windows (masking vs decoder chance)
+  review37.py          review sheets from out/final.mp4 (24 evenly spaced frames, the stations, the turns, the end screen)
+  endcheck35.py        (L036's) the right 40 % of the frame in the end-screen window: the largest local edge (type 100+, grain ~10)

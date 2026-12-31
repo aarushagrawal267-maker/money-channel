@@ -115,24 +115,35 @@ rack of tubes, the 4% column, 95%, "43 past periods counted, not a forecast").
   labelled). 5E (85) EPS-95: 60% of 8.15 million pensioners under ₹1,500 a month (31 Mar 2025). No red, no sirens.
 - 5F (86) NEXT: VI.
 
-### VI · THE LEVERS AND THE LESSON (row 6, LEFT; lines 87-107; stage 4) — pays OPEN QUESTION C
-- 6A (87-92) **stand up LyingGlass "C"**; lever 1 flexibility: Bengen's 5% cut -> 20% more wealth twenty years on
-  (`F.CUT_S`); Morningstar's flexible methods up to 5.7% (Dec 2025), with spending that moves; Bengen's "factors the
-  client controls completely: his spending" (RECREATION).
-- 6B (93-95) lever 2 other income: ₹1 lakh a year = ₹25 lakh less pot at 4% (glasses removed from the row); $10,000 =
-  $250,000 (`F.OTHER_INCOME_S`). 6C (96-98) lever 3 guaranteed income (pension, annuity: concepts only; US Social
-  Security's yearly cost-of-living raise).
-- 6D-6F (99-107) the lessons (`F.LESSONS`, drafts) and the limits (`F.LIMITS`), each beside the object that taught it;
-  NOT_ADVICE + PAST_RESULTS also in the world on 6F.
+### VI · THE LEVERS AND THE LESSON (row 6, LEFT; lines 87-107; BUILT in stage 4) — pays OPEN QUESTION C
+As built (`chapters/ch06.py`; STATE.md "What chapter 6 contains"): a brass SIGNAL-BOX LEVER per lever (`items.Lever`,
+numbered 1-3, pulled over on its word) is the chapter's motif.
+- 6A (87-92) THREE LEVERS; a NEW LyingGlass "C" stands up on "matter" (ringed; QUESTION C card, ANSWERED: LEVERS 1, 2 AND
+  3); LEVER 1 on "flexibility"; Bengen's 1929 retiree (A 5% CUT IN 1930 / 20% MORE WEALTH BY 1949, two lying tubes 100 vs
+  120); Morningstar (published Dec 2025) 3.9% steady vs up to 5.7% flexible on one 0-6% scale; TRADE-OFF: YEARLY SPENDING
+  MOVES (eight glasses whose sand rises and falls, ILLUSTRATION); for line 92 Bengen's "controls completely: his spending"
+  on a RECREATION page in the card's place.
+- 6B (93-95) LEVER 2 · OTHER INCOME: two rows of 25 glasses (₹6 lakh / $40,000, separate examples) from which ≈ 4.2 and
+  6¼ glasses lift away (`items.TrimRow`): ₹25 LAKH LESS POT / $250,000 LESS (COMPUTED at 4%).
+- 6C (96-98) LEVER 3 · GUARANTEED INCOME (concepts only): twelve tubes, one per year, taller with prices; a brass rail
+  pours a gold guaranteed share that first stays flat, then rises in step on "rises" (`items.ShareTubes`); SOCIAL SECURITY
+  (US) / A YEARLY COST-OF-LIVING RAISE (Morningstar, 3 Dec 2025); EACH LEVER: A LOWER NUMBER OR A SAFER ONE.
+- 6D (99-103) WHAT TO TAKE AWAY, a 2 x 2 of numbered lessons beside callback objects (one glass x 25; 1C's ruler of 51
+  start years; 4C's tags YEARS / INFLATION / FEES; 5A's thermometer and 5C's 3-3.5%).
+- 6E (104-106) START EARLY (two schematic rows) · REVIEW YEARLY (five glasses ringed one a year) · THE LIMITS (past tubes
+  to a dashed TODAY line, dashed tubes with '?', a siphon: 1% fees 3.9% to 3.4%).
+- 6F (107) A STARTING POINT, / NOT PERSONAL ADVICE over 1A's two rows (25× / 33⅓×); NOT_ADVICE + PAST_RESULTS painted in
+  the world; the gold arrow out LEFT.
 
-### The finale (lines 108-110; stage 4: chapters/finale.py)
-Line 107's 3.6 s gap is the lift-off from U6. The camera pulls back to the WHOLE WALL of shelves (all six rows at once),
-1A's two rows (25 vs 33⅓) glowing at the top left, the three stood-up glasses A B C glowing where they were answered;
-lines 108-110 spoken over it ("Twenty-five years of spending, or thirty-three. The difference is inflation, time and
-flexibility. And it all starts from one figure: what you spend in a year."). **End screen: the last 16.0 s from
-L(108) - 0.4 (`meta.json` end_screen): the wall sits 6-54 % across, above the captions; the right 40 % stays the dark
-room beyond the shelving.** The placeholder finale in scene.py already parks the camera there (`ctx.CAM_END`,
-`ctx.Z_END`).
+### The finale (lines 108-110; BUILT in stage 4: chapters/finale.py)
+Line 107's 3.6 s gap: the turn onto U6 (stage 1's PAYOFF[6] sign-written), then ONE zoom about a fixed point to the WHOLE
+WALL at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across); every station's small type fades as it begins, the veils
+lift, the board's legend card is left out. Line 108: 1A's two rows glow gold (25 on "Twenty-five", 33⅓ on
+"thirty-three"); line 109: three glints (5A's thermometers on "inflation", 5D's tokens on "time", 6A's lever on
+"flexibility"); line 110: 6D's one big glass glints and glows on "spend". From L(108) + 0.1 the closing rows FOR EDUCATION
+ONLY · NOT FINANCIAL ADVICE / PAST RESULTS DON'T GUARANTEE FUTURE RETURNS under the wall (left of 53 %, 65.5 / 69.5 %
+down). **End screen: the last 16.0 s from L(108) - 0.4: the right 40 % is the plain dark room** (the top-right honesty
+line has faded by L(108) - 0.6; the end captions are centred under the wall).
 
 ## The turns (scene.py owns them; in each chapter's 2.8 s pause)
 At E(last) + 0.30 the payoff is sign-written into the U frame at the row's far end (kicker / line / gold accent line,
