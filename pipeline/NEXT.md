@@ -329,3 +329,5 @@
 - 31 Dec 03:45 UTC: daily upload check OK (52 due videos public and processed). L037 stage 4 had stopped at a usage limit (renders and sound scripts kept on disk); resumed the same agent. Next: L038 Maruti build after L037, then Shorts 184+. Shorts uploaded through Thu 21 Jan 22:30 IST; longs through Wed 27 Jan.
 
 - L037 retirement uploaded: 97xtGbYKvbA, private, publishAt 2027-01-29T18:00:00Z (Fri 29 Jan 23:30 IST), processed, thumbnail set. Masters and chunks deleted (output copy kept). Short 184 tax_refund_3366 in production; next long L038 Maruti (Mon 1 Feb).
+
+- Short 184 uploaded: iijQwo0aBZQ, private, publishAt 2027-01-22T01:00:00Z (Fri 22 Jan 06:30 IST), processed, thumbnail set. L038 Maruti stage 1 started.
