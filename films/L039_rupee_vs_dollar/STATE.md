@@ -122,7 +122,7 @@ channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`
   `tools/long_film/L039/voice_hash.txt`); a **STAGE-3 BLOCK** at the end of `facts.py` (`insert_block39_s3.py` +
   `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END`, below the STAGE-2 block and above
   the "later stages" line; the script asserts everything outside it equals stage 2's md5 f100aa66...). **md5 of facts.py
-  after stage 3: f07585cf6d455d675b7b38f2ed2baa24** (= stage 4's protected base). The block holds every on-screen string of
+  after stage 3: 7a1c85372c317d5040cde825b7f1b44c** (= stage 4's protected base; includes the reviewer's one-word fix S4E_LEG1 "NOW" -> "FIRST"). The block holds every on-screen string of
   IV-V (`S4A_*` ... `S4F_*`, `S4_RES*`, `S5A_*` ... `S5F_*`, `S5_CR*`, `S5_PAPER`) and the 3D / 3E note (`S3X_*`), dated source
   labels (`SRC_GOV0626` RBI · 5 JUN 2026, `SRC_GOV_DOC`, `SRC_WSS`, `SRC_FCNR`, `SRC_BOP_Q2`, `SRC_FRED`, `SRC_REER`), the
   QUOTES (`S4A_Q`, `S4C_Q1`, `S4C_Q2`: asserted word for word with stage 2's `_q`), `S4A_LOW_T` / `S4A_LOW_F` (= `LOW_2026_LABEL`
@@ -702,7 +702,7 @@ Word balance per stage: stage 1 (lines 1-24) 309 words / 101.5 s; stage 2 (25-51
   sits outside a push-in frame `t_in = lit_t`.
 
 - **From stage 3 (for stage 4)**: (1) facts: copy `insert_block39_s3.py` as `insert_block39_s4.py` with
-  **f07585cf6d455d675b7b38f2ed2baa24** as the protected base (strip the STAGE-4 block, keep the STAGE-2 and STAGE-3 blocks) and
+  **7a1c85372c317d5040cde825b7f1b44c** as the protected base (strip the STAGE-4 block, keep the STAGE-2 and STAGE-3 blocks) and
   new names `S6*` / `SF*` (the STAGE-3 block binds `SRC_GOV0626`, `SRC_GOV_DOC`, `SRC_WSS`, `SRC_FCNR`, `SRC_BOP_Q2`, `SRC_FRED`,
   `SRC_REER`, `S3X_*`, `S4*`, `S5*`, `TOKEN_X_RS1_CRORE`, `REL_PRICES_FY25`, `_RD`, `_jan26`, `_dx0`, `_dx1`, `_pr`). (2) **The
   answered ledgers stand at 3A (A), 4C (B) and 5F (C)**; 1C's three stay tied (`ctx.loops`) for 6F's recap. (3) 6C's habit 2 (a new
@@ -800,7 +800,7 @@ L035-L038: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`
 `insert_block39_s3.py` (+ `facts/stage3_block.py`; protected base = stage 2's md5 f100aa66...), `heroes39_s3.py` (hero / typed of
 52-80). Later stages: copy
 `insert_block39_s2.py` as `insert_block39_sN.py` with the previous stage's facts.py md5 as the protected base (stage 3:
-f100aa66...; stage 4: f07585cf...), and `heroes39_s3.py` as `heroes39_sN.py`.
+f100aa66...; stage 4: 7a1c8537...), and `heroes39_s3.py` as `heroes39_sN.py`.
 
 ## Known quirks and traps
 
@@ -846,7 +846,7 @@ f100aa66...; stage 4: f07585cf...), and `heroes39_s3.py` as `heroes39_sN.py`.
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-80) built, probed, checked (checks39 0 findings, rule439 only
       accepted exceptions, make_beats 0 warnings), stripped, 720p drafts with frames sheets; OPEN QUESTION B answered (4C), C (5F);
       the 3D / 3E honesty note (ch3); hero / typed of 52-80 (`heroes39_s3.py`); the STAGE-3 facts block (facts.py md5
-      f07585cf...); P05 cropped; recreations R7-R10; helpers in `tools/long_film/L039/`.
+      7a1c8537...); P05 cropped; recreations R7-R10; helpers in `tools/long_film/L039/`.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 81-95), the finale (`chapters/finale.py`, lines 96-97: back to 1A's rows, the
       inflation-gap line over the market years, the right 40 % empty for the last 16 s), continuity, sound and score, the full
       render with captions and its review, the thumbnail, `credits.md`, the pipeline files (`tools/film_spec.py`).
