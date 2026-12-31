@@ -84,6 +84,22 @@
    "words": "In order to create an Anand (milk production system) it is important to first find a Bombay (milk demand system).",
    "source": "Verghese Kurien, World Bank case study, May 2004 [KURIEN-WB-2004]",
    "label": "RECREATION · REAL WORDS"
+  },
+  {
+   "id": "R7",
+   "station": "4C",
+   "item": "RecCardLate",
+   "words": "External resource support is required for priming the pump and must be used to enable and enhance domestic production rather than to promote disabling dependence.",
+   "source": "Verghese Kurien, World Bank case study, May 2004 [KURIEN-WB-2004]",
+   "label": "RECREATION · REAL WORDS"
+  },
+  {
+   "id": "R8",
+   "station": "5D",
+   "item": "RecCardLate",
+   "words": "Under the Amul cooperative structure, 80% of the revenue generated from consumers is returned to its 3.6 million (36 lakh) milk producers.",
+   "source": "GCMMF statement, 11 Nov 2026, as reported by DeshGujarat [GCMMF-PRICE-NOV26] (GCMMF's own figure, not an audit)",
+   "label": "RECREATION · REAL WORDS"
   }
  ]
 }

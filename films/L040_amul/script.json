@@ -431,136 +431,136 @@
      "id": 52,
      "text": "In 1964, the government decided to copy the model nationally.",
      "spoken": "In nineteen sixty-four, the government decided to copy the model nationally.",
-     "hero": "4A PLAN: 1964: THE GOVERNMENT DECIDES TO COPY IT (no person named); 1965: NDDB AT ANAND",
-     "typed": "PLAN",
+     "hero": "4A: 3F's stamp (the Anand pattern) on the clay; 1964 lands on 'sixty-four'; THE DECISION lights on 'nationally' (nobody named) as copies of the stamp are pressed from 'copy'",
+     "typed": "A NATIONAL COPY · 1964 · THE DECISION · COPY IT ACROSS INDIA · V. KURIEN · WORLD BANK CASE STUDY · MAY 2004 · THE ANAND PATTERN · ILLUSTRATION · COPIES",
      "gap_after": 0.4
     },
     {
      "id": 53,
      "text": "The National Dairy Development Board was set up at Anand in 1965.",
      "spoken": "The National Dairy Development Board was set up at Anand in nineteen sixty-five.",
-     "hero": "4A PLAN: NDDB · SET UP 1965 · ANAND",
-     "typed": "PLAN",
+     "hero": "4A: a generic office (ILLUSTRATION) with its tin sign NDDB lights on 'Board', a dashed arrow from the copies; 1965 on 'sixty-five'",
+     "typed": "ILLUSTRATION · NDDB · 1965 · FOUNDED AT ANAND · AMUL DAIRY · HISTORY PAGE · PIB · 7 SEP 2022",
      "gap_after": 0.45
     },
     {
      "id": 54,
      "text": "India was short of milk. In 1968-69, it produced 21.2 million tonnes.",
      "spoken": "India was short of milk. In nineteen sixty-eight sixty-nine, it produced twenty-one point two million tonnes.",
-     "hero": "4B PLAN: India's milk bars in MILLION TONNES on a 0-260 axis spaced by real years: 21.2 (1968-69, PIB) lands first",
-     "typed": "PLAN",
+     "hero": "4B: the national milk chart (one axis from 0 to 260, bars spaced by real years): 17 (1950-51) on 'short', then 21.2 (1968-69) on 'twenty-one'",
+     "typed": "INDIA'S MILK · MILLION TONNES A YEAR · 0 50 100 150 200 250 · 1950 1970 1990 2010 · 17 · 21.2 · 1968-69 · PIB · 7 SEP 2022",
      "gap_after": 0.4
     },
     {
      "id": 55,
      "text": "By 1970, milk per person had fallen to 107 grams a day.",
      "spoken": "By nineteen seventy, milk per person had fallen to a hundred and seven grams a day.",
-     "hero": "4B PLAN: glasses to scale: 124 g (1950-51) -> 107 g (1970) - 'consumption' in the sources (label)",
-     "typed": "PLAN",
+     "hero": "4B: two glasses drawn to one scale fill: 124 G (1950-51) on 'milk', 107 G (1970) on 'hundred' (CONSUMPTION, the source's word)",
+     "typed": "CONSUMPTION, PER PERSON · G A DAY · PIB · 7 SEP 2022 · 1 GLASS = 500 G · TO SCALE · 1950-51 · 124 G · 1970 · 107 G",
      "gap_after": 0.45
     },
     {
      "id": 56,
      "text": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
      "spoken": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
-     "hero": "4C PLAN: OPERATION FLOOD · 1970-1996",
-     "typed": "PLAN",
+     "hero": "4C: OPERATION FLOOD lights on 'Operation'; PHASE I on 'first'; the gift laid out: powder sacks and butter-oil drums; four cities on a schematic map",
+     "typed": "OPERATION FLOOD · PHASE I · 1970–1980 · PAID FOR BY A GIFT · DELHI · MUMBAI · KOLKATA · CHENNAI · SCHEMATIC · NOT TO SCALE · PLACES ILLUSTRATIVE",
      "gap_after": 0.45
     },
     {
      "id": 57,
      "text": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
      "spoken": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
-     "hero": "4C PLAN: sacks of skimmed milk powder and drums of butter oil GIFTED BY THE EEC VIA THE WFP (generic, labelled) sold in the cities",
-     "typed": "PLAN",
+     "hero": "4C: the sacks and drums ping on 'powder' / 'butter'; THE GIFT chit lights on 'gifted'; on 'sold' they fly to the four cities",
+     "typed": "THE GIFT · SKIMMED MILK POWDER · BUTTER OIL · FROM THE EEC, THROUGH THE WFP · NDDB · OPERATION FLOOD · SOLD IN THE CITIES · S. NARAYANAN · THE INDIA FORUM · 2 DEC 2019",
      "gap_after": 0.4
     },
     {
      "id": 58,
      "text": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
      "spoken": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
-     "hero": "4C PLAN: the money becomes dairies in 18 MILKSHEDS linked to DELHI · MUMBAI · KOLKATA · CHENNAI (NDDB) - a map of India (make_map.py)",
-     "typed": "PLAN",
+     "hero": "4C: on 'money' coins fly out to the milksheds where 18 dairies (tanks) appear; 18 MILKSHEDS on 'eighteen'; milk routes flow to the cities from 'linked' (1D's stopped route, flowing now)",
+     "typed": "THE PROCEEDS BUILT DAIRIES · 18 MILKSHEDS · TIED TO THE 4 BIG CITIES · NDDB · OPERATION FLOOD",
      "gap_after": 0.4
     },
     {
      "id": 59,
      "text": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
      "spoken": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
-     "hero": "4C PLAN: Kurien's 'priming the pump' line on a RECREATION card (May 2004)",
-     "typed": "PLAN",
+     "hero": "4C: Kurien's words on a RECREATION card laid over the gift's place on 'Kurien's', marked on 'prime' and 'disabling'",
+     "typed": "V. KURIEN · MAY 2004 · [his words on outside help and dependence] · RECREATION · REAL WORDS · V. KURIEN · WORLD BANK CASE STUDY · MAY 2004",
      "gap_after": 0.45
     },
     {
      "id": 60,
      "text": "In 1973, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
      "spoken": "In nineteen seventy-three, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
-     "hero": "4D PLAN: 1973: SIX UNIONS -> GCMMF · ₹121 CRORE FIRST-YEAR SALES (GCMMF, 2023 statement); 6 -> 12 (2006) -> 18 (2023-26) ladder",
-     "typed": "PLAN",
+     "hero": "4D: 1973 on 'seventy-three'; six blank union plaques on 'six'; a federation depot (ILLUSTRATION) on 'formed'; ₹121 CRORE FIRST-YEAR TURNOVER; the union ladder steps 6 -> 12 -> 18 (label, year and source together)",
+     "typed": "1973 · 6 UNIONS · 1973 · GCMMF STATEMENT · 19 AUG 2023 · 12 UNIONS · 2006 · UNI · 20 MAR 2006 · 18 UNIONS · 2023–26 · FY2025-26 · GCMMF · 5 APR 2026 · GCMMF · TO MARKET JOINTLY · ₹121 CRORE · FIRST-YEAR TURNOVER · ILLUSTRATION",
      "gap_after": 0.4
     },
     {
      "id": 61,
      "text": "Later, World Bank loans were added.",
      "spoken": "Later, World Bank loans were added.",
-     "hero": "4D PLAN: WORLD BANK LOANS (five projects from Mar 1974; $360 million in Phase III)",
-     "typed": "PLAN",
+     "hero": "4D: THE WORLD BANK chit lights on 'World'; the first bar of village societies (13,300 by Mar 1981) rises",
+     "typed": "THE WORLD BANK · LOANS FROM MAR 1974 · 5 PROJECTS · $360 MILLION IN PHASE III · WORLD BANK OED · 1998 · V. KURIEN · MAY 2004 · 13,300 · MAR 1981",
      "gap_after": 0.4
     },
     {
      "id": 62,
      "text": "When it ended in 1996, there were about 73,000 village co-operatives. The cost: about 1,700 crore rupees.",
      "spoken": "When it ended in nineteen ninety-six, there were about seventy-three thousand village co-operatives. The cost: about seventeen hundred crore rupees.",
-     "hero": "4D PLAN: village co-operatives 13,300 -> 34,500 -> 72,500 (Kurien's table) ≈ 73,000 BY 1996; ≈ ₹1,700 CRORE OVER 26 YEARS",
-     "typed": "PLAN",
+     "hero": "4D: the bars step 34,500 (Mar 1985) -> 72,500 (Mar 1996, on 'ninety-six'); ≈ 73,000 on 'seventy-three'; ≈ ₹1,700 CRORE on 'seventeen'",
+     "typed": "VILLAGE SOCIETIES IN THE SCHEME · 34,500 · MAR 1985 · 72,500 · MAR 1996 · V. KURIEN · MAY 2004 · TABLE 2 · ≈ 73,000 · BY 1996 · PIB · 7 SEP 2022 · ≈ ₹1,700 CRORE · 3 PHASES · 1970–1996 · NOMINAL · TABLE 2 · AMUL DAIRY",
      "gap_after": 0.45
     },
     {
      "id": 63,
      "text": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
      "spoken": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
-     "hero": "4E PLAN: growth UNDER 1% A YEAR -> OVER 4% A YEAR (World Bank OED, 1998)",
-     "typed": "PLAN",
+     "hero": "4E: the camera arrives pushed in on the low bars, Operation Flood shaded; bars rise through the scheme; UNDER 1% on 'under', OVER 4% on 'over' (World Bank OED, 1998)",
+     "typed": "OPERATION FLOOD · 1970–1996 · 17 · 21.2 · 30.4 · 51.4 · 66.2 · UNDER 1% · A YEAR · 1951–69 · OVER 4% · A YEAR · 1971–94 · WORLD BANK OED · 1998",
      "gap_after": 0.45
     },
     {
      "id": 64,
      "text": "By 1998, India was the world's largest milk producer.",
      "spoken": "By nineteen ninety-eight, India was the world's largest milk producer.",
-     "hero": "4E PLAN: LARGEST PRODUCER SINCE 1998 (PIB)",
-     "typed": "PLAN",
+     "hero": "4E: a neel line at 1998; LARGEST PRODUCER on 'largest', SINCE 1998 on 'ninety-eight' (PIB); the 2010-11 and 2020-21 bars rise",
+     "typed": "LARGEST PRODUCER · SINCE 1998 · PIB · 25 NOV 2024 · 121.8 · 210",
      "gap_after": 0.4
     },
     {
      "id": 65,
      "text": "In 2025-26, it produced 253.81 million tonnes, about twelve times as much as before Operation Flood.",
      "spoken": "In twenty twenty-five twenty-six, it produced two hundred and fifty-three point eight one million tonnes, about twelve times as much as before Operation Flood.",
-     "hero": "4E PLAN: the bar for 2025-26: 253.81 MILLION TONNES (BAHS 2026 · RELEASED 26 NOV 2026); ×12 SINCE 1968-69 (COMPUTED); Operation Flood shaded 1970-1996",
-     "typed": "PLAN",
+     "hero": "4E: the 2025-26 bar shoots up to 253.81 on 'two hundred' and the camera pulls back (the reveal); ×12 on 'twelve' as twelve 1968-69 bars are marked on it",
+     "typed": "253.81 · MILLION TONNES · 2025-26 · BAHS 2026 · RELEASED 26 NOV 2026 · ×12 · SINCE 1968-69 · COMPUTED · INDIA'S MILK · MILLION TONNES A YEAR · BARS: PIB · 7 SEP 2022 · NDDB · BAHS 2026",
      "gap_after": 0.4
     },
     {
      "id": 66,
      "text": "It now makes a whole year of that old output in about a month.",
      "spoken": "It now makes a whole year of that old output in about a month.",
-     "hero": "4E PLAN: ALL OF 1968-69's MILK IN ≈ 30 DAYS NOW (COMPUTED)",
-     "typed": "PLAN",
+     "hero": "4E: the bar's bottom twelfth lights; ≈ 30 DAYS on 'month' (COMPUTED)",
+     "typed": "≈ 30 DAYS · FOR ALL OF 1968-69's MILK, NOW · COMPUTED · 21.2 ÷ 253.81 × 365",
      "gap_after": 0.45
     },
     {
      "id": 67,
      "text": "Milk available per person: 492 grams a day, against a world average of 333.",
      "spoken": "Milk available per person: four hundred and ninety-two grams a day, against a world average of three hundred and thirty-three.",
-     "hero": "4F PLAN: glasses: 492 G A DAY vs WORLD 333 G (DAHD, Dec 2026) · AVAILABILITY, NOT WHAT EACH PERSON DRINKS",
-     "typed": "PLAN",
+     "hero": "4F: the same glasses: 492 G A DAY on 'four' (India, 2025-26), 333 G on 'three' (world average), level lines to their labels; AVAILABILITY lights on 'available'",
+     "typed": "INDIA VS THE WORLD · 492 G A DAY · INDIA · 2025-26 · BAHS 2026 · RELEASED 26 NOV 2026 · 333 G · WORLD AVERAGE · DAHD YEAR-END REVIEW · DD NEWS · 16 DEC 2026 · 1 GLASS = 500 G · TO SCALE · AVAILABILITY · NOT WHAT EACH PERSON DRINKS · = PRODUCTION ÷ POPULATION",
      "gap_after": 0.55
     },
     {
      "id": 68,
      "text": "So what did the Gujarat federation become?",
      "spoken": "So what did the Gujarat federation become?",
-     "hero": "4F PLAN: hand-off: NEXT: V; the turn to U4 / J5",
-     "typed": "PLAN",
+     "hero": "4F: NEXT and the neel arrow out LEFT; then the turn: U4, across the cart track to J5",
+     "typed": "NEXT: V · AMUL TODAY · (U4) CLOSED IV · OPERATION FLOOD / 21.2 TO 253.81 MILLION TONNES / GIFTED POWDER BUILT DAIRIES",
      "gap_after": 2.8
     }
    ]
@@ -572,72 +572,72 @@
      "id": 69,
      "text": "Here is Amul by its own latest full-year figures, for 2025-26, released on 5 April 2026.",
      "spoken": "Here is Amul by its own latest full-year figures, for twenty twenty-five twenty-six, released on the fifth of April, twenty twenty-six.",
-     "hero": "5A PLAN: FY2025-26 · GCMMF · 5 APR 2026 (the date first)",
-     "typed": "PLAN",
+     "hero": "5A: the date first: FY2025-26 on 'twenty', RELEASED 5 APR 2026 on 'fifth'; two closed ledgers (GCMMF / AMUL BRAND)",
+     "typed": "ITS OWN BOOKS · FY2025-26 · RELEASED 5 APR 2026 · GCMMF · AMUL BRAND",
      "gap_after": 0.45
     },
     {
      "id": 70,
      "text": "The federation's own sales: 73,450 crore rupees, up 11.4%.",
      "spoken": "The federation's own sales: seventy-three thousand four hundred and fifty crore rupees, up eleven point four percent.",
-     "hero": "5A PLAN: GCMMF'S OWN SALES ₹73,450 CRORE (+11.4%) (dated label)",
-     "typed": "PLAN",
+     "hero": "5A: the first ledger opens on 'own': ₹73,450 CRORE on 'seventy-three', +11.4% on 'eleven'",
+     "typed": "GCMMF'S OWN SALES · THE FEDERATION ALONE · ₹73,450 CRORE · +11.4% · ON ₹65,911 CRORE · FY2024-25 · FY2025-26 · GCMMF · 5 APR 2026",
      "gap_after": 0.4
     },
     {
      "id": 71,
      "text": "Everything sold under the Amul brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
      "spoken": "Everything sold under the Amool brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
-     "hero": "5A PLAN: AMUL BRAND (GCMMF + UNIONS): OVER ₹1 LAKH CRORE · OVER $10 BILLION (two measures, labelled, never joined)",
-     "typed": "PLAN",
+     "hero": "5A: the second ledger opens on 'Everything': OVER ₹1 LAKH CRORE on 'over', OVER $10 BILLION on the second 'Over' (a second measure, its own label, never added)",
+     "typed": "AMUL BRAND · GCMMF + MEMBER UNIONS · OVER ₹1 LAKH CRORE · OVER $10 BILLION · FY2025-26 · GCMMF · 5 APR 2026 · TWO MEASURES · NEVER ADDED TOGETHER",
      "gap_after": 0.45
     },
     {
      "id": 72,
      "text": "Thirty-six lakh farmers, eighteen unions, about 3.1 crore litres of milk a day.",
      "spoken": "Thirty-six lakh farmers, eighteen unions, about three point one crore litres of milk a day.",
-     "hero": "5B PLAN: 36 LAKH FARMERS · 18 UNIONS · 3.1 CRORE L A DAY = 12.4 POOLS (callback to 1A's pools)",
-     "typed": "PLAN",
+     "hero": "5B: 36 LAKH on 'thirty-six', 18 on 'eighteen' and one pool of milk; on 'three' 3.1 CRORE L A DAY and the other pools pop in to 12.4 (1A's pools return); the 1948 can ringed",
+     "typed": "36 LAKH · FARMERS · 18 · UNIONS · FY2025-26 · GCMMF · 5 APR 2026 · 3.1 CRORE L A DAY · = 12.4 POOLS · 1 POOL = 10,000 CANS · OLYMPIC POOL · 50 × 25 × 2 M · 25 LAKH LITRES · THE 1948 DAY · ONE CAN",
      "gap_after": 0.45
     },
     {
      "id": 73,
      "text": "After inflation, the federation's sales are about fifteen times its first year's.",
      "spoken": "After inflation, the federation's sales are about fifteen times its first year's.",
-     "hero": "5B PLAN: two bars in 2025 rupees: 1973 ≈ ₹4,780 CRORE vs FY2025-26 ₹73,450 CRORE: ≈ 15× AFTER INFLATION (COMPUTED · CPI, WORLD BANK)",
-     "typed": "PLAN",
+     "hero": "5C: one brass coin = 1973 in 2025 rupees; 15.4 coins for FY2025-26 arrive on 'federation'; ≈ 15× on 'fifteen' (COMPUTED); the 1973 coin ringed on 'first'",
+     "typed": "IN REAL TERMS · 1973 · FIRST YEAR · ₹121 CRORE THEN · ≈ ₹4,780 CRORE IN 2025 RUPEES · FY2025-26 · ₹73,450 CRORE · 1 COIN = ≈ ₹4,780 CRORE (2025 ₹) · ≈ 15× · AFTER INFLATION · COMPUTED · CPI, WORLD BANK",
      "gap_after": 0.45
     },
     {
      "id": 74,
      "text": "Where does the money go? In November 2026, the federation said 80% of what consumers pay goes back to farmers.",
      "spoken": "Where does the money go? In November twenty twenty-six, the federation said eighty percent of what consumers pay goes back to farmers.",
-     "hero": "5C PLAN: answer B (part 2): one bar of 100 with 80 in the farmers' colour: GCMMF SAYS 80% OF CONSUMER REVENUE GOES BACK TO FARMERS (GCMMF STATEMENT · 11 NOV 2026); a NEW SealedCan B opened",
-     "typed": "PLAN",
+     "hero": "5D: a bar of 100 squares, 80 light and 80% lands on 'eighty' with its attribution; GCMMF's words on a RECREATION card; ANSWER B, PART 2: a NEW sealed can B cut open on 'farmers' and ringed",
+     "typed": "WHERE THE RUPEES GO · 100 SQUARES = ₹100 PAID BY CONSUMERS · 80% · TO FARMERS, GCMMF SAYS · GCMMF STATEMENT · 11 NOV 2026 · GCMMF'S OWN FIGURE · NOT AN AUDIT · GCMMF · 11 NOV 2026 · VIA DESHGUJARAT · [GCMMF's own words] · RECREATION · REAL WORDS · B · PART 2 OF 2 · THE RUPEES: 80% TO FARMERS · BY GCMMF'S OWN ACCOUNT",
      "gap_after": 0.4
     },
     {
      "id": 75,
      "text": "That is its own figure, not an independent audit.",
      "spoken": "That is its own figure, not an independent audit.",
-     "hero": "5C PLAN: ITS OWN FIGURE · NOT AN AUDIT",
-     "typed": "PLAN",
+     "hero": "5D: NOT AN AUDIT underlined on 'audit'",
+     "typed": "(the 80% labels hold)",
      "gap_after": 0.5
     },
     {
      "id": 76,
      "text": "And for all that size, it handles only about one litre in every twenty of India's milk.",
      "spoken": "And for all that size, it handles only about one litre in every twenty of India's milk.",
-     "hero": "5D PLAN: 20 milk drops (or 20 pools?) with ONE lit: ≈ 1 LITRE IN 20 OF INDIA'S MILK (COMPUTED · APPROXIMATE)",
-     "typed": "PLAN",
+     "hero": "5E: arrives pushed in on ONE big milk drop (India's milk); on 'one' it splits into 20 drops, one lit neel, and the camera pulls back (the reveal): ≈ 1 LITRE IN 20 (COMPUTED · APPROXIMATE)",
+     "typed": "INDIA: 253.81 MILLION TONNES · INDIA'S MILK · 2025-26 · BAHS 2026 · RELEASED 26 NOV 2026 · GCMMF: 3.1 CRORE L A DAY · FY2025-26 · GCMMF · 5 APR 2026 · EACH DROP = 1/20 OF THE TOTAL · ≈ 1 LITRE IN 20 · OF ALL MILK MADE IN INDIA · COMPUTED · APPROXIMATE · 3.1 CRORE L × 365 × 1.03 KG ÷ 253.81 MILLION TONNES",
      "gap_after": 0.5
     },
     {
      "id": 77,
      "text": "So why did it work, and where does it fall short?",
      "spoken": "So why did it work, and where does it fall short?",
-     "hero": "5F PLAN: hand-off: NEXT: VI; the turn to U5 / J6",
-     "typed": "PLAN",
+     "hero": "5F: the pattern's stamp pings on 'work'; a still-sealed can C lights on 'short'; NEXT and the neel arrow out RIGHT; then the turn: U5, across the cart track to J6",
+     "typed": "THE ANAND PATTERN · LIMITS · WHERE THE COPIES STRUGGLED · OPENED IN VI · NEXT: VI · WHY IT WORKED · (U5) CLOSED V · AMUL TODAY / ITS OWN FIGURES, EACH DATED / ≈ 1 LITRE IN 20 OF INDIA'S MILK · COMPUTED",
      "gap_after": 2.8
     }
    ]

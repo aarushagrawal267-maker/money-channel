@@ -47,3 +47,9 @@ Stage 2 (31 Dec 2026):
                        a quick look at a new item without building the film
 Stage 3: copy insert_block40_s2.py as insert_block40_s3.py with STAGE2's facts.py md5 (in STATE.md) as the protected base and
 the block markers renamed; copy heroes40_s2.py as heroes40_s3.py for lines 52-77.
+
+Stage 3 (31 Dec 2026):
+  insert_block40_s3.py (+ facts/stage3_block.py: the STAGE-3 BLOCK; protected base = stage 2's facts.py md5
+                       045e55e38c3087920d85c1aefac4d12b: everything outside the STAGE-3 markers, the STAGE-2 BLOCK included)
+  heroes40_s3.py       hero / typed of lines 52-77 (chapters IV-V); asserts the voice fields against script_voiced.json;
+                       then run make_beats.py (0 warnings)

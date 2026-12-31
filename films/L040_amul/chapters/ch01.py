@@ -19,7 +19,7 @@ Facts from ctx.F only; every figure lands at once on its word (a lit chit, a lit
 """
 import kit
 
-from items import (ACC, ACC_DK, FINK, FMUTE, GHOST, INK, MUTE, AidCrate, Arrow, Barrier, Buffalo, CanGrid, CanZoom, Chit,
+from items import (ACC, ACC_DK, FINK, FMUTE, GHOST, INK, MUTE, AidCrate, Arrow, Barrier, BuffaloTop, CanGrid, CanZoom, Chit,
                    DayChits, HandPrints, LitTxt, MilkRoute, Paint, Pin, Ping, RecCard, Ring, RubberStamp, Rule, SealedCan,
                    Spanner, Spill, TestBottle, TinSign, Veil, _hash, draw_can)
 from engine import Item, ramp
@@ -134,9 +134,11 @@ def build(film, doc, ctx):
     add(TestBottle(x - 1240, obj_y, 360, tB, rot=-14, lit_t=tw[1]))
     add(Spanner(x - 860, obj_y + 10, 330, tB, rot=24, lit_t=tw[2]))
     add(AidCrate(x - 510, obj_y, 250, 190, tB, lit_t=tw[3], rot=-5))
-    add(Buffalo(x - 220, obj_y + 20, 330, tB, rot=-8, lit_t=tw[4]))
+    BX_, BY_ = x - 330, obj_y + 230                        # the buffalo (BuffaloTop: horns, ears and tail read at 1080p)
+    add(BuffaloTop(BX_, BY_, 560, tB, rot=-6, lit_t=tw[4]))
     for k, tk in enumerate(tw):
-        add(Ping((x - 1640, x - 1240, x - 860, x - 510, x - 220)[k], obj_y, tk, r=110, rings=1, sfx=False))
+        add(Ping((x - 1640, x - 1240, x - 860, x - 510, BX_)[k], obj_y if k < 4 else BY_, tk, r=110 if k < 4 else 190,
+                 rings=1, sfx=False))
     # the three open questions: sealed cans, tags A B C, a question chit beside each
     tq = [W(7, "sink"), W(8, "brand"), W(9, "everywhere")]
     for k, key in enumerate(("A", "B", "C")):

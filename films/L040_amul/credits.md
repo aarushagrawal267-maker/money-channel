@@ -13,6 +13,8 @@ generic illustrations, not records. No logo, mascot or advertisement of Amul / G
 - R4 (2F): "The SNF surplus was created by the powder plant and was a source of powerful competitive advantage vis-à-vis the traditional competitors." - Verghese Kurien, World Bank case study, May 2004.
 - R5 (3D): "They can hire me, they can fire me." - Verghese Kurien, recalling 1964, World Bank case study, May 2004.
 - R6 (3D): "In order to create an Anand (milk production system) it is important to first find a Bombay (milk demand system)." - Verghese Kurien, World Bank case study, May 2004.
+- R7 (4C): "External resource support is required for priming the pump and must be used to enable and enhance domestic production rather than to promote disabling dependence." - Verghese Kurien, World Bank case study, May 2004.
+- R8 (5D): "Under the Amul cooperative structure, 80% of the revenue generated from consumers is returned to its 3.6 million (36 lakh) milk producers." - GCMMF statement, 11 Nov 2026, as reported by DeshGujarat (its own figure, not an audit).
 
 ## Fonts (SIL Open Font License 1.1; fonts/LICENSES.txt)
 Baloo Bhai 2 (Ek Type), Hind Vadodara (Indian Type Foundry), Rasa (Rosetta Type Foundry), from github.com/google/fonts.

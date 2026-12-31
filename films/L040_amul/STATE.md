@@ -1,6 +1,14 @@
 # L040_amul: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (31 Dec 2026 UTC). Stage 2 built chapters II (`chapters/ch02.py`, lines 24-38) and III (`chapters/ch03.py`,
+STATE: STAGE 3 DONE (31 Dec 2026 UTC). Stage 3 built chapters IV (`chapters/ch04.py`, lines 52-68) and V (`chapters/ch05.py`,
+lines 69-77) to the full standard (OPEN QUESTION B part 2 answered in 5D), fixed 1B's buffalo (now `BuffaloTop`, horns, ears
+and tail readable at 1080p), added a STAGE-3 BLOCK at the end of facts.py, hero / typed of lines 52-77, 12 new items at the end
+of items.py, recreations R7-R8, self-review (contact sheets, strips, 1080p landing sheets, two 720p drafts with frames sheets,
+checks40 0 findings over 0-365 s, rule440 only the accepted card quotes, make_beats 0 warnings). The voice was not touched.
+Chapter VI and the finale are placeholders. Nothing is uploaded, scheduled, committed or pushed. **md5 of facts.py after stage 3:
+3d59d600772e91e9e027971c4f355ae3** (= stage 4's protected base).
+
+Stage 2 (same day) built chapters II (`chapters/ch02.py`, lines 24-38) and III (`chapters/ch03.py`,
 lines 39-51) to the full standard (OPEN QUESTION A answered in 2F, B part 1 in 3D), a STAGE-2 BLOCK at the end of facts.py,
 hero / typed of lines 24-51, 22 new items at the end of items.py, recreations R3-R6, self-review (contact sheets, strips,
 1080p landing crops, two 720p drafts, checks40 0 findings, rule440 only the accepted card quotes, make_beats 0 warnings). The
@@ -120,6 +128,158 @@ questions, a milk route whose flow stops, day chits that flip, rubber stamps, sp
 for real words. **ONE accent: NEEL** (the light indigo-blue of a lime-and-indigo wall wash). Type: Baloo Bhai 2 (fig / head),
 Hind Vadodara (cond / condb / label), Rasa (serif): the Gujarati members of their families. New for the channel (checked
 against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 3, 31 Dec 2026)
+
+- **1B fix** (`chapters/ch01.py`, the only change there): the "buffaloes" object is now `BuffaloTop(x - 330, y + 440, 560,
+  rot=-6)` (barrel, hook bones, ears, crescent horns, tail; s 330 -> 560 px, set a little below the row of objects, clear of the
+  crate and of sealed can C), its ping moved with it; re-probed at 1080p (`out/check_1b_buffalo.jpg`, t = 39.0 s): reads as a
+  buffalo. checks40 over 22-41 s: 0 findings. Everything else in 1B unchanged.
+- `chapters/ch04.py` and `chapters/ch05.py` (below); hero / typed of lines 52-77 (`heroes40_s3.py`; make_beats **0 warnings**;
+  text / spoken / gap_after / id of all 95 lines asserted unchanged against `script_voiced.json`; the frozen voice files' md5s
+  re-checked OK against `voice_hash.txt`); a **STAGE-3 BLOCK** at the end of `facts.py` (`insert_block40_s3.py` +
+  `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END`; the script asserts everything
+  outside the block equals stage 2's md5 045e55e3..., the MODEL, FILM and STAGE-2 BLOCKS included). It holds every on-screen
+  string of IV-V (`S4A_*` ... `S4F_*`, `S5A_*` ... `S5F_*`), the chart series `CHART` / `CHART_LBL` (8 bars from INDIA_MILK_MT with
+  their sources), source labels `SRC_NDDB_OF`, `SRC_GCMMF23` ("GCMMF STATEMENT · 19 AUG 2023", the ₹121 crore), `SRC_PIB24`
+  (largest producer since 1998), `SRC_KTABLE` (Kurien's Operation Flood table), the quotes typed on cards (`S4C_Q`, `S5D_Q`:
+  asserted word for word against QUOTES), `GLASS_FULL_G` = 500 (a DRAWING scale, not a fact: one glass holds 500 g in 4B and 4F),
+  `KG_PER_L` = 1.03 (asserted equal to the MODEL BLOCK's own conversion), and **`PAYOFF_OVERRIDE = {5: ...}`** (U5's accent line
+  now "≈ 1 LITRE IN 20 OF INDIA'S MILK · COMPUTED"). No new research; no figure typed by hand.
+- `items.py`: new items at the END (the docstring lists them): `StepTxt`, `ChartAxis`, `Bar`, `GlassFill`, `OilDrum` /
+  `draw_drum`, `TokenFly`, `Ledger` (bound at the top: one wide page, nothing crosses a spine), `PoolGrid` (1A's pools in a grid,
+  `cells=` order), `PartCoin`, `SquareBar`, `DropSplit`, `SignGrid`. One small additive change to stage-3's own `ChartAxis`
+  (`edge_to`); stage 1-2 items unchanged.
+- `photos.json`: recreations R7 (4C, Kurien's pump-priming words) and R8 (5D, GCMMF's 11 Nov 2026 words) added; `credits.md`
+  R7-R8. No photos (no retry: Wikimedia refused this machine twice).
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, y 9,000, running LEFT, stations 4A..4F at x = 27,000 ... 0)
+
+- **4A (52-53) A NATIONAL COPY** (ghost until "copy"): 3F's stamp (THE ANAND PATTERN) on the clay; **1964** on "sixty-four";
+  THE DECISION (pale title) lights COPY IT ACROSS INDIA on "nationally" (V. KURIEN · WORLD BANK CASE STUDY · MAY 2004; nobody
+  named: no visitor, minister or ceremony) while six small copies of the stamp are pressed from "copy" (ILLUSTRATION · COPIES); a
+  generic office from above (ILLUSTRATION) with its tin sign NDDB lights and pings on "Board", a dashed arrow from the copies;
+  **1965** on "sixty-five"; FOUNDED AT ANAND lights on "Anand" (AMUL DAIRY · HISTORY PAGE · PIB · 7 SEP 2022).
+- **4B (54-55) INDIA'S MILK**: the national chart in lime on the clay (`ChartAxis`: ONE axis 0-260 MILLION TONNES A YEAR, dashed
+  grid, ticks 0..250, decade ticks, bars spaced by real years at fiscal-year starts); **17** (1950-51) rises on "short", **21.2**
+  (1968-69 · PIB · 7 SEP 2022) on "twenty-one" (its bar edged neel). Two glasses drawn to ONE scale (1 GLASS = 500 G · TO SCALE;
+  CONSUMPTION, PER PERSON · G A DAY · PIB · 7 SEP 2022): 1950-51 fills to **124 G** on "milk", 1970 to **107 G** (neel) on
+  "hundred", a neel arrow between. The plot is mostly empty above two small bars on purpose (short of milk; 4E fills it).
+- **4C (56-59) OPERATION FLOOD** (ghost until "Operation"; PHASE I · 1970–1980 · PAID FOR BY A GIFT on "first"): three jute sacks
+  and two steel drums laid out, pinged on "powder" / "butter"; THE GIFT · SKIMMED MILK POWDER · BUTTER OIL · FROM THE EEC, THROUGH
+  THE WFP (NDDB · OPERATION FLOOD) on "gifted"; a schematic map (SCHEMATIC · NOT TO SCALE · PLACES ILLUSTRATIVE; no country
+  outline): pins DELHI · MUMBAI · KOLKATA · CHENNAI; on "sold" a sack / drum flies to each city (SOLD IN THE CITIES · S. NARAYANAN ·
+  THE INDIA FORUM · 2 DEC 2019); on "money" coins fly from the cities to 18 places where dairy tanks appear (THE PROCEEDS BUILT
+  DAIRIES); **18 MILKSHEDS** on "eighteen" ("??" from "money"; TIED TO THE 4 BIG CITIES · NDDB · OPERATION FLOOD); milk routes
+  flow tank -> city from "linked" (1D's stopped route, flowing now); the pins light neel on "four". On "Kurien's" the gift leaves
+  the table and R7 is laid there (`RecCardLate`, grey rows until "Kurien's"; V. KURIEN · MAY 2004; the whole quote in 4 lines),
+  marked on "prime" and "disabling".
+- **4D (60-62) 1973 · GCMMF**: **1973** on "seventy-three"; six blank union plaques on "six" (`SignGrid`) with the ladder
+  (`StepTxt`, label + year + source change together, never a value between): **6 UNIONS · 1973** (GCMMF STATEMENT · 19 AUG 2023)
+  -> **12 UNIONS · 2006** (UNI · 20 MAR 2006, on "Co-operative" + 0.35) -> **18 UNIONS · 2023–26** (FY2025-26 · GCMMF · 5 APR
+  2026, on "Federation" + 0.2), plaques arriving six by six; a federation depot with a dock (ILLUSTRATION) and dashed arrows on
+  "formed": GCMMF · TO MARKET JOINTLY; **₹121 CRORE** FIRST-YEAR TURNOVER (GCMMF STATEMENT / 19 AUG 2023) at "formed" + 0.45.
+  Right: THE WORLD BANK (pale) lights LOANS FROM MAR 1974 · 5 PROJECTS / $360 MILLION IN PHASE III on "World" (WORLD BANK OED ·
+  1998 · V. KURIEN · MAY 2004); VILLAGE SOCIETIES IN THE SCHEME as three lime bars stepping **13,300** (MAR 1981, after "loans")
+  -> **34,500** (MAR 1985, "ended") -> **72,500** (MAR 1996, "ninety-six") (V. KURIEN · MAY 2004 · TABLE 2); **≈ 73,000** on
+  "seventy-three" (BY 1996 / PIB · 7 SEP 2022); **≈ ₹1,700 CRORE** on "seventeen" (3 PHASES · 1970–1996 / NOMINAL / V. KURIEN ·
+  MAY 2004 / TABLE 2 · AMUL DAIRY).
+- **4E (63-66) THE CHART AGAIN** (chapter IV's revealing move): the camera arrives pushed in (zoom 1.30) on the chart's low part
+  with OPERATION FLOOD 1970–1996 shaded; bars rise 30.4 (1979-80), 51.4 (1989-90), 66.2 (1995-96) through line 63, each value at
+  once; **UNDER 1%** · A YEAR · 1951–69 on "under", **OVER 4%** · A YEAR · 1971–94 (neel) on "over" (WORLD BANK OED · 1998); a neel
+  dashed line at 1998: **SINCE 1998** on "ninety-eight" (PIB · 25 NOV 2024), LARGEST PRODUCER on "largest"; 121.8 (2010-11) and
+  210 (2020-21) rise; on "two hundred" the 2025-26 bar shoots up and the camera pulls back to the station (zoom 0.91 by "two
+  hundred" + 0.95): **253.81** (MILLION TONNES · 2025-26 / BAHS 2026 · RELEASED 26 NOV 2026) with a neel arrow to the bar; **×12** on
+  "twelve" (SINCE 1968-69 · COMPUTED) as eleven neel ticks mark twelve 1968-69 bars on it; **≈ 30 DAYS** on "month" (FOR ALL OF
+  1968-69's MILK, NOW / COMPUTED · 21.2 ÷ 253.81 × 365) as the bar's bottom twelfth is edged; BARS: PIB · 7 SEP 2022 · NDDB · BAHS
+  2026 after the pull-back.
+- **4F (67-68) INDIA VS THE WORLD**: the same glasses (1 GLASS = 500 G · TO SCALE): **492 G A DAY** on "four" (INDIA · 2025-26 ·
+  BAHS 2026 · RELEASED 26 NOV 2026) and **333 G** on "three" (WORLD AVERAGE · DAHD YEAR-END REVIEW · DD NEWS · 16 DEC 2026), dashed
+  level lines from each glass's milk to its label; AVAILABILITY / NOT WHAT EACH PERSON DRINKS / = PRODUCTION ÷ POPULATION (pale
+  title, lit on "available", before either figure lands); NEXT: V · AMUL TODAY on "become" and the neel arrow out LEFT; Veil at
+  E(68) + 0.1. Then scene.py's turn (U4: CLOSED IV · OPERATION FLOOD / 21.2 TO 253.81 MILLION TONNES / GIFTED POWDER BUILT
+  DAIRIES; J5).
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, y 12,000, running RIGHT, stations 5A..5F at x = 0 ... 27,000)
+
+Station plan (refined from LAYOUT.md): 5A = 69-71, 5B = 72, 5C = 73, 5D = 74-75 (B part 2), 5E = 76, 5F = 77.
+
+- **5A (69-71) ITS OWN BOOKS** (ghost until "Amul"): the date first: **FY2025-26** on "twenty", RELEASED 5 APR 2026 · GCMMF on
+  "fifth"; two closed ledgers side by side (`Ledger`, cover titles GCMMF / AMUL BRAND). The first opens on "own": GCMMF'S OWN
+  SALES / THE FEDERATION ALONE, **₹73,450 CRORE** on "seventy-three" ("₹??,??? CRORE" before), **+11.4%** on "eleven", ON ₹65,911
+  CRORE · FY2024-25, FY2025-26 · GCMMF · 5 APR 2026 under it. The second opens on "Everything": AMUL BRAND / GCMMF + MEMBER UNIONS,
+  **OVER ₹1 LAKH CRORE** on "over", **OVER $10 BILLION** on the second "Over", its own FY2025-26 · GCMMF · 5 APR 2026; TWO MEASURES ·
+  NEVER ADDED TOGETHER under both. Never one line, never a sum.
+- **5B (72)**: **36 LAKH** FARMERS on "Thirty-six" (as the camera arrives), **18** UNIONS on "eighteen" (FY2025-26 · GCMMF · 5 APR
+  2026); one Olympic pool of milk (1A's `CanZoom._pool`) waits; on "three" **3.1 CRORE L A DAY** lands and the other pools pop in
+  (`PoolGrid`, 4 columns, the 0.4 pool part-filled); **= 12.4 POOLS** (neel) on "litres", the milk glows; 1 POOL = 10,000 CANS ·
+  OLYMPIC POOL · 50 × 25 × 2 M · 25 LAKH LITRES; THE 1948 DAY · ONE CAN ringed as a true-scale speck on pool 1.
+- **5C (73) IN REAL TERMS**: ONE brass coin = 1973 · FIRST YEAR / ₹121 CRORE THEN / ≈ ₹4,780 CRORE IN 2025 RUPEES; 15.4 coins
+  (`CoinRow` + `PartCoin` 0.4) for FY2025-26 · ₹73,450 CRORE arrive from "federation's"; 1 COIN = ≈ ₹4,780 CRORE (2025 ₹); **≈ 15×**
+  on "fifteen" (AFTER INFLATION / COMPUTED · CPI, WORLD BANK); the 1973 coin ringed on "first".
+- **5D (74-75) WHERE THE RUPEES GO** (ghost until "money"): a bar of 100 lime squares (100 SQUARES = ₹100 PAID BY CONSUMERS); 80
+  light neel in a wave and **80%** lands on "eighty" WITH its attribution: TO FARMERS, GCMMF SAYS / GCMMF STATEMENT · 11 NOV 2026 /
+  GCMMF'S OWN FIGURE / NOT AN AUDIT; R8 (GCMMF's own words, GCMMF · 11 NOV 2026 · VIA DESHGUJARAT) on a `RecCardLate` revealed on
+  "eighty", marked on "eighty" and "consumers"; **ANSWER B, PART 2**: a NEW `SealedCan` B (lit on "money") cut open on "farmers"
+  and ringed (`ctx.answer_B2`), its chit B · PART 2 OF 2 / THE RUPEES: 80% TO FARMERS / BY GCMMF'S OWN ACCOUNT; NOT AN AUDIT
+  underlined neel on "audit". No turnover × 80%, no per-farmer income, no revenue per litre, no profit, no "elsewhere" bar.
+- **5E (76) INDIA'S MILK** (chapter V's revealing move): the camera arrives pushed in (zoom 1.50) on ONE big milk drop (INDIA:
+  253.81 MILLION TONNES); on "one" it splits into 20 drops, the first neel (`DropSplit`), and the camera pulls back: **≈ 1 LITRE IN
+  20** (OF ALL MILK MADE IN INDIA / COMPUTED · APPROXIMATE / 3.1 CRORE L × 365 × 1.03 KG ÷ 253.81 MILLION TONNES), GCMMF: 3.1 CRORE
+  L A DAY (FY2025-26 · GCMMF · 5 APR 2026) over the lit drop, EACH DROP = 1/20 OF THE TOTAL, INDIA'S MILK / 2025-26 · BAHS 2026 ·
+  RELEASED 26 NOV 2026.
+- **5F (77)**: the pattern's stamp (THE ANAND PATTERN) pings on "work"; a NEW still-SEALED can C lights on "short", its chit LIMITS
+  (pale) / WHERE THE COPIES STRUGGLED / OPENED IN VI; NEXT: VI · WHY IT WORKED and the neel arrow out RIGHT; Veil at E(77) + 0.1.
+  Then scene.py's turn (U5: CLOSED V · AMUL TODAY / ITS OWN FIGURES, EACH DATED / ≈ 1 LITRE IN 20 OF INDIA'S MILK · COMPUTED; J6
+  -> chapter 6's placeholder).
+
+### Checked (stage 3; final code, final timing, words.json)
+
+- `out/contact_ch04.jpg` and `out/contact_ch05.jpg` (a still per line plus extras at the 4A arrival, 4C's coins, the 4E push-in /
+  pull-back, the 5A ledgers, the 5B pools, the 5E push-in and split, the 5F arrival); `out/strips_ch04.jpg` (3F -> U3 -> J4 -> 4A,
+  every station move, the 4E reveal, 4F -> U4 -> J5 -> 5A) and `out/strips_ch05.jpg` (every move, the 5E split, 5F -> U5 -> J6 ->
+  6A placeholder): the joins are clean; mid-whip frames show the rope coil, the drying cans or the hand-cart. 1080p landing sheets
+  `out/landcheck_ch04a.jpg`, `landcheck_ch04b.jpg`, `landcheck_ch05.jpg` (just before / after 21.2, 18 MILKSHEDS, the ladder steps,
+  ≈ 73,000, 253.81, ×12, 492 G, 1964, ₹73,450, OVER ₹1 LAKH CRORE, 36 LAKH, ≈ 15×, 80%, ≈ 1 IN 20): "?" (or nothing) before the
+  word, the figure at once, no in-between value, no year beside a wrong figure; every source / COMPUTED / AVAILABILITY / NOT AN
+  AUDIT label present where its figure shows. The 720p drafts with the voice **`out/draft_ch04.mp4`** (229.0-316.6 s, 377 s on 3
+  workers) and **`out/draft_ch05.mp4`** (312.5-364.6 s, 302 s), frames at the hit words (`out/draft_ch04_frames.jpg`,
+  `out/draft_ch05_frames.jpg`).
+- `checks40.py films/L040_amul 0 365 0.25`: **0 findings**. `make_beats.py`: **0 warnings**. `facts.py`: every assert passes.
+  `rule440.py films/L040_amul 1 95`: lines 52-77 clean; only the accepted exceptions elsewhere (lines 2, 16, 30, 37, 47, 48; line
+  94 = the placeholder finale's whole-yard view still showing 1A's question: stage 4).
+- Fixed after the passes: 4C's gift chit was a blank card before its word (now appears on "gifted"; the sacks and drums are laid
+  out from arrival instead); a second, title-less chit removed; 4C's map labels collided with tanks (tanks moved) and the top
+  labels overlapped (the milkshed sub moved to the bottom); 4D's sources overlapped across the halves (split into lines, bars
+  re-spaced); 4E's band edge cut through the 66.2 label (`edge_to`), the growth labels and the World Bank source collided
+  (re-stacked, brackets dropped), the push-in cut the 250 tick and the band title (shown after the pull-back / moved down); the
+  1950-51 bar sat on the axis (the year axis now starts at 1947); 5A's two-page ledgers put titles across the spine (a top-bound
+  register instead); 5B's push-in on a small pool read poorly (5B now holds still and chapter V's reveal is 5E's drop);
+  rule 5: "linked to the" -> TIED TO THE 4 BIG CITIES.
+
+### Unsure (stage 3)
+
+- **1964's on-screen source** is V. KURIEN · WORLD BANK CASE STUDY · MAY 2004 (his account of 1964); the research gives the
+  decision only in its CARE / LEFT_OUT wording ("in 1964 the government decided to copy the model nationally"), no other dated
+  source. Nobody is named.
+- **The 4C map is schematic** (no India outline on purpose: no boundary data was sourced and an outline would raise border
+  politics): city positions are rough, the 18 milkshed places are illustrative (said on screen).
+- **The glasses** use one drawing scale (`GLASS_FULL_G` = 500, not a fact) for both 4B's CONSUMPTION (124 / 107 g, PIB's word)
+  and 4F's AVAILABILITY (492 / 333 g); each station labels its measure; they are never side by side.
+- **Chart values without a year tag**: 17, 30.4, 51.4, 66.2, 121.8, 210 are dated by the year axis (bars at real fiscal years)
+  and the BARS source line; the spoken ones carry their years beside them (21.2 · 1968-69; 253.81 · 2025-26). 1995-96 (66.2),
+  2010-11, 2020-21 are NDDB's statistics (from BAHS); 1950-51 to 1989-90 PIB; 2025-26 BAHS 2026.
+- **The union ladder steps fast** (6 -> 12 -> 18 within line 60, about 1 s apart) so that 61-62 belong to the World Bank and the
+  societies; the 18 UNIONS label carries its FY2025-26 source.
+- **₹121 CRORE is labelled FIRST-YEAR TURNOVER** (the brief's words; GCMMF's 2023 statement says "founded in 1973 with just six
+  Member Unions and a turnover of Rs. 121 crores").
+- **Rule-5 wordings**: the gift reads FROM THE EEC, THROUGH THE WFP (line 57 speaks "gifted by the European Economic Community
+  through the World Food Programme"); GCMMF's claim is typed as 80% · TO FARMERS, GCMMF SAYS with GCMMF's own words on R8 (line 74
+  speaks "80% of what consumers pay goes back to farmers"); "its own figure" is typed GCMMF'S OWN FIGURE / NOT AN AUDIT on two
+  lines (line 75).
+- **B part 2 is in 5D** (lines 74-75), not "5C" as the stage-2 notes said: chapter V now uses one station per beat.
+- 5F shows a NEW sealed can C, NOT opened (a hand-off to VI): 6C must still open its own NEW `SealedCan` C.
+- `meta.json` was not touched (no timing change).
 
 ## Done (stage 2, 31 Dec 2026)
 
@@ -493,8 +653,8 @@ against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
 | 1 I The middleman problem (with the hook) | `chapters/ch01.py` | 1-23 | 0.40 | 96.76 | 96.4 s | 309 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II The winter flood | `chapters/ch02.py` | 24-38 | 99.56 | 165.84 | 66.3 s | 214 | row 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III The Anand pattern | `chapters/ch03.py` | 39-51 | 168.65 | 229.65 | 61.0 s | 193 | row 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV Operation Flood | `chapters/ch04.py` | 52-68 | 232.45 | 312.92 | 80.5 s | 251 | row 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V Amul today | `chapters/ch05.py` | 69-77 | 315.71 | 361.04 | 45.3 s | 141 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV Operation Flood | `chapters/ch04.py` | 52-68 | 232.45 | 312.92 | 80.5 s | 251 | row 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V Amul today | `chapters/ch05.py` | 69-77 | 315.71 | 361.04 | 45.3 s | 141 | row 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI Why it worked, and its limits | `chapters/ch06.py` | 78-93 | 363.84 | 439.31 | 75.5 s | 228 | row 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 94-95 | 442.31 | 452.86 | 10.5 s + 5.05 s tail (end 457.91) | 38 | U6, then the lift-off to the whole yard | placeholder (stage 4) |
 
@@ -502,6 +662,31 @@ Total 457.908 s (7:37.9), 1,374 spoken words, 95 lines; end screen 441.908-457.9
 Word balance per stage: stage 1 (lines 1-23) 309 words / 96.4 s; stage 2 (24-51) 407 / 130.1 s; stage 3 (52-77) 392 / 128.6 s;
 stage 4 (78-95) 266 / 89.0 s + the sound, render and pipeline work (the brief's guide: about 300 / 380 / 380 / 300). Pauses
 between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+
+## What stage 4 must know (from stage 3)
+
+- **facts.py**: stage 3's protected base md5 is **3d59d600772e91e9e027971c4f355ae3**. Add a STAGE-4 BLOCK the same way
+  (`insert_block40_s4.py`: copy `insert_block40_s3.py`, set that md5, rename the markers to STAGE-4; the protected text is everything
+  outside the STAGE-4 markers, the STAGE-2 and STAGE-3 blocks included). Names already bound by stage 3: `SRC_NDDB_OF`,
+  `SRC_GCMMF23`, `SRC_PIB24`, `SRC_KTABLE`, `GLASS_FULL_G`, `KG_PER_L`, `CHART`, `CHART_LBL`, `_LO`, `_dash`, `_PCT`, `S4A_*` ...
+  `S5F_*`, and **`PAYOFF_OVERRIDE`** (= {5: ...}): to override U6 keep U5's line, e.g. `PAYOFF_OVERRIDE = dict(PAYOFF_OVERRIDE, **{6:
+  (...)})`.
+- **Callbacks state**: A answered (2F, `ctx.answer_A`); B part 1 (3D, `ctx.answer_B1`) and **B part 2 (5D, `ctx.answer_B2`)**
+  answered; **C stays for 6C**: open a NEW `SealedCan(..., "C", lit_t=.., open_t=..)` there (5F already shows a new sealed C,
+  unopened, as the hand-off; 1B's three stay sealed). Callbacks used in stage 3: 3F's stamp opens 4A and closes 5F; 1D's stopped
+  route flows again in 4C; 1A's pools return in 5B (`PoolGrid`) and 1A's 1948 can is ringed there as a speck. For 6B ("outside
+  money at both moments") the 1955 crates (2D, `OpenCrate`) and 4C's sacks / drums (`Sack`, `OilDrum`) are the objects to recall.
+- **Items to reuse in VI / the finale**: `StepTxt` (a label + year that step together), `Bar` + `ChartAxis` (Dec 2026's +2.3% vs
+  +11.6% as two bars on one axis from 0), `SquareBar`, `DropSplit`, `PoolGrid` (the finale's 12.4 pools beside the one can),
+  `Ledger`, `TokenFly`, `SignGrid`, `GlassFill`, `PartCoin`. ch04.py's `chart()` and the `land()` helper (a fact with "?" from
+  `q_from`) are local: copy them.
+- **Rows**: row 6 (y 15,000) travels LEFT from x 27,000; J6 shows VI · WHY IT WORKED · AND WHERE IT FALLS SHORT; 5F hands off with
+  NEXT: VI · WHY IT WORKED, the pattern's stamp and a sealed can C (LIMITS · WHERE THE COPIES STRUGGLED · OPENED IN VI).
+- **The finale placeholder** still shows 1A's hook question in its whole-yard view while line 94 is spoken (rule440 flags "250
+  LITRES A DAY" for line 94): stage 4's finale should dim or fade it (`type_fade`) or accept it as the hook callback.
+- Stage 3 kept to the stage-2 patterns: chits with figures appear on their word; pale titles otherwise; `Land` with `q_from`
+  ("?" for each digit) before a spoken figure; push-ins (4E at zoom 1.30, 5E at 1.50) keep every visible text inside the margins
+  and above their own 74 % line (texts that would be cut appear after the pull-back).
 
 ## What stage 3 must know (from stage 2)
 
@@ -549,7 +734,7 @@ between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ct
   stop, sacks and drums that are sold, crates that open, a dryer that swallows the winter pile, glasses that fill to scale, a
   pyramid of real counts, a bar of 100 with 80 lit); chits only for labels and sources.
 - **Callbacks set up in chapter I**: (a) **1B's sealed cans** (`ctx.loops`, A B C): answer A in **2F**, B in **3D** (part 1) and
-  **5C** (part 2), C in **6C**, each with a NEW `items.SealedCan(x, y, 150, t_in, "A", lit_t=t, open_t=t_answer)` whose wire is
+  **5D** (part 2; stage 3 moved it from 5C), C in **6C**, each with a NEW `items.SealedCan(x, y, 150, t_in, "A", lit_t=t, open_t=t_answer)` whose wire is
   cut and lid slid off on the answer, ringed; 1B's three stay sealed (stage 4 may open them in the whole-yard view). (b) **1A's
   one can and 12.4 pools** (`CanZoom`; the speck): 5B ("3.1 crore litres a day" = 12.4 pools again) and the finale (the one can
   beside the pools, "1948: two villages" / "today: about 18,600"). (c) **1C's chain** (villages -> contractor -> middleman ->
@@ -662,6 +847,10 @@ Stage 2 wrote: `insert_block40_s2.py` (+ `facts/stage2_block.py`: the STAGE-2 BL
 `heroes40_s2.py` (hero / typed of lines 24-51; asserts the voice fields), `itemtest40.py` (renders items alone on plain clay for
 a quick look: `python3 itemtest40.py OUT.png "[I.BuffaloTop(700, 700, 900, 0)]"`). All in both places (scratchpad and
 `tools/long_film/L040/`, README updated).
+Stage 3 wrote: `insert_block40_s3.py` (+ `facts/stage3_block.py`: the STAGE-3 BLOCK; protected base = stage 2's md5
+045e55e3...), `heroes40_s3.py` (hero / typed of lines 52-77; asserts the voice fields). Both in the scratchpad and in
+`tools/long_film/L040/` (README updated). Stage 4: copy them as `insert_block40_s4.py` (protected base 3d59d600...) and
+`heroes40_s4.py`.
 
 ## Known quirks and traps
 
@@ -695,6 +884,12 @@ a quick look: `python3 itemtest40.py OUT.png "[I.BuffaloTop(700, 700, 900, 0)]"`
 - (stage 2) `checks40` reads a `Chit`'s pale title as visible text from its `t_in`: a chit that would sit outside a push-in's
   frame or under its 74 % line must come in after the push-in (2B's no-market chit enters at "two" + 1.0).
 - (stage 2) Wikimedia answered 429 again to the one photo retry (31 Dec 2026, late).
+- (stage 3) `W(71, "Over", nth=1)` is the second "over" (OVER $10 BILLION); `W(65, "two hundred")` finds 253.81's first word (not
+  "twenty"); `W(58, "four")`, `W(67, "four")`, `W(67, "three")`, `W(76, "one")` are the figures' first words (checked: no earlier
+  substring). `kit.Num`'s "?" breathes between `spin_rgb` and the light neel: on cream paper pass `spin_rgb=MUTE`.
+- (stage 3) Hind Vadodara / Rasa are wider than 0.6 em for caps: measure long source lines with `kit.text_width` before placing
+  them (e.g. "BAHS 2026 · RELEASED 26 NOV 2026" at 66 = 1,112 px; a Rasa 76 line of 44 characters ≈ 1,480 px).
+- (stage 3) A render worker reloads the film's files: stage 3 edited nothing in the film folder while its two drafts rendered.
 
 ## Remaining checklist
 
@@ -708,7 +903,9 @@ a quick look: `python3 itemtest40.py OUT.png "[I.BuffaloTop(700, 700, 900, 0)]"`
 - [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 24-51); OPEN QUESTION A answered (2F), B part 1 (3D); STAGE-2
       BLOCK in facts.py; hero / typed 24-51; R3-R6; contact sheets, strips, landing crops, 720p drafts with frames sheets;
       checks40 0 findings, rule440 only the accepted card quotes, make_beats 0 warnings; helpers in `tools/long_film/L040/`.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-77); B part 2 (5C).
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-77); B part 2 (5D); 1B's buffalo fixed; STAGE-3 BLOCK in
+      facts.py; hero / typed 52-77; R7-R8; contact sheets, strips, landing sheets, 720p drafts with frames sheets; checks40 0
+      findings (0-365 s), rule440 lines 52-77 clean, make_beats 0 warnings; helpers in `tools/long_film/L040/`.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 78-93; C in 6C) and the finale (`chapters/finale.py`, 94-95), continuity, sound,
       the full render, thumbnail, pipeline files.
 - [ ] The owner: listen once, commit, upload / schedule (Fri 5 Feb 2027, 23:30 IST = 2027-02-05T18:00:00Z); set the 098_amul

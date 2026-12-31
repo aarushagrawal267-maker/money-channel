@@ -74,6 +74,22 @@ Added in stage 2 (chapters II-III; at the END of this file):
     MonthChits    twelve month chits (J F M ...) that turn over in a wave, a can on each back
     Counter       a society's wooden collection counter (planks, a brass measure)
     RecCardLate   a RecCard whose quoted lines are grey rows until reveal_t
+Added in stage 3 (chapters IV-V; at the END of this file):
+    StepTxt       text that STEPS at keys [(t, text)] (no cross-fade; '?' before the first key if q=)
+    ChartAxis     the national milk chart's frame in lime (one axis from 0, dashed grid, year ticks, the Operation Flood
+                  band from t_band); X(year) / Y(value)
+    Bar           one bar drawn to scale that rises at t ('milk' white or 'lime' plaster; lit_t edges it neel)
+    GlassFill     a drinking glass in lime outline (side view, to scale) that fills with milk to frac at fill_t
+    OilDrum / draw_drum   a generic steel drum from above (butter oil)
+    TokenFly      a small sack / drum / coin that flies from a to b along an arc (goods sold, money back)
+    Ledger        a register bound at its top edge: closed (cover title) until open_t, then one wide ruled page (figures are
+                  separate items)
+    PoolGrid      1A's Olympic pools of milk in a grid (CanZoom._pool), popping in one by one (cells= the order); the last
+                  one part-filled
+    PartCoin      a fraction of one brass coin (e.g. 0.4)
+    SquareBar     a bar of n small squares; the first k light neel in a wave (a share: 80 of 100)
+    DropSplit     one big milk drop that splits into n small drops, the first `lit` neel (about 1 in 20)
+    SignGrid      small blank indigo tin plaques (district unions) popping in waves (keys [(t, n)])
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -3235,3 +3251,556 @@ class RecCardLate(RecCard):
             c.drawRect(skia.Rect.MakeLTRB(lx, y - self.size * 0.45, lx + w, y - self.size * 0.10), paint((200, 192, 176), 0.8 * a * (1 - v)))
             if v > 0:
                 draw_text(c, res, s_, self._tx(), y, self.size, "serif", INK, a * v, 0.0, "center" if self.align == "center" else "left")
+
+
+# ====================================================================== stage 3 (31 Dec 2026): chapters IV and V
+# (generic drawn objects; the national milk chart and the glasses are DRAWN TO SCALE from facts.py values)
+
+class StepTxt(Item):
+    """Text that STEPS: keys [(t, text)]; from each key's t it shows that text at once (no cross-fade, never a value in
+    between; a label and its year change together when they are one string). Before the first key: q (e.g. '?') from
+    t_in, or nothing. StepTxt(x, y, size, keys, t_in, font='condb', rgb=FINK, align='left', q=None, track=0.03)"""
+    z = 70
+
+    def __init__(self, x, y, size, keys, t_in, font="condb", rgb=None, align="left", q=None, track=0.03, t_out=None, z=None,
+                 sfx=True, q_rgb=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.size, self.keys, self.font, self.align, self.q, self.track = x, y, size, list(keys), font, align, q, track
+        self.rgb = rgb or FINK
+        self.q_rgb = q_rgb or GHOST
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 3000, self.y - self.size * 1.5, 6000, self.size * 3)
+
+    def cues(self):
+        return [("pop", t, 0.25, {}) for (t, _s) in self.keys[1:] if self.sfx and t > 0.1]
+
+    def _cur(self, t):
+        cur = None
+        for (tk, s) in self.keys:
+            if t >= tk:
+                cur = s
+        return cur
+
+    def texts_for_check(self, res, t=None):
+        s = self._cur(t if t is not None else 1e9)
+        if s is None:
+            s = self.q
+        if not s:
+            return []
+        w = kit.text_width(res, s, self.size, self.font, self.track)
+        cx = self.x + (w / 2 if self.align == "left" else -w / 2 if self.align == "right" else 0)
+        return [(s, self.size, self.font, (cx, self.y))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if a <= 0:
+            return
+        s = self._cur(t)
+        if s is None:
+            if self.q:
+                draw_text(c, res, self.q, self.x, self.y, self.size, self.font, self.q_rgb, a, self.track, self.align)
+            return
+        tk = max(k for (k, _s) in self.keys if t >= k)
+        k = 1 + 0.10 * (1 - ease_out_cubic(ramp(t, tk, 0.35)))
+        c.save(); c.translate(self.x, self.y); c.scale(k, k)
+        draw_text(c, res, s, 0, 0, self.size, self.font, self.rgb, a, self.track, self.align)
+        c.restore()
+
+
+class ChartAxis(Item):
+    """THE NATIONAL MILK CHART's frame, painted on the clay in lime: one axis from 0 (v0 .. v1, world px `h` tall above
+    base_y) with faint dashed grid lines at `ticks`, a year axis from yr0 to yr1 over x0 .. x1 with tick marks every
+    `step` years; band = (yr_a, yr_b, t_band): a faint neel wash over those years (Operation Flood) from t_band.
+    X(year) / Y(value) give world positions (bars are separate items). ChartAxis(x0, x1, base_y, h, t_in, ...)"""
+    z = 24
+
+    def __init__(self, x0, x1, base_y, h, t_in, v0=0.0, v1=260.0, ticks=(), yr0=1950.0, yr1=2027.0, step=10, band=None,
+                 t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.base, self.h, self.v0, self.v1 = x0, x1, base_y, h, v0, v1
+        self.ticks, self.yr0, self.yr1, self.step, self.band = list(ticks), yr0, yr1, step, band
+        self.edge_to = None                                       # the band's dashed edges stop at this value (clear of bar labels)
+
+    def X(self, yr):
+        return self.x0 + (yr - self.yr0) / (self.yr1 - self.yr0) * (self.x1 - self.x0)
+
+    def Y(self, v):
+        return self.base - (v - self.v0) / (self.v1 - self.v0) * self.h
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 400, self.base - self.h - 300, self.x1 + 300, self.base + 300)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        if self.band is not None:
+            ya, yb, tb = self.band
+            v = ramp(t, tb, 0.5)
+            if v > 0:
+                R = skia.Rect.MakeLTRB(self.X(ya), self.base - self.h - 40, self.X(yb), self.base)
+                c.drawRect(R, paint(ACC_LT, 0.16 * a * v))
+                for xx in (R.left(), R.right()):
+                    pe = paint(ACC, 0.65 * a * v, stroke=6); pe.setPathEffect(skia.DashPathEffect.Make([22, 16], 0))
+                    c.drawLine(xx, R.top(), xx, self.Y(self.edge_to) if self.edge_to is not None else R.bottom(), pe)
+        for v in self.ticks:                                      # faint dashed grid lines
+            if v <= self.v0:
+                continue
+            yy = self.Y(v)
+            pe = paint(LIME_DK, 0.30 * a, stroke=5); pe.setPathEffect(skia.DashPathEffect.Make([26, 22], 0))
+            c.drawLine(self.x0, yy, self.x1, yy, pe)
+        lp = paint(LIME, 0.92 * a, stroke=12); lp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(self.x0, self.base, self.x1, self.base, lp)      # the base (0)
+        c.drawLine(self.x0, self.base, self.x0, self.base - self.h - 30, paint(LIME, 0.80 * a, stroke=9))
+        yr = math.ceil(self.yr0 / self.step) * self.step
+        while yr <= self.yr1:
+            xx = self.X(yr)
+            c.drawLine(xx, self.base, xx, self.base + 34, paint(LIME, 0.85 * a, stroke=8))
+            yr += self.step
+        for v in self.ticks:
+            yy = self.Y(v)
+            c.drawLine(self.x0 - 30, yy, self.x0, yy, paint(LIME, 0.85 * a, stroke=8))
+
+
+class Bar(Item):
+    """One bar of a chart drawn to scale: it rises from base_y to height h over dur from t (a picture; its figure is a
+    separate Land). style 'milk' (milk white, for milk) or 'lime' (lime-washed plaster, for counts); lit_t edges it in
+    neel. Bar(x, base_y, w, h, t, t_in=None, dur=0.5, style='milk', lit_t=None)"""
+    z = 28
+
+    def __init__(self, x, base_y, w, h, t, t_in=None, dur=0.5, style="milk", lit_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t if t_in is None else t_in, t_out, z, sfx)
+        self.x, self.base, self.w, self.h, self.t, self.dur, self.style, self.lit_t = x, base_y, w, h, t, dur, style, lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.base - self.h - 200, self.x + self.w, self.base + 100)
+
+    def cues(self):
+        return [("slide", self.t, 0.25, {})] if self.sfx and self.t > 0.1 else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ease_out_cubic(ramp(t, self.t, self.dur))
+        if a <= 0 or u <= 0:
+            return
+        hh = max(6.0, self.h * u)
+        R = skia.Rect.MakeLTRB(self.x - self.w / 2, self.base - hh, self.x + self.w / 2, self.base)
+        c.drawRect(R.makeOffset(22 * SH_DX, 22 * SH_DY), paint(SH, 0.40 * a, blur=10))
+        if self.style == "milk":
+            c.drawRect(R, _vgrad(R.left(), 0, R.right(), 0, [(*MILK, a), (*MILK_SH, a)], None))
+            c.drawRect(skia.Rect.MakeLTRB(R.left(), R.top(), R.right(), R.top() + min(14.0, hh)), paint((255, 255, 255), 0.7 * a))
+        else:
+            c.drawRect(R, _vgrad(R.left(), 0, R.right(), 0, [(*_mix(LIME, (255, 255, 255), 0.3), a), (*LIME_DK, a)], None))
+        c.drawRect(R, paint((120, 110, 92), 0.55 * a, stroke=5))
+        if self.lit_t is not None:
+            v = ramp(t, self.lit_t, 0.3)
+            if v > 0:
+                c.drawRect(R.makeOutset(10, 10), paint(ACC, 0.95 * a * v, stroke=12))
+
+
+class GlassFill(Item):
+    """A drinking glass painted in lime outline on the clay (side view, a DRAWING to scale): milk fills it from fill_t
+    to frac of its height (one scale for every glass: frac = grams / the glass's full grams). lit=True draws the milk's
+    top edge in neel. GlassFill(x, base_y, w, h, t_in, frac, fill_t, dur=0.6, lit=False)"""
+    z = 30
+
+    def __init__(self, x, base_y, w, h, t_in, frac, fill_t, dur=0.6, lit=False, dim=False, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.base, self.w, self.h, self.frac, self.fill_t, self.dur, self.lit, self.dim = x, base_y, w, h, frac, fill_t, dur, lit, dim
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - self.w, self.base - self.h - 100, self.x + self.w, self.base + 100)
+
+    def cues(self):
+        return [("slide", self.fill_t, 0.3, {})] if self.sfx and self.fill_t is not None and self.fill_t > 0.1 else []
+
+    def _shape(self, inset=0.0):
+        wt, wb, h = self.w / 2 - inset, self.w * 0.40 - inset, self.h
+        p = skia.Path()
+        p.moveTo(self.x - wt, self.base - h); p.lineTo(self.x - wb, self.base - inset)
+        p.lineTo(self.x + wb, self.base - inset); p.lineTo(self.x + wt, self.base - h)
+        return p
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        if self.dim:
+            a *= 0.55
+        body = self._shape(); body.close()
+        c.save(); c.translate(26 * SH_DX, 26 * SH_DY); c.drawPath(body, paint(SH, 0.25 * a, blur=16)); c.restore()
+        c.drawPath(body, paint((210, 218, 222), 0.10 * a))
+        u = ease_in_out(ramp(t, self.fill_t, self.dur)) if self.fill_t is not None else 1.0
+        if u > 0:
+            lev = self.base - self.h * self.frac * u
+            c.save(); inner = self._shape(14); inner.close(); c.clipPath(inner, skia.ClipOp.kIntersect, True)
+            R = skia.Rect.MakeLTRB(self.x - self.w, lev, self.x + self.w, self.base)
+            c.drawRect(R, _vgrad(0, lev, 0, self.base, [(*MILK, a), (*MILK_SH, a)], None))
+            c.drawRect(skia.Rect.MakeLTRB(self.x - self.w, lev, self.x + self.w, lev + 12), paint(ACC if self.lit else (255, 255, 255), 0.9 * a))
+            c.restore()
+        op = paint(LIME, 0.95 * a, stroke=14); op.setStrokeJoin(skia.Paint.kRound_Join); op.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawPath(self._shape(), op)
+        c.drawLine(self.x - self.w * 0.30, self.base - self.h * 0.88, self.x - self.w * 0.22, self.base - self.h * 0.18,
+                   paint((255, 255, 255), 0.25 * a, stroke=10))
+
+
+class OilDrum(Item):
+    """A generic steel drum (butter oil) seen from above: rolled rims, a bung, a dent; no print. Pops in at t_in.
+    OilDrum(x, y, r, t_in, pop=True)"""
+    z = 31
+
+    def __init__(self, x, y, r, t_in, pop=True, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.pop = x, y, r, pop
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 2, self.y - self.r * 2, self.r * 4, self.r * 4)
+
+    def cues(self):
+        return [("tick", self.t_in, 0.2, {})] if (self.sfx and self.pop and self.t_in > 0.1) else []
+
+    def texts_for_check(self, res, t=None):
+        return []
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.35)
+        a = self.fade(t) * clamp(u * 2.5)
+        if a <= 0:
+            return
+        draw_drum(c, self.x, self.y, self.r * (ease_out_back(u) if self.pop else 1.0), a)
+
+
+def draw_drum(c, x, y, r, a=1.0):
+    """a generic steel drum from above (radius r)"""
+    c.drawCircle(x + r * 0.22, y + r * 0.14, r, paint(SH, 0.42 * a, blur=r * 0.14))
+    c.drawCircle(x, y, r, _rgrad(x - r * 0.35, y - r * 0.4, r * 1.5, [(*_mix(ALU_LT, (150, 170, 180), 0.25), a), (*(120, 134, 140), a),
+                                                                         (*(70, 80, 86), a)], [0.0, 0.6, 1.0]))
+    for f in (0.96, 0.80):
+        c.drawCircle(x, y, r * f, paint((60, 68, 74), 0.6 * a, stroke=max(2.0, r * 0.05)))
+    c.drawCircle(x + r * 0.42, y - r * 0.18, r * 0.13, paint((90, 98, 104), a))
+    c.drawCircle(x + r * 0.42, y - r * 0.18, r * 0.13, paint((40, 46, 50), a, stroke=max(1.5, r * 0.03)))
+    c.drawCircle(x - r * 0.40, y + r * 0.30, r * 0.07, paint((90, 98, 104), a))
+    rim = skia.Path(); rim.addArc(skia.Rect.MakeLTRB(x - r * 0.9, y - r * 0.9, x + r * 0.9, y + r * 0.9), 160, 120)
+    c.drawPath(rim, paint((255, 255, 255), 0.5 * a, stroke=max(1.0, r * 0.04)))
+
+
+def _mini_sack(c, x, y, s, a):
+    body = skia.Path(); body.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x - s * 0.4, y - s * 0.45, s * 0.8, s * 0.95), s * 0.22, s * 0.22))
+    c.drawPath(body, paint(SH, 0.35 * a, blur=s * 0.06))
+    c.drawPath(body, _rgrad(x - s * 0.15, y - s * 0.2, s * 0.9, [(*_mix(JUTE, (236, 210, 160), 0.4), a), (*JUTE, a), (*(120, 92, 56), a)], [0.0, 0.6, 1.0]))
+    c.drawLine(x - s * 0.18, y - s * 0.36, x + s * 0.18, y - s * 0.36, paint((90, 66, 36), a, stroke=max(3.0, s * 0.05)))
+
+
+class TokenFly(Item):
+    """A small thing that FLIES from a to b along an arc at t over dur and fades as it lands: kind 'sack', 'drum' or
+    'coin' (goods sold in the cities, money coming back). TokenFly(kind, a, b, t, dur=0.8, size=90, lift=240)"""
+    z = 60
+
+    def __init__(self, kind, a, b, t, dur=0.8, size=90, lift=240, stay=0.15, t_out=None, z=None, sfx=True):
+        super().__init__(t, t_out, z, sfx)
+        self.kind, self.a, self.b, self.dur, self.size, self.lift, self.stay = kind, a, b, dur, size, lift, stay
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t <= self.t_in + self.dur + self.stay + 0.3
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 300, min(y0, y1) - self.lift - 300, max(x0, x1) + 300, max(y0, y1) + 300)
+
+    def cues(self):
+        return [("tick", self.t_in + self.dur, 0.12, {})] if self.sfx and self.t_in > 0.1 else []
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, self.dur)
+        if u <= 0:
+            return
+        a = clamp(u * 6) * (1 - ramp(t, self.t_in + self.dur + self.stay, 0.25))
+        if a <= 0:
+            return
+        e = ease_in_out(u)
+        (x0, y0), (x1, y1) = self.a, self.b
+        x = x0 + (x1 - x0) * e
+        y = y0 + (y1 - y0) * e - self.lift * math.sin(math.pi * e)
+        s = self.size * (1 + 0.25 * math.sin(math.pi * e))
+        if self.kind == "coin":
+            draw_coin(c, x, y, s * 0.5, a)
+        elif self.kind == "drum":
+            draw_drum(c, x, y, s * 0.5, a)
+        else:
+            _mini_sack(c, x, y, s, a)
+
+
+class Ledger(Item):
+    """An account ledger (a register bound along its TOP edge) lying on the clay, seen from above: closed (a cloth cover
+    with its title in lime) until open_t, then the cover folds up over the binding and one wide ruled cream page shows (a
+    neel margin rule; the figures are separate items on top, so nothing crosses a spine).
+    Ledger(x, y, w, h, t_in, open_t, cover='') (x, y) = centre of the page (w x h)."""
+    z = 33
+
+    def __init__(self, x, y, w, h, t_in, open_t, cover="", cover_size=84, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.open_t, self.cover, self.cs = x, y, w, h, open_t, cover, cover_size
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("slide", self.open_t, 0.3, {})] if self.sfx and self.open_t is not None else []
+
+    def texts_for_check(self, res, t=None):
+        if not self.cover or (t is not None and self.open_t is not None and t >= self.open_t + 0.1):
+            return []
+        return [(self.cover, self.cs, "condb", (self.x, self.y + self.cs * 0.35))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        op = ease_in_out(ramp(t, self.open_t, 0.55)) if self.open_t is not None else 0.0
+        w, h = self.w, self.h
+        P = skia.Rect.MakeXYWH(self.x - w / 2, self.y - h / 2, w, h)
+        cloth = (64, 54, 46)
+        B = P.makeOutset(18, 18)
+        drop(c, B, 0.45 * a, 40, 22)
+        c.drawRect(B, paint(cloth, a))                                     # the back board
+        if op > 0:                                                         # the page
+            c.drawRect(P, paint(PAPER, a))
+            c.drawRect(P, _vgrad(P.left(), P.top(), P.right(), P.bottom(), [(255, 255, 255, 0.10), (80, 70, 50, 0.06)], None, a))
+            k = 0
+            while P.top() + 150 + k * 72 < P.bottom() - 30:
+                yy = P.top() + 150 + k * 72
+                c.drawLine(P.left() + 40, yy, P.right() - 40, yy, paint((196, 206, 214), 0.65 * a, stroke=3))
+                k += 1
+            c.drawLine(P.left() + 120, P.top() + 60, P.left() + 120, P.bottom() - 30, paint(ACC_LT, 0.55 * a, stroke=4))
+            c.drawLine(P.left() + 136, P.top() + 60, P.left() + 136, P.bottom() - 30, paint(ACC_LT, 0.55 * a, stroke=4))
+        if op < 1:                                                         # the cover folds up to the binding
+            ch = (h + 36) * (1 - op)
+            Cv = skia.Rect.MakeLTRB(B.left(), B.top(), B.right(), B.top() + max(40.0, ch))
+            drop(c, Cv, 0.35 * a * op, 30, 16)
+            c.drawRect(Cv, _vgrad(0, Cv.top(), 0, Cv.bottom(), [(*_mix(cloth, (110, 96, 84), 0.45), a), (*cloth, a)], None))
+            if self.cover and op < 0.12:
+                ca = a * (1 - op / 0.12)
+                tw = kit.text_width(res, self.cover, self.cs, "condb", 0.06) if res is not None else 400
+                L = skia.Rect.MakeXYWH(self.x - tw / 2 - 60, self.y - self.cs * 0.85, tw + 120, self.cs * 1.6)
+                c.drawRect(L, paint(LIME_DK, 0.8 * ca, stroke=6))
+                draw_text(c, res, self.cover, self.x, self.y + self.cs * 0.35, self.cs, "condb", LIME, ca, 0.06, "center")
+        c.drawRect(skia.Rect.MakeLTRB(B.left(), B.top(), B.right(), B.top() + 44), paint((40, 34, 30), 0.9 * a))   # the binding
+        for k in range(6):
+            bx = B.left() + 60 + k * (B.width() - 120) / 5
+            c.drawCircle(bx, B.top() + 22, 9, paint((150, 140, 126), 0.8 * a))
+
+
+class PoolGrid(Item):
+    """1A's Olympic pools of milk again (CanZoom._pool: coping, milk, lane-rope floats), laid out in a grid: n pools
+    (the last one part-filled if n is not whole) popping in one by one from t over `wave` s; first = pools already there
+    from t_in. glow_t: the milk glows neel. PoolGrid(x0, y0, pw, n, t_in, t, cols=4, gap=None, wave=0.9, first=1)"""
+    z = 26
+
+    def __init__(self, x0, y0, pw, n, t_in, t, cols=4, gap=None, wave=0.9, first=1, glow_t=None, t_out=None, z=None, sfx=True,
+                 cells=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.cells = list(cells) if cells else None                 # the fill order [(col, row)] (default row by row)
+        self.x0, self.y0, self.pw, self.ph, self.n, self.t, self.cols, self.wave, self.first = x0, y0, pw, pw / 2, n, t, cols, wave, first
+        self.gap = gap if gap is not None else pw * 0.12
+        self.glow_t = glow_t
+        self.count = int(math.ceil(n - 1e-9))
+
+    def rect(self, i):
+        col, row = self.cells[i] if self.cells else (i % self.cols, i // self.cols)
+        return skia.Rect.MakeXYWH(self.x0 + col * (self.pw + self.gap), self.y0 + row * (self.ph + self.gap), self.pw, self.ph)
+
+    def bounds(self, res):
+        rows = (self.count + self.cols - 1) // self.cols
+        return skia.Rect.MakeXYWH(self.x0 - 200, self.y0 - 200, self.cols * (self.pw + self.gap) + 400, rows * (self.ph + self.gap) + 400)
+
+    def cues(self):
+        return [("ticks", self.t, 0.3, {"n": 6})] if self.sfx and self.t > 0.1 else []
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a0 <= 0:
+            return
+        sc = abs(c.getTotalMatrix().getScaleX())
+        glow = ramp(t, self.glow_t, 0.5) if self.glow_t is not None else 0.0
+        for i in range(self.count):
+            if i < self.first:
+                u = 1.0
+            else:
+                u = ramp(t, self.t + (i - self.first) / max(1, self.count - self.first) * self.wave, 0.25)
+            if u <= 0:
+                continue
+            R = self.rect(i)
+            s = 0.85 + 0.15 * ease_out_back(u)
+            Rs = skia.Rect.MakeXYWH(R.centerX() - R.width() * s / 2, R.centerY() - R.height() * s / 2, R.width() * s, R.height() * s)
+            frac = 1.0 if i < int(self.n) else self.n - int(self.n)
+            CanZoom._pool(None, c, Rs, a0 * clamp(u * 2), frac, glow, sc)
+
+
+class PartCoin(Item):
+    """A FRACTION of one brass coin (frac of the disc), the rest a dashed outline. PartCoin(x, y, r, frac, t_in)"""
+    z = 32
+
+    def __init__(self, x, y, r, frac, t_in, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.frac = x, y, r, frac
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 2, self.y - self.r * 2, self.r * 4, self.r * 4)
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.25)
+        a = self.fade(t) * clamp(u * 2)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y - (1 - u) * self.r, self.r
+        pe = paint(BRASS_LT, 0.7 * a, stroke=max(3.0, r * 0.07)); pe.setPathEffect(skia.DashPathEffect.Make([r * 0.25, r * 0.18], 0))
+        c.drawCircle(x, y, r, pe)
+        wedge = skia.Path(); wedge.moveTo(x, y)
+        wedge.arcTo(skia.Rect.MakeLTRB(x - r * 1.3, y - r * 1.3, x + r * 1.3, y + r * 1.3), -90, 360 * self.frac, False); wedge.close()
+        c.save(); c.clipPath(wedge, skia.ClipOp.kIntersect, True)
+        draw_coin(c, x, y, r * ease_out_back(u), a)
+        c.restore()
+
+
+class SquareBar(Item):
+    """A bar of n small lime-plaster squares (cols x rows), laid out pale from t_in; from lit_t the first k light NEEL in a
+    quick wave (a picture of a share: k in n). SquareBar(x0, y0, cols, rows, s, gap, t_in, k, lit_t, wave=0.6)"""
+    z = 30
+
+    def __init__(self, x0, y0, cols, rows, s, gap, t_in, k, lit_t, wave=0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.cols, self.rows, self.s, self.gap, self.k, self.lit_t, self.wave = x0, y0, cols, rows, s, gap, k, lit_t, wave
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 100, self.y0 - 100, self.cols * (self.s + self.gap) + 200, self.rows * (self.s + self.gap) + 200)
+
+    def cues(self):
+        return [("ticks", self.lit_t, 0.3, {"n": 8})] if self.sfx and self.lit_t is not None else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        n = self.cols * self.rows
+        for i in range(n):                                       # column-major: the lit part fills from the left
+            col, row = i // self.rows, i % self.rows
+            R = skia.Rect.MakeXYWH(self.x0 + col * (self.s + self.gap), self.y0 + row * (self.s + self.gap), self.s, self.s)
+            v = ramp(t, self.lit_t + i / max(1, self.k) * self.wave, 0.18) if (self.lit_t is not None and i < self.k) else 0.0
+            c.drawRect(R.makeOffset(8 * SH_DX, 8 * SH_DY), paint(SH, 0.30 * a, blur=4))
+            c.drawRect(R, paint(_mix(_mix(CLAY_LT, LIME, 0.55), ACC_LT, v), a))
+            c.drawRect(R, paint(_mix((120, 110, 92), ACC_DK, v), 0.6 * a, stroke=4))
+
+
+def _drop_path(x, y, r):
+    """a milk drop (point up), radius r of its round part, centred on the round part"""
+    p = skia.Path()
+    p.moveTo(x, y - r * 1.9)
+    p.cubicTo(x + r * 0.35, y - r * 1.25, x + r, y - r * 0.75, x + r, y)
+    p.cubicTo(x + r, y + r * 0.56, x + r * 0.56, y + r, x, y + r)
+    p.cubicTo(x - r * 0.56, y + r, x - r, y + r * 0.56, x - r, y)
+    p.cubicTo(x - r, y - r * 0.75, x - r * 0.35, y - r * 1.25, x, y - r * 1.9)
+    p.close()
+    return p
+
+
+class DropSplit(Item):
+    """ONE big milk drop (all of India's milk) that SPLITS at split_t into n small drops in a grid (cols, pitch), the
+    first `lit` of them NEEL (a share: about 1 in 20). DropSplit(x, y, R, t_in, split_t, n=20, cols=10, pitch=170, r=58, lit=1,
+    gx=None, gy=None) (x, y) = the big drop; (gx, gy) = the grid's first drop."""
+    z = 31
+
+    def __init__(self, x, y, R, t_in, split_t, n=20, cols=10, pitch=170.0, r=58.0, lit=1, gx=None, gy=None, wave=0.7,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.R, self.split_t, self.n, self.cols, self.p, self.r, self.lit, self.wave = x, y, R, split_t, n, cols, pitch, r, lit, wave
+        self.gx = gx if gx is not None else x - (cols - 1) * pitch / 2
+        self.gy = gy if gy is not None else y - pitch * ((n + cols - 1) // cols - 1) / 2
+
+    def xy(self, i):
+        return self.gx + (i % self.cols) * self.p, self.gy + (i // self.cols) * self.p
+
+    def bounds(self, res):
+        R = max(self.R * 2.5, self.cols * self.p)
+        return skia.Rect.MakeXYWH(min(self.x, self.gx) - R, min(self.y, self.gy) - R, 2 * R + abs(self.gx - self.x), 2 * R + abs(self.gy - self.y))
+
+    def cues(self):
+        return [("ticks", self.split_t, 0.3, {"n": 8})] if self.sfx else []
+
+    def _drop(self, c, x, y, r, a, rgb):
+        p = _drop_path(x, y, r)
+        c.save(); c.translate(r * 0.25 * SH_DX, r * 0.25 * SH_DY); c.drawPath(p, paint(SH, 0.35 * a, blur=r * 0.12)); c.restore()
+        c.drawPath(p, _rgrad(x - r * 0.35, y - r * 0.4, r * 1.6, [(*_mix(rgb, (255, 255, 255), 0.5), a), (*rgb, a), (*_mix(rgb, (150, 150, 140), 0.35), a)], [0.0, 0.55, 1.0]))
+        c.drawCircle(x - r * 0.35, y - r * 0.25, r * 0.16, paint((255, 255, 255), 0.7 * a))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        big = 1 - ramp(t, self.split_t, 0.3)
+        if big > 0:
+            self._drop(c, self.x, self.y, self.R * (0.9 + 0.1 * big), a * big, MILK)
+        for i in range(self.n):
+            u = ramp(t, self.split_t + i / max(1, self.n - 1) * self.wave, 0.25)
+            if u <= 0:
+                continue
+            x1, y1 = self.xy(i)
+            e = ease_out_cubic(u)
+            x = self.x + (x1 - self.x) * e
+            y = self.y + (y1 - self.y) * e
+            self._drop(c, x, y, self.r * (0.6 + 0.4 * ease_out_back(u)), a * clamp(u * 3), ACC_LT if i < self.lit else MILK)
+
+
+class SignGrid(Item):
+    """Small blank indigo tin plaques (one per district union) popping in a grid in waves: keys [(t, n)] as CanGrid (the
+    first key = shown from then; later keys add plaques; never a count in between: the figure is a separate StepTxt).
+    SignGrid(x0, y0, w, h, keys, t_in, cols=6, px=None, py=None, wave=0.5)"""
+    z = 31
+
+    def __init__(self, x0, y0, w, h, keys, t_in, cols=6, px=None, py=None, wave=0.5, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.w, self.h, self.keys, self.cols, self.wave = x0, y0, w, h, list(keys), cols, wave
+        self.px, self.py = px or w * 1.15, py or h * 1.3
+
+    def xy(self, i):
+        return self.x0 + (i % self.cols) * self.px, self.y0 + (i // self.cols) * self.py
+
+    def bounds(self, res):
+        n = max(k[1] for k in self.keys)
+        rows = (n + self.cols - 1) // self.cols
+        return skia.Rect.MakeLTRB(self.x0 - self.w, self.y0 - self.h, self.x0 + self.cols * self.px + self.w, self.y0 + rows * self.py + self.h)
+
+    def cues(self):
+        return [("ticks", t, 0.3, {"n": 6}) for i, (t, n) in enumerate(self.keys) if self.sfx and t > 0.1]
+
+    def _appear(self, i, t):
+        if i < self.keys[0][1]:
+            return ramp(t, self.keys[0][0] + i / max(1, self.keys[0][1]) * self.wave, 0.22)
+        for k in range(1, len(self.keys)):
+            t1, n1 = self.keys[k]
+            n0 = self.keys[k - 1][1]
+            if i < n1:
+                return ramp(t, t1 + (i - n0) / max(1.0, n1 - n0) * self.wave, 0.22)
+        return 0.0
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t)
+        if a0 <= 0:
+            return
+        n = max(k[1] for k in self.keys)
+        for i in range(n):
+            u = self._appear(i, t)
+            if u <= 0:
+                continue
+            x, y = self.xy(i)
+            s = ease_out_back(u)
+            a = a0 * clamp(u * 2)
+            R = skia.Rect.MakeXYWH(x - self.w * s / 2, y - self.h * s / 2, self.w * s, self.h * s)
+            drop(c, R, 0.40 * a, 18, 10)
+            c.drawRect(R.makeOutset(10, 10), paint(WOOD, a))
+            c.save(); c.clipRect(R)
+            _tile(c, tin_tex(), R, 600.0, skia.Paint(), off=(R.left(), R.top()))
+            c.restore()
+            c.drawLine(R.left() + R.width() * 0.2, R.centerY(), R.right() - R.width() * 0.2, R.centerY(), paint(_mix((120, 130, 170), FINK, 0.6), 0.8 * a, stroke=max(4.0, self.h * 0.10)))
+            for (sx, sy) in ((R.left() + 16, R.top() + 16), (R.right() - 16, R.top() + 16)):
+                c.drawCircle(sx, sy, 7, paint((170, 166, 160), a))
