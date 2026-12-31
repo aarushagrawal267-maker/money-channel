@@ -12,7 +12,7 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
    "license_ok": true,
-   "used": "later stages"
+   "used": "4B (the RBI, Mumbai: beside the reserves strongbox; credit beside it)"
   },
   {
    "id": "P02",
@@ -70,7 +70,13 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/24226200@N00/2619866851",
    "license_ok": true,
-   "used": "later stages"
+   "used": "5D (a year abroad: suitcases, illustrative; credit beside it; cropped to the bags: no signs, no logo, no person)",
+   "crop": [
+    0.27,
+    0.4,
+    1.0,
+    1.0
+   ]
   }
  ],
  "recreations": [
@@ -103,6 +109,26 @@
    "id": "R6",
    "where": "3A, 3B, 3F",
    "what": "Drawn baskets of vegetables (ONE BASKET = PRICES IN 1993, the price multiples COMPUTED from CPI index levels); 3F's winding thread around a straight trend is an ILLUSTRATION (labelled 'ILLUSTRATION · NOT DATA')."
+  },
+  {
+   "id": "R7",
+   "where": "4A (line 52)",
+   "what": "A typed RECREATION sheet quoting the RBI Governor's Statement of 5 June 2026 (no governor named), word for word: '…the continuing geopolitical impasse in West Asia, as sharply escalating energy prices…'. Header: RBI · 5 JUN 2026 · GOVERNOR'S STATEMENT. Asserted against the research docstring in facts.py (S4A_Q). No emblem; no country blamed."
+  },
+  {
+   "id": "R8",
+   "where": "4C (line 58)",
+   "what": "A typed RECREATION sheet quoting the same statement (RBI, 5 June 2026), word for word: 'We do not target any specific level or band; instead, we allow the exchange rate to be determined by market forces.' Asserted in facts.py (S4C_Q1). Answers QUESTION B beside the new ledger B."
+  },
+  {
+   "id": "R9",
+   "where": "4C (line 59)",
+   "what": "A typed RECREATION sheet quoting the same statement (RBI, 5 June 2026), word for word: '…we will curb excessive volatility and prevent disorderly market movements.' Header: THE SAME STATEMENT · RBI · 5 JUN 2026. Asserted in facts.py (S4C_Q2)."
+  },
+  {
+   "id": "R10",
+   "where": "4B, 4E, 4F, 5C, 5D",
+   "what": "Drawn objects, not documents: 4B's brass strongbox (its tokens are the RBI WSS figures of 18 Dec 2026 at ONE BRASS TOKEN = $1 BILLION) and the $ weights for sells / buys (labelled ILLUSTRATION · NO AMOUNTS: no 2026 sale amount is shown); 4E's two-leg swap arrow (a schematic of the RBI circular of 8 Jun 2026: first leg at the FBIL reference rate, second leg at the same rate); 4F's chart recorder with a damper (labelled ILLUSTRATION · NOT DATA); 5C's two generic pump dials (the figures are the RBI's +7.4% / +8.4%); 5D's generic suitcase and price tags (the $50,000 year is labelled ILLUSTRATION; the rupee figures are COMPUTED at FBIL rates). No logo, no banknote, no real coin design."
   }
  ]
 }

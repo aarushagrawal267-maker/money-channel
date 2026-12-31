@@ -26,7 +26,9 @@
            services, income and transfers).
 3F (51)    QUESTION A, ANSWERED: PRICES = THE TREND (a dashed peacock line on "prices") / OIL · MONEY FLOWS = THE SWINGS (a dark
            thread winding around it on "Oil"), ILLUSTRATION · NOT DATA; NEXT: IV · WHAT THE RBI DOES; the arrow out RIGHT.
-Facts from ctx.F only (the FILM BLOCK and the STAGE-2 BLOCK); every figure lands at once on its word.
+(stage 3) 3D / 3E carry a note on what the trays leave out (F.S3X_NOTE from line 48, F.S3X_NOTE_E at 3E): read alone they
+           looked like a surplus, yet the deficit is $25.2 bn.
+Facts from ctx.F only (the FILM BLOCK, the STAGE-2 BLOCK and stage 3's S3X note); every figure lands at once on its word.
 """
 import kit
 from engine import Print
@@ -243,6 +245,10 @@ def build(film, doc, ctx):
     add(Bracket(BX, xs, y + 112, t48s - 0.1, tick=26, width=10))
     add(ctx.Land(BX, y + 80, 72, F.S3D_SW_N, t48s, fmt=lambda v: F.S3D_SW, align="left", rgb=ACC_DK,
                  font="condb", sfx=False))
+    # (stage 3) what the two trays leave out: read alone they look like a surplus, yet the deficit is $25.2 bn (3E)
+    t48n = t48t + 0.55
+    lit(F.S3X_NOTE[0], x - 1830, y + 610, 72, t48n, t48n, rgb=INK)
+    lit(F.S3X_NOTE[1], x - 1830, y + 685, 72, t48n, t48n, rgb=FMUTE)
     hold(L(46) + 0.35, E(48) - 0.2, x, y)
 
     # ======================================================================== 3E · SENT HOME, AND THE BALANCE (49-50)
@@ -270,6 +276,9 @@ def build(film, doc, ctx):
     add(ctx.Land(x + 0, y + 420, 150, 0.6, t50z, fmt=lambda v: "= " + F.S3E_GDP, align="left", rgb=ACC, spin_from=tE))
     txt(F.S3E_CAD_SUB[0], x - 1050, y + 530, 72, t50t)
     txt(F.S3E_CAD_SUB[1], x - 1050, y + 605, 72, t50t)
+    # (stage 3) the note carried over from 3D: the trays left most flows out; the deficit counts them all
+    lit(F.S3X_NOTE_E[0], x - 450, y + 90, 72, tE, tE, rgb=INK)
+    lit(F.S3X_NOTE_E[1], x - 450, y + 165, 72, tE, tE, rgb=FMUTE)
     hold(L(49) + 0.35, E(50) - 0.2, x, y)
 
     # ======================================================================== 3F · QUESTION A, ANSWERED: TREND AND SWINGS (51)

@@ -1,9 +1,9 @@
 # L039_rupee_vs_dollar: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (31 Dec 2026 UTC): chapters II and III (lines 25-51) built to chapter I's standard, probed, checked and
-reviewed in 720p drafts (see "Done (stage 2)"). Stage 1 (facts, script, the FROZEN voice, meta.json, photos, LAYOUT.md, the
-scaffold, chapter I) is unchanged. Chapters IV-VI and the finale are placeholders (the film builds and probes end to end).
-Nothing is uploaded, scheduled, committed or pushed.
+STATE: STAGE 3 DONE (31 Dec 2026 UTC): chapters IV and V (lines 52-80) built to the standard of I-III, probed, checked and
+reviewed in 720p drafts (see "Done (stage 3)"), plus stage 3's honesty note at 3D / 3E (chapter III). Stages 1-2 are
+unchanged otherwise. Chapter VI and the finale are placeholders (the film builds and probes end to end). Nothing is
+uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:41.7 (461.691 s)**, 97 lines, **1,371 spoken words** (by `split()` of `spoken`), 6 takes (= the 6
 chapters; lines 96-97, the finale, are inside take 6). **"Why Does the Rupee Keep Falling? And Is a Weaker Rupee Bad?"**
@@ -109,6 +109,161 @@ SNAPS in 1991, a brass bar that shortens, tied ledgers for the open questions, a
 paper slips for labels and sources only; ink printed on the cotton for headings and figures. **ONE accent: PEACOCK** (a deep
 peacock blue-green). Type: Eczar (fig / head), Martel Sans (cond / condb / label), Martel (serif), Kalam (hand). New for the
 channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 3, 31 Dec 2026)
+
+- **The ch3 honesty fix** (`chapters/ch03.py`): 3D now says what its two trays leave out: from line 48 (+0.55 s after
+  "twenty-one") NOT SHOWN: EVERY OTHER IMPORT AND EXPORT OF GOODS, / SERVICES BOUGHT ABROAD, AND INCOME FLOWS (`F.S3X_NOTE`,
+  under the EARNED tray); 3E carries it from arrival to the end (through the deficit's landing): NOT PICTURED: OTHER GOODS
+  TRADE, SERVICES BOUGHT / ABROAD, INCOME FLOWS · THE DEFICIT COUNTS THEM ALL (`F.S3X_NOTE_E`, between the remittances and the
+  deficit). No figure; rule 5 clean; 3D / 3E re-probed at 1080p and in `out/contact_ch03.jpg` (re-made with stage 2's extras).
+- `chapters/ch04.py`, `chapters/ch05.py` (below); hero / typed of lines 52-80 (`heroes39_s3.py`; make_beats **0 warnings**;
+  text / spoken / gap_after of all 97 lines asserted unchanged; the frozen voice files' md5s re-checked OK against
+  `tools/long_film/L039/voice_hash.txt`); a **STAGE-3 BLOCK** at the end of `facts.py` (`insert_block39_s3.py` +
+  `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END`, below the STAGE-2 block and above
+  the "later stages" line; the script asserts everything outside it equals stage 2's md5 f100aa66...). **md5 of facts.py
+  after stage 3: f07585cf6d455d675b7b38f2ed2baa24** (= stage 4's protected base). The block holds every on-screen string of
+  IV-V (`S4A_*` ... `S4F_*`, `S4_RES*`, `S5A_*` ... `S5F_*`, `S5_CR*`, `S5_PAPER`) and the 3D / 3E note (`S3X_*`), dated source
+  labels (`SRC_GOV0626` RBI · 5 JUN 2026, `SRC_GOV_DOC`, `SRC_WSS`, `SRC_FCNR`, `SRC_BOP_Q2`, `SRC_FRED`, `SRC_REER`), the
+  QUOTES (`S4A_Q`, `S4C_Q1`, `S4C_Q2`: asserted word for word with stage 2's `_q`), `S4A_LOW_T` / `S4A_LOW_F` (= `LOW_2026_LABEL`
+  split at ": ", asserted to rejoin; never "record"), the reserves points `S4_RES` (27 Feb, 26 Jun, 4 Sep, 18 Dec: total / FCA /
+  gold / SDR + IMF, asserted: the 2026 high and low), the fall `S4D_FALL_N` (32.06 FCA + 29.09 gold + 0.41 SDR / IMF = 61.6,
+  gold share 47 %, COMPUTED), `TOKEN_X_RS1_CRORE` ($1 bn × ₹1 = ₹100 crore, asserted to give 22,140 / 15,071 / 17,390), the
+  tuition tags (₹39.33 / ₹46.45 lakh, +18 %), `REL_PRICES_FY25` (REER ÷ NEER = 1.16: India's prices ≈ 16 % above its partners'
+  since 2015-16, COMPUTED). No new research; no figure typed by hand.
+- `items.py`: new items at the END (docstring lists them): `Strongbox` / `StrongLid`, `BrassTray`, `ReserveChart`, `Dial`,
+  `MoveWeight`, `ArcArrow`, `DropCoin`, `Sheen`, `InkStamp`, `Suitcase`, `Recorder`, `CutTxt`. Earlier items unchanged.
+  `photos.json`: P01 (4B) and P05 (5D) placed with credits beside them (`used`); **P05 now has `crop` [0.27, 0.40, 1.0, 1.0]**
+  (the bags only: no airline sign / logo, no person); only the photos were re-graded (`prep_assets.prep_photos`: P01-P04's
+  prepped files byte-identical, P05 re-cut); recreations R7-R10 added.
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, y 9,000, running LEFT, stations 4A..4F at x = 27,000 ... 0)
+
+Station map (adjusted from LAYOUT's plan so no station is crowded or short): 4A 52-55 · 4B 56-57 · 4C 58-59 · 4D 60-62 ·
+4E 63-65 · 4F 66-67.
+- **4A (52-55) 2026 · THE SLIDE** (heading on "twenty-six"): the RBI's words typed on a RECREATION sheet on "Energy" (RBI · 5 JUN
+  2026 · GOVERNOR'S STATEMENT: "…the continuing geopolitical impasse in West Asia, as sharply escalating energy prices…"),
+  marked on "sharply"; the 2026 coin row (D = 24, ₹0-₹100, no groove; 1 JAN · ₹89.98 · FBIL from arrival) steps to 96.84 coins
+  on "ninety-seven": **₹96.84** (peacock) and the exact label WEAKEST REFERENCE RATE OF 2026 (TO 23 DEC): (on "weakest") /
+  ₹96.84 · 20 MAY · FBIL (on "ninety-seven"); the broad dollar index dial (BROAD DOLLAR INDEX · FRED, 100-140): its needle
+  barely moves on "stronger" (2 JAN · 119.61 is replaced by 20 MAY · 119.16 at once; a ghost tick where it stood), BARELY
+  MOVED: −0.4% · COMPUTED; the oil drum glints on "oil" and **$114.5** lands (A BARREL · INDIAN CRUDE BASKET / APR 2026 AVERAGE /
+  PPAC VIA RBI · 5 JUN 2026); on "money" 16.4 tokens fly out of the dashed INDIA tray off the station and **$16.4 BN OUT** lands
+  (FPI NET OUTFLOWS · FY2025-26 / RBI · 8 JUN 2026). The row does NOT settle back to ₹92.91 (that is 6C's habit 2).
+- **4B (56-57) FOREIGN EXCHANGE RESERVES** (chapter IV's revealing move): the camera arrives pushed in (zoom 1.55) on a closed
+  brass-bound sheesham strongbox; the lid swings up on "reserves" and the camera pulls back (hold at +1.0 s): 700.9 tokens
+  (3D's size, columns of 20) in four compartments: FOREIGN CURRENCY ASSETS (on "dollars") / DOLLARS AND OTHER CURRENCIES (on
+  "currencies") / **$584.6 BN**, GOLD **$93.3 BN** (on "gold", gold tokens), SDR $18.2 BN, IMF $4.7 BN; **$700.9 BILLION** / AS ON 18
+  DEC 2026 · RBI (peacock); P01 (THE RBI, MUMBAI · PHOTO: DESIBOY101 · CC BY 4.0 · SEP 2024); a brass $ weight slides from the box
+  to THE MARKET on "sells" (SELLS $ / IN A FAST SLIDE), another comes back on "buys" (BUYS $ / WHEN MONEY POURS IN), ILLUSTRATION
+  · NO AMOUNTS (no 2026 sale amount anywhere).
+- **4C (58-59) QUESTION B, ANSWERED**: a NEW `AnswerLedger` "B" (1C's stay tied) untied and opened on "target" (+0.2 s); in pencil:
+  B · hold the line? / 1 · no level, no band / 2 · damps fast swings (peacock); ringed; the slip QUESTION B / CAN IT HOLD THE LINE? /
+  ANSWER: NO TARGET; IT DAMPS SWINGS; two RECREATION sheets (RBI · 5 JUN 2026 · GOVERNOR'S STATEMENT): "We do not target any
+  specific level or band; instead, we allow the exchange rate to be determined by market forces." typed on "said", marked on
+  "target" and "band"; THE SAME STATEMENT: "…we will curb excessive volatility and prevent disorderly market movements." typed on
+  "aim", marked on "excessive".
+- **4D (60-62) RESERVES IN 2026 (I)**: ONE AXIS FROM $0 · RBI WSS, AS-ON DATES ($0-$800, 0.75 world px per $1 bn); stacked bands
+  (`ReserveChart`: FOREIGN CURRENCY ASSETS brass, GOLD, AT MARKET PRICES, SDR + IMF; DOTS: DATED WEEKS · STRAIGHT JOINS):
+  **$728.5 BN** above 27 FEB on "February", the bands draw to 26 JUN and **$666.9 BN** lands on "June"; **−$61.6 BN** on
+  "sixty-one" (27 FEB TO 26 JUN · RBI WSS) as two token piles (ONE BRASS TOKEN = $1 BILLION): GOLD: **−$29.1 BN** (gold tokens,
+  a sheen and a ring on "gold") / VALUED AT A LOWER PRICE / **≈ 47% OF THE FALL · COMPUTED** (on "half"); FOREIGN CURRENCY:
+  **−$32.1 BN** (sheen on "currency") + $0.4 BN SDR AND IMF; PART OF IT USED TO STEADY THE RUPEE / WITH VALUATION CHANGES / NO SALE
+  AMOUNT SHOWN (on "used").
+- **4E (63-65) 8 JUN 2026 · SWAP WINDOW** (on "eighth"): slips A BANK / THE RBI; on "swap" a $ weight rides the solid arc to the RBI
+  (NOW: THE BANK SELLS $ TO THE RBI / AT THE FBIL REFERENCE RATE), on "three" the dashed return arc (AT MATURITY (3 TO 5 YEARS) / IT
+  BUYS THEM BACK AT THE SAME RATE); FOR FRESH FCNR(B) DEPOSITS · RBI CIRCULAR · 8 JUN 2026 / HISTORY: OPEN TO 16 OCT 2026 · NOT A
+  RECOMMENDATION; on "brought" 122.8 tokens pour in from off the station into a dashed place, **$122.8 BN** on "twenty-two" (NET
+  NRI DEPOSITS · JUL-SEP 2026 / RBI · 1 DEC 2026); RESERVES, CONTINUED · THE SAME SCALE: 26 JUN $666.9 BN (from arrival), the bands
+  draw to 4 SEP on "fourth" and **$785.7 BN** lands on "eighty-six" (2026 HIGH · RBI WSS, peacock), then 18 DEC **$700.9 BN**
+  (+0.6 s); 2013: FCNR(B) FUNDS AND SWAPS / BROUGHT $34 BN · RBI · 28 JAN 2014; DOTS: DATED WEEKS · STRAIGHT JOINS.
+- **4F (66-67) LEVEL AND SPEED** (ILLUSTRATION · NOT DATA): a chart recorder: a brass slider on a rule whose pen zigzags on a
+  scrolling paper tape; WHERE IT SITS: / MARKET FORCES and the slow drift (dashed) light on "level"; a brass damper engages on
+  "slow" and the trace calms (HOW FAST IT MOVES: / RBI SMOOTHING; A BRAKE, NOT A WALL on "speed"); a ₹ weight slides from one brass
+  tray to the other: PAYS (on "pays") / GAINS (on "gains"); NEXT: V · WHO WINS, WHO LOSES; the peacock arrow out LEFT at E(67) -
+  0.05; Veil at E(67) + 0.1. Then scene.py's turn (U4: CLOSED IV · THE RBI / NO TARGET LEVEL OR BAND / IT SLOWS THE SPEED; J5).
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, y 12,000, running RIGHT, stations 5A..5F at x = 0 ... 27,000)
+
+Station map: 5A 68-70 · 5B 71-72 · 5C 73 · 5D 74-75 · 5E 76-79 · 5F 80.
+- **5A (68-70) ONE RUPEE MORE PER DOLLAR** (chapter V's revealing move; heading on "add"): the 23 Dec 2026 row (D = 30, 92.91
+  coins; 23 DEC 2026 · ₹92.91 / FBIL REFERENCE RATE · ONE COIN = ₹1) gets ONE peacock-rimmed coin on "one", ringed, **+ ₹1** (IF A
+  DOLLAR COST ₹1 MORE / ILLUSTRATION); the camera pushes in on it (zoom 2.4) through "to the rate", then pulls back on "year" as
+  two brass trays fill with tokens (a year's dollar flows; ONE BRASS TOKEN = $1 BILLION): SOFTWARE EXPORTS / FY2025-26 · $221.4 BN
+  / RBI SURVEY · 18 SEP 2026 / INVOICED MAINLY IN DOLLARS, a sheen and **+ ≈ ₹22,140 CRORE** on "twenty-two"; MONEY SENT HOME /
+  $150.7 BN / WORLD BANK · CALENDAR 2025, **+ ≈ ₹15,071 CRORE** on "fifteen"; ON PAPER · COMPUTED under each; EACH TOKEN ($1 BN) × ₹1
+  = ₹100 CRORE.
+- **5B (71-72) WHO PAYS**: PETROLEUM IMPORTS / FY2025-26 · $173.9 BN / RBI · 8 JUN 2026 (173.9 tokens in a tray), **− ≈ ₹17,390
+  CRORE** on "seventeen"; a cream slip sums the three (₹1 ON THE RATE, ONE YEAR OF FLOWS: SOFTWARE EXPORTERS + ₹22,140 CRORE /
+  FAMILIES + ₹15,071 CRORE / PETROLEUM IMPORTERS − ₹17,390 CRORE, the last row on "seventeen"); an **ON PAPER · COMPUTED** stamp
+  slams on "paper"; REAL RESULTS DIFFER: CONTRACT TERMS (on "contracts") · CURRENCY HEDGES ("hedges") · PRICE CHANGES ("prices") ·
+  VOLUMES ("shift"); NO COMPANY'S GAIN OR LOSS IS SHOWN.
+- **5C (73) AT THE PUMP · MAY 2026**: two pump dials (0-10 %) tick on their words: PETROL **+7.4%** on "seven", DIESEL **+8.4%** on
+  "eight" (each figure lands at once); RISE OVER THE MONTH OF MAY 2026 · RBI · 5 JUN 2026.
+- **5D (74-75) A YEAR ABROAD**: a generic suitcase; the slip **$50,000 · ONE YEAR OF STUDY ABROAD** / ILLUSTRATION on "fifty"; tag 1
+  (2022 AVERAGE / ₹78.65 · FBIL from arrival) gets **≈ ₹39.33 LAKH** on "thirty-nine"; tag 2 is tied on at "twenty-third" (23 DEC
+  2026 / ₹92.91 · FBIL) and gets **≈ ₹46.45 LAKH** on "forty-six"; **+18%** / COMPUTED · THE SAME $50,000; P05 (BAGGAGE CLAIM
+  (ILLUSTRATIVE) / PHOTO: TOASTYKEN · CC BY 2.0).
+- **5E (76-79) NOMINAL VS REAL** (on "real") / 40 CURRENCIES, TRADE-WEIGHTED (on "forty"); FY2024-25 · RBI BULLETIN · 23 OCT 2026 /
+  REER BASED ON CPI (COMBINED); one scale from 0 (0-110), a dashed peacock line at 100 = 2015-16, THE BASE YEAR; two brass bars
+  start at 100: NEER · PLAIN TERMS shortens to **91.03** on "nine" (−9.0% · WEAKER), REER · AFTER INFLATION lengthens to **105.41**
+  on "five" (+5.4% · STRONGER, peacock); REER = NEER ADJUSTED FOR PRICES (on "inflation"); a peacock bracket between the bar ends on
+  "kept": THE DIFFERENCE IS PRICES: / INDIA'S ROSE ≈ 16% MORE THAN ITS PARTNERS' / COMPUTED: 105.41 ÷ 91.03; LATER, SEP 2026
+  (PROVISIONAL): / NEER 78.10 · REER 92.24 (on "fall", for balance).
+- **5F (80) QUESTION C, ANSWERED**: a NEW `AnswerLedger` "C" (1C's stay tied) untied and opened on "automatically"; in pencil: C ·
+  weaker = worse? / 1 · not by itself (on "worse") / 2 · speed matters (peacock, on "Speed"); ringed; WEAKER / ≠ WORSE (fig 200, on
+  "worse") / BUT FAST FALLS HURT (on "Speed"); the slip QUESTION C / WEAKER = WORSE? / ANSWER: NOT BY ITSELF; FAST FALLS HURT;
+  NEXT: VI · WHAT YOU CAN TAKE; the peacock arrow out RIGHT at E(80) - 0.05; Veil at E(80) + 0.1. Then scene.py's turn (U5: CLOSED
+  V · WINNERS AND LOSERS / EXPORTERS AND FAMILIES GAIN · IMPORTERS PAY / WEAKER ≠ WORSE · FAST HURTS; J6 -> the ch6 placeholder).
+
+### Checked (stage 3; final code, final timing, words.json)
+
+- `out/contact_ch04.jpg` (a still per line + 8 extras: the 4B push-in and pull-back, ledger B opening, the fall landing, the NRI
+  pour, the damper, U4, J5) and `out/contact_ch05.jpg` (a still per line + 6 extras: the 5A push-in and pull-back, the stamp, ledger
+  C opening, U5, J6); `out/strips_ch04.jpg` (U3 -> J4 -> 4A, every station move, the 4B landing and pull-back, 4F -> U4 -> J5 ->
+  5A) and `out/strips_ch05.jpg` (J5 -> the 5A push-in -> pull-back, every move, 5F -> U5 -> J6 -> the ch6 placeholder): the joins
+  clean (props, bolsters and motion blur mid-whip). 1080p sheets at every figure change (4A's row, dial label, oil, FPI; 4B's
+  compartments; 4D's points and piles; 4E's NRI, 4 SEP and 18 DEC; 5A's coin and results; 5B; the pump dials; the tags; NEER /
+  REER): "?" before the word, the figure at once, no in-between value, no date beside a wrong figure (scratch sheets deleted).
+  720p drafts with the voice **`out/draft_ch04.mp4`** (233.9-308.3 s) and **`out/draft_ch05.mp4`** (305.4-368.4 s), frames pulled
+  at the hit words (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`).
+- `checks39.py films/L039_rupee_vs_dollar 0 370 0.25`: **0 findings**. `make_beats.py`: **0 warnings**. `facts.py`: every assert
+  passes. `rule439.py films/L039_rupee_vs_dollar 1 80`: only accepted exceptions: line 4's hook question and the quotes on typed
+  RECREATION sheets (25, 28, 33, 52, 58, 59).
+- Fixed after the passes: 4A was a dashboard (the dial moved bottom-right, FPI to the right edge so its tokens fly off without
+  crossing type, BARELY MOVED under the row's source); the strongbox's SDR / IMF labels sat on the dark wall (now beside the
+  total); 4C's pencil lines ran under the opened cover (shortened); 4C's sheets typed into their RECREATION footers (taller);
+  4D's −$61.6 BN overlapped its source and the right half looked empty before "gold" (gold / FCA names ghosted from arrival,
+  their figures as "?" until the word); 4E's NRI tokens waited visibly at the left edge (source moved off the station, a dashed
+  landing place added) and the 2013 note collided with the NRI source; 5A's push-in cut the heading and ₹50 at the frame edge
+  (re-centred at zoom 2.4 between rule labels; the tray names appear with the pull-back); 5B's slip rows collided (FAMILIES) and
+  its bottom half was empty (the list spread across); 5D's second tag was a blank card for 7 s (tied on at "twenty-third") and the
+  tags' rows were under 20 px (re-worded); 5E's labels ran past the edge (scale moved left); 5E's Sep 2026 note lit 0.2 s before
+  the camera left (now on "fall"); `Sheen` crashed (a 3-stop gradient needs positions); the reserves charts lacked the
+  straight-join note (added to 4D and 4E).
+
+## Unsure (stage 3)
+
+- **Station map differs from LAYOUT's plan** (question B at **4C**, not 4B; question C at **5F**, not 5E; the reserves line in
+  two panels 4D / 4E on one scale; the swap with the 4 Sep high at 4E; level / speed at 4F). The brief's payoffs all land on
+  their words.
+- **4A is dense** (the RBI's words, the row, the dial, oil, FPI in 16.6 s). It reads at 1080p; stage 4 may judge it in the full
+  render.
+- **The FPI figure is FY2025-26** ($16.4 bn, Apr 2025-Mar 2026, RBI 8 Jun 2026) as the brief suggested: it ends before the May
+  low; the Apr-Sep 2026 outflow ($9.3 bn) is not shown. Dated on screen.
+- **The reserves charts** join four dated weeks with straight lines (bands exist only for 27 Feb, 26 Jun, 4 Sep, 18 Dec); the 4E
+  panel re-starts at 26 Jun on the same scale (labelled RESERVES, CONTINUED · THE SAME SCALE). 18 Dec lands 0.6 s after the 4 Sep
+  high (not a spoken word: the voice says only "nearly $786 billion").
+- **REER ÷ NEER = 1.16** is shown as "India's prices rose ≈ 16 % more than its partners'" (COMPUTED): true by the indices'
+  construction (same weights; CPI-based REER), but it is our arithmetic, not an RBI sentence. The Sep 2026 provisional pair
+  (NEER 78.10, REER 92.24) is shown small for balance (not voiced).
+- **5D's 2022 average (₹78.65)** is FBIL's calendar average computed by the researcher from daily values (labelled "2022 AVERAGE"
+  and "FBIL"; the lakh figures and +18 % are COMPUTED). The tags carry "≈".
+- **U4 / U5 keep stage 1's PAYOFF drafts** (U4's IT SLOWS THE SPEED echoes line 66 after the chapter ends; U5 uses ≠, present in
+  Eczar). Stage 4 may override (`PAYOFF_OVERRIDE`).
+- `F.NOT_ADVICE` is not printed in IV-V (4E says NOT A RECOMMENDATION beside the swap window); stage 4 places it in VI.
+- The 4B strongbox lid seen from straight above stands as a dark bar along the top of the box when open (it reads as a lid in
+  the draft). The recorder's jitter is a deterministic schematic (labelled).
 
 ## Done (stage 2, 31 Dec 2026)
 
@@ -220,7 +375,8 @@ channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`
   frames show props, bolsters or motion blur (one wide-cotton frame at 131.0 s as the 2C->2D whip turns into the push-in). 1080p
   sheets at every figure change (2C's two steps, 2D's 975 / 600×, 2E, 2F's steps, 3A's baskets, 3B's threads and rates, 3C's row,
   3D's bands, 3E): "?" before the word, the figure at once, no in-between value, no year beside a wrong figure (scratch sheets
-  deleted). The 720p drafts with the voice **`out/draft_ch02.mp4`** (101.5-165.6 s) and **`out/draft_ch03.mp4`** (162.9-237.0 s),
+  deleted). The 720p drafts with the voice **`out/draft_ch02.mp4`** (101.5-165.6 s; deleted in stage 3 for disk space, its frames sheet
+  kept) and **`out/draft_ch03.mp4`** (162.9-237.0 s; made before stage 3's 3D / 3E note),
   and frames pulled at the hit words (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`).
 - `checks39.py films/L039_rupee_vs_dollar 0 240 0.25`: **0 findings**. `make_beats.py`: **0 warnings**. `facts.py`: every assert
   passes. `rule439.py films/L039_rupee_vs_dollar 1 51`: only accepted exceptions: line 4's hook question (stage 1) and the quotes on
@@ -472,8 +628,8 @@ channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`
 | 1 I The fixed years (with the hook) | `chapters/ch01.py` | 1-24 | 0.40 | 101.92 | 101.5 s | 309 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II Two weeks of dollars | `chapters/ch02.py` | 25-37 | 104.72 | 162.92 | 58.2 s | 190 | row 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III The three forces | `chapters/ch03.py` | 38-51 | 165.72 | 233.94 | 68.2 s | 212 | row 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV What the RBI does | `chapters/ch04.py` | 52-67 | 236.74 | 305.45 | 68.7 s | 219 | row 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V Who wins, who loses | `chapters/ch05.py` | 68-80 | 308.25 | 365.51 | 57.3 s | 177 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV What the RBI does | `chapters/ch04.py` | 52-67 | 236.74 | 305.45 | 68.7 s | 219 | row 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V Who wins, who loses | `chapters/ch05.py` | 68-80 | 308.25 | 365.51 | 57.3 s | 177 | row 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI What you can take | `chapters/ch06.py` | 81-95 | 368.31 | 443.09 | 74.8 s | 240 | row 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 96-97 | 446.09 | 453.70 | 7.6 s + 7.99 s tail (end 461.69) | 24 | U6, then the lift-off to the whole room | placeholder (stage 4) |
 
@@ -504,8 +660,8 @@ Word balance per stage: stage 1 (lines 1-24) 309 words / 101.5 s; stage 2 (25-51
   ONE SQUARE = ONE WEEK OF IMPORTS (`WeekSlips`). Peacock = the key figure / the mark; nothing else is coloured for meaning.
 - **Build stations from physical objects that move and change** (coin rows that grow, tokens that leave and return, the
   crate of gold that goes and comes back, a strongbox, the thread, ledgers untied); slips only for labels and sources.
-- **Callbacks set up in chapter I**: (a) **1C's tied ledgers** (`ctx.loops`): answer A in 3A, B in 4B, C in 5E (NEW Ledger
-  with `open_t`, ringed); (b) **1A's two rows** (`ctx.rates["hook"]`, D = 29, X0 = -1,750): the finale returns to them; (c)
+- **Callbacks set up in chapter I**: (a) **1C's tied ledgers** (`ctx.loops`): answered A in 3A, B in **4C**, C in **5F** (NEW
+  `AnswerLedger` with `open_t`, ringed; stage 3 moved B / C from LAYOUT's 4B / 5E); (b) **1A's two rows** (`ctx.rates["hook"]`, D = 29, X0 = -1,750): the finale returns to them; (c)
   **1F's snapped thread** (loose ends: 2F, the market rate from 1 Mar 1993); (d) **1B's week slips** (s = 96): 2E's "mere
   fortnight"; (e) **1D-1F's coin scale** (D = 150 / 97.5): 2C continues the ladder (1990 ₹17.50 -> the July 1991 steps).
 - **CARE per chapter**: II (the government / the RBI with dates; the documents' words; no buyer named; never "bankrupt";
@@ -544,6 +700,21 @@ Word balance per stage: stage 1 (lines 1-24) 309 words / 101.5 s; stage 2 (25-51
   "Bank of England", "set by the market", "22 MAY 2013" (make_beats compares `typed` with the caption TEXT): re-word or put
   the words on a RECREATION sheet. (6) `checks39` treats an `Ink` with `lit_t` as visible from its `t_in`: give a heading that
   sits outside a push-in frame `t_in = lit_t`.
+
+- **From stage 3 (for stage 4)**: (1) facts: copy `insert_block39_s3.py` as `insert_block39_s4.py` with
+  **f07585cf6d455d675b7b38f2ed2baa24** as the protected base (strip the STAGE-4 block, keep the STAGE-2 and STAGE-3 blocks) and
+  new names `S6*` / `SF*` (the STAGE-3 block binds `SRC_GOV0626`, `SRC_GOV_DOC`, `SRC_WSS`, `SRC_FCNR`, `SRC_BOP_Q2`, `SRC_FRED`,
+  `SRC_REER`, `S3X_*`, `S4*`, `S5*`, `TOKEN_X_RS1_CRORE`, `REL_PRICES_FY25`, `_RD`, `_jan26`, `_dx0`, `_dx1`, `_pr`). (2) **The
+  answered ledgers stand at 3A (A), 4C (B) and 5F (C)**; 1C's three stay tied (`ctx.loops`) for 6F's recap. (3) 6C's habit 2 (a new
+  low is a headline): 4A's row stops at ₹96.84 (20 May) and never settles back: 6C can step a row ₹96.84 -> ₹92.91 (both FBIL) on
+  1A's / 4A's scale. 6A (fast falls: 2013, 2026): 3C has the 2013 row (D = 42) and 4A the 2026 row (D = 24): reuse one coin size
+  if they sit side by side. (4) Already on screen, do not repeat as new: the RBI's "absorbers or amplifiers" is NOT yet shown
+  (6A's quote); "We do not target any specific level or band" is shown in 4C (6E may call back with the words, not a second
+  sheet). (5) New items: `Dial` (a gauge with keyed needles: 6D's drivers?), `Recorder` (4F), `InkStamp`, `MoveWeight`, `Sheen`,
+  `CutTxt` (a dated label replaced at once), `ReserveChart`, `Strongbox` / `StrongLid`. (6) Sound cues added by stage-3 items:
+  `StrongLid` "snip" + "slide", `Dial` "tick" per needle key, `MoveWeight` "slide", `DropCoin` "ticks", `InkStamp` "stamp" (+ a
+  shake), `Recorder` "slide" (the damper), `TokenFlight` "whoosh" + "ticks"; `Sheen`, `CutTxt`, `ArcArrow`, `BrassTray`,
+  `Suitcase` are silent. (7) P05 is cropped to the bags (`crop` in photos.json; prepped file re-cut): usable at 6B as is.
 
 ## How a chapter is written
 
@@ -589,7 +760,8 @@ Items (items.py docstring): `GaddiBoard`, `JaaliLight`, `cotton_tex`, `wood_tex`
 `draw_slip`, `Ink`, `LitTxt`, `WeekSlips` (`xy(k)`, `span()`), `GoldCrate` (`lit_t`, `leave_t`), `Ledger` (`open_t`),
 `Weight`, `Basket`, `Thread` (`tight_t`, `snap_t`), `BrassBar`, `TokenGrid`, `Tag`, `RecSheet`, `Disclaimer`; stage 2:
 `TokenPile`, `TokenFlight`, `QuoteSheet`, `OilDrum`, `DashBox`, `CrateBack`, `Dockets`, `ThreadLine`, `LooseThread`,
-`BasketRow` / `draw_basket`, `draw_token_rgb`, `AnswerLedger`; from L038 /
+`BasketRow` / `draw_basket`, `draw_token_rgb`, `AnswerLedger`; stage 3: `Strongbox` / `StrongLid`, `BrassTray`,
+`ReserveChart`, `Dial`, `MoveWeight`, `ArcArrow`, `DropCoin`, `Sheen`, `InkStamp`, `Suitcase`, `Recorder`, `CutTxt`; from L038 /
 L037: `Rule`, `Arrow`, `Bracket`, `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`,
 `type_fade`.
 
@@ -624,9 +796,11 @@ against `script_voiced.json`), `assemble_facts39.py` (built facts.py: do NOT re-
 either), `medium_check.py`, `sheet39.py`, `still39.py`, `strips.py`, `frames.py`, `measure_desc39.py`; generic copies from
 L035-L038: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`. Stage 2 wrote:
 `insert_block39_s2.py` (+ `facts/stage2_block.py`; protected base = stage 1's md5), `heroes39_s2.py` (hero / typed of 25-51),
-`tw39.py` (text widths in world px with the film's fonts: `python3 tw39.py "condb:72:SOME TEXT"`). Later stages: copy
+`tw39.py` (text widths in world px with the film's fonts: `python3 tw39.py "condb:72:SOME TEXT"`). Stage 3 wrote:
+`insert_block39_s3.py` (+ `facts/stage3_block.py`; protected base = stage 2's md5 f100aa66...), `heroes39_s3.py` (hero / typed of
+52-80). Later stages: copy
 `insert_block39_s2.py` as `insert_block39_sN.py` with the previous stage's facts.py md5 as the protected base (stage 3:
-f100aa66...), and `heroes39_s2.py` as `heroes39_sN.py`.
+f100aa66...; stage 4: f07585cf...), and `heroes39_s3.py` as `heroes39_sN.py`.
 
 ## Known quirks and traps
 
@@ -669,8 +843,10 @@ f100aa66...), and `heroes39_s2.py` as `heroes39_sN.py`.
       accepted exceptions, make_beats 0 warnings), stripped, 720p drafts with frames sheets; OPEN QUESTION A answered (3A);
       hero / typed of 25-51 (`heroes39_s2.py`); the STAGE-2 facts block (facts.py md5 f100aa66...); helpers in
       `tools/long_film/L039/`.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-80): 2026 and the RBI (the weakest reference rate, reserves on
-      one axis, the swap window), OPEN QUESTION B (4B); winners and losers, the real exchange rate, OPEN QUESTION C (5E).
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-80) built, probed, checked (checks39 0 findings, rule439 only
+      accepted exceptions, make_beats 0 warnings), stripped, 720p drafts with frames sheets; OPEN QUESTION B answered (4C), C (5F);
+      the 3D / 3E honesty note (ch3); hero / typed of 52-80 (`heroes39_s3.py`); the STAGE-3 facts block (facts.py md5
+      f07585cf...); P05 cropped; recreations R7-R10; helpers in `tools/long_film/L039/`.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 81-95), the finale (`chapters/finale.py`, lines 96-97: back to 1A's rows, the
       inflation-gap line over the market years, the right 40 % empty for the last 16 s), continuity, sound and score, the full
       render with captions and its review, the thumbnail, `credits.md`, the pipeline files (`tools/film_spec.py`).

@@ -41,3 +41,11 @@ Stage 2 (31 Dec 2026):
   facts/stage2_block.py  the STAGE-2 BLOCK (every on-screen string of II-III; quotes asserted word for word)
   heroes39_s2.py       hero / typed of lines 25-51 (asserts the voice fields against script_voiced.json); then make_beats.py
   tw39.py              text widths in world px with the film's fonts: python3 tw39.py "condb:72:SOME TEXT" ...
+
+Stage 3 (31 Dec 2026):
+  insert_block39_s3.py puts facts/stage3_block.py into facts.py between "# >>> STAGE-3 BLOCK BEGIN" / "# <<< STAGE-3 BLOCK END"
+                       (below the STAGE-2 block, above the "later stages" line); asserts everything outside the block equals
+                       stage 2's facts.py (md5 f100aa66...). Re-running replaces the block in place. Stage 4: copy it as
+                       insert_block39_s4.py with stage 3's md5 (in STATE.md) as the protected base
+  facts/stage3_block.py  the STAGE-3 BLOCK (every on-screen string of IV-V and the 3D/3E note; quotes asserted word for word)
+  heroes39_s3.py       hero / typed of lines 52-80 (asserts the voice fields against script_voiced.json); then make_beats.py
