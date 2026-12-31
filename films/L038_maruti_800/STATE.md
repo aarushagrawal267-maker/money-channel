@@ -1,10 +1,9 @@
 # L038_maruti_800: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (31 Dec 2026 UTC): chapters IV (THE SUPPLIERS, lines 48-59) and V (CONTROL, lines 60-74) built,
-probed, checked (checks38 0 findings over 0-330 s; rule438 over 1-74 only accepted exceptions; make_beats 0 warnings; facts.py
-asserts pass), stripped, drafted at 720p with frame sheets. Stages 1-2 (facts, script, the FROZEN voice, metadata, the photo,
-the look, the scaffold, chapters I-III) are unchanged (the voice files' md5s re-checked). Chapter VI and the finale are
-placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+STATE: FINISHED (stage 4, 31 Dec 2026 UTC): chapters I-VI and the finale built, sound and score made in code and mixed, the
+full 1080p render reviewed (and captioned), the thumbnail chosen, the upload files written (`tools/film_spec.py`). Nothing is
+uploaded, scheduled, committed or pushed (the owner's job: listen once, commit, upload / schedule Mon 1 Feb 2027, 23:30 IST =
+2027-02-01T18:00:00Z). See "Done (stage 4)" below; stages 1-3's notes follow it unchanged.
 
 Long cinematic film, 1920x1080, **7:21.8 (441.764 s)**, 96 lines, **1,325 spoken words** (by `split()` of `spoken`),
 6 takes (= the 6 chapters; lines 95-96, the finale, are inside take 6). **"Maruti 800 History: How a ₹47,500 Car Put India
@@ -92,6 +91,267 @@ Big Shoulders Stencil Display (stencil / fig), Rajdhani (cond / condb / label), 
 channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`: 147 was a factory floor AT NIGHT with cable
 drums, 132 a bottling line at night, 144 a mountain road with km stones; no daylight assembly hall, conveyor, car-shape trays,
 covered cars, share rack, firebrick or stencil face before).
+
+## Done (stage 4, 31 Dec 2026): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; it holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `make_score.py`, `make_sfx.py`, `mix_final.py`,
+`burn_captions_end.py`, `render_final.py` (new; L037's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem),
+`audio/mix.m4a` (all derived; rebuilt by the commands below; `mix_final.py` writes and uses `audio/duck_key.wav`, the steady duck key, deleted after the mix),
+`facts.py` (a **STAGE-4 BLOCK** above the "later stages" line, written by `insert_block38_s4.py`: everything outside it is
+byte-identical to stage 3's facts.py, md5 7dfd5368...; every assert passes), `items.py` (a stage-4 section at the END, listed in
+its docstring: `Courier.repaint`, `wind_down`, `CityTiles`, `FlapBoard`, `ProfitBars`, `RunCost`, `CautionPanel`, `Glint`,
+`GlowBox`, `LineGlow`; nothing above it changed: the two patches keep every earlier frame as it was), `script.json` (hero / typed
+of lines 75-96 by `heroes38_s4.py`; id / text / spoken / gap_after of all 96 lines asserted unchanged), `beats.md` (0 warnings),
+`photos.json` (R13-R18 added; still P01 only), `credits.md` (rewritten from the film), `meta.json` (`thumb_t` 135.5 and its
+note; three chapter titles made plainer; the description's notes use ₹ instead of "Rs"; nothing else), `LAYOUT.md` (VI and the
+finale as built), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`,
+`words.json` equal to `voice_hash.txt`). scene.py and chapters 1-5 untouched. Chapter 6 and the finale were built in a scratch
+copy (`scratchpad/L038/s4/dev/L038_maruti_800`; audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · THE END OF THE CAR, AND THE LESSON, lines 75-94; row 6, travelled LEFT; all six stations)
+The module's docstring has every detail. Every figure / date lands on its word ("?" until then); labels arrive on their words.
+- **6A (75-76) 2010 · LOSING POPULARITY**: Autocar India's own sentence (13 Feb 2010) typed on a RECREATION card on "Autocar",
+  "rising buyer aspirations" marked on "aspirations" and "the Alto" on "Alto"; the 800 parked, the ALTO · ITS SIBLING rolls up
+  off the belt on "sibling", a firebrick arrow BUYERS on "pulling"; the tag THE 800 / NOT UPGRADED / FOR BS IV NORMS lit on
+  "upgrade", BS IV EMISSION NORMS / APRIL 2010 ONWARD on "April"; 13 city tiles (ILLUSTRATION · 1 TILE = 1 CITY · NOT A MAP)
+  whose little cars drive out on "left", 13 BIG CITIES / 800 SALES STOPPED THERE on "thirteen" (Autocar India 2010; PTI 2023).
+- **6B (77-79) THE LAST 800** (chapter VI's revealing move): the camera ARRIVES PUSHED IN low on the line (zoom 1.25, the belt
+  at 77 % of the height): C. V. Raman's words typed on a RECREATION card on "last" (EXECUTIVE DIRECTOR · JUST-AUTO (PTI) · 10 FEB
+  2014; "stopped ... completely" marked as the line stops), and a manila tag that mirrors 1B's first-delivery tag: THE LAST 800 /
+  SAT 18 JAN 2014 on "eighteenth" / GURGAON PLANT on "Gurgaon" / 'FIREBRICK RED' on "Firebrick" / TO SHILLONG on "Shillong" (PTI
+  2023 · DRIVESPARK 2014); the courier waits on the belt under the tag (`ctx.hops`) and **on "Firebrick" it takes firebrick paint
+  (`Courier.repaint`, a sheen sweeps over it) and the line winds down to a stop over 1.8 s (`items.wind_down`: the slats
+  decelerate evenly; `board.stop_t` = 346.9 s; the belt stays stopped to the end)**; the courier then drives on along the
+  stopped belt (the last car leaving) and stays firebrick. On line 78 the camera PULLS BACK (the card and the tag clear) to the
+  whole run on 1A's scale (token 21, pitch 128 x 134): MARUTI 800s MADE, IN ALL: 73 trays (2,920 shapes) lit and **29.2 LAKH** on
+  "twenty-nine" (= 73 TRAYS · DEC 1983 – JAN 2014), **≈ 2.4 LAKH EXPORTED** in the yard's last row on "two point four", 26.8 LAKH
+  SOLD IN INDIA · PTI · 14 DEC 2023; beside it FY2025-26 · ONE YEAR'S SALES: 60.6 trays lit with **24,22,713** on "sales" (line
+  79); **= LESS THAN 15 MONTHS** on "fifteen" / OF FY2025-26 SALES · ≈ 14.5 MONTHS · COMPUTED.
+- **6C (80-81) WHY STOP MAKING IT?** (1C's question C in its own words): Puneet Dhawan's words typed on "Buyers" (DGM (2014) · TO
+  AFP · DAWN · 9 FEB 2014; "a more modern car" marked on "modern"); just-auto's own words typed on "rules" ("without considerable
+  investment in re-engineering", marked on "re-engineering"); **OPEN QUESTION C answered here**: a NEW covered car C, its tag lit
+  on "Why", uncovered as line 81 begins and ringed on "outgrown"; the card QUESTION C / ANSWER: THE COMPANY OUTGREW IT / BUYERS ·
+  NEW NORMS · COST lit on "outgrown" (1C's three cars stay covered).
+- **6D (82-84) MARUTI SUZUKI NOW · DATED**: FY2025-26 · APR 2025 – MAR 2026, **24,22,713** on "twenty-four" with 1A's 60.6 trays
+  lit (CARS SOLD · = 60.6 TRAYS; FY2025-26 RESULTS · 28 APR 2026); cards FY2025-26 · NET SALES **≈ ₹1.74 LAKH CRORE** on "one" and
+  FY2025-26 · NET PROFIT **≈ ₹14,445 CRORE** on "fourteen"; QUARTER TO SEP 2026 (RESULTS · 27 OCT 2026): A RECORD on "record",
+  **6,96,654** and 17.4 trays (CARS SOLD · = 17.4 TRAYS, COMPUTED) on "six lakh"; two steel bars on one scale (NET PROFIT · JUL–SEP
+  QUARTER · ONE SCALE: 2025 / 2026): the 2026 bar fills to 73.1 % on "profit", the missing part hatched firebrick and **−26.9%** on
+  "twenty-six point nine", THE COMPANY'S REASON: "OWING TO MARK-TO-MARKET LOSSES ON INVESTED SURPLUS". The frame-fixed honesty
+  line (`ctx.disclaimer`: FOR EDUCATION ONLY · NOT INVESTMENT ADVICE · NOT AFFILIATED WITH MARUTI SUZUKI OR SUZUKI) shows from
+  L(82) - 0.5 to E(86) + 0.6 (6D-6E only; gone long before the end screen).
+- **6E (85-86) ONE DAY'S MARKET VALUE** (the market value ONCE): a split-flap board (`items.FlapBoard`) shows '?' in every cell
+  until "four", then each cell flips once: **≈ ₹4.08 LAKH CRORE**; AS OF 29 DEC 2026 · COMPUTED FROM THE NSE CLOSE / NSE CLOSE, TUE
+  29 DEC 2026: ₹12,963 A SHARE / × 31,44,02,574 SHARES (31 MAR 2026) / PRICE: YAHOO FINANCE (NSE DATA) · SHARES: ANNUAL REPORT
+  2025-26; painted in the world: FOR EDUCATION ONLY · NOT INVESTMENT ADVICE, and PAST RESULTS DON'T GUARANTEE FUTURE RETURNS lit on
+  "Past" (re-worded: the CARE wording PAST RESULTS DO NOT PREDICT FUTURE RETURNS would type line 86 word for word).
+- **6F (87-94) WHAT TO TAKE AWAY / THE LIMITS**: four lesson strips, each an object from the film beside a manila card (LESSON n
+  OF 4, the lesson lit on its line): SIZE IT TO THE NEED (2A's car with its four seats lit), BORROW KNOW-HOW (2B's engine crate,
+  its bores lit), BUILD LOCAL SUPPLIERS (4D's coin tray, 91 of 100 turn brass), RUNNING COST COUNTS (a tray with a price tag, a
+  fuel can and a spanner, brightened in turn); GENERAL LESSONS · NOT ADVICE; line 92 (Bhargava's line) is spoken, not typed: a
+  bracket under the four and his source only (BHARGAVA · AUTOCAR PROFESSIONAL · 14 AUG 2022), lesson 1 ringed on "needs"; THE
+  LIMITS: four floor-painted caution panels (`items.CautionPanel`, ochre and dark hatching) lit on "protected" / "government" /
+  "reported" / "timing": PROTECTED MARKET · GOVERNMENT OWNER · TAX CONCESSIONS, REPORTED (under it "SEVERAL TAX CONCESSIONS WHICH
+  FAVOURED MARUTI CARS" · H. SORABJEE · AUTOCAR INDIA · 14 DEC 2013 · HIS VIEW) · TIMING; SURVIVORSHIP on "survivor's", ANOTHER
+  "PEOPLE'S CAR", LATER: / BIG BOOKINGS, THEN IT FAILED on "later" beside a small car under a dust cover that stays covered (no
+  name, no numbers); the firebrick arrow out LEFT at E(94) - 0.65; Veil 0.30 at E(94) + 0.1; last key E(94) - 0.15.
+- U6 keeps stage 1's PAYOFF[6] (STOP VI · THE LESSON / THE NEED · A PARTNER · LOCAL SUPPLIERS / AND HONEST LIMITS).
+- Rule-5 re-wordings of the brief's / stage 1's drafts (they repeated 3+ spoken words): BUILD THE CHAIN AROUND YOU -> BUILD LOCAL
+  SUPPLIERS; A PROTECTED MARKET / A GOVERNMENT OWNER / REPORTED TAX HELP -> PROTECTED MARKET / GOVERNMENT OWNER / TAX CONCESSIONS,
+  REPORTED; THE COMPANY OUTGREW ITS FIRST CAR -> ANSWER: THE COMPANY OUTGREW IT; NOT UPGRADED FOR THE TIGHTER EMISSION RULES -> NOT
+  UPGRADED / FOR BS IV NORMS; TO A DEALER IN SHILLONG -> TO SHILLONG (the dealership in the source line); "the whole country"
+  (finale) -> 1983 · ALL OF INDIA; PAST RESULTS DO NOT PREDICT ... -> PAST RESULTS DON'T GUARANTEE FUTURE RETURNS; YEAR TO MARCH
+  2026 -> APR 2025 – MAR 2026; NET PROFIT · QUARTER TO SEP -> NET PROFIT · JUL–SEP QUARTER (make_beats); "its own sibling, the
+  Alto", Dhawan's and Raman's words appear only as quotes on RECREATION cards (accepted exceptions, as in II-V).
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(94) + 0.1 (the payoff stencilled, whole by E + 0.95), held E + 0.50 .. E + 1.00 (zoom
+  0.62-0.63; line 94's gap is 3.0 s, so the hold is short; the payoff's type stays to t_go + 0.7).
+- The lift-off 424.16 -> 425.71 s (= L(95) - 0.45; 1.55 s): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the
+  whole hall at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across, 22-55 % down). Every station's small type fades from t_go +
+  0.25 (Txt / Num get a t_out; every other item's own type through `items.type_fade`); the chapter veils lift at t_go (the six
+  rows read evenly, one story top to bottom, the J numerals I-VI firebrick at the rows' starts); the board's legend card (under
+  row 6, seen only from 6F on) is left out (`ctx.board.legend = ()`).
+- Line 95: 1A's one tray glows firebrick on "Forty" (`items.GlowBox` + `Glint`), 1983 · ALL OF INDIA above the hall (stencil,
+  27 px caps) with a thin firebrick leader down to it. Line 96: 1A's 60.6-tray yard glows on "six" (≈ 6 DAYS beside the first
+  label, its own leader); on "many" the whole line glows softly (`items.LineGlow`: every belt and bend, warm) and the three
+  supplier lanes of 4B glint ("many hands").
+- From L(95) + 0.1 the closing rows under the hall: FOR EDUCATION ONLY · NOT INVESTMENT ADVICE and PAST RESULTS DON'T GUARANTEE
+  FUTURE RETURNS (Rajdhani, about 25 px caps: 28 px would cross 54 %) at 6 % across, 65.5 % / 69.5 % down; everything left of
+  53.5 % (asserted for the landing and the end zoom). The courier (firebrick) rests on row 6's belt at the hall's bottom left.
+  End captions centred under the hall at 30 % and kept left of 58 % (`burn_captions_end.py`).
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py`
+  synthesises THE LINE's world and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **273 cues** after the word
+  guard (23 turned down, 3 left out): hall 44 (a quiet factory hall: a far machinery wash and a very faint 100 Hz mains hum, all
+  under 1 kHz, 12 s segments every 10 s from the end of line 1; a little quieter once the line has stopped), belt 35 (the
+  conveyor's soft slat clicks, 4.7 a second, over a roller rumble, 10 s segments to 6B), **winddown 1 (on "Firebrick": the clicks
+  slow evenly to nothing over 1.8 s, the drive's hum falls, one soft clunk)**, **door 1 (a car door shut softly in the gap after
+  line 77: the last 800 leaves)**, hiss 5 (a pneumatic release far away, one in each turn), air 49 (camera glides; the lift-off),
+  clip 27 (job cards and typed cards), tag 10, spray 14 (the payoffs and numerals stencilled; the caution panels), pencil 18,
+  tick 23, tray 11, coin 3, roller 3, slider 8, slide 6, stamp 6, crate 3, cloth 3 (dust covers pulled off), roll 1, clunk 1, flap 1
+  (6E's board). Restraint rules as L036-L037 (one of a kind per gap, hits nudged into the gaps between words, no small tick on a
+  line's first word, 6D-6E (lines 82-86) sparser and softer: gains × 0.6, at most one hit every 1.5 s); the hook (line 1) is the
+  voice alone. No cash-register ding, no siren, no sting.
+- Score (`make_score.py`, made in code): **"a morning on the line": soft muted plucks (additive string partials, palm-muted,
+  2.2 kHz), a round soft bass, a bansuri-like flute line (breathy sine, slow vibrato, meends between notes on the G major
+  pentatonic: an Indian colour without a sitar, 2.8 kHz) and a soft shaker-like tick on the eighths at the belt's rhythm
+  (1.4-3.4 kHz, very quiet), with a glow pad (stacked soft sines) for the still moments, in G major at 92 bpm**: I curious
+  (quarter plucks, G - Em7 - Cmaj7 - D), II building (eighths, G - D/F# - Em - C), III the shaker enters, IV steady and busy
+  (accented eighths, walking bass, G - D - Em - C), V measured (quarters, no shaker, Em - C - G - D), VI reflective and warm
+  (C - G/B - Am7 - D) until **the pulse falls away with the belt at 6B** ("Firebrick", one low G under the wind-down), the glow pad
+  holds; **level under 6D-6E** (lines 82-86: the pad alone, no new note, the pre-duck held; `mix_final.py`'s steady duck key);
+  soft quarter plucks return for the lessons (6F); turns: an open fifth under one flute note on each payoff; the finale: C under
+  the lift-off, Am7 on "Forty", D on "six", **G major on "many hands" (432.23 s)**: a slow pluck arpeggio G - B - D - G and a long
+  flute D -> G, held, 4 dB lower after the voice, faded with the picture. Low-passed at 3.2 kHz (energy above 4 kHz 3.0e-9 of the
+  total); 8 dB pre-duck, −20 dB above 650 Hz under every word, soft words −12 dB, no new flute note in the 0.45 s before a line.
+  The ducked score stem measures **−35.1 LUFS** under the −15 LUFS mix (felt, not followed). Not L025-L037's instruments, keys or
+  tempi (the brief's example followed in spirit: no brass, no drums, nothing anthemic).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76, the steady duck key over lines 82-86;
+  `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4`)
+  -> **−15.0 LUFS integrated, true peak −1.5 dBTP, LRA 2.4**. Per word (`word_mask35.py`, voice vs score + effects in 1-4 kHz,
+  files read through ffmpeg so the 24-bit sfx.wav is read right): **0 of 1,325 words under 8 dB**, 11 under 10 dB.
+- Whisper medium.en (beam 5; the audio read with soundfile and passed as a numpy array) on the final mix, line by line
+  (`mix_check35.py`; `scratchpad/L038/s4/mix_check.json`): **mean 0.977**; every line under 0.97 hears the same in the bare voice
+  (stage 1's accepted list: number formats 5, 7, 21, 25, 35, 82, 84; "the cart self" 9; "one light cars" 14 (lakh); Bhargava as
+  "Bargava" 18, 23, 34; "one-lap" 43; Gurgaon as "Gurgon" 48; "PartsMaker" 50; "part owned" 51; "rubies" 85; "survivor story"
+  94), except **55** ("car makers" for "carmakers") and **68** ("10 times over-subscribed"): spelling / hyphen differences only,
+  every word heard in the mix, not masking. The three lines STATE asked for: 38 heard exactly in the mix ("Suzuki, Bhargava
+  recalls, was shocked."), 51 "Bharat Seats and SKH Metals" right, 85 "rupees" heard "rubies" (as in the bare voice).
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_turns.jpg`, `out/review_end.jpg`,
+  `out/review_captions.jpg`): the three open questions are answered the same way (a NEW covered car uncovered, ringed, its
+  QUESTION card lit: A in 3C, B in 5F, C in 6C; 1C's three cars stay covered); 1B's key tag returns as 6B's last-car tag; 1A's
+  one tray and 60.6-tray yard return in 6B, 6D and the finale (token 21, same pitch); 2A's seat car, 2B's engine crate and 4D's coin
+  tray return in 6F; the RECREATION cards keep one style; the courier is cream through chapters I-V and firebrick from 6B to the
+  end; the belt runs until 6B and stands still after. Every U payoff and J numeral reads (U1-U6, J2-J6). Nothing in chapters
+  1-5 needed a change.
+- The cut: `camcmp38.py` (camera and focus identical for frames 9,000-9,816 with the placeholder chapter 6 and the real one) and
+  `pixcmp38.py` (frames 300, 9,000, 9,700, 9,816 pixel-identical, max difference 0), so chapters 1-5 were rendered while chapter 6
+  was built and the two parts join without a seam.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 30 chunks of ~446 frames, a fixed cut at frame 9,817 (327.2 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 22 chunks rendered while chapter 6 was built (1,967 s on 3 workers); the
+  remaining 8 chunks (3,436 frames, chapter 6 and the finale) in 595 s; joined losslessly and muxed with `audio/mix.m4a` ->
+  **`out/final.mp4`: 13,253 frames, 441.77 s (7:21.8), 1920x1080, 30 fps, 1.12 GB**. The chunks were deleted once the final
+  files existed and were reviewed (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders missing chunks, but needs
+  all 30 to join again).
+- Reviewed on the render: `out/review_sheet24.jpg` (24 frames 9.2 ... 432.6 s), `out/review_stations.jpg` (1A, 1D, 1F, 2B, 2D,
+  2E, 3A, 3B, 3C, 3D, 4C, 4D, 5A, 5C, 5D, 5F, 6A, 6B pushed and pulled back, 6C, 6D, 6E, 6F at lines 91 / 94), `out/review_turns.jpg`
+  (U1-U5 and J2-J6, U6, the lift-off), `out/review_end.jpg` (12 frames 425.8-441.4 s). **End screen measured** (`endcheck35.py`,
+  the right 40 %, full height, every 0.5 s from 425.764 s on `out/final.mp4`): only the dark beyond the hall: the largest local
+  edge 5.3 luminance levels (grain; a content frame gives 60+), mean luminance 51.2; the frame-fixed honesty strip is gone
+  from 393.2 s. Found and fixed during the build (dev probes and 1080p sheets, before the render): 6A's crowding (the cars, the
+  arrow and its label overlapping the quote card; the tag and tiles re-laid; the quote card clear of the heading); 6B's first push
+  (zoom 1.45: Raman's card header overflowed and its sources ran onto the belt) re-framed at 1.25 with the sources on the card /
+  the tag; 6B's sub line and unit note too wide (shortened, re-sized); 6C's covered car tag mirrored (rot 180 -> 0) and the
+  station rebalanced; 6D's A RECORD over the figure and the label, the cards under the frame-fixed strip, the unit note into the
+  reason row, the bars' title at the frame edge (checks38 EDGE: shortened); 6F's caution panels too wide (stripes dominated) and
+  Sorabjee's line overflowing (under the tax panel now), lesson 1's ring crossing lesson 2; the finale's U6 payoff not whole when
+  the lift-off began (the hold moved to E + 0.50 .. 1.00) and the line glow too faint (strength 1.35). Nothing needed a re-render
+  after the review.
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the hall at
+  30 % and kept left of 58 %; a figure never split from its unit (incl. spelled ones: "forty" / "thousand"), names never split:
+  Maruti Suzuki, Maruti Udyog, Harpal Singh, Toshihiro Suzuki, Bharat Seats, SKH Metals, Hindustan Motors, Indian Airlines,
+  Autocar India / Professional, Firebrick Red; initials joined (R. C. Bhargava); a chunk wider than 88 % split) ->
+  **`out/final_captions.mp4`** (0.97 GB, 13,253 frames, 635 s on 3 workers); `out/captions.srt` (222 cues; names and figures as
+  script.json's text: ₹ with lakh / crore, 1,20,000 / 24,22,713 / 6,96,654, 796 cc, percentages: "crore", "lakh", "rupees"
+  whatever Whisper hears). The highlighter's dark box reads over both the light floor and the belt (`out/review_captions.jpg`);
+  the courier parks clear of it. `tools/noise_scan.py out/final_captions.mp4`: **0 / 1766**.
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L038/s4/thumb/cmp540.png`, `cmp540b.png`): (a) the hook frame on 1A at 1.6 s (it still shows
+  ≈ ? DAYS) and at 14.5 s (everything landed), (b) 2D's price tag with ≈ 15.6 YEARS (133.4 s, and 135.9 s with its reading note
+  lit). `tools/film_thumb.py` takes a long film's frame as is (time only), so no tighter thumbnail-only framing exists. **Chosen:
+  (b) at `thumb_t` 135.5 s**: ≈ 15.6 YEARS in big firebrick stencil, the price tag ≈ ₹47,500 (the title's price, honestly
+  framed: PRICE PAID / 1983 / (AUTOCAR)), the row of calendars, ₹47,500 ÷ ₹3,040 A YEAR · COMPUTED and the note EARLY BUYERS:
+  BETTER-OFF / AVERAGE PER PERSON, NOT A HOUSEHOLD; everything landed, nothing mid-move, no '?', no person, no logo. (a) repeats
+  the title's words and its figures read smaller on a phone.
+- `python3 tools/film_spec.py films/L038_maruti_800` -> `pipeline/specs/L038_maruti_800.json`, `output/L038_maruti_800.mp4`
+  (re-encoded crf 21 from the captioned master: 558 MB, 441.77 s, 1920x1080, 13,253 frames; noise_scan 0 / 1766),
+  `output/L038_maruti_800_thumb.png` (1440 x 810, 1.82 MB < 2 MB: film_thumb.py shrank it; looked at),
+  `output/L038_maruti_800_chapters.txt`: **16 chapters, the first at 0:00, the shortest 14 s**: 0:00 How did one small car put
+  India on wheels? · 0:29 Three open questions · 0:43 1981: two makers, and a new government company · 1:03 The Suzuki deal, 1982
+  · 1:34 A car sized for four · 1:53 The first buyer and the price · 2:26 1,20,000 bookings for 20,000 cars · 2:50 Why the rush, and
+  the waiting lists · 3:22 From Japanese kits to Indian suppliers · 3:39 The supply chain today · 4:17 Control: from 26% to a
+  majority · 4:53 The government sells and leaves · 5:28 The end of the Maruti 800 · 6:04 Maruti Suzuki today: sales, profit,
+  market value · 6:33 Lessons from the Maruti 800 · 6:52 The honest limits, and back to the start.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-02-01T18:00:00Z")` builds it (the 16 chapters, the photo credit, the AI line, the subscribe line, 4 hashtags;
+  `measure_desc38.py`, `scratchpad/L038/s4/description_final.txt`): **3,236 bytes** (under the 4,700 asked); the localized
+  ones 3,601-3,975 bytes (hi the longest). meta.json's description is stage 1's (sources with dates, the price note, the
+  computed-figures note, "All ₹ figures nominal", "Past results do not predict future returns ..." and `F.DISCLAIMER` verbatim);
+  stage 4 only wrote ₹ for "Rs" in its notes. The research files are untouched.
+- Disk: the 720p drafts `out/draft_ch0*.mp4`, the render chunks and the caption burner's parts (`out/burn/`) were deleted; `out/` keeps `final.mp4` (1.12 GB),
+  `final_captions.mp4` (0.97 GB), `captions.srt`, the contact sheets and the review sheets; 12 GB free at the end.
+
+### Checked (stage 4; final code, final timing)
+- `checks38.py films/L038_maruti_800 0 442 0.25` and `325 442 0.1`: **0 findings** (all six chapters, the turns, the lift-off, the
+  end screen). `rule438.py films/L038_maruti_800 1 96`: only the accepted exceptions (line 4's hook question; the quotes on typed
+  RECREATION cards: 34, 39, 45, 64, **75** (Autocar India's words), **80** (Dhawan's words)). `make_beats.py`: **0 warnings**.
+  `python3 films/L038_maruti_800/facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`.
+- `out/contact_ch06.jpg` (23 stills) and `out/contact_ch07.jpg` (the finale) from the final code; the review sheets from the render.
+
+### Unsure (stage 4)
+- **Judged without playback**: the effects and the score by measurement only (levels, the voice band per word, Whisper on the
+  mix). Whether the muted plucks read as a gentle guitar-like pulse rather than a toy, the flute as a bansuri-like breath rather
+  than a whistle, the shaker as soft rather than hissy, the hall tone as a hall rather than rumble and the wind-down as a conveyor
+  stopping, is the owner's ear (`make_score.py`'s mix line `P * 0.62 + B * 0.55 + Fl * 0.60 + G * 0.58 + S * 0.35 + FIN * 0.78`;
+  `finale._sound` hall gain 0.022, belt 0.022). The score follows the brief's own example (G major, 92 bpm) closely.
+- **Question C is answered at 6C, not 6B** (the brief / LAYOUT planned 6B): line 80 asks it ("Why stop?") and line 81 answers
+  it ("outgrown"); 6B is the last car and the whole run, already full. Same device as A (3C) and B (5F).
+- **The courier drives on along the stopped belt** after 6B (the last 800 leaving the plant); it parks under each station as
+  before, firebrick, and ends at the hall's bottom left in the end screen (left of 54 %).
+- **Raman's role** is on the card's header (EXECUTIVE DIRECTOR) as the research gives it; Dhawan's as "DGM (2014)" (the
+  research's abbreviation).
+- **6D's profit bars** show the ratio only (the quarter's net profit a year apart, 73.1 %); the rupee amounts (₹3,302.8 / ₹2,414.9
+  crore) are in the research but not on screen. The 17.4 trays are COMPUTED from 6,96,654 (asserted).
+- **6E's arithmetic line** (₹12,963 × 31,44,02,574 shares) shows how the value was computed; the share count is the annual
+  report's of 31 Mar 2026 ("no change reported since", research).
+- **The closing rows** are at about 25 px caps (the brief: about 28 px): at 28 px the rows would cross 54 % of the width.
+- **The lift-off is 1.55 s** (line 94's gap is 3.0 s; the U6 payoff needs its own half second): fast but smooth (log zoom,
+  smoothstep), motion-blurred.
+- The true peak is −1.5 dBTP (the brief: −1.5 to −2.5): at the edge; the limiter (0.76) is L037's.
+- `pipeline/briefs/looks_used.txt` is still not edited (pipeline is read-only for film stages): add THE LINE when the film ships.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_score.py`, `make_sfx.py`, `mix_final.py`, `burn_captions_end.py`,
+  `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`, `out/final_chunks.json`,
+  `out/review_*.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/captions.srt`.
+- `items.py`: `Courier.repaint`, `wind_down`, `CityTiles`, `FlapBoard`, `ProfitBars`, `RunCost`, `CautionPanel`, `Glint`, `GlowBox`,
+  `LineGlow` (at the END; nothing above changed).
+- `facts.py` STAGE-4 BLOCK (asserted from the blocks above and the research docstring): `SRC_ACI10`, `SRC_JA14`, `SRC_AFP14`,
+  `SRC_DS14`, `SRC_SOR13`, `SRC_RES_Q2`, `SRC_NSE`; `S6A_*`, `S6B_*` (incl. `S6B_TRAYS` 73, `S6B_MONTHS_ROWS`, `S6B_UNIT`), `S6C_*`,
+  `Q2_TRAYS`, `S6D_*` (incl. `S6D_BAR_RATIO`, `S6D_FALL` −26.9%, `S6D_WHY_ROWS`), `S6E_*`, `S6_PAST`, `S6F_*` (incl. `S6F_LESSONS`,
+  `S6F_LIMITS`, `S6F_TAX_NOTE`, `S6F_SURV`), `FIN_1983`, `FIN_DAYS`, `END_ROWS`.
+- Helpers (in `scratchpad/L038/tools/` and `tools/long_film/L038/`, README updated): `insert_block38_s4.py`, `heroes38_s4.py`,
+  `facts/stage4_block.py`, `items/stage4_items.py`, `tw38.py`, `cuekinds38.py`, `camcmp38.py`, `pixcmp38.py`, `review38.py`,
+  `endcheck35.py`, `mix_check35.py`, `measure_desc38.py`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L038_maruti_800; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (24-bit; + the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 30 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
 
 ## Done (stage 1, 31 Dec 2026)
 
@@ -566,8 +826,8 @@ covered cars, share rack, firebrick or stencil face before).
 | 3 III The queue | `chapters/ch03.py` | 34-47 | 146.89 | 199.41 | 52.5 s | 174 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV The suppliers | `chapters/ch04.py` | 48-59 | 202.21 | 255.17 | 53.0 s | 172 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V Control | `chapters/ch05.py` | 60-74 | 257.97 | 325.53 | 67.6 s | 205 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI The end of the car, and the lesson | `chapters/ch06.py` | 75-94 | 328.33 | 423.16 | 94.8 s | 298 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 95-96 | 426.16 | 433.30 | 7.1 s + 8.47 s tail (end 441.76) | 24 | U6, then the lift-off to the whole hall | placeholder (stage 4) |
+| 6 VI The end of the car, and the lesson | `chapters/ch06.py` | 75-94 | 328.33 | 423.16 | 94.8 s | 298 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 95-96 | 426.16 | 433.30 | 7.1 s + 8.47 s tail (end 441.76) | 24 | U6, then the lift-off to the whole hall | BUILT (stage 4) |
 
 Total 441.764 s (7:21.8), 1,325 spoken words, 96 lines; end screen 425.764-441.764.
 Word balance per stage: stage 1 (lines 1-22) 289 words / 91.5 s; stage 2 (23-47) 337 / 104.7 s; stage 3 (48-74) 377 / 123.3 s;
@@ -801,9 +1061,10 @@ README updated): copy them for stage 3. Stage 3 wrote `insert_block38_s3.py` (+ 
       year, the dispute, the rights issue and premium, the public offer, the government's exit, the new name, OPEN QUESTION B
       answered (5F); hero / typed of 48-74 (`heroes38_s3.py`, make_beats 0 warnings); the STAGE-3 facts block; contact sheets,
       strips, 720p drafts with frame sheets; checks38 0 findings (0-330 s); rule438 only accepted exceptions (1-74).
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 75-94; OPEN QUESTION C answered in 6B; the last 800 (the courier firebrick, the line
-      stops); today, dated; the market value once; lessons and limits), the finale (`chapters/finale.py`: the right 40 % empty
-      from 425.764 s, measured), continuity, sound and score, the full 1080p render with captions and its review, the
-      thumbnail (`thumb_t` 1.6: LOOK at the png), `credits.md`, the pipeline files (`tools/film_spec.py`).
+- [x] Stage 4: chapter VI (`ch06.py`, lines 75-94: 2010 and the Alto, 13 cities; the last 800 (the courier firebrick, the line
+      winds down and stops); the whole run on 1A's scale; OPEN QUESTION C answered (6C); today, dated; the market value once;
+      lessons and limits), the finale (`chapters/finale.py`: the lift-off, the glows, the closing rows; the right 40 % empty from
+      425.764 s, measured), continuity, sound and score, the full 1080p render with captions and its review, the thumbnail
+      (`thumb_t` 135.5, looked at), `credits.md`, the pipeline files (`tools/film_spec.py`).
 - [ ] The owner: listen once, commit, upload / schedule (Mon 1 Feb 2027, 23:30 IST = 2027-02-01T18:00:00Z); add THE LINE to
       `pipeline/briefs/looks_used.txt`.

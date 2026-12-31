@@ -13,7 +13,7 @@
   "Maruti 800: How a ₹47,500 Car Put India on Wheels",
   "Maruti 800: 1.2 Lakh Bookings for 20,000 Cars a Year"
  ],
- "description": "Maruti 800 history: how did one small car put India on wheels? Around 1983, India's whole car industry made about 40,000 cars a year; in the year to March 2026, Maruti Suzuki alone sold 24,22,713. This film follows the story: a frozen market, a government company and its Japanese partner Suzuki (1982), the first delivery on 14 Dec 1983, 1,20,000 bookings for a 20,000-car plan, a local supply chain, the stake that moved to Suzuki, the end of the 800 in 2014, and what an ordinary person can honestly take from it.\n\nNotes on the figures:\n- The price: about Rs 47,500 is what the first buyer paid (Autocar); other reports say Rs 48,000-50,000; the city and ex-showroom basis are not documented.\n- Computed here: 24,22,713 / 40,000 = 60.6 (about 6 days of FY2025-26 sales); Rs 47,500 = about 15.6 years of average income per person in 1983, Rs 3.70 lakh (Alto K10, 22 Sep 2025) = about 1.6 years (World Bank, per person, not per household); 29.2 lakh 800s = under 15 months of FY2025-26 sales; the market value, about Rs 4.08 lakh crore AS OF 29 DEC 2026, from the NSE close x shares (shown once).\n- 'Today' figures are dated: FY2025-26 (year to March 2026) and the quarter to Sep 2026 (profit fell 26.9%). All Rs figures nominal. Market-share figures use different measures and are labelled. Drawn cars are generic shapes; cards marked RECREATION quote only published words.\n\nSources (short): Maruti Suzuki releases (13 Dec 2008; 28 Apr, 27 Oct, 16 Nov 2026) and annual report 2025-26; R. C. Bhargava in Autocar Professional (14 Aug 2022; 15 Dec 2023); Autocar India (2010, 2013, 2018, 22 Sep 2025); Suzuki history and release (16 May 2002); Economic Survey 2002-03 and 2003-04; Business Today (30 Nov 2006); UNI and Ward's (May 2007); PTI (14 Dec 2023; Feb 2014); World Bank WDI (16 Dec 2026); NSE close (29 Dec 2026).\n\nPast results do not predict future returns. Nothing here is advice to buy, hold or sell any share.\nFor education only. Not financial advice. Not affiliated with Maruti Suzuki or Suzuki.\n\n#Maruti800 #MarutiSuzuki #India #BusinessHistory #CaseStudy",
+ "description": "Maruti 800 history: how did one small car put India on wheels? Around 1983, India's whole car industry made about 40,000 cars a year; in the year to March 2026, Maruti Suzuki alone sold 24,22,713. This film follows the story: a frozen market, a government company and its Japanese partner Suzuki (1982), the first delivery on 14 Dec 1983, 1,20,000 bookings for a 20,000-car plan, a local supply chain, the stake that moved to Suzuki, the end of the 800 in 2014, and what an ordinary person can honestly take from it.\n\nNotes on the figures:\n- The price: about ₹47,500 is what the first buyer paid (Autocar); other reports say ₹48,000-50,000; the city and ex-showroom basis are not documented.\n- Computed here: 24,22,713 / 40,000 = 60.6 (about 6 days of FY2025-26 sales); ₹47,500 = about 15.6 years of average income per person in 1983, ₹3.70 lakh (Alto K10, 22 Sep 2025) = about 1.6 years (World Bank, per person, not per household); 29.2 lakh 800s = under 15 months of FY2025-26 sales; the market value, about ₹4.08 lakh crore AS OF 29 DEC 2026, from the NSE close x shares (shown once).\n- 'Today' figures are dated: FY2025-26 (year to March 2026) and the quarter to Sep 2026 (profit fell 26.9%). All ₹ figures nominal. Market-share figures use different measures and are labelled. Drawn cars are generic shapes; cards marked RECREATION quote only published words.\n\nSources (short): Maruti Suzuki releases (13 Dec 2008; 28 Apr, 27 Oct, 16 Nov 2026) and annual report 2025-26; R. C. Bhargava in Autocar Professional (14 Aug 2022; 15 Dec 2023); Autocar India (2010, 2013, 2018, 22 Sep 2025); Suzuki history and release (16 May 2002); Economic Survey 2002-03 and 2003-04; Business Today (30 Nov 2006); UNI and Ward's (May 2007); PTI (14 Dec 2023; Feb 2014); World Bank WDI (16 Dec 2026); NSE close (29 Dec 2026).\n\nPast results do not predict future returns. Nothing here is advice to buy, hold or sell any share.\nFor education only. Not financial advice. Not affiliated with Maruti Suzuki or Suzuki.\n\n#Maruti800 #MarutiSuzuki #India #BusinessHistory #CaseStudy",
  "tags": [
   "maruti 800 history",
   "maruti 800",
@@ -81,9 +81,9 @@
   "tag": "40,000 CARS A YEAR, 1983",
   "color": "firebrick",
   "photo": null,
-  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A, the question HOW DID ONE SMALL CAR / PUT INDIA ON WHEELS? big, one tray (1983) beside the 60.6-tray yard (24,22,713). Stage 4 picks the frame on the render and LOOKS at the png"
+  "note": "the thumbnail is the film's own frame at thumb_t 135.5 s (tools/film_thumb.py; long films take the 16:9 frame as is): station 2D after line 31 has landed: the manila price tag PRICE PAID / 1983 / ≈ ₹47,500 / (AUTOCAR), ≈ 15.6 YEARS in big firebrick stencil, the row of 15.6 calendars (1 CALENDAR = 1 YEAR'S AVERAGE INCOME PER PERSON), ₹47,500 ÷ ₹3,040 A YEAR · COMPUTED · WORLD BANK, and the card HOW TO READ IT / EARLY BUYERS: BETTER-OFF / AVERAGE PER PERSON, NOT A HOUSEHOLD; everything landed, no '?', no person, no logo. Chosen over the 1A hook frame (stage 4: compared at 540 px): it carries the title's ₹47,500 with one striking, honest number, bigger on a phone; the hook frame repeats the title's words and its figures read smaller (and at 1.6 s it still shows ≈ ? DAYS)"
  },
- "thumb_t": 1.6,
+ "thumb_t": 135.5,
  "chapters": [
   {
    "title": "How did one small car put India on wheels?",
@@ -138,15 +138,15 @@
    "line": 75
   },
   {
-   "title": "Maruti Suzuki today, dated",
+   "title": "Maruti Suzuki today: sales, profit, market value",
    "line": 82
   },
   {
-   "title": "What you can honestly take from it",
+   "title": "Lessons from the Maruti 800",
    "line": 87
   },
   {
-   "title": "The limits, and back to the start",
+   "title": "The honest limits, and back to the start",
    "line": 93
   }
  ],

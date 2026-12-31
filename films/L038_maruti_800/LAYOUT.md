@@ -124,20 +124,37 @@ OVERSUBSCRIBED · 27.5 % sold; two tranches to institutions · 5E 10 MAY 2007 ·
 share leaves; RENAMED MARUTI SUZUKI INDIA · 2007 · 5F 58.53 % · 31 MAR 2026; **QUESTION B answered: a NEW covered car "B"
 uncovered** · NEXT: VI. (Do not draw the government's stake path: the sources do not add up.)
 
-**VI · THE END OF THE CAR, AND THE LESSON** (lines 75-94, row 6, LEFT; stage 4) — pays OPEN QUESTION C
-6A rising aspirations and the Alto (Autocar India 2010); 13 CITIES · APRIL 2010 · BS IV · 6B **SAT 18 JAN 2014: the courier is
-painted FIREBRICK and stops (board.stop_t), bound for SHILLONG**; C. V. Raman's words on a RECREATION card; 29.2 LAKH MADE =
-2,920 shapes = 73 trays (26.8 lakh in India, 2.4 lakh exported) beside 60.6 trays of FY2025-26: LESS THAN 15 MONTHS; **QUESTION C
-answered: a NEW covered car "C" uncovered** · 6C "people wanted a more modern car" (Dhawan, AFP); re-engineering cost · 6D
-FY2025-26 (24,22,713 · ₹1.74 LAKH CRORE · ₹14,445 CRORE) and QUARTER TO SEP 2026 (6,96,654, a record · PROFIT -26.9 %) · 6E the
-market value ONCE: ≈ ₹4.08 LAKH CRORE · AS OF 29 DEC 2026 · COMPUTED FROM THE NSE CLOSE, with PAST RESULTS DO NOT PREDICT
-FUTURE RETURNS · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE in the world · 6F four lesson cards and the limits (`F.LESSONS`,
-`F.LIMITS`: drafts; re-word any that repeat 3+ spoken words); the Nano in one line, no numbers.
+**VI · THE END OF THE CAR, AND THE LESSON** (lines 75-94, row 6, LEFT; BUILT in stage 4: `chapters/ch06.py`) — pays OPEN
+QUESTION C
+6A 2010 · LOSING POPULARITY: Autocar India's own sentence (13 Feb 2010) on a typed RECREATION card, its aspirations / Alto
+lines marked on their words; the 800 parked, the Alto (ITS SIBLING) rolls up off the belt, a firebrick arrow BUYERS; the tag
+THE 800 / NOT UPGRADED / FOR BS IV NORMS, BS IV EMISSION NORMS / APRIL 2010 ONWARD; 13 city tiles (ILLUSTRATION · NOT A MAP)
+whose little cars drive out on "left", 13 BIG CITIES on "thirteen" · 6B (chapter VI's revealing move) arrives PUSHED IN low on
+the line: Raman's words on a RECREATION card, a tag mirroring 1B's (THE LAST 800 / SAT 18 JAN 2014 / GURGAON PLANT /
+'FIREBRICK RED' / TO SHILLONG), the courier on the belt under it turns firebrick on "Firebrick" and the line winds down
+to a stop (`items.wind_down`; it stays stopped); it PULLS BACK to the whole run on 1A's scale: 73 trays = 29.2 LAKH (≈ 2.4
+LAKH EXPORTED) beside one year of FY2025-26 sales, 60.6 trays = 24,22,713, = LESS THAN 15 MONTHS (COMPUTED ≈ 14.5) · 6C WHY
+STOP MAKING IT?: Dhawan's words (AFP 2014) and just-auto's words (2014) on typed cards; **QUESTION C answered here** (line 80
+asks "Why stop?"): a NEW covered car C uncovered as line 81 begins, ringed on "outgrown", ANSWER: THE COMPANY OUTGREW IT /
+BUYERS · NEW NORMS · COST · 6D MARUTI SUZUKI NOW · DATED: 60.6 trays and 24,22,713 (FY2025-26), NET SALES ≈ ₹1.74 LAKH
+CRORE, NET PROFIT ≈ ₹14,445 CRORE; QUARTER TO SEP 2026: A RECORD, 6,96,654 = 17.4 trays; two steel bars (net profit a year
+apart), the gap hatched, −26.9% with the company's reason; the frame-fixed honesty line (6D-6E) · 6E ONE DAY'S MARKET VALUE:
+a split-flap board ('?' until "four") ≈ ₹4.08 LAKH CRORE, AS OF 29 DEC 2026 · COMPUTED FROM THE NSE CLOSE with the arithmetic;
+FOR EDUCATION ONLY · NOT INVESTMENT ADVICE and PAST RESULTS DON'T GUARANTEE FUTURE RETURNS painted in the world · 6F WHAT TO
+TAKE AWAY: four lesson strips (2A's seat car, 2B's engine crate, 4D's coin tray, a tray of price tag / fuel can / spanner,
+each beside a card lit on its line: SIZE IT TO THE NEED · BORROW KNOW-HOW · BUILD LOCAL SUPPLIERS · RUNNING COST COUNTS);
+Bhargava's line spoken (his source only, a bracket, lesson 1 ringed on "needs"); THE LIMITS: four floor-painted caution panels
+(PROTECTED MARKET · GOVERNMENT OWNER · TAX CONCESSIONS, REPORTED with Sorabjee's words as his view · TIMING); SURVIVORSHIP:
+ANOTHER "PEOPLE'S CAR", LATER: BIG BOOKINGS, THEN IT FAILED beside a small car that stays covered; the arrow out LEFT.
 
-**FINALE** (lines 95-96; stage 4): line 94's 3.0 s gap is the turn onto U6 and the lift-off; back to the hook — 1A's one
-tray ("1983: the whole country") and the yard glow — while the camera pulls back to the whole hall; from the end-screen
-start (`meta.json` `end_screen.start` = L(95) - 0.4) the hall sits 6-54 % across and NOTHING enters the right 40 %
-(no frame-fixed overlay there: the courier, the Disclaimer and any label must be left of 54 %).
+**FINALE** (lines 95-96; BUILT in stage 4: `chapters/finale.py`): the turn onto U6 in line 94's 3.0 s gap (stage 1's payoff
+stencilled at E + 0.1, held E + 0.50 .. E + 1.00), then ONE lift-off (E + 1.00 .. L(95) - 0.45, a zoom about a fixed point) to
+the whole hall at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across, 22-55 % down); every station's small type fades, the
+veils lift, the legend card is left out; line 95: 1A's one tray glows firebrick on "Forty" (1983 · ALL OF INDIA above the hall,
+a thin leader); line 96: the 60.6-tray yard glows on "six" (≈ 6 DAYS), the whole line glows softly on "many" and the supplier
+lanes of IV glint; the closing rows (FOR EDUCATION ONLY · NOT INVESTMENT ADVICE / PAST RESULTS DON'T GUARANTEE FUTURE
+RETURNS) under the hall at 65.5 / 69.5 %; from the end screen's start (L(95) - 0.4) NOTHING enters the right 40 % (measured on
+the render); the courier (the last 800, firebrick) rests on row 6's belt at the hall's bottom left.
 
 ## Callbacks set up in chapter 1
 

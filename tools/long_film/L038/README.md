@@ -48,3 +48,22 @@ Stage 3 (31 Dec 2026):
                        gap_after of all 96 lines against script_voiced.json; then run make_beats.py (0 warnings)
   facts/stage3_block.py  the source of facts.py's STAGE-3 BLOCK (every on-screen string of IV-V; quotes and source dates
                        asserted against the research docstring)
+
+Stage 4 (31 Dec 2026):
+  insert_block38_s4.py puts facts/stage4_block.py into facts.py between STAGE-4 BLOCK BEGIN / END markers, just above the
+                       "later stages" line (after the STAGE-3 block; re-running replaces it in place); asserts everything
+                       outside the block is byte-identical to facts.py as stage 3 left it (md5 7dfd536833177b4f0b1b943684269d5e).
+                       Takes the facts.py path as an optional argument (a scratch copy). It finds the block in ../facts/ or ./facts/.
+  heroes38_s4.py       hero / typed of lines 75-96 as chapters/ch06.py and finale.py build them; asserts id / text / spoken /
+                       gap_after of all 96 lines against script_voiced.json (optional project path argument); then make_beats.py
+  facts/stage4_block.py  the source of facts.py's STAGE-4 BLOCK (every on-screen string of VI and the finale; quotes and
+                       source dates asserted against the research docstring)
+  items/stage4_items.py  the source of items.py's stage-4 section (Courier.repaint, wind_down, CityTiles, FlapBoard,
+                       ProfitBars, RunCost, CautionPanel, Glint, GlowBox, LineGlow)
+  tw38.py              text widths in L038's fonts (layout): python3 tw38.py FONT SIZE "text" ...
+  cuekinds38.py        the items' own sound cues counted by item class and kind (for finale._sound's VOICE table)
+  camcmp38.py, pixcmp38.py   two builds compared before the render's cut (camera / focus per frame; pixels at frames)
+  review38.py          review sheets from the final render (24 frames, the stations, the turns, the end screen)
+  endcheck35.py        the end-screen measurement (the right 40 %, largest local edge every 0.5 s)
+  mix_check35.py       Whisper medium.en (beam 5, soundfile -> numpy) on the final mix, line by line (WT= threads)
+  measure_desc38.py    the final description measured as pipeline/upload.py build_body builds it

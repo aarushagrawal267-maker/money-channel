@@ -1756,6 +1756,16 @@
       "spec": "L037_retirement_number",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L038_maruti_800",
+      "kind": "long",
+      "pillar": "case_study",
+      "currency": "inr",
+      "idea": "Maruti 800 History: How a ₹47,500 Car Put India on Wheels",
+      "spec": "L038_maruti_800",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }
