@@ -3,7 +3,7 @@
  "photos": [
   {
    "id": "P01",
-   "what": "A Premier Padmini (left, maroon) and a Hindustan Ambassador (right, white) parked side by side in Goa, October 1994 (Andrew Bone, Flickr, CC BY 2.0; the top photo of his two-photo scan, number plate blurred): USED in 1D (lines 10-12, the two makers), labelled PREMIER · PADMINI and HINDUSTAN MOTORS · AMBASSADOR, A LATER PHOTO: GOA, OCTOBER 1994",
+   "what": "A Premier Padmini (left, maroon) and a Hindustan Ambassador (right, white) parked side by side in Goa, October 1994 (Andrew Bone, Flickr, CC BY 2.0; the top photo of his two-photo scan, number plate blurred): USED in 1D (lines 10-12, the two makers), labelled PREMIER · PADMINI and HINDUSTAN MOTORS · AMBASSADOR, A LATER PHOTO: GOA, OCTOBER 1994; ALSO USED in 3C (line 41, the two makers who had shared the market for decades), small, with A LATER PHOTO: GOA, OCTOBER 1994 / PHOTO: ANDREW BONE · CC BY 2.0",
    "kind": "photo",
    "file": "P01_ambassador_padmini_goa_1994.jpg",
    "asset": "ambassador_padmini_goa_1994",
@@ -34,6 +34,26 @@
   {
    "id": "R4",
    "what": "1F: a rubber-stamp impression SIGNED · SAT 2 OCT 1982: a drawn label carrying the documented date (2 Oct 1982: Reuters 2006, Autocar 2023, Suzuki history), not a copy of the agreement."
+  },
+  {
+   "id": "R5",
+   "what": "II (2A-2C): drawn generic cars (a car with its roof cut away and four seats, a dashed larger outline, a chalk X-ray of a car with its front wheels and discs, a car rolling off the belt, roped off for display), an open crate with a generic three-cylinder engine block, a strip of month slats: illustrations of the documented facts (survey, 796 cc / 3 cylinders / 39 bhp, front-wheel drive and front disc brakes, 2 Oct 1982 - 14 Dec 1983), never the real 800's design, no person drawn."
+  },
+  {
+   "id": "R6",
+   "what": "II (2D-2E): rows of calendars (1 calendar = 1 year of average income per person, World Bank GNI; 15.6 and 1.6 COMPUTED in facts.py) and price tags (1983 ≈ ₹47,500; ALTO K10 FROM ₹3.70 LAKH · EX-SHOWROOM · 22 SEP 2025): drawn labels."
+  },
+  {
+   "id": "R7",
+   "what": "II (2F) / III (3E): a car under a dust cover (question A), roped queue lanes, a queue of generic small cars stalled behind a boom barrier marked FOREIGN EXCHANGE: illustrations (ILLUSTRATION · NOT TO SCALE on screen), not real queues or counts."
+  },
+  {
+   "id": "R8",
+   "what": "III: typed quote cards labelled RECREATION, quoting only words in facts.py (checked against the research docstring): Suzuki's words as Bhargava recalls them and \"they were shocked!\" and \"we couldn't raise the capacity at Maruti till 1992-93 because it needed foreign exchange.\" (Autocar Professional, 15 Dec 2023); Toshihiro Suzuki, \"At that time, Suzuki had no idea how big the Indian market would become.\" (Maruti Suzuki release, 16 Nov 2026); \"customers were willing to pay more than Rs 1 lakh\" (Autocar India staff, 14 Dec 2013)."
+  },
+  {
+   "id": "R9",
+   "what": "III (3A-3B, 3D, 3F): car shapes pouring into trays (1 shape = 1,000 bookings or cars: 1,20,000 booked, 20,000 / 40,000 planned, 1E's 2.5 goal trays filled, the 800s made by 1986-87 / 1992-93), a shipping crate stencilled 1987 · 500 CARS · FIRST LOT and a rubber-stamp impression HUNGARY: drawn labels carrying the documented figures (annual report 2025-26; PTI 14 Dec 2023), not real crates or stamps."
   }
  ]
 }

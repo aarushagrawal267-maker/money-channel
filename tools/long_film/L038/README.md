@@ -28,3 +28,13 @@ Stage 1 (31 Dec 2026):
   facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
   names.txt, script_voiced.json, script_frozen.json, voice_hash.txt   the name test, the voiced / frozen script, md5s
 Later stages: copy L037's insert_block37_sN.py pattern (insert_block38_sN.py with stage 1's facts.py as the protected base).
+
+Stage 2 (31 Dec 2026):
+  insert_block38_s2.py puts facts/stage2_block.py into facts.py between STAGE-2 BLOCK BEGIN / END markers, just above the
+                       "later stages" line (re-running replaces it in place); asserts everything outside the block is
+                       byte-identical to stage 1's facts.py (md5 ef52d4371288eb01054319efc3c77244). It finds the block in
+                       ../facts/ (scratchpad layout) or ./facts/ (this folder).
+  heroes38_s2.py       hero / typed of lines 23-47 as chapters/ch02.py and ch03.py build them; asserts id / text / spoken /
+                       gap_after of all 96 lines against script_voiced.json; then run make_beats.py (0 warnings)
+  facts/stage2_block.py  the source of facts.py's STAGE-2 BLOCK (every on-screen string of II-III; quotes and source dates
+                       asserted against the research docstring)

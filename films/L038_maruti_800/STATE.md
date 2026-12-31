@@ -1,8 +1,10 @@
 # L038_maruti_800: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (31 Dec 2026 UTC): facts, script, the voice (Chatterbox, built, checked, FROZEN), metadata, the photo,
-the look and layout, the scaffold (scene.py, items.py, probe_ch.py) and chapter 1 built and reviewed. Chapters II-VI and the
-finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+STATE: STAGE 2 DONE (31 Dec 2026 UTC): chapters II (THE CAR, lines 23-33) and III (THE QUEUE, lines 34-47) built,
+probed, checked (checks38 0 findings over 0-205 s; rule438 only accepted exceptions; make_beats 0 warnings; facts.py
+asserts pass), stripped, drafted at 720p with frame sheets. Stage 1 (facts, script, the FROZEN voice, metadata, the photo,
+the look, the scaffold, chapter I) is unchanged. Chapters IV-VI and the finale are placeholders (the film builds and probes
+end to end). Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:21.8 (441.764 s)**, 96 lines, **1,325 spoken words** (by `split()` of `spoken`),
 6 takes (= the 6 chapters; lines 95-96, the finale, are inside take 6). **"Maruti 800 History: How a ₹47,500 Car Put India
@@ -264,6 +266,124 @@ covered cars, share rack, firebrick or stencil face before).
   trays (1 shape = 1,000 cars, 1 tray = 40,000), cars under dust covers, a share rack, firebrick, stencil type (L038)" when the
   film ships.
 
+## Done (stage 2, 31 Dec 2026)
+
+- `chapters/ch02.py` and `chapters/ch03.py` (below), hero / typed of lines 23-47 (`heroes38_s2.py`; make_beats 0 warnings; the
+  voice files' md5s re-checked OK against `tools/long_film/L038/voice_hash.txt`), a **STAGE-2 BLOCK** at the end of
+  `facts.py` (`insert_block38_s2.py` + `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<< STAGE-2 BLOCK END`;
+  the MODEL and FILM BLOCKS untouched: the script asserts everything outside the block equals stage 1's md5
+  ef52d437...; facts.py's md5 after stage 2: **a7318d1631046b7e78733941bbc62867** = stage 3's protected base). The block
+  holds every on-screen string of II-III (`S2_*`, `S3_*`), new dated source labels (`SRC_ACI09` AUTOCAR INDIA · 16 DEC
+  2009, `SRC_ACI13` · 14 DEC 2013, `SRC_ACIGST` · 22 SEP 2025, `SRC_WARDS` WARD'S · 2001), the computed `S2_GNI83_S` ₹3,040,
+  `S2_GNI25_S` ₹2,32,986, `S2_SPAN` 2 OCT 1982 – 14 DEC 1983 · COMPUTED, the 15 month slats `S2_MONTHS`, the tray counts
+  (`S3_BOOK_TRAYS` 3, `S3_PLAN_TRAYS` 0.5 / 1, `S3_GOAL_TRAYS` 2.5, `S3_MILES` 2.5 / 12.5) and the QUOTES (`S3_WARN_Q`,
+  `S3_SHOCK_Q`, `S3_TOSHI_Q`, `S3_FOREX_Q`, `S3_PREMIUM_Q`, `S3_ACP_Q`, `S3_WARDS_Q`), each asserted word for word against the
+  research docstring (`_in_doc`, line breaks folded). No new research; no figure typed by hand.
+- `items.py`: 15 new items at the END (docstring lists them): `SeatCar`, `DashCar`, `EngineCrate`, `Chassis`, `DateStrip`,
+  `Stanchions`, `CalendarRow`, `PourYard` (+ `.flight`), `Barrier`, `QueueCars`, `Crate`, `RubberStamp`, `QuoteCard`, `RollCar`,
+  `ClipYard`. Stage-1 items unchanged. `photos.json`: P01 also used in 3C (noted); recreations R5-R9 added.
+
+### What chapter 2 contains (`chapters/ch02.py`, row 2, y 3,000, running LEFT, stations 2A..2F at x = 27,000 ... 0)
+
+- **2A (23-24) THE MARKET SURVEY**: a generic car rides up off the belt into the bay (roof cut away, steering wheel on the
+  right) inside a dashed larger car (DASHED: A BIGGER CAR); MORE THAN 90% lands on "nine" (OF THE TIME lit), the four seats
+  light firebrick on "four" and 4 OR FEWER ON BOARD appears; the card BHARGAVA RECALLS / MARUTI'S MARKET SURVEY / AUTOCAR
+  PROFESSIONAL · 14 AUG 2022; on "small" the dashed outline shrinks onto the car: SIZED TO THE NEED, SMALL · LIGHT, LOWER
+  RUNNING COST (on "cheaper"); DRAWN CARS ARE GENERIC SHAPES, NOT THE REAL DESIGN.
+- **2B (25-26) SUZUKI'S ENGINE**: an open crate with a generic three-cylinder block; 796 CC (firebrick) on "seven", the three
+  bores light and 3 CYLINDERS on "three", ≈ 39 BHP on "thirty", stencilled on the crate's front board; sources CC, CYLINDERS:
+  AUTOCAR PROFESSIONAL · 15 AUG 2022 / BHP: AUTOCAR INDIA · 16 DEC 2009; a chalk X-ray of a car (nose LEFT): the front wheels
+  light and turn on "front-wheel" (DRIVE · TO THE FRONT WHEELS), discs and calipers appear on "disc" (BRAKES · DISCS AT THE
+  FRONT); ON AUTOCAR PROFESSIONAL'S LIST OF FIRSTS · AUTOCAR PROFESSIONAL · 15 AUG 2022 on "Autocar".
+- **2C (27-29) FROM AGREEMENT TO FIRST CAR**: 15 month slats OCT 1982 .. DEC 1983 (years under OCT / JAN) tick in a wave, pins
+  on OCT and DEC; ≈ 14 MONTHS lands on "fourteen" (2 OCT 1982 – 14 DEC 1983 · COMPUTED); a pale car rolls up off the belt into
+  a dashed slot on "ready"; GURGAON on "Gurgaon", HARYANA · TODAY: GURUGRAM on "now"; THE FIRST BUYER / HARPAL SINGH / INDIAN
+  AIRLINES STAFF · LUCKY-DRAW WINNER on "Harpal" (nothing more; no picture of a person) with AUTOCAR PROFESSIONAL · 15 AUG 2022
+  · PTI · 14 DEC 2023; on "restored" the car brightens with a polish sweep and is roped off by six posts, and FIRST CAR, TODAY
+  / RESTORED · DISPLAYED AT THE COMPANY'S HEADQUARTERS lights (PTI's wording "displayed").
+- **2D (30-31) THE PRICE IN YEARS OF INCOME** (chapter II's revealing move): the camera ARRIVES PUSHED IN (zoom 1.50) on a price
+  tag (PRICE PAID / 1983 on "nineteen" / ≈ ₹47,500 · (AUTOCAR) on "forty"), then pulls back as 15.6 calendars drop into dashed
+  slots (1 CALENDAR = 1 YEAR'S AVERAGE INCOME PER PERSON) with a firebrick bracket; ≈ 15.6 YEARS lands on "fifteen" with
+  ₹47,500 ÷ ₹3,040 A YEAR · COMPUTED and WORLD BANK · GNI PER PERSON, 1983 AND 2025; the card HOW TO READ IT / EARLY BUYERS:
+  BETTER-OFF / AVERAGE PER PERSON, NOT A HOUSEHOLD lights on "better-off".
+- **2E (32) THE CHEAPEST MARUTI**: a price tag ALTO K10 / FROM ₹3.70 LAKH / EX-SHOWROOM / 22 SEP 2025 lit on "cheapest" (AUTOCAR
+  INDIA · 22 SEP 2025 · DEALER PRICE LIST); SAME SCALE · 1 CALENDAR = 1 YEAR OF INCOME PER PERSON · DIFFERENT CARS, DIFFERENT
+  TAXES · WORLD BANK; the 1983 row (15.6 calendars, ≈ 15.6 YEARS) and below it, same calendar size, 1.6 calendars drop on
+  "year": ≈ 1.6 YEARS · ₹3.70 LAKH ÷ ₹2,32,986 A YEAR · COMPUTED.
+- **2F (33) THE TEST**: a car under a dust cover (tag A lit on "never"), WOULD BUYERS BOOK / AN UNSEEN CAR?, an empty roped
+  queue lane with chalk chevrons pointing LEFT and BOOKINGS lit on "book"; QUESTION A / 1,20,000 BOOKED · 20,000 PLANNED · WHY?
+  / ANSWERED IN III; NEXT: III · THE QUEUE on "seen"; the firebrick arrow out LEFT at E(33) - 0.05; Veil 0.30 at E(33) + 0.1.
+  Then scene.py's turn (U2: STOP II · THE CAR / SMALL, LIGHT, ≈ ₹47,500 / BUILT FOR FOUR OR FEWER; J3).
+
+### What chapter 3 contains (`chapters/ch03.py`, row 3, y 6,000, running RIGHT, stations 3A..3F at x = 0 ... 27,000)
+
+- **3A (34-35) BOOKINGS, YEAR ONE** (chapter III's revealing move): arrives at the station zoom, PUSHES IN (zoom 1.60) on a
+  typed card as Suzuki's words are typed on "warning" (SUZUKI, AS BHARGAVA RECALLS · RECREATION · AUTOCAR PROFESSIONAL · 15 DEC
+  2023), holds, then PULLS BACK as 120 car shapes POUR up off the belt into three empty trays (ONE SHAPE = 1,000 BOOKINGS);
+  1,20,000 lands on "one lakh".
+- **3B (36-38) BOOKINGS AND THE PLAN**: 1,20,000 BOOKED (3 lit trays) above THE PLAN: year one's tray lights its LEFT HALF
+  (20 shapes = 4 columns x 5 rows, `ClipYard`) on "twenty" (20,000 · YEAR ONE), year two's dashed tray (40,000 · YEAR TWO) on
+  "forty"; on "six" chalk lines split the booked trays into six halves numbered 1-6 in firebrick, a firebrick frame rings the
+  year-one half, 6× lands (BOOKINGS ÷ YEAR-ONE PLAN · COMPUTED); ONE SHAPE = 1,000 BOOKINGS OR CARS / ONE TRAY = 40 SHAPES =
+  40,000 CARS; a typed card BHARGAVA RECALLS: “…they were shocked!” typed on "shocked" (the camera holds to 165.2 s so it reads).
+- **3C (39-41) QUESTION A ANSWERED**: Toshihiro Suzuki's words typed on a card (TOSHIHIRO SUZUKI · PRESIDENT · MARUTI SUZUKI
+  RELEASE · 16 NOV 2026 · RECREATION), the "no idea" line marked on "no idea"; a NEW `CoveredCar` "A" (1C's stay covered) has
+  its cover pulled off on "why" and is ringed on "rush"; the card QUESTION A / ANSWER: TWO MAKERS, FOR DECADES / “DECADES-OLD
+  DUOPOLY” · WARD'S · 2001 lights on "Two"; P01 (A LATER PHOTO: GOA, OCTOBER 1994 · PHOTO: ANDREW BONE · CC BY 2.0) pings.
+- **3D (42-43) WHAT BUYERS GOT**: IN AUTOCAR PROFESSIONAL'S WORDS / “RELIABILITY AND FRUGALITY” / “LOW COST OF MAINTENANCE” /
+  AUTOCAR PROFESSIONAL · 15 AUG 2022 on "cheap"; 1E's trays come back at 1E's geometry (token 70): 1981 MARKET: 1 TRAY and
+  GOAL: 1,00,000 A YEAR = 2.5 dashed trays, which FILL on "one lakh" (= 2.5 TRAYS, a bracket); MORE THAN 1,00,000 A YEAR lands
+  on "one", AFTER ABOUT 5–6 YEARS on "five" (Bhargava's "after about 5-6 years of inception"), BHARGAVA · AUTOCAR PROFESSIONAL ·
+  14 AUG 2022; ONE CAR SHAPE = 1,000 CARS / ONE TRAY = 40,000 CARS.
+- **3E (44-45) THE WAITING LISTS**: a queue of five generic cars rolls up between roped posts and stalls on "long"
+  (ILLUSTRATION · NOT TO SCALE); CAPACITY NOT RAISED UNTIL 1992–93 lands on "nineties"; a boom barrier's striped arm drops on
+  "foreign" (a clunk) and FOREIGN EXCHANGE lights; typed cards: R. C. BHARGAVA “…we couldn't raise the capacity at Maruti till
+  1992-93 because it needed foreign exchange.” (typed on "foreign", marked) and AUTOCAR INDIA STAFF “…customers were willing to
+  pay more than Rs 1 lakh” · AUTOCAR INDIA · 14 DEC 2013 (typed on "willing", marked on "one lakh").
+- **3F (46-47) FIRST EXPORTS**: a shipping crate rides up off the belt: 1987 on "nineteen", 500 CARS on "five", FIRST LOT; a
+  HUNGARY rubber stamp slams on "Hungary" (MARUTI SUZUKI · ANNUAL REPORT 2025-26); MARUTI 800s MADE, IN ALL: 2.5 trays = 1 LAKH ·
+  BY 1986-87 and 12.5 trays = 5 LAKH · BY 1992-93 (same shape size, lit from "lot"; PTI · 14 DEC 2023 · ONE TRAY = 40,000 CARS);
+  NEXT: IV · THE SUPPLIERS on "parts"; the firebrick arrow out RIGHT at E(47) - 0.05; Veil at E(47) + 0.1. Then scene.py's turn
+  (U3: STOP III · THE QUEUE / 1,20,000 BOOKED · 20,000 PLANNED / SIX TIMES THE PLAN; J4).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` (a still per line + 6 extras at moves), `out/contact_ch03.jpg` (a still per line + 7 extras),
+  `out/strips_ch02.jpg` (J1/U1 -> J2 -> 2A, every station move, the 2D pull-back, 2F -> U2 -> bend -> J3) and
+  `out/strips_ch03.jpg` (the 3A push and pull, every move, 3F -> U3 -> bend -> J4): no empty frame, the joins clean; 1080p sheets
+  of every station and the push-ins looked at, 1080p crops at the figure landings (15.6, 1.6, 1,20,000, 1,00,000, 1992–93: "?"
+  then the figure, no in-between value; scratch sheets deleted); the 720p drafts with the voice **`out/draft_ch02.mp4`**
+  (91.7-146.9 s) and **`out/draft_ch03.mp4`** (144.1-202.6 s) and frames pulled at the hit words (`out/draft_ch02_frames.jpg`,
+  `out/draft_ch03_frames.jpg`).
+- `checks38.py films/L038_maruti_800 0 205 0.25`: **0 findings**. `make_beats.py`: 0 warnings. `facts.py`: every assert passes.
+  `rule438.py films/L038_maruti_800 1 47`: only accepted exceptions: line 4's hook question (stage 1) and the quotes on typed
+  RECREATION cards (34 Suzuki's words, 39 Toshihiro Suzuki's words, 45 Autocar India's words).
+- Fixed after the passes: on-screen phrases that repeated 3+ spoken words were re-worded (FRONT-WHEEL DRIVE -> DRIVE · TO THE
+  FRONT WHEELS; FRONT DISC BRAKES -> BRAKES · DISCS AT THE FRONT; GURGAON (NOW GURUGRAM) -> GURGAON · HARYANA · TODAY: GURUGRAM;
+  "an Indian Airlines employee" / "won the chance in a lucky draw" -> INDIAN AIRLINES STAFF · LUCKY-DRAW WINNER; EARLY BUYERS WERE
+  THE BETTER-OFF -> EARLY BUYERS: BETTER-OFF; NEEDED FOREIGN EXCHANGE / WILLING TO PAY -> Bhargava's / Autocar's own words on
+  typed cards; CHEAP TO RUN AND TO KEEP -> Autocar Professional's own words; ON DISPLAY AT -> DISPLAYED AT; YEAR OF AVERAGE
+  INCOME -> YEAR'S AVERAGE INCOME); job cards whose text overflowed (heights now hold title x 0.68 + subs x 1.28 + margins);
+  RECREATION footers that touched the source line (now on the header line when they fit); a pushed-in frame that cut a source
+  line at its edge (2D re-centred); overlay trays that showed dark before they lit (their t_in now at the fill); PourYard
+  showing ghosts after the pour (lit at the landing); a label with a figure readable as a ghost (4 OR FEWER ON BOARD, the crate's
+  rows: now hidden until their word); four notes under 20 px; 2C's and 2E's crowded labels; 3A's empty lower half (re-laid).
+
+## Unsure (stage 2)
+
+- **Re-worded payoffs**: the brief's wording FRONT-WHEEL DRIVE · FRONT DISC BRAKES, GURGAON (NOW GURUGRAM), the CARE phrases for
+  Harpal Singh and EARLY BUYERS WERE THE BETTER-OFF would each type 3+ words the voice says in that line (rule 5): they are
+  shown re-worded (same facts, see "Fixed"). INDIAN AIRLINES STAFF / LUCKY-DRAW WINNER stand for "an Indian Airlines employee"
+  / "won the chance in a lucky draw".
+- **Quotes on typed cards** are accepted rule-5 exceptions (34, 39, 45); they are labelled RECREATION (photos.json R8).
+- The 15.6 / 1.6 calendars are "1 CALENDAR = 1 YEAR OF AVERAGE INCOME PER PERSON" (World Bank GNI per person), a picture of a
+  COMPUTED ratio, not wages; 2E says DIFFERENT CARS, DIFFERENT TAXES (from the research file's caption).
+- 3D's filled third tray shows 20 shapes as the top 2.5 rows (TrayYard's fractional rule), while its dashed outline is half a
+  tray wide (1E's dashed rule); both are stage-1 behaviour.
+- The 3E queue cars are an illustration (no waiting-list count exists in the research); they are bigger, detailed car tops,
+  unlike the die-cut unit shapes.
+- The arrows out (E - 0.05) draw on as the camera leaves, as in chapter I; stage 4 may move all three earlier together.
+
 ## The voice (Chatterbox; built, checked, line 51 re-voiced, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **8.465 s**
@@ -303,8 +423,8 @@ covered cars, share rack, firebrick or stencil face before).
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I A frozen market | `chapters/ch01.py` | 1-22 | 0.40 | 91.91 | 91.5 s | 289 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The car | `chapters/ch02.py` | 23-33 | 94.70 | 144.09 | 49.4 s | 163 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The queue | `chapters/ch03.py` | 34-47 | 146.89 | 199.41 | 52.5 s | 174 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II The car | `chapters/ch02.py` | 23-33 | 94.70 | 144.09 | 49.4 s | 163 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The queue | `chapters/ch03.py` | 34-47 | 146.89 | 199.41 | 52.5 s | 174 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV The suppliers | `chapters/ch04.py` | 48-59 | 202.21 | 255.17 | 53.0 s | 172 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V Control | `chapters/ch05.py` | 60-74 | 257.97 | 325.53 | 67.6 s | 205 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI The end of the car, and the lesson | `chapters/ch06.py` | 75-94 | 328.33 | 423.16 | 94.8 s | 298 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -362,6 +482,25 @@ stage 4 (75-96) 322 / 105.0 s + the sound, render and pipeline work. Pauses betw
   parks the whole hall 6-54 % across, above the captions (the right 40 % is the hall's dark surround). Keep the courier and any
   frame-fixed overlay (`ctx.disclaimer`, hidden so far) out of the right 40 % then.
 
+- **From stage 2 (for stages 3-4)**:
+  - **Facts**: add a STAGE-3 block the same way: copy `insert_block38_s2.py` to `insert_block38_s3.py` with its own BEGIN / END
+    markers and **STAGE2_MD5 = a7318d1631046b7e78733941bbc62867** as the protected base (facts.py after stage 2; the STAGE-2 block
+    stays as it is); put the block ABOVE the "later stages" line (after the STAGE-2 block). Assert quotes and source dates
+    against the research docstring with `_in_doc(...)` (defined in the STAGE-2 block). Names already bound: `S2_*`, `S3_*`,
+    `SRC_ACI09`, `SRC_ACI13`, `SRC_ACIGST`, `SRC_WARDS`, `_DOC`, `_in_doc`.
+  - **hero / typed**: copy `heroes38_s2.py` (lines 48-74 for stage 3); do not copy a quote into `typed` (make_beats flags a
+    typed phrase of 3+ words that is also in the line's text): describe it ("[his words, ...]").
+  - **Rule 5 bites often**: the brief's own payoff wordings repeated the voice in II-III (see "Unsure (stage 2)"). Check every
+    label against its line with `rule438.py` early. Quotes go on `QuoteCard`s (typed, RECREATION) = the accepted exception.
+  - **Items to reuse**: `QuoteCard` (Bhargava's 93 % words in 4A; Raman's line in 6B), `Crate` + `RubberStamp` (kits from Japan
+    in 4A), `PourYard` (things arriving off the belt), `Stanchions`, `Barrier`, `CalendarRow`, `ClipYard`, `RollCar`, `SeatCar`.
+    The belt-riders (`RollCar`, `Crate`, `PourYard.flight`) draw at z 97 so they come up out of the caption band.
+  - **Callbacks used**: 1C's question A is answered (3C's new covered car A, uncovered and ringed); B (5F) and C (6B) remain.
+    1E's 2.5 dashed trays were filled in 3D (token 70, 1E's geometry). 1F's share rack (V) and 1A's yard (VI, finale) remain.
+  - **Pushed-in frames**: a push-in passes checks38 only if every text is wholly inside the pushed frame (5 % / 7 % margins, above
+    its 74 % line) or wholly outside it (or below its 80 % line). 2D (zoom 1.50) and 3A (zoom 1.60) show how: the right column
+    starts beyond the pushed frame's right edge; texts low in the station sit under the pushed frame's 80 % line.
+
 ## How a chapter is written
 
 Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
@@ -406,7 +545,9 @@ Items (items.py docstring): `HallBoard`, `SunBands`, `concrete_tex`, `worn_tex`,
 `CoveredCar` (+ `uncover_t`), `TrayYard` (`lit`, `dashed`, `glow`, `tray_xy(i)`, `span()`), `draw_clip_card`, `JobCard`,
 `Stencil`, `LitTxt`, `Tag`, `ShareRack` (horizontal; `keys`, `marks`, `ghost`, `x_of(pct)`), `RecSheet`, `Disclaimer`; from
 L037: `Rule`, `Arrow`, `Bracket`, `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`,
-`type_fade`; in ch01: `_Stamp` (move it to items.py if you need a stamp too).
+`type_fade`; in ch01: `_Stamp`; from stage 2: `SeatCar`, `DashCar`, `EngineCrate`, `Chassis`, `DateStrip`, `Stanchions`,
+`CalendarRow`, `PourYard`, `Barrier`, `QueueCars`, `Crate`, `RubberStamp` (= `_Stamp` generalised), `QuoteCard`, `RollCar`,
+`ClipYard`.
 
 ## Probing one chapter
 
@@ -440,7 +581,9 @@ against `script_voiced.json`), `assemble_facts38.py` (built facts.py: do NOT re-
 `splice38.py` (re-voice ONE line and splice it in; ALWAYS pass `REQUIRE=<word>`), `medium_check.py`, `sheet38.py`,
 `still38.py`, `strips.py`, `frames.py`; generic copies from L035-L037: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`,
 `landcheck35.py`, `times35.py`. Later stages: copy L037's `insert_block37_s2.py` pattern (`insert_block38_sN.py` with this
-stage's facts.py as the protected base: take its md5 first) and `heroes37_s2.py` (`heroes38_sN.py`).
+stage's facts.py as the protected base: take its md5 first) and `heroes37_s2.py` (`heroes38_sN.py`). Stage 2 wrote
+`insert_block38_s2.py` (+ `facts/stage2_block.py`) and `heroes38_s2.py` (both in the scratchpad and in `tools/long_film/L038/`,
+README updated): copy them for stage 3.
 
 ## Known quirks and traps
 
@@ -463,6 +606,13 @@ stage's facts.py as the protected base: take its md5 first) and `heroes37_s2.py`
   the film folder while a render runs.
 - make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year.
 - `nohup setsid CMD &` prints "Done" at once (setsid forks): check with `pgrep -fa`.
+- (stage 2) `JobCard` does not grow with its text: its height must hold title x 0.68 + the subs x 1.28 + about 35 px a side,
+  or the title pokes above the face and the clip covers it / the last sub falls below the card. The clip reaches 100 px above
+  the face (the board 74). A long sub shrinks to fit the width (checks38 then flags SMALL): widen the card or shorten it.
+- (stage 2) A `TrayYard(ghost=False)` laid over a ghost / dashed tray still draws its dark steel tray before it lights: give it
+  `t_in` at the fill (3B, 3D). A `Stencil(ghost=True)` is readable at 1080p: use it only for labels WITHOUT figures.
+- (stage 2) `kit.Timing.W` finds a SUBSTRING: W(35, "one") is "one lakh" (no earlier "one"); check new words the same way.
+- (stage 2) A 720p draft of about 55 s took about 3.5 min on 3 workers; render.py leaves `out/chunks/` behind: delete it.
 
 ## Remaining checklist
 
@@ -473,10 +623,10 @@ stage's facts.py as the protected base: take its md5 first) and `heroes37_s2.py`
       helper scripts in `tools/long_film/L038/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 23-47): the car sized to the need, the first delivery and the price
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 23-47): the car sized to the need, the first delivery and the price
       in years of income; the queue (120 shapes vs 20 / 40), OPEN QUESTION A answered (3C: a NEW covered car uncovered), the
-      waiting lists, 1987 Hungary; hero / typed of 23-47 (`heroes38_s2.py`, then make_beats: 0 warnings); a STAGE-2 facts
-      block if needed; contact sheets, strips, 720p drafts with frame sheets; checks38 0 findings; rule438 clean.
+      waiting lists, 1987 Hungary; hero / typed of 23-47 (`heroes38_s2.py`, make_beats 0 warnings); the STAGE-2 facts block;
+      contact sheets, strips, 720p drafts with frame sheets; checks38 0 findings (0-205 s); rule438 only accepted exceptions.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-74): kits to suppliers (feeder lanes, the 91-of-100 coin tray), the
       share rack climbing to 58.53 %, the sales and exit, OPEN QUESTION B answered (5F).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 75-94; OPEN QUESTION C answered in 6B; the last 800 (the courier firebrick, the line

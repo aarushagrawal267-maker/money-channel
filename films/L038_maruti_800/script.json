@@ -189,88 +189,88 @@
      "id": 23,
      "text": "Bhargava recalls a market survey: more than nine times in ten, a car carried four people or fewer.",
      "spoken": "Bhargava recalls a market survey: more than nine times in ten, a car carried four people or fewer.",
-     "hero": "2A PLAN: a survey card (MORE THAN 90% · OF THE TIME: 4 OR FEWER ON BOARD) beside a generic car with 4 seats lit of 4 (Bhargava, 2022)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2A: a generic car rides up off the belt, roof cut away; MORE THAN 90% lands on 'nine', its four seats light on 'four'",
+     "typed": "THE MARKET SURVEY · MORE THAN 90% · OF THE TIME · 4 OR FEWER ON BOARD · BHARGAVA RECALLS · MARUTI'S MARKET SURVEY · AUTOCAR PROFESSIONAL · 14 AUG 2022 · DASHED: A BIGGER CAR · DRAWN CARS ARE GENERIC SHAPES, NOT THE REAL DESIGN",
      "gap_after": 0.45
     },
     {
      "id": 24,
      "text": "So the car could be small and light, and cheaper to run.",
      "spoken": "So the car could be small and light, and cheaper to run.",
-     "hero": "2A PLAN: the car sized to the need (a small, light shape vs a dashed larger outline: illustration, no figures)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2A: the dashed larger car shrinks onto the small one on 'small' (an illustration, no sizes)",
+     "typed": "SIZED TO THE NEED · SMALL / LIGHT · LOWER RUNNING COST",
      "gap_after": 0.35
     },
     {
      "id": 25,
      "text": "Its engine was Suzuki's 796 cc, with three cylinders and about 39 horsepower.",
      "spoken": "Its engine was Suzuki's seven hundred and ninety-six c c, with three cylinders and about thirty-nine horsepower.",
-     "hero": "2B PLAN: the engine: 796 cc · 3 CYLINDERS · 39 BHP (Autocar Professional 2022; Autocar India 2009)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2B: an open crate with a generic three-cylinder block: 796 CC on 'seven', the bores and 3 CYLINDERS on 'three', ≈ 39 BHP on 'thirty'",
+     "typed": "SUZUKI'S ENGINE · 796 CC · 3 CYLINDERS · ≈ 39 BHP · CC / CYLINDERS: AUTOCAR PROFESSIONAL · 15 AUG 2022 · BHP: AUTOCAR INDIA · 16 DEC 2009",
      "gap_after": 0.4
     },
     {
      "id": 26,
      "text": "It brought front-wheel drive and front disc brakes, which Autocar Professional lists among its firsts.",
      "spoken": "It brought front-wheel drive and front disc brakes, which Autocar Professional lists among its firsts.",
-     "hero": "2B PLAN: FRONT-WHEEL DRIVE · FRONT DISC BRAKES on job cards (Autocar Professional's list of firsts)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2B: a chalk X-ray of a car: the front wheels light and turn on 'front-wheel', discs appear on 'disc'",
+     "typed": "DRIVE · TO THE FRONT WHEELS · BRAKES · DISCS AT THE FRONT · ON AUTOCAR PROFESSIONAL'S LIST OF FIRSTS · AUTOCAR PROFESSIONAL · 15 AUG 2022",
      "gap_after": 0.5
     },
     {
      "id": 27,
      "text": "About fourteen months after the agreement, the first car was ready at Gurgaon, now Gurugram.",
      "spoken": "About fourteen months after the agreement, the first car was ready at Gurgaon, now Gurugram.",
-     "hero": "2C PLAN: 14 MONTHS (2 OCT 1982 -> 14 DEC 1983, COMPUTED) on a date strip; GURGAON (NOW GURUGRAM) stencilled",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2C: 15 month slats tick OCT 1982 .. DEC 1983; ≈ 14 MONTHS lands on 'fourteen'; the first car rolls up off the belt on 'ready'; GURGAON on 'Gurgaon'",
+     "typed": "FROM AGREEMENT TO FIRST CAR · OCT ... DEC · 1982 · 1983 · ≈ 14 MONTHS · 2 OCT 1982 – 14 DEC 1983 · COMPUTED · GURGAON · HARYANA / TODAY: GURUGRAM",
      "gap_after": 0.45
     },
     {
      "id": 28,
      "text": "Its buyer, Harpal Singh, an Indian Airlines employee, had won the chance in a lucky draw.",
      "spoken": "Its buyer, Harpal Singh, an Indian Airlines employee, had won the chance in a lucky draw.",
-     "hero": "2C PLAN: the first buyer: name, 'an Indian Airlines employee', 'won the chance in a lucky draw' on a typed card (no photo, nothing more)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2C: THE FIRST BUYER card lights on 'Harpal' (name, job, lucky draw only; no picture of a person)",
+     "typed": "THE FIRST BUYER · HARPAL SINGH · INDIAN AIRLINES STAFF / LUCKY-DRAW WINNER · AUTOCAR PROFESSIONAL · 15 AUG 2022 / PTI · 14 DEC 2023",
      "gap_after": 0.4
     },
     {
      "id": 29,
      "text": "That car, restored, is now on display at Maruti Suzuki's headquarters.",
      "spoken": "That car, restored, is now on display at Maruti Suzuki's headquarters.",
-     "hero": "2C PLAN: the restored first car on display at Maruti Suzuki's headquarters (PTI 2023): a job card, no photo",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2C: on 'restored' the car is polished and roped off for display; the card FIRST CAR, TODAY lights",
+     "typed": "FIRST CAR, TODAY · RESTORED / DISPLAYED AT THE COMPANY'S HEADQUARTERS",
      "gap_after": 0.5
     },
     {
      "id": 30,
      "text": "In 1983, about ₹47,500 was roughly fifteen and a half years of the average Indian's income.",
      "spoken": "In nineteen eighty-three, about forty-seven thousand five hundred rupees was roughly fifteen and a half years of the average Indian's income.",
-     "hero": "2D PLAN: price in years of income: two bars of year-tokens 15.6 vs 1.6 (World Bank, per person, COMPUTED)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2D: arrives pushed in on the price tag (1983 on 'nineteen', ≈ ₹47,500 on 'forty'), pulls back as 15.6 calendars drop; ≈ 15.6 YEARS on 'fifteen'",
+     "typed": "THE PRICE IN YEARS OF INCOME · PRICE PAID · 1983 · ≈ ₹47,500 · (AUTOCAR) · ≈ 15.6 YEARS · ₹47,500 ÷ ₹3,040 A YEAR / COMPUTED · WORLD BANK / GNI PER PERSON / 1983 AND 2025 · 1 CALENDAR = 1 YEAR'S AVERAGE INCOME PER PERSON",
      "gap_after": 0.45
     },
     {
      "id": 31,
      "text": "Early buyers were the better-off, as with any car then.",
      "spoken": "Early buyers were the better-off, as with any car then.",
-     "hero": "2D PLAN: note EARLY BUYERS WERE THE BETTER-OFF · AVERAGE PER PERSON, NOT A HOUSEHOLD",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2D: the card HOW TO READ IT lights on 'better-off'",
+     "typed": "HOW TO READ IT · EARLY BUYERS: BETTER-OFF · AVERAGE PER PERSON / NOT A HOUSEHOLD",
      "gap_after": 0.4
     },
     {
      "id": 32,
      "text": "Recently, Maruti's cheapest car cost about a year and a half of average income.",
      "spoken": "Recently, Maruti's cheapest car cost about a year and a half of average income.",
-     "hero": "2E PLAN: ALTO K10 FROM ₹3.70 LAKH · EX-SHOWROOM · 22 SEP 2025 = ≈ 1.6 YEARS (COMPUTED)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2E: the Alto K10 price tag lights on 'cheapest'; on the SAME scale as the 1983 row, 1.6 calendars drop: ≈ 1.6 YEARS on 'year'",
+     "typed": "THE CHEAPEST MARUTI · ALTO K10 · FROM ₹3.70 LAKH · EX-SHOWROOM · 22 SEP 2025 · AUTOCAR INDIA · 22 SEP 2025 / DEALER PRICE LIST · SAME SCALE / 1 CALENDAR = 1 YEAR OF INCOME PER PERSON · DIFFERENT CARS / DIFFERENT TAXES · 1983 / ≈ ₹47,500 · ≈ 15.6 YEARS · 2025 / ALTO K10 · ≈ 1.6 YEARS · ₹3.70 LAKH ÷ ₹2,32,986 A YEAR / COMPUTED",
      "gap_after": 0.6
     },
     {
      "id": 33,
      "text": "The real test was whether people would book a car they had never seen.",
      "spoken": "The real test was whether people would book a car they had never seen.",
-     "hero": "2F PLAN: NEXT: III · THE QUEUE; a covered car (question A) waits",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "2F: a car under a dust cover (question A, unseen), an empty roped queue lane; BOOKINGS lit on 'book'; NEXT and the firebrick arrow out LEFT; then the turn: U2, down the bend to J3",
+     "typed": "THE TEST · WOULD BUYERS BOOK · AN UNSEEN CAR? · BOOKINGS · QUESTION A · 1,20,000 BOOKED / 20,000 PLANNED / WHY? · ANSWERED IN III · NEXT: III / THE QUEUE · (U2) STOP II / THE CAR · SMALL / LIGHT / ≈ ₹47,500 · BUILT FOR FOUR OR FEWER",
      "gap_after": 2.8
     }
    ]
@@ -282,112 +282,112 @@
      "id": 34,
      "text": "Bhargava recalls Suzuki's warning: customers don't book cars that aren't even in production.",
      "spoken": "Bhargava recalls Suzuki's warning: customers don't book cars that aren't even in production.",
-     "hero": "3A PLAN: Suzuki's doubt (Bhargava recalls) on a card",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3A: pushed in on a typed card: Suzuki's words, as Bhargava recalls them, typed on 'warning' (a RECREATION)",
+     "typed": "SUZUKI / AS BHARGAVA RECALLS · RECREATION · [his words, quoted from Autocar Professional] · AUTOCAR PROFESSIONAL · 15 DEC 2023",
      "gap_after": 0.45
     },
     {
      "id": 35,
      "text": "Within the first year, Maruti had 1,20,000 bookings.",
      "spoken": "Within the first year, Maruti had one lakh twenty thousand bookings.",
-     "hero": "3A PLAN: 120 car shapes (1 = 1,000 bookings) pour onto the floor: 1,20,000",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3A: the pull-back; 120 car shapes pour up off the belt into three trays; 1,20,000 lands on 'one lakh'",
+     "typed": "BOOKINGS / YEAR ONE · 1,20,000 · ONE SHAPE = 1,000 BOOKINGS",
      "gap_after": 0.35
     },
     {
      "id": 36,
      "text": "The plan was 20,000 cars that year, and 40,000 the next.",
      "spoken": "The plan was twenty thousand cars that year, and forty thousand the next.",
-     "hero": "3B PLAN: 20 shapes lit for year one's plan, 40 dashed for year two",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3B: year one's tray lights its left half (20 shapes) on 'twenty', year two's dashed tray on 'forty'",
+     "typed": "BOOKINGS AND THE PLAN · 1,20,000 BOOKED · THE PLAN · 20,000 · YEAR ONE · 40,000 · YEAR TWO · ONE SHAPE = 1,000 BOOKINGS OR CARS · ONE TRAY = 40 SHAPES = 40,000 CARS",
      "gap_after": 0.4
     },
     {
      "id": 37,
      "text": "Bookings ran at six times what it planned to make.",
      "spoken": "Bookings ran at six times what it planned to make.",
-     "hero": "3B PLAN: 6× bracket (COMPUTED)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3B: chalk splits the booked trays into six halves, numbered 1-6; 6× lands on 'six'",
+     "typed": "1 2 3 4 5 6 · 6× · BOOKINGS ÷ YEAR-ONE PLAN / COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 38,
      "text": "Suzuki, Bhargava recalls, was shocked.",
      "spoken": "Suzuki, Bhargava recalls, was shocked.",
-     "hero": "3B PLAN: Bhargava recalls: 'they were shocked'",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3B: Bhargava's words typed on 'shocked' (a RECREATION)",
+     "typed": "BHARGAVA RECALLS · RECREATION · [his words: they were ... (Autocar Professional)] · AUTOCAR PROFESSIONAL · 15 DEC 2023",
      "gap_after": 0.45
     },
     {
      "id": 39,
      "text": "Its president, Toshihiro Suzuki, has since said that back then, Suzuki had no idea how big the Indian market would become.",
      "spoken": "Its president, Toshihiro Suzuki, has since said that back then, Suzuki had no idea how big the Indian market would become.",
-     "hero": "3C PLAN: Toshihiro Suzuki, 16 Nov 2026, a typed card (his words)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3C: Toshihiro Suzuki's own words typed on a card, marked on 'no idea' (a RECREATION)",
+     "typed": "TOSHIHIRO SUZUKI / PRESIDENT · RECREATION · [his words, quoted from the Maruti Suzuki release] · MARUTI SUZUKI RELEASE · 16 NOV 2026",
      "gap_after": 0.5
     },
     {
      "id": 40,
      "text": "So why the rush?",
      "spoken": "So why the rush?",
-     "hero": "3C PLAN: QUESTION A's NEW covered car is uncovered (stage 2 answers loop A)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3C: QUESTION A answered: a NEW covered car A has its cover pulled off on 'why' and is ringed on 'rush'",
+     "typed": "QUESTION A · (the tag A)",
      "gap_after": 0.3
     },
     {
      "id": 41,
      "text": "Two makers had shared the market for decades.",
      "spoken": "Two makers had shared the market for decades.",
-     "hero": "3C PLAN: two makers, decades (Ward's 'decades-old duopoly')",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3C: the answer lights on 'Two', the credited photo of the two incumbents pings (P01)",
+     "typed": "ANSWER: TWO MAKERS / FOR DECADES · “DECADES-OLD DUOPOLY” / WARD'S · 2001 · A LATER PHOTO: GOA / OCTOBER 1994 · PHOTO: ANDREW BONE / CC BY 2.0",
      "gap_after": 0.35
     },
     {
      "id": 42,
      "text": "Here was a new, light car that was cheap to run and to keep.",
      "spoken": "Here was a new, light car that was cheap to run and to keep.",
-     "hero": "3D PLAN: cheap to run and to keep (Autocar Professional: 'reliability and frugality', 'low cost of maintenance')",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3D: Autocar Professional's words on a card, lit on 'cheap'; 1E's trays come back",
+     "typed": "WHAT BUYERS GOT · IN AUTOCAR PROFESSIONAL'S WORDS · “RELIABILITY AND FRUGALITY” · “LOW COST OF MAINTENANCE” · AUTOCAR PROFESSIONAL · 15 AUG 2022 · 1981 MARKET: 1 TRAY · GOAL: 1,00,000 A YEAR · ONE CAR SHAPE = 1,000 CARS · ONE TRAY = 40,000 CARS",
      "gap_after": 0.5
     },
     {
      "id": 43,
      "text": "Within five or six years, it was making more than one lakh cars a year, its first goal.",
      "spoken": "Within five or six years, it was making more than one lakh cars a year, its first goal.",
-     "hero": "3D PLAN: MORE THAN 1,00,000 A YEAR within 5-6 years (Bhargava 2022): the 2.5 dashed trays of 1E fill",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3D: the 2.5 dashed goal trays FILL on 'one lakh'; MORE THAN 1,00,000 A YEAR lands",
+     "typed": "MORE THAN 1,00,000 A YEAR · AFTER ABOUT 5–6 YEARS · BHARGAVA · AUTOCAR PROFESSIONAL · 14 AUG 2022 · = 2.5 TRAYS",
      "gap_after": 0.4
     },
     {
      "id": 44,
      "text": "Waiting lists stayed long: the plant could not expand further until the early nineties, because that needed foreign exchange.",
      "spoken": "Waiting lists stayed long: the plant could not expand further until the early nineties, because that needed foreign exchange.",
-     "hero": "3E PLAN: CAPACITY NOT RAISED UNTIL 1992–93 · NEEDED FOREIGN EXCHANGE (Bhargava 2023); the queue of shapes stays long",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3E: a queue of generic cars rolls up and stalls (illustration); 1992–93 lands on 'nineties'; a boom barrier drops on 'foreign'; Bhargava's words typed (RECREATION)",
+     "typed": "THE WAITING LISTS · CAPACITY NOT RAISED UNTIL 1992–93 · FOREIGN EXCHANGE · ILLUSTRATION / NOT TO SCALE · R. C. BHARGAVA · RECREATION · [his words, Autocar Professional] · AUTOCAR PROFESSIONAL · 15 DEC 2023",
      "gap_after": 0.45
     },
     {
      "id": 45,
      "text": "Autocar India later wrote that some buyers were willing to pay more than ₹1 lakh.",
      "spoken": "Autocar India later wrote that some buyers were willing to pay more than one lakh rupees.",
-     "hero": "3E PLAN: “MORE THAN RS 1 LAKH” · AUTOCAR INDIA, 14 DEC 2013 (attributed: 'willing to pay')",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3E: Autocar India's words typed on 'willing', marked on 'one lakh' (attributed: willing to pay; a RECREATION)",
+     "typed": "AUTOCAR INDIA STAFF · RECREATION · [their words: customers were ... more than Rs 1 lakh] · AUTOCAR INDIA · 14 DEC 2013",
      "gap_after": 0.45
     },
     {
      "id": 46,
      "text": "And in 1987, a first lot of five hundred went abroad, to Hungary.",
      "spoken": "And in nineteen eighty-seven, a first lot of five hundred went abroad, to Hungary.",
-     "hero": "3F PLAN: 1987 · 500 CARS · HUNGARY (Maruti Suzuki annual report 2025-26); M800 MILESTONES 1 LAKH (1986-87) / 5 LAKH (1992-93) on screen (PTI)",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3F: a crate rides up off the belt: 1987 on 'nineteen', 500 CARS on 'five', a HUNGARY stamp slams on 'Hungary'; the 800s made, in trays",
+     "typed": "FIRST EXPORTS · 1987 · 500 CARS · FIRST LOT · HUNGARY · MARUTI SUZUKI · ANNUAL REPORT 2025-26 · MARUTI 800s MADE / IN ALL · 1 LAKH / BY 1986-87 · 5 LAKH / BY 1992-93 · PTI · 14 DEC 2023 / ONE TRAY = 40,000 CARS",
      "gap_after": 0.5
     },
     {
      "id": 47,
      "text": "But where did all its parts come from?",
      "spoken": "But where did all its parts come from?",
-     "hero": "3F PLAN: NEXT: IV · THE SUPPLIERS",
-     "typed": "PLAN (stage 2-4 sets the typed text)",
+     "hero": "3F: NEXT: IV lit on 'parts'; the firebrick arrow out RIGHT; then the turn: U3, down the bend to J4",
+     "typed": "NEXT: IV / THE SUPPLIERS · (U3) STOP III / THE QUEUE · 1,20,000 BOOKED / 20,000 PLANNED · SIX TIMES THE PLAN",
      "gap_after": 2.8
     }
    ]

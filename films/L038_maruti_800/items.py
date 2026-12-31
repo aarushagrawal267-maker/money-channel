@@ -44,6 +44,23 @@ Written for L038 (stage 1):
     Disclaimer    the honesty line fixed in the FRAME (top right) for the money sections (stage 4 decides its use)
 Copied from L037 (recoloured / refonted): BoardBand, Veil, Flash, PayoffPlate, NumeralLit, Rule, Arrow, Bracket, Ring,
     Ping, wrap_words, type_fade.
+Added in stage 2 (chapters II-III; at the end of this file):
+    SeatCar       a generic car with its roof cut away: 2 x 2 seats lit firebrick at seat_t; can ride in (frm -> x, y)
+    DashCar       a dashed chalk car outline that eases from L0 to L1 (a larger car shrinking onto a small one)
+    EngineCrate   an open pine crate with a generic three-cylinder block; cyl_t lights the bores (front board left plain)
+    Chassis       a chalk X-ray of a generic car: drive_t lights / turns the front wheels, disc_t adds discs + calipers
+    DateStrip     month slats on the floor (labels, years), a lighting wave, firebrick pins
+    Stanchions    queue posts joined by ropes (pop in one by one; closed=True rings an area)
+    CalendarRow   n (fractional) calendars on one scale: dashed slots, a drop-in wave, a torn last one; end_x()
+    PourYard      TrayYard whose shapes fly in from src (add .flight too: it rides over the caption mask), then lit
+    Barrier       a boom barrier seen from above: the striped arm swings down at down_t (a clunk, a small shake)
+    QueueCars     a queue of generic small cars that roll up and stall
+    Crate         a shipping crate with lid rows (hidden until their lit_t); can ride up off the belt (z 97)
+    RubberStamp   ch01's _Stamp generalised (rows [(text, size)], w, h, rot)
+    QuoteCard     a typed RECREATION quote card: header, the quote as grey rows until lit_t then typed on, source,
+                  highlight bands; the RECREATION footer sits on the header line when it fits
+    RollCar       CarTop that rides in along a path (z 97); lit_t brightens it with a polish sweep
+    ClipYard      TrayYard drawn inside a world clip rect (e.g. a half tray: 4 columns x 5 rows)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -1618,4 +1635,889 @@ class Disclaimer(Item):
         w = kit.text_width(res, self.text, fs, "condb", 0.05)
         c.drawRect(skia.Rect.MakeLTRB(W * self.rf - w - fs * 0.5, y - fs * 0.95, W * self.rf + fs * 0.5, y + fs * 0.35), paint(CARD, 0.85 * a))
         draw_text(c, res, self.text, W * self.rf, y, fs, "condb", INK, 0.9 * a, 0.05, "right")
+        c.restore()
+
+
+# ===================================================================== stage 2 (chapters II-III): new items
+# SeatCar, DashCar, EngineCrate, Chassis, DateStrip, Stanchions, CalendarRow, PourYard (+ its flight), Barrier,
+# QueueCars, Crate, RubberStamp, QuoteCard. All world px, t_in / t_out, bounds(); texts_for_check where they carry type.
+
+def _slide(t, t0, dur, a, b):
+    """(x, y) along a -> b, eased, from t0 over dur (b before t0 is a; after is b)"""
+    if t0 is None or a is None:
+        return b
+    u = ease_in_out(ramp(t, t0, dur))
+    return a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u
+
+
+class SeatCar(Item):
+    """A GENERIC small car seen from above with its roof cut away: the cabin shows 2 x 2 seats, each a ghost until its
+    time in seat_t, then lit firebrick (a steering wheel on the right, as in India). It can arrive along a short path:
+    from frm at t_in, landing at (x, y) after dur. Nose along +x rotated by rot (180 = facing LEFT)."""
+    z = 36
+
+    def __init__(self, x, y, L, t_in, seat_t=(None, None, None, None), rot=180.0, frm=None, dur=0.9, body=TOKEN,
+                 t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.seat_t, self.rot, self.frm, self.dur, self.body = x, y, L, list(seat_t), rot, frm, dur, body
+
+    def bounds(self, res):
+        xs = [self.x] + ([self.frm[0]] if self.frm else [])
+        ys = [self.y] + ([self.frm[1]] if self.frm else [])
+        return skia.Rect.MakeLTRB(min(xs) - self.L, min(ys) - self.L, max(xs) + self.L, max(ys) + self.L)
+
+    def cues(self):
+        out = [("pop", t_, 0.2, {}) for t_ in self.seat_t if self.sfx and t_ is not None and t_ > 0.1]
+        if self.sfx and self.frm is not None and self.t_in > 0.1:
+            out.append(("slide", self.t_in, 0.35, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in - 0.05, 0.15)
+        if a <= 0:
+            return
+        x, y = _slide(t, self.t_in, self.dur, self.frm, (self.x, self.y))
+        L = self.L
+        W = L * 0.47
+        c.save(); c.translate(x, y); c.rotate(self.rot)
+        R = skia.Rect.MakeLTRB(-L / 2, -W / 2, L / 2, W / 2)
+        sh = skia.Path(); sh.addRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.16))
+        c.save(); c.rotate(-self.rot); c.translate(L * 0.05 * SH_DX * 2, L * 0.05 * SH_DY * 2); c.rotate(self.rot)
+        c.drawPath(sh, paint(SH, 0.34 * a, blur=max(2.0, L * 0.04)))
+        c.restore()
+        for sx in (-0.30, 0.30):                                     # tyres
+            for sy in (-1, 1):
+                c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(L * sx - L * 0.09, sy * W * 0.47 - W * 0.09, L * 0.18, W * 0.18),
+                                                  L * 0.03, L * 0.03), paint((26, 26, 28), a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.17), paint(self.body, a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.17), _vgrad(0, -W / 2, 0, W / 2,
+                    [(255, 255, 255, 0.16), (0, 0, 0, 0.0), (0, 0, 0, 0.14)], None, a))
+        glass = (58, 66, 74)
+        ws = skia.Path()                                              # windscreen
+        ws.moveTo(L * 0.20, -W * 0.38); ws.lineTo(L * 0.31, -W * 0.31); ws.lineTo(L * 0.31, W * 0.31); ws.lineTo(L * 0.20, W * 0.38)
+        ws.close(); c.drawPath(ws, paint(glass, a))
+        cab = skia.Rect.MakeLTRB(-L * 0.36, -W * 0.39, L * 0.19, W * 0.39)        # the open cabin
+        c.drawRRect(skia.RRect.MakeRectXY(cab, L * 0.05, L * 0.05), paint((66, 68, 70), a))
+        c.drawRRect(skia.RRect.MakeRectXY(cab, L * 0.05, L * 0.05), paint((0, 0, 0), 0.35 * a, stroke=max(1.0, L * 0.008)))
+        c.drawRect(skia.Rect.MakeLTRB(L * 0.15, -W * 0.37, L * 0.19, W * 0.37), paint((40, 42, 44), a))   # dashboard
+        sw, sl = W * 0.27, L * 0.13                                   # a seat: width across, length along
+        seats = [(L * 0.04, -W * 0.18), (L * 0.04, W * 0.18), (-L * 0.21, -W * 0.18), (-L * 0.21, W * 0.18)]
+        order = [1, 0, 3, 2]                                          # driver (front right) first
+        for k, (sx_, sy_) in enumerate(seats):
+            tt = self.seat_t[order.index(k)] if order.index(k) < len(self.seat_t) else None
+            v = ramp(t, tt, 0.25) if tt is not None else 0.0
+            S = skia.Rect.MakeLTRB(sx_ - sl / 2, sy_ - sw / 2, sx_ + sl / 2, sy_ + sw / 2)
+            Bk = skia.Rect.MakeLTRB(sx_ - sl / 2 - L * 0.035, sy_ - sw / 2, sx_ - sl / 2 + L * 0.005, sy_ + sw / 2)   # backrest
+            base = _mix((150, 150, 146), FIRE_LT, v)
+            c.drawRRect(skia.RRect.MakeRectXY(S, L * 0.025, L * 0.025), paint(base, a))
+            c.drawRRect(skia.RRect.MakeRectXY(Bk, L * 0.02, L * 0.02), paint(_mix((120, 120, 116), FIRE_DK, v), a))
+            c.drawRRect(skia.RRect.MakeRectXY(S, L * 0.025, L * 0.025), paint(_mix((40, 40, 40), FIRE_DK, v), a, stroke=max(1.0, L * 0.006)))
+            if 0 < v < 1:
+                c.drawRRect(skia.RRect.MakeRectXY(S.makeOutset(L * 0.03 * (1 - v), L * 0.03 * (1 - v)), L * 0.03, L * 0.03),
+                            paint(FIRE, 0.6 * (1 - v) * a, stroke=max(2.0, L * 0.008)))
+        c.drawCircle(L * 0.125, W * 0.18, W * 0.085, paint((30, 30, 32), a, stroke=max(2.0, L * 0.012)))   # steering wheel (RHD)
+        rw = skia.Path()                                              # rear glass
+        rw.moveTo(-L * 0.38, -W * 0.33); rw.lineTo(-L * 0.44, -W * 0.28); rw.lineTo(-L * 0.44, W * 0.28); rw.lineTo(-L * 0.38, W * 0.33)
+        rw.close(); c.drawPath(rw, paint(glass, 0.85 * a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.17), paint((0, 0, 0), 0.22 * a, stroke=max(1.0, L * 0.008)))
+        for sy in (-1, 1):
+            c.drawOval(skia.Rect.MakeXYWH(L * 0.455, sy * W * 0.30 - W * 0.07, L * 0.035, W * 0.14), paint((250, 246, 220), 0.9 * a))
+        c.restore()
+
+
+class DashCar(Item):
+    """A dashed chalk outline of a car (top view, length L) that eases from L0 to L1 over [t0, t0 + dur] (a larger car
+    shrinking onto a small one). DashCar(x, y, L0, t_in, L1=None, t0=None, dur=0.9, rot=180)"""
+    z = 37
+
+    def __init__(self, x, y, L0, t_in, L1=None, t0=None, dur=0.9, rot=180.0, rgb=(250, 250, 246), t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L0, self.L1, self.t0, self.dur, self.rot, self.rgb = x, y, L0, L1 or L0, t0, dur, rot, rgb
+
+    def bounds(self, res):
+        L = max(self.L0, self.L1)
+        return skia.Rect.MakeXYWH(self.x - L, self.y - L, 2 * L, 2 * L)
+
+    def cues(self):
+        return [("slide", self.t0, 0.3, {})] if (self.sfx and self.t0 is not None and self.t0 > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.t0, self.dur)) if self.t0 is not None else 0.0
+        L = self.L0 + (self.L1 - self.L0) * u
+        W = L * 0.47
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeLTRB(-L / 2, -W / 2, L / 2, W / 2)
+        p = paint(self.rgb, 0.9 * a, stroke=14)
+        p.setPathEffect(skia.DashPathEffect.Make([46, 30], 0))
+        c.drawRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.17), p)
+        for sx in (-0.30, 0.30):                                     # dashed wheel arches
+            for sy in (-1, 1):
+                q = paint(self.rgb, 0.7 * a, stroke=8); q.setPathEffect(skia.DashPathEffect.Make([22, 18], 0))
+                c.drawRect(skia.Rect.MakeXYWH(L * sx - L * 0.09, sy * W * 0.5 - W * 0.09, L * 0.18, W * 0.18), q)
+        c.restore()
+
+
+def _pine(c, R, a, planks=4, horiz=True, rgb=PINE):
+    """a pine board area (planks with grain lines and gaps)"""
+    c.drawRect(R, paint(rgb, a))
+    n = planks
+    for k in range(1, n):
+        if horiz:
+            yy = R.top() + R.height() * k / n
+            c.drawLine(R.left(), yy, R.right(), yy, paint(PINE_DK, 0.75 * a, stroke=6))
+        else:
+            xx = R.left() + R.width() * k / n
+            c.drawLine(xx, R.top(), xx, R.bottom(), paint(PINE_DK, 0.75 * a, stroke=6))
+    for k in range(9):                                                # grain
+        f = _hash(k * 7 + int(R.left()) % 97)
+        if horiz:
+            yy = R.top() + R.height() * (0.05 + 0.9 * f)
+            c.drawLine(R.left() + 20, yy, R.right() - 20, yy + 6, paint(PINE_DK, 0.18 * a, stroke=3))
+        else:
+            xx = R.left() + R.width() * (0.05 + 0.9 * f)
+            c.drawLine(xx, R.top() + 20, xx + 6, R.bottom() - 20, paint(PINE_DK, 0.18 * a, stroke=3))
+    c.drawRect(R, paint(PINE_DK, a, stroke=8))
+
+
+class EngineCrate(Item):
+    """An open pine crate seen from above holding a GENERIC three-cylinder engine block (a steel block, three round bores
+    in a row, a pulley at one end, bolts). The crate's front board (bottom strip, height board_h) is left plain for floor
+    stencils. cyl_t: the three bores light firebrick one after another. EngineCrate(x, y, w, h, t_in, cyl_t=None)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, cyl_t=None, board_h=230.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.cyl_t, self.bh = x, y, w, h, cyl_t, board_h
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w / 2 - 200, self.y - self.h / 2 - 200, self.w + 400, self.h + 400)
+
+    def cues(self):
+        return [("tick", self.cyl_t + 0.14 * k, 0.2, {}) for k in range(3)] if (self.sfx and self.cyl_t is not None and self.cyl_t > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.34 * a, 44, 24)
+        fr = 70.0                                                     # the crate's side boards
+        _pine(c, skia.Rect.MakeLTRB(R.left(), R.top(), R.right(), R.top() + fr), a, 1)
+        _pine(c, skia.Rect.MakeLTRB(R.left(), R.top() + fr, R.left() + fr, R.bottom() - self.bh), a, 1, False)
+        _pine(c, skia.Rect.MakeLTRB(R.right() - fr, R.top() + fr, R.right(), R.bottom() - self.bh), a, 1, False)
+        _pine(c, skia.Rect.MakeLTRB(R.left(), R.bottom() - self.bh, R.right(), R.bottom()), a, 2)   # the front board
+        In = skia.Rect.MakeLTRB(R.left() + fr, R.top() + fr, R.right() - fr, R.bottom() - self.bh)
+        c.drawRect(In, paint((120, 98, 66), a))                       # the crate's floor (in shadow)
+        c.drawRect(skia.Rect.MakeLTRB(In.left(), In.top(), In.right(), In.top() + 40), paint(SH, 0.25 * a, blur=14))
+        for k in range(5):                                            # straw / packing
+            yy = In.top() + In.height() * (0.15 + 0.17 * k)
+            c.drawLine(In.left() + 30, yy, In.right() - 30, yy + 14, paint((196, 170, 110), 0.35 * a, stroke=5))
+        # the block
+        bw, bh = In.width() * 0.74, In.height() * 0.70
+        B = skia.Rect.MakeXYWH(In.centerX() - bw / 2 + In.width() * 0.04, In.centerY() - bh / 2, bw, bh)
+        drop(c, B, 0.45 * a, 30, 16, rr=40)
+        c.drawRRect(skia.RRect.MakeRectXY(B, 40, 40), _vgrad(0, B.top(), 0, B.bottom(), [STEEL_LT, STEEL, STEEL_DK], None, a))
+        c.drawRRect(skia.RRect.MakeRectXY(B, 40, 40), paint(STEEL_DK, a, stroke=8))
+        hd = B.makeInset(bw * 0.05, bh * 0.12)                        # the head face
+        c.drawRRect(skia.RRect.MakeRectXY(hd, 26, 26), paint((132, 138, 142), a))
+        c.drawRRect(skia.RRect.MakeRectXY(hd, 26, 26), paint(STEEL_DK, 0.7 * a, stroke=5))
+        r = min(hd.height() * 0.36, hd.width() / 7.6)
+        for k in range(3):
+            cx = hd.left() + hd.width() * (0.22 + 0.28 * k)
+            cy = hd.centerY()
+            v = ramp(t, self.cyl_t + 0.14 * k, 0.25) if self.cyl_t is not None else 0.0
+            c.drawCircle(cx, cy, r, paint((46, 48, 52), a))
+            c.drawCircle(cx, cy, r * 0.78, paint(_mix((86, 90, 94), FIRE_LT, v), a))
+            c.drawCircle(cx, cy, r, paint(_mix(STEEL_DK, FIRE_DK, v), a, stroke=10))
+            if 0 < v < 1:
+                c.drawCircle(cx, cy, r * (1.0 + 0.5 * (1 - v)), paint(FIRE, 0.6 * (1 - v) * a, stroke=8))
+            for q in range(4):                                        # head bolts round each bore
+                ang = math.pi / 4 + q * math.pi / 2
+                c.drawCircle(cx + math.cos(ang) * r * 1.25, cy + math.sin(ang) * r * 1.25, 12, paint(STEEL_DK, a))
+        px = B.left() - 10                                            # the pulley at the left end
+        c.drawCircle(px, B.centerY(), bh * 0.26, paint((70, 74, 78), a))
+        c.drawCircle(px, B.centerY(), bh * 0.26, paint(STEEL_DK, a, stroke=10))
+        c.drawCircle(px, B.centerY(), bh * 0.08, paint(STEEL_LT, a))
+
+
+class Chassis(Item):
+    """A GENERIC small car drawn as a chalk X-ray from above (nose along +x rotated by rot; 180 = facing LEFT): the body
+    outline, four wheels, the engine box at the front. drive_t: the FRONT wheels light firebrick, drive lines run from the
+    engine to them and short arcs turn round them; disc_t: brake discs with calipers appear on the front wheels."""
+    z = 35
+
+    def __init__(self, x, y, L, t_in, drive_t=None, disc_t=None, rot=180.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.drive_t, self.disc_t, self.rot = x, y, L, drive_t, disc_t, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.L, self.y - self.L, 2 * self.L, 2 * self.L)
+
+    def cues(self):
+        out = []
+        for tt in (self.drive_t, self.disc_t):
+            if self.sfx and tt is not None and tt > 0.1:
+                out.append(("pop", tt, 0.3, {}))
+        return out
+
+    def wheel_xy(self, front=True, side=1):
+        """world point of a wheel centre (front / rear, side +1 / -1)"""
+        L, W = self.L, self.L * 0.47
+        lx, ly = (L * 0.30 if front else -L * 0.30), side * W * 0.47
+        th = math.radians(self.rot)
+        return self.x + lx * math.cos(th) - ly * math.sin(th), self.y + lx * math.sin(th) + ly * math.cos(th)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        L, W = self.L, self.L * 0.47
+        chalk = (250, 250, 246)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeLTRB(-L / 2, -W / 2, L / 2, W / 2)
+        c.drawRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.17), paint((214, 210, 200), 0.55 * a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, L * 0.16, L * 0.17), paint(FINK, 0.75 * a, stroke=12))
+        cab = skia.Rect.MakeLTRB(-L * 0.34, -W * 0.38, L * 0.18, W * 0.38)
+        p = paint(FINK, 0.4 * a, stroke=7); p.setPathEffect(skia.DashPathEffect.Make([30, 20], 0))
+        c.drawRRect(skia.RRect.MakeRectXY(cab, L * 0.05, L * 0.05), p)
+        Eb = skia.Rect.MakeLTRB(L * 0.22, -W * 0.22, L * 0.40, W * 0.22)          # the engine box (front)
+        c.drawRRect(skia.RRect.MakeRectXY(Eb, 14, 14), paint(STEEL, 0.85 * a))
+        c.drawRRect(skia.RRect.MakeRectXY(Eb, 14, 14), paint(STEEL_DK, a, stroke=6))
+        vd = ramp(t, self.drive_t, 0.35) if self.drive_t is not None else 0.0
+        vb = ramp(t, self.disc_t, 0.35) if self.disc_t is not None else 0.0
+        c.drawLine(-L * 0.30, -W * 0.40, -L * 0.30, W * 0.40, paint(FINK, 0.5 * a, stroke=10))      # rear axle
+        if vd > 0:                                                    # drive lines to the front wheels
+            for sy in (-1, 1):
+                c.drawLine(L * 0.30, sy * W * 0.20, L * 0.30, sy * W * (0.20 + 0.20 * ease_out_cubic(vd)), paint(FIRE, a * vd, stroke=16))
+        for fx in (-0.30, 0.30):
+            for sy in (-1, 1):
+                front = fx > 0
+                Wr = skia.Rect.MakeXYWH(L * fx - L * 0.095, sy * W * 0.47 - W * 0.10, L * 0.19, W * 0.20)
+                v = vd if front else 0.0
+                c.drawRRect(skia.RRect.MakeRectXY(Wr, L * 0.03, L * 0.03), paint(_mix((30, 30, 32), FIRE_LT, v), a))
+                c.drawRRect(skia.RRect.MakeRectXY(Wr, L * 0.03, L * 0.03), paint(_mix((20, 20, 22), FIRE_DK, v), a, stroke=6))
+                for q in range(4):                                    # tread
+                    xx = Wr.left() + Wr.width() * (0.2 + 0.2 * q)
+                    c.drawLine(xx, Wr.top() + 8, xx, Wr.bottom() - 8, paint((0, 0, 0), 0.25 * a, stroke=4))
+                if front and vd > 0:                                  # turning arcs
+                    ph = (t - self.drive_t) * 2.2
+                    Rc = Wr.makeOutset(L * 0.05, L * 0.05)
+                    pa = skia.Path(); pa.addArc(Rc, (ph * 360) % 360, 70)
+                    c.drawPath(pa, paint(FIRE, 0.8 * a * vd, stroke=10))
+                    pb = skia.Path(); pb.addArc(Rc, (ph * 360 + 180) % 360, 70)
+                    c.drawPath(pb, paint(FIRE, 0.8 * a * vd, stroke=10))
+                if front and vb > 0:                                  # disc + caliper, inboard of the wheel
+                    dy = -sy * W * 0.10
+                    cx_, cy_ = L * fx, sy * W * 0.47 + dy * 1.6
+                    s = 0.6 + 0.4 * ease_out_back(vb)
+                    c.drawCircle(cx_, cy_, L * 0.06 * s, paint(STEEL_LT, a * min(1.0, vb * 1.5)))
+                    c.drawCircle(cx_, cy_, L * 0.06 * s, paint(STEEL_DK, a * min(1.0, vb * 1.5), stroke=6))
+                    c.drawCircle(cx_, cy_, L * 0.02 * s, paint(STEEL_DK, a * min(1.0, vb * 1.5)))
+                    Cp = skia.Rect.MakeXYWH(cx_ - L * 0.02, cy_ - sy * L * 0.075 - L * 0.025, L * 0.04, L * 0.05)
+                    c.drawRRect(skia.RRect.MakeRectXY(Cp, 8, 8), paint(FIRE, a * vb))
+        c.restore()
+
+
+class DateStrip(Item):
+    """A strip of steel month slats laid on the floor (x0 .. x1 at y; months = [(label, year)]): each slat carries its month
+    (condb), the year is painted under the first slat of each year. wave = (t0, dur): the slats light (steel -> manila)
+    left to right; pins = [(index, t)]: a firebrick pin drops on a slat. Labels are readable from t_in (they are months)."""
+    z = 33
+
+    def __init__(self, x0, x1, y, t_in, months, wave=None, pins=(), slat_h=150.0, size=76, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.months, self.wave, self.pins, self.sh, self.size = x0, x1, y, list(months), wave, list(pins), slat_h, size
+        n = len(self.months)
+        self.pitch = (x1 - x0) / n
+        self.sw = self.pitch - 18
+
+    def slat_x(self, i):
+        return self.x0 + (i + 0.5) * self.pitch
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - self.sh - 300, self.x1 + 200, self.y + self.sh + 300)
+
+    def cues(self):
+        out = [("tick", tt, 0.25, {}) for (_i, tt) in self.pins if self.sfx and tt > 0.1]
+        return out
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        for i, (lab, yr) in enumerate(self.months):
+            out.append((lab, self.size, "condb", (self.slat_x(i), self.y + self.size * 0.36)))
+            if i == 0 or self.months[i - 1][1] != yr:
+                out.append((str(yr), self.size, "condb", (self.slat_x(i), self.y + self.sh / 2 + 30 + self.size)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        n = len(self.months)
+        for i, (lab, yr) in enumerate(self.months):
+            cx = self.slat_x(i)
+            v = 0.0
+            if self.wave is not None:
+                v = ramp(t, self.wave[0] + self.wave[1] * i / max(1, n - 1), 0.2)
+            R = skia.Rect.MakeXYWH(cx - self.sw / 2, self.y - self.sh / 2, self.sw, self.sh)
+            drop(c, R, 0.25 * a, 18, 10)
+            c.drawRRect(skia.RRect.MakeRectXY(R, 12, 12), paint(_mix((150, 156, 160), CARD, v), a))
+            c.drawRRect(skia.RRect.MakeRectXY(R, 12, 12), paint(_mix(STEEL_DK, CARD_SH, v), a, stroke=6))
+            draw_text(c, res, lab, cx, self.y + self.size * 0.36, self.size, "condb", INK, a, 0.02, "center")
+            if i == 0 or self.months[i - 1][1] != yr:
+                draw_text(c, res, str(yr), cx, self.y + self.sh / 2 + 30 + self.size, self.size, "condb", FMUTE, a, 0.02, "center")
+                c.drawLine(cx - self.sw / 2, self.y + self.sh / 2 + 16, cx - self.sw / 2, self.y + self.sh / 2 + 40 + self.size,
+                           paint(FMUTE, 0.6 * a, stroke=5))
+        for (i, tt) in self.pins:
+            u = ramp(t, tt, 0.3)
+            if u <= 0:
+                continue
+            cx = self.slat_x(i)
+            yy = self.y - self.sh / 2 - 10 - 60 * (1 - ease_out_cubic(u))
+            c.drawCircle(cx + 8, yy + 12, 34, paint(SH, 0.3 * a * u, blur=8))
+            c.drawCircle(cx, yy, 34, paint(FIRE_LT, a * u))
+            c.drawCircle(cx, yy, 34, paint(FIRE_DK, a * u, stroke=8))
+            c.drawCircle(cx - 10, yy - 10, 9, paint((255, 255, 255), 0.5 * a * u))
+
+
+class Stanchions(Item):
+    """Queue posts (chrome tops) joined by ropes, seen from above: pts = [(x, y)], posts appear one by one from t_in
+    (stagger), ropes hook on at rope_t (or with the posts). closed=True joins the last post to the first."""
+    z = 41
+
+    def __init__(self, pts, t_in, rope_t=None, stagger=0.05, closed=False, rope=(150, 40, 34), t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.rope_t, self.stagger, self.closed, self.rope = list(pts), rope_t, stagger, closed, rope
+
+    def bounds(self, res):
+        xs, ys = [p[0] for p in self.pts], [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def cues(self):
+        return [("tick", self.t_in, 0.2, {})] if (self.sfx and self.t_in > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t_in:
+            return
+        n = len(self.pts)
+        segs = list(zip(self.pts, self.pts[1:])) + ([(self.pts[-1], self.pts[0])] if self.closed else [])
+        rt = self.rope_t if self.rope_t is not None else self.t_in + self.stagger * n
+        for k, (p, q) in enumerate(segs):
+            u = ease_out_cubic(ramp(t, rt + 0.04 * k, 0.3))
+            if u <= 0:
+                continue
+            ex, ey = p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u
+            c.drawLine(p[0] + 10, p[1] + 16, ex + 10, ey + 16, paint(SH, 0.25 * a, stroke=16, blur=6))
+            c.drawLine(p[0], p[1], ex, ey, paint(self.rope, a, stroke=16))
+            c.drawLine(p[0], p[1] - 4, ex, ey - 4, paint((255, 255, 255), 0.18 * a, stroke=4))
+        for k, (x, y) in enumerate(self.pts):
+            u = ramp(t, self.t_in + self.stagger * k, 0.25)
+            if u <= 0:
+                continue
+            s = 0.6 + 0.4 * ease_out_back(u)
+            c.drawCircle(x + 14, y + 20, 46 * s, paint(SH, 0.35 * a * u, blur=10))
+            c.drawCircle(x, y, 46 * s, paint((60, 62, 66), a * u))
+            c.drawCircle(x, y, 32 * s, _vgrad(0, y - 32, 0, y + 32, [STEEL_LT, STEEL, STEEL_DK], None, a * u))
+            c.drawCircle(x - 9, y - 9, 9 * s, paint((255, 255, 255), 0.6 * a * u))
+
+
+class CalendarRow(Item):
+    """n (fractional) wall calendars in a row on ONE scale (1 calendar = 1 year of something): dashed chalk slots for
+    every calendar from t_in; the calendars drop in left to right from fill_t (stagger s each); the last one is cut to
+    its fraction (a torn edge). (x0, y) = the first calendar's centre; w x h each, pitch apart."""
+    z = 36
+
+    def __init__(self, x0, y, n, t_in, fill_t=None, w=150.0, h=190.0, pitch=190.0, stagger=0.035, slots=True,
+                 bind=INK, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.n, self.fill_t, self.w, self.h, self.p, self.st, self.slots, self.bind = x0, y, n, fill_t, w, h, pitch, stagger, slots, bind
+        self.ncal = int(math.ceil(n - 1e-9))
+
+    def cal_x(self, i):
+        return self.x0 + i * self.p
+
+    def span(self):
+        return (self.x0 - self.w / 2, self.y - self.h / 2, self.cal_x(self.ncal - 1) + self.w / 2, self.y + self.h / 2)
+
+    def end_x(self):
+        """the right edge of the filled row (the fraction included)"""
+        i = self.ncal - 1
+        frac = self.n - i
+        return self.cal_x(i) - self.w / 2 + self.w * frac
+
+    def bounds(self, res):
+        l, t_, r, b = self.span()
+        return skia.Rect.MakeLTRB(l - 200, t_ - 200, r + 200, b + 200)
+
+    def cues(self):
+        return [("tick", self.fill_t, 0.3, {})] if (self.sfx and self.fill_t is not None and self.fill_t > 0.1) else []
+
+    def _cal(self, c, R, a):
+        drop(c, R, 0.28 * a, 16, 9)
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R, paint(CARD_SH, a, stroke=4))
+        bh = R.height() * 0.20
+        c.drawRect(skia.Rect.MakeLTRB(R.left(), R.top(), R.right(), R.top() + bh), paint(self.bind, a))
+        for fx in (0.3, 0.7):
+            c.drawCircle(R.left() + R.width() * fx, R.top(), R.width() * 0.05, paint(STEEL_DK, a, stroke=5))
+        gx0, gy0 = R.left() + R.width() * 0.12, R.top() + bh + R.height() * 0.10
+        cw, ch = R.width() * 0.76 / 5, (R.height() - bh) * 0.70 / 4
+        for r_ in range(4):
+            for q in range(5):
+                c.drawRect(skia.Rect.MakeXYWH(gx0 + q * cw + cw * 0.15, gy0 + r_ * ch + ch * 0.2, cw * 0.7, ch * 0.55), paint((150, 146, 136), 0.55 * a))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        for i in range(self.ncal):
+            cx = self.cal_x(i)
+            frac = min(1.0, self.n - i)
+            R = skia.Rect.MakeXYWH(cx - self.w / 2, self.y - self.h / 2, self.w, self.h)
+            if self.slots:
+                p = paint((250, 250, 246), 0.85 * a, stroke=9); p.setPathEffect(skia.DashPathEffect.Make([26, 18], 0))
+                c.drawRect(skia.Rect.MakeLTRB(R.left(), R.top(), R.left() + R.width() * frac, R.bottom()), p)
+            if self.fill_t is None:
+                continue
+            u = ramp(t, self.fill_t + self.st * i, 0.22)
+            if u <= 0:
+                continue
+            s = 1.18 - 0.18 * ease_out_cubic(u)
+            Rs = skia.Rect.MakeXYWH(cx - self.w * s / 2, self.y - self.h * s / 2 - 30 * (1 - u), self.w * s, self.h * s)
+            if frac < 1:
+                c.save()
+                clip = skia.Path()
+                xr = Rs.left() + Rs.width() * frac
+                clip.moveTo(Rs.left() - 30, Rs.top() - 30); clip.lineTo(xr, Rs.top() - 30)
+                k = 8
+                for j in range(k + 1):                                # a torn edge
+                    clip.lineTo(xr + (14 if j % 2 else -14), Rs.top() + Rs.height() * j / k)
+                clip.lineTo(xr, Rs.bottom() + 30); clip.lineTo(Rs.left() - 30, Rs.bottom() + 30); clip.close()
+                c.clipPath(clip, skia.ClipOp.kIntersect, True)
+            self._cal(c, Rs, a * u)
+            if frac < 1:
+                c.restore()
+
+
+class PourYard(TrayYard):
+    """TrayYard whose shapes POUR in: every shape flies from src (x, y) along an arc into its slot, one after another
+    from pour_t over pour_dur (the trays laid out empty, with ghost outlines, from t_in). Shapes in flight are drawn by
+    .flight (add it too: it rides over the caption mask, so they come up off the belt)."""
+
+    def __init__(self, x0, y0, n, t_in, src, pour_t, pour_dur=1.2, fly=0.45, **k):
+        super().__init__(x0, y0, n, t_in, **k)
+        self.src, self.pour_t, self.pour_dur, self.fly = src, pour_t, pour_dur, fly
+        self.slots = []
+        for i in range(self.ntr):
+            frac = min(1.0, n - i)
+            m = int(round(frac * self.TRAY_COLS * self.TRAY_ROWS))
+            tx, ty = self.tray_xy(i)
+            for j in range(m):
+                r_, q = divmod(j, self.TRAY_COLS)
+                self.slots.append((tx + (q - (self.TRAY_COLS - 1) / 2) * self.tok * 0.62,
+                                   ty + (r_ - (self.TRAY_ROWS - 1) / 2) * self.tok * 1.08))
+        N = len(self.slots)
+        order = sorted(range(N), key=lambda j: (self.slots[j][1], self.slots[j][0]))[::-1]   # bottom rows first
+        self.t_land = [0.0] * N
+        for rank, j in enumerate(order):
+            self.t_land[j] = pour_t + fly + pour_dur * rank / max(1, N - 1)
+        self.t_end = max(self.t_land) if N else pour_t
+        self.lit = [(0, self.ntr - 1, self.t_end - 0.3, 0.0)]           # once every shape has landed: the lit trays
+        self.flight = _PourFlight(self)
+
+    def cues(self):
+        return [("tick", self.pour_t + self.pour_dur * k / 6, 0.18, {}) for k in range(7)] if self.sfx and self.pour_t > 0.1 else []
+
+    def draw(self, c, res, t):
+        if t >= self.t_end + 0.05:
+            return super().draw(c, res, t)                            # all landed: the lit tray images
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        off = self._tray_img(res, False)
+        for i in range(self.ntr):
+            x, y = self.tray_xy(i)
+            R = skia.Rect.MakeXYWH(x - self.tw / 2, y - self.th / 2, self.tw, self.th)
+            c.drawRect(R.makeOffset(self.tok * 0.25, self.tok * 0.35), paint(SH, 0.22 * a, blur=self.tok * 0.4))
+            c.drawRect(R, paint(self.tray_rgb, 0.95 * a))
+            c.drawRect(R, paint(STEEL_DK, 0.9 * a, stroke=max(3.0, self.tok * 0.12)))
+            c.drawRect(R.makeInset(self.tok * 0.12, self.tok * 0.12), paint(STEEL_LT, 0.35 * a, stroke=max(1.5, self.tok * 0.05)))
+            Ri = skia.Rect.MakeXYWH(R.left() - 0.5, R.top() - 0.5, self.tw + 1, self.th + 1)
+            c.drawImageRect(off, Ri, SAMPLING, paint((255, 255, 255), a))
+        for (sx, sy), tl in zip(self.slots, self.t_land):
+            if t >= tl:
+                bump = 1.0 + 0.25 * (1 - ramp(t, tl, 0.15))
+                draw_token(c, sx, sy, self.tok * bump, TOKEN, a)
+
+
+class _PourFlight(Item):
+    """the shapes of a PourYard while they fly (drawn over the caption mask)"""
+    z = 97
+
+    def __init__(self, yard):
+        super().__init__(yard.pour_t, None, None, False)
+        self.y_ = yard
+
+    def visible(self, t):
+        return self.y_.pour_t - 0.01 <= t <= self.y_.t_end + 0.02
+
+    def bounds(self, res):
+        return None
+
+    def draw(self, c, res, t):
+        Y = self.y_
+        sx0, sy0 = Y.src
+        for (tx, ty), tl in zip(Y.slots, Y.t_land):
+            t0 = tl - Y.fly
+            if not (t0 <= t < tl):
+                continue
+            u = (t - t0) / Y.fly
+            e = ease_out_cubic(u)
+            lift = 420.0 * math.sin(math.pi * u)
+            x = sx0 + (tx - sx0) * e
+            y = sy0 + (ty - sy0) * e - lift * (1 - e * 0.3)
+            rot = -90.0 + 140.0 * (1 - u)
+            draw_token(c, x, y, Y.tok * (1.0 + 0.3 * math.sin(math.pi * u)), TOKEN, min(1.0, u * 4), rot=rot)
+
+
+class Barrier(Item):
+    """A boom barrier seen from above: a steel post box at (x, y) and a striped arm (firebrick / white) reaching along
+    +x rot (length L). The arm is UP (foreshortened to a stub) until down_t, then swings DOWN across the lane."""
+    z = 44
+
+    def __init__(self, x, y, L, t_in, down_t=None, rot=90.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.L, self.down_t, self.rot = x, y, L, down_t, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.L - 200, self.y - self.L - 200, 2 * self.L + 400, 2 * self.L + 400)
+
+    def cues(self):
+        return [("stamp", self.down_t + 0.35, 0.35, {})] if (self.sfx and self.down_t is not None and self.down_t > 0.1) else []
+
+    def shakes(self):
+        return [(self.down_t + 0.38, 3, 0.18)] if self.down_t is not None else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.down_t, 0.45)) if self.down_t is not None else 0.0
+        if u >= 0.98:
+            u = 1.0 + 0.03 * math.sin((t - self.down_t - 0.45) * 18) * math.exp(-(t - self.down_t - 0.45) * 6)   # it bounces
+        ln = self.L * (0.10 + 0.90 * u)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        Ar = skia.Rect.MakeLTRB(40, -34, 40 + ln, 34)
+        c.drawRect(Ar.makeOffset(22, 30), paint(SH, 0.30 * a, blur=10))
+        c.drawRect(Ar, paint((246, 244, 238), a))
+        n = max(1, int(ln / 150))
+        for k in range(n):
+            if k % 2 == 0:
+                x0 = 40 + ln * k / n
+                c.drawRect(skia.Rect.MakeLTRB(x0, -34, x0 + ln / n, 34), paint(FIRE, a))
+        c.drawRect(Ar, paint((60, 40, 36), 0.6 * a, stroke=5))
+        c.drawCircle(40 + ln, 0, 30, paint(FIRE_DK, a))
+        P = skia.Rect.MakeXYWH(-90, -90, 180, 180)                    # the post box
+        drop(c, P, 0.35 * a, 30, 14)
+        c.drawRRect(skia.RRect.MakeRectXY(P, 18, 18), _vgrad(0, -90, 0, 90, [STEEL_LT, STEEL, STEEL_DK], None, a))
+        c.drawRRect(skia.RRect.MakeRectXY(P, 18, 18), paint(STEEL_DK, a, stroke=7))
+        c.drawCircle(0, 0, 36, paint(STEEL_DK, a))
+        c.restore()
+
+
+class QueueCars(Item):
+    """A queue of GENERIC small cars (top view, length L) along a line from (x0, y) back to the left (gap apart), nose
+    +x (facing the barrier). They roll up from t_in and stop (stall) at stop_t, bunching nose to tail."""
+    z = 37
+
+    def __init__(self, x0, y, n, t_in, stop_t, L=300.0, gap=360.0, roll=420.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.n, self.stop_t, self.L, self.gap, self.roll = x0, y, n, stop_t, L, gap, roll
+        self.bodies = [_mix((236, 232, 222), (196, 200, 204), _hash(k * 13) * 0.8) for k in range(n)]
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.n * self.gap - self.roll - 400, self.y - 400, self.x0 + 400, self.y + 400)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        for k in range(self.n):
+            u = ease_out_cubic(ramp(t, self.t_in + 0.06 * k, max(0.3, self.stop_t - self.t_in - 0.06 * k)))
+            x = self.x0 - k * self.gap - self.roll * (1 - u)
+            yy = self.y + (12 if k % 2 else -10)
+            draw_car(c, x, yy, self.L, 0.0, self.bodies[k], a)
+
+
+class Crate(Item):
+    """A shipping crate seen from above (pine planks, a stencilled lid): rows [(text, size, font, lit_t, rgb)] painted on
+    the lid, each hidden until its lit_t (None = readable from the start). It can arrive along a path (frm -> (x, y)
+    from t_in over dur), riding over the caption mask (z 97) while it comes up off the belt."""
+    z = 97
+
+    def __init__(self, x, y, w, h, t_in, rows, frm=None, dur=0.85, text_dy=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.rows, self.frm, self.dur = x, y, w, h, list(rows), frm, dur
+        self.text_dy = text_dy
+
+    def bounds(self, res):
+        xs = [self.x] + ([self.frm[0]] if self.frm else [])
+        ys = [self.y] + ([self.frm[1]] if self.frm else [])
+        return skia.Rect.MakeLTRB(min(xs) - self.w, min(ys) - self.h, max(xs) + self.w, max(ys) + self.h)
+
+    def cues(self):
+        out = [("slide", self.t_in, 0.35, {})] if (self.sfx and self.frm is not None and self.t_in > 0.1) else []
+        out += [("pop", r[3], 0.25, {}) for r in self.rows if self.sfx and r[3] is not None and r[3] > 0.1]
+        return out
+
+    def _ys(self):
+        tot = sum(r[1] * 1.3 for r in self.rows)
+        y = self.y + self.text_dy - tot / 2
+        out = []
+        for r in self.rows:
+            y += r[1] * 1.0
+            out.append(y)
+            y += r[1] * 0.3
+        return out
+
+    def texts_for_check(self, res, t=None):
+        if t is not None and t < self.t_in + self.dur:
+            return []
+        return [(r[0], r[1], r[2], (self.x, yb)) for r, yb in zip(self.rows, self._ys())]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in - 0.05, 0.15)
+        if a <= 0:
+            return
+        x, y = _slide(t, self.t_in, self.dur, self.frm, (self.x, self.y))
+        c.save(); c.translate(x - self.x, y - self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.36 * a, 46, 24)
+        _pine(c, R, a, 5)
+        for fx in (0.0, 1.0):                                         # end battens
+            xx = R.left() + (R.width() - 90) * fx
+            c.drawRect(skia.Rect.MakeXYWH(xx, R.top(), 90, R.height()), paint(PINE_DK, 0.55 * a))
+        for (yy, xx) in ((R.top() + 60, R.left() + 45), (R.bottom() - 60, R.left() + 45), (R.top() + 60, R.right() - 45), (R.bottom() - 60, R.right() - 45)):
+            c.drawCircle(xx, yy, 12, paint(STEEL_DK, a))
+        for r, yb in zip(self.rows, self._ys()):
+            txt, size, font, lt, rgb = r
+            v = ramp(t, lt, 0.25) if lt is not None else 1.0        # a row that carries a figure is hidden until its word
+            if v > 0:
+                draw_text(c, res, txt, self.x, yb, size, font, rgb, a * v, 0.05, "center")
+        c.restore()
+
+
+class RubberStamp(Item):
+    """A rubber-stamp impression slammed on at t_in (ch01's _Stamp, generalised): a firebrick box with rows
+    [(text, size)], rotated; a small shake and a "stamp" sound."""
+    z = 98
+
+    def __init__(self, x, y, t_in, rows, w=860.0, h=360.0, rot=-5.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.rows, self.w, self.h, self.rot = x, y, list(rows), w, h, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, 2 * self.w, 2 * self.h)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.6, {})] if self.sfx else []
+
+    def shakes(self):
+        return [(self.t_in + 0.03, 5, 0.25)]
+
+    def _ys(self):
+        tot = sum(s * 1.25 for _, s in self.rows)
+        y = -tot / 2
+        out = []
+        for _, s in self.rows:
+            y += s * 1.0
+            out.append(y)
+            y += s * 0.25
+        return out
+
+    def texts_for_check(self, res, t=None):
+        return [(txt, s, "stencil", (self.x, self.y + yb)) for (txt, s), yb in zip(self.rows, self._ys())]
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.18)
+        a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        s = 1.25 - 0.25 * ease_out_cubic(u)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.scale(s, s)
+        R = skia.Rect.MakeLTRB(-self.w / 2, -self.h / 2, self.w / 2, self.h / 2)
+        c.drawRect(R, paint(FIRE, 0.85 * u * a, stroke=18))
+        c.drawRect(R.makeInset(30, 30), paint(FIRE, 0.6 * u * a, stroke=6))
+        for (txt, sz), yb in zip(self.rows, self._ys()):
+            draw_text(c, res, txt, 0, yb, sz, "stencil", FIRE, 0.9 * u * a, 0.08, "center")
+        c.restore()
+
+
+class QuoteCard(Item):
+    """A typed quote card (a RECREATION of published words): a white card on a clipboard, a header (monob) readable from
+    t_in, the quote typed in Courier Prime and shown as grey rows until lit_t (then typed on, left to right), a source
+    line (condb) and the RECREATION footer. hi = [(line index, t)] lays a pale firebrick band under a line.
+    (x, y) = LEFT-CENTRE (like JobCard). The quote is wrapped to the card's width."""
+    z = 40
+
+    def __init__(self, x, y, w, h, t_in, lit_t, quote, header="", source="", size=76, hi=(), footer="RECREATION",
+                 type_dur=0.5, t_out=None, z=None, sfx=True, quote_marks=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t = x, y, w, h, lit_t
+        self.quote = ("“" + quote + "”") if quote_marks else quote
+        self.header, self.source, self.size, self.hi, self.footer, self.td = header, source, size, list(hi), footer, type_dur
+        self._lines = None
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - self.h / 2 - 300, self.w + 400, self.h + 600)
+
+    def cues(self):
+        out = [("pop", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t is not None and self.lit_t > 0.1) else []
+        out += [("pencil", tt, 0.3, {}) for (_i, tt) in self.hi if self.sfx and tt > 0.1]
+        return out
+
+    def lines(self, res):
+        if self._lines is None:
+            self._lines = wrap_words(res, self.quote, self.size, self.w - 120, "mono", 0.0)
+        return self._lines
+
+    def _layout(self, res):
+        top = self.y - self.h / 2
+        y = top + 60
+        rows = []
+        if self.header:
+            y += 76
+            rows.append(("header", self.header, y))
+            y += 40
+        for s in self.lines(res):
+            y += self.size * 1.32
+            rows.append(("q", s, y))
+        if self.source:
+            y += 30 + 80
+            rows.append(("src", self.source, y))
+        return rows
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        for kind, s, y in self._layout(res):
+            if kind == "q" and t is not None and self.lit_t is not None and t < self.lit_t:
+                continue
+            size, font = {"header": (76, "monob"), "q": (self.size, "mono"), "src": (80, "condb")}[kind]
+            w = kit.text_width(res, s, size, font, 0.02)
+            out.append((s, size, font, (self.x + 60 + w / 2, y)))
+        if self.footer:
+            w = kit.text_width(res, self.footer, 76, "condb", 0.08)
+            out.append((self.footer, 76, "condb", (self.x + self.w - 50 - w / 2, self._footer_y(res))))
+        return out
+
+    def footer_on_header(self, res):
+        """the RECREATION footer sits on the header line (right) when both fit, else at the card's bottom"""
+        if not (self.header and self.footer):
+            return False
+        return (kit.text_width(res, self.header, 76, "monob", 0.02) + kit.text_width(res, self.footer, 76, "condb", 0.08)
+                + 80 < self.w - 110)
+
+    def _footer_y(self, res):
+        if self.footer_on_header(res):
+            return self.y - self.h / 2 + 60 + 76
+        return self.y + self.h / 2 - 40
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x, self.y - self.h / 2, self.w, self.h)
+        Bd = R.makeOutset(34, 34)
+        Bd = skia.Rect.MakeLTRB(Bd.left(), Bd.top() - 40, Bd.right(), Bd.bottom())
+        drop(c, Bd, 0.32 * a, 30, 18)
+        c.drawRRect(skia.RRect.MakeRectXY(Bd, 22, 22), paint(BOARD_HB, a))
+        c.drawRRect(skia.RRect.MakeRectXY(Bd, 22, 22), paint((80, 58, 36), 0.8 * a, stroke=5))
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.1), (80, 70, 50, 0.06)], None, a))
+        cw = min(420.0, R.width() * 0.45)
+        Cl = skia.Rect.MakeXYWH(R.centerX() - cw / 2, Bd.top() - 26, cw, 110)
+        c.drawRRect(skia.RRect.MakeRectXY(Cl.makeOffset(10, 16), 18, 18), paint(SH, 0.3 * a, blur=8))
+        c.drawRRect(skia.RRect.MakeRectXY(Cl, 18, 18), _vgrad(0, Cl.top(), 0, Cl.bottom(), [STEEL_LT, STEEL, STEEL_DK], None, a))
+        c.drawCircle(Cl.centerX(), Cl.top() + 40, 16, paint(STEEL_DK, a))
+        v = ramp(t, self.lit_t, self.td) if self.lit_t is not None else 1.0
+        qi = -1
+        for kind, s, y in self._layout(res):
+            if kind == "header":
+                draw_text(c, res, s, self.x + 60, y, 76, "monob", INK, a, 0.02, "left")
+            elif kind == "src":
+                draw_text(c, res, s, self.x + 60, y, 80, "condb", MUTE, a * (0.35 + 0.65 * min(1.0, v * 2)), 0.02, "left")
+            else:
+                qi += 1
+                w = kit.text_width(res, s, self.size, "mono", 0.0)
+                for (hi_i, hi_t) in self.hi:
+                    if hi_i == qi:
+                        u = ease_out_cubic(ramp(t, hi_t, 0.5))
+                        if u > 0:
+                            c.drawRect(skia.Rect.MakeLTRB(self.x + 40, y - self.size * 0.85, self.x + 40 + (w + 40) * u, y + self.size * 0.25),
+                                       paint(HILITE, 0.9 * a))
+                if v < 1:                                             # grey rows (not yet readable)
+                    c.drawRect(skia.Rect.MakeLTRB(self.x + 60 + w * v, y - self.size * 0.55, self.x + 60 + w, y - self.size * 0.05),
+                               paint((196, 192, 182), a))
+                if v > 0:
+                    n = len(s)
+                    nn = n if v >= 1 else int(n * v)
+                    if nn > 0:
+                        draw_text(c, res, s[:nn], self.x + 60, y, self.size, "mono", INK, a, 0.0, "left")
+        if self.footer:
+            draw_text(c, res, self.footer, self.x + self.w - 50, self._footer_y(res), 76, "condb", FIRE_DK, a, 0.08, "right")
+
+
+class RollCar(CarTop):
+    """CarTop that arrives along a short path (frm -> (x, y) from t_in over dur), e.g. off the belt into its bay (z 97:
+    it rides over the caption mask while it comes up). lit_t brightens it from pale grey (CarTop)."""
+    z = 97
+
+    def __init__(self, x, y, L, t_in, frm=None, dur=0.85, **k):
+        super().__init__(x, y, L, t_in, **k)
+        self.frm, self.dur = frm, dur
+
+    def bounds(self, res):
+        xs = [self.x] + ([self.frm[0]] if self.frm else [])
+        ys = [self.y] + ([self.frm[1]] if self.frm else [])
+        return skia.Rect.MakeLTRB(min(xs) - self.L, min(ys) - self.L, max(xs) + self.L, max(ys) + self.L)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.35, {})] if (self.frm is not None and self.t_in > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in - 0.05, 0.15)
+        if a <= 0:
+            return
+        x, y = _slide(t, self.t_in, self.dur, self.frm, (self.x, self.y))
+        v = ramp(t, self.lit_t, 0.6) if self.lit_t is not None else 1.0
+        draw_car(c, x, y, self.L, self.rot, _mix((188, 184, 176), self.body, v), a)
+        if self.lit_t is not None and 0 < v < 1:                        # a polish sweep across the body
+            W = self.L * 0.47
+            c.save(); c.translate(x, y); c.rotate(self.rot)
+            R = skia.Rect.MakeLTRB(-self.L / 2, -W / 2, self.L / 2, W / 2)
+            c.clipRRect(skia.RRect.MakeRectXY(R, self.L * 0.16, self.L * 0.17), skia.ClipOp.kIntersect, True)
+            sx = -self.L * 0.7 + self.L * 1.4 * v
+            p = skia.Path(); p.moveTo(sx - 60, -W); p.lineTo(sx + 60, -W); p.lineTo(sx - 60, W); p.lineTo(sx - 180, W); p.close()
+            c.drawPath(p, paint((255, 255, 255), 0.55 * a * math.sin(math.pi * v)))
+            c.restore()
+
+
+class ClipYard(TrayYard):
+    """TrayYard drawn only inside a world rect clip = (x0, y0, x1, y1) (e.g. the left half of a tray: 20 of 40 shapes as
+    4 columns x 5 rows)."""
+
+    def __init__(self, x0, y0, n, t_in, clip=None, **k):
+        super().__init__(x0, y0, n, t_in, **k)
+        self.clip = clip
+
+    def draw(self, c, res, t):
+        if self.clip is None:
+            return super().draw(c, res, t)
+        c.save()
+        c.clipRect(skia.Rect.MakeLTRB(*self.clip), skia.ClipOp.kIntersect, True)
+        super().draw(c, res, t)
         c.restore()
