@@ -1,0 +1,24 @@
+L041_home_loan facts: HOME LOAN EMI EXPLAINED: WHY ₹50 LAKH COSTS ₹1.04 CRORE (16:9 long film, 1920x1080; airs Mon 8 Feb
+2027, 23:30 IST). Pillar: financing_traps. Currency INR (lakh / crore). India audience first; global viewers welcome.
+
+THIS FILE = (1) the research file's docstring VERBATIM (every source tag: [RBI-EBLR-2019], [RBI-MPC], [SBI-EBLR-HIST], [ITA-2025]
+...), then (2) THE MODEL BLOCK: pipeline/specs/L041_home_loan_research.py lines 253-843 copied VERBATIM (the rules, REPO, SBI_EBLR,
+SBI_CARD, scale, TAX, the worked example emi() / schedule() / BASE / YEARLY / GRID / STEPS / RISE / SHOCK_* / PP_*, derived values,
+TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS). LATER STAGES NEVER CHANGE
+IT. Then (3) the stage-1 FILM BLOCK: every on-screen string and spoken figure of the film, computed from the MODEL BLOCK and
+asserted (no new research). Later stages add their own blocks at the END (above the "later stages" line) with insert_block41_sN.py,
+and never re-run assemble_facts41.py. `python3 films/L041_home_loan/facts.py` re-runs every assert.
+
+CARE (short form; the full text is the MODEL BLOCK's CARE / LEFT_OUT): NO ADVICE FOR ANY PERSON (habits and questions, never
+"prepay", "choose fixed / floating", "pick a shorter tenure", "pick this regime", "switch banks"; EDUCATION line through the money
+sections). NO LENDER RECOMMENDED (SBI only as the source of dated published rates; no logo, no branch, no "cheapest", no bank table).
+ILLUSTRATION / COMPUTED labels on every loan figure with the assumptions (ASSUME); the 2022-23 case says ASSUME_SHOCK. THE DATE RULE:
+every "today" figure carries its date and source ON SCREEN (SRC_REPO, SRC_SBI, SRC_CREDIT, SRC_TAX); the VOICE never says "today /
+now / currently / this year" about a rate or a tax rule (the RBI decides on Fri 5 Feb 2027, three days before airing; the Budget
+may propose tax changes). RULES WITH THEIR DATES AND LIMITS (EBLR: commercial banks, new floating-rate retail loans from 1 Oct 2019,
+reset at least every three months; reset rules 18 Aug 2023, all loans by 31 Dec 2023; fixed-rate switch at the lender's option
+since 1 Oct 2025; pre-payment: floating-rate loans to individuals, non-business; never "free" without "floating-rate"). QUOTES
+EXACT, attributed and dated ("THE RBI · 10 AUG 2023"); RBI officials not named; a RECREATION card quotes only words in this file.
+TAX as the law now names it (section 22, formerly 24(b); section 123 with Schedule XV, formerly 80C; section 202, the default
+regime); facts only; no rupee tax savings for the example. NO FEAR-MONGERING, NO HYPE (rates also fall: 2025 -1.25 points). NO
+POLITICS (no minister, governor, MPC member or party).

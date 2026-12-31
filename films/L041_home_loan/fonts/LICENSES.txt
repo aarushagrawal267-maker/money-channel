@@ -1,0 +1,19 @@
+L041_home_loan fonts (all from the google/fonts repository, fetched 31 Dec 2026, static files as published there). All SIL
+Open Font License 1.1 (the OFL texts are in the same google/fonts folders: ofl/poppins/OFL.txt, ofl/sarala/OFL.txt,
+ofl/tirodevanagarihindi/OFL.txt). Poppins (Indian Type Foundry) and Sarala and Tiro Devanagari Hindi are Latin + Devanagari
+families.
+fig.ttf:    Poppins Bold, Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf
+            (hero figures inlaid in the terrazzo, plate numerals; caps 0.705 em; has ₹ ≈ × · – ½; NO → ⅓)
+head.ttf:   Poppins SemiBold, same family and licence, .../ofl/poppins/Poppins-SemiBold.ttf (headings, plate titles, the question)
+cond.ttf:   Sarala Regular, Copyright 2015 Andres Torresi, https://raw.githubusercontent.com/google/fonts/main/ofl/sarala/Sarala-Regular.ttf
+            (notes; caps 0.709 em; has ₹ ≈ × · – → ½)
+condb.ttf:  Sarala Bold, same family and licence, .../ofl/sarala/Sarala-Bold.ttf (labels, slips)
+label.ttf:  Sarala Bold (as condb)
+labelm.ttf: Sarala Regular (as cond)
+serif.ttf:  Tiro Devanagari Hindi Regular, Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/tirodevanagarihindi/TiroDevanagariHindi-Regular.ttf
+            (typed RECREATION cards; caps 0.70 em; has ₹ × · – ½; NO ≈ →)
+serifb.ttf: Tiro Devanagari Hindi Regular (as serif; the family has no bold)
+hand.ttf:   Homemade Apple, Apache License 2.0, https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf
+            (copied from films/L040_amul/fonts; not used by this film's items)

@@ -1,0 +1,788 @@
+{
+ "title": "Home Loan EMI Explained: Why ₹50 Lakh Costs ₹1.04 Crore",
+ "takes": [
+  {
+   "take": "T1_hook_emi",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹50 lakh, borrowed for a home.",
+     "spoken": "Fifty lakh rupees, borrowed for a home.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "₹1.04 crore, paid back.",
+     "spoken": "One point zero four crore rupees, paid back.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 3,
+     "text": "It's one illustration: 20 years at 8.5%, with the rate never changing.",
+     "spoken": "This is one illustration: twenty years at eight point five percent, with the rate never changing.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "That's 240 monthly instalments of ₹43,391.",
+     "spoken": "That is two hundred and forty monthly instalments of forty-three thousand, three hundred and ninety-one rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "So where does the other ₹54 lakh go?",
+     "spoken": "So where does the other fifty-four lakh go?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "Into interest: more than the loan itself.",
+     "spoken": "Into interest: more than the loan itself.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 7,
+     "text": "Ten years in, the instalments paid add up to ₹52 lakh.",
+     "spoken": "Ten years in, the instalments paid add up to fifty-two lakh rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 8,
+     "text": "More than the whole loan. And ₹35 lakh is still owed.",
+     "spoken": "More than the whole loan. And thirty-five lakh rupees is still owed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 9,
+     "text": "Why do ten years of payments clear less than a third of the loan?",
+     "spoken": "Why do ten years of payments clear less than a third of the loan?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "When rates rose in 2022, how could a 20-year loan stretch towards 50 years?",
+     "spoken": "When rates rose in twenty twenty-two, how could a twenty-year loan stretch towards fifty years?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "And when rates rise, which one choice can cost more than three times as much?",
+     "spoken": "And when rates rise, which one choice can cost more than three times as much?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.9
+    },
+    {
+     "id": 12,
+     "text": "First: what is inside a single EMI?",
+     "spoken": "First: what is inside a single E M I?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 13,
+     "text": "Each month, the bank first charges interest on whatever is still owed.",
+     "spoken": "Each month, the bank first charges interest on whatever is still owed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "8.5% a year means one-twelfth of that, each month.",
+     "spoken": "Eight point five percent a year means one-twelfth of that, each month.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 15,
+     "text": "Whatever is left of the EMI pays down the loan.",
+     "spoken": "Whatever is left of the E M I pays down the loan.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 16,
+     "text": "In month one, all ₹50 lakh is still owed.",
+     "spoken": "In month one, all fifty lakh is still owed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 17,
+     "text": "So ₹35,417 of that first EMI is interest.",
+     "spoken": "So thirty-five thousand, four hundred and seventeen rupees of that first E M I is interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 18,
+     "text": "Just ₹7,974 pays down the loan. The first EMI is about 82% interest.",
+     "spoken": "Just seven thousand, nine hundred and seventy-four rupees pays down the loan. The first E M I is about eighty-two percent interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 19,
+     "text": "The balance dips a little, so next month's interest is a little less.",
+     "spoken": "The balance dips a little, so next month's interest is a little less.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 20,
+     "text": "Over the first year, ₹4.21 lakh goes to interest, and only about ₹1 lakh to the loan.",
+     "spoken": "Over the first year, four point two one lakh rupees goes to interest, and only about one lakh to the loan.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 21,
+     "text": "Each of the first twelve EMIs is more than 80% interest.",
+     "spoken": "Each of the first twelve instalments is more than eighty percent interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 22,
+     "text": "Year after year, the interest part shrinks and the principal part grows.",
+     "spoken": "Year after year, the interest part shrinks, and the principal part grows.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 23,
+     "text": "But only at EMI 143, in year 12, does the principal finally win.",
+     "spoken": "But only at E M I one hundred and forty-three, in year twelve, does the principal finally win.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 24,
+     "text": "Half the loan is repaid only at EMI 166, in year 14.",
+     "spoken": "Half the loan is repaid only at E M I one hundred and sixty-six, in year fourteen.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 25,
+     "text": "That's why ten years of payments clear less than a third of it.",
+     "spoken": "That is why ten years of payments clear less than a third of it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 26,
+     "text": "So why not take 30 years, and a smaller EMI?",
+     "spoken": "So why not take thirty years, and a smaller E M I?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T2_tenure",
+   "lines": [
+    {
+     "id": 27,
+     "text": "Same ₹50 lakh, same 8.5%, over 20, 25 or 30 years.",
+     "spoken": "Same fifty lakh, same eight point five percent, over twenty, twenty-five or thirty years.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 28,
+     "text": "The EMI falls: ₹43,391, then ₹40,261, then ₹38,446.",
+     "spoken": "The E M I falls: forty-three thousand, three hundred and ninety-one; forty thousand, two hundred and sixty-one; then thirty-eight thousand, four hundred and forty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 29,
+     "text": "But the interest climbs: ₹54.1 lakh, ₹70.8 lakh, then ₹88.4 lakh.",
+     "spoken": "But the interest climbs: fifty-four point one lakh, seventy point eight lakh, then eighty-eight point four lakh rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 30,
+     "text": "Thirty years saves ₹4,945 a month, and costs ₹34.3 lakh more in interest.",
+     "spoken": "Thirty years saves four thousand, nine hundred and forty-five rupees a month, and costs thirty-four point three lakh more in interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 31,
+     "text": "The rate matters too. At 8%, the 20-year EMI is ₹41,822.",
+     "spoken": "The rate matters too. At eight percent, the twenty-year E M I is forty-one thousand, eight hundred and twenty-two rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 32,
+     "text": "At 9%, it is ₹44,986.",
+     "spoken": "At nine percent, it is forty-four thousand, nine hundred and eighty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "Even at 8%, twenty years costs just over ₹1 crore in all.",
+     "spoken": "Even at eight percent, twenty years costs just over one crore rupees in all.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 34,
+     "text": "The RBI also caps a bank's home loan at a share of the home's value.",
+     "spoken": "The R B I also caps a bank's home loan at a share of the home's value.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 35,
+     "text": "For loans above ₹30 lakh, up to ₹75 lakh, the cap is 80%.",
+     "spoken": "For loans above thirty lakh, up to seventy-five lakh rupees, the cap is eighty percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 36,
+     "text": "So a ₹50 lakh loan needs a home of at least ₹62.5 lakh.",
+     "spoken": "So a fifty lakh loan needs a home of at least sixty-two point five lakh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 37,
+     "text": "At least ₹12.5 lakh of the buyer's own money, with stamp duty and registration on top.",
+     "spoken": "At least twelve point five lakh of the buyer's own money, with stamp duty and registration on top.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 38,
+     "text": "And on a floating-rate loan, the rate doesn't stay put. So who moves it?",
+     "spoken": "And on a floating-rate loan, the rate does not stay put. So who moves it?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T3_rate",
+   "lines": [
+    {
+     "id": 39,
+     "text": "It starts at the Reserve Bank of India, with its policy repo rate.",
+     "spoken": "It starts at the Reserve Bank of India, with its policy repo rate.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 40,
+     "text": "Since 1 October 2019, banks must link new floating-rate home loans to an external benchmark.",
+     "spoken": "Since the first of October, twenty nineteen, banks must link new floating-rate home loans to an external benchmark.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 41,
+     "text": "The repo rate itself is one of the benchmarks allowed.",
+     "spoken": "The repo rate itself is one of the benchmarks allowed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 42,
+     "text": "The bank adds its own spread on top, set when the loan is sanctioned.",
+     "spoken": "The bank adds its own spread on top, set when the loan is sanctioned.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 43,
+     "text": "And the rate must be reset at least once in three months.",
+     "spoken": "And the rate must be reset at least once in three months.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 44,
+     "text": "From May 2022 to February 2023, the repo rose from 4% to 6.5%.",
+     "spoken": "From May twenty twenty-two to February twenty twenty-three, the repo rose from four percent to six point five percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 45,
+     "text": "That's 2.5 points in nine months.",
+     "spoken": "That is two point five points in nine months.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 46,
+     "text": "SBI's EBLR, the benchmark for its home loans, rose by the same 2.5 points.",
+     "spoken": "S B I's E B L R, the benchmark for its home loans, rose by the same two point five points.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 47,
+     "text": "What does one step do to our loan?",
+     "spoken": "What does one step do to our loan?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 48,
+     "text": "25 basis points more: about ₹800 a month, or about a year longer.",
+     "spoken": "Twenty-five basis points more: about eight hundred rupees a month, or about a year longer.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 49,
+     "text": "50 basis points: about ₹1,600 more, or over two years longer.",
+     "spoken": "Fifty basis points: about one thousand, six hundred rupees more, or over two years longer.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 50,
+     "text": "Rates fall too. 50 basis points down: ₹1,569 less a month, or 20 months sooner.",
+     "spoken": "Rates fall too. Fifty basis points down: one thousand, five hundred and sixty-nine rupees less a month, or twenty months sooner.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 51,
+     "text": "A bigger EMI, or a longer loan. When the rate rises, who decides which?",
+     "spoken": "A bigger E M I, or a longer loan. When the rate rises, who decides which?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T4_creep",
+   "lines": [
+    {
+     "id": 52,
+     "text": "Another illustration: ₹50 lakh over 20 years at 6.75%, an EMI of ₹38,018.",
+     "spoken": "Another illustration: fifty lakh over twenty years at six point seven five percent, an E M I of thirty-eight thousand and eighteen rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 53,
+     "text": "After a year, the rate jumps by that same 2.5 points, to 9.25%.",
+     "spoken": "After a year, the rate jumps by that same two point five points, to nine point two five percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 54,
+     "text": "Then ₹37,598 of the next EMI is interest.",
+     "spoken": "Then thirty-seven thousand, five hundred and ninety-eight rupees of the next E M I is interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 55,
+     "text": "Keep the EMI unchanged, and the loan runs 599 months: about 50 years.",
+     "spoken": "Keep the E M I unchanged, and the loan runs five hundred and ninety-nine months: about fifty years.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 56,
+     "text": "Interest: about ₹1.78 crore, instead of ₹41.2 lakh.",
+     "spoken": "Interest: about one point seven eight crore rupees, instead of forty-one point two lakh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 57,
+     "text": "Above 9.35%, that EMI would not even cover the interest.",
+     "spoken": "Above nine point three five percent, that E M I would not even cover the interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 58,
+     "text": "It's arithmetic only: lenders cap tenures by their own policy.",
+     "spoken": "It is arithmetic only: lenders cap tenures by their own policy.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 59,
+     "text": "But in August 2023, the RBI said its reviews had revealed several instances of unreasonable elongation of tenor.",
+     "spoken": "But in August twenty twenty-three, the R B I said its reviews had revealed several instances of unreasonable elongation of tenor.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 60,
+     "text": "Without proper consent and communication to the borrowers.",
+     "spoken": "Without proper consent and communication to the borrowers.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 61,
+     "text": "Its rules, for all loans by the end of 2023: tell borrowers at sanction, and at every increase.",
+     "spoken": "Its rules, for all loans by the end of twenty twenty-three: tell borrowers at sanction, and at every increase.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "Borrowers choose a higher EMI, a longer tenure, or a mix, and may prepay at any time.",
+     "spoken": "Borrowers choose a higher E M I, a longer tenure, or a mix, and may prepay at any time.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 63,
+     "text": "No negative amortisation. A quarterly statement with the EMIs left.",
+     "spoken": "No negative amortisation. A quarterly statement with the instalments left.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 64,
+     "text": "A switch to a fixed rate? Since October 2025, only where the lender offers it.",
+     "spoken": "A switch to a fixed rate? Since October twenty twenty-five, only where the lender offers it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 65,
+     "text": "So can the race run the other way?",
+     "spoken": "So can the race run the other way?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T5_prepay",
+   "lines": [
+    {
+     "id": 66,
+     "text": "For years, RBI rules have barred banks from charging for prepaying a floating-rate home loan.",
+     "spoken": "For years, R B I rules have barred banks from charging for prepaying a floating-rate home loan.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 67,
+     "text": "That later covered every floating-rate loan to individuals, other than for business.",
+     "spoken": "That later covered every floating-rate loan to individuals, other than for business.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 68,
+     "text": "Newer Directions put banks, co-operative banks, NBFCs and housing finance companies under one rule, for new loans.",
+     "spoken": "Newer Directions put banks, co-operative banks, N B F Cs and housing finance companies under one rule, for new loans.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 69,
+     "text": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
+     "spoken": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 70,
+     "text": "One illustration: ₹5 lakh paid in after the 60th EMI, when ₹44.06 lakh is still owed.",
+     "spoken": "One illustration: five lakh rupees paid in after the sixtieth E M I, when forty-four point zero six lakh is still owed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "Keep the EMI, and the loan ends 36 instalments early: three years sooner.",
+     "spoken": "Keep the E M I, and the loan ends thirty-six instalments early: three years sooner.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 72,
+     "text": "That's about ₹10.7 lakh less interest.",
+     "spoken": "That is about ten point seven lakh less interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 73,
+     "text": "Or keep the end date: the EMI drops by ₹4,924, and about ₹3.9 lakh is saved.",
+     "spoken": "Or keep the end date: the E M I drops by four thousand, nine hundred and twenty-four rupees, and about three point nine lakh is saved.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "Spare money has other jobs too: an emergency fund, a costlier debt.",
+     "spoken": "Spare money has other jobs too: an emergency fund, a costlier debt.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 75,
+     "text": "Paying early is one choice. Another comes every time the rate moves.",
+     "spoken": "Paying early is one choice. Another comes every time the rate moves.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T6_rise_tax_finale",
+   "lines": [
+    {
+     "id": 76,
+     "text": "Rates fell in 2025: four cuts, 1.25 points in all.",
+     "spoken": "Rates fell in twenty twenty-five: four cuts, one point two five points in all.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 77,
+     "text": "Then two rises in 2026 took the repo to 6%, as of December 2026.",
+     "spoken": "Then two rises in twenty twenty-six took the repo to six percent, as of December twenty twenty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 78,
+     "text": "Put those 75 basis points on our ₹50 lakh loan, from the thirteenth EMI.",
+     "spoken": "Put those seventy-five basis points on our fifty lakh loan, from the thirteenth E M I.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 79,
+     "text": "Keep the EMI: 39 more instalments, and ₹16.6 lakh more interest.",
+     "spoken": "Keep the E M I: thirty-nine more instalments, and sixteen point six lakh more interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 80,
+     "text": "Raise it by ₹2,321 instead: the same end date, and ₹5.3 lakh more.",
+     "spoken": "Raise it by two thousand, three hundred and twenty-one rupees instead: the same end date, and five point three lakh more.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 81,
+     "text": "The same rise in rates. More than three times the cost.",
+     "spoken": "The same rise in rates. More than three times the cost.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 82,
+     "text": "And tax? Under the new Income-tax Act, in force from April 2026, for the tax year 2026-27:",
+     "spoken": "And tax? Under the new Income-tax Act, in force from April twenty twenty-six, for the tax year twenty twenty-six to twenty-seven:",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 83,
+     "text": "Section 22, formerly 24(b), allows up to ₹2 lakh a year of interest on a self-occupied home.",
+     "spoken": "Section twenty-two, formerly twenty-four B, allows up to two lakh rupees a year of interest on a self-occupied home.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 84,
+     "text": "Our loan's first-year interest is ₹4.21 lakh: about twice that cap.",
+     "spoken": "Our loan's first-year interest is four point two one lakh: about twice that cap.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 85,
+     "text": "Principal repaid can count inside section 123's shared ₹1.5 lakh, formerly section 80C.",
+     "spoken": "Principal repaid can count inside section one twenty-three's shared one point five lakh, formerly section eighty C.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "Both are old-regime only. The default regime, section 202, allows neither for a self-occupied home.",
+     "spoken": "Both are old-regime only. The default regime, section two hundred and two, allows neither for a self-occupied home.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 87,
+     "text": "For scale: bank home loans stood at ₹34.92 lakh crore on 30 September 2026, about 15% of all bank credit.",
+     "spoken": "For scale: bank home loans stood at thirty-four point nine two lakh crore rupees on the thirtieth of September, twenty twenty-six, about fifteen percent of all bank credit.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 88,
+     "text": "A few habits, not advice. Read the Key Facts Statement: it prints the total interest.",
+     "spoken": "A few habits, not advice. Read the Key Facts Statement: it prints the total interest.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 89,
+     "text": "Know your loan's benchmark, its spread, and its reset dates.",
+     "spoken": "Know your loan's benchmark, its spread, and its reset dates.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 90,
+     "text": "When a rate changes, ask in writing: did the EMI move, or the tenure? And what does each cost?",
+     "spoken": "When a rate changes, ask in writing: did the E M I move, or the tenure? And what does each cost?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 91,
+     "text": "Check each quarterly statement for the EMIs left.",
+     "spoken": "Check each quarterly statement for the instalments left.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 92,
+     "text": "Before paying early, ask how it will be applied: a smaller EMI, or a shorter loan.",
+     "spoken": "Before paying early, ask how it will be applied: a smaller E M I, or a shorter loan.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 3.0
+    },
+    {
+     "id": 93,
+     "text": "₹50 lakh borrowed. ₹1.04 crore paid back.",
+     "spoken": "Fifty lakh borrowed. One point zero four crore paid back.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 94,
+     "text": "Between the two: the rate, the tenure, and every rupee paid early.",
+     "spoken": "Between the two: the rate, the tenure, and every rupee paid early.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ],
+ "fact_notes": []
+}

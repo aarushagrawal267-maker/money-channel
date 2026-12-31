@@ -1,0 +1,660 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Fifty lakh rupees, borrowed for a home.",
+  " 50 lakh rupees, borrowed for a home."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "One point zero four crore rupees, paid back.",
+  " 1.04 crore rupees paid back."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "This is one illustration: twenty years at eight point five percent, with the rate never changing.",
+  " This is one illustration, 20 years at 8.5%, with the rate never changing."
+ ],
+ [
+  4,
+  0.83,
+  true,
+  "That is two hundred and forty monthly instalments of forty-three thousand, three hundred and ninety-one rupees.",
+  " that is 240 monthly installments of 43,391 rupees."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "So where does the other fifty-four lakh go?",
+  " So where does the other 54 lakh go?"
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "Into interest: more than the loan itself.",
+  " into interest more than the loan itself."
+ ],
+ [
+  7,
+  0.9,
+  true,
+  "Ten years in, the instalments paid add up to fifty-two lakh rupees.",
+  " Ten years in, the installments paid add up to 52 lakh rupees."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "More than the whole loan. And thirty-five lakh rupees is still owed.",
+  " more than the whole loan, and 35 lakh rupees is still owed."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "Why do ten years of payments clear less than a third of the loan?",
+  " Why do 10 years of payments clear less than a third of the loan?"
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "When rates rose in twenty twenty-two, how could a twenty-year loan stretch towards fifty years?",
+  " When rates rose in 2022, how could a 20-year loan stretch towards 50 years?"
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "And when rates rise, which one choice can cost more than three times as much?",
+  " And when rates rise, which one choice can cost more than three times as much?"
+ ],
+ [
+  12,
+  1.0,
+  true,
+  "First: what is inside a single E M I?",
+  " First, what is inside a single EMI?"
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "Each month, the bank first charges interest on whatever is still owed.",
+  " Each month, the bank first charges interest on whatever is still owed."
+ ],
+ [
+  14,
+  0.92,
+  true,
+  "Eight point five percent a year means one-twelfth of that, each month.",
+  " 8.5% a year means 1-12th of that each month."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "Whatever is left of the E M I pays down the loan.",
+  " Whatever is left of the EMI pays down the loan."
+ ],
+ [
+  16,
+  1.0,
+  true,
+  "In month one, all fifty lakh is still owed.",
+  " In month one, all 50 lakh is still owed."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "So thirty-five thousand, four hundred and seventeen rupees of that first E M I is interest.",
+  " So, 35,417 rupees of that first EMI is interest."
+ ],
+ [
+  18,
+  1.0,
+  true,
+  "Just seven thousand, nine hundred and seventy-four rupees pays down the loan. The first E M I is about eighty-two percent interest.",
+  " just 7,974 rupees pays down the loan. The first EMI is about 82% interest."
+ ],
+ [
+  19,
+  1.0,
+  true,
+  "The balance dips a little, so next month's interest is a little less.",
+  " The balance dips a little, so next month's interest is a little less."
+ ],
+ [
+  20,
+  0.93,
+  true,
+  "Over the first year, four point two one lakh rupees goes to interest, and only about one lakh to the loan.",
+  " Over the first year, 4.21 lakh rubies goes to interest and only about 1 lakh to the loan."
+ ],
+ [
+  21,
+  0.89,
+  true,
+  "Each of the first twelve instalments is more than eighty percent interest.",
+  " Each of the first 12 installments is more than 80% interest."
+ ],
+ [
+  22,
+  1.0,
+  true,
+  "Year after year, the interest part shrinks, and the principal part grows.",
+  " Year after year, the interest part shrinks, and the principal part grows."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "But only at E M I one hundred and forty-three, in year twelve, does the principal finally win.",
+  " But only at EMI 143 in year 12 does the principal finally win."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "Half the loan is repaid only at E M I one hundred and sixty-six, in year fourteen.",
+  " Half the loan is repaid only at EMI 166 in year 14."
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "That is why ten years of payments clear less than a third of it.",
+  " That is why 10 years of payments clear less than a third of it."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "So why not take thirty years, and a smaller E M I?",
+  " So, why not take 30 years and a smaller EMI?"
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "Same fifty lakh, same eight point five percent, over twenty, twenty-five or thirty years.",
+  " same 50 lakh, same 8.5%, over 20, 25, or 30 years."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "The E M I falls: forty-three thousand, three hundred and ninety-one; forty thousand, two hundred and sixty-one; then thirty-eight thousand, four hundred and forty-six.",
+  " The EMI falls 43,391, 40,261, then 38,446."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "But the interest climbs: fifty-four point one lakh, seventy point eight lakh, then eighty-eight point four lakh rupees.",
+  " But the interest climbs 54.1 lakh, 70.8 lakh, then 88.4 lakh rupees."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "Thirty years saves four thousand, nine hundred and forty-five rupees a month, and costs thirty-four point three lakh more in interest.",
+  " 30 years saves 4,945 rupees a month and costs 34.3 lakh more in interest."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "The rate matters too. At eight percent, the twenty-year E M I is forty-one thousand, eight hundred and twenty-two rupees.",
+  " The rate matters too. At 8%, the 20-year EMI is 41,822 rupees."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "At nine percent, it is forty-four thousand, nine hundred and eighty-six.",
+  " At 9%, it is 44,986."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "Even at eight percent, twenty years costs just over one crore rupees in all.",
+  " even at 8%, 20 years costs just over 1 crore rupees in all."
+ ],
+ [
+  34,
+  1.0,
+  true,
+  "The R B I also caps a bank's home loan at a share of the home's value.",
+  " The RBI also caps a bank's home loan at a share of the home's value."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "For loans above thirty lakh, up to seventy-five lakh rupees, the cap is eighty percent.",
+  " For loans above 30 lakh up to 75 lakh rupees, the cap is 80%."
+ ],
+ [
+  36,
+  0.89,
+  true,
+  "So a fifty lakh loan needs a home of at least sixty-two point five lakh.",
+  " So a 50-lack loan needs a home of at least 62.5 lakh."
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "At least twelve point five lakh of the buyer's own money, with stamp duty and registration on top.",
+  " at least 12.5 lakh of the buyer's own money, with stamp duty and registration on top."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "And on a floating-rate loan, the rate does not stay put. So who moves it?",
+  " And, on a floating rate loan, the rate does not stay put.  So who moves it?"
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "It starts at the Reserve Bank of India, with its policy repo rate.",
+  " It starts at the Reserve Bank of India with its policy repo rate."
+ ],
+ [
+  40,
+  0.9,
+  true,
+  "Since the first of October, twenty nineteen, banks must link new floating-rate home loans to an external benchmark.",
+  " Since 1 October 2019, banks must link new floating rate home loans to an external benchmark."
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "The repo rate itself is one of the benchmarks allowed.",
+  " The repo rate itself is one of the benchmarks allowed."
+ ],
+ [
+  42,
+  0.93,
+  true,
+  "The bank adds its own spread on top, set when the loan is sanctioned.",
+  " the bank has its own spread on top, set when the loan is sanctioned."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "And the rate must be reset at least once in three months.",
+  " and the rate must be reset at least once in three months."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "From May twenty twenty-two to February twenty twenty-three, the repo rose from four percent to six point five percent.",
+  " From May 2022 to February 2023, the repo rose from 4% to 6.5%."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "That is two point five points in nine months.",
+  " That is 2.5 points in 9 months."
+ ],
+ [
+  46,
+  0.93,
+  true,
+  "S B I's E B L R, the benchmark for its home loans, rose by the same two point five points.",
+  " SBI's EBOR, the benchmark for its home loans, rose by the same 2.5 points."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "What does one step do to our loan?",
+  " What does one step do to our loan?"
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "Twenty-five basis points more: about eight hundred rupees a month, or about a year longer.",
+  " 25 basis points more, about 800 rupees a month, or about a year longer."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "Fifty basis points: about one thousand, six hundred rupees more, or over two years longer.",
+  " 50 basis points, about 1,000, 600 rupees more, or over two years longer."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "Rates fall too. Fifty basis points down: one thousand, five hundred and sixty-nine rupees less a month, or twenty months sooner.",
+  " Rates fall too. 50 basis points down, 1,569 rupees less a month, or 20 months sooner."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "A bigger E M I, or a longer loan. When the rate rises, who decides which?",
+  " a bigger EMI or a longer loan. When the rate rises, who decides which?"
+ ],
+ [
+  52,
+  0.95,
+  true,
+  "Another illustration: fifty lakh over twenty years at six point seven five percent, an E M I of thirty-eight thousand and eighteen rupees.",
+  " Another illustration, 50 lakh over 20 years at 6.75%,  and EMI of 38,018 rupees."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "After a year, the rate jumps by that same two point five points, to nine point two five percent.",
+  " After a year, the rate jumps by that same 2.5 points to 9.25%."
+ ],
+ [
+  54,
+  1.0,
+  true,
+  "Then thirty-seven thousand, five hundred and ninety-eight rupees of the next E M I is interest.",
+  " Then 37,598 rupees of the next EMI is interest."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "Keep the E M I unchanged, and the loan runs five hundred and ninety-nine months: about fifty years.",
+  " Keep the EMI unchanged, and the loan runs 599 months, about 50 years."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "Interest: about one point seven eight crore rupees, instead of forty-one point two lakh.",
+  " interest, about 1.78 crore rupees instead of 41.2 lakh."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "Above nine point three five percent, that E M I would not even cover the interest.",
+  " above 9.35%, that EMI would not even cover the interest."
+ ],
+ [
+  58,
+  1.0,
+  true,
+  "It is arithmetic only: lenders cap tenures by their own policy.",
+  " It is arithmetic only. Lenders cap tenures by their own policy."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "But in August twenty twenty-three, the R B I said its reviews had revealed several instances of unreasonable elongation of tenor.",
+  "But in August 2023, the RBI said its reviews had revealed several instances of unreasonable  elongation of tenor."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "Without proper consent and communication to the borrowers.",
+  " without proper consent and communication to the borrowers."
+ ],
+ [
+  61,
+  1.0,
+  true,
+  "Its rules, for all loans by the end of twenty twenty-three: tell borrowers at sanction, and at every increase.",
+  " its rules for all loans by the end of 2023, tell borrowers at sanction and at every increase."
+ ],
+ [
+  62,
+  0.92,
+  true,
+  "Borrowers choose a higher E M I, a longer tenure, or a mix, and may prepay at any time.",
+  " Barwars choose a higher EMI, a longer tenure, or a mix, and may prepay at any time."
+ ],
+ [
+  63,
+  0.78,
+  true,
+  "No negative amortisation. A quarterly statement with the instalments left.",
+  " No negative amortization. A quarterly statement with the installments left."
+ ],
+ [
+  64,
+  1.0,
+  true,
+  "A switch to a fixed rate? Since October twenty twenty-five, only where the lender offers it.",
+  " a switch to a fixed rate, since October 2025 only where the lender offers it."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "So can the race run the other way?",
+  " So can the race run the other way?"
+ ],
+ [
+  66,
+  1.0,
+  true,
+  "For years, R B I rules have barred banks from charging for prepaying a floating-rate home loan.",
+  " For years, RBI rules have barred banks from charging for prepaying a floating rate home  loan."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "That later covered every floating-rate loan to individuals, other than for business.",
+  " that later covered every floating rate loan to individuals other than for business."
+ ],
+ [
+  68,
+  0.9,
+  true,
+  "Newer Directions put banks, co-operative banks, N B F Cs and housing finance companies under one rule, for new loans.",
+  " Newer directions put banks, cooperative banks, NBFCs, and housing finance companies under  one rule for new loans."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
+  " Any source of money, no lock-in.  Fixed rate loans follow the lender's own policy."
+ ],
+ [
+  70,
+  0.96,
+  true,
+  "One illustration: five lakh rupees paid in after the sixtieth E M I, when forty-four point zero six lakh is still owed.",
+  " One illustration, 5 Lakh Rupees paid in after the 60th EMI when 44.06 Lakh is still owed."
+ ],
+ [
+  71,
+  0.9,
+  true,
+  "Keep the E M I, and the loan ends thirty-six instalments early: three years sooner.",
+  " Keep the EMI and the loan ends 36 installments early, three years sooner."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "That is about ten point seven lakh less interest.",
+  " That is about 10.7 lakh less interest."
+ ],
+ [
+  73,
+  1.0,
+  true,
+  "Or keep the end date: the E M I drops by four thousand, nine hundred and twenty-four rupees, and about three point nine lakh is saved.",
+  " or keep the end date, the EMI drops by 4,924 rupees,  and about 3.9 lakh is saved."
+ ],
+ [
+  74,
+  0.91,
+  true,
+  "Spare money has other jobs too: an emergency fund, a costlier debt.",
+  " Spear money has other jobs too. An emergency fund. A costlier debt."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "Paying early is one choice. Another comes every time the rate moves.",
+  " Paying early is one choice. Another comes every time the rate moves."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "Rates fell in twenty twenty-five: four cuts, one point two five points in all.",
+  " Rates fell in 2025, 4 cuts, 1.25 points in all."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "Then two rises in twenty twenty-six took the repo to six percent, as of December twenty twenty-six.",
+  " Then two rises in 2026 took the repo to 6% as of December 2026."
+ ],
+ [
+  78,
+  0.87,
+  true,
+  "Put those seventy-five basis points on our fifty lakh loan, from the thirteenth E M I.",
+  " Put those 75 basis points on our 50-lack loan from the 13th EMI."
+ ],
+ [
+  79,
+  0.88,
+  true,
+  "Keep the E M I: thirty-nine more instalments, and sixteen point six lakh more interest.",
+  " Keep the EMI, 39 more installments, and 16.6 lakh more interest."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "Raise it by two thousand, three hundred and twenty-one rupees instead: the same end date, and five point three lakh more.",
+  " Raise it by 2,321 Rupees instead, the same end date, and 5.3 Lakh more."
+ ],
+ [
+  81,
+  1.0,
+  true,
+  "The same rise in rates. More than three times the cost.",
+  " the same rise in rates, more than three times the cost."
+ ],
+ [
+  82,
+  0.97,
+  true,
+  "And tax? Under the new Income-tax Act, in force from April twenty twenty-six, for the tax year twenty twenty-six to twenty-seven:",
+  " and tax. Under the New Income Tax Act in force from April 2026 for the tax year 2026-27,"
+ ],
+ [
+  83,
+  0.97,
+  true,
+  "Section twenty-two, formerly twenty-four B, allows up to two lakh rupees a year of interest on a self-occupied home.",
+  " Section 22, formerly 24B, allows up to 2 lakh rupees a year of interest on a self-occupied  home."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "Our loan's first-year interest is four point two one lakh: about twice that cap.",
+  "Our loan's first-year interest is 4.21 lakh, about twice that cap."
+ ],
+ [
+  85,
+  0.92,
+  true,
+  "Principal repaid can count inside section one twenty-three's shared one point five lakh, formerly section eighty C.",
+  "Principal repaid can count inside Section 123's shared 1.5 lakh, formerly Section  ADC."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "Both are old-regime only. The default regime, section two hundred and two, allows neither for a self-occupied home.",
+  " Both are old regime only. The default regime, Section 202, allows neither for a self-occupied  home."
+ ],
+ [
+  87,
+  0.92,
+  true,
+  "For scale: bank home loans stood at thirty-four point nine two lakh crore rupees on the thirtieth of September, twenty twenty-six, about fifteen percent of all bank credit.",
+  " For scale, bank home loans stood at 34.92 Lakh crore rupees on 30 September 2026, about  15% of all bank credit."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "A few habits, not advice. Read the Key Facts Statement: it prints the total interest.",
+  " A few habits, not advice.  Read the key facts statement, it prints the total interest."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "Know your loan's benchmark, its spread, and its reset dates.",
+  " Know your loan's benchmark, its spread, and its reset dates."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "When a rate changes, ask in writing: did the E M I move, or the tenure? And what does each cost?",
+  " When a rate changes, ask in writing, did the EMI move or the tenure, and what does each cost?"
+ ],
+ [
+  91,
+  0.88,
+  true,
+  "Check each quarterly statement for the instalments left.",
+  " Check each quarterly statement for the installments left."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "Before paying early, ask how it will be applied: a smaller E M I, or a shorter loan.",
+  " Before paying early, ask how it will be applied,  a smaller EMI or a shorter loan."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "Fifty lakh borrowed. One point zero four crore paid back.",
+  " 50 lakh borrowed. 1.04 crore paid back."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "Between the two: the rate, the tenure, and every rupee paid early.",
+  "between the two, the rate, the tenure, and every rupee paid early."
+ ]
+]

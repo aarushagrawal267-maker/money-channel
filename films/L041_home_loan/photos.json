@@ -1,0 +1,55 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The Reserve Bank of India's headquarters, Mumbai (exterior, Sep 2024)",
+   "kind": "photo",
+   "file": "P01_rbi_mumbai_hq_2024.jpg",
+   "asset": "rbi_mumbai_hq_2024",
+   "credit": "DesiBoy101",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+   "license_ok": true,
+   "used": "PLAN: 3A (who moves your rate: the RBI, Mumbai) with its credit beside it; no emblem dominates (checked)"
+  },
+  {
+   "id": "P02",
+   "what": "Housing blocks under construction, India (generic; 10 Jun 2024)",
+   "kind": "photo",
+   "file": "P02_housing_unit_construction.jpg",
+   "asset": "housing_unit_construction",
+   "credit": "Sindugab",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Housing_unit_construction.jpg",
+   "license_ok": true,
+   "used": "PLAN: 2D (the RBI's loan-to-value cap: a home's value) with its credit line beside it; a later stage decides"
+  }
+ ],
+ "recreations": [],
+ "photo_leads_not_fetched": {
+  "why": "31 Dec 2026: two Commons files downloaded (Special:FilePath); the Commons API answered for one licence check, then refused (empty answer). Only P02 was verified and kept.",
+  "leads": [
+   {
+    "file": "https://commons.wikimedia.org/wiki/File:A_skyscraper_in_Mumbai_from_railway_station.jpg",
+    "licence": "CC0 1.0 (Nicolas Vigier, 2016; research file)",
+    "label": "CITY HOUSING, MUMBAI (luxury towers: never 'a typical home')",
+    "note": "downloaded to scratch and looked at; licence not re-verified (API refused); not used"
+   },
+   {
+    "file": "https://commons.wikimedia.org/wiki/File:ConstructionSite_Gandipet.jpg",
+    "licence": "CC0 1.0 (AkhilKamuni, 2024; research file)",
+    "label": "A CONSTRUCTION SITE (green nets)",
+    "note": "looked at; not used"
+   },
+   {
+    "file": "https://commons.wikimedia.org/wiki/File:Forum_Atmosphere_-_Residential_Complex_Under_Construction_-_Kolkata_2014-05-02_4601.JPG",
+    "licence": "CC BY 3.0 (Biswarup Ganguly)",
+    "label": "a residential complex under construction, Kolkata, 2014 (no brand on screen)",
+    "note": "not fetched"
+   }
+  ]
+ }
+}

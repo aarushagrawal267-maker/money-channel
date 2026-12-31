@@ -1,0 +1,9 @@
+64170603fc6b955d18f83cfb8f55fc89  audio/takes/T1_hook_emi.wav
+34ec04fd8db6a038c6257934659444cd  audio/takes/T2_tenure.wav
+cc3b838ab8c6f6410c107da1b0c1e764  audio/takes/T3_rate.wav
+433470d11ef1e9fce4986a0d98b35778  audio/takes/T4_creep.wav
+77f8c0f2adf089708b89dcf0fc5a9721  audio/takes/T5_prepay.wav
+c67e6d8371f242025f33864381ac3ab0  audio/takes/T6_rise_tax_finale.wav
+19445c690a22781f507c03c2e68db6b8  audio/narration.m4a
+a1d3405df3983439d19fdae231ba3a45  audio/timing.json
+ea44c0fd48b9c7a6fa3e2c7e6be830ae  audio/words.json

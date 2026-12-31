@@ -1,0 +1,854 @@
+{
+  "total_duration": 457.973,
+  "lead_in": 0.4,
+  "tail_out": 8.537,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T1_hook_emi",
+      "caption": "\u20b950 lakh, borrowed for a home.",
+      "vo": "Fifty lakh rupees, borrowed for a home.",
+      "start": 0.4,
+      "end": 2.628,
+      "duration": 2.228
+    },
+    {
+      "id": 2,
+      "scene": "T1_hook_emi",
+      "caption": "\u20b91.04 crore, paid back.",
+      "vo": "One point zero four crore rupees, paid back.",
+      "start": 2.978,
+      "end": 5.442,
+      "duration": 2.464
+    },
+    {
+      "id": 3,
+      "scene": "T1_hook_emi",
+      "caption": "It's one illustration: 20 years at 8.5%, with the rate never changing.",
+      "vo": "This is one illustration: twenty years at eight point five percent, with the rate never changing.",
+      "start": 5.992,
+      "end": 10.441,
+      "duration": 4.449
+    },
+    {
+      "id": 4,
+      "scene": "T1_hook_emi",
+      "caption": "That's 240 monthly instalments of \u20b943,391.",
+      "vo": "That is two hundred and forty monthly instalments of forty-three thousand, three hundred and ninety-one rupees.",
+      "start": 10.841,
+      "end": 15.829,
+      "duration": 4.988
+    },
+    {
+      "id": 5,
+      "scene": "T1_hook_emi",
+      "caption": "So where does the other \u20b954 lakh go?",
+      "vo": "So where does the other fifty-four lakh go?",
+      "start": 16.329,
+      "end": 18.664,
+      "duration": 2.336
+    },
+    {
+      "id": 6,
+      "scene": "T1_hook_emi",
+      "caption": "Into interest: more than the loan itself.",
+      "vo": "Into interest: more than the loan itself.",
+      "start": 19.114,
+      "end": 21.489,
+      "duration": 2.374
+    },
+    {
+      "id": 7,
+      "scene": "T1_hook_emi",
+      "caption": "Ten years in, the instalments paid add up to \u20b952 lakh.",
+      "vo": "Ten years in, the instalments paid add up to fifty-two lakh rupees.",
+      "start": 22.189,
+      "end": 25.754,
+      "duration": 3.565
+    },
+    {
+      "id": 8,
+      "scene": "T1_hook_emi",
+      "caption": "More than the whole loan. And \u20b935 lakh is still owed.",
+      "vo": "More than the whole loan. And thirty-five lakh rupees is still owed.",
+      "start": 26.104,
+      "end": 29.518,
+      "duration": 3.414
+    },
+    {
+      "id": 9,
+      "scene": "T1_hook_emi",
+      "caption": "Why do ten years of payments clear less than a third of the loan?",
+      "vo": "Why do ten years of payments clear less than a third of the loan?",
+      "start": 30.318,
+      "end": 33.123,
+      "duration": 2.804
+    },
+    {
+      "id": 10,
+      "scene": "T1_hook_emi",
+      "caption": "When rates rose in 2022, how could a 20-year loan stretch towards 50 years?",
+      "vo": "When rates rose in twenty twenty-two, how could a twenty-year loan stretch towards fifty years?",
+      "start": 33.573,
+      "end": 37.999,
+      "duration": 4.426
+    },
+    {
+      "id": 11,
+      "scene": "T1_hook_emi",
+      "caption": "And when rates rise, which one choice can cost more than three times as much?",
+      "vo": "And when rates rise, which one choice can cost more than three times as much?",
+      "start": 38.449,
+      "end": 42.134,
+      "duration": 3.685
+    },
+    {
+      "id": 12,
+      "scene": "T1_hook_emi",
+      "caption": "First: what is inside a single EMI?",
+      "vo": "First: what is inside a single E M I?",
+      "start": 43.034,
+      "end": 45.235,
+      "duration": 2.201
+    },
+    {
+      "id": 13,
+      "scene": "T1_hook_emi",
+      "caption": "Each month, the bank first charges interest on whatever is still owed.",
+      "vo": "Each month, the bank first charges interest on whatever is still owed.",
+      "start": 45.685,
+      "end": 48.696,
+      "duration": 3.011
+    },
+    {
+      "id": 14,
+      "scene": "T1_hook_emi",
+      "caption": "8.5% a year means one-twelfth of that, each month.",
+      "vo": "Eight point five percent a year means one-twelfth of that, each month.",
+      "start": 49.096,
+      "end": 52.348,
+      "duration": 3.252
+    },
+    {
+      "id": 15,
+      "scene": "T1_hook_emi",
+      "caption": "Whatever is left of the EMI pays down the loan.",
+      "vo": "Whatever is left of the E M I pays down the loan.",
+      "start": 52.748,
+      "end": 54.988,
+      "duration": 2.24
+    },
+    {
+      "id": 16,
+      "scene": "T1_hook_emi",
+      "caption": "In month one, all \u20b950 lakh is still owed.",
+      "vo": "In month one, all fifty lakh is still owed.",
+      "start": 55.538,
+      "end": 57.586,
+      "duration": 2.048
+    },
+    {
+      "id": 17,
+      "scene": "T1_hook_emi",
+      "caption": "So \u20b935,417 of that first EMI is interest.",
+      "vo": "So thirty-five thousand, four hundred and seventeen rupees of that first E M I is interest.",
+      "start": 57.936,
+      "end": 62.374,
+      "duration": 4.438
+    },
+    {
+      "id": 18,
+      "scene": "T1_hook_emi",
+      "caption": "Just \u20b97,974 pays down the loan. The first EMI is about 82% interest.",
+      "vo": "Just seven thousand, nine hundred and seventy-four rupees pays down the loan. The first E M I is about eighty-two percent interest.",
+      "start": 62.774,
+      "end": 68.958,
+      "duration": 6.184
+    },
+    {
+      "id": 19,
+      "scene": "T1_hook_emi",
+      "caption": "The balance dips a little, so next month's interest is a little less.",
+      "vo": "The balance dips a little, so next month's interest is a little less.",
+      "start": 69.508,
+      "end": 72.537,
+      "duration": 3.029
+    },
+    {
+      "id": 20,
+      "scene": "T1_hook_emi",
+      "caption": "Over the first year, \u20b94.21 lakh goes to interest, and only about \u20b91 lakh to the loan.",
+      "vo": "Over the first year, four point two one lakh rupees goes to interest, and only about one lakh to the loan.",
+      "start": 72.987,
+      "end": 77.584,
+      "duration": 4.598
+    },
+    {
+      "id": 21,
+      "scene": "T1_hook_emi",
+      "caption": "Each of the first twelve EMIs is more than 80% interest.",
+      "vo": "Each of the first twelve instalments is more than eighty percent interest.",
+      "start": 78.034,
+      "end": 81.15,
+      "duration": 3.115
+    },
+    {
+      "id": 22,
+      "scene": "T1_hook_emi",
+      "caption": "Year after year, the interest part shrinks and the principal part grows.",
+      "vo": "Year after year, the interest part shrinks, and the principal part grows.",
+      "start": 81.65,
+      "end": 85.469,
+      "duration": 3.819
+    },
+    {
+      "id": 23,
+      "scene": "T1_hook_emi",
+      "caption": "But only at EMI 143, in year 12, does the principal finally win.",
+      "vo": "But only at E M I one hundred and forty-three, in year twelve, does the principal finally win.",
+      "start": 85.869,
+      "end": 89.989,
+      "duration": 4.12
+    },
+    {
+      "id": 24,
+      "scene": "T1_hook_emi",
+      "caption": "Half the loan is repaid only at EMI 166, in year 14.",
+      "vo": "Half the loan is repaid only at E M I one hundred and sixty-six, in year fourteen.",
+      "start": 90.439,
+      "end": 94.792,
+      "duration": 4.354
+    },
+    {
+      "id": 25,
+      "scene": "T1_hook_emi",
+      "caption": "That's why ten years of payments clear less than a third of it.",
+      "vo": "That is why ten years of payments clear less than a third of it.",
+      "start": 95.342,
+      "end": 98.055,
+      "duration": 2.713
+    },
+    {
+      "id": 26,
+      "scene": "T1_hook_emi",
+      "caption": "So why not take 30 years, and a smaller EMI?",
+      "vo": "So why not take thirty years, and a smaller E M I?",
+      "start": 98.655,
+      "end": 101.526,
+      "duration": 2.871
+    },
+    {
+      "id": 27,
+      "scene": "T2_tenure",
+      "caption": "Same \u20b950 lakh, same 8.5%, over 20, 25 or 30 years.",
+      "vo": "Same fifty lakh, same eight point five percent, over twenty, twenty-five or thirty years.",
+      "start": 104.326,
+      "end": 108.793,
+      "duration": 4.467
+    },
+    {
+      "id": 28,
+      "scene": "T2_tenure",
+      "caption": "The EMI falls: \u20b943,391, then \u20b940,261, then \u20b938,446.",
+      "vo": "The E M I falls: forty-three thousand, three hundred and ninety-one; forty thousand, two hundred and sixty-one; then thirty-eight thousand, four hundred and forty-six.",
+      "start": 109.243,
+      "end": 116.163,
+      "duration": 6.92
+    },
+    {
+      "id": 29,
+      "scene": "T2_tenure",
+      "caption": "But the interest climbs: \u20b954.1 lakh, \u20b970.8 lakh, then \u20b988.4 lakh.",
+      "vo": "But the interest climbs: fifty-four point one lakh, seventy point eight lakh, then eighty-eight point four lakh rupees.",
+      "start": 116.663,
+      "end": 121.605,
+      "duration": 4.942
+    },
+    {
+      "id": 30,
+      "scene": "T2_tenure",
+      "caption": "Thirty years saves \u20b94,945 a month, and costs \u20b934.3 lakh more in interest.",
+      "vo": "Thirty years saves four thousand, nine hundred and forty-five rupees a month, and costs thirty-four point three lakh more in interest.",
+      "start": 122.105,
+      "end": 128.11,
+      "duration": 6.005
+    },
+    {
+      "id": 31,
+      "scene": "T2_tenure",
+      "caption": "The rate matters too. At 8%, the 20-year EMI is \u20b941,822.",
+      "vo": "The rate matters too. At eight percent, the twenty-year E M I is forty-one thousand, eight hundred and twenty-two rupees.",
+      "start": 128.71,
+      "end": 134.595,
+      "duration": 5.885
+    },
+    {
+      "id": 32,
+      "scene": "T2_tenure",
+      "caption": "At 9%, it is \u20b944,986.",
+      "vo": "At nine percent, it is forty-four thousand, nine hundred and eighty-six.",
+      "start": 134.995,
+      "end": 138.29,
+      "duration": 3.295
+    },
+    {
+      "id": 33,
+      "scene": "T2_tenure",
+      "caption": "Even at 8%, twenty years costs just over \u20b91 crore in all.",
+      "vo": "Even at eight percent, twenty years costs just over one crore rupees in all.",
+      "start": 138.74,
+      "end": 143.074,
+      "duration": 4.334
+    },
+    {
+      "id": 34,
+      "scene": "T2_tenure",
+      "caption": "The RBI also caps a bank's home loan at a share of the home's value.",
+      "vo": "The R B I also caps a bank's home loan at a share of the home's value.",
+      "start": 143.674,
+      "end": 147.291,
+      "duration": 3.617
+    },
+    {
+      "id": 35,
+      "scene": "T2_tenure",
+      "caption": "For loans above \u20b930 lakh, up to \u20b975 lakh, the cap is 80%.",
+      "vo": "For loans above thirty lakh, up to seventy-five lakh rupees, the cap is eighty percent.",
+      "start": 147.691,
+      "end": 151.762,
+      "duration": 4.071
+    },
+    {
+      "id": 36,
+      "scene": "T2_tenure",
+      "caption": "So a \u20b950 lakh loan needs a home of at least \u20b962.5 lakh.",
+      "vo": "So a fifty lakh loan needs a home of at least sixty-two point five lakh.",
+      "start": 152.212,
+      "end": 155.477,
+      "duration": 3.265
+    },
+    {
+      "id": 37,
+      "scene": "T2_tenure",
+      "caption": "At least \u20b912.5 lakh of the buyer's own money, with stamp duty and registration on top.",
+      "vo": "At least twelve point five lakh of the buyer's own money, with stamp duty and registration on top.",
+      "start": 155.877,
+      "end": 159.918,
+      "duration": 4.041
+    },
+    {
+      "id": 38,
+      "scene": "T2_tenure",
+      "caption": "And on a floating-rate loan, the rate doesn't stay put. So who moves it?",
+      "vo": "And on a floating-rate loan, the rate does not stay put. So who moves it?",
+      "start": 160.518,
+      "end": 164.142,
+      "duration": 3.625
+    },
+    {
+      "id": 39,
+      "scene": "T3_rate",
+      "caption": "It starts at the Reserve Bank of India, with its policy repo rate.",
+      "vo": "It starts at the Reserve Bank of India, with its policy repo rate.",
+      "start": 166.942,
+      "end": 170.465,
+      "duration": 3.523
+    },
+    {
+      "id": 40,
+      "scene": "T3_rate",
+      "caption": "Since 1 October 2019, banks must link new floating-rate home loans to an external benchmark.",
+      "vo": "Since the first of October, twenty nineteen, banks must link new floating-rate home loans to an external benchmark.",
+      "start": 170.915,
+      "end": 176.404,
+      "duration": 5.489
+    },
+    {
+      "id": 41,
+      "scene": "T3_rate",
+      "caption": "The repo rate itself is one of the benchmarks allowed.",
+      "vo": "The repo rate itself is one of the benchmarks allowed.",
+      "start": 176.804,
+      "end": 179.084,
+      "duration": 2.28
+    },
+    {
+      "id": 42,
+      "scene": "T3_rate",
+      "caption": "The bank adds its own spread on top, set when the loan is sanctioned.",
+      "vo": "The bank adds its own spread on top, set when the loan is sanctioned.",
+      "start": 179.484,
+      "end": 182.256,
+      "duration": 2.772
+    },
+    {
+      "id": 43,
+      "scene": "T3_rate",
+      "caption": "And the rate must be reset at least once in three months.",
+      "vo": "And the rate must be reset at least once in three months.",
+      "start": 182.656,
+      "end": 185.076,
+      "duration": 2.42
+    },
+    {
+      "id": 44,
+      "scene": "T3_rate",
+      "caption": "From May 2022 to February 2023, the repo rose from 4% to 6.5%.",
+      "vo": "From May twenty twenty-two to February twenty twenty-three, the repo rose from four percent to six point five percent.",
+      "start": 185.676,
+      "end": 190.994,
+      "duration": 5.318
+    },
+    {
+      "id": 45,
+      "scene": "T3_rate",
+      "caption": "That's 2.5 points in nine months.",
+      "vo": "That is two point five points in nine months.",
+      "start": 191.394,
+      "end": 193.591,
+      "duration": 2.197
+    },
+    {
+      "id": 46,
+      "scene": "T3_rate",
+      "caption": "SBI's EBLR, the benchmark for its home loans, rose by the same 2.5 points.",
+      "vo": "S B I's E B L R, the benchmark for its home loans, rose by the same two point five points.",
+      "start": 193.991,
+      "end": 199.837,
+      "duration": 5.847
+    },
+    {
+      "id": 47,
+      "scene": "T3_rate",
+      "caption": "What does one step do to our loan?",
+      "vo": "What does one step do to our loan?",
+      "start": 200.437,
+      "end": 202.088,
+      "duration": 1.651
+    },
+    {
+      "id": 48,
+      "scene": "T3_rate",
+      "caption": "25 basis points more: about \u20b9800 a month, or about a year longer.",
+      "vo": "Twenty-five basis points more: about eight hundred rupees a month, or about a year longer.",
+      "start": 202.438,
+      "end": 206.551,
+      "duration": 4.113
+    },
+    {
+      "id": 49,
+      "scene": "T3_rate",
+      "caption": "50 basis points: about \u20b91,600 more, or over two years longer.",
+      "vo": "Fifty basis points: about one thousand, six hundred rupees more, or over two years longer.",
+      "start": 207.001,
+      "end": 211.926,
+      "duration": 4.924
+    },
+    {
+      "id": 50,
+      "scene": "T3_rate",
+      "caption": "Rates fall too. 50 basis points down: \u20b91,569 less a month, or 20 months sooner.",
+      "vo": "Rates fall too. Fifty basis points down: one thousand, five hundred and sixty-nine rupees less a month, or twenty months sooner.",
+      "start": 212.376,
+      "end": 218.846,
+      "duration": 6.47
+    },
+    {
+      "id": 51,
+      "scene": "T3_rate",
+      "caption": "A bigger EMI, or a longer loan. When the rate rises, who decides which?",
+      "vo": "A bigger E M I, or a longer loan. When the rate rises, who decides which?",
+      "start": 219.446,
+      "end": 223.808,
+      "duration": 4.363
+    },
+    {
+      "id": 52,
+      "scene": "T4_creep",
+      "caption": "Another illustration: \u20b950 lakh over 20 years at 6.75%, an EMI of \u20b938,018.",
+      "vo": "Another illustration: fifty lakh over twenty years at six point seven five percent, an E M I of thirty-eight thousand and eighteen rupees.",
+      "start": 226.608,
+      "end": 234.278,
+      "duration": 7.67
+    },
+    {
+      "id": 53,
+      "scene": "T4_creep",
+      "caption": "After a year, the rate jumps by that same 2.5 points, to 9.25%.",
+      "vo": "After a year, the rate jumps by that same two point five points, to nine point two five percent.",
+      "start": 234.678,
+      "end": 239.004,
+      "duration": 4.325
+    },
+    {
+      "id": 54,
+      "scene": "T4_creep",
+      "caption": "Then \u20b937,598 of the next EMI is interest.",
+      "vo": "Then thirty-seven thousand, five hundred and ninety-eight rupees of the next E M I is interest.",
+      "start": 239.454,
+      "end": 244.033,
+      "duration": 4.58
+    },
+    {
+      "id": 55,
+      "scene": "T4_creep",
+      "caption": "Keep the EMI unchanged, and the loan runs 599 months: about 50 years.",
+      "vo": "Keep the E M I unchanged, and the loan runs five hundred and ninety-nine months: about fifty years.",
+      "start": 244.433,
+      "end": 249.309,
+      "duration": 4.876
+    },
+    {
+      "id": 56,
+      "scene": "T4_creep",
+      "caption": "Interest: about \u20b91.78 crore, instead of \u20b941.2 lakh.",
+      "vo": "Interest: about one point seven eight crore rupees, instead of forty-one point two lakh.",
+      "start": 249.759,
+      "end": 253.902,
+      "duration": 4.143
+    },
+    {
+      "id": 57,
+      "scene": "T4_creep",
+      "caption": "Above 9.35%, that EMI would not even cover the interest.",
+      "vo": "Above nine point three five percent, that E M I would not even cover the interest.",
+      "start": 254.352,
+      "end": 258.726,
+      "duration": 4.374
+    },
+    {
+      "id": 58,
+      "scene": "T4_creep",
+      "caption": "It's arithmetic only: lenders cap tenures by their own policy.",
+      "vo": "It is arithmetic only: lenders cap tenures by their own policy.",
+      "start": 259.226,
+      "end": 262.47,
+      "duration": 3.244
+    },
+    {
+      "id": 59,
+      "scene": "T4_creep",
+      "caption": "But in August 2023, the RBI said its reviews had revealed several instances of unreasonable elongation of tenor.",
+      "vo": "But in August twenty twenty-three, the R B I said its reviews had revealed several instances of unreasonable elongation of tenor.",
+      "start": 263.07,
+      "end": 269.147,
+      "duration": 6.077
+    },
+    {
+      "id": 60,
+      "scene": "T4_creep",
+      "caption": "Without proper consent and communication to the borrowers.",
+      "vo": "Without proper consent and communication to the borrowers.",
+      "start": 269.497,
+      "end": 271.933,
+      "duration": 2.435
+    },
+    {
+      "id": 61,
+      "scene": "T4_creep",
+      "caption": "Its rules, for all loans by the end of 2023: tell borrowers at sanction, and at every increase.",
+      "vo": "Its rules, for all loans by the end of twenty twenty-three: tell borrowers at sanction, and at every increase.",
+      "start": 272.533,
+      "end": 277.99,
+      "duration": 5.458
+    },
+    {
+      "id": 62,
+      "scene": "T4_creep",
+      "caption": "Borrowers choose a higher EMI, a longer tenure, or a mix, and may prepay at any time.",
+      "vo": "Borrowers choose a higher E M I, a longer tenure, or a mix, and may prepay at any time.",
+      "start": 278.39,
+      "end": 283.367,
+      "duration": 4.977
+    },
+    {
+      "id": 63,
+      "scene": "T4_creep",
+      "caption": "No negative amortisation. A quarterly statement with the EMIs left.",
+      "vo": "No negative amortisation. A quarterly statement with the instalments left.",
+      "start": 283.767,
+      "end": 287.704,
+      "duration": 3.937
+    },
+    {
+      "id": 64,
+      "scene": "T4_creep",
+      "caption": "A switch to a fixed rate? Since October 2025, only where the lender offers it.",
+      "vo": "A switch to a fixed rate? Since October twenty twenty-five, only where the lender offers it.",
+      "start": 288.104,
+      "end": 292.503,
+      "duration": 4.398
+    },
+    {
+      "id": 65,
+      "scene": "T4_creep",
+      "caption": "So can the race run the other way?",
+      "vo": "So can the race run the other way?",
+      "start": 293.103,
+      "end": 294.676,
+      "duration": 1.573
+    },
+    {
+      "id": 66,
+      "scene": "T5_prepay",
+      "caption": "For years, RBI rules have barred banks from charging for prepaying a floating-rate home loan.",
+      "vo": "For years, R B I rules have barred banks from charging for prepaying a floating-rate home loan.",
+      "start": 297.476,
+      "end": 302.033,
+      "duration": 4.557
+    },
+    {
+      "id": 67,
+      "scene": "T5_prepay",
+      "caption": "That later covered every floating-rate loan to individuals, other than for business.",
+      "vo": "That later covered every floating-rate loan to individuals, other than for business.",
+      "start": 302.433,
+      "end": 306.102,
+      "duration": 3.669
+    },
+    {
+      "id": 68,
+      "scene": "T5_prepay",
+      "caption": "Newer Directions put banks, co-operative banks, NBFCs and housing finance companies under one rule, for new loans.",
+      "vo": "Newer Directions put banks, co-operative banks, N B F Cs and housing finance companies under one rule, for new loans.",
+      "start": 306.502,
+      "end": 313.385,
+      "duration": 6.883
+    },
+    {
+      "id": 69,
+      "scene": "T5_prepay",
+      "caption": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
+      "vo": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
+      "start": 313.785,
+      "end": 317.851,
+      "duration": 4.066
+    },
+    {
+      "id": 70,
+      "scene": "T5_prepay",
+      "caption": "One illustration: \u20b95 lakh paid in after the 60th EMI, when \u20b944.06 lakh is still owed.",
+      "vo": "One illustration: five lakh rupees paid in after the sixtieth E M I, when forty-four point zero six lakh is still owed.",
+      "start": 318.451,
+      "end": 325.003,
+      "duration": 6.552
+    },
+    {
+      "id": 71,
+      "scene": "T5_prepay",
+      "caption": "Keep the EMI, and the loan ends 36 instalments early: three years sooner.",
+      "vo": "Keep the E M I, and the loan ends thirty-six instalments early: three years sooner.",
+      "start": 325.403,
+      "end": 329.42,
+      "duration": 4.017
+    },
+    {
+      "id": 72,
+      "scene": "T5_prepay",
+      "caption": "That's about \u20b910.7 lakh less interest.",
+      "vo": "That is about ten point seven lakh less interest.",
+      "start": 329.82,
+      "end": 332.297,
+      "duration": 2.476
+    },
+    {
+      "id": 73,
+      "scene": "T5_prepay",
+      "caption": "Or keep the end date: the EMI drops by \u20b94,924, and about \u20b93.9 lakh is saved.",
+      "vo": "Or keep the end date: the E M I drops by four thousand, nine hundred and twenty-four rupees, and about three point nine lakh is saved.",
+      "start": 332.747,
+      "end": 340.061,
+      "duration": 7.314
+    },
+    {
+      "id": 74,
+      "scene": "T5_prepay",
+      "caption": "Spare money has other jobs too: an emergency fund, a costlier debt.",
+      "vo": "Spare money has other jobs too: an emergency fund, a costlier debt.",
+      "start": 340.561,
+      "end": 344.308,
+      "duration": 3.747
+    },
+    {
+      "id": 75,
+      "scene": "T5_prepay",
+      "caption": "Paying early is one choice. Another comes every time the rate moves.",
+      "vo": "Paying early is one choice. Another comes every time the rate moves.",
+      "start": 344.908,
+      "end": 348.761,
+      "duration": 3.853
+    },
+    {
+      "id": 76,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Rates fell in 2025: four cuts, 1.25 points in all.",
+      "vo": "Rates fell in twenty twenty-five: four cuts, one point two five points in all.",
+      "start": 351.561,
+      "end": 355.341,
+      "duration": 3.78
+    },
+    {
+      "id": 77,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Then two rises in 2026 took the repo to 6%, as of December 2026.",
+      "vo": "Then two rises in twenty twenty-six took the repo to six percent, as of December twenty twenty-six.",
+      "start": 355.741,
+      "end": 360.735,
+      "duration": 4.994
+    },
+    {
+      "id": 78,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Put those 75 basis points on our \u20b950 lakh loan, from the thirteenth EMI.",
+      "vo": "Put those seventy-five basis points on our fifty lakh loan, from the thirteenth E M I.",
+      "start": 361.235,
+      "end": 365.037,
+      "duration": 3.801
+    },
+    {
+      "id": 79,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Keep the EMI: 39 more instalments, and \u20b916.6 lakh more interest.",
+      "vo": "Keep the E M I: thirty-nine more instalments, and sixteen point six lakh more interest.",
+      "start": 365.437,
+      "end": 369.902,
+      "duration": 4.466
+    },
+    {
+      "id": 80,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Raise it by \u20b92,321 instead: the same end date, and \u20b95.3 lakh more.",
+      "vo": "Raise it by two thousand, three hundred and twenty-one rupees instead: the same end date, and five point three lakh more.",
+      "start": 370.302,
+      "end": 375.919,
+      "duration": 5.616
+    },
+    {
+      "id": 81,
+      "scene": "T6_rise_tax_finale",
+      "caption": "The same rise in rates. More than three times the cost.",
+      "vo": "The same rise in rates. More than three times the cost.",
+      "start": 376.369,
+      "end": 379.152,
+      "duration": 2.783
+    },
+    {
+      "id": 82,
+      "scene": "T6_rise_tax_finale",
+      "caption": "And tax? Under the new Income-tax Act, in force from April 2026, for the tax year 2026-27:",
+      "vo": "And tax? Under the new Income-tax Act, in force from April twenty twenty-six, for the tax year twenty twenty-six to twenty-seven:",
+      "start": 379.852,
+      "end": 387.255,
+      "duration": 7.403
+    },
+    {
+      "id": 83,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Section 22, formerly 24(b), allows up to \u20b92 lakh a year of interest on a self-occupied home.",
+      "vo": "Section twenty-two, formerly twenty-four B, allows up to two lakh rupees a year of interest on a self-occupied home.",
+      "start": 387.605,
+      "end": 393.623,
+      "duration": 6.019
+    },
+    {
+      "id": 84,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Our loan's first-year interest is \u20b94.21 lakh: about twice that cap.",
+      "vo": "Our loan's first-year interest is four point two one lakh: about twice that cap.",
+      "start": 394.023,
+      "end": 397.739,
+      "duration": 3.716
+    },
+    {
+      "id": 85,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Principal repaid can count inside section 123's shared \u20b91.5 lakh, formerly section 80C.",
+      "vo": "Principal repaid can count inside section one twenty-three's shared one point five lakh, formerly section eighty C.",
+      "start": 398.139,
+      "end": 403.412,
+      "duration": 5.273
+    },
+    {
+      "id": 86,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Both are old-regime only. The default regime, section 202, allows neither for a self-occupied home.",
+      "vo": "Both are old-regime only. The default regime, section two hundred and two, allows neither for a self-occupied home.",
+      "start": 403.812,
+      "end": 409.667,
+      "duration": 5.855
+    },
+    {
+      "id": 87,
+      "scene": "T6_rise_tax_finale",
+      "caption": "For scale: bank home loans stood at \u20b934.92 lakh crore on 30 September 2026, about 15% of all bank credit.",
+      "vo": "For scale: bank home loans stood at thirty-four point nine two lakh crore rupees on the thirtieth of September, twenty twenty-six, about fifteen percent of all bank credit.",
+      "start": 410.267,
+      "end": 418.24,
+      "duration": 7.973
+    },
+    {
+      "id": 88,
+      "scene": "T6_rise_tax_finale",
+      "caption": "A few habits, not advice. Read the Key Facts Statement: it prints the total interest.",
+      "vo": "A few habits, not advice. Read the Key Facts Statement: it prints the total interest.",
+      "start": 418.84,
+      "end": 423.233,
+      "duration": 4.394
+    },
+    {
+      "id": 89,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Know your loan's benchmark, its spread, and its reset dates.",
+      "vo": "Know your loan's benchmark, its spread, and its reset dates.",
+      "start": 423.683,
+      "end": 427.11,
+      "duration": 3.426
+    },
+    {
+      "id": 90,
+      "scene": "T6_rise_tax_finale",
+      "caption": "When a rate changes, ask in writing: did the EMI move, or the tenure? And what does each cost?",
+      "vo": "When a rate changes, ask in writing: did the E M I move, or the tenure? And what does each cost?",
+      "start": 427.51,
+      "end": 432.469,
+      "duration": 4.96
+    },
+    {
+      "id": 91,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Check each quarterly statement for the EMIs left.",
+      "vo": "Check each quarterly statement for the instalments left.",
+      "start": 432.869,
+      "end": 434.981,
+      "duration": 2.112
+    },
+    {
+      "id": 92,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Before paying early, ask how it will be applied: a smaller EMI, or a shorter loan.",
+      "vo": "Before paying early, ask how it will be applied: a smaller E M I, or a shorter loan.",
+      "start": 435.381,
+      "end": 439.373,
+      "duration": 3.992
+    },
+    {
+      "id": 93,
+      "scene": "T6_rise_tax_finale",
+      "caption": "\u20b950 lakh borrowed. \u20b91.04 crore paid back.",
+      "vo": "Fifty lakh borrowed. One point zero four crore paid back.",
+      "start": 442.373,
+      "end": 445.662,
+      "duration": 3.289
+    },
+    {
+      "id": 94,
+      "scene": "T6_rise_tax_finale",
+      "caption": "Between the two: the rate, the tenure, and every rupee paid early.",
+      "vo": "Between the two: the rate, the tenure, and every rupee paid early.",
+      "start": 446.262,
+      "end": 449.436,
+      "duration": 3.174
+    }
+  ]
+}
