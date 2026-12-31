@@ -1,0 +1,116 @@
+{
+  "total_duration": 39.776,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$3,366: the average IRS refund in 2026. Good news?",
+      "vo": "Three thousand three hundred sixty-six dollars: the average IRS refund in twenty twenty-six. Good news?",
+      "start": 0.3,
+      "end": 6.452,
+      "duration": 6.152
+    },
+    {
+      "id": 2,
+      "scene": "T02_season",
+      "caption": "Averaged over 110.8 million refunds.",
+      "vo": "Averaged over a hundred ten point eight million refunds.",
+      "start": 6.752,
+      "end": 9.465,
+      "duration": 2.713
+    },
+    {
+      "id": 3,
+      "scene": "T02_season",
+      "caption": "Up from $3,052 in 2025.",
+      "vo": "Up from three thousand fifty-two dollars in twenty twenty-five.",
+      "start": 9.715,
+      "end": 12.595,
+      "duration": 2.88
+    },
+    {
+      "id": 4,
+      "scene": "T03_reframe",
+      "caption": "But a refund isn't a bonus.",
+      "vo": "But a refund isn't a bonus.",
+      "start": 12.945,
+      "end": 14.488,
+      "duration": 1.543
+    },
+    {
+      "id": 5,
+      "scene": "T03_reframe",
+      "caption": "It's your own pay, withheld too high all year.",
+      "vo": "It's your own pay, withheld too high all year.",
+      "start": 14.738,
+      "end": 17.131,
+      "duration": 2.393
+    },
+    {
+      "id": 6,
+      "scene": "T03_reframe",
+      "caption": "About $280 a month.",
+      "vo": "About two hundred eighty dollars a month.",
+      "start": 17.381,
+      "end": 19.142,
+      "duration": 1.762
+    },
+    {
+      "id": 7,
+      "scene": "T03_reframe",
+      "caption": "The IRS held it for months, and paid no interest.",
+      "vo": "The IRS held it for months, and paid no interest.",
+      "start": 19.392,
+      "end": 21.878,
+      "duration": 2.485
+    },
+    {
+      "id": 8,
+      "scene": "T04_choice",
+      "caption": "Some like that forced saving. Others update their W-4.",
+      "vo": "Some like that forced saving. Others update their W four.",
+      "start": 22.278,
+      "end": 25.43,
+      "duration": 3.153
+    },
+    {
+      "id": 9,
+      "scene": "T04_choice",
+      "caption": "In the IRS's words: a bigger paycheck now, but a smaller refund later.",
+      "vo": "In the IRS's words: a bigger paycheck now, but a smaller refund later.",
+      "start": 25.68,
+      "end": 29.587,
+      "duration": 3.907
+    },
+    {
+      "id": 10,
+      "scene": "T05_lesson",
+      "caption": "That $280 can pay down debt or build savings every month.",
+      "vo": "That two hundred eighty can pay down debt or build savings every month.",
+      "start": 29.937,
+      "end": 32.989,
+      "duration": 3.051
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "A smaller refund and a bigger paycheck wins, if you use it well.",
+      "vo": "A smaller refund and a bigger paycheck wins, if you use it well.",
+      "start": 33.239,
+      "end": 36.264,
+      "duration": 3.026
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "So before you cheer for a refund of...",
+      "vo": "So before you cheer for a refund of...",
+      "start": 36.514,
+      "end": 38.576,
+      "duration": 2.062
+    }
+  ]
+}

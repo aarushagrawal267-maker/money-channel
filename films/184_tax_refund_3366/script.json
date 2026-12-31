@@ -1,0 +1,140 @@
+{
+ "title": "Is a Big Tax Refund Good? The Average Was $3,366",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$3,366: the average IRS refund in 2026. Good news?",
+     "spoken": "Three thousand three hundred sixty-six dollars: the average IRS refund in twenty twenty-six. Good news?",
+     "hero": "frame 0, THE CLOCK ROOM AT NIGHT: inside a brick clock tower behind the lit opal-glass dial; $3,366 in black enamel across the glowing dial, AVERAGE TAX REFUND / 2026 FILING SEASON, THROUGH OCT 16, 2026; IS A BIG REFUND GOOD NEWS? in cream sign paint on the brick below",
+     "typed": "AVERAGE TAX REFUND · $3,366 · 2026 FILING SEASON · THROUGH OCT 16, 2026 · IS A BIG REFUND · GOOD NEWS?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_season",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Averaged over 110.8 million refunds.",
+     "spoken": "Averaged over a hundred ten point eight million refunds.",
+     "hero": "down-left to the keeper's board on the brick: THE 2026 FILING SEASON; 110.8 MILLION REFUNDS SENT lands on 'million' (a brass plate)",
+     "typed": "THE 2026 FILING SEASON · 110.8 MILLION · REFUNDS SENT · IRS FILING SEASON STATISTICS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Up from $3,052 in 2025.",
+     "spoken": "Up from three thousand fifty-two dollars in twenty twenty-five.",
+     "hero": "two brass rods to one scale: 2025 $3,052 (through Oct 17, 2025), 2026 $3,366 (through Oct 16, 2026); +10.3% chalked between them",
+     "typed": "AVERAGE REFUND · 2025 · $3,052 · 2026 · $3,366 · +10.3%",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_reframe",
+   "lines": [
+    {
+     "id": 4,
+     "text": "But a refund isn't a bonus.",
+     "spoken": "But a refund isn't a bonus.",
+     "hero": "right, under the dial: a brass gift tag BONUS; on 'isn't' a red grease-pencil stroke cuts through it: NOT A BONUS",
+     "typed": "BONUS · NOT A BONUS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "It's your own pay, withheld too high all year.",
+     "spoken": "It's your own pay, withheld too high all year.",
+     "hero": "a generic pay stub (ILLUSTRATION) pinned to the brick; its FEDERAL INCOME TAX WITHHELD row is circled in red; YOUR MONEY / TOO MUCH WITHHELD",
+     "typed": "YOUR MONEY · TOO MUCH WITHHELD · FEDERAL INCOME TAX WITHHELD · ILLUSTRATION",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "About $280 a month.",
+     "spoken": "About two hundred eighty dollars a month.",
+     "hero": "up to the dial: TRUE SCALE, the dial = $3,366, its 12 panes = 12 months; the panes light one by one JAN..DEC, $280.50 each; $3,366 ÷ 12 = $280.50 A MONTH lands on 'two hundred'",
+     "typed": "$3,366 ÷ 12 = $280.50 · A MONTH · $280.50 · 1 PANE = 1 MONTH = $280.50 · JAN · FEB · MAR · APR · MAY · JUN · JUL · AUG · SEP · OCT · NOV · DEC",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "The IRS held it for months, and paid no interest.",
+     "spoken": "The IRS held it for months, and paid no interest.",
+     "hero": "the dial's hand sweeps the year; at its hub a red enamel plate: 0% INTEREST, NONE PAID WHILE IT'S WITHHELD (IRS)",
+     "typed": "0% INTEREST · NONE PAID WHILE IT'S WITHHELD · IRS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_choice",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Some like that forced saving. Others update their W-4.",
+     "spoken": "Some like that forced saving. Others update their W four.",
+     "hero": "down to the clock movement: the drive splits two ways, two brass plates: FORCED SAVING / ONE BIG REFUND A YEAR (left), UPDATE YOUR W-4 / LESS WITHHELD EACH PAYDAY (right, green)",
+     "typed": "FORCED SAVING · ONE BIG REFUND A YEAR · UPDATE YOUR W-4 · LESS WITHHELD EACH PAYDAY",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "In the IRS's words: a bigger paycheck now, but a smaller refund later.",
+     "spoken": "In the IRS's words: a bigger paycheck now, but a smaller refund later.",
+     "hero": "the IRS's own words in cream sign paint on the brick, in quotes, IRS TAX WITHHOLDING ESTIMATOR",
+     "typed": "“A BIGGER PAYCHECK NOW BUT A SMALLER REFUND LATER” · IRS · TAX WITHHOLDING ESTIMATOR",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "That $280 can pay down debt or build savings every month.",
+     "spoken": "That two hundred eighty can pay down debt or build savings every month.",
+     "hero": "the twelve month panes come off the dial as twelve brass tokens and drop one a month into two trays: DEBT, SAVINGS; $280.50 A MONTH",
+     "typed": "$280.50 A MONTH · DEBT · SAVINGS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "A smaller refund and a bigger paycheck wins, if you use it well.",
+     "spoken": "A smaller refund and a bigger paycheck wins, if you use it well.",
+     "hero": "SMALLER REFUND / BIGGER PAYCHECK (green) / IF USED WELL; CHECK YOUR WITHHOLDING EVERY JANUARY (IRS); NOT FINANCIAL ADVICE",
+     "typed": "SMALLER REFUND · BIGGER PAYCHECK · IF USED WELL · CHECK YOUR WITHHOLDING EVERY JANUARY · IRS · NOT FINANCIAL ADVICE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "So before you cheer for a refund of...",
+     "spoken": "So before you cheer for a refund of...",
+     "hero": "the camera rises back up the tower to the lit dial: the frame-0 hook ($3,366): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$3,366 average IRS refund, 2026 filing season, cumulative through Oct 16, 2026: IRS: 'Filing season statistics for week ending Oct. 16, 2026' (page updated Nov 18, 2026): https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026 ('Average refund amount $3,052 $3,366 10.3'). Check: $372.945 billion / 110,802,000 refunds = $3,365.87 (asserted, rounds to $3,366). 'In 2026' = the 2026 filing season (mostly tax-year 2025 returns), on screen.",
+  "110.8 million refunds: IRS: 'Filing season statistics for week ending Oct. 16, 2026' (page updated Nov 18, 2026): https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026 ('Total number of refunds 102,122,000 110,802,000 8.5'), through Oct 16, 2026.",
+  "Up from $3,052 in 2025: IRS: 'Filing season statistics for week ending Oct. 16, 2026' (page updated Nov 18, 2026): https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026, the 2025 column is cumulative through Oct 17, 2025; +10.3% published, (3,366 - 3,052) / 3,052 = 10.29% (asserted).",
+  "A refund isn't a bonus: IRS: 'Tax withholding' (page updated May 26, 2026): https://www.irs.gov/payments/tax-withholding (withholding is 'the amount of federal income tax withheld from your paycheck'); a refund pays back tax withheld above what was owed. Framing, no figure.",
+  "Your own pay, withheld too high all year: IRS: 'Tax withholding' (page updated May 26, 2026): https://www.irs.gov/payments/tax-withholding; IRS: 'Tax Withholding Estimator' (page updated Jun 27, 2026): https://www.irs.gov/individuals/tax-withholding-estimator ('avoid having too much tax withheld'). The pay stub on screen is a generic illustration (labelled), not a real document.",
+  "About $280 a month: $3,366 / 12 = $280.50 (asserted); on screen $280.50; spoken 'about two hundred eighty'. The dial is drawn to scale: the dial = $3,366, each of its 12 panes = $280.50 (30 degrees).",
+  "The IRS held it for months and paid no interest: IRS: 'Interest' (page updated Apr 26, 2026): https://www.irs.gov/payments/interest ('we pay interest on the amount you overpay starting from the later of the: Tax return filing due date ...'; 'We have administrative time (typically 45 days) to issue your refund without paying interest on it'): no interest while the pay is withheld during the year.",
+  "Some like that forced saving; others update their W-4: IRS: 'About Form W-4, Employee's Withholding Certificate' (page updated Dec 23, 2026): https://www.irs.gov/forms-pubs/about-form-w-4 ('Complete Form W-4 so that your employer can withhold the correct federal income tax from your pay'); IRS: 'Tax withholding' (page updated May 26, 2026): https://www.irs.gov/payments/tax-withholding (withholding depends on the information you give your employer on Form W-4). 'Some like that forced saving' is framing, no figure.",
+  "In the IRS's words, a bigger paycheck now, but a smaller refund later: IRS: 'Tax Withholding Estimator' (page updated Jun 27, 2026): https://www.irs.gov/individuals/tax-withholding-estimator ('giving you a bigger paycheck now but a smaller refund later'), quoted word for word on screen.",
+  "That $280 can pay down debt or build savings every month: the same $280.50 a month (asserted), as an option, not advice.",
+  "A smaller refund and a bigger paycheck wins, if you use it well: the lesson (framing); IRS: 'Tax Withholding Estimator' (page updated Jun 27, 2026): https://www.irs.gov/individuals/tax-withholding-estimator ('Check your withholding every January to make sure it's correct for the year'), on screen. Not financial advice.",
+  "So before you cheer for a refund of...: loops into line 1 ('Three thousand three hundred sixty-six dollars'). No new figure."
+ ]
+}

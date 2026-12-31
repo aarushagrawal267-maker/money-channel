@@ -1,0 +1,68 @@
+{
+  "id": "184_tax_refund_3366",
+  "format": "short",
+  "pillar": "money_math",
+  "speed": 1.0,
+  "currency": "usd",
+  "title": "Is a Big Tax Refund Good? The Average Was $3,366",
+  "description": "Is a big tax refund good? The average IRS refund in the 2026 filing season was $3,366 (across 110,802,000 refunds through Oct 16, 2026, up from $3,052 a year earlier), but a refund isn't a bonus: it's your own pay, withheld too high, about $280 a month that the IRS held for months without paying interest. Some people like that forced saving; others update their Form W-4 for a bigger paycheck now and a smaller refund later.\n\nThe lesson: a smaller refund and a bigger paycheck win, if you use the money well, for example to pay down debt or build savings every month. The IRS suggests checking your withholding every January with its Tax Withholding Estimator.\n\nThe numbers (on screen, to scale: the clock dial is $3,366, each of its 12 panes is one month, $280.50):\n- Average refund $3,366 in the 2026 filing season vs $3,052 in 2025 (+10.3%); 110,802,000 refunds; $372.945 billion refunded. IRS cumulative statistics through Oct 16, 2026 (2025: through Oct 17, 2025).\n- $3,366 / 12 = $280.50 a month.\n- No interest while it's withheld: the IRS pays interest on an overpayment only from the return's due date at the earliest, and none on a refund issued within its administrative time (typically 45 days).\n\nSources:\n- IRS: 'Filing season statistics for week ending Oct. 16, 2026', page updated Nov 18, 2026: https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026\n- IRS: 'Tax Withholding Estimator', page updated Jun 27, 2026: https://www.irs.gov/individuals/tax-withholding-estimator\n- IRS: 'About Form W-4, Employee's Withholding Certificate', page updated Dec 23, 2026: https://www.irs.gov/forms-pubs/about-form-w-4\n- IRS: 'Tax withholding', page updated May 26, 2026: https://www.irs.gov/payments/tax-withholding\n- IRS: 'Interest', page updated Apr 26, 2026: https://www.irs.gov/payments/interest\n\nNo photos: the clock room, the dial, the plates and the pay stub (a generic illustration, not a real document) are drawn for this video. Not affiliated with or endorsed by the IRS.\n\nFor education only. Not financial advice.\n\n#TaxRefund #IRS #W4 #PersonalFinance #MoneyLessons",
+  "tags": [
+    "is a big tax refund good",
+    "average tax refund 2026",
+    "average IRS refund",
+    "tax refund 2026",
+    "tax refund season 2027",
+    "W-4 withholding",
+    "how to adjust W-4",
+    "tax withholding estimator",
+    "tax refund interest free loan",
+    "bigger paycheck smaller refund",
+    "IRS filing season statistics",
+    "personal finance",
+    "financial literacy",
+    "money lessons"
+  ],
+  "localizations": {
+    "es": {
+      "title": "¿Es bueno un gran reembolso de impuestos? La media: $3.366",
+      "summary": "El reembolso medio del IRS en la temporada de 2026 fue de $3.366 (110,8 millones de reembolsos hasta el 16 de octubre de 2026, frente a $3.052 en 2025). Pero no es un bono: es tu propio sueldo retenido de más, unos $280,50 al mes que el IRS guardó sin pagar intereses. Algunos prefieren ese ahorro forzado; otros actualizan su formulario W-4 para cobrar más cada mes. Lección: un reembolso menor y un sueldo mayor ganan, si usas bien el dinero. No es asesoramiento financiero."
+    },
+    "pt": {
+      "title": "Restituição de imposto alta é boa? A média: US$ 3.366",
+      "summary": "A restituição média do IRS na temporada de 2026 foi de US$ 3.366 (110,8 milhões de restituições até 16 de outubro de 2026, contra US$ 3.052 em 2025). Mas não é bônus: é o seu próprio salário retido a mais, cerca de US$ 280,50 por mês que o IRS guardou sem pagar juros. Alguns gostam dessa poupança forçada; outros atualizam o formulário W-4 para receber mais a cada mês. Lição: restituição menor e salário maior vencem, se você usar bem o dinheiro. Não é recomendação financeira."
+    },
+    "hi": {
+      "title": "क्या बड़ा टैक्स रिफंड अच्छा है? औसत $3,366 था",
+      "summary": "2026 के फाइलिंग सीज़न में IRS का औसत रिफंड $3,366 था (16 अक्टूबर 2026 तक 11.08 करोड़ रिफंड, 2025 में $3,052)। लेकिन रिफंड बोनस नहीं है: यह आपकी अपनी कमाई है जो ज़्यादा काटी गई, लगभग $280.50 हर महीने, जिस पर IRS ने कोई ब्याज नहीं दिया। कुछ लोग इस ज़बरदस्ती की बचत को पसंद करते हैं; कुछ अपना W-4 फॉर्म बदलकर हर महीने ज़्यादा तनख्वाह लेते हैं। सबक: छोटा रिफंड और बड़ी तनख्वाह बेहतर है, अगर पैसा सही जगह लगे। यह वित्तीय सलाह नहीं है।"
+    },
+    "id": {
+      "title": "Apakah Refund Pajak Besar Itu Bagus? Rata-ratanya $3.366",
+      "summary": "Rata-rata refund IRS pada musim pelaporan 2026 adalah $3.366 (110,8 juta refund hingga 16 Oktober 2026, naik dari $3.052 pada 2025). Tapi refund bukan bonus: itu gaji Anda sendiri yang dipotong terlalu banyak, sekitar $280,50 per bulan yang ditahan IRS tanpa bunga. Ada yang suka tabungan paksa itu; ada yang memperbarui formulir W-4 agar gaji bulanan lebih besar. Pelajaran: refund lebih kecil dan gaji lebih besar lebih baik, asal uangnya dipakai dengan baik. Bukan nasihat keuangan."
+    },
+    "de": {
+      "title": "Ist eine hohe Steuererstattung gut? Im Schnitt 3.366 $",
+      "summary": "Die durchschnittliche Erstattung der US-Steuerbehörde IRS lag in der Saison 2026 bei 3.366 $ (110,8 Millionen Erstattungen bis 16. Oktober 2026, nach 3.052 $ im Jahr 2025). Doch eine Erstattung ist kein Bonus: Es ist das eigene Gehalt, zu hoch einbehalten, etwa 280,50 $ im Monat, die der IRS ohne Zinsen hielt. Manche mögen dieses Zwangssparen; andere passen ihr Formular W-4 an und bekommen jeden Monat mehr. Lektion: kleinere Erstattung, höheres Gehalt, wenn man das Geld gut nutzt. Keine Finanzberatung."
+    },
+    "fr": {
+      "title": "Un gros remboursement d'impôt est-il bon ? Moyenne 3 366 $",
+      "summary": "Le remboursement moyen de l'IRS pendant la saison 2026 était de 3 366 $ (110,8 millions de remboursements jusqu'au 16 octobre 2026, contre 3 052 $ en 2025). Mais ce n'est pas un bonus : c'est votre propre salaire, trop prélevé, environ 280,50 $ par mois que l'IRS a gardés sans payer d'intérêts. Certains aiment cette épargne forcée ; d'autres mettent à jour leur formulaire W-4 pour toucher plus chaque mois. Leçon : un petit remboursement et un plus gros salaire gagnent, si l'argent est bien utilisé. Ce n'est pas un conseil financier."
+    }
+  },
+  "sources": [
+    "IRS: 'Filing season statistics for week ending Oct. 16, 2026' (page updated Nov 18, 2026): https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026",
+    "IRS: 'Tax Withholding Estimator' (page updated Jun 27, 2026): https://www.irs.gov/individuals/tax-withholding-estimator",
+    "IRS: 'About Form W-4, Employee's Withholding Certificate' (page updated Dec 23, 2026): https://www.irs.gov/forms-pubs/about-form-w-4",
+    "IRS: 'Tax withholding' (page updated May 26, 2026): https://www.irs.gov/payments/tax-withholding",
+    "IRS: 'Interest' (page updated Apr 26, 2026): https://www.irs.gov/payments/interest"
+  ],
+  "thumbnail": {
+    "big": "$3,366",
+    "line": "is a big refund good news?",
+    "color": "gold"
+  },
+  "music": "audio/score.wav (synthesised by make_score.py: clock tick-tock on the pendulum, synth bass, pad, celesta, twelve rising pane notes, a tower bell; brush, brass, enamel, paper, pencil, tokens; nothing sampled)",
+  "air": "Fri 22 Jan 2027 06:30 IST (Thu 21 Jan, 8:00 pm ET)",
+  "photos": [],
+  "thumb_t": 1.2,
+  "thumb_cut": 1.0
+}

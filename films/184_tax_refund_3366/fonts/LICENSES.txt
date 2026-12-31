@@ -1,0 +1,6 @@
+Fonts used by 184_tax_refund_3366 (all free to use in video):
+sign.ttf: Alfa Slab One Regular (Copyright 2011 JM Sole, http://www.jmsole.cl), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/alfaslabone/AlfaSlabOne-Regular.ttf (sign paint, black enamel on the dial, cast-brass figures, plates: the question, hero figures, headings)
+lab.ttf: Bitter, wght 800 static instance (made with fontTools instancer from Bitter[wght].ttf; Copyright 2011 The Bitter Project Authors, https://github.com/solmatas/BitterPro), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bitter/Bitter%5Bwght%5D.ttf (labels, notes, plate sub-lines, the pay stub)
+labs.ttf: Bitter, wght 650 static instance (same source and licence) (the fixed source and disclaimer lines, small notes)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (installed by get_fonts.py; the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)
