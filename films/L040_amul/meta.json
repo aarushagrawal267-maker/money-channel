@@ -86,9 +86,9 @@
   "tag": "JUNE 1948 vs FY2025-26",
   "color": "neel",
   "photo": null,
-  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with the question HOW DID 250 LITRES A DAY / BECOME 3.1 CRORE?, the 1948 figure, 3.1 CRORE L (dated) and the 12.4 pools with ×1,24,000 landed. Stage 4 picks the frame on the render and LOOKS at the png"
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 22.1 s (tools/film_thumb.py; stage 4 compared it at 540 px with 21.1 s and 1F's ×20 frame): station 1A with everything landed and still: the question HOW DID 250 LITRES A DAY / BECOME 3.1 CRORE? underlined, JUNE 1948 · ≈ 250 L, 3.1 CRORE with FY2025-26 · GCMMF · 5 APR 2026, ×1,24,000, 12.4 OLYMPIC POOLS and the 1948 can ringed as a speck on pool 1; no person, no logo, no brand colours"
  },
- "thumb_t": 21.1,
+ "thumb_t": 22.1,
  "chapters": [
   {
    "title": "How did Amul start?",

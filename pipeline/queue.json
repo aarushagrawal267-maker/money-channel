@@ -1776,6 +1776,16 @@
       "spec": "L039_rupee_vs_dollar",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L040_amul",
+      "kind": "long",
+      "pillar": "business",
+      "currency": "inr",
+      "idea": "How Did Amul Start? 250 Litres a Day to 3.1 Crore Litres",
+      "spec": "L040_amul",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

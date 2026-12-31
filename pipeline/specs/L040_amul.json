@@ -1,0 +1,632 @@
+{
+ "id": "L040_amul",
+ "film": true,
+ "format": "long",
+ "title": "How Did Amul Start? 250 Litres a Day to 3.1 Crore Litres",
+ "description": "How did Amul start? In June 1948 a handful of farmers in two village societies in Kaira district sent about 250 litres of milk a day; in 2025-26 the federation behind Amul collected about 3.1 crore litres a day. This documentary tells the history of India's farmer-owned milk co-operative and explains how it works: the 1946 milk strike against the middlemen, the 1955 plant that turned surplus winter buffalo milk into powder and butter, the three-tier Anand pattern (village society, district union, state federation), Operation Flood and India's milk, Amul today with dated figures, and where the model falls short.\n\nNotes on the figures:\n- 'Today' figures are dated: GCMMF's own sales ₹73,450 crore, Amul brand over ₹1 lakh crore, 36 lakh farmers, about 3.1 crore litres a day, 18 unions (FY2025-26, GCMMF statement, 5 Apr 2026); India's milk 253.81 million tonnes and 492 g per person a day (BAHS 2026, released 26 Nov 2026); about 18,600 village societies (amul.com, read 31 Dec 2026).\n- The 80% is GCMMF's own statement (11 Nov 2026) that 80% of what consumers pay goes back to farmers, not an independent audit.\n- Different measures, never added together: litres (co-operative figures) vs tonnes (national statistics); milk available per person (production divided by population) vs what people drink; GCMMF's own sales vs the sales of everything sold under the Amul brand (GCMMF plus its member unions).\n- All ₹ figures nominal unless marked computed. Computed here: 1,24,000 times and 12.4 Olympic pools a day (31 million ÷ 250 litres; a pool is 50 x 25 x 2 m); 20 times in 1948; about 194 farmers and 1,700 litres a day per society (averages); about 12 times India's 1968-69 milk; GCMMF's sales about 15 times its 1973 level after inflation (India CPI, World Bank); about one litre in twenty of India's milk (approximate); +2.3% vs +11.6% (one union, one month, Dec 2026).\n- 'First in the world' for buffalo-milk powder is Amul's own claim. Cans and objects are drawn and generic; no logo, mascot or ad is shown.\n\nSources (short): Amul Dairy (Kaira union) history, overview and leadership pages; amul.com (read 31 Dec 2026); GCMMF statements 5 Apr 2026 and 11 Nov 2026 and AGMs 2015-2024 (DeshGujarat, Dairy Industries International); DeshGujarat 2 Dec 2026; NDDB (Anand pattern, Operation Flood, statistics); PIB 7 Sep 2022, 25 Nov 2024, 25 Nov 2025; DD News 26 Nov and 16 Dec 2026 (BAHS 2026); FAO; V. Kurien, World Bank case study, May 2004; World Bank OED, 1998; S. Narayanan, The India Forum, 2 Dec 2019; UNI, 20 Mar 2006; World Bank WDI (16 Dec 2026).\n\nFor education only. Amul is a co-operative, not a listed company.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#Amul #AmulHistory #OperationFlood #WhiteRevolution #IndianBusiness",
+ "tags": [
+  "how did amul start",
+  "amul history",
+  "amul story",
+  "history of amul",
+  "amul dairy anand",
+  "kaira district co-operative milk producers union",
+  "anand pattern",
+  "operation flood",
+  "white revolution india",
+  "verghese kurien",
+  "nddb",
+  "gcmmf",
+  "milk cooperative india",
+  "india milk production",
+  "farmer owned cooperative",
+  "indian business history"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo empezó Amul? De 250 litros al día a 3,1 crore",
+   "summary": "La historia de Amul, la cooperativa lechera de India propiedad de sus ganaderos: de unos 250 litros al día en junio de 1948 a unos 31 millones de litros al día en 2025-26 (GCMMF). La huelga de 1946, la planta de leche en polvo de 1955, el modelo Anand, la Operación Flood, cifras fechadas y sus límites. Solo con fines educativos; Amul es una cooperativa y no cotiza en bolsa."
+  },
+  "pt": {
+   "title": "Como a Amul começou? De 250 litros por dia a 3,1 crore",
+   "summary": "A história da Amul, a cooperativa de leite da Índia que pertence aos produtores: de cerca de 250 litros por dia em junho de 1948 a cerca de 31 milhões de litros por dia em 2025-26 (GCMMF). A greve de 1946, a fábrica de leite em pó de 1955, o modelo Anand, a Operação Flood, números datados e limites. Apenas educativo; a Amul é uma cooperativa, não uma empresa listada."
+  },
+  "hi": {
+   "title": "Amul की शुरुआत कैसे हुई? रोज़ 250 लीटर से 3.1 करोड़ लीटर तक",
+   "summary": "किसानों की अपनी दूध सहकारी Amul की कहानी: जून 1948 में रोज़ लगभग 250 लीटर से 2025-26 में रोज़ लगभग 3.1 करोड़ लीटर (GCMMF) तक। 1946 की दूध हड़ताल, 1955 का भैंस के दूध से पाउडर बनाने वाला संयंत्र, आणंद पैटर्न, ऑपरेशन फ्लड, तारीख़ वाले आँकड़े और इसकी सीमाएँ। सिर्फ़ शिक्षा के लिए; Amul एक सहकारी संस्था है, शेयर बाज़ार में सूचीबद्ध कंपनी नहीं।"
+  },
+  "id": {
+   "title": "Bagaimana Amul Dimulai? Dari 250 Liter Sehari ke 3,1 Crore",
+   "summary": "Kisah Amul, koperasi susu India milik para peternak: dari sekitar 250 liter sehari pada Juni 1948 menjadi sekitar 31 juta liter sehari pada 2025-26 (GCMMF). Mogok susu 1946, pabrik susu bubuk 1955, pola Anand, Operation Flood, angka bertanggal, dan batas-batasnya. Hanya untuk edukasi; Amul adalah koperasi, bukan perusahaan tercatat."
+  },
+  "de": {
+   "title": "Wie begann Amul? Von 250 Litern am Tag zu 31 Mio. Litern",
+   "summary": "Die Geschichte von Amul, Indiens Milchgenossenschaft im Besitz der Bauern: von etwa 250 Litern am Tag im Juni 1948 zu etwa 31 Millionen Litern am Tag 2025-26 (GCMMF). Der Milchstreik von 1946, das Milchpulverwerk von 1955, das Anand-Modell, Operation Flood, datierte Zahlen und die Grenzen. Nur zur Bildung; Amul ist eine Genossenschaft, kein börsennotiertes Unternehmen."
+  },
+  "fr": {
+   "title": "Comment Amul a commencé : de 250 litres à 31 M de litres",
+   "summary": "L'histoire d'Amul, la coopérative laitière indienne détenue par ses éleveurs : d'environ 250 litres par jour en juin 1948 à environ 31 millions de litres par jour en 2025-26 (GCMMF). La grève de 1946, l'usine de lait en poudre de 1955, le modèle d'Anand, l'Operation Flood, des chiffres datés et ses limites. À but éducatif ; Amul est une coopérative, pas une société cotée."
+  }
+ },
+ "thumbnail": {
+  "big": "250 L → 3.1 CRORE L",
+  "line": "How did Amul start?",
+  "tag": "JUNE 1948 vs FY2025-26",
+  "color": "neel",
+  "photo": null,
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 22.1 s (tools/film_thumb.py; stage 4 compared it at 540 px with 21.1 s and 1F's ×20 frame): station 1A with everything landed and still: the question HOW DID 250 LITRES A DAY / BECOME 3.1 CRORE? underlined, JUNE 1948 · ≈ 250 L, 3.1 CRORE with FY2025-26 · GCMMF · 5 APR 2026, ×1,24,000, 12.4 OLYMPIC POOLS and the 1948 can ringed as a speck on pool 1; no person, no logo, no brand colours"
+ },
+ "currency": "INR (lakh / crore)",
+ "scenes": [
+  {
+   "say": "June, nineteen forty-eight. A handful of farmers in two village societies. About two hundred and fifty litres of milk a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year to March twenty twenty-six, the federation behind Amul collected about three point one crore litres a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is about one lakh twenty-four thousand times as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Every day, enough milk to fill more than twelve Olympic pools.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So how did a farmers' strike become this?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not through one hero. It took farmers, milk testers, engineers, donors, and a great many buffaloes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why did too much milk nearly sink it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why do farmers own a brand that sells over a lakh crore rupees a year? Does the money reach them?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And if it worked here, why didn't it work everywhere?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen forty-five, the government of Bombay started a milk scheme for the city.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The milk came from Kaira district, around the town of Anand, four hundred and twenty-seven kilometres away.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A private dairy at Anand, Polson, supplied it, and farmers sold through contractors and middlemen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nobody had fixed what the farmers would be paid.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the fourth of January, nineteen forty-six, farmers' leaders called a meeting at Samarkha village.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They demanded a co-operative of their own, and called a milk strike to press it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For fifteen days, not a drop of milk was sold to the milk merchants.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Bombay's milk commissioner accepted the farmers' demand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the fourteenth of December, nineteen forty-six, their union was registered: the Kaira District Co-operative Milk Producers' Union.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its founding chairman was Tribhuvandas Patel.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In June nineteen forty-eight, the union began pasteurising milk for Bombay, from just those two village societies.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the end of nineteen forty-eight, four hundred and thirty-two farmers had joined, and it handled five thousand litres a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty times as much, in about six months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And more milk was about to become a problem.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May nineteen forty-nine, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "He stayed to help the union, becoming its manager in nineteen fifty, and later its general manager.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The union's trouble was the buffalo.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In winter, buffaloes gave about two and a half times their summer milk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen fifty-three, the farmers had nowhere steady to sell the extra winter milk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fresh milk spoils. Milk powder and butter keep.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A dairy technologist, H. M. Duh-laa-ya, and his team found a way to do it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "UNICEF, New Zealand under the Colombo Plan, and experts from the F A O helped build a fifty lakh rupee plant.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was completed on the thirty-first of October, nineteen fifty-five, making powder and butter from buffalo milk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Amool says it was the first plant in the world to do that.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the union could take its farmers' milk all year, and keep prices steadier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One district now had a dairy that worked. Its real strength was not the dryer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It was who owned what.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A farmer buys a share in the village society, and pours milk there every day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The unions own a state federation, which sells everything under one brand.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Who runs it? Professionals, answerable to boards the farmers elect.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen sixty-four, by his own account, Kurien put it simply: they can hire me, they can fire me.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Today the pyramid has thirty-six lakh farmers, about eighteen thousand six hundred village societies, eighteen unions, and one federation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On average, that is about a hundred and ninety-four farmers, and seventeen hundred litres a day, per society.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the whole country copied it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen sixty-four, the government decided to copy the model nationally.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The National Dairy Development Board was set up at Anand in nineteen sixty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "India was short of milk. In nineteen sixty-eight sixty-nine, it produced twenty-one point two million tonnes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen seventy, milk per person had fallen to a hundred and seven grams a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen seventy-three, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Later, World Bank loans were added.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When it ended in nineteen ninety-six, there were about seventy-three thousand village co-operatives. The cost: about seventeen hundred crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen ninety-eight, India was the world's largest milk producer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-five twenty-six, it produced two hundred and fifty-three point eight one million tonnes, about twelve times as much as before Operation Flood.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It now makes a whole year of that old output in about a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Milk available per person: four hundred and ninety-two grams a day, against a world average of three hundred and thirty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what did the Gujarat federation become?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Here is Amul by its own latest full-year figures, for twenty twenty-five twenty-six, released on the fifth of April, twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The federation's own sales: seventy-three thousand four hundred and fifty crore rupees, up eleven point four percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Everything sold under the Amool brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty-six lakh farmers, eighteen unions, about three point one crore litres of milk a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After inflation, the federation's sales are about fifteen times its first year's.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Where does the money go? In November twenty twenty-six, the federation said eighty percent of what consumers pay goes back to farmers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is its own figure, not an independent audit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And for all that size, it handles only about one litre in every twenty of India's milk.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why did it work, and where does it fall short?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It worked because the farmers owned the whole route to the customer: the dairy, the brand, the market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The technology fitted their milk, the unions sold as one, and managers answered to elected farmers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it did not work alone. Outside money helped at both big moments: the powder plant, and Operation Flood.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The economist Sudha Narayanan notes that Indian dairy was sheltered from global competition.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Copies did not succeed everywhere. A World Bank review pointed to state interference; others to politics, culture and caste.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Narayanan also writes that Operation Flood increased the burden on women.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Observers she cites say co-operatives such as Amul can behave like multinationals in other states' markets.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the end, a majority of the federation's own board moved against Kurien, and he resigned as chairman.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Costs bite too. In December twenty twenty-six, Amul Dairy raised its price per kilo of fat by two point three percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the same report, a seventy-kilo bag of cattle feed rose eleven point six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Kurien himself warned: Operation Flood is not an all purpose poverty removal program.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can anyone take from it? Four plain lessons.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Whoever owns the route to the customer keeps most of the value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Small producers gain bargaining power when they pool.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fixing a real bottleneck matters more than a slogan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a big claim deserves its source and its date.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It began with two village societies, and about two hundred and fifty litres a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Eighty years on: about eighteen thousand six hundred village societies, and three point one crore litres of milk a day, by many hands.",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

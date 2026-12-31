@@ -1,6 +1,15 @@
 # L040_amul: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (31 Dec 2026 UTC). Stage 3 built chapters IV (`chapters/ch04.py`, lines 52-68) and V (`chapters/ch05.py`,
+STATE: FINISHED (stage 4 done, 31 Dec 2026 UTC). Stage 4 built chapter VI (`chapters/ch06.py`, lines 78-93; OPEN QUESTION C
+answered in 6C) and the finale (`chapters/finale.py`, lines 94-95, the end screen), a STAGE-4 BLOCK in facts.py (**md5 after stage 4:
+0759a6b0948eb7305b1310bf85ef6da1**), 5 new items, R9-R12, the optional 1B polish, the continuity pass, the sound (synthesised effects
+of a village yard at first light, a code-made handpan / viola / clay-pot score in A major at 72 bpm, mixed to −15.0 LUFS / −1.5 dBTP),
+the full 1080p render (`out/final.mp4`, 457.90 s) and its review, the captions (`out/final_captions.mp4`, `out/captions.srt`), the
+thumbnail (`thumb_t` 22.1) and the upload files (`tools/film_spec.py`: `pipeline/specs/L040_amul.json`, `output/L040_amul.mp4`,
+`output/L040_amul_thumb.png`, `output/L040_amul_chapters.txt`; the description 3,570 bytes). See "Done (stage 4)". The voice was
+not touched. Nothing is uploaded, scheduled, committed or pushed.
+
+Stage 3 (same day) built chapters IV (`chapters/ch04.py`, lines 52-68) and V (`chapters/ch05.py`,
 lines 69-77) to the full standard (OPEN QUESTION B part 2 answered in 5D), fixed 1B's buffalo (now `BuffaloTop`, horns, ears
 and tail readable at 1080p), added a STAGE-3 BLOCK at the end of facts.py, hero / typed of lines 52-77, 12 new items at the end
 of items.py, recreations R7-R8, self-review (contact sheets, strips, 1080p landing sheets, two 720p drafts with frames sheets,
@@ -128,6 +137,277 @@ questions, a milk route whose flow stops, day chits that flip, rubber stamps, sp
 for real words. **ONE accent: NEEL** (the light indigo-blue of a lime-and-indigo wall wash). Type: Baloo Bhai 2 (fig / head),
 Hind Vadodara (cond / condb / label), Rasa (serif): the Gujarati members of their families. New for the channel (checked
 against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 4, 31 Dec 2026): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; it holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `make_score.py`, `make_sfx.py`, `mix_final.py`,
+`burn_captions_end.py`, `render_final.py` (new; L039's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a`
+(all derived; rebuilt by the commands below; `mix_final.py` writes `audio/duck_key.wav`, deleted after the mix), `facts.py` (a
+**STAGE-4 BLOCK** above the "later stages" line, written by `insert_block40_s4.py`: everything outside it is byte-identical to
+stage 3's facts.py, md5 3d59d600...; **md5 after stage 4: 0759a6b0948eb7305b1310bf85ef6da1**; every assert passes), `items.py` (a
+stage-4 section at the END, listed in its docstring: `WashedPrints`, `YardWall`, `GlowBox`, `Glint`, `CanIcon`; nothing above it
+changed), `chapters/ch01.py` (the optional 1B polish only: chits A / B / C at y - 570 / - 30 / + 560 instead of - 520 / - 10 / +
+500 and the brand note 7 px lower, so AMUL BRAND: OVER ₹1 LAKH CRORE / FY2025-26 · GCMMF · 5 APR 2026 has room; checks40 22-45 s
+0 findings), `script.json` (hero / typed of lines 78-95 by `heroes40_s4.py`; id / text / spoken / gap_after of all 95 lines
+asserted unchanged), `beats.md` (0 warnings), `photos.json` (recreations R9-R12), `credits.md` (rewritten from the film),
+`meta.json` (`thumb_t` 22.1 and its note; nothing else), `LAYOUT.md` (VI and the finale as built), this file. **The voice files
+are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json` equal to
+`tools/long_film/L040/voice_hash.txt`). scene.py and chapters 2-5 untouched. Chapter 6 and the finale were built in a scratch
+copy (`scratchpad/L040/s4/dev/L040_amul`; audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (`chapters/ch06.py`, VI · WHY IT WORKED, lines 78-93; row 6, y 15,000, LEFT, 6A at x 27,000 ... 6F at 0)
+- **6A (78-79) WHY IT WORKED** (ghost until "worked"): 1C's chain recalled pale (1945 · 1C: four village cans -> CONTRACTOR ->
+  MIDDLEMAN -> POLSON, PRIVATE BUYERS IN BETWEEN) and struck through neel on "owned"; THE FARMERS' OWN ROUTE draws on below it
+  from "owned" (five cans -> a SOCIETY tin sign -> the union's dairy tank -> a jute sack and a drum (the BRAND's goods, generic) ->
+  a MARKET pin), a lime hand print at every step; UNION DAIRY on "dairy", BRAND on "brand", MARKET lit on "market"; EVERY STEP
+  OWNED BY THE FARMERS · NDDB · THE ANAND PATTERN on "customer". Right column (II-IV recalled, each lit on its word): the dryer
+  (THE DRYER · FOR BUFFALO MILK · 1955) on "technology", the federation's tin-roofed depot (ONE SELLER · UNIONS MARKET JOINTLY) on
+  "unions", the ballot box (AN ELECTED BOARD · IT HIRES THE MANAGERS) on "managers".
+- **6B (80-81) OUTSIDE MONEY · TWICE** (ghost until "Outside"): 2D's three aid crates (cans, gear, drawings) open again on
+  "powder" (1955 · POWDER + BUTTER PLANT / UNICEF · NEW ZEALAND · FAO · AMUL DAIRY · HISTORY PAGE); 4C's three sacks and two
+  drums light on "Operation" (1970–1996 · OPERATION FLOOD / EEC GIFT VIA THE WFP / WORLD BANK LOANS · NDDB · OPERATION FLOOD ·
+  WORLD BANK OED · 1998); a low lime-washed compound wall around a little yard of ten cans, its gate barred, dashed arrows
+  stopping at it (A PROTECTED MARKET · INDIAN DAIRY · ILLUSTRATION; the CARE section's own "a protected market") edges neel on
+  "sheltered"; S. NARAYANAN · ECONOMIST on "Narayanan" and **R9**, her words on a RecCardLate (THE INDIA FORUM · 2 DEC 2019:
+  "…nurtured in a context where / Indian dairy was sheltered / from global competition…"), revealed on "Narayanan", marked on
+  "sheltered" / "global".
+- **6C (82-84) NOT EVERYWHERE** (ghost until "everywhere"): six lime prints of the pattern's stamp (ILLUSTRATION · COPIES); three
+  crack and wash out to dashed outlines on "everywhere" (`WashedPrints`); WORLD BANK OED · 1998 (pale title) lights STATE
+  INTERFERENCE / IN APPOINTMENTS, STAFFING, PRICES on "interference"; CRITICS · AS S. NARAYANAN REPORTS · 2019 lights POLITICS ·
+  CULTURE · CASTE on "caste"; **ANSWER C**: a NEW `SealedCan` C (lit on "everywhere") is cut open on "caste" and ringed
+  (`ctx.answer_C`; chit C · ANSWERED / STATE INTERFERENCE, / LOCAL POLITICS, CASTE; 1B's three stay sealed); **R10** (her words,
+  S. NARAYANAN · THE INDIA FORUM · 2 DEC 2019: "…increased the burden on women…") revealed on "writes", marked on "burden"; **R11**
+  (CITED BY S. NARAYANAN · 2 DEC 2019: "…'behave like multinationals'…") revealed on "Observers", marked on "multinationals". No
+  state government, party or minister named; the 2015 example is not shown (the voice does not give it).
+- **6D (85-87) THE BOARD · 2006** (ghost until "board"): the federation's board as 12 blank union plaques (`SignGrid`); GCMMF
+  BOARD · 12 UNION CHAIRMEN (pale) lights NO-CONFIDENCE MOVE BY MOST OF THEM on "majority" (a ping over the plaques); V. KURIEN
+  (pale) lights GCMMF CHAIRMAN · 1973–2006 / ROLE AND DATES ONLY on "Kurien"; RESIGNED / 20 MAR 2006 stamped in lime on
+  "resigned"; UNI · 20 MAR 2006 · ACCEPTED 24 MAR 2006. No motive, no other name, no honorific. **COSTS · DEC 2026** (ghost until
+  "Costs"; AS REPORTED · DESHGUJARAT · 2 DEC 2026 on "December"): two horizontal bars on ONE axis from 0 % (0 4% 8% 12%, RISE IN
+  ONE MONTH · ONE AXIS FROM 0): FAT PRICE · PER KG (pale) · ₹875 TO ₹895 on "price", its bar grows and **+2.3%** lands on "two
+  point"; FEED · 70 KG BAG · ₹1,720 TO ₹1,920 on "seventy-kilo", **+11.6%** on "eleven" ("+?.?%" / "+??.?%" before); ONE UNION,
+  ONE MONTH / AMUL DAIRY (KAIRA UNION) · FROM 1 DEC 2026 on "report".
+- **6E (88)**: **R12**, Kurien's own caution on a big RecCardLate (V. KURIEN · 1987 · QUOTED IN HIS MAY 2004 CASE STUDY:
+  "Operation Flood is not an all / purpose poverty removal program."), words on "Operation", marked on "not" and "poverty"; HIS
+  OWN CAUTION (pale) / V. KURIEN · NDDB CHAIRMAN 1965–1998 / ROLE AND DATES ONLY on "Kurien"; 4C's gift (two sacks, a drum ·
+  OPERATION FLOOD · 1970–1996) beside it.
+- **6F (89-93) FOUR LESSONS** (ghost until "lessons"; GENERAL LESSONS · NOT ADVICE): four numbered objects laid out dim, each lit
+  with its neel numeral and its title on its line (rule 5: re-worded): **1 OWN THE ROUTE** · FARM TO CUSTOMER (a can, a milk route,
+  a MARKET sign, a hand print) on "owns"; **2 POOL TO BARGAIN** · MANY CANS, ONE SELLER (six small cans pour into one big can) on
+  "bargaining"; **3 FIX THE BOTTLENECK** · LIKE THE 1955 DRYER (a dryer starts) on "bottleneck"; **4 CHECK SOURCE AND DATE** ·
+  EVERY FIGURE DATED (a claim chit stamped SOURCED · DATED) on "claim"; FOR EDUCATION ONLY / AMUL IS A CO-OPERATIVE, NOT A LISTED
+  COMPANY printed in the world from "lessons" (9 s before line 93 ends); the neel arrow out LEFT on "date"; Veil at E(93) + 0.1.
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(93) + 0.1 (U6 = `PAYOFF_OVERRIDE[6]`: CLOSED VI · WHY IT WORKED / OWNERSHIP · A DRYER ·
+  ONE SELLER / AND ITS LIMITS, EACH DATED), held E + 0.50 .. E + 1.00 (zoom 0.62-0.63); the lift-off 440.31 -> 441.86 s (=
+  L(94) - 0.45; 1.55 s): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole yard at `ctx.Z_END`, centred
+  at `ctx.END_AT` (6.9-53 % across, 20-56 % down). Every station's small type fades from t_go + 0.25 (Txt / Num get a t_out; other
+  items through `items.type_fade`; U6's at t_go + 0.7): 1A's hook question fades with it (rule440: line 94 is clean now); the
+  veils lift (the six rows read evenly, the J boards' numerals and titles stay); the legend card is left out
+  (`ctx.board.legend = ()`).
+- Line 94: 1A's 1948 can (the true-scale speck on pool 1) ringed and glinting; above the yard a drawn can beside **1948 · 2
+  VILLAGE SOCIETIES** (Baloo, 25 px caps) on "two". Line 95: **TODAY · ≈ 18,600 VILLAGE SOCIETIES** (neel, 25 px caps) with
+  AMUL.COM · READ 31 DEC 2026 (20.5 px) beside 1A's 12.4 pools drawn small, on "eighteen"; on "three" 1A's pools glow neel
+  (`GlowBox`) and **3.1 CRORE L A DAY = 12.4 POOLS** (neel, 25 px) with FY2025-26 · GCMMF · 5 APR 2026 lands under the yard.
+- From L(94) + 0.1 the closing rows (66.7 / 69.8 / 72.8 % down): FOR EDUCATION ONLY (27 px caps) / AMUL IS A CO-OPERATIVE, NOT A
+  LISTED COMPANY / ALL ₹ FIGURES NOMINAL UNLESS MARKED COMPUTED (about 22 px caps: Hind Vadodara's width allows no more left of
+  54 %; `F.END_ROWS` split at its " · "). Everything ends left of 53.5 % (asserted for the landing and the end zoom). The
+  frame-fixed `ctx.disclaimer` is never shown. End captions centred under the yard at 30 % and kept left of 58 %
+  (`burn_captions_end.py`).
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py` synthesises
+  THE OTLA AT DAWN's world and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **194 cues** after the word guard
+  (17 turned down, 4 left out): yard 46 (a village at first light under the whole film: a soft open-air bed 80-500 Hz, sparse soft
+  birds, a far cow bell, in some segments a cycle bell down the lane or a hand pump's creak; 12 s segments every 10 s from the end
+  of line 1; **the birds, bells and pump sound only in the pauses between words** (`yard(at=)` checks words.json): they sit in the
+  voice's band), air 47 (camera glides; the lift-off), chit 34 (chits laid down with their pebble), stamp 13, tap 7 (pins, tokens),
+  tin 6 (tin plaques, the J numerals repainted), chalk 6 (the U payoffs), sack 5, cans 4
+  (aluminium cans set down on the clay), coin 4, hum 4 (the dryer starting), lid 4 (a can's lid slid off), snip 3 (seal wires cut:
+  A, B part 2, C), page 3, crate 1, pole 1 (1D's bamboo pole), pat 3 (hand prints
+  pressed on the clay, in the pauses), drip 1, brush 1, pencil 1. Restraint as L036-L039 (one of a kind per
+  gap, at least 0.12 s between hits, no small tick on a line's first word, the board and the dated squeeze of lines 85-87 sparser
+  and softer: 0.6 gain, 1.5 s apart); the hook (line 1) is the voice alone; hits are nudged into the nearest gap between words; a
+  soft touch that finds no gap is left out if it sits in the voice's band or Whisper caught it (pencil, pour, brush, pat) or kept
+  at 0.4 × (cans, coins, drips, hum). No cash-register ding, no siren, no moo, no sting.
+- Score (`make_score.py`, made in code): **"first light in the village": soft handpan-like tones (struck steel: a fundamental, an
+  octave a few cents sharp and a faint twelfth, a palm thump, rolled), a lower handpan "ding" on the root, a warm bowed viola-like
+  line for the still moments and a very soft clay-pot (ghatam-like) tick at the can rhythm, in A major at 72 bpm**: I hopeful (A -
+  E/G# - F#m7 - Dmaj7), II strained (F#m - Dmaj7 - Bm7 - C#7sus4, the viola) then relieved from line 35 when the dryer works (A -
+  Dmaj9 - E - A, the pot enters), III steady over the A pedal (rising arpeggios, the pot), IV broad and building (Dmaj7 - E - C#m7 -
+  F#m7; arpeggios and the viola in its second half), V measured (A - E - D - E, a chord a beat), VI reflective (Dmaj7 - A/C# - Bm7 -
+  E, the viola), **turning to F-sharp minor for the limits** (lines 82-87: F#m - D - Bm - C#m) with **lines 85-87 held LEVEL** (the
+  viola alone, no new note, the pre-duck held; `mix_final.py`'s steady duck key), back to Dmaj7 - E - A/C# - D for 88-93; turns:
+  one rolled handpan chord on each payoff and the next chapter's root on the ding; the finale: Dmaj7 under the lift-off, E on
+  "two", F#m7 on "eighteen", **Amaj9 on "hands" (452.63 s)**: a slow roll up the chord, a low A, the viola's A, 4 dB lower after
+  the voice, faded with the picture. Low-passed at 3.2 kHz (energy above 4 kHz 5.8e-9 of the total); 8 dB pre-duck, −20 dB above
+  650 Hz under every word, soft words −12 dB, no new chord in the 0.45 s before a line. The ducked score stem measures **−38.1
+  LUFS** under the −15 LUFS mix. Not L025-L039's instruments, keys or tempi (the brief's example followed in spirit).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.72 (−1.4 dBTP at 0.76), the steady duck key over lines 85-87;
+  `--music audio/score.wav --music-db -6 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4`) ->
+  **−15.0 LUFS integrated, true peak −1.5 dBTP, LRA 2.2**. Per word (`word_mask35.py`, voice vs score + effects in 1-4 kHz, read
+  through ffmpeg so the 24-bit sfx.wav is read right): **0 of 1,374 words under 8 dB**, 4 under 10 dB. The ending fades cleanly (RMS −17 dB at 450 s,
+  −28 at 455, −39 at 457); the highest sample −1.55 dBFS.
+- Whisper medium.en (beam 5; soundfile -> numpy) on the mix, line by line (`mix_check35.py`): the first full pass (mean 0.949)
+  found four lines heard worse in the mix than in the bare voice: **16** ("note merchants": a pencil touch under "milk merchants";
+  left out) and **48** ("role" for "rule"), both heard right on the final mix; **62** (spelling only: "cooperatives", "The cost?");
+  **40** ("pours nook" for "pours milk"): a voice-only pass through the same mix chain (no score, no effects) hears "nook" too, as
+  stage 1's medium.en did on the take: the frozen voice's own, not masking. The score was set 1 dB lower (−6) after a test showed
+  line 16 flipping on the borderline. The lines STATE asked for, on the final mix: **2** "3.1 crore liters a day" (medium writes
+  Amul "AMOL" here, as in the bare voice), **19** "Tripu Vanda's Patel" (= the bare voice), **34** "Amol says" (= the bare voice;
+  spoken "Amool"), **71** "the Amul brand ... over one lakh crore rupees" exact, **95** "3.1ql of milk a day" in the mix and worse in
+  the bare voice clip ("crore" is Whisper's blind spot, as stage 1 found; the captions read "3.1 crore litres"). A last full pass on the next-to-final
+  mix (`scratchpad/L040/s4/mix_check_final.json`): **mean 0.949**, 54 of 95 lines at 0.97 or more, every other line hearing the same
+  in the bare voice (number formats, "liters" / "tons", "Kurian / Korean", "Kyra" for Kaira, "Samarka", "Dulaalaya", "AMOL" in
+  one model, "18 milk sheds") except **6** ("nulk testers": soft palm pats under "milk"; pats under words left out, then heard
+  right), **40** (the voice's own, above) and **62** (spelling only). The final mix was checked again on lines 6, 16, 40, 48: all
+  heard right except 40's "nook" (and "buffalos" spelled so in 6). No word is masked by the effects or the score.
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_six.jpg`, `out/review_turns.jpg`,
+  `out/review_end.jpg`, `out/landcheck_ch06.jpg`): the three open questions are answered the same way (a NEW sealed can lit,
+  its wire snipped and its lid slid off on the answer, ringed: A in 2F, B in 3D and 5D, C in 6C), 5F's sealed C hands over to
+  6C, 1B's three stay sealed; 1C's chain returns in 6A without its middlemen; 2D's crates and 4C's sacks and drums return in 6B
+  (and 4C's gift in 6E); 3F's stamp prints return in 6C (three wash out); 2E's dryer, 3C's depot and 3B's ballot box return in
+  6A's right column and 6F; 1A's one can and 12.4 pools glow in the finale; the RECREATION cards keep one style (R1-R12); every U
+  payoff and J numeral reads (U1-U6 are read whole as the camera glides down; J2-J6 repainted). Chapters 2-5 needed no change;
+  chapter 1 only the optional 1B polish (done before the render). U2-U5 keep their payoffs (U2's "ANSWER A: A DRYER FOR BUFFALO
+  MILK" read again: consistent with A, the winter surplus); U6 is overridden.
+- The cut: `camcmp39.py` (camera and focus identical for frames 10,500-10,883 with the placeholder chapter 6 and the real one)
+  and `pixcmp39.py` (frames 300, 1,200, 10,500, 10,850 pixel-identical; frame 10,883, the last before the cut, differs by at most
+  3 levels in 4,472 pixels: its motion-blur sub-frames reach past the turn's mid-point; invisible in a whip frame), so chapters 1-5
+  were rendered while chapter 6 was built and the parts join without a seam.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 30 chunks of ~450-475 frames, a fixed cut at frame 10,884 (362.8 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 24 chunks rendered while chapter 6 was built (3,210 s on 3 workers); the 6
+  chunks of chapter 6 and the finale in 686 s; after the review three of them (c025, c026, c028) re-rendered (347 s); joined
+  losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 13,737 frames, 457.90 s (7:37.9), 1920x1080, 30 fps, 1.52 GB**;
+  re-muxed (stream copy) with each later mix; `out/final_captions.mp4` and `output/L040_amul.mp4` were likewise re-muxed with the
+  last mix (the pats change; noise_scan 0 / 1830 on both). The chunks were deleted once the final files existed and were reviewed
+  (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders missing chunks, but needs all 30 to join again).
+- Reviewed on the render: 24 evenly spaced frames, every station named in the brief (1A, 1B, 1C, 1D, 1F, 2B, 2C, 2D, 2E, 2F, 3B,
+  3C, 3E, 4B, 4C, 4D, 4E, 5A, 5B, 5D, 5E), 6A-6F at two moments each, every turn (U1-U5, J2-J6, U6, the lift-off), the landings of
+  VI and the finale (+2.3%, +11.6%, 1948, ≈ 18,600, 3.1 CRORE, can C: "?" or nothing before the word, the figure at once, nothing
+  between) and the end window (12 frames 442.0-457.7 s). **End screen measured** (`endcheck35.py`, the right 40 %, full height,
+  every 0.5 s from 441.908 s on `out/final.mp4`): only the dark earth: the largest local edge 6.1 luminance levels (grain; a
+  content frame gives 61), mean luminance 19.5.
+- Found and fixed on the render (c025, c026, c028 re-rendered): 6C's WORLD BANK chit was too short for its third line (270 -> 300
+  world px); 6F's SOURCED · DATED stamp sat over the claim chit's title (moved lower). Found and fixed during the build
+  (dev probes and 1080p stills, before the render): 6A's old-chain chits under 20 px (wider chits, size 72); 6B's source line ran
+  under the quote card and its role line off the frame (split; S. NARAYANAN · ECONOMIST right-aligned; the card narrower with THE
+  INDIA FORUM · 2 DEC 2019 as its header); 6C's prints over their label (label moved right) and the answer chit's subs shrunk
+  (shorter subs); 6D's plaques drawn huge (plaque size 180 x 96), the RESIGNED stamp over the chair chit (moved right, lime), the
+  12 % tick under the axis title (the title moved under the ticks), the bar labels on the axis line (moved right), the right half
+  bare during line 85 (the bar names laid out pale from arrival); 6E's gift label against the card (moved under the gift); 6F's
+  MARKET sign at 10 px and the stamp at 17 px (bigger), lesson 4's title past the margin (columns shifted, size 76); the finale's
+  pools icon over TODAY (smaller); rule 5: "1955 · THE POWDER PLANT" -> 1955 · POWDER + BUTTER PLANT (line 80), "OBSERVERS SHE CITES"
+  -> CITED BY S. NARAYANAN (line 84).
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the yard at
+  30 % and kept left of 58 %; a figure never split from its unit (3.1 / crore, 18,600 / village); names never split: Sudha
+  Narayanan, Tribhuvandas Patel, Verghese Kurien, Amul Dairy, World Bank, New Zealand, Colombo Plan, Operation Flood, World Food
+  Programme, European Economic Community, National Dairy Development Board) -> **`out/final_captions.mp4`** (1.35 GB, 13,737 frames, 728 s on 3 workers; the caption burner's parts in `out/burn` deleted); `out/captions.srt`
+  (258 cues; text from script.json: Amul, Kaira, Anand, Samarkha, Polson, Kurien, Dalaya, UNICEF, FAO, NDDB, GCMMF, "lakh",
+  "crore", "litres", 3.1 crore, 18,600, 253.81 million tonnes, 2.3%, 11.6%, whatever Whisper hears). `tools/noise_scan.py
+  out/final_captions.mp4`: **0 / 1830**.
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L040/s4/thumb/cmp540.png`, `cmp540b.png`): (a) the hook frame on 1A at 21.1 s (stage 1's
+  pick), 21.6, 21.9 and **22.1 s** (everything landed and still: the question underlined, the 1948 can ringed as a speck on pool 1),
+  22.6 s (already moving: rejected); (b) 1F's ×20 frame (94.0 s). `tools/film_thumb.py` takes a long film's frame as is (time
+  only): no tighter framing exists. **Chosen: (a) at `thumb_t` 22.1 s**: HOW DID / 250 LITRES A DAY / BECOME 3.1 CRORE? in big
+  Baloo (the title's own question), JUNE 1948 · ≈ 250 L, 3.1 CRORE in neel with FY2025-26 · GCMMF · 5 APR 2026 (the dated "today"
+  figure keeps its date), ×1,24,000 and 12.4 OLYMPIC POOLS with the pools of milk; nothing mid-move, no '?', no person, no logo, no
+  brand colours. (b) tells only the 1948 half of the promise, in smaller type. (5B's 12.4 pools frame was not needed: 1A carries
+  the same pools plus the question.)
+- `python3 tools/film_spec.py films/L040_amul` -> `pipeline/specs/L040_amul.json`, `output/L040_amul.mp4`
+  (re-encoded crf 21 from the captioned master: 786 MB, 457.90 s, 1920x1080, 13,737 frames; noise_scan 0 / 1830),
+  `output/L040_amul_thumb.png` (1324 x 745, 1.84 MB < 2 MB; looked at, at 540 px), `output/L040_amul_chapters.txt`: **17 chapters,
+  the first at 0:00, the shortest 11 s**: 0:00 How did Amul start? · 0:23 Three questions · 0:40 1945: Bombay's milk and the
+  middlemen · 0:56 1946: the milk strike · 1:21 1948: 250 litres, then 5,000 · 1:39 Too much winter milk · 2:04 1955: powder from
+  buffalo milk · 2:48 The Anand pattern: who owns what · 3:18 Who runs it · 3:52 Operation Flood · 4:10 Paid for by gifted milk
+  powder · 4:37 India's milk, then and now · 5:15 Amul today, with dates · 5:44 Does the money reach farmers? · 6:03 Why it worked ·
+  6:14 Where it falls short · 7:04 Four lessons, and back to 1948 (meta.json's titles unchanged: plain and searchable).
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-02-05T18:00:00Z")` builds it (`measure_desc40s4.py`, `scratchpad/L040/s4/description_final.txt`): **3,570
+  bytes** (under the 4,700 asked; limit 5,000); the localized ones 3,905-4,371 bytes (hi the longest). meta.json's description is
+  stage 1's (the dated "today" figures with GCMMF 5 Apr 2026, BAHS 2026 released 26 Nov 2026 and amul.com read 31 Dec 2026; the
+  80% as GCMMF's own statement of 11 Nov 2026, not an independent audit; the different measures; the computed-figures note; "All ₹
+  figures nominal unless marked computed"; short sources with dates; "For education only. Amul is a co-operative, not a listed
+  company."): not changed. The research files are untouched.
+
+### Checked (stage 4; final code, final timing)
+- `checks40.py films/L040_amul 360 458 0.25`: **0 findings** (chapter 6, the 5 -> 6 turn, the U6 turn, the lift-off, the end
+  screen); `checks40.py films/L040_amul 0 458 0.25`: **0 findings** (1,607 hold times, the whole film). `rule440.py films/L040_amul
+  1 95`: only the accepted exceptions (line 2's hook "250 LITRES A DAY"; the quotes on RECREATION cards: 16, 30, 37, 47, 48, **81,
+  83, 84, 88**); line 94 is clean now (1A's question fades in the lift-off). `make_beats.py`: **0 warnings**. `python3
+  films/L040_amul/facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt` (9 of 9).
+- `out/contact_ch06.jpg` (17 stills), `out/contact_ch07.jpg` (the finale, with the lift-off) and `out/strips_ch06.jpg` (5F -> U5 ->
+  J6 -> 6A, every station move, 6F -> U6 -> the lift-off) from the final code; the review sheets from the render.
+
+### Unsure (stage 4)
+- **Judged without playback**: the effects and the score by measurement only (levels, the voice band per word, Whisper on the mix).
+  Whether the handpan reads as a soft handpan rather than a bell, the viola as a bowed viola rather than an organ, the clay pot as
+  a ghatam tick rather than a knock, and the yard's birds as birds rather than whistles, is the owner's ear (`make_score.py`'s mix
+  line `H * 0.70 + D * 0.60 + VA * 0.45 + G * 0.25 + FIN * 0.80`; `finale._sound` yard gain 0.022, the guard's floor 0.010).
+- **Line 40** "pours milk" is heard "pours nook" by medium.en on the final mix and on the voice alone through the same mix chain
+  (no score, no effects): the frozen voice's own (stage 1 saw it on the take); worth one listen. Line 95's "crore" is Whisper's
+  blind spot (the words are there; the captions read "3.1 crore litres"); line 19's "Tribhuvandas" is heard as syllables.
+- **The closing rows are about 22 px caps** (FOR EDUCATION ONLY 27 px): the brief asks for about 28 px, but Hind Vadodara is wide:
+  AMUL IS A CO-OPERATIVE, NOT A LISTED COMPANY and ALL ₹ FIGURES NOMINAL UNLESS MARKED COMPUTED (44 characters each) fit left of
+  53.5 % only at about 22 px; `F.END_ROWS[0]` is split at its " · " into two rows.
+- **6B's yard wall** (A PROTECTED MARKET) is an ILLUSTRATION of Narayanan's point, worded from the research's own CARE section
+  ("a protected market"); her exact words are on R9. **6C's 2015 example** (₹4 a litre cheaper) is not shown: the voice does not
+  give it and the state would have to be named. **6D's "MOST OF THEM"** stands for UNI's "majority of the board members" (no
+  count is in the research; no plaque is singled out).
+- **The 12 plaques in 6D** are the 12 union chairmen who formed the board in March 2006 (UNI); 4D's ladder showed 12 UNIONS · 2006.
+- **U6 is overridden** (`PAYOFF_OVERRIDE[6]`: OWNERSHIP · A DRYER · ONE SELLER / AND ITS LIMITS, EACH DATED): stage 1's draft
+  repeated lesson 1 word for word.
+- **The cut frame 10,883** differs from the real chapter-6 build by at most 3 levels (motion-blur sub-frames past the turn's
+  mid-point; a whip frame): accepted.
+- **Disk**: 8,003 MiB free at the end (df -h: 7.8G): this film's masters are bigger than L039's (`out/final.mp4` 1.52 GB,
+  `out/final_captions.mp4` 1.35 GB, `output/L040_amul.mp4` 786 MB). To stay at 8 GB the deterministic derived files
+  `audio/score.wav` (make_score.py) and `audio/mix_music.wav` (mix_final.py --stems) were deleted after the mix; `audio/sfx.wav`,
+  `audio/mix.m4a` and the cue lists are kept. The 720p drafts, the render chunks and the caption parts were deleted.
+- `pipeline/briefs/looks_used.txt` is still not edited (pipeline is read-only for film stages): add THE OTLA AT DAWN when the film
+  ships.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_score.py`, `make_sfx.py`, `mix_final.py`, `burn_captions_end.py`,
+  `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`, `out/final_chunks.json`,
+  `out/review_*.jpg`, `out/landcheck_ch06.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/strips_ch06.jpg`,
+  `out/captions.srt`.
+- `items.py`: `WashedPrints`, `YardWall`, `GlowBox`, `Glint`, `CanIcon` (at the END; nothing above changed but the docstring).
+- `facts.py` STAGE-4 BLOCK (asserted from the blocks above and the research docstring / CARE / STORY): `S6A_*` ... `S6F_*`
+  (incl. the quotes `S6B_Q`, `S6C_Q`, `S6E_Q` asserted word for word), `S6D_FAT` / `S6D_FEED` (₹875 TO ₹895 · +2.3%, ₹1,720 TO
+  ₹1,920 · +11.6%, asserted against KAIRA_FAT_PRICE_DEC26), `PAYOFF_OVERRIDE` (U5 kept, U6 added), `SF_94`, `SF_95A`, `SF_95B`
+  (+ subs). No new research; no figure typed by hand.
+- Helpers (in `scratchpad/L040/tools/` and `tools/long_film/L040/`, README updated): `insert_block40_s4.py`, `heroes40_s4.py`,
+  `facts/stage4_block.py`, `items/stage4_items.py`, `review40.py`, `camcmp39.py`, `pixcmp39.py`, `mix_check35.py` (now with
+  `IDS=`), `measure_desc40s4.py`, `cuekinds38.py`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L040_amul; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -6 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (24-bit; + the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 30 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3                   # then rm -r $P/out/burn
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
 
 ## Done (stage 3, 31 Dec 2026)
 
@@ -655,8 +935,8 @@ Station plan (refined from LAYOUT.md): 5A = 69-71, 5B = 72, 5C = 73, 5D = 74-75 
 | 3 III The Anand pattern | `chapters/ch03.py` | 39-51 | 168.65 | 229.65 | 61.0 s | 193 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV Operation Flood | `chapters/ch04.py` | 52-68 | 232.45 | 312.92 | 80.5 s | 251 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V Amul today | `chapters/ch05.py` | 69-77 | 315.71 | 361.04 | 45.3 s | 141 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI Why it worked, and its limits | `chapters/ch06.py` | 78-93 | 363.84 | 439.31 | 75.5 s | 228 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 94-95 | 442.31 | 452.86 | 10.5 s + 5.05 s tail (end 457.91) | 38 | U6, then the lift-off to the whole yard | placeholder (stage 4) |
+| 6 VI Why it worked, and its limits | `chapters/ch06.py` | 78-93 | 363.84 | 439.31 | 75.5 s | 228 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 94-95 | 442.31 | 452.86 | 10.5 s + 5.05 s tail (end 457.91) | 38 | U6, then the lift-off to the whole yard | BUILT (stage 4) |
 
 Total 457.908 s (7:37.9), 1,374 spoken words, 95 lines; end screen 441.908-457.908.
 Word balance per stage: stage 1 (lines 1-23) 309 words / 96.4 s; stage 2 (24-51) 407 / 130.1 s; stage 3 (52-77) 392 / 128.6 s;
@@ -847,6 +1127,9 @@ Stage 2 wrote: `insert_block40_s2.py` (+ `facts/stage2_block.py`: the STAGE-2 BL
 `heroes40_s2.py` (hero / typed of lines 24-51; asserts the voice fields), `itemtest40.py` (renders items alone on plain clay for
 a quick look: `python3 itemtest40.py OUT.png "[I.BuffaloTop(700, 700, 900, 0)]"`). All in both places (scratchpad and
 `tools/long_film/L040/`, README updated).
+Stage 4 wrote: `insert_block40_s4.py` (+ `facts/stage4_block.py`), `heroes40_s4.py`, `items/stage4_items.py`, `review40.py`,
+`measure_desc40s4.py`, and copied L039's `camcmp39.py`, `pixcmp39.py`, `mix_check35.py` (now with `IDS=`), `cuekinds38.py`: all in
+both places (README updated). The film folder holds the stage-4 pipeline (see "Rebuild (stage 4's commands)").
 Stage 3 wrote: `insert_block40_s3.py` (+ `facts/stage3_block.py`: the STAGE-3 BLOCK; protected base = stage 2's md5
 045e55e3...), `heroes40_s3.py` (hero / typed of lines 52-77; asserts the voice fields). Both in the scratchpad and in
 `tools/long_film/L040/` (README updated). Stage 4: copy them as `insert_block40_s4.py` (protected base 3d59d600...) and
@@ -906,8 +1189,9 @@ Stage 3 wrote: `insert_block40_s3.py` (+ `facts/stage3_block.py`: the STAGE-3 BL
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-77); B part 2 (5D); 1B's buffalo fixed; STAGE-3 BLOCK in
       facts.py; hero / typed 52-77; R7-R8; contact sheets, strips, landing sheets, 720p drafts with frames sheets; checks40 0
       findings (0-365 s), rule440 lines 52-77 clean, make_beats 0 warnings; helpers in `tools/long_film/L040/`.
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 78-93; C in 6C) and the finale (`chapters/finale.py`, 94-95), continuity, sound,
-      the full render, thumbnail, pipeline files.
+- [x] Stage 4: chapter VI (`ch06.py`, lines 78-93; C in 6C) and the finale (`chapters/finale.py`, 94-95), continuity, sound and
+      score, the full 1080p render and its review, captions, thumbnail (`thumb_t` 22.1), pipeline files (`tools/film_spec.py`);
+      checks40 0 findings (0-458 s), rule440 only the accepted exceptions, make_beats 0 warnings; helpers in `tools/long_film/L040/`.
 - [ ] The owner: listen once, commit, upload / schedule (Fri 5 Feb 2027, 23:30 IST = 2027-02-05T18:00:00Z); set the 098_amul
       Short's "Related video" to this film once public (Studio only); add THE OTLA AT DAWN to `pipeline/briefs/looks_used.txt`
       (pipeline is read-only for film stages): "THE OTLA AT DAWN: a Gujarati village milk society's yard from above at first

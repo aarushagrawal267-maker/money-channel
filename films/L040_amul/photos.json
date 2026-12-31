@@ -100,6 +100,38 @@
    "words": "Under the Amul cooperative structure, 80% of the revenue generated from consumers is returned to its 3.6 million (36 lakh) milk producers.",
    "source": "GCMMF statement, 11 Nov 2026, as reported by DeshGujarat [GCMMF-PRICE-NOV26] (GCMMF's own figure, not an audit)",
    "label": "RECREATION · REAL WORDS"
+  },
+  {
+   "id": "R9",
+   "station": "6B",
+   "item": "RecCardLate",
+   "words": "…nurtured in a context where Indian dairy was sheltered from global competition…",
+   "source": "Sudha Narayanan (economist), 'After the Flood: Indian dairy and the legacy of the White Revolution', The India Forum, 2 Dec 2019 [TIF-2019] (a fragment)",
+   "label": "RECREATION · REAL WORDS"
+  },
+  {
+   "id": "R10",
+   "station": "6C",
+   "item": "RecCardLate",
+   "words": "…increased the burden on women…",
+   "source": "Sudha Narayanan, The India Forum, 2 Dec 2019 [TIF-2019] (a fragment: Operation Flood \"increased the burden on women\")",
+   "label": "RECREATION · REAL WORDS"
+  },
+  {
+   "id": "R11",
+   "station": "6C",
+   "item": "RecCardLate",
+   "words": "…'behave like multinationals'…",
+   "source": "Sudha Narayanan, The India Forum, 2 Dec 2019 [TIF-2019], citing observers (\"Several observers have pointed out\") (a fragment)",
+   "label": "RECREATION · REAL WORDS"
+  },
+  {
+   "id": "R12",
+   "station": "6E",
+   "item": "RecCardLate",
+   "words": "Operation Flood is not an all purpose poverty removal program.",
+   "source": "Verghese Kurien, 1987, quoted in his World Bank case study 'India's Milk Revolution', May 2004 [KURIEN-WB-2004]",
+   "label": "RECREATION · REAL WORDS"
   }
  ]
 }

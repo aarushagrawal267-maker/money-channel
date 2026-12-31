@@ -143,27 +143,45 @@ appear here only, briefly, never its jugs, cans-as-farmers drawing, "about a thi
 - 5D (76) twenty pools (or twenty drops) with ONE lit: ≈ 1 LITRE IN 20 OF INDIA'S MILK (COMPUTED · APPROXIMATE).
 - 5E/5F (77) hand-off (NEXT: VI).
 
-**VI · WHY IT WORKED, AND ITS LIMITS** (lines 78-93, row 6, y 15,000, LEFT) — stage 4. Pays OPEN QUESTION C.
-- 6A (78-79) why it worked: 1C's chain redrawn without the middlemen (the farmers own every step to the customer); the dryer,
-  one brand, an elected board.
-- 6B (80-81) outside money at both moments (the 1955 crates, the Operation Flood sacks); SHELTERED FROM GLOBAL COMPETITION
-  (Narayanan, 2 Dec 2019, her words).
-- 6C (82-84) copies struggled: STATE INTERFERENCE (World Bank OED, 1998), POLITICS, CULTURE, CASTE (Narayanan, 2019); THE
-  BURDEN ON WOMEN; "BEHAVE LIKE MULTINATIONALS" (observers she cites; 2015 Andhra Pradesh) - each attributed and dated;
-  **answer C**: a NEW `SealedCan` C opened.
-- 6D (85-87) 20 MAR 2006 (UNI): a majority of the board moved against him; he resigned (dated facts only); Dec 2026: price per
-  kg fat ₹875 -> ₹895 (+2.3%) vs a 70 kg feed bag ₹1,720 -> ₹1,920 (+11.6%) · AS REPORTED · ONE UNION, ONE MONTH.
-- 6E (88) "Operation Flood is not an all purpose poverty removal program." (1987) on a RECREATION card.
-- 6F (89-93) FOR EDUCATION ONLY · AMUL IS A CO-OPERATIVE, NOT A LISTED COMPANY (in the world); four lessons as objects (rule
-  5: not the spoken words); the turn to U6.
+**VI · WHY IT WORKED, AND ITS LIMITS** (lines 78-93, row 6, y 15,000, LEFT) — BUILT (stage 4, `chapters/ch06.py`). Pays OPEN
+QUESTION C.
+- 6A (78-79) WHY IT WORKED: 1C's chain recalled pale (1945: VILLAGES -> CONTRACTOR -> MIDDLEMAN -> POLSON) and struck through
+  neel on "owned"; below it THE FARMERS' OWN ROUTE draws on (village cans -> SOCIETY sign -> the union's dairy tank -> generic
+  products (BRAND) -> a MARKET pin), a hand print at every step (EVERY STEP OWNED BY THE FARMERS · NDDB); right: the dryer
+  (FOR BUFFALO MILK · 1955) on "technology", the federation's depot (ONE SELLER · UNIONS MARKET JOINTLY) on "unions", the
+  ballot box (AN ELECTED BOARD · IT HIRES THE MANAGERS) on "managers".
+- 6B (80-81) OUTSIDE MONEY · TWICE: 2D's three aid crates open again on "powder" (1955 · POWDER + BUTTER PLANT · UNICEF · NEW
+  ZEALAND · FAO); 4C's sacks and drums light on "Operation" (1970–1996 · OPERATION FLOOD · EEC GIFT VIA THE WFP · WORLD BANK
+  LOANS); a lime-washed compound wall around a little yard of cans (A PROTECTED MARKET · ILLUSTRATION, dashed arrows stopping
+  at it) edges neel on "sheltered"; R9 (Narayanan's words, THE INDIA FORUM · 2 DEC 2019) on "Narayanan".
+- 6C (82-84) NOT EVERYWHERE: six lime prints of the pattern, three wash out on "everywhere" (`WashedPrints`); WORLD BANK OED ·
+  1998: STATE INTERFERENCE on "interference"; CRITICS · AS S. NARAYANAN REPORTS · 2019: POLITICS · CULTURE · CASTE on "caste";
+  **answer C**: a NEW `SealedCan` C cut open on "caste" and ringed (`ctx.answer_C`; C · ANSWERED / STATE INTERFERENCE, / LOCAL
+  POLITICS, CASTE); R10 (her words, on "writes") and R11 (observers she cites, on "Observers"). No state government, party or
+  minister named; the 2015 example is not shown.
+- 6D (85-87) THE BOARD · 2006: 12 blank union plaques (GCMMF BOARD · 12 UNION CHAIRMEN; NO-CONFIDENCE MOVE BY MOST OF THEM on
+  "majority"); V. KURIEN · GCMMF CHAIRMAN · 1973–2006 (role and dates) on "Kurien"; RESIGNED · 20 MAR 2006 stamped on "resigned"
+  (UNI · 20 MAR 2006 · ACCEPTED 24 MAR 2006). COSTS · DEC 2026: two horizontal bars on ONE axis from 0 % (0-12 %): FAT PRICE ·
+  PER KG · ₹875 TO ₹895 with +2.3% on "two point", FEED · 70 KG BAG · ₹1,720 TO ₹1,920 with +11.6% on "eleven" ("?" before);
+  ONE UNION, ONE MONTH · AMUL DAIRY (KAIRA UNION) · FROM 1 DEC 2026 · AS REPORTED · DESHGUJARAT · 2 DEC 2026.
+- 6E (88) R12, Kurien's 1987 caution, on a big card (words on "Operation", marked on "not" / "poverty"); HIS OWN CAUTION · V.
+  KURIEN · NDDB CHAIRMAN 1965–1998; 4C's gift (two sacks, a drum) beside it.
+- 6F (89-93) FOUR LESSONS (GENERAL LESSONS · NOT ADVICE): four numbered objects lit one by one on lines 90-93: 1 OWN THE ROUTE
+  (a can, a milk route, a MARKET sign), 2 POOL TO BARGAIN (six small cans pour into one), 3 FIX THE BOTTLENECK (a dryer
+  starts), 4 CHECK SOURCE AND DATE (a claim chit stamped SOURCED · DATED); FOR EDUCATION ONLY / AMUL IS A CO-OPERATIVE, NOT A
+  LISTED COMPANY printed in the world from "lessons"; the neel arrow out LEFT on "date"; Veil at E(93) + 0.1.
 
-## The finale and the end screen (stage 4: `chapters/finale.py`; now a placeholder in scene.py)
+## The finale and the end screen (BUILT, stage 4: `chapters/finale.py`)
 
-- Line 93's 3.0 s gap is the turn onto U6 and the lift-off: ONE zoom about a fixed point to the whole yard at `ctx.Z_END`,
-  centred at `ctx.END_AT` (6-54 % across, 20-56 % down). Lines 94-95 are spoken over the whole yard: 1A's ONE CAN beside the
-  12.4 POOLS glow (callback): "1948: 2 VILLAGE SOCIETIES" and "TODAY: ≈ 18,600 VILLAGE SOCIETIES · AMUL.COM · READ 31 DEC
-  2026" (`F.SF_1948`, `F.SF_TODAY`), big enough to read in the whole-yard view, LEFT of 54 %.
-- **End screen**: `meta.json` `end_screen` = the last 16 s from L(94) - 0.4. From then nothing (no fixed overlay, no closing
-  row, no caption) may enter the right 40 % of the frame; keep every closing text left of about 54 % of the width.
-  Closing rows (`F.END_ROWS`): FOR EDUCATION ONLY · AMUL IS A CO-OPERATIVE, NOT A LISTED COMPANY / ALL ₹ FIGURES NOMINAL UNLESS
-  MARKED COMPUTED.
+- Line 93's 3.0 s gap: the turn onto U6 (CLOSED VI · WHY IT WORKED / OWNERSHIP · A DRYER · ONE SELLER / AND ITS LIMITS, EACH
+  DATED, chalked at E(93) + 0.1, held E + 0.50 .. E + 1.00), then ONE zoom about a fixed point (16 keys, smoothstep in log
+  zoom, 440.31 -> 441.86 s) to the whole yard at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across, 20-56 % down). Every
+  station's small type fades from t_go + 0.25 (1A's hook question with it), the veils lift, the legend card is left out.
+- Line 94: 1A's 1948 can (the speck on pool 1) ringed and glinting; above the yard a drawn can beside 1948 · 2 VILLAGE
+  SOCIETIES (25 px caps) on "two". Line 95: TODAY · ≈ 18,600 VILLAGE SOCIETIES (AMUL.COM · READ 31 DEC 2026) beside 1A's pools
+  drawn small on "eighteen"; on "three" 1A's pools glow neel and 3.1 CRORE L A DAY = 12.4 POOLS (FY2025-26 · GCMMF · 5 APR 2026)
+  lands under the yard. From L(94) + 0.1 the closing rows (66.7-72.8 % down): FOR EDUCATION ONLY / AMUL IS A CO-OPERATIVE, NOT
+  A LISTED COMPANY / ALL ₹ FIGURES NOMINAL UNLESS MARKED COMPUTED (about 22-25 px caps: Hind's width allows no more left of
+  54 %). Everything ends left of 53.5 % (asserted); the frame-fixed `ctx.disclaimer` is never shown.
+- **End screen**: `meta.json` `end_screen` = the last 16 s from L(94) - 0.4: the right 40 % is only the dark earth (measured on
+  the render with endcheck35.py); the end captions are centred under the yard at 30 % (`burn_captions_end.py`).

@@ -143,13 +143,13 @@ def build(film, doc, ctx):
     tq = [W(7, "sink"), W(8, "brand"), W(9, "everywhere")]
     for k, key in enumerate(("A", "B", "C")):
         letter, title, *subs = F.LOOPS[key]
-        cy = y - 520 + k * 510
+        cy = (y - 570, y - 30, y + 560)[k]                 # stage 4: B and C apart, so the dated brand note has room
         sc = add(SealedCan(x + 300, cy, 150, tB, letter, lit_t=tq[k]))
         ctx.loops.append(sc)
         chit(x + 620, cy, 1210, 330 if len(subs) == 2 else 400, tq[k] - 0.35, tq[k], title, subs, size=96, sub_size=76,
              sub_fonts=["condb"] * (len(subs) - 1) + ["cond"], sub_rgbs=[INK] * (len(subs) - 1) + [ACC_DK], title_rgb=ACC_DK)
-    txt(F.B_BRAND[0], x + 640, y + 255, 66, W(8, "brand"), rgb=FINK, font="condb")
-    txt(F.B_BRAND[1], x + 640, y + 320, 66, W(8, "brand"), rgb=FMUTE, font="cond")
+    txt(F.B_BRAND[0], x + 640, y + 262, 66, W(8, "brand"), rgb=FINK, font="condb")
+    txt(F.B_BRAND[1], x + 640, y + 327, 66, W(8, "brand"), rgb=FMUTE, font="cond")
     hold(L(6) + 0.35, E(9) - 0.2, x, y)
 
     # ======================================================================== 1C · BOMBAY'S MILK, 1945 (lines 10-13)

@@ -53,3 +53,17 @@ Stage 3 (31 Dec 2026):
                        045e55e38c3087920d85c1aefac4d12b: everything outside the STAGE-3 markers, the STAGE-2 BLOCK included)
   heroes40_s3.py       hero / typed of lines 52-77 (chapters IV-V); asserts the voice fields against script_voiced.json;
                        then run make_beats.py (0 warnings)
+
+Stage 4 (31 Dec 2026):
+  insert_block40_s4.py (+ facts/stage4_block.py: the STAGE-4 BLOCK; protected base = stage 3's facts.py md5
+                       3d59d600772e91e9e027971c4f355ae3: everything outside the STAGE-4 markers; FACTS=<path> targets a copy;
+                       writes atomically)
+  heroes40_s4.py       hero / typed of lines 78-95 (chapter VI and the finale); asserts the voice fields; writes atomically
+  items/stage4_items.py the items stage 4 appended to items.py (WashedPrints, YardWall, GlowBox, Glint, CanIcon)
+  review40.py          review sheets from the final render (24 frames, the stations, VI, the turns, the end window)
+  camcmp39.py, pixcmp39.py   (from L039) camera / pixel comparison of two builds before the render cut
+  mix_check35.py       Whisper medium.en (beam 5, soundfile -> numpy) on the final mix, line by line, with the bare voice
+  cuekinds38.py        the items' own sound cues counted by item class and kind
+  measure_desc40s4.py  the final description measured as pipeline/upload.py build_body builds it (with the chapters)
+  The film folder holds the stage-4 pipeline: render_final.py (chunked, resumable render), make_score.py, make_sfx.py,
+  mix_final.py, burn_captions_end.py; chapters/finale.py holds the sound plan (_sound).
