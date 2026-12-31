@@ -1,0 +1,683 @@
+"""Research for long film L042_india_salary (7-9 min, airs Wed 10 Feb 2027, 23:30 IST). Pillar earn_more. Fact base only: no script.
+
+New topic: what Indians really earn, explained plainly with official data, and why the "average salary" you see online misleads.
+The official source is MoSPI's Periodic Labour Force Survey (PLFS). IMPORTANT FINDING ON DATES: there is NO July 2024 - June 2025
+annual report. From January 2025 MoSPI revamped the PLFS sample and moved the annual survey to the CALENDAR YEAR; the latest annual
+report is "Annual Report, PLFS, 2025" (survey period January-December 2025), released 27 Mar 2026 (PIB / MoSPI press note); the file
+now on mospi.gov.in is a REVISED edition (PDF created 29 May 2026; the first file now answers 403). The monthly and quarterly
+bulletins that followed (latest quarterly: July-September 2026, released 10 Nov 2026) carry NO earnings data, only shares and rates.
+Core story in one line: the official average monthly earnings of a regular wage/salaried employee were Rs 22,699 in 2025 - but fewer
+than 1 in 4 Indian workers (23.6%) had such a job; 56.2% were self-employed (average gross earnings Rs 14,861 in the last 30 days) and
+20.2% were casual labourers (average Rs 453 a day). And an average is pulled up by a few: in the World Inequality Lab's estimates
+for 2022-23 the average adult income was Rs 2,34,551 a year but the median adult had about Rs 1,05,413, and "one would have to be at
+nearly the 90th percentile to earn the average income in India". Real pay of salaried workers barely moved 2022-2024 (prices ate
+almost all of the +11.1%), then rose about 3.5% in 2025, a year of unusually low inflation (COMPUTED with MoSPI's CPI).
+The script and film agents must use these figures and must not go beyond them. Researched 2026-12-31 (UTC). For education only.
+Not financial or career advice.
+
+Related films (go deeper, do not repeat):
+  090_real_hourly_wage (Short, US): $60,000 salary = $28.85/hour on paper, about $18.15/hour after tax, commute, unpaid extra time and
+          work costs (illustration). US-only; this film uses no $ figures and no "real hourly wage" device.
+  136_salary_negotiation_66 (Short, US): Pew Feb 2023 survey: 30% asked for more, 66% of askers got more than the first offer; $3,000 x
+          (1.03^30 - 1)/0.03 = $142,726. Negotiation is NOT this film's subject (no career instructions here).
+  149_degree_earnings_774 (Short, US): BLS 2025 medians: bachelor's+ $1,740 vs high school $966 a week, $774 gap. This film's
+          "what moves earnings" uses India's PLFS OCCUPATION table (PLFS does not tabulate earnings by education - see LEFT_OUT).
+  108_side_income (Short): $500/month spent vs invested at an assumed 7% for 10 years (~$85,500). No overlap.
+  L037_retirement_number: used PLFS 2023-24 (Jul 2023-Jun 2024) "53.4%" of salaried employees without social security, as SECOND
+          (its MoSPI PDF answered 404). This file READS that figure (Statement 9 of the 2023-24 report) and the NEWER one: 51.7% in
+          PLFS 2025 (Jan-Dec 2025) - use 51.7% with its year.
+  None of those films used any PLFS earnings figure, WID share or ITR count: everything below is new to the channel.
+Analytics [ANALYTICS] (docs/analytics/2026-12-30.md): YouTube search = 35% of views (up from 9%); searchable question-style titles
+and India topics get found; long films get almost no impressions on their own and need links from Shorts (090 and 149 are natural
+doors: set their "Related video" to this film once public - owner action, Studio only).
+
+Units: Rs; 1 lakh = 1e5, 1 crore = 1e7. PLFS earnings are NOMINAL rupees of the survey period. THREE DIFFERENT EARNINGS MEASURES
+(never in one line, never summed or averaged together): regular wage/salaried = wage/salary "during the preceding calendar month";
+self-employed = GROSS earnings "during the last 30 days" from self-employment (zero/not-reported cases excluded); casual labour =
+earnings PER DAY worked (works other than public works). Worker SHARES are usual status (ps+ss), a 365-day reference; EARNINGS come
+from workers in current weekly status (CWS), first-visit schedules. WID/WIL figures are per-adult PRE-TAX NATIONAL INCOME (a modelled
+concept: national accounts + tax data + surveys), annual, not earnings. ITR figures are GROSS TOTAL INCOME declared in returns.
+Real values: COMPUTED with MoSPI's All-India CPI (Combined, General, base 2012 = 100) averaged over the same calendar months.
+READ     = opened today (31 Dec 2026) and read there in full text (MoSPI PDFs: PLFS Annual Reports 2025 [revised], 2023-24 and 2017-18,
+           PLFS Quarterly Bulletin Jul-Sep 2026, MoSPI press note 26 Mar 2026; MoSPI CPI API JSON; PIB pages and their chart images,
+           viewed; World Inequality Lab working paper and World Inequality Report 2026 PDFs; ILO/IHD report executive summary; PRS
+           India brief).
+READ*    = read through a page-reading tool that returns quotes/summaries (Wikimedia Commons file pages; The Week's PTI wire copy;
+           Business Today; India Labour Observatory; Data For India).
+SECOND   = seen only second-hand: a search-result snippet, a news summary or a page that refused automated reading. Never on screen
+           as fact without its label; better left out.
+COMPUTED = arithmetic here from READ figures (asserted below).
+Refused or unreachable today: incometaxindia.gov.in (403 for the "Direct Taxes Data" page and the "Income Tax Return Statistics for
+the AY 2023-24" PDF: the CBDT income-range tables for AY 2022-23 onward were NOT read; the latest READ range data is AY 2021-22 via
+PIB), the FIRST file of the PLFS 2025 report (403; the revised file was read), business-standard.com and deccanherald.com (403),
+taxscan.in (403), labour.gov.in PDF (404), eparlib.nic.in (proxy 502), rsdebate.nic.in (redirects to a script page on sansad.in),
+cpi.mospi.gov.in (connection reset; the MoSPI API was used instead), HAL archive (bot check; the WIL paper was read on wid.world).
+WID's interactive data API was NOT used (the published paper and report were read instead).
+
+Sources (tag, date, what was taken):
+  [PLFS-AR-2025] MoSPI/NSO, "Annual Report, Periodic Labour Force Survey (PLFS) (January - December 2025)", cover "March, 2026";
+          file on mospi.gov.in is the revised edition ".../publications_reports1780040415321_..._PLFS_2025_F_REV_29052026.pdf" (PDF
+          created 29 May 2026, 653 pages). READ. Statement 7 (workers in usual status ps+ss by status in employment, 2022-2025, by
+          sex and rural/urban); Statement 9 (73.1% of non-agriculture workers in proprietary/partnership enterprises, 2025);
+          Statement 10 (non-agriculture regular wage/salaried employees: no written job contract 58.2%, not eligible for paid leave
+          47.3%, not eligible for any specified social security benefit 51.7%, 2025; series 2022-2024); Statement 11 (average wage/
+          salary earnings in the preceding calendar month, 2022-2025: all-India person 19,316 / 20,408 / 21,455 / 22,699); Statement
+          12 (casual labour, other than public works, per day, 2025: male 489, female 324, person 453); Statement 13 (self-employed
+          gross earnings last 30 days, 2025: person 14,861); Statement 14 (hours actually worked per week, 2025); Table 51 (regular
+          wage/salaried earnings by NCO-2015 occupation division, 2025). Note under the table: "Estimates may be subject to high
+          sampling fluctuations." Comparability (PIB endnote, same text in the report): the 2025 annual estimates "may not be
+          strictly comparable" with earlier PLFS annual reports or with the calendar-year results for 2022 to 2024.
+  [PIB-PLFS-2025] PIB (MoSPI), "Periodic Labour Force Survey (PLFS) Annual Report, 2025 [January, 2025 - December, 2025]", 27 Mar 2026,
+          4:00 PM, Release ID 2246009 (pib.gov.in/PressReleasePage.aspx?PRID=2246009). READ, with its chart images (Fig 4, 5, 6a,
+          6b) viewed. "Proportion of workers in regular wage/ salaried employment in usual status (ps+ss) increased to 23.6% in 2025
+          compared to 22.4% in 2024."; "In regular wage/salaried employment, average earnings for male increased from Rs 22,891 in
+          2024 to Rs 24,217 in 2025 (about 5.8% growth), while for female, earnings rose from Rs 17,126 to Rs 18,353 (about 7.2%
+          growth)."; self-employment male Rs 16,893 -> 17,914, female Rs 5,861 -> 6,374; casual labour "(Rs 456 in 2024 and Rs 455 in
+          2025)" male, female "Rs 299 to Rs 315" (FIRST-EDITION casual figures - superseded, see CARE); "On average, 61.6 crore persons
+          (aged 15 years and above) were employed, in usual status (ps+ss), in the country during January-December 2025, of which
+          41.6 crore were male and 20.0 crore were female." (MoHFW projected population); "In regular wage/salaried employment and
+          casual labour, male worked approximately 7.9 hours and 6.9 hours more per week, respectively, than female."; the survey
+          period "has been shifted from the July-June cycle (i.e., agricultural year) to the January-December cycle (i.e., calendar
+          year) from 2025"; sample 2,70,472 households, 11,48,634 persons; seven earlier annual reports cover July 2017 - June 2024.
+  [MOSPI-PN-2025] MoSPI press note on the Annual Report PLFS 2025 (file "Press_note_AR_PLFS_2025_..._26032026_final.pdf", 14 pages).
+          READ. Same text and Fig 6(b) as PIB: casual labour male 456 (2024) / 455 (2025), female 299 / 315 - differs from the revised
+          report's Statement 12 (male 463 / 489, female 302 / 324). Regular and self-employed figures are identical in both.
+  [PLFS-AR-2023-24] MoSPI, "Annual Report, PLFS, 2023-24" (July 2023 - June 2024), mospi.gov.in/sites/default/files/publication_
+          reports/AnnualReport_PLFS2023-24L2.pdf (572 pages). READ. Statement 6 (status shares Jul 2023-Jun 2024: self-employed
+          58.4%, regular 21.7%, casual 19.8%); Statement 9 ("not eligible for any specified social security benefit": 53.4% person,
+          rural+urban, 2023-24 - the figure L037 used; 53.9% in 2022-23, 53.0% in 2021-22); Statement 10 (regular wage/salaried
+          earnings by quarter: e.g. Jul-Sep 2023 rural person 16,261, urban person 23,361, rural+urban 20,095; Apr-Jun 2024 rural
+          17,033, urban 24,434, rural+urban 21,103); Statement 11 (casual per day: Jul-Sep 2023 rural 387, urban 497; Apr-Jun 2024
+          rural 417, urban 516, rural+urban 433); Statement 12 (self-employed: Jul-Sep 2023 rural 10,865, urban 19,744).
+  [PLFS-AR-2017-18] MoSPI, "Annual Report, PLFS, July 2017 - June 2018" (31 May 2019), mospi.gov.in/sites/default/files/publication_
+          reports/Annual%20Report%2C%20PLFS%202017-18_31052019.pdf. READ. Statement 14 (status shares 2017-18: regular 22.8%,
+          self-employed 52.2%, casual 24.9%); Statement 21 (49.6% of non-agriculture regular employees not eligible for any social
+          security benefit in 2017-18); Statement 22 (regular wage/salaried earnings by quarter, rural and urban only - NO combined
+          column: Jul-Sep 2017 rural person 11,878, urban person 16,538; Apr-Jun 2018 rural 13,207, urban 17,473); Statement 23
+          (casual per day: Jul-Sep 2017 rural 232, urban 294; Apr-Jun 2018 rural 262, urban 316); Statement 25 (self-employed:
+          Jul-Sep 2017 rural 8,111, urban 14,824).
+  [PLFS-QB-2026Q3] MoSPI, "Quarterly Bulletin, PLFS, July - September 2026 / QB-31", 10 Nov 2026. READ. No earnings tables. Statement
+          3 (CWS, age 15+, rural+urban person, Jul-Sep 2026): self-employed 55.8%, regular wage/salaried 25.8%, casual 18.4% - a
+          DIFFERENT measure (weekly status, one quarter) from the annual usual-status shares: never put them in one line.
+  [PIB-PLFS-CHANGES] PIB (MoSPI), "Changes in Periodic Labour Force Survey (PLFS) from 2025", 14 May 2025 (PRID=2128662). READ. "From the
+          year 2025, the annual PLFS results will be brought out based on the calendar year"; households per FSU raised from 8 to 12;
+          about 2.72 lakh households a year, "a 2.65 time increase".
+  [MOSPI-CPI] MoSPI API (api.mospi.gov.in/api/cpi/getCPIIndex, base_year=2012, state 99 = All India, sector Combined/Rural/Urban,
+          group General), read 31 Dec 2026, every month 2017-2025 status "F" (final; Apr-May 2020 "F*", imputed). READ (JSON).
+          Calendar-year averages (Combined) computed below. Oct 2025 year-on-year inflation 0.25% (the API's own inflation field).
+          (MoSPI moved to a new CPI series, base 2024, from early 2026; no figure here uses it - every deflator is 2012-base and final.)
+  [WIL-2024] Nitin Kumar Bharti, Lucas Chancel, Thomas Piketty, Anmol Somanchi, "Income and Wealth Inequality in India, 1922-2023: The
+          Rise of the Billionaire Raj", World Inequality Lab Working Paper 2024/09, PDF dated 21 Mar 2024 (wid.world/www-site/uploads/
+          2024/03/WorldInequalityLab_WP2024_09_Income-and-Wealth-Inequality-in-India-1922-2023_Final.pdf). READ. Table 2 "Income
+          inequality in India, 2022-23" (per-adult pre-tax national income, current 2022 prices, 92,23,44,832 adults): average Rs
+          2,34,551; bottom 50% share 15.0%, average Rs 71,163; middle 40% share 27.3%, threshold Rs 1,05,413 (= the 50th percentile,
+          i.e. the median), average Rs 1,65,273; top 10% share 57.7%, threshold Rs 2,90,848, average Rs 13,52,985; top 1% share 22.6%,
+          threshold Rs 20,73,846, average Rs 53,00,549. Exact: "To get a sense of just how skewed the distribution is, one would have
+          to be at nearly the 90th percentile to earn the average income in India." Exact: "the bottom 50% were getting only 15% of
+          India's national income in 2022-23." Method: national accounts totals + income-tax tabulations (top) + surveys incl. PLFS
+          (middle and bottom); "equal-split per-adult" (20+). A research estimate, not an official statistic.
+  [WIR-2026] World Inequality Lab, "World Inequality Report 2026" (wir2026.wid.world; full PDF file dated 17 Sep 2026, 208 pages; the
+          report was launched in Dec 2025 - launch date SECOND, from news reports). READ, India country sheet p. 173: "The top 10% of earners capture about 58% of national
+          income, while the bottom 50% receive only 15%."; "Interpretation: The Top 10% income share is equal to 58% in 2024. Income
+          is measured after the operation of pensions and unemployment insurance systems and before income tax."; shares table: bottom
+          50% 15.0%, middle 40% 27.3%, top 10% 57.7%, top 1% 22.6%; "Country has a transparency index of 4/20." (its euro averages are
+          internally inconsistent with the shares - NOT used).
+  [PIB-ITR-2023] PIB (Ministry of Finance), income-tax time series/ITR statistics release, 26 Oct 2023, 8:15 PM (PRID=1971680). READ.
+          "The returns filed by individual taxpayers have increased from 3.36 crore in Assessment Year (AY) 2013-14 to 6.37 crore in
+          AY 2021-22"; "In the range of gross total income upto Rs. 5 lakh, the number of returns filed by individual taxpayers has
+          increased from 2.62 crore in AY 2013-14 to 3.47 crore in AY 2021-22"; "This range of income includes individuals having
+          income below taxable limit who may not be filing returns."; top 1% of individual taxpayers' share of gross total income
+          "15.9% in AY 2013-14 to 14.6% in AY 2021-22"; "The average gross total income for individual taxpayers increased from
+          about Rs. 4.5 lakh in AY 2013-14 to about Rs. 7 lakh in AY 2021-22". (Its praise of policies: not used.)
+  [PIB-ITR-2024-01] PIB (MoF), 1 Jan 2024 (PRID=1992182). READ. "8.18 crore ITRs for the A.Y. 2023-2024 filed upto 31.12.2023".
+  [PIB-ITR-2024-08] PIB (MoF), "Record 7.28 crore ITRs filed for AY 2024-25 till 31st July, 2024", 2 Aug 2024 (PRID=2040669). READ.
+          7,28,80,318 returns by the due date; 5.27 crore in the new regime ("about 72%"); 58.57 lakh first-time filers; ITR-1 45.77%.
+  [PIB-BUDGET-2025] PIB (MoF), Union Budget 2025-26 tax release, 1 Feb 2025, 1:28 PM (PRID=2098406). READ. "There will be no income tax
+          payable upto income of Rs. 12 lakh (i.e. average income of Rs.1 lakh per month other than special rate income such as capital
+          gains) under the new regime. This limit will be Rs.12.75 lakh for salaried tax payers, due to standard deduction of Rs.
+          75,000." (Speaker NOT named in the film - no politics.) Applies from FY 2025-26; the Income-tax Act, 2025 took over from 1
+          Apr 2026 (see L041's [ITA-2025]).
+  [PIB-CODES-2025] PIB (Ministry of Labour & Employment), 21 Nov 2025, 3:00 PM (PRID=2192463). READ. The four Labour Codes "are being made
+          effective from 21st November 2025, rationalising 29 existing labour laws"; under the Code on Wages "all workers to receive a
+          statutory right minimum wage payment"; "Mandatory appointment letters to all workers"; "National Floor Wage to ensure no
+          worker receives a wage below the minimum living standard". PIB backgrounder of the same day (PRID=2192524), READ: "The Code
+          on Wages, 2019 was notified on 8th August, 2019"; "A statutory floor wage shall be set by the Government based on minimum
+          living standards"; "Earlier, the Minimum Wages Act applied only to scheduled employments covering ~30% of workers."
+  [PRS-WAGES-2026] PRS Legislative Research, "Code on Wages (Central) Rules, 2026" (brief, 30 Jun 2026, prsindia.org/files/bills_acts/
+          bills_parliament/2026/Wages_Rules_2026.pdf). READ. Draft rules 30 Dec 2025; final rules notified 8 May 2026 (G.S.R. 343(E));
+          Rule 10: floor wage decided on minimum living standards "including food, clothing, housing, and other appropriate factors",
+          revisable every five years; "The Rules do not specify the exact norms"; the floor-wage concept dates from 1996.
+  [PIB-NFLMW-2021] PIB (MoLE), "ILO report on Indian Workers", 17 Mar 2021 (PRID=1705410). READ. "the National Floor Level Minimum Wage
+          which is Rs.176/- per day"; "If the median of the minimum wages in different states is drawn, it would be Rs.269/- per day".
+  [ILO-IER-2024] Institute for Human Development and ILO, "India Employment Report 2024: Youth employment, education and skills",
+          executive summary (ilo.org/media/534736/download, 14 pages, Mar 2024). READ. Exact: "While wages of casual labourers
+          maintained a modest upward trend during 2012-22, real wages of regular workers either remained stagnant or declined.";
+          "Nearly 82 per cent of the workforce engages in the informal sector, and nearly 90 per cent is informally employed."
+  [PTI-RS-2024] PTI wire copy on theweek.in, "del77 rsq tax", 6 Feb 2024 (a Rajya Sabha written reply). READ*. "The number of people
+          earning above Rs 1 crore annually has risen to over 2.16 lakh as on December 31, 2023" (AY 2023-24); about 1.09 lakh in AY
+          2019-20, about 1.87 lakh in AY 2022-23.
+  [COMMONS] Wikimedia Commons category and file pages, read 31 Dec 2026 through the page tool. READ*. See PHOTOS.
+  SECOND only (not for screen without a label; most are better left out):
+  [ILO-OBS] India Labour Observatory, "Average and median monthly salary in India, 2025 (PLFS)" (indialabourobservatory.com, authors
+          Abhinav Kumar and Ananya Pradhan, CC BY-NC 4.0), READ* but UNOFFICIAL: weighted quantiles "computed ... from MoSPI's unit-level
+          records" of PLFS Jan-Dec 2025, no standard errors. Regular wage/salaried, all-India: "half earn less than" Rs 15,000 (men
+          16,500, women 10,000); 10th pct 7,000, 25th 10,000, 75th 25,800, 90th 48,000. Its averages equal the official ones exactly
+          (24,217 / 18,353 / 22,699). MoSPI publishes NO median. Use only labelled "independent analysis of MoSPI unit data", or not.
+  [DFI-2026] Data For India (Abhishek Waghmare, 30 Jan 2026, updated 29 Oct 2026), READ*: casual workers' MEDIAN about Rs 10,000 a
+          month (2025). Unofficial computation; not used.
+  [ILO-IER-2024-DTE] Down To Earth on the full IER 2024: regular salaried real monthly earnings (2012 prices) Rs 12,100 (2012) -> 11,155
+          (2019) -> 10,925 (2022). Full report not opened; only the executive-summary sentence is READ.
+  [ITR-AY2324] CBDT "Income Tax Return Statistics for the AY 2023-24" (released 16 Jul 2024 per snippet) - 403; secondary blogs quote
+          range counts that do not reconcile. NOT used.
+  [ITR-AY2627] Income Tax Department via PTI (Telangana Today / IBEF / Dev Discourse, 31 Aug - 1 Sep 2026): "A record 7.8 crore+ ITRs
+          have been filed for AY 2026-27 as on August 31,2026" (the department's X post as quoted). Total returns, all taxpayer types.
+  [SBI-2024] SBI Research via Business Today (26 Oct 2024): about 44,000 crore-plus filers (FY2013) -> 2.2 lakh (FY2024). Not used
+          (the PTI/Rajya Sabha count is used).
+  [NFLMW-2017] Parliament replies (snippets): NFLMW revised "from Rs.160/- to Rs.176/- per day w.e.f. 01.06.2017". A 2019 announcement
+          of Rs 178 appears only in a weekly magazine and an aggregator - NOT confirmed; do not use 178.
+  [FLOOR-STATUS] Legal/HR explainer sites (Dec 2026): no floor-wage amount notified under section 9 of the Code on Wages as of their
+          checks (9 and 15 Dec 2026). Consistent with PRS (READ: rules give no amount).
+  [PIB-LAB-WAGES] A Labour Ministry PIB item (snippet only): casual wages "from Rs 294 in July-September 2017 to Rs 433 in April-June
+          2024" - 294 is URBAN-only (2017-18 report) and 433 is rural+URBAN (2023-24 report): a mixed comparison. NOT used.
+  [ES-2024-25] Economic Survey 2024-25 average regular salaried earnings Rs 20,702 (2023-24) - seen only via a party website. NOT used.
+"""
+
+from datetime import date
+
+LAKH, CRORE = 1e5, 1e7
+
+# ================================================================ 1. the official averages, PLFS 2025 (Jan-Dec 2025) [PLFS-AR-2025]
+SURVEY_2025 = dict(period="January-December 2025", released=date(2026, 3, 27), revised_file=date(2026, 5, 29),
+                   households=270_472, persons=1_148_634)                                         # [PIB-PLFS-2025]
+REGULAR_MONTHLY = {   # average wage/salary earnings in the preceding calendar month, Rs (Statement 11); rural / urban / all, by sex
+    2025: dict(rural_m=19_300, rural_f=13_208, rural_p=17_841, urban_m=27_973, urban_f=21_653, urban_p=26_247,
+               m=24_217, f=18_353, p=22_699),
+    2024: dict(rural_m=18_444, rural_f=12_343, rural_p=17_077, urban_m=26_432, urban_f=20_131, urban_p=24_744,
+               m=22_891, f=17_126, p=21_455),
+    2023: dict(rural_m=17_488, rural_f=12_201, rural_p=16_262, urban_m=25_183, urban_f=19_421, urban_p=23_672,
+               m=21_717, f=16_456, p=20_408),
+    2022: dict(rural_m=16_415, rural_f=10_489, rural_p=15_152, urban_m=23_848, urban_f=18_615, urban_p=22_529,
+               m=20_517, f=15_406, p=19_316),
+}   # 2022-2024 are calendar-year results from the OLD sample design; 2025 from the revamped design ("may not be strictly comparable")
+SELF_EMPLOYED_30D = {   # average GROSS earnings in the last 30 days from self-employment, Rs (Statement 13)
+    2025: dict(rural_m=14_972, rural_f=5_540, rural_p=12_266, urban_m=26_094, urban_f=10_237, urban_p=23_012, m=17_914, f=6_374, p=14_861),
+    2024: dict(rural_m=14_476, rural_f=5_292, rural_p=11_938, urban_m=24_484, urban_f=8_489, urban_p=21_184, m=16_893, f=5_861, p=14_018),
+    2023: dict(rural_m=13_498, rural_f=4_879, rural_p=11_233, urban_m=22_667, urban_f=7_988, urban_p=19_785, m=15_640, f=5_416, p=13_101),
+    2022: dict(rural_m=12_774, rural_f=4_848, rural_p=11_205, urban_m=20_831, urban_f=7_411, urban_p=18_376, m=14_516, f=5_360, p=12_732),
+}
+CASUAL_DAILY = {   # average earnings PER DAY, casual labour in works other than public works, Rs (Statement 12, REVISED report)
+    2025: dict(rural_m=468, rural_f=319, rural_p=433, urban_m=581, urban_f=365, urban_p=549, m=489, f=324, p=453),
+    2024: dict(rural_m=445, rural_f=296, rural_p=413, urban_m=547, urban_f=353, urban_p=522, m=463, f=302, p=430),
+    2023: dict(rural_m=422, rural_f=286, rural_p=389, urban_m=518, urban_f=332, urban_p=491, m=438, f=290, p=405),
+    2022: dict(rural_m=412, rural_f=263, rural_p=382, urban_m=492, urban_f=316, urban_p=469, m=424, f=268, p=394),
+}
+CASUAL_FIRST_EDITION = {2024: dict(m=456, f=299), 2025: dict(m=455, f=315)}   # [PIB-PLFS-2025] [MOSPI-PN-2025] - SUPERSEDED, do not use
+
+SHARES_USUAL = {   # % of workers in usual status (ps+ss) by status in employment (Statement 7): self-employed / regular / casual
+    2025: dict(p=(56.2, 23.6, 20.2), m=(52.0, 26.5, 21.6), f=(64.2, 18.2, 17.6), rural_p=(62.4, 14.1, 23.5), urban_p=(40.4, 47.6, 12.0)),
+    2024: dict(p=(57.5, 22.4, 20.0), m=(52.9, 25.4, 21.7), f=(66.5, 16.6, 16.9), rural_p=(64.0, 13.1, 22.9), urban_p=(39.8, 48.1, 12.1)),
+    2023: dict(p=(58.2, 21.5, 20.3)),
+    2022: dict(p=(56.6, 20.9, 22.5)),
+}
+SHARES_JULY_JUNE = {"2023-24": (58.4, 21.7, 19.8), "2017-18": (52.2, 22.8, 24.9)}   # [PLFS-AR-2023-24] St.6, [PLFS-AR-2017-18] St.14
+SHARES_CWS_Q3_2026 = dict(period="July-September 2026", released=date(2026, 11, 10), p=(55.8, 25.8, 18.4))   # [PLFS-QB-2026Q3] CWS 15+
+SELF_EMPLOYED_SPLIT_2025 = dict(own_account_and_employer=40.5, unpaid_family_helper=15.6)    # % of all workers (Statement 7)
+WORKERS_2025_CRORE = dict(all=61.6, male=41.6, female=20.0)    # aged 15+, usual status, Jan-Dec 2025 average [PIB-PLFS-2025]
+
+HOURS_PER_WEEK_2025 = dict(regular_m=50.8, regular_f=42.9, self_m=44.5, self_f=30.7, casual_m=42.9, casual_f=36.0)   # Statement 14
+
+# ================================================================ 2. occupation and formality [PLFS-AR-2025]
+OCCUPATION_REGULAR_2025 = {   # Table 51: average monthly wage/salary, regular wage/salaried employees in CWS, all-India person, 2025
+    "Managers": 50_408, "Professionals": 38_466, "Technicians and associate professionals": 26_175,
+    "Clerical support workers": 24_289, "Plant and machine operators": 17_301, "Craft and related trades": 16_773,
+    "Service and sales workers": 15_541, "Skilled agricultural, forestry, fishery": 13_377, "Elementary occupations": 12_270,
+}   # "Estimates may be subject to high sampling fluctuations." (table note)
+CONDITIONS = {   # % of NON-AGRICULTURE regular wage/salaried employees (usual status), rural+urban person (Statement 10 / older reports)
+    2025: dict(no_written_contract=58.2, no_paid_leave=47.3, no_social_security=51.7),
+    2024: dict(no_written_contract=56.1, no_paid_leave=47.6, no_social_security=53.9),
+    "2023-24 (Jul-Jun)": dict(no_written_contract=58.0, no_paid_leave=47.3, no_social_security=53.4),   # [PLFS-AR-2023-24] (L037's figure)
+    "2017-18 (Jul-Jun)": dict(no_social_security=49.6),                                                  # [PLFS-AR-2017-18] St.21
+}
+CONDITIONS_2025_BY_SEX = dict(no_social_security_m=50.5, no_social_security_f=55.2,
+                              no_contract_rural=60.7, no_contract_urban=56.3)                           # Statement 10
+INFORMAL_ENTERPRISE_SHARE_2025 = 73.1     # % of non-agriculture workers in proprietary/partnership enterprises (Statement 9)
+ILO_INFORMAL = dict(informal_sector=82, informal_employment=90, year=2022)   # "Nearly 82 per cent ... nearly 90 per cent" [ILO-IER-2024]
+
+# ================================================================ 3. the distribution: average vs median (different measure!) [WIL-2024]
+WIL_2022_23 = dict(measure="pre-tax national income per adult (20+), equal-split, Rs a year, 2022-23, current 2022 prices",
+                   adults=922_344_832, average=234_551,
+                   bottom50_share=15.0, bottom50_avg=71_163,
+                   median_p50=105_413,                      # threshold of the middle 40% = 50th percentile
+                   middle40_share=27.3, middle40_avg=165_273,
+                   top10_share=57.7, top10_threshold=290_848, top10_avg=1_352_985,
+                   top1_share=22.6, top1_threshold=2_073_846, top1_avg=5_300_549)
+WIR_2026 = dict(top10_share_2024=58, bottom50_share=15, transparency_index="4/20")    # [WIR-2026] India sheet
+ILO_OBS_2025_SECOND = dict(median=15_000, median_m=16_500, median_f=10_000, p10=7_000, p25=10_000, p75=25_800, p90=48_000,
+                           average=22_699)   # [ILO-OBS] UNOFFICIAL, regular wage/salaried, PLFS 2025 unit data
+
+# ================================================================ 4. the tax lens [PIB-ITR-2023] [PIB-ITR-2024-01] [PIB-ITR-2024-08] [PIB-BUDGET-2025]
+ITR = dict(individual_returns_ay2021_22=6.37 * CRORE, upto_5_lakh_gti_ay2021_22=3.47 * CRORE,
+           individual_returns_ay2013_14=3.36 * CRORE, upto_5_lakh_ay2013_14=2.62 * CRORE,
+           avg_gti_ay2021_22=7 * LAKH, top1pct_share_gti_ay2021_22=14.6,
+           all_itrs_ay2023_24_by_31dec2023=8.18 * CRORE, all_itrs_ay2024_25_by_31jul2024=72_880_318,
+           new_regime_ay2024_25=5.27 * CRORE)
+CRORE_PLUS_FILERS = {"AY 2019-20": 109_000, "AY 2022-23": 187_000, "AY 2023-24 (to 31 Dec 2023)": 216_000}   # "about"/"over" each   # [PTI-RS-2024]
+ZERO_TAX_LIMIT = dict(new_regime=12 * LAKH, salaried_with_std_deduction=12.75 * LAKH, from_fy="2025-26")              # [PIB-BUDGET-2025]
+ITR_AY2627_SECOND = 7.8 * CRORE    # all ITRs by 31 Aug 2026 [ITR-AY2627] SECOND
+
+# ================================================================ 5. growth over time: CPI and older PLFS [MOSPI-CPI] [PLFS-AR-2017-18] [PLFS-AR-2023-24]
+CPI_COMBINED = {   # All-India CPI, Combined, General, base 2012 = 100, monthly Jan..Dec (final)
+    2017: (130.3, 130.6, 130.9, 131.1, 131.4, 132.0, 134.2, 135.4, 135.2, 136.1, 137.6, 137.2),
+    2018: (136.9, 136.4, 136.5, 137.1, 137.8, 138.5, 139.8, 140.4, 140.2, 140.7, 140.8, 140.1),
+    2019: (139.6, 139.9, 140.4, 141.2, 142.0, 142.9, 144.2, 145.0, 145.8, 147.2, 148.6, 150.4),
+    2020: (150.2, 149.1, 148.6, 151.4, 150.9, 151.8, 153.9, 154.7, 156.4, 158.4, 158.9, 157.3),
+    2021: (156.3, 156.6, 156.8, 157.8, 160.4, 161.3, 162.5, 162.9, 163.2, 165.5, 166.7, 166.2),
+    2022: (165.7, 166.1, 167.7, 170.1, 171.7, 172.6, 173.4, 174.3, 175.3, 176.7, 176.5, 175.7),
+    2023: (176.5, 176.8, 177.2, 178.1, 179.1, 181.0, 186.3, 186.2, 184.1, 185.3, 186.3, 185.7),
+    2024: (185.5, 185.8, 185.8, 186.7, 187.7, 190.2, 193.0, 193.0, 194.2, 196.8, 196.5, 195.4),
+    2025: (193.4, 192.5, 192.0, 192.6, 193.0, 194.2, 196.1, 197.0, 197.0, 197.3, 197.9, 198.0),
+}
+CPI_URBAN = {2017: (127.8, 128.2, 128.7, 129.1, 129.3, 129.9, 131.8, 132.7, 132.4, 133.5, 134.8, 134.1),
+             2023: (174.9, 175.6, 176.3, 177.4, 178.2, 179.9, 184.7, 184.5, 182.2, 183.4, 184.2, 183.6)}
+CPI_RURAL = {2017: (132.4, 132.6, 132.8, 132.9, 133.3, 133.9, 136.2, 137.8, 137.6, 138.3, 140.0, 139.8),
+             2023: (177.8, 177.9, 178.0, 178.8, 179.8, 181.9, 187.6, 187.6, 185.8, 187.0, 188.2, 187.6)}
+CPI_INFLATION_OCT_2025 = 0.25     # % year-on-year, the series' low in this period [MOSPI-CPI]
+QUARTER_JUL_SEP = {   # same quarter six years apart, old design, rural and urban separately (2017-18 has no combined column)
+    "regular_urban": (16_538, 23_361), "regular_rural": (11_878, 16_261),          # [PLFS-AR-2017-18] St.22 / [PLFS-AR-2023-24] St.10
+    "casual_urban": (294, 497), "casual_rural": (232, 387),                          # St.23 / St.11
+    "self_urban": (14_824, 19_744), "self_rural": (8_111, 10_865),                   # St.25 / St.12
+}
+
+# ================================================================ 6. the floor [PIB-NFLMW-2021] [PIB-CODES-2025] [PRS-WAGES-2026]
+NFLMW_RS_PER_DAY = 176                    # non-statutory National Floor Level Minimum Wage (PIB, 17 Mar 2021; w.e.f. 1 Jun 2017 = SECOND)
+STATE_MIN_WAGE_MEDIAN_2021 = 269          # "median of the minimum wages in different states", Rs/day, as stated 17 Mar 2021
+CODE_ON_WAGES = dict(notified=date(2019, 8, 8), in_force=date(2025, 11, 21), draft_central_rules=date(2025, 12, 30),
+                     central_rules=date(2026, 5, 8), floor_wage_amount=None)   # no notified amount found in a READ source (31 Dec 2026)
+
+# ================================================================ derived values (COMPUTED)
+def avg(seq):
+    return sum(seq) / len(seq)
+
+r25, r24, r22 = REGULAR_MONTHLY[2025], REGULAR_MONTHLY[2024], REGULAR_MONTHLY[2022]
+not_salaried_share = 100 - SHARES_USUAL[2025]["p"][1]                                   # 76.4%
+workers_by_type_crore = {k: WORKERS_2025_CRORE["all"] * s / 100 for k, s in
+                         zip(("self_employed", "regular", "casual"), SHARES_USUAL[2025]["p"])}   # ~34.6 / 14.5 / 12.4 crore (approx.)
+salaried_per_100 = round(SHARES_USUAL[2025]["p"][1])                                     # 24 of 100 figures
+urban_rural_ratio = r25["urban_p"] / r25["rural_p"]                                       # 1.47x
+urban_salaried_share = SHARES_USUAL[2025]["urban_p"][1]; rural_salaried_share = SHARES_USUAL[2025]["rural_p"][1]
+gender = dict(regular=r25["f"] / r25["m"], regular_urban=r25["urban_f"] / r25["urban_m"], regular_rural=r25["rural_f"] / r25["rural_m"],
+              self=SELF_EMPLOYED_30D[2025]["f"] / SELF_EMPLOYED_30D[2025]["m"], casual=CASUAL_DAILY[2025]["f"] / CASUAL_DAILY[2025]["m"])
+hours_ratio_regular = HOURS_PER_WEEK_2025["regular_f"] / HOURS_PER_WEEK_2025["regular_m"]  # women work 84% of men's hours
+per_hour_ratio_regular = gender["regular"] / hours_ratio_regular                            # ~0.90 (rough: see CARE)
+occ_top_bottom = OCCUPATION_REGULAR_2025["Managers"] / OCCUPATION_REGULAR_2025["Elementary occupations"]   # 4.1x
+occ_below_avg = [k for k, v in OCCUPATION_REGULAR_2025.items() if v < r25["p"]]             # 5 of 9 divisions below the average
+annual_salaried_2025 = r25["p"] * 12                                                       # Rs 2,72,388 (12 x the monthly average)
+tax_free_vs_salary = (ZERO_TAX_LIMIT["new_regime"] / 12) / r25["p"]                         # 4.4x
+cpi_year = {y: avg(v) for y, v in CPI_COMBINED.items()}
+real = {}
+for a, b in ((2022, 2024), (2022, 2025), (2024, 2025), (2022, 2023), (2023, 2024)):
+    nom = REGULAR_MONTHLY[b]["p"] / REGULAR_MONTHLY[a]["p"]
+    pri = cpi_year[b] / cpi_year[a]
+    real[(a, b)] = dict(nominal=nom - 1, prices=pri - 1, real=nom / pri - 1)
+salary_2022_in_2025_rupees = r22["p"] * cpi_year[2025] / cpi_year[2022]                       # Rs 21,889
+q_cpi = lambda s, y: avg(s[y][6:9])                                                         # July-September average
+six_year = {}
+for k, (e17, e23) in QUARTER_JUL_SEP.items():
+    cpi = CPI_URBAN if k.endswith("urban") else CPI_RURAL
+    pri = q_cpi(cpi, 2023) / q_cpi(cpi, 2017)
+    six_year[k] = dict(nominal=e23 / e17 - 1, prices=pri - 1, real=(e23 / e17) / pri - 1)
+wil = WIL_2022_23
+wil_avg_to_median = wil["average"] / wil["median_p50"]                                     # 2.2x
+wil_monthly = dict(average=wil["average"] / 12, median=wil["median_p50"] / 12, bottom50=wil["bottom50_avg"] / 12)
+wil_top10_to_bottom50 = wil["top10_avg"] / wil["bottom50_avg"]                             # 19x
+wil_top10_per_head_share_ratio = (wil["top10_share"] / 10) / (wil["bottom50_share"] / 50)   # same 19x from shares
+itr_upto5_share = ITR["upto_5_lakh_gti_ay2021_22"] / ITR["individual_returns_ay2021_22"]     # 54.5%
+itr_growth = ITR["individual_returns_ay2021_22"] / ITR["individual_returns_ay2013_14"] - 1   # +90%
+social_security_drop = CONDITIONS[2024]["no_social_security"] - CONDITIONS[2025]["no_social_security"]   # -2.2 points
+floor_vs_casual = CASUAL_DAILY[2025]["p"] / NFLMW_RS_PER_DAY                                 # 2.6x (different years: context only)
+
+# ================================================================ true-scale pictures for the designer
+TRUE_SCALE = {
+    "HOOK: 100 workers, one 'average salary'": dict(per_100=SHARES_USUAL[2025]["p"], linear_ok=True,
+        note="A grid of 100 worker figures (10 x 10). Light 24 in the salaried colour (23.6%: draw 24, tag 'fewer than 1 in 4'), "
+             "56 self-employed, 20 casual (56.2 / 23.6 / 20.2, PLFS 2025, usual status, rounded to whole figures: 56 + 24 + 20 = 100). "
+             "Over the 24 only: 'Rs 22,699 a month - average salary, regular wage/salaried employees, Jan-Dec 2025 (PLFS, released 27 "
+             "Mar 2026)'. The other 76 carry their own measures: 'self-employed: Rs 14,861 gross in the last 30 days' and 'casual: Rs 453 "
+             "a day worked'. Never add, average or convert the three. Scale line: 61.6 crore workers -> each figure is about 62 lakh."),
+    "Three kinds of work, side by side": dict(linear_ok=False,
+        note="Three separate panels with their OWN units (Rs/month salary; Rs gross/30 days; Rs/day) - not one bar chart on one axis. "
+             "Inside each panel men vs women and rural vs urban on a common axis: salaried 24,217 vs 18,353 (urban 27,973 vs 21,653; "
+             "rural 19,300 vs 13,208); self-employed 17,914 vs 6,374; casual 489 vs 324 a day (REVISED report figures)."),
+    "Average vs median (income, not salary)": dict(average=wil["average"], median=wil["median_p50"], ratio=wil_avg_to_median, linear_ok=True,
+        note="A line of 100 adults sorted by income (WIL 2022-23, pre-tax national income per adult). A marker at the MEDIAN, Rs 1,05,413 "
+             "a year (adult no. 50), and the AVERAGE, Rs 2,34,551 - which only adults around no. 90 reach ('one would have to be at "
+             "nearly the 90th percentile to earn the average income in India', WIL, Mar 2024). Bars on a linear axis: median 1.05 lakh, "
+             "average 2.35 lakh, top-10% threshold 2.91 lakh, top-10% average 13.5 lakh (the top 1% average, 53 lakh, goes off-frame - "
+             "show it as an arrow 'x23 the average'). Label every frame 'research estimate (World Inequality Lab), not an official "
+             "statistic; income per adult, not salary'."),
+    "Who gets the national income": dict(shares=(wil["bottom50_share"], wil["middle40_share"], wil["top10_share"]), linear_ok=True,
+        note="A 100-cell bar split 15 / 27.3 / 57.7 (bottom 50% / middle 40% / top 10% of adults, 2022-23, WIL). WIR 2026 gives the same "
+             "split and '58% in 2024' for the top 10%. Per person: a top-10% adult has about 19 times a bottom-50% adult (COMPUTED)."),
+    "Pay by job type (salaried only)": dict(series=OCCUPATION_REGULAR_2025, linear_ok=True,
+        note="Nine horizontal bars, linear, with a dashed line at the overall average 22,699: managers 50,408 down to elementary "
+             "occupations 12,270 (4.1x). 5 of the 9 groups sit below the average line - a picture of how a few high-paid groups lift it "
+             "(the bars are group averages, not counts of people). Tag 'regular wage/salaried employees, 2025, PLFS Table 51; estimates "
+             "may be subject to high sampling fluctuations'."),
+    "Nominal vs real, 2022 -> 2025": dict(real=real, linear_ok=True,
+        note="Two lines from 2022 = 100: salary (all-India average, Statement 11) 100 -> 105.7 -> 111.1 -> 117.5; prices (CPI, calendar "
+             "averages) 100 -> 105.7 -> 110.9 -> 113.3. They lie on top of each other until 2024 (real +0.2% over two years), then part in "
+             "2025 (real +3.5% that year, when inflation fell to 0.25% in Oct 2025). Mark 2025 'new survey design - MoSPI: may not be "
+             "strictly comparable'. Or one bar: 2022's Rs 19,316 = Rs 21,889 in 2025 prices vs Rs 22,699 actual (COMPUTED)."),
+    "Six years on (old design, same quarter)": dict(six_year=six_year, linear_ok=True,
+        note="Small multiples, Jul-Sep 2017 vs Jul-Sep 2023, each deflated by its own CPI (urban or rural): regular salaried urban "
+             "+1.7% real, rural +0.4% real; casual labour urban +21.7%, rural +22.4% real (from a low base: Rs 294 -> 497, Rs 232 -> 387 a "
+             "day); self-employed urban -4.1%, rural -1.7% real (COMPUTED). One quarter each: noisy - say 'roughly flat' for salaried."),
+    "No paper, no leave, no cover": dict(c=CONDITIONS[2025], linear_ok=True,
+        note="Three 100-cell squares for non-agriculture salaried employees, 2025: 58.2 without a written job contract, 47.3 without "
+             "paid leave, 51.7 without any specified social security (PF/pension, gratuity, health/maternity). Ghost outline of 2024 "
+             "(56.1 / 47.6 / 53.9). Source tag 'PLFS 2025, Statement 10'."),
+    "The tax line vs the average salary": dict(ratio=tax_free_vs_salary, linear_ok=True,
+        note="Two bars per month: Rs 22,699 (average salary, 2025) vs Rs 1,00,000 (the Rs 12 lakh a year below which no income tax is "
+             "payable under the new regime, from FY 2025-26): 4.4x (COMPUTED; different concepts: earnings vs taxable income - label both)."),
+}
+
+# ================================================================ asserts: sources agree with each other
+for y in (2022, 2023, 2024, 2025):
+    for part in ("p", "m", "f"):
+        if part in SHARES_USUAL[y]:
+            assert abs(sum(SHARES_USUAL[y][part]) - 100) <= 0.15
+    r = REGULAR_MONTHLY[y]
+    assert r["rural_p"] < r["p"] < r["urban_p"] and r["f"] < r["p"] < r["m"]          # person averages lie between their parts
+    s, c = SELF_EMPLOYED_30D[y], CASUAL_DAILY[y]
+    assert s["f"] < s["p"] < s["m"] and c["f"] < c["p"] < c["m"]
+assert [REGULAR_MONTHLY[y]["p"] for y in (2022, 2023, 2024, 2025)] == sorted(REGULAR_MONTHLY[y]["p"] for y in (2022, 2023, 2024, 2025))
+assert round((r25["m"] / r24["m"] - 1) * 100, 1) == 5.8 and round((r25["f"] / r24["f"] - 1) * 100, 1) == 7.2        # PIB's "about"
+assert round((SELF_EMPLOYED_30D[2025]["f"] / SELF_EMPLOYED_30D[2024]["f"] - 1) * 100, 1) == 8.8                      # PIB "8.8%"
+assert round((CASUAL_FIRST_EDITION[2025]["f"] / CASUAL_FIRST_EDITION[2024]["f"] - 1) * 100, 1) == 5.4               # PIB's 5.4% = 1st edition
+assert CASUAL_DAILY[2025]["m"] != CASUAL_FIRST_EDITION[2025]["m"]                                                    # the revision (see CARE)
+assert round(HOURS_PER_WEEK_2025["regular_m"] - HOURS_PER_WEEK_2025["regular_f"], 1) == 7.9                          # PIB "7.9 hours"
+assert round(WORKERS_2025_CRORE["male"] + WORKERS_2025_CRORE["female"], 1) == WORKERS_2025_CRORE["all"]
+assert abs(sum(SELF_EMPLOYED_SPLIT_2025.values()) - SHARES_USUAL[2025]["p"][0]) <= 0.15   # 40.5 + 15.6 = 56.1 vs 56.2 (rounding)
+assert OCCUPATION_REGULAR_2025["Managers"] == max(OCCUPATION_REGULAR_2025.values())
+assert OCCUPATION_REGULAR_2025["Elementary occupations"] == min(OCCUPATION_REGULAR_2025.values())
+assert CONDITIONS[2025]["no_social_security"] < CONDITIONS["2023-24 (Jul-Jun)"]["no_social_security"] < CONDITIONS[2024]["no_social_security"]
+assert wil["bottom50_share"] + wil["middle40_share"] + wil["top10_share"] == 100.0
+assert wil["bottom50_avg"] < wil["median_p50"] < wil["middle40_avg"] < wil["average"] < wil["top10_threshold"] < wil["top10_avg"]
+assert round(wil["bottom50_avg"] / wil["average"], 1) == 0.3 and round(wil["top10_avg"] / wil["average"], 1) == 5.8   # table's ratios
+assert round(wil["top1_avg"] / wil["average"], 1) == 22.6                                                            # "23 times"
+assert abs(wil_top10_to_bottom50 - wil_top10_per_head_share_ratio) < 0.3    # 19.0 (averages) vs 19.2 (rounded shares): agree
+assert ITR["upto_5_lakh_gti_ay2021_22"] < ITR["individual_returns_ay2021_22"] and round(itr_growth * 100) == 90      # PIB "90%"
+assert round((ITR["upto_5_lakh_gti_ay2021_22"] / ITR["upto_5_lakh_ay2013_14"] - 1) * 100) == 32                      # PIB "32%"
+assert list(CRORE_PLUS_FILERS.values()) == sorted(CRORE_PLUS_FILERS.values())
+assert all(len(v) == 12 for v in CPI_COMBINED.values())
+assert list(cpi_year.values()) == sorted(cpi_year.values())                                                          # prices only rose, yearly
+assert CODE_ON_WAGES["notified"] < CODE_ON_WAGES["in_force"] < CODE_ON_WAGES["draft_central_rules"] < CODE_ON_WAGES["central_rules"]
+assert CODE_ON_WAGES["in_force"].weekday() == 4 and SURVEY_2025["released"].weekday() == 4                           # both Fridays
+
+# ================================================================ asserts: what a narrator may say (fixes the rounding)
+assert r25["p"] == 22_699                                       # "twenty-two thousand, six hundred and ninety-nine rupees a month"
+assert SHARES_USUAL[2025]["p"][1] < 25 and round(not_salaried_share, 1) == 76.4   # "fewer than one in four"; "about three in four do not"
+assert sum(round(x) for x in SHARES_USUAL[2025]["p"]) == 100 and salaried_per_100 == 24
+assert {k: round(v, 1) for k, v in workers_by_type_crore.items()} == dict(self_employed=34.6, regular=14.5, casual=12.4)   # "about"
+assert round(urban_rural_ratio, 2) == 1.47                       # "about one and a half times"
+assert round(gender["regular"], 2) == 0.76                       # "about 76 rupees for every 100 a man earns" (salaried, 2025)
+assert round(gender["regular_urban"], 2) == 0.77 and round(gender["regular_rural"], 2) == 0.68
+assert round(gender["self"], 2) == 0.36 and round(gender["casual"], 2) == 0.66
+assert round(hours_ratio_regular, 2) == 0.84 and round(per_hour_ratio_regular, 2) == 0.90    # rough per-hour gap: "about 90%"
+assert round(occ_top_bottom, 1) == 4.1 and len(occ_below_avg) == 5                            # "about four times"; "5 of 9 groups"
+assert annual_salaried_2025 == 272_388                           # "about 2.7 lakh a year" (COMPUTED x 12)
+assert round(tax_free_vs_salary, 1) == 4.4                       # "more than four times the average salary"
+assert {y: round(v, 2) for y, v in cpi_year.items() if y >= 2022} == {2022: 172.15, 2023: 181.88, 2024: 190.88, 2025: 195.08}
+assert round(real[(2022, 2024)]["nominal"] * 100, 1) == 11.1 and round(real[(2022, 2024)]["prices"] * 100, 1) == 10.9
+assert round(real[(2022, 2024)]["real"] * 100, 1) == 0.2         # "prices ate almost all of it"
+assert round(real[(2022, 2023)]["real"] * 100, 1) == 0.0         # 2023: pay and prices both +5.65%
+assert round(real[(2024, 2025)]["nominal"] * 100, 1) == 5.8 and round(real[(2024, 2025)]["prices"] * 100, 1) == 2.2
+assert round(real[(2024, 2025)]["real"] * 100, 1) == 3.5
+assert round(real[(2022, 2025)]["nominal"] * 100, 1) == 17.5 and round(real[(2022, 2025)]["prices"] * 100, 1) == 13.3
+assert round(real[(2022, 2025)]["real"] * 100, 1) == 3.7         # "about 4% more in real terms over three years"
+assert round(salary_2022_in_2025_rupees) == 21_889
+assert [round(REGULAR_MONTHLY[y]["p"] / r22["p"] * 100, 1) for y in (2022, 2023, 2024, 2025)] == [100.0, 105.7, 111.1, 117.5]   # chart index
+assert [round(cpi_year[y] / cpi_year[2022] * 100, 1) for y in (2022, 2023, 2024, 2025)] == [100.0, 105.7, 110.9, 113.3]          # chart index
+assert {k: round(v["real"] * 100, 1) for k, v in six_year.items()} == dict(
+    regular_urban=1.7, regular_rural=0.4, casual_urban=21.7, casual_rural=22.4, self_urban=-4.1, self_rural=-1.7)
+assert round(wil_avg_to_median, 1) == 2.2                         # "more than twice the median"
+assert {k: round(v) for k, v in wil_monthly.items()} == dict(average=19_546, median=8_784, bottom50=5_930)
+assert round(wil_top10_to_bottom50) == 19
+assert round(itr_upto5_share * 100, 1) == 54.5                     # "more than half of individual returns, AY 2021-22"
+assert round(social_security_drop, 1) == 2.2                      # 53.9% -> 51.7%
+assert round(floor_vs_casual, 1) == 2.6                           # context only (2017 floor vs 2025 average)
+assert ZERO_TAX_LIMIT["new_regime"] / 12 == 1 * LAKH               # "one lakh a month"
+
+# ================================================================ title (<= 60 chars, the searchable phrase first)
+TITLE_IDEA = "Average Salary in India: ₹22,699 a Month. Who Earns It?"   # pays off in the hook (fewer than 1 in 4) and ch. 2
+TITLE_ALTERNATES = [
+    "Average Salary in India: ₹22,699, for Fewer Than 1 in 4",        # 23.6% < 25%: exactly true; the hook's picture
+    "How Much Do Indians Earn? The Average Hides the Typical",          # question form (analytics); pays off with WIL median
+    "Average Salary in India: What Do Indians Really Earn?",            # the brief's working title, shortened
+    "How Much Do Indians Earn? Only 24% Have a Salary",                 # 23.6% rounds to 24%
+]
+assert all(len(t) <= 60 for t in [TITLE_IDEA] + TITLE_ALTERNATES)
+assert all(t.startswith(("Average Salary in India", "How Much Do Indians Earn")) for t in [TITLE_IDEA] + TITLE_ALTERNATES)
+assert "22,699" in TITLE_IDEA and r25["p"] == 22_699
+
+TIME_SENSITIVE = {
+    "PLFS annual earnings": "Latest = PLFS Annual Report 2025 (Jan-Dec 2025), released 27 Mar 2026; the file now online is a revised "
+                            "edition dated 29 May 2026. The next annual report (Jan-Dec 2026) would follow the 2025 timing, i.e. around "
+                            "late March 2027, AFTER airing - but re-check mospi.gov.in on build day. Wording: 'in the latest annual "
+                            "survey, January to December 2025, released in March 2026'. There is NO July 2024-June 2025 report: never "
+                            "say 'July 2024 to June 2025'.",
+    "PLFS bulletins": "Monthly bulletins (Dec 2026 due about mid-Jan 2027; Jan 2027 about mid-Feb) and the Oct-Dec 2026 quarterly "
+                      "bulletin (the Oct-Dec 2025 press note's file is stamped 10 Feb 2026, so this one may land on or near AIRING DAY) carry NO earnings - "
+                      "only rates and CWS shares. They cannot change any rupee figure here. If the film shows a 'latest quarter' share, "
+                      "it must be labelled CWS and dated (Jul-Sep 2026: regular 25.8%, released 10 Nov 2026) - better not shown.",
+    "Union Budget 2027-28": "Due around 1 Feb 2027 (9 days before airing). It may change income-tax slabs or the Rs 12 lakh nil-tax limit "
+                            "(Budget 2025-26, from FY 2025-26). Wording: 'under the tax rules for 2025-26 and 2026-27' or re-check after "
+                            "1 Feb 2027. The Economic Survey (late Jan 2027) may quote new wage analyses - quote only if READ.",
+    "Floor wage": "No statutory floor-wage AMOUNT was found in a READ source on 31 Dec 2026 (rules of 8 May 2026 set only the method). A "
+                  "notification could come at any time: re-check the Labour Ministry/PIB before the build. Until then say 'the Code on "
+                  "Wages, in force since 21 November 2025, requires a national floor wage; the method was set in rules notified on 8 "
+                  "May 2026' - and the old advisory floor 'Rs 176 a day' only with 'non-statutory, as stated by the government in March "
+                  "2021'.",
+    "CPI": "All deflators are the 2012-base CPI, final through Dec 2025 - they will not change. Do not mix with the new 2024-base series.",
+    "WID": "WIL 2022-23 table (Mar 2024) and WIR 2026 (58% in 2024) are research estimates that WID revises when new data arrive. Say 'in "
+           "the World Inequality Lab's estimates for 2022-23'.",
+    "ITR counts": "AY 2021-22 range data (PIB, 26 Oct 2023) is the latest READ range table - old: say its year. AY 2026-27 returns (7.8 "
+                  "crore+ by 31 Aug 2026) are SECOND; belated returns ran to 31 Dec 2026, so a final count may appear in Jan-Feb 2027.",
+}
+
+LEFT_OUT = """
+UNSOURCED "AVERAGE SALARY" WEBSITES AND SURVEYS WITHOUT METHOD: salary-guide, job-portal, payroll-vendor and "average salary in India
+  2026/2027" pages (e.g. pages titled "Rs 272,388 a year", "Rs 32,000 a month", city/role rankings, "your rank" calculators) - OUT. Some
+  copy the PLFS figure (Rs 22,699 x 12 = Rs 2,72,388 is our own COMPUTED annualisation, not a separate source); most blend job-portal
+  postings or self-reported salaries of the already-online, with no sampling. Wikipedia's "Rs 21,285" all-India figure is the simple
+  mean of the male and female averages, not MoSPI's person figure (22,699): never use it. Job-portal or consultancy "salary hike"
+  surveys (8-10% increments) cover formal firms only - OUT.
+POLITICS (owner rule: say "the government" with dates, no minister named, no record claims):
+- Ministers quoted in the PIB releases (Budget 2025-26 speech, Rajya Sabha replies, Labour Ministry launches), the PIB lines praising
+  "policies" or "reforms" (ITR release, Oct 2023; "employment ... rising from 47.5 crore ... to 64.33 crore" in the 21 Nov 2025 backgrounder
+  - a different measure from PLFS usual-status counts), trade-union reactions to the Labour Codes, opposition critiques of PLFS, and the
+  WIL paper's "Billionaire Raj" framing and its policy proposals (wealth tax): OUT. The WIL/WIR figures are used as numbers only.
+WEAK, MIXED OR SUPERSEDED NUMBERS:
+- Casual-labour wages from the PIB release / MoSPI press note (Rs 455 male, Rs 315 female, 2025; 456 / 299 in 2024): superseded by
+  the revised report (489 / 324; 463 / 302). Use the revised table or no casual rupee figure at all.
+- The Labour Ministry's "Rs 294 (Jul-Sep 2017) -> Rs 433 (Apr-Jun 2024)" casual-wage line (snippet): urban-only vs all-India - OUT.
+  Any 2017-18 vs later comparison here is rural vs rural and urban vs urban only (the 2017-18 report has no combined column).
+- Economic Survey 2024-25's Rs 20,702 (2023-24): seen only via a party website - OUT. ILO/IHD's 12,100 -> 11,155 -> 10,925 real
+  series (via Down To Earth): SECOND - use only the READ executive-summary sentence.
+- Medians of salaried earnings (India Labour Observatory Rs 15,000; Data For India's casual Rs 10,000): unofficial computations from
+  unit data - not in the hook; optional only with the label "independent analysis of MoSPI unit data, 2025". MoSPI publishes no median.
+- CBDT income-range counts for AY 2022-23 onward (ITR statistics PDFs refused, 403; blogs disagree: "4.19 crore below Rs 5 lakh",
+  "5.29 crore, 70%", "6.72 lakh above Rs 50 lakh", "76% of tax from people above Rs 50 lakh" (PTI sources), "66% zero tax liability"):
+  OUT. The SBI "2.2 lakh crorepatis" (FY2024) duplicates the PTI/Rajya Sabha 2.16 lakh with a different cut-off: use only the latter.
+- The "Rs 178 a day" floor (2019 announcement) - not found in a government document: OUT. The Expert Committee's 2019 Rs 375 proposal:
+  not READ - OUT.
+- WIR 2026's euro (PPP) averages for India (inconsistent with its own shares) and any PPP-dollar conversions: OUT.
+- Earnings by EDUCATION level: the PLFS 2025 report does not tabulate earnings by education (it has WPR and unemployment by education
+  and years of schooling) - OUT; occupation (Table 51) is used instead. No US degree-premium figures (149's subject).
+- State-by-state earnings (Tables 38-40) and caste/religion breakdowns (LFPR tables): OUT - no ranking or shaming of any state or group.
+- Self-employed and casual earnings converted to a monthly or yearly figure, or a single "average Indian worker earns" number blending
+  the three categories: OUT (different measures; days worked vary).
+- Comparing the WIL top-10% threshold (Rs 2,90,848 a year per adult, 2022-23) with PLFS salaries (2025) in one line - OUT, even though
+  the monthly figures look similar: different concept, year and population.
+- Gig/platform-worker pay, CEO pay ratios, IT-fresher salaries, 8th Pay Commission and DA news: no READ source; off-topic - OUT.
+"""
+
+CARE = """
+NO ADVICE AS INSTRUCTIONS. No career moves, no "switch jobs", "learn X", "negotiate", "move to a city", no employer, course, college,
+  app, job portal or platform named or recommended. The closing offers questions and habits only. "For education only."
+NO POLITICS. "The government", "MoSPI", "the Income Tax Department" with dates; no minister or party named; no claims about any
+  government's record (rising or falling shares are data with their source, not credit or blame). PIB praise lines are never quoted.
+NO SHAMING. Not of low earners, casual or unpaid family workers, women, any state, caste, religion or occupation. Gaps are data with
+  their source and year ("PLFS 2025, Statement 11"). Low pay is described, not judged; no "poor Indians" framing.
+EVERY MEASURE LABELLED, NEVER MIXED IN ONE LINE:
+  - salaried = average wage/salary in the preceding calendar month; self-employed = average GROSS earnings in the last 30 days
+    (excludes zero/not-reported); casual = average earnings per day worked (other than public works). Three units, three panels.
+  - worker shares = usual status (ps+ss, 365 days, PLFS annual); quarterly/monthly bulletin shares = current weekly status (one week).
+  - WIL/WID = pre-tax national income per ADULT per YEAR (a modelled research estimate incl. capital and imputed incomes), not salary.
+  - ITR = returns and gross total income declared; most workers never file. Not a measure of all incomes.
+  - average vs median: say which every time. The only READ median is WIL's (income per adult, 2022-23).
+  - nominal vs real: every rupee is nominal unless the line says "in 2025 prices" (COMPUTED with MoSPI's CPI).
+COMPARABILITY. MoSPI: the 2025 estimates "may not be strictly comparable" with earlier PLFS results (new sample design from Jan 2025).
+  Any 2024 -> 2025 change carries that caution; the clean like-for-like real-growth span is 2022 -> 2024 (calendar years, old design).
+  2017-18 figures exist only separately for rural and urban.
+THE CASUAL-WAGE REVISION. The PIB release and press note of 26-27 Mar 2026 gave casual wages of Rs 455 (men) and Rs 315 (women) for
+  2025; the revised report file (29 May 2026) gives Rs 489 and Rs 324 (and changes 2024 too). No reason is stated. Use the revised
+  table, say "PLFS Annual Report 2025 (revised)", and do not compute growth rates from the PIB's casual figures.
+THE GENDER GAP, HONESTLY. "Women in salaried jobs earned on average about Rs 76 for every Rs 100 earned by men (2025)" is a gap
+  between group averages across different jobs, places and hours - NOT "equal work, less pay". Men in salaried jobs reported 7.9 more
+  hours a week (50.8 vs 42.9, all economic activities); per hour the gap is roughly 10% (COMPUTED, rough: hours and earnings come from
+  different questions). Self-employment's 36-per-100 includes many women in small, part-time own-account work.
+COMPUTED FIGURES. Every derived figure (real growth, ratios, counts of workers by type, Rs 2,72,388 a year, 4.4x tax line, 19x
+  top-10%/bottom-50%) is marked COMPUTED on screen or in the description, with its inputs.
+DATES ON EVERY "TODAY" FIGURE: "PLFS 2025 (January-December 2025, released 27 March 2026)"; "World Inequality Lab, 2022-23 (published
+  March 2024)"; "Income Tax Department, AY 2021-22 (released October 2023)"; "Code on Wages in force since 21 November 2025".
+DATA QUALITY, SAID ONCE. PLFS earnings are self-reported in a household survey (2.7 lakh households in 2025); occupation averages
+  "may be subject to high sampling fluctuations" (MoSPI's note). WID rates India's data transparency 4 out of 20 (WIR 2026).
+VOICE. "PLFS" spelled out once ("the Periodic Labour Force Survey"), then "the survey"; "MoSPI" as "the statistics ministry";
+  "twenty-two thousand six hundred and ninety-nine rupees"; "two point three five lakh"; "sixty-one point six crore workers";
+  "fewer than one in four"; lakh/crore spoken in Indian units, with one global aside allowed per chapter ("about 616 million workers").
+"""
+
+STORY = """
+Hook + six chapters, ~1,300-1,600 words, facts only from this file. Spine: the "average salary in India" is a real, official number -
+but it describes fewer than one worker in four, and even there a few high earners pull it up; underneath sit three different worlds of
+work, a pay curve that barely beat prices, and gaps (place, gender, job, paperwork) that matter more than the headline.
+
+HOOK (<= 40 s). Frame 0: the 10 x 10 grid of worker figures, all grey, over the number "Rs 22,699 a month" in huge type with its tag
+("average salary, regular wage/salaried employees, PLFS, Jan-Dec 2025"). The voice: that is India's official average salary. Then 24
+figures light up - and the number slides over to sit only above them. "Fewer than one in four Indian workers has a salaried job." The
+other 76 stay grey with a question mark. Promise: who the other three-quarters are and what they earn, why even the salaried average
+flatters, whether pay has really grown once prices are counted, and what moves earnings.
+OPEN LOOP A: "What do the other 76 earn - and why can't they be put on the same chart?" (pays ch. 1)
+OPEN LOOP B: "And even among the 24: how many actually earn the average?" (pays ch. 2)
+OPEN LOOP C: "Pay went up every year. Did life get richer?" (pays ch. 4)
+
+1. THREE WORLDS OF WORK (pays A). 61.6 crore workers (15+, 2025). 56.2% self-employed - own-account workers and employers (40.5%) and
+   unpaid helpers in family enterprises (15.6%); 23.6% regular wage/salaried; 20.2% casual labour. Three panels, three units: Rs 22,699
+   a month (salary), Rs 14,861 gross in the last 30 days (self-employment), Rs 453 a day worked (casual). Why they cannot be added.
+   Place changes the mix: in cities 47.6% of workers are salaried, in villages 14.1%. Loop: "Now zoom in on the lucky 24."
+
+2. AVERAGE VS TYPICAL (pays B). What an average does: salaried job-group averages run from Rs 12,270 (elementary occupations) to Rs
+   50,408 (managers) (2025); 5 of the 9 groups sit below the overall Rs 22,699 line - the higher-paid groups lift it. The whole country, one
+   measure (WIL, income per adult, 2022-23): average Rs 2,34,551 a year; the adult in the middle, about Rs 1,05,413; "one would have
+   to be at nearly the 90th percentile to earn the average income in India." Top 10% get 57.7% of national income, bottom 50% get 15%
+   (WIR 2026: 58% in 2024). Label: research estimate, not salary. Loop: "So who even pays income tax?"
+
+3. THE TAX MIRROR. Individual returns: 6.37 crore (AY 2021-22), more than half (3.47 crore) declaring gross total income up to Rs 5
+   lakh - and many people below the taxable limit never file (the department's own caveat). Over 2.16 lakh people declared more than Rs
+   1 crore (AY 2023-24, to 31 Dec 2023). The tax line since FY 2025-26: no income tax up to Rs 12 lakh a year (new regime) - Rs 1 lakh a
+   month, about 4.4 times the average salary (COMPUTED). Loop: "Pay has gone up every year. But so have prices."
+
+4. NOMINAL VS REAL (pays C). Salaried average: Rs 19,316 (2022) -> 20,408 -> 21,455 -> 22,699 (2025): +17.5%. Prices (MoSPI's CPI): +13.3%.
+   2022-2024, same survey design: pay +11.1%, prices +10.9% - real +0.2%. 2022's Rs 19,316 is worth Rs 21,889 in 2025 prices
+   (COMPUTED) - against Rs 22,699 actually earned. Most of the real gain came in 2025 (+3.5%), a year when inflation fell as low as 0.25% (Oct 2025) - and a new survey design
+   (comparability caution). Six-year view, same quarter: salaried roughly flat in real terms (urban +1.7%, rural +0.4%), casual labour
+   up about 22% from a low base, self-employed slightly down - matching the ILO/IHD finding: "real wages of regular workers either
+   remained stagnant or declined" (2012-22). Loop: "If the average barely moves, what does move a pay packet?"
+
+5. WHAT MOVES EARNINGS. City vs village: urban salaried Rs 26,247 vs rural Rs 17,841 (1.47x). Job type: Rs 12,270 to Rs 50,408 (4.1x).
+   Gender: women in salaried jobs Rs 18,353 vs men Rs 24,217 (about 76 per 100; per hour roughly 90 per 100 - men report 7.9 more hours);
+   in self-employment 36 per 100. Paperwork: among non-farm salaried employees in 2025, 58.2% had no written job contract, 47.3% no paid
+   leave, 51.7% no social security (53.9% in 2024); 73.1% of non-farm workers are in proprietary/partnership (informal) enterprises. The
+   rules are changing: the Labour Codes in force since 21 Nov 2025 require appointment letters and a national floor wage (method set
+   on 8 May 2026; the old advisory floor was Rs 176 a day). Loop: "So what can one person do with all this?"
+
+6. WHAT YOU CAN HONESTLY TAKE (habits and questions, no instructions). When you see "average salary in India", ask: whose (salaried,
+   self-employed, casual)? Which measure (month, day, year; gross or in-hand)? Average or median? Which year and survey? Nominal or real?
+   Compare your pay with the right group (same kind of work, place and job type), not the headline. Count the paperwork as part of the
+   pay: contract, paid leave, PF/pension, health cover. Check your own pay against prices once a year. For education only. END: pull
+   back to the 100-figure grid, now every figure lit in its own colour with its own unit - "one number never described all of them."
+"""
+
+PHOTOS = """
+Freely licensed leads only (CC BY, CC BY-SA, CC0, public domain). Nothing downloaded. Commons file pages were read through the page
+tool (READ*), category pages likewise; the Commons API and Openverse were not called. tools/fetch_photo.py takes only CC BY / CC0 / PD:
+CC BY-SA files need the film agent's care (credit + same licence noted in credits.md) or a CC BY alternative via fetch_photo.py
+(suggested queries: "India office workers", "Bangalore office", "Hyderabad HITEC City", "construction workers India", "Indian
+factory assembly line", "Delhi market", "Mumbai commuters"). LOOK at every file before use: no identifiable private person as the
+subject (wide shots, backs, hands, crowds), no company logos as artwork, no politicians, no children at work.
+ALREADY IN THE REPO (checked assets/photos/, 177 credited photos):
+- assets/photos/india_vegetable_market.jpg - "Indian vegetable market", shankar s., CC BY 2.0 (flickr.com/photos/77742560@N06/
+  7637716258). USE for the self-employed/market panel (label "a market in India", no place claim).
+- assets/photos/office_workers_desks.jpg is a coworking space in VILNIUS and construction_worker_welding.jpg is not shown to be in India
+  - do NOT present either as India. infosys_pyramid_bangalore.jpg is one company's campus - avoid (implies a specific employer).
+  rbi_mumbai_hq_2024.jpg, bse_building_mumbai.jpg, dalal_street_mumbai.jpg: off-topic here.
+CONSTRUCTION / CASUAL WORK:
+- https://commons.wikimedia.org/wiki/File:Workers_Moving_Earth_Using_Containers_-_Science_City_Site_-_Calcutta_1994-June_028.jpg -
+  Biswarup Ganguly (Gangulybiswarup), CC BY 3.0 (or GFDL 1.2+), June 1994, 5709x3695. A group of workers; label "a building site,
+  Kolkata, 1994" (archive look). Same series: "Convention_Centre_Complex_Under_Construction_-_Science_City_-_Calcutta_1994-09-26_431.JPG"
+  (CC BY 3.0 / GFDL, 5644x3704, 26 Sep 1994); "Labourers_-_Science_City_Site_-_Calcutta_1993-07-26_222.JPG" (licence not read - check).
+- https://commons.wikimedia.org/wiki/File:Construction_workers_(2018).jpg - Rioneno, CC BY-SA 4.0, 2018, 6000x4000, "taken in India";
+  no description: look for faces before use.
+- https://commons.wikimedia.org/wiki/File:Male_labour_working_at_Building_construction_site.jpg - Jim Carter, CC BY-SA 4.0, 1 May 2018,
+  5184x3456: ONE man is the subject - avoid as a hero; background crop only, or skip.
+- Category:Workers_in_India also lists "Daily_wage_labour_in_Kolkata_01.jpg" ... "_06.jpg" and "Woman_Construction_Worker_-_Allahabad_-
+  _Uttar_Pradesh_-_India_(12566007015).jpg" (licences not read; the latter has one woman as subject - avoid).
+FACTORY LINE:
+- https://commons.wikimedia.org/wiki/File:Manufacturing_of_Corrugated_Paper.jpg - Ganesh Dhamodkar (Shivashree), CC BY-SA 4.0, 18 Oct
+  2014, 2048x1536, Indore. Attribute "Ganesh Dhamodkar/Wikimedia Commons".
+- https://commons.wikimedia.org/wiki/File:High_Pressure_Die_Casting_Bay-Urse_Plant.jpg - CC BY-SA 4.0, 1 Feb 2017, 3600x2466, Urse,
+  Maharashtra; author given as Mohsina Faiz (summary) but "Mahesh Limkar" in metadata - credit both or skip.
+MARKET / STREET (self-employment):
+- https://commons.wikimedia.org/wiki/File:Chandni_Chowk._Delhi,_India_(22870459643).jpg - Juan Antonio Segal (Flickr jafsegal), CC BY
+  2.0, 21 Nov 2015, 5276x3424 - CC BY, so fetch_photo.py-compatible via Openverse/Flickr. Check for a single face as subject.
+- https://commons.wikimedia.org/wiki/File:Chandni_Chowk,_2008_(10).JPG - Bahnfrend, CC BY-SA 3.0, 2008 (street scene).
+- Kothapet fruit market (Hyderabad) - one resting worker is the subject: AVOID.
+OFFICE FLOOR (salaried): no verified, logo-free, people-safe office photo found on Commons (Category:Offices_in_India is mostly company
+  uploads with branding). Find a CC BY one with fetch_photo.py, or DRAW the office as a simple desk grid.
+DRAW, DON'T PHOTOGRAPH: the 100-figure grid (hook and ending), the three panels with their units, the 100-adult income line with
+  median and average markers, the 15 / 27.3 / 57.7 share bar, the occupation bars with the average line, nominal vs real lines, the
+  six-year small multiples, the three 100-cell "no contract / no leave / no cover" squares, the tax-line bars. A RECREATION card may
+  quote only words in this file (e.g. WIL's "one would have to be at nearly the 90th percentile to earn the average income in India"),
+  labelled RECREATION; no MoSPI or CBDT logo, no document mock-up with invented text.
+"""
+
+if __name__ == "__main__":
+    print("L042_india_salary research (for education only; not financial or career advice).")
+    print(f"PLFS 2025 ({SURVEY_2025['period']}, released {SURVEY_2025['released']:%d %b %Y}, revised file {SURVEY_2025['revised_file']:%d %b %Y})")
+    print(f"Shares of workers (usual status) SE/regular/casual: {SHARES_USUAL[2025]['p']} -> not salaried {not_salaried_share:.1f}%; "
+          f"workers {WORKERS_2025_CRORE['all']} crore -> " + ", ".join(f"{k} ~{v:.1f} crore" for k, v in workers_by_type_crore.items()))
+    print(f"Regular salaried, Rs/month 2025: all {r25['p']:,} (men {r25['m']:,}, women {r25['f']:,}); urban {r25['urban_p']:,}, rural "
+          f"{r25['rural_p']:,} ({urban_rural_ratio:.2f}x); x12 = Rs {annual_salaried_2025:,}/yr (COMPUTED)")
+    print(f"Self-employed gross Rs/30 days 2025: {SELF_EMPLOYED_30D[2025]['p']:,} (men {SELF_EMPLOYED_30D[2025]['m']:,}, women "
+          f"{SELF_EMPLOYED_30D[2025]['f']:,}); casual Rs/day 2025 (revised): {CASUAL_DAILY[2025]['p']} (men {CASUAL_DAILY[2025]['m']}, "
+          f"women {CASUAL_DAILY[2025]['f']}) [first edition said {CASUAL_FIRST_EDITION[2025]}]")
+    print("Gender ratios (women per Rs 100 to men): " + ", ".join(f"{k} {v * 100:.0f}" for k, v in gender.items())
+          + f"; per hour (regular, rough) {per_hour_ratio_regular * 100:.0f}")
+    print(f"Occupations 2025: managers {OCCUPATION_REGULAR_2025['Managers']:,} vs elementary "
+          f"{OCCUPATION_REGULAR_2025['Elementary occupations']:,} ({occ_top_bottom:.1f}x); below average: {len(occ_below_avg)} of 9")
+    print(f"Conditions 2025 (non-agri salaried): {CONDITIONS[2025]}; 2024 {CONDITIONS[2024]}; informal enterprises {INFORMAL_ENTERPRISE_SHARE_2025}%")
+    print(f"WIL 2022-23 per adult/yr: average Rs {wil['average']:,}, median Rs {wil['median_p50']:,} ({wil_avg_to_median:.2f}x); "
+          f"shares B50/M40/T10/T1 {wil['bottom50_share']}/{wil['middle40_share']}/{wil['top10_share']}/{wil['top1_share']}%; "
+          f"top10 avg / bottom50 avg = {wil_top10_to_bottom50:.1f}x; WIR 2026 top 10% = {WIR_2026['top10_share_2024']}% (2024)")
+    print("CPI calendar averages (2012=100): " + ", ".join(f"{y} {v:.2f}" for y, v in cpi_year.items()))
+    for k, v in real.items():
+        print(f"  Salaried {k[0]}->{k[1]}: nominal {v['nominal']:+.1%}, prices {v['prices']:+.1%}, real {v['real']:+.1%} (COMPUTED)")
+    print(f"  2022 salary in 2025 rupees: Rs {salary_2022_in_2025_rupees:,.0f} vs actual Rs {r25['p']:,}")
+    print("Six years, Jul-Sep 2017 -> Jul-Sep 2023 (real, own CPI): " + ", ".join(f"{k} {v['real']:+.1%}" for k, v in six_year.items()))
+    print(f"ITR: {ITR['individual_returns_ay2021_22'] / CRORE:.2f} crore individual returns (AY 2021-22), {itr_upto5_share:.1%} with GTI <= "
+          f"Rs 5 lakh; > Rs 1 crore: {CRORE_PLUS_FILERS}; nil tax up to Rs 12 lakh = {tax_free_vs_salary:.1f}x the average salary")
+    print(f"Floor: advisory NFLMW Rs {NFLMW_RS_PER_DAY}/day (as stated Mar 2021); Code on Wages in force {CODE_ON_WAGES['in_force']:%d %b %Y}; "
+          f"central rules {CODE_ON_WAGES['central_rules']:%d %b %Y}; floor amount: {CODE_ON_WAGES['floor_wage_amount']}")
+    print(f"Title idea: {TITLE_IDEA!r} ({len(TITLE_IDEA)} chars); alternates "
+          + "; ".join(f"{t!r} ({len(t)})" for t in TITLE_ALTERNATES))
