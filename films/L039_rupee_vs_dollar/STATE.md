@@ -1,9 +1,9 @@
 # L039_rupee_vs_dollar: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (31 Dec 2026 UTC): chapters IV and V (lines 52-80) built to the standard of I-III, probed, checked and
-reviewed in 720p drafts (see "Done (stage 3)"), plus stage 3's honesty note at 3D / 3E (chapter III). Stages 1-2 are
-unchanged otherwise. Chapter VI and the finale are placeholders (the film builds and probes end to end). Nothing is
-uploaded, scheduled, committed or pushed.
+STATE: FINISHED (31 Dec 2026 UTC): all four stages done. Stage 4 built chapter VI (lines 81-95) and the finale (96-97) to
+the standard of I-V, did the continuity pass, the sound (synthesised effects and a code-made score), the full 1080p render with
+captions and its review, the thumbnail (thumb_t 23.0) and the upload files (tools/film_spec.py): see "Done (stage 4)". Nothing is
+uploaded, scheduled, committed or pushed (the owner: listen once, commit, upload / schedule).
 
 Long cinematic film, 1920x1080, **7:41.7 (461.691 s)**, 97 lines, **1,371 spoken words** (by `split()` of `spoken`), 6 takes (= the 6
 chapters; lines 96-97, the finale, are inside take 6). **"Why Does the Rupee Keep Falling? And Is a Weaker Rupee Bad?"**
@@ -109,6 +109,248 @@ SNAPS in 1991, a brass bar that shortens, tied ledgers for the open questions, a
 paper slips for labels and sources only; ink printed on the cotton for headings and figures. **ONE accent: PEACOCK** (a deep
 peacock blue-green). Type: Eczar (fig / head), Martel Sans (cond / condb / label), Martel (serif), Kalam (hand). New for the
 channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 4, 31 Dec 2026): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; it holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `make_score.py`, `make_sfx.py`, `mix_final.py`,
+`burn_captions_end.py`, `render_final.py` (new; L038's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a`
+(all derived; rebuilt by the commands below; `mix_final.py` writes and uses `audio/duck_key.wav`, deleted after the mix),
+`facts.py` (a **STAGE-4 BLOCK** above the "later stages" line, written by `insert_block39_s4.py`: everything outside it is
+byte-identical to stage 3's facts.py, md5 7a1c8537...; **md5 after stage 4: 15f57259e467a64fa9be473c80d35a6d**; every assert
+passes), `items.py` (a stage-4 section at the END, listed in its docstring: `Cushion`, `Rod`, `Glint`, `GlowBox`, `HabitRail`,
+`CutNum`; nothing above it changed), `script.json` (hero / typed of lines 81-97 by `heroes39_s4.py`; id / text / spoken / gap_after
+of all 97 lines asserted unchanged), `beats.md` (0 warnings), `photos.json` (P01's `used` adds 6A; recreations R11-R12),
+`credits.md` (rewritten from the film), `meta.json` (`thumb_t` 23.0 and its note; two chapter titles made plainer: "Fast falls,
+and four habits" (line 81), "The three answers, and back to 1947" (line 92); nothing else), `LAYOUT.md` (VI and the finale as
+built), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json`
+equal to `tools/long_film/L039/voice_hash.txt`). scene.py and chapters 1-5 untouched. Chapter 6 and the finale were built in a
+scratch copy (`scratchpad/L039/s4/dev/L039_rupee_vs_dollar`; audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (VI · WHAT YOU CAN TAKE, lines 81-95; row 6, y 15,000, travelled LEFT, 6A at x 27,000 ... 6F at 0)
+The module's docstring has every detail. Every figure / date lands on its word ("?" until then); labels arrive on their words.
+- **6A (81-82) WHEN IT FALLS FAST**: the film's two fast slides on ONE coin size (D = 32, ₹0-₹100; ONE COIN = ₹1 · ONE SCALE FOR
+  BOTH ROWS): 2013 (3C's row) fills to 55.52 on "taper" (22 MAY · ₹55.52 · RBI REFERENCE RATE) and steps to **₹68.36** · 28 AUG
+  2013 on "tantrum", **98 DAYS**; 2026 (4A's row) fills to 89.98 on "twenty" (1 JAN · ₹89.98 · FBIL REFERENCE RATE) and steps to
+  **₹96.84** on "twenty-six" with the exact WEAKEST REFERENCE RATE OF 2026 (TO 23 DEC): ₹96.84 · 20 MAY · FBIL (never "record");
+  the RBI's own words typed on a RECREATION sheet on "says" (RBI · 4 DEC 2026 · GOVERNOR'S STATEMENT · PARA 17: "Exchange rate
+  adjustments can be absorbers / or amplifiers of macroeconomic shocks, / depending on the scale of movement…"), marked on
+  "absorbers" and "amplifiers"; P01 beside it (THE RBI, MUMBAI / PHOTO: DESIBOY101 / CC BY 4.0 · SEP 2024). 5C's pump dials are
+  not re-shown.
+- **6B (83-85) HABITS, NOT PREDICTIONS** (on "four"; rule 5: not FOUR HABITS · NO FORECASTS); **F.NOT_ADVICE** FOR EDUCATION ONLY
+  · NOT FINANCIAL ADVICE · NOT A FORECAST printed on the cotton on "forecasts" (readable from line 83, never seen in line 95);
+  THE RAIL: four numbered cream slips at the foot of 6B-6E (`items.HabitRail`), each lit on its number word, the earlier ones in
+  muted ink, the current one framed peacock: 1 BUDGET THE ₹ COST / PLUS A BUFFER ("One") · 2 A LOW IS NEWS / NOT A PREDICTION
+  ("Two") · 3 WATCH THE CAUSES / NOT DAILY MOVES ("Three") · 4 RBI DAMPS SPEED / NO TARGET LEVEL ("Four"); line 84: PAID IN
+  DOLLARS: DEGREE · TRIP · LOAN ABROAD on their words, a generic suitcase, a $ weight lit on "dollars", the arrow on "plan", a ₹
+  weight on "rupees", a tufted white cushion with peacock piping slides into its dashed place on "cushion" (BUFFER); line 85: the
+  slip ONE SUM, TWO DATES / $50,000 · ILLUSTRATION / COMPUTED AT RBI RATES on "fifty", two price tags on the suitcase: **≈ ₹27.8
+  LAKH** / 22 MAY 2013 / ₹55.52 · RBI on "twenty-seven", **≈ ₹34.2 LAKH** / 28 AUG 2013 / ₹68.36 · RBI on "thirty-four", and the
+  gap **+ ≈ ₹6.4 LAKH** / IN 98 DAYS · COMPUTED beside the cushion on "ninety-eight" (asserted = $50,000 × (68.36 − 55.52)).
+- **6C (86-87) AFTER THE LOW**: habit 2 lit on "Two"; one row on 4A's ₹0-₹100 rule (D = 28) from 1 JAN · ₹89.98 · FBIL (4A's start,
+  from arrival) steps to 96.84 coins on "ninety-seven" (**₹96.84** · 20 MAY 2026 · FBIL beside the row's end) and back to 92.91 on
+  "ninety-two": the dated label is replaced at once (`items.CutNum` / `CutTxt`: **₹92.91** · 23 DEC 2026 · FBIL), the removed coins
+  outlined (dashed peacock); under the row the exact LOW_2026_LABEL (lit from "weakest", figure on "ninety-seven") and THE LATEST
+  RATE IN THIS FILM: ₹92.91 PER DOLLAR · 23 DEC 2026 · FBIL REFERENCE RATE (F.LATEST_LABEL) on "ninety-two"; THE SAME ROW · 217
+  DAYS LATER · COMPUTED. Both FBIL; never "record".
+- **6D (88-90) THE DRIVERS, DATED**: habit 3 lit on "Three"; five objects in one row (ONE SCALE FOR ALL FOUR: 0–10% A YEAR):
+  INFLATION · NOV 2026 (lit on "inflation"): two dials, INDIA **6.17%** on "six" (CPI · MoSPI / PROVISIONAL), US **≈ 3.7%** on
+  "three" (BLS CPI-U VIA FRED / COMPUTED), CONSUMER PRICES OVER 12 MONTHS; OIL · NOV 2026 AVERAGE (on "oil"): the drum glints,
+  **$93.3** A BARREL / INDIAN CRUDE BASKET / PPAC VIA RBI / 4 DEC 2026; RATES · AS OF DEC 2026 (on "interest"): US FED
+  **4.00–4.25%** on "quarter" (TARGET RANGE / FROM 10 DEC 2026; a ghost tick at 4.00) and RBI REPO **6.00%** on "six" (FROM 4 DEC
+  2026 / RBI). Rule 5: AS_OF_DEC "AS OF DECEMBER 2026" would type line 90's own words -> AS OF DEC 2026 (`S6D_ASOF`, the same date).
+- **6E (91) SPEED, NOT LEVEL**: habit 4 lit on "Four"; 4F's chart recorder again (ILLUSTRATION · NOT DATA): the damper engages on
+  "smooths" and the trace calms (HOW FAST: RBI SMOOTHING / A BRAKE, NOT A WALL / WHERE IT SITS: MARKET FORCES on "smooths" /
+  "speed" / "level"); ledger B (4C's answer) seen again, open, its pencil answer (B · hold the line? / 1 · no level, no band / 2 ·
+  damps fast swings), "1 · no level, no band" ringed on "says", the slip ITS OWN WORDS, IN IV / RBI · 5 JUN 2026 / GOVERNOR'S
+  STATEMENT (no second quote sheet).
+- **6F (92-95) THE THREE LEDGERS, OPEN**: three tied ledgers A, B, C (1C's look) ping on their questions ("falling", "stop", "bad")
+  and are untied and opened on their answers ("Mostly", "slows", "Not"); in pencil (re-worded, rule 5): A · the long climb / prices:
+  the trend / oil, flows: swings; B · hold the line? / no level promised / it damps the speed; C · weaker = worse? / not on its own /
+  fast falls hurt; OPENED IN III / IV / V written on the inside covers; **1C's own three ledgers (`ctx.loops`) are untied at the same
+  moments** (silent: the camera is at 6F; the finale's whole room shows them open); line 95: WHERE THE RATE GOES NEXT: / NOT SHOWN
+  HERE (laid out pale, lit on "None" / "next") and a stamp FOR EDUCATION ONLY / NO ADVICE · NO FORECAST on "advice" (rule 5: line 95
+  says "not a forecast"); the peacock arrow out LEFT at E(95) - 0.05; Veil at E(95) + 0.1; last key E(95) - 0.15.
+- U6 is **PAYOFF_OVERRIDE[6]**: CLOSED VI · WHAT YOU CAN TAKE / BUDGET IN ₹ · KEEP A BUFFER · WATCH THE CAUSES / HABITS, NOT
+  FORECASTS (stage 1's draft had NOT_ADVICE as the accent line: too long to read in the short hold; the closing rows carry it).
+
+### The finale (`chapters/finale.py`)
+- The turn onto U6 at `ctx.t_final` = E(95) + 0.1, held E + 0.50 .. E + 1.00 (zoom 0.62-0.63; the payoff whole by E + 0.95); the
+  lift-off 444.09 -> 445.64 s (= L(96) - 0.45; 1.55 s): ONE zoom about a fixed point (16 keys, smoothstep in log zoom) to the whole
+  room at `ctx.Z_END`, centred at `ctx.END_AT` (6-54 % across, 20-56 % down). Every station's small type fades from t_go + 0.25
+  (Txt / Num get a t_out; other items through `items.type_fade`; U6's at t_go + 0.7); the chapter veils lift (the six rows read
+  evenly, top to bottom, the J numerals I-VI peacock); the board's legend card under row 6 is left out (`ctx.board.legend = ()`).
+- Line 96: 1A's two coin rows glow peacock (`GlowBox` + `Glint`) and are ringed: the 1947-48 row on "Seventy-nine" with **79 YEARS**,
+  the 23 Dec 2026 row on "twenty-eight" with **· ×28** (Eczar, 34 px caps) above the room. Line 97: two rods from ₹0 on one scale
+  above the room (`items.Rod`; the part to 1993's ₹31 pale): ACTUAL (NEW YORK) draws on to **≈ ₹87** on "climb", PRICE-GAP PATH to
+  **≈ ₹105** on "gap" (2025; 1993 = ₹31 · COMPUTED: New York calendar averages, as 3B; the path = 1993's rate × the India ÷ US CPI
+  ratio = G93's ppp_rate, asserted); never extended past 2025, no forecast.
+- From L(96) + 0.1 the closing rows under the room: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / NOT A FORECAST · ALL ₹ FIGURES
+  NOMINAL (Martel Sans, 24 px caps as fitted, 64.5 % / 68.5 % down, left of 53.5 %; not words of lines 96-97). Everything is
+  left of 54 % (asserted for the landing and the end zoom). The frame-fixed `ctx.disclaimer` is never shown. End captions centred
+  under the room at 30 % and kept left of 58 % (`burn_captions_end.py`).
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py` synthesises
+  THE GADDI's world and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **221 cues** after the word guard (41
+  turned down, 1 left out): room 46 (a quiet room in the afternoon: a ceiling fan turning far off, its air swelling at the blade
+  rate, and a faint street murmur through the jaali, all under 1 kHz, 12 s segments every 10 s from the end of line 1), air 54
+  (camera glides; the lift-off), pencil 22, slip 16 (slips, tags, the habit rail), coin 15 (coins clinking into a wooden groove as
+  a row grows), tick 14 (dials, week slips, baskets), token 13 (brass tokens), string 6 / page 6 (a ledger's string untied, its
+  cover swung open), engrave 6 (the payoffs engraved), enamel 5 (the J numerals), bar 4, crate 3, weight 3, stamp 2, scratch 2 (the
+  recorder), cushion 1, lid 1 (the strongbox), snap 1 (1F's thread), paper 1. Restraint as L036-L038 (one of a kind per gap, hits
+  nudged into the gaps between words, no small tick on a line's first word, lines 89-90 sparser and softer); the hook (line 1) is
+  the voice alone; 1C's ledgers opening far away in VI are silent. No cash-register ding, no siren, no sting.
+- Score (`make_score.py`, made in code): **"an afternoon in the exchange house": soft vibraphone-like chords (struck-bar partials,
+  soft mallets, a slow 3.4 Hz motor tremolo), a plucked upright-bass-like line, a very soft brushed swish on the off-beats and a
+  felt pad for still moments, in B-flat major at 84 bpm**: I curious (Bbmaj7 - Gm7 - Ebmaj7 - F6), II tense, 1991 (Gm - Eb - Cm - D7,
+  a quicker tremolo, the bass in quarters, no brush), III questioning (Ebmaj7 - Dm7 - Cm7 - F7sus4, rising arpeggios, the brush
+  enters), IV watchful, the turn to G minor (Gm - Gm/F - Ebmaj7 - D7sus4, a chord a bar, the pad), V measured (Bb - F/A - Gm7 -
+  Ebmaj7, quarters), VI warm and steady (Ebmaj7 - Bb/D - Cm7 - F, with the pad) with **lines 89-90 held LEVEL** (the dated drivers:
+  the pad alone, the pre-duck held; `mix_final.py`'s steady duck key); turns: one soft vibraphone chord on each payoff and the next
+  chapter's root in the bass; the finale: Ebmaj7 under the lift-off, Cm7 on "Seventy-nine", F on "twenty-eight", **Bbmaj9 on
+  "prices" (452.99 s)**: a slow vibraphone roll up the chord and a low Bb, 4 dB lower after the voice, faded with the picture.
+  Low-passed at 3.2 kHz (energy above 4 kHz 1.6e-7 of the total); 8 dB pre-duck, −20 dB above 650 Hz under every word, soft words
+  −12 dB, no new chord in the 0.45 s before a line. The ducked score stem measures **−37.1 LUFS** under the −15 LUFS mix. Not
+  L025-L038's instruments, keys or tempi (the brief's example followed in spirit).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.76, the steady duck key over lines 89-90;
+  `--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4`)
+  -> **−15.0 LUFS integrated, true peak −1.6 dBTP, LRA 2.6**. Per word (`word_mask35.py`, voice vs score + effects in 1-4 kHz,
+  read through ffmpeg so the 24-bit sfx.wav is read right): **0 of 1,371 words under 8 dB**, 22 under 10 dB.
+- Whisper medium.en (beam 5; soundfile -> numpy) on the final mix, line by line (`mix_check35.py`;
+  `scratchpad/L039/s4/mix_check.json`): **mean 0.971**; every line under 0.97 hears the same in the bare voice (number formats;
+  "pie say" for paise in 17; "Ruby" for rupee in 10, 29, 57, 77, 92 (medium.en hears it in the bare voice too: the frozen voice's
+  own; captions read "rupee"); "lack" for lakh in 75; "weak or" in 76 and 94; "tons" for tonnes) except **39**, where the mix reads
+  "U.S." and the voice "US" (spelling only, every word heard): no word masked. The lines STATE asked for: **1** "3 rupees, 32 paise"
+  and **22** "17 rupees 50 paise" heard right; **13** "is a weaker rupee actually bad?" exact; **29** "the Ruby was cut" in both
+  the mix and the bare voice (as stage 1 found with medium.en).
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_six.jpg`, `out/review_turns.jpg`,
+  `out/review_end.jpg`, `out/review_captions.jpg`): the three open questions are answered the same way (a NEW ledger untied and
+  opened, the answer in pencil: A in 3A, B in 4C, C in 5F) and recapped at 6F with three ledgers like 1C's; 1C's own three open in
+  VI and lie open in the whole room; 3C's 2013 row and 4A's 2026 row return in 6A on one coin size; 4A's row returns in 6C (from 1
+  Jan to the low and back to 23 Dec); 5D's suitcase returns in 6B with a twist (the cushion); 4C's ledger B and 4F's recorder return
+  in 6E; 1A's two rows glow in the finale; the RECREATION sheets keep one style; every U payoff and J numeral reads (U1-U6, J2-J6).
+  Chapters 1-5 needed no change (U2-U5 keep stage 1's PAYOFF drafts: rule-5 clean, each read whole as the camera glides away).
+- The cut: `camcmp39.py` (camera and focus identical for frames 10,700-11,016 with the placeholder chapter 6 and the real one) and
+  `pixcmp39.py` (frames 300, 10,500, 10,950, 11,016 pixel-identical, max difference 0), so chapters 1-5 were rendered while chapter
+  6 was built and the parts join without a seam.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 30 chunks of ~460 frames, a fixed cut at frame 11,017 (367.2 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 24 chunks rendered while chapter 6 was built (2,598 s on 3 workers); the 6
+  chunks of chapter 6 and the finale in 580 s; after the review three of them (c024, c027, c028) re-rendered (361 s); joined
+  losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 13,851 frames, 461.70 s (7:41.7), 1920x1080, 30 fps, 1.18 GB**.
+  The chunks were deleted once the final files existed and were reviewed (`out/final_chunks.json` keeps the plan;
+  `render_final.py` re-renders missing chunks, but needs all 30 to join again).
+- Reviewed on the render: 24 evenly spaced frames, every station named in the brief (1A, 1B, 1D, 1F, 2B, 2C, 2E, 3B, 3C, 3D, 3E,
+  4A, 4B, 4D, 4E, 5A, 5B, 5D, 5E), 6A-6F at two moments each, every turn (U1-U5, J2-J6, U6, the lift-off), the end window (12
+  frames 445.8-461.4 s) and the captions over the cotton, a turn and the end screen. **End screen measured** (`endcheck35.py`, the
+  right 40 %, full height, every 0.5 s from 445.691 s on `out/final.mp4`): only the dark room: the largest local edge 5.0 luminance
+  levels (grain; a content frame gives 79), mean luminance 22.1. 4A (judged dense by stage 3) reads in the render: kept.
+- Found and fixed on the render (c024, c027, c028 re-rendered): 6A's RECREATION footer touched the quote's last line (the sheet made
+  taller); 6E's citation slip had "RBI" alone on a row (now RBI · 5 JUN 2026 / GOVERNOR'S STATEMENT); 6F's bottom right was empty
+  until line 95 (NOT SHOWN HERE now laid out pale from arrival). Found and fixed during the build (dev probes and 1080p sheets, before
+  the render): 6A's rows, labels and quote sheet crowding (re-laid: years left of the rows, flags under them, sources in the flags);
+  6B's honesty line ran into the heading (its own line now), a blank slip for 8 s (ONE SUM, TWO DATES laid out, the figures on
+  "fifty"), the weights moved off the suitcase; 6C bare during line 86 (the row from 1 Jan, the labels laid out pale) and its date
+  label at the 95 % edge (D 30 -> 28); 6F's three ledgers too small in one row (now a 2 x 2 grid with line 95 bottom right); the
+  rail's texts under 20 px (re-worded and the discs made smaller); the finale's band crowded and its warm glow invisible on the
+  light cotton (one line of figures, the rods with their names beside them, a peacock glow and rings).
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the room at
+  30 % and kept left of 58 %; a figure never split from its unit or range; names never split: State Bank of India, Bank of England,
+  US Federal Reserve, Gulf War, West Asia, Economic Survey, taper tantrum) -> **`out/final_captions.mp4`** (1.04 GB, 13,851 frames,
+  941 s on 3 workers); `out/captions.srt` (252 cues; text from script.json: "rupee", "paise", "lakh", "crore", ₹92.91, ₹96.84,
+  $584.6 billion, 6.17%, 4 to 4.25%, ₹27.8 lakh whatever Whisper hears). `tools/noise_scan.py out/final_captions.mp4`: **0 / 1846**.
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L039/s4/thumb/cmp540.png`): (a) the hook frame on 1A at 15.0 s (×28 landed) and at 23.0 s
+  (everything landed: the question underlined, BIGGER NUMBER = WEAKER RUPEE lit), (b) 4A's ₹96.84 frame (252.9 s) and 5F's WEAKER ≠
+  WORSE (365.0 s). `tools/film_thumb.py` takes a long film's frame as is (time only): no tighter framing exists. **Chosen: (a) at
+  `thumb_t` 23.0 s**: WHY DOES THE RUPEE / KEEP FALLING? in big Eczar, ₹3.32 (1947-48 · RBI) and ₹92.91 with its date and source on
+  the frame (23 DEC 2026 · FBIL REFERENCE RATE), ×28 in big peacock, and the read-the-rate slip; the title's promise honestly;
+  nothing mid-move, no '?', no person, no logo, no banknote. (b) 4A is dense and its type small at phone size; 5F answers only
+  the second question.
+- `python3 tools/film_spec.py films/L039_rupee_vs_dollar` -> `pipeline/specs/L039_rupee_vs_dollar.json`, `output/L039_rupee_vs_dollar.mp4`
+  (re-encoded crf 21 from the captioned master: 611 MB, 461.70 s, 1920x1080, 13,851 frames; noise_scan 0 / 1846),
+  `output/L039_rupee_vs_dollar_thumb.png` (1440 x 810, 1.87 MB < 2 MB; looked at), `output/L039_rupee_vs_dollar_chapters.txt`:
+  **16 chapters, the first at 0:00, the shortest 15 s**: 0:00 Why does the rupee keep falling? · 0:24 1991 vs 2026: the strange part
+  · 0:51 The fixed years: tied to sterling · 1:11 6 June 1966: one event, two measures · 1:44 1991: two weeks of dollars · 2:30
+  1992-93: the market takes over · 2:45 Force 1: prices · 3:06 Force 2: money flows · 3:23 Force 3: the current account · 3:56 2026:
+  the slide · 4:13 What the RBI does · 4:43 The swap window · 5:08 Who wins, who loses · 5:45 Is a weaker rupee bad? · 6:08 Fast
+  falls, and four habits · 7:06 The three answers, and back to 1947.
+- The description as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-02-03T18:00:00Z")` builds it (`measure_desc39s4.py`, `scratchpad/L039/s4/description_final.txt`): **4,395 bytes**
+  (under the 4,700 asked; limit 5,000); the localized ones 848-4,764 bytes (es the longest, all under 5,000). meta.json's description
+  is stage 1's (sources with dates, the dated "today" figures, the 2026-low wording, the computed-figures note, "All ₹ figures
+  nominal", `F.DISCLAIMER` verbatim): not changed. The research files are untouched.
+- Disk: the 720p drafts, the render chunks and the caption burner's parts were deleted; `out/` keeps `final.mp4` (1.18 GB),
+  `final_captions.mp4` (1.04 GB), `captions.srt`, the contact / strip sheets and the review sheets; 9.9 GB free at the end.
+
+### Checked (stage 4; final code, final timing)
+- `checks39.py films/L039_rupee_vs_dollar 365 461.6 0.25`: **0 findings** (chapter 6, the 5 -> 6 turn, the U6 turn, the lift-off, the
+  end screen). `rule439.py films/L039_rupee_vs_dollar 1 97`: only the accepted exceptions (line 4's hook question; the quotes on
+  typed RECREATION sheets: 25, 28, 33, 52, 58, 59, **82** (the RBI's 4 Dec 2026 words)). `make_beats.py`: **0 warnings**.
+  `python3 films/L039_rupee_vs_dollar/facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`.
+- `out/contact_ch06.jpg` (16 stills), `out/contact_ch07.jpg` (the finale) and `out/strips_ch06.jpg` (J6 -> 6A, every station move,
+  6F -> U6 -> the lift-off) from the final code; the review sheets from the render.
+
+### Unsure (stage 4)
+- **Judged without playback**: the effects and the score by measurement only (levels, the voice band per word, Whisper on the mix).
+  Whether the vibraphone reads as a soft vibraphone rather than a bell, the upright bass as a plucked bass rather than a thump, the
+  brush as a brush rather than hiss, the room as a fan and a street rather than rumble, is the owner's ear (`make_score.py`'s mix line
+  `V * 0.70 + B * 0.62 + P * 0.55 + S * 0.30 + FIN * 0.80`; `finale._sound` room gain 0.022). The score follows the brief's own
+  example (B-flat major, 84 bpm, vibraphone, upright bass, brush) closely.
+- **"Ruby"**: medium.en hears "Ruby" for "rupee" in lines 10, 29, 57, 77, 92 in the bare voice as well as in the mix (the frozen
+  voice's own; stage 1 accepted line 29); the captions read "rupee". Worth a listen to 10 and 92 (line 92 repeats the hook's question).
+- **The finale's actual rate is ≈ ₹87 (New York calendar average 2025, ₹87.15)**: the brief / LAYOUT write ₹87.16, which is the World
+  Bank's 2025 average; the price-gap path ≈ ₹105 is computed on the New York base (G93), so both rods use the New York series (one
+  source type per label) and show "≈ ₹87".
+- **AS OF DEC 2026** stands for F.AS_OF_DEC at 6D (rule 5: line 90 says "As of December twenty twenty-six"); the Fed's range carries
+  FROM 10 DEC 2026 and the repo FROM 4 DEC 2026 (both in the research).
+- **The added figures** (all computed from existing constants, asserted in the STAGE-4 block): + ≈ ₹6.4 LAKH (6B: the 2013 gap for
+  the $50,000 illustration), 217 DAYS LATER (6C), the Fed's lower bound 4.00 (= 4.25 − 0.25, matching the research's 4.00-4.25%).
+- **U6 is overridden** (stage 1's accent NOT_ADVICE was too long for the 0.5 s hold); the honesty line stays in the world at 6B, the
+  stamp at 6F and the closing rows.
+- **The closing rows are 24 px caps** (the brief: about 28 px): Martel Sans is wide, and at 28 px FOR EDUCATION ONLY · NOT FINANCIAL
+  ADVICE would cross 54 % (fitted to end left of 53.5 %). The finale's band above the room carries 34 px (79 YEARS · ×28) and 20.5-22
+  px caps (the rods' names and values).
+- The localized descriptions reach 4,764 bytes (es; under YouTube's 5,000); the main one is 4,395.
+- `pipeline/briefs/looks_used.txt` is still not edited (pipeline is read-only for film stages): add THE GADDI when the film ships.
+
+### Added in stage 4
+- `chapters/ch06.py`, `chapters/finale.py` (with `_sound`), `make_score.py`, `make_sfx.py`, `mix_final.py`, `burn_captions_end.py`,
+  `render_final.py` (`[workers] [upto_s|-] [from_s]`), `sfx_cues.json`, `sfx_cues_final.json`, `out/final_chunks.json`,
+  `out/review_*.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/strips_ch06.jpg`, `out/captions.srt`.
+- `items.py`: `Cushion`, `Rod`, `Glint`, `GlowBox`, `HabitRail`, `CutNum` (at the END; nothing above changed).
+- `facts.py` STAGE-4 BLOCK (asserted from the blocks above and the research docstring): `SRC_GOV1226`, `SRC_MOSPI`, `SRC_USCPI`;
+  `S6_HABITS`, `S6A_*` (incl. the quote `S6A_Q`), `S6B_*` (incl. `S6B_GAP`), `S6C_*`, `S6D_*` (incl. `S6D_ASOF`), `S6E_*`, `S6F_*`,
+  `PAYOFF_OVERRIDE` (U6), `SF_*` (79 YEARS, ×28, the rods: `SF_R93`, `SF_PATH`, `SF_ACT`), `END_ROWS`.
+- Helpers (in `scratchpad/L039/tools/` and `tools/long_film/L039/`, README updated): `insert_block39_s4.py`, `heroes39_s4.py`,
+  `facts/stage4_block.py`, `items/stage4_items.py`, `camcmp39.py`, `pixcmp39.py`, `review39.py`, `endcheck35.py`, `mix_check35.py`,
+  `measure_desc39s4.py`, `cuekinds38.py`.
+
+### Rebuild (stage 4's commands)
+```bash
+cd /home/user/money-channel
+P=films/L039_rupee_vs_dollar; S=.claude/skills/cinematic-film/scripts
+MIX="--music audio/score.wav --music-db -5 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4"
+python3 $S/render.py --project $P --cues                       # sfx_cues.json (finale._sound builds the list)
+python3 $P/make_score.py                                       # audio/score.wav
+rm -f $P/audio/sfx.wav                                         # the first mix: voice + score only, for the guard's stem
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix_music.wav (the ducked score)
+python3 $P/make_sfx.py                                         # audio/sfx.wav (24-bit; + the word guard -> sfx_cues_final.json)
+python3 $P/mix_final.py --project $P $MIX --stems              # audio/mix.m4a (then rm $P/audio/duck_key.wav)
+nohup setsid python3 $P/render_final.py 3 > render.log 2>&1 &   # the 30 chunks, resumable; joins + muxes -> out/final.mp4
+python3 $P/burn_captions_end.py --project $P --video out/final.mp4 --audio audio/mix.m4a --style highlighter \
+    --out out/final_captions.mp4 --workers 3
+python3 $P/burn_captions_end.py --project $P --srt-only --out out/captions.srt
+python3 tools/film_spec.py $P
+```
+(`tools/film_build.sh ... final` would drop this film's sounds, the score, the mix's steady duck key, the end-screen caption
+placement and the caption fixes, and its `fetch_commons.py credits` would overwrite credits.md.)
 
 ## Done (stage 3, 31 Dec 2026)
 
@@ -630,8 +872,8 @@ Station map: 5A 68-70 · 5B 71-72 · 5C 73 · 5D 74-75 · 5E 76-79 · 5F 80.
 | 3 III The three forces | `chapters/ch03.py` | 38-51 | 165.72 | 233.94 | 68.2 s | 212 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV What the RBI does | `chapters/ch04.py` | 52-67 | 236.74 | 305.45 | 68.7 s | 219 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V Who wins, who loses | `chapters/ch05.py` | 68-80 | 308.25 | 365.51 | 57.3 s | 177 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI What you can take | `chapters/ch06.py` | 81-95 | 368.31 | 443.09 | 74.8 s | 240 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 96-97 | 446.09 | 453.70 | 7.6 s + 7.99 s tail (end 461.69) | 24 | U6, then the lift-off to the whole room | placeholder (stage 4) |
+| 6 VI What you can take | `chapters/ch06.py` | 81-95 | 368.31 | 443.09 | 74.8 s | 240 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 96-97 | 446.09 | 453.70 | 7.6 s + 7.99 s tail (end 461.69) | 24 | U6, then the lift-off to the whole room | BUILT (stage 4) |
 
 Total 461.691 s (7:41.7), 1371 spoken words, 97 lines; end screen 445.691-461.691
 lines 1-24: 309 words, 101.5 s
@@ -798,7 +1040,9 @@ L035-L038: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`
 `insert_block39_s2.py` (+ `facts/stage2_block.py`; protected base = stage 1's md5), `heroes39_s2.py` (hero / typed of 25-51),
 `tw39.py` (text widths in world px with the film's fonts: `python3 tw39.py "condb:72:SOME TEXT"`). Stage 3 wrote:
 `insert_block39_s3.py` (+ `facts/stage3_block.py`; protected base = stage 2's md5 f100aa66...), `heroes39_s3.py` (hero / typed of
-52-80). Later stages: copy
+52-80). Stage 4 wrote: `insert_block39_s4.py` (+ `facts/stage4_block.py`; protected base 7a1c8537...), `heroes39_s4.py`,
+`items/stage4_items.py`, `camcmp39.py`, `pixcmp39.py`, `review39.py`, `measure_desc39s4.py`; copied from L038: `endcheck35.py`,
+`mix_check35.py`, `cuekinds38.py`. Later stages: copy
 `insert_block39_s2.py` as `insert_block39_sN.py` with the previous stage's facts.py md5 as the protected base (stage 3:
 f100aa66...; stage 4: 7a1c8537...), and `heroes39_s3.py` as `heroes39_sN.py`.
 
@@ -847,9 +1091,12 @@ f100aa66...; stage 4: 7a1c8537...), and `heroes39_s3.py` as `heroes39_sN.py`.
       accepted exceptions, make_beats 0 warnings), stripped, 720p drafts with frames sheets; OPEN QUESTION B answered (4C), C (5F);
       the 3D / 3E honesty note (ch3); hero / typed of 52-80 (`heroes39_s3.py`); the STAGE-3 facts block (facts.py md5
       7a1c8537...); P05 cropped; recreations R7-R10; helpers in `tools/long_film/L039/`.
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 81-95), the finale (`chapters/finale.py`, lines 96-97: back to 1A's rows, the
-      inflation-gap line over the market years, the right 40 % empty for the last 16 s), continuity, sound and score, the full
-      render with captions and its review, the thumbnail, `credits.md`, the pipeline files (`tools/film_spec.py`).
+- [x] Stage 4: chapter VI (`ch06.py`, lines 81-95) and the finale (`chapters/finale.py`, 96-97) built, probed, checked (checks39
+      365-462 s 0 findings, rule439 1-97 only accepted exceptions, make_beats 0 warnings), the STAGE-4 facts block (md5 15f57259...),
+      the continuity pass, the effects and the score (-15.0 LUFS, -1.6 dBTP, 0 words under 8 dB, Whisper mean 0.971), the full 1080p
+      render (7:41.7) with captions (noise_scan 0 / 1846) reviewed and fixed, the end screen measured, thumb_t 23.0, credits.md,
+      photos.json R11-R12, the pipeline files (tools/film_spec.py; description 4,395 bytes; 16 chapters); helpers in
+      `tools/long_film/L039/`.
 - [ ] The owner: listen once, commit, upload / schedule (Wed 3 Feb 2027, 23:30 IST = 2027-02-03T18:00:00Z); add THE GADDI to
       `pipeline/briefs/looks_used.txt` (pipeline is read-only for film stages): "THE GADDI: an exchange house's white cotton
       gaddis from above in late-afternoon jaali light, bolsters, sheesham strips, engraved brass plaques, coin rows in wooden

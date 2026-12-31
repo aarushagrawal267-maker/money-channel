@@ -127,18 +127,26 @@ petroleum imports ≈ ₹17,390 crore; contracts, hedges, prices move; no compan
 2026): weaker on the board, stronger after inflation · 5E **QUESTION C answered: a NEW ledger "C" opened** (weaker is
 not automatically worse; speed matters) · 5F NEXT: VI.
 
-**VI · WHAT YOU CAN TAKE** (lines 81-95, row 6, LEFT; stage 4)
-6A fast falls hurt: 2013 (98 days) and 2026 side by side, dated; "absorbers or amplifiers" (RECREATION, RBI 4 Dec 2026) ·
-6B FOUR HABITS · NO FORECASTS: habit 1 plan in rupees with a cushion (2013: ₹27.76 -> ₹34.18 lakh in 98 days) · 6C habit 2
-a new low is a headline (₹96.84 weakest reference rate of 2026 -> ₹92.91 on 23 Dec, both FBIL) · 6D habit 3 the drivers
-(India CPI 6.17% Nov 2026, MoSPI provisional; US ≈ 3.7%; Fed 4.00-4.25% and repo 6.00% as of December 2026) · 6E habit 4
-the RBI smooths, no promised level · 6F the three ledgers all open (A, B, C recapped, lines 92-94); `F.NOT_ADVICE` printed
-in the world; the turn onto U6 in line 95's 3.0 s gap.
+**VI · WHAT YOU CAN TAKE** (lines 81-95, row 6, LEFT; stage 4) — BUILT (see STATE.md "Done (stage 4)")
+6A WHEN IT FALLS FAST: 2013 (3C's row: 22 MAY ₹55.52 -> ₹68.36 · 28 AUG 2013, 98 DAYS, RBI reference rate) and 2026 (4A's row:
+1 JAN ₹89.98 -> ₹96.84 under the exact LOW_2026_LABEL, FBIL) on ONE coin size (D = 32); the RBI's 4 Dec 2026 words (para 17,
+"absorbers or amplifiers") on a RECREATION sheet; P01 · 6B HABITS, NOT PREDICTIONS; F.NOT_ADVICE printed on the cotton; the
+RAIL of the four habits (numbered slips at the foot of 6B-6E, lit on "One" ... "Four"); habit 1: PAID IN DOLLARS (degree, trip,
+loan abroad), $ -> ₹ weights, a tufted CUSHION (a buffer) slides in; the same $50,000 in 2013: ≈ ₹27.8 -> ≈ ₹34.2 lakh,
++ ≈ ₹6.4 lakh in 98 days (COMPUTED) · 6C AFTER THE LOW: one row on 4A's ₹0-₹100 rule from 1 JAN ₹89.98 to ₹96.84 (20 May) and
+back to ₹92.91 (23 Dec 2026), the dated label replaced at once · 6D THE DRIVERS, DATED: India CPI 6.17% / US ≈ 3.7% (Nov 2026),
+the Indian crude basket $93.3 (Nov 2026 average), the Fed 4.00–4.25% / repo 6.00% (AS OF DEC 2026) on five objects · 6E SPEED,
+NOT LEVEL: 4F's recorder (the damper on "smooths") and ledger B (4C) seen again, ringed on "says" · 6F THE THREE LEDGERS, OPEN:
+A, B, C (1C's) ping on their questions and open on their answers (1C's own ledgers open too); WHERE THE RATE GOES NEXT: NOT
+SHOWN HERE; a stamp FOR EDUCATION ONLY / NO ADVICE · NO FORECAST; the arrow out LEFT.
 
-**FINALE** (lines 96-97; stage 4: `chapters/finale.py`): the lift-off from U6 to the whole room; 1A's two rows glow
-(79 YEARS, ×28), the inflation-gap line drawn over the market years ("since the market took over": the PPP path ≈ ₹105
-vs ₹87.16 actual, 1993-2025, COMPUTED: close, slightly less); from the end screen's start (L(96) - 0.4) the room sits
-6-54 % across and NOTHING (no fixed overlay, no label) enters the right 40 % for the last 16 s.
+**FINALE** (lines 96-97; stage 4: `chapters/finale.py`) — BUILT: the turn onto U6 (PAYOFF_OVERRIDE: CLOSED VI · WHAT YOU CAN
+TAKE / BUDGET IN ₹ · KEEP A BUFFER · WATCH THE CAUSES / HABITS, NOT FORECASTS), the lift-off (1.55 s, one zoom about a fixed
+point) to the whole room at Z_END (6-54 % across); every station's type fades, the veils lift, the legend card is left out;
+line 96: 1A's two coin rows glow and are ringed in peacock, 79 YEARS · ×28 above the room; line 97: two rods from ₹0 above the
+room (the market years, New York calendar averages): the actual rate to ≈ ₹87 and the price-gap path from 1993 (₹31) to ≈ ₹105
+(2025; COMPUTED; never past 2025); the closing rows FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / NOT A FORECAST · ALL ₹ FIGURES
+NOMINAL at 64.5 / 68.5 % of the height; from L(96) - 0.4 nothing enters the right 40 %.
 
 ## Callbacks set up in chapter 1
 

@@ -82,9 +82,9 @@
   "tag": "1947-48 vs 23 DEC 2026",
   "color": "peacock",
   "photo": null,
-  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A, the question WHY DOES THE RUPEE / KEEP FALLING? big, the two coin rows (₹3.32 and ₹92.91, dated) and ×28 once landed. Stage 4 picks the frame on the render and LOOKS at the png"
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 23.0 s (tools/film_thumb.py): station 1A with everything landed: WHY DOES THE RUPEE / KEEP FALLING? big (underlined), the two coin rows ₹3.32 (1947-48 · RBI) and ₹92.91 (23 DEC 2026 · FBIL REFERENCE RATE: the date is on the frame), ×28 IN RUPEES PER DOLLAR, and BIGGER NUMBER = WEAKER RUPEE lit; chosen in stage 4 over 4A's ₹96.84 frame (dense, small type at 540 px) and 5F's WEAKER ≠ WORSE (half the title's promise); no person, no logo, no banknote"
  },
- "thumb_t": 15.0,
+ "thumb_t": 23.0,
  "chapters": [
   {
    "title": "Why does the rupee keep falling?",
@@ -143,11 +143,11 @@
    "line": 76
   },
   {
-   "title": "Four habits, no forecasts",
+   "title": "Fast falls, and four habits",
    "line": 81
   },
   {
-   "title": "Back to the start",
+   "title": "The three answers, and back to 1947",
    "line": 92
   }
  ],

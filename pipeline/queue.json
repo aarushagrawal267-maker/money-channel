@@ -1766,6 +1766,16 @@
       "spec": "L038_maruti_800",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L039_rupee_vs_dollar",
+      "kind": "long",
+      "pillar": "markets",
+      "currency": "inr",
+      "idea": "Why Does the Rupee Keep Falling? And Is a Weaker Rupee Bad?",
+      "spec": "L039_rupee_vs_dollar",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

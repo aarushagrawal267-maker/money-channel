@@ -1,0 +1,679 @@
+{
+ "id": "L039_rupee_vs_dollar",
+ "film": true,
+ "format": "long",
+ "title": "Why Does the Rupee Keep Falling? And Is a Weaker Rupee Bad?",
+ "description": "Why does the rupee keep falling against the US dollar, and is a weaker rupee bad? In 1947-48 a dollar cost about ₹3.32 (RBI); on 23 Dec 2026 the FBIL reference rate was ₹92.91: 28 times as many rupees. This explainer follows the rupee vs dollar story from the fixed years and the 1949 and 1966 devaluations, through the 1991 payments crisis, to a market rate from 1 March 1993; the three forces behind the fall (the India-US inflation gap, money flows and the current account); what the RBI does with its reserves; who wins and who loses; and what a family can honestly take from it.\n\nNotes on the figures:\n- Each rate is labelled by source type: RBI fiscal-year averages (1945-64), World Bank (IMF) calendar-year averages, New York rates (Fed H.10) for days in 1991 and 1993, the RBI reference rate (2000-2018) and the FBIL reference rate (since July 2018). All ₹ figures nominal.\n- 'Today' figures are dated: ₹92.91 per dollar on 23 Dec 2026 (FBIL); reserves $700.9 billion as on 18 Dec 2026 (RBI); Fed and RBI rates as of December 2026. The rate on the day you watch will differ.\n- ₹96.84 on 20 May 2026 was the weakest FBIL reference rate of 2026 up to 23 Dec, not an all-time intraday figure.\n- Computed here: 28x (₹92.91 / ₹3.32); 1966: 57.5% more rupees per dollar = a 36.5% devaluation; the inflation gap 1993-2025 (India CPI, World Bank; US CPI-U, BLS via FRED): about 3.9% a year vs the rupee's 3.3% a year, close but not exact; the per-rupee sums for software exports, remittances and petroleum imports (arithmetic on a year's flows, on paper); a $50,000 year abroad in rupees at dated rates (an illustration).\n- 1991 as the documents put it: foreign currency $975 million on 12 Jul 1991 (RBI); reserves for 'a mere fortnight' of imports (budget speech, 24 Jul 1991); gold: 20 tonnes leased to SBI to sell abroad (May) and 47 tonnes shipped to the Bank of England (July), about $600 million; the pledged gold came back within the year (Economic Survey 1991-92).\n- Coins are drawn in code and generic; no banknote is shown.\n\nSources (short): RBI (FAQ on 1945-71 rates; Chronology; Report on Currency and Finance, 28 Jan 2004; reference rates; review of 28 Jan 2014; BoP releases, 8 Jun and 1 Dec 2026; WSS, 25 Dec 2026; Governor's statements, 5 Jun and 4 Dec 2026; swap circular, 8 Jun 2026; Bulletin, 23 Oct 2026); Economic Surveys 1991-92 and 1993-94; budget speeches, 24 Jul 1991 and 29 Feb 1992; FBIL; World Bank WDI (16 Dec 2026); FRED; Federal Reserve (Sep and Dec 2026); MoSPI (14 Dec 2026); PTI (17 Apr 2026).\n\nFor education only. Not financial advice. Not a forecast.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#Rupee #RupeeVsDollar #RBI #IndianEconomy #Explained",
+ "tags": [
+  "why rupee is falling",
+  "why does the rupee keep falling",
+  "rupee vs dollar",
+  "rupee dollar exchange rate",
+  "rupee depreciation explained",
+  "is a weak rupee bad",
+  "rupee history 1947 to 2026",
+  "dollar rupee rate history",
+  "1991 balance of payments crisis",
+  "1966 rupee devaluation",
+  "rbi forex reserves",
+  "inflation and exchange rate",
+  "taper tantrum 2013 rupee",
+  "current account deficit india",
+  "rupee fall 2026",
+  "indian economy explained"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Por qué la rupia no deja de caer? ¿Es mala una rupia débil?",
+   "summary": "Por qué la rupia india sigue cayendo frente al dólar: unas ₹3,32 por dólar en 1947-48 (RBI) y ₹92,91 el 23 dic 2026 (FBIL). Los años del tipo fijo, la crisis de 1991, las tres fuerzas (inflación, flujos de dinero, cuenta corriente), lo que hace el RBI y quién gana y quién pierde. Solo con fines educativos; no es asesoramiento financiero ni un pronóstico."
+  },
+  "pt": {
+   "title": "Por que a rupia não para de cair? Rupia fraca é ruim?",
+   "summary": "Por que a rupia indiana continua caindo frente ao dólar: cerca de ₹3,32 por dólar em 1947-48 (RBI) e ₹92,91 em 23 dez 2026 (FBIL). Os anos de câmbio fixo, a crise de 1991, as três forças (inflação, fluxos de dinheiro, conta corrente), o que o RBI faz e quem ganha e quem perde. Apenas educativo; não é recomendação financeira nem previsão."
+  },
+  "hi": {
+   "title": "रुपया क्यों गिरता जा रहा है? क्या कमज़ोर रुपया बुरा है?",
+   "summary": "रुपया डॉलर के मुकाबले लगातार क्यों गिरता है: 1947-48 में एक डॉलर लगभग ₹3.32 (RBI) का था, 23 दिसंबर 2026 को ₹92.91 (FBIL)। तय दर के साल, 1991 का भुगतान संकट, तीन ताकतें (महंगाई का अंतर, पैसे का आना-जाना, चालू खाता), RBI क्या करता है, और किसका फ़ायदा, किसका नुकसान। सिर्फ़ शिक्षा के लिए; वित्तीय सलाह या भविष्यवाणी नहीं।"
+  },
+  "id": {
+   "title": "Mengapa Rupee Terus Melemah? Apakah Rupee Lemah Itu Buruk?",
+   "summary": "Mengapa rupee India terus melemah terhadap dolar: sekitar ₹3,32 per dolar pada 1947-48 (RBI) dan ₹92,91 pada 23 Des 2026 (FBIL). Masa kurs tetap, krisis 1991, tiga kekuatan (selisih inflasi, arus uang, neraca berjalan), peran RBI, serta siapa untung dan siapa rugi. Hanya untuk edukasi; bukan nasihat keuangan atau ramalan."
+  },
+  "de": {
+   "title": "Warum fällt die Rupie? Und ist eine schwache Rupie schlecht?",
+   "summary": "Warum die indische Rupie gegenüber dem Dollar immer weiter fällt: etwa ₹3,32 je Dollar 1947-48 (RBI), ₹92,91 am 23. Dez. 2026 (FBIL). Die Jahre des festen Kurses, die Krise von 1991, drei Kräfte (Inflationsgefälle, Kapitalflüsse, Leistungsbilanz), was die RBI tut, wer gewinnt und wer verliert. Nur zur Bildung; keine Finanzberatung und keine Prognose."
+  },
+  "fr": {
+   "title": "Pourquoi la roupie baisse-t-elle ? Est-ce grave ?",
+   "summary": "Pourquoi la roupie indienne ne cesse de baisser face au dollar : environ 3,32 ₹ par dollar en 1947-48 (RBI), 92,91 ₹ le 23 déc. 2026 (FBIL). Les années du taux fixe, la crise de 1991, trois forces (écart d'inflation, flux de capitaux, compte courant), le rôle de la RBI, les gagnants et les perdants. À but éducatif ; ni conseil financier ni prévision."
+  }
+ },
+ "thumbnail": {
+  "big": "₹3.32 vs ₹92.91",
+  "line": "Why does the rupee keep falling?",
+  "tag": "1947-48 vs 23 DEC 2026",
+  "color": "peacock",
+  "photo": null,
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 23.0 s (tools/film_thumb.py): station 1A with everything landed: WHY DOES THE RUPEE / KEEP FALLING? big (underlined), the two coin rows ₹3.32 (1947-48 · RBI) and ₹92.91 (23 DEC 2026 · FBIL REFERENCE RATE: the date is on the frame), ×28 IN RUPEES PER DOLLAR, and BIGGER NUMBER = WEAKER RUPEE lit; chosen in stage 4 over 4A's ₹96.84 frame (dense, small type at 540 px) and 5F's WEAKER ≠ WORSE (half the title's promise); no person, no logo, no banknote"
+ },
+ "currency": "INR (lakh / crore)",
+ "scenes": [
+  {
+   "say": "In nineteen forty-seven, one US dollar cost about three rupees thirty-two pie-say.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the twenty-third of December, twenty twenty-six, the official benchmark rate was ninety-two point nine one rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty-eight times as many rupees, for the same one dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why does the rupee keep falling?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, how to read it: the rate is the price of one dollar, in rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So a higher number means a weaker rupee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now the strange part. In July nineteen ninety-one, a dollar cost about twenty-six rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "India's reserves could pay for about two weeks of imports, and its gold was being shipped abroad.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In late twenty twenty-six, at about ninety-three rupees, the RBI said its reserves covered around ten months of imports.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A weaker rupee, and a far stronger position. How can both be true?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why does it keep falling, decade after decade?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Does the RBI try to stop it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And is a weaker rupee actually bad?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It starts with a rate that was not free to move at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After nineteen forty-seven, the rupee was tied to the pound sterling, not set by a market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In September nineteen forty-nine, other sterling-area countries devalued, and India followed, by thirty point five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From then on, a dollar cost close to four rupees seventy-six pie-say, and it barely moved for almost seventeen years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then, on the sixth of June, nineteen sixty-six, a dollar cost seven rupees fifty pie-say, overnight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is fifty-seven point five percent more rupees for one dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The RBI counts it the other way: a devaluation of thirty-six point five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From nineteen seventy-five, the RBI set the rate against a basket of currencies, inside a narrow band.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen ninety, a dollar cost about seventeen rupees fifty pie-say.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But a rate set by officials does not adjust to prices by itself. The pressure builds.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-one, it broke.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety, the Gulf War sent oil prices sharply higher.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Foreign currency, three point one billion dollars that August, began to drain.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May nineteen ninety-one, the government leased twenty tonnes of gold to the State Bank of India, to sell abroad.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By June, the Economic Survey later said, a default had become a serious possibility.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the first and third of July, the rupee was cut by about eighteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The reason, said the RBI: the inflation gap with trading partners.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the twelfth of July, foreign currency was down to nine hundred and seventy-five million dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That month, the RBI shipped forty-seven tonnes of gold to the Bank of England.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the twenty-fourth of July, the government told Parliament the reserves would pay for imports for a mere fortnight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The gold raised about six hundred million dollars, and the pledged gold came back within the year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In March nineteen ninety-two, sixty percent of foreign exchange earnings moved to market rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the first of March, nineteen ninety-three, the two rates became one, set by the market.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So once the market decides, why does the line keep climbing?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three forces move it. First, prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since nineteen ninety-three, prices in India have risen about seven and a half times; in the US, about two point two times.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is a gap of about three point nine percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a dollar cost about three point three percent more rupees each year: close, not exact.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When prices here rise faster, each rupee buys less, and the rate follows.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, money flows: when US rates rise or fear spreads, foreign money can leave.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the twenty-second of May, twenty thirteen, the US Federal Reserve hinted at tapering. Money rushed out.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In ninety-eight days, a dollar went from fifty-five rupees fifty-two to sixty-eight rupees thirty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third, the current account: dollars earned and spent abroad.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year to March twenty twenty-six, India paid about a hundred and seventy-four billion dollars for petroleum, and seventy-two billion for gold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But it earned four hundred and twenty-one billion dollars from services, over half of it from software.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Indians abroad sent home about a hundred and fifty-one billion dollars a year, more than any other country.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Counting everything, the deficit was just twenty-five point two billion dollars: zero point six percent of GDP.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So prices set the long climb. Oil and money flows set the swings.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then came twenty twenty-six. Energy prices rose sharply with the conflict in West Asia, as the RBI put it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At its weakest, in May twenty twenty-six, a dollar cost about ninety-seven rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet the dollar was no stronger worldwide than in January.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This slide was India's own: oil and money leaving.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The RBI holds the country's reserves: dollars, other currencies and gold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When the rupee slides too fast, it sells dollars. When money floods in, it buys.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But in June twenty twenty-six, it said it does not target any specific level or band.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its aim, it says, is to curb excessive volatility.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From late February to late June, reserves fell by sixty-one point six billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nearly half of that was a lower gold price, not dollars sold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In foreign currency, the RBI used part of its reserves to slow the slide.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the eighth of June, it opened a swap window for NRI dollar deposits of three to five years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From July to September, NRI deposits brought in a net one hundred and twenty-two point eight billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the fourth of September, reserves hit the year's high, nearly seven hundred and eighty-six billion dollars.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the market sets the level. The RBI tries to slow the speed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But when the rupee falls, someone pays, and someone gains.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now add one rupee to the rate, for a year of dollar flows.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Software exporters, paid mostly in dollars, would get about twenty-two thousand crore rupees more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Families receiving money from abroad, about fifteen thousand crore rupees more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But petroleum importers would pay about seventeen thousand crore rupees more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On paper only: contracts, hedges and prices all shift.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In May twenty twenty-six, as energy prices soared, petrol went up seven point four percent and diesel eight point four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A fifty-thousand-dollar year abroad cost about thirty-nine lakh rupees at the average rate four years earlier.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the rate of the twenty-third of December, twenty twenty-six, about forty-six and a half lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So is weaker worse? The real exchange rate allows for inflation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Against forty currencies, in the year to March twenty twenty-five, the rupee was nine percent weaker than in its base year, in plain terms.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But after inflation, it was five percent stronger.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The fall in plain terms had not even kept up with India's higher inflation.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So weaker is not automatically worse. Speed is another matter.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A fast fall hurts: in the taper tantrum and in twenty twenty-six, costs rose quickly.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The RBI itself says exchange rate moves can be absorbers or amplifiers of shocks.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, four habits. No forecasts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One: if you will pay in dollars, for a degree, a trip or a loan abroad, plan in rupees, with a cushion.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the taper tantrum, the same fifty thousand dollars went from twenty-seven point eight lakh rupees to thirty-four point two lakh in ninety-eight days.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two: a new low is a headline, not a signal.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "May's weakest point was about ninety-seven rupees. By the twenty-third of December, the rate was ninety-two point nine one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Three: watch the drivers, not the daily tick: the inflation gap, oil, and US interest rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In November twenty twenty-six, prices rose six point one seven percent in a year in India, and about three point seven percent in the US.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "As of December twenty twenty-six, the Fed's range was four to four and a quarter percent, and the RBI's repo rate six percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Four: the RBI smooths the speed. It does not promise a level, and it says so.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why does the rupee keep falling? Mostly prices, plus oil and money flows.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Does the RBI stop it? It slows it, by design.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Is weaker bad? Not by itself. Speed is what hurts.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "None of this says where the rupee goes next. It is not advice, and not a forecast.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Seventy-nine years, twenty-eight times as many rupees for a dollar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since the market took over, the climb has roughly tracked the gap in prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/rbi_mumbai_hq_2024.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/gold_bars_stack.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/federal_reserve_eccles_building.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/india_vegetable_market.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/airport_baggage_claim_suitcases.jpg"
+   }
+  }
+ ]
+}

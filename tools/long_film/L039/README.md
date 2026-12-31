@@ -49,3 +49,18 @@ Stage 3 (31 Dec 2026):
                        insert_block39_s4.py with stage 3's md5 (in STATE.md) as the protected base
   facts/stage3_block.py  the STAGE-3 BLOCK (every on-screen string of IV-V and the 3D/3E note; quotes asserted word for word)
   heroes39_s3.py       hero / typed of lines 52-80 (asserts the voice fields against script_voiced.json); then make_beats.py
+
+Stage 4 (31 Dec 2026):
+  insert_block39_s4.py puts facts/stage4_block.py into facts.py between "# >>> STAGE-4 BLOCK BEGIN" / "# <<< STAGE-4 BLOCK END"
+                       (below the STAGE-3 block, above the "later stages" line); asserts everything outside the block equals
+                       stage 3's facts.py (md5 7a1c8537...); argv[1] = another facts.py (the dev copy). Re-running replaces it
+  facts/stage4_block.py  the STAGE-4 BLOCK (every on-screen string of VI and the finale; the RBI's 4 Dec 2026 words asserted;
+                       PAYOFF_OVERRIDE for U6)
+  items/stage4_items.py  the stage-4 items appended at the END of items.py (Cushion, Rod, Glint, GlowBox, HabitRail, CutNum)
+  heroes39_s4.py       hero / typed of lines 81-97 (asserts the voice fields against script_voiced.json); then make_beats.py
+  camcmp39.py, pixcmp39.py  camera / pixel comparison of two builds before the render cut (the placeholder vs the real ch. 6)
+  review39.py          review sheets from the final render (24 frames, the stations, chapter VI, the turns, the end screen)
+  endcheck35.py        the end-screen check (the right 40 % from end_screen.start)
+  mix_check35.py       Whisper medium.en (beam 5) on the final mix, line by line (soundfile -> numpy)
+  measure_desc39s4.py  the final description as pipeline/upload.py build_body builds it (with the chapters file)
+  cuekinds38.py        the items' own sound cues counted by item class and kind (for finale._sound's VOICE table)
