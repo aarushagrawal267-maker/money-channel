@@ -1,0 +1,812 @@
+{
+ "title": "Why Does the Rupee Keep Falling? And Is a Weaker Rupee Bad?",
+ "takes": [
+  {
+   "take": "T01_the_fixed_years",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1947, one US dollar cost about ₹3.32.",
+     "spoken": "In nineteen forty-seven, one US dollar cost about three rupees thirty-two pie-say.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "On 23 December 2026, the official benchmark rate was ₹92.91.",
+     "spoken": "On the twenty-third of December, twenty twenty-six, the official benchmark rate was ninety-two point nine one rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "Twenty-eight times as many rupees, for the same one dollar.",
+     "spoken": "Twenty-eight times as many rupees, for the same one dollar.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 4,
+     "text": "So why does the rupee keep falling?",
+     "spoken": "So why does the rupee keep falling?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 5,
+     "text": "First, how to read it: the rate is the price of one dollar, in rupees.",
+     "spoken": "First, how to read it: the rate is the price of one dollar, in rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 6,
+     "text": "So a higher number means a weaker rupee.",
+     "spoken": "So a higher number means a weaker rupee.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 7,
+     "text": "Now the strange part. In July 1991, a dollar cost about twenty-six rupees.",
+     "spoken": "Now the strange part. In July nineteen ninety-one, a dollar cost about twenty-six rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 8,
+     "text": "India's reserves could pay for about two weeks of imports, and its gold was being shipped abroad.",
+     "spoken": "India's reserves could pay for about two weeks of imports, and its gold was being shipped abroad.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 9,
+     "text": "In late 2026, at about ninety-three rupees, the RBI said its reserves covered around ten months of imports.",
+     "spoken": "In late twenty twenty-six, at about ninety-three rupees, the RBI said its reserves covered around ten months of imports.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 10,
+     "text": "A weaker rupee, and a far stronger position. How can both be true?",
+     "spoken": "A weaker rupee, and a far stronger position. How can both be true?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "Why does it keep falling, decade after decade?",
+     "spoken": "Why does it keep falling, decade after decade?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "Does the RBI try to stop it?",
+     "spoken": "Does the RBI try to stop it?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 13,
+     "text": "And is a weaker rupee actually bad?",
+     "spoken": "And is a weaker rupee actually bad?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.75
+    },
+    {
+     "id": 14,
+     "text": "It starts with a rate that was not free to move at all.",
+     "spoken": "It starts with a rate that was not free to move at all.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 15,
+     "text": "After 1947, the rupee was tied to the pound sterling, not set by a market.",
+     "spoken": "After nineteen forty-seven, the rupee was tied to the pound sterling, not set by a market.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 16,
+     "text": "In September 1949, other sterling-area countries devalued, and India followed, by 30.5%.",
+     "spoken": "In September nineteen forty-nine, other sterling-area countries devalued, and India followed, by thirty point five percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 17,
+     "text": "From then on, a dollar cost close to ₹4.76, and it barely moved for almost seventeen years.",
+     "spoken": "From then on, a dollar cost close to four rupees seventy-six pie-say, and it barely moved for almost seventeen years.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 18,
+     "text": "Then, on 6 June 1966, a dollar cost ₹7.50, overnight.",
+     "spoken": "Then, on the sixth of June, nineteen sixty-six, a dollar cost seven rupees fifty pie-say, overnight.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 19,
+     "text": "That is 57.5% more rupees for one dollar.",
+     "spoken": "That is fifty-seven point five percent more rupees for one dollar.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 20,
+     "text": "The RBI counts it the other way: a devaluation of 36.5%.",
+     "spoken": "The RBI counts it the other way: a devaluation of thirty-six point five percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 21,
+     "text": "From 1975, the RBI set the rate against a basket of currencies, inside a narrow band.",
+     "spoken": "From nineteen seventy-five, the RBI set the rate against a basket of currencies, inside a narrow band.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 22,
+     "text": "By 1990, a dollar cost about ₹17.50.",
+     "spoken": "By nineteen ninety, a dollar cost about seventeen rupees fifty pie-say.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 23,
+     "text": "But a rate set by officials does not adjust to prices by itself. The pressure builds.",
+     "spoken": "But a rate set by officials does not adjust to prices by itself. The pressure builds.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 24,
+     "text": "In 1991, it broke.",
+     "spoken": "In nineteen ninety-one, it broke.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_two_weeks_of_dollars",
+   "lines": [
+    {
+     "id": 25,
+     "text": "In 1990, the Gulf War sent oil prices sharply higher.",
+     "spoken": "In nineteen ninety, the Gulf War sent oil prices sharply higher.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 26,
+     "text": "Foreign currency, $3.1 billion that August, began to drain.",
+     "spoken": "Foreign currency, three point one billion dollars that August, began to drain.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 27,
+     "text": "In May 1991, the government leased twenty tonnes of gold to the State Bank of India, to sell abroad.",
+     "spoken": "In May nineteen ninety-one, the government leased twenty tonnes of gold to the State Bank of India, to sell abroad.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 28,
+     "text": "By June, the Economic Survey later said, a default had become a serious possibility.",
+     "spoken": "By June, the Economic Survey later said, a default had become a serious possibility.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 29,
+     "text": "On 1 and 3 July, the rupee was cut by about eighteen percent.",
+     "spoken": "On the first and third of July, the rupee was cut by about eighteen percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 30,
+     "text": "The reason, said the RBI: the inflation gap with trading partners.",
+     "spoken": "The reason, said the RBI: the inflation gap with trading partners.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 31,
+     "text": "On 12 July, foreign currency was down to $975 million.",
+     "spoken": "On the twelfth of July, foreign currency was down to nine hundred and seventy-five million dollars.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 32,
+     "text": "That month, the RBI shipped forty-seven tonnes of gold to the Bank of England.",
+     "spoken": "That month, the RBI shipped forty-seven tonnes of gold to the Bank of England.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 33,
+     "text": "On 24 July, the government told Parliament the reserves would pay for imports for a mere fortnight.",
+     "spoken": "On the twenty-fourth of July, the government told Parliament the reserves would pay for imports for a mere fortnight.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 34,
+     "text": "The gold raised about $600 million, and the pledged gold came back within the year.",
+     "spoken": "The gold raised about six hundred million dollars, and the pledged gold came back within the year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 35,
+     "text": "In March 1992, 60% of foreign exchange earnings moved to market rates.",
+     "spoken": "In March nineteen ninety-two, sixty percent of foreign exchange earnings moved to market rates.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 36,
+     "text": "On 1 March 1993, the two rates became one, set by the market.",
+     "spoken": "On the first of March, nineteen ninety-three, the two rates became one, set by the market.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 37,
+     "text": "So once the market decides, why does the line keep climbing?",
+     "spoken": "So once the market decides, why does the line keep climbing?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_the_three_forces",
+   "lines": [
+    {
+     "id": 38,
+     "text": "Three forces move it. First, prices.",
+     "spoken": "Three forces move it. First, prices.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 39,
+     "text": "Since 1993, prices in India have risen about seven and a half times; in the US, about two point two times.",
+     "spoken": "Since nineteen ninety-three, prices in India have risen about seven and a half times; in the US, about two point two times.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 40,
+     "text": "That is a gap of about 3.9% a year.",
+     "spoken": "That is a gap of about three point nine percent a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 41,
+     "text": "And a dollar cost about 3.3% more rupees each year: close, not exact.",
+     "spoken": "And a dollar cost about three point three percent more rupees each year: close, not exact.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 42,
+     "text": "When prices here rise faster, each rupee buys less, and the rate follows.",
+     "spoken": "When prices here rise faster, each rupee buys less, and the rate follows.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 43,
+     "text": "Second, money flows: when US rates rise or fear spreads, foreign money can leave.",
+     "spoken": "Second, money flows: when US rates rise or fear spreads, foreign money can leave.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 44,
+     "text": "On 22 May 2013, the US Federal Reserve hinted at tapering. Money rushed out.",
+     "spoken": "On the twenty-second of May, twenty thirteen, the US Federal Reserve hinted at tapering. Money rushed out.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 45,
+     "text": "In ninety-eight days, a dollar went from ₹55.52 to ₹68.36.",
+     "spoken": "In ninety-eight days, a dollar went from fifty-five rupees fifty-two to sixty-eight rupees thirty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 46,
+     "text": "Third, the current account: dollars earned and spent abroad.",
+     "spoken": "Third, the current account: dollars earned and spent abroad.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 47,
+     "text": "In FY2025-26, India paid about $174 billion for petroleum, and $72 billion for gold.",
+     "spoken": "In the year to March twenty twenty-six, India paid about a hundred and seventy-four billion dollars for petroleum, and seventy-two billion for gold.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 48,
+     "text": "But it earned $421 billion from services, over half of it from software.",
+     "spoken": "But it earned four hundred and twenty-one billion dollars from services, over half of it from software.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 49,
+     "text": "And Indians abroad sent home about $151 billion a year, more than any other country.",
+     "spoken": "And Indians abroad sent home about a hundred and fifty-one billion dollars a year, more than any other country.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "Counting everything, the deficit was just $25.2 billion: 0.6% of GDP.",
+     "spoken": "Counting everything, the deficit was just twenty-five point two billion dollars: zero point six percent of GDP.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 51,
+     "text": "So prices set the long climb. Oil and money flows set the swings.",
+     "spoken": "So prices set the long climb. Oil and money flows set the swings.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_what_the_rbi_does",
+   "lines": [
+    {
+     "id": 52,
+     "text": "Then came 2026. Energy prices rose sharply with the conflict in West Asia, as the RBI put it.",
+     "spoken": "Then came twenty twenty-six. Energy prices rose sharply with the conflict in West Asia, as the RBI put it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 53,
+     "text": "At its weakest, in May 2026, a dollar cost about ₹97.",
+     "spoken": "At its weakest, in May twenty twenty-six, a dollar cost about ninety-seven rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 54,
+     "text": "Yet the dollar was no stronger worldwide than in January.",
+     "spoken": "Yet the dollar was no stronger worldwide than in January.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 55,
+     "text": "This slide was India's own: oil and money leaving.",
+     "spoken": "This slide was India's own: oil and money leaving.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 56,
+     "text": "The RBI holds the country's reserves: dollars, other currencies and gold.",
+     "spoken": "The RBI holds the country's reserves: dollars, other currencies and gold.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 57,
+     "text": "When the rupee slides too fast, it sells dollars. When money floods in, it buys.",
+     "spoken": "When the rupee slides too fast, it sells dollars. When money floods in, it buys.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "But in June 2026, it said it does not target any specific level or band.",
+     "spoken": "But in June twenty twenty-six, it said it does not target any specific level or band.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 59,
+     "text": "Its aim, it says, is to curb excessive volatility.",
+     "spoken": "Its aim, it says, is to curb excessive volatility.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 60,
+     "text": "From late February to late June, reserves fell by $61.6 billion.",
+     "spoken": "From late February to late June, reserves fell by sixty-one point six billion dollars.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "Nearly half of that was a lower gold price, not dollars sold.",
+     "spoken": "Nearly half of that was a lower gold price, not dollars sold.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "In foreign currency, the RBI used part of its reserves to slow the slide.",
+     "spoken": "In foreign currency, the RBI used part of its reserves to slow the slide.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 63,
+     "text": "On 8 June, it opened a swap window for NRI dollar deposits of three to five years.",
+     "spoken": "On the eighth of June, it opened a swap window for NRI dollar deposits of three to five years.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 64,
+     "text": "From July to September, NRI deposits brought in a net $122.8 billion.",
+     "spoken": "From July to September, NRI deposits brought in a net one hundred and twenty-two point eight billion dollars.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "By 4 September, reserves hit the year's high, nearly $786 billion.",
+     "spoken": "By the fourth of September, reserves hit the year's high, nearly seven hundred and eighty-six billion dollars.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 66,
+     "text": "So the market sets the level. The RBI tries to slow the speed.",
+     "spoken": "So the market sets the level. The RBI tries to slow the speed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 67,
+     "text": "But when the rupee falls, someone pays, and someone gains.",
+     "spoken": "But when the rupee falls, someone pays, and someone gains.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_winners_and_losers",
+   "lines": [
+    {
+     "id": 68,
+     "text": "Now add one rupee to the rate, for a year of dollar flows.",
+     "spoken": "Now add one rupee to the rate, for a year of dollar flows.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 69,
+     "text": "Software exporters, paid mostly in dollars, would get about ₹22,000 crore more.",
+     "spoken": "Software exporters, paid mostly in dollars, would get about twenty-two thousand crore rupees more.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 70,
+     "text": "Families receiving money from abroad, about ₹15,000 crore more.",
+     "spoken": "Families receiving money from abroad, about fifteen thousand crore rupees more.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "But petroleum importers would pay about ₹17,000 crore more.",
+     "spoken": "But petroleum importers would pay about seventeen thousand crore rupees more.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 72,
+     "text": "On paper only: contracts, hedges and prices all shift.",
+     "spoken": "On paper only: contracts, hedges and prices all shift.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 73,
+     "text": "In May 2026, as energy prices soared, petrol went up 7.4% and diesel 8.4%.",
+     "spoken": "In May twenty twenty-six, as energy prices soared, petrol went up seven point four percent and diesel eight point four.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 74,
+     "text": "A $50,000 year abroad cost about ₹39 lakh at the average rate four years earlier.",
+     "spoken": "A fifty-thousand-dollar year abroad cost about thirty-nine lakh rupees at the average rate four years earlier.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 75,
+     "text": "At the rate of 23 December 2026, about ₹46.5 lakh.",
+     "spoken": "At the rate of the twenty-third of December, twenty twenty-six, about forty-six and a half lakh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 76,
+     "text": "So is weaker worse? The real exchange rate allows for inflation.",
+     "spoken": "So is weaker worse? The real exchange rate allows for inflation.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 77,
+     "text": "Against forty currencies, in FY2024-25 the rupee was 9% weaker than in its base year, in plain terms.",
+     "spoken": "Against forty currencies, in the year to March twenty twenty-five, the rupee was nine percent weaker than in its base year, in plain terms.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 78,
+     "text": "But after inflation, it was 5% stronger.",
+     "spoken": "But after inflation, it was five percent stronger.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "The fall in plain terms had not even kept up with India's higher inflation.",
+     "spoken": "The fall in plain terms had not even kept up with India's higher inflation.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 80,
+     "text": "So weaker is not automatically worse. Speed is another matter.",
+     "spoken": "So weaker is not automatically worse. Speed is another matter.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_what_you_can_take",
+   "lines": [
+    {
+     "id": 81,
+     "text": "A fast fall hurts: in the taper tantrum and in 2026, costs rose quickly.",
+     "spoken": "A fast fall hurts: in the taper tantrum and in twenty twenty-six, costs rose quickly.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "The RBI itself says exchange rate moves can be absorbers or amplifiers of shocks.",
+     "spoken": "The RBI itself says exchange rate moves can be absorbers or amplifiers of shocks.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 83,
+     "text": "So, four habits. No forecasts.",
+     "spoken": "So, four habits. No forecasts.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 84,
+     "text": "One: if you will pay in dollars, for a degree, a trip or a loan abroad, plan in rupees, with a cushion.",
+     "spoken": "One: if you will pay in dollars, for a degree, a trip or a loan abroad, plan in rupees, with a cushion.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 85,
+     "text": "In the taper tantrum, the same $50,000 went from ₹27.8 lakh to ₹34.2 lakh in ninety-eight days.",
+     "spoken": "In the taper tantrum, the same fifty thousand dollars went from twenty-seven point eight lakh rupees to thirty-four point two lakh in ninety-eight days.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 86,
+     "text": "Two: a new low is a headline, not a signal.",
+     "spoken": "Two: a new low is a headline, not a signal.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 87,
+     "text": "May's weakest point was about ₹97. By 23 December, the rate was ₹92.91.",
+     "spoken": "May's weakest point was about ninety-seven rupees. By the twenty-third of December, the rate was ninety-two point nine one.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 88,
+     "text": "Three: watch the drivers, not the daily tick: the inflation gap, oil, and US interest rates.",
+     "spoken": "Three: watch the drivers, not the daily tick: the inflation gap, oil, and US interest rates.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 89,
+     "text": "In November 2026, prices rose 6.17% in a year in India, and about 3.7% in the US.",
+     "spoken": "In November twenty twenty-six, prices rose six point one seven percent in a year in India, and about three point seven percent in the US.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 90,
+     "text": "As of December 2026, the Fed's range was 4 to 4.25%, and the RBI's repo rate 6%.",
+     "spoken": "As of December twenty twenty-six, the Fed's range was four to four and a quarter percent, and the RBI's repo rate six percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 91,
+     "text": "Four: the RBI smooths the speed. It does not promise a level, and it says so.",
+     "spoken": "Four: the RBI smooths the speed. It does not promise a level, and it says so.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 92,
+     "text": "So why does the rupee keep falling? Mostly prices, plus oil and money flows.",
+     "spoken": "So why does the rupee keep falling? Mostly prices, plus oil and money flows.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 93,
+     "text": "Does the RBI stop it? It slows it, by design.",
+     "spoken": "Does the RBI stop it? It slows it, by design.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 94,
+     "text": "Is weaker bad? Not by itself. Speed is what hurts.",
+     "spoken": "Is weaker bad? Not by itself. Speed is what hurts.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 95,
+     "text": "None of this says where the rupee goes next. It is not advice, and not a forecast.",
+     "spoken": "None of this says where the rupee goes next. It is not advice, and not a forecast.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 3.0
+    },
+    {
+     "id": 96,
+     "text": "Seventy-nine years, twenty-eight times as many rupees for a dollar.",
+     "spoken": "Seventy-nine years, twenty-eight times as many rupees for a dollar.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 97,
+     "text": "Since the market took over, the climb has roughly tracked the gap in prices.",
+     "spoken": "Since the market took over, the climb has roughly tracked the gap in prices.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": []
+}

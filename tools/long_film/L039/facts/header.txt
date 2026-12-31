@@ -1,0 +1,26 @@
+L039_rupee_vs_dollar: the film's facts. Every on-screen and spoken number of the film is computed (or copied) HERE.
+
+    WHY DOES THE RUPEE KEEP FALLING? AND IS A WEAKER RUPEE BAD?   (long film, 1920x1080, airs Wed 3 Feb 2027, 23:30 IST)
+
+Layout of this file (python3 films/L039_rupee_vs_dollar/facts.py re-runs every assert):
+  1. this header;
+  2. the research file's docstring, VERBATIM (every source tag: [RBI-FAQ-1945-71], [RBI-CHRON], [FBIL], ...);
+  3. THE MODEL BLOCK: pipeline/specs/L039_rupee_vs_dollar_research.py lines 250-815, VERBATIM (constants, source
+     comments, derived values, TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE,
+     STORY, PHOTOS). LATER STAGES NEVER CHANGE IT;
+  4. the stage-1 FILM BLOCK: formatters, honesty labels, dated source labels, THE UNIT, every on-screen string of chapter 1,
+     the voice's figures for chapters II-VI and the finale (asserted now), the chapter plates (CHAPTERS) and payoffs (PAYOFF);
+  5. later stages add their own blocks ABOVE the "later stages" line at the end (insert_block39_sN.py; never re-run
+     assemble_facts39.py once a later block exists).
+
+CARE (short form; STATE.md has the full rules): no politics ("the government", "the RBI", with dates; no minister, party or
+Prime Minister); no forecasts and no advice (never where the rupee "will" go; "For education only. Not financial advice. Not a
+forecast."); every "today" figure carries its date and source; name the source type of each rate (RBI fiscal-year averages
+1945-64, World Bank (IMF) calendar averages, New York rates for 1991 / 1993 days, RBI reference rate 2000-2018, FBIL since
+July 2018) and never mix them on one label; say "fall" one way per sentence; the inflation gap honestly (1993-2025: 3.3% a
+year vs a 3.9% gap, COMPUTED, close not exact); weaker is not worse, but show the costs; 1991 exactly as the documents word
+it; reserves honestly ("the RBI used part of its reserves"; 1991 vs now on the same measure); causes only where sourced
+(1991, 2013, 2026); winners / losers arithmetic is "on paper" and COMPUTED; coins, not notes (drawn coins are generic).
+THE 2026 LOW: Rs 96.8441 on 20 May 2026 is FBIL's weakest REFERENCE rate of 2026 up to 23 Dec, not the all-time intraday
+record: never "record low" or "all-time low"; on screen LOW_2026_LABEL; in the voice "about ninety-seven rupees at its
+weakest, in May 2026".

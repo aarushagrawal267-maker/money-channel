@@ -1,0 +1,9 @@
+cf49f7d7284b8217425d7c159876c5f2  audio/takes/T01_the_fixed_years.wav
+0f514b6b606d18c43b0932a6a225cd20  audio/takes/T02_two_weeks_of_dollars.wav
+fd383ac6c75830909dc9ef9f98f5d950  audio/takes/T03_the_three_forces.wav
+ba38d85cc7990c86155a5b927d8e37f1  audio/takes/T04_what_the_rbi_does.wav
+a762df47ec7558ac8ef22a156ed467a7  audio/takes/T05_winners_and_losers.wav
+fe395c4d47d419866a83154d1e599d99  audio/takes/T06_what_you_can_take.wav
+4f88b266ba4a0b6d947d78db02b023bf  audio/narration.m4a
+1151b41fe959bdfdbe9cf9819e4c0990  audio/timing.json
+bbfe1972a6c869d313ece9b813adf7d7  audio/words.json

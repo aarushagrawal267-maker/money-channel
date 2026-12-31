@@ -1,0 +1,72 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The Reserve Bank of India's headquarters, Mumbai (exterior, Sep 2024)",
+   "kind": "photo",
+   "file": "P01_rbi_mumbai_hq_2024.jpg",
+   "asset": "rbi_mumbai_hq_2024",
+   "credit": "DesiBoy101",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Gold bars (illustrative; not India's 1991 gold)",
+   "kind": "photo",
+   "file": "P02_gold_bars_stack.jpg",
+   "asset": "gold_bars_stack",
+   "credit": "Brian Giesen",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/13658024@N00/3533411678",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "The US Federal Reserve, Washington (exterior)",
+   "kind": "photo",
+   "file": "P03_federal_reserve_eccles_building.jpg",
+   "asset": "federal_reserve_eccles_building",
+   "credit": "pedrik",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24388834@N04/27212720518",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "An Indian vegetable market (prices)",
+   "kind": "photo",
+   "file": "P04_india_vegetable_market.jpg",
+   "asset": "india_vegetable_market",
+   "credit": "shankar s.",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/77742560@N06/7637716258",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    0.72,
+    1.0
+   ]
+  },
+  {
+   "id": "P05",
+   "what": "Suitcases at an airport baggage claim (study and travel abroad)",
+   "kind": "photo",
+   "file": "P05_airport_baggage_claim_suitcases.jpg",
+   "asset": "airport_baggage_claim_suitcases",
+   "credit": "ToastyKen",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24226200@N00/2619866851",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

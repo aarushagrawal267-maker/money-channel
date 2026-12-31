@@ -1,0 +1,1774 @@
+"""L039_rupee_vs_dollar: items this film adds to the kit (films/_kit/kit.py is not edited by film stages).
+
+The world: THE GADDI. The floor of an old Indian exchange house (a sarraf's / trading firm's gaddi room) seen from
+STRAIGHT ABOVE in late-afternoon light: white cotton gaddis (floor mattresses, tufted on a grid) laid in six long runs,
+one per chapter (rows go DOWN; odd rows run left -> right, even rows right -> left); a row of white bolsters (takiyas)
+along the top of every run; between the runs a strip of dark polished sheesham floor (under the burned captions at the
+station zoom); low writing desks, brass inkwells, tied ledgers, brass trays and cash boxes stand on the cotton between the
+stations; at each row's end an engraved BRASS PLAQUE lies on the cotton (J plates: the chapter's numeral, title and sub;
+U plates: the payoff engraved as the chapter ends); warm light falls through a carved JAALI window in soft patterned
+patches that drift slowly (the afternoon passing). Nothing on the board is a logo, a banknote or a real coin design.
+THE UNIT: ONE COIN = ₹1. A RATE is a ROW of coins lying in a wooden groove beside a brass rule: the rupees one US dollar
+cost (a higher number = a weaker rupee); every rate compared side by side shares ONE coin size (the hook: 3.32 coins vs
+92.91 coins = 28 x as long). Coins are GENERIC brass discs (DRAWN_COINS). For dollar amounts (stages 2-4): ONE BRASS
+TOKEN = $1 BILLION (`TokenGrid`). For import cover: ONE SQUARE = ONE WEEK OF IMPORTS (`WeekSlips`).
+Stations are built from PHYSICAL OBJECTS THAT MOVE AND CHANGE (coin rows that grow coin by coin, a cotton thread that ties
+the rate to sterling / a basket and SNAPS in 1991, a brass bar that shortens, tied ledgers (the open questions) whose
+string is untied when answered, a crate of gold bars, week slips); cream paper SLIPS carry labels and sources only; ink
+printed on the cotton carries headings and hero figures; typed RECREATION sheets (Martel serif) quote only real words.
+ONE accent: PEACOCK (a deep peacock blue-green): the key figure, the mark, the enamel in the plaques. Brass, maroon cloth
+and sheesham are materials, never meaning.
+
+Fonts (fonts/<role>.ttf, see fonts/LICENSES.txt; all SIL OFL 1.1): fig = Eczar ExtraBold (hero figures; caps 0.65; ₹ ≈ × ·
+– ½ $ £, NO ⅓ →), head = Eczar SemiBold (headings, plaques), cond / condb / label = Martel Sans SemiBold / Bold / Bold
+(labels, notes, slips; caps 0.68; ₹ ≈ × · – ½), serif / serifb = Martel Regular / Bold (RECREATION sheets; ₹ present),
+hand = Kalam (a munim's pencil; ₹). Arrows: items.Arrow (no font here has →).
+
+Written for L039 (stage 1):
+    cotton_tex / wood_tex / brass_tex / jaali_tex / print_tex   periodic textures (numpy, built once a process; tiled
+                  with drawImageRect, never a shader)
+    GaddiBoard    the whole world (cotton runs, tufts, bolsters, sheesham strips, props between the stations, the brass
+                  J / U plaques, station marks, the legend); far away one cached image; base(c, res, rect, t) redraws it
+    JaaliLight    warm patterned light through a carved window, in soft diagonal patches drifting slowly (screen blend)
+    draw_coin     a GENERIC brass coin seen from above; draw_token: a brass token ($1 billion, for later stages)
+    CoinRow       a RATE: a wooden groove with n coins (fractional: the last coin is cut) from x0; keys [(t, n)] step the
+                  count (new coins drop in, a quick wave left -> right: never a number in between, the label is separate)
+    RateRule      a brass rule with ticks every `step` coins and ₹ labels (the scale every row in a station shares)
+    Slip          a cream paper slip pinned to the cotton (title + subs): laid out pale, lit on its word ((x, y) = LEFT-CENTRE)
+    Ink           type printed on the cotton (kit.Txt): ghost until lit_t (or hidden), a faint print texture
+    LitTxt        kit Txt drawn dim until lit_t
+    Tag           a cream tag on a cotton string (rows; lit_t; a small swing)
+    WeekSlips     n small week squares (fractional) on one scale, in a grid; ghost slots before they light
+    GoldCrate     an open pine crate of generic gold bars in straw; lit_t brightens it; leave_t slides it away
+    Ledger        a maroon cloth ledger tied with white cotton string and a tag letter (an OPEN QUESTION); open_t unties
+                  the string and opens it (later stages answer the questions)
+    Weight        a generic brass weight seen from above with an engraved symbol (£ / $) or blank
+    Basket        a woven cane basket holding a few blank brass weights (a basket of currencies)
+    Thread        a cotton thread from a to b (sag); tight_t pulls it taut (it trembles); snap_t breaks it (the ends recoil)
+    BrassBar      a brass bar whose length steps at keys (a short slide; the label is separate)
+    TokenGrid     brass tokens in a grid ($1 billion each; fractional last); lit keys (for stages 2-4)
+    RecSheet      a typed RECREATION sheet quoting only real words; lines highlighted on their words
+    Disclaimer    the honesty line fixed in the FRAME (top right): stage 4 decides its use
+Copied from L038 / L037 (recoloured): Rule, Arrow, Bracket, Ring, Ping, wrap_words, BoardBand, Veil, Flash, PayoffPlate
+    (engraved), NumeralLit (enamel), type_fade.
+All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
+"""
+import math
+import pathlib
+
+import numpy as np
+import skia
+from engine import SAMPLING, Item, clamp, color, ease_in_out, ease_out_back, ease_out_cubic, paint, ramp
+from engine import draw_text as _engine_draw_text
+
+import kit
+
+HERE = pathlib.Path(__file__).resolve().parent
+_TYPE_A = [1.0]                   # the finale's type fade (type_fade): 1.0 = unchanged
+
+
+def draw_text(c, res, text, x, y, size, font="cond", rgb=(40, 36, 40), a=1.0, track=0.0, align="left"):
+    if _TYPE_A[0] != 1.0:
+        a = a * _TYPE_A[0]
+    if res is None or a <= 0.001:
+        return 0
+    return _engine_draw_text(c, res, text, x, y, size, font, rgb, a, track, align)
+
+
+# ====================================================================== palette (a gaddi room in late-afternoon light)
+BG = (34, 24, 18)                 # the room beyond the floor (dark)
+COTTON = (234, 229, 216)          # white cotton gaddi, warm
+COTTON_DK = (206, 199, 184)
+COTTON_LT = (245, 241, 231)
+WOOD = (96, 60, 38)               # polished sheesham floor strips
+WOOD_DK = (58, 36, 22)
+WOOD_LT = (132, 88, 56)
+BRASS = (196, 154, 72)
+BRASS_LT = (236, 204, 126)
+BRASS_DK = (126, 92, 38)
+ENGRAVE = (70, 48, 20)            # engraving in brass
+MAROON = (112, 40, 38)            # ledger cloth (a material, not meaning)
+MAROON_DK = (72, 24, 24)
+CANE = (196, 160, 102)            # woven cane
+PINE = (214, 184, 136)            # crate wood
+PINE_DK = (160, 126, 82)
+GOLD_BAR = (222, 178, 70)
+STEEL = (120, 122, 124)
+STEEL_DK = (64, 66, 68)
+STEEL_LT = (182, 186, 188)
+CARD = (247, 239, 216)            # cream paper slips
+CARD_SH = (206, 192, 160)
+BOARD_HB = (150, 120, 70)         # the slip's brass pin
+PAPER = (248, 245, 236)           # typed sheets
+INK = (36, 30, 28)                # type on slips / paper
+MUTE = (104, 94, 86)              # notes on slips
+FINK = (40, 34, 32)               # ink printed on the cotton
+FMUTE = (96, 88, 80)              # small notes printed on the cotton
+GHOST = (212, 206, 193)           # an unlit print (laid out, not readable)
+ACC = (0, 108, 118)               # THE accent: PEACOCK (type on the cotton)
+ACC_LT = (22, 146, 156)           # peacock as a fill
+ACC_DK = (0, 82, 90)              # peacock as type on slips
+HILITE = (186, 226, 222)          # a pale peacock marker band on paper (dark type on top)
+COIN = (206, 166, 82)             # a generic brass coin
+COIN_LT = (246, 216, 140)
+COIN_DK = (132, 96, 40)
+SH = (40, 28, 20)                 # shadow colour
+SH_DX, SH_DY = 0.55, 0.85         # shadows fall down and to the RIGHT (light from the upper left)
+
+# ====================================================================== geometry (world px; a 16:9 frame at zoom z = 3840/z x 2160/z)
+NROW, NCOL = 6, 6                  # six gaddi runs (chapters), six stations per run
+RY = 3000.0                        # row pitch (rows go DOWN)
+CX = 5400.0                        # station pitch along a row
+SW_W, SW_H = 3660.0, 1580.0        # a station's content box: x +- 1830, y - 800 .. y + 780
+RUN_Y0, RUN_Y1 = -1150.0, 960.0    # a run's cotton, relative to its row's y (the sheesham strip below it)
+BOLSTER_Y0, BOLSTER_Y1 = -1090.0, -935.0   # the bolsters along the top of each run
+WOOD_Y = 1405.0                    # the middle of the sheesham strip, relative to its row's y
+PLATE_W, PLATE_H = 3600.0, 1500.0  # the J / U brass plaques
+X_LEFT, X_RIGHT = -CX, NCOL * CX   # the plaque bays: -5400 and 32,400
+RUN_X0, RUN_X1 = X_LEFT - 2700.0, X_RIGHT + 2700.0     # where each run of cotton starts and ends
+EXTENT = (RUN_X0 - 1500.0, RUN_Y0 - 1300.0, RUN_X1 + 1500.0, (NROW - 1) * RY + WOOD_Y + 1400.0)
+_TEX = {}
+
+
+def row_y(ch):
+    return (ch - 1) * RY
+
+
+def wood_y(ch):
+    """the middle of the sheesham strip under row ch (the turn crosses it)"""
+    return row_y(ch) + WOOD_Y
+
+
+# ====================================================================== helpers (from L038)
+
+def _rgba_img(arr):
+    return skia.Image.fromarray(np.ascontiguousarray(arr), colorType=skia.ColorType.kRGBA_8888_ColorType).withDefaultMipmaps()
+
+
+def _periodic_noise(n, sigma, seed, m=None):
+    m = m or n
+    rng = np.random.default_rng(seed)
+    f = np.fft.fft2(rng.standard_normal((m, n)))
+    kx, ky = np.meshgrid(np.fft.fftfreq(n), np.fft.fftfreq(m))
+    f *= np.exp(-(kx ** 2 + ky ** 2) * (2 * math.pi * sigma) ** 2 / 2)
+    out = np.real(np.fft.ifft2(f))
+    return (out - out.mean()) / (out.std() + 1e-9)
+
+
+def _tile(c, img, rect, tile, p, off=(0.0, 0.0), tile_h=None):
+    """Tile an image over a world rect with drawImageRect (no shader: fast at every zoom; mipmapped; clipped)."""
+    nw, nh = img.width(), img.height()
+    th = tile_h or tile * nh / nw
+    src = skia.Rect.MakeLTRB(0, 0, nw, nh)
+    ox, oy = off
+    x0 = math.floor((rect.left() - ox) / tile) * tile + ox
+    y0 = math.floor((rect.top() - oy) / th) * th + oy
+    c.save(); c.clipRect(rect, skia.ClipOp.kIntersect, True)
+    y = y0
+    while y < rect.bottom():
+        x = x0
+        while x < rect.right():
+            c.drawImageRect(img, src, skia.Rect.MakeXYWH(x, y, tile + 0.6, th + 0.6), SAMPLING, p,
+                            skia.Canvas.kStrict_SrcRectConstraint)
+            x += tile
+        y += th
+    c.restore()
+
+
+def _hash(i):
+    return (math.sin(i * 12.9898 + 78.233) * 43758.5453) % 1.0
+
+
+def _mix(a, b, u):
+    u = clamp(u)
+    return tuple(int(a[i] + (b[i] - a[i]) * u) for i in range(3))
+
+
+def _rect_hit(a, b):
+    return a.left() < b.right() and b.left() < a.right() and a.top() < b.bottom() and b.top() < a.bottom()
+
+
+def _vgrad(x0, y0, x1, y1, stops, pos=None, a=1.0):
+    cols = [color(s[:3], s[3] * a) if len(s) == 4 else color(s, a) for s in stops]
+    g = skia.GradientShader.MakeLinear([skia.Point(x0, y0), skia.Point(x1, y1)], cols, pos)
+    p = skia.Paint(AntiAlias=True); p.setShader(g)
+    return p
+
+
+def drop(c, R, a=0.30, d=34, blur=22, rr=None):
+    """a soft shadow of a rect (or round rect radius rr) thrown down-right (low sun from the upper left)"""
+    Q = R.makeOffset(d * SH_DX, d * SH_DY)
+    if rr:
+        c.drawRRect(skia.RRect.MakeRectXY(Q, rr, rr), paint(SH, a, blur=blur))
+    else:
+        c.drawRect(Q, paint(SH, a, blur=blur))
+
+
+def _keyed(keys, t, ease=True):
+    """value at t from keys [(t, v)], eased between keys; before the first / after the last: clamped"""
+    if not keys:
+        return 0.0
+    if t <= keys[0][0]:
+        return keys[0][1]
+    for (t0, v0), (t1, v1) in zip(keys, keys[1:]):
+        if t0 <= t < t1:
+            u = (t - t0) / max(1e-6, t1 - t0)
+            u = ease_in_out(u) if ease else u
+            return v0 + (v1 - v0) * u
+    return keys[-1][1]
+
+
+# ====================================================================== textures
+
+# ====================================================================== textures
+
+
+def cotton_tex():
+    """white cotton: a fine plain weave (warp and weft ridges), soft blotches, slubs (periodic, 1024 px)"""
+    if "cot" not in _TEX:
+        n = 1024
+        yy, xx = np.mgrid[0:n, 0:n].astype(np.float32)
+        weave = 0.5 * np.sin(xx * 2 * math.pi / 8.0) * np.sin(yy * 2 * math.pi / 8.0 + 1.3)
+        big = _periodic_noise(n, 70, 31)
+        mid = _periodic_noise(n, 7, 32)
+        fine = _periodic_noise(n, 1.0, 33)
+        rng = np.random.default_rng(34)
+        slub = np.zeros((n, n), np.float32)
+        for _ in range(500):
+            x, y = rng.integers(0, n, 2)
+            L = int(rng.integers(10, 40))
+            slub[y, max(0, x - L):x + L] += rng.uniform(0.4, 1.0)
+        L_ = 1.0 + 0.016 * big + 0.012 * mid + 0.020 * fine + 0.030 * weave + 0.03 * slub
+        base = np.array(COTTON, np.float32)
+        rgb = base[None, None, :] * L_[..., None]
+        rgb[..., 2] -= 2.5 * big
+        _TEX["cot"] = _rgba_img(np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), np.full((n, n), 255, np.uint8)]))
+    return _TEX["cot"]
+
+
+def wood_tex():
+    """polished sheesham planks running along x: grain streaks, darker figure, plank seams (periodic, 2048 x 512)"""
+    if "wood" not in _TEX:
+        w, h = 2048, 512
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        warp = _periodic_noise(w, 40, 41, m=h) * 18
+        grain = np.sin((yy + warp) * 2 * math.pi / 9.0) * 0.5 + 0.5
+        figure = _periodic_noise(w, 22, 42, m=h)
+        fine = _periodic_noise(w, 1.2, 43, m=h)
+        L_ = 0.86 + 0.10 * grain + 0.07 * figure + 0.03 * fine
+        for s in (0, 128, 256, 384):
+            L_[s:s + 3, :] *= 0.55
+        base = np.array(WOOD, np.float32)
+        rgb = base[None, None, :] * L_[..., None]
+        _TEX["wood"] = _rgba_img(np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), np.full((h, w), 255, np.uint8)]))
+    return _TEX["wood"]
+
+
+def brass_tex():
+    """brushed brass (horizontal brushing, soft cloud), periodic 1024 x 256"""
+    if "brass" not in _TEX:
+        w, h = 1024, 256
+        brush = _periodic_noise(w, 0.8, 51, m=h)
+        brush = np.repeat(brush.mean(axis=1, keepdims=True), w, axis=1) * 0.6 + _periodic_noise(w, 0.6, 52, m=h) * 0.25
+        cloud = _periodic_noise(w, 30, 53, m=h)
+        L_ = 1.0 + 0.06 * brush + 0.025 * cloud
+        base = np.array(BRASS, np.float32)
+        rgb = base[None, None, :] * L_[..., None]
+        _TEX["brass"] = _rgba_img(np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), np.full((h, w), 255, np.uint8)]))
+    return _TEX["brass"]
+
+
+def jaali_tex(kind=0):
+    """light through a carved jaali (a lattice of eight-pointed star openings), periodic 512 px, soft-edged.
+    kind 0: the BARS (brown, alpha = shade); kind 1: the OPENINGS (warm white, alpha = light)."""
+    key = ("jaali", kind)
+    if key not in _TEX:
+        n = 512
+        yy, xx = np.mgrid[0:n, 0:n].astype(np.float32)
+        u = (xx % 128) - 64.0
+        v = (yy % 128) - 64.0
+        sq = np.maximum(np.abs(u), np.abs(v))
+        di = (np.abs(u) + np.abs(v)) / math.sqrt(2)
+        star = np.minimum(sq, di)
+        lit = np.clip((46.0 - star) / 5.0, 0, 1)
+        lit = np.real(np.fft.ifft2(np.fft.fft2(lit) * np.exp(-(np.fft.fftfreq(n)[None, :] ** 2 + np.fft.fftfreq(n)[:, None] ** 2) * (2 * math.pi * 2.5) ** 2 / 2)))
+        lit = np.clip(lit, 0, 1)
+        arr = np.zeros((n, n, 4), np.uint8)
+        if kind == 0:
+            arr[..., 0], arr[..., 1], arr[..., 2] = 96, 66, 40
+            arr[..., 3] = np.clip((1 - lit) * 255, 0, 255).astype(np.uint8)
+        else:
+            arr[..., 0], arr[..., 1], arr[..., 2] = 255, 214, 150
+            arr[..., 3] = np.clip(lit * 255, 0, 255).astype(np.uint8)
+        _TEX[key] = _rgba_img(arr)
+    return _TEX[key]
+
+
+def print_tex():
+    """a speckle mask (alpha = where block-printed ink did not take on the cotton), periodic 512 px"""
+    if "print" not in _TEX:
+        n = 512
+        a = _periodic_noise(n, 1.2, 61) + 0.5 * _periodic_noise(n, 5, 62)
+        m = np.clip((a - 1.45) * 140, 0, 255).astype(np.uint8)
+        arr = np.zeros((n, n, 4), np.uint8); arr[..., 3] = m
+        _TEX["print"] = _rgba_img(arr)
+    return _TEX["print"]
+
+
+# ====================================================================== coins and tokens (generic shapes, never a real design)
+
+def draw_coin(c, x, y, r, a=1.0, rgb=COIN, ghost=False, mark=True):
+    """THE UNIT: one generic brass coin (₹1) seen from above, radius r."""
+    if a <= 0:
+        return
+    if ghost:
+        c.drawCircle(x, y, r * 0.92, paint(COTTON_DK, 0.9 * a, stroke=max(1.0, r * 0.10)))
+        return
+    c.drawCircle(x + r * 0.10, y + r * 0.16, r, paint(SH, 0.28 * a, blur=max(1.0, r * 0.12)))
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(skia.GradientShader.MakeRadial(skia.Point(x - r * 0.35, y - r * 0.40), r * 1.6,
+                                               [color(_mix(rgb, COIN_LT, 0.65), a), color(rgb, a), color(_mix(rgb, COIN_DK, 0.55), a)],
+                                               [0.0, 0.55, 1.0]))
+    c.drawCircle(x, y, r, p)
+    c.drawCircle(x, y, r * 0.93, paint(COIN_DK, 0.55 * a, stroke=max(0.8, r * 0.07)))
+    if mark and r >= 14:
+        c.drawCircle(x, y, r * 0.66, paint(COIN_DK, 0.30 * a, stroke=max(0.6, r * 0.035)))
+        if r >= 40:
+            c.drawCircle(x, y, r * 0.22, paint(COIN_DK, 0.25 * a, stroke=max(0.6, r * 0.04)))
+
+
+def draw_token(c, x, y, s, a=1.0, lit=1.0):
+    """a brass token ($1 billion, stages 2-4): a small square tablet with a bevel, side s"""
+    R = skia.Rect.MakeXYWH(x - s / 2, y - s / 2, s, s)
+    c.drawRect(R.makeOffset(s * 0.08, s * 0.12), paint(SH, 0.25 * a * lit))
+    rgb = _mix(GHOST, BRASS, lit)
+    c.drawRRect(skia.RRect.MakeRectXY(R, s * 0.12, s * 0.12), paint(rgb, a))
+    c.drawRRect(skia.RRect.MakeRectXY(R.makeInset(s * 0.14, s * 0.14), s * 0.08, s * 0.08),
+                paint(_mix(GHOST, BRASS_LT, lit), 0.7 * a))
+
+
+# ====================================================================== the world
+
+class GaddiBoard(Item):
+    """THE GADDI, the whole world (see the module docstring).
+    GaddiBoard(stations=[(x, y, code)], ulabels=[(x, y, code)], jlabels=[(x, y, numeral, title, sub, code)],
+               extent=EXTENT, legend=(...)). base(c, res, rect, t) draws the plain board inside rect."""
+    z = -90
+
+    def __init__(self, stations, ulabels, jlabels, extent=EXTENT, legend=()):
+        super().__init__(-1.0, None, None, False)
+        self.stations, self.ulabels, self.jlabels, self.legend = stations, ulabels, jlabels, legend
+        l, t, r, b = extent
+        self.rect = skia.Rect.MakeLTRB(l, t, r, b)
+        self.legend_rect = skia.Rect.MakeXYWH(RUN_X0 + 300, row_y(NROW) + WOOD_Y - 380, 7000, 760)
+        self.props = []
+        for ch in range(1, NROW + 1):
+            y = row_y(ch)
+            for p in range(-1, NCOL):
+                self.props.append(((p + 0.5) * CX, y - 160, _hash(ch * 13.1 + p * 3.7), _hash(p * 9.3 + ch * 1.7)))
+
+    def bounds(self, res):
+        return self.rect
+
+    def base(self, c, res, rect, t, shadow=True):
+        c.drawRect(rect, paint(BG, 1.0))
+        self._paint(c, res, rect, t)
+
+    def draw(self, c, res, t):
+        self._paint(c, res, res.view.makeOutset(400, 400), t)
+
+    def _paint(self, c, res, rect0, t):
+        rect = skia.Rect.MakeLTRB(max(rect0.left(), self.rect.left()), max(rect0.top(), self.rect.top()),
+                                  min(rect0.right(), self.rect.right()), min(rect0.bottom(), self.rect.bottom()))
+        if rect.width() <= 0 or rect.height() <= 0:
+            return
+        sc = abs(c.getTotalMatrix().getScaleX()) + abs(c.getTotalMatrix().getSkewX())
+        if sc > 0.09:
+            self._static(c, res, rect, sc)
+        else:
+            cs = 0.085
+            key = ("gaddiboard", id(self), cs)
+            if key not in res.cache:
+                R = self.rect
+                w, h = int(R.width() * cs) + 2, int(R.height() * cs) + 2
+                surf = skia.Surface.MakeRaster(skia.ImageInfo.Make(w, h, skia.ColorType.kRGBA_8888_ColorType,
+                                                                   skia.AlphaType.kPremul_AlphaType))
+                with surf as cc:
+                    cc.clear(skia.Color(0, 0, 0, 0)); cc.scale(cs, cs); cc.translate(-R.left(), -R.top())
+                    self._static(cc, res, R, cs)
+                res.cache[key] = surf.makeImageSnapshot().withDefaultMipmaps()
+            img = res.cache[key]
+            R = self.rect
+            src = skia.Rect.MakeLTRB((rect.left() - R.left()) * cs, (rect.top() - R.top()) * cs,
+                                     (rect.right() - R.left()) * cs, (rect.bottom() - R.top()) * cs)
+            c.drawImageRect(img, src, rect, SAMPLING, skia.Paint(AntiAlias=True), skia.Canvas.kStrict_SrcRectConstraint)
+
+    # ------------------------------------------------------------------ static floor
+    def _static(self, c, res, rect, k):
+        c.drawRect(rect, paint(BG, 1.0))
+        for ch in range(1, NROW + 1):
+            y = row_y(ch)
+            # the sheesham strip under this run (and above the first run)
+            for (wy0, wy1) in ((y + RUN_Y1 - 40, y + RY + RUN_Y0 + 40),) + (((self.rect.top(), y + RUN_Y0 + 40),) if ch == 1 else ()):
+                W_ = skia.Rect.MakeLTRB(RUN_X0 - 900, wy0, RUN_X1 + 900, min(wy1, self.rect.bottom()))
+                Wi = skia.Rect.MakeLTRB(max(W_.left(), rect.left()), max(W_.top(), rect.top()),
+                                        min(W_.right(), rect.right()), min(W_.bottom(), rect.bottom()))
+                if Wi.width() > 0 and Wi.height() > 0:
+                    _tile(c, wood_tex(), Wi, 2600.0, skia.Paint(), off=(0.0, W_.top()), tile_h=650.0)
+                    c.drawRect(Wi, paint((255, 220, 170), 0.05))
+            Rn = skia.Rect.MakeLTRB(RUN_X0, y + RUN_Y0, RUN_X1, y + RUN_Y1)
+            if not _rect_hit(rect, Rn.makeOutset(300, 300)):
+                continue
+            # the cotton run: shadow on the wood, the cotton, its rolled edges
+            c.drawRect(Rn.makeOffset(40 * SH_DX, 70 * SH_DY), paint(SH, 0.45, blur=50))
+            Ri = skia.Rect.MakeLTRB(max(rect.left(), Rn.left()), max(rect.top(), Rn.top()),
+                                    min(rect.right(), Rn.right()), min(rect.bottom(), Rn.bottom()))
+            if Ri.width() > 0 and Ri.height() > 0:
+                _tile(c, cotton_tex(), Ri, 1400.0, skia.Paint())
+            c.save(); c.clipRect(Rn)
+            for (y0, y1, a0) in ((Rn.bottom() - 120, Rn.bottom(), 0.22), (Rn.top(), Rn.top() + 90, 0.10)):
+                up = y0 > Rn.top() + 200
+                c.drawRect(skia.Rect.MakeLTRB(Rn.left(), y0, Rn.right(), y1),
+                           _vgrad(0, y0, 0, y1, [(80, 60, 40, 0.0 if up else a0), (80, 60, 40, a0 if up else 0.0)]))
+            for (x0, x1, a0) in ((Rn.left(), Rn.left() + 120, 0.2), (Rn.right() - 120, Rn.right(), 0.2)):
+                lf = x0 == Rn.left()
+                c.drawRect(skia.Rect.MakeLTRB(x0, Rn.top(), x1, Rn.bottom()),
+                           _vgrad(x0, 0, x1, 0, [(80, 60, 40, a0 if lf else 0.0), (80, 60, 40, 0.0 if lf else a0)]))
+            c.restore()
+            # the seams between mattresses every 2,700 px (a soft fold), tufts on a grid with puffs between them
+            if k > 0.05:
+                xs = math.floor(max(rect.left(), Rn.left()) / 2700.0) * 2700.0 + 1350.0
+                while xs < min(rect.right(), Rn.right()):
+                    c.drawLine(xs - 14, Rn.top() + 40, xs - 14, Rn.bottom() - 30, paint((110, 92, 70), 0.16, stroke=40, blur=16))
+                    c.drawLine(xs, Rn.top() + 40, xs, Rn.bottom() - 30, paint((120, 102, 80), 0.30, stroke=8))
+                    c.drawLine(xs + 10, Rn.top() + 40, xs + 10, Rn.bottom() - 30, paint((255, 255, 255), 0.45, stroke=6))
+                    xs += 2700.0
+                PX_, PY_ = 675.0, 520.0
+                tx0 = math.floor(max(rect.left(), Rn.left()) / PX_) * PX_
+                rows_ = [y - 900.0 + j * PY_ for j in range(5)]
+                for j, ty in enumerate(rows_):
+                    if not (rect.top() - 400 < ty < rect.bottom() + 400) or ty > Rn.bottom() - 60 or ty < Rn.top() + 120:
+                        continue
+                    tx = tx0 + (PX_ / 2 if j % 2 else 0.0)
+                    while tx < min(rect.right(), Rn.right()) - 60:
+                        if tx > Rn.left() + 150:
+                            # the puff of cotton up-left of each tuft (light) and its dip into the tuft (shade)
+                            c.drawCircle(tx - 170, ty - 150, 170, paint((255, 255, 250), 0.16, blur=90))
+                            c.drawCircle(tx + 20, ty + 26, 110, paint((96, 78, 56), 0.10, blur=55))
+                            for (dx, dy) in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+                                c.drawLine(tx + dx * 14, ty + dy * 12, tx + dx * 80, ty + dy * 64, paint((110, 92, 70), 0.22, stroke=7, blur=3))
+                            c.drawCircle(tx, ty, 17, paint((96, 80, 60), 0.55))
+                            c.drawCircle(tx - 5, ty - 6, 7, paint((255, 255, 255), 0.7))
+                        tx += PX_
+            # bolsters (takiyas) along the top of the run
+            x = RUN_X0 + 160
+            while x < RUN_X1 - 160:
+                B = skia.Rect.MakeLTRB(x, y + BOLSTER_Y0, min(x + 2300, RUN_X1 - 160), y + BOLSTER_Y1)
+                if _rect_hit(rect, B.makeOutset(80, 120)):
+                    self._bolster(c, B)
+                x += 2460
+        # stations: a faint cotton chaddar spread under each, its code printed small at the bottom left
+        for (x, y, code) in self.stations:
+            B = skia.Rect.MakeLTRB(x - 1900, y - 860, x + 1900, y + 840)
+            if not _rect_hit(rect, B.makeOutset(100, 100)):
+                continue
+            c.drawRect(B, paint((255, 252, 244), 0.30))
+            c.drawRect(B, paint((150, 132, 108), 0.22, stroke=8))
+            c.drawRect(B.makeInset(36, 36), paint((150, 132, 108), 0.12, stroke=4))
+            if res is not None and k > 0.05:
+                draw_text(c, res, code, B.left() + 50, B.bottom() - 40, 84, "head", FMUTE, 0.55, 0.06, "left")
+        for (x, y, h1, h2) in self.props:
+            if _rect_hit(rect, skia.Rect.MakeXYWH(x - 900, y - 900, 1800, 1800)):
+                self._prop(c, x, y, h1, h2)
+        if res is not None:
+            for (x, y, code) in self.ulabels:
+                if _rect_hit(rect, skia.Rect.MakeXYWH(x - PLATE_W, y - PLATE_H, 2 * PLATE_W, 2 * PLATE_H)):
+                    self._plaque(c, x, y)
+            for (x, y, num, title, sub, code) in self.jlabels:
+                if _rect_hit(rect, skia.Rect.MakeXYWH(x - PLATE_W, y - PLATE_H, 2 * PLATE_W, 2 * PLATE_H)):
+                    self._plaque(c, x, y)
+                    self._jplate(c, res, x, y, num, title, sub)
+            L_ = self.legend_rect
+            if self.legend and _rect_hit(rect, L_.makeOutset(200, 200)):
+                self._brass(c, L_)
+                for i, s in enumerate(self.legend):
+                    sz = (150, 96, 84)[min(i, 2)]
+                    engrave(c, res, s, L_.left() + 110, L_.top() + 200 + i * 215,
+                            min(sz, kit.fit(res, s, L_.width() - 220, "head" if i == 0 else "condb", 0.04)),
+                            "head" if i == 0 else "condb", 0.95, 0.04, "left")
+
+    def _bolster(self, c, B):
+        h = B.height()
+        c.drawRRect(skia.RRect.MakeRectXY(B.makeOffset(30 * SH_DX, 50 * SH_DY), h / 2, h / 2), paint(SH, 0.30, blur=26))
+        c.drawRRect(skia.RRect.MakeRectXY(B, h / 2, h / 2), paint(COTTON_LT, 1.0))
+        c.drawRRect(skia.RRect.MakeRectXY(B, h / 2, h / 2), _vgrad(0, B.top(), 0, B.bottom(),
+                    [(255, 255, 255, 0.35), (0, 0, 0, 0.0), (60, 44, 30, 0.22)], [0.0, 0.45, 1.0]))
+        for xe in (B.left() + h * 0.35, B.right() - h * 0.35):       # gathered ends
+            c.drawCircle(xe, (B.top() + B.bottom()) / 2, h * 0.16, paint((150, 132, 108), 0.35))
+        c.drawLine(B.left() + h * 0.6, B.top() + h * 0.18, B.right() - h * 0.6, B.top() + h * 0.18, paint((255, 255, 255), 0.5, stroke=8))
+
+    def _brass(self, c, R, rr=26):
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeOffset(40 * SH_DX, 60 * SH_DY), rr, rr), paint(SH, 0.40, blur=30))
+        c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, rr, rr), True)
+        _tile(c, brass_tex(), R, 1600.0, skia.Paint(), off=(R.left(), R.top()), tile_h=400.0)
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 245, 210, 0.22), (0, 0, 0, 0.0), (60, 40, 10, 0.18)]))
+        c.restore()
+        c.drawRRect(skia.RRect.MakeRectXY(R, rr, rr), paint(BRASS_DK, 0.9, stroke=14))
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeInset(40, 40), rr * 0.6, rr * 0.6), paint(BRASS_LT, 0.55, stroke=6))
+        for (sx, sy) in ((R.left() + 90, R.top() + 90), (R.right() - 90, R.top() + 90), (R.left() + 90, R.bottom() - 90),
+                         (R.right() - 90, R.bottom() - 90)):
+            c.drawCircle(sx, sy, 28, paint(BRASS_DK, 1.0)); c.drawCircle(sx - 5, sy - 6, 14, paint(BRASS_LT, 0.8))
+            c.drawLine(sx - 18, sy, sx + 18, sy, paint(ENGRAVE, 0.7, stroke=6))
+
+    def _plaque(self, c, x, y):
+        self._brass(c, skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2 - 80, PLATE_W, PLATE_H), rr=40)
+
+    def _jplate(self, c, res, x, y, num, title, sub):
+        R = skia.Rect.MakeXYWH(x - PLATE_W / 2, y - PLATE_H / 2 - 80, PLATE_W, PLATE_H)
+        engrave(c, res, num, R.left() + 230, y + 300, 700, "fig", 0.85, 0.0, "left")
+        tx = R.left() + 230 + kit.text_width(res, num, 700, "fig", 0.0) + 170
+        wmax = R.right() - 180 - tx
+        s1 = min(260, kit.fit(res, title, wmax, "head", 0.02))
+        engrave(c, res, title, tx, y + 10, s1, "head", 0.95, 0.02, "left")
+        s2 = min(104, kit.fit(res, sub, wmax, "condb", 0.05))
+        engrave(c, res, sub, tx, y + 230, s2, "condb", 0.85, 0.05, "left")
+
+    def _prop(self, c, x, y, h1, h2):
+        """things on the cotton between the stations: a low writing desk with an inkwell, a tied pair of ledgers, a brass
+        tray with a lota, a brass cash box"""
+        if h1 < 0.30:                                         # a low writing desk (dhalwan) with a brass inkwell and pen
+            D = skia.Rect.MakeXYWH(x - 560, y - 380, 1120, 760)
+            drop(c, D, 0.40, 60, 30)
+            c.drawRRect(skia.RRect.MakeRectXY(D, 30, 30), paint(WOOD_DK, 1.0))
+            c.save(); c.clipRRect(skia.RRect.MakeRectXY(D.makeInset(40, 40), 20, 20), True)
+            _tile(c, wood_tex(), D.makeInset(40, 40), 1400.0, skia.Paint(), tile_h=350.0)
+            c.restore()
+            c.drawLine(D.left() + 40, D.top() + 250, D.right() - 40, D.top() + 250, paint(WOOD_DK, 0.9, stroke=12))
+            for (cx_, cy_) in ((D.left(), D.top()), (D.right(), D.top()), (D.left(), D.bottom()), (D.right(), D.bottom())):
+                Q = skia.Rect.MakeXYWH(cx_ - 70, cy_ - 70, 140, 140)
+                c.drawRect(Q, paint(BRASS, 0.95)); c.drawRect(Q, paint(BRASS_DK, 0.8, stroke=8))
+            c.drawCircle(D.right() - 220, D.top() + 130, 80, paint(BRASS, 1.0)); c.drawCircle(D.right() - 220, D.top() + 130, 34, paint((20, 18, 30), 1.0))
+            c.drawLine(D.left() + 160, D.top() + 120, D.left() + 620, D.top() + 160, paint((30, 26, 24), 1.0, stroke=22))
+        elif h1 < 0.55:                                       # two tied ledgers
+            for j, (dx, dy, rot) in enumerate(((-120, -60, -6.0), (90, 70, 4.0))):
+                c.save(); c.translate(x + dx, y + dy); c.rotate(rot + 4 * h2)
+                Lr = skia.Rect.MakeXYWH(-420, -300, 840, 600)
+                drop(c, Lr, 0.35, 40, 20)
+                c.drawRect(Lr, paint(_mix(MAROON, (150, 70, 60), 0.2 * j), 1.0))
+                c.drawRect(skia.Rect.MakeLTRB(Lr.right() - 40, Lr.top() + 20, Lr.right(), Lr.bottom() - 20), paint(CARD, 0.9))
+                c.drawLine(Lr.left(), 0, Lr.right(), 0, paint(COTTON_LT, 0.9, stroke=12))
+                c.drawLine(0, Lr.top(), 0, Lr.bottom(), paint(COTTON_LT, 0.9, stroke=12))
+                c.restore()
+        elif h1 < 0.80:                                       # a brass tray with a lota and a tumbler
+            c.drawCircle(x + 20, y + 30, 520, paint(SH, 0.35, blur=30))
+            c.drawCircle(x, y, 520, paint(BRASS, 1.0)); c.drawCircle(x, y, 470, paint(BRASS_DK, 0.6, stroke=10))
+            c.drawCircle(x, y, 520, _vgrad(x - 520, y - 520, x + 520, y + 520, [(255, 240, 200, 0.3), (0, 0, 0, 0.0), (60, 40, 10, 0.25)]))
+            for (dx, dy, r) in ((-120, -40, 190), (190, 120, 120)):
+                c.drawCircle(x + dx + 20, y + dy + 30, r, paint(SH, 0.35, blur=16))
+                c.drawCircle(x + dx, y + dy, r, paint(BRASS_LT, 1.0)); c.drawCircle(x + dx, y + dy, r * 0.55, paint(BRASS_DK, 0.8))
+                c.drawCircle(x + dx - r * 0.3, y + dy - r * 0.3, r * 0.18, paint((255, 250, 230), 0.6))
+        else:                                                 # a brass-bound cash box (galla)
+            Bx = skia.Rect.MakeXYWH(x - 520, y - 360, 1040, 720)
+            drop(c, Bx, 0.40, 60, 30)
+            c.drawRRect(skia.RRect.MakeRectXY(Bx, 24, 24), paint(WOOD, 1.0))
+            c.drawRRect(skia.RRect.MakeRectXY(Bx, 24, 24), _vgrad(0, Bx.top(), 0, Bx.bottom(), [(255, 230, 190, 0.18), (0, 0, 0, 0.18)]))
+            for xx in (Bx.left() + 90, Bx.right() - 90):
+                c.drawRect(skia.Rect.MakeLTRB(xx - 40, Bx.top(), xx + 40, Bx.bottom()), paint(BRASS, 0.95))
+            c.drawLine(Bx.left(), y - 60, Bx.right(), y - 60, paint(WOOD_DK, 0.9, stroke=10))
+            c.drawCircle(x, y + 60, 70, paint(BRASS_LT, 1.0)); c.drawRect(skia.Rect.MakeXYWH(x - 12, y + 40, 24, 60), paint((30, 22, 16), 1.0))
+
+
+def engrave(c, res, text, x, y, size, font="head", a=1.0, track=0.03, align="left", rgb=ENGRAVE):
+    """type engraved into brass: a dark cut with a light lower lip"""
+    draw_text(c, res, text, x + size * 0.025, y + size * 0.035, size, font, BRASS_LT, 0.65 * a, track, align)
+    draw_text(c, res, text, x, y, size, font, rgb, a, track, align)
+
+
+class JaaliLight(Item):
+    """Warm light through a carved jaali window, lying across the cotton in long soft diagonal patches (world-fixed,
+    drifting slowly as the afternoon passes): inside a patch the lattice bars throw soft shade and the star openings glow
+    warm. Faint; over the board but under the objects (z = -80)."""
+    z = -80
+
+    def __init__(self, extent=EXTENT, strength=1.0, pitch=8800.0, width=2300.0, angle=-24.0, drift=0.8, t_in=-1.0):
+        super().__init__(t_in, None, None, False)
+        l, t, r, b = extent
+        self.rect = skia.Rect.MakeLTRB(l, t, r, b)
+        self.strength, self.pitch, self.width, self.angle, self.drift = strength, pitch, width, angle, drift
+
+    def bounds(self, res):
+        return self.rect
+
+    def draw(self, c, res, t):
+        v = res.view
+        sc = abs(c.getTotalMatrix().getScaleX()) + abs(c.getTotalMatrix().getSkewX())
+        if sc < 0.06:
+            return
+        off = t * self.drift
+        c.save()
+        c.clipRect(self.rect)
+        cx, cy = (v.left() + v.right()) / 2, (v.top() + v.bottom()) / 2
+        c.rotate(self.angle, cx, cy)
+        diag = math.hypot(v.width(), v.height())
+        x0 = math.floor((cx - diag) / self.pitch) * self.pitch + (off % self.pitch)
+        shade = skia.Paint(AntiAlias=True); shade.setAlphaf(0.06 * self.strength)
+        glow = skia.Paint(AntiAlias=True); glow.setBlendMode(skia.BlendMode.kPlus); glow.setAlphaf(0.045 * self.strength)
+        x = x0 - self.pitch
+        while x < cx + diag:
+            band = skia.Rect.MakeLTRB(x, cy - diag, x + self.width, cy + diag)
+            c.save(); c.clipRect(band, skia.ClipOp.kIntersect, True)
+            _tile(c, jaali_tex(), band, 620.0, shade, off=(x, 0.0))
+            _tile(c, jaali_tex(1), band, 620.0, glow, off=(x, 0.0))
+            c.restore()
+            x += self.pitch
+        c.restore()
+
+
+# ====================================================================== objects that move and change
+
+class CoinRow(Item):
+    """A RATE: coins (₹1 each, diameter D) lying in a wooden groove from x0 along +x. keys [(t, n)]: the count steps to
+    n at t (n fractional: the last coin is cut); new coins drop in over `wave` s, left -> right. Before the first key
+    (or with keys [(t_in, n)]) the row shows its first count at t_in. groove_n: the groove's length in coins.
+    x_of(n) gives the x of the end of n coins. CoinRow(x0, y, D, keys, t_in, groove_n=None, wave=0.6)"""
+    z = 30
+
+    def __init__(self, x0, y, D, keys, t_in, groove_n=None, wave=0.6, t_out=None, z=None, sfx=True, ghost_n=0.0,
+                 rgb=COIN, groove=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.D, self.keys, self.wave = x0, y, D, sorted(keys), wave
+        self.groove_n = groove_n if groove_n is not None else max(n for _t, n in self.keys)
+        self.ghost_n, self.rgb, self.groove = ghost_n, rgb, groove
+
+    def x_of(self, n):
+        return self.x0 + n * self.D
+
+    def bounds(self, res):
+        n = max(self.groove_n, self.ghost_n, max(n for _t, n in self.keys))
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - self.D * 2, self.x0 + n * self.D + 200, self.y + self.D * 2)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            for k, (t, n) in enumerate(self.keys):
+                if t > 0.1 and (k == 0 or n > self.keys[k - 1][1]):
+                    out.append(("ticks", t, 0.35, {}))
+        return out
+
+    def _count(self, t):
+        """(old count, new count, wave progress) at t"""
+        old, new, t0 = 0.0, 0.0, None
+        for (tk, n) in self.keys:
+            if t >= tk:
+                old, new, t0 = new, n, tk
+        if t0 is None:
+            return 0.0, 0.0, 1.0
+        return old, new, ramp(t, t0, self.wave)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        D, y = self.D, self.y
+        if self.groove:
+            G = skia.Rect.MakeLTRB(self.x0 - D * 0.22, y - D * 0.62, self.x0 + self.groove_n * D + D * 0.22, y + D * 0.62)
+            c.drawRRect(skia.RRect.MakeRectXY(G.makeOffset(D * 0.1, D * 0.16), D * 0.3, D * 0.3), paint(SH, 0.25 * a, blur=D * 0.2))
+            c.drawRRect(skia.RRect.MakeRectXY(G, D * 0.3, D * 0.3), paint(WOOD_DK, a))
+            c.drawRRect(skia.RRect.MakeRectXY(G.makeInset(D * 0.08, D * 0.08), D * 0.25, D * 0.25), paint((40, 26, 16), a))
+        for k in range(int(math.ceil(self.ghost_n))):
+            draw_coin(c, self.x0 + (k + 0.5) * D, y, D * 0.46, a, ghost=True)
+        old, new, u = self._count(t)
+        if t < self.keys[0][0]:
+            return
+        n_show = new if u >= 1 else old + (new - old) * u if new > old else new
+        full = int(math.floor(n_show + 1e-9))
+        for k in range(full):
+            pop = 1.0
+            if new > old and old <= k < new:                 # a coin dropping in
+                kk = (k - old) / max(1e-6, new - old)
+                pop = ease_out_back(clamp((u - kk * 0.85) / 0.15))
+                if pop <= 0:
+                    continue
+            r = D * 0.46 * (0.6 + 0.4 * pop)
+            draw_coin(c, self.x0 + (k + 0.5) * D, y, r, a * clamp(pop * 1.5), self.rgb)
+        frac = n_show - full
+        if frac > 0.02:                                       # the cut last coin (paise)
+            cx = self.x0 + (full + 0.5) * D
+            c.save(); c.clipRect(skia.Rect.MakeLTRB(cx - D * 0.5, y - D, cx - D * 0.5 + frac * D, y + D))
+            draw_coin(c, cx, y, D * 0.46, a, self.rgb)
+            c.restore()
+            xe = cx - D * 0.5 + frac * D
+            c.drawLine(xe, y - D * 0.42, xe, y + D * 0.42, paint(COIN_DK, 0.8 * a, stroke=max(1.0, D * 0.05)))
+
+
+class RateRule(Item):
+    """A brass rule along a row of coins: ticks every `step` coins from x0 (major every `major` steps, labelled ₹N).
+    RateRule(x0, y, D, n_max, t_in, step=10, label_size=70, prefix='₹', major=1)"""
+    z = 29
+
+    def __init__(self, x0, y, D, n_max, t_in, step=10, label_size=70, prefix="₹", major=1, t_out=None, z=None, h=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x0, self.y, self.D, self.n_max, self.step, self.ls, self.prefix, self.major = x0, y, D, n_max, step, label_size, prefix, major
+        self.h = h or max(46.0, label_size * 0.62)
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 300, self.y - self.ls * 2, self.x0 + self.n_max * self.D + 300, self.y + self.h + 60)
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        k = 0
+        while k * self.step <= self.n_max + 1e-6:
+            if k % self.major == 0:
+                out.append((f"{self.prefix}{k * self.step}", self.ls, "condb", (self.x0 + k * self.step * self.D, self.y - 24)))
+            k += 1
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0 - 30, self.y, self.x0 + self.n_max * self.D + 30, self.y + self.h)
+        c.drawRect(R.makeOffset(10, 18), paint(SH, 0.25 * a, blur=10))
+        c.drawRect(R, paint(BRASS, a))
+        c.drawRect(R, _vgrad(0, R.top(), 0, R.bottom(), [(255, 240, 200, 0.35), (0, 0, 0, 0.0), (60, 40, 10, 0.25)], None, a))
+        k = 0
+        while k * self.step <= self.n_max + 1e-6:
+            x = self.x0 + k * self.step * self.D
+            major = k % self.major == 0
+            c.drawLine(x, R.top(), x, R.top() + self.h * (0.8 if major else 0.45), paint(ENGRAVE, 0.85 * a, stroke=6 if major else 4))
+            if major:
+                draw_text(c, res, f"{self.prefix}{k * self.step}", x, self.y - 24, self.ls, "condb", FMUTE, a, 0.02, "center")
+            k += 1
+
+
+def draw_slip(c, R, a=1.0, lit=1.0, pin=True):
+    """a cream paper slip on the cotton, a thin peacock double rule down the left, a brass pin at the top (rect R)"""
+    drop(c, R, 0.26 * a, 26, 16)
+    c.drawRect(R, paint(_mix((222, 214, 194), CARD, lit), a))
+    c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 252, 240, 0.12), (60, 50, 30, 0.06)], None, a))
+    for dx in (26, 40):
+        c.drawLine(R.left() + dx, R.top() + 18, R.left() + dx, R.bottom() - 18, paint(_mix(GHOST, ACC_LT, lit), 0.75 * a, stroke=4))
+    if pin:
+        px, py = (R.left() + R.right()) / 2, R.top() + 6
+        c.drawCircle(px + 8, py + 12, 26, paint(SH, 0.3 * a, blur=6))
+        c.drawCircle(px, py, 26, paint(BRASS, a)); c.drawCircle(px - 7, py - 8, 10, paint(BRASS_LT, 0.9 * a))
+
+
+class Slip(Item):
+    """A cream paper slip pinned to the cotton, laid out pale from t_in and lit at lit_t: a title and sub lines (subs
+    hidden until lit unless subs_early). (x, y) = the slip's LEFT-CENTRE.
+    Slip(x, y, w, h, t_in, lit_t, title, subs=(), size=None, sub_size=None, title_font='condb', title_rgb=INK, rot=0)"""
+    z = 40
+
+    def __init__(self, x, y, w, h, t_in, lit_t, title, subs=(), size=None, sub_size=None, title_font="condb",
+                 title_rgb=INK, rot=0.0, t_out=None, z=None, sfx=True, subs_early=False, title_early=True, align="left",
+                 sub_rgb=MUTE, clip=True, title_lit=True, sub_fonts=None, sub_rgbs=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.title_lit = title_lit
+        self.x, self.y, self.w, self.h, self.lit_t, self.title = x, y, w, h, lit_t, title
+        self.subs, self.rot = list(subs), rot
+        self.size = size or h * 0.30
+        self.sub_size = sub_size or max(76, self.size * 0.62)
+        self.title_font, self.title_rgb, self.subs_early, self.title_early = title_font, title_rgb, subs_early, title_early
+        self.align, self.sub_rgb, self.clip = align, sub_rgb, clip
+        self.sub_fonts = list(sub_fonts) if sub_fonts else ["cond"] * len(self.subs)
+        self.sub_rgbs = list(sub_rgbs) if sub_rgbs else [sub_rgb] * len(self.subs)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - self.h * 2, self.w + 600, self.h * 4)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t is not None and self.lit_t > 0.1) else []
+
+    def _layout(self, res):
+        pad = 74.0
+        wmax = self.w - pad - 50
+        s0 = min(self.size, kit.fit(res, self.title, wmax, self.title_font, 0.03)) if self.title else 0
+        ss = [min(self.sub_size, kit.fit(res, s, wmax, f, 0.03)) for s, f in zip(self.subs, self.sub_fonts)]
+        tot = (s0 * 0.70 if self.title else 0) + sum(s * 1.30 for s in ss) - (ss[0] * 0.60 if (ss and not self.title) else 0)
+        y0 = -tot / 2 + (s0 * 0.70 if self.title else ss[0] * 0.70 if ss else 0)
+        ys, yy = [y0], y0
+        for k, s in enumerate(ss):
+            if k == 0 and not self.title:
+                ys.append(yy)
+                continue
+            yy += s * 1.30
+            ys.append(yy)
+        return pad, s0, ss, ys
+
+    def texts_for_check(self, res, t=None):
+        pad, s0, ss, ys = self._layout(res)
+        out = []
+        if self.title:
+            w = kit.text_width(res, self.title, s0, self.title_font, 0.03)
+            cx = self.x + (self.w / 2 if self.align == "center" else pad + w / 2)
+            out.append((self.title, s0, self.title_font, (cx, self.y + ys[0])))
+        for s, sz, yb, f in zip(self.subs, ss, ys[1:], self.sub_fonts):
+            w = kit.text_width(res, s, sz, f, 0.03)
+            cx = self.x + (self.w / 2 if self.align == "center" else pad + w / 2)
+            out.append((s, sz, f, (cx, self.y + yb)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(0, -self.h / 2, self.w, self.h)
+        draw_slip(c, R, a, 0.7 + 0.3 * v, self.clip)
+        pad, s0, ss, ys = self._layout(res)
+        al = "center" if self.align == "center" else "left"
+        tx = self.w / 2 if self.align == "center" else pad
+        ta = a * (1.0 if self.title_early else v)
+        if self.title:
+            vt = 1.0 if self.title_lit else v
+            draw_text(c, res, self.title, tx, ys[0], s0, self.title_font, _mix((160, 150, 132), self.title_rgb, vt), ta, 0.03, al)
+        for s, sz, yb, f, rgb in zip(self.subs, ss, ys[1:], self.sub_fonts, self.sub_rgbs):
+            sv = 1.0 if self.subs_early else v
+            if sv > 0:
+                draw_text(c, res, s, tx, yb, sz, f, rgb, a * sv, 0.03, al)
+        c.restore()
+
+
+class Ink(kit.Txt):
+    """Type printed on the cotton (a faint block-print speckle). Before lit_t it shows as a faint ghost (laid out, not
+    readable) when ghost=True, else hidden. Ink(text, x, y, size, t_in, lit_t=None, rgb=FINK, font='head', ghost=False,
+    **Txt_kwargs). y is the baseline. Use ghost=True only for labels WITHOUT figures."""
+
+    def __init__(self, text, x, y, size, t_in, lit_t=None, rgb=FINK, font="head", ghost=False, worn=True, **k):
+        k.setdefault("track", 0.03)
+        super().__init__(text, x, y, size, t_in, rgb=rgb, font=font, **k)
+        self.lit_t, self.lit_rgb, self.ghost, self.worn = lit_t, rgb, ghost, worn
+
+    def draw(self, c, res, t):
+        if self.lit_t is not None:
+            v = ramp(t, self.lit_t, 0.25)
+            if v <= 0 and not self.ghost:
+                return
+            self.rgb = _mix(GHOST, self.lit_rgb, v) if self.ghost else self.lit_rgb
+            if not self.ghost:
+                a0 = self.alpha
+                self.alpha = a0 * v
+                self._draw_worn(c, res, t)
+                self.alpha = a0
+                return
+        self._draw_worn(c, res, t)
+
+    def _draw_worn(self, c, res, t):
+        if not self.worn or self.size < 90:
+            return super().draw(c, res, t)
+        b = self.bounds(res)
+        c.saveLayer(b, None)
+        super().draw(c, res, t)
+        p = skia.Paint(); p.setBlendMode(skia.BlendMode.kDstOut)
+        _tile(c, print_tex(), b, max(260.0, self.size * 2.4), p, off=(self.x * 0.37, self.y * 0.23))
+        c.restore()
+
+
+class LitTxt(kit.Txt):
+    """kit Txt drawn in dim_rgb from t_in until lit_t, then lit to rgb over 0.3 s."""
+
+    def __init__(self, text, x, y, size, t_in, lit_t, rgb=FINK, dim_rgb=GHOST, **k):
+        super().__init__(text, x, y, size, t_in, rgb=rgb, **k)
+        self.lit_t, self.lit_rgb, self.dim_rgb = lit_t, rgb, dim_rgb
+
+    def draw(self, c, res, t):
+        v = ramp(t, self.lit_t, 0.3)
+        self.rgb = _mix(self.dim_rgb, self.lit_rgb, v)
+        super().draw(c, res, t)
+
+
+class WeekSlips(Item):
+    """n week squares (fractional: the last is cut) on one scale: side s, gap g, cols per row, from the top-left (x0, y0).
+    Ghost slots (dashed) from t_in; lit [(t, k0, k1)] lights squares k0..k1-1 in a quick wave. Each square is a small
+    cream slip with a peacock top stripe (ONE SQUARE = ONE WEEK OF IMPORTS)."""
+    z = 31
+
+    def __init__(self, x0, y0, n, t_in, lit=(), s=96.0, g=16.0, cols=11, t_out=None, z=None, sfx=True, ghost=True, wave=0.6):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.n, self.lit, self.s, self.g, self.cols, self.ghost, self.wave = x0, y0, n, list(lit), s, g, cols, ghost, wave
+
+    def xy(self, k):
+        return self.x0 + (k % self.cols) * (self.s + self.g) + self.s / 2, self.y0 + (k // self.cols) * (self.s + self.g) + self.s / 2
+
+    def span(self):
+        rows = int(math.ceil(self.n / self.cols))
+        return (self.x0, self.y0, self.x0 + min(self.n, self.cols) * (self.s + self.g) - self.g, self.y0 + rows * (self.s + self.g) - self.g)
+
+    def bounds(self, res):
+        l, t_, r, b = self.span()
+        return skia.Rect.MakeLTRB(l - 100, t_ - 100, r + 100, b + 100)
+
+    def cues(self):
+        return [("tick", t, 0.25, {}) for (t, _a, _b) in self.lit if self.sfx and t > 0.1]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        s = self.s
+        for k in range(int(math.ceil(self.n))):
+            x, y = self.xy(k)
+            frac = min(1.0, self.n - k)
+            v = 0.0
+            for (tl, k0, k1) in self.lit:
+                if k0 <= k < k1:
+                    v = max(v, ramp(t, tl + self.wave * (k - k0) / max(1, k1 - k0), 0.18))
+            R = skia.Rect.MakeXYWH(x - s / 2, y - s / 2, s * frac, s)
+            if v < 1 and self.ghost:
+                gp = paint(COTTON_DK, 0.9 * a * (1 - v), stroke=5)
+                gp.setPathEffect(skia.DashPathEffect.Make([16, 10], 0))
+                c.drawRect(skia.Rect.MakeXYWH(x - s / 2, y - s / 2, s * frac, s), gp)
+            if v > 0:
+                c.drawRect(R.makeOffset(6, 10), paint(SH, 0.22 * a * v, blur=6))
+                c.drawRect(R, paint(CARD, a * v))
+                c.drawRect(skia.Rect.MakeXYWH(R.left(), R.top(), R.width(), s * 0.2), paint(ACC_LT, a * v))
+                c.drawRect(R, paint(CARD_SH, 0.8 * a * v, stroke=3))
+
+
+class GoldCrate(Item):
+    """An open pine crate of generic gold bars lying in straw, seen from above. lit_t brightens the gold (a glint);
+    leave_t slides it out along (dx, dy). GoldCrate(x, y, w, h, t_in, lit_t=None, bars=(3, 4))"""
+    z = 33
+
+    def __init__(self, x, y, w, h, t_in, lit_t=None, bars=(3, 4), leave_t=None, leave=(0.0, 0.0), t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t, self.bars, self.leave_t, self.leave = x, y, w, h, lit_t, bars, leave_t, leave
+
+    def bounds(self, res):
+        dx, dy = self.leave
+        return skia.Rect.MakeLTRB(self.x - self.w + min(0, dx), self.y - self.h + min(0, dy), self.x + self.w + max(0, dx), self.y + self.h + max(0, dy))
+
+    def cues(self):
+        return ([("shimmer", self.lit_t, 0.25, {})] if (self.sfx and self.lit_t) else []) + \
+               ([("slide", self.leave_t, 0.4, {})] if (self.sfx and self.leave_t) else [])
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.leave_t, 1.0)) if self.leave_t else 0.0
+        x, y = self.x + self.leave[0] * u, self.y + self.leave[1] * u
+        v = ramp(t, self.lit_t, 0.4) if self.lit_t is not None else 1.0
+        R = skia.Rect.MakeXYWH(x - self.w / 2, y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.40 * a, 50, 26)
+        c.drawRect(R, paint(PINE, a))
+        for i in range(5):
+            c.drawLine(R.left(), R.top() + R.height() * (i + 0.5) / 5, R.right(), R.top() + R.height() * (i + 0.5) / 5, paint(PINE_DK, 0.35 * a, stroke=5))
+        In = R.makeInset(60, 60)
+        c.drawRect(In, paint((176, 146, 92), a))
+        rng = np.random.default_rng(7)
+        for _ in range(90):
+            px, py = rng.uniform(In.left(), In.right()), rng.uniform(In.top(), In.bottom())
+            ang = rng.uniform(0, math.pi)
+            L_ = rng.uniform(40, 120)
+            c.drawLine(px, py, px + math.cos(ang) * L_, py + math.sin(ang) * L_, paint((222, 196, 130), 0.7 * a, stroke=6))
+        nx, ny = self.bars
+        bw, bh = In.width() / nx * 0.78, In.height() / ny * 0.70
+        gold = _mix((150, 128, 90), GOLD_BAR, v)
+        for i in range(nx):
+            for j in range(ny):
+                cx = In.left() + (i + 0.5) * In.width() / nx
+                cy = In.top() + (j + 0.5) * In.height() / ny
+                B = skia.Rect.MakeXYWH(cx - bw / 2, cy - bh / 2, bw, bh)
+                c.drawRect(B.makeOffset(8, 14), paint(SH, 0.35 * a, blur=8))
+                c.drawRect(B, paint(_mix(gold, (120, 90, 30), 0.25), a))
+                c.drawRect(B.makeInset(bw * 0.12, bh * 0.16), paint(_mix(gold, (255, 240, 180), 0.25), a))
+        if self.lit_t is not None:
+            g = ramp(t, self.lit_t, 0.9)
+            if 0 < g < 1:
+                xs = In.left() + In.width() * g
+                p = paint((255, 250, 220), 0.5 * a * math.sin(math.pi * g)); p.setBlendMode(skia.BlendMode.kScreen)
+                c.drawRect(skia.Rect.MakeLTRB(xs - 120, In.top(), xs + 120, In.bottom()), p)
+        c.drawRect(R, paint(PINE_DK, 0.8 * a, stroke=10))
+
+
+class Ledger(Item):
+    """A maroon cloth-bound ledger (bahi) tied with white cotton string, seen from above, a cream tag on the string with a
+    LETTER (an OPEN QUESTION): the letter is peacock once lit (lit_t). open_t (later stages: the question is answered):
+    the string falls away and the cover swings open to the right, showing ruled pages. (x, y) = centre.
+    Ledger(x, y, w, h, t_in, letter, lit_t=None, open_t=None, rot=0)"""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, letter, lit_t=None, open_t=None, rot=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.letter, self.lit_t, self.open_t, self.rot = x, y, w, h, letter, lit_t, open_t, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w * 1.4, self.y - self.h, self.w * 2.8, self.h * 2)
+
+    def cues(self):
+        out = []
+        if self.sfx and self.lit_t and self.lit_t > 0.1:
+            out.append(("pop", self.lit_t, 0.3, {}))
+        if self.sfx and self.open_t:
+            out.append(("snip", self.open_t, 0.4, {})); out.append(("slide", self.open_t + 0.3, 0.35, {}))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        return [(self.letter, self.h * 0.20, "head", (self.x + self.w * 0.28, self.y + self.h * 0.31))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        w, h = self.w, self.h
+        o = ease_in_out(ramp(t, self.open_t, 0.8)) if self.open_t else 0.0
+        st = 1 - ramp(t, self.open_t, 0.3) if self.open_t else 1.0
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+        drop(c, R, 0.38 * a, 40, 22)
+        # pages (seen when open, and at the fore-edge)
+        P = skia.Rect.MakeXYWH(-w / 2 + 14, -h / 2 + 14, w - 28, h - 28)
+        c.drawRect(P, paint(PAPER, a))
+        for i in range(1, 9):
+            yy = P.top() + P.height() * i / 9
+            c.drawLine(P.left() + 60, yy, P.right() - 40, yy, paint((170, 176, 190), 0.5 * a, stroke=4))
+        c.drawLine(P.left() + 120, P.top() + 20, P.left() + 120, P.bottom() - 20, paint((200, 120, 110), 0.5 * a, stroke=4))
+        # the cover (swings open to the right: its width shrinks to 0 then reappears beyond the spine as a back)
+        cw = w * (1 - 2 * o) if o < 0.5 else w * (2 * o - 1)
+        cx0 = -w / 2 if o < 0.5 else w / 2
+        C = skia.Rect.MakeLTRB(min(cx0, cx0 + cw), -h / 2, max(cx0, cx0 + cw), h / 2) if o < 0.5 else skia.Rect.MakeLTRB(cx0, -h / 2, cx0 + cw, h / 2)
+        if C.width() > 2:
+            c.drawRect(C, paint(MAROON if o < 0.5 else MAROON_DK, a))
+            c.drawRect(C, _vgrad(C.left(), C.top(), C.right(), C.bottom(), [(255, 210, 190, 0.16), (0, 0, 0, 0.0), (0, 0, 0, 0.2)], None, a))
+            c.drawRect(C.makeInset(30, 30), paint((150, 70, 60), 0.6 * a, stroke=6))
+        if o < 0.05:
+            c.drawRect(skia.Rect.MakeLTRB(w / 2 - 34, -h / 2 + 16, w / 2 - 6, h / 2 - 16), paint(CARD, 0.95 * a))
+        # the string: a cross tied in a bow, and the tag
+        if st > 0:
+            sp = paint(COTTON_LT, a * st, stroke=12)
+            c.drawLine(-w / 2, 0, w / 2, 0, sp); c.drawLine(0, -h / 2, 0, h / 2, sp)
+            for s_ in (-1, 1):
+                c.drawOval(skia.Rect.MakeXYWH(s_ * 70 - 60, -38, 120, 76), paint(COTTON_LT, a * st, stroke=10))
+            c.drawLine(10, 10, w * 0.22, h * 0.20, paint(COTTON_LT, a * st, stroke=8))
+            T = skia.Rect.MakeXYWH(w * 0.14, h * 0.17, w * 0.28, h * 0.28)
+            c.drawRect(T.makeOffset(8, 12), paint(SH, 0.3 * a * st, blur=8))
+            c.drawRect(T, paint(CARD, a * st)); c.drawRect(T, paint(CARD_SH, a * st, stroke=5))
+            c.drawCircle(T.left() + 30, T.top() + 30, 12, paint(SH, 0.5 * a * st))
+            v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+            draw_text(c, res, self.letter, T.centerX(), T.top() + T.height() * 0.74, h * 0.20, "head",
+                      _mix((170, 160, 140), ACC, v), a * st, 0.0, "center")
+        c.restore()
+
+
+class Weight(Item):
+    """A generic brass weight seen from above: a round body with a knob, an engraved symbol (or blank).
+    Weight(x, y, r, t_in, sym='£', lit_t=None)"""
+    z = 35
+
+    def __init__(self, x, y, r, t_in, sym="", lit_t=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.sym, self.lit_t = x, y, r, sym, lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 2, self.y - self.r * 2, self.r * 4, self.r * 4)
+
+    def texts_for_check(self, res, t=None):
+        return [(self.sym, self.r * 0.9, "fig", (self.x, self.y + self.r * 0.32))] if self.sym else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.12, y + r * 0.2, r, paint(SH, 0.35 * a, blur=r * 0.15))
+        p = skia.Paint(AntiAlias=True)
+        p.setShader(skia.GradientShader.MakeRadial(skia.Point(x - r * 0.4, y - r * 0.45), r * 1.7,
+                                                   [color(BRASS_LT, a), color(BRASS, a), color(BRASS_DK, a)], [0.0, 0.5, 1.0]))
+        c.drawCircle(x, y, r, p)
+        c.drawCircle(x, y, r * 0.86, paint(BRASS_DK, 0.6 * a, stroke=max(2.0, r * 0.05)))
+        if self.sym:
+            v = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 1.0
+            draw_text(c, res, self.sym, x + r * 0.02, y + r * 0.35, r * 0.9, "fig", BRASS_LT, 0.6 * a, 0.0, "center")
+            draw_text(c, res, self.sym, x, y + r * 0.32, r * 0.9, "fig", _mix(ENGRAVE, ACC_DK, 0.0), a * (0.6 + 0.4 * v), 0.0, "center")
+        else:
+            c.drawCircle(x, y, r * 0.30, paint(BRASS_DK, 0.7 * a)); c.drawCircle(x - r * 0.08, y - r * 0.1, r * 0.12, paint(BRASS_LT, 0.8 * a))
+
+
+class Basket(Item):
+    """A woven cane basket (oval, seen from above) holding n blank brass weights (a basket of currencies)."""
+    z = 34
+
+    def __init__(self, x, y, w, h, t_in, n=5, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.n = x, y, w, h, n
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, w, h = self.x, self.y, self.w, self.h
+        O = skia.Rect.MakeXYWH(x - w / 2, y - h / 2, w, h)
+        c.drawOval(O.makeOffset(30, 50), paint(SH, 0.35 * a, blur=30))
+        c.drawOval(O, paint(CANE, a))
+        c.save(); c.clipPath(skia.Path().addOval(O), skia.ClipOp.kIntersect, True)
+        step = 46.0
+        k = 0
+        xx = O.left()
+        while xx < O.right():
+            for j in range(int(h / step) + 2):
+                yy = O.top() + j * step + (step / 2 if k % 2 else 0)
+                c.drawRoundRect(skia.Rect.MakeXYWH(xx + 4, yy + 4, step - 8, step * 0.55), 10, 10, paint((150, 116, 64), 0.45 * a))
+            xx += step; k += 1
+        c.restore()
+        c.drawOval(O, paint((140, 104, 56), a, stroke=26))
+        In = O.makeInset(w * 0.12, h * 0.14)
+        c.drawOval(In, paint((120, 88, 46), 0.55 * a))
+        rng = np.random.default_rng(3)
+        pts = [(x - w * 0.22, y - h * 0.08), (x + w * 0.02, y - h * 0.16), (x + w * 0.24, y - h * 0.04), (x - w * 0.08, y + h * 0.16),
+               (x + w * 0.16, y + h * 0.18), (x - w * 0.28, y + h * 0.14)][:self.n]
+        for i, (px, py) in enumerate(pts):
+            r = min(w, h) * (0.11 + 0.03 * rng.uniform())
+            c.drawCircle(px + r * 0.12, py + r * 0.2, r, paint(SH, 0.35 * a, blur=r * 0.15))
+            c.drawCircle(px, py, r, paint(BRASS, a)); c.drawCircle(px, py, r * 0.84, paint(BRASS_DK, 0.6 * a, stroke=6))
+            c.drawCircle(px, py, r * 0.3, paint(BRASS_DK, 0.7 * a)); c.drawCircle(px - r * 0.3, py - r * 0.35, r * 0.18, paint(BRASS_LT, 0.8 * a))
+
+
+class Thread(Item):
+    """A white cotton thread from a to b with a gentle sag (positive = down). tight_t: it pulls taut and trembles;
+    snap_t: it breaks in the middle and the two ends recoil towards a and b (a "snip", a small shake).
+    Thread(a, b, t_in, sag=120, tight_t=None, snap_t=None, width=10)"""
+    z = 36
+
+    def __init__(self, a, b, t_in, sag=120.0, tight_t=None, snap_t=None, width=10.0, t_out=None, z=None, sfx=True, draw_on=0.5):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.sag, self.tight_t, self.snap_t, self.wd, self.draw_on = a, b, sag, tight_t, snap_t, width, draw_on
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 300, min(y0, y1) - 300, max(x0, x1) + 300, max(y0, y1) + abs(self.sag) + 400)
+
+    def cues(self):
+        return [("snip", self.snap_t, 0.6, {})] if (self.sfx and self.snap_t) else []
+
+    def shakes(self):
+        return [(self.snap_t + 0.02, 4, 0.22)] if self.snap_t else []
+
+    def _pt(self, u, sag, wob):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return x0 + (x1 - x0) * u, y0 + (y1 - y0) * u + sag * 4 * u * (1 - u) + wob * math.sin(u * math.pi)
+
+    def draw(self, c, res, t):
+        al = self.fade(t) * ramp(t, self.t_in, 0.2)
+        if al <= 0:
+            return
+        d = ease_out_cubic(ramp(t, self.t_in, self.draw_on))
+        k = ramp(t, self.tight_t, 0.8) if self.tight_t is not None else 0.0
+        sag = self.sag * (1 - 0.92 * k)
+        wob = 0.0
+        if self.tight_t is not None and t > self.tight_t:
+            wob = 10 * k * math.sin((t - self.tight_t) * 38.0)
+        p = paint(COTTON_LT, al, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        sp = paint(SH, 0.35 * al, stroke=self.wd, blur=4); sp.setStrokeCap(skia.Paint.kRound_Cap)
+        n = 40
+        if self.snap_t is None or t < self.snap_t:
+            pts = [self._pt(i / n, sag, wob) for i in range(int(n * d) + 1)]
+            if len(pts) > 1:
+                for (pp, off) in ((sp, (8, 14)), (p, (0, 0))):
+                    path = skia.Path(); path.moveTo(pts[0][0] + off[0], pts[0][1] + off[1])
+                    for (x, y) in pts[1:]:
+                        path.lineTo(x + off[0], y + off[1])
+                    c.drawPath(path, pp)
+            return
+        r = ease_out_cubic(ramp(t, self.snap_t, 0.5))
+        for (u0, u1, end) in ((0.0, 0.5, 0), (0.5, 1.0, 1)):
+            pts = []
+            for i in range(n // 2 + 1):
+                u = u0 + (u1 - u0) * i / (n // 2)
+                # each half shrinks towards its anchor and droops
+                anchor = 0.0 if end == 0 else 1.0
+                uu = anchor + (u - anchor) * (1 - 0.65 * r)
+                x, y = self._pt(uu, self.sag * (0.3 + 0.9 * r), 0.0)
+                pts.append((x, y + 80 * r * abs(u - anchor) * 2))
+            for (pp, off) in ((sp, (8, 14)), (p, (0, 0))):
+                path = skia.Path(); path.moveTo(pts[0][0] + off[0], pts[0][1] + off[1])
+                for (x, y) in pts[1:]:
+                    path.lineTo(x + off[0], y + off[1])
+                c.drawPath(path, pp)
+
+
+class BrassBar(Item):
+    """A brass bar from x0 (height h) whose length steps at keys [(t, length)] (a short slide between lengths; the
+    label is a separate item, so no number is ever shown in between). Optional dashed outline of `ghost_len`."""
+    z = 30
+
+    def __init__(self, x0, y, h, keys, t_in, slide=0.5, ghost_len=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.h, self.keys, self.slide, self.ghost_len = x0, y, h, sorted(keys), slide, ghost_len
+
+    def bounds(self, res):
+        L_ = max([l for _t, l in self.keys] + [self.ghost_len or 0])
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.y - self.h, self.x0 + L_ + 100, self.y + self.h)
+
+    def cues(self):
+        return [("slide", t, 0.35, {}) for k, (t, _l) in enumerate(self.keys) if self.sfx and k > 0]
+
+    def length(self, t):
+        L_ = self.keys[0][1]
+        for k in range(1, len(self.keys)):
+            tk, lk = self.keys[k]
+            if t >= tk:
+                L_ = self.keys[k - 1][1] + (lk - self.keys[k - 1][1]) * ease_in_out(ramp(t, tk, self.slide))
+        return L_
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0 or t < self.keys[0][0]:
+            return
+        h = self.h
+        if self.ghost_len:
+            gp = paint(COTTON_DK, a, stroke=6); gp.setPathEffect(skia.DashPathEffect.Make([24, 14], 0))
+            c.drawRect(skia.Rect.MakeXYWH(self.x0, self.y - h / 2, self.ghost_len, h), gp)
+        L_ = self.length(t)
+        R = skia.Rect.MakeXYWH(self.x0, self.y - h / 2, L_, h)
+        c.drawRect(R.makeOffset(14, 24), paint(SH, 0.3 * a, blur=12))
+        c.drawRect(R, paint(BRASS, a))
+        c.drawRect(R, _vgrad(0, R.top(), 0, R.bottom(), [(255, 240, 200, 0.4), (0, 0, 0, 0.0), (60, 40, 10, 0.3)], None, a))
+        c.drawRect(R, paint(BRASS_DK, 0.8 * a, stroke=6))
+
+
+class TokenGrid(Item):
+    """Brass tokens ($1 billion each, side s, gap g) in a grid of `cols` from the top-left (x0, y0); n fractional (the last
+    token is cut). lit [(t, k0, k1)] lights tokens k0..k1-1 in a wave; unlit tokens are ghosts (or hidden: ghost=False)."""
+    z = 31
+
+    def __init__(self, x0, y0, n, t_in, lit=(), s=40.0, g=8.0, cols=25, t_out=None, z=None, sfx=True, ghost=True, wave=0.8):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.n, self.lit, self.s, self.g, self.cols, self.ghost, self.wave = x0, y0, n, list(lit), s, g, cols, ghost, wave
+
+    def xy(self, k):
+        return self.x0 + (k % self.cols) * (self.s + self.g) + self.s / 2, self.y0 + (k // self.cols) * (self.s + self.g) + self.s / 2
+
+    def span(self):
+        rows = int(math.ceil(self.n / self.cols))
+        return (self.x0, self.y0, self.x0 + min(self.n, self.cols) * (self.s + self.g) - self.g, self.y0 + rows * (self.s + self.g) - self.g)
+
+    def bounds(self, res):
+        l, t_, r, b = self.span()
+        return skia.Rect.MakeLTRB(l - 100, t_ - 100, r + 100, b + 100)
+
+    def cues(self):
+        return [("ticks", t, 0.3, {}) for (t, _a, _b) in self.lit if self.sfx and t > 0.1]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for k in range(int(math.ceil(self.n))):
+            x, y = self.xy(k)
+            frac = min(1.0, self.n - k)
+            v = 0.0
+            for (tl, k0, k1) in self.lit:
+                if k0 <= k < k1:
+                    v = max(v, ramp(t, tl + self.wave * (k - k0) / max(1, k1 - k0), 0.15))
+            if v <= 0 and not self.ghost:
+                continue
+            if frac < 1:
+                c.save(); c.clipRect(skia.Rect.MakeXYWH(x - self.s / 2, y - self.s, self.s * frac, self.s * 2))
+            draw_token(c, x, y, self.s, a, v)
+            if frac < 1:
+                c.restore()
+
+
+# ===================================================================== tags and typed sheets (from L038, recoloured)
+
+class Tag(Item):
+    """A manila tag on a string (a key tag, a price tag): rows [(text, size, font, rgb)], hung from (hx, hy) by a string
+    to the tag's eyelet; it swings a little after t_in. Rows after the first are hidden until lit_t (if given).
+    Tag(hx, hy, w, h, t_in, rows, lit_t=None, rot=-6, drop_len=160)"""
+    z = 42
+
+    def __init__(self, hx, hy, w, h, t_in, rows, lit_t=None, rot=-6.0, drop_len=160.0, t_out=None, z=None, sfx=True,
+                 rows_lit=None):
+        super().__init__(t_in, t_out, z, sfx)
+        self.hx, self.hy, self.w, self.h, self.rows, self.lit_t, self.rot, self.dl = hx, hy, w, h, list(rows), lit_t, rot, drop_len
+        self.rows_lit = rows_lit or [None] + [lit_t] * (len(self.rows) - 1)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.hx - self.w * 1.2, self.hy - 200, self.w * 2.4, self.h + self.dl + 600)
+
+    def cues(self):
+        return [("pop", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t is not None and self.lit_t > 0.1) else []
+
+    def _ang(self, t):
+        u = t - self.t_in
+        sw = 3.0 * math.exp(-max(0.0, u) * 0.9) * math.sin(max(0.0, u) * 4.2)
+        if self.lit_t is not None and t > self.lit_t:
+            u2 = t - self.lit_t
+            sw += 2.5 * math.exp(-u2 * 1.2) * math.sin(u2 * 5.0)
+        return self.rot + sw
+
+    def _layout(self, res):
+        pad = 50.0
+        ss = [min(sz, kit.fit(res, s, self.w - 2 * pad - 60, f, 0.03)) for (s, sz, f, _r) in self.rows]
+        tot = sum(s * 1.25 for s in ss)
+        y = self.dl + 140 + (self.h - 140 - tot) / 2
+        ys = []
+        for s in ss:
+            y += s * 1.0
+            ys.append(y)
+            y += s * 0.25
+        return ss, ys
+
+    def texts_for_check(self, res, t=None):
+        ss, ys = self._layout(res)
+        out = []
+        th = math.radians(self.rot)
+        for (row, sz, yb) in zip(self.rows, ss, ys):
+            dx, dy = 0.0, yb
+            out.append((row[0], sz, row[2], (self.hx + dx * math.cos(th) - dy * math.sin(th), self.hy + dx * math.sin(th) + dy * math.cos(th))))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.hx, self.hy); c.rotate(self._ang(t))
+        c.drawLine(0, 0, 0, self.dl + 60, paint((90, 74, 50), a, stroke=8))
+        c.drawCircle(0, 0, 22, paint(STEEL_DK, a))
+        P = skia.Path()
+        w, h, top = self.w, self.h, self.dl
+        P.moveTo(-w / 2 + 90, top); P.lineTo(w / 2 - 90, top); P.lineTo(w / 2, top + 110); P.lineTo(w / 2, top + h)
+        P.lineTo(-w / 2, top + h); P.lineTo(-w / 2, top + 110); P.close()
+        sh = skia.Path(P); sh.offset(30 * SH_DX, 40 * SH_DY)
+        c.drawPath(sh, paint(SH, 0.30 * a, blur=16))
+        c.drawPath(P, paint(CARD, a))
+        c.drawPath(P, paint(CARD_SH, a, stroke=6))
+        c.drawCircle(0, top + 80, 30, paint((246, 240, 224), a)); c.drawCircle(0, top + 80, 30, paint(CARD_SH, a, stroke=8))
+        c.drawCircle(0, top + 80, 14, paint(SH, 0.5 * a))
+        ss, ys = self._layout(res)
+        for k, ((s, _sz, f, rgb), sz, yb) in enumerate(zip(self.rows, ss, ys)):
+            lt = self.rows_lit[k] if k < len(self.rows_lit) else None
+            v = 1.0 if lt is None else ramp(t, lt, 0.3)
+            if v > 0:
+                draw_text(c, res, s, 0, yb, sz, f, rgb, a * v, 0.03, "center")
+        c.restore()
+
+
+
+
+class RecSheet(Item):
+    """A typed RECREATION sheet (Martel) quoting only real words: a header, the lines, a footer; hi = [(line index,
+    t)] lays a pale firebrick marker band under a line at t. (x, y) = centre. RecSheet(x, y, w, h, t_in, lines, header='',
+    footer=RECREATION, size=72, hi=())"""
+    z = 39
+
+    def __init__(self, x, y, w, h, t_in, lines, header="", footer="RECREATION", size=72, hi=(), rot=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lines, self.header, self.footer = x, y, w, h, list(lines), header, footer
+        self.size, self.hi, self.rot = size, list(hi), rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("pencil", t, 0.3, {}) for (_i, t) in self.hi if self.sfx and t > 0.1]
+
+    def _rows(self):
+        top = self.y - self.h / 2
+        y = top + 150 + (self.size * 1.4 if self.header else 0)
+        out = []
+        for s in self.lines:
+            y += self.size * 1.45
+            out.append((s, y))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        top = self.y - self.h / 2
+        if self.header:
+            out.append((self.header, 76, "serifb", (self.x, top + 170)))
+        for s, y in self._rows():
+            out.append((s, self.size, "serif", (self.x, y)))
+        if self.footer:
+            out.append((self.footer, 76, "condb", (self.x, self.y + self.h / 2 - 70)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.30 * a, 36, 20)
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.1), (80, 70, 50, 0.06)], None, a))
+        top = R.top()
+        if self.header:
+            draw_text(c, res, self.header, self.x, top + 170, 76, "serifb", INK, a, 0.02, "center")
+        for k, (s, y) in enumerate(self._rows()):
+            for (hi_i, hi_t) in self.hi:
+                if hi_i == k:
+                    u = ease_out_cubic(ramp(t, hi_t, 0.5))
+                    if u > 0:
+                        w = kit.text_width(res, s, self.size, "serif", 0.0)
+                        c.drawRect(skia.Rect.MakeLTRB(self.x - w / 2 - 20, y - self.size * 0.85, self.x - w / 2 - 20 + (w + 40) * u, y + self.size * 0.25),
+                                   paint(HILITE, 0.9 * a))
+            draw_text(c, res, s, self.x, y, self.size, "serif", INK, a, 0.0, "center")
+        if self.footer:
+            draw_text(c, res, self.footer, self.x, R.bottom() - 70, 76, "condb", ACC_DK, a, 0.08, "center")
+        c.restore()
+
+
+
+
+# ===================================================================== generic marks (from L038 / L037, recoloured)
+
+# ===================================================================== generic marks (from L037, recoloured)
+
+class Rule(Item):
+    """A straight line that draws on from a to b. Rule((x0, y0), (x1, y1), t_in, dur=0.5, width=12, rgb=FINK, dash=None)"""
+    z = 60
+
+    def __init__(self, a, b, t_in, dur=0.5, width=12, rgb=None, dash=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.a, self.b, self.dur, self.wd, self.dash = a, b, dur, width, dash
+        self.rgb = rgb if rgb is not None else FINK
+
+    def bounds(self, res):
+        (x0, y0), (x1, y1) = self.a, self.b
+        return skia.Rect.MakeLTRB(min(x0, x1) - 200, min(y0, y1) - 200, max(x0, x1) + 200, max(y0, y1) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        p = paint(self.rgb, a, stroke=self.wd)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawLine(x0, y0, x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, p)
+
+
+class Arrow(Rule):
+    """A Rule with an arrowhead at b.  Arrow((x0, y0), (x1, y1), t_in, dur=0.5, width=14, head=70)"""
+
+    def __init__(self, a, b, t_in, dur=0.5, width=14, head=70, **k):
+        super().__init__(a, b, t_in, dur, width, **k)
+        self.head = head
+
+    def draw(self, c, res, t):
+        super().draw(c, res, t)
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0.05 or a <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        ex, ey = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+        th = math.atan2(y1 - y0, x1 - x0); h = self.head * clamp(u * 3)
+        p = skia.Path()
+        p.moveTo(ex + math.cos(th) * h * 0.5, ey + math.sin(th) * h * 0.5)
+        p.lineTo(ex + math.cos(th + 2.5) * h, ey + math.sin(th + 2.5) * h)
+        p.lineTo(ex + math.cos(th - 2.5) * h, ey + math.sin(th - 2.5) * h)
+        p.close()
+        c.drawPath(p, paint(self.rgb, a))
+
+
+class Bracket(Item):
+    """A bracket drawn on: a line from x0 to x1 at y with end ticks `tick` long (positive = down)."""
+    z = 55
+
+    def __init__(self, x0, x1, y, t_in, tick=60, dur=0.45, width=12, rgb=ACC, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.x1, self.y, self.tick, self.dur, self.wd, self.rgb = x0, x1, y, tick, dur, width, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(min(self.x0, self.x1) - 200, self.y - abs(self.tick) - 200, max(self.x0, self.x1) + 200,
+                                  self.y + abs(self.tick) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+        xe = self.x0 + (self.x1 - self.x0) * u
+        c.drawLine(self.x0, self.y + self.tick, self.x0, self.y, p)
+        c.drawLine(self.x0, self.y, xe, self.y, p)
+        if u > 0.98:
+            c.drawLine(self.x1, self.y, self.x1, self.y + self.tick, p)
+
+
+class Ring(Item):
+    """A painted ring (stroke) drawn on clockwise from 12 o'clock. Ring(x, y, r, t_in, width=12, rgb=ACC)"""
+    z = 45
+
+    def __init__(self, x, y, r, t_in, width=12, rgb=ACC, dur=0.35, dash=None, ry=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.wd, self.rgb, self.dur, self.dash = x, y, r, width, rgb, dur, dash
+        self.ry = ry or r
+
+    def bounds(self, res):
+        R = max(self.r, self.ry) + self.wd + 100
+        return skia.Rect.MakeLTRB(self.x - R, self.y - R, self.x + R, self.y + R)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        R = skia.Rect.MakeLTRB(self.x - self.r, self.y - self.ry, self.x + self.r, self.y + self.ry)
+        path = skia.Path(); path.addArc(R, -90, 359.9 * u)
+        c.drawPath(path, p)
+
+
+class Ping(Item):
+    """A firebrick pulse from a point (something lands): two expanding rings. Ping(x, y, t_in, r=260, rings=2)"""
+    z = 48
+
+    def __init__(self, x, y, t_in, r=260, rings=2, t_out=None, z=None, sfx=True, rgb=ACC):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.rings, self.rgb = x, y, r, rings, rgb
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_in + 1.4
+
+    def bounds(self, res):
+        R = self.r * 3
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.45, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        for k in range(self.rings):
+            u = ramp(t, self.t_in + 0.16 * k, 0.9)
+            if 0 < u < 1:
+                rr = self.r * (0.4 + 2.0 * ease_out_cubic(u))
+                c.drawCircle(self.x, self.y, rr, paint(self.rgb, 0.7 * (1 - u), stroke=max(6.0, self.r * 0.06)))
+
+
+def wrap_words(res, text, size, width, font="mono", track=0.0):
+    """Split text into lines no wider than width (greedy, at spaces). ' '.join(lines) == text."""
+    words, lines, cur = text.split(" "), [], ""
+    for w_ in words:
+        nxt = (cur + " " + w_) if cur else w_
+        if cur and kit.text_width(res, nxt, size, font, track) > width:
+            lines.append(cur); cur = w_
+        else:
+            cur = nxt
+    if cur:
+        lines.append(cur)
+    assert " ".join(lines) == text
+    return lines
+
+
+class BoardBand(Item):
+    """The caption mask: the plain board over everything below `top` (a fraction of the frame height), soft edge."""
+    z = 95
+
+    def __init__(self, film, board, top=0.80, soft=0.03, t_in=-1.0, t_out=None):
+        super().__init__(t_in, t_out, None, False)
+        self.board, self.top, self.soft = board, top, soft
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        size = c.getBaseLayerSize()
+        W, H = size.width(), size.height()
+        y0, y1 = H * (self.top - self.soft), H * self.top
+        m = c.getTotalMatrix()
+        c.save(); c.resetMatrix()
+        band = skia.Rect.MakeLTRB(0, y0, W, H)
+        lp = skia.Paint(); lp.setAlphaf(a)
+        c.saveLayer(band, lp)
+        c.setMatrix(m)
+        inv = skia.Matrix()
+        if m.invert(inv):
+            pts = [inv.mapXY(x_, y_) for x_, y_ in ((0, y0), (W, y0), (0, H), (W, H))]
+            xs_, ys_ = [p_.x() for p_ in pts], [p_.y() for p_ in pts]
+            r_ = skia.Rect.MakeLTRB(min(xs_) - 40, min(ys_) - 40, max(xs_) + 40, max(ys_) + 40)
+        else:
+            r_ = res.view
+        self.board.base(c, res, r_, t)
+        c.resetMatrix()
+        g = skia.GradientShader.MakeLinear([skia.Point(0, y0), skia.Point(0, y1)], [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, 255)])
+        mp = skia.Paint(); mp.setShader(g); mp.setBlendMode(skia.BlendMode.kDstIn)
+        c.drawRect(band, mp)
+        c.restore(); c.restore()
+
+
+class Veil(Item):
+    """Lets an old station sink back into the floor: the plain board drawn over a world rect at `strength`."""
+    z = 90
+
+    def __init__(self, board, x0, y0, x1, y1, t_in, t_out=None, strength=0.8, dur=0.5, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.board, self.strength, self.dur = board, strength, dur
+        self.rect = skia.Rect.MakeLTRB(min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+
+    def bounds(self, res):
+        return self.rect
+
+    def draw(self, c, res, t):
+        a = ease_in_out(ramp(t, self.t_in, self.dur)) * self.fade(t) * self.strength
+        v = res.view
+        r = skia.Rect.MakeLTRB(max(self.rect.left(), v.left()), max(self.rect.top(), v.top()),
+                               min(self.rect.right(), v.right()), min(self.rect.bottom(), v.bottom()))
+        if a <= 0 or r.width() <= 0 or r.height() <= 0:
+            return
+        c.saveLayerAlpha(r, int(255 * clamp(a)))
+        c.clipRect(r)
+        self.board.base(c, res, r, t, shadow=False)
+        c.restore()
+
+
+class Flash(Item):
+    """A plate is struck: a soft flash over it, a firebrick frame that grows and fades, a small shake (sound "stamp")."""
+    z = 74
+
+    def __init__(self, x, y, w, h, t_in, t_out=None, sfx=True, shake=True, flash=0.20):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.w, self.h, self.shake, self.flash = x, y, w, h, shake, flash
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_in + 0.8
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.55, {})] if self.sfx else []
+
+    def shakes(self):
+        return [(self.t_in + 0.03, 4, 0.2)] if self.shake else []
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.6)
+        if u <= 0 or u >= 1:
+            return
+        fl = (1 - u) ** 2
+        r = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        p = paint((255, 250, 240), self.flash * fl); p.setBlendMode(skia.BlendMode.kScreen)
+        c.drawRect(r, p)
+        s = 1 + 0.12 * ease_out_cubic(u)
+        rr = skia.Rect.MakeXYWH(self.x - self.w * s / 2, self.y - self.h * s / 2, self.w * s, self.h * s)
+        c.drawRect(rr, paint(ACC, 0.7 * fl, stroke=22))
+
+
+class PayoffPlate(Item):
+    """The chapter's payoff ENGRAVED into its U plaque at t_in (left -> right, line by line): a kicker, the line, and
+    the accent line in peacock enamel. PayoffPlate(x, y, t_in, kicker, line, accent)"""
+    z = 64
+
+    def __init__(self, x, y, t_in, kicker="", line="", accent="", t_out=None, sfx=True, dur=0.55):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.kicker, self.line, self.accent, self.dur = x, y - 80, kicker, line, accent, dur
+        self.w = PLATE_W - 500
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - PLATE_W, self.y - PLATE_H, PLATE_W * 2, PLATE_H * 2)
+
+    def cues(self):
+        return [("stamp", self.t_in, 0.5, {})] if self.sfx else []
+
+    def _sizes(self, res):
+        return (min(110, kit.fit(res, self.kicker or " ", self.w, "condb", 0.10)), min(180, kit.fit(res, self.line, self.w, "head", 0.03)),
+                min(230, kit.fit(res, self.accent or " ", self.w, "fig", 0.02)))
+
+    def texts_for_check(self, res, t=None):
+        s0, s1, s2 = self._sizes(res)
+        return [(self.kicker, s0, "condb", (self.x, self.y - 360)), (self.line, s1, "head", (self.x, self.y + 30)),
+                (self.accent, s2, "fig", (self.x, self.y + 400))]
+
+    def draw(self, c, res, t):
+        f = self.fade(t)
+        if f <= 0 or t < self.t_in:
+            return
+        s0, s1, s2 = self._sizes(res)
+        rows = [(self.kicker, s0, "condb", ENGRAVE, self.y - 360, 0.10, 0.0),
+                (self.line, s1, "head", ENGRAVE, self.y + 30, 0.03, 0.12),
+                (self.accent, s2, "fig", ACC_DK, self.y + 400, 0.02, 0.30)]
+        for (txt, sz, font, rgb, yb, tr, dly) in rows:
+            u = ease_in_out(ramp(t, self.t_in + dly, self.dur))
+            if u <= 0 or not txt:
+                continue
+            w = kit.text_width(res, txt, sz, font, tr)
+            x0 = self.x - w / 2
+            c.save(); c.clipRect(skia.Rect.MakeLTRB(x0 - 40, yb - sz * 1.2, x0 - 40 + (w + 80) * u, yb + sz * 0.4))
+            engrave(c, res, txt, self.x, yb, sz, font, f, tr, "center", rgb=rgb)
+            c.restore()
+
+
+class NumeralLit(Item):
+    """A J panel's numeral is re-painted ACCBRICK as its chapter starts (a small flash, a ring). (x, y) = the plate's centre."""
+    z = 64
+
+    def __init__(self, x, y, t_in, numeral, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.numeral = x, y, numeral
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - PLATE_W, self.y - PLATE_H, PLATE_W * 2, PLATE_H * 2)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.45, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.15)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - PLATE_W / 2, self.y - PLATE_H / 2 - 80, PLATE_W, PLATE_H)
+        draw_text(c, res, self.numeral, R.left() + 230, self.y + 300, 700, "fig", ACC, a, 0.0, "left")
+        fl = (1 - ramp(t, self.t_in, 0.5)) ** 2
+        if fl > 0:
+            c.drawRect(R.makeOutset(60 + 160 * (1 - fl), 60 + 160 * (1 - fl)), paint(ACC, 0.55 * fl, stroke=22))
+
+
+def type_fade(it, t_fade, dur=0.5):
+    """(for the finale) make the type an item draws itself fade from t_fade (the drawing stays)"""
+    it.type_out = t_fade
+    d0 = it.draw
+
+    def draw(c, res, t, _d0=d0):
+        k = 1 - ramp(t, t_fade, dur)
+        old = _TYPE_A[0]
+        _TYPE_A[0] = old * k
+        try:
+            _d0(c, res, t)
+        finally:
+            _TYPE_A[0] = old
+    it.draw = draw
+    return it
+
+
+class Disclaimer(Item):
+    """The honesty line fixed in the FRAME (not the world): one line at the top right, 3.3-5.3 % from the top, 20 px caps
+    at 1080p, dark ink on a pale strip. World content stays below 7 % from the top, so they never meet. Not in the checks.
+    Stage 1 does not use it (chapter I has no market figures); stage 4 decides for VI and the finale."""
+    z = 97
+
+    def __init__(self, text, t_in, t_out=None, size_frac=0.0300, base_frac=0.052, right_frac=0.965):
+        super().__init__(t_in, t_out, None, False)
+        self.text, self.sf, self.bf, self.rf = text, size_frac, base_frac, right_frac
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.6)
+        if a <= 0:
+            return
+        size = c.getBaseLayerSize()
+        W, H = size.width(), size.height()
+        c.save(); c.resetMatrix()
+        fs = H * self.sf
+        y = H * self.bf
+        w = kit.text_width(res, self.text, fs, "condb", 0.05)
+        c.drawRect(skia.Rect.MakeLTRB(W * self.rf - w - fs * 0.5, y - fs * 0.95, W * self.rf + fs * 0.5, y + fs * 0.35), paint(CARD, 0.85 * a))
+        draw_text(c, res, self.text, W * self.rf, y, fs, "condb", INK, 0.9 * a, 0.05, "right")
+        c.restore()
+
+
+# ===================================================================== stage 2 (chapters II-III): new items
+# SeatCar, DashCar, EngineCrate, Chassis, DateStrip, Stanchions, CalendarRow, PourYard (+ its flight), Barrier,
+# QueueCars, Crate, RubberStamp, QuoteCard. All world px, t_in / t_out, bounds(); texts_for_check where they carry type.

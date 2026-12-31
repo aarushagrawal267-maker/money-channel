@@ -1,0 +1,881 @@
+{
+  "total_duration": 461.691,
+  "lead_in": 0.4,
+  "tail_out": 7.99,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_the_fixed_years",
+      "caption": "In 1947, one US dollar cost about \u20b93.32.",
+      "vo": "In nineteen forty-seven, one US dollar cost about three rupees thirty-two pie-say.",
+      "start": 0.4,
+      "end": 4.814,
+      "duration": 4.414
+    },
+    {
+      "id": 2,
+      "scene": "T01_the_fixed_years",
+      "caption": "On 23 December 2026, the official benchmark rate was \u20b992.91.",
+      "vo": "On the twenty-third of December, twenty twenty-six, the official benchmark rate was ninety-two point nine one rupees.",
+      "start": 5.264,
+      "end": 10.691,
+      "duration": 5.427
+    },
+    {
+      "id": 3,
+      "scene": "T01_the_fixed_years",
+      "caption": "Twenty-eight times as many rupees, for the same one dollar.",
+      "vo": "Twenty-eight times as many rupees, for the same one dollar.",
+      "start": 11.091,
+      "end": 13.895,
+      "duration": 2.804
+    },
+    {
+      "id": 4,
+      "scene": "T01_the_fixed_years",
+      "caption": "So why does the rupee keep falling?",
+      "vo": "So why does the rupee keep falling?",
+      "start": 14.445,
+      "end": 16.296,
+      "duration": 1.851
+    },
+    {
+      "id": 5,
+      "scene": "T01_the_fixed_years",
+      "caption": "First, how to read it: the rate is the price of one dollar, in rupees.",
+      "vo": "First, how to read it: the rate is the price of one dollar, in rupees.",
+      "start": 16.996,
+      "end": 21.049,
+      "duration": 4.053
+    },
+    {
+      "id": 6,
+      "scene": "T01_the_fixed_years",
+      "caption": "So a higher number means a weaker rupee.",
+      "vo": "So a higher number means a weaker rupee.",
+      "start": 21.399,
+      "end": 23.487,
+      "duration": 2.088
+    },
+    {
+      "id": 7,
+      "scene": "T01_the_fixed_years",
+      "caption": "Now the strange part. In July 1991, a dollar cost about twenty-six rupees.",
+      "vo": "Now the strange part. In July nineteen ninety-one, a dollar cost about twenty-six rupees.",
+      "start": 24.087,
+      "end": 28.966,
+      "duration": 4.879
+    },
+    {
+      "id": 8,
+      "scene": "T01_the_fixed_years",
+      "caption": "India's reserves could pay for about two weeks of imports, and its gold was being shipped abroad.",
+      "vo": "India's reserves could pay for about two weeks of imports, and its gold was being shipped abroad.",
+      "start": 29.316,
+      "end": 33.106,
+      "duration": 3.789
+    },
+    {
+      "id": 9,
+      "scene": "T01_the_fixed_years",
+      "caption": "In late 2026, at about ninety-three rupees, the RBI said its reserves covered around ten months of imports.",
+      "vo": "In late twenty twenty-six, at about ninety-three rupees, the RBI said its reserves covered around ten months of imports.",
+      "start": 33.656,
+      "end": 39.319,
+      "duration": 5.663
+    },
+    {
+      "id": 10,
+      "scene": "T01_the_fixed_years",
+      "caption": "A weaker rupee, and a far stronger position. How can both be true?",
+      "vo": "A weaker rupee, and a far stronger position. How can both be true?",
+      "start": 39.819,
+      "end": 43.486,
+      "duration": 3.667
+    },
+    {
+      "id": 11,
+      "scene": "T01_the_fixed_years",
+      "caption": "Why does it keep falling, decade after decade?",
+      "vo": "Why does it keep falling, decade after decade?",
+      "start": 44.086,
+      "end": 46.42,
+      "duration": 2.334
+    },
+    {
+      "id": 12,
+      "scene": "T01_the_fixed_years",
+      "caption": "Does the RBI try to stop it?",
+      "vo": "Does the RBI try to stop it?",
+      "start": 46.82,
+      "end": 48.363,
+      "duration": 1.542
+    },
+    {
+      "id": 13,
+      "scene": "T01_the_fixed_years",
+      "caption": "And is a weaker rupee actually bad?",
+      "vo": "And is a weaker rupee actually bad?",
+      "start": 48.763,
+      "end": 50.752,
+      "duration": 1.99
+    },
+    {
+      "id": 14,
+      "scene": "T01_the_fixed_years",
+      "caption": "It starts with a rate that was not free to move at all.",
+      "vo": "It starts with a rate that was not free to move at all.",
+      "start": 51.502,
+      "end": 53.985,
+      "duration": 2.483
+    },
+    {
+      "id": 15,
+      "scene": "T01_the_fixed_years",
+      "caption": "After 1947, the rupee was tied to the pound sterling, not set by a market.",
+      "vo": "After nineteen forty-seven, the rupee was tied to the pound sterling, not set by a market.",
+      "start": 54.585,
+      "end": 58.717,
+      "duration": 4.132
+    },
+    {
+      "id": 16,
+      "scene": "T01_the_fixed_years",
+      "caption": "In September 1949, other sterling-area countries devalued, and India followed, by 30.5%.",
+      "vo": "In September nineteen forty-nine, other sterling-area countries devalued, and India followed, by thirty point five percent.",
+      "start": 59.117,
+      "end": 64.511,
+      "duration": 5.394
+    },
+    {
+      "id": 17,
+      "scene": "T01_the_fixed_years",
+      "caption": "From then on, a dollar cost close to \u20b94.76, and it barely moved for almost seventeen years.",
+      "vo": "From then on, a dollar cost close to four rupees seventy-six pie-say, and it barely moved for almost seventeen years.",
+      "start": 64.911,
+      "end": 71.205,
+      "duration": 6.294
+    },
+    {
+      "id": 18,
+      "scene": "T01_the_fixed_years",
+      "caption": "Then, on 6 June 1966, a dollar cost \u20b97.50, overnight.",
+      "vo": "Then, on the sixth of June, nineteen sixty-six, a dollar cost seven rupees fifty pie-say, overnight.",
+      "start": 71.705,
+      "end": 77.431,
+      "duration": 5.726
+    },
+    {
+      "id": 19,
+      "scene": "T01_the_fixed_years",
+      "caption": "That is 57.5% more rupees for one dollar.",
+      "vo": "That is fifty-seven point five percent more rupees for one dollar.",
+      "start": 77.831,
+      "end": 80.654,
+      "duration": 2.824
+    },
+    {
+      "id": 20,
+      "scene": "T01_the_fixed_years",
+      "caption": "The RBI counts it the other way: a devaluation of 36.5%.",
+      "vo": "The RBI counts it the other way: a devaluation of thirty-six point five percent.",
+      "start": 81.004,
+      "end": 85.0,
+      "duration": 3.996
+    },
+    {
+      "id": 21,
+      "scene": "T01_the_fixed_years",
+      "caption": "From 1975, the RBI set the rate against a basket of currencies, inside a narrow band.",
+      "vo": "From nineteen seventy-five, the RBI set the rate against a basket of currencies, inside a narrow band.",
+      "start": 85.5,
+      "end": 91.071,
+      "duration": 5.571
+    },
+    {
+      "id": 22,
+      "scene": "T01_the_fixed_years",
+      "caption": "By 1990, a dollar cost about \u20b917.50.",
+      "vo": "By nineteen ninety, a dollar cost about seventeen rupees fifty pie-say.",
+      "start": 91.471,
+      "end": 95.33,
+      "duration": 3.859
+    },
+    {
+      "id": 23,
+      "scene": "T01_the_fixed_years",
+      "caption": "But a rate set by officials does not adjust to prices by itself. The pressure builds.",
+      "vo": "But a rate set by officials does not adjust to prices by itself. The pressure builds.",
+      "start": 95.78,
+      "end": 99.822,
+      "duration": 4.042
+    },
+    {
+      "id": 24,
+      "scene": "T01_the_fixed_years",
+      "caption": "In 1991, it broke.",
+      "vo": "In nineteen ninety-one, it broke.",
+      "start": 100.322,
+      "end": 101.917,
+      "duration": 1.594
+    },
+    {
+      "id": 25,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "In 1990, the Gulf War sent oil prices sharply higher.",
+      "vo": "In nineteen ninety, the Gulf War sent oil prices sharply higher.",
+      "start": 104.717,
+      "end": 108.235,
+      "duration": 3.518
+    },
+    {
+      "id": 26,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "Foreign currency, $3.1 billion that August, began to drain.",
+      "vo": "Foreign currency, three point one billion dollars that August, began to drain.",
+      "start": 108.635,
+      "end": 111.959,
+      "duration": 3.324
+    },
+    {
+      "id": 27,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "In May 1991, the government leased twenty tonnes of gold to the State Bank of India, to sell abroad.",
+      "vo": "In May nineteen ninety-one, the government leased twenty tonnes of gold to the State Bank of India, to sell abroad.",
+      "start": 112.409,
+      "end": 117.66,
+      "duration": 5.252
+    },
+    {
+      "id": 28,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "By June, the Economic Survey later said, a default had become a serious possibility.",
+      "vo": "By June, the Economic Survey later said, a default had become a serious possibility.",
+      "start": 118.11,
+      "end": 123.186,
+      "duration": 5.076
+    },
+    {
+      "id": 29,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "On 1 and 3 July, the rupee was cut by about eighteen percent.",
+      "vo": "On the first and third of July, the rupee was cut by about eighteen percent.",
+      "start": 123.686,
+      "end": 127.177,
+      "duration": 3.491
+    },
+    {
+      "id": 30,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "The reason, said the RBI: the inflation gap with trading partners.",
+      "vo": "The reason, said the RBI: the inflation gap with trading partners.",
+      "start": 127.577,
+      "end": 130.896,
+      "duration": 3.319
+    },
+    {
+      "id": 31,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "On 12 July, foreign currency was down to $975 million.",
+      "vo": "On the twelfth of July, foreign currency was down to nine hundred and seventy-five million dollars.",
+      "start": 131.396,
+      "end": 135.963,
+      "duration": 4.567
+    },
+    {
+      "id": 32,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "That month, the RBI shipped forty-seven tonnes of gold to the Bank of England.",
+      "vo": "That month, the RBI shipped forty-seven tonnes of gold to the Bank of England.",
+      "start": 136.363,
+      "end": 140.373,
+      "duration": 4.01
+    },
+    {
+      "id": 33,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "On 24 July, the government told Parliament the reserves would pay for imports for a mere fortnight.",
+      "vo": "On the twenty-fourth of July, the government told Parliament the reserves would pay for imports for a mere fortnight.",
+      "start": 140.773,
+      "end": 145.526,
+      "duration": 4.754
+    },
+    {
+      "id": 34,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "The gold raised about $600 million, and the pledged gold came back within the year.",
+      "vo": "The gold raised about six hundred million dollars, and the pledged gold came back within the year.",
+      "start": 146.026,
+      "end": 150.295,
+      "duration": 4.269
+    },
+    {
+      "id": 35,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "In March 1992, 60% of foreign exchange earnings moved to market rates.",
+      "vo": "In March nineteen ninety-two, sixty percent of foreign exchange earnings moved to market rates.",
+      "start": 150.795,
+      "end": 154.987,
+      "duration": 4.192
+    },
+    {
+      "id": 36,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "On 1 March 1993, the two rates became one, set by the market.",
+      "vo": "On the first of March, nineteen ninety-three, the two rates became one, set by the market.",
+      "start": 155.387,
+      "end": 159.447,
+      "duration": 4.06
+    },
+    {
+      "id": 37,
+      "scene": "T02_two_weeks_of_dollars",
+      "caption": "So once the market decides, why does the line keep climbing?",
+      "vo": "So once the market decides, why does the line keep climbing?",
+      "start": 159.947,
+      "end": 162.916,
+      "duration": 2.97
+    },
+    {
+      "id": 38,
+      "scene": "T03_the_three_forces",
+      "caption": "Three forces move it. First, prices.",
+      "vo": "Three forces move it. First, prices.",
+      "start": 165.716,
+      "end": 168.227,
+      "duration": 2.511
+    },
+    {
+      "id": 39,
+      "scene": "T03_the_three_forces",
+      "caption": "Since 1993, prices in India have risen about seven and a half times; in the US, about two point two times.",
+      "vo": "Since nineteen ninety-three, prices in India have risen about seven and a half times; in the US, about two point two times.",
+      "start": 168.577,
+      "end": 174.836,
+      "duration": 6.259
+    },
+    {
+      "id": 40,
+      "scene": "T03_the_three_forces",
+      "caption": "That is a gap of about 3.9% a year.",
+      "vo": "That is a gap of about three point nine percent a year.",
+      "start": 175.236,
+      "end": 177.902,
+      "duration": 2.666
+    },
+    {
+      "id": 41,
+      "scene": "T03_the_three_forces",
+      "caption": "And a dollar cost about 3.3% more rupees each year: close, not exact.",
+      "vo": "And a dollar cost about three point three percent more rupees each year: close, not exact.",
+      "start": 178.252,
+      "end": 182.41,
+      "duration": 4.158
+    },
+    {
+      "id": 42,
+      "scene": "T03_the_three_forces",
+      "caption": "When prices here rise faster, each rupee buys less, and the rate follows.",
+      "vo": "When prices here rise faster, each rupee buys less, and the rate follows.",
+      "start": 182.86,
+      "end": 186.184,
+      "duration": 3.324
+    },
+    {
+      "id": 43,
+      "scene": "T03_the_three_forces",
+      "caption": "Second, money flows: when US rates rise or fear spreads, foreign money can leave.",
+      "vo": "Second, money flows: when US rates rise or fear spreads, foreign money can leave.",
+      "start": 186.734,
+      "end": 191.502,
+      "duration": 4.768
+    },
+    {
+      "id": 44,
+      "scene": "T03_the_three_forces",
+      "caption": "On 22 May 2013, the US Federal Reserve hinted at tapering. Money rushed out.",
+      "vo": "On the twenty-second of May, twenty thirteen, the US Federal Reserve hinted at tapering. Money rushed out.",
+      "start": 191.902,
+      "end": 197.081,
+      "duration": 5.179
+    },
+    {
+      "id": 45,
+      "scene": "T03_the_three_forces",
+      "caption": "In ninety-eight days, a dollar went from \u20b955.52 to \u20b968.36.",
+      "vo": "In ninety-eight days, a dollar went from fifty-five rupees fifty-two to sixty-eight rupees thirty-six.",
+      "start": 197.481,
+      "end": 202.75,
+      "duration": 5.27
+    },
+    {
+      "id": 46,
+      "scene": "T03_the_three_forces",
+      "caption": "Third, the current account: dollars earned and spent abroad.",
+      "vo": "Third, the current account: dollars earned and spent abroad.",
+      "start": 203.3,
+      "end": 206.225,
+      "duration": 2.924
+    },
+    {
+      "id": 47,
+      "scene": "T03_the_three_forces",
+      "caption": "In FY2025-26, India paid about $174 billion for petroleum, and $72 billion for gold.",
+      "vo": "In the year to March twenty twenty-six, India paid about a hundred and seventy-four billion dollars for petroleum, and seventy-two billion for gold.",
+      "start": 206.575,
+      "end": 213.778,
+      "duration": 7.203
+    },
+    {
+      "id": 48,
+      "scene": "T03_the_three_forces",
+      "caption": "But it earned $421 billion from services, over half of it from software.",
+      "vo": "But it earned four hundred and twenty-one billion dollars from services, over half of it from software.",
+      "start": 214.128,
+      "end": 218.216,
+      "duration": 4.088
+    },
+    {
+      "id": 49,
+      "scene": "T03_the_three_forces",
+      "caption": "And Indians abroad sent home about $151 billion a year, more than any other country.",
+      "vo": "And Indians abroad sent home about a hundred and fifty-one billion dollars a year, more than any other country.",
+      "start": 218.566,
+      "end": 223.701,
+      "duration": 5.135
+    },
+    {
+      "id": 50,
+      "scene": "T03_the_three_forces",
+      "caption": "Counting everything, the deficit was just $25.2 billion: 0.6% of GDP.",
+      "vo": "Counting everything, the deficit was just twenty-five point two billion dollars: zero point six percent of GDP.",
+      "start": 224.101,
+      "end": 229.829,
+      "duration": 5.728
+    },
+    {
+      "id": 51,
+      "scene": "T03_the_three_forces",
+      "caption": "So prices set the long climb. Oil and money flows set the swings.",
+      "vo": "So prices set the long climb. Oil and money flows set the swings.",
+      "start": 230.329,
+      "end": 233.938,
+      "duration": 3.609
+    },
+    {
+      "id": 52,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "Then came 2026. Energy prices rose sharply with the conflict in West Asia, as the RBI put it.",
+      "vo": "Then came twenty twenty-six. Energy prices rose sharply with the conflict in West Asia, as the RBI put it.",
+      "start": 236.738,
+      "end": 242.352,
+      "duration": 5.614
+    },
+    {
+      "id": 53,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "At its weakest, in May 2026, a dollar cost about \u20b997.",
+      "vo": "At its weakest, in May twenty twenty-six, a dollar cost about ninety-seven rupees.",
+      "start": 242.702,
+      "end": 246.981,
+      "duration": 4.279
+    },
+    {
+      "id": 54,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "Yet the dollar was no stronger worldwide than in January.",
+      "vo": "Yet the dollar was no stronger worldwide than in January.",
+      "start": 247.381,
+      "end": 250.022,
+      "duration": 2.641
+    },
+    {
+      "id": 55,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "This slide was India's own: oil and money leaving.",
+      "vo": "This slide was India's own: oil and money leaving.",
+      "start": 250.422,
+      "end": 253.318,
+      "duration": 2.896
+    },
+    {
+      "id": 56,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "The RBI holds the country's reserves: dollars, other currencies and gold.",
+      "vo": "The RBI holds the country's reserves: dollars, other currencies and gold.",
+      "start": 253.818,
+      "end": 257.795,
+      "duration": 3.977
+    },
+    {
+      "id": 57,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "When the rupee slides too fast, it sells dollars. When money floods in, it buys.",
+      "vo": "When the rupee slides too fast, it sells dollars. When money floods in, it buys.",
+      "start": 258.195,
+      "end": 262.682,
+      "duration": 4.486
+    },
+    {
+      "id": 58,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "But in June 2026, it said it does not target any specific level or band.",
+      "vo": "But in June twenty twenty-six, it said it does not target any specific level or band.",
+      "start": 263.132,
+      "end": 267.299,
+      "duration": 4.167
+    },
+    {
+      "id": 59,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "Its aim, it says, is to curb excessive volatility.",
+      "vo": "Its aim, it says, is to curb excessive volatility.",
+      "start": 267.699,
+      "end": 270.537,
+      "duration": 2.838
+    },
+    {
+      "id": 60,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "From late February to late June, reserves fell by $61.6 billion.",
+      "vo": "From late February to late June, reserves fell by sixty-one point six billion dollars.",
+      "start": 271.037,
+      "end": 275.279,
+      "duration": 4.243
+    },
+    {
+      "id": 61,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "Nearly half of that was a lower gold price, not dollars sold.",
+      "vo": "Nearly half of that was a lower gold price, not dollars sold.",
+      "start": 275.679,
+      "end": 278.78,
+      "duration": 3.101
+    },
+    {
+      "id": 62,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "In foreign currency, the RBI used part of its reserves to slow the slide.",
+      "vo": "In foreign currency, the RBI used part of its reserves to slow the slide.",
+      "start": 279.18,
+      "end": 282.593,
+      "duration": 3.413
+    },
+    {
+      "id": 63,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "On 8 June, it opened a swap window for NRI dollar deposits of three to five years.",
+      "vo": "On the eighth of June, it opened a swap window for NRI dollar deposits of three to five years.",
+      "start": 283.043,
+      "end": 287.744,
+      "duration": 4.701
+    },
+    {
+      "id": 64,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "From July to September, NRI deposits brought in a net $122.8 billion.",
+      "vo": "From July to September, NRI deposits brought in a net one hundred and twenty-two point eight billion dollars.",
+      "start": 288.144,
+      "end": 293.315,
+      "duration": 5.171
+    },
+    {
+      "id": 65,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "By 4 September, reserves hit the year's high, nearly $786 billion.",
+      "vo": "By the fourth of September, reserves hit the year's high, nearly seven hundred and eighty-six billion dollars.",
+      "start": 293.715,
+      "end": 298.144,
+      "duration": 4.43
+    },
+    {
+      "id": 66,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "So the market sets the level. The RBI tries to slow the speed.",
+      "vo": "So the market sets the level. The RBI tries to slow the speed.",
+      "start": 298.594,
+      "end": 301.922,
+      "duration": 3.328
+    },
+    {
+      "id": 67,
+      "scene": "T04_what_the_rbi_does",
+      "caption": "But when the rupee falls, someone pays, and someone gains.",
+      "vo": "But when the rupee falls, someone pays, and someone gains.",
+      "start": 302.522,
+      "end": 305.449,
+      "duration": 2.927
+    },
+    {
+      "id": 68,
+      "scene": "T05_winners_and_losers",
+      "caption": "Now add one rupee to the rate, for a year of dollar flows.",
+      "vo": "Now add one rupee to the rate, for a year of dollar flows.",
+      "start": 308.249,
+      "end": 311.145,
+      "duration": 2.895
+    },
+    {
+      "id": 69,
+      "scene": "T05_winners_and_losers",
+      "caption": "Software exporters, paid mostly in dollars, would get about \u20b922,000 crore more.",
+      "vo": "Software exporters, paid mostly in dollars, would get about twenty-two thousand crore rupees more.",
+      "start": 311.545,
+      "end": 316.233,
+      "duration": 4.688
+    },
+    {
+      "id": 70,
+      "scene": "T05_winners_and_losers",
+      "caption": "Families receiving money from abroad, about \u20b915,000 crore more.",
+      "vo": "Families receiving money from abroad, about fifteen thousand crore rupees more.",
+      "start": 316.633,
+      "end": 320.606,
+      "duration": 3.973
+    },
+    {
+      "id": 71,
+      "scene": "T05_winners_and_losers",
+      "caption": "But petroleum importers would pay about \u20b917,000 crore more.",
+      "vo": "But petroleum importers would pay about seventeen thousand crore rupees more.",
+      "start": 321.006,
+      "end": 324.351,
+      "duration": 3.345
+    },
+    {
+      "id": 72,
+      "scene": "T05_winners_and_losers",
+      "caption": "On paper only: contracts, hedges and prices all shift.",
+      "vo": "On paper only: contracts, hedges and prices all shift.",
+      "start": 324.751,
+      "end": 328.242,
+      "duration": 3.491
+    },
+    {
+      "id": 73,
+      "scene": "T05_winners_and_losers",
+      "caption": "In May 2026, as energy prices soared, petrol went up 7.4% and diesel 8.4%.",
+      "vo": "In May twenty twenty-six, as energy prices soared, petrol went up seven point four percent and diesel eight point four.",
+      "start": 328.742,
+      "end": 334.546,
+      "duration": 5.804
+    },
+    {
+      "id": 74,
+      "scene": "T05_winners_and_losers",
+      "caption": "A $50,000 year abroad cost about \u20b939 lakh at the average rate four years earlier.",
+      "vo": "A fifty-thousand-dollar year abroad cost about thirty-nine lakh rupees at the average rate four years earlier.",
+      "start": 334.996,
+      "end": 339.702,
+      "duration": 4.706
+    },
+    {
+      "id": 75,
+      "scene": "T05_winners_and_losers",
+      "caption": "At the rate of 23 December 2026, about \u20b946.5 lakh.",
+      "vo": "At the rate of the twenty-third of December, twenty twenty-six, about forty-six and a half lakh.",
+      "start": 340.052,
+      "end": 344.566,
+      "duration": 4.515
+    },
+    {
+      "id": 76,
+      "scene": "T05_winners_and_losers",
+      "caption": "So is weaker worse? The real exchange rate allows for inflation.",
+      "vo": "So is weaker worse? The real exchange rate allows for inflation.",
+      "start": 345.116,
+      "end": 348.76,
+      "duration": 3.643
+    },
+    {
+      "id": 77,
+      "scene": "T05_winners_and_losers",
+      "caption": "Against forty currencies, in FY2024-25 the rupee was 9% weaker than in its base year, in plain terms.",
+      "vo": "Against forty currencies, in the year to March twenty twenty-five, the rupee was nine percent weaker than in its base year, in plain terms.",
+      "start": 349.16,
+      "end": 355.218,
+      "duration": 6.058
+    },
+    {
+      "id": 78,
+      "scene": "T05_winners_and_losers",
+      "caption": "But after inflation, it was 5% stronger.",
+      "vo": "But after inflation, it was five percent stronger.",
+      "start": 355.568,
+      "end": 357.878,
+      "duration": 2.309
+    },
+    {
+      "id": 79,
+      "scene": "T05_winners_and_losers",
+      "caption": "The fall in plain terms had not even kept up with India's higher inflation.",
+      "vo": "The fall in plain terms had not even kept up with India's higher inflation.",
+      "start": 358.328,
+      "end": 361.583,
+      "duration": 3.256
+    },
+    {
+      "id": 80,
+      "scene": "T05_winners_and_losers",
+      "caption": "So weaker is not automatically worse. Speed is another matter.",
+      "vo": "So weaker is not automatically worse. Speed is another matter.",
+      "start": 362.083,
+      "end": 365.514,
+      "duration": 3.431
+    },
+    {
+      "id": 81,
+      "scene": "T06_what_you_can_take",
+      "caption": "A fast fall hurts: in the taper tantrum and in 2026, costs rose quickly.",
+      "vo": "A fast fall hurts: in the taper tantrum and in twenty twenty-six, costs rose quickly.",
+      "start": 368.314,
+      "end": 372.717,
+      "duration": 4.403
+    },
+    {
+      "id": 82,
+      "scene": "T06_what_you_can_take",
+      "caption": "The RBI itself says exchange rate moves can be absorbers or amplifiers of shocks.",
+      "vo": "The RBI itself says exchange rate moves can be absorbers or amplifiers of shocks.",
+      "start": 373.117,
+      "end": 377.164,
+      "duration": 4.047
+    },
+    {
+      "id": 83,
+      "scene": "T06_what_you_can_take",
+      "caption": "So, four habits. No forecasts.",
+      "vo": "So, four habits. No forecasts.",
+      "start": 377.664,
+      "end": 379.872,
+      "duration": 2.208
+    },
+    {
+      "id": 84,
+      "scene": "T06_what_you_can_take",
+      "caption": "One: if you will pay in dollars, for a degree, a trip or a loan abroad, plan in rupees, with a cushion.",
+      "vo": "One: if you will pay in dollars, for a degree, a trip or a loan abroad, plan in rupees, with a cushion.",
+      "start": 380.322,
+      "end": 385.97,
+      "duration": 5.649
+    },
+    {
+      "id": 85,
+      "scene": "T06_what_you_can_take",
+      "caption": "In the taper tantrum, the same $50,000 went from \u20b927.8 lakh to \u20b934.2 lakh in ninety-eight days.",
+      "vo": "In the taper tantrum, the same fifty thousand dollars went from twenty-seven point eight lakh rupees to thirty-four point two lakh in ninety-eight days.",
+      "start": 386.37,
+      "end": 393.064,
+      "duration": 6.694
+    },
+    {
+      "id": 86,
+      "scene": "T06_what_you_can_take",
+      "caption": "Two: a new low is a headline, not a signal.",
+      "vo": "Two: a new low is a headline, not a signal.",
+      "start": 393.614,
+      "end": 395.996,
+      "duration": 2.381
+    },
+    {
+      "id": 87,
+      "scene": "T06_what_you_can_take",
+      "caption": "May's weakest point was about \u20b997. By 23 December, the rate was \u20b992.91.",
+      "vo": "May's weakest point was about ninety-seven rupees. By the twenty-third of December, the rate was ninety-two point nine one.",
+      "start": 396.346,
+      "end": 402.199,
+      "duration": 5.853
+    },
+    {
+      "id": 88,
+      "scene": "T06_what_you_can_take",
+      "caption": "Three: watch the drivers, not the daily tick: the inflation gap, oil, and US interest rates.",
+      "vo": "Three: watch the drivers, not the daily tick: the inflation gap, oil, and US interest rates.",
+      "start": 402.749,
+      "end": 407.518,
+      "duration": 4.769
+    },
+    {
+      "id": 89,
+      "scene": "T06_what_you_can_take",
+      "caption": "In November 2026, prices rose 6.17% in a year in India, and about 3.7% in the US.",
+      "vo": "In November twenty twenty-six, prices rose six point one seven percent in a year in India, and about three point seven percent in the US.",
+      "start": 407.918,
+      "end": 414.867,
+      "duration": 6.949
+    },
+    {
+      "id": 90,
+      "scene": "T06_what_you_can_take",
+      "caption": "As of December 2026, the Fed's range was 4 to 4.25%, and the RBI's repo rate 6%.",
+      "vo": "As of December twenty twenty-six, the Fed's range was four to four and a quarter percent, and the RBI's repo rate six percent.",
+      "start": 415.267,
+      "end": 421.673,
+      "duration": 6.406
+    },
+    {
+      "id": 91,
+      "scene": "T06_what_you_can_take",
+      "caption": "Four: the RBI smooths the speed. It does not promise a level, and it says so.",
+      "vo": "Four: the RBI smooths the speed. It does not promise a level, and it says so.",
+      "start": 422.173,
+      "end": 425.902,
+      "duration": 3.729
+    },
+    {
+      "id": 92,
+      "scene": "T06_what_you_can_take",
+      "caption": "So why does the rupee keep falling? Mostly prices, plus oil and money flows.",
+      "vo": "So why does the rupee keep falling? Mostly prices, plus oil and money flows.",
+      "start": 426.502,
+      "end": 430.906,
+      "duration": 4.405
+    },
+    {
+      "id": 93,
+      "scene": "T06_what_you_can_take",
+      "caption": "Does the RBI stop it? It slows it, by design.",
+      "vo": "Does the RBI stop it? It slows it, by design.",
+      "start": 431.356,
+      "end": 434.398,
+      "duration": 3.042
+    },
+    {
+      "id": 94,
+      "scene": "T06_what_you_can_take",
+      "caption": "Is weaker bad? Not by itself. Speed is what hurts.",
+      "vo": "Is weaker bad? Not by itself. Speed is what hurts.",
+      "start": 434.848,
+      "end": 438.212,
+      "duration": 3.364
+    },
+    {
+      "id": 95,
+      "scene": "T06_what_you_can_take",
+      "caption": "None of this says where the rupee goes next. It is not advice, and not a forecast.",
+      "vo": "None of this says where the rupee goes next. It is not advice, and not a forecast.",
+      "start": 438.812,
+      "end": 443.091,
+      "duration": 4.279
+    },
+    {
+      "id": 96,
+      "scene": "T06_what_you_can_take",
+      "caption": "Seventy-nine years, twenty-eight times as many rupees for a dollar.",
+      "vo": "Seventy-nine years, twenty-eight times as many rupees for a dollar.",
+      "start": 446.091,
+      "end": 449.563,
+      "duration": 3.472
+    },
+    {
+      "id": 97,
+      "scene": "T06_what_you_can_take",
+      "caption": "Since the market took over, the climb has roughly tracked the gap in prices.",
+      "vo": "Since the market took over, the climb has roughly tracked the gap in prices.",
+      "start": 450.013,
+      "end": 453.701,
+      "duration": 3.688
+    }
+  ]
+}
