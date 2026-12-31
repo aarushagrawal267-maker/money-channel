@@ -331,3 +331,5 @@
 - L037 retirement uploaded: 97xtGbYKvbA, private, publishAt 2027-01-29T18:00:00Z (Fri 29 Jan 23:30 IST), processed, thumbnail set. Masters and chunks deleted (output copy kept). Short 184 tax_refund_3366 in production; next long L038 Maruti (Mon 1 Feb).
 
 - Short 184 uploaded: iijQwo0aBZQ, private, publishAt 2027-01-22T01:00:00Z (Fri 22 Jan 06:30 IST), processed, thumbnail set. L038 Maruti stage 1 started.
+
+- 31 Dec: Short 184 uploaded (iijQwo0aBZQ). L038 Maruti stage 1 reviewed and committed (e3e3162; THE LINE look, 7:21.8, 96 lines, title "Maruti 800 History: How a ₹47,500 Car Put India on Wheels"); stage 2 (ch2-3) started. Next long L039_rupee_vs_dollar (Wed 3 Feb 23:30 IST): research started alongside (brief scratchpad/briefL039_research.txt).
