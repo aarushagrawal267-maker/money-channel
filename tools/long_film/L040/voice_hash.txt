@@ -1,0 +1,9 @@
+2ee951f3c2485f5f448a58fed80a6543  audio/takes/T01_the_middleman_problem.wav
+dcb6c1a381ea145513a3a3a834ec06ce  audio/takes/T02_the_winter_flood.wav
+ada83e14320b97c9f77f541e8788787c  audio/takes/T03_the_anand_pattern.wav
+0fef7d631ad92770454691e3f70621d5  audio/takes/T04_operation_flood.wav
+4eab25f0a4bfcd44ccc2962616c6dc3f  audio/takes/T05_amul_today.wav
+3ce22aa60ff8f0ec1e60c179a74d93f8  audio/takes/T06_why_it_worked.wav
+87627cda7d2094966b4f4a371a01ecd2  audio/narration.m4a
+3ba244b18319e6d5abda3ad1cea5d88b  audio/timing.json
+831edbcdeb76085bd31a8acbb996f883  audio/words.json

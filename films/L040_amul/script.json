@@ -1,0 +1,811 @@
+{
+ "title": "How Did Amul Start? 250 Litres a Day to 3.1 Crore Litres",
+ "takes": [
+  {
+   "take": "T01_the_middleman_problem",
+   "lines": [
+    {
+     "id": 1,
+     "text": "June 1948: a handful of farmers in two village societies. About 250 litres of milk a day.",
+     "spoken": "June, nineteen forty-eight. A handful of farmers in two village societies. About two hundred and fifty litres of milk a day.",
+     "hero": "1A at frame 0: the question; ONE generic can = the June 1948 day (1 CAN = 250 LITRES); the 1948 figure",
+     "typed": "HOW DID 250 LITRES A DAY / BECOME 3.1 CRORE? · JUNE 1948 · ≈ 250 L · A DAY · 2 VILLAGE SOCIETIES · KAIRA UNION · AMUL DAIRY · HISTORY PAGE · 1 CAN = 250 LITRES · THE WHOLE DAY OF JUNE 1948",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "In the year to March 2026, the federation behind Amul collected about 3.1 crore litres a day.",
+     "spoken": "In the year to March twenty twenty-six, the federation behind Amul collected about three point one crore litres a day.",
+     "hero": "1A: the camera inside the station pulls back at true scale: 10, 100, 1,000 cans, 10,000 = one pool, then 12.4 pools; 3.1 CRORE lands on 'three'",
+     "typed": "×10 CANS · ×100 CANS · ×1,000 CANS · ×10,000 CANS = 1 POOL · TRUE SCALE · AREA AT A POOL'S 2 M DEPTH · FY2025-26 · 3.1 CRORE · LITRES EVERY DAY · 18 UNIONS · FY2025-26 · GCMMF · 5 APR 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "That is about 1,24,000 times as much.",
+     "spoken": "That is about one lakh twenty-four thousand times as much.",
+     "hero": "1A: ×1,24,000 lands on 'lakh'",
+     "typed": "×1,24,000 · (1.24 LAKH TIMES)",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Every day, enough milk to fill more than twelve Olympic pools.",
+     "spoken": "Every day, enough milk to fill more than twelve Olympic pools.",
+     "hero": "1A: 12.4 OLYMPIC POOLS lights on 'twelve'; the milk in the pools glows neel",
+     "typed": "12.4 OLYMPIC POOLS · 1 POOL = 10,000 CANS · OLYMPIC POOL · 50 × 25 × 2 M · 25 LAKH LITRES",
+     "gap_after": 0.55
+    },
+    {
+     "id": 5,
+     "text": "So how did a farmers' strike become this?",
+     "spoken": "So how did a farmers' strike become this?",
+     "hero": "1A: the 1948 day ringed as a speck on pool 1; the question underlined",
+     "typed": "THE 1948 DAY · 1/10,000 OF ONE POOL",
+     "gap_after": 0.7
+    },
+    {
+     "id": 6,
+     "text": "Not through one hero. It took farmers, milk testers, engineers, donors, and a great many buffaloes.",
+     "spoken": "Not through one hero. It took farmers, milk testers, engineers, donors, and a great many buffaloes.",
+     "hero": "1B: NOT ONE HERO · MANY HANDS; lime hand prints pressed one by one; a can, a fat-test bottle, a spanner, an aid crate and a buffalo light on their words (no labels)",
+     "typed": "NOT ONE HERO · MANY HANDS",
+     "gap_after": 0.6
+    },
+    {
+     "id": 7,
+     "text": "Why did too much milk nearly sink it?",
+     "spoken": "Why did too much milk nearly sink it?",
+     "hero": "1B: sealed can A (its question chit appears and lights on 'sink')",
+     "typed": "A · SURPLUS MILK · WHY IT NEARLY SANK THE UNION · OPENED IN II",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "Why do farmers own a brand that sells over a lakh crore rupees a year? Does the money reach them?",
+     "spoken": "Why do farmers own a brand that sells over a lakh crore rupees a year? Does the money reach them?",
+     "hero": "1B: sealed can B and its chit on 'brand'; the brand figure with its date",
+     "typed": "B · OWNERSHIP · WHOSE BRAND IS IT? · WHERE DO THE RUPEES GO? · OPENED IN III AND V · AMUL BRAND: OVER ₹1 LAKH CRORE · FY2025-26 · GCMMF · 5 APR 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "And if it worked here, why didn't it work everywhere?",
+     "spoken": "And if it worked here, why didn't it work everywhere?",
+     "hero": "1B: sealed can C and its chit on 'everywhere'",
+     "typed": "C · LIMITS · WHERE THE COPIES STRUGGLED · OPENED IN VI",
+     "gap_after": 0.8
+    },
+    {
+     "id": 10,
+     "text": "In 1945, the government of Bombay started a milk scheme for the city.",
+     "spoken": "In nineteen forty-five, the government of Bombay started a milk scheme for the city.",
+     "hero": "1C: BOMBAY'S MILK · 1945 lights on 'Bombay'; the Bombay pin",
+     "typed": "BOMBAY'S MILK · 1945 · BOMBAY MILK SCHEME · AMUL DAIRY · HISTORY PAGE · BOMBAY (NOW MUMBAI)",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "The milk came from Kaira district, around the town of Anand, 427 kilometres away.",
+     "spoken": "The milk came from Kaira district, around the town of Anand, four hundred and twenty-seven kilometres away.",
+     "hero": "1C: the Anand pin lights; the milk route draws on to Bombay, milk drops flowing; 427 KM lands on 'four'",
+     "typed": "ANAND · KAIRA DISTRICT (KHEDA) · 427 KM · NOT TO SCALE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "A private dairy at Anand, Polson, supplied it, and farmers sold through contractors and middlemen.",
+     "spoken": "A private dairy at Anand, Polson, supplied it, and farmers sold through contractors and middlemen.",
+     "hero": "1C: village cans -> CONTRACTOR -> MIDDLEMAN -> Anand; the POLSON chit lights on 'Polson'",
+     "typed": "VILLAGES · CONTRACTOR · MIDDLEMAN · POLSON · PRIVATE DAIRY · SINCE 1929",
+     "gap_after": 0.4
+    },
+    {
+     "id": 13,
+     "text": "Nobody had fixed what the farmers would be paid.",
+     "spoken": "Nobody had fixed what the farmers would be paid.",
+     "hero": "1C: PRICE TO THE FARMER: NOT FIXED lights on 'fixed'; Amul Dairy's own line on a RECREATION card",
+     "typed": "PRICE TO THE FARMER · NOT FIXED · (RECREATION card: Amul Dairy's words)",
+     "gap_after": 0.55
+    },
+    {
+     "id": 14,
+     "text": "On 4 January 1946, farmers' leaders called a meeting at Samarkha village.",
+     "spoken": "On the fourth of January, nineteen forty-six, farmers' leaders called a meeting at Samarkha village.",
+     "hero": "1D: the Samarkha pin with FRI 4 JAN 1946; the meeting: hand prints pressed in a ring around a lime circle",
+     "typed": "SAMARKHA VILLAGE · FRI 4 JAN 1946",
+     "gap_after": 0.4
+    },
+    {
+     "id": 15,
+     "text": "They demanded a co-operative of their own, and called a milk strike to press it.",
+     "spoken": "They demanded a co-operative of their own, and called a milk strike to press it.",
+     "hero": "1D: THE DEMAND chit on 'demanded'; the milk route to Polson stops and a bamboo pole drops across it on 'strike'",
+     "typed": "THE DEMAND · THEIR OWN CO-OPERATIVE · VILLAGES · POLSON · MILK STRIKE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 16,
+     "text": "For fifteen days, not a drop of milk was sold to the milk merchants.",
+     "spoken": "For fifteen days, not a drop of milk was sold to the milk merchants.",
+     "hero": "1D: 15 day chits appear and flip on 'fifteen'; 15 DAYS lands; the strike line on a RECREATION card",
+     "typed": "15 DAYS · (RECREATION card: Amul Dairy's words)",
+     "gap_after": 0.55
+    },
+    {
+     "id": 17,
+     "text": "Bombay's milk commissioner accepted the farmers' demand.",
+     "spoken": "Bombay's milk commissioner accepted the farmers' demand.",
+     "hero": "1E: the demand chit is stamped ACCEPTED on 'accepted'",
+     "typed": "THEIR DEMAND · A CO-OPERATIVE OF THEIR OWN · ACCEPTED · BY THE MILK COMMISSIONER · AMUL DAIRY · HISTORY PAGE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 18,
+     "text": "On 14 December 1946, their union was registered: the Kaira District Co-operative Milk Producers' Union.",
+     "spoken": "On the fourteenth of December, nineteen forty-six, their union was registered: the Kaira District Co-operative Milk Producers' Union.",
+     "hero": "1E: THE KAIRA UNION lights; the registration chit and a second stamp on 'registered'",
+     "typed": "THE KAIRA UNION · REGISTERED · SAT 14 DEC 1946 · UNDER BOMBAY ACT VII OF 1925",
+     "gap_after": 0.4
+    },
+    {
+     "id": 19,
+     "text": "Its founding chairman was Tribhuvandas Patel.",
+     "spoken": "Its founding chairman was Tribhuvandas Patel.",
+     "hero": "1E: the founding chairman's name chit (role and dates only)",
+     "typed": "TRIBHUVANDAS PATEL · FOUNDING CHAIRMAN · 1903–1994 · ROLE AND DATES ONLY · AMUL DAIRY · HISTORY PAGE",
+     "gap_after": 0.5
+    },
+    {
+     "id": 20,
+     "text": "In June 1948, the union began pasteurising milk for Bombay, from just those two village societies.",
+     "spoken": "In June nineteen forty-eight, the union began pasteurising milk for Bombay, from just those two village societies.",
+     "hero": "1F: JUNE 1948: ONE can (the unit) fed by two village society signs",
+     "typed": "JUNE 1948 · ≈ 250 L A DAY · 2 VILLAGE SOCIETIES · SOCIETY · 1 CAN = 250 LITRES · THE WHOLE DAY OF JUNE 1948",
+     "gap_after": 0.45
+    },
+    {
+     "id": 21,
+     "text": "By the end of 1948, 432 farmers had joined, and it handled 5,000 litres a day.",
+     "spoken": "By the end of nineteen forty-eight, four hundred and thirty-two farmers had joined, and it handled five thousand litres a day.",
+     "hero": "1F: DEC 1948: 20 cans arrive in a wave on 'five'; 5,000 L A DAY and 432 FARMERS land on their words",
+     "typed": "DEC 1948 · 5,000 L A DAY · 432 FARMERS · 20 CANS · AMUL DAIRY · HISTORY PAGE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 22,
+     "text": "Twenty times as much, in about six months.",
+     "spoken": "Twenty times as much, in about six months.",
+     "hero": "1F: ×20 lands on 'Twenty'",
+     "typed": "×20 · IN ABOUT 6 MONTHS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 23,
+     "text": "And more milk was about to become a problem.",
+     "spoken": "And more milk was about to become a problem.",
+     "hero": "1F: one more can, and milk spills over it onto the clay; NEXT: II · TOO MUCH MILK; the neel arrow out RIGHT; the turn to U1 / J2",
+     "typed": "NEXT: II · TOO MUCH MILK · (U1) CLOSED I · THE MIDDLEMAN PROBLEM / A STRIKE, A UNION, ×20 BY DEC 1948 / FARMERS SELL TO THEIR OWN UNION",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_winter_flood",
+   "lines": [
+    {
+     "id": 24,
+     "text": "In May 1949, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
+     "spoken": "In May nineteen forty-nine, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
+     "hero": "2A PLAN: a name chit VERGHESE KURIEN · ENGINEER · ANAND FROM 13 MAY 1949 (no portrait); the government creamery",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 25,
+     "text": "He stayed to help the union, becoming its manager in 1950, and later its general manager.",
+     "spoken": "He stayed to help the union, becoming its manager in nineteen fifty, and later its general manager.",
+     "hero": "2A PLAN: MANAGER FROM APR 1950, LATER GENERAL MANAGER (roles and dates only)",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 26,
+     "text": "The union's trouble was the buffalo.",
+     "spoken": "The union's trouble was the buffalo.",
+     "hero": "2B PLAN: a buffalo (items.Buffalo) beside the cans",
+     "typed": "PLAN",
+     "gap_after": 0.35
+    },
+    {
+     "id": 27,
+     "text": "In winter, buffaloes gave about two and a half times their summer milk.",
+     "spoken": "In winter, buffaloes gave about two and a half times their summer milk.",
+     "hero": "2B PLAN: summer vs winter cans on the unit: 1 row vs 2.5 rows (×2.5, Amul Dairy) - a seasonal curve of cans",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "By 1953, the farmers had nowhere steady to sell the extra winter milk.",
+     "spoken": "By nineteen fifty-three, the farmers had nowhere steady to sell the extra winter milk.",
+     "hero": "2B PLAN: BY 1953 · NO REGULAR MARKET FOR THE WINTER SURPLUS: cans pile up, milk spills (items.Spill)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 29,
+     "text": "Fresh milk spoils. Milk powder and butter keep.",
+     "spoken": "Fresh milk spoils. Milk powder and butter keep.",
+     "hero": "2C PLAN: a fresh can vs a sack of powder and a block of butter (generic): KEEPS",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 30,
+     "text": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
+     "spoken": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
+     "hero": "2C PLAN: BUFFALO MILK · HIGH FAT · 'UNSUITABLE FOR SPRAY-DRYING' (Amul Dairy's Dalaya page) on a RECREATION card",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 31,
+     "text": "A dairy technologist, H. M. Dalaya, and his team found a way to do it.",
+     "spoken": "A dairy technologist, H. M. Duh-laa-ya, and his team found a way to do it.",
+     "hero": "2C PLAN: a name chit H. M. DALAYA · DAIRY TECHNOLOGIST · 1921–2004 (no portrait); a drawn spray-dryer diagram (ILLUSTRATION)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 32,
+     "text": "UNICEF, New Zealand under the Colombo Plan, and FAO experts helped build a fifty lakh rupee plant.",
+     "spoken": "UNICEF, New Zealand under the Colombo Plan, and experts from the F A O helped build a fifty lakh rupee plant.",
+     "hero": "2D PLAN: three crates of help: UNICEF · NEW ZEALAND (COLOMBO PLAN) · FAO TECHNICAL AID; ₹50 LAKH PLANT",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 33,
+     "text": "It was completed on 31 October 1955, making powder and butter from buffalo milk.",
+     "spoken": "It was completed on the thirty-first of October, nineteen fifty-five, making powder and butter from buffalo milk.",
+     "hero": "2D PLAN: MON 31 OCT 1955 · POWDER AND BUTTER FROM BUFFALO MILK",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 34,
+     "text": "Amul says it was the first plant in the world to do that.",
+     "spoken": "Amool says it was the first plant in the world to do that.",
+     "hero": "2D PLAN: 'AMUL SAYS' FIRST IN THE WORLD (attributed, Amul Dairy)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 35,
+     "text": "Now the union could take its farmers' milk all year, and keep prices steadier.",
+     "spoken": "Now the union could take its farmers' milk all year, and keep prices steadier.",
+     "hero": "2E PLAN: the winter surplus cans now go into the dryer: milk taken all year (the spill dries up)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 36,
+     "text": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
+     "spoken": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
+     "hero": "2E PLAN: AMUL · FROM SANSKRIT 'AMULYA' = PRICELESS (lime paint; never the logo)",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 37,
+     "text": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
+     "spoken": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
+     "hero": "2F PLAN: Kurien's 2004 line on a RECREATION card ('The SNF surplus was created by the powder plant ...')",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 38,
+     "text": "One district now had a dairy that worked. Its real strength was not the dryer.",
+     "spoken": "One district now had a dairy that worked. Its real strength was not the dryer.",
+     "hero": "2F PLAN: answer A: a NEW SealedCan A opened (wire cut, lid off: open_t); NEXT: III; the turn to U2 / J3",
+     "typed": "PLAN",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T03_the_anand_pattern",
+   "lines": [
+    {
+     "id": 39,
+     "text": "It was who owned what.",
+     "spoken": "It was who owned what.",
+     "hero": "3A PLAN: the three tiers as physical objects: a village society's collection counter -> a union's chilling tank -> a federation's depot",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 40,
+     "text": "A farmer buys a share in the village society, and pours milk there every day.",
+     "spoken": "A farmer buys a share in the village society, and pours milk there every day.",
+     "hero": "3A PLAN: a member's passbook (a share) and the daily can",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 41,
+     "text": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
+     "spoken": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
+     "hero": "3B PLAN: a fat-test bottle (items.TestBottle) and a payment chit: PAID ON FAT + SOLIDS OTHER THAN FAT (NDDB)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 42,
+     "text": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
+     "spoken": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
+     "hero": "3B PLAN: YEAR-END BONUS, BY MILK POURED (NDDB)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 43,
+     "text": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
+     "spoken": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
+     "hero": "3B PLAN: OPEN TO ALL · ONE MEMBER, ONE VOTE (Amul Dairy, Kurien 2004) as a ballot box of cans? (rule 5: not the spoken words)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 44,
+     "text": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
+     "spoken": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
+     "hero": "3C PLAN: the district union: processing, feed, vet care, breeding (NDDB)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 45,
+     "text": "The unions own a state federation, which sells everything under one brand.",
+     "spoken": "The unions own a state federation, which sells everything under one brand.",
+     "hero": "3C PLAN: the state federation: one brand",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 46,
+     "text": "Who runs it? Professionals, answerable to boards the farmers elect.",
+     "spoken": "Who runs it? Professionals, answerable to boards the farmers elect.",
+     "hero": "3D PLAN: who runs it: elected boards -> hired professionals (NDDB)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 47,
+     "text": "In 1964, by his own account, Kurien put it simply: they can hire me, they can fire me.",
+     "spoken": "In nineteen sixty-four, by his own account, Kurien put it simply: they can hire me, they can fire me.",
+     "hero": "3D PLAN: answer B (part 1): Kurien's 1964 words on a RECREATION card ('They can hire me, they can fire me.')",
+     "typed": "PLAN",
+     "gap_after": 0.55
+    },
+    {
+     "id": 48,
+     "text": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
+     "spoken": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
+     "hero": "3D PLAN: 'first find a Bombay' on a RECREATION card (Kurien, May 2004)",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 49,
+     "text": "Today the pyramid has 36 lakh farmers, about 18,600 village societies, 18 unions and one federation.",
+     "spoken": "Today the pyramid has thirty-six lakh farmers, about eighteen thousand six hundred village societies, eighteen unions, and one federation.",
+     "hero": "3E PLAN: the pyramid with real counts (numbers big, areas NOT to scale, said so): 36 LAKH FARMERS (FY2025-26 · GCMMF · 5 APR 2026) · ≈ 18,600 VILLAGE SOCIETIES (AMUL.COM · READ 31 DEC 2026) · 18 UNIONS · 1 FEDERATION",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "On average, about 194 farmers and 1,700 litres a day per society.",
+     "spoken": "On average, that is about a hundred and ninety-four farmers, and seventeen hundred litres a day, per society.",
+     "hero": "3E PLAN: ≈ 194 FARMERS · ≈ 1,700 L A DAY PER SOCIETY (AVERAGES · COMPUTED) - 1,700 L = 6.8 cans on the unit",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 51,
+     "text": "Then the whole country copied it.",
+     "spoken": "Then the whole country copied it.",
+     "hero": "3F PLAN: hand-off: NEXT: IV; the turn to U3 / J4",
+     "typed": "PLAN",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T04_operation_flood",
+   "lines": [
+    {
+     "id": 52,
+     "text": "In 1964, the government decided to copy the model nationally.",
+     "spoken": "In nineteen sixty-four, the government decided to copy the model nationally.",
+     "hero": "4A PLAN: 1964: THE GOVERNMENT DECIDES TO COPY IT (no person named); 1965: NDDB AT ANAND",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 53,
+     "text": "The National Dairy Development Board was set up at Anand in 1965.",
+     "spoken": "The National Dairy Development Board was set up at Anand in nineteen sixty-five.",
+     "hero": "4A PLAN: NDDB · SET UP 1965 · ANAND",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 54,
+     "text": "India was short of milk. In 1968-69, it produced 21.2 million tonnes.",
+     "spoken": "India was short of milk. In nineteen sixty-eight sixty-nine, it produced twenty-one point two million tonnes.",
+     "hero": "4B PLAN: India's milk bars in MILLION TONNES on a 0-260 axis spaced by real years: 21.2 (1968-69, PIB) lands first",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 55,
+     "text": "By 1970, milk per person had fallen to 107 grams a day.",
+     "spoken": "By nineteen seventy, milk per person had fallen to a hundred and seven grams a day.",
+     "hero": "4B PLAN: glasses to scale: 124 g (1950-51) -> 107 g (1970) - 'consumption' in the sources (label)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 56,
+     "text": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
+     "spoken": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
+     "hero": "4C PLAN: OPERATION FLOOD · 1970-1996",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 57,
+     "text": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
+     "spoken": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
+     "hero": "4C PLAN: sacks of skimmed milk powder and drums of butter oil GIFTED BY THE EEC VIA THE WFP (generic, labelled) sold in the cities",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 58,
+     "text": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
+     "spoken": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
+     "hero": "4C PLAN: the money becomes dairies in 18 MILKSHEDS linked to DELHI · MUMBAI · KOLKATA · CHENNAI (NDDB) - a map of India (make_map.py)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 59,
+     "text": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
+     "spoken": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
+     "hero": "4C PLAN: Kurien's 'priming the pump' line on a RECREATION card (May 2004)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 60,
+     "text": "In 1973, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
+     "spoken": "In nineteen seventy-three, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
+     "hero": "4D PLAN: 1973: SIX UNIONS -> GCMMF · ₹121 CRORE FIRST-YEAR SALES (GCMMF, 2023 statement); 6 -> 12 (2006) -> 18 (2023-26) ladder",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "Later, World Bank loans were added.",
+     "spoken": "Later, World Bank loans were added.",
+     "hero": "4D PLAN: WORLD BANK LOANS (five projects from Mar 1974; $360 million in Phase III)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "When it ended in 1996, there were about 73,000 village co-operatives. The cost: about 1,700 crore rupees.",
+     "spoken": "When it ended in nineteen ninety-six, there were about seventy-three thousand village co-operatives. The cost: about seventeen hundred crore rupees.",
+     "hero": "4D PLAN: village co-operatives 13,300 -> 34,500 -> 72,500 (Kurien's table) ≈ 73,000 BY 1996; ≈ ₹1,700 CRORE OVER 26 YEARS",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 63,
+     "text": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
+     "spoken": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
+     "hero": "4E PLAN: growth UNDER 1% A YEAR -> OVER 4% A YEAR (World Bank OED, 1998)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 64,
+     "text": "By 1998, India was the world's largest milk producer.",
+     "spoken": "By nineteen ninety-eight, India was the world's largest milk producer.",
+     "hero": "4E PLAN: LARGEST PRODUCER SINCE 1998 (PIB)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "In 2025-26, it produced 253.81 million tonnes, about twelve times as much as before Operation Flood.",
+     "spoken": "In twenty twenty-five twenty-six, it produced two hundred and fifty-three point eight one million tonnes, about twelve times as much as before Operation Flood.",
+     "hero": "4E PLAN: the bar for 2025-26: 253.81 MILLION TONNES (BAHS 2026 · RELEASED 26 NOV 2026); ×12 SINCE 1968-69 (COMPUTED); Operation Flood shaded 1970-1996",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 66,
+     "text": "It now makes a whole year of that old output in about a month.",
+     "spoken": "It now makes a whole year of that old output in about a month.",
+     "hero": "4E PLAN: ALL OF 1968-69's MILK IN ≈ 30 DAYS NOW (COMPUTED)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 67,
+     "text": "Milk available per person: 492 grams a day, against a world average of 333.",
+     "spoken": "Milk available per person: four hundred and ninety-two grams a day, against a world average of three hundred and thirty-three.",
+     "hero": "4F PLAN: glasses: 492 G A DAY vs WORLD 333 G (DAHD, Dec 2026) · AVAILABILITY, NOT WHAT EACH PERSON DRINKS",
+     "typed": "PLAN",
+     "gap_after": 0.55
+    },
+    {
+     "id": 68,
+     "text": "So what did the Gujarat federation become?",
+     "spoken": "So what did the Gujarat federation become?",
+     "hero": "4F PLAN: hand-off: NEXT: V; the turn to U4 / J5",
+     "typed": "PLAN",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T05_amul_today",
+   "lines": [
+    {
+     "id": 69,
+     "text": "Here is Amul by its own latest full-year figures, for 2025-26, released on 5 April 2026.",
+     "spoken": "Here is Amul by its own latest full-year figures, for twenty twenty-five twenty-six, released on the fifth of April, twenty twenty-six.",
+     "hero": "5A PLAN: FY2025-26 · GCMMF · 5 APR 2026 (the date first)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 70,
+     "text": "The federation's own sales: 73,450 crore rupees, up 11.4%.",
+     "spoken": "The federation's own sales: seventy-three thousand four hundred and fifty crore rupees, up eleven point four percent.",
+     "hero": "5A PLAN: GCMMF'S OWN SALES ₹73,450 CRORE (+11.4%) (dated label)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "Everything sold under the Amul brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
+     "spoken": "Everything sold under the Amool brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
+     "hero": "5A PLAN: AMUL BRAND (GCMMF + UNIONS): OVER ₹1 LAKH CRORE · OVER $10 BILLION (two measures, labelled, never joined)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 72,
+     "text": "Thirty-six lakh farmers, eighteen unions, about 3.1 crore litres of milk a day.",
+     "spoken": "Thirty-six lakh farmers, eighteen unions, about three point one crore litres of milk a day.",
+     "hero": "5B PLAN: 36 LAKH FARMERS · 18 UNIONS · 3.1 CRORE L A DAY = 12.4 POOLS (callback to 1A's pools)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 73,
+     "text": "After inflation, the federation's sales are about fifteen times its first year's.",
+     "spoken": "After inflation, the federation's sales are about fifteen times its first year's.",
+     "hero": "5B PLAN: two bars in 2025 rupees: 1973 ≈ ₹4,780 CRORE vs FY2025-26 ₹73,450 CRORE: ≈ 15× AFTER INFLATION (COMPUTED · CPI, WORLD BANK)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 74,
+     "text": "Where does the money go? In November 2026, the federation said 80% of what consumers pay goes back to farmers.",
+     "spoken": "Where does the money go? In November twenty twenty-six, the federation said eighty percent of what consumers pay goes back to farmers.",
+     "hero": "5C PLAN: answer B (part 2): one bar of 100 with 80 in the farmers' colour: GCMMF SAYS 80% OF CONSUMER REVENUE GOES BACK TO FARMERS (GCMMF STATEMENT · 11 NOV 2026); a NEW SealedCan B opened",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 75,
+     "text": "That is its own figure, not an independent audit.",
+     "spoken": "That is its own figure, not an independent audit.",
+     "hero": "5C PLAN: ITS OWN FIGURE · NOT AN AUDIT",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 76,
+     "text": "And for all that size, it handles only about one litre in every twenty of India's milk.",
+     "spoken": "And for all that size, it handles only about one litre in every twenty of India's milk.",
+     "hero": "5D PLAN: 20 milk drops (or 20 pools?) with ONE lit: ≈ 1 LITRE IN 20 OF INDIA'S MILK (COMPUTED · APPROXIMATE)",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 77,
+     "text": "So why did it work, and where does it fall short?",
+     "spoken": "So why did it work, and where does it fall short?",
+     "hero": "5F PLAN: hand-off: NEXT: VI; the turn to U5 / J6",
+     "typed": "PLAN",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T06_why_it_worked",
+   "lines": [
+    {
+     "id": 78,
+     "text": "It worked because the farmers owned the whole route to the customer: the dairy, the brand, the market.",
+     "spoken": "It worked because the farmers owned the whole route to the customer: the dairy, the brand, the market.",
+     "hero": "6A PLAN: why it worked: the farmers own the route (the 1C chain redrawn without middlemen)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "The technology fitted their milk, the unions sold as one, and managers answered to elected farmers.",
+     "spoken": "The technology fitted their milk, the unions sold as one, and managers answered to elected farmers.",
+     "hero": "6A PLAN: three reasons as objects: the dryer, one brand, an elected board",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 80,
+     "text": "But it did not work alone. Outside money helped at both big moments: the powder plant, and Operation Flood.",
+     "spoken": "But it did not work alone. Outside money helped at both big moments: the powder plant, and Operation Flood.",
+     "hero": "6B PLAN: outside money at both moments: the 1955 crates and the Operation Flood sacks",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 81,
+     "text": "The economist Sudha Narayanan notes that Indian dairy was sheltered from global competition.",
+     "spoken": "The economist Sudha Narayanan notes that Indian dairy was sheltered from global competition.",
+     "hero": "6B PLAN: SHELTERED FROM GLOBAL COMPETITION (Narayanan, 2 Dec 2019, her words on a RECREATION card)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 82,
+     "text": "Copies did not succeed everywhere. A World Bank review pointed to state interference; others to politics, culture and caste.",
+     "spoken": "Copies did not succeed everywhere. A World Bank review pointed to state interference; others to politics, culture and caste.",
+     "hero": "6C PLAN: where copies struggled: STATE INTERFERENCE (World Bank OED, 1998); POLITICS, CULTURE, CASTE (Narayanan, 2019); answer C: a NEW SealedCan C opened",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 83,
+     "text": "Narayanan also writes that Operation Flood increased the burden on women.",
+     "spoken": "Narayanan also writes that Operation Flood increased the burden on women.",
+     "hero": "6C PLAN: THE BURDEN ON WOMEN (Narayanan, 2019)",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 84,
+     "text": "Observers she cites say co-operatives such as Amul can behave like multinationals in other states' markets.",
+     "spoken": "Observers she cites say co-operatives such as Amul can behave like multinationals in other states' markets.",
+     "hero": "6C PLAN: 'BEHAVE LIKE MULTINATIONALS' (observers cited by Narayanan; 2015 Andhra Pradesh example) - attributed",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 85,
+     "text": "In the end, a majority of the federation's own board moved against Kurien, and he resigned as chairman.",
+     "spoken": "In the end, a majority of the federation's own board moved against Kurien, and he resigned as chairman.",
+     "hero": "6D PLAN: 20 MAR 2006: A MAJORITY OF THE BOARD MOVED AGAINST HIM; HE RESIGNED (UNI) - dated facts only",
+     "typed": "PLAN",
+     "gap_after": 0.55
+    },
+    {
+     "id": 86,
+     "text": "Costs bite too. In December 2026, Amul Dairy raised its price per kilo of fat by 2.3%.",
+     "spoken": "Costs bite too. In December twenty twenty-six, Amul Dairy raised its price per kilo of fat by two point three percent.",
+     "hero": "6D PLAN: KAIRA UNION · PRICE PER KG FAT ₹875 -> ₹895 (+2.3%) FROM 1 DEC 2026",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 87,
+     "text": "In the same report, a seventy-kilo bag of cattle feed rose 11.6%.",
+     "spoken": "In the same report, a seventy-kilo bag of cattle feed rose eleven point six percent.",
+     "hero": "6D PLAN: A 70 KG BAG OF CATTLE FEED ₹1,720 -> ₹1,920 (+11.6%) · AS REPORTED · DESHGUJARAT · 2 DEC 2026 · ONE UNION, ONE MONTH",
+     "typed": "PLAN",
+     "gap_after": 0.5
+    },
+    {
+     "id": 88,
+     "text": "Kurien himself warned: Operation Flood is not an all purpose poverty removal program.",
+     "spoken": "Kurien himself warned: Operation Flood is not an all purpose poverty removal program.",
+     "hero": "6E PLAN: Kurien's 1987 caution on a RECREATION card ('Operation Flood is not an all purpose poverty removal program.')",
+     "typed": "PLAN",
+     "gap_after": 0.6
+    },
+    {
+     "id": 89,
+     "text": "So what can anyone take from it? Four plain lessons.",
+     "spoken": "So what can anyone take from it? Four plain lessons.",
+     "hero": "6F PLAN: FOR EDUCATION ONLY · AMUL IS A CO-OPERATIVE, NOT A LISTED COMPANY; four lesson objects",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 90,
+     "text": "Whoever owns the route to the customer keeps most of the value.",
+     "spoken": "Whoever owns the route to the customer keeps most of the value.",
+     "hero": "6F PLAN: lesson 1 (rule 5: not the spoken words)",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 91,
+     "text": "Small producers gain bargaining power when they pool.",
+     "spoken": "Small producers gain bargaining power when they pool.",
+     "hero": "6F PLAN: lesson 2",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 92,
+     "text": "Fixing a real bottleneck matters more than a slogan.",
+     "spoken": "Fixing a real bottleneck matters more than a slogan.",
+     "hero": "6F PLAN: lesson 3",
+     "typed": "PLAN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 93,
+     "text": "And a big claim deserves its source and its date.",
+     "spoken": "And a big claim deserves its source and its date.",
+     "hero": "6F PLAN: lesson 4; the turn to U6 and the lift-off",
+     "typed": "PLAN",
+     "gap_after": 3.0
+    },
+    {
+     "id": 94,
+     "text": "It began with two village societies, and about 250 litres a day.",
+     "spoken": "It began with two village societies, and about two hundred and fifty litres a day.",
+     "hero": "FINALE PLAN: the whole yard; 1A's one can beside the 12.4 pools: 1948 · 2 VILLAGE SOCIETIES",
+     "typed": "PLAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 95,
+     "text": "Eighty years on: about 18,600 village societies, and 3.1 crore litres of milk a day, by many hands.",
+     "spoken": "Eighty years on: about eighteen thousand six hundred village societies, and three point one crore litres of milk a day, by many hands.",
+     "hero": "FINALE PLAN: TODAY · ≈ 18,600 VILLAGE SOCIETIES · AMUL.COM · READ 31 DEC 2026; end screen (right 40 % free)",
+     "typed": "PLAN",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "No new research: every fact, figure, date and quote comes from pipeline/specs/L040_amul_research.py and L040_amul_sources.md (built 31 Dec 2026); the MODEL BLOCK is copied verbatim into facts.py, and every on-screen and spoken number is computed and asserted there.",
+  "CARE: no politics (no minister, party, CM, President or PM; 'farmers' leaders called a meeting'; 'in 1964 the government decided to copy the model nationally'); Patel by role; Kurien as an engineer who became the union's manager and general manager; Dalaya as a dairy technologist; living people by role and their own published words; no honorifics; folklore out; drawn cans generic; no logo, mascot or ad; no portraits.",
+  "Lines 1-5 (hook): about 250 litres a day, June 1948, two village societies [AMULDAIRY-HIST]; 31 million litres a day = 3.1 crore, FY2025-26 [GCMMF-FY26, 5 Apr 2026]; 31,000,000 / 250 = 1,24,000 (asserted); 31,000,000 / 2,500,000 (an Olympic pool, 50 x 25 x 2 m) = 12.4 pools (asserted); the 1948 day = 1/10,000 of a pool (asserted). True-scale drawing: area at a pool's 2 m depth, one can = 0.125 m2 (asserted).",
+  "Line 6: many hands (CARE: farmers, society secretaries and milk testers, engineers, donors and lenders). Line 8: Amul brand turnover crossed Rs 1 lakh crore in FY2025-26 [GCMMF-FY26].",
+  "Lines 10-13: Bombay Milk Scheme 1945, milk carried 427 km from Anand; agreement with Polsons Limited; marketing 'controlled by contractors and middlemen'; 'No one had taken the trouble to fix the price of milk to be paid to the producers.' [AMULDAIRY-HIST]; Polson 'a private dairy at Anand established in 1929' [KURIEN-WB-2004]; Polson's fixed contract and 1946 monopoly [NDDB-MOVEMENT].",
+  "Lines 14-19: meeting at Samarkha on 4 Jan 1946 (a Friday, asserted; who called it: LEFT OUT); 'The farmers called a milk strike. It lasted 15 days. Not a drop of milk was sold to the milk merchants.'; the Bombay milk commissioner 'accepted the farmers' demand'; registered 14 Dec 1946 (a Saturday, asserted) [AMULDAIRY-HIST] under Bombay Act VII of 1925 [AMULDAIRY-FAQ]; Tribhuvandas K. Patel 1903-1994, founding chairman [AMULDAIRY-PEOPLE]. The demand for a co-operative of their own: the research file's STORY.",
+  "Lines 20-23: pasteurising from June 1948 for the Bombay Milk Scheme, two village societies, about 250 litres a day; by the end of 1948, 432 farmers and 5,000 litres a day [AMULDAIRY-HIST]; 5,000 / 250 = 20 (asserted; 20 cans on the unit).",
+  "Lines 24-38: Kurien arrived in Anand on Fri 13 May 1949 to the government creamery [AMULDAIRY-PEOPLE, KURIEN-WB-2004]; manager then general manager, Apr 1950 - Jul 1973 [TRIB-2005]; winter yield 2.5x summer; no regular market for winter milk by 1953; UNICEF, New Zealand (Colombo Plan), FAO technical aid; Rs 50 lakh plant completed 31 Oct 1955 (a Monday, asserted); first in the world = Amul's claim; Amul from Sanskrit 'amulya', priceless [AMULDAIRY-HIST]; buffalo milk thought unsuitable for spray-drying (high fat), H. M. Dalaya 1921-2004; year-round intake, steadier prices [AMULDAIRY-PEOPLE]; the SNF-surplus quote [KURIEN-WB-2004].",
+  "Lines 39-51: the Anand pattern [NDDB-PATTERN]; open to all regardless of caste, one man one vote [AMULDAIRY-PEOPLE]; 'They can hire me, they can fire me.' (Kurien recalling 1964) and 'first find a Bombay' [KURIEN-WB-2004]; 36 lakh farmers, 18 unions [GCMMF-FY26]; 18,600 village societies [AMUL-WEB, read 31 Dec 2026; GCMMF-AGM50]; 3.6 million / 18,600 = 194, 31 million / 18,600 = 1,667 -> about 1,700 (COMPUTED, asserted).",
+  "Lines 52-68: 'in 1964 the government decided to copy the model nationally' (CARE wording); NDDB 1965 at Anand; India short of milk in the 1950s-60s [PIB-2025]; 21.2 MT in 1968-69 and 107 g a day by 1970 [PIB-2022]; OF launched 1970; phase I financed by EEC-gifted skim milk powder and butter oil via the WFP; 18 milksheds to Delhi, Mumbai, Kolkata, Chennai [NDDB-OF]; proceeds built processing capacity [TIF-2019]; pump-priming quote [KURIEN-WB-2004]; GCMMF 1973 with six unions [GCMMF-AGM49]; World Bank loans [NDDB-GENESIS, WB-OED-1998]; about 73,000 co-operatives by 1996 [PIB-2022]; about Rs 1,700 crore (Kurien's table sums to 1,696.8, asserted); growth from under 1% to over 4% a year [WB-OED-1998]; largest producer since 1998 [PIB-2024]; 253.81 MT in 2025-26 [DD-BAHS-2026]; 253.81 / 21.2 = 12x; 21.2 / 253.81 x 365 = 30 days; 492 g vs world 333 g [DAHD-YER-2026] (availability).",
+  "Lines 69-77: FY2025-26 [GCMMF-FY26, 5 Apr 2026]: GCMMF sales Rs 73,450 crore (+11.4%), Amul brand over Rs 1 lakh crore, over $10 billion at any 2025-26 rate (asserted), 36 lakh farmers, 18 unions, 31 million litres a day; Rs 121 crore (1973) x CPI 2025/1973 (39.5, World Bank) = Rs 4,780 crore -> 73,450 / 4,780 = 15x (COMPUTED, asserted); 80% [GCMMF-PRICE-NOV26, 11 Nov 2026], GCMMF's own figure; 31M x 365 x 1.03 kg / 253.81 MT = about 4.6% = about 1 litre in 20 (COMPUTED, approximate, asserted).",
+  "Lines 78-95: sheltered from global competition, weak replication (political interference, cultural differences, caste), burden on women, 'behave like multinationals' [TIF-2019]; state interference [WB-OED-1998]; resignation 20 Mar 2006 after a majority of the board moved against him [UNI-2006]; Kaira union fat price Rs 875 -> 895 per kg (+2.3%) from 1 Dec 2026 and a 70 kg cattle feed bag Rs 1,720 -> 1,920 (+11.6%), as reported [DG-FAT-DEC26]; 'Operation Flood is not an all purpose poverty removal program.' (1987) [KURIEN-WB-2004]; 80 years since registration (asserted); 18,600 societies [AMUL-WEB].",
+  "Chronology (make_beats reads any 4-digit year in `text`): take 1 (hook + chapter I) is exempt; after it years only move forward: take 2 1949-1955, take 3 1964, take 4 1964-2025, take 5 2025-2026, take 6 2026 only. Chapter VI's back-references (2019, 1998, 2006, 1987) are in words; their dates are ON SCREEN only.",
+  "Pronunciation test (name_test40.py; small.en + medium.en, beam 5): Amul, Anand, Polson, Tribhuvandas Patel, pasteurising, UNICEF, Colombo Plan, F A O, milksheds, lakh, crore rupees, solids other than fat heard right; 'Samarkha' heard 'Samarka' (the aspirated kh softened: accepted); 'Kaira' heard 'Kyra' (medium) / 'Cairo' (small): accepted as KAI-ra ('Kayra' was heard 'Cairo' by both); 'Kurien' heard 'Kurian' (medium) / 'Korean' (small): accepted ('Koorien' garbled); 'Dalaya' heard 'DeLea' by both -> spoken 'Duh-laa-ya' (heard 'de la Aya': duh-LAA-ya, the right sounds); 'Milk Marketing' once heard 'Nook Marketing' by both (one seed): watch line 60."
+ ]
+}

@@ -1,0 +1,863 @@
+{
+  "total_duration": 457.908,
+  "lead_in": 0.4,
+  "tail_out": 5.051,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_the_middleman_problem",
+      "caption": "June 1948: a handful of farmers in two village societies. About 250 litres of milk a day.",
+      "vo": "June, nineteen forty-eight. A handful of farmers in two village societies. About two hundred and fifty litres of milk a day.",
+      "start": 0.4,
+      "end": 7.117,
+      "duration": 6.717
+    },
+    {
+      "id": 2,
+      "scene": "T01_the_middleman_problem",
+      "caption": "In the year to March 2026, the federation behind Amul collected about 3.1 crore litres a day.",
+      "vo": "In the year to March twenty twenty-six, the federation behind Amul collected about three point one crore litres a day.",
+      "start": 7.567,
+      "end": 13.236,
+      "duration": 5.669
+    },
+    {
+      "id": 3,
+      "scene": "T01_the_middleman_problem",
+      "caption": "That is about 1,24,000 times as much.",
+      "vo": "That is about one lakh twenty-four thousand times as much.",
+      "start": 13.636,
+      "end": 16.631,
+      "duration": 2.995
+    },
+    {
+      "id": 4,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Every day, enough milk to fill more than twelve Olympic pools.",
+      "vo": "Every day, enough milk to fill more than twelve Olympic pools.",
+      "start": 17.031,
+      "end": 20.277,
+      "duration": 3.247
+    },
+    {
+      "id": 5,
+      "scene": "T01_the_middleman_problem",
+      "caption": "So how did a farmers' strike become this?",
+      "vo": "So how did a farmers' strike become this?",
+      "start": 20.827,
+      "end": 22.617,
+      "duration": 1.789
+    },
+    {
+      "id": 6,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Not through one hero. It took farmers, milk testers, engineers, donors, and a great many buffaloes.",
+      "vo": "Not through one hero. It took farmers, milk testers, engineers, donors, and a great many buffaloes.",
+      "start": 23.317,
+      "end": 29.093,
+      "duration": 5.776
+    },
+    {
+      "id": 7,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Why did too much milk nearly sink it?",
+      "vo": "Why did too much milk nearly sink it?",
+      "start": 29.693,
+      "end": 31.448,
+      "duration": 1.755
+    },
+    {
+      "id": 8,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Why do farmers own a brand that sells over a lakh crore rupees a year? Does the money reach them?",
+      "vo": "Why do farmers own a brand that sells over a lakh crore rupees a year? Does the money reach them?",
+      "start": 31.848,
+      "end": 36.63,
+      "duration": 4.782
+    },
+    {
+      "id": 9,
+      "scene": "T01_the_middleman_problem",
+      "caption": "And if it worked here, why didn't it work everywhere?",
+      "vo": "And if it worked here, why didn't it work everywhere?",
+      "start": 37.03,
+      "end": 39.269,
+      "duration": 2.239
+    },
+    {
+      "id": 10,
+      "scene": "T01_the_middleman_problem",
+      "caption": "In 1945, the government of Bombay started a milk scheme for the city.",
+      "vo": "In nineteen forty-five, the government of Bombay started a milk scheme for the city.",
+      "start": 40.069,
+      "end": 43.453,
+      "duration": 3.384
+    },
+    {
+      "id": 11,
+      "scene": "T01_the_middleman_problem",
+      "caption": "The milk came from Kaira district, around the town of Anand, 427 kilometres away.",
+      "vo": "The milk came from Kaira district, around the town of Anand, four hundred and twenty-seven kilometres away.",
+      "start": 43.853,
+      "end": 48.569,
+      "duration": 4.716
+    },
+    {
+      "id": 12,
+      "scene": "T01_the_middleman_problem",
+      "caption": "A private dairy at Anand, Polson, supplied it, and farmers sold through contractors and middlemen.",
+      "vo": "A private dairy at Anand, Polson, supplied it, and farmers sold through contractors and middlemen.",
+      "start": 48.969,
+      "end": 53.845,
+      "duration": 4.876
+    },
+    {
+      "id": 13,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Nobody had fixed what the farmers would be paid.",
+      "vo": "Nobody had fixed what the farmers would be paid.",
+      "start": 54.245,
+      "end": 56.383,
+      "duration": 2.138
+    },
+    {
+      "id": 14,
+      "scene": "T01_the_middleman_problem",
+      "caption": "On 4 January 1946, farmers' leaders called a meeting at Samarkha village.",
+      "vo": "On the fourth of January, nineteen forty-six, farmers' leaders called a meeting at Samarkha village.",
+      "start": 56.933,
+      "end": 61.408,
+      "duration": 4.475
+    },
+    {
+      "id": 15,
+      "scene": "T01_the_middleman_problem",
+      "caption": "They demanded a co-operative of their own, and called a milk strike to press it.",
+      "vo": "They demanded a co-operative of their own, and called a milk strike to press it.",
+      "start": 61.808,
+      "end": 65.36,
+      "duration": 3.553
+    },
+    {
+      "id": 16,
+      "scene": "T01_the_middleman_problem",
+      "caption": "For fifteen days, not a drop of milk was sold to the milk merchants.",
+      "vo": "For fifteen days, not a drop of milk was sold to the milk merchants.",
+      "start": 65.76,
+      "end": 68.554,
+      "duration": 2.794
+    },
+    {
+      "id": 17,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Bombay's milk commissioner accepted the farmers' demand.",
+      "vo": "Bombay's milk commissioner accepted the farmers' demand.",
+      "start": 69.104,
+      "end": 71.794,
+      "duration": 2.69
+    },
+    {
+      "id": 18,
+      "scene": "T01_the_middleman_problem",
+      "caption": "On 14 December 1946, their union was registered: the Kaira District Co-operative Milk Producers' Union.",
+      "vo": "On the fourteenth of December, nineteen forty-six, their union was registered: the Kaira District Co-operative Milk Producers' Union.",
+      "start": 72.194,
+      "end": 77.7,
+      "duration": 5.506
+    },
+    {
+      "id": 19,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Its founding chairman was Tribhuvandas Patel.",
+      "vo": "Its founding chairman was Tribhuvandas Patel.",
+      "start": 78.1,
+      "end": 80.537,
+      "duration": 2.437
+    },
+    {
+      "id": 20,
+      "scene": "T01_the_middleman_problem",
+      "caption": "In June 1948, the union began pasteurising milk for Bombay, from just those two village societies.",
+      "vo": "In June nineteen forty-eight, the union began pasteurising milk for Bombay, from just those two village societies.",
+      "start": 81.037,
+      "end": 85.951,
+      "duration": 4.914
+    },
+    {
+      "id": 21,
+      "scene": "T01_the_middleman_problem",
+      "caption": "By the end of 1948, 432 farmers had joined, and it handled 5,000 litres a day.",
+      "vo": "By the end of nineteen forty-eight, four hundred and thirty-two farmers had joined, and it handled five thousand litres a day.",
+      "start": 86.401,
+      "end": 91.837,
+      "duration": 5.436
+    },
+    {
+      "id": 22,
+      "scene": "T01_the_middleman_problem",
+      "caption": "Twenty times as much, in about six months.",
+      "vo": "Twenty times as much, in about six months.",
+      "start": 92.237,
+      "end": 94.448,
+      "duration": 2.21
+    },
+    {
+      "id": 23,
+      "scene": "T01_the_middleman_problem",
+      "caption": "And more milk was about to become a problem.",
+      "vo": "And more milk was about to become a problem.",
+      "start": 94.948,
+      "end": 96.757,
+      "duration": 1.809
+    },
+    {
+      "id": 24,
+      "scene": "T02_the_winter_flood",
+      "caption": "In May 1949, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
+      "vo": "In May nineteen forty-nine, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
+      "start": 99.557,
+      "end": 105.639,
+      "duration": 6.082
+    },
+    {
+      "id": 25,
+      "scene": "T02_the_winter_flood",
+      "caption": "He stayed to help the union, becoming its manager in 1950, and later its general manager.",
+      "vo": "He stayed to help the union, becoming its manager in nineteen fifty, and later its general manager.",
+      "start": 106.039,
+      "end": 111.153,
+      "duration": 5.115
+    },
+    {
+      "id": 26,
+      "scene": "T02_the_winter_flood",
+      "caption": "The union's trouble was the buffalo.",
+      "vo": "The union's trouble was the buffalo.",
+      "start": 111.653,
+      "end": 113.108,
+      "duration": 1.454
+    },
+    {
+      "id": 27,
+      "scene": "T02_the_winter_flood",
+      "caption": "In winter, buffaloes gave about two and a half times their summer milk.",
+      "vo": "In winter, buffaloes gave about two and a half times their summer milk.",
+      "start": 113.458,
+      "end": 116.795,
+      "duration": 3.338
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_winter_flood",
+      "caption": "By 1953, the farmers had nowhere steady to sell the extra winter milk.",
+      "vo": "By nineteen fifty-three, the farmers had nowhere steady to sell the extra winter milk.",
+      "start": 117.195,
+      "end": 120.964,
+      "duration": 3.768
+    },
+    {
+      "id": 29,
+      "scene": "T02_the_winter_flood",
+      "caption": "Fresh milk spoils. Milk powder and butter keep.",
+      "vo": "Fresh milk spoils. Milk powder and butter keep.",
+      "start": 121.414,
+      "end": 124.2,
+      "duration": 2.787
+    },
+    {
+      "id": 30,
+      "scene": "T02_the_winter_flood",
+      "caption": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
+      "vo": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
+      "start": 124.65,
+      "end": 128.316,
+      "duration": 3.665
+    },
+    {
+      "id": 31,
+      "scene": "T02_the_winter_flood",
+      "caption": "A dairy technologist, H. M. Dalaya, and his team found a way to do it.",
+      "vo": "A dairy technologist, H. M. Duh-laa-ya, and his team found a way to do it.",
+      "start": 128.716,
+      "end": 132.828,
+      "duration": 4.112
+    },
+    {
+      "id": 32,
+      "scene": "T02_the_winter_flood",
+      "caption": "UNICEF, New Zealand under the Colombo Plan, and FAO experts helped build a fifty lakh rupee plant.",
+      "vo": "UNICEF, New Zealand under the Colombo Plan, and experts from the F A O helped build a fifty lakh rupee plant.",
+      "start": 133.278,
+      "end": 138.768,
+      "duration": 5.49
+    },
+    {
+      "id": 33,
+      "scene": "T02_the_winter_flood",
+      "caption": "It was completed on 31 October 1955, making powder and butter from buffalo milk.",
+      "vo": "It was completed on the thirty-first of October, nineteen fifty-five, making powder and butter from buffalo milk.",
+      "start": 139.168,
+      "end": 144.717,
+      "duration": 5.549
+    },
+    {
+      "id": 34,
+      "scene": "T02_the_winter_flood",
+      "caption": "Amul says it was the first plant in the world to do that.",
+      "vo": "Amool says it was the first plant in the world to do that.",
+      "start": 145.117,
+      "end": 147.698,
+      "duration": 2.581
+    },
+    {
+      "id": 35,
+      "scene": "T02_the_winter_flood",
+      "caption": "Now the union could take its farmers' milk all year, and keep prices steadier.",
+      "vo": "Now the union could take its farmers' milk all year, and keep prices steadier.",
+      "start": 148.148,
+      "end": 152.269,
+      "duration": 4.121
+    },
+    {
+      "id": 36,
+      "scene": "T02_the_winter_flood",
+      "caption": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
+      "vo": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
+      "start": 152.719,
+      "end": 156.389,
+      "duration": 3.671
+    },
+    {
+      "id": 37,
+      "scene": "T02_the_winter_flood",
+      "caption": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
+      "vo": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
+      "start": 156.889,
+      "end": 161.946,
+      "duration": 5.057
+    },
+    {
+      "id": 38,
+      "scene": "T02_the_winter_flood",
+      "caption": "One district now had a dairy that worked. Its real strength was not the dryer.",
+      "vo": "One district now had a dairy that worked. Its real strength was not the dryer.",
+      "start": 162.446,
+      "end": 165.845,
+      "duration": 3.398
+    },
+    {
+      "id": 39,
+      "scene": "T03_the_anand_pattern",
+      "caption": "It was who owned what.",
+      "vo": "It was who owned what.",
+      "start": 168.645,
+      "end": 169.967,
+      "duration": 1.322
+    },
+    {
+      "id": 40,
+      "scene": "T03_the_anand_pattern",
+      "caption": "A farmer buys a share in the village society, and pours milk there every day.",
+      "vo": "A farmer buys a share in the village society, and pours milk there every day.",
+      "start": 170.417,
+      "end": 173.856,
+      "duration": 3.439
+    },
+    {
+      "id": 41,
+      "scene": "T03_the_anand_pattern",
+      "caption": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
+      "vo": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
+      "start": 174.256,
+      "end": 178.544,
+      "duration": 4.288
+    },
+    {
+      "id": 42,
+      "scene": "T03_the_anand_pattern",
+      "caption": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
+      "vo": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
+      "start": 178.944,
+      "end": 183.253,
+      "duration": 4.309
+    },
+    {
+      "id": 43,
+      "scene": "T03_the_anand_pattern",
+      "caption": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
+      "vo": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
+      "start": 183.703,
+      "end": 188.4,
+      "duration": 4.698
+    },
+    {
+      "id": 44,
+      "scene": "T03_the_anand_pattern",
+      "caption": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
+      "vo": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
+      "start": 188.85,
+      "end": 194.262,
+      "duration": 5.412
+    },
+    {
+      "id": 45,
+      "scene": "T03_the_anand_pattern",
+      "caption": "The unions own a state federation, which sells everything under one brand.",
+      "vo": "The unions own a state federation, which sells everything under one brand.",
+      "start": 194.662,
+      "end": 198.379,
+      "duration": 3.716
+    },
+    {
+      "id": 46,
+      "scene": "T03_the_anand_pattern",
+      "caption": "Who runs it? Professionals, answerable to boards the farmers elect.",
+      "vo": "Who runs it? Professionals, answerable to boards the farmers elect.",
+      "start": 198.829,
+      "end": 202.308,
+      "duration": 3.479
+    },
+    {
+      "id": 47,
+      "scene": "T03_the_anand_pattern",
+      "caption": "In 1964, by his own account, Kurien put it simply: they can hire me, they can fire me.",
+      "vo": "In nineteen sixty-four, by his own account, Kurien put it simply: they can hire me, they can fire me.",
+      "start": 202.708,
+      "end": 208.165,
+      "duration": 5.457
+    },
+    {
+      "id": 48,
+      "scene": "T03_the_anand_pattern",
+      "caption": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
+      "vo": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
+      "start": 208.715,
+      "end": 213.913,
+      "duration": 5.198
+    },
+    {
+      "id": 49,
+      "scene": "T03_the_anand_pattern",
+      "caption": "Today the pyramid has 36 lakh farmers, about 18,600 village societies, 18 unions and one federation.",
+      "vo": "Today the pyramid has thirty-six lakh farmers, about eighteen thousand six hundred village societies, eighteen unions, and one federation.",
+      "start": 214.413,
+      "end": 221.564,
+      "duration": 7.151
+    },
+    {
+      "id": 50,
+      "scene": "T03_the_anand_pattern",
+      "caption": "On average, about 194 farmers and 1,700 litres a day per society.",
+      "vo": "On average, that is about a hundred and ninety-four farmers, and seventeen hundred litres a day, per society.",
+      "start": 221.964,
+      "end": 227.659,
+      "duration": 5.695
+    },
+    {
+      "id": 51,
+      "scene": "T03_the_anand_pattern",
+      "caption": "Then the whole country copied it.",
+      "vo": "Then the whole country copied it.",
+      "start": 228.159,
+      "end": 229.648,
+      "duration": 1.489
+    },
+    {
+      "id": 52,
+      "scene": "T04_operation_flood",
+      "caption": "In 1964, the government decided to copy the model nationally.",
+      "vo": "In nineteen sixty-four, the government decided to copy the model nationally.",
+      "start": 232.448,
+      "end": 236.028,
+      "duration": 3.58
+    },
+    {
+      "id": 53,
+      "scene": "T04_operation_flood",
+      "caption": "The National Dairy Development Board was set up at Anand in 1965.",
+      "vo": "The National Dairy Development Board was set up at Anand in nineteen sixty-five.",
+      "start": 236.428,
+      "end": 240.032,
+      "duration": 3.604
+    },
+    {
+      "id": 54,
+      "scene": "T04_operation_flood",
+      "caption": "India was short of milk. In 1968-69, it produced 21.2 million tonnes.",
+      "vo": "India was short of milk. In nineteen sixty-eight sixty-nine, it produced twenty-one point two million tonnes.",
+      "start": 240.482,
+      "end": 246.203,
+      "duration": 5.722
+    },
+    {
+      "id": 55,
+      "scene": "T04_operation_flood",
+      "caption": "By 1970, milk per person had fallen to 107 grams a day.",
+      "vo": "By nineteen seventy, milk per person had fallen to a hundred and seven grams a day.",
+      "start": 246.603,
+      "end": 250.212,
+      "duration": 3.608
+    },
+    {
+      "id": 56,
+      "scene": "T04_operation_flood",
+      "caption": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
+      "vo": "Operation Flood began that year, and its first phase was paid for in an unusual way.",
+      "start": 250.662,
+      "end": 254.63,
+      "duration": 3.968
+    },
+    {
+      "id": 57,
+      "scene": "T04_operation_flood",
+      "caption": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
+      "vo": "Milk powder and butter oil, gifted by the European Economic Community through the World Food Programme, were sold in India.",
+      "start": 255.08,
+      "end": 261.102,
+      "duration": 6.023
+    },
+    {
+      "id": 58,
+      "scene": "T04_operation_flood",
+      "caption": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
+      "vo": "The money built co-operative dairies in eighteen milksheds, linked to the four metro cities.",
+      "start": 261.502,
+      "end": 265.104,
+      "duration": 3.602
+    },
+    {
+      "id": 59,
+      "scene": "T04_operation_flood",
+      "caption": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
+      "vo": "Kurien's rule: outside help should prime the pump, not create a disabling dependence.",
+      "start": 265.504,
+      "end": 269.682,
+      "duration": 4.178
+    },
+    {
+      "id": 60,
+      "scene": "T04_operation_flood",
+      "caption": "In 1973, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
+      "vo": "In nineteen seventy-three, six Gujarat unions formed the Gujarat Co-operative Milk Marketing Federation.",
+      "start": 270.132,
+      "end": 275.112,
+      "duration": 4.979
+    },
+    {
+      "id": 61,
+      "scene": "T04_operation_flood",
+      "caption": "Later, World Bank loans were added.",
+      "vo": "Later, World Bank loans were added.",
+      "start": 275.512,
+      "end": 277.185,
+      "duration": 1.673
+    },
+    {
+      "id": 62,
+      "scene": "T04_operation_flood",
+      "caption": "When it ended in 1996, there were about 73,000 village co-operatives. The cost: about 1,700 crore rupees.",
+      "vo": "When it ended in nineteen ninety-six, there were about seventy-three thousand village co-operatives. The cost: about seventeen hundred crore rupees.",
+      "start": 277.585,
+      "end": 284.77,
+      "duration": 7.185
+    },
+    {
+      "id": 63,
+      "scene": "T04_operation_flood",
+      "caption": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
+      "vo": "A World Bank review found that dairy growth rose from under one percent a year to over four.",
+      "start": 285.22,
+      "end": 289.342,
+      "duration": 4.122
+    },
+    {
+      "id": 64,
+      "scene": "T04_operation_flood",
+      "caption": "By 1998, India was the world's largest milk producer.",
+      "vo": "By nineteen ninety-eight, India was the world's largest milk producer.",
+      "start": 289.792,
+      "end": 293.131,
+      "duration": 3.338
+    },
+    {
+      "id": 65,
+      "scene": "T04_operation_flood",
+      "caption": "In 2025-26, it produced 253.81 million tonnes, about twelve times as much as before Operation Flood.",
+      "vo": "In twenty twenty-five twenty-six, it produced two hundred and fifty-three point eight one million tonnes, about twelve times as much as before Operation Flood.",
+      "start": 293.531,
+      "end": 301.372,
+      "duration": 7.841
+    },
+    {
+      "id": 66,
+      "scene": "T04_operation_flood",
+      "caption": "It now makes a whole year of that old output in about a month.",
+      "vo": "It now makes a whole year of that old output in about a month.",
+      "start": 301.772,
+      "end": 304.387,
+      "duration": 2.615
+    },
+    {
+      "id": 67,
+      "scene": "T04_operation_flood",
+      "caption": "Milk available per person: 492 grams a day, against a world average of 333.",
+      "vo": "Milk available per person: four hundred and ninety-two grams a day, against a world average of three hundred and thirty-three.",
+      "start": 304.837,
+      "end": 310.351,
+      "duration": 5.515
+    },
+    {
+      "id": 68,
+      "scene": "T04_operation_flood",
+      "caption": "So what did the Gujarat federation become?",
+      "vo": "So what did the Gujarat federation become?",
+      "start": 310.901,
+      "end": 312.915,
+      "duration": 2.013
+    },
+    {
+      "id": 69,
+      "scene": "T05_amul_today",
+      "caption": "Here is Amul by its own latest full-year figures, for 2025-26, released on 5 April 2026.",
+      "vo": "Here is Amul by its own latest full-year figures, for twenty twenty-five twenty-six, released on the fifth of April, twenty twenty-six.",
+      "start": 315.715,
+      "end": 322.765,
+      "duration": 7.051
+    },
+    {
+      "id": 70,
+      "scene": "T05_amul_today",
+      "caption": "The federation's own sales: 73,450 crore rupees, up 11.4%.",
+      "vo": "The federation's own sales: seventy-three thousand four hundred and fifty crore rupees, up eleven point four percent.",
+      "start": 323.215,
+      "end": 328.072,
+      "duration": 4.857
+    },
+    {
+      "id": 71,
+      "scene": "T05_amul_today",
+      "caption": "Everything sold under the Amul brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
+      "vo": "Everything sold under the Amool brand, unions included: over one lakh crore rupees. Over ten billion dollars.",
+      "start": 328.472,
+      "end": 334.068,
+      "duration": 5.596
+    },
+    {
+      "id": 72,
+      "scene": "T05_amul_today",
+      "caption": "Thirty-six lakh farmers, eighteen unions, about 3.1 crore litres of milk a day.",
+      "vo": "Thirty-six lakh farmers, eighteen unions, about three point one crore litres of milk a day.",
+      "start": 334.518,
+      "end": 338.963,
+      "duration": 4.445
+    },
+    {
+      "id": 73,
+      "scene": "T05_amul_today",
+      "caption": "After inflation, the federation's sales are about fifteen times its first year's.",
+      "vo": "After inflation, the federation's sales are about fifteen times its first year's.",
+      "start": 339.413,
+      "end": 343.945,
+      "duration": 4.532
+    },
+    {
+      "id": 74,
+      "scene": "T05_amul_today",
+      "caption": "Where does the money go? In November 2026, the federation said 80% of what consumers pay goes back to farmers.",
+      "vo": "Where does the money go? In November twenty twenty-six, the federation said eighty percent of what consumers pay goes back to farmers.",
+      "start": 344.395,
+      "end": 350.322,
+      "duration": 5.926
+    },
+    {
+      "id": 75,
+      "scene": "T05_amul_today",
+      "caption": "That is its own figure, not an independent audit.",
+      "vo": "That is its own figure, not an independent audit.",
+      "start": 350.722,
+      "end": 353.074,
+      "duration": 2.352
+    },
+    {
+      "id": 76,
+      "scene": "T05_amul_today",
+      "caption": "And for all that size, it handles only about one litre in every twenty of India's milk.",
+      "vo": "And for all that size, it handles only about one litre in every twenty of India's milk.",
+      "start": 353.574,
+      "end": 357.822,
+      "duration": 4.248
+    },
+    {
+      "id": 77,
+      "scene": "T05_amul_today",
+      "caption": "So why did it work, and where does it fall short?",
+      "vo": "So why did it work, and where does it fall short?",
+      "start": 358.322,
+      "end": 361.042,
+      "duration": 2.721
+    },
+    {
+      "id": 78,
+      "scene": "T06_why_it_worked",
+      "caption": "It worked because the farmers owned the whole route to the customer: the dairy, the brand, the market.",
+      "vo": "It worked because the farmers owned the whole route to the customer: the dairy, the brand, the market.",
+      "start": 363.842,
+      "end": 368.724,
+      "duration": 4.882
+    },
+    {
+      "id": 79,
+      "scene": "T06_why_it_worked",
+      "caption": "The technology fitted their milk, the unions sold as one, and managers answered to elected farmers.",
+      "vo": "The technology fitted their milk, the unions sold as one, and managers answered to elected farmers.",
+      "start": 369.174,
+      "end": 374.385,
+      "duration": 5.211
+    },
+    {
+      "id": 80,
+      "scene": "T06_why_it_worked",
+      "caption": "But it did not work alone. Outside money helped at both big moments: the powder plant, and Operation Flood.",
+      "vo": "But it did not work alone. Outside money helped at both big moments: the powder plant, and Operation Flood.",
+      "start": 374.885,
+      "end": 380.246,
+      "duration": 5.361
+    },
+    {
+      "id": 81,
+      "scene": "T06_why_it_worked",
+      "caption": "The economist Sudha Narayanan notes that Indian dairy was sheltered from global competition.",
+      "vo": "The economist Sudha Narayanan notes that Indian dairy was sheltered from global competition.",
+      "start": 380.696,
+      "end": 385.691,
+      "duration": 4.995
+    },
+    {
+      "id": 82,
+      "scene": "T06_why_it_worked",
+      "caption": "Copies did not succeed everywhere. A World Bank review pointed to state interference; others to politics, culture and caste.",
+      "vo": "Copies did not succeed everywhere. A World Bank review pointed to state interference; others to politics, culture and caste.",
+      "start": 386.141,
+      "end": 392.868,
+      "duration": 6.727
+    },
+    {
+      "id": 83,
+      "scene": "T06_why_it_worked",
+      "caption": "Narayanan also writes that Operation Flood increased the burden on women.",
+      "vo": "Narayanan also writes that Operation Flood increased the burden on women.",
+      "start": 393.318,
+      "end": 396.757,
+      "duration": 3.439
+    },
+    {
+      "id": 84,
+      "scene": "T06_why_it_worked",
+      "caption": "Observers she cites say co-operatives such as Amul can behave like multinationals in other states' markets.",
+      "vo": "Observers she cites say co-operatives such as Amul can behave like multinationals in other states' markets.",
+      "start": 397.207,
+      "end": 402.482,
+      "duration": 5.275
+    },
+    {
+      "id": 85,
+      "scene": "T06_why_it_worked",
+      "caption": "In the end, a majority of the federation's own board moved against Kurien, and he resigned as chairman.",
+      "vo": "In the end, a majority of the federation's own board moved against Kurien, and he resigned as chairman.",
+      "start": 402.982,
+      "end": 407.401,
+      "duration": 4.42
+    },
+    {
+      "id": 86,
+      "scene": "T06_why_it_worked",
+      "caption": "Costs bite too. In December 2026, Amul Dairy raised its price per kilo of fat by 2.3%.",
+      "vo": "Costs bite too. In December twenty twenty-six, Amul Dairy raised its price per kilo of fat by two point three percent.",
+      "start": 407.951,
+      "end": 414.061,
+      "duration": 6.11
+    },
+    {
+      "id": 87,
+      "scene": "T06_why_it_worked",
+      "caption": "In the same report, a seventy-kilo bag of cattle feed rose 11.6%.",
+      "vo": "In the same report, a seventy-kilo bag of cattle feed rose eleven point six percent.",
+      "start": 414.461,
+      "end": 418.658,
+      "duration": 4.197
+    },
+    {
+      "id": 88,
+      "scene": "T06_why_it_worked",
+      "caption": "Kurien himself warned: Operation Flood is not an all purpose poverty removal program.",
+      "vo": "Kurien himself warned: Operation Flood is not an all purpose poverty removal program.",
+      "start": 419.158,
+      "end": 423.574,
+      "duration": 4.416
+    },
+    {
+      "id": 89,
+      "scene": "T06_why_it_worked",
+      "caption": "So what can anyone take from it? Four plain lessons.",
+      "vo": "So what can anyone take from it? Four plain lessons.",
+      "start": 424.174,
+      "end": 427.499,
+      "duration": 3.325
+    },
+    {
+      "id": 90,
+      "scene": "T06_why_it_worked",
+      "caption": "Whoever owns the route to the customer keeps most of the value.",
+      "vo": "Whoever owns the route to the customer keeps most of the value.",
+      "start": 427.949,
+      "end": 430.685,
+      "duration": 2.736
+    },
+    {
+      "id": 91,
+      "scene": "T06_why_it_worked",
+      "caption": "Small producers gain bargaining power when they pool.",
+      "vo": "Small producers gain bargaining power when they pool.",
+      "start": 431.085,
+      "end": 433.359,
+      "duration": 2.273
+    },
+    {
+      "id": 92,
+      "scene": "T06_why_it_worked",
+      "caption": "Fixing a real bottleneck matters more than a slogan.",
+      "vo": "Fixing a real bottleneck matters more than a slogan.",
+      "start": 433.759,
+      "end": 436.343,
+      "duration": 2.584
+    },
+    {
+      "id": 93,
+      "scene": "T06_why_it_worked",
+      "caption": "And a big claim deserves its source and its date.",
+      "vo": "And a big claim deserves its source and its date.",
+      "start": 436.743,
+      "end": 439.308,
+      "duration": 2.565
+    },
+    {
+      "id": 94,
+      "scene": "T06_why_it_worked",
+      "caption": "It began with two village societies, and about 250 litres a day.",
+      "vo": "It began with two village societies, and about two hundred and fifty litres a day.",
+      "start": 442.308,
+      "end": 446.278,
+      "duration": 3.97
+    },
+    {
+      "id": 95,
+      "scene": "T06_why_it_worked",
+      "caption": "Eighty years on: about 18,600 village societies, and 3.1 crore litres of milk a day, by many hands.",
+      "vo": "Eighty years on: about eighteen thousand six hundred village societies, and three point one crore litres of milk a day, by many hands.",
+      "start": 446.728,
+      "end": 452.857,
+      "duration": 6.13
+    }
+  ]
+}

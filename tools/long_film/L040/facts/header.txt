@@ -1,0 +1,21 @@
+L040_amul facts: HOW DID AMUL START? 250 LITRES A DAY TO 3.1 CRORE LITRES (16:9 long film, 1920x1080; airs Fri 5 Feb 2027,
+23:30 IST). Pillar: business. Currency INR (lakh / crore). India audience first; global viewers welcome.
+
+THIS FILE = (1) the research file's docstring VERBATIM (every source tag: [AMULDAIRY-HIST], [GCMMF-FY26], [NDDB-OF] ...), then
+(2) THE MODEL BLOCK: pipeline/specs/L040_amul_research.py lines 263-807 copied VERBATIM (constants, source comments, derived
+values, TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS). LATER STAGES
+NEVER CHANGE IT. Then (3) the stage-1 FILM BLOCK: every on-screen string and spoken figure of the film, computed from the MODEL
+BLOCK and asserted (no new research). Later stages add their own blocks at the END (above the "later stages" line) with
+insert_block40_sN.py, and never re-run assemble_facts40.py. `python3 films/L040_amul/facts.py` re-runs every assert.
+
+CARE (short form; the full text is the MODEL BLOCK's CARE / LEFT_OUT): NO POLITICS (no minister, party, CM, President or PM; "the
+government" of Bombay / of India with dates; the leaders who called the Samarkha meeting, who laid the 1954 stone, who opened the
+plant, the 1964 visit: OUT). Tribhuvandas Patel = founding chairman (role only). Verghese Kurien = "an engineer who became the
+union's general manager" (roles and dates). H. M. Dalaya = dairy technologist. Living people by role and their own published words.
+NO HERO WORSHIP, no honorifics; many hands. FOLKLORE OUT. "about 250 litres" (never 247); "two village societies when it began
+pasteurising in June 1948"; GCMMF's founding turnover Rs 121 crore with its source; "first in the world" only as "Amul says".
+THE DATE RULE: every "today" figure carries its date and source ON SCREEN (SRC_FY26, SRC_BAHS, SRC_80, SRC_WEB). THE RUPEE SHARE
+always attributed ("GCMMF says ... 11 Nov 2026"; its own figure, not an audit). DIFFERENT MEASURES labelled, never joined: litres
+vs tonnes; availability vs consumption; GCMMF's own sales vs the Amul brand's; FAO 22% vs DAHD 25%. Money nominal unless COMPUTED.
+NO INVESTMENT ANGLE ("For education only"; a co-operative, not listed). No Amul logo, mascot or ads; no portraits; drawn cans
+generic. A RECREATION card quotes only words in this file.

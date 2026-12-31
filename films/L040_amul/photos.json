@@ -1,0 +1,18 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "photo_leads_not_fetched": {
+  "why": "31 Dec 2026: upload.wikimedia.org answered 429 to every file request (and 400 to non-standard thumbnail widths); api.openverse.org answered 429 ('expected available in 80710 seconds'). The world is drawn; later stages may retry ONCE (do not burn time). Use only CC BY / CC BY-SA (same licence noted) / CC0 / PD, LOOK at the file, write a .json credit in the assets/photos/*.json format, label honestly.",
+  "leads": [
+   {"file": "https://commons.wikimedia.org/wiki/File:Amul_Plant_at_Anand.jpg", "licence": "CC BY-SA 3.0 (Notnarayan, 2009)", "label": "the Amul plant at Anand (silos); crop to the silos, logo never the hero", "fits": "2E or 5A"},
+   {"file": "https://commons.wikimedia.org/wiki/File:Delhi_Milk_Supply_Scheme_Milk_cans_arriving_by_train_daily_1951.jpg", "licence": "public domain in India (Photo Division, 1951); note the missing US PD tag", "label": "A CITY MILK SCHEME (DELHI), 1951 - never 'Bombay'", "fits": "4C (city milk) as context only"},
+   {"file": "https://commons.wikimedia.org/wiki/File:Water_buffalo_with_suckling_calf,_near_Mehsana,_Gujarat,_India.jpg", "licence": "CC BY-SA 4.0 (Yann Forget, 2014)", "label": "BUFFALOES, GUJARAT", "fits": "2B"},
+   {"file": "https://commons.wikimedia.org/wiki/File:A_Railway_Milk_wagon_at_Renigunta_Junction.jpg", "licence": "CC BY-SA 4.0 (Adityamadhav83, 2019)", "label": "A RAIL MILK TANK WAGON (generic)", "fits": "4C (the milk grid)"},
+   {"file": "https://commons.wikimedia.org/wiki/File:Milk_collection_point_in_Tummikapalli,_Kothavalasa.jpg", "licence": "CC BY-SA 4.0 (Saiphani02, 2024)", "label": "A VILLAGE MILK COLLECTION POINT (Andhra Pradesh; generic)", "fits": "3A; LOOK for people first"}
+  ]
+ },
+ "recreations": [
+  {"id": "R1", "station": "1C", "item": "RecCard", "words": "No one had taken the trouble to fix the price of milk to be paid to the producers.", "source": "Amul Dairy (Kaira union), History page, amuldairy.com/history.php (undated; read 31 Dec 2026) [AMULDAIRY-HIST]", "label": "RECREATION · REAL WORDS"},
+  {"id": "R2", "station": "1D", "item": "RecCard", "words": "The farmers called a 'milk strike'. It lasted 15 days. Not a drop of milk was sold to the milk merchants.", "source": "Amul Dairy (Kaira union), History page [AMULDAIRY-HIST]", "label": "RECREATION · REAL WORDS"}
+ ]
+}

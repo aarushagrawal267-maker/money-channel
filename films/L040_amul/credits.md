@@ -1,0 +1,19 @@
+# L040_amul · credits (draft, stage 1; stage 4 rewrites it from the finished film)
+
+## Photos
+None. Every picture in the film is drawn in code (skia): the clay yard, the cans, the pools, the maps and the objects are
+generic illustrations, not records. No logo, mascot or advertisement of Amul / GCMMF is shown or imitated.
+
+## Recreations (typed in code; real words only)
+- R1 (1C): "No one had taken the trouble to fix the price of milk to be paid to the producers." - Amul Dairy (Kaira District
+  Co-operative Milk Producers' Union), History page, amuldairy.com/history.php (read 31 Dec 2026).
+- R2 (1D): "The farmers called a 'milk strike'. It lasted 15 days. Not a drop of milk was sold to the milk merchants." - the same page.
+
+## Fonts (SIL Open Font License 1.1; fonts/LICENSES.txt)
+Baloo Bhai 2 (Ek Type), Hind Vadodara (Indian Type Foundry), Rasa (Rosetta Type Foundry), from github.com/google/fonts.
+
+## Voice
+Narration generated with Chatterbox (Resemble AI, MIT licence), checked with faster-whisper.
+
+## Sources
+See meta.json `sources` and the research file pipeline/specs/L040_amul_sources.md (31 Dec 2026).

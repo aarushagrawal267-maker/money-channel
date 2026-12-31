@@ -1,0 +1,30 @@
+r"""L040_amul  HOW DID AMUL START? 250 LITRES A DAY TO 3.1 CRORE LITRES   16:9 long film (1920x1080),
+THE OTLA AT DAWN look: a Gujarati village milk society's collection yard seen from straight above at first light; six
+long raised otla platforms of hand-smoothed lipan clay with lime-washed borders (one per chapter; rows go DOWN; odd rows
+run left -> right, even rows right -> left), dark cart tracks with wheel ruts between them (under the burned captions),
+generic aluminium cans drying upside down, a brass lota on an indigo cloth, a coil of rope and a hand-cart between the
+stations, a painted indigo tin signboard (J: the chapter) and a black slate (U: the payoff chalked) at each row's end,
+long dawn shadows to the right and neem-leaf shadows drifting over the clay.
+THE UNIT: ONE CAN = 250 LITRES (the whole day of June 1948); ONE POOL = 10,000 CANS (an Olympic pool, 25 lakh litres).
+Stations are built from physical objects that move and change (cans that arrive in waves, sealed cans for the open
+questions, a milk route whose flow stops, day chits that flip, a rubber stamp, spilt milk); cream receipt chits for labels
+and sources only; lime paint on the clay for headings and figures. ONE accent: NEEL.
+
+Built in stages. This file is the SCAFFOLD: it makes the Film, the look, the board (items.OtlaBoard), the dawn light,
+the caption mask, the `ctx` every chapter gets, then calls chapters/ch01.py ... ch06.py and chapters/finale.py in order.
+A chapter module that does not exist yet is replaced by a placeholder (camera keys along its stations), so the film always
+builds and any chapter can be probed.
+
+    READ STATE.md AND LAYOUT.md FIRST.  One chapter = one module:  chapters/chNN.py  ->  build(film, doc, ctx)
+
+The board (world px; 4K px at zoom 1, a 16:9 frame at zoom z shows 3840/z x 2160/z; station 1A = (0, 0)):
+    Row r = chapter r at y = (r - 1) * 3000. A station's content box is 3660 x 1580 centred on it (x +- 1830,
+    y - 800 .. y + 780); its platform's clay ends at y + 960 and the cart track below it (the bottom of the frame at the
+    station zoom, under the captions) runs to the next platform's top at y + 1850. Stations c = 0..5 at x = c * 5400;
+    props half-way between. Odd chapters travel RIGHT (station A at x = 0), even chapters LEFT (station A at x = 27,000).
+    The J signboards (chapter titles) and U slates (the payoff chalked as the chapter ends) lie in the end bays at x = -5400
+    and x = 32,400: chapter n's U slate at the END of its row, chapter n+1's J board right BELOW it at the START of the next
+    row. Between two chapters scene.py owns the camera (the TURN, in the 2.8 s pause): the payoff is chalked on the U
+    slate, the camera glides down across the cart track to the next J board, its numeral is repainted neel, then the
+    chapter takes over.
+"""

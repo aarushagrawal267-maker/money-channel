@@ -1,0 +1,20 @@
+L040_amul fonts (all from the google/fonts repository, fetched 31 Dec 2026; static instances made with fontTools
+varLib.instancer where the source is a variable font). All SIL Open Font License 1.1 (the OFL texts are in the same
+google/fonts folders). Baloo Bhai 2 and Hind Vadodara are the GUJARATI members of their families (Latin + Gujarati);
+Rasa is a Gujarati + Latin text face.
+fig.ttf:    Baloo Bhai 2, static instance wght 800, Copyright 2019 The Baloo 2 Project Authors (Ek Type),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/baloobhai2/BalooBhai2%5Bwght%5D.ttf
+            (hero figures lime-painted on the clay, plaque numerals; caps 0.61 em; has ₹ ≈ × · – → ½ ⅓)
+head.ttf:   Baloo Bhai 2, static instance wght 700, same source and licence (headings, plaque titles, the question)
+cond.ttf:   Hind Vadodara SemiBold, Copyright 2015 Indian Type Foundry,
+            https://raw.githubusercontent.com/google/fonts/main/ofl/hindvadodara/HindVadodara-SemiBold.ttf
+            (labels, notes, tags; caps 0.67 em; has ₹ ≈ × · – ½; NO → ⅓: write "TO", use items.Arrow)
+condb.ttf:  Hind Vadodara Bold, same family and licence, .../ofl/hindvadodara/HindVadodara-Bold.ttf
+label.ttf:  Hind Vadodara Bold (as condb)
+labelm.ttf: Hind Vadodara Medium, same family and licence, .../ofl/hindvadodara/HindVadodara-Medium.ttf
+serif.ttf:  Rasa, static instance wght 500, Copyright 2015 Rosetta Type Foundry (David Březina, Anna Giedryś),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/rasa/Rasa%5Bwght%5D.ttf (typed RECREATION cards; caps
+            0.58 em; has ₹ ≈ × · – → ½)
+serifb.ttf: Rasa, static instance wght 700, same source and licence
+hand.ttf / cond fallbacks: whatever get_fonts.py fetches for roles not listed here (not used by this film's items).
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf
