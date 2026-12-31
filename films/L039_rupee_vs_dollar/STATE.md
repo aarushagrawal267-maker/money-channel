@@ -1,8 +1,9 @@
 # L039_rupee_vs_dollar: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (31 Dec 2026 UTC): facts, script, the voice (built, checked, three lines re-voiced, FROZEN), meta.json,
-photos, LAYOUT.md, the scaffold and chapter I built to the full standard and reviewed. Chapters II-VI and the finale are
-placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+STATE: STAGE 2 DONE (31 Dec 2026 UTC): chapters II and III (lines 25-51) built to chapter I's standard, probed, checked and
+reviewed in 720p drafts (see "Done (stage 2)"). Stage 1 (facts, script, the FROZEN voice, meta.json, photos, LAYOUT.md, the
+scaffold, chapter I) is unchanged. Chapters IV-VI and the finale are placeholders (the film builds and probes end to end).
+Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:41.7 (461.691 s)**, 97 lines, **1,371 spoken words** (by `split()` of `spoken`), 6 takes (= the 6
 chapters; lines 96-97, the finale, are inside take 6). **"Why Does the Rupee Keep Falling? And Is a Weaker Rupee Bad?"**
@@ -108,6 +109,151 @@ SNAPS in 1991, a brass bar that shortens, tied ledgers for the open questions, a
 paper slips for labels and sources only; ink printed on the cotton for headings and figures. **ONE accent: PEACOCK** (a deep
 peacock blue-green). Type: Eczar (fig / head), Martel Sans (cond / condb / label), Martel (serif), Kalam (hand). New for the
 channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 2, 31 Dec 2026)
+
+- `chapters/ch02.py` and `chapters/ch03.py` (below); hero / typed of lines 25-51 (`heroes39_s2.py`; make_beats **0 warnings**;
+  text / spoken / gap_after of all 97 lines asserted unchanged; the frozen voice files' md5s re-checked OK against
+  `tools/long_film/L039/voice_hash.txt`); a **STAGE-2 BLOCK** at the end of `facts.py` (`insert_block39_s2.py` +
+  `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<< STAGE-2 BLOCK END`, above the "later stages" line; the
+  MODEL and FILM BLOCKS untouched: the script asserts everything outside the block equals stage 1's md5 774160bc...).
+  **md5 of facts.py after stage 2: f100aa66ffe22360f65834e1b5412758** (= stage 3's protected base). The block holds every
+  on-screen string of II-III (`S2A_*` ... `S2F_*`, `S3A_*` ... `S3F_*`), dated source labels (`SRC_ES9192`, `SRC_RBI04`,
+  `SRC_RCF04`, `SRC_BUDGET91`, `SRC_MMD14`, `SRC_BOP26`, `SRC_SW26`, `SRC_PTI26`, `SRC_WB25`, `SRC_CPI`), the QUOTES (`S2A_Q`,
+  `S2B_Q`, `S2C_Q`, `S2E_Q`: each asserted word for word against the research docstring by `_q` / `_in_doc`), the token
+  counts (`S2D_TOK` 3.1 -> 0.975 / 584.6, `S3C_OUT_N` 13.4, `S3D_*_N`, `S3E_*_N`), the 1991 New York steps (`S2C_STEPS`,
+  `S2C_LAB` from DATED_RATES), the chart points (`S3B_YEARS` 1993, 2000, 2024, 2025; `S3B_GAP` / `S3B_RUP` = 1993 = 100,
+  asserted to end at 337 / 279 = G93), `S3B_BUY` (1 / 7.5 = 0.13 of a 1993 basket, COMPUTED), the 1960 check (`S3B_CHECK`
+  4.6% vs 3.3%), `S2D_X` ≈ 600× (fca_now_vs_1991), `S2D_975_SUB` −69% (fca_1991_fall), `S2C_NY` 18.3% (value_fall_1991_settled).
+  No new research; no figure typed by hand.
+- `items.py`: new items at the END (docstring lists them): `draw_token_rgb`, `TokenPile` (tokens in rows / columns, up or
+  down; keys pop new tokens in or slide extra ones away, `ghost_lost` dashed outlines, `segs` colour runs), `TokenFlight`,
+  `QuoteSheet` (a RECREATION sheet whose lines are grey rows until typed), `OilDrum`, `DashBox`, `CrateBack` (a GoldCrate
+  that comes back), `Dockets`, `ThreadLine` (a pinned thread = a chart line), `LooseThread` (1F's snapped thread lying loose),
+  `draw_basket` / `BasketRow` (ONE BASKET = 1993 PRICES), `AnswerLedger` (a Ledger answered with `open_t`; its tag leaves
+  the layout checks once untied: use it for 4B and 5E). Stage-1 items unchanged (only the stale L038 comment at the end
+  was replaced). `photos.json`: P02 (2B), P03 (3C), P04 (3A) placed with credits beside them (`used`); recreations R1-R6.
+
+### What chapter 2 contains (`chapters/ch02.py`, row 2, y 3,000, running LEFT, stations 2A..2F at x = 27,000 ... 0)
+
+- **2A (25-26) 1990 · GULF WAR**: the Economic Survey 1991-92's words typed on a RECREATION sheet on "ninety" ("The first signs
+  of the current payments crisis ... when the Gulf War led to a sharp increase in oil prices."), marked on "oil"; a steel oil
+  drum glints on "oil", OIL PRICES / UP SHARPLY (+ a peacock up-arrow) on "sharply"; FOREIGN CURRENCY ASSETS: 3.1 big brass
+  tokens drop in on "three" and **$3.1 BILLION** lands (AUG 1990 · RBI; ONE BRASS TOKEN = $1 BILLION); DRAINING and an arrow
+  on "drain" (no token moves: no undocumented amount is pictured).
+- **2B (27-28) MAY 1991**: **20 TONNES** on "twenty", LEASED TO SBI (on "leased") / FOR SALE ABROAD (on "State"), OPTION TO
+  REPURCHASE IN 6 MONTHS · ECONOMIC SURVEY 1991-92 (no buyer named); a crate of generic gold glints on "gold" and slides off
+  the gaddi on "abroad" (a dashed empty place: GONE ABROAD); P02 gold bars (GOLD BARS (ILLUSTRATIVE) · PHOTO: BRIAN GIESEN ·
+  CC BY 2.0); the Survey's "A default on payments, for the first time in our history had become a serious possibility in June
+  1991." typed on a RECREATION sheet on "Economic", marked on "default" / "serious". Never "bankrupt".
+- **2C (29-30) 1 & 3 JULY 1991**: 1F's ladder continues on its scale (D = 97.5, ₹0-₹30; the pale 1990 row: 1990 AVERAGE · ₹17.50
+  · WORLD BANK (IMF)); the 1991 row (28 JUN · ₹21.13, New York) steps on "first" (1 JUL · ₹23.09 flag) and on "third" (3 JUL ·
+  ₹26.28 flag), each flag landing with its step (RUPEES FOR $1 IN 1991 · NEW YORK RATE · FED H.10); **≈ 18%** on "eighteen" (OFF
+  THE RUPEE'S DOLLAR VALUE · RBI CHRONOLOGY; NEW YORK: 28 JUN TO 8 JUL = 18.3% · COMPUTED); the RBI's reason typed on a
+  RECREATION sheet on "reason" (RBI · REPORT ON CURRENCY AND FINANCE · 28 JAN 2004: "...in line with the inflation
+  differential with major trading partners ..."), marked on "inflation"; the slip FORCE 1 · PRICES / SEE III lights.
+- **2D (31-32) 12 JUL 1991** (chapter II's revealing move): the whip lands wide and pushes in to zoom 4.5 on 1990's 3.1 tokens
+  (small labels sized for that view: AUG 1990: $3.1 BILLION / $??? MILLION / 12 JUL 1991 · FOREIGN CURRENCY ASSETS · RBI); on
+  "seventy-five" they drain to **0.975 of ONE token** (the rest slide away, dashed outlines stay; **$975 MILLION**, −69% SINCE AUG
+  1990 · COMPUTED, ringed); the camera pulls back to the station as **584.6 tokens** of the same size pour in beside it ($584.6
+  BILLION · 18 DEC 2026 · SAME MEASURE · RBI) and **≈ 600×** · COMPUTED lands (the push-in labels fade; the hold's own labels come
+  in); **47 TONNES** on "forty-seven", SHIPPED BY THE RBI (on "shipped") · JULY 1991 · ECONOMIC SURVEY 1991-92; the second crate
+  rides a dashed peacock route off the station on "England", TO LONDON lights (ROUTE: ILLUSTRATION, NOT A MAP).
+- **2E (33-34) 24 JUL 1991**: the budget speech's words typed on a RECREATION sheet on "told" (BUDGET SPEECH · 24 JUL 1991 / THE
+  GOVERNMENT, IN PARLIAMENT; no speaker named: "The current level of foreign exchange reserves, in the range of Rs.2500 crores,
+  would suffice to finance imports for a mere fortnight."), the fortnight marked on "mere"; 1B's two week slips light on
+  "fortnight" (**≈ 2 WEEKS**, ONE SQUARE = ONE WEEK OF IMPORTS); two dashed crate spots (MAY · 20 T / LEASED FOR SALE, JULY · 47 T
+  / PLEDGED); **≈ $600 MILLION** on "six" (RAISED BY THE GOLD, MAY AND JULY · ECONOMIC SURVEY 1991-92); the PLEDGED crate slides
+  back into its spot on "back", ringed (PLEDGED 47 T · BROUGHT BACK / BY FEB 1992 · ECONOMIC SURVEY 1991-92). The 20 t spot stays
+  empty (that gold was leased to be sold; only the pledged gold came back).
+- **2F (35-37) MARCH 1992 · LERMS / 1 MAR 1993 · ONE RATE**: ten cream dockets split on "sixty": 6 with a peacock band (**60%** ·
+  AT MARKET RATES), 4 slide apart with a brass band (**40%** · AT THE OFFICIAL RATE) (ONE SLIP = 10% OF EXCHANGE EARNINGS · RBI ·
+  28 JAN 2004); 1F's snapped thread lies loose by a cut brass weight, NO PEG · NO BAND on "one"; the 1993 row (D = 60, ₹0-₹35)
+  fills on "first" (26 FEB 1993 · ₹30.27 flag, the dual rate's last day) and steps to **1 MAR 1993 · ₹33.50** on "one" (RUPEES FOR
+  $1 · NEW YORK RATE · FED H.10); UNIFIED / MARKET-DETERMINED · RBI on "market", MAR 1993 TO AUG 1995: ≈ ₹31.37 · RBI; a dashed
+  climbing arrow and a peacock "?" on "climbing"; NEXT: III · THE THREE FORCES; the peacock arrow out LEFT at E(37) - 0.05; Veil
+  at E(37) + 0.1. Then scene.py's turn (U2: CLOSED II · 1991 / ≈ 2 WEEKS OF IMPORTS · GOLD ABROAD / FROM 1 MAR 1993: THE MARKET;
+  J3).
+
+### What chapter 3 contains (`chapters/ch03.py`, row 3, y 6,000, running RIGHT, stations 3A..3F at x = 0 ... 27,000)
+
+- **3A (38-39) QUESTION A ANSWERED / FIRST FORCE: PRICES** (chapter III's revealing move): the camera arrives pushed in (zoom
+  2.1) on a NEW `AnswerLedger` "A" (1C's three stay tied): its string is untied and the cover opens on "move" (+0.25); in the
+  munim's pencil (Kalam) on its pages: A · the long climb: / 1 · prices (peacock, on "prices") / 2 · money flows / 3 · the
+  current account; ringed; the camera pulls back on "prices": the slip QUESTION A / WHY THE LONG CLIMB? / ANSWER: THREE FORCES,
+  FIRST FORCE: PRICES, P04 (AN INDIAN MARKET · PHOTO: SHANKAR S. · CC BY 2.0); ONE BASKET = PRICES IN 1993: India's row fills to
+  7.5 baskets on "seven" (**×7.5**), the US row to 2.2 on "two" (**×2.2**); CONSUMER PRICES, 1993 TO 2025 · COMPUTED / INDIA CPI:
+  WORLD BANK (IMF) / US CPI-U: BLS VIA FRED (2025: 11 MONTHS).
+- **3B (40-42) PRICE GAP VS RATE · 1993 = 100**: one axis from 0; two threads pinned (brass pins) only at the years with data for
+  both lines (1993, 2000, 2024, 2025; DOTS: THE YEARS WITH DATA FOR BOTH): the price gap (peacock) on "gap" to **337**, rupees
+  per dollar (dark, New York calendar averages) on "dollar" to **279**; **≈ 3.9% A YEAR** (PRICE GAP (INDIA ÷ US) · COMPUTED) on
+  "three", **≈ 3.3% A YEAR** (RUPEES PER $1 · COMPUTED) on "three"; CLOSE, BUT NOT THE SAME / THE RUPEE FELL A LITTLE LESS on
+  "close"; the HONESTY CHECK: FROM 1960 slip (RUPEE 4.6% A YEAR · GAP 3.3% / FIXED YEARS HELD IT UP, / THEN TWO DEVALUATIONS ·
+  COMPUTED) lights after "exact"; WHAT ₹1 BUYS IN INDIA · COMPUTED: a full basket (1993) and ≈ 0.13 of one (2025) on "buys".
+- **3C (43-45) SECOND FORCE: MONEY FLOWS**: P03 (THE FED, WASHINGTON · PHOTO: PEDRIK · CC BY 2.0); US RATES UP / OR FEAR on
+  "rates" / "fear"; **WED 22 MAY 2013** on "twenty-second", CAUSE, PER THE RBI: / THE FED'S TAPER SIGNAL / RBI · 28 JAN 2014 on
+  "hinted"; on "rushed" 13.4 tokens appear in a dashed INDIA tray and fly to beside the Fed (**OVER $13.4 BILLION OUT** · FII NET
+  OUTFLOWS · 22 MAY TO 3 SEP 2013 · RBI); **98 DAYS** on "ninety-eight"; the 2013 row (D = 42, ₹0-₹70) fills to 55.52 coins on
+  "fifty-five" (22 MAY · ₹55.52 flag) and steps to 68.36 on "sixty-eight" (**₹68.36** · 28 AUG 2013), RBI REFERENCE RATE · ONE
+  COIN = ₹1. The 2022 dated facts were not added (the station is full; optional in the brief).
+- **3D (46-48) THIRD FORCE: CURRENT ACCOUNT** (FY2025-26 (APR 2025 TO MAR 2026); ONE BRASS TOKEN = $1 BILLION; tokens 34 px in
+  columns of 8, the same in 3E: one scale): two EQUAL dashed trays from arrival (no size shown early); PAID OUT / EARNED light on
+  "spent" / "earned"; PAID OUT fills with petroleum tokens on "seventy-four" (PETROLEUM $173.9 BN · RBI · 8 JUN 2026) and gold-
+  coloured tokens on "seventy-two" (GOLD $72.0 BN · COMMERCE MINISTRY DATA VIA PTI), **= $245.9 BN** · COMPUTED; EARNED fills with
+  services tokens on "twenty-one" (**$421.3 BN** · SERVICES · RBI) and a peacock bracket over the software part on "software" (OF
+  WHICH SOFTWARE $221.4 BN · RBI SURVEY).
+- **3E (49-50) SENT HOME, AND THE BALANCE**: remittances as a SEPARATE stack in its own dashed tray, same tokens, on "fifty-one"
+  (**$150.7 BN** · PERSONAL REMITTANCES · WORLD BANK · CALENDAR 2025 / MOST OF ANY COUNTRY · 2.3× MEXICO · COMPUTED / A SEPARATE
+  STACK: NOT ADDED TO THE RBI'S FY FIGURES); DEFICIT: 25.2 tokens drop on "twenty-five", ringed (**$25.2 BN**), **= 0.6% OF GDP**
+  on "zero" (CURRENT-ACCOUNT DEFICIT · FY2025-26 · RBI / ALL GOODS, SERVICES, INCOME AND TRANSFERS).
+- **3F (51) QUESTION A, ANSWERED**: PRICES / = THE TREND (a dashed peacock line pinned across the station on "prices"); OIL · MONEY
+  FLOWS / = THE SWINGS (a dark thread winding around it on "Oil"), ILLUSTRATION · NOT DATA; NEXT: IV · WHAT THE RBI DOES; the
+  peacock arrow out RIGHT at E(51) - 0.05; Veil at E(51) + 0.1. Then scene.py's turn (U3: CLOSED III · THE THREE FORCES /
+  PRICES · MONEY FLOWS · CURRENT ACCOUNT / PRICES SET THE TREND; J4 -> chapter 4's placeholder).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` (a still per line + 7 extras: the turn into J2, the 2B->2C whip, the 2D push-in and pull-back, the 2D->2E
+  whip, J3) and `out/contact_ch03.jpg` (a still per line + 6 extras: the 3A push-in, opening and pull-back, the 3C token flight,
+  the 3C->3D whip, U3); `out/strips_ch02.jpg` (J2 -> 2A, every station move, the 2D landing and pull-back, 2F -> U2 -> sheesham ->
+  J3 -> 3A) and `out/strips_ch03.jpg` (J3 -> the 3A push-in -> pull-back, every move, 3F -> U3 -> J4): the joins clean; mid-whip
+  frames show props, bolsters or motion blur (one wide-cotton frame at 131.0 s as the 2C->2D whip turns into the push-in). 1080p
+  sheets at every figure change (2C's two steps, 2D's 975 / 600×, 2E, 2F's steps, 3A's baskets, 3B's threads and rates, 3C's row,
+  3D's bands, 3E): "?" before the word, the figure at once, no in-between value, no year beside a wrong figure (scratch sheets
+  deleted). The 720p drafts with the voice **`out/draft_ch02.mp4`** (101.5-165.6 s) and **`out/draft_ch03.mp4`** (162.9-237.0 s),
+  and frames pulled at the hit words (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`).
+- `checks39.py films/L039_rupee_vs_dollar 0 240 0.25`: **0 findings**. `make_beats.py`: **0 warnings**. `facts.py`: every assert
+  passes. `rule439.py films/L039_rupee_vs_dollar 1 51`: only accepted exceptions: line 4's hook question (stage 1) and the quotes on
+  typed RECREATION sheets (25, 28, 33).
+- Fixed after the passes: 2B's crate slid on into 2C (it now fades as it leaves; 2D's too); 2C's ≈ 18% block and flags collided
+  (re-laid: flags left of their leaders, the 18% block right of the last leader); the 2D push-in was too wide (tokens tiny) and
+  its labels were cut by the caption band (now zoom 4.5 with small push-in labels that fade, and the hold's own labels after);
+  the 2C->2D whip zoomed through a prop (a wide landing key first); 2D's 47 TONNES touched the token grid; two notes at the 5 %
+  edge (2D, 2E); 3A's push-in hid the QUESTION slip under the caption band (the slip now comes in with the pull-back) and opened
+  the ledger before the tag could be read (+0.25 s; the answer written in pencil before the pull-back); 3A's labels ran under
+  the photo; 3D arrived empty (two equal dashed trays now, titles lit on line 46); rule 5: PRICES AND THE RATE (line 42 "and the
+  rate") -> PRICE GAP VS RATE; make_beats: "22 MAY 2013" equalled line 44's caption text -> WED 22 MAY 2013; checks39 reads an
+  `Ink` with `lit_t` as visible from its t_in (headings outside a push-in frame now get t_in = lit_t); 2A's quote typed too late
+  for its "oil" mark.
+
+## Unsure (stage 2)
+
+- **Rule 5 over the brief's wording**: "47 TONNES · BANK OF ENGLAND" would type line 32's "Bank of England" -> the route's tag
+  reads TO LONDON (a schematic ILLUSTRATION; the voice names the Bank of England); "ONE RATE · SET BY THE MARKET" (line 36 says "set
+  by the market") -> ONE RATE + UNIFIED · MARKET-DETERMINED · RBI (the RBI's own phrase "became market determined"); "CLOSE, NOT
+  EXACT" (line 41) -> CLOSE, BUT NOT THE SAME; "TO SELL ABROAD" (line 27) -> FOR SALE ABROAD. Same facts, re-worded.
+- **The pledged gold**: only the 47 t crate comes back in 2E (the Survey: "bring back the gold pledged to the Bank of England and
+  the Bank of Japan"); the 20 t were leased to SBI to sell. The brief's idea of both crates sliding back was not followed.
+- **2D's token scale**: 0.975 of a token (38 world px, ≈ 17 px at 1080p in the hold) beside 584.6 tokens is true scale; it reads
+  in the push-in (zoom 4.5) and is ringed in the hold. 2A's 3.1 tokens are bigger (another station, the same unit).
+- **3B's lines** join only four data years (1993, 2000, 2024, 2025: the years with CPI data for both countries in the research);
+  the straight joins between 2000 and 2024 are labelled as joins (DOTS: ...), not yearly data.
+- **3D/3E tokens are small** (34 world px, columns of 8): they read as brass bands of true length; the figures carry the values.
+- **U2 / U3 keep stage 1's PAYOFF drafts**. U3's "PRICES SET THE TREND" is engraved after line 51 ("prices set the long climb"):
+  not inside the line, so rule 5 is not broken, but it echoes the voice; stage 4 may override it (`PAYOFF_OVERRIDE`).
+- The 2D push-in at zoom 4.5 shows the cotton's tufts large; it looked fine in the draft. The arrows out (E - 0.05) draw on as the
+  camera leaves (as in chapter I).
+- `meta.json` / `credits.md` were not touched (no timing change; stage 4 finalises credits: P02, P03, P04 are now on screen).
 
 ## Done (stage 1, 31 Dec 2026)
 
@@ -324,8 +470,8 @@ channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The fixed years (with the hook) | `chapters/ch01.py` | 1-24 | 0.40 | 101.92 | 101.5 s | 309 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II Two weeks of dollars | `chapters/ch02.py` | 25-37 | 104.72 | 162.92 | 58.2 s | 190 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The three forces | `chapters/ch03.py` | 38-51 | 165.72 | 233.94 | 68.2 s | 212 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II Two weeks of dollars | `chapters/ch02.py` | 25-37 | 104.72 | 162.92 | 58.2 s | 190 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The three forces | `chapters/ch03.py` | 38-51 | 165.72 | 233.94 | 68.2 s | 212 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV What the RBI does | `chapters/ch04.py` | 52-67 | 236.74 | 305.45 | 68.7 s | 219 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V Who wins, who loses | `chapters/ch05.py` | 68-80 | 308.25 | 365.51 | 57.3 s | 177 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI What you can take | `chapters/ch06.py` | 81-95 | 368.31 | 443.09 | 74.8 s | 240 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -382,6 +528,23 @@ Word balance per stage: stage 1 (lines 1-24) 309 words / 101.5 s; stage 2 (25-51
   parks the whole room 6-54 % across, above the captions (the right 40 % is the dark room). Keep any frame-fixed overlay
   (`ctx.disclaimer`, hidden so far) out of the right 40 % then.
 
+- **From stage 2 (for stage 3)**: (1) facts: copy `insert_block39_s2.py` as `insert_block39_s3.py` with **f100aa66ffe22360f65834e1b5412758**
+  as the protected base (strip the STAGE-3 block, keep the STAGE-2 block) and new names `S4_*` / `S5_*` (the STAGE-2 block
+  binds `_DOC`, `_in_doc`, `_q`, `SRC_ES9192`, `SRC_RBI04`, `SRC_RCF04`, `SRC_BUDGET91`, `SRC_MMD14`, `SRC_BOP26`, `SRC_SW26`,
+  `SRC_PTI26`, `SRC_WB25`, `SRC_CPI`, `S2*`, `S3*`: reuse `_q` for quotes, e.g. the RBI's "We do not target any specific level
+  or band" on a `QuoteSheet`). (2) Answer B (4B) and C (5E) with a NEW `items.AnswerLedger(x, y, 900, 620, t_in, "B",
+  lit_t=..., open_t=...)`, ring it; write the answer on its opened pages in the munim's pencil (`Ink(font="hand", worn=False,
+  track=0.0)`, 72, from x - 335 of the ledger centre; the opened book spans x - w/2 .. x + 1.5 w) as 3A does. (3) Dollars:
+  `TokenPile` (ONE BRASS TOKEN = $1 BILLION; 3D/3E use s = 34, g = 6, columns of 8, `order="col"`: reuse that size for reserves
+  and flows so chapters IV-V share 3D's scale, e.g. $700.9 bn = 88 columns would be 3,500 px: use a larger column, e.g. 20,
+  and say the unit), `TokenFlight` for money moving (FPI outflows, the swap window's inflows), `segs` to colour FCA / gold.
+  (4) A push-in must keep everything it shows between 7 % and 74 % of ITS frame (the caption mask redraws the bottom 20 %):
+  size push-in labels for the push-in, fade them (`t_out`) as the camera pulls back and bring the hold's labels in after
+  (2D). Land the whip wide before a deep push-in (2D's extra key at L - 0.25). (5) Rule 5 bites on names and dates too:
+  "Bank of England", "set by the market", "22 MAY 2013" (make_beats compares `typed` with the caption TEXT): re-word or put
+  the words on a RECREATION sheet. (6) `checks39` treats an `Ink` with `lit_t` as visible from its `t_in`: give a heading that
+  sits outside a push-in frame `t_in = lit_t`.
+
 ## How a chapter is written
 
 Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
@@ -424,7 +587,9 @@ Rules:
 Items (items.py docstring): `GaddiBoard`, `JaaliLight`, `cotton_tex`, `wood_tex`, `brass_tex`, `jaali_tex`, `print_tex`,
 `engrave`, `draw_coin`, `draw_token`, `CoinRow` (keys, `x_of(n)`, `groove`, `groove_n`, `ghost_n`), `RateRule`, `Slip`,
 `draw_slip`, `Ink`, `LitTxt`, `WeekSlips` (`xy(k)`, `span()`), `GoldCrate` (`lit_t`, `leave_t`), `Ledger` (`open_t`),
-`Weight`, `Basket`, `Thread` (`tight_t`, `snap_t`), `BrassBar`, `TokenGrid`, `Tag`, `RecSheet`, `Disclaimer`; from L038 /
+`Weight`, `Basket`, `Thread` (`tight_t`, `snap_t`), `BrassBar`, `TokenGrid`, `Tag`, `RecSheet`, `Disclaimer`; stage 2:
+`TokenPile`, `TokenFlight`, `QuoteSheet`, `OilDrum`, `DashBox`, `CrateBack`, `Dockets`, `ThreadLine`, `LooseThread`,
+`BasketRow` / `draw_basket`, `draw_token_rgb`, `AnswerLedger`; from L038 /
 L037: `Rule`, `Arrow`, `Bracket`, `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`,
 `type_fade`.
 
@@ -457,9 +622,11 @@ against `script_voiced.json`), `assemble_facts39.py` (built facts.py: do NOT re-
 `make_est39.py`, `name_test39.py` (+ `names.txt`, `names2.txt`), `checks39.py` + `checks_lib.py` (L039 cap heights),
 `rule439.py`, `splice39.py` (re-voice ONE line and splice it in; ALWAYS pass `REQUIRE=<word>`; `REQUIRE="a|b"` accepts
 either), `medium_check.py`, `sheet39.py`, `still39.py`, `strips.py`, `frames.py`, `measure_desc39.py`; generic copies from
-L035-L038: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`. Later stages: copy L038's
-`insert_block38_s2.py` pattern (`tools/long_film/L038/`) as `insert_block39_sN.py` with this stage's facts.py as the protected
-base (md5 above), and `heroes39.py` as `heroes39_sN.py`.
+L035-L038: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`, `times35.py`. Stage 2 wrote:
+`insert_block39_s2.py` (+ `facts/stage2_block.py`; protected base = stage 1's md5), `heroes39_s2.py` (hero / typed of 25-51),
+`tw39.py` (text widths in world px with the film's fonts: `python3 tw39.py "condb:72:SOME TEXT"`). Later stages: copy
+`insert_block39_s2.py` as `insert_block39_sN.py` with the previous stage's facts.py md5 as the protected base (stage 3:
+f100aa66...), and `heroes39_s2.py` as `heroes39_sN.py`.
 
 ## Known quirks and traps
 
@@ -482,6 +649,9 @@ base (md5 above), and `heroes39.py` as `heroes39_sN.py`.
   the film folder while a render runs.
 - make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year ("FY2025-26" is not read).
 - `nohup setsid CMD &` prints "Done" at once (setsid forks): check with `pgrep -fa`.
+- (stage 2) `ctx.W(i, "one")` etc. are SUBSTRINGS of the spoken text: check the word is not inside an earlier word (line 36
+  "one" is safe; "two" in line 39 finds "two point two"). The opened `Ledger` hides its tag; `AnswerLedger` also drops the
+  tag from the checks. A white `Thread` on white cotton barely reads when short: `LooseThread` draws a dark edge.
 - Whisper writes "rupee" as "Ruby" now and then (small.en more than medium.en): accept a one-model "Ruby" (line 29 medium),
   re-voice when both models hear it (line 13 was re-voiced). "pie-say" (paise) can come out as "pie say" / "pi" with a gap:
   lines 1 and 22 were re-voiced until both models heard "paise" / the full word.
@@ -495,9 +665,10 @@ base (md5 above), and `heroes39.py` as `heroes39_sN.py`.
       `tools/long_film/L039/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 25-51): 1991 (tokens draining, the gold crates, the July steps,
-      the fortnight, the market from 1 Mar 1993); the three forces (the inflation gap chart, 2013, the current-account stacks),
-      OPEN QUESTION A answered (3A); hero / typed of 25-51 (`heroes39_s2.py`); a STAGE-2 facts block.
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 25-51) built, probed, checked (checks39 0 findings, rule439 only
+      accepted exceptions, make_beats 0 warnings), stripped, 720p drafts with frames sheets; OPEN QUESTION A answered (3A);
+      hero / typed of 25-51 (`heroes39_s2.py`); the STAGE-2 facts block (facts.py md5 f100aa66...); helpers in
+      `tools/long_film/L039/`.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-80): 2026 and the RBI (the weakest reference rate, reserves on
       one axis, the swap window), OPEN QUESTION B (4B); winners and losers, the real exchange rate, OPEN QUESTION C (5E).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 81-95), the finale (`chapters/finale.py`, lines 96-97: back to 1A's rows, the

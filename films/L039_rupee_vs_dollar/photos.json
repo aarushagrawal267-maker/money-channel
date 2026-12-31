@@ -11,7 +11,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
-   "license_ok": true
+   "license_ok": true,
+   "used": "later stages"
   },
   {
    "id": "P02",
@@ -23,7 +24,8 @@
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/13658024@N00/3533411678",
-   "license_ok": true
+   "license_ok": true,
+   "used": "2B (gold bars, illustrative; credit beside it)"
   },
   {
    "id": "P03",
@@ -35,7 +37,8 @@
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/24388834@N04/27212720518",
-   "license_ok": true
+   "license_ok": true,
+   "used": "3C (the Fed; credit beside it)"
   },
   {
    "id": "P04",
@@ -53,7 +56,8 @@
     0.0,
     0.72,
     1.0
-   ]
+   ],
+   "used": "3A (an Indian market; credit beside it)"
   },
   {
    "id": "P05",
@@ -65,8 +69,40 @@
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/24226200@N00/2619866851",
-   "license_ok": true
+   "license_ok": true,
+   "used": "later stages"
   }
  ],
- "recreations": []
+ "recreations": [
+  {
+   "id": "R1",
+   "where": "2A (line 25)",
+   "what": "A typed RECREATION sheet quoting the Economic Survey 1991-92, ch. 2 'The Payments Crisis' (Ministry of Finance), word for word: 'The first signs of the current payments crisis became evident in the second half of 1990-91 when the Gulf War led to a sharp increase in oil prices.' Asserted against the research docstring in facts.py (S2A_Q). No emblem, no minister named."
+  },
+  {
+   "id": "R2",
+   "where": "2B (line 28)",
+   "what": "A typed RECREATION sheet quoting the Economic Survey 1991-92, ch. 2, word for word: 'A default on payments, for the first time in our history had become a serious possibility in June 1991.' (S2B_Q). The film never says 'bankrupt'."
+  },
+  {
+   "id": "R3",
+   "where": "2C (line 30)",
+   "what": "A typed RECREATION sheet quoting the RBI, Report on Currency and Finance 2002-03, ch. VII (page dated 28 Jan 2004), on the 1 and 3 July 1991 adjustment: '...in line with the inflation differential with major trading partners...' (S2C_Q, the first two of its typed lines shown)."
+  },
+  {
+   "id": "R4",
+   "where": "2E (line 33)",
+   "what": "A typed RECREATION sheet quoting the Union Budget 1991-92 speech of 24 Jul 1991 word for word: 'The current level of foreign exchange reserves, in the range of Rs.2500 crores, would suffice to finance imports for a mere fortnight.' Attributed as 'the government, in Parliament'; no speaker or party named (S2E_Q)."
+  },
+  {
+   "id": "R5",
+   "where": "2B, 2D, 2E",
+   "what": "Drawn crates of GENERIC gold bars (items.GoldCrate / CrateBack): not India's 1991 gold. The 2D route 'TO LONDON' is a schematic ILLUSTRATION, not a map. P02 beside the 2B crate is captioned 'gold bars (illustrative)'."
+  },
+  {
+   "id": "R6",
+   "where": "3A, 3B, 3F",
+   "what": "Drawn baskets of vegetables (ONE BASKET = PRICES IN 1993, the price multiples COMPUTED from CPI index levels); 3F's winding thread around a straight trend is an ILLUSTRATION (labelled 'ILLUSTRATION · NOT DATA')."
+  }
+ ]
 }

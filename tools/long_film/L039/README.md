@@ -32,3 +32,12 @@ Stage 1 (31 Dec 2026):
                        script, md5s of the frozen voice files
 Later stages: copy L038's insert_block38_s2.py pattern (insert_block39_sN.py with this stage's facts.py as the protected
 base: its md5 is in STATE.md) and heroes39.py (heroes39_sN.py for your lines).
+
+Stage 2 (31 Dec 2026):
+  insert_block39_s2.py puts facts/stage2_block.py into facts.py between "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2 BLOCK END"
+                       (above the "later stages" line); asserts everything outside the block equals stage 1's facts.py (md5
+                       774160bc...). Re-running replaces the block in place. Stage 3: copy it as insert_block39_s3.py with
+                       stage 2's md5 as the protected base (see STATE.md) and the STAGE-2 block left as it is
+  facts/stage2_block.py  the STAGE-2 BLOCK (every on-screen string of II-III; quotes asserted word for word)
+  heroes39_s2.py       hero / typed of lines 25-51 (asserts the voice fields against script_voiced.json); then make_beats.py
+  tw39.py              text widths in world px with the film's fonts: python3 tw39.py "condb:72:SOME TEXT" ...

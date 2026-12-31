@@ -51,6 +51,21 @@ Written for L039 (stage 1):
     Disclaimer    the honesty line fixed in the FRAME (top right): stage 4 decides its use
 Copied from L038 / L037 (recoloured): Rule, Arrow, Bracket, Ring, Ping, wrap_words, BoardBand, Veil, Flash, PayoffPlate
     (engraved), NumeralLit (enamel), type_fade.
+Written for L039 (stage 2, chapters II-III; at the END of this file):
+    draw_token_rgb  a token in any metal colour (gold tokens for gold imports), cut when fractional
+    TokenPile     brass tokens ($1 billion each) in a grid (rows or columns, up or down): keys [(t, n)] pop new tokens in
+                  or slide the extra ones away (ghost_lost leaves dashed outlines); segs colour runs of tokens
+    TokenFlight   n tokens appear at one grid and fly in a low arc to another (money leaving)
+    QuoteSheet    a typed RECREATION sheet: header / sub / footer from t_in, the quote's lines grey rows until typed
+                  (type_t, type_dur), pale peacock marker bands on lines (hi)
+    OilDrum       a steel oil drum seen from above (lit_t: a glint)
+    DashBox       a dashed outline (an empty place)
+    CrateBack     a GoldCrate that comes back: hidden until back_t, then slides in from an offset
+    Dockets       n cream dockets that split at t_split: the first k get a peacock band, the rest slide right (brass band)
+    ThreadLine    a thread pinned through points with brass pins, drawn on over dur (a chart line as a pinned thread)
+    LooseThread   1F's snapped thread lying loose (no sound, no shake)
+    draw_basket / BasketRow   small cane baskets of vegetables (ONE BASKET = 1993 PRICES) in a row like CoinRow
+    AnswerLedger  a Ledger answered with open_t (its tag leaves the layout checks once untied): 3A's NEW ledger A
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -1770,5 +1785,562 @@ class Disclaimer(Item):
 
 
 # ===================================================================== stage 2 (chapters II-III): new items
-# SeatCar, DashCar, EngineCrate, Chassis, DateStrip, Stanchions, CalendarRow, PourYard (+ its flight), Barrier,
-# QueueCars, Crate, RubberStamp, QuoteCard. All world px, t_in / t_out, bounds(); texts_for_check where they carry type.
+# TokenPile, TokenFlight, QuoteSheet, OilDrum, DashBox, CrateBack, Dockets, ThreadLine, LooseThread, BasketRow
+# (+ draw_basket, draw_token_rgb). All world px, t_in / t_out, bounds(); texts_for_check where they carry type.
+
+def draw_token_rgb(c, x, y, s, a=1.0, rgb=BRASS, frac=1.0, scale=1.0):
+    """a brass token ($1 billion) of side s, in any metal colour; frac < 1 cuts it (the part on the LEFT stays)"""
+    if a <= 0 or frac <= 0:
+        return
+    s2 = s * scale
+    R = skia.Rect.MakeXYWH(x - s2 / 2, y - s2 / 2, s2, s2)
+    if frac < 1:
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(R.left() - 2, R.top() - s2, R.left() + s2 * frac, R.bottom() + s2))
+    c.drawRect(R.makeOffset(s2 * 0.08, s2 * 0.12), paint(SH, 0.25 * a))
+    c.drawRRect(skia.RRect.MakeRectXY(R, s2 * 0.12, s2 * 0.12), paint(rgb, a))
+    c.drawRRect(skia.RRect.MakeRectXY(R.makeInset(s2 * 0.14, s2 * 0.14), s2 * 0.08, s2 * 0.08), paint(_mix(rgb, (255, 236, 170), 0.45), 0.7 * a))
+    c.drawRRect(skia.RRect.MakeRectXY(R, s2 * 0.12, s2 * 0.12), paint(_mix(rgb, (90, 60, 20), 0.5), 0.6 * a, stroke=max(1.0, s2 * 0.05)))
+    if frac < 1:
+        c.restore()
+        xe = R.left() + s2 * frac
+        c.drawLine(xe, R.top() + 2, xe, R.bottom() - 2, paint(BRASS_DK, 0.9 * a, stroke=max(1.0, s2 * 0.06)))
+
+
+class TokenPile(Item):
+    """Brass tokens ($1 billion each) in a grid from (x0, y0): keys [(t, n)] set the count (n fractional: the last token is
+    cut). A rise: new tokens pop in over `wave` s; a fall: the tokens beyond the new count slide away along `out` and fade
+    (ghost_lost leaves a dashed outline where each stood). order 'row' fills rows of n_per (left -> right, then down; up=True
+    stacks rows upward from y0); 'col' fills columns of n_per (top -> bottom, then right). segs [(n_end, rgb)] colour the
+    tokens below n_end (e.g. gold after petroleum). The figure is a separate item (it lands at once)."""
+    z = 31
+
+    def __init__(self, x0, y0, keys, t_in, s=40.0, g=8.0, n_per=25, order="row", wave=0.6, out=(-700.0, 0.0), out_dur=0.8,
+                 ghost_lost=False, segs=None, up=False, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.keys, self.s, self.g, self.n_per, self.order = x0, y0, sorted(keys), s, g, n_per, order
+        self.wave, self.out, self.out_dur, self.ghost_lost, self.segs, self.up = wave, out, out_dur, ghost_lost, segs or [], up
+        self.nmax = max(n for _t, n in self.keys)
+
+    def xy(self, k):
+        p = self.s + self.g
+        if self.order == "row":
+            col, row = k % self.n_per, k // self.n_per
+        else:
+            row, col = k % self.n_per, k // self.n_per
+        y = self.y0 - row * p - self.s / 2 if self.up else self.y0 + row * p + self.s / 2
+        return self.x0 + col * p + self.s / 2, y
+
+    def span(self, n=None):
+        """(left, top, right, bottom) of n tokens (default: the largest count)"""
+        n = self.nmax if n is None else n
+        k = max(0, int(math.ceil(n)) - 1)
+        p = self.s + self.g
+        if self.order == "row":
+            cols, rows = min(int(math.ceil(n)), self.n_per), k // self.n_per + 1
+        else:
+            rows, cols = min(int(math.ceil(n)), self.n_per), k // self.n_per + 1
+        if self.up:
+            return self.x0, self.y0 - rows * p + self.g, self.x0 + cols * p - self.g, self.y0
+        return self.x0, self.y0, self.x0 + cols * p - self.g, self.y0 + rows * p - self.g
+
+    def bounds(self, res):
+        l, t_, r, b = self.span()
+        dx, dy = self.out
+        return skia.Rect.MakeLTRB(l + min(0, dx) - 100, t_ + min(0, dy) - 100, r + max(0, dx) + 100, b + max(0, dy) + 100)
+
+    def cues(self):
+        out, prev = [], 0.0
+        for (t, n) in self.keys:
+            if self.sfx and t > 0.1 and n != prev:
+                out.append(("ticks" if n > prev else "slide", t, 0.3, {}))
+            prev = n
+        return out
+
+    def _rgb(self, k):
+        for n_end, rgb in self.segs:
+            if k < n_end - 1e-9:
+                return rgb
+        return BRASS
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        idx = -1
+        for i, (tk, _n) in enumerate(self.keys):
+            if t >= tk:
+                idx = i
+        if idx < 0:
+            return
+        tk, ncur = self.keys[idx]
+        nprev = self.keys[idx - 1][1] if idx > 0 else 0.0
+        fill = lambda n, k: clamp(n - k)
+        s = self.s
+        for k in range(int(math.ceil(self.nmax))):
+            x, y = self.xy(k)
+            fc, fp = fill(ncur, k), fill(nprev, k)
+            was = any(fill(n, k) > 0 for (_t, n) in self.keys[:idx + 1])
+            if fc > 0 and fp <= 0:                                   # pops in with this key
+                lo, hi = math.floor(nprev), max(math.ceil(ncur), math.floor(nprev) + 1)
+                kk = (k - lo) / max(1, hi - lo - 1)
+                u = ramp(t, tk + self.wave * kk, 0.18)
+                if u > 0:
+                    draw_token_rgb(c, x, y, s, a * clamp(u * 2), self._rgb(k), fc, 0.6 + 0.4 * ease_out_back(u))
+            elif fc <= 0 and fp > 0:                                 # slides away with this key (the last ones first)
+                hi, lo = math.ceil(nprev), math.ceil(ncur)
+                kk = (hi - 1 - k) / max(1, hi - lo - 1)
+                u = ease_in_out(ramp(t, tk + self.wave * kk, self.out_dur))
+                if self.ghost_lost:
+                    self._ghost(c, x, y, s, a * min(1.0, u * 3), fp)
+                if u < 1:
+                    draw_token_rgb(c, x + self.out[0] * u, y + self.out[1] * u, s, a * (1 - u), self._rgb(k), fp)
+            elif fc > 0:
+                draw_token_rgb(c, x, y, s, a, self._rgb(k), fc)
+                if self.ghost_lost and fc < 1:
+                    self._ghost(c, x, y, s, a, 1.0, x0=x - s / 2 + s * fc)
+            elif self.ghost_lost and was:
+                self._ghost(c, x, y, s, a, max(fill(n, k) for (_t, n) in self.keys[:idx + 1]))
+
+    def _ghost(self, c, x, y, s, a, frac, x0=None):
+        if a <= 0:
+            return
+        l = x - s / 2 if x0 is None else x0
+        r = x - s / 2 + s * frac if x0 is None else x + s / 2
+        gp = paint(COTTON_DK, 0.95 * a, stroke=max(2.0, s * 0.07))
+        gp.setPathEffect(skia.DashPathEffect.Make([max(4.0, s * 0.18), max(3.0, s * 0.12)], 0))
+        c.drawRect(skia.Rect.MakeLTRB(l, y - s / 2, r, y + s / 2), gp)
+
+
+class TokenFlight(Item):
+    """n brass tokens ($1 billion each; fractional: the last is cut) appear in a grid at src (top-left) at t_in and fly to
+    a grid at dst (top-left) from t_go, one after another over `stagger` s, each along a low arc (arc < 0 lifts it); they
+    stay at dst. TokenFlight(src, dst, n, t_in, t_go, s=50, g=8, n_per=7, dur=0.9, stagger=0.6, arc=-220)"""
+    z = 46
+
+    def __init__(self, src, dst, n, t_in, t_go, s=50.0, g=8.0, n_per=7, dur=0.9, stagger=0.6, arc=-220.0, t_out=None, z=None,
+                 sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.src, self.dst, self.n, self.t_go, self.s, self.g, self.n_per = src, dst, n, t_go, s, g, n_per
+        self.dur, self.stagger, self.arc = dur, stagger, arc
+
+    def _xy(self, base, k):
+        p = self.s + self.g
+        return base[0] + (k % self.n_per) * p + self.s / 2, base[1] + (k // self.n_per) * p + self.s / 2
+
+    def dst_span(self):
+        rows = int(math.ceil(self.n / self.n_per))
+        p = self.s + self.g
+        return self.dst[0], self.dst[1], self.dst[0] + min(self.n, self.n_per) * p - self.g, self.dst[1] + rows * p - self.g
+
+    def bounds(self, res):
+        rows = int(math.ceil(self.n / self.n_per)) + 1
+        p = self.s + self.g
+        xs = [self.src[0], self.dst[0], self.src[0] + self.n_per * p, self.dst[0] + self.n_per * p]
+        ys = [self.src[1], self.dst[1], self.src[1] + rows * p, self.dst[1] + rows * p]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) + min(0, self.arc) - 200, max(xs) + 200, max(ys) + max(0, self.arc) + 200)
+
+    def cues(self):
+        return [("whoosh", self.t_go, 0.35, {}), ("ticks", self.t_go + self.dur, 0.25, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        N = int(math.ceil(self.n))
+        for k in range(N):
+            frac = min(1.0, self.n - k)
+            u = ease_in_out(ramp(t, self.t_go + self.stagger * k / max(1, N - 1), self.dur))
+            (x0, y0), (x1, y1) = self._xy(self.src, k), self._xy(self.dst, k)
+            x = x0 + (x1 - x0) * u
+            y = y0 + (y1 - y0) * u + self.arc * math.sin(math.pi * u)
+            sc = 1.0 + 0.25 * math.sin(math.pi * u)
+            draw_token_rgb(c, x, y, self.s, a, BRASS, frac, sc)
+
+
+class QuoteSheet(Item):
+    """A typed RECREATION sheet (Martel) quoting only real words: header and sub from t_in, the quote's lines shown as grey
+    rows until they are TYPED from type_t (one after another over type_dur), pale peacock marker bands under lines at hi
+    [(line, t)], the footer (RECREATION) from t_in. (x, y) = centre. QuoteSheet(x, y, w, h, t_in, lines, type_t,
+    type_dur=1.6, header='', sub='', footer='RECREATION', size=72, hi=())"""
+    z = 39
+
+    def __init__(self, x, y, w, h, t_in, lines, type_t, type_dur=1.6, header="", sub="", footer="RECREATION", size=72,
+                 hi=(), rot=0.0, gap=1.45, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lines, self.type_t, self.type_dur = x, y, w, h, list(lines), type_t, type_dur
+        self.header, self.sub, self.footer, self.size, self.hi, self.rot, self.gap = header, sub, footer, size, list(hi), rot, gap
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        out = [("pencil", t, 0.3, {}) for (_i, t) in self.hi if self.sfx and t > 0.1]
+        if self.sfx and self.type_t > 0.1:
+            out.append(("pencil", self.type_t, 0.18, {"dur": self.type_dur}))
+        return out
+
+    def _rows(self):
+        top = self.y - self.h / 2
+        y = top + 120 + (96 if self.header else 0) + (84 if self.sub else 0) + self.size * 0.2
+        out = []
+        for s in self.lines:
+            y += self.size * self.gap
+            out.append((s, y))
+        return out
+
+    def _sizes(self, res):
+        ws = self.w - 140
+        return (min(78, kit.fit(res, self.header or " ", ws, "serifb", 0.02)), min(70, kit.fit(res, self.sub or " ", ws, "condb", 0.06)),
+                [min(self.size, kit.fit(res, s, ws, "serif", 0.0)) for s in self.lines])
+
+    def _typed(self, t):
+        """characters shown per line at t"""
+        tot = sum(len(s) for s in self.lines)
+        n = tot * ramp(t, self.type_t, self.type_dur)
+        out = []
+        for s in self.lines:
+            out.append(int(clamp(n, 0, len(s))))
+            n -= len(s)
+        return out
+
+    def texts_for_check(self, res, t=None):
+        hs, ss, ls = self._sizes(res)
+        top = self.y - self.h / 2
+        out = []
+        if self.header:
+            out.append((self.header, hs, "serifb", (self.x, top + 140)))
+        if self.sub:
+            out.append((self.sub, ss, "condb", (self.x, top + 140 + 84)))
+        typed = self._typed(t if t is not None else 1e9)
+        for (s, y), sz, n in zip(self._rows(), ls, typed):
+            if n > 0:
+                out.append((s, sz, "serif", (self.x, y)))
+        if self.footer:
+            out.append((self.footer, 74, "condb", (self.x, self.y + self.h / 2 - 64)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        hs, ss, ls = self._sizes(res)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.30 * a, 36, 20)
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.1), (80, 70, 50, 0.06)], None, a))
+        c.drawRect(R.makeInset(26, 26), paint(CARD_SH, 0.7 * a, stroke=3))
+        top = R.top()
+        if self.header:
+            draw_text(c, res, self.header, self.x, top + 140, hs, "serifb", INK, a, 0.02, "center")
+        if self.sub:
+            draw_text(c, res, self.sub, self.x, top + 140 + 84, ss, "condb", MUTE, a, 0.06, "center")
+        typed = self._typed(t)
+        for k, ((s, y), sz, n) in enumerate(zip(self._rows(), ls, typed)):
+            w = kit.text_width(res, s, sz, "serif", 0.0)
+            for (hi_i, hi_t) in self.hi:
+                if hi_i == k:
+                    u = ease_out_cubic(ramp(t, hi_t, 0.5))
+                    if u > 0:
+                        c.drawRect(skia.Rect.MakeLTRB(self.x - w / 2 - 20, y - sz * 0.85, self.x - w / 2 - 20 + (w + 40) * u, y + sz * 0.25),
+                                   paint(HILITE, 0.95 * a))
+            if n < len(s):                                            # the grey row of what is not typed yet
+                wt = kit.text_width(res, s[:n], sz, "serif", 0.0) if n > 0 else 0.0
+                c.drawRoundRect(skia.Rect.MakeLTRB(self.x - w / 2 + wt + (12 if n else 0), y - sz * 0.55, self.x + w / 2, y - sz * 0.12),
+                                10, 10, paint((214, 208, 196), 0.9 * a))
+            if n > 0:
+                draw_text(c, res, s[:n], self.x - w / 2, y, sz, "serif", INK, a, 0.0, "left")
+        if self.footer:
+            draw_text(c, res, self.footer, self.x, R.bottom() - 64, 74, "condb", ACC_DK, a, 0.08, "center")
+        c.restore()
+
+
+class OilDrum(Item):
+    """A steel oil drum seen from above: the lid with two rolled rims, two bung caps, a worn ring; lit_t: a glint.
+    OilDrum(x, y, r, t_in, lit_t=None)"""
+    z = 34
+
+    def __init__(self, x, y, r, t_in, lit_t=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.lit_t = x, y, r, lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.2, self.r * 3.2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.10, y + r * 0.16, r, paint(SH, 0.38 * a, blur=r * 0.12))
+        p = skia.Paint(AntiAlias=True)
+        p.setShader(skia.GradientShader.MakeRadial(skia.Point(x - r * 0.4, y - r * 0.45), r * 1.7,
+                                                   [color((196, 200, 202), a), color((128, 134, 140), a), color((72, 76, 82), a)], [0.0, 0.55, 1.0]))
+        c.drawCircle(x, y, r, p)
+        for k, f in enumerate((0.97, 0.86)):
+            c.drawCircle(x, y, r * f, paint(STEEL_LT if k else STEEL_DK, 0.75 * a, stroke=max(2.0, r * 0.035)))
+        c.drawCircle(x, y, r * 0.62, paint(STEEL_DK, 0.35 * a, stroke=max(2.0, r * 0.02)))
+        for (bx, by, br) in ((x - r * 0.48, y - r * 0.22, r * 0.13), (x + r * 0.50, y + r * 0.30, r * 0.09)):
+            c.drawCircle(bx + br * 0.15, by + br * 0.2, br, paint(SH, 0.4 * a, blur=br * 0.2))
+            c.drawCircle(bx, by, br, paint((70, 74, 78), a)); c.drawCircle(bx, by, br * 0.62, paint(STEEL_LT, 0.6 * a, stroke=max(1.5, br * 0.12)))
+        if self.lit_t is not None:
+            g = ramp(t, self.lit_t, 0.8)
+            if 0 < g < 1:
+                gp = paint((255, 250, 230), 0.45 * a * math.sin(math.pi * g), stroke=r * 0.10)
+                gp.setBlendMode(skia.BlendMode.kScreen)
+                path = skia.Path(); path.addArc(skia.Rect.MakeXYWH(x - r * 0.8, y - r * 0.8, r * 1.6, r * 1.6), 200 + 140 * g, 50)
+                c.drawPath(path, gp)
+
+
+class DashBox(Item):
+    """A dashed outline on the cotton (an empty place where something stood). DashBox(x, y, w, h, t_in) ((x, y) = centre)"""
+    z = 29
+
+    def __init__(self, x, y, w, h, t_in, t_out=None, width=8.0, rgb=None, dash=(28, 18), z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.w, self.h, self.wd, self.rgb, self.dash = x, y, w, h, width, rgb or (176, 168, 150), dash
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.4)
+        if a <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd)
+        p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawRect(skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h), p)
+
+
+class CrateBack(GoldCrate):
+    """A GoldCrate that COMES BACK: away (not drawn) until back_t, then it slides in from (x, y) + back to (x, y)."""
+
+    def __init__(self, x, y, w, h, t_in, back_t, back=(1600.0, 0.0), slide=1.0, lit_t=None, **k):
+        super().__init__(x, y, w, h, t_in, lit_t=lit_t, **k)
+        self.back_t, self.back, self.slide = back_t, back, slide
+
+    def bounds(self, res):
+        dx, dy = self.back
+        return skia.Rect.MakeLTRB(self.x - self.w + min(0, dx), self.y - self.h + min(0, dy), self.x + self.w + max(0, dx),
+                                  self.y + self.h + max(0, dy))
+
+    def cues(self):
+        return [("slide", self.back_t, 0.4, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        if t < self.back_t:
+            return
+        u = ease_in_out(ramp(t, self.back_t, self.slide))
+        c.save(); c.translate(self.back[0] * (1 - u), self.back[1] * (1 - u))
+        super().draw(c, res, t)
+        c.restore()
+
+
+class Dockets(Item):
+    """n cream dockets (exchange earnings) in a row from (x0, y) (left-centre), each s wide; at t_split the last n - k slide
+    right by `shift` (the official part: a brass band) and the first k get a peacock band (the market part).
+    Dockets(x0, y, n, k, t_in, t_split, s=140, g=22, shift=150)"""
+    z = 33
+
+    def __init__(self, x0, y, n, k, t_in, t_split, s=140.0, g=22.0, shift=150.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.n, self.k, self.t_split, self.s, self.g, self.shift = x0, y, n, k, t_split, s, g, shift
+
+    def x_of(self, i, split=True):
+        return self.x0 + i * (self.s + self.g) + (self.shift if (split and i >= self.k) else 0.0)
+
+    def span(self):
+        return self.x0, self.x_of(self.n - 1) + self.s
+
+    def bounds(self, res):
+        h = self.s * 1.35
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.y - h, self.x_of(self.n - 1) + self.s + 100, self.y + h)
+
+    def cues(self):
+        return [("slide", self.t_split, 0.3, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        u = ease_in_out(ramp(t, self.t_split, 0.5))
+        h = self.s * 1.3
+        for i in range(self.n):
+            x = self.x0 + i * (self.s + self.g) + (self.shift * u if i >= self.k else 0.0)
+            R = skia.Rect.MakeXYWH(x, self.y - h / 2, self.s, h)
+            c.drawRect(R.makeOffset(8, 14), paint(SH, 0.25 * a, blur=8))
+            c.drawRect(R, paint(CARD, a))
+            c.drawRect(R, paint(CARD_SH, 0.8 * a, stroke=3))
+            for j in range(3):
+                yy = R.top() + h * (0.42 + 0.17 * j)
+                c.drawLine(R.left() + 22, yy, R.right() - 22 - 18 * (j == 2), yy, paint((200, 192, 176), 0.9 * a, stroke=5))
+            band = ACC_LT if i < self.k else BRASS
+            c.drawRect(skia.Rect.MakeXYWH(R.left(), R.top(), self.s, h * 0.22), paint(_mix(GHOST, band, u), a))
+
+
+class ThreadLine(Item):
+    """A thread pinned to the cotton through points [(x, y), ...]: it draws on from the first point over `dur` (a brass pin
+    goes in at each point as the thread reaches it). ThreadLine(points, t_in, dur=1.0, rgb=COTTON_LT, width=12, pin_r=22)"""
+    z = 52
+
+    def __init__(self, points, t_in, dur=1.0, rgb=None, width=12.0, pin_r=22.0, dash=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.dur, self.rgb, self.wd, self.pin_r, self.dash = list(points), dur, rgb or COTTON_LT, width, pin_r, dash
+        d = [0.0]
+        for (x0, y0), (x1, y1) in zip(self.pts, self.pts[1:]):
+            d.append(d[-1] + math.hypot(x1 - x0, y1 - y0))
+        self.cum = d
+
+    def end(self):
+        return self.pts[-1]
+
+    def bounds(self, res):
+        xs, ys = [p[0] for p in self.pts], [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.25, {"dur": self.dur})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ease_in_out(ramp(t, self.t_in, self.dur))
+        if a <= 0 or u <= 0:
+            return
+        L_ = self.cum[-1] * u
+        path, sp = skia.Path(), skia.Path()
+        path.moveTo(*self.pts[0]); sp.moveTo(self.pts[0][0] + 8, self.pts[0][1] + 12)
+        reached = 1
+        for i in range(1, len(self.pts)):
+            (x0, y0), (x1, y1) = self.pts[i - 1], self.pts[i]
+            if self.cum[i] <= L_:
+                path.lineTo(x1, y1); sp.lineTo(x1 + 8, y1 + 12); reached = i + 1
+            else:
+                f = (L_ - self.cum[i - 1]) / max(1e-6, self.cum[i] - self.cum[i - 1])
+                path.lineTo(x0 + (x1 - x0) * f, y0 + (y1 - y0) * f); sp.lineTo(x0 + (x1 - x0) * f + 8, y0 + (y1 - y0) * f + 12)
+                break
+        shp = paint(SH, 0.30 * a, stroke=self.wd, blur=4)
+        p = paint(self.rgb, a, stroke=self.wd)
+        if self.dash:
+            p.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0)); shp.setPathEffect(skia.DashPathEffect.Make(list(self.dash), 0))
+        c.drawPath(sp, shp); c.drawPath(path, p)
+        for (x, y) in self.pts[:reached]:
+            r = self.pin_r
+            c.drawCircle(x + 5, y + 8, r, paint(SH, 0.35 * a, blur=4))
+            c.drawCircle(x, y, r, paint(BRASS, a)); c.drawCircle(x - r * 0.3, y - r * 0.35, r * 0.38, paint(BRASS_LT, 0.9 * a))
+
+
+class LooseThread(Thread):
+    """1F's thread after the snap: two loose ends lying on the cotton from t_in, each 45 % of a -> b, curling a little
+    (a dark edge so white thread reads on white cotton). No sound, no shake."""
+
+    def __init__(self, a, b, t_in, sag=120.0, width=12.0, t_out=None, z=None):
+        super().__init__(a, b, t_in, sag=sag, snap_t=t_in - 1.0, width=width, t_out=t_out, z=z, sfx=False)
+
+    def cues(self):
+        return []
+
+    def shakes(self):
+        return []
+
+    def draw(self, c, res, t):
+        al = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if al <= 0:
+            return
+        (x0, y0), (x1, y1) = self.a, self.b
+        dx, dy = x1 - x0, y1 - y0
+        L_ = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / L_, dx / L_
+        for (ax, ay, sgn) in ((x0, y0, 1.0), (x1, y1, -1.0)):
+            pts = []
+            for i in range(25):
+                u = i / 24 * 0.45
+                px = ax + sgn * dx * u + nx * self.sag * math.sin(u * math.pi * 2.2) * 0.5
+                py = ay + sgn * dy * u + ny * self.sag * math.sin(u * math.pi * 2.2) * 0.5 + self.sag * 0.6 * u
+                pts.append((px, py))
+            for (pp, off) in ((paint(SH, 0.45 * al, stroke=self.wd + 6, blur=3), (6, 10)), (paint((150, 140, 124), al, stroke=self.wd + 4), (0, 0)),
+                              (paint(COTTON_LT, al, stroke=self.wd), (0, 0))):
+                pp.setStrokeCap(skia.Paint.kRound_Cap)
+                path = skia.Path(); path.moveTo(pts[0][0] + off[0], pts[0][1] + off[1])
+                for (x_, y_) in pts[1:]:
+                    path.lineTo(x_ + off[0], y_ + off[1])
+                c.drawPath(path, pp)
+            ex, ey = pts[-1]
+            c.drawCircle(ex, ey, self.wd * 0.9, paint(COTTON_LT, al))        # a frayed tuft at the cut end
+
+
+def draw_basket(c, x, y, r, a=1.0, frac=1.0, scale=1.0):
+    """a small round cane basket of vegetables seen from above (ONE BASKET = 1993 prices); frac < 1 cuts it on the right"""
+    if a <= 0 or frac <= 0:
+        return
+    r2 = r * scale
+    if frac < 1:
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(x - r2 - 2, y - r2 * 2, x - r2 + 2 * r2 * frac, y + r2 * 2))
+    c.drawCircle(x + r2 * 0.12, y + r2 * 0.18, r2, paint(SH, 0.32 * a, blur=r2 * 0.12))
+    c.drawCircle(x, y, r2, paint(CANE, a))
+    for k in range(10):
+        ang = k * math.pi / 5
+        c.drawLine(x + math.cos(ang) * r2 * 0.70, y + math.sin(ang) * r2 * 0.70, x + math.cos(ang) * r2 * 0.98, y + math.sin(ang) * r2 * 0.98,
+                   paint((150, 116, 64), 0.6 * a, stroke=max(1.0, r2 * 0.05)))
+    c.drawCircle(x, y, r2 * 0.96, paint((140, 104, 56), a, stroke=max(1.5, r2 * 0.09)))
+    c.drawCircle(x, y, r2 * 0.70, paint((120, 92, 52), 0.9 * a))
+    veg = [(-0.28, -0.22, 0.24, (120, 142, 70)), (0.20, -0.26, 0.22, (176, 74, 52)), (0.30, 0.14, 0.20, (204, 140, 60)),
+           (-0.10, 0.22, 0.23, (150, 160, 86)), (-0.36, 0.12, 0.16, (170, 64, 50)), (0.04, -0.02, 0.18, (196, 170, 92))]
+    for (dx, dy, rr, rgb) in veg:
+        cx, cy, rad = x + dx * r2, y + dy * r2, rr * r2
+        c.drawCircle(cx + rad * 0.12, cy + rad * 0.16, rad, paint(SH, 0.25 * a))
+        c.drawCircle(cx, cy, rad, paint(rgb, a))
+        c.drawCircle(cx - rad * 0.3, cy - rad * 0.35, rad * 0.32, paint(_mix(rgb, (255, 250, 230), 0.45), 0.7 * a))
+    if frac < 1:
+        c.restore()
+        xe = x - r2 + 2 * r2 * frac
+        c.drawLine(xe, y - r2 * 0.9, xe, y + r2 * 0.9, paint((110, 80, 40), 0.8 * a, stroke=max(1.0, r2 * 0.05)))
+
+
+class BasketRow(Item):
+    """A row of baskets (ONE BASKET = 1993 prices) from x0 at pitch D: keys [(t, n)] like CoinRow (n fractional: the last
+    basket is cut; new baskets pop in over `wave` s, left -> right). x_of(n): the x of the end of n baskets."""
+    z = 30
+
+    def __init__(self, x0, y, D, keys, t_in, wave=0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.D, self.keys, self.wave = x0, y, D, sorted(keys), wave
+
+    def x_of(self, n):
+        return self.x0 + n * self.D
+
+    def bounds(self, res):
+        n = max(n for _t, n in self.keys)
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.y - self.D * 1.5, self.x0 + n * self.D + 200, self.y + self.D * 1.5)
+
+    def cues(self):
+        return [("ticks", t, 0.3, {}) for (t, _n) in self.keys if self.sfx and t > 0.1]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0 or t < self.keys[0][0]:
+            return
+        old, new, t0 = 0.0, 0.0, self.keys[0][0]
+        for (tk, n) in self.keys:
+            if t >= tk:
+                old, new, t0 = new, n, tk
+        u = ramp(t, t0, self.wave)
+        r = self.D * 0.44
+        for k in range(int(math.ceil(new))):
+            frac = min(1.0, new - k)
+            pop = 1.0
+            if old <= k < new and new > old:
+                kk = (k - old) / max(1e-6, new - old)
+                pop = ease_out_back(clamp((u - kk * 0.85) / 0.15))
+                if pop <= 0:
+                    continue
+            draw_basket(c, self.x0 + (k + 0.5) * self.D, self.y, r, a * clamp(pop * 1.5), frac, 0.6 + 0.4 * pop)
+
+
+class AnswerLedger(Ledger):
+    """A Ledger that is answered (open_t): the same drawing; its tag letter leaves the layout checks once the string is
+    untied (the tag falls away with it). Used for the NEW ledgers that answer 1C's questions (3A; later 4B, 5E)."""
+
+    def texts_for_check(self, res, t=None):
+        if self.open_t is not None and t is not None and t >= self.open_t + 0.3:
+            return []
+        return super().texts_for_check(res, t)
