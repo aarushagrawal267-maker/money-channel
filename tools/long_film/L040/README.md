@@ -36,3 +36,14 @@ protected base: its md5 is in STATE.md) and heroes40.py (heroes40_sN.py for your
   (argv 2). splice_chain.sh .. splice_chain4.sh: the stage-1 re-voice chains (lines 2, 32, 34, 59, 71, 95), each followed by
   KEEP_TAKES=1 re-splits, set_tail40.py, word_times.py and medium.en on the re-voiced lines. names3.txt: the "Amul" respelling
   test ("Amool" / "Uh-mool" heard "Amul" by both models; "Amul Dairy says" heard "Amaldari").
+
+Stage 2 (31 Dec 2026):
+  insert_block40_s2.py facts/stage2_block.py -> facts.py's STAGE-2 BLOCK (between "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2
+                       BLOCK END", above the "later stages" line); asserts everything outside it equals stage 1's md5
+                       ca571d1be331a0dd8242925006a0116a; re-running replaces the block in place
+  heroes40_s2.py       hero / typed of lines 24-51 (asserts text / spoken / gap_after / id of all 95 lines against
+                       script_voiced.json); then run make_beats.py (0 warnings)
+  itemtest40.py        render items alone on plain clay (python3 itemtest40.py OUT.png "[I.BuffaloTop(700,700,900,0)]"):
+                       a quick look at a new item without building the film
+Stage 3: copy insert_block40_s2.py as insert_block40_s3.py with STAGE2's facts.py md5 (in STATE.md) as the protected base and
+the block markers renamed; copy heroes40_s2.py as heroes40_s3.py for lines 52-77.

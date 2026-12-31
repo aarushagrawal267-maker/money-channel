@@ -1,6 +1,12 @@
 # L040_amul: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (31 Dec 2026 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
+STATE: STAGE 2 DONE (31 Dec 2026 UTC). Stage 2 built chapters II (`chapters/ch02.py`, lines 24-38) and III (`chapters/ch03.py`,
+lines 39-51) to the full standard (OPEN QUESTION A answered in 2F, B part 1 in 3D), a STAGE-2 BLOCK at the end of facts.py,
+hero / typed of lines 24-51, 22 new items at the end of items.py, recreations R3-R6, self-review (contact sheets, strips,
+1080p landing crops, two 720p drafts, checks40 0 findings, rule440 only the accepted card quotes, make_beats 0 warnings). The
+voice was not touched. Chapters IV-VI and the finale are placeholders. Nothing is uploaded, scheduled, committed or pushed.
+
+Stage 1 (same day) built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
 script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en, lines 2, 32, 34, 59, 71, 95 re-voiced, FROZEN),
 meta.json, the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I to the full standard, with
 self-review (probe sheets, strips, a 720p draft, checks). Chapters II-VI and the finale are placeholders (the film builds and
@@ -114,6 +120,143 @@ questions, a milk route whose flow stops, day chits that flip, rubber stamps, sp
 for real words. **ONE accent: NEEL** (the light indigo-blue of a lime-and-indigo wall wash). Type: Baloo Bhai 2 (fig / head),
 Hind Vadodara (cond / condb / label), Rasa (serif): the Gujarati members of their families. New for the channel (checked
 against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 2, 31 Dec 2026)
+
+- `chapters/ch02.py` and `chapters/ch03.py` (below); hero / typed of lines 24-51 (`heroes40_s2.py`; make_beats **0 warnings**;
+  text / spoken / gap_after / id of all 95 lines asserted unchanged against `script_voiced.json`; the frozen voice files' md5s
+  re-checked OK against `tools/long_film/L040/voice_hash.txt`); a **STAGE-2 BLOCK** at the end of `facts.py`
+  (`insert_block40_s2.py` + `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<< STAGE-2 BLOCK END`, above the
+  "later stages" line; the MODEL and FILM BLOCKS untouched: the script asserts everything outside the block equals stage 1's
+  md5 ca571d1b...). **md5 of facts.py after stage 2: 045e55e38c3087920d85c1aefac4d12b** (= stage 3's protected base). The block
+  holds every on-screen string of II-III (`S2A_*` ... `S2F_*`, `S3A_*` ... `S3F_*`), two source labels (`SRC_PEOPLE` "AMUL DAIRY ·
+  LEADERSHIP PAGES", `SRC_PATTERN` "NDDB · THE ANAND PATTERN"), `ROLE_ONLY`, the quotes typed on cards (`S2C_Q`, `S2F_Q`,
+  `S3D_Q1`, `S3D_Q2`: each line asserted word for word against the research docstring / QUOTES by `_frag`), the summer / winter
+  ratio rows (`S2B_ROWS` 4 / 10 = 2.5), the tiers (`S3E_TIERS` 36 LAKH / ≈ 18,600 / 18 / 1, each with its dated source), the
+  averages (`S3E_FARMERS` ≈ 194, `S3E_LITRES` ≈ 1,700 L A DAY, `S3E_CANS_N` 1,700 / 250 = 6.8 cans, `S3E_AVG_NOTE` COMPUTED with
+  the divisions). No new research; no figure typed by hand.
+- `items.py`: new items at the END (the docstring lists them): `Shed`, `Sack`, `ButterBlock`, `FreshCan`, `DryerSketch`,
+  `OpenCrate`, `PlantPlan` (`ghost_t`), `CanPile` (`back=True`), `DryerTop`, `Passbook`, `draw_coin` / `CoinRow` / `CoinRoute`,
+  `BallotBox` / `SlipFly`, `Tank`, `Pyramid`, `PartCan`, `StampPrints`, `BuffaloTop` (1B's small `Buffalo` icon read as a beetle
+  at station size: `BuffaloTop` is the one to use from now on), `MonthChits`, `Counter`, `RecCardLate`. Stage-1 items unchanged.
+- `photos.json`: recreations R3 (2C), R4 (2F), R5 and R6 (3D) added; the one photo retry (the Mehsana buffaloes, for 2B) got 429
+  from Wikimedia again: no photos, the world stays drawn (noted under `photo_leads_not_fetched`). `credits.md`: R3-R6 added.
+
+### What chapter 2 contains (`chapters/ch02.py`, row 2, y 3,000, running LEFT, stations 2A..2F at x = 27,000 ... 0)
+
+- **2A (24-25) A GOVERNMENT CREAMERY · ANAND** (ghost until "creamery"; ILLUSTRATION · A GENERIC CREAMERY): a generic creamery drawn
+  from above (`Shed`: tile roof, annex, a smoking boiler chimney, a lime-washed compound wall, cans drying upside down); the name
+  chit VERGHESE KURIEN (pale title from arrival) lights on "Kurien": ENGINEER · ANAND FROM 13 MAY 1949, ROLE AND DATES ONLY · AMUL
+  DAIRY (no portrait, no honorific); the KAIRA UNION tin sign and three cans; a dashed lime footpath runs from the creamery to the
+  union on "stayed", a ping on "union"; the role chit THE KAIRA UNION lights on "manager": MANAGER FROM APR 1950 / LATER GENERAL
+  MANAGER.
+- **2B (26-28) THE BUFFALO** (chapter II's revealing move): the camera arrives pushed in (zoom 1.42) on three buffaloes
+  (`BuffaloTop`) and ONE summer row of 4 cans (SUMMER / WINTER ghost labels; ROWS SHOW THE RATIO, NOT LITRES under the heading);
+  the buffalo lights and pings on "buffalo"; on "two" ten winter cans (2.5 rows) arrive in a wave and the camera pulls back to the
+  station as **×2.5** lands (WINTER YIELD VS SUMMER · AMUL DAIRY · HISTORY PAGE); **BY 1953** on "fifty-three"; NO REGULAR MARKET
+  (pale after the pull-back) lights on "nowhere": FOR THE WINTER SURPLUS · AMUL DAIRY · HISTORY PAGE; on "extra" milk spills from
+  three winter cans (1F's spill, again).
+- **2C (29-31)**: a fresh can sours on "spoils" (SPOILS); a jute sack and a butter block pop in on "powder" / "butter" (KEEPS on
+  "keep"); R3 on a RECREATION card on "buffalo" (AMUL DAIRY · H. M. DALAYA PAGE: "…considered unsuitable / for spray-drying due to /
+  its high fat content…"), marked on "fat", "unsuitable", "spray"; a buffalo beside it lights; the chit H. M. DALAYA (pale title)
+  lights on "Duh-laa-ya": DAIRY TECHNOLOGIST · 1921–2004 / ROLE AND DATES ONLY · AMUL DAIRY; five hand prints (his team) on "team";
+  a generic SPRAY-DRYER sketched on a cream sheet (MILK IN · HOT AIR · POWDER OUT · ILLUSTRATION · GENERIC) starts to mist and drop
+  powder on "found".
+- **2D (32-34) OUTSIDE HELP**: three crates open on "UNICEF", "Zealand", "F A O" (equipment cans, a gear, rolled drawings), their
+  chits lighting (UNICEF · NEW ZEALAND / COLOMBO PLAN · FAO / TECHNICAL AID); a dashed arrow to a plant plan (laid out faintly,
+  painted on in lime on "build"; ILLUSTRATION · NOT THE REAL PLAN); **₹50 LAKH** on "fifty" (₹?? before; POWDER + BUTTER PLANT ·
+  AMUL DAIRY · HISTORY PAGE); the chit THE PLANT shows **MON 31 OCT 1955** on "thirty-first", stamped COMPLETED; a sack and a
+  butter block pop in on "powder" / "butter"; the chit AMUL SAYS (pale from arrival) lights on "Amool": A WORLD FIRST / FOR
+  BUFFALO-MILK PRODUCTS / ITS OWN CLAIM · AMUL DAIRY · HISTORY PAGE. No ceremony, no visitor, no stone.
+- **2E (35-36) THE WINTER SURPLUS**: 2B's winter pile (10 cans) with its spilt milk; from "take" the cans empty one by one into a
+  spray-dryer drawn from above (`DryerTop`, mist swirling) and come back upside down to dry; six sacks pop out of its chute; the
+  spilt milk dries up; twelve month chits (J ... D) turn over on "all", a can on each back; MILK ACCEPTED · YEAR-ROUND on "year",
+  PRICES · STEADIER on "steadier" (AMUL DAIRY · LEADERSHIP PAGES); **AMUL** painted in lime as a word (ghost before) on "Amul",
+  'AMULYA' (SANSKRIT) = PRICELESS · AMUL DAIRY · HISTORY PAGE on "amulya". Never the logo, the mascot or the brand colours.
+- **2F (37-38)**: R4 on a RECREATION card (V. KURIEN · WORLD BANK CASE STUDY · MAY 2004), marked on "surplus" and "powerful";
+  SNF = SOLIDS-NOT-FAT lights on "solids"; **ANSWER A**: a NEW `SealedCan` A (lit at L(37) + 0.3) is cut open on "worked" and ringed
+  (`ctx.answer_A`; 1B's three stay sealed); its chit A · SURPLUS MILK lights: DRIED INTO POWDER / ANSWERED IN II; a small dryer
+  and two sacks (dims on "dryer"); NEXT: III · THE ANAND PATTERN on "strength" and the neel arrow out LEFT; Veil at E(38) + 0.1.
+  Then scene.py's turn (U2: CLOSED II · THE WINTER FLOOD / WINTER MILK TURNED INTO POWDER / ANSWER A: A DRYER FOR BUFFALO MILK;
+  J3).
+
+### What chapter 3 contains (`chapters/ch03.py`, row 3, y 6,000, running RIGHT, stations 3A..3F at x = 0 ... 27,000)
+
+- **3A (39-40) TIER 1 · A VILLAGE SOCIETY** (ghost until "owned"): the SOCIETY tin sign over a wooden counter (`Counter`) with an
+  open collection can; a member's passbook (MEMBER'S PASSBOOK on its cover) opens on "share": MEMBER · **1 SHARE**, stamped PAID;
+  the chit MEMBERSHIP lights: BUY 1 SHARE / SELL MILK ONLY TO THE SOCIETY (NDDB · THE ANAND PATTERN); a member's can slides in, a
+  hand print beside it, and milk flows to the counter on "pours"; DAILY on "every".
+- **3B (41-43) PAY · BONUS · VOTE**: the fat-test bottle glints on "tested"; the PAYMENT SLIP lights on "fat": PAID ON FAT % + SNF %
+  / SNF = SOLIDS-NOT-FAT (NDDB); three members (hand prints with 3, 2, 1 cans: ILLUSTRATION · 3 MEMBERS) get brass bonus coins in
+  proportion on "bonus" (YEAR-END BONUS on "end"; SHARED BY LITRES POURED on "poured"); OPEN TO ALL on "open", REGARDLESS OF CASTE, /
+  CREED OR COMMUNITY (AMUL DAIRY · LEADERSHIP PAGES) on "caste"; each member drops ONE slip into a tin ballot box on "One member";
+  ONE VOTE EACH (neel) / WHATEVER THEY POUR on "vote". No per-farmer income, no profit figure.
+- **3C (44-45) MILK OUT · MONEY BACK**: three SOCIETY signs with a can each (SOCIETIES); the DISTRICT UNION (a steel tank, feed
+  sacks) on "district" (OWNED BY THE SOCIETIES; PROCESSING · FEED / VET CARE · BREEDING on "processes"); milk flows society ->
+  union on "buys"; the STATE FEDERATION (a tin-roofed depot with a loading dock) on "federation" (OWNED BY THE UNIONS), milk flows
+  union -> federation; brass coins flow back federation -> union -> societies from "sells" (MILK / MONEY labels); ONE BRAND (neel)
+  on "brand". NDDB · THE ANAND PATTERN.
+- **3D (46-48) WHO HIRES WHOM**: PROFESSIONALS / HIRED BY THE BOARD on "Professionals"; ACCOUNTABLE TO ELECTED LEADERS (NDDB) on
+  "answerable"; THE BOARD / ELECTED BY MEMBERS on "boards"; six members' hand prints and an arrow on "farmers" / "elect"; R5 and R6
+  on two RECREATION cards laid out with grey rows (`RecCardLate`): "They can hire me, they can fire me." appears on "Kurien" (V.
+  KURIEN · RECALLING 1964), marked on "hire" / "fire"; "In order to create an Anand ... first find a Bombay (milk demand system)."
+  appears on "rule" (V. KURIEN · MAY 2004), marked on "Bombay"; V. KURIEN · WORLD BANK CASE STUDY · MAY 2004 under them; **ANSWER
+  B, PART 1**: a NEW `SealedCan` B (lit on "rule") is cut open on "market" and ringed (`ctx.answer_B1`), its chit lights: B · PART
+  1 OF 2 / OWNERS: THE FARMERS / WHERE THE RUPEES GO: SEE V.
+- **3E (49-50) FOUR TIERS · TODAY** (chapter III's revealing move; AREAS NOT TO SCALE on "pyramid"): the camera arrives low and
+  close (zoom 1.28) on the pyramid's dashed outline and rises to the station as the `Pyramid` is pressed in tier by tier: **36
+  LAKH** FARMERS (FY2025-26 · GCMMF / 5 APR 2026) on "thirty-six", **≈ 18,600** VILLAGE SOCIETIES (AMUL.COM / READ 31 DEC 2026) on
+  "eighteen", **18** DISTRICT UNIONS (FY2025-26 · GCMMF / 5 APR 2026) on "eighteen unions", **1** FEDERATION · GCMMF / ONE BRAND on
+  "one federation"; THE AVERAGE SOCIETY: **≈ 194 FARMERS** on "ninety-four", **≈ 1,700 L A DAY** on "seventeen" ("?" before),
+  six cans and a 0.8 can (`PartCan`) on "litres", **= 6.8 CANS** · 1 CAN = 250 LITRES; AVERAGES · COMPUTED / 36 LAKH ÷ 18,600 /
+  3.1 CRORE L ÷ 18,600.
+- **3F (51)**: the pattern's stamp (THE ANAND PATTERN, a lime print) pressed again twelve times across the clay from "whole"
+  (`StampPrints`; ILLUSTRATION · COPIES); NEXT: IV · OPERATION FLOOD (ghost) lights on "country"; the neel arrow out RIGHT on
+  "copied"; Veil at E(51) + 0.1. The last copies land as the turn begins. Then scene.py's turn (U3: CLOSED III · THE ANAND PATTERN
+  / SOCIETY · UNION · FEDERATION / FARMERS OWN EVERY STEP; J4 -> chapter 4's placeholder).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` and `out/contact_ch03.jpg` (a still per line plus extras at the 2B push-in / pull-back, 2E's drain, the
+  3A arrival, the 3E rise and 3F); `out/strips_ch02.jpg` (1F -> U1 -> cart track -> J2 -> 2A, every station move, 2F -> U2 -> J3 ->
+  3A) and `out/strips_ch03.jpg` (every move, the 3E arrival and rise, 3F -> U3 -> J4 -> 4A placeholder): the joins are clean;
+  mid-whip frames show the rope coil, the drying cans or the hand-cart. 1080p crops just before / at / after every figure or
+  year change (×2.5, BY 1953, ₹50 LAKH, MON 31 OCT 1955, the four tiers, ≈ 194, ≈ 1,700, 6.8 CANS): "?" (or nothing) before the
+  word, the figure at once, no in-between value, no year beside a wrong figure; every COMPUTED / attribution / date label present
+  where its figure shows. The 720p drafts with the voice **`out/draft_ch02.mp4`** (99.0-168.7 s, 320 s on 3 workers) and
+  **`out/draft_ch03.mp4`** (165.9-232.8 s), frames pulled at the hit words (`out/draft_ch02_frames.jpg`,
+  `out/draft_ch03_frames.jpg`).
+- `checks40.py films/L040_amul 99.0 232.5 0.25`: **0 findings**. `make_beats.py`: **0 warnings**. `facts.py`: every assert passes.
+  `rule440.py films/L040_amul 23 52`: only the accepted exception (the quotes on RECREATION cards: lines 30, 37, 47, 48).
+- Fixed after the passes: 1B's `Buffalo` read as a beetle at station size (new `BuffaloTop`: a barrel with hook bones, ears,
+  crescent horns, a tail); the creamery read as a red slab (weathered tiles, a compound wall, visible smoke); the dryer sketch's
+  mist was white on white (a pale neel chamber, powder in ochre); 2E's left half went empty once the pile drained (the cans now
+  come back upside down to dry; month chits fill the bottom right; AMUL moved under the pile); empty areas before their words
+  (2A's role chit, 2B's no-market chit, 2D's AMUL SAYS and date chits now lay out pale titles; 2D's plan is laid out faintly
+  before it is painted); the 3E push-in arrived on bare clay (the pyramid's dashed outlines now show from arrival); the tier
+  labels touched the tiers' feet (moved clear); 3B's fat-test bottle was a thin stick (bigger); 2A's role note ran to the frame
+  edge (shortened to ROLE AND DATES ONLY · AMUL DAIRY); rule 5 / wording: "the government creamery" -> A GOVERNMENT CREAMERY,
+  "milk all year" -> MILK ACCEPTED · YEAR-ROUND, "Sanskrit amulya, priceless" -> 'AMULYA' (SANSKRIT) = PRICELESS, "powder and
+  butter" -> POWDER + BUTTER PLANT, "in the world" -> A WORLD FIRST, "by milk poured" -> SHARED BY LITRES POURED, "one member, one
+  vote" -> ONE VOTE EACH, "the village society" -> A VILLAGE SOCIETY, "who runs it" -> WHO HIRES WHOM, "and his team" -> hand
+  prints only.
+
+### Unsure (stage 2)
+
+- **2B's rows are a RATIO picture**: no daily litres for 1949-53 summer or winter milk are in the research, so the summer row (4
+  cans) and the winter pile (10 cans) are labelled ROWS SHOW THE RATIO, NOT LITRES; the legend's 1 CAN = 250 LITRES still holds
+  everywhere a count is shown (3E's 6.8 cans).
+- **R3 is a fragment** ("…considered unsuitable for spray-drying due to its high fat content…"): the research quotes only these
+  words from Amul Dairy's Dalaya page; the card marks the cut with ellipses and its header names the page.
+- **Name chits say the names the voice says** (VERGHESE KURIEN, H. M. DALAYA): the brief asks for them; rule440 does not flag
+  them ("Dalaya" is spoken "Duh-laa-ya"); `typed` describes the Dalaya chit as "name chit: H. M. DALAYA" for make_beats.
+- **2E's month chits** (J F M ... D) show "all year" as a picture; the research gives no month-by-month data (none is implied).
+- **3B's three members (3, 2, 1 cans) and their coins** are an ILLUSTRATION of "bonus by milk poured"; no amounts.
+- **U2 / U3 keep stage 1's PAYOFF drafts** (no `PAYOFF_OVERRIDE`). U2's "ANSWER A: A DRYER FOR BUFFALO MILK" is chalked after line
+  38 ("Its real strength was not the dryer"): consistent (A was the winter surplus), but stage 4 may reword it.
+- The 2B push-in shows the bottom two buffaloes cut by the caption band (objects, not text); the ×2.5 lands while the camera is
+  still pulling back (it is fully in frame about 0.6 s after "two").
+- `meta.json` was not touched (no timing change).
 
 ## Done (stage 1, 31 Dec 2026)
 
@@ -348,8 +491,8 @@ against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The middleman problem (with the hook) | `chapters/ch01.py` | 1-23 | 0.40 | 96.76 | 96.4 s | 309 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The winter flood | `chapters/ch02.py` | 24-38 | 99.56 | 165.84 | 66.3 s | 214 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The Anand pattern | `chapters/ch03.py` | 39-51 | 168.65 | 229.65 | 61.0 s | 193 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II The winter flood | `chapters/ch02.py` | 24-38 | 99.56 | 165.84 | 66.3 s | 214 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The Anand pattern | `chapters/ch03.py` | 39-51 | 168.65 | 229.65 | 61.0 s | 193 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV Operation Flood | `chapters/ch04.py` | 52-68 | 232.45 | 312.92 | 80.5 s | 251 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V Amul today | `chapters/ch05.py` | 69-77 | 315.71 | 361.04 | 45.3 s | 141 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI Why it worked, and its limits | `chapters/ch06.py` | 78-93 | 363.84 | 439.31 | 75.5 s | 228 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -359,6 +502,29 @@ Total 457.908 s (7:37.9), 1,374 spoken words, 95 lines; end screen 441.908-457.9
 Word balance per stage: stage 1 (lines 1-23) 309 words / 96.4 s; stage 2 (24-51) 407 / 130.1 s; stage 3 (52-77) 392 / 128.6 s;
 stage 4 (78-95) 266 / 89.0 s + the sound, render and pipeline work (the brief's guide: about 300 / 380 / 380 / 300). Pauses
 between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+
+## What stage 3 must know (from stage 2)
+
+- **facts.py**: stage 2's protected base md5 is **045e55e38c3087920d85c1aefac4d12b**. Add a STAGE-3 BLOCK the same way
+  (`insert_block40_s3.py`: copy `insert_block40_s2.py`, set that md5 and rename the markers to STAGE-3; the protected text is
+  everything outside the STAGE-3 markers, the STAGE-2 block included, so leave the STAGE-2 block alone). Scan for names already
+  bound first (`SRC_PEOPLE`, `SRC_PATTERN`, `ROLE_ONLY`, `_frag`, `S2*_*`, `S3*_*` exist).
+- **Callbacks state**: A is answered (2F, `ctx.answer_A`); **B part 1** is answered in 3D (`ctx.answer_B1`, chit "B · PART 1 OF 2 /
+  OWNERS: THE FARMERS / WHERE THE RUPEES GO: SEE V"): **5C must open B part 2** with a NEW `SealedCan(..., "B", lit_t=..,
+  open_t=..)` (word its chit "B · PART 2 OF 2"); C stays for 6C. 1B's three cans stay sealed. 1A's pools return in 5B; 3E's
+  per-society 6.8 cans are on the unit.
+- **Items to reuse**: `BuffaloTop` (not 1B's `Buffalo` icon), `Sack` / `ButterBlock` / `OpenCrate` (4C's EEC/WFP sacks and drums
+  can be `Sack` + a new drum), `CoinRoute` (money flowing), `Tank` / `Shed(roof="tin", dock=True)` (dairies, depots),
+  `PlantPlan(ghost_t=)`, `RecCardLate` (a card laid out from arrival, its words appearing when spoken), `MonthChits`, `PartCan`
+  (a fraction of a can), `StampPrints` (3F's copies: 4A may open on the same stamp), `Pyramid` (`tier_y`).
+- **Rows**: row 4 (y 9,000) travels LEFT from x 27,000; the J4 board already shows IV · OPERATION FLOOD · 1964–1996 · THE
+  NATIONAL COPY; 3F hands off with NEXT: IV · OPERATION FLOOD and a pyramid stamp pressed twelve times (the copies are an
+  ILLUSTRATION, not a count).
+- **Chit pattern used in stage 2**: titles with no figure are laid out pale from arrival (`title_lit=False`, `t_in` = the
+  station's) and their subs light on the word, so no station arrives half-empty; chits whose titles would carry a figure appear
+  on the word (`t_in = lit_t - 0.3`). `Paint(..., ghost=True)` for headings, hidden `Paint(lit_t=, t_in=lit_t - 0.3)` for dates.
+- **Push-ins**: 2B (zoom 1.42 -> 0.91 on "two") and 3E (zoom 1.28, rising to 0.91 by "eighteen unions") are the revealing moves;
+  checks40 skips frames while the camera moves, so keep a push-in's own frame free of text cut by the edge or under 74 %.
 
 ## What stages 2-4 must know
 
@@ -492,6 +658,10 @@ against `script_voiced.json`), `assemble_facts40.py` (built facts.py: do NOT re-
 `measure_desc40.py`; generic copies from L035-L039: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`,
 `times35.py`, `endcheck35.py`. Later stages: copy L039's `insert_block39_s2.py` as `insert_block40_sN.py` with the previous
 stage's facts.py md5 as the protected base, and `heroes40.py` as `heroes40_sN.py`.
+Stage 2 wrote: `insert_block40_s2.py` (+ `facts/stage2_block.py`: the STAGE-2 BLOCK; protected base = stage 1's md5),
+`heroes40_s2.py` (hero / typed of lines 24-51; asserts the voice fields), `itemtest40.py` (renders items alone on plain clay for
+a quick look: `python3 itemtest40.py OUT.png "[I.BuffaloTop(700, 700, 900, 0)]"`). All in both places (scratchpad and
+`tools/long_film/L040/`, README updated).
 
 ## Known quirks and traps
 
@@ -520,6 +690,12 @@ stage's facts.py md5 as the protected base, and `heroes40.py` as `heroes40_sN.py
 - Wikimedia (upload.wikimedia.org) and Openverse refused this machine on 31 Dec 2026 (429): do not burn time on them.
 - The Chatterbox build took 55 min for 95 lines (lines with names were retried up to 4 times): run the voicing alone.
 
+- (stage 2) `W(i, "F A O")` finds line 32's spelled-out FAO; `W(43, "One member")` and `W(49, "eighteen unions")` pick a later
+  occurrence by phrase; "powerful" not "power" (line 37 has "powder" first).
+- (stage 2) `checks40` reads a `Chit`'s pale title as visible text from its `t_in`: a chit that would sit outside a push-in's
+  frame or under its 74 % line must come in after the push-in (2B's no-market chit enters at "two" + 1.0).
+- (stage 2) Wikimedia answered 429 again to the one photo retry (31 Dec 2026, late).
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice
@@ -529,7 +705,9 @@ stage's facts.py md5 as the protected base, and `heroes40.py` as `heroes40_sN.py
       `tools/long_film/L040/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 24-51); OPEN QUESTION A answered (2F), B part 1 (3D).
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 24-51); OPEN QUESTION A answered (2F), B part 1 (3D); STAGE-2
+      BLOCK in facts.py; hero / typed 24-51; R3-R6; contact sheets, strips, landing crops, 720p drafts with frames sheets;
+      checks40 0 findings, rule440 only the accepted card quotes, make_beats 0 warnings; helpers in `tools/long_film/L040/`.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-77); B part 2 (5C).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 78-93; C in 6C) and the finale (`chapters/finale.py`, 94-95), continuity, sound,
       the full render, thumbnail, pipeline files.

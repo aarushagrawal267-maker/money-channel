@@ -197,120 +197,120 @@
      "id": 24,
      "text": "In May 1949, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
      "spoken": "In May nineteen forty-nine, an engineer, Verghese Kurien, was posted to the government creamery at Anand.",
-     "hero": "2A PLAN: a name chit VERGHESE KURIEN · ENGINEER · ANAND FROM 13 MAY 1949 (no portrait); the government creamery",
-     "typed": "PLAN",
+     "hero": "2A: a generic government creamery drawn from above (ILLUSTRATION; its chimney smoking); the name chit VERGHESE KURIEN lights on 'Kurien' (role and dates only, no portrait)",
+     "typed": "A GOVERNMENT CREAMERY · ANAND · ILLUSTRATION · A GENERIC CREAMERY · VERGHESE KURIEN · ENGINEER · ANAND FROM 13 MAY 1949 · ROLE AND DATES ONLY · AMUL DAIRY · KAIRA UNION",
      "gap_after": 0.4
     },
     {
      "id": 25,
      "text": "He stayed to help the union, becoming its manager in 1950, and later its general manager.",
      "spoken": "He stayed to help the union, becoming its manager in nineteen fifty, and later its general manager.",
-     "hero": "2A PLAN: MANAGER FROM APR 1950, LATER GENERAL MANAGER (roles and dates only)",
-     "typed": "PLAN",
+     "hero": "2A: a lime footpath runs from the creamery to the KAIRA UNION's tin sign on 'stayed'; the role chit lights on 'manager'",
+     "typed": "THE KAIRA UNION · MANAGER FROM APR 1950 · LATER GENERAL MANAGER",
      "gap_after": 0.5
     },
     {
      "id": 26,
      "text": "The union's trouble was the buffalo.",
      "spoken": "The union's trouble was the buffalo.",
-     "hero": "2B PLAN: a buffalo (items.Buffalo) beside the cans",
-     "typed": "PLAN",
+     "hero": "2B: arrives pushed in on the buffalo (three drawn from above) and one summer row of cans; the buffalo lights on 'buffalo'",
+     "typed": "THE BUFFALO · ROWS SHOW THE RATIO, NOT LITRES · SUMMER · WINTER",
      "gap_after": 0.35
     },
     {
      "id": 27,
      "text": "In winter, buffaloes gave about two and a half times their summer milk.",
      "spoken": "In winter, buffaloes gave about two and a half times their summer milk.",
-     "hero": "2B PLAN: summer vs winter cans on the unit: 1 row vs 2.5 rows (×2.5, Amul Dairy) - a seasonal curve of cans",
-     "typed": "PLAN",
+     "hero": "2B: on 'two' ten winter cans (2.5 rows) arrive and the camera pulls back (the reveal) as ×2.5 lands",
+     "typed": "×2.5 · WINTER YIELD VS SUMMER · AMUL DAIRY · HISTORY PAGE",
      "gap_after": 0.4
     },
     {
      "id": 28,
      "text": "By 1953, the farmers had nowhere steady to sell the extra winter milk.",
      "spoken": "By nineteen fifty-three, the farmers had nowhere steady to sell the extra winter milk.",
-     "hero": "2B PLAN: BY 1953 · NO REGULAR MARKET FOR THE WINTER SURPLUS: cans pile up, milk spills (items.Spill)",
-     "typed": "PLAN",
+     "hero": "2B: BY 1953 on 'fifty-three'; the no-market chit on 'nowhere'; the winter pile overflows on 'extra' (1F's spill)",
+     "typed": "BY 1953 · NO REGULAR MARKET · FOR THE WINTER SURPLUS · AMUL DAIRY · HISTORY PAGE",
      "gap_after": 0.45
     },
     {
      "id": 29,
      "text": "Fresh milk spoils. Milk powder and butter keep.",
      "spoken": "Fresh milk spoils. Milk powder and butter keep.",
-     "hero": "2C PLAN: a fresh can vs a sack of powder and a block of butter (generic): KEEPS",
-     "typed": "PLAN",
+     "hero": "2C: a fresh can sours on 'spoils'; a sack of powder and a butter block pop in on their words; KEEPS on 'keep'",
+     "typed": "SPOILS · KEEPS",
      "gap_after": 0.45
     },
     {
      "id": 30,
      "text": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
      "spoken": "But buffalo milk is rich in fat, and it was thought unsuitable for spray-drying.",
-     "hero": "2C PLAN: BUFFALO MILK · HIGH FAT · 'UNSUITABLE FOR SPRAY-DRYING' (Amul Dairy's Dalaya page) on a RECREATION card",
-     "typed": "PLAN",
+     "hero": "2C: Amul Dairy's words on buffalo milk on a RECREATION card, marked on 'fat' and 'unsuitable'",
+     "typed": "AMUL DAIRY · H. M. DALAYA PAGE · [Amul Dairy's words on buffalo milk] · RECREATION · REAL WORDS",
      "gap_after": 0.4
     },
     {
      "id": 31,
      "text": "A dairy technologist, H. M. Dalaya, and his team found a way to do it.",
      "spoken": "A dairy technologist, H. M. Duh-laa-ya, and his team found a way to do it.",
-     "hero": "2C PLAN: a name chit H. M. DALAYA · DAIRY TECHNOLOGIST · 1921–2004 (no portrait); a drawn spray-dryer diagram (ILLUSTRATION)",
-     "typed": "PLAN",
+     "hero": "2C: the Dalaya chit lights on his name (role and dates only); his team's hand prints on 'team'; the sketched spray-dryer (ILLUSTRATION) mists on 'found'",
+     "typed": "name chit: H. M. DALAYA · DAIRY TECHNOLOGIST · 1921–2004 · ROLE AND DATES ONLY · AMUL DAIRY · SPRAY-DRYER · MILK IN · HOT AIR · POWDER OUT · ILLUSTRATION · GENERIC",
      "gap_after": 0.45
     },
     {
      "id": 32,
      "text": "UNICEF, New Zealand under the Colombo Plan, and FAO experts helped build a fifty lakh rupee plant.",
      "spoken": "UNICEF, New Zealand under the Colombo Plan, and experts from the F A O helped build a fifty lakh rupee plant.",
-     "hero": "2D PLAN: three crates of help: UNICEF · NEW ZEALAND (COLOMBO PLAN) · FAO TECHNICAL AID; ₹50 LAKH PLANT",
-     "typed": "PLAN",
+     "hero": "2D: three crates open on 'UNICEF', 'Zealand', 'F A O'; a plant plan is painted on in lime; ₹50 LAKH lands on 'fifty'",
+     "typed": "OUTSIDE HELP · UNICEF · NEW ZEALAND · COLOMBO PLAN · FAO · TECHNICAL AID · ILLUSTRATION · NOT THE REAL PLAN · ₹50 LAKH · POWDER + BUTTER PLANT · AMUL DAIRY · HISTORY PAGE",
      "gap_after": 0.4
     },
     {
      "id": 33,
      "text": "It was completed on 31 October 1955, making powder and butter from buffalo milk.",
      "spoken": "It was completed on the thirty-first of October, nineteen fifty-five, making powder and butter from buffalo milk.",
-     "hero": "2D PLAN: MON 31 OCT 1955 · POWDER AND BUTTER FROM BUFFALO MILK",
-     "typed": "PLAN",
+     "hero": "2D: MON 31 OCT 1955 on 'thirty-first', stamped COMPLETED; a sack and a butter block pop in on 'powder' / 'butter'",
+     "typed": "MON 31 OCT 1955 · COMPLETED",
      "gap_after": 0.4
     },
     {
      "id": 34,
      "text": "Amul says it was the first plant in the world to do that.",
      "spoken": "Amool says it was the first plant in the world to do that.",
-     "hero": "2D PLAN: 'AMUL SAYS' FIRST IN THE WORLD (attributed, Amul Dairy)",
-     "typed": "PLAN",
+     "hero": "2D: the AMUL SAYS chit lights on 'Amool' (its own claim, attributed)",
+     "typed": "AMUL SAYS · A WORLD FIRST · FOR BUFFALO-MILK PRODUCTS · ITS OWN CLAIM · AMUL DAIRY · HISTORY PAGE",
      "gap_after": 0.45
     },
     {
      "id": 35,
      "text": "Now the union could take its farmers' milk all year, and keep prices steadier.",
      "spoken": "Now the union could take its farmers' milk all year, and keep prices steadier.",
-     "hero": "2E PLAN: the winter surplus cans now go into the dryer: milk taken all year (the spill dries up)",
-     "typed": "PLAN",
+     "hero": "2E: the winter pile empties can by can into a spray-dryer (drawn from above; the cans come back upside down to dry) and sacks pop out; the spilt milk dries up; twelve month chits turn on 'all'",
+     "typed": "THE WINTER SURPLUS · MILK ACCEPTED · YEAR-ROUND · PRICES · STEADIER · AMUL DAIRY · LEADERSHIP PAGES · J F M A M J J A S O N D",
      "gap_after": 0.45
     },
     {
      "id": 36,
      "text": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
      "spoken": "The new products needed a name: Amul, from the Sanskrit amulya, priceless.",
-     "hero": "2E PLAN: AMUL · FROM SANSKRIT 'AMULYA' = PRICELESS (lime paint; never the logo)",
-     "typed": "PLAN",
+     "hero": "2E: AMUL painted in lime as a word on 'Amul' (never the logo); its Sanskrit root on 'amulya'",
+     "typed": "AMUL · 'AMULYA' (SANSKRIT) = PRICELESS · AMUL DAIRY · HISTORY PAGE",
      "gap_after": 0.5
     },
     {
      "id": 37,
      "text": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
      "spoken": "Kurien later wrote that the surplus milk solids from the powder plant were a source of powerful competitive advantage.",
-     "hero": "2F PLAN: Kurien's 2004 line on a RECREATION card ('The SNF surplus was created by the powder plant ...')",
-     "typed": "PLAN",
+     "hero": "2F: Kurien's 2004 line on a RECREATION card, marked on 'surplus' and 'powerful'; SNF explained on 'solids'",
+     "typed": "V. KURIEN · WORLD BANK CASE STUDY · MAY 2004 · [his words on the SNF surplus] · RECREATION · REAL WORDS · SNF = SOLIDS-NOT-FAT",
      "gap_after": 0.5
     },
     {
      "id": 38,
      "text": "One district now had a dairy that worked. Its real strength was not the dryer.",
      "spoken": "One district now had a dairy that worked. Its real strength was not the dryer.",
-     "hero": "2F PLAN: answer A: a NEW SealedCan A opened (wire cut, lid off: open_t); NEXT: III; the turn to U2 / J3",
-     "typed": "PLAN",
+     "hero": "2F: ANSWER A: a NEW sealed can A is cut open on 'worked' and ringed (1B's three stay sealed); the dryer dims on 'dryer'; NEXT and the neel arrow out LEFT; then the turn: U2, across the cart track to J3",
+     "typed": "A · SURPLUS MILK · DRIED INTO POWDER · ANSWERED IN II · NEXT: III · THE ANAND PATTERN · (U2) CLOSED II · THE WINTER FLOOD / WINTER MILK TURNED INTO POWDER / ANSWER A: A DRYER FOR BUFFALO MILK",
      "gap_after": 2.8
     }
    ]
@@ -322,104 +322,104 @@
      "id": 39,
      "text": "It was who owned what.",
      "spoken": "It was who owned what.",
-     "hero": "3A PLAN: the three tiers as physical objects: a village society's collection counter -> a union's chilling tank -> a federation's depot",
-     "typed": "PLAN",
+     "hero": "3A: the village society's counter, tin sign and collection can; the heading lights on 'owned'",
+     "typed": "TIER 1 · A VILLAGE SOCIETY · SOCIETY",
      "gap_after": 0.45
     },
     {
      "id": 40,
      "text": "A farmer buys a share in the village society, and pours milk there every day.",
      "spoken": "A farmer buys a share in the village society, and pours milk there every day.",
-     "hero": "3A PLAN: a member's passbook (a share) and the daily can",
-     "typed": "PLAN",
+     "hero": "3A: a member's passbook opens on 'share' (1 SHARE, stamped PAID); a member's can slides in and milk flows to the counter on 'pours'; DAILY on 'every'",
+     "typed": "MEMBER'S · PASSBOOK · MEMBER · 1 SHARE · PAID · MEMBERSHIP · BUY 1 SHARE · SELL MILK ONLY TO THE SOCIETY · NDDB · THE ANAND PATTERN · DAILY",
      "gap_after": 0.4
     },
     {
      "id": 41,
      "text": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
      "spoken": "Each member's milk is tested, and paid for by its fat and its solids other than fat.",
-     "hero": "3B PLAN: a fat-test bottle (items.TestBottle) and a payment chit: PAID ON FAT + SOLIDS OTHER THAN FAT (NDDB)",
-     "typed": "PLAN",
+     "hero": "3B: the fat-test bottle glints on 'tested'; the payment slip lights on 'fat'",
+     "typed": "PAY · BONUS · VOTE · PAYMENT SLIP · PAID ON FAT % + SNF % · SNF = SOLIDS-NOT-FAT · NDDB · THE ANAND PATTERN",
      "gap_after": 0.4
     },
     {
      "id": 42,
      "text": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
      "spoken": "At the end of the year, part of the society's profit comes back as a bonus, by milk poured.",
-     "hero": "3B PLAN: YEAR-END BONUS, BY MILK POURED (NDDB)",
-     "typed": "PLAN",
+     "hero": "3B: three members (3, 2, 1 cans: an illustration) get bonus coins in proportion on 'bonus'",
+     "typed": "YEAR-END BONUS · SHARED BY LITRES POURED · ILLUSTRATION · 3 MEMBERS",
      "gap_after": 0.45
     },
     {
      "id": 43,
      "text": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
      "spoken": "The society is open to every producer in the village, whatever their caste. One member, one vote.",
-     "hero": "3B PLAN: OPEN TO ALL · ONE MEMBER, ONE VOTE (Amul Dairy, Kurien 2004) as a ballot box of cans? (rule 5: not the spoken words)",
-     "typed": "PLAN",
+     "hero": "3B: OPEN TO ALL on 'open'; each member drops ONE slip into a tin ballot box on 'One member'; ONE VOTE EACH on 'vote'",
+     "typed": "OPEN TO ALL · REGARDLESS OF CASTE, CREED OR COMMUNITY · AMUL DAIRY · LEADERSHIP PAGES · ONE VOTE EACH · WHATEVER THEY POUR",
      "gap_after": 0.45
     },
     {
      "id": 44,
      "text": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
      "spoken": "The societies own the district union. It buys all their milk, processes it, and provides feed and vets.",
-     "hero": "3C PLAN: the district union: processing, feed, vet care, breeding (NDDB)",
-     "typed": "PLAN",
+     "hero": "3C: the societies -> the DISTRICT UNION (a tank, feed) on 'district'; milk flows on 'buys'; the services on 'processes'",
+     "typed": "MILK OUT · MONEY BACK · SOCIETY · SOCIETIES · DISTRICT UNION · OWNED BY THE SOCIETIES · PROCESSING · FEED · VET CARE · BREEDING · MILK · NDDB · THE ANAND PATTERN",
      "gap_after": 0.4
     },
     {
      "id": 45,
      "text": "The unions own a state federation, which sells everything under one brand.",
      "spoken": "The unions own a state federation, which sells everything under one brand.",
-     "hero": "3C PLAN: the state federation: one brand",
-     "typed": "PLAN",
+     "hero": "3C: the STATE FEDERATION (a depot) on 'federation', milk flows on to it; brass coins flow back on 'sells'; ONE BRAND on 'brand'",
+     "typed": "STATE FEDERATION · OWNED BY THE UNIONS · ONE BRAND · MONEY",
      "gap_after": 0.45
     },
     {
      "id": 46,
      "text": "Who runs it? Professionals, answerable to boards the farmers elect.",
      "spoken": "Who runs it? Professionals, answerable to boards the farmers elect.",
-     "hero": "3D PLAN: who runs it: elected boards -> hired professionals (NDDB)",
-     "typed": "PLAN",
+     "hero": "3D: PROFESSIONALS on 'Professionals', ACCOUNTABLE on 'answerable', THE BOARD on 'boards', the members' hand prints on 'farmers'",
+     "typed": "WHO HIRES WHOM · MEMBERS · THE BOARD · ELECTED BY MEMBERS · PROFESSIONALS · HIRED BY THE BOARD · ACCOUNTABLE TO ELECTED LEADERS · NDDB · THE ANAND PATTERN",
      "gap_after": 0.4
     },
     {
      "id": 47,
      "text": "In 1964, by his own account, Kurien put it simply: they can hire me, they can fire me.",
      "spoken": "In nineteen sixty-four, by his own account, Kurien put it simply: they can hire me, they can fire me.",
-     "hero": "3D PLAN: answer B (part 1): Kurien's 1964 words on a RECREATION card ('They can hire me, they can fire me.')",
-     "typed": "PLAN",
+     "hero": "3D: Kurien's 1964 words appear on their RECREATION card on 'Kurien' (grey rows before), marked on 'hire' and 'fire'",
+     "typed": "V. KURIEN · RECALLING 1964 · [his words, shown when spoken] · RECREATION · REAL WORDS",
      "gap_after": 0.55
     },
     {
      "id": 48,
      "text": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
      "spoken": "His other rule: to build an Anand, first find a Bombay. Own the market, not just the cows.",
-     "hero": "3D PLAN: 'first find a Bombay' on a RECREATION card (Kurien, May 2004)",
-     "typed": "PLAN",
+     "hero": "3D: his 2004 words on Anand and Bombay appear on 'rule', marked on 'Bombay'; ANSWER B, PART 1: a NEW sealed can B is cut open on 'market' and ringed",
+     "typed": "V. KURIEN · MAY 2004 · [his words on Anand and Bombay] · RECREATION · REAL WORDS · V. KURIEN · WORLD BANK CASE STUDY · MAY 2004 · B · PART 1 OF 2 · OWNERS: THE FARMERS · WHERE THE RUPEES GO: SEE V",
      "gap_after": 0.5
     },
     {
      "id": 49,
      "text": "Today the pyramid has 36 lakh farmers, about 18,600 village societies, 18 unions and one federation.",
      "spoken": "Today the pyramid has thirty-six lakh farmers, about eighteen thousand six hundred village societies, eighteen unions, and one federation.",
-     "hero": "3E PLAN: the pyramid with real counts (numbers big, areas NOT to scale, said so): 36 LAKH FARMERS (FY2025-26 · GCMMF · 5 APR 2026) · ≈ 18,600 VILLAGE SOCIETIES (AMUL.COM · READ 31 DEC 2026) · 18 UNIONS · 1 FEDERATION",
-     "typed": "PLAN",
+     "hero": "3E: arrives low and close on the base and rises (the reveal) as the pyramid is built tier by tier: 36 LAKH on 'thirty-six', ≈ 18,600 on 'eighteen', 18 on 'eighteen unions', 1 on 'one federation'",
+     "typed": "FOUR TIERS · TODAY · AREAS NOT TO SCALE · 36 LAKH · FARMERS · FY2025-26 · GCMMF · 5 APR 2026 · ≈ 18,600 · VILLAGE SOCIETIES · AMUL.COM · READ 31 DEC 2026 · 18 · DISTRICT UNIONS · 1 · FEDERATION · GCMMF · ONE BRAND",
      "gap_after": 0.4
     },
     {
      "id": 50,
      "text": "On average, about 194 farmers and 1,700 litres a day per society.",
      "spoken": "On average, that is about a hundred and ninety-four farmers, and seventeen hundred litres a day, per society.",
-     "hero": "3E PLAN: ≈ 194 FARMERS · ≈ 1,700 L A DAY PER SOCIETY (AVERAGES · COMPUTED) - 1,700 L = 6.8 cans on the unit",
-     "typed": "PLAN",
+     "hero": "3E: ≈ 194 FARMERS on 'ninety-four', ≈ 1,700 L A DAY on 'seventeen', 6.8 cans on the unit on 'litres' (AVERAGES · COMPUTED)",
+     "typed": "THE AVERAGE SOCIETY · ≈ 194 FARMERS · ≈ 1,700 L A DAY · = 6.8 CANS · 1 CAN = 250 LITRES · AVERAGES · COMPUTED · 36 LAKH ÷ 18,600 · 3.1 CRORE L ÷ 18,600",
      "gap_after": 0.5
     },
     {
      "id": 51,
      "text": "Then the whole country copied it.",
      "spoken": "Then the whole country copied it.",
-     "hero": "3F PLAN: hand-off: NEXT: IV; the turn to U3 / J4",
-     "typed": "PLAN",
+     "hero": "3F: the pattern's stamp is pressed across the clay from 'whole' (copies); NEXT on 'country'; the neel arrow out RIGHT; then the turn: U3, across the cart track to J4",
+     "typed": "THE ANAND PATTERN · ILLUSTRATION · COPIES · NEXT: IV · OPERATION FLOOD · (U3) CLOSED III · THE ANAND PATTERN / SOCIETY · UNION · FEDERATION / FARMERS OWN EVERY STEP",
      "gap_after": 2.8
     }
    ]
