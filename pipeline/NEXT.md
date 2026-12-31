@@ -327,3 +327,5 @@
 - Short 183 uploaded: jbIjv5niMWs, private, publishAt 2027-01-21T17:00:00Z (Thu 21 Jan 22:30 IST), processed, thumbnail set. L037 retirement stage 1 started; L038 Maruti research committed.
 - L037 retirement: stage 1 committed (098f750), stage 2 running. Stage-4 note: the fixed top disclaimer strip spans the top right: hide or move it left of 54% during the end screen (right 40% must be empty).
 - 31 Dec 03:45 UTC: daily upload check OK (52 due videos public and processed). L037 stage 4 had stopped at a usage limit (renders and sound scripts kept on disk); resumed the same agent. Next: L038 Maruti build after L037, then Shorts 184+. Shorts uploaded through Thu 21 Jan 22:30 IST; longs through Wed 27 Jan.
+
+- L037 retirement uploaded: 97xtGbYKvbA, private, publishAt 2027-01-29T18:00:00Z (Fri 29 Jan 23:30 IST), processed, thumbnail set. Masters and chunks deleted (output copy kept). Short 184 tax_refund_3366 in production; next long L038 Maruti (Mon 1 Feb).
