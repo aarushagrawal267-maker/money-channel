@@ -38,3 +38,13 @@ Stage 2 (31 Dec 2026):
                        gap_after of all 96 lines against script_voiced.json; then run make_beats.py (0 warnings)
   facts/stage2_block.py  the source of facts.py's STAGE-2 BLOCK (every on-screen string of II-III; quotes and source dates
                        asserted against the research docstring)
+
+Stage 3 (31 Dec 2026):
+  insert_block38_s3.py puts facts/stage3_block.py into facts.py between STAGE-3 BLOCK BEGIN / END markers, just above the
+                       "later stages" line (after the STAGE-2 block; re-running replaces it in place); asserts everything
+                       outside the block is byte-identical to facts.py as stage 2 left it (md5 a7318d1631046b7e78733941bbc62867).
+                       It finds the block in ../facts/ (scratchpad layout) or ./facts/ (this folder).
+  heroes38_s3.py       hero / typed of lines 48-74 as chapters/ch04.py and ch05.py build them; asserts id / text / spoken /
+                       gap_after of all 96 lines against script_voiced.json; then run make_beats.py (0 warnings)
+  facts/stage3_block.py  the source of facts.py's STAGE-3 BLOCK (every on-screen string of IV-V; quotes and source dates
+                       asserted against the research docstring)

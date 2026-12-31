@@ -1,10 +1,10 @@
 # L038_maruti_800: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (31 Dec 2026 UTC): chapters II (THE CAR, lines 23-33) and III (THE QUEUE, lines 34-47) built,
-probed, checked (checks38 0 findings over 0-205 s; rule438 only accepted exceptions; make_beats 0 warnings; facts.py
-asserts pass), stripped, drafted at 720p with frame sheets. Stage 1 (facts, script, the FROZEN voice, metadata, the photo,
-the look, the scaffold, chapter I) is unchanged. Chapters IV-VI and the finale are placeholders (the film builds and probes
-end to end). Nothing is uploaded, scheduled, committed or pushed.
+STATE: STAGE 3 DONE (31 Dec 2026 UTC): chapters IV (THE SUPPLIERS, lines 48-59) and V (CONTROL, lines 60-74) built,
+probed, checked (checks38 0 findings over 0-330 s; rule438 over 1-74 only accepted exceptions; make_beats 0 warnings; facts.py
+asserts pass), stripped, drafted at 720p with frame sheets. Stages 1-2 (facts, script, the FROZEN voice, metadata, the photo,
+the look, the scaffold, chapters I-III) are unchanged (the voice files' md5s re-checked). Chapter VI and the finale are
+placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:21.8 (441.764 s)**, 96 lines, **1,325 spoken words** (by `split()` of `spoken`),
 6 takes (= the 6 chapters; lines 95-96, the finale, are inside take 6). **"Maruti 800 History: How a ₹47,500 Car Put India
@@ -73,7 +73,7 @@ VI, the finale, continuity, sound, the full render, thumbnail and pipeline files
   2010, 2010, 2014, 2026, 2026, 2026. Every other year is ON SCREEN ONLY. The voice is frozen anyway.
 - Honesty labels in facts.py: `F.RECREATION`, `F.COMPUTED`, `F.NOMINAL` ("ALL ₹ FIGURES NOMINAL"), `F.NOT_ADVICE`,
   `F.PAST_RESULTS`, `F.NOT_AFFILIATED`, `F.DISCLAIMER`, `F.CARE_PAST`, `F.DRAWN_CAR`. Recreations go in photos.json
-  `recreations` (R0-R4 so far; add R5, R6 ...).
+  `recreations` (R0-R12 so far; add R13, R14 ...).
 
 ## The look (details in LAYOUT.md)
 
@@ -384,6 +384,145 @@ covered cars, share rack, firebrick or stencil face before).
   unlike the die-cut unit shapes.
 - The arrows out (E - 0.05) draw on as the camera leaves, as in chapter I; stage 4 may move all three earlier together.
 
+## Done (stage 3, 31 Dec 2026)
+
+- `chapters/ch04.py` and `chapters/ch05.py` (below), hero / typed of lines 48-74 (`heroes38_s3.py`; make_beats 0 warnings; the
+  voice files' md5s unchanged against `tools/long_film/L038/voice_hash.txt`), a **STAGE-3 BLOCK** at the end of `facts.py`
+  (`insert_block38_s3.py` + `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END`, after the
+  STAGE-2 block; the MODEL, FILM and STAGE-2 BLOCKS untouched: the script asserts everything outside the block equals stage
+  2's md5 a7318d16...; facts.py's md5 after stage 3: **7dfd536833177b4f0b1b943684269d5e** = stage 4's protected base). The block
+  holds every on-screen string of IV-V (`S4_*`, `S5_*`), new dated source labels (`SRC_WARDS01` WARD'S · MAY 2001, `SRC_SMC02`
+  SUZUKI GLOBAL NEWS · 16 MAY 2002, `SRC_SMCHIST`, `SRC_ES0203`, `SRC_ES0304`, `SRC_BT06` BUSINESS TODAY · 30 NOV 2006,
+  `SRC_UNI07` UNI · 10 MAY 2007, `SRC_WARDS07`), the stake steps with their own years (`S5_STEPS`, `S5_FMT`, `S5_MARK`), the
+  computed `S5_YEARS` (≈ 20 YEARS · OCT 1982 – MAY 2002 · COMPUTED), `S4_PEGS` (225 / 450), `S4_COINS` (100 / 91), and the
+  QUOTES and quoted phrases (`S4_PHASED_Q` Bhargava's 93 percent words, "set up and nurtured by Maruti Suzuki", "…became the
+  foundation for global car companies as well.", "largely on account of EVs", "three years ago", "a 50/50 joint venture",
+  `S5_EDGE_Q`), each asserted word for word against the research docstring (`_in_doc`). No new research; no figure typed by
+  hand.
+- `items.py`: 12 new items at the END (docstring lists them): `KitCrate`, `FeederLanes`, `PegBoard`, `CoinTray`, `Container`,
+  `PinField`, `ShareGauge`, `StepRack` (1F's `ShareRack`, same drawing and scale, whose label STEPS: the new figure and its own
+  year at once while the slider slides; '?%' until the first key; a firebrick CONTROL line at 50 %; the 50 % line is knocked
+  out behind the label), `Envelope`, `Certificate`, `Bundles`, `NamePlate`. Earlier items unchanged. `photos.json`:
+  recreations R10-R12 added.
+
+### What chapter 4 contains (`chapters/ch04.py`, row 4, y 9,000, running LEFT, stations 4A..4F at x = 27,000 ... 0)
+
+- **4A (48-49) ASSEMBLED FROM KITS**: two pine kit crates ride up off the belt; CKD KIT / FROM: JAPAN / TO: GURGAON stencilled on
+  "kits" / "Japan" / "Gurgaon"; the second crate's lid lifts off on "assembled" (generic parts in straw: tyre, seat, steering
+  wheel, boxes); CKD = COMPLETELY KNOCKED-DOWN · DEC 1983 ONWARD · AUTOCAR PROFESSIONAL · 15 AUG 2022; Bhargava's own words typed
+  on a RECREATION card on "phased" ("…we adopted a phased manufacturing programme … by about 93 percent within five years.",
+  14 Aug 2022), the 93-percent line marked on "year by year", HIS WORDS · NOT A MEASURED SHARE; five YEAR slats (PLAN PERIOD ·
+  1983–88) light in a wave on "year by year". The 1980s localisation percentages are NOT shown.
+- **4B (50-51) THE PARTS MAKERS**: three supplier bays (ochre dashed floor paint) send roller feeder lanes down to the main belt
+  one by one on "parts makers", parts boxes riding them (ILLUSTRATION · PARTS ON FEEDER LANES); IN MARUTI SUZUKI'S WORDS “SET
+  UP AND NURTURED BY MARUTI SUZUKI” · PRESS RELEASE · 13 DEC 2008 on "helped"; BHARAT SEATS · INCORPORATED 1986 · MARUTI'S
+  STAKE 14.81% on "Bharat", SKH METALS · 1986 · 37.03% on "Metals", JAY BHARAT MARUTI · 1987 · 29.28% on "partners"; AS OF 31
+  MAR 2026 · ANNUAL REPORT 2025-26 · YEAR: FROM THE CIN with the first stake. Plain type, no logos.
+- **4C (52-53) THE SUPPLIER BASE** (chapter IV's revealing move): the camera ARRIVES PUSHED IN (zoom 1.50) on a steel pegboard:
+  225 pegs hang in a wave, ≈ 225 · VENDORS · DEC 2008 · MARUTI SUZUKI · 13 DEC 2008 lands on "two hundred", MANY: LISTED
+  COMPANIES on "listed"; it PULLS BACK as a second board twice as wide on the SAME scale (1 PEG = 1 SUPPLIER · SAME SCALE ON
+  BOTH BOARDS · COUNTS AS EACH SOURCE GIVES THEM) takes 450 pegs: 450+ · FY2025-26 · TIER-I (DIRECT) SUPPLIERS on "four
+  hundred"; cards DEC 2008 · 25 YEARS IN (on "Twenty") and SOURCE · FY2025-26 · ANNUAL REPORT 2025-26.
+- **4D (54-55) BOUGHT IN INDIA**: a steel tray of 100 generic ₹1 coins (bracketed on "hundred"); 91 turn brass in a wave and
+  **91.06%** lands on "ninety-one" (OF INPUTS BY VALUE, SOURCED DIRECTLY FROM WITHIN INDIA · FY2025-26 · ANNUAL REPORT 2025-26),
+  then FY2024-25: 94.36% · LOWER IN FY2025-26: “LARGELY ON ACCOUNT OF EVs”; 1 COIN = ₹1 OF EVERY ₹100 OF INPUTS (the 9 dull coins
+  are not labelled); MARUTI SUZUKI, ON THE 1990s “…BECAME THE FOUNDATION FOR GLOBAL CAR COMPANIES AS WELL.” · PRESS RELEASE ·
+  13 DEC 2008 on "global", with arrows from INDIA'S PARTS MAKERS to three generic cars (MARUTI · OTHER CARMAKERS · ILLUSTRATION
+  · GENERIC SHAPES) on "base" / "global".
+- **4E (56-57) COMPONENT EXPORTS**: a pale steel container (AUTO COMPONENTS) rides in; EXPORT stamped on it on "export"; **OVER
+  $20 BILLION** lands on "twenty", EACH YEAR · IN COMPONENT EXPORTS · INDIA'S WHOLE COMPONENT INDUSTRY · NOT MARUTI ALONE ·
+  BHARGAVA · AUTOCAR PROFESSIONAL · 15 DEC 2023; SERVICE STATIONS (on "service") · BEYOND THE CITIES · FOR 800 OWNERS (on
+  "outside") · AUTOCAR PROFESSIONAL · 14 AUG 2022: service pins pop up between big-city circles (legend LARGE CITY / SERVICE
+  STATION; ILLUSTRATION · NOT A MAP).
+- **4F (58-59) MARKET SHARE · PASSENGER CARS**: a vertical 0-100 % gauge (`ShareGauge`); ≈ 83% · ABOUT 1998 · “THREE YEARS AGO” ·
+  WARD'S · MAY 2001 lands as ONE labelled dot on "eighty-three" (ONE DOT = ONE SOURCE, ONE MEASURE); three generic rival cars
+  roll up off the belt on "rivals" (NEW RIVALS · GENERIC SHAPES); a car under a dust cover, tag B lit on "question", the card
+  QUESTION B (1C's words) lit; NEXT: V · CONTROL on "controls"; the firebrick arrow out LEFT at E(59) - 0.05; Veil 0.30 at
+  E(59) + 0.1. Then scene.py's turn (U4: STOP IV · THE SUPPLIERS / 91 OF EVERY ₹100 OF INPUTS: BOUGHT IN INDIA / FY2025-26; J5).
+
+### What chapter 5 contains (`chapters/ch05.py`, row 5, y 12,000, running RIGHT, stations 5A..5F at x = 0 ... 27,000)
+
+- **5A (60-61) SUZUKI'S STAKE** (1F's rack returns: `StepRack`, same drawing, 100 % = 1,850 world px): SUZUKI'S SHARE OF MARUTI ·
+  THE RACK FROM CHAPTER I; the SIGNED / SAT 2 OCT 1982 stamp slams again on "deal"; '?%' until the slider lands at **26% · 1982**
+  on "twenty-six"; the dashed 1982 plan block (AGREED 1982: TO 40% WITHIN 5 YEARS) is filled on "forty": **40% · 1987**; **50% ·
+  1992** on "fifty"; EQUAL PARTNERS on "equal", “A 50/50 JOINT VENTURE” on "fifty" (WARD'S · MAY 2001); sources 1982: BHARGAVA ·
+  AUTOCAR PROFESSIONAL · 15 DEC 2023 (on "twenty-six") / 1987, 1992: AUTOCAR PROFESSIONAL · 4 SEP 2007 (on "forty"). The label
+  and its year change together on the word; the slider slides 0.45 s (a picture); no value in between is ever shown.
+- **5B (62-64) A DISPUTE, THEN RIVALS**: a sealed manila envelope: SEP 1997 on "ninety-seven", OVER AN APPOINTMENT on "dispute",
+  ARBITRATION on "arbitration"; SETTLED / JUN 1998 stamped on "settled" (SUZUKI · CORPORATE HISTORY; no names, no blame); the
+  gauge again: ≈ 83% · ABOUT 1998 (from 4F) and **56.8% · 2000** on "fifty-six" (PASSENGER CARS · WARD'S · MAY 2001 · DOTS, NOT A
+  TREND LINE; never joined to later measures); Bhargava's words typed on a RECREATION card on "Bhargava" ("Low cost of
+  ownership, and convenience in terms of access to dealers, were some of the key differentiators.", 14 Aug 2022), the
+  ownership line marked on "low", the dealers line on "access".
+- **5C (65-66) CONTROL** (chapter V's revealing move): the camera ARRIVES PUSHED IN (zoom 1.48) on the rack at 50% · 1992; the
+  50 % line turns firebrick on "majority" (MAJORITY: OVER 50%); **54.2% · MAY 2002** on "fifty-four" (54.2%: SUZUKI GLOBAL NEWS ·
+  16 MAY 2002 beside the rack); the camera PULLS BACK to the card RIGHTS ISSUE · MAY 2002 · ₹400 CRORE · THE GOVERNMENT RENOUNCED
+  ITS RIGHTS (lit on "rights") and the swinging tag CONTROL PREMIUM · **₹1,000 CRORE** · PAID TO THE GOVERNMENT (on "one
+  thousand"); sources ₹400 CRORE, PREMIUM: SUZUKI GLOBAL NEWS · 16 MAY 2002 / RENOUNCED: ECONOMIC SURVEY 2002-03.
+- **5D (67-69) THE PUBLIC OFFER**: a share certificate drawn in code (RECREATION · WORDS FROM THE SOURCES): MARUTI UDYOG LIMITED ·
+  OFFER FOR SALE · JUNE 2003 (on "June") · FINAL OFFER PRICE · **₹125 A SHARE** (on "one hundred"); 27.5% OF THE EQUITY ·
+  ECONOMIC SURVEY 2003-04 on "sold"; PRICE, DEMAND: BUSINESS TODAY · 30 NOV 2006; OVERSUBSCRIBED / **10.68×** stamped on "ten"; a
+  tray THE GOVERNMENT'S SHARES · NOT TO SCALE with three same-size bundles (2003 · 2006 · LAST): the 2003 bundle leaves (down
+  into the belt) on "public", TWO TRANCHES lit and bracketed on "two", the 2006 bundle leaves on "rest", BOUGHT BY FINANCIAL
+  INSTITUTIONS · UNI · 10 MAY 2007 on "financial". No return figure, no listing price.
+- **5E (70-71) THE LAST SHARES**: **10.27% · THU 10 MAY 2007 · ₹2,360 CRORE · TO 32 FINANCIAL INSTITUTIONS** land on "ten" (UNI ·
+  10 MAY 2007 · WARD'S · MAY 2007); the LAST bundle slides out of the tray on "went"; THE JOINT-VENTURE PARTNERS: two steel plates
+  SUZUKI / THE GOVERNMENT: the government's plate is unbolted and slides off on "left", GOVERNMENT EXITS stencilled where it
+  was; a steel name plate MARUTI UDYOG / LIMITED is rolled over and re-stencilled MARUTI SUZUKI / INDIA LIMITED on "renamed"
+  (RENAMED · 2007 · SUZUKI · CORPORATE HISTORY · AUTOCAR PROFESSIONAL · 4 SEP 2007).
+- **5F (72-74) THE STAKE LADDER · 1982–2026**: the rack with every rung (marks 1982 · 1987 · 1992 · 2002 · 2026); **58.53% · 31 MAR
+  2026** on "fifty-eight" (31 MAR 2026: MARUTI SUZUKI · ANNUAL REPORT 2025-26); **QUESTION B answered**: a NEW `CoveredCar` "B"
+  (1C's stays covered) is uncovered on "step" and ringed on "agreement", the card QUESTION B / ANSWER: IN AGREED STEPS / 26% ·
+  40% · 50% · 54.2% lit on "agreement"; a bracket from the 1982 rung to the 2002 rung and ≈ 20 YEARS · OCT 1982 – MAY 2002 ·
+  COMPUTED on "twenty"; NEXT: VI · THE END OF THE CAR on "little"; the firebrick arrow out RIGHT at E(74) - 0.05; Veil 0.30 at
+  E(74) + 0.1. Then scene.py's turn (U5: STOP V · CONTROL / 26% · 40% · 50% · 54.2% · 58.53% / THE GOVERNMENT LEFT IN 2007; J6).
+
+### Checked (stage 3; final code, final timing, words.json)
+
+- `out/contact_ch04.jpg` (a still per line + extras at moves), `out/contact_ch05.jpg` (a still per line + extras),
+  `out/strips_ch04.jpg` (3F -> U3 -> bend -> J4 -> 4A, every station move, the 4C pull-back, 4F -> U4 -> bend -> J5 -> 5A) and
+  `out/strips_ch05.jpg` (every station move, the 5C push and pull-back, 5F -> U5 -> bend -> J6 -> the ch6 placeholder): no empty
+  frame, the joins clean; 1080p sheets of every station, of the 4C / 5C pushed frames and of every rack step (a frame just
+  before, on and after each of 26 / 40 / 50 / 54.2 / 58.53: '?' or the old figure with its own year, then the new figure with
+  its year at once; never a value in between) and of every figure landing (scratch sheets deleted); the 720p drafts with the
+  voice **`out/draft_ch04.mp4`** (199.4-258.0 s) and **`out/draft_ch05.mp4`** (255.2-329.0 s) and frames pulled at the hit words
+  (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`).
+- `checks38.py films/L038_maruti_800 0 330 0.25`: **0 findings**. `rule438.py films/L038_maruti_800 1 74`: only accepted
+  exceptions (line 4's hook question; the quotes on typed RECREATION cards: 34, 39, 45 and **64** Bhargava's words). `make_beats.py`:
+  0 warnings. `facts.py`: every assert passes.
+- Fixed after the passes: the brief's MORE THAN $20 BILLION A YEAR typed line 56 word for word (make_beats flagged it): shown as
+  OVER $20 BILLION / EACH YEAR · IN COMPONENT EXPORTS (same figure, `S4_EXP_FIG`); LOW COST OF OWNERSHIP / ACCESS TO DEALERS
+  would type line 64: shown only as Bhargava's words on a RECREATION card, marked on their words; the renamed plate is two lines
+  (MARUTI SUZUKI / INDIA LIMITED, the name in plain type) so no single string types line 71; the dashed / firebrick 50 % line ran
+  through the rack's figure (now knocked out behind the label); the kit crate's lid swung about the world origin (now about the
+  crate); the container's EXPORT stamp did not read on dark steel (pale container); the 4C / 5C pushed frames cut the heading
+  and a right-column label at the frame edge (re-aimed; boards and labels moved) and showed a figure without its source (a
+  source line now sits beside the 225 and the 54.2%); labels carrying a figure were readable as dim ghosts before their word
+  (5A sources, "A 50/50 JOINT VENTURE", the tranche source, ≈ 20 YEARS, 54.2%'s source: now hidden until the word; the last
+  bundle reads LAST, its date lands on its word); 4B's stake figures ran into their labels; 4E's figure sat under the container;
+  5E's tray label read as one phrase with 10.27% and its GOVERNMENT EXITS ran into the source line; the last bundle slid down
+  across the name plate (now out to the left); the certificate's footer touched ₹125.
+
+## Unsure (stage 3)
+
+- **Re-worded payoffs** (rule 5): MORE THAN $20 BILLION A YEAR -> OVER $20 BILLION / EACH YEAR · IN COMPONENT EXPORTS; LOW COST OF
+  OWNERSHIP · ACCESS TO DEALERS -> Bhargava's own words on a RECREATION card (an accepted exception, line 64); NEXT: V · CONTROL /
+  NEXT: VI · THE END OF THE CAR do not type lines 59 / 74.
+- **The renamed plate** shows the company's name on two lines (MARUTI SUZUKI / INDIA LIMITED) while line 71 says "renamed Maruti
+  Suzuki India": a name on a physical plate, checked per string by rule438 (each line has 2 spoken words). Stage 4 / the owner may
+  prefer the plate lit just after line 71 ends.
+- **The government's shares are NOT drawn on the rack** (their sources do not add up): 5D / 5E show them as same-size bundles in
+  a tray (NOT TO SCALE) with only the documented labels (2003 · 27.5% OF THE EQUITY on the certificate's station; 2006 unlabelled
+  in size; the LAST 10.27%). UNI's "25 per cent" for 2003 and the 18.27% of the two tranches are NOT shown.
+- The 2006 tranche is dated 2006 from Ward's (single source, READ) and UNI's "two tranches"; its amount (₹1,580 crore) is not shown.
+- 4D's 9 dull coins are not labelled (the report's measure is inputs sourced "directly from within India"; the rest is not
+  described in the research).
+- 4C compares Maruti's 2008 "vendors" with the annual report's FY2025-26 "Tier-I suppliers" on one scale (the research's
+  TRUE_SCALE allows it): COUNTS AS EACH SOURCE GIVES THEM is on screen.
+- AGREED 1982: TO 40% WITHIN 5 YEARS (5A) and ≈ 83% (5B) are on screen before their lines because they are callbacks (said in
+  lines 20 and 58).
+- The arrows out (E - 0.05) draw on as the camera leaves, as in I-III.
+
 ## The voice (Chatterbox; built, checked, line 51 re-voiced, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **8.465 s**
@@ -425,8 +564,8 @@ covered cars, share rack, firebrick or stencil face before).
 | 1 I A frozen market | `chapters/ch01.py` | 1-22 | 0.40 | 91.91 | 91.5 s | 289 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II The car | `chapters/ch02.py` | 23-33 | 94.70 | 144.09 | 49.4 s | 163 | row 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III The queue | `chapters/ch03.py` | 34-47 | 146.89 | 199.41 | 52.5 s | 174 | row 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV The suppliers | `chapters/ch04.py` | 48-59 | 202.21 | 255.17 | 53.0 s | 172 | row 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V Control | `chapters/ch05.py` | 60-74 | 257.97 | 325.53 | 67.6 s | 205 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV The suppliers | `chapters/ch04.py` | 48-59 | 202.21 | 255.17 | 53.0 s | 172 | row 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V Control | `chapters/ch05.py` | 60-74 | 257.97 | 325.53 | 67.6 s | 205 | row 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI The end of the car, and the lesson | `chapters/ch06.py` | 75-94 | 328.33 | 423.16 | 94.8 s | 298 | row 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 95-96 | 426.16 | 433.30 | 7.1 s + 8.47 s tail (end 441.76) | 24 | U6, then the lift-off to the whole hall | placeholder (stage 4) |
 
@@ -501,6 +640,28 @@ stage 4 (75-96) 322 / 105.0 s + the sound, render and pipeline work. Pauses betw
     its 74 % line) or wholly outside it (or below its 80 % line). 2D (zoom 1.50) and 3A (zoom 1.60) show how: the right column
     starts beyond the pushed frame's right edge; texts low in the station sit under the pushed frame's 80 % line.
 
+- **From stage 3 (for stage 4)**:
+  - **Facts**: add a STAGE-4 block the same way: copy `insert_block38_s3.py` to `insert_block38_s4.py` with its own BEGIN / END
+    markers and **STAGE3_MD5 = 7dfd536833177b4f0b1b943684269d5e** as the protected base; put the block ABOVE the "later stages"
+    line (after the STAGE-3 block). Names already bound: `S2_*`, `S3_*`, `S4_*`, `S5_*`, `SRC_ACI09`, `SRC_ACI13`, `SRC_ACIGST`,
+    `SRC_WARDS`, `SRC_WARDS01`, `SRC_SMC02`, `SRC_SMCHIST`, `SRC_ES0203`, `SRC_ES0304`, `SRC_BT06`, `SRC_UNI07`, `SRC_WARDS07`,
+    `_DOC`, `_in_doc`.
+  - **hero / typed**: copy `heroes38_s3.py` (lines 75-96 for stage 4); quotes described, not copied.
+  - **Callbacks used**: question B is answered (5F's new covered car B, uncovered and ringed); **C (6B) remains**. 1F's share rack
+    came back in V (`StepRack`, 5A / 5C / 5F). **1A's yard (VI, finale) remains.** 4F / 5B's vertical `ShareGauge` (market-share
+    dots, Ward's passenger cars) could hold VI's later measures only as separately labelled dots (or leave them off: the research
+    says never join them).
+  - **Items to reuse**: `StepRack` (any stepped figure: the label shows each step's own figure and year at once), `ShareGauge`
+    (labelled, unjoined dots), `NamePlate` (a plate re-stencilled: e.g. a model name), `Bundles` (things leaving a tray),
+    `Container` (exports in VI: 4,47,774 in FY2025-26 if shown), `KitCrate`, `Envelope`, `Certificate` (a RECREATION; source
+    words only), `CoinTray`, `PegBoard`, `PinField` (ILLUSTRATION, not a map), `FeederLanes`.
+  - **The 4C and 5C push-ins** show the pattern again: aim the pushed frame so the heading lies wholly above it and the right
+    column wholly beyond it; put a source line for the hero figure INSIDE the pushed frame; hide every label carrying a figure
+    until its word (`kit.Txt` with `t_in` at the word; a dim `LitTxt` / ghost `Stencil` is readable at 1080p).
+  - **Rule 5 again**: the brief's wordings for IV-V typed the voice twice (line 56's MORE THAN $20 BILLION A YEAR, line 64's
+    LOW COST OF OWNERSHIP · ACCESS TO DEALERS): make_beats catches a typed phrase equal to the line's `text` (with digits) that
+    rule438 (digits dropped) misses: run both.
+
 ## How a chapter is written
 
 Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the
@@ -547,7 +708,8 @@ Items (items.py docstring): `HallBoard`, `SunBands`, `concrete_tex`, `worn_tex`,
 L037: `Rule`, `Arrow`, `Bracket`, `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `PayoffPlate`, `NumeralLit`,
 `type_fade`; in ch01: `_Stamp`; from stage 2: `SeatCar`, `DashCar`, `EngineCrate`, `Chassis`, `DateStrip`, `Stanchions`,
 `CalendarRow`, `PourYard`, `Barrier`, `QueueCars`, `Crate`, `RubberStamp` (= `_Stamp` generalised), `QuoteCard`, `RollCar`,
-`ClipYard`.
+`ClipYard`; from stage 3: `KitCrate`, `FeederLanes`, `PegBoard`, `CoinTray`, `Container`, `PinField`, `ShareGauge`, `StepRack`,
+`Envelope`, `Certificate`, `Bundles`, `NamePlate`.
 
 ## Probing one chapter
 
@@ -583,7 +745,8 @@ against `script_voiced.json`), `assemble_facts38.py` (built facts.py: do NOT re-
 `landcheck35.py`, `times35.py`. Later stages: copy L037's `insert_block37_s2.py` pattern (`insert_block38_sN.py` with this
 stage's facts.py as the protected base: take its md5 first) and `heroes37_s2.py` (`heroes38_sN.py`). Stage 2 wrote
 `insert_block38_s2.py` (+ `facts/stage2_block.py`) and `heroes38_s2.py` (both in the scratchpad and in `tools/long_film/L038/`,
-README updated): copy them for stage 3.
+README updated): copy them for stage 3. Stage 3 wrote `insert_block38_s3.py` (+ `facts/stage3_block.py`) and `heroes38_s3.py`
+(both in the scratchpad and in `tools/long_film/L038/`, README updated): copy them for stage 4.
 
 ## Known quirks and traps
 
@@ -613,6 +776,12 @@ README updated): copy them for stage 3.
   `t_in` at the fill (3B, 3D). A `Stencil(ghost=True)` is readable at 1080p: use it only for labels WITHOUT figures.
 - (stage 2) `kit.Timing.W` finds a SUBSTRING: W(35, "one") is "one lakh" (no earlier "one"); check new words the same way.
 - (stage 2) A 720p draft of about 55 s took about 3.5 min on 3 workers; render.py leaves `out/chunks/` behind: delete it.
+- (stage 3) `ShareRack` eases between keys over the whole gap between them (a slow slide that passes wrong values in its label):
+  use `StepRack` (keys [(t, pct, year)]) for a stake that steps. A rotated drawing must rotate about its own centre
+  (translate, rotate, translate back), or it swings about the world origin (4A's lid did).
+- (stage 3) checks38 counts a `kit.Txt` / `Stencil` / `LitTxt` from its `t_in` even while it is unlit or ghosted: give a label
+  that appears later its `t_in` at its word, or it OVERs whatever sits there before (5E's GOVERNMENT EXITS over the plate).
+- (stage 3) A 720p draft of 59 s took 3.2 min, of 74 s 4.1 min (3 workers).
 
 ## Remaining checklist
 
@@ -627,8 +796,11 @@ README updated): copy them for stage 3.
       in years of income; the queue (120 shapes vs 20 / 40), OPEN QUESTION A answered (3C: a NEW covered car uncovered), the
       waiting lists, 1987 Hungary; hero / typed of 23-47 (`heroes38_s2.py`, make_beats 0 warnings); the STAGE-2 facts block;
       contact sheets, strips, 720p drafts with frame sheets; checks38 0 findings (0-205 s); rule438 only accepted exceptions.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-74): kits to suppliers (feeder lanes, the 91-of-100 coin tray), the
-      share rack climbing to 58.53 %, the sales and exit, OPEN QUESTION B answered (5F).
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-74): kits to suppliers (crates, feeder lanes, pegboards, the
+      91-of-100 coin tray, exports, service, the 83 % dot), the share rack stepping 26 -> 40 -> 50 -> 54.2 -> 58.53 % with each
+      year, the dispute, the rights issue and premium, the public offer, the government's exit, the new name, OPEN QUESTION B
+      answered (5F); hero / typed of 48-74 (`heroes38_s3.py`, make_beats 0 warnings); the STAGE-3 facts block; contact sheets,
+      strips, 720p drafts with frame sheets; checks38 0 findings (0-330 s); rule438 only accepted exceptions (1-74).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 75-94; OPEN QUESTION C answered in 6B; the last 800 (the courier firebrick, the line
       stops); today, dated; the market value once; lessons and limits), the finale (`chapters/finale.py`: the right 40 % empty
       from 425.764 s, measured), continuity, sound and score, the full 1080p render with captions and its review, the
